@@ -2,61 +2,70 @@
  "id": "hsk1-01",
  "title": "HSK 1 · Bab 1: Salam & Ungkapan",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "14",
    "h": "不客气",
    "p": "bú kèqi",
-   "m": "sama-sama, jangan sungkan"
+   "m": "sama-sama, jangan sungkan",
+   "ex": "“谢谢你！”“不客气。” “Xièxie nǐ!” “Bú kèqi.” — \"Terima kasih!\" \"Sama-sama.\""
   },
   {
    "id": "45",
    "h": "对不起",
    "p": "duìbuqǐ",
-   "m": "maaf"
+   "m": "maaf",
+   "ex": "对不起，我来晚了。 Duìbuqǐ, wǒ lái wǎn le. — Maaf, aku terlambat."
   },
   {
    "id": "120",
    "h": "没关系",
    "p": "méi guānxi",
-   "m": "tidak apa-apa"
+   "m": "tidak apa-apa",
+   "ex": "“对不起！”“没关系。” “Duìbuqǐ!” “Méi guānxi.” — \"Maaf!\" \"Tidak apa-apa.\""
   },
   {
    "id": "121",
    "h": "没事",
    "p": "méishì",
-   "m": "tidak apa-apa, tidak ada masalah"
+   "m": "tidak apa-apa, tidak ada masalah",
+   "ex": "你没事吧？ Nǐ méishì ba? — Kamu tidak apa-apa, kan?"
   },
   {
    "id": "147",
    "h": "你好",
    "p": "nǐ hǎo",
-   "m": "halo"
+   "m": "halo",
+   "ex": "你好，我叫大卫。 Nǐ hǎo, wǒ jiào Dàwèi. — Halo, namaku David."
   },
   {
    "id": "166",
    "h": "请问",
    "p": "qǐngwèn",
-   "m": "permisi, numpang tanya"
+   "m": "permisi, numpang tanya",
+   "ex": "请问，医院在哪儿？ Qǐngwèn, yīyuàn zài nǎr? — Permisi, rumah sakit di mana?"
   },
   {
    "id": "218",
    "h": "喂",
    "p": "wèi",
-   "m": "halo (di telepon), hei"
+   "m": "halo (di telepon), hei",
+   "ex": "喂，你好！请问你找谁？ Wéi, nǐ hǎo! Qǐngwèn nǐ zhǎo shéi? — Halo! Maaf, mau bicara dengan siapa?"
   },
   {
    "id": "241",
    "h": "谢谢",
    "p": "xièxie",
-   "m": "terima kasih"
+   "m": "terima kasih",
+   "ex": "谢谢你的茶。 Xièxie nǐ de chá. — Terima kasih atas tehnya."
   },
   {
    "id": "272",
    "h": "再见",
    "p": "zàijiàn",
-   "m": "sampai jumpa"
+   "m": "sampai jumpa",
+   "ex": "再见！ Zàijiàn! — Sampai jumpa!"
   }
  ]
 }

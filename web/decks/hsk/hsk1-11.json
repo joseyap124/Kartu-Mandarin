@@ -2,55 +2,63 @@
  "id": "hsk1-11",
  "title": "HSK 1 · Bab 11: Uang & Belanja",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "19",
    "h": "超市",
    "p": "chāoshì",
-   "m": "supermarket, swalayan"
+   "m": "supermarket, swalayan",
+   "ex": "我去超市买东西。 Wǒ qù chāoshì mǎi dōngxi. — Aku pergi ke supermarket untuk belanja."
   },
   {
    "id": "65",
    "h": "贵",
    "p": "guì",
-   "m": "mahal"
+   "m": "mahal",
+   "ex": "这件衣服太贵了。 Zhè jiàn yīfu tài guì le. — Baju ini terlalu mahal."
   },
   {
    "id": "105",
    "h": "块",
    "p": "kuài",
-   "m": "yuan (uang, lisan); (kata satuan: potong, bongkah)"
+   "m": "yuan (uang, lisan); (kata satuan: potong, bongkah)",
+   "ex": "一个苹果五块钱。 Yí ge píngguǒ wǔ kuài qián. — Satu apel lima yuan."
   },
   {
    "id": "116",
    "h": "买",
    "p": "mǎi",
-   "m": "membeli"
+   "m": "membeli",
+   "ex": "我想买一个新手机。 Wǒ xiǎng mǎi yí ge xīn shǒujī. — Aku ingin membeli HP baru."
   },
   {
    "id": "117",
    "h": "卖",
    "p": "mài",
-   "m": "menjual"
+   "m": "menjual",
+   "ex": "这家店卖什么？ Zhè jiā diàn mài shénme? — Toko ini menjual apa?"
   },
   {
    "id": "157",
    "h": "便宜",
    "p": "piányi",
-   "m": "murah"
+   "m": "murah",
+   "ex": "这里的水果很便宜。 Zhèlǐ de shuǐguǒ hěn piányi. — Buah-buahan di sini murah."
   },
   {
    "id": "164",
    "h": "钱",
    "p": "qián",
-   "m": "uang"
+   "m": "uang",
+   "ex": "我没有钱了。 Wǒ méiyǒu qián le. — Uangku sudah habis."
   },
   {
    "id": "268",
    "h": "元",
    "p": "yuán",
-   "m": "yuan (mata uang)"
+   "m": "yuan (mata uang)",
+   "ex": "这本书三十元。 Zhè běn shū sānshí yuán. — Buku ini tiga puluh yuan."
   }
  ]
 }

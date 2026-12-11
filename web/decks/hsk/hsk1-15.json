@@ -2,115 +2,133 @@
  "id": "hsk1-15",
  "title": "HSK 1 · Bab 15: Kata Kerja & Tindakan",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "29",
    "h": "到",
    "p": "dào",
-   "m": "tiba, sampai, ke"
+   "m": "tiba, sampai, ke",
+   "ex": "我们明天到北京。 Wǒmen míngtiān dào Běijīng. — Kami tiba di Beijing besok."
   },
   {
    "id": "61",
    "h": "给",
    "p": "gěi",
-   "m": "memberi, untuk"
+   "m": "memberi, untuk",
+   "ex": "妈妈给我一个苹果。 Māma gěi wǒ yí ge píngguǒ. — Ibu memberiku sebuah apel."
   },
   {
    "id": "81",
    "h": "回",
    "p": "huí",
-   "m": "kembali, pulang"
+   "m": "kembali, pulang",
+   "ex": "我晚上六点回家。 Wǒ wǎnshang liù diǎn huí jiā. — Aku pulang ke rumah jam enam sore."
   },
   {
    "id": "88",
    "h": "见",
    "p": "jiàn",
-   "m": "melihat, bertemu"
+   "m": "melihat, bertemu",
+   "ex": "明天见！ Míngtiān jiàn! — Sampai jumpa besok!"
   },
   {
    "id": "97",
    "h": "开",
    "p": "kāi",
-   "m": "membuka, menyalakan; menyetir"
+   "m": "membuka, menyalakan; menyetir",
+   "ex": "请开门。 Qǐng kāi mén. — Tolong buka pintunya."
   },
   {
    "id": "99",
    "h": "看",
    "p": "kàn",
-   "m": "melihat, menonton, membaca"
+   "m": "melihat, menonton, membaca",
+   "ex": "我喜欢看书。 Wǒ xǐhuan kàn shū. — Aku suka membaca buku."
   },
   {
    "id": "101",
    "h": "看见",
    "p": "kànjiàn",
-   "m": "melihat, tampak"
+   "m": "melihat, tampak",
+   "ex": "你看见我的手机了吗？ Nǐ kànjiàn wǒ de shǒujī le ma? — Kamu lihat HP-ku?"
   },
   {
    "id": "106",
    "h": "来",
    "p": "lái",
-   "m": "datang"
+   "m": "datang",
+   "ex": "你什么时候来我家？ Nǐ shénme shíhou lái wǒ jiā? — Kapan kamu datang ke rumahku?"
   },
   {
    "id": "161",
    "h": "起床",
    "p": "qǐchuáng",
-   "m": "bangun tidur"
+   "m": "bangun tidur",
+   "ex": "你几点起床？ Nǐ jǐ diǎn qǐchuáng? — Kamu bangun jam berapa?"
   },
   {
    "id": "165",
    "h": "请",
    "p": "qǐng",
-   "m": "silakan, tolong; mengundang, mentraktir"
+   "m": "silakan, tolong; mengundang, mentraktir",
+   "ex": "请坐！ Qǐng zuò! — Silakan duduk!"
   },
   {
    "id": "167",
    "h": "去",
    "p": "qù",
-   "m": "pergi"
+   "m": "pergi",
+   "ex": "我明天去北京。 Wǒ míngtiān qù Běijīng. — Besok aku pergi ke Beijing."
   },
   {
    "id": "194",
    "h": "睡",
    "p": "shuì",
-   "m": "tidur"
+   "m": "tidur",
+   "ex": "昨天我睡得很晚。 Zuótiān wǒ shuì de hěn wǎn. — Kemarin aku tidur larut sekali."
   },
   {
    "id": "195",
    "h": "睡觉",
    "p": "shuìjiào",
-   "m": "tidur"
+   "m": "tidur",
+   "ex": "我十一点睡觉。 Wǒ shíyī diǎn shuìjiào. — Aku tidur jam sebelas."
   },
   {
    "id": "209",
    "h": "听",
    "p": "tīng",
-   "m": "mendengar, mendengarkan"
+   "m": "mendengar, mendengarkan",
+   "ex": "我喜欢听中国歌。 Wǒ xǐhuan tīng Zhōngguó gē. — Aku suka mendengarkan lagu Tiongkok."
   },
   {
    "id": "210",
    "h": "听见",
    "p": "tīngjiàn",
-   "m": "mendengar, terdengar"
+   "m": "mendengar, terdengar",
+   "ex": "你听见了吗？ Nǐ tīngjiàn le ma? — Kamu dengar tidak?"
   },
   {
    "id": "246",
    "h": "休息",
    "p": "xiūxi",
-   "m": "istirahat"
+   "m": "istirahat",
+   "ex": "我累了，想休息一下。 Wǒ lèi le, xiǎng xiūxi yíxià. — Aku capek, mau istirahat sebentar."
   },
   {
    "id": "278",
    "h": "找",
    "p": "zhǎo",
-   "m": "mencari"
+   "m": "mencari",
+   "ex": "我在找我的手机。 Wǒ zài zhǎo wǒ de shǒujī. — Aku sedang mencari HP-ku."
   },
   {
    "id": "299",
    "h": "做",
    "p": "zuò",
-   "m": "membuat, melakukan"
+   "m": "membuat, melakukan",
+   "ex": "你在做什么？ Nǐ zài zuò shénme? — Kamu sedang apa?"
   }
  ]
 }

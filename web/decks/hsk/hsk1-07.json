@@ -2,151 +2,175 @@
  "id": "hsk1-07",
  "title": "HSK 1 · Bab 7: Angka, Ukuran & Kata Satuan",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2",
    "h": "八",
    "p": "bā",
-   "m": "delapan"
+   "m": "delapan",
+   "ex": "我家有八口人。 Wǒ jiā yǒu bā kǒu rén. — Keluargaku ada delapan orang."
   },
   {
    "id": "6",
    "h": "百",
    "p": "bǎi",
-   "m": "seratus"
+   "m": "seratus",
+   "ex": "这本书一百块。 Zhè běn shū yìbǎi kuài. — Buku ini seratus yuan."
   },
   {
    "id": "7",
    "h": "半",
    "p": "bàn",
-   "m": "setengah, separuh"
+   "m": "setengah, separuh",
+   "ex": "现在三点半。 Xiànzài sān diǎn bàn. — Sekarang jam setengah empat."
   },
   {
    "id": "10",
    "h": "本",
    "p": "běn",
-   "m": "(kata satuan untuk buku)"
+   "m": "(kata satuan untuk buku)",
+   "ex": "我买了三本书。 Wǒ mǎile sān běn shū. — Aku membeli tiga buku."
   },
   {
    "id": "49",
    "h": "二",
    "p": "èr",
-   "m": "dua"
+   "m": "dua",
+   "ex": "我的生日是二月二号。 Wǒ de shēngrì shì èr yuè èr hào. — Ulang tahunku tanggal 2 Februari."
   },
   {
    "id": "60",
    "h": "个",
    "p": "gè",
-   "m": "(kata satuan umum: buah, orang)"
+   "m": "(kata satuan umum: buah, orang)",
+   "ex": "我有两个妹妹。 Wǒ yǒu liǎng ge mèimei. — Aku punya dua adik perempuan."
   },
   {
    "id": "89",
    "h": "件",
    "p": "jiàn",
-   "m": "(kata satuan untuk baju, urusan, barang)"
+   "m": "(kata satuan untuk baju, urusan, barang)",
+   "ex": "我买了一件衣服。 Wǒ mǎile yí jiàn yīfu. — Aku membeli sepotong baju."
   },
   {
    "id": "95",
    "h": "九",
    "p": "jiǔ",
-   "m": "sembilan"
+   "m": "sembilan",
+   "ex": "现在九点。 Xiànzài jiǔ diǎn. — Sekarang jam sembilan."
   },
   {
    "id": "111",
    "h": "两",
    "p": "liǎng",
-   "m": "dua (untuk jumlah)"
+   "m": "dua (untuk jumlah)",
+   "ex": "我要两杯茶。 Wǒ yào liǎng bēi chá. — Saya mau dua gelas teh."
   },
   {
    "id": "112",
    "h": "零",
    "p": "líng",
-   "m": "nol"
+   "m": "nol",
+   "ex": "这个房间是三零二号。 Zhège fángjiān shì sān líng èr hào. — Kamar ini nomor 302."
   },
   {
    "id": "113",
    "h": "六",
    "p": "liù",
-   "m": "enam"
+   "m": "enam",
+   "ex": "我每天六点起床。 Wǒ měi tiān liù diǎn qǐchuáng. — Aku bangun jam enam setiap hari."
   },
   {
    "id": "160",
    "h": "七",
    "p": "qī",
-   "m": "tujuh"
+   "m": "tujuh",
+   "ex": "一个星期有七天。 Yí ge xīngqī yǒu qī tiān. — Satu minggu ada tujuh hari."
   },
   {
    "id": "162",
    "h": "千",
    "p": "qiān",
-   "m": "seribu"
+   "m": "seribu",
+   "ex": "这个手机三千块。 Zhège shǒujī sānqiān kuài. — HP ini tiga ribu yuan."
   },
   {
    "id": "173",
    "h": "三",
    "p": "sān",
-   "m": "tiga"
+   "m": "tiga",
+   "ex": "我有三个朋友。 Wǒ yǒu sān ge péngyou. — Aku punya tiga teman."
   },
   {
    "id": "184",
    "h": "十",
    "p": "shí",
-   "m": "sepuluh"
+   "m": "sepuluh",
+   "ex": "我们班有十个人。 Wǒmen bān yǒu shí ge rén. — Kelas kami ada sepuluh orang."
   },
   {
    "id": "198",
    "h": "四",
    "p": "sì",
-   "m": "empat"
+   "m": "empat",
+   "ex": "我有四本汉语书。 Wǒ yǒu sì běn Hànyǔ shū. — Aku punya empat buku bahasa Mandarin."
   },
   {
    "id": "199",
    "h": "岁",
    "p": "suì",
-   "m": "tahun (umur)"
+   "m": "tahun (umur)",
+   "ex": "你今年多大？我二十岁。 Nǐ jīnnián duō dà? Wǒ èrshí suì. — Umurmu berapa tahun ini? Dua puluh tahun."
   },
   {
    "id": "223",
    "h": "五",
    "p": "wǔ",
-   "m": "lima"
+   "m": "lima",
+   "ex": "我五点下班。 Wǒ wǔ diǎn xiàbān. — Aku pulang kerja jam lima."
   },
   {
    "id": "239",
    "h": "些",
    "p": "xiē",
-   "m": "beberapa"
+   "m": "beberapa",
+   "ex": "我买了些水果。 Wǒ mǎile xiē shuǐguǒ. — Aku membeli sedikit buah."
   },
   {
    "id": "254",
    "h": "一",
    "p": "yī",
-   "m": "satu"
+   "m": "satu",
+   "ex": "我有一个哥哥。 Wǒ yǒu yí ge gēge. — Aku punya seorang kakak laki-laki."
   },
   {
    "id": "258",
    "h": "一半",
    "p": "yíbàn",
-   "m": "setengah, separuh"
+   "m": "setengah, separuh",
+   "ex": "我吃了一半。 Wǒ chīle yíbàn. — Aku sudah makan setengahnya."
   },
   {
    "id": "261",
    "h": "一点儿",
    "p": "yìdiǎnr",
-   "m": "sedikit"
+   "m": "sedikit",
+   "ex": "我会说一点儿汉语。 Wǒ huì shuō yìdiǎnr Hànyǔ. — Aku bisa berbahasa Mandarin sedikit."
   },
   {
    "id": "262",
    "h": "一些",
    "p": "yìxiē",
-   "m": "beberapa, sejumlah"
+   "m": "beberapa, sejumlah",
+   "ex": "我想买一些水果。 Wǒ xiǎng mǎi yìxiē shuǐguǒ. — Aku ingin membeli beberapa buah."
   },
   {
    "id": "287",
    "h": "只",
    "p": "zhī",
-   "m": "(kata satuan untuk hewan, salah satu dari sepasang)"
+   "m": "(kata satuan untuk hewan, salah satu dari sepasang)",
+   "ex": "桌子下有一只猫。 Zhuōzi xià yǒu yì zhī māo. — Di bawah meja ada seekor kucing."
   }
  ]
 }

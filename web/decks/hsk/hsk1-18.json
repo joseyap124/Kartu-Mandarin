@@ -2,199 +2,231 @@
  "id": "hsk1-18",
  "title": "HSK 1 · Bab 18: Kata Tugas (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "150",
    "h": "您",
    "p": "nín",
-   "m": "Anda (hormat)"
+   "m": "Anda (hormat)",
+   "ex": "您好，请坐。 Nín hǎo, qǐng zuò. — Halo, silakan duduk."
   },
   {
    "id": "181",
    "h": "谁",
    "p": "shéi/shuí",
-   "m": "siapa"
+   "m": "siapa",
+   "ex": "他是谁？ Tā shì shéi? — Dia siapa?"
   },
   {
    "id": "182",
    "h": "什么",
    "p": "shénme",
-   "m": "apa"
+   "m": "apa",
+   "ex": "你想吃什么？ Nǐ xiǎng chī shénme? — Kamu mau makan apa?"
   },
   {
    "id": "188",
    "h": "是",
    "p": "shì",
-   "m": "adalah"
+   "m": "adalah",
+   "ex": "我是学生。 Wǒ shì xuéshēng. — Aku seorang pelajar."
   },
   {
    "id": "200",
    "h": "他",
    "p": "tā",
-   "m": "dia (laki-laki)"
+   "m": "dia (laki-laki)",
+   "ex": "他是我哥哥。 Tā shì wǒ gēge. — Dia kakak laki-lakiku."
   },
   {
    "id": "201",
    "h": "它",
    "p": "tā",
-   "m": "ia (benda, hewan)"
+   "m": "ia (benda, hewan)",
+   "ex": "我家有一只猫，它很小。 Wǒ jiā yǒu yì zhī māo, tā hěn xiǎo. — Di rumahku ada seekor kucing, ia masih kecil."
   },
   {
    "id": "202",
    "h": "她",
    "p": "tā",
-   "m": "dia (perempuan)"
+   "m": "dia (perempuan)",
+   "ex": "她是我姐姐。 Tā shì wǒ jiějie. — Dia kakak perempuanku."
   },
   {
    "id": "203",
    "h": "他们",
    "p": "tāmen",
-   "m": "mereka"
+   "m": "mereka",
+   "ex": "他们都是我的同学。 Tāmen dōu shì wǒ de tóngxué. — Mereka semua teman sekelasku."
   },
   {
    "id": "204",
    "h": "它们",
    "p": "tāmen",
-   "m": "mereka (benda, hewan)"
+   "m": "mereka (benda, hewan)",
+   "ex": "我有两只狗，它们都很好玩儿。 Wǒ yǒu liǎng zhī gǒu, tāmen dōu hěn hǎowánr. — Aku punya dua anjing, keduanya lucu."
   },
   {
    "id": "205",
    "h": "她们",
    "p": "tāmen",
-   "m": "mereka (perempuan)"
+   "m": "mereka (perempuan)",
+   "ex": "她们是我的女同学。 Tāmen shì wǒ de nǚ tóngxué. — Mereka teman sekelasku yang perempuan."
   },
   {
    "id": "206",
    "h": "太",
    "p": "tài",
-   "m": "terlalu"
+   "m": "terlalu",
+   "ex": "这个太贵了！ Zhège tài guì le! — Yang ini terlalu mahal!"
   },
   {
    "id": "221",
    "h": "我",
    "p": "wǒ",
-   "m": "saya, aku"
+   "m": "saya, aku",
+   "ex": "我是印度尼西亚人。 Wǒ shì Yìndùníxīyà rén. — Aku orang Indonesia."
   },
   {
    "id": "222",
    "h": "我们",
    "p": "wǒmen",
-   "m": "kami, kita"
+   "m": "kami, kita",
+   "ex": "我们是好朋友。 Wǒmen shì hǎo péngyou. — Kita teman baik."
   },
   {
    "id": "252",
    "h": "要",
    "p": "yào",
-   "m": "mau, ingin; perlu"
+   "m": "mau, ingin; perlu",
+   "ex": "我要一杯水。 Wǒ yào yì bēi shuǐ. — Saya mau segelas air."
   },
   {
    "id": "253",
    "h": "也",
    "p": "yě",
-   "m": "juga"
+   "m": "juga",
+   "ex": "我也是学生。 Wǒ yě shì xuéshēng. — Aku juga pelajar."
   },
   {
    "id": "259",
    "h": "一下",
    "p": "yíxià",
-   "m": "sebentar, sejenak"
+   "m": "sebentar, sejenak",
+   "ex": "请等一下。 Qǐng děng yíxià. — Tolong tunggu sebentar."
   },
   {
    "id": "263",
    "h": "有",
    "p": "yǒu",
-   "m": "ada, punya"
+   "m": "ada, punya",
+   "ex": "我有一个妹妹。 Wǒ yǒu yí ge mèimei. — Aku punya seorang adik perempuan."
   },
   {
    "id": "264",
    "h": "有的",
    "p": "yǒude",
-   "m": "sebagian, ada yang"
+   "m": "sebagian, ada yang",
+   "ex": "有的人喜欢喝茶，有的人喜欢喝咖啡。 Yǒude rén xǐhuan hē chá, yǒude rén xǐhuan hē kāfēi. — Ada orang yang suka teh, ada yang suka kopi."
   },
   {
    "id": "265",
    "h": "有点儿",
    "p": "yǒudiǎnr",
-   "m": "agak, sedikit"
+   "m": "agak, sedikit",
+   "ex": "今天有点儿冷。 Jīntiān yǒudiǎnr lěng. — Hari ini agak dingin."
   },
   {
    "id": "266",
    "h": "有些",
    "p": "yǒuxiē",
-   "m": "sebagian, beberapa"
+   "m": "sebagian, beberapa",
+   "ex": "有些菜我不喜欢吃。 Yǒuxiē cài wǒ bù xǐhuan chī. — Ada beberapa masakan yang tidak kusukai."
   },
   {
    "id": "270",
    "h": "再",
    "p": "zài",
-   "m": "lagi, kembali"
+   "m": "lagi, kembali",
+   "ex": "请再说一次。 Qǐng zài shuō yí cì. — Tolong ulangi sekali lagi."
   },
   {
    "id": "271",
    "h": "在",
    "p": "zài",
-   "m": "berada di; sedang"
+   "m": "berada di; sedang",
+   "ex": "我在家。 Wǒ zài jiā. — Aku di rumah."
   },
   {
    "id": "276",
    "h": "怎么",
    "p": "zěnme",
-   "m": "bagaimana, kenapa"
+   "m": "bagaimana, kenapa",
+   "ex": "这个字怎么写？ Zhège zì zěnme xiě? — Huruf ini ditulis bagaimana?"
   },
   {
    "id": "277",
    "h": "怎么样",
    "p": "zěnmeyàng",
-   "m": "bagaimana"
+   "m": "bagaimana",
+   "ex": "你觉得这个电影怎么样？ Nǐ juéde zhège diànyǐng zěnmeyàng? — Menurutmu film ini bagaimana?"
   },
   {
    "id": "279",
    "h": "这",
    "p": "zhè",
-   "m": "ini"
+   "m": "ini",
+   "ex": "这是什么？ Zhè shì shénme? — Ini apa?"
   },
   {
    "id": "280",
    "h": "这边",
    "p": "zhèbiān",
-   "m": "sebelah sini"
+   "m": "sebelah sini",
+   "ex": "请到这边来。 Qǐng dào zhèbiān lái. — Silakan ke sebelah sini."
   },
   {
    "id": "281",
    "h": "这个",
    "p": "zhège",
-   "m": "yang ini"
+   "m": "yang ini",
+   "ex": "我要这个。 Wǒ yào zhège. — Saya mau yang ini."
   },
   {
    "id": "282",
    "h": "这里",
    "p": "zhèlǐ",
-   "m": "di sini"
+   "m": "di sini",
+   "ex": "这里的菜很好吃。 Zhèlǐ de cài hěn hǎochī. — Masakan di sini enak."
   },
   {
    "id": "283",
    "h": "这儿",
    "p": "zhèr",
-   "m": "di sini"
+   "m": "di sini",
+   "ex": "你的书在这儿。 Nǐ de shū zài zhèr. — Bukumu ada di sini."
   },
   {
    "id": "284",
    "h": "这些",
    "p": "zhèxiē",
-   "m": "ini semua, hal-hal ini"
+   "m": "ini semua, hal-hal ini",
+   "ex": "这些都是我的书。 Zhèxiē dōu shì wǒ de shū. — Ini semua bukuku."
   },
   {
    "id": "285",
    "h": "真",
    "p": "zhēn",
-   "m": "sungguh, benar-benar"
+   "m": "sungguh, benar-benar",
+   "ex": "今天真热！ Jīntiān zhēn rè! — Hari ini panas sekali!"
   },
   {
    "id": "286",
    "h": "正在",
    "p": "zhèngzài",
-   "m": "sedang"
+   "m": "sedang",
+   "ex": "我正在吃饭。 Wǒ zhèngzài chī fàn. — Aku sedang makan."
   }
  ]
 }

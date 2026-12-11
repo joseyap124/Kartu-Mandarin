@@ -2,79 +2,91 @@
  "id": "hsk1-16",
  "title": "HSK 1 · Bab 16: Kata Sifat & Keadaan",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "25",
    "h": "大",
    "p": "dà",
-   "m": "besar"
+   "m": "besar",
+   "ex": "这个房间很大。 Zhège fángjiān hěn dà. — Kamar ini sangat besar."
   },
   {
    "id": "44",
    "h": "对",
    "p": "duì",
-   "m": "benar, betul; kepada, terhadap"
+   "m": "benar, betul; kepada, terhadap",
+   "ex": "你说得对。 Nǐ shuō de duì. — Kata-katamu benar."
   },
   {
    "id": "46",
    "h": "多",
    "p": "duō",
-   "m": "banyak; lebih dari; berapa"
+   "m": "banyak; lebih dari; berapa",
+   "ex": "今天人很多。 Jīntiān rén hěn duō. — Hari ini orangnya banyak sekali."
   },
   {
    "id": "71",
    "h": "好",
    "p": "hǎo",
-   "m": "baik, bagus"
+   "m": "baik, bagus",
+   "ex": "我很好，谢谢。 Wǒ hěn hǎo, xièxie. — Aku baik, terima kasih."
   },
   {
    "id": "73",
    "h": "好看",
    "p": "hǎokàn",
-   "m": "bagus dilihat, cantik"
+   "m": "bagus dilihat, cantik",
+   "ex": "你的衣服很好看。 Nǐ de yīfu hěn hǎokàn. — Bajumu bagus."
   },
   {
    "id": "74",
    "h": "好听",
    "p": "hǎotīng",
-   "m": "enak didengar, merdu"
+   "m": "enak didengar, merdu",
+   "ex": "她唱歌很好听。 Tā chàng gē hěn hǎotīng. — Nyanyiannya merdu."
   },
   {
    "id": "75",
    "h": "好玩儿",
    "p": "hǎowánr",
-   "m": "seru, menyenangkan"
+   "m": "seru, menyenangkan",
+   "ex": "这个地方很好玩儿。 Zhège dìfang hěn hǎowánr. — Tempat ini seru."
   },
   {
    "id": "118",
    "h": "忙",
    "p": "máng",
-   "m": "sibuk"
+   "m": "sibuk",
+   "ex": "我今天很忙。 Wǒ jīntiān hěn máng. — Hari ini aku sangat sibuk."
   },
   {
    "id": "158",
    "h": "漂亮",
    "p": "piàoliang",
-   "m": "cantik, indah"
+   "m": "cantik, indah",
+   "ex": "你的女儿真漂亮！ Nǐ de nǚ’ér zhēn piàoliang! — Putrimu cantik sekali!"
   },
   {
    "id": "180",
    "h": "少",
    "p": "shǎo",
-   "m": "sedikit; kurang"
+   "m": "sedikit; kurang",
+   "ex": "今天来的人很少。 Jīntiān lái de rén hěn shǎo. — Hari ini yang datang sedikit."
   },
   {
    "id": "234",
    "h": "小",
    "p": "xiǎo",
-   "m": "kecil"
+   "m": "kecil",
+   "ex": "我的房间很小。 Wǒ de fángjiān hěn xiǎo. — Kamarku kecil."
   },
   {
    "id": "242",
    "h": "新",
    "p": "xīn",
-   "m": "baru"
+   "m": "baru",
+   "ex": "这是我的新电脑。 Zhè shì wǒ de xīn diànnǎo. — Ini komputer baruku."
   }
  ]
 }

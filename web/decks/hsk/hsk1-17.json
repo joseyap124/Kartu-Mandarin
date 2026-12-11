@@ -2,205 +2,238 @@
  "id": "hsk1-17",
  "title": "HSK 1 · Bab 17: Kata Tugas (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4",
    "h": "吧",
    "p": "ba",
-   "m": "(partikel ajakan/saran: ayo, ya, kan)"
+   "m": "(partikel ajakan/saran: ayo, ya, kan)",
+   "ex": "我们走吧。 Wǒmen zǒu ba. — Ayo kita pergi."
   },
   {
    "id": "13",
    "h": "不",
    "p": "bù",
-   "m": "tidak, bukan"
+   "m": "tidak, bukan",
+   "ex": "我不喝茶。 Wǒ bù hē chá. — Aku tidak minum teh."
   },
   {
    "id": "15",
    "h": "不要",
    "p": "búyào",
-   "m": "jangan"
+   "m": "jangan",
+   "ex": "不要在这里睡觉。 Búyào zài zhèlǐ shuìjiào. — Jangan tidur di sini."
   },
   {
    "id": "30",
    "h": "的",
    "p": "de",
-   "m": "(partikel kepemilikan: -nya, milik, yang)"
+   "m": "(partikel kepemilikan: -nya, milik, yang)",
+   "ex": "这是我的书。 Zhè shì wǒ de shū. — Ini bukuku."
   },
   {
    "id": "31",
    "h": "第",
    "p": "dì",
-   "m": "(awalan urutan: ke-)"
+   "m": "(awalan urutan: ke-)",
+   "ex": "这是我第一次来中国。 Zhè shì wǒ dì yī cì lái Zhōngguó. — Ini pertama kalinya aku datang ke Tiongkok."
   },
   {
    "id": "41",
    "h": "都",
    "p": "dōu",
-   "m": "semua, seluruhnya"
+   "m": "semua, seluruhnya",
+   "ex": "我们都是学生。 Wǒmen dōu shì xuéshēng. — Kami semua pelajar."
   },
   {
    "id": "47",
    "h": "多少",
    "p": "duōshao",
-   "m": "berapa, berapa banyak"
+   "m": "berapa, berapa banyak",
+   "ex": "这个多少钱？ Zhège duōshao qián? — Yang ini berapa harganya?"
   },
   {
    "id": "53",
    "h": "非常",
    "p": "fēicháng",
-   "m": "sangat, sekali"
+   "m": "sangat, sekali",
+   "ex": "我非常高兴。 Wǒ fēicháng gāoxìng. — Aku sangat senang."
   },
   {
    "id": "67",
    "h": "还",
    "p": "hái",
-   "m": "masih, lagi"
+   "m": "masih, lagi",
+   "ex": "他还在睡觉。 Tā hái zài shuìjiào. — Dia masih tidur."
   },
   {
    "id": "78",
    "h": "和",
    "p": "hé",
-   "m": "dan, dengan"
+   "m": "dan, dengan",
+   "ex": "我和他是同学。 Wǒ hé tā shì tóngxué. — Aku dan dia teman sekelas."
   },
   {
    "id": "79",
    "h": "很",
    "p": "hěn",
-   "m": "sangat"
+   "m": "sangat",
+   "ex": "今天天气很好。 Jīntiān tiānqì hěn hǎo. — Hari ini cuacanya bagus."
   },
   {
    "id": "82",
    "h": "会",
    "p": "huì",
-   "m": "bisa, dapat (karena terampil); akan"
+   "m": "bisa, dapat (karena terampil); akan",
+   "ex": "你会说汉语吗？ Nǐ huì shuō Hànyǔ ma? — Kamu bisa berbahasa Mandarin?"
   },
   {
    "id": "85",
    "h": "几",
    "p": "jǐ",
-   "m": "berapa (jumlah kecil); beberapa"
+   "m": "berapa (jumlah kecil); beberapa",
+   "ex": "你家有几口人？ Nǐ jiā yǒu jǐ kǒu rén? — Keluargamu ada berapa orang?"
   },
   {
    "id": "102",
    "h": "可以",
    "p": "kěyǐ",
-   "m": "boleh, bisa; lumayan"
+   "m": "boleh, bisa; lumayan",
+   "ex": "我可以坐这儿吗？ Wǒ kěyǐ zuò zhèr ma? — Boleh aku duduk di sini?"
   },
   {
    "id": "108",
    "h": "了",
    "p": "le",
-   "m": "(partikel: sudah, telah)"
+   "m": "(partikel: sudah, telah)",
+   "ex": "我吃饭了。 Wǒ chī fàn le. — Aku sudah makan."
   },
   {
    "id": "115",
    "h": "吗",
    "p": "ma",
-   "m": "(partikel tanya: apakah)"
+   "m": "(partikel tanya: apakah)",
+   "ex": "你是中国人吗？ Nǐ shì Zhōngguó rén ma? — Kamu orang Tiongkok?"
   },
   {
    "id": "122",
    "h": "没有",
    "p": "méiyǒu",
-   "m": "tidak ada, tidak punya; belum"
+   "m": "tidak ada, tidak punya; belum",
+   "ex": "我没有钱。 Wǒ méiyǒu qián. — Aku tidak punya uang."
   },
   {
    "id": "124",
    "h": "们",
    "p": "men",
-   "m": "(akhiran jamak untuk orang)"
+   "m": "(akhiran jamak untuk orang)",
+   "ex": "同学们，你们好！ Tóngxuémen, nǐmen hǎo! — Halo, teman-teman!"
   },
   {
    "id": "131",
    "h": "哪",
    "p": "nǎ",
-   "m": "yang mana"
+   "m": "yang mana",
+   "ex": "你是哪国人？ Nǐ shì nǎ guó rén? — Kamu dari negara mana?"
   },
   {
    "id": "132",
    "h": "哪个",
    "p": "nǎge",
-   "m": "yang mana (satu)"
+   "m": "yang mana (satu)",
+   "ex": "你要哪个？ Nǐ yào nǎge? — Kamu mau yang mana?"
   },
   {
    "id": "133",
    "h": "哪里",
    "p": "nǎlǐ",
-   "m": "di mana"
+   "m": "di mana",
+   "ex": "你家在哪里？ Nǐ jiā zài nǎlǐ? — Rumahmu di mana?"
   },
   {
    "id": "134",
    "h": "哪儿",
    "p": "nǎr",
-   "m": "di mana"
+   "m": "di mana",
+   "ex": "你去哪儿？ Nǐ qù nǎr? — Kamu mau ke mana?"
   },
   {
    "id": "135",
    "h": "哪些",
    "p": "nǎxiē",
-   "m": "yang mana saja"
+   "m": "yang mana saja",
+   "ex": "你喜欢哪些水果？ Nǐ xǐhuan nǎxiē shuǐguǒ? — Kamu suka buah apa saja?"
   },
   {
    "id": "136",
    "h": "那",
    "p": "nà",
-   "m": "itu"
+   "m": "itu",
+   "ex": "那是我的书。 Nà shì wǒ de shū. — Itu bukuku."
   },
   {
    "id": "137",
    "h": "那边",
    "p": "nàbiān",
-   "m": "sebelah sana"
+   "m": "sebelah sana",
+   "ex": "超市在那边。 Chāoshì zài nàbiān. — Supermarketnya di sebelah sana."
   },
   {
    "id": "138",
    "h": "那个",
    "p": "nàge",
-   "m": "yang itu"
+   "m": "yang itu",
+   "ex": "那个人是谁？ Nàge rén shì shéi? — Orang itu siapa?"
   },
   {
    "id": "139",
    "h": "那里",
    "p": "nàlǐ",
-   "m": "di sana, situ"
+   "m": "di sana, situ",
+   "ex": "我明天去那里。 Wǒ míngtiān qù nàlǐ. — Besok aku ke sana."
   },
   {
    "id": "140",
    "h": "那儿",
    "p": "nàr",
-   "m": "di sana, situ"
+   "m": "di sana, situ",
+   "ex": "你的手机在那儿。 Nǐ de shǒujī zài nàr. — HP-mu ada di sana."
   },
   {
    "id": "141",
    "h": "那些",
    "p": "nàxiē",
-   "m": "itu semua, hal-hal itu"
+   "m": "itu semua, hal-hal itu",
+   "ex": "那些书是老师的。 Nàxiē shū shì lǎoshī de. — Buku-buku itu milik guru."
   },
   {
    "id": "144",
    "h": "呢",
    "p": "ne",
-   "m": "(partikel tanya: bagaimana dengan…)"
+   "m": "(partikel tanya: bagaimana dengan…)",
+   "ex": "我很好，你呢？ Wǒ hěn hǎo, nǐ ne? — Aku baik, kamu bagaimana?"
   },
   {
    "id": "145",
    "h": "能",
    "p": "néng",
-   "m": "bisa, dapat, mampu"
+   "m": "bisa, dapat, mampu",
+   "ex": "你明天能来吗？ Nǐ míngtiān néng lái ma? — Besok kamu bisa datang?"
   },
   {
    "id": "146",
    "h": "你",
    "p": "nǐ",
-   "m": "kamu, Anda"
+   "m": "kamu, Anda",
+   "ex": "你是老师吗？ Nǐ shì lǎoshī ma? — Apakah kamu guru?"
   },
   {
    "id": "148",
    "h": "你们",
    "p": "nǐmen",
-   "m": "kalian"
+   "m": "kalian",
+   "ex": "你们是学生吗？ Nǐmen shì xuéshēng ma? — Apakah kalian pelajar?"
   }
  ]
 }

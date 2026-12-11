@@ -2,145 +2,168 @@
  "id": "hsk1-10",
  "title": "HSK 1 · Bab 10: Sekolah & Bahasa",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "27",
    "h": "大学",
    "p": "dàxué",
-   "m": "universitas"
+   "m": "universitas",
+   "ex": "我哥哥在大学学习汉语。 Wǒ gēge zài dàxué xuéxí Hànyǔ. — Kakakku belajar bahasa Mandarin di universitas."
   },
   {
    "id": "28",
    "h": "大学生",
    "p": "dàxuéshēng",
-   "m": "mahasiswa"
+   "m": "mahasiswa",
+   "ex": "她是大学生。 Tā shì dàxuéshēng. — Dia seorang mahasiswi."
   },
   {
    "id": "42",
    "h": "读",
    "p": "dú",
-   "m": "membaca (bersuara), belajar"
+   "m": "membaca (bersuara), belajar",
+   "ex": "请读一下这个字。 Qǐng dú yíxià zhège zì. — Tolong baca huruf ini."
   },
   {
    "id": "43",
    "h": "读书",
    "p": "dúshū",
-   "m": "membaca buku, bersekolah"
+   "m": "membaca buku, bersekolah",
+   "ex": "他在北京读书。 Tā zài Běijīng dúshū. — Dia bersekolah di Beijing."
   },
   {
    "id": "69",
    "h": "汉语",
    "p": "Hànyǔ",
-   "m": "bahasa Mandarin"
+   "m": "bahasa Mandarin",
+   "ex": "我在学习汉语。 Wǒ zài xuéxí Hànyǔ. — Aku sedang belajar bahasa Mandarin."
   },
   {
    "id": "70",
    "h": "汉字",
    "p": "Hànzì",
-   "m": "aksara Han, hanzi"
+   "m": "aksara Han, hanzi",
+   "ex": "这个汉字怎么读？ Zhège Hànzì zěnme dú? — Hanzi ini dibaca bagaimana?"
   },
   {
    "id": "103",
    "h": "课",
    "p": "kè",
-   "m": "pelajaran, kelas"
+   "m": "pelajaran, kelas",
+   "ex": "今天下午我们有汉语课。 Jīntiān xiàwǔ wǒmen yǒu Hànyǔ kè. — Sore ini kami ada pelajaran bahasa Mandarin."
   },
   {
    "id": "107",
    "h": "老师",
    "p": "lǎoshī",
-   "m": "guru"
+   "m": "guru",
+   "ex": "王老师是我的汉语老师。 Wáng lǎoshī shì wǒ de Hànyǔ lǎoshī. — Guru Wang adalah guru bahasa Mandarinku."
   },
   {
    "id": "177",
    "h": "上课",
    "p": "shàngkè",
-   "m": "masuk kelas, mengikuti pelajaran"
+   "m": "masuk kelas, mengikuti pelajaran",
+   "ex": "我们九点上课。 Wǒmen jiǔ diǎn shàngkè. — Kelas kami mulai jam sembilan."
   },
   {
    "id": "179",
    "h": "上学",
    "p": "shàngxué",
-   "m": "bersekolah, pergi ke sekolah"
+   "m": "bersekolah, pergi ke sekolah",
+   "ex": "我弟弟明年上学。 Wǒ dìdi míngnián shàngxué. — Adik laki-lakiku mulai sekolah tahun depan."
   },
   {
    "id": "190",
    "h": "书",
    "p": "shū",
-   "m": "buku"
+   "m": "buku",
+   "ex": "这是我的汉语书。 Zhè shì wǒ de Hànyǔ shū. — Ini buku bahasa Mandarinku."
   },
   {
    "id": "229",
    "h": "下课",
    "p": "xiàkè",
-   "m": "selesai kelas"
+   "m": "selesai kelas",
+   "ex": "下课以后我们去吃饭。 Xiàkè yǐhòu wǒmen qù chī fàn. — Sesudah kelas kita pergi makan."
   },
   {
    "id": "237",
    "h": "小学",
    "p": "xiǎoxué",
-   "m": "sekolah dasar, SD"
+   "m": "sekolah dasar, SD",
+   "ex": "我弟弟在小学读书。 Wǒ dìdi zài xiǎoxué dúshū. — Adik laki-lakiku sekolah di SD."
   },
   {
    "id": "238",
    "h": "小学生",
    "p": "xiǎoxuéshēng",
-   "m": "murid SD"
+   "m": "murid SD",
+   "ex": "她是小学生，今年八岁。 Tā shì xiǎoxuéshēng, jīnnián bā suì. — Dia murid SD, tahun ini umurnya delapan tahun."
   },
   {
    "id": "240",
    "h": "写",
    "p": "xiě",
-   "m": "menulis"
+   "m": "menulis",
+   "ex": "请写你的名字。 Qǐng xiě nǐ de míngzi. — Silakan tulis namamu."
   },
   {
    "id": "247",
    "h": "学",
    "p": "xué",
-   "m": "belajar"
+   "m": "belajar",
+   "ex": "我在学中文。 Wǒ zài xué Zhōngwén. — Aku sedang belajar bahasa Mandarin."
   },
   {
    "id": "248",
    "h": "学生",
    "p": "xuéshēng",
-   "m": "murid, pelajar"
+   "m": "murid, pelajar",
+   "ex": "他是我的学生。 Tā shì wǒ de xuéshēng. — Dia muridku."
   },
   {
    "id": "249",
    "h": "学习",
    "p": "xuéxí",
-   "m": "belajar"
+   "m": "belajar",
+   "ex": "我们一起学习吧。 Wǒmen yìqǐ xuéxí ba. — Ayo kita belajar bersama."
   },
   {
    "id": "250",
    "h": "学校",
    "p": "xuéxiào",
-   "m": "sekolah"
+   "m": "sekolah",
+   "ex": "我们学校很大。 Wǒmen xuéxiào hěn dà. — Sekolah kami besar."
   },
   {
    "id": "290",
    "h": "中文",
    "p": "Zhōngwén",
-   "m": "bahasa Mandarin (tulisan)"
+   "m": "bahasa Mandarin (tulisan)",
+   "ex": "你会写中文吗？ Nǐ huì xiě Zhōngwén ma? — Kamu bisa menulis bahasa Mandarin?"
   },
   {
    "id": "292",
    "h": "中学",
    "p": "zhōngxué",
-   "m": "sekolah menengah"
+   "m": "sekolah menengah",
+   "ex": "我姐姐是中学老师。 Wǒ jiějie shì zhōngxué lǎoshī. — Kakak perempuanku guru sekolah menengah."
   },
   {
    "id": "293",
    "h": "中学生",
    "p": "zhōngxuéshēng",
-   "m": "siswa sekolah menengah"
+   "m": "siswa sekolah menengah",
+   "ex": "他是中学生，今年十五岁。 Tā shì zhōngxuéshēng, jīnnián shíwǔ suì. — Dia siswa SMP/SMA, tahun ini umurnya lima belas."
   },
   {
    "id": "296",
    "h": "字",
    "p": "zì",
-   "m": "huruf, aksara"
+   "m": "huruf, aksara",
+   "ex": "这个字我不认识。 Zhège zì wǒ bú rènshi. — Aku tidak tahu huruf ini."
   }
  ]
 }

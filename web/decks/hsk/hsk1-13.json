@@ -2,37 +2,42 @@
  "id": "hsk1-13",
  "title": "HSK 1 · Bab 13: Teknologi & Media",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "24",
    "h": "打电话",
    "p": "dǎ diànhuà",
-   "m": "menelepon"
+   "m": "menelepon",
+   "ex": "晚上我给你打电话。 Wǎnshang wǒ gěi nǐ dǎ diànhuà. — Nanti malam aku meneleponmu."
   },
   {
    "id": "35",
    "h": "电话",
    "p": "diànhuà",
-   "m": "telepon"
+   "m": "telepon",
+   "ex": "你的电话是多少？ Nǐ de diànhuà shì duōshao? — Nomor teleponmu berapa?"
   },
   {
    "id": "36",
    "h": "电脑",
    "p": "diànnǎo",
-   "m": "komputer"
+   "m": "komputer",
+   "ex": "我的电脑是新的。 Wǒ de diànnǎo shì xīn de. — Komputerku baru."
   },
   {
    "id": "37",
    "h": "电视",
    "p": "diànshì",
-   "m": "televisi, TV"
+   "m": "televisi, TV",
+   "ex": "晚上我们看电视。 Wǎnshang wǒmen kàn diànshì. — Malam hari kami menonton TV."
   },
   {
    "id": "189",
    "h": "手机",
    "p": "shǒujī",
-   "m": "ponsel, HP"
+   "m": "ponsel, HP",
+   "ex": "我的手机没电了。 Wǒ de shǒujī méi diàn le. — Baterai HP-ku habis."
   }
  ]
 }

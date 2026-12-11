@@ -2,55 +2,63 @@
  "id": "hsk1-05",
  "title": "HSK 1 · Bab 5: Rumah & Barang Sehari-hari",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "9",
    "h": "杯子",
    "p": "bēizi",
-   "m": "gelas, cangkir"
+   "m": "gelas, cangkir",
+   "ex": "这个杯子是我的。 Zhège bēizi shì wǒ de. — Gelas ini milikku."
   },
   {
    "id": "23",
    "h": "穿",
    "p": "chuān",
-   "m": "memakai (baju, sepatu)"
+   "m": "memakai (baju, sepatu)",
+   "ex": "今天很冷，多穿一点儿衣服。 Jīntiān hěn lěng, duō chuān yìdiǎnr yīfu. — Hari ini dingin, pakai baju lebih banyak."
   },
   {
    "id": "40",
    "h": "东西",
    "p": "dōngxi",
-   "m": "barang, benda"
+   "m": "barang, benda",
+   "ex": "你买什么东西？ Nǐ mǎi shénme dōngxi? — Kamu beli barang apa?"
   },
   {
    "id": "52",
    "h": "房间",
    "p": "fángjiān",
-   "m": "kamar, ruangan"
+   "m": "kamar, ruangan",
+   "ex": "我的房间不大。 Wǒ de fángjiān bú dà. — Kamarku tidak besar."
   },
   {
    "id": "255",
    "h": "衣服",
    "p": "yīfu",
-   "m": "baju, pakaian"
+   "m": "baju, pakaian",
+   "ex": "这件衣服很漂亮。 Zhè jiàn yīfu hěn piàoliang. — Baju ini cantik sekali."
   },
   {
    "id": "260",
    "h": "椅子",
    "p": "yǐzi",
-   "m": "kursi"
+   "m": "kursi",
+   "ex": "请坐在这把椅子上。 Qǐng zuò zài zhè bǎ yǐzi shang. — Silakan duduk di kursi ini."
   },
   {
    "id": "294",
    "h": "住",
    "p": "zhù",
-   "m": "tinggal, menginap"
+   "m": "tinggal, menginap",
+   "ex": "你住在哪儿？ Nǐ zhù zài nǎr? — Kamu tinggal di mana?"
   },
   {
    "id": "295",
    "h": "桌子",
    "p": "zhuōzi",
-   "m": "meja"
+   "m": "meja",
+   "ex": "桌子上有一杯茶。 Zhuōzi shang yǒu yì bēi chá. — Di atas meja ada segelas teh."
   }
  ]
 }

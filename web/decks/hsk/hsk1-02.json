@@ -2,145 +2,168 @@
  "id": "hsk1-02",
  "title": "HSK 1 · Bab 2: Orang & Keluarga",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3",
    "h": "爸爸",
    "p": "bàba",
-   "m": "ayah, bapak"
+   "m": "ayah, bapak",
+   "ex": "我爸爸是老师。 Wǒ bàba shì lǎoshī. — Ayahku seorang guru."
   },
   {
    "id": "26",
    "h": "大家",
    "p": "dàjiā",
-   "m": "semua orang, kalian semua"
+   "m": "semua orang, kalian semua",
+   "ex": "大家好！ Dàjiā hǎo! — Halo semuanya!"
   },
   {
    "id": "32",
    "h": "弟弟",
    "p": "dìdi",
-   "m": "adik laki-laki"
+   "m": "adik laki-laki",
+   "ex": "我弟弟八岁。 Wǒ dìdi bā suì. — Adik laki-lakiku berumur delapan tahun."
   },
   {
    "id": "48",
    "h": "儿子",
    "p": "érzi",
-   "m": "anak laki-laki, putra"
+   "m": "anak laki-laki, putra",
+   "ex": "他有一个儿子。 Tā yǒu yí ge érzi. — Dia punya satu anak laki-laki."
   },
   {
    "id": "59",
    "h": "哥哥",
    "p": "gēge",
-   "m": "kakak laki-laki"
+   "m": "kakak laki-laki",
+   "ex": "我哥哥在公司工作。 Wǒ gēge zài gōngsī gōngzuò. — Kakak laki-lakiku bekerja di perusahaan."
   },
   {
    "id": "68",
    "h": "孩子",
    "p": "háizi",
-   "m": "anak"
+   "m": "anak",
+   "ex": "孩子们在外边玩。 Háizimen zài wàibian wán. — Anak-anak bermain di luar."
   },
   {
    "id": "86",
    "h": "家",
    "p": "jiā",
-   "m": "rumah, keluarga; (kata satuan untuk toko, perusahaan)"
+   "m": "rumah, keluarga; (kata satuan untuk toko, perusahaan)",
+   "ex": "我家在学校旁边。 Wǒ jiā zài xuéxiào pángbiān. — Rumahku di samping sekolah."
   },
   {
    "id": "87",
    "h": "家人",
    "p": "jiārén",
-   "m": "anggota keluarga"
+   "m": "anggota keluarga",
+   "ex": "我很想我的家人。 Wǒ hěn xiǎng wǒ de jiārén. — Aku sangat rindu keluargaku."
   },
   {
    "id": "92",
    "h": "姐姐",
    "p": "jiějie",
-   "m": "kakak perempuan"
+   "m": "kakak perempuan",
+   "ex": "我姐姐是医生。 Wǒ jiějie shì yīshēng. — Kakak perempuanku seorang dokter."
   },
   {
    "id": "114",
    "h": "妈妈",
    "p": "māma",
-   "m": "ibu, mama"
+   "m": "ibu, mama",
+   "ex": "妈妈在做饭。 Māma zài zuò fàn. — Ibu sedang memasak."
   },
   {
    "id": "123",
    "h": "妹妹",
    "p": "mèimei",
-   "m": "adik perempuan"
+   "m": "adik perempuan",
+   "ex": "我妹妹是小学生。 Wǒ mèimei shì xiǎoxuéshēng. — Adik perempuanku murid SD."
   },
   {
    "id": "130",
    "h": "名字",
    "p": "míngzi",
-   "m": "nama"
+   "m": "nama",
+   "ex": "你的名字怎么写？ Nǐ de míngzi zěnme xiě? — Namamu ditulis bagaimana?"
   },
   {
    "id": "142",
    "h": "男",
    "p": "nán",
-   "m": "laki-laki, pria"
+   "m": "laki-laki, pria",
+   "ex": "我们班有十个男学生。 Wǒmen bān yǒu shí ge nán xuéshēng. — Di kelas kami ada sepuluh murid laki-laki."
   },
   {
    "id": "143",
    "h": "男朋友",
    "p": "nánpéngyou",
-   "m": "pacar (laki-laki)"
+   "m": "pacar (laki-laki)",
+   "ex": "她的男朋友是医生。 Tā de nánpéngyou shì yīshēng. — Pacarnya seorang dokter."
   },
   {
    "id": "152",
    "h": "女",
    "p": "nǚ",
-   "m": "perempuan, wanita"
+   "m": "perempuan, wanita",
+   "ex": "我们老师是女的。 Wǒmen lǎoshī shì nǚ de. — Guru kami perempuan."
   },
   {
    "id": "153",
    "h": "女儿",
    "p": "nǚ’ér",
-   "m": "anak perempuan, putri"
+   "m": "anak perempuan, putri",
+   "ex": "他们有一个女儿。 Tāmen yǒu yí ge nǚ’ér. — Mereka punya seorang anak perempuan."
   },
   {
    "id": "154",
    "h": "女朋友",
    "p": "nǚpéngyou",
-   "m": "pacar (perempuan)"
+   "m": "pacar (perempuan)",
+   "ex": "他有女朋友吗？ Tā yǒu nǚpéngyou ma? — Dia sudah punya pacar?"
   },
   {
    "id": "155",
    "h": "女士",
    "p": "nǚshì",
-   "m": "nyonya, ibu (sapaan hormat)"
+   "m": "nyonya, ibu (sapaan hormat)",
+   "ex": "女士们，先生们，你们好！ Nǚshìmen, xiānshengmen, nǐmen hǎo! — Bapak-bapak dan ibu-ibu, selamat datang!"
   },
   {
    "id": "156",
    "h": "朋友",
    "p": "péngyou",
-   "m": "teman"
+   "m": "teman",
+   "ex": "他是我的好朋友。 Tā shì wǒ de hǎo péngyou. — Dia sahabatku."
   },
   {
    "id": "170",
    "h": "人",
    "p": "rén",
-   "m": "orang, manusia"
+   "m": "orang, manusia",
+   "ex": "这里有很多人。 Zhèlǐ yǒu hěn duō rén. — Di sini banyak orang."
   },
   {
    "id": "211",
    "h": "同学",
    "p": "tóngxué",
-   "m": "teman sekelas"
+   "m": "teman sekelas",
+   "ex": "他是我的大学同学。 Tā shì wǒ de dàxué tóngxué. — Dia teman kuliahku."
   },
   {
    "id": "231",
    "h": "先生",
    "p": "xiānsheng",
-   "m": "tuan, bapak (sapaan)"
+   "m": "tuan, bapak (sapaan)",
+   "ex": "王先生，您好！ Wáng xiānsheng, nín hǎo! — Selamat siang, Pak Wang!"
   },
   {
    "id": "235",
    "h": "小朋友",
    "p": "xiǎopéngyǒu",
-   "m": "anak-anak"
+   "m": "anak-anak",
+   "ex": "小朋友，你几岁了？ Xiǎopéngyǒu, nǐ jǐ suì le? — Dik, umurmu berapa?"
   }
  ]
 }

@@ -2,43 +2,49 @@
  "id": "hsk1-09",
  "title": "HSK 1 · Bab 9: Transportasi & Perjalanan",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "20",
    "h": "车",
    "p": "chē",
-   "m": "mobil, kendaraan"
+   "m": "mobil, kendaraan",
+   "ex": "他的车很新。 Tā de chē hěn xīn. — Mobilnya masih baru."
   },
   {
    "id": "22",
    "h": "出租车",
    "p": "chūzūchē",
-   "m": "taksi"
+   "m": "taksi",
+   "ex": "我们坐出租车去吧。 Wǒmen zuò chūzūchē qù ba. — Ayo kita naik taksi ke sana."
   },
   {
    "id": "54",
    "h": "飞机",
    "p": "fēijī",
-   "m": "pesawat terbang"
+   "m": "pesawat terbang",
+   "ex": "我坐飞机去中国。 Wǒ zuò fēijī qù Zhōngguó. — Aku naik pesawat ke Tiongkok."
   },
   {
    "id": "83",
    "h": "火车",
    "p": "huǒchē",
-   "m": "kereta api"
+   "m": "kereta api",
+   "ex": "我们坐火车去上海。 Wǒmen zuò huǒchē qù Shànghǎi. — Kami naik kereta ke Shanghai."
   },
   {
    "id": "98",
    "h": "开车",
    "p": "kāichē",
-   "m": "menyetir mobil"
+   "m": "menyetir mobil",
+   "ex": "我爸爸每天开车上班。 Wǒ bàba měi tiān kāichē shàngbān. — Ayahku setiap hari menyetir ke kantor."
   },
   {
    "id": "298",
    "h": "坐",
    "p": "zuò",
-   "m": "duduk, naik (kendaraan)"
+   "m": "duduk, naik (kendaraan)",
+   "ex": "我坐出租车回家。 Wǒ zuò chūzūchē huí jiā. — Aku pulang naik taksi."
   }
  ]
 }

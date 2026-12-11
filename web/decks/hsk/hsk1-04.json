@@ -2,127 +2,147 @@
  "id": "hsk1-04",
  "title": "HSK 1 · Bab 4: Makanan & Minuman",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "8",
    "h": "包子",
    "p": "bāozi",
-   "m": "bakpao"
+   "m": "bakpao",
+   "ex": "我早上吃了两个包子。 Wǒ zǎoshang chīle liǎng ge bāozi. — Pagi tadi aku makan dua bakpao."
   },
   {
    "id": "16",
    "h": "菜",
    "p": "cài",
-   "m": "sayur, masakan, hidangan"
+   "m": "sayur, masakan, hidangan",
+   "ex": "妈妈做的菜很好吃。 Māma zuò de cài hěn hǎochī. — Masakan ibu sangat enak."
   },
   {
    "id": "17",
    "h": "茶",
    "p": "chá",
-   "m": "teh"
+   "m": "teh",
+   "ex": "你想喝茶吗？ Nǐ xiǎng hē chá ma? — Kamu mau minum teh?"
   },
   {
    "id": "21",
    "h": "吃",
    "p": "chī",
-   "m": "makan"
+   "m": "makan",
+   "ex": "你吃饭了吗？ Nǐ chī fàn le ma? — Kamu sudah makan?"
   },
   {
    "id": "50",
    "h": "饭",
    "p": "fàn",
-   "m": "nasi, makanan"
+   "m": "nasi, makanan",
+   "ex": "我们去吃饭吧。 Wǒmen qù chī fàn ba. — Ayo kita pergi makan."
   },
   {
    "id": "51",
    "h": "饭店",
    "p": "fàndiàn",
-   "m": "restoran, hotel"
+   "m": "restoran, hotel",
+   "ex": "这家饭店的菜很好吃。 Zhè jiā fàndiàn de cài hěn hǎochī. — Masakan restoran ini enak."
   },
   {
    "id": "72",
    "h": "好吃",
    "p": "hǎochī",
-   "m": "enak (makanan)"
+   "m": "enak (makanan)",
+   "ex": "包子很好吃。 Bāozi hěn hǎochī. — Bakpaonya enak."
   },
   {
    "id": "77",
    "h": "喝",
    "p": "hē",
-   "m": "minum"
+   "m": "minum",
+   "ex": "你想喝什么？ Nǐ xiǎng hē shénme? — Kamu mau minum apa?"
   },
   {
    "id": "84",
    "h": "鸡蛋",
    "p": "jīdàn",
-   "m": "telur ayam"
+   "m": "telur ayam",
+   "ex": "我早上吃了一个鸡蛋。 Wǒ zǎoshang chīle yí ge jīdàn. — Pagi tadi aku makan sebutir telur."
   },
   {
    "id": "90",
    "h": "饺子",
    "p": "jiǎozi",
-   "m": "jiaozi, pangsit rebus"
+   "m": "jiaozi, pangsit rebus",
+   "ex": "我很喜欢吃饺子。 Wǒ hěn xǐhuan chī jiǎozi. — Aku sangat suka makan jiaozi."
   },
   {
    "id": "125",
    "h": "米饭",
    "p": "mǐfàn",
-   "m": "nasi"
+   "m": "nasi",
+   "ex": "我想吃米饭。 Wǒ xiǎng chī mǐfàn. — Aku mau makan nasi."
   },
   {
    "id": "126",
    "h": "面包",
    "p": "miànbāo",
-   "m": "roti"
+   "m": "roti",
+   "ex": "我早上吃面包，喝牛奶。 Wǒ zǎoshang chī miànbāo, hē niúnǎi. — Pagi-pagi aku makan roti dan minum susu."
   },
   {
    "id": "127",
    "h": "面条儿",
    "p": "miàntiáor",
-   "m": "mi"
+   "m": "mi",
+   "ex": "我要一碗面条儿。 Wǒ yào yì wǎn miàntiáor. — Saya mau semangkuk mi."
   },
   {
    "id": "151",
    "h": "牛奶",
    "p": "niúnǎi",
-   "m": "susu sapi"
+   "m": "susu sapi",
+   "ex": "我每天喝牛奶。 Wǒ měi tiān hē niúnǎi. — Aku minum susu setiap hari."
   },
   {
    "id": "159",
    "h": "苹果",
    "p": "píngguǒ",
-   "m": "apel"
+   "m": "apel",
+   "ex": "我想吃苹果。 Wǒ xiǎng chī píngguǒ. — Aku mau makan apel."
   },
   {
    "id": "193",
    "h": "水果",
    "p": "shuǐguǒ",
-   "m": "buah-buahan"
+   "m": "buah-buahan",
+   "ex": "你喜欢吃什么水果？ Nǐ xǐhuan chī shénme shuǐguǒ? — Kamu suka buah apa?"
   },
   {
    "id": "216",
    "h": "晚饭",
    "p": "wǎnfàn",
-   "m": "makan malam"
+   "m": "makan malam",
+   "ex": "晚饭我们吃饺子。 Wǎnfàn wǒmen chī jiǎozi. — Makan malam kita jiaozi."
   },
   {
    "id": "224",
    "h": "午饭",
    "p": "wǔfàn",
-   "m": "makan siang"
+   "m": "makan siang",
+   "ex": "你午饭吃什么？ Nǐ wǔfàn chī shénme? — Makan siangmu apa?"
   },
   {
    "id": "274",
    "h": "早饭",
    "p": "zǎofàn",
-   "m": "sarapan"
+   "m": "sarapan",
+   "ex": "你吃早饭了吗？ Nǐ chī zǎofàn le ma? — Kamu sudah sarapan?"
   },
   {
    "id": "300",
    "h": "做饭",
    "p": "zuò fàn",
-   "m": "memasak"
+   "m": "memasak",
+   "ex": "我会做饭。 Wǒ huì zuò fàn. — Aku bisa memasak."
   }
  ]
 }

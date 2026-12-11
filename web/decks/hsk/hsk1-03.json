@@ -2,43 +2,49 @@
  "id": "hsk1-03",
  "title": "HSK 1 · Bab 3: Tubuh & Kesehatan",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "12",
    "h": "病",
    "p": "bìng",
-   "m": "penyakit, sakit"
+   "m": "penyakit, sakit",
+   "ex": "他的病好了。 Tā de bìng hǎo le. — Penyakitnya sudah sembuh."
   },
   {
    "id": "100",
    "h": "看病",
    "p": "kànbìng",
-   "m": "berobat, memeriksakan diri ke dokter"
+   "m": "berobat, memeriksakan diri ke dokter",
+   "ex": "我明天去医院看病。 Wǒ míngtiān qù yīyuàn kànbìng. — Besok aku ke rumah sakit untuk berobat."
   },
   {
    "id": "104",
    "h": "口",
    "p": "kǒu",
-   "m": "mulut; (kata satuan untuk anggota keluarga)"
+   "m": "mulut; (kata satuan untuk anggota keluarga)",
+   "ex": "我家有三口人。 Wǒ jiā yǒu sān kǒu rén. — Keluargaku ada tiga orang."
   },
   {
    "id": "183",
    "h": "生病",
    "p": "shēngbìng",
-   "m": "jatuh sakit"
+   "m": "jatuh sakit",
+   "ex": "他生病了，今天没来。 Tā shēngbìng le, jīntiān méi lái. — Dia sakit, hari ini tidak datang."
   },
   {
    "id": "256",
    "h": "医生",
    "p": "yīshēng",
-   "m": "dokter"
+   "m": "dokter",
+   "ex": "我妈妈是医生。 Wǒ māma shì yīshēng. — Ibuku seorang dokter."
   },
   {
    "id": "257",
    "h": "医院",
    "p": "yīyuàn",
-   "m": "rumah sakit"
+   "m": "rumah sakit",
+   "ex": "他在医院工作。 Tā zài yīyuàn gōngzuò. — Dia bekerja di rumah sakit."
   }
  ]
 }

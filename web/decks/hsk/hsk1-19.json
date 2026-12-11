@@ -2,79 +2,91 @@
  "id": "hsk1-19",
  "title": "HSK 1 · Bab 19: Kosakata Lain-lain",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
    "h": "爱",
    "p": "ài",
-   "m": "cinta, mencintai, suka"
+   "m": "cinta, mencintai, suka",
+   "ex": "我爱我的家。 Wǒ ài wǒ de jiā. — Aku cinta keluargaku."
   },
   {
    "id": "18",
    "h": "唱",
    "p": "chàng",
-   "m": "menyanyi"
+   "m": "menyanyi",
+   "ex": "她很喜欢唱歌。 Tā hěn xǐhuan chàng gē. — Dia sangat suka menyanyi."
   },
   {
    "id": "38",
    "h": "电影",
    "p": "diànyǐng",
-   "m": "film"
+   "m": "film",
+   "ex": "这个电影很好看。 Zhège diànyǐng hěn hǎokàn. — Film ini sangat bagus."
   },
   {
    "id": "57",
    "h": "高兴",
    "p": "gāoxìng",
-   "m": "senang, gembira"
+   "m": "senang, gembira",
+   "ex": "今天我很高兴。 Jīntiān wǒ hěn gāoxìng. — Hari ini aku sangat senang."
   },
   {
    "id": "58",
    "h": "歌",
    "p": "gē",
-   "m": "lagu"
+   "m": "lagu",
+   "ex": "这首歌很好听。 Zhè shǒu gē hěn hǎotīng. — Lagu ini enak didengar."
   },
   {
    "id": "62",
    "h": "公司",
    "p": "gōngsī",
-   "m": "perusahaan, kantor"
+   "m": "perusahaan, kantor",
+   "ex": "他在一家公司工作。 Tā zài yì jiā gōngsī gōngzuò. — Dia bekerja di sebuah perusahaan."
   },
   {
    "id": "63",
    "h": "工作",
    "p": "gōngzuò",
-   "m": "bekerja; pekerjaan"
+   "m": "bekerja; pekerjaan",
+   "ex": "你在哪儿工作？ Nǐ zài nǎr gōngzuò? — Kamu bekerja di mana?"
   },
   {
    "id": "176",
    "h": "上班",
    "p": "shàngbān",
-   "m": "berangkat kerja, masuk kerja"
+   "m": "berangkat kerja, masuk kerja",
+   "ex": "我爸爸八点上班。 Wǒ bàba bā diǎn shàngbān. — Ayahku masuk kerja jam delapan."
   },
   {
    "id": "187",
    "h": "事",
    "p": "shì",
-   "m": "urusan, hal, perkara"
+   "m": "urusan, hal, perkara",
+   "ex": "我有事，不能去。 Wǒ yǒu shì, bù néng qù. — Aku ada urusan, tidak bisa pergi."
   },
   {
    "id": "214",
    "h": "玩",
    "p": "wán",
-   "m": "bermain"
+   "m": "bermain",
+   "ex": "我们去公园玩吧。 Wǒmen qù gōngyuán wán ba. — Ayo kita main ke taman."
   },
   {
    "id": "225",
    "h": "喜欢",
    "p": "xǐhuan",
-   "m": "suka"
+   "m": "suka",
+   "ex": "我喜欢喝茶。 Wǒ xǐhuan hē chá. — Aku suka minum teh."
   },
   {
    "id": "228",
    "h": "下班",
    "p": "xiàbān",
-   "m": "pulang kerja"
+   "m": "pulang kerja",
+   "ex": "你几点下班？ Nǐ jǐ diǎn xiàbān? — Kamu pulang kerja jam berapa?"
   }
  ]
 }

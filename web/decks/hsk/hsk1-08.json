@@ -2,91 +2,105 @@
  "id": "hsk1-08",
  "title": "HSK 1 · Bab 8: Tempat & Arah",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "11",
    "h": "边",
    "p": "biān",
-   "m": "sisi, tepi; (akhiran arah: bagian)"
+   "m": "sisi, tepi; (akhiran arah: bagian)",
+   "ex": "学校在医院那边。 Xuéxiào zài yīyuàn nàbiān. — Sekolahnya ada di sebelah sana rumah sakit."
   },
   {
    "id": "34",
    "h": "店",
    "p": "diàn",
-   "m": "toko, kedai"
+   "m": "toko, kedai",
+   "ex": "这家店的东西很便宜。 Zhè jiā diàn de dōngxi hěn piányi. — Barang di toko ini murah."
   },
   {
    "id": "39",
    "h": "电影院",
    "p": "diànyǐngyuàn",
-   "m": "bioskop"
+   "m": "bioskop",
+   "ex": "我们去电影院看电影吧。 Wǒmen qù diànyǐngyuàn kàn diànyǐng ba. — Ayo kita nonton film di bioskop."
   },
   {
    "id": "66",
    "h": "国",
    "p": "guó",
-   "m": "negara"
+   "m": "negara",
+   "ex": "中国是一个大国。 Zhōngguó shì yí ge dà guó. — Tiongkok adalah negara besar."
   },
   {
    "id": "80",
    "h": "后",
    "p": "hòu",
-   "m": "belakang, setelah"
+   "m": "belakang, setelah",
+   "ex": "吃饭后我们去看电影。 Chī fàn hòu wǒmen qù kàn diànyǐng. — Setelah makan kita pergi nonton film."
   },
   {
    "id": "110",
    "h": "里",
    "p": "lǐ",
-   "m": "dalam, di dalam"
+   "m": "dalam, di dalam",
+   "ex": "书在桌子里。 Shū zài zhuōzi lǐ. — Bukunya ada di dalam meja."
   },
   {
    "id": "163",
    "h": "前",
    "p": "qián",
-   "m": "depan, sebelum"
+   "m": "depan, sebelum",
+   "ex": "学校前边有一家商店。 Xuéxiào qiánbian yǒu yì jiā shāngdiàn. — Di depan sekolah ada sebuah toko."
   },
   {
    "id": "174",
    "h": "商店",
    "p": "shāngdiàn",
-   "m": "toko"
+   "m": "toko",
+   "ex": "商店里有很多东西。 Shāngdiàn lǐ yǒu hěn duō dōngxi. — Di toko ada banyak barang."
   },
   {
    "id": "175",
    "h": "上",
    "p": "shàng",
-   "m": "atas; naik, pergi ke"
+   "m": "atas; naik, pergi ke",
+   "ex": "书在桌子上。 Shū zài zhuōzi shang. — Bukunya di atas meja."
   },
   {
    "id": "191",
    "h": "书店",
    "p": "shūdiàn",
-   "m": "toko buku"
+   "m": "toko buku",
+   "ex": "书店在超市旁边。 Shūdiàn zài chāoshì pángbiān. — Toko buku ada di samping supermarket."
   },
   {
    "id": "212",
    "h": "外",
    "p": "wài",
-   "m": "luar"
+   "m": "luar",
+   "ex": "他是外国人。 Tā shì wàiguó rén. — Dia orang asing."
   },
   {
    "id": "213",
    "h": "外边",
    "p": "wàibian",
-   "m": "luar, di luar"
+   "m": "luar, di luar",
+   "ex": "孩子们在外边玩儿。 Háizimen zài wàibian wánr. — Anak-anak bermain di luar."
   },
   {
    "id": "226",
    "h": "下",
    "p": "xià",
-   "m": "bawah; turun; (kata satuan untuk kali)"
+   "m": "bawah; turun; (kata satuan untuk kali)",
+   "ex": "书在桌子下。 Shū zài zhuōzi xià. — Bukunya di bawah meja."
   },
   {
    "id": "289",
    "h": "中国",
    "p": "Zhōngguó",
-   "m": "Tiongkok, China"
+   "m": "Tiongkok, China",
+   "ex": "我想去中国学习。 Wǒ xiǎng qù Zhōngguó xuéxí. — Aku ingin belajar di Tiongkok."
   }
  ]
 }

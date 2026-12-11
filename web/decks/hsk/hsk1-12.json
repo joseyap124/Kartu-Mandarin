@@ -2,61 +2,70 @@
  "id": "hsk1-12",
  "title": "HSK 1 · Bab 12: Alam, Cuaca & Hewan",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "64",
    "h": "狗",
    "p": "gǒu",
-   "m": "anjing"
+   "m": "anjing",
+   "ex": "我家有一只狗。 Wǒ jiā yǒu yì zhī gǒu. — Di rumahku ada seekor anjing."
   },
   {
    "id": "109",
    "h": "冷",
    "p": "lěng",
-   "m": "dingin"
+   "m": "dingin",
+   "ex": "今天太冷了。 Jīntiān tài lěng le. — Hari ini dingin sekali."
   },
   {
    "id": "119",
    "h": "猫",
    "p": "māo",
-   "m": "kucing"
+   "m": "kucing",
+   "ex": "我的猫很小。 Wǒ de māo hěn xiǎo. — Kucingku masih kecil."
   },
   {
    "id": "169",
    "h": "热",
    "p": "rè",
-   "m": "panas"
+   "m": "panas",
+   "ex": "今天太热了！ Jīntiān tài rè le! — Hari ini panas sekali!"
   },
   {
    "id": "192",
    "h": "水",
    "p": "shuǐ",
-   "m": "air"
+   "m": "air",
+   "ex": "我想喝水。 Wǒ xiǎng hē shuǐ. — Aku mau minum air."
   },
   {
    "id": "208",
    "h": "天气",
    "p": "tiānqì",
-   "m": "cuaca"
+   "m": "cuaca",
+   "ex": "明天天气怎么样？ Míngtiān tiānqì zěnmeyàng? — Bagaimana cuaca besok?"
   },
   {
    "id": "227",
    "h": "下雨",
    "p": "xià yǔ",
-   "m": "hujan, turun hujan"
+   "m": "hujan, turun hujan",
+   "ex": "外边下雨了。 Wàibian xià yǔ le. — Di luar hujan."
   },
   {
    "id": "251",
    "h": "雪",
    "p": "xuě",
-   "m": "salju"
+   "m": "salju",
+   "ex": "外边下雪了。 Wàibian xià xuě le. — Di luar turun salju."
   },
   {
    "id": "267",
    "h": "雨",
    "p": "yǔ",
-   "m": "hujan"
+   "m": "hujan",
+   "ex": "今天的雨很大。 Jīntiān de yǔ hěn dà. — Hujan hari ini deras sekali."
   }
  ]
 }
