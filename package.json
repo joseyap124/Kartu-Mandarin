@@ -1,0 +1,26 @@
+{
+  "name": "kartu-mandarin",
+  "version": "1.0.0",
+  "description": "Kartu Mandarin: flashcard Mandarin ala Quizlet/Knowt untuk Android dan web.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test \"test/*.test.js\"",
+    "build": "node scripts/build.js",
+    "android:sync": "npm run build && npx cap sync android",
+    "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug",
+    "test:e2e": "node --test \"e2e/*.e2e.js\""
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^8.0.2",
+    "@capacitor/android": "^8.5.2",
+    "@capacitor/core": "^8.5.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.5.2",
+    "playwright": "1.63.0"
+  }
+}

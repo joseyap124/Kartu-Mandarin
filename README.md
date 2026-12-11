@@ -1,0 +1,64 @@
+<p align="center"><img src="web/icons/icon-192.png" width="96" alt="Kartu Mandarin"></p>
+
+# Kartu Mandarin
+
+Aplikasi flashcard untuk belajar bahasa Mandarin, mirip **Quizlet** dan **Knowt**. Tersedia sebagai **APK Android** dan **aplikasi web/PWA**. Setiap hanzi ditulis di kotak latihan 田字格, dan pinyin serta hanzi diwarnai sesuai nadanya.
+
+## Fitur
+
+| Mode | Isi |
+|---|---|
+| **Kartu** | Kartu bolak-balik. Geser ke kanan untuk *Tahu* dan ke kiri untuk *Masih belajar*, lalu ulangi kartu yang belum. Bisa diacak, dan sisi depannya bisa hanzi atau arti. |
+| **Belajar** | Ronde berisi 7 kartu. Kartu baru muncul sebagai pilihan ganda. Setelah benar, kartu yang sama ditanyakan lagi dengan menulis pinyin. Ada tombol "Jawabanku benar" untuk menimpa penilaian. |
+| **Tes** | Soal campuran: pilihan ganda (hanzi → arti dan arti → hanzi), benar/salah, tulis pinyin, dan tulis arti. Hasilnya berupa nilai dan daftar kartu yang salah. |
+| **Cocokkan** | Pasangkan 6 hanzi dengan artinya secepat mungkin. Setiap salah pasang menambah 1 detik, dan rekor waktu disimpan per set. |
+| **Ulasan** | Pengulangan berjarak (SM-2 yang disederhanakan, seperti Anki atau ulasan Knowt). Tombolnya Lagi, Sulit, Baik, dan Mudah, masing-masing dengan jadwal berikutnya. Kartu yang jatuh tempo dari semua set bisa diulas sekaligus dari beranda. |
+
+Khusus Mandarin:
+
+- **Warna nada**: nada 1 merah, 2 oranye, 3 hijau, 4 biru, netral abu-abu, baik pada pinyin maupun hanzi.
+- **Pinyin dengan angka**: `ni3 hao3` otomatis menjadi `nǐ hǎo`, dan `lv4` atau `nu:3` menjadi `lǜ` atau `nǚ`.
+- **Jawaban pinyin fleksibel**: bisa ditulis dengan tanda nada atau angka, dengan atau tanpa spasi. Angka nada netral boleh dihilangkan. Perubahan nada 不 dan 一 (mis. `bù`/`bú`) diterima dua-duanya. Ada juga opsi untuk mengabaikan nada.
+- **Suara**: lafal zh-CN lewat text-to-speech HP. Di Android, kalau suara Mandarin belum ada, buka Setelan → Text-to-speech dan unduh bahasa Mandarin.
+- **Impor dari Quizlet/Knowt/Excel**: tempel satu kartu per baris dengan kolom dipisah Tab atau `|`, urutannya `hanzi | pinyin | arti | contoh`.
+- Bintangi kartu untuk dipelajari terpisah, hitung hari beruntun, gunakan mode gelap, dan simpan atau pulihkan cadangan (salin teks atau file `.json`).
+
+Ada dua set contoh untuk mulai: **HSK 1: kata dasar** (30 kata) dan **Angka dasar**.
+
+## Pasang di Android (APK)
+
+1. Buka halaman **[Releases](../../releases)** repo ini dari HP. Login GitHub dulu, karena repo ini private.
+2. Unduh file **`KartuMandarin-1.0.x.apk`** yang paling atas.
+3. Buka file tersebut. Kalau Android bertanya, izinkan **"Instal aplikasi tidak dikenal"**.
+
+Setiap kali `main` diperbarui, GitHub Actions otomatis membangun APK baru. APK itu bisa dipasang di atas versi lama tanpa kehilangan data. Aplikasi ini terpisah dari Grow, dengan ID `com.joseyap.kartumandarin`.
+
+> Data tersimpan di HP itu sendiri. Buat cadangan di **Pengaturan → Cadangan** sebelum ganti HP.
+
+## Web / PWA
+
+```bash
+npm install
+npm start          # http://localhost:5174
+```
+
+Untuk hosting, `npm run build` menghasilkan folder `dist/` yang bisa diunggah ke hosting statis mana pun (Netlify, Cloudflare Pages, GitHub Pages). Workflow `pages.yml` langsung menerbitkannya ke GitHub Pages kalau repo ini publik atau variabel `PAGES_ENABLED=true` sudah diatur.
+
+## Pengembangan
+
+| Perintah | Fungsi |
+|---|---|
+| `npm test` | Tes logika: pinyin, pengulangan berjarak, pemeriksa jawaban, impor |
+| `npm run test:e2e` | Tes di Chromium untuk semua mode belajar, editor, dan cadangan |
+| `npm run android:sync` | Build web lalu salin ke proyek Android |
+| `npm run android:apk` | APK debug (butuh Android SDK) |
+
+Struktur:
+
+- `web/lib/`: logika murni yang dites (`pinyin.js`, `srs.js`, `answer.js`, `decks.js`).
+- `web/app.js`: semua layar. Rutenya memakai hash, jadi tombol kembali Android berfungsi.
+- `android/`: proyek Capacitor 8 dengan plugin `@capacitor-community/text-to-speech`.
+
+APK ditandatangani dengan `android/app/kartu-sideload.keystore` yang sengaja di-commit supaya setiap build bisa dipasang di atas versi sebelumnya. Kunci ini **tidak rahasia**. Untuk Play Store, buat kunci sendiri lalu isi secret `KARTU_KEYSTORE_BASE64` dan `KARTU_KEYSTORE_PASSWORD`.
+
+Font antarmuka: Plus Jakarta Sans (SIL Open Font License, `web/fonts/OFL.txt`). Hanzi memakai font CJK bawaan perangkat.

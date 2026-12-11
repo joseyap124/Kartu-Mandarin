@@ -1,0 +1,73 @@
+name: Android APK
+
+# Builds the Kartu Mandarin APK. On pushes to main it is also published as a GitHub Release,
+# so it can be downloaded straight from the phone (Releases → KartuMandarin-<version>.apk).
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm ci
+      - run: npm test
+      - name: Build web app and copy it into the Android project
+        run: npm run android:sync
+      - name: Use the signing key from GitHub Secrets (if set)
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KARTU_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KARTU_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/kartu.keystore"
+            echo "KARTU_KEYSTORE_FILE=$RUNNER_TEMP/kartu.keystore" >> "$GITHUB_ENV"
+            echo "KARTU_KEYSTORE_PASSWORD=$KEYSTORE_PASSWORD" >> "$GITHUB_ENV"
+            echo "Signing with the keystore from GitHub Secrets."
+          else
+            echo "Signing with android/app/kartu-sideload.keystore (no KARTU_KEYSTORE_BASE64 secret)."
+          fi
+      - name: Build signed APK
+        working-directory: android
+        run: ./gradlew --no-daemon assembleRelease -PversionCode=${{ github.run_number }}
+      - name: Rename APK
+        run: |
+          mkdir -p out
+          cp android/app/build/outputs/apk/release/app-release.apk "out/KartuMandarin-1.0.${{ github.run_number }}.apk"
+          ls -l out
+      # A short-lived copy for testing a PR build; a full artifact quota must not fail the build.
+      - uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: KartuMandarin-1.0.${{ github.run_number }}
+          path: out/*.apk
+          if-no-files-found: error
+          retention-days: 7
+      - name: Publish release
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          printf '**Cara pasang:** unduh file .apk di bawah dari HP, lalu buka untuk memasang (izinkan "Instal aplikasi tidak dikenal" kalau diminta). Bisa dipasang di atas versi lama; data tetap aman.\n' > notes.md
+          gh release create "v1.0.${{ github.run_number }}" out/*.apk \
+            --title "Kartu Mandarin 1.0.${{ github.run_number }}" \
+            --notes-file notes.md \
+            --target "${{ github.sha }}"

@@ -1,0 +1,821 @@
+// Kartu Mandarin: the app shell. Screens are routed on the URL hash so Android's back button
+// and the browser's back button both step back one screen.
+import { numToMark, tonePieces, pinyinMatches, hanCount } from './lib/pinyin.js';
+import { schedule, nextInterval, reviewQueue, intervalLabel, isMastered, isNew, RATINGS } from './lib/srs.js';
+import { meaningMatches } from './lib/answer.js';
+import { makeCard, makeDeck, parseImport, exportText, readBackup, starterDecks } from './lib/decks.js';
+
+const KEY = 'kartu-mandarin.v1';
+const NATIVE = Boolean(window.Capacitor?.isNativePlatform?.());
+const Plugins = window.Capacitor?.Plugins ?? {};
+const app = document.getElementById('app');
+
+/* ---------- state ---------- */
+
+const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8 };
+let S = load();
+
+function load() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (raw && Array.isArray(raw.decks)) return { ...raw, set: { ...DEFAULT_SET, ...raw.set }, streak: raw.streak || { last: '', n: 0, best: 0 } };
+  } catch (e) { /* fall through to a first run */ }
+  return { decks: starterDecks(), set: { ...DEFAULT_SET }, streak: { last: '', n: 0, best: 0 } };
+}
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Penyimpanan penuh atau tidak tersedia. Buat cadangan di Pengaturan.'); }
+}
+save();
+
+const deckById = (id) => S.decks.find((d) => d.id === id);
+const pool = (d) => (d.onlyStar && d.cards.some((c) => c.star) ? d.cards.filter((c) => c.star) : d.cards);
+const allCards = () => S.decks.flatMap((d) => d.cards);
+
+function localDay(t = new Date()) {
+  return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
+}
+/** Called after any answer: keeps the daily streak. */
+function studied() {
+  const today = localDay();
+  const st = S.streak;
+  if (st.last === today) return;
+  const y = new Date(); y.setDate(y.getDate() - 1);
+  st.n = st.last === localDay(y) ? st.n + 1 : 1;
+  st.best = Math.max(st.best || 0, st.n);
+  st.last = today;
+}
+function streakNow() {
+  const y = new Date(); y.setDate(y.getDate() - 1);
+  return S.streak.last === localDay() || S.streak.last === localDay(y) ? S.streak.n : 0;
+}
+
+/* ---------- small helpers ---------- */
+
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const shuffle = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+const $ = (s, el = app) => el.querySelector(s);
+const $$ = (s, el = app) => [...el.querySelectorAll(s)];
+
+function py(p) {
+  return tonePieces(p, 'pinyin').map((x) => (x.tone ? `<span class="t${x.tone}">${esc(x.text)}</span>` : esc(x.text))).join('');
+}
+function hz(c) {
+  return tonePieces(c.h, 'hanzi', c.p).map((x) => (x.tone ? `<span class="t${x.tone}">${esc(x.text)}</span>` : esc(x.text))).join('');
+}
+/** The hanzi of a card in 田字格 practice squares, coloured by tone. */
+function grid(c) {
+  const pieces = tonePieces(c.h, 'hanzi', c.p);
+  const chars = pieces.length === 1 && [...pieces[0].text].length > 1 ? [...pieces[0].text].map((t) => ({ text: t, tone: 0 })) : pieces;
+  const n = chars.length;
+  if (n > 6 || hanCount(c.h) === 0) return `<div class="hz bigm">${hz(c)}</div>`;
+  return `<div class="tzgs ${n >= 4 ? 'many' : n === 3 ? 'n3' : ''}">${chars.map((x) => `<div class="tzg"><span class="${x.tone ? `t${x.tone}` : ''}">${esc(x.text)}</span></div>`).join('')}</div>`;
+}
+
+const ICONS = {
+  back: '<path d="M15 5l-7 7 7 7"/>',
+  gear: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>',
+  edit: '<path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/>',
+  sound: '<path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
+  star: '<path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  x: '<path d="M6 6l12 12M18 6L6 18"/>',
+  cards: '<rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>',
+  learn: '<path d="M3 8l9-4 9 4-9 4-9-4z"/><path d="M7 10v5c3 2 7 2 10 0v-5"/>',
+  test: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/>',
+  match: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
+  review: '<path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/><path d="M12 8v4l3 2"/>',
+  left: '<path d="M15 5l-7 7 7 7"/>',
+  right: '<path d="M9 5l7 7-7 7"/>',
+  shuffle: '<path d="M3 7h3c5 0 7 10 12 10h3M3 17h3c2 0 3.2-1.6 4.4-3.6M14 7.6C15 7.2 16.4 7 18 7h3"/><path d="M18 4l3 3-3 3M18 14l3 3-3 3"/>',
+};
+const icon = (n, fill = false) => `<svg viewBox="0 0 24 24" fill="${fill ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>`;
+
+function top(title, { back = '#', actions = '', big = false, extra = '' } = {}) {
+  return `<header class="top ${big ? 'big' : ''}"><div class="bar">
+    ${back ? `<a class="icon" href="${back}" aria-label="Kembali">${icon('back')}</a>` : ''}
+    <h1>${esc(title)}</h1>${actions}</div>${extra}</header>`;
+}
+
+let toastTimer;
+function toast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.hidden = true; }, 3200);
+}
+
+function ask(msg, yes = 'Hapus') {
+  const d = document.getElementById('dlg');
+  document.getElementById('dlg-msg').textContent = msg;
+  document.getElementById('dlg-yes').textContent = yes;
+  return new Promise((resolve) => {
+    if (!d.showModal) { resolve(true); return; }
+    d.returnValue = '';
+    d.addEventListener('close', () => resolve(d.returnValue === 'yes'), { once: true });
+    d.showModal();
+  });
+}
+
+/* ---------- speech ---------- */
+
+let warnedVoice = false;
+async function speak(text) {
+  if (!text) return;
+  const rate = S.set.rate || 0.8;
+  if (NATIVE && Plugins.TextToSpeech) {
+    try {
+      await Plugins.TextToSpeech.stop().catch(() => {});
+      await Plugins.TextToSpeech.speak({ text, lang: 'zh-CN', rate, pitch: 1, volume: 1, category: 'playback' });
+    } catch (e) {
+      if (!warnedVoice) toast('Suara Mandarin belum terpasang. Buka Setelan HP → Text-to-speech, lalu unduh bahasa Mandarin.');
+      warnedVoice = true;
+    }
+    return;
+  }
+  const synth = window.speechSynthesis;
+  if (!synth) { toast('Browser ini tidak bisa membacakan teks.'); return; }
+  synth.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'zh-CN';
+  u.rate = rate;
+  const voices = synth.getVoices();
+  const v = voices.find((x) => /^zh[-_]CN/i.test(x.lang)) || voices.find((x) => /^zh/i.test(x.lang));
+  if (v) u.voice = v;
+  else if (voices.length && !warnedVoice) { toast('Perangkat ini belum punya suara Mandarin; pelafalan mungkin tidak tepat.'); warnedVoice = true; }
+  synth.speak(u);
+}
+const sayBtn = (text, cls = 'icon plain') => `<button type="button" class="${cls}" data-say="${esc(text)}" aria-label="Dengarkan ${esc(text)}">${icon('sound')}</button>`;
+
+/* ---------- router ---------- */
+
+let cleanup = null;
+function route() {
+  if (cleanup) { cleanup(); cleanup = null; }
+  const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
+  const deck = id && id !== 'all' ? deckById(id) : null;
+  if (id && id !== 'all' && !deck && name !== 'new') { location.replace('#'); return; }
+  window.scrollTo(0, 0);
+  const views = { deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, review: reviewView, settings: settingsView };
+  (views[name] || homeView)(deck, id);
+}
+window.addEventListener('hashchange', route);
+
+app.addEventListener('click', (e) => {
+  const s = e.target.closest('[data-say]');
+  if (s) { e.preventDefault(); e.stopPropagation(); speak(s.dataset.say); }
+});
+
+/* ---------- home ---------- */
+
+function homeView() {
+  const cards = allCards();
+  const due = reviewQueue(cards, { newLimit: 0 }).length;
+  const fresh = Math.min(cards.filter(isNew).length, S.set.newLimit);
+  const mastered = cards.filter(isMastered).length;
+  const tiles = S.decks.map((d) => {
+    const n = d.cards.length;
+    const m = d.cards.filter(isMastered).length;
+    const learning = d.cards.filter((c) => !isMastered(c) && (c.lv > 0 || c.reps > 0)).length;
+    const dd = reviewQueue(d.cards, { newLimit: 0 }).length;
+    const first = d.cards[0];
+    return `<a class="tile" href="#deck/${esc(d.id)}">
+      <div class="tzg"><span class="${first ? `t${tonePieces(first.h, 'hanzi', first.p)[0]?.tone || 0}` : ''}">${esc(first ? [...first.h][0] : '字')}</span></div>
+      <div><h3>${esc(d.title)}${d.starter ? '<span class="tag">contoh</span>' : ''}${dd ? `<span class="tag due">${dd} diulang</span>` : ''}</h3>
+      <div class="meta">${n} kartu · ${m} dikuasai</div>
+      <div class="bar-p" aria-hidden="true"><i style="width:${n ? (m / n) * 100 : 0}%"></i><i style="width:${n ? (learning / n) * 100 : 0}%"></i></div></div></a>`;
+  }).join('');
+  app.innerHTML = `${top('Kartu Mandarin', {
+    back: '', big: true,
+    actions: `<a class="icon" href="#settings" aria-label="Pengaturan">${icon('gear')}</a>`,
+    extra: `<div class="today">
+      <div><b>${streakNow()}</b><span>hari beruntun</span></div>
+      <div><b>${due}</b><span>perlu diulang</span></div>
+      <div><b>${mastered}<small style="font-size:14px;opacity:.85">/${cards.length}</small></b><span>dikuasai</span></div></div>
+      ${due + fresh ? `<a class="btn review-cta" href="#review/all">Ulas sekarang: ${[due ? `${due} ulangan` : '', fresh ? `${fresh} kartu baru` : ''].filter(Boolean).join(' + ')}</a>` : ''}`,
+  })}
+  <div class="page">
+    ${S.decks.length ? `<div class="decks">${tiles}</div>` : `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Buat set pertamamu, atau tempel daftar kata dari Quizlet/Knowt.</p></div>`}
+  </div>
+  <a class="fab" href="#new">${icon('plus')} Set baru</a>`;
+}
+
+/* ---------- deck ---------- */
+
+function deckView(d) {
+  const n = d.cards.length;
+  const m = d.cards.filter(isMastered).length;
+  const learning = d.cards.filter((c) => !isMastered(c) && (c.lv > 0 || c.reps > 0)).length;
+  const due = reviewQueue(d.cards, { newLimit: S.set.newLimit }).length;
+  const stars = d.cards.filter((c) => c.star).length;
+  const mode = (href, ic, title, sub) => `<a class="mode" href="${href}">${icon(ic)}<span>${title}</span><small>${sub}</small></a>`;
+  app.innerHTML = `${top(d.title, { actions: `<a class="icon" href="#edit/${esc(d.id)}" aria-label="Ubah set">${icon('edit')}</a>` })}
+  <div class="page">
+    ${d.desc ? `<p class="muted" style="margin-bottom:12px">${esc(d.desc)}</p>` : ''}
+    ${n ? `<div class="modes">
+      ${mode(`#flash/${d.id}`, 'cards', 'Kartu', 'Balik dan pilah')}
+      ${mode(`#learn/${d.id}`, 'learn', 'Belajar', 'Pilihan ganda lalu tulis')}
+      ${mode(`#review/${d.id}`, 'review', 'Ulasan', due ? `${due} siap diulas` : 'Selesai untuk hari ini')}
+      ${mode(`#test/${d.id}`, 'test', 'Tes', 'Soal campuran + nilai')}
+      ${mode(`#match/${d.id}`, 'match', 'Cocokkan', d.best ? `Rekor ${(d.best / 1000).toFixed(1)} dtk` : 'Lawan waktu')}
+    </div>
+    ${stars ? `<label class="switch" style="margin-top:8px"><input type="checkbox" id="only-star" ${d.onlyStar ? 'checked' : ''}> Pelajari yang berbintang saja (${stars})</label>` : ''}
+    <div class="sec"><div class="stats3">
+      <div><b>${m}</b><span>dikuasai</span></div><div><b>${learning}</b><span>sedang dipelajari</span></div><div><b>${n - m - learning}</b><span>belum dipelajari</span></div>
+    </div></div>
+    <div class="sec"><h2>${n} kartu</h2><ul class="terms">${d.cards.map((c) => `<li data-id="${esc(c.id)}">
+      <div><span class="h">${hz(c)}</span><span class="p">${py(c.p)}</span><div class="m">${esc(c.m)}</div></div>
+      <div class="row">${sayBtn(c.h)}<button type="button" class="icon plain star" data-star aria-pressed="${c.star}" aria-label="Bintangi">${icon('star', c.star)}</button></div></li>`).join('')}</ul></div>
+    <div class="sec row">
+      <button type="button" class="btn" id="copy">Salin sebagai teks</button>
+      <button type="button" class="btn" id="reset">Atur ulang kemajuan</button>
+      <button type="button" class="btn ghost" id="del" style="color:var(--bad)">Hapus set</button>
+    </div>` : `<div class="empty"><div class="tzg"><span>空</span></div><p>Set ini masih kosong.</p><a class="btn primary" href="#edit/${esc(d.id)}">Tambah kartu</a></div>`}
+  </div>`;
+  $('#only-star')?.addEventListener('change', (e) => { d.onlyStar = e.target.checked; save(); });
+  $$('[data-star]').forEach((b) => b.addEventListener('click', () => {
+    const c = d.cards.find((x) => x.id === b.closest('li').dataset.id);
+    c.star = !c.star;
+    d.starter = false;
+    save();
+    deckView(d);
+  }));
+  $('#copy')?.addEventListener('click', () => copy(exportText(d), 'Disalin. Tempel di set lain, Quizlet, atau Knowt.'));
+  $('#reset')?.addEventListener('click', async () => {
+    if (!(await ask(`Atur ulang semua kemajuan di "${d.title}"? Kartunya tetap ada.`, 'Atur ulang'))) return;
+    d.cards.forEach((c) => Object.assign(c, { lv: 0, reps: 0, ivl: 0, ease: 2.5, due: 0, lapses: 0 }));
+    d.best = 0;
+    save();
+    deckView(d);
+  });
+  $('#del')?.addEventListener('click', async () => {
+    if (!(await ask(`Hapus set "${d.title}" beserta ${n} kartunya?`))) return;
+    S.decks = S.decks.filter((x) => x !== d);
+    save();
+    location.replace('#');
+  });
+}
+
+async function copy(text, done) {
+  try { await navigator.clipboard.writeText(text); toast(done); } catch (e) {
+    const t = document.createElement('textarea');
+    t.value = text; document.body.append(t); t.select();
+    const ok = document.execCommand?.('copy'); t.remove();
+    toast(ok ? done : 'Tidak bisa menyalin di perangkat ini.');
+  }
+}
+
+/* ---------- editor ---------- */
+
+function editView(d) {
+  const isNewDeck = !d;
+  const rows = d ? d.cards.map((c) => ({ ...c })) : [makeCard(), makeCard(), makeCard()];
+  const row = (c, i) => `<div class="erow" data-id="${esc(c.id)}">
+    <input type="text" class="hz-in" aria-label="Hanzi kartu ${i + 1}" placeholder="汉字" value="${esc(c.h)}" data-f="h" lang="zh">
+    <input type="text" aria-label="Pinyin kartu ${i + 1}" placeholder="pinyin (ni3 hao3)" value="${esc(c.p)}" data-f="p" autocapitalize="off" spellcheck="false">
+    <input type="text" class="m-in" aria-label="Arti kartu ${i + 1}" placeholder="arti" value="${esc(c.m)}" data-f="m">
+    <button type="button" class="icon plain" data-del aria-label="Hapus kartu ${i + 1}">${icon('x')}</button>
+    <input type="text" class="ex-in" aria-label="Contoh kalimat kartu ${i + 1}" placeholder="contoh kalimat (opsional)" value="${esc(c.ex)}" data-f="ex">
+  </div>`;
+  app.innerHTML = `${top(isNewDeck ? 'Set baru' : 'Ubah set', { back: isNewDeck ? '#' : `#deck/${d.id}`, actions: '<button type="button" class="btn primary" id="save" style="border-color:#fff">Simpan</button>' })}
+  <div class="page" style="display:flex;flex-direction:column;gap:14px">
+    <div class="field"><label for="title">Judul</label><input type="text" id="title" value="${esc(d?.title || '')}" placeholder="mis. HSK 2: kata kerja"></div>
+    <div class="field"><label for="desc">Keterangan</label><input type="text" id="desc" value="${esc(d?.desc || '')}" placeholder="opsional"></div>
+    <details ${isNewDeck ? 'open' : ''}><summary>Impor dari teks (Quizlet, Knowt, Excel)</summary>
+      <p class="help">Satu kartu per baris: <code>hanzi⇥pinyin⇥arti</code> dipisah Tab atau <code>|</code>. Nada boleh angka: <code>ni3 hao3</code> jadi <span class="t3">nǐ hǎo</span>. Dua kolom dibaca sebagai hanzi dan arti.</p>
+      <textarea id="bulk" placeholder="你好 | ni3 hao3 | halo&#10;谢谢 | xie4xie | terima kasih" lang="zh"></textarea>
+      <button type="button" class="btn" id="add-bulk" style="margin-top:8px">Tambahkan ke daftar</button>
+    </details>
+    <div><div class="row" style="justify-content:space-between"><h2 style="font-size:18px">Kartu</h2><span class="muted" id="cnt"></span></div>
+      <div id="rows"></div>
+      <button type="button" class="btn wide" id="add" style="margin-top:10px">${icon('plus')} Tambah kartu</button></div>
+  </div>`;
+  const box = $('#rows');
+  const draw = () => {
+    box.innerHTML = rows.map(row).join('');
+    $('#cnt').textContent = `${rows.filter((r) => r.h.trim()).length} kartu`;
+  };
+  draw();
+  box.addEventListener('input', (e) => {
+    const f = e.target.dataset.f;
+    if (!f) return;
+    rows.find((r) => r.id === e.target.closest('.erow').dataset.id)[f] = e.target.value;
+    $('#cnt').textContent = `${rows.filter((r) => r.h.trim()).length} kartu`;
+  });
+  box.addEventListener('focusout', (e) => {
+    if (e.target.dataset.f !== 'p') return;
+    const v = numToMark(e.target.value);
+    if (v !== e.target.value) { e.target.value = v; rows.find((r) => r.id === e.target.closest('.erow').dataset.id).p = v; }
+  });
+  box.addEventListener('click', (e) => {
+    if (!e.target.closest('[data-del]')) return;
+    const id = e.target.closest('.erow').dataset.id;
+    rows.splice(rows.findIndex((r) => r.id === id), 1);
+    draw();
+  });
+  $('#add').addEventListener('click', () => { rows.push(makeCard()); draw(); $$('.erow:last-child input')[0].focus(); });
+  $('#add-bulk').addEventListener('click', () => {
+    const { cards, skipped } = parseImport($('#bulk').value);
+    if (!cards.length) { toast('Tidak ada baris yang terbaca. Pisahkan kolom dengan Tab atau |.'); return; }
+    for (let i = rows.length - 1; i >= 0; i--) if (!rows[i].h.trim() && !rows[i].m.trim()) rows.splice(i, 1);
+    rows.push(...cards);
+    $('#bulk').value = '';
+    draw();
+    toast(`${cards.length} kartu ditambahkan${skipped.length ? `, ${skipped.length} baris dilewati` : ''}.`);
+  });
+  $('#save').addEventListener('click', () => {
+    const title = $('#title').value.trim();
+    const keep = rows.filter((r) => r.h.trim());
+    const missing = keep.filter((r) => !r.m.trim()).length;
+    if (!title) { toast('Beri judul dulu.'); $('#title').focus(); return; }
+    if (!keep.length) { toast('Tambahkan minimal satu kartu dengan hanzi.'); return; }
+    if (missing) { toast(`${missing} kartu belum punya arti.`); return; }
+    const cards = keep.map((r) => ({ ...r, h: r.h.trim(), p: numToMark(r.p.trim()), m: r.m.trim(), ex: (r.ex || '').trim() }));
+    let target = d;
+    if (target) Object.assign(target, { title, desc: $('#desc').value.trim(), cards, starter: false });
+    else { target = makeDeck(title, cards, { desc: $('#desc').value.trim() }); S.decks.unshift(target); }
+    save();
+    toast('Tersimpan.');
+    location.replace(`#deck/${target.id}`);
+  });
+}
+
+/* ---------- flashcards ---------- */
+
+function flashView(d) {
+  const st = { order: pool(d), i: 0, flip: false, known: new Set(), still: new Set(), shuffled: false };
+  const frontIsHanzi = () => S.set.front === 'h';
+  const draw = () => {
+    const n = st.order.length;
+    if (st.i >= n) return done();
+    const c = st.order[st.i];
+    const hanziSide = `${grid(c)}${S.set.showPy || !frontIsHanzi() ? `<div class="pyb">${py(c.p)}</div>` : ''}`;
+    const front = frontIsHanzi() ? hanziSide : `<div class="bigm">${esc(c.m)}</div>`;
+    const back = frontIsHanzi()
+      ? `<div class="pyb">${py(c.p)}</div><div class="mb">${esc(c.m)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`
+      : `${grid(c)}<div class="pyb">${py(c.p)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`;
+    $('#stage').innerHTML = `<div class="count"><span>${st.i + 1} / ${n}</span><span class="row"><span style="color:var(--bad)">${st.still.size} belum</span> · <span style="color:var(--ok)">${st.known.size} tahu</span></span></div>
+      <div class="progress"><i style="width:${(st.i / n) * 100}%"></i></div>
+      <div class="card-wrap" id="wrap"><div class="card ${st.flip ? 'flip' : ''}" id="card" role="button" tabindex="0" aria-label="Balik kartu">
+        <div class="face front">${sayBtn(c.h, 'icon plain say')}${front}<span class="hint">Ketuk untuk membalik</span></div>
+        <div class="face back">${sayBtn(c.h, 'icon plain say')}${back}</div></div></div>
+      <div class="sort"><button type="button" class="btn no" id="no">Masih belajar</button>
+        <div class="nav"><button type="button" class="icon plain" id="prev" aria-label="Sebelumnya" ${st.i ? '' : 'disabled'}>${icon('left')}</button><button type="button" class="icon plain" id="next" aria-label="Berikutnya">${icon('right')}</button></div>
+        <button type="button" class="btn yes" id="yes">Tahu</button></div>`;
+    const card = $('#card');
+    card.addEventListener('click', flip);
+    $('#no').addEventListener('click', () => mark(false));
+    $('#yes').addEventListener('click', () => mark(true));
+    $('#prev').addEventListener('click', () => { st.i = Math.max(0, st.i - 1); st.flip = false; draw(); });
+    $('#next').addEventListener('click', () => { st.i++; st.flip = false; draw(); });
+    swipe($('#wrap'), (dir) => mark(dir > 0));
+  };
+  const flip = () => { st.flip = !st.flip; $('#card').classList.toggle('flip', st.flip); };
+  const mark = (ok) => {
+    const c = st.order[st.i];
+    if (!c) return;
+    (ok ? st.known : st.still).add(c.id);
+    (ok ? st.still : st.known).delete(c.id);
+    studied(); save();
+    st.i++; st.flip = false; draw();
+  };
+  const done = () => {
+    const still = st.order.filter((c) => st.still.has(c.id));
+    $('#stage').innerHTML = `<div class="score"><b>${st.known.size}</b><div><h2>Putaran selesai</h2><p class="muted">${st.known.size} kartu sudah tahu, ${still.length} masih dipelajari.</p></div></div>
+      <div class="row">${still.length ? '<button type="button" class="btn primary" id="again-still">Ulangi yang belum</button>' : ''}
+      <button type="button" class="btn" id="again-all">Mulai dari awal</button><a class="btn" href="#learn/${esc(d.id)}">Lanjut ke Belajar</a></div>`;
+    $('#again-still')?.addEventListener('click', () => { Object.assign(st, { order: shuffle(still), i: 0, flip: false, known: new Set(), still: new Set() }); draw(); });
+    $('#again-all').addEventListener('click', () => { Object.assign(st, { order: st.shuffled ? shuffle(pool(d)) : pool(d), i: 0, flip: false, known: new Set(), still: new Set() }); draw(); });
+  };
+  app.innerHTML = `${top(d.title, { back: `#deck/${d.id}` })}<div class="page study">
+    <div class="tools"><button type="button" class="chip" id="shuf" aria-pressed="false">${icon('shuffle')} Acak</button>
+      <button type="button" class="chip" id="front" aria-pressed="${!frontIsHanzi()}">Depan: ${frontIsHanzi() ? 'hanzi' : 'arti'}</button>
+      <button type="button" class="chip" id="showpy" aria-pressed="${S.set.showPy}">Pinyin di depan</button></div>
+    <div class="study" id="stage"></div></div>`;
+  $('#shuf').addEventListener('click', (e) => {
+    st.shuffled = !st.shuffled;
+    e.currentTarget.setAttribute('aria-pressed', st.shuffled);
+    const rest = st.order.slice(st.i);
+    st.order = [...st.order.slice(0, st.i), ...(st.shuffled ? shuffle(rest) : pool(d).filter((c) => rest.includes(c)))];
+    st.flip = false; draw();
+  });
+  $('#front').addEventListener('click', (e) => { S.set.front = frontIsHanzi() ? 'm' : 'h'; save(); e.currentTarget.textContent = `Depan: ${frontIsHanzi() ? 'hanzi' : 'arti'}`; e.currentTarget.setAttribute('aria-pressed', !frontIsHanzi()); st.flip = false; draw(); });
+  $('#showpy').addEventListener('click', (e) => { S.set.showPy = !S.set.showPy; save(); e.currentTarget.setAttribute('aria-pressed', S.set.showPy); draw(); });
+  const keys = (e) => {
+    if (e.target.matches('input, textarea')) return;
+    if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (st.i < st.order.length) flip(); }
+    else if (e.key === 'ArrowRight') $('#next')?.click();
+    else if (e.key === 'ArrowLeft') $('#prev')?.click();
+    else if (e.key === '1') $('#no')?.click();
+    else if (e.key === '2') $('#yes')?.click();
+  };
+  document.addEventListener('keydown', keys);
+  cleanup = () => document.removeEventListener('keydown', keys);
+  draw();
+}
+
+function exHtml(ex) {
+  // "汉字。 Pinyin. Arti." – the hanzi part is set in the CJK face.
+  const m = String(ex).match(/^([\p{Script=Han}\p{P}\s]+?)\s+(.*)$/u);
+  return m && /\p{Script=Han}/u.test(m[1]) ? `<span class="hz">${esc(m[1])}</span><br>${esc(m[2])}` : esc(ex);
+}
+
+/** Swipe right = know, left = still learning; a short tap is left to the click handler. */
+function swipe(el, onSwipe) {
+  let x0 = null; let dx = 0;
+  el.addEventListener('pointerdown', (e) => { x0 = e.clientX; dx = 0; });
+  el.addEventListener('pointermove', (e) => {
+    if (x0 === null) return;
+    dx = e.clientX - x0;
+    if (Math.abs(dx) > 12) {
+      el.firstElementChild.style.transform = `translateX(${dx}px) rotate(${dx / 30}deg)${el.firstElementChild.classList.contains('flip') ? ' rotateY(180deg)' : ''}`;
+      el.classList.toggle('sw-r', dx > 70); el.classList.toggle('sw-l', dx < -70);
+    }
+  });
+  const end = () => {
+    if (x0 === null) return;
+    const moved = dx; x0 = null;
+    el.firstElementChild.style.transform = '';
+    el.classList.remove('sw-r', 'sw-l');
+    if (Math.abs(moved) > 90) onSwipe(moved);
+  };
+  el.addEventListener('pointerup', end);
+  el.addEventListener('pointercancel', end);
+  el.addEventListener('click', (e) => { if (Math.abs(dx) > 12) { e.stopPropagation(); dx = 0; } }, true);
+}
+
+/* ---------- learn (multiple choice, then write) ---------- */
+
+function options(c, cards, field) {
+  const others = shuffle(cards.filter((x) => x.id !== c.id && x[field] !== c[field]));
+  const seen = new Set([c[field]]);
+  const picks = [];
+  for (const o of others) { if (!seen.has(o[field])) { seen.add(o[field]); picks.push(o); } if (picks.length === 3) break; }
+  return shuffle([c, ...picks]);
+}
+
+function pinyinPad() {
+  return `<div class="pinyin-keys" aria-label="Huruf bernada">${['1', '2', '3', '4', 'ü'].map((k) => `<button type="button" data-key="${k}">${k === 'ü' ? 'ü' : `${k}<sup>${['ˉ', 'ˊ', 'ˇ', 'ˋ'][k - 1]}</sup>`}</button>`).join('')}</div>`;
+}
+function bindPad(input) {
+  $$('[data-key]').forEach((b) => b.addEventListener('click', () => {
+    input.value += b.dataset.key;
+    input.focus();
+  }));
+}
+
+function learnView(d) {
+  const cards = pool(d);
+  let round = []; let i = 0; let answered = false;
+  const counts = () => {
+    const m = cards.filter((c) => c.lv >= 2).length;
+    const l = cards.filter((c) => c.lv === 1).length;
+    return { m, l, n: cards.length - m - l };
+  };
+  const head = () => {
+    const k = counts();
+    return `<div class="progress"><i style="width:${(k.m / cards.length) * 100}%;background:var(--ok)"></i></div>
+      <div class="lvl"><span><b>${k.n}</b> belum</span>·<span><b>${k.l}</b> dikenali</span>·<span><b>${k.m}</b> dikuasai</span></div>`;
+  };
+  const next = () => {
+    if (i >= round.length) return newRound();
+    const c = round[i];
+    answered = false;
+    if (cards.length < 2) c.lv = Math.max(c.lv, 1);
+    if (c.lv === 0) mc(c); else written(c);
+  };
+  const newRound = (first = false) => {
+    const left = cards.filter((c) => c.lv < 2);
+    if (!left.length) return finished();
+    if (!first && round.length) {
+      $('#stage').innerHTML = `${head()}<div class="q"><h2>Ronde selesai</h2><ul class="terms">${round.map((c) => `<li><div><span class="h">${hz(c)}</span><span class="p">${py(c.p)}</span><div class="m">${esc(c.m)}</div></div><span class="${c.lv >= 2 ? 't3' : c.lv ? 't2' : 't1'}" style="font-weight:700;font-size:14px">${c.lv >= 2 ? 'Dikuasai' : c.lv ? 'Dikenali' : 'Ulangi'}</span></li>`).join('')}</ul>
+        <button type="button" class="btn primary" id="go">Lanjut</button></div>`;
+      round = [];
+      $('#go').addEventListener('click', () => newRound(true));
+      $('#go').focus();
+      return;
+    }
+    round = shuffle(left).slice(0, 7);
+    i = 0;
+    next();
+  };
+  const mc = (c) => {
+    const byMeaning = S.set.front === 'm';
+    const opts = options(c, d.cards, byMeaning ? 'h' : 'm');
+    $('#stage').innerHTML = `${head()}<div class="q">
+      <div class="prompt"><span class="label">${byMeaning ? 'Pilih hanzinya' : 'Pilih artinya'}</span>${byMeaning ? `<div class="bigm">${esc(c.m)}</div>` : `${grid(c)}${S.set.showPy ? `<div class="pyb" style="font-size:20px;font-weight:700">${py(c.p)}</div>` : ''}${sayBtn(c.h)}`}</div>
+      <div class="opts">${opts.map((o, k) => `<button type="button" class="opt" data-id="${esc(o.id)}"><kbd>${k + 1}</kbd>${byMeaning ? `<span class="hz">${hz(o)}</span>` : esc(o.m)}</button>`).join('')}</div>
+      <div id="fb"></div></div>`;
+    $$('.opt').forEach((b) => b.addEventListener('click', () => {
+      if (answered) return;
+      answered = true;
+      const ok = b.dataset.id === c.id;
+      $$('.opt').forEach((x) => { x.disabled = true; if (x.dataset.id === c.id) x.classList.add('right'); });
+      if (!ok) b.classList.add('wrong');
+      c.lv = ok ? 1 : 0;
+      if (ok) speak(c.h);
+      studied(); save();
+      feedback(ok, c);
+    }));
+  };
+  const written = (c) => {
+    $('#stage').innerHTML = `${head()}<div class="q">
+      <div class="prompt"><span class="label">Tulis pinyinnya</span>${grid(c)}<div class="muted" style="font-size:18px;font-weight:600">${esc(c.m)}</div>${sayBtn(c.h)}</div>
+      <form id="f" class="field" autocomplete="off"><label for="ans">Pinyin ${S.set.strict ? 'dengan nada (angka atau tanda)' : '(nada boleh diabaikan)'}</label>
+        <input type="text" id="ans" autocapitalize="off" spellcheck="false" placeholder="${S.set.strict ? 'mis. ni3 hao3' : 'mis. ni hao'}">
+        ${S.set.strict ? pinyinPad() : ''}
+        <div class="row"><button class="btn primary grow" id="check">Periksa</button><button type="button" class="btn ghost" id="idk">Tidak tahu</button></div></form>
+      <div id="fb"></div></div>`;
+    const input = $('#ans');
+    input.focus();
+    bindPad(input);
+    const grade = (val) => {
+      if (answered) return;
+      answered = true;
+      const ok = pinyinMatches(val, c.p, { strictTones: S.set.strict });
+      c.lv = ok ? 2 : 1;
+      speak(c.h);
+      studied(); save();
+      $('#f').hidden = true;
+      feedback(ok, c, val, !ok && val);
+    };
+    $('#f').addEventListener('submit', (e) => { e.preventDefault(); if (input.value.trim()) grade(input.value); });
+    $('#idk').addEventListener('click', () => grade(''));
+  };
+  const feedback = (ok, c, typed = '', canOverride = false) => {
+    $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? 'Benar!' : typed ? `Kurang tepat. Jawabanmu: ${esc(typed)}` : 'Belum tepat.'}
+      <span class="ans"><span class="hz" style="font-size:22px">${hz(c)}</span> ${py(c.p)}: ${esc(c.m)}</span></div>
+      <div class="row" style="margin-top:10px">${canOverride ? '<button type="button" class="btn ghost" id="over">Jawabanku benar</button>' : ''}<button type="button" class="btn primary grow" id="cont">Lanjut</button></div>`;
+    $('#over')?.addEventListener('click', () => { c.lv = 2; save(); i++; next(); });
+    $('#cont').addEventListener('click', () => { i++; next(); });
+    $('#cont').focus();
+  };
+  const finished = () => {
+    $('#stage').innerHTML = `${head()}<div class="score"><b>${cards.length}</b><div><h2>Semua kartu dikuasai</h2><p class="muted">Pertahankan dengan Ulasan berjarak: kartu muncul lagi tepat sebelum terlupa.</p></div></div>
+      <div class="row"><a class="btn primary" href="#review/${esc(d.id)}">Mulai Ulasan</a><button type="button" class="btn" id="restart">Belajar dari awal</button></div>`;
+    $('#restart').addEventListener('click', () => { cards.forEach((c) => { c.lv = 0; }); save(); round = []; newRound(true); });
+  };
+  app.innerHTML = `${top(`Belajar: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
+  const keys = (e) => {
+    if (e.target.matches('input, textarea')) return;
+    const n = Number(e.key);
+    if (n >= 1 && n <= 4) $$('.opt')[n - 1]?.click();
+  };
+  document.addEventListener('keydown', keys);
+  cleanup = () => document.removeEventListener('keydown', keys);
+  newRound(true);
+}
+
+/* ---------- test ---------- */
+
+function testView(d) {
+  const cards = pool(d);
+  const setup = () => {
+    app.innerHTML = `${top(`Tes: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study">
+      <form id="cfg" class="q">
+        <div class="field"><label for="nq">Jumlah soal (maks. ${cards.length})</label><input type="number" id="nq" min="1" max="${cards.length}" value="${Math.min(15, cards.length)}"></div>
+        <div class="field"><span class="lab">Jenis soal</span>
+          <label class="switch"><input type="checkbox" name="t" value="mc" checked> Pilihan ganda: hanzi → arti</label>
+          <label class="switch"><input type="checkbox" name="t" value="mcr" checked> Pilihan ganda: arti → hanzi</label>
+          <label class="switch"><input type="checkbox" name="t" value="tf" checked> Benar atau salah</label>
+          <label class="switch"><input type="checkbox" name="t" value="py" checked> Tulis pinyin</label>
+          <label class="switch"><input type="checkbox" name="t" value="wm"> Tulis arti</label></div>
+        <button class="btn primary">Buat tes</button></form></div>`;
+    $('#cfg').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const types = $$('[name=t]:checked').map((x) => x.value);
+      if (!types.length) { toast('Pilih minimal satu jenis soal.'); return; }
+      const n = Math.max(1, Math.min(cards.length, Number($('#nq').value) || 10));
+      run(shuffle(cards).slice(0, n).map((c, k) => build(c, types[k % types.length])));
+    });
+  };
+  const build = (c, type) => {
+    if (cards.length < 2 && type !== 'py' && type !== 'wm') type = 'py';
+    if (type === 'tf') {
+      const truth = Math.random() < 0.5;
+      const other = shuffle(cards.filter((x) => x.m !== c.m))[0];
+      return { c, type, truth: truth || !other, shown: truth || !other ? c : other };
+    }
+    if (type === 'mc') return { c, type, opts: options(c, d.cards, 'm') };
+    if (type === 'mcr') return { c, type, opts: options(c, d.cards, 'h') };
+    return { c, type };
+  };
+  const run = (qs) => {
+    app.innerHTML = `${top(`Tes: ${d.title}`, { back: `#deck/${d.id}` })}<form class="page study" id="test" autocomplete="off">
+      ${qs.map((q, k) => {
+        const c = q.c;
+        const n = `<span class="n">${k + 1} dari ${qs.length}</span>`;
+        if (q.type === 'mc' || q.type === 'mcr') {
+          return `<fieldset class="tq" data-k="${k}" style="margin:0">${n}<legend class="sr" style="display:none">Soal ${k + 1}</legend>
+            <div class="prompt">${q.type === 'mc' ? `<span class="hz" style="font-size:40px">${hz(c)}</span>` : `<b style="font-size:20px">${esc(c.m)}</b>`}</div>
+            <div class="opts">${q.opts.map((o) => `<label class="opt"><input type="radio" name="q${k}" value="${esc(o.id)}" style="accent-color:var(--red)">${q.type === 'mc' ? esc(o.m) : `<span class="hz">${hz(o)}</span>`}</label>`).join('')}</div></fieldset>`;
+        }
+        if (q.type === 'tf') {
+          return `<fieldset class="tq" data-k="${k}" style="margin:0">${n}<div class="row" style="font-size:20px"><span class="hz" style="font-size:36px">${hz(c)}</span><span class="muted">artinya</span><b>${esc(q.shown.m)}</b></div>
+            <div class="opts"><label class="opt"><input type="radio" name="q${k}" value="1" style="accent-color:var(--red)">Benar</label><label class="opt"><input type="radio" name="q${k}" value="0" style="accent-color:var(--red)">Salah</label></div></fieldset>`;
+        }
+        return `<div class="tq" data-k="${k}">${n}<div class="row"><span class="hz" style="font-size:36px">${hz(c)}</span>${q.type === 'py' ? `<span class="muted">${esc(c.m)}</span>` : py(c.p)}</div>
+          <input type="text" name="q${k}" aria-label="Jawaban soal ${k + 1}" autocapitalize="off" spellcheck="false" placeholder="${q.type === 'py' ? 'pinyin, mis. ni3 hao3' : 'arti dalam bahasa Indonesia'}"></div>`;
+      }).join('')}
+      <button class="btn primary wide">Kirim jawaban</button></form>`;
+    $('#test').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const form = e.currentTarget;
+      const blank = qs.filter((q, k) => { const el = form.elements[`q${k}`]; return !(el?.value ?? '').trim(); }).length;
+      const go = () => grade(qs, form);
+      if (blank) ask(`${blank} soal belum dijawab. Kirim sekarang?`, 'Kirim').then((y) => y && go()); else go();
+    });
+  };
+  const grade = (qs, form) => {
+    let right = 0;
+    const res = qs.map((q, k) => {
+      const v = (form.elements[`q${k}`]?.value ?? '').trim();
+      let ok = false;
+      if (q.type === 'mc' || q.type === 'mcr') ok = v === q.c.id;
+      else if (q.type === 'tf') ok = v !== '' && (v === '1') === q.truth;
+      else if (q.type === 'py') ok = pinyinMatches(v, q.c.p, { strictTones: S.set.strict });
+      else ok = meaningMatches(v, q.c.m);
+      if (ok) right++;
+      if (!ok && q.c.lv >= 2) q.c.lv = 1;
+      return { q, ok, v };
+    });
+    studied(); save();
+    const pct = Math.round((right / qs.length) * 100);
+    const wrong = res.filter((r) => !r.ok);
+    app.innerHTML = `${top(`Tes: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study">
+      <div class="score"><b>${pct}%</b><div><h2>${right} dari ${qs.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 80 ? 'Bagus, tinggal sedikit lagi.' : 'Ulangi kartu yang salah di mode Belajar.'}</p></div></div>
+      ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="terms">${wrong.map((r) => `<li><div><span class="h">${hz(r.q.c)}</span><span class="p">${py(r.q.c.p)}</span><div class="m">${esc(r.q.c.m)}</div>${r.v && !['mc', 'mcr', 'tf'].includes(r.q.type) ? `<div class="m" style="color:var(--bad)">Jawabanmu: ${esc(r.v)}</div>` : ''}</div>${sayBtn(r.q.c.h)}</li>`).join('')}</ul></div>` : ''}
+      <div class="row"><button type="button" class="btn primary" id="again">Tes baru</button><a class="btn" href="#learn/${esc(d.id)}">Ke mode Belajar</a></div></div>`;
+    $('#again').addEventListener('click', setup);
+  };
+  setup();
+}
+
+/* ---------- match ---------- */
+
+function matchView(d) {
+  let timer = 0; let start = 0; let penalty = 0;
+  const play = () => {
+    const picks = shuffle(pool(d)).slice(0, 6);
+    const tiles = shuffle(picks.flatMap((c) => [{ id: c.id, side: 'h', c }, { id: c.id, side: 'm', c }]));
+    let sel = null; let left = picks.length;
+    penalty = 0;
+    $('#stage').innerHTML = `<div class="row" style="justify-content:space-between"><span class="timer" id="clock">0.0</span><span class="muted">${d.best ? `Rekor ${(d.best / 1000).toFixed(1)} dtk` : 'Cocokkan hanzi dengan artinya'}</span></div>
+      <div class="board">${tiles.map((t, k) => `<button type="button" class="cell" data-k="${k}">${t.side === 'h' ? `<span class="hz">${hz(t.c)}</span>` : esc(t.c.m)}</button>`).join('')}</div>`;
+    start = performance.now();
+    clearInterval(timer);
+    timer = setInterval(() => { const el = $('#clock'); if (el) el.textContent = ((performance.now() - start + penalty) / 1000).toFixed(1); }, 100);
+    $$('.cell').forEach((b) => b.addEventListener('click', () => {
+      const t = tiles[b.dataset.k];
+      if (!sel) { sel = b; b.classList.add('sel'); if (t.side === 'h') speak(t.c.h); return; }
+      if (sel === b) { b.classList.remove('sel'); sel = null; return; }
+      const s = tiles[sel.dataset.k];
+      if (s.id === t.id && s.side !== t.side) {
+        sel.classList.add('gone'); b.classList.add('gone');
+        sel = null; left--;
+        if (!left) finish();
+      } else {
+        penalty += 1000;
+        const a = sel; a.classList.add('bad'); b.classList.add('bad');
+        setTimeout(() => { a.classList.remove('bad', 'sel'); b.classList.remove('bad'); }, 450);
+        sel = null;
+      }
+    }));
+  };
+  const finish = () => {
+    clearInterval(timer);
+    const ms = Math.round(performance.now() - start + penalty);
+    const record = !d.best || ms < d.best;
+    if (record) { d.best = ms; d.starter = false; }
+    studied(); save();
+    $('#stage').innerHTML = `<div class="score"><b>${(ms / 1000).toFixed(1)}</b><div><h2>${record ? 'Rekor baru!' : 'Selesai'}</h2><p class="muted">detik${penalty ? `, termasuk ${penalty / 1000} dtk hukuman salah pasang` : ''}. Rekor: ${(d.best / 1000).toFixed(1)} dtk.</p></div></div>
+      <button type="button" class="btn primary" id="again">Main lagi</button>`;
+    $('#again').addEventListener('click', play);
+  };
+  app.innerHTML = `${top(`Cocokkan: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
+  if (pool(d).length < 2) { $('#stage').innerHTML = '<p class="muted">Butuh minimal 2 kartu.</p>'; return; }
+  cleanup = () => clearInterval(timer);
+  play();
+}
+
+/* ---------- spaced-repetition review ---------- */
+
+function reviewView(d) {
+  const source = d ? pool(d) : allCards();
+  let queue = reviewQueue(source, { newLimit: S.set.newLimit });
+  let shown = false; let doneCount = 0;
+  const total = queue.length;
+  const draw = () => {
+    if (!queue.length) return finished();
+    const c = queue[0];
+    const front = S.set.front === 'm' ? `<div class="bigm">${esc(c.m)}</div>` : `${grid(c)}${S.set.showPy ? `<div class="pyb">${py(c.p)}</div>` : ''}`;
+    $('#stage').innerHTML = `<div class="count"><span>${doneCount} selesai</span><span>${queue.length} tersisa${isNew(c) ? ' · <span class="tag" style="margin:0">baru</span>' : ''}</span></div>
+      <div class="progress"><i style="width:${(doneCount / Math.max(total, doneCount + queue.length)) * 100}%"></i></div>
+      <div class="card-wrap"><div class="card" style="min-height:min(48vh,380px)"><div class="face">${sayBtn(c.h, 'icon plain say')}
+        ${front}
+        ${shown ? `${S.set.front === 'm' ? `${grid(c)}<div class="pyb">${py(c.p)}</div>` : `${S.set.showPy ? '' : `<div class="pyb">${py(c.p)}</div>`}<div class="mb">${esc(c.m)}</div>`}${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}` : ''}
+      </div></div></div>
+      ${shown ? `<div class="rate">${RATINGS.map((r, k) => `<button type="button" class="r${k}" data-r="${k}">${r}<small>${intervalLabel(nextInterval(c, k))}</small></button>`).join('')}</div>`
+        : '<button type="button" class="btn primary wide" id="show" style="min-height:60px">Tampilkan jawaban</button>'}`;
+    $('#show')?.addEventListener('click', () => { shown = true; speak(c.h); draw(); });
+    $$('[data-r]').forEach((b) => b.addEventListener('click', () => rate(Number(b.dataset.r))));
+  };
+  const rate = (r) => {
+    const c = queue.shift();
+    Object.assign(c, schedule(c, r));
+    if (r === 0) queue.splice(Math.min(3, queue.length), 0, c); else doneCount++;
+    const owner = S.decks.find((x) => x.cards.includes(c));
+    if (owner) owner.starter = false;
+    studied(); save();
+    shown = false; draw();
+  };
+  const finished = () => {
+    const tomorrow = source.filter((c) => !isNew(c) && c.due < Date.now() + 2 * 86400000 && c.due > Date.now()).length;
+    $('#stage').innerHTML = `<div class="empty"><div class="tzg"><span class="t3">好</span></div><h2>${doneCount ? `${doneCount} kartu selesai diulas` : 'Tidak ada yang perlu diulas'}</h2>
+      <p class="muted">${tomorrow ? `${tomorrow} kartu dijadwalkan dalam 1–2 hari ke depan.` : 'Tambah kartu baru atau atur batas kartu baru per sesi di Pengaturan.'}</p>
+      <a class="btn primary" href="${d ? `#deck/${esc(d.id)}` : '#'}">Selesai</a></div>`;
+  };
+  app.innerHTML = `${top(d ? `Ulasan: ${d.title}` : 'Ulasan semua set', { back: d ? `#deck/${d.id}` : '#' })}<div class="page study" id="stage"></div>`;
+  const keys = (e) => {
+    if (e.target.matches('input, textarea')) return;
+    if ((e.key === ' ' || e.key === 'Enter') && $('#show')) { e.preventDefault(); $('#show').click(); }
+    const n = Number(e.key);
+    if (n >= 1 && n <= 4) $$('[data-r]')[n - 1]?.click();
+  };
+  document.addEventListener('keydown', keys);
+  cleanup = () => document.removeEventListener('keydown', keys);
+  draw();
+}
+
+/* ---------- settings ---------- */
+
+function settingsView() {
+  const s = S.set;
+  app.innerHTML = `${top('Pengaturan')}<div class="page" style="display:flex;flex-direction:column;gap:18px">
+    <div class="q">
+      <label class="switch"><input type="checkbox" id="strict" ${s.strict ? 'checked' : ''}> Nada pinyin harus benar saat menulis</label>
+      <label class="switch"><input type="checkbox" id="showPy" ${s.showPy ? 'checked' : ''}> Tampilkan pinyin di sisi depan kartu</label>
+      <div class="field"><label for="front">Sisi depan kartu</label><select id="front"><option value="h">Hanzi (latihan membaca)</option><option value="m">Arti (latihan mengingat hanzi)</option></select></div>
+      <div class="field"><label for="newLimit">Kartu baru per sesi Ulasan</label><input type="number" id="newLimit" min="0" max="200" value="${s.newLimit}"></div>
+      <div class="field"><label for="rate">Kecepatan suara</label><select id="rate"><option value="0.6">Lambat</option><option value="0.8">Sedang</option><option value="1">Normal</option></select></div>
+      <div class="field"><label for="theme">Tema</label><select id="theme"><option value="auto">Ikuti sistem</option><option value="light">Terang</option><option value="dark">Gelap</option></select></div>
+      <button type="button" class="btn" id="test-voice">${icon('sound')} Coba suara: 你好</button>
+    </div>
+    <div class="q"><h2 style="font-size:18px">Cadangan</h2>
+      <p class="help">Data tersimpan di perangkat ini saja. Simpan cadangan sebelum ganti HP atau menghapus data aplikasi.</p>
+      <div class="row"><button type="button" class="btn" id="backup">Salin cadangan</button>${NATIVE ? '' : '<button type="button" class="btn" id="dl">Unduh file .json</button>'}
+        <label class="btn" for="file">Pulihkan dari file</label><input type="file" id="file" accept=".json,application/json,text/plain" hidden></div>
+      <details><summary>Pulihkan dari teks yang ditempel</summary><textarea id="paste" placeholder="Tempel isi cadangan di sini"></textarea><button type="button" class="btn" id="restore" style="margin-top:8px">Pulihkan</button></details>
+    </div>
+    <div class="q"><h2 style="font-size:18px">Warna nada</h2>
+      <p style="font-size:20px;font-weight:700"><span class="t1">mā 1</span> · <span class="t2">má 2</span> · <span class="t3">mǎ 3</span> · <span class="t4">mà 4</span> · <span class="t5">ma netral</span></p>
+      <p class="help">Saat menulis, nada boleh berupa angka (<code>ma3</code>) atau tanda (<code>mǎ</code>). Perubahan nada 不 dan 一 diterima dua-duanya.</p>
+    </div>
+    <p class="help">Kartu Mandarin · ${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${S.streak.best || 0} hari</p>
+  </div>`;
+  $('#front').value = s.front; $('#rate').value = String(s.rate); $('#theme').value = s.theme;
+  const bind = (id, fn) => $(`#${id}`).addEventListener('change', (e) => { fn(e.target); save(); });
+  bind('strict', (el) => { s.strict = el.checked; });
+  bind('showPy', (el) => { s.showPy = el.checked; });
+  bind('front', (el) => { s.front = el.value; });
+  bind('newLimit', (el) => { s.newLimit = Math.max(0, Math.min(200, Number(el.value) || 0)); });
+  bind('rate', (el) => { s.rate = Number(el.value); });
+  bind('theme', (el) => { s.theme = el.value; applyTheme(); });
+  $('#test-voice').addEventListener('click', () => speak('你好'));
+  const backup = () => JSON.stringify({ app: 'kartu-mandarin', version: 1, saved: new Date().toISOString(), decks: S.decks, streak: S.streak }, null, 1);
+  $('#backup').addEventListener('click', () => copy(backup(), 'Cadangan disalin. Simpan di catatan atau kirim ke dirimu sendiri.'));
+  $('#dl')?.addEventListener('click', () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([backup()], { type: 'application/json' }));
+    a.download = `kartu-mandarin-${localDay()}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  });
+  const restore = async (text) => {
+    let decks;
+    try { decks = readBackup(text); } catch (e) { toast(e.message); return; }
+    if (!decks.length) { toast('Cadangan ini tidak berisi set.'); return; }
+    if (!(await ask(`Ganti semua data dengan ${decks.length} set dari cadangan? Data sekarang akan hilang.`, 'Pulihkan'))) return;
+    S.decks = decks;
+    try { const st = JSON.parse(text).streak; if (st && typeof st.n === 'number') S.streak = st; } catch (e) { /* streak is optional */ }
+    save();
+    toast(`${decks.length} set dipulihkan.`);
+    location.replace('#');
+  };
+  $('#file').addEventListener('change', async (e) => { const f = e.target.files[0]; if (f) restore(await f.text()); e.target.value = ''; });
+  $('#restore').addEventListener('click', () => restore($('#paste').value));
+}
+
+function applyTheme() {
+  const t = S.set.theme;
+  if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme;
+  const dark = t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+  document.querySelector('meta[name=theme-color]').content = dark ? '#b80f2a' : '#c8102e';
+}
+
+/* ---------- start ---------- */
+
+applyTheme();
+route();
+if (window.speechSynthesis) window.speechSynthesis.getVoices();
+if (!NATIVE && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kartu Mandarin</string>
+    <string name="title_activity_main">Kartu Mandarin</string>
+    <string name="package_name">com.joseyap.kartumandarin</string>
+    <string name="custom_url_scheme">com.joseyap.kartumandarin</string>
+</resources>

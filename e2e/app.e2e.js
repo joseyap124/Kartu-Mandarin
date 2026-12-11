@@ -1,0 +1,189 @@
+// Drives the real app in Chromium: every study mode, the editor, and backup/restore.
+// SHOTS=dir saves screenshots there.
+import { test, before, after } from 'node:test';
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
+import { serve } from '../scripts/serve.js';
+import { syllables, baseOf, toneOf } from '../web/lib/pinyin.js';
+
+const PORT = 5199;
+const URL = `http://localhost:${PORT}/`;
+let server; let browser;
+const shots = process.env.SHOTS;
+
+before(async () => {
+  server = serve(PORT);
+  browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
+});
+after(async () => { await browser?.close(); server?.close(); });
+
+async function open(width = 400) {
+  const page = await browser.newPage({ viewport: { width, height: 860 } });
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+  await page.goto(URL);
+  await page.waitForSelector('.tile');
+  return { page, errors };
+}
+const shot = async (page, name) => { if (shots) await page.screenshot({ path: `${shots}/${name}.png` }); };
+const noOverflow = async (page) => assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'page scrolls sideways');
+const deckId = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].id);
+const card = (page, h) => page.evaluate((h) => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.flatMap((d) => d.cards).find((c) => c.h === h), h);
+
+test('home lists the starter decks and a deck shows its cards', async () => {
+  const { page, errors } = await open(360);
+  assert.equal(await page.locator('.tile').count(), 2);
+  await noOverflow(page);
+  await shot(page, '1-home');
+  await page.locator('.tile').first().click();
+  await page.waitForSelector('.terms li');
+  assert.equal(await page.locator('.terms li').count(), 30);
+  // 你好 nǐ hǎo: both characters coloured as third tone.
+  assert.equal(await page.locator('.terms li').first().locator('.h .t3').count(), 2);
+  await noOverflow(page);
+  await shot(page, '2-deck');
+  await page.locator('[data-star]').first().click();
+  assert.equal(await page.locator('[data-star][aria-pressed=true]').count(), 1);
+  assert.deepEqual(errors, []);
+});
+
+test('flashcards flip, sort, and finish a round', async () => {
+  const { page, errors } = await open();
+  const id = await deckId(page);
+  await page.goto(`${URL}#flash/${id}`);
+  await page.waitForSelector('#card');
+  await shot(page, '3-flash-front');
+  await page.locator('#card').click();
+  assert.ok(await page.locator('#card.flip').count());
+  await page.waitForTimeout(500);
+  await shot(page, '4-flash-back');
+  await page.keyboard.press('2');
+  await page.keyboard.press('1');
+  assert.match(await page.locator('.count').innerText(), /3 \/ 30[\s\S]*1 belum[\s\S]*1 tahu/);
+  for (let i = 0; i < 28; i++) await page.locator('#yes').click();
+  await page.waitForSelector('#again-still');
+  await page.locator('#again-still').click();
+  assert.match(await page.locator('.count').innerText(), /1 \/ 1/);
+  assert.deepEqual(errors, []);
+});
+
+test('learn: multiple choice, then writing pinyin with tone numbers', async () => {
+  const { page, errors } = await open();
+  const id = await deckId(page);
+  await page.goto(`${URL}#learn/${id}`);
+  await page.waitForSelector('.opt');
+  await shot(page, '5-learn-mc');
+  // Answer every multiple-choice question in the round correctly.
+  for (let k = 0; k < 7; k++) {
+    const h = await page.locator('.prompt .tzgs').innerText().catch(() => null);
+    if (!h) break;
+    const c = await card(page, h.replace(/\s/g, ''));
+    await page.locator('.opt', { hasText: c.m }).first().click();
+    assert.ok(await page.locator('.feedback.ok').count());
+    await page.locator('#cont').click();
+  }
+  // Round summary, then the next round starts with written questions for those cards.
+  await page.locator('#go').click();
+  let wrote = false;
+  for (let k = 0; k < 14 && !wrote; k++) {
+    if (await page.locator('#ans').count()) {
+      const h = (await page.locator('.prompt .tzgs').innerText()).replace(/\s/g, '');
+      const c = await card(page, h);
+      const numbered = syllables(c.p).map((x) => baseOf(x.text) + toneOf(x.text)).join(''); // e.g. dui4bu5qi3
+      await shot(page, '6-learn-write');
+      await page.fill('#ans', numbered);
+      await page.keyboard.press('Enter');
+      assert.ok(await page.locator('.feedback.ok').count(), `pinyin ${numbered} for ${c.p}`);
+      assert.equal((await card(page, h)).lv, 2);
+      wrote = true;
+    } else {
+      await page.locator('.opt').first().click();
+      await page.locator('#cont').click();
+    }
+  }
+  assert.ok(wrote, 'reached a written question');
+  assert.deepEqual(errors, []);
+});
+
+test('test mode grades a mixed test', async () => {
+  const { page, errors } = await open();
+  const id = await deckId(page);
+  await page.goto(`${URL}#test/${id}`);
+  await page.fill('#nq', '8');
+  await page.locator('#cfg button').click();
+  await page.waitForSelector('.tq');
+  assert.equal(await page.locator('.tq').count(), 8);
+  await noOverflow(page);
+  await shot(page, '7-test');
+  await page.locator('#test > button').click();
+  await page.locator('#dlg-yes').click();
+  await page.waitForSelector('.score');
+  assert.match(await page.locator('.score').innerText(), /0%|\d+%/);
+  assert.ok(await page.locator('#again').count());
+  assert.deepEqual(errors, []);
+});
+
+test('match: pairing every tile finishes with a time', async () => {
+  const { page, errors } = await open();
+  const id = await deckId(page);
+  await page.goto(`${URL}#match/${id}`);
+  await page.waitForSelector('.cell');
+  await shot(page, '8-match');
+  const pairs = await page.evaluate(() => {
+    const data = JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].cards;
+    return [...document.querySelectorAll('.cell')].map((b, k) => ({ k, text: b.innerText.trim(), byH: data.find((c) => c.h === b.innerText.trim()) }));
+  });
+  const meaningIndex = (m) => pairs.find((p) => !p.byH && p.text === m).k;
+  for (const p of pairs.filter((x) => x.byH)) {
+    await page.locator('.cell').nth(p.k).click();
+    await page.locator('.cell').nth(meaningIndex(p.byH.m)).click();
+  }
+  await page.waitForSelector('.score');
+  assert.match(await page.locator('.score').innerText(), /Rekor baru/);
+  assert.deepEqual(errors, []);
+});
+
+test('review schedules cards with spaced repetition', async () => {
+  const { page, errors } = await open();
+  await page.locator('.review-cta').click();
+  await page.waitForSelector('#show');
+  await page.locator('#show').click();
+  await shot(page, '9-review');
+  assert.equal(await page.locator('[data-r]').count(), 4);
+  assert.match(await page.locator('[data-r="2"]').innerText(), /1 hr/);
+  const h = (await page.locator('.face .tzgs').first().innerText()).replace(/\s/g, '');
+  await page.locator('[data-r="2"]').click();
+  const c = await card(page, h);
+  assert.equal(c.ivl, 1);
+  assert.equal(c.reps, 1);
+  assert.ok(c.due > Date.now());
+  assert.deepEqual(errors, []);
+});
+
+test('editor imports a pasted list and backup restores it', async () => {
+  const { page, errors } = await open();
+  await page.locator('.fab').click();
+  await page.fill('#title', 'Warna');
+  await page.fill('#bulk', '红色\thong2se4\tmerah\n蓝色 | lan2se4 | biru\n绿色\tlv4se4\thijau');
+  await page.locator('#add-bulk').click();
+  assert.equal(await page.locator('.erow').count(), 3);
+  assert.equal(await page.locator('.erow [data-f=p]').nth(2).inputValue(), 'lǜsè');
+  await noOverflow(page);
+  await shot(page, '10-editor');
+  await page.locator('#save').click();
+  await page.waitForSelector('.terms li');
+  assert.equal(await page.locator('.terms li').count(), 3);
+  assert.match(await page.locator('.top h1').innerText(), /Warna/);
+  // Backup round trip through the paste box.
+  const backup = await page.evaluate(() => JSON.stringify({ decks: JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.slice(0, 1) }));
+  await page.goto(`${URL}#settings`);
+  await page.locator('summary', { hasText: 'Pulihkan dari teks' }).click();
+  await page.fill('#paste', backup);
+  await page.locator('#restore').click();
+  await page.locator('#dlg-yes').click();
+  await page.waitForSelector('.tile');
+  assert.equal(await page.locator('.tile').count(), 1);
+  assert.match(await page.locator('.tile').innerText(), /Warna/);
+  assert.deepEqual(errors, []);
+});

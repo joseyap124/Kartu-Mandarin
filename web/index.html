@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#c8102e">
+  <meta name="description" content="Flashcard Mandarin: hanzi, pinyin berwarna nada, suara, mode Belajar, Tes, Cocokkan, dan ulasan berjarak.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Kartu Mandarin">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <title>Kartu Mandarin</title>
+  <link rel="preload" href="fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const t = JSON.parse(localStorage.getItem('kartu-mandarin.v1') || '{}').set?.theme;
+      if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+    } catch (e) { /* storage unavailable */ }
+  </script>
+</head>
+<body>
+  <main id="app" aria-live="polite"><p class="loading">Memuat…</p></main>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <dialog id="dlg" class="dlg">
+    <form method="dialog">
+      <p id="dlg-msg"></p>
+      <div class="row end">
+        <button value="no" class="btn ghost" id="dlg-no">Batal</button>
+        <button value="yes" class="btn danger" id="dlg-yes">Hapus</button>
+      </div>
+    </form>
+  </dialog>
+  <noscript>Aplikasi ini butuh JavaScript.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
