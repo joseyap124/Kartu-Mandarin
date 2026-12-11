@@ -1,0 +1,302 @@
+{
+ "id": "hsk4-10",
+ "title": "HSK 4 · Bab 10: Sekolah & Bahasa",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1017",
+   "h": "报考",
+   "p": "bàokǎo",
+   "m": "mendaftar ujian"
+  },
+  {
+   "id": "1018",
+   "h": "报名",
+   "p": "bàomíng",
+   "m": "mendaftar"
+  },
+  {
+   "id": "1024",
+   "h": "本科",
+   "p": "běnkē",
+   "m": "program sarjana, S1"
+  },
+  {
+   "id": "1028",
+   "h": "笔试",
+   "p": "bǐshì",
+   "m": "ujian tertulis"
+  },
+  {
+   "id": "1029",
+   "h": "毕业",
+   "p": "bìyè",
+   "m": "lulus (sekolah)"
+  },
+  {
+   "id": "1030",
+   "h": "毕业生",
+   "p": "bìyèshēng",
+   "m": "lulusan"
+  },
+  {
+   "id": "1042",
+   "h": "博士",
+   "p": "bóshì",
+   "m": "doktor, S3"
+  },
+  {
+   "id": "1065",
+   "h": "操场",
+   "p": "cāochǎng",
+   "m": "lapangan sekolah"
+  },
+  {
+   "id": "1098",
+   "h": "词语",
+   "p": "cíyǔ",
+   "m": "kata, kosakata"
+  },
+  {
+   "id": "1157",
+   "h": "点名",
+   "p": "diǎnmíng",
+   "m": "mengabsen, memanggil nama"
+  },
+  {
+   "id": "1168",
+   "h": "读者",
+   "p": "dúzhě",
+   "m": "pembaca"
+  },
+  {
+   "id": "1189",
+   "h": "翻译",
+   "p": "fānyì",
+   "m": "menerjemahkan; penerjemah"
+  },
+  {
+   "id": "1201",
+   "h": "分数",
+   "p": "fēnshù",
+   "m": "nilai, skor"
+  },
+  {
+   "id": "1237",
+   "h": "高考",
+   "p": "gāokǎo",
+   "m": "ujian masuk perguruan tinggi"
+  },
+  {
+   "id": "1253",
+   "h": "功课",
+   "p": "gōngkè",
+   "m": "pelajaran, PR"
+  },
+  {
+   "id": "1293",
+   "h": "合格",
+   "p": "hégé",
+   "m": "lulus (standar), memenuhi syarat"
+  },
+  {
+   "id": "1361",
+   "h": "奖学金",
+   "p": "jiǎngxuéjīn",
+   "m": "beasiswa"
+  },
+  {
+   "id": "1374",
+   "h": "教师",
+   "p": "jiàoshī",
+   "m": "guru, pengajar"
+  },
+  {
+   "id": "1375",
+   "h": "教授",
+   "p": "jiàoshòu",
+   "m": "profesor"
+  },
+  {
+   "id": "1376",
+   "h": "教学",
+   "p": "jiàoxué",
+   "m": "pengajaran"
+  },
+  {
+   "id": "1377",
+   "h": "教育",
+   "p": "jiàoyù",
+   "m": "pendidikan; mendidik"
+  },
+  {
+   "id": "1423",
+   "h": "考生",
+   "p": "kǎoshēng",
+   "m": "peserta ujian"
+  },
+  {
+   "id": "1431",
+   "h": "课程",
+   "p": "kèchéng",
+   "m": "kurikulum, mata kuliah"
+  },
+  {
+   "id": "1433",
+   "h": "课堂",
+   "p": "kètáng",
+   "m": "ruang kelas, kegiatan di kelas"
+  },
+  {
+   "id": "1440",
+   "h": "口语",
+   "p": "kǒuyǔ",
+   "m": "bahasa lisan"
+  },
+  {
+   "id": "1484",
+   "h": "流利",
+   "p": "liúlì",
+   "m": "lancar, fasih"
+  },
+  {
+   "id": "1563",
+   "h": "普通话",
+   "p": "pǔtōnghuà",
+   "m": "bahasa Mandarin standar, Putonghua"
+  },
+  {
+   "id": "1565",
+   "h": "期末",
+   "p": "qīmò",
+   "m": "akhir semester"
+  },
+  {
+   "id": "1566",
+   "h": "期中",
+   "p": "qīzhōng",
+   "m": "tengah semester"
+  },
+  {
+   "id": "1619",
+   "h": "日记",
+   "p": "rìjì",
+   "m": "buku harian"
+  },
+  {
+   "id": "1624",
+   "h": "入学",
+   "p": "rùxué",
+   "m": "masuk sekolah"
+  },
+  {
+   "id": "1655",
+   "h": "师生",
+   "p": "shīshēng",
+   "m": "guru dan murid"
+  },
+  {
+   "id": "1675",
+   "h": "试题",
+   "p": "shìtí",
+   "m": "soal ujian"
+  },
+  {
+   "id": "1702",
+   "h": "硕士",
+   "p": "shuòshì",
+   "m": "magister, S2"
+  },
+  {
+   "id": "1737",
+   "h": "听力",
+   "p": "tīnglì",
+   "m": "kemampuan mendengar, menyimak"
+  },
+  {
+   "id": "1778",
+   "h": "文章",
+   "p": "wénzhāng",
+   "m": "artikel, karangan"
+  },
+  {
+   "id": "1779",
+   "h": "文字",
+   "p": "wénzì",
+   "m": "tulisan, huruf"
+  },
+  {
+   "id": "1837",
+   "h": "学费",
+   "p": "xuéfèi",
+   "m": "uang sekolah, biaya kuliah"
+  },
+  {
+   "id": "1838",
+   "h": "学院",
+   "p": "xuéyuàn",
+   "m": "akademi, fakultas"
+  },
+  {
+   "id": "1846",
+   "h": "研究",
+   "p": "yánjiū",
+   "m": "meneliti"
+  },
+  {
+   "id": "1847",
+   "h": "研究生",
+   "p": "yánjiūshēng",
+   "m": "mahasiswa pascasarjana"
+  },
+  {
+   "id": "1898",
+   "h": "语法",
+   "p": "yǔfǎ",
+   "m": "tata bahasa"
+  },
+  {
+   "id": "1899",
+   "h": "预习",
+   "p": "yùxí",
+   "m": "mempelajari lebih dahulu"
+  },
+  {
+   "id": "1909",
+   "h": "阅读",
+   "p": "yuèdú",
+   "m": "membaca"
+  },
+  {
+   "id": "1944",
+   "h": "知识",
+   "p": "zhīshi",
+   "m": "pengetahuan"
+  },
+  {
+   "id": "1969",
+   "h": "专业",
+   "p": "zhuānyè",
+   "m": "jurusan, bidang; profesional"
+  },
+  {
+   "id": "1982",
+   "h": "自习",
+   "p": "zìxí",
+   "m": "belajar mandiri"
+  },
+  {
+   "id": "1984",
+   "h": "自学",
+   "p": "zìxué",
+   "m": "belajar sendiri, otodidak"
+  },
+  {
+   "id": "1998",
+   "h": "作文",
+   "p": "zuòwén",
+   "m": "mengarang; karangan"
+  }
+ ]
+}

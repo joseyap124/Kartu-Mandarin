@@ -1,0 +1,56 @@
+{
+ "id": "hsk1-05",
+ "title": "HSK 1 · Bab 5: Rumah & Barang Sehari-hari",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "9",
+   "h": "杯子",
+   "p": "bēizi",
+   "m": "gelas, cangkir"
+  },
+  {
+   "id": "23",
+   "h": "穿",
+   "p": "chuān",
+   "m": "memakai (baju, sepatu)"
+  },
+  {
+   "id": "40",
+   "h": "东西",
+   "p": "dōngxi",
+   "m": "barang, benda"
+  },
+  {
+   "id": "52",
+   "h": "房间",
+   "p": "fángjiān",
+   "m": "kamar, ruangan"
+  },
+  {
+   "id": "255",
+   "h": "衣服",
+   "p": "yīfu",
+   "m": "baju, pakaian"
+  },
+  {
+   "id": "260",
+   "h": "椅子",
+   "p": "yǐzi",
+   "m": "kursi"
+  },
+  {
+   "id": "294",
+   "h": "住",
+   "p": "zhù",
+   "m": "tinggal, menginap"
+  },
+  {
+   "id": "295",
+   "h": "桌子",
+   "p": "zhuōzi",
+   "m": "meja"
+  }
+ ]
+}

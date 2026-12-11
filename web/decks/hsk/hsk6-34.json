@@ -1,0 +1,224 @@
+{
+ "id": "hsk6-34",
+ "title": "HSK 6 · Bab 34: Berpikir & Berbicara (2/3)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4370",
+   "h": "看好",
+   "p": "kànhǎo",
+   "m": "optimis terhadap (prospek)"
+  },
+  {
+   "id": "4371",
+   "h": "看似",
+   "p": "kànsì",
+   "m": "tampaknya"
+  },
+  {
+   "id": "4372",
+   "h": "看中",
+   "p": "kànzhòng",
+   "m": "tertarik pada, memilih"
+  },
+  {
+   "id": "4373",
+   "h": "看重",
+   "p": "kànzhòng",
+   "m": "menganggap penting"
+  },
+  {
+   "id": "4377",
+   "h": "考核",
+   "p": "kǎohé",
+   "m": "menilai (kinerja)"
+  },
+  {
+   "id": "4385",
+   "h": "渴望",
+   "p": "kěwàng",
+   "m": "mendambakan"
+  },
+  {
+   "id": "4396",
+   "h": "口头",
+   "p": "kǒutóu",
+   "m": "lisan"
+  },
+  {
+   "id": "4400",
+   "h": "夸",
+   "p": "kuā",
+   "m": "memuji; membual"
+  },
+  {
+   "id": "4401",
+   "h": "夸奖",
+   "p": "kuājiǎng",
+   "m": "memuji"
+  },
+  {
+   "id": "4430",
+   "h": "理",
+   "p": "lǐ",
+   "m": "alur, logika; mengurus, merapikan"
+  },
+  {
+   "id": "4433",
+   "h": "理念",
+   "p": "lǐniàn",
+   "m": "konsep, filosofi"
+  },
+  {
+   "id": "4434",
+   "h": "理性",
+   "p": "lǐxìng",
+   "m": "rasional; rasio, nalar"
+  },
+  {
+   "id": "4437",
+   "h": "立场",
+   "p": "lìchǎng",
+   "m": "pendirian, posisi"
+  },
+  {
+   "id": "4445",
+   "h": "联想",
+   "p": "liánxiǎng",
+   "m": "mengasosiasikan"
+  },
+  {
+   "id": "4451",
+   "h": "料",
+   "p": "liào",
+   "m": "memperkirakan, menduga"
+  },
+  {
+   "id": "4514",
+   "h": "描绘",
+   "p": "miáohuì",
+   "m": "melukiskan, menggambarkan"
+  },
+  {
+   "id": "4515",
+   "h": "描写",
+   "p": "miáoxiě",
+   "m": "mendeskripsikan"
+  },
+  {
+   "id": "4549",
+   "h": "内涵",
+   "p": "nèihán",
+   "m": "makna tersirat, kedalaman"
+  },
+  {
+   "id": "4571",
+   "h": "盼望",
+   "p": "pànwàng",
+   "m": "mengharapkan"
+  },
+  {
+   "id": "4588",
+   "h": "片面",
+   "p": "piànmiàn",
+   "m": "sepihak, berat sebelah"
+  },
+  {
+   "id": "4601",
+   "h": "评估",
+   "p": "pínggū",
+   "m": "menilai, mengevaluasi"
+  },
+  {
+   "id": "4602",
+   "h": "评论",
+   "p": "pínglùn",
+   "m": "mengomentari; komentar, ulasan"
+  },
+  {
+   "id": "4613",
+   "h": "期望",
+   "p": "qīwàng",
+   "m": "mengharapkan; harapan"
+  },
+  {
+   "id": "4621",
+   "h": "启发",
+   "p": "qǐfā",
+   "m": "memberi inspirasi"
+  },
+  {
+   "id": "4663",
+   "h": "倾向",
+   "p": "qīngxiàng",
+   "m": "cenderung; kecenderungan"
+  },
+  {
+   "id": "4673",
+   "h": "区分",
+   "p": "qūfēn",
+   "m": "membedakan"
+  },
+  {
+   "id": "4703",
+   "h": "认错",
+   "p": "rèncuò",
+   "m": "mengaku salah"
+  },
+  {
+   "id": "4704",
+   "h": "认定",
+   "p": "rèndìng",
+   "m": "menetapkan, menganggap pasti"
+  },
+  {
+   "id": "4705",
+   "h": "认可",
+   "p": "rènkě",
+   "m": "mengakui, menyetujui"
+  },
+  {
+   "id": "4706",
+   "h": "认同",
+   "p": "rèntóng",
+   "m": "setuju, mengakui"
+  },
+  {
+   "id": "4707",
+   "h": "认知",
+   "p": "rènzhī",
+   "m": "mengenali, kognisi"
+  },
+  {
+   "id": "4761",
+   "h": "设想",
+   "p": "shèxiǎng",
+   "m": "membayangkan; rencana"
+  },
+  {
+   "id": "4768",
+   "h": "审美",
+   "p": "shěnměi",
+   "m": "estetika, menilai keindahan"
+  },
+  {
+   "id": "4781",
+   "h": "识",
+   "p": "shí",
+   "m": "mengenal, mengetahui"
+  },
+  {
+   "id": "4783",
+   "h": "识别",
+   "p": "shíbié",
+   "m": "mengenali, mengidentifikasi"
+  },
+  {
+   "id": "4785",
+   "h": "实话",
+   "p": "shíhuà",
+   "m": "kata-kata jujur"
+  }
+ ]
+}

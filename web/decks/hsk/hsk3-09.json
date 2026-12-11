@@ -1,0 +1,188 @@
+{
+ "id": "hsk3-09",
+ "title": "HSK 3 · Bab 9: Sekolah & Bahasa",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "508",
+   "h": "班级",
+   "p": "bānjí",
+   "m": "kelas (rombongan belajar)"
+  },
+  {
+   "id": "520",
+   "h": "笔记",
+   "p": "bǐjì",
+   "m": "catatan"
+  },
+  {
+   "id": "522",
+   "h": "笔记本",
+   "p": "bǐjìběn",
+   "m": "buku catatan, laptop"
+  },
+  {
+   "id": "559",
+   "h": "成绩",
+   "p": "chéngjì",
+   "m": "nilai, prestasi"
+  },
+  {
+   "id": "565",
+   "h": "初中",
+   "p": "chūzhōng",
+   "m": "SMP"
+  },
+  {
+   "id": "569",
+   "h": "词典",
+   "p": "cídiǎn",
+   "m": "kamus"
+  },
+  {
+   "id": "595",
+   "h": "电子书",
+   "p": "diànzǐshū",
+   "m": "buku elektronik, e-book"
+  },
+  {
+   "id": "627",
+   "h": "放学",
+   "p": "fàngxué",
+   "m": "pulang sekolah"
+  },
+  {
+   "id": "634",
+   "h": "复习",
+   "p": "fùxí",
+   "m": "mengulang pelajaran"
+  },
+  {
+   "id": "669",
+   "h": "黑板",
+   "p": "hēibǎn",
+   "m": "papan tulis"
+  },
+  {
+   "id": "723",
+   "h": "句子",
+   "p": "jùzi",
+   "m": "kalimat"
+  },
+  {
+   "id": "736",
+   "h": "课本",
+   "p": "kèběn",
+   "m": "buku pelajaran"
+  },
+  {
+   "id": "738",
+   "h": "课文",
+   "p": "kèwén",
+   "m": "teks pelajaran"
+  },
+  {
+   "id": "749",
+   "h": "历史",
+   "p": "lìshǐ",
+   "m": "sejarah"
+  },
+  {
+   "id": "759",
+   "h": "留学",
+   "p": "liúxué",
+   "m": "belajar di luar negeri"
+  },
+  {
+   "id": "760",
+   "h": "留学生",
+   "p": "liúxuéshēng",
+   "m": "mahasiswa asing"
+  },
+  {
+   "id": "781",
+   "h": "难题",
+   "p": "nántí",
+   "m": "soal sulit, masalah pelik"
+  },
+  {
+   "id": "783",
+   "h": "年级",
+   "p": "niánjí",
+   "m": "tingkat kelas"
+  },
+  {
+   "id": "804",
+   "h": "铅笔",
+   "p": "qiānbǐ",
+   "m": "pensil"
+  },
+  {
+   "id": "828",
+   "h": "声",
+   "p": "shēng",
+   "m": "suara; (kata satuan untuk bunyi)"
+  },
+  {
+   "id": "843",
+   "h": "数学",
+   "p": "shùxué",
+   "m": "matematika"
+  },
+  {
+   "id": "853",
+   "h": "体育",
+   "p": "tǐyù",
+   "m": "olahraga, pendidikan jasmani"
+  },
+  {
+   "id": "867",
+   "h": "外语",
+   "p": "wàiyǔ",
+   "m": "bahasa asing"
+  },
+  {
+   "id": "899",
+   "h": "校园",
+   "p": "xiàoyuán",
+   "m": "lingkungan kampus"
+  },
+  {
+   "id": "900",
+   "h": "校长",
+   "p": "xiàozhǎng",
+   "m": "kepala sekolah, rektor"
+  },
+  {
+   "id": "915",
+   "h": "学期",
+   "p": "xuéqī",
+   "m": "semester"
+  },
+  {
+   "id": "951",
+   "h": "语言",
+   "p": "yǔyán",
+   "m": "bahasa"
+  },
+  {
+   "id": "976",
+   "h": "纸",
+   "p": "zhǐ",
+   "m": "kertas"
+  },
+  {
+   "id": "990",
+   "h": "字典",
+   "p": "zìdiǎn",
+   "m": "kamus (huruf)"
+  },
+  {
+   "id": "1000",
+   "h": "作业",
+   "p": "zuòyè",
+   "m": "pekerjaan rumah, PR"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "hsk2-01",
+ "title": "HSK 2 · Bab 1: Orang & Keluarga",
+ "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "404",
+   "h": "名",
+   "p": "míng",
+   "m": "nama; (kata satuan untuk orang, peringkat)"
+  },
+  {
+   "id": "409",
+   "h": "奶奶",
+   "p": "nǎinai",
+   "m": "nenek (dari pihak ayah)"
+  },
+  {
+   "id": "410",
+   "h": "男孩儿",
+   "p": "nánháir",
+   "m": "anak laki-laki"
+  },
+  {
+   "id": "412",
+   "h": "女孩儿",
+   "p": "nǚháir",
+   "m": "anak perempuan"
+  },
+  {
+   "id": "417",
+   "h": "妻子",
+   "p": "qīzi",
+   "m": "istri"
+  },
+  {
+   "id": "461",
+   "h": "小孩儿",
+   "p": "xiǎoháir",
+   "m": "anak kecil"
+  },
+  {
+   "id": "464",
+   "h": "姓",
+   "p": "xìng",
+   "m": "nama keluarga, marga; bermarga"
+  },
+  {
+   "id": "465",
+   "h": "姓名",
+   "p": "xìngmíng",
+   "m": "nama lengkap"
+  },
+  {
+   "id": "470",
+   "h": "爷爷",
+   "p": "yéye",
+   "m": "kakek (dari pihak ayah)"
+  },
+  {
+   "id": "487",
+   "h": "丈夫",
+   "p": "zhàngfu",
+   "m": "suami"
+  }
+ ]
+}

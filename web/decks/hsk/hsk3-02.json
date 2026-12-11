@@ -1,0 +1,104 @@
+{
+ "id": "hsk3-02",
+ "title": "HSK 3 · Bab 2: Tubuh & Kesehatan",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "502",
+   "h": "矮",
+   "p": "ǎi",
+   "m": "pendek (tubuh), rendah"
+  },
+  {
+   "id": "537",
+   "h": "病人",
+   "p": "bìngrén",
+   "m": "pasien, orang sakit"
+  },
+  {
+   "id": "564",
+   "h": "出院",
+   "p": "chūyuàn",
+   "m": "keluar dari rumah sakit"
+  },
+  {
+   "id": "608",
+   "h": "锻炼",
+   "p": "duànliàn",
+   "m": "berlatih (fisik), berolahraga"
+  },
+  {
+   "id": "612",
+   "h": "耳朵",
+   "p": "ěrduo",
+   "m": "telinga"
+  },
+  {
+   "id": "615",
+   "h": "发烧",
+   "p": "fāshāo",
+   "m": "demam"
+  },
+  {
+   "id": "639",
+   "h": "感冒",
+   "p": "gǎnmào",
+   "m": "pilek, flu; masuk angin"
+  },
+  {
+   "id": "701",
+   "h": "健康",
+   "p": "jiànkāng",
+   "m": "sehat"
+  },
+  {
+   "id": "705",
+   "h": "脚",
+   "p": "jiǎo",
+   "m": "kaki"
+  },
+  {
+   "id": "750",
+   "h": "脸",
+   "p": "liǎn",
+   "m": "wajah, muka"
+  },
+  {
+   "id": "827",
+   "h": "身高",
+   "p": "shēngāo",
+   "m": "tinggi badan"
+  },
+  {
+   "id": "861",
+   "h": "头发",
+   "p": "tóufa",
+   "m": "rambut"
+  },
+  {
+   "id": "864",
+   "h": "腿",
+   "p": "tuǐ",
+   "m": "kaki (tungkai)"
+  },
+  {
+   "id": "916",
+   "h": "牙",
+   "p": "yá",
+   "m": "gigi"
+  },
+  {
+   "id": "989",
+   "h": "住院",
+   "p": "zhùyuàn",
+   "m": "dirawat di rumah sakit"
+  },
+  {
+   "id": "995",
+   "h": "嘴",
+   "p": "zuǐ",
+   "m": "mulut"
+  }
+ ]
+}

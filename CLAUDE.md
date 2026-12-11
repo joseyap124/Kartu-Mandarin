@@ -1,0 +1,42 @@
+# Kartu Mandarin: catatan untuk Claude Code
+
+## Menambah atau mengubah set kartu
+
+Set yang ada di repo muncul sendiri di aplikasi. Aplikasi membaca
+`https://raw.githubusercontent.com/joseyap124/kartu-mandarin/main/web/decks/index.json`
+setiap kali dibuka dengan internet. Kalau tidak ada internet, dipakai salinan `web/decks/` yang
+ikut di dalam build.
+
+1. Buat `web/decks/<id>.json`:
+   ```json
+   { "id": "<id>", "title": "…", "desc": "…", "rev": 1,
+     "cards": [ { "id": "1", "h": "你好", "p": "nǐ hǎo", "m": "halo", "ex": "你好！ Nǐ hǎo! — Halo!" } ] }
+   ```
+   - `p` memakai tanda nada (`nǐ hǎo`), bukan angka. Validasi menolak `ni3`. Dua bacaan dipisah dengan `/`.
+   - `m` ditulis dalam bahasa Indonesia saja.
+   - `ex` opsional. Formatnya `汉字句子。 Pinyin. — Arti.`: bagian hanzi dulu, lalu spasi, lalu sisanya.
+   - `id` kartu harus tetap. Progres disimpan per `<id set>:<id kartu>`, jadi mengganti id kartu
+     (termasuk memindah kata ke bab lain) membuat progres kata itu hilang.
+2. Tambahkan entri ke `web/decks/index.json`: `{id, file, title, desc, count, rev, auto, group, mark}`.
+   - `auto: true` berarti set ditambahkan otomatis. `auto: false` berarti set hanya muncul di **Pustaka**.
+   - Setiap kali isi file diubah, naikkan `rev` di file **dan** di index. Perangkat yang sudah
+     punya set itu akan memperbarui teks kartu tanpa menghapus progres.
+3. Jalankan `npm test`. Tes memeriksa setiap file di `web/decks` dan kecocokannya dengan index.
+   Commit, lalu push ke `main`.
+
+Cara ini hanya bekerja selama repo publik, karena raw.githubusercontent.com tidak bisa membaca repo privat
+tanpa token.
+
+## HSK
+
+`web/decks/hsk/hsk{1-6}-NN.json` berisi 5400 kata dari silabus HSK 3.0 (2025), tingkat 1–6.
+Sumber datanya paket npm `hsk3.1-syllabus` (MIT). Kata dibagi per tema dengan maksimal 50 kata
+per bab, diurutkan HSK 1 → 6. Artinya diterjemahkan oleh Claude, jadi mungkin ada yang keliru.
+Saat memperbaiki arti, naikkan `rev` bab tersebut.
+
+## Tes
+
+- `npm test`: tes unit (node:test).
+- `npm run test:e2e`: Playwright di Chromium. Tes ini memblokir raw.githubusercontent.com supaya
+  memakai salinan lokal.
+- Setelah mengubah daftar file di `web/`, naikkan `CACHE` di `web/sw.js`.

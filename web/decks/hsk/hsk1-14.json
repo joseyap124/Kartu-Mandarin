@@ -1,0 +1,62 @@
+{
+ "id": "hsk1-14",
+ "title": "HSK 1 · Bab 14: Berpikir & Berbicara",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "91",
+   "h": "叫",
+   "p": "jiào",
+   "m": "memanggil, bernama"
+  },
+  {
+   "id": "96",
+   "h": "觉得",
+   "p": "juéde",
+   "m": "merasa, berpendapat"
+  },
+  {
+   "id": "171",
+   "h": "认识",
+   "p": "rènshi",
+   "m": "kenal, mengenal"
+  },
+  {
+   "id": "196",
+   "h": "说",
+   "p": "shuō",
+   "m": "berkata, berbicara"
+  },
+  {
+   "id": "197",
+   "h": "说话",
+   "p": "shuōhuà",
+   "m": "berbicara, bercakap"
+  },
+  {
+   "id": "219",
+   "h": "问",
+   "p": "wèn",
+   "m": "bertanya"
+  },
+  {
+   "id": "220",
+   "h": "问题",
+   "p": "wèntí",
+   "m": "pertanyaan, masalah"
+  },
+  {
+   "id": "233",
+   "h": "想",
+   "p": "xiǎng",
+   "m": "ingin, mau; berpikir; rindu"
+  },
+  {
+   "id": "288",
+   "h": "知道",
+   "p": "zhīdào",
+   "m": "tahu, mengetahui"
+  }
+ ]
+}

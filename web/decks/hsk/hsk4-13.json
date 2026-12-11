@@ -1,0 +1,224 @@
+{
+ "id": "hsk4-13",
+ "title": "HSK 4 · Bab 13: Alam, Cuaca & Hewan",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1130",
+   "h": "大自然",
+   "p": "dàzìrán",
+   "m": "alam"
+  },
+  {
+   "id": "1151",
+   "h": "低温",
+   "p": "dīwēn",
+   "m": "suhu rendah"
+  },
+  {
+   "id": "1155",
+   "h": "地球",
+   "p": "dìqiú",
+   "m": "bumi"
+  },
+  {
+   "id": "1205",
+   "h": "风景",
+   "p": "fēngjǐng",
+   "m": "pemandangan"
+  },
+  {
+   "id": "1239",
+   "h": "高温",
+   "p": "gāowēn",
+   "m": "suhu tinggi"
+  },
+  {
+   "id": "1283",
+   "h": "海洋",
+   "p": "hǎiyáng",
+   "m": "laut, samudra"
+  },
+  {
+   "id": "1286",
+   "h": "寒冷",
+   "p": "hánlěng",
+   "m": "dingin sekali"
+  },
+  {
+   "id": "1305",
+   "h": "环保",
+   "p": "huánbǎo",
+   "m": "ramah lingkungan"
+  },
+  {
+   "id": "1314",
+   "h": "火",
+   "p": "huǒ",
+   "m": "api; populer"
+  },
+  {
+   "id": "1355",
+   "h": "江",
+   "p": "jiāng",
+   "m": "sungai besar"
+  },
+  {
+   "id": "1366",
+   "h": "降温",
+   "p": "jiàngwēn",
+   "m": "suhu turun"
+  },
+  {
+   "id": "1403",
+   "h": "景色",
+   "p": "jǐngsè",
+   "m": "pemandangan"
+  },
+  {
+   "id": "1437",
+   "h": "空气",
+   "p": "kōngqì",
+   "m": "udara"
+  },
+  {
+   "id": "1455",
+   "h": "老虎",
+   "p": "lǎohǔ",
+   "m": "harimau"
+  },
+  {
+   "id": "1471",
+   "h": "凉",
+   "p": "liáng",
+   "m": "dingin, sejuk"
+  },
+  {
+   "id": "1476",
+   "h": "零下",
+   "p": "líng xià",
+   "m": "di bawah nol"
+  },
+  {
+   "id": "1483",
+   "h": "流",
+   "p": "liú",
+   "m": "mengalir"
+  },
+  {
+   "id": "1502",
+   "h": "美景",
+   "p": "měijǐng",
+   "m": "pemandangan indah"
+  },
+  {
+   "id": "1540",
+   "h": "暖和",
+   "p": "nuǎnhuo",
+   "m": "hangat; menghangatkan"
+  },
+  {
+   "id": "1570",
+   "h": "气",
+   "p": "qì",
+   "m": "udara, gas; marah; membuat marah"
+  },
+  {
+   "id": "1571",
+   "h": "气候",
+   "p": "qìhòu",
+   "m": "iklim"
+  },
+  {
+   "id": "1573",
+   "h": "气温",
+   "p": "qìwēn",
+   "m": "suhu udara"
+  },
+  {
+   "id": "1628",
+   "h": "森林",
+   "p": "sēnlín",
+   "m": "hutan"
+  },
+  {
+   "id": "1693",
+   "h": "树林",
+   "p": "shùlín",
+   "m": "hutan kecil"
+  },
+  {
+   "id": "1754",
+   "h": "土",
+   "p": "tǔ",
+   "m": "tanah"
+  },
+  {
+   "id": "1775",
+   "h": "温度",
+   "p": "wēndù",
+   "m": "suhu"
+  },
+  {
+   "id": "1780",
+   "h": "污染",
+   "p": "wūrǎn",
+   "m": "mencemari, polusi"
+  },
+  {
+   "id": "1795",
+   "h": "鲜花",
+   "p": "xiānhuā",
+   "m": "bunga segar"
+  },
+  {
+   "id": "1826",
+   "h": "星星",
+   "p": "xīngxing",
+   "m": "bintang"
+  },
+  {
+   "id": "1833",
+   "h": "熊",
+   "p": "xióng",
+   "m": "beruang"
+  },
+  {
+   "id": "1855",
+   "h": "阳光",
+   "p": "yángguāng",
+   "m": "sinar matahari"
+  },
+  {
+   "id": "1864",
+   "h": "叶子",
+   "p": "yèzi",
+   "m": "daun"
+  },
+  {
+   "id": "1911",
+   "h": "云",
+   "p": "yún",
+   "m": "awan"
+  },
+  {
+   "id": "1949",
+   "h": "植物",
+   "p": "zhíwù",
+   "m": "tumbuhan"
+  },
+  {
+   "id": "1959",
+   "h": "种",
+   "p": "zhòng",
+   "m": "menanam"
+  },
+  {
+   "id": "1981",
+   "h": "自然",
+   "p": "zìrán",
+   "m": "alam; wajar, alami; tentu saja"
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "id": "hsk6-26",
+ "title": "HSK 6 · Bab 26: Hobi, Olahraga & Seni (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3619",
+   "h": "扮演",
+   "p": "bànyǎn",
+   "m": "memerankan"
+  },
+  {
+   "id": "3621",
+   "h": "棒球",
+   "p": "bàngqiú",
+   "m": "bisbol"
+  },
+  {
+   "id": "3635",
+   "h": "悲剧",
+   "p": "bēijù",
+   "m": "tragedi"
+  },
+  {
+   "id": "3664",
+   "h": "博览会",
+   "p": "bólǎnhuì",
+   "m": "pameran besar, ekspo"
+  },
+  {
+   "id": "3707",
+   "h": "参展",
+   "p": "cānzhǎn",
+   "m": "ikut pameran"
+  },
+  {
+   "id": "3730",
+   "h": "场次",
+   "p": "chǎngcì",
+   "m": "jumlah pertunjukan, jadwal tayang"
+  },
+  {
+   "id": "3780",
+   "h": "抽奖",
+   "p": "chōujiǎng",
+   "m": "undian berhadiah"
+  },
+  {
+   "id": "3785",
+   "h": "出场",
+   "p": "chūchǎng",
+   "m": "tampil, masuk arena"
+  },
+  {
+   "id": "3885",
+   "h": "灯笼",
+   "p": "dēnglong",
+   "m": "lampion"
+  },
+  {
+   "id": "3897",
+   "h": "典礼",
+   "p": "diǎnlǐ",
+   "m": "upacara"
+  },
+  {
+   "id": "3906",
+   "h": "钓鱼",
+   "p": "diàoyú",
+   "m": "memancing ikan"
+  },
+  {
+   "id": "3919",
+   "h": "动漫",
+   "p": "dòngmàn",
+   "m": "animasi dan komik"
+  },
+  {
+   "id": "3921",
+   "h": "动听",
+   "p": "dòngtīng",
+   "m": "merdu"
+  },
+  {
+   "id": "3977",
+   "h": "放飞",
+   "p": "fàngfēi",
+   "m": "menerbangkan, melepas (layang-layang, burung)"
+  },
+  {
+   "id": "4014",
+   "h": "改编",
+   "p": "gǎibiān",
+   "m": "mengadaptasi"
+  },
+  {
+   "id": "4042",
+   "h": "歌唱",
+   "p": "gēchàng",
+   "m": "bernyanyi"
+  },
+  {
+   "id": "4110",
+   "h": "国歌",
+   "p": "guógē",
+   "m": "lagu kebangsaan"
+  },
+  {
+   "id": "4164",
+   "h": "滑冰",
+   "p": "huábīng",
+   "m": "berseluncur es"
+  },
+  {
+   "id": "4165",
+   "h": "滑行",
+   "p": "huáxíng",
+   "m": "meluncur"
+  },
+  {
+   "id": "4166",
+   "h": "滑雪",
+   "p": "huáxuě",
+   "m": "bermain ski"
+  },
+  {
+   "id": "4190",
+   "h": "绘画",
+   "p": "huìhuà",
+   "m": "melukis; lukisan"
+  },
+  {
+   "id": "4223",
+   "h": "季军",
+   "p": "jìjūn",
+   "m": "juara ketiga"
+  },
+  {
+   "id": "4266",
+   "h": "奖牌",
+   "p": "jiǎngpái",
+   "m": "medali"
+  },
+  {
+   "id": "4267",
+   "h": "奖品",
+   "p": "jiǎngpǐn",
+   "m": "hadiah (lomba)"
+  },
+  {
+   "id": "4291",
+   "h": "节奏",
+   "p": "jiézòu",
+   "m": "irama, tempo"
+  },
+  {
+   "id": "4301",
+   "h": "金牌",
+   "p": "jīnpái",
+   "m": "medali emas"
+  },
+  {
+   "id": "4328",
+   "h": "竞赛",
+   "p": "jìngsài",
+   "m": "berlomba; kompetisi"
+  },
+  {
+   "id": "4329",
+   "h": "镜头",
+   "p": "jìngtóu",
+   "m": "lensa kamera; adegan, shot"
+  },
+  {
+   "id": "4347",
+   "h": "剧本",
+   "p": "jùběn",
+   "m": "naskah drama, skenario"
+  },
+  {
+   "id": "4349",
+   "h": "俱乐部",
+   "p": "jùlèbù",
+   "m": "klub"
+  },
+  {
+   "id": "4469",
+   "h": "录制",
+   "p": "lùzhì",
+   "m": "merekam (acara, lagu)"
+  },
+  {
+   "id": "4491",
+   "h": "漫画",
+   "p": "mànhuà",
+   "m": "komik, kartun"
+  },
+  {
+   "id": "4518",
+   "h": "民歌",
+   "p": "míngē",
+   "m": "lagu rakyat"
+  },
+  {
+   "id": "4533",
+   "h": "模特儿",
+   "p": "mótèr",
+   "m": "model (peragawati)"
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "id": "hsk6-20",
+ "title": "HSK 6 · Bab 20: Uang & Belanja (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4351",
+   "h": "捐款",
+   "p": "juānkuǎn",
+   "m": "menyumbang uang; donasi"
+  },
+  {
+   "id": "4405",
+   "h": "款",
+   "p": "kuǎn",
+   "m": "dana; model; (kata satuan untuk model produk)"
+  },
+  {
+   "id": "4406",
+   "h": "款式",
+   "p": "kuǎnshì",
+   "m": "model, gaya (desain)"
+  },
+  {
+   "id": "4407",
+   "h": "亏损",
+   "p": "kuīsǔn",
+   "m": "merugi; kerugian"
+  },
+  {
+   "id": "4431",
+   "h": "理财",
+   "p": "lǐcái",
+   "m": "mengelola keuangan"
+  },
+  {
+   "id": "4442",
+   "h": "利息",
+   "p": "lìxī",
+   "m": "bunga (bank)"
+  },
+  {
+   "id": "4459",
+   "h": "流通",
+   "p": "liútōng",
+   "m": "beredar, beredarnya (uang, udara)"
+  },
+  {
+   "id": "4495",
+   "h": "贸易",
+   "p": "màoyì",
+   "m": "perdagangan"
+  },
+  {
+   "id": "4509",
+   "h": "免税",
+   "p": "miǎnshuì",
+   "m": "bebas pajak"
+  },
+  {
+   "id": "4575",
+   "h": "赔偿",
+   "p": "péicháng",
+   "m": "mengganti rugi"
+  },
+  {
+   "id": "4594",
+   "h": "贫困",
+   "p": "pínkùn",
+   "m": "miskin"
+  },
+  {
+   "id": "4682",
+   "h": "券",
+   "p": "quàn",
+   "m": "kupon, voucher"
+  },
+  {
+   "id": "4690",
+   "h": "热门",
+   "p": "rèmén",
+   "m": "populer, laris"
+  },
+  {
+   "id": "4743",
+   "h": "商标",
+   "p": "shāngbiāo",
+   "m": "merek dagang"
+  },
+  {
+   "id": "4750",
+   "h": "上市",
+   "p": "shàngshì",
+   "m": "diluncurkan ke pasar; go public"
+  },
+  {
+   "id": "4786",
+   "h": "实惠",
+   "p": "shíhuì",
+   "m": "keuntungan nyata; terjangkau, hemat"
+  },
+  {
+   "id": "4809",
+   "h": "收购",
+   "p": "shōugòu",
+   "m": "membeli (mengakuisisi)"
+  },
+  {
+   "id": "4810",
+   "h": "收取",
+   "p": "shōuqǔ",
+   "m": "memungut (biaya)"
+  },
+  {
+   "id": "4811",
+   "h": "收益",
+   "p": "shōuyì",
+   "m": "pendapatan, keuntungan"
+  },
+  {
+   "id": "4882",
+   "h": "提取",
+   "p": "tíqǔ",
+   "m": "menarik (uang), mengekstrak"
+  },
+  {
+   "id": "4921",
+   "h": "投资",
+   "p": "tóuzī",
+   "m": "berinvestasi; investasi"
+  },
+  {
+   "id": "4942",
+   "h": "退税",
+   "p": "tuìshuì",
+   "m": "pengembalian pajak"
+  },
+  {
+   "id": "5015",
+   "h": "下单",
+   "p": "xiàdān",
+   "m": "memesan (online)"
+  },
+  {
+   "id": "5030",
+   "h": "现货",
+   "p": "xiànhuò",
+   "m": "barang tersedia (ready stock)"
+  },
+  {
+   "id": "5048",
+   "h": "消耗",
+   "p": "xiāohào",
+   "m": "menghabiskan, mengonsumsi"
+  },
+  {
+   "id": "5062",
+   "h": "新款",
+   "p": "xīnkuǎn",
+   "m": "model baru"
+  },
+  {
+   "id": "5067",
+   "h": "薪水",
+   "p": "xīnshui",
+   "m": "gaji"
+  },
+  {
+   "id": "5078",
+   "h": "性价比",
+   "p": "xìngjiàbǐ",
+   "m": "rasio harga dan kualitas"
+  },
+  {
+   "id": "5207",
+   "h": "余额",
+   "p": "yú’é",
+   "m": "saldo"
+  },
+  {
+   "id": "5268",
+   "h": "账单",
+   "p": "zhàngdān",
+   "m": "tagihan"
+  },
+  {
+   "id": "5297",
+   "h": "支出",
+   "p": "zhīchū",
+   "m": "mengeluarkan (uang); pengeluaran"
+  },
+  {
+   "id": "5375",
+   "h": "资本",
+   "p": "zīběn",
+   "m": "modal"
+  },
+  {
+   "id": "5376",
+   "h": "资产",
+   "p": "zīchǎn",
+   "m": "aset"
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "id": "hsk5-18",
+ "title": "HSK 5 · Bab 18: Pekerjaan & Bisnis (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2774",
+   "h": "名牌",
+   "p": "míngpái",
+   "m": "merek terkenal"
+  },
+  {
+   "id": "2775",
+   "h": "名片",
+   "p": "míngpiàn",
+   "m": "kartu nama"
+  },
+  {
+   "id": "2804",
+   "h": "农民",
+   "p": "nóngmín",
+   "m": "petani"
+  },
+  {
+   "id": "2812",
+   "h": "派",
+   "p": "pài",
+   "m": "mengutus, mengirim (orang)"
+  },
+  {
+   "id": "2817",
+   "h": "培训",
+   "p": "péixùn",
+   "m": "melatih; pelatihan"
+  },
+  {
+   "id": "2820",
+   "h": "配合",
+   "p": "pèihé",
+   "m": "bekerja sama, berkoordinasi"
+  },
+  {
+   "id": "2833",
+   "h": "品牌",
+   "p": "pǐnpái",
+   "m": "merek"
+  },
+  {
+   "id": "2836",
+   "h": "聘请",
+   "p": "pìnqǐng",
+   "m": "mempekerjakan, merekrut"
+  },
+  {
+   "id": "2856",
+   "h": "企业",
+   "p": "qǐyè",
+   "m": "perusahaan"
+  },
+  {
+   "id": "2859",
+   "h": "签",
+   "p": "qiān",
+   "m": "menandatangani"
+  },
+  {
+   "id": "2860",
+   "h": "签订",
+   "p": "qiāndìng",
+   "m": "menandatangani (perjanjian)"
+  },
+  {
+   "id": "2861",
+   "h": "签名",
+   "p": "qiānmíng",
+   "m": "menandatangani; tanda tangan"
+  },
+  {
+   "id": "2862",
+   "h": "签字",
+   "p": "qiānzì",
+   "m": "menandatangani; tanda tangan"
+  },
+  {
+   "id": "2917",
+   "h": "人才",
+   "p": "réncái",
+   "m": "orang berbakat, talenta"
+  },
+  {
+   "id": "2959",
+   "h": "商人",
+   "p": "shāngrén",
+   "m": "pedagang, pengusaha"
+  },
+  {
+   "id": "2960",
+   "h": "商务",
+   "p": "shāngwù",
+   "m": "urusan bisnis"
+  },
+  {
+   "id": "2974",
+   "h": "设立",
+   "p": "shèlì",
+   "m": "mendirikan"
+  },
+  {
+   "id": "2990",
+   "h": "生产",
+   "p": "shēngchǎn",
+   "m": "memproduksi; produksi"
+  },
+  {
+   "id": "3009",
+   "h": "失业",
+   "p": "shīyè",
+   "m": "kehilangan pekerjaan, menganggur"
+  },
+  {
+   "id": "3017",
+   "h": "实施",
+   "p": "shíshī",
+   "m": "melaksanakan"
+  },
+  {
+   "id": "3019",
+   "h": "实习",
+   "p": "shíxí",
+   "m": "magang, praktik kerja"
+  },
+  {
+   "id": "3021",
+   "h": "实行",
+   "p": "shíxíng",
+   "m": "menjalankan, memberlakukan"
+  },
+  {
+   "id": "3040",
+   "h": "事业",
+   "p": "shìyè",
+   "m": "karier, usaha"
+  },
+  {
+   "id": "3157",
+   "h": "团队",
+   "p": "tuánduì",
+   "m": "tim"
+  },
+  {
+   "id": "3165",
+   "h": "退休",
+   "p": "tuìxiū",
+   "m": "pensiun"
+  },
+  {
+   "id": "3258",
+   "h": "项目",
+   "p": "xiàngmù",
+   "m": "proyek, cabang (olahraga)"
+  },
+  {
+   "id": "3274",
+   "h": "协议",
+   "p": "xiéyì",
+   "m": "menyepakati; perjanjian"
+  },
+  {
+   "id": "3344",
+   "h": "业务",
+   "p": "yèwù",
+   "m": "urusan bisnis, pekerjaan"
+  },
+  {
+   "id": "3374",
+   "h": "引进",
+   "p": "yǐnjìn",
+   "m": "memperkenalkan dari luar, mengimpor"
+  },
+  {
+   "id": "3381",
+   "h": "营业",
+   "p": "yíngyè",
+   "m": "beroperasi, buka (usaha)"
+  },
+  {
+   "id": "3392",
+   "h": "用户",
+   "p": "yònghù",
+   "m": "pengguna"
+  },
+  {
+   "id": "3432",
+   "h": "员工",
+   "p": "yuángōng",
+   "m": "karyawan"
+  },
+  {
+   "id": "3478",
+   "h": "召开",
+   "p": "zhàokāi",
+   "m": "menyelenggarakan (rapat)"
+  },
+  {
+   "id": "3503",
+   "h": "职场",
+   "p": "zhíchǎng",
+   "m": "dunia kerja"
+  },
+  {
+   "id": "3504",
+   "h": "职工",
+   "p": "zhígōng",
+   "m": "karyawan, staf"
+  },
+  {
+   "id": "3505",
+   "h": "执行",
+   "p": "zhíxíng",
+   "m": "melaksanakan"
+  },
+  {
+   "id": "3518",
+   "h": "制造",
+   "p": "zhìzào",
+   "m": "memproduksi, membuat"
+  },
+  {
+   "id": "3519",
+   "h": "制作",
+   "p": "zhìzuò",
+   "m": "membuat, memproduksi"
+  },
+  {
+   "id": "3541",
+   "h": "主持",
+   "p": "zhǔchí",
+   "m": "memimpin, menjadi pembawa acara"
+  },
+  {
+   "id": "3545",
+   "h": "主任",
+   "p": "zhǔrèn",
+   "m": "direktur, kepala"
+  },
+  {
+   "id": "3556",
+   "h": "专家",
+   "p": "zhuānjiā",
+   "m": "ahli, pakar"
+  },
+  {
+   "id": "3567",
+   "h": "资格",
+   "p": "zīgé",
+   "m": "kualifikasi"
+  },
+  {
+   "id": "3581",
+   "h": "总部",
+   "p": "zǒngbù",
+   "m": "kantor pusat"
+  },
+  {
+   "id": "3593",
+   "h": "组织",
+   "p": "zǔzhī",
+   "m": "mengorganisasi; organisasi"
+  }
+ ]
+}

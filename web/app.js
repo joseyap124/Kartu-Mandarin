@@ -4,23 +4,26 @@ import { numToMark, tonePieces, pinyinMatches, hanCount } from './lib/pinyin.js'
 import { schedule, nextInterval, reviewQueue, intervalLabel, isMastered, isNew, RATINGS } from './lib/srs.js';
 import { meaningMatches } from './lib/answer.js';
 import { makeCard, makeDeck, parseImport, exportText, readBackup, starterDecks } from './lib/decks.js';
+import { validateDeckFile, deckFromFile, mergeDeck, plan } from './lib/sync.js';
 
 const KEY = 'kartu-mandarin.v1';
+// Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
+const REMOTE = 'https://raw.githubusercontent.com/joseyap124/kartu-mandarin/main/web/decks/';
 const NATIVE = Boolean(window.Capacitor?.isNativePlatform?.());
 const Plugins = window.Capacitor?.Plugins ?? {};
 const app = document.getElementById('app');
 
 /* ---------- state ---------- */
 
-const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8 };
+const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8, autoSay: false };
 let S = load();
 
 function load() {
   try {
     const raw = JSON.parse(localStorage.getItem(KEY) || 'null');
-    if (raw && Array.isArray(raw.decks)) return { ...raw, set: { ...DEFAULT_SET, ...raw.set }, streak: raw.streak || { last: '', n: 0, best: 0 } };
+    if (raw && Array.isArray(raw.decks)) return { removed: [], library: [], ...raw, set: { ...DEFAULT_SET, ...raw.set }, streak: raw.streak || { last: '', n: 0, best: 0 } };
   } catch (e) { /* fall through to a first run */ }
-  return { decks: starterDecks(), set: { ...DEFAULT_SET }, streak: { last: '', n: 0, best: 0 } };
+  return { decks: starterDecks(), set: { ...DEFAULT_SET }, streak: { last: '', n: 0, best: 0 }, removed: [], library: [] };
 }
 function save() {
   try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Penyimpanan penuh atau tidak tersedia. Buat cadangan di Pengaturan.'); }
@@ -86,6 +89,7 @@ const ICONS = {
   review: '<path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/><path d="M12 8v4l3 2"/>',
   left: '<path d="M15 5l-7 7 7 7"/>',
   right: '<path d="M9 5l7 7-7 7"/>',
+  book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/><path d="M9 7h6"/>',
   shuffle: '<path d="M3 7h3c5 0 7 10 12 10h3M3 17h3c2 0 3.2-1.6 4.4-3.6M14 7.6C15 7.2 16.4 7 18 7h3"/><path d="M18 4l3 3-3 3M18 14l3 3-3 3"/>',
 };
 const icon = (n, fill = false) => `<svg viewBox="0 0 24 24" fill="${fill ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>`;
@@ -156,7 +160,7 @@ function route() {
   const deck = id && id !== 'all' ? deckById(id) : null;
   if (id && id !== 'all' && !deck && name !== 'new') { location.replace('#'); return; }
   window.scrollTo(0, 0);
-  const views = { deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, review: reviewView, settings: settingsView };
+  const views = { library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, review: reviewView, settings: settingsView };
   (views[name] || homeView)(deck, id);
 }
 window.addEventListener('hashchange', route);
@@ -187,7 +191,7 @@ function homeView() {
   }).join('');
   app.innerHTML = `${top('Kartu Mandarin', {
     back: '', big: true,
-    actions: `<a class="icon" href="#settings" aria-label="Pengaturan">${icon('gear')}</a>`,
+    actions: `<a class="icon" href="#library" aria-label="Pustaka set">${icon('book')}</a><a class="icon" href="#settings" aria-label="Pengaturan">${icon('gear')}</a>`,
     extra: `<div class="today">
       <div><b>${streakNow()}</b><span>hari beruntun</span></div>
       <div><b>${due}</b><span>perlu diulang</span></div>
@@ -195,7 +199,8 @@ function homeView() {
       ${due + fresh ? `<a class="btn review-cta" href="#review/all">Ulas sekarang: ${[due ? `${due} ulangan` : '', fresh ? `${fresh} kartu baru` : ''].filter(Boolean).join(' + ')}</a>` : ''}`,
   })}
   <div class="page">
-    ${S.decks.length ? `<div class="decks">${tiles}</div>` : `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Buat set pertamamu, atau tempel daftar kata dari Quizlet/Knowt.</p></div>`}
+    ${S.decks.length ? `<div class="decks">${tiles}</div>` : `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Ambil set HSK dari Pustaka, buat set sendiri, atau tempel daftar kata dari Quizlet/Knowt.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>`}
+    <a class="btn wide" href="#library" style="margin-top:14px">${icon('book')} Pustaka: HSK 1–6 dan set lain</a>
   </div>
   <a class="fab" href="#new">${icon('plus')} Set baru</a>`;
 }
@@ -251,6 +256,7 @@ function deckView(d) {
   $('#del')?.addEventListener('click', async () => {
     if (!(await ask(`Hapus set "${d.title}" beserta ${n} kartunya?`))) return;
     S.decks = S.decks.filter((x) => x !== d);
+    if (d.src && !S.removed.includes(d.src)) S.removed.push(d.src);
     save();
     location.replace('#');
   });
@@ -369,8 +375,14 @@ function flashView(d) {
     $('#prev').addEventListener('click', () => { st.i = Math.max(0, st.i - 1); st.flip = false; draw(); });
     $('#next').addEventListener('click', () => { st.i++; st.flip = false; draw(); });
     swipe($('#wrap'), (dir) => mark(dir > 0));
+    // Suara otomatis: read the hanzi as soon as it is on screen.
+    if (S.set.autoSay && frontIsHanzi() && !st.flip) speak(c.h);
   };
-  const flip = () => { st.flip = !st.flip; $('#card').classList.toggle('flip', st.flip); };
+  const flip = () => {
+    st.flip = !st.flip;
+    $('#card').classList.toggle('flip', st.flip);
+    if (S.set.autoSay && st.flip && !frontIsHanzi()) speak(st.order[st.i].h);
+  };
   const mark = (ok) => {
     const c = st.order[st.i];
     if (!c) return;
@@ -390,7 +402,8 @@ function flashView(d) {
   app.innerHTML = `${top(d.title, { back: `#deck/${d.id}` })}<div class="page study">
     <div class="tools"><button type="button" class="chip" id="shuf" aria-pressed="false">${icon('shuffle')} Acak</button>
       <button type="button" class="chip" id="front" aria-pressed="${!frontIsHanzi()}">Depan: ${frontIsHanzi() ? 'hanzi' : 'arti'}</button>
-      <button type="button" class="chip" id="showpy" aria-pressed="${S.set.showPy}">Pinyin di depan</button></div>
+      <button type="button" class="chip" id="showpy" aria-pressed="${S.set.showPy}">Pinyin di depan</button>
+      <button type="button" class="chip" id="autosay" aria-pressed="${S.set.autoSay}">${icon('sound')} Suara otomatis</button></div>
     <div class="study" id="stage"></div></div>`;
   $('#shuf').addEventListener('click', (e) => {
     st.shuffled = !st.shuffled;
@@ -401,6 +414,12 @@ function flashView(d) {
   });
   $('#front').addEventListener('click', (e) => { S.set.front = frontIsHanzi() ? 'm' : 'h'; save(); e.currentTarget.textContent = `Depan: ${frontIsHanzi() ? 'hanzi' : 'arti'}`; e.currentTarget.setAttribute('aria-pressed', !frontIsHanzi()); st.flip = false; draw(); });
   $('#showpy').addEventListener('click', (e) => { S.set.showPy = !S.set.showPy; save(); e.currentTarget.setAttribute('aria-pressed', S.set.showPy); draw(); });
+  $('#autosay').addEventListener('click', (e) => {
+    S.set.autoSay = !S.set.autoSay; save();
+    e.currentTarget.setAttribute('aria-pressed', S.set.autoSay);
+    toast(S.set.autoSay ? 'Hanzi dibacakan otomatis setiap kartu muncul.' : 'Suara otomatis mati. Ketuk 🔊 untuk mendengar.');
+    if (S.set.autoSay) speak(st.order[st.i]?.h || '');
+  });
   const keys = (e) => {
     if (e.target.matches('input, textarea')) return;
     if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (st.i < st.order.length) flip(); }
@@ -747,6 +766,135 @@ function reviewView(d) {
   draw();
 }
 
+/* ---------- sets from the repository ---------- */
+
+async function getJSON(name, { remote = true } = {}) {
+  if (remote) {
+    try {
+      const ctl = new AbortController();
+      const t = setTimeout(() => ctl.abort(), 8000);
+      const res = await fetch(`${REMOTE}${name}?t=${Date.now()}`, { signal: ctl.signal, cache: 'no-store' });
+      clearTimeout(t);
+      if (res.ok) return await res.json();
+    } catch (e) { /* offline: use the copy inside the app */ }
+  }
+  const res = await fetch(`decks/${name}`);
+  if (!res.ok) throw new Error(`decks/${name}: ${res.status}`);
+  return res.json();
+}
+
+async function fetchSet(entry) {
+  const file = await getJSON(entry.file);
+  const errs = validateDeckFile(file);
+  if (errs.length) throw new Error(`${entry.file}: ${errs[0]}`);
+  return file;
+}
+
+let syncing = null;
+/** Adds new auto sets and updates added sets whose file changed. */
+function syncDecks({ quiet = true } = {}) {
+  if (syncing) return syncing;
+  syncing = (async () => {
+    let index;
+    try { index = await getJSON('index.json'); } catch (e) { if (!quiet) toast('Pustaka tidak bisa dibuka.'); return 0; }
+    S.library = (index.decks || []).map((e) => ({ id: e.id, file: e.file, title: e.title, desc: e.desc || '', count: e.count || 0, group: e.group || '', mark: e.mark || '', auto: Boolean(e.auto), rev: e.rev || 1 }));
+    const { add, update } = plan(index, S.decks, S.removed);
+    let changed = 0;
+    for (const e of add) {
+      try { S.decks.push(deckFromFile(await fetchSet(e))); changed++; } catch (err) { if (!quiet) toast(err.message); }
+    }
+    for (const e of update) {
+      try {
+        const file = await fetchSet(e);
+        const i = S.decks.findIndex((d) => d.src === e.id);
+        if (i >= 0) { S.decks[i] = mergeDeck(S.decks[i], file); changed++; }
+      } catch (err) { if (!quiet) toast(err.message); }
+    }
+    S.lastSync = Date.now();
+    save();
+    if (changed) toast(`${changed} set diperbarui dari repo.`);
+    else if (!quiet) toast('Semua set sudah terbaru.');
+    const name = location.hash.replace(/^#\/?/, '').split('/')[0];
+    if (['', 'library'].includes(name)) route();
+    return changed;
+  })().finally(() => { syncing = null; });
+  return syncing;
+}
+
+function libraryView() {
+  const have = new Map(S.decks.filter((d) => d.src).map((d) => [d.src, d]));
+  const groups = [];
+  for (const e of S.library) {
+    const g = e.group || 'Set lain';
+    let row = groups.find((x) => x.name === g);
+    if (!row) groups.push(row = { name: g, items: [] });
+    row.items.push(e);
+  }
+  const tile = (e) => {
+    const d = have.get(e.id);
+    const mark = e.mark || (e.title.match(/\p{Script=Han}/u) || ['字'])[0];
+    return `<div class="tile" style="cursor:default"><div class="tzg"><span>${esc(mark)}</span></div>
+      <div><h3>${esc(e.title)}</h3><div class="meta">${e.count} kata${e.desc ? ` · ${esc(e.desc)}` : ''}</div>
+      <div class="row" style="margin-top:8px">${d ? `<a class="btn" href="#deck/${esc(d.id)}">Buka</a><span class="muted" style="font-size:13px">Sudah ditambahkan</span>` : `<button type="button" class="btn primary" data-add="${esc(e.id)}">Tambahkan</button>`}</div></div></div>`;
+  };
+  const open = new Set(S.libOpen || []);
+  app.innerHTML = `${top('Pustaka', { actions: '<button type="button" class="btn" id="sync" style="border-color:#fff;background:transparent;color:#fff">Periksa pembaruan</button>' })}
+  <div class="page" style="display:flex;flex-direction:column;gap:14px">
+    <p class="help">Set di sini disimpan di repo GitHub. Set baru yang dibuat lewat Claude Code masuk otomatis saat aplikasi dibuka. HSK ditambahkan per bab: satu tema per bab, paling banyak 50 kata. Kemajuan belajarmu tidak hilang saat set diperbarui.</p>
+    ${groups.length ? groups.map((g) => {
+      const added = g.items.filter((e) => have.has(e.id)).length;
+      const words = g.items.reduce((n, e) => n + (e.count || 0), 0);
+      const left = g.items.length - added;
+      return `<details data-group="${esc(g.name)}" ${open.has(g.name) ? 'open' : ''}><summary>${esc(g.name)}<span class="muted" style="font-weight:500;margin-left:8px">${g.items.length} bab · ${words} kata${added ? ` · ${added} ditambahkan` : ''}</span></summary>
+        ${left > 1 ? `<button type="button" class="btn" data-addall="${esc(g.name)}" style="margin:4px 0 12px">Tambahkan semua bab (${left})</button>` : ''}
+        <div class="decks">${g.items.map(tile).join('')}</div></details>`;
+    }).join('') : '<div class="empty"><p>Pustaka sedang dimuat…</p></div>'}
+    ${S.lastSync ? `<p class="help">Terakhir diperiksa ${new Date(S.lastSync).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short' })}.</p>` : ''}
+  </div>`;
+  $('#sync').addEventListener('click', () => syncDecks({ quiet: false }));
+  $$('details[data-group]').forEach((el) => el.addEventListener('toggle', () => {
+    const set = new Set(S.libOpen || []);
+    if (el.open) set.add(el.dataset.group); else set.delete(el.dataset.group);
+    S.libOpen = [...set];
+    save();
+  }));
+  const addOne = async (e) => {
+    const deck = deckFromFile(await fetchSet(e));
+    if (S.decks.some((d) => d.src === e.id)) return 0;
+    S.decks.push(deck);
+    S.removed = S.removed.filter((x) => x !== e.id);
+    return deck.cards.length;
+  };
+  $$('[data-add]').forEach((b) => b.addEventListener('click', async () => {
+    const e = S.library.find((x) => x.id === b.dataset.add);
+    b.disabled = true; b.textContent = 'Mengunduh…';
+    try {
+      const n = await addOne(e);
+      save();
+      toast(`${e.title} ditambahkan: ${n} kartu.`);
+      libraryView();
+    } catch (err) { toast(`Gagal: ${err.message}`); b.disabled = false; b.textContent = 'Tambahkan'; }
+  }));
+  $$('[data-addall]').forEach((b) => b.addEventListener('click', async () => {
+    const todo = S.library.filter((e) => (e.group || 'Set lain') === b.dataset.addall && !have.has(e.id));
+    $$('[data-add], [data-addall]').forEach((x) => { x.disabled = true; });
+    let done = 0; let cards = 0; let failed = 0;
+    const queue = [...todo];
+    const worker = async () => {
+      for (let e = queue.shift(); e; e = queue.shift()) {
+        try { cards += await addOne(e); } catch (err) { failed++; }
+        done++;
+        b.textContent = `Mengunduh ${done}/${todo.length}…`;
+      }
+    };
+    await Promise.all(Array.from({ length: 4 }, worker));
+    save();
+    toast(failed ? `${todo.length - failed} bab ditambahkan, ${failed} gagal. Coba lagi nanti.` : `${todo.length} bab ditambahkan: ${cards} kartu.`);
+    libraryView();
+  }));
+  if (!S.library.length) syncDecks();
+}
+
 /* ---------- settings ---------- */
 
 function settingsView() {
@@ -755,6 +903,7 @@ function settingsView() {
     <div class="q">
       <label class="switch"><input type="checkbox" id="strict" ${s.strict ? 'checked' : ''}> Nada pinyin harus benar saat menulis</label>
       <label class="switch"><input type="checkbox" id="showPy" ${s.showPy ? 'checked' : ''}> Tampilkan pinyin di sisi depan kartu</label>
+      <label class="switch"><input type="checkbox" id="autoSay" ${s.autoSay ? 'checked' : ''}> Bacakan hanzi otomatis di mode Kartu</label>
       <div class="field"><label for="front">Sisi depan kartu</label><select id="front"><option value="h">Hanzi (latihan membaca)</option><option value="m">Arti (latihan mengingat hanzi)</option></select></div>
       <div class="field"><label for="newLimit">Kartu baru per sesi Ulasan</label><input type="number" id="newLimit" min="0" max="200" value="${s.newLimit}"></div>
       <div class="field"><label for="rate">Kecepatan suara</label><select id="rate"><option value="0.6">Lambat</option><option value="0.8">Sedang</option><option value="1">Normal</option></select></div>
@@ -777,6 +926,7 @@ function settingsView() {
   const bind = (id, fn) => $(`#${id}`).addEventListener('change', (e) => { fn(e.target); save(); });
   bind('strict', (el) => { s.strict = el.checked; });
   bind('showPy', (el) => { s.showPy = el.checked; });
+  bind('autoSay', (el) => { s.autoSay = el.checked; });
   bind('front', (el) => { s.front = el.value; });
   bind('newLimit', (el) => { s.newLimit = Math.max(0, Math.min(200, Number(el.value) || 0)); });
   bind('rate', (el) => { s.rate = Number(el.value); });
@@ -817,5 +967,6 @@ function applyTheme() {
 
 applyTheme();
 route();
+syncDecks();
 if (window.speechSynthesis) window.speechSynthesis.getVoices();
 if (!NATIVE && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

@@ -1,0 +1,296 @@
+{
+ "id": "hsk5-38",
+ "title": "HSK 5 · Bab 38: Kata Sifat & Keadaan (1/3)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2005",
+   "h": "安",
+   "p": "ān",
+   "m": "aman, tenang; memasang"
+  },
+  {
+   "id": "2009",
+   "h": "暗",
+   "p": "àn",
+   "m": "gelap, redup"
+  },
+  {
+   "id": "2012",
+   "h": "白",
+   "p": "bái",
+   "m": "putih; sia-sia, percuma"
+  },
+  {
+   "id": "2019",
+   "h": "薄",
+   "p": "báo",
+   "m": "tipis"
+  },
+  {
+   "id": "2026",
+   "h": "宝贵",
+   "p": "bǎoguì",
+   "m": "berharga"
+  },
+  {
+   "id": "2058",
+   "h": "便利",
+   "p": "biànlì",
+   "m": "praktis, mudah; memudahkan"
+  },
+  {
+   "id": "2073",
+   "h": "不利",
+   "p": "búlì",
+   "m": "merugikan, tidak menguntungkan"
+  },
+  {
+   "id": "2077",
+   "h": "不得了",
+   "p": "bùdéliǎo",
+   "m": "luar biasa, gawat"
+  },
+  {
+   "id": "2079",
+   "h": "不良",
+   "p": "bùliáng",
+   "m": "buruk, tidak baik"
+  },
+  {
+   "id": "2119",
+   "h": "超级",
+   "p": "chāojí",
+   "m": "super"
+  },
+  {
+   "id": "2129",
+   "h": "彻底",
+   "p": "chèdǐ",
+   "m": "tuntas, menyeluruh"
+  },
+  {
+   "id": "2130",
+   "h": "沉",
+   "p": "chén",
+   "m": "tenggelam; berat"
+  },
+  {
+   "id": "2148",
+   "h": "成熟",
+   "p": "chéngshú",
+   "m": "matang, dewasa"
+  },
+  {
+   "id": "2160",
+   "h": "充分",
+   "p": "chōngfèn",
+   "m": "cukup, sepenuhnya"
+  },
+  {
+   "id": "2163",
+   "h": "充足",
+   "p": "chōngzú",
+   "m": "cukup, memadai"
+  },
+  {
+   "id": "2168",
+   "h": "丑",
+   "p": "chǒu",
+   "m": "jelek"
+  },
+  {
+   "id": "2169",
+   "h": "臭",
+   "p": "chòu",
+   "m": "bau busuk"
+  },
+  {
+   "id": "2174",
+   "h": "出色",
+   "p": "chūsè",
+   "m": "menonjol, luar biasa"
+  },
+  {
+   "id": "2229",
+   "h": "大型",
+   "p": "dàxíng",
+   "m": "berukuran besar"
+  },
+  {
+   "id": "2238",
+   "h": "单",
+   "p": "dān",
+   "m": "tunggal; hanya; daftar"
+  },
+  {
+   "id": "2241",
+   "h": "单一",
+   "p": "dānyī",
+   "m": "tunggal, monoton"
+  },
+  {
+   "id": "2244",
+   "h": "淡",
+   "p": "dàn",
+   "m": "tawar, hambar; pudar"
+  },
+  {
+   "id": "2295",
+   "h": "独立",
+   "p": "dúlì",
+   "m": "merdeka, mandiri"
+  },
+  {
+   "id": "2296",
+   "h": "独特",
+   "p": "dútè",
+   "m": "unik, khas"
+  },
+  {
+   "id": "2318",
+   "h": "发达",
+   "p": "fādá",
+   "m": "maju, berkembang"
+  },
+  {
+   "id": "2330",
+   "h": "反",
+   "p": "fǎn",
+   "m": "terbalik; menentang; malah"
+  },
+  {
+   "id": "2386",
+   "h": "高大",
+   "p": "gāodà",
+   "m": "tinggi besar"
+  },
+  {
+   "id": "2389",
+   "h": "高级",
+   "p": "gāojí",
+   "m": "tingkat tinggi, mewah"
+  },
+  {
+   "id": "2391",
+   "h": "高效",
+   "p": "gāoxiào",
+   "m": "efisien"
+  },
+  {
+   "id": "2404",
+   "h": "根本",
+   "p": "gēnběn",
+   "m": "dasar; mendasar; sama sekali"
+  },
+  {
+   "id": "2422",
+   "h": "古",
+   "p": "gǔ",
+   "m": "kuno"
+  },
+  {
+   "id": "2425",
+   "h": "古老",
+   "p": "gǔlǎo",
+   "m": "kuno, tua"
+  },
+  {
+   "id": "2437",
+   "h": "光明",
+   "p": "guāngmíng",
+   "m": "terang; cerah (masa depan)"
+  },
+  {
+   "id": "2439",
+   "h": "广",
+   "p": "guǎng",
+   "m": "luas"
+  },
+  {
+   "id": "2441",
+   "h": "广大",
+   "p": "guǎngdà",
+   "m": "luas, banyak (orang)"
+  },
+  {
+   "id": "2442",
+   "h": "广泛",
+   "p": "guǎngfàn",
+   "m": "luas, ekstensif"
+  },
+  {
+   "id": "2454",
+   "h": "过度",
+   "p": "guòdù",
+   "m": "berlebihan"
+  },
+  {
+   "id": "2455",
+   "h": "过分",
+   "p": "guòfèn",
+   "m": "keterlaluan"
+  },
+  {
+   "id": "2482",
+   "h": "黑",
+   "p": "hēi",
+   "m": "hitam, gelap"
+  },
+  {
+   "id": "2483",
+   "h": "红",
+   "p": "hóng",
+   "m": "merah; populer"
+  },
+  {
+   "id": "2495",
+   "h": "滑",
+   "p": "huá",
+   "m": "licin; meluncur"
+  },
+  {
+   "id": "2504",
+   "h": "缓慢",
+   "p": "huǎnmàn",
+   "m": "lambat, pelan"
+  },
+  {
+   "id": "2507",
+   "h": "灰",
+   "p": "huī",
+   "m": "abu, debu; abu-abu"
+  },
+  {
+   "id": "2510",
+   "h": "灰色",
+   "p": "huīsè",
+   "m": "warna abu-abu"
+  },
+  {
+   "id": "2521",
+   "h": "激烈",
+   "p": "jīliè",
+   "m": "sengit, intens"
+  },
+  {
+   "id": "2537",
+   "h": "集中",
+   "p": "jízhōng",
+   "m": "memusatkan; terpusat"
+  },
+  {
+   "id": "2564",
+   "h": "艰苦",
+   "p": "jiānkǔ",
+   "m": "sulit dan berat"
+  },
+  {
+   "id": "2607",
+   "h": "紧",
+   "p": "jǐn",
+   "m": "ketat, kencang; mengencangkan"
+  }
+ ]
+}

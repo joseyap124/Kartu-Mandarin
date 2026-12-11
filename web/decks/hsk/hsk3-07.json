@@ -1,0 +1,206 @@
+{
+ "id": "hsk3-07",
+ "title": "HSK 3 · Bab 7: Tempat & Arah",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "517",
+   "h": "北",
+   "p": "běi",
+   "m": "utara"
+  },
+  {
+   "id": "518",
+   "h": "北方",
+   "p": "běifāng",
+   "m": "daerah utara"
+  },
+  {
+   "id": "560",
+   "h": "城市",
+   "p": "chéngshì",
+   "m": "kota"
+  },
+  {
+   "id": "590",
+   "h": "地点",
+   "p": "dìdiǎn",
+   "m": "tempat, lokasi"
+  },
+  {
+   "id": "591",
+   "h": "地方",
+   "p": "dìfang",
+   "m": "tempat"
+  },
+  {
+   "id": "592",
+   "h": "地图",
+   "p": "dìtú",
+   "m": "peta"
+  },
+  {
+   "id": "597",
+   "h": "东",
+   "p": "dōng",
+   "m": "timur"
+  },
+  {
+   "id": "598",
+   "h": "东北",
+   "p": "dōngběi",
+   "m": "timur laut; Dongbei (Tiongkok timur laut)"
+  },
+  {
+   "id": "599",
+   "h": "东方",
+   "p": "dōngfāng",
+   "m": "timur, dunia timur"
+  },
+  {
+   "id": "600",
+   "h": "东南",
+   "p": "dōngnán",
+   "m": "tenggara"
+  },
+  {
+   "id": "622",
+   "h": "方向",
+   "p": "fāngxiàng",
+   "m": "arah"
+  },
+  {
+   "id": "633",
+   "h": "附近",
+   "p": "fùjìn",
+   "m": "sekitar, dekat"
+  },
+  {
+   "id": "648",
+   "h": "公园",
+   "p": "gōngyuán",
+   "m": "taman"
+  },
+  {
+   "id": "658",
+   "h": "国家",
+   "p": "guójiā",
+   "m": "negara"
+  },
+  {
+   "id": "675",
+   "h": "花园",
+   "p": "huāyuán",
+   "m": "taman, kebun"
+  },
+  {
+   "id": "743",
+   "h": "来自",
+   "p": "láizì",
+   "m": "berasal dari"
+  },
+  {
+   "id": "770",
+   "h": "面前",
+   "p": "miànqián",
+   "m": "di hadapan"
+  },
+  {
+   "id": "774",
+   "h": "南",
+   "p": "nán",
+   "m": "selatan"
+  },
+  {
+   "id": "776",
+   "h": "南方",
+   "p": "nánfāng",
+   "m": "daerah selatan"
+  },
+  {
+   "id": "826",
+   "h": "身边",
+   "p": "shēnbiān",
+   "m": "di sisi, di dekat"
+  },
+  {
+   "id": "832",
+   "h": "市",
+   "p": "shì",
+   "m": "kota"
+  },
+  {
+   "id": "835",
+   "h": "世界",
+   "p": "shìjiè",
+   "m": "dunia"
+  },
+  {
+   "id": "854",
+   "h": "体育馆",
+   "p": "tǐyùguǎn",
+   "m": "gedung olahraga"
+  },
+  {
+   "id": "863",
+   "h": "图书馆",
+   "p": "túshūguǎn",
+   "m": "perpustakaan"
+  },
+  {
+   "id": "865",
+   "h": "外地",
+   "p": "wàidì",
+   "m": "daerah lain, luar kota"
+  },
+  {
+   "id": "880",
+   "h": "西",
+   "p": "xī",
+   "m": "barat"
+  },
+  {
+   "id": "881",
+   "h": "西北",
+   "p": "xīběi",
+   "m": "barat laut"
+  },
+  {
+   "id": "882",
+   "h": "西方",
+   "p": "xīfāng",
+   "m": "barat, dunia Barat"
+  },
+  {
+   "id": "884",
+   "h": "西南",
+   "p": "xīnán",
+   "m": "barat daya"
+  },
+  {
+   "id": "897",
+   "h": "小区",
+   "p": "xiǎoqū",
+   "m": "kompleks perumahan"
+  },
+  {
+   "id": "955",
+   "h": "园",
+   "p": "yuán",
+   "m": "taman, kebun"
+  },
+  {
+   "id": "981",
+   "h": "中",
+   "p": "zhōng",
+   "m": "tengah, dalam"
+  },
+  {
+   "id": "982",
+   "h": "中间",
+   "p": "zhōngjiān",
+   "m": "tengah, di antara"
+  }
+ ]
+}

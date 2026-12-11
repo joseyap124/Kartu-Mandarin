@@ -1,0 +1,182 @@
+{
+ "id": "hsk4-02",
+ "title": "HSK 4 · Bab 2: Orang & Keluarga",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1174",
+   "h": "对方",
+   "p": "duìfāng",
+   "m": "pihak lain, lawan"
+  },
+  {
+   "id": "1177",
+   "h": "队员",
+   "p": "duìyuán",
+   "m": "anggota tim"
+  },
+  {
+   "id": "1184",
+   "h": "儿童",
+   "p": "értóng",
+   "m": "anak-anak"
+  },
+  {
+   "id": "1210",
+   "h": "父母",
+   "p": "fùmǔ",
+   "m": "orang tua (ayah dan ibu)"
+  },
+  {
+   "id": "1211",
+   "h": "父女",
+   "p": "fùnǚ",
+   "m": "ayah dan anak perempuan"
+  },
+  {
+   "id": "1212",
+   "h": "父亲",
+   "p": "fùqīn",
+   "m": "ayah"
+  },
+  {
+   "id": "1217",
+   "h": "父子",
+   "p": "fùzǐ",
+   "m": "ayah dan anak laki-laki"
+  },
+  {
+   "id": "1264",
+   "h": "姑娘",
+   "p": "gūniang",
+   "m": "gadis"
+  },
+  {
+   "id": "1310",
+   "h": "会员",
+   "p": "huìyuán",
+   "m": "anggota, member"
+  },
+  {
+   "id": "1340",
+   "h": "家庭",
+   "p": "jiātíng",
+   "m": "keluarga"
+  },
+  {
+   "id": "1344",
+   "h": "家长",
+   "p": "jiāzhǎng",
+   "m": "orang tua (wali murid)"
+  },
+  {
+   "id": "1514",
+   "h": "母女",
+   "p": "mǔnǚ",
+   "m": "ibu dan anak perempuan"
+  },
+  {
+   "id": "1515",
+   "h": "母亲",
+   "p": "mǔqīn",
+   "m": "ibu"
+  },
+  {
+   "id": "1516",
+   "h": "母子",
+   "p": "mǔzǐ",
+   "m": "ibu dan anak laki-laki"
+  },
+  {
+   "id": "1524",
+   "h": "男士",
+   "p": "nánshì",
+   "m": "pria, tuan"
+  },
+  {
+   "id": "1527",
+   "h": "男性",
+   "p": "nánxìng",
+   "m": "laki-laki (jenis kelamin)"
+  },
+  {
+   "id": "1539",
+   "h": "女性",
+   "p": "nǚxìng",
+   "m": "perempuan (jenis kelamin)"
+  },
+  {
+   "id": "1584",
+   "h": "亲戚",
+   "p": "qīnqi",
+   "m": "kerabat, saudara"
+  },
+  {
+   "id": "1587",
+   "h": "青年",
+   "p": "qīngnián",
+   "m": "pemuda, kaum muda"
+  },
+  {
+   "id": "1638",
+   "h": "少年",
+   "p": "shàonián",
+   "m": "remaja"
+  },
+  {
+   "id": "1653",
+   "h": "师傅",
+   "p": "shīfu",
+   "m": "tukang, ahli; sebutan untuk sopir atau tukang"
+  },
+  {
+   "id": "1711",
+   "h": "孙女",
+   "p": "sūnnǚ",
+   "m": "cucu perempuan"
+  },
+  {
+   "id": "1712",
+   "h": "孙子",
+   "p": "sūnzi",
+   "m": "cucu laki-laki"
+  },
+  {
+   "id": "1813",
+   "h": "小伙子",
+   "p": "xiǎohuǒzi",
+   "m": "pemuda, cowok"
+  },
+  {
+   "id": "1829",
+   "h": "性别",
+   "p": "xìngbié",
+   "m": "jenis kelamin"
+  },
+  {
+   "id": "1832",
+   "h": "兄弟",
+   "p": "xiōngdì",
+   "m": "saudara laki-laki"
+  },
+  {
+   "id": "1890",
+   "h": "友情",
+   "p": "yǒuqíng",
+   "m": "persahabatan"
+  },
+  {
+   "id": "1893",
+   "h": "友谊",
+   "p": "yǒuyì",
+   "m": "persahabatan"
+  },
+  {
+   "id": "1907",
+   "h": "约会",
+   "p": "yuēhuì",
+   "m": "berkencan; janji temu, kencan"
+  }
+ ]
+}

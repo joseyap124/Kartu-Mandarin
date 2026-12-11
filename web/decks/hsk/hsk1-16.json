@@ -1,0 +1,80 @@
+{
+ "id": "hsk1-16",
+ "title": "HSK 1 · Bab 16: Kata Sifat & Keadaan",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "25",
+   "h": "大",
+   "p": "dà",
+   "m": "besar"
+  },
+  {
+   "id": "44",
+   "h": "对",
+   "p": "duì",
+   "m": "benar, betul; kepada, terhadap"
+  },
+  {
+   "id": "46",
+   "h": "多",
+   "p": "duō",
+   "m": "banyak; lebih dari; berapa"
+  },
+  {
+   "id": "71",
+   "h": "好",
+   "p": "hǎo",
+   "m": "baik, bagus"
+  },
+  {
+   "id": "73",
+   "h": "好看",
+   "p": "hǎokàn",
+   "m": "bagus dilihat, cantik"
+  },
+  {
+   "id": "74",
+   "h": "好听",
+   "p": "hǎotīng",
+   "m": "enak didengar, merdu"
+  },
+  {
+   "id": "75",
+   "h": "好玩儿",
+   "p": "hǎowánr",
+   "m": "seru, menyenangkan"
+  },
+  {
+   "id": "118",
+   "h": "忙",
+   "p": "máng",
+   "m": "sibuk"
+  },
+  {
+   "id": "158",
+   "h": "漂亮",
+   "p": "piàoliang",
+   "m": "cantik, indah"
+  },
+  {
+   "id": "180",
+   "h": "少",
+   "p": "shǎo",
+   "m": "sedikit; kurang"
+  },
+  {
+   "id": "234",
+   "h": "小",
+   "p": "xiǎo",
+   "m": "kecil"
+  },
+  {
+   "id": "242",
+   "h": "新",
+   "p": "xīn",
+   "m": "baru"
+  }
+ ]
+}

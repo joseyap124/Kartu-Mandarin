@@ -1,0 +1,236 @@
+{
+ "id": "hsk4-24",
+ "title": "HSK 4 · Bab 24: Kata Sifat & Keadaan (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1013",
+   "h": "棒",
+   "p": "bàng",
+   "m": "hebat, keren"
+  },
+  {
+   "id": "1032",
+   "h": "标准",
+   "p": "biāozhǔn",
+   "m": "standar; baku"
+  },
+  {
+   "id": "1044",
+   "h": "不便",
+   "p": "búbiàn",
+   "m": "tidak praktis, merepotkan"
+  },
+  {
+   "id": "1079",
+   "h": "成功",
+   "p": "chénggōng",
+   "m": "berhasil; sukses"
+  },
+  {
+   "id": "1085",
+   "h": "迟",
+   "p": "chí",
+   "m": "terlambat, lambat"
+  },
+  {
+   "id": "1105",
+   "h": "粗",
+   "p": "cū",
+   "m": "kasar, tebal (garis)"
+  },
+  {
+   "id": "1110",
+   "h": "错误",
+   "p": "cuòwù",
+   "m": "salah; kesalahan"
+  },
+  {
+   "id": "1126",
+   "h": "大量",
+   "p": "dàliàng",
+   "m": "sejumlah besar, banyak"
+  },
+  {
+   "id": "1149",
+   "h": "低",
+   "p": "dī",
+   "m": "rendah; menunduk"
+  },
+  {
+   "id": "1182",
+   "h": "多样",
+   "p": "duōyàng",
+   "m": "beragam"
+  },
+  {
+   "id": "1204",
+   "h": "丰富",
+   "p": "fēngfù",
+   "m": "kaya, melimpah"
+  },
+  {
+   "id": "1214",
+   "h": "复杂",
+   "p": "fùzá",
+   "m": "rumit"
+  },
+  {
+   "id": "1220",
+   "h": "干",
+   "p": "gān",
+   "m": "kering"
+  },
+  {
+   "id": "1259",
+   "h": "共同",
+   "p": "gòngtóng",
+   "m": "bersama, bersama-sama"
+  },
+  {
+   "id": "1274",
+   "h": "光",
+   "p": "guāng",
+   "m": "cahaya; licin; habis; hanya"
+  },
+  {
+   "id": "1296",
+   "h": "厚",
+   "p": "hòu",
+   "m": "tebal"
+  },
+  {
+   "id": "1319",
+   "h": "基本",
+   "p": "jīběn",
+   "m": "dasar; pada dasarnya"
+  },
+  {
+   "id": "1345",
+   "h": "假",
+   "p": "jiǎ",
+   "m": "palsu"
+  },
+  {
+   "id": "1436",
+   "h": "空",
+   "p": "kōng",
+   "m": "kosong"
+  },
+  {
+   "id": "1441",
+   "h": "苦",
+   "p": "kǔ",
+   "m": "pahit; susah"
+  },
+  {
+   "id": "1444",
+   "h": "快速",
+   "p": "kuàisù",
+   "m": "cepat"
+  },
+  {
+   "id": "1446",
+   "h": "困难",
+   "p": "kùnnan",
+   "m": "sulit; kesulitan"
+  },
+  {
+   "id": "1464",
+   "h": "厉害",
+   "p": "lìhai",
+   "m": "hebat; parah"
+  },
+  {
+   "id": "1474",
+   "h": "亮",
+   "p": "liàng",
+   "m": "terang; menyala"
+  },
+  {
+   "id": "1486",
+   "h": "流行",
+   "p": "liúxíng",
+   "m": "populer, tren"
+  },
+  {
+   "id": "1492",
+   "h": "乱",
+   "p": "luàn",
+   "m": "berantakan; sembarangan"
+  },
+  {
+   "id": "1496",
+   "h": "满",
+   "p": "mǎn",
+   "m": "penuh"
+  },
+  {
+   "id": "1500",
+   "h": "美",
+   "p": "měi",
+   "m": "indah, cantik"
+  },
+  {
+   "id": "1501",
+   "h": "美好",
+   "p": "měihǎo",
+   "m": "indah, baik (masa depan, kenangan)"
+  },
+  {
+   "id": "1503",
+   "h": "美丽",
+   "p": "měilì",
+   "m": "cantik, indah"
+  },
+  {
+   "id": "1557",
+   "h": "平常",
+   "p": "píngcháng",
+   "m": "biasa; biasanya"
+  },
+  {
+   "id": "1558",
+   "h": "破",
+   "p": "pò",
+   "m": "rusak, robek; memecahkan"
+  },
+  {
+   "id": "1561",
+   "h": "普遍",
+   "p": "pǔbiàn",
+   "m": "umum, merata"
+  },
+  {
+   "id": "1562",
+   "h": "普通",
+   "p": "pǔtōng",
+   "m": "biasa, umum"
+  },
+  {
+   "id": "1579",
+   "h": "强",
+   "p": "qiáng",
+   "m": "kuat"
+  },
+  {
+   "id": "1582",
+   "h": "巧",
+   "p": "qiǎo",
+   "m": "kebetulan; terampil"
+  },
+  {
+   "id": "1586",
+   "h": "轻",
+   "p": "qīng",
+   "m": "ringan"
+  },
+  {
+   "id": "1588",
+   "h": "轻松",
+   "p": "qīngsōng",
+   "m": "santai, ringan"
+  }
+ ]
+}

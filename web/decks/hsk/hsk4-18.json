@@ -1,0 +1,92 @@
+{
+ "id": "hsk4-18",
+ "title": "HSK 4 · Bab 18: Masyarakat & Pemerintah",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1014",
+   "h": "保护",
+   "p": "bǎohù",
+   "m": "melindungi"
+  },
+  {
+   "id": "1187",
+   "h": "法",
+   "p": "fǎ",
+   "m": "hukum; cara"
+  },
+  {
+   "id": "1188",
+   "h": "法律",
+   "p": "fǎlǜ",
+   "m": "hukum"
+  },
+  {
+   "id": "1252",
+   "h": "公共",
+   "p": "gōnggòng",
+   "m": "umum, publik"
+  },
+  {
+   "id": "1278",
+   "h": "规定",
+   "p": "guīdìng",
+   "m": "menetapkan; peraturan"
+  },
+  {
+   "id": "1279",
+   "h": "国籍",
+   "p": "guójí",
+   "m": "kewarganegaraan"
+  },
+  {
+   "id": "1280",
+   "h": "国际",
+   "p": "guójì",
+   "m": "internasional"
+  },
+  {
+   "id": "1400",
+   "h": "警察",
+   "p": "jǐngchá",
+   "m": "polisi"
+  },
+  {
+   "id": "1512",
+   "h": "民族",
+   "p": "mínzú",
+   "m": "suku bangsa, bangsa"
+  },
+  {
+   "id": "1639",
+   "h": "社会",
+   "p": "shèhuì",
+   "m": "masyarakat"
+  },
+  {
+   "id": "1643",
+   "h": "身份证",
+   "p": "shēnfènzhèng",
+   "m": "kartu tanda penduduk, KTP"
+  },
+  {
+   "id": "1667",
+   "h": "使馆",
+   "p": "shǐguǎn",
+   "m": "kedutaan"
+  },
+  {
+   "id": "1931",
+   "h": "证",
+   "p": "zhèng",
+   "m": "surat bukti, sertifikat"
+  },
+  {
+   "id": "1934",
+   "h": "证件",
+   "p": "zhèngjiàn",
+   "m": "dokumen identitas"
+  }
+ ]
+}

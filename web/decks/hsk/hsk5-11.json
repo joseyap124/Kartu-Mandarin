@@ -1,0 +1,164 @@
+{
+ "id": "hsk5-11",
+ "title": "HSK 5 · Bab 11: Angka, Ukuran & Kata Satuan (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2047",
+   "h": "比例",
+   "p": "bǐlì",
+   "m": "perbandingan, proporsi"
+  },
+  {
+   "id": "2094",
+   "h": "册",
+   "p": "cè",
+   "m": "(kata satuan untuk jilid buku)"
+  },
+  {
+   "id": "2095",
+   "h": "测",
+   "p": "cè",
+   "m": "mengukur"
+  },
+  {
+   "id": "2096",
+   "h": "测试",
+   "p": "cèshì",
+   "m": "menguji; tes"
+  },
+  {
+   "id": "2109",
+   "h": "长度",
+   "p": "chángdù",
+   "m": "panjang (ukuran)"
+  },
+  {
+   "id": "2117",
+   "h": "超",
+   "p": "chāo",
+   "m": "melampaui, melebihi"
+  },
+  {
+   "id": "2118",
+   "h": "超出",
+   "p": "chāochū",
+   "m": "melampaui, melebihi"
+  },
+  {
+   "id": "2133",
+   "h": "称",
+   "p": "chēng",
+   "m": "menimbang"
+  },
+  {
+   "id": "2138",
+   "h": "程度",
+   "p": "chéngdù",
+   "m": "tingkat, taraf"
+  },
+  {
+   "id": "2225",
+   "h": "大批",
+   "p": "dàpī",
+   "m": "dalam jumlah besar"
+  },
+  {
+   "id": "2300",
+   "h": "度",
+   "p": "dù",
+   "m": "derajat; tingkat; melewatkan (waktu)"
+  },
+  {
+   "id": "2310",
+   "h": "吨",
+   "p": "dūn",
+   "m": "ton"
+  },
+  {
+   "id": "2311",
+   "h": "朵",
+   "p": "duǒ",
+   "m": "(kata satuan untuk bunga, awan)"
+  },
+  {
+   "id": "2369",
+   "h": "副",
+   "p": "fù",
+   "m": "(kata satuan untuk pasangan: kacamata, sarung tangan)"
+  },
+  {
+   "id": "2388",
+   "h": "高度",
+   "p": "gāodù",
+   "m": "ketinggian; tingkat tinggi"
+  },
+  {
+   "id": "2403",
+   "h": "根",
+   "p": "gēn",
+   "m": "akar; (kata satuan untuk benda panjang tipis: batang)"
+  },
+  {
+   "id": "2444",
+   "h": "规模",
+   "p": "guīmó",
+   "m": "skala"
+  },
+  {
+   "id": "2467",
+   "h": "行",
+   "p": "háng",
+   "m": "baris; profesi; (kata satuan untuk baris)"
+  },
+  {
+   "id": "2485",
+   "h": "厚度",
+   "p": "hòudù",
+   "m": "ketebalan"
+  },
+  {
+   "id": "2514",
+   "h": "伙",
+   "p": "huǒ",
+   "m": "(kata satuan untuk sekelompok orang)"
+  },
+  {
+   "id": "2526",
+   "h": "级",
+   "p": "jí",
+   "m": "tingkat; (kata satuan untuk anak tangga)"
+  },
+  {
+   "id": "2527",
+   "h": "集",
+   "p": "jí",
+   "m": "pasar; episode, jilid"
+  },
+  {
+   "id": "2547",
+   "h": "计算",
+   "p": "jìsuàn",
+   "m": "menghitung"
+  },
+  {
+   "id": "2560",
+   "h": "架",
+   "p": "jià",
+   "m": "rak, kerangka; menopang; (kata satuan untuk pesawat, piano)"
+  },
+  {
+   "id": "2605",
+   "h": "届",
+   "p": "jiè",
+   "m": "(kata satuan untuk angkatan, sesi)"
+  },
+  {
+   "id": "2662",
+   "h": "颗",
+   "p": "kē",
+   "m": "(kata satuan untuk benda kecil bulat: butir)"
+  }
+ ]
+}

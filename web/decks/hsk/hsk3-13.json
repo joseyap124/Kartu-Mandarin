@@ -1,0 +1,146 @@
+{
+ "id": "hsk3-13",
+ "title": "HSK 3 · Bab 13: Perasaan & Sifat",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "504",
+   "h": "安静",
+   "p": "ānjìng",
+   "m": "tenang, sunyi"
+  },
+  {
+   "id": "570",
+   "h": "聪明",
+   "p": "cōngmíng",
+   "m": "pintar, cerdas"
+  },
+  {
+   "id": "579",
+   "h": "担心",
+   "p": "dānxīn",
+   "m": "khawatir, cemas"
+  },
+  {
+   "id": "626",
+   "h": "放心",
+   "p": "fàngxīn",
+   "m": "tenang, tidak khawatir"
+  },
+  {
+   "id": "637",
+   "h": "感兴趣",
+   "p": "gǎn xìngqù",
+   "m": "tertarik, berminat"
+  },
+  {
+   "id": "655",
+   "h": "关心",
+   "p": "guānxīn",
+   "m": "peduli, memperhatikan"
+  },
+  {
+   "id": "662",
+   "h": "害怕",
+   "p": "hàipà",
+   "m": "takut"
+  },
+  {
+   "id": "691",
+   "h": "急",
+   "p": "jí",
+   "m": "terburu-buru, cemas; mendesak"
+  },
+  {
+   "id": "729",
+   "h": "开心",
+   "p": "kāixīn",
+   "m": "senang, gembira"
+  },
+  {
+   "id": "733",
+   "h": "可爱",
+   "p": "kě’ài",
+   "m": "lucu, menggemaskan"
+  },
+  {
+   "id": "767",
+   "h": "满意",
+   "p": "mǎnyì",
+   "m": "puas"
+  },
+  {
+   "id": "777",
+   "h": "难过",
+   "p": "nánguò",
+   "m": "sedih"
+  },
+  {
+   "id": "786",
+   "h": "努力",
+   "p": "nǔlì",
+   "m": "berusaha keras; rajin"
+  },
+  {
+   "id": "790",
+   "h": "怕",
+   "p": "pà",
+   "m": "takut"
+  },
+  {
+   "id": "814",
+   "h": "热情",
+   "p": "rèqíng",
+   "m": "ramah, antusias"
+  },
+  {
+   "id": "817",
+   "h": "认真",
+   "p": "rènzhēn",
+   "m": "serius, sungguh-sungguh"
+  },
+  {
+   "id": "830",
+   "h": "生气",
+   "p": "shēngqì",
+   "m": "marah"
+  },
+  {
+   "id": "886",
+   "h": "喜爱",
+   "p": "xǐ’ài",
+   "m": "menyukai, mencintai"
+  },
+  {
+   "id": "898",
+   "h": "小心",
+   "p": "xiǎoxīn",
+   "m": "hati-hati"
+  },
+  {
+   "id": "902",
+   "h": "心里",
+   "p": "xīnlǐ",
+   "m": "dalam hati"
+  },
+  {
+   "id": "910",
+   "h": "兴趣",
+   "p": "xìngqù",
+   "m": "minat"
+  },
+  {
+   "id": "969",
+   "h": "着急",
+   "p": "zháojí",
+   "m": "cemas, gelisah"
+  },
+  {
+   "id": "988",
+   "h": "注意",
+   "p": "zhùyì",
+   "m": "memperhatikan, berhati-hati"
+  }
+ ]
+}

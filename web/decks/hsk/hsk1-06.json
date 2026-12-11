@@ -1,0 +1,182 @@
+{
+ "id": "hsk1-06",
+ "title": "HSK 1 · Bab 6: Waktu",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "5",
+   "h": "白天",
+   "p": "báitiān",
+   "m": "siang hari"
+  },
+  {
+   "id": "33",
+   "h": "点",
+   "p": "diǎn",
+   "m": "jam, pukul (titik waktu)"
+  },
+  {
+   "id": "55",
+   "h": "分",
+   "p": "fēn",
+   "m": "menit; sen (mata uang); poin"
+  },
+  {
+   "id": "56",
+   "h": "分钟",
+   "p": "fēnzhōng",
+   "m": "menit"
+  },
+  {
+   "id": "76",
+   "h": "号",
+   "p": "hào",
+   "m": "tanggal; nomor, ukuran"
+  },
+  {
+   "id": "93",
+   "h": "今年",
+   "p": "jīnnián",
+   "m": "tahun ini"
+  },
+  {
+   "id": "94",
+   "h": "今天",
+   "p": "jīntiān",
+   "m": "hari ini"
+  },
+  {
+   "id": "128",
+   "h": "明年",
+   "p": "míngnián",
+   "m": "tahun depan"
+  },
+  {
+   "id": "129",
+   "h": "明天",
+   "p": "míngtiān",
+   "m": "besok"
+  },
+  {
+   "id": "149",
+   "h": "年",
+   "p": "nián",
+   "m": "tahun"
+  },
+  {
+   "id": "168",
+   "h": "去年",
+   "p": "qùnián",
+   "m": "tahun lalu"
+  },
+  {
+   "id": "172",
+   "h": "日",
+   "p": "rì",
+   "m": "hari, tanggal"
+  },
+  {
+   "id": "178",
+   "h": "上午",
+   "p": "shàngwǔ",
+   "m": "pagi (sebelum siang)"
+  },
+  {
+   "id": "185",
+   "h": "时候",
+   "p": "shíhou",
+   "m": "waktu, saat"
+  },
+  {
+   "id": "186",
+   "h": "时间",
+   "p": "shíjiān",
+   "m": "waktu"
+  },
+  {
+   "id": "207",
+   "h": "天",
+   "p": "tiān",
+   "m": "hari; langit"
+  },
+  {
+   "id": "215",
+   "h": "晚",
+   "p": "wǎn",
+   "m": "malam, terlambat"
+  },
+  {
+   "id": "217",
+   "h": "晚上",
+   "p": "wǎnshang",
+   "m": "malam hari"
+  },
+  {
+   "id": "230",
+   "h": "下午",
+   "p": "xiàwǔ",
+   "m": "sore, siang"
+  },
+  {
+   "id": "232",
+   "h": "现在",
+   "p": "xiànzài",
+   "m": "sekarang"
+  },
+  {
+   "id": "236",
+   "h": "小时",
+   "p": "xiǎoshí",
+   "m": "jam (lamanya)"
+  },
+  {
+   "id": "243",
+   "h": "星期",
+   "p": "xīngqī",
+   "m": "minggu, pekan"
+  },
+  {
+   "id": "244",
+   "h": "星期日",
+   "p": "xīngqīrì",
+   "m": "hari Minggu"
+  },
+  {
+   "id": "245",
+   "h": "星期天",
+   "p": "xīngqītiān",
+   "m": "hari Minggu"
+  },
+  {
+   "id": "269",
+   "h": "月",
+   "p": "yuè",
+   "m": "bulan"
+  },
+  {
+   "id": "273",
+   "h": "早",
+   "p": "zǎo",
+   "m": "pagi, awal; selamat pagi"
+  },
+  {
+   "id": "275",
+   "h": "早上",
+   "p": "zǎoshang",
+   "m": "pagi hari"
+  },
+  {
+   "id": "291",
+   "h": "中午",
+   "p": "zhōngwǔ",
+   "m": "tengah hari, siang"
+  },
+  {
+   "id": "297",
+   "h": "昨天",
+   "p": "zuótiān",
+   "m": "kemarin"
+  }
+ ]
+}

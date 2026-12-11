@@ -1,0 +1,248 @@
+{
+ "id": "hsk6-13",
+ "title": "HSK 6 · Bab 13: Tempat & Arah",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3637",
+   "h": "北极",
+   "p": "běijí",
+   "m": "Kutub Utara"
+  },
+  {
+   "id": "3638",
+   "h": "北美洲",
+   "p": "Běiměizhōu",
+   "m": "Amerika Utara"
+  },
+  {
+   "id": "3647",
+   "h": "本土",
+   "p": "běntǔ",
+   "m": "lokal, dalam negeri"
+  },
+  {
+   "id": "3711",
+   "h": "侧",
+   "p": "cè",
+   "m": "sisi, samping; memiringkan"
+  },
+  {
+   "id": "3723",
+   "h": "产地",
+   "p": "chǎndì",
+   "m": "daerah asal produk"
+  },
+  {
+   "id": "3731",
+   "h": "场地",
+   "p": "chǎngdì",
+   "m": "lapangan, tempat"
+  },
+  {
+   "id": "3732",
+   "h": "场馆",
+   "p": "chǎngguǎn",
+   "m": "gedung olahraga, arena"
+  },
+  {
+   "id": "3768",
+   "h": "城镇",
+   "p": "chéngzhèn",
+   "m": "kota dan kota kecil"
+  },
+  {
+   "id": "3829",
+   "h": "村庄",
+   "p": "cūnzhuāng",
+   "m": "desa"
+  },
+  {
+   "id": "3853",
+   "h": "大洋洲",
+   "p": "Dàyángzhōu",
+   "m": "Oseania"
+  },
+  {
+   "id": "3892",
+   "h": "地方",
+   "p": "dìfāng",
+   "m": "daerah, lokal (pemerintah daerah)"
+  },
+  {
+   "id": "3894",
+   "h": "地域",
+   "p": "dìyù",
+   "m": "wilayah, kawasan"
+  },
+  {
+   "id": "3902",
+   "h": "店铺",
+   "p": "diànpù",
+   "m": "toko"
+  },
+  {
+   "id": "3924",
+   "h": "都市",
+   "p": "dūshì",
+   "m": "kota besar"
+  },
+  {
+   "id": "3970",
+   "h": "方位",
+   "p": "fāngwèi",
+   "m": "arah dan posisi"
+  },
+  {
+   "id": "4030",
+   "h": "高层",
+   "p": "gāocéng",
+   "m": "lantai atas; pimpinan tinggi"
+  },
+  {
+   "id": "4047",
+   "h": "跟前",
+   "p": "gēnqián",
+   "m": "di depan, di dekat"
+  },
+  {
+   "id": "4053",
+   "h": "工地",
+   "p": "gōngdì",
+   "m": "lokasi proyek bangunan"
+  },
+  {
+   "id": "4117",
+   "h": "海内外",
+   "p": "hǎi nèiwài",
+   "m": "dalam dan luar negeri"
+  },
+  {
+   "id": "4119",
+   "h": "海拔",
+   "p": "hǎibá",
+   "m": "ketinggian di atas permukaan laut"
+  },
+  {
+   "id": "4121",
+   "h": "海域",
+   "p": "hǎiyù",
+   "m": "wilayah laut, perairan"
+  },
+  {
+   "id": "4236",
+   "h": "家园",
+   "p": "jiāyuán",
+   "m": "kampung halaman, tanah air"
+  },
+  {
+   "id": "4263",
+   "h": "建筑物",
+   "p": "jiànzhùwù",
+   "m": "bangunan"
+  },
+  {
+   "id": "4276",
+   "h": "郊外",
+   "p": "jiāowài",
+   "m": "pinggiran kota"
+  },
+  {
+   "id": "4447",
+   "h": "两岸",
+   "p": "liǎng’àn",
+   "m": "kedua tepi (sungai); kedua sisi Selat Taiwan"
+  },
+  {
+   "id": "4460",
+   "h": "楼道",
+   "p": "lóudào",
+   "m": "lorong gedung, koridor"
+  },
+  {
+   "id": "4544",
+   "h": "南极洲",
+   "p": "Nánjízhōu",
+   "m": "Antarktika"
+  },
+  {
+   "id": "4545",
+   "h": "南美洲",
+   "p": "Nánměizhōu",
+   "m": "Amerika Selatan"
+  },
+  {
+   "id": "4551",
+   "h": "内外",
+   "p": "nèiwài",
+   "m": "dalam dan luar"
+  },
+  {
+   "id": "4893",
+   "h": "天下",
+   "p": "tiānxià",
+   "m": "dunia, seluruh negeri"
+  },
+  {
+   "id": "4953",
+   "h": "外界",
+   "p": "wàijiè",
+   "m": "dunia luar"
+  },
+  {
+   "id": "4955",
+   "h": "外来",
+   "p": "wàilái",
+   "m": "dari luar, asing"
+  },
+  {
+   "id": "5146",
+   "h": "一带",
+   "p": "yídài",
+   "m": "sekitar (daerah)"
+  },
+  {
+   "id": "5219",
+   "h": "园林",
+   "p": "yuánlín",
+   "m": "taman (klasik)"
+  },
+  {
+   "id": "5227",
+   "h": "远方",
+   "p": "yuǎnfāng",
+   "m": "tempat jauh"
+  },
+  {
+   "id": "5242",
+   "h": "灾区",
+   "p": "zāiqū",
+   "m": "daerah bencana"
+  },
+  {
+   "id": "5280",
+   "h": "镇",
+   "p": "zhèn",
+   "m": "menekan, menenangkan; kota kecil"
+  },
+  {
+   "id": "5326",
+   "h": "中央",
+   "p": "zhōngyāng",
+   "m": "pusat; pemerintah pusat"
+  },
+  {
+   "id": "5336",
+   "h": "州",
+   "p": "zhōu",
+   "m": "negara bagian, provinsi"
+  },
+  {
+   "id": "5338",
+   "h": "周边",
+   "p": "zhōubiān",
+   "m": "sekitar, sekeliling"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "hsk2-15",
+ "title": "HSK 2 · Bab 15: Kosakata Lain-lain",
+ "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "313",
+   "h": "不好意思",
+   "p": "bù hǎoyìsi",
+   "m": "maaf (merasa tidak enak), sungkan"
+  },
+  {
+   "id": "357",
+   "h": "花",
+   "p": "huā",
+   "m": "menghabiskan (uang, waktu)"
+  },
+  {
+   "id": "358",
+   "h": "花",
+   "p": "huā",
+   "m": "bunga"
+  },
+  {
+   "id": "385",
+   "h": "快乐",
+   "p": "kuàilè",
+   "m": "bahagia, gembira"
+  },
+  {
+   "id": "398",
+   "h": "没意思",
+   "p": "méi yìsi",
+   "m": "membosankan, tidak menarik"
+  },
+  {
+   "id": "411",
+   "h": "鸟",
+   "p": "niǎo",
+   "m": "burung"
+  },
+  {
+   "id": "420",
+   "h": "晴",
+   "p": "qíng",
+   "m": "cerah"
+  },
+  {
+   "id": "428",
+   "h": "上网",
+   "p": "shàngwǎng",
+   "m": "berselancar di internet, online"
+  },
+  {
+   "id": "432",
+   "h": "事情",
+   "p": "shìqing",
+   "m": "urusan, hal"
+  },
+  {
+   "id": "451",
+   "h": "网上",
+   "p": "wǎngshang",
+   "m": "di internet, online"
+  },
+  {
+   "id": "475",
+   "h": "阴",
+   "p": "yīn",
+   "m": "mendung"
+  },
+  {
+   "id": "479",
+   "h": "有意思",
+   "p": "yǒu yìsi",
+   "m": "menarik, seru"
+  }
+ ]
+}

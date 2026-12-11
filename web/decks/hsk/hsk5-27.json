@@ -1,0 +1,188 @@
+{
+ "id": "hsk5-27",
+ "title": "HSK 5 · Bab 27: Teknologi & Media (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2846",
+   "h": "屏幕",
+   "p": "píngmù",
+   "m": "layar"
+  },
+  {
+   "id": "2847",
+   "h": "平台",
+   "p": "píngtái",
+   "m": "platform"
+  },
+  {
+   "id": "2939",
+   "h": "软件",
+   "p": "ruǎnjiàn",
+   "m": "perangkat lunak, aplikasi"
+  },
+  {
+   "id": "2948",
+   "h": "删",
+   "p": "shān",
+   "m": "menghapus"
+  },
+  {
+   "id": "2950",
+   "h": "删除",
+   "p": "shānchú",
+   "m": "menghapus"
+  },
+  {
+   "id": "2963",
+   "h": "上传",
+   "p": "shàngchuán",
+   "m": "mengunggah"
+  },
+  {
+   "id": "2978",
+   "h": "设置",
+   "p": "shèzhì",
+   "m": "mengatur, menyetel"
+  },
+  {
+   "id": "2993",
+   "h": "升级",
+   "p": "shēngjí",
+   "m": "meningkatkan, upgrade"
+  },
+  {
+   "id": "3022",
+   "h": "实验",
+   "p": "shíyàn",
+   "m": "bereksperimen; eksperimen"
+  },
+  {
+   "id": "3023",
+   "h": "实验室",
+   "p": "shíyànshì",
+   "m": "laboratorium"
+  },
+  {
+   "id": "3045",
+   "h": "收看",
+   "p": "shōukàn",
+   "m": "menonton (TV)"
+  },
+  {
+   "id": "3059",
+   "h": "输入",
+   "p": "shūrù",
+   "m": "memasukkan (data), mengetik"
+  },
+  {
+   "id": "3064",
+   "h": "鼠标",
+   "p": "shǔbiāo",
+   "m": "tetikus, mouse"
+  },
+  {
+   "id": "3067",
+   "h": "数据",
+   "p": "shùjù",
+   "m": "data"
+  },
+  {
+   "id": "3085",
+   "h": "搜索",
+   "p": "sōusuǒ",
+   "m": "mencari (di internet)"
+  },
+  {
+   "id": "3179",
+   "h": "网络",
+   "p": "wǎngluò",
+   "m": "jaringan, internet"
+  },
+  {
+   "id": "3229",
+   "h": "系统",
+   "p": "xìtǒng",
+   "m": "sistem; sistematis"
+  },
+  {
+   "id": "3230",
+   "h": "下载",
+   "p": "xiàzài",
+   "m": "mengunduh"
+  },
+  {
+   "id": "3236",
+   "h": "显示",
+   "p": "xiǎnshì",
+   "m": "menampilkan, menunjukkan"
+  },
+  {
+   "id": "3376",
+   "h": "印刷",
+   "p": "yìnshuā",
+   "m": "mencetak"
+  },
+  {
+   "id": "3386",
+   "h": "硬件",
+   "p": "yìngjiàn",
+   "m": "perangkat keras"
+  },
+  {
+   "id": "3387",
+   "h": "应用",
+   "p": "yìngyòng",
+   "m": "menerapkan; terapan"
+  },
+  {
+   "id": "3406",
+   "h": "邮票",
+   "p": "yóupiào",
+   "m": "perangko"
+  },
+  {
+   "id": "3420",
+   "h": "语音",
+   "p": "yǔyīn",
+   "m": "suara, fonetik; pesan suara"
+  },
+  {
+   "id": "3445",
+   "h": "在线",
+   "p": "zàixiàn",
+   "m": "daring, online"
+  },
+  {
+   "id": "3470",
+   "h": "占线",
+   "p": "zhànxiàn",
+   "m": "sedang sibuk (telepon)"
+  },
+  {
+   "id": "3475",
+   "h": "账号",
+   "p": "zhànghào",
+   "m": "akun"
+  },
+  {
+   "id": "3502",
+   "h": "直播",
+   "p": "zhíbō",
+   "m": "siaran langsung"
+  },
+  {
+   "id": "3516",
+   "h": "智能",
+   "p": "zhìnéng",
+   "m": "kecerdasan; pintar (perangkat)"
+  },
+  {
+   "id": "3575",
+   "h": "自动",
+   "p": "zìdòng",
+   "m": "otomatis"
+  }
+ ]
+}

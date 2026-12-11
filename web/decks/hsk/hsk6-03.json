@@ -1,0 +1,212 @@
+{
+ "id": "hsk6-03",
+ "title": "HSK 6 · Bab 3: Tubuh & Kesehatan (1/3)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3603",
+   "h": "按摩",
+   "p": "ànmó",
+   "m": "memijat; pijat"
+  },
+  {
+   "id": "3623",
+   "h": "保健",
+   "p": "bǎojiàn",
+   "m": "menjaga kesehatan; perawatan kesehatan"
+  },
+  {
+   "id": "3651",
+   "h": "闭",
+   "p": "bì",
+   "m": "menutup (mata, mulut)"
+  },
+  {
+   "id": "3661",
+   "h": "病毒",
+   "p": "bìngdú",
+   "m": "virus"
+  },
+  {
+   "id": "3666",
+   "h": "脖子",
+   "p": "bózi",
+   "m": "leher"
+  },
+  {
+   "id": "3670",
+   "h": "不适",
+   "p": "búshì",
+   "m": "tidak enak badan"
+  },
+  {
+   "id": "3686",
+   "h": "部位",
+   "p": "bùwèi",
+   "m": "bagian (tubuh), posisi"
+  },
+  {
+   "id": "3708",
+   "h": "残疾",
+   "p": "cánjí",
+   "m": "cacat (fisik)"
+  },
+  {
+   "id": "3724",
+   "h": "肠",
+   "p": "cháng",
+   "m": "usus"
+  },
+  {
+   "id": "3728",
+   "h": "长寿",
+   "p": "chángshòu",
+   "m": "panjang umur"
+  },
+  {
+   "id": "3803",
+   "h": "传染",
+   "p": "chuánrǎn",
+   "m": "menular, menulari"
+  },
+  {
+   "id": "3804",
+   "h": "传染病",
+   "p": "chuánrǎnbìng",
+   "m": "penyakit menular"
+  },
+  {
+   "id": "3925",
+   "h": "毒",
+   "p": "dú",
+   "m": "racun; meracuni; beracun"
+  },
+  {
+   "id": "3944",
+   "h": "恶心",
+   "p": "ěxin",
+   "m": "mual; menjijikkan"
+  },
+  {
+   "id": "3946",
+   "h": "儿科",
+   "p": "érkē",
+   "m": "bagian anak (pediatri)"
+  },
+  {
+   "id": "3949",
+   "h": "发病",
+   "p": "fābìng",
+   "m": "jatuh sakit, kambuh"
+  },
+  {
+   "id": "3957",
+   "h": "发炎",
+   "p": "fāyán",
+   "m": "meradang"
+  },
+  {
+   "id": "3958",
+   "h": "发育",
+   "p": "fāyù",
+   "m": "tumbuh berkembang"
+  },
+  {
+   "id": "3974",
+   "h": "防治",
+   "p": "fángzhì",
+   "m": "mencegah dan mengobati"
+  },
+  {
+   "id": "3980",
+   "h": "肥胖",
+   "p": "féipàng",
+   "m": "gemuk, obesitas"
+  },
+  {
+   "id": "3982",
+   "h": "肺",
+   "p": "fèi",
+   "m": "paru-paru"
+  },
+  {
+   "id": "3983",
+   "h": "肺炎",
+   "p": "fèiyán",
+   "m": "radang paru-paru, pneumonia"
+  },
+  {
+   "id": "4004",
+   "h": "服用",
+   "p": "fúyòng",
+   "m": "minum (obat)"
+  },
+  {
+   "id": "4017",
+   "h": "肝",
+   "p": "gān",
+   "m": "hati (organ)"
+  },
+  {
+   "id": "4025",
+   "h": "感染",
+   "p": "gǎnrǎn",
+   "m": "menginfeksi; memengaruhi (emosi)"
+  },
+  {
+   "id": "4080",
+   "h": "骨头",
+   "p": "gǔtou",
+   "m": "tulang"
+  },
+  {
+   "id": "4159",
+   "h": "胡子",
+   "p": "húzi",
+   "m": "jenggot, kumis"
+  },
+  {
+   "id": "4172",
+   "h": "怀",
+   "p": "huái",
+   "m": "dada, pelukan; mengandung; merindukan"
+  },
+  {
+   "id": "4174",
+   "h": "怀孕",
+   "p": "huáiyùn",
+   "m": "hamil"
+  },
+  {
+   "id": "4178",
+   "h": "患",
+   "p": "huàn",
+   "m": "menderita (penyakit)"
+  },
+  {
+   "id": "4180",
+   "h": "患者",
+   "p": "huànzhě",
+   "m": "pasien"
+  },
+  {
+   "id": "4212",
+   "h": "基因",
+   "p": "jīyīn",
+   "m": "gen"
+  },
+  {
+   "id": "4217",
+   "h": "急救",
+   "p": "jíjiù",
+   "m": "pertolongan pertama"
+  },
+  {
+   "id": "4241",
+   "h": "肩膀",
+   "p": "jiānbǎng",
+   "m": "bahu"
+  }
+ ]
+}

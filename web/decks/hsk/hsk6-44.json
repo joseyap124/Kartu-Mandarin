@@ -1,0 +1,272 @@
+{
+ "id": "hsk6-44",
+ "title": "HSK 6 · Bab 44: Kata Sifat & Keadaan (3/3)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4767",
+   "h": "神奇",
+   "p": "shénqí",
+   "m": "ajaib, menakjubkan"
+  },
+  {
+   "id": "4788",
+   "h": "时尚",
+   "p": "shíshàng",
+   "m": "mode, tren; modis"
+  },
+  {
+   "id": "4794",
+   "h": "十足",
+   "p": "shízú",
+   "m": "penuh, sepenuhnya"
+  },
+  {
+   "id": "4797",
+   "h": "适度",
+   "p": "shìdù",
+   "m": "secukupnya, wajar"
+  },
+  {
+   "id": "4807",
+   "h": "适宜",
+   "p": "shìyí",
+   "m": "cocok, sesuai"
+  },
+  {
+   "id": "4815",
+   "h": "首要",
+   "p": "shǒuyào",
+   "m": "paling utama"
+  },
+  {
+   "id": "4826",
+   "h": "竖",
+   "p": "shù",
+   "m": "tegak, vertikal; menegakkan"
+  },
+  {
+   "id": "4868",
+   "h": "烫",
+   "p": "tàng",
+   "m": "panas sekali; melepuh; menyetrika; mengeriting"
+  },
+  {
+   "id": "4878",
+   "h": "特定",
+   "p": "tèdìng",
+   "m": "tertentu"
+  },
+  {
+   "id": "4890",
+   "h": "天然",
+   "p": "tiānrán",
+   "m": "alami"
+  },
+  {
+   "id": "4899",
+   "h": "贴近",
+   "p": "tiējìn",
+   "m": "mendekati; dekat dengan"
+  },
+  {
+   "id": "4913",
+   "h": "同类",
+   "p": "tónglèi",
+   "m": "sejenis"
+  },
+  {
+   "id": "4922",
+   "h": "透",
+   "p": "tòu",
+   "m": "tembus; menyeluruh, tuntas"
+  },
+  {
+   "id": "4925",
+   "h": "透明",
+   "p": "tòumíng",
+   "m": "transparan"
+  },
+  {
+   "id": "4950",
+   "h": "歪",
+   "p": "wāi",
+   "m": "miring, bengkok"
+  },
+  {
+   "id": "4951",
+   "h": "外表",
+   "p": "wàibiǎo",
+   "m": "penampilan luar"
+  },
+  {
+   "id": "4957",
+   "h": "弯曲",
+   "p": "wānqū",
+   "m": "melengkung"
+  },
+  {
+   "id": "4967",
+   "h": "微小",
+   "p": "wēixiǎo",
+   "m": "sangat kecil"
+  },
+  {
+   "id": "5019",
+   "h": "鲜明",
+   "p": "xiānmíng",
+   "m": "jelas, mencolok"
+  },
+  {
+   "id": "5021",
+   "h": "鲜艳",
+   "p": "xiānyàn",
+   "m": "cerah, menyala (warna)"
+  },
+  {
+   "id": "5023",
+   "h": "显",
+   "p": "xiǎn",
+   "m": "tampak jelas; memperlihatkan"
+  },
+  {
+   "id": "5024",
+   "h": "险",
+   "p": "xiǎn",
+   "m": "berbahaya; nyaris"
+  },
+  {
+   "id": "5025",
+   "h": "显著",
+   "p": "xiǎnzhù",
+   "m": "mencolok, signifikan"
+  },
+  {
+   "id": "5058",
+   "h": "协调",
+   "p": "xiétiáo",
+   "m": "serasi; mengoordinasikan"
+  },
+  {
+   "id": "5069",
+   "h": "新兴",
+   "p": "xīnxīng",
+   "m": "baru muncul, berkembang"
+  },
+  {
+   "id": "5070",
+   "h": "新颖",
+   "p": "xīnyǐng",
+   "m": "baru dan unik"
+  },
+  {
+   "id": "5126",
+   "h": "遥远",
+   "p": "yáoyuǎn",
+   "m": "jauh sekali"
+  },
+  {
+   "id": "5138",
+   "h": "一流",
+   "p": "yīliú",
+   "m": "kelas satu, terbaik"
+  },
+  {
+   "id": "5148",
+   "h": "一贯",
+   "p": "yíguàn",
+   "m": "konsisten, selalu"
+  },
+  {
+   "id": "5155",
+   "h": "一系列",
+   "p": "yíxìliè",
+   "m": "serangkaian"
+  },
+  {
+   "id": "5162",
+   "h": "异常",
+   "p": "yìcháng",
+   "m": "tidak normal; sangat, luar biasa"
+  },
+  {
+   "id": "5189",
+   "h": "拥挤",
+   "p": "yōngjǐ",
+   "m": "berdesakan; penuh sesak"
+  },
+  {
+   "id": "5199",
+   "h": "优异",
+   "p": "yōuyì",
+   "m": "sangat baik, unggul"
+  },
+  {
+   "id": "5205",
+   "h": "有序",
+   "p": "yǒuxù",
+   "m": "teratur, tertib"
+  },
+  {
+   "id": "5220",
+   "h": "圆满",
+   "p": "yuánmǎn",
+   "m": "sempurna, memuaskan"
+  },
+  {
+   "id": "5221",
+   "h": "原始",
+   "p": "yuánshǐ",
+   "m": "primitif, asli"
+  },
+  {
+   "id": "5226",
+   "h": "远程",
+   "p": "yuǎnchéng",
+   "m": "jarak jauh"
+  },
+  {
+   "id": "5238",
+   "h": "杂",
+   "p": "zá",
+   "m": "campur aduk, beragam"
+  },
+  {
+   "id": "5258",
+   "h": "崭新",
+   "p": "zhǎnxīn",
+   "m": "baru gres"
+  },
+  {
+   "id": "5289",
+   "h": "正规",
+   "p": "zhèngguī",
+   "m": "resmi, standar"
+  },
+  {
+   "id": "5290",
+   "h": "正面",
+   "p": "zhèngmiàn",
+   "m": "sisi depan; positif"
+  },
+  {
+   "id": "5320",
+   "h": "中等",
+   "p": "zhōngděng",
+   "m": "sedang, menengah"
+  },
+  {
+   "id": "5343",
+   "h": "诸多",
+   "p": "zhūduō",
+   "m": "banyak sekali"
+  },
+  {
+   "id": "5393",
+   "h": "足",
+   "p": "zú",
+   "m": "cukup; sepenuhnya"
+  }
+ ]
+}

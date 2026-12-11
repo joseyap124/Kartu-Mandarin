@@ -1,0 +1,38 @@
+{
+ "id": "hsk1-13",
+ "title": "HSK 1 · Bab 13: Teknologi & Media",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "24",
+   "h": "打电话",
+   "p": "dǎ diànhuà",
+   "m": "menelepon"
+  },
+  {
+   "id": "35",
+   "h": "电话",
+   "p": "diànhuà",
+   "m": "telepon"
+  },
+  {
+   "id": "36",
+   "h": "电脑",
+   "p": "diànnǎo",
+   "m": "komputer"
+  },
+  {
+   "id": "37",
+   "h": "电视",
+   "p": "diànshì",
+   "m": "televisi, TV"
+  },
+  {
+   "id": "189",
+   "h": "手机",
+   "p": "shǒujī",
+   "m": "ponsel, HP"
+  }
+ ]
+}

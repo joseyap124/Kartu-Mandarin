@@ -1,0 +1,128 @@
+{
+ "id": "hsk1-04",
+ "title": "HSK 1 · Bab 4: Makanan & Minuman",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "8",
+   "h": "包子",
+   "p": "bāozi",
+   "m": "bakpao"
+  },
+  {
+   "id": "16",
+   "h": "菜",
+   "p": "cài",
+   "m": "sayur, masakan, hidangan"
+  },
+  {
+   "id": "17",
+   "h": "茶",
+   "p": "chá",
+   "m": "teh"
+  },
+  {
+   "id": "21",
+   "h": "吃",
+   "p": "chī",
+   "m": "makan"
+  },
+  {
+   "id": "50",
+   "h": "饭",
+   "p": "fàn",
+   "m": "nasi, makanan"
+  },
+  {
+   "id": "51",
+   "h": "饭店",
+   "p": "fàndiàn",
+   "m": "restoran, hotel"
+  },
+  {
+   "id": "72",
+   "h": "好吃",
+   "p": "hǎochī",
+   "m": "enak (makanan)"
+  },
+  {
+   "id": "77",
+   "h": "喝",
+   "p": "hē",
+   "m": "minum"
+  },
+  {
+   "id": "84",
+   "h": "鸡蛋",
+   "p": "jīdàn",
+   "m": "telur ayam"
+  },
+  {
+   "id": "90",
+   "h": "饺子",
+   "p": "jiǎozi",
+   "m": "jiaozi, pangsit rebus"
+  },
+  {
+   "id": "125",
+   "h": "米饭",
+   "p": "mǐfàn",
+   "m": "nasi"
+  },
+  {
+   "id": "126",
+   "h": "面包",
+   "p": "miànbāo",
+   "m": "roti"
+  },
+  {
+   "id": "127",
+   "h": "面条儿",
+   "p": "miàntiáor",
+   "m": "mi"
+  },
+  {
+   "id": "151",
+   "h": "牛奶",
+   "p": "niúnǎi",
+   "m": "susu sapi"
+  },
+  {
+   "id": "159",
+   "h": "苹果",
+   "p": "píngguǒ",
+   "m": "apel"
+  },
+  {
+   "id": "193",
+   "h": "水果",
+   "p": "shuǐguǒ",
+   "m": "buah-buahan"
+  },
+  {
+   "id": "216",
+   "h": "晚饭",
+   "p": "wǎnfàn",
+   "m": "makan malam"
+  },
+  {
+   "id": "224",
+   "h": "午饭",
+   "p": "wǔfàn",
+   "m": "makan siang"
+  },
+  {
+   "id": "274",
+   "h": "早饭",
+   "p": "zǎofàn",
+   "m": "sarapan"
+  },
+  {
+   "id": "300",
+   "h": "做饭",
+   "p": "zuò fàn",
+   "m": "memasak"
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "id": "hsk6-39",
+ "title": "HSK 6 · Bab 39: Kata Kerja & Tindakan (4/6)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4517",
+   "h": "灭",
+   "p": "miè",
+   "m": "memadamkan; padam"
+  },
+  {
+   "id": "4530",
+   "h": "命名",
+   "p": "mìngmíng",
+   "m": "menamai"
+  },
+  {
+   "id": "4531",
+   "h": "模仿",
+   "p": "mófǎng",
+   "m": "meniru"
+  },
+  {
+   "id": "4532",
+   "h": "模拟",
+   "p": "mónǐ",
+   "m": "menyimulasikan"
+  },
+  {
+   "id": "4559",
+   "h": "扭",
+   "p": "niǔ",
+   "m": "memutar, memelintir; terkilir"
+  },
+  {
+   "id": "4566",
+   "h": "排除",
+   "p": "páichú",
+   "m": "menyingkirkan, mengesampingkan"
+  },
+  {
+   "id": "4573",
+   "h": "抛",
+   "p": "pāo",
+   "m": "melempar"
+  },
+  {
+   "id": "4577",
+   "h": "培育",
+   "p": "péiyù",
+   "m": "membudidayakan, membina"
+  },
+  {
+   "id": "4578",
+   "h": "配备",
+   "p": "pèibèi",
+   "m": "melengkapi; perlengkapan"
+  },
+  {
+   "id": "4580",
+   "h": "配套",
+   "p": "pèitào",
+   "m": "melengkapi (sebagai satu set)"
+  },
+  {
+   "id": "4581",
+   "h": "喷",
+   "p": "pēn",
+   "m": "menyemprot"
+  },
+  {
+   "id": "4582",
+   "h": "捧",
+   "p": "pěng",
+   "m": "menadahkan dengan kedua tangan; menyanjung; (kata satuan: genggam)"
+  },
+  {
+   "id": "4583",
+   "h": "碰撞",
+   "p": "pèngzhuàng",
+   "m": "bertabrakan"
+  },
+  {
+   "id": "4584",
+   "h": "披",
+   "p": "pī",
+   "m": "menyampirkan (di bahu)"
+  },
+  {
+   "id": "4591",
+   "h": "漂",
+   "p": "piāo",
+   "m": "mengapung, hanyut"
+  },
+  {
+   "id": "4605",
+   "h": "泼",
+   "p": "pō",
+   "m": "menyiram, memercikkan"
+  },
+  {
+   "id": "4608",
+   "h": "扑",
+   "p": "pū",
+   "m": "menerkam, menubruk"
+  },
+  {
+   "id": "4609",
+   "h": "铺",
+   "p": "pū",
+   "m": "membentangkan, menghamparkan"
+  },
+  {
+   "id": "4620",
+   "h": "启动",
+   "p": "qǐdòng",
+   "m": "menyalakan, meluncurkan (proyek)"
+  },
+  {
+   "id": "4632",
+   "h": "牵",
+   "p": "qiān",
+   "m": "menuntun, menggandeng"
+  },
+  {
+   "id": "4642",
+   "h": "强化",
+   "p": "qiánghuà",
+   "m": "memperkuat"
+  },
+  {
+   "id": "4644",
+   "h": "强迫",
+   "p": "qiǎngpò",
+   "m": "memaksa"
+  },
+  {
+   "id": "4645",
+   "h": "瞧",
+   "p": "qiáo",
+   "m": "melihat"
+  },
+  {
+   "id": "4660",
+   "h": "倾听",
+   "p": "qīngtīng",
+   "m": "mendengarkan dengan saksama"
+  },
+  {
+   "id": "4668",
+   "h": "求",
+   "p": "qiú",
+   "m": "meminta, memohon; mencari"
+  },
+  {
+   "id": "4670",
+   "h": "求救",
+   "p": "qiújiù",
+   "m": "minta tolong (keadaan darurat)"
+  },
+  {
+   "id": "4672",
+   "h": "求助",
+   "p": "qiúzhù",
+   "m": "minta bantuan"
+  },
+  {
+   "id": "4677",
+   "h": "取代",
+   "p": "qǔdài",
+   "m": "menggantikan"
+  },
+  {
+   "id": "4679",
+   "h": "圈",
+   "p": "quān",
+   "m": "lingkaran; melingkari"
+  },
+  {
+   "id": "4684",
+   "h": "确立",
+   "p": "quèlì",
+   "m": "menegakkan, menetapkan"
+  },
+  {
+   "id": "4687",
+   "h": "染",
+   "p": "rǎn",
+   "m": "mewarnai; tertular"
+  },
+  {
+   "id": "4702",
+   "h": "忍受",
+   "p": "rěnshòu",
+   "m": "menahan, menanggung"
+  },
+  {
+   "id": "4713",
+   "h": "融合",
+   "p": "rónghé",
+   "m": "melebur, menyatu"
+  },
+  {
+   "id": "4716",
+   "h": "融入",
+   "p": "róngrù",
+   "m": "berbaur, menyatu ke dalam"
+  },
+  {
+   "id": "4721",
+   "h": "入选",
+   "p": "rùxuǎn",
+   "m": "terpilih (masuk daftar)"
+  },
+  {
+   "id": "4723",
+   "h": "撒",
+   "p": "sǎ",
+   "m": "menaburkan; melepaskan"
+  },
+  {
+   "id": "4724",
+   "h": "塞",
+   "p": "sāi",
+   "m": "menjejalkan, menyumbat; sumbat"
+  },
+  {
+   "id": "4726",
+   "h": "散",
+   "p": "sǎn",
+   "m": "terurai, lepas; lepas-lepas"
+  },
+  {
+   "id": "4728",
+   "h": "散",
+   "p": "sàn",
+   "m": "bubar; menyebarkan"
+  },
+  {
+   "id": "4729",
+   "h": "散发",
+   "p": "sànfā",
+   "m": "memancarkan, menyebarkan"
+  },
+  {
+   "id": "4731",
+   "h": "丧失",
+   "p": "sàngshī",
+   "m": "kehilangan"
+  },
+  {
+   "id": "4736",
+   "h": "筛选",
+   "p": "shāixuǎn",
+   "m": "menyaring, menyeleksi"
+  },
+  {
+   "id": "4740",
+   "h": "闪",
+   "p": "shǎn",
+   "m": "berkilat; mengelak"
+  },
+  {
+   "id": "4747",
+   "h": "上当",
+   "p": "shàngdàng",
+   "m": "tertipu"
+  },
+  {
+   "id": "4749",
+   "h": "上进",
+   "p": "shàngjìn",
+   "m": "berusaha maju"
+  },
+  {
+   "id": "4757",
+   "h": "射",
+   "p": "shè",
+   "m": "menembak, memancarkan"
+  },
+  {
+   "id": "4758",
+   "h": "涉及",
+   "p": "shèjí",
+   "m": "menyangkut, melibatkan"
+  },
+  {
+   "id": "4770",
+   "h": "生成",
+   "p": "shēngchéng",
+   "m": "menghasilkan, membentuk"
+  },
+  {
+   "id": "4775",
+   "h": "剩余",
+   "p": "shèngyú",
+   "m": "tersisa; sisa"
+  }
+ ]
+}

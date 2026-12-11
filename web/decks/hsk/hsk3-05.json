@@ -1,0 +1,200 @@
+{
+ "id": "hsk3-05",
+ "title": "HSK 3 · Bab 5: Waktu",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "513",
+   "h": "半天",
+   "p": "bàntiān",
+   "m": "setengah hari, lama sekali"
+  },
+  {
+   "id": "542",
+   "h": "不久",
+   "p": "bùjiǔ",
+   "m": "tidak lama, segera"
+  },
+  {
+   "id": "561",
+   "h": "迟到",
+   "p": "chídào",
+   "m": "terlambat"
+  },
+  {
+   "id": "568",
+   "h": "春天",
+   "p": "chūntiān",
+   "m": "musim semi"
+  },
+  {
+   "id": "601",
+   "h": "冬天",
+   "p": "dōngtiān",
+   "m": "musim dingin"
+  },
+  {
+   "id": "642",
+   "h": "刚才",
+   "p": "gāngcái",
+   "m": "tadi"
+  },
+  {
+   "id": "649",
+   "h": "工作日",
+   "p": "gōngzuòrì",
+   "m": "hari kerja"
+  },
+  {
+   "id": "659",
+   "h": "过节",
+   "p": "guòjié",
+   "m": "merayakan hari raya"
+  },
+  {
+   "id": "660",
+   "h": "过去",
+   "p": "guòqù",
+   "m": "masa lalu, dahulu"
+  },
+  {
+   "id": "664",
+   "h": "好久",
+   "p": "hǎojiǔ",
+   "m": "lama sekali"
+  },
+  {
+   "id": "671",
+   "h": "后来",
+   "p": "hòulái",
+   "m": "kemudian, belakangan"
+  },
+  {
+   "id": "672",
+   "h": "后年",
+   "p": "hòunián",
+   "m": "dua tahun lagi"
+  },
+  {
+   "id": "673",
+   "h": "后天",
+   "p": "hòutiān",
+   "m": "lusa"
+  },
+  {
+   "id": "693",
+   "h": "季",
+   "p": "jì",
+   "m": "musim"
+  },
+  {
+   "id": "694",
+   "h": "季节",
+   "p": "jìjié",
+   "m": "musim"
+  },
+  {
+   "id": "696",
+   "h": "假期",
+   "p": "jiàqī",
+   "m": "masa liburan"
+  },
+  {
+   "id": "711",
+   "h": "节日",
+   "p": "jiérì",
+   "m": "hari raya, festival"
+  },
+  {
+   "id": "719",
+   "h": "久",
+   "p": "jiǔ",
+   "m": "lama"
+  },
+  {
+   "id": "735",
+   "h": "刻",
+   "p": "kè",
+   "m": "seperempat jam"
+  },
+  {
+   "id": "795",
+   "h": "平时",
+   "p": "píngshí",
+   "m": "biasanya, sehari-hari"
+  },
+  {
+   "id": "805",
+   "h": "前年",
+   "p": "qiánnián",
+   "m": "dua tahun lalu"
+  },
+  {
+   "id": "806",
+   "h": "前天",
+   "p": "qiántiān",
+   "m": "kemarin lusa"
+  },
+  {
+   "id": "810",
+   "h": "秋天",
+   "p": "qiūtiān",
+   "m": "musim gugur"
+  },
+  {
+   "id": "848",
+   "h": "四季",
+   "p": "sìjì",
+   "m": "empat musim"
+  },
+  {
+   "id": "871",
+   "h": "晚会",
+   "p": "wǎnhuì",
+   "m": "pesta malam, acara malam"
+  },
+  {
+   "id": "889",
+   "h": "夏天",
+   "p": "xiàtiān",
+   "m": "musim panas"
+  },
+  {
+   "id": "903",
+   "h": "新年",
+   "p": "xīnnián",
+   "m": "tahun baru"
+  },
+  {
+   "id": "926",
+   "h": "以后",
+   "p": "yǐhòu",
+   "m": "setelah, nanti"
+  },
+  {
+   "id": "927",
+   "h": "以前",
+   "p": "yǐqián",
+   "m": "sebelum, dulu"
+  },
+  {
+   "id": "986",
+   "h": "周末",
+   "p": "zhōumò",
+   "m": "akhir pekan"
+  },
+  {
+   "id": "997",
+   "h": "最后",
+   "p": "zuìhòu",
+   "m": "terakhir, akhirnya"
+  },
+  {
+   "id": "998",
+   "h": "最近",
+   "p": "zuìjìn",
+   "m": "akhir-akhir ini"
+  }
+ ]
+}

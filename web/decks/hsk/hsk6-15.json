@@ -1,0 +1,218 @@
+{
+ "id": "hsk6-15",
+ "title": "HSK 6 · Bab 15: Sekolah & Bahasa (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3602",
+   "h": "案例",
+   "p": "ànlì",
+   "m": "contoh kasus"
+  },
+  {
+   "id": "3620",
+   "h": "榜样",
+   "p": "bǎngyàng",
+   "m": "teladan, panutan"
+  },
+  {
+   "id": "3653",
+   "h": "必修",
+   "p": "bìxiū",
+   "m": "wajib (mata kuliah)"
+  },
+  {
+   "id": "3656",
+   "h": "编写",
+   "p": "biānxiě",
+   "m": "menyusun, menulis (buku)"
+  },
+  {
+   "id": "3675",
+   "h": "补课",
+   "p": "bǔkè",
+   "m": "kelas pengganti, mengejar pelajaran"
+  },
+  {
+   "id": "3677",
+   "h": "补习",
+   "p": "bǔxí",
+   "m": "les, bimbingan belajar"
+  },
+  {
+   "id": "3753",
+   "h": "称号",
+   "p": "chēnghào",
+   "m": "gelar, sebutan"
+  },
+  {
+   "id": "3767",
+   "h": "成语",
+   "p": "chéngyǔ",
+   "m": "peribahasa empat karakter, chengyu"
+  },
+  {
+   "id": "3805",
+   "h": "传授",
+   "p": "chuánshòu",
+   "m": "mengajarkan, mewariskan ilmu"
+  },
+  {
+   "id": "3852",
+   "h": "大师",
+   "p": "dàshī",
+   "m": "maestro, guru besar"
+  },
+  {
+   "id": "3879",
+   "h": "导师",
+   "p": "dǎoshī",
+   "m": "pembimbing, mentor"
+  },
+  {
+   "id": "3971",
+   "h": "方言",
+   "p": "fāngyán",
+   "m": "dialek"
+  },
+  {
+   "id": "4005",
+   "h": "辅导",
+   "p": "fǔdǎo",
+   "m": "membimbing (belajar)"
+  },
+  {
+   "id": "4027",
+   "h": "钢笔",
+   "p": "gāngbǐ",
+   "m": "pulpen (pena tinta)"
+  },
+  {
+   "id": "4032",
+   "h": "高等",
+   "p": "gāoděng",
+   "m": "tinggi (tingkat pendidikan)"
+  },
+  {
+   "id": "4039",
+   "h": "稿件",
+   "p": "gǎojiàn",
+   "m": "naskah"
+  },
+  {
+   "id": "4040",
+   "h": "稿子",
+   "p": "gǎozi",
+   "m": "naskah, draf"
+  },
+  {
+   "id": "4136",
+   "h": "好学",
+   "p": "hàoxué",
+   "m": "rajin belajar, suka belajar"
+  },
+  {
+   "id": "4280",
+   "h": "教训",
+   "p": "jiàoxùn",
+   "m": "menasihati, mengajari; pelajaran (dari pengalaman)"
+  },
+  {
+   "id": "4297",
+   "h": "借鉴",
+   "p": "jièjiàn",
+   "m": "mengambil pelajaran dari, mencontoh"
+  },
+  {
+   "id": "4317",
+   "h": "精通",
+   "p": "jīngtōng",
+   "m": "mahir, menguasai"
+  },
+  {
+   "id": "4334",
+   "h": "就读",
+   "p": "jiùdú",
+   "m": "bersekolah di"
+  },
+  {
+   "id": "4353",
+   "h": "卷",
+   "p": "juǎn",
+   "m": "menggulung; gulungan; (kata satuan: gulung)"
+  },
+  {
+   "id": "4354",
+   "h": "卷",
+   "p": "juàn",
+   "m": "jilid, volume; lembar ujian"
+  },
+  {
+   "id": "4364",
+   "h": "开设",
+   "p": "kāishè",
+   "m": "membuka (kelas, cabang)"
+  },
+  {
+   "id": "4378",
+   "h": "考验",
+   "p": "kǎoyàn",
+   "m": "menguji; ujian (cobaan)"
+  },
+  {
+   "id": "4379",
+   "h": "科",
+   "p": "kē",
+   "m": "bidang ilmu; departemen, bagian"
+  },
+  {
+   "id": "4380",
+   "h": "科幻",
+   "p": "kēhuàn",
+   "m": "fiksi ilmiah"
+  },
+  {
+   "id": "4381",
+   "h": "科目",
+   "p": "kēmù",
+   "m": "mata pelajaran, mata ujian"
+  },
+  {
+   "id": "4382",
+   "h": "科普",
+   "p": "kēpǔ",
+   "m": "memasyarakatkan ilmu pengetahuan"
+  },
+  {
+   "id": "4388",
+   "h": "课题",
+   "p": "kètí",
+   "m": "topik penelitian"
+  },
+  {
+   "id": "4421",
+   "h": "朗读",
+   "p": "lǎngdú",
+   "m": "membaca nyaring"
+  },
+  {
+   "id": "4432",
+   "h": "理科",
+   "p": "lǐkē",
+   "m": "jurusan IPA"
+  },
+  {
+   "id": "4539",
+   "h": "母语",
+   "p": "mǔyǔ",
+   "m": "bahasa ibu"
+  },
+  {
+   "id": "4541",
+   "h": "目录",
+   "p": "mùlù",
+   "m": "daftar isi, katalog"
+  }
+ ]
+}

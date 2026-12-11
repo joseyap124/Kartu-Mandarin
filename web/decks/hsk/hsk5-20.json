@@ -1,0 +1,176 @@
+{
+ "id": "hsk5-20",
+ "title": "HSK 5 · Bab 20: Uang & Belanja (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2961",
+   "h": "商业",
+   "p": "shāngyè",
+   "m": "perdagangan, bisnis"
+  },
+  {
+   "id": "2966",
+   "h": "上涨",
+   "p": "shàngzhǎng",
+   "m": "naik (harga)"
+  },
+  {
+   "id": "2998",
+   "h": "省",
+   "p": "shěng",
+   "m": "menghemat"
+  },
+  {
+   "id": "3054",
+   "h": "售价",
+   "p": "shòujià",
+   "m": "harga jual"
+  },
+  {
+   "id": "3072",
+   "h": "税",
+   "p": "shuì",
+   "m": "pajak"
+  },
+  {
+   "id": "3095",
+   "h": "损失",
+   "p": "sǔnshī",
+   "m": "merugi; kerugian"
+  },
+  {
+   "id": "3107",
+   "h": "特产",
+   "p": "tèchǎn",
+   "m": "produk khas daerah, oleh-oleh khas"
+  },
+  {
+   "id": "3148",
+   "h": "投入",
+   "p": "tóurù",
+   "m": "memasukkan, menanamkan; tekun; investasi"
+  },
+  {
+   "id": "3216",
+   "h": "物价",
+   "p": "wùjià",
+   "m": "harga barang"
+  },
+  {
+   "id": "3262",
+   "h": "消费",
+   "p": "xiāofèi",
+   "m": "mengonsumsi, berbelanja"
+  },
+  {
+   "id": "3263",
+   "h": "消费者",
+   "p": "xiāofèizhě",
+   "m": "konsumen"
+  },
+  {
+   "id": "3266",
+   "h": "销量",
+   "p": "xiāoliàng",
+   "m": "volume penjualan"
+  },
+  {
+   "id": "3268",
+   "h": "销售",
+   "p": "xiāoshòu",
+   "m": "menjual, memasarkan"
+  },
+  {
+   "id": "3285",
+   "h": "信用",
+   "p": "xìnyòng",
+   "m": "kredit, kepercayaan"
+  },
+  {
+   "id": "3321",
+   "h": "押金",
+   "p": "yājīn",
+   "m": "uang jaminan, deposit"
+  },
+  {
+   "id": "3322",
+   "h": "压岁钱",
+   "p": "yāsuìqián",
+   "m": "angpao Tahun Baru"
+  },
+  {
+   "id": "3343",
+   "h": "夜市",
+   "p": "yèshì",
+   "m": "pasar malam"
+  },
+  {
+   "id": "3396",
+   "h": "优惠",
+   "p": "yōuhuì",
+   "m": "diskon, harga khusus"
+  },
+  {
+   "id": "3423",
+   "h": "预订",
+   "p": "yùdìng",
+   "m": "memesan, reservasi"
+  },
+  {
+   "id": "3438",
+   "h": "运费",
+   "p": "yùnfèi",
+   "m": "ongkos kirim"
+  },
+  {
+   "id": "3471",
+   "h": "涨",
+   "p": "zhǎng",
+   "m": "naik (air, harga)"
+  },
+  {
+   "id": "3472",
+   "h": "涨价",
+   "p": "zhǎngjià",
+   "m": "naik harga"
+  },
+  {
+   "id": "3476",
+   "h": "账户",
+   "p": "zhànghù",
+   "m": "rekening"
+  },
+  {
+   "id": "3479",
+   "h": "折扣",
+   "p": "zhékòu",
+   "m": "diskon, potongan harga"
+  },
+  {
+   "id": "3493",
+   "h": "挣",
+   "p": "zhèng",
+   "m": "mencari (uang)"
+  },
+  {
+   "id": "3523",
+   "h": "中介",
+   "p": "zhōngjiè",
+   "m": "perantara, agen"
+  },
+  {
+   "id": "3568",
+   "h": "资金",
+   "p": "zījīn",
+   "m": "dana"
+  },
+  {
+   "id": "3587",
+   "h": "租金",
+   "p": "zūjīn",
+   "m": "uang sewa"
+  }
+ ]
+}

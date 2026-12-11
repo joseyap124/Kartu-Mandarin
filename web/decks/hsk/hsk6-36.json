@@ -1,0 +1,302 @@
+{
+ "id": "hsk6-36",
+ "title": "HSK 6 · Bab 36: Kata Kerja & Tindakan (1/6)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3608",
+   "h": "摆",
+   "p": "bǎi",
+   "m": "menata, meletakkan; melambaikan"
+  },
+  {
+   "id": "3609",
+   "h": "摆放",
+   "p": "bǎifàng",
+   "m": "menata, menaruh"
+  },
+  {
+   "id": "3612",
+   "h": "摆脱",
+   "p": "bǎituō",
+   "m": "melepaskan diri dari"
+  },
+  {
+   "id": "3613",
+   "h": "败",
+   "p": "bài",
+   "m": "kalah; gagal"
+  },
+  {
+   "id": "3614",
+   "h": "拜访",
+   "p": "bàifǎng",
+   "m": "berkunjung (dengan hormat)"
+  },
+  {
+   "id": "3618",
+   "h": "伴随",
+   "p": "bànsuí",
+   "m": "menyertai, mengiringi"
+  },
+  {
+   "id": "3622",
+   "h": "保管",
+   "p": "bǎoguǎn",
+   "m": "menyimpan, merawat"
+  },
+  {
+   "id": "3627",
+   "h": "爆",
+   "p": "bào",
+   "m": "meledak, pecah"
+  },
+  {
+   "id": "3631",
+   "h": "暴露",
+   "p": "bàolù",
+   "m": "membuka, mengungkap; terbongkar"
+  },
+  {
+   "id": "3633",
+   "h": "爆炸",
+   "p": "bàozhà",
+   "m": "meledak; ledakan"
+  },
+  {
+   "id": "3640",
+   "h": "被迫",
+   "p": "bèipò",
+   "m": "terpaksa"
+  },
+  {
+   "id": "3642",
+   "h": "备用",
+   "p": "bèiyòng",
+   "m": "cadangan"
+  },
+  {
+   "id": "3644",
+   "h": "奔跑",
+   "p": "bēnpǎo",
+   "m": "berlari kencang"
+  },
+  {
+   "id": "3648",
+   "h": "逼",
+   "p": "bī",
+   "m": "memaksa, mendesak"
+  },
+  {
+   "id": "3652",
+   "h": "避",
+   "p": "bì",
+   "m": "menghindari"
+  },
+  {
+   "id": "3668",
+   "h": "不顾",
+   "p": "búgù",
+   "m": "tidak memedulikan"
+  },
+  {
+   "id": "3672",
+   "h": "补",
+   "p": "bǔ",
+   "m": "menambal; melengkapi"
+  },
+  {
+   "id": "3701",
+   "h": "踩",
+   "p": "cǎi",
+   "m": "menginjak"
+  },
+  {
+   "id": "3704",
+   "h": "采集",
+   "p": "cǎijí",
+   "m": "mengumpulkan"
+  },
+  {
+   "id": "3720",
+   "h": "查询",
+   "p": "cháxún",
+   "m": "menanyakan, mencari informasi"
+  },
+  {
+   "id": "3721",
+   "h": "拆除",
+   "p": "chāichú",
+   "m": "membongkar"
+  },
+  {
+   "id": "3722",
+   "h": "产出",
+   "p": "chǎnchū",
+   "m": "menghasilkan; keluaran"
+  },
+  {
+   "id": "3740",
+   "h": "抄",
+   "p": "chāo",
+   "m": "menyalin, menyontek"
+  },
+  {
+   "id": "3741",
+   "h": "超越",
+   "p": "chāoyuè",
+   "m": "melampaui"
+  },
+  {
+   "id": "3748",
+   "h": "撤回",
+   "p": "chèhuí",
+   "m": "menarik kembali"
+  },
+  {
+   "id": "3749",
+   "h": "撤销",
+   "p": "chèxiāo",
+   "m": "membatalkan"
+  },
+  {
+   "id": "3752",
+   "h": "撑",
+   "p": "chēng",
+   "m": "menopang; memaksakan diri; kekenyangan"
+  },
+  {
+   "id": "3764",
+   "h": "呈现",
+   "p": "chéngxiàn",
+   "m": "tampak, memperlihatkan"
+  },
+  {
+   "id": "3770",
+   "h": "持有",
+   "p": "chíyǒu",
+   "m": "memegang, memiliki"
+  },
+  {
+   "id": "3774",
+   "h": "冲击",
+   "p": "chōngjī",
+   "m": "menghantam, berdampak"
+  },
+  {
+   "id": "3776",
+   "h": "冲突",
+   "p": "chōngtū",
+   "m": "berbenturan; konflik"
+  },
+  {
+   "id": "3777",
+   "h": "崇拜",
+   "p": "chóngbài",
+   "m": "memuja, mengidolakan"
+  },
+  {
+   "id": "3778",
+   "h": "重建",
+   "p": "chóngjiàn",
+   "m": "membangun kembali"
+  },
+  {
+   "id": "3779",
+   "h": "冲",
+   "p": "chòng",
+   "m": "menghadap ke; kuat (bau)"
+  },
+  {
+   "id": "3783",
+   "h": "筹备",
+   "p": "chóubèi",
+   "m": "mempersiapkan"
+  },
+  {
+   "id": "3788",
+   "h": "出力",
+   "p": "chūlì",
+   "m": "menyumbang tenaga"
+  },
+  {
+   "id": "3794",
+   "h": "除",
+   "p": "chú",
+   "m": "menghapus; membagi; kecuali"
+  },
+  {
+   "id": "3796",
+   "h": "储存",
+   "p": "chǔcún",
+   "m": "menyimpan"
+  },
+  {
+   "id": "3801",
+   "h": "传承",
+   "p": "chuánchéng",
+   "m": "mewariskan, meneruskan"
+  },
+  {
+   "id": "3811",
+   "h": "闯",
+   "p": "chuǎng",
+   "m": "menerobos"
+  },
+  {
+   "id": "3816",
+   "h": "垂直",
+   "p": "chuízhí",
+   "m": "tegak lurus"
+  },
+  {
+   "id": "3820",
+   "h": "刺",
+   "p": "cì",
+   "m": "menusuk; duri"
+  },
+  {
+   "id": "3832",
+   "h": "挫折",
+   "p": "cuòzhé",
+   "m": "gagal; kemunduran, hambatan"
+  },
+  {
+   "id": "3838",
+   "h": "打击",
+   "p": "dǎjī",
+   "m": "memukul, memberantas; pukulan"
+  },
+  {
+   "id": "3839",
+   "h": "打架",
+   "p": "dǎjià",
+   "m": "berkelahi"
+  },
+  {
+   "id": "3842",
+   "h": "打造",
+   "p": "dǎzào",
+   "m": "membangun, menciptakan"
+  },
+  {
+   "id": "3856",
+   "h": "待",
+   "p": "dài",
+   "m": "tinggal (sementara)"
+  },
+  {
+   "id": "3859",
+   "h": "代理",
+   "p": "dàilǐ",
+   "m": "mewakili, bertindak sebagai agen"
+  },
+  {
+   "id": "3860",
+   "h": "带领",
+   "p": "dàilǐng",
+   "m": "memimpin"
+  }
+ ]
+}

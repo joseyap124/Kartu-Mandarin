@@ -1,0 +1,200 @@
+{
+ "id": "hsk1-18",
+ "title": "HSK 1 · Bab 18: Kata Tugas (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "150",
+   "h": "您",
+   "p": "nín",
+   "m": "Anda (hormat)"
+  },
+  {
+   "id": "181",
+   "h": "谁",
+   "p": "shéi/shuí",
+   "m": "siapa"
+  },
+  {
+   "id": "182",
+   "h": "什么",
+   "p": "shénme",
+   "m": "apa"
+  },
+  {
+   "id": "188",
+   "h": "是",
+   "p": "shì",
+   "m": "adalah"
+  },
+  {
+   "id": "200",
+   "h": "他",
+   "p": "tā",
+   "m": "dia (laki-laki)"
+  },
+  {
+   "id": "201",
+   "h": "它",
+   "p": "tā",
+   "m": "ia (benda, hewan)"
+  },
+  {
+   "id": "202",
+   "h": "她",
+   "p": "tā",
+   "m": "dia (perempuan)"
+  },
+  {
+   "id": "203",
+   "h": "他们",
+   "p": "tāmen",
+   "m": "mereka"
+  },
+  {
+   "id": "204",
+   "h": "它们",
+   "p": "tāmen",
+   "m": "mereka (benda, hewan)"
+  },
+  {
+   "id": "205",
+   "h": "她们",
+   "p": "tāmen",
+   "m": "mereka (perempuan)"
+  },
+  {
+   "id": "206",
+   "h": "太",
+   "p": "tài",
+   "m": "terlalu"
+  },
+  {
+   "id": "221",
+   "h": "我",
+   "p": "wǒ",
+   "m": "saya, aku"
+  },
+  {
+   "id": "222",
+   "h": "我们",
+   "p": "wǒmen",
+   "m": "kami, kita"
+  },
+  {
+   "id": "252",
+   "h": "要",
+   "p": "yào",
+   "m": "mau, ingin; perlu"
+  },
+  {
+   "id": "253",
+   "h": "也",
+   "p": "yě",
+   "m": "juga"
+  },
+  {
+   "id": "259",
+   "h": "一下",
+   "p": "yíxià",
+   "m": "sebentar, sejenak"
+  },
+  {
+   "id": "263",
+   "h": "有",
+   "p": "yǒu",
+   "m": "ada, punya"
+  },
+  {
+   "id": "264",
+   "h": "有的",
+   "p": "yǒude",
+   "m": "sebagian, ada yang"
+  },
+  {
+   "id": "265",
+   "h": "有点儿",
+   "p": "yǒudiǎnr",
+   "m": "agak, sedikit"
+  },
+  {
+   "id": "266",
+   "h": "有些",
+   "p": "yǒuxiē",
+   "m": "sebagian, beberapa"
+  },
+  {
+   "id": "270",
+   "h": "再",
+   "p": "zài",
+   "m": "lagi, kembali"
+  },
+  {
+   "id": "271",
+   "h": "在",
+   "p": "zài",
+   "m": "berada di; sedang"
+  },
+  {
+   "id": "276",
+   "h": "怎么",
+   "p": "zěnme",
+   "m": "bagaimana, kenapa"
+  },
+  {
+   "id": "277",
+   "h": "怎么样",
+   "p": "zěnmeyàng",
+   "m": "bagaimana"
+  },
+  {
+   "id": "279",
+   "h": "这",
+   "p": "zhè",
+   "m": "ini"
+  },
+  {
+   "id": "280",
+   "h": "这边",
+   "p": "zhèbiān",
+   "m": "sebelah sini"
+  },
+  {
+   "id": "281",
+   "h": "这个",
+   "p": "zhège",
+   "m": "yang ini"
+  },
+  {
+   "id": "282",
+   "h": "这里",
+   "p": "zhèlǐ",
+   "m": "di sini"
+  },
+  {
+   "id": "283",
+   "h": "这儿",
+   "p": "zhèr",
+   "m": "di sini"
+  },
+  {
+   "id": "284",
+   "h": "这些",
+   "p": "zhèxiē",
+   "m": "ini semua, hal-hal ini"
+  },
+  {
+   "id": "285",
+   "h": "真",
+   "p": "zhēn",
+   "m": "sungguh, benar-benar"
+  },
+  {
+   "id": "286",
+   "h": "正在",
+   "p": "zhèngzài",
+   "m": "sedang"
+  }
+ ]
+}

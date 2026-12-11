@@ -1,0 +1,296 @@
+{
+ "id": "hsk6-14",
+ "title": "HSK 6 · Bab 14: Transportasi & Perjalanan",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3738",
+   "h": "畅通",
+   "p": "chàngtōng",
+   "m": "lancar, tidak macet"
+  },
+  {
+   "id": "3757",
+   "h": "乘",
+   "p": "chéng",
+   "m": "naik (kendaraan); mengalikan"
+  },
+  {
+   "id": "3787",
+   "h": "出境",
+   "p": "chūjìng",
+   "m": "keluar negeri, meninggalkan perbatasan"
+  },
+  {
+   "id": "3791",
+   "h": "出示",
+   "p": "chūshì",
+   "m": "memperlihatkan (kartu, tiket)"
+  },
+  {
+   "id": "3792",
+   "h": "出游",
+   "p": "chūyóu",
+   "m": "bepergian, berwisata"
+  },
+  {
+   "id": "3800",
+   "h": "穿过",
+   "p": "chuānguò",
+   "m": "melewati, menembus"
+  },
+  {
+   "id": "3808",
+   "h": "船只",
+   "p": "chuánzhī",
+   "m": "kapal-kapal"
+  },
+  {
+   "id": "3833",
+   "h": "搭",
+   "p": "dā",
+   "m": "membangun; menumpang (kendaraan)"
+  },
+  {
+   "id": "3878",
+   "h": "倒车",
+   "p": "dǎochē",
+   "m": "memundurkan mobil"
+  },
+  {
+   "id": "3889",
+   "h": "抵达",
+   "p": "dǐdá",
+   "m": "tiba"
+  },
+  {
+   "id": "3926",
+   "h": "渡",
+   "p": "dù",
+   "m": "menyeberang, melewati"
+  },
+  {
+   "id": "4028",
+   "h": "港口",
+   "p": "gǎngkǒu",
+   "m": "pelabuhan"
+  },
+  {
+   "id": "4086",
+   "h": "拐",
+   "p": "guǎi",
+   "m": "berbelok; menculik, menipu"
+  },
+  {
+   "id": "4087",
+   "h": "拐弯",
+   "p": "guǎiwān",
+   "m": "berbelok"
+  },
+  {
+   "id": "4091",
+   "h": "观光",
+   "p": "guānguāng",
+   "m": "bertamasya"
+  },
+  {
+   "id": "4094",
+   "h": "观赏",
+   "p": "guānshǎng",
+   "m": "menikmati (pemandangan)"
+  },
+  {
+   "id": "4104",
+   "h": "轨道",
+   "p": "guǐdào",
+   "m": "rel, orbit"
+  },
+  {
+   "id": "4127",
+   "h": "航空",
+   "p": "hángkōng",
+   "m": "penerbangan"
+  },
+  {
+   "id": "4155",
+   "h": "后退",
+   "p": "hòutuì",
+   "m": "mundur"
+  },
+  {
+   "id": "4202",
+   "h": "货车",
+   "p": "huòchē",
+   "m": "truk barang"
+  },
+  {
+   "id": "4205",
+   "h": "机动车",
+   "p": "jīdòngchē",
+   "m": "kendaraan bermotor"
+  },
+  {
+   "id": "4387",
+   "h": "客车",
+   "p": "kèchē",
+   "m": "bus penumpang"
+  },
+  {
+   "id": "4464",
+   "h": "路程",
+   "p": "lùchéng",
+   "m": "jarak tempuh"
+  },
+  {
+   "id": "4465",
+   "h": "路况",
+   "p": "lùkuàng",
+   "m": "kondisi jalan"
+  },
+  {
+   "id": "4466",
+   "h": "路面",
+   "p": "lùmiàn",
+   "m": "permukaan jalan"
+  },
+  {
+   "id": "4470",
+   "h": "旅程",
+   "p": "lǚchéng",
+   "m": "perjalanan"
+  },
+  {
+   "id": "4471",
+   "h": "旅途",
+   "p": "lǚtú",
+   "m": "perjalanan, dalam perjalanan"
+  },
+  {
+   "id": "4476",
+   "h": "轮船",
+   "p": "lúnchuán",
+   "m": "kapal uap"
+  },
+  {
+   "id": "4481",
+   "h": "落地",
+   "p": "luòdì",
+   "m": "mendarat"
+  },
+  {
+   "id": "4484",
+   "h": "码头",
+   "p": "mǎtóu",
+   "m": "dermaga"
+  },
+  {
+   "id": "4521",
+   "h": "民宿",
+   "p": "mínsù",
+   "m": "homestay, penginapan rumahan"
+  },
+  {
+   "id": "4528",
+   "h": "名胜",
+   "p": "míngshèng",
+   "m": "tempat wisata terkenal"
+  },
+  {
+   "id": "4534",
+   "h": "摩托车",
+   "p": "mótuōchē",
+   "m": "sepeda motor"
+  },
+  {
+   "id": "4646",
+   "h": "桥梁",
+   "p": "qiáoliáng",
+   "m": "jembatan"
+  },
+  {
+   "id": "4680",
+   "h": "全程",
+   "p": "quánchéng",
+   "m": "sepanjang perjalanan, seluruh rute"
+  },
+  {
+   "id": "4701",
+   "h": "人行道",
+   "p": "rénxíngdào",
+   "m": "trotoar"
+  },
+  {
+   "id": "4719",
+   "h": "入境",
+   "p": "rùjìng",
+   "m": "masuk wilayah negara"
+  },
+  {
+   "id": "4734",
+   "h": "刹车",
+   "p": "shāchē",
+   "m": "mengerem; rem"
+  },
+  {
+   "id": "4790",
+   "h": "时速",
+   "p": "shísù",
+   "m": "kecepatan per jam"
+  },
+  {
+   "id": "4822",
+   "h": "输送",
+   "p": "shūsòng",
+   "m": "mengangkut, menyalurkan"
+  },
+  {
+   "id": "4870",
+   "h": "逃",
+   "p": "táo",
+   "m": "melarikan diri"
+  },
+  {
+   "id": "4871",
+   "h": "逃跑",
+   "p": "táopǎo",
+   "m": "kabur, melarikan diri"
+  },
+  {
+   "id": "4903",
+   "h": "通道",
+   "p": "tōngdào",
+   "m": "jalan lintas, lorong"
+  },
+  {
+   "id": "4946",
+   "h": "托运",
+   "p": "tuōyùn",
+   "m": "mengirim bagasi"
+  },
+  {
+   "id": "5201",
+   "h": "游人",
+   "p": "yóurén",
+   "m": "wisatawan, pelancong"
+  },
+  {
+   "id": "5234",
+   "h": "晕车",
+   "p": "yùnchē",
+   "m": "mabuk kendaraan"
+  },
+  {
+   "id": "5235",
+   "h": "运送",
+   "p": "yùnsòng",
+   "m": "mengangkut"
+  },
+  {
+   "id": "5321",
+   "h": "终点",
+   "p": "zhōngdiǎn",
+   "m": "garis akhir, titik akhir"
+  }
+ ]
+}

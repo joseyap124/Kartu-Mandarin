@@ -1,0 +1,242 @@
+{
+ "id": "hsk4-12",
+ "title": "HSK 4 · Bab 12: Uang & Belanja",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1092",
+   "h": "出租",
+   "p": "chūzū",
+   "m": "menyewakan"
+  },
+  {
+   "id": "1108",
+   "h": "存",
+   "p": "cún",
+   "m": "menyimpan, menabung"
+  },
+  {
+   "id": "1121",
+   "h": "打折",
+   "p": "dǎzhé",
+   "m": "memberi diskon"
+  },
+  {
+   "id": "1150",
+   "h": "低价",
+   "p": "dījià",
+   "m": "harga murah"
+  },
+  {
+   "id": "1163",
+   "h": "订",
+   "p": "dìng",
+   "m": "memesan"
+  },
+  {
+   "id": "1196",
+   "h": "房租",
+   "p": "fángzū",
+   "m": "uang sewa rumah"
+  },
+  {
+   "id": "1199",
+   "h": "费",
+   "p": "fèi",
+   "m": "biaya; memboroskan"
+  },
+  {
+   "id": "1200",
+   "h": "费用",
+   "p": "fèiyong",
+   "m": "biaya"
+  },
+  {
+   "id": "1209",
+   "h": "付",
+   "p": "fù",
+   "m": "membayar"
+  },
+  {
+   "id": "1236",
+   "h": "高价",
+   "p": "gāojià",
+   "m": "harga tinggi"
+  },
+  {
+   "id": "1257",
+   "h": "工资",
+   "p": "gōngzī",
+   "m": "gaji"
+  },
+  {
+   "id": "1261",
+   "h": "购买",
+   "p": "gòumǎi",
+   "m": "membeli"
+  },
+  {
+   "id": "1262",
+   "h": "购物",
+   "p": "gòuwù",
+   "m": "berbelanja"
+  },
+  {
+   "id": "1277",
+   "h": "逛",
+   "p": "guàng",
+   "m": "jalan-jalan (ke toko)"
+  },
+  {
+   "id": "1295",
+   "h": "红包",
+   "p": "hóngbāo",
+   "m": "angpao"
+  },
+  {
+   "id": "1315",
+   "h": "货",
+   "p": "huò",
+   "m": "barang, barang dagangan"
+  },
+  {
+   "id": "1346",
+   "h": "价格",
+   "p": "jiàgé",
+   "m": "harga"
+  },
+  {
+   "id": "1347",
+   "h": "价钱",
+   "p": "jiàqián",
+   "m": "harga"
+  },
+  {
+   "id": "1360",
+   "h": "奖金",
+   "p": "jiǎngjīn",
+   "m": "bonus, uang hadiah"
+  },
+  {
+   "id": "1364",
+   "h": "降价",
+   "p": "jiàngjià",
+   "m": "menurunkan harga"
+  },
+  {
+   "id": "1384",
+   "h": "节约",
+   "p": "jiéyuē",
+   "m": "berhemat"
+  },
+  {
+   "id": "1385",
+   "h": "结账",
+   "p": "jiézhàng",
+   "m": "membayar tagihan"
+  },
+  {
+   "id": "1396",
+   "h": "经济",
+   "p": "jīngjì",
+   "m": "ekonomi"
+  },
+  {
+   "id": "1443",
+   "h": "快递",
+   "p": "kuàidì",
+   "m": "jasa kurir, paket kiriman"
+  },
+  {
+   "id": "1453",
+   "h": "浪费",
+   "p": "làngfèi",
+   "m": "memboroskan"
+  },
+  {
+   "id": "1477",
+   "h": "零花钱",
+   "p": "línghuāqián",
+   "m": "uang saku"
+  },
+  {
+   "id": "1478",
+   "h": "零钱",
+   "p": "língqián",
+   "m": "uang receh, uang kecil"
+  },
+  {
+   "id": "1508",
+   "h": "免费",
+   "p": "miǎnfèi",
+   "m": "gratis"
+  },
+  {
+   "id": "1544",
+   "h": "牌",
+   "p": "pái",
+   "m": "papan nama, merek; kartu (permainan)"
+  },
+  {
+   "id": "1547",
+   "h": "牌子",
+   "p": "páizi",
+   "m": "papan nama, merek"
+  },
+  {
+   "id": "1649",
+   "h": "生意",
+   "p": "shēngyi",
+   "m": "bisnis, dagang"
+  },
+  {
+   "id": "1669",
+   "h": "市场",
+   "p": "shìchǎng",
+   "m": "pasar"
+  },
+  {
+   "id": "1677",
+   "h": "收费",
+   "p": "shōufèi",
+   "m": "memungut biaya"
+  },
+  {
+   "id": "1678",
+   "h": "收入",
+   "p": "shōurù",
+   "m": "berpenghasilan; pendapatan"
+  },
+  {
+   "id": "1765",
+   "h": "网购",
+   "p": "wǎnggòu",
+   "m": "belanja online"
+  },
+  {
+   "id": "1797",
+   "h": "现金",
+   "p": "xiànjīn",
+   "m": "uang tunai"
+  },
+  {
+   "id": "1940",
+   "h": "支付",
+   "p": "zhīfù",
+   "m": "membayar"
+  },
+  {
+   "id": "1973",
+   "h": "赚",
+   "p": "zhuàn",
+   "m": "menghasilkan uang, untung"
+  },
+  {
+   "id": "1986",
+   "h": "租",
+   "p": "zū",
+   "m": "menyewa"
+  }
+ ]
+}

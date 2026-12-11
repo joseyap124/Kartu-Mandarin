@@ -1,0 +1,92 @@
+{
+ "id": "hsk1-08",
+ "title": "HSK 1 · Bab 8: Tempat & Arah",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "11",
+   "h": "边",
+   "p": "biān",
+   "m": "sisi, tepi; (akhiran arah: bagian)"
+  },
+  {
+   "id": "34",
+   "h": "店",
+   "p": "diàn",
+   "m": "toko, kedai"
+  },
+  {
+   "id": "39",
+   "h": "电影院",
+   "p": "diànyǐngyuàn",
+   "m": "bioskop"
+  },
+  {
+   "id": "66",
+   "h": "国",
+   "p": "guó",
+   "m": "negara"
+  },
+  {
+   "id": "80",
+   "h": "后",
+   "p": "hòu",
+   "m": "belakang, setelah"
+  },
+  {
+   "id": "110",
+   "h": "里",
+   "p": "lǐ",
+   "m": "dalam, di dalam"
+  },
+  {
+   "id": "163",
+   "h": "前",
+   "p": "qián",
+   "m": "depan, sebelum"
+  },
+  {
+   "id": "174",
+   "h": "商店",
+   "p": "shāngdiàn",
+   "m": "toko"
+  },
+  {
+   "id": "175",
+   "h": "上",
+   "p": "shàng",
+   "m": "atas; naik, pergi ke"
+  },
+  {
+   "id": "191",
+   "h": "书店",
+   "p": "shūdiàn",
+   "m": "toko buku"
+  },
+  {
+   "id": "212",
+   "h": "外",
+   "p": "wài",
+   "m": "luar"
+  },
+  {
+   "id": "213",
+   "h": "外边",
+   "p": "wàibian",
+   "m": "luar, di luar"
+  },
+  {
+   "id": "226",
+   "h": "下",
+   "p": "xià",
+   "m": "bawah; turun; (kata satuan untuk kali)"
+  },
+  {
+   "id": "289",
+   "h": "中国",
+   "p": "Zhōngguó",
+   "m": "Tiongkok, China"
+  }
+ ]
+}

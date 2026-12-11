@@ -1,0 +1,212 @@
+{
+ "id": "hsk2-14",
+ "title": "HSK 2 · Bab 14: Kata Tugas",
+ "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "301",
+   "h": "啊",
+   "p": "a",
+   "m": "(partikel di akhir kalimat: ya, lho, kok)"
+  },
+  {
+   "id": "309",
+   "h": "比",
+   "p": "bǐ",
+   "m": "dibandingkan, daripada; membandingkan"
+  },
+  {
+   "id": "311",
+   "h": "别",
+   "p": "bié",
+   "m": "jangan"
+  },
+  {
+   "id": "324",
+   "h": "从",
+   "p": "cóng",
+   "m": "dari"
+  },
+  {
+   "id": "325",
+   "h": "从小",
+   "p": "cóngxiǎo",
+   "m": "sejak kecil"
+  },
+  {
+   "id": "330",
+   "h": "但",
+   "p": "dàn",
+   "m": "tetapi"
+  },
+  {
+   "id": "331",
+   "h": "但是",
+   "p": "dànshì",
+   "m": "tetapi, namun"
+  },
+  {
+   "id": "332",
+   "h": "得",
+   "p": "de",
+   "m": "(partikel pelengkap sesudah kata kerja)"
+  },
+  {
+   "id": "333",
+   "h": "地",
+   "p": "de",
+   "m": "(partikel keterangan cara, sebelum kata kerja)"
+  },
+  {
+   "id": "345",
+   "h": "跟",
+   "p": "gēn",
+   "m": "dengan, bersama; dan"
+  },
+  {
+   "id": "351",
+   "h": "过",
+   "p": "guo",
+   "m": "(partikel pengalaman: pernah)"
+  },
+  {
+   "id": "352",
+   "h": "还是",
+   "p": "háishi",
+   "m": "masih; atau (dalam pertanyaan)"
+  },
+  {
+   "id": "374",
+   "h": "经常",
+   "p": "jīngcháng",
+   "m": "sering"
+  },
+  {
+   "id": "376",
+   "h": "就",
+   "p": "jiù",
+   "m": "langsung, segera; justru, hanya"
+  },
+  {
+   "id": "382",
+   "h": "可能",
+   "p": "kěnéng",
+   "m": "mungkin; kemungkinan"
+  },
+  {
+   "id": "386",
+   "h": "快要",
+   "p": "kuàiyào",
+   "m": "hampir, sebentar lagi"
+  },
+  {
+   "id": "399",
+   "h": "每",
+   "p": "měi",
+   "m": "setiap, tiap"
+  },
+  {
+   "id": "403",
+   "h": "面",
+   "p": "miàn",
+   "m": "(akhiran arah: sisi, bagian)"
+  },
+  {
+   "id": "406",
+   "h": "那么",
+   "p": "nàme",
+   "m": "begitu; kalau begitu"
+  },
+  {
+   "id": "407",
+   "h": "那样",
+   "p": "nàyàng",
+   "m": "seperti itu, begitu"
+  },
+  {
+   "id": "422",
+   "h": "让",
+   "p": "ràng",
+   "m": "membiarkan, menyuruh"
+  },
+  {
+   "id": "438",
+   "h": "虽然",
+   "p": "suīrán",
+   "m": "meskipun"
+  },
+  {
+   "id": "439",
+   "h": "所以",
+   "p": "suǒyǐ",
+   "m": "jadi, oleh karena itu"
+  },
+  {
+   "id": "454",
+   "h": "为什么",
+   "p": "wèi shénme",
+   "m": "mengapa, kenapa"
+  },
+  {
+   "id": "472",
+   "h": "已经",
+   "p": "yǐjīng",
+   "m": "sudah"
+  },
+  {
+   "id": "473",
+   "h": "一起",
+   "p": "yìqǐ",
+   "m": "bersama"
+  },
+  {
+   "id": "476",
+   "h": "因为",
+   "p": "yīnwèi",
+   "m": "karena"
+  },
+  {
+   "id": "480",
+   "h": "有时",
+   "p": "yǒushí",
+   "m": "kadang-kadang"
+  },
+  {
+   "id": "488",
+   "h": "这么",
+   "p": "zhème",
+   "m": "begini, sedemikian"
+  },
+  {
+   "id": "489",
+   "h": "这样",
+   "p": "zhèyàng",
+   "m": "seperti ini, begini"
+  },
+  {
+   "id": "490",
+   "h": "着",
+   "p": "zhe",
+   "m": "(partikel keadaan: sedang, sambil)"
+  },
+  {
+   "id": "491",
+   "h": "正",
+   "p": "zhèng",
+   "m": "sedang, tepat"
+  },
+  {
+   "id": "494",
+   "h": "自己",
+   "p": "zìjǐ",
+   "m": "diri sendiri"
+  },
+  {
+   "id": "498",
+   "h": "最",
+   "p": "zuì",
+   "m": "paling"
+  }
+ ]
+}

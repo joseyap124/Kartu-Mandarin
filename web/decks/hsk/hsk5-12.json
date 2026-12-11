@@ -1,0 +1,158 @@
+{
+ "id": "hsk5-12",
+ "title": "HSK 5 · Bab 12: Angka, Ukuran & Kata Satuan (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2677",
+   "h": "宽",
+   "p": "kuān",
+   "m": "lebar; lebar (ukuran)"
+  },
+  {
+   "id": "2678",
+   "h": "宽度",
+   "p": "kuāndù",
+   "m": "lebar"
+  },
+  {
+   "id": "2699",
+   "h": "厘米",
+   "p": "límǐ",
+   "m": "sentimeter"
+  },
+  {
+   "id": "2719",
+   "h": "量",
+   "p": "liàng",
+   "m": "jumlah, volume"
+  },
+  {
+   "id": "2768",
+   "h": "面积",
+   "p": "miànjī",
+   "m": "luas (area)"
+  },
+  {
+   "id": "2790",
+   "h": "难度",
+   "p": "nándù",
+   "m": "tingkat kesulitan"
+  },
+  {
+   "id": "2825",
+   "h": "批",
+   "p": "pī",
+   "m": "(kata satuan untuk kelompok: angkatan, partai)"
+  },
+  {
+   "id": "2828",
+   "h": "匹",
+   "p": "pǐ",
+   "m": "(kata satuan untuk kuda, kain)"
+  },
+  {
+   "id": "2845",
+   "h": "平均",
+   "p": "píngjūn",
+   "m": "rata-rata"
+  },
+  {
+   "id": "2872",
+   "h": "强度",
+   "p": "qiángdù",
+   "m": "intensitas, kekuatan"
+  },
+  {
+   "id": "2909",
+   "h": "群",
+   "p": "qún",
+   "m": "kelompok; (kata satuan untuk kerumunan)"
+  },
+  {
+   "id": "3063",
+   "h": "数",
+   "p": "shǔ",
+   "m": "menghitung"
+  },
+  {
+   "id": "3066",
+   "h": "束",
+   "p": "shù",
+   "m": "(kata satuan: ikat, buket)"
+  },
+  {
+   "id": "3098",
+   "h": "所",
+   "p": "suǒ",
+   "m": "(kata satuan untuk sekolah, rumah); tempat"
+  },
+  {
+   "id": "3106",
+   "h": "套",
+   "p": "tào",
+   "m": "sarung; memakaikan; (kata satuan: set, setel)"
+  },
+  {
+   "id": "3144",
+   "h": "统计",
+   "p": "tǒngjì",
+   "m": "menghitung statistik"
+  },
+  {
+   "id": "3156",
+   "h": "团",
+   "p": "tuán",
+   "m": "bulat; kelompok; (kata satuan untuk gumpalan)"
+  },
+  {
+   "id": "3272",
+   "h": "效率",
+   "p": "xiàolǜ",
+   "m": "efisiensi"
+  },
+  {
+   "id": "3365",
+   "h": "亿",
+   "p": "yì",
+   "m": "seratus juta"
+  },
+  {
+   "id": "3372",
+   "h": "音量",
+   "p": "yīnliàng",
+   "m": "volume suara"
+  },
+  {
+   "id": "3455",
+   "h": "增",
+   "p": "zēng",
+   "m": "menambah"
+  },
+  {
+   "id": "3487",
+   "h": "阵",
+   "p": "zhèn",
+   "m": "(kata satuan untuk sesaat: sebentar, embusan)"
+  },
+  {
+   "id": "3499",
+   "h": "支",
+   "p": "zhī",
+   "m": "(kata satuan untuk pena, lagu, pasukan)"
+  },
+  {
+   "id": "3533",
+   "h": "重量",
+   "p": "zhòngliàng",
+   "m": "berat"
+  },
+  {
+   "id": "3583",
+   "h": "总数",
+   "p": "zǒngshù",
+   "m": "jumlah total"
+  }
+ ]
+}

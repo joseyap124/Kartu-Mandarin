@@ -1,0 +1,290 @@
+{
+ "id": "hsk5-32",
+ "title": "HSK 5 · Bab 32: Kata Kerja & Tindakan (1/6)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2016",
+   "h": "包含",
+   "p": "bāohán",
+   "m": "mengandung, mencakup"
+  },
+  {
+   "id": "2017",
+   "h": "包括",
+   "p": "bāokuò",
+   "m": "termasuk, mencakup"
+  },
+  {
+   "id": "2021",
+   "h": "保",
+   "p": "bǎo",
+   "m": "menjaga, menjamin"
+  },
+  {
+   "id": "2024",
+   "h": "保持",
+   "p": "bǎochí",
+   "m": "menjaga, mempertahankan"
+  },
+  {
+   "id": "2025",
+   "h": "保存",
+   "p": "bǎocún",
+   "m": "menyimpan"
+  },
+  {
+   "id": "2027",
+   "h": "保留",
+   "p": "bǎoliú",
+   "m": "menyimpan, mempertahankan"
+  },
+  {
+   "id": "2051",
+   "h": "避免",
+   "p": "bìmiǎn",
+   "m": "menghindari"
+  },
+  {
+   "id": "2054",
+   "h": "必需",
+   "p": "bìxū",
+   "m": "sangat diperlukan"
+  },
+  {
+   "id": "2057",
+   "h": "变动",
+   "p": "biàndòng",
+   "m": "berubah, perubahan"
+  },
+  {
+   "id": "2061",
+   "h": "标志",
+   "p": "biāozhì",
+   "m": "tanda, simbol; menandai"
+  },
+  {
+   "id": "2066",
+   "h": "别",
+   "p": "bié",
+   "m": "menyematkan, menjepit"
+  },
+  {
+   "id": "2076",
+   "h": "补充",
+   "p": "bǔchōng",
+   "m": "menambahkan, melengkapi"
+  },
+  {
+   "id": "2078",
+   "h": "不符",
+   "p": "bùfú",
+   "m": "tidak sesuai"
+  },
+  {
+   "id": "2082",
+   "h": "不足",
+   "p": "bùzú",
+   "m": "kurang; kekurangan"
+  },
+  {
+   "id": "2086",
+   "h": "采取",
+   "p": "cǎiqǔ",
+   "m": "mengambil (tindakan)"
+  },
+  {
+   "id": "2088",
+   "h": "采用",
+   "p": "cǎiyòng",
+   "m": "memakai, menerapkan"
+  },
+  {
+   "id": "2091",
+   "h": "参与",
+   "p": "cānyù",
+   "m": "berpartisipasi"
+  },
+  {
+   "id": "2092",
+   "h": "藏",
+   "p": "cáng",
+   "m": "menyembunyikan, bersembunyi"
+  },
+  {
+   "id": "2099",
+   "h": "插",
+   "p": "chā",
+   "m": "menyisipkan, menancapkan"
+  },
+  {
+   "id": "2103",
+   "h": "拆",
+   "p": "chāi",
+   "m": "membongkar"
+  },
+  {
+   "id": "2104",
+   "h": "产",
+   "p": "chǎn",
+   "m": "menghasilkan, memproduksi"
+  },
+  {
+   "id": "2113",
+   "h": "尝试",
+   "p": "chángshì",
+   "m": "mencoba"
+  },
+  {
+   "id": "2131",
+   "h": "沉默",
+   "p": "chénmò",
+   "m": "diam, membisu"
+  },
+  {
+   "id": "2137",
+   "h": "承担",
+   "p": "chéngdān",
+   "m": "menanggung"
+  },
+  {
+   "id": "2141",
+   "h": "成就",
+   "p": "chéngjiù",
+   "m": "prestasi; mencapai"
+  },
+  {
+   "id": "2147",
+   "h": "承受",
+   "p": "chéngshòu",
+   "m": "menanggung, menahan"
+  },
+  {
+   "id": "2155",
+   "h": "持续",
+   "p": "chíxù",
+   "m": "berlanjut, terus-menerus"
+  },
+  {
+   "id": "2158",
+   "h": "冲",
+   "p": "chōng",
+   "m": "menerjang, menyiram (air)"
+  },
+  {
+   "id": "2161",
+   "h": "充满",
+   "p": "chōngmǎn",
+   "m": "penuh dengan"
+  },
+  {
+   "id": "2164",
+   "h": "重复",
+   "p": "chóngfù",
+   "m": "mengulang"
+  },
+  {
+   "id": "2167",
+   "h": "抽",
+   "p": "chōu",
+   "m": "mengambil (undian); menghisap (rokok)"
+  },
+  {
+   "id": "2176",
+   "h": "出席",
+   "p": "chūxí",
+   "m": "menghadiri"
+  },
+  {
+   "id": "2177",
+   "h": "出自",
+   "p": "chūzì",
+   "m": "berasal dari"
+  },
+  {
+   "id": "2179",
+   "h": "处",
+   "p": "chǔ",
+   "m": "bergaul; berada (dalam situasi)"
+  },
+  {
+   "id": "2180",
+   "h": "处理",
+   "p": "chǔlǐ",
+   "m": "menangani, memproses"
+  },
+  {
+   "id": "2183",
+   "h": "传",
+   "p": "chuán",
+   "m": "menyampaikan, menularkan, mengoper"
+  },
+  {
+   "id": "2192",
+   "h": "创造",
+   "p": "chuàngzào",
+   "m": "menciptakan"
+  },
+  {
+   "id": "2199",
+   "h": "刺激",
+   "p": "cìjī",
+   "m": "merangsang; rangsangan"
+  },
+  {
+   "id": "2204",
+   "h": "促进",
+   "p": "cùjìn",
+   "m": "mendorong, memajukan"
+  },
+  {
+   "id": "2205",
+   "h": "促使",
+   "p": "cùshǐ",
+   "m": "mendorong, menyebabkan"
+  },
+  {
+   "id": "2207",
+   "h": "催",
+   "p": "cuī",
+   "m": "mendesak, menyuruh cepat"
+  },
+  {
+   "id": "2208",
+   "h": "存放",
+   "p": "cúnfàng",
+   "m": "menyimpan, menitipkan"
+  },
+  {
+   "id": "2210",
+   "h": "存在",
+   "p": "cúnzài",
+   "m": "ada, eksis"
+  },
+  {
+   "id": "2212",
+   "h": "达成",
+   "p": "dáchéng",
+   "m": "mencapai (kesepakatan)"
+  },
+  {
+   "id": "2235",
+   "h": "带动",
+   "p": "dàidòng",
+   "m": "menggerakkan, mendorong"
+  },
+  {
+   "id": "2236",
+   "h": "代替",
+   "p": "dàitì",
+   "m": "menggantikan"
+  },
+  {
+   "id": "2247",
+   "h": "当前",
+   "p": "dāngqián",
+   "m": "saat ini; menghadapi"
+  }
+ ]
+}

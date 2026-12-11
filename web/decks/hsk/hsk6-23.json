@@ -1,0 +1,224 @@
+{
+ "id": "hsk6-23",
+ "title": "HSK 6 · Bab 23: Alam, Cuaca & Hewan (3/3)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4834",
+   "h": "水库",
+   "p": "shuǐkù",
+   "m": "waduk"
+  },
+  {
+   "id": "4835",
+   "h": "水流",
+   "p": "shuǐliú",
+   "m": "arus air"
+  },
+  {
+   "id": "4836",
+   "h": "水面",
+   "p": "shuǐmiàn",
+   "m": "permukaan air"
+  },
+  {
+   "id": "4842",
+   "h": "松",
+   "p": "sōng",
+   "m": "pinus; longgar, kendur; melonggarkan"
+  },
+  {
+   "id": "4857",
+   "h": "台风",
+   "p": "táifēng",
+   "m": "topan"
+  },
+  {
+   "id": "4859",
+   "h": "太空",
+   "p": "tàikōng",
+   "m": "luar angkasa"
+  },
+  {
+   "id": "4860",
+   "h": "太阳能",
+   "p": "tàiyángnéng",
+   "m": "energi surya"
+  },
+  {
+   "id": "4891",
+   "h": "天然气",
+   "p": "tiānránqì",
+   "m": "gas alam"
+  },
+  {
+   "id": "4895",
+   "h": "田",
+   "p": "tián",
+   "m": "sawah, ladang"
+  },
+  {
+   "id": "4909",
+   "h": "铜",
+   "p": "tóng",
+   "m": "tembaga"
+  },
+  {
+   "id": "4934",
+   "h": "土壤",
+   "p": "tǔrǎng",
+   "m": "tanah (lapisan tanah)"
+  },
+  {
+   "id": "4959",
+   "h": "万物",
+   "p": "wànwù",
+   "m": "segala sesuatu (di alam)"
+  },
+  {
+   "id": "4994",
+   "h": "乌龟",
+   "p": "wūguī",
+   "m": "kura-kura"
+  },
+  {
+   "id": "4995",
+   "h": "污水",
+   "p": "wūshuǐ",
+   "m": "air limbah"
+  },
+  {
+   "id": "5050",
+   "h": "小麦",
+   "p": "xiǎomài",
+   "m": "gandum"
+  },
+  {
+   "id": "5066",
+   "h": "新能源",
+   "p": "xīnnéngyuán",
+   "m": "energi baru (terbarukan)"
+  },
+  {
+   "id": "5101",
+   "h": "淹",
+   "p": "yān",
+   "m": "tenggelam, terendam"
+  },
+  {
+   "id": "5102",
+   "h": "淹没",
+   "p": "yānmò",
+   "m": "menenggelamkan"
+  },
+  {
+   "id": "5104",
+   "h": "沿海",
+   "p": "yánhǎi",
+   "m": "pesisir"
+  },
+  {
+   "id": "5105",
+   "h": "严寒",
+   "p": "yánhán",
+   "m": "sangat dingin"
+  },
+  {
+   "id": "5109",
+   "h": "炎热",
+   "p": "yánrè",
+   "m": "panas terik"
+  },
+  {
+   "id": "5124",
+   "h": "氧气",
+   "p": "yǎngqì",
+   "m": "oksigen"
+  },
+  {
+   "id": "5130",
+   "h": "野",
+   "p": "yě",
+   "m": "liar"
+  },
+  {
+   "id": "5132",
+   "h": "野生",
+   "p": "yěshēng",
+   "m": "liar (hewan, tumbuhan)"
+  },
+  {
+   "id": "5133",
+   "h": "野外",
+   "p": "yěwài",
+   "m": "alam bebas"
+  },
+  {
+   "id": "5176",
+   "h": "银",
+   "p": "yín",
+   "m": "perak"
+  },
+  {
+   "id": "5203",
+   "h": "有机",
+   "p": "yǒujī",
+   "m": "organik"
+  },
+  {
+   "id": "5229",
+   "h": "月光",
+   "p": "yuèguāng",
+   "m": "cahaya bulan"
+  },
+  {
+   "id": "5231",
+   "h": "月球",
+   "p": "yuèqiú",
+   "m": "bulan (benda langit)"
+  },
+  {
+   "id": "5239",
+   "h": "灾",
+   "p": "zāi",
+   "m": "bencana"
+  },
+  {
+   "id": "5240",
+   "h": "灾害",
+   "p": "zāihài",
+   "m": "bencana"
+  },
+  {
+   "id": "5244",
+   "h": "再生",
+   "p": "zàishēng",
+   "m": "terlahir kembali; daur ulang"
+  },
+  {
+   "id": "5281",
+   "h": "阵雨",
+   "p": "zhènyǔ",
+   "m": "hujan sebentar, hujan lokal"
+  },
+  {
+   "id": "5295",
+   "h": "枝",
+   "p": "zhī",
+   "m": "ranting; (kata satuan untuk bunga bertangkai, pena)"
+  },
+  {
+   "id": "5329",
+   "h": "种地",
+   "p": "zhòngdì",
+   "m": "bercocok tanam"
+  },
+  {
+   "id": "5372",
+   "h": "庄稼",
+   "p": "zhuāngjia",
+   "m": "tanaman pertanian"
+  }
+ ]
+}

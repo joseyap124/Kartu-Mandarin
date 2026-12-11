@@ -1,0 +1,44 @@
+{
+ "id": "hsk2-05",
+ "title": "HSK 2 · Bab 5: Waktu",
+ "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "349",
+   "h": "过年",
+   "p": "guònián",
+   "m": "merayakan Tahun Baru Imlek"
+  },
+  {
+   "id": "430",
+   "h": "生日",
+   "p": "shēngrì",
+   "m": "ulang tahun"
+  },
+  {
+   "id": "431",
+   "h": "时",
+   "p": "shí",
+   "m": "waktu, ketika"
+  },
+  {
+   "id": "462",
+   "h": "小时候",
+   "p": "xiǎoshíhou",
+   "m": "waktu kecil, masa kecil"
+  },
+  {
+   "id": "471",
+   "h": "一会儿",
+   "p": "yíhuìr",
+   "m": "sebentar"
+  },
+  {
+   "id": "492",
+   "h": "周",
+   "p": "zhōu",
+   "m": "minggu, pekan"
+  }
+ ]
+}

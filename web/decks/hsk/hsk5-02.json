@@ -1,0 +1,182 @@
+{
+ "id": "hsk5-02",
+ "title": "HSK 5 · Bab 2: Orang & Keluarga (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2023",
+   "h": "宝贝",
+   "p": "bǎobèi",
+   "m": "harta berharga; sayang (sebutan untuk anak)"
+  },
+  {
+   "id": "2143",
+   "h": "成年",
+   "p": "chéngnián",
+   "m": "menjadi dewasa"
+  },
+  {
+   "id": "2145",
+   "h": "成人",
+   "p": "chéngrén",
+   "m": "menjadi dewasa; orang dewasa"
+  },
+  {
+   "id": "2151",
+   "h": "成员",
+   "p": "chéngyuán",
+   "m": "anggota"
+  },
+  {
+   "id": "2152",
+   "h": "成长",
+   "p": "chéngzhǎng",
+   "m": "tumbuh, berkembang"
+  },
+  {
+   "id": "2222",
+   "h": "大妈",
+   "p": "dàmā",
+   "m": "ibu-ibu, bibi (sapaan)"
+  },
+  {
+   "id": "2230",
+   "h": "大爷",
+   "p": "dàye",
+   "m": "bapak tua, paman (sapaan)"
+  },
+  {
+   "id": "2268",
+   "h": "敌人",
+   "p": "dírén",
+   "m": "musuh"
+  },
+  {
+   "id": "2309",
+   "h": "对象",
+   "p": "duìxiàng",
+   "m": "objek, sasaran; pacar"
+  },
+  {
+   "id": "2313",
+   "h": "儿女",
+   "p": "érnǚ",
+   "m": "anak-anak (putra dan putri)"
+  },
+  {
+   "id": "2354",
+   "h": "分手",
+   "p": "fēnshǒu",
+   "m": "putus (hubungan)"
+  },
+  {
+   "id": "2365",
+   "h": "夫妇",
+   "p": "fūfù",
+   "m": "pasangan suami istri"
+  },
+  {
+   "id": "2373",
+   "h": "妇女",
+   "p": "fùnǚ",
+   "m": "kaum wanita"
+  },
+  {
+   "id": "2393",
+   "h": "告别",
+   "p": "gàobié",
+   "m": "berpamitan"
+  },
+  {
+   "id": "2400",
+   "h": "个人",
+   "p": "gèrén",
+   "m": "pribadi, individu"
+  },
+  {
+   "id": "2515",
+   "h": "伙伴",
+   "p": "huǒbàn",
+   "m": "rekan, teman"
+  },
+  {
+   "id": "2534",
+   "h": "集体",
+   "p": "jítǐ",
+   "m": "kolektif, kelompok"
+  },
+  {
+   "id": "2551",
+   "h": "嘉宾",
+   "p": "jiābīn",
+   "m": "tamu kehormatan, bintang tamu"
+  },
+  {
+   "id": "2589",
+   "h": "交往",
+   "p": "jiāowǎng",
+   "m": "bergaul"
+  },
+  {
+   "id": "2658",
+   "h": "看望",
+   "p": "kànwàng",
+   "m": "menjenguk"
+  },
+  {
+   "id": "2686",
+   "h": "老公",
+   "p": "lǎogōng",
+   "m": "suami (lisan)"
+  },
+  {
+   "id": "2687",
+   "h": "姥姥",
+   "p": "lǎolao",
+   "m": "nenek (dari pihak ibu)"
+  },
+  {
+   "id": "2688",
+   "h": "老婆",
+   "p": "lǎopo",
+   "m": "istri (lisan)"
+  },
+  {
+   "id": "2689",
+   "h": "姥爷",
+   "p": "lǎoye",
+   "m": "kakek (dari pihak ibu)"
+  },
+  {
+   "id": "2698",
+   "h": "离婚",
+   "p": "líhūn",
+   "m": "bercerai"
+  },
+  {
+   "id": "2716",
+   "h": "恋爱",
+   "p": "liàn’ài",
+   "m": "berpacaran; percintaan"
+  },
+  {
+   "id": "2741",
+   "h": "路人",
+   "p": "lùrén",
+   "m": "orang yang lewat"
+  },
+  {
+   "id": "2792",
+   "h": "男子",
+   "p": "nánzǐ",
+   "m": "laki-laki, pria"
+  },
+  {
+   "id": "2806",
+   "h": "女子",
+   "p": "nǚzǐ",
+   "m": "perempuan, wanita"
+  }
+ ]
+}

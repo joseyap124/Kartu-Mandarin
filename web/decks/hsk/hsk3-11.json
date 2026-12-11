@@ -1,0 +1,44 @@
+{
+ "id": "hsk3-11",
+ "title": "HSK 3 · Bab 11: Uang & Belanja",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "704",
+   "h": "角",
+   "p": "jiǎo",
+   "m": "jiao (sepersepuluh yuan)"
+  },
+  {
+   "id": "725",
+   "h": "卡",
+   "p": "kǎ",
+   "m": "kartu"
+  },
+  {
+   "id": "768",
+   "h": "毛",
+   "p": "máo",
+   "m": "mao (sepersepuluh yuan, lisan)"
+  },
+  {
+   "id": "907",
+   "h": "信用卡",
+   "p": "xìnyòngkǎ",
+   "m": "kartu kredit"
+  },
+  {
+   "id": "936",
+   "h": "银行",
+   "p": "yínháng",
+   "m": "bank"
+  },
+  {
+   "id": "937",
+   "h": "银行卡",
+   "p": "yínhángkǎ",
+   "m": "kartu ATM, kartu debit"
+  }
+ ]
+}

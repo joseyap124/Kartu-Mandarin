@@ -1,0 +1,290 @@
+{
+ "id": "hsk5-40",
+ "title": "HSK 5 · Bab 40: Kata Sifat & Keadaan (3/3)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3169",
+   "h": "外观",
+   "p": "wàiguān",
+   "m": "penampilan luar"
+  },
+  {
+   "id": "3171",
+   "h": "外形",
+   "p": "wàixíng",
+   "m": "bentuk luar"
+  },
+  {
+   "id": "3172",
+   "h": "弯",
+   "p": "wān",
+   "m": "bengkok; membengkokkan; tikungan"
+  },
+  {
+   "id": "3174",
+   "h": "完美",
+   "p": "wánměi",
+   "m": "sempurna"
+  },
+  {
+   "id": "3175",
+   "h": "完善",
+   "p": "wánshàn",
+   "m": "lengkap; menyempurnakan"
+  },
+  {
+   "id": "3176",
+   "h": "完整",
+   "p": "wánzhěng",
+   "m": "utuh, lengkap"
+  },
+  {
+   "id": "3193",
+   "h": "伟大",
+   "p": "wěidà",
+   "m": "agung, besar"
+  },
+  {
+   "id": "3201",
+   "h": "稳定",
+   "p": "wěndìng",
+   "m": "stabil; menstabilkan"
+  },
+  {
+   "id": "3208",
+   "h": "无数",
+   "p": "wúshù",
+   "m": "tak terhitung"
+  },
+  {
+   "id": "3209",
+   "h": "无限",
+   "p": "wúxiàn",
+   "m": "tak terbatas"
+  },
+  {
+   "id": "3232",
+   "h": "先进",
+   "p": "xiānjìn",
+   "m": "maju, canggih; teladan"
+  },
+  {
+   "id": "3233",
+   "h": "闲",
+   "p": "xián",
+   "m": "senggang, menganggur"
+  },
+  {
+   "id": "3235",
+   "h": "显然",
+   "p": "xiǎnrán",
+   "m": "jelas, nyata"
+  },
+  {
+   "id": "3242",
+   "h": "现实",
+   "p": "xiànshí",
+   "m": "kenyataan; realistis"
+  },
+  {
+   "id": "3250",
+   "h": "相对",
+   "p": "xiāngduì",
+   "m": "berhadapan; relatif"
+  },
+  {
+   "id": "3252",
+   "h": "相似",
+   "p": "xiāngsì",
+   "m": "mirip"
+  },
+  {
+   "id": "3265",
+   "h": "消极",
+   "p": "xiāojí",
+   "m": "negatif, pasif"
+  },
+  {
+   "id": "3270",
+   "h": "小型",
+   "p": "xiǎoxíng",
+   "m": "berukuran kecil"
+  },
+  {
+   "id": "3273",
+   "h": "斜",
+   "p": "xié",
+   "m": "miring; memiringkan"
+  },
+  {
+   "id": "3282",
+   "h": "新型",
+   "p": "xīnxíng",
+   "m": "tipe baru, model baru"
+  },
+  {
+   "id": "3295",
+   "h": "形象",
+   "p": "xíngxiàng",
+   "m": "citra; hidup (penggambaran)"
+  },
+  {
+   "id": "3319",
+   "h": "迅速",
+   "p": "xùnsù",
+   "m": "cepat, kilat"
+  },
+  {
+   "id": "3352",
+   "h": "一次性",
+   "p": "yícìxìng",
+   "m": "sekali pakai"
+  },
+  {
+   "id": "3360",
+   "h": "一致",
+   "p": "yízhì",
+   "m": "sepakat, sama; serentak"
+  },
+  {
+   "id": "3367",
+   "h": "意外",
+   "p": "yìwài",
+   "m": "tak terduga; kecelakaan"
+  },
+  {
+   "id": "3384",
+   "h": "硬",
+   "p": "yìng",
+   "m": "keras; memaksa"
+  },
+  {
+   "id": "3398",
+   "h": "优良",
+   "p": "yōuliáng",
+   "m": "unggul, bagus"
+  },
+  {
+   "id": "3399",
+   "h": "优美",
+   "p": "yōuměi",
+   "m": "indah, elok"
+  },
+  {
+   "id": "3401",
+   "h": "优质",
+   "p": "yōuzhì",
+   "m": "berkualitas tinggi"
+  },
+  {
+   "id": "3410",
+   "h": "有力",
+   "p": "yǒulì",
+   "m": "kuat, bertenaga"
+  },
+  {
+   "id": "3411",
+   "h": "有利",
+   "p": "yǒulì",
+   "m": "menguntungkan"
+  },
+  {
+   "id": "3412",
+   "h": "有限",
+   "p": "yǒuxiàn",
+   "m": "terbatas"
+  },
+  {
+   "id": "3413",
+   "h": "有益",
+   "p": "yǒuyì",
+   "m": "bermanfaat"
+  },
+  {
+   "id": "3428",
+   "h": "原",
+   "p": "yuán",
+   "m": "semula, asli"
+  },
+  {
+   "id": "3429",
+   "h": "圆",
+   "p": "yuán",
+   "m": "lingkaran; bulat"
+  },
+  {
+   "id": "3448",
+   "h": "糟",
+   "p": "zāo",
+   "m": "buruk, rusak"
+  },
+  {
+   "id": "3449",
+   "h": "糟糕",
+   "p": "zāogāo",
+   "m": "gawat, buruk sekali"
+  },
+  {
+   "id": "3462",
+   "h": "窄",
+   "p": "zhǎi",
+   "m": "sempit"
+  },
+  {
+   "id": "3483",
+   "h": "珍贵",
+   "p": "zhēnguì",
+   "m": "berharga, langka"
+  },
+  {
+   "id": "3484",
+   "h": "真实",
+   "p": "zhēnshí",
+   "m": "nyata, benar"
+  },
+  {
+   "id": "3490",
+   "h": "整齐",
+   "p": "zhěngqí",
+   "m": "rapi"
+  },
+  {
+   "id": "3500",
+   "h": "知名",
+   "p": "zhīmíng",
+   "m": "terkenal"
+  },
+  {
+   "id": "3501",
+   "h": "直",
+   "p": "zhí",
+   "m": "lurus; meluruskan; langsung"
+  },
+  {
+   "id": "3531",
+   "h": "重大",
+   "p": "zhòngdà",
+   "m": "besar, penting"
+  },
+  {
+   "id": "3532",
+   "h": "众多",
+   "p": "zhòngduō",
+   "m": "banyak"
+  },
+  {
+   "id": "3572",
+   "h": "紫",
+   "p": "zǐ",
+   "m": "ungu"
+  },
+  {
+   "id": "3597",
+   "h": "最佳",
+   "p": "zuìjiā",
+   "m": "terbaik"
+  }
+ ]
+}

@@ -19,11 +19,21 @@ Khusus Mandarin:
 - **Warna nada**: nada 1 merah, 2 oranye, 3 hijau, 4 biru, netral abu-abu, baik pada pinyin maupun hanzi.
 - **Pinyin dengan angka**: `ni3 hao3` otomatis menjadi `nǐ hǎo`, dan `lv4` atau `nu:3` menjadi `lǜ` atau `nǚ`.
 - **Jawaban pinyin fleksibel**: bisa ditulis dengan tanda nada atau angka, dengan atau tanpa spasi. Angka nada netral boleh dihilangkan. Perubahan nada 不 dan 一 (mis. `bù`/`bú`) diterima dua-duanya. Ada juga opsi untuk mengabaikan nada.
-- **Suara**: lafal zh-CN lewat text-to-speech HP. Di Android, kalau suara Mandarin belum ada, buka Setelan → Text-to-speech dan unduh bahasa Mandarin.
+- **Suara**: lafal zh-CN lewat text-to-speech HP, dengan tombol 🔊 di setiap kartu. Opsi **Suara otomatis** (chip di mode Kartu, atau Pengaturan) membacakan hanzi setiap kali kartu muncul atau dibalik. Di Android, kalau suara Mandarin belum ada, buka Setelan → Text-to-speech dan unduh bahasa Mandarin.
 - **Impor dari Quizlet/Knowt/Excel**: tempel satu kartu per baris dengan kolom dipisah Tab atau `|`, urutannya `hanzi | pinyin | arti | contoh`.
 - Bintangi kartu untuk dipelajari terpisah, hitung hari beruntun, gunakan mode gelap, dan simpan atau pulihkan cadangan (salin teks atau file `.json`).
 
 Ada dua set contoh untuk mulai: **HSK 1: kata dasar** (30 kata) dan **Angka dasar**.
+
+### Pustaka HSK 3.0
+
+Menu **Pustaka** berisi semua 5400 kata HSK 3.0 (silabus 2025), tingkat 1–6. Kata dibagi menjadi 178 bab per tema, misalnya *HSK 1 · Bab 2: Orang & Keluarga*. Setiap bab berisi paling banyak 50 kata dari satu tingkat, dan urutannya HSK 1 → 6. Bab bisa ditambahkan satu per satu, atau satu tingkat sekaligus.
+
+Daftar katanya berasal dari [`hsk3.1-syllabus`](https://www.npmjs.com/package/hsk3.1-syllabus) (MIT). **Arti dalam bahasa Indonesia diterjemahkan oleh Claude**, jadi mungkin ada yang keliru. Laporkan atau perbaiki di `web/decks/hsk/`.
+
+### Set otomatis dari repo
+
+Set di `web/decks/` muncul sendiri di aplikasi. Saat dibuka dengan internet, aplikasi membaca `web/decks/index.json` dari repo ini. Set dengan `auto: true` langsung ditambahkan. Kalau `rev` sebuah set naik, isi kartunya diperbarui tanpa menghapus progres. Set yang kamu hapus tidak akan ditambahkan lagi. Cara menambah set dijelaskan di [`CLAUDE.md`](CLAUDE.md).
 
 ## Pasang di Android (APK)
 
@@ -48,15 +58,16 @@ Versi web diterbitkan otomatis ke GitHub Pages oleh workflow `pages.yml`, di **h
 
 | Perintah | Fungsi |
 |---|---|
-| `npm test` | Tes logika: pinyin, pengulangan berjarak, pemeriksa jawaban, impor |
-| `npm run test:e2e` | Tes di Chromium untuk semua mode belajar, editor, dan cadangan |
+| `npm test` | Tes logika: pinyin, pengulangan berjarak, pemeriksa jawaban, impor, sinkron set, dan validasi semua file HSK |
+| `npm run test:e2e` | Tes di Chromium untuk semua mode belajar, editor, cadangan, Pustaka, dan suara otomatis |
 | `npm run android:sync` | Build web lalu salin ke proyek Android |
 | `npm run android:apk` | APK debug (butuh Android SDK) |
 
 Struktur:
 
-- `web/lib/`: logika murni yang dites (`pinyin.js`, `srs.js`, `answer.js`, `decks.js`).
+- `web/lib/`: logika murni yang dites (`pinyin.js`, `srs.js`, `answer.js`, `decks.js`, `sync.js`).
 - `web/app.js`: semua layar. Rutenya memakai hash, jadi tombol kembali Android berfungsi.
+- `web/decks/`: set dari repo (`index.json` dan file set).
 - `android/`: proyek Capacitor 8 dengan plugin `@capacitor-community/text-to-speech`.
 
 APK ditandatangani dengan `android/app/kartu-sideload.keystore` yang sengaja di-commit supaya setiap build bisa dipasang di atas versi sebelumnya. Kunci ini **tidak rahasia**. Untuk Play Store, buat kunci sendiri lalu isi secret `KARTU_KEYSTORE_BASE64` dan `KARTU_KEYSTORE_PASSWORD`.

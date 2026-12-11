@@ -1,0 +1,164 @@
+{
+ "id": "hsk5-16",
+ "title": "HSK 5 · Bab 16: Sekolah & Bahasa (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3058",
+   "h": "书架",
+   "p": "shūjià",
+   "m": "rak buku"
+  },
+  {
+   "id": "3086",
+   "h": "宿舍",
+   "p": "sùshè",
+   "m": "asrama"
+  },
+  {
+   "id": "3115",
+   "h": "题目",
+   "p": "tímù",
+   "m": "judul, soal"
+  },
+  {
+   "id": "3152",
+   "h": "图书",
+   "p": "túshū",
+   "m": "buku"
+  },
+  {
+   "id": "3200",
+   "h": "文学",
+   "p": "wénxué",
+   "m": "sastra"
+  },
+  {
+   "id": "3202",
+   "h": "问卷",
+   "p": "wènjuàn",
+   "m": "kuesioner, angket"
+  },
+  {
+   "id": "3217",
+   "h": "物理",
+   "p": "wùlǐ",
+   "m": "fisika"
+  },
+  {
+   "id": "3226",
+   "h": "系",
+   "p": "xì",
+   "m": "jurusan, fakultas; sistem"
+  },
+  {
+   "id": "3259",
+   "h": "橡皮",
+   "p": "xiàngpí",
+   "m": "penghapus"
+  },
+  {
+   "id": "3275",
+   "h": "写作",
+   "p": "xiězuò",
+   "m": "menulis (karangan)"
+  },
+  {
+   "id": "3309",
+   "h": "学分",
+   "p": "xuéfēn",
+   "m": "SKS, kredit kuliah"
+  },
+  {
+   "id": "3310",
+   "h": "学科",
+   "p": "xuékē",
+   "m": "mata pelajaran, disiplin ilmu"
+  },
+  {
+   "id": "3311",
+   "h": "学历",
+   "p": "xuélì",
+   "m": "riwayat pendidikan"
+  },
+  {
+   "id": "3312",
+   "h": "学年",
+   "p": "xuénián",
+   "m": "tahun ajaran"
+  },
+  {
+   "id": "3313",
+   "h": "学术",
+   "p": "xuéshù",
+   "m": "akademik, ilmiah"
+  },
+  {
+   "id": "3314",
+   "h": "学者",
+   "p": "xuézhě",
+   "m": "sarjana, cendekiawan"
+  },
+  {
+   "id": "3327",
+   "h": "研发",
+   "p": "yánfā",
+   "m": "meneliti dan mengembangkan (R&D)"
+  },
+  {
+   "id": "3329",
+   "h": "研制",
+   "p": "yánzhì",
+   "m": "meneliti dan membuat"
+  },
+  {
+   "id": "3415",
+   "h": "幼儿园",
+   "p": "yòu’éryuán",
+   "m": "taman kanak-kanak, TK"
+  },
+  {
+   "id": "3419",
+   "h": "语文",
+   "p": "yǔwén",
+   "m": "pelajaran bahasa (Mandarin di sekolah)"
+  },
+  {
+   "id": "3480",
+   "h": "哲学",
+   "p": "zhéxué",
+   "m": "filsafat"
+  },
+  {
+   "id": "3497",
+   "h": "证书",
+   "p": "zhèngshū",
+   "m": "sertifikat, ijazah"
+  },
+  {
+   "id": "3507",
+   "h": "指导",
+   "p": "zhǐdǎo",
+   "m": "membimbing"
+  },
+  {
+   "id": "3522",
+   "h": "中级",
+   "p": "zhōngjí",
+   "m": "tingkat menengah"
+  },
+  {
+   "id": "3549",
+   "h": "注册",
+   "p": "zhùcè",
+   "m": "mendaftar (registrasi)"
+  },
+  {
+   "id": "3577",
+   "h": "字母",
+   "p": "zìmǔ",
+   "m": "huruf (alfabet)"
+  }
+ ]
+}

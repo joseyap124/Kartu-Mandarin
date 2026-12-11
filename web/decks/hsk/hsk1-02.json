@@ -1,0 +1,146 @@
+{
+ "id": "hsk1-02",
+ "title": "HSK 1 · Bab 2: Orang & Keluarga",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3",
+   "h": "爸爸",
+   "p": "bàba",
+   "m": "ayah, bapak"
+  },
+  {
+   "id": "26",
+   "h": "大家",
+   "p": "dàjiā",
+   "m": "semua orang, kalian semua"
+  },
+  {
+   "id": "32",
+   "h": "弟弟",
+   "p": "dìdi",
+   "m": "adik laki-laki"
+  },
+  {
+   "id": "48",
+   "h": "儿子",
+   "p": "érzi",
+   "m": "anak laki-laki, putra"
+  },
+  {
+   "id": "59",
+   "h": "哥哥",
+   "p": "gēge",
+   "m": "kakak laki-laki"
+  },
+  {
+   "id": "68",
+   "h": "孩子",
+   "p": "háizi",
+   "m": "anak"
+  },
+  {
+   "id": "86",
+   "h": "家",
+   "p": "jiā",
+   "m": "rumah, keluarga; (kata satuan untuk toko, perusahaan)"
+  },
+  {
+   "id": "87",
+   "h": "家人",
+   "p": "jiārén",
+   "m": "anggota keluarga"
+  },
+  {
+   "id": "92",
+   "h": "姐姐",
+   "p": "jiějie",
+   "m": "kakak perempuan"
+  },
+  {
+   "id": "114",
+   "h": "妈妈",
+   "p": "māma",
+   "m": "ibu, mama"
+  },
+  {
+   "id": "123",
+   "h": "妹妹",
+   "p": "mèimei",
+   "m": "adik perempuan"
+  },
+  {
+   "id": "130",
+   "h": "名字",
+   "p": "míngzi",
+   "m": "nama"
+  },
+  {
+   "id": "142",
+   "h": "男",
+   "p": "nán",
+   "m": "laki-laki, pria"
+  },
+  {
+   "id": "143",
+   "h": "男朋友",
+   "p": "nánpéngyou",
+   "m": "pacar (laki-laki)"
+  },
+  {
+   "id": "152",
+   "h": "女",
+   "p": "nǚ",
+   "m": "perempuan, wanita"
+  },
+  {
+   "id": "153",
+   "h": "女儿",
+   "p": "nǚ’ér",
+   "m": "anak perempuan, putri"
+  },
+  {
+   "id": "154",
+   "h": "女朋友",
+   "p": "nǚpéngyou",
+   "m": "pacar (perempuan)"
+  },
+  {
+   "id": "155",
+   "h": "女士",
+   "p": "nǚshì",
+   "m": "nyonya, ibu (sapaan hormat)"
+  },
+  {
+   "id": "156",
+   "h": "朋友",
+   "p": "péngyou",
+   "m": "teman"
+  },
+  {
+   "id": "170",
+   "h": "人",
+   "p": "rén",
+   "m": "orang, manusia"
+  },
+  {
+   "id": "211",
+   "h": "同学",
+   "p": "tóngxué",
+   "m": "teman sekelas"
+  },
+  {
+   "id": "231",
+   "h": "先生",
+   "p": "xiānsheng",
+   "m": "tuan, bapak (sapaan)"
+  },
+  {
+   "id": "235",
+   "h": "小朋友",
+   "p": "xiǎopéngyǒu",
+   "m": "anak-anak"
+  }
+ ]
+}

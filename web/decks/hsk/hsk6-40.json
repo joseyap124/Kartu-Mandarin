@@ -1,0 +1,302 @@
+{
+ "id": "hsk6-40",
+ "title": "HSK 6 · Bab 40: Kata Kerja & Tindakan (5/6)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4782",
+   "h": "拾",
+   "p": "shí",
+   "m": "memungut"
+  },
+  {
+   "id": "4795",
+   "h": "使劲",
+   "p": "shǐjìn",
+   "m": "mengerahkan tenaga"
+  },
+  {
+   "id": "4799",
+   "h": "释放",
+   "p": "shìfàng",
+   "m": "membebaskan, melepaskan"
+  },
+  {
+   "id": "4804",
+   "h": "试图",
+   "p": "shìtú",
+   "m": "mencoba, berusaha"
+  },
+  {
+   "id": "4818",
+   "h": "输出",
+   "p": "shūchū",
+   "m": "mengeluarkan, mengekspor (output)"
+  },
+  {
+   "id": "4824",
+   "h": "属",
+   "p": "shǔ",
+   "m": "termasuk; bershio"
+  },
+  {
+   "id": "4827",
+   "h": "树立",
+   "p": "shùlì",
+   "m": "menegakkan, membangun (citra)"
+  },
+  {
+   "id": "4844",
+   "h": "搜集",
+   "p": "sōují",
+   "m": "mengumpulkan (bahan, data)"
+  },
+  {
+   "id": "4845",
+   "h": "塑造",
+   "p": "sùzào",
+   "m": "membentuk, menciptakan (tokoh)"
+  },
+  {
+   "id": "4852",
+   "h": "损坏",
+   "p": "sǔnhuài",
+   "m": "rusak, merusak"
+  },
+  {
+   "id": "4864",
+   "h": "探索",
+   "p": "tànsuǒ",
+   "m": "menjelajahi, mengeksplorasi"
+  },
+  {
+   "id": "4869",
+   "h": "掏",
+   "p": "tāo",
+   "m": "merogoh, mengeluarkan (dari saku)"
+  },
+  {
+   "id": "4873",
+   "h": "淘汰",
+   "p": "táotài",
+   "m": "menyingkirkan, mengeliminasi"
+  },
+  {
+   "id": "4887",
+   "h": "添",
+   "p": "tiān",
+   "m": "menambah"
+  },
+  {
+   "id": "4889",
+   "h": "添加",
+   "p": "tiānjiā",
+   "m": "menambahkan"
+  },
+  {
+   "id": "4897",
+   "h": "调节",
+   "p": "tiáojié",
+   "m": "mengatur, menyesuaikan"
+  },
+  {
+   "id": "4908",
+   "h": "通用",
+   "p": "tōngyòng",
+   "m": "berlaku umum"
+  },
+  {
+   "id": "4923",
+   "h": "透过",
+   "p": "tòuguò",
+   "m": "melalui, menembus"
+  },
+  {
+   "id": "4926",
+   "h": "突发",
+   "p": "tūfā",
+   "m": "terjadi tiba-tiba"
+  },
+  {
+   "id": "4927",
+   "h": "突破",
+   "p": "tūpò",
+   "m": "menerobos; terobosan"
+  },
+  {
+   "id": "4941",
+   "h": "推行",
+   "p": "tuīxíng",
+   "m": "menerapkan, menjalankan"
+  },
+  {
+   "id": "4943",
+   "h": "吞",
+   "p": "tūn",
+   "m": "menelan"
+  },
+  {
+   "id": "4944",
+   "h": "拖",
+   "p": "tuō",
+   "m": "menyeret; menunda"
+  },
+  {
+   "id": "4945",
+   "h": "拖延",
+   "p": "tuōyán",
+   "m": "menunda-nunda"
+  },
+  {
+   "id": "4947",
+   "h": "挖",
+   "p": "wā",
+   "m": "menggali"
+  },
+  {
+   "id": "4965",
+   "h": "望",
+   "p": "wàng",
+   "m": "memandang; berharap"
+  },
+  {
+   "id": "4969",
+   "h": "维护",
+   "p": "wéihù",
+   "m": "menjaga, memelihara"
+  },
+  {
+   "id": "4976",
+   "h": "委托",
+   "p": "wěituō",
+   "m": "mempercayakan, menitipkan"
+  },
+  {
+   "id": "4990",
+   "h": "闻名",
+   "p": "wénmíng",
+   "m": "terkenal"
+  },
+  {
+   "id": "4999",
+   "h": "误",
+   "p": "wù",
+   "m": "terlambat, ketinggalan; salah"
+  },
+  {
+   "id": "5013",
+   "h": "吓",
+   "p": "xià",
+   "m": "menakut-nakuti, mengagetkan"
+  },
+  {
+   "id": "5014",
+   "h": "下功夫",
+   "p": "xià gōngfu",
+   "m": "berusaha keras, mencurahkan tenaga"
+  },
+  {
+   "id": "5028",
+   "h": "现存",
+   "p": "xiàncún",
+   "m": "masih ada, tersimpan"
+  },
+  {
+   "id": "5031",
+   "h": "陷入",
+   "p": "xiànrù",
+   "m": "terjerumus, terjebak"
+  },
+  {
+   "id": "5038",
+   "h": "相连",
+   "p": "xiānglián",
+   "m": "saling terhubung"
+  },
+  {
+   "id": "5040",
+   "h": "相应",
+   "p": "xiāngyìng",
+   "m": "yang sesuai, bersesuaian"
+  },
+  {
+   "id": "5045",
+   "h": "消除",
+   "p": "xiāochú",
+   "m": "menghilangkan"
+  },
+  {
+   "id": "5049",
+   "h": "消灭",
+   "p": "xiāomiè",
+   "m": "memusnahkan"
+  },
+  {
+   "id": "5055",
+   "h": "歇",
+   "p": "xiē",
+   "m": "beristirahat"
+  },
+  {
+   "id": "5059",
+   "h": "协助",
+   "p": "xiézhù",
+   "m": "membantu"
+  },
+  {
+   "id": "5075",
+   "h": "兴起",
+   "p": "xīngqǐ",
+   "m": "muncul, mulai populer"
+  },
+  {
+   "id": "5082",
+   "h": "修复",
+   "p": "xiūfù",
+   "m": "memperbaiki, memulihkan"
+  },
+  {
+   "id": "5084",
+   "h": "许可",
+   "p": "xǔkě",
+   "m": "mengizinkan; izin"
+  },
+  {
+   "id": "5086",
+   "h": "旋转",
+   "p": "xuánzhuǎn",
+   "m": "berputar"
+  },
+  {
+   "id": "5097",
+   "h": "循环",
+   "p": "xúnhuán",
+   "m": "berputar, bersirkulasi; siklus"
+  },
+  {
+   "id": "5108",
+   "h": "延期",
+   "p": "yánqī",
+   "m": "menunda"
+  },
+  {
+   "id": "5110",
+   "h": "延伸",
+   "p": "yánshēn",
+   "m": "memanjang, memperluas"
+  },
+  {
+   "id": "5112",
+   "h": "延续",
+   "p": "yánxù",
+   "m": "berlanjut"
+  },
+  {
+   "id": "5119",
+   "h": "验证",
+   "p": "yànzhèng",
+   "m": "memverifikasi"
+  }
+ ]
+}

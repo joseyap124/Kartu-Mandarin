@@ -1,0 +1,50 @@
+{
+ "id": "hsk2-04",
+ "title": "HSK 2 · Bab 4: Rumah & Barang Sehari-hari",
+ "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "307",
+   "h": "包",
+   "p": "bāo",
+   "m": "membungkus; tas, bungkus; (kata satuan: bungkus, bungkus rokok)"
+  },
+  {
+   "id": "321",
+   "h": "床",
+   "p": "chuáng",
+   "m": "tempat tidur, ranjang"
+  },
+  {
+   "id": "383",
+   "h": "裤子",
+   "p": "kùzi",
+   "m": "celana"
+  },
+  {
+   "id": "400",
+   "h": "门",
+   "p": "mén",
+   "m": "pintu"
+  },
+  {
+   "id": "434",
+   "h": "手表",
+   "p": "shǒubiǎo",
+   "m": "jam tangan"
+  },
+  {
+   "id": "456",
+   "h": "洗",
+   "p": "xǐ",
+   "m": "mencuci"
+  },
+  {
+   "id": "457",
+   "h": "洗手间",
+   "p": "xǐshǒujiān",
+   "m": "toilet, kamar kecil"
+  }
+ ]
+}

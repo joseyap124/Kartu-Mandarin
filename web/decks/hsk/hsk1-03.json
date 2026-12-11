@@ -1,0 +1,44 @@
+{
+ "id": "hsk1-03",
+ "title": "HSK 1 · Bab 3: Tubuh & Kesehatan",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "12",
+   "h": "病",
+   "p": "bìng",
+   "m": "penyakit, sakit"
+  },
+  {
+   "id": "100",
+   "h": "看病",
+   "p": "kànbìng",
+   "m": "berobat, memeriksakan diri ke dokter"
+  },
+  {
+   "id": "104",
+   "h": "口",
+   "p": "kǒu",
+   "m": "mulut; (kata satuan untuk anggota keluarga)"
+  },
+  {
+   "id": "183",
+   "h": "生病",
+   "p": "shēngbìng",
+   "m": "jatuh sakit"
+  },
+  {
+   "id": "256",
+   "h": "医生",
+   "p": "yīshēng",
+   "m": "dokter"
+  },
+  {
+   "id": "257",
+   "h": "医院",
+   "p": "yīyuàn",
+   "m": "rumah sakit"
+  }
+ ]
+}

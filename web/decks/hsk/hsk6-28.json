@@ -1,0 +1,170 @@
+{
+ "id": "hsk6-28",
+ "title": "HSK 6 · Bab 28: Teknologi & Media (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3616",
+   "h": "版",
+   "p": "bǎn",
+   "m": "edisi, cetakan; halaman (koran)"
+  },
+  {
+   "id": "3617",
+   "h": "版本",
+   "p": "bǎnběn",
+   "m": "versi"
+  },
+  {
+   "id": "3629",
+   "h": "报刊",
+   "p": "bàokān",
+   "m": "koran dan majalah"
+  },
+  {
+   "id": "3662",
+   "h": "播",
+   "p": "bō",
+   "m": "menyiarkan; menabur"
+  },
+  {
+   "id": "3806",
+   "h": "传输",
+   "p": "chuánshū",
+   "m": "mentransmisikan"
+  },
+  {
+   "id": "3807",
+   "h": "传真",
+   "p": "chuánzhēn",
+   "m": "faks"
+  },
+  {
+   "id": "3830",
+   "h": "存储",
+   "p": "cúnchǔ",
+   "m": "menyimpan (data)"
+  },
+  {
+   "id": "3896",
+   "h": "点击",
+   "p": "diǎnjī",
+   "m": "mengeklik"
+  },
+  {
+   "id": "3901",
+   "h": "电力",
+   "p": "diànlì",
+   "m": "tenaga listrik"
+  },
+  {
+   "id": "3903",
+   "h": "电源",
+   "p": "diànyuán",
+   "m": "sumber listrik"
+  },
+  {
+   "id": "3938",
+   "h": "多媒体",
+   "p": "duōméitǐ",
+   "m": "multimedia"
+  },
+  {
+   "id": "3951",
+   "h": "发电",
+   "p": "fādiàn",
+   "m": "membangkitkan listrik"
+  },
+  {
+   "id": "3952",
+   "h": "发动",
+   "p": "fādòng",
+   "m": "memulai, menyalakan (mesin); menggerakkan"
+  },
+  {
+   "id": "3975",
+   "h": "访谈",
+   "p": "fǎngtán",
+   "m": "mewawancarai; wawancara"
+  },
+  {
+   "id": "3976",
+   "h": "放大",
+   "p": "fàngdà",
+   "m": "memperbesar"
+  },
+  {
+   "id": "4009",
+   "h": "附件",
+   "p": "fùjiàn",
+   "m": "lampiran"
+  },
+  {
+   "id": "4037",
+   "h": "高新技术",
+   "p": "gāoxīn-jìshù",
+   "m": "teknologi tinggi dan baru"
+  },
+  {
+   "id": "4085",
+   "h": "故障",
+   "p": "gùzhàng",
+   "m": "kerusakan, gangguan (mesin)"
+  },
+  {
+   "id": "4211",
+   "h": "机械",
+   "p": "jīxiè",
+   "m": "mesin; mekanis, kaku"
+  },
+  {
+   "id": "4444",
+   "h": "联网",
+   "p": "liánwǎng",
+   "m": "terhubung ke jaringan"
+  },
+  {
+   "id": "4446",
+   "h": "链接",
+   "p": "liànjiē",
+   "m": "menautkan; tautan"
+  },
+  {
+   "id": "4456",
+   "h": "浏览器",
+   "p": "liúlǎnqì",
+   "m": "peramban, browser"
+  },
+  {
+   "id": "4457",
+   "h": "流量",
+   "p": "liúliàng",
+   "m": "volume aliran; kuota data, trafik"
+  },
+  {
+   "id": "4467",
+   "h": "录像",
+   "p": "lùxiàng",
+   "m": "merekam video; rekaman video"
+  },
+  {
+   "id": "4480",
+   "h": "论坛",
+   "p": "lùntán",
+   "m": "forum"
+  },
+  {
+   "id": "4489",
+   "h": "麦克风",
+   "p": "màikèfēng",
+   "m": "mikrofon"
+  },
+  {
+   "id": "4592",
+   "h": "频道",
+   "p": "píndào",
+   "m": "saluran (TV)"
+  }
+ ]
+}

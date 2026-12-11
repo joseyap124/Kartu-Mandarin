@@ -1,0 +1,284 @@
+{
+ "id": "hsk5-21",
+ "title": "HSK 5 · Bab 21: Alam, Cuaca & Hewan",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2034",
+   "h": "暴雨",
+   "p": "bàoyǔ",
+   "m": "hujan lebat"
+  },
+  {
+   "id": "2157",
+   "h": "翅膀",
+   "p": "chìbǎng",
+   "m": "sayap"
+  },
+  {
+   "id": "2165",
+   "h": "虫子",
+   "p": "chóngzi",
+   "m": "serangga, cacing"
+  },
+  {
+   "id": "2166",
+   "h": "宠物",
+   "p": "chǒngwù",
+   "m": "hewan peliharaan"
+  },
+  {
+   "id": "2228",
+   "h": "大象",
+   "p": "dàxiàng",
+   "m": "gajah"
+  },
+  {
+   "id": "2271",
+   "h": "地面",
+   "p": "dìmiàn",
+   "m": "permukaan tanah, lantai"
+  },
+  {
+   "id": "2275",
+   "h": "地震",
+   "p": "dìzhèn",
+   "m": "gempa bumi"
+  },
+  {
+   "id": "2288",
+   "h": "冻",
+   "p": "dòng",
+   "m": "membeku, membekukan"
+  },
+  {
+   "id": "2289",
+   "h": "洞",
+   "p": "dòng",
+   "m": "lubang, gua"
+  },
+  {
+   "id": "2453",
+   "h": "果实",
+   "p": "guǒshí",
+   "m": "buah, hasil"
+  },
+  {
+   "id": "2478",
+   "h": "河流",
+   "p": "héliú",
+   "m": "sungai"
+  },
+  {
+   "id": "2484",
+   "h": "猴子",
+   "p": "hóuzi",
+   "m": "monyet"
+  },
+  {
+   "id": "2489",
+   "h": "湖",
+   "p": "hú",
+   "m": "danau"
+  },
+  {
+   "id": "2490",
+   "h": "蝴蝶",
+   "p": "húdié",
+   "m": "kupu-kupu"
+  },
+  {
+   "id": "2506",
+   "h": "黄金",
+   "p": "huángjīn",
+   "m": "emas"
+  },
+  {
+   "id": "2586",
+   "h": "降水",
+   "p": "jiàngshuǐ",
+   "m": "curah hujan"
+  },
+  {
+   "id": "2587",
+   "h": "浇",
+   "p": "jiāo",
+   "m": "menyiram"
+  },
+  {
+   "id": "2672",
+   "h": "空中",
+   "p": "kōngzhōng",
+   "m": "di udara"
+  },
+  {
+   "id": "2680",
+   "h": "昆虫",
+   "p": "kūnchóng",
+   "m": "serangga"
+  },
+  {
+   "id": "2736",
+   "h": "龙",
+   "p": "lóng",
+   "m": "naga"
+  },
+  {
+   "id": "2756",
+   "h": "玫瑰",
+   "p": "méigui",
+   "m": "mawar"
+  },
+  {
+   "id": "2787",
+   "h": "木头",
+   "p": "mùtou",
+   "m": "kayu"
+  },
+  {
+   "id": "2805",
+   "h": "农业",
+   "p": "nóngyè",
+   "m": "pertanian"
+  },
+  {
+   "id": "2911",
+   "h": "燃烧",
+   "p": "ránshāo",
+   "m": "terbakar"
+  },
+  {
+   "id": "2944",
+   "h": "沙漠",
+   "p": "shāmò",
+   "m": "gurun"
+  },
+  {
+   "id": "2945",
+   "h": "沙子",
+   "p": "shāzi",
+   "m": "pasir"
+  },
+  {
+   "id": "2947",
+   "h": "晒",
+   "p": "shài",
+   "m": "menjemur, berjemur"
+  },
+  {
+   "id": "2969",
+   "h": "蛇",
+   "p": "shé",
+   "m": "ular"
+  },
+  {
+   "id": "2994",
+   "h": "升温",
+   "p": "shēngwēn",
+   "m": "suhu naik"
+  },
+  {
+   "id": "2997",
+   "h": "生长",
+   "p": "shēngzhǎng",
+   "m": "tumbuh"
+  },
+  {
+   "id": "3018",
+   "h": "石头",
+   "p": "shítou",
+   "m": "batu"
+  },
+  {
+   "id": "3068",
+   "h": "树木",
+   "p": "shùmù",
+   "m": "pepohonan"
+  },
+  {
+   "id": "3071",
+   "h": "水分",
+   "p": "shuǐfèn",
+   "m": "kadar air"
+  },
+  {
+   "id": "3124",
+   "h": "天空",
+   "p": "tiānkōng",
+   "m": "langit"
+  },
+  {
+   "id": "3125",
+   "h": "天上",
+   "p": "tiānshàng",
+   "m": "di langit"
+  },
+  {
+   "id": "3153",
+   "h": "土地",
+   "p": "tǔdì",
+   "m": "tanah, lahan"
+  },
+  {
+   "id": "3155",
+   "h": "兔子",
+   "p": "tùzi",
+   "m": "kelinci"
+  },
+  {
+   "id": "3192",
+   "h": "尾巴",
+   "p": "wěiba",
+   "m": "ekor"
+  },
+  {
+   "id": "3199",
+   "h": "温暖",
+   "p": "wēnnuǎn",
+   "m": "hangat; menghangatkan"
+  },
+  {
+   "id": "3215",
+   "h": "雾",
+   "p": "wù",
+   "m": "kabut"
+  },
+  {
+   "id": "3323",
+   "h": "鸭子",
+   "p": "yāzi",
+   "m": "bebek"
+  },
+  {
+   "id": "3418",
+   "h": "雨水",
+   "p": "yǔshuǐ",
+   "m": "air hujan"
+  },
+  {
+   "id": "3530",
+   "h": "种子",
+   "p": "zhǒngzi",
+   "m": "benih, biji"
+  },
+  {
+   "id": "3534",
+   "h": "种植",
+   "p": "zhòngzhí",
+   "m": "menanam"
+  },
+  {
+   "id": "3536",
+   "h": "猪",
+   "p": "zhū",
+   "m": "babi"
+  },
+  {
+   "id": "3539",
+   "h": "竹子",
+   "p": "zhúzi",
+   "m": "bambu"
+  }
+ ]
+}

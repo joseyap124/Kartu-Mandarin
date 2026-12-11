@@ -1,0 +1,176 @@
+{
+ "id": "hsk5-09",
+ "title": "HSK 5 · Bab 9: Waktu (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2013",
+   "h": "半夜",
+   "p": "bànyè",
+   "m": "tengah malam"
+  },
+  {
+   "id": "2014",
+   "h": "傍晚",
+   "p": "bàngwǎn",
+   "m": "senja, sore menjelang malam"
+  },
+  {
+   "id": "2110",
+   "h": "长久",
+   "p": "chángjiǔ",
+   "m": "lama, langgeng"
+  },
+  {
+   "id": "2111",
+   "h": "长期",
+   "p": "chángqī",
+   "m": "jangka panjang"
+  },
+  {
+   "id": "2115",
+   "h": "长远",
+   "p": "chángyuǎn",
+   "m": "jangka panjang"
+  },
+  {
+   "id": "2170",
+   "h": "初",
+   "p": "chū",
+   "m": "awal; pertama kali"
+  },
+  {
+   "id": "2173",
+   "h": "初期",
+   "p": "chūqī",
+   "m": "tahap awal"
+  },
+  {
+   "id": "2178",
+   "h": "除夕",
+   "p": "chúxī",
+   "m": "malam Tahun Baru Imlek"
+  },
+  {
+   "id": "2196",
+   "h": "此后",
+   "p": "cǐhòu",
+   "m": "setelah itu"
+  },
+  {
+   "id": "2197",
+   "h": "此前",
+   "p": "cǐqián",
+   "m": "sebelum ini"
+  },
+  {
+   "id": "2198",
+   "h": "此时",
+   "p": "cǐshí",
+   "m": "saat ini, ketika itu"
+  },
+  {
+   "id": "2202",
+   "h": "从前",
+   "p": "cóngqián",
+   "m": "dahulu, dulu kala"
+  },
+  {
+   "id": "2233",
+   "h": "代",
+   "p": "dài",
+   "m": "menggantikan; generasi, zaman"
+  },
+  {
+   "id": "2246",
+   "h": "当年",
+   "p": "dāngnián",
+   "m": "tahun itu, dulu"
+  },
+  {
+   "id": "2258",
+   "h": "到期",
+   "p": "dàoqī",
+   "m": "jatuh tempo, kedaluwarsa"
+  },
+  {
+   "id": "2286",
+   "h": "定期",
+   "p": "dìngqī",
+   "m": "berkala"
+  },
+  {
+   "id": "2302",
+   "h": "短期",
+   "p": "duǎnqī",
+   "m": "jangka pendek"
+  },
+  {
+   "id": "2379",
+   "h": "改天",
+   "p": "gǎitiān",
+   "m": "lain hari"
+  },
+  {
+   "id": "2424",
+   "h": "古代",
+   "p": "gǔdài",
+   "m": "zaman kuno"
+  },
+  {
+   "id": "2451",
+   "h": "国庆",
+   "p": "guóqìng",
+   "m": "hari nasional (1 Oktober)"
+  },
+  {
+   "id": "2531",
+   "h": "即将",
+   "p": "jíjiāng",
+   "m": "akan segera"
+  },
+  {
+   "id": "2540",
+   "h": "季度",
+   "p": "jìdù",
+   "m": "kuartal"
+  },
+  {
+   "id": "2546",
+   "h": "纪念日",
+   "p": "jìniànrì",
+   "m": "hari peringatan"
+  },
+  {
+   "id": "2597",
+   "h": "阶段",
+   "p": "jiēduàn",
+   "m": "tahap"
+  },
+  {
+   "id": "2606",
+   "h": "今日",
+   "p": "jīnrì",
+   "m": "hari ini (formal)"
+  },
+  {
+   "id": "2614",
+   "h": "近代",
+   "p": "jìndài",
+   "m": "zaman modern awal"
+  },
+  {
+   "id": "2617",
+   "h": "近年来",
+   "p": "jìnnián lái",
+   "m": "beberapa tahun terakhir"
+  },
+  {
+   "id": "2618",
+   "h": "近期",
+   "p": "jìnqī",
+   "m": "dalam waktu dekat"
+  }
+ ]
+}

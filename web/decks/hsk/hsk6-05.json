@@ -1,0 +1,212 @@
+{
+ "id": "hsk6-05",
+ "title": "HSK 6 · Bab 5: Tubuh & Kesehatan (3/3)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4841",
+   "h": "死亡",
+   "p": "sǐwáng",
+   "m": "meninggal; kematian"
+  },
+  {
+   "id": "4850",
+   "h": "岁数",
+   "p": "suìshu",
+   "m": "umur, usia"
+  },
+  {
+   "id": "4853",
+   "h": "损伤",
+   "p": "sǔnshāng",
+   "m": "melukai; cedera"
+  },
+  {
+   "id": "4901",
+   "h": "听觉",
+   "p": "tīngjué",
+   "m": "pendengaran (indra)"
+  },
+  {
+   "id": "4918",
+   "h": "头脑",
+   "p": "tóunǎo",
+   "m": "otak, akal"
+  },
+  {
+   "id": "4933",
+   "h": "吐",
+   "p": "tǔ",
+   "m": "meludah, mengeluarkan (dari mulut)"
+  },
+  {
+   "id": "4935",
+   "h": "吐",
+   "p": "tù",
+   "m": "muntah"
+  },
+  {
+   "id": "4954",
+   "h": "外科",
+   "p": "wàikē",
+   "m": "bedah (bagian rumah sakit)"
+  },
+  {
+   "id": "4982",
+   "h": "味觉",
+   "p": "wèijué",
+   "m": "indra perasa"
+  },
+  {
+   "id": "5007",
+   "h": "洗漱",
+   "p": "xǐshù",
+   "m": "mandi dan gosok gigi, bersih-bersih diri"
+  },
+  {
+   "id": "5008",
+   "h": "细胞",
+   "p": "xìbāo",
+   "m": "sel"
+  },
+  {
+   "id": "5009",
+   "h": "细菌",
+   "p": "xìjūn",
+   "m": "bakteri"
+  },
+  {
+   "id": "5046",
+   "h": "消毒",
+   "p": "xiāodú",
+   "m": "mendisinfeksi"
+  },
+  {
+   "id": "5072",
+   "h": "心脏",
+   "p": "xīnzàng",
+   "m": "jantung"
+  },
+  {
+   "id": "5080",
+   "h": "胸",
+   "p": "xiōng",
+   "m": "dada"
+  },
+  {
+   "id": "5093",
+   "h": "血管",
+   "p": "xuèguǎn",
+   "m": "pembuluh darah"
+  },
+  {
+   "id": "5094",
+   "h": "血型",
+   "p": "xuèxíng",
+   "m": "golongan darah"
+  },
+  {
+   "id": "5095",
+   "h": "血压",
+   "p": "xuèyā",
+   "m": "tekanan darah"
+  },
+  {
+   "id": "5096",
+   "h": "血液",
+   "p": "xuèyè",
+   "m": "darah"
+  },
+  {
+   "id": "5114",
+   "h": "炎症",
+   "p": "yánzhèng",
+   "m": "radang, inflamasi"
+  },
+  {
+   "id": "5121",
+   "h": "痒",
+   "p": "yǎng",
+   "m": "gatal"
+  },
+  {
+   "id": "5140",
+   "h": "医药",
+   "p": "yīyào",
+   "m": "obat-obatan dan medis"
+  },
+  {
+   "id": "5145",
+   "h": "遗传",
+   "p": "yíchuán",
+   "m": "menurun (genetik); keturunan"
+  },
+  {
+   "id": "5169",
+   "h": "一身",
+   "p": "yìshēn",
+   "m": "seluruh badan; satu setel (pakaian)"
+  },
+  {
+   "id": "5186",
+   "h": "婴儿",
+   "p": "yīng’ér",
+   "m": "bayi"
+  },
+  {
+   "id": "5233",
+   "h": "晕",
+   "p": "yūn",
+   "m": "pusing; pingsan"
+  },
+  {
+   "id": "5276",
+   "h": "针",
+   "p": "zhēn",
+   "m": "jarum; suntikan"
+  },
+  {
+   "id": "5282",
+   "h": "睁",
+   "p": "zhēng",
+   "m": "membuka (mata)"
+  },
+  {
+   "id": "5293",
+   "h": "症状",
+   "p": "zhèngzhuàng",
+   "m": "gejala"
+  },
+  {
+   "id": "5314",
+   "h": "智力",
+   "p": "zhìlì",
+   "m": "kecerdasan"
+  },
+  {
+   "id": "5327",
+   "h": "肿",
+   "p": "zhǒng",
+   "m": "bengkak"
+  },
+  {
+   "id": "5330",
+   "h": "中毒",
+   "p": "zhòngdú",
+   "m": "keracunan"
+  },
+  {
+   "id": "5333",
+   "h": "中暑",
+   "p": "zhòngshǔ",
+   "m": "sengatan panas, heatstroke"
+  },
+  {
+   "id": "5367",
+   "h": "转身",
+   "p": "zhuǎnshēn",
+   "m": "berbalik badan"
+  }
+ ]
+}

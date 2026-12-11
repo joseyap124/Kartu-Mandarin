@@ -1,0 +1,284 @@
+{
+ "id": "hsk5-37",
+ "title": "HSK 5 · Bab 37: Kata Kerja & Tindakan (6/6)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3317",
+   "h": "寻找",
+   "p": "xúnzhǎo",
+   "m": "mencari"
+  },
+  {
+   "id": "3325",
+   "h": "沿",
+   "p": "yán",
+   "m": "menyusuri, sepanjang; tepi"
+  },
+  {
+   "id": "3326",
+   "h": "延长",
+   "p": "yáncháng",
+   "m": "memperpanjang"
+  },
+  {
+   "id": "3336",
+   "h": "摇",
+   "p": "yáo",
+   "m": "menggoyang, melambaikan"
+  },
+  {
+   "id": "3337",
+   "h": "咬",
+   "p": "yǎo",
+   "m": "menggigit"
+  },
+  {
+   "id": "3347",
+   "h": "依靠",
+   "p": "yīkào",
+   "m": "mengandalkan; sandaran"
+  },
+  {
+   "id": "3351",
+   "h": "移",
+   "p": "yí",
+   "m": "memindahkan"
+  },
+  {
+   "id": "3355",
+   "h": "移动",
+   "p": "yídòng",
+   "m": "bergerak, berpindah; seluler"
+  },
+  {
+   "id": "3378",
+   "h": "迎",
+   "p": "yíng",
+   "m": "menyambut"
+  },
+  {
+   "id": "3379",
+   "h": "迎接",
+   "p": "yíngjiē",
+   "m": "menyambut"
+  },
+  {
+   "id": "3385",
+   "h": "应对",
+   "p": "yìngduì",
+   "m": "menanggapi, menghadapi"
+  },
+  {
+   "id": "3389",
+   "h": "拥有",
+   "p": "yōngyǒu",
+   "m": "memiliki"
+  },
+  {
+   "id": "3393",
+   "h": "用力",
+   "p": "yònglì",
+   "m": "mengerahkan tenaga"
+  },
+  {
+   "id": "3414",
+   "h": "有助于",
+   "p": "yǒuzhùyú",
+   "m": "membantu, berguna untuk"
+  },
+  {
+   "id": "3424",
+   "h": "预防",
+   "p": "yùfáng",
+   "m": "mencegah"
+  },
+  {
+   "id": "3441",
+   "h": "运用",
+   "p": "yùnyòng",
+   "m": "menggunakan, menerapkan"
+  },
+  {
+   "id": "3453",
+   "h": "造",
+   "p": "zào",
+   "m": "membuat, membangun"
+  },
+  {
+   "id": "3454",
+   "h": "造成",
+   "p": "zàochéng",
+   "m": "menyebabkan"
+  },
+  {
+   "id": "3456",
+   "h": "增进",
+   "p": "zēngjìn",
+   "m": "meningkatkan (hubungan, pemahaman)"
+  },
+  {
+   "id": "3457",
+   "h": "增强",
+   "p": "zēngqiáng",
+   "m": "memperkuat"
+  },
+  {
+   "id": "3458",
+   "h": "赠",
+   "p": "zèng",
+   "m": "menghadiahkan"
+  },
+  {
+   "id": "3459",
+   "h": "赠送",
+   "p": "zèngsòng",
+   "m": "memberi hadiah"
+  },
+  {
+   "id": "3461",
+   "h": "摘",
+   "p": "zhāi",
+   "m": "memetik, melepas (kacamata, topi)"
+  },
+  {
+   "id": "3464",
+   "h": "展开",
+   "p": "zhǎnkāi",
+   "m": "membentangkan, melancarkan"
+  },
+  {
+   "id": "3466",
+   "h": "展示",
+   "p": "zhǎnshì",
+   "m": "memperlihatkan, memamerkan"
+  },
+  {
+   "id": "3467",
+   "h": "展现",
+   "p": "zhǎnxiàn",
+   "m": "menampakkan"
+  },
+  {
+   "id": "3468",
+   "h": "占",
+   "p": "zhàn",
+   "m": "menempati, menguasai"
+  },
+  {
+   "id": "3474",
+   "h": "掌握",
+   "p": "zhǎngwò",
+   "m": "menguasai"
+  },
+  {
+   "id": "3482",
+   "h": "针对",
+   "p": "zhēnduì",
+   "m": "ditujukan pada, menyasar"
+  },
+  {
+   "id": "3485",
+   "h": "珍惜",
+   "p": "zhēnxī",
+   "m": "menghargai"
+  },
+  {
+   "id": "3488",
+   "h": "争",
+   "p": "zhēng",
+   "m": "berebut, bersaing"
+  },
+  {
+   "id": "3489",
+   "h": "争取",
+   "p": "zhēngqǔ",
+   "m": "berusaha meraih"
+  },
+  {
+   "id": "3506",
+   "h": "止",
+   "p": "zhǐ",
+   "m": "berhenti, menghentikan"
+  },
+  {
+   "id": "3511",
+   "h": "制定",
+   "p": "zhìdìng",
+   "m": "menetapkan, merumuskan"
+  },
+  {
+   "id": "3553",
+   "h": "注重",
+   "p": "zhùzhòng",
+   "m": "mengutamakan"
+  },
+  {
+   "id": "3554",
+   "h": "抓",
+   "p": "zhuā",
+   "m": "menangkap, mencakar"
+  },
+  {
+   "id": "3555",
+   "h": "抓紧",
+   "p": "zhuājǐn",
+   "m": "memanfaatkan (waktu), bergegas"
+  },
+  {
+   "id": "3558",
+   "h": "转变",
+   "p": "zhuǎnbiàn",
+   "m": "berubah"
+  },
+  {
+   "id": "3562",
+   "h": "撞",
+   "p": "zhuàng",
+   "m": "menabrak"
+  },
+  {
+   "id": "3565",
+   "h": "追",
+   "p": "zhuī",
+   "m": "mengejar"
+  },
+  {
+   "id": "3570",
+   "h": "咨询",
+   "p": "zīxún",
+   "m": "berkonsultasi"
+  },
+  {
+   "id": "3580",
+   "h": "综合",
+   "p": "zōnghé",
+   "m": "menggabungkan; komprehensif"
+  },
+  {
+   "id": "3589",
+   "h": "足够",
+   "p": "zúgòu",
+   "m": "cukup"
+  },
+  {
+   "id": "3590",
+   "h": "组成",
+   "p": "zǔchéng",
+   "m": "membentuk, terdiri dari"
+  },
+  {
+   "id": "3591",
+   "h": "组合",
+   "p": "zǔhé",
+   "m": "menggabungkan; kombinasi"
+  },
+  {
+   "id": "3592",
+   "h": "阻止",
+   "p": "zǔzhǐ",
+   "m": "mencegah, menghalangi"
+  }
+ ]
+}

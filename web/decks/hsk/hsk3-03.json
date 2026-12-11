@@ -1,0 +1,146 @@
+{
+ "id": "hsk3-03",
+ "title": "HSK 3 · Bab 3: Makanan & Minuman",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "515",
+   "h": "饱",
+   "p": "bǎo",
+   "m": "kenyang"
+  },
+  {
+   "id": "535",
+   "h": "冰激凌",
+   "p": "bīngjīlíng",
+   "m": "es krim"
+  },
+  {
+   "id": "545",
+   "h": "菜单",
+   "p": "càidān",
+   "m": "menu, daftar makanan"
+  },
+  {
+   "id": "553",
+   "h": "尝",
+   "p": "cháng",
+   "m": "mencicipi"
+  },
+  {
+   "id": "580",
+   "h": "蛋糕",
+   "p": "dàngāo",
+   "m": "kue, kue tar"
+  },
+  {
+   "id": "610",
+   "h": "饿",
+   "p": "è",
+   "m": "lapar"
+  },
+  {
+   "id": "620",
+   "h": "方便面",
+   "p": "fāngbiànmiàn",
+   "m": "mi instan"
+  },
+  {
+   "id": "720",
+   "h": "酒",
+   "p": "jiǔ",
+   "m": "minuman keras, arak"
+  },
+  {
+   "id": "732",
+   "h": "渴",
+   "p": "kě",
+   "m": "haus"
+  },
+  {
+   "id": "741",
+   "h": "筷子",
+   "p": "kuàizi",
+   "m": "sumpit"
+  },
+  {
+   "id": "742",
+   "h": "矿泉水",
+   "p": "kuàngquánshuǐ",
+   "m": "air mineral"
+  },
+  {
+   "id": "792",
+   "h": "盘子",
+   "p": "pánzi",
+   "m": "piring"
+  },
+  {
+   "id": "794",
+   "h": "啤酒",
+   "p": "píjiǔ",
+   "m": "bir"
+  },
+  {
+   "id": "809",
+   "h": "请客",
+   "p": "qǐngkè",
+   "m": "mentraktir"
+  },
+  {
+   "id": "825",
+   "h": "勺子",
+   "p": "sháozi",
+   "m": "sendok"
+  },
+  {
+   "id": "850",
+   "h": "糖",
+   "p": "táng",
+   "m": "gula, permen"
+  },
+  {
+   "id": "855",
+   "h": "甜",
+   "p": "tián",
+   "m": "manis"
+  },
+  {
+   "id": "866",
+   "h": "外卖",
+   "p": "wàimài",
+   "m": "pesan antar makanan"
+  },
+  {
+   "id": "869",
+   "h": "碗",
+   "p": "wǎn",
+   "m": "mangkuk"
+  },
+  {
+   "id": "883",
+   "h": "西瓜",
+   "p": "xīguā",
+   "m": "semangka"
+  },
+  {
+   "id": "891",
+   "h": "香蕉",
+   "p": "xiāngjiāo",
+   "m": "pisang"
+  },
+  {
+   "id": "905",
+   "h": "新鲜",
+   "p": "xīnxiān",
+   "m": "segar"
+  },
+  {
+   "id": "938",
+   "h": "饮料",
+   "p": "yǐnliào",
+   "m": "minuman"
+  }
+ ]
+}

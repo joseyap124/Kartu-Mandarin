@@ -1,0 +1,302 @@
+{
+ "id": "hsk6-45",
+ "title": "HSK 6 · Bab 45: Benda & Konsep Umum (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3692",
+   "h": "步骤",
+   "p": "bùzhòu",
+   "m": "langkah, tahapan"
+  },
+  {
+   "id": "3696",
+   "h": "才华",
+   "p": "cáihuá",
+   "m": "bakat"
+  },
+  {
+   "id": "3697",
+   "h": "才能",
+   "p": "cáinéng",
+   "m": "bakat, kemampuan"
+  },
+  {
+   "id": "3700",
+   "h": "材质",
+   "p": "cáizhì",
+   "m": "bahan, material"
+  },
+  {
+   "id": "3714",
+   "h": "策略",
+   "p": "cèlüè",
+   "m": "strategi, taktik"
+  },
+  {
+   "id": "3715",
+   "h": "层次",
+   "p": "céngcì",
+   "m": "tingkatan, lapisan"
+  },
+  {
+   "id": "3716",
+   "h": "层面",
+   "p": "céngmiàn",
+   "m": "aspek, tingkat"
+  },
+  {
+   "id": "3718",
+   "h": "差异",
+   "p": "chāyì",
+   "m": "perbedaan"
+  },
+  {
+   "id": "3725",
+   "h": "长短",
+   "p": "chángduǎn",
+   "m": "panjang pendek; untung rugi"
+  },
+  {
+   "id": "3733",
+   "h": "场合",
+   "p": "chǎnghé",
+   "m": "kesempatan, situasi (acara)"
+  },
+  {
+   "id": "3735",
+   "h": "场景",
+   "p": "chǎngjǐng",
+   "m": "adegan, pemandangan"
+  },
+  {
+   "id": "3736",
+   "h": "场面",
+   "p": "chǎngmiàn",
+   "m": "adegan, suasana"
+  },
+  {
+   "id": "3743",
+   "h": "潮流",
+   "p": "cháoliú",
+   "m": "tren, arus"
+  },
+  {
+   "id": "3765",
+   "h": "成效",
+   "p": "chéngxiào",
+   "m": "hasil, efek"
+  },
+  {
+   "id": "3790",
+   "h": "出入",
+   "p": "chūrù",
+   "m": "perbedaan, ketidaksesuaian"
+  },
+  {
+   "id": "3836",
+   "h": "打交道",
+   "p": "dǎ jiāodao",
+   "m": "berurusan dengan"
+  },
+  {
+   "id": "3857",
+   "h": "代价",
+   "p": "dàijià",
+   "m": "harga yang harus dibayar, pengorbanan"
+  },
+  {
+   "id": "3874",
+   "h": "档案",
+   "p": "dàng’àn",
+   "m": "arsip"
+  },
+  {
+   "id": "3918",
+   "h": "动力",
+   "p": "dònglì",
+   "m": "daya, tenaga penggerak; motivasi"
+  },
+  {
+   "id": "3969",
+   "h": "方方面面",
+   "p": "fāngfāngmiànmiàn",
+   "m": "segala aspek"
+  },
+  {
+   "id": "3988",
+   "h": "氛围",
+   "p": "fēnwéi",
+   "m": "suasana"
+  },
+  {
+   "id": "3992",
+   "h": "风光",
+   "p": "fēngguāng",
+   "m": "pemandangan"
+  },
+  {
+   "id": "4002",
+   "h": "符号",
+   "p": "fúhào",
+   "m": "simbol, tanda"
+  },
+  {
+   "id": "4061",
+   "h": "功效",
+   "p": "gōngxiào",
+   "m": "khasiat, efek"
+  },
+  {
+   "id": "4083",
+   "h": "固体",
+   "p": "gùtǐ",
+   "m": "benda padat"
+  },
+  {
+   "id": "4142",
+   "h": "核心",
+   "p": "héxīn",
+   "m": "inti"
+  },
+  {
+   "id": "4145",
+   "h": "痕迹",
+   "p": "hénjì",
+   "m": "jejak, bekas"
+  },
+  {
+   "id": "4181",
+   "h": "黄",
+   "p": "huáng",
+   "m": "kuning; (lisan) gagal, batal"
+  },
+  {
+   "id": "4200",
+   "h": "火灾",
+   "p": "huǒzāi",
+   "m": "kebakaran"
+  },
+  {
+   "id": "4213",
+   "h": "机遇",
+   "p": "jīyù",
+   "m": "peluang, kesempatan"
+  },
+  {
+   "id": "4214",
+   "h": "机制",
+   "p": "jīzhì",
+   "m": "mekanisme"
+  },
+  {
+   "id": "4226",
+   "h": "技巧",
+   "p": "jìqiǎo",
+   "m": "teknik, kiat"
+  },
+  {
+   "id": "4227",
+   "h": "技艺",
+   "p": "jìyì",
+   "m": "keterampilan, keahlian"
+  },
+  {
+   "id": "4271",
+   "h": "焦点",
+   "p": "jiāodiǎn",
+   "m": "fokus, titik pusat"
+  },
+  {
+   "id": "4277",
+   "h": "角落",
+   "p": "jiǎoluò",
+   "m": "sudut, pojok"
+  },
+  {
+   "id": "4285",
+   "h": "街头",
+   "p": "jiētóu",
+   "m": "jalanan"
+  },
+  {
+   "id": "4308",
+   "h": "进度",
+   "p": "jìndù",
+   "m": "kemajuan, progres"
+  },
+  {
+   "id": "4324",
+   "h": "景观",
+   "p": "jǐngguān",
+   "m": "lanskap, pemandangan"
+  },
+  {
+   "id": "4325",
+   "h": "景象",
+   "p": "jǐngxiàng",
+   "m": "pemandangan, suasana"
+  },
+  {
+   "id": "4344",
+   "h": "局面",
+   "p": "júmiàn",
+   "m": "situasi, keadaan"
+  },
+  {
+   "id": "4346",
+   "h": "举动",
+   "p": "jǔdòng",
+   "m": "tindakan, gerak-gerik"
+  },
+  {
+   "id": "4391",
+   "h": "空地",
+   "p": "kòngdì",
+   "m": "lahan kosong"
+  },
+  {
+   "id": "4394",
+   "h": "口号",
+   "p": "kǒuhào",
+   "m": "slogan"
+  },
+  {
+   "id": "4429",
+   "h": "类别",
+   "p": "lèibié",
+   "m": "kategori"
+  },
+  {
+   "id": "4450",
+   "h": "料",
+   "p": "liào",
+   "m": "bahan, material"
+  },
+  {
+   "id": "4462",
+   "h": "漏洞",
+   "p": "lòudòng",
+   "m": "celah, kelemahan"
+  },
+  {
+   "id": "4535",
+   "h": "模型",
+   "p": "móxíng",
+   "m": "model, maket"
+  },
+  {
+   "id": "4537",
+   "h": "模样",
+   "p": "múyàng",
+   "m": "rupa, penampilan"
+  },
+  {
+   "id": "4619",
+   "h": "起点",
+   "p": "qǐdiǎn",
+   "m": "titik awal"
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "id": "hsk4-11",
+ "title": "HSK 4 · Bab 11: Pekerjaan & Bisnis",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1005",
+   "h": "安排",
+   "p": "ānpái",
+   "m": "mengatur, menjadwalkan"
+  },
+  {
+   "id": "1010",
+   "h": "办公",
+   "p": "bàngōng",
+   "m": "bekerja di kantor"
+  },
+  {
+   "id": "1012",
+   "h": "办事",
+   "p": "bànshì",
+   "m": "mengurus urusan"
+  },
+  {
+   "id": "1034",
+   "h": "表格",
+   "p": "biǎogé",
+   "m": "tabel, formulir"
+  },
+  {
+   "id": "1057",
+   "h": "部门",
+   "p": "bùmén",
+   "m": "departemen, bagian"
+  },
+  {
+   "id": "1072",
+   "h": "厂",
+   "p": "chǎng",
+   "m": "pabrik"
+  },
+  {
+   "id": "1088",
+   "h": "出差",
+   "p": "chūchāi",
+   "m": "dinas ke luar kota"
+  },
+  {
+   "id": "1089",
+   "h": "出口",
+   "p": "chūkǒu",
+   "m": "pintu keluar; ekspor"
+  },
+  {
+   "id": "1117",
+   "h": "打工",
+   "p": "dǎgōng",
+   "m": "kerja sambilan"
+  },
+  {
+   "id": "1134",
+   "h": "单位",
+   "p": "dānwèi",
+   "m": "instansi, tempat kerja; satuan (ukuran)"
+  },
+  {
+   "id": "1213",
+   "h": "复印",
+   "p": "fùyìn",
+   "m": "memfotokopi"
+  },
+  {
+   "id": "1215",
+   "h": "负责",
+   "p": "fùzé",
+   "m": "bertanggung jawab"
+  },
+  {
+   "id": "1216",
+   "h": "负责人",
+   "p": "fùzérén",
+   "m": "penanggung jawab"
+  },
+  {
+   "id": "1234",
+   "h": "干活儿",
+   "p": "gànhuór",
+   "m": "bekerja (kerja fisik)"
+  },
+  {
+   "id": "1250",
+   "h": "工厂",
+   "p": "gōngchǎng",
+   "m": "pabrik"
+  },
+  {
+   "id": "1256",
+   "h": "工人",
+   "p": "gōngrén",
+   "m": "pekerja, buruh"
+  },
+  {
+   "id": "1266",
+   "h": "顾客",
+   "p": "gùkè",
+   "m": "pelanggan"
+  },
+  {
+   "id": "1273",
+   "h": "管理",
+   "p": "guǎnlǐ",
+   "m": "mengelola, mengatur"
+  },
+  {
+   "id": "1334",
+   "h": "加班",
+   "p": "jiābān",
+   "m": "lembur"
+  },
+  {
+   "id": "1405",
+   "h": "竞争",
+   "p": "jìngzhēng",
+   "m": "bersaing; persaingan"
+  },
+  {
+   "id": "1491",
+   "h": "律师",
+   "p": "lǜshī",
+   "m": "pengacara"
+  },
+  {
+   "id": "1510",
+   "h": "面试",
+   "p": "miànshì",
+   "m": "wawancara (kerja, masuk sekolah)"
+  },
+  {
+   "id": "1612",
+   "h": "人员",
+   "p": "rényuán",
+   "m": "personel, staf"
+  },
+  {
+   "id": "1614",
+   "h": "任务",
+   "p": "rènwu",
+   "m": "tugas"
+  },
+  {
+   "id": "1630",
+   "h": "商品",
+   "p": "shāngpǐn",
+   "m": "barang dagangan, produk"
+  },
+  {
+   "id": "1644",
+   "h": "申请",
+   "p": "shēnqǐng",
+   "m": "mengajukan permohonan, melamar"
+  },
+  {
+   "id": "1757",
+   "h": "推出",
+   "p": "tuīchū",
+   "m": "meluncurkan"
+  },
+  {
+   "id": "1815",
+   "h": "小组",
+   "p": "xiǎozǔ",
+   "m": "kelompok kecil"
+  },
+  {
+   "id": "1876",
+   "h": "应聘",
+   "p": "yìngpìn",
+   "m": "melamar pekerjaan"
+  },
+  {
+   "id": "1904",
+   "h": "院长",
+   "p": "yuànzhǎng",
+   "m": "direktur (rumah sakit, institut), dekan"
+  },
+  {
+   "id": "1920",
+   "h": "责任",
+   "p": "zérèn",
+   "m": "tanggung jawab"
+  },
+  {
+   "id": "1923",
+   "h": "招聘",
+   "p": "zhāopìn",
+   "m": "merekrut (pegawai)"
+  },
+  {
+   "id": "1950",
+   "h": "职业",
+   "p": "zhíyè",
+   "m": "profesi, pekerjaan"
+  },
+  {
+   "id": "1987",
+   "h": "组",
+   "p": "zǔ",
+   "m": "kelompok, grup"
+  }
+ ]
+}

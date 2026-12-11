@@ -1,0 +1,74 @@
+{
+ "id": "hsk5-01",
+ "title": "HSK 5 · Bab 1: Salam & Ungkapan",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2001",
+   "h": "哎",
+   "p": "āi",
+   "m": "hei, aduh (seruan)"
+  },
+  {
+   "id": "2002",
+   "h": "哎呀",
+   "p": "āiyā",
+   "m": "aduh, astaga"
+  },
+  {
+   "id": "2003",
+   "h": "唉",
+   "p": "ài",
+   "m": "ah, aduh (mengeluh)"
+  },
+  {
+   "id": "2075",
+   "h": "不要紧",
+   "p": "búyàojǐn",
+   "m": "tidak apa-apa, tidak serius"
+  },
+  {
+   "id": "2414",
+   "h": "恭喜",
+   "p": "gōngxǐ",
+   "m": "selamat (mengucapkan)"
+  },
+  {
+   "id": "2436",
+   "h": "光临",
+   "p": "guānglín",
+   "m": "berkunjung (hormat), selamat datang"
+  },
+  {
+   "id": "2446",
+   "h": "贵姓",
+   "p": "guìxìng",
+   "m": "marga Anda (sopan)"
+  },
+  {
+   "id": "2459",
+   "h": "哈",
+   "p": "hā",
+   "m": "haha"
+  },
+  {
+   "id": "2807",
+   "h": "哦",
+   "p": "ò",
+   "m": "oh (paham)"
+  },
+  {
+   "id": "2840",
+   "h": "平安",
+   "p": "píng’ān",
+   "m": "aman, selamat"
+  },
+  {
+   "id": "3320",
+   "h": "呀",
+   "p": "yā",
+   "m": "ah, wah (seruan)"
+  }
+ ]
+}

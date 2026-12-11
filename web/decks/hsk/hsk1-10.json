@@ -1,0 +1,146 @@
+{
+ "id": "hsk1-10",
+ "title": "HSK 1 · Bab 10: Sekolah & Bahasa",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "27",
+   "h": "大学",
+   "p": "dàxué",
+   "m": "universitas"
+  },
+  {
+   "id": "28",
+   "h": "大学生",
+   "p": "dàxuéshēng",
+   "m": "mahasiswa"
+  },
+  {
+   "id": "42",
+   "h": "读",
+   "p": "dú",
+   "m": "membaca (bersuara), belajar"
+  },
+  {
+   "id": "43",
+   "h": "读书",
+   "p": "dúshū",
+   "m": "membaca buku, bersekolah"
+  },
+  {
+   "id": "69",
+   "h": "汉语",
+   "p": "Hànyǔ",
+   "m": "bahasa Mandarin"
+  },
+  {
+   "id": "70",
+   "h": "汉字",
+   "p": "Hànzì",
+   "m": "aksara Han, hanzi"
+  },
+  {
+   "id": "103",
+   "h": "课",
+   "p": "kè",
+   "m": "pelajaran, kelas"
+  },
+  {
+   "id": "107",
+   "h": "老师",
+   "p": "lǎoshī",
+   "m": "guru"
+  },
+  {
+   "id": "177",
+   "h": "上课",
+   "p": "shàngkè",
+   "m": "masuk kelas, mengikuti pelajaran"
+  },
+  {
+   "id": "179",
+   "h": "上学",
+   "p": "shàngxué",
+   "m": "bersekolah, pergi ke sekolah"
+  },
+  {
+   "id": "190",
+   "h": "书",
+   "p": "shū",
+   "m": "buku"
+  },
+  {
+   "id": "229",
+   "h": "下课",
+   "p": "xiàkè",
+   "m": "selesai kelas"
+  },
+  {
+   "id": "237",
+   "h": "小学",
+   "p": "xiǎoxué",
+   "m": "sekolah dasar, SD"
+  },
+  {
+   "id": "238",
+   "h": "小学生",
+   "p": "xiǎoxuéshēng",
+   "m": "murid SD"
+  },
+  {
+   "id": "240",
+   "h": "写",
+   "p": "xiě",
+   "m": "menulis"
+  },
+  {
+   "id": "247",
+   "h": "学",
+   "p": "xué",
+   "m": "belajar"
+  },
+  {
+   "id": "248",
+   "h": "学生",
+   "p": "xuéshēng",
+   "m": "murid, pelajar"
+  },
+  {
+   "id": "249",
+   "h": "学习",
+   "p": "xuéxí",
+   "m": "belajar"
+  },
+  {
+   "id": "250",
+   "h": "学校",
+   "p": "xuéxiào",
+   "m": "sekolah"
+  },
+  {
+   "id": "290",
+   "h": "中文",
+   "p": "Zhōngwén",
+   "m": "bahasa Mandarin (tulisan)"
+  },
+  {
+   "id": "292",
+   "h": "中学",
+   "p": "zhōngxué",
+   "m": "sekolah menengah"
+  },
+  {
+   "id": "293",
+   "h": "中学生",
+   "p": "zhōngxuéshēng",
+   "m": "siswa sekolah menengah"
+  },
+  {
+   "id": "296",
+   "h": "字",
+   "p": "zì",
+   "m": "huruf, aksara"
+  }
+ ]
+}

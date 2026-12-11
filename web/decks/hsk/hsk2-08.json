@@ -1,0 +1,104 @@
+{
+ "id": "hsk2-08",
+ "title": "HSK 2 · Bab 8: Transportasi & Perjalanan",
+ "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "315",
+   "h": "车站",
+   "p": "chēzhàn",
+   "m": "halte, stasiun"
+  },
+  {
+   "id": "317",
+   "h": "出国",
+   "p": "chūguó",
+   "m": "pergi ke luar negeri"
+  },
+  {
+   "id": "319",
+   "h": "出门",
+   "p": "chūmén",
+   "m": "keluar rumah, bepergian"
+  },
+  {
+   "id": "328",
+   "h": "打车",
+   "p": "dǎchē",
+   "m": "naik taksi"
+  },
+  {
+   "id": "335",
+   "h": "地铁",
+   "p": "dìtiě",
+   "m": "kereta bawah tanah, MRT"
+  },
+  {
+   "id": "340",
+   "h": "飞",
+   "p": "fēi",
+   "m": "terbang"
+  },
+  {
+   "id": "346",
+   "h": "公交车",
+   "p": "gōngjiāochē",
+   "m": "bus kota"
+  },
+  {
+   "id": "363",
+   "h": "机场",
+   "p": "jīchǎng",
+   "m": "bandara"
+  },
+  {
+   "id": "364",
+   "h": "机票",
+   "p": "jīpiào",
+   "m": "tiket pesawat"
+  },
+  {
+   "id": "375",
+   "h": "酒店",
+   "p": "jiǔdiàn",
+   "m": "hotel"
+  },
+  {
+   "id": "392",
+   "h": "路",
+   "p": "lù",
+   "m": "jalan"
+  },
+  {
+   "id": "393",
+   "h": "路上",
+   "p": "lùshang",
+   "m": "di jalan, dalam perjalanan"
+  },
+  {
+   "id": "394",
+   "h": "旅游",
+   "p": "lǚyóu",
+   "m": "berwisata, jalan-jalan"
+  },
+  {
+   "id": "402",
+   "h": "门票",
+   "p": "ménpiào",
+   "m": "tiket masuk"
+  },
+  {
+   "id": "416",
+   "h": "票",
+   "p": "piào",
+   "m": "tiket, karcis"
+  },
+  {
+   "id": "486",
+   "h": "站",
+   "p": "zhàn",
+   "m": "stasiun, halte"
+  }
+ ]
+}

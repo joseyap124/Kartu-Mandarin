@@ -1,0 +1,218 @@
+{
+ "id": "hsk6-47",
+ "title": "HSK 6 · Bab 47: Kata Tugas (1/3)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3606",
+   "h": "白白",
+   "p": "báibái",
+   "m": "sia-sia, percuma"
+  },
+  {
+   "id": "3646",
+   "h": "本身",
+   "p": "běnshēn",
+   "m": "itu sendiri"
+  },
+  {
+   "id": "3657",
+   "h": "遍地",
+   "p": "biàndì",
+   "m": "di mana-mana"
+  },
+  {
+   "id": "3669",
+   "h": "不料",
+   "p": "búliào",
+   "m": "tak disangka"
+  },
+  {
+   "id": "3671",
+   "h": "不至于",
+   "p": "búzhìyú",
+   "m": "tidak sampai (separah itu)"
+  },
+  {
+   "id": "3680",
+   "h": "不曾",
+   "p": "bùcéng",
+   "m": "belum pernah"
+  },
+  {
+   "id": "3681",
+   "h": "不成",
+   "p": "bùchéng",
+   "m": "tidak mungkin; masa sih; gagal"
+  },
+  {
+   "id": "3682",
+   "h": "不得",
+   "p": "bùdé",
+   "m": "tidak boleh, dilarang"
+  },
+  {
+   "id": "3684",
+   "h": "不禁",
+   "p": "bùjīn",
+   "m": "tak dapat menahan diri, tanpa sadar"
+  },
+  {
+   "id": "3687",
+   "h": "不许",
+   "p": "bùxǔ",
+   "m": "tidak diizinkan"
+  },
+  {
+   "id": "3688",
+   "h": "不宜",
+   "p": "bùyí",
+   "m": "tidak cocok, tidak sebaiknya"
+  },
+  {
+   "id": "3689",
+   "h": "不已",
+   "p": "bùyǐ",
+   "m": "tak henti-hentinya"
+  },
+  {
+   "id": "3691",
+   "h": "不止",
+   "p": "bùzhǐ",
+   "m": "lebih dari; tidak hanya"
+  },
+  {
+   "id": "3751",
+   "h": "趁",
+   "p": "chèn",
+   "m": "memanfaatkan (kesempatan), selagi"
+  },
+  {
+   "id": "3793",
+   "h": "出于",
+   "p": "chūyú",
+   "m": "berasal dari, karena"
+  },
+  {
+   "id": "3795",
+   "h": "除非",
+   "p": "chúfēi",
+   "m": "kecuali, hanya jika"
+  },
+  {
+   "id": "3799",
+   "h": "处处",
+   "p": "chùchù",
+   "m": "di mana-mana"
+  },
+  {
+   "id": "3824",
+   "h": "从未",
+   "p": "cóngwèi",
+   "m": "tidak pernah"
+  },
+  {
+   "id": "3847",
+   "h": "大都",
+   "p": "dàdū",
+   "m": "sebagian besar"
+  },
+  {
+   "id": "3849",
+   "h": "大幅",
+   "p": "dàfú",
+   "m": "secara signifikan"
+  },
+  {
+   "id": "3867",
+   "h": "当场",
+   "p": "dāngchǎng",
+   "m": "di tempat, saat itu juga"
+  },
+  {
+   "id": "3871",
+   "h": "当面",
+   "p": "dāngmiàn",
+   "m": "berhadapan langsung"
+  },
+  {
+   "id": "3881",
+   "h": "倒是",
+   "p": "dàoshì",
+   "m": "malah, justru"
+  },
+  {
+   "id": "3883",
+   "h": "得以",
+   "p": "déyǐ",
+   "m": "sehingga dapat"
+  },
+  {
+   "id": "3935",
+   "h": "顿时",
+   "p": "dùnshí",
+   "m": "seketika"
+  },
+  {
+   "id": "3937",
+   "h": "多亏",
+   "p": "duōkuī",
+   "m": "berkat, untung ada"
+  },
+  {
+   "id": "3964",
+   "h": "凡是",
+   "p": "fánshì",
+   "m": "semua yang, setiap"
+  },
+  {
+   "id": "3978",
+   "h": "飞速",
+   "p": "fēisù",
+   "m": "sangat cepat"
+  },
+  {
+   "id": "4013",
+   "h": "该",
+   "p": "gāi",
+   "m": "tersebut (yang tadi disebut)"
+  },
+  {
+   "id": "4018",
+   "h": "干脆",
+   "p": "gāncuì",
+   "m": "terus terang; sekalian saja"
+  },
+  {
+   "id": "4024",
+   "h": "赶忙",
+   "p": "gǎnmáng",
+   "m": "buru-buru"
+  },
+  {
+   "id": "4128",
+   "h": "毫不",
+   "p": "háo bù",
+   "m": "sama sekali tidak"
+  },
+  {
+   "id": "4129",
+   "h": "毫无",
+   "p": "háo wú",
+   "m": "sama sekali tanpa"
+  },
+  {
+   "id": "4132",
+   "h": "好不",
+   "p": "hǎobù",
+   "m": "sungguh, betapa"
+  },
+  {
+   "id": "4134",
+   "h": "好容易",
+   "p": "hǎoróngyì",
+   "m": "dengan susah payah"
+  }
+ ]
+}

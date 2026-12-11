@@ -1,0 +1,224 @@
+{
+ "id": "hsk6-22",
+ "title": "HSK 6 · Bab 22: Alam, Cuaca & Hewan (2/3)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4420",
+   "h": "狼",
+   "p": "láng",
+   "m": "serigala"
+  },
+  {
+   "id": "4425",
+   "h": "老鼠",
+   "p": "lǎoshǔ",
+   "m": "tikus"
+  },
+  {
+   "id": "4428",
+   "h": "雷",
+   "p": "léi",
+   "m": "guntur, petir"
+  },
+  {
+   "id": "4448",
+   "h": "两极",
+   "p": "liǎngjí",
+   "m": "dua kutub"
+  },
+  {
+   "id": "4452",
+   "h": "淋",
+   "p": "lín",
+   "m": "mengguyur, kehujanan"
+  },
+  {
+   "id": "4474",
+   "h": "绿化",
+   "p": "lǜhuà",
+   "m": "menghijaukan"
+  },
+  {
+   "id": "4485",
+   "h": "蚂蚁",
+   "p": "mǎyǐ",
+   "m": "semut"
+  },
+  {
+   "id": "4496",
+   "h": "煤",
+   "p": "méi",
+   "m": "batu bara"
+  },
+  {
+   "id": "4497",
+   "h": "梅花",
+   "p": "méihuā",
+   "m": "bunga plum"
+  },
+  {
+   "id": "4504",
+   "h": "蜜蜂",
+   "p": "mìfēng",
+   "m": "lebah"
+  },
+  {
+   "id": "4538",
+   "h": "母",
+   "p": "mǔ",
+   "m": "betina, induk"
+  },
+  {
+   "id": "4540",
+   "h": "木材",
+   "p": "mùcái",
+   "m": "kayu (bahan)"
+  },
+  {
+   "id": "4553",
+   "h": "能量",
+   "p": "néngliàng",
+   "m": "energi"
+  },
+  {
+   "id": "4554",
+   "h": "能源",
+   "p": "néngyuán",
+   "m": "sumber energi"
+  },
+  {
+   "id": "4555",
+   "h": "泥",
+   "p": "ní",
+   "m": "lumpur, tanah liat"
+  },
+  {
+   "id": "4560",
+   "h": "农产品",
+   "p": "nóngchǎnpǐn",
+   "m": "hasil pertanian"
+  },
+  {
+   "id": "4562",
+   "h": "农田",
+   "p": "nóngtián",
+   "m": "sawah, lahan pertanian"
+  },
+  {
+   "id": "4563",
+   "h": "暖",
+   "p": "nuǎn",
+   "m": "hangat; menghangatkan"
+  },
+  {
+   "id": "4567",
+   "h": "排放",
+   "p": "páifàng",
+   "m": "membuang (limbah, emisi)"
+  },
+  {
+   "id": "4604",
+   "h": "坡",
+   "p": "pō",
+   "m": "lereng; landai"
+  },
+  {
+   "id": "4610",
+   "h": "扑灭",
+   "p": "pūmiè",
+   "m": "memadamkan (api)"
+  },
+  {
+   "id": "4626",
+   "h": "气体",
+   "p": "qìtǐ",
+   "m": "gas"
+  },
+  {
+   "id": "4666",
+   "h": "晴朗",
+   "p": "qínglǎng",
+   "m": "cerah"
+  },
+  {
+   "id": "4686",
+   "h": "燃料",
+   "p": "ránliào",
+   "m": "bahan bakar"
+  },
+  {
+   "id": "4714",
+   "h": "融化",
+   "p": "rónghuà",
+   "m": "mencair, meleleh"
+  },
+  {
+   "id": "4735",
+   "h": "鲨鱼",
+   "p": "shāyú",
+   "m": "ikan hiu"
+  },
+  {
+   "id": "4737",
+   "h": "山顶",
+   "p": "shāndǐng",
+   "m": "puncak gunung"
+  },
+  {
+   "id": "4738",
+   "h": "山峰",
+   "p": "shānfēng",
+   "m": "puncak gunung"
+  },
+  {
+   "id": "4739",
+   "h": "山坡",
+   "p": "shānpō",
+   "m": "lereng gunung"
+  },
+  {
+   "id": "4741",
+   "h": "闪电",
+   "p": "shǎndiàn",
+   "m": "kilat"
+  },
+  {
+   "id": "4773",
+   "h": "生态",
+   "p": "shēngtài",
+   "m": "ekologi"
+  },
+  {
+   "id": "4777",
+   "h": "湿度",
+   "p": "shīdù",
+   "m": "kelembapan"
+  },
+  {
+   "id": "4780",
+   "h": "狮子",
+   "p": "shīzi",
+   "m": "singa"
+  },
+  {
+   "id": "4791",
+   "h": "石油",
+   "p": "shíyóu",
+   "m": "minyak bumi"
+  },
+  {
+   "id": "4817",
+   "h": "受灾",
+   "p": "shòuzāi",
+   "m": "terkena bencana"
+  },
+  {
+   "id": "4833",
+   "h": "水稻",
+   "p": "shuǐdào",
+   "m": "padi"
+  }
+ ]
+}

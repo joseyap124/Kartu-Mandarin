@@ -1,0 +1,296 @@
+{
+ "id": "hsk6-46",
+ "title": "HSK 6 · Bab 46: Benda & Konsep Umum (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4623",
+   "h": "启事",
+   "p": "qǐshì",
+   "m": "pengumuman (iklan pemberitahuan)"
+  },
+  {
+   "id": "4624",
+   "h": "起源",
+   "p": "qǐyuán",
+   "m": "berasal; asal-usul"
+  },
+  {
+   "id": "4625",
+   "h": "气氛",
+   "p": "qìfēn",
+   "m": "suasana"
+  },
+  {
+   "id": "4635",
+   "h": "前景",
+   "p": "qiánjǐng",
+   "m": "prospek"
+  },
+  {
+   "id": "4636",
+   "h": "潜力",
+   "p": "qiánlì",
+   "m": "potensi"
+  },
+  {
+   "id": "4638",
+   "h": "前提",
+   "p": "qiántí",
+   "m": "prasyarat"
+  },
+  {
+   "id": "4667",
+   "h": "情形",
+   "p": "qíngxing",
+   "m": "keadaan, situasi"
+  },
+  {
+   "id": "4674",
+   "h": "渠道",
+   "p": "qúdào",
+   "m": "saluran, jalur"
+  },
+  {
+   "id": "4683",
+   "h": "缺陷",
+   "p": "quēxiàn",
+   "m": "cacat, kekurangan"
+  },
+  {
+   "id": "4722",
+   "h": "弱点",
+   "p": "ruòdiǎn",
+   "m": "kelemahan"
+  },
+  {
+   "id": "4793",
+   "h": "实质",
+   "p": "shízhì",
+   "m": "hakikat, esensi"
+  },
+  {
+   "id": "4846",
+   "h": "素质",
+   "p": "sùzhì",
+   "m": "kualitas (diri)"
+  },
+  {
+   "id": "4856",
+   "h": "塔",
+   "p": "tǎ",
+   "m": "pagoda, menara"
+  },
+  {
+   "id": "4863",
+   "h": "弹性",
+   "p": "tánxìng",
+   "m": "elastisitas, fleksibilitas"
+  },
+  {
+   "id": "4879",
+   "h": "特性",
+   "p": "tèxìng",
+   "m": "sifat khas"
+  },
+  {
+   "id": "4888",
+   "h": "天才",
+   "p": "tiāncái",
+   "m": "jenius"
+  },
+  {
+   "id": "4931",
+   "h": "途径",
+   "p": "tújìng",
+   "m": "cara, jalan"
+  },
+  {
+   "id": "4966",
+   "h": "危机",
+   "p": "wēijī",
+   "m": "krisis"
+  },
+  {
+   "id": "5001",
+   "h": "物体",
+   "p": "wùtǐ",
+   "m": "benda, objek"
+  },
+  {
+   "id": "5010",
+   "h": "系列",
+   "p": "xìliè",
+   "m": "seri, rangkaian"
+  },
+  {
+   "id": "5032",
+   "h": "线索",
+   "p": "xiànsuǒ",
+   "m": "petunjuk, jejak"
+  },
+  {
+   "id": "5054",
+   "h": "效应",
+   "p": "xiàoyìng",
+   "m": "efek"
+  },
+  {
+   "id": "5077",
+   "h": "形态",
+   "p": "xíngtài",
+   "m": "bentuk, wujud"
+  },
+  {
+   "id": "5079",
+   "h": "性能",
+   "p": "xìngnéng",
+   "m": "kinerja, performa"
+  },
+  {
+   "id": "5127",
+   "h": "要点",
+   "p": "yàodiǎn",
+   "m": "poin penting"
+  },
+  {
+   "id": "5129",
+   "h": "要素",
+   "p": "yàosù",
+   "m": "unsur, elemen"
+  },
+  {
+   "id": "5135",
+   "h": "液体",
+   "p": "yètǐ",
+   "m": "cairan"
+  },
+  {
+   "id": "5144",
+   "h": "遗产",
+   "p": "yíchǎn",
+   "m": "warisan"
+  },
+  {
+   "id": "5152",
+   "h": "仪器",
+   "p": "yíqì",
+   "m": "instrumen, alat ukur"
+  },
+  {
+   "id": "5153",
+   "h": "仪式",
+   "p": "yíshì",
+   "m": "upacara"
+  },
+  {
+   "id": "5163",
+   "h": "益处",
+   "p": "yìchù",
+   "m": "manfaat"
+  },
+  {
+   "id": "5164",
+   "h": "一帆风顺",
+   "p": "yìfān-fēngshùn",
+   "m": "lancar jaya, mulus"
+  },
+  {
+   "id": "5167",
+   "h": "一模一样",
+   "p": "yìmú-yíyàng",
+   "m": "persis sama"
+  },
+  {
+   "id": "5183",
+   "h": "隐私",
+   "p": "yǐnsī",
+   "m": "privasi"
+  },
+  {
+   "id": "5188",
+   "h": "影子",
+   "p": "yǐngzi",
+   "m": "bayangan"
+  },
+  {
+   "id": "5193",
+   "h": "用处",
+   "p": "yòngchù",
+   "m": "kegunaan"
+  },
+  {
+   "id": "5200",
+   "h": "由来",
+   "p": "yóulái",
+   "m": "asal-usul"
+  },
+  {
+   "id": "5216",
+   "h": "原材料",
+   "p": "yuáncáiliào",
+   "m": "bahan baku"
+  },
+  {
+   "id": "5218",
+   "h": "原料",
+   "p": "yuánliào",
+   "m": "bahan mentah"
+  },
+  {
+   "id": "5222",
+   "h": "元素",
+   "p": "yuánsù",
+   "m": "unsur, elemen"
+  },
+  {
+   "id": "5241",
+   "h": "灾难",
+   "p": "zāinàn",
+   "m": "malapetaka"
+  },
+  {
+   "id": "5251",
+   "h": "噪声",
+   "p": "zàoshēng",
+   "m": "kebisingan"
+  },
+  {
+   "id": "5277",
+   "h": "真相",
+   "p": "zhēnxiàng",
+   "m": "kebenaran (fakta sebenarnya)"
+  },
+  {
+   "id": "5278",
+   "h": "珍珠",
+   "p": "zhēnzhū",
+   "m": "mutiara"
+  },
+  {
+   "id": "5313",
+   "h": "至关重要",
+   "p": "zhìguān-zhòngyào",
+   "m": "sangat penting"
+  },
+  {
+   "id": "5335",
+   "h": "重心",
+   "p": "zhòngxīn",
+   "m": "titik berat, pusat"
+  },
+  {
+   "id": "5349",
+   "h": "主流",
+   "p": "zhǔliú",
+   "m": "arus utama"
+  },
+  {
+   "id": "5386",
+   "h": "棕色",
+   "p": "zōngsè",
+   "m": "cokelat (warna)"
+  }
+ ]
+}

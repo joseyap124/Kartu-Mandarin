@@ -1,0 +1,230 @@
+{
+ "id": "hsk4-25",
+ "title": "HSK 4 · Bab 25: Kata Sifat & Keadaan (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1598",
+   "h": "全",
+   "p": "quán",
+   "m": "lengkap, seluruh; semua"
+  },
+  {
+   "id": "1609",
+   "h": "热闹",
+   "p": "rènao",
+   "m": "ramai, meriah; meramaikan"
+  },
+  {
+   "id": "1635",
+   "h": "少见",
+   "p": "shǎojiàn",
+   "m": "jarang terlihat, langka"
+  },
+  {
+   "id": "1642",
+   "h": "深",
+   "p": "shēn",
+   "m": "dalam (tidak dangkal)"
+  },
+  {
+   "id": "1652",
+   "h": "失败",
+   "p": "shībài",
+   "m": "gagal; kegagalan"
+  },
+  {
+   "id": "1658",
+   "h": "实际",
+   "p": "shíjì",
+   "m": "kenyataan; nyata"
+  },
+  {
+   "id": "1664",
+   "h": "实在",
+   "p": "shízài",
+   "m": "nyata; sungguh, benar-benar"
+  },
+  {
+   "id": "1695",
+   "h": "帅",
+   "p": "shuài",
+   "m": "tampan, ganteng"
+  },
+  {
+   "id": "1697",
+   "h": "顺利",
+   "p": "shùnlì",
+   "m": "lancar"
+  },
+  {
+   "id": "1709",
+   "h": "随便",
+   "p": "suíbiàn",
+   "m": "terserah; santai, sembarangan"
+  },
+  {
+   "id": "1713",
+   "h": "所有",
+   "p": "suǒyǒu",
+   "m": "semua, seluruh"
+  },
+  {
+   "id": "1743",
+   "h": "通",
+   "p": "tōng",
+   "m": "tembus, terhubung; lancar"
+  },
+  {
+   "id": "1748",
+   "h": "同样",
+   "p": "tóngyàng",
+   "m": "sama"
+  },
+  {
+   "id": "1762",
+   "h": "完全",
+   "p": "wánquán",
+   "m": "lengkap; sepenuhnya"
+  },
+  {
+   "id": "1770",
+   "h": "危险",
+   "p": "wēixiǎn",
+   "m": "berbahaya; bahaya"
+  },
+  {
+   "id": "1791",
+   "h": "细",
+   "p": "xì",
+   "m": "tipis, halus, kecil"
+  },
+  {
+   "id": "1801",
+   "h": "现有",
+   "p": "xiànyǒu",
+   "m": "yang sudah ada"
+  },
+  {
+   "id": "1804",
+   "h": "相反",
+   "p": "xiāngfǎn",
+   "m": "berlawanan; sebaliknya"
+  },
+  {
+   "id": "1806",
+   "h": "相同",
+   "p": "xiāngtóng",
+   "m": "sama"
+  },
+  {
+   "id": "1807",
+   "h": "详细",
+   "p": "xiángxì",
+   "m": "terperinci, detail"
+  },
+  {
+   "id": "1808",
+   "h": "响",
+   "p": "xiǎng",
+   "m": "berbunyi; nyaring"
+  },
+  {
+   "id": "1845",
+   "h": "严格",
+   "p": "yángé",
+   "m": "ketat; menegakkan dengan ketat"
+  },
+  {
+   "id": "1848",
+   "h": "严重",
+   "p": "yánzhòng",
+   "m": "serius, parah"
+  },
+  {
+   "id": "1883",
+   "h": "优秀",
+   "p": "yōuxiù",
+   "m": "unggul, sangat baik"
+  },
+  {
+   "id": "1927",
+   "h": "真正",
+   "p": "zhēnzhèng",
+   "m": "sejati, sesungguhnya"
+  },
+  {
+   "id": "1929",
+   "h": "整个",
+   "p": "zhěnggè",
+   "m": "seluruh"
+  },
+  {
+   "id": "1932",
+   "h": "正常",
+   "p": "zhèngcháng",
+   "m": "normal"
+  },
+  {
+   "id": "1933",
+   "h": "正好",
+   "p": "zhènghǎo",
+   "m": "pas, kebetulan"
+  },
+  {
+   "id": "1936",
+   "h": "正确",
+   "p": "zhèngquè",
+   "m": "benar, tepat"
+  },
+  {
+   "id": "1937",
+   "h": "正式",
+   "p": "zhèngshì",
+   "m": "resmi"
+  },
+  {
+   "id": "1946",
+   "h": "值",
+   "p": "zhí",
+   "m": "bernilai; seharga"
+  },
+  {
+   "id": "1948",
+   "h": "直接",
+   "p": "zhíjiē",
+   "m": "langsung"
+  },
+  {
+   "id": "1960",
+   "h": "重",
+   "p": "zhòng",
+   "m": "berat; penting"
+  },
+  {
+   "id": "1967",
+   "h": "著名",
+   "p": "zhùmíng",
+   "m": "terkenal"
+  },
+  {
+   "id": "1968",
+   "h": "专门",
+   "p": "zhuānmén",
+   "m": "khusus"
+  },
+  {
+   "id": "1975",
+   "h": "准",
+   "p": "zhǔn",
+   "m": "tepat, akurat"
+  },
+  {
+   "id": "1976",
+   "h": "准确",
+   "p": "zhǔnquè",
+   "m": "tepat, akurat"
+  }
+ ]
+}

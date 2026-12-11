@@ -1,0 +1,272 @@
+{
+ "id": "hsk5-17",
+ "title": "HSK 5 · Bab 17: Pekerjaan & Bisnis (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2022",
+   "h": "保安",
+   "p": "bǎo’ān",
+   "m": "menjaga keamanan; satpam"
+  },
+  {
+   "id": "2030",
+   "h": "报到",
+   "p": "bàodào",
+   "m": "melapor diri, mendaftar ulang"
+  },
+  {
+   "id": "2032",
+   "h": "报告",
+   "p": "bàogào",
+   "m": "melaporkan; laporan"
+  },
+  {
+   "id": "2042",
+   "h": "本领",
+   "p": "běnlǐng",
+   "m": "kecakapan, keahlian"
+  },
+  {
+   "id": "2083",
+   "h": "才",
+   "p": "cái",
+   "m": "bakat"
+  },
+  {
+   "id": "2093",
+   "h": "操作",
+   "p": "cāozuò",
+   "m": "mengoperasikan"
+  },
+  {
+   "id": "2105",
+   "h": "产量",
+   "p": "chǎnliàng",
+   "m": "hasil produksi"
+  },
+  {
+   "id": "2106",
+   "h": "产品",
+   "p": "chǎnpǐn",
+   "m": "produk"
+  },
+  {
+   "id": "2107",
+   "h": "产业",
+   "p": "chǎnyè",
+   "m": "industri"
+  },
+  {
+   "id": "2142",
+   "h": "成立",
+   "p": "chénglì",
+   "m": "mendirikan, didirikan"
+  },
+  {
+   "id": "2191",
+   "h": "创业",
+   "p": "chuàngyè",
+   "m": "merintis usaha"
+  },
+  {
+   "id": "2195",
+   "h": "辞职",
+   "p": "cízhí",
+   "m": "mengundurkan diri (dari pekerjaan)"
+  },
+  {
+   "id": "2203",
+   "h": "从事",
+   "p": "cóngshì",
+   "m": "bekerja di bidang, menekuni"
+  },
+  {
+   "id": "2220",
+   "h": "大会",
+   "p": "dàhuì",
+   "m": "rapat besar, kongres"
+  },
+  {
+   "id": "2237",
+   "h": "待遇",
+   "p": "dàiyù",
+   "m": "perlakuan; gaji dan tunjangan"
+  },
+  {
+   "id": "2240",
+   "h": "担任",
+   "p": "dānrèn",
+   "m": "menjabat"
+  },
+  {
+   "id": "2284",
+   "h": "调",
+   "p": "diào",
+   "m": "memindahkan (tugas); menyetel"
+  },
+  {
+   "id": "2308",
+   "h": "队伍",
+   "p": "duìwu",
+   "m": "barisan, tim"
+  },
+  {
+   "id": "2399",
+   "h": "各行各业",
+   "p": "gèháng-gèyè",
+   "m": "segala bidang pekerjaan"
+  },
+  {
+   "id": "2408",
+   "h": "工程",
+   "p": "gōngchéng",
+   "m": "proyek, teknik (rekayasa)"
+  },
+  {
+   "id": "2409",
+   "h": "工程师",
+   "p": "gōngchéngshī",
+   "m": "insinyur"
+  },
+  {
+   "id": "2413",
+   "h": "公务员",
+   "p": "gōngwùyuán",
+   "m": "pegawai negeri"
+  },
+  {
+   "id": "2415",
+   "h": "工业",
+   "p": "gōngyè",
+   "m": "industri"
+  },
+  {
+   "id": "2468",
+   "h": "行业",
+   "p": "hángyè",
+   "m": "industri, bidang usaha"
+  },
+  {
+   "id": "2479",
+   "h": "合同",
+   "p": "hétóng",
+   "m": "kontrak"
+  },
+  {
+   "id": "2481",
+   "h": "合作",
+   "p": "hézuò",
+   "m": "bekerja sama"
+  },
+  {
+   "id": "2520",
+   "h": "机构",
+   "p": "jīgòu",
+   "m": "lembaga, institusi"
+  },
+  {
+   "id": "2544",
+   "h": "技能",
+   "p": "jìnéng",
+   "m": "keterampilan"
+  },
+  {
+   "id": "2553",
+   "h": "加工",
+   "p": "jiāgōng",
+   "m": "mengolah, memproses"
+  },
+  {
+   "id": "2570",
+   "h": "简历",
+   "p": "jiǎnlì",
+   "m": "daftar riwayat hidup, CV"
+  },
+  {
+   "id": "2596",
+   "h": "接待",
+   "p": "jiēdài",
+   "m": "menerima (tamu), melayani"
+  },
+  {
+   "id": "2625",
+   "h": "经营",
+   "p": "jīngyíng",
+   "m": "mengelola (usaha)"
+  },
+  {
+   "id": "2631",
+   "h": "就业",
+   "p": "jiùyè",
+   "m": "mendapat pekerjaan"
+  },
+  {
+   "id": "2649",
+   "h": "开发",
+   "p": "kāifā",
+   "m": "mengembangkan, membuka (lahan)"
+  },
+  {
+   "id": "2654",
+   "h": "开通",
+   "p": "kāitōng",
+   "m": "membuka (layanan, jalur)"
+  },
+  {
+   "id": "2655",
+   "h": "开业",
+   "p": "kāiyè",
+   "m": "mulai beroperasi, buka usaha"
+  },
+  {
+   "id": "2656",
+   "h": "开展",
+   "p": "kāizhǎn",
+   "m": "melaksanakan, mengembangkan"
+  },
+  {
+   "id": "2668",
+   "h": "客服",
+   "p": "kèfú",
+   "m": "layanan pelanggan"
+  },
+  {
+   "id": "2670",
+   "h": "客户",
+   "p": "kèhù",
+   "m": "klien, pelanggan"
+  },
+  {
+   "id": "2683",
+   "h": "劳动",
+   "p": "láodòng",
+   "m": "kerja (fisik); bekerja"
+  },
+  {
+   "id": "2685",
+   "h": "老板",
+   "p": "lǎobǎn",
+   "m": "bos, pemilik usaha"
+  },
+  {
+   "id": "2700",
+   "h": "离职",
+   "p": "lízhí",
+   "m": "berhenti bekerja"
+  },
+  {
+   "id": "2727",
+   "h": "领导",
+   "p": "lǐngdǎo",
+   "m": "memimpin; pemimpin"
+  },
+  {
+   "id": "2766",
+   "h": "秘书",
+   "p": "mìshū",
+   "m": "sekretaris"
+  }
+ ]
+}

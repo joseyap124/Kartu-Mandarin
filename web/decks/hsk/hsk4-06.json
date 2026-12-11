@@ -1,0 +1,212 @@
+{
+ "id": "hsk4-06",
+ "title": "HSK 4 · Bab 6: Waktu",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1007",
+   "h": "按时",
+   "p": "ànshí",
+   "m": "tepat waktu"
+  },
+  {
+   "id": "1100",
+   "h": "此次",
+   "p": "cǐ cì",
+   "m": "kali ini"
+  },
+  {
+   "id": "1136",
+   "h": "当时",
+   "p": "dāngshí",
+   "m": "waktu itu, saat itu"
+  },
+  {
+   "id": "1285",
+   "h": "寒假",
+   "p": "hánjià",
+   "m": "libur musim dingin"
+  },
+  {
+   "id": "1325",
+   "h": "及时",
+   "p": "jíshí",
+   "m": "tepat waktu, segera"
+  },
+  {
+   "id": "1348",
+   "h": "假日",
+   "p": "jiàrì",
+   "m": "hari libur"
+  },
+  {
+   "id": "1357",
+   "h": "将来",
+   "p": "jiānglái",
+   "m": "masa depan"
+  },
+  {
+   "id": "1383",
+   "h": "节假日",
+   "p": "jiéjiàrì",
+   "m": "hari libur dan hari raya"
+  },
+  {
+   "id": "1387",
+   "h": "今后",
+   "p": "jīnhòu",
+   "m": "mulai sekarang, ke depannya"
+  },
+  {
+   "id": "1439",
+   "h": "空",
+   "p": "kòng",
+   "m": "mengosongkan; waktu luang"
+  },
+  {
+   "id": "1513",
+   "h": "末",
+   "p": "mò",
+   "m": "akhir"
+  },
+  {
+   "id": "1520",
+   "h": "目前",
+   "p": "mùqián",
+   "m": "saat ini, sekarang"
+  },
+  {
+   "id": "1535",
+   "h": "年底",
+   "p": "niándǐ",
+   "m": "akhir tahun"
+  },
+  {
+   "id": "1578",
+   "h": "前后",
+   "p": "qiánhòu",
+   "m": "sekitar (waktu); depan dan belakang"
+  },
+  {
+   "id": "1618",
+   "h": "日常",
+   "p": "rìcháng",
+   "m": "sehari-hari"
+  },
+  {
+   "id": "1620",
+   "h": "日期",
+   "p": "rìqī",
+   "m": "tanggal"
+  },
+  {
+   "id": "1621",
+   "h": "日子",
+   "p": "rìzi",
+   "m": "hari, kehidupan sehari-hari"
+  },
+  {
+   "id": "1659",
+   "h": "时间表",
+   "p": "shíjiānbiǎo",
+   "m": "jadwal"
+  },
+  {
+   "id": "1672",
+   "h": "世纪",
+   "p": "shìjì",
+   "m": "abad"
+  },
+  {
+   "id": "1690",
+   "h": "暑假",
+   "p": "shǔjià",
+   "m": "libur musim panas"
+  },
+  {
+   "id": "1730",
+   "h": "提前",
+   "p": "tíqián",
+   "m": "memajukan (waktu), lebih awal"
+  },
+  {
+   "id": "1746",
+   "h": "童年",
+   "p": "tóngnián",
+   "m": "masa kanak-kanak"
+  },
+  {
+   "id": "1862",
+   "h": "夜",
+   "p": "yè",
+   "m": "malam"
+  },
+  {
+   "id": "1863",
+   "h": "夜晚",
+   "p": "yèwǎn",
+   "m": "malam hari"
+  },
+  {
+   "id": "1869",
+   "h": "一生",
+   "p": "yìshēng",
+   "m": "seumur hidup"
+  },
+  {
+   "id": "1878",
+   "h": "永远",
+   "p": "yǒngyuǎn",
+   "m": "selamanya"
+  },
+  {
+   "id": "1910",
+   "h": "月份",
+   "p": "yuèfèn",
+   "m": "bulan (dalam setahun)"
+  },
+  {
+   "id": "1916",
+   "h": "暂时",
+   "p": "zànshí",
+   "m": "sementara"
+  },
+  {
+   "id": "1919",
+   "h": "早晨",
+   "p": "zǎochen",
+   "m": "pagi hari"
+  },
+  {
+   "id": "1928",
+   "h": "整",
+   "p": "zhěng",
+   "m": "utuh, penuh; tepat (jam)"
+  },
+  {
+   "id": "1941",
+   "h": "之后",
+   "p": "zhīhòu",
+   "m": "setelah, sesudah"
+  },
+  {
+   "id": "1943",
+   "h": "之前",
+   "p": "zhīqián",
+   "m": "sebelum"
+  },
+  {
+   "id": "1977",
+   "h": "准时",
+   "p": "zhǔnshí",
+   "m": "tepat waktu"
+  },
+  {
+   "id": "1988",
+   "h": "最终",
+   "p": "zuìzhōng",
+   "m": "akhirnya"
+  }
+ ]
+}

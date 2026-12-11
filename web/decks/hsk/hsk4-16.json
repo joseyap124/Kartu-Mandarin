@@ -1,0 +1,266 @@
+{
+ "id": "hsk4-16",
+ "title": "HSK 4 · Bab 16: Hobi, Olahraga & Seni",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1063",
+   "h": "参赛",
+   "p": "cānsài",
+   "m": "ikut pertandingan"
+  },
+  {
+   "id": "1127",
+   "h": "大赛",
+   "p": "dàsài",
+   "m": "kompetisi besar"
+  },
+  {
+   "id": "1160",
+   "h": "电视剧",
+   "p": "diànshìjù",
+   "m": "sinetron, drama TV"
+  },
+  {
+   "id": "1173",
+   "h": "队",
+   "p": "duì",
+   "m": "tim, regu"
+  },
+  {
+   "id": "1178",
+   "h": "队长",
+   "p": "duìzhǎng",
+   "m": "kapten tim"
+  },
+  {
+   "id": "1235",
+   "h": "钢琴",
+   "p": "gāngqín",
+   "m": "piano"
+  },
+  {
+   "id": "1242",
+   "h": "歌声",
+   "p": "gēshēng",
+   "m": "suara nyanyian"
+  },
+  {
+   "id": "1243",
+   "h": "歌手",
+   "p": "gēshǒu",
+   "m": "penyanyi"
+  },
+  {
+   "id": "1251",
+   "h": "功夫",
+   "p": "gōngfu",
+   "m": "kungfu; waktu, upaya"
+  },
+  {
+   "id": "1270",
+   "h": "观看",
+   "p": "guānkàn",
+   "m": "menonton"
+  },
+  {
+   "id": "1271",
+   "h": "观众",
+   "p": "guānzhòng",
+   "m": "penonton"
+  },
+  {
+   "id": "1302",
+   "h": "话剧",
+   "p": "huàjù",
+   "m": "drama panggung"
+  },
+  {
+   "id": "1317",
+   "h": "获奖",
+   "p": "huòjiǎng",
+   "m": "mendapat penghargaan"
+  },
+  {
+   "id": "1353",
+   "h": "健身房",
+   "p": "jiànshēnfáng",
+   "m": "pusat kebugaran, gym"
+  },
+  {
+   "id": "1359",
+   "h": "奖",
+   "p": "jiǎng",
+   "m": "hadiah, penghargaan"
+  },
+  {
+   "id": "1373",
+   "h": "教练",
+   "p": "jiàoliàn",
+   "m": "pelatih"
+  },
+  {
+   "id": "1397",
+   "h": "京剧",
+   "p": "jīngjù",
+   "m": "opera Beijing"
+  },
+  {
+   "id": "1415",
+   "h": "聚会",
+   "p": "jùhuì",
+   "m": "berkumpul; pesta, kumpul-kumpul"
+  },
+  {
+   "id": "1418",
+   "h": "剧院",
+   "p": "jùyuàn",
+   "m": "teater, gedung pertunjukan"
+  },
+  {
+   "id": "1542",
+   "h": "拍",
+   "p": "pāi",
+   "m": "menepuk; memotret"
+  },
+  {
+   "id": "1546",
+   "h": "排球",
+   "p": "páiqiú",
+   "m": "bola voli"
+  },
+  {
+   "id": "1556",
+   "h": "乒乓球",
+   "p": "pīngpāngqiú",
+   "m": "tenis meja, pingpong"
+  },
+  {
+   "id": "1585",
+   "h": "琴",
+   "p": "qín",
+   "m": "alat musik (gesek/petik), piano"
+  },
+  {
+   "id": "1590",
+   "h": "庆祝",
+   "p": "qìngzhù",
+   "m": "merayakan"
+  },
+  {
+   "id": "1591",
+   "h": "球队",
+   "p": "qiúduì",
+   "m": "tim bola"
+  },
+  {
+   "id": "1592",
+   "h": "球迷",
+   "p": "qiúmí",
+   "m": "penggemar bola"
+  },
+  {
+   "id": "1626",
+   "h": "散步",
+   "p": "sànbù",
+   "m": "berjalan-jalan"
+  },
+  {
+   "id": "1687",
+   "h": "输",
+   "p": "shū",
+   "m": "kalah"
+  },
+  {
+   "id": "1718",
+   "h": "弹",
+   "p": "tán",
+   "m": "memetik (alat musik), memainkan"
+  },
+  {
+   "id": "1738",
+   "h": "听众",
+   "p": "tīngzhòng",
+   "m": "pendengar"
+  },
+  {
+   "id": "1753",
+   "h": "图片",
+   "p": "túpiàn",
+   "m": "gambar, foto"
+  },
+  {
+   "id": "1814",
+   "h": "小说",
+   "p": "xiǎoshuō",
+   "m": "novel"
+  },
+  {
+   "id": "1849",
+   "h": "演",
+   "p": "yǎn",
+   "m": "berakting, memerankan"
+  },
+  {
+   "id": "1850",
+   "h": "演唱",
+   "p": "yǎnchàng",
+   "m": "menyanyi (di panggung)"
+  },
+  {
+   "id": "1851",
+   "h": "演出",
+   "p": "yǎnchū",
+   "m": "tampil, pentas"
+  },
+  {
+   "id": "1854",
+   "h": "演员",
+   "p": "yǎnyuán",
+   "m": "aktor, aktris"
+  },
+  {
+   "id": "1870",
+   "h": "艺术",
+   "p": "yìshù",
+   "m": "seni"
+  },
+  {
+   "id": "1874",
+   "h": "赢",
+   "p": "yíng",
+   "m": "menang"
+  },
+  {
+   "id": "1875",
+   "h": "赢得",
+   "p": "yíngdé",
+   "m": "memenangkan, meraih"
+  },
+  {
+   "id": "1887",
+   "h": "游玩",
+   "p": "yóuwán",
+   "m": "bermain, bertamasya"
+  },
+  {
+   "id": "1993",
+   "h": "作家",
+   "p": "zuòjiā",
+   "m": "penulis, pengarang"
+  },
+  {
+   "id": "1995",
+   "h": "作品",
+   "p": "zuòpǐn",
+   "m": "karya"
+  },
+  {
+   "id": "2000",
+   "h": "作者",
+   "p": "zuòzhě",
+   "m": "penulis, pengarang"
+  }
+ ]
+}

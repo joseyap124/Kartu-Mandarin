@@ -1,0 +1,206 @@
+{
+ "id": "hsk4-03",
+ "title": "HSK 4 · Bab 3: Tubuh & Kesehatan",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1027",
+   "h": "鼻子",
+   "p": "bízi",
+   "m": "hidung"
+  },
+  {
+   "id": "1122",
+   "h": "打针",
+   "p": "dǎzhēn",
+   "m": "menyuntik, disuntik"
+  },
+  {
+   "id": "1125",
+   "h": "大夫",
+   "p": "dàifu",
+   "m": "dokter"
+  },
+  {
+   "id": "1171",
+   "h": "肚子",
+   "p": "dùzi",
+   "m": "perut"
+  },
+  {
+   "id": "1241",
+   "h": "胳膊",
+   "p": "gēbo",
+   "m": "lengan"
+  },
+  {
+   "id": "1288",
+   "h": "汗",
+   "p": "hàn",
+   "m": "keringat"
+  },
+  {
+   "id": "1300",
+   "h": "护士",
+   "p": "hùshi",
+   "m": "perawat"
+  },
+  {
+   "id": "1352",
+   "h": "健身",
+   "p": "jiànshēn",
+   "m": "berolahraga, fitness"
+  },
+  {
+   "id": "1427",
+   "h": "咳",
+   "p": "ké",
+   "m": "batuk"
+  },
+  {
+   "id": "1428",
+   "h": "咳嗽",
+   "p": "késou",
+   "m": "batuk"
+  },
+  {
+   "id": "1445",
+   "h": "困",
+   "p": "kùn",
+   "m": "mengantuk"
+  },
+  {
+   "id": "1457",
+   "h": "老年",
+   "p": "lǎonián",
+   "m": "usia tua"
+  },
+  {
+   "id": "1460",
+   "h": "理发",
+   "p": "lǐfà",
+   "m": "potong rambut"
+  },
+  {
+   "id": "1465",
+   "h": "力气",
+   "p": "lìqi",
+   "m": "tenaga, kekuatan"
+  },
+  {
+   "id": "1525",
+   "h": "难受",
+   "p": "nánshòu",
+   "m": "tidak enak badan; sedih"
+  },
+  {
+   "id": "1536",
+   "h": "年龄",
+   "p": "niánlíng",
+   "m": "usia, umur"
+  },
+  {
+   "id": "1551",
+   "h": "皮肤",
+   "p": "pífū",
+   "m": "kulit"
+  },
+  {
+   "id": "1602",
+   "h": "全身",
+   "p": "quánshēn",
+   "m": "seluruh tubuh"
+  },
+  {
+   "id": "1641",
+   "h": "身",
+   "p": "shēn",
+   "m": "badan, tubuh; (kata satuan untuk setelan baju)"
+  },
+  {
+   "id": "1648",
+   "h": "生命",
+   "p": "shēngmìng",
+   "m": "nyawa, kehidupan"
+  },
+  {
+   "id": "1686",
+   "h": "受伤",
+   "p": "shòushāng",
+   "m": "terluka"
+  },
+  {
+   "id": "1703",
+   "h": "死",
+   "p": "sǐ",
+   "m": "mati; mati-matian"
+  },
+  {
+   "id": "1732",
+   "h": "体检",
+   "p": "tǐjiǎn",
+   "m": "pemeriksaan kesehatan"
+  },
+  {
+   "id": "1733",
+   "h": "体温",
+   "p": "tǐwēn",
+   "m": "suhu tubuh"
+  },
+  {
+   "id": "1734",
+   "h": "体重",
+   "p": "tǐzhòng",
+   "m": "berat badan"
+  },
+  {
+   "id": "1750",
+   "h": "痛",
+   "p": "tòng",
+   "m": "sakit, nyeri"
+  },
+  {
+   "id": "1751",
+   "h": "头痛",
+   "p": "tóutòng",
+   "m": "sakit kepala"
+  },
+  {
+   "id": "1774",
+   "h": "卫生",
+   "p": "wèishēng",
+   "m": "bersih, higienis; kebersihan"
+  },
+  {
+   "id": "1818",
+   "h": "血",
+   "p": "xiě",
+   "m": "darah"
+  },
+  {
+   "id": "1819",
+   "h": "心",
+   "p": "xīn",
+   "m": "hati, jantung"
+  },
+  {
+   "id": "1827",
+   "h": "醒",
+   "p": "xǐng",
+   "m": "bangun (tidur)"
+  },
+  {
+   "id": "1841",
+   "h": "牙膏",
+   "p": "yágāo",
+   "m": "pasta gigi"
+  },
+  {
+   "id": "1958",
+   "h": "中年",
+   "p": "zhōngnián",
+   "m": "paruh baya"
+  }
+ ]
+}

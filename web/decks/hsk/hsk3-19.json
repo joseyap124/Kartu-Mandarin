@@ -1,0 +1,212 @@
+{
+ "id": "hsk3-19",
+ "title": "HSK 3 · Bab 19: Kata Tugas (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "519",
+   "h": "被",
+   "p": "bèi",
+   "m": "oleh (bentuk pasif)"
+  },
+  {
+   "id": "523",
+   "h": "比如",
+   "p": "bǐrú",
+   "m": "misalnya"
+  },
+  {
+   "id": "525",
+   "h": "必须",
+   "p": "bìxū",
+   "m": "harus"
+  },
+  {
+   "id": "531",
+   "h": "别的",
+   "p": "biéde",
+   "m": "yang lain"
+  },
+  {
+   "id": "538",
+   "h": "不但",
+   "p": "búdàn",
+   "m": "bukan hanya, tidak hanya"
+  },
+  {
+   "id": "540",
+   "h": "不用",
+   "p": "búyòng",
+   "m": "tidak perlu"
+  },
+  {
+   "id": "544",
+   "h": "才",
+   "p": "cái",
+   "m": "baru (saja); hanya"
+  },
+  {
+   "id": "554",
+   "h": "常",
+   "p": "cháng",
+   "m": "sering"
+  },
+  {
+   "id": "557",
+   "h": "常常",
+   "p": "chángcháng",
+   "m": "sering"
+  },
+  {
+   "id": "566",
+   "h": "除了",
+   "p": "chúle",
+   "m": "selain, kecuali"
+  },
+  {
+   "id": "573",
+   "h": "大概",
+   "p": "dàgài",
+   "m": "kira-kira, mungkin"
+  },
+  {
+   "id": "581",
+   "h": "当然",
+   "p": "dāngrán",
+   "m": "tentu saja"
+  },
+  {
+   "id": "582",
+   "h": "到处",
+   "p": "dàochù",
+   "m": "di mana-mana"
+  },
+  {
+   "id": "586",
+   "h": "的话",
+   "p": "dehuà",
+   "m": "kalau, jika (di akhir anak kalimat)"
+  },
+  {
+   "id": "587",
+   "h": "得",
+   "p": "děi",
+   "m": "harus, perlu"
+  },
+  {
+   "id": "611",
+   "h": "而且",
+   "p": "érqiě",
+   "m": "lagi pula, dan juga"
+  },
+  {
+   "id": "635",
+   "h": "该",
+   "p": "gāi",
+   "m": "seharusnya, wajib"
+  },
+  {
+   "id": "641",
+   "h": "刚",
+   "p": "gāng",
+   "m": "baru saja"
+  },
+  {
+   "id": "643",
+   "h": "刚刚",
+   "p": "gānggāng",
+   "m": "baru saja"
+  },
+  {
+   "id": "645",
+   "h": "根据",
+   "p": "gēnjù",
+   "m": "berdasarkan; dasar"
+  },
+  {
+   "id": "646",
+   "h": "更",
+   "p": "gèng",
+   "m": "lebih"
+  },
+  {
+   "id": "656",
+   "h": "关于",
+   "p": "guānyú",
+   "m": "tentang, mengenai"
+  },
+  {
+   "id": "665",
+   "h": "好像",
+   "p": "hǎoxiàng",
+   "m": "sepertinya, seolah-olah"
+  },
+  {
+   "id": "685",
+   "h": "或",
+   "p": "huò",
+   "m": "atau"
+  },
+  {
+   "id": "686",
+   "h": "或者",
+   "p": "huòzhě",
+   "m": "atau"
+  },
+  {
+   "id": "688",
+   "h": "几乎",
+   "p": "jīhū",
+   "m": "hampir"
+  },
+  {
+   "id": "690",
+   "h": "极",
+   "p": "jí",
+   "m": "sangat, amat"
+  },
+  {
+   "id": "730",
+   "h": "看来",
+   "p": "kànlái",
+   "m": "tampaknya, kelihatannya"
+  },
+  {
+   "id": "731",
+   "h": "可",
+   "p": "kě",
+   "m": "tetapi"
+  },
+  {
+   "id": "734",
+   "h": "可是",
+   "p": "kěshì",
+   "m": "tetapi, namun"
+  },
+  {
+   "id": "766",
+   "h": "马上",
+   "p": "mǎshàng",
+   "m": "segera"
+  },
+  {
+   "id": "799",
+   "h": "其实",
+   "p": "qíshí",
+   "m": "sebenarnya"
+  },
+  {
+   "id": "800",
+   "h": "其他",
+   "p": "qítā",
+   "m": "yang lain, lainnya"
+  },
+  {
+   "id": "813",
+   "h": "然后",
+   "p": "ránhòu",
+   "m": "kemudian, lalu"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "id": "hsk5-04",
+ "title": "HSK 5 · Bab 4: Tubuh & Kesehatan (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2010",
+   "h": "熬夜",
+   "p": "áoyè",
+   "m": "begadang"
+  },
+  {
+   "id": "2036",
+   "h": "背",
+   "p": "bèi",
+   "m": "punggung; menghafal; membelakangi; sial"
+  },
+  {
+   "id": "2065",
+   "h": "表情",
+   "p": "biǎoqíng",
+   "m": "ekspresi wajah"
+  },
+  {
+   "id": "2068",
+   "h": "病房",
+   "p": "bìngfáng",
+   "m": "kamar pasien, bangsal"
+  },
+  {
+   "id": "2069",
+   "h": "病情",
+   "p": "bìngqíng",
+   "m": "kondisi penyakit"
+  },
+  {
+   "id": "2224",
+   "h": "大脑",
+   "p": "dànǎo",
+   "m": "otak"
+  },
+  {
+   "id": "2266",
+   "h": "低头",
+   "p": "dītóu",
+   "m": "menundukkan kepala"
+  },
+  {
+   "id": "2429",
+   "h": "挂号",
+   "p": "guàhào",
+   "m": "mendaftar (di rumah sakit)"
+  },
+  {
+   "id": "2456",
+   "h": "过敏",
+   "p": "guòmǐn",
+   "m": "alergi"
+  },
+  {
+   "id": "2466",
+   "h": "汗水",
+   "p": "hànshuǐ",
+   "m": "keringat"
+  },
+  {
+   "id": "2471",
+   "h": "好转",
+   "p": "hǎozhuǎn",
+   "m": "membaik"
+  },
+  {
+   "id": "2488",
+   "h": "呼吸",
+   "p": "hūxī",
+   "m": "bernapas"
+  },
+  {
+   "id": "2503",
+   "h": "缓解",
+   "p": "huǎnjiě",
+   "m": "meredakan"
+  },
+  {
+   "id": "2509",
+   "h": "恢复",
+   "p": "huīfù",
+   "m": "memulihkan, pulih"
+  },
+  {
+   "id": "2524",
+   "h": "肌肉",
+   "p": "jīròu",
+   "m": "otot"
+  },
+  {
+   "id": "2528",
+   "h": "疾病",
+   "p": "jíbìng",
+   "m": "penyakit"
+  },
+  {
+   "id": "2536",
+   "h": "急诊",
+   "p": "jízhěn",
+   "m": "gawat darurat"
+  },
+  {
+   "id": "2569",
+   "h": "减肥",
+   "p": "jiǎnféi",
+   "m": "diet, menurunkan berat badan"
+  },
+  {
+   "id": "2591",
+   "h": "脚步",
+   "p": "jiǎobù",
+   "m": "langkah kaki"
+  },
+  {
+   "id": "2622",
+   "h": "精力",
+   "p": "jīnglì",
+   "m": "tenaga, energi"
+  },
+  {
+   "id": "2630",
+   "h": "救护车",
+   "p": "jiùhùchē",
+   "m": "ambulans"
+  },
+  {
+   "id": "2692",
+   "h": "泪",
+   "p": "lèi",
+   "m": "air mata"
+  },
+  {
+   "id": "2694",
+   "h": "泪水",
+   "p": "lèishuǐ",
+   "m": "air mata"
+  },
+  {
+   "id": "2715",
+   "h": "脸色",
+   "p": "liǎnsè",
+   "m": "raut muka, warna wajah"
+  },
+  {
+   "id": "2733",
+   "h": "流感",
+   "p": "liúgǎn",
+   "m": "flu, influenza"
+  },
+  {
+   "id": "2761",
+   "h": "门诊",
+   "p": "ménzhěn",
+   "m": "rawat jalan"
+  },
+  {
+   "id": "2786",
+   "h": "目光",
+   "p": "mùguāng",
+   "m": "pandangan mata"
+  },
+  {
+   "id": "2799",
+   "h": "年纪",
+   "p": "niánjì",
+   "m": "umur, usia"
+  },
+  {
+   "id": "2875",
+   "h": "抢救",
+   "p": "qiǎngjiù",
+   "m": "menyelamatkan (nyawa)"
+  },
+  {
+   "id": "2897",
+   "h": "去世",
+   "p": "qùshì",
+   "m": "meninggal dunia"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "id": "hsk5-23",
+ "title": "HSK 5 · Bab 23: Perasaan & Sifat (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2889",
+   "h": "情感",
+   "p": "qínggǎn",
+   "m": "emosi, perasaan"
+  },
+  {
+   "id": "2891",
+   "h": "情绪",
+   "p": "qíngxù",
+   "m": "emosi, suasana hati"
+  },
+  {
+   "id": "2913",
+   "h": "热爱",
+   "p": "rè’ài",
+   "m": "sangat mencintai"
+  },
+  {
+   "id": "2915",
+   "h": "热烈",
+   "p": "rèliè",
+   "m": "meriah, hangat"
+  },
+  {
+   "id": "2916",
+   "h": "热心",
+   "p": "rèxīn",
+   "m": "antusias, suka menolong"
+  },
+  {
+   "id": "2946",
+   "h": "傻",
+   "p": "shǎ",
+   "m": "bodoh, tolol"
+  },
+  {
+   "id": "2953",
+   "h": "善良",
+   "p": "shànliáng",
+   "m": "baik hati"
+  },
+  {
+   "id": "2970",
+   "h": "舍不得",
+   "p": "shěbude",
+   "m": "tidak rela, berat hati"
+  },
+  {
+   "id": "2971",
+   "h": "舍得",
+   "p": "shěde",
+   "m": "rela, tidak sayang"
+  },
+  {
+   "id": "3005",
+   "h": "失恋",
+   "p": "shīliàn",
+   "m": "patah hati, putus cinta"
+  },
+  {
+   "id": "3087",
+   "h": "酸甜苦辣",
+   "p": "suān-tián-kǔ-là",
+   "m": "manis asam pahit pedas, suka duka kehidupan"
+  },
+  {
+   "id": "3092",
+   "h": "随意",
+   "p": "suíyì",
+   "m": "sesuka hati"
+  },
+  {
+   "id": "3131",
+   "h": "调皮",
+   "p": "tiáopí",
+   "m": "nakal, jahil"
+  },
+  {
+   "id": "3142",
+   "h": "同情",
+   "p": "tóngqíng",
+   "m": "bersimpati, kasihan"
+  },
+  {
+   "id": "3253",
+   "h": "想念",
+   "p": "xiǎngniàn",
+   "m": "merindukan"
+  },
+  {
+   "id": "3277",
+   "h": "心理",
+   "p": "xīnlǐ",
+   "m": "psikologi, kejiwaan"
+  },
+  {
+   "id": "3280",
+   "h": "欣赏",
+   "p": "xīnshǎng",
+   "m": "menikmati, mengagumi"
+  },
+  {
+   "id": "3281",
+   "h": "心态",
+   "p": "xīntài",
+   "m": "sikap mental"
+  },
+  {
+   "id": "3298",
+   "h": "幸运",
+   "p": "xìngyùn",
+   "m": "keberuntungan; beruntung"
+  },
+  {
+   "id": "3305",
+   "h": "虚心",
+   "p": "xūxīn",
+   "m": "rendah hati"
+  },
+  {
+   "id": "3328",
+   "h": "严肃",
+   "p": "yánsù",
+   "m": "serius, khidmat"
+  },
+  {
+   "id": "3356",
+   "h": "遗憾",
+   "p": "yíhàn",
+   "m": "penyesalan; sayang sekali"
+  },
+  {
+   "id": "3390",
+   "h": "勇气",
+   "p": "yǒngqì",
+   "m": "keberanian"
+  },
+  {
+   "id": "3408",
+   "h": "犹豫",
+   "p": "yóuyù",
+   "m": "ragu-ragu"
+  },
+  {
+   "id": "3439",
+   "h": "运气",
+   "p": "yùnqi",
+   "m": "keberuntungan, nasib"
+  },
+  {
+   "id": "3443",
+   "h": "在乎",
+   "p": "zàihu",
+   "m": "peduli, memedulikan"
+  },
+  {
+   "id": "3481",
+   "h": "真诚",
+   "p": "zhēnchéng",
+   "m": "tulus"
+  },
+  {
+   "id": "3542",
+   "h": "主动",
+   "p": "zhǔdòng",
+   "m": "proaktif"
+  },
+  {
+   "id": "3557",
+   "h": "专心",
+   "p": "zhuānxīn",
+   "m": "fokus, tekun"
+  },
+  {
+   "id": "3598",
+   "h": "尊敬",
+   "p": "zūnjìng",
+   "m": "menghormati; terhormat"
+  }
+ ]
+}

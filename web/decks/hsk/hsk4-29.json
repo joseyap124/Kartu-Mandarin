@@ -1,0 +1,242 @@
+{
+ "id": "hsk4-29",
+ "title": "HSK 4 · Bab 29: Kata Tugas (3/3)",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1634",
+   "h": "稍微",
+   "p": "shāowēi",
+   "m": "sedikit, agak"
+  },
+  {
+   "id": "1645",
+   "h": "甚至",
+   "p": "shènzhì",
+   "m": "bahkan"
+  },
+  {
+   "id": "1657",
+   "h": "十分",
+   "p": "shífēn",
+   "m": "sangat, sekali"
+  },
+  {
+   "id": "1660",
+   "h": "实际上",
+   "p": "shíjìshàng",
+   "m": "sebenarnya, pada kenyataannya"
+  },
+  {
+   "id": "1670",
+   "h": "是否",
+   "p": "shìfǒu",
+   "m": "apakah"
+  },
+  {
+   "id": "1683",
+   "h": "首先",
+   "p": "shǒuxiān",
+   "m": "pertama-tama"
+  },
+  {
+   "id": "1696",
+   "h": "顺便",
+   "p": "shùnbiàn",
+   "m": "sekalian"
+  },
+  {
+   "id": "1710",
+   "h": "随着",
+   "p": "suízhe",
+   "m": "seiring dengan"
+  },
+  {
+   "id": "1747",
+   "h": "同时",
+   "p": "tóngshí",
+   "m": "pada saat yang sama; sekaligus"
+  },
+  {
+   "id": "1766",
+   "h": "往往",
+   "p": "wǎngwǎng",
+   "m": "sering kali"
+  },
+  {
+   "id": "1771",
+   "h": "为",
+   "p": "wéi",
+   "m": "menjadi, sebagai"
+  },
+  {
+   "id": "1781",
+   "h": "无",
+   "p": "wú",
+   "m": "tidak ada, tanpa"
+  },
+  {
+   "id": "1782",
+   "h": "无法",
+   "p": "wúfǎ",
+   "m": "tidak bisa, tidak mampu"
+  },
+  {
+   "id": "1784",
+   "h": "无论",
+   "p": "wúlùn",
+   "m": "tidak peduli, bagaimanapun"
+  },
+  {
+   "id": "1803",
+   "h": "相比",
+   "p": "xiāngbǐ",
+   "m": "dibandingkan dengan"
+  },
+  {
+   "id": "1805",
+   "h": "相互",
+   "p": "xiānghù",
+   "m": "saling"
+  },
+  {
+   "id": "1828",
+   "h": "性",
+   "p": "xìng",
+   "m": "(akhiran: sifat, -itas)"
+  },
+  {
+   "id": "1859",
+   "h": "要是",
+   "p": "yàoshi",
+   "m": "jika, kalau"
+  },
+  {
+   "id": "1861",
+   "h": "也许",
+   "p": "yěxǔ",
+   "m": "mungkin"
+  },
+  {
+   "id": "1865",
+   "h": "一切",
+   "p": "yíqiè",
+   "m": "segala, semua"
+  },
+  {
+   "id": "1866",
+   "h": "已",
+   "p": "yǐ",
+   "m": "sudah"
+  },
+  {
+   "id": "1871",
+   "h": "因此",
+   "p": "yīncǐ",
+   "m": "oleh karena itu"
+  },
+  {
+   "id": "1879",
+   "h": "用来",
+   "p": "yònglái",
+   "m": "digunakan untuk"
+  },
+  {
+   "id": "1880",
+   "h": "用于",
+   "p": "yòngyú",
+   "m": "dipakai untuk"
+  },
+  {
+   "id": "1884",
+   "h": "由",
+   "p": "yóu",
+   "m": "oleh, dari"
+  },
+  {
+   "id": "1886",
+   "h": "尤其",
+   "p": "yóuqí",
+   "m": "terutama"
+  },
+  {
+   "id": "1888",
+   "h": "由于",
+   "p": "yóuyú",
+   "m": "karena, disebabkan"
+  },
+  {
+   "id": "1896",
+   "h": "于是",
+   "p": "yúshì",
+   "m": "maka, lalu"
+  },
+  {
+   "id": "1897",
+   "h": "与",
+   "p": "yǔ",
+   "m": "dan; dengan"
+  },
+  {
+   "id": "1900",
+   "h": "原来",
+   "p": "yuánlái",
+   "m": "semula; ternyata"
+  },
+  {
+   "id": "1914",
+   "h": "再次",
+   "p": "zàicì",
+   "m": "sekali lagi"
+  },
+  {
+   "id": "1915",
+   "h": "再说",
+   "p": "zàishuō",
+   "m": "nanti saja; lagi pula"
+  },
+  {
+   "id": "1926",
+   "h": "者",
+   "p": "zhě",
+   "m": "(akhiran: orang yang…, -wan)"
+  },
+  {
+   "id": "1938",
+   "h": "之",
+   "p": "zhī",
+   "m": "(partikel kepemilikan, formal: dari)"
+  },
+  {
+   "id": "1953",
+   "h": "只好",
+   "p": "zhǐhǎo",
+   "m": "terpaksa"
+  },
+  {
+   "id": "1956",
+   "h": "至少",
+   "p": "zhìshǎo",
+   "m": "setidaknya, paling sedikit"
+  },
+  {
+   "id": "1980",
+   "h": "自",
+   "p": "zì",
+   "m": "dari, sejak"
+  },
+  {
+   "id": "1990",
+   "h": "左右",
+   "p": "zuǒyòu",
+   "m": "kira-kira, sekitar; kiri dan kanan"
+  },
+  {
+   "id": "1996",
+   "h": "作为",
+   "p": "zuòwéi",
+   "m": "sebagai"
+  }
+ ]
+}

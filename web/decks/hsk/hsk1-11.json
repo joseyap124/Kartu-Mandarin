@@ -1,0 +1,56 @@
+{
+ "id": "hsk1-11",
+ "title": "HSK 1 · Bab 11: Uang & Belanja",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "19",
+   "h": "超市",
+   "p": "chāoshì",
+   "m": "supermarket, swalayan"
+  },
+  {
+   "id": "65",
+   "h": "贵",
+   "p": "guì",
+   "m": "mahal"
+  },
+  {
+   "id": "105",
+   "h": "块",
+   "p": "kuài",
+   "m": "yuan (uang, lisan); (kata satuan: potong, bongkah)"
+  },
+  {
+   "id": "116",
+   "h": "买",
+   "p": "mǎi",
+   "m": "membeli"
+  },
+  {
+   "id": "117",
+   "h": "卖",
+   "p": "mài",
+   "m": "menjual"
+  },
+  {
+   "id": "157",
+   "h": "便宜",
+   "p": "piányi",
+   "m": "murah"
+  },
+  {
+   "id": "164",
+   "h": "钱",
+   "p": "qián",
+   "m": "uang"
+  },
+  {
+   "id": "268",
+   "h": "元",
+   "p": "yuán",
+   "m": "yuan (mata uang)"
+  }
+ ]
+}

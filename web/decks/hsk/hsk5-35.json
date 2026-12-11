@@ -1,0 +1,290 @@
+{
+ "id": "hsk5-35",
+ "title": "HSK 5 · Bab 35: Kata Kerja & Tindakan (4/6)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2737",
+   "h": "漏",
+   "p": "lòu",
+   "m": "bocor"
+  },
+  {
+   "id": "2748",
+   "h": "骂",
+   "p": "mà",
+   "m": "memaki, memarahi"
+  },
+  {
+   "id": "2750",
+   "h": "满足",
+   "p": "mǎnzú",
+   "m": "memuaskan, memenuhi"
+  },
+  {
+   "id": "2762",
+   "h": "迷",
+   "p": "mí",
+   "m": "terpikat; tersesat"
+  },
+  {
+   "id": "2769",
+   "h": "面临",
+   "p": "miànlín",
+   "m": "menghadapi"
+  },
+  {
+   "id": "2770",
+   "h": "面向",
+   "p": "miànxiàng",
+   "m": "menghadap; ditujukan untuk"
+  },
+  {
+   "id": "2781",
+   "h": "摸",
+   "p": "mō",
+   "m": "meraba, menyentuh"
+  },
+  {
+   "id": "2793",
+   "h": "闹",
+   "p": "nào",
+   "m": "ribut; membuat keributan"
+  },
+  {
+   "id": "2811",
+   "h": "排列",
+   "p": "páiliè",
+   "m": "menyusun, berbaris"
+  },
+  {
+   "id": "2818",
+   "h": "培养",
+   "p": "péiyǎng",
+   "m": "membina, memupuk"
+  },
+  {
+   "id": "2819",
+   "h": "配",
+   "p": "pèi",
+   "m": "mencocokkan; serasi, pantas"
+  },
+  {
+   "id": "2823",
+   "h": "碰",
+   "p": "pèng",
+   "m": "menyentuh, menabrak"
+  },
+  {
+   "id": "2824",
+   "h": "碰见",
+   "p": "pèngjiàn",
+   "m": "bertemu (tak sengaja)"
+  },
+  {
+   "id": "2830",
+   "h": "拼",
+   "p": "pīn",
+   "m": "menyatukan, menyusun; berjuang keras"
+  },
+  {
+   "id": "2839",
+   "h": "凭",
+   "p": "píng",
+   "m": "mengandalkan; berdasarkan"
+  },
+  {
+   "id": "2843",
+   "h": "凭借",
+   "p": "píngjiè",
+   "m": "mengandalkan"
+  },
+  {
+   "id": "2848",
+   "h": "破坏",
+   "p": "pòhuài",
+   "m": "merusak"
+  },
+  {
+   "id": "2849",
+   "h": "普及",
+   "p": "pǔjí",
+   "m": "memopulerkan, menyebarluaskan"
+  },
+  {
+   "id": "2864",
+   "h": "前来",
+   "p": "qiánlái",
+   "m": "datang (ke sini)"
+  },
+  {
+   "id": "2874",
+   "h": "抢",
+   "p": "qiǎng",
+   "m": "merebut, merampas"
+  },
+  {
+   "id": "2905",
+   "h": "缺乏",
+   "p": "quēfá",
+   "m": "kekurangan"
+  },
+  {
+   "id": "2906",
+   "h": "确保",
+   "p": "quèbǎo",
+   "m": "memastikan, menjamin"
+  },
+  {
+   "id": "2912",
+   "h": "绕",
+   "p": "rào",
+   "m": "memutari, melilit"
+  },
+  {
+   "id": "2928",
+   "h": "忍",
+   "p": "rěn",
+   "m": "menahan, bersabar"
+  },
+  {
+   "id": "2941",
+   "h": "洒",
+   "p": "sǎ",
+   "m": "menaburkan, memercikkan"
+  },
+  {
+   "id": "2949",
+   "h": "扇",
+   "p": "shān",
+   "m": "mengipasi"
+  },
+  {
+   "id": "2962",
+   "h": "赏",
+   "p": "shǎng",
+   "m": "menikmati; memberi hadiah"
+  },
+  {
+   "id": "2964",
+   "h": "上升",
+   "p": "shàngshēng",
+   "m": "naik, meningkat"
+  },
+  {
+   "id": "2967",
+   "h": "烧",
+   "p": "shāo",
+   "m": "membakar, memasak; demam"
+  },
+  {
+   "id": "2973",
+   "h": "设计",
+   "p": "shèjì",
+   "m": "mendesain; desain"
+  },
+  {
+   "id": "2979",
+   "h": "伸",
+   "p": "shēn",
+   "m": "menjulurkan"
+  },
+  {
+   "id": "2989",
+   "h": "升",
+   "p": "shēng",
+   "m": "naik, meningkat"
+  },
+  {
+   "id": "2991",
+   "h": "生存",
+   "p": "shēngcún",
+   "m": "bertahan hidup"
+  },
+  {
+   "id": "2992",
+   "h": "生动",
+   "p": "shēngdòng",
+   "m": "hidup, menarik (penggambaran)"
+  },
+  {
+   "id": "3008",
+   "h": "失误",
+   "p": "shīwù",
+   "m": "melakukan kesalahan; kekeliruan"
+  },
+  {
+   "id": "3020",
+   "h": "实现",
+   "p": "shíxiàn",
+   "m": "mewujudkan"
+  },
+  {
+   "id": "3026",
+   "h": "使得",
+   "p": "shǐde",
+   "m": "membuat, menyebabkan"
+  },
+  {
+   "id": "3039",
+   "h": "试验",
+   "p": "shìyàn",
+   "m": "menguji coba"
+  },
+  {
+   "id": "3041",
+   "h": "试用",
+   "p": "shìyòng",
+   "m": "mencoba pakai, uji coba"
+  },
+  {
+   "id": "3043",
+   "h": "收获",
+   "p": "shōuhuò",
+   "m": "memanen; hasil, perolehan"
+  },
+  {
+   "id": "3044",
+   "h": "收集",
+   "p": "shōují",
+   "m": "mengumpulkan"
+  },
+  {
+   "id": "3065",
+   "h": "属于",
+   "p": "shǔyú",
+   "m": "termasuk, milik"
+  },
+  {
+   "id": "3069",
+   "h": "摔",
+   "p": "shuāi",
+   "m": "jatuh, terjatuh; membanting"
+  },
+  {
+   "id": "3074",
+   "h": "顺",
+   "p": "shùn",
+   "m": "mengikuti; sepanjang; lancar"
+  },
+  {
+   "id": "3084",
+   "h": "搜",
+   "p": "sōu",
+   "m": "mencari, menggeledah"
+  },
+  {
+   "id": "3088",
+   "h": "随",
+   "p": "suí",
+   "m": "mengikuti"
+  },
+  {
+   "id": "3094",
+   "h": "损害",
+   "p": "sǔnhài",
+   "m": "merusak, merugikan"
+  }
+ ]
+}

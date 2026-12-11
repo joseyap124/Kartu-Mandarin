@@ -1,0 +1,290 @@
+{
+ "id": "hsk5-36",
+ "title": "HSK 5 · Bab 36: Kata Kerja & Tindakan (5/6)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3096",
+   "h": "缩短",
+   "p": "suōduǎn",
+   "m": "memperpendek"
+  },
+  {
+   "id": "3097",
+   "h": "缩小",
+   "p": "suōxiǎo",
+   "m": "memperkecil"
+  },
+  {
+   "id": "3114",
+   "h": "提交",
+   "p": "tíjiāo",
+   "m": "menyerahkan, mengajukan"
+  },
+  {
+   "id": "3117",
+   "h": "提升",
+   "p": "tíshēng",
+   "m": "meningkatkan"
+  },
+  {
+   "id": "3121",
+   "h": "体现",
+   "p": "tǐxiàn",
+   "m": "mencerminkan, mewujudkan"
+  },
+  {
+   "id": "3122",
+   "h": "体验",
+   "p": "tǐyàn",
+   "m": "mengalami langsung"
+  },
+  {
+   "id": "3123",
+   "h": "替",
+   "p": "tì",
+   "m": "menggantikan; untuk"
+  },
+  {
+   "id": "3126",
+   "h": "填",
+   "p": "tián",
+   "m": "mengisi"
+  },
+  {
+   "id": "3128",
+   "h": "挑",
+   "p": "tiāo",
+   "m": "memilih; memikul"
+  },
+  {
+   "id": "3129",
+   "h": "挑选",
+   "p": "tiāoxuǎn",
+   "m": "memilih"
+  },
+  {
+   "id": "3130",
+   "h": "调",
+   "p": "tiáo",
+   "m": "menyesuaikan, mengatur"
+  },
+  {
+   "id": "3132",
+   "h": "调整",
+   "p": "tiáozhěng",
+   "m": "menyesuaikan, mengatur ulang"
+  },
+  {
+   "id": "3133",
+   "h": "挑战",
+   "p": "tiǎozhàn",
+   "m": "menantang; tantangan"
+  },
+  {
+   "id": "3140",
+   "h": "通行",
+   "p": "tōngxíng",
+   "m": "melintas, berlaku"
+  },
+  {
+   "id": "3147",
+   "h": "投",
+   "p": "tóu",
+   "m": "melempar; berinvestasi"
+  },
+  {
+   "id": "3158",
+   "h": "推动",
+   "p": "tuīdòng",
+   "m": "mendorong, menggerakkan"
+  },
+  {
+   "id": "3159",
+   "h": "推广",
+   "p": "tuīguǎng",
+   "m": "mempromosikan, memperluas"
+  },
+  {
+   "id": "3161",
+   "h": "推进",
+   "p": "tuījìn",
+   "m": "mendorong maju"
+  },
+  {
+   "id": "3162",
+   "h": "退",
+   "p": "tuì",
+   "m": "mundur; mengembalikan"
+  },
+  {
+   "id": "3163",
+   "h": "退出",
+   "p": "tuìchū",
+   "m": "keluar, mengundurkan diri"
+  },
+  {
+   "id": "3164",
+   "h": "退还",
+   "p": "tuìhuán",
+   "m": "mengembalikan"
+  },
+  {
+   "id": "3180",
+   "h": "危害",
+   "p": "wēihài",
+   "m": "membahayakan"
+  },
+  {
+   "id": "3181",
+   "h": "微笑",
+   "p": "wēixiào",
+   "m": "tersenyum; senyuman"
+  },
+  {
+   "id": "3182",
+   "h": "威胁",
+   "p": "wēixié",
+   "m": "mengancam"
+  },
+  {
+   "id": "3183",
+   "h": "围",
+   "p": "wéi",
+   "m": "mengelilingi"
+  },
+  {
+   "id": "3185",
+   "h": "维持",
+   "p": "wéichí",
+   "m": "mempertahankan"
+  },
+  {
+   "id": "3189",
+   "h": "围绕",
+   "p": "wéirào",
+   "m": "mengelilingi; berkisar pada"
+  },
+  {
+   "id": "3190",
+   "h": "维修",
+   "p": "wéixiū",
+   "m": "memperbaiki, merawat (mesin)"
+  },
+  {
+   "id": "3197",
+   "h": "位于",
+   "p": "wèiyú",
+   "m": "terletak di"
+  },
+  {
+   "id": "3203",
+   "h": "握",
+   "p": "wò",
+   "m": "menggenggam"
+  },
+  {
+   "id": "3205",
+   "h": "握手",
+   "p": "wòshǒu",
+   "m": "berjabat tangan"
+  },
+  {
+   "id": "3207",
+   "h": "无奈",
+   "p": "wúnài",
+   "m": "terpaksa; apa boleh buat"
+  },
+  {
+   "id": "3210",
+   "h": "无效",
+   "p": "wúxiào",
+   "m": "tidak berlaku"
+  },
+  {
+   "id": "3223",
+   "h": "吸收",
+   "p": "xīshōu",
+   "m": "menyerap"
+  },
+  {
+   "id": "3234",
+   "h": "显得",
+   "p": "xiǎnde",
+   "m": "tampak, kelihatan"
+  },
+  {
+   "id": "3240",
+   "h": "现代化",
+   "p": "xiàndàihuà",
+   "m": "memodernisasi"
+  },
+  {
+   "id": "3244",
+   "h": "限制",
+   "p": "xiànzhì",
+   "m": "membatasi; batasan"
+  },
+  {
+   "id": "3249",
+   "h": "相当",
+   "p": "xiāngdāng",
+   "m": "setara; cukup, lumayan"
+  },
+  {
+   "id": "3251",
+   "h": "相关",
+   "p": "xiāngguān",
+   "m": "terkait, berhubungan"
+  },
+  {
+   "id": "3255",
+   "h": "享受",
+   "p": "xiǎngshòu",
+   "m": "menikmati"
+  },
+  {
+   "id": "3261",
+   "h": "象征",
+   "p": "xiàngzhēng",
+   "m": "melambangkan; simbol"
+  },
+  {
+   "id": "3267",
+   "h": "消失",
+   "p": "xiāoshī",
+   "m": "menghilang"
+  },
+  {
+   "id": "3287",
+   "h": "形成",
+   "p": "xíngchéng",
+   "m": "membentuk, terbentuk"
+  },
+  {
+   "id": "3288",
+   "h": "行动",
+   "p": "xíngdòng",
+   "m": "bertindak; tindakan"
+  },
+  {
+   "id": "3300",
+   "h": "修改",
+   "p": "xiūgǎi",
+   "m": "mengubah, merevisi"
+  },
+  {
+   "id": "3301",
+   "h": "修建",
+   "p": "xiūjiàn",
+   "m": "membangun"
+  },
+  {
+   "id": "3307",
+   "h": "宣传",
+   "p": "xuānchuán",
+   "m": "mempromosikan, menyosialisasikan"
+  }
+ ]
+}

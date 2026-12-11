@@ -1,0 +1,212 @@
+{
+ "id": "hsk3-20",
+ "title": "HSK 3 · Bab 20: Kata Tugas (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "819",
+   "h": "如果",
+   "p": "rúguǒ",
+   "m": "jika, kalau"
+  },
+  {
+   "id": "858",
+   "h": "挺",
+   "p": "tǐng",
+   "m": "cukup, sangat"
+  },
+  {
+   "id": "862",
+   "h": "突然",
+   "p": "tūrán",
+   "m": "tiba-tiba"
+  },
+  {
+   "id": "875",
+   "h": "为",
+   "p": "wèi",
+   "m": "untuk, demi"
+  },
+  {
+   "id": "876",
+   "h": "为了",
+   "p": "wèile",
+   "m": "demi, agar"
+  },
+  {
+   "id": "890",
+   "h": "先",
+   "p": "xiān",
+   "m": "dulu, lebih dahulu"
+  },
+  {
+   "id": "894",
+   "h": "向",
+   "p": "xiàng",
+   "m": "ke arah, kepada"
+  },
+  {
+   "id": "895",
+   "h": "像",
+   "p": "xiàng",
+   "m": "mirip, seperti"
+  },
+  {
+   "id": "922",
+   "h": "一定",
+   "p": "yídìng",
+   "m": "pasti, tentu"
+  },
+  {
+   "id": "923",
+   "h": "一共",
+   "p": "yígòng",
+   "m": "seluruhnya, totalnya"
+  },
+  {
+   "id": "924",
+   "h": "一块儿",
+   "p": "yíkuàir",
+   "m": "bersama-sama"
+  },
+  {
+   "id": "928",
+   "h": "以上",
+   "p": "yǐshàng",
+   "m": "di atas, lebih dari"
+  },
+  {
+   "id": "929",
+   "h": "以外",
+   "p": "yǐwài",
+   "m": "selain, di luar"
+  },
+  {
+   "id": "931",
+   "h": "以下",
+   "p": "yǐxià",
+   "m": "di bawah, kurang dari"
+  },
+  {
+   "id": "933",
+   "h": "一边",
+   "p": "yìbiān",
+   "m": "sambil"
+  },
+  {
+   "id": "934",
+   "h": "一直",
+   "p": "yìzhí",
+   "m": "terus-menerus, selalu"
+  },
+  {
+   "id": "939",
+   "h": "应该",
+   "p": "yīnggāi",
+   "m": "seharusnya, sebaiknya"
+  },
+  {
+   "id": "946",
+   "h": "有关",
+   "p": "yǒuguān",
+   "m": "berkaitan dengan"
+  },
+  {
+   "id": "949",
+   "h": "又",
+   "p": "yòu",
+   "m": "lagi (sudah terjadi)"
+  },
+  {
+   "id": "956",
+   "h": "员",
+   "p": "yuán",
+   "m": "(akhiran: anggota, petugas, -wan)"
+  },
+  {
+   "id": "958",
+   "h": "越",
+   "p": "yuè",
+   "m": "makin, semakin"
+  },
+  {
+   "id": "962",
+   "h": "咱们",
+   "p": "zánmen",
+   "m": "kita"
+  },
+  {
+   "id": "965",
+   "h": "怎样",
+   "p": "zěnyàng",
+   "m": "bagaimana"
+  },
+  {
+   "id": "974",
+   "h": "直到",
+   "p": "zhídào",
+   "m": "sampai, hingga"
+  },
+  {
+   "id": "975",
+   "h": "只",
+   "p": "zhǐ",
+   "m": "hanya"
+  },
+  {
+   "id": "977",
+   "h": "只能",
+   "p": "zhǐ néng",
+   "m": "hanya bisa, terpaksa"
+  },
+  {
+   "id": "978",
+   "h": "只是",
+   "p": "zhǐshì",
+   "m": "hanya; hanya saja"
+  },
+  {
+   "id": "979",
+   "h": "只要",
+   "p": "zhǐyào",
+   "m": "asalkan"
+  },
+  {
+   "id": "980",
+   "h": "只有",
+   "p": "zhǐyǒu",
+   "m": "hanya jika, hanya dengan"
+  },
+  {
+   "id": "983",
+   "h": "终于",
+   "p": "zhōngyú",
+   "m": "akhirnya"
+  },
+  {
+   "id": "992",
+   "h": "子",
+   "p": "zi",
+   "m": "(akhiran kata benda)"
+  },
+  {
+   "id": "993",
+   "h": "总",
+   "p": "zǒng",
+   "m": "selalu"
+  },
+  {
+   "id": "994",
+   "h": "总是",
+   "p": "zǒngshì",
+   "m": "selalu"
+  },
+  {
+   "id": "996",
+   "h": "最好",
+   "p": "zuìhǎo",
+   "m": "sebaiknya"
+  }
+ ]
+}

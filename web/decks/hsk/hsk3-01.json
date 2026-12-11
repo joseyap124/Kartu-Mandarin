@@ -1,0 +1,134 @@
+{
+ "id": "hsk3-01",
+ "title": "HSK 3 · Bab 1: Orang & Keluarga",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "501",
+   "h": "阿姨",
+   "p": "āyí",
+   "m": "bibi, tante"
+  },
+  {
+   "id": "503",
+   "h": "爱人",
+   "p": "àiren",
+   "m": "suami atau istri, pasangan"
+  },
+  {
+   "id": "532",
+   "h": "别人",
+   "p": "biérén",
+   "m": "orang lain"
+  },
+  {
+   "id": "563",
+   "h": "出生",
+   "p": "chūshēng",
+   "m": "lahir"
+  },
+  {
+   "id": "574",
+   "h": "大人",
+   "p": "dàren",
+   "m": "orang dewasa"
+  },
+  {
+   "id": "631",
+   "h": "夫妻",
+   "p": "fūqī",
+   "m": "suami istri"
+  },
+  {
+   "id": "654",
+   "h": "关系",
+   "p": "guānxì",
+   "m": "hubungan, relasi"
+  },
+  {
+   "id": "709",
+   "h": "结婚",
+   "p": "jiéhūn",
+   "m": "menikah"
+  },
+  {
+   "id": "714",
+   "h": "姐妹",
+   "p": "jiěmèi",
+   "m": "saudara perempuan"
+  },
+  {
+   "id": "737",
+   "h": "客人",
+   "p": "kèrén",
+   "m": "tamu"
+  },
+  {
+   "id": "746",
+   "h": "老人",
+   "p": "lǎorén",
+   "m": "orang tua, lansia"
+  },
+  {
+   "id": "758",
+   "h": "邻居",
+   "p": "línjū",
+   "m": "tetangga"
+  },
+  {
+   "id": "773",
+   "h": "名人",
+   "p": "míngrén",
+   "m": "orang terkenal"
+  },
+  {
+   "id": "779",
+   "h": "男人",
+   "p": "nánrén",
+   "m": "laki-laki, pria"
+  },
+  {
+   "id": "780",
+   "h": "男生",
+   "p": "nánshēng",
+   "m": "siswa laki-laki"
+  },
+  {
+   "id": "787",
+   "h": "女人",
+   "p": "nǚrén",
+   "m": "perempuan, wanita"
+  },
+  {
+   "id": "788",
+   "h": "女生",
+   "p": "nǚshēng",
+   "m": "siswi"
+  },
+  {
+   "id": "841",
+   "h": "叔叔",
+   "p": "shūshu",
+   "m": "paman (adik ayah), om"
+  },
+  {
+   "id": "859",
+   "h": "同事",
+   "p": "tóngshì",
+   "m": "rekan kerja"
+  },
+  {
+   "id": "971",
+   "h": "照顾",
+   "p": "zhàogù",
+   "m": "merawat, menjaga"
+  },
+  {
+   "id": "999",
+   "h": "做客",
+   "p": "zuòkè",
+   "m": "bertamu"
+  }
+ ]
+}

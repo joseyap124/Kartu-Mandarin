@@ -1,0 +1,110 @@
+{
+ "id": "hsk2-07",
+ "title": "HSK 2 · Bab 7: Tempat & Arah",
+ "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "356",
+   "h": "后面",
+   "p": "hòumiàn",
+   "m": "belakang, di belakang"
+  },
+  {
+   "id": "389",
+   "h": "离",
+   "p": "lí",
+   "m": "berjarak dari"
+  },
+  {
+   "id": "390",
+   "h": "里面",
+   "p": "lǐmiàn",
+   "m": "dalam, di dalam"
+  },
+  {
+   "id": "391",
+   "h": "楼",
+   "p": "lóu",
+   "m": "gedung, lantai"
+  },
+  {
+   "id": "401",
+   "h": "门口",
+   "p": "ménkǒu",
+   "m": "depan pintu, pintu masuk"
+  },
+  {
+   "id": "413",
+   "h": "旁边",
+   "p": "pángbiān",
+   "m": "samping, sebelah"
+  },
+  {
+   "id": "419",
+   "h": "前面",
+   "p": "qiánmiàn",
+   "m": "depan, di depan"
+  },
+  {
+   "id": "424",
+   "h": "商场",
+   "p": "shāngchǎng",
+   "m": "mal, pusat perbelanjaan"
+  },
+  {
+   "id": "426",
+   "h": "上面",
+   "p": "shàngmiàn",
+   "m": "atas, di atas"
+  },
+  {
+   "id": "446",
+   "h": "外国",
+   "p": "wàiguó",
+   "m": "luar negeri, negara asing"
+  },
+  {
+   "id": "447",
+   "h": "外面",
+   "p": "wàimiàn",
+   "m": "luar, di luar"
+  },
+  {
+   "id": "450",
+   "h": "往",
+   "p": "wǎng",
+   "m": "ke arah, menuju"
+  },
+  {
+   "id": "459",
+   "h": "下面",
+   "p": "xiàmiàn",
+   "m": "bawah, di bawah; berikutnya"
+  },
+  {
+   "id": "481",
+   "h": "右",
+   "p": "yòu",
+   "m": "kanan"
+  },
+  {
+   "id": "482",
+   "h": "右边",
+   "p": "yòubian",
+   "m": "sebelah kanan"
+  },
+  {
+   "id": "499",
+   "h": "左",
+   "p": "zuǒ",
+   "m": "kiri"
+  },
+  {
+   "id": "500",
+   "h": "左边",
+   "p": "zuǒbian",
+   "m": "sebelah kiri"
+  }
+ ]
+}

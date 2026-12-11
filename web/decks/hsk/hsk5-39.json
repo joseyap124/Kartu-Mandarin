@@ -1,0 +1,296 @@
+{
+ "id": "hsk5-39",
+ "title": "HSK 5 · Bab 39: Kata Sifat & Keadaan (2/3)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2608",
+   "h": "紧急",
+   "p": "jǐnjí",
+   "m": "darurat, mendesak"
+  },
+  {
+   "id": "2611",
+   "h": "紧密",
+   "p": "jǐnmì",
+   "m": "erat"
+  },
+  {
+   "id": "2640",
+   "h": "巨大",
+   "p": "jùdà",
+   "m": "besar sekali"
+  },
+  {
+   "id": "2642",
+   "h": "具体",
+   "p": "jùtǐ",
+   "m": "konkret, spesifik"
+  },
+  {
+   "id": "2665",
+   "h": "可靠",
+   "p": "kěkào",
+   "m": "dapat diandalkan"
+  },
+  {
+   "id": "2717",
+   "h": "良好",
+   "p": "liánghǎo",
+   "m": "baik"
+  },
+  {
+   "id": "2720",
+   "h": "了不起",
+   "p": "liǎobuqǐ",
+   "m": "hebat, luar biasa"
+  },
+  {
+   "id": "2724",
+   "h": "灵活",
+   "p": "línghuó",
+   "m": "fleksibel, lincah"
+  },
+  {
+   "id": "2751",
+   "h": "忙碌",
+   "p": "mánglù",
+   "m": "sibuk"
+  },
+  {
+   "id": "2765",
+   "h": "密切",
+   "p": "mìqiè",
+   "m": "erat; mempererat"
+  },
+  {
+   "id": "2776",
+   "h": "明确",
+   "p": "míngquè",
+   "m": "jelas, tegas; menegaskan"
+  },
+  {
+   "id": "2777",
+   "h": "明显",
+   "p": "míngxiǎn",
+   "m": "jelas, nyata"
+  },
+  {
+   "id": "2782",
+   "h": "模糊",
+   "p": "móhu",
+   "m": "kabur, samar"
+  },
+  {
+   "id": "2784",
+   "h": "陌生",
+   "p": "mòshēng",
+   "m": "asing, tidak dikenal"
+  },
+  {
+   "id": "2789",
+   "h": "难得",
+   "p": "nándé",
+   "m": "langka, jarang"
+  },
+  {
+   "id": "2803",
+   "h": "浓",
+   "p": "nóng",
+   "m": "pekat, kental"
+  },
+  {
+   "id": "2809",
+   "h": "偶然",
+   "p": "ǒurán",
+   "m": "kebetulan"
+  },
+  {
+   "id": "2837",
+   "h": "平",
+   "p": "píng",
+   "m": "datar, rata"
+  },
+  {
+   "id": "2841",
+   "h": "平衡",
+   "p": "pínghéng",
+   "m": "seimbang; menyeimbangkan"
+  },
+  {
+   "id": "2852",
+   "h": "齐",
+   "p": "qí",
+   "m": "lengkap, rapi, serempak"
+  },
+  {
+   "id": "2867",
+   "h": "浅",
+   "p": "qiǎn",
+   "m": "dangkal; muda (warna)"
+  },
+  {
+   "id": "2870",
+   "h": "强大",
+   "p": "qiángdà",
+   "m": "kuat, perkasa"
+  },
+  {
+   "id": "2873",
+   "h": "强烈",
+   "p": "qiángliè",
+   "m": "kuat, hebat"
+  },
+  {
+   "id": "2886",
+   "h": "青",
+   "p": "qīng",
+   "m": "hijau kebiruan; muda"
+  },
+  {
+   "id": "2901",
+   "h": "全面",
+   "p": "quánmiàn",
+   "m": "menyeluruh, komprehensif"
+  },
+  {
+   "id": "2903",
+   "h": "全新",
+   "p": "quánxīn",
+   "m": "serba baru"
+  },
+  {
+   "id": "2918",
+   "h": "人工",
+   "p": "réngōng",
+   "m": "buatan manusia; tenaga manusia"
+  },
+  {
+   "id": "2938",
+   "h": "软",
+   "p": "ruǎn",
+   "m": "lunak, lembut"
+  },
+  {
+   "id": "2940",
+   "h": "弱",
+   "p": "ruò",
+   "m": "lemah"
+  },
+  {
+   "id": "2952",
+   "h": "擅长",
+   "p": "shàncháng",
+   "m": "pandai dalam, ahli dalam"
+  },
+  {
+   "id": "2954",
+   "h": "善于",
+   "p": "shànyú",
+   "m": "pandai dalam"
+  },
+  {
+   "id": "2981",
+   "h": "深度",
+   "p": "shēndù",
+   "m": "kedalaman; mendalam"
+  },
+  {
+   "id": "2983",
+   "h": "深厚",
+   "p": "shēnhòu",
+   "m": "dalam, kokoh (hubungan)"
+  },
+  {
+   "id": "2984",
+   "h": "深刻",
+   "p": "shēnkè",
+   "m": "mendalam"
+  },
+  {
+   "id": "2985",
+   "h": "深入",
+   "p": "shēnrù",
+   "m": "mendalami; mendalam"
+  },
+  {
+   "id": "2986",
+   "h": "深远",
+   "p": "shēnyuǎn",
+   "m": "jauh, berdampak luas"
+  },
+  {
+   "id": "2988",
+   "h": "神秘",
+   "p": "shénmì",
+   "m": "misterius"
+  },
+  {
+   "id": "3004",
+   "h": "湿",
+   "p": "shī",
+   "m": "basah"
+  },
+  {
+   "id": "3024",
+   "h": "实用",
+   "p": "shíyòng",
+   "m": "praktis, berguna"
+  },
+  {
+   "id": "3029",
+   "h": "适当",
+   "p": "shìdàng",
+   "m": "tepat, sesuai"
+  },
+  {
+   "id": "3042",
+   "h": "适用",
+   "p": "shìyòng",
+   "m": "cocok dipakai, berlaku"
+  },
+  {
+   "id": "3060",
+   "h": "舒适",
+   "p": "shūshì",
+   "m": "nyaman"
+  },
+  {
+   "id": "3061",
+   "h": "熟练",
+   "p": "shúliàn",
+   "m": "mahir, terampil"
+  },
+  {
+   "id": "3093",
+   "h": "碎",
+   "p": "suì",
+   "m": "pecah, hancur; berkeping-keping"
+  },
+  {
+   "id": "3109",
+   "h": "特殊",
+   "p": "tèshū",
+   "m": "khusus, istimewa"
+  },
+  {
+   "id": "3110",
+   "h": "特有",
+   "p": "tèyǒu",
+   "m": "khas, unik"
+  },
+  {
+   "id": "3143",
+   "h": "同一",
+   "p": "tóngyī",
+   "m": "sama, yang sama"
+  },
+  {
+   "id": "3150",
+   "h": "突出",
+   "p": "tūchū",
+   "m": "menonjolkan; menonjol"
+  }
+ ]
+}

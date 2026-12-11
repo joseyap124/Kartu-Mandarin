@@ -1,0 +1,116 @@
+{
+ "id": "hsk3-14",
+ "title": "HSK 3 · Bab 14: Hobi, Olahraga & Seni",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "524",
+   "h": "比赛",
+   "p": "bǐsài",
+   "m": "bertanding; pertandingan, lomba"
+  },
+  {
+   "id": "530",
+   "h": "表演",
+   "p": "biǎoyǎn",
+   "m": "tampil, mempertunjukkan"
+  },
+  {
+   "id": "585",
+   "h": "得分",
+   "p": "défēn",
+   "m": "mencetak angka; skor"
+  },
+  {
+   "id": "625",
+   "h": "放假",
+   "p": "fàngjià",
+   "m": "libur, liburan"
+  },
+  {
+   "id": "650",
+   "h": "故事",
+   "p": "gùshi",
+   "m": "cerita, kisah"
+  },
+  {
+   "id": "676",
+   "h": "画家",
+   "p": "huàjiā",
+   "m": "pelukis"
+  },
+  {
+   "id": "791",
+   "h": "拍照",
+   "p": "pāizhào",
+   "m": "memotret, berfoto"
+  },
+  {
+   "id": "811",
+   "h": "球场",
+   "p": "qiúchǎng",
+   "m": "lapangan (bola)"
+  },
+  {
+   "id": "872",
+   "h": "网球",
+   "p": "wǎngqiú",
+   "m": "tenis"
+  },
+  {
+   "id": "896",
+   "h": "相机",
+   "p": "xiàngjī",
+   "m": "kamera"
+  },
+  {
+   "id": "935",
+   "h": "音乐",
+   "p": "yīnyuè",
+   "m": "musik"
+  },
+  {
+   "id": "944",
+   "h": "游戏",
+   "p": "yóuxì",
+   "m": "permainan, game"
+  },
+  {
+   "id": "950",
+   "h": "羽毛球",
+   "p": "yǔmáoqiú",
+   "m": "bulu tangkis"
+  },
+  {
+   "id": "960",
+   "h": "运动会",
+   "p": "yùndònghuì",
+   "m": "pekan olahraga"
+  },
+  {
+   "id": "961",
+   "h": "运动员",
+   "p": "yùndòngyuán",
+   "m": "atlet, olahragawan"
+  },
+  {
+   "id": "970",
+   "h": "照",
+   "p": "zhào",
+   "m": "menyinari; memotret; bercermin"
+  },
+  {
+   "id": "972",
+   "h": "照片",
+   "p": "zhàopiàn",
+   "m": "foto"
+  },
+  {
+   "id": "973",
+   "h": "照相",
+   "p": "zhàoxiàng",
+   "m": "memotret, berfoto"
+  }
+ ]
+}

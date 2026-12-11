@@ -1,0 +1,212 @@
+{
+ "id": "hsk3-18",
+ "title": "HSK 3 · Bab 18: Kata Sifat & Keadaan",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "505",
+   "h": "安全",
+   "p": "ānquán",
+   "m": "aman"
+  },
+  {
+   "id": "526",
+   "h": "变",
+   "p": "biàn",
+   "m": "berubah"
+  },
+  {
+   "id": "528",
+   "h": "变成",
+   "p": "biànchéng",
+   "m": "berubah menjadi"
+  },
+  {
+   "id": "529",
+   "h": "变化",
+   "p": "biànhuà",
+   "m": "berubah; perubahan"
+  },
+  {
+   "id": "541",
+   "h": "不同",
+   "p": "bù tóng",
+   "m": "berbeda, tidak sama"
+  },
+  {
+   "id": "551",
+   "h": "差",
+   "p": "chà",
+   "m": "buruk, kurang; kurang (selisih)"
+  },
+  {
+   "id": "552",
+   "h": "差不多",
+   "p": "chàbuduō",
+   "m": "hampir sama, kurang lebih"
+  },
+  {
+   "id": "555",
+   "h": "常见",
+   "p": "cháng jiàn",
+   "m": "sering dijumpai, umum"
+  },
+  {
+   "id": "556",
+   "h": "常用",
+   "p": "cháng yòng",
+   "m": "sering dipakai, umum digunakan"
+  },
+  {
+   "id": "605",
+   "h": "短",
+   "p": "duǎn",
+   "m": "pendek"
+  },
+  {
+   "id": "619",
+   "h": "方便",
+   "p": "fāngbiàn",
+   "m": "praktis, mudah"
+  },
+  {
+   "id": "636",
+   "h": "干净",
+   "p": "gānjìng",
+   "m": "bersih"
+  },
+  {
+   "id": "668",
+   "h": "合适",
+   "p": "héshì",
+   "m": "cocok, pas"
+  },
+  {
+   "id": "681",
+   "h": "黄色",
+   "p": "huángsè",
+   "m": "warna kuning"
+  },
+  {
+   "id": "699",
+   "h": "简单",
+   "p": "jiǎndān",
+   "m": "sederhana, mudah"
+  },
+  {
+   "id": "721",
+   "h": "旧",
+   "p": "jiù",
+   "m": "lama, bekas, usang"
+  },
+  {
+   "id": "744",
+   "h": "蓝",
+   "p": "lán",
+   "m": "biru"
+  },
+  {
+   "id": "745",
+   "h": "老",
+   "p": "lǎo",
+   "m": "tua, lama"
+  },
+  {
+   "id": "775",
+   "h": "难",
+   "p": "nán",
+   "m": "sulit, susah"
+  },
+  {
+   "id": "778",
+   "h": "难看",
+   "p": "nánkàn",
+   "m": "jelek"
+  },
+  {
+   "id": "782",
+   "h": "难听",
+   "p": "nántīng",
+   "m": "tidak enak didengar"
+  },
+  {
+   "id": "784",
+   "h": "年轻",
+   "p": "niánqīng",
+   "m": "muda"
+  },
+  {
+   "id": "793",
+   "h": "胖",
+   "p": "pàng",
+   "m": "gemuk"
+  },
+  {
+   "id": "798",
+   "h": "奇怪",
+   "p": "qíguài",
+   "m": "aneh"
+  },
+  {
+   "id": "818",
+   "h": "容易",
+   "p": "róngyì",
+   "m": "mudah"
+  },
+  {
+   "id": "839",
+   "h": "瘦",
+   "p": "shòu",
+   "m": "kurus"
+  },
+  {
+   "id": "851",
+   "h": "特别",
+   "p": "tèbié",
+   "m": "khusus, istimewa; terutama"
+  },
+  {
+   "id": "925",
+   "h": "一样",
+   "p": "yíyàng",
+   "m": "sama"
+  },
+  {
+   "id": "932",
+   "h": "一般",
+   "p": "yìbān",
+   "m": "umum, biasa"
+  },
+  {
+   "id": "947",
+   "h": "有名",
+   "p": "yǒumíng",
+   "m": "terkenal"
+  },
+  {
+   "id": "948",
+   "h": "有用",
+   "p": "yǒuyòng",
+   "m": "berguna"
+  },
+  {
+   "id": "963",
+   "h": "脏",
+   "p": "zāng",
+   "m": "kotor"
+  },
+  {
+   "id": "985",
+   "h": "重要",
+   "p": "zhòngyào",
+   "m": "penting"
+  },
+  {
+   "id": "987",
+   "h": "主要",
+   "p": "zhǔyào",
+   "m": "utama, terutama"
+  }
+ ]
+}

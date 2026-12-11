@@ -1,0 +1,194 @@
+{
+ "id": "hsk4-17",
+ "title": "HSK 4 · Bab 17: Teknologi & Media",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1041",
+   "h": "播放",
+   "p": "bōfàng",
+   "m": "memutar, menayangkan"
+  },
+  {
+   "id": "1119",
+   "h": "打印",
+   "p": "dǎyìn",
+   "m": "mencetak"
+  },
+  {
+   "id": "1120",
+   "h": "打印机",
+   "p": "dǎyìnjī",
+   "m": "printer"
+  },
+  {
+   "id": "1172",
+   "h": "短信",
+   "p": "duǎnxìn",
+   "m": "SMS, pesan singkat"
+  },
+  {
+   "id": "1186",
+   "h": "发送",
+   "p": "fāsòng",
+   "m": "mengirim"
+  },
+  {
+   "id": "1275",
+   "h": "广播",
+   "p": "guǎngbō",
+   "m": "menyiarkan; siaran"
+  },
+  {
+   "id": "1276",
+   "h": "广告",
+   "p": "guǎnggào",
+   "m": "iklan"
+  },
+  {
+   "id": "1299",
+   "h": "互联网",
+   "p": "hùliánwǎng",
+   "m": "internet"
+  },
+  {
+   "id": "1307",
+   "h": "回复",
+   "p": "huífù",
+   "m": "membalas (pesan)"
+  },
+  {
+   "id": "1308",
+   "h": "回信",
+   "p": "huíxìn",
+   "m": "membalas surat; surat balasan"
+  },
+  {
+   "id": "1328",
+   "h": "寄",
+   "p": "jì",
+   "m": "mengirim (lewat pos)"
+  },
+  {
+   "id": "1331",
+   "h": "技术",
+   "p": "jìshù",
+   "m": "teknologi, teknik"
+  },
+  {
+   "id": "1333",
+   "h": "记者",
+   "p": "jìzhě",
+   "m": "wartawan"
+  },
+  {
+   "id": "1425",
+   "h": "科技",
+   "p": "kējì",
+   "m": "ilmu pengetahuan dan teknologi"
+  },
+  {
+   "id": "1426",
+   "h": "科学",
+   "p": "kēxué",
+   "m": "ilmu pengetahuan, sains; ilmiah"
+  },
+  {
+   "id": "1507",
+   "h": "密码",
+   "p": "mìmǎ",
+   "m": "kata sandi, PIN"
+  },
+  {
+   "id": "1627",
+   "h": "扫码",
+   "p": "sǎomǎ",
+   "m": "memindai kode (QR)"
+  },
+  {
+   "id": "1673",
+   "h": "视频",
+   "p": "shìpín",
+   "m": "video"
+  },
+  {
+   "id": "1680",
+   "h": "收听",
+   "p": "shōutīng",
+   "m": "mendengarkan (radio)"
+  },
+  {
+   "id": "1767",
+   "h": "网页",
+   "p": "wǎngyè",
+   "m": "halaman web"
+  },
+  {
+   "id": "1768",
+   "h": "网友",
+   "p": "wǎngyǒu",
+   "m": "teman di internet, warganet"
+  },
+  {
+   "id": "1769",
+   "h": "网址",
+   "p": "wǎngzhǐ",
+   "m": "alamat web"
+  },
+  {
+   "id": "1777",
+   "h": "文件",
+   "p": "wénjiàn",
+   "m": "dokumen, berkas"
+  },
+  {
+   "id": "1799",
+   "h": "线上",
+   "p": "xiànshàng",
+   "m": "daring, online"
+  },
+  {
+   "id": "1800",
+   "h": "线下",
+   "p": "xiànxià",
+   "m": "luring, offline"
+  },
+  {
+   "id": "1811",
+   "h": "消息",
+   "p": "xiāoxi",
+   "m": "kabar, berita"
+  },
+  {
+   "id": "1822",
+   "h": "信号",
+   "p": "xìnhào",
+   "m": "sinyal"
+  },
+  {
+   "id": "1823",
+   "h": "信息",
+   "p": "xìnxī",
+   "m": "informasi"
+  },
+  {
+   "id": "1913",
+   "h": "杂志",
+   "p": "zázhì",
+   "m": "majalah"
+  },
+  {
+   "id": "1971",
+   "h": "转发",
+   "p": "zhuǎnfā",
+   "m": "meneruskan (pesan), membagikan ulang"
+  },
+  {
+   "id": "1978",
+   "h": "资料",
+   "p": "zīliào",
+   "m": "bahan, data"
+  }
+ ]
+}

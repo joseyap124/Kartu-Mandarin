@@ -1,0 +1,62 @@
+{
+ "id": "hsk1-12",
+ "title": "HSK 1 · Bab 12: Alam, Cuaca & Hewan",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "64",
+   "h": "狗",
+   "p": "gǒu",
+   "m": "anjing"
+  },
+  {
+   "id": "109",
+   "h": "冷",
+   "p": "lěng",
+   "m": "dingin"
+  },
+  {
+   "id": "119",
+   "h": "猫",
+   "p": "māo",
+   "m": "kucing"
+  },
+  {
+   "id": "169",
+   "h": "热",
+   "p": "rè",
+   "m": "panas"
+  },
+  {
+   "id": "192",
+   "h": "水",
+   "p": "shuǐ",
+   "m": "air"
+  },
+  {
+   "id": "208",
+   "h": "天气",
+   "p": "tiānqì",
+   "m": "cuaca"
+  },
+  {
+   "id": "227",
+   "h": "下雨",
+   "p": "xià yǔ",
+   "m": "hujan, turun hujan"
+  },
+  {
+   "id": "251",
+   "h": "雪",
+   "p": "xuě",
+   "m": "salju"
+  },
+  {
+   "id": "267",
+   "h": "雨",
+   "p": "yǔ",
+   "m": "hujan"
+  }
+ ]
+}

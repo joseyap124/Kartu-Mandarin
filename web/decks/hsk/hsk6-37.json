@@ -1,0 +1,302 @@
+{
+ "id": "hsk6-37",
+ "title": "HSK 6 · Bab 37: Kata Kerja & Tindakan (2/6)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3898",
+   "h": "点燃",
+   "p": "diǎnrán",
+   "m": "menyalakan"
+  },
+  {
+   "id": "3904",
+   "h": "吊",
+   "p": "diào",
+   "m": "menggantung"
+  },
+  {
+   "id": "3907",
+   "h": "跌",
+   "p": "diē",
+   "m": "jatuh; turun (harga)"
+  },
+  {
+   "id": "3915",
+   "h": "定制",
+   "p": "dìngzhì",
+   "m": "membuat pesanan khusus"
+  },
+  {
+   "id": "3927",
+   "h": "端",
+   "p": "duān",
+   "m": "membawa dengan kedua tangan; ujung"
+  },
+  {
+   "id": "3928",
+   "h": "短缺",
+   "p": "duǎnquē",
+   "m": "kekurangan, kelangkaan"
+  },
+  {
+   "id": "3930",
+   "h": "对接",
+   "p": "duìjiē",
+   "m": "menyambungkan, menghubungkan"
+  },
+  {
+   "id": "3931",
+   "h": "对抗",
+   "p": "duìkàng",
+   "m": "melawan, berhadapan"
+  },
+  {
+   "id": "3932",
+   "h": "对立",
+   "p": "duìlì",
+   "m": "bertentangan"
+  },
+  {
+   "id": "3934",
+   "h": "蹲",
+   "p": "dūn",
+   "m": "berjongkok"
+  },
+  {
+   "id": "3941",
+   "h": "夺",
+   "p": "duó",
+   "m": "merebut"
+  },
+  {
+   "id": "3942",
+   "h": "夺取",
+   "p": "duóqǔ",
+   "m": "merebut"
+  },
+  {
+   "id": "3943",
+   "h": "躲避",
+   "p": "duǒbì",
+   "m": "menghindar, bersembunyi"
+  },
+  {
+   "id": "3954",
+   "h": "发光",
+   "p": "fāguāng",
+   "m": "bercahaya"
+  },
+  {
+   "id": "3972",
+   "h": "妨碍",
+   "p": "fáng’ài",
+   "m": "mengganggu, menghalangi"
+  },
+  {
+   "id": "3991",
+   "h": "封闭",
+   "p": "fēngbì",
+   "m": "menutup, menyegel; tertutup"
+  },
+  {
+   "id": "3996",
+   "h": "奉献",
+   "p": "fèngxiàn",
+   "m": "mengabdikan, mempersembahkan"
+  },
+  {
+   "id": "3999",
+   "h": "浮",
+   "p": "fú",
+   "m": "mengapung"
+  },
+  {
+   "id": "4000",
+   "h": "服从",
+   "p": "fúcóng",
+   "m": "patuh, menurut"
+  },
+  {
+   "id": "4006",
+   "h": "辅助",
+   "p": "fǔzhù",
+   "m": "membantu; pembantu, tambahan"
+  },
+  {
+   "id": "4008",
+   "h": "覆盖",
+   "p": "fùgài",
+   "m": "menutupi"
+  },
+  {
+   "id": "4012",
+   "h": "赋予",
+   "p": "fùyǔ",
+   "m": "memberikan, menganugerahkan"
+  },
+  {
+   "id": "4015",
+   "h": "改造",
+   "p": "gǎizào",
+   "m": "merombak, mengubah"
+  },
+  {
+   "id": "4021",
+   "h": "干扰",
+   "p": "gānrǎo",
+   "m": "mengganggu; gangguan"
+  },
+  {
+   "id": "4041",
+   "h": "割",
+   "p": "gē",
+   "m": "memotong, menyabit"
+  },
+  {
+   "id": "4046",
+   "h": "给予",
+   "p": "jǐyǔ",
+   "m": "memberikan"
+  },
+  {
+   "id": "4048",
+   "h": "跟随",
+   "p": "gēnsuí",
+   "m": "mengikuti"
+  },
+  {
+   "id": "4049",
+   "h": "跟踪",
+   "p": "gēnzōng",
+   "m": "membuntuti, melacak"
+  },
+  {
+   "id": "4056",
+   "h": "供给",
+   "p": "gōngjǐ",
+   "m": "memasok"
+  },
+  {
+   "id": "4058",
+   "h": "公开",
+   "p": "gōngkāi",
+   "m": "terbuka; membuka untuk umum"
+  },
+  {
+   "id": "4064",
+   "h": "供应",
+   "p": "gōngyìng",
+   "m": "memasok, menyediakan"
+  },
+  {
+   "id": "4072",
+   "h": "构造",
+   "p": "gòuzào",
+   "m": "membangun; struktur"
+  },
+  {
+   "id": "4082",
+   "h": "顾",
+   "p": "gù",
+   "m": "memperhatikan, mengurus"
+  },
+  {
+   "id": "4093",
+   "h": "关联",
+   "p": "guānlián",
+   "m": "terkait, berhubungan"
+  },
+  {
+   "id": "4099",
+   "h": "归",
+   "p": "guī",
+   "m": "kembali; menjadi milik; oleh"
+  },
+  {
+   "id": "4102",
+   "h": "归还",
+   "p": "guīhuán",
+   "m": "mengembalikan"
+  },
+  {
+   "id": "4105",
+   "h": "跪",
+   "p": "guì",
+   "m": "berlutut"
+  },
+  {
+   "id": "4114",
+   "h": "过渡",
+   "p": "guòdù",
+   "m": "transisi"
+  },
+  {
+   "id": "4122",
+   "h": "害",
+   "p": "hài",
+   "m": "bahaya; mencelakai"
+  },
+  {
+   "id": "4138",
+   "h": "合并",
+   "p": "hébìng",
+   "m": "menggabungkan"
+  },
+  {
+   "id": "4139",
+   "h": "合成",
+   "p": "héchéng",
+   "m": "menyintesis, memadukan"
+  },
+  {
+   "id": "4157",
+   "h": "忽略",
+   "p": "hūlüè",
+   "m": "mengabaikan"
+  },
+  {
+   "id": "4167",
+   "h": "划",
+   "p": "huà",
+   "m": "menggores, membagi"
+  },
+  {
+   "id": "4168",
+   "h": "划分",
+   "p": "huàfēn",
+   "m": "membagi"
+  },
+  {
+   "id": "4177",
+   "h": "还原",
+   "p": "huányuán",
+   "m": "memulihkan ke keadaan semula"
+  },
+  {
+   "id": "4185",
+   "h": "回报",
+   "p": "huíbào",
+   "m": "membalas (jasa); imbalan"
+  },
+  {
+   "id": "4191",
+   "h": "会见",
+   "p": "huìjiàn",
+   "m": "bertemu (secara resmi)"
+  },
+  {
+   "id": "4194",
+   "h": "混",
+   "p": "hùn",
+   "m": "mencampur; hidup asal-asalan"
+  },
+  {
+   "id": "4195",
+   "h": "混合",
+   "p": "hùnhé",
+   "m": "mencampur"
+  }
+ ]
+}

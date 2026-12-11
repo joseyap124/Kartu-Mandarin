@@ -1,0 +1,182 @@
+{
+ "id": "hsk4-05",
+ "title": "HSK 4 · Bab 5: Rumah & Barang Sehari-hari",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1021",
+   "h": "背包",
+   "p": "bēibāo",
+   "m": "ransel"
+  },
+  {
+   "id": "1066",
+   "h": "厕所",
+   "p": "cèsuǒ",
+   "m": "toilet, WC"
+  },
+  {
+   "id": "1095",
+   "h": "窗",
+   "p": "chuāng",
+   "m": "jendela"
+  },
+  {
+   "id": "1096",
+   "h": "窗户",
+   "p": "chuānghu",
+   "m": "jendela"
+  },
+  {
+   "id": "1132",
+   "h": "戴",
+   "p": "dài",
+   "m": "memakai (topi, kacamata, aksesori)"
+  },
+  {
+   "id": "1133",
+   "h": "袋子",
+   "p": "dàizi",
+   "m": "kantong, tas"
+  },
+  {
+   "id": "1137",
+   "h": "刀",
+   "p": "dāo",
+   "m": "pisau"
+  },
+  {
+   "id": "1195",
+   "h": "房东",
+   "p": "fángdōng",
+   "m": "pemilik rumah sewaan"
+  },
+  {
+   "id": "1294",
+   "h": "盒子",
+   "p": "hézi",
+   "m": "kotak"
+  },
+  {
+   "id": "1335",
+   "h": "家具",
+   "p": "jiājù",
+   "m": "perabot, mebel"
+  },
+  {
+   "id": "1406",
+   "h": "镜子",
+   "p": "jìngzi",
+   "m": "cermin"
+  },
+  {
+   "id": "1434",
+   "h": "客厅",
+   "p": "kètīng",
+   "m": "ruang tamu"
+  },
+  {
+   "id": "1448",
+   "h": "垃圾",
+   "p": "lājī",
+   "m": "sampah"
+  },
+  {
+   "id": "1497",
+   "h": "毛巾",
+   "p": "máojīn",
+   "m": "handuk"
+  },
+  {
+   "id": "1498",
+   "h": "毛衣",
+   "p": "máoyī",
+   "m": "sweter"
+  },
+  {
+   "id": "1499",
+   "h": "帽子",
+   "p": "màozi",
+   "m": "topi"
+  },
+  {
+   "id": "1553",
+   "h": "皮鞋",
+   "p": "píxié",
+   "m": "sepatu kulit"
+  },
+  {
+   "id": "1632",
+   "h": "上门",
+   "p": "shàngmén",
+   "m": "datang ke rumah, berkunjung"
+  },
+  {
+   "id": "1701",
+   "h": "说明书",
+   "p": "shuōmíngshū",
+   "m": "buku petunjuk, manual"
+  },
+  {
+   "id": "1705",
+   "h": "塑料",
+   "p": "sùliào",
+   "m": "plastik"
+  },
+  {
+   "id": "1749",
+   "h": "桶",
+   "p": "tǒng",
+   "m": "ember"
+  },
+  {
+   "id": "1758",
+   "h": "脱",
+   "p": "tuō",
+   "m": "melepas (pakaian)"
+  },
+  {
+   "id": "1759",
+   "h": "袜子",
+   "p": "wàzi",
+   "m": "kaus kaki"
+  },
+  {
+   "id": "1761",
+   "h": "外套",
+   "p": "wàitào",
+   "m": "jaket, mantel"
+  },
+  {
+   "id": "1843",
+   "h": "烟",
+   "p": "yān",
+   "m": "asap, rokok"
+  },
+  {
+   "id": "1852",
+   "h": "眼镜",
+   "p": "yǎnjìng",
+   "m": "kacamata"
+  },
+  {
+   "id": "1860",
+   "h": "钥匙",
+   "p": "yàoshi",
+   "m": "kunci"
+  },
+  {
+   "id": "1905",
+   "h": "院子",
+   "p": "yuànzi",
+   "m": "halaman rumah"
+  },
+  {
+   "id": "1954",
+   "h": "纸巾",
+   "p": "zhǐjīn",
+   "m": "tisu"
+  }
+ ]
+}

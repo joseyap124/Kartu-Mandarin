@@ -1,0 +1,290 @@
+{
+ "id": "hsk6-24",
+ "title": "HSK 6 · Bab 24: Perasaan & Sifat (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3634",
+   "h": "悲观",
+   "p": "bēiguān",
+   "m": "pesimis"
+  },
+  {
+   "id": "3636",
+   "h": "悲伤",
+   "p": "bēishāng",
+   "m": "sedih, berduka"
+  },
+  {
+   "id": "3645",
+   "h": "本能",
+   "p": "běnnéng",
+   "m": "naluri; secara naluriah"
+  },
+  {
+   "id": "3667",
+   "h": "不耐烦",
+   "p": "bú nàifán",
+   "m": "tidak sabar"
+  },
+  {
+   "id": "3679",
+   "h": "不安",
+   "p": "bù’ān",
+   "m": "gelisah, cemas"
+  },
+  {
+   "id": "3766",
+   "h": "诚信",
+   "p": "chéngxìn",
+   "m": "jujur, dapat dipercaya; integritas"
+  },
+  {
+   "id": "3773",
+   "h": "冲动",
+   "p": "chōngdòng",
+   "m": "dorongan hati; impulsif"
+  },
+  {
+   "id": "3782",
+   "h": "愁",
+   "p": "chóu",
+   "m": "khawatir, risau"
+  },
+  {
+   "id": "3837",
+   "h": "打动",
+   "p": "dǎdòng",
+   "m": "menyentuh hati"
+  },
+  {
+   "id": "3845",
+   "h": "大吃一惊",
+   "p": "dàchī-yìjīng",
+   "m": "sangat terkejut"
+  },
+  {
+   "id": "3848",
+   "h": "大方",
+   "p": "dàfang",
+   "m": "murah hati; anggun, wajar"
+  },
+  {
+   "id": "3855",
+   "h": "呆",
+   "p": "dāi",
+   "m": "bengong, bodoh"
+  },
+  {
+   "id": "3861",
+   "h": "单纯",
+   "p": "dānchún",
+   "m": "sederhana, polos"
+  },
+  {
+   "id": "3864",
+   "h": "担忧",
+   "p": "dānyōu",
+   "m": "khawatir"
+  },
+  {
+   "id": "3917",
+   "h": "动机",
+   "p": "dòngjī",
+   "m": "motif"
+  },
+  {
+   "id": "3922",
+   "h": "逗",
+   "p": "dòu",
+   "m": "menggoda, mengajak bercanda; lucu"
+  },
+  {
+   "id": "3936",
+   "h": "多才多艺",
+   "p": "duōcái-duōyì",
+   "m": "serba bisa, berbakat banyak"
+  },
+  {
+   "id": "3950",
+   "h": "发愁",
+   "p": "fāchóu",
+   "m": "cemas, risau"
+  },
+  {
+   "id": "3990",
+   "h": "愤怒",
+   "p": "fènnù",
+   "m": "marah besar"
+  },
+  {
+   "id": "3995",
+   "h": "风雨",
+   "p": "fēngyǔ",
+   "m": "angin dan hujan; cobaan hidup"
+  },
+  {
+   "id": "3998",
+   "h": "服",
+   "p": "fú",
+   "m": "tunduk, menerima; meminum (obat)"
+  },
+  {
+   "id": "4019",
+   "h": "尴尬",
+   "p": "gāngà",
+   "m": "canggung, malu"
+  },
+  {
+   "id": "4023",
+   "h": "感激",
+   "p": "gǎnjī",
+   "m": "berterima kasih (sangat)"
+  },
+  {
+   "id": "4035",
+   "h": "高尚",
+   "p": "gāoshàng",
+   "m": "luhur, mulia"
+  },
+  {
+   "id": "4073",
+   "h": "孤独",
+   "p": "gūdú",
+   "m": "kesepian"
+  },
+  {
+   "id": "4081",
+   "h": "鼓舞",
+   "p": "gǔwǔ",
+   "m": "menyemangati; bersemangat"
+  },
+  {
+   "id": "4089",
+   "h": "关爱",
+   "p": "guān’ài",
+   "m": "menyayangi, memperhatikan"
+  },
+  {
+   "id": "4092",
+   "h": "关怀",
+   "p": "guānhuái",
+   "m": "memperhatikan, peduli"
+  },
+  {
+   "id": "4133",
+   "h": "好感",
+   "p": "hǎogǎn",
+   "m": "kesan baik, rasa suka"
+  },
+  {
+   "id": "4135",
+   "h": "好客",
+   "p": "hàokè",
+   "m": "ramah terhadap tamu"
+  },
+  {
+   "id": "4146",
+   "h": "狠",
+   "p": "hěn",
+   "m": "kejam; tegas; dengan keras"
+  },
+  {
+   "id": "4147",
+   "h": "恨",
+   "p": "hèn",
+   "m": "membenci"
+  },
+  {
+   "id": "4173",
+   "h": "怀念",
+   "p": "huáiniàn",
+   "m": "merindukan, mengenang"
+  },
+  {
+   "id": "4175",
+   "h": "欢乐",
+   "p": "huānlè",
+   "m": "gembira, riang"
+  },
+  {
+   "id": "4184",
+   "h": "灰心",
+   "p": "huīxīn",
+   "m": "putus asa, patah semangat"
+  },
+  {
+   "id": "4197",
+   "h": "活力",
+   "p": "huólì",
+   "m": "vitalitas, energi"
+  },
+  {
+   "id": "4198",
+   "h": "活跃",
+   "p": "huóyuè",
+   "m": "aktif, bersemangat; menghidupkan"
+  },
+  {
+   "id": "4210",
+   "h": "激情",
+   "p": "jīqíng",
+   "m": "gairah, semangat"
+  },
+  {
+   "id": "4218",
+   "h": "急切",
+   "p": "jíqiè",
+   "m": "tidak sabar, mendesak"
+  },
+  {
+   "id": "4224",
+   "h": "纪律",
+   "p": "jìlǜ",
+   "m": "disiplin"
+  },
+  {
+   "id": "4225",
+   "h": "寂寞",
+   "p": "jìmò",
+   "m": "kesepian"
+  },
+  {
+   "id": "4243",
+   "h": "坚定",
+   "p": "jiāndìng",
+   "m": "teguh, tegas; meneguhkan"
+  },
+  {
+   "id": "4246",
+   "h": "坚决",
+   "p": "jiānjué",
+   "m": "tegas, mantap"
+  },
+  {
+   "id": "4273",
+   "h": "焦虑",
+   "p": "jiāolǜ",
+   "m": "cemas"
+  },
+  {
+   "id": "4318",
+   "h": "精心",
+   "p": "jīngxīn",
+   "m": "cermat, teliti"
+  },
+  {
+   "id": "4319",
+   "h": "惊讶",
+   "p": "jīngyà",
+   "m": "heran, kaget"
+  },
+  {
+   "id": "4356",
+   "h": "绝望",
+   "p": "juéwàng",
+   "m": "putus asa"
+  }
+ ]
+}

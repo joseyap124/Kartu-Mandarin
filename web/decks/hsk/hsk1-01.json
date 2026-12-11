@@ -1,0 +1,62 @@
+{
+ "id": "hsk1-01",
+ "title": "HSK 1 · Bab 1: Salam & Ungkapan",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "14",
+   "h": "不客气",
+   "p": "bú kèqi",
+   "m": "sama-sama, jangan sungkan"
+  },
+  {
+   "id": "45",
+   "h": "对不起",
+   "p": "duìbuqǐ",
+   "m": "maaf"
+  },
+  {
+   "id": "120",
+   "h": "没关系",
+   "p": "méi guānxi",
+   "m": "tidak apa-apa"
+  },
+  {
+   "id": "121",
+   "h": "没事",
+   "p": "méishì",
+   "m": "tidak apa-apa, tidak ada masalah"
+  },
+  {
+   "id": "147",
+   "h": "你好",
+   "p": "nǐ hǎo",
+   "m": "halo"
+  },
+  {
+   "id": "166",
+   "h": "请问",
+   "p": "qǐngwèn",
+   "m": "permisi, numpang tanya"
+  },
+  {
+   "id": "218",
+   "h": "喂",
+   "p": "wèi",
+   "m": "halo (di telepon), hei"
+  },
+  {
+   "id": "241",
+   "h": "谢谢",
+   "p": "xièxie",
+   "m": "terima kasih"
+  },
+  {
+   "id": "272",
+   "h": "再见",
+   "p": "zàijiàn",
+   "m": "sampai jumpa"
+  }
+ ]
+}

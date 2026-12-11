@@ -1,0 +1,212 @@
+{
+ "id": "hsk6-16",
+ "title": "HSK 6 · Bab 16: Sekolah & Bahasa (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4543",
+   "h": "难点",
+   "p": "nándiǎn",
+   "m": "bagian sulit"
+  },
+  {
+   "id": "4558",
+   "h": "念书",
+   "p": "niànshū",
+   "m": "bersekolah, belajar"
+  },
+  {
+   "id": "4622",
+   "h": "启示",
+   "p": "qǐshì",
+   "m": "memberi pencerahan; pelajaran, hikmah"
+  },
+  {
+   "id": "4720",
+   "h": "入门",
+   "p": "rùmén",
+   "m": "mulai menguasai dasar; pengantar dasar"
+  },
+  {
+   "id": "4727",
+   "h": "散文",
+   "p": "sǎnwén",
+   "m": "prosa, esai"
+  },
+  {
+   "id": "4771",
+   "h": "声调",
+   "p": "shēngdiào",
+   "m": "nada (tone) bahasa"
+  },
+  {
+   "id": "4774",
+   "h": "升学",
+   "p": "shēngxué",
+   "m": "naik ke jenjang sekolah lebih tinggi"
+  },
+  {
+   "id": "4776",
+   "h": "诗词",
+   "p": "shīcí",
+   "m": "puisi klasik"
+  },
+  {
+   "id": "4778",
+   "h": "师父",
+   "p": "shīfu",
+   "m": "guru (keterampilan), suhu"
+  },
+  {
+   "id": "4779",
+   "h": "诗歌",
+   "p": "shīgē",
+   "m": "puisi"
+  },
+  {
+   "id": "4798",
+   "h": "示范",
+   "p": "shìfàn",
+   "m": "memberi contoh, memperagakan"
+  },
+  {
+   "id": "4820",
+   "h": "书籍",
+   "p": "shūjí",
+   "m": "buku-buku"
+  },
+  {
+   "id": "4821",
+   "h": "书面",
+   "p": "shūmiàn",
+   "m": "tertulis"
+  },
+  {
+   "id": "4823",
+   "h": "书写",
+   "p": "shūxiě",
+   "m": "menulis"
+  },
+  {
+   "id": "4929",
+   "h": "图表",
+   "p": "túbiǎo",
+   "m": "diagram, grafik"
+  },
+  {
+   "id": "4930",
+   "h": "徒弟",
+   "p": "túdì",
+   "m": "murid (magang)"
+  },
+  {
+   "id": "4987",
+   "h": "文具",
+   "p": "wénjù",
+   "m": "alat tulis"
+  },
+  {
+   "id": "4988",
+   "h": "文科",
+   "p": "wénkē",
+   "m": "jurusan IPS, humaniora"
+  },
+  {
+   "id": "4992",
+   "h": "文献",
+   "p": "wénxiàn",
+   "m": "literatur, dokumen"
+  },
+  {
+   "id": "4993",
+   "h": "文艺",
+   "p": "wényì",
+   "m": "sastra dan seni"
+  },
+  {
+   "id": "5002",
+   "h": "吸取",
+   "p": "xīqǔ",
+   "m": "menyerap, mengambil (pelajaran)"
+  },
+  {
+   "id": "5081",
+   "h": "修订",
+   "p": "xiūdìng",
+   "m": "merevisi"
+  },
+  {
+   "id": "5088",
+   "h": "选修",
+   "p": "xuǎnxiū",
+   "m": "mengambil mata kuliah pilihan"
+  },
+  {
+   "id": "5089",
+   "h": "学会",
+   "p": "xuéhuì",
+   "m": "perhimpunan ilmiah"
+  },
+  {
+   "id": "5090",
+   "h": "学位",
+   "p": "xuéwèi",
+   "m": "gelar akademik"
+  },
+  {
+   "id": "5091",
+   "h": "学问",
+   "p": "xuéwen",
+   "m": "ilmu pengetahuan"
+  },
+  {
+   "id": "5092",
+   "h": "学员",
+   "p": "xuéyuán",
+   "m": "peserta kursus"
+  },
+  {
+   "id": "5175",
+   "h": "音节",
+   "p": "yīnjié",
+   "m": "suku kata"
+  },
+  {
+   "id": "5194",
+   "h": "用功",
+   "p": "yònggōng",
+   "m": "rajin (belajar)"
+  },
+  {
+   "id": "5271",
+   "h": "招生",
+   "p": "zhāoshēng",
+   "m": "menerima murid baru"
+  },
+  {
+   "id": "5273",
+   "h": "招收",
+   "p": "zhāoshōu",
+   "m": "menerima (murid, pegawai)"
+  },
+  {
+   "id": "5357",
+   "h": "著作",
+   "p": "zhùzuò",
+   "m": "karya tulis"
+  },
+  {
+   "id": "5359",
+   "h": "专科",
+   "p": "zhuānkē",
+   "m": "program diploma; spesialisasi"
+  },
+  {
+   "id": "5361",
+   "h": "专题",
+   "p": "zhuāntí",
+   "m": "topik khusus"
+  }
+ ]
+}

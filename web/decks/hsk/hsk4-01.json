@@ -1,0 +1,80 @@
+{
+ "id": "hsk4-01",
+ "title": "HSK 4 · Bab 1: Salam & Ungkapan",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1001",
+   "h": "啊",
+   "p": "ā",
+   "m": "ah, oh (seruan)"
+  },
+  {
+   "id": "1019",
+   "h": "抱歉",
+   "p": "bàoqiàn",
+   "m": "minta maaf, menyesal"
+  },
+  {
+   "id": "1115",
+   "h": "打招呼",
+   "p": "dǎ zhāohu",
+   "m": "menyapa"
+  },
+  {
+   "id": "1233",
+   "h": "感谢",
+   "p": "gǎnxiè",
+   "m": "berterima kasih"
+  },
+  {
+   "id": "1247",
+   "h": "各位",
+   "p": "gèwèi",
+   "m": "hadirin sekalian"
+  },
+  {
+   "id": "1342",
+   "h": "加油",
+   "p": "jiāyóu",
+   "m": "mengisi bensin; ayo semangat"
+  },
+  {
+   "id": "1494",
+   "h": "麻烦",
+   "p": "máfan",
+   "m": "merepotkan; merepotkan orang; masalah"
+  },
+  {
+   "id": "1534",
+   "h": "嗯",
+   "p": "ǹg",
+   "m": "hmm, ya (seruan)"
+  },
+  {
+   "id": "1763",
+   "h": "晚安",
+   "p": "wǎn’ān",
+   "m": "selamat malam"
+  },
+  {
+   "id": "1820",
+   "h": "辛苦",
+   "p": "xīnkǔ",
+   "m": "susah payah, capek; terima kasih atas jerih payahnya"
+  },
+  {
+   "id": "1965",
+   "h": "祝",
+   "p": "zhù",
+   "m": "mendoakan, mengucapkan selamat"
+  },
+  {
+   "id": "1966",
+   "h": "祝贺",
+   "p": "zhùhè",
+   "m": "memberi selamat"
+  }
+ ]
+}

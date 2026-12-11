@@ -1,0 +1,248 @@
+{
+ "id": "hsk5-14",
+ "title": "HSK 5 · Bab 14: Transportasi & Perjalanan",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2006",
+   "h": "安全带",
+   "p": "ānquándài",
+   "m": "sabuk pengaman"
+  },
+  {
+   "id": "2081",
+   "h": "步行",
+   "p": "bùxíng",
+   "m": "berjalan kaki"
+  },
+  {
+   "id": "2114",
+   "h": "长途",
+   "p": "chángtú",
+   "m": "jarak jauh, antarkota"
+  },
+  {
+   "id": "2120",
+   "h": "超速",
+   "p": "chāosù",
+   "m": "melebihi batas kecepatan"
+  },
+  {
+   "id": "2124",
+   "h": "车祸",
+   "p": "chēhuò",
+   "m": "kecelakaan lalu lintas"
+  },
+  {
+   "id": "2125",
+   "h": "车库",
+   "p": "chēkù",
+   "m": "garasi"
+  },
+  {
+   "id": "2126",
+   "h": "车辆",
+   "p": "chēliàng",
+   "m": "kendaraan"
+  },
+  {
+   "id": "2127",
+   "h": "车厢",
+   "p": "chēxiāng",
+   "m": "gerbong"
+  },
+  {
+   "id": "2128",
+   "h": "车主",
+   "p": "chēzhǔ",
+   "m": "pemilik kendaraan"
+  },
+  {
+   "id": "2149",
+   "h": "乘务员",
+   "p": "chéngwùyuán",
+   "m": "pramugari, awak kendaraan"
+  },
+  {
+   "id": "2256",
+   "h": "到达",
+   "p": "dàodá",
+   "m": "tiba, sampai"
+  },
+  {
+   "id": "2299",
+   "h": "堵",
+   "p": "dǔ",
+   "m": "menghalangi, macet; (kata satuan untuk tembok)"
+  },
+  {
+   "id": "2333",
+   "h": "返回",
+   "p": "fǎnhuí",
+   "m": "kembali, pulang"
+  },
+  {
+   "id": "2345",
+   "h": "飞行",
+   "p": "fēixíng",
+   "m": "terbang"
+  },
+  {
+   "id": "2346",
+   "h": "飞行员",
+   "p": "fēixíngyuán",
+   "m": "pilot"
+  },
+  {
+   "id": "2561",
+   "h": "驾驶",
+   "p": "jiàshǐ",
+   "m": "mengemudi"
+  },
+  {
+   "id": "2562",
+   "h": "驾照",
+   "p": "jiàzhào",
+   "m": "SIM"
+  },
+  {
+   "id": "2721",
+   "h": "列车",
+   "p": "lièchē",
+   "m": "kereta api"
+  },
+  {
+   "id": "2742",
+   "h": "路线",
+   "p": "lùxiàn",
+   "m": "rute"
+  },
+  {
+   "id": "2745",
+   "h": "旅行社",
+   "p": "lǚxíngshè",
+   "m": "agen perjalanan"
+  },
+  {
+   "id": "2763",
+   "h": "迷路",
+   "p": "mílù",
+   "m": "tersesat"
+  },
+  {
+   "id": "2858",
+   "h": "汽油",
+   "p": "qìyóu",
+   "m": "bensin"
+  },
+  {
+   "id": "2863",
+   "h": "前进",
+   "p": "qiánjìn",
+   "m": "maju"
+  },
+  {
+   "id": "2866",
+   "h": "前往",
+   "p": "qiánwǎng",
+   "m": "menuju, pergi ke"
+  },
+  {
+   "id": "3010",
+   "h": "时差",
+   "p": "shíchā",
+   "m": "perbedaan waktu, jet lag"
+  },
+  {
+   "id": "3137",
+   "h": "铁路",
+   "p": "tiělù",
+   "m": "jalur kereta api"
+  },
+  {
+   "id": "3138",
+   "h": "停留",
+   "p": "tíngliú",
+   "m": "singgah, tinggal sementara"
+  },
+  {
+   "id": "3178",
+   "h": "往返",
+   "p": "wǎngfǎn",
+   "m": "pulang pergi"
+  },
+  {
+   "id": "3241",
+   "h": "线路",
+   "p": "xiànlù",
+   "m": "jalur, rute"
+  },
+  {
+   "id": "3286",
+   "h": "行程",
+   "p": "xíngchéng",
+   "m": "rencana perjalanan"
+  },
+  {
+   "id": "3289",
+   "h": "行人",
+   "p": "xíngrén",
+   "m": "pejalan kaki"
+  },
+  {
+   "id": "3293",
+   "h": "行驶",
+   "p": "xíngshǐ",
+   "m": "melaju (kendaraan)"
+  },
+  {
+   "id": "3297",
+   "h": "行走",
+   "p": "xíngzǒu",
+   "m": "berjalan"
+  },
+  {
+   "id": "3357",
+   "h": "一路",
+   "p": "yílù",
+   "m": "sepanjang jalan"
+  },
+  {
+   "id": "3358",
+   "h": "一路顺风",
+   "p": "yílù-shùnfēng",
+   "m": "selamat jalan, semoga lancar"
+  },
+  {
+   "id": "3403",
+   "h": "邮寄",
+   "p": "yóujì",
+   "m": "mengirim lewat pos"
+  },
+  {
+   "id": "3437",
+   "h": "运",
+   "p": "yùn",
+   "m": "mengangkut"
+  },
+  {
+   "id": "3440",
+   "h": "运输",
+   "p": "yùnshū",
+   "m": "mengangkut; transportasi"
+  },
+  {
+   "id": "3469",
+   "h": "站台",
+   "p": "zhàntái",
+   "m": "peron"
+  },
+  {
+   "id": "3551",
+   "h": "住宿",
+   "p": "zhùsù",
+   "m": "menginap; akomodasi"
+  }
+ ]
+}

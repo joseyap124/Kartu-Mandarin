@@ -1,0 +1,296 @@
+{
+ "id": "hsk3-17",
+ "title": "HSK 3 · Bab 17: Kata Kerja & Tindakan",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "507",
+   "h": "搬",
+   "p": "bān",
+   "m": "memindahkan, mengangkut"
+  },
+  {
+   "id": "514",
+   "h": "帮助",
+   "p": "bāngzhù",
+   "m": "membantu, menolong; bantuan"
+  },
+  {
+   "id": "539",
+   "h": "不见",
+   "p": "bújiàn",
+   "m": "hilang, tidak bertemu"
+  },
+  {
+   "id": "546",
+   "h": "参加",
+   "p": "cānjiā",
+   "m": "ikut serta, mengikuti"
+  },
+  {
+   "id": "550",
+   "h": "查",
+   "p": "chá",
+   "m": "memeriksa, mencari (informasi)"
+  },
+  {
+   "id": "578",
+   "h": "带",
+   "p": "dài",
+   "m": "membawa"
+  },
+  {
+   "id": "583",
+   "h": "得",
+   "p": "dé",
+   "m": "mendapat, memperoleh"
+  },
+  {
+   "id": "584",
+   "h": "得到",
+   "p": "dédào",
+   "m": "mendapat, memperoleh"
+  },
+  {
+   "id": "596",
+   "h": "丢",
+   "p": "diū",
+   "m": "hilang, kehilangan; membuang"
+  },
+  {
+   "id": "614",
+   "h": "发",
+   "p": "fā",
+   "m": "mengirim; mengeluarkan"
+  },
+  {
+   "id": "616",
+   "h": "发生",
+   "p": "fāshēng",
+   "m": "terjadi"
+  },
+  {
+   "id": "618",
+   "h": "发展",
+   "p": "fāzhǎn",
+   "m": "berkembang; perkembangan"
+  },
+  {
+   "id": "624",
+   "h": "放",
+   "p": "fàng",
+   "m": "menaruh, meletakkan; melepaskan"
+  },
+  {
+   "id": "628",
+   "h": "分开",
+   "p": "fēnkāi",
+   "m": "berpisah, memisahkan"
+  },
+  {
+   "id": "638",
+   "h": "感到",
+   "p": "gǎndào",
+   "m": "merasa"
+  },
+  {
+   "id": "640",
+   "h": "干",
+   "p": "gàn",
+   "m": "melakukan, mengerjakan"
+  },
+  {
+   "id": "652",
+   "h": "关",
+   "p": "guān",
+   "m": "menutup, mematikan"
+  },
+  {
+   "id": "678",
+   "h": "还",
+   "p": "huán",
+   "m": "mengembalikan"
+  },
+  {
+   "id": "680",
+   "h": "换",
+   "p": "huàn",
+   "m": "menukar, mengganti"
+  },
+  {
+   "id": "697",
+   "h": "坚持",
+   "p": "jiānchí",
+   "m": "bertahan, tetap melakukan"
+  },
+  {
+   "id": "698",
+   "h": "检查",
+   "p": "jiǎnchá",
+   "m": "memeriksa; pemeriksaan"
+  },
+  {
+   "id": "702",
+   "h": "见面",
+   "p": "jiànmiàn",
+   "m": "bertemu, berjumpa"
+  },
+  {
+   "id": "712",
+   "h": "结束",
+   "p": "jiéshù",
+   "m": "selesai, berakhir"
+  },
+  {
+   "id": "715",
+   "h": "借",
+   "p": "jiè",
+   "m": "meminjam, meminjamkan"
+  },
+  {
+   "id": "717",
+   "h": "经过",
+   "p": "jīngguò",
+   "m": "melewati; proses"
+  },
+  {
+   "id": "740",
+   "h": "哭",
+   "p": "kū",
+   "m": "menangis"
+  },
+  {
+   "id": "747",
+   "h": "离开",
+   "p": "líkāi",
+   "m": "meninggalkan, pergi dari"
+  },
+  {
+   "id": "751",
+   "h": "练",
+   "p": "liàn",
+   "m": "berlatih"
+  },
+  {
+   "id": "752",
+   "h": "练习",
+   "p": "liànxí",
+   "m": "berlatih; latihan"
+  },
+  {
+   "id": "789",
+   "h": "爬",
+   "p": "pá",
+   "m": "memanjat, merangkak"
+  },
+  {
+   "id": "801",
+   "h": "起",
+   "p": "qǐ",
+   "m": "bangun, bangkit"
+  },
+  {
+   "id": "833",
+   "h": "试",
+   "p": "shì",
+   "m": "mencoba"
+  },
+  {
+   "id": "836",
+   "h": "收",
+   "p": "shōu",
+   "m": "menerima, mengumpulkan"
+  },
+  {
+   "id": "837",
+   "h": "收到",
+   "p": "shōudào",
+   "m": "menerima"
+  },
+  {
+   "id": "838",
+   "h": "受",
+   "p": "shòu",
+   "m": "menerima, mengalami"
+  },
+  {
+   "id": "840",
+   "h": "受到",
+   "p": "shòudào",
+   "m": "menerima, mendapat (pengaruh, perlakuan)"
+  },
+  {
+   "id": "844",
+   "h": "刷",
+   "p": "shuā",
+   "m": "menyikat; menggesek (kartu)"
+  },
+  {
+   "id": "852",
+   "h": "提高",
+   "p": "tígāo",
+   "m": "meningkatkan"
+  },
+  {
+   "id": "856",
+   "h": "跳",
+   "p": "tiào",
+   "m": "melompat"
+  },
+  {
+   "id": "868",
+   "h": "完成",
+   "p": "wánchéng",
+   "m": "menyelesaikan"
+  },
+  {
+   "id": "885",
+   "h": "习惯",
+   "p": "xíguàn",
+   "m": "terbiasa; kebiasaan"
+  },
+  {
+   "id": "920",
+   "h": "要求",
+   "p": "yāoqiú",
+   "m": "meminta, menuntut; tuntutan, syarat"
+  },
+  {
+   "id": "940",
+   "h": "影响",
+   "p": "yǐngxiǎng",
+   "m": "memengaruhi; pengaruh"
+  },
+  {
+   "id": "941",
+   "h": "用",
+   "p": "yòng",
+   "m": "memakai, menggunakan"
+  },
+  {
+   "id": "953",
+   "h": "遇到",
+   "p": "yùdào",
+   "m": "menjumpai, mengalami"
+  },
+  {
+   "id": "954",
+   "h": "遇见",
+   "p": "yùjiàn",
+   "m": "bertemu (tak sengaja)"
+  },
+  {
+   "id": "966",
+   "h": "站",
+   "p": "zhàn",
+   "m": "berdiri"
+  },
+  {
+   "id": "968",
+   "h": "长",
+   "p": "zhǎng",
+   "m": "tumbuh; (akhiran: kepala, ketua)"
+  }
+ ]
+}

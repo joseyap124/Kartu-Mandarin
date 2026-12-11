@@ -1,0 +1,278 @@
+{
+ "id": "hsk6-43",
+ "title": "HSK 6 · Bab 43: Kata Sifat & Keadaan (2/3)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4248",
+   "h": "艰辛",
+   "p": "jiānxīn",
+   "m": "penuh kesusahan"
+  },
+  {
+   "id": "4249",
+   "h": "坚硬",
+   "p": "jiānyìng",
+   "m": "keras (benda)"
+  },
+  {
+   "id": "4261",
+   "h": "间接",
+   "p": "jiànjiē",
+   "m": "tidak langsung"
+  },
+  {
+   "id": "4262",
+   "h": "健全",
+   "p": "jiànquán",
+   "m": "lengkap, sempurna; menyempurnakan"
+  },
+  {
+   "id": "4284",
+   "h": "结实",
+   "p": "jiēshi",
+   "m": "kuat, kokoh; kekar"
+  },
+  {
+   "id": "4286",
+   "h": "杰出",
+   "p": "jiéchū",
+   "m": "menonjol, luar biasa"
+  },
+  {
+   "id": "4313",
+   "h": "精美",
+   "p": "jīngměi",
+   "m": "indah, halus"
+  },
+  {
+   "id": "4314",
+   "h": "精确",
+   "p": "jīngquè",
+   "m": "tepat, presisi"
+  },
+  {
+   "id": "4315",
+   "h": "惊人",
+   "p": "jīngrén",
+   "m": "mengejutkan, menakjubkan"
+  },
+  {
+   "id": "4320",
+   "h": "精致",
+   "p": "jīngzhì",
+   "m": "halus, indah (buatan)"
+  },
+  {
+   "id": "4321",
+   "h": "精准",
+   "p": "jīngzhǔn",
+   "m": "akurat, tepat"
+  },
+  {
+   "id": "4327",
+   "h": "净",
+   "p": "jìng",
+   "m": "bersih; hanya, melulu"
+  },
+  {
+   "id": "4350",
+   "h": "剧烈",
+   "p": "jùliè",
+   "m": "hebat, keras, sengit"
+  },
+  {
+   "id": "4359",
+   "h": "均匀",
+   "p": "jūnyún",
+   "m": "merata"
+  },
+  {
+   "id": "4386",
+   "h": "可行",
+   "p": "kěxíng",
+   "m": "layak dilakukan, memungkinkan"
+  },
+  {
+   "id": "4398",
+   "h": "枯燥",
+   "p": "kūzào",
+   "m": "membosankan"
+  },
+  {
+   "id": "4399",
+   "h": "酷",
+   "p": "kù",
+   "m": "keren"
+  },
+  {
+   "id": "4402",
+   "h": "夸张",
+   "p": "kuāzhāng",
+   "m": "berlebihan"
+  },
+  {
+   "id": "4404",
+   "h": "快捷",
+   "p": "kuàijié",
+   "m": "cepat, praktis"
+  },
+  {
+   "id": "4415",
+   "h": "赖",
+   "p": "lài",
+   "m": "jelek; mengandalkan; mangkir"
+  },
+  {
+   "id": "4419",
+   "h": "烂",
+   "p": "làn",
+   "m": "busuk, hancur; lunak"
+  },
+  {
+   "id": "4482",
+   "h": "落后",
+   "p": "luòhòu",
+   "m": "tertinggal; terbelakang"
+  },
+  {
+   "id": "4499",
+   "h": "美观",
+   "p": "měiguān",
+   "m": "indah dipandang"
+  },
+  {
+   "id": "4501",
+   "h": "迷人",
+   "p": "mírén",
+   "m": "memesona"
+  },
+  {
+   "id": "4502",
+   "h": "密",
+   "p": "mì",
+   "m": "rapat, padat; rahasia"
+  },
+  {
+   "id": "4505",
+   "h": "密集",
+   "p": "mìjí",
+   "m": "padat; terkonsentrasi"
+  },
+  {
+   "id": "4508",
+   "h": "勉强",
+   "p": "miǎnqiǎng",
+   "m": "memaksakan diri; terpaksa, pas-pasan"
+  },
+  {
+   "id": "4516",
+   "h": "妙",
+   "p": "miào",
+   "m": "bagus sekali, hebat"
+  },
+  {
+   "id": "4525",
+   "h": "明亮",
+   "p": "míngliàng",
+   "m": "terang"
+  },
+  {
+   "id": "4561",
+   "h": "浓厚",
+   "p": "nónghòu",
+   "m": "pekat, kental; mendalam (minat)"
+  },
+  {
+   "id": "4572",
+   "h": "庞大",
+   "p": "pángdà",
+   "m": "sangat besar, raksasa"
+  },
+  {
+   "id": "4590",
+   "h": "飘",
+   "p": "piāo",
+   "m": "melayang, berkibar"
+  },
+  {
+   "id": "4593",
+   "h": "频繁",
+   "p": "pínfán",
+   "m": "sering, berulang kali"
+  },
+  {
+   "id": "4598",
+   "h": "平凡",
+   "p": "píngfán",
+   "m": "biasa-biasa saja, sederhana"
+  },
+  {
+   "id": "4607",
+   "h": "迫切",
+   "p": "pòqiè",
+   "m": "mendesak"
+  },
+  {
+   "id": "4611",
+   "h": "朴素",
+   "p": "pǔsù",
+   "m": "sederhana, bersahaja"
+  },
+  {
+   "id": "4616",
+   "h": "齐全",
+   "p": "qíquán",
+   "m": "lengkap"
+  },
+  {
+   "id": "4629",
+   "h": "恰当",
+   "p": "qiàdàng",
+   "m": "tepat, pantas"
+  },
+  {
+   "id": "4648",
+   "h": "切实",
+   "p": "qièshí",
+   "m": "nyata, praktis"
+  },
+  {
+   "id": "4652",
+   "h": "清",
+   "p": "qīng",
+   "m": "jernih, jelas; melunasi"
+  },
+  {
+   "id": "4657",
+   "h": "清洁",
+   "p": "qīngjié",
+   "m": "bersih"
+  },
+  {
+   "id": "4662",
+   "h": "清晰",
+   "p": "qīngxī",
+   "m": "jelas, tajam (gambar, suara)"
+  },
+  {
+   "id": "4700",
+   "h": "人为",
+   "p": "rénwéi",
+   "m": "buatan manusia, disengaja"
+  },
+  {
+   "id": "4718",
+   "h": "柔软",
+   "p": "róuruǎn",
+   "m": "lembut"
+  },
+  {
+   "id": "4765",
+   "h": "神",
+   "p": "shén",
+   "m": "dewa; ajaib, hebat"
+  }
+ ]
+}

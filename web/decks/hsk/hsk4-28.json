@@ -1,0 +1,242 @@
+{
+ "id": "hsk4-28",
+ "title": "HSK 4 · Bab 28: Kata Tugas (2/3)",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1258",
+   "h": "共",
+   "p": "gòng",
+   "m": "seluruhnya, bersama"
+  },
+  {
+   "id": "1267",
+   "h": "故意",
+   "p": "gùyì",
+   "m": "sengaja"
+  },
+  {
+   "id": "1291",
+   "h": "好好",
+   "p": "hǎohǎo",
+   "m": "baik-baik, sungguh-sungguh"
+  },
+  {
+   "id": "1298",
+   "h": "忽然",
+   "p": "hūrán",
+   "m": "tiba-tiba"
+  },
+  {
+   "id": "1301",
+   "h": "互相",
+   "p": "hùxiāng",
+   "m": "saling"
+  },
+  {
+   "id": "1320",
+   "h": "基本上",
+   "p": "jīběnshàng",
+   "m": "pada dasarnya"
+  },
+  {
+   "id": "1326",
+   "h": "即使",
+   "p": "jíshǐ",
+   "m": "meskipun, sekalipun"
+  },
+  {
+   "id": "1327",
+   "h": "既",
+   "p": "jì",
+   "m": "baik… maupun; sudah"
+  },
+  {
+   "id": "1330",
+   "h": "既然",
+   "p": "jìrán",
+   "m": "karena sudah, berhubung"
+  },
+  {
+   "id": "1339",
+   "h": "加上",
+   "p": "jiāshàng",
+   "m": "ditambah lagi"
+  },
+  {
+   "id": "1356",
+   "h": "将",
+   "p": "jiāng",
+   "m": "akan; (partikel objek, formal)"
+  },
+  {
+   "id": "1358",
+   "h": "将要",
+   "p": "jiāngyào",
+   "m": "akan"
+  },
+  {
+   "id": "1388",
+   "h": "仅",
+   "p": "jǐn",
+   "m": "hanya"
+  },
+  {
+   "id": "1389",
+   "h": "尽管",
+   "p": "jǐnguǎn",
+   "m": "meskipun; jangan ragu"
+  },
+  {
+   "id": "1390",
+   "h": "仅仅",
+   "p": "jǐnjǐn",
+   "m": "hanya, cuma"
+  },
+  {
+   "id": "1404",
+   "h": "竟然",
+   "p": "jìngrán",
+   "m": "ternyata, tidak disangka"
+  },
+  {
+   "id": "1407",
+   "h": "究竟",
+   "p": "jiūjìng",
+   "m": "sebenarnya, sesungguhnya"
+  },
+  {
+   "id": "1408",
+   "h": "就是",
+   "p": "jiùshì",
+   "m": "yaitu, justru; bahkan jika"
+  },
+  {
+   "id": "1438",
+   "h": "恐怕",
+   "p": "kǒngpà",
+   "m": "khawatir; mungkin"
+  },
+  {
+   "id": "1458",
+   "h": "老是",
+   "p": "lǎoshì",
+   "m": "selalu (bernada mengeluh)"
+  },
+  {
+   "id": "1466",
+   "h": "例如",
+   "p": "lìrú",
+   "m": "misalnya"
+  },
+  {
+   "id": "1469",
+   "h": "连",
+   "p": "lián",
+   "m": "bahkan"
+  },
+  {
+   "id": "1480",
+   "h": "另",
+   "p": "lìng",
+   "m": "lain"
+  },
+  {
+   "id": "1481",
+   "h": "另外",
+   "p": "lìngwài",
+   "m": "lain; selain itu"
+  },
+  {
+   "id": "1523",
+   "h": "难道",
+   "p": "nándào",
+   "m": "masakan, apakah mungkin"
+  },
+  {
+   "id": "1531",
+   "h": "能否",
+   "p": "néng fǒu",
+   "m": "bisa atau tidak"
+  },
+  {
+   "id": "1532",
+   "h": "能够",
+   "p": "nénggòu",
+   "m": "dapat, mampu"
+  },
+  {
+   "id": "1541",
+   "h": "偶尔",
+   "p": "ǒu’ěr",
+   "m": "kadang-kadang, sesekali"
+  },
+  {
+   "id": "1567",
+   "h": "其次",
+   "p": "qícì",
+   "m": "berikutnya, kedua"
+  },
+  {
+   "id": "1568",
+   "h": "其中",
+   "p": "qízhōng",
+   "m": "di antaranya"
+  },
+  {
+   "id": "1575",
+   "h": "千万",
+   "p": "qiānwàn",
+   "m": "jangan sampai, sungguh-sungguh (harus)"
+  },
+  {
+   "id": "1600",
+   "h": "全都",
+   "p": "quándōu",
+   "m": "semuanya"
+  },
+  {
+   "id": "1606",
+   "h": "却",
+   "p": "què",
+   "m": "tetapi, malah"
+  },
+  {
+   "id": "1607",
+   "h": "确实",
+   "p": "quèshí",
+   "m": "memang, benar-benar"
+  },
+  {
+   "id": "1608",
+   "h": "然而",
+   "p": "rán’ér",
+   "m": "namun, akan tetapi"
+  },
+  {
+   "id": "1613",
+   "h": "任何",
+   "p": "rènhé",
+   "m": "apa pun, mana pun"
+  },
+  {
+   "id": "1616",
+   "h": "仍",
+   "p": "réng",
+   "m": "masih, tetap"
+  },
+  {
+   "id": "1617",
+   "h": "仍然",
+   "p": "réngrán",
+   "m": "masih, tetap"
+  },
+  {
+   "id": "1633",
+   "h": "稍",
+   "p": "shāo",
+   "m": "sedikit, agak"
+  }
+ ]
+}

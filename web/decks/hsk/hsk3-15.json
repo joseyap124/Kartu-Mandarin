@@ -1,0 +1,68 @@
+{
+ "id": "hsk3-15",
+ "title": "HSK 3 · Bab 15: Teknologi & Media",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "516",
+   "h": "报纸",
+   "p": "bàozhǐ",
+   "m": "koran"
+  },
+  {
+   "id": "593",
+   "h": "电",
+   "p": "diàn",
+   "m": "listrik"
+  },
+  {
+   "id": "613",
+   "h": "耳机",
+   "p": "ěrjī",
+   "m": "earphone, headphone"
+  },
+  {
+   "id": "653",
+   "h": "关机",
+   "p": "guānjī",
+   "m": "mematikan (perangkat)"
+  },
+  {
+   "id": "657",
+   "h": "关注",
+   "p": "guānzhù",
+   "m": "memperhatikan, mengikuti (berita, akun)"
+  },
+  {
+   "id": "710",
+   "h": "节目",
+   "p": "jiémù",
+   "m": "acara, program"
+  },
+  {
+   "id": "728",
+   "h": "开机",
+   "p": "kāijī",
+   "m": "menyalakan (perangkat)"
+  },
+  {
+   "id": "873",
+   "h": "网站",
+   "p": "wǎngzhàn",
+   "m": "situs web"
+  },
+  {
+   "id": "904",
+   "h": "新闻",
+   "p": "xīnwén",
+   "m": "berita"
+  },
+  {
+   "id": "942",
+   "h": "邮件",
+   "p": "yóujiàn",
+   "m": "surat, email"
+  }
+ ]
+}

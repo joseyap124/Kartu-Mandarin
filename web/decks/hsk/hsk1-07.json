@@ -1,0 +1,152 @@
+{
+ "id": "hsk1-07",
+ "title": "HSK 1 · Bab 7: Angka, Ukuran & Kata Satuan",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2",
+   "h": "八",
+   "p": "bā",
+   "m": "delapan"
+  },
+  {
+   "id": "6",
+   "h": "百",
+   "p": "bǎi",
+   "m": "seratus"
+  },
+  {
+   "id": "7",
+   "h": "半",
+   "p": "bàn",
+   "m": "setengah, separuh"
+  },
+  {
+   "id": "10",
+   "h": "本",
+   "p": "běn",
+   "m": "(kata satuan untuk buku)"
+  },
+  {
+   "id": "49",
+   "h": "二",
+   "p": "èr",
+   "m": "dua"
+  },
+  {
+   "id": "60",
+   "h": "个",
+   "p": "gè",
+   "m": "(kata satuan umum: buah, orang)"
+  },
+  {
+   "id": "89",
+   "h": "件",
+   "p": "jiàn",
+   "m": "(kata satuan untuk baju, urusan, barang)"
+  },
+  {
+   "id": "95",
+   "h": "九",
+   "p": "jiǔ",
+   "m": "sembilan"
+  },
+  {
+   "id": "111",
+   "h": "两",
+   "p": "liǎng",
+   "m": "dua (untuk jumlah)"
+  },
+  {
+   "id": "112",
+   "h": "零",
+   "p": "líng",
+   "m": "nol"
+  },
+  {
+   "id": "113",
+   "h": "六",
+   "p": "liù",
+   "m": "enam"
+  },
+  {
+   "id": "160",
+   "h": "七",
+   "p": "qī",
+   "m": "tujuh"
+  },
+  {
+   "id": "162",
+   "h": "千",
+   "p": "qiān",
+   "m": "seribu"
+  },
+  {
+   "id": "173",
+   "h": "三",
+   "p": "sān",
+   "m": "tiga"
+  },
+  {
+   "id": "184",
+   "h": "十",
+   "p": "shí",
+   "m": "sepuluh"
+  },
+  {
+   "id": "198",
+   "h": "四",
+   "p": "sì",
+   "m": "empat"
+  },
+  {
+   "id": "199",
+   "h": "岁",
+   "p": "suì",
+   "m": "tahun (umur)"
+  },
+  {
+   "id": "223",
+   "h": "五",
+   "p": "wǔ",
+   "m": "lima"
+  },
+  {
+   "id": "239",
+   "h": "些",
+   "p": "xiē",
+   "m": "beberapa"
+  },
+  {
+   "id": "254",
+   "h": "一",
+   "p": "yī",
+   "m": "satu"
+  },
+  {
+   "id": "258",
+   "h": "一半",
+   "p": "yíbàn",
+   "m": "setengah, separuh"
+  },
+  {
+   "id": "261",
+   "h": "一点儿",
+   "p": "yìdiǎnr",
+   "m": "sedikit"
+  },
+  {
+   "id": "262",
+   "h": "一些",
+   "p": "yìxiē",
+   "m": "beberapa, sejumlah"
+  },
+  {
+   "id": "287",
+   "h": "只",
+   "p": "zhī",
+   "m": "(kata satuan untuk hewan, salah satu dari sepasang)"
+  }
+ ]
+}

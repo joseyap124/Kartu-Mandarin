@@ -1,0 +1,182 @@
+{
+ "id": "hsk5-05",
+ "title": "HSK 5 · Bab 5: Tubuh & Kesehatan (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2926",
+   "h": "人体",
+   "p": "réntǐ",
+   "m": "tubuh manusia"
+  },
+  {
+   "id": "2956",
+   "h": "伤",
+   "p": "shāng",
+   "m": "luka; melukai"
+  },
+  {
+   "id": "2957",
+   "h": "伤害",
+   "p": "shānghài",
+   "m": "melukai, merugikan"
+  },
+  {
+   "id": "2980",
+   "h": "身材",
+   "p": "shēncái",
+   "m": "bentuk tubuh"
+  },
+  {
+   "id": "3006",
+   "h": "失眠",
+   "p": "shīmián",
+   "m": "susah tidur, insomnia"
+  },
+  {
+   "id": "3050",
+   "h": "手术",
+   "p": "shǒushù",
+   "m": "operasi (bedah); mengoperasi"
+  },
+  {
+   "id": "3053",
+   "h": "手指",
+   "p": "shǒuzhǐ",
+   "m": "jari tangan"
+  },
+  {
+   "id": "3073",
+   "h": "睡眠",
+   "p": "shuìmián",
+   "m": "tidur (istirahat)"
+  },
+  {
+   "id": "3112",
+   "h": "疼痛",
+   "p": "téngtòng",
+   "m": "sakit, nyeri"
+  },
+  {
+   "id": "3120",
+   "h": "体力",
+   "p": "tǐlì",
+   "m": "tenaga fisik"
+  },
+  {
+   "id": "3146",
+   "h": "痛苦",
+   "p": "tòngkǔ",
+   "m": "menderita, sakit"
+  },
+  {
+   "id": "3194",
+   "h": "胃",
+   "p": "wèi",
+   "m": "lambung"
+  },
+  {
+   "id": "3324",
+   "h": "牙齿",
+   "p": "yáchǐ",
+   "m": "gigi"
+  },
+  {
+   "id": "3330",
+   "h": "眼",
+   "p": "yǎn",
+   "m": "mata; (kata satuan untuk sumur, pandangan)"
+  },
+  {
+   "id": "3332",
+   "h": "眼泪",
+   "p": "yǎnlèi",
+   "m": "air mata"
+  },
+  {
+   "id": "3335",
+   "h": "腰",
+   "p": "yāo",
+   "m": "pinggang"
+  },
+  {
+   "id": "3340",
+   "h": "药品",
+   "p": "yàopǐn",
+   "m": "obat-obatan"
+  },
+  {
+   "id": "3341",
+   "h": "药物",
+   "p": "yàowù",
+   "m": "obat-obatan"
+  },
+  {
+   "id": "3348",
+   "h": "医疗",
+   "p": "yīliáo",
+   "m": "pengobatan, medis"
+  },
+  {
+   "id": "3350",
+   "h": "医学",
+   "p": "yīxué",
+   "m": "ilmu kedokteran"
+  },
+  {
+   "id": "3380",
+   "h": "营养",
+   "p": "yíngyǎng",
+   "m": "gizi, nutrisi"
+  },
+  {
+   "id": "3477",
+   "h": "着凉",
+   "p": "zháoliáng",
+   "m": "masuk angin"
+  },
+  {
+   "id": "3486",
+   "h": "诊断",
+   "p": "zhěnduàn",
+   "m": "mendiagnosis"
+  },
+  {
+   "id": "3509",
+   "h": "治",
+   "p": "zhì",
+   "m": "mengobati; mengatur"
+  },
+  {
+   "id": "3515",
+   "h": "治疗",
+   "p": "zhìliáo",
+   "m": "mengobati; pengobatan"
+  },
+  {
+   "id": "3527",
+   "h": "中药",
+   "p": "zhōngyào",
+   "m": "obat tradisional Tiongkok"
+  },
+  {
+   "id": "3528",
+   "h": "中医",
+   "p": "zhōngyī",
+   "m": "pengobatan tradisional Tiongkok"
+  },
+  {
+   "id": "3569",
+   "h": "姿势",
+   "p": "zīshì",
+   "m": "postur, sikap tubuh"
+  },
+  {
+   "id": "3594",
+   "h": "嘴巴",
+   "p": "zuǐba",
+   "m": "mulut"
+  }
+ ]
+}

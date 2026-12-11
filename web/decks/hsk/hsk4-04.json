@@ -1,0 +1,254 @@
+{
+ "id": "hsk4-04",
+ "title": "HSK 4 · Bab 4: Makanan & Minuman",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1009",
+   "h": "白酒",
+   "p": "báijiǔ",
+   "m": "baijiu, arak putih"
+  },
+  {
+   "id": "1038",
+   "h": "饼干",
+   "p": "bǐnggān",
+   "m": "biskuit"
+  },
+  {
+   "id": "1064",
+   "h": "餐厅",
+   "p": "cāntīng",
+   "m": "restoran, ruang makan"
+  },
+  {
+   "id": "1068",
+   "h": "茶叶",
+   "p": "cháyè",
+   "m": "daun teh"
+  },
+  {
+   "id": "1093",
+   "h": "厨房",
+   "p": "chúfáng",
+   "m": "dapur"
+  },
+  {
+   "id": "1094",
+   "h": "厨师",
+   "p": "chúshī",
+   "m": "koki, juru masak"
+  },
+  {
+   "id": "1221",
+   "h": "干杯",
+   "p": "gānbēi",
+   "m": "bersulang"
+  },
+  {
+   "id": "1281",
+   "h": "果汁",
+   "p": "guǒzhī",
+   "m": "jus buah"
+  },
+  {
+   "id": "1414",
+   "h": "聚餐",
+   "p": "jùcān",
+   "m": "makan bersama"
+  },
+  {
+   "id": "1421",
+   "h": "烤",
+   "p": "kǎo",
+   "m": "memanggang"
+  },
+  {
+   "id": "1442",
+   "h": "快餐",
+   "p": "kuàicān",
+   "m": "makanan cepat saji"
+  },
+  {
+   "id": "1449",
+   "h": "辣",
+   "p": "là",
+   "m": "pedas"
+  },
+  {
+   "id": "1479",
+   "h": "零食",
+   "p": "língshí",
+   "m": "camilan"
+  },
+  {
+   "id": "1495",
+   "h": "馒头",
+   "p": "mántou",
+   "m": "mantou, roti kukus"
+  },
+  {
+   "id": "1504",
+   "h": "美食",
+   "p": "měishí",
+   "m": "kuliner, makanan lezat"
+  },
+  {
+   "id": "1559",
+   "h": "葡萄",
+   "p": "pútao",
+   "m": "anggur (buah)"
+  },
+  {
+   "id": "1560",
+   "h": "葡萄酒",
+   "p": "pútaojiǔ",
+   "m": "anggur (minuman)"
+  },
+  {
+   "id": "1572",
+   "h": "汽水",
+   "p": "qìshuǐ",
+   "m": "minuman bersoda"
+  },
+  {
+   "id": "1583",
+   "h": "巧克力",
+   "p": "qiǎokèlì",
+   "m": "cokelat"
+  },
+  {
+   "id": "1647",
+   "h": "生",
+   "p": "shēng",
+   "m": "mentah, belum matang; asing"
+  },
+  {
+   "id": "1661",
+   "h": "食品",
+   "p": "shípǐn",
+   "m": "makanan (produk)"
+  },
+  {
+   "id": "1662",
+   "h": "食堂",
+   "p": "shítáng",
+   "m": "kantin"
+  },
+  {
+   "id": "1663",
+   "h": "食物",
+   "p": "shíwù",
+   "m": "makanan"
+  },
+  {
+   "id": "1688",
+   "h": "熟",
+   "p": "shú/shóu",
+   "m": "matang, masak; akrab"
+  },
+  {
+   "id": "1706",
+   "h": "酸",
+   "p": "suān",
+   "m": "asam"
+  },
+  {
+   "id": "1707",
+   "h": "酸奶",
+   "p": "suānnǎi",
+   "m": "yogurt"
+  },
+  {
+   "id": "1720",
+   "h": "汤",
+   "p": "tāng",
+   "m": "sup, kuah"
+  },
+  {
+   "id": "1764",
+   "h": "晚餐",
+   "p": "wǎncān",
+   "m": "makan malam"
+  },
+  {
+   "id": "1772",
+   "h": "味",
+   "p": "wèi",
+   "m": "rasa, bau"
+  },
+  {
+   "id": "1773",
+   "h": "味道",
+   "p": "wèidào",
+   "m": "rasa"
+  },
+  {
+   "id": "1785",
+   "h": "午餐",
+   "p": "wǔcān",
+   "m": "makan siang"
+  },
+  {
+   "id": "1789",
+   "h": "西红柿",
+   "p": "xīhóngshì",
+   "m": "tomat"
+  },
+  {
+   "id": "1794",
+   "h": "鲜",
+   "p": "xiān",
+   "m": "segar"
+  },
+  {
+   "id": "1796",
+   "h": "咸",
+   "p": "xián",
+   "m": "asin"
+  },
+  {
+   "id": "1802",
+   "h": "香",
+   "p": "xiāng",
+   "m": "harum, wangi; enak"
+  },
+  {
+   "id": "1812",
+   "h": "小吃",
+   "p": "xiǎochī",
+   "m": "jajanan"
+  },
+  {
+   "id": "1844",
+   "h": "盐",
+   "p": "yán",
+   "m": "garam"
+  },
+  {
+   "id": "1885",
+   "h": "油",
+   "p": "yóu",
+   "m": "minyak"
+  },
+  {
+   "id": "1908",
+   "h": "月饼",
+   "p": "yuèbing",
+   "m": "kue bulan"
+  },
+  {
+   "id": "1918",
+   "h": "早餐",
+   "p": "zǎocān",
+   "m": "sarapan"
+  },
+  {
+   "id": "1957",
+   "h": "中餐",
+   "p": "zhōngcān",
+   "m": "masakan Tiongkok"
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "id": "hsk5-34",
+ "title": "HSK 5 · Bab 34: Kata Kerja & Tindakan (3/6)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2465",
+   "h": "含有",
+   "p": "hányǒu",
+   "m": "mengandung"
+  },
+  {
+   "id": "2474",
+   "h": "合",
+   "p": "hé",
+   "m": "menutup, menyatukan; cocok"
+  },
+  {
+   "id": "2477",
+   "h": "合理",
+   "p": "hélǐ",
+   "m": "masuk akal, wajar"
+  },
+  {
+   "id": "2487",
+   "h": "忽视",
+   "p": "hūshì",
+   "m": "mengabaikan"
+  },
+  {
+   "id": "2492",
+   "h": "互动",
+   "p": "hùdòng",
+   "m": "berinteraksi"
+  },
+  {
+   "id": "2496",
+   "h": "划",
+   "p": "huá",
+   "m": "mendayung; menggores"
+  },
+  {
+   "id": "2508",
+   "h": "挥",
+   "p": "huī",
+   "m": "melambaikan"
+  },
+  {
+   "id": "2511",
+   "h": "回收",
+   "p": "huíshōu",
+   "m": "mendaur ulang, menarik kembali"
+  },
+  {
+   "id": "2530",
+   "h": "集合",
+   "p": "jíhé",
+   "m": "berkumpul"
+  },
+  {
+   "id": "2538",
+   "h": "挤",
+   "p": "jǐ",
+   "m": "berdesakan; memeras; sesak"
+  },
+  {
+   "id": "2545",
+   "h": "纪念",
+   "p": "jìniàn",
+   "m": "memperingati; kenang-kenangan"
+  },
+  {
+   "id": "2555",
+   "h": "加深",
+   "p": "jiāshēn",
+   "m": "memperdalam"
+  },
+  {
+   "id": "2556",
+   "h": "加速",
+   "p": "jiāsù",
+   "m": "mempercepat"
+  },
+  {
+   "id": "2566",
+   "h": "捡",
+   "p": "jiǎn",
+   "m": "memungut"
+  },
+  {
+   "id": "2567",
+   "h": "剪",
+   "p": "jiǎn",
+   "m": "menggunting"
+  },
+  {
+   "id": "2572",
+   "h": "建",
+   "p": "jiàn",
+   "m": "membangun"
+  },
+  {
+   "id": "2575",
+   "h": "建立",
+   "p": "jiànlì",
+   "m": "mendirikan, membangun"
+  },
+  {
+   "id": "2577",
+   "h": "建设",
+   "p": "jiànshè",
+   "m": "membangun; pembangunan"
+  },
+  {
+   "id": "2578",
+   "h": "建造",
+   "p": "jiànzào",
+   "m": "membangun"
+  },
+  {
+   "id": "2583",
+   "h": "奖励",
+   "p": "jiǎnglì",
+   "m": "memberi penghargaan"
+  },
+  {
+   "id": "2588",
+   "h": "交换",
+   "p": "jiāohuàn",
+   "m": "menukar, bertukar"
+  },
+  {
+   "id": "2595",
+   "h": "接触",
+   "p": "jiēchù",
+   "m": "bersentuhan, berhubungan"
+  },
+  {
+   "id": "2598",
+   "h": "接近",
+   "p": "jiējìn",
+   "m": "mendekati"
+  },
+  {
+   "id": "2599",
+   "h": "接收",
+   "p": "jiēshōu",
+   "m": "menerima"
+  },
+  {
+   "id": "2600",
+   "h": "结",
+   "p": "jié",
+   "m": "mengikat; berbuah; simpul"
+  },
+  {
+   "id": "2602",
+   "h": "结合",
+   "p": "jiéhé",
+   "m": "menggabungkan"
+  },
+  {
+   "id": "2616",
+   "h": "尽力",
+   "p": "jìnlì",
+   "m": "berusaha sekuat tenaga"
+  },
+  {
+   "id": "2629",
+   "h": "救",
+   "p": "jiù",
+   "m": "menyelamatkan, menolong"
+  },
+  {
+   "id": "2634",
+   "h": "居住",
+   "p": "jūzhù",
+   "m": "bertempat tinggal"
+  },
+  {
+   "id": "2638",
+   "h": "具备",
+   "p": "jùbèi",
+   "m": "memiliki, memenuhi (syarat)"
+  },
+  {
+   "id": "2643",
+   "h": "具有",
+   "p": "jùyǒu",
+   "m": "memiliki"
+  },
+  {
+   "id": "2650",
+   "h": "开放",
+   "p": "kāifàng",
+   "m": "membuka; terbuka"
+  },
+  {
+   "id": "2651",
+   "h": "开幕",
+   "p": "kāimù",
+   "m": "membuka acara, pembukaan"
+  },
+  {
+   "id": "2657",
+   "h": "看",
+   "p": "kān",
+   "m": "menjaga, mengawasi"
+  },
+  {
+   "id": "2660",
+   "h": "靠",
+   "p": "kào",
+   "m": "bersandar; mengandalkan; dekat"
+  },
+  {
+   "id": "2661",
+   "h": "靠近",
+   "p": "kàojìn",
+   "m": "mendekati"
+  },
+  {
+   "id": "2667",
+   "h": "克服",
+   "p": "kèfú",
+   "m": "mengatasi"
+  },
+  {
+   "id": "2673",
+   "h": "控制",
+   "p": "kòngzhì",
+   "m": "mengendalikan"
+  },
+  {
+   "id": "2681",
+   "h": "扩大",
+   "p": "kuòdà",
+   "m": "memperluas"
+  },
+  {
+   "id": "2682",
+   "h": "来源",
+   "p": "láiyuán",
+   "m": "sumber; berasal dari"
+  },
+  {
+   "id": "2695",
+   "h": "类似",
+   "p": "lèisì",
+   "m": "mirip, serupa"
+  },
+  {
+   "id": "2710",
+   "h": "利用",
+   "p": "lìyòng",
+   "m": "memanfaatkan"
+  },
+  {
+   "id": "2712",
+   "h": "连接",
+   "p": "liánjiē",
+   "m": "menghubungkan"
+  },
+  {
+   "id": "2714",
+   "h": "连续",
+   "p": "liánxù",
+   "m": "berturut-turut"
+  },
+  {
+   "id": "2725",
+   "h": "领",
+   "p": "lǐng",
+   "m": "kerah; memimpin, menerima"
+  },
+  {
+   "id": "2728",
+   "h": "领取",
+   "p": "lǐngqǔ",
+   "m": "mengambil, menerima (barang)"
+  },
+  {
+   "id": "2731",
+   "h": "令",
+   "p": "lìng",
+   "m": "membuat (merasa); perintah"
+  }
+ ]
+}

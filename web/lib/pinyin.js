@@ -4,12 +4,14 @@
 const MARKS = { a: 'āáǎà', e: 'ēéěè', i: 'īíǐì', o: 'ōóǒò', u: 'ūúǔù', ü: 'ǖǘǚǜ' };
 const PLAIN = {};
 for (const [base, row] of Object.entries(MARKS)) [...row].forEach((ch, i) => { PLAIN[ch] = [base, i + 1]; });
+// The interjections 嗯 ńg/ňg/ǹg carry the tone on the n.
+Object.assign(PLAIN, { 'ń': ['n', 2], 'ň': ['n', 3], 'ǹ': ['n', 4] });
 
 const VOWELS = 'aeiouüv' + Object.values(MARKS).join('');
 const V = `[${VOWELS}]`;
 // One syllable: optional initial, a run of vowels, an optional final that is not the start
 // of the next syllable, and an optional tone digit (0 or 5 = neutral).
-export const SYLLABLE = new RegExp(`(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsryw])?${V}+(?:ng(?!${V})|n(?!${V})|r(?!${V}))?[0-5]?`, 'giu');
+export const SYLLABLE = new RegExp(`(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsryw])?${V}+(?:ng(?!${V})|n(?!${V}))?(?:r(?!${V}))?[0-5]?|[ńňǹ]g?|\\bng?[0-5](?![a-z])`, 'giu');
 
 export function syllables(text) {
   return [...String(text ?? '').matchAll(SYLLABLE)].map((m) => ({ text: m[0], index: m.index }));
@@ -38,6 +40,7 @@ export function baseOf(syl) {
 function markSyllable(body, tone) {
   if (tone < 1 || tone > 4) return body;
   const low = body.toLowerCase();
+  if (low === 'n' || low === 'ng') return 'ńňǹ'[tone - 2] ? 'ńňǹ'[tone - 2] + body.slice(1) : body;
   let i = low.indexOf('a');
   if (i < 0) i = low.indexOf('e');
   if (i < 0 && low.includes('ou')) i = low.indexOf('o');
@@ -60,7 +63,8 @@ export function numToMark(text) {
 }
 
 function keys(text) {
-  return syllables(text).map((s) => ({ base: baseOf(s.text), tone: toneOf(s.text) }));
+  // "dian3r" (tone digit typed before the erhua r) reads the same as "dianr3".
+  return syllables(String(text ?? '').replace(/([0-5])r(?![a-zü])/gi, 'r$1')).map((s) => ({ base: baseOf(s.text), tone: toneOf(s.text) }));
 }
 
 // 不 (bu) and 一 (yi) change tone with the next syllable, so either written tone is accepted.
@@ -71,12 +75,16 @@ const SANDHI = { bu: [2, 4, 5], yi: [1, 2, 4, 5] };
  * no spaces, and a missing neutral-tone digit. With strictTones false only letters count.
  */
 export function pinyinMatches(typed, answer, { strictTones = true } = {}) {
+  // "shéi/shuí": two accepted readings; any one of them counts.
+  const alts = String(answer ?? '').split('/').filter((x) => x.trim());
+  if (alts.length > 1) return alts.some((x) => pinyinMatches(typed, x, { strictTones }));
   const a = keys(answer);
   const t = keys(typed);
   if (!a.length || a.length !== t.length) return false;
   return a.every((x, i) => {
     const y = t[i];
-    if (x.base !== y.base) return false;
+    // Erhua: "yìdiǎn" for "yìdiǎnr" is accepted too.
+    if (x.base !== y.base && !(x.base.length > 2 && x.base === `${y.base}r`)) return false;
     if (!strictTones || x.tone === y.tone) return true;
     const ok = SANDHI[x.base];
     return Boolean(ok && ok.includes(x.tone) && ok.includes(y.tone));
@@ -103,11 +111,20 @@ export function tonePieces(text, kind, pinyin = '') {
     return out;
   }
   const chars = [...s];
-  const tones = syllables(pinyin).map((x) => toneOf(x.text));
-  const hanCount = chars.filter((c) => HAN.test(c)).length;
-  if (hanCount !== tones.length) return [{ text: s, tone: 0 }];
+  const syls = syllables(String(pinyin ?? '').split('/')[0]).map((x) => {
+    const base = baseOf(x.text);
+    return { tone: toneOf(x.text), rhotic: base.length > 2 && base.endsWith('r') };
+  });
+  // 儿 after a syllable written with -r (一点儿 yìdiǎnr) is part of that syllable.
+  const out = [];
   let k = 0;
-  return chars.map((c) => ({ text: c, tone: HAN.test(c) ? tones[k++] : 0 }));
+  for (const c of chars) {
+    if (!HAN.test(c)) { out.push({ text: c, tone: 0 }); continue; }
+    if (c === '儿' && k > 0 && syls[k - 1].rhotic && !syls[k - 1].er) { syls[k - 1].er = true; out.push({ text: c, tone: syls[k - 1].tone }); continue; }
+    if (k >= syls.length) return [{ text: s, tone: 0 }];
+    out.push({ text: c, tone: syls[k++].tone });
+  }
+  return k === syls.length ? out : [{ text: s, tone: 0 }];
 }
 
 export function hanCount(text) {

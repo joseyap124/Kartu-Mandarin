@@ -1,0 +1,302 @@
+{
+ "id": "hsk6-38",
+ "title": "HSK 6 · Bab 38: Kata Kerja & Tindakan (3/6)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4203",
+   "h": "击败",
+   "p": "jībài",
+   "m": "mengalahkan"
+  },
+  {
+   "id": "4207",
+   "h": "激发",
+   "p": "jīfā",
+   "m": "membangkitkan, memicu"
+  },
+  {
+   "id": "4209",
+   "h": "激励",
+   "p": "jīlì",
+   "m": "memotivasi, mendorong"
+  },
+  {
+   "id": "4221",
+   "h": "吉祥",
+   "p": "jíxiáng",
+   "m": "membawa keberuntungan"
+  },
+  {
+   "id": "4222",
+   "h": "继承",
+   "p": "jìchéng",
+   "m": "mewarisi"
+  },
+  {
+   "id": "4228",
+   "h": "夹",
+   "p": "jiā",
+   "m": "menjepit, mengapit"
+  },
+  {
+   "id": "4232",
+   "h": "加剧",
+   "p": "jiājù",
+   "m": "memperparah"
+  },
+  {
+   "id": "4237",
+   "h": "加重",
+   "p": "jiāzhòng",
+   "m": "memperberat"
+  },
+  {
+   "id": "4242",
+   "h": "监测",
+   "p": "jiāncè",
+   "m": "memantau"
+  },
+  {
+   "id": "4244",
+   "h": "监督",
+   "p": "jiāndū",
+   "m": "mengawasi"
+  },
+  {
+   "id": "4251",
+   "h": "检测",
+   "p": "jiǎncè",
+   "m": "menguji, mendeteksi"
+  },
+  {
+   "id": "4252",
+   "h": "简化",
+   "p": "jiǎnhuà",
+   "m": "menyederhanakan"
+  },
+  {
+   "id": "4254",
+   "h": "减弱",
+   "p": "jiǎnruò",
+   "m": "melemah"
+  },
+  {
+   "id": "4256",
+   "h": "检验",
+   "p": "jiǎnyàn",
+   "m": "menguji, memeriksa"
+  },
+  {
+   "id": "4260",
+   "h": "间隔",
+   "p": "jiàngé",
+   "m": "jarak, selang; memisahkan"
+  },
+  {
+   "id": "4288",
+   "h": "结尾",
+   "p": "jiéwěi",
+   "m": "berakhir; bagian akhir"
+  },
+  {
+   "id": "4292",
+   "h": "解",
+   "p": "jiě",
+   "m": "membuka; menyelesaikan; memahami"
+  },
+  {
+   "id": "4306",
+   "h": "尽",
+   "p": "jìn",
+   "m": "menghabiskan; berusaha sepenuhnya"
+  },
+  {
+   "id": "4312",
+   "h": "进展",
+   "p": "jìnzhǎn",
+   "m": "berkembang; kemajuan"
+  },
+  {
+   "id": "4331",
+   "h": "纠正",
+   "p": "jiūzhèng",
+   "m": "membetulkan, mengoreksi"
+  },
+  {
+   "id": "4345",
+   "h": "局限",
+   "p": "júxiàn",
+   "m": "membatasi; keterbatasan"
+  },
+  {
+   "id": "4348",
+   "h": "聚集",
+   "p": "jùjí",
+   "m": "berkumpul"
+  },
+  {
+   "id": "4352",
+   "h": "捐赠",
+   "p": "juānzèng",
+   "m": "menyumbangkan"
+  },
+  {
+   "id": "4363",
+   "h": "开启",
+   "p": "kāiqǐ",
+   "m": "membuka, memulai"
+  },
+  {
+   "id": "4365",
+   "h": "开头",
+   "p": "kāitóu",
+   "m": "memulai; awal"
+  },
+  {
+   "id": "4366",
+   "h": "砍",
+   "p": "kǎn",
+   "m": "menebang, memotong"
+  },
+  {
+   "id": "4375",
+   "h": "考察",
+   "p": "kǎochá",
+   "m": "meninjau, menyelidiki"
+  },
+  {
+   "id": "4376",
+   "h": "考古",
+   "p": "kǎogǔ",
+   "m": "melakukan penggalian purbakala; arkeologi"
+  },
+  {
+   "id": "4397",
+   "h": "扣",
+   "p": "kòu",
+   "m": "mengancingkan; memotong (gaji); kancing"
+  },
+  {
+   "id": "4408",
+   "h": "困扰",
+   "p": "kùnrǎo",
+   "m": "mengganggu, meresahkan"
+  },
+  {
+   "id": "4409",
+   "h": "扩展",
+   "p": "kuòzhǎn",
+   "m": "memperluas"
+  },
+  {
+   "id": "4410",
+   "h": "落",
+   "p": "là",
+   "m": "tertinggal, ketinggalan"
+  },
+  {
+   "id": "4413",
+   "h": "来临",
+   "p": "láilín",
+   "m": "tiba, datang"
+  },
+  {
+   "id": "4416",
+   "h": "拦",
+   "p": "lán",
+   "m": "menghalangi, menghadang"
+  },
+  {
+   "id": "4435",
+   "h": "立",
+   "p": "lì",
+   "m": "berdiri; mendirikan"
+  },
+  {
+   "id": "4439",
+   "h": "历经",
+   "p": "lìjīng",
+   "m": "melewati, mengalami"
+  },
+  {
+   "id": "4441",
+   "h": "例外",
+   "p": "lìwài",
+   "m": "pengecualian; dikecualikan"
+  },
+  {
+   "id": "4455",
+   "h": "流动",
+   "p": "liúdòng",
+   "m": "mengalir, berpindah"
+  },
+  {
+   "id": "4458",
+   "h": "流入",
+   "p": "liúrù",
+   "m": "mengalir masuk"
+  },
+  {
+   "id": "4461",
+   "h": "露",
+   "p": "lòu",
+   "m": "menampakkan, memperlihatkan"
+  },
+  {
+   "id": "4463",
+   "h": "露",
+   "p": "lù",
+   "m": "menampakkan (formal: terbuka)"
+  },
+  {
+   "id": "4475",
+   "h": "轮",
+   "p": "lún",
+   "m": "roda; bergiliran; putaran (ronde)"
+  },
+  {
+   "id": "4477",
+   "h": "轮流",
+   "p": "lúnliú",
+   "m": "bergiliran"
+  },
+  {
+   "id": "4487",
+   "h": "埋",
+   "p": "mái",
+   "m": "mengubur"
+  },
+  {
+   "id": "4488",
+   "h": "迈",
+   "p": "mài",
+   "m": "melangkah"
+  },
+  {
+   "id": "4493",
+   "h": "冒",
+   "p": "mào",
+   "m": "mengeluarkan (asap, keringat); mengambil risiko"
+  },
+  {
+   "id": "4494",
+   "h": "冒险",
+   "p": "màoxiǎn",
+   "m": "berpetualang, mengambil risiko"
+  },
+  {
+   "id": "4500",
+   "h": "弥补",
+   "p": "míbǔ",
+   "m": "menutupi (kekurangan), menebus"
+  },
+  {
+   "id": "4507",
+   "h": "免",
+   "p": "miǎn",
+   "m": "membebaskan dari; menghindari"
+  }
+ ]
+}

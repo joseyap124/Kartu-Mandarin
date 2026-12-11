@@ -1,0 +1,182 @@
+{
+ "id": "hsk3-04",
+ "title": "HSK 3 · Bab 4: Rumah & Barang Sehari-hari",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "509",
+   "h": "搬家",
+   "p": "bānjiā",
+   "m": "pindah rumah"
+  },
+  {
+   "id": "536",
+   "h": "冰箱",
+   "p": "bīngxiāng",
+   "m": "kulkas, lemari es"
+  },
+  {
+   "id": "558",
+   "h": "衬衫",
+   "p": "chènshān",
+   "m": "kemeja"
+  },
+  {
+   "id": "571",
+   "h": "打扫",
+   "p": "dǎsǎo",
+   "m": "membersihkan, menyapu"
+  },
+  {
+   "id": "577",
+   "h": "大衣",
+   "p": "dàyī",
+   "m": "mantel"
+  },
+  {
+   "id": "588",
+   "h": "灯",
+   "p": "dēng",
+   "m": "lampu"
+  },
+  {
+   "id": "594",
+   "h": "电梯",
+   "p": "diàntī",
+   "m": "lift"
+  },
+  {
+   "id": "606",
+   "h": "短裤",
+   "p": "duǎnkù",
+   "m": "celana pendek"
+  },
+  {
+   "id": "623",
+   "h": "房子",
+   "p": "fángzi",
+   "m": "rumah"
+  },
+  {
+   "id": "706",
+   "h": "接",
+   "p": "jiē",
+   "m": "menjemput, menerima (telepon)"
+  },
+  {
+   "id": "739",
+   "h": "空调",
+   "p": "kōngtiáo",
+   "m": "AC, pendingin ruangan"
+  },
+  {
+   "id": "748",
+   "h": "礼物",
+   "p": "lǐwù",
+   "m": "hadiah"
+  },
+  {
+   "id": "761",
+   "h": "楼梯",
+   "p": "lóutī",
+   "m": "tangga"
+  },
+  {
+   "id": "796",
+   "h": "瓶子",
+   "p": "píngzi",
+   "m": "botol"
+  },
+  {
+   "id": "812",
+   "h": "裙子",
+   "p": "qúnzi",
+   "m": "rok"
+  },
+  {
+   "id": "820",
+   "h": "伞",
+   "p": "sǎn",
+   "m": "payung"
+  },
+  {
+   "id": "821",
+   "h": "扫",
+   "p": "sǎo",
+   "m": "menyapu"
+  },
+  {
+   "id": "822",
+   "h": "沙发",
+   "p": "shāfā",
+   "m": "sofa"
+  },
+  {
+   "id": "824",
+   "h": "上衣",
+   "p": "shàngyī",
+   "m": "baju atasan"
+  },
+  {
+   "id": "829",
+   "h": "生活",
+   "p": "shēnghuó",
+   "m": "kehidupan; hidup"
+  },
+  {
+   "id": "834",
+   "h": "室",
+   "p": "shì",
+   "m": "ruang, kamar"
+  },
+  {
+   "id": "877",
+   "h": "卫生间",
+   "p": "wèishēngjiān",
+   "m": "kamar mandi, toilet"
+  },
+  {
+   "id": "879",
+   "h": "屋子",
+   "p": "wūzi",
+   "m": "kamar, ruangan"
+  },
+  {
+   "id": "887",
+   "h": "洗衣机",
+   "p": "xǐyījī",
+   "m": "mesin cuci"
+  },
+  {
+   "id": "888",
+   "h": "洗澡",
+   "p": "xǐzǎo",
+   "m": "mandi"
+  },
+  {
+   "id": "901",
+   "h": "鞋",
+   "p": "xié",
+   "m": "sepatu"
+  },
+  {
+   "id": "917",
+   "h": "牙刷",
+   "p": "yáshuā",
+   "m": "sikat gigi"
+  },
+  {
+   "id": "945",
+   "h": "邮箱",
+   "p": "yóuxiāng",
+   "m": "kotak surat, email"
+  },
+  {
+   "id": "952",
+   "h": "雨衣",
+   "p": "yǔyī",
+   "m": "jas hujan"
+  }
+ ]
+}

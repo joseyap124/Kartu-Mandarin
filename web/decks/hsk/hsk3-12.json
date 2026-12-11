@@ -1,0 +1,146 @@
+{
+ "id": "hsk3-12",
+ "title": "HSK 3 · Bab 12: Alam, Cuaca & Hewan",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "534",
+   "h": "冰",
+   "p": "bīng",
+   "m": "es"
+  },
+  {
+   "id": "547",
+   "h": "草",
+   "p": "cǎo",
+   "m": "rumput"
+  },
+  {
+   "id": "548",
+   "h": "草地",
+   "p": "cǎodì",
+   "m": "padang rumput, halaman berumput"
+  },
+  {
+   "id": "576",
+   "h": "大熊猫",
+   "p": "dàxióngmāo",
+   "m": "panda raksasa"
+  },
+  {
+   "id": "589",
+   "h": "地",
+   "p": "dì",
+   "m": "tanah, bumi"
+  },
+  {
+   "id": "603",
+   "h": "动物",
+   "p": "dòngwù",
+   "m": "binatang, hewan"
+  },
+  {
+   "id": "604",
+   "h": "动物园",
+   "p": "dòngwùyuán",
+   "m": "kebun binatang"
+  },
+  {
+   "id": "629",
+   "h": "风",
+   "p": "fēng",
+   "m": "angin"
+  },
+  {
+   "id": "651",
+   "h": "刮",
+   "p": "guā",
+   "m": "bertiup (angin); mengerik"
+  },
+  {
+   "id": "661",
+   "h": "海",
+   "p": "hǎi",
+   "m": "laut"
+  },
+  {
+   "id": "667",
+   "h": "河",
+   "p": "hé",
+   "m": "sungai"
+  },
+  {
+   "id": "679",
+   "h": "环境",
+   "p": "huánjìng",
+   "m": "lingkungan"
+  },
+  {
+   "id": "687",
+   "h": "鸡",
+   "p": "jī",
+   "m": "ayam"
+  },
+  {
+   "id": "726",
+   "h": "开花",
+   "p": "kāihuā",
+   "m": "berbunga, mekar"
+  },
+  {
+   "id": "753",
+   "h": "凉快",
+   "p": "liángkuai",
+   "m": "sejuk"
+  },
+  {
+   "id": "764",
+   "h": "马",
+   "p": "mǎ",
+   "m": "kuda"
+  },
+  {
+   "id": "785",
+   "h": "牛",
+   "p": "niú",
+   "m": "sapi"
+  },
+  {
+   "id": "823",
+   "h": "山",
+   "p": "shān",
+   "m": "gunung"
+  },
+  {
+   "id": "842",
+   "h": "树",
+   "p": "shù",
+   "m": "pohon"
+  },
+  {
+   "id": "849",
+   "h": "太阳",
+   "p": "tàiyáng",
+   "m": "matahari"
+  },
+  {
+   "id": "918",
+   "h": "羊",
+   "p": "yáng",
+   "m": "domba, kambing"
+  },
+  {
+   "id": "919",
+   "h": "养",
+   "p": "yǎng",
+   "m": "memelihara, merawat"
+  },
+  {
+   "id": "959",
+   "h": "月亮",
+   "p": "yuèliang",
+   "m": "bulan (di langit)"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "hsk3-10",
+ "title": "HSK 3 · Bab 10: Pekerjaan & Bisnis",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "510",
+   "h": "办",
+   "p": "bàn",
+   "m": "mengurus, menangani"
+  },
+  {
+   "id": "512",
+   "h": "办公室",
+   "p": "bàngōngshì",
+   "m": "kantor, ruang kantor"
+  },
+  {
+   "id": "632",
+   "h": "服务",
+   "p": "fúwù",
+   "m": "melayani; layanan"
+  },
+  {
+   "id": "683",
+   "h": "会",
+   "p": "huì",
+   "m": "rapat, pertemuan"
+  },
+  {
+   "id": "684",
+   "h": "会议",
+   "p": "huìyì",
+   "m": "rapat, konferensi"
+  },
+  {
+   "id": "718",
+   "h": "经理",
+   "p": "jīnglǐ",
+   "m": "manajer"
+  },
+  {
+   "id": "727",
+   "h": "开会",
+   "p": "kāihuì",
+   "m": "rapat, mengadakan pertemuan"
+  },
+  {
+   "id": "808",
+   "h": "请假",
+   "p": "qǐngjià",
+   "m": "minta izin, cuti"
+  },
+  {
+   "id": "911",
+   "h": "休假",
+   "p": "xiūjià",
+   "m": "cuti, berlibur"
+  }
+ ]
+}

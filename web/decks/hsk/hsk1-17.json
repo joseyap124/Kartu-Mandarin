@@ -1,0 +1,206 @@
+{
+ "id": "hsk1-17",
+ "title": "HSK 1 · Bab 17: Kata Tugas (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4",
+   "h": "吧",
+   "p": "ba",
+   "m": "(partikel ajakan/saran: ayo, ya, kan)"
+  },
+  {
+   "id": "13",
+   "h": "不",
+   "p": "bù",
+   "m": "tidak, bukan"
+  },
+  {
+   "id": "15",
+   "h": "不要",
+   "p": "búyào",
+   "m": "jangan"
+  },
+  {
+   "id": "30",
+   "h": "的",
+   "p": "de",
+   "m": "(partikel kepemilikan: -nya, milik, yang)"
+  },
+  {
+   "id": "31",
+   "h": "第",
+   "p": "dì",
+   "m": "(awalan urutan: ke-)"
+  },
+  {
+   "id": "41",
+   "h": "都",
+   "p": "dōu",
+   "m": "semua, seluruhnya"
+  },
+  {
+   "id": "47",
+   "h": "多少",
+   "p": "duōshao",
+   "m": "berapa, berapa banyak"
+  },
+  {
+   "id": "53",
+   "h": "非常",
+   "p": "fēicháng",
+   "m": "sangat, sekali"
+  },
+  {
+   "id": "67",
+   "h": "还",
+   "p": "hái",
+   "m": "masih, lagi"
+  },
+  {
+   "id": "78",
+   "h": "和",
+   "p": "hé",
+   "m": "dan, dengan"
+  },
+  {
+   "id": "79",
+   "h": "很",
+   "p": "hěn",
+   "m": "sangat"
+  },
+  {
+   "id": "82",
+   "h": "会",
+   "p": "huì",
+   "m": "bisa, dapat (karena terampil); akan"
+  },
+  {
+   "id": "85",
+   "h": "几",
+   "p": "jǐ",
+   "m": "berapa (jumlah kecil); beberapa"
+  },
+  {
+   "id": "102",
+   "h": "可以",
+   "p": "kěyǐ",
+   "m": "boleh, bisa; lumayan"
+  },
+  {
+   "id": "108",
+   "h": "了",
+   "p": "le",
+   "m": "(partikel: sudah, telah)"
+  },
+  {
+   "id": "115",
+   "h": "吗",
+   "p": "ma",
+   "m": "(partikel tanya: apakah)"
+  },
+  {
+   "id": "122",
+   "h": "没有",
+   "p": "méiyǒu",
+   "m": "tidak ada, tidak punya; belum"
+  },
+  {
+   "id": "124",
+   "h": "们",
+   "p": "men",
+   "m": "(akhiran jamak untuk orang)"
+  },
+  {
+   "id": "131",
+   "h": "哪",
+   "p": "nǎ",
+   "m": "yang mana"
+  },
+  {
+   "id": "132",
+   "h": "哪个",
+   "p": "nǎge",
+   "m": "yang mana (satu)"
+  },
+  {
+   "id": "133",
+   "h": "哪里",
+   "p": "nǎlǐ",
+   "m": "di mana"
+  },
+  {
+   "id": "134",
+   "h": "哪儿",
+   "p": "nǎr",
+   "m": "di mana"
+  },
+  {
+   "id": "135",
+   "h": "哪些",
+   "p": "nǎxiē",
+   "m": "yang mana saja"
+  },
+  {
+   "id": "136",
+   "h": "那",
+   "p": "nà",
+   "m": "itu"
+  },
+  {
+   "id": "137",
+   "h": "那边",
+   "p": "nàbiān",
+   "m": "sebelah sana"
+  },
+  {
+   "id": "138",
+   "h": "那个",
+   "p": "nàge",
+   "m": "yang itu"
+  },
+  {
+   "id": "139",
+   "h": "那里",
+   "p": "nàlǐ",
+   "m": "di sana, situ"
+  },
+  {
+   "id": "140",
+   "h": "那儿",
+   "p": "nàr",
+   "m": "di sana, situ"
+  },
+  {
+   "id": "141",
+   "h": "那些",
+   "p": "nàxiē",
+   "m": "itu semua, hal-hal itu"
+  },
+  {
+   "id": "144",
+   "h": "呢",
+   "p": "ne",
+   "m": "(partikel tanya: bagaimana dengan…)"
+  },
+  {
+   "id": "145",
+   "h": "能",
+   "p": "néng",
+   "m": "bisa, dapat, mampu"
+  },
+  {
+   "id": "146",
+   "h": "你",
+   "p": "nǐ",
+   "m": "kamu, Anda"
+  },
+  {
+   "id": "148",
+   "h": "你们",
+   "p": "nǐmen",
+   "m": "kalian"
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "id": "hsk6-27",
+ "title": "HSK 6 · Bab 27: Hobi, Olahraga & Seni (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4565",
+   "h": "偶像",
+   "p": "ǒuxiàng",
+   "m": "idola"
+  },
+  {
+   "id": "4568",
+   "h": "排练",
+   "p": "páiliàn",
+   "m": "berlatih (pertunjukan), gladi"
+  },
+  {
+   "id": "4569",
+   "h": "排名",
+   "p": "páimíng",
+   "m": "memeringkat; peringkat"
+  },
+  {
+   "id": "4617",
+   "h": "棋子",
+   "p": "qízǐ",
+   "m": "bidak catur"
+  },
+  {
+   "id": "4665",
+   "h": "情节",
+   "p": "qíngjié",
+   "m": "alur cerita"
+  },
+  {
+   "id": "4675",
+   "h": "曲",
+   "p": "qǔ",
+   "m": "lagu, melodi"
+  },
+  {
+   "id": "4725",
+   "h": "赛事",
+   "p": "sàishì",
+   "m": "pertandingan (acara olahraga)"
+  },
+  {
+   "id": "4752",
+   "h": "上台",
+   "p": "shàngtái",
+   "m": "naik panggung; berkuasa"
+  },
+  {
+   "id": "4808",
+   "h": "收藏",
+   "p": "shōucáng",
+   "m": "mengoleksi"
+  },
+  {
+   "id": "4819",
+   "h": "书画",
+   "p": "shūhuà",
+   "m": "kaligrafi dan lukisan"
+  },
+  {
+   "id": "4858",
+   "h": "台球",
+   "p": "táiqiú",
+   "m": "biliar"
+  },
+  {
+   "id": "4881",
+   "h": "题材",
+   "p": "tícái",
+   "m": "tema, bahan cerita"
+  },
+  {
+   "id": "4884",
+   "h": "体操",
+   "p": "tǐcāo",
+   "m": "senam"
+  },
+  {
+   "id": "4896",
+   "h": "田径",
+   "p": "tiánjìng",
+   "m": "atletik"
+  },
+  {
+   "id": "4898",
+   "h": "跳水",
+   "p": "tiàoshuǐ",
+   "m": "loncat indah (ke air)"
+  },
+  {
+   "id": "4912",
+   "h": "童话",
+   "p": "tónghuà",
+   "m": "dongeng"
+  },
+  {
+   "id": "4914",
+   "h": "铜牌",
+   "p": "tóngpái",
+   "m": "medali perunggu"
+  },
+  {
+   "id": "4928",
+   "h": "图案",
+   "p": "tú’àn",
+   "m": "pola, motif"
+  },
+  {
+   "id": "4971",
+   "h": "围棋",
+   "p": "wéiqí",
+   "m": "go (permainan papan, weiqi)"
+  },
+  {
+   "id": "5005",
+   "h": "喜剧",
+   "p": "xǐjù",
+   "m": "komedi"
+  },
+  {
+   "id": "5011",
+   "h": "戏曲",
+   "p": "xìqǔ",
+   "m": "opera tradisional Tiongkok"
+  },
+  {
+   "id": "5016",
+   "h": "夏令营",
+   "p": "xiàlìngyíng",
+   "m": "perkemahan musim panas"
+  },
+  {
+   "id": "5042",
+   "h": "象棋",
+   "p": "xiàngqí",
+   "m": "catur Tiongkok"
+  },
+  {
+   "id": "5043",
+   "h": "相声",
+   "p": "xiàngsheng",
+   "m": "lawak (komedi dialog)"
+  },
+  {
+   "id": "5100",
+   "h": "亚军",
+   "p": "yàjūn",
+   "m": "juara kedua"
+  },
+  {
+   "id": "5117",
+   "h": "演奏",
+   "p": "yǎnzòu",
+   "m": "memainkan (alat musik)"
+  },
+  {
+   "id": "5168",
+   "h": "艺人",
+   "p": "yìrén",
+   "m": "artis, seniman"
+  },
+  {
+   "id": "5177",
+   "h": "银牌",
+   "p": "yínpái",
+   "m": "medali perak"
+  },
+  {
+   "id": "5230",
+   "h": "乐器",
+   "p": "yuèqì",
+   "m": "alat musik"
+  },
+  {
+   "id": "5232",
+   "h": "乐曲",
+   "p": "yuèqǔ",
+   "m": "komposisi musik"
+  },
+  {
+   "id": "5331",
+   "h": "中奖",
+   "p": "zhòngjiǎng",
+   "m": "menang undian"
+  },
+  {
+   "id": "5348",
+   "h": "主角",
+   "p": "zhǔjué",
+   "m": "tokoh utama"
+  },
+  {
+   "id": "5350",
+   "h": "主演",
+   "p": "zhǔyǎn",
+   "m": "membintangi; pemeran utama"
+  }
+ ]
+}

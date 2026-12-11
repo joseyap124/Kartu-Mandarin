@@ -1,0 +1,212 @@
+{
+ "id": "hsk6-04",
+ "title": "HSK 6 · Bab 4: Tubuh & Kesehatan (2/3)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4255",
+   "h": "减压",
+   "p": "jiǎnyā",
+   "m": "mengurangi stres"
+  },
+  {
+   "id": "4278",
+   "h": "脚印",
+   "p": "jiǎoyìn",
+   "m": "jejak kaki"
+  },
+  {
+   "id": "4311",
+   "h": "近视",
+   "p": "jìnshì",
+   "m": "rabun jauh"
+  },
+  {
+   "id": "4326",
+   "h": "颈椎",
+   "p": "jǐngzhuī",
+   "m": "tulang leher"
+  },
+  {
+   "id": "4336",
+   "h": "救命",
+   "p": "jiùmìng",
+   "m": "menyelamatkan nyawa; tolong!"
+  },
+  {
+   "id": "4340",
+   "h": "救助",
+   "p": "jiùzhù",
+   "m": "menolong, membantu"
+  },
+  {
+   "id": "4374",
+   "h": "康复",
+   "p": "kāngfù",
+   "m": "pulih, sembuh"
+  },
+  {
+   "id": "4395",
+   "h": "口腔",
+   "p": "kǒuqiāng",
+   "m": "rongga mulut"
+  },
+  {
+   "id": "4478",
+   "h": "轮椅",
+   "p": "lúnyǐ",
+   "m": "kursi roda"
+  },
+  {
+   "id": "4492",
+   "h": "盲人",
+   "p": "mángrén",
+   "m": "tunanetra"
+  },
+  {
+   "id": "4498",
+   "h": "眉毛",
+   "p": "méimao",
+   "m": "alis"
+  },
+  {
+   "id": "4510",
+   "h": "免疫",
+   "p": "miǎnyì",
+   "m": "imun; imunitas"
+  },
+  {
+   "id": "4511",
+   "h": "面部",
+   "p": "miànbù",
+   "m": "bagian wajah"
+  },
+  {
+   "id": "4547",
+   "h": "脑袋",
+   "p": "nǎodai",
+   "m": "kepala"
+  },
+  {
+   "id": "4548",
+   "h": "脑子",
+   "p": "nǎozi",
+   "m": "otak"
+  },
+  {
+   "id": "4550",
+   "h": "内科",
+   "p": "nèikē",
+   "m": "penyakit dalam"
+  },
+  {
+   "id": "4585",
+   "h": "皮",
+   "p": "pí",
+   "m": "kulit; nakal"
+  },
+  {
+   "id": "4586",
+   "h": "疲劳",
+   "p": "píláo",
+   "m": "lelah"
+  },
+  {
+   "id": "4643",
+   "h": "强壮",
+   "p": "qiángzhuàng",
+   "m": "kuat, kekar; menguatkan"
+  },
+  {
+   "id": "4664",
+   "h": "清醒",
+   "p": "qīngxǐng",
+   "m": "sadar, jernih pikiran; siuman"
+  },
+  {
+   "id": "4730",
+   "h": "嗓子",
+   "p": "sǎngzi",
+   "m": "tenggorokan; suara"
+  },
+  {
+   "id": "4744",
+   "h": "伤口",
+   "p": "shāngkǒu",
+   "m": "luka"
+  },
+  {
+   "id": "4745",
+   "h": "伤亡",
+   "p": "shāngwáng",
+   "m": "luka dan tewas; korban"
+  },
+  {
+   "id": "4746",
+   "h": "伤员",
+   "p": "shāngyuán",
+   "m": "orang yang terluka"
+  },
+  {
+   "id": "4755",
+   "h": "舌头",
+   "p": "shétou",
+   "m": "lidah"
+  },
+  {
+   "id": "4763",
+   "h": "身心",
+   "p": "shēnxīn",
+   "m": "jiwa dan raga"
+  },
+  {
+   "id": "4766",
+   "h": "神经",
+   "p": "shénjīng",
+   "m": "saraf"
+  },
+  {
+   "id": "4772",
+   "h": "生命力",
+   "p": "shēngmìnglì",
+   "m": "daya hidup, vitalitas"
+  },
+  {
+   "id": "4801",
+   "h": "视觉",
+   "p": "shìjué",
+   "m": "penglihatan (visual)"
+  },
+  {
+   "id": "4803",
+   "h": "视力",
+   "p": "shìlì",
+   "m": "daya penglihatan"
+  },
+  {
+   "id": "4812",
+   "h": "手臂",
+   "p": "shǒubì",
+   "m": "lengan"
+  },
+  {
+   "id": "4814",
+   "h": "手势",
+   "p": "shǒushì",
+   "m": "gerakan tangan, isyarat"
+  },
+  {
+   "id": "4816",
+   "h": "寿命",
+   "p": "shòumìng",
+   "m": "umur, masa hidup"
+  },
+  {
+   "id": "4830",
+   "h": "衰老",
+   "p": "shuāilǎo",
+   "m": "menua, renta"
+  }
+ ]
+}

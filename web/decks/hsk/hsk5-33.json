@@ -1,0 +1,290 @@
+{
+ "id": "hsk5-33",
+ "title": "HSK 5 · Bab 33: Kata Kerja & Tindakan (2/6)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2249",
+   "h": "挡",
+   "p": "dǎng",
+   "m": "menghalangi"
+  },
+  {
+   "id": "2253",
+   "h": "倒",
+   "p": "dǎo",
+   "m": "jatuh, roboh; ganti (kendaraan)"
+  },
+  {
+   "id": "2255",
+   "h": "导致",
+   "p": "dǎozhì",
+   "m": "menyebabkan, mengakibatkan"
+  },
+  {
+   "id": "2259",
+   "h": "登",
+   "p": "dēng",
+   "m": "naik, mendaki; memuat (berita)"
+  },
+  {
+   "id": "2261",
+   "h": "登记",
+   "p": "dēngjì",
+   "m": "mendaftar, mencatat"
+  },
+  {
+   "id": "2263",
+   "h": "等待",
+   "p": "děngdài",
+   "m": "menunggu"
+  },
+  {
+   "id": "2264",
+   "h": "等候",
+   "p": "děnghòu",
+   "m": "menunggu"
+  },
+  {
+   "id": "2269",
+   "h": "递",
+   "p": "dì",
+   "m": "menyerahkan, mengoper"
+  },
+  {
+   "id": "2287",
+   "h": "丢失",
+   "p": "diūshī",
+   "m": "hilang, kehilangan"
+  },
+  {
+   "id": "2291",
+   "h": "动人",
+   "p": "dòngrén",
+   "m": "mengharukan, menyentuh"
+  },
+  {
+   "id": "2292",
+   "h": "动手",
+   "p": "dòngshǒu",
+   "m": "mulai mengerjakan; main tangan"
+  },
+  {
+   "id": "2303",
+   "h": "断",
+   "p": "duàn",
+   "m": "putus, memutuskan"
+  },
+  {
+   "id": "2304",
+   "h": "堆",
+   "p": "duī",
+   "m": "menumpuk; tumpukan"
+  },
+  {
+   "id": "2312",
+   "h": "躲",
+   "p": "duǒ",
+   "m": "bersembunyi, menghindar"
+  },
+  {
+   "id": "2319",
+   "h": "发挥",
+   "p": "fāhuī",
+   "m": "mengerahkan, menunjukkan (kemampuan)"
+  },
+  {
+   "id": "2321",
+   "h": "发起",
+   "p": "fāqǐ",
+   "m": "memprakarsai"
+  },
+  {
+   "id": "2327",
+   "h": "翻",
+   "p": "fān",
+   "m": "membalik, menerjemahkan; memanjat (melewati)"
+  },
+  {
+   "id": "2332",
+   "h": "反复",
+   "p": "fǎnfù",
+   "m": "berulang-ulang"
+  },
+  {
+   "id": "2334",
+   "h": "反应",
+   "p": "fǎnyìng",
+   "m": "bereaksi; reaksi"
+  },
+  {
+   "id": "2335",
+   "h": "反映",
+   "p": "fǎnyìng",
+   "m": "mencerminkan, melaporkan"
+  },
+  {
+   "id": "2340",
+   "h": "防",
+   "p": "fáng",
+   "m": "mencegah, menjaga dari"
+  },
+  {
+   "id": "2342",
+   "h": "防止",
+   "p": "fángzhǐ",
+   "m": "mencegah"
+  },
+  {
+   "id": "2344",
+   "h": "访问",
+   "p": "fǎngwèn",
+   "m": "mengunjungi"
+  },
+  {
+   "id": "2348",
+   "h": "分别",
+   "p": "fēnbié",
+   "m": "berpisah; masing-masing; perbedaan"
+  },
+  {
+   "id": "2349",
+   "h": "分布",
+   "p": "fēnbù",
+   "m": "tersebar"
+  },
+  {
+   "id": "2351",
+   "h": "分类",
+   "p": "fēnlèi",
+   "m": "mengelompokkan, memilah"
+  },
+  {
+   "id": "2352",
+   "h": "分离",
+   "p": "fēnlí",
+   "m": "berpisah, memisahkan"
+  },
+  {
+   "id": "2353",
+   "h": "分配",
+   "p": "fēnpèi",
+   "m": "membagikan, mengalokasikan"
+  },
+  {
+   "id": "2356",
+   "h": "分享",
+   "p": "fēnxiǎng",
+   "m": "berbagi"
+  },
+  {
+   "id": "2366",
+   "h": "扶",
+   "p": "fú",
+   "m": "memapah, menopang"
+  },
+  {
+   "id": "2371",
+   "h": "付出",
+   "p": "fùchū",
+   "m": "mencurahkan, mengorbankan"
+  },
+  {
+   "id": "2372",
+   "h": "负担",
+   "p": "fùdān",
+   "m": "menanggung; beban"
+  },
+  {
+   "id": "2377",
+   "h": "改进",
+   "p": "gǎijìn",
+   "m": "menyempurnakan, memperbaiki"
+  },
+  {
+   "id": "2378",
+   "h": "改善",
+   "p": "gǎishàn",
+   "m": "memperbaiki, meningkatkan"
+  },
+  {
+   "id": "2380",
+   "h": "改正",
+   "p": "gǎizhèng",
+   "m": "membetulkan, mengoreksi"
+  },
+  {
+   "id": "2392",
+   "h": "搞",
+   "p": "gǎo",
+   "m": "melakukan, mengerjakan"
+  },
+  {
+   "id": "2396",
+   "h": "隔",
+   "p": "gé",
+   "m": "terpisah, berselang"
+  },
+  {
+   "id": "2405",
+   "h": "更换",
+   "p": "gēnghuàn",
+   "m": "mengganti"
+  },
+  {
+   "id": "2418",
+   "h": "贡献",
+   "p": "gòngxiàn",
+   "m": "menyumbangkan; kontribusi"
+  },
+  {
+   "id": "2419",
+   "h": "共享",
+   "p": "gòngxiǎng",
+   "m": "berbagi, berbagi pakai"
+  },
+  {
+   "id": "2421",
+   "h": "构成",
+   "p": "gòuchéng",
+   "m": "membentuk; susunan"
+  },
+  {
+   "id": "2426",
+   "h": "鼓掌",
+   "p": "gǔzhǎng",
+   "m": "bertepuk tangan"
+  },
+  {
+   "id": "2427",
+   "h": "固定",
+   "p": "gùdìng",
+   "m": "tetap; menetapkan"
+  },
+  {
+   "id": "2431",
+   "h": "关闭",
+   "p": "guānbì",
+   "m": "menutup"
+  },
+  {
+   "id": "2448",
+   "h": "滚",
+   "p": "gǔn",
+   "m": "menggelinding; pergi sana (kasar)"
+  },
+  {
+   "id": "2457",
+   "h": "过期",
+   "p": "guòqī",
+   "m": "kedaluwarsa"
+  },
+  {
+   "id": "2463",
+   "h": "含",
+   "p": "hán",
+   "m": "mengandung; mengulum"
+  }
+ ]
+}

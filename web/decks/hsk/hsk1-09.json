@@ -1,0 +1,44 @@
+{
+ "id": "hsk1-09",
+ "title": "HSK 1 · Bab 9: Transportasi & Perjalanan",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "20",
+   "h": "车",
+   "p": "chē",
+   "m": "mobil, kendaraan"
+  },
+  {
+   "id": "22",
+   "h": "出租车",
+   "p": "chūzūchē",
+   "m": "taksi"
+  },
+  {
+   "id": "54",
+   "h": "飞机",
+   "p": "fēijī",
+   "m": "pesawat terbang"
+  },
+  {
+   "id": "83",
+   "h": "火车",
+   "p": "huǒchē",
+   "m": "kereta api"
+  },
+  {
+   "id": "98",
+   "h": "开车",
+   "p": "kāichē",
+   "m": "menyetir mobil"
+  },
+  {
+   "id": "298",
+   "h": "坐",
+   "p": "zuò",
+   "m": "duduk, naik (kendaraan)"
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "hsk4-08",
+ "title": "HSK 4 · Bab 8: Tempat & Arah",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1022",
+   "h": "北部",
+   "p": "běibù",
+   "m": "bagian utara"
+  },
+  {
+   "id": "1077",
+   "h": "城",
+   "p": "chéng",
+   "m": "kota"
+  },
+  {
+   "id": "1107",
+   "h": "村",
+   "p": "cūn",
+   "m": "desa"
+  },
+  {
+   "id": "1128",
+   "h": "大厅",
+   "p": "dàtīng",
+   "m": "aula, lobi"
+  },
+  {
+   "id": "1153",
+   "h": "底",
+   "p": "dǐ",
+   "m": "dasar, bagian bawah"
+  },
+  {
+   "id": "1154",
+   "h": "底下",
+   "p": "dǐxia",
+   "m": "di bawah"
+  },
+  {
+   "id": "1156",
+   "h": "地址",
+   "p": "dìzhǐ",
+   "m": "alamat"
+  },
+  {
+   "id": "1165",
+   "h": "东部",
+   "p": "dōngbù",
+   "m": "bagian timur"
+  },
+  {
+   "id": "1175",
+   "h": "对面",
+   "p": "duìmiàn",
+   "m": "seberang, berhadapan"
+  },
+  {
+   "id": "1245",
+   "h": "各地",
+   "p": "gèdì",
+   "m": "berbagai tempat"
+  },
+  {
+   "id": "1341",
+   "h": "家乡",
+   "p": "jiāxiāng",
+   "m": "kampung halaman"
+  },
+  {
+   "id": "1371",
+   "h": "郊区",
+   "p": "jiāoqū",
+   "m": "pinggiran kota"
+  },
+  {
+   "id": "1456",
+   "h": "老家",
+   "p": "lǎojiā",
+   "m": "kampung halaman"
+  },
+  {
+   "id": "1519",
+   "h": "目的地",
+   "p": "mùdìdì",
+   "m": "tempat tujuan"
+  },
+  {
+   "id": "1522",
+   "h": "南部",
+   "p": "nánbù",
+   "m": "bagian selatan"
+  },
+  {
+   "id": "1528",
+   "h": "内",
+   "p": "nèi",
+   "m": "dalam, di dalam"
+  },
+  {
+   "id": "1537",
+   "h": "农村",
+   "p": "nóngcūn",
+   "m": "pedesaan"
+  },
+  {
+   "id": "1577",
+   "h": "前方",
+   "p": "qiánfāng",
+   "m": "di depan, arah depan"
+  },
+  {
+   "id": "1593",
+   "h": "区",
+   "p": "qū",
+   "m": "wilayah, distrik"
+  },
+  {
+   "id": "1601",
+   "h": "全球",
+   "p": "quánqiú",
+   "m": "seluruh dunia, global"
+  },
+  {
+   "id": "1623",
+   "h": "入口",
+   "p": "rùkǒu",
+   "m": "pintu masuk"
+  },
+  {
+   "id": "1650",
+   "h": "省",
+   "p": "shěng",
+   "m": "provinsi"
+  },
+  {
+   "id": "1674",
+   "h": "市区",
+   "p": "shìqū",
+   "m": "pusat kota"
+  },
+  {
+   "id": "1682",
+   "h": "首都",
+   "p": "shǒudū",
+   "m": "ibu kota"
+  },
+  {
+   "id": "1788",
+   "h": "西部",
+   "p": "xībù",
+   "m": "bagian barat"
+  },
+  {
+   "id": "1842",
+   "h": "亚洲",
+   "p": "Yàzhōu",
+   "m": "Asia"
+  },
+  {
+   "id": "1853",
+   "h": "眼前",
+   "p": "yǎnqián",
+   "m": "di depan mata"
+  },
+  {
+   "id": "1867",
+   "h": "以内",
+   "p": "yǐnèi",
+   "m": "di dalam, dalam batas"
+  },
+  {
+   "id": "1942",
+   "h": "之间",
+   "p": "zhījiān",
+   "m": "di antara"
+  },
+  {
+   "id": "1945",
+   "h": "之中",
+   "p": "zhīzhōng",
+   "m": "di antara, di tengah"
+  },
+  {
+   "id": "1963",
+   "h": "周围",
+   "p": "zhōuwéi",
+   "m": "sekeliling, sekitar"
+  }
+ ]
+}

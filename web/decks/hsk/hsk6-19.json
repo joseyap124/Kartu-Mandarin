@@ -1,0 +1,206 @@
+{
+ "id": "hsk6-19",
+ "title": "HSK 6 · Bab 19: Uang & Belanja (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3605",
+   "h": "昂贵",
+   "p": "ángguì",
+   "m": "mahal"
+  },
+  {
+   "id": "3611",
+   "h": "百货",
+   "p": "bǎihuò",
+   "m": "barang kebutuhan sehari-hari; toserba"
+  },
+  {
+   "id": "3625",
+   "h": "保修",
+   "p": "bǎoxiū",
+   "m": "garansi perbaikan"
+  },
+  {
+   "id": "3674",
+   "h": "补偿",
+   "p": "bǔcháng",
+   "m": "mengganti rugi; kompensasi"
+  },
+  {
+   "id": "3676",
+   "h": "补贴",
+   "p": "bǔtiē",
+   "m": "memberi subsidi; tunjangan"
+  },
+  {
+   "id": "3694",
+   "h": "财产",
+   "p": "cáichǎn",
+   "m": "harta, properti"
+  },
+  {
+   "id": "3695",
+   "h": "财富",
+   "p": "cáifù",
+   "m": "kekayaan"
+  },
+  {
+   "id": "3698",
+   "h": "财务",
+   "p": "cáiwù",
+   "m": "keuangan"
+  },
+  {
+   "id": "3699",
+   "h": "财物",
+   "p": "cáiwù",
+   "m": "harta benda"
+  },
+  {
+   "id": "3702",
+   "h": "采购",
+   "p": "cǎigòu",
+   "m": "membeli (pengadaan); pengadaan barang"
+  },
+  {
+   "id": "3706",
+   "h": "彩票",
+   "p": "cǎipiào",
+   "m": "lotre"
+  },
+  {
+   "id": "3739",
+   "h": "畅销",
+   "p": "chàngxiāo",
+   "m": "laris"
+  },
+  {
+   "id": "3746",
+   "h": "炒股",
+   "p": "chǎogǔ",
+   "m": "bermain saham"
+  },
+  {
+   "id": "3761",
+   "h": "成交",
+   "p": "chéngjiāo",
+   "m": "transaksi berhasil, deal"
+  },
+  {
+   "id": "3798",
+   "h": "储蓄",
+   "p": "chǔxù",
+   "m": "menabung; tabungan"
+  },
+  {
+   "id": "3858",
+   "h": "贷款",
+   "p": "dàikuǎn",
+   "m": "meminjam (uang ke bank); pinjaman"
+  },
+  {
+   "id": "3911",
+   "h": "定价",
+   "p": "dìngjià",
+   "m": "menetapkan harga; harga yang ditetapkan"
+  },
+  {
+   "id": "3955",
+   "h": "发票",
+   "p": "fāpiào",
+   "m": "faktur, kuitansi"
+  },
+  {
+   "id": "3973",
+   "h": "房价",
+   "p": "fángjià",
+   "m": "harga rumah"
+  },
+  {
+   "id": "3986",
+   "h": "分期",
+   "p": "fēnqī",
+   "m": "mencicil; bertahap"
+  },
+  {
+   "id": "4003",
+   "h": "福利",
+   "p": "fúlì",
+   "m": "kesejahteraan, tunjangan"
+  },
+  {
+   "id": "4011",
+   "h": "富裕",
+   "p": "fùyù",
+   "m": "makmur; memakmurkan"
+  },
+  {
+   "id": "4033",
+   "h": "高端",
+   "p": "gāoduān",
+   "m": "kelas atas, premium"
+  },
+  {
+   "id": "4077",
+   "h": "股票",
+   "p": "gǔpiào",
+   "m": "saham"
+  },
+  {
+   "id": "4079",
+   "h": "股市",
+   "p": "gǔshì",
+   "m": "pasar saham"
+  },
+  {
+   "id": "4109",
+   "h": "国产",
+   "p": "guóchǎn",
+   "m": "buatan dalam negeri"
+  },
+  {
+   "id": "4188",
+   "h": "汇",
+   "p": "huì",
+   "m": "mengirim (uang); berkumpul"
+  },
+  {
+   "id": "4192",
+   "h": "汇款",
+   "p": "huìkuǎn",
+   "m": "mengirim uang; kiriman uang"
+  },
+  {
+   "id": "4201",
+   "h": "货币",
+   "p": "huòbì",
+   "m": "mata uang"
+  },
+  {
+   "id": "4208",
+   "h": "基金",
+   "p": "jījīn",
+   "m": "dana (yayasan), reksa dana"
+  },
+  {
+   "id": "4300",
+   "h": "金额",
+   "p": "jīn’é",
+   "m": "jumlah uang"
+  },
+  {
+   "id": "4302",
+   "h": "金钱",
+   "p": "jīnqián",
+   "m": "uang"
+  },
+  {
+   "id": "4303",
+   "h": "金融",
+   "p": "jīnróng",
+   "m": "keuangan, finansial"
+  }
+ ]
+}

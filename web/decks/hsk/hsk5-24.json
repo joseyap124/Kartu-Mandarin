@@ -1,0 +1,170 @@
+{
+ "id": "hsk5-24",
+ "title": "HSK 5 · Bab 24: Hobi, Olahraga & Seni (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2046",
+   "h": "比分",
+   "p": "bǐfēn",
+   "m": "skor (pertandingan)"
+  },
+  {
+   "id": "2052",
+   "h": "闭幕式",
+   "p": "bìmùshì",
+   "m": "upacara penutupan"
+  },
+  {
+   "id": "2084",
+   "h": "裁判",
+   "p": "cáipàn",
+   "m": "menjadi wasit; wasit"
+  },
+  {
+   "id": "2193",
+   "h": "创作",
+   "p": "chuàngzuò",
+   "m": "berkarya; karya"
+  },
+  {
+   "id": "2216",
+   "h": "打破",
+   "p": "dǎpò",
+   "m": "memecahkan (rekor)"
+  },
+  {
+   "id": "2254",
+   "h": "导演",
+   "p": "dǎoyǎn",
+   "m": "menyutradarai; sutradara"
+  },
+  {
+   "id": "2290",
+   "h": "动画",
+   "p": "dònghuà",
+   "m": "animasi, kartun"
+  },
+  {
+   "id": "2307",
+   "h": "对手",
+   "p": "duìshǒu",
+   "m": "lawan"
+  },
+  {
+   "id": "2394",
+   "h": "歌词",
+   "p": "gēcí",
+   "m": "lirik lagu"
+  },
+  {
+   "id": "2395",
+   "h": "歌曲",
+   "p": "gēqǔ",
+   "m": "lagu"
+  },
+  {
+   "id": "2423",
+   "h": "鼓",
+   "p": "gǔ",
+   "m": "gendang; menabuh; menggembung"
+  },
+  {
+   "id": "2435",
+   "h": "冠军",
+   "p": "guànjūn",
+   "m": "juara"
+  },
+  {
+   "id": "2450",
+   "h": "国画",
+   "p": "guóhuà",
+   "m": "lukisan tradisional Tiongkok"
+  },
+  {
+   "id": "2480",
+   "h": "合影",
+   "p": "héyǐng",
+   "m": "berfoto bersama; foto bersama"
+  },
+  {
+   "id": "2499",
+   "h": "画面",
+   "p": "huàmiàn",
+   "m": "gambar, tampilan layar"
+  },
+  {
+   "id": "2542",
+   "h": "纪录",
+   "p": "jìlù",
+   "m": "rekor"
+  },
+  {
+   "id": "2543",
+   "h": "纪录片",
+   "p": "jìlùpiàn",
+   "m": "film dokumenter"
+  },
+  {
+   "id": "2621",
+   "h": "经典",
+   "p": "jīngdiǎn",
+   "m": "klasik; karya klasik"
+  },
+  {
+   "id": "2639",
+   "h": "剧场",
+   "p": "jùchǎng",
+   "m": "teater, gedung pertunjukan"
+  },
+  {
+   "id": "2646",
+   "h": "决赛",
+   "p": "juésài",
+   "m": "final; bertanding di final"
+  },
+  {
+   "id": "2652",
+   "h": "开幕式",
+   "p": "kāimùshì",
+   "m": "upacara pembukaan"
+  },
+  {
+   "id": "2729",
+   "h": "领先",
+   "p": "lǐngxiān",
+   "m": "memimpin, unggul"
+  },
+  {
+   "id": "2758",
+   "h": "美术",
+   "p": "měishù",
+   "m": "seni rupa"
+  },
+  {
+   "id": "2778",
+   "h": "明星",
+   "p": "míngxīng",
+   "m": "bintang (artis)"
+  },
+  {
+   "id": "2810",
+   "h": "拍摄",
+   "p": "pāishè",
+   "m": "memotret, merekam (video)"
+  },
+  {
+   "id": "2814",
+   "h": "跑道",
+   "p": "pǎodào",
+   "m": "lintasan lari, landasan pacu"
+  },
+  {
+   "id": "2942",
+   "h": "赛场",
+   "p": "sàichǎng",
+   "m": "arena pertandingan"
+  }
+ ]
+}

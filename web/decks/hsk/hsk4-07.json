@@ -1,0 +1,230 @@
+{
+ "id": "hsk4-07",
+ "title": "HSK 4 · Bab 7: Angka, Ukuran & Kata Satuan",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1023",
+   "h": "倍",
+   "p": "bèi",
+   "m": "kali lipat"
+  },
+  {
+   "id": "1046",
+   "h": "不够",
+   "p": "búgòu",
+   "m": "tidak cukup, kurang"
+  },
+  {
+   "id": "1050",
+   "h": "部",
+   "p": "bù",
+   "m": "bagian; (kata satuan untuk film, buku)"
+  },
+  {
+   "id": "1073",
+   "h": "场",
+   "p": "chǎng",
+   "m": "(kata satuan untuk pertandingan, pertunjukan, hujan)"
+  },
+  {
+   "id": "1074",
+   "h": "超过",
+   "p": "chāoguò",
+   "m": "melebihi, melampaui"
+  },
+  {
+   "id": "1152",
+   "h": "低于",
+   "p": "dīyú",
+   "m": "lebih rendah dari"
+  },
+  {
+   "id": "1179",
+   "h": "顿",
+   "p": "dùn",
+   "m": "(kata satuan untuk kali makan, pukulan)"
+  },
+  {
+   "id": "1181",
+   "h": "多数",
+   "p": "duōshù",
+   "m": "sebagian besar, mayoritas"
+  },
+  {
+   "id": "1203",
+   "h": "份",
+   "p": "fèn",
+   "m": "(kata satuan: porsi, eksemplar, bagian)"
+  },
+  {
+   "id": "1207",
+   "h": "幅",
+   "p": "fú",
+   "m": "(kata satuan untuk lukisan, kain)"
+  },
+  {
+   "id": "1254",
+   "h": "公里",
+   "p": "gōnglǐ",
+   "m": "kilometer"
+  },
+  {
+   "id": "1260",
+   "h": "够",
+   "p": "gòu",
+   "m": "cukup"
+  },
+  {
+   "id": "1424",
+   "h": "棵",
+   "p": "kē",
+   "m": "(kata satuan untuk pohon, tanaman)"
+  },
+  {
+   "id": "1430",
+   "h": "克",
+   "p": "kè",
+   "m": "gram"
+  },
+  {
+   "id": "1468",
+   "h": "俩",
+   "p": "liǎ",
+   "m": "dua orang, berdua"
+  },
+  {
+   "id": "1473",
+   "h": "两",
+   "p": "liǎng",
+   "m": "liang (50 gram)"
+  },
+  {
+   "id": "1475",
+   "h": "列",
+   "p": "liè",
+   "m": "menyusun daftar; (kata satuan untuk rangkaian kereta)"
+  },
+  {
+   "id": "1511",
+   "h": "秒",
+   "p": "miǎo",
+   "m": "detik"
+  },
+  {
+   "id": "1554",
+   "h": "篇",
+   "p": "piān",
+   "m": "(kata satuan untuk artikel, karangan)"
+  },
+  {
+   "id": "1555",
+   "h": "片",
+   "p": "piàn",
+   "m": "(kata satuan untuk benda tipis: lembar, iris, potong); film"
+  },
+  {
+   "id": "1564",
+   "h": "期",
+   "p": "qī",
+   "m": "(kata satuan untuk edisi, angkatan, periode)"
+  },
+  {
+   "id": "1574",
+   "h": "千克",
+   "p": "qiānkè",
+   "m": "kilogram"
+  },
+  {
+   "id": "1599",
+   "h": "全部",
+   "p": "quánbù",
+   "m": "seluruhnya, semua"
+  },
+  {
+   "id": "1611",
+   "h": "人数",
+   "p": "rénshù",
+   "m": "jumlah orang"
+  },
+  {
+   "id": "1636",
+   "h": "少量",
+   "p": "shǎoliàng",
+   "m": "sedikit, dalam jumlah kecil"
+  },
+  {
+   "id": "1637",
+   "h": "少数",
+   "p": "shǎoshù",
+   "m": "minoritas, sebagian kecil"
+  },
+  {
+   "id": "1640",
+   "h": "摄氏度",
+   "p": "shèshìdù",
+   "m": "derajat Celsius"
+  },
+  {
+   "id": "1681",
+   "h": "首",
+   "p": "shǒu",
+   "m": "(kata satuan untuk lagu, puisi)"
+  },
+  {
+   "id": "1691",
+   "h": "数",
+   "p": "shù",
+   "m": "angka, jumlah"
+  },
+  {
+   "id": "1692",
+   "h": "数量",
+   "p": "shùliàng",
+   "m": "jumlah, kuantitas"
+  },
+  {
+   "id": "1694",
+   "h": "数字",
+   "p": "shùzì",
+   "m": "angka, digital"
+  },
+  {
+   "id": "1704",
+   "h": "速度",
+   "p": "sùdù",
+   "m": "kecepatan"
+  },
+  {
+   "id": "1708",
+   "h": "算",
+   "p": "suàn",
+   "m": "menghitung; dianggap; sudahlah"
+  },
+  {
+   "id": "1714",
+   "h": "台",
+   "p": "tái",
+   "m": "(kata satuan untuk mesin, perangkat)"
+  },
+  {
+   "id": "1722",
+   "h": "趟",
+   "p": "tàng",
+   "m": "(kata satuan untuk perjalanan: kali pergi)"
+  },
+  {
+   "id": "1810",
+   "h": "项",
+   "p": "xiàng",
+   "m": "(kata satuan untuk butir, item, proyek)"
+  },
+  {
+   "id": "1836",
+   "h": "许多",
+   "p": "xǔduō",
+   "m": "banyak"
+  }
+ ]
+}

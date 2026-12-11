@@ -1,0 +1,242 @@
+{
+ "id": "hsk4-23",
+ "title": "HSK 4 · Bab 23: Kata Kerja & Tindakan (3/3)",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1646",
+   "h": "生",
+   "p": "shēng",
+   "m": "melahirkan, lahir; tumbuh"
+  },
+  {
+   "id": "1651",
+   "h": "剩",
+   "p": "shèng",
+   "m": "tersisa"
+  },
+  {
+   "id": "1654",
+   "h": "失去",
+   "p": "shīqù",
+   "m": "kehilangan"
+  },
+  {
+   "id": "1666",
+   "h": "使",
+   "p": "shǐ",
+   "m": "membuat, menyebabkan"
+  },
+  {
+   "id": "1668",
+   "h": "使用",
+   "p": "shǐyòng",
+   "m": "memakai, menggunakan"
+  },
+  {
+   "id": "1671",
+   "h": "适合",
+   "p": "shìhé",
+   "m": "cocok untuk"
+  },
+  {
+   "id": "1676",
+   "h": "适应",
+   "p": "shìyìng",
+   "m": "menyesuaikan diri, beradaptasi"
+  },
+  {
+   "id": "1679",
+   "h": "收拾",
+   "p": "shōushi",
+   "m": "membereskan, merapikan"
+  },
+  {
+   "id": "1684",
+   "h": "受不了",
+   "p": "shòubuliǎo",
+   "m": "tidak tahan"
+  },
+  {
+   "id": "1715",
+   "h": "抬",
+   "p": "tái",
+   "m": "mengangkat"
+  },
+  {
+   "id": "1716",
+   "h": "抬头",
+   "p": "táitóu",
+   "m": "mengangkat kepala, menengadah"
+  },
+  {
+   "id": "1721",
+   "h": "躺",
+   "p": "tǎng",
+   "m": "berbaring"
+  },
+  {
+   "id": "1729",
+   "h": "提供",
+   "p": "tígōng",
+   "m": "menyediakan"
+  },
+  {
+   "id": "1735",
+   "h": "填写",
+   "p": "tiánxiě",
+   "m": "mengisi (formulir)"
+  },
+  {
+   "id": "1739",
+   "h": "停",
+   "p": "tíng",
+   "m": "berhenti"
+  },
+  {
+   "id": "1742",
+   "h": "停止",
+   "p": "tíngzhǐ",
+   "m": "berhenti, menghentikan"
+  },
+  {
+   "id": "1744",
+   "h": "通过",
+   "p": "tōngguò",
+   "m": "melewati, lulus; melalui"
+  },
+  {
+   "id": "1755",
+   "h": "推",
+   "p": "tuī",
+   "m": "mendorong"
+  },
+  {
+   "id": "1756",
+   "h": "推迟",
+   "p": "tuīchí",
+   "m": "menunda"
+  },
+  {
+   "id": "1776",
+   "h": "闻",
+   "p": "wén",
+   "m": "mencium (bau)"
+  },
+  {
+   "id": "1787",
+   "h": "吸",
+   "p": "xī",
+   "m": "menghisap, menyerap"
+  },
+  {
+   "id": "1793",
+   "h": "下降",
+   "p": "xiàjiàng",
+   "m": "turun, menurun"
+  },
+  {
+   "id": "1834",
+   "h": "修",
+   "p": "xiū",
+   "m": "memperbaiki, membangun"
+  },
+  {
+   "id": "1835",
+   "h": "修理",
+   "p": "xiūlǐ",
+   "m": "memperbaiki"
+  },
+  {
+   "id": "1839",
+   "h": "压",
+   "p": "yā",
+   "m": "menekan"
+  },
+  {
+   "id": "1856",
+   "h": "养成",
+   "p": "yǎngchéng",
+   "m": "membentuk (kebiasaan)"
+  },
+  {
+   "id": "1858",
+   "h": "邀请",
+   "p": "yāoqǐng",
+   "m": "mengundang"
+  },
+  {
+   "id": "1872",
+   "h": "引起",
+   "p": "yǐnqǐ",
+   "m": "menimbulkan, menyebabkan"
+  },
+  {
+   "id": "1892",
+   "h": "有效",
+   "p": "yǒuxiào",
+   "m": "berlaku, efektif"
+  },
+  {
+   "id": "1894",
+   "h": "有着",
+   "p": "yǒuzhe",
+   "m": "memiliki"
+  },
+  {
+   "id": "1903",
+   "h": "远离",
+   "p": "yuǎnlí",
+   "m": "menjauhi"
+  },
+  {
+   "id": "1917",
+   "h": "暂停",
+   "p": "zàntíng",
+   "m": "berhenti sementara, jeda"
+  },
+  {
+   "id": "1921",
+   "h": "增加",
+   "p": "zēngjiā",
+   "m": "menambah, meningkat"
+  },
+  {
+   "id": "1922",
+   "h": "增长",
+   "p": "zēngzhǎng",
+   "m": "bertambah, tumbuh"
+  },
+  {
+   "id": "1924",
+   "h": "着",
+   "p": "zháo",
+   "m": "terbakar; (pelengkap: berhasil); tertidur"
+  },
+  {
+   "id": "1925",
+   "h": "着火",
+   "p": "zháohuǒ",
+   "m": "terbakar, kebakaran"
+  },
+  {
+   "id": "1930",
+   "h": "整理",
+   "p": "zhěnglǐ",
+   "m": "merapikan, menata"
+  },
+  {
+   "id": "1947",
+   "h": "值得",
+   "p": "zhídé",
+   "m": "layak, pantas"
+  },
+  {
+   "id": "1974",
+   "h": "装",
+   "p": "zhuāng",
+   "m": "memuat, memasang"
+  }
+ ]
+}

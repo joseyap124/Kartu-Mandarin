@@ -1,0 +1,80 @@
+{
+ "id": "hsk2-09",
+ "title": "HSK 2 · Bab 9: Sekolah & Bahasa",
+ "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "304",
+   "h": "班",
+   "p": "bān",
+   "m": "kelas (rombongan belajar), regu"
+  },
+  {
+   "id": "308",
+   "h": "本子",
+   "p": "běnzi",
+   "m": "buku catatan"
+  },
+  {
+   "id": "310",
+   "h": "笔",
+   "p": "bǐ",
+   "m": "pena, alat tulis"
+  },
+  {
+   "id": "322",
+   "h": "词",
+   "p": "cí",
+   "m": "kata"
+  },
+  {
+   "id": "342",
+   "h": "高中",
+   "p": "gāozhōng",
+   "m": "SMA"
+  },
+  {
+   "id": "367",
+   "h": "教",
+   "p": "jiāo",
+   "m": "mengajar"
+  },
+  {
+   "id": "368",
+   "h": "教室",
+   "p": "jiàoshì",
+   "m": "ruang kelas"
+  },
+  {
+   "id": "379",
+   "h": "开学",
+   "p": "kāixué",
+   "m": "mulai sekolah (awal semester)"
+  },
+  {
+   "id": "380",
+   "h": "考",
+   "p": "kǎo",
+   "m": "ujian, mengikuti ujian"
+  },
+  {
+   "id": "381",
+   "h": "考试",
+   "p": "kǎoshì",
+   "m": "ujian; mengikuti ujian"
+  },
+  {
+   "id": "435",
+   "h": "书包",
+   "p": "shūbāo",
+   "m": "tas sekolah"
+  },
+  {
+   "id": "442",
+   "h": "题",
+   "p": "tí",
+   "m": "soal (ujian)"
+  }
+ ]
+}

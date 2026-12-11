@@ -1,0 +1,128 @@
+{
+ "id": "hsk3-08",
+ "title": "HSK 3 · Bab 8: Transportasi & Perjalanan",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "533",
+   "h": "宾馆",
+   "p": "bīnguǎn",
+   "m": "hotel, penginapan"
+  },
+  {
+   "id": "562",
+   "h": "出发",
+   "p": "chūfā",
+   "m": "berangkat"
+  },
+  {
+   "id": "567",
+   "h": "船",
+   "p": "chuán",
+   "m": "kapal, perahu"
+  },
+  {
+   "id": "644",
+   "h": "高铁",
+   "p": "gāotiě",
+   "m": "kereta cepat"
+  },
+  {
+   "id": "670",
+   "h": "红绿灯",
+   "p": "hóng-lǜdēng",
+   "m": "lampu lalu lintas"
+  },
+  {
+   "id": "674",
+   "h": "护照",
+   "p": "hùzhào",
+   "m": "paspor"
+  },
+  {
+   "id": "700",
+   "h": "检票",
+   "p": "jiǎnpiào",
+   "m": "memeriksa tiket"
+  },
+  {
+   "id": "707",
+   "h": "街",
+   "p": "jiē",
+   "m": "jalan raya"
+  },
+  {
+   "id": "762",
+   "h": "路边",
+   "p": "lùbiān",
+   "m": "pinggir jalan"
+  },
+  {
+   "id": "763",
+   "h": "路口",
+   "p": "lùkǒu",
+   "m": "persimpangan jalan"
+  },
+  {
+   "id": "765",
+   "h": "马路",
+   "p": "mǎlù",
+   "m": "jalan raya"
+  },
+  {
+   "id": "797",
+   "h": "骑",
+   "p": "qí",
+   "m": "naik (sepeda, kuda), mengendarai"
+  },
+  {
+   "id": "802",
+   "h": "起飞",
+   "p": "qǐfēi",
+   "m": "lepas landas"
+  },
+  {
+   "id": "803",
+   "h": "汽车",
+   "p": "qìchē",
+   "m": "mobil"
+  },
+  {
+   "id": "847",
+   "h": "司机",
+   "p": "sījī",
+   "m": "sopir"
+  },
+  {
+   "id": "870",
+   "h": "晚点",
+   "p": "wǎndiǎn",
+   "m": "terlambat (jadwal kendaraan)"
+  },
+  {
+   "id": "893",
+   "h": "箱子",
+   "p": "xiāngzi",
+   "m": "koper, kotak"
+  },
+  {
+   "id": "909",
+   "h": "行李",
+   "p": "xíngli",
+   "m": "barang bawaan, bagasi"
+  },
+  {
+   "id": "943",
+   "h": "游客",
+   "p": "yóukè",
+   "m": "wisatawan, turis"
+  },
+  {
+   "id": "991",
+   "h": "自行车",
+   "p": "zìxíngchē",
+   "m": "sepeda"
+  }
+ ]
+}

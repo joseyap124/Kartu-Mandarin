@@ -1,0 +1,230 @@
+{
+ "id": "hsk6-21",
+ "title": "HSK 6 · Bab 21: Alam, Cuaca & Hewan (1/3)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3601",
+   "h": "岸",
+   "p": "àn",
+   "m": "tepi (sungai, laut), pantai"
+  },
+  {
+   "id": "3663",
+   "h": "播种",
+   "p": "bōzhǒng",
+   "m": "menabur benih"
+  },
+  {
+   "id": "3703",
+   "h": "彩虹",
+   "p": "cǎihóng",
+   "m": "pelangi"
+  },
+  {
+   "id": "3710",
+   "h": "草原",
+   "p": "cǎoyuán",
+   "m": "padang rumput"
+  },
+  {
+   "id": "3729",
+   "h": "常温",
+   "p": "chángwēn",
+   "m": "suhu ruang"
+  },
+  {
+   "id": "3744",
+   "h": "潮湿",
+   "p": "cháoshī",
+   "m": "lembap"
+  },
+  {
+   "id": "3841",
+   "h": "打雷",
+   "p": "dǎléi",
+   "m": "bergemuruh (petir)"
+  },
+  {
+   "id": "3846",
+   "h": "大地",
+   "p": "dàdì",
+   "m": "bumi, daratan"
+  },
+  {
+   "id": "3876",
+   "h": "岛",
+   "p": "dǎo",
+   "m": "pulau"
+  },
+  {
+   "id": "3888",
+   "h": "低碳",
+   "p": "dītàn",
+   "m": "rendah karbon"
+  },
+  {
+   "id": "3893",
+   "h": "地形",
+   "p": "dìxíng",
+   "m": "bentuk muka bumi, topografi"
+  },
+  {
+   "id": "3895",
+   "h": "地质",
+   "p": "dìzhì",
+   "m": "geologi"
+  },
+  {
+   "id": "3948",
+   "h": "二氧化碳",
+   "p": "èryǎnghuàtàn",
+   "m": "karbon dioksida"
+  },
+  {
+   "id": "3965",
+   "h": "繁殖",
+   "p": "fánzhí",
+   "m": "berkembang biak"
+  },
+  {
+   "id": "3979",
+   "h": "肥",
+   "p": "féi",
+   "m": "gemuk (hewan); subur; longgar; pupuk"
+  },
+  {
+   "id": "3981",
+   "h": "肥沃",
+   "p": "féiwò",
+   "m": "subur (tanah)"
+  },
+  {
+   "id": "3993",
+   "h": "风力",
+   "p": "fēnglì",
+   "m": "kekuatan angin"
+  },
+  {
+   "id": "3994",
+   "h": "丰收",
+   "p": "fēngshōu",
+   "m": "panen raya"
+  },
+  {
+   "id": "4020",
+   "h": "干旱",
+   "p": "gānhàn",
+   "m": "kering, kemarau"
+  },
+  {
+   "id": "4022",
+   "h": "干燥",
+   "p": "gānzào",
+   "m": "kering"
+  },
+  {
+   "id": "4038",
+   "h": "高原",
+   "p": "gāoyuán",
+   "m": "dataran tinggi"
+  },
+  {
+   "id": "4071",
+   "h": "沟",
+   "p": "gōu",
+   "m": "parit, selokan"
+  },
+  {
+   "id": "4118",
+   "h": "海岸",
+   "p": "hǎi’àn",
+   "m": "pantai"
+  },
+  {
+   "id": "4120",
+   "h": "海面",
+   "p": "hǎimiàn",
+   "m": "permukaan laut"
+  },
+  {
+   "id": "4126",
+   "h": "旱灾",
+   "p": "hànzāi",
+   "m": "bencana kekeringan"
+  },
+  {
+   "id": "4151",
+   "h": "洪水",
+   "p": "hóngshuǐ",
+   "m": "banjir"
+  },
+  {
+   "id": "4162",
+   "h": "花朵",
+   "p": "huāduǒ",
+   "m": "bunga (kuntum)"
+  },
+  {
+   "id": "4169",
+   "h": "化石",
+   "p": "huàshí",
+   "m": "fosil"
+  },
+  {
+   "id": "4281",
+   "h": "结",
+   "p": "jiē",
+   "m": "berbuah"
+  },
+  {
+   "id": "4282",
+   "h": "结果",
+   "p": "jiēguǒ",
+   "m": "berbuah"
+  },
+  {
+   "id": "4287",
+   "h": "节能",
+   "p": "jiénéng",
+   "m": "hemat energi"
+  },
+  {
+   "id": "4304",
+   "h": "金属",
+   "p": "jīnshǔ",
+   "m": "logam"
+  },
+  {
+   "id": "4305",
+   "h": "金子",
+   "p": "jīnzi",
+   "m": "emas"
+  },
+  {
+   "id": "4309",
+   "h": "进化",
+   "p": "jìnhuà",
+   "m": "berevolusi"
+  },
+  {
+   "id": "4339",
+   "h": "救灾",
+   "p": "jiùzāi",
+   "m": "menanggulangi bencana"
+  },
+  {
+   "id": "4343",
+   "h": "菊花",
+   "p": "júhuā",
+   "m": "bunga krisan"
+  },
+  {
+   "id": "4418",
+   "h": "兰花",
+   "p": "lánhuā",
+   "m": "anggrek"
+  }
+ ]
+}

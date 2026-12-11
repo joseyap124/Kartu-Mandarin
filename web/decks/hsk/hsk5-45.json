@@ -1,0 +1,224 @@
+{
+ "id": "hsk5-45",
+ "title": "HSK 5 · Bab 45: Kata Tugas (3/3)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3082",
+   "h": "似乎",
+   "p": "sìhū",
+   "m": "seakan-akan, tampaknya"
+  },
+  {
+   "id": "3089",
+   "h": "随后",
+   "p": "suíhòu",
+   "m": "segera setelah itu"
+  },
+  {
+   "id": "3090",
+   "h": "随时",
+   "p": "suíshí",
+   "m": "kapan saja"
+  },
+  {
+   "id": "3091",
+   "h": "随手",
+   "p": "suíshǒu",
+   "m": "sekalian, sambil lalu"
+  },
+  {
+   "id": "3139",
+   "h": "通常",
+   "p": "tōngcháng",
+   "m": "biasa; biasanya"
+  },
+  {
+   "id": "3141",
+   "h": "同",
+   "p": "tóng",
+   "m": "sama; bersama; dengan, dan"
+  },
+  {
+   "id": "3149",
+   "h": "头",
+   "p": "tou",
+   "m": "(akhiran kata benda)"
+  },
+  {
+   "id": "3177",
+   "h": "万一",
+   "p": "wànyī",
+   "m": "kalau-kalau, seandainya"
+  },
+  {
+   "id": "3184",
+   "h": "为",
+   "p": "wéi",
+   "m": "oleh (bentuk pasif formal)"
+  },
+  {
+   "id": "3191",
+   "h": "唯一",
+   "p": "wéiyī",
+   "m": "satu-satunya"
+  },
+  {
+   "id": "3206",
+   "h": "无关",
+   "p": "wúguān",
+   "m": "tidak berhubungan"
+  },
+  {
+   "id": "3271",
+   "h": "小于",
+   "p": "xiǎoyú",
+   "m": "lebih kecil dari"
+  },
+  {
+   "id": "3338",
+   "h": "要不",
+   "p": "yàobù",
+   "m": "kalau tidak; bagaimana kalau"
+  },
+  {
+   "id": "3339",
+   "h": "要不是",
+   "p": "yàobúshì",
+   "m": "kalau bukan karena"
+  },
+  {
+   "id": "3346",
+   "h": "依据",
+   "p": "yījù",
+   "m": "dasar; berdasarkan"
+  },
+  {
+   "id": "3349",
+   "h": "依然",
+   "p": "yīrán",
+   "m": "masih, tetap"
+  },
+  {
+   "id": "3354",
+   "h": "一旦",
+   "p": "yídàn",
+   "m": "begitu, sekali (terjadi)"
+  },
+  {
+   "id": "3361",
+   "h": "乙",
+   "p": "yǐ",
+   "m": "yang kedua, B"
+  },
+  {
+   "id": "3362",
+   "h": "以",
+   "p": "yǐ",
+   "m": "dengan, menggunakan"
+  },
+  {
+   "id": "3363",
+   "h": "以及",
+   "p": "yǐjí",
+   "m": "dan juga, serta"
+  },
+  {
+   "id": "3371",
+   "h": "因而",
+   "p": "yīn’ér",
+   "m": "oleh karena itu"
+  },
+  {
+   "id": "3377",
+   "h": "应当",
+   "p": "yīngdāng",
+   "m": "seharusnya"
+  },
+  {
+   "id": "3402",
+   "h": "由此",
+   "p": "yóu cǐ",
+   "m": "dari sini, dengan demikian"
+  },
+  {
+   "id": "3444",
+   "h": "在内",
+   "p": "zàinèi",
+   "m": "termasuk"
+  },
+  {
+   "id": "3446",
+   "h": "在于",
+   "p": "zàiyú",
+   "m": "terletak pada"
+  },
+  {
+   "id": "3452",
+   "h": "早已",
+   "p": "zǎoyǐ",
+   "m": "sudah lama"
+  },
+  {
+   "id": "3492",
+   "h": "整整",
+   "p": "zhěngzhěng",
+   "m": "genap, penuh"
+  },
+  {
+   "id": "3496",
+   "h": "正如",
+   "p": "zhèngrú",
+   "m": "seperti halnya"
+  },
+  {
+   "id": "3508",
+   "h": "至",
+   "p": "zhì",
+   "m": "sampai, hingga"
+  },
+  {
+   "id": "3514",
+   "h": "至今",
+   "p": "zhìjīn",
+   "m": "sampai sekarang"
+  },
+  {
+   "id": "3537",
+   "h": "逐步",
+   "p": "zhúbù",
+   "m": "selangkah demi selangkah"
+  },
+  {
+   "id": "3538",
+   "h": "逐渐",
+   "p": "zhújiàn",
+   "m": "berangsur-angsur"
+  },
+  {
+   "id": "3574",
+   "h": "自从",
+   "p": "zìcóng",
+   "m": "sejak"
+  },
+  {
+   "id": "3582",
+   "h": "总共",
+   "p": "zǒnggòng",
+   "m": "seluruhnya"
+  },
+  {
+   "id": "3586",
+   "h": "总之",
+   "p": "zǒngzhī",
+   "m": "pendek kata, singkatnya"
+  },
+  {
+   "id": "3588",
+   "h": "族",
+   "p": "zú",
+   "m": "(akhiran: kaum, suku)"
+  }
+ ]
+}

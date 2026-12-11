@@ -1,0 +1,194 @@
+{
+ "id": "hsk5-26",
+ "title": "HSK 5 · Bab 26: Teknologi & Media (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2008",
+   "h": "安装",
+   "p": "ānzhuāng",
+   "m": "memasang, menginstal"
+  },
+  {
+   "id": "2031",
+   "h": "报道",
+   "p": "bàodào",
+   "m": "memberitakan; laporan berita"
+  },
+  {
+   "id": "2070",
+   "h": "拨打",
+   "p": "bōdǎ",
+   "m": "menelepon, memutar nomor"
+  },
+  {
+   "id": "2085",
+   "h": "采访",
+   "p": "cǎifǎng",
+   "m": "mewawancarai, meliput"
+  },
+  {
+   "id": "2150",
+   "h": "程序",
+   "p": "chéngxù",
+   "m": "prosedur; program (komputer)"
+  },
+  {
+   "id": "2159",
+   "h": "充电",
+   "p": "chōngdiàn",
+   "m": "mengisi daya, menge-charge"
+  },
+  {
+   "id": "2171",
+   "h": "出版",
+   "p": "chūbǎn",
+   "m": "menerbitkan"
+  },
+  {
+   "id": "2184",
+   "h": "传播",
+   "p": "chuánbō",
+   "m": "menyebarkan"
+  },
+  {
+   "id": "2190",
+   "h": "创新",
+   "p": "chuàngxīn",
+   "m": "berinovasi; inovasi"
+  },
+  {
+   "id": "2262",
+   "h": "登录",
+   "p": "dēnglù",
+   "m": "masuk (log in)"
+  },
+  {
+   "id": "2277",
+   "h": "点赞",
+   "p": "diǎnzàn",
+   "m": "memberi like"
+  },
+  {
+   "id": "2279",
+   "h": "电动",
+   "p": "diàndòng",
+   "m": "elektrik, bertenaga listrik"
+  },
+  {
+   "id": "2282",
+   "h": "电视台",
+   "p": "diànshìtái",
+   "m": "stasiun televisi"
+  },
+  {
+   "id": "2283",
+   "h": "电子版",
+   "p": "diànzǐbǎn",
+   "m": "versi elektronik"
+  },
+  {
+   "id": "2315",
+   "h": "二维码",
+   "p": "èrwéimǎ",
+   "m": "kode QR"
+  },
+  {
+   "id": "2316",
+   "h": "发表",
+   "p": "fābiǎo",
+   "m": "mengumumkan, menerbitkan"
+  },
+  {
+   "id": "2317",
+   "h": "发布",
+   "p": "fābù",
+   "m": "merilis, mengumumkan"
+  },
+  {
+   "id": "2320",
+   "h": "发明",
+   "p": "fāmíng",
+   "m": "menciptakan; penemuan"
+  },
+  {
+   "id": "2375",
+   "h": "复制",
+   "p": "fùzhì",
+   "m": "menyalin, menduplikasi"
+  },
+  {
+   "id": "2390",
+   "h": "高科技",
+   "p": "gāokējì",
+   "m": "teknologi tinggi"
+  },
+  {
+   "id": "2406",
+   "h": "更新",
+   "p": "gēngxīn",
+   "m": "memperbarui"
+  },
+  {
+   "id": "2522",
+   "h": "机器",
+   "p": "jīqì",
+   "m": "mesin"
+  },
+  {
+   "id": "2523",
+   "h": "机器人",
+   "p": "jīqìrén",
+   "m": "robot"
+  },
+  {
+   "id": "2548",
+   "h": "计算机",
+   "p": "jìsuànjī",
+   "m": "komputer"
+  },
+  {
+   "id": "2573",
+   "h": "键",
+   "p": "jiàn",
+   "m": "tombol"
+  },
+  {
+   "id": "2576",
+   "h": "键盘",
+   "p": "jiànpán",
+   "m": "papan ketik, keyboard"
+  },
+  {
+   "id": "2734",
+   "h": "浏览",
+   "p": "liúlǎn",
+   "m": "menjelajah, membaca sekilas"
+  },
+  {
+   "id": "2735",
+   "h": "留言",
+   "p": "liúyán",
+   "m": "meninggalkan pesan; pesan"
+  },
+  {
+   "id": "2738",
+   "h": "录",
+   "p": "lù",
+   "m": "merekam"
+  },
+  {
+   "id": "2744",
+   "h": "录音",
+   "p": "lùyīn",
+   "m": "merekam suara; rekaman"
+  },
+  {
+   "id": "2757",
+   "h": "媒体",
+   "p": "méitǐ",
+   "m": "media"
+  }
+ ]
+}

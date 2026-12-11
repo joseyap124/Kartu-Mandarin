@@ -1,0 +1,212 @@
+{
+ "id": "hsk4-19",
+ "title": "HSK 4 · Bab 19: Berpikir & Berbicara (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1015",
+   "h": "保证",
+   "p": "bǎozhèng",
+   "m": "menjamin; jaminan"
+  },
+  {
+   "id": "1035",
+   "h": "表示",
+   "p": "biǎoshì",
+   "m": "menyatakan, menunjukkan"
+  },
+  {
+   "id": "1036",
+   "h": "表现",
+   "p": "biǎoxiàn",
+   "m": "menunjukkan, menampilkan (diri)"
+  },
+  {
+   "id": "1037",
+   "h": "表扬",
+   "p": "biǎoyáng",
+   "m": "memuji"
+  },
+  {
+   "id": "1060",
+   "h": "猜",
+   "p": "cāi",
+   "m": "menebak"
+  },
+  {
+   "id": "1111",
+   "h": "答应",
+   "p": "dāying",
+   "m": "menyanggupi, mengiyakan"
+  },
+  {
+   "id": "1112",
+   "h": "答",
+   "p": "dá",
+   "m": "menjawab"
+  },
+  {
+   "id": "1113",
+   "h": "答案",
+   "p": "dá’àn",
+   "m": "jawaban"
+  },
+  {
+   "id": "1144",
+   "h": "道歉",
+   "p": "dàoqiàn",
+   "m": "meminta maaf"
+  },
+  {
+   "id": "1162",
+   "h": "调查",
+   "p": "diàochá",
+   "m": "menyelidiki, survei"
+  },
+  {
+   "id": "1164",
+   "h": "定",
+   "p": "dìng",
+   "m": "menetapkan, memutuskan"
+  },
+  {
+   "id": "1192",
+   "h": "反对",
+   "p": "fǎnduì",
+   "m": "menentang"
+  },
+  {
+   "id": "1194",
+   "h": "方式",
+   "p": "fāngshì",
+   "m": "cara, metode"
+  },
+  {
+   "id": "1232",
+   "h": "感受",
+   "p": "gǎnshòu",
+   "m": "merasakan; kesan"
+  },
+  {
+   "id": "1263",
+   "h": "估计",
+   "p": "gūjì",
+   "m": "memperkirakan"
+  },
+  {
+   "id": "1303",
+   "h": "怀疑",
+   "p": "huáiyí",
+   "m": "curiga, meragukan"
+  },
+  {
+   "id": "1309",
+   "h": "回忆",
+   "p": "huíyì",
+   "m": "mengenang, mengingat"
+  },
+  {
+   "id": "1329",
+   "h": "计划",
+   "p": "jìhuà",
+   "m": "rencana; merencanakan"
+  },
+  {
+   "id": "1354",
+   "h": "建议",
+   "p": "jiànyì",
+   "m": "menyarankan; saran"
+  },
+  {
+   "id": "1370",
+   "h": "交流",
+   "p": "jiāoliú",
+   "m": "bertukar, berkomunikasi"
+  },
+  {
+   "id": "1378",
+   "h": "叫作",
+   "p": "jiàozuò",
+   "m": "disebut, dinamakan"
+  },
+  {
+   "id": "1386",
+   "h": "解释",
+   "p": "jiěshì",
+   "m": "menjelaskan"
+  },
+  {
+   "id": "1394",
+   "h": "禁止",
+   "p": "jìnzhǐ",
+   "m": "melarang"
+  },
+  {
+   "id": "1411",
+   "h": "举例",
+   "p": "jǔlì",
+   "m": "memberi contoh"
+  },
+  {
+   "id": "1416",
+   "h": "拒绝",
+   "p": "jùjué",
+   "m": "menolak"
+  },
+  {
+   "id": "1420",
+   "h": "看法",
+   "p": "kànfǎ",
+   "m": "pendapat, pandangan"
+  },
+  {
+   "id": "1422",
+   "h": "考虑",
+   "p": "kǎolǜ",
+   "m": "mempertimbangkan"
+  },
+  {
+   "id": "1435",
+   "h": "肯定",
+   "p": "kěndìng",
+   "m": "yakin; pasti"
+  },
+  {
+   "id": "1461",
+   "h": "理解",
+   "p": "lǐjiě",
+   "m": "memahami"
+  },
+  {
+   "id": "1463",
+   "h": "理想",
+   "p": "lǐxiǎng",
+   "m": "cita-cita; ideal"
+  },
+  {
+   "id": "1470",
+   "h": "联系",
+   "p": "liánxì",
+   "m": "menghubungi"
+  },
+  {
+   "id": "1505",
+   "h": "梦",
+   "p": "mèng",
+   "m": "mimpi; bermimpi"
+  },
+  {
+   "id": "1506",
+   "h": "梦想",
+   "p": "mèngxiǎng",
+   "m": "bermimpi, bercita-cita; impian"
+  },
+  {
+   "id": "1509",
+   "h": "面对",
+   "p": "miànduì",
+   "m": "menghadapi"
+  }
+ ]
+}

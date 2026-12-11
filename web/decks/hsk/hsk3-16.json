@@ -1,0 +1,182 @@
+{
+ "id": "hsk3-16",
+ "title": "HSK 3 · Bab 16: Berpikir & Berbicara",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "511",
+   "h": "办法",
+   "p": "bànfǎ",
+   "m": "cara, jalan keluar"
+  },
+  {
+   "id": "521",
+   "h": "比较",
+   "p": "bǐjiào",
+   "m": "membandingkan; relatif, cukup"
+  },
+  {
+   "id": "572",
+   "h": "打算",
+   "p": "dǎsuàn",
+   "m": "berencana; rencana"
+  },
+  {
+   "id": "602",
+   "h": "懂得",
+   "p": "dǒngde",
+   "m": "mengerti, paham"
+  },
+  {
+   "id": "609",
+   "h": "对话",
+   "p": "duìhuà",
+   "m": "bercakap; percakapan, dialog"
+  },
+  {
+   "id": "617",
+   "h": "发现",
+   "p": "fāxiàn",
+   "m": "menemukan, mengetahui"
+  },
+  {
+   "id": "621",
+   "h": "方法",
+   "p": "fāngfǎ",
+   "m": "cara, metode"
+  },
+  {
+   "id": "682",
+   "h": "回答",
+   "p": "huídá",
+   "m": "menjawab; jawaban"
+  },
+  {
+   "id": "692",
+   "h": "记",
+   "p": "jì",
+   "m": "mencatat, mengingat"
+  },
+  {
+   "id": "703",
+   "h": "讲",
+   "p": "jiǎng",
+   "m": "berbicara, menjelaskan"
+  },
+  {
+   "id": "713",
+   "h": "解决",
+   "p": "jiějué",
+   "m": "menyelesaikan, memecahkan"
+  },
+  {
+   "id": "724",
+   "h": "决定",
+   "p": "juédìng",
+   "m": "memutuskan; keputusan"
+  },
+  {
+   "id": "755",
+   "h": "聊",
+   "p": "liáo",
+   "m": "mengobrol"
+  },
+  {
+   "id": "756",
+   "h": "聊天儿",
+   "p": "liáotiānr",
+   "m": "mengobrol"
+  },
+  {
+   "id": "757",
+   "h": "了解",
+   "p": "liǎojiě",
+   "m": "memahami, mengetahui"
+  },
+  {
+   "id": "771",
+   "h": "明白",
+   "p": "míngbai",
+   "m": "jelas; mengerti"
+  },
+  {
+   "id": "807",
+   "h": "清楚",
+   "p": "qīngchu",
+   "m": "jelas; memahami"
+  },
+  {
+   "id": "815",
+   "h": "认得",
+   "p": "rènde",
+   "m": "kenal, mengenali"
+  },
+  {
+   "id": "816",
+   "h": "认为",
+   "p": "rènwéi",
+   "m": "beranggapan, berpendapat"
+  },
+  {
+   "id": "857",
+   "h": "听说",
+   "p": "tīngshuō",
+   "m": "dengar-dengar, kabarnya"
+  },
+  {
+   "id": "860",
+   "h": "同意",
+   "p": "tóngyì",
+   "m": "setuju"
+  },
+  {
+   "id": "874",
+   "h": "忘记",
+   "p": "wàngjì",
+   "m": "lupa"
+  },
+  {
+   "id": "892",
+   "h": "相信",
+   "p": "xiāngxìn",
+   "m": "percaya"
+  },
+  {
+   "id": "906",
+   "h": "信",
+   "p": "xìn",
+   "m": "surat; percaya"
+  },
+  {
+   "id": "912",
+   "h": "需要",
+   "p": "xūyào",
+   "m": "perlu, membutuhkan; kebutuhan"
+  },
+  {
+   "id": "913",
+   "h": "选",
+   "p": "xuǎn",
+   "m": "memilih"
+  },
+  {
+   "id": "914",
+   "h": "选择",
+   "p": "xuǎnzé",
+   "m": "memilih; pilihan"
+  },
+  {
+   "id": "930",
+   "h": "以为",
+   "p": "yǐwéi",
+   "m": "mengira"
+  },
+  {
+   "id": "957",
+   "h": "愿意",
+   "p": "yuànyì",
+   "m": "bersedia, mau"
+  }
+ ]
+}

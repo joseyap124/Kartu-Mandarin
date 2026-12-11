@@ -1,0 +1,290 @@
+{
+ "id": "hsk5-28",
+ "title": "HSK 5 · Bab 28: Masyarakat & Pemerintah",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2033",
+   "h": "报警",
+   "p": "bàojǐng",
+   "m": "melapor ke polisi"
+  },
+  {
+   "id": "2187",
+   "h": "传统",
+   "p": "chuántǒng",
+   "m": "tradisi; tradisional"
+  },
+  {
+   "id": "2232",
+   "h": "大众",
+   "p": "dàzhòng",
+   "m": "masyarakat umum, publik"
+  },
+  {
+   "id": "2234",
+   "h": "代表",
+   "p": "dàibiǎo",
+   "m": "wakil, perwakilan; mewakili"
+  },
+  {
+   "id": "2273",
+   "h": "地位",
+   "p": "dìwèi",
+   "m": "kedudukan, status"
+  },
+  {
+   "id": "2324",
+   "h": "罚",
+   "p": "fá",
+   "m": "menghukum, mendenda"
+  },
+  {
+   "id": "2325",
+   "h": "罚款",
+   "p": "fákuǎn",
+   "m": "mendenda; denda"
+  },
+  {
+   "id": "2326",
+   "h": "法院",
+   "p": "fǎyuàn",
+   "m": "pengadilan"
+  },
+  {
+   "id": "2357",
+   "h": "奋斗",
+   "p": "fèndòu",
+   "m": "berjuang"
+  },
+  {
+   "id": "2361",
+   "h": "风俗",
+   "p": "fēngsú",
+   "m": "adat istiadat"
+  },
+  {
+   "id": "2376",
+   "h": "改革",
+   "p": "gǎigé",
+   "m": "mereformasi"
+  },
+  {
+   "id": "2412",
+   "h": "公平",
+   "p": "gōngpíng",
+   "m": "adil"
+  },
+  {
+   "id": "2445",
+   "h": "规则",
+   "p": "guīzé",
+   "m": "aturan, peraturan"
+  },
+  {
+   "id": "2460",
+   "h": "海关",
+   "p": "hǎiguān",
+   "m": "bea cukai"
+  },
+  {
+   "id": "2475",
+   "h": "合法",
+   "p": "héfǎ",
+   "m": "legal, sah"
+  },
+  {
+   "id": "2632",
+   "h": "居民",
+   "p": "jūmín",
+   "m": "penduduk"
+  },
+  {
+   "id": "2644",
+   "h": "捐",
+   "p": "juān",
+   "m": "menyumbang"
+  },
+  {
+   "id": "2684",
+   "h": "老百姓",
+   "p": "lǎobǎixìng",
+   "m": "rakyat biasa"
+  },
+  {
+   "id": "2711",
+   "h": "联合",
+   "p": "liánhé",
+   "m": "bersatu, gabungan"
+  },
+  {
+   "id": "2732",
+   "h": "流传",
+   "p": "liúchuán",
+   "m": "tersebar turun-temurun"
+  },
+  {
+   "id": "2813",
+   "h": "派出所",
+   "p": "pàichūsuǒ",
+   "m": "pos polisi"
+  },
+  {
+   "id": "2826",
+   "h": "批",
+   "p": "pī",
+   "m": "memberi persetujuan; mengkritik"
+  },
+  {
+   "id": "2827",
+   "h": "批准",
+   "p": "pīzhǔn",
+   "m": "menyetujui, mengesahkan"
+  },
+  {
+   "id": "2898",
+   "h": "权",
+   "p": "quán",
+   "m": "hak, kekuasaan"
+  },
+  {
+   "id": "2899",
+   "h": "权利",
+   "p": "quánlì",
+   "m": "hak"
+  },
+  {
+   "id": "2920",
+   "h": "人口",
+   "p": "rénkǒu",
+   "m": "penduduk, populasi"
+  },
+  {
+   "id": "2923",
+   "h": "人民",
+   "p": "rénmín",
+   "m": "rakyat"
+  },
+  {
+   "id": "2975",
+   "h": "社区",
+   "p": "shèqū",
+   "m": "komunitas, lingkungan"
+  },
+  {
+   "id": "2982",
+   "h": "身份",
+   "p": "shēnfèn",
+   "m": "identitas, status"
+  },
+  {
+   "id": "3031",
+   "h": "事故",
+   "p": "shìgù",
+   "m": "kecelakaan"
+  },
+  {
+   "id": "3032",
+   "h": "事件",
+   "p": "shìjiàn",
+   "m": "peristiwa, kejadian"
+  },
+  {
+   "id": "3034",
+   "h": "市民",
+   "p": "shìmín",
+   "m": "warga kota"
+  },
+  {
+   "id": "3046",
+   "h": "守",
+   "p": "shǒu",
+   "m": "menjaga; mematuhi"
+  },
+  {
+   "id": "3145",
+   "h": "统一",
+   "p": "tǒngyī",
+   "m": "menyatukan; seragam"
+  },
+  {
+   "id": "3186",
+   "h": "违法",
+   "p": "wéifǎ",
+   "m": "melanggar hukum"
+  },
+  {
+   "id": "3187",
+   "h": "违反",
+   "p": "wéifǎn",
+   "m": "melanggar"
+  },
+  {
+   "id": "3369",
+   "h": "义务",
+   "p": "yìwù",
+   "m": "kewajiban; sukarela"
+  },
+  {
+   "id": "3494",
+   "h": "政府",
+   "p": "zhèngfǔ",
+   "m": "pemerintah"
+  },
+  {
+   "id": "3495",
+   "h": "证据",
+   "p": "zhèngjù",
+   "m": "bukti"
+  },
+  {
+   "id": "3498",
+   "h": "政治",
+   "p": "zhèngzhì",
+   "m": "politik"
+  },
+  {
+   "id": "3512",
+   "h": "制度",
+   "p": "zhìdù",
+   "m": "sistem, aturan"
+  },
+  {
+   "id": "3517",
+   "h": "志愿者",
+   "p": "zhìyuànzhě",
+   "m": "sukarelawan"
+  },
+  {
+   "id": "3521",
+   "h": "中华民族",
+   "p": "Zhōnghuá Mínzú",
+   "m": "bangsa Tionghoa"
+  },
+  {
+   "id": "3548",
+   "h": "主席",
+   "p": "zhǔxí",
+   "m": "ketua, presiden"
+  },
+  {
+   "id": "3579",
+   "h": "自由",
+   "p": "zìyóu",
+   "m": "bebas; kebebasan"
+  },
+  {
+   "id": "3585",
+   "h": "总统",
+   "p": "zǒngtǒng",
+   "m": "presiden"
+  },
+  {
+   "id": "3599",
+   "h": "遵守",
+   "p": "zūnshǒu",
+   "m": "mematuhi"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "hsk2-10",
+ "title": "HSK 2 · Bab 10: Hobi, Olahraga & Seni",
+ "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "302",
+   "h": "爱好",
+   "p": "àihào",
+   "m": "hobi, kegemaran; gemar"
+  },
+  {
+   "id": "327",
+   "h": "打",
+   "p": "dǎ",
+   "m": "memukul, bermain (bola)"
+  },
+  {
+   "id": "359",
+   "h": "画",
+   "p": "huà",
+   "m": "menggambar, melukis; gambar, lukisan"
+  },
+  {
+   "id": "387",
+   "h": "篮球",
+   "p": "lánqiú",
+   "m": "bola basket"
+  },
+  {
+   "id": "414",
+   "h": "跑",
+   "p": "pǎo",
+   "m": "lari, berlari"
+  },
+  {
+   "id": "415",
+   "h": "跑步",
+   "p": "pǎobù",
+   "m": "lari, joging"
+  },
+  {
+   "id": "421",
+   "h": "球",
+   "p": "qiú",
+   "m": "bola"
+  },
+  {
+   "id": "444",
+   "h": "跳舞",
+   "p": "tiàowǔ",
+   "m": "menari, berdansa"
+  },
+  {
+   "id": "477",
+   "h": "游",
+   "p": "yóu",
+   "m": "berenang"
+  },
+  {
+   "id": "478",
+   "h": "游泳",
+   "p": "yóuyǒng",
+   "m": "berenang"
+  },
+  {
+   "id": "485",
+   "h": "运动",
+   "p": "yùndòng",
+   "m": "berolahraga; olahraga"
+  },
+  {
+   "id": "497",
+   "h": "足球",
+   "p": "zúqiú",
+   "m": "sepak bola"
+  }
+ ]
+}

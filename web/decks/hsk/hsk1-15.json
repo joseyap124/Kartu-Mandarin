@@ -1,0 +1,116 @@
+{
+ "id": "hsk1-15",
+ "title": "HSK 1 · Bab 15: Kata Kerja & Tindakan",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "29",
+   "h": "到",
+   "p": "dào",
+   "m": "tiba, sampai, ke"
+  },
+  {
+   "id": "61",
+   "h": "给",
+   "p": "gěi",
+   "m": "memberi, untuk"
+  },
+  {
+   "id": "81",
+   "h": "回",
+   "p": "huí",
+   "m": "kembali, pulang"
+  },
+  {
+   "id": "88",
+   "h": "见",
+   "p": "jiàn",
+   "m": "melihat, bertemu"
+  },
+  {
+   "id": "97",
+   "h": "开",
+   "p": "kāi",
+   "m": "membuka, menyalakan; menyetir"
+  },
+  {
+   "id": "99",
+   "h": "看",
+   "p": "kàn",
+   "m": "melihat, menonton, membaca"
+  },
+  {
+   "id": "101",
+   "h": "看见",
+   "p": "kànjiàn",
+   "m": "melihat, tampak"
+  },
+  {
+   "id": "106",
+   "h": "来",
+   "p": "lái",
+   "m": "datang"
+  },
+  {
+   "id": "161",
+   "h": "起床",
+   "p": "qǐchuáng",
+   "m": "bangun tidur"
+  },
+  {
+   "id": "165",
+   "h": "请",
+   "p": "qǐng",
+   "m": "silakan, tolong; mengundang, mentraktir"
+  },
+  {
+   "id": "167",
+   "h": "去",
+   "p": "qù",
+   "m": "pergi"
+  },
+  {
+   "id": "194",
+   "h": "睡",
+   "p": "shuì",
+   "m": "tidur"
+  },
+  {
+   "id": "195",
+   "h": "睡觉",
+   "p": "shuìjiào",
+   "m": "tidur"
+  },
+  {
+   "id": "209",
+   "h": "听",
+   "p": "tīng",
+   "m": "mendengar, mendengarkan"
+  },
+  {
+   "id": "210",
+   "h": "听见",
+   "p": "tīngjiàn",
+   "m": "mendengar, terdengar"
+  },
+  {
+   "id": "246",
+   "h": "休息",
+   "p": "xiūxi",
+   "m": "istirahat"
+  },
+  {
+   "id": "278",
+   "h": "找",
+   "p": "zhǎo",
+   "m": "mencari"
+  },
+  {
+   "id": "299",
+   "h": "做",
+   "p": "zuò",
+   "m": "membuat, melakukan"
+  }
+ ]
+}

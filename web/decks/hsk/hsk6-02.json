@@ -1,0 +1,266 @@
+{
+ "id": "hsk6-02",
+ "title": "HSK 6 · Bab 2: Orang & Keluarga",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "3850",
+   "h": "大伙儿",
+   "p": "dàhuǒr",
+   "m": "semua orang, kalian semua"
+  },
+  {
+   "id": "3866",
+   "h": "诞生",
+   "p": "dànshēng",
+   "m": "lahir"
+  },
+  {
+   "id": "3910",
+   "h": "订婚",
+   "p": "dìnghūn",
+   "m": "bertunangan"
+  },
+  {
+   "id": "3997",
+   "h": "夫人",
+   "p": "fūrén",
+   "m": "nyonya, istri (sebutan hormat)"
+  },
+  {
+   "id": "4043",
+   "h": "隔壁",
+   "p": "gébì",
+   "m": "tetangga sebelah"
+  },
+  {
+   "id": "4045",
+   "h": "个体",
+   "p": "gètǐ",
+   "m": "individu"
+  },
+  {
+   "id": "4074",
+   "h": "姑姑",
+   "p": "gūgu",
+   "m": "bibi (saudara perempuan ayah)"
+  },
+  {
+   "id": "4078",
+   "h": "古人",
+   "p": "gǔrén",
+   "m": "orang zaman dulu"
+  },
+  {
+   "id": "4152",
+   "h": "后代",
+   "p": "hòudài",
+   "m": "keturunan, generasi mendatang"
+  },
+  {
+   "id": "4154",
+   "h": "后人",
+   "p": "hòurén",
+   "m": "generasi selanjutnya"
+  },
+  {
+   "id": "4161",
+   "h": "互助",
+   "p": "hùzhù",
+   "m": "saling membantu"
+  },
+  {
+   "id": "4193",
+   "h": "婚姻",
+   "p": "hūnyīn",
+   "m": "pernikahan"
+  },
+  {
+   "id": "4234",
+   "h": "家属",
+   "p": "jiāshǔ",
+   "m": "anggota keluarga"
+  },
+  {
+   "id": "4239",
+   "h": "嫁",
+   "p": "jià",
+   "m": "menikah (bagi perempuan)"
+  },
+  {
+   "id": "4272",
+   "h": "交际",
+   "p": "jiāojì",
+   "m": "bersosialisasi"
+  },
+  {
+   "id": "4335",
+   "h": "舅舅",
+   "p": "jiùjiu",
+   "m": "paman (saudara laki-laki ibu)"
+  },
+  {
+   "id": "4358",
+   "h": "军人",
+   "p": "jūnrén",
+   "m": "tentara, anggota militer"
+  },
+  {
+   "id": "4414",
+   "h": "来往",
+   "p": "láiwǎng",
+   "m": "berhubungan, bolak-balik"
+  },
+  {
+   "id": "4426",
+   "h": "老太太",
+   "p": "lǎotàitai",
+   "m": "nenek, wanita tua"
+  },
+  {
+   "id": "4576",
+   "h": "陪同",
+   "p": "péitóng",
+   "m": "menemani, mendampingi"
+  },
+  {
+   "id": "4649",
+   "h": "亲密",
+   "p": "qīnmì",
+   "m": "akrab, intim"
+  },
+  {
+   "id": "4650",
+   "h": "亲属",
+   "p": "qīnshǔ",
+   "m": "kerabat"
+  },
+  {
+   "id": "4669",
+   "h": "求婚",
+   "p": "qiúhūn",
+   "m": "melamar (menikah)"
+  },
+  {
+   "id": "4676",
+   "h": "娶",
+   "p": "qǔ",
+   "m": "menikahi (bagi laki-laki)"
+  },
+  {
+   "id": "4697",
+   "h": "人山人海",
+   "p": "rénshān-rénhǎi",
+   "m": "lautan manusia"
+  },
+  {
+   "id": "4754",
+   "h": "少儿",
+   "p": "shào’ér",
+   "m": "anak-anak"
+  },
+  {
+   "id": "4910",
+   "h": "同伴",
+   "p": "tóngbàn",
+   "m": "teman, rekan"
+  },
+  {
+   "id": "4911",
+   "h": "同行",
+   "p": "tóngháng",
+   "m": "berjalan bersama; seprofesi"
+  },
+  {
+   "id": "4938",
+   "h": "团圆",
+   "p": "tuányuán",
+   "m": "berkumpul kembali (keluarga)"
+  },
+  {
+   "id": "4949",
+   "h": "娃娃",
+   "p": "wáwa",
+   "m": "boneka; bayi"
+  },
+  {
+   "id": "4956",
+   "h": "外甥",
+   "p": "wàisheng",
+   "m": "keponakan (anak saudara perempuan)"
+  },
+  {
+   "id": "4963",
+   "h": "往来",
+   "p": "wǎnglái",
+   "m": "berhubungan; bolak-balik"
+  },
+  {
+   "id": "4979",
+   "h": "未成年人",
+   "p": "wèichéngniánrén",
+   "m": "anak di bawah umur"
+  },
+  {
+   "id": "5003",
+   "h": "媳妇",
+   "p": "xífu",
+   "m": "istri; menantu perempuan"
+  },
+  {
+   "id": "5006",
+   "h": "喜事",
+   "p": "xǐshì",
+   "m": "peristiwa bahagia (pernikahan dll.)"
+  },
+  {
+   "id": "5122",
+   "h": "养老",
+   "p": "yǎnglǎo",
+   "m": "menghidupi orang tua; masa tua, pensiun"
+  },
+  {
+   "id": "5123",
+   "h": "养老院",
+   "p": "yǎnglǎoyuàn",
+   "m": "panti jompo"
+  },
+  {
+   "id": "5142",
+   "h": "姨",
+   "p": "yí",
+   "m": "bibi (saudara perempuan ibu)"
+  },
+  {
+   "id": "5266",
+   "h": "长辈",
+   "p": "zhǎngbèi",
+   "m": "orang yang lebih tua (dalam keluarga)"
+  },
+  {
+   "id": "5305",
+   "h": "侄子",
+   "p": "zhízi",
+   "m": "keponakan laki-laki (anak saudara laki-laki)"
+  },
+  {
+   "id": "5332",
+   "h": "众人",
+   "p": "zhòngrén",
+   "m": "semua orang"
+  },
+  {
+   "id": "5382",
+   "h": "自我",
+   "p": "zìwǒ",
+   "m": "diri sendiri"
+  },
+  {
+   "id": "5398",
+   "h": "祖先",
+   "p": "zǔxiān",
+   "m": "leluhur"
+  }
+ ]
+}

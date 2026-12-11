@@ -1,0 +1,224 @@
+{
+ "id": "hsk5-44",
+ "title": "HSK 5 · Bab 44: Kata Tugas (2/3)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2558",
+   "h": "甲",
+   "p": "jiǎ",
+   "m": "yang pertama, A; kuku, cangkang"
+  },
+  {
+   "id": "2559",
+   "h": "假如",
+   "p": "jiǎrú",
+   "m": "seandainya"
+  },
+  {
+   "id": "2571",
+   "h": "简直",
+   "p": "jiǎnzhí",
+   "m": "benar-benar, sungguh"
+  },
+  {
+   "id": "2574",
+   "h": "渐渐",
+   "p": "jiànjiàn",
+   "m": "perlahan-lahan, berangsur-angsur"
+  },
+  {
+   "id": "2580",
+   "h": "将近",
+   "p": "jiāngjìn",
+   "m": "hampir, mendekati"
+  },
+  {
+   "id": "2593",
+   "h": "较",
+   "p": "jiào",
+   "m": "lebih, relatif"
+  },
+  {
+   "id": "2609",
+   "h": "尽快",
+   "p": "jǐnkuài",
+   "m": "secepatnya"
+  },
+  {
+   "id": "2610",
+   "h": "尽量",
+   "p": "jǐnliàng",
+   "m": "sebisa mungkin"
+  },
+  {
+   "id": "2620",
+   "h": "进一步",
+   "p": "jìnyíbù",
+   "m": "lebih lanjut"
+  },
+  {
+   "id": "2633",
+   "h": "居然",
+   "p": "jūrán",
+   "m": "ternyata, tidak disangka"
+  },
+  {
+   "id": "2636",
+   "h": "据",
+   "p": "jù",
+   "m": "menurut"
+  },
+  {
+   "id": "2637",
+   "h": "距",
+   "p": "jù",
+   "m": "berjarak"
+  },
+  {
+   "id": "2645",
+   "h": "绝对",
+   "p": "juéduì",
+   "m": "mutlak; pasti"
+  },
+  {
+   "id": "2664",
+   "h": "可见",
+   "p": "kějiàn",
+   "m": "terlihat bahwa"
+  },
+  {
+   "id": "2705",
+   "h": "立即",
+   "p": "lìjí",
+   "m": "segera"
+  },
+  {
+   "id": "2706",
+   "h": "立刻",
+   "p": "lìkè",
+   "m": "segera, seketika"
+  },
+  {
+   "id": "2713",
+   "h": "连忙",
+   "p": "liánmáng",
+   "m": "cepat-cepat"
+  },
+  {
+   "id": "2743",
+   "h": "陆续",
+   "p": "lùxù",
+   "m": "satu per satu, berturut-turut"
+  },
+  {
+   "id": "2785",
+   "h": "某",
+   "p": "mǒu",
+   "m": "suatu, tertentu"
+  },
+  {
+   "id": "2788",
+   "h": "哪怕",
+   "p": "nǎpà",
+   "m": "meskipun, sekalipun"
+  },
+  {
+   "id": "2791",
+   "h": "难以",
+   "p": "nányǐ",
+   "m": "sulit untuk"
+  },
+  {
+   "id": "2832",
+   "h": "品",
+   "p": "pǐn",
+   "m": "(akhiran: barang, produk)"
+  },
+  {
+   "id": "2853",
+   "h": "其",
+   "p": "qí",
+   "m": "nya, itu (formal)"
+  },
+  {
+   "id": "2855",
+   "h": "其余",
+   "p": "qíyú",
+   "m": "sisanya, yang lain"
+  },
+  {
+   "id": "2876",
+   "h": "悄悄",
+   "p": "qiāoqiāo",
+   "m": "diam-diam"
+  },
+  {
+   "id": "2884",
+   "h": "亲自",
+   "p": "qīnzì",
+   "m": "sendiri, secara langsung"
+  },
+  {
+   "id": "2887",
+   "h": "轻易",
+   "p": "qīngyì",
+   "m": "mudah; dengan mudah"
+  },
+  {
+   "id": "2900",
+   "h": "全力",
+   "p": "quánlì",
+   "m": "sekuat tenaga"
+  },
+  {
+   "id": "2932",
+   "h": "如",
+   "p": "rú",
+   "m": "seperti; jika"
+  },
+  {
+   "id": "2933",
+   "h": "如此",
+   "p": "rúcǐ",
+   "m": "begini, sedemikian"
+  },
+  {
+   "id": "2934",
+   "h": "如何",
+   "p": "rúhé",
+   "m": "bagaimana"
+  },
+  {
+   "id": "2936",
+   "h": "如同",
+   "p": "rútóng",
+   "m": "seperti, bagaikan"
+  },
+  {
+   "id": "2937",
+   "h": "如下",
+   "p": "rúxià",
+   "m": "sebagai berikut"
+  },
+  {
+   "id": "3011",
+   "h": "时常",
+   "p": "shícháng",
+   "m": "sering"
+  },
+  {
+   "id": "3028",
+   "h": "式",
+   "p": "shì",
+   "m": "(akhiran: gaya, model)"
+  },
+  {
+   "id": "3030",
+   "h": "似的",
+   "p": "shìde",
+   "m": "seperti, seakan-akan"
+  }
+ ]
+}

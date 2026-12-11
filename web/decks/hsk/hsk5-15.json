@@ -1,0 +1,164 @@
+{
+ "id": "hsk5-15",
+ "title": "HSK 5 · Bab 15: Sekolah & Bahasa (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2060",
+   "h": "标题",
+   "p": "biāotí",
+   "m": "judul"
+  },
+  {
+   "id": "2112",
+   "h": "常识",
+   "p": "chángshí",
+   "m": "pengetahuan umum, akal sehat"
+  },
+  {
+   "id": "2172",
+   "h": "初级",
+   "p": "chūjí",
+   "m": "tingkat dasar, pemula"
+  },
+  {
+   "id": "2194",
+   "h": "词汇",
+   "p": "cíhuì",
+   "m": "kosakata"
+  },
+  {
+   "id": "2242",
+   "h": "单元",
+   "p": "dānyuán",
+   "m": "unit; bab (buku pelajaran)"
+  },
+  {
+   "id": "2270",
+   "h": "地理",
+   "p": "dìlǐ",
+   "m": "geografi"
+  },
+  {
+   "id": "2285",
+   "h": "调研",
+   "p": "diàoyán",
+   "m": "meneliti dan menyurvei"
+  },
+  {
+   "id": "2297",
+   "h": "读音",
+   "p": "dúyīn",
+   "m": "lafal, cara baca"
+  },
+  {
+   "id": "2323",
+   "h": "发音",
+   "p": "fāyīn",
+   "m": "melafalkan; pelafalan"
+  },
+  {
+   "id": "2501",
+   "h": "化学",
+   "p": "huàxué",
+   "m": "kimia"
+  },
+  {
+   "id": "2529",
+   "h": "及格",
+   "p": "jígé",
+   "m": "lulus (nilai cukup)"
+  },
+  {
+   "id": "2541",
+   "h": "记录",
+   "p": "jìlù",
+   "m": "mencatat; catatan"
+  },
+  {
+   "id": "2550",
+   "h": "记载",
+   "p": "jìzǎi",
+   "m": "mencatat (dalam tulisan)"
+  },
+  {
+   "id": "2585",
+   "h": "讲座",
+   "p": "jiǎngzuò",
+   "m": "ceramah, kuliah umum"
+  },
+  {
+   "id": "2594",
+   "h": "教材",
+   "p": "jiàocái",
+   "m": "bahan ajar"
+  },
+  {
+   "id": "2663",
+   "h": "科研",
+   "p": "kēyán",
+   "m": "penelitian ilmiah"
+  },
+  {
+   "id": "2740",
+   "h": "录取",
+   "p": "lùqǔ",
+   "m": "menerima (calon mahasiswa)"
+  },
+  {
+   "id": "2746",
+   "h": "论文",
+   "p": "lùnwén",
+   "m": "makalah, skripsi"
+  },
+  {
+   "id": "2752",
+   "h": "毛笔",
+   "p": "máobǐ",
+   "m": "kuas tulis"
+  },
+  {
+   "id": "2801",
+   "h": "念",
+   "p": "niàn",
+   "m": "membaca (bersuara); merindukan"
+  },
+  {
+   "id": "2831",
+   "h": "拼音",
+   "p": "pīnyīn",
+   "m": "pinyin; mengeja"
+  },
+  {
+   "id": "2995",
+   "h": "生物",
+   "p": "shēngwù",
+   "m": "makhluk hidup, biologi"
+  },
+  {
+   "id": "3003",
+   "h": "诗",
+   "p": "shī",
+   "m": "puisi"
+  },
+  {
+   "id": "3007",
+   "h": "诗人",
+   "p": "shīrén",
+   "m": "penyair"
+  },
+  {
+   "id": "3013",
+   "h": "实践",
+   "p": "shíjiàn",
+   "m": "mempraktikkan; praktik"
+  },
+  {
+   "id": "3033",
+   "h": "试卷",
+   "p": "shìjuàn",
+   "m": "lembar ujian"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "id": "hsk2-12",
+ "title": "HSK 2 · Bab 12: Kata Kerja & Tindakan",
+ "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "305",
+   "h": "帮",
+   "p": "bāng",
+   "m": "membantu, menolong"
+  },
+  {
+   "id": "306",
+   "h": "帮忙",
+   "p": "bāngmáng",
+   "m": "membantu, menolong"
+  },
+  {
+   "id": "316",
+   "h": "出",
+   "p": "chū",
+   "m": "keluar"
+  },
+  {
+   "id": "318",
+   "h": "出来",
+   "p": "chūlái",
+   "m": "keluar (ke arah pembicara)"
+  },
+  {
+   "id": "320",
+   "h": "出去",
+   "p": "chūqù",
+   "m": "keluar (menjauhi pembicara)"
+  },
+  {
+   "id": "329",
+   "h": "打开",
+   "p": "dǎkāi",
+   "m": "membuka"
+  },
+  {
+   "id": "334",
+   "h": "等",
+   "p": "děng",
+   "m": "menunggu"
+  },
+  {
+   "id": "338",
+   "h": "动",
+   "p": "dòng",
+   "m": "bergerak"
+  },
+  {
+   "id": "347",
+   "h": "过",
+   "p": "guò",
+   "m": "melewati, menyeberang; merayakan"
+  },
+  {
+   "id": "348",
+   "h": "过来",
+   "p": "guòlái",
+   "m": "datang ke sini, mendekat"
+  },
+  {
+   "id": "350",
+   "h": "过去",
+   "p": "guòqù",
+   "m": "lewat, melewati (menjauh)"
+  },
+  {
+   "id": "361",
+   "h": "回来",
+   "p": "huílái",
+   "m": "kembali (ke sini), pulang"
+  },
+  {
+   "id": "362",
+   "h": "回去",
+   "p": "huíqù",
+   "m": "kembali (ke sana), pulang"
+  },
+  {
+   "id": "370",
+   "h": "进",
+   "p": "jìn",
+   "m": "masuk"
+  },
+  {
+   "id": "372",
+   "h": "进来",
+   "p": "jìnlái",
+   "m": "masuk (ke sini)"
+  },
+  {
+   "id": "373",
+   "h": "进去",
+   "p": "jìnqù",
+   "m": "masuk (ke sana)"
+  },
+  {
+   "id": "378",
+   "h": "开始",
+   "p": "kāishǐ",
+   "m": "mulai; permulaan"
+  },
+  {
+   "id": "405",
+   "h": "拿",
+   "p": "ná",
+   "m": "mengambil, memegang"
+  },
+  {
+   "id": "418",
+   "h": "起来",
+   "p": "qǐlái",
+   "m": "bangun, berdiri; (sesudah kata kerja: mulai)"
+  },
+  {
+   "id": "425",
+   "h": "上来",
+   "p": "shànglái",
+   "m": "naik (ke sini)"
+  },
+  {
+   "id": "427",
+   "h": "上去",
+   "p": "shàngqù",
+   "m": "naik (ke sana)"
+  },
+  {
+   "id": "437",
+   "h": "送",
+   "p": "sòng",
+   "m": "mengantar, memberi (hadiah)"
+  },
+  {
+   "id": "441",
+   "h": "踢",
+   "p": "tī",
+   "m": "menendang"
+  },
+  {
+   "id": "448",
+   "h": "完",
+   "p": "wán",
+   "m": "selesai"
+  },
+  {
+   "id": "458",
+   "h": "下来",
+   "p": "xiàlái",
+   "m": "turun (ke sini)"
+  },
+  {
+   "id": "460",
+   "h": "下去",
+   "p": "xiàqù",
+   "m": "turun (ke sana); terus (melanjutkan)"
+  },
+  {
+   "id": "463",
+   "h": "笑",
+   "p": "xiào",
+   "m": "tertawa, tersenyum"
+  },
+  {
+   "id": "493",
+   "h": "准备",
+   "p": "zhǔnbèi",
+   "m": "bersiap, menyiapkan"
+  },
+  {
+   "id": "495",
+   "h": "走",
+   "p": "zǒu",
+   "m": "berjalan, pergi"
+  },
+  {
+   "id": "496",
+   "h": "走路",
+   "p": "zǒulù",
+   "m": "berjalan kaki"
+  }
+ ]
+}

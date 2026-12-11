@@ -1,0 +1,188 @@
+{
+ "id": "hsk4-26",
+ "title": "HSK 4 · Bab 26: Benda & Konsep Umum",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1033",
+   "h": "表",
+   "p": "biǎo",
+   "m": "tabel, formulir; jam (meter)"
+  },
+  {
+   "id": "1052",
+   "h": "部分",
+   "p": "bùfen",
+   "m": "bagian, sebagian"
+  },
+  {
+   "id": "1061",
+   "h": "材料",
+   "p": "cáiliào",
+   "m": "bahan, materi"
+  },
+  {
+   "id": "1193",
+   "h": "方面",
+   "p": "fāngmiàn",
+   "m": "aspek, segi"
+  },
+  {
+   "id": "1269",
+   "h": "关键",
+   "p": "guānjiàn",
+   "m": "kunci (penting); penting"
+  },
+  {
+   "id": "1282",
+   "h": "过程",
+   "p": "guòchéng",
+   "m": "proses"
+  },
+  {
+   "id": "1290",
+   "h": "好处",
+   "p": "hǎochù",
+   "m": "manfaat, keuntungan"
+  },
+  {
+   "id": "1304",
+   "h": "坏处",
+   "p": "huàichù",
+   "m": "kerugian, sisi buruk"
+  },
+  {
+   "id": "1311",
+   "h": "活",
+   "p": "huó",
+   "m": "hidup; lincah; pekerjaan"
+  },
+  {
+   "id": "1321",
+   "h": "基础",
+   "p": "jīchǔ",
+   "m": "dasar, fondasi"
+  },
+  {
+   "id": "1382",
+   "h": "结果",
+   "p": "jiéguǒ",
+   "m": "hasil; akibatnya"
+  },
+  {
+   "id": "1399",
+   "h": "经验",
+   "p": "jīngyàn",
+   "m": "pengalaman"
+  },
+  {
+   "id": "1467",
+   "h": "例子",
+   "p": "lìzi",
+   "m": "contoh"
+  },
+  {
+   "id": "1517",
+   "h": "目标",
+   "p": "mùbiāo",
+   "m": "sasaran, target"
+  },
+  {
+   "id": "1529",
+   "h": "内容",
+   "p": "nèiróng",
+   "m": "isi, konten"
+  },
+  {
+   "id": "1533",
+   "h": "能力",
+   "p": "nénglì",
+   "m": "kemampuan"
+  },
+  {
+   "id": "1589",
+   "h": "情况",
+   "p": "qíngkuàng",
+   "m": "keadaan, situasi"
+  },
+  {
+   "id": "1604",
+   "h": "缺点",
+   "p": "quēdiǎn",
+   "m": "kekurangan, kelemahan"
+  },
+  {
+   "id": "1610",
+   "h": "人生",
+   "p": "rénshēng",
+   "m": "kehidupan (manusia)"
+  },
+  {
+   "id": "1698",
+   "h": "顺序",
+   "p": "shùnxù",
+   "m": "urutan"
+  },
+  {
+   "id": "1725",
+   "h": "特点",
+   "p": "tèdiǎn",
+   "m": "ciri khas"
+  },
+  {
+   "id": "1736",
+   "h": "条件",
+   "p": "tiáojiàn",
+   "m": "syarat, kondisi"
+  },
+  {
+   "id": "1752",
+   "h": "图",
+   "p": "tú",
+   "m": "gambar, peta"
+  },
+  {
+   "id": "1816",
+   "h": "效果",
+   "p": "xiàoguǒ",
+   "m": "efek, hasil"
+  },
+  {
+   "id": "1857",
+   "h": "样子",
+   "p": "yàngzi",
+   "m": "rupa, penampilan"
+  },
+  {
+   "id": "1873",
+   "h": "印象",
+   "p": "yìnxiàng",
+   "m": "kesan"
+  },
+  {
+   "id": "1881",
+   "h": "优点",
+   "p": "yōudiǎn",
+   "m": "kelebihan, keunggulan"
+  },
+  {
+   "id": "1955",
+   "h": "质量",
+   "p": "zhìliàng",
+   "m": "kualitas, mutu"
+  },
+  {
+   "id": "1961",
+   "h": "重点",
+   "p": "zhòngdiǎn",
+   "m": "pokok, poin penting; terutama"
+  },
+  {
+   "id": "1999",
+   "h": "作用",
+   "p": "zuòyòng",
+   "m": "fungsi, peran"
+  }
+ ]
+}

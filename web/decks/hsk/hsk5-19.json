@@ -1,0 +1,182 @@
+{
+ "id": "hsk5-19",
+ "title": "HSK 5 · Bab 19: Uang & Belanja (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2028",
+   "h": "保险",
+   "p": "bǎoxiǎn",
+   "m": "asuransi; aman"
+  },
+  {
+   "id": "2136",
+   "h": "成本",
+   "p": "chéngběn",
+   "m": "biaya produksi, modal"
+  },
+  {
+   "id": "2162",
+   "h": "充值",
+   "p": "chōngzhí",
+   "m": "mengisi saldo, top up"
+  },
+  {
+   "id": "2175",
+   "h": "出售",
+   "p": "chūshòu",
+   "m": "menjual"
+  },
+  {
+   "id": "2206",
+   "h": "促销",
+   "p": "cùxiāo",
+   "m": "promosi penjualan"
+  },
+  {
+   "id": "2209",
+   "h": "存款",
+   "p": "cúnkuǎn",
+   "m": "menabung; tabungan"
+  },
+  {
+   "id": "2281",
+   "h": "电商",
+   "p": "diànshāng",
+   "m": "e-commerce, toko online"
+  },
+  {
+   "id": "2314",
+   "h": "二手",
+   "p": "èrshǒu",
+   "m": "bekas, second"
+  },
+  {
+   "id": "2329",
+   "h": "繁荣",
+   "p": "fánróng",
+   "m": "makmur; memakmurkan"
+  },
+  {
+   "id": "2370",
+   "h": "富",
+   "p": "fù",
+   "m": "kaya"
+  },
+  {
+   "id": "2374",
+   "h": "富有",
+   "p": "fùyǒu",
+   "m": "kaya; penuh dengan"
+  },
+  {
+   "id": "2387",
+   "h": "高档",
+   "p": "gāodàng",
+   "m": "kelas atas, mewah"
+  },
+  {
+   "id": "2494",
+   "h": "花费",
+   "p": "huāfèi",
+   "m": "menghabiskan (uang, waktu)"
+  },
+  {
+   "id": "2498",
+   "h": "话费",
+   "p": "huàfèi",
+   "m": "biaya telepon, pulsa"
+  },
+  {
+   "id": "2512",
+   "h": "汇率",
+   "p": "huìlǜ",
+   "m": "kurs, nilai tukar"
+  },
+  {
+   "id": "2518",
+   "h": "货物",
+   "p": "huòwù",
+   "m": "barang, muatan"
+  },
+  {
+   "id": "2590",
+   "h": "交易",
+   "p": "jiāoyì",
+   "m": "berdagang; transaksi"
+  },
+  {
+   "id": "2604",
+   "h": "节省",
+   "p": "jiéshěng",
+   "m": "menghemat"
+  },
+  {
+   "id": "2615",
+   "h": "进口",
+   "p": "jìnkǒu",
+   "m": "mengimpor"
+  },
+  {
+   "id": "2679",
+   "h": "亏",
+   "p": "kuī",
+   "m": "merugi"
+  },
+  {
+   "id": "2708",
+   "h": "利润",
+   "p": "lìrùn",
+   "m": "laba, keuntungan"
+  },
+  {
+   "id": "2709",
+   "h": "利益",
+   "p": "lìyì",
+   "m": "kepentingan, keuntungan"
+  },
+  {
+   "id": "2749",
+   "h": "买卖",
+   "p": "mǎimai",
+   "m": "jual beli, bisnis"
+  },
+  {
+   "id": "2815",
+   "h": "赔",
+   "p": "péi",
+   "m": "mengganti rugi"
+  },
+  {
+   "id": "2821",
+   "h": "配送",
+   "p": "pèisòng",
+   "m": "mengantar (barang)"
+  },
+  {
+   "id": "2868",
+   "h": "欠",
+   "p": "qiàn",
+   "m": "berutang"
+  },
+  {
+   "id": "2894",
+   "h": "穷",
+   "p": "qióng",
+   "m": "miskin"
+  },
+  {
+   "id": "2924",
+   "h": "人民币",
+   "p": "rénmínbì",
+   "m": "renminbi (RMB)"
+  },
+  {
+   "id": "2958",
+   "h": "商家",
+   "p": "shāngjiā",
+   "m": "penjual, pedagang"
+  }
+ ]
+}

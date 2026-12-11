@@ -1,0 +1,80 @@
+{
+ "id": "hsk1-19",
+ "title": "HSK 1 · Bab 19: Kosakata Lain-lain",
+ "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "爱",
+   "p": "ài",
+   "m": "cinta, mencintai, suka"
+  },
+  {
+   "id": "18",
+   "h": "唱",
+   "p": "chàng",
+   "m": "menyanyi"
+  },
+  {
+   "id": "38",
+   "h": "电影",
+   "p": "diànyǐng",
+   "m": "film"
+  },
+  {
+   "id": "57",
+   "h": "高兴",
+   "p": "gāoxìng",
+   "m": "senang, gembira"
+  },
+  {
+   "id": "58",
+   "h": "歌",
+   "p": "gē",
+   "m": "lagu"
+  },
+  {
+   "id": "62",
+   "h": "公司",
+   "p": "gōngsī",
+   "m": "perusahaan, kantor"
+  },
+  {
+   "id": "63",
+   "h": "工作",
+   "p": "gōngzuò",
+   "m": "bekerja; pekerjaan"
+  },
+  {
+   "id": "176",
+   "h": "上班",
+   "p": "shàngbān",
+   "m": "berangkat kerja, masuk kerja"
+  },
+  {
+   "id": "187",
+   "h": "事",
+   "p": "shì",
+   "m": "urusan, hal, perkara"
+  },
+  {
+   "id": "214",
+   "h": "玩",
+   "p": "wán",
+   "m": "bermain"
+  },
+  {
+   "id": "225",
+   "h": "喜欢",
+   "p": "xǐhuan",
+   "m": "suka"
+  },
+  {
+   "id": "228",
+   "h": "下班",
+   "p": "xiàbān",
+   "m": "pulang kerja"
+  }
+ ]
+}

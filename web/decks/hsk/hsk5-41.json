@@ -1,0 +1,254 @@
+{
+ "id": "hsk5-41",
+ "title": "HSK 5 · Bab 41: Benda & Konsep Umum (1/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2020",
+   "h": "宝",
+   "p": "bǎo",
+   "m": "harta, permata"
+  },
+  {
+   "id": "2038",
+   "h": "背景",
+   "p": "bèijǐng",
+   "m": "latar belakang"
+  },
+  {
+   "id": "2044",
+   "h": "本质",
+   "p": "běnzhì",
+   "m": "hakikat, esensi"
+  },
+  {
+   "id": "2063",
+   "h": "表面",
+   "p": "biǎomiàn",
+   "m": "permukaan"
+  },
+  {
+   "id": "2087",
+   "h": "彩色",
+   "p": "cǎisè",
+   "m": "berwarna"
+  },
+  {
+   "id": "2100",
+   "h": "差别",
+   "p": "chābié",
+   "m": "perbedaan"
+  },
+  {
+   "id": "2101",
+   "h": "差距",
+   "p": "chājù",
+   "m": "kesenjangan, selisih"
+  },
+  {
+   "id": "2108",
+   "h": "长处",
+   "p": "chángchù",
+   "m": "kelebihan, kekuatan"
+  },
+  {
+   "id": "2139",
+   "h": "成分",
+   "p": "chéngfèn",
+   "m": "unsur, komposisi"
+  },
+  {
+   "id": "2140",
+   "h": "成果",
+   "p": "chéngguǒ",
+   "m": "hasil, buah (usaha)"
+  },
+  {
+   "id": "2211",
+   "h": "措施",
+   "p": "cuòshī",
+   "m": "langkah, tindakan"
+  },
+  {
+   "id": "2227",
+   "h": "大事",
+   "p": "dàshì",
+   "m": "peristiwa penting"
+  },
+  {
+   "id": "2301",
+   "h": "短处",
+   "p": "duǎnchù",
+   "m": "kekurangan, kelemahan"
+  },
+  {
+   "id": "2337",
+   "h": "范围",
+   "p": "fànwéi",
+   "m": "ruang lingkup, cakupan"
+  },
+  {
+   "id": "2358",
+   "h": "丰富多彩",
+   "p": "fēngfù-duōcǎi",
+   "m": "beraneka ragam dan semarak"
+  },
+  {
+   "id": "2359",
+   "h": "风格",
+   "p": "fēnggé",
+   "m": "gaya"
+  },
+  {
+   "id": "2362",
+   "h": "风险",
+   "p": "fēngxiǎn",
+   "m": "risiko"
+  },
+  {
+   "id": "2411",
+   "h": "功能",
+   "p": "gōngnéng",
+   "m": "fungsi"
+  },
+  {
+   "id": "2416",
+   "h": "工艺",
+   "p": "gōngyì",
+   "m": "kerajinan, teknik pembuatan"
+  },
+  {
+   "id": "2438",
+   "h": "光线",
+   "p": "guāngxiàn",
+   "m": "cahaya, pencahayaan"
+  },
+  {
+   "id": "2443",
+   "h": "规律",
+   "p": "guīlǜ",
+   "m": "hukum, pola; teratur"
+  },
+  {
+   "id": "2469",
+   "h": "好评",
+   "p": "hǎopíng",
+   "m": "ulasan positif"
+  },
+  {
+   "id": "2500",
+   "h": "话题",
+   "p": "huàtí",
+   "m": "topik"
+  },
+  {
+   "id": "2502",
+   "h": "环节",
+   "p": "huánjié",
+   "m": "tahap, bagian"
+  },
+  {
+   "id": "2513",
+   "h": "婚礼",
+   "p": "hūnlǐ",
+   "m": "upacara pernikahan"
+  },
+  {
+   "id": "2563",
+   "h": "价值",
+   "p": "jiàzhí",
+   "m": "nilai"
+  },
+  {
+   "id": "2592",
+   "h": "角度",
+   "p": "jiǎodù",
+   "m": "sudut pandang, sudut"
+  },
+  {
+   "id": "2601",
+   "h": "结构",
+   "p": "jiégòu",
+   "m": "struktur"
+  },
+  {
+   "id": "2613",
+   "h": "进步",
+   "p": "jìnbù",
+   "m": "maju; kemajuan"
+  },
+  {
+   "id": "2647",
+   "h": "角色",
+   "p": "juésè",
+   "m": "peran"
+  },
+  {
+   "id": "2671",
+   "h": "空间",
+   "p": "kōngjiān",
+   "m": "ruang"
+  },
+  {
+   "id": "2676",
+   "h": "库",
+   "p": "kù",
+   "m": "gudang"
+  },
+  {
+   "id": "2693",
+   "h": "类",
+   "p": "lèi",
+   "m": "jenis, golongan"
+  },
+  {
+   "id": "2696",
+   "h": "类型",
+   "p": "lèixíng",
+   "m": "tipe, jenis"
+  },
+  {
+   "id": "2704",
+   "h": "力",
+   "p": "lì",
+   "m": "kekuatan, tenaga"
+  },
+  {
+   "id": "2707",
+   "h": "力量",
+   "p": "lìliàng",
+   "m": "kekuatan"
+  },
+  {
+   "id": "2730",
+   "h": "领域",
+   "p": "lǐngyù",
+   "m": "bidang"
+  },
+  {
+   "id": "2753",
+   "h": "毛病",
+   "p": "máobìng",
+   "m": "kebiasaan buruk, kerusakan"
+  },
+  {
+   "id": "2764",
+   "h": "秘密",
+   "p": "mìmì",
+   "m": "rahasia"
+  },
+  {
+   "id": "2767",
+   "h": "面",
+   "p": "miàn",
+   "m": "muka, permukaan; tepung, mi"
+  },
+  {
+   "id": "2773",
+   "h": "名称",
+   "p": "míngchēng",
+   "m": "nama (benda)"
+  }
+ ]
+}

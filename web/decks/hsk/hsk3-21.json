@@ -1,0 +1,62 @@
+{
+ "id": "hsk3-21",
+ "title": "HSK 3 · Bab 21: Kosakata Lain-lain",
+ "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "543",
+   "h": "不行",
+   "p": "bùxíng",
+   "m": "tidak boleh, tidak bisa; payah"
+  },
+  {
+   "id": "677",
+   "h": "欢迎",
+   "p": "huānyíng",
+   "m": "menyambut, selamat datang"
+  },
+  {
+   "id": "689",
+   "h": "机会",
+   "p": "jīhuì",
+   "m": "kesempatan"
+  },
+  {
+   "id": "772",
+   "h": "名单",
+   "p": "míngdān",
+   "m": "daftar nama"
+  },
+  {
+   "id": "831",
+   "h": "声音",
+   "p": "shēngyīn",
+   "m": "suara, bunyi"
+  },
+  {
+   "id": "846",
+   "h": "水平",
+   "p": "shuǐpíng",
+   "m": "tingkat, taraf, kemampuan"
+  },
+  {
+   "id": "878",
+   "h": "文化",
+   "p": "wénhuà",
+   "m": "budaya"
+  },
+  {
+   "id": "908",
+   "h": "行",
+   "p": "xíng",
+   "m": "boleh, bisa; oke"
+  },
+  {
+   "id": "964",
+   "h": "怎么办",
+   "p": "zěnme bàn",
+   "m": "bagaimana ini, harus bagaimana"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "hsk2-13",
+ "title": "HSK 2 · Bab 13: Kata Sifat & Keadaan",
+ "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "303",
+   "h": "白色",
+   "p": "báisè",
+   "m": "warna putih"
+  },
+  {
+   "id": "312",
+   "h": "不错",
+   "p": "búcuò",
+   "m": "lumayan, bagus"
+  },
+  {
+   "id": "314",
+   "h": "长",
+   "p": "cháng",
+   "m": "panjang"
+  },
+  {
+   "id": "326",
+   "h": "错",
+   "p": "cuò",
+   "m": "salah"
+  },
+  {
+   "id": "341",
+   "h": "高",
+   "p": "gāo",
+   "m": "tinggi"
+  },
+  {
+   "id": "353",
+   "h": "黑色",
+   "p": "hēisè",
+   "m": "warna hitam"
+  },
+  {
+   "id": "355",
+   "h": "红色",
+   "p": "hóngsè",
+   "m": "warna merah"
+  },
+  {
+   "id": "360",
+   "h": "坏",
+   "p": "huài",
+   "m": "rusak, jahat, buruk"
+  },
+  {
+   "id": "371",
+   "h": "近",
+   "p": "jìn",
+   "m": "dekat"
+  },
+  {
+   "id": "384",
+   "h": "快",
+   "p": "kuài",
+   "m": "cepat; segera"
+  },
+  {
+   "id": "396",
+   "h": "绿色",
+   "p": "lǜsè",
+   "m": "warna hijau"
+  },
+  {
+   "id": "397",
+   "h": "慢",
+   "p": "màn",
+   "m": "lambat, pelan"
+  },
+  {
+   "id": "466",
+   "h": "颜色",
+   "p": "yánsè",
+   "m": "warna"
+  },
+  {
+   "id": "484",
+   "h": "远",
+   "p": "yuǎn",
+   "m": "jauh"
+  }
+ ]
+}

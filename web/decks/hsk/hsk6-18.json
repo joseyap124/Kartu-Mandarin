@@ -1,0 +1,188 @@
+{
+ "id": "hsk6-18",
+ "title": "HSK 6 · Bab 18: Pekerjaan & Bisnis (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "4403",
+   "h": "会计",
+   "p": "kuàijì",
+   "m": "akuntan"
+  },
+  {
+   "id": "4423",
+   "h": "劳动力",
+   "p": "láodònglì",
+   "m": "tenaga kerja"
+  },
+  {
+   "id": "4454",
+   "h": "流程",
+   "p": "liúchéng",
+   "m": "alur proses"
+  },
+  {
+   "id": "4468",
+   "h": "录用",
+   "p": "lùyòng",
+   "m": "menerima (pegawai)"
+  },
+  {
+   "id": "4606",
+   "h": "破产",
+   "p": "pòchǎn",
+   "m": "bangkrut"
+  },
+  {
+   "id": "4671",
+   "h": "求职",
+   "p": "qiúzhí",
+   "m": "mencari kerja"
+  },
+  {
+   "id": "4699",
+   "h": "人事",
+   "p": "rénshì",
+   "m": "urusan personalia; dunia manusia"
+  },
+  {
+   "id": "4748",
+   "h": "上级",
+   "p": "shàngjí",
+   "m": "atasan"
+  },
+  {
+   "id": "4756",
+   "h": "社",
+   "p": "shè",
+   "m": "organisasi, perkumpulan"
+  },
+  {
+   "id": "4805",
+   "h": "事务",
+   "p": "shìwù",
+   "m": "urusan, tugas"
+  },
+  {
+   "id": "4862",
+   "h": "谈判",
+   "p": "tánpàn",
+   "m": "bernegosiasi"
+  },
+  {
+   "id": "4876",
+   "h": "特长",
+   "p": "tècháng",
+   "m": "keahlian khusus"
+  },
+  {
+   "id": "4937",
+   "h": "团体",
+   "p": "tuántǐ",
+   "m": "kelompok, organisasi"
+  },
+  {
+   "id": "4940",
+   "h": "推销",
+   "p": "tuīxiāo",
+   "m": "memasarkan, menjajakan"
+  },
+  {
+   "id": "5017",
+   "h": "下线",
+   "p": "xiàxiàn",
+   "m": "keluar (offline); berhenti produksi"
+  },
+  {
+   "id": "5057",
+   "h": "协会",
+   "p": "xiéhuì",
+   "m": "asosiasi, perhimpunan"
+  },
+  {
+   "id": "5195",
+   "h": "用人",
+   "p": "yòngrén",
+   "m": "memakai orang, merekrut"
+  },
+  {
+   "id": "5237",
+   "h": "运营",
+   "p": "yùnyíng",
+   "m": "mengoperasikan (bisnis, layanan)"
+  },
+  {
+   "id": "5300",
+   "h": "值班",
+   "p": "zhíbān",
+   "m": "piket, bertugas jaga"
+  },
+  {
+   "id": "5301",
+   "h": "职位",
+   "p": "zhíwèi",
+   "m": "jabatan, posisi"
+  },
+  {
+   "id": "5302",
+   "h": "职务",
+   "p": "zhíwù",
+   "m": "jabatan, tugas"
+  },
+  {
+   "id": "5303",
+   "h": "职员",
+   "p": "zhíyuán",
+   "m": "pegawai, staf"
+  },
+  {
+   "id": "5304",
+   "h": "职责",
+   "p": "zhízé",
+   "m": "tanggung jawab jabatan"
+  },
+  {
+   "id": "5315",
+   "h": "治理",
+   "p": "zhìlǐ",
+   "m": "mengelola, menanggulangi"
+  },
+  {
+   "id": "5316",
+   "h": "制品",
+   "p": "zhìpǐn",
+   "m": "produk (olahan)"
+  },
+  {
+   "id": "5344",
+   "h": "主办",
+   "p": "zhǔbàn",
+   "m": "menyelenggarakan"
+  },
+  {
+   "id": "5347",
+   "h": "主管",
+   "p": "zhǔguǎn",
+   "m": "membawahi; supervisor, manajer"
+  },
+  {
+   "id": "5353",
+   "h": "助理",
+   "p": "zhùlǐ",
+   "m": "asisten"
+  },
+  {
+   "id": "5354",
+   "h": "助手",
+   "p": "zhùshǒu",
+   "m": "asisten, pembantu"
+  },
+  {
+   "id": "5387",
+   "h": "总裁",
+   "p": "zǒngcái",
+   "m": "presiden direktur, CEO"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "hsk4-22",
+ "title": "HSK 4 · Bab 22: Kata Kerja & Tindakan (2/3)",
+ "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1336",
+   "h": "加快",
+   "p": "jiākuài",
+   "m": "mempercepat"
+  },
+  {
+   "id": "1337",
+   "h": "加强",
+   "p": "jiāqiáng",
+   "m": "memperkuat"
+  },
+  {
+   "id": "1338",
+   "h": "加入",
+   "p": "jiārù",
+   "m": "bergabung"
+  },
+  {
+   "id": "1349",
+   "h": "减",
+   "p": "jiǎn",
+   "m": "mengurangi, mengurangkan"
+  },
+  {
+   "id": "1350",
+   "h": "减轻",
+   "p": "jiǎnqīng",
+   "m": "meringankan"
+  },
+  {
+   "id": "1351",
+   "h": "减少",
+   "p": "jiǎnshǎo",
+   "m": "mengurangi"
+  },
+  {
+   "id": "1362",
+   "h": "降",
+   "p": "jiàng",
+   "m": "turun, menurunkan"
+  },
+  {
+   "id": "1363",
+   "h": "降低",
+   "p": "jiàngdī",
+   "m": "menurunkan"
+  },
+  {
+   "id": "1367",
+   "h": "交",
+   "p": "jiāo",
+   "m": "menyerahkan, membayar; berteman"
+  },
+  {
+   "id": "1380",
+   "h": "接受",
+   "p": "jiēshòu",
+   "m": "menerima"
+  },
+  {
+   "id": "1381",
+   "h": "接着",
+   "p": "jiēzhe",
+   "m": "melanjutkan; lalu, kemudian"
+  },
+  {
+   "id": "1392",
+   "h": "进入",
+   "p": "jìnrù",
+   "m": "memasuki"
+  },
+  {
+   "id": "1393",
+   "h": "进行",
+   "p": "jìnxíng",
+   "m": "melakukan, mengadakan"
+  },
+  {
+   "id": "1395",
+   "h": "精彩",
+   "p": "jīngcǎi",
+   "m": "menarik, hebat, seru"
+  },
+  {
+   "id": "1398",
+   "h": "经历",
+   "p": "jīnglì",
+   "m": "mengalami; pengalaman"
+  },
+  {
+   "id": "1409",
+   "h": "举",
+   "p": "jǔ",
+   "m": "mengangkat"
+  },
+  {
+   "id": "1410",
+   "h": "举办",
+   "p": "jǔbàn",
+   "m": "menyelenggarakan"
+  },
+  {
+   "id": "1412",
+   "h": "举行",
+   "p": "jǔxíng",
+   "m": "mengadakan"
+  },
+  {
+   "id": "1413",
+   "h": "聚",
+   "p": "jù",
+   "m": "berkumpul"
+  },
+  {
+   "id": "1417",
+   "h": "距离",
+   "p": "jùlí",
+   "m": "berjarak; jarak"
+  },
+  {
+   "id": "1447",
+   "h": "拉",
+   "p": "lā",
+   "m": "menarik"
+  },
+  {
+   "id": "1450",
+   "h": "来不及",
+   "p": "láibují",
+   "m": "tidak sempat"
+  },
+  {
+   "id": "1451",
+   "h": "来得及",
+   "p": "láidejí",
+   "m": "masih sempat"
+  },
+  {
+   "id": "1472",
+   "h": "量",
+   "p": "liáng",
+   "m": "mengukur"
+  },
+  {
+   "id": "1482",
+   "h": "留",
+   "p": "liú",
+   "m": "tinggal, meninggalkan, menyisakan"
+  },
+  {
+   "id": "1485",
+   "h": "留下",
+   "p": "liúxia",
+   "m": "meninggalkan, menyisakan"
+  },
+  {
+   "id": "1493",
+   "h": "落",
+   "p": "luò",
+   "m": "jatuh, turun"
+  },
+  {
+   "id": "1538",
+   "h": "弄",
+   "p": "nòng",
+   "m": "melakukan, mengerjakan, membuat"
+  },
+  {
+   "id": "1543",
+   "h": "排",
+   "p": "pái",
+   "m": "berbaris, menyusun; baris; (kata satuan untuk deretan)"
+  },
+  {
+   "id": "1545",
+   "h": "排队",
+   "p": "páiduì",
+   "m": "antre"
+  },
+  {
+   "id": "1549",
+   "h": "陪",
+   "p": "péi",
+   "m": "menemani"
+  },
+  {
+   "id": "1569",
+   "h": "起到",
+   "p": "qǐdào",
+   "m": "berperan, menimbulkan (efek)"
+  },
+  {
+   "id": "1580",
+   "h": "敲",
+   "p": "qiāo",
+   "m": "mengetuk"
+  },
+  {
+   "id": "1595",
+   "h": "取",
+   "p": "qǔ",
+   "m": "mengambil"
+  },
+  {
+   "id": "1596",
+   "h": "取得",
+   "p": "qǔdé",
+   "m": "memperoleh, meraih"
+  },
+  {
+   "id": "1597",
+   "h": "取消",
+   "p": "qǔxiāo",
+   "m": "membatalkan"
+  },
+  {
+   "id": "1603",
+   "h": "缺",
+   "p": "quē",
+   "m": "kurang, kekurangan"
+  },
+  {
+   "id": "1605",
+   "h": "缺少",
+   "p": "quēshǎo",
+   "m": "kekurangan, kurang"
+  },
+  {
+   "id": "1615",
+   "h": "扔",
+   "p": "rēng",
+   "m": "membuang, melempar"
+  },
+  {
+   "id": "1622",
+   "h": "入",
+   "p": "rù",
+   "m": "masuk"
+  }
+ ]
+}

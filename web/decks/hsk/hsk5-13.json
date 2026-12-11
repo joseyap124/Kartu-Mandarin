@@ -1,0 +1,290 @@
+{
+ "id": "hsk5-13",
+ "title": "HSK 5 · Bab 13: Tempat & Arah",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2037",
+   "h": "背后",
+   "p": "bèihòu",
+   "m": "di balik, di belakang"
+  },
+  {
+   "id": "2041",
+   "h": "本地",
+   "p": "běndì",
+   "m": "lokal, setempat"
+  },
+  {
+   "id": "2059",
+   "h": "便利店",
+   "p": "biànlìdiàn",
+   "m": "minimarket"
+  },
+  {
+   "id": "2072",
+   "h": "博物馆",
+   "p": "bówùguǎn",
+   "m": "museum"
+  },
+  {
+   "id": "2116",
+   "h": "场所",
+   "p": "chǎngsuǒ",
+   "m": "tempat"
+  },
+  {
+   "id": "2121",
+   "h": "朝",
+   "p": "cháo",
+   "m": "menghadap; ke arah"
+  },
+  {
+   "id": "2144",
+   "h": "城区",
+   "p": "chéngqū",
+   "m": "wilayah kota"
+  },
+  {
+   "id": "2182",
+   "h": "处",
+   "p": "chù",
+   "m": "tempat, bagian"
+  },
+  {
+   "id": "2226",
+   "h": "大厦",
+   "p": "dàshà",
+   "m": "gedung besar"
+  },
+  {
+   "id": "2245",
+   "h": "当地",
+   "p": "dāngdì",
+   "m": "setempat, lokal"
+  },
+  {
+   "id": "2248",
+   "h": "当中",
+   "p": "dāngzhōng",
+   "m": "di tengah, di antara"
+  },
+  {
+   "id": "2272",
+   "h": "地区",
+   "p": "dìqū",
+   "m": "daerah, wilayah"
+  },
+  {
+   "id": "2274",
+   "h": "地下",
+   "p": "dìxià",
+   "m": "bawah tanah"
+  },
+  {
+   "id": "2338",
+   "h": "方",
+   "p": "fāng",
+   "m": "persegi; arah, pihak"
+  },
+  {
+   "id": "2341",
+   "h": "房屋",
+   "p": "fángwū",
+   "m": "rumah, bangunan"
+  },
+  {
+   "id": "2347",
+   "h": "非洲",
+   "p": "Fēizhōu",
+   "m": "Afrika"
+  },
+  {
+   "id": "2428",
+   "h": "故乡",
+   "p": "gùxiāng",
+   "m": "kampung halaman"
+  },
+  {
+   "id": "2440",
+   "h": "广场",
+   "p": "guǎngchǎng",
+   "m": "alun-alun, plaza"
+  },
+  {
+   "id": "2461",
+   "h": "海外",
+   "p": "hǎiwài",
+   "m": "luar negeri"
+  },
+  {
+   "id": "2491",
+   "h": "胡同",
+   "p": "hútòng",
+   "m": "gang (hutong)"
+  },
+  {
+   "id": "2493",
+   "h": "户外",
+   "p": "hùwài",
+   "m": "luar ruangan, alam terbuka"
+  },
+  {
+   "id": "2579",
+   "h": "建筑",
+   "p": "jiànzhù",
+   "m": "membangun; bangunan, arsitektur"
+  },
+  {
+   "id": "2627",
+   "h": "酒吧",
+   "p": "jiǔbā",
+   "m": "bar"
+  },
+  {
+   "id": "2702",
+   "h": "里头",
+   "p": "lǐtou",
+   "m": "dalam, di dalam"
+  },
+  {
+   "id": "2739",
+   "h": "陆地",
+   "p": "lùdì",
+   "m": "daratan"
+  },
+  {
+   "id": "2795",
+   "h": "内部",
+   "p": "nèibù",
+   "m": "bagian dalam, internal"
+  },
+  {
+   "id": "2808",
+   "h": "欧洲",
+   "p": "Ōuzhōu",
+   "m": "Eropa"
+  },
+  {
+   "id": "2896",
+   "h": "区域",
+   "p": "qūyù",
+   "m": "kawasan, wilayah"
+  },
+  {
+   "id": "2951",
+   "h": "山区",
+   "p": "shānqū",
+   "m": "daerah pegunungan"
+  },
+  {
+   "id": "2965",
+   "h": "上下",
+   "p": "shàngxià",
+   "m": "atas dan bawah; sekitar"
+  },
+  {
+   "id": "2999",
+   "h": "省份",
+   "p": "shěngfèn",
+   "m": "provinsi"
+  },
+  {
+   "id": "3000",
+   "h": "省会",
+   "p": "shěnghuì",
+   "m": "ibu kota provinsi"
+  },
+  {
+   "id": "3081",
+   "h": "四处",
+   "p": "sìchù",
+   "m": "ke mana-mana, di segala tempat"
+  },
+  {
+   "id": "3083",
+   "h": "四周",
+   "p": "sìzhōu",
+   "m": "sekeliling"
+  },
+  {
+   "id": "3167",
+   "h": "外部",
+   "p": "wàibù",
+   "m": "bagian luar, eksternal"
+  },
+  {
+   "id": "3198",
+   "h": "位置",
+   "p": "wèizhì",
+   "m": "posisi, letak"
+  },
+  {
+   "id": "3237",
+   "h": "县",
+   "p": "xiàn",
+   "m": "kabupaten"
+  },
+  {
+   "id": "3238",
+   "h": "现场",
+   "p": "xiànchǎng",
+   "m": "lokasi kejadian, tempat langsung"
+  },
+  {
+   "id": "3246",
+   "h": "乡",
+   "p": "xiāng",
+   "m": "desa, kampung"
+  },
+  {
+   "id": "3248",
+   "h": "乡村",
+   "p": "xiāngcūn",
+   "m": "pedesaan"
+  },
+  {
+   "id": "3260",
+   "h": "向上",
+   "p": "xiàngshàng",
+   "m": "ke atas, maju"
+  },
+  {
+   "id": "3404",
+   "h": "邮局",
+   "p": "yóujú",
+   "m": "kantor pos"
+  },
+  {
+   "id": "3442",
+   "h": "在场",
+   "p": "zàichǎng",
+   "m": "hadir di tempat"
+  },
+  {
+   "id": "3520",
+   "h": "中华",
+   "p": "Zhōnghuá",
+   "m": "Tiongkok (Zhonghua)"
+  },
+  {
+   "id": "3525",
+   "h": "中外",
+   "p": "zhōngwài",
+   "m": "Tiongkok dan luar negeri"
+  },
+  {
+   "id": "3526",
+   "h": "中心",
+   "p": "zhōngxīn",
+   "m": "pusat"
+  },
+  {
+   "id": "3552",
+   "h": "住址",
+   "p": "zhùzhǐ",
+   "m": "alamat tempat tinggal"
+  }
+ ]
+}

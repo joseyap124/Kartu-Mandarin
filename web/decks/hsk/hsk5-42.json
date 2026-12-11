@@ -1,0 +1,248 @@
+{
+ "id": "hsk5-42",
+ "title": "HSK 5 · Bab 42: Benda & Konsep Umum (2/2)",
+ "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "2783",
+   "h": "模式",
+   "p": "móshì",
+   "m": "pola, model"
+  },
+  {
+   "id": "2834",
+   "h": "品质",
+   "p": "pǐnzhì",
+   "m": "kualitas"
+  },
+  {
+   "id": "2835",
+   "h": "品种",
+   "p": "pǐnzhǒng",
+   "m": "jenis, varietas"
+  },
+  {
+   "id": "2854",
+   "h": "奇迹",
+   "p": "qíjì",
+   "m": "keajaiban"
+  },
+  {
+   "id": "2888",
+   "h": "轻重",
+   "p": "qīngzhòng",
+   "m": "berat ringan, prioritas"
+  },
+  {
+   "id": "2890",
+   "h": "情景",
+   "p": "qíngjǐng",
+   "m": "situasi, pemandangan"
+  },
+  {
+   "id": "2895",
+   "h": "趋势",
+   "p": "qūshì",
+   "m": "kecenderungan, tren"
+  },
+  {
+   "id": "2922",
+   "h": "人力",
+   "p": "rénlì",
+   "m": "tenaga manusia"
+  },
+  {
+   "id": "2943",
+   "h": "色彩",
+   "p": "sècǎi",
+   "m": "warna, nuansa"
+  },
+  {
+   "id": "3015",
+   "h": "实力",
+   "p": "shílì",
+   "m": "kekuatan nyata, kemampuan"
+  },
+  {
+   "id": "3035",
+   "h": "事实",
+   "p": "shìshí",
+   "m": "fakta"
+  },
+  {
+   "id": "3037",
+   "h": "事物",
+   "p": "shìwù",
+   "m": "benda, hal"
+  },
+  {
+   "id": "3052",
+   "h": "手续",
+   "p": "shǒuxù",
+   "m": "prosedur, formalitas"
+  },
+  {
+   "id": "3108",
+   "h": "特色",
+   "p": "tèsè",
+   "m": "ciri khas"
+  },
+  {
+   "id": "3111",
+   "h": "特征",
+   "p": "tèzhēng",
+   "m": "ciri, karakteristik"
+  },
+  {
+   "id": "3214",
+   "h": "五颜六色",
+   "p": "wǔyán-liùsè",
+   "m": "warna-warni"
+  },
+  {
+   "id": "3220",
+   "h": "物质",
+   "p": "wùzhì",
+   "m": "materi, zat"
+  },
+  {
+   "id": "3227",
+   "h": "细节",
+   "p": "xìjié",
+   "m": "detail, rincian"
+  },
+  {
+   "id": "3243",
+   "h": "现象",
+   "p": "xiànxiàng",
+   "m": "fenomena, gejala"
+  },
+  {
+   "id": "3245",
+   "h": "现状",
+   "p": "xiànzhuàng",
+   "m": "keadaan sekarang"
+  },
+  {
+   "id": "3254",
+   "h": "响声",
+   "p": "xiǎngshēng",
+   "m": "suara, bunyi"
+  },
+  {
+   "id": "3291",
+   "h": "形式",
+   "p": "xíngshì",
+   "m": "bentuk, format"
+  },
+  {
+   "id": "3292",
+   "h": "形势",
+   "p": "xíngshì",
+   "m": "situasi, keadaan"
+  },
+  {
+   "id": "3294",
+   "h": "行为",
+   "p": "xíngwéi",
+   "m": "perilaku"
+  },
+  {
+   "id": "3296",
+   "h": "形状",
+   "p": "xíngzhuàng",
+   "m": "bentuk, wujud"
+  },
+  {
+   "id": "3299",
+   "h": "性质",
+   "p": "xìngzhì",
+   "m": "sifat, hakikat"
+  },
+  {
+   "id": "3334",
+   "h": "样式",
+   "p": "yàngshì",
+   "m": "model, gaya"
+  },
+  {
+   "id": "3373",
+   "h": "因素",
+   "p": "yīnsù",
+   "m": "faktor"
+  },
+  {
+   "id": "3395",
+   "h": "用途",
+   "p": "yòngtú",
+   "m": "kegunaan"
+  },
+  {
+   "id": "3400",
+   "h": "优势",
+   "p": "yōushì",
+   "m": "keunggulan"
+  },
+  {
+   "id": "3409",
+   "h": "有害",
+   "p": "yǒu hài",
+   "m": "berbahaya, merugikan"
+  },
+  {
+   "id": "3430",
+   "h": "原有",
+   "p": "yuán yǒu",
+   "m": "yang sudah ada sebelumnya"
+  },
+  {
+   "id": "3491",
+   "h": "整体",
+   "p": "zhěngtǐ",
+   "m": "keseluruhan"
+  },
+  {
+   "id": "3513",
+   "h": "智慧",
+   "p": "zhìhuì",
+   "m": "kebijaksanaan"
+  },
+  {
+   "id": "3529",
+   "h": "种类",
+   "p": "zhǒnglèi",
+   "m": "jenis, macam"
+  },
+  {
+   "id": "3547",
+   "h": "主题",
+   "p": "zhǔtí",
+   "m": "tema"
+  },
+  {
+   "id": "3563",
+   "h": "状况",
+   "p": "zhuàngkuàng",
+   "m": "keadaan, kondisi"
+  },
+  {
+   "id": "3564",
+   "h": "状态",
+   "p": "zhuàngtài",
+   "m": "keadaan, status"
+  },
+  {
+   "id": "3571",
+   "h": "资源",
+   "p": "zīyuán",
+   "m": "sumber daya"
+  },
+  {
+   "id": "3584",
+   "h": "总体",
+   "p": "zǒngtǐ",
+   "m": "keseluruhan"
+  }
+ ]
+}

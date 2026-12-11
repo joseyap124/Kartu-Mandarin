@@ -1,0 +1,296 @@
+{
+ "id": "hsk6-41",
+ "title": "HSK 6 · Bab 41: Kata Kerja & Tindakan (6/6)",
+ "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "5120",
+   "h": "仰",
+   "p": "yǎng",
+   "m": "menengadah"
+  },
+  {
+   "id": "5137",
+   "h": "依赖",
+   "p": "yīlài",
+   "m": "bergantung pada"
+  },
+  {
+   "id": "5173",
+   "h": "抑制",
+   "p": "yìzhì",
+   "m": "menahan, menekan"
+  },
+  {
+   "id": "5178",
+   "h": "引",
+   "p": "yǐn",
+   "m": "menuntun, mengutip; menarik"
+  },
+  {
+   "id": "5179",
+   "h": "隐藏",
+   "p": "yǐncáng",
+   "m": "menyembunyikan"
+  },
+  {
+   "id": "5180",
+   "h": "引导",
+   "p": "yǐndǎo",
+   "m": "membimbing, mengarahkan"
+  },
+  {
+   "id": "5181",
+   "h": "引发",
+   "p": "yǐnfā",
+   "m": "memicu"
+  },
+  {
+   "id": "5182",
+   "h": "引入",
+   "p": "yǐnrù",
+   "m": "memperkenalkan, memasukkan"
+  },
+  {
+   "id": "5190",
+   "h": "涌现",
+   "p": "yǒngxiàn",
+   "m": "bermunculan"
+  },
+  {
+   "id": "5197",
+   "h": "优化",
+   "p": "yōuhuà",
+   "m": "mengoptimalkan"
+  },
+  {
+   "id": "5198",
+   "h": "优先",
+   "p": "yōuxiān",
+   "m": "mendahulukan, prioritas"
+  },
+  {
+   "id": "5204",
+   "h": "有劲",
+   "p": "yǒujìn",
+   "m": "bertenaga; menarik, asyik"
+  },
+  {
+   "id": "5210",
+   "h": "预定",
+   "p": "yùdìng",
+   "m": "memesan (reservasi)"
+  },
+  {
+   "id": "5228",
+   "h": "约束",
+   "p": "yuēshù",
+   "m": "mengekang, membatasi"
+  },
+  {
+   "id": "5248",
+   "h": "遭到",
+   "p": "zāodào",
+   "m": "mengalami (hal buruk), dikenai"
+  },
+  {
+   "id": "5249",
+   "h": "遭受",
+   "p": "zāoshòu",
+   "m": "menderita (kerugian, serangan)"
+  },
+  {
+   "id": "5250",
+   "h": "遭遇",
+   "p": "zāoyù",
+   "m": "mengalami (hal buruk); pengalaman pahit"
+  },
+  {
+   "id": "5252",
+   "h": "造型",
+   "p": "zàoxíng",
+   "m": "membentuk; bentuk, gaya"
+  },
+  {
+   "id": "5254",
+   "h": "扎",
+   "p": "zhā",
+   "m": "menusuk; mengikat; menetap"
+  },
+  {
+   "id": "5256",
+   "h": "粘",
+   "p": "zhān",
+   "m": "menempel, merekat"
+  },
+  {
+   "id": "5261",
+   "h": "占据",
+   "p": "zhànjù",
+   "m": "menduduki, menguasai"
+  },
+  {
+   "id": "5262",
+   "h": "战胜",
+   "p": "zhànshèng",
+   "m": "mengalahkan, menaklukkan"
+  },
+  {
+   "id": "5263",
+   "h": "占有",
+   "p": "zhànyǒu",
+   "m": "memiliki, menguasai"
+  },
+  {
+   "id": "5267",
+   "h": "障碍",
+   "p": "zhàng’ài",
+   "m": "rintangan; menghalangi"
+  },
+  {
+   "id": "5269",
+   "h": "招",
+   "p": "zhāo",
+   "m": "melambai, memanggil; menarik (perhatian)"
+  },
+  {
+   "id": "5272",
+   "h": "招手",
+   "p": "zhāoshǒu",
+   "m": "melambaikan tangan"
+  },
+  {
+   "id": "5275",
+   "h": "折",
+   "p": "zhé",
+   "m": "melipat, mematahkan; diskon"
+  },
+  {
+   "id": "5284",
+   "h": "争夺",
+   "p": "zhēngduó",
+   "m": "memperebutkan"
+  },
+  {
+   "id": "5294",
+   "h": "支",
+   "p": "zhī",
+   "m": "menopang; mengulurkan; mengambil (uang), mengeluarkan"
+  },
+  {
+   "id": "5296",
+   "h": "支撑",
+   "p": "zhīchēng",
+   "m": "menopang"
+  },
+  {
+   "id": "5307",
+   "h": "指定",
+   "p": "zhǐdìng",
+   "m": "menentukan, menunjuk"
+  },
+  {
+   "id": "5310",
+   "h": "指示",
+   "p": "zhǐshì",
+   "m": "menginstruksikan; instruksi"
+  },
+  {
+   "id": "5312",
+   "h": "制",
+   "p": "zhì",
+   "m": "membuat; membatasi"
+  },
+  {
+   "id": "5322",
+   "h": "中断",
+   "p": "zhōngduàn",
+   "m": "terputus"
+  },
+  {
+   "id": "5328",
+   "h": "中",
+   "p": "zhòng",
+   "m": "kena, tepat sasaran"
+  },
+  {
+   "id": "5346",
+   "h": "主导",
+   "p": "zhǔdǎo",
+   "m": "memimpin, mendominasi; peran utama"
+  },
+  {
+   "id": "5362",
+   "h": "专用",
+   "p": "zhuānyòng",
+   "m": "untuk penggunaan khusus"
+  },
+  {
+   "id": "5365",
+   "h": "转交",
+   "p": "zhuǎnjiāo",
+   "m": "meneruskan (barang ke orang lain)"
+  },
+  {
+   "id": "5366",
+   "h": "转让",
+   "p": "zhuǎnràng",
+   "m": "memindahtangankan"
+  },
+  {
+   "id": "5368",
+   "h": "转移",
+   "p": "zhuǎnyí",
+   "m": "memindahkan, mengalihkan"
+  },
+  {
+   "id": "5369",
+   "h": "转",
+   "p": "zhuàn",
+   "m": "berputar, memutar"
+  },
+  {
+   "id": "5370",
+   "h": "转动",
+   "p": "zhuàndòng",
+   "m": "memutar, berputar"
+  },
+  {
+   "id": "5371",
+   "h": "装备",
+   "p": "zhuāngbèi",
+   "m": "melengkapi; perlengkapan"
+  },
+  {
+   "id": "5374",
+   "h": "捉",
+   "p": "zhuō",
+   "m": "menangkap"
+  },
+  {
+   "id": "5384",
+   "h": "自愿",
+   "p": "zìyuàn",
+   "m": "sukarela"
+  },
+  {
+   "id": "5395",
+   "h": "阻碍",
+   "p": "zǔ’ài",
+   "m": "menghambat; hambatan"
+  },
+  {
+   "id": "5396",
+   "h": "阻挡",
+   "p": "zǔdǎng",
+   "m": "menghadang"
+  },
+  {
+   "id": "5399",
+   "h": "钻",
+   "p": "zuān",
+   "m": "mengebor, menembus; menekuni"
+  }
+ ]
+}

@@ -21,7 +21,9 @@ async function open(width = 400) {
   const page = await browser.newPage({ viewport: { width, height: 860 } });
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
-  page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+  page.on('console', (m) => { if (m.type() === 'error' && !m.location().url.startsWith('https://raw.githubusercontent.com/')) errors.push(m.text()); });
+  // Sets normally come from GitHub; tests use the copies inside the app.
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
   await page.goto(URL);
   await page.waitForSelector('.tile');
   return { page, errors };
@@ -185,5 +187,54 @@ test('editor imports a pasted list and backup restores it', async () => {
   await page.waitForSelector('.tile');
   assert.equal(await page.locator('.tile').count(), 1);
   assert.match(await page.locator('.tile').innerText(), /Warna/);
+  assert.deepEqual(errors, []);
+});
+
+test('the library adds one HSK chapter, then a whole level, and keeps them after reload', async () => {
+  const { page, errors } = await open(360);
+  await page.goto(`${URL}#library`);
+  await page.waitForSelector('details[data-group]');
+  assert.equal(await page.locator('details[data-group]').count(), 6);
+  const hsk1 = page.locator('details[data-group="HSK 1"]');
+  await hsk1.locator('summary').click();
+  await shot(page, '9-library');
+  await noOverflow(page);
+  await hsk1.locator('[data-add]').first().click();
+  await page.waitForSelector('details[data-group="HSK 1"] a.btn[href^="#deck/"]');
+  // The group stays open after re-rendering.
+  assert.ok(await page.locator('details[data-group="HSK 1"][open]').count());
+  const n = await page.locator('details[data-group="HSK 1"] .tile').count();
+  await page.locator('details[data-group="HSK 1"] [data-addall]').click();
+  await page.waitForFunction((n) => document.querySelectorAll('details[data-group="HSK 1"] a.btn[href^="#deck/"]').length === n, n, { timeout: 20000 });
+  const state = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')));
+  const hsk = state.decks.filter((d) => /^hsk1-/.test(d.src || ''));
+  assert.equal(hsk.length, n);
+  assert.equal(hsk.reduce((k, d) => k + d.cards.length, 0), 300);
+  assert.ok(hsk.every((d) => d.cards.length <= 50));
+  await page.goto(URL);
+  await page.reload();
+  await page.waitForSelector('.tile');
+  assert.equal(await page.locator('.tile').count(), 2 + n);
+  await shot(page, '10-home-with-hsk');
+  await noOverflow(page);
+  assert.deepEqual(errors, []);
+});
+
+test('flashcards can read each hanzi aloud automatically', async () => {
+  const { page, errors } = await open();
+  await page.evaluate(() => {
+    window.__said = [];
+    window.speechSynthesis.speak = (u) => window.__said.push(u.text);
+  });
+  const id = await deckId(page);
+  await page.goto(`${URL}#flash/${id}`);
+  await page.waitForSelector('#card');
+  assert.deepEqual(await page.evaluate(() => window.__said), []);
+  await page.locator('#autosay').click();
+  assert.equal(await page.locator('#autosay[aria-pressed=true]').count(), 1);
+  await page.locator('#yes').click();
+  const said = await page.evaluate(() => window.__said);
+  const first = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].cards.slice(0, 2).map((c) => c.h));
+  assert.deepEqual(said, first);
   assert.deepEqual(errors, []);
 });
