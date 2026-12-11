@@ -27,7 +27,7 @@ Ada dua set contoh untuk mulai: **HSK 1: kata dasar** (30 kata) dan **Angka dasa
 
 ## Pasang di Android (APK)
 
-1. Buka halaman **[Releases](../../releases)** repo ini dari HP. Login GitHub dulu, karena repo ini private.
+1. Buka halaman **[Releases](https://github.com/joseyap124/kartu-mandarin/releases)** dari HP.
 2. Unduh file **`KartuMandarin-1.0.x.apk`** yang paling atas.
 3. Buka file tersebut. Kalau Android bertanya, izinkan **"Instal aplikasi tidak dikenal"**.
 
@@ -42,7 +42,7 @@ npm install
 npm start          # http://localhost:5174
 ```
 
-Untuk hosting, `npm run build` menghasilkan folder `dist/` yang bisa diunggah ke hosting statis mana pun (Netlify, Cloudflare Pages, GitHub Pages). Workflow `pages.yml` langsung menerbitkannya ke GitHub Pages kalau repo ini publik atau variabel `PAGES_ENABLED=true` sudah diatur.
+Versi web diterbitkan otomatis ke GitHub Pages oleh workflow `pages.yml`, di **https://joseyap124.github.io/kartu-mandarin/**. Workflow itu baru jalan setelah **Settings → Pages → Source: GitHub Actions** diaktifkan sekali. Di Chrome Android, buka alamat itu lalu pilih ⋮ → **Tambahkan ke layar utama** supaya bisa dipakai tanpa internet. `npm run build` juga menghasilkan folder `dist/` yang bisa diunggah ke hosting statis lain (Netlify, Cloudflare Pages).
 
 ## Pengembangan
 
