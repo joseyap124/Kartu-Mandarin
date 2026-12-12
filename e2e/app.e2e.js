@@ -99,10 +99,13 @@ test('learn: multiple choice, then writing pinyin with tone numbers', async () =
       assert.ok(await page.locator('.feedback.ok').count(), `pinyin ${numbered} for ${c.p}`);
       assert.equal((await card(page, h)).lv, 2);
       wrote = true;
+    } else if (await page.locator('#go').count()) {
+      await page.locator('#go').click(); // another round summary: the order is random
     } else {
       await page.locator('.opt').first().click();
       await page.locator('#cont').click();
     }
+    await page.waitForSelector('#ans, .opt, #go');
   }
   assert.ok(wrote, 'reached a written question');
   assert.deepEqual(errors, []);
