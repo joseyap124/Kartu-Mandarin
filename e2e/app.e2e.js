@@ -69,7 +69,7 @@ test('flashcards flip, sort, and finish a round', async () => {
   await shot(page, '4-flash-back');
   await page.keyboard.press('2');
   await page.keyboard.press('1');
-  assert.match(await page.locator('.count').innerText(), /3 \/ 30[\s\S]*1 belum[\s\S]*1 tahu/);
+  assert.match(await page.locator('.count').innerText(), /3 \/ 30[\s\S]*1 masih dipelajari[\s\S]*1 sudah tahu/);
   for (let i = 0; i < 28; i++) await page.locator('#yes').click();
   await page.waitForSelector('#again-still');
   await page.locator('#again-still').click();
@@ -87,11 +87,73 @@ test('tapping a word in the example sentence shows its meaning without flipping 
   assert.deepEqual(await page.locator('.back .ex .w').allInnerTexts(), ['你好', '我', '是', '学生']);
   await page.locator('.back .ex .w', { hasText: '学生' }).click();
   await page.waitForSelector('#wpop');
-  assert.match(await page.locator('#wpop').innerText(), /^学生\nxuésh\S+ [^\n]*pelajar$/);
+  assert.match(await page.locator('#wpop').innerText(), /^学生\nxuésh\S+ [^\n]*pelajar\nLihat detail kata$/);
   assert.ok(await page.locator('#card.flip').count(), 'the card stayed on its back');
   await shot(page, '4b-word');
   await page.locator('.count').click();
   assert.equal(await page.locator('#wpop').count(), 0);
+  assert.deepEqual(errors, []);
+});
+
+test('flashcard keyboard shortcuts work like Quizlet', async () => {
+  const { page, errors } = await open();
+  const id = await deckId(page);
+  await page.goto(`${URL}#flash/${id}`);
+  await page.waitForSelector('#card');
+  await page.keyboard.press('Space');
+  assert.ok(await page.locator('#card.flip').count(), 'Space flips');
+  await page.keyboard.press('ArrowDown');
+  assert.equal(await page.locator('#card.flip').count(), 0, 'Down arrow flips back');
+  await page.keyboard.press('ArrowRight');
+  await page.keyboard.press('ArrowLeft');
+  assert.match(await page.locator('.count').innerText(), /3 \/ 30[\s\S]*1 masih dipelajari[\s\S]*1 sudah tahu/);
+  await page.keyboard.press('Control+z');
+  assert.match(await page.locator('.count').innerText(), /2 \/ 30[\s\S]*0 masih dipelajari[\s\S]*1 sudah tahu/);
+  await page.keyboard.press('s');
+  assert.equal(await page.locator('.front [data-cstar]').getAttribute('aria-pressed'), 'true');
+  await page.keyboard.press('?');
+  assert.match(await page.locator('dialog.keys').innerText(), /Pintasan papan ketik[\s\S]*Ctrl \+ Z/);
+  await page.keyboard.press('Escape');
+  // Lacak progres off: the arrows only move between cards.
+  await page.locator('#track').click();
+  await page.keyboard.press('ArrowRight');
+  await page.keyboard.press('ArrowRight');
+  assert.match(await page.locator('.count').innerText(), /^4 \/ 30$/);
+  await page.keyboard.press('ArrowLeft');
+  assert.match(await page.locator('.count').innerText(), /^3 \/ 30$/);
+  assert.deepEqual(errors, []);
+});
+
+test('search finds words by hanzi, toneless pinyin and meaning, then opens the word page', async () => {
+  const { page, errors } = await open();
+  await page.goto(`${URL}#search`);
+  await page.fill('#q', 'xuexi');
+  await page.waitForSelector('#res .terms li');
+  assert.match(await page.locator('#res .terms li').first().innerText(), /学习[\s\S]*xuéxí/);
+  await page.fill('#q', 'perpustakaan');
+  await page.waitForFunction(() => document.querySelector('#res .terms li')?.innerText.includes('图书馆'));
+  assert.match(await page.locator('#res .terms li').first().innerText(), /图书馆/);
+  await page.locator('#res .wrow').first().click();
+  await page.waitForSelector('.worddet');
+  assert.match(await page.locator('.worddet').innerText(), /图书馆[\s\S]*túshūguǎn[\s\S]*HSK 3/);
+  await page.waitForSelector('.parts');
+  assert.match(await page.locator('.charinfo').first().innerText(), /Komponen[\s\S]*Kata lain dengan/);
+  await shot(page, '15-word');
+  assert.deepEqual(errors, []);
+});
+
+test('statistics show answers logged today', async () => {
+  const { page, errors } = await open();
+  const id = await deckId(page);
+  await page.goto(`${URL}#flash/${id}`);
+  await page.waitForSelector('#card');
+  await page.keyboard.press('ArrowRight');
+  await page.keyboard.press('ArrowLeft');
+  await page.goto(`${URL}#stats`);
+  await page.waitForSelector('.stats3');
+  assert.match(await page.locator('.stats3').innerText(), /2\s*jawaban, 30 hari[\s\S]*50%/);
+  assert.equal(await page.locator('.bcol').count(), 30);
+  await shot(page, '16-stats');
   assert.deepEqual(errors, []);
 });
 

@@ -1,0 +1,43 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { searchWords, wordsWithChar, plainPy, levelOf } from '../web/lib/search.js';
+
+const W = [
+  { h: '学习', p: 'xuéxí', m: 'belajar', deck: 'hsk1-10' },
+  { h: '学生', p: 'xuésheng', m: 'murid, pelajar', deck: 'hsk1-02' },
+  { h: '学', p: 'xué', m: 'belajar, mempelajari', deck: 'hsk1-10' },
+  { h: '图书馆', p: 'túshūguǎn', m: 'perpustakaan', deck: 'hsk3-07' },
+  { h: '女儿', p: 'nǚ’ér', m: 'anak perempuan', deck: 'hsk1-02' },
+  { h: '需要', p: 'xūyào', m: 'perlu, membutuhkan', deck: 'hsk2-01' },
+];
+const hs = (q) => searchWords(W, q).map((w) => w.h);
+
+test('plainPy strips tones, spaces and apostrophes; ü becomes v', () => {
+  assert.equal(plainPy('Nǚ’ér'), 'nver');
+  assert.equal(plainPy('xue2 xi2'), 'xuexi');
+});
+
+test('search by hanzi: exact first, then words containing it', () => {
+  assert.deepEqual(hs('学'), ['学', '学习', '学生']);
+});
+
+test('search by pinyin without tones, with tone numbers, and with tone marks', () => {
+  assert.equal(hs('xuexi')[0], '学习');
+  assert.deepEqual(hs('xue2xi2'), ['学习']);
+  assert.deepEqual(hs('xué'), ['学', '学习', '学生']);
+  assert.deepEqual(hs('xu4'), []);
+  assert.deepEqual(hs('nver'), ['女儿']);
+});
+
+test('search by Indonesian meaning: whole meaning before a word inside it', () => {
+  assert.deepEqual(hs('belajar'), ['学习', '学']);
+  assert.deepEqual(hs('perpus'), ['图书馆']);
+  assert.deepEqual(hs('perempuan'), ['女儿']);
+  assert.deepEqual(hs('  '), []);
+});
+
+test('wordsWithChar lists other words with the hanzi, easy levels first', () => {
+  assert.deepEqual(wordsWithChar(W, '学', '学习').map((w) => w.h), ['学', '学生']);
+  assert.equal(levelOf('hsk3-07'), 'HSK 3');
+  assert.equal(levelOf('abc'), '');
+});

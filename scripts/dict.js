@@ -1,4 +1,4 @@
-// Builds web/dict.json from every set in web/decks: hanzi -> [[pinyin, arti], ...].
+// Builds web/dict.json from every set in web/decks: hanzi -> [[pinyin, arti, set id], ...].
 // The app uses it to split example sentences into words you can tap.
 // Run after adding or changing sets: npm run dict
 import fs from 'node:fs';
@@ -17,11 +17,12 @@ export function buildDict(dir = path.join(root, 'web', 'decks')) {
   files.sort();
   const dict = {};
   for (const f of files) {
-    for (const c of JSON.parse(fs.readFileSync(f, 'utf8')).cards || []) {
+    const file = JSON.parse(fs.readFileSync(f, 'utf8'));
+    for (const c of file.cards || []) {
       const h = String(c.h || '').trim();
       if (!h || !/\p{Script=Han}/u.test(h)) continue;
       const list = dict[h] || (dict[h] = []);
-      if (!list.some(([p, m]) => p === c.p && m === c.m)) list.push([c.p, c.m]);
+      if (!list.some(([p, m]) => p === c.p && m === c.m)) list.push([c.p, c.m, file.id]);
     }
   }
   return Object.fromEntries(Object.keys(dict).sort().map((k) => [k, dict[k]]));

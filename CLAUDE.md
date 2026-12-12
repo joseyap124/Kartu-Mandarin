@@ -3,7 +3,7 @@
 ## Menambah atau mengubah set kartu
 
 Set yang ada di repo muncul sendiri di aplikasi. Aplikasi membaca
-`https://raw.githubusercontent.com/joseyap124/kartu-mandarin/main/web/decks/index.json`
+`https://raw.githubusercontent.com/joseyap124/Kartu-Mandarin/main/web/decks/index.json`
 setiap kali dibuka dengan internet. Kalau tidak ada internet, dipakai salinan `web/decks/` yang
 ikut di dalam build.
 
@@ -23,6 +23,9 @@ ikut di dalam build.
      punya set itu akan memperbarui teks kartu tanpa menghapus progres.
 3. Kalau set baru memuat hanzi yang belum pernah ada, jalankan `npm run hanzi-data` supaya data goresannya ikut.
    Jalankan juga `npm run dict` supaya kata-katanya masuk kamus ketuk-kata (tes gagal kalau `web/dict.json` tertinggal).
+   Untuk hanzi baru, jalankan juga `node scripts/hanzi-info.js dictionary.txt` (komponen/radikal, `dictionary.txt` dari repo makemeahanzi)
+   dan `python3 scripts/hanzi-font.py NotoSansSC-Medium.otf` (potongan font hanzi, font dari repo notofonts/noto-cjk). Tanpa dua langkah ini
+   hanzi baru tetap tampil, hanya tanpa data komponen dan memakai font bawaan perangkat.
 4. Jalankan `npm test`. Tes memeriksa setiap file di `web/decks` dan kecocokannya dengan index.
    Commit, lalu push ke `main`.
 

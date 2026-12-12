@@ -2,13 +2,13 @@
 
 # Kartu Mandarin
 
-Aplikasi flashcard untuk belajar bahasa Mandarin, mirip **Quizlet** dan **Knowt**. Tersedia sebagai **APK Android** dan **aplikasi web/PWA**. Setiap hanzi ditulis di kotak latihan 田字格, dan pinyin serta hanzi diwarnai sesuai nadanya.
+Aplikasi flashcard untuk belajar bahasa Mandarin, mirip **Quizlet** dan **Knowt**. Tersedia sebagai **APK Android** dan **aplikasi web/PWA**. Pinyin dan hanzi diwarnai sesuai nadanya.
 
 ## Fitur
 
 | Mode | Isi |
 |---|---|
-| **Kartu** | Kartu bolak-balik. Geser ke kanan untuk *Tahu* dan ke kiri untuk *Masih belajar*, lalu ulangi kartu yang belum. Bisa diacak, dan sisi depannya bisa hanzi atau arti. |
+| **Kartu** | Kartu bolak-balik. Dengan *Lacak kemajuan* aktif, geser ke kanan untuk *Sudah tahu* dan ke kiri untuk *Masih dipelajari*, lalu ulangi kartu yang belum dikuasai. Tanpa *Lacak kemajuan*, kartu hanya dijelajahi maju-mundur. Kartu bisa diacak dan diberi bintang, dan sisi depannya bisa hanzi atau arti. Pintasan papan ketik mengikuti Quizlet (lihat di bawah). |
 | **Belajar** | Ronde berisi 7 kartu. Kartu baru muncul sebagai pilihan ganda. Setelah benar, kartu yang sama ditanyakan lagi dengan menulis pinyin. Ada tombol "Jawabanku benar" untuk menimpa penilaian. |
 | **Tes** | Soal campuran: pilihan ganda (hanzi → arti dan arti → hanzi), benar/salah, tulis pinyin, dan tulis arti. Hasilnya berupa nilai dan daftar kartu yang salah. |
 | **Cocokkan** | Pasangkan 6 hanzi dengan artinya secepat mungkin. Setiap salah pasang menambah 1 detik, dan rekor waktu disimpan per set. |
@@ -16,7 +16,25 @@ Aplikasi flashcard untuk belajar bahasa Mandarin, mirip **Quizlet** dan **Knowt*
 | **Nada** | Dengarkan kata, lalu pilih nada setiap suku kata (1–4 atau netral). Perubahan nada 不/一 dan nada 3 yang dibaca nada 2 sebelum nada 3 juga diterima. |
 | **Tulis** | Tulis hanzi goresan demi goresan di kotak 田字格. Goresan yang salah ditolak, dan setelah 3 kali salah muncul petunjuk. Ada tombol *Lihat contoh* (animasi urutan goresan) dan *Bayangan*. |
 | **Ketuk kata** | Di kalimat contoh, sentuh sebuah kata untuk melihat pinyin dan artinya (kamus dari 5400 kata HSK + set milikmu). |
+| **Cari kata** | Cari 5.400 kata HSK dan kartu sendiri berdasarkan hanzi, pinyin (dengan atau tanpa nada, angka nada juga boleh), atau arti bahasa Indonesia. |
+| **Detail kata** | Semua bacaan dan arti, tingkat HSK dan babnya, lalu untuk setiap hanzi: radikal, komponen (dengan peran *makna*/*bunyi* bila datanya ada), dan kata lain yang memakai hanzi itu. Dibuka dari Cari, daftar kartu, atau sembulan ketuk-kata. |
+| **Statistik** | Jumlah jawaban dan persentase benar per hari selama 30 hari, jadwal ulasan 7 hari ke depan, dan penguasaan per tingkat HSK. |
+| **Pengingat** | Notifikasi harian di Android pada jam pilihan Anda, berisi jumlah kartu yang perlu diulas hari itu (Pengaturan → Pengingat harian). |
 | **Ulasan** | Pengulangan berjarak (SM-2 yang disederhanakan, seperti Anki atau ulasan Knowt). Tombolnya Lagi, Sulit, Baik, dan Mudah, masing-masing dengan jadwal berikutnya. Kartu yang jatuh tempo dari semua set bisa diulas sekaligus dari beranda. |
+
+### Pintasan papan ketik (mode Kartu)
+
+Mengikuti mode Flashcards di Quizlet. Tekan `?` di mode Kartu untuk melihat daftarnya.
+
+| Tombol | Fungsi |
+|---|---|
+| `Spasi`, `↑`, `↓` | Membalik kartu |
+| `→` / `←` | *Lacak kemajuan* aktif: sudah tahu / masih dipelajari. Nonaktif: kartu berikutnya / sebelumnya |
+| `1` / `2` | Masih dipelajari / sudah tahu |
+| `Ctrl`+`Z` | Membatalkan pilihan terakhir |
+| `S` | Memberi atau menghapus bintang |
+| `P` | Memutar pelafalan |
+| `A` | Suara otomatis aktif/nonaktif |
 
 Khusus Mandarin:
 
@@ -41,7 +59,7 @@ Set di `web/decks/` muncul sendiri di aplikasi. Saat dibuka dengan internet, apl
 
 ## Pasang di Android (APK)
 
-1. Buka halaman **[Releases](https://github.com/joseyap124/kartu-mandarin/releases)** dari HP.
+1. Buka halaman **[Releases](https://github.com/joseyap124/Kartu-Mandarin/releases)** dari HP.
 2. Unduh file **`KartuMandarin-1.0.x.apk`** yang paling atas.
 3. Buka file tersebut. Kalau Android bertanya, izinkan **"Instal aplikasi tidak dikenal"**.
 
@@ -56,7 +74,7 @@ npm install
 npm start          # http://localhost:5174
 ```
 
-Versi web diterbitkan otomatis ke GitHub Pages oleh workflow `pages.yml`, di **https://joseyap124.github.io/kartu-mandarin/**. Workflow itu baru jalan setelah **Settings → Pages → Source: GitHub Actions** diaktifkan sekali. Di Chrome Android, buka alamat itu lalu pilih ⋮ → **Tambahkan ke layar utama** supaya bisa dipakai tanpa internet. `npm run build` juga menghasilkan folder `dist/` yang bisa diunggah ke hosting statis lain (Netlify, Cloudflare Pages).
+Versi web diterbitkan otomatis ke GitHub Pages oleh workflow `pages.yml`, di **https://joseyap124.github.io/Kartu-Mandarin/**. Workflow itu baru jalan setelah **Settings → Pages → Source: GitHub Actions** diaktifkan sekali. Di Chrome Android, buka alamat itu lalu pilih ⋮ → **Tambahkan ke layar utama** supaya bisa dipakai tanpa internet. `npm run build` juga menghasilkan folder `dist/` yang bisa diunggah ke hosting statis lain (Netlify, Cloudflare Pages).
 
 ## Pengembangan
 
@@ -72,10 +90,12 @@ Struktur:
 - `web/lib/`: logika murni yang dites (`pinyin.js`, `srs.js`, `answer.js`, `decks.js`, `sync.js`).
 - `web/app.js`: semua layar. Rutenya memakai hash, jadi tombol kembali Android berfungsi.
 - `web/decks/`: set dari repo (`index.json` dan file set).
-- `android/`: proyek Capacitor 8 dengan plugin `@capacitor-community/text-to-speech`.
+- `android/`: proyek Capacitor 8 dengan plugin `@capacitor-community/text-to-speech` dan `@capacitor/local-notifications`.
 
 APK ditandatangani dengan `android/app/kartu-sideload.keystore` yang sengaja di-commit supaya setiap build bisa dipasang di atas versi sebelumnya. Kunci ini **tidak rahasia**. Untuk Play Store, buat kunci sendiri lalu isi secret `KARTU_KEYSTORE_BASE64` dan `KARTU_KEYSTORE_PASSWORD`.
 
 Urutan goresan memakai [Hanzi Writer](https://github.com/chanind/hanzi-writer) (MIT, `web/vendor/`). Data goresan untuk semua hanzi di `web/decks` (1940 hanzi) disertakan di `web/hanzi/` supaya bisa dipakai tanpa internet. Data itu berasal dari [Make Me A Hanzi](https://github.com/skishore/makemeahanzi) dengan lisensi Arphic Public License (`web/hanzi/ARPHICPL.TXT`). Hanzi lain diambil dari jsDelivr saat dibutuhkan.
 
-Font antarmuka: Plus Jakarta Sans (SIL Open Font License, `web/fonts/OFL.txt`). Hanzi memakai font CJK bawaan perangkat.
+Komponen dan radikal hanzi (`web/hanzi-info.json`, dibuat oleh `scripts/hanzi-info.js`) berasal dari `dictionary.txt` milik Make Me A Hanzi dengan lisensi LGPL-3.0 (`web/hanzi/LGPL-dictionary.txt`).
+
+Font: **Noto Sans** untuk teks dan pinyin, dan **Noto Sans SC** untuk hanzi. Keduanya berlisensi SIL Open Font License (`web/fonts/OFL-noto.txt`, `web/fonts/OFL-noto-sans-sc.txt`). Noto Sans SC dipotong menjadi hanya hanzi yang dipakai aplikasi (`scripts/hanzi-font.py`), sekitar 370 KB, supaya bentuk hanzi sama di semua perangkat dan tetap tersedia tanpa internet. Hanzi di luar potongan itu memakai font bawaan perangkat.
