@@ -299,7 +299,8 @@ test('the library adds one HSK chapter, then a whole level, and keeps them after
   const { page, errors } = await open(360);
   await page.goto(`${URL}#library`);
   await page.waitForSelector('details[data-group]');
-  assert.equal(await page.locator('details[data-group]').count(), 6);
+  assert.deepEqual(await page.locator('details[data-group]').evaluateAll((els) => els.map((e) => e.dataset.group)),
+    ['HSK 1', 'HSK 2', 'HSK 3', 'HSK 4', 'HSK 5', 'HSK 6', 'Permesinan']);
   const hsk1 = page.locator('details[data-group="HSK 1"]');
   await hsk1.locator('summary').click();
   await shot(page, '9-library');

@@ -75,7 +75,8 @@ test('every file in web/decks is valid and listed in index.json', () => {
   const index = read('index.json');
   const files = [
     ...readdirSync(DECKS).filter((f) => f.endsWith('.json') && f !== 'index.json'),
-    ...readdirSync(new URL('hsk/', DECKS)).map((f) => `hsk/${f}`),
+    ...readdirSync(DECKS, { withFileTypes: true }).filter((d) => d.isDirectory())
+      .flatMap((d) => readdirSync(new URL(`${d.name}/`, DECKS)).map((f) => `${d.name}/${f}`)),
   ].sort();
   assert.deepEqual(index.decks.map((e) => e.file).sort(), files);
   const ids = new Set();

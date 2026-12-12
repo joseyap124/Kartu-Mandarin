@@ -1,0 +1,148 @@
+{
+ "id": "mesin-04",
+ "title": "Permesinan · Mesin penggerak & tenaga",
+ "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "发动机",
+   "p": "fādòngjī",
+   "m": "mesin (penggerak), engine",
+   "ex": "发动机的声音很大。 Fādòngjī de shēngyīn hěn dà. — Suara mesinnya sangat keras."
+  },
+  {
+   "id": "2",
+   "h": "电动机",
+   "p": "diàndòngjī",
+   "m": "motor listrik",
+   "ex": "这台电动机的功率是五千瓦。 Zhè tái diàndòngjī de gōnglǜ shì wǔ qiānwǎ. — Daya motor listrik ini lima kilowatt."
+  },
+  {
+   "id": "3",
+   "h": "马达",
+   "p": "mǎdá",
+   "m": "motor, dinamo",
+   "ex": "马达不转了。 Mǎdá bú zhuàn le. — Motornya tidak berputar lagi."
+  },
+  {
+   "id": "4",
+   "h": "柴油机",
+   "p": "cháiyóujī",
+   "m": "mesin diesel",
+   "ex": "这条船用的是柴油机。 Zhè tiáo chuán yòng de shì cháiyóujī. — Kapal ini memakai mesin diesel."
+  },
+  {
+   "id": "5",
+   "h": "气缸",
+   "p": "qìgāng",
+   "m": "silinder (mesin)",
+   "ex": "这台发动机有四个气缸。 Zhè tái fādòngjī yǒu sì ge qìgāng. — Mesin ini punya empat silinder."
+  },
+  {
+   "id": "6",
+   "h": "变速箱",
+   "p": "biànsùxiāng",
+   "m": "girboks, transmisi",
+   "ex": "变速箱里的油该换了。 Biànsùxiāng li de yóu gāi huàn le. — Oli girboksnya sudah waktunya diganti."
+  },
+  {
+   "id": "7",
+   "h": "离合器",
+   "p": "líhéqì",
+   "m": "kopling",
+   "ex": "换挡以前先踩离合器。 Huàn dǎng yǐqián xiān cǎi líhéqì. — Sebelum pindah gigi, injak kopling dulu."
+  },
+  {
+   "id": "8",
+   "h": "传动",
+   "p": "chuándòng",
+   "m": "transmisi (penerus daya)",
+   "ex": "这台机器用皮带传动。 Zhè tái jīqì yòng pídài chuándòng. — Mesin ini memakai transmisi sabuk."
+  },
+  {
+   "id": "9",
+   "h": "液压",
+   "p": "yèyā",
+   "m": "hidrolik",
+   "ex": "液压系统漏油了。 Yèyā xìtǒng lòu yóu le. — Sistem hidroliknya bocor oli."
+  },
+  {
+   "id": "10",
+   "h": "气动",
+   "p": "qìdòng",
+   "m": "pneumatik",
+   "ex": "这个阀门是气动的。 Zhège fámén shì qìdòng de. — Katup ini pneumatik."
+  },
+  {
+   "id": "11",
+   "h": "泵",
+   "p": "bèng",
+   "m": "pompa",
+   "ex": "泵把水送到楼上。 Bèng bǎ shuǐ sòngdào lóu shang. — Pompa mengalirkan air ke lantai atas."
+  },
+  {
+   "id": "12",
+   "h": "压缩机",
+   "p": "yāsuōjī",
+   "m": "kompresor",
+   "ex": "空调的压缩机坏了。 Kōngtiáo de yāsuōjī huài le. — Kompresor AC-nya rusak."
+  },
+  {
+   "id": "13",
+   "h": "涡轮",
+   "p": "wōlún",
+   "m": "turbin",
+   "ex": "涡轮转得非常快。 Wōlún zhuàn de fēicháng kuài. — Turbinnya berputar sangat cepat."
+  },
+  {
+   "id": "14",
+   "h": "转速",
+   "p": "zhuànsù",
+   "m": "kecepatan putar (rpm)",
+   "ex": "转速太高了，快停下来！ Zhuànsù tài gāo le, kuài tíng xiàlai! — Putarannya terlalu tinggi, cepat hentikan!"
+  },
+  {
+   "id": "15",
+   "h": "扭矩",
+   "p": "niǔjǔ",
+   "m": "torsi",
+   "ex": "螺栓要按规定的扭矩拧紧。 Luóshuān yào àn guīdìng de niǔjǔ nǐngjǐn. — Baut harus dikencangkan dengan torsi yang ditentukan."
+  },
+  {
+   "id": "16",
+   "h": "功率",
+   "p": "gōnglǜ",
+   "m": "daya",
+   "ex": "功率越大，用油越多。 Gōnglǜ yuè dà, yòng yóu yuè duō. — Makin besar dayanya, makin banyak bahan bakar yang dipakai."
+  },
+  {
+   "id": "17",
+   "h": "冷却",
+   "p": "lěngquè",
+   "m": "mendinginkan, pendinginan",
+   "ex": "机器要冷却以后才能修。 Jīqì yào lěngquè yǐhòu cái néng xiū. — Mesin harus didinginkan dulu sebelum bisa diperbaiki."
+  },
+  {
+   "id": "18",
+   "h": "散热器",
+   "p": "sànrèqì",
+   "m": "radiator",
+   "ex": "散热器里没有水了。 Sànrèqì li méiyǒu shuǐ le. — Radiatornya kehabisan air."
+  },
+  {
+   "id": "19",
+   "h": "燃油",
+   "p": "rányóu",
+   "m": "bahan bakar minyak",
+   "ex": "燃油快用完了。 Rányóu kuài yòngwán le. — Bahan bakarnya hampir habis."
+  },
+  {
+   "id": "20",
+   "h": "排气管",
+   "p": "páiqìguǎn",
+   "m": "knalpot, pipa buang",
+   "ex": "排气管冒黑烟。 Páiqìguǎn mào hēi yān. — Knalpotnya mengeluarkan asap hitam."
+  }
+ ]
+}

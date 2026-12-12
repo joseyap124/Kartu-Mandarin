@@ -1,0 +1,155 @@
+{
+ "id": "mesin-03",
+ "title": "Permesinan · Pemesinan & proses",
+ "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "机床",
+   "p": "jīchuáng",
+   "m": "mesin perkakas",
+   "ex": "机床开着的时候不要离开。 Jīchuáng kāizhe de shíhou búyào líkāi. — Jangan pergi saat mesin perkakas sedang menyala."
+  },
+  {
+   "id": "2",
+   "h": "车床",
+   "p": "chēchuáng",
+   "m": "mesin bubut",
+   "ex": "他在车床上加工一根轴。 Tā zài chēchuáng shang jiāgōng yì gēn zhóu. — Dia sedang mengerjakan sebuah poros di mesin bubut."
+  },
+  {
+   "id": "3",
+   "h": "铣床",
+   "p": "xǐchuáng",
+   "m": "mesin frais (milling)",
+   "ex": "这个平面要在铣床上加工。 Zhège píngmiàn yào zài xǐchuáng shang jiāgōng. — Permukaan datar ini harus dikerjakan di mesin frais."
+  },
+  {
+   "id": "4",
+   "h": "钻床",
+   "p": "zuànchuáng",
+   "m": "mesin bor",
+   "ex": "钻床可以打很深的孔。 Zuànchuáng kěyǐ dǎ hěn shēn de kǒng. — Mesin bor bisa membuat lubang yang sangat dalam."
+  },
+  {
+   "id": "5",
+   "h": "磨床",
+   "p": "móchuáng",
+   "m": "mesin gerinda",
+   "ex": "最后用磨床磨一下表面。 Zuìhòu yòng móchuáng mó yíxià biǎomiàn. — Terakhir, permukaannya digerinda dengan mesin gerinda."
+  },
+  {
+   "id": "6",
+   "h": "数控",
+   "p": "shùkòng",
+   "m": "kendali numerik (CNC)",
+   "ex": "工厂买了三台数控机床。 Gōngchǎng mǎi le sān tái shùkòng jīchuáng. — Pabrik membeli tiga mesin perkakas CNC."
+  },
+  {
+   "id": "7",
+   "h": "加工",
+   "p": "jiāgōng",
+   "m": "mengerjakan (dengan mesin), memproses",
+   "ex": "这批零件下周加工完。 Zhè pī língjiàn xià zhōu jiāgōng wán. — Komponen-komponen ini selesai dikerjakan minggu depan."
+  },
+  {
+   "id": "8",
+   "h": "切削",
+   "p": "qiēxiāo",
+   "m": "pemotongan logam (pemesinan)",
+   "ex": "切削的时候要加冷却液。 Qiēxiāo de shíhou yào jiā lěngquèyè. — Saat pemotongan harus diberi cairan pendingin."
+  },
+  {
+   "id": "9",
+   "h": "刀具",
+   "p": "dāojù",
+   "m": "pahat, alat potong",
+   "ex": "刀具磨损了就要换。 Dāojù mósǔn le jiù yào huàn. — Alat potong yang sudah aus harus diganti."
+  },
+  {
+   "id": "10",
+   "h": "焊接",
+   "p": "hànjiē",
+   "m": "mengelas, pengelasan",
+   "ex": "这两块钢板要焊接在一起。 Zhè liǎng kuài gāngbǎn yào hànjiē zài yìqǐ. — Dua pelat baja ini harus dilas menjadi satu."
+  },
+  {
+   "id": "11",
+   "h": "铸造",
+   "p": "zhùzào",
+   "m": "mengecor, pengecoran",
+   "ex": "这个零件是铸造的。 Zhège língjiàn shì zhùzào de. — Komponen ini dibuat dengan pengecoran."
+  },
+  {
+   "id": "12",
+   "h": "锻造",
+   "p": "duànzào",
+   "m": "menempa, penempaan",
+   "ex": "锻造的零件比较结实。 Duànzào de língjiàn bǐjiào jiēshi. — Komponen tempa relatif kuat."
+  },
+  {
+   "id": "13",
+   "h": "冲压",
+   "p": "chōngyā",
+   "m": "mengepres (stamping)",
+   "ex": "汽车门是冲压出来的。 Qìchē mén shì chōngyā chūlai de. — Pintu mobil dibentuk dengan mesin pres."
+  },
+  {
+   "id": "14",
+   "h": "热处理",
+   "p": "rèchǔlǐ",
+   "m": "perlakuan panas",
+   "ex": "热处理以后，钢变硬了。 Rèchǔlǐ yǐhòu, gāng biàn yìng le. — Setelah perlakuan panas, bajanya menjadi keras."
+  },
+  {
+   "id": "15",
+   "h": "淬火",
+   "p": "cuìhuǒ",
+   "m": "quenching, pengerasan celup",
+   "ex": "淬火可以提高硬度。 Cuìhuǒ kěyǐ tígāo yìngdù. — Quenching dapat meningkatkan kekerasan."
+  },
+  {
+   "id": "16",
+   "h": "抛光",
+   "p": "pāoguāng",
+   "m": "memoles",
+   "ex": "表面抛光以后很亮。 Biǎomiàn pāoguāng yǐhòu hěn liàng. — Setelah dipoles, permukaannya sangat mengilap."
+  },
+  {
+   "id": "17",
+   "h": "装配",
+   "p": "zhuāngpèi",
+   "m": "merakit, perakitan",
+   "ex": "零件都齐了，可以开始装配。 Língjiàn dōu qí le, kěyǐ kāishǐ zhuāngpèi. — Komponennya sudah lengkap, perakitan bisa dimulai."
+  },
+  {
+   "id": "18",
+   "h": "公差",
+   "p": "gōngchā",
+   "m": "toleransi (ukuran)",
+   "ex": "这个尺寸超出了公差。 Zhège chǐcùn chāochū le gōngchā. — Ukuran ini melewati toleransi."
+  },
+  {
+   "id": "19",
+   "h": "精度",
+   "p": "jīngdù",
+   "m": "presisi, ketelitian",
+   "ex": "这台机床的精度很高。 Zhè tái jīchuáng de jīngdù hěn gāo. — Presisi mesin perkakas ini sangat tinggi."
+  },
+  {
+   "id": "20",
+   "h": "图纸",
+   "p": "túzhǐ",
+   "m": "gambar teknik",
+   "ex": "请按照图纸加工。 Qǐng ànzhào túzhǐ jiāgōng. — Kerjakan sesuai gambar teknik."
+  },
+  {
+   "id": "21",
+   "h": "毛坯",
+   "p": "máopī",
+   "m": "benda kerja mentah (blank)",
+   "ex": "毛坯要先检查尺寸。 Máopī yào xiān jiǎnchá chǐcùn. — Ukuran benda kerja mentah harus diperiksa dulu."
+  }
+ ]
+}

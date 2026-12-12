@@ -1,0 +1,134 @@
+{
+ "id": "mesin-02",
+ "title": "Permesinan · Perkakas & alat ukur",
+ "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "工具",
+   "p": "gōngjù",
+   "m": "alat, perkakas",
+   "ex": "修车需要很多工具。 Xiū chē xūyào hěn duō gōngjù. — Memperbaiki mobil butuh banyak perkakas."
+  },
+  {
+   "id": "2",
+   "h": "扳手",
+   "p": "bānshǒu",
+   "m": "kunci pas, kunci inggris",
+   "ex": "给我一把扳手。 Gěi wǒ yì bǎ bānshǒu. — Berikan saya sebuah kunci pas."
+  },
+  {
+   "id": "3",
+   "h": "螺丝刀",
+   "p": "luósīdāo",
+   "m": "obeng",
+   "ex": "这颗螺丝要用十字螺丝刀。 Zhè kē luósī yào yòng shízì luósīdāo. — Sekrup ini harus memakai obeng plus."
+  },
+  {
+   "id": "4",
+   "h": "钳子",
+   "p": "qiánzi",
+   "m": "tang",
+   "ex": "用钳子把铁丝剪断。 Yòng qiánzi bǎ tiěsī jiǎnduàn. — Potong kawatnya dengan tang."
+  },
+  {
+   "id": "5",
+   "h": "锤子",
+   "p": "chuízi",
+   "m": "palu",
+   "ex": "他用锤子敲了几下。 Tā yòng chuízi qiāo le jǐ xià. — Dia memukul beberapa kali dengan palu."
+  },
+  {
+   "id": "6",
+   "h": "锉刀",
+   "p": "cuòdāo",
+   "m": "kikir",
+   "ex": "用锉刀把边磨平。 Yòng cuòdāo bǎ biān mó píng. — Ratakan tepinya dengan kikir."
+  },
+  {
+   "id": "7",
+   "h": "钻头",
+   "p": "zuàntóu",
+   "m": "mata bor",
+   "ex": "钻头太钝了，换一个吧。 Zuàntóu tài dùn le, huàn yí ge ba. — Mata bornya terlalu tumpul, ganti saja."
+  },
+  {
+   "id": "8",
+   "h": "电钻",
+   "p": "diànzuàn",
+   "m": "bor listrik",
+   "ex": "在墙上打孔要用电钻。 Zài qiáng shang dǎ kǒng yào yòng diànzuàn. — Membuat lubang di dinding harus memakai bor listrik."
+  },
+  {
+   "id": "9",
+   "h": "卡尺",
+   "p": "kǎchǐ",
+   "m": "jangka sorong",
+   "ex": "用卡尺量一下这个孔。 Yòng kǎchǐ liáng yíxià zhège kǒng. — Ukur lubang ini dengan jangka sorong."
+  },
+  {
+   "id": "10",
+   "h": "千分尺",
+   "p": "qiānfēnchǐ",
+   "m": "mikrometer",
+   "ex": "千分尺比卡尺更精确。 Qiānfēnchǐ bǐ kǎchǐ gèng jīngquè. — Mikrometer lebih presisi daripada jangka sorong."
+  },
+  {
+   "id": "11",
+   "h": "卷尺",
+   "p": "juǎnchǐ",
+   "m": "meteran gulung",
+   "ex": "这个卷尺有五米长。 Zhège juǎnchǐ yǒu wǔ mǐ cháng. — Meteran gulung ini panjangnya lima meter."
+  },
+  {
+   "id": "12",
+   "h": "量具",
+   "p": "liángjù",
+   "m": "alat ukur",
+   "ex": "量具用完要放回盒子里。 Liángjù yòngwán yào fànghuí hézi li. — Setelah dipakai, alat ukur harus dikembalikan ke kotaknya."
+  },
+  {
+   "id": "13",
+   "h": "焊机",
+   "p": "hànjī",
+   "m": "mesin las",
+   "ex": "焊机一定要接地。 Hànjī yídìng yào jiēdì. — Mesin las wajib dibumikan (grounding)."
+  },
+  {
+   "id": "14",
+   "h": "砂轮",
+   "p": "shālún",
+   "m": "batu gerinda",
+   "ex": "砂轮转得很快，要戴眼镜。 Shālún zhuàn de hěn kuài, yào dài yǎnjìng. — Batu gerinda berputar sangat cepat, harus memakai kacamata."
+  },
+  {
+   "id": "15",
+   "h": "台虎钳",
+   "p": "táihǔqián",
+   "m": "ragum, catok meja",
+   "ex": "先用台虎钳把零件夹紧。 Xiān yòng táihǔqián bǎ língjiàn jiājǐn. — Jepit dulu komponennya dengan ragum."
+  },
+  {
+   "id": "16",
+   "h": "千斤顶",
+   "p": "qiānjīndǐng",
+   "m": "dongkrak",
+   "ex": "用千斤顶把车抬起来。 Yòng qiānjīndǐng bǎ chē tái qǐlai. — Angkat mobilnya dengan dongkrak."
+  },
+  {
+   "id": "17",
+   "h": "润滑油",
+   "p": "rùnhuáyóu",
+   "m": "oli pelumas",
+   "ex": "每个月加一次润滑油。 Měi ge yuè jiā yí cì rùnhuáyóu. — Tambahkan oli pelumas sebulan sekali."
+  },
+  {
+   "id": "18",
+   "h": "黄油",
+   "p": "huángyóu",
+   "m": "gemuk pelumas (grease); juga: mentega",
+   "ex": "轴承里要涂黄油。 Zhóuchéng li yào tú huángyóu. — Bantalan harus diolesi gemuk."
+  }
+ ]
+}

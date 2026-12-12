@@ -1,0 +1,155 @@
+{
+ "id": "mesin-01",
+ "title": "Permesinan · Komponen mesin",
+ "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "机器",
+   "p": "jīqì",
+   "m": "mesin",
+   "ex": "这台机器很旧了。 Zhè tái jīqì hěn jiù le. — Mesin ini sudah sangat tua."
+  },
+  {
+   "id": "2",
+   "h": "机械",
+   "p": "jīxiè",
+   "m": "mekanis; permesinan, teknik mesin",
+   "ex": "他是学机械的。 Tā shì xué jīxiè de. — Dia belajar teknik mesin."
+  },
+  {
+   "id": "3",
+   "h": "零件",
+   "p": "língjiàn",
+   "m": "komponen, suku cadang",
+   "ex": "这个零件坏了，要换一个新的。 Zhège língjiàn huài le, yào huàn yí ge xīn de. — Komponen ini rusak, harus diganti yang baru."
+  },
+  {
+   "id": "4",
+   "h": "齿轮",
+   "p": "chǐlún",
+   "m": "roda gigi",
+   "ex": "齿轮转得很慢。 Chǐlún zhuàn de hěn màn. — Roda gigi berputar sangat lambat."
+  },
+  {
+   "id": "5",
+   "h": "轴",
+   "p": "zhóu",
+   "m": "poros, as",
+   "ex": "这根轴有点儿弯。 Zhè gēn zhóu yǒudiǎnr wān. — Poros ini agak bengkok."
+  },
+  {
+   "id": "6",
+   "h": "轴承",
+   "p": "zhóuchéng",
+   "m": "bantalan (bearing)",
+   "ex": "轴承需要加油。 Zhóuchéng xūyào jiā yóu. — Bantalan perlu diberi pelumas."
+  },
+  {
+   "id": "7",
+   "h": "螺丝",
+   "p": "luósī",
+   "m": "sekrup",
+   "ex": "桌子上有几颗螺丝。 Zhuōzi shang yǒu jǐ kē luósī. — Ada beberapa sekrup di atas meja."
+  },
+  {
+   "id": "8",
+   "h": "螺栓",
+   "p": "luóshuān",
+   "m": "baut",
+   "ex": "请把螺栓拧紧。 Qǐng bǎ luóshuān nǐngjǐn. — Tolong kencangkan bautnya."
+  },
+  {
+   "id": "9",
+   "h": "螺母",
+   "p": "luómǔ",
+   "m": "mur",
+   "ex": "螺母松了。 Luómǔ sōng le. — Murnya kendur."
+  },
+  {
+   "id": "10",
+   "h": "垫圈",
+   "p": "diànquān",
+   "m": "ring, cincin ganjal (washer)",
+   "ex": "螺母下面要放一个垫圈。 Luómǔ xiàmian yào fàng yí ge diànquān. — Di bawah mur harus dipasang sebuah ring."
+  },
+  {
+   "id": "11",
+   "h": "弹簧",
+   "p": "tánhuáng",
+   "m": "pegas, per",
+   "ex": "这个弹簧没有弹力了。 Zhège tánhuáng méiyǒu tánlì le. — Pegas ini sudah tidak lentur lagi."
+  },
+  {
+   "id": "12",
+   "h": "皮带",
+   "p": "pídài",
+   "m": "sabuk, belt",
+   "ex": "皮带太松了。 Pídài tài sōng le. — Sabuknya terlalu kendur."
+  },
+  {
+   "id": "13",
+   "h": "链条",
+   "p": "liàntiáo",
+   "m": "rantai",
+   "ex": "自行车的链条掉了。 Zìxíngchē de liàntiáo diào le. — Rantai sepedanya lepas."
+  },
+  {
+   "id": "14",
+   "h": "活塞",
+   "p": "huósāi",
+   "m": "piston, torak",
+   "ex": "活塞在气缸里上下运动。 Huósāi zài qìgāng li shàngxià yùndòng. — Piston bergerak naik turun di dalam silinder."
+  },
+  {
+   "id": "15",
+   "h": "曲轴",
+   "p": "qūzhóu",
+   "m": "poros engkol",
+   "ex": "曲轴把活塞的运动变成转动。 Qūzhóu bǎ huósāi de yùndòng biànchéng zhuàndòng. — Poros engkol mengubah gerak piston menjadi putaran."
+  },
+  {
+   "id": "16",
+   "h": "阀门",
+   "p": "fámén",
+   "m": "katup",
+   "ex": "先关阀门，再修管子。 Xiān guān fámén, zài xiū guǎnzi. — Tutup katupnya dulu, baru perbaiki pipanya."
+  },
+  {
+   "id": "17",
+   "h": "法兰",
+   "p": "fǎlán",
+   "m": "flensa (flange)",
+   "ex": "两个法兰之间要加垫片。 Liǎng ge fǎlán zhījiān yào jiā diànpiàn. — Di antara dua flensa harus dipasang paking."
+  },
+  {
+   "id": "18",
+   "h": "联轴器",
+   "p": "liánzhóuqì",
+   "m": "kopling poros (coupling)",
+   "ex": "联轴器把电机和泵连在一起。 Liánzhóuqì bǎ diànjī hé bèng lián zài yìqǐ. — Kopling poros menyambungkan motor listrik dengan pompa."
+  },
+  {
+   "id": "19",
+   "h": "密封圈",
+   "p": "mìfēngquān",
+   "m": "cincin perapat (seal, O-ring)",
+   "ex": "密封圈老化了，所以漏油。 Mìfēngquān lǎohuà le, suǒyǐ lòu yóu. — Cincin perapatnya sudah getas, jadi olinya bocor."
+  },
+  {
+   "id": "20",
+   "h": "滑轮",
+   "p": "huálún",
+   "m": "katrol",
+   "ex": "用滑轮可以省力。 Yòng huálún kěyǐ shěng lì. — Dengan katrol, tenaga bisa dihemat."
+  },
+  {
+   "id": "21",
+   "h": "减速器",
+   "p": "jiǎnsùqì",
+   "m": "gearbox reduksi (penurun putaran)",
+   "ex": "减速器让转速降下来。 Jiǎnsùqì ràng zhuànsù jiàng xiàlai. — Gearbox reduksi menurunkan kecepatan putar."
+  }
+ ]
+}

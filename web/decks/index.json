@@ -1958,6 +1958,61 @@
    "auto": false,
    "group": "HSK 6",
    "mark": "的"
+  },
+  {
+   "id": "mesin-01",
+   "file": "mesin/mesin-01.json",
+   "title": "Permesinan · Komponen mesin",
+   "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+   "count": 21,
+   "rev": 1,
+   "auto": false,
+   "group": "Permesinan",
+   "mark": "机"
+  },
+  {
+   "id": "mesin-02",
+   "file": "mesin/mesin-02.json",
+   "title": "Permesinan · Perkakas & alat ukur",
+   "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+   "count": 18,
+   "rev": 1,
+   "auto": false,
+   "group": "Permesinan",
+   "mark": "钳"
+  },
+  {
+   "id": "mesin-03",
+   "file": "mesin/mesin-03.json",
+   "title": "Permesinan · Pemesinan & proses",
+   "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+   "count": 21,
+   "rev": 1,
+   "auto": false,
+   "group": "Permesinan",
+   "mark": "床"
+  },
+  {
+   "id": "mesin-04",
+   "file": "mesin/mesin-04.json",
+   "title": "Permesinan · Mesin penggerak & tenaga",
+   "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Permesinan",
+   "mark": "动"
+  },
+  {
+   "id": "mesin-05",
+   "file": "mesin/mesin-05.json",
+   "title": "Permesinan · Perawatan & keselamatan",
+   "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+   "count": 21,
+   "rev": 1,
+   "auto": false,
+   "group": "Permesinan",
+   "mark": "修"
   }
  ]
 }

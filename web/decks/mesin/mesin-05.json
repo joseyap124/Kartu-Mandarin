@@ -1,0 +1,155 @@
+{
+ "id": "mesin-05",
+ "title": "Permesinan · Perawatan & keselamatan",
+ "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "维修",
+   "p": "wéixiū",
+   "m": "memperbaiki, servis",
+   "ex": "机器正在维修，今天不能用。 Jīqì zhèngzài wéixiū, jīntiān bù néng yòng. — Mesinnya sedang diperbaiki, hari ini tidak bisa dipakai."
+  },
+  {
+   "id": "2",
+   "h": "保养",
+   "p": "bǎoyǎng",
+   "m": "merawat, servis berkala",
+   "ex": "这辆车每半年保养一次。 Zhè liàng chē měi bàn nián bǎoyǎng yí cì. — Mobil ini diservis setiap setengah tahun."
+  },
+  {
+   "id": "3",
+   "h": "故障",
+   "p": "gùzhàng",
+   "m": "kerusakan, gangguan",
+   "ex": "机器出了故障。 Jīqì chū le gùzhàng. — Mesinnya mengalami gangguan."
+  },
+  {
+   "id": "4",
+   "h": "检修",
+   "p": "jiǎnxiū",
+   "m": "memeriksa dan memperbaiki (overhaul)",
+   "ex": "工厂下个月停产检修。 Gōngchǎng xià ge yuè tíngchǎn jiǎnxiū. — Bulan depan pabrik berhenti berproduksi untuk overhaul."
+  },
+  {
+   "id": "5",
+   "h": "更换",
+   "p": "gēnghuàn",
+   "m": "mengganti",
+   "ex": "请更换坏了的零件。 Qǐng gēnghuàn huài le de língjiàn. — Tolong ganti komponen yang rusak."
+  },
+  {
+   "id": "6",
+   "h": "磨损",
+   "p": "mósǔn",
+   "m": "aus",
+   "ex": "齿轮磨损得很厉害。 Chǐlún mósǔn de hěn lìhai. — Roda giginya aus parah."
+  },
+  {
+   "id": "7",
+   "h": "生锈",
+   "p": "shēngxiù",
+   "m": "berkarat",
+   "ex": "螺丝生锈了，拧不动。 Luósī shēngxiù le, nǐng bu dòng. — Sekrupnya berkarat, tidak bisa diputar."
+  },
+  {
+   "id": "8",
+   "h": "漏油",
+   "p": "lòuyóu",
+   "m": "bocor oli",
+   "ex": "发动机下面漏油了。 Fādòngjī xiàmian lòuyóu le. — Ada oli bocor di bawah mesin."
+  },
+  {
+   "id": "9",
+   "h": "润滑",
+   "p": "rùnhuá",
+   "m": "melumasi, pelumasan",
+   "ex": "链条要经常润滑。 Liàntiáo yào jīngcháng rùnhuá. — Rantai harus sering dilumasi."
+  },
+  {
+   "id": "10",
+   "h": "拆卸",
+   "p": "chāixiè",
+   "m": "membongkar, melepas",
+   "ex": "拆卸以前先断电。 Chāixiè yǐqián xiān duàn diàn. — Sebelum membongkar, putuskan listriknya dulu."
+  },
+  {
+   "id": "11",
+   "h": "安装",
+   "p": "ānzhuāng",
+   "m": "memasang",
+   "ex": "新的泵已经安装好了。 Xīn de bèng yǐjīng ānzhuāng hǎo le. — Pompa baru sudah terpasang."
+  },
+  {
+   "id": "12",
+   "h": "调试",
+   "p": "tiáoshì",
+   "m": "menyetel dan menguji (commissioning)",
+   "ex": "机器装好以后要调试。 Jīqì zhuānghǎo yǐhòu yào tiáoshì. — Setelah terpasang, mesin harus disetel dan diuji."
+  },
+  {
+   "id": "13",
+   "h": "拧紧",
+   "p": "nǐngjǐn",
+   "m": "mengencangkan (dengan memutar)",
+   "ex": "把螺母再拧紧一点儿。 Bǎ luómǔ zài nǐngjǐn yìdiǎnr. — Kencangkan murnya sedikit lagi."
+  },
+  {
+   "id": "14",
+   "h": "松动",
+   "p": "sōngdòng",
+   "m": "kendur, longgar",
+   "ex": "有一颗螺栓松动了。 Yǒu yì kē luóshuān sōngdòng le. — Ada satu baut yang kendur."
+  },
+  {
+   "id": "15",
+   "h": "振动",
+   "p": "zhèndòng",
+   "m": "bergetar, getaran",
+   "ex": "机器振动得太厉害了。 Jīqì zhèndòng de tài lìhai le. — Mesinnya bergetar terlalu keras."
+  },
+  {
+   "id": "16",
+   "h": "噪音",
+   "p": "zàoyīn",
+   "m": "kebisingan",
+   "ex": "这台机器的噪音很大。 Zhè tái jīqì de zàoyīn hěn dà. — Mesin ini sangat bising."
+  },
+  {
+   "id": "17",
+   "h": "车间",
+   "p": "chējiān",
+   "m": "bengkel produksi (workshop pabrik)",
+   "ex": "他在三号车间工作。 Tā zài sān hào chējiān gōngzuò. — Dia bekerja di bengkel produksi nomor tiga."
+  },
+  {
+   "id": "18",
+   "h": "停机",
+   "p": "tíngjī",
+   "m": "menghentikan mesin",
+   "ex": "发现问题要马上停机。 Fāxiàn wèntí yào mǎshàng tíngjī. — Bila ada masalah, segera hentikan mesin."
+  },
+  {
+   "id": "19",
+   "h": "操作",
+   "p": "cāozuò",
+   "m": "mengoperasikan",
+   "ex": "没有培训过的人不能操作这台机器。 Méiyǒu péixùn guo de rén bù néng cāozuò zhè tái jīqì. — Orang yang belum dilatih tidak boleh mengoperasikan mesin ini."
+  },
+  {
+   "id": "20",
+   "h": "安全帽",
+   "p": "ānquánmào",
+   "m": "helm pengaman",
+   "ex": "进车间要戴安全帽。 Jìn chējiān yào dài ānquánmào. — Masuk bengkel produksi harus memakai helm pengaman."
+  },
+  {
+   "id": "21",
+   "h": "防护",
+   "p": "fánghù",
+   "m": "pelindung, perlindungan",
+   "ex": "机器的防护罩不能拆掉。 Jīqì de fánghùzhào bù néng chāidiào. — Tutup pelindung mesin tidak boleh dilepas."
+  }
+ ]
+}

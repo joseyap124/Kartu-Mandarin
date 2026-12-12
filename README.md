@@ -62,6 +62,10 @@ Menu **Pustaka** berisi semua 5400 kata HSK 3.0 (silabus 2025), tingkat 1–6. K
 
 Daftar katanya berasal dari [`hsk3.1-syllabus`](https://www.npmjs.com/package/hsk3.1-syllabus) (MIT). **Arti dalam bahasa Indonesia diterjemahkan oleh Claude**, jadi mungkin ada yang keliru. Laporkan atau perbaiki di `web/decks/hsk/`.
 
+### Permesinan
+
+Lima set kosakata teknik mesin (101 kata) ada di Pustaka, grup **Permesinan**: komponen mesin, perkakas dan alat ukur, pemesinan dan proses, mesin penggerak dan tenaga, serta perawatan dan keselamatan. Setiap kata punya kalimat contoh. Kata dan kalimatnya ditulis oleh Claude. Pinyin semua kartu dan kalimat diperiksa dengan CC-CEDICT, tetapi arti teknisnya belum diperiksa ahli. Satu pengecualian disengaja: untuk 联轴器 CC-CEDICT memberi *liánzhòuqì*, padahal bacaan baku 轴 di sini *zhóu*, jadi kartunya memakai *liánzhóuqì*. Filenya ada di `web/decks/mesin/`.
+
 ### Set otomatis dari repo
 
 Set di `web/decks/` muncul sendiri di aplikasi. Saat dibuka dengan internet, aplikasi membaca `web/decks/index.json` dari repo ini. Set dengan `auto: true` langsung ditambahkan. Kalau `rev` sebuah set naik, isi kartunya diperbarui tanpa menghapus progres. Set yang kamu hapus tidak akan ditambahkan lagi. Cara menambah set dijelaskan di [`CLAUDE.md`](CLAUDE.md).
