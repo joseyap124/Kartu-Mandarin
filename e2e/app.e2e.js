@@ -38,6 +38,9 @@ const exactOpt = async (page, text) => {
   assert.ok(k >= 0, `no choice reads exactly ${text}`);
   return page.locator('.opt').nth(k);
 };
+/** Waits until the flashcard counter matches: a marked card first flies off (about half a second). */
+const countIs = (page, re) => page.waitForFunction(([src, fl]) => new RegExp(src, fl).test(document.querySelector('.count')?.innerText || ''), [re.source, re.flags], { timeout: 3000 })
+  .catch(async () => assert.match(await page.locator('.count').innerText(), re));
 const card = (page, h) => page.evaluate((h) => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.flatMap((d) => d.cards).find((c) => c.h === h), h);
 
 test('home lists the starter decks and a deck shows its cards', async () => {
@@ -68,8 +71,13 @@ test('flashcards flip, sort, and finish a round', async () => {
   await page.waitForTimeout(500);
   await shot(page, '4-flash-back');
   await page.keyboard.press('2');
+  // The choice is animated: the card flies right with a stamp, the button lights up.
+  assert.ok(await page.locator('#wrap.out-r .stamp.yes').count(), 'known card flies right with a stamp');
+  assert.ok(await page.locator('#yes.hit').count());
   await page.keyboard.press('1');
-  assert.match(await page.locator('.count').innerText(), /3 \/ 30[\s\S]*1 masih dipelajari[\s\S]*1 sudah tahu/);
+  assert.ok(await page.locator('#wrap.out-l .stamp.no').count(), 'still-learning card flies left');
+  await countIs(page, /3 \/ 30[\s\S]*1 masih dipelajari[\s\S]*1 sudah tahu/);
+  assert.ok(await page.locator('#c-no.bump').count(), 'the tally pulses');
   for (let i = 0; i < 28; i++) await page.locator('#yes').click();
   await page.waitForSelector('#again-still');
   await page.locator('#again-still').click();
@@ -106,9 +114,9 @@ test('flashcard keyboard shortcuts work like Quizlet', async () => {
   assert.equal(await page.locator('#card.flip').count(), 0, 'Down arrow flips back');
   await page.keyboard.press('ArrowRight');
   await page.keyboard.press('ArrowLeft');
-  assert.match(await page.locator('.count').innerText(), /3 \/ 30[\s\S]*1 masih dipelajari[\s\S]*1 sudah tahu/);
+  await countIs(page, /3 \/ 30[\s\S]*1 masih dipelajari[\s\S]*1 sudah tahu/);
   await page.keyboard.press('Control+z');
-  assert.match(await page.locator('.count').innerText(), /2 \/ 30[\s\S]*0 masih dipelajari[\s\S]*1 sudah tahu/);
+  await countIs(page, /2 \/ 30[\s\S]*0 masih dipelajari[\s\S]*1 sudah tahu/);
   await page.keyboard.press('s');
   assert.equal(await page.locator('.front [data-cstar]').getAttribute('aria-pressed'), 'true');
   await page.keyboard.press('?');
@@ -323,6 +331,7 @@ test('flashcards can read each hanzi aloud automatically', async () => {
   await page.locator('#autosay').click();
   assert.equal(await page.locator('#autosay[aria-pressed=true]').count(), 1);
   await page.locator('#yes').click();
+  await countIs(page, /^2 \/ 30/);
   const said = await page.evaluate(() => window.__said);
   const first = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].cards.slice(0, 2).map((c) => c.h));
   assert.deepEqual(said, first);
@@ -430,5 +439,49 @@ test('write: drawing each stroke along its path completes the hanzi', async () =
   await shot(page, '13-write-done');
   await page.locator('#cont').click();
   assert.match(await page.locator('.score').innerText(), /100%/);
+  assert.deepEqual(errors, []);
+});
+
+test('reading: graded text with pinyin, tap a word, translation, questions and a deck', async () => {
+  const { page, errors } = await open(360);
+  await page.locator('a[href="#read"]').click();
+  await page.waitForSelector('.rcard');
+  assert.equal(await page.locator('.rcard').count(), 5);
+  await noOverflow(page);
+  await shot(page, '10-read-list');
+  await page.locator('.rcard').first().click();
+  await page.waitForSelector('.rtext ruby');
+  // 我叫小明 → 我 wǒ / 叫 jiào / 小明 (glossary name).
+  assert.deepEqual(await page.locator('.rtext .rp').first().locator('rt').evaluateAll((r) => r.slice(0, 3).map((x) => x.textContent)), ['Wǒ', 'jiào', 'Xiǎo Míng']);
+  await noOverflow(page);
+  await shot(page, '11-read');
+  await page.locator('.rtext .w', { hasText: '小明' }).first().click();
+  assert.match(await page.locator('#wpop').innerText(), /Xiao Ming/);
+  await page.locator('#rtrb').click();
+  assert.match(await page.locator('.rtr').first().innerText(), /Nama saya Xiao Ming/);
+  await page.locator('#rpy').click();
+  assert.equal(await page.locator('.rtext ruby').count(), 0, 'pinyin can be hidden');
+  const answers = ['Dokter', 'Di Beijing', 'Empat'];
+  for (const [k, a] of answers.entries()) await page.locator(`.rq[data-k="${k}"] .opt`, { hasText: a }).first().click();
+  await page.waitForSelector('#rres .score');
+  assert.match(await page.locator('#rres').innerText(), /3\/3/);
+  assert.deepEqual(await page.evaluate(() => { const r = JSON.parse(localStorage.getItem('kartu-mandarin.v1')).reads['h1-01']; return [r.score, r.n]; }), [3, 3]);
+  await page.locator('#rdeck').click();
+  await page.waitForFunction(() => /Bacaan: 我的家/.test(document.querySelector('h1')?.innerText), null, { timeout: 3000 });
+  assert.ok(await page.locator('.terms li').count() > 5);
+  assert.deepEqual(errors, []);
+});
+
+test('reading: an own text is saved on the device and split into words', async () => {
+  const { page, errors } = await open();
+  await page.goto(`${URL}#readnew`);
+  await page.fill('#rt', 'Pelajaran 1');
+  await page.fill('#rx', '我是学生。\n我喜欢猫。');
+  await page.locator('#rsave').click();
+  await page.waitForSelector('.rtext .w');
+  assert.deepEqual(await page.locator('.rtext .w').evaluateAll((els) => els.map((e) => e.dataset.w)), ['我', '是', '学生', '我', '喜欢', '猫']);
+  await page.locator('#rdone').click();
+  await page.goto(`${URL}#read/saya`);
+  assert.match(await page.locator('.rcard').innerText(), /Pelajaran 1[\s\S]*Sudah dibaca/);
   assert.deepEqual(errors, []);
 });

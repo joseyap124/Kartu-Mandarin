@@ -1,0 +1,77 @@
+# Bacaan HSK 1. Teks asli (bukan salinan buku), memakai kosakata HSK 1 + glosarium.
+
+@ h1-01 | 我的家 | Keluarga saya
+! 小明 | Xiǎo Míng | Xiao Ming (nama orang)
+! 北京 | Běijīng | Beijing
+我叫小明，我是中学生。 | Nama saya Xiao Ming, saya murid sekolah menengah.
+我家有四口人：爸爸、妈妈、姐姐和我。 | Keluarga saya ada empat orang: ayah, ibu, kakak perempuan, dan saya.
+爸爸是医生，他在医院工作。 | Ayah adalah dokter, dia bekerja di rumah sakit.
+妈妈是老师，她在小学工作。 | Ibu adalah guru, dia bekerja di sekolah dasar.
+姐姐是大学生，她在北京学习。 | Kakak perempuan adalah mahasiswi, dia belajar di Beijing.
+
+我们家还有一只猫。 | Keluarga kami juga punya seekor kucing.
+它很小，也很漂亮。 | Kucing itu kecil dan juga cantik.
+我很爱我的家。 | Saya sangat menyayangi keluarga saya.
+? Apa pekerjaan ayah Xiao Ming? | *Dokter | Guru | Sopir | Pegawai kantor
+? Di mana kakak perempuan Xiao Ming belajar? | *Di Beijing | Di sekolah dasar | Di rumah sakit | Di rumah
+? Berapa orang di keluarga Xiao Ming? | *Empat | Tiga | Lima | Dua
+
+@ h1-02 | 星期天 | Hari Minggu
+今天是星期天，天气很好。 | Hari ini hari Minggu, cuacanya bagus.
+我早上八点起床。 | Saya bangun pukul delapan pagi.
+上午，我和朋友去商店买东西。 | Pagi hari, saya dan teman pergi ke toko untuk berbelanja.
+我买了一件衣服，有点儿贵。 | Saya membeli sepotong baju, agak mahal.
+中午，我们在饭店吃饺子。 | Siang hari, kami makan jiaozi di restoran.
+
+下午我回家，在家看电视。 | Sore hari saya pulang dan menonton televisi di rumah.
+晚上我给妈妈打电话。 | Malam hari saya menelepon ibu.
+妈妈问我：“你今天怎么样？” | Ibu bertanya kepada saya, "Bagaimana harimu hari ini?"
+我说：“很好，我很高兴！” | Saya menjawab, "Baik sekali, saya sangat senang!"
+? Pukul berapa ia bangun? | *Pukul delapan | Pukul tujuh | Pukul sembilan | Pukul sepuluh
+? Apa yang ia makan siang hari? | *Jiaozi | Mi | Nasi | Roti
+? Apa yang ia lakukan pada malam hari? | *Menelepon ibu | Menonton film | Pergi ke supermarket | Membaca buku
+
+@ h1-03 | 我的好朋友 | Sahabat saya
+! 王丽 | Wáng Lì | Wang Li (nama orang)
+! 多多 | Duōduo | Duoduo (nama anjing)
+我有一个好朋友，她叫王丽。 | Saya punya seorang sahabat, namanya Wang Li.
+她是我的同学，我们都在大学学习汉语。 | Dia teman sekelas saya, kami berdua belajar bahasa Mandarin di universitas.
+王丽今年二十岁。 | Tahun ini Wang Li berumur dua puluh tahun.
+她很喜欢唱歌，她唱歌非常好听。 | Dia sangat suka menyanyi, nyanyiannya sangat merdu.
+
+王丽住在学校里。 | Wang Li tinggal di dalam lingkungan kampus.
+她有一只小狗，名字叫多多。 | Dia punya seekor anak anjing, namanya Duoduo.
+星期六我去她那儿玩。 | Hari Sabtu saya pergi bermain ke tempatnya.
+我们看电影，吃水果，说汉语。 | Kami menonton film, makan buah, dan berbicara bahasa Mandarin.
+? Wang Li suka apa? | *Menyanyi | Menari | Berenang | Memasak
+? Berapa umur Wang Li? | *Dua puluh tahun | Dua belas tahun | Dua puluh dua tahun | Sepuluh tahun
+? Siapa Duoduo? | *Anjing Wang Li | Kucing Wang Li | Teman sekelas | Guru
+
+@ h1-04 | 在饭店 | Di restoran
+星期五晚上，我和爸爸去饭店吃饭。 | Jumat malam, saya dan ayah pergi makan di restoran.
+爸爸问我：“你想吃什么？” | Ayah bertanya kepada saya, "Kamu mau makan apa?"
+我说：“我想吃米饭和鸡蛋，还想喝茶。” | Saya menjawab, "Saya mau makan nasi dan telur, juga mau minum teh."
+爸爸说：“好，我吃面条儿。” | Ayah berkata, "Baik, saya makan mi."
+
+饭店的菜很好吃，也不贵。 | Masakan di restoran itu enak dan tidak mahal.
+吃饭的时候，外边下雨了。 | Ketika kami sedang makan, di luar turun hujan.
+我们没有开车，我们坐出租车回家。 | Kami tidak membawa mobil, kami pulang naik taksi.
+? Apa yang dimakan ayah? | *Mi | Nasi | Telur | Jiaozi
+? Bagaimana mereka pulang? | *Naik taksi | Naik kereta | Menyetir mobil | Berjalan kaki
+? Bagaimana masakan di restoran itu? | *Enak dan tidak mahal | Enak tetapi mahal | Tidak enak | Dingin
+
+@ h1-05 | 我在中国学汉语 | Saya belajar bahasa Mandarin di Tiongkok
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 北京 | Běijīng | Beijing
+! 李 | Lǐ | Li (marga)
+我是印度尼西亚人，现在在中国学习汉语。 | Saya orang Indonesia, sekarang saya belajar bahasa Mandarin di Tiongkok.
+我星期一到星期五上课，星期六和星期天休息。 | Saya masuk kelas hari Senin sampai Jumat, lalu beristirahat pada hari Sabtu dan Minggu.
+我们的老师是李老师，她是北京人。 | Guru kami adalah Bu Li, dia orang Beijing.
+李老师很好，我们都很喜欢她。 | Bu Li sangat baik, kami semua menyukainya.
+
+汉字有点儿多，我很喜欢写汉字。 | Hanzinya agak banyak, tetapi saya sangat suka menulis hanzi.
+我认识很多中国朋友，我和他们说汉语。 | Saya mengenal banyak teman orang Tiongkok, dan saya berbicara bahasa Mandarin dengan mereka.
+明年我想去北京的大学读书。 | Tahun depan saya ingin kuliah di sebuah universitas di Beijing.
+? Dari mana penulis berasal? | *Indonesia | Tiongkok | Beijing | Tidak disebutkan
+? Kapan penulis beristirahat? | *Sabtu dan Minggu | Senin sampai Jumat | Setiap sore | Tidak pernah
+? Menurut penulis, hanzi itu... | *Agak banyak, tetapi ia suka menulisnya | Sangat mudah | Membosankan | Tidak penting

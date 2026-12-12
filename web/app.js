@@ -101,6 +101,7 @@ const ICONS = {
   ear: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/>',
   tone: '<path d="M3 7h4M9 17l4-10M15 7l3 10 3-6"/>',
   pen: '<path d="M4 20l4-1L19 8l-3-3L5 16l-1 4z"/><path d="M14 7l3 3"/><path d="M13 20h8"/>',
+  read: '<path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/>',
   search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
   chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
   keyboard: '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/>',
@@ -174,9 +175,9 @@ function route() {
   if (cleanup) { cleanup(); cleanup = null; }
   const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
   const deck = id && id !== 'all' ? deckById(id) : null;
-  if (id && id !== 'all' && !deck && !['new', 'word'].includes(name)) { location.replace('#'); return; }
+  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp'].includes(name)) { location.replace('#'); return; }
   window.scrollTo(0, 0);
-  const views = { library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView };
+  const views = { library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView };
   (views[name] || homeView)(deck, id);
 }
 window.addEventListener('hashchange', route);
@@ -216,7 +217,8 @@ function homeView() {
   })}
   <div class="page">
     ${S.decks.length ? `<div class="decks">${tiles}</div>` : `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Tambahkan set HSK dari Pustaka, buat set sendiri, atau tempelkan daftar kata dari Quizlet atau Knowt.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>`}
-    <a class="btn wide" href="#library" style="margin-top:14px">${icon('book')} Pustaka HSK 1–6 dan set lainnya</a>
+    <div class="homelinks"><a class="btn wide" href="#library">${icon('book')} Pustaka HSK 1–6 dan set lainnya</a>
+    <a class="btn wide" href="#read">${icon('read')} Bacaan bertingkat HSK 1–6</a></div>
   </div>
   <a class="fab" href="#new">${icon('plus')} Buat set</a>`;
 }
@@ -389,7 +391,7 @@ function flashView(d) {
       ? `<div class="hzs">${hz(c)}</div><div class="pyb">${py(c.p)}</div><div class="mb">${esc(c.m)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`
       : `${grid(c)}<div class="pyb">${py(c.p)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`;
     const star = `<button type="button" class="icon plain star cstar" data-cstar aria-pressed="${Boolean(c.star)}" aria-label="Bintangi kartu (S)">${icon('star', c.star)}</button>`;
-    $('#stage').innerHTML = `<div class="count"><span>${st.i + 1} / ${n}</span>${tracking() ? `<span class="row"><span style="color:var(--bad)">${st.still.size} masih dipelajari</span> · <span style="color:var(--ok)">${st.known.size} sudah tahu</span></span>` : ''}</div>
+    $('#stage').innerHTML = `<div class="count"><span>${st.i + 1} / ${n}</span>${tracking() ? `<span class="row"><span class="tally no" id="c-no">${st.still.size} masih dipelajari</span> · <span class="tally yes" id="c-yes">${st.known.size} sudah tahu</span></span>` : ''}</div>
       <div class="progress"><i style="width:${(st.i / n) * 100}%"></i></div>
       <div class="card-wrap" id="wrap"><div class="card ${st.flip ? 'flip' : ''}" id="card" role="button" tabindex="0" aria-label="Balik kartu">
         <div class="face front">${star}${sayBtn(c.h, 'icon plain say')}${front}<span class="hint">Ketuk untuk membalik kartu</span></div>
@@ -427,16 +429,34 @@ function flashView(d) {
     $$('[data-cstar]').forEach((b) => { b.setAttribute('aria-pressed', c.star); b.innerHTML = icon('star', c.star); });
     toast(c.star ? 'Kartu diberi bintang.' : 'Bintang dihapus.');
   };
+  // A marked card flies off to its side with a stamp, then the tally it went to pulses, so the
+  // choice is visible (also for keyboard and button presses, not only swipes).
+  let pending = null; // the redraw of a card still flying off; a quick second press finishes it first
+  const settle = () => { if (pending) { clearTimeout(pending.t); pending.run(); } };
   const mark = (ok) => {
+    settle();
     const c = st.order[st.i];
     if (!c) return;
     st.undo.push({ i: st.i, id: c.id, was: st.known.has(c.id) ? 'k' : st.still.has(c.id) ? 's' : '' });
     (ok ? st.known : st.still).add(c.id);
     (ok ? st.still : st.known).delete(c.id);
     studied(ok ? 1 : 0, 1); save();
-    st.i++; st.flip = false; draw();
+    const wrap = $('#wrap');
+    const next = () => {
+      pending = null;
+      if (wrap && !wrap.isConnected) return; // left the screen meanwhile
+      st.i++; st.flip = false; draw();
+      $(ok ? '#c-yes' : '#c-no')?.classList.add('bump');
+      $('#wrap')?.classList.add('enter');
+    };
+    if (!wrap || matchMedia('(prefers-reduced-motion: reduce)').matches) { next(); return; }
+    wrap.classList.add(ok ? 'sw-r' : 'sw-l', ok ? 'out-r' : 'out-l');
+    wrap.insertAdjacentHTML('beforeend', `<div class="stamp ${ok ? 'yes' : 'no'}" aria-hidden="true">${ok ? '✓ Sudah tahu' : '↺ Masih dipelajari'}</div>`);
+    $(ok ? '#yes' : '#no')?.classList.add('hit');
+    pending = { run: next, t: setTimeout(next, 540) };
   };
   const undo = () => {
+    settle();
     const u = st.undo.pop();
     if (!u) return;
     st.known.delete(u.id); st.still.delete(u.id);
@@ -1351,6 +1371,173 @@ const wordHref = (h) => `#word/${encodeURIComponent(h)}`;
 const wordRow = (w) => `<li><a class="wrow" href="${wordHref(w.h)}"><span class="h">${hz(w)}</span><span class="p">${py(w.p)}</span><div class="m">${esc(w.m)}</div></a>
   <div class="row">${levelOf(w.deck) ? `<span class="tag">${levelOf(w.deck)}</span>` : w.own ? '<span class="tag">Set Anda</span>' : ''}${sayBtn(w.h)}</div></li>`;
 
+/* ---------- bacaan (graded readers) ---------- */
+
+// web/readings.json is built by scripts/readings.py: each sentence carries its words with pinyin.
+let READINGS = null;
+async function loadReadings() {
+  if (READINGS) return READINGS;
+  try { const r = await fetch('readings.json'); READINGS = r.ok ? await r.json() : []; } catch (e) { READINGS = []; }
+  return READINGS;
+}
+const myReads = () => S.myReads || (S.myReads = []);
+const readLog = () => S.reads || (S.reads = {});
+/** An own text gets the same shape as a built one; pinyin comes from the dictionary (first reading). */
+function ownPassage(o) {
+  const words = (zh) => segment(zh, (w) => DICT?.has(w), DICT?.maxLen || 6).map((x) => [x.text, x.word ? DICT.get(x.text)[0][0].split('/')[0] : '']);
+  const tr = String(o.tr || '').split(/\n\s*\n|\n/).map((x) => x.trim()).filter(Boolean);
+  const ps = String(o.text).split(/\n+/).map((x) => x.trim()).filter(Boolean).map((p, k) => [[p, words(p), k === 0 ? tr.join('\n') : '']]);
+  return { id: o.id, own: true, t: o.t, ti: '', lv: 0, gl: {}, ps, q: [], n: hanCount(o.text) };
+}
+
+function readListView(_, raw) {
+  const tab = raw === 'saya' ? 'saya' : Number(raw) || S.set.readLv || 1;
+  const chips = [1, 2, 3, 4, 5, 6].map((l) => `<a class="chip" href="#read/${l}" aria-pressed="${tab === l}">HSK ${l}</a>`).join('') + `<a class="chip" href="#read/saya" aria-pressed="${tab === 'saya'}">Bacaan saya</a>`;
+  app.innerHTML = `${top('Bacaan', { kicker: 'Teks bertingkat HSK 1–6' })}
+  <div class="page"><div class="tools levels">${chips}</div><div id="rlist"><p class="muted">Memuat bacaan…</p></div></div>
+  ${tab === 'saya' ? `<a class="fab" href="#readnew">${icon('plus')} Tambah bacaan</a>` : ''}`;
+  if (typeof tab === 'number') { S.set.readLv = tab; save(); }
+  const item = (p) => {
+    const log = readLog()[p.id];
+    const status = log ? `<span class="tag ok">${p.q.length ? `Selesai · ${log.score}/${log.n} benar` : 'Sudah dibaca'}</span>` : '';
+    return `<a class="rcard" href="#readp/${esc(p.id)}"><span class="rt hz">${esc(p.t)}</span>${p.ti ? `<span class="ri">${esc(p.ti)}</span>` : ''}
+      <span class="meta">${p.n} hanzi${p.q.length ? ` · ${p.q.length} soal` : ''} ${status}</span></a>`;
+  };
+  if (tab === 'saya') {
+    const list = myReads().map((o) => item({ ...o, n: hanCount(o.text), q: [] }));
+    $('#rlist').innerHTML = `<p class="muted intro">Ketik atau tempelkan teks bahasa Mandarin sendiri, misalnya bacaan dari buku pelajaran Anda. Teks hanya disimpan di perangkat ini dan tidak dibagikan. Setiap kata dapat diketuk untuk melihat artinya.</p>
+      ${list.length ? `<div class="rlist">${list.join('')}</div>` : `<div class="empty"><p>Belum ada bacaan sendiri.</p><a class="btn primary" href="#readnew">${icon('plus')} Tambah bacaan</a></div>`}`;
+    return;
+  }
+  loadReadings().then((all) => {
+    const list = all.filter((p) => p.lv === tab);
+    if (!$('#rlist')) return;
+    $('#rlist').innerHTML = `<p class="muted intro">Teks ini ditulis khusus untuk aplikasi ini dengan kosakata HSK ${tab === 1 ? '1' : `1–${tab}`}. Nama orang dan kata di atas level ini dicantumkan di bagian Kosakata. Ketuk kata mana pun untuk melihat arti dan mendengarkan pelafalannya.</p>
+      ${list.length ? `<div class="rlist">${list.map(item).join('')}</div>` : '<p class="muted">Bacaan belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'}`;
+  });
+}
+
+function readNewView() {
+  app.innerHTML = `${top('Tambah bacaan', { back: '#read/saya' })}
+  <div class="page stack">
+    <div class="field"><label for="rt">Judul</label><input type="text" id="rt" maxlength="80" placeholder="mis. Pelajaran 3: 我的一天"></div>
+    <div class="field"><label for="rx">Teks bahasa Mandarin</label><textarea id="rx" class="hz-in" rows="8" placeholder="Satu paragraf per baris."></textarea></div>
+    <div class="field"><label for="rr">Terjemahan (opsional)</label><textarea id="rr" rows="5" placeholder="Terjemahan bahasa Indonesia, jika ada."></textarea></div>
+    <p class="muted" style="font-size:14px">Pinyin diambil dari kamus aplikasi. Untuk karakter yang memiliki lebih dari satu bacaan (misalnya 得, 长, 行), pinyin yang ditampilkan mungkin kurang tepat.</p>
+    <button type="button" class="btn primary wide" id="rsave">Simpan bacaan</button>
+  </div>`;
+  $('#rsave').addEventListener('click', () => {
+    const text = $('#rx').value.trim();
+    if (!hanCount(text)) { toast('Teks belum berisi hanzi.'); return; }
+    const id = `u-${Date.now().toString(36)}`;
+    myReads().unshift({ id, t: $('#rt').value.trim() || [...text].slice(0, 12).join(''), text, tr: $('#rr').value.trim(), at: Date.now() });
+    save();
+    location.replace(`#readp/${id}`);
+  });
+}
+
+function readView(_, rawId) {
+  const id = decodeURIComponent(rawId || '');
+  app.innerHTML = `${top('Bacaan', { back: '#read' })}<div class="page"><p class="muted">Memuat bacaan…</p></div>`;
+  Promise.all([loadReadings(), dictReady]).then(([all]) => {
+    if (location.hash !== `#readp/${rawId}`) return;
+    const own = myReads().find((o) => o.id === id);
+    const p = own ? ownPassage(own) : all.find((x) => x.id === id);
+    if (!p) { location.replace('#read'); return; }
+    // Glossary words (names, words above the level) join the tap-a-word dictionary.
+    Object.entries(p.gl).forEach(([h, [py0, m]]) => { if (!DICT.has(h)) DICT.set(h, [[py0, m, '']]); });
+    renderRead(p, all);
+  });
+}
+
+function renderRead(p, all) {
+  const order = all.filter((x) => x.lv === p.lv);
+  const next = p.own ? null : order[order.findIndex((x) => x.id === p.id) + 1] || all.find((x) => x.lv === p.lv + 1);
+  const qs = p.q.map((q) => ({ ...q, order: shuffle(q.o.map((_, k) => k)) }));
+  const answers = [];
+  const word = ([w, pin]) => {
+    if (!pin || !/\p{Script=Han}/u.test(w)) return esc(w);
+    const inner = hz({ h: w, p: pin });
+    return `<button type="button" class="w" data-w="${esc(w)}">${S.set.readPy !== false ? `<ruby>${inner}<rt>${esc(pin)}</rt></ruby>` : inner}</button>`;
+  };
+  // Punctuation sticks to its word so a line never starts with "，" or ends with "“".
+  const groups = (toks) => {
+    const out = []; let lead = '';
+    toks.forEach((t) => {
+      const isWord = t[1] && /\p{Script=Han}/u.test(t[0]);
+      if (isWord) { out.push(lead + word(t)); lead = ''; return; }
+      const close = t[0].match(/^[，。！？：；、”’）》…—.,!?:;)\s]+/u)?.[0] || '';
+      if (close && out.length) out[out.length - 1] += esc(close);
+      const rest = t[0].slice(close.length);
+      if (rest) lead += esc(rest);
+    });
+    if (lead) out.push(lead);
+    return out.map((g) => `<span class="wg">${g}</span>`).join('');
+  };
+  // Words of this passage's own level, plus its glossary: the "new words" of the text.
+  const vocab = () => {
+    const seen = new Map();
+    p.ps.flat().forEach((s) => s[1].forEach(([w, pin]) => {
+      if (!pin || seen.has(w)) return;
+      if (p.gl[w]) { seen.set(w, [p.gl[w][0], p.gl[w][1], true]); return; }
+      const hit = !p.own && WORDS.find((x) => x.h === w && Number(/^hsk(\d)/.exec(x.deck || '')?.[1]) === p.lv);
+      if (hit) seen.set(w, [hit.p, hit.m, false]);
+    }));
+    return [...seen.entries()];
+  };
+  const draw = () => {
+    const tr = S.set.readTr === true;
+    const text = p.ps.map((para) => `<p class="rp">${para.map((s) => `<span class="rs">${groups(s[1])}</span>`).join('')}${sayBtn(para.map((s) => s[0]).join(''), 'icon plain rsay')}</p>${tr && para.some((s) => s[2]) ? `<p class="rtr">${esc(para.map((s) => s[2]).filter(Boolean).join(' '))}</p>` : ''}`).join('');
+    const v = vocab();
+    const log = readLog()[p.id];
+    app.innerHTML = `${top(p.t, { back: p.own ? '#read/saya' : `#read/${p.lv}`, kicker: p.own ? 'Bacaan saya' : `HSK ${p.lv} · ${p.ti}` })}
+    <div class="page read">
+      <div class="tools"><button type="button" class="chip" id="rpy" aria-pressed="${S.set.readPy !== false}">Pinyin</button>
+        <button type="button" class="chip" id="rtrb" aria-pressed="${tr}">Terjemahan</button>
+        <button type="button" class="chip" id="rplay">${icon('sound')} Dengarkan semua</button></div>
+      <article class="rtext hz" lang="zh-CN">${text}</article>
+      ${v.length ? `<div class="sec"><h2>Kosakata</h2><ul class="terms">${v.map(([h, [pin, m, g]]) => `<li><a class="wrow" href="${wordHref(h)}"><span class="h">${hz({ h, p: pin })}</span><span class="p">${py(pin)}</span><div class="m">${esc(m)}${g ? ' <span class="tag">glosarium</span>' : ''}</div></a><div class="row">${sayBtn(h)}</div></li>`).join('')}</ul>
+        <button type="button" class="btn wide" id="rdeck" style="margin-top:12px">${icon('cards')} Buat set kartu dari kosakata ini</button></div>` : ''}
+      ${qs.length ? `<div class="sec"><h2>Pertanyaan pemahaman</h2>${qs.map((q, k) => `<fieldset class="rq" data-k="${k}"><legend>${k + 1}. ${esc(q.q)}</legend>
+        <div class="opts">${q.order.map((o) => `<button type="button" class="opt" data-o="${o}">${esc(q.o[o])}</button>`).join('')}</div></fieldset>`).join('')}
+        <div id="rres" class="rres" aria-live="polite">${log ? `<p class="muted">Hasil terakhir: ${log.score} dari ${log.n} benar.</p>` : ''}</div></div>`
+        : `<div class="sec"><button type="button" class="btn ${log ? '' : 'primary'} wide" id="rdone">${log ? 'Sudah ditandai selesai dibaca' : 'Tandai selesai dibaca'}</button></div>`}
+      ${next ? `<a class="btn wide" href="#readp/${esc(next.id)}" style="margin-top:14px"><span>Berikutnya: <span class="hz">${esc(next.t)}</span></span> ${icon('right')}</a>` : ''}
+      ${p.own ? `<div class="sec"><button type="button" class="btn danger wide" id="rdel">Hapus bacaan ini</button></div>` : ''}
+    </div>`;
+    $('#rpy').addEventListener('click', () => { S.set.readPy = S.set.readPy === false; save(); draw(); });
+    $('#rtrb').addEventListener('click', () => { S.set.readTr = !tr; save(); draw(); });
+    $('#rplay').addEventListener('click', () => speak(p.ps.flat().map((s) => s[0]).join(''), (S.set.rate || 0.8) * 0.95));
+    $('#rdone')?.addEventListener('click', () => { readLog()[p.id] = { at: Date.now(), score: 0, n: 0 }; studied(); save(); draw(); toast('Bacaan ditandai selesai.'); });
+    $('#rdel')?.addEventListener('click', async () => {
+      if (!(await ask('Hapus bacaan ini dari perangkat?'))) return;
+      S.myReads = myReads().filter((o) => o.id !== p.id); delete readLog()[p.id]; save(); location.replace('#read/saya');
+    });
+    $('#rdeck')?.addEventListener('click', () => {
+      const cards = v.map(([h, [pin, m]]) => makeCard({ h, p: pin, m }));
+      const deck = makeDeck(`Bacaan: ${p.t}`, cards, { desc: p.own ? 'Kosakata dari bacaan sendiri.' : `Kosakata bacaan HSK ${p.lv}: ${p.ti}.` });
+      S.decks.unshift(deck); save(); loadDict();
+      toast(`Set "${deck.title}" dibuat dengan ${cards.length} kartu.`);
+      location.hash = `#deck/${deck.id}`;
+    });
+    $$('.rq').forEach((f) => f.querySelectorAll('.opt').forEach((b) => b.addEventListener('click', () => {
+      const k = Number(f.dataset.k);
+      if (answers[k] !== undefined) return;
+      const pick = Number(b.dataset.o);
+      answers[k] = pick === qs[k].a;
+      f.querySelectorAll('.opt').forEach((x) => { x.disabled = true; if (Number(x.dataset.o) === qs[k].a) x.classList.add('right'); });
+      if (!answers[k]) b.classList.add('wrong');
+      if (answers.filter((x) => x !== undefined).length === qs.length) {
+        const score = answers.filter(Boolean).length;
+        readLog()[p.id] = { at: Date.now(), score, n: qs.length };
+        studied(score, qs.length); save();
+        $('#rres').innerHTML = `<div class="score small"><b>${score}/${qs.length}</b><div><h2>${score === qs.length ? 'Semua jawaban benar!' : 'Bacaan selesai'}</h2><p class="muted">${score === qs.length ? 'Pemahaman Anda sangat baik.' : 'Baca kembali bagian yang terlewat, lalu coba lagi kapan saja.'}</p></div></div>`;
+      }
+    })));
+  };
+  draw();
+}
+
 function searchView() {
   app.innerHTML = `${top('Cari Kata', { back: '#' })}<div class="page">
     <div class="field"><label for="q">Hanzi, pinyin, atau arti</label><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Contoh: 学习, xuexi, xue2xi2, belajar" value="${esc(S.lastQuery || '')}"></div>
@@ -1564,7 +1751,7 @@ function settingsView() {
   bind('rate', (el) => { s.rate = Number(el.value); });
   bind('theme', (el) => { s.theme = el.value; applyTheme(); });
   $('#test-voice').addEventListener('click', () => speak('你好'));
-  const backup = () => JSON.stringify({ app: 'kartu-mandarin', version: 1, saved: new Date().toISOString(), decks: S.decks, streak: S.streak }, null, 1);
+  const backup = () => JSON.stringify({ app: 'kartu-mandarin', version: 1, saved: new Date().toISOString(), decks: S.decks, streak: S.streak, reads: S.reads || {}, myReads: S.myReads || [] }, null, 1);
   $('#backup').addEventListener('click', () => copy(backup(), 'Cadangan berhasil disalin. Simpan di aplikasi catatan atau kirimkan ke surel Anda sendiri.'));
   $('#dl')?.addEventListener('click', () => {
     const a = document.createElement('a');
@@ -1579,7 +1766,12 @@ function settingsView() {
     if (!decks.length) { toast('Cadangan ini tidak berisi set.'); return; }
     if (!(await ask(`Ganti seluruh data dengan ${decks.length} set dari cadangan? Data yang ada sekarang akan hilang.`, 'Pulihkan'))) return;
     S.decks = decks;
-    try { const st = JSON.parse(text).streak; if (st && typeof st.n === 'number') S.streak = st; } catch (e) { /* streak is optional */ }
+    try {
+      const data = JSON.parse(text);
+      if (data.streak && typeof data.streak.n === 'number') S.streak = data.streak;
+      if (data.reads && typeof data.reads === 'object') S.reads = data.reads;
+      if (Array.isArray(data.myReads)) S.myReads = data.myReads.filter((o) => o && o.id && o.text);
+    } catch (e) { /* streak and readings are optional */ }
     save();
     toast(`${decks.length} set berhasil dipulihkan.`);
     location.replace('#');

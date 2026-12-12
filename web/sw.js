@@ -1,7 +1,7 @@
 // Offline support for the web version: the app shell is cached and served cache-first,
 // then refreshed in the background so the next visit gets the newest files.
-const CACHE = 'kartu-mandarin-v5';
-const FILES = ['./', 'index.html', 'style.css', 'app.js', 'lib/pinyin.js', 'lib/srs.js', 'lib/answer.js', 'lib/decks.js', 'lib/sync.js', 'lib/drill.js', 'lib/segment.js', 'lib/search.js', 'dict.json', 'hanzi-info.json', 'vendor/hanzi-writer.min.js',
+const CACHE = 'kartu-mandarin-v6';
+const FILES = ['./', 'index.html', 'style.css', 'app.js', 'lib/pinyin.js', 'lib/srs.js', 'lib/answer.js', 'lib/decks.js', 'lib/sync.js', 'lib/drill.js', 'lib/segment.js', 'lib/search.js', 'dict.json', 'hanzi-info.json', 'readings.json', 'vendor/hanzi-writer.min.js',
   'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'fonts/noto-sans-latin-wght-normal.woff2', 'fonts/noto-sans-latin-ext-wght-normal.woff2', 'fonts/noto-sans-sc-subset.woff2'];
 
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });

@@ -1,0 +1,143 @@
+# Bacaan HSK 6. Teks asli (bukan salinan buku), memakai kosakata HSK 1–6 + glosarium.
+
+@ h6-01 | 郑和与印度尼西亚 | Zheng He dan Indonesia
+! 东南亚 | Dōngnányà | Asia Tenggara
+! 南亚 | Nányà | Asia Selatan
+! 西亚 | Xīyà | Asia Barat
+! 航行 | hángxíng | pelayaran, berlayar
+! 郑和 | Zhèng Hé | Zheng He (laksamana Dinasti Ming)
+! 明朝 | Míngcháo | Dinasti Ming
+! 爪哇 | Zhǎowā | Jawa
+! 苏门答腊 | Sūméndálà | Sumatra
+! 三宝垄 | Sānbǎolǒng | Semarang
+! 三保洞 | Sānbǎo Dòng | Sam Poo Kong (kelenteng di Semarang)
+! 下西洋 | xià Xīyáng | berlayar ke Samudra Barat
+! 船队 | chuánduì | armada kapal
+郑和是明朝著名的航海家。 | Zheng He adalah pelaut ternama dari Dinasti Ming.
+从1405年到1433年，他先后七次率领船队下西洋，到达了东南亚、南亚、西亚，最远到过非洲东海岸。 | Dari tahun 1405 hingga 1433, ia tujuh kali memimpin armada berlayar ke Samudra Barat, mencapai Asia Tenggara, Asia Selatan, Asia Barat, dan paling jauh sampai ke pesisir timur Afrika.
+! 航海家 | hánghǎijiā | pelaut, penjelajah laut
+! 率领 | shuàilǐng | memimpin
+! 非洲 | Fēizhōu | Afrika
+! 海岸 | hǎi'àn | pesisir
+据记载，第一次出海时，船队有两百多艘船，两万多人，规模在当时的世界上十分罕见。 | Menurut catatan, pada pelayaran pertama armadanya terdiri atas lebih dari dua ratus kapal dan lebih dari dua puluh ribu orang, skala yang sangat jarang ada di dunia pada masa itu.
+! 艘 | sōu | (kata penggolong untuk kapal)
+! 罕见 | hǎnjiàn | jarang terlihat
+
+在这几次航行中，郑和的船队多次经过今天的印度尼西亚，在爪哇、苏门答腊等地停留。 | Dalam pelayaran-pelayaran itu, armada Zheng He berkali-kali melewati wilayah yang kini menjadi Indonesia dan singgah di Jawa, Sumatra, dan tempat lain.
+船队带去了丝绸、瓷器和茶叶，又带回了当地的香料和特产，促进了双方的贸易和文化交流。 | Armada itu membawa sutra, porselen, dan daun teh, lalu membawa pulang rempah-rempah dan hasil khas setempat, sehingga memajukan perdagangan dan pertukaran budaya kedua pihak.
+! 丝绸 | sīchóu | sutra
+! 瓷器 | cíqì | porselen
+! 香料 | xiāngliào | rempah-rempah
+
+直到今天，印度尼西亚还保留着不少和郑和有关的地名和建筑。 | Hingga hari ini, Indonesia masih menyimpan banyak nama tempat dan bangunan yang berkaitan dengan Zheng He.
+其中最有名的，是中爪哇三宝垄的三保洞。 | Yang paling terkenal di antaranya adalah Sam Poo Kong di Semarang, Jawa Tengah.
+每年都有许多游客和当地居民去那里参观，纪念这位六百多年前的航海家。 | Setiap tahun banyak wisatawan dan warga setempat berkunjung ke sana untuk mengenang pelaut dari lebih dari enam ratus tahun lalu ini.
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+? Berapa kali Zheng He memimpin armada ke Samudra Barat? | *Tujuh kali | Tiga kali | Lima kali | Sepuluh kali
+? Apa yang dibawa armada dari Tiongkok? | *Sutra, porselen, dan daun teh | Rempah-rempah | Emas dan perak | Kuda
+? Bangunan terkenal apa di Semarang yang berkaitan dengan Zheng He? | *Sam Poo Kong | Candi Borobudur | Masjid Istiqlal | Keraton Yogyakarta
+
+@ h6-02 | 人工智能会取代老师吗？ | Akankah kecerdasan buatan menggantikan guru?
+! 不知疲倦 | bù zhī píjuàn | tak kenal lelah
+! 言行 | yánxíng | ucapan dan tindakan
+! 人工智能 | réngōng zhìnéng | kecerdasan buatan (AI)
+! 取代 | qǔdài | menggantikan
+近年来，人工智能发展迅速，已经能够回答问题、批改作文，甚至陪学生练习口语。 | Dalam beberapa tahun terakhir, kecerdasan buatan berkembang pesat; ia sudah dapat menjawab pertanyaan, mengoreksi karangan, bahkan menemani siswa berlatih berbicara.
+! 批改 | pīgǎi | mengoreksi
+于是，有人开始担忧：将来，老师这个职业会不会被机器取代？ | Maka, ada orang yang mulai khawatir: di masa depan, apakah profesi guru akan digantikan oleh mesin?
+
+不可否认，人工智能在某些方面确实比人更有优势。 | Tidak dapat dimungkiri, dalam beberapa hal kecerdasan buatan memang lebih unggul daripada manusia.
+它不知疲倦，二十四小时随时可以回答问题；它还能根据每个学生的水平，提供个性化的练习。 | Ia tidak kenal lelah dan siap menjawab pertanyaan kapan saja selama dua puluh empat jam; ia juga bisa memberikan latihan yang disesuaikan dengan tingkat kemampuan tiap siswa.
+! 个性化 | gèxìnghuà | disesuaikan dengan individu, personal
+
+然而，教育并不仅仅是传授知识。 | Akan tetapi, pendidikan bukan semata-mata menyampaikan pengetahuan.
+一位好老师能够察觉学生情绪的变化，在学生失去信心的时候给予鼓励，用自己的言行影响学生的品格。 | Seorang guru yang baik bisa menangkap perubahan suasana hati siswa, memberi dorongan ketika siswa kehilangan kepercayaan diri, dan memengaruhi watak siswa lewat ucapan serta tindakannya.
+! 察觉 | chájué | menyadari, menangkap
+! 给予 | jǐyǔ | memberikan
+! 品格 | pǐngé | watak, budi pekerti
+这些恰恰是机器难以做到的。 | Hal-hal inilah yang justru sulit dilakukan oleh mesin.
+
+因此，与其担心被取代，不如思考如何利用这项技术。 | Oleh karena itu, daripada khawatir digantikan, lebih baik memikirkan cara memanfaatkan teknologi ini.
+让机器去完成重复性的工作，老师就有更多的精力去关心每一个学生。 | Biarkan mesin mengerjakan pekerjaan yang berulang, sehingga guru punya lebih banyak tenaga untuk memperhatikan setiap siswa.
+? Apa keunggulan kecerdasan buatan menurut teks? | *Tidak kenal lelah dan bisa memberi latihan sesuai tingkat siswa | Bisa memahami perasaan siswa | Lebih murah daripada buku | Bisa menggantikan orang tua
+? Apa yang sulit dilakukan mesin? | *Menangkap perasaan siswa dan membentuk wataknya | Mengoreksi karangan | Menjawab pertanyaan | Memberi latihan
+? Apa pendapat penulis? | *Lebih baik memanfaatkan teknologi daripada khawatir | Guru pasti akan digantikan | Kecerdasan buatan harus dilarang | Siswa tidak perlu guru lagi
+
+@ h6-03 | 失败的价值 | Nilai sebuah kegagalan
+! 宁可 | nìngkě | lebih baik, lebih memilih
+! 爱迪生 | Àidíshēng | Edison
+! 灯泡 | dēngpào | bola lampu
+人们常说“失败是成功之母”，可真正面对失败的时候，又有几个_人能坦然接受呢？ | Orang sering berkata "kegagalan adalah ibu dari keberhasilan", tetapi ketika benar-benar menghadapi kegagalan, berapa banyak orang yang bisa menerimanya dengan lapang dada?
+! 坦然 | tǎnrán | dengan tenang, lapang dada
+! 之 | zhī | (partikel klasik) dari, milik
+
+在很多人眼里，失败意味着能力不足，甚至是一种耻辱。 | Di mata banyak orang, kegagalan berarti kemampuan yang kurang, bahkan semacam aib.
+! 耻辱 | chǐrǔ | aib, rasa malu
+因此，不少人宁可选择不去尝试，也不愿承担失败的风险。 | Karena itu, tidak sedikit orang lebih memilih tidak mencoba daripada menanggung risiko gagal.
+然而，回顾历史，几乎每一项重大的发明背后，都有无数次的失败。 | Namun, jika kita menengok sejarah, hampir di balik setiap penemuan besar ada kegagalan yang tak terhitung jumlahnya.
+据说，爱迪生在改进灯泡的过程中，试验了上千种材料。 | Konon, dalam proses menyempurnakan bola lampu, Edison menguji lebih dari seribu macam bahan.
+有人问他是否感到沮丧，他回答说，自己并没有失败，只是发现了许多行不通的方法。 | Ketika ada yang bertanya apakah ia merasa putus asa, ia menjawab bahwa dirinya tidak gagal, hanya menemukan banyak cara yang tidak berhasil.
+! 沮丧 | jǔsàng | putus asa, kecewa
+
+由此可见，失败本身并不可怕，关键在于我们如何看待它。 | Dari sini terlihat bahwa kegagalan itu sendiri tidaklah menakutkan; kuncinya terletak pada cara kita memandangnya.
+如果能从失败中总结经验、调整方向，失败就会成为通往成功的台阶。 | Jika kita bisa menarik pelajaran dari kegagalan dan menyesuaikan arah, kegagalan akan menjadi anak tangga menuju keberhasilan.
+! 台阶 | táijiē | anak tangga
+? Mengapa banyak orang memilih tidak mencoba? | *Takut menanggung risiko gagal | Tidak punya waktu | Tidak punya uang | Sudah berhasil
+? Menurut kisah dalam teks, apa jawaban Edison? | *Ia tidak gagal, hanya menemukan banyak cara yang tidak berhasil | Ia sangat putus asa | Ia akan berhenti mencoba | Ia beruntung
+? Apa kesimpulan penulis? | *Kuncinya adalah cara kita memandang kegagalan | Kegagalan harus dihindari | Kegagalan adalah aib | Hanya orang pintar yang berhasil
+
+@ h6-04 | 城市化与乡愁 | Urbanisasi dan rindu kampung halaman
+! 进程 | jìnchéng | proses, perkembangan
+! 面貌 | miànmào | wajah, rupa
+! 失落 | shīluò | rasa kehilangan
+! 老屋 | lǎowū | rumah tua
+! 乡愁 | xiāngchóu | rindu kampung halaman
+! 城市化 | chéngshìhuà | urbanisasi
+过去几十年，中国经历了人类历史上规模最大的城市化进程。 | Selama beberapa puluh tahun terakhir, Tiongkok mengalami proses urbanisasi berskala terbesar dalam sejarah manusia.
+数以亿计的农村人口离开家乡，到城市寻找更好的工作机会和生活条件。 | Ratusan juta penduduk desa meninggalkan kampung halaman dan pergi ke kota untuk mencari peluang kerja dan kondisi hidup yang lebih baik.
+! 数以亿计 | shù yǐ yì jì | ratusan juta, berjumlah ratusan juta
+高楼大厦拔地而起，交通网络四通八达，城市面貌发生了翻天覆地的变化。 | Gedung-gedung tinggi menjulang, jaringan transportasi menjangkau ke segala arah, dan wajah kota berubah secara drastis.
+! 拔地而起 | bá dì ér qǐ | menjulang dari tanah
+! 四通八达 | sì tōng bā dá | terhubung ke segala arah
+! 翻天覆地 | fān tiān fù dì | (perubahan) besar sekali, drastis
+
+然而，在享受城市便利的同时，许多人心中却多了一份难以说清的失落。 | Namun, sambil menikmati kemudahan kota, di hati banyak orang justru muncul rasa kehilangan yang sulit dijelaskan.
+小时候熟悉的小河、老屋和邻居，有的已经消失，有的变得陌生。 | Sungai kecil, rumah tua, dan tetangga yang dikenal sejak kecil, sebagian sudah hilang, sebagian lagi menjadi asing.
+每到春节，人们挤上拥挤的火车回到故乡，却发现自己既不完全属于城市，也很难再回到从前的乡村生活。 | Setiap kali Imlek tiba, orang berdesakan naik kereta yang penuh sesak untuk pulang ke kampung halaman, tetapi mendapati bahwa dirinya tidak sepenuhnya milik kota, namun juga sulit kembali ke kehidupan desa seperti dulu.
+! 春节 | Chūnjié | Tahun Baru Imlek
+
+这种情感，就是人们常说的“乡愁”。 | Perasaan semacam inilah yang sering disebut orang sebagai "xiangchou", rindu kampung halaman.
+近年来，一些地方开始重视保护传统村落，在发展经济的同时，尽量保留乡村原有的风貌。 | Beberapa tahun terakhir, sejumlah daerah mulai memperhatikan pelestarian desa tradisional; sambil membangun ekonomi, mereka berusaha sebisa mungkin mempertahankan wajah asli pedesaan.
+! 村落 | cūnluò | desa, perkampungan
+! 风貌 | fēngmào | wajah, ciri khas
+也许，真正的发展，不是让人们忘记来处，而是让每个_人都能记得住乡愁。 | Mungkin, pembangunan yang sejati bukanlah membuat orang melupakan asal-usulnya, melainkan membuat setiap orang tetap bisa mengenang kampung halamannya.
+? Mengapa penduduk desa pindah ke kota? | *Mencari peluang kerja dan kondisi hidup yang lebih baik | Karena desa banjir | Karena dipaksa | Untuk berlibur
+? Apa yang dirasakan orang saat pulang kampung? | *Tidak sepenuhnya milik kota, tetapi sulit kembali ke kehidupan desa | Sangat senang dan ingin menetap | Tidak merasakan apa-apa | Marah pada kota
+? Apa yang mulai dilakukan beberapa daerah? | *Melestarikan desa tradisional | Membongkar semua rumah tua | Melarang orang pindah ke kota | Membangun bandara di desa
+
+@ h6-05 | 慢下来的勇气 | Keberanian untuk melambat
+! 懒惰 | lǎnduò | malas
+! 刷 | shuā | menggulir (layar ponsel)
+在这个讲究效率的时代，“快”似乎成了一种美德。 | Di zaman yang mengutamakan efisiensi ini, "cepat" seakan-akan menjadi sebuah kebajikan.
+! 美德 | měidé | kebajikan
+我们吃快餐、看短视频、用两倍速听课，恨不得把一天当成两天来用。 | Kita makan makanan cepat saji, menonton video pendek, mendengarkan kuliah dengan kecepatan dua kali lipat, dan ingin sekali memakai satu hari seperti dua hari.
+! 快餐 | kuàicān | makanan cepat saji
+! 短视频 | duǎn shìpín | video pendek
+! 倍速 | bèisù | kecepatan (pemutaran) berlipat
+! 恨不得 | hènbude | ingin sekali, sangat ingin
+可奇怪的是，节省下来的时间并没有让我们更轻松，反而让人越来越焦虑。 | Anehnya, waktu yang berhasil dihemat tidak membuat kita lebih santai, justru membuat orang semakin cemas.
+
+心理学家发现，长时间处于高速运转的状态，大脑容易疲劳，注意力也会下降。 | Para psikolog menemukan bahwa berada lama dalam keadaan bekerja berkecepatan tinggi membuat otak mudah letih dan konsentrasi pun menurun.
+! 心理学家 | xīnlǐxuéjiā | psikolog
+! 运转 | yùnzhuǎn | berputar, bekerja (mesin)
+我们看似做了很多事，其实很少有_时间停下来，认真思考自己真正想要的是什么。 | Kita tampaknya mengerjakan banyak hal, padahal jarang punya waktu untuk berhenti dan memikirkan dengan sungguh-sungguh apa yang sebenarnya kita inginkan.
+
+慢下来，并不等于懒惰或者落后。 | Melambat tidak sama dengan malas atau tertinggal.
+放下手机，认真吃一顿饭；不赶时间，沿着小路散散步；或者花一个下午，读完一本早就想读的书。 | Letakkan ponsel dan makanlah dengan sungguh-sungguh; jangan terburu-buru, berjalan-jalanlah menyusuri jalan kecil; atau habiskan satu sore untuk menyelesaikan buku yang sudah lama ingin dibaca.
+! 顿 | dùn | (kata penggolong untuk makan)
+这些看似“浪费”的时间，往往能让我们重新找回生活的节奏。 | Waktu-waktu yang tampak "terbuang" ini sering kali justru membuat kita menemukan kembali irama hidup.
+在人人都在奔跑的时代，敢于慢下来，也许需要更大的勇气。 | Di zaman ketika semua orang berlari, berani melambat mungkin membutuhkan keberanian yang lebih besar.
+! 奔跑 | bēnpǎo | berlari kencang
+? Apa akibat waktu yang dihemat menurut teks? | *Orang justru semakin cemas | Orang menjadi lebih santai | Orang lebih sehat | Orang lebih kaya
+? Apa yang ditemukan para psikolog? | *Otak mudah letih dan konsentrasi menurun | Kecepatan membuat orang pintar | Video pendek baik untuk otak | Orang butuh tidur lebih sedikit
+? Menurut penulis, melambat itu... | *Bukan berarti malas, justru butuh keberanian | Tanda kemalasan | Membuat tertinggal | Tidak mungkin dilakukan

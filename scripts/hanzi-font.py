@@ -1,5 +1,5 @@
 """Builds web/fonts/noto-sans-sc-subset.woff2: Noto Sans SC Medium cut down to the hanzi the
-app actually shows (every set in web/decks, their example sentences, and app.js), so hanzi look
+app actually shows (every set in web/decks, their example sentences, the readings, and app.js), so hanzi look
 the same on every device and work offline. Hanzi missing from the subset fall back to the
 system font. Run after adding sets with new hanzi:
 
@@ -13,7 +13,7 @@ from fontTools import subset
 
 root = pathlib.Path(__file__).resolve().parent.parent
 chars = set('，。！？、：；“”‘’（）《》…—·「」')
-for f in list((root / 'web' / 'decks').rglob('*.json')) + [root / 'web' / 'app.js']:
+for f in list((root / 'web' / 'decks').rglob('*.json')) + [root / 'web' / 'app.js', root / 'web' / 'readings.json']:
     chars.update(re.findall(r'[㐀-鿿豈-﫿]', f.read_text(encoding='utf-8')))
 out = root / 'web' / 'fonts' / 'noto-sans-sc-subset.woff2'
 opts = subset.Options()

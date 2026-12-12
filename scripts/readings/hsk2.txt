@@ -1,0 +1,76 @@
+# Bacaan HSK 2. Teks asli (bukan salinan buku), memakai kosakata HSK 1–2 + glosarium.
+
+@ h2-01 | 我的爱好 | Hobi saya
+我的爱好是运动。 | Hobi saya adalah berolahraga.
+我每天早上六点起床，去学校旁边跑步。 | Setiap pagi saya bangun pukul enam dan berlari di sebelah sekolah.
+跑步回来，我觉得身体很舒服。 | Sepulang berlari, badan saya terasa nyaman.
+星期六下午，我经常和同学一起踢足球。 | Pada Sabtu sore, saya sering bermain sepak bola bersama teman sekelas.
+
+我哥哥不喜欢足球，他喜欢游泳。 | Kakak laki-laki saya tidak suka sepak bola, dia suka berenang.
+他游得很快，从小就会游泳。 | Dia berenang dengan cepat dan sudah bisa berenang sejak kecil.
+我游得很慢，所以他经常教我。 | Saya berenang dengan lambat, jadi dia sering mengajari saya.
+虽然有时很累，但是我觉得运动很有意思。 | Meskipun terkadang melelahkan, saya merasa olahraga sangat menyenangkan.
+? Apa yang penulis lakukan setiap pagi? | *Berlari | Berenang | Bermain sepak bola | Bermain basket
+? Apa hobi kakak laki-laki penulis? | *Berenang | Sepak bola | Berlari | Menari
+? Bagaimana penulis berenang? | *Lambat | Cepat | Sangat baik | Tidak bisa berenang
+
+@ h2-02 | 去机场 | Ke bandara
+! 上海 | Shànghǎi | Shanghai
+明天我和妈妈要去上海旅游。 | Besok saya dan ibu akan berwisata ke Shanghai.
+机票是上个星期在网上买的，不太贵。 | Tiket pesawatnya dibeli secara daring minggu lalu, tidak terlalu mahal.
+今天晚上我们准备好了东西：衣服、手机和一本书。 | Malam ini kami sudah menyiapkan barang-barang: baju, ponsel, dan sebuah buku.
+
+第二天早上，我们七点出门，在门口打车去机场。 | Keesokan paginya, kami keluar rumah pukul tujuh dan memesan taksi di depan pintu untuk ke bandara.
+路上车很多，我们走得很慢。 | Di jalan banyak mobil, kami bergerak lambat.
+妈妈说：“没事，还有两个小时。” | Ibu berkata, "Tidak apa-apa, masih ada dua jam."
+八点半我们到了机场。 | Pukul setengah sembilan kami tiba di bandara.
+快要上飞机的时候，我给爸爸打电话说：“我们走了，再见！” | Ketika hampir naik pesawat, saya menelepon ayah dan berkata, "Kami berangkat, sampai jumpa!"
+? Ke mana mereka akan berwisata? | *Shanghai | Beijing | Bandara | Rumah nenek
+? Di mana tiket pesawat dibeli? | *Secara daring | Di bandara | Di toko | Di sekolah
+? Pukul berapa mereka tiba di bandara? | *Setengah sembilan | Pukul tujuh | Pukul delapan | Pukul sembilan
+
+@ h2-03 | 我生病了 | Saya sakit
+昨天晚上我头疼，眼睛也不舒服。 | Tadi malam kepala saya sakit, mata saya juga tidak nyaman.
+今天早上起床，我还是觉得很累。 | Pagi ini saat bangun, saya masih merasa sangat lelah.
+妈妈让我别去上课，在家休息。 | Ibu menyuruh saya tidak masuk kelas dan beristirahat di rumah.
+
+上午妈妈和我去医院看病。 | Pagi hari ibu dan saya pergi ke rumah sakit untuk berobat.
+医生问我：“你哪儿不舒服？” | Dokter bertanya kepada saya, "Bagian mana yang tidak enak?"
+我告诉他：“我头疼，还有点儿累。” | Saya memberi tahu dia, "Kepala saya sakit, dan saya agak lelah."
+医生说：“没关系，你太累了。 | Dokter berkata, "Tidak apa-apa, kamu terlalu lelah.
+回家吃药，多喝水，早一点儿睡觉。” | Pulanglah, minum obat, banyak minum air, dan tidurlah lebih awal."
+我们在医院旁边的药店买了药。 | Kami membeli obat di apotek di sebelah rumah sakit.
+晚上我吃了药，睡了十个小时。 | Malam harinya saya minum obat dan tidur sepuluh jam.
+第二天我的身体就好了。 | Keesokan harinya badan saya sudah sehat.
+? Apa keluhan penulis? | *Sakit kepala dan lelah | Sakit perut | Sakit kaki | Batuk
+? Di mana mereka membeli obat? | *Di apotek di sebelah rumah sakit | Di supermarket | Di sekolah | Secara daring
+? Apa saran dokter? | *Minum obat, banyak minum air, tidur lebih awal | Berolahraga | Pergi ke sekolah | Makan lebih banyak
+
+@ h2-04 | 奶奶的生日 | Ulang tahun nenek
+今天是奶奶的生日，她七十岁了。 | Hari ini ulang tahun nenek, beliau berusia tujuh puluh tahun.
+爸爸、妈妈、哥哥和我都回奶奶家。 | Ayah, ibu, kakak laki-laki, dan saya semua pulang ke rumah nenek.
+哥哥送给奶奶一块手表，我送给她一些花。 | Kakak memberi nenek sebuah jam tangan, saya memberinya beberapa bunga.
+奶奶笑着说：“谢谢你们，我很喜欢！” | Nenek berkata sambil tersenyum, "Terima kasih, nenek sangat suka!"
+
+中午妈妈和奶奶一起做饭。 | Siang hari ibu dan nenek memasak bersama.
+她们做了鱼、肉和很多菜，还有面条。 | Mereka memasak ikan, daging, banyak sayur, dan juga mi.
+爷爷说，过生日的时候吃面条，身体会很好。 | Kakek berkata, makan mi saat berulang tahun akan membuat badan sehat.
+吃完饭，我们一起唱歌、说话，大家都很快乐。 | Selesai makan, kami bernyanyi dan mengobrol bersama, semua orang sangat bahagia.
+? Berapa umur nenek? | *Tujuh puluh tahun | Enam puluh tahun | Delapan puluh tahun | Tidak disebutkan
+? Apa hadiah dari penulis? | *Bunga | Jam tangan | Buku | Mi
+? Menurut kakek, mengapa makan mi saat ulang tahun? | *Agar badan sehat | Karena murah | Karena enak | Karena mudah dimasak
+
+@ h2-05 | 去地铁站怎么走 | Bagaimana jalan ke stasiun kereta bawah tanah
+! 大明 | Dàmíng | Daming (nama orang)
+大明是第一次来这儿，他想坐地铁去商场。 | Ini pertama kalinya Daming datang ke sini, dia ingin naik kereta bawah tanah ke pusat perbelanjaan.
+但是他不知道地铁站在哪儿。 | Tetapi dia tidak tahu di mana stasiunnya.
+他问旁边的一个女孩儿：“请问，地铁站离这儿远吗？” | Dia bertanya kepada seorang gadis di dekatnya, "Permisi, apakah stasiun kereta bawah tanah jauh dari sini?"
+
+女孩儿说：“不远，很近。 | Gadis itu menjawab, "Tidak jauh, dekat sekali.
+你往前走，看见一个大饭馆，往左走。 | Jalanlah lurus, kalau sudah melihat sebuah restoran besar, belok kiri.
+地铁站就在饭馆的后面，走路五分钟就到了。” | Stasiunnya tepat di belakang restoran itu, jalan kaki lima menit sudah sampai."
+大明说：“谢谢你！” | Daming berkata, "Terima kasih!"
+女孩儿笑着说：“不客气！” | Gadis itu berkata sambil tersenyum, "Sama-sama!"
+? Ke mana Daming ingin pergi? | *Pusat perbelanjaan | Restoran | Sekolah | Bandara
+? Setelah melihat restoran besar, Daming harus... | *Belok kiri | Belok kanan | Jalan lurus | Kembali
+? Berapa lama berjalan kaki ke stasiun? | *Lima menit | Sepuluh menit | Dua menit | Setengah jam

@@ -39,6 +39,16 @@ Sumber datanya paket npm `hsk3.1-syllabus` (MIT). Kata dibagi per tema dengan ma
 per bab, diurutkan HSK 1 → 6. Artinya diterjemahkan oleh Claude, jadi mungkin ada yang keliru.
 Saat memperbaiki arti, naikkan `rev` bab tersebut.
 
+## Bacaan
+
+Sumbernya ada di `scripts/readings/hsk{1-6}.txt`; formatnya dijelaskan di bagian atas `scripts/readings.py`.
+Teksnya ditulis sendiri, jadi jangan menyalin teks dari buku pelajaran (hak cipta).
+Setelah mengubah sumber, jalankan `pip install pypinyin`, lalu `python3 scripts/readings.py`. Skrip ini
+menulis `web/readings.json` dan melaporkan kata di atas level (`DI ATAS LEVEL`) atau kata yang tidak ada di kamus.
+Kata seperti itu diperbaiki dengan mengganti katanya, menambahkannya ke glosarium (`! 词 | cí | arti`), atau memberi
+pemisah `_` bila pemotongan katanya keliru (`每个_人`). Untuk pinyin yang salah pilih, tambahkan `{bacaan}`
+sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/hanzi-font.py`.
+
 ## Tes
 
 - `npm test`: tes unit (node:test).
