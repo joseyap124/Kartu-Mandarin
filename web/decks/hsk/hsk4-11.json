@@ -2,211 +2,245 @@
  "id": "hsk4-11",
  "title": "HSK 4 · Bab 11: Pekerjaan & Bisnis",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1005",
    "h": "安排",
    "p": "ānpái",
-   "m": "mengatur, menjadwalkan"
+   "m": "mengatur, menjadwalkan",
+   "ex": "公司安排我去上海出差。 Gōngsī ānpái wǒ qù Shànghǎi chūchāi. — Perusahaan menugaskanku dinas ke Shanghai."
   },
   {
    "id": "1010",
    "h": "办公",
    "p": "bàngōng",
-   "m": "bekerja di kantor"
+   "m": "bekerja di kantor",
+   "ex": "经理今天在家办公。 Jīnglǐ jīntiān zài jiā bàngōng. — Hari ini manajer bekerja dari rumah."
   },
   {
    "id": "1012",
    "h": "办事",
    "p": "bànshì",
-   "m": "mengurus urusan"
+   "m": "mengurus urusan",
+   "ex": "他办事很认真。 Tā bànshì hěn rènzhēn. — Dia mengurus segala sesuatu dengan serius."
   },
   {
    "id": "1034",
    "h": "表格",
    "p": "biǎogé",
-   "m": "tabel, formulir"
+   "m": "tabel, formulir",
+   "ex": "这个表格怎么填？ Zhège biǎogé zěnme tián? — Formulir ini diisi bagaimana?"
   },
   {
    "id": "1057",
    "h": "部门",
    "p": "bùmén",
-   "m": "departemen, bagian"
+   "m": "departemen, bagian",
+   "ex": "你在哪个部门工作？ Nǐ zài nǎge bùmén gōngzuò? — Kamu bekerja di departemen mana?"
   },
   {
    "id": "1072",
    "h": "厂",
    "p": "chǎng",
-   "m": "pabrik"
+   "m": "pabrik",
+   "ex": "他在汽车厂工作。 Tā zài qìchē chǎng gōngzuò. — Dia bekerja di pabrik mobil."
   },
   {
    "id": "1088",
    "h": "出差",
    "p": "chūchāi",
-   "m": "dinas ke luar kota"
+   "m": "dinas ke luar kota",
+   "ex": "爸爸下周要去出差。 Bàba xià zhōu yào qù chūchāi. — Ayah minggu depan dinas ke luar kota."
   },
   {
    "id": "1089",
    "h": "出口",
    "p": "chūkǒu",
-   "m": "pintu keluar; ekspor"
+   "m": "pintu keluar; ekspor",
+   "ex": "出口在那边。 Chūkǒu zài nàbiān. — Pintu keluarnya di sebelah sana."
   },
   {
    "id": "1117",
    "h": "打工",
    "p": "dǎgōng",
-   "m": "kerja sambilan"
+   "m": "kerja sambilan",
+   "ex": "暑假我在饭馆打工。 Shǔjià wǒ zài fànguǎn dǎgōng. — Liburan musim panas aku kerja sambilan di rumah makan."
   },
   {
    "id": "1134",
    "h": "单位",
    "p": "dānwèi",
-   "m": "instansi, tempat kerja; satuan (ukuran)"
+   "m": "instansi, tempat kerja; satuan (ukuran)",
+   "ex": "他在哪个单位工作？ Tā zài nǎge dānwèi gōngzuò? — Dia bekerja di instansi mana?"
   },
   {
    "id": "1213",
    "h": "复印",
    "p": "fùyìn",
-   "m": "memfotokopi"
+   "m": "memfotokopi",
+   "ex": "请帮我复印一下护照。 Qǐng bāng wǒ fùyìn yíxià hùzhào. — Tolong fotokopikan pasporku."
   },
   {
    "id": "1215",
    "h": "负责",
    "p": "fùzé",
-   "m": "bertanggung jawab"
+   "m": "bertanggung jawab",
+   "ex": "他负责这个项目。 Tā fùzé zhège xiàngmù. — Dia bertanggung jawab atas proyek ini."
   },
   {
    "id": "1216",
    "h": "负责人",
    "p": "fùzérén",
-   "m": "penanggung jawab"
+   "m": "penanggung jawab",
+   "ex": "谁是这里的负责人？ Shéi shì zhèlǐ de fùzérén? — Siapa penanggung jawab di sini?"
   },
   {
    "id": "1234",
    "h": "干活儿",
    "p": "gànhuór",
-   "m": "bekerja (kerja fisik)"
+   "m": "bekerja (kerja fisik)",
+   "ex": "爷爷每天在地里干活儿。 Yéye měi tiān zài dì li gànhuór. — Kakek bekerja di ladang setiap hari."
   },
   {
    "id": "1250",
    "h": "工厂",
    "p": "gōngchǎng",
-   "m": "pabrik"
+   "m": "pabrik",
+   "ex": "我爸爸在工厂上班。 Wǒ bàba zài gōngchǎng shàngbān. — Ayahku bekerja di pabrik."
   },
   {
    "id": "1256",
    "h": "工人",
    "p": "gōngrén",
-   "m": "pekerja, buruh"
+   "m": "pekerja, buruh",
+   "ex": "工厂里有一千多名工人。 Gōngchǎng li yǒu yìqiān duō míng gōngrén. — Di pabrik ada lebih dari seribu pekerja."
   },
   {
    "id": "1266",
    "h": "顾客",
    "p": "gùkè",
-   "m": "pelanggan"
+   "m": "pelanggan",
+   "ex": "顾客对我们的服务很满意。 Gùkè duì wǒmen de fúwù hěn mǎnyì. — Pelanggan puas dengan layanan kami."
   },
   {
    "id": "1273",
    "h": "管理",
    "p": "guǎnlǐ",
-   "m": "mengelola, mengatur"
+   "m": "mengelola, mengatur",
+   "ex": "他负责管理这个部门。 Tā fùzé guǎnlǐ zhège bùmén. — Dia bertugas mengelola departemen ini."
   },
   {
    "id": "1334",
    "h": "加班",
    "p": "jiābān",
-   "m": "lembur"
+   "m": "lembur",
+   "ex": "我今天要加班。 Wǒ jīntiān yào jiābān. — Hari ini aku harus lembur."
   },
   {
    "id": "1405",
    "h": "竞争",
    "p": "jìngzhēng",
-   "m": "bersaing; persaingan"
+   "m": "bersaing; persaingan",
+   "ex": "现在找工作竞争很大。 Xiànzài zhǎo gōngzuò jìngzhēng hěn dà. — Sekarang persaingan mencari kerja sangat ketat."
   },
   {
    "id": "1491",
    "h": "律师",
    "p": "lǜshī",
-   "m": "pengacara"
+   "m": "pengacara",
+   "ex": "他是一名律师。 Tā shì yì míng lǜshī. — Dia seorang pengacara."
   },
   {
    "id": "1510",
    "h": "面试",
    "p": "miànshì",
-   "m": "wawancara (kerja, masuk sekolah)"
+   "m": "wawancara (kerja, masuk sekolah)",
+   "ex": "明天我有一个面试。 Míngtiān wǒ yǒu yí ge miànshì. — Besok aku ada wawancara."
   },
   {
    "id": "1612",
    "h": "人员",
    "p": "rényuán",
-   "m": "personel, staf"
+   "m": "personel, staf",
+   "ex": "工作人员正在检查车票。 Gōngzuò rényuán zhèngzài jiǎnchá chēpiào. — Petugas sedang memeriksa tiket."
   },
   {
    "id": "1614",
    "h": "任务",
    "p": "rènwu",
-   "m": "tugas"
+   "m": "tugas",
+   "ex": "我今天的任务完成了。 Wǒ jīntiān de rènwu wánchéng le. — Tugasku hari ini sudah selesai."
   },
   {
    "id": "1630",
    "h": "商品",
    "p": "shāngpǐn",
-   "m": "barang dagangan, produk"
+   "m": "barang dagangan, produk",
+   "ex": "这家超市的商品很多。 Zhè jiā chāoshì de shāngpǐn hěn duō. — Barang di supermarket ini banyak."
   },
   {
    "id": "1644",
    "h": "申请",
    "p": "shēnqǐng",
-   "m": "mengajukan permohonan, melamar"
+   "m": "mengajukan permohonan, melamar",
+   "ex": "我申请了去中国留学。 Wǒ shēnqǐngle qù Zhōngguó liúxué. — Aku mengajukan permohonan kuliah di Tiongkok."
   },
   {
    "id": "1757",
    "h": "推出",
    "p": "tuīchū",
-   "m": "meluncurkan"
+   "m": "meluncurkan",
+   "ex": "这家公司推出了新手机。 Zhè jiā gōngsī tuīchūle xīn shǒujī. — Perusahaan ini meluncurkan HP baru."
   },
   {
    "id": "1815",
    "h": "小组",
    "p": "xiǎozǔ",
-   "m": "kelompok kecil"
+   "m": "kelompok kecil",
+   "ex": "我们分成三个小组讨论。 Wǒmen fēnchéng sān ge xiǎozǔ tǎolùn. — Kita berdiskusi dalam tiga kelompok kecil."
   },
   {
    "id": "1876",
    "h": "应聘",
    "p": "yìngpìn",
-   "m": "melamar pekerjaan"
+   "m": "melamar pekerjaan",
+   "ex": "我去这家公司应聘。 Wǒ qù zhè jiā gōngsī yìngpìn. — Aku melamar kerja di perusahaan ini."
   },
   {
    "id": "1904",
    "h": "院长",
    "p": "yuànzhǎng",
-   "m": "direktur (rumah sakit, institut), dekan"
+   "m": "direktur (rumah sakit, institut), dekan",
+   "ex": "他是这家医院的院长。 Tā shì zhè jiā yīyuàn de yuànzhǎng. — Dia direktur rumah sakit ini."
   },
   {
    "id": "1920",
    "h": "责任",
    "p": "zérèn",
-   "m": "tanggung jawab"
+   "m": "tanggung jawab",
+   "ex": "保护环境是每个人的责任。 Bǎohù huánjìng shì měi ge rén de zérèn. — Melindungi lingkungan adalah tanggung jawab setiap orang."
   },
   {
    "id": "1923",
    "h": "招聘",
    "p": "zhāopìn",
-   "m": "merekrut (pegawai)"
+   "m": "merekrut (pegawai)",
+   "ex": "这家公司正在招聘新员工。 Zhè jiā gōngsī zhèngzài zhāopìn xīn yuángōng. — Perusahaan ini sedang merekrut karyawan baru."
   },
   {
    "id": "1950",
    "h": "职业",
    "p": "zhíyè",
-   "m": "profesi, pekerjaan"
+   "m": "profesi, pekerjaan",
+   "ex": "你的职业是什么？ Nǐ de zhíyè shì shénme? — Apa profesimu?"
   },
   {
    "id": "1987",
    "h": "组",
    "p": "zǔ",
-   "m": "kelompok, grup"
+   "m": "kelompok, grup",
+   "ex": "我们组有五个人。 Wǒmen zǔ yǒu wǔ ge rén. — Kelompok kami ada lima orang."
   }
  ]
 }

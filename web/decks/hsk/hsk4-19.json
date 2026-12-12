@@ -2,211 +2,245 @@
  "id": "hsk4-19",
  "title": "HSK 4 · Bab 19: Berpikir & Berbicara (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1015",
    "h": "保证",
    "p": "bǎozhèng",
-   "m": "menjamin; jaminan"
+   "m": "menjamin; jaminan",
+   "ex": "我保证下次不迟到了。 Wǒ bǎozhèng xià cì bù chídào le. — Aku janji lain kali tidak terlambat."
   },
   {
    "id": "1035",
    "h": "表示",
    "p": "biǎoshì",
-   "m": "menyatakan, menunjukkan"
+   "m": "menyatakan, menunjukkan",
+   "ex": "他点头表示同意。 Tā diǎntóu biǎoshì tóngyì. — Dia mengangguk tanda setuju."
   },
   {
    "id": "1036",
    "h": "表现",
    "p": "biǎoxiàn",
-   "m": "menunjukkan, menampilkan (diri)"
+   "m": "menunjukkan, menampilkan (diri)",
+   "ex": "他在比赛中表现得很好。 Tā zài bǐsài zhōng biǎoxiàn de hěn hǎo. — Dia tampil sangat baik di pertandingan."
   },
   {
    "id": "1037",
    "h": "表扬",
    "p": "biǎoyáng",
-   "m": "memuji"
+   "m": "memuji",
+   "ex": "老师表扬了他。 Lǎoshī biǎoyángle tā. — Guru memujinya."
   },
   {
    "id": "1060",
    "h": "猜",
    "p": "cāi",
-   "m": "menebak"
+   "m": "menebak",
+   "ex": "你猜猜我是谁。 Nǐ cāicai wǒ shì shéi. — Coba tebak aku siapa."
   },
   {
    "id": "1111",
    "h": "答应",
    "p": "dāying",
-   "m": "menyanggupi, mengiyakan"
+   "m": "menyanggupi, mengiyakan",
+   "ex": "他答应明天来帮忙。 Tā dāying míngtiān lái bāngmáng. — Dia menyanggupi datang membantu besok."
   },
   {
    "id": "1112",
    "h": "答",
    "p": "dá",
-   "m": "menjawab"
+   "m": "menjawab",
+   "ex": "这个问题你答对了。 Zhège wèntí nǐ dá duì le. — Pertanyaan ini kamu jawab dengan benar."
   },
   {
    "id": "1113",
    "h": "答案",
    "p": "dá’àn",
-   "m": "jawaban"
+   "m": "jawaban",
+   "ex": "答案在书的后面。 Dá’àn zài shū de hòumiàn. — Jawabannya ada di bagian belakang buku."
   },
   {
    "id": "1144",
    "h": "道歉",
    "p": "dàoqiàn",
-   "m": "meminta maaf"
+   "m": "meminta maaf",
+   "ex": "你应该向他道歉。 Nǐ yīnggāi xiàng tā dàoqiàn. — Kamu seharusnya minta maaf kepadanya."
   },
   {
    "id": "1162",
    "h": "调查",
    "p": "diàochá",
-   "m": "menyelidiki, survei"
+   "m": "menyelidiki, survei",
+   "ex": "警察正在调查这件事。 Jǐngchá zhèngzài diàochá zhè jiàn shì. — Polisi sedang menyelidiki kasus ini."
   },
   {
    "id": "1164",
    "h": "定",
    "p": "dìng",
-   "m": "menetapkan, memutuskan"
+   "m": "menetapkan, memutuskan",
+   "ex": "时间定在下午三点。 Shíjiān dìng zài xiàwǔ sān diǎn. — Waktunya ditetapkan jam tiga sore."
   },
   {
    "id": "1192",
    "h": "反对",
    "p": "fǎnduì",
-   "m": "menentang"
+   "m": "menentang",
+   "ex": "爸爸反对我出国。 Bàba fǎnduì wǒ chūguó. — Ayah menentang aku pergi ke luar negeri."
   },
   {
    "id": "1194",
    "h": "方式",
    "p": "fāngshì",
-   "m": "cara, metode"
+   "m": "cara, metode",
+   "ex": "每个人学习的方式不一样。 Měi ge rén xuéxí de fāngshì bù yíyàng. — Cara belajar setiap orang berbeda."
   },
   {
    "id": "1232",
    "h": "感受",
    "p": "gǎnshòu",
-   "m": "merasakan; kesan"
+   "m": "merasakan; kesan",
+   "ex": "说说你在中国的感受吧。 Shuōshuo nǐ zài Zhōngguó de gǎnshòu ba. — Ceritakan kesanmu di Tiongkok."
   },
   {
    "id": "1263",
    "h": "估计",
    "p": "gūjì",
-   "m": "memperkirakan"
+   "m": "memperkirakan",
+   "ex": "我估计他不会来了。 Wǒ gūjì tā bú huì lái le. — Kuperkirakan dia tidak akan datang."
   },
   {
    "id": "1303",
    "h": "怀疑",
    "p": "huáiyí",
-   "m": "curiga, meragukan"
+   "m": "curiga, meragukan",
+   "ex": "我怀疑他说的话不是真的。 Wǒ huáiyí tā shuō de huà bú shì zhēn de. — Aku ragu ucapannya benar."
   },
   {
    "id": "1309",
    "h": "回忆",
    "p": "huíyì",
-   "m": "mengenang, mengingat"
+   "m": "mengenang, mengingat",
+   "ex": "这张照片让我回忆起了小时候。 Zhè zhāng zhàopiàn ràng wǒ huíyì qǐle xiǎoshíhou. — Foto ini membuatku teringat masa kecil."
   },
   {
    "id": "1329",
    "h": "计划",
    "p": "jìhuà",
-   "m": "rencana; merencanakan"
+   "m": "rencana; merencanakan",
+   "ex": "你暑假有什么计划？ Nǐ shǔjià yǒu shénme jìhuà? — Apa rencanamu liburan musim panas?"
   },
   {
    "id": "1354",
    "h": "建议",
    "p": "jiànyì",
-   "m": "menyarankan; saran"
+   "m": "menyarankan; saran",
+   "ex": "我建议你多听多说。 Wǒ jiànyì nǐ duō tīng duō shuō. — Aku sarankan kamu banyak mendengar dan berbicara."
   },
   {
    "id": "1370",
    "h": "交流",
    "p": "jiāoliú",
-   "m": "bertukar, berkomunikasi"
+   "m": "bertukar, berkomunikasi",
+   "ex": "我们经常用汉语交流。 Wǒmen jīngcháng yòng Hànyǔ jiāoliú. — Kami sering berkomunikasi dalam bahasa Mandarin."
   },
   {
    "id": "1378",
    "h": "叫作",
    "p": "jiàozuò",
-   "m": "disebut, dinamakan"
+   "m": "disebut, dinamakan",
+   "ex": "这种水果叫作火龙果。 Zhè zhǒng shuǐguǒ jiàozuò huǒlóngguǒ. — Buah ini disebut buah naga."
   },
   {
    "id": "1386",
    "h": "解释",
    "p": "jiěshì",
-   "m": "menjelaskan"
+   "m": "menjelaskan",
+   "ex": "请你解释一下这个词。 Qǐng nǐ jiěshì yíxià zhège cí. — Tolong jelaskan kata ini."
   },
   {
    "id": "1394",
    "h": "禁止",
    "p": "jìnzhǐ",
-   "m": "melarang"
+   "m": "melarang",
+   "ex": "这里禁止抽烟。 Zhèlǐ jìnzhǐ chōuyān. — Di sini dilarang merokok."
   },
   {
    "id": "1411",
    "h": "举例",
    "p": "jǔlì",
-   "m": "memberi contoh"
+   "m": "memberi contoh",
+   "ex": "请你举例说明。 Qǐng nǐ jǔlì shuōmíng. — Tolong jelaskan dengan memberi contoh."
   },
   {
    "id": "1416",
    "h": "拒绝",
    "p": "jùjué",
-   "m": "menolak"
+   "m": "menolak",
+   "ex": "他拒绝了我的邀请。 Tā jùjuéle wǒ de yāoqǐng. — Dia menolak undanganku."
   },
   {
    "id": "1420",
    "h": "看法",
    "p": "kànfǎ",
-   "m": "pendapat, pandangan"
+   "m": "pendapat, pandangan",
+   "ex": "你对这件事有什么看法？ Nǐ duì zhè jiàn shì yǒu shénme kànfǎ? — Apa pendapatmu tentang hal ini?"
   },
   {
    "id": "1422",
    "h": "考虑",
    "p": "kǎolǜ",
-   "m": "mempertimbangkan"
+   "m": "mempertimbangkan",
+   "ex": "让我考虑一下。 Ràng wǒ kǎolǜ yíxià. — Biar aku pertimbangkan dulu."
   },
   {
    "id": "1435",
    "h": "肯定",
    "p": "kěndìng",
-   "m": "yakin; pasti"
+   "m": "yakin; pasti",
+   "ex": "我肯定他会来。 Wǒ kěndìng tā huì lái. — Aku yakin dia akan datang."
   },
   {
    "id": "1461",
    "h": "理解",
    "p": "lǐjiě",
-   "m": "memahami"
+   "m": "memahami",
+   "ex": "我理解你的心情。 Wǒ lǐjiě nǐ de xīnqíng. — Aku memahami perasaanmu."
   },
   {
    "id": "1463",
    "h": "理想",
    "p": "lǐxiǎng",
-   "m": "cita-cita; ideal"
+   "m": "cita-cita; ideal",
+   "ex": "你的理想是什么？ Nǐ de lǐxiǎng shì shénme? — Apa cita-citamu?"
   },
   {
    "id": "1470",
    "h": "联系",
    "p": "liánxì",
-   "m": "menghubungi"
+   "m": "menghubungi",
+   "ex": "到了北京就联系我。 Dàole Běijīng jiù liánxì wǒ. — Sampai di Beijing langsung hubungi aku."
   },
   {
    "id": "1505",
    "h": "梦",
    "p": "mèng",
-   "m": "mimpi; bermimpi"
+   "m": "mimpi; bermimpi",
+   "ex": "我昨天做了一个梦。 Wǒ zuótiān zuòle yí ge mèng. — Kemarin aku bermimpi."
   },
   {
    "id": "1506",
    "h": "梦想",
    "p": "mèngxiǎng",
-   "m": "bermimpi, bercita-cita; impian"
+   "m": "bermimpi, bercita-cita; impian",
+   "ex": "我的梦想是当一名医生。 Wǒ de mèngxiǎng shì dāng yì míng yīshēng. — Cita-citaku menjadi dokter."
   },
   {
    "id": "1509",
    "h": "面对",
    "p": "miànduì",
-   "m": "menghadapi"
+   "m": "menghadapi",
+   "ex": "我们要勇敢地面对困难。 Wǒmen yào yǒnggǎn de miànduì kùnnan. — Kita harus berani menghadapi kesulitan."
   }
  ]
 }

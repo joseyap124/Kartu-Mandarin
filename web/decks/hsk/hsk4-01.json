@@ -2,79 +2,91 @@
  "id": "hsk4-01",
  "title": "HSK 4 · Bab 1: Salam & Ungkapan",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1001",
    "h": "啊",
    "p": "ā",
-   "m": "ah, oh (seruan)"
+   "m": "ah, oh (seruan)",
+   "ex": "啊，原来是你！ Ā, yuánlái shì nǐ! — Oh, ternyata kamu!"
   },
   {
    "id": "1019",
    "h": "抱歉",
    "p": "bàoqiàn",
-   "m": "minta maaf, menyesal"
+   "m": "minta maaf, menyesal",
+   "ex": "很抱歉，让你久等了。 Hěn bàoqiàn, ràng nǐ jiǔ děng le. — Maaf sekali, membuatmu menunggu lama."
   },
   {
    "id": "1115",
    "h": "打招呼",
    "p": "dǎ zhāohu",
-   "m": "menyapa"
+   "m": "menyapa",
+   "ex": "见到老师要打招呼。 Jiàndào lǎoshī yào dǎ zhāohu. — Kalau bertemu guru harus menyapa."
   },
   {
    "id": "1233",
    "h": "感谢",
    "p": "gǎnxiè",
-   "m": "berterima kasih"
+   "m": "berterima kasih",
+   "ex": "感谢大家的帮助。 Gǎnxiè dàjiā de bāngzhù. — Terima kasih atas bantuan semuanya."
   },
   {
    "id": "1247",
    "h": "各位",
    "p": "gèwèi",
-   "m": "hadirin sekalian"
+   "m": "hadirin sekalian",
+   "ex": "各位，请安静一下。 Gèwèi, qǐng ānjìng yíxià. — Hadirin sekalian, harap tenang sebentar."
   },
   {
    "id": "1342",
    "h": "加油",
    "p": "jiāyóu",
-   "m": "mengisi bensin; ayo semangat"
+   "m": "mengisi bensin; ayo semangat",
+   "ex": "加油！你一定能行！ Jiāyóu! Nǐ yídìng néng xíng! — Semangat! Kamu pasti bisa!"
   },
   {
    "id": "1494",
    "h": "麻烦",
    "p": "máfan",
-   "m": "merepotkan; merepotkan orang; masalah"
+   "m": "merepotkan; merepotkan orang; masalah",
+   "ex": "麻烦你帮我拿一下。 Máfan nǐ bāng wǒ ná yíxià. — Maaf merepotkan, tolong ambilkan sebentar."
   },
   {
    "id": "1534",
    "h": "嗯",
    "p": "ǹg",
-   "m": "hmm, ya (seruan)"
+   "m": "hmm, ya (seruan)",
+   "ex": "嗯，我知道了。 Ǹg, wǒ zhīdào le. — Hmm, aku mengerti."
   },
   {
    "id": "1763",
    "h": "晚安",
    "p": "wǎn’ān",
-   "m": "selamat malam"
+   "m": "selamat malam",
+   "ex": "晚安，明天见。 Wǎn’ān, míngtiān jiàn. — Selamat malam, sampai besok."
   },
   {
    "id": "1820",
    "h": "辛苦",
    "p": "xīnkǔ",
-   "m": "susah payah, capek; terima kasih atas jerih payahnya"
+   "m": "susah payah, capek; terima kasih atas jerih payahnya",
+   "ex": "你辛苦了，休息一下吧。 Nǐ xīnkǔ le, xiūxi yíxià ba. — Kamu sudah bekerja keras, istirahatlah."
   },
   {
    "id": "1965",
    "h": "祝",
    "p": "zhù",
-   "m": "mendoakan, mengucapkan selamat"
+   "m": "mendoakan, mengucapkan selamat",
+   "ex": "祝你生日快乐！ Zhù nǐ shēngrì kuàilè! — Selamat ulang tahun!"
   },
   {
    "id": "1966",
    "h": "祝贺",
    "p": "zhùhè",
-   "m": "memberi selamat"
+   "m": "memberi selamat",
+   "ex": "祝贺你考上了大学！ Zhùhè nǐ kǎo shang le dàxué! — Selamat kamu diterima di universitas!"
   }
  ]
 }

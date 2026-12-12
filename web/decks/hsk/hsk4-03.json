@@ -2,205 +2,238 @@
  "id": "hsk4-03",
  "title": "HSK 4 · Bab 3: Tubuh & Kesehatan",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1027",
    "h": "鼻子",
    "p": "bízi",
-   "m": "hidung"
+   "m": "hidung",
+   "ex": "我鼻子不舒服。 Wǒ bízi bù shūfu. — Hidungku tidak enak."
   },
   {
    "id": "1122",
    "h": "打针",
    "p": "dǎzhēn",
-   "m": "menyuntik, disuntik"
+   "m": "menyuntik, disuntik",
+   "ex": "孩子最怕打针。 Háizi zuì pà dǎzhēn. — Anak-anak paling takut disuntik."
   },
   {
    "id": "1125",
    "h": "大夫",
    "p": "dàifu",
-   "m": "dokter"
+   "m": "dokter",
+   "ex": "大夫，我头疼。 Dàifu, wǒ tóu téng. — Dokter, kepala saya sakit."
   },
   {
    "id": "1171",
    "h": "肚子",
    "p": "dùzi",
-   "m": "perut"
+   "m": "perut",
+   "ex": "我肚子疼。 Wǒ dùzi téng. — Perutku sakit."
   },
   {
    "id": "1241",
    "h": "胳膊",
    "p": "gēbo",
-   "m": "lengan"
+   "m": "lengan",
+   "ex": "我的胳膊有点儿疼。 Wǒ de gēbo yǒudiǎnr téng. — Lenganku agak sakit."
   },
   {
    "id": "1288",
    "h": "汗",
    "p": "hàn",
-   "m": "keringat"
+   "m": "keringat",
+   "ex": "天太热了，我出了很多汗。 Tiān tài rè le, wǒ chūle hěn duō hàn. — Cuaca sangat panas, aku banyak berkeringat."
   },
   {
    "id": "1300",
    "h": "护士",
    "p": "hùshi",
-   "m": "perawat"
+   "m": "perawat",
+   "ex": "她是这家医院的护士。 Tā shì zhè jiā yīyuàn de hùshi. — Dia perawat di rumah sakit ini."
   },
   {
    "id": "1352",
    "h": "健身",
    "p": "jiànshēn",
-   "m": "berolahraga, fitness"
+   "m": "berolahraga, fitness",
+   "ex": "他每天都去健身。 Tā měi tiān dōu qù jiànshēn. — Dia pergi fitness setiap hari."
   },
   {
    "id": "1427",
    "h": "咳",
    "p": "ké",
-   "m": "batuk"
+   "m": "batuk",
+   "ex": "他咳了几声。 Tā kéle jǐ shēng. — Dia terbatuk beberapa kali."
   },
   {
    "id": "1428",
    "h": "咳嗽",
    "p": "késou",
-   "m": "batuk"
+   "m": "batuk",
+   "ex": "我感冒了，一直咳嗽。 Wǒ gǎnmào le, yìzhí késou. — Aku flu, batuk terus."
   },
   {
    "id": "1445",
    "h": "困",
    "p": "kùn",
-   "m": "mengantuk"
+   "m": "mengantuk",
+   "ex": "我困了，想睡觉。 Wǒ kùn le, xiǎng shuìjiào. — Aku mengantuk, mau tidur."
   },
   {
    "id": "1457",
    "h": "老年",
    "p": "lǎonián",
-   "m": "usia tua"
+   "m": "usia tua",
+   "ex": "这里是老年人活动中心。 Zhèlǐ shì lǎoniánrén huódòng zhōngxīn. — Ini pusat kegiatan lansia."
   },
   {
    "id": "1460",
    "h": "理发",
    "p": "lǐfà",
-   "m": "potong rambut"
+   "m": "potong rambut",
+   "ex": "我想去理发。 Wǒ xiǎng qù lǐfà. — Aku mau potong rambut."
   },
   {
    "id": "1465",
    "h": "力气",
    "p": "lìqi",
-   "m": "tenaga, kekuatan"
+   "m": "tenaga, kekuatan",
+   "ex": "我没有力气了。 Wǒ méiyǒu lìqi le. — Aku sudah tidak punya tenaga."
   },
   {
    "id": "1525",
    "h": "难受",
    "p": "nánshòu",
-   "m": "tidak enak badan; sedih"
+   "m": "tidak enak badan; sedih",
+   "ex": "我今天肚子很难受。 Wǒ jīntiān dùzi hěn nánshòu. — Hari ini perutku tidak enak."
   },
   {
    "id": "1536",
    "h": "年龄",
    "p": "niánlíng",
-   "m": "usia, umur"
+   "m": "usia, umur",
+   "ex": "请问您的年龄？ Qǐngwèn nín de niánlíng? — Boleh tahu usia Anda?"
   },
   {
    "id": "1551",
    "h": "皮肤",
    "p": "pífū",
-   "m": "kulit"
+   "m": "kulit",
+   "ex": "她的皮肤很白。 Tā de pífū hěn bái. — Kulitnya putih."
   },
   {
    "id": "1602",
    "h": "全身",
    "p": "quánshēn",
-   "m": "seluruh tubuh"
+   "m": "seluruh tubuh",
+   "ex": "我感冒了，全身没力气。 Wǒ gǎnmào le, quánshēn méi lìqi. — Aku flu, seluruh badan lemas."
   },
   {
    "id": "1641",
    "h": "身",
    "p": "shēn",
-   "m": "badan, tubuh; (kata satuan untuk setelan baju)"
+   "m": "badan, tubuh; (kata satuan untuk setelan baju)",
+   "ex": "我出了一身汗。 Wǒ chūle yì shēn hàn. — Aku berkeringat sekujur badan."
   },
   {
    "id": "1648",
    "h": "生命",
    "p": "shēngmìng",
-   "m": "nyawa, kehidupan"
+   "m": "nyawa, kehidupan",
+   "ex": "生命只有一次。 Shēngmìng zhǐ yǒu yí cì. — Hidup hanya sekali."
   },
   {
    "id": "1686",
    "h": "受伤",
    "p": "shòushāng",
-   "m": "terluka"
+   "m": "terluka",
+   "ex": "他踢球的时候受伤了。 Tā tī qiú de shíhou shòushāng le. — Dia terluka waktu main bola."
   },
   {
    "id": "1703",
    "h": "死",
    "p": "sǐ",
-   "m": "mati; mati-matian"
+   "m": "mati; mati-matian",
+   "ex": "我的花死了。 Wǒ de huā sǐ le. — Bungaku mati."
   },
   {
    "id": "1732",
    "h": "体检",
    "p": "tǐjiǎn",
-   "m": "pemeriksaan kesehatan"
+   "m": "pemeriksaan kesehatan",
+   "ex": "公司每年给员工做体检。 Gōngsī měi nián gěi yuángōng zuò tǐjiǎn. — Perusahaan mengadakan pemeriksaan kesehatan karyawan setiap tahun."
   },
   {
    "id": "1733",
    "h": "体温",
    "p": "tǐwēn",
-   "m": "suhu tubuh"
+   "m": "suhu tubuh",
+   "ex": "我的体温有点儿高。 Wǒ de tǐwēn yǒudiǎnr gāo. — Suhu tubuhku agak tinggi."
   },
   {
    "id": "1734",
    "h": "体重",
    "p": "tǐzhòng",
-   "m": "berat badan"
+   "m": "berat badan",
+   "ex": "我的体重是六十公斤。 Wǒ de tǐzhòng shì liùshí gōngjīn. — Berat badanku enam puluh kilogram."
   },
   {
    "id": "1750",
    "h": "痛",
    "p": "tòng",
-   "m": "sakit, nyeri"
+   "m": "sakit, nyeri",
+   "ex": "我的头很痛。 Wǒ de tóu hěn tòng. — Kepalaku sakit sekali."
   },
   {
    "id": "1751",
    "h": "头痛",
    "p": "tóutòng",
-   "m": "sakit kepala"
+   "m": "sakit kepala",
+   "ex": "我有点儿头痛。 Wǒ yǒudiǎnr tóutòng. — Aku agak sakit kepala."
   },
   {
    "id": "1774",
    "h": "卫生",
    "p": "wèishēng",
-   "m": "bersih, higienis; kebersihan"
+   "m": "bersih, higienis; kebersihan",
+   "ex": "这家饭馆很卫生。 Zhè jiā fànguǎn hěn wèishēng. — Rumah makan ini bersih."
   },
   {
    "id": "1818",
    "h": "血",
    "p": "xiě",
-   "m": "darah"
+   "m": "darah",
+   "ex": "他的手流血了。 Tā de shǒu liú xiě le. — Tangannya berdarah."
   },
   {
    "id": "1819",
    "h": "心",
    "p": "xīn",
-   "m": "hati, jantung"
+   "m": "hati, jantung",
+   "ex": "谢谢你的好心。 Xièxie nǐ de hǎoxīn. — Terima kasih atas kebaikan hatimu."
   },
   {
    "id": "1827",
    "h": "醒",
    "p": "xǐng",
-   "m": "bangun (tidur)"
+   "m": "bangun (tidur)",
+   "ex": "我今天早上六点就醒了。 Wǒ jīntiān zǎoshang liù diǎn jiù xǐng le. — Pagi ini aku sudah bangun jam enam."
   },
   {
    "id": "1841",
    "h": "牙膏",
    "p": "yágāo",
-   "m": "pasta gigi"
+   "m": "pasta gigi",
+   "ex": "牙膏用完了。 Yágāo yòng wán le. — Pasta giginya habis."
   },
   {
    "id": "1958",
    "h": "中年",
    "p": "zhōngnián",
-   "m": "paruh baya"
+   "m": "paruh baya",
+   "ex": "一位中年男人走了进来。 Yí wèi zhōngnián nánrén zǒule jìnlai. — Seorang pria paruh baya masuk."
   }
  ]
 }

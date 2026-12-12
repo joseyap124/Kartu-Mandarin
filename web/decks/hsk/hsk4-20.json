@@ -2,205 +2,238 @@
  "id": "hsk4-20",
  "title": "HSK 4 · Bab 20: Berpikir & Berbicara (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1518",
    "h": "目的",
    "p": "mùdì",
-   "m": "tujuan, maksud"
+   "m": "tujuan, maksud",
+   "ex": "你来中国的目的是什么？ Nǐ lái Zhōngguó de mùdì shì shénme? — Apa tujuanmu datang ke Tiongkok?"
   },
   {
    "id": "1526",
    "h": "难忘",
    "p": "nánwàng",
-   "m": "tak terlupakan"
+   "m": "tak terlupakan",
+   "ex": "那次旅行让我很难忘。 Nà cì lǚxíng ràng wǒ hěn nánwàng. — Perjalanan itu tak terlupakan bagiku."
   },
   {
    "id": "1548",
    "h": "判断",
    "p": "pànduàn",
-   "m": "menilai, memutuskan"
+   "m": "menilai, memutuskan",
+   "ex": "我很难判断他说的是不是真的。 Wǒ hěn nán pànduàn tā shuō de shì bu shì zhēn de. — Sulit bagiku menilai apakah ucapannya benar."
   },
   {
    "id": "1550",
    "h": "批评",
    "p": "pīpíng",
-   "m": "mengkritik, menegur"
+   "m": "mengkritik, menegur",
+   "ex": "他迟到了，被老师批评了。 Tā chídào le, bèi lǎoshī pīpíng le. — Dia terlambat dan ditegur guru."
   },
   {
    "id": "1594",
    "h": "区别",
    "p": "qūbié",
-   "m": "membedakan; perbedaan"
+   "m": "membedakan; perbedaan",
+   "ex": "这两个词有什么区别？ Zhè liǎng ge cí yǒu shénme qūbié? — Apa perbedaan kedua kata ini?"
   },
   {
    "id": "1629",
    "h": "商量",
    "p": "shāngliang",
-   "m": "berunding, berembuk"
+   "m": "berunding, berembuk",
+   "ex": "这件事我们商量一下吧。 Zhè jiàn shì wǒmen shāngliang yíxià ba. — Masalah ini mari kita bicarakan bersama."
   },
   {
    "id": "1689",
    "h": "熟悉",
    "p": "shúxi",
-   "m": "akrab dengan, mengenal baik"
+   "m": "akrab dengan, mengenal baik",
+   "ex": "我对这里很熟悉。 Wǒ duì zhèlǐ hěn shúxi. — Aku sangat mengenal tempat ini."
   },
   {
    "id": "1699",
    "h": "说法",
    "p": "shuōfǎ",
-   "m": "pendapat, cara mengatakan"
+   "m": "pendapat, cara mengatakan",
+   "ex": "这种说法不对。 Zhè zhǒng shuōfǎ bú duì. — Pendapat seperti ini tidak benar."
   },
   {
    "id": "1700",
    "h": "说明",
    "p": "shuōmíng",
-   "m": "menjelaskan; penjelasan"
+   "m": "menjelaskan; penjelasan",
+   "ex": "请你说明一下原因。 Qǐng nǐ shuōmíng yíxià yuányīn. — Tolong jelaskan alasannya."
   },
   {
    "id": "1719",
    "h": "谈",
    "p": "tán",
-   "m": "berbicara, membicarakan"
+   "m": "berbicara, membicarakan",
+   "ex": "我们谈一谈吧。 Wǒmen tán yi tán ba. — Mari kita bicara."
   },
   {
    "id": "1723",
    "h": "讨论",
    "p": "tǎolùn",
-   "m": "berdiskusi"
+   "m": "berdiskusi",
+   "ex": "我们讨论一下这个问题。 Wǒmen tǎolùn yíxià zhège wèntí. — Mari kita diskusikan masalah ini."
   },
   {
    "id": "1726",
    "h": "提",
    "p": "tí",
-   "m": "menjinjing; menyebut, mengajukan"
+   "m": "menjinjing; menyebut, mengajukan",
+   "ex": "他提着两个包。 Tā tízhe liǎng ge bāo. — Dia menjinjing dua tas."
   },
   {
    "id": "1727",
    "h": "提出",
    "p": "tíchū",
-   "m": "mengajukan"
+   "m": "mengajukan",
+   "ex": "你可以提出你的意见。 Nǐ kěyǐ tíchū nǐ de yìjiàn. — Kamu boleh mengajukan pendapatmu."
   },
   {
    "id": "1728",
    "h": "提到",
    "p": "tídào",
-   "m": "menyebutkan"
+   "m": "menyebutkan",
+   "ex": "他在信中提到了你。 Tā zài xìn zhōng tídàole nǐ. — Dia menyebut namamu di suratnya."
   },
   {
    "id": "1731",
    "h": "提醒",
    "p": "tíxǐng",
-   "m": "mengingatkan"
+   "m": "mengingatkan",
+   "ex": "明天提醒我带护照。 Míngtiān tíxǐng wǒ dài hùzhào. — Besok ingatkan aku bawa paspor."
   },
   {
    "id": "1745",
    "h": "通知",
    "p": "tōngzhī",
-   "m": "memberi tahu; pengumuman"
+   "m": "memberi tahu; pengumuman",
+   "ex": "请通知大家明天开会。 Qǐng tōngzhī dàjiā míngtiān kāihuì. — Tolong beri tahu semua orang besok ada rapat."
   },
   {
    "id": "1786",
    "h": "误会",
    "p": "wùhuì",
-   "m": "salah paham; kesalahpahaman"
+   "m": "salah paham; kesalahpahaman",
+   "ex": "你误会我的意思了。 Nǐ wùhuì wǒ de yìsi le. — Kamu salah paham maksudku."
   },
   {
    "id": "1809",
    "h": "想法",
    "p": "xiǎngfǎ",
-   "m": "pendapat, ide"
+   "m": "pendapat, ide",
+   "ex": "你有什么想法？ Nǐ yǒu shénme xiǎngfǎ? — Kamu punya ide apa?"
   },
   {
    "id": "1817",
    "h": "笑话",
    "p": "xiàohua",
-   "m": "lelucon; menertawakan"
+   "m": "lelucon; menertawakan",
+   "ex": "他给我们讲了一个笑话。 Tā gěi wǒmen jiǎngle yí ge xiàohua. — Dia menceritakan sebuah lelucon kepada kami."
   },
   {
    "id": "1868",
    "h": "意见",
    "p": "yìjiàn",
-   "m": "pendapat, keberatan"
+   "m": "pendapat, keberatan",
+   "ex": "你对这个计划有什么意见？ Nǐ duì zhège jìhuà yǒu shénme yìjiàn? — Apa pendapatmu tentang rencana ini?"
   },
   {
    "id": "1901",
    "h": "原谅",
    "p": "yuánliàng",
-   "m": "memaafkan"
+   "m": "memaafkan",
+   "ex": "请原谅我。 Qǐng yuánliàng wǒ. — Tolong maafkan aku."
   },
   {
    "id": "1902",
    "h": "原因",
    "p": "yuányīn",
-   "m": "alasan, sebab"
+   "m": "alasan, sebab",
+   "ex": "你迟到的原因是什么？ Nǐ chídào de yuányīn shì shénme? — Apa alasanmu terlambat?"
   },
   {
    "id": "1906",
    "h": "约",
    "p": "yuē",
-   "m": "membuat janji; kira-kira"
+   "m": "membuat janji; kira-kira",
+   "ex": "我约了朋友周末去爬山。 Wǒ yuēle péngyou zhōumò qù pá shān. — Aku sudah janjian dengan teman naik gunung akhir pekan."
   },
   {
    "id": "1912",
    "h": "允许",
    "p": "yǔnxǔ",
-   "m": "mengizinkan"
+   "m": "mengizinkan",
+   "ex": "这里不允许拍照。 Zhèlǐ bù yǔnxǔ pāizhào. — Di sini tidak diizinkan memotret."
   },
   {
    "id": "1935",
    "h": "证明",
    "p": "zhèngmíng",
-   "m": "membuktikan; surat keterangan"
+   "m": "membuktikan; surat keterangan",
+   "ex": "事实证明他是对的。 Shìshí zhèngmíng tā shì duì de. — Kenyataan membuktikan dia benar."
   },
   {
    "id": "1939",
    "h": "支持",
    "p": "zhīchí",
-   "m": "mendukung"
+   "m": "mendukung",
+   "ex": "谢谢你一直支持我。 Xièxie nǐ yìzhí zhīchí wǒ. — Terima kasih selalu mendukungku."
   },
   {
    "id": "1951",
    "h": "指",
    "p": "zhǐ",
-   "m": "menunjuk, merujuk"
+   "m": "menunjuk, merujuk",
+   "ex": "他用手指了指前面。 Tā yòng shǒu zhǐle zhǐ qiánmiàn. — Dia menunjuk ke depan dengan tangannya."
   },
   {
    "id": "1952",
    "h": "指出",
    "p": "zhǐchū",
-   "m": "menunjukkan, menyatakan"
+   "m": "menunjukkan, menyatakan",
+   "ex": "老师指出了我的错误。 Lǎoshī zhǐchūle wǒ de cuòwù. — Guru menunjukkan kesalahanku."
   },
   {
    "id": "1962",
    "h": "重视",
    "p": "zhòngshì",
-   "m": "mementingkan"
+   "m": "mementingkan",
+   "ex": "我们公司很重视质量。 Wǒmen gōngsī hěn zhòngshì zhìliàng. — Perusahaan kami sangat mementingkan kualitas."
   },
   {
    "id": "1964",
    "h": "主意",
    "p": "zhǔyi",
-   "m": "ide, gagasan"
+   "m": "ide, gagasan",
+   "ex": "这是个好主意！ Zhè shì ge hǎo zhǔyi! — Ini ide bagus!"
   },
   {
    "id": "1985",
    "h": "总结",
    "p": "zǒngjié",
-   "m": "merangkum; ringkasan"
+   "m": "merangkum; ringkasan",
+   "ex": "请大家总结一下今天学的内容。 Qǐng dàjiā zǒngjié yíxià jīntiān xué de nèiróng. — Silakan semua merangkum isi pelajaran hari ini."
   },
   {
    "id": "1992",
    "h": "做法",
    "p": "zuòfǎ",
-   "m": "cara (melakukan)"
+   "m": "cara (melakukan)",
+   "ex": "你这种做法不对。 Nǐ zhè zhǒng zuòfǎ bú duì. — Caramu ini tidak benar."
   },
   {
    "id": "1994",
    "h": "做梦",
    "p": "zuòmèng",
-   "m": "bermimpi"
+   "m": "bermimpi",
+   "ex": "我昨天晚上做梦了。 Wǒ zuótiān wǎnshang zuòmèng le. — Tadi malam aku bermimpi."
   }
  ]
 }

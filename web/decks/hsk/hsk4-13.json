@@ -2,223 +2,259 @@
  "id": "hsk4-13",
  "title": "HSK 4 · Bab 13: Alam, Cuaca & Hewan",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1130",
    "h": "大自然",
    "p": "dàzìrán",
-   "m": "alam"
+   "m": "alam",
+   "ex": "我喜欢大自然。 Wǒ xǐhuan dàzìrán. — Aku suka alam."
   },
   {
    "id": "1151",
    "h": "低温",
    "p": "dīwēn",
-   "m": "suhu rendah"
+   "m": "suhu rendah",
+   "ex": "这几天一直是低温天气。 Zhè jǐ tiān yìzhí shì dīwēn tiānqì. — Beberapa hari ini suhu terus rendah."
   },
   {
    "id": "1155",
    "h": "地球",
    "p": "dìqiú",
-   "m": "bumi"
+   "m": "bumi",
+   "ex": "我们只有一个地球。 Wǒmen zhǐ yǒu yí ge dìqiú. — Kita hanya punya satu bumi."
   },
   {
    "id": "1205",
    "h": "风景",
    "p": "fēngjǐng",
-   "m": "pemandangan"
+   "m": "pemandangan",
+   "ex": "这里的风景真美。 Zhèlǐ de fēngjǐng zhēn měi. — Pemandangan di sini indah sekali."
   },
   {
    "id": "1239",
    "h": "高温",
    "p": "gāowēn",
-   "m": "suhu tinggi"
+   "m": "suhu tinggi",
+   "ex": "高温天气要多喝水。 Gāowēn tiānqì yào duō hē shuǐ. — Saat cuaca panas harus banyak minum air."
   },
   {
    "id": "1283",
    "h": "海洋",
    "p": "hǎiyáng",
-   "m": "laut, samudra"
+   "m": "laut, samudra",
+   "ex": "海洋里有很多动物。 Hǎiyáng li yǒu hěn duō dòngwù. — Di laut ada banyak binatang."
   },
   {
    "id": "1286",
    "h": "寒冷",
    "p": "hánlěng",
-   "m": "dingin sekali"
+   "m": "dingin sekali",
+   "ex": "北方的冬天非常寒冷。 Běifāng de dōngtiān fēicháng hánlěng. — Musim dingin di utara sangat dingin."
   },
   {
    "id": "1305",
    "h": "环保",
    "p": "huánbǎo",
-   "m": "ramah lingkungan"
+   "m": "ramah lingkungan",
+   "ex": "我们应该多用环保袋。 Wǒmen yīnggāi duō yòng huánbǎo dài. — Kita sebaiknya lebih sering memakai tas ramah lingkungan."
   },
   {
    "id": "1314",
    "h": "火",
    "p": "huǒ",
-   "m": "api; populer"
+   "m": "api; populer",
+   "ex": "这首歌最近很火。 Zhè shǒu gē zuìjìn hěn huǒ. — Lagu ini sedang populer akhir-akhir ini."
   },
   {
    "id": "1355",
    "h": "江",
    "p": "jiāng",
-   "m": "sungai besar"
+   "m": "sungai besar",
+   "ex": "长江是中国最长的江。 Cháng Jiāng shì Zhōngguó zuì cháng de jiāng. — Sungai Yangtze adalah sungai terpanjang di Tiongkok."
   },
   {
    "id": "1366",
    "h": "降温",
    "p": "jiàngwēn",
-   "m": "suhu turun"
+   "m": "suhu turun",
+   "ex": "明天降温，多穿点儿衣服。 Míngtiān jiàngwēn, duō chuān diǎnr yīfu. — Besok suhu turun, pakai baju lebih tebal."
   },
   {
    "id": "1403",
    "h": "景色",
    "p": "jǐngsè",
-   "m": "pemandangan"
+   "m": "pemandangan",
+   "ex": "山上的景色很美。 Shān shang de jǐngsè hěn měi. — Pemandangan di gunung sangat indah."
   },
   {
    "id": "1437",
    "h": "空气",
    "p": "kōngqì",
-   "m": "udara"
+   "m": "udara",
+   "ex": "下雨以后空气很好。 Xià yǔ yǐhòu kōngqì hěn hǎo. — Setelah hujan udaranya segar."
   },
   {
    "id": "1455",
    "h": "老虎",
    "p": "lǎohǔ",
-   "m": "harimau"
+   "m": "harimau",
+   "ex": "动物园里有两只老虎。 Dòngwùyuán li yǒu liǎng zhī lǎohǔ. — Di kebun binatang ada dua harimau."
   },
   {
    "id": "1471",
    "h": "凉",
    "p": "liáng",
-   "m": "dingin, sejuk"
+   "m": "dingin, sejuk",
+   "ex": "饭凉了，热一下吧。 Fàn liáng le, rè yíxià ba. — Nasinya sudah dingin, panaskan dulu."
   },
   {
    "id": "1476",
    "h": "零下",
    "p": "líng xià",
-   "m": "di bawah nol"
+   "m": "di bawah nol",
+   "ex": "今天零下五度。 Jīntiān líng xià wǔ dù. — Hari ini minus lima derajat."
   },
   {
    "id": "1483",
    "h": "流",
    "p": "liú",
-   "m": "mengalir"
+   "m": "mengalir",
+   "ex": "河水向东流。 Héshuǐ xiàng dōng liú. — Air sungai mengalir ke timur."
   },
   {
    "id": "1502",
    "h": "美景",
    "p": "měijǐng",
-   "m": "pemandangan indah"
+   "m": "pemandangan indah",
+   "ex": "站在山上可以看到美景。 Zhàn zài shān shang kěyǐ kàndào měijǐng. — Dari atas gunung bisa melihat pemandangan indah."
   },
   {
    "id": "1540",
    "h": "暖和",
    "p": "nuǎnhuo",
-   "m": "hangat; menghangatkan"
+   "m": "hangat; menghangatkan",
+   "ex": "房间里很暖和。 Fángjiān li hěn nuǎnhuo. — Di dalam kamar hangat."
   },
   {
    "id": "1570",
    "h": "气",
    "p": "qì",
-   "m": "udara, gas; marah; membuat marah"
+   "m": "udara, gas; marah; membuat marah",
+   "ex": "你别气我了。 Nǐ bié qì wǒ le. — Jangan bikin aku marah lagi."
   },
   {
    "id": "1571",
    "h": "气候",
    "p": "qìhòu",
-   "m": "iklim"
+   "m": "iklim",
+   "ex": "这里的气候很温和。 Zhèlǐ de qìhòu hěn wēnhé. — Iklim di sini sejuk."
   },
   {
    "id": "1573",
    "h": "气温",
    "p": "qìwēn",
-   "m": "suhu udara"
+   "m": "suhu udara",
+   "ex": "今天的气温很高。 Jīntiān de qìwēn hěn gāo. — Suhu udara hari ini tinggi."
   },
   {
    "id": "1628",
    "h": "森林",
    "p": "sēnlín",
-   "m": "hutan"
+   "m": "hutan",
+   "ex": "森林里有很多动物。 Sēnlín li yǒu hěn duō dòngwù. — Di hutan ada banyak binatang."
   },
   {
    "id": "1693",
    "h": "树林",
    "p": "shùlín",
-   "m": "hutan kecil"
+   "m": "hutan kecil",
+   "ex": "村子后面有一片树林。 Cūnzi hòumiàn yǒu yí piàn shùlín. — Di belakang desa ada hutan kecil."
   },
   {
    "id": "1754",
    "h": "土",
    "p": "tǔ",
-   "m": "tanah"
+   "m": "tanah",
+   "ex": "下雨以后，地上都是土。 Xià yǔ yǐhòu, dì shang dōu shì tǔ. — Setelah hujan, tanah di mana-mana."
   },
   {
    "id": "1775",
    "h": "温度",
    "p": "wēndù",
-   "m": "suhu"
+   "m": "suhu",
+   "ex": "今天的温度是二十五度。 Jīntiān de wēndù shì èrshíwǔ dù. — Suhu hari ini dua puluh lima derajat."
   },
   {
    "id": "1780",
    "h": "污染",
    "p": "wūrǎn",
-   "m": "mencemari, polusi"
+   "m": "mencemari, polusi",
+   "ex": "这条河被污染了。 Zhè tiáo hé bèi wūrǎn le. — Sungai ini tercemar."
   },
   {
    "id": "1795",
    "h": "鲜花",
    "p": "xiānhuā",
-   "m": "bunga segar"
+   "m": "bunga segar",
+   "ex": "他送给女朋友一束鲜花。 Tā sòng gěi nǚpéngyou yí shù xiānhuā. — Dia memberi pacarnya seikat bunga segar."
   },
   {
    "id": "1826",
    "h": "星星",
    "p": "xīngxing",
-   "m": "bintang"
+   "m": "bintang",
+   "ex": "天上有很多星星。 Tiān shang yǒu hěn duō xīngxing. — Di langit banyak bintang."
   },
   {
    "id": "1833",
    "h": "熊",
    "p": "xióng",
-   "m": "beruang"
+   "m": "beruang",
+   "ex": "动物园里有一只大熊。 Dòngwùyuán li yǒu yì zhī dà xióng. — Di kebun binatang ada seekor beruang besar."
   },
   {
    "id": "1855",
    "h": "阳光",
    "p": "yángguāng",
-   "m": "sinar matahari"
+   "m": "sinar matahari",
+   "ex": "今天阳光很好。 Jīntiān yángguāng hěn hǎo. — Hari ini sinar mataharinya bagus."
   },
   {
    "id": "1864",
    "h": "叶子",
    "p": "yèzi",
-   "m": "daun"
+   "m": "daun",
+   "ex": "秋天叶子变黄了。 Qiūtiān yèzi biàn huáng le. — Musim gugur daun menjadi kuning."
   },
   {
    "id": "1911",
    "h": "云",
    "p": "yún",
-   "m": "awan"
+   "m": "awan",
+   "ex": "天上有很多白云。 Tiān shang yǒu hěn duō bái yún. — Di langit banyak awan putih."
   },
   {
    "id": "1949",
    "h": "植物",
    "p": "zhíwù",
-   "m": "tumbuhan"
+   "m": "tumbuhan",
+   "ex": "这种植物需要很多阳光。 Zhè zhǒng zhíwù xūyào hěn duō yángguāng. — Tumbuhan ini butuh banyak sinar matahari."
   },
   {
    "id": "1959",
    "h": "种",
    "p": "zhòng",
-   "m": "menanam"
+   "m": "menanam",
+   "ex": "爷爷在院子里种了很多花。 Yéye zài yuànzi li zhòngle hěn duō huā. — Kakek menanam banyak bunga di halaman."
   },
   {
    "id": "1981",
    "h": "自然",
    "p": "zìrán",
-   "m": "alam; wajar, alami; tentu saja"
+   "m": "alam; wajar, alami; tentu saja",
+   "ex": "他的汉语说得很自然。 Tā de Hànyǔ shuō de hěn zìrán. — Bahasa Mandarinnya terdengar alami."
   }
  ]
 }

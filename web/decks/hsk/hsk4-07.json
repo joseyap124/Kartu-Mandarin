@@ -2,229 +2,266 @@
  "id": "hsk4-07",
  "title": "HSK 4 · Bab 7: Angka, Ukuran & Kata Satuan",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1023",
    "h": "倍",
    "p": "bèi",
-   "m": "kali lipat"
+   "m": "kali lipat",
+   "ex": "今年的收入是去年的两倍。 Jīnnián de shōurù shì qùnián de liǎng bèi. — Pendapatan tahun ini dua kali lipat tahun lalu."
   },
   {
    "id": "1046",
    "h": "不够",
    "p": "búgòu",
-   "m": "tidak cukup, kurang"
+   "m": "tidak cukup, kurang",
+   "ex": "钱不够，我不能买。 Qián búgòu, wǒ bù néng mǎi. — Uangnya tidak cukup, aku tidak bisa beli."
   },
   {
    "id": "1050",
    "h": "部",
    "p": "bù",
-   "m": "bagian; (kata satuan untuk film, buku)"
+   "m": "bagian; (kata satuan untuk film, buku)",
+   "ex": "我看了一部中国电影。 Wǒ kànle yí bù Zhōngguó diànyǐng. — Aku menonton sebuah film Tiongkok."
   },
   {
    "id": "1073",
    "h": "场",
    "p": "chǎng",
-   "m": "(kata satuan untuk pertandingan, pertunjukan, hujan)"
+   "m": "(kata satuan untuk pertandingan, pertunjukan, hujan)",
+   "ex": "昨天我看了一场足球比赛。 Zuótiān wǒ kànle yì chǎng zúqiú bǐsài. — Kemarin aku menonton satu pertandingan sepak bola."
   },
   {
    "id": "1074",
    "h": "超过",
    "p": "chāoguò",
-   "m": "melebihi, melampaui"
+   "m": "melebihi, melampaui",
+   "ex": "今天的温度超过了三十五度。 Jīntiān de wēndù chāoguòle sānshíwǔ dù. — Suhu hari ini melebihi 35 derajat."
   },
   {
    "id": "1152",
    "h": "低于",
    "p": "dīyú",
-   "m": "lebih rendah dari"
+   "m": "lebih rendah dari",
+   "ex": "今天的温度低于零度。 Jīntiān de wēndù dīyú líng dù. — Suhu hari ini di bawah nol derajat."
   },
   {
    "id": "1179",
    "h": "顿",
    "p": "dùn",
-   "m": "(kata satuan untuk kali makan, pukulan)"
+   "m": "(kata satuan untuk kali makan, pukulan)",
+   "ex": "我一天吃三顿饭。 Wǒ yì tiān chī sān dùn fàn. — Aku makan tiga kali sehari."
   },
   {
    "id": "1181",
    "h": "多数",
    "p": "duōshù",
-   "m": "sebagian besar, mayoritas"
+   "m": "sebagian besar, mayoritas",
+   "ex": "多数人同意这个计划。 Duōshù rén tóngyì zhège jìhuà. — Sebagian besar orang setuju dengan rencana ini."
   },
   {
    "id": "1203",
    "h": "份",
    "p": "fèn",
-   "m": "(kata satuan: porsi, eksemplar, bagian)"
+   "m": "(kata satuan: porsi, eksemplar, bagian)",
+   "ex": "我要一份炒饭。 Wǒ yào yí fèn chǎofàn. — Saya mau satu porsi nasi goreng."
   },
   {
    "id": "1207",
    "h": "幅",
    "p": "fú",
-   "m": "(kata satuan untuk lukisan, kain)"
+   "m": "(kata satuan untuk lukisan, kain)",
+   "ex": "墙上挂着一幅画。 Qiáng shang guàzhe yì fú huà. — Di dinding tergantung sebuah lukisan."
   },
   {
    "id": "1254",
    "h": "公里",
    "p": "gōnglǐ",
-   "m": "kilometer"
+   "m": "kilometer",
+   "ex": "从这儿到机场有三十公里。 Cóng zhèr dào jīchǎng yǒu sānshí gōnglǐ. — Dari sini ke bandara tiga puluh kilometer."
   },
   {
    "id": "1260",
    "h": "够",
    "p": "gòu",
-   "m": "cukup"
+   "m": "cukup",
+   "ex": "钱够不够？ Qián gòu bu gòu? — Uangnya cukup tidak?"
   },
   {
    "id": "1424",
    "h": "棵",
    "p": "kē",
-   "m": "(kata satuan untuk pohon, tanaman)"
+   "m": "(kata satuan untuk pohon, tanaman)",
+   "ex": "院子里有两棵树。 Yuànzi li yǒu liǎng kē shù. — Di halaman ada dua pohon."
   },
   {
    "id": "1430",
    "h": "克",
    "p": "kè",
-   "m": "gram"
+   "m": "gram",
+   "ex": "这个面包有两百克。 Zhège miànbāo yǒu liǎngbǎi kè. — Roti ini beratnya dua ratus gram."
   },
   {
    "id": "1468",
    "h": "俩",
    "p": "liǎ",
-   "m": "dua orang, berdua"
+   "m": "dua orang, berdua",
+   "ex": "我们俩是好朋友。 Wǒmen liǎ shì hǎo péngyou. — Kami berdua sahabat."
   },
   {
    "id": "1473",
    "h": "两",
    "p": "liǎng",
-   "m": "liang (50 gram)"
+   "m": "liang (50 gram)",
+   "ex": "我要二两饺子。 Wǒ yào èr liǎng jiǎozi. — Saya mau jiaozi seratus gram."
   },
   {
    "id": "1475",
    "h": "列",
    "p": "liè",
-   "m": "menyusun daftar; (kata satuan untuk rangkaian kereta)"
+   "m": "menyusun daftar; (kata satuan untuk rangkaian kereta)",
+   "ex": "请把要买的东西列出来。 Qǐng bǎ yào mǎi de dōngxi liè chūlai. — Tolong buat daftar barang yang mau dibeli."
   },
   {
    "id": "1511",
    "h": "秒",
    "p": "miǎo",
-   "m": "detik"
+   "m": "detik",
+   "ex": "他跑一百米只用了十二秒。 Tā pǎo yìbǎi mǐ zhǐ yòngle shí’èr miǎo. — Dia lari seratus meter hanya dua belas detik."
   },
   {
    "id": "1554",
    "h": "篇",
    "p": "piān",
-   "m": "(kata satuan untuk artikel, karangan)"
+   "m": "(kata satuan untuk artikel, karangan)",
+   "ex": "我写了一篇文章。 Wǒ xiěle yì piān wénzhāng. — Aku menulis sebuah artikel."
   },
   {
    "id": "1555",
    "h": "片",
    "p": "piàn",
-   "m": "(kata satuan untuk benda tipis: lembar, iris, potong); film"
+   "m": "(kata satuan untuk benda tipis: lembar, iris, potong); film",
+   "ex": "我吃了两片面包。 Wǒ chīle liǎng piàn miànbāo. — Aku makan dua lembar roti."
   },
   {
    "id": "1564",
    "h": "期",
    "p": "qī",
-   "m": "(kata satuan untuk edisi, angkatan, periode)"
+   "m": "(kata satuan untuk edisi, angkatan, periode)",
+   "ex": "这本杂志每个月出一期。 Zhè běn zázhì měi ge yuè chū yì qī. — Majalah ini terbit satu edisi setiap bulan."
   },
   {
    "id": "1574",
    "h": "千克",
    "p": "qiānkè",
-   "m": "kilogram"
+   "m": "kilogram",
+   "ex": "我的行李有二十千克。 Wǒ de xíngli yǒu èrshí qiānkè. — Bagasiku dua puluh kilogram."
   },
   {
    "id": "1599",
    "h": "全部",
    "p": "quánbù",
-   "m": "seluruhnya, semua"
+   "m": "seluruhnya, semua",
+   "ex": "作业我全部做完了。 Zuòyè wǒ quánbù zuò wán le. — PR-ku sudah selesai semua."
   },
   {
    "id": "1611",
    "h": "人数",
    "p": "rénshù",
-   "m": "jumlah orang"
+   "m": "jumlah orang",
+   "ex": "参加活动的人数很多。 Cānjiā huódòng de rénshù hěn duō. — Jumlah peserta kegiatan banyak."
   },
   {
    "id": "1636",
    "h": "少量",
    "p": "shǎoliàng",
-   "m": "sedikit, dalam jumlah kecil"
+   "m": "sedikit, dalam jumlah kecil",
+   "ex": "做菜时放少量的盐。 Zuò cài shí fàng shǎoliàng de yán. — Waktu memasak beri sedikit garam."
   },
   {
    "id": "1637",
    "h": "少数",
    "p": "shǎoshù",
-   "m": "minoritas, sebagian kecil"
+   "m": "minoritas, sebagian kecil",
+   "ex": "少数人反对这个计划。 Shǎoshù rén fǎnduì zhège jìhuà. — Sebagian kecil orang menentang rencana ini."
   },
   {
    "id": "1640",
    "h": "摄氏度",
    "p": "shèshìdù",
-   "m": "derajat Celsius"
+   "m": "derajat Celsius",
+   "ex": "今天最高气温三十摄氏度。 Jīntiān zuì gāo qìwēn sānshí shèshìdù. — Suhu tertinggi hari ini tiga puluh derajat Celsius."
   },
   {
    "id": "1681",
    "h": "首",
    "p": "shǒu",
-   "m": "(kata satuan untuk lagu, puisi)"
+   "m": "(kata satuan untuk lagu, puisi)",
+   "ex": "我给你唱一首歌。 Wǒ gěi nǐ chàng yì shǒu gē. — Aku nyanyikan sebuah lagu untukmu."
   },
   {
    "id": "1691",
    "h": "数",
    "p": "shù",
-   "m": "angka, jumlah"
+   "m": "angka, jumlah",
+   "ex": "请说出这个数。 Qǐng shuō chū zhège shù. — Tolong sebutkan angka ini."
   },
   {
    "id": "1692",
    "h": "数量",
    "p": "shùliàng",
-   "m": "jumlah, kuantitas"
+   "m": "jumlah, kuantitas",
+   "ex": "商品的数量不够。 Shāngpǐn de shùliàng búgòu. — Jumlah barangnya tidak cukup."
   },
   {
    "id": "1694",
    "h": "数字",
    "p": "shùzì",
-   "m": "angka, digital"
+   "m": "angka, digital",
+   "ex": "中国人觉得八是一个好数字。 Zhōngguó rén juéde bā shì yí ge hǎo shùzì. — Orang Tiongkok menganggap delapan angka yang bagus."
   },
   {
    "id": "1704",
    "h": "速度",
    "p": "sùdù",
-   "m": "kecepatan"
+   "m": "kecepatan",
+   "ex": "这辆车的速度很快。 Zhè liàng chē de sùdù hěn kuài. — Kecepatan mobil ini sangat tinggi."
   },
   {
    "id": "1708",
    "h": "算",
    "p": "suàn",
-   "m": "menghitung; dianggap; sudahlah"
+   "m": "menghitung; dianggap; sudahlah",
+   "ex": "你算一下一共多少钱。 Nǐ suàn yíxià yígòng duōshao qián. — Coba hitung totalnya berapa."
   },
   {
    "id": "1714",
    "h": "台",
    "p": "tái",
-   "m": "(kata satuan untuk mesin, perangkat)"
+   "m": "(kata satuan untuk mesin, perangkat)",
+   "ex": "我买了一台新电脑。 Wǒ mǎile yì tái xīn diànnǎo. — Aku membeli sebuah komputer baru."
   },
   {
    "id": "1722",
    "h": "趟",
    "p": "tàng",
-   "m": "(kata satuan untuk perjalanan: kali pergi)"
+   "m": "(kata satuan untuk perjalanan: kali pergi)",
+   "ex": "我去了一趟上海。 Wǒ qùle yí tàng Shànghǎi. — Aku pergi ke Shanghai sekali."
   },
   {
    "id": "1810",
    "h": "项",
    "p": "xiàng",
-   "m": "(kata satuan untuk butir, item, proyek)"
+   "m": "(kata satuan untuk butir, item, proyek)",
+   "ex": "这是一项重要的工作。 Zhè shì yí xiàng zhòngyào de gōngzuò. — Ini pekerjaan yang penting."
   },
   {
    "id": "1836",
    "h": "许多",
    "p": "xǔduō",
-   "m": "banyak"
+   "m": "banyak",
+   "ex": "许多人喜欢这首歌。 Xǔduō rén xǐhuan zhè shǒu gē. — Banyak orang suka lagu ini."
   }
  ]
 }

@@ -2,91 +2,105 @@
  "id": "hsk4-18",
  "title": "HSK 4 · Bab 18: Masyarakat & Pemerintah",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1014",
    "h": "保护",
    "p": "bǎohù",
-   "m": "melindungi"
+   "m": "melindungi",
+   "ex": "我们要保护环境。 Wǒmen yào bǎohù huánjìng. — Kita harus melindungi lingkungan."
   },
   {
    "id": "1187",
    "h": "法",
    "p": "fǎ",
-   "m": "hukum; cara"
+   "m": "hukum; cara",
+   "ex": "你这样做是违法的。 Nǐ zhèyàng zuò shì wéi fǎ de. — Perbuatanmu itu melanggar hukum."
   },
   {
    "id": "1188",
    "h": "法律",
    "p": "fǎlǜ",
-   "m": "hukum"
+   "m": "hukum",
+   "ex": "每个人都要遵守法律。 Měi ge rén dōu yào zūnshǒu fǎlǜ. — Setiap orang harus menaati hukum."
   },
   {
    "id": "1252",
    "h": "公共",
    "p": "gōnggòng",
-   "m": "umum, publik"
+   "m": "umum, publik",
+   "ex": "在公共场所不能抽烟。 Zài gōnggòng chǎngsuǒ bù néng chōuyān. — Di tempat umum tidak boleh merokok."
   },
   {
    "id": "1278",
    "h": "规定",
    "p": "guīdìng",
-   "m": "menetapkan; peraturan"
+   "m": "menetapkan; peraturan",
+   "ex": "学校规定学生不能带手机。 Xuéxiào guīdìng xuésheng bù néng dài shǒujī. — Sekolah menetapkan murid tidak boleh membawa HP."
   },
   {
    "id": "1279",
    "h": "国籍",
    "p": "guójí",
-   "m": "kewarganegaraan"
+   "m": "kewarganegaraan",
+   "ex": "请填写你的国籍。 Qǐng tiánxiě nǐ de guójí. — Silakan isi kewarganegaraanmu."
   },
   {
    "id": "1280",
    "h": "国际",
    "p": "guójì",
-   "m": "internasional"
+   "m": "internasional",
+   "ex": "这是一个国际会议。 Zhè shì yí ge guójì huìyì. — Ini konferensi internasional."
   },
   {
    "id": "1400",
    "h": "警察",
    "p": "jǐngchá",
-   "m": "polisi"
+   "m": "polisi",
+   "ex": "有问题可以找警察。 Yǒu wèntí kěyǐ zhǎo jǐngchá. — Kalau ada masalah bisa minta tolong polisi."
   },
   {
    "id": "1512",
    "h": "民族",
    "p": "mínzú",
-   "m": "suku bangsa, bangsa"
+   "m": "suku bangsa, bangsa",
+   "ex": "中国有五十六个民族。 Zhōngguó yǒu wǔshíliù ge mínzú. — Tiongkok punya lima puluh enam suku bangsa."
   },
   {
    "id": "1639",
    "h": "社会",
    "p": "shèhuì",
-   "m": "masyarakat"
+   "m": "masyarakat",
+   "ex": "我们生活在一个发展很快的社会。 Wǒmen shēnghuó zài yí ge fāzhǎn hěn kuài de shèhuì. — Kita hidup di masyarakat yang berkembang pesat."
   },
   {
    "id": "1643",
    "h": "身份证",
    "p": "shēnfènzhèng",
-   "m": "kartu tanda penduduk, KTP"
+   "m": "kartu tanda penduduk, KTP",
+   "ex": "住酒店要用身份证。 Zhù jiǔdiàn yào yòng shēnfènzhèng. — Menginap di hotel perlu kartu identitas."
   },
   {
    "id": "1667",
    "h": "使馆",
    "p": "shǐguǎn",
-   "m": "kedutaan"
+   "m": "kedutaan",
+   "ex": "我去使馆办签证。 Wǒ qù shǐguǎn bàn qiānzhèng. — Aku ke kedutaan mengurus visa."
   },
   {
    "id": "1931",
    "h": "证",
    "p": "zhèng",
-   "m": "surat bukti, sertifikat"
+   "m": "surat bukti, sertifikat",
+   "ex": "请出示你的学生证。 Qǐng chūshì nǐ de xuéshengzhèng. — Silakan tunjukkan kartu pelajarmu."
   },
   {
    "id": "1934",
    "h": "证件",
    "p": "zhèngjiàn",
-   "m": "dokumen identitas"
+   "m": "dokumen identitas",
+   "ex": "住酒店需要带证件。 Zhù jiǔdiàn xūyào dài zhèngjiàn. — Menginap di hotel perlu membawa dokumen identitas."
   }
  ]
 }

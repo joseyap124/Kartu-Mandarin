@@ -2,229 +2,266 @@
  "id": "hsk4-25",
  "title": "HSK 4 · Bab 25: Kata Sifat & Keadaan (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1598",
    "h": "全",
    "p": "quán",
-   "m": "lengkap, seluruh; semua"
+   "m": "lengkap, seluruh; semua",
+   "ex": "全家人都来了。 Quán jiā rén dōu lái le. — Seluruh keluarga sudah datang."
   },
   {
    "id": "1609",
    "h": "热闹",
    "p": "rènao",
-   "m": "ramai, meriah; meramaikan"
+   "m": "ramai, meriah; meramaikan",
+   "ex": "春节的时候街上很热闹。 Chūnjié de shíhou jiē shang hěn rènao. — Waktu Imlek jalanan sangat meriah."
   },
   {
    "id": "1635",
    "h": "少见",
    "p": "shǎojiàn",
-   "m": "jarang terlihat, langka"
+   "m": "jarang terlihat, langka",
+   "ex": "这种鸟在这里很少见。 Zhè zhǒng niǎo zài zhèlǐ hěn shǎojiàn. — Burung jenis ini jarang terlihat di sini."
   },
   {
    "id": "1642",
    "h": "深",
    "p": "shēn",
-   "m": "dalam (tidak dangkal)"
+   "m": "dalam (tidak dangkal)",
+   "ex": "这条河很深。 Zhè tiáo hé hěn shēn. — Sungai ini dalam."
   },
   {
    "id": "1652",
    "h": "失败",
    "p": "shībài",
-   "m": "gagal; kegagalan"
+   "m": "gagal; kegagalan",
+   "ex": "失败是成功之母。 Shībài shì chénggōng zhī mǔ. — Kegagalan adalah ibu dari kesuksesan."
   },
   {
    "id": "1658",
    "h": "实际",
    "p": "shíjì",
-   "m": "kenyataan; nyata"
+   "m": "kenyataan; nyata",
+   "ex": "这个计划不太实际。 Zhège jìhuà bú tài shíjì. — Rencana ini kurang realistis."
   },
   {
    "id": "1664",
    "h": "实在",
    "p": "shízài",
-   "m": "nyata; sungguh, benar-benar"
+   "m": "nyata; sungguh, benar-benar",
+   "ex": "我实在太累了。 Wǒ shízài tài lèi le. — Aku benar-benar capek."
   },
   {
    "id": "1695",
    "h": "帅",
    "p": "shuài",
-   "m": "tampan, ganteng"
+   "m": "tampan, ganteng",
+   "ex": "她的男朋友很帅。 Tā de nánpéngyou hěn shuài. — Pacarnya ganteng."
   },
   {
    "id": "1697",
    "h": "顺利",
    "p": "shùnlì",
-   "m": "lancar"
+   "m": "lancar",
+   "ex": "祝你一路顺利！ Zhù nǐ yílù shùnlì! — Semoga perjalananmu lancar!"
   },
   {
    "id": "1709",
    "h": "随便",
    "p": "suíbiàn",
-   "m": "terserah; santai, sembarangan"
+   "m": "terserah; santai, sembarangan",
+   "ex": "你想吃什么？随便。 Nǐ xiǎng chī shénme? Suíbiàn. — Kamu mau makan apa? Terserah."
   },
   {
    "id": "1713",
    "h": "所有",
    "p": "suǒyǒu",
-   "m": "semua, seluruh"
+   "m": "semua, seluruh",
+   "ex": "所有的人都到了。 Suǒyǒu de rén dōu dào le. — Semua orang sudah tiba."
   },
   {
    "id": "1743",
    "h": "通",
    "p": "tōng",
-   "m": "tembus, terhubung; lancar"
+   "m": "tembus, terhubung; lancar",
+   "ex": "电话打不通。 Diànhuà dǎ bu tōng. — Teleponnya tidak tersambung."
   },
   {
    "id": "1748",
    "h": "同样",
    "p": "tóngyàng",
-   "m": "sama"
+   "m": "sama",
+   "ex": "我也遇到过同样的问题。 Wǒ yě yùdàoguo tóngyàng de wèntí. — Aku juga pernah mengalami masalah yang sama."
   },
   {
    "id": "1762",
    "h": "完全",
    "p": "wánquán",
-   "m": "lengkap; sepenuhnya"
+   "m": "lengkap; sepenuhnya",
+   "ex": "我完全同意你的看法。 Wǒ wánquán tóngyì nǐ de kànfǎ. — Aku sepenuhnya setuju dengan pendapatmu."
   },
   {
    "id": "1770",
    "h": "危险",
    "p": "wēixiǎn",
-   "m": "berbahaya; bahaya"
+   "m": "berbahaya; bahaya",
+   "ex": "在河边玩很危险。 Zài hé biān wán hěn wēixiǎn. — Bermain di tepi sungai berbahaya."
   },
   {
    "id": "1791",
    "h": "细",
    "p": "xì",
-   "m": "tipis, halus, kecil"
+   "m": "tipis, halus, kecil",
+   "ex": "这根线太细了。 Zhè gēn xiàn tài xì le. — Benang ini terlalu tipis."
   },
   {
    "id": "1801",
    "h": "现有",
    "p": "xiànyǒu",
-   "m": "yang sudah ada"
+   "m": "yang sudah ada",
+   "ex": "现有的材料不够。 Xiànyǒu de cáiliào búgòu. — Bahan yang ada tidak cukup."
   },
   {
    "id": "1804",
    "h": "相反",
    "p": "xiāngfǎn",
-   "m": "berlawanan; sebaliknya"
+   "m": "berlawanan; sebaliknya",
+   "ex": "我们的想法正好相反。 Wǒmen de xiǎngfǎ zhènghǎo xiāngfǎn. — Pendapat kami justru berlawanan."
   },
   {
    "id": "1806",
    "h": "相同",
    "p": "xiāngtóng",
-   "m": "sama"
+   "m": "sama",
+   "ex": "我们俩的爱好相同。 Wǒmen liǎ de àihào xiāngtóng. — Hobi kami berdua sama."
   },
   {
    "id": "1807",
    "h": "详细",
    "p": "xiángxì",
-   "m": "terperinci, detail"
+   "m": "terperinci, detail",
+   "ex": "请详细说明一下。 Qǐng xiángxì shuōmíng yíxià. — Tolong jelaskan secara terperinci."
   },
   {
    "id": "1808",
    "h": "响",
    "p": "xiǎng",
-   "m": "berbunyi; nyaring"
+   "m": "berbunyi; nyaring",
+   "ex": "手机响了。 Shǒujī xiǎng le. — HP-nya berbunyi."
   },
   {
    "id": "1845",
    "h": "严格",
    "p": "yángé",
-   "m": "ketat; menegakkan dengan ketat"
+   "m": "ketat; menegakkan dengan ketat",
+   "ex": "我们老师很严格。 Wǒmen lǎoshī hěn yángé. — Guru kami sangat ketat."
   },
   {
    "id": "1848",
    "h": "严重",
    "p": "yánzhòng",
-   "m": "serius, parah"
+   "m": "serius, parah",
+   "ex": "他的病很严重。 Tā de bìng hěn yánzhòng. — Penyakitnya parah."
   },
   {
    "id": "1883",
    "h": "优秀",
    "p": "yōuxiù",
-   "m": "unggul, sangat baik"
+   "m": "unggul, sangat baik",
+   "ex": "她是一个优秀的学生。 Tā shì yí ge yōuxiù de xuésheng. — Dia murid yang unggul."
   },
   {
    "id": "1927",
    "h": "真正",
    "p": "zhēnzhèng",
-   "m": "sejati, sesungguhnya"
+   "m": "sejati, sesungguhnya",
+   "ex": "他是我真正的朋友。 Tā shì wǒ zhēnzhèng de péngyou. — Dia temanku yang sejati."
   },
   {
    "id": "1929",
    "h": "整个",
    "p": "zhěnggè",
-   "m": "seluruh"
+   "m": "seluruh",
+   "ex": "整个上午我都在开会。 Zhěnggè shàngwǔ wǒ dōu zài kāihuì. — Sepanjang pagi aku rapat."
   },
   {
    "id": "1932",
    "h": "正常",
    "p": "zhèngcháng",
-   "m": "normal"
+   "m": "normal",
+   "ex": "你的体温很正常。 Nǐ de tǐwēn hěn zhèngcháng. — Suhu tubuhmu normal."
   },
   {
    "id": "1933",
    "h": "正好",
    "p": "zhènghǎo",
-   "m": "pas, kebetulan"
+   "m": "pas, kebetulan",
+   "ex": "你来得正好，我们刚开始吃饭。 Nǐ lái de zhènghǎo, wǒmen gāng kāishǐ chī fàn. — Kamu datang pas sekali, kami baru mulai makan."
   },
   {
    "id": "1936",
    "h": "正确",
    "p": "zhèngquè",
-   "m": "benar, tepat"
+   "m": "benar, tepat",
+   "ex": "你的答案是正确的。 Nǐ de dá’àn shì zhèngquè de. — Jawabanmu benar."
   },
   {
    "id": "1937",
    "h": "正式",
    "p": "zhèngshì",
-   "m": "resmi"
+   "m": "resmi",
+   "ex": "我下个月正式上班。 Wǒ xià ge yuè zhèngshì shàngbān. — Bulan depan aku resmi mulai bekerja."
   },
   {
    "id": "1946",
    "h": "值",
    "p": "zhí",
-   "m": "bernilai; seharga"
+   "m": "bernilai; seharga",
+   "ex": "这幅画值很多钱。 Zhè fú huà zhí hěn duō qián. — Lukisan ini bernilai mahal."
   },
   {
    "id": "1948",
    "h": "直接",
    "p": "zhíjiē",
-   "m": "langsung"
+   "m": "langsung",
+   "ex": "你直接去找经理吧。 Nǐ zhíjiē qù zhǎo jīnglǐ ba. — Langsung temui manajer saja."
   },
   {
    "id": "1960",
    "h": "重",
    "p": "zhòng",
-   "m": "berat; penting"
+   "m": "berat; penting",
+   "ex": "这个箱子很重。 Zhège xiāngzi hěn zhòng. — Koper ini berat."
   },
   {
    "id": "1967",
    "h": "著名",
    "p": "zhùmíng",
-   "m": "terkenal"
+   "m": "terkenal",
+   "ex": "他是一位著名的作家。 Tā shì yí wèi zhùmíng de zuòjiā. — Dia penulis terkenal."
   },
   {
    "id": "1968",
    "h": "专门",
    "p": "zhuānmén",
-   "m": "khusus"
+   "m": "khusus",
+   "ex": "我是专门来看你的。 Wǒ shì zhuānmén lái kàn nǐ de. — Aku datang khusus untuk menjengukmu."
   },
   {
    "id": "1975",
    "h": "准",
    "p": "zhǔn",
-   "m": "tepat, akurat"
+   "m": "tepat, akurat",
+   "ex": "我的表不太准。 Wǒ de biǎo bú tài zhǔn. — Jam tanganku kurang tepat."
   },
   {
    "id": "1976",
    "h": "准确",
    "p": "zhǔnquè",
-   "m": "tepat, akurat"
+   "m": "tepat, akurat",
+   "ex": "他的发音很准确。 Tā de fāyīn hěn zhǔnquè. — Pelafalannya sangat tepat."
   }
  ]
 }

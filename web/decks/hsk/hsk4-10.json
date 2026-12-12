@@ -2,301 +2,350 @@
  "id": "hsk4-10",
  "title": "HSK 4 · Bab 10: Sekolah & Bahasa",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1017",
    "h": "报考",
    "p": "bàokǎo",
-   "m": "mendaftar ujian"
+   "m": "mendaftar ujian",
+   "ex": "他今年报考了北京大学。 Tā jīnnián bàokǎole Běijīng Dàxué. — Tahun ini dia mendaftar ujian ke Universitas Peking."
   },
   {
    "id": "1018",
    "h": "报名",
    "p": "bàomíng",
-   "m": "mendaftar"
+   "m": "mendaftar",
+   "ex": "我报名参加了汉语比赛。 Wǒ bàomíng cānjiāle Hànyǔ bǐsài. — Aku mendaftar ikut lomba bahasa Mandarin."
   },
   {
    "id": "1024",
    "h": "本科",
    "p": "běnkē",
-   "m": "program sarjana, S1"
+   "m": "program sarjana, S1",
+   "ex": "我本科学的是经济。 Wǒ běnkē xué de shì jīngjì. — Waktu S1 aku belajar ekonomi."
   },
   {
    "id": "1028",
    "h": "笔试",
    "p": "bǐshì",
-   "m": "ujian tertulis"
+   "m": "ujian tertulis",
+   "ex": "笔试以后还有面试。 Bǐshì yǐhòu hái yǒu miànshì. — Setelah ujian tertulis masih ada wawancara."
   },
   {
    "id": "1029",
    "h": "毕业",
    "p": "bìyè",
-   "m": "lulus (sekolah)"
+   "m": "lulus (sekolah)",
+   "ex": "我明年大学毕业。 Wǒ míngnián dàxué bìyè. — Tahun depan aku lulus kuliah."
   },
   {
    "id": "1030",
    "h": "毕业生",
    "p": "bìyèshēng",
-   "m": "lulusan"
+   "m": "lulusan",
+   "ex": "每年都有很多毕业生找工作。 Měi nián dōu yǒu hěn duō bìyèshēng zhǎo gōngzuò. — Setiap tahun banyak lulusan mencari kerja."
   },
   {
    "id": "1042",
    "h": "博士",
    "p": "bóshì",
-   "m": "doktor, S3"
+   "m": "doktor, S3",
+   "ex": "她是历史学博士。 Tā shì lìshǐxué bóshì. — Dia doktor ilmu sejarah."
   },
   {
    "id": "1065",
    "h": "操场",
    "p": "cāochǎng",
-   "m": "lapangan sekolah"
+   "m": "lapangan sekolah",
+   "ex": "学生们在操场上跑步。 Xuéshengmen zài cāochǎng shang pǎobù. — Para murid berlari di lapangan sekolah."
   },
   {
    "id": "1098",
    "h": "词语",
    "p": "cíyǔ",
-   "m": "kata, kosakata"
+   "m": "kata, kosakata",
+   "ex": "请用下面的词语造句。 Qǐng yòng xiàmiàn de cíyǔ zàojù. — Buatlah kalimat dengan kata-kata di bawah."
   },
   {
    "id": "1157",
    "h": "点名",
    "p": "diǎnmíng",
-   "m": "mengabsen, memanggil nama"
+   "m": "mengabsen, memanggil nama",
+   "ex": "老师上课前先点名。 Lǎoshī shàngkè qián xiān diǎnmíng. — Sebelum pelajaran guru mengabsen dulu."
   },
   {
    "id": "1168",
    "h": "读者",
    "p": "dúzhě",
-   "m": "pembaca"
+   "m": "pembaca",
+   "ex": "这本杂志有很多读者。 Zhè běn zázhì yǒu hěn duō dúzhě. — Majalah ini punya banyak pembaca."
   },
   {
    "id": "1189",
    "h": "翻译",
    "p": "fānyì",
-   "m": "menerjemahkan; penerjemah"
+   "m": "menerjemahkan; penerjemah",
+   "ex": "请帮我翻译这句话。 Qǐng bāng wǒ fānyì zhè jù huà. — Tolong terjemahkan kalimat ini."
   },
   {
    "id": "1201",
    "h": "分数",
    "p": "fēnshù",
-   "m": "nilai, skor"
+   "m": "nilai, skor",
+   "ex": "这次考试的分数很高。 Zhè cì kǎoshì de fēnshù hěn gāo. — Nilai ujian kali ini tinggi."
   },
   {
    "id": "1237",
    "h": "高考",
    "p": "gāokǎo",
-   "m": "ujian masuk perguruan tinggi"
+   "m": "ujian masuk perguruan tinggi",
+   "ex": "我弟弟今年参加高考。 Wǒ dìdi jīnnián cānjiā gāokǎo. — Adikku tahun ini ikut ujian masuk perguruan tinggi."
   },
   {
    "id": "1253",
    "h": "功课",
    "p": "gōngkè",
-   "m": "pelajaran, PR"
+   "m": "pelajaran, PR",
+   "ex": "你的功课做完了吗？ Nǐ de gōngkè zuò wán le ma? — PR-mu sudah selesai?"
   },
   {
    "id": "1293",
    "h": "合格",
    "p": "hégé",
-   "m": "lulus (standar), memenuhi syarat"
+   "m": "lulus (standar), memenuhi syarat",
+   "ex": "这次考试他合格了。 Zhè cì kǎoshì tā hégé le. — Ujian kali ini dia lulus."
   },
   {
    "id": "1361",
    "h": "奖学金",
    "p": "jiǎngxuéjīn",
-   "m": "beasiswa"
+   "m": "beasiswa",
+   "ex": "她获得了去中国留学的奖学金。 Tā huòdéle qù Zhōngguó liúxué de jiǎngxuéjīn. — Dia mendapat beasiswa untuk kuliah di Tiongkok."
   },
   {
    "id": "1374",
    "h": "教师",
    "p": "jiàoshī",
-   "m": "guru, pengajar"
+   "m": "guru, pengajar",
+   "ex": "她是一名中学教师。 Tā shì yì míng zhōngxué jiàoshī. — Dia seorang guru sekolah menengah."
   },
   {
    "id": "1375",
    "h": "教授",
    "p": "jiàoshòu",
-   "m": "profesor"
+   "m": "profesor",
+   "ex": "王教授在北京大学工作。 Wáng jiàoshòu zài Běijīng Dàxué gōngzuò. — Profesor Wang bekerja di Universitas Peking."
   },
   {
    "id": "1376",
    "h": "教学",
    "p": "jiàoxué",
-   "m": "pengajaran"
+   "m": "pengajaran",
+   "ex": "这所学校的教学质量很高。 Zhè suǒ xuéxiào de jiàoxué zhìliàng hěn gāo. — Kualitas pengajaran sekolah ini tinggi."
   },
   {
    "id": "1377",
    "h": "教育",
    "p": "jiàoyù",
-   "m": "pendidikan; mendidik"
+   "m": "pendidikan; mendidik",
+   "ex": "父母很重视孩子的教育。 Fùmǔ hěn zhòngshì háizi de jiàoyù. — Orang tua sangat mementingkan pendidikan anak."
   },
   {
    "id": "1423",
    "h": "考生",
    "p": "kǎoshēng",
-   "m": "peserta ujian"
+   "m": "peserta ujian",
+   "ex": "考生请提前三十分钟到考场。 Kǎoshēng qǐng tíqián sānshí fēnzhōng dào kǎochǎng. — Peserta ujian harap tiba di ruang ujian tiga puluh menit lebih awal."
   },
   {
    "id": "1431",
    "h": "课程",
    "p": "kèchéng",
-   "m": "kurikulum, mata kuliah"
+   "m": "kurikulum, mata kuliah",
+   "ex": "这学期的课程很多。 Zhè xuéqī de kèchéng hěn duō. — Mata kuliah semester ini banyak."
   },
   {
    "id": "1433",
    "h": "课堂",
    "p": "kètáng",
-   "m": "ruang kelas, kegiatan di kelas"
+   "m": "ruang kelas, kegiatan di kelas",
+   "ex": "上课的时候要注意课堂纪律。 Shàngkè de shíhou yào zhùyì kètáng jìlǜ. — Waktu pelajaran harus menjaga ketertiban kelas."
   },
   {
    "id": "1440",
    "h": "口语",
    "p": "kǒuyǔ",
-   "m": "bahasa lisan"
+   "m": "bahasa lisan",
+   "ex": "我的口语还不太好。 Wǒ de kǒuyǔ hái bú tài hǎo. — Bahasa lisanku masih kurang bagus."
   },
   {
    "id": "1484",
    "h": "流利",
    "p": "liúlì",
-   "m": "lancar, fasih"
+   "m": "lancar, fasih",
+   "ex": "她的汉语说得很流利。 Tā de Hànyǔ shuō de hěn liúlì. — Bahasa Mandarinnya sangat lancar."
   },
   {
    "id": "1563",
    "h": "普通话",
    "p": "pǔtōnghuà",
-   "m": "bahasa Mandarin standar, Putonghua"
+   "m": "bahasa Mandarin standar, Putonghua",
+   "ex": "她的普通话说得很好。 Tā de pǔtōnghuà shuō de hěn hǎo. — Bahasa Mandarin standarnya sangat bagus."
   },
   {
    "id": "1565",
    "h": "期末",
    "p": "qīmò",
-   "m": "akhir semester"
+   "m": "akhir semester",
+   "ex": "下周就是期末考试了。 Xià zhōu jiù shì qīmò kǎoshì le. — Minggu depan sudah ujian akhir semester."
   },
   {
    "id": "1566",
    "h": "期中",
    "p": "qīzhōng",
-   "m": "tengah semester"
+   "m": "tengah semester",
+   "ex": "期中考试我考得不错。 Qīzhōng kǎoshì wǒ kǎo de búcuò. — Ujian tengah semesterku cukup bagus."
   },
   {
    "id": "1619",
    "h": "日记",
    "p": "rìjì",
-   "m": "buku harian"
+   "m": "buku harian",
+   "ex": "我每天晚上写日记。 Wǒ měi tiān wǎnshang xiě rìjì. — Aku menulis buku harian setiap malam."
   },
   {
    "id": "1624",
    "h": "入学",
    "p": "rùxué",
-   "m": "masuk sekolah"
+   "m": "masuk sekolah",
+   "ex": "孩子六岁入学。 Háizi liù suì rùxué. — Anak masuk sekolah umur enam tahun."
   },
   {
    "id": "1655",
    "h": "师生",
    "p": "shīshēng",
-   "m": "guru dan murid"
+   "m": "guru dan murid",
+   "ex": "全校师生都参加了活动。 Quán xiào shīshēng dōu cānjiāle huódòng. — Seluruh guru dan murid ikut kegiatan itu."
   },
   {
    "id": "1675",
    "h": "试题",
    "p": "shìtí",
-   "m": "soal ujian"
+   "m": "soal ujian",
+   "ex": "这次的试题不太难。 Zhè cì de shìtí bú tài nán. — Soal ujian kali ini tidak terlalu sulit."
   },
   {
    "id": "1702",
    "h": "硕士",
    "p": "shuòshì",
-   "m": "magister, S2"
+   "m": "magister, S2",
+   "ex": "她在读硕士。 Tā zài dú shuòshì. — Dia sedang kuliah S2."
   },
   {
    "id": "1737",
    "h": "听力",
    "p": "tīnglì",
-   "m": "kemampuan mendengar, menyimak"
+   "m": "kemampuan mendengar, menyimak",
+   "ex": "我的听力不太好。 Wǒ de tīnglì bú tài hǎo. — Kemampuan mendengarkanku kurang bagus."
   },
   {
    "id": "1778",
    "h": "文章",
    "p": "wénzhāng",
-   "m": "artikel, karangan"
+   "m": "artikel, karangan",
+   "ex": "这篇文章写得很好。 Zhè piān wénzhāng xiě de hěn hǎo. — Artikel ini ditulis dengan baik."
   },
   {
    "id": "1779",
    "h": "文字",
    "p": "wénzì",
-   "m": "tulisan, huruf"
+   "m": "tulisan, huruf",
+   "ex": "汉字是一种古老的文字。 Hànzì shì yì zhǒng gǔlǎo de wénzì. — Hanzi adalah tulisan yang sangat tua."
   },
   {
    "id": "1837",
    "h": "学费",
    "p": "xuéfèi",
-   "m": "uang sekolah, biaya kuliah"
+   "m": "uang sekolah, biaya kuliah",
+   "ex": "这所大学的学费很贵。 Zhè suǒ dàxué de xuéfèi hěn guì. — Biaya kuliah di universitas ini mahal."
   },
   {
    "id": "1838",
    "h": "学院",
    "p": "xuéyuàn",
-   "m": "akademi, fakultas"
+   "m": "akademi, fakultas",
+   "ex": "他在音乐学院学习。 Tā zài yīnyuè xuéyuàn xuéxí. — Dia belajar di akademi musik."
   },
   {
    "id": "1846",
    "h": "研究",
    "p": "yánjiū",
-   "m": "meneliti"
+   "m": "meneliti",
+   "ex": "他在研究中国历史。 Tā zài yánjiū Zhōngguó lìshǐ. — Dia sedang meneliti sejarah Tiongkok."
   },
   {
    "id": "1847",
    "h": "研究生",
    "p": "yánjiūshēng",
-   "m": "mahasiswa pascasarjana"
+   "m": "mahasiswa pascasarjana",
+   "ex": "我姐姐是北京大学的研究生。 Wǒ jiějie shì Běijīng Dàxué de yánjiūshēng. — Kakakku mahasiswa pascasarjana di Universitas Peking."
   },
   {
    "id": "1898",
    "h": "语法",
    "p": "yǔfǎ",
-   "m": "tata bahasa"
+   "m": "tata bahasa",
+   "ex": "汉语语法不太难。 Hànyǔ yǔfǎ bú tài nán. — Tata bahasa Mandarin tidak terlalu sulit."
   },
   {
    "id": "1899",
    "h": "预习",
    "p": "yùxí",
-   "m": "mempelajari lebih dahulu"
+   "m": "mempelajari lebih dahulu",
+   "ex": "上课前要预习课文。 Shàngkè qián yào yùxí kèwén. — Sebelum kelas harus mempelajari teks lebih dulu."
   },
   {
    "id": "1909",
    "h": "阅读",
    "p": "yuèdú",
-   "m": "membaca"
+   "m": "membaca",
+   "ex": "我每天阅读半个小时。 Wǒ měi tiān yuèdú bàn ge xiǎoshí. — Setiap hari aku membaca setengah jam."
   },
   {
    "id": "1944",
    "h": "知识",
    "p": "zhīshi",
-   "m": "pengetahuan"
+   "m": "pengetahuan",
+   "ex": "读书可以增加知识。 Dú shū kěyǐ zēngjiā zhīshi. — Membaca bisa menambah pengetahuan."
   },
   {
    "id": "1969",
    "h": "专业",
    "p": "zhuānyè",
-   "m": "jurusan, bidang; profesional"
+   "m": "jurusan, bidang; profesional",
+   "ex": "你学的是什么专业？ Nǐ xué de shì shénme zhuānyè? — Kamu kuliah jurusan apa?"
   },
   {
    "id": "1982",
    "h": "自习",
    "p": "zìxí",
-   "m": "belajar mandiri"
+   "m": "belajar mandiri",
+   "ex": "晚上学生们在教室自习。 Wǎnshang xuéshengmen zài jiàoshì zìxí. — Malam hari para murid belajar mandiri di kelas."
   },
   {
    "id": "1984",
    "h": "自学",
    "p": "zìxué",
-   "m": "belajar sendiri, otodidak"
+   "m": "belajar sendiri, otodidak",
+   "ex": "他自学了日语。 Tā zìxuéle Rìyǔ. — Dia belajar bahasa Jepang sendiri."
   },
   {
    "id": "1998",
    "h": "作文",
    "p": "zuòwén",
-   "m": "mengarang; karangan"
+   "m": "mengarang; karangan",
+   "ex": "今天的作业是写一篇作文。 Jīntiān de zuòyè shì xiě yì piān zuòwén. — PR hari ini menulis sebuah karangan."
   }
  ]
 }

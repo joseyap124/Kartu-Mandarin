@@ -2,241 +2,280 @@
  "id": "hsk4-28",
  "title": "HSK 4 · Bab 28: Kata Tugas (2/3)",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1258",
    "h": "共",
    "p": "gòng",
-   "m": "seluruhnya, bersama"
+   "m": "seluruhnya, bersama",
+   "ex": "我们班共有三十个人。 Wǒmen bān gòng yǒu sānshí ge rén. — Kelas kami seluruhnya ada tiga puluh orang."
   },
   {
    "id": "1267",
    "h": "故意",
    "p": "gùyì",
-   "m": "sengaja"
+   "m": "sengaja",
+   "ex": "对不起，我不是故意的。 Duìbuqǐ, wǒ bú shì gùyì de. — Maaf, aku tidak sengaja."
   },
   {
    "id": "1291",
    "h": "好好",
    "p": "hǎohǎo",
-   "m": "baik-baik, sungguh-sungguh"
+   "m": "baik-baik, sungguh-sungguh",
+   "ex": "你要好好休息。 Nǐ yào hǎohǎo xiūxi. — Kamu harus istirahat baik-baik."
   },
   {
    "id": "1298",
    "h": "忽然",
    "p": "hūrán",
-   "m": "tiba-tiba"
+   "m": "tiba-tiba",
+   "ex": "忽然下起了大雨。 Hūrán xià qǐle dà yǔ. — Tiba-tiba turun hujan deras."
   },
   {
    "id": "1301",
    "h": "互相",
    "p": "hùxiāng",
-   "m": "saling"
+   "m": "saling",
+   "ex": "同学们应该互相帮助。 Tóngxuémen yīnggāi hùxiāng bāngzhù. — Teman sekelas seharusnya saling membantu."
   },
   {
    "id": "1320",
    "h": "基本上",
    "p": "jīběnshàng",
-   "m": "pada dasarnya"
+   "m": "pada dasarnya",
+   "ex": "我基本上听懂了。 Wǒ jīběnshàng tīng dǒng le. — Pada dasarnya aku sudah paham."
   },
   {
    "id": "1326",
    "h": "即使",
    "p": "jíshǐ",
-   "m": "meskipun, sekalipun"
+   "m": "meskipun, sekalipun",
+   "ex": "即使下雨，我也要去。 Jíshǐ xià yǔ, wǒ yě yào qù. — Sekalipun hujan, aku tetap pergi."
   },
   {
    "id": "1327",
    "h": "既",
    "p": "jì",
-   "m": "baik… maupun; sudah"
+   "m": "baik… maupun; sudah",
+   "ex": "他既会唱歌，又会跳舞。 Tā jì huì chàng gē, yòu huì tiàowǔ. — Dia bisa menyanyi dan juga menari."
   },
   {
    "id": "1330",
    "h": "既然",
    "p": "jìrán",
-   "m": "karena sudah, berhubung"
+   "m": "karena sudah, berhubung",
+   "ex": "既然你不舒服，就早点儿休息吧。 Jìrán nǐ bù shūfu, jiù zǎo diǎnr xiūxi ba. — Karena kamu kurang enak badan, istirahatlah lebih awal."
   },
   {
    "id": "1339",
    "h": "加上",
    "p": "jiāshàng",
-   "m": "ditambah lagi"
+   "m": "ditambah lagi",
+   "ex": "天气很冷，加上下雨，没人出门。 Tiānqì hěn lěng, jiāshàng xià yǔ, méi rén chūmén. — Cuaca dingin, ditambah hujan, tidak ada yang keluar rumah."
   },
   {
    "id": "1356",
    "h": "将",
    "p": "jiāng",
-   "m": "akan; (partikel objek, formal)"
+   "m": "akan; (partikel objek, formal)",
+   "ex": "会议将在明天举行。 Huìyì jiāng zài míngtiān jǔxíng. — Rapat akan diadakan besok."
   },
   {
    "id": "1358",
    "h": "将要",
    "p": "jiāngyào",
-   "m": "akan"
+   "m": "akan",
+   "ex": "火车将要进站了。 Huǒchē jiāngyào jìn zhàn le. — Kereta akan segera masuk stasiun."
   },
   {
    "id": "1388",
    "h": "仅",
    "p": "jǐn",
-   "m": "hanya"
+   "m": "hanya",
+   "ex": "这次活动仅有十个人参加。 Zhè cì huódòng jǐn yǒu shí ge rén cānjiā. — Kegiatan kali ini hanya diikuti sepuluh orang."
   },
   {
    "id": "1389",
    "h": "尽管",
    "p": "jǐnguǎn",
-   "m": "meskipun; jangan ragu"
+   "m": "meskipun; jangan ragu",
+   "ex": "尽管很累，他还是坚持完成了工作。 Jǐnguǎn hěn lèi, tā háishi jiānchí wánchéngle gōngzuò. — Meskipun lelah, dia tetap menyelesaikan pekerjaannya."
   },
   {
    "id": "1390",
    "h": "仅仅",
    "p": "jǐnjǐn",
-   "m": "hanya, cuma"
+   "m": "hanya, cuma",
+   "ex": "我仅仅学了半年汉语。 Wǒ jǐnjǐn xuéle bàn nián Hànyǔ. — Aku baru belajar bahasa Mandarin setengah tahun."
   },
   {
    "id": "1404",
    "h": "竟然",
    "p": "jìngrán",
-   "m": "ternyata, tidak disangka"
+   "m": "ternyata, tidak disangka",
+   "ex": "他竟然忘了我的生日。 Tā jìngrán wàngle wǒ de shēngrì. — Ternyata dia lupa ulang tahunku."
   },
   {
    "id": "1407",
    "h": "究竟",
    "p": "jiūjìng",
-   "m": "sebenarnya, sesungguhnya"
+   "m": "sebenarnya, sesungguhnya",
+   "ex": "究竟发生了什么事？ Jiūjìng fāshēngle shénme shì? — Sebenarnya apa yang terjadi?"
   },
   {
    "id": "1408",
    "h": "就是",
    "p": "jiùshì",
-   "m": "yaitu, justru; bahkan jika"
+   "m": "yaitu, justru; bahkan jika",
+   "ex": "这就是我的家。 Zhè jiù shì wǒ de jiā. — Inilah rumahku."
   },
   {
    "id": "1438",
    "h": "恐怕",
    "p": "kǒngpà",
-   "m": "khawatir; mungkin"
+   "m": "khawatir; mungkin",
+   "ex": "恐怕他今天来不了了。 Kǒngpà tā jīntiān lái bu liǎo le. — Sepertinya dia tidak bisa datang hari ini."
   },
   {
    "id": "1458",
    "h": "老是",
    "p": "lǎoshì",
-   "m": "selalu (bernada mengeluh)"
+   "m": "selalu (bernada mengeluh)",
+   "ex": "他老是迟到。 Tā lǎoshì chídào. — Dia selalu saja terlambat."
   },
   {
    "id": "1466",
    "h": "例如",
    "p": "lìrú",
-   "m": "misalnya"
+   "m": "misalnya",
+   "ex": "我会做很多菜，例如饺子和面条。 Wǒ huì zuò hěn duō cài, lìrú jiǎozi hé miàntiáo. — Aku bisa memasak banyak masakan, misalnya jiaozi dan mi."
   },
   {
    "id": "1469",
    "h": "连",
    "p": "lián",
-   "m": "bahkan"
+   "m": "bahkan",
+   "ex": "他连饭都没吃就走了。 Tā lián fàn dōu méi chī jiù zǒu le. — Dia bahkan pergi tanpa makan."
   },
   {
    "id": "1480",
    "h": "另",
    "p": "lìng",
-   "m": "lain"
+   "m": "lain",
+   "ex": "我们另找时间再谈吧。 Wǒmen lìng zhǎo shíjiān zài tán ba. — Kita bicarakan lagi di lain waktu."
   },
   {
    "id": "1481",
    "h": "另外",
    "p": "lìngwài",
-   "m": "lain; selain itu"
+   "m": "lain; selain itu",
+   "ex": "我还有另外一个问题。 Wǒ hái yǒu lìngwài yí ge wèntí. — Aku masih ada satu pertanyaan lain."
   },
   {
    "id": "1523",
    "h": "难道",
    "p": "nándào",
-   "m": "masakan, apakah mungkin"
+   "m": "masakan, apakah mungkin",
+   "ex": "难道你不知道吗？ Nándào nǐ bù zhīdào ma? — Masa kamu tidak tahu?"
   },
   {
    "id": "1531",
    "h": "能否",
    "p": "néng fǒu",
-   "m": "bisa atau tidak"
+   "m": "bisa atau tidak",
+   "ex": "能否成功就看你自己了。 Néng fǒu chénggōng jiù kàn nǐ zìjǐ le. — Berhasil atau tidaknya tergantung dirimu sendiri."
   },
   {
    "id": "1532",
    "h": "能够",
    "p": "nénggòu",
-   "m": "dapat, mampu"
+   "m": "dapat, mampu",
+   "ex": "我希望能够帮助你。 Wǒ xīwàng nénggòu bāngzhù nǐ. — Aku berharap bisa membantumu."
   },
   {
    "id": "1541",
    "h": "偶尔",
    "p": "ǒu’ěr",
-   "m": "kadang-kadang, sesekali"
+   "m": "kadang-kadang, sesekali",
+   "ex": "我偶尔去看电影。 Wǒ ǒu’ěr qù kàn diànyǐng. — Sesekali aku nonton film."
   },
   {
    "id": "1567",
    "h": "其次",
    "p": "qícì",
-   "m": "berikutnya, kedua"
+   "m": "berikutnya, kedua",
+   "ex": "首先要准备好材料，其次要多练习。 Shǒuxiān yào zhǔnbèi hǎo cáiliào, qícì yào duō liànxí. — Pertama siapkan bahan, kedua banyak berlatih."
   },
   {
    "id": "1568",
    "h": "其中",
    "p": "qízhōng",
-   "m": "di antaranya"
+   "m": "di antaranya",
+   "ex": "我们班有三十人，其中十个是男生。 Wǒmen bān yǒu sānshí rén, qízhōng shí ge shì nánshēng. — Kelas kami ada tiga puluh orang, sepuluh di antaranya laki-laki."
   },
   {
    "id": "1575",
    "h": "千万",
    "p": "qiānwàn",
-   "m": "jangan sampai, sungguh-sungguh (harus)"
+   "m": "jangan sampai, sungguh-sungguh (harus)",
+   "ex": "你千万别忘了。 Nǐ qiānwàn bié wàng le. — Jangan sampai kamu lupa."
   },
   {
    "id": "1600",
    "h": "全都",
    "p": "quándōu",
-   "m": "semuanya"
+   "m": "semuanya",
+   "ex": "我们全都同意。 Wǒmen quándōu tóngyì. — Kami semua setuju."
   },
   {
    "id": "1606",
    "h": "却",
    "p": "què",
-   "m": "tetapi, malah"
+   "m": "tetapi, malah",
+   "ex": "他很努力，却没有成功。 Tā hěn nǔlì, què méiyǒu chénggōng. — Dia sudah berusaha keras, tapi tidak berhasil."
   },
   {
    "id": "1607",
    "h": "确实",
    "p": "quèshí",
-   "m": "memang, benar-benar"
+   "m": "memang, benar-benar",
+   "ex": "这个菜确实很好吃。 Zhège cài quèshí hěn hǎochī. — Masakan ini memang enak."
   },
   {
    "id": "1608",
    "h": "然而",
    "p": "rán’ér",
-   "m": "namun, akan tetapi"
+   "m": "namun, akan tetapi",
+   "ex": "他很想去，然而没有时间。 Tā hěn xiǎng qù, rán’ér méiyǒu shíjiān. — Dia ingin sekali pergi, namun tidak ada waktu."
   },
   {
    "id": "1613",
    "h": "任何",
    "p": "rènhé",
-   "m": "apa pun, mana pun"
+   "m": "apa pun, mana pun",
+   "ex": "有任何问题都可以问我。 Yǒu rènhé wèntí dōu kěyǐ wèn wǒ. — Ada pertanyaan apa pun boleh tanya aku."
   },
   {
    "id": "1616",
    "h": "仍",
    "p": "réng",
-   "m": "masih, tetap"
+   "m": "masih, tetap",
+   "ex": "雨仍下个不停。 Yǔ réng xià ge bù tíng. — Hujan masih turun tanpa henti."
   },
   {
    "id": "1617",
    "h": "仍然",
    "p": "réngrán",
-   "m": "masih, tetap"
+   "m": "masih, tetap",
+   "ex": "虽然很累，他仍然坚持工作。 Suīrán hěn lèi, tā réngrán jiānchí gōngzuò. — Meskipun lelah, dia tetap bekerja."
   },
   {
    "id": "1633",
    "h": "稍",
    "p": "shāo",
-   "m": "sedikit, agak"
+   "m": "sedikit, agak",
+   "ex": "请稍等。 Qǐng shāo děng. — Mohon tunggu sebentar."
   }
  ]
 }

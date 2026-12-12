@@ -2,211 +2,245 @@
  "id": "hsk4-06",
  "title": "HSK 4 · Bab 6: Waktu",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1007",
    "h": "按时",
    "p": "ànshí",
-   "m": "tepat waktu"
+   "m": "tepat waktu",
+   "ex": "你要按时吃药。 Nǐ yào ànshí chī yào. — Kamu harus minum obat tepat waktu."
   },
   {
    "id": "1100",
    "h": "此次",
    "p": "cǐ cì",
-   "m": "kali ini"
+   "m": "kali ini",
+   "ex": "此次会议非常重要。 Cǐ cì huìyì fēicháng zhòngyào. — Rapat kali ini sangat penting."
   },
   {
    "id": "1136",
    "h": "当时",
    "p": "dāngshí",
-   "m": "waktu itu, saat itu"
+   "m": "waktu itu, saat itu",
+   "ex": "当时我不在家。 Dāngshí wǒ bú zài jiā. — Waktu itu aku tidak di rumah."
   },
   {
    "id": "1285",
    "h": "寒假",
    "p": "hánjià",
-   "m": "libur musim dingin"
+   "m": "libur musim dingin",
+   "ex": "寒假你打算去哪儿？ Hánjià nǐ dǎsuàn qù nǎr? — Libur musim dingin kamu mau ke mana?"
   },
   {
    "id": "1325",
    "h": "及时",
    "p": "jíshí",
-   "m": "tepat waktu, segera"
+   "m": "tepat waktu, segera",
+   "ex": "生病了要及时去医院。 Shēngbìng le yào jíshí qù yīyuàn. — Kalau sakit harus segera ke rumah sakit."
   },
   {
    "id": "1348",
    "h": "假日",
    "p": "jiàrì",
-   "m": "hari libur"
+   "m": "hari libur",
+   "ex": "假日景区人很多。 Jiàrì jǐngqū rén hěn duō. — Hari libur kawasan wisata ramai."
   },
   {
    "id": "1357",
    "h": "将来",
    "p": "jiānglái",
-   "m": "masa depan"
+   "m": "masa depan",
+   "ex": "你将来想做什么？ Nǐ jiānglái xiǎng zuò shénme? — Di masa depan kamu ingin jadi apa?"
   },
   {
    "id": "1383",
    "h": "节假日",
    "p": "jiéjiàrì",
-   "m": "hari libur dan hari raya"
+   "m": "hari libur dan hari raya",
+   "ex": "节假日去旅游的人很多。 Jiéjiàrì qù lǚyóu de rén hěn duō. — Saat hari libur banyak orang berwisata."
   },
   {
    "id": "1387",
    "h": "今后",
    "p": "jīnhòu",
-   "m": "mulai sekarang, ke depannya"
+   "m": "mulai sekarang, ke depannya",
+   "ex": "今后我会更加努力。 Jīnhòu wǒ huì gèngjiā nǔlì. — Mulai sekarang aku akan lebih giat."
   },
   {
    "id": "1439",
    "h": "空",
    "p": "kòng",
-   "m": "mengosongkan; waktu luang"
+   "m": "mengosongkan; waktu luang",
+   "ex": "你明天有空吗？ Nǐ míngtiān yǒu kòng ma? — Besok kamu ada waktu luang?"
   },
   {
    "id": "1513",
    "h": "末",
    "p": "mò",
-   "m": "akhir"
+   "m": "akhir",
+   "ex": "我月末要交房租。 Wǒ yuèmò yào jiāo fángzū. — Akhir bulan aku harus bayar sewa."
   },
   {
    "id": "1520",
    "h": "目前",
    "p": "mùqián",
-   "m": "saat ini, sekarang"
+   "m": "saat ini, sekarang",
+   "ex": "目前我还在找工作。 Mùqián wǒ hái zài zhǎo gōngzuò. — Saat ini aku masih mencari kerja."
   },
   {
    "id": "1535",
    "h": "年底",
    "p": "niándǐ",
-   "m": "akhir tahun"
+   "m": "akhir tahun",
+   "ex": "年底公司很忙。 Niándǐ gōngsī hěn máng. — Akhir tahun perusahaan sangat sibuk."
   },
   {
    "id": "1578",
    "h": "前后",
    "p": "qiánhòu",
-   "m": "sekitar (waktu); depan dan belakang"
+   "m": "sekitar (waktu); depan dan belakang",
+   "ex": "我春节前后回家。 Wǒ Chūnjié qiánhòu huí jiā. — Aku pulang sekitar Imlek."
   },
   {
    "id": "1618",
    "h": "日常",
    "p": "rìcháng",
-   "m": "sehari-hari"
+   "m": "sehari-hari",
+   "ex": "这些是日常用语。 Zhèxiē shì rìcháng yòngyǔ. — Ini ungkapan sehari-hari."
   },
   {
    "id": "1620",
    "h": "日期",
    "p": "rìqī",
-   "m": "tanggal"
+   "m": "tanggal",
+   "ex": "请写上今天的日期。 Qǐng xiě shang jīntiān de rìqī. — Tolong tulis tanggal hari ini."
   },
   {
    "id": "1621",
    "h": "日子",
    "p": "rìzi",
-   "m": "hari, kehidupan sehari-hari"
+   "m": "hari, kehidupan sehari-hari",
+   "ex": "我们的日子越来越好了。 Wǒmen de rìzi yuè lái yuè hǎo le. — Kehidupan kami makin lama makin baik."
   },
   {
    "id": "1659",
    "h": "时间表",
    "p": "shíjiānbiǎo",
-   "m": "jadwal"
+   "m": "jadwal",
+   "ex": "火车时间表贴在墙上。 Huǒchē shíjiānbiǎo tiē zài qiáng shang. — Jadwal kereta ditempel di dinding."
   },
   {
    "id": "1672",
    "h": "世纪",
    "p": "shìjì",
-   "m": "abad"
+   "m": "abad",
+   "ex": "现在是二十一世纪。 Xiànzài shì èrshíyī shìjì. — Sekarang abad kedua puluh satu."
   },
   {
    "id": "1690",
    "h": "暑假",
    "p": "shǔjià",
-   "m": "libur musim panas"
+   "m": "libur musim panas",
+   "ex": "暑假我想去海边。 Shǔjià wǒ xiǎng qù hǎibiān. — Liburan musim panas aku ingin ke pantai."
   },
   {
    "id": "1730",
    "h": "提前",
    "p": "tíqián",
-   "m": "memajukan (waktu), lebih awal"
+   "m": "memajukan (waktu), lebih awal",
+   "ex": "我们提前到了。 Wǒmen tíqián dào le. — Kami tiba lebih awal."
   },
   {
    "id": "1746",
    "h": "童年",
    "p": "tóngnián",
-   "m": "masa kanak-kanak"
+   "m": "masa kanak-kanak",
+   "ex": "我的童年很快乐。 Wǒ de tóngnián hěn kuàilè. — Masa kecilku sangat bahagia."
   },
   {
    "id": "1862",
    "h": "夜",
    "p": "yè",
-   "m": "malam"
+   "m": "malam",
+   "ex": "已经是深夜了。 Yǐjīng shì shēnyè le. — Sudah larut malam."
   },
   {
    "id": "1863",
    "h": "夜晚",
    "p": "yèwǎn",
-   "m": "malam hari"
+   "m": "malam hari",
+   "ex": "城市的夜晚很漂亮。 Chéngshì de yèwǎn hěn piàoliang. — Malam hari di kota sangat indah."
   },
   {
    "id": "1869",
    "h": "一生",
    "p": "yìshēng",
-   "m": "seumur hidup"
+   "m": "seumur hidup",
+   "ex": "我一生都不会忘记这一天。 Wǒ yìshēng dōu bú huì wàngjì zhè yì tiān. — Seumur hidup aku tidak akan melupakan hari ini."
   },
   {
    "id": "1878",
    "h": "永远",
    "p": "yǒngyuǎn",
-   "m": "selamanya"
+   "m": "selamanya",
+   "ex": "我们永远是好朋友。 Wǒmen yǒngyuǎn shì hǎo péngyou. — Kita akan selamanya berteman baik."
   },
   {
    "id": "1910",
    "h": "月份",
    "p": "yuèfèn",
-   "m": "bulan (dalam setahun)"
+   "m": "bulan (dalam setahun)",
+   "ex": "七月份我要去北京。 Qī yuèfèn wǒ yào qù Běijīng. — Bulan Juli aku akan ke Beijing."
   },
   {
    "id": "1916",
    "h": "暂时",
    "p": "zànshí",
-   "m": "sementara"
+   "m": "sementara",
+   "ex": "他暂时住在朋友家。 Tā zànshí zhù zài péngyou jiā. — Untuk sementara dia tinggal di rumah teman."
   },
   {
    "id": "1919",
    "h": "早晨",
    "p": "zǎochen",
-   "m": "pagi hari"
+   "m": "pagi hari",
+   "ex": "早晨的空气很新鲜。 Zǎochen de kōngqì hěn xīnxiān. — Udara pagi hari sangat segar."
   },
   {
    "id": "1928",
    "h": "整",
    "p": "zhěng",
-   "m": "utuh, penuh; tepat (jam)"
+   "m": "utuh, penuh; tepat (jam)",
+   "ex": "现在是八点整。 Xiànzài shì bā diǎn zhěng. — Sekarang tepat jam delapan."
   },
   {
    "id": "1941",
    "h": "之后",
    "p": "zhīhòu",
-   "m": "setelah, sesudah"
+   "m": "setelah, sesudah",
+   "ex": "下课之后我们去打球。 Xiàkè zhīhòu wǒmen qù dǎ qiú. — Setelah kelas kita main bola."
   },
   {
    "id": "1943",
    "h": "之前",
    "p": "zhīqián",
-   "m": "sebelum"
+   "m": "sebelum",
+   "ex": "睡觉之前别喝咖啡。 Shuìjiào zhīqián bié hē kāfēi. — Jangan minum kopi sebelum tidur."
   },
   {
    "id": "1977",
    "h": "准时",
    "p": "zhǔnshí",
-   "m": "tepat waktu"
+   "m": "tepat waktu",
+   "ex": "火车准时到了。 Huǒchē zhǔnshí dào le. — Keretanya tiba tepat waktu."
   },
   {
    "id": "1988",
    "h": "最终",
    "p": "zuìzhōng",
-   "m": "akhirnya"
+   "m": "akhirnya",
+   "ex": "经过努力，他最终成功了。 Jīngguò nǔlì, tā zuìzhōng chénggōng le. — Setelah berusaha keras, akhirnya dia berhasil."
   }
  ]
 }

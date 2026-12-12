@@ -2,181 +2,210 @@
  "id": "hsk4-05",
  "title": "HSK 4 · Bab 5: Rumah & Barang Sehari-hari",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1021",
    "h": "背包",
    "p": "bēibāo",
-   "m": "ransel"
+   "m": "ransel",
+   "ex": "我的背包里有水和面包。 Wǒ de bēibāo li yǒu shuǐ hé miànbāo. — Di ranselku ada air dan roti."
   },
   {
    "id": "1066",
    "h": "厕所",
    "p": "cèsuǒ",
-   "m": "toilet, WC"
+   "m": "toilet, WC",
+   "ex": "请问厕所在哪儿？ Qǐngwèn cèsuǒ zài nǎr? — Permisi, toilet di mana?"
   },
   {
    "id": "1095",
    "h": "窗",
    "p": "chuāng",
-   "m": "jendela"
+   "m": "jendela",
+   "ex": "窗外下雪了。 Chuāng wài xià xuě le. — Di luar jendela turun salju."
   },
   {
    "id": "1096",
    "h": "窗户",
    "p": "chuānghu",
-   "m": "jendela"
+   "m": "jendela",
+   "ex": "请把窗户打开。 Qǐng bǎ chuānghu dǎkāi. — Tolong buka jendelanya."
   },
   {
    "id": "1132",
    "h": "戴",
    "p": "dài",
-   "m": "memakai (topi, kacamata, aksesori)"
+   "m": "memakai (topi, kacamata, aksesori)",
+   "ex": "外面太阳很大，戴上帽子吧。 Wàimiàn tàiyáng hěn dà, dài shang màozi ba. — Di luar terik, pakailah topi."
   },
   {
    "id": "1133",
    "h": "袋子",
    "p": "dàizi",
-   "m": "kantong, tas"
+   "m": "kantong, tas",
+   "ex": "请给我一个袋子。 Qǐng gěi wǒ yí ge dàizi. — Tolong beri aku sebuah kantong."
   },
   {
    "id": "1137",
    "h": "刀",
    "p": "dāo",
-   "m": "pisau"
+   "m": "pisau",
+   "ex": "小心，这把刀很快。 Xiǎoxīn, zhè bǎ dāo hěn kuài. — Hati-hati, pisau ini tajam."
   },
   {
    "id": "1195",
    "h": "房东",
    "p": "fángdōng",
-   "m": "pemilik rumah sewaan"
+   "m": "pemilik rumah sewaan",
+   "ex": "房东人很好。 Fángdōng rén hěn hǎo. — Pemilik rumahnya baik."
   },
   {
    "id": "1294",
    "h": "盒子",
    "p": "hézi",
-   "m": "kotak"
+   "m": "kotak",
+   "ex": "盒子里有什么？ Hézi li yǒu shénme? — Ada apa di dalam kotak?"
   },
   {
    "id": "1335",
    "h": "家具",
    "p": "jiājù",
-   "m": "perabot, mebel"
+   "m": "perabot, mebel",
+   "ex": "新房子里的家具都是新的。 Xīn fángzi li de jiājù dōu shì xīn de. — Perabot di rumah baru semuanya baru."
   },
   {
    "id": "1406",
    "h": "镜子",
    "p": "jìngzi",
-   "m": "cermin"
+   "m": "cermin",
+   "ex": "她在镜子前看了很久。 Tā zài jìngzi qián kànle hěn jiǔ. — Dia lama sekali bercermin."
   },
   {
    "id": "1434",
    "h": "客厅",
    "p": "kètīng",
-   "m": "ruang tamu"
+   "m": "ruang tamu",
+   "ex": "客人在客厅里喝茶。 Kèrén zài kètīng li hē chá. — Tamu minum teh di ruang tamu."
   },
   {
    "id": "1448",
    "h": "垃圾",
    "p": "lājī",
-   "m": "sampah"
+   "m": "sampah",
+   "ex": "请不要乱扔垃圾。 Qǐng búyào luàn rēng lājī. — Tolong jangan buang sampah sembarangan."
   },
   {
    "id": "1497",
    "h": "毛巾",
    "p": "máojīn",
-   "m": "handuk"
+   "m": "handuk",
+   "ex": "请给我一条毛巾。 Qǐng gěi wǒ yì tiáo máojīn. — Tolong beri aku sehelai handuk."
   },
   {
    "id": "1498",
    "h": "毛衣",
    "p": "máoyī",
-   "m": "sweter"
+   "m": "sweter",
+   "ex": "天冷了，穿上毛衣吧。 Tiān lěng le, chuān shang máoyī ba. — Cuaca dingin, pakai sweter."
   },
   {
    "id": "1499",
    "h": "帽子",
    "p": "màozi",
-   "m": "topi"
+   "m": "topi",
+   "ex": "这顶帽子很好看。 Zhè dǐng màozi hěn hǎokàn. — Topi ini bagus."
   },
   {
    "id": "1553",
    "h": "皮鞋",
    "p": "píxié",
-   "m": "sepatu kulit"
+   "m": "sepatu kulit",
+   "ex": "他穿着一双黑皮鞋。 Tā chuānzhe yì shuāng hēi píxié. — Dia memakai sepasang sepatu kulit hitam."
   },
   {
    "id": "1632",
    "h": "上门",
    "p": "shàngmén",
-   "m": "datang ke rumah, berkunjung"
+   "m": "datang ke rumah, berkunjung",
+   "ex": "师傅明天上门修空调。 Shīfu míngtiān shàngmén xiū kōngtiáo. — Tukangnya datang ke rumah besok memperbaiki AC."
   },
   {
    "id": "1701",
    "h": "说明书",
    "p": "shuōmíngshū",
-   "m": "buku petunjuk, manual"
+   "m": "buku petunjuk, manual",
+   "ex": "用之前先看看说明书。 Yòng zhīqián xiān kànkan shuōmíngshū. — Sebelum memakai, baca dulu buku petunjuknya."
   },
   {
    "id": "1705",
    "h": "塑料",
    "p": "sùliào",
-   "m": "plastik"
+   "m": "plastik",
+   "ex": "我们要少用塑料袋。 Wǒmen yào shǎo yòng sùliàodài. — Kita harus mengurangi kantong plastik."
   },
   {
    "id": "1749",
    "h": "桶",
    "p": "tǒng",
-   "m": "ember"
+   "m": "ember",
+   "ex": "他提着一桶水。 Tā tízhe yì tǒng shuǐ. — Dia menjinjing seember air."
   },
   {
    "id": "1758",
    "h": "脱",
    "p": "tuō",
-   "m": "melepas (pakaian)"
+   "m": "melepas (pakaian)",
+   "ex": "进门要脱鞋。 Jìn mén yào tuō xié. — Masuk rumah harus lepas sepatu."
   },
   {
    "id": "1759",
    "h": "袜子",
    "p": "wàzi",
-   "m": "kaus kaki"
+   "m": "kaus kaki",
+   "ex": "我买了三双袜子。 Wǒ mǎile sān shuāng wàzi. — Aku membeli tiga pasang kaus kaki."
   },
   {
    "id": "1761",
    "h": "外套",
    "p": "wàitào",
-   "m": "jaket, mantel"
+   "m": "jaket, mantel",
+   "ex": "外面冷，穿上外套吧。 Wàimiàn lěng, chuān shang wàitào ba. — Di luar dingin, pakai jaketmu."
   },
   {
    "id": "1843",
    "h": "烟",
    "p": "yān",
-   "m": "asap, rokok"
+   "m": "asap, rokok",
+   "ex": "厨房里都是烟。 Chúfáng li dōu shì yān. — Dapur penuh asap."
   },
   {
    "id": "1852",
    "h": "眼镜",
    "p": "yǎnjìng",
-   "m": "kacamata"
+   "m": "kacamata",
+   "ex": "我的眼镜找不到了。 Wǒ de yǎnjìng zhǎo bu dào le. — Kacamataku tidak ketemu."
   },
   {
    "id": "1860",
    "h": "钥匙",
    "p": "yàoshi",
-   "m": "kunci"
+   "m": "kunci",
+   "ex": "我把钥匙忘在家里了。 Wǒ bǎ yàoshi wàng zài jiā li le. — Kuncinya ketinggalan di rumah."
   },
   {
    "id": "1905",
    "h": "院子",
    "p": "yuànzi",
-   "m": "halaman rumah"
+   "m": "halaman rumah",
+   "ex": "孩子们在院子里玩。 Háizimen zài yuànzi li wán. — Anak-anak bermain di halaman."
   },
   {
    "id": "1954",
    "h": "纸巾",
    "p": "zhǐjīn",
-   "m": "tisu"
+   "m": "tisu",
+   "ex": "你有纸巾吗？ Nǐ yǒu zhǐjīn ma? — Kamu punya tisu?"
   }
  ]
 }

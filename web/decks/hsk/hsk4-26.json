@@ -2,187 +2,217 @@
  "id": "hsk4-26",
  "title": "HSK 4 · Bab 26: Benda & Konsep Umum",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1033",
    "h": "表",
    "p": "biǎo",
-   "m": "tabel, formulir; jam (meter)"
+   "m": "tabel, formulir; jam (meter)",
+   "ex": "请填一下这张表。 Qǐng tián yíxià zhè zhāng biǎo. — Tolong isi formulir ini."
   },
   {
    "id": "1052",
    "h": "部分",
    "p": "bùfen",
-   "m": "bagian, sebagian"
+   "m": "bagian, sebagian",
+   "ex": "大部分学生都来了。 Dà bùfen xuésheng dōu lái le. — Sebagian besar murid sudah datang."
   },
   {
    "id": "1061",
    "h": "材料",
    "p": "cáiliào",
-   "m": "bahan, materi"
+   "m": "bahan, materi",
+   "ex": "开会的材料准备好了吗？ Kāihuì de cáiliào zhǔnbèi hǎo le ma? — Bahan rapatnya sudah siap?"
   },
   {
    "id": "1193",
    "h": "方面",
    "p": "fāngmiàn",
-   "m": "aspek, segi"
+   "m": "aspek, segi",
+   "ex": "他在很多方面都很优秀。 Tā zài hěn duō fāngmiàn dōu hěn yōuxiù. — Dia unggul dalam banyak hal."
   },
   {
    "id": "1269",
    "h": "关键",
    "p": "guānjiàn",
-   "m": "kunci (penting); penting"
+   "m": "kunci (penting); penting",
+   "ex": "学好汉语的关键是多练习。 Xué hǎo Hànyǔ de guānjiàn shì duō liànxí. — Kunci menguasai bahasa Mandarin adalah banyak berlatih."
   },
   {
    "id": "1282",
    "h": "过程",
    "p": "guòchéng",
-   "m": "proses"
+   "m": "proses",
+   "ex": "学习语言是一个很长的过程。 Xuéxí yǔyán shì yí ge hěn cháng de guòchéng. — Belajar bahasa adalah proses yang panjang."
   },
   {
    "id": "1290",
    "h": "好处",
    "p": "hǎochù",
-   "m": "manfaat, keuntungan"
+   "m": "manfaat, keuntungan",
+   "ex": "运动对身体有很多好处。 Yùndòng duì shēntǐ yǒu hěn duō hǎochù. — Olahraga punya banyak manfaat bagi tubuh."
   },
   {
    "id": "1304",
    "h": "坏处",
    "p": "huàichù",
-   "m": "kerugian, sisi buruk"
+   "m": "kerugian, sisi buruk",
+   "ex": "玩手机太久有很多坏处。 Wán shǒujī tài jiǔ yǒu hěn duō huàichù. — Main HP terlalu lama punya banyak sisi buruk."
   },
   {
    "id": "1311",
    "h": "活",
    "p": "huó",
-   "m": "hidup; lincah; pekerjaan"
+   "m": "hidup; lincah; pekerjaan",
+   "ex": "这条鱼还活着。 Zhè tiáo yú hái huózhe. — Ikan ini masih hidup."
   },
   {
    "id": "1321",
    "h": "基础",
    "p": "jīchǔ",
-   "m": "dasar, fondasi"
+   "m": "dasar, fondasi",
+   "ex": "他的汉语基础很好。 Tā de Hànyǔ jīchǔ hěn hǎo. — Dasar bahasa Mandarinnya bagus."
   },
   {
    "id": "1382",
    "h": "结果",
    "p": "jiéguǒ",
-   "m": "hasil; akibatnya"
+   "m": "hasil; akibatnya",
+   "ex": "考试结果出来了吗？ Kǎoshì jiéguǒ chūlai le ma? — Hasil ujiannya sudah keluar?"
   },
   {
    "id": "1399",
    "h": "经验",
    "p": "jīngyàn",
-   "m": "pengalaman"
+   "m": "pengalaman",
+   "ex": "他有很多工作经验。 Tā yǒu hěn duō gōngzuò jīngyàn. — Dia punya banyak pengalaman kerja."
   },
   {
    "id": "1467",
    "h": "例子",
    "p": "lìzi",
-   "m": "contoh"
+   "m": "contoh",
+   "ex": "请举个例子。 Qǐng jǔ ge lìzi. — Tolong beri contoh."
   },
   {
    "id": "1517",
    "h": "目标",
    "p": "mùbiāo",
-   "m": "sasaran, target"
+   "m": "sasaran, target",
+   "ex": "我今年的目标是通过汉语四级考试。 Wǒ jīnnián de mùbiāo shì tōngguò Hànyǔ sì jí kǎoshì. — Targetku tahun ini lulus ujian bahasa Mandarin tingkat empat."
   },
   {
    "id": "1529",
    "h": "内容",
    "p": "nèiróng",
-   "m": "isi, konten"
+   "m": "isi, konten",
+   "ex": "这本书的内容很丰富。 Zhè běn shū de nèiróng hěn fēngfù. — Isi buku ini sangat kaya."
   },
   {
    "id": "1533",
    "h": "能力",
    "p": "nénglì",
-   "m": "kemampuan"
+   "m": "kemampuan",
+   "ex": "他的工作能力很强。 Tā de gōngzuò nénglì hěn qiáng. — Kemampuan kerjanya sangat bagus."
   },
   {
    "id": "1589",
    "h": "情况",
    "p": "qíngkuàng",
-   "m": "keadaan, situasi"
+   "m": "keadaan, situasi",
+   "ex": "现在情况怎么样？ Xiànzài qíngkuàng zěnmeyàng? — Bagaimana keadaannya sekarang?"
   },
   {
    "id": "1604",
    "h": "缺点",
    "p": "quēdiǎn",
-   "m": "kekurangan, kelemahan"
+   "m": "kekurangan, kelemahan",
+   "ex": "每个人都有缺点。 Měi ge rén dōu yǒu quēdiǎn. — Setiap orang punya kekurangan."
   },
   {
    "id": "1610",
    "h": "人生",
    "p": "rénshēng",
-   "m": "kehidupan (manusia)"
+   "m": "kehidupan (manusia)",
+   "ex": "人生就像一场旅行。 Rénshēng jiù xiàng yì chǎng lǚxíng. — Hidup ini seperti sebuah perjalanan."
   },
   {
    "id": "1698",
    "h": "顺序",
    "p": "shùnxù",
-   "m": "urutan"
+   "m": "urutan",
+   "ex": "请按顺序排队。 Qǐng àn shùnxù páiduì. — Silakan antre sesuai urutan."
   },
   {
    "id": "1725",
    "h": "特点",
    "p": "tèdiǎn",
-   "m": "ciri khas"
+   "m": "ciri khas",
+   "ex": "这种水果的特点是很甜。 Zhè zhǒng shuǐguǒ de tèdiǎn shì hěn tián. — Ciri khas buah ini adalah rasanya manis."
   },
   {
    "id": "1736",
    "h": "条件",
    "p": "tiáojiàn",
-   "m": "syarat, kondisi"
+   "m": "syarat, kondisi",
+   "ex": "这里的生活条件很好。 Zhèlǐ de shēnghuó tiáojiàn hěn hǎo. — Kondisi kehidupan di sini sangat baik."
   },
   {
    "id": "1752",
    "h": "图",
    "p": "tú",
-   "m": "gambar, peta"
+   "m": "gambar, peta",
+   "ex": "请看这张图。 Qǐng kàn zhè zhāng tú. — Silakan lihat gambar ini."
   },
   {
    "id": "1816",
    "h": "效果",
    "p": "xiàoguǒ",
-   "m": "efek, hasil"
+   "m": "efek, hasil",
+   "ex": "这种药的效果很好。 Zhè zhǒng yào de xiàoguǒ hěn hǎo. — Obat ini sangat manjur."
   },
   {
    "id": "1857",
    "h": "样子",
    "p": "yàngzi",
-   "m": "rupa, penampilan"
+   "m": "rupa, penampilan",
+   "ex": "你看他高兴的样子。 Nǐ kàn tā gāoxìng de yàngzi. — Lihatlah betapa senangnya dia."
   },
   {
    "id": "1873",
    "h": "印象",
    "p": "yìnxiàng",
-   "m": "kesan"
+   "m": "kesan",
+   "ex": "北京给我留下了很深的印象。 Běijīng gěi wǒ liúxiale hěn shēn de yìnxiàng. — Beijing meninggalkan kesan mendalam bagiku."
   },
   {
    "id": "1881",
    "h": "优点",
    "p": "yōudiǎn",
-   "m": "kelebihan, keunggulan"
+   "m": "kelebihan, keunggulan",
+   "ex": "每个人都有自己的优点。 Měi ge rén dōu yǒu zìjǐ de yōudiǎn. — Setiap orang punya kelebihan masing-masing."
   },
   {
    "id": "1955",
    "h": "质量",
    "p": "zhìliàng",
-   "m": "kualitas, mutu"
+   "m": "kualitas, mutu",
+   "ex": "这家店的东西质量很好。 Zhè jiā diàn de dōngxi zhìliàng hěn hǎo. — Kualitas barang di toko ini bagus."
   },
   {
    "id": "1961",
    "h": "重点",
    "p": "zhòngdiǎn",
-   "m": "pokok, poin penting; terutama"
+   "m": "pokok, poin penting; terutama",
+   "ex": "这是这节课的重点。 Zhè shì zhè jié kè de zhòngdiǎn. — Ini poin penting pelajaran ini."
   },
   {
    "id": "1999",
    "h": "作用",
    "p": "zuòyòng",
-   "m": "fungsi, peran"
+   "m": "fungsi, peran",
+   "ex": "运动对身体有很大的作用。 Yùndòng duì shēntǐ yǒu hěn dà de zuòyòng. — Olahraga sangat berperan bagi tubuh."
   }
  ]
 }

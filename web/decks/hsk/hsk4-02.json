@@ -2,181 +2,210 @@
  "id": "hsk4-02",
  "title": "HSK 4 · Bab 2: Orang & Keluarga",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1174",
    "h": "对方",
    "p": "duìfāng",
-   "m": "pihak lain, lawan"
+   "m": "pihak lain, lawan",
+   "ex": "我们要尊重对方的意见。 Wǒmen yào zūnzhòng duìfāng de yìjiàn. — Kita harus menghormati pendapat pihak lain."
   },
   {
    "id": "1177",
    "h": "队员",
    "p": "duìyuán",
-   "m": "anggota tim"
+   "m": "anggota tim",
+   "ex": "他是我们篮球队的队员。 Tā shì wǒmen lánqiúduì de duìyuán. — Dia anggota tim basket kami."
   },
   {
    "id": "1184",
    "h": "儿童",
    "p": "értóng",
-   "m": "anak-anak"
+   "m": "anak-anak",
+   "ex": "六月一日是儿童节。 Liù yuè yī rì shì Értóng Jié. — Tanggal 1 Juni adalah Hari Anak."
   },
   {
    "id": "1210",
    "h": "父母",
    "p": "fùmǔ",
-   "m": "orang tua (ayah dan ibu)"
+   "m": "orang tua (ayah dan ibu)",
+   "ex": "我很想念我的父母。 Wǒ hěn xiǎngniàn wǒ de fùmǔ. — Aku sangat merindukan orang tuaku."
   },
   {
    "id": "1211",
    "h": "父女",
    "p": "fùnǚ",
-   "m": "ayah dan anak perempuan"
+   "m": "ayah dan anak perempuan",
+   "ex": "这对父女感情很好。 Zhè duì fùnǚ gǎnqíng hěn hǎo. — Ayah dan anak perempuan itu sangat akrab."
   },
   {
    "id": "1212",
    "h": "父亲",
    "p": "fùqīn",
-   "m": "ayah"
+   "m": "ayah",
+   "ex": "我父亲是一名工程师。 Wǒ fùqīn shì yì míng gōngchéngshī. — Ayahku seorang insinyur."
   },
   {
    "id": "1217",
    "h": "父子",
    "p": "fùzǐ",
-   "m": "ayah dan anak laki-laki"
+   "m": "ayah dan anak laki-laki",
+   "ex": "这对父子长得很像。 Zhè duì fùzǐ zhǎng de hěn xiàng. — Ayah dan anak laki-laki itu sangat mirip."
   },
   {
    "id": "1264",
    "h": "姑娘",
    "p": "gūniang",
-   "m": "gadis"
+   "m": "gadis",
+   "ex": "那个姑娘是谁？ Nàge gūniang shì shéi? — Gadis itu siapa?"
   },
   {
    "id": "1310",
    "h": "会员",
    "p": "huìyuán",
-   "m": "anggota, member"
+   "m": "anggota, member",
+   "ex": "会员可以打九折。 Huìyuán kěyǐ dǎ jiǔ zhé. — Member dapat diskon sepuluh persen."
   },
   {
    "id": "1340",
    "h": "家庭",
    "p": "jiātíng",
-   "m": "keluarga"
+   "m": "keluarga",
+   "ex": "他有一个幸福的家庭。 Tā yǒu yí ge xìngfú de jiātíng. — Dia punya keluarga yang bahagia."
   },
   {
    "id": "1344",
    "h": "家长",
    "p": "jiāzhǎng",
-   "m": "orang tua (wali murid)"
+   "m": "orang tua (wali murid)",
+   "ex": "明天学校开家长会。 Míngtiān xuéxiào kāi jiāzhǎnghuì. — Besok sekolah mengadakan rapat orang tua murid."
   },
   {
    "id": "1514",
    "h": "母女",
    "p": "mǔnǚ",
-   "m": "ibu dan anak perempuan"
+   "m": "ibu dan anak perempuan",
+   "ex": "这对母女一起去逛街。 Zhè duì mǔnǚ yìqǐ qù guàng jiē. — Ibu dan anak perempuan itu jalan-jalan bersama."
   },
   {
    "id": "1515",
    "h": "母亲",
    "p": "mǔqīn",
-   "m": "ibu"
+   "m": "ibu",
+   "ex": "我母亲是一名护士。 Wǒ mǔqīn shì yì míng hùshi. — Ibuku seorang perawat."
   },
   {
    "id": "1516",
    "h": "母子",
    "p": "mǔzǐ",
-   "m": "ibu dan anak laki-laki"
+   "m": "ibu dan anak laki-laki",
+   "ex": "这对母子长得很像。 Zhè duì mǔzǐ zhǎng de hěn xiàng. — Ibu dan anak laki-laki itu sangat mirip."
   },
   {
    "id": "1524",
    "h": "男士",
    "p": "nánshì",
-   "m": "pria, tuan"
+   "m": "pria, tuan",
+   "ex": "男士们，女士们，晚上好！ Nánshìmen, nǚshìmen, wǎnshang hǎo! — Bapak-bapak, ibu-ibu, selamat malam!"
   },
   {
    "id": "1527",
    "h": "男性",
    "p": "nánxìng",
-   "m": "laki-laki (jenis kelamin)"
+   "m": "laki-laki (jenis kelamin)",
+   "ex": "这份工作男性女性都可以做。 Zhè fèn gōngzuò nánxìng nǚxìng dōu kěyǐ zuò. — Pekerjaan ini bisa dilakukan laki-laki maupun perempuan."
   },
   {
    "id": "1539",
    "h": "女性",
    "p": "nǚxìng",
-   "m": "perempuan (jenis kelamin)"
+   "m": "perempuan (jenis kelamin)",
+   "ex": "这家公司女性员工比较多。 Zhè jiā gōngsī nǚxìng yuángōng bǐjiào duō. — Perusahaan ini punya cukup banyak karyawan perempuan."
   },
   {
    "id": "1584",
    "h": "亲戚",
    "p": "qīnqi",
-   "m": "kerabat, saudara"
+   "m": "kerabat, saudara",
+   "ex": "过年的时候要去看亲戚。 Guònián de shíhou yào qù kàn qīnqi. — Waktu Imlek harus mengunjungi kerabat."
   },
   {
    "id": "1587",
    "h": "青年",
    "p": "qīngnián",
-   "m": "pemuda, kaum muda"
+   "m": "pemuda, kaum muda",
+   "ex": "青年人应该多读书。 Qīngniánrén yīnggāi duō dú shū. — Anak muda sebaiknya banyak membaca."
   },
   {
    "id": "1638",
    "h": "少年",
    "p": "shàonián",
-   "m": "remaja"
+   "m": "remaja",
+   "ex": "他是一个热爱运动的少年。 Tā shì yí ge rè’ài yùndòng de shàonián. — Dia remaja yang sangat suka olahraga."
   },
   {
    "id": "1653",
    "h": "师傅",
    "p": "shīfu",
-   "m": "tukang, ahli; sebutan untuk sopir atau tukang"
+   "m": "tukang, ahli; sebutan untuk sopir atau tukang",
+   "ex": "师傅，去火车站。 Shīfu, qù huǒchēzhàn. — Pak, ke stasiun kereta."
   },
   {
    "id": "1711",
    "h": "孙女",
    "p": "sūnnǚ",
-   "m": "cucu perempuan"
+   "m": "cucu perempuan",
+   "ex": "奶奶很疼爱她的孙女。 Nǎinai hěn téng’ài tā de sūnnǚ. — Nenek sangat menyayangi cucu perempuannya."
   },
   {
    "id": "1712",
    "h": "孙子",
    "p": "sūnzi",
-   "m": "cucu laki-laki"
+   "m": "cucu laki-laki",
+   "ex": "爷爷带孙子去公园玩。 Yéye dài sūnzi qù gōngyuán wán. — Kakek mengajak cucunya main ke taman."
   },
   {
    "id": "1813",
    "h": "小伙子",
    "p": "xiǎohuǒzi",
-   "m": "pemuda, cowok"
+   "m": "pemuda, cowok",
+   "ex": "那个小伙子很帅。 Nàge xiǎohuǒzi hěn shuài. — Pemuda itu ganteng."
   },
   {
    "id": "1829",
    "h": "性别",
    "p": "xìngbié",
-   "m": "jenis kelamin"
+   "m": "jenis kelamin",
+   "ex": "请填写姓名和性别。 Qǐng tiánxiě xìngmíng hé xìngbié. — Silakan isi nama dan jenis kelamin."
   },
   {
    "id": "1832",
    "h": "兄弟",
    "p": "xiōngdì",
-   "m": "saudara laki-laki"
+   "m": "saudara laki-laki",
+   "ex": "他们兄弟俩都很高。 Tāmen xiōngdì liǎ dōu hěn gāo. — Kedua saudara laki-laki itu tinggi."
   },
   {
    "id": "1890",
    "h": "友情",
    "p": "yǒuqíng",
-   "m": "persahabatan"
+   "m": "persahabatan",
+   "ex": "我很珍惜我们的友情。 Wǒ hěn zhēnxī wǒmen de yǒuqíng. — Aku sangat menghargai persahabatan kita."
   },
   {
    "id": "1893",
    "h": "友谊",
    "p": "yǒuyì",
-   "m": "persahabatan"
+   "m": "persahabatan",
+   "ex": "祝我们的友谊长存！ Zhù wǒmen de yǒuyì chángcún! — Semoga persahabatan kita abadi!"
   },
   {
    "id": "1907",
    "h": "约会",
    "p": "yuēhuì",
-   "m": "berkencan; janji temu, kencan"
+   "m": "berkencan; janji temu, kencan",
+   "ex": "他今天晚上有约会。 Tā jīntiān wǎnshang yǒu yuēhuì. — Dia ada kencan malam ini."
   }
  ]
 }

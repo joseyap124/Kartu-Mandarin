@@ -2,247 +2,287 @@
  "id": "hsk4-22",
  "title": "HSK 4 · Bab 22: Kata Kerja & Tindakan (2/3)",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1336",
    "h": "加快",
    "p": "jiākuài",
-   "m": "mempercepat"
+   "m": "mempercepat",
+   "ex": "我们得加快速度了。 Wǒmen děi jiākuài sùdù le. — Kita harus mempercepat langkah."
   },
   {
    "id": "1337",
    "h": "加强",
    "p": "jiāqiáng",
-   "m": "memperkuat"
+   "m": "memperkuat",
+   "ex": "我们要加强锻炼。 Wǒmen yào jiāqiáng duànliàn. — Kita harus lebih giat berolahraga."
   },
   {
    "id": "1338",
    "h": "加入",
    "p": "jiārù",
-   "m": "bergabung"
+   "m": "bergabung",
+   "ex": "欢迎你加入我们。 Huānyíng nǐ jiārù wǒmen. — Selamat bergabung dengan kami."
   },
   {
    "id": "1349",
    "h": "减",
    "p": "jiǎn",
-   "m": "mengurangi, mengurangkan"
+   "m": "mengurangi, mengurangkan",
+   "ex": "我想减几公斤。 Wǒ xiǎng jiǎn jǐ gōngjīn. — Aku ingin menurunkan beberapa kilo."
   },
   {
    "id": "1350",
    "h": "减轻",
    "p": "jiǎnqīng",
-   "m": "meringankan"
+   "m": "meringankan",
+   "ex": "运动可以减轻压力。 Yùndòng kěyǐ jiǎnqīng yālì. — Olahraga bisa meringankan stres."
   },
   {
    "id": "1351",
    "h": "减少",
    "p": "jiǎnshǎo",
-   "m": "mengurangi"
+   "m": "mengurangi",
+   "ex": "我们应该减少用塑料袋。 Wǒmen yīnggāi jiǎnshǎo yòng sùliàodài. — Kita sebaiknya mengurangi pemakaian kantong plastik."
   },
   {
    "id": "1362",
    "h": "降",
    "p": "jiàng",
-   "m": "turun, menurunkan"
+   "m": "turun, menurunkan",
+   "ex": "明天气温要降了。 Míngtiān qìwēn yào jiàng le. — Besok suhu akan turun."
   },
   {
    "id": "1363",
    "h": "降低",
    "p": "jiàngdī",
-   "m": "menurunkan"
+   "m": "menurunkan",
+   "ex": "我们要降低成本。 Wǒmen yào jiàngdī chéngběn. — Kita harus menurunkan biaya."
   },
   {
    "id": "1367",
    "h": "交",
    "p": "jiāo",
-   "m": "menyerahkan, membayar; berteman"
+   "m": "menyerahkan, membayar; berteman",
+   "ex": "请明天交作业。 Qǐng míngtiān jiāo zuòyè. — Tolong kumpulkan PR besok."
   },
   {
    "id": "1380",
    "h": "接受",
    "p": "jiēshòu",
-   "m": "menerima"
+   "m": "menerima",
+   "ex": "我接受你的建议。 Wǒ jiēshòu nǐ de jiànyì. — Aku menerima saranmu."
   },
   {
    "id": "1381",
    "h": "接着",
    "p": "jiēzhe",
-   "m": "melanjutkan; lalu, kemudian"
+   "m": "melanjutkan; lalu, kemudian",
+   "ex": "他说完，接着又唱了一首歌。 Tā shuō wán, jiēzhe yòu chàngle yì shǒu gē. — Selesai bicara, dia lalu menyanyikan sebuah lagu lagi."
   },
   {
    "id": "1392",
    "h": "进入",
    "p": "jìnrù",
-   "m": "memasuki"
+   "m": "memasuki",
+   "ex": "请出示车票进入车站。 Qǐng chūshì chēpiào jìnrù chēzhàn. — Silakan tunjukkan tiket untuk memasuki stasiun."
   },
   {
    "id": "1393",
    "h": "进行",
    "p": "jìnxíng",
-   "m": "melakukan, mengadakan"
+   "m": "melakukan, mengadakan",
+   "ex": "会议正在进行。 Huìyì zhèngzài jìnxíng. — Rapat sedang berlangsung."
   },
   {
    "id": "1395",
    "h": "精彩",
    "p": "jīngcǎi",
-   "m": "menarik, hebat, seru"
+   "m": "menarik, hebat, seru",
+   "ex": "昨天的比赛非常精彩。 Zuótiān de bǐsài fēicháng jīngcǎi. — Pertandingan kemarin sangat seru."
   },
   {
    "id": "1398",
    "h": "经历",
    "p": "jīnglì",
-   "m": "mengalami; pengalaman"
+   "m": "mengalami; pengalaman",
+   "ex": "他经历了很多困难。 Tā jīnglìle hěn duō kùnnan. — Dia mengalami banyak kesulitan."
   },
   {
    "id": "1409",
    "h": "举",
    "p": "jǔ",
-   "m": "mengangkat"
+   "m": "mengangkat",
+   "ex": "知道答案的同学请举手。 Zhīdào dá’àn de tóngxué qǐng jǔ shǒu. — Yang tahu jawabannya silakan angkat tangan."
   },
   {
    "id": "1410",
    "h": "举办",
    "p": "jǔbàn",
-   "m": "menyelenggarakan"
+   "m": "menyelenggarakan",
+   "ex": "学校每年都举办运动会。 Xuéxiào měi nián dōu jǔbàn yùndònghuì. — Sekolah menyelenggarakan pekan olahraga setiap tahun."
   },
   {
    "id": "1412",
    "h": "举行",
    "p": "jǔxíng",
-   "m": "mengadakan"
+   "m": "mengadakan",
+   "ex": "婚礼在下个月举行。 Hūnlǐ zài xià ge yuè jǔxíng. — Pernikahannya diadakan bulan depan."
   },
   {
    "id": "1413",
    "h": "聚",
    "p": "jù",
-   "m": "berkumpul"
+   "m": "berkumpul",
+   "ex": "我们好久没聚了。 Wǒmen hǎojiǔ méi jù le. — Kita sudah lama tidak berkumpul."
   },
   {
    "id": "1417",
    "h": "距离",
    "p": "jùlí",
-   "m": "berjarak; jarak"
+   "m": "berjarak; jarak",
+   "ex": "我家距离学校只有五百米。 Wǒ jiā jùlí xuéxiào zhǐ yǒu wǔbǎi mǐ. — Rumahku hanya berjarak lima ratus meter dari sekolah."
   },
   {
    "id": "1447",
    "h": "拉",
    "p": "lā",
-   "m": "menarik"
+   "m": "menarik",
+   "ex": "请拉开门。 Qǐng lā kāi mén. — Tolong tarik pintunya."
   },
   {
    "id": "1450",
    "h": "来不及",
    "p": "láibují",
-   "m": "tidak sempat"
+   "m": "tidak sempat",
+   "ex": "太晚了，来不及了。 Tài wǎn le, láibují le. — Sudah terlambat, tidak sempat lagi."
   },
   {
    "id": "1451",
    "h": "来得及",
    "p": "láidejí",
-   "m": "masih sempat"
+   "m": "masih sempat",
+   "ex": "别着急，还来得及。 Bié zháojí, hái láidejí. — Jangan cemas, masih sempat."
   },
   {
    "id": "1472",
    "h": "量",
    "p": "liáng",
-   "m": "mengukur"
+   "m": "mengukur",
+   "ex": "护士给我量了体温。 Hùshi gěi wǒ liángle tǐwēn. — Perawat mengukur suhu badanku."
   },
   {
    "id": "1482",
    "h": "留",
    "p": "liú",
-   "m": "tinggal, meninggalkan, menyisakan"
+   "m": "tinggal, meninggalkan, menyisakan",
+   "ex": "他留在北京工作了。 Tā liú zài Běijīng gōngzuò le. — Dia tetap tinggal di Beijing untuk bekerja."
   },
   {
    "id": "1485",
    "h": "留下",
    "p": "liúxia",
-   "m": "meninggalkan, menyisakan"
+   "m": "meninggalkan, menyisakan",
+   "ex": "请留下你的电话号码。 Qǐng liúxia nǐ de diànhuà hàomǎ. — Silakan tinggalkan nomor teleponmu."
   },
   {
    "id": "1493",
    "h": "落",
    "p": "luò",
-   "m": "jatuh, turun"
+   "m": "jatuh, turun",
+   "ex": "秋天，树叶都落了。 Qiūtiān, shùyè dōu luò le. — Di musim gugur, daun-daun berguguran."
   },
   {
    "id": "1538",
    "h": "弄",
    "p": "nòng",
-   "m": "melakukan, mengerjakan, membuat"
+   "m": "melakukan, mengerjakan, membuat",
+   "ex": "你把我的电脑弄坏了。 Nǐ bǎ wǒ de diànnǎo nòng huài le. — Kamu membuat komputerku rusak."
   },
   {
    "id": "1543",
    "h": "排",
    "p": "pái",
-   "m": "berbaris, menyusun; baris; (kata satuan untuk deretan)"
+   "m": "berbaris, menyusun; baris; (kata satuan untuk deretan)",
+   "ex": "我坐在第一排。 Wǒ zuò zài dì yī pái. — Aku duduk di baris pertama."
   },
   {
    "id": "1545",
    "h": "排队",
    "p": "páiduì",
-   "m": "antre"
+   "m": "antre",
+   "ex": "请大家排队上车。 Qǐng dàjiā páiduì shàng chē. — Silakan semua antre naik bus."
   },
   {
    "id": "1549",
    "h": "陪",
    "p": "péi",
-   "m": "menemani"
+   "m": "menemani",
+   "ex": "我陪你去医院吧。 Wǒ péi nǐ qù yīyuàn ba. — Aku temani kamu ke rumah sakit."
   },
   {
    "id": "1569",
    "h": "起到",
    "p": "qǐdào",
-   "m": "berperan, menimbulkan (efek)"
+   "m": "berperan, menimbulkan (efek)",
+   "ex": "运动对健康能起到很好的作用。 Yùndòng duì jiànkāng néng qǐdào hěn hǎo de zuòyòng. — Olahraga berperan baik bagi kesehatan."
   },
   {
    "id": "1580",
    "h": "敲",
    "p": "qiāo",
-   "m": "mengetuk"
+   "m": "mengetuk",
+   "ex": "有人在敲门。 Yǒu rén zài qiāo mén. — Ada yang mengetuk pintu."
   },
   {
    "id": "1595",
    "h": "取",
    "p": "qǔ",
-   "m": "mengambil"
+   "m": "mengambil",
+   "ex": "请到前台取钥匙。 Qǐng dào qiántái qǔ yàoshi. — Silakan ambil kunci di resepsionis."
   },
   {
    "id": "1596",
    "h": "取得",
    "p": "qǔdé",
-   "m": "memperoleh, meraih"
+   "m": "memperoleh, meraih",
+   "ex": "他取得了很好的成绩。 Tā qǔdéle hěn hǎo de chéngjì. — Dia meraih prestasi yang sangat baik."
   },
   {
    "id": "1597",
    "h": "取消",
    "p": "qǔxiāo",
-   "m": "membatalkan"
+   "m": "membatalkan",
+   "ex": "因为下雨，比赛取消了。 Yīnwèi xià yǔ, bǐsài qǔxiāo le. — Karena hujan, pertandingannya dibatalkan."
   },
   {
    "id": "1603",
    "h": "缺",
    "p": "quē",
-   "m": "kurang, kekurangan"
+   "m": "kurang, kekurangan",
+   "ex": "这本书缺了一页。 Zhè běn shū quēle yí yè. — Buku ini kurang satu halaman."
   },
   {
    "id": "1605",
    "h": "缺少",
    "p": "quēshǎo",
-   "m": "kekurangan, kurang"
+   "m": "kekurangan, kurang",
+   "ex": "这个地方缺少水。 Zhège dìfang quēshǎo shuǐ. — Tempat ini kekurangan air."
   },
   {
    "id": "1615",
    "h": "扔",
    "p": "rēng",
-   "m": "membuang, melempar"
+   "m": "membuang, melempar",
+   "ex": "请把垃圾扔到垃圾桶里。 Qǐng bǎ lājī rēng dào lājītǒng li. — Tolong buang sampah ke tempat sampah."
   },
   {
    "id": "1622",
    "h": "入",
    "p": "rù",
-   "m": "masuk"
+   "m": "masuk",
+   "ex": "请从这个门入场。 Qǐng cóng zhège mén rùchǎng. — Silakan masuk lewat pintu ini."
   }
  ]
 }

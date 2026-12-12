@@ -2,265 +2,308 @@
  "id": "hsk4-16",
  "title": "HSK 4 · Bab 16: Hobi, Olahraga & Seni",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1063",
    "h": "参赛",
    "p": "cānsài",
-   "m": "ikut pertandingan"
+   "m": "ikut pertandingan",
+   "ex": "这次比赛有一百人参赛。 Zhè cì bǐsài yǒu yìbǎi rén cānsài. — Lomba kali ini diikuti seratus orang."
   },
   {
    "id": "1127",
    "h": "大赛",
    "p": "dàsài",
-   "m": "kompetisi besar"
+   "m": "kompetisi besar",
+   "ex": "他参加了全国汉语大赛。 Tā cānjiāle quánguó Hànyǔ dàsài. — Dia ikut kompetisi bahasa Mandarin tingkat nasional."
   },
   {
    "id": "1160",
    "h": "电视剧",
    "p": "diànshìjù",
-   "m": "sinetron, drama TV"
+   "m": "sinetron, drama TV",
+   "ex": "我妈妈喜欢看电视剧。 Wǒ māma xǐhuan kàn diànshìjù. — Ibuku suka menonton drama TV."
   },
   {
    "id": "1173",
    "h": "队",
    "p": "duì",
-   "m": "tim, regu"
+   "m": "tim, regu",
+   "ex": "我们队赢了。 Wǒmen duì yíng le. — Tim kami menang."
   },
   {
    "id": "1178",
    "h": "队长",
    "p": "duìzhǎng",
-   "m": "kapten tim"
+   "m": "kapten tim",
+   "ex": "他是足球队的队长。 Tā shì zúqiúduì de duìzhǎng. — Dia kapten tim sepak bola."
   },
   {
    "id": "1235",
    "h": "钢琴",
    "p": "gāngqín",
-   "m": "piano"
+   "m": "piano",
+   "ex": "她弹钢琴弹得很好。 Tā tán gāngqín tán de hěn hǎo. — Dia pandai bermain piano."
   },
   {
    "id": "1242",
    "h": "歌声",
    "p": "gēshēng",
-   "m": "suara nyanyian"
+   "m": "suara nyanyian",
+   "ex": "远处传来了歌声。 Yuǎnchù chuánláile gēshēng. — Dari kejauhan terdengar suara nyanyian."
   },
   {
    "id": "1243",
    "h": "歌手",
    "p": "gēshǒu",
-   "m": "penyanyi"
+   "m": "penyanyi",
+   "ex": "她是一位很有名的歌手。 Tā shì yí wèi hěn yǒumíng de gēshǒu. — Dia penyanyi yang sangat terkenal."
   },
   {
    "id": "1251",
    "h": "功夫",
    "p": "gōngfu",
-   "m": "kungfu; waktu, upaya"
+   "m": "kungfu; waktu, upaya",
+   "ex": "他的中国功夫很厉害。 Tā de Zhōngguó gōngfu hěn lìhai. — Kungfu Tiongkoknya hebat sekali."
   },
   {
    "id": "1270",
    "h": "观看",
    "p": "guānkàn",
-   "m": "menonton"
+   "m": "menonton",
+   "ex": "很多人在观看比赛。 Hěn duō rén zài guānkàn bǐsài. — Banyak orang menonton pertandingan."
   },
   {
    "id": "1271",
    "h": "观众",
    "p": "guānzhòng",
-   "m": "penonton"
+   "m": "penonton",
+   "ex": "观众都站起来鼓掌。 Guānzhòng dōu zhàn qǐlai gǔzhǎng. — Semua penonton berdiri dan bertepuk tangan."
   },
   {
    "id": "1302",
    "h": "话剧",
    "p": "huàjù",
-   "m": "drama panggung"
+   "m": "drama panggung",
+   "ex": "我们晚上去看话剧吧。 Wǒmen wǎnshang qù kàn huàjù ba. — Malam ini ayo kita nonton drama panggung."
   },
   {
    "id": "1317",
    "h": "获奖",
    "p": "huòjiǎng",
-   "m": "mendapat penghargaan"
+   "m": "mendapat penghargaan",
+   "ex": "这部电影获奖了。 Zhè bù diànyǐng huòjiǎng le. — Film ini mendapat penghargaan."
   },
   {
    "id": "1353",
    "h": "健身房",
    "p": "jiànshēnfáng",
-   "m": "pusat kebugaran, gym"
+   "m": "pusat kebugaran, gym",
+   "ex": "我家附近有一个健身房。 Wǒ jiā fùjìn yǒu yí ge jiànshēnfáng. — Dekat rumahku ada gym."
   },
   {
    "id": "1359",
    "h": "奖",
    "p": "jiǎng",
-   "m": "hadiah, penghargaan"
+   "m": "hadiah, penghargaan",
+   "ex": "他得了一等奖。 Tā déle yī děng jiǎng. — Dia mendapat hadiah pertama."
   },
   {
    "id": "1373",
    "h": "教练",
    "p": "jiàoliàn",
-   "m": "pelatih"
+   "m": "pelatih",
+   "ex": "教练让我们每天跑五公里。 Jiàoliàn ràng wǒmen měi tiān pǎo wǔ gōnglǐ. — Pelatih menyuruh kami lari lima kilometer setiap hari."
   },
   {
    "id": "1397",
    "h": "京剧",
    "p": "jīngjù",
-   "m": "opera Beijing"
+   "m": "opera Beijing",
+   "ex": "爷爷很喜欢听京剧。 Yéye hěn xǐhuan tīng jīngjù. — Kakek sangat suka mendengarkan opera Beijing."
   },
   {
    "id": "1415",
    "h": "聚会",
    "p": "jùhuì",
-   "m": "berkumpul; pesta, kumpul-kumpul"
+   "m": "berkumpul; pesta, kumpul-kumpul",
+   "ex": "周末我们有个同学聚会。 Zhōumò wǒmen yǒu ge tóngxué jùhuì. — Akhir pekan kami ada reuni teman sekelas."
   },
   {
    "id": "1418",
    "h": "剧院",
    "p": "jùyuàn",
-   "m": "teater, gedung pertunjukan"
+   "m": "teater, gedung pertunjukan",
+   "ex": "剧院里坐满了观众。 Jùyuàn li zuò mǎnle guānzhòng. — Gedung teater penuh penonton."
   },
   {
    "id": "1542",
    "h": "拍",
    "p": "pāi",
-   "m": "menepuk; memotret"
+   "m": "menepuk; memotret",
+   "ex": "他拍了拍我的肩膀。 Tā pāile pāi wǒ de jiānbǎng. — Dia menepuk-nepuk bahuku."
   },
   {
    "id": "1546",
    "h": "排球",
    "p": "páiqiú",
-   "m": "bola voli"
+   "m": "bola voli",
+   "ex": "她是学校排球队的。 Tā shì xuéxiào páiqiúduì de. — Dia anggota tim voli sekolah."
   },
   {
    "id": "1556",
    "h": "乒乓球",
    "p": "pīngpāngqiú",
-   "m": "tenis meja, pingpong"
+   "m": "tenis meja, pingpong",
+   "ex": "我们去打乒乓球吧。 Wǒmen qù dǎ pīngpāngqiú ba. — Ayo kita main pingpong."
   },
   {
    "id": "1585",
    "h": "琴",
    "p": "qín",
-   "m": "alat musik (gesek/petik), piano"
+   "m": "alat musik (gesek/petik), piano",
+   "ex": "她会弹琴。 Tā huì tán qín. — Dia bisa main piano."
   },
   {
    "id": "1590",
    "h": "庆祝",
    "p": "qìngzhù",
-   "m": "merayakan"
+   "m": "merayakan",
+   "ex": "我们一起庆祝你的生日吧。 Wǒmen yìqǐ qìngzhù nǐ de shēngrì ba. — Ayo kita rayakan ulang tahunmu bersama."
   },
   {
    "id": "1591",
    "h": "球队",
    "p": "qiúduì",
-   "m": "tim bola"
+   "m": "tim bola",
+   "ex": "我们的球队赢了。 Wǒmen de qiúduì yíng le. — Tim kita menang."
   },
   {
    "id": "1592",
    "h": "球迷",
    "p": "qiúmí",
-   "m": "penggemar bola"
+   "m": "penggemar bola",
+   "ex": "他是一个足球迷。 Tā shì yí ge zúqiúmí. — Dia penggemar sepak bola."
   },
   {
    "id": "1626",
    "h": "散步",
    "p": "sànbù",
-   "m": "berjalan-jalan"
+   "m": "berjalan-jalan",
+   "ex": "吃完晚饭我们去散步吧。 Chī wán wǎnfàn wǒmen qù sànbù ba. — Habis makan malam ayo kita jalan-jalan."
   },
   {
    "id": "1687",
    "h": "输",
    "p": "shū",
-   "m": "kalah"
+   "m": "kalah",
+   "ex": "我们队输了。 Wǒmen duì shū le. — Tim kami kalah."
   },
   {
    "id": "1718",
    "h": "弹",
    "p": "tán",
-   "m": "memetik (alat musik), memainkan"
+   "m": "memetik (alat musik), memainkan",
+   "ex": "他会弹吉他。 Tā huì tán jítā. — Dia bisa main gitar."
   },
   {
    "id": "1738",
    "h": "听众",
    "p": "tīngzhòng",
-   "m": "pendengar"
+   "m": "pendengar",
+   "ex": "各位听众，大家好！ Gèwèi tīngzhòng, dàjiā hǎo! — Para pendengar, halo semuanya!"
   },
   {
    "id": "1753",
    "h": "图片",
    "p": "túpiàn",
-   "m": "gambar, foto"
+   "m": "gambar, foto",
+   "ex": "网上有很多漂亮的图片。 Wǎngshang yǒu hěn duō piàoliang de túpiàn. — Di internet banyak gambar bagus."
   },
   {
    "id": "1814",
    "h": "小说",
    "p": "xiǎoshuō",
-   "m": "novel"
+   "m": "novel",
+   "ex": "我在看一本中文小说。 Wǒ zài kàn yì běn Zhōngwén xiǎoshuō. — Aku sedang membaca novel berbahasa Mandarin."
   },
   {
    "id": "1849",
    "h": "演",
    "p": "yǎn",
-   "m": "berakting, memerankan"
+   "m": "berakting, memerankan",
+   "ex": "她在电影里演一个老师。 Tā zài diànyǐng li yǎn yí ge lǎoshī. — Dia memerankan seorang guru di film itu."
   },
   {
    "id": "1850",
    "h": "演唱",
    "p": "yǎnchàng",
-   "m": "menyanyi (di panggung)"
+   "m": "menyanyi (di panggung)",
+   "ex": "她在晚会上演唱了一首歌。 Tā zài wǎnhuì shang yǎnchàngle yì shǒu gē. — Dia menyanyikan sebuah lagu di acara malam."
   },
   {
    "id": "1851",
    "h": "演出",
    "p": "yǎnchū",
-   "m": "tampil, pentas"
+   "m": "tampil, pentas",
+   "ex": "今天晚上有京剧演出。 Jīntiān wǎnshang yǒu jīngjù yǎnchū. — Malam ini ada pertunjukan opera Beijing."
   },
   {
    "id": "1854",
    "h": "演员",
    "p": "yǎnyuán",
-   "m": "aktor, aktris"
+   "m": "aktor, aktris",
+   "ex": "她是一位有名的演员。 Tā shì yí wèi yǒumíng de yǎnyuán. — Dia aktris terkenal."
   },
   {
    "id": "1870",
    "h": "艺术",
    "p": "yìshù",
-   "m": "seni"
+   "m": "seni",
+   "ex": "他对中国艺术很感兴趣。 Tā duì Zhōngguó yìshù hěn gǎn xìngqù. — Dia sangat tertarik pada seni Tiongkok."
   },
   {
    "id": "1874",
    "h": "赢",
    "p": "yíng",
-   "m": "menang"
+   "m": "menang",
+   "ex": "我们赢了！ Wǒmen yíng le! — Kita menang!"
   },
   {
    "id": "1875",
    "h": "赢得",
    "p": "yíngdé",
-   "m": "memenangkan, meraih"
+   "m": "memenangkan, meraih",
+   "ex": "他赢得了比赛。 Tā yíngdéle bǐsài. — Dia memenangkan pertandingan."
   },
   {
    "id": "1887",
    "h": "游玩",
    "p": "yóuwán",
-   "m": "bermain, bertamasya"
+   "m": "bermain, bertamasya",
+   "ex": "周末我们去公园游玩。 Zhōumò wǒmen qù gōngyuán yóuwán. — Akhir pekan kami bertamasya ke taman."
   },
   {
    "id": "1993",
    "h": "作家",
    "p": "zuòjiā",
-   "m": "penulis, pengarang"
+   "m": "penulis, pengarang",
+   "ex": "鲁迅是中国有名的作家。 Lǔ Xùn shì Zhōngguó yǒumíng de zuòjiā. — Lu Xun adalah penulis terkenal Tiongkok."
   },
   {
    "id": "1995",
    "h": "作品",
    "p": "zuòpǐn",
-   "m": "karya"
+   "m": "karya",
+   "ex": "这是他最有名的作品。 Zhè shì tā zuì yǒumíng de zuòpǐn. — Ini karyanya yang paling terkenal."
   },
   {
    "id": "2000",
    "h": "作者",
    "p": "zuòzhě",
-   "m": "penulis, pengarang"
+   "m": "penulis, pengarang",
+   "ex": "这本书的作者是谁？ Zhè běn shū de zuòzhě shì shéi? — Siapa penulis buku ini?"
   }
  ]
 }

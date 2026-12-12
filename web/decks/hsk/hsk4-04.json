@@ -2,253 +2,294 @@
  "id": "hsk4-04",
  "title": "HSK 4 · Bab 4: Makanan & Minuman",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1009",
    "h": "白酒",
    "p": "báijiǔ",
-   "m": "baijiu, arak putih"
+   "m": "baijiu, arak putih",
+   "ex": "中国人过年喜欢喝白酒。 Zhōngguó rén guònián xǐhuan hē báijiǔ. — Orang Tiongkok suka minum baijiu waktu Imlek."
   },
   {
    "id": "1038",
    "h": "饼干",
    "p": "bǐnggān",
-   "m": "biskuit"
+   "m": "biskuit",
+   "ex": "我饿了，吃块饼干吧。 Wǒ è le, chī kuài bǐnggān ba. — Aku lapar, makan biskuit saja."
   },
   {
    "id": "1064",
    "h": "餐厅",
    "p": "cāntīng",
-   "m": "restoran, ruang makan"
+   "m": "restoran, ruang makan",
+   "ex": "我们在学校餐厅吃午饭。 Wǒmen zài xuéxiào cāntīng chī wǔfàn. — Kami makan siang di kantin sekolah."
   },
   {
    "id": "1068",
    "h": "茶叶",
    "p": "cháyè",
-   "m": "daun teh"
+   "m": "daun teh",
+   "ex": "这是今年的新茶叶。 Zhè shì jīnnián de xīn cháyè. — Ini daun teh baru tahun ini."
   },
   {
    "id": "1093",
    "h": "厨房",
    "p": "chúfáng",
-   "m": "dapur"
+   "m": "dapur",
+   "ex": "妈妈在厨房做饭。 Māma zài chúfáng zuò fàn. — Ibu memasak di dapur."
   },
   {
    "id": "1094",
    "h": "厨师",
    "p": "chúshī",
-   "m": "koki, juru masak"
+   "m": "koki, juru masak",
+   "ex": "他是这家饭店的厨师。 Tā shì zhè jiā fàndiàn de chúshī. — Dia koki di restoran ini."
   },
   {
    "id": "1221",
    "h": "干杯",
    "p": "gānbēi",
-   "m": "bersulang"
+   "m": "bersulang",
+   "ex": "为我们的成功干杯！ Wèi wǒmen de chénggōng gānbēi! — Bersulang untuk kesuksesan kita!"
   },
   {
    "id": "1281",
    "h": "果汁",
    "p": "guǒzhī",
-   "m": "jus buah"
+   "m": "jus buah",
+   "ex": "我要一杯苹果汁。 Wǒ yào yì bēi píngguǒzhī. — Saya mau segelas jus apel."
   },
   {
    "id": "1414",
    "h": "聚餐",
    "p": "jùcān",
-   "m": "makan bersama"
+   "m": "makan bersama",
+   "ex": "今天晚上公司聚餐。 Jīntiān wǎnshang gōngsī jùcān. — Malam ini kantor makan bersama."
   },
   {
    "id": "1421",
    "h": "烤",
    "p": "kǎo",
-   "m": "memanggang"
+   "m": "memanggang",
+   "ex": "我们晚上烤肉吧。 Wǒmen wǎnshang kǎo ròu ba. — Malam ini ayo kita bakar daging."
   },
   {
    "id": "1442",
    "h": "快餐",
    "p": "kuàicān",
-   "m": "makanan cepat saji"
+   "m": "makanan cepat saji",
+   "ex": "快餐虽然方便，但是不健康。 Kuàicān suīrán fāngbiàn, dànshì bú jiànkāng. — Makanan cepat saji memang praktis, tapi tidak sehat."
   },
   {
    "id": "1449",
    "h": "辣",
    "p": "là",
-   "m": "pedas"
+   "m": "pedas",
+   "ex": "你能吃辣的吗？ Nǐ néng chī là de ma? — Kamu bisa makan pedas?"
   },
   {
    "id": "1479",
    "h": "零食",
    "p": "língshí",
-   "m": "camilan"
+   "m": "camilan",
+   "ex": "少吃零食，多吃水果。 Shǎo chī língshí, duō chī shuǐguǒ. — Kurangi camilan, perbanyak buah."
   },
   {
    "id": "1495",
    "h": "馒头",
    "p": "mántou",
-   "m": "mantou, roti kukus"
+   "m": "mantou, roti kukus",
+   "ex": "北方人早饭常吃馒头。 Běifāng rén zǎofàn cháng chī mántou. — Orang utara sering sarapan mantou."
   },
   {
    "id": "1504",
    "h": "美食",
    "p": "měishí",
-   "m": "kuliner, makanan lezat"
+   "m": "kuliner, makanan lezat",
+   "ex": "我来中国是为了吃美食。 Wǒ lái Zhōngguó shì wèile chī měishí. — Aku datang ke Tiongkok demi kulinernya."
   },
   {
    "id": "1559",
    "h": "葡萄",
    "p": "pútao",
-   "m": "anggur (buah)"
+   "m": "anggur (buah)",
+   "ex": "这些葡萄很甜。 Zhèxiē pútao hěn tián. — Anggur ini manis."
   },
   {
    "id": "1560",
    "h": "葡萄酒",
    "p": "pútaojiǔ",
-   "m": "anggur (minuman)"
+   "m": "anggur (minuman)",
+   "ex": "他送了我一瓶葡萄酒。 Tā sòngle wǒ yì píng pútaojiǔ. — Dia memberiku sebotol anggur."
   },
   {
    "id": "1572",
    "h": "汽水",
    "p": "qìshuǐ",
-   "m": "minuman bersoda"
+   "m": "minuman bersoda",
+   "ex": "少喝汽水，多喝水。 Shǎo hē qìshuǐ, duō hē shuǐ. — Kurangi minuman bersoda, perbanyak minum air."
   },
   {
    "id": "1583",
    "h": "巧克力",
    "p": "qiǎokèlì",
-   "m": "cokelat"
+   "m": "cokelat",
+   "ex": "我很喜欢吃巧克力。 Wǒ hěn xǐhuan chī qiǎokèlì. — Aku sangat suka makan cokelat."
   },
   {
    "id": "1647",
    "h": "生",
    "p": "shēng",
-   "m": "mentah, belum matang; asing"
+   "m": "mentah, belum matang; asing",
+   "ex": "这块肉还是生的。 Zhè kuài ròu hái shì shēng de. — Daging ini masih mentah."
   },
   {
    "id": "1661",
    "h": "食品",
    "p": "shípǐn",
-   "m": "makanan (produk)"
+   "m": "makanan (produk)",
+   "ex": "要注意食品安全。 Yào zhùyì shípǐn ānquán. — Harus memperhatikan keamanan pangan."
   },
   {
    "id": "1662",
    "h": "食堂",
    "p": "shítáng",
-   "m": "kantin"
+   "m": "kantin",
+   "ex": "我们在学校食堂吃饭。 Wǒmen zài xuéxiào shítáng chī fàn. — Kami makan di kantin sekolah."
   },
   {
    "id": "1663",
    "h": "食物",
    "p": "shíwù",
-   "m": "makanan"
+   "m": "makanan",
+   "ex": "冰箱里还有一些食物。 Bīngxiāng li hái yǒu yìxiē shíwù. — Di kulkas masih ada sedikit makanan."
   },
   {
    "id": "1688",
    "h": "熟",
    "p": "shú/shóu",
-   "m": "matang, masak; akrab"
+   "m": "matang, masak; akrab",
+   "ex": "苹果熟了。 Píngguǒ shú le. — Apelnya sudah matang."
   },
   {
    "id": "1706",
    "h": "酸",
    "p": "suān",
-   "m": "asam"
+   "m": "asam",
+   "ex": "这个苹果有点儿酸。 Zhège píngguǒ yǒudiǎnr suān. — Apel ini agak asam."
   },
   {
    "id": "1707",
    "h": "酸奶",
    "p": "suānnǎi",
-   "m": "yogurt"
+   "m": "yogurt",
+   "ex": "我每天早上喝一杯酸奶。 Wǒ měi tiān zǎoshang hē yì bēi suānnǎi. — Aku minum segelas yogurt setiap pagi."
   },
   {
    "id": "1720",
    "h": "汤",
    "p": "tāng",
-   "m": "sup, kuah"
+   "m": "sup, kuah",
+   "ex": "这碗汤太咸了。 Zhè wǎn tāng tài xián le. — Sup ini terlalu asin."
   },
   {
    "id": "1764",
    "h": "晚餐",
    "p": "wǎncān",
-   "m": "makan malam"
+   "m": "makan malam",
+   "ex": "晚餐准备好了。 Wǎncān zhǔnbèi hǎo le. — Makan malam sudah siap."
   },
   {
    "id": "1772",
    "h": "味",
    "p": "wèi",
-   "m": "rasa, bau"
+   "m": "rasa, bau",
+   "ex": "这个菜有一股奇怪的味儿。 Zhège cài yǒu yì gǔ qíguài de wèir. — Masakan ini baunya aneh."
   },
   {
    "id": "1773",
    "h": "味道",
    "p": "wèidào",
-   "m": "rasa"
+   "m": "rasa",
+   "ex": "这个汤的味道很好。 Zhège tāng de wèidào hěn hǎo. — Rasa sup ini enak."
   },
   {
    "id": "1785",
    "h": "午餐",
    "p": "wǔcān",
-   "m": "makan siang"
+   "m": "makan siang",
+   "ex": "午餐我们吃面条。 Wǔcān wǒmen chī miàntiáo. — Makan siang kita mi."
   },
   {
    "id": "1789",
    "h": "西红柿",
    "p": "xīhóngshì",
-   "m": "tomat"
+   "m": "tomat",
+   "ex": "我喜欢吃西红柿炒鸡蛋。 Wǒ xǐhuan chī xīhóngshì chǎo jīdàn. — Aku suka tumis tomat dengan telur."
   },
   {
    "id": "1794",
    "h": "鲜",
    "p": "xiān",
-   "m": "segar"
+   "m": "segar",
+   "ex": "这里的海鲜很鲜。 Zhèlǐ de hǎixiān hěn xiān. — Makanan laut di sini sangat segar."
   },
   {
    "id": "1796",
    "h": "咸",
    "p": "xián",
-   "m": "asin"
+   "m": "asin",
+   "ex": "这个菜太咸了。 Zhège cài tài xián le. — Masakan ini terlalu asin."
   },
   {
    "id": "1802",
    "h": "香",
    "p": "xiāng",
-   "m": "harum, wangi; enak"
+   "m": "harum, wangi; enak",
+   "ex": "妈妈做的饭真香！ Māma zuò de fàn zhēn xiāng! — Masakan ibu harum sekali!"
   },
   {
    "id": "1812",
    "h": "小吃",
    "p": "xiǎochī",
-   "m": "jajanan"
+   "m": "jajanan",
+   "ex": "这条街上有很多小吃。 Zhè tiáo jiē shang yǒu hěn duō xiǎochī. — Di jalan ini banyak jajanan."
   },
   {
    "id": "1844",
    "h": "盐",
    "p": "yán",
-   "m": "garam"
+   "m": "garam",
+   "ex": "汤里再放点儿盐。 Tāng li zài fàng diǎnr yán. — Tambahkan sedikit garam ke sup."
   },
   {
    "id": "1885",
    "h": "油",
    "p": "yóu",
-   "m": "minyak"
+   "m": "minyak",
+   "ex": "做菜别放太多油。 Zuò cài bié fàng tài duō yóu. — Kalau masak jangan pakai minyak terlalu banyak."
   },
   {
    "id": "1908",
    "h": "月饼",
    "p": "yuèbing",
-   "m": "kue bulan"
+   "m": "kue bulan",
+   "ex": "中秋节要吃月饼。 Zhōngqiū Jié yào chī yuèbing. — Saat Festival Pertengahan Musim Gugur makan kue bulan."
   },
   {
    "id": "1918",
    "h": "早餐",
    "p": "zǎocān",
-   "m": "sarapan"
+   "m": "sarapan",
+   "ex": "酒店的早餐很丰富。 Jiǔdiàn de zǎocān hěn fēngfù. — Sarapan di hotel sangat lengkap."
   },
   {
    "id": "1957",
    "h": "中餐",
    "p": "zhōngcān",
-   "m": "masakan Tiongkok"
+   "m": "masakan Tiongkok",
+   "ex": "你喜欢吃中餐还是西餐？ Nǐ xǐhuan chī zhōngcān háishi xīcān? — Kamu lebih suka masakan Tiongkok atau Barat?"
   }
  ]
 }

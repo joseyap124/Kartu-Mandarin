@@ -2,193 +2,224 @@
  "id": "hsk4-17",
  "title": "HSK 4 · Bab 17: Teknologi & Media",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1041",
    "h": "播放",
    "p": "bōfàng",
-   "m": "memutar, menayangkan"
+   "m": "memutar, menayangkan",
+   "ex": "电视上正在播放新闻。 Diànshì shang zhèngzài bōfàng xīnwén. — Di TV sedang ditayangkan berita."
   },
   {
    "id": "1119",
    "h": "打印",
    "p": "dǎyìn",
-   "m": "mencetak"
+   "m": "mencetak",
+   "ex": "请帮我打印这份材料。 Qǐng bāng wǒ dǎyìn zhè fèn cáiliào. — Tolong cetakkan dokumen ini."
   },
   {
    "id": "1120",
    "h": "打印机",
    "p": "dǎyìnjī",
-   "m": "printer"
+   "m": "printer",
+   "ex": "办公室的打印机坏了。 Bàngōngshì de dǎyìnjī huài le. — Printer di kantor rusak."
   },
   {
    "id": "1172",
    "h": "短信",
    "p": "duǎnxìn",
-   "m": "SMS, pesan singkat"
+   "m": "SMS, pesan singkat",
+   "ex": "我给他发了一条短信。 Wǒ gěi tā fāle yì tiáo duǎnxìn. — Aku mengiriminya sebuah SMS."
   },
   {
    "id": "1186",
    "h": "发送",
    "p": "fāsòng",
-   "m": "mengirim"
+   "m": "mengirim",
+   "ex": "我已经把文件发送给你了。 Wǒ yǐjīng bǎ wénjiàn fāsòng gěi nǐ le. — Aku sudah mengirim dokumennya kepadamu."
   },
   {
    "id": "1275",
    "h": "广播",
    "p": "guǎngbō",
-   "m": "menyiarkan; siaran"
+   "m": "menyiarkan; siaran",
+   "ex": "火车站正在广播。 Huǒchēzhàn zhèngzài guǎngbō. — Stasiun kereta sedang menyiarkan pengumuman."
   },
   {
    "id": "1276",
    "h": "广告",
    "p": "guǎnggào",
-   "m": "iklan"
+   "m": "iklan",
+   "ex": "电视上的广告太多了。 Diànshì shang de guǎnggào tài duō le. — Iklan di TV terlalu banyak."
   },
   {
    "id": "1299",
    "h": "互联网",
    "p": "hùliánwǎng",
-   "m": "internet"
+   "m": "internet",
+   "ex": "互联网改变了我们的生活。 Hùliánwǎng gǎibiànle wǒmen de shēnghuó. — Internet mengubah hidup kita."
   },
   {
    "id": "1307",
    "h": "回复",
    "p": "huífù",
-   "m": "membalas (pesan)"
+   "m": "membalas (pesan)",
+   "ex": "请尽快回复我的邮件。 Qǐng jǐnkuài huífù wǒ de yóujiàn. — Tolong segera balas emailku."
   },
   {
    "id": "1308",
    "h": "回信",
    "p": "huíxìn",
-   "m": "membalas surat; surat balasan"
+   "m": "membalas surat; surat balasan",
+   "ex": "我还没收到他的回信。 Wǒ hái méi shōudào tā de huíxìn. — Aku belum menerima balasan suratnya."
   },
   {
    "id": "1328",
    "h": "寄",
    "p": "jì",
-   "m": "mengirim (lewat pos)"
+   "m": "mengirim (lewat pos)",
+   "ex": "我给奶奶寄了一个包裹。 Wǒ gěi nǎinai jìle yí ge bāoguǒ. — Aku mengirim sebuah paket untuk nenek."
   },
   {
    "id": "1331",
    "h": "技术",
    "p": "jìshù",
-   "m": "teknologi, teknik"
+   "m": "teknologi, teknik",
+   "ex": "这家公司的技术很先进。 Zhè jiā gōngsī de jìshù hěn xiānjìn. — Teknologi perusahaan ini sangat maju."
   },
   {
    "id": "1333",
    "h": "记者",
    "p": "jìzhě",
-   "m": "wartawan"
+   "m": "wartawan",
+   "ex": "记者正在采访他。 Jìzhě zhèngzài cǎifǎng tā. — Wartawan sedang mewawancarainya."
   },
   {
    "id": "1425",
    "h": "科技",
    "p": "kējì",
-   "m": "ilmu pengetahuan dan teknologi"
+   "m": "ilmu pengetahuan dan teknologi",
+   "ex": "科技让生活更方便。 Kējì ràng shēnghuó gèng fāngbiàn. — Teknologi membuat hidup lebih mudah."
   },
   {
    "id": "1426",
    "h": "科学",
    "p": "kēxué",
-   "m": "ilmu pengetahuan, sains; ilmiah"
+   "m": "ilmu pengetahuan, sains; ilmiah",
+   "ex": "我对科学很感兴趣。 Wǒ duì kēxué hěn gǎn xìngqù. — Aku sangat tertarik pada ilmu pengetahuan."
   },
   {
    "id": "1507",
    "h": "密码",
    "p": "mìmǎ",
-   "m": "kata sandi, PIN"
+   "m": "kata sandi, PIN",
+   "ex": "我忘了银行卡的密码。 Wǒ wàngle yínhángkǎ de mìmǎ. — Aku lupa PIN kartu ATM-ku."
   },
   {
    "id": "1627",
    "h": "扫码",
    "p": "sǎomǎ",
-   "m": "memindai kode (QR)"
+   "m": "memindai kode (QR)",
+   "ex": "现在买东西扫码就可以付钱。 Xiànzài mǎi dōngxi sǎomǎ jiù kěyǐ fù qián. — Sekarang belanja cukup pindai kode untuk bayar."
   },
   {
    "id": "1673",
    "h": "视频",
    "p": "shìpín",
-   "m": "video"
+   "m": "video",
+   "ex": "我在网上看了一个视频。 Wǒ zài wǎngshang kànle yí ge shìpín. — Aku menonton sebuah video di internet."
   },
   {
    "id": "1680",
    "h": "收听",
    "p": "shōutīng",
-   "m": "mendengarkan (radio)"
+   "m": "mendengarkan (radio)",
+   "ex": "爷爷每天收听新闻。 Yéye měi tiān shōutīng xīnwén. — Kakek mendengarkan berita di radio setiap hari."
   },
   {
    "id": "1767",
    "h": "网页",
    "p": "wǎngyè",
-   "m": "halaman web"
+   "m": "halaman web",
+   "ex": "这个网页打不开。 Zhège wǎngyè dǎ bu kāi. — Halaman web ini tidak bisa dibuka."
   },
   {
    "id": "1768",
    "h": "网友",
    "p": "wǎngyǒu",
-   "m": "teman di internet, warganet"
+   "m": "teman di internet, warganet",
+   "ex": "我和一个网友见面了。 Wǒ hé yí ge wǎngyǒu jiànmiàn le. — Aku bertemu dengan teman dari internet."
   },
   {
    "id": "1769",
    "h": "网址",
    "p": "wǎngzhǐ",
-   "m": "alamat web"
+   "m": "alamat web",
+   "ex": "请把网址发给我。 Qǐng bǎ wǎngzhǐ fā gěi wǒ. — Tolong kirim alamat webnya kepadaku."
   },
   {
    "id": "1777",
    "h": "文件",
    "p": "wénjiàn",
-   "m": "dokumen, berkas"
+   "m": "dokumen, berkas",
+   "ex": "请把文件发给我。 Qǐng bǎ wénjiàn fā gěi wǒ. — Tolong kirim dokumennya kepadaku."
   },
   {
    "id": "1799",
    "h": "线上",
    "p": "xiànshàng",
-   "m": "daring, online"
+   "m": "daring, online",
+   "ex": "这门课是线上课。 Zhè mén kè shì xiànshàng kè. — Mata kuliah ini kelas daring."
   },
   {
    "id": "1800",
    "h": "线下",
    "p": "xiànxià",
-   "m": "luring, offline"
+   "m": "luring, offline",
+   "ex": "我们下周线下见面吧。 Wǒmen xià zhōu xiànxià jiànmiàn ba. — Minggu depan kita bertemu langsung saja."
   },
   {
    "id": "1811",
    "h": "消息",
    "p": "xiāoxi",
-   "m": "kabar, berita"
+   "m": "kabar, berita",
+   "ex": "我有一个好消息告诉你。 Wǒ yǒu yí ge hǎo xiāoxi gàosu nǐ. — Aku punya kabar baik untukmu."
   },
   {
    "id": "1822",
    "h": "信号",
    "p": "xìnhào",
-   "m": "sinyal"
+   "m": "sinyal",
+   "ex": "山里没有信号。 Shān li méiyǒu xìnhào. — Di gunung tidak ada sinyal."
   },
   {
    "id": "1823",
    "h": "信息",
    "p": "xìnxī",
-   "m": "informasi"
+   "m": "informasi",
+   "ex": "我在网上查到了很多信息。 Wǒ zài wǎngshang chádàole hěn duō xìnxī. — Aku menemukan banyak informasi di internet."
   },
   {
    "id": "1913",
    "h": "杂志",
    "p": "zázhì",
-   "m": "majalah"
+   "m": "majalah",
+   "ex": "我买了一本杂志。 Wǒ mǎile yì běn zázhì. — Aku membeli sebuah majalah."
   },
   {
    "id": "1971",
    "h": "转发",
    "p": "zhuǎnfā",
-   "m": "meneruskan (pesan), membagikan ulang"
+   "m": "meneruskan (pesan), membagikan ulang",
+   "ex": "我把这条消息转发给你。 Wǒ bǎ zhè tiáo xiāoxi zhuǎnfā gěi nǐ. — Kuteruskan pesan ini kepadamu."
   },
   {
    "id": "1978",
    "h": "资料",
    "p": "zīliào",
-   "m": "bahan, data"
+   "m": "bahan, data",
+   "ex": "我在图书馆查资料。 Wǒ zài túshūguǎn chá zīliào. — Aku mencari bahan di perpustakaan."
   }
  ]
 }

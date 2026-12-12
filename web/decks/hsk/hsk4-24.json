@@ -2,235 +2,273 @@
  "id": "hsk4-24",
  "title": "HSK 4 · Bab 24: Kata Sifat & Keadaan (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1013",
    "h": "棒",
    "p": "bàng",
-   "m": "hebat, keren"
+   "m": "hebat, keren",
+   "ex": "你真棒！ Nǐ zhēn bàng! — Kamu hebat sekali!"
   },
   {
    "id": "1032",
    "h": "标准",
    "p": "biāozhǔn",
-   "m": "standar; baku"
+   "m": "standar; baku",
+   "ex": "他的普通话很标准。 Tā de pǔtōnghuà hěn biāozhǔn. — Bahasa Mandarin bakunya sangat standar."
   },
   {
    "id": "1044",
    "h": "不便",
    "p": "búbiàn",
-   "m": "tidak praktis, merepotkan"
+   "m": "tidak praktis, merepotkan",
+   "ex": "没有电梯，生活很不便。 Méiyǒu diàntī, shēnghuó hěn búbiàn. — Tanpa lift, hidup jadi tidak praktis."
   },
   {
    "id": "1079",
    "h": "成功",
    "p": "chénggōng",
-   "m": "berhasil; sukses"
+   "m": "berhasil; sukses",
+   "ex": "祝你成功！ Zhù nǐ chénggōng! — Semoga kamu sukses!"
   },
   {
    "id": "1085",
    "h": "迟",
    "p": "chí",
-   "m": "terlambat, lambat"
+   "m": "terlambat, lambat",
+   "ex": "对不起，我来迟了。 Duìbuqǐ, wǒ lái chí le. — Maaf, aku datang terlambat."
   },
   {
    "id": "1105",
    "h": "粗",
    "p": "cū",
-   "m": "kasar, tebal (garis)"
+   "m": "kasar, tebal (garis)",
+   "ex": "这条线太粗了。 Zhè tiáo xiàn tài cū le. — Garis ini terlalu tebal."
   },
   {
    "id": "1110",
    "h": "错误",
    "p": "cuòwù",
-   "m": "salah; kesalahan"
+   "m": "salah; kesalahan",
+   "ex": "这句话有一个错误。 Zhè jù huà yǒu yí ge cuòwù. — Kalimat ini ada satu kesalahan."
   },
   {
    "id": "1126",
    "h": "大量",
    "p": "dàliàng",
-   "m": "sejumlah besar, banyak"
+   "m": "sejumlah besar, banyak",
+   "ex": "这里有大量的水果。 Zhèlǐ yǒu dàliàng de shuǐguǒ. — Di sini ada banyak sekali buah."
   },
   {
    "id": "1149",
    "h": "低",
    "p": "dī",
-   "m": "rendah; menunduk"
+   "m": "rendah; menunduk",
+   "ex": "他低着头不说话。 Tā dīzhe tóu bù shuōhuà. — Dia menunduk dan diam saja."
   },
   {
    "id": "1182",
    "h": "多样",
    "p": "duōyàng",
-   "m": "beragam"
+   "m": "beragam",
+   "ex": "中国的饮食文化很多样。 Zhōngguó de yǐnshí wénhuà hěn duōyàng. — Budaya kuliner Tiongkok sangat beragam."
   },
   {
    "id": "1204",
    "h": "丰富",
    "p": "fēngfù",
-   "m": "kaya, melimpah"
+   "m": "kaya, melimpah",
+   "ex": "他的经验很丰富。 Tā de jīngyàn hěn fēngfù. — Pengalamannya sangat banyak."
   },
   {
    "id": "1214",
    "h": "复杂",
    "p": "fùzá",
-   "m": "rumit"
+   "m": "rumit",
+   "ex": "这个问题太复杂了。 Zhège wèntí tài fùzá le. — Masalah ini terlalu rumit."
   },
   {
    "id": "1220",
    "h": "干",
    "p": "gān",
-   "m": "kering"
+   "m": "kering",
+   "ex": "衣服已经干了。 Yīfu yǐjīng gān le. — Bajunya sudah kering."
   },
   {
    "id": "1259",
    "h": "共同",
    "p": "gòngtóng",
-   "m": "bersama, bersama-sama"
+   "m": "bersama, bersama-sama",
+   "ex": "这是我们共同的目标。 Zhè shì wǒmen gòngtóng de mùbiāo. — Ini tujuan kita bersama."
   },
   {
    "id": "1274",
    "h": "光",
    "p": "guāng",
-   "m": "cahaya; licin; habis; hanya"
+   "m": "cahaya; licin; habis; hanya",
+   "ex": "我的钱都花光了。 Wǒ de qián dōu huā guāng le. — Uangku sudah habis semua."
   },
   {
    "id": "1296",
    "h": "厚",
    "p": "hòu",
-   "m": "tebal"
+   "m": "tebal",
+   "ex": "这本书很厚。 Zhè běn shū hěn hòu. — Buku ini tebal."
   },
   {
    "id": "1319",
    "h": "基本",
    "p": "jīběn",
-   "m": "dasar; pada dasarnya"
+   "m": "dasar; pada dasarnya",
+   "ex": "这是最基本的问题。 Zhè shì zuì jīběn de wèntí. — Ini pertanyaan paling dasar."
   },
   {
    "id": "1345",
    "h": "假",
    "p": "jiǎ",
-   "m": "palsu"
+   "m": "palsu",
+   "ex": "这张钱是假的。 Zhè zhāng qián shì jiǎ de. — Uang ini palsu."
   },
   {
    "id": "1436",
    "h": "空",
    "p": "kōng",
-   "m": "kosong"
+   "m": "kosong",
+   "ex": "瓶子是空的。 Píngzi shì kōng de. — Botolnya kosong."
   },
   {
    "id": "1441",
    "h": "苦",
    "p": "kǔ",
-   "m": "pahit; susah"
+   "m": "pahit; susah",
+   "ex": "这药太苦了。 Zhè yào tài kǔ le. — Obat ini pahit sekali."
   },
   {
    "id": "1444",
    "h": "快速",
    "p": "kuàisù",
-   "m": "cepat"
+   "m": "cepat",
+   "ex": "这座城市快速发展。 Zhè zuò chéngshì kuàisù fāzhǎn. — Kota ini berkembang dengan cepat."
   },
   {
    "id": "1446",
    "h": "困难",
    "p": "kùnnan",
-   "m": "sulit; kesulitan"
+   "m": "sulit; kesulitan",
+   "ex": "遇到困难不要放弃。 Yùdào kùnnan búyào fàngqì. — Kalau menghadapi kesulitan jangan menyerah."
   },
   {
    "id": "1464",
    "h": "厉害",
    "p": "lìhai",
-   "m": "hebat; parah"
+   "m": "hebat; parah",
+   "ex": "你真厉害！ Nǐ zhēn lìhai! — Kamu hebat sekali!"
   },
   {
    "id": "1474",
    "h": "亮",
    "p": "liàng",
-   "m": "terang; menyala"
+   "m": "terang; menyala",
+   "ex": "天亮了。 Tiān liàng le. — Hari sudah terang."
   },
   {
    "id": "1486",
    "h": "流行",
    "p": "liúxíng",
-   "m": "populer, tren"
+   "m": "populer, tren",
+   "ex": "这种衣服今年很流行。 Zhè zhǒng yīfu jīnnián hěn liúxíng. — Model baju ini sedang tren tahun ini."
   },
   {
    "id": "1492",
    "h": "乱",
    "p": "luàn",
-   "m": "berantakan; sembarangan"
+   "m": "berantakan; sembarangan",
+   "ex": "你的房间太乱了。 Nǐ de fángjiān tài luàn le. — Kamarmu berantakan sekali."
   },
   {
    "id": "1496",
    "h": "满",
    "p": "mǎn",
-   "m": "penuh"
+   "m": "penuh",
+   "ex": "杯子里的水满了。 Bēizi li de shuǐ mǎn le. — Air di gelas sudah penuh."
   },
   {
    "id": "1500",
    "h": "美",
    "p": "měi",
-   "m": "indah, cantik"
+   "m": "indah, cantik",
+   "ex": "这里的风景太美了！ Zhèlǐ de fēngjǐng tài měi le! — Pemandangan di sini indah sekali!"
   },
   {
    "id": "1501",
    "h": "美好",
    "p": "měihǎo",
-   "m": "indah, baik (masa depan, kenangan)"
+   "m": "indah, baik (masa depan, kenangan)",
+   "ex": "祝你有一个美好的未来。 Zhù nǐ yǒu yí ge měihǎo de wèilái. — Semoga masa depanmu cerah."
   },
   {
    "id": "1503",
    "h": "美丽",
    "p": "měilì",
-   "m": "cantik, indah"
+   "m": "cantik, indah",
+   "ex": "杭州是一个美丽的城市。 Hángzhōu shì yí ge měilì de chéngshì. — Hangzhou adalah kota yang indah."
   },
   {
    "id": "1557",
    "h": "平常",
    "p": "píngcháng",
-   "m": "biasa; biasanya"
+   "m": "biasa; biasanya",
+   "ex": "我平常不喝咖啡。 Wǒ píngcháng bù hē kāfēi. — Biasanya aku tidak minum kopi."
   },
   {
    "id": "1558",
    "h": "破",
    "p": "pò",
-   "m": "rusak, robek; memecahkan"
+   "m": "rusak, robek; memecahkan",
+   "ex": "我的衣服破了。 Wǒ de yīfu pò le. — Bajuku robek."
   },
   {
    "id": "1561",
    "h": "普遍",
    "p": "pǔbiàn",
-   "m": "umum, merata"
+   "m": "umum, merata",
+   "ex": "这种现象很普遍。 Zhè zhǒng xiànxiàng hěn pǔbiàn. — Fenomena ini sangat umum."
   },
   {
    "id": "1562",
    "h": "普通",
    "p": "pǔtōng",
-   "m": "biasa, umum"
+   "m": "biasa, umum",
+   "ex": "我只是一个普通人。 Wǒ zhǐ shì yí ge pǔtōng rén. — Aku hanya orang biasa."
   },
   {
    "id": "1579",
    "h": "强",
    "p": "qiáng",
-   "m": "kuat"
+   "m": "kuat",
+   "ex": "他的身体很强。 Tā de shēntǐ hěn qiáng. — Badannya kuat."
   },
   {
    "id": "1582",
    "h": "巧",
    "p": "qiǎo",
-   "m": "kebetulan; terampil"
+   "m": "kebetulan; terampil",
+   "ex": "真巧，我也要去那儿。 Zhēn qiǎo, wǒ yě yào qù nàr. — Kebetulan sekali, aku juga mau ke sana."
   },
   {
    "id": "1586",
    "h": "轻",
    "p": "qīng",
-   "m": "ringan"
+   "m": "ringan",
+   "ex": "这个箱子很轻。 Zhège xiāngzi hěn qīng. — Koper ini ringan."
   },
   {
    "id": "1588",
    "h": "轻松",
    "p": "qīngsōng",
-   "m": "santai, ringan"
+   "m": "santai, ringan",
+   "ex": "这份工作很轻松。 Zhè fèn gōngzuò hěn qīngsōng. — Pekerjaan ini santai."
   }
  ]
 }

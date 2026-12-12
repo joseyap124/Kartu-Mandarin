@@ -2,241 +2,280 @@
  "id": "hsk4-23",
  "title": "HSK 4 · Bab 23: Kata Kerja & Tindakan (3/3)",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1646",
    "h": "生",
    "p": "shēng",
-   "m": "melahirkan, lahir; tumbuh"
+   "m": "melahirkan, lahir; tumbuh",
+   "ex": "她生了一个女儿。 Tā shēngle yí ge nǚ’ér. — Dia melahirkan seorang anak perempuan."
   },
   {
    "id": "1651",
    "h": "剩",
    "p": "shèng",
-   "m": "tersisa"
+   "m": "tersisa",
+   "ex": "饭剩了很多。 Fàn shèngle hěn duō. — Nasinya tersisa banyak."
   },
   {
    "id": "1654",
    "h": "失去",
    "p": "shīqù",
-   "m": "kehilangan"
+   "m": "kehilangan",
+   "ex": "他失去了这次机会。 Tā shīqùle zhè cì jīhuì. — Dia kehilangan kesempatan kali ini."
   },
   {
    "id": "1666",
    "h": "使",
    "p": "shǐ",
-   "m": "membuat, menyebabkan"
+   "m": "membuat, menyebabkan",
+   "ex": "这个消息使大家很高兴。 Zhège xiāoxi shǐ dàjiā hěn gāoxìng. — Kabar ini membuat semua orang senang."
   },
   {
    "id": "1668",
    "h": "使用",
    "p": "shǐyòng",
-   "m": "memakai, menggunakan"
+   "m": "memakai, menggunakan",
+   "ex": "你会使用这台机器吗？ Nǐ huì shǐyòng zhè tái jīqì ma? — Kamu bisa menggunakan mesin ini?"
   },
   {
    "id": "1671",
    "h": "适合",
    "p": "shìhé",
-   "m": "cocok untuk"
+   "m": "cocok untuk",
+   "ex": "这件衣服很适合你。 Zhè jiàn yīfu hěn shìhé nǐ. — Baju ini sangat cocok untukmu."
   },
   {
    "id": "1676",
    "h": "适应",
    "p": "shìyìng",
-   "m": "menyesuaikan diri, beradaptasi"
+   "m": "menyesuaikan diri, beradaptasi",
+   "ex": "我已经适应了这里的生活。 Wǒ yǐjīng shìyìngle zhèlǐ de shēnghuó. — Aku sudah terbiasa dengan kehidupan di sini."
   },
   {
    "id": "1679",
    "h": "收拾",
    "p": "shōushi",
-   "m": "membereskan, merapikan"
+   "m": "membereskan, merapikan",
+   "ex": "请把房间收拾一下。 Qǐng bǎ fángjiān shōushi yíxià. — Tolong rapikan kamarnya."
   },
   {
    "id": "1684",
    "h": "受不了",
    "p": "shòubuliǎo",
-   "m": "tidak tahan"
+   "m": "tidak tahan",
+   "ex": "天太热了，我受不了了。 Tiān tài rè le, wǒ shòubuliǎo le. — Cuacanya panas sekali, aku tidak tahan."
   },
   {
    "id": "1715",
    "h": "抬",
    "p": "tái",
-   "m": "mengangkat"
+   "m": "mengangkat",
+   "ex": "请帮我抬一下这个箱子。 Qǐng bāng wǒ tái yíxià zhège xiāngzi. — Tolong bantu aku mengangkat kotak ini."
   },
   {
    "id": "1716",
    "h": "抬头",
    "p": "táitóu",
-   "m": "mengangkat kepala, menengadah"
+   "m": "mengangkat kepala, menengadah",
+   "ex": "他抬头看了看天。 Tā táitóu kànle kàn tiān. — Dia mendongak melihat langit."
   },
   {
    "id": "1721",
    "h": "躺",
    "p": "tǎng",
-   "m": "berbaring"
+   "m": "berbaring",
+   "ex": "他躺在床上看书。 Tā tǎng zài chuáng shang kàn shū. — Dia berbaring di ranjang membaca buku."
   },
   {
    "id": "1729",
    "h": "提供",
    "p": "tígōng",
-   "m": "menyediakan"
+   "m": "menyediakan",
+   "ex": "酒店提供免费早餐。 Jiǔdiàn tígōng miǎnfèi zǎocān. — Hotel menyediakan sarapan gratis."
   },
   {
    "id": "1735",
    "h": "填写",
    "p": "tiánxiě",
-   "m": "mengisi (formulir)"
+   "m": "mengisi (formulir)",
+   "ex": "请填写这张表格。 Qǐng tiánxiě zhè zhāng biǎogé. — Silakan isi formulir ini."
   },
   {
    "id": "1739",
    "h": "停",
    "p": "tíng",
-   "m": "berhenti"
+   "m": "berhenti",
+   "ex": "雨停了。 Yǔ tíng le. — Hujan sudah berhenti."
   },
   {
    "id": "1742",
    "h": "停止",
    "p": "tíngzhǐ",
-   "m": "berhenti, menghentikan"
+   "m": "berhenti, menghentikan",
+   "ex": "比赛因为下雨停止了。 Bǐsài yīnwèi xià yǔ tíngzhǐ le. — Pertandingan dihentikan karena hujan."
   },
   {
    "id": "1744",
    "h": "通过",
    "p": "tōngguò",
-   "m": "melewati, lulus; melalui"
+   "m": "melewati, lulus; melalui",
+   "ex": "他通过了考试。 Tā tōngguòle kǎoshì. — Dia lulus ujian."
   },
   {
    "id": "1755",
    "h": "推",
    "p": "tuī",
-   "m": "mendorong"
+   "m": "mendorong",
+   "ex": "请推门。 Qǐng tuī mén. — Silakan dorong pintunya."
   },
   {
    "id": "1756",
    "h": "推迟",
    "p": "tuīchí",
-   "m": "menunda"
+   "m": "menunda",
+   "ex": "会议推迟到下周了。 Huìyì tuīchí dào xià zhōu le. — Rapatnya ditunda sampai minggu depan."
   },
   {
    "id": "1776",
    "h": "闻",
    "p": "wén",
-   "m": "mencium (bau)"
+   "m": "mencium (bau)",
+   "ex": "你闻闻，这花很香。 Nǐ wénwen, zhè huā hěn xiāng. — Coba cium, bunga ini harum."
   },
   {
    "id": "1787",
    "h": "吸",
    "p": "xī",
-   "m": "menghisap, menyerap"
+   "m": "menghisap, menyerap",
+   "ex": "请深吸一口气。 Qǐng shēn xī yì kǒu qì. — Silakan tarik napas dalam-dalam."
   },
   {
    "id": "1793",
    "h": "下降",
    "p": "xiàjiàng",
-   "m": "turun, menurun"
+   "m": "turun, menurun",
+   "ex": "最近气温下降了。 Zuìjìn qìwēn xiàjiàng le. — Akhir-akhir ini suhu menurun."
   },
   {
    "id": "1834",
    "h": "修",
    "p": "xiū",
-   "m": "memperbaiki, membangun"
+   "m": "memperbaiki, membangun",
+   "ex": "这条路正在修。 Zhè tiáo lù zhèngzài xiū. — Jalan ini sedang diperbaiki."
   },
   {
    "id": "1835",
    "h": "修理",
    "p": "xiūlǐ",
-   "m": "memperbaiki"
+   "m": "memperbaiki",
+   "ex": "我的自行车需要修理。 Wǒ de zìxíngchē xūyào xiūlǐ. — Sepedaku perlu diperbaiki."
   },
   {
    "id": "1839",
    "h": "压",
    "p": "yā",
-   "m": "menekan"
+   "m": "menekan",
+   "ex": "别压着书。 Bié yāzhe shū. — Jangan tindih bukunya."
   },
   {
    "id": "1856",
    "h": "养成",
    "p": "yǎngchéng",
-   "m": "membentuk (kebiasaan)"
+   "m": "membentuk (kebiasaan)",
+   "ex": "要养成早睡早起的习惯。 Yào yǎngchéng zǎo shuì zǎo qǐ de xíguàn. — Harus membiasakan tidur dan bangun lebih awal."
   },
   {
    "id": "1858",
    "h": "邀请",
    "p": "yāoqǐng",
-   "m": "mengundang"
+   "m": "mengundang",
+   "ex": "他邀请我参加他的生日会。 Tā yāoqǐng wǒ cānjiā tā de shēngrìhuì. — Dia mengundangku ke pesta ulang tahunnya."
   },
   {
    "id": "1872",
    "h": "引起",
    "p": "yǐnqǐ",
-   "m": "menimbulkan, menyebabkan"
+   "m": "menimbulkan, menyebabkan",
+   "ex": "这件事引起了大家的注意。 Zhè jiàn shì yǐnqǐle dàjiā de zhùyì. — Peristiwa ini menarik perhatian semua orang."
   },
   {
    "id": "1892",
    "h": "有效",
    "p": "yǒuxiào",
-   "m": "berlaku, efektif"
+   "m": "berlaku, efektif",
+   "ex": "这张票三天内有效。 Zhè zhāng piào sān tiān nèi yǒuxiào. — Tiket ini berlaku dalam tiga hari."
   },
   {
    "id": "1894",
    "h": "有着",
    "p": "yǒuzhe",
-   "m": "memiliki"
+   "m": "memiliki",
+   "ex": "这座城市有着悠久的历史。 Zhè zuò chéngshì yǒuzhe yōujiǔ de lìshǐ. — Kota ini memiliki sejarah panjang."
   },
   {
    "id": "1903",
    "h": "远离",
    "p": "yuǎnlí",
-   "m": "menjauhi"
+   "m": "menjauhi",
+   "ex": "为了健康，要远离烟酒。 Wèile jiànkāng, yào yuǎnlí yān jiǔ. — Demi kesehatan, jauhi rokok dan alkohol."
   },
   {
    "id": "1917",
    "h": "暂停",
    "p": "zàntíng",
-   "m": "berhenti sementara, jeda"
+   "m": "berhenti sementara, jeda",
+   "ex": "比赛暂停十分钟。 Bǐsài zàntíng shí fēnzhōng. — Pertandingan dihentikan sementara sepuluh menit."
   },
   {
    "id": "1921",
    "h": "增加",
    "p": "zēngjiā",
-   "m": "menambah, meningkat"
+   "m": "menambah, meningkat",
+   "ex": "我的体重增加了三公斤。 Wǒ de tǐzhòng zēngjiāle sān gōngjīn. — Berat badanku bertambah tiga kilogram."
   },
   {
    "id": "1922",
    "h": "增长",
    "p": "zēngzhǎng",
-   "m": "bertambah, tumbuh"
+   "m": "bertambah, tumbuh",
+   "ex": "这个城市的人口增长很快。 Zhège chéngshì de rénkǒu zēngzhǎng hěn kuài. — Penduduk kota ini tumbuh dengan cepat."
   },
   {
    "id": "1924",
    "h": "着",
    "p": "zháo",
-   "m": "terbakar; (pelengkap: berhasil); tertidur"
+   "m": "terbakar; (pelengkap: berhasil); tertidur",
+   "ex": "我昨晚很晚才睡着。 Wǒ zuówǎn hěn wǎn cái shuìzháo. — Tadi malam aku baru bisa tertidur larut."
   },
   {
    "id": "1925",
    "h": "着火",
    "p": "zháohuǒ",
-   "m": "terbakar, kebakaran"
+   "m": "terbakar, kebakaran",
+   "ex": "那栋楼着火了！ Nà dòng lóu zháohuǒ le! — Gedung itu terbakar!"
   },
   {
    "id": "1930",
    "h": "整理",
    "p": "zhěnglǐ",
-   "m": "merapikan, menata"
+   "m": "merapikan, menata",
+   "ex": "请把桌子上的东西整理一下。 Qǐng bǎ zhuōzi shang de dōngxi zhěnglǐ yíxià. — Tolong rapikan barang di atas meja."
   },
   {
    "id": "1947",
    "h": "值得",
    "p": "zhídé",
-   "m": "layak, pantas"
+   "m": "layak, pantas",
+   "ex": "这本书值得一看。 Zhè běn shū zhídé yí kàn. — Buku ini layak dibaca."
   },
   {
    "id": "1974",
    "h": "装",
    "p": "zhuāng",
-   "m": "memuat, memasang"
+   "m": "memuat, memasang",
+   "ex": "箱子里装满了书。 Xiāngzi li zhuāng mǎnle shū. — Kotak itu penuh berisi buku."
   }
  ]
 }

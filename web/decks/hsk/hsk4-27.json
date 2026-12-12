@@ -2,247 +2,287 @@
  "id": "hsk4-27",
  "title": "HSK 4 · Bab 27: Kata Tugas (1/3)",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1008",
    "h": "按照",
    "p": "ànzhào",
-   "m": "menurut, sesuai dengan"
+   "m": "menurut, sesuai dengan",
+   "ex": "请按照老师说的做。 Qǐng ànzhào lǎoshī shuō de zuò. — Lakukan sesuai yang dikatakan guru."
   },
   {
    "id": "1025",
    "h": "本来",
    "p": "běnlái",
-   "m": "semula, asalnya"
+   "m": "semula, asalnya",
+   "ex": "我本来想去，但是没时间。 Wǒ běnlái xiǎng qù, dànshì méi shíjiān. — Semula aku ingin pergi, tapi tidak ada waktu."
   },
   {
    "id": "1031",
    "h": "便于",
    "p": "biànyú",
-   "m": "memudahkan, agar mudah"
+   "m": "memudahkan, agar mudah",
+   "ex": "把东西放在这里，便于查找。 Bǎ dōngxi fàng zài zhèlǐ, biànyú cházhǎo. — Taruh barangnya di sini supaya mudah dicari."
   },
   {
    "id": "1039",
    "h": "并",
    "p": "bìng",
-   "m": "dan, serta; sama sekali (tidak)"
+   "m": "dan, serta; sama sekali (tidak)",
+   "ex": "他并不知道这件事。 Tā bìng bù zhīdào zhè jiàn shì. — Dia sama sekali tidak tahu soal ini."
   },
   {
    "id": "1040",
    "h": "并且",
    "p": "bìngqiě",
-   "m": "dan juga, lagi pula"
+   "m": "dan juga, lagi pula",
+   "ex": "他很聪明，并且很努力。 Tā hěn cōngmíng, bìngqiě hěn nǔlì. — Dia pintar, lagi pula rajin."
   },
   {
    "id": "1043",
    "h": "不必",
    "p": "búbì",
-   "m": "tidak perlu"
+   "m": "tidak perlu",
+   "ex": "你不必担心。 Nǐ búbì dānxīn. — Kamu tidak perlu khawatir."
   },
   {
    "id": "1045",
    "h": "不断",
    "p": "búduàn",
-   "m": "terus-menerus"
+   "m": "terus-menerus",
+   "ex": "他的汉语水平不断提高。 Tā de Hànyǔ shuǐpíng búduàn tígāo. — Kemampuan bahasa Mandarinnya terus meningkat."
   },
   {
    "id": "1047",
    "h": "不过",
    "p": "búguò",
-   "m": "tetapi, namun"
+   "m": "tetapi, namun",
+   "ex": "这家饭馆不错，不过有点儿贵。 Zhè jiā fànguǎn búcuò, búguò yǒudiǎnr guì. — Rumah makan ini bagus, tapi agak mahal."
   },
   {
    "id": "1048",
    "h": "不论",
    "p": "búlùn",
-   "m": "tidak peduli, bagaimanapun"
+   "m": "tidak peduli, bagaimanapun",
+   "ex": "不论天气怎么样，他都去跑步。 Búlùn tiānqì zěnmeyàng, tā dōu qù pǎobù. — Bagaimanapun cuacanya, dia tetap joging."
   },
   {
    "id": "1051",
    "h": "不得不",
    "p": "bùdébù",
-   "m": "terpaksa, mau tidak mau"
+   "m": "terpaksa, mau tidak mau",
+   "ex": "下大雨了，我不得不在家待着。 Xià dà yǔ le, wǒ bùdébù zài jiā dāizhe. — Hujan deras, aku terpaksa tinggal di rumah."
   },
   {
    "id": "1053",
    "h": "不管",
    "p": "bùguǎn",
-   "m": "tidak peduli, terlepas dari"
+   "m": "tidak peduli, terlepas dari",
+   "ex": "不管多忙，他每天都运动。 Bùguǎn duō máng, tā měi tiān dōu yùndòng. — Sesibuk apa pun, dia berolahraga setiap hari."
   },
   {
    "id": "1054",
    "h": "不光",
    "p": "bùguāng",
-   "m": "tidak hanya"
+   "m": "tidak hanya",
+   "ex": "不光我喜欢，我妈妈也喜欢。 Bùguāng wǒ xǐhuan, wǒ māma yě xǐhuan. — Bukan hanya aku yang suka, ibuku juga suka."
   },
   {
    "id": "1055",
    "h": "不仅",
    "p": "bùjǐn",
-   "m": "tidak hanya"
+   "m": "tidak hanya",
+   "ex": "他不仅会说汉语，还会说日语。 Tā bùjǐn huì shuō Hànyǔ, hái huì shuō Rìyǔ. — Dia tidak hanya bisa bahasa Mandarin, tapi juga bahasa Jepang."
   },
   {
    "id": "1058",
    "h": "不如",
    "p": "bùrú",
-   "m": "tidak sebaik, lebih baik"
+   "m": "tidak sebaik, lebih baik",
+   "ex": "坐车不如走路快。 Zuò chē bùrú zǒulù kuài. — Naik kendaraan tidak secepat jalan kaki."
   },
   {
    "id": "1070",
    "h": "差点儿",
    "p": "chàdiǎnr",
-   "m": "hampir saja"
+   "m": "hampir saja",
+   "ex": "我差点儿忘了。 Wǒ chàdiǎnr wàng le. — Aku hampir saja lupa."
   },
   {
    "id": "1086",
    "h": "重",
    "p": "chóng",
-   "m": "lagi, ulang"
+   "m": "lagi, ulang",
+   "ex": "请重写一遍。 Qǐng chóng xiě yí biàn. — Tolong tulis ulang sekali lagi."
   },
   {
    "id": "1087",
    "h": "重新",
    "p": "chóngxīn",
-   "m": "kembali, dari awal lagi"
+   "m": "kembali, dari awal lagi",
+   "ex": "我们重新开始吧。 Wǒmen chóngxīn kāishǐ ba. — Ayo kita mulai lagi dari awal."
   },
   {
    "id": "1099",
    "h": "此",
    "p": "cǐ",
-   "m": "ini (formal)"
+   "m": "ini (formal)",
+   "ex": "此处不能停车。 Cǐ chù bù néng tíng chē. — Di tempat ini tidak boleh parkir."
   },
   {
    "id": "1101",
    "h": "此外",
    "p": "cǐwài",
-   "m": "selain itu"
+   "m": "selain itu",
+   "ex": "我喜欢游泳，此外还喜欢打球。 Wǒ xǐhuan yóuyǒng, cǐwài hái xǐhuan dǎ qiú. — Aku suka berenang, selain itu juga suka main bola."
   },
   {
    "id": "1102",
    "h": "从此",
    "p": "cóngcǐ",
-   "m": "sejak itu"
+   "m": "sejak itu",
+   "ex": "从此他再也没迟到过。 Cóngcǐ tā zài yě méi chídàoguo. — Sejak itu dia tidak pernah terlambat lagi."
   },
   {
    "id": "1103",
    "h": "从来",
    "p": "cónglái",
-   "m": "selama ini, tidak pernah"
+   "m": "selama ini, tidak pernah",
+   "ex": "我从来没去过中国。 Wǒ cónglái méi qùguo Zhōngguó. — Aku belum pernah sama sekali ke Tiongkok."
   },
   {
    "id": "1104",
    "h": "从中",
    "p": "cóngzhōng",
-   "m": "dari situ"
+   "m": "dari situ",
+   "ex": "我从中学到了很多。 Wǒ cóngzhōng xuédàole hěn duō. — Dari situ aku belajar banyak."
   },
   {
    "id": "1124",
    "h": "大大",
    "p": "dàdà",
-   "m": "sangat, jauh (lebih)"
+   "m": "sangat, jauh (lebih)",
+   "ex": "这个方法大大提高了速度。 Zhège fāngfǎ dàdà tígāole sùdù. — Cara ini sangat meningkatkan kecepatan."
   },
   {
    "id": "1129",
    "h": "大约",
    "p": "dàyuē",
-   "m": "kira-kira, sekitar"
+   "m": "kira-kira, sekitar",
+   "ex": "从这儿到机场大约要一个小时。 Cóng zhèr dào jīchǎng dàyuē yào yí ge xiǎoshí. — Dari sini ke bandara kira-kira satu jam."
   },
   {
    "id": "1135",
    "h": "当",
    "p": "dāng",
-   "m": "bertindak sebagai; ketika, saat"
+   "m": "bertindak sebagai; ketika, saat",
+   "ex": "我想当老师。 Wǒ xiǎng dāng lǎoshī. — Aku ingin menjadi guru."
   },
   {
    "id": "1141",
    "h": "到底",
    "p": "dàodǐ",
-   "m": "sebenarnya, akhirnya"
+   "m": "sebenarnya, akhirnya",
+   "ex": "你到底去不去？ Nǐ dàodǐ qù bu qù? — Sebenarnya kamu pergi atau tidak?"
   },
   {
    "id": "1147",
    "h": "等",
    "p": "děng",
-   "m": "dan lain-lain, dsb."
+   "m": "dan lain-lain, dsb.",
+   "ex": "我买了苹果、香蕉等水果。 Wǒ mǎile píngguǒ, xiāngjiāo děng shuǐguǒ. — Aku membeli apel, pisang, dan buah lainnya."
   },
   {
    "id": "1148",
    "h": "等到",
    "p": "děngdào",
-   "m": "pada saat, setelah"
+   "m": "pada saat, setelah",
+   "ex": "等到我回家，天已经黑了。 Děngdào wǒ huí jiā, tiān yǐjīng hēi le. — Saat aku sampai di rumah, hari sudah gelap."
   },
   {
    "id": "1176",
    "h": "对于",
    "p": "duìyú",
-   "m": "terhadap, mengenai"
+   "m": "terhadap, mengenai",
+   "ex": "对于这个问题，你有什么看法？ Duìyú zhège wèntí, nǐ yǒu shénme kànfǎ? — Mengenai masalah ini, apa pendapatmu?"
   },
   {
    "id": "1180",
    "h": "多么",
    "p": "duōme",
-   "m": "betapa"
+   "m": "betapa",
+   "ex": "这里的风景多么美啊！ Zhèlǐ de fēngjǐng duōme měi a! — Betapa indahnya pemandangan di sini!"
   },
   {
    "id": "1183",
    "h": "而",
    "p": "ér",
-   "m": "dan, tetapi (formal)"
+   "m": "dan, tetapi (formal)",
+   "ex": "这本书简单而有趣。 Zhè běn shū jiǎndān ér yǒuqù. — Buku ini sederhana dan menarik."
   },
   {
    "id": "1206",
    "h": "否则",
    "p": "fǒuzé",
-   "m": "kalau tidak"
+   "m": "kalau tidak",
+   "ex": "快走吧，否则要迟到了。 Kuài zǒu ba, fǒuzé yào chídào le. — Cepat pergi, kalau tidak nanti telat."
   },
   {
    "id": "1224",
    "h": "感",
    "p": "gǎn",
-   "m": "(akhiran: rasa, perasaan)"
+   "m": "(akhiran: rasa, perasaan)",
+   "ex": "这部电影很有幽默感。 Zhè bù diànyǐng hěn yǒu yōumògǎn. — Film ini penuh rasa humor."
   },
   {
    "id": "1226",
    "h": "赶紧",
    "p": "gǎnjǐn",
-   "m": "segera, cepat-cepat"
+   "m": "segera, cepat-cepat",
+   "ex": "要下雨了，赶紧回家吧。 Yào xià yǔ le, gǎnjǐn huí jiā ba. — Mau hujan, cepat pulang."
   },
   {
    "id": "1228",
    "h": "赶快",
    "p": "gǎnkuài",
-   "m": "cepat-cepat, segera"
+   "m": "cepat-cepat, segera",
+   "ex": "赶快上车！ Gǎnkuài shàng chē! — Cepat naik!"
   },
   {
    "id": "1240",
    "h": "高于",
    "p": "gāoyú",
-   "m": "lebih tinggi dari"
+   "m": "lebih tinggi dari",
+   "ex": "今年的收入高于去年。 Jīnnián de shōurù gāoyú qùnián. — Pendapatan tahun ini lebih tinggi dari tahun lalu."
   },
   {
    "id": "1244",
    "h": "各",
    "p": "gè",
-   "m": "masing-masing, setiap"
+   "m": "masing-masing, setiap",
+   "ex": "各国的文化都不一样。 Gè guó de wénhuà dōu bù yíyàng. — Budaya setiap negara berbeda-beda."
   },
   {
    "id": "1246",
    "h": "各个",
    "p": "gègè",
-   "m": "masing-masing, setiap"
+   "m": "masing-masing, setiap",
+   "ex": "各个班都参加了比赛。 Gègè bān dōu cānjiāle bǐsài. — Setiap kelas ikut pertandingan."
   },
   {
    "id": "1248",
    "h": "各种",
    "p": "gèzhǒng",
-   "m": "berbagai jenis"
+   "m": "berbagai jenis",
+   "ex": "超市里有各种水果。 Chāoshì li yǒu gèzhǒng shuǐguǒ. — Di supermarket ada berbagai jenis buah."
   },
   {
    "id": "1249",
    "h": "更加",
    "p": "gèngjiā",
-   "m": "lebih, semakin"
+   "m": "lebih, semakin",
+   "ex": "下雨以后，空气更加新鲜了。 Xià yǔ yǐhòu, kōngqì gèngjiā xīnxiān le. — Setelah hujan, udara jadi lebih segar."
   }
  ]
 }

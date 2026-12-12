@@ -2,247 +2,287 @@
  "id": "hsk4-21",
  "title": "HSK 4 · Bab 21: Kata Kerja & Tindakan (1/3)",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1006",
    "h": "按",
    "p": "àn",
-   "m": "menekan; menurut, sesuai"
+   "m": "menekan; menurut, sesuai",
+   "ex": "请按这个按钮。 Qǐng àn zhège ànniǔ. — Tolong tekan tombol ini."
   },
   {
    "id": "1011",
    "h": "办理",
    "p": "bànlǐ",
-   "m": "mengurus (dokumen, prosedur)"
+   "m": "mengurus (dokumen, prosedur)",
+   "ex": "我去银行办理手续。 Wǒ qù yínháng bànlǐ shǒuxù. — Aku ke bank mengurus prosedur."
   },
   {
    "id": "1016",
    "h": "抱",
    "p": "bào",
-   "m": "memeluk, menggendong"
+   "m": "memeluk, menggendong",
+   "ex": "妈妈抱着孩子。 Māma bàozhe háizi. — Ibu menggendong anaknya."
   },
   {
    "id": "1020",
    "h": "背",
    "p": "bēi",
-   "m": "menggendong di punggung"
+   "m": "menggendong di punggung",
+   "ex": "他背着孩子上山。 Tā bēizhe háizi shàng shān. — Dia menggendong anaknya di punggung naik gunung."
   },
   {
    "id": "1049",
    "h": "步",
    "p": "bù",
-   "m": "langkah"
+   "m": "langkah",
+   "ex": "请往前走两步。 Qǐng wǎng qián zǒu liǎng bù. — Silakan maju dua langkah."
   },
   {
    "id": "1059",
    "h": "擦",
    "p": "cā",
-   "m": "mengelap, menggosok"
+   "m": "mengelap, menggosok",
+   "ex": "请把桌子擦干净。 Qǐng bǎ zhuōzi cā gānjìng. — Tolong lap mejanya sampai bersih."
   },
   {
    "id": "1067",
    "h": "查看",
    "p": "chákàn",
-   "m": "memeriksa, melihat"
+   "m": "memeriksa, melihat",
+   "ex": "你可以在网上查看成绩。 Nǐ kěyǐ zài wǎngshang chákàn chéngjì. — Kamu bisa melihat nilai di internet."
   },
   {
    "id": "1069",
    "h": "查找",
    "p": "cházhǎo",
-   "m": "mencari"
+   "m": "mencari",
+   "ex": "我在网上查找资料。 Wǒ zài wǎngshang cházhǎo zīliào. — Aku mencari bahan di internet."
   },
   {
    "id": "1071",
    "h": "产生",
    "p": "chǎnshēng",
-   "m": "menimbulkan, muncul"
+   "m": "menimbulkan, muncul",
+   "ex": "这个问题是怎么产生的？ Zhège wèntí shì zěnme chǎnshēng de? — Bagaimana masalah ini bisa muncul?"
   },
   {
    "id": "1082",
    "h": "成为",
    "p": "chéngwéi",
-   "m": "menjadi"
+   "m": "menjadi",
+   "ex": "我想成为一名医生。 Wǒ xiǎng chéngwéi yì míng yīshēng. — Aku ingin menjadi dokter."
   },
   {
    "id": "1090",
    "h": "出现",
    "p": "chūxiàn",
-   "m": "muncul"
+   "m": "muncul",
+   "ex": "天上出现了一道彩虹。 Tiān shang chūxiànle yí dào cǎihóng. — Di langit muncul pelangi."
   },
   {
    "id": "1097",
    "h": "吹",
    "p": "chuī",
-   "m": "meniup, bertiup"
+   "m": "meniup, bertiup",
+   "ex": "风吹得很大。 Fēng chuī de hěn dà. — Angin bertiup kencang."
   },
   {
    "id": "1109",
    "h": "错过",
    "p": "cuòguò",
-   "m": "melewatkan, ketinggalan"
+   "m": "melewatkan, ketinggalan",
+   "ex": "快点儿，别错过了火车。 Kuài diǎnr, bié cuòguòle huǒchē. — Cepat, jangan sampai ketinggalan kereta."
   },
   {
    "id": "1114",
    "h": "达到",
    "p": "dádào",
-   "m": "mencapai"
+   "m": "mencapai",
+   "ex": "他的汉语已经达到了四级水平。 Tā de Hànyǔ yǐjīng dádàole sì jí shuǐpíng. — Bahasa Mandarinnya sudah mencapai tingkat empat."
   },
   {
    "id": "1116",
    "h": "打败",
    "p": "dǎbài",
-   "m": "mengalahkan"
+   "m": "mengalahkan",
+   "ex": "我们队打败了对手。 Wǒmen duì dǎbàile duìshǒu. — Tim kami mengalahkan lawan."
   },
   {
    "id": "1118",
    "h": "打扰",
    "p": "dǎrǎo",
-   "m": "mengganggu"
+   "m": "mengganggu",
+   "ex": "对不起，打扰一下。 Duìbuqǐ, dǎrǎo yíxià. — Maaf, permisi sebentar."
   },
   {
    "id": "1131",
    "h": "待",
    "p": "dāi",
-   "m": "tinggal, berdiam"
+   "m": "tinggal, berdiam",
+   "ex": "我在北京待了三天。 Wǒ zài Běijīng dāile sān tiān. — Aku tinggal di Beijing selama tiga hari."
   },
   {
    "id": "1139",
    "h": "倒",
    "p": "dào",
-   "m": "menuang; terbalik"
+   "m": "menuang; terbalik",
+   "ex": "我给你倒杯水。 Wǒ gěi nǐ dào bēi shuǐ. — Kutuangkan segelas air untukmu."
   },
   {
    "id": "1142",
    "h": "到来",
    "p": "dàolái",
-   "m": "kedatangan, tiba"
+   "m": "kedatangan, tiba",
+   "ex": "春天的到来让人很高兴。 Chūntiān de dàolái ràng rén hěn gāoxìng. — Kedatangan musim semi membuat orang senang."
   },
   {
    "id": "1158",
    "h": "点头",
    "p": "diǎntóu",
-   "m": "mengangguk"
+   "m": "mengangguk",
+   "ex": "他点了点头。 Tā diǎnle diǎn tóu. — Dia mengangguk."
   },
   {
    "id": "1161",
    "h": "掉",
    "p": "diào",
-   "m": "jatuh; (pelengkap: hilang, habis)"
+   "m": "jatuh; (pelengkap: hilang, habis)",
+   "ex": "我的手机掉在地上了。 Wǒ de shǒujī diào zài dì shang le. — HP-ku jatuh ke lantai."
   },
   {
    "id": "1167",
    "h": "动作",
    "p": "dòngzuò",
-   "m": "gerakan"
+   "m": "gerakan",
+   "ex": "这个动作很难。 Zhège dòngzuò hěn nán. — Gerakan ini sulit."
   },
   {
    "id": "1185",
    "h": "发出",
    "p": "fāchū",
-   "m": "mengeluarkan, mengirim"
+   "m": "mengeluarkan, mengirim",
+   "ex": "手机发出了奇怪的声音。 Shǒujī fāchūle qíguài de shēngyīn. — HP itu mengeluarkan bunyi aneh."
   },
   {
    "id": "1197",
    "h": "放弃",
    "p": "fàngqì",
-   "m": "menyerah, melepaskan"
+   "m": "menyerah, melepaskan",
+   "ex": "不要放弃！ Búyào fàngqì! — Jangan menyerah!"
   },
   {
    "id": "1198",
    "h": "放松",
    "p": "fàngsōng",
-   "m": "bersantai, merilekskan"
+   "m": "bersantai, merilekskan",
+   "ex": "周末好好放松一下吧。 Zhōumò hǎohǎo fàngsōng yíxià ba. — Akhir pekan bersantailah."
   },
   {
    "id": "1202",
    "h": "分为",
    "p": "fēnwéi",
-   "m": "terbagi menjadi"
+   "m": "terbagi menjadi",
+   "ex": "一年分为四个季节。 Yì nián fēnwéi sì ge jìjié. — Setahun terbagi menjadi empat musim."
   },
   {
    "id": "1208",
    "h": "符合",
    "p": "fúhé",
-   "m": "sesuai dengan"
+   "m": "sesuai dengan",
+   "ex": "这个工作很符合我的兴趣。 Zhège gōngzuò hěn fúhé wǒ de xìngqù. — Pekerjaan ini sangat sesuai dengan minatku."
   },
   {
    "id": "1218",
    "h": "改",
    "p": "gǎi",
-   "m": "mengubah, memperbaiki"
+   "m": "mengubah, memperbaiki",
+   "ex": "老师帮我改作文。 Lǎoshī bāng wǒ gǎi zuòwén. — Guru membantuku memperbaiki karangan."
   },
   {
    "id": "1219",
    "h": "改变",
    "p": "gǎibiàn",
-   "m": "mengubah"
+   "m": "mengubah",
+   "ex": "这件事改变了我的生活。 Zhè jiàn shì gǎibiànle wǒ de shēnghuó. — Peristiwa ini mengubah hidupku."
   },
   {
    "id": "1222",
    "h": "赶",
    "p": "gǎn",
-   "m": "mengejar, buru-buru"
+   "m": "mengejar, buru-buru",
+   "ex": "我要赶八点的火车。 Wǒ yào gǎn bā diǎn de huǒchē. — Aku harus mengejar kereta jam delapan."
   },
   {
    "id": "1231",
    "h": "赶上",
    "p": "gǎnshàng",
-   "m": "sempat mengejar, keburu"
+   "m": "sempat mengejar, keburu",
+   "ex": "我们终于赶上了最后一班车。 Wǒmen zhōngyú gǎnshàngle zuìhòu yì bān chē. — Akhirnya kami sempat naik bus terakhir."
   },
   {
    "id": "1265",
    "h": "鼓励",
    "p": "gǔlì",
-   "m": "mendorong, menyemangati"
+   "m": "mendorong, menyemangati",
+   "ex": "老师经常鼓励我们多说汉语。 Lǎoshī jīngcháng gǔlì wǒmen duō shuō Hànyǔ. — Guru sering mendorong kami banyak berbicara bahasa Mandarin."
   },
   {
    "id": "1268",
    "h": "挂",
    "p": "guà",
-   "m": "menggantung"
+   "m": "menggantung",
+   "ex": "请把衣服挂起来。 Qǐng bǎ yīfu guà qǐlai. — Tolong gantung bajunya."
   },
   {
    "id": "1272",
    "h": "管",
    "p": "guǎn",
-   "m": "mengurus, mengatur"
+   "m": "mengurus, mengatur",
+   "ex": "这件事你别管。 Zhè jiàn shì nǐ bié guǎn. — Urusan ini jangan kamu campuri."
   },
   {
    "id": "1287",
    "h": "喊",
    "p": "hǎn",
-   "m": "berteriak"
+   "m": "berteriak",
+   "ex": "有人在外面喊你。 Yǒu rén zài wàimiàn hǎn nǐ. — Ada orang memanggilmu di luar."
   },
   {
    "id": "1312",
    "h": "活动",
    "p": "huódòng",
-   "m": "bergerak; kegiatan, acara"
+   "m": "bergerak; kegiatan, acara",
+   "ex": "学校下周有很多活动。 Xuéxiào xià zhōu yǒu hěn duō huódòng. — Sekolah minggu depan ada banyak kegiatan."
   },
   {
    "id": "1316",
    "h": "获得",
    "p": "huòdé",
-   "m": "memperoleh, mendapatkan"
+   "m": "memperoleh, mendapatkan",
+   "ex": "他获得了第一名。 Tā huòdéle dì yī míng. — Dia meraih juara pertama."
   },
   {
    "id": "1318",
    "h": "获取",
    "p": "huòqǔ",
-   "m": "memperoleh, mengambil"
+   "m": "memperoleh, mengambil",
+   "ex": "我们可以从网上获取很多信息。 Wǒmen kěyǐ cóng wǎngshang huòqǔ hěn duō xìnxī. — Kita bisa memperoleh banyak informasi dari internet."
   },
   {
    "id": "1324",
    "h": "积累",
    "p": "jīlěi",
-   "m": "mengumpulkan, menimbun"
+   "m": "mengumpulkan, menimbun",
+   "ex": "工作经验需要慢慢积累。 Gōngzuò jīngyàn xūyào mànmàn jīlěi. — Pengalaman kerja perlu dikumpulkan sedikit demi sedikit."
   },
   {
    "id": "1332",
    "h": "继续",
    "p": "jìxù",
-   "m": "melanjutkan"
+   "m": "melanjutkan",
+   "ex": "休息一下，我们继续上课。 Xiūxi yíxià, wǒmen jìxù shàngkè. — Istirahat sebentar, lalu kita lanjutkan pelajaran."
   }
  ]
 }

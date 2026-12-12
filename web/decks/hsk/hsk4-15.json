@@ -2,169 +2,196 @@
  "id": "hsk4-15",
  "title": "HSK 4 · Bab 15: Perasaan & Sifat (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1459",
    "h": "冷静",
    "p": "lěngjìng",
-   "m": "tenang, kalem"
+   "m": "tenang, kalem",
+   "ex": "遇到问题要冷静。 Yùdào wèntí yào lěngjìng. — Menghadapi masalah harus tenang."
   },
   {
    "id": "1462",
    "h": "礼貌",
    "p": "lǐmào",
-   "m": "sopan santun; sopan"
+   "m": "sopan santun; sopan",
+   "ex": "这个孩子很有礼貌。 Zhège háizi hěn yǒu lǐmào. — Anak ini sangat sopan."
   },
   {
    "id": "1521",
    "h": "耐心",
    "p": "nàixīn",
-   "m": "sabar; kesabaran"
+   "m": "sabar; kesabaran",
+   "ex": "老师对我们很有耐心。 Lǎoshī duì wǒmen hěn yǒu nàixīn. — Guru sangat sabar terhadap kami."
   },
   {
    "id": "1530",
    "h": "内心",
    "p": "nèixīn",
-   "m": "lubuk hati, batin"
+   "m": "lubuk hati, batin",
+   "ex": "他的内心很难过。 Tā de nèixīn hěn nánguò. — Dalam hatinya dia sangat sedih."
   },
   {
    "id": "1552",
    "h": "脾气",
    "p": "píqi",
-   "m": "watak, temperamen"
+   "m": "watak, temperamen",
+   "ex": "他的脾气很好。 Tā de píqi hěn hǎo. — Wataknya baik."
   },
   {
    "id": "1631",
    "h": "伤心",
    "p": "shāngxīn",
-   "m": "sedih, patah hati"
+   "m": "sedih, patah hati",
+   "ex": "别伤心了。 Bié shāngxīn le. — Jangan sedih lagi."
   },
   {
    "id": "1656",
    "h": "失望",
    "p": "shīwàng",
-   "m": "kecewa"
+   "m": "kecewa",
+   "ex": "我对他很失望。 Wǒ duì tā hěn shīwàng. — Aku sangat kecewa padanya."
   },
   {
    "id": "1717",
    "h": "态度",
    "p": "tàidù",
-   "m": "sikap"
+   "m": "sikap",
+   "ex": "他的学习态度很好。 Tā de xuéxí tàidù hěn hǎo. — Sikap belajarnya sangat baik."
   },
   {
    "id": "1724",
    "h": "讨厌",
    "p": "tǎoyàn",
-   "m": "menyebalkan; membenci"
+   "m": "menyebalkan; membenci",
+   "ex": "我讨厌下雨天。 Wǒ tǎoyàn xià yǔ tiān. — Aku benci hari hujan."
   },
   {
    "id": "1783",
    "h": "无聊",
    "p": "wúliáo",
-   "m": "membosankan"
+   "m": "membosankan",
+   "ex": "一个人在家很无聊。 Yí ge rén zài jiā hěn wúliáo. — Sendirian di rumah sangat membosankan."
   },
   {
    "id": "1790",
    "h": "吸引",
    "p": "xīyǐn",
-   "m": "menarik (perhatian), memikat"
+   "m": "menarik (perhatian), memikat",
+   "ex": "这里的风景吸引了很多游客。 Zhèlǐ de fēngjǐng xīyǐnle hěn duō yóukè. — Pemandangan di sini menarik banyak turis."
   },
   {
    "id": "1792",
    "h": "细心",
    "p": "xìxīn",
-   "m": "teliti, cermat"
+   "m": "teliti, cermat",
+   "ex": "她做事很细心。 Tā zuò shì hěn xìxīn. — Dia bekerja dengan teliti."
   },
   {
    "id": "1798",
    "h": "羡慕",
    "p": "xiànmù",
-   "m": "iri, kagum"
+   "m": "iri, kagum",
+   "ex": "我很羡慕你能去中国留学。 Wǒ hěn xiànmù nǐ néng qù Zhōngguó liúxué. — Aku iri kamu bisa kuliah di Tiongkok."
   },
   {
    "id": "1821",
    "h": "心情",
    "p": "xīnqíng",
-   "m": "suasana hati"
+   "m": "suasana hati",
+   "ex": "今天我心情很好。 Jīntiān wǒ xīnqíng hěn hǎo. — Hari ini suasana hatiku baik."
   },
   {
    "id": "1824",
    "h": "信心",
    "p": "xìnxīn",
-   "m": "kepercayaan diri, keyakinan"
+   "m": "kepercayaan diri, keyakinan",
+   "ex": "我对这次考试很有信心。 Wǒ duì zhè cì kǎoshì hěn yǒu xìnxīn. — Aku sangat yakin dengan ujian kali ini."
   },
   {
    "id": "1825",
    "h": "兴奋",
    "p": "xīngfèn",
-   "m": "gembira, bersemangat"
+   "m": "gembira, bersemangat",
+   "ex": "孩子们兴奋得睡不着。 Háizimen xīngfèn de shuì bu zháo. — Anak-anak begitu bersemangat sampai tidak bisa tidur."
   },
   {
    "id": "1830",
    "h": "幸福",
    "p": "xìngfú",
-   "m": "kebahagiaan; bahagia"
+   "m": "kebahagiaan; bahagia",
+   "ex": "祝你们幸福！ Zhù nǐmen xìngfú! — Semoga kalian bahagia!"
   },
   {
    "id": "1831",
    "h": "性格",
    "p": "xìnggé",
-   "m": "kepribadian, watak"
+   "m": "kepribadian, watak",
+   "ex": "她的性格很开朗。 Tā de xìnggé hěn kāilǎng. — Kepribadiannya ceria."
   },
   {
    "id": "1840",
    "h": "压力",
    "p": "yālì",
-   "m": "tekanan"
+   "m": "tekanan",
+   "ex": "最近工作压力很大。 Zuìjìn gōngzuò yālì hěn dà. — Akhir-akhir ini tekanan kerja sangat besar."
   },
   {
    "id": "1877",
    "h": "勇敢",
    "p": "yǒnggǎn",
-   "m": "berani"
+   "m": "berani",
+   "ex": "他是一个勇敢的孩子。 Tā shì yí ge yǒnggǎn de háizi. — Dia anak yang berani."
   },
   {
    "id": "1882",
    "h": "幽默",
    "p": "yōumò",
-   "m": "humoris, lucu"
+   "m": "humoris, lucu",
+   "ex": "我们老师说话很幽默。 Wǒmen lǎoshī shuōhuà hěn yōumò. — Guru kami bicaranya sangat lucu."
   },
   {
    "id": "1889",
    "h": "友好",
    "p": "yǒuhǎo",
-   "m": "ramah, bersahabat"
+   "m": "ramah, bersahabat",
+   "ex": "这里的人对外国人很友好。 Zhèlǐ de rén duì wàiguó rén hěn yǒuhǎo. — Orang di sini ramah terhadap orang asing."
   },
   {
    "id": "1891",
    "h": "有趣",
    "p": "yǒuqù",
-   "m": "menarik, lucu"
+   "m": "menarik, lucu",
+   "ex": "这个游戏很有趣。 Zhège yóuxì hěn yǒuqù. — Permainan ini menarik."
   },
   {
    "id": "1895",
    "h": "愉快",
    "p": "yúkuài",
-   "m": "menyenangkan, gembira"
+   "m": "menyenangkan, gembira",
+   "ex": "祝你周末愉快！ Zhù nǐ zhōumò yúkuài! — Selamat berakhir pekan!"
   },
   {
    "id": "1979",
    "h": "仔细",
    "p": "zǐxì",
-   "m": "teliti, cermat"
+   "m": "teliti, cermat",
+   "ex": "请仔细检查一下。 Qǐng zǐxì jiǎnchá yíxià. — Tolong periksa dengan teliti."
   },
   {
    "id": "1983",
    "h": "自信",
    "p": "zìxìn",
-   "m": "percaya diri"
+   "m": "percaya diri",
+   "ex": "她是一个很自信的人。 Tā shì yí ge hěn zìxìn de rén. — Dia orang yang sangat percaya diri."
   },
   {
    "id": "1989",
    "h": "尊重",
    "p": "zūnzhòng",
-   "m": "menghormati"
+   "m": "menghormati",
+   "ex": "我们要尊重老人。 Wǒmen yào zūnzhòng lǎorén. — Kita harus menghormati orang tua."
   }
  ]
 }

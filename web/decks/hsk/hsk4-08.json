@@ -2,193 +2,224 @@
  "id": "hsk4-08",
  "title": "HSK 4 · Bab 8: Tempat & Arah",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1022",
    "h": "北部",
    "p": "běibù",
-   "m": "bagian utara"
+   "m": "bagian utara",
+   "ex": "北京在中国的北部。 Běijīng zài Zhōngguó de běibù. — Beijing ada di bagian utara Tiongkok."
   },
   {
    "id": "1077",
    "h": "城",
    "p": "chéng",
-   "m": "kota"
+   "m": "kota",
+   "ex": "他住在城里。 Tā zhù zài chéng li. — Dia tinggal di kota."
   },
   {
    "id": "1107",
    "h": "村",
    "p": "cūn",
-   "m": "desa"
+   "m": "desa",
+   "ex": "我爷爷住在村里。 Wǒ yéye zhù zài cūn li. — Kakekku tinggal di desa."
   },
   {
    "id": "1128",
    "h": "大厅",
    "p": "dàtīng",
-   "m": "aula, lobi"
+   "m": "aula, lobi",
+   "ex": "我在酒店大厅等你。 Wǒ zài jiǔdiàn dàtīng děng nǐ. — Aku menunggumu di lobi hotel."
   },
   {
    "id": "1153",
    "h": "底",
    "p": "dǐ",
-   "m": "dasar, bagian bawah"
+   "m": "dasar, bagian bawah",
+   "ex": "杯子底有一点儿茶。 Bēizi dǐ yǒu yìdiǎnr chá. — Di dasar gelas ada sedikit teh."
   },
   {
    "id": "1154",
    "h": "底下",
    "p": "dǐxia",
-   "m": "di bawah"
+   "m": "di bawah",
+   "ex": "猫在桌子底下睡觉。 Māo zài zhuōzi dǐxia shuìjiào. — Kucing tidur di bawah meja."
   },
   {
    "id": "1156",
    "h": "地址",
    "p": "dìzhǐ",
-   "m": "alamat"
+   "m": "alamat",
+   "ex": "请告诉我你家的地址。 Qǐng gàosu wǒ nǐ jiā de dìzhǐ. — Tolong beri tahu alamat rumahmu."
   },
   {
    "id": "1165",
    "h": "东部",
    "p": "dōngbù",
-   "m": "bagian timur"
+   "m": "bagian timur",
+   "ex": "上海在中国东部。 Shànghǎi zài Zhōngguó dōngbù. — Shanghai ada di bagian timur Tiongkok."
   },
   {
    "id": "1175",
    "h": "对面",
    "p": "duìmiàn",
-   "m": "seberang, berhadapan"
+   "m": "seberang, berhadapan",
+   "ex": "银行就在学校对面。 Yínháng jiù zài xuéxiào duìmiàn. — Bank ada di seberang sekolah."
   },
   {
    "id": "1245",
    "h": "各地",
    "p": "gèdì",
-   "m": "berbagai tempat"
+   "m": "berbagai tempat",
+   "ex": "全国各地都下雪了。 Quánguó gèdì dōu xià xuě le. — Salju turun di berbagai tempat di seluruh negeri."
   },
   {
    "id": "1341",
    "h": "家乡",
    "p": "jiāxiāng",
-   "m": "kampung halaman"
+   "m": "kampung halaman",
+   "ex": "我很想念我的家乡。 Wǒ hěn xiǎngniàn wǒ de jiāxiāng. — Aku sangat rindu kampung halamanku."
   },
   {
    "id": "1371",
    "h": "郊区",
    "p": "jiāoqū",
-   "m": "pinggiran kota"
+   "m": "pinggiran kota",
+   "ex": "他们住在郊区。 Tāmen zhù zài jiāoqū. — Mereka tinggal di pinggiran kota."
   },
   {
    "id": "1456",
    "h": "老家",
    "p": "lǎojiā",
-   "m": "kampung halaman"
+   "m": "kampung halaman",
+   "ex": "过年我要回老家。 Guònián wǒ yào huí lǎojiā. — Waktu Imlek aku akan pulang kampung."
   },
   {
    "id": "1519",
    "h": "目的地",
    "p": "mùdìdì",
-   "m": "tempat tujuan"
+   "m": "tempat tujuan",
+   "ex": "我们已经到达目的地了。 Wǒmen yǐjīng dàodá mùdìdì le. — Kita sudah sampai di tempat tujuan."
   },
   {
    "id": "1522",
    "h": "南部",
    "p": "nánbù",
-   "m": "bagian selatan"
+   "m": "bagian selatan",
+   "ex": "广州在中国南部。 Guǎngzhōu zài Zhōngguó nánbù. — Guangzhou ada di bagian selatan Tiongkok."
   },
   {
    "id": "1528",
    "h": "内",
    "p": "nèi",
-   "m": "dalam, di dalam"
+   "m": "dalam, di dalam",
+   "ex": "请在三天内完成。 Qǐng zài sān tiān nèi wánchéng. — Tolong selesaikan dalam tiga hari."
   },
   {
    "id": "1537",
    "h": "农村",
    "p": "nóngcūn",
-   "m": "pedesaan"
+   "m": "pedesaan",
+   "ex": "我小时候在农村长大。 Wǒ xiǎoshíhou zài nóngcūn zhǎngdà. — Waktu kecil aku dibesarkan di pedesaan."
   },
   {
    "id": "1577",
    "h": "前方",
    "p": "qiánfāng",
-   "m": "di depan, arah depan"
+   "m": "di depan, arah depan",
+   "ex": "前方到站是北京站。 Qiánfāng dào zhàn shì Běijīng zhàn. — Stasiun berikutnya adalah Stasiun Beijing."
   },
   {
    "id": "1593",
    "h": "区",
    "p": "qū",
-   "m": "wilayah, distrik"
+   "m": "wilayah, distrik",
+   "ex": "我住在海淀区。 Wǒ zhù zài Hǎidiàn qū. — Aku tinggal di distrik Haidian."
   },
   {
    "id": "1601",
    "h": "全球",
    "p": "quánqiú",
-   "m": "seluruh dunia, global"
+   "m": "seluruh dunia, global",
+   "ex": "这首歌在全球都很流行。 Zhè shǒu gē zài quánqiú dōu hěn liúxíng. — Lagu ini populer di seluruh dunia."
   },
   {
    "id": "1623",
    "h": "入口",
    "p": "rùkǒu",
-   "m": "pintu masuk"
+   "m": "pintu masuk",
+   "ex": "入口在左边。 Rùkǒu zài zuǒbian. — Pintu masuknya di sebelah kiri."
   },
   {
    "id": "1650",
    "h": "省",
    "p": "shěng",
-   "m": "provinsi"
+   "m": "provinsi",
+   "ex": "广东省在中国南部。 Guǎngdōng shěng zài Zhōngguó nánbù. — Provinsi Guangdong ada di Tiongkok bagian selatan."
   },
   {
    "id": "1674",
    "h": "市区",
    "p": "shìqū",
-   "m": "pusat kota"
+   "m": "pusat kota",
+   "ex": "市区的房子很贵。 Shìqū de fángzi hěn guì. — Rumah di pusat kota mahal."
   },
   {
    "id": "1682",
    "h": "首都",
    "p": "shǒudū",
-   "m": "ibu kota"
+   "m": "ibu kota",
+   "ex": "北京是中国的首都。 Běijīng shì Zhōngguó de shǒudū. — Beijing adalah ibu kota Tiongkok."
   },
   {
    "id": "1788",
    "h": "西部",
    "p": "xībù",
-   "m": "bagian barat"
+   "m": "bagian barat",
+   "ex": "中国西部有很多高山。 Zhōngguó xībù yǒu hěn duō gāoshān. — Di bagian barat Tiongkok banyak gunung tinggi."
   },
   {
    "id": "1842",
    "h": "亚洲",
    "p": "Yàzhōu",
-   "m": "Asia"
+   "m": "Asia",
+   "ex": "中国和印度尼西亚都在亚洲。 Zhōngguó hé Yìndùníxīyà dōu zài Yàzhōu. — Tiongkok dan Indonesia sama-sama di Asia."
   },
   {
    "id": "1853",
    "h": "眼前",
    "p": "yǎnqián",
-   "m": "di depan mata"
+   "m": "di depan mata",
+   "ex": "机会就在你的眼前。 Jīhuì jiù zài nǐ de yǎnqián. — Kesempatan ada di depan matamu."
   },
   {
    "id": "1867",
    "h": "以内",
    "p": "yǐnèi",
-   "m": "di dalam, dalam batas"
+   "m": "di dalam, dalam batas",
+   "ex": "请在一周以内交作业。 Qǐng zài yì zhōu yǐnèi jiāo zuòyè. — Tolong kumpulkan PR dalam satu minggu."
   },
   {
    "id": "1942",
    "h": "之间",
    "p": "zhījiān",
-   "m": "di antara"
+   "m": "di antara",
+   "ex": "我和他之间没有问题。 Wǒ hé tā zhījiān méiyǒu wèntí. — Antara aku dan dia tidak ada masalah."
   },
   {
    "id": "1945",
    "h": "之中",
    "p": "zhīzhōng",
-   "m": "di antara, di tengah"
+   "m": "di antara, di tengah",
+   "ex": "在这些同学之中，他最高。 Zài zhèxiē tóngxué zhīzhōng, tā zuì gāo. — Di antara teman-teman ini, dialah yang paling tinggi."
   },
   {
    "id": "1963",
    "h": "周围",
    "p": "zhōuwéi",
-   "m": "sekeliling, sekitar"
+   "m": "sekeliling, sekitar",
+   "ex": "学校周围有很多饭馆。 Xuéxiào zhōuwéi yǒu hěn duō fànguǎn. — Di sekitar sekolah banyak rumah makan."
   }
  ]
 }

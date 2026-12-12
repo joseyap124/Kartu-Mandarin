@@ -2,241 +2,280 @@
  "id": "hsk4-29",
  "title": "HSK 4 · Bab 29: Kata Tugas (3/3)",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1634",
    "h": "稍微",
    "p": "shāowēi",
-   "m": "sedikit, agak"
+   "m": "sedikit, agak",
+   "ex": "请稍微快一点儿。 Qǐng shāowēi kuài yìdiǎnr. — Tolong sedikit lebih cepat."
   },
   {
    "id": "1645",
    "h": "甚至",
    "p": "shènzhì",
-   "m": "bahkan"
+   "m": "bahkan",
+   "ex": "他忙得甚至没时间吃饭。 Tā máng de shènzhì méi shíjiān chī fàn. — Dia sibuk sampai-sampai tidak sempat makan."
   },
   {
    "id": "1657",
    "h": "十分",
    "p": "shífēn",
-   "m": "sangat, sekali"
+   "m": "sangat, sekali",
+   "ex": "我十分感谢你的帮助。 Wǒ shífēn gǎnxiè nǐ de bāngzhù. — Aku sangat berterima kasih atas bantuanmu."
   },
   {
    "id": "1660",
    "h": "实际上",
    "p": "shíjìshàng",
-   "m": "sebenarnya, pada kenyataannya"
+   "m": "sebenarnya, pada kenyataannya",
+   "ex": "实际上他早就知道了。 Shíjìshàng tā zǎo jiù zhīdào le. — Sebenarnya dia sudah tahu dari dulu."
   },
   {
    "id": "1670",
    "h": "是否",
    "p": "shìfǒu",
-   "m": "apakah"
+   "m": "apakah",
+   "ex": "你是否同意？ Nǐ shìfǒu tóngyì? — Apakah kamu setuju?"
   },
   {
    "id": "1683",
    "h": "首先",
    "p": "shǒuxiān",
-   "m": "pertama-tama"
+   "m": "pertama-tama",
+   "ex": "首先，我要感谢大家。 Shǒuxiān, wǒ yào gǎnxiè dàjiā. — Pertama-tama, saya ingin berterima kasih kepada semuanya."
   },
   {
    "id": "1696",
    "h": "顺便",
    "p": "shùnbiàn",
-   "m": "sekalian"
+   "m": "sekalian",
+   "ex": "你去超市的时候，顺便帮我买瓶水。 Nǐ qù chāoshì de shíhou, shùnbiàn bāng wǒ mǎi píng shuǐ. — Kalau kamu ke supermarket, sekalian belikan aku sebotol air."
   },
   {
    "id": "1710",
    "h": "随着",
    "p": "suízhe",
-   "m": "seiring dengan"
+   "m": "seiring dengan",
+   "ex": "随着时间的变化，城市越来越漂亮了。 Suízhe shíjiān de biànhuà, chéngshì yuè lái yuè piàoliang le. — Seiring berjalannya waktu, kota ini makin indah."
   },
   {
    "id": "1747",
    "h": "同时",
    "p": "tóngshí",
-   "m": "pada saat yang sama; sekaligus"
+   "m": "pada saat yang sama; sekaligus",
+   "ex": "他们同时到了。 Tāmen tóngshí dào le. — Mereka tiba bersamaan."
   },
   {
    "id": "1766",
    "h": "往往",
    "p": "wǎngwǎng",
-   "m": "sering kali"
+   "m": "sering kali",
+   "ex": "周末商场里往往人很多。 Zhōumò shāngchǎng li wǎngwǎng rén hěn duō. — Akhir pekan mal sering kali ramai."
   },
   {
    "id": "1771",
    "h": "为",
    "p": "wéi",
-   "m": "menjadi, sebagai"
+   "m": "menjadi, sebagai",
+   "ex": "大家选他为班长。 Dàjiā xuǎn tā wéi bānzhǎng. — Semua memilih dia sebagai ketua kelas."
   },
   {
    "id": "1781",
    "h": "无",
    "p": "wú",
-   "m": "tidak ada, tanpa"
+   "m": "tidak ada, tanpa",
+   "ex": "听了这些话，他无话可说。 Tīngle zhèxiē huà, tā wú huà kě shuō. — Mendengar kata-kata itu, dia tidak bisa berkata apa-apa."
   },
   {
    "id": "1782",
    "h": "无法",
    "p": "wúfǎ",
-   "m": "tidak bisa, tidak mampu"
+   "m": "tidak bisa, tidak mampu",
+   "ex": "我无法相信这是真的。 Wǒ wúfǎ xiāngxìn zhè shì zhēn de. — Aku tidak bisa percaya ini benar."
   },
   {
    "id": "1784",
    "h": "无论",
    "p": "wúlùn",
-   "m": "tidak peduli, bagaimanapun"
+   "m": "tidak peduli, bagaimanapun",
+   "ex": "无论多难，我都要学好汉语。 Wúlùn duō nán, wǒ dōu yào xué hǎo Hànyǔ. — Sesulit apa pun, aku akan menguasai bahasa Mandarin."
   },
   {
    "id": "1803",
    "h": "相比",
    "p": "xiāngbǐ",
-   "m": "dibandingkan dengan"
+   "m": "dibandingkan dengan",
+   "ex": "和去年相比，今年冷多了。 Hé qùnián xiāngbǐ, jīnnián lěng duō le. — Dibandingkan tahun lalu, tahun ini jauh lebih dingin."
   },
   {
    "id": "1805",
    "h": "相互",
    "p": "xiānghù",
-   "m": "saling"
+   "m": "saling",
+   "ex": "同事之间要相互帮助。 Tóngshì zhījiān yào xiānghù bāngzhù. — Sesama rekan kerja harus saling membantu."
   },
   {
    "id": "1828",
    "h": "性",
    "p": "xìng",
-   "m": "(akhiran: sifat, -itas)"
+   "m": "(akhiran: sifat, -itas)",
+   "ex": "这个问题很有代表性。 Zhège wèntí hěn yǒu dàibiǎoxìng. — Masalah ini sangat mewakili."
   },
   {
    "id": "1859",
    "h": "要是",
    "p": "yàoshi",
-   "m": "jika, kalau"
+   "m": "jika, kalau",
+   "ex": "要是明天下雨，我们就不去了。 Yàoshi míngtiān xià yǔ, wǒmen jiù bú qù le. — Kalau besok hujan, kita tidak pergi."
   },
   {
    "id": "1861",
    "h": "也许",
    "p": "yěxǔ",
-   "m": "mungkin"
+   "m": "mungkin",
+   "ex": "他也许不知道这件事。 Tā yěxǔ bù zhīdào zhè jiàn shì. — Mungkin dia tidak tahu hal ini."
   },
   {
    "id": "1865",
    "h": "一切",
    "p": "yíqiè",
-   "m": "segala, semua"
+   "m": "segala, semua",
+   "ex": "一切都准备好了。 Yíqiè dōu zhǔnbèi hǎo le. — Semuanya sudah siap."
   },
   {
    "id": "1866",
    "h": "已",
    "p": "yǐ",
-   "m": "sudah"
+   "m": "sudah",
+   "ex": "飞机已起飞。 Fēijī yǐ qǐfēi. — Pesawat sudah lepas landas."
   },
   {
    "id": "1871",
    "h": "因此",
    "p": "yīncǐ",
-   "m": "oleh karena itu"
+   "m": "oleh karena itu",
+   "ex": "他生病了，因此没来上课。 Tā shēngbìng le, yīncǐ méi lái shàngkè. — Dia sakit, oleh karena itu tidak masuk kelas."
   },
   {
    "id": "1879",
    "h": "用来",
    "p": "yònglái",
-   "m": "digunakan untuk"
+   "m": "digunakan untuk",
+   "ex": "这个房间用来开会。 Zhège fángjiān yònglái kāihuì. — Ruangan ini digunakan untuk rapat."
   },
   {
    "id": "1880",
    "h": "用于",
    "p": "yòngyú",
-   "m": "dipakai untuk"
+   "m": "dipakai untuk",
+   "ex": "这笔钱用于买书。 Zhè bǐ qián yòngyú mǎi shū. — Uang ini dipakai untuk membeli buku."
   },
   {
    "id": "1884",
    "h": "由",
    "p": "yóu",
-   "m": "oleh, dari"
+   "m": "oleh, dari",
+   "ex": "这件事由我负责。 Zhè jiàn shì yóu wǒ fùzé. — Urusan ini menjadi tanggung jawabku."
   },
   {
    "id": "1886",
    "h": "尤其",
    "p": "yóuqí",
-   "m": "terutama"
+   "m": "terutama",
+   "ex": "我喜欢水果，尤其是西瓜。 Wǒ xǐhuan shuǐguǒ, yóuqí shì xīguā. — Aku suka buah, terutama semangka."
   },
   {
    "id": "1888",
    "h": "由于",
    "p": "yóuyú",
-   "m": "karena, disebabkan"
+   "m": "karena, disebabkan",
+   "ex": "由于下雨，比赛推迟了。 Yóuyú xià yǔ, bǐsài tuīchí le. — Karena hujan, pertandingan ditunda."
   },
   {
    "id": "1896",
    "h": "于是",
    "p": "yúshì",
-   "m": "maka, lalu"
+   "m": "maka, lalu",
+   "ex": "天黑了，于是我们回家了。 Tiān hēi le, yúshì wǒmen huí jiā le. — Hari sudah gelap, maka kami pulang."
   },
   {
    "id": "1897",
    "h": "与",
    "p": "yǔ",
-   "m": "dan; dengan"
+   "m": "dan; dengan",
+   "ex": "这件事与你无关。 Zhè jiàn shì yǔ nǐ wúguān. — Hal ini tidak ada hubungannya denganmu."
   },
   {
    "id": "1900",
    "h": "原来",
    "p": "yuánlái",
-   "m": "semula; ternyata"
+   "m": "semula; ternyata",
+   "ex": "原来是你啊！ Yuánlái shì nǐ a! — Ternyata kamu!"
   },
   {
    "id": "1914",
    "h": "再次",
    "p": "zàicì",
-   "m": "sekali lagi"
+   "m": "sekali lagi",
+   "ex": "再次感谢你的帮助。 Zàicì gǎnxiè nǐ de bāngzhù. — Sekali lagi terima kasih atas bantuanmu."
   },
   {
    "id": "1915",
    "h": "再说",
    "p": "zàishuō",
-   "m": "nanti saja; lagi pula"
+   "m": "nanti saja; lagi pula",
+   "ex": "这件事以后再说吧。 Zhè jiàn shì yǐhòu zàishuō ba. — Soal ini nanti saja kita bicarakan."
   },
   {
    "id": "1926",
    "h": "者",
    "p": "zhě",
-   "m": "(akhiran: orang yang…, -wan)"
+   "m": "(akhiran: orang yang…, -wan)",
+   "ex": "他是这本书的作者，也是一名学者。 Tā shì zhè běn shū de zuòzhě, yě shì yì míng xuézhě. — Dia penulis buku ini, juga seorang cendekiawan."
   },
   {
    "id": "1938",
    "h": "之",
    "p": "zhī",
-   "m": "(partikel kepemilikan, formal: dari)"
+   "m": "(partikel kepemilikan, formal: dari)",
+   "ex": "他是我最好的朋友之一。 Tā shì wǒ zuì hǎo de péngyou zhī yī. — Dia salah satu sahabat terbaikku."
   },
   {
    "id": "1953",
    "h": "只好",
    "p": "zhǐhǎo",
-   "m": "terpaksa"
+   "m": "terpaksa",
+   "ex": "没有车了，我们只好走回去。 Méiyǒu chē le, wǒmen zhǐhǎo zǒu huíqu. — Tidak ada kendaraan, kami terpaksa jalan kaki pulang."
   },
   {
    "id": "1956",
    "h": "至少",
    "p": "zhìshǎo",
-   "m": "setidaknya, paling sedikit"
+   "m": "setidaknya, paling sedikit",
+   "ex": "我每天至少学习一个小时。 Wǒ měi tiān zhìshǎo xuéxí yí ge xiǎoshí. — Setiap hari aku belajar paling sedikit satu jam."
   },
   {
    "id": "1980",
    "h": "自",
    "p": "zì",
-   "m": "dari, sejak"
+   "m": "dari, sejak",
+   "ex": "本店营业时间自早上九点开始。 Běn diàn yíngyè shíjiān zì zǎoshang jiǔ diǎn kāishǐ. — Jam buka toko kami mulai pukul sembilan pagi."
   },
   {
    "id": "1990",
    "h": "左右",
    "p": "zuǒyòu",
-   "m": "kira-kira, sekitar; kiri dan kanan"
+   "m": "kira-kira, sekitar; kiri dan kanan",
+   "ex": "他三十岁左右。 Tā sānshí suì zuǒyòu. — Umurnya sekitar tiga puluh tahun."
   },
   {
    "id": "1996",
    "h": "作为",
    "p": "zuòwéi",
-   "m": "sebagai"
+   "m": "sebagai",
+   "ex": "作为学生，学习最重要。 Zuòwéi xuésheng, xuéxí zuì zhòngyào. — Sebagai pelajar, belajar adalah yang terpenting."
   }
  ]
 }

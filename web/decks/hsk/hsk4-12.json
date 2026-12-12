@@ -2,241 +2,280 @@
  "id": "hsk4-12",
  "title": "HSK 4 · Bab 12: Uang & Belanja",
  "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1092",
    "h": "出租",
    "p": "chūzū",
-   "m": "menyewakan"
+   "m": "menyewakan",
+   "ex": "他把房子出租了。 Tā bǎ fángzi chūzū le. — Dia menyewakan rumahnya."
   },
   {
    "id": "1108",
    "h": "存",
    "p": "cún",
-   "m": "menyimpan, menabung"
+   "m": "menyimpan, menabung",
+   "ex": "我每个月存一点儿钱。 Wǒ měi ge yuè cún yìdiǎnr qián. — Setiap bulan aku menabung sedikit uang."
   },
   {
    "id": "1121",
    "h": "打折",
    "p": "dǎzhé",
-   "m": "memberi diskon"
+   "m": "memberi diskon",
+   "ex": "这家商店的衣服都在打折。 Zhè jiā shāngdiàn de yīfu dōu zài dǎzhé. — Baju di toko ini semuanya sedang diskon."
   },
   {
    "id": "1150",
    "h": "低价",
    "p": "dījià",
-   "m": "harga murah"
+   "m": "harga murah",
+   "ex": "这家店低价卖水果。 Zhè jiā diàn dījià mài shuǐguǒ. — Toko ini menjual buah dengan harga murah."
   },
   {
    "id": "1163",
    "h": "订",
    "p": "dìng",
-   "m": "memesan"
+   "m": "memesan",
+   "ex": "我已经订好了酒店。 Wǒ yǐjīng dìng hǎo le jiǔdiàn. — Aku sudah memesan hotel."
   },
   {
    "id": "1196",
    "h": "房租",
    "p": "fángzū",
-   "m": "uang sewa rumah"
+   "m": "uang sewa rumah",
+   "ex": "这里的房租很贵。 Zhèlǐ de fángzū hěn guì. — Sewa rumah di sini mahal."
   },
   {
    "id": "1199",
    "h": "费",
    "p": "fèi",
-   "m": "biaya; memboroskan"
+   "m": "biaya; memboroskan",
+   "ex": "这样做太费时间了。 Zhèyàng zuò tài fèi shíjiān le. — Cara begini terlalu membuang waktu."
   },
   {
    "id": "1200",
    "h": "费用",
    "p": "fèiyong",
-   "m": "biaya"
+   "m": "biaya",
+   "ex": "旅游的费用一共是多少？ Lǚyóu de fèiyong yígòng shì duōshao? — Biaya wisatanya totalnya berapa?"
   },
   {
    "id": "1209",
    "h": "付",
    "p": "fù",
-   "m": "membayar"
+   "m": "membayar",
+   "ex": "我来付钱。 Wǒ lái fù qián. — Biar aku yang bayar."
   },
   {
    "id": "1236",
    "h": "高价",
    "p": "gāojià",
-   "m": "harga tinggi"
+   "m": "harga tinggi",
+   "ex": "他用高价买了这幅画。 Tā yòng gāojià mǎile zhè fú huà. — Dia membeli lukisan ini dengan harga tinggi."
   },
   {
    "id": "1257",
    "h": "工资",
    "p": "gōngzī",
-   "m": "gaji"
+   "m": "gaji",
+   "ex": "他每个月的工资很高。 Tā měi ge yuè de gōngzī hěn gāo. — Gaji bulanannya tinggi."
   },
   {
    "id": "1261",
    "h": "购买",
    "p": "gòumǎi",
-   "m": "membeli"
+   "m": "membeli",
+   "ex": "你可以在网上购买车票。 Nǐ kěyǐ zài wǎngshang gòumǎi chēpiào. — Kamu bisa membeli tiket di internet."
   },
   {
    "id": "1262",
    "h": "购物",
    "p": "gòuwù",
-   "m": "berbelanja"
+   "m": "berbelanja",
+   "ex": "周末我喜欢去商场购物。 Zhōumò wǒ xǐhuan qù shāngchǎng gòuwù. — Akhir pekan aku suka belanja ke mal."
   },
   {
    "id": "1277",
    "h": "逛",
    "p": "guàng",
-   "m": "jalan-jalan (ke toko)"
+   "m": "jalan-jalan (ke toko)",
+   "ex": "我们去逛商场吧。 Wǒmen qù guàng shāngchǎng ba. — Ayo kita jalan-jalan ke mal."
   },
   {
    "id": "1295",
    "h": "红包",
    "p": "hóngbāo",
-   "m": "angpao"
+   "m": "angpao",
+   "ex": "过年的时候，孩子们都会收到红包。 Guònián de shíhou, háizimen dōu huì shōudào hóngbāo. — Waktu Imlek, anak-anak menerima angpao."
   },
   {
    "id": "1315",
    "h": "货",
    "p": "huò",
-   "m": "barang, barang dagangan"
+   "m": "barang, barang dagangan",
+   "ex": "这家店的货都很便宜。 Zhè jiā diàn de huò dōu hěn piányi. — Barang di toko ini murah semua."
   },
   {
    "id": "1346",
    "h": "价格",
    "p": "jiàgé",
-   "m": "harga"
+   "m": "harga",
+   "ex": "这里的价格比较便宜。 Zhèlǐ de jiàgé bǐjiào piányi. — Harga di sini relatif murah."
   },
   {
    "id": "1347",
    "h": "价钱",
    "p": "jiàqián",
-   "m": "harga"
+   "m": "harga",
+   "ex": "价钱合适我就买。 Jiàqián héshì wǒ jiù mǎi. — Kalau harganya cocok aku beli."
   },
   {
    "id": "1360",
    "h": "奖金",
    "p": "jiǎngjīn",
-   "m": "bonus, uang hadiah"
+   "m": "bonus, uang hadiah",
+   "ex": "年底公司会发奖金。 Niándǐ gōngsī huì fā jiǎngjīn. — Akhir tahun perusahaan akan memberi bonus."
   },
   {
    "id": "1364",
    "h": "降价",
    "p": "jiàngjià",
-   "m": "menurunkan harga"
+   "m": "menurunkan harga",
+   "ex": "这些衣服都降价了。 Zhèxiē yīfu dōu jiàngjià le. — Baju-baju ini sudah turun harga."
   },
   {
    "id": "1384",
    "h": "节约",
    "p": "jiéyuē",
-   "m": "berhemat"
+   "m": "berhemat",
+   "ex": "我们要节约用水。 Wǒmen yào jiéyuē yòng shuǐ. — Kita harus berhemat air."
   },
   {
    "id": "1385",
    "h": "结账",
    "p": "jiézhàng",
-   "m": "membayar tagihan"
+   "m": "membayar tagihan",
+   "ex": "服务员，结账！ Fúwùyuán, jiézhàng! — Pelayan, minta tagihannya!"
   },
   {
    "id": "1396",
    "h": "经济",
    "p": "jīngjì",
-   "m": "ekonomi"
+   "m": "ekonomi",
+   "ex": "中国的经济发展得很快。 Zhōngguó de jīngjì fāzhǎn de hěn kuài. — Ekonomi Tiongkok berkembang pesat."
   },
   {
    "id": "1443",
    "h": "快递",
    "p": "kuàidì",
-   "m": "jasa kurir, paket kiriman"
+   "m": "jasa kurir, paket kiriman",
+   "ex": "你的快递到了。 Nǐ de kuàidì dào le. — Paketmu sudah datang."
   },
   {
    "id": "1453",
    "h": "浪费",
    "p": "làngfèi",
-   "m": "memboroskan"
+   "m": "memboroskan",
+   "ex": "不要浪费粮食。 Búyào làngfèi liángshi. — Jangan membuang-buang makanan."
   },
   {
    "id": "1477",
    "h": "零花钱",
    "p": "línghuāqián",
-   "m": "uang saku"
+   "m": "uang saku",
+   "ex": "妈妈每周给我零花钱。 Māma měi zhōu gěi wǒ línghuāqián. — Ibu memberiku uang saku setiap minggu."
   },
   {
    "id": "1478",
    "h": "零钱",
    "p": "língqián",
-   "m": "uang receh, uang kecil"
+   "m": "uang receh, uang kecil",
+   "ex": "你有零钱吗？ Nǐ yǒu língqián ma? — Kamu punya uang receh?"
   },
   {
    "id": "1508",
    "h": "免费",
    "p": "miǎnfèi",
-   "m": "gratis"
+   "m": "gratis",
+   "ex": "这个博物馆免费参观。 Zhège bówùguǎn miǎnfèi cānguān. — Museum ini gratis dikunjungi."
   },
   {
    "id": "1544",
    "h": "牌",
    "p": "pái",
-   "m": "papan nama, merek; kartu (permainan)"
+   "m": "papan nama, merek; kartu (permainan)",
+   "ex": "门上挂着一个牌。 Mén shang guàzhe yí ge pái. — Di pintu tergantung sebuah papan."
   },
   {
    "id": "1547",
    "h": "牌子",
    "p": "páizi",
-   "m": "papan nama, merek"
+   "m": "papan nama, merek",
+   "ex": "你的手机是什么牌子的？ Nǐ de shǒujī shì shénme páizi de? — HP-mu merek apa?"
   },
   {
    "id": "1649",
    "h": "生意",
    "p": "shēngyi",
-   "m": "bisnis, dagang"
+   "m": "bisnis, dagang",
+   "ex": "他在做服装生意。 Tā zài zuò fúzhuāng shēngyi. — Dia berbisnis pakaian."
   },
   {
    "id": "1669",
    "h": "市场",
    "p": "shìchǎng",
-   "m": "pasar"
+   "m": "pasar",
+   "ex": "妈妈每天早上去市场买菜。 Māma měi tiān zǎoshang qù shìchǎng mǎi cài. — Ibu ke pasar belanja sayur setiap pagi."
   },
   {
    "id": "1677",
    "h": "收费",
    "p": "shōufèi",
-   "m": "memungut biaya"
+   "m": "memungut biaya",
+   "ex": "这个停车场不收费。 Zhège tíngchēchǎng bù shōufèi. — Tempat parkir ini tidak dipungut biaya."
   },
   {
    "id": "1678",
    "h": "收入",
    "p": "shōurù",
-   "m": "berpenghasilan; pendapatan"
+   "m": "berpenghasilan; pendapatan",
+   "ex": "他的收入不高。 Tā de shōurù bù gāo. — Pendapatannya tidak tinggi."
   },
   {
    "id": "1765",
    "h": "网购",
    "p": "wǎnggòu",
-   "m": "belanja online"
+   "m": "belanja online",
+   "ex": "现在很多人喜欢网购。 Xiànzài hěn duō rén xǐhuan wǎnggòu. — Sekarang banyak orang suka belanja online."
   },
   {
    "id": "1797",
    "h": "现金",
    "p": "xiànjīn",
-   "m": "uang tunai"
+   "m": "uang tunai",
+   "ex": "现在很多人不用现金了。 Xiànzài hěn duō rén bú yòng xiànjīn le. — Sekarang banyak orang tidak memakai uang tunai lagi."
   },
   {
    "id": "1940",
    "h": "支付",
    "p": "zhīfù",
-   "m": "membayar"
+   "m": "membayar",
+   "ex": "可以用手机支付吗？ Kěyǐ yòng shǒujī zhīfù ma? — Boleh bayar pakai HP?"
   },
   {
    "id": "1973",
    "h": "赚",
    "p": "zhuàn",
-   "m": "menghasilkan uang, untung"
+   "m": "menghasilkan uang, untung",
+   "ex": "他做生意赚了很多钱。 Tā zuò shēngyi zhuànle hěn duō qián. — Dia mendapat banyak uang dari berbisnis."
   },
   {
    "id": "1986",
    "h": "租",
    "p": "zū",
-   "m": "menyewa"
+   "m": "menyewa",
+   "ex": "我在学校附近租了一个房子。 Wǒ zài xuéxiào fùjìn zūle yí ge fángzi. — Aku menyewa rumah dekat sekolah."
   }
  ]
 }
