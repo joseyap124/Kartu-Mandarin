@@ -4,4 +4,10 @@
     <string name="title_activity_main">Kartu Mandarin</string>
     <string name="package_name">com.joseyap.kartumandarin</string>
     <string name="custom_url_scheme">com.joseyap.kartumandarin</string>
+    <string name="widget_name">Kata hari ini</string>
+    <string name="widget_desc">Satu kata Mandarin dari set Anda setiap hari</string>
+    <string name="widget_label">KATA HARI INI</string>
+    <string name="widget_empty">Buka Kartu Mandarin untuk memulai</string>
+    <string name="widget_due">%1$d kartu perlu diulas</string>
+    <string name="widget_open">Ketuk untuk belajar</string>
 </resources>

@@ -1,6 +1,7 @@
 package com.joseyap.kartumandarin;
 
 import android.content.Intent;
+import android.os.Bundle;
 import com.getcapacitor.BridgeActivity;
 import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginHandle;
@@ -11,6 +12,13 @@ import ee.forgr.capacitor.social.login.SocialLoginPlugin;
 // Masuk dengan Google yang meminta izin Google Drive (sinkronisasi) membuka layar izin Google.
 // Hasilnya kembali ke sini dan diteruskan ke plugin SocialLogin (@capgo/capacitor-social-login).
 public class MainActivity extends BridgeActivity implements ModifiedMainActivityForSocialLoginPlugin {
+
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        // Plugin milik aplikasi ini sendiri (widget "Kata hari ini"); harus didaftarkan sebelum super.onCreate.
+        registerPlugin(WidgetPlugin.class);
+        super.onCreate(savedInstanceState);
+    }
 
     @Override
     public void onActivityResult(int requestCode, int resultCode, Intent data) {

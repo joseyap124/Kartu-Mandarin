@@ -96,7 +96,7 @@ export function toSyncFile(S, device, now = Date.now()) {
     app: 'kartu-mandarin', v: 1, saved: now,
     decks: S.decks, tomb: S.tomb || {}, removed: S.removed || [],
     streak: S.streak, logs: { ...(S.logsOther || {}), [device]: S.log || {} },
-    reads: S.reads || {}, myReads: S.myReads || [],
+    reads: S.reads || {}, myReads: S.myReads || [], exams: S.exams || {},
   };
 }
 
@@ -124,7 +124,12 @@ export function mergeState(S, remote, device) {
     if (!have || (o.mt || o.at || 0) >= (have.mt || have.at || 0)) mine.set(o.id, o);
   }
   const myReads = [...mine.values()].filter((o) => !(tomb[`read:${o.id}`] >= (o.mt || o.at || 0))).sort((x, y) => (y.at || 0) - (x.at || 0));
-  return { ...S, decks, tomb, removed, streak, logsOther, reads, myReads };
+  const exams = { ...(remote.exams || {}) };
+  for (const [lv, e] of Object.entries(S.exams || {})) {
+    const o = exams[lv];
+    exams[lv] = !o ? e : { ...((e.at || 0) >= (o.at || 0) ? e : o), best: Math.max(e.best || 0, o.best || 0) };
+  }
+  return { ...S, decks, tomb, removed, streak, logsOther, reads, myReads, exams };
 }
 
 /** Answers per day from every device: { day: [total, right] }. */

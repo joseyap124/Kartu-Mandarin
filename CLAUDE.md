@@ -49,6 +49,14 @@ Kata seperti itu diperbaiki dengan mengganti katanya, menambahkannya ke glosariu
 pemisah `_` bila pemotongan katanya keliru (`每个_人`). Untuk pinyin yang salah pilih, tambahkan `{bacaan}`
 sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/hanzi-font.py`.
 
+## Latihan, ujian, widget
+
+- Susun kalimat dan Dikte memakai kalimat `readings.json` lewat `web/lib/sentence.js`; Ujian HSK memakai
+  `dict.json` lewat `web/lib/exam.js`. Keduanya murni dan dites di `test/`.
+- Widget Android: `WordWidget.java` (tampilan) dan `WidgetPlugin.java` (plugin lokal `KartuWidget`, didaftarkan di
+  `MainActivity.onCreate`). Aplikasi mengirim 30 kata dan waktu jatuh tempo kartu lewat `pushWidget()`.
+- Rekam suara memakai `MediaRecorder`; izin `RECORD_AUDIO` ada di `AndroidManifest.xml`.
+
 ## Sinkronisasi Google
 
 - Aturan penggabungan ada di `web/lib/merge.js` (murni, dites di `test/merge.test.js`). Setiap kartu dan set

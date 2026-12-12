@@ -545,3 +545,95 @@ test('sync: two devices merge through Google Drive (Google and Drive are simulat
   await B.waitForSelector('#sync-in');
   await A.close(); await B.close();
 });
+
+test('latihan: susun kalimat checks the order, dikte checks pinyin, both log answers', async () => {
+  const { page, errors } = await open();
+  assert.match(await page.locator('.goal').innerText(), /Target harian: 0 dari 20/);
+  await page.locator('a[href="#latihan"]').click();
+  await page.locator('a[href="#latihan/2"]').click();
+  await page.locator('a[href="#susun/2"]').click();
+  await page.waitForSelector('.bank .wtile');
+  await shot(page, '21-susun');
+  // Build the right order from the sentence the page is asking about.
+  const right = await page.evaluate(async () => {
+    const tr = document.querySelector('.trq').textContent;
+    const all = await (await fetch('readings.json')).json();
+    for (const p of all) for (const para of p.ps) for (const s of para) if (s[2] === tr) return s[1].filter((t) => /\p{Script=Han}/u.test(t[0])).map((t) => t[0]);
+    return null;
+  });
+  assert.ok(right, 'sentence found');
+  for (const w of right) await page.locator('.bank .wtile:not([disabled])', { hasText: new RegExp(`^${w}$`) }).first().click();
+  await page.locator('#check').click();
+  assert.match(await page.locator('#fb .feedback').innerText(), /Benar/);
+  await page.waitForSelector('.sentans ruby');
+  await shot(page, '22-susun-benar');
+  await page.locator('#cont').click();
+  await page.locator('#idk').click();
+  assert.match(await page.locator('#fb .feedback').innerText(), /Belum tepat/);
+
+  await page.goto(`${URL}#dikte/1`);
+  await page.waitForSelector('#ans');
+  const pin = await page.evaluate(async () => {
+    const all = await (await fetch('readings.json')).json();
+    const hint = document.querySelector('#hinttext').textContent;
+    for (const p of all) for (const para of p.ps) for (const s of para) if (s[2] === hint) return s[1].filter((t) => /\p{Script=Han}/u.test(t[0])).map((t) => t[1]).join(' ');
+    return null;
+  });
+  await page.fill('#ans', pin);
+  await shot(page, '23-dikte');
+  await page.locator('#f button.primary').click();
+  assert.match(await page.locator('#fb .feedback').innerText(), /Benar/);
+  const today = await page.evaluate(() => { const S = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); return Object.values(S.log)[0]; });
+  assert.deepEqual(today, [3, 2]);
+  await page.goto(URL); await page.waitForSelector('.goal');
+  assert.match(await page.locator('.goal').innerText(), /3 dari 20/);
+  await shot(page, '24-home-goal');
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('ujian HSK: 20 timed questions, a score, and a set from the wrong answers', async () => {
+  const { page, errors } = await open();
+  await page.goto(`${URL}#ujian/1`);
+  await page.locator('#go').click();
+  await page.waitForSelector('#clock');
+  await shot(page, '25-ujian');
+  for (let k = 0; k < 20; k++) {
+    assert.match(await page.locator('.lvl').innerText(), new RegExp(`Soal ${k + 1} dari 20`));
+    await page.locator('.opt').first().click();
+  }
+  await page.waitForSelector('.score');
+  const head = await page.locator('.score h2').innerText();
+  assert.match(head, /(Lulus|Belum lulus): \d+ dari 20 benar/);
+  await shot(page, '26-ujian-hasil');
+  const ex = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).exams[1]);
+  assert.equal(typeof ex.best, 'number');
+  if (await page.locator('#xdeck').count()) {
+    await page.locator('#xdeck').click();
+    await page.waitForFunction(() => location.hash.startsWith('#deck/'));
+    await page.waitForSelector('.modes');
+    assert.match(await page.locator('h1').innerText(), /Ujian HSK 1: kata yang salah/);
+  }
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('rekam suara: records with the microphone, then offers play and compare', async () => {
+  const b = await chromium.launch({ ...(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {}), args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'] });
+  const ctx = await b.newContext({ permissions: ['microphone'] });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.goto(`${URL}#word/${encodeURIComponent('你好')}`);
+  await page.locator('[data-rec]').click();
+  await page.waitForSelector('[data-rec].recording');
+  await page.waitForTimeout(600);
+  await page.locator('[data-rec].recording').click();
+  await page.waitForSelector('[data-recplay]');
+  assert.match(await page.locator('[data-rec]').innerText(), /Rekam ulang/);
+  assert.equal(await page.locator('[data-reccmp]').count(), 1);
+  await shot(page, '27-rekam');
+  assert.deepEqual(errors, []);
+  await b.close();
+});

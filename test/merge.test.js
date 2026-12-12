@@ -117,3 +117,12 @@ test('built-in sets made on two devices are one set, matched card by card throug
   assert.equal(out[0].cards[0].star, true);
   assert.equal(out[0].cards[0].reps, 3);
 });
+
+test('exam scores: the best of both devices stays, the newest result is the last one', () => {
+  const S = { decks: [], exams: { 1: { best: 80, last: 70, at: 2 }, 2: { best: 50, last: 50, at: 1 } } };
+  const remote = { app: 'kartu-mandarin', decks: [], exams: { 1: { best: 75, last: 75, at: 1 }, 3: { best: 90, last: 90, at: 1 } } };
+  const out = mergeState(S, remote, 'dev').exams;
+  assert.deepEqual(out[1], { best: 80, last: 70, at: 2 });
+  assert.deepEqual(out[2], { best: 50, last: 50, at: 1 });
+  assert.deepEqual(out[3], { best: 90, last: 90, at: 1 });
+});
