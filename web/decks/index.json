@@ -634,7 +634,7 @@
    "title": "HSK 4 · Bab 3: Tubuh & Kesehatan",
    "desc": "HSK 3.0 (silabus 2025), 29 bab di tingkat 4",
    "count": 33,
-   "rev": 2,
+   "rev": 3,
    "auto": false,
    "group": "HSK 4",
    "mark": "身"
@@ -1481,7 +1481,7 @@
    "title": "HSK 6 · Bab 6: Makanan & Minuman",
    "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
    "count": 40,
-   "rev": 2,
+   "rev": 3,
    "auto": false,
    "group": "HSK 6",
    "mark": "吃"
@@ -1833,7 +1833,7 @@
    "title": "HSK 6 · Bab 38: Kata Kerja & Tindakan (3/6)",
    "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
    "count": 49,
-   "rev": 2,
+   "rev": 3,
    "auto": false,
    "group": "HSK 6",
    "mark": "做"

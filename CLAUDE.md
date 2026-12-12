@@ -26,7 +26,11 @@ ikut di dalam build.
    Untuk hanzi baru, jalankan juga `node scripts/hanzi-info.js dictionary.txt` (komponen/radikal, `dictionary.txt` dari repo makemeahanzi)
    dan `python3 scripts/hanzi-font.py NotoSansSC-Medium.otf` (potongan font hanzi, font dari repo notofonts/noto-cjk). Tanpa dua langkah ini
    hanzi baru tetap tampil, hanya tanpa data komponen dan memakai font bawaan perangkat.
-4. Jalankan `npm test`. Tes memeriksa setiap file di `web/decks` dan kecocokannya dengan index.
+4. Periksa pinyin dengan `node scripts/check-pinyin.js <cedict.json>` (kartu, kalimat contoh, dan bacaan dibandingkan
+   dengan CC-CEDICT). Temuan yang setelah diperiksa ternyata benar dicatat di `ALLOW` beserta alasannya.
+   Pemeriksa ini tidak bisa menangkap hanzi berbacaan ganda yang berdiri sendiri (只 zhī/zhǐ, 还 hái/huán) bila
+   kedua bacaan ada di kamus, jadi kalimat dengan hanzi seperti itu tetap perlu dibaca.
+5. Jalankan `npm test`. Tes memeriksa setiap file di `web/decks` dan kecocokannya dengan index.
    Commit, lalu push ke `main`.
 
 Cara ini hanya bekerja selama repo publik, karena raw.githubusercontent.com tidak bisa membaca repo privat

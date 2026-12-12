@@ -2,7 +2,7 @@
  "id": "hsk6-06",
  "title": "HSK 6 · Bab 6: Makanan & Minuman",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 2,
+ "rev": 3,
  "cards": [
   {
    "id": "3659",
@@ -253,8 +253,8 @@
    "id": "5255",
    "h": "炸",
    "p": "zhà",
-   "m": "menggoreng (deep fry)",
-   "ex": "妈妈在厨房里炸鸡翅。 Māma zài chúfáng li zhà jīchì. — Ibu sedang menggoreng sayap ayam di dapur."
+   "m": "meledak, meledakkan; (lisan) naik pitam",
+   "ex": "气球突然炸了。 Qìqiú tūrán zhà le. — Balonnya tiba-tiba meletus."
   },
   {
    "id": "5270",
