@@ -11,6 +11,7 @@ import { searchWords, wordsWithChar, levelOf } from './lib/search.js';
 import { stamp, mergeState, toSyncFile, allLogs, deckKey } from './lib/merge.js';
 import { sentencesOf, tilesFor, orderOk, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
 import { buildExam, grade, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
+import { audioPlan, sylKeys, sameReading } from './lib/audio.js';
 import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
 
 const KEY = 'kartu-mandarin.v1';
@@ -199,7 +200,42 @@ async function speak(text, slow = 0) {
   // Resolves when the voice has finished, so a recording can be played right after it.
   await new Promise((resolve) => { u.onend = resolve; u.onerror = resolve; synth.speak(u); setTimeout(resolve, 1500 + text.length * 600); });
 }
-const sayBtn = (text, cls = 'icon plain') => `<button type="button" class="${cls}" data-say="${esc(text)}" aria-label="Dengarkan ${esc(text)}">${icon('sound')}</button>`;
+/** A listen button. With the pinyin `p`, a word is played from recordings of exactly that reading. */
+const sayBtn = (text, cls = 'icon plain', p = '') => `<button type="button" class="${cls}" data-say="${esc(text)}"${p ? ` data-py="${esc(p)}"` : ''} aria-label="Dengarkan ${esc(text)}${p ? ` (${esc(p)})` : ''}">${icon('sound')}</button>`;
+
+/* ---------- recorded pronunciation (see lib/audio.js and scripts/audio.js) ---------- */
+
+let AUDIO_INDEX = null;
+const audioIndex = () => AUDIO_INDEX || (AUDIO_INDEX = fetch('audio/index.json').then((r) => (r.ok ? r.json() : null)).catch(() => null));
+let playingFiles = null;
+function stopFiles() { if (playingFiles) playingFiles.forEach((a) => a.pause()); playingFiles = null; }
+async function playFiles(urls, rate = 1) {
+  stopFiles();
+  window.speechSynthesis?.cancel();
+  const els = urls.map((u) => { const a = new Audio(u); a.preload = 'auto'; a.playbackRate = rate; a.preservesPitch = true; return a; });
+  playingFiles = els;
+  // Load every piece first, so the syllables of a word follow each other without gaps.
+  await Promise.all(els.map((a) => (a.readyState >= 3 ? null : new Promise((ok, bad) => { a.oncanplaythrough = ok; a.onerror = () => bad(new Error('audio')); setTimeout(ok, 2500); }))));
+  for (const a of els) {
+    if (playingFiles !== els) return;
+    await new Promise((ok, bad) => { a.onended = ok; a.onerror = () => bad(new Error('audio')); a.play().catch(bad); });
+  }
+}
+/**
+ * Says word `h` read as `p`: a recording of the whole word or of each syllable of `p` when
+ * there is one (Pengaturan → Sumber suara), otherwise the device voice. Sentences go to speak().
+ */
+async function say(h, p, slow = 0) {
+  document.dispatchEvent(new CustomEvent('kartu:say', { detail: { h, p } })); // lets tests see what is said
+  if (S.set.voice !== 'tts' && p) {
+    const plan = audioPlan(h, p, await audioIndex());
+    if (plan) {
+      const urls = plan.word ? [`audio/w/${encodeURIComponent(plan.word)}.mp3`] : plan.syl.map((k) => `audio/s/${k}.mp3`);
+      try { await playFiles(urls, slow ? 0.7 : 1); return; } catch (e) { /* missing or blocked: use the device voice */ }
+    }
+  }
+  await speak(h, slow);
+}
 
 /* ---------- router ---------- */
 
@@ -218,7 +254,7 @@ window.addEventListener('hashchange', route);
 
 app.addEventListener('click', (e) => {
   const s = e.target.closest('[data-say]');
-  if (s) { e.preventDefault(); e.stopPropagation(); speak(s.dataset.say); }
+  if (s) { e.preventDefault(); e.stopPropagation(); if (s.dataset.py) say(s.dataset.say, s.dataset.py); else speak(s.dataset.say); }
 });
 
 /* ---------- home ---------- */
@@ -305,7 +341,7 @@ function deckView(d) {
     </div></div>
     <div class="sec"><h2>${n} kartu</h2><ul class="terms">${d.cards.map((c) => `<li data-id="${esc(c.id)}">
       <a class="wrow" href="${wordHref(String(c.h).trim())}"><span class="h">${hz(c)}</span><span class="p">${py(c.p)}</span><div class="m">${esc(c.m)}</div></a>
-      <div class="row">${sayBtn(c.h)}<button type="button" class="icon plain star" data-star aria-pressed="${c.star}" aria-label="Bintangi">${icon('star', c.star)}</button></div></li>`).join('')}</ul></div>
+      <div class="row">${sayBtn(c.h, undefined, c.p)}<button type="button" class="icon plain star" data-star aria-pressed="${c.star}" aria-label="Bintangi">${icon('star', c.star)}</button></div></li>`).join('')}</ul></div>
     <div class="sec row">
       <button type="button" class="btn" id="copy">Salin sebagai teks</button>
       <button type="button" class="btn" id="reset">Atur ulang kemajuan</button>
@@ -442,8 +478,8 @@ function flashView(d) {
     $('#stage').innerHTML = `<div class="count"><span>${st.i + 1} / ${n}</span>${tracking() ? `<span class="row"><span class="tally no" id="c-no">${st.still.size} masih dipelajari</span> · <span class="tally yes" id="c-yes">${st.known.size} sudah tahu</span></span>` : ''}</div>
       <div class="progress"><i style="width:${(st.i / n) * 100}%"></i></div>
       <div class="card-wrap" id="wrap"><div class="card ${st.flip ? 'flip' : ''}" id="card" role="button" tabindex="0" aria-label="Balik kartu">
-        <div class="face front">${star}${sayBtn(c.h, 'icon plain say')}${front}<span class="hint">Ketuk untuk membalik kartu</span></div>
-        <div class="face back">${star}${sayBtn(c.h, 'icon plain say')}${back}</div></div></div>
+        <div class="face front">${star}${sayBtn(c.h, 'icon plain say', c.p)}${front}<span class="hint">Ketuk untuk membalik kartu</span></div>
+        <div class="face back">${star}${sayBtn(c.h, 'icon plain say', c.p)}${back}</div></div></div>
       ${tracking() ? `<div class="sort"><button type="button" class="btn no" id="no">Masih dipelajari</button>
         <div class="nav"><button type="button" class="icon plain" id="undo" aria-label="Batalkan (Ctrl+Z)" ${st.undo.length ? '' : 'disabled'}>${icon('undo')}</button></div>
         <button type="button" class="btn yes" id="yes">Sudah tahu</button></div>`
@@ -458,12 +494,12 @@ function flashView(d) {
     $('#next')?.addEventListener('click', () => go(1));
     swipe($('#wrap'), (dir) => (tracking() ? mark(dir > 0) : go(dir > 0 ? -1 : 1)));
     // Suara otomatis: read the hanzi as soon as it is on screen.
-    if (S.set.autoSay && frontIsHanzi() && !st.flip) speak(c.h);
+    if (S.set.autoSay && frontIsHanzi() && !st.flip) say(c.h, c.p);
   };
   const flip = () => {
     st.flip = !st.flip;
     $('#card').classList.toggle('flip', st.flip);
-    if (S.set.autoSay && st.flip && !frontIsHanzi()) speak(st.order[st.i].h);
+    if (S.set.autoSay && st.flip && !frontIsHanzi()) say(st.order[st.i].h, st.order[st.i].p);
   };
   const go = (step) => {
     const to = st.i + step;
@@ -549,7 +585,7 @@ function flashView(d) {
     S.set.autoSay = !S.set.autoSay; save();
     e.currentTarget.setAttribute('aria-pressed', S.set.autoSay);
     toast(S.set.autoSay ? 'Hanzi akan dibacakan setiap kali kartu muncul.' : 'Suara otomatis dinonaktifkan. Ketuk ikon suara untuk mendengarkan.');
-    if (S.set.autoSay) speak(st.order[st.i]?.h || '');
+    if (S.set.autoSay) say(st.order[st.i]?.h || '', st.order[st.i]?.p);
   });
   $('#keys').addEventListener('click', showKeys);
   // Keyboard shortcuts follow Quizlet's Flashcards: Space flips, arrows move or sort.
@@ -567,7 +603,7 @@ function flashView(d) {
     else if (k === '2' && live) mark(true);
     else if (k.toLowerCase() === 's' && live) toggleStar();
     else if (k.toLowerCase() === 'a') $('#autosay')?.click();
-    else if (k.toLowerCase() === 'p' && live) speak(st.order[st.i].h);
+    else if (k.toLowerCase() === 'p' && live) say(st.order[st.i].h, st.order[st.i].p);
     else if (k === '?') showKeys();
   };
   document.addEventListener('keydown', keys);
@@ -615,10 +651,12 @@ async function loadDict() {
   const words = [];
   const add = (h, p, m) => {
     if (!h || !/\p{Script=Han}/u.test(h)) return;
-    // One line per reading: the same word from two sets (xuéshēng / xuésheng) merges its meanings.
-    const key = String(p).normalize('NFD').replace(/[\u0300-\u036f\s’'-]/g, '').toLowerCase();
+    // One line per reading: the same word from two sets (xuéshēng / xuésheng) merges its meanings,
+    // but readings with different tones stay apart (只 zhī "ekor" and 只 zhǐ "hanya").
+    // 不 and 一 are written with their changed tone in some sets and not in others: any tone matches.
+    const key = sylKeys(p).map((k, i) => ('不一'.includes([...h][i]) ? `${k.slice(0, -1)}5` : k));
     const list = map.get(h) || [];
-    const row = list.find((x) => x[2] === key);
+    const row = list.find((x) => sameReading(x[2], key));
     if (!row) list.push([p, m, key]);
     else {
       const parts = (t) => String(t).split(/\s*[,;]\s*/).filter(Boolean);
@@ -652,7 +690,9 @@ function showWord(btn) {
   pop.id = 'wpop';
   pop.className = 'wpop';
   pop.setAttribute('role', 'dialog');
-  pop.innerHTML = `<div class="wh hz">${hz({ h: w, p: list[0]?.[0] || '' })}</div>${list.map(([p, m]) => `<div class="wl"><b>${py(p)}</b> ${esc(m)}</div>`).join('')}<a class="wmore" href="${wordHref(w)}">Lihat detail kata</a>`;
+  // The reading: from the text (bacaan words carry it), or the only one the dictionary has.
+  const known = btn.dataset.p || (list.length === 1 ? list[0][0] : '');
+  pop.innerHTML = `<div class="wh hz">${hz({ h: w, p: known || list[0]?.[0] || '' })}</div>${list.map(([p, m]) => `<div class="wl">${sayBtn(w, 'icon plain', p)}<b>${py(p)}</b> ${esc(m)}</div>`).join('')}<a class="wmore" href="${wordHref(w)}">Lihat detail kata</a>`;
   document.body.append(pop);
   const r = btn.getBoundingClientRect();
   const pw = pop.offsetWidth; const ph = pop.offsetHeight;
@@ -660,7 +700,8 @@ function showWord(btn) {
   const below = r.bottom + 8 + ph < innerHeight;
   pop.style.left = `${left}px`;
   pop.style.top = `${below ? r.bottom + 8 : Math.max(8, r.top - ph - 8)}px`;
-  speak(w);
+  // A word with two readings (只 zhī / zhǐ) is not guessed: each reading has its own button.
+  if (known) say(w, known); else if (!list.length) speak(w);
 }
 // Capture phase: a tap on a word must not also flip the card underneath.
 document.addEventListener('click', (e) => {
@@ -755,7 +796,7 @@ function learnView(d) {
     const byMeaning = S.set.front === 'm';
     const opts = options(c, d.cards, byMeaning ? 'h' : 'm');
     $('#stage').innerHTML = `${head()}<div class="q">
-      <div class="prompt"><span class="label">${byMeaning ? 'Pilih hanzinya' : 'Pilih artinya'}</span>${byMeaning ? `<div class="bigm">${esc(c.m)}</div>` : `${grid(c)}${S.set.showPy ? `<div class="pyb" style="font-size:20px;font-weight:700">${py(c.p)}</div>` : ''}${sayBtn(c.h)}`}</div>
+      <div class="prompt"><span class="label">${byMeaning ? 'Pilih hanzinya' : 'Pilih artinya'}</span>${byMeaning ? `<div class="bigm">${esc(c.m)}</div>` : `${grid(c)}${S.set.showPy ? `<div class="pyb" style="font-size:20px;font-weight:700">${py(c.p)}</div>` : ''}${sayBtn(c.h, undefined, c.p)}`}</div>
       <div class="opts">${opts.map((o, k) => `<button type="button" class="opt" data-id="${esc(o.id)}"><kbd>${k + 1}</kbd>${byMeaning ? `<span class="hz">${hz(o)}</span>` : esc(o.m)}</button>`).join('')}</div>
       <div id="fb"></div></div>`;
     $$('.opt').forEach((b) => b.addEventListener('click', () => {
@@ -765,14 +806,14 @@ function learnView(d) {
       $$('.opt').forEach((x) => { x.disabled = true; if (x.dataset.id === c.id) x.classList.add('right'); });
       if (!ok) b.classList.add('wrong');
       c.lv = ok ? 1 : 0;
-      if (ok) speak(c.h);
+      if (ok) say(c.h, c.p);
       studied(ok ? 1 : 0, 1); save();
       feedback(ok, c);
     }));
   };
   const written = (c) => {
     $('#stage').innerHTML = `${head()}<div class="q">
-      <div class="prompt"><span class="label">Tulis pinyin kata ini</span>${grid(c)}<div class="muted" style="font-size:18px;font-weight:600">${esc(c.m)}</div>${sayBtn(c.h)}</div>
+      <div class="prompt"><span class="label">Tulis pinyin kata ini</span>${grid(c)}<div class="muted" style="font-size:18px;font-weight:600">${esc(c.m)}</div>${sayBtn(c.h, undefined, c.p)}</div>
       <form id="f" class="field" autocomplete="off"><label for="ans">Pinyin ${S.set.strict ? 'dengan nada (angka atau tanda)' : '(nada boleh diabaikan)'}</label>
         <input type="text" id="ans" autocapitalize="off" spellcheck="false" placeholder="${S.set.strict ? 'mis. ni3 hao3' : 'mis. ni hao'}">
         ${S.set.strict ? pinyinPad() : ''}
@@ -786,7 +827,7 @@ function learnView(d) {
       answered = true;
       const ok = pinyinMatches(val, c.p, { strictTones: S.set.strict });
       c.lv = ok ? 2 : 1;
-      speak(c.h);
+      say(c.h, c.p);
       studied(ok ? 1 : 0, 1); save();
       $('#f').hidden = true;
       feedback(ok, c, val, !ok && val);
@@ -896,7 +937,7 @@ function testView(d) {
     const wrong = res.filter((r) => !r.ok);
     app.innerHTML = `${top(d.title, { kicker: 'Tes', back: `#deck/${d.id}` })}<div class="page study">
       <div class="score"><b>${pct}%</b><div><h2>${right} dari ${qs.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 80 ? 'Bagus, tinggal sedikit lagi.' : 'Ulangi kartu yang salah di mode Belajar.'}</p></div></div>
-      ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="terms">${wrong.map((r) => `<li><div><span class="h">${hz(r.q.c)}</span><span class="p">${py(r.q.c.p)}</span><div class="m">${esc(r.q.c.m)}</div>${r.v && !['mc', 'mcr', 'tf'].includes(r.q.type) ? `<div class="m" style="color:var(--bad)">Jawabanmu: ${esc(r.v)}</div>` : ''}</div>${sayBtn(r.q.c.h)}</li>`).join('')}</ul></div>` : ''}
+      ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="terms">${wrong.map((r) => `<li><div><span class="h">${hz(r.q.c)}</span><span class="p">${py(r.q.c.p)}</span><div class="m">${esc(r.q.c.m)}</div>${r.v && !['mc', 'mcr', 'tf'].includes(r.q.type) ? `<div class="m" style="color:var(--bad)">Jawabanmu: ${esc(r.v)}</div>` : ''}</div>${sayBtn(r.q.c.h, undefined, r.q.c.p)}</li>`).join('')}</ul></div>` : ''}
       <div class="row"><button type="button" class="btn primary" id="again">Tes baru</button><a class="btn" href="#learn/${esc(d.id)}">Lanjutkan ke mode Belajar</a></div></div>`;
     $('#again').addEventListener('click', setup);
   };
@@ -919,7 +960,7 @@ function matchView(d) {
     timer = setInterval(() => { const el = $('#clock'); if (el) el.textContent = ((performance.now() - start + penalty) / 1000).toFixed(1); }, 100);
     $$('.cell').forEach((b) => b.addEventListener('click', () => {
       const t = tiles[b.dataset.k];
-      if (!sel) { sel = b; b.classList.add('sel'); if (t.side === 'h') speak(t.c.h); return; }
+      if (!sel) { sel = b; b.classList.add('sel'); if (t.side === 'h') say(t.c.h, t.c.p); return; }
       if (sel === b) { b.classList.remove('sel'); sel = null; return; }
       const s = tiles[sel.dataset.k];
       if (s.id === t.id && s.side !== t.side) {
@@ -967,7 +1008,7 @@ function drillDone(d, results, again) {
   const pct = Math.round((right / results.length) * 100);
   const wrong = results.filter((r) => !r.ok);
   $('#stage').innerHTML = `<div class="score"><b>${pct}%</b><div><h2>${right} dari ${results.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 80 ? 'Bagus, sedikit lagi sempurna.' : 'Ulangi ronde ini, atau pelajari terlebih dahulu di mode Kartu.'}</p></div></div>
-    ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="terms">${wrong.map((r) => `<li><div><span class="h">${hz(r.c)}</span><span class="p">${py(r.c.p)}</span><div class="m">${esc(r.c.m)}</div>${r.note ? `<div class="m" style="color:var(--bad)">${esc(r.note)}</div>` : ''}</div>${sayBtn(r.c.h)}</li>`).join('')}</ul></div>` : ''}
+    ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="terms">${wrong.map((r) => `<li><div><span class="h">${hz(r.c)}</span><span class="p">${py(r.c.p)}</span><div class="m">${esc(r.c.m)}</div>${r.note ? `<div class="m" style="color:var(--bad)">${esc(r.note)}</div>` : ''}</div>${sayBtn(r.c.h, undefined, r.c.p)}</li>`).join('')}</ul></div>` : ''}
     <div class="row"><button type="button" class="btn primary" id="again">Mulai ronde baru</button>${wrong.length ? '<button type="button" class="btn" id="redo">Ulangi soal yang salah</button>' : ''}<a class="btn ghost" href="#deck/${esc(d.id)}">Selesai</a></div>`;
   $('#again').addEventListener('click', () => again());
   $('#redo')?.addEventListener('click', () => again(wrong.map((r) => r.c)));
@@ -976,8 +1017,8 @@ function drillDone(d, results, again) {
 const plainHz = (c) => `<span class="hz">${esc(c.h)}</span>`;
 const playBtns = (c) => `<div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play">${icon('sound')} Putar</button><button type="button" class="btn" id="slow">Pelan</button></div>`;
 function bindPlay(c) {
-  $('#play').addEventListener('click', () => speak(c.h));
-  $('#slow').addEventListener('click', () => speak(c.h, 0.45));
+  $('#play').addEventListener('click', () => say(c.h, c.p));
+  $('#slow').addEventListener('click', () => say(c.h, c.p, 0.45));
 }
 
 /* ---------- listen: hear a word, pick or type it ---------- */
@@ -1002,7 +1043,7 @@ function listenView(d) {
         : `<div class="opts">${listenChoices(c, d.cards).map((o, k) => `<button type="button" class="opt" data-id="${esc(o.id)}"><kbd>${k + 1}</kbd>${plainHz(o)}</button>`).join('')}</div>`}
       <div id="fb"></div></div>`;
     bindPlay(c);
-    speak(c.h);
+    say(c.h, c.p);
     let done = false;
     const finish = (ok, note = '') => {
       if (done) return;
@@ -1078,7 +1119,7 @@ function tonesView(d) {
       <p class="muted" style="font-size:13px">Nada ditulis seperti di kamus. Perubahan nada 不 dan 一, serta nada 3 yang dibaca nada 2 sebelum nada 3, juga diterima.</p>
       <div id="fb"></div></div>`;
     bindPlay(c);
-    speak(c.h);
+    say(c.h, c.p);
     let done = false;
     const pick = (k, n) => {
       if (done) return;
@@ -1166,7 +1207,7 @@ function writeView(d) {
     const right = results.filter((r) => r.ok).length;
     $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
       <div class="prompt"><span class="label">Tulis hanzi ini goresan demi goresan</span>
-        <div class="pyb" style="font-size:22px;font-weight:700">${py(c.p)}</div><div class="muted" style="font-weight:600">${esc(c.m)}</div>${sayBtn(c.h)}</div>
+        <div class="pyb" style="font-size:22px;font-weight:700">${py(c.p)}</div><div class="muted" style="font-weight:600">${esc(c.m)}</div>${sayBtn(c.h, undefined, c.p)}</div>
       <div class="write-done" id="wdone">${chars.map((ch, n) => `<span class="tzg sm" data-n="${n}"><span></span></span>`).join('')}</div>
       <div class="tzg writer" id="pad"></div>
       <div class="row" style="justify-content:center"><button type="button" class="btn" id="demo">Lihat contoh</button><button type="button" class="btn" id="hint">Bayangan</button><button type="button" class="btn ghost" id="skip">Lewati</button></div>
@@ -1206,7 +1247,7 @@ function writeView(d) {
       results.push({ c, ok, note: ok ? '' : `${mistakes} goresan salah.` });
       drillMark(c, ok);
       $('#demo').disabled = true; $('#hint').disabled = true; $('#skip').disabled = true;
-      speak(c.h);
+      say(c.h, c.p);
       $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? (mistakes ? `Bagus! ${mistakes} goresan salah.` : 'Sempurna!') : `${mistakes} goresan salah. Silakan coba lagi nanti.`}
         <span class="ans"><span class="hz" style="font-size:22px">${hz(c)}</span> ${py(c.p)}: ${esc(c.m)}</span></div>
         <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>`;
@@ -1246,13 +1287,13 @@ function reviewView(d) {
     const front = S.set.front === 'm' ? `<div class="bigm">${esc(c.m)}</div>` : `${grid(c)}${S.set.showPy ? `<div class="pyb">${py(c.p)}</div>` : ''}`;
     $('#stage').innerHTML = `<div class="count"><span>${doneCount} selesai</span><span>${queue.length} tersisa${isNew(c) ? ' · <span class="tag" style="margin:0">baru</span>' : ''}</span></div>
       <div class="progress"><i style="width:${(doneCount / Math.max(total, doneCount + queue.length)) * 100}%"></i></div>
-      <div class="card-wrap"><div class="card" style="min-height:min(48vh,380px)"><div class="face">${sayBtn(c.h, 'icon plain say')}
+      <div class="card-wrap"><div class="card" style="min-height:min(48vh,380px)"><div class="face">${sayBtn(c.h, 'icon plain say', c.p)}
         ${front}
         ${shown ? `${S.set.front === 'm' ? `${grid(c)}<div class="pyb">${py(c.p)}</div>` : `${S.set.showPy ? '' : `<div class="pyb">${py(c.p)}</div>`}<div class="mb">${esc(c.m)}</div>`}${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}` : ''}
       </div></div></div>
       ${shown ? `<div class="rate">${RATINGS.map((r, k) => `<button type="button" class="r${k}" data-r="${k}">${r}<small>${intervalLabel(nextInterval(c, k))}</small></button>`).join('')}</div>`
         : '<button type="button" class="btn primary wide" id="show" style="min-height:60px">Tampilkan jawaban</button>'}`;
-    $('#show')?.addEventListener('click', () => { shown = true; speak(c.h); draw(); });
+    $('#show')?.addEventListener('click', () => { shown = true; say(c.h, c.p); draw(); });
     $$('[data-r]').forEach((b) => b.addEventListener('click', () => rate(Number(b.dataset.r))));
   };
   const rate = (r) => {
@@ -1417,7 +1458,7 @@ function libraryView() {
 let WORDS = [];
 const wordHref = (h) => `#word/${encodeURIComponent(h)}`;
 const wordRow = (w) => `<li><a class="wrow" href="${wordHref(w.h)}"><span class="h">${hz(w)}</span><span class="p">${py(w.p)}</span><div class="m">${esc(w.m)}</div></a>
-  <div class="row">${levelOf(w.deck) ? `<span class="tag">${levelOf(w.deck)}</span>` : w.own ? '<span class="tag">Set Anda</span>' : ''}${sayBtn(w.h)}</div></li>`;
+  <div class="row">${levelOf(w.deck) ? `<span class="tag">${levelOf(w.deck)}</span>` : w.own ? '<span class="tag">Set Anda</span>' : ''}${sayBtn(w.h, undefined, w.p)}</div></li>`;
 
 /* ---------- bacaan (graded readers) ---------- */
 
@@ -1506,7 +1547,7 @@ function renderRead(p, all) {
   const word = ([w, pin]) => {
     if (!pin || !/\p{Script=Han}/u.test(w)) return esc(w);
     const inner = hz({ h: w, p: pin });
-    return `<button type="button" class="w" data-w="${esc(w)}">${S.set.readPy !== false ? `<ruby>${inner}<rt>${esc(pin)}</rt></ruby>` : inner}</button>`;
+    return `<button type="button" class="w" data-w="${esc(w)}" data-p="${esc(pin)}">${S.set.readPy !== false ? `<ruby>${inner}<rt>${esc(pin)}</rt></ruby>` : inner}</button>`;
   };
   // Punctuation sticks to its word so a line never starts with "，" or ends with "“".
   const groups = (toks) => {
@@ -1544,7 +1585,7 @@ function renderRead(p, all) {
         <button type="button" class="chip" id="rtrb" aria-pressed="${tr}">Terjemahan</button>
         <button type="button" class="chip" id="rplay">${icon('sound')} Dengarkan semua</button></div>
       <article class="rtext hz" lang="zh-CN">${text}</article>
-      ${v.length ? `<div class="sec"><h2>Kosakata</h2><ul class="terms">${v.map(([h, [pin, m, g]]) => `<li><a class="wrow" href="${wordHref(h)}"><span class="h">${hz({ h, p: pin })}</span><span class="p">${py(pin)}</span><div class="m">${esc(m)}${g ? ' <span class="tag">glosarium</span>' : ''}</div></a><div class="row">${sayBtn(h)}</div></li>`).join('')}</ul>
+      ${v.length ? `<div class="sec"><h2>Kosakata</h2><ul class="terms">${v.map(([h, [pin, m, g]]) => `<li><a class="wrow" href="${wordHref(h)}"><span class="h">${hz({ h, p: pin })}</span><span class="p">${py(pin)}</span><div class="m">${esc(m)}${g ? ' <span class="tag">glosarium</span>' : ''}</div></a><div class="row">${sayBtn(h, undefined, pin)}</div></li>`).join('')}</ul>
         <button type="button" class="btn wide" id="rdeck" style="margin-top:12px">${icon('cards')} Buat set kartu dari kosakata ini</button></div>` : ''}
       ${qs.length ? `<div class="sec"><h2>Pertanyaan pemahaman</h2>${qs.map((q, k) => `<fieldset class="rq" data-k="${k}"><legend>${k + 1}. ${esc(q.q)}</legend>
         <div class="opts">${q.order.map((o) => `<button type="button" class="opt" data-o="${o}">${esc(q.o[o])}</button>`).join('')}</div></fieldset>`).join('')}
@@ -1801,7 +1842,7 @@ function ujianView(_, raw) {
           <div class="lvl"><span>Soal <b>${k + 1}</b> dari ${qs.length}</span>·<span>Sisa waktu <b id="clock">${clock(left())}</b></span></div>
           <div class="q"><div class="prompt">${prompt}</div>
           <div class="opts">${q.opts.map((o, j) => `<button type="button" class="opt" data-j="${j}"><kbd>${j + 1}</kbd>${label(o)}</button>`).join('')}</div></div>`;
-        if (q.type === 'lh') { $('#play').addEventListener('click', () => speak(q.w.h)); speak(q.w.h); }
+        if (q.type === 'lh') { $('#play').addEventListener('click', () => say(q.w.h, q.w.p)); say(q.w.h, q.w.p); }
         $$('.opt').forEach((b) => b.addEventListener('click', () => { picks[k] = Number(b.dataset.j); k++; show(); }));
       };
       let ended = false;
@@ -1817,7 +1858,7 @@ function ujianView(_, raw) {
         const wrong = qs.filter((q, j) => picks[j] !== q.answer);
         $('#stage').innerHTML = `<div class="score"><b>${g.pct}</b><div><h2>${g.pass ? 'Lulus' : 'Belum lulus'}: ${g.right} dari ${g.total} benar</h2>
           <p class="muted">Waktu ${clock(used)}${picks.length < qs.length ? `, ${qs.length - picks.filter((x) => x !== undefined).length} soal tidak terjawab` : ''}. ${g.pass ? 'Kosakata tingkat ini sudah cukup Anda kuasai.' : `Nilai lulus ${PASS}. Pelajari kata di bawah, lalu coba lagi.`}</p></div></div>
-          ${wrong.length ? `<div class="sec"><h2>Jawaban yang salah (${wrong.length})</h2><ul class="terms">${wrong.map((q) => `<li><a class="wrow" href="${wordHref(q.w.h)}"><span class="h">${hz(q.w)}</span><span class="p">${py(q.w.p)}</span><div class="m">${esc(q.w.m)}</div></a>${sayBtn(q.w.h)}</li>`).join('')}</ul>
+          ${wrong.length ? `<div class="sec"><h2>Jawaban yang salah (${wrong.length})</h2><ul class="terms">${wrong.map((q) => `<li><a class="wrow" href="${wordHref(q.w.h)}"><span class="h">${hz(q.w)}</span><span class="p">${py(q.w.p)}</span><div class="m">${esc(q.w.m)}</div></a>${sayBtn(q.w.h, undefined, q.w.p)}</li>`).join('')}</ul>
             <button type="button" class="btn wide" id="xdeck" style="margin-top:12px">${icon('cards')} Buat set kartu dari kata yang salah</button></div>` : ''}
           <div class="row"><button type="button" class="btn primary" id="again">Ujian baru</button><a class="btn ghost" href="#latihan/${lv}">Selesai</a></div>`;
         $('#again').addEventListener('click', run);
@@ -1971,7 +2012,7 @@ function mockView(_, raw) {
       $('#play')?.addEventListener('click', () => {
         if ((r.plays[k] || 0) >= MOCK_PLAYS) return;
         r.plays[k] = (r.plays[k] || 0) + 1; keep();
-        speak(q.audio);
+        if (q.type === 'lw') say(q.w.h, q.w.p); else speak(q.audio);
         const b = $('#play');
         b.innerHTML = `${icon('sound')} Putar (sisa ${MOCK_PLAYS - r.plays[k]})`;
         b.disabled = r.plays[k] >= MOCK_PLAYS;
@@ -2045,7 +2086,7 @@ function recInner(text) {
   const has = recs.has(text);
   return `<button type="button" class="btn" data-rec="${esc(text)}">${icon('mic')} ${has ? 'Rekam ulang' : 'Rekam suara saya'}</button>${has ? `<button type="button" class="btn" data-recplay="${esc(text)}">${icon('sound')} Rekaman saya</button><button type="button" class="btn" data-reccmp="${esc(text)}">Bandingkan</button>` : ''}`;
 }
-const recBtns = (text) => `<span class="rec" data-rec-for="${esc(text)}">${recInner(text)}</span>`;
+const recBtns = (text, p = '') => `<span class="rec" data-rec-for="${esc(text)}"${p ? ` data-rec-py="${esc(p)}"` : ''}>${recInner(text)}</span>`;
 function refreshRec(text) {
   document.querySelectorAll('[data-rec-for]').forEach((el) => { if (el.dataset.recFor === text) el.innerHTML = recInner(text); });
 }
@@ -2092,7 +2133,10 @@ app.addEventListener('click', (e) => {
   e.preventDefault();
   if (r.dataset.rec !== undefined) toggleRec(r.dataset.rec, r);
   else if (r.dataset.recplay !== undefined) playRec(r.dataset.recplay);
-  else (async () => { await speak(r.dataset.reccmp); await playRec(r.dataset.reccmp); })();
+  else {
+    const p = r.closest('[data-rec-py]')?.dataset.recPy;
+    (async () => { await (p ? say(r.dataset.reccmp, p) : speak(r.dataset.reccmp)); await playRec(r.dataset.reccmp); })();
+  }
 });
 
 /* ---------- word detail: readings, components, related words ---------- */
@@ -2132,8 +2176,9 @@ function wordView(_, raw) {
   app.innerHTML = `${top(h, { kicker: 'Kata', back: '#search' })}<div class="page stack">
     ${readings.length || !WORDS.length ? '' : '<p class="muted">Kata ini belum ada di kamus.</p>'}
     <div class="q worddet"><div class="hzbig hz">${hz(first)}</div>
-      ${readings.map((r) => `<div class="wl"><b>${py(r.p)}</b> ${esc(r.m)}</div>`).join('')}
-      <div class="row" style="justify-content:center">${sayBtn(h, 'btn')}${recBtns(h)}${lib ? `<span class="tag">${levelOf(lib.deck)}</span>` : ''}</div>
+      ${readings.map((r) => `<div class="wl">${readings.length > 1 ? sayBtn(h, 'icon plain', r.p) : ''}<b>${py(r.p)}</b> ${esc(r.m)}</div>`).join('')}
+      ${readings.length > 1 ? '<p class="help" style="text-align:center">Kata ini punya lebih dari satu bacaan. Ketuk ikon suara di samping bacaan yang ingin didengar.</p>' : ''}
+      <div class="row" style="justify-content:center">${readings.length > 1 ? '' : sayBtn(h, 'btn', first.p)}${recBtns(h, readings.length === 1 ? first.p : '')}${lib ? `<span class="tag">${levelOf(lib.deck)}</span>` : ''}</div>
       ${chapter ? `<p class="help">Termasuk dalam <b>${esc(chapter.title)}</b>.</p>${owned ? `<a class="btn" href="#deck/${esc(owned.id)}">Buka bab ini</a>` : `<button type="button" class="btn primary" id="addch">Tambahkan bab ini</button>`}` : ''}
       ${entries.find((w) => w.ex) ? `<div class="ex">${exHtml(entries.find((w) => w.ex).ex)}</div>` : ''}
     </div>
@@ -2436,6 +2481,7 @@ function settingsView() {
       <div class="field"><label for="front">Sisi depan kartu</label><select id="front"><option value="h">Hanzi (latihan membaca)</option><option value="m">Arti (latihan mengingat hanzi)</option></select></div>
       <div class="field"><label for="newLimit">Kartu baru per sesi Ulasan</label><input type="number" id="newLimit" min="0" max="200" value="${s.newLimit}"></div>
       <div class="field"><label for="goal">Target harian (jumlah jawaban, 0 = nonaktif)</label><input type="number" id="goal" min="0" max="500" step="5" value="${s.goal ?? 20}"></div>
+      <div class="field"><label for="voice">Sumber suara kata</label><select id="voice"><option value="rec">Rekaman penutur asli, sesuai pinyin kartu</option><option value="tts">Suara perangkat (text-to-speech)</option></select></div>
       <div class="field"><label for="rate">Kecepatan suara</label><select id="rate"><option value="0.6">Lambat</option><option value="0.8">Sedang</option><option value="1">Normal</option></select></div>
       <div class="field"><label for="theme">Tema</label><select id="theme"><option value="auto">Ikuti sistem</option><option value="light">Terang</option><option value="dark">Gelap</option></select></div>
       <button type="button" class="btn" id="test-voice">${icon('sound')} Uji suara: 你好</button>
@@ -2461,8 +2507,10 @@ function settingsView() {
     <p class="help">Kartu Mandarin · ${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${S.streak.best || 0} hari</p>
   </div>`;
   $('#front').value = s.front; $('#rate').value = String(s.rate); $('#theme').value = s.theme;
+  $('#voice').value = s.voice === 'tts' ? 'tts' : 'rec';
   bindSyncSettings(settingsView);
   const bind = (id, fn) => $(`#${id}`).addEventListener('change', (e) => { fn(e.target); save(); });
+  bind('voice', (el) => { s.voice = el.value; });
   bind('strict', (el) => { s.strict = el.checked; });
   bind('showPy', (el) => { s.showPy = el.checked; });
   bind('autoSay', (el) => { s.autoSay = el.checked; });
@@ -2481,7 +2529,7 @@ function settingsView() {
   bind('goal', (el) => { s.goal = Math.max(0, Math.min(500, Math.round(Number(el.value) || 0))); });
   bind('rate', (el) => { s.rate = Number(el.value); });
   bind('theme', (el) => { s.theme = el.value; applyTheme(); });
-  $('#test-voice').addEventListener('click', () => speak('你好'));
+  $('#test-voice').addEventListener('click', () => say('你好', 'nǐ hǎo'));
   const backup = () => JSON.stringify({ app: 'kartu-mandarin', version: 1, saved: new Date().toISOString(), decks: S.decks, streak: S.streak, reads: S.reads || {}, myReads: S.myReads || [], exams: S.exams || {} }, null, 1);
   $('#backup').addEventListener('click', () => copy(backup(), 'Cadangan berhasil disalin. Simpan di aplikasi catatan atau kirimkan ke surel Anda sendiri.'));
   $('#dl')?.addEventListener('click', () => {

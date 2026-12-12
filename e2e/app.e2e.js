@@ -29,6 +29,13 @@ async function open(width = 400) {
   await page.waitForSelector('.tile');
   return { page, errors };
 }
+/** Records each word said (recording or device voice) in window.__said, without real sound. */
+const stubSpeech = (page) => page.evaluate(() => {
+  window.__said = [];
+  document.addEventListener('kartu:say', (e) => window.__said.push(e.detail.h));
+  window.speechSynthesis.speak = (u) => { if (!window.__inSay) window.__said.push(u.text); u.onend?.(); };
+  HTMLMediaElement.prototype.play = function play() { setTimeout(() => this.dispatchEvent(new Event('ended')), 0); return Promise.resolve(); };
+});
 const shot = async (page, name) => { if (shots) await page.screenshot({ path: `${shots}/${name}.png` }); };
 const noOverflow = async (page) => assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'page scrolls sideways');
 const deckId = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].id);
@@ -320,10 +327,7 @@ test('the library adds one HSK chapter, then a whole level, and keeps them after
 
 test('flashcards can read each hanzi aloud automatically', async () => {
   const { page, errors } = await open();
-  await page.evaluate(() => {
-    window.__said = [];
-    window.speechSynthesis.speak = (u) => window.__said.push(u.text);
-  });
+  await stubSpeech(page);
   const id = await deckId(page);
   await page.goto(`${URL}#flash/${id}`);
   await page.waitForSelector('#card');
@@ -338,10 +342,7 @@ test('flashcards can read each hanzi aloud automatically', async () => {
   assert.deepEqual(errors, []);
 });
 
-const stubSpeech = (page) => page.evaluate(() => {
-  window.__said = [];
-  window.speechSynthesis.speak = (u) => window.__said.push(u.text);
-});
+
 const lastSaid = (page) => page.evaluate(() => window.__said.at(-1));
 
 test('listen: hear a word and pick it, then type its pinyin', async () => {
@@ -685,6 +686,40 @@ test('simulasi HSK 3.0: three sections, answers can change, survives a reload, g
   await shot(page, '32-simulasi-hasil');
   const st = await page.evaluate(() => { const S = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); return { run: S.mockRun, hist: S.mocks[2].length }; });
   assert.equal(st.run, null); assert.equal(st.hist, 1);
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('suara: a word is played from the recording of its own pinyin (只 zhī ≠ 只 zhǐ)', async () => {
+  const { page, errors } = await open();
+  const heard = [];
+  page.on('request', (r) => { const m = /\/audio\/(w|s)\/(.+)\.mp3$/.exec(decodeURIComponent(r.url())); if (m) heard.push(`${m[1]}/${m[2]}`); });
+  await page.goto(`${URL}#word/${encodeURIComponent('只')}`);
+  await page.waitForSelector('.worddet .wl [data-py]');
+  assert.equal(await page.locator('.worddet .wl [data-py]').count(), 2, 'one sound button per reading');
+  await page.locator('.worddet .wl [data-py="zhǐ"]').click();
+  await page.waitForFunction(() => true);
+  await page.waitForTimeout(400);
+  assert.ok(heard.includes('s/zhi3'), `heard ${heard}`);
+  assert.ok(!heard.includes('s/zhi1'));
+  heard.length = 0;
+  await page.locator('.worddet .wl [data-py="zhī"]').click();
+  await page.waitForTimeout(400);
+  assert.ok(heard.includes('s/zhi1'), `heard ${heard}`);
+  await shot(page, '33-suara-zhi');
+  // A checked whole-word recording.
+  heard.length = 0;
+  await page.goto(`${URL}#word/${encodeURIComponent('学习')}`);
+  await page.locator('.worddet [data-py]').first().click();
+  await page.waitForTimeout(400);
+  assert.deepEqual(heard, ['w/学习']);
+  // The setting switches back to the device voice.
+  await page.evaluate(() => { const S = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); S.set.voice = 'tts'; localStorage.setItem('kartu-mandarin.v1', JSON.stringify(S)); });
+  await page.reload();
+  heard.length = 0;
+  await page.locator('.worddet [data-py]').first().click();
+  await page.waitForTimeout(400);
+  assert.deepEqual(heard, []);
   assert.deepEqual(errors, []);
   await page.close();
 });

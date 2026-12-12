@@ -59,6 +59,19 @@ sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/
   `MainActivity.onCreate`). Aplikasi mengirim 30 kata dan waktu jatuh tempo kartu lewat `pushWidget()`.
 - Rekam suara memakai `MediaRecorder`; izin `RECORD_AUDIO` ada di `AndroidManifest.xml`.
 
+## Suara
+
+- `web/lib/audio.js` (murni, dites di `test/audio.test.js`): `audioPlan(hanzi, pinyin, index)` memilih rekaman
+  kata utuh (`web/audio/w/`), rangkaian suku kata (`web/audio/s/`, sandhi 3-3 diterapkan), atau `null` (TTS).
+- Di `app.js` semua bunyi kata lewat `say(h, p)`, jangan `speak(h)`: `speak` hanya untuk kalimat. Tombol
+  `sayBtn(text, cls, p)` butuh pinyin supaya kata berbacaan ganda tidak dibaca salah.
+- Bunyi harus sesuai pinyin kartu. Rekaman kata utuh hanya dipakai bila CC-CEDICT memberi tepat satu bacaan dan
+  bacaan itu sama dengan pinyin kartu (不/一 dan 儿 disamakan dulu).
+- Setelah menambah kata ke set, jalankan ulang `node scripts/audio.js <checkout audio-cmn> <cedict.json>`.
+  Checkout audio-cmn cukup sparse: `24k-abr/hsk` dan `24k-abr/syllabs`. `cedict.json` diambil dari paket npm
+  `cedict-json`. Butuh `ffmpeg`.
+- `web/sw.js` tidak menyimpan `audio/w|s` di cache karena pemutar memakai permintaan range.
+
 ## Sinkronisasi Google
 
 - Aturan penggabungan ada di `web/lib/merge.js` (murni, dites di `test/merge.test.js`). Setiap kartu dan set
