@@ -28,6 +28,8 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+      # Caches Gradle's downloads, so a build rarely has to fetch them from Maven again.
+      - uses: gradle/actions/setup-gradle@v4
       - run: npm ci
       - run: npm test
       - name: Build web app and copy it into the Android project
@@ -47,7 +49,14 @@ jobs:
           fi
       - name: Build signed APK
         working-directory: android
-        run: ./gradlew --no-daemon assembleRelease -PversionCode=${{ github.run_number }}
+        # Maven Central sometimes answers 429 (too many requests); wait and try again before failing.
+        run: |
+          for i in 1 2 3; do
+            ./gradlew --no-daemon assembleRelease -PversionCode=${{ github.run_number }} && exit 0
+            echo "Build gagal (percobaan $i dari 3), coba lagi dalam 60 detik."
+            sleep 60
+          done
+          exit 1
       - name: Rename APK
         run: |
           mkdir -p out
