@@ -21,7 +21,15 @@ const app = document.getElementById('app');
 
 const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8, autoSay: false, listenMode: 'mc', writeOutline: false, toneColor: true };
 let S = load();
-let gToken = null; // Google access token { token, exp }, kept in memory only
+// Google access token { token, exp }. In the browser it is also kept in localStorage until it
+// expires (about an hour), so reopening the site within that hour syncs without a tap. It can
+// only reach this app's own folder in Drive (drive.appdata).
+const TOKEN_KEY = 'kartu-mandarin.gtoken';
+let gToken = (() => { try { const t = JSON.parse(localStorage.getItem(TOKEN_KEY) || 'null'); return t && t.exp > Date.now() + 60_000 ? t : null; } catch (e) { return null; } })();
+function keepToken(t) {
+  gToken = t;
+  try { if (t) localStorage.setItem(TOKEN_KEY, JSON.stringify(t)); else localStorage.removeItem(TOKEN_KEY); } catch (e) { /* memory only */ }
+}
 let syncBusy = false;
 let syncTimer = null;
 let nativeReady = null;
@@ -1761,7 +1769,7 @@ async function googleToken(interactive) {
       login_hint: S.sync.email || undefined,
       callback: (r) => {
         if (r.error) { reject(new Error('Izin Google Drive tidak diberikan.')); return; }
-        gToken = { token: r.access_token, exp: Date.now() + (Number(r.expires_in) || 3600) * 1000 };
+        keepToken({ token: r.access_token, exp: Date.now() + (Number(r.expires_in) || 3600) * 1000 });
         resolve(r.access_token);
       },
       error_callback: (e) => reject(new Error(e?.type === 'popup_closed' ? 'Jendela masuk Google ditutup.' : e?.type === 'popup_failed_to_open' ? 'Jendela masuk Google diblokir oleh peramban. Izinkan pop-up untuk situs ini.' : 'Gagal masuk ke Google.')),
@@ -1774,7 +1782,7 @@ async function drive(path, token, { method = 'GET', body, type, upload = false }
   const r = await fetch(`https://www.googleapis.com/${upload ? 'upload/' : ''}drive/v3/${path}`, {
     method, body, headers: { Authorization: `Bearer ${token}`, ...(type ? { 'Content-Type': type } : {}) },
   });
-  if (r.status === 401) { gToken = null; throw new Error('Sesi Google telah berakhir. Ketuk Sinkronkan sekarang untuk masuk lagi.'); }
+  if (r.status === 401) { keepToken(null); throw new Error('Sesi Google telah berakhir. Ketuk Sinkronkan sekarang untuk masuk lagi.'); }
   return r;
 }
 
@@ -1868,7 +1876,7 @@ function syncSettingsHtml() {
   return `<p>Tersambung${S.sync.email ? ` sebagai <b>${esc(S.sync.email)}</b>` : ''}.</p>
     <p class="help" id="sync-status" aria-live="polite">${esc(syncStatusText())}</p>
     <div class="row"><button type="button" class="btn primary" id="sync-now">${icon('review')} Sinkronkan sekarang</button><button type="button" class="btn ghost" id="sync-out">Keluar</button></div>
-    ${NATIVE ? '<p class="help">Aplikasi menyinkronkan data secara otomatis saat dibuka dan setelah Anda belajar.</p>' : '<p class="help">Di peramban, Google meminta Anda mengetuk Sinkronkan sekarang setiap kali situs ini dibuka kembali. Setelah itu, data disinkronkan otomatis selama sekitar satu jam.</p>'}`;
+    ${NATIVE ? '<p class="help">Aplikasi menyinkronkan data secara otomatis saat dibuka dan setelah Anda belajar.</p>' : '<p class="help">Di peramban, izin dari Google berlaku sekitar satu jam. Selama itu, data disinkronkan otomatis, juga saat situs dibuka kembali. Setelahnya, ketuk Sinkronkan sekarang sekali untuk memperpanjangnya.</p>'}`;
 }
 
 function bindSyncSettings(rerender) {
@@ -1883,7 +1891,7 @@ function bindSyncSettings(rerender) {
     if (!(await ask('Keluar dari akun Google? Data di perangkat ini dan di Google Drive tetap tersimpan, tetapi tidak lagi disinkronkan.', 'Keluar'))) return;
     if (NATIVE) await Plugins.SocialLogin?.logout({ provider: 'google' }).catch(() => {});
     if (!NATIVE && gToken) window.google?.accounts?.oauth2?.revoke?.(gToken.token, () => {});
-    gToken = null;
+    keepToken(null);
     S.sync = { on: false };
     saveQuiet();
     rerender();
@@ -1992,8 +2000,9 @@ route();
 syncDecks();
 scheduleReminders();
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) { scheduleReminders(); if (quietView()) syncNow(); } else if (NATIVE && S.sync.on && Date.now() - (S.sync.last || 0) > 5 * 60_000 && quietView()) syncNow();
+  if (document.hidden) { scheduleReminders(); if (quietView()) syncNow(); } else if (S.sync.on && (NATIVE || gToken) && Date.now() - (S.sync.last || 0) > 5 * 60_000 && quietView()) syncNow();
 });
-if (S.sync.on && NATIVE) setTimeout(() => { if (quietView()) syncNow(); }, 1500);
+// On opening: the app signs in quietly; the browser syncs only while its token from the last tap is valid.
+if (S.sync.on && (NATIVE || gToken)) setTimeout(() => { if (quietView()) syncNow(); }, 1500);
 if (window.speechSynthesis) window.speechSynthesis.getVoices();
 if (!NATIVE && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

@@ -521,6 +521,10 @@ test('sync: two devices merge through Google Drive (Google and Drive are simulat
   await A.waitForFunction(() => location.hash.startsWith('#deck/'));
   await signIn(A);
   await shot(A, '20-sync');
+  // Reopening within the hour syncs on its own, without a tap.
+  const lastA = await A.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).sync.last);
+  await A.goto(URL); await A.reload(); await A.waitForSelector('.tile');
+  await A.waitForFunction((t) => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).sync.last > t, lastA);
   const fileA = JSON.parse(drive.file);
   assert.ok(fileA.decks.some((d) => d.title === 'Set dari HP'));
   // Device B: fresh, answers one card, then signs in: it gets A's set and star, and keeps its own log.

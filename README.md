@@ -89,7 +89,7 @@ Aplikasi ini tidak memakai server sendiri. Data disimpan di Google Drive pemilik
 6. Isi Client ID **Web** dari langkah 4 di `web/app.js`, pada baris `const GOOGLE_CLIENT_ID = ...` (ganti `''` di akhir baris dengan ID itu), lalu push ke `main`.
 
 Catatan:
-- Di peramban, Google meminta satu ketukan *Sinkronkan sekarang* setiap kali situs dibuka kembali, karena izin akses hanya berlaku sekitar satu jam dan peramban tidak boleh membuka jendela login tanpa ketukan. Di aplikasi Android, sinkronisasi berjalan otomatis saat aplikasi dibuka, setelah belajar, dan saat aplikasi ditutup.
+- Di peramban, izin dari Google berlaku sekitar satu jam. Selama itu, data disinkronkan otomatis, juga saat situs dibuka kembali. Setelahnya diperlukan satu ketukan *Sinkronkan sekarang*, karena tanpa server, peramban hanya boleh membuka jendela login Google setelah pengguna mengetuk sesuatu. Di aplikasi Android, sinkronisasi berjalan otomatis saat aplikasi dibuka, setelah belajar, dan saat aplikasi ditutup.
 - Selama proyek berstatus **Testing**, Google menampilkan peringatan "Google hasn't verified this app". Untuk pemakaian pribadi, pilih **Continue**.
 
 ## Web / PWA
