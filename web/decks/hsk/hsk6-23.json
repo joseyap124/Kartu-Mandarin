@@ -2,223 +2,259 @@
  "id": "hsk6-23",
  "title": "HSK 6 · Bab 23: Alam, Cuaca & Hewan (3/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4834",
    "h": "水库",
    "p": "shuǐkù",
-   "m": "waduk"
+   "m": "waduk",
+   "ex": "这座水库给全城供水。 Zhè zuò shuǐkù gěi quán chéng gōngshuǐ. — Waduk ini memasok air untuk seluruh kota."
   },
   {
    "id": "4835",
    "h": "水流",
    "p": "shuǐliú",
-   "m": "arus air"
+   "m": "arus air",
+   "ex": "这里水流很急，不能游泳。 Zhèli shuǐliú hěn jí, bù néng yóuyǒng. — Arus air di sini sangat deras, tidak boleh berenang."
   },
   {
    "id": "4836",
    "h": "水面",
    "p": "shuǐmiàn",
-   "m": "permukaan air"
+   "m": "permukaan air",
+   "ex": "水面上有几只鸭子。 Shuǐmiàn shang yǒu jǐ zhī yāzi. — Di permukaan air ada beberapa ekor bebek."
   },
   {
    "id": "4842",
    "h": "松",
    "p": "sōng",
-   "m": "pinus; longgar, kendur; melonggarkan"
+   "m": "pinus; longgar, kendur; melonggarkan",
+   "ex": "你的鞋带松了。 Nǐ de xiédài sōng le. — Tali sepatumu kendur."
   },
   {
    "id": "4857",
    "h": "台风",
    "p": "táifēng",
-   "m": "topan"
+   "m": "topan",
+   "ex": "台风明天会到达这里。 Táifēng míngtiān huì dàodá zhèli. — Topan akan sampai di sini besok."
   },
   {
    "id": "4859",
    "h": "太空",
    "p": "tàikōng",
-   "m": "luar angkasa"
+   "m": "luar angkasa",
+   "ex": "宇航员在太空生活了半年。 Yǔhángyuán zài tàikōng shēnghuóle bàn nián. — Astronaut tinggal di luar angkasa selama setengah tahun."
   },
   {
    "id": "4860",
    "h": "太阳能",
    "p": "tàiyángnéng",
-   "m": "energi surya"
+   "m": "energi surya",
+   "ex": "很多房子屋顶上装了太阳能板。 Hěn duō fángzi wūdǐng shang zhuāngle tàiyángnéng bǎn. — Banyak rumah memasang panel surya di atapnya."
   },
   {
    "id": "4891",
    "h": "天然气",
    "p": "tiānránqì",
-   "m": "gas alam"
+   "m": "gas alam",
+   "ex": "很多家庭用天然气做饭。 Hěn duō jiātíng yòng tiānránqì zuò fàn. — Banyak keluarga memasak dengan gas alam."
   },
   {
    "id": "4895",
    "h": "田",
    "p": "tián",
-   "m": "sawah, ladang"
+   "m": "sawah, ladang",
+   "ex": "爷爷每天早上都去田里看看。 Yéye měi tiān zǎoshang dōu qù tián li kànkan. — Setiap pagi kakek pergi melihat-lihat sawah."
   },
   {
    "id": "4909",
    "h": "铜",
    "p": "tóng",
-   "m": "tembaga"
+   "m": "tembaga",
+   "ex": "这个锅是铜做的。 Zhège guō shì tóng zuò de. — Panci ini terbuat dari tembaga."
   },
   {
    "id": "4934",
    "h": "土壤",
    "p": "tǔrǎng",
-   "m": "tanah (lapisan tanah)"
+   "m": "tanah (lapisan tanah)",
+   "ex": "这里的土壤很肥沃。 Zhèli de tǔrǎng hěn féiwò. — Tanah di sini sangat subur."
   },
   {
    "id": "4959",
    "h": "万物",
    "p": "wànwù",
-   "m": "segala sesuatu (di alam)"
+   "m": "segala sesuatu (di alam)",
+   "ex": "春天来了，万物复苏。 Chūntiān lái le, wànwù fùsū. — Musim semi tiba, segala sesuatu hidup kembali."
   },
   {
    "id": "4994",
    "h": "乌龟",
    "p": "wūguī",
-   "m": "kura-kura"
+   "m": "kura-kura",
+   "ex": "乌龟爬得很慢。 Wūguī pá de hěn màn. — Kura-kura merangkak sangat lambat."
   },
   {
    "id": "4995",
    "h": "污水",
    "p": "wūshuǐ",
-   "m": "air limbah"
+   "m": "air limbah",
+   "ex": "工厂把污水排进了河里。 Gōngchǎng bǎ wūshuǐ páijìnle hé li. — Pabrik membuang air limbah ke sungai."
   },
   {
    "id": "5050",
    "h": "小麦",
    "p": "xiǎomài",
-   "m": "gandum"
+   "m": "gandum",
+   "ex": "北方人主要种小麦。 Běifāng rén zhǔyào zhòng xiǎomài. — Orang utara terutama menanam gandum."
   },
   {
    "id": "5066",
    "h": "新能源",
    "p": "xīnnéngyuán",
-   "m": "energi baru (terbarukan)"
+   "m": "energi baru (terbarukan)",
+   "ex": "新能源汽车越来越受欢迎。 Xīnnéngyuán qìchē yuè lái yuè shòu huānyíng. — Mobil energi baru semakin populer."
   },
   {
    "id": "5101",
    "h": "淹",
    "p": "yān",
-   "m": "tenggelam, terendam"
+   "m": "tenggelam, terendam",
+   "ex": "大雨淹了很多农田。 Dàyǔ yānle hěn duō nóngtián. — Hujan deras merendam banyak sawah."
   },
   {
    "id": "5102",
    "h": "淹没",
    "p": "yānmò",
-   "m": "menenggelamkan"
+   "m": "menenggelamkan",
+   "ex": "他的声音被欢呼声淹没了。 Tā de shēngyīn bèi huānhūshēng yānmò le. — Suaranya tenggelam oleh sorak-sorai."
   },
   {
    "id": "5104",
    "h": "沿海",
    "p": "yánhǎi",
-   "m": "pesisir"
+   "m": "pesisir",
+   "ex": "沿海城市的经济比较发达。 Yánhǎi chéngshì de jīngjì bǐjiào fādá. — Ekonomi kota-kota pesisir relatif maju."
   },
   {
    "id": "5105",
    "h": "严寒",
    "p": "yánhán",
-   "m": "sangat dingin"
+   "m": "sangat dingin",
+   "ex": "北方的冬天非常严寒。 Běifāng de dōngtiān fēicháng yánhán. — Musim dingin di utara sangat dingin menusuk."
   },
   {
    "id": "5109",
    "h": "炎热",
    "p": "yánrè",
-   "m": "panas terik"
+   "m": "panas terik",
+   "ex": "夏天的中午非常炎热。 Xiàtiān de zhōngwǔ fēicháng yánrè. — Siang hari di musim panas sangat panas terik."
   },
   {
    "id": "5124",
    "h": "氧气",
    "p": "yǎngqì",
-   "m": "oksigen"
+   "m": "oksigen",
+   "ex": "高山上氧气不足。 Gāoshān shang yǎngqì bùzú. — Di gunung tinggi oksigen kurang."
   },
   {
    "id": "5130",
    "h": "野",
    "p": "yě",
-   "m": "liar"
+   "m": "liar",
+   "ex": "山里有很多野花。 Shān li yǒu hěn duō yěhuā. — Di gunung ada banyak bunga liar."
   },
   {
    "id": "5132",
    "h": "野生",
    "p": "yěshēng",
-   "m": "liar (hewan, tumbuhan)"
+   "m": "liar (hewan, tumbuhan)",
+   "ex": "熊猫是一种珍贵的野生动物。 Xióngmāo shì yì zhǒng zhēnguì de yěshēng dòngwù. — Panda adalah satwa liar yang langka."
   },
   {
    "id": "5133",
    "h": "野外",
    "p": "yěwài",
-   "m": "alam bebas"
+   "m": "alam bebas",
+   "ex": "我们在野外露营了一晚。 Wǒmen zài yěwài lùyíngle yì wǎn. — Kami berkemah di alam bebas semalam."
   },
   {
    "id": "5176",
    "h": "银",
    "p": "yín",
-   "m": "perak"
+   "m": "perak",
+   "ex": "她戴着一对银耳环。 Tā dàizhe yí duì yín ěrhuán. — Dia memakai sepasang anting perak."
   },
   {
    "id": "5203",
    "h": "有机",
    "p": "yǒujī",
-   "m": "organik"
+   "m": "organik",
+   "ex": "她只买有机蔬菜。 Tā zhǐ mǎi yǒujī shūcài. — Dia hanya membeli sayuran organik."
   },
   {
    "id": "5229",
    "h": "月光",
    "p": "yuèguāng",
-   "m": "cahaya bulan"
+   "m": "cahaya bulan",
+   "ex": "月光照在湖面上。 Yuèguāng zhào zài húmiàn shang. — Cahaya bulan menyinari permukaan danau."
   },
   {
    "id": "5231",
    "h": "月球",
    "p": "yuèqiú",
-   "m": "bulan (benda langit)"
+   "m": "bulan (benda langit)",
+   "ex": "人类第一次登上月球是在一九六九年。 Rénlèi dì yī cì dēngshàng yuèqiú shì zài yī jiǔ liù jiǔ nián. — Manusia pertama kali mendarat di bulan pada tahun 1969."
   },
   {
    "id": "5239",
    "h": "灾",
    "p": "zāi",
-   "m": "bencana"
+   "m": "bencana",
+   "ex": "今年这里遭了水灾。 Jīnnián zhèli zāole shuǐzāi. — Tahun ini daerah ini dilanda bencana banjir."
   },
   {
    "id": "5240",
    "h": "灾害",
    "p": "zāihài",
-   "m": "bencana"
+   "m": "bencana",
+   "ex": "地震是一种自然灾害。 Dìzhèn shì yì zhǒng zìrán zāihài. — Gempa bumi adalah salah satu bencana alam."
   },
   {
    "id": "5244",
    "h": "再生",
    "p": "zàishēng",
-   "m": "terlahir kembali; daur ulang"
+   "m": "terlahir kembali; daur ulang",
+   "ex": "这些纸是用再生材料做的。 Zhèxiē zhǐ shì yòng zàishēng cáiliào zuò de. — Kertas-kertas ini dibuat dari bahan daur ulang."
   },
   {
    "id": "5281",
    "h": "阵雨",
    "p": "zhènyǔ",
-   "m": "hujan sebentar, hujan lokal"
+   "m": "hujan sebentar, hujan lokal",
+   "ex": "下午可能有阵雨。 Xiàwǔ kěnéng yǒu zhènyǔ. — Sore nanti mungkin ada hujan sebentar."
   },
   {
    "id": "5295",
    "h": "枝",
    "p": "zhī",
-   "m": "ranting; (kata satuan untuk bunga bertangkai, pena)"
+   "m": "ranting; (kata satuan untuk bunga bertangkai, pena)",
+   "ex": "树枝上停着一只小鸟。 Shùzhī shang tíngzhe yì zhī xiǎo niǎo. — Seekor burung kecil hinggap di ranting pohon."
   },
   {
    "id": "5329",
    "h": "种地",
    "p": "zhòngdì",
-   "m": "bercocok tanam"
+   "m": "bercocok tanam",
+   "ex": "爷爷在农村种地。 Yéye zài nóngcūn zhòngdì. — Kakek bercocok tanam di desa."
   },
   {
    "id": "5372",
    "h": "庄稼",
    "p": "zhuāngjia",
-   "m": "tanaman pertanian"
+   "m": "tanaman pertanian",
+   "ex": "今年雨水充足，庄稼长得很好。 Jīnnián yǔshuǐ chōngzú, zhuāngjia zhǎng de hěn hǎo. — Tahun ini curah hujan cukup, tanaman tumbuh dengan baik."
   }
  ]
 }

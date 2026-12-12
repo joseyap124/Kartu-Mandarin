@@ -2,295 +2,343 @@
  "id": "hsk6-46",
  "title": "HSK 6 · Bab 46: Benda & Konsep Umum (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4623",
    "h": "启事",
    "p": "qǐshì",
-   "m": "pengumuman (iklan pemberitahuan)"
+   "m": "pengumuman (iklan pemberitahuan)",
+   "ex": "他在门口贴了一张寻物启事。 Tā zài ménkǒu tiēle yì zhāng xún wù qǐshì. — Dia menempelkan pengumuman barang hilang di depan pintu."
   },
   {
    "id": "4624",
    "h": "起源",
    "p": "qǐyuán",
-   "m": "berasal; asal-usul"
+   "m": "berasal; asal-usul",
+   "ex": "这个节日起源于一个古老的故事。 Zhège jiérì qǐyuán yú yí ge gǔlǎo de gùshi. — Hari raya ini berasal dari sebuah kisah kuno."
   },
   {
    "id": "4625",
    "h": "气氛",
    "p": "qìfēn",
-   "m": "suasana"
+   "m": "suasana",
+   "ex": "晚会的气氛非常热烈。 Wǎnhuì de qìfēn fēicháng rèliè. — Suasana pesta malam itu sangat meriah."
   },
   {
    "id": "4635",
    "h": "前景",
    "p": "qiánjǐng",
-   "m": "prospek"
+   "m": "prospek",
+   "ex": "这个行业的前景很好。 Zhège hángyè de qiánjǐng hěn hǎo. — Prospek industri ini sangat bagus."
   },
   {
    "id": "4636",
    "h": "潜力",
    "p": "qiánlì",
-   "m": "potensi"
+   "m": "potensi",
+   "ex": "这个孩子很有潜力。 Zhège háizi hěn yǒu qiánlì. — Anak ini sangat berpotensi."
   },
   {
    "id": "4638",
    "h": "前提",
    "p": "qiántí",
-   "m": "prasyarat"
+   "m": "prasyarat",
+   "ex": "健康是幸福的前提。 Jiànkāng shì xìngfú de qiántí. — Kesehatan adalah prasyarat kebahagiaan."
   },
   {
    "id": "4667",
    "h": "情形",
    "p": "qíngxing",
-   "m": "keadaan, situasi"
+   "m": "keadaan, situasi",
+   "ex": "你把当时的情形说一下。 Nǐ bǎ dāngshí de qíngxing shuō yíxià. — Coba ceritakan keadaan waktu itu."
   },
   {
    "id": "4674",
    "h": "渠道",
    "p": "qúdào",
-   "m": "saluran, jalur"
+   "m": "saluran, jalur",
+   "ex": "我们通过正规渠道买的票。 Wǒmen tōngguò zhèngguī qúdào mǎi de piào. — Kami membeli tiket melalui jalur resmi."
   },
   {
    "id": "4683",
    "h": "缺陷",
    "p": "quēxiàn",
-   "m": "cacat, kekurangan"
+   "m": "cacat, kekurangan",
+   "ex": "这个产品有设计缺陷。 Zhège chǎnpǐn yǒu shèjì quēxiàn. — Produk ini punya cacat desain."
   },
   {
    "id": "4722",
    "h": "弱点",
    "p": "ruòdiǎn",
-   "m": "kelemahan"
+   "m": "kelemahan",
+   "ex": "每个人都有自己的弱点。 Měi ge rén dōu yǒu zìjǐ de ruòdiǎn. — Setiap orang punya kelemahannya sendiri."
   },
   {
    "id": "4793",
    "h": "实质",
    "p": "shízhì",
-   "m": "hakikat, esensi"
+   "m": "hakikat, esensi",
+   "ex": "这两个问题实质上是一样的。 Zhè liǎng ge wèntí shízhì shang shì yíyàng de. — Kedua masalah ini pada hakikatnya sama."
   },
   {
    "id": "4846",
    "h": "素质",
    "p": "sùzhì",
-   "m": "kualitas (diri)"
+   "m": "kualitas (diri)",
+   "ex": "这所学校重视提高学生的素质。 Zhè suǒ xuéxiào zhòngshì tígāo xuésheng de sùzhì. — Sekolah ini mementingkan peningkatan kualitas murid."
   },
   {
    "id": "4856",
    "h": "塔",
    "p": "tǎ",
-   "m": "pagoda, menara"
+   "m": "pagoda, menara",
+   "ex": "山顶上有一座古塔。 Shāndǐng shang yǒu yí zuò gǔ tǎ. — Di puncak gunung ada sebuah pagoda kuno."
   },
   {
    "id": "4863",
    "h": "弹性",
    "p": "tánxìng",
-   "m": "elastisitas, fleksibilitas"
+   "m": "elastisitas, fleksibilitas",
+   "ex": "我们的上班时间很有弹性。 Wǒmen de shàngbān shíjiān hěn yǒu tánxìng. — Jam kerja kami sangat fleksibel."
   },
   {
    "id": "4879",
    "h": "特性",
    "p": "tèxìng",
-   "m": "sifat khas"
+   "m": "sifat khas",
+   "ex": "每种材料都有自己的特性。 Měi zhǒng cáiliào dōu yǒu zìjǐ de tèxìng. — Setiap bahan punya sifat khasnya sendiri."
   },
   {
    "id": "4888",
    "h": "天才",
    "p": "tiāncái",
-   "m": "jenius"
+   "m": "jenius",
+   "ex": "他是一个音乐天才。 Tā shì yí ge yīnyuè tiāncái. — Dia seorang jenius musik."
   },
   {
    "id": "4931",
    "h": "途径",
    "p": "tújìng",
-   "m": "cara, jalan"
+   "m": "cara, jalan",
+   "ex": "我们要通过合法途径解决问题。 Wǒmen yào tōngguò héfǎ tújìng jiějué wèntí. — Kita harus menyelesaikan masalah melalui cara yang sah."
   },
   {
    "id": "4966",
    "h": "危机",
    "p": "wēijī",
-   "m": "krisis"
+   "m": "krisis",
+   "ex": "公司正面临一场危机。 Gōngsī zhèng miànlín yì cháng wēijī. — Perusahaan sedang menghadapi krisis."
   },
   {
    "id": "5001",
    "h": "物体",
    "p": "wùtǐ",
-   "m": "benda, objek"
+   "m": "benda, objek",
+   "ex": "这个物体从高处掉了下来。 Zhège wùtǐ cóng gāochù diàole xiàlai. — Benda ini jatuh dari tempat tinggi."
   },
   {
    "id": "5010",
    "h": "系列",
    "p": "xìliè",
-   "m": "seri, rangkaian"
+   "m": "seri, rangkaian",
+   "ex": "这是一套系列丛书。 Zhè shì yí tào xìliè cóngshū. — Ini adalah satu set buku berseri."
   },
   {
    "id": "5032",
    "h": "线索",
    "p": "xiànsuǒ",
-   "m": "petunjuk, jejak"
+   "m": "petunjuk, jejak",
+   "ex": "警察找到了一条重要线索。 Jǐngchá zhǎodàole yì tiáo zhòngyào xiànsuǒ. — Polisi menemukan sebuah petunjuk penting."
   },
   {
    "id": "5054",
    "h": "效应",
    "p": "xiàoyìng",
-   "m": "efek"
+   "m": "efek",
+   "ex": "这就是名人效应。 Zhè jiù shì míngrén xiàoyìng. — Inilah efek selebritas."
   },
   {
    "id": "5077",
    "h": "形态",
    "p": "xíngtài",
-   "m": "bentuk, wujud"
+   "m": "bentuk, wujud",
+   "ex": "水有三种形态。 Shuǐ yǒu sān zhǒng xíngtài. — Air memiliki tiga wujud."
   },
   {
    "id": "5079",
    "h": "性能",
    "p": "xìngnéng",
-   "m": "kinerja, performa"
+   "m": "kinerja, performa",
+   "ex": "这辆车的性能很好。 Zhè liàng chē de xìngnéng hěn hǎo. — Performa mobil ini sangat bagus."
   },
   {
    "id": "5127",
    "h": "要点",
    "p": "yàodiǎn",
-   "m": "poin penting"
+   "m": "poin penting",
+   "ex": "请把会议的要点记下来。 Qǐng bǎ huìyì de yàodiǎn jì xiàlai. — Tolong catat poin-poin penting rapat."
   },
   {
    "id": "5129",
    "h": "要素",
    "p": "yàosù",
-   "m": "unsur, elemen"
+   "m": "unsur, elemen",
+   "ex": "时间是成功的要素之一。 Shíjiān shì chénggōng de yàosù zhī yī. — Waktu adalah salah satu unsur keberhasilan."
   },
   {
    "id": "5135",
    "h": "液体",
    "p": "yètǐ",
-   "m": "cairan"
+   "m": "cairan",
+   "ex": "飞机上不能带太多液体。 Fēijī shang bù néng dài tài duō yètǐ. — Tidak boleh membawa terlalu banyak cairan ke pesawat."
   },
   {
    "id": "5144",
    "h": "遗产",
    "p": "yíchǎn",
-   "m": "warisan"
+   "m": "warisan",
+   "ex": "长城是世界文化遗产。 Chángchéng shì shìjiè wénhuà yíchǎn. — Tembok Besar adalah warisan budaya dunia."
   },
   {
    "id": "5152",
    "h": "仪器",
    "p": "yíqì",
-   "m": "instrumen, alat ukur"
+   "m": "instrumen, alat ukur",
+   "ex": "实验室里有很多先进的仪器。 Shíyànshì li yǒu hěn duō xiānjìn de yíqì. — Di laboratorium ada banyak instrumen canggih."
   },
   {
    "id": "5153",
    "h": "仪式",
    "p": "yíshì",
-   "m": "upacara"
+   "m": "upacara",
+   "ex": "毕业仪式在礼堂举行。 Bìyè yíshì zài lǐtáng jǔxíng. — Upacara wisuda diadakan di aula."
   },
   {
    "id": "5163",
    "h": "益处",
    "p": "yìchù",
-   "m": "manfaat"
+   "m": "manfaat",
+   "ex": "多读书有很多益处。 Duō dú shū yǒu hěn duō yìchù. — Banyak membaca punya banyak manfaat."
   },
   {
    "id": "5164",
    "h": "一帆风顺",
    "p": "yìfān-fēngshùn",
-   "m": "lancar jaya, mulus"
+   "m": "lancar jaya, mulus",
+   "ex": "祝你一帆风顺！ Zhù nǐ yìfān-fēngshùn! — Semoga semuanya lancar jaya!"
   },
   {
    "id": "5167",
    "h": "一模一样",
    "p": "yìmú-yíyàng",
-   "m": "persis sama"
+   "m": "persis sama",
+   "ex": "这对双胞胎长得一模一样。 Zhè duì shuāngbāotāi zhǎng de yìmú-yíyàng. — Anak kembar ini wajahnya persis sama."
   },
   {
    "id": "5183",
    "h": "隐私",
    "p": "yǐnsī",
-   "m": "privasi"
+   "m": "privasi",
+   "ex": "请尊重别人的隐私。 Qǐng zūnzhòng biérén de yǐnsī. — Hormatilah privasi orang lain."
   },
   {
    "id": "5188",
    "h": "影子",
    "p": "yǐngzi",
-   "m": "bayangan"
+   "m": "bayangan",
+   "ex": "太阳下山时，影子变得很长。 Tàiyáng xià shān shí, yǐngzi biàn de hěn cháng. — Saat matahari terbenam, bayangan menjadi sangat panjang."
   },
   {
    "id": "5193",
    "h": "用处",
    "p": "yòngchù",
-   "m": "kegunaan"
+   "m": "kegunaan",
+   "ex": "这个旧箱子还有用处。 Zhège jiù xiāngzi hái yǒu yòngchù. — Koper lama ini masih ada gunanya."
   },
   {
    "id": "5200",
    "h": "由来",
    "p": "yóulái",
-   "m": "asal-usul"
+   "m": "asal-usul",
+   "ex": "你知道这个节日的由来吗？ Nǐ zhīdào zhège jiérì de yóulái ma? — Kamu tahu asal-usul hari raya ini?"
   },
   {
    "id": "5216",
    "h": "原材料",
    "p": "yuáncáiliào",
-   "m": "bahan baku"
+   "m": "bahan baku",
+   "ex": "原材料价格上涨了。 Yuáncáiliào jiàgé shàngzhǎng le. — Harga bahan baku naik."
   },
   {
    "id": "5218",
    "h": "原料",
    "p": "yuánliào",
-   "m": "bahan mentah"
+   "m": "bahan mentah",
+   "ex": "这种面包的原料是小麦。 Zhè zhǒng miànbāo de yuánliào shì xiǎomài. — Bahan mentah roti ini adalah gandum."
   },
   {
    "id": "5222",
    "h": "元素",
    "p": "yuánsù",
-   "m": "unsur, elemen"
+   "m": "unsur, elemen",
+   "ex": "这幅画融入了很多中国元素。 Zhè fú huà róngrùle hěn duō Zhōngguó yuánsù. — Lukisan ini memadukan banyak unsur Tiongkok."
   },
   {
    "id": "5241",
    "h": "灾难",
    "p": "zāinàn",
-   "m": "malapetaka"
+   "m": "malapetaka",
+   "ex": "战争给人们带来了巨大的灾难。 Zhànzhēng gěi rénmen dàiláile jùdà de zāinàn. — Perang membawa malapetaka besar bagi manusia."
   },
   {
    "id": "5251",
    "h": "噪声",
    "p": "zàoshēng",
-   "m": "kebisingan"
+   "m": "kebisingan",
+   "ex": "城市里的噪声越来越大。 Chéngshì li de zàoshēng yuè lái yuè dà. — Kebisingan di kota semakin besar."
   },
   {
    "id": "5277",
    "h": "真相",
    "p": "zhēnxiàng",
-   "m": "kebenaran (fakta sebenarnya)"
+   "m": "kebenaran (fakta sebenarnya)",
+   "ex": "我们一定要查清事情的真相。 Wǒmen yídìng yào cháqīng shìqing de zhēnxiàng. — Kita harus mengungkap kebenaran kejadian ini."
   },
   {
    "id": "5278",
    "h": "珍珠",
    "p": "zhēnzhū",
-   "m": "mutiara"
+   "m": "mutiara",
+   "ex": "她戴着一条珍珠项链。 Tā dàizhe yì tiáo zhēnzhū xiàngliàn. — Dia memakai seuntai kalung mutiara."
   },
   {
    "id": "5313",
    "h": "至关重要",
    "p": "zhìguān-zhòngyào",
-   "m": "sangat penting"
+   "m": "sangat penting",
+   "ex": "第一印象至关重要。 Dì yī yìnxiàng zhìguān-zhòngyào. — Kesan pertama sangatlah penting."
   },
   {
    "id": "5335",
    "h": "重心",
    "p": "zhòngxīn",
-   "m": "titik berat, pusat"
+   "m": "titik berat, pusat",
+   "ex": "今年工作的重心是提高质量。 Jīnnián gōngzuò de zhòngxīn shì tígāo zhìliàng. — Fokus kerja tahun ini adalah meningkatkan kualitas."
   },
   {
    "id": "5349",
    "h": "主流",
    "p": "zhǔliú",
-   "m": "arus utama"
+   "m": "arus utama",
+   "ex": "手机支付已经成为主流。 Shǒujī zhīfù yǐjīng chéngwéi zhǔliú. — Pembayaran lewat ponsel sudah menjadi arus utama."
   },
   {
    "id": "5386",
    "h": "棕色",
    "p": "zōngsè",
-   "m": "cokelat (warna)"
+   "m": "cokelat (warna)",
+   "ex": "他买了一双棕色的皮鞋。 Tā mǎile yì shuāng zōngsè de píxié. — Dia membeli sepasang sepatu kulit berwarna cokelat."
   }
  ]
 }

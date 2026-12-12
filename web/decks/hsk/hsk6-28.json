@@ -2,169 +2,196 @@
  "id": "hsk6-28",
  "title": "HSK 6 · Bab 28: Teknologi & Media (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3616",
    "h": "版",
    "p": "bǎn",
-   "m": "edisi, cetakan; halaman (koran)"
+   "m": "edisi, cetakan; halaman (koran)",
+   "ex": "这条新闻上了报纸的头版。 Zhè tiáo xīnwén shàngle bàozhǐ de tóubǎn. — Berita ini masuk halaman depan koran."
   },
   {
    "id": "3617",
    "h": "版本",
    "p": "bǎnběn",
-   "m": "versi"
+   "m": "versi",
+   "ex": "请下载最新的版本。 Qǐng xiàzài zuì xīn de bǎnběn. — Silakan unduh versi terbaru."
   },
   {
    "id": "3629",
    "h": "报刊",
    "p": "bàokān",
-   "m": "koran dan majalah"
+   "m": "koran dan majalah",
+   "ex": "图书馆里有很多报刊。 Túshūguǎn li yǒu hěn duō bàokān. — Di perpustakaan ada banyak koran dan majalah."
   },
   {
    "id": "3662",
    "h": "播",
    "p": "bō",
-   "m": "menyiarkan; menabur"
+   "m": "menyiarkan; menabur",
+   "ex": "这个节目每天晚上八点播出。 Zhège jiémù měi tiān wǎnshang bā diǎn bōchū. — Acara ini disiarkan setiap malam jam delapan."
   },
   {
    "id": "3806",
    "h": "传输",
    "p": "chuánshū",
-   "m": "mentransmisikan"
+   "m": "mentransmisikan",
+   "ex": "这个软件传输文件很快。 Zhège ruǎnjiàn chuánshū wénjiàn hěn kuài. — Aplikasi ini mentransmisikan berkas dengan cepat."
   },
   {
    "id": "3807",
    "h": "传真",
    "p": "chuánzhēn",
-   "m": "faks"
+   "m": "faks",
+   "ex": "现在很少有人用传真了。 Xiànzài hěn shǎo yǒu rén yòng chuánzhēn le. — Sekarang jarang orang memakai faks."
   },
   {
    "id": "3830",
    "h": "存储",
    "p": "cúnchǔ",
-   "m": "menyimpan (data)"
+   "m": "menyimpan (data)",
+   "ex": "这些数据存储在云上。 Zhèxiē shùjù cúnchǔ zài yún shang. — Data ini disimpan di cloud."
   },
   {
    "id": "3896",
    "h": "点击",
    "p": "diǎnjī",
-   "m": "mengeklik"
+   "m": "mengeklik",
+   "ex": "点击这里就可以下载。 Diǎnjī zhèli jiù kěyǐ xiàzài. — Klik di sini untuk mengunduh."
   },
   {
    "id": "3901",
    "h": "电力",
    "p": "diànlì",
-   "m": "tenaga listrik"
+   "m": "tenaga listrik",
+   "ex": "这个地区的电力供应很充足。 Zhège dìqū de diànlì gōngyìng hěn chōngzú. — Pasokan listrik di daerah ini sangat cukup."
   },
   {
    "id": "3903",
    "h": "电源",
    "p": "diànyuán",
-   "m": "sumber listrik"
+   "m": "sumber listrik",
+   "ex": "离开前请关掉电源。 Líkāi qián qǐng guāndiào diànyuán. — Sebelum pergi tolong matikan sumber listrik."
   },
   {
    "id": "3938",
    "h": "多媒体",
    "p": "duōméitǐ",
-   "m": "multimedia"
+   "m": "multimedia",
+   "ex": "老师用多媒体上课。 Lǎoshī yòng duōméitǐ shàng kè. — Guru mengajar dengan multimedia."
   },
   {
    "id": "3951",
    "h": "发电",
    "p": "fādiàn",
-   "m": "membangkitkan listrik"
+   "m": "membangkitkan listrik",
+   "ex": "这里利用风力发电。 Zhèli lìyòng fēnglì fādiàn. — Di sini listrik dibangkitkan dengan tenaga angin."
   },
   {
    "id": "3952",
    "h": "发动",
    "p": "fādòng",
-   "m": "memulai, menyalakan (mesin); menggerakkan"
+   "m": "memulai, menyalakan (mesin); menggerakkan",
+   "ex": "他发动了汽车。 Tā fādòngle qìchē. — Dia menyalakan mobil."
   },
   {
    "id": "3975",
    "h": "访谈",
    "p": "fǎngtán",
-   "m": "mewawancarai; wawancara"
+   "m": "mewawancarai; wawancara",
+   "ex": "记者对他进行了访谈。 Jìzhě duì tā jìnxíngle fǎngtán. — Wartawan mewawancarainya."
   },
   {
    "id": "3976",
    "h": "放大",
    "p": "fàngdà",
-   "m": "memperbesar"
+   "m": "memperbesar",
+   "ex": "这张照片可以放大吗？ Zhè zhāng zhàopiàn kěyǐ fàngdà ma? — Bisakah foto ini diperbesar?"
   },
   {
    "id": "4009",
    "h": "附件",
    "p": "fùjiàn",
-   "m": "lampiran"
+   "m": "lampiran",
+   "ex": "请查看邮件的附件。 Qǐng chákàn yóujiàn de fùjiàn. — Silakan periksa lampiran email."
   },
   {
    "id": "4037",
    "h": "高新技术",
    "p": "gāoxīn-jìshù",
-   "m": "teknologi tinggi dan baru"
+   "m": "teknologi tinggi dan baru",
+   "ex": "这个城市有很多高新技术企业。 Zhège chéngshì yǒu hěn duō gāoxīn-jìshù qǐyè. — Kota ini punya banyak perusahaan teknologi tinggi."
   },
   {
    "id": "4085",
    "h": "故障",
    "p": "gùzhàng",
-   "m": "kerusakan, gangguan (mesin)"
+   "m": "kerusakan, gangguan (mesin)",
+   "ex": "电梯出了故障。 Diàntī chūle gùzhàng. — Lift mengalami kerusakan."
   },
   {
    "id": "4211",
    "h": "机械",
    "p": "jīxiè",
-   "m": "mesin; mekanis, kaku"
+   "m": "mesin; mekanis, kaku",
+   "ex": "他学的是机械工程。 Tā xué de shì jīxiè gōngchéng. — Dia belajar teknik mesin."
   },
   {
    "id": "4444",
    "h": "联网",
    "p": "liánwǎng",
-   "m": "terhubung ke jaringan"
+   "m": "terhubung ke jaringan",
+   "ex": "这台电脑还没联网。 Zhè tái diànnǎo hái méi liánwǎng. — Komputer ini belum terhubung ke jaringan."
   },
   {
    "id": "4446",
    "h": "链接",
    "p": "liànjiē",
-   "m": "menautkan; tautan"
+   "m": "menautkan; tautan",
+   "ex": "请点击这个链接。 Qǐng diǎnjī zhège liànjiē. — Silakan klik tautan ini."
   },
   {
    "id": "4456",
    "h": "浏览器",
    "p": "liúlǎnqì",
-   "m": "peramban, browser"
+   "m": "peramban, browser",
+   "ex": "请用别的浏览器打开这个网页。 Qǐng yòng bié de liúlǎnqì dǎkāi zhège wǎngyè. — Silakan buka halaman ini dengan browser lain."
   },
   {
    "id": "4457",
    "h": "流量",
    "p": "liúliàng",
-   "m": "volume aliran; kuota data, trafik"
+   "m": "volume aliran; kuota data, trafik",
+   "ex": "这个月的流量快用完了。 Zhège yuè de liúliàng kuài yòngwán le. — Kuota data bulan ini hampir habis."
   },
   {
    "id": "4467",
    "h": "录像",
    "p": "lùxiàng",
-   "m": "merekam video; rekaman video"
+   "m": "merekam video; rekaman video",
+   "ex": "警察查看了现场的录像。 Jǐngchá chákànle xiànchǎng de lùxiàng. — Polisi memeriksa rekaman video di lokasi."
   },
   {
    "id": "4480",
    "h": "论坛",
    "p": "lùntán",
-   "m": "forum"
+   "m": "forum",
+   "ex": "他经常在网上论坛发帖子。 Tā jīngcháng zài wǎng shang lùntán fā tiězi. — Dia sering membuat postingan di forum online."
   },
   {
    "id": "4489",
    "h": "麦克风",
    "p": "màikèfēng",
-   "m": "mikrofon"
+   "m": "mikrofon",
+   "ex": "请对着麦克风说话。 Qǐng duìzhe màikèfēng shuōhuà. — Silakan bicara ke arah mikrofon."
   },
   {
    "id": "4592",
    "h": "频道",
    "p": "píndào",
-   "m": "saluran (TV)"
+   "m": "saluran (TV)",
+   "ex": "你喜欢看哪个频道？ Nǐ xǐhuan kàn nǎge píndào? — Kamu suka menonton saluran apa?"
   }
  ]
 }

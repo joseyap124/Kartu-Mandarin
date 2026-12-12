@@ -2,301 +2,350 @@
  "id": "hsk6-37",
  "title": "HSK 6 · Bab 37: Kata Kerja & Tindakan (2/6)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3898",
    "h": "点燃",
    "p": "diǎnrán",
-   "m": "menyalakan"
+   "m": "menyalakan",
+   "ex": "他点燃了生日蜡烛。 Tā diǎnránle shēngrì làzhú. — Dia menyalakan lilin ulang tahun."
   },
   {
    "id": "3904",
    "h": "吊",
    "p": "diào",
-   "m": "menggantung"
+   "m": "menggantung",
+   "ex": "天花板上吊着一盏灯。 Tiānhuābǎn shang diàozhe yì zhǎn dēng. — Di langit-langit tergantung sebuah lampu."
   },
   {
    "id": "3907",
    "h": "跌",
    "p": "diē",
-   "m": "jatuh; turun (harga)"
+   "m": "jatuh; turun (harga)",
+   "ex": "他不小心跌倒了。 Tā bù xiǎoxīn diēdǎo le. — Dia tidak sengaja terjatuh."
   },
   {
    "id": "3915",
    "h": "定制",
    "p": "dìngzhì",
-   "m": "membuat pesanan khusus"
+   "m": "membuat pesanan khusus",
+   "ex": "这套西装是定制的。 Zhè tào xīzhuāng shì dìngzhì de. — Setelan jas ini dibuat khusus sesuai pesanan."
   },
   {
    "id": "3927",
    "h": "端",
    "p": "duān",
-   "m": "membawa dengan kedua tangan; ujung"
+   "m": "membawa dengan kedua tangan; ujung",
+   "ex": "服务员端来了一碗汤。 Fúwùyuán duānláile yì wǎn tāng. — Pelayan membawakan semangkuk sup."
   },
   {
    "id": "3928",
    "h": "短缺",
    "p": "duǎnquē",
-   "m": "kekurangan, kelangkaan"
+   "m": "kekurangan, kelangkaan",
+   "ex": "这个地区水资源短缺。 Zhège dìqū shuǐ zīyuán duǎnquē. — Daerah ini kekurangan sumber daya air."
   },
   {
    "id": "3930",
    "h": "对接",
    "p": "duìjiē",
-   "m": "menyambungkan, menghubungkan"
+   "m": "menyambungkan, menghubungkan",
+   "ex": "两个系统已经成功对接。 Liǎng ge xìtǒng yǐjīng chénggōng duìjiē. — Kedua sistem sudah berhasil terhubung."
   },
   {
    "id": "3931",
    "h": "对抗",
    "p": "duìkàng",
-   "m": "melawan, berhadapan"
+   "m": "melawan, berhadapan",
+   "ex": "两支队伍正在激烈对抗。 Liǎng zhī duìwu zhèngzài jīliè duìkàng. — Dua tim sedang berhadapan dengan sengit."
   },
   {
    "id": "3932",
    "h": "对立",
    "p": "duìlì",
-   "m": "bertentangan"
+   "m": "bertentangan",
+   "ex": "他们的观点完全对立。 Tāmen de guāndiǎn wánquán duìlì. — Pandangan mereka benar-benar bertentangan."
   },
   {
    "id": "3934",
    "h": "蹲",
    "p": "dūn",
-   "m": "berjongkok"
+   "m": "berjongkok",
+   "ex": "他蹲下来系鞋带。 Tā dūn xialai jì xiédài. — Dia berjongkok untuk mengikat tali sepatu."
   },
   {
    "id": "3941",
    "h": "夺",
    "p": "duó",
-   "m": "merebut"
+   "m": "merebut",
+   "ex": "他夺走了我手里的书。 Tā duózǒule wǒ shǒu li de shū. — Dia merebut buku dari tanganku."
   },
   {
    "id": "3942",
    "h": "夺取",
    "p": "duóqǔ",
-   "m": "merebut"
+   "m": "merebut",
+   "ex": "我们队夺取了冠军。 Wǒmen duì duóqǔle guànjūn. — Tim kami merebut gelar juara."
   },
   {
    "id": "3943",
    "h": "躲避",
    "p": "duǒbì",
-   "m": "menghindar, bersembunyi"
+   "m": "menghindar, bersembunyi",
+   "ex": "小猫躲避在桌子下面。 Xiǎo māo duǒbì zài zhuōzi xiàmiàn. — Anak kucing bersembunyi di bawah meja."
   },
   {
    "id": "3954",
    "h": "发光",
    "p": "fāguāng",
-   "m": "bercahaya"
+   "m": "bercahaya",
+   "ex": "萤火虫在夜里发光。 Yínghuǒchóng zài yè li fāguāng. — Kunang-kunang bercahaya di malam hari."
   },
   {
    "id": "3972",
    "h": "妨碍",
    "p": "fáng’ài",
-   "m": "mengganggu, menghalangi"
+   "m": "mengganggu, menghalangi",
+   "ex": "你说话的声音太大，妨碍别人学习了。 Nǐ shuōhuà de shēngyīn tài dà, fáng’ài biérén xuéxí le. — Suaramu terlalu keras, mengganggu orang lain belajar."
   },
   {
    "id": "3991",
    "h": "封闭",
    "p": "fēngbì",
-   "m": "menutup, menyegel; tertutup"
+   "m": "menutup, menyegel; tertutup",
+   "ex": "这条路正在修，暂时封闭了。 Zhè tiáo lù zhèngzài xiū, zànshí fēngbì le. — Jalan ini sedang diperbaiki, ditutup sementara."
   },
   {
    "id": "3996",
    "h": "奉献",
    "p": "fèngxiàn",
-   "m": "mengabdikan, mempersembahkan"
+   "m": "mengabdikan, mempersembahkan",
+   "ex": "她把一生都奉献给了教育事业。 Tā bǎ yìshēng dōu fèngxiàn gěile jiàoyù shìyè. — Dia mengabdikan seluruh hidupnya untuk pendidikan."
   },
   {
    "id": "3999",
    "h": "浮",
    "p": "fú",
-   "m": "mengapung"
+   "m": "mengapung",
+   "ex": "树叶浮在水面上。 Shùyè fú zài shuǐmiàn shang. — Daun mengapung di permukaan air."
   },
   {
    "id": "4000",
    "h": "服从",
    "p": "fúcóng",
-   "m": "patuh, menurut"
+   "m": "patuh, menurut",
+   "ex": "士兵必须服从命令。 Shìbīng bìxū fúcóng mìnglìng. — Prajurit wajib mematuhi perintah."
   },
   {
    "id": "4006",
    "h": "辅助",
    "p": "fǔzhù",
-   "m": "membantu; pembantu, tambahan"
+   "m": "membantu; pembantu, tambahan",
+   "ex": "他用手机软件辅助学习。 Tā yòng shǒujī ruǎnjiàn fǔzhù xuéxí. — Dia memakai aplikasi ponsel untuk membantu belajar."
   },
   {
    "id": "4008",
    "h": "覆盖",
    "p": "fùgài",
-   "m": "menutupi"
+   "m": "menutupi",
+   "ex": "大雪覆盖了整个城市。 Dàxuě fùgàile zhěnggè chéngshì. — Salju tebal menutupi seluruh kota."
   },
   {
    "id": "4012",
    "h": "赋予",
    "p": "fùyǔ",
-   "m": "memberikan, menganugerahkan"
+   "m": "memberikan, menganugerahkan",
+   "ex": "法律赋予每个人平等的权利。 Fǎlǜ fùyǔ měi ge rén píngděng de quánlì. — Hukum memberikan hak yang setara kepada setiap orang."
   },
   {
    "id": "4015",
    "h": "改造",
    "p": "gǎizào",
-   "m": "merombak, mengubah"
+   "m": "merombak, mengubah",
+   "ex": "这座旧工厂被改造成了博物馆。 Zhè zuò jiù gōngchǎng bèi gǎizào chéngle bówùguǎn. — Pabrik tua ini dirombak menjadi museum."
   },
   {
    "id": "4021",
    "h": "干扰",
    "p": "gānrǎo",
-   "m": "mengganggu; gangguan"
+   "m": "mengganggu; gangguan",
+   "ex": "手机信号受到了干扰。 Shǒujī xìnhào shòudàole gānrǎo. — Sinyal ponsel mengalami gangguan."
   },
   {
    "id": "4041",
    "h": "割",
    "p": "gē",
-   "m": "memotong, menyabit"
+   "m": "memotong, menyabit",
+   "ex": "农民们正在割麦子。 Nóngmínmen zhèngzài gē màizi. — Para petani sedang memanen gandum."
   },
   {
    "id": "4046",
    "h": "给予",
    "p": "jǐyǔ",
-   "m": "memberikan"
+   "m": "memberikan",
+   "ex": "感谢您给予我们的支持。 Gǎnxiè nín jǐyǔ wǒmen de zhīchí. — Terima kasih atas dukungan yang Anda berikan kepada kami."
   },
   {
    "id": "4048",
    "h": "跟随",
    "p": "gēnsuí",
-   "m": "mengikuti"
+   "m": "mengikuti",
+   "ex": "小狗一直跟随着主人。 Xiǎo gǒu yìzhí gēnsuízhe zhǔrén. — Anjing kecil itu terus mengikuti tuannya."
   },
   {
    "id": "4049",
    "h": "跟踪",
    "p": "gēnzōng",
-   "m": "membuntuti, melacak"
+   "m": "membuntuti, melacak",
+   "ex": "警察跟踪了那辆车。 Jǐngchá gēnzōngle nà liàng chē. — Polisi membuntuti mobil itu."
   },
   {
    "id": "4056",
    "h": "供给",
    "p": "gōngjǐ",
-   "m": "memasok"
+   "m": "memasok",
+   "ex": "这个地区的粮食供给很充足。 Zhège dìqū de liángshi gōngjǐ hěn chōngzú. — Pasokan pangan di daerah ini sangat cukup."
   },
   {
    "id": "4058",
    "h": "公开",
    "p": "gōngkāi",
-   "m": "terbuka; membuka untuk umum"
+   "m": "terbuka; membuka untuk umum",
+   "ex": "考试成绩会公开。 Kǎoshì chéngjì huì gōngkāi. — Nilai ujian akan diumumkan secara terbuka."
   },
   {
    "id": "4064",
    "h": "供应",
    "p": "gōngyìng",
-   "m": "memasok, menyediakan"
+   "m": "memasok, menyediakan",
+   "ex": "这家工厂为超市供应蔬菜。 Zhè jiā gōngchǎng wèi chāoshì gōngyìng shūcài. — Pabrik ini memasok sayuran untuk supermarket."
   },
   {
    "id": "4072",
    "h": "构造",
    "p": "gòuzào",
-   "m": "membangun; struktur"
+   "m": "membangun; struktur",
+   "ex": "这台机器的构造很复杂。 Zhè tái jīqì de gòuzào hěn fùzá. — Struktur mesin ini sangat rumit."
   },
   {
    "id": "4082",
    "h": "顾",
    "p": "gù",
-   "m": "memperhatikan, mengurus"
+   "m": "memperhatikan, mengurus",
+   "ex": "他只顾自己，不管别人。 Tā zhǐ gù zìjǐ, bù guǎn biérén. — Dia hanya memikirkan diri sendiri, tidak peduli orang lain."
   },
   {
    "id": "4093",
    "h": "关联",
    "p": "guānlián",
-   "m": "terkait, berhubungan"
+   "m": "terkait, berhubungan",
+   "ex": "这两件事有关联吗？ Zhè liǎng jiàn shì yǒu guānlián ma? — Apakah kedua hal ini berhubungan?"
   },
   {
    "id": "4099",
    "h": "归",
    "p": "guī",
-   "m": "kembali; menjadi milik; oleh"
+   "m": "kembali; menjadi milik; oleh",
+   "ex": "这本书现在归你了。 Zhè běn shū xiànzài guī nǐ le. — Buku ini sekarang jadi milikmu."
   },
   {
    "id": "4102",
    "h": "归还",
    "p": "guīhuán",
-   "m": "mengembalikan"
+   "m": "mengembalikan",
+   "ex": "借的书要按时归还。 Jiè de shū yào ànshí guīhuán. — Buku yang dipinjam harus dikembalikan tepat waktu."
   },
   {
    "id": "4105",
    "h": "跪",
    "p": "guì",
-   "m": "berlutut"
+   "m": "berlutut",
+   "ex": "他跪在地上找东西。 Tā guì zài dì shang zhǎo dōngxi. — Dia berlutut di lantai mencari barang."
   },
   {
    "id": "4114",
    "h": "过渡",
    "p": "guòdù",
-   "m": "transisi"
+   "m": "transisi",
+   "ex": "这是一个过渡阶段。 Zhè shì yí ge guòdù jiēduàn. — Ini adalah tahap transisi."
   },
   {
    "id": "4122",
    "h": "害",
    "p": "hài",
-   "m": "bahaya; mencelakai"
+   "m": "bahaya; mencelakai",
+   "ex": "吸烟有害健康。 Xīyān yǒu hài jiànkāng. — Merokok membahayakan kesehatan."
   },
   {
    "id": "4138",
    "h": "合并",
    "p": "hébìng",
-   "m": "menggabungkan"
+   "m": "menggabungkan",
+   "ex": "这两家公司合并了。 Zhè liǎng jiā gōngsī hébìng le. — Kedua perusahaan ini bergabung."
   },
   {
    "id": "4139",
    "h": "合成",
    "p": "héchéng",
-   "m": "menyintesis, memadukan"
+   "m": "menyintesis, memadukan",
+   "ex": "这张照片是电脑合成的。 Zhè zhāng zhàopiàn shì diànnǎo héchéng de. — Foto ini hasil olahan komputer."
   },
   {
    "id": "4157",
    "h": "忽略",
    "p": "hūlüè",
-   "m": "mengabaikan"
+   "m": "mengabaikan",
+   "ex": "我们忽略了一个重要的问题。 Wǒmen hūlüèle yí ge zhòngyào de wèntí. — Kita mengabaikan satu masalah penting."
   },
   {
    "id": "4167",
    "h": "划",
    "p": "huà",
-   "m": "menggores, membagi"
+   "m": "menggores, membagi",
+   "ex": "请在重要的句子下面划一条线。 Qǐng zài zhòngyào de jùzi xiàmiàn huà yì tiáo xiàn. — Silakan beri garis di bawah kalimat-kalimat penting."
   },
   {
    "id": "4168",
    "h": "划分",
    "p": "huàfēn",
-   "m": "membagi"
+   "m": "membagi",
+   "ex": "这个城市被划分为六个区。 Zhège chéngshì bèi huàfēn wéi liù ge qū. — Kota ini dibagi menjadi enam distrik."
   },
   {
    "id": "4177",
    "h": "还原",
    "p": "huányuán",
-   "m": "memulihkan ke keadaan semula"
+   "m": "memulihkan ke keadaan semula",
+   "ex": "警察还原了事故的经过。 Jǐngchá huányuánle shìgù de jīngguò. — Polisi merekonstruksi jalannya kecelakaan."
   },
   {
    "id": "4185",
    "h": "回报",
    "p": "huíbào",
-   "m": "membalas (jasa); imbalan"
+   "m": "membalas (jasa); imbalan",
+   "ex": "父母为我们付出那么多，从不要求回报。 Fùmǔ wèi wǒmen fùchū nàme duō, cóng bù yāoqiú huíbào. — Orang tua berkorban begitu banyak untuk kita tanpa pernah meminta balasan."
   },
   {
    "id": "4191",
    "h": "会见",
    "p": "huìjiàn",
-   "m": "bertemu (secara resmi)"
+   "m": "bertemu (secara resmi)",
+   "ex": "总统会见了外国代表团。 Zǒngtǒng huìjiànle wàiguó dàibiǎotuán. — Presiden bertemu dengan delegasi asing."
   },
   {
    "id": "4194",
    "h": "混",
    "p": "hùn",
-   "m": "mencampur; hidup asal-asalan"
+   "m": "mencampur; hidup asal-asalan",
+   "ex": "别把这两种药混在一起吃。 Bié bǎ zhè liǎng zhǒng yào hùn zài yìqǐ chī. — Jangan minum kedua obat ini dicampur."
   },
   {
    "id": "4195",
    "h": "混合",
    "p": "hùnhé",
-   "m": "mencampur"
+   "m": "mencampur",
+   "ex": "把面粉和水混合在一起。 Bǎ miànfěn hé shuǐ hùnhé zài yìqǐ. — Campurkan tepung dengan air."
   }
  ]
 }

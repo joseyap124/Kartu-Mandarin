@@ -2,49 +2,56 @@
  "id": "hsk6-01",
  "title": "HSK 6 · Bab 1: Salam & Ungkapan",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3615",
    "h": "拜年",
    "p": "bàinián",
-   "m": "mengucapkan selamat Tahun Baru"
+   "m": "mengucapkan selamat Tahun Baru",
+   "ex": "春节的时候我们去亲戚家拜年。 Chūnjié de shíhou wǒmen qù qīnqi jiā bàinián. — Saat Imlek kami berkunjung ke rumah kerabat untuk mengucapkan selamat Tahun Baru."
   },
   {
    "id": "3882",
    "h": "得了",
    "p": "déle",
-   "m": "sudahlah, cukup"
+   "m": "sudahlah, cukup",
+   "ex": "得了，别说了。 Déle, bié shuō le. — Sudahlah, jangan bicara lagi."
   },
   {
    "id": "4143",
    "h": "嘿",
    "p": "hēi",
-   "m": "hei"
+   "m": "hei",
+   "ex": "嘿，你去哪儿？ Hēi, nǐ qù nǎr? — Hei, kamu mau ke mana?"
   },
   {
    "id": "4847",
    "h": "算了",
    "p": "suànle",
-   "m": "sudahlah, lupakan saja"
+   "m": "sudahlah, lupakan saja",
+   "ex": "算了，别生气了。 Suànle, bié shēngqì le. — Sudahlah, jangan marah lagi."
   },
   {
    "id": "4948",
    "h": "哇",
    "p": "wā",
-   "m": "wah; (bunyi tangis bayi)"
+   "m": "wah; (bunyi tangis bayi)",
+   "ex": "哇，这里的风景太美了！ Wā, zhèli de fēngjǐng tài měi le! — Wah, pemandangan di sini indah sekali!"
   },
   {
    "id": "5352",
    "h": "祝福",
    "p": "zhùfú",
-   "m": "mendoakan; berkat"
+   "m": "mendoakan; berkat",
+   "ex": "新年到了，送上我的祝福。 Xīnnián dào le, sòngshang wǒ de zhùfú. — Tahun baru telah tiba, kukirimkan doa dan harapan baikku."
   },
   {
    "id": "5355",
    "h": "祝愿",
    "p": "zhùyuàn",
-   "m": "mendoakan, berharap"
+   "m": "mendoakan, berharap",
+   "ex": "祝愿你早日恢复健康。 Zhùyuàn nǐ zǎorì huīfù jiànkāng. — Semoga kamu cepat pulih."
   }
  ]
 }

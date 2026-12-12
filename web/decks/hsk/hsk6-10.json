@@ -2,181 +2,210 @@
  "id": "hsk6-10",
  "title": "HSK 6 · Bab 10: Waktu (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4615",
    "h": "其间",
    "p": "qíjiān",
-   "m": "selama itu"
+   "m": "selama itu",
+   "ex": "我在北京住了三年，其间去了很多地方。 Wǒ zài Běijīng zhùle sān nián, qíjiān qùle hěn duō dìfang. — Aku tinggal di Beijing tiga tahun, selama itu pergi ke banyak tempat."
   },
   {
    "id": "4618",
    "h": "起初",
    "p": "qǐchū",
-   "m": "pada mulanya"
+   "m": "pada mulanya",
+   "ex": "起初我不喜欢他，后来成了好朋友。 Qǐchū wǒ bù xǐhuan tā, hòulái chéngle hǎo péngyou. — Mulanya aku tidak suka dia, belakangan kami jadi sahabat."
   },
   {
    "id": "4637",
    "h": "前期",
    "p": "qiánqī",
-   "m": "tahap awal"
+   "m": "tahap awal",
+   "ex": "项目前期的准备工作很重要。 Xiàngmù qiánqī de zhǔnbèi gōngzuò hěn zhòngyào. — Pekerjaan persiapan tahap awal proyek sangat penting."
   },
   {
    "id": "4653",
    "h": "清晨",
    "p": "qīngchén",
-   "m": "pagi-pagi buta"
+   "m": "pagi-pagi buta",
+   "ex": "清晨的空气特别新鲜。 Qīngchén de kōngqì tèbié xīnxiān. — Udara pagi-pagi buta sangat segar."
   },
   {
    "id": "4654",
    "h": "青春",
    "p": "qīngchūn",
-   "m": "masa muda"
+   "m": "masa muda",
+   "ex": "我们要珍惜青春。 Wǒmen yào zhēnxī qīngchūn. — Kita harus menghargai masa muda."
   },
   {
    "id": "4655",
    "h": "青春期",
    "p": "qīngchūnqī",
-   "m": "masa puber"
+   "m": "masa puber",
+   "ex": "孩子到了青春期，容易跟父母吵架。 Háizi dàole qīngchūnqī, róngyì gēn fùmǔ chǎojià. — Anak yang sudah puber mudah bertengkar dengan orang tuanya."
   },
   {
    "id": "4709",
    "h": "日后",
    "p": "rìhòu",
-   "m": "kelak, di kemudian hari"
+   "m": "kelak, di kemudian hari",
+   "ex": "日后有机会再见面吧。 Rìhòu yǒu jīhuì zài jiànmiàn ba. — Kelak kalau ada kesempatan kita bertemu lagi."
   },
   {
    "id": "4710",
    "h": "日前",
    "p": "rìqián",
-   "m": "beberapa hari lalu"
+   "m": "beberapa hari lalu",
+   "ex": "日前，这家公司发布了新产品。 Rìqián, zhè jiā gōngsī fābùle xīn chǎnpǐn. — Beberapa hari lalu, perusahaan ini merilis produk baru."
   },
   {
    "id": "4711",
    "h": "日夜",
    "p": "rìyè",
-   "m": "siang dan malam"
+   "m": "siang dan malam",
+   "ex": "医生们日夜照顾病人。 Yīshēngmen rìyè zhàogù bìngrén. — Para dokter merawat pasien siang dan malam."
   },
   {
    "id": "4753",
    "h": "上旬",
    "p": "shàngxún",
-   "m": "sepuluh hari pertama (bulan)"
+   "m": "sepuluh hari pertama (bulan)",
+   "ex": "考试安排在七月上旬。 Kǎoshì ānpái zài qīyuè shàngxún. — Ujian dijadwalkan pada sepuluh hari pertama bulan Juli."
   },
   {
    "id": "4764",
    "h": "深夜",
    "p": "shēnyè",
-   "m": "larut malam"
+   "m": "larut malam",
+   "ex": "他常常工作到深夜。 Tā chángcháng gōngzuò dào shēnyè. — Dia sering bekerja sampai larut malam."
   },
   {
    "id": "4784",
    "h": "时光",
    "p": "shíguāng",
-   "m": "waktu, masa"
+   "m": "waktu, masa",
+   "ex": "大学时光过得真快。 Dàxué shíguāng guò de zhēn kuài. — Masa kuliah berlalu sangat cepat."
   },
   {
    "id": "4787",
    "h": "时机",
    "p": "shíjī",
-   "m": "waktu yang tepat, momen"
+   "m": "waktu yang tepat, momen",
+   "ex": "现在还不是说这件事的时机。 Xiànzài hái bú shì shuō zhè jiàn shì de shíjī. — Sekarang belum waktu yang tepat untuk membicarakan hal ini."
   },
   {
    "id": "4800",
    "h": "事后",
    "p": "shìhòu",
-   "m": "sesudah kejadian"
+   "m": "sesudah kejadian",
+   "ex": "事后他才知道自己错了。 Shìhòu tā cái zhīdào zìjǐ cuò le. — Sesudah kejadian barulah dia tahu dirinya salah."
   },
   {
    "id": "4838",
    "h": "瞬间",
    "p": "shùnjiān",
-   "m": "sekejap, seketika"
+   "m": "sekejap, seketika",
+   "ex": "看到他的那一瞬间，我哭了。 Kàndào tā de nà yí shùnjiān, wǒ kū le. — Saat melihatnya, seketika aku menangis."
   },
   {
    "id": "4851",
    "h": "岁月",
    "p": "suìyuè",
-   "m": "tahun-tahun, masa"
+   "m": "tahun-tahun, masa",
+   "ex": "岁月在他脸上留下了痕迹。 Suìyuè zài tā liǎn shang liúxiàle hénjì. — Waktu meninggalkan jejak di wajahnya."
   },
   {
    "id": "4962",
    "h": "往后",
    "p": "wǎnghòu",
-   "m": "selanjutnya, ke depannya"
+   "m": "selanjutnya, ke depannya",
+   "ex": "往后的日子会越来越好。 Wǎnghòu de rìzi huì yuè lái yuè hǎo. — Hari-hari ke depan akan semakin baik."
   },
   {
    "id": "4964",
    "h": "往年",
    "p": "wǎngnián",
-   "m": "tahun-tahun sebelumnya"
+   "m": "tahun-tahun sebelumnya",
+   "ex": "今年的雨比往年多。 Jīnnián de yǔ bǐ wǎngnián duō. — Hujan tahun ini lebih banyak daripada tahun-tahun sebelumnya."
   },
   {
    "id": "5018",
    "h": "下旬",
    "p": "xiàxún",
-   "m": "sepuluh hari terakhir (bulan)"
+   "m": "sepuluh hari terakhir (bulan)",
+   "ex": "我们三月下旬出发。 Wǒmen sānyuè xiàxún chūfā. — Kami berangkat di sepuluh hari terakhir bulan Maret."
   },
   {
    "id": "5020",
    "h": "先前",
    "p": "xiānqián",
-   "m": "sebelumnya"
+   "m": "sebelumnya",
+   "ex": "他先前在一家银行工作。 Tā xiānqián zài yì jiā yínháng gōngzuò. — Sebelumnya dia bekerja di sebuah bank."
   },
   {
    "id": "5116",
    "h": "眼看",
    "p": "yǎnkàn",
-   "m": "sebentar lagi; melihat dengan mata sendiri"
+   "m": "sebentar lagi; melihat dengan mata sendiri",
+   "ex": "眼看就要下雨了，快回家吧。 Yǎnkàn jiù yào xià yǔ le, kuài huí jiā ba. — Sebentar lagi hujan, cepat pulang."
   },
   {
    "id": "5143",
    "h": "一辈子",
    "p": "yíbèizi",
-   "m": "seumur hidup"
+   "m": "seumur hidup",
+   "ex": "这件事我一辈子都忘不了。 Zhè jiàn shì wǒ yíbèizi dōu wàng bu liǎo. — Kejadian ini tidak akan kulupakan seumur hidup."
   },
   {
    "id": "5161",
    "h": "以往",
    "p": "yǐwǎng",
-   "m": "masa lalu"
+   "m": "masa lalu",
+   "ex": "今年的游客比以往多。 Jīnnián de yóukè bǐ yǐwǎng duō. — Wisatawan tahun ini lebih banyak dari sebelumnya."
   },
   {
    "id": "5170",
    "h": "一时",
    "p": "yìshí",
-   "m": "sesaat, untuk sementara"
+   "m": "sesaat, untuk sementara",
+   "ex": "我一时想不起他的名字。 Wǒ yìshí xiǎng bu qǐ tā de míngzi. — Aku sesaat tidak bisa mengingat namanya."
   },
   {
    "id": "5223",
    "h": "原先",
    "p": "yuánxiān",
-   "m": "semula, sebelumnya"
+   "m": "semula, sebelumnya",
+   "ex": "他原先是老师，现在当作家了。 Tā yuánxiān shì lǎoshī, xiànzài dāng zuòjiā le. — Dulunya dia guru, sekarang menjadi penulis."
   },
   {
    "id": "5323",
    "h": "终身",
    "p": "zhōngshēn",
-   "m": "seumur hidup"
+   "m": "seumur hidup",
+   "ex": "学习是终身的事。 Xuéxí shì zhōngshēn de shì. — Belajar adalah urusan seumur hidup."
   },
   {
    "id": "5324",
    "h": "钟头",
    "p": "zhōngtóu",
-   "m": "jam"
+   "m": "jam",
+   "ex": "我等了你两个钟头。 Wǒ děngle nǐ liǎng ge zhōngtóu. — Aku sudah menunggumu dua jam."
   },
   {
    "id": "5325",
    "h": "中旬",
    "p": "zhōngxún",
-   "m": "sepuluh hari pertengahan (bulan)"
+   "m": "sepuluh hari pertengahan (bulan)",
+   "ex": "考试在下个月中旬。 Kǎoshì zài xià ge yuè zhōngxún. — Ujiannya di pertengahan bulan depan."
   },
   {
    "id": "5340",
    "h": "周期",
    "p": "zhōuqī",
-   "m": "periode, siklus"
+   "m": "periode, siklus",
+   "ex": "这个项目的周期是三年。 Zhège xiàngmù de zhōuqī shì sān nián. — Siklus proyek ini adalah tiga tahun."
   }
  ]
 }

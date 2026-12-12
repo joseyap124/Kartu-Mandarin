@@ -2,301 +2,350 @@
  "id": "hsk6-39",
  "title": "HSK 6 · Bab 39: Kata Kerja & Tindakan (4/6)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4517",
    "h": "灭",
    "p": "miè",
-   "m": "memadamkan; padam"
+   "m": "memadamkan; padam",
+   "ex": "消防员很快把火灭了。 Xiāofángyuán hěn kuài bǎ huǒ miè le. — Petugas pemadam kebakaran dengan cepat memadamkan api."
   },
   {
    "id": "4530",
    "h": "命名",
    "p": "mìngmíng",
-   "m": "menamai"
+   "m": "menamai",
+   "ex": "这颗星星是用他的名字命名的。 Zhè kē xīngxing shì yòng tā de míngzi mìngmíng de. — Bintang ini dinamai dengan namanya."
   },
   {
    "id": "4531",
    "h": "模仿",
    "p": "mófǎng",
-   "m": "meniru"
+   "m": "meniru",
+   "ex": "孩子喜欢模仿大人。 Háizi xǐhuan mófǎng dàrén. — Anak-anak suka meniru orang dewasa."
   },
   {
    "id": "4532",
    "h": "模拟",
    "p": "mónǐ",
-   "m": "menyimulasikan"
+   "m": "menyimulasikan",
+   "ex": "我们做了一次模拟考试。 Wǒmen zuòle yí cì mónǐ kǎoshì. — Kami mengikuti ujian simulasi."
   },
   {
    "id": "4559",
    "h": "扭",
    "p": "niǔ",
-   "m": "memutar, memelintir; terkilir"
+   "m": "memutar, memelintir; terkilir",
+   "ex": "我跑步时扭了脚。 Wǒ pǎobù shí niǔle jiǎo. — Kakiku terkilir saat berlari."
   },
   {
    "id": "4566",
    "h": "排除",
    "p": "páichú",
-   "m": "menyingkirkan, mengesampingkan"
+   "m": "menyingkirkan, mengesampingkan",
+   "ex": "警察排除了他的嫌疑。 Jǐngchá páichúle tā de xiányí. — Polisi mengesampingkan kecurigaan terhadapnya."
   },
   {
    "id": "4573",
    "h": "抛",
    "p": "pāo",
-   "m": "melempar"
+   "m": "melempar",
+   "ex": "他把球抛给了我。 Tā bǎ qiú pāo gěile wǒ. — Dia melempar bola kepadaku."
   },
   {
    "id": "4577",
    "h": "培育",
    "p": "péiyù",
-   "m": "membudidayakan, membina"
+   "m": "membudidayakan, membina",
+   "ex": "科学家培育出了新品种。 Kēxuéjiā péiyù chūle xīn pǐnzhǒng. — Para ilmuwan berhasil membudidayakan varietas baru."
   },
   {
    "id": "4578",
    "h": "配备",
    "p": "pèibèi",
-   "m": "melengkapi; perlengkapan"
+   "m": "melengkapi; perlengkapan",
+   "ex": "每个教室都配备了空调。 Měi ge jiàoshì dōu pèibèile kōngtiáo. — Setiap kelas dilengkapi AC."
   },
   {
    "id": "4580",
    "h": "配套",
    "p": "pèitào",
-   "m": "melengkapi (sebagai satu set)"
+   "m": "melengkapi (sebagai satu set)",
+   "ex": "这个小区的配套设施很完善。 Zhège xiǎoqū de pèitào shèshī hěn wánshàn. — Fasilitas pendukung kompleks ini sangat lengkap."
   },
   {
    "id": "4581",
    "h": "喷",
    "p": "pēn",
-   "m": "menyemprot"
+   "m": "menyemprot",
+   "ex": "他往花上喷了一些水。 Tā wǎng huā shang pēnle yìxiē shuǐ. — Dia menyemprotkan sedikit air ke bunga."
   },
   {
    "id": "4582",
    "h": "捧",
    "p": "pěng",
-   "m": "menadahkan dengan kedua tangan; menyanjung; (kata satuan: genggam)"
+   "m": "menadahkan dengan kedua tangan; menyanjung; (kata satuan: genggam)",
+   "ex": "她双手捧着一束花。 Tā shuāngshǒu pěngzhe yí shù huā. — Dia memegang seikat bunga dengan kedua tangannya."
   },
   {
    "id": "4583",
    "h": "碰撞",
    "p": "pèngzhuàng",
-   "m": "bertabrakan"
+   "m": "bertabrakan",
+   "ex": "两辆车发生了碰撞。 Liǎng liàng chē fāshēngle pèngzhuàng. — Dua mobil bertabrakan."
   },
   {
    "id": "4584",
    "h": "披",
    "p": "pī",
-   "m": "menyampirkan (di bahu)"
+   "m": "menyampirkan (di bahu)",
+   "ex": "她披着一件外套出门了。 Tā pīzhe yí jiàn wàitào chūmén le. — Dia keluar dengan mantel tersampir di bahunya."
   },
   {
    "id": "4591",
    "h": "漂",
    "p": "piāo",
-   "m": "mengapung, hanyut"
+   "m": "mengapung, hanyut",
+   "ex": "河面上漂着几片树叶。 Hémiàn shang piāozhe jǐ piàn shùyè. — Di permukaan sungai mengapung beberapa helai daun."
   },
   {
    "id": "4605",
    "h": "泼",
    "p": "pō",
-   "m": "menyiram, memercikkan"
+   "m": "menyiram, memercikkan",
+   "ex": "别把水泼在地上。 Bié bǎ shuǐ pō zài dì shang. — Jangan siramkan air ke lantai."
   },
   {
    "id": "4608",
    "h": "扑",
    "p": "pū",
-   "m": "menerkam, menubruk"
+   "m": "menerkam, menubruk",
+   "ex": "小狗扑到我身上。 Xiǎo gǒu pū dào wǒ shēn shang. — Anak anjing itu menerjang ke tubuhku."
   },
   {
    "id": "4609",
    "h": "铺",
    "p": "pū",
-   "m": "membentangkan, menghamparkan"
+   "m": "membentangkan, menghamparkan",
+   "ex": "妈妈在床上铺了一条新床单。 Māma zài chuáng shang pūle yì tiáo xīn chuángdān. — Ibu membentangkan seprai baru di tempat tidur."
   },
   {
    "id": "4620",
    "h": "启动",
    "p": "qǐdòng",
-   "m": "menyalakan, meluncurkan (proyek)"
+   "m": "menyalakan, meluncurkan (proyek)",
+   "ex": "汽车启动不了了。 Qìchē qǐdòng bùliǎo le. — Mobilnya tidak bisa dinyalakan."
   },
   {
    "id": "4632",
    "h": "牵",
    "p": "qiān",
-   "m": "menuntun, menggandeng"
+   "m": "menuntun, menggandeng",
+   "ex": "妈妈牵着孩子的手过马路。 Māma qiānzhe háizi de shǒu guò mǎlù. — Ibu menggandeng tangan anaknya menyeberang jalan."
   },
   {
    "id": "4642",
    "h": "强化",
    "p": "qiánghuà",
-   "m": "memperkuat"
+   "m": "memperkuat",
+   "ex": "我们要强化安全意识。 Wǒmen yào qiánghuà ānquán yìshi. — Kita harus memperkuat kesadaran akan keselamatan."
   },
   {
    "id": "4644",
    "h": "强迫",
    "p": "qiǎngpò",
-   "m": "memaksa"
+   "m": "memaksa",
+   "ex": "你不能强迫别人做不喜欢的事。 Nǐ bù néng qiǎngpò biérén zuò bù xǐhuan de shì. — Kamu tidak boleh memaksa orang lain melakukan hal yang tidak disukainya."
   },
   {
    "id": "4645",
    "h": "瞧",
    "p": "qiáo",
-   "m": "melihat"
+   "m": "melihat",
+   "ex": "你瞧，那边有只小猫。 Nǐ qiáo, nàbiān yǒu zhī xiǎo māo. — Lihat, di sana ada anak kucing."
   },
   {
    "id": "4660",
    "h": "倾听",
    "p": "qīngtīng",
-   "m": "mendengarkan dengan saksama"
+   "m": "mendengarkan dengan saksama",
+   "ex": "好老师会耐心倾听学生的想法。 Hǎo lǎoshī huì nàixīn qīngtīng xuésheng de xiǎngfǎ. — Guru yang baik akan sabar mendengarkan pikiran murid."
   },
   {
    "id": "4668",
    "h": "求",
    "p": "qiú",
-   "m": "meminta, memohon; mencari"
+   "m": "meminta, memohon; mencari",
+   "ex": "我求你帮我一个忙。 Wǒ qiú nǐ bāng wǒ yí ge máng. — Aku mohon kamu membantuku."
   },
   {
    "id": "4670",
    "h": "求救",
    "p": "qiújiù",
-   "m": "minta tolong (keadaan darurat)"
+   "m": "minta tolong (keadaan darurat)",
+   "ex": "船上的人发出了求救信号。 Chuán shang de rén fāchūle qiújiù xìnhào. — Orang-orang di kapal mengirim sinyal minta tolong."
   },
   {
    "id": "4672",
    "h": "求助",
    "p": "qiúzhù",
-   "m": "minta bantuan"
+   "m": "minta bantuan",
+   "ex": "遇到困难可以向老师求助。 Yùdào kùnnan kěyǐ xiàng lǎoshī qiúzhù. — Kalau menemui kesulitan, bisa minta bantuan guru."
   },
   {
    "id": "4677",
    "h": "取代",
    "p": "qǔdài",
-   "m": "menggantikan"
+   "m": "menggantikan",
+   "ex": "机器不能完全取代人。 Jīqì bù néng wánquán qǔdài rén. — Mesin tidak bisa sepenuhnya menggantikan manusia."
   },
   {
    "id": "4679",
    "h": "圈",
    "p": "quān",
-   "m": "lingkaran; melingkari"
+   "m": "lingkaran; melingkari",
+   "ex": "我们围成一个圈坐下。 Wǒmen wéichéng yí ge quān zuòxià. — Kami duduk membentuk lingkaran."
   },
   {
    "id": "4684",
    "h": "确立",
    "p": "quèlì",
-   "m": "menegakkan, menetapkan"
+   "m": "menegakkan, menetapkan",
+   "ex": "他在这个领域确立了自己的地位。 Tā zài zhège lǐngyù quèlìle zìjǐ de dìwèi. — Dia menegakkan kedudukannya di bidang ini."
   },
   {
    "id": "4687",
    "h": "染",
    "p": "rǎn",
-   "m": "mewarnai; tertular"
+   "m": "mewarnai; tertular",
+   "ex": "她把头发染成了红色。 Tā bǎ tóufa rǎnchéngle hóngsè. — Dia mewarnai rambutnya menjadi merah."
   },
   {
    "id": "4702",
    "h": "忍受",
    "p": "rěnshòu",
-   "m": "menahan, menanggung"
+   "m": "menahan, menanggung",
+   "ex": "我再也忍受不了这里的噪音了。 Wǒ zài yě rěnshòu bùliǎo zhèli de zàoyīn le. — Aku sudah tidak tahan lagi dengan kebisingan di sini."
   },
   {
    "id": "4713",
    "h": "融合",
    "p": "rónghé",
-   "m": "melebur, menyatu"
+   "m": "melebur, menyatu",
+   "ex": "这首歌融合了中西方音乐。 Zhè shǒu gē rónghéle Zhōng-Xīfāng yīnyuè. — Lagu ini memadukan musik Timur dan Barat."
   },
   {
    "id": "4716",
    "h": "融入",
    "p": "róngrù",
-   "m": "berbaur, menyatu ke dalam"
+   "m": "berbaur, menyatu ke dalam",
+   "ex": "她很快融入了新环境。 Tā hěn kuài róngrùle xīn huánjìng. — Dia cepat berbaur dengan lingkungan baru."
   },
   {
    "id": "4721",
    "h": "入选",
    "p": "rùxuǎn",
-   "m": "terpilih (masuk daftar)"
+   "m": "terpilih (masuk daftar)",
+   "ex": "她的作品入选了全国展览。 Tā de zuòpǐn rùxuǎnle quánguó zhǎnlǎn. — Karyanya terpilih masuk pameran nasional."
   },
   {
    "id": "4723",
    "h": "撒",
    "p": "sǎ",
-   "m": "menaburkan; melepaskan"
+   "m": "menaburkan; melepaskan",
+   "ex": "在汤里撒一点儿盐。 Zài tāng li sǎ yìdiǎnr yán. — Taburkan sedikit garam ke dalam sup."
   },
   {
    "id": "4724",
    "h": "塞",
    "p": "sāi",
-   "m": "menjejalkan, menyumbat; sumbat"
+   "m": "menjejalkan, menyumbat; sumbat",
+   "ex": "他把衣服都塞进了箱子。 Tā bǎ yīfu dōu sāijìnle xiāngzi. — Dia menjejalkan semua bajunya ke dalam koper."
   },
   {
    "id": "4726",
    "h": "散",
    "p": "sǎn",
-   "m": "terurai, lepas; lepas-lepas"
+   "m": "terurai, lepas; lepas-lepas",
+   "ex": "你的鞋带散了。 Nǐ de xiédài sǎn le. — Tali sepatumu lepas."
   },
   {
    "id": "4728",
    "h": "散",
    "p": "sàn",
-   "m": "bubar; menyebarkan"
+   "m": "bubar; menyebarkan",
+   "ex": "会议结束后大家都散了。 Huìyì jiéshù hòu dàjiā dōu sàn le. — Setelah rapat selesai semua orang bubar."
   },
   {
    "id": "4729",
    "h": "散发",
    "p": "sànfā",
-   "m": "memancarkan, menyebarkan"
+   "m": "memancarkan, menyebarkan",
+   "ex": "花园里散发着花香。 Huāyuán li sànfāzhe huāxiāng. — Di taman semerbak harum bunga."
   },
   {
    "id": "4731",
    "h": "丧失",
    "p": "sàngshī",
-   "m": "kehilangan"
+   "m": "kehilangan",
+   "ex": "他因为受伤丧失了比赛资格。 Tā yīnwèi shòushāng sàngshīle bǐsài zīgé. — Karena cedera dia kehilangan hak ikut bertanding."
   },
   {
    "id": "4736",
    "h": "筛选",
    "p": "shāixuǎn",
-   "m": "menyaring, menyeleksi"
+   "m": "menyaring, menyeleksi",
+   "ex": "公司从一百个人里筛选出了十个人。 Gōngsī cóng yìbǎi ge rén li shāixuǎn chūle shí ge rén. — Perusahaan menyaring sepuluh orang dari seratus orang."
   },
   {
    "id": "4740",
    "h": "闪",
    "p": "shǎn",
-   "m": "berkilat; mengelak"
+   "m": "berkilat; mengelak",
+   "ex": "天上闪着星星。 Tiān shang shǎnzhe xīngxing. — Bintang-bintang berkelip di langit."
   },
   {
    "id": "4747",
    "h": "上当",
    "p": "shàngdàng",
-   "m": "tertipu"
+   "m": "tertipu",
+   "ex": "小心别上当。 Xiǎoxīn bié shàngdàng. — Hati-hati, jangan sampai tertipu."
   },
   {
    "id": "4749",
    "h": "上进",
    "p": "shàngjìn",
-   "m": "berusaha maju"
+   "m": "berusaha maju",
+   "ex": "他是一个很上进的年轻人。 Tā shì yí ge hěn shàngjìn de niánqīngrén. — Dia anak muda yang sangat bersemangat untuk maju."
   },
   {
    "id": "4757",
    "h": "射",
    "p": "shè",
-   "m": "menembak, memancarkan"
+   "m": "menembak, memancarkan",
+   "ex": "阳光从窗户射进来。 Yángguāng cóng chuānghu shè jìnlai. — Sinar matahari memancar masuk dari jendela."
   },
   {
    "id": "4758",
    "h": "涉及",
    "p": "shèjí",
-   "m": "menyangkut, melibatkan"
+   "m": "menyangkut, melibatkan",
+   "ex": "这个问题涉及很多方面。 Zhège wèntí shèjí hěn duō fāngmiàn. — Masalah ini menyangkut banyak aspek."
   },
   {
    "id": "4770",
    "h": "生成",
    "p": "shēngchéng",
-   "m": "menghasilkan, membentuk"
+   "m": "menghasilkan, membentuk",
+   "ex": "系统会自动生成报告。 Xìtǒng huì zìdòng shēngchéng bàogào. — Sistem akan menghasilkan laporan secara otomatis."
   },
   {
    "id": "4775",
    "h": "剩余",
    "p": "shèngyú",
-   "m": "tersisa; sisa"
+   "m": "tersisa; sisa",
+   "ex": "剩余的钱我存起来了。 Shèngyú de qián wǒ cún qǐlai le. — Sisa uangnya sudah kutabung."
   }
  ]
 }

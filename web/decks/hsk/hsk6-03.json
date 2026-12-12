@@ -2,211 +2,245 @@
  "id": "hsk6-03",
  "title": "HSK 6 · Bab 3: Tubuh & Kesehatan (1/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3603",
    "h": "按摩",
    "p": "ànmó",
-   "m": "memijat; pijat"
+   "m": "memijat; pijat",
+   "ex": "按摩可以缓解疲劳。 Ànmó kěyǐ huǎnjiě píláo. — Pijat bisa meredakan kelelahan."
   },
   {
    "id": "3623",
    "h": "保健",
    "p": "bǎojiàn",
-   "m": "menjaga kesehatan; perawatan kesehatan"
+   "m": "menjaga kesehatan; perawatan kesehatan",
+   "ex": "老年人要注意保健。 Lǎoniánrén yào zhùyì bǎojiàn. — Orang lanjut usia harus memperhatikan kesehatan."
   },
   {
    "id": "3651",
    "h": "闭",
    "p": "bì",
-   "m": "menutup (mata, mulut)"
+   "m": "menutup (mata, mulut)",
+   "ex": "请闭上眼睛。 Qǐng bìshang yǎnjing. — Silakan pejamkan mata."
   },
   {
    "id": "3661",
    "h": "病毒",
    "p": "bìngdú",
-   "m": "virus"
+   "m": "virus",
+   "ex": "电脑中了病毒。 Diànnǎo zhòngle bìngdú. — Komputernya terkena virus."
   },
   {
    "id": "3666",
    "h": "脖子",
    "p": "bózi",
-   "m": "leher"
+   "m": "leher",
+   "ex": "长颈鹿的脖子很长。 Chángjǐnglù de bózi hěn cháng. — Leher jerapah sangat panjang."
   },
   {
    "id": "3670",
    "h": "不适",
    "p": "búshì",
-   "m": "tidak enak badan"
+   "m": "tidak enak badan",
+   "ex": "如果有身体不适，请告诉医生。 Rúguǒ yǒu shēntǐ búshì, qǐng gàosu yīshēng. — Jika merasa tidak enak badan, beri tahu dokter."
   },
   {
    "id": "3686",
    "h": "部位",
    "p": "bùwèi",
-   "m": "bagian (tubuh), posisi"
+   "m": "bagian (tubuh), posisi",
+   "ex": "你哪个部位疼？ Nǐ nǎge bùwèi téng? — Bagian tubuh mana yang sakit?"
   },
   {
    "id": "3708",
    "h": "残疾",
    "p": "cánjí",
-   "m": "cacat (fisik)"
+   "m": "cacat (fisik)",
+   "ex": "我们要关心残疾人。 Wǒmen yào guānxīn cánjírén. — Kita harus peduli pada penyandang disabilitas."
   },
   {
    "id": "3724",
    "h": "肠",
    "p": "cháng",
-   "m": "usus"
+   "m": "usus",
+   "ex": "他的肠胃不太好。 Tā de chángwèi bú tài hǎo. — Pencernaannya kurang baik."
   },
   {
    "id": "3728",
    "h": "长寿",
    "p": "chángshòu",
-   "m": "panjang umur"
+   "m": "panjang umur",
+   "ex": "祝爷爷健康长寿！ Zhù yéye jiànkāng chángshòu! — Semoga kakek sehat dan panjang umur!"
   },
   {
    "id": "3803",
    "h": "传染",
    "p": "chuánrǎn",
-   "m": "menular, menulari"
+   "m": "menular, menulari",
+   "ex": "感冒会传染，你要戴口罩。 Gǎnmào huì chuánrǎn, nǐ yào dài kǒuzhào. — Flu bisa menular, kamu harus memakai masker."
   },
   {
    "id": "3804",
    "h": "传染病",
    "p": "chuánrǎnbìng",
-   "m": "penyakit menular"
+   "m": "penyakit menular",
+   "ex": "勤洗手可以预防传染病。 Qín xǐ shǒu kěyǐ yùfáng chuánrǎnbìng. — Sering cuci tangan bisa mencegah penyakit menular."
   },
   {
    "id": "3925",
    "h": "毒",
    "p": "dú",
-   "m": "racun; meracuni; beracun"
+   "m": "racun; meracuni; beracun",
+   "ex": "这种蘑菇有毒。 Zhè zhǒng mógu yǒu dú. — Jamur jenis ini beracun."
   },
   {
    "id": "3944",
    "h": "恶心",
    "p": "ěxin",
-   "m": "mual; menjijikkan"
+   "m": "mual; menjijikkan",
+   "ex": "坐船的时候我觉得恶心。 Zuò chuán de shíhou wǒ juéde ěxin. — Saat naik kapal aku merasa mual."
   },
   {
    "id": "3946",
    "h": "儿科",
    "p": "érkē",
-   "m": "bagian anak (pediatri)"
+   "m": "bagian anak (pediatri)",
+   "ex": "孩子发烧了，要去看儿科。 Háizi fāshāo le, yào qù kàn érkē. — Anaknya demam, harus berobat ke bagian anak."
   },
   {
    "id": "3949",
    "h": "发病",
    "p": "fābìng",
-   "m": "jatuh sakit, kambuh"
+   "m": "jatuh sakit, kambuh",
+   "ex": "这种病冬天容易发病。 Zhè zhǒng bìng dōngtiān róngyì fābìng. — Penyakit ini mudah kambuh di musim dingin."
   },
   {
    "id": "3957",
    "h": "发炎",
    "p": "fāyán",
-   "m": "meradang"
+   "m": "meradang",
+   "ex": "伤口发炎了，要去医院。 Shāngkǒu fāyán le, yào qù yīyuàn. — Lukanya meradang, harus ke rumah sakit."
   },
   {
    "id": "3958",
    "h": "发育",
    "p": "fāyù",
-   "m": "tumbuh berkembang"
+   "m": "tumbuh berkembang",
+   "ex": "孩子正在发育，要多吃有营养的东西。 Háizi zhèngzài fāyù, yào duō chī yǒu yíngyǎng de dōngxi. — Anak sedang tumbuh, harus banyak makan makanan bergizi."
   },
   {
    "id": "3974",
    "h": "防治",
    "p": "fángzhì",
-   "m": "mencegah dan mengobati"
+   "m": "mencegah dan mengobati",
+   "ex": "我们要做好疾病的防治工作。 Wǒmen yào zuòhǎo jíbìng de fángzhì gōngzuò. — Kita harus melakukan pencegahan dan pengobatan penyakit dengan baik."
   },
   {
    "id": "3980",
    "h": "肥胖",
    "p": "féipàng",
-   "m": "gemuk, obesitas"
+   "m": "gemuk, obesitas",
+   "ex": "肥胖会引起很多疾病。 Féipàng huì yǐnqǐ hěn duō jíbìng. — Obesitas bisa menyebabkan banyak penyakit."
   },
   {
    "id": "3982",
    "h": "肺",
    "p": "fèi",
-   "m": "paru-paru"
+   "m": "paru-paru",
+   "ex": "抽烟对肺不好。 Chōuyān duì fèi bù hǎo. — Merokok tidak baik untuk paru-paru."
   },
   {
    "id": "3983",
    "h": "肺炎",
    "p": "fèiyán",
-   "m": "radang paru-paru, pneumonia"
+   "m": "radang paru-paru, pneumonia",
+   "ex": "他得了肺炎，住院了。 Tā déle fèiyán, zhùyuàn le. — Dia terkena radang paru-paru dan dirawat di rumah sakit."
   },
   {
    "id": "4004",
    "h": "服用",
    "p": "fúyòng",
-   "m": "minum (obat)"
+   "m": "minum (obat)",
+   "ex": "这种药每天服用三次。 Zhè zhǒng yào měi tiān fúyòng sān cì. — Obat ini diminum tiga kali sehari."
   },
   {
    "id": "4017",
    "h": "肝",
    "p": "gān",
-   "m": "hati (organ)"
+   "m": "hati (organ)",
+   "ex": "喝太多酒对肝不好。 Hē tài duō jiǔ duì gān bù hǎo. — Minum terlalu banyak alkohol tidak baik untuk hati."
   },
   {
    "id": "4025",
    "h": "感染",
    "p": "gǎnrǎn",
-   "m": "menginfeksi; memengaruhi (emosi)"
+   "m": "menginfeksi; memengaruhi (emosi)",
+   "ex": "伤口感染了。 Shāngkǒu gǎnrǎn le. — Lukanya terinfeksi."
   },
   {
    "id": "4080",
    "h": "骨头",
    "p": "gǔtou",
-   "m": "tulang"
+   "m": "tulang",
+   "ex": "小狗在啃骨头。 Xiǎo gǒu zài kěn gǔtou. — Anjing kecil itu sedang menggerogoti tulang."
   },
   {
    "id": "4159",
    "h": "胡子",
    "p": "húzi",
-   "m": "jenggot, kumis"
+   "m": "jenggot, kumis",
+   "ex": "爷爷留着长长的白胡子。 Yéye liúzhe chángcháng de bái húzi. — Kakek memelihara jenggot putih yang panjang."
   },
   {
    "id": "4172",
    "h": "怀",
    "p": "huái",
-   "m": "dada, pelukan; mengandung; merindukan"
+   "m": "dada, pelukan; mengandung; merindukan",
+   "ex": "妈妈把孩子抱在怀里。 Māma bǎ háizi bào zài huái li. — Ibu memeluk anaknya di dadanya."
   },
   {
    "id": "4174",
    "h": "怀孕",
    "p": "huáiyùn",
-   "m": "hamil"
+   "m": "hamil",
+   "ex": "她怀孕三个月了。 Tā huáiyùn sān ge yuè le. — Dia sudah hamil tiga bulan."
   },
   {
    "id": "4178",
    "h": "患",
    "p": "huàn",
-   "m": "menderita (penyakit)"
+   "m": "menderita (penyakit)",
+   "ex": "他患了重感冒。 Tā huànle zhòng gǎnmào. — Dia menderita flu berat."
   },
   {
    "id": "4180",
    "h": "患者",
    "p": "huànzhě",
-   "m": "pasien"
+   "m": "pasien",
+   "ex": "医生正在给患者看病。 Yīshēng zhèngzài gěi huànzhě kàn bìng. — Dokter sedang memeriksa pasien."
   },
   {
    "id": "4212",
    "h": "基因",
    "p": "jīyīn",
-   "m": "gen"
+   "m": "gen",
+   "ex": "身高和基因有关系。 Shēngāo hé jīyīn yǒu guānxi. — Tinggi badan berhubungan dengan gen."
   },
   {
    "id": "4217",
    "h": "急救",
    "p": "jíjiù",
-   "m": "pertolongan pertama"
+   "m": "pertolongan pertama",
+   "ex": "每个人都应该学一点儿急救知识。 Měi ge rén dōu yīnggāi xué yìdiǎnr jíjiù zhīshi. — Setiap orang sebaiknya belajar sedikit pengetahuan pertolongan pertama."
   },
   {
    "id": "4241",
    "h": "肩膀",
    "p": "jiānbǎng",
-   "m": "bahu"
+   "m": "bahu",
+   "ex": "他拍了拍我的肩膀，让我别担心。 Tā pāile pāi wǒ de jiānbǎng, ràng wǒ bié dānxīn. — Dia menepuk-nepuk bahuku, menyuruhku jangan khawatir."
   }
  ]
 }

@@ -2,301 +2,350 @@
  "id": "hsk6-36",
  "title": "HSK 6 · Bab 36: Kata Kerja & Tindakan (1/6)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3608",
    "h": "摆",
    "p": "bǎi",
-   "m": "menata, meletakkan; melambaikan"
+   "m": "menata, meletakkan; melambaikan",
+   "ex": "桌子上摆着几盘水果。 Zhuōzi shang bǎizhe jǐ pán shuǐguǒ. — Di atas meja tertata beberapa piring buah."
   },
   {
    "id": "3609",
    "h": "摆放",
    "p": "bǎifàng",
-   "m": "menata, menaruh"
+   "m": "menata, menaruh",
+   "ex": "请把鞋子摆放整齐。 Qǐng bǎ xiézi bǎifàng zhěngqí. — Tolong tata sepatunya dengan rapi."
   },
   {
    "id": "3612",
    "h": "摆脱",
    "p": "bǎituō",
-   "m": "melepaskan diri dari"
+   "m": "melepaskan diri dari",
+   "ex": "他终于摆脱了困境。 Tā zhōngyú bǎituōle kùnjìng. — Dia akhirnya lepas dari kesulitan."
   },
   {
    "id": "3613",
    "h": "败",
    "p": "bài",
-   "m": "kalah; gagal"
+   "m": "kalah; gagal",
+   "ex": "我们队败给了对手。 Wǒmen duì bàigěile duìshǒu. — Tim kami kalah dari lawan."
   },
   {
    "id": "3614",
    "h": "拜访",
    "p": "bàifǎng",
-   "m": "berkunjung (dengan hormat)"
+   "m": "berkunjung (dengan hormat)",
+   "ex": "明天我要去拜访一位老教授。 Míngtiān wǒ yào qù bàifǎng yí wèi lǎo jiàoshòu. — Besok aku akan berkunjung ke seorang profesor senior."
   },
   {
    "id": "3618",
    "h": "伴随",
    "p": "bànsuí",
-   "m": "menyertai, mengiringi"
+   "m": "menyertai, mengiringi",
+   "ex": "音乐伴随着我长大。 Yīnyuè bànsuízhe wǒ zhǎngdà. — Musik menyertaiku tumbuh besar."
   },
   {
    "id": "3622",
    "h": "保管",
    "p": "bǎoguǎn",
-   "m": "menyimpan, merawat"
+   "m": "menyimpan, merawat",
+   "ex": "这些文件请你帮我保管一下。 Zhèxiē wénjiàn qǐng nǐ bāng wǒ bǎoguǎn yíxià. — Tolong simpankan dokumen-dokumen ini untukku."
   },
   {
    "id": "3627",
    "h": "爆",
    "p": "bào",
-   "m": "meledak, pecah"
+   "m": "meledak, pecah",
+   "ex": "气球被吹爆了。 Qìqiú bèi chuībào le. — Balonnya meletus karena ditiup."
   },
   {
    "id": "3631",
    "h": "暴露",
    "p": "bàolù",
-   "m": "membuka, mengungkap; terbongkar"
+   "m": "membuka, mengungkap; terbongkar",
+   "ex": "皮肤不要长时间暴露在阳光下。 Pífū búyào cháng shíjiān bàolù zài yángguāng xià. — Kulit jangan terlalu lama terpapar sinar matahari."
   },
   {
    "id": "3633",
    "h": "爆炸",
    "p": "bàozhà",
-   "m": "meledak; ledakan"
+   "m": "meledak; ledakan",
+   "ex": "工厂发生了爆炸。 Gōngchǎng fāshēngle bàozhà. — Terjadi ledakan di pabrik."
   },
   {
    "id": "3640",
    "h": "被迫",
    "p": "bèipò",
-   "m": "terpaksa"
+   "m": "terpaksa",
+   "ex": "因为下大雨，比赛被迫取消了。 Yīnwèi xià dàyǔ, bǐsài bèipò qǔxiāo le. — Karena hujan deras, pertandingan terpaksa dibatalkan."
   },
   {
    "id": "3642",
    "h": "备用",
    "p": "bèiyòng",
-   "m": "cadangan"
+   "m": "cadangan",
+   "ex": "出门最好带一个备用电池。 Chūmén zuìhǎo dài yí ge bèiyòng diànchí. — Saat bepergian sebaiknya bawa baterai cadangan."
   },
   {
    "id": "3644",
    "h": "奔跑",
    "p": "bēnpǎo",
-   "m": "berlari kencang"
+   "m": "berlari kencang",
+   "ex": "孩子们在草地上奔跑。 Háizimen zài cǎodì shang bēnpǎo. — Anak-anak berlari kencang di atas rumput."
   },
   {
    "id": "3648",
    "h": "逼",
    "p": "bī",
-   "m": "memaksa, mendesak"
+   "m": "memaksa, mendesak",
+   "ex": "别逼我做我不想做的事。 Bié bī wǒ zuò wǒ bù xiǎng zuò de shì. — Jangan paksa aku melakukan hal yang tidak ingin kulakukan."
   },
   {
    "id": "3652",
    "h": "避",
    "p": "bì",
-   "m": "menghindari"
+   "m": "menghindari",
+   "ex": "我们在树下避雨。 Wǒmen zài shù xià bì yǔ. — Kami berteduh dari hujan di bawah pohon."
   },
   {
    "id": "3668",
    "h": "不顾",
    "p": "búgù",
-   "m": "tidak memedulikan"
+   "m": "tidak memedulikan",
+   "ex": "他不顾危险，跳进河里救人。 Tā búgù wēixiǎn, tiàojìn hé li jiù rén. — Tanpa memedulikan bahaya, dia melompat ke sungai menolong orang."
   },
   {
    "id": "3672",
    "h": "补",
    "p": "bǔ",
-   "m": "menambal; melengkapi"
+   "m": "menambal; melengkapi",
+   "ex": "妈妈在补我的裤子。 Māma zài bǔ wǒ de kùzi. — Ibu sedang menambal celanaku."
   },
   {
    "id": "3701",
    "h": "踩",
    "p": "cǎi",
-   "m": "menginjak"
+   "m": "menginjak",
+   "ex": "对不起，我踩到你的脚了。 Duìbuqǐ, wǒ cǎidào nǐ de jiǎo le. — Maaf, aku menginjak kakimu."
   },
   {
    "id": "3704",
    "h": "采集",
    "p": "cǎijí",
-   "m": "mengumpulkan"
+   "m": "mengumpulkan",
+   "ex": "科学家在这里采集了很多样本。 Kēxuéjiā zài zhèli cǎijíle hěn duō yàngběn. — Para ilmuwan mengumpulkan banyak sampel di sini."
   },
   {
    "id": "3720",
    "h": "查询",
    "p": "cháxún",
-   "m": "menanyakan, mencari informasi"
+   "m": "menanyakan, mencari informasi",
+   "ex": "可以在网上查询考试成绩。 Kěyǐ zài wǎng shang cháxún kǎoshì chéngjì. — Nilai ujian bisa dicek secara online."
   },
   {
    "id": "3721",
    "h": "拆除",
    "p": "chāichú",
-   "m": "membongkar"
+   "m": "membongkar",
+   "ex": "这座旧楼要拆除了。 Zhè zuò jiù lóu yào chāichú le. — Gedung tua ini akan dibongkar."
   },
   {
    "id": "3722",
    "h": "产出",
    "p": "chǎnchū",
-   "m": "menghasilkan; keluaran"
+   "m": "menghasilkan; keluaran",
+   "ex": "这个工厂的产出很高。 Zhège gōngchǎng de chǎnchū hěn gāo. — Hasil produksi pabrik ini sangat tinggi."
   },
   {
    "id": "3740",
    "h": "抄",
    "p": "chāo",
-   "m": "menyalin, menyontek"
+   "m": "menyalin, menyontek",
+   "ex": "考试的时候不要抄别人的答案。 Kǎoshì de shíhou búyào chāo biérén de dá’àn. — Saat ujian jangan menyontek jawaban orang lain."
   },
   {
    "id": "3741",
    "h": "超越",
    "p": "chāoyuè",
-   "m": "melampaui"
+   "m": "melampaui",
+   "ex": "他超越了自己的纪录。 Tā chāoyuèle zìjǐ de jìlù. — Dia melampaui rekornya sendiri."
   },
   {
    "id": "3748",
    "h": "撤回",
    "p": "chèhuí",
-   "m": "menarik kembali"
+   "m": "menarik kembali",
+   "ex": "他撤回了自己的申请。 Tā chèhuíle zìjǐ de shēnqǐng. — Dia menarik kembali permohonannya."
   },
   {
    "id": "3749",
    "h": "撤销",
    "p": "chèxiāo",
-   "m": "membatalkan"
+   "m": "membatalkan",
+   "ex": "这个订单已经撤销了。 Zhège dìngdān yǐjīng chèxiāo le. — Pesanan ini sudah dibatalkan."
   },
   {
    "id": "3752",
    "h": "撑",
    "p": "chēng",
-   "m": "menopang; memaksakan diri; kekenyangan"
+   "m": "menopang; memaksakan diri; kekenyangan",
+   "ex": "下雨了，快把伞撑开。 Xià yǔ le, kuài bǎ sǎn chēngkāi. — Hujan turun, cepat buka payungnya."
   },
   {
    "id": "3764",
    "h": "呈现",
    "p": "chéngxiàn",
-   "m": "tampak, memperlihatkan"
+   "m": "tampak, memperlihatkan",
+   "ex": "秋天的山上呈现出一片金黄色。 Qiūtiān de shān shang chéngxiàn chū yí piàn jīnhuángsè. — Di musim gugur gunung tampak berwarna kuning keemasan."
   },
   {
    "id": "3770",
    "h": "持有",
    "p": "chíyǒu",
-   "m": "memegang, memiliki"
+   "m": "memegang, memiliki",
+   "ex": "持有会员卡可以打折。 Chíyǒu huìyuánkǎ kěyǐ dǎzhé. — Pemegang kartu anggota bisa mendapat diskon."
   },
   {
    "id": "3774",
    "h": "冲击",
    "p": "chōngjī",
-   "m": "menghantam, berdampak"
+   "m": "menghantam, berdampak",
+   "ex": "网购对实体店造成了很大的冲击。 Wǎnggòu duì shítǐdiàn zàochéngle hěn dà de chōngjī. — Belanja online berdampak besar pada toko fisik."
   },
   {
    "id": "3776",
    "h": "冲突",
    "p": "chōngtū",
-   "m": "berbenturan; konflik"
+   "m": "berbenturan; konflik",
+   "ex": "两个会议的时间冲突了。 Liǎng ge huìyì de shíjiān chōngtū le. — Waktu dua rapat itu bentrok."
   },
   {
    "id": "3777",
    "h": "崇拜",
    "p": "chóngbài",
-   "m": "memuja, mengidolakan"
+   "m": "memuja, mengidolakan",
+   "ex": "很多年轻人崇拜明星。 Hěn duō niánqīngrén chóngbài míngxīng. — Banyak anak muda mengidolakan selebriti."
   },
   {
    "id": "3778",
    "h": "重建",
    "p": "chóngjiàn",
-   "m": "membangun kembali"
+   "m": "membangun kembali",
+   "ex": "地震后，人们重建了家园。 Dìzhèn hòu, rénmen chóngjiànle jiāyuán. — Setelah gempa, orang-orang membangun kembali rumah mereka."
   },
   {
    "id": "3779",
    "h": "冲",
    "p": "chòng",
-   "m": "menghadap ke; kuat (bau)"
+   "m": "menghadap ke; kuat (bau)",
+   "ex": "他冲着我笑了笑。 Tā chòngzhe wǒ xiàole xiào. — Dia tersenyum ke arahku."
   },
   {
    "id": "3783",
    "h": "筹备",
    "p": "chóubèi",
-   "m": "mempersiapkan"
+   "m": "mempersiapkan",
+   "ex": "我们正在筹备下个月的会议。 Wǒmen zhèngzài chóubèi xià ge yuè de huìyì. — Kami sedang mempersiapkan rapat bulan depan."
   },
   {
    "id": "3788",
    "h": "出力",
    "p": "chūlì",
-   "m": "menyumbang tenaga"
+   "m": "menyumbang tenaga",
+   "ex": "大家有钱出钱，有力出力。 Dàjiā yǒu qián chū qián, yǒu lì chūlì. — Yang punya uang menyumbang uang, yang punya tenaga menyumbang tenaga."
   },
   {
    "id": "3794",
    "h": "除",
    "p": "chú",
-   "m": "menghapus; membagi; kecuali"
+   "m": "menghapus; membagi; kecuali",
+   "ex": "十除以二等于五。 Shí chú yǐ èr děngyú wǔ. — Sepuluh dibagi dua sama dengan lima."
   },
   {
    "id": "3796",
    "h": "储存",
    "p": "chǔcún",
-   "m": "menyimpan"
+   "m": "menyimpan",
+   "ex": "手机里储存了很多照片。 Shǒujī li chǔcúnle hěn duō zhàopiàn. — Ponselnya menyimpan banyak foto."
   },
   {
    "id": "3801",
    "h": "传承",
    "p": "chuánchéng",
-   "m": "mewariskan, meneruskan"
+   "m": "mewariskan, meneruskan",
+   "ex": "传统手艺需要年轻人传承下去。 Chuántǒng shǒuyì xūyào niánqīngrén chuánchéng xiaqu. — Kerajinan tradisional perlu diteruskan oleh generasi muda."
   },
   {
    "id": "3811",
    "h": "闯",
    "p": "chuǎng",
-   "m": "menerobos"
+   "m": "menerobos",
+   "ex": "闯红灯很危险。 Chuǎng hóngdēng hěn wēixiǎn. — Menerobos lampu merah sangat berbahaya."
   },
   {
    "id": "3816",
    "h": "垂直",
    "p": "chuízhí",
-   "m": "tegak lurus"
+   "m": "tegak lurus",
+   "ex": "这两条线互相垂直。 Zhè liǎng tiáo xiàn hùxiāng chuízhí. — Kedua garis ini saling tegak lurus."
   },
   {
    "id": "3820",
    "h": "刺",
    "p": "cì",
-   "m": "menusuk; duri"
+   "m": "menusuk; duri",
+   "ex": "玫瑰花有刺，小心别扎手。 Méiguihuā yǒu cì, xiǎoxīn bié zhā shǒu. — Bunga mawar berduri, hati-hati jangan sampai tertusuk."
   },
   {
    "id": "3832",
    "h": "挫折",
    "p": "cuòzhé",
-   "m": "gagal; kemunduran, hambatan"
+   "m": "gagal; kemunduran, hambatan",
+   "ex": "遇到挫折不要放弃。 Yùdào cuòzhé búyào fàngqì. — Jangan menyerah saat menghadapi kegagalan."
   },
   {
    "id": "3838",
    "h": "打击",
    "p": "dǎjī",
-   "m": "memukul, memberantas; pukulan"
+   "m": "memukul, memberantas; pukulan",
+   "ex": "这次失败对他的打击很大。 Zhè cì shībài duì tā de dǎjī hěn dà. — Kegagalan ini merupakan pukulan berat baginya."
   },
   {
    "id": "3839",
    "h": "打架",
    "p": "dǎjià",
-   "m": "berkelahi"
+   "m": "berkelahi",
+   "ex": "两个孩子在操场上打架。 Liǎng ge háizi zài cāochǎng shang dǎjià. — Dua anak berkelahi di lapangan."
   },
   {
    "id": "3842",
    "h": "打造",
    "p": "dǎzào",
-   "m": "membangun, menciptakan"
+   "m": "membangun, menciptakan",
+   "ex": "这个城市想打造成旅游中心。 Zhège chéngshì xiǎng dǎzào chéng lǚyóu zhōngxīn. — Kota ini ingin dibangun menjadi pusat pariwisata."
   },
   {
    "id": "3856",
    "h": "待",
    "p": "dài",
-   "m": "tinggal (sementara)"
+   "m": "tinggal (sementara)",
+   "ex": "我在北京待了一个星期就回来了。 Wǒ zài Běijīng dāile yí ge xīngqī jiù huílai le. — Aku tinggal di Beijing seminggu lalu pulang."
   },
   {
    "id": "3859",
    "h": "代理",
    "p": "dàilǐ",
-   "m": "mewakili, bertindak sebagai agen"
+   "m": "mewakili, bertindak sebagai agen",
+   "ex": "经理不在，由我代理他的工作。 Jīnglǐ bú zài, yóu wǒ dàilǐ tā de gōngzuò. — Manajer tidak ada, aku yang menggantikan pekerjaannya."
   },
   {
    "id": "3860",
    "h": "带领",
    "p": "dàilǐng",
-   "m": "memimpin"
+   "m": "memimpin",
+   "ex": "老师带领学生参观了博物馆。 Lǎoshī dàilǐng xuésheng cānguānle bówùguǎn. — Guru memimpin murid-murid mengunjungi museum."
   }
  ]
 }

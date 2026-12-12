@@ -2,295 +2,343 @@
  "id": "hsk6-14",
  "title": "HSK 6 · Bab 14: Transportasi & Perjalanan",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3738",
    "h": "畅通",
    "p": "chàngtōng",
-   "m": "lancar, tidak macet"
+   "m": "lancar, tidak macet",
+   "ex": "今天路上很畅通。 Jīntiān lù shang hěn chàngtōng. — Hari ini jalanan sangat lancar."
   },
   {
    "id": "3757",
    "h": "乘",
    "p": "chéng",
-   "m": "naik (kendaraan); mengalikan"
+   "m": "naik (kendaraan); mengalikan",
+   "ex": "请乘电梯到十楼。 Qǐng chéng diàntī dào shí lóu. — Silakan naik lift ke lantai sepuluh."
   },
   {
    "id": "3787",
    "h": "出境",
    "p": "chūjìng",
-   "m": "keluar negeri, meninggalkan perbatasan"
+   "m": "keluar negeri, meninggalkan perbatasan",
+   "ex": "出境旅游要带护照。 Chūjìng lǚyóu yào dài hùzhào. — Berwisata ke luar negeri harus membawa paspor."
   },
   {
    "id": "3791",
    "h": "出示",
    "p": "chūshì",
-   "m": "memperlihatkan (kartu, tiket)"
+   "m": "memperlihatkan (kartu, tiket)",
+   "ex": "请出示您的护照。 Qǐng chūshì nín de hùzhào. — Silakan tunjukkan paspor Anda."
   },
   {
    "id": "3792",
    "h": "出游",
    "p": "chūyóu",
-   "m": "bepergian, berwisata"
+   "m": "bepergian, berwisata",
+   "ex": "节假日出游的人很多。 Jiéjiàrì chūyóu de rén hěn duō. — Pada hari libur banyak orang berwisata."
   },
   {
    "id": "3800",
    "h": "穿过",
    "p": "chuānguò",
-   "m": "melewati, menembus"
+   "m": "melewati, menembus",
+   "ex": "我们穿过一片树林。 Wǒmen chuānguò yí piàn shùlín. — Kami melewati sebuah hutan."
   },
   {
    "id": "3808",
    "h": "船只",
    "p": "chuánzhī",
-   "m": "kapal-kapal"
+   "m": "kapal-kapal",
+   "ex": "港口停着很多船只。 Gǎngkǒu tíngzhe hěn duō chuánzhī. — Di pelabuhan berlabuh banyak kapal."
   },
   {
    "id": "3833",
    "h": "搭",
    "p": "dā",
-   "m": "membangun; menumpang (kendaraan)"
+   "m": "membangun; menumpang (kendaraan)",
+   "ex": "我搭朋友的车去机场。 Wǒ dā péngyou de chē qù jīchǎng. — Aku menumpang mobil teman ke bandara."
   },
   {
    "id": "3878",
    "h": "倒车",
    "p": "dǎochē",
-   "m": "memundurkan mobil"
+   "m": "memundurkan mobil",
+   "ex": "倒车的时候要小心。 Dàochē de shíhou yào xiǎoxīn. — Hati-hati saat memundurkan mobil."
   },
   {
    "id": "3889",
    "h": "抵达",
    "p": "dǐdá",
-   "m": "tiba"
+   "m": "tiba",
+   "ex": "飞机将于十点抵达上海。 Fēijī jiāng yú shí diǎn dǐdá Shànghǎi. — Pesawat akan tiba di Shanghai jam sepuluh."
   },
   {
    "id": "3926",
    "h": "渡",
    "p": "dù",
-   "m": "menyeberang, melewati"
+   "m": "menyeberang, melewati",
+   "ex": "我们坐船渡过了这条河。 Wǒmen zuò chuán dùguòle zhè tiáo hé. — Kami menyeberangi sungai ini dengan perahu."
   },
   {
    "id": "4028",
    "h": "港口",
    "p": "gǎngkǒu",
-   "m": "pelabuhan"
+   "m": "pelabuhan",
+   "ex": "上海是一个重要的港口城市。 Shànghǎi shì yí ge zhòngyào de gǎngkǒu chéngshì. — Shanghai adalah kota pelabuhan yang penting."
   },
   {
    "id": "4086",
    "h": "拐",
    "p": "guǎi",
-   "m": "berbelok; menculik, menipu"
+   "m": "berbelok; menculik, menipu",
+   "ex": "到路口往右拐。 Dào lùkǒu wǎng yòu guǎi. — Sampai di persimpangan belok ke kanan."
   },
   {
    "id": "4087",
    "h": "拐弯",
    "p": "guǎiwān",
-   "m": "berbelok"
+   "m": "berbelok",
+   "ex": "前面拐弯的地方就是学校。 Qiánmiàn guǎiwān de dìfang jiù shì xuéxiào. — Tempat belokan di depan itu adalah sekolah."
   },
   {
    "id": "4091",
    "h": "观光",
    "p": "guānguāng",
-   "m": "bertamasya"
+   "m": "bertamasya",
+   "ex": "很多外国人来这里观光。 Hěn duō wàiguórén lái zhèli guānguāng. — Banyak orang asing datang bertamasya ke sini."
   },
   {
    "id": "4094",
    "h": "观赏",
    "p": "guānshǎng",
-   "m": "menikmati (pemandangan)"
+   "m": "menikmati (pemandangan)",
+   "ex": "很多人来公园观赏樱花。 Hěn duō rén lái gōngyuán guānshǎng yīnghuā. — Banyak orang datang ke taman menikmati bunga sakura."
   },
   {
    "id": "4104",
    "h": "轨道",
    "p": "guǐdào",
-   "m": "rel, orbit"
+   "m": "rel, orbit",
+   "ex": "火车沿着轨道前进。 Huǒchē yánzhe guǐdào qiánjìn. — Kereta melaju di sepanjang rel."
   },
   {
    "id": "4127",
    "h": "航空",
    "p": "hángkōng",
-   "m": "penerbangan"
+   "m": "penerbangan",
+   "ex": "他在一家航空公司工作。 Tā zài yì jiā hángkōng gōngsī gōngzuò. — Dia bekerja di sebuah maskapai penerbangan."
   },
   {
    "id": "4155",
    "h": "后退",
    "p": "hòutuì",
-   "m": "mundur"
+   "m": "mundur",
+   "ex": "请大家往后退一步。 Qǐng dàjiā wǎng hòu tuì yí bù. — Mohon semua mundur selangkah."
   },
   {
    "id": "4202",
    "h": "货车",
    "p": "huòchē",
-   "m": "truk barang"
+   "m": "truk barang",
+   "ex": "一辆大货车停在路边。 Yí liàng dà huòchē tíng zài lù biān. — Sebuah truk barang besar berhenti di pinggir jalan."
   },
   {
    "id": "4205",
    "h": "机动车",
    "p": "jīdòngchē",
-   "m": "kendaraan bermotor"
+   "m": "kendaraan bermotor",
+   "ex": "这条路禁止机动车通行。 Zhè tiáo lù jìnzhǐ jīdòngchē tōngxíng. — Jalan ini dilarang dilalui kendaraan bermotor."
   },
   {
    "id": "4387",
    "h": "客车",
    "p": "kèchē",
-   "m": "bus penumpang"
+   "m": "bus penumpang",
+   "ex": "我们坐客车去旅游。 Wǒmen zuò kèchē qù lǚyóu. — Kami berwisata naik bus penumpang."
   },
   {
    "id": "4464",
    "h": "路程",
    "p": "lùchéng",
-   "m": "jarak tempuh"
+   "m": "jarak tempuh",
+   "ex": "从这里到机场的路程不远。 Cóng zhèli dào jīchǎng de lùchéng bù yuǎn. — Jarak tempuh dari sini ke bandara tidak jauh."
   },
   {
    "id": "4465",
    "h": "路况",
    "p": "lùkuàng",
-   "m": "kondisi jalan"
+   "m": "kondisi jalan",
+   "ex": "出发前先查一下路况。 Chūfā qián xiān chá yíxià lùkuàng. — Sebelum berangkat cek dulu kondisi jalan."
   },
   {
    "id": "4466",
    "h": "路面",
    "p": "lùmiàn",
-   "m": "permukaan jalan"
+   "m": "permukaan jalan",
+   "ex": "下雨后路面很滑。 Xià yǔ hòu lùmiàn hěn huá. — Setelah hujan permukaan jalan licin."
   },
   {
    "id": "4470",
    "h": "旅程",
    "p": "lǚchéng",
-   "m": "perjalanan"
+   "m": "perjalanan",
+   "ex": "这是一段难忘的旅程。 Zhè shì yí duàn nánwàng de lǚchéng. — Ini adalah perjalanan yang tak terlupakan."
   },
   {
    "id": "4471",
    "h": "旅途",
    "p": "lǚtú",
-   "m": "perjalanan, dalam perjalanan"
+   "m": "perjalanan, dalam perjalanan",
+   "ex": "祝你旅途愉快！ Zhù nǐ lǚtú yúkuài! — Semoga perjalananmu menyenangkan!"
   },
   {
    "id": "4476",
    "h": "轮船",
    "p": "lúnchuán",
-   "m": "kapal uap"
+   "m": "kapal uap",
+   "ex": "我们坐轮船去了上海。 Wǒmen zuò lúnchuán qùle Shànghǎi. — Kami naik kapal ke Shanghai."
   },
   {
    "id": "4481",
    "h": "落地",
    "p": "luòdì",
-   "m": "mendarat"
+   "m": "mendarat",
+   "ex": "飞机安全落地了。 Fēijī ānquán luòdì le. — Pesawat mendarat dengan selamat."
   },
   {
    "id": "4484",
    "h": "码头",
    "p": "mǎtóu",
-   "m": "dermaga"
+   "m": "dermaga",
+   "ex": "船停在码头。 Chuán tíng zài mǎtóu. — Kapal berlabuh di dermaga."
   },
   {
    "id": "4521",
    "h": "民宿",
    "p": "mínsù",
-   "m": "homestay, penginapan rumahan"
+   "m": "homestay, penginapan rumahan",
+   "ex": "我们在村里住了一家民宿。 Wǒmen zài cūn li zhùle yì jiā mínsù. — Kami menginap di sebuah homestay di desa."
   },
   {
    "id": "4528",
    "h": "名胜",
    "p": "míngshèng",
-   "m": "tempat wisata terkenal"
+   "m": "tempat wisata terkenal",
+   "ex": "杭州有很多名胜。 Hángzhōu yǒu hěn duō míngshèng. — Hangzhou punya banyak tempat wisata terkenal."
   },
   {
    "id": "4534",
    "h": "摩托车",
    "p": "mótuōchē",
-   "m": "sepeda motor"
+   "m": "sepeda motor",
+   "ex": "他骑摩托车上班。 Tā qí mótuōchē shàngbān. — Dia naik sepeda motor ke kantor."
   },
   {
    "id": "4646",
    "h": "桥梁",
    "p": "qiáoliáng",
-   "m": "jembatan"
+   "m": "jembatan",
+   "ex": "语言是沟通的桥梁。 Yǔyán shì gōutōng de qiáoliáng. — Bahasa adalah jembatan komunikasi."
   },
   {
    "id": "4680",
    "h": "全程",
    "p": "quánchéng",
-   "m": "sepanjang perjalanan, seluruh rute"
+   "m": "sepanjang perjalanan, seluruh rute",
+   "ex": "导游全程陪同我们。 Dǎoyóu quánchéng péitóng wǒmen. — Pemandu wisata mendampingi kami sepanjang perjalanan."
   },
   {
    "id": "4701",
    "h": "人行道",
    "p": "rénxíngdào",
-   "m": "trotoar"
+   "m": "trotoar",
+   "ex": "请走人行道。 Qǐng zǒu rénxíngdào. — Silakan berjalan di trotoar."
   },
   {
    "id": "4719",
    "h": "入境",
    "p": "rùjìng",
-   "m": "masuk wilayah negara"
+   "m": "masuk wilayah negara",
+   "ex": "入境时需要检查护照。 Rùjìng shí xūyào jiǎnchá hùzhào. — Saat masuk wilayah negara, paspor harus diperiksa."
   },
   {
    "id": "4734",
    "h": "刹车",
    "p": "shāchē",
-   "m": "mengerem; rem"
+   "m": "mengerem; rem",
+   "ex": "司机突然刹车了。 Sījī tūrán shāchē le. — Sopir tiba-tiba mengerem."
   },
   {
    "id": "4790",
    "h": "时速",
    "p": "shísù",
-   "m": "kecepatan per jam"
+   "m": "kecepatan per jam",
+   "ex": "高铁的时速超过三百公里。 Gāotiě de shísù chāoguò sānbǎi gōnglǐ. — Kecepatan kereta cepat melebihi tiga ratus kilometer per jam."
   },
   {
    "id": "4822",
    "h": "输送",
    "p": "shūsòng",
-   "m": "mengangkut, menyalurkan"
+   "m": "mengangkut, menyalurkan",
+   "ex": "心脏把血液输送到全身。 Xīnzàng bǎ xuèyè shūsòng dào quánshēn. — Jantung memompa darah ke seluruh tubuh."
   },
   {
    "id": "4870",
    "h": "逃",
    "p": "táo",
-   "m": "melarikan diri"
+   "m": "melarikan diri",
+   "ex": "小偷逃到哪里去了？ Xiǎotōu táo dào nǎli qù le? — Pencurinya lari ke mana?"
   },
   {
    "id": "4871",
    "h": "逃跑",
    "p": "táopǎo",
-   "m": "kabur, melarikan diri"
+   "m": "kabur, melarikan diri",
+   "ex": "看到警察，他转身逃跑了。 Kàndào jǐngchá, tā zhuǎnshēn táopǎo le. — Melihat polisi, dia berbalik dan kabur."
   },
   {
    "id": "4903",
    "h": "通道",
    "p": "tōngdào",
-   "m": "jalan lintas, lorong"
+   "m": "jalan lintas, lorong",
+   "ex": "请不要在安全通道放东西。 Qǐng búyào zài ānquán tōngdào fàng dōngxi. — Jangan menaruh barang di jalur evakuasi."
   },
   {
    "id": "4946",
    "h": "托运",
    "p": "tuōyùn",
-   "m": "mengirim bagasi"
+   "m": "mengirim bagasi",
+   "ex": "这个大箱子需要托运。 Zhège dà xiāngzi xūyào tuōyùn. — Koper besar ini harus masuk bagasi."
   },
   {
    "id": "5201",
    "h": "游人",
    "p": "yóurén",
-   "m": "wisatawan, pelancong"
+   "m": "wisatawan, pelancong",
+   "ex": "公园里游人很多。 Gōngyuán li yóurén hěn duō. — Di taman banyak pelancong."
   },
   {
    "id": "5234",
    "h": "晕车",
    "p": "yùnchē",
-   "m": "mabuk kendaraan"
+   "m": "mabuk kendaraan",
+   "ex": "我一坐长途汽车就晕车。 Wǒ yí zuò chángtú qìchē jiù yùnchē. — Setiap naik bus jarak jauh aku mabuk kendaraan."
   },
   {
    "id": "5235",
    "h": "运送",
    "p": "yùnsòng",
-   "m": "mengangkut"
+   "m": "mengangkut",
+   "ex": "卡车把货物运送到了港口。 Kǎchē bǎ huòwù yùnsòng dàole gǎngkǒu. — Truk mengangkut barang ke pelabuhan."
   },
   {
    "id": "5321",
    "h": "终点",
    "p": "zhōngdiǎn",
-   "m": "garis akhir, titik akhir"
+   "m": "garis akhir, titik akhir",
+   "ex": "他第一个跑到了终点。 Tā dì yī ge pǎodàole zhōngdiǎn. — Dia orang pertama yang mencapai garis akhir."
   }
  ]
 }

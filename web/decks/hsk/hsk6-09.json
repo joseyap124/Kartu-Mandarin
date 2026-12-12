@@ -2,181 +2,210 @@
  "id": "hsk6-09",
  "title": "HSK 6 · Bab 9: Waktu (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3685",
    "h": "不时",
    "p": "bùshí",
-   "m": "sesekali, kadang-kadang"
+   "m": "sesekali, kadang-kadang",
+   "ex": "他不时地看看手表。 Tā bùshí de kànkan shǒubiǎo. — Sesekali dia melihat jam tangannya."
   },
   {
    "id": "3727",
    "h": "常年",
    "p": "chángnián",
-   "m": "sepanjang tahun"
+   "m": "sepanjang tahun",
+   "ex": "山顶常年有雪。 Shāndǐng chángnián yǒu xuě. — Puncak gunung bersalju sepanjang tahun."
   },
   {
    "id": "3819",
    "h": "此刻",
    "p": "cǐkè",
-   "m": "saat ini"
+   "m": "saat ini",
+   "ex": "此刻我的心情很复杂。 Cǐkè wǒ de xīnqíng hěn fùzá. — Saat ini perasaanku sangat campur aduk."
   },
   {
    "id": "3863",
    "h": "耽误",
    "p": "dānwu",
-   "m": "menunda, membuang waktu"
+   "m": "menunda, membuang waktu",
+   "ex": "对不起，耽误你的时间了。 Duìbuqǐ, dānwu nǐ de shíjiān le. — Maaf sudah menyita waktumu."
   },
   {
    "id": "3868",
    "h": "当初",
    "p": "dāngchū",
-   "m": "semula, awalnya"
+   "m": "semula, awalnya",
+   "ex": "早知道这样，当初就不该来。 Zǎo zhīdào zhèyàng, dāngchū jiù bù gāi lái. — Kalau tahu begini, dari awal seharusnya tidak datang."
   },
   {
    "id": "3869",
    "h": "当代",
    "p": "dāngdài",
-   "m": "masa kini, kontemporer"
+   "m": "masa kini, kontemporer",
+   "ex": "他是当代著名的作家。 Tā shì dāngdài zhùmíng de zuòjiā. — Dia adalah penulis terkenal masa kini."
   },
   {
    "id": "3870",
    "h": "当今",
    "p": "dāngjīn",
-   "m": "sekarang ini"
+   "m": "sekarang ini",
+   "ex": "当今社会，手机已经离不开了。 Dāngjīn shèhuì, shǒujī yǐjīng lí bu kāi le. — Dalam masyarakat sekarang, orang sudah tidak bisa lepas dari ponsel."
   },
   {
    "id": "3872",
    "h": "当下",
    "p": "dāngxià",
-   "m": "saat ini"
+   "m": "saat ini",
+   "ex": "我们要珍惜当下。 Wǒmen yào zhēnxī dāngxià. — Kita harus menghargai saat ini."
   },
   {
    "id": "3875",
    "h": "当天",
    "p": "dàngtiān",
-   "m": "hari itu juga"
+   "m": "hari itu juga",
+   "ex": "我当天就回来了。 Wǒ dàngtiān jiù huílai le. — Aku pulang hari itu juga."
   },
   {
    "id": "3912",
    "h": "定时",
    "p": "dìngshí",
-   "m": "mengatur waktu; tepat waktu"
+   "m": "mengatur waktu; tepat waktu",
+   "ex": "我每天定时吃药。 Wǒ měi tiān dìngshí chī yào. — Aku minum obat tepat waktu setiap hari."
   },
   {
    "id": "4034",
    "h": "高峰",
    "p": "gāofēng",
-   "m": "puncak; jam sibuk"
+   "m": "puncak; jam sibuk",
+   "ex": "上下班高峰时间地铁很挤。 Shàng xià bān gāofēng shíjiān dìtiě hěn jǐ. — Pada jam sibuk kereta bawah tanah sangat penuh."
   },
   {
    "id": "4054",
    "h": "工夫",
    "p": "gōngfu",
-   "m": "waktu, tenaga; keterampilan"
+   "m": "waktu, tenaga; keterampilan",
+   "ex": "我花了很多工夫才学会。 Wǒ huāle hěn duō gōngfu cái xuéhuì. — Aku butuh banyak waktu dan tenaga baru bisa menguasainya."
   },
   {
    "id": "4065",
    "h": "公元",
    "p": "gōngyuán",
-   "m": "Masehi"
+   "m": "Masehi",
+   "ex": "孔子生于公元前五五一年。 Kǒngzǐ shēng yú gōngyuán qián wǔ wǔ yī nián. — Konfusius lahir pada tahun lima ratus lima puluh satu sebelum Masehi."
   },
   {
    "id": "4115",
    "h": "过后",
    "p": "guòhòu",
-   "m": "setelahnya"
+   "m": "setelahnya",
+   "ex": "大雨过后，空气很新鲜。 Dàyǔ guòhòu, kōngqì hěn xīnxiān. — Setelah hujan deras, udaranya sangat segar."
   },
   {
    "id": "4116",
    "h": "过时",
    "p": "guòshí",
-   "m": "ketinggalan zaman"
+   "m": "ketinggalan zaman",
+   "ex": "这种手机已经过时了。 Zhè zhǒng shǒujī yǐjīng guòshí le. — Ponsel jenis ini sudah ketinggalan zaman."
   },
   {
    "id": "4123",
    "h": "寒冬",
    "p": "hándōng",
-   "m": "musim dingin yang keras"
+   "m": "musim dingin yang keras",
+   "ex": "寒冬过去，春天就来了。 Hándōng guòqu, chūntiān jiù lái le. — Musim dingin yang keras berlalu, musim semi pun datang."
   },
   {
    "id": "4153",
    "h": "后期",
    "p": "hòuqī",
-   "m": "tahap akhir"
+   "m": "tahap akhir",
+   "ex": "这个项目已经到了后期。 Zhège xiàngmù yǐjīng dàole hòuqī. — Proyek ini sudah sampai tahap akhir."
   },
   {
    "id": "4187",
    "h": "回头",
    "p": "huítóu",
-   "m": "menoleh; nanti, sebentar lagi"
+   "m": "menoleh; nanti, sebentar lagi",
+   "ex": "这件事我们回头再说吧。 Zhè jiàn shì wǒmen huítóu zài shuō ba. — Hal ini kita bicarakan nanti saja."
   },
   {
    "id": "4289",
    "h": "截至",
    "p": "jiézhì",
-   "m": "sampai dengan (tanggal)"
+   "m": "sampai dengan (tanggal)",
+   "ex": "截至昨天，已经有三百人报名了。 Jiézhì zuótiān, yǐjīng yǒu sānbǎi rén bàomíng le. — Sampai dengan kemarin, sudah ada tiga ratus orang mendaftar."
   },
   {
    "id": "4290",
    "h": "截止",
    "p": "jiézhǐ",
-   "m": "berakhir, batas waktu"
+   "m": "berakhir, batas waktu",
+   "ex": "报名明天截止。 Bàomíng míngtiān jiézhǐ. — Pendaftaran berakhir besok."
   },
   {
    "id": "4310",
    "h": "近来",
    "p": "jìnlái",
-   "m": "akhir-akhir ini"
+   "m": "akhir-akhir ini",
+   "ex": "近来你身体好吗？ Jìnlái nǐ shēntǐ hǎo ma? — Akhir-akhir ini apakah kamu sehat?"
   },
   {
    "id": "4392",
    "h": "空闲",
    "p": "kòngxián",
-   "m": "senggang; waktu luang"
+   "m": "senggang; waktu luang",
+   "ex": "我空闲的时候喜欢看书。 Wǒ kòngxián de shíhou xǐhuan kàn shū. — Di waktu luang aku suka membaca."
   },
   {
    "id": "4440",
    "h": "历年",
    "p": "lìnián",
-   "m": "tahun-tahun sebelumnya"
+   "m": "tahun-tahun sebelumnya",
+   "ex": "这是历年来最好的成绩。 Zhè shì lìnián lái zuì hǎo de chéngjì. — Ini adalah hasil terbaik dibandingkan tahun-tahun sebelumnya."
   },
   {
    "id": "4453",
    "h": "凌晨",
    "p": "língchén",
-   "m": "dini hari"
+   "m": "dini hari",
+   "ex": "他凌晨两点才睡觉。 Tā língchén liǎng diǎn cái shuìjiào. — Dia baru tidur jam dua dini hari."
   },
   {
    "id": "4490",
    "h": "漫长",
    "p": "màncháng",
-   "m": "panjang, lama sekali"
+   "m": "panjang, lama sekali",
+   "ex": "等待的时间很漫长。 Děngdài de shíjiān hěn màncháng. — Waktu menunggu terasa sangat lama."
   },
   {
    "id": "4556",
    "h": "年度",
    "p": "niándù",
-   "m": "tahun (anggaran), tahunan"
+   "m": "tahun (anggaran), tahunan",
+   "ex": "他被评为年度最佳员工。 Tā bèi píngwéi niándù zuìjiā yuángōng. — Dia dinobatkan sebagai karyawan terbaik tahun ini."
   },
   {
    "id": "4557",
    "h": "年终",
    "p": "niánzhōng",
-   "m": "akhir tahun"
+   "m": "akhir tahun",
+   "ex": "公司年终会发奖金。 Gōngsī niánzhōng huì fā jiǎngjīn. — Perusahaan akan membagikan bonus di akhir tahun."
   },
   {
    "id": "4587",
    "h": "片刻",
    "p": "piànkè",
-   "m": "sejenak"
+   "m": "sejenak",
+   "ex": "请稍等片刻。 Qǐng shāo děng piànkè. — Mohon tunggu sejenak."
   },
   {
    "id": "4614",
    "h": "期限",
    "p": "qīxiàn",
-   "m": "batas waktu"
+   "m": "batas waktu",
+   "ex": "交作业的期限是下周五。 Jiāo zuòyè de qīxiàn shì xià zhōuwǔ. — Batas waktu mengumpulkan tugas adalah Jumat depan."
   }
  ]
 }

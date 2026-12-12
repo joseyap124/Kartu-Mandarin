@@ -2,265 +2,308 @@
  "id": "hsk6-02",
  "title": "HSK 6 · Bab 2: Orang & Keluarga",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3850",
    "h": "大伙儿",
    "p": "dàhuǒr",
-   "m": "semua orang, kalian semua"
+   "m": "semua orang, kalian semua",
+   "ex": "大伙儿一起来帮忙吧。 Dàhuǒr yìqǐ lái bāngmáng ba. — Ayo semua orang bantu bersama."
   },
   {
    "id": "3866",
    "h": "诞生",
    "p": "dànshēng",
-   "m": "lahir"
+   "m": "lahir",
+   "ex": "一个新的生命诞生了。 Yí ge xīn de shēngmìng dànshēng le. — Sebuah kehidupan baru telah lahir."
   },
   {
    "id": "3910",
    "h": "订婚",
    "p": "dìnghūn",
-   "m": "bertunangan"
+   "m": "bertunangan",
+   "ex": "他们下个月订婚。 Tāmen xià ge yuè dìnghūn. — Mereka bertunangan bulan depan."
   },
   {
    "id": "3997",
    "h": "夫人",
    "p": "fūrén",
-   "m": "nyonya, istri (sebutan hormat)"
+   "m": "nyonya, istri (sebutan hormat)",
+   "ex": "总统和夫人一起出席了晚会。 Zǒngtǒng hé fūrén yìqǐ chūxíle wǎnhuì. — Presiden dan istrinya menghadiri pesta malam bersama."
   },
   {
    "id": "4043",
    "h": "隔壁",
    "p": "gébì",
-   "m": "tetangga sebelah"
+   "m": "tetangga sebelah",
+   "ex": "隔壁的邻居很热情。 Gébì de línjū hěn rèqíng. — Tetangga sebelah sangat ramah."
   },
   {
    "id": "4045",
    "h": "个体",
    "p": "gètǐ",
-   "m": "individu"
+   "m": "individu",
+   "ex": "每个个体都是不同的。 Měi ge gètǐ dōu shì bùtóng de. — Setiap individu berbeda."
   },
   {
    "id": "4074",
    "h": "姑姑",
    "p": "gūgu",
-   "m": "bibi (saudara perempuan ayah)"
+   "m": "bibi (saudara perempuan ayah)",
+   "ex": "我姑姑是一名护士。 Wǒ gūgu shì yì míng hùshi. — Bibiku adalah seorang perawat."
   },
   {
    "id": "4078",
    "h": "古人",
    "p": "gǔrén",
-   "m": "orang zaman dulu"
+   "m": "orang zaman dulu",
+   "ex": "古人说：“活到老，学到老。” Gǔrén shuō: “Huó dào lǎo, xué dào lǎo.” — Orang zaman dulu berkata: \"Belajar seumur hidup.\""
   },
   {
    "id": "4152",
    "h": "后代",
    "p": "hòudài",
-   "m": "keturunan, generasi mendatang"
+   "m": "keturunan, generasi mendatang",
+   "ex": "我们要为后代保护好环境。 Wǒmen yào wèi hòudài bǎohù hǎo huánjìng. — Kita harus menjaga lingkungan untuk generasi mendatang."
   },
   {
    "id": "4154",
    "h": "后人",
    "p": "hòurén",
-   "m": "generasi selanjutnya"
+   "m": "generasi selanjutnya",
+   "ex": "他的作品影响了很多后人。 Tā de zuòpǐn yǐngxiǎngle hěn duō hòurén. — Karyanya memengaruhi banyak generasi selanjutnya."
   },
   {
    "id": "4161",
    "h": "互助",
    "p": "hùzhù",
-   "m": "saling membantu"
+   "m": "saling membantu",
+   "ex": "同学们要团结互助。 Tóngxuémen yào tuánjié hùzhù. — Para siswa harus bersatu dan saling membantu."
   },
   {
    "id": "4193",
    "h": "婚姻",
    "p": "hūnyīn",
-   "m": "pernikahan"
+   "m": "pernikahan",
+   "ex": "他们的婚姻很幸福。 Tāmen de hūnyīn hěn xìngfú. — Pernikahan mereka sangat bahagia."
   },
   {
    "id": "4234",
    "h": "家属",
    "p": "jiāshǔ",
-   "m": "anggota keluarga"
+   "m": "anggota keluarga",
+   "ex": "病人的家属在外面等着。 Bìngrén de jiāshǔ zài wàimiàn děngzhe. — Keluarga pasien menunggu di luar."
   },
   {
    "id": "4239",
    "h": "嫁",
    "p": "jià",
-   "m": "menikah (bagi perempuan)"
+   "m": "menikah (bagi perempuan)",
+   "ex": "她嫁给了一个医生。 Tā jià gěile yí ge yīshēng. — Dia menikah dengan seorang dokter."
   },
   {
    "id": "4272",
    "h": "交际",
    "p": "jiāojì",
-   "m": "bersosialisasi"
+   "m": "bersosialisasi",
+   "ex": "她很擅长交际。 Tā hěn shàncháng jiāojì. — Dia sangat pandai bersosialisasi."
   },
   {
    "id": "4335",
    "h": "舅舅",
    "p": "jiùjiu",
-   "m": "paman (saudara laki-laki ibu)"
+   "m": "paman (saudara laki-laki ibu)",
+   "ex": "我舅舅住在上海。 Wǒ jiùjiu zhù zài Shànghǎi. — Pamanku tinggal di Shanghai."
   },
   {
    "id": "4358",
    "h": "军人",
    "p": "jūnrén",
-   "m": "tentara, anggota militer"
+   "m": "tentara, anggota militer",
+   "ex": "他的爸爸是一名军人。 Tā de bàba shì yì míng jūnrén. — Ayahnya adalah seorang tentara."
   },
   {
    "id": "4414",
    "h": "来往",
    "p": "láiwǎng",
-   "m": "berhubungan, bolak-balik"
+   "m": "berhubungan, bolak-balik",
+   "ex": "我们两家经常来往。 Wǒmen liǎng jiā jīngcháng láiwǎng. — Keluarga kami berdua sering saling berkunjung."
   },
   {
    "id": "4426",
    "h": "老太太",
    "p": "lǎotàitai",
-   "m": "nenek, wanita tua"
+   "m": "nenek, wanita tua",
+   "ex": "他扶着老太太过马路。 Tā fúzhe lǎotàitai guò mǎlù. — Dia memapah seorang nenek menyeberang jalan."
   },
   {
    "id": "4576",
    "h": "陪同",
    "p": "péitóng",
-   "m": "menemani, mendampingi"
+   "m": "menemani, mendampingi",
+   "ex": "校长陪同客人参观了学校。 Xiàozhǎng péitóng kèrén cānguānle xuéxiào. — Kepala sekolah mendampingi tamu berkeliling sekolah."
   },
   {
    "id": "4649",
    "h": "亲密",
    "p": "qīnmì",
-   "m": "akrab, intim"
+   "m": "akrab, intim",
+   "ex": "她们是亲密的朋友。 Tāmen shì qīnmì de péngyou. — Mereka adalah sahabat akrab."
   },
   {
    "id": "4650",
    "h": "亲属",
    "p": "qīnshǔ",
-   "m": "kerabat"
+   "m": "kerabat",
+   "ex": "只有亲属才能进病房。 Zhǐyǒu qīnshǔ cái néng jìn bìngfáng. — Hanya kerabat yang boleh masuk ke kamar pasien."
   },
   {
    "id": "4669",
    "h": "求婚",
    "p": "qiúhūn",
-   "m": "melamar (menikah)"
+   "m": "melamar (menikah)",
+   "ex": "他在海边向女朋友求婚。 Tā zài hǎibiān xiàng nǚpéngyou qiúhūn. — Dia melamar pacarnya di tepi pantai."
   },
   {
    "id": "4676",
    "h": "娶",
    "p": "qǔ",
-   "m": "menikahi (bagi laki-laki)"
+   "m": "menikahi (bagi laki-laki)",
+   "ex": "他娶了一个中国姑娘。 Tā qǔle yí ge Zhōngguó gūniang. — Dia menikahi seorang gadis Tiongkok."
   },
   {
    "id": "4697",
    "h": "人山人海",
    "p": "rénshān-rénhǎi",
-   "m": "lautan manusia"
+   "m": "lautan manusia",
+   "ex": "节假日景区里人山人海。 Jiéjiàrì jǐngqū li rénshān-rénhǎi. — Saat hari libur, tempat wisata dipenuhi lautan manusia."
   },
   {
    "id": "4754",
    "h": "少儿",
    "p": "shào’ér",
-   "m": "anak-anak"
+   "m": "anak-anak",
+   "ex": "这是一个少儿英语班。 Zhè shì yí ge shào'ér Yīngyǔ bān. — Ini kelas bahasa Inggris untuk anak-anak."
   },
   {
    "id": "4910",
    "h": "同伴",
    "p": "tóngbàn",
-   "m": "teman, rekan"
+   "m": "teman, rekan",
+   "ex": "他和同伴一起去爬山。 Tā hé tóngbàn yìqǐ qù pá shān. — Dia mendaki gunung bersama rekannya."
   },
   {
    "id": "4911",
    "h": "同行",
    "p": "tóngháng",
-   "m": "berjalan bersama; seprofesi"
+   "m": "berjalan bersama; seprofesi",
+   "ex": "我们是同行，都是做教育的。 Wǒmen shì tóngháng, dōu shì zuò jiàoyù de. — Kami seprofesi, sama-sama bergerak di bidang pendidikan."
   },
   {
    "id": "4938",
    "h": "团圆",
    "p": "tuányuán",
-   "m": "berkumpul kembali (keluarga)"
+   "m": "berkumpul kembali (keluarga)",
+   "ex": "春节是全家团圆的日子。 Chūnjié shì quánjiā tuányuán de rìzi. — Tahun Baru Imlek adalah hari berkumpulnya seluruh keluarga."
   },
   {
    "id": "4949",
    "h": "娃娃",
    "p": "wáwa",
-   "m": "boneka; bayi"
+   "m": "boneka; bayi",
+   "ex": "女儿抱着娃娃睡着了。 Nǚ'ér bàozhe wáwa shuìzháo le. — Putriku tertidur sambil memeluk bonekanya."
   },
   {
    "id": "4956",
    "h": "外甥",
    "p": "wàisheng",
-   "m": "keponakan (anak saudara perempuan)"
+   "m": "keponakan (anak saudara perempuan)",
+   "ex": "我外甥今年上小学了。 Wǒ wàisheng jīnnián shàng xiǎoxué le. — Keponakanku tahun ini masuk SD."
   },
   {
    "id": "4963",
    "h": "往来",
    "p": "wǎnglái",
-   "m": "berhubungan; bolak-balik"
+   "m": "berhubungan; bolak-balik",
+   "ex": "两个城市之间往来很方便。 Liǎng ge chéngshì zhījiān wǎnglái hěn fāngbiàn. — Bolak-balik antara kedua kota sangat mudah."
   },
   {
    "id": "4979",
    "h": "未成年人",
    "p": "wèichéngniánrén",
-   "m": "anak di bawah umur"
+   "m": "anak di bawah umur",
+   "ex": "商店不能卖酒给未成年人。 Shāngdiàn bù néng mài jiǔ gěi wèichéngniánrén. — Toko tidak boleh menjual minuman keras kepada anak di bawah umur."
   },
   {
    "id": "5003",
    "h": "媳妇",
    "p": "xífu",
-   "m": "istri; menantu perempuan"
+   "m": "istri; menantu perempuan",
+   "ex": "他媳妇做饭很好吃。 Tā xífu zuò fàn hěn hǎochī. — Masakan istrinya sangat enak."
   },
   {
    "id": "5006",
    "h": "喜事",
    "p": "xǐshì",
-   "m": "peristiwa bahagia (pernikahan dll.)"
+   "m": "peristiwa bahagia (pernikahan dll.)",
+   "ex": "听说你家最近有喜事？ Tīngshuō nǐ jiā zuìjìn yǒu xǐshì? — Kabarnya keluargamu baru ada acara bahagia?"
   },
   {
    "id": "5122",
    "h": "养老",
    "p": "yǎnglǎo",
-   "m": "menghidupi orang tua; masa tua, pensiun"
+   "m": "menghidupi orang tua; masa tua, pensiun",
+   "ex": "很多人担心以后的养老问题。 Hěn duō rén dānxīn yǐhòu de yǎnglǎo wèntí. — Banyak orang mengkhawatirkan biaya hidup di masa tua."
   },
   {
    "id": "5123",
    "h": "养老院",
    "p": "yǎnglǎoyuàn",
-   "m": "panti jompo"
+   "m": "panti jompo",
+   "ex": "周末我们去养老院看望老人。 Zhōumò wǒmen qù yǎnglǎoyuàn kànwàng lǎorén. — Akhir pekan kami ke panti jompo menjenguk para lansia."
   },
   {
    "id": "5142",
    "h": "姨",
    "p": "yí",
-   "m": "bibi (saudara perempuan ibu)"
+   "m": "bibi (saudara perempuan ibu)",
+   "ex": "我姨住在雅加达。 Wǒ yí zhù zài Yǎjiādá. — Bibiku tinggal di Jakarta."
   },
   {
    "id": "5266",
    "h": "长辈",
    "p": "zhǎngbèi",
-   "m": "orang yang lebih tua (dalam keluarga)"
+   "m": "orang yang lebih tua (dalam keluarga)",
+   "ex": "过年的时候要给长辈拜年。 Guònián de shíhou yào gěi zhǎngbèi bàinián. — Saat Tahun Baru harus memberi ucapan selamat kepada orang yang lebih tua."
   },
   {
    "id": "5305",
    "h": "侄子",
    "p": "zhízi",
-   "m": "keponakan laki-laki (anak saudara laki-laki)"
+   "m": "keponakan laki-laki (anak saudara laki-laki)",
+   "ex": "我侄子今年上大学了。 Wǒ zhízi jīnnián shàng dàxué le. — Keponakanku tahun ini masuk kuliah."
   },
   {
    "id": "5332",
    "h": "众人",
    "p": "zhòngrén",
-   "m": "semua orang"
+   "m": "semua orang",
+   "ex": "众人都为他鼓掌。 Zhòngrén dōu wèi tā gǔzhǎng. — Semua orang bertepuk tangan untuknya."
   },
   {
    "id": "5382",
    "h": "自我",
    "p": "zìwǒ",
-   "m": "diri sendiri"
+   "m": "diri sendiri",
+   "ex": "他是一个很会自我批评的人。 Tā shì yí ge hěn huì zìwǒ pīpíng de rén. — Dia orang yang pandai mengkritik diri sendiri."
   },
   {
    "id": "5398",
    "h": "祖先",
    "p": "zǔxiān",
-   "m": "leluhur"
+   "m": "leluhur",
+   "ex": "清明节人们去祭拜祖先。 Qīngmíngjié rénmen qù jìbài zǔxiān. — Saat Cheng Beng orang-orang pergi menghormati leluhur."
   }
  ]
 }

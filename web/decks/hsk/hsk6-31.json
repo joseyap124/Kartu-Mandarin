@@ -2,211 +2,245 @@
  "id": "hsk6-31",
  "title": "HSK 6 · Bab 31: Masyarakat & Pemerintah (2/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4108",
    "h": "国宝",
    "p": "guóbǎo",
-   "m": "pusaka nasional"
+   "m": "pusaka nasional",
+   "ex": "大熊猫是中国的国宝。 Dàxióngmāo shì Zhōngguó de guóbǎo. — Panda raksasa adalah pusaka nasional Tiongkok."
   },
   {
    "id": "4111",
    "h": "国旗",
    "p": "guóqí",
-   "m": "bendera nasional"
+   "m": "bendera nasional",
+   "ex": "学校门口挂着国旗。 Xuéxiào ménkǒu guàzhe guóqí. — Di depan sekolah berkibar bendera nasional."
   },
   {
    "id": "4112",
    "h": "国情",
    "p": "guóqíng",
-   "m": "kondisi nasional"
+   "m": "kondisi nasional",
+   "ex": "每个国家的国情不一样。 Měi ge guójiā de guóqíng bù yíyàng. — Kondisi nasional setiap negara berbeda."
   },
   {
    "id": "4113",
    "h": "国王",
    "p": "guówáng",
-   "m": "raja"
+   "m": "raja",
+   "ex": "很久以前，有一个国王。 Hěn jiǔ yǐqián, yǒu yí ge guówáng. — Dahulu kala, ada seorang raja."
   },
   {
    "id": "4137",
    "h": "号召",
    "p": "hàozhào",
-   "m": "menyerukan, mengimbau"
+   "m": "menyerukan, mengimbau",
+   "ex": "学校号召大家节约用水。 Xuéxiào hàozhào dàjiā jiéyuē yòng shuǐ. — Sekolah mengimbau semua orang menghemat air."
   },
   {
    "id": "4140",
    "h": "和平",
    "p": "hépíng",
-   "m": "perdamaian"
+   "m": "perdamaian",
+   "ex": "全世界人民都希望和平。 Quán shìjiè rénmín dōu xīwàng hépíng. — Rakyat seluruh dunia menginginkan perdamaian."
   },
   {
    "id": "4182",
    "h": "皇帝",
    "p": "huángdì",
-   "m": "kaisar"
+   "m": "kaisar",
+   "ex": "秦始皇是中国第一个皇帝。 Qín Shǐhuáng shì Zhōngguó dì yī ge huángdì. — Qin Shi Huang adalah kaisar pertama Tiongkok."
   },
   {
    "id": "4204",
    "h": "基地",
    "p": "jīdì",
-   "m": "pangkalan, basis"
+   "m": "pangkalan, basis",
+   "ex": "这里是一个训练基地。 Zhèli shì yí ge xùnliàn jīdì. — Ini adalah pangkalan latihan."
   },
   {
    "id": "4257",
    "h": "剑",
    "p": "jiàn",
-   "m": "pedang"
+   "m": "pedang",
+   "ex": "他手里拿着一把剑。 Tā shǒu li názhe yì bǎ jiàn. — Dia memegang sebilah pedang."
   },
   {
    "id": "4258",
    "h": "箭",
    "p": "jiàn",
-   "m": "anak panah"
+   "m": "anak panah",
+   "ex": "他一箭射中了目标。 Tā yí jiàn shèzhòngle mùbiāo. — Dengan satu anak panah dia mengenai sasaran."
   },
   {
    "id": "4264",
    "h": "将军",
    "p": "jiāngjūn",
-   "m": "jenderal"
+   "m": "jenderal",
+   "ex": "将军带领士兵打了胜仗。 Jiāngjūn dàilǐng shìbīng dǎle shèngzhàng. — Jenderal memimpin prajurit memenangkan pertempuran."
   },
   {
    "id": "4295",
    "h": "解放",
    "p": "jiěfàng",
-   "m": "membebaskan"
+   "m": "membebaskan",
+   "ex": "洗衣机把我们从家务中解放了出来。 Xǐyījī bǎ wǒmen cóng jiāwù zhōng jiěfàngle chulai. — Mesin cuci membebaskan kita dari pekerjaan rumah tangga."
   },
   {
    "id": "4330",
    "h": "纠纷",
    "p": "jiūfēn",
-   "m": "sengketa, perselisihan"
+   "m": "sengketa, perselisihan",
+   "ex": "他们因为钱发生了纠纷。 Tāmen yīnwèi qián fāshēngle jiūfēn. — Mereka berselisih karena uang."
   },
   {
    "id": "4338",
    "h": "救援",
    "p": "jiùyuán",
-   "m": "menyelamatkan; penyelamatan"
+   "m": "menyelamatkan; penyelamatan",
+   "ex": "救援人员正在寻找失踪者。 Jiùyuán rényuán zhèngzài xúnzhǎo shīzōngzhě. — Tim penyelamat sedang mencari orang yang hilang."
   },
   {
    "id": "4355",
    "h": "决策",
    "p": "juécè",
-   "m": "memutuskan (kebijakan); keputusan"
+   "m": "memutuskan (kebijakan); keputusan",
+   "ex": "这是公司领导的决策。 Zhè shì gōngsī lǐngdǎo de juécè. — Ini adalah keputusan pimpinan perusahaan."
   },
   {
    "id": "4357",
    "h": "军队",
    "p": "jūnduì",
-   "m": "tentara, angkatan bersenjata"
+   "m": "tentara, angkatan bersenjata",
+   "ex": "军队帮助人们重建家园。 Jūnduì bāngzhù rénmen chóngjiàn jiāyuán. — Tentara membantu orang-orang membangun kembali rumah mereka."
   },
   {
    "id": "4422",
    "h": "牢",
    "p": "láo",
-   "m": "penjara; kokoh"
+   "m": "penjara; kokoh",
+   "ex": "这些知识你要牢牢记住。 Zhèxiē zhīshi nǐ yào láoláo jìzhù. — Pengetahuan ini harus kamu ingat baik-baik."
   },
   {
    "id": "4443",
    "h": "联合国",
    "p": "Liánhéguó",
-   "m": "Perserikatan Bangsa-Bangsa (PBB)"
+   "m": "Perserikatan Bangsa-Bangsa (PBB)",
+   "ex": "联合国总部在纽约。 Liánhéguó zǒngbù zài Niǔyuē. — Markas besar PBB ada di New York."
   },
   {
    "id": "4472",
    "h": "履行",
    "p": "lǚxíng",
-   "m": "melaksanakan (janji, kewajiban)"
+   "m": "melaksanakan (janji, kewajiban)",
+   "ex": "我们必须履行合同。 Wǒmen bìxū lǚxíng hétóng. — Kita wajib melaksanakan kontrak."
   },
   {
    "id": "4519",
    "h": "民间",
    "p": "mínjiān",
-   "m": "rakyat, kalangan masyarakat"
+   "m": "rakyat, kalangan masyarakat",
+   "ex": "这个故事在民间流传很广。 Zhège gùshi zài mínjiān liúchuán hěn guǎng. — Cerita ini tersebar luas di kalangan rakyat."
   },
   {
    "id": "4520",
    "h": "民俗",
    "p": "mínsú",
-   "m": "adat istiadat rakyat"
+   "m": "adat istiadat rakyat",
+   "ex": "这个博物馆展示了当地的民俗。 Zhège bówùguǎn zhǎnshìle dāngdì de mínsú. — Museum ini memamerkan adat istiadat setempat."
   },
   {
    "id": "4522",
    "h": "民众",
    "p": "mínzhòng",
-   "m": "rakyat banyak"
+   "m": "rakyat banyak",
+   "ex": "政府要听取民众的意见。 Zhèngfǔ yào tīngqǔ mínzhòng de yìjiàn. — Pemerintah harus mendengarkan pendapat rakyat."
   },
   {
    "id": "4523",
    "h": "民主",
    "p": "mínzhǔ",
-   "m": "demokrasi; demokratis"
+   "m": "demokrasi; demokratis",
+   "ex": "大家用民主的方式选出了班长。 Dàjiā yòng mínzhǔ de fāngshì xuǎnchūle bānzhǎng. — Semua orang memilih ketua kelas dengan cara demokratis."
   },
   {
    "id": "4529",
    "h": "命令",
    "p": "mìnglìng",
-   "m": "memerintah; perintah"
+   "m": "memerintah; perintah",
+   "ex": "士兵们听从将军的命令。 Shìbīngmen tīngcóng jiāngjūn de mìnglìng. — Para prajurit menuruti perintah jenderal."
   },
   {
    "id": "4589",
    "h": "骗子",
    "p": "piànzi",
-   "m": "penipu"
+   "m": "penipu",
+   "ex": "小心网上的骗子。 Xiǎoxīn wǎng shang de piànzi. — Hati-hati dengan penipu di internet."
   },
   {
    "id": "4597",
    "h": "平等",
    "p": "píngděng",
-   "m": "setara, sederajat"
+   "m": "setara, sederajat",
+   "ex": "男女应该平等。 Nánnǚ yīnggāi píngděng. — Laki-laki dan perempuan seharusnya setara."
   },
   {
    "id": "4603",
    "h": "评选",
    "p": "píngxuǎn",
-   "m": "memilih melalui penilaian"
+   "m": "memilih melalui penilaian",
+   "ex": "他被评选为优秀教师。 Tā bèi píngxuǎn wéi yōuxiù jiàoshī. — Dia terpilih sebagai guru teladan."
   },
   {
    "id": "4612",
    "h": "欺骗",
    "p": "qīpiàn",
-   "m": "menipu"
+   "m": "menipu",
+   "ex": "你不应该欺骗朋友。 Nǐ bù yīnggāi qīpiàn péngyou. — Kamu tidak seharusnya menipu teman."
   },
   {
    "id": "4640",
    "h": "枪",
    "p": "qiāng",
-   "m": "senapan, pistol"
+   "m": "senapan, pistol",
+   "ex": "警察手里拿着一把枪。 Jǐngchá shǒu li názhe yì bǎ qiāng. — Polisi memegang sepucuk pistol."
   },
   {
    "id": "4681",
    "h": "权力",
    "p": "quánlì",
-   "m": "kekuasaan"
+   "m": "kekuasaan",
+   "ex": "权力越大，责任越大。 Quánlì yuè dà, zérèn yuè dà. — Semakin besar kekuasaan, semakin besar tanggung jawab."
   },
   {
    "id": "4685",
    "h": "群众",
    "p": "qúnzhòng",
-   "m": "massa, rakyat"
+   "m": "massa, rakyat",
+   "ex": "政府要关心群众的生活。 Zhèngfǔ yào guānxīn qúnzhòng de shēnghuó. — Pemerintah harus memperhatikan kehidupan rakyat."
   },
   {
    "id": "4698",
    "h": "人士",
    "p": "rénshì",
-   "m": "tokoh, kalangan"
+   "m": "tokoh, kalangan",
+   "ex": "会上有很多商界人士。 Huì shang yǒu hěn duō shāngjiè rénshì. — Di pertemuan itu ada banyak tokoh kalangan bisnis."
   },
   {
    "id": "4717",
    "h": "荣誉",
    "p": "róngyù",
-   "m": "kehormatan"
+   "m": "kehormatan",
+   "ex": "这是我们学校的荣誉。 Zhè shì wǒmen xuéxiào de róngyù. — Ini adalah kehormatan bagi sekolah kami."
   },
   {
    "id": "4733",
    "h": "杀",
    "p": "shā",
-   "m": "membunuh"
+   "m": "membunuh",
+   "ex": "他从来不杀动物。 Tā cónglái bù shā dòngwù. — Dia tidak pernah membunuh binatang."
   }
  ]
 }

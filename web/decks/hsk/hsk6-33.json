@@ -2,229 +2,266 @@
  "id": "hsk6-33",
  "title": "HSK 6 · Bab 33: Berpikir & Berbicara (1/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3604",
    "h": "暗示",
    "p": "ànshì",
-   "m": "mengisyaratkan, menyiratkan"
+   "m": "mengisyaratkan, menyiratkan",
+   "ex": "他用眼神暗示我别说话。 Tā yòng yǎnshén ànshì wǒ bié shuōhuà. — Dia mengisyaratkan dengan matanya agar aku diam."
   },
   {
    "id": "3649",
    "h": "比方",
    "p": "bǐfang",
-   "m": "misalnya; perumpamaan"
+   "m": "misalnya; perumpamaan",
+   "ex": "打个比方，学语言就像学游泳。 Dǎ ge bǐfang, xué yǔyán jiù xiàng xué yóuyǒng. — Sebagai perumpamaan, belajar bahasa itu seperti belajar berenang."
   },
   {
    "id": "3693",
    "h": "猜测",
    "p": "cāicè",
-   "m": "menduga, menebak"
+   "m": "menduga, menebak",
+   "ex": "大家都在猜测比赛的结果。 Dàjiā dōu zài cāicè bǐsài de jiéguǒ. — Semua orang menebak-nebak hasil pertandingan."
   },
   {
    "id": "3705",
    "h": "采纳",
    "p": "cǎinà",
-   "m": "menerima (usulan)"
+   "m": "menerima (usulan)",
+   "ex": "经理采纳了我的建议。 Jīnglǐ cǎinàle wǒ de jiànyì. — Manajer menerima usulanku."
   },
   {
    "id": "3712",
    "h": "策划",
    "p": "cèhuà",
-   "m": "merencanakan"
+   "m": "merencanakan",
+   "ex": "这次活动是他策划的。 Zhè cì huódòng shì tā cèhuà de. — Kegiatan ini dia yang merencanakan."
   },
   {
    "id": "3745",
    "h": "嘲笑",
    "p": "cháoxiào",
-   "m": "mengejek, menertawakan"
+   "m": "mengejek, menertawakan",
+   "ex": "不要嘲笑别人的错误。 Búyào cháoxiào biérén de cuòwù. — Jangan menertawakan kesalahan orang lain."
   },
   {
    "id": "3747",
    "h": "吵架",
    "p": "chǎojià",
-   "m": "bertengkar"
+   "m": "bertengkar",
+   "ex": "他们昨天又吵架了。 Tāmen zuótiān yòu chǎojià le. — Kemarin mereka bertengkar lagi."
   },
   {
    "id": "3754",
    "h": "称呼",
    "p": "chēnghu",
-   "m": "memanggil; sebutan, panggilan"
+   "m": "memanggil; sebutan, panggilan",
+   "ex": "我该怎么称呼您？ Wǒ gāi zěnme chēnghu nín? — Saya harus memanggil Anda apa?"
   },
   {
    "id": "3755",
    "h": "称作",
    "p": "chēngzuò",
-   "m": "disebut"
+   "m": "disebut",
+   "ex": "熊猫被称作中国的国宝。 Xióngmāo bèi chēngzuò Zhōngguó de guóbǎo. — Panda disebut sebagai harta nasional Tiongkok."
   },
   {
    "id": "3762",
    "h": "承诺",
    "p": "chéngnuò",
-   "m": "berjanji; janji"
+   "m": "berjanji; janji",
+   "ex": "他承诺明天一定还钱。 Tā chéngnuò míngtiān yídìng huán qián. — Dia berjanji pasti mengembalikan uangnya besok."
   },
   {
    "id": "3802",
    "h": "传达",
    "p": "chuándá",
-   "m": "menyampaikan"
+   "m": "menyampaikan",
+   "ex": "请把会议的精神传达给大家。 Qǐng bǎ huìyì de jīngshen chuándá gěi dàjiā. — Tolong sampaikan inti rapat kepada semua orang."
   },
   {
    "id": "3815",
    "h": "创意",
    "p": "chuàngyì",
-   "m": "ide kreatif"
+   "m": "ide kreatif",
+   "ex": "这个广告很有创意。 Zhège guǎnggào hěn yǒu chuàngyì. — Iklan ini sangat kreatif."
   },
   {
    "id": "3835",
    "h": "答复",
    "p": "dáfù",
-   "m": "menjawab, membalas (resmi)"
+   "m": "menjawab, membalas (resmi)",
+   "ex": "请尽快给我们答复。 Qǐng jǐnkuài gěi wǒmen dáfù. — Mohon segera beri kami jawaban."
   },
   {
    "id": "3884",
    "h": "得知",
    "p": "dézhī",
-   "m": "mengetahui (kabar)"
+   "m": "mengetahui (kabar)",
+   "ex": "得知他生病了，我马上去看他。 Dézhī tā shēngbìng le, wǒ mǎshàng qù kàn tā. — Begitu tahu dia sakit, aku segera menjenguknya."
   },
   {
    "id": "3914",
    "h": "定义",
    "p": "dìngyì",
-   "m": "definisi; mendefinisikan"
+   "m": "definisi; mendefinisikan",
+   "ex": "请给这个词下一个定义。 Qǐng gěi zhège cí xià yí ge dìngyì. — Tolong berikan definisi untuk kata ini."
   },
   {
    "id": "3939",
    "h": "多余",
    "p": "duōyú",
-   "m": "berlebih; tidak perlu"
+   "m": "berlebih; tidak perlu",
+   "ex": "这句话是多余的，可以删掉。 Zhè jù huà shì duōyú de, kěyǐ shāndiào. — Kalimat ini berlebihan, bisa dihapus."
   },
   {
    "id": "3966",
    "h": "反馈",
    "p": "fǎnkuì",
-   "m": "memberi umpan balik"
+   "m": "memberi umpan balik",
+   "ex": "请把你的意见反馈给我们。 Qǐng bǎ nǐ de yìjiàn fǎnkuì gěi wǒmen. — Silakan sampaikan masukanmu kepada kami."
   },
   {
    "id": "3967",
    "h": "反思",
    "p": "fǎnsī",
-   "m": "merenungkan kembali, introspeksi"
+   "m": "merenungkan kembali, introspeksi",
+   "ex": "失败以后要好好反思。 Shībài yǐhòu yào hǎohǎo fǎnsī. — Setelah gagal harus benar-benar introspeksi."
   },
   {
    "id": "4026",
    "h": "感想",
    "p": "gǎnxiǎng",
-   "m": "kesan, pikiran"
+   "m": "kesan, pikiran",
+   "ex": "请谈谈你参观后的感想。 Qǐng tántan nǐ cānguān hòu de gǎnxiǎng. — Silakan ceritakan kesanmu setelah berkunjung."
   },
   {
    "id": "4055",
    "h": "公告",
    "p": "gōnggào",
-   "m": "mengumumkan; pengumuman"
+   "m": "mengumumkan; pengumuman",
+   "ex": "学校在网上发布了公告。 Xuéxiào zài wǎng shang fābùle gōnggào. — Sekolah memuat pengumuman di internet."
   },
   {
    "id": "4060",
    "h": "公认",
    "p": "gōngrèn",
-   "m": "diakui secara umum"
+   "m": "diakui secara umum",
+   "ex": "他是公认的足球天才。 Tā shì gōngrèn de zúqiú tiāncái. — Dia diakui secara umum sebagai jenius sepak bola."
   },
   {
    "id": "4101",
    "h": "规划",
    "p": "guīhuà",
-   "m": "rencana; merencanakan"
+   "m": "rencana; merencanakan",
+   "ex": "城市规划越来越重要。 Chéngshì guīhuà yuè lái yuè zhòngyào. — Perencanaan kota semakin penting."
   },
   {
    "id": "4124",
    "h": "含义",
    "p": "hányì",
-   "m": "makna, arti"
+   "m": "makna, arti",
+   "ex": "这个词有几种含义。 Zhège cí yǒu jǐ zhǒng hányì. — Kata ini punya beberapa makna."
   },
   {
    "id": "4149",
    "h": "衡量",
    "p": "héngliáng",
-   "m": "menimbang, mengukur"
+   "m": "menimbang, mengukur",
+   "ex": "不能只用钱来衡量成功。 Bù néng zhǐ yòng qián lái héngliáng chénggōng. — Kesuksesan tidak bisa diukur hanya dengan uang."
   },
   {
    "id": "4179",
    "h": "幻想",
    "p": "huànxiǎng",
-   "m": "berkhayal; khayalan"
+   "m": "berkhayal; khayalan",
+   "ex": "她常常幻想自己是公主。 Tā chángcháng huànxiǎng zìjǐ shì gōngzhǔ. — Dia sering berkhayal dirinya seorang putri."
   },
   {
    "id": "4186",
    "h": "回顾",
    "p": "huígù",
-   "m": "meninjau kembali, mengenang"
+   "m": "meninjau kembali, mengenang",
+   "ex": "让我们回顾一下这一年的工作。 Ràng wǒmen huígù yíxià zhè yì nián de gōngzuò. — Mari kita tinjau kembali pekerjaan selama setahun ini."
   },
   {
    "id": "4238",
    "h": "假设",
    "p": "jiǎshè",
-   "m": "mengandaikan; hipotesis"
+   "m": "mengandaikan; hipotesis",
+   "ex": "假设你是老师，你会怎么做？ Jiǎshè nǐ shì lǎoshī, nǐ huì zěnme zuò? — Andaikan kamu guru, apa yang akan kamu lakukan?"
   },
   {
    "id": "4253",
    "h": "简介",
    "p": "jiǎnjiè",
-   "m": "memperkenalkan singkat; ringkasan"
+   "m": "memperkenalkan singkat; ringkasan",
+   "ex": "请先看一下产品简介。 Qǐng xiān kàn yíxià chǎnpǐn jiǎnjiè. — Silakan baca dulu deskripsi singkat produk."
   },
   {
    "id": "4259",
    "h": "鉴定",
    "p": "jiàndìng",
-   "m": "menilai, mengesahkan; penilaian"
+   "m": "menilai, mengesahkan; penilaian",
+   "ex": "专家鉴定这幅画是真的。 Zhuānjiā jiàndìng zhè fú huà shì zhēn de. — Ahli menilai lukisan ini asli."
   },
   {
    "id": "4265",
    "h": "讲解",
    "p": "jiǎngjiě",
-   "m": "menjelaskan"
+   "m": "menjelaskan",
+   "ex": "导游给我们讲解了这座寺庙的历史。 Dǎoyóu gěi wǒmen jiǎngjiěle zhè zuò sìmiào de lìshǐ. — Pemandu wisata menjelaskan sejarah kuil ini kepada kami."
   },
   {
    "id": "4275",
    "h": "交谈",
    "p": "jiāotán",
-   "m": "bercakap-cakap"
+   "m": "bercakap-cakap",
+   "ex": "他们在门口小声交谈。 Tāmen zài ménkǒu xiǎoshēng jiāotán. — Mereka bercakap-cakap pelan di depan pintu."
   },
   {
    "id": "4293",
    "h": "解答",
    "p": "jiědá",
-   "m": "menjawab (pertanyaan)"
+   "m": "menjawab (pertanyaan)",
+   "ex": "老师耐心地解答了我的问题。 Lǎoshī nàixīn de jiědále wǒ de wèntí. — Guru dengan sabar menjawab pertanyaanku."
   },
   {
    "id": "4294",
    "h": "解读",
    "p": "jiědú",
-   "m": "menafsirkan"
+   "m": "menafsirkan",
+   "ex": "每个人对这首诗的解读都不同。 Měi ge rén duì zhè shǒu shī de jiědú dōu bùtóng. — Tafsiran setiap orang terhadap puisi ini berbeda."
   },
   {
    "id": "4296",
    "h": "解说",
    "p": "jiěshuō",
-   "m": "menjelaskan; menjadi komentator"
+   "m": "menjelaskan; menjadi komentator",
+   "ex": "他在电视台做足球解说。 Tā zài diànshìtái zuò zúqiú jiěshuō. — Dia menjadi komentator sepak bola di stasiun TV."
   },
   {
    "id": "4323",
    "h": "警告",
    "p": "jǐnggào",
-   "m": "memperingatkan"
+   "m": "memperingatkan",
+   "ex": "医生警告他不要再喝酒了。 Yīshēng jǐnggào tā búyào zài hē jiǔ le. — Dokter memperingatkannya agar tidak minum alkohol lagi."
   },
   {
    "id": "4367",
    "h": "看不起",
    "p": "kànbuqǐ",
-   "m": "meremehkan, memandang rendah"
+   "m": "meremehkan, memandang rendah",
+   "ex": "不要看不起任何人。 Búyào kànbuqǐ rènhé rén. — Jangan meremehkan siapa pun."
   },
   {
    "id": "4368",
    "h": "看待",
    "p": "kàndài",
-   "m": "memandang, menyikapi"
+   "m": "memandang, menyikapi",
+   "ex": "你怎么看待这个问题？ Nǐ zěnme kàndài zhège wèntí? — Bagaimana kamu memandang masalah ini?"
   }
  ]
 }

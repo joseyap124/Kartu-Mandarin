@@ -2,211 +2,245 @@
  "id": "hsk6-16",
  "title": "HSK 6 · Bab 16: Sekolah & Bahasa (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4543",
    "h": "难点",
    "p": "nándiǎn",
-   "m": "bagian sulit"
+   "m": "bagian sulit",
+   "ex": "这是这一课的难点。 Zhè shì zhè yí kè de nándiǎn. — Ini adalah bagian sulit dari pelajaran ini."
   },
   {
    "id": "4558",
    "h": "念书",
    "p": "niànshū",
-   "m": "bersekolah, belajar"
+   "m": "bersekolah, belajar",
+   "ex": "他还在念书，没有工作。 Tā hái zài niànshū, méiyǒu gōngzuò. — Dia masih bersekolah, belum bekerja."
   },
   {
    "id": "4622",
    "h": "启示",
    "p": "qǐshì",
-   "m": "memberi pencerahan; pelajaran, hikmah"
+   "m": "memberi pencerahan; pelajaran, hikmah",
+   "ex": "这次失败给了我们一个重要的启示。 Zhè cì shībài gěile wǒmen yí ge zhòngyào de qǐshì. — Kegagalan ini memberi kami pelajaran penting."
   },
   {
    "id": "4720",
    "h": "入门",
    "p": "rùmén",
-   "m": "mulai menguasai dasar; pengantar dasar"
+   "m": "mulai menguasai dasar; pengantar dasar",
+   "ex": "这本书适合入门的学生。 Zhè běn shū shìhé rùmén de xuésheng. — Buku ini cocok untuk pelajar tingkat pemula."
   },
   {
    "id": "4727",
    "h": "散文",
    "p": "sǎnwén",
-   "m": "prosa, esai"
+   "m": "prosa, esai",
+   "ex": "我喜欢读他写的散文。 Wǒ xǐhuan dú tā xiě de sǎnwén. — Aku suka membaca esai yang ditulisnya."
   },
   {
    "id": "4771",
    "h": "声调",
    "p": "shēngdiào",
-   "m": "nada (tone) bahasa"
+   "m": "nada (tone) bahasa",
+   "ex": "汉语有四个声调。 Hànyǔ yǒu sì ge shēngdiào. — Bahasa Mandarin punya empat nada."
   },
   {
    "id": "4774",
    "h": "升学",
    "p": "shēngxué",
-   "m": "naik ke jenjang sekolah lebih tinggi"
+   "m": "naik ke jenjang sekolah lebih tinggi",
+   "ex": "升学压力让学生很累。 Shēngxué yālì ràng xuésheng hěn lèi. — Tekanan untuk naik ke jenjang berikutnya membuat murid lelah."
   },
   {
    "id": "4776",
    "h": "诗词",
    "p": "shīcí",
-   "m": "puisi klasik"
+   "m": "puisi klasik",
+   "ex": "他能背很多唐宋诗词。 Tā néng bèi hěn duō Táng-Sòng shīcí. — Dia hafal banyak puisi klasik dinasti Tang dan Song."
   },
   {
    "id": "4778",
    "h": "师父",
    "p": "shīfu",
-   "m": "guru (keterampilan), suhu"
+   "m": "guru (keterampilan), suhu",
+   "ex": "师父教了我很多功夫。 Shīfu jiāole wǒ hěn duō gōngfu. — Guru mengajariku banyak jurus kungfu."
   },
   {
    "id": "4779",
    "h": "诗歌",
    "p": "shīgē",
-   "m": "puisi"
+   "m": "puisi",
+   "ex": "她喜欢写诗歌。 Tā xǐhuan xiě shīgē. — Dia suka menulis puisi."
   },
   {
    "id": "4798",
    "h": "示范",
    "p": "shìfàn",
-   "m": "memberi contoh, memperagakan"
+   "m": "memberi contoh, memperagakan",
+   "ex": "老师先给大家示范一遍。 Lǎoshī xiān gěi dàjiā shìfàn yí biàn. — Guru memperagakan sekali dulu untuk semua."
   },
   {
    "id": "4820",
    "h": "书籍",
    "p": "shūjí",
-   "m": "buku-buku"
+   "m": "buku-buku",
+   "ex": "图书馆里有大量的书籍。 Túshūguǎn li yǒu dàliàng de shūjí. — Di perpustakaan ada banyak sekali buku."
   },
   {
    "id": "4821",
    "h": "书面",
    "p": "shūmiàn",
-   "m": "tertulis"
+   "m": "tertulis",
+   "ex": "请用书面形式提出申请。 Qǐng yòng shūmiàn xíngshì tíchū shēnqǐng. — Silakan ajukan permohonan secara tertulis."
   },
   {
    "id": "4823",
    "h": "书写",
    "p": "shūxiě",
-   "m": "menulis"
+   "m": "menulis",
+   "ex": "请用中文书写你的名字。 Qǐng yòng Zhōngwén shūxiě nǐ de míngzi. — Silakan tulis namamu dalam bahasa Mandarin."
   },
   {
    "id": "4929",
    "h": "图表",
    "p": "túbiǎo",
-   "m": "diagram, grafik"
+   "m": "diagram, grafik",
+   "ex": "请用图表说明数据的变化。 Qǐng yòng túbiǎo shuōmíng shùjù de biànhuà. — Silakan jelaskan perubahan data dengan grafik."
   },
   {
    "id": "4930",
    "h": "徒弟",
    "p": "túdì",
-   "m": "murid (magang)"
+   "m": "murid (magang)",
+   "ex": "师父有三个徒弟。 Shīfu yǒu sān ge túdì. — Sang guru punya tiga murid."
   },
   {
    "id": "4987",
    "h": "文具",
    "p": "wénjù",
-   "m": "alat tulis"
+   "m": "alat tulis",
+   "ex": "开学前我买了很多文具。 Kāixué qián wǒ mǎile hěn duō wénjù. — Sebelum masuk sekolah aku membeli banyak alat tulis."
   },
   {
    "id": "4988",
    "h": "文科",
    "p": "wénkē",
-   "m": "jurusan IPS, humaniora"
+   "m": "jurusan IPS, humaniora",
+   "ex": "她高中选了文科。 Tā gāozhōng xuǎnle wénkē. — Waktu SMA dia memilih jurusan IPS."
   },
   {
    "id": "4992",
    "h": "文献",
    "p": "wénxiàn",
-   "m": "literatur, dokumen"
+   "m": "literatur, dokumen",
+   "ex": "写论文要阅读大量文献。 Xiě lùnwén yào yuèdú dàliàng wénxiàn. — Menulis skripsi perlu membaca banyak literatur."
   },
   {
    "id": "4993",
    "h": "文艺",
    "p": "wényì",
-   "m": "sastra dan seni"
+   "m": "sastra dan seni",
+   "ex": "学校举办了一场文艺晚会。 Xuéxiào jǔbànle yì cháng wényì wǎnhuì. — Sekolah mengadakan malam pentas seni."
   },
   {
    "id": "5002",
    "h": "吸取",
    "p": "xīqǔ",
-   "m": "menyerap, mengambil (pelajaran)"
+   "m": "menyerap, mengambil (pelajaran)",
+   "ex": "我们要从失败中吸取教训。 Wǒmen yào cóng shībài zhōng xīqǔ jiàoxun. — Kita harus mengambil pelajaran dari kegagalan."
   },
   {
    "id": "5081",
    "h": "修订",
    "p": "xiūdìng",
-   "m": "merevisi"
+   "m": "merevisi",
+   "ex": "这本词典修订过三次。 Zhè běn cídiǎn xiūdìngguo sān cì. — Kamus ini sudah direvisi tiga kali."
   },
   {
    "id": "5088",
    "h": "选修",
    "p": "xuǎnxiū",
-   "m": "mengambil mata kuliah pilihan"
+   "m": "mengambil mata kuliah pilihan",
+   "ex": "这学期我选修了中国历史。 Zhè xuéqī wǒ xuǎnxiūle Zhōngguó lìshǐ. — Semester ini aku mengambil mata kuliah pilihan sejarah Tiongkok."
   },
   {
    "id": "5089",
    "h": "学会",
    "p": "xuéhuì",
-   "m": "perhimpunan ilmiah"
+   "m": "perhimpunan ilmiah",
+   "ex": "他是全国数学学会的会员。 Tā shì quánguó shùxué xuéhuì de huìyuán. — Dia anggota perhimpunan matematika nasional."
   },
   {
    "id": "5090",
    "h": "学位",
    "p": "xuéwèi",
-   "m": "gelar akademik"
+   "m": "gelar akademik",
+   "ex": "她在国外获得了博士学位。 Tā zài guówài huòdéle bóshì xuéwèi. — Dia meraih gelar doktor di luar negeri."
   },
   {
    "id": "5091",
    "h": "学问",
    "p": "xuéwen",
-   "m": "ilmu pengetahuan"
+   "m": "ilmu pengetahuan",
+   "ex": "这位老教授很有学问。 Zhè wèi lǎo jiàoshòu hěn yǒu xuéwen. — Profesor tua ini sangat berilmu."
   },
   {
    "id": "5092",
    "h": "学员",
    "p": "xuéyuán",
-   "m": "peserta kursus"
+   "m": "peserta kursus",
+   "ex": "这个班有二十名学员。 Zhège bān yǒu èrshí míng xuéyuán. — Kelas ini punya dua puluh peserta."
   },
   {
    "id": "5175",
    "h": "音节",
    "p": "yīnjié",
-   "m": "suku kata"
+   "m": "suku kata",
+   "ex": "汉语一个字就是一个音节。 Hànyǔ yí ge zì jiù shì yí ge yīnjié. — Dalam bahasa Mandarin satu aksara adalah satu suku kata."
   },
   {
    "id": "5194",
    "h": "用功",
    "p": "yònggōng",
-   "m": "rajin (belajar)"
+   "m": "rajin (belajar)",
+   "ex": "她学习很用功。 Tā xuéxí hěn yònggōng. — Dia belajar dengan sangat rajin."
   },
   {
    "id": "5271",
    "h": "招生",
    "p": "zhāoshēng",
-   "m": "menerima murid baru"
+   "m": "menerima murid baru",
+   "ex": "这所大学今年招生三千人。 Zhè suǒ dàxué jīnnián zhāoshēng sānqiān rén. — Universitas ini tahun ini menerima tiga ribu mahasiswa baru."
   },
   {
    "id": "5273",
    "h": "招收",
    "p": "zhāoshōu",
-   "m": "menerima (murid, pegawai)"
+   "m": "menerima (murid, pegawai)",
+   "ex": "这家工厂正在招收工人。 Zhè jiā gōngchǎng zhèngzài zhāoshōu gōngrén. — Pabrik ini sedang menerima pekerja."
   },
   {
    "id": "5357",
    "h": "著作",
    "p": "zhùzuò",
-   "m": "karya tulis"
+   "m": "karya tulis",
+   "ex": "这位教授出版了很多著作。 Zhè wèi jiàoshòu chūbǎnle hěn duō zhùzuò. — Profesor ini telah menerbitkan banyak karya tulis."
   },
   {
    "id": "5359",
    "h": "专科",
    "p": "zhuānkē",
-   "m": "program diploma; spesialisasi"
+   "m": "program diploma; spesialisasi",
+   "ex": "他是专科毕业的。 Tā shì zhuānkē bìyè de. — Dia lulusan program diploma."
   },
   {
    "id": "5361",
    "h": "专题",
    "p": "zhuāntí",
-   "m": "topik khusus"
+   "m": "topik khusus",
+   "ex": "电视台做了一期环保专题节目。 Diànshìtái zuòle yì qī huánbǎo zhuāntí jiémù. — Stasiun TV membuat satu episode acara khusus tentang lingkungan."
   }
  ]
 }

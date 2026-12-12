@@ -2,205 +2,238 @@
  "id": "hsk6-27",
  "title": "HSK 6 · Bab 27: Hobi, Olahraga & Seni (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4565",
    "h": "偶像",
    "p": "ǒuxiàng",
-   "m": "idola"
+   "m": "idola",
+   "ex": "他是很多年轻人的偶像。 Tā shì hěn duō niánqīngrén de ǒuxiàng. — Dia adalah idola banyak anak muda."
   },
   {
    "id": "4568",
    "h": "排练",
    "p": "páiliàn",
-   "m": "berlatih (pertunjukan), gladi"
+   "m": "berlatih (pertunjukan), gladi",
+   "ex": "演员们正在排练新节目。 Yǎnyuánmen zhèngzài páiliàn xīn jiémù. — Para pemain sedang berlatih pertunjukan baru."
   },
   {
    "id": "4569",
    "h": "排名",
    "p": "páimíng",
-   "m": "memeringkat; peringkat"
+   "m": "memeringkat; peringkat",
+   "ex": "这所大学的排名很高。 Zhè suǒ dàxué de páimíng hěn gāo. — Peringkat universitas ini sangat tinggi."
   },
   {
    "id": "4617",
    "h": "棋子",
    "p": "qízǐ",
-   "m": "bidak catur"
+   "m": "bidak catur",
+   "ex": "他把棋子放回了盒子里。 Tā bǎ qízǐ fànghuíle hézi li. — Dia mengembalikan bidak catur ke dalam kotak."
   },
   {
    "id": "4665",
    "h": "情节",
    "p": "qíngjié",
-   "m": "alur cerita"
+   "m": "alur cerita",
+   "ex": "这部电影的情节很感人。 Zhè bù diànyǐng de qíngjié hěn gǎnrén. — Alur cerita film ini sangat mengharukan."
   },
   {
    "id": "4675",
    "h": "曲",
    "p": "qǔ",
-   "m": "lagu, melodi"
+   "m": "lagu, melodi",
+   "ex": "她唱了一曲民歌。 Tā chàngle yì qǔ míngē. — Dia menyanyikan sebuah lagu rakyat."
   },
   {
    "id": "4725",
    "h": "赛事",
    "p": "sàishì",
-   "m": "pertandingan (acara olahraga)"
+   "m": "pertandingan (acara olahraga)",
+   "ex": "这是今年最大的体育赛事。 Zhè shì jīnnián zuì dà de tǐyù sàishì. — Ini adalah ajang olahraga terbesar tahun ini."
   },
   {
    "id": "4752",
    "h": "上台",
    "p": "shàngtái",
-   "m": "naik panggung; berkuasa"
+   "m": "naik panggung; berkuasa",
+   "ex": "轮到我上台表演了。 Lúndào wǒ shàngtái biǎoyǎn le. — Giliranku naik panggung untuk tampil."
   },
   {
    "id": "4808",
    "h": "收藏",
    "p": "shōucáng",
-   "m": "mengoleksi"
+   "m": "mengoleksi",
+   "ex": "爷爷喜欢收藏古钱。 Yéye xǐhuan shōucáng gǔ qián. — Kakek suka mengoleksi uang kuno."
   },
   {
    "id": "4819",
    "h": "书画",
    "p": "shūhuà",
-   "m": "kaligrafi dan lukisan"
+   "m": "kaligrafi dan lukisan",
+   "ex": "博物馆正在举办书画展。 Bówùguǎn zhèngzài jǔbàn shūhuà zhǎn. — Museum sedang mengadakan pameran kaligrafi dan lukisan."
   },
   {
    "id": "4858",
    "h": "台球",
    "p": "táiqiú",
-   "m": "biliar"
+   "m": "biliar",
+   "ex": "周末我们去打台球吧。 Zhōumò wǒmen qù dǎ táiqiú ba. — Akhir pekan kita main biliar yuk."
   },
   {
    "id": "4881",
    "h": "题材",
    "p": "tícái",
-   "m": "tema, bahan cerita"
+   "m": "tema, bahan cerita",
+   "ex": "这部小说的题材很新颖。 Zhè bù xiǎoshuō de tícái hěn xīnyǐng. — Tema novel ini sangat segar."
   },
   {
    "id": "4884",
    "h": "体操",
    "p": "tǐcāo",
-   "m": "senam"
+   "m": "senam",
+   "ex": "她从小练习体操。 Tā cóngxiǎo liànxí tǐcāo. — Dia berlatih senam sejak kecil."
   },
   {
    "id": "4896",
    "h": "田径",
    "p": "tiánjìng",
-   "m": "atletik"
+   "m": "atletik",
+   "ex": "他是学校田径队的队员。 Tā shì xuéxiào tiánjìngduì de duìyuán. — Dia anggota tim atletik sekolah."
   },
   {
    "id": "4898",
    "h": "跳水",
    "p": "tiàoshuǐ",
-   "m": "loncat indah (ke air)"
+   "m": "loncat indah (ke air)",
+   "ex": "中国的跳水运动员很厉害。 Zhōngguó de tiàoshuǐ yùndòngyuán hěn lìhai. — Atlet loncat indah Tiongkok sangat hebat."
   },
   {
    "id": "4912",
    "h": "童话",
    "p": "tónghuà",
-   "m": "dongeng"
+   "m": "dongeng",
+   "ex": "妈妈每天晚上给我讲童话。 Māma měi tiān wǎnshang gěi wǒ jiǎng tónghuà. — Setiap malam ibu menceritakan dongeng untukku."
   },
   {
    "id": "4914",
    "h": "铜牌",
    "p": "tóngpái",
-   "m": "medali perunggu"
+   "m": "medali perunggu",
+   "ex": "她在比赛中获得了铜牌。 Tā zài bǐsài zhōng huòdéle tóngpái. — Dia meraih medali perunggu dalam pertandingan."
   },
   {
    "id": "4928",
    "h": "图案",
    "p": "tú’àn",
-   "m": "pola, motif"
+   "m": "pola, motif",
+   "ex": "这块布的图案很漂亮。 Zhè kuài bù de tú'àn hěn piàoliang. — Motif kain ini sangat indah."
   },
   {
    "id": "4971",
    "h": "围棋",
    "p": "wéiqí",
-   "m": "go (permainan papan, weiqi)"
+   "m": "go (permainan papan, weiqi)",
+   "ex": "爷爷每天下午都下围棋。 Yéye měi tiān xiàwǔ dōu xià wéiqí. — Setiap sore kakek bermain go."
   },
   {
    "id": "5005",
    "h": "喜剧",
    "p": "xǐjù",
-   "m": "komedi"
+   "m": "komedi",
+   "ex": "我喜欢看喜剧电影。 Wǒ xǐhuan kàn xǐjù diànyǐng. — Aku suka menonton film komedi."
   },
   {
    "id": "5011",
    "h": "戏曲",
    "p": "xìqǔ",
-   "m": "opera tradisional Tiongkok"
+   "m": "opera tradisional Tiongkok",
+   "ex": "奶奶喜欢听戏曲。 Nǎinai xǐhuan tīng xìqǔ. — Nenek suka mendengarkan opera tradisional."
   },
   {
    "id": "5016",
    "h": "夏令营",
    "p": "xiàlìngyíng",
-   "m": "perkemahan musim panas"
+   "m": "perkemahan musim panas",
+   "ex": "暑假他参加了一个夏令营。 Shǔjià tā cānjiāle yí ge xiàlìngyíng. — Saat libur musim panas dia ikut perkemahan musim panas."
   },
   {
    "id": "5042",
    "h": "象棋",
    "p": "xiàngqí",
-   "m": "catur Tiongkok"
+   "m": "catur Tiongkok",
+   "ex": "爸爸教我下象棋。 Bàba jiāo wǒ xià xiàngqí. — Ayah mengajariku bermain catur Tiongkok."
   },
   {
    "id": "5043",
    "h": "相声",
    "p": "xiàngsheng",
-   "m": "lawak (komedi dialog)"
+   "m": "lawak (komedi dialog)",
+   "ex": "这段相声太好笑了。 Zhè duàn xiàngsheng tài hǎoxiào le. — Lawakan ini lucu sekali."
   },
   {
    "id": "5100",
    "h": "亚军",
    "p": "yàjūn",
-   "m": "juara kedua"
+   "m": "juara kedua",
+   "ex": "我们队得了亚军。 Wǒmen duì déle yàjūn. — Tim kami meraih juara kedua."
   },
   {
    "id": "5117",
    "h": "演奏",
    "p": "yǎnzòu",
-   "m": "memainkan (alat musik)"
+   "m": "memainkan (alat musik)",
+   "ex": "他在晚会上演奏了一首钢琴曲。 Tā zài wǎnhuì shang yǎnzòule yì shǒu gāngqínqǔ. — Dia memainkan sebuah lagu piano di pesta malam itu."
   },
   {
    "id": "5168",
    "h": "艺人",
    "p": "yìrén",
-   "m": "artis, seniman"
+   "m": "artis, seniman",
+   "ex": "这位艺人在网上很有名。 Zhè wèi yìrén zài wǎng shang hěn yǒumíng. — Artis ini sangat terkenal di internet."
   },
   {
    "id": "5177",
    "h": "银牌",
    "p": "yínpái",
-   "m": "medali perak"
+   "m": "medali perak",
+   "ex": "他在游泳比赛中获得了银牌。 Tā zài yóuyǒng bǐsài zhōng huòdéle yínpái. — Dia meraih medali perak dalam lomba renang."
   },
   {
    "id": "5230",
    "h": "乐器",
    "p": "yuèqì",
-   "m": "alat musik"
+   "m": "alat musik",
+   "ex": "你会演奏什么乐器？ Nǐ huì yǎnzòu shénme yuèqì? — Kamu bisa memainkan alat musik apa?"
   },
   {
    "id": "5232",
    "h": "乐曲",
    "p": "yuèqǔ",
-   "m": "komposisi musik"
+   "m": "komposisi musik",
+   "ex": "这首乐曲非常优美。 Zhè shǒu yuèqǔ fēicháng yōuměi. — Komposisi musik ini sangat indah."
   },
   {
    "id": "5331",
    "h": "中奖",
    "p": "zhòngjiǎng",
-   "m": "menang undian"
+   "m": "menang undian",
+   "ex": "她买彩票中奖了。 Tā mǎi cǎipiào zhòngjiǎng le. — Dia membeli lotre dan menang."
   },
   {
    "id": "5348",
    "h": "主角",
    "p": "zhǔjué",
-   "m": "tokoh utama"
+   "m": "tokoh utama",
+   "ex": "这部电影的主角是一个小女孩。 Zhè bù diànyǐng de zhǔjué shì yí ge xiǎo nǚhái. — Tokoh utama film ini adalah seorang gadis kecil."
   },
   {
    "id": "5350",
    "h": "主演",
    "p": "zhǔyǎn",
-   "m": "membintangi; pemeran utama"
+   "m": "membintangi; pemeran utama",
+   "ex": "这部电影由他主演。 Zhè bù diànyǐng yóu tā zhǔyǎn. — Film ini dibintangi olehnya."
   }
  ]
 }

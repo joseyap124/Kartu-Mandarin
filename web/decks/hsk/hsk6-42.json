@@ -2,277 +2,322 @@
  "id": "hsk6-42",
  "title": "HSK 6 · Bab 42: Kata Sifat & Keadaan (1/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3639",
    "h": "被动",
    "p": "bèidòng",
-   "m": "pasif"
+   "m": "pasif",
+   "ex": "我们不能总是这么被动。 Wǒmen bù néng zǒngshì zhème bèidòng. — Kita tidak bisa terus pasif seperti ini."
   },
   {
    "id": "3658",
    "h": "便捷",
    "p": "biànjié",
-   "m": "praktis, mudah"
+   "m": "praktis, mudah",
+   "ex": "网上购物非常便捷。 Wǎng shang gòuwù fēicháng biànjié. — Belanja online sangat praktis."
   },
   {
    "id": "3665",
    "h": "薄弱",
    "p": "bóruò",
-   "m": "lemah, rapuh"
+   "m": "lemah, rapuh",
+   "ex": "我的数学基础比较薄弱。 Wǒ de shùxué jīchǔ bǐjiào bóruò. — Dasar matematikaku agak lemah."
   },
   {
    "id": "3726",
    "h": "常规",
    "p": "chángguī",
-   "m": "kebiasaan; konvensional"
+   "m": "kebiasaan; konvensional",
+   "ex": "这是常规检查，不用担心。 Zhè shì chángguī jiǎnchá, búyòng dānxīn. — Ini pemeriksaan rutin, tidak perlu khawatir."
   },
   {
    "id": "3750",
    "h": "沉重",
    "p": "chénzhòng",
-   "m": "berat (beban); muram"
+   "m": "berat (beban); muram",
+   "ex": "他的心情很沉重。 Tā de xīnqíng hěn chénzhòng. — Hatinya terasa sangat berat."
   },
   {
    "id": "3769",
    "h": "持久",
    "p": "chíjiǔ",
-   "m": "tahan lama, langgeng"
+   "m": "tahan lama, langgeng",
+   "ex": "这种香味很持久。 Zhè zhǒng xiāngwèi hěn chíjiǔ. — Wangi ini sangat tahan lama."
   },
   {
    "id": "3775",
    "h": "充实",
    "p": "chōngshí",
-   "m": "padat, berisi; memperkaya"
+   "m": "padat, berisi; memperkaya",
+   "ex": "他的大学生活过得很充实。 Tā de dàxué shēnghuó guò de hěn chōngshí. — Kehidupan kuliahnya sangat padat dan berisi."
   },
   {
    "id": "3781",
    "h": "抽象",
    "p": "chōuxiàng",
-   "m": "abstrak"
+   "m": "abstrak",
+   "ex": "这幅画太抽象了，我看不懂。 Zhè fú huà tài chōuxiàng le, wǒ kàn bu dǒng. — Lukisan ini terlalu abstrak, aku tidak mengerti."
   },
   {
    "id": "3784",
    "h": "初步",
    "p": "chūbù",
-   "m": "awal, pendahuluan"
+   "m": "awal, pendahuluan",
+   "ex": "我们初步决定下周出发。 Wǒmen chūbù juédìng xià zhōu chūfā. — Kami untuk sementara memutuskan berangkat minggu depan."
   },
   {
    "id": "3786",
    "h": "初等",
    "p": "chūděng",
-   "m": "dasar, tingkat awal"
+   "m": "dasar, tingkat awal",
+   "ex": "这是初等数学的内容。 Zhè shì chūděng shùxué de nèiróng. — Ini adalah materi matematika dasar."
   },
   {
    "id": "3789",
    "h": "出名",
    "p": "chūmíng",
-   "m": "terkenal"
+   "m": "terkenal",
+   "ex": "这个小镇因为美食出名了。 Zhège xiǎo zhèn yīnwèi měishí chūmíng le. — Kota kecil ini terkenal karena makanannya."
   },
   {
    "id": "3817",
    "h": "纯",
    "p": "chún",
-   "m": "murni; semata-mata"
+   "m": "murni; semata-mata",
+   "ex": "这是纯牛奶，没有加糖。 Zhè shì chún niúnǎi, méiyǒu jiā táng. — Ini susu murni, tanpa tambahan gula."
   },
   {
    "id": "3822",
    "h": "匆匆",
    "p": "cōngcōng",
-   "m": "tergesa-gesa"
+   "m": "tergesa-gesa",
+   "ex": "他匆匆吃了几口饭就走了。 Tā cōngcōng chīle jǐ kǒu fàn jiù zǒu le. — Dia tergesa-gesa makan beberapa suap lalu pergi."
   },
   {
    "id": "3823",
    "h": "匆忙",
    "p": "cōngmáng",
-   "m": "terburu-buru"
+   "m": "terburu-buru",
+   "ex": "他匆忙地跑出了门。 Tā cōngmáng de pǎochūle mén. — Dia terburu-buru lari keluar pintu."
   },
   {
    "id": "3828",
    "h": "脆弱",
    "p": "cuìruò",
-   "m": "rapuh"
+   "m": "rapuh",
+   "ex": "她的心很脆弱。 Tā de xīn hěn cuìruò. — Hatinya sangat rapuh."
   },
   {
    "id": "3834",
    "h": "搭配",
    "p": "dāpèi",
-   "m": "memadupadankan; serasi"
+   "m": "memadupadankan; serasi",
+   "ex": "这件衬衫和裤子搭配得很好。 Zhè jiàn chènshān hé kùzi dāpèi de hěn hǎo. — Kemeja dan celana ini serasi."
   },
   {
    "id": "3854",
    "h": "大致",
    "p": "dàzhì",
-   "m": "kira-kira, garis besar"
+   "m": "kira-kira, garis besar",
+   "ex": "我大致了解了情况。 Wǒ dàzhì liǎojiěle qíngkuàng. — Aku kurang lebih sudah memahami situasinya."
   },
   {
    "id": "3862",
    "h": "单调",
    "p": "dāndiào",
-   "m": "monoton"
+   "m": "monoton",
+   "ex": "这份工作有点儿单调。 Zhè fèn gōngzuò yǒudiǎnr dāndiào. — Pekerjaan ini agak monoton."
   },
   {
    "id": "3891",
    "h": "地道",
    "p": "dìdao",
-   "m": "asli, otentik"
+   "m": "asli, otentik",
+   "ex": "这家饭馆的川菜很地道。 Zhè jiā fànguǎn de chuāncài hěn dìdao. — Masakan Sichuan di rumah makan ini sangat otentik."
   },
   {
    "id": "3899",
    "h": "典型",
    "p": "diǎnxíng",
-   "m": "contoh khas; tipikal"
+   "m": "contoh khas; tipikal",
+   "ex": "这是一个典型的例子。 Zhè shì yí ge diǎnxíng de lìzi. — Ini adalah contoh yang khas."
   },
   {
    "id": "3920",
    "h": "动态",
    "p": "dòngtài",
-   "m": "perkembangan terbaru; dinamis"
+   "m": "perkembangan terbaru; dinamis",
+   "ex": "我经常看朋友的动态。 Wǒ jīngcháng kàn péngyou de dòngtài. — Aku sering melihat kabar terbaru teman-teman."
   },
   {
    "id": "3929",
    "h": "对称",
    "p": "duìchèn",
-   "m": "simetris"
+   "m": "simetris",
+   "ex": "这座建筑的设计很对称。 Zhè zuò jiànzhù de shèjì hěn duìchèn. — Desain bangunan ini sangat simetris."
   },
   {
    "id": "3933",
    "h": "对应",
    "p": "duìyìng",
-   "m": "sesuai, berpadanan"
+   "m": "sesuai, berpadanan",
+   "ex": "每个汉字都有对应的拼音。 Měi ge Hànzì dōu yǒu duìyìng de pīnyīn. — Setiap hanzi punya pinyin yang sesuai."
   },
   {
    "id": "3940",
    "h": "多元",
    "p": "duōyuán",
-   "m": "beragam"
+   "m": "beragam",
+   "ex": "这是一个多元的社会。 Zhè shì yí ge duōyuán de shèhuì. — Ini adalah masyarakat yang beragam."
   },
   {
    "id": "3945",
    "h": "恶劣",
    "p": "èliè",
-   "m": "buruk sekali, keji"
+   "m": "buruk sekali, keji",
+   "ex": "这里的天气很恶劣。 Zhèli de tiānqì hěn èliè. — Cuaca di sini sangat buruk."
   },
   {
    "id": "3963",
    "h": "繁忙",
    "p": "fánmáng",
-   "m": "sibuk"
+   "m": "sibuk",
+   "ex": "年底工作很繁忙。 Niándǐ gōngzuò hěn fánmáng. — Akhir tahun pekerjaan sangat sibuk."
   },
   {
    "id": "3987",
    "h": "分散",
    "p": "fēnsàn",
-   "m": "tersebar; menyebarkan"
+   "m": "tersebar; menyebarkan",
+   "ex": "上课时注意力不要分散。 Shàng kè shí zhùyìlì búyào fēnsàn. — Saat pelajaran perhatian jangan terpecah."
   },
   {
    "id": "4010",
    "h": "负面",
    "p": "fùmiàn",
-   "m": "negatif"
+   "m": "negatif",
+   "ex": "不要总想负面的事情。 Búyào zǒng xiǎng fùmiàn de shìqing. — Jangan selalu memikirkan hal-hal negatif."
   },
   {
    "id": "4031",
    "h": "高超",
    "p": "gāochāo",
-   "m": "luar biasa, mahir"
+   "m": "luar biasa, mahir",
+   "ex": "他的厨艺很高超。 Tā de chúyì hěn gāochāo. — Keterampilan memasaknya luar biasa."
   },
   {
    "id": "4050",
    "h": "公",
    "p": "gōng",
-   "m": "umum, publik; jantan"
+   "m": "umum, publik; jantan",
+   "ex": "院子里有一只大公鸡。 Yuànzi li yǒu yì zhī dà gōngjī. — Di halaman ada seekor ayam jantan besar."
   },
   {
    "id": "4069",
    "h": "巩固",
    "p": "gǒnggù",
-   "m": "kokoh; memperkuat"
+   "m": "kokoh; memperkuat",
+   "ex": "学过的知识要经常复习巩固。 Xuéguo de zhīshi yào jīngcháng fùxí gǒnggù. — Pengetahuan yang sudah dipelajari harus sering diulang untuk memperkuatnya."
   },
   {
    "id": "4075",
    "h": "古典",
    "p": "gǔdiǎn",
-   "m": "klasik"
+   "m": "klasik",
+   "ex": "我喜欢听古典音乐。 Wǒ xǐhuan tīng gǔdiǎn yīnyuè. — Aku suka mendengarkan musik klasik."
   },
   {
    "id": "4098",
    "h": "广阔",
    "p": "guǎngkuò",
-   "m": "luas"
+   "m": "luas",
+   "ex": "草原非常广阔。 Cǎoyuán fēicháng guǎngkuò. — Padang rumput sangat luas."
   },
   {
    "id": "4100",
    "h": "规范",
    "p": "guīfàn",
-   "m": "standar, norma; standar; menstandarkan"
+   "m": "standar, norma; standar; menstandarkan",
+   "ex": "请用规范的汉字书写。 Qǐng yòng guīfàn de Hànzì shūxiě. — Silakan tulis dengan hanzi standar."
   },
   {
    "id": "4106",
    "h": "贵重",
    "p": "guìzhòng",
-   "m": "berharga"
+   "m": "berharga",
+   "ex": "请不要把贵重物品放在车里。 Qǐng búyào bǎ guìzhòng wùpǐn fàng zài chē li. — Tolong jangan tinggalkan barang berharga di dalam mobil."
   },
   {
    "id": "4125",
    "h": "罕见",
    "p": "hǎnjiàn",
-   "m": "langka, jarang terlihat"
+   "m": "langka, jarang terlihat",
+   "ex": "这种鸟非常罕见。 Zhè zhǒng niǎo fēicháng hǎnjiàn. — Burung jenis ini sangat langka."
   },
   {
    "id": "4141",
    "h": "和谐",
    "p": "héxié",
-   "m": "harmonis"
+   "m": "harmonis",
+   "ex": "他们一家人相处得很和谐。 Tāmen yì jiā rén xiāngchǔ de hěn héxié. — Keluarga mereka hidup dengan sangat harmonis."
   },
   {
    "id": "4144",
    "h": "黑暗",
    "p": "hēi’àn",
-   "m": "gelap"
+   "m": "gelap",
+   "ex": "房间里一片黑暗。 Fángjiān li yí piàn hēi’àn. — Di dalam kamar gelap gulita."
   },
   {
    "id": "4148",
    "h": "横",
    "p": "héng",
-   "m": "mendatar, horizontal; melintang"
+   "m": "mendatar, horizontal; melintang",
+   "ex": "古代的书是竖着写的，不是横着写的。 Gǔdài de shū shì shùzhe xiě de, bú shì héngzhe xiě de. — Buku zaman kuno ditulis secara vertikal, bukan horizontal."
   },
   {
    "id": "4150",
    "h": "宏大",
    "p": "hóngdà",
-   "m": "megah, besar"
+   "m": "megah, besar",
+   "ex": "这是一个宏大的计划。 Zhè shì yí ge hóngdà de jìhuà. — Ini adalah rencana yang megah."
   },
   {
    "id": "4196",
    "h": "混乱",
    "p": "hùnluàn",
-   "m": "kacau"
+   "m": "kacau",
+   "ex": "事故现场一片混乱。 Shìgù xiànchǎng yí piàn hùnluàn. — Lokasi kecelakaan sangat kacau."
   },
   {
    "id": "4216",
    "h": "极端",
    "p": "jíduān",
-   "m": "ekstrem; sangat"
+   "m": "ekstrem; sangat",
+   "ex": "这种想法太极端了。 Zhè zhǒng xiǎngfǎ tài jíduān le. — Pemikiran seperti ini terlalu ekstrem."
   },
   {
    "id": "4240",
    "h": "尖",
    "p": "jiān",
-   "m": "runcing, tajam; ujung"
+   "m": "runcing, tajam; ujung",
+   "ex": "这把刀很尖，小心点儿。 Zhè bǎ dāo hěn jiān, xiǎoxīn diǎnr. — Pisau ini sangat runcing, hati-hati."
   },
   {
    "id": "4245",
    "h": "坚固",
    "p": "jiāngù",
-   "m": "kokoh"
+   "m": "kokoh",
+   "ex": "这座桥非常坚固。 Zhè zuò qiáo fēicháng jiāngù. — Jembatan ini sangat kokoh."
   },
   {
    "id": "4247",
    "h": "艰难",
    "p": "jiānnán",
-   "m": "sulit, berat"
+   "m": "sulit, berat",
+   "ex": "那是一段艰难的日子。 Nà shì yí duàn jiānnán de rìzi. — Itu adalah masa-masa yang sulit."
   }
  ]
 }

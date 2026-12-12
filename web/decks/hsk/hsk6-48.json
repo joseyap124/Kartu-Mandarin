@@ -2,211 +2,245 @@
  "id": "hsk6-48",
  "title": "HSK 6 · Bab 48: Kata Tugas (2/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4156",
    "h": "后者",
    "p": "hòuzhě",
-   "m": "yang terakhir (disebut)"
+   "m": "yang terakhir (disebut)",
+   "ex": "苹果和香蕉，我更喜欢后者。 Píngguǒ hé xiāngjiāo, wǒ gèng xǐhuan hòuzhě. — Apel dan pisang, aku lebih suka yang terakhir."
   },
   {
    "id": "4215",
    "h": "即便",
    "p": "jíbiàn",
-   "m": "sekalipun, walaupun"
+   "m": "sekalipun, walaupun",
+   "ex": "即便明天下雨，比赛也照常进行。 Jíbiàn míngtiān xià yǔ, bǐsài yě zhàocháng jìnxíng. — Sekalipun besok hujan, pertandingan tetap berlangsung."
   },
   {
    "id": "4220",
    "h": "极为",
    "p": "jíwéi",
-   "m": "sangat, amat"
+   "m": "sangat, amat",
+   "ex": "这个问题极为重要。 Zhège wèntí jíwéi zhòngyào. — Masalah ini sangat penting."
   },
   {
    "id": "4235",
    "h": "加以",
    "p": "jiāyǐ",
-   "m": "melakukan (terhadap); lagi pula"
+   "m": "melakukan (terhadap); lagi pula",
+   "ex": "这个问题必须加以解决。 Zhège wèntí bìxū jiāyǐ jiějué. — Masalah ini harus diselesaikan."
   },
   {
    "id": "4279",
    "h": "较为",
    "p": "jiàowéi",
-   "m": "relatif, cukup"
+   "m": "relatif, cukup",
+   "ex": "这个方法较为简单。 Zhège fāngfǎ jiàowéi jiǎndān. — Cara ini relatif sederhana."
   },
   {
    "id": "4283",
    "h": "接连",
    "p": "jiēlián",
-   "m": "berturut-turut"
+   "m": "berturut-turut",
+   "ex": "他接连三天都迟到了。 Tā jiēlián sān tiān dōu chídào le. — Dia terlambat tiga hari berturut-turut."
   },
   {
    "id": "4299",
    "h": "借助",
    "p": "jièzhù",
-   "m": "dengan bantuan"
+   "m": "dengan bantuan",
+   "ex": "借助字典，我看懂了这篇文章。 Jièzhù zìdiǎn, wǒ kàndǒngle zhè piān wénzhāng. — Dengan bantuan kamus, aku memahami artikel ini."
   },
   {
    "id": "4307",
    "h": "进而",
    "p": "jìn’ér",
-   "m": "selanjutnya, lebih jauh"
+   "m": "selanjutnya, lebih jauh",
+   "ex": "先学好拼音，进而学习汉字。 Xiān xuéhǎo pīnyīn, jìn’ér xuéxí Hànzì. — Kuasai pinyin dulu, selanjutnya belajar hanzi."
   },
   {
    "id": "4337",
    "h": "就算",
    "p": "jiùsuàn",
-   "m": "sekalipun, kalaupun"
+   "m": "sekalipun, kalaupun",
+   "ex": "就算你不说，我也知道。 Jiùsuàn nǐ bù shuō, wǒ yě zhīdào. — Sekalipun kamu tidak bilang, aku juga tahu."
   },
   {
    "id": "4389",
    "h": "肯",
    "p": "kěn",
-   "m": "mau, bersedia"
+   "m": "mau, bersedia",
+   "ex": "他不肯告诉我原因。 Tā bù kěn gàosu wǒ yuányīn. — Dia tidak mau memberi tahu aku alasannya."
   },
   {
    "id": "4412",
    "h": "啦",
    "p": "la",
-   "m": "(partikel seru: kok, lho)"
+   "m": "(partikel seru: kok, lho)",
+   "ex": "我到家啦！ Wǒ dào jiā la! — Aku sudah sampai rumah, lho!"
   },
   {
    "id": "4473",
    "h": "率",
    "p": "lǜ",
-   "m": "(akhiran: tingkat, rasio)"
+   "m": "(akhiran: tingkat, rasio)",
+   "ex": "这个国家的出生率很低。 Zhège guójiā de chūshēnglǜ hěn dī. — Angka kelahiran negara ini sangat rendah."
   },
   {
    "id": "4486",
    "h": "嘛",
    "p": "ma",
-   "m": "(partikel: kan, dong)"
+   "m": "(partikel: kan, dong)",
+   "ex": "有话就说嘛。 Yǒu huà jiù shuō ma. — Kalau ada yang mau dikatakan, katakan saja dong."
   },
   {
    "id": "4526",
    "h": "明明",
    "p": "míngmíng",
-   "m": "jelas-jelas, padahal"
+   "m": "jelas-jelas, padahal",
+   "ex": "他明明知道，却说不知道。 Tā míngmíng zhīdào, què shuō bù zhīdào. — Dia jelas-jelas tahu, tapi bilang tidak tahu."
   },
   {
    "id": "4536",
    "h": "默默",
    "p": "mòmò",
-   "m": "diam-diam"
+   "m": "diam-diam",
+   "ex": "她默默地帮助了很多人。 Tā mòmò de bāngzhùle hěn duō rén. — Dia diam-diam membantu banyak orang."
   },
   {
    "id": "4546",
    "h": "难免",
    "p": "nánmiǎn",
-   "m": "tak terhindarkan"
+   "m": "tak terhindarkan",
+   "ex": "刚开始学习，犯错误是难免的。 Gāng kāishǐ xuéxí, fàn cuòwù shì nánmiǎn de. — Baru mulai belajar, berbuat salah itu tak terhindarkan."
   },
   {
    "id": "4630",
    "h": "恰好",
    "p": "qiàhǎo",
-   "m": "kebetulan, tepat sekali"
+   "m": "kebetulan, tepat sekali",
+   "ex": "我正想找你，你恰好来了。 Wǒ zhèng xiǎng zhǎo nǐ, nǐ qiàhǎo lái le. — Aku baru mau mencarimu, kebetulan kamu datang."
   },
   {
    "id": "4631",
    "h": "恰恰",
    "p": "qiàqià",
-   "m": "justru, tepat"
+   "m": "justru, tepat",
+   "ex": "事实恰恰相反。 Shìshí qiàqià xiāngfǎn. — Faktanya justru sebaliknya."
   },
   {
    "id": "4639",
    "h": "前者",
    "p": "qiánzhě",
-   "m": "yang pertama (disebut)"
+   "m": "yang pertama (disebut)",
+   "ex": "在苹果和香蕉中，我更喜欢前者。 Zài píngguǒ hé xiāngjiāo zhōng, wǒ gèng xǐhuan qiánzhě. — Di antara apel dan pisang, aku lebih suka yang pertama."
   },
   {
    "id": "4695",
    "h": "人家",
    "p": "rénjia",
-   "m": "orang lain; (orang) itu; aku (manja)"
+   "m": "orang lain; (orang) itu; aku (manja)",
+   "ex": "人家都不着急，你急什么？ Rénjia dōu bù zháojí, nǐ jí shénme? — Orang lain saja tidak buru-buru, kenapa kamu panik?"
   },
   {
    "id": "4708",
    "h": "仍旧",
    "p": "réngjiù",
-   "m": "tetap, masih"
+   "m": "tetap, masih",
+   "ex": "十年过去了，他仍旧住在那里。 Shí nián guòqù le, tā réngjiù zhù zài nàli. — Sepuluh tahun berlalu, dia masih tinggal di sana."
   },
   {
    "id": "4712",
    "h": "日益",
    "p": "rìyì",
-   "m": "semakin hari semakin"
+   "m": "semakin hari semakin",
+   "ex": "两国关系日益密切。 Liǎng guó guānxì rìyì mìqiè. — Hubungan kedua negara semakin hari semakin erat."
   },
   {
    "id": "4751",
    "h": "上述",
    "p": "shàngshù",
-   "m": "tersebut di atas"
+   "m": "tersebut di atas",
+   "ex": "上述问题都需要解决。 Shàngshù wèntí dōu xūyào jiějué. — Masalah-masalah tersebut di atas semuanya perlu diselesaikan."
   },
   {
    "id": "4789",
    "h": "实时",
    "p": "shíshí",
-   "m": "secara langsung, real-time"
+   "m": "secara langsung, real-time",
+   "ex": "这个软件可以实时翻译。 Zhège ruǎnjiàn kěyǐ shíshí fānyì. — Perangkat lunak ini bisa menerjemahkan secara real-time."
   },
   {
    "id": "4832",
    "h": "率先",
    "p": "shuàixiān",
-   "m": "lebih dulu, memelopori"
+   "m": "lebih dulu, memelopori",
+   "ex": "这家公司率先推出了新技术。 Zhè jiā gōngsī shuàixiān tuīchūle xīn jìshù. — Perusahaan ini yang pertama meluncurkan teknologi baru."
   },
   {
    "id": "4848",
    "h": "算是",
    "p": "suànshì",
-   "m": "bisa dianggap; akhirnya"
+   "m": "bisa dianggap; akhirnya",
+   "ex": "这次考试我算是通过了。 Zhè cì kǎoshì wǒ suànshì tōngguò le. — Ujian kali ini akhirnya bisa dibilang aku lulus."
   },
   {
    "id": "4849",
    "h": "虽",
    "p": "suī",
-   "m": "walaupun"
+   "m": "walaupun",
+   "ex": "他虽年轻，经验却很丰富。 Tā suī niánqīng, jīngyàn què hěn fēngfù. — Walaupun masih muda, pengalamannya sangat banyak."
   },
   {
    "id": "4854",
    "h": "所",
    "p": "suǒ",
-   "m": "(partikel: yang, apa yang)"
+   "m": "(partikel: yang, apa yang)",
+   "ex": "这正是我所需要的。 Zhè zhèng shì wǒ suǒ xūyào de. — Inilah tepat apa yang kubutuhkan."
   },
   {
    "id": "4875",
    "h": "特",
    "p": "tè",
-   "m": "sangat; khusus"
+   "m": "sangat; khusus",
+   "ex": "今天特冷，多穿点儿。 Jīntiān tè lěng, duō chuān diǎnr. — Hari ini dingin sekali, pakai baju lebih banyak."
   },
   {
    "id": "4877",
    "h": "特地",
    "p": "tèdì",
-   "m": "khusus, sengaja"
+   "m": "khusus, sengaja",
+   "ex": "他特地从上海来看我。 Tā tèdì cóng Shànghǎi lái kàn wǒ. — Dia khusus datang dari Shanghai untuk menjengukku."
   },
   {
    "id": "4880",
    "h": "特意",
    "p": "tèyì",
-   "m": "dengan sengaja"
+   "m": "dengan sengaja",
+   "ex": "这是我特意为你准备的礼物。 Zhè shì wǒ tèyì wèi nǐ zhǔnbèi de lǐwù. — Ini hadiah yang sengaja kusiapkan untukmu."
   },
   {
    "id": "4917",
    "h": "偷偷",
    "p": "tōutōu",
-   "m": "diam-diam"
+   "m": "diam-diam",
+   "ex": "她偷偷地哭了。 Tā tōutōu de kū le. — Dia menangis diam-diam."
   },
   {
    "id": "4972",
    "h": "为期",
    "p": "wéiqī",
-   "m": "berlangsung selama"
+   "m": "berlangsung selama",
+   "ex": "这次培训为期两周。 Zhè cì péixùn wéiqī liǎng zhōu. — Pelatihan ini berlangsung selama dua minggu."
   },
   {
    "id": "4974",
    "h": "为止",
    "p": "wéizhǐ",
-   "m": "sampai dengan, hingga"
+   "m": "sampai dengan, hingga",
+   "ex": "到今天为止，已经有一百人报名。 Dào jīntiān wéizhǐ, yǐjīng yǒu yìbǎi rén bàomíng. — Sampai hari ini, sudah seratus orang mendaftar."
   }
  ]
 }

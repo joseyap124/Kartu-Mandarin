@@ -2,277 +2,322 @@
  "id": "hsk6-43",
  "title": "HSK 6 · Bab 43: Kata Sifat & Keadaan (2/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4248",
    "h": "艰辛",
    "p": "jiānxīn",
-   "m": "penuh kesusahan"
+   "m": "penuh kesusahan",
+   "ex": "创业的过程非常艰辛。 Chuàngyè de guòchéng fēicháng jiānxīn. — Proses merintis usaha sangat penuh kesusahan."
   },
   {
    "id": "4249",
    "h": "坚硬",
    "p": "jiānyìng",
-   "m": "keras (benda)"
+   "m": "keras (benda)",
+   "ex": "这种石头非常坚硬。 Zhè zhǒng shítou fēicháng jiānyìng. — Batu jenis ini sangat keras."
   },
   {
    "id": "4261",
    "h": "间接",
    "p": "jiànjiē",
-   "m": "tidak langsung"
+   "m": "tidak langsung",
+   "ex": "这件事间接影响了我的决定。 Zhè jiàn shì jiànjiē yǐngxiǎngle wǒ de juédìng. — Hal ini secara tidak langsung memengaruhi keputusanku."
   },
   {
    "id": "4262",
    "h": "健全",
    "p": "jiànquán",
-   "m": "lengkap, sempurna; menyempurnakan"
+   "m": "lengkap, sempurna; menyempurnakan",
+   "ex": "公司的管理制度很健全。 Gōngsī de guǎnlǐ zhìdù hěn jiànquán. — Sistem manajemen perusahaan sangat lengkap."
   },
   {
    "id": "4284",
    "h": "结实",
    "p": "jiēshi",
-   "m": "kuat, kokoh; kekar"
+   "m": "kuat, kokoh; kekar",
+   "ex": "这张桌子很结实。 Zhè zhāng zhuōzi hěn jiēshi. — Meja ini sangat kokoh."
   },
   {
    "id": "4286",
    "h": "杰出",
    "p": "jiéchū",
-   "m": "menonjol, luar biasa"
+   "m": "menonjol, luar biasa",
+   "ex": "他是一位杰出的科学家。 Tā shì yí wèi jiéchū de kēxuéjiā. — Dia adalah ilmuwan yang luar biasa."
   },
   {
    "id": "4313",
    "h": "精美",
    "p": "jīngměi",
-   "m": "indah, halus"
+   "m": "indah, halus",
+   "ex": "这个礼物包装得很精美。 Zhège lǐwù bāozhuāng de hěn jīngměi. — Hadiah ini dibungkus dengan sangat indah."
   },
   {
    "id": "4314",
    "h": "精确",
    "p": "jīngquè",
-   "m": "tepat, presisi"
+   "m": "tepat, presisi",
+   "ex": "这个数据很精确。 Zhège shùjù hěn jīngquè. — Data ini sangat tepat."
   },
   {
    "id": "4315",
    "h": "惊人",
    "p": "jīngrén",
-   "m": "mengejutkan, menakjubkan"
+   "m": "mengejutkan, menakjubkan",
+   "ex": "他的进步速度很惊人。 Tā de jìnbù sùdù hěn jīngrén. — Kecepatan kemajuannya sangat mengejutkan."
   },
   {
    "id": "4320",
    "h": "精致",
    "p": "jīngzhì",
-   "m": "halus, indah (buatan)"
+   "m": "halus, indah (buatan)",
+   "ex": "这个小盒子做得很精致。 Zhège xiǎo hézi zuò de hěn jīngzhì. — Kotak kecil ini dibuat dengan sangat halus."
   },
   {
    "id": "4321",
    "h": "精准",
    "p": "jīngzhǔn",
-   "m": "akurat, tepat"
+   "m": "akurat, tepat",
+   "ex": "导航可以精准地找到位置。 Dǎoháng kěyǐ jīngzhǔn de zhǎodào wèizhì. — Navigasi bisa menemukan lokasi dengan akurat."
   },
   {
    "id": "4327",
    "h": "净",
    "p": "jìng",
-   "m": "bersih; hanya, melulu"
+   "m": "bersih; hanya, melulu",
+   "ex": "你别净说废话。 Nǐ bié jìng shuō fèihuà. — Jangan cuma bicara omong kosong."
   },
   {
    "id": "4350",
    "h": "剧烈",
    "p": "jùliè",
-   "m": "hebat, keras, sengit"
+   "m": "hebat, keras, sengit",
+   "ex": "剧烈运动后不要马上喝冰水。 Jùliè yùndòng hòu búyào mǎshàng hē bīng shuǐ. — Setelah olahraga keras jangan langsung minum air es."
   },
   {
    "id": "4359",
    "h": "均匀",
    "p": "jūnyún",
-   "m": "merata"
+   "m": "merata",
+   "ex": "把颜色涂得均匀一点儿。 Bǎ yánsè tú de jūnyún yìdiǎnr. — Oleskan warnanya lebih merata."
   },
   {
    "id": "4386",
    "h": "可行",
    "p": "kěxíng",
-   "m": "layak dilakukan, memungkinkan"
+   "m": "layak dilakukan, memungkinkan",
+   "ex": "这个计划是可行的。 Zhège jìhuà shì kěxíng de. — Rencana ini layak dilakukan."
   },
   {
    "id": "4398",
    "h": "枯燥",
    "p": "kūzào",
-   "m": "membosankan"
+   "m": "membosankan",
+   "ex": "这本书太枯燥了。 Zhè běn shū tài kūzào le. — Buku ini terlalu membosankan."
   },
   {
    "id": "4399",
    "h": "酷",
    "p": "kù",
-   "m": "keren"
+   "m": "keren",
+   "ex": "你的新发型真酷！ Nǐ de xīn fàxíng zhēn kù! — Gaya rambut barumu keren sekali!"
   },
   {
    "id": "4402",
    "h": "夸张",
    "p": "kuāzhāng",
-   "m": "berlebihan"
+   "m": "berlebihan",
+   "ex": "你说得太夸张了吧。 Nǐ shuō de tài kuāzhāng le ba. — Omonganmu terlalu berlebihan."
   },
   {
    "id": "4404",
    "h": "快捷",
    "p": "kuàijié",
-   "m": "cepat, praktis"
+   "m": "cepat, praktis",
+   "ex": "手机支付非常快捷。 Shǒujī zhīfù fēicháng kuàijié. — Pembayaran lewat ponsel sangat cepat dan praktis."
   },
   {
    "id": "4415",
    "h": "赖",
    "p": "lài",
-   "m": "jelek; mengandalkan; mangkir"
+   "m": "jelek; mengandalkan; mangkir",
+   "ex": "这家饭馆的菜真不赖。 Zhè jiā fànguǎn de cài zhēn bú lài. — Masakan rumah makan ini lumayan enak."
   },
   {
    "id": "4419",
    "h": "烂",
    "p": "làn",
-   "m": "busuk, hancur; lunak"
+   "m": "busuk, hancur; lunak",
+   "ex": "这些苹果都烂了。 Zhèxiē píngguǒ dōu làn le. — Apel-apel ini sudah busuk semua."
   },
   {
    "id": "4482",
    "h": "落后",
    "p": "luòhòu",
-   "m": "tertinggal; terbelakang"
+   "m": "tertinggal; terbelakang",
+   "ex": "我们不能落后于别人。 Wǒmen bù néng luòhòu yú biérén. — Kita tidak boleh tertinggal dari orang lain."
   },
   {
    "id": "4499",
    "h": "美观",
    "p": "měiguān",
-   "m": "indah dipandang"
+   "m": "indah dipandang",
+   "ex": "这个设计既实用又美观。 Zhège shèjì jì shíyòng yòu měiguān. — Desain ini praktis sekaligus indah dipandang."
   },
   {
    "id": "4501",
    "h": "迷人",
    "p": "mírén",
-   "m": "memesona"
+   "m": "memesona",
+   "ex": "她的笑容很迷人。 Tā de xiàoróng hěn mírén. — Senyumnya sangat memesona."
   },
   {
    "id": "4502",
    "h": "密",
    "p": "mì",
-   "m": "rapat, padat; rahasia"
+   "m": "rapat, padat; rahasia",
+   "ex": "这片树林很密。 Zhè piàn shùlín hěn mì. — Hutan ini sangat lebat."
   },
   {
    "id": "4505",
    "h": "密集",
    "p": "mìjí",
-   "m": "padat; terkonsentrasi"
+   "m": "padat; terkonsentrasi",
+   "ex": "这里的人口很密集。 Zhèli de rénkǒu hěn mìjí. — Penduduk di sini sangat padat."
   },
   {
    "id": "4508",
    "h": "勉强",
    "p": "miǎnqiǎng",
-   "m": "memaksakan diri; terpaksa, pas-pasan"
+   "m": "memaksakan diri; terpaksa, pas-pasan",
+   "ex": "如果你不愿意，就不要勉强。 Rúguǒ nǐ bú yuànyì, jiù búyào miǎnqiǎng. — Kalau kamu tidak mau, jangan memaksakan diri."
   },
   {
    "id": "4516",
    "h": "妙",
    "p": "miào",
-   "m": "bagus sekali, hebat"
+   "m": "bagus sekali, hebat",
+   "ex": "这个主意妙极了！ Zhège zhǔyi miào jí le! — Ide ini hebat sekali!"
   },
   {
    "id": "4525",
    "h": "明亮",
    "p": "míngliàng",
-   "m": "terang"
+   "m": "terang",
+   "ex": "这个房间又明亮又干净。 Zhège fángjiān yòu míngliàng yòu gānjìng. — Kamar ini terang dan bersih."
   },
   {
    "id": "4561",
    "h": "浓厚",
    "p": "nónghòu",
-   "m": "pekat, kental; mendalam (minat)"
+   "m": "pekat, kental; mendalam (minat)",
+   "ex": "这个城市的文化气氛很浓厚。 Zhège chéngshì de wénhuà qìfēn hěn nónghòu. — Suasana budaya kota ini sangat kental."
   },
   {
    "id": "4572",
    "h": "庞大",
    "p": "pángdà",
-   "m": "sangat besar, raksasa"
+   "m": "sangat besar, raksasa",
+   "ex": "这是一个庞大的工程。 Zhè shì yí ge pángdà de gōngchéng. — Ini adalah proyek yang sangat besar."
   },
   {
    "id": "4590",
    "h": "飘",
    "p": "piāo",
-   "m": "melayang, berkibar"
+   "m": "melayang, berkibar",
+   "ex": "天上飘着白云。 Tiān shang piāozhe bái yún. — Di langit melayang awan putih."
   },
   {
    "id": "4593",
    "h": "频繁",
    "p": "pínfán",
-   "m": "sering, berulang kali"
+   "m": "sering, berulang kali",
+   "ex": "最近他频繁出差。 Zuìjìn tā pínfán chūchāi. — Akhir-akhir ini dia sering dinas ke luar kota."
   },
   {
    "id": "4598",
    "h": "平凡",
    "p": "píngfán",
-   "m": "biasa-biasa saja, sederhana"
+   "m": "biasa-biasa saja, sederhana",
+   "ex": "他是一个平凡的人，却做了不平凡的事。 Tā shì yí ge píngfán de rén, què zuòle bù píngfán de shì. — Dia orang biasa, tapi melakukan hal yang luar biasa."
   },
   {
    "id": "4607",
    "h": "迫切",
    "p": "pòqiè",
-   "m": "mendesak"
+   "m": "mendesak",
+   "ex": "这个地区迫切需要医生。 Zhège dìqū pòqiè xūyào yīshēng. — Daerah ini sangat membutuhkan dokter."
   },
   {
    "id": "4611",
    "h": "朴素",
    "p": "pǔsù",
-   "m": "sederhana, bersahaja"
+   "m": "sederhana, bersahaja",
+   "ex": "她穿得很朴素。 Tā chuān de hěn pǔsù. — Dia berpakaian sangat sederhana."
   },
   {
    "id": "4616",
    "h": "齐全",
    "p": "qíquán",
-   "m": "lengkap"
+   "m": "lengkap",
+   "ex": "这家超市的商品很齐全。 Zhè jiā chāoshì de shāngpǐn hěn qíquán. — Barang di supermarket ini sangat lengkap."
   },
   {
    "id": "4629",
    "h": "恰当",
    "p": "qiàdàng",
-   "m": "tepat, pantas"
+   "m": "tepat, pantas",
+   "ex": "这个词用在这里不太恰当。 Zhège cí yòng zài zhèli bú tài qiàdàng. — Kata ini kurang tepat dipakai di sini."
   },
   {
    "id": "4648",
    "h": "切实",
    "p": "qièshí",
-   "m": "nyata, praktis"
+   "m": "nyata, praktis",
+   "ex": "我们要切实解决群众的困难。 Wǒmen yào qièshí jiějué qúnzhòng de kùnnan. — Kita harus benar-benar menyelesaikan kesulitan rakyat."
   },
   {
    "id": "4652",
    "h": "清",
    "p": "qīng",
-   "m": "jernih, jelas; melunasi"
+   "m": "jernih, jelas; melunasi",
+   "ex": "湖水很清，能看到鱼。 Húshuǐ hěn qīng, néng kàndào yú. — Air danau sangat jernih, bisa melihat ikan."
   },
   {
    "id": "4657",
    "h": "清洁",
    "p": "qīngjié",
-   "m": "bersih"
+   "m": "bersih",
+   "ex": "保持厨房清洁很重要。 Bǎochí chúfáng qīngjié hěn zhòngyào. — Menjaga dapur tetap bersih sangat penting."
   },
   {
    "id": "4662",
    "h": "清晰",
    "p": "qīngxī",
-   "m": "jelas, tajam (gambar, suara)"
+   "m": "jelas, tajam (gambar, suara)",
+   "ex": "这台相机拍的照片很清晰。 Zhè tái xiàngjī pāi de zhàopiàn hěn qīngxī. — Foto yang diambil kamera ini sangat tajam."
   },
   {
    "id": "4700",
    "h": "人为",
    "p": "rénwéi",
-   "m": "buatan manusia, disengaja"
+   "m": "buatan manusia, disengaja",
+   "ex": "这次事故是人为造成的。 Zhè cì shìgù shì rénwéi zàochéng de. — Kecelakaan ini disebabkan oleh manusia."
   },
   {
    "id": "4718",
    "h": "柔软",
    "p": "róuruǎn",
-   "m": "lembut"
+   "m": "lembut",
+   "ex": "这条毛巾很柔软。 Zhè tiáo máojīn hěn róuruǎn. — Handuk ini sangat lembut."
   },
   {
    "id": "4765",
    "h": "神",
    "p": "shén",
-   "m": "dewa; ajaib, hebat"
+   "m": "dewa; ajaib, hebat",
+   "ex": "你也太神了，怎么猜到的？ Nǐ yě tài shén le, zěnme cāidào de? — Kamu hebat sekali, bagaimana bisa menebaknya?"
   }
  ]
 }

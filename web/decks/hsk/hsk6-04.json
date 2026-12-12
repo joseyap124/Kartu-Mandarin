@@ -2,211 +2,245 @@
  "id": "hsk6-04",
  "title": "HSK 6 · Bab 4: Tubuh & Kesehatan (2/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4255",
    "h": "减压",
    "p": "jiǎnyā",
-   "m": "mengurangi stres"
+   "m": "mengurangi stres",
+   "ex": "听音乐可以减压。 Tīng yīnyuè kěyǐ jiǎnyā. — Mendengarkan musik bisa mengurangi stres."
   },
   {
    "id": "4278",
    "h": "脚印",
    "p": "jiǎoyìn",
-   "m": "jejak kaki"
+   "m": "jejak kaki",
+   "ex": "雪地上留下了一串脚印。 Xuědì shang liúxiàle yí chuàn jiǎoyìn. — Di atas salju tertinggal sederet jejak kaki."
   },
   {
    "id": "4311",
    "h": "近视",
    "p": "jìnshì",
-   "m": "rabun jauh"
+   "m": "rabun jauh",
+   "ex": "我有点儿近视，看不清黑板。 Wǒ yǒudiǎnr jìnshì, kàn bu qīng hēibǎn. — Aku agak rabun jauh, tidak bisa melihat papan tulis dengan jelas."
   },
   {
    "id": "4326",
    "h": "颈椎",
    "p": "jǐngzhuī",
-   "m": "tulang leher"
+   "m": "tulang leher",
+   "ex": "长时间低头看手机对颈椎不好。 Cháng shíjiān dītóu kàn shǒujī duì jǐngzhuī bù hǎo. — Lama menunduk melihat ponsel tidak baik untuk tulang leher."
   },
   {
    "id": "4336",
    "h": "救命",
    "p": "jiùmìng",
-   "m": "menyelamatkan nyawa; tolong!"
+   "m": "menyelamatkan nyawa; tolong!",
+   "ex": "河边有人在大喊“救命”！ Hé biān yǒu rén zài dà hǎn “jiùmìng”! — Di tepi sungai ada orang berteriak \"tolong\"!"
   },
   {
    "id": "4340",
    "h": "救助",
    "p": "jiùzhù",
-   "m": "menolong, membantu"
+   "m": "menolong, membantu",
+   "ex": "政府救助了很多困难家庭。 Zhèngfǔ jiùzhùle hěn duō kùnnan jiātíng. — Pemerintah membantu banyak keluarga yang kesulitan."
   },
   {
    "id": "4374",
    "h": "康复",
    "p": "kāngfù",
-   "m": "pulih, sembuh"
+   "m": "pulih, sembuh",
+   "ex": "祝你早日康复！ Zhù nǐ zǎorì kāngfù! — Semoga cepat sembuh!"
   },
   {
    "id": "4395",
    "h": "口腔",
    "p": "kǒuqiāng",
-   "m": "rongga mulut"
+   "m": "rongga mulut",
+   "ex": "要注意口腔卫生。 Yào zhùyì kǒuqiāng wèishēng. — Harus memperhatikan kebersihan mulut."
   },
   {
    "id": "4478",
    "h": "轮椅",
    "p": "lúnyǐ",
-   "m": "kursi roda"
+   "m": "kursi roda",
+   "ex": "爷爷现在要坐轮椅。 Yéye xiànzài yào zuò lúnyǐ. — Kakek sekarang harus memakai kursi roda."
   },
   {
    "id": "4492",
    "h": "盲人",
    "p": "mángrén",
-   "m": "tunanetra"
+   "m": "tunanetra",
+   "ex": "他帮助一位盲人过马路。 Tā bāngzhù yí wèi mángrén guò mǎlù. — Dia membantu seorang tunanetra menyeberang jalan."
   },
   {
    "id": "4498",
    "h": "眉毛",
    "p": "méimao",
-   "m": "alis"
+   "m": "alis",
+   "ex": "她的眉毛很漂亮。 Tā de méimao hěn piàoliang. — Alisnya sangat cantik."
   },
   {
    "id": "4510",
    "h": "免疫",
    "p": "miǎnyì",
-   "m": "imun; imunitas"
+   "m": "imun; imunitas",
+   "ex": "多运动可以提高免疫力。 Duō yùndòng kěyǐ tígāo miǎnyìlì. — Banyak berolahraga bisa meningkatkan imunitas."
   },
   {
    "id": "4511",
    "h": "面部",
    "p": "miànbù",
-   "m": "bagian wajah"
+   "m": "bagian wajah",
+   "ex": "他的面部表情很丰富。 Tā de miànbù biǎoqíng hěn fēngfù. — Ekspresi wajahnya sangat beragam."
   },
   {
    "id": "4547",
    "h": "脑袋",
    "p": "nǎodai",
-   "m": "kepala"
+   "m": "kepala",
+   "ex": "他摸了摸孩子的脑袋。 Tā mōle mō háizi de nǎodai. — Dia mengelus kepala anak itu."
   },
   {
    "id": "4548",
    "h": "脑子",
    "p": "nǎozi",
-   "m": "otak"
+   "m": "otak",
+   "ex": "你的脑子真好使。 Nǐ de nǎozi zhēn hǎoshǐ. — Otakmu encer sekali."
   },
   {
    "id": "4550",
    "h": "内科",
    "p": "nèikē",
-   "m": "penyakit dalam"
+   "m": "penyakit dalam",
+   "ex": "她是内科医生。 Tā shì nèikē yīshēng. — Dia adalah dokter penyakit dalam."
   },
   {
    "id": "4585",
    "h": "皮",
    "p": "pí",
-   "m": "kulit; nakal"
+   "m": "kulit; nakal",
+   "ex": "别把香蕉皮扔在地上。 Bié bǎ xiāngjiāo pí rēng zài dì shang. — Jangan buang kulit pisang ke lantai."
   },
   {
    "id": "4586",
    "h": "疲劳",
    "p": "píláo",
-   "m": "lelah"
+   "m": "lelah",
+   "ex": "连续工作了十个小时，他很疲劳。 Liánxù gōngzuòle shí ge xiǎoshí, tā hěn píláo. — Setelah bekerja sepuluh jam berturut-turut, dia sangat lelah."
   },
   {
    "id": "4643",
    "h": "强壮",
    "p": "qiángzhuàng",
-   "m": "kuat, kekar; menguatkan"
+   "m": "kuat, kekar; menguatkan",
+   "ex": "他每天锻炼，身体很强壮。 Tā měi tiān duànliàn, shēntǐ hěn qiángzhuàng. — Dia berolahraga setiap hari, badannya sangat kekar."
   },
   {
    "id": "4664",
    "h": "清醒",
    "p": "qīngxǐng",
-   "m": "sadar, jernih pikiran; siuman"
+   "m": "sadar, jernih pikiran; siuman",
+   "ex": "喝了咖啡，我清醒多了。 Hēle kāfēi, wǒ qīngxǐng duō le. — Setelah minum kopi, aku jauh lebih segar."
   },
   {
    "id": "4730",
    "h": "嗓子",
    "p": "sǎngzi",
-   "m": "tenggorokan; suara"
+   "m": "tenggorokan; suara",
+   "ex": "我感冒了，嗓子很疼。 Wǒ gǎnmào le, sǎngzi hěn téng. — Aku pilek, tenggorokanku sakit sekali."
   },
   {
    "id": "4744",
    "h": "伤口",
    "p": "shāngkǒu",
-   "m": "luka"
+   "m": "luka",
+   "ex": "伤口还在流血。 Shāngkǒu hái zài liúxuè. — Lukanya masih berdarah."
   },
   {
    "id": "4745",
    "h": "伤亡",
    "p": "shāngwáng",
-   "m": "luka dan tewas; korban"
+   "m": "luka dan tewas; korban",
+   "ex": "这次地震造成了严重的伤亡。 Zhè cì dìzhèn zàochéngle yánzhòng de shāngwáng. — Gempa ini menimbulkan banyak korban luka dan tewas."
   },
   {
    "id": "4746",
    "h": "伤员",
    "p": "shāngyuán",
-   "m": "orang yang terluka"
+   "m": "orang yang terluka",
+   "ex": "伤员都被送到了医院。 Shāngyuán dōu bèi sòngdàole yīyuàn. — Semua korban luka sudah dibawa ke rumah sakit."
   },
   {
    "id": "4755",
    "h": "舌头",
    "p": "shétou",
-   "m": "lidah"
+   "m": "lidah",
+   "ex": "汤太烫，我烫到舌头了。 Tāng tài tàng, wǒ tàngdào shétou le. — Supnya terlalu panas, lidahku tersiram panas."
   },
   {
    "id": "4763",
    "h": "身心",
    "p": "shēnxīn",
-   "m": "jiwa dan raga"
+   "m": "jiwa dan raga",
+   "ex": "旅行让我身心放松。 Lǚxíng ràng wǒ shēnxīn fàngsōng. — Bepergian membuat jiwa dan ragaku rileks."
   },
   {
    "id": "4766",
    "h": "神经",
    "p": "shénjīng",
-   "m": "saraf"
+   "m": "saraf",
+   "ex": "他最近压力大，神经很紧张。 Tā zuìjìn yālì dà, shénjīng hěn jǐnzhāng. — Akhir-akhir ini dia tertekan, sarafnya sangat tegang."
   },
   {
    "id": "4772",
    "h": "生命力",
    "p": "shēngmìnglì",
-   "m": "daya hidup, vitalitas"
+   "m": "daya hidup, vitalitas",
+   "ex": "小草的生命力很强。 Xiǎo cǎo de shēngmìnglì hěn qiáng. — Daya hidup rumput kecil sangat kuat."
   },
   {
    "id": "4801",
    "h": "视觉",
    "p": "shìjué",
-   "m": "penglihatan (visual)"
+   "m": "penglihatan (visual)",
+   "ex": "这部电影的视觉效果很震撼。 Zhè bù diànyǐng de shìjué xiàoguǒ hěn zhènhàn. — Efek visual film ini sangat memukau."
   },
   {
    "id": "4803",
    "h": "视力",
    "p": "shìlì",
-   "m": "daya penglihatan"
+   "m": "daya penglihatan",
+   "ex": "长时间看手机会影响视力。 Cháng shíjiān kàn shǒujī huì yǐngxiǎng shìlì. — Terlalu lama menatap ponsel akan memengaruhi daya penglihatan."
   },
   {
    "id": "4812",
    "h": "手臂",
    "p": "shǒubì",
-   "m": "lengan"
+   "m": "lengan",
+   "ex": "他的手臂受伤了。 Tā de shǒubì shòushāng le. — Lengannya terluka."
   },
   {
    "id": "4814",
    "h": "手势",
    "p": "shǒushì",
-   "m": "gerakan tangan, isyarat"
+   "m": "gerakan tangan, isyarat",
+   "ex": "她用手势让我过去。 Tā yòng shǒushì ràng wǒ guòqu. — Dia memberi isyarat tangan agar aku mendekat."
   },
   {
    "id": "4816",
    "h": "寿命",
    "p": "shòumìng",
-   "m": "umur, masa hidup"
+   "m": "umur, masa hidup",
+   "ex": "这种电池的寿命很长。 Zhè zhǒng diànchí de shòumìng hěn cháng. — Masa pakai baterai jenis ini sangat panjang."
   },
   {
    "id": "4830",
    "h": "衰老",
    "p": "shuāilǎo",
-   "m": "menua, renta"
+   "m": "menua, renta",
+   "ex": "多运动可以延缓衰老。 Duō yùndòng kěyǐ yánhuǎn shuāilǎo. — Banyak berolahraga bisa memperlambat penuaan."
   }
  ]
 }

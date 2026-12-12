@@ -2,187 +2,217 @@
  "id": "hsk6-17",
  "title": "HSK 6 · Bab 17: Pekerjaan & Bisnis (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3607",
    "h": "白领",
    "p": "báilǐng",
-   "m": "pekerja kantoran (kerah putih)"
+   "m": "pekerja kantoran (kerah putih)",
+   "ex": "很多白领中午在公司吃饭。 Hěn duō báilǐng zhōngwǔ zài gōngsī chī fàn. — Banyak pekerja kantoran makan siang di kantor."
   },
   {
    "id": "3632",
    "h": "报社",
    "p": "bàoshè",
-   "m": "kantor surat kabar"
+   "m": "kantor surat kabar",
+   "ex": "他大学毕业后进了报社。 Tā dàxué bìyè hòu jìnle bàoshè. — Setelah lulus kuliah dia masuk ke kantor surat kabar."
   },
   {
    "id": "3654",
    "h": "编",
    "p": "biān",
-   "m": "menyusun, mengedit; menganyam; mengarang"
+   "m": "menyusun, mengedit; menganyam; mengarang",
+   "ex": "奶奶会编竹篮子。 Nǎinai huì biān zhú lánzi. — Nenek bisa menganyam keranjang bambu."
   },
   {
    "id": "3655",
    "h": "编辑",
    "p": "biānjí",
-   "m": "menyunting; editor"
+   "m": "menyunting; editor",
+   "ex": "她在出版社当编辑。 Tā zài chūbǎnshè dāng biānjí. — Dia bekerja sebagai editor di penerbit."
   },
   {
    "id": "3734",
    "h": "厂家",
    "p": "chǎngjiā",
-   "m": "pabrik, produsen"
+   "m": "pabrik, produsen",
+   "ex": "有质量问题可以联系厂家。 Yǒu zhìliàng wèntí kěyǐ liánxì chǎngjiā. — Kalau ada masalah kualitas bisa menghubungi produsen."
   },
   {
    "id": "3737",
    "h": "厂商",
    "p": "chǎngshāng",
-   "m": "produsen, pabrikan"
+   "m": "produsen, pabrikan",
+   "ex": "很多厂商参加了这次展览。 Hěn duō chǎngshāng cānjiāle zhè cì zhǎnlǎn. — Banyak produsen ikut pameran ini."
   },
   {
    "id": "3759",
    "h": "承办",
    "p": "chéngbàn",
-   "m": "menyelenggarakan"
+   "m": "menyelenggarakan",
+   "ex": "这次比赛由我们学校承办。 Zhè cì bǐsài yóu wǒmen xuéxiào chéngbàn. — Lomba ini diselenggarakan oleh sekolah kami."
   },
   {
    "id": "3812",
    "h": "创办",
    "p": "chuàngbàn",
-   "m": "mendirikan"
+   "m": "mendirikan",
+   "ex": "这所学校是他父亲创办的。 Zhè suǒ xuéxiào shì tā fùqin chuàngbàn de. — Sekolah ini didirikan oleh ayahnya."
   },
   {
    "id": "3813",
    "h": "创建",
    "p": "chuàngjiàn",
-   "m": "mendirikan, membuat"
+   "m": "mendirikan, membuat",
+   "ex": "我们创建了一个学习小组。 Wǒmen chuàngjiànle yí ge xuéxí xiǎozǔ. — Kami membuat sebuah kelompok belajar."
   },
   {
    "id": "3814",
    "h": "创立",
    "p": "chuànglì",
-   "m": "mendirikan"
+   "m": "mendirikan",
+   "ex": "这家公司创立于一九九八年。 Zhè jiā gōngsī chuànglì yú yī jiǔ jiǔ bā nián. — Perusahaan ini didirikan pada tahun seribu sembilan ratus sembilan puluh delapan."
   },
   {
    "id": "3825",
    "h": "从业",
    "p": "cóngyè",
-   "m": "bekerja di bidang"
+   "m": "bekerja di bidang",
+   "ex": "他从业二十年，经验很丰富。 Tā cóngyè èrshí nián, jīngyàn hěn fēngfù. — Dia sudah dua puluh tahun bekerja di bidang ini, pengalamannya sangat banyak."
   },
   {
    "id": "3840",
    "h": "打卡",
    "p": "dǎkǎ",
-   "m": "absen, check in; berfoto di tempat populer"
+   "m": "absen, check in; berfoto di tempat populer",
+   "ex": "我每天早上九点打卡上班。 Wǒ měi tiān zǎoshang jiǔ diǎn dǎkǎ shàngbān. — Setiap pagi aku absen masuk kerja jam sembilan."
   },
   {
    "id": "3877",
    "h": "倒闭",
    "p": "dǎobì",
-   "m": "bangkrut, gulung tikar"
+   "m": "bangkrut, gulung tikar",
+   "ex": "那家工厂去年倒闭了。 Nà jiā gōngchǎng qùnián dǎobì le. — Pabrik itu bangkrut tahun lalu."
   },
   {
    "id": "3905",
    "h": "调动",
    "p": "diàodòng",
-   "m": "memindahkan (jabatan); membangkitkan (semangat)"
+   "m": "memindahkan (jabatan); membangkitkan (semangat)",
+   "ex": "他的工作调动了。 Tā de gōngzuò diàodòng le. — Dia dipindahtugaskan."
   },
   {
    "id": "3909",
    "h": "订单",
    "p": "dìngdān",
-   "m": "pesanan, order"
+   "m": "pesanan, order",
+   "ex": "今天收到了很多订单。 Jīntiān shōudàole hěn duō dìngdān. — Hari ini menerima banyak pesanan."
   },
   {
    "id": "3913",
    "h": "定位",
    "p": "dìngwèi",
-   "m": "menentukan posisi; positioning"
+   "m": "menentukan posisi; positioning",
+   "ex": "手机可以定位你的位置。 Shǒujī kěyǐ dìngwèi nǐ de wèizhì. — Ponsel bisa menentukan posisimu."
   },
   {
    "id": "3953",
    "h": "发放",
    "p": "fāfàng",
-   "m": "membagikan, menyalurkan"
+   "m": "membagikan, menyalurkan",
+   "ex": "公司给员工发放了奖金。 Gōngsī gěi yuángōng fāfàngle jiǎngjīn. — Perusahaan membagikan bonus kepada karyawan."
   },
   {
    "id": "3956",
    "h": "发行",
    "p": "fāxíng",
-   "m": "menerbitkan, merilis"
+   "m": "menerbitkan, merilis",
+   "ex": "这张专辑下个月发行。 Zhè zhāng zhuānjí xià ge yuè fāxíng. — Album ini dirilis bulan depan."
   },
   {
    "id": "3984",
    "h": "分工",
    "p": "fēngōng",
-   "m": "membagi tugas"
+   "m": "membagi tugas",
+   "ex": "我们分工合作，很快就完成了。 Wǒmen fēngōng hézuò, hěn kuài jiù wánchéng le. — Kami membagi tugas dan bekerja sama, cepat sekali selesai."
   },
   {
    "id": "4007",
    "h": "副",
    "p": "fù",
-   "m": "wakil"
+   "m": "wakil",
+   "ex": "他是我们公司的副经理。 Tā shì wǒmen gōngsī de fù jīnglǐ. — Dia adalah wakil manajer perusahaan kami."
   },
   {
    "id": "4029",
    "h": "岗位",
    "p": "gǎngwèi",
-   "m": "jabatan, pos kerja"
+   "m": "jabatan, pos kerja",
+   "ex": "每个人都要做好自己岗位上的工作。 Měi ge rén dōu yào zuòhǎo zìjǐ gǎngwèi shang de gōngzuò. — Setiap orang harus melakukan pekerjaan di posnya dengan baik."
   },
   {
    "id": "4036",
    "h": "高手",
    "p": "gāoshǒu",
-   "m": "ahli, jagoan"
+   "m": "ahli, jagoan",
+   "ex": "他是下棋的高手。 Tā shì xià qí de gāoshǒu. — Dia jagoan main catur."
   },
   {
    "id": "4062",
    "h": "工序",
    "p": "gōngxù",
-   "m": "proses kerja, tahapan produksi"
+   "m": "proses kerja, tahapan produksi",
+   "ex": "做这道菜有很多道工序。 Zuò zhè dào cài yǒu hěn duō dào gōngxù. — Membuat masakan ini ada banyak tahapannya."
   },
   {
    "id": "4084",
    "h": "顾问",
    "p": "gùwèn",
-   "m": "penasihat, konsultan"
+   "m": "penasihat, konsultan",
+   "ex": "他是公司的法律顾问。 Tā shì gōngsī de fǎlǜ gùwèn. — Dia adalah penasihat hukum perusahaan."
   },
   {
    "id": "4189",
    "h": "汇报",
    "p": "huìbào",
-   "m": "melapor (ke atasan)"
+   "m": "melapor (ke atasan)",
+   "ex": "我要向经理汇报工作。 Wǒ yào xiàng jīnglǐ huìbào gōngzuò. — Aku harus melapor pekerjaan kepada manajer."
   },
   {
    "id": "4219",
    "h": "集团",
    "p": "jítuán",
-   "m": "grup, konglomerat"
+   "m": "grup, konglomerat",
+   "ex": "他在一家大集团工作。 Tā zài yì jiā dà jítuán gōngzuò. — Dia bekerja di sebuah grup perusahaan besar."
   },
   {
    "id": "4250",
    "h": "兼职",
    "p": "jiānzhí",
-   "m": "kerja sampingan"
+   "m": "kerja sampingan",
+   "ex": "他周末在咖啡馆做兼职。 Tā zhōumò zài kāfēiguǎn zuò jiānzhí. — Di akhir pekan dia bekerja sampingan di kafe."
   },
   {
    "id": "4316",
    "h": "经商",
    "p": "jīngshāng",
-   "m": "berdagang"
+   "m": "berdagang",
+   "ex": "他毕业后开始经商。 Tā bìyè hòu kāishǐ jīngshāng. — Setelah lulus dia mulai berdagang."
   },
   {
    "id": "4342",
    "h": "局",
    "p": "jú",
-   "m": "biro, kantor; situasi"
+   "m": "biro, kantor; situasi",
+   "ex": "他在教育局工作。 Tā zài jiàoyùjú gōngzuò. — Dia bekerja di dinas pendidikan."
   },
   {
    "id": "4361",
    "h": "开创",
    "p": "kāichuàng",
-   "m": "merintis"
+   "m": "merintis",
+   "ex": "他开创了一个新的时代。 Tā kāichuàngle yí ge xīn de shídài. — Dia merintis sebuah era baru."
   }
  ]
 }

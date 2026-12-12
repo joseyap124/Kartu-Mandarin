@@ -2,247 +2,287 @@
  "id": "hsk6-06",
  "title": "HSK 6 · Bab 6: Makanan & Minuman",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3659",
    "h": "变质",
    "p": "biànzhì",
-   "m": "basi, rusak (makanan)"
+   "m": "basi, rusak (makanan)",
+   "ex": "牛奶放太久会变质。 Niúnǎi fàng tài jiǔ huì biànzhì. — Susu yang disimpan terlalu lama bisa basi."
   },
   {
    "id": "3758",
    "h": "盛",
    "p": "chéng",
-   "m": "mengisi (makanan ke wadah)"
+   "m": "mengisi (makanan ke wadah)",
+   "ex": "妈妈给我盛了一碗饭。 Māma gěi wǒ chéngle yì wǎn fàn. — Ibu mengambilkanku semangkuk nasi."
   },
   {
    "id": "3826",
    "h": "醋",
    "p": "cù",
-   "m": "cuka"
+   "m": "cuka",
+   "ex": "吃饺子要蘸醋。 Chī jiǎozi yào zhàn cù. — Makan pangsit dicocol cuka."
   },
   {
    "id": "3827",
    "h": "脆",
    "p": "cuì",
-   "m": "renyah; garing"
+   "m": "renyah; garing",
+   "ex": "这个苹果又脆又甜。 Zhège píngguǒ yòu cuì yòu tián. — Apel ini renyah dan manis."
   },
   {
    "id": "3865",
    "h": "蛋白质",
    "p": "dànbáizhì",
-   "m": "protein"
+   "m": "protein",
+   "ex": "鸡蛋含有丰富的蛋白质。 Jīdàn hányǒu fēngfù de dànbáizhì. — Telur mengandung banyak protein."
   },
   {
    "id": "3900",
    "h": "电饭锅",
    "p": "diànfànguō",
-   "m": "penanak nasi listrik, rice cooker"
+   "m": "penanak nasi listrik, rice cooker",
+   "ex": "用电饭锅做饭很方便。 Yòng diànfànguō zuò fàn hěn fāngbiàn. — Memasak nasi dengan rice cooker sangat praktis."
   },
   {
    "id": "3989",
    "h": "粉",
    "p": "fěn",
-   "m": "bubuk, tepung; merah muda"
+   "m": "bubuk, tepung; merah muda",
+   "ex": "她喜欢粉色的衣服。 Tā xǐhuan fěnsè de yīfu. — Dia suka baju berwarna merah muda."
   },
   {
    "id": "4163",
    "h": "花生",
    "p": "huāshēng",
-   "m": "kacang tanah"
+   "m": "kacang tanah",
+   "ex": "我对花生过敏。 Wǒ duì huāshēng guòmǐn. — Aku alergi kacang tanah."
   },
   {
    "id": "4206",
    "h": "饥饿",
    "p": "jī’è",
-   "m": "lapar, kelaparan"
+   "m": "lapar, kelaparan",
+   "ex": "世界上还有很多人在忍受饥饿。 Shìjiè shang hái yǒu hěn duō rén zài rěnshòu jī’è. — Di dunia masih banyak orang yang menanggung kelaparan."
   },
   {
    "id": "4230",
    "h": "家常",
    "p": "jiācháng",
-   "m": "sehari-hari (masakan rumahan, obrolan ringan)"
+   "m": "sehari-hari (masakan rumahan, obrolan ringan)",
+   "ex": "我最喜欢吃妈妈做的家常菜。 Wǒ zuì xǐhuan chī māma zuò de jiāchángcài. — Aku paling suka masakan rumahan buatan ibu."
   },
   {
    "id": "4268",
    "h": "酱",
    "p": "jiàng",
-   "m": "saus, pasta; mengasinkan dengan kecap"
+   "m": "saus, pasta; mengasinkan dengan kecap",
+   "ex": "吃饺子的时候要蘸点儿酱。 Chī jiǎozi de shíhou yào zhàn diǎnr jiàng. — Saat makan pangsit dicocol sedikit saus."
   },
   {
    "id": "4269",
    "h": "酱油",
    "p": "jiàngyóu",
-   "m": "kecap asin"
+   "m": "kecap asin",
+   "ex": "菜里再放一点儿酱油。 Cài li zài fàng yìdiǎnr jiàngyóu. — Tambahkan sedikit kecap asin lagi ke masakan."
   },
   {
    "id": "4332",
    "h": "酒精",
    "p": "jiǔjīng",
-   "m": "alkohol"
+   "m": "alkohol",
+   "ex": "用酒精擦一下伤口。 Yòng jiǔjīng cā yíxià shāngkǒu. — Bersihkan lukanya dengan alkohol."
   },
   {
    "id": "4333",
    "h": "酒水",
    "p": "jiǔshuǐ",
-   "m": "minuman (beralkohol dan lainnya)"
+   "m": "minuman (beralkohol dan lainnya)",
+   "ex": "饭钱不包括酒水。 Fànqián bù bāokuò jiǔshuǐ. — Harga makanan tidak termasuk minuman."
   },
   {
    "id": "4383",
    "h": "可口",
    "p": "kěkǒu",
-   "m": "enak, lezat"
+   "m": "enak, lezat",
+   "ex": "妈妈做的菜很可口。 Māma zuò de cài hěn kěkǒu. — Masakan ibu sangat lezat."
   },
   {
    "id": "4393",
    "h": "口感",
    "p": "kǒugǎn",
-   "m": "tekstur rasa (di mulut)"
+   "m": "tekstur rasa (di mulut)",
+   "ex": "这种面包的口感很好。 Zhè zhǒng miànbāo de kǒugǎn hěn hǎo. — Tekstur roti ini sangat enak."
   },
   {
    "id": "4411",
    "h": "辣椒",
    "p": "làjiāo",
-   "m": "cabai"
+   "m": "cabai",
+   "ex": "四川人很喜欢吃辣椒。 Sìchuān rén hěn xǐhuan chī làjiāo. — Orang Sichuan sangat suka makan cabai."
   },
   {
    "id": "4512",
    "h": "面粉",
    "p": "miànfěn",
-   "m": "tepung terigu"
+   "m": "tepung terigu",
+   "ex": "做饺子要用面粉。 Zuò jiǎozi yào yòng miànfěn. — Membuat pangsit memakai tepung terigu."
   },
   {
    "id": "4542",
    "h": "奶粉",
    "p": "nǎifěn",
-   "m": "susu bubuk"
+   "m": "susu bubuk",
+   "ex": "我给孩子买了一罐奶粉。 Wǒ gěi háizi mǎile yí guàn nǎifěn. — Aku membelikan anakku sekaleng susu bubuk."
   },
   {
    "id": "4574",
    "h": "泡",
    "p": "pào",
-   "m": "gelembung; merendam, menyeduh"
+   "m": "gelembung; merendam, menyeduh",
+   "ex": "我给你泡一杯茶吧。 Wǒ gěi nǐ pào yì bēi chá ba. — Biar kuseduhkan secangkir teh untukmu."
   },
   {
    "id": "4596",
    "h": "品尝",
    "p": "pǐncháng",
-   "m": "mencicipi"
+   "m": "mencicipi",
+   "ex": "欢迎大家来品尝我们的新菜。 Huānyíng dàjiā lái pǐncháng wǒmen de xīn cài. — Silakan semua datang mencicipi menu baru kami."
   },
   {
    "id": "4627",
    "h": "气味",
    "p": "qìwèi",
-   "m": "bau, aroma"
+   "m": "bau, aroma",
+   "ex": "厨房里有一股奇怪的气味。 Chúfáng li yǒu yì gǔ qíguài de qìwèi. — Ada bau aneh di dapur."
   },
   {
    "id": "4656",
    "h": "清淡",
    "p": "qīngdàn",
-   "m": "ringan, tidak berminyak (makanan)"
+   "m": "ringan, tidak berminyak (makanan)",
+   "ex": "医生让我吃得清淡一点儿。 Yīshēng ràng wǒ chī de qīngdàn yìdiǎnr. — Dokter menyuruhku makan yang lebih ringan."
   },
   {
    "id": "4792",
    "h": "食欲",
    "p": "shíyù",
-   "m": "nafsu makan"
+   "m": "nafsu makan",
+   "ex": "天太热，我没有食欲。 Tiān tài rè, wǒ méiyǒu shíyù. — Cuaca terlalu panas, aku tidak berselera makan."
   },
   {
    "id": "4825",
    "h": "薯片",
    "p": "shǔpiàn",
-   "m": "keripik kentang"
+   "m": "keripik kentang",
+   "ex": "少吃点儿薯片，对身体不好。 Shǎo chī diǎnr shǔpiàn, duì shēntǐ bù hǎo. — Kurangi makan keripik kentang, tidak baik untuk tubuh."
   },
   {
    "id": "4866",
    "h": "汤圆",
    "p": "tāngyuán",
-   "m": "onde-onde kuah (tangyuan)"
+   "m": "onde-onde kuah (tangyuan)",
+   "ex": "元宵节要吃汤圆。 Yuánxiāojié yào chī tāngyuán. — Saat Cap Go Meh orang makan onde-onde kuah."
   },
   {
    "id": "4867",
    "h": "糖果",
    "p": "tángguǒ",
-   "m": "permen"
+   "m": "permen",
+   "ex": "孩子们最喜欢吃糖果。 Háizimen zuì xǐhuan chī tángguǒ. — Anak-anak paling suka makan permen."
   },
   {
    "id": "4874",
    "h": "套餐",
    "p": "tàocān",
-   "m": "paket menu, paket layanan"
+   "m": "paket menu, paket layanan",
+   "ex": "这个套餐包括一个汉堡和一杯可乐。 Zhège tàocān bāokuò yí ge hànbǎo hé yì bēi kělè. — Paket ini termasuk satu burger dan segelas kola."
   },
   {
    "id": "4973",
    "h": "维生素",
    "p": "wéishēngsù",
-   "m": "vitamin"
+   "m": "vitamin",
+   "ex": "水果里有丰富的维生素。 Shuǐguǒ li yǒu fēngfù de wéishēngsù. — Buah-buahan kaya akan vitamin."
   },
   {
    "id": "4983",
    "h": "胃口",
    "p": "wèikǒu",
-   "m": "nafsu makan; selera"
+   "m": "nafsu makan; selera",
+   "ex": "这几天我胃口不好。 Zhè jǐ tiān wǒ wèikǒu bù hǎo. — Beberapa hari ini nafsu makanku kurang."
   },
   {
    "id": "5035",
    "h": "香肠",
    "p": "xiāngcháng",
-   "m": "sosis"
+   "m": "sosis",
+   "ex": "早餐我吃了两根香肠。 Zǎocān wǒ chīle liǎng gēn xiāngcháng. — Sarapan aku makan dua batang sosis."
   },
   {
    "id": "5118",
    "h": "宴会",
    "p": "yànhuì",
-   "m": "jamuan, pesta"
+   "m": "jamuan, pesta",
+   "ex": "我们参加了一个宴会。 Wǒmen cānjiāle yí ge yànhuì. — Kami menghadiri sebuah jamuan."
   },
   {
    "id": "5184",
    "h": "饮用水",
    "p": "yǐnyòngshuǐ",
-   "m": "air minum"
+   "m": "air minum",
+   "ex": "这里的饮用水很干净。 Zhèli de yǐnyòngshuǐ hěn gānjìng. — Air minum di sini sangat bersih."
   },
   {
    "id": "5192",
    "h": "用餐",
    "p": "yòngcān",
-   "m": "bersantap"
+   "m": "bersantap",
+   "ex": "请在这里用餐。 Qǐng zài zhèli yòngcān. — Silakan bersantap di sini."
   },
   {
    "id": "5224",
    "h": "元宵",
    "p": "yuánxiāo",
-   "m": "Cap Go Meh; kue onde (yuanxiao)"
+   "m": "Cap Go Meh; kue onde (yuanxiao)",
+   "ex": "正月十五要吃元宵。 Zhēngyuè shíwǔ yào chī yuánxiāo. — Pada tanggal lima belas bulan pertama orang makan kue onde."
   },
   {
    "id": "5255",
    "h": "炸",
    "p": "zhà",
-   "m": "menggoreng (deep fry)"
+   "m": "menggoreng (deep fry)",
+   "ex": "妈妈在厨房里炸鸡翅。 Māma zài chúfáng li zhà jīchì. — Ibu sedang menggoreng sayap ayam di dapur."
   },
   {
    "id": "5270",
    "h": "招待",
    "p": "zhāodài",
-   "m": "menjamu"
+   "m": "menjamu",
+   "ex": "他热情地招待了我们。 Tā rèqíng de zhāodàile wǒmen. — Dia menjamu kami dengan ramah."
   },
   {
    "id": "5298",
    "h": "脂肪",
    "p": "zhīfáng",
-   "m": "lemak"
+   "m": "lemak",
+   "ex": "这种食物含有很多脂肪。 Zhè zhǒng shíwù hányǒu hěn duō zhīfáng. — Makanan ini mengandung banyak lemak."
   },
   {
    "id": "5337",
    "h": "粥",
    "p": "zhōu",
-   "m": "bubur"
+   "m": "bubur",
+   "ex": "生病的时候喝点儿粥吧。 Shēngbìng de shíhou hē diǎnr zhōu ba. — Saat sakit, makanlah sedikit bubur."
   },
   {
    "id": "5391",
    "h": "粽子",
    "p": "zòngzi",
-   "m": "bakcang (zongzi)"
+   "m": "bakcang (zongzi)",
+   "ex": "端午节要吃粽子。 Duānwǔjié yào chī zòngzi. — Saat festival Peh Cun orang makan bakcang."
   }
  ]
 }

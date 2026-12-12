@@ -2,211 +2,245 @@
  "id": "hsk6-49",
  "title": "HSK 6 · Bab 49: Kata Tugas (3/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4977",
    "h": "未",
    "p": "wèi",
-   "m": "belum"
+   "m": "belum",
+   "ex": "这个问题尚未解决。 Zhège wèntí shàng wèi jiějué. — Masalah ini belum terselesaikan."
   },
   {
    "id": "4978",
    "h": "未必",
    "p": "wèibì",
-   "m": "belum tentu"
+   "m": "belum tentu",
+   "ex": "贵的东西未必都好。 Guì de dōngxi wèibì dōu hǎo. — Barang mahal belum tentu semuanya bagus."
   },
   {
    "id": "4980",
    "h": "为此",
    "p": "wèicǐ",
-   "m": "untuk itu"
+   "m": "untuk itu",
+   "ex": "他想去中国留学，为此努力学习汉语。 Tā xiǎng qù Zhōngguó liúxué, wèicǐ nǔlì xuéxí Hànyǔ. — Dia ingin kuliah di Tiongkok, untuk itu dia giat belajar bahasa Mandarin."
   },
   {
    "id": "4981",
    "h": "为何",
    "p": "wèihé",
-   "m": "mengapa"
+   "m": "mengapa",
+   "ex": "你为何不早点儿告诉我？ Nǐ wèihé bù zǎo diǎnr gàosu wǒ? — Mengapa kamu tidak memberitahuku lebih awal?"
   },
   {
    "id": "5033",
    "h": "限于",
    "p": "xiànyú",
-   "m": "terbatas pada"
+   "m": "terbatas pada",
+   "ex": "这次活动只限于本校学生。 Zhè cì huódòng zhǐ xiànyú běn xiào xuésheng. — Kegiatan ini terbatas hanya untuk murid sekolah ini."
   },
   {
    "id": "5128",
    "h": "要么",
    "p": "yàome",
-   "m": "atau (salah satu)"
+   "m": "atau (salah satu)",
+   "ex": "要么你去，要么我去。 Yàome nǐ qù, yàome wǒ qù. — Kalau bukan kamu yang pergi, aku yang pergi."
   },
   {
    "id": "5131",
    "h": "也好",
    "p": "yěhǎo",
-   "m": "juga baik; entah ... entah ..."
+   "m": "juga baik; entah ... entah ...",
+   "ex": "你来也好，不来也好，我都不介意。 Nǐ lái yěhǎo, bù lái yěhǎo, wǒ dōu bú jièyì. — Entah kamu datang atau tidak, aku tidak keberatan."
   },
   {
    "id": "5134",
    "h": "业",
    "p": "yè",
-   "m": "(akhiran: industri, usaha)"
+   "m": "(akhiran: industri, usaha)",
+   "ex": "他在旅游业工作了十年。 Tā zài lǚyóuyè gōngzuòle shí nián. — Dia bekerja di industri pariwisata selama sepuluh tahun."
   },
   {
    "id": "5136",
    "h": "依旧",
    "p": "yījiù",
-   "m": "tetap seperti dulu"
+   "m": "tetap seperti dulu",
+   "ex": "多年不见，他依旧那么年轻。 Duō nián bú jiàn, tā yījiù nàme niánqīng. — Bertahun-tahun tidak bertemu, dia tetap awet muda."
   },
   {
    "id": "5141",
    "h": "一一",
    "p": "yīyī",
-   "m": "satu per satu"
+   "m": "satu per satu",
+   "ex": "老师一一回答了学生的问题。 Lǎoshī yīyī huídále xuésheng de wèntí. — Guru menjawab pertanyaan murid satu per satu."
   },
   {
    "id": "5147",
    "h": "一道",
    "p": "yídào",
-   "m": "bersama-sama"
+   "m": "bersama-sama",
+   "ex": "我们一道去吃饭吧。 Wǒmen yídào qù chī fàn ba. — Ayo kita makan bersama."
   },
   {
    "id": "5150",
    "h": "一律",
    "p": "yílǜ",
-   "m": "semuanya tanpa kecuali"
+   "m": "semuanya tanpa kecuali",
+   "ex": "外来车辆一律不准进入。 Wàilái chēliàng yílǜ bù zhǔn jìnrù. — Semua kendaraan dari luar tanpa kecuali dilarang masuk."
   },
   {
    "id": "5154",
    "h": "一向",
    "p": "yíxiàng",
-   "m": "selalu, selama ini"
+   "m": "selalu, selama ini",
+   "ex": "他一向很守时。 Tā yíxiàng hěn shǒushí. — Dia selama ini selalu tepat waktu."
   },
   {
    "id": "5156",
    "h": "一再",
    "p": "yízài",
-   "m": "berulang kali"
+   "m": "berulang kali",
+   "ex": "我一再提醒他，他还是忘了。 Wǒ yízài tíxǐng tā, tā háishi wàng le. — Aku sudah berulang kali mengingatkannya, dia tetap lupa."
   },
   {
    "id": "5159",
    "h": "以便",
    "p": "yǐbiàn",
-   "m": "agar, supaya"
+   "m": "agar, supaya",
+   "ex": "请留下电话号码，以便我们联系你。 Qǐng liúxià diànhuà hàomǎ, yǐbiàn wǒmen liánxì nǐ. — Silakan tinggalkan nomor telepon agar kami bisa menghubungimu."
   },
   {
    "id": "5160",
    "h": "以免",
    "p": "yǐmiǎn",
-   "m": "agar tidak"
+   "m": "agar tidak",
+   "ex": "出门多穿点儿，以免感冒。 Chūmén duō chuān diǎnr, yǐmiǎn gǎnmào. — Pakai baju lebih tebal saat keluar agar tidak masuk angin."
   },
   {
    "id": "5165",
    "h": "一口气",
    "p": "yìkǒuqì",
-   "m": "sekaligus, dalam satu tarikan napas"
+   "m": "sekaligus, dalam satu tarikan napas",
+   "ex": "他一口气跑到了山顶。 Tā yìkǒuqì pǎodàole shāndǐng. — Dia berlari ke puncak gunung tanpa berhenti."
   },
   {
    "id": "5171",
    "h": "一同",
    "p": "yìtóng",
-   "m": "bersama-sama"
+   "m": "bersama-sama",
+   "ex": "我们一同去机场接他。 Wǒmen yìtóng qù jīchǎng jiē tā. — Kami bersama-sama ke bandara menjemputnya."
   },
   {
    "id": "5172",
    "h": "易于",
    "p": "yìyú",
-   "m": "mudah untuk"
+   "m": "mudah untuk",
+   "ex": "这本教材易于理解。 Zhè běn jiàocái yìyú lǐjiě. — Buku pelajaran ini mudah dipahami."
   },
   {
    "id": "5174",
    "h": "因",
    "p": "yīn",
-   "m": "karena"
+   "m": "karena",
+   "ex": "比赛因天气原因取消了。 Bǐsài yīn tiānqì yuányīn qǔxiāo le. — Pertandingan dibatalkan karena alasan cuaca."
   },
   {
    "id": "5202",
    "h": "犹如",
    "p": "yóurú",
-   "m": "seperti, bagaikan"
+   "m": "seperti, bagaikan",
+   "ex": "这里的风景犹如一幅画。 Zhèli de fēngjǐng yóurú yì fú huà. — Pemandangan di sini bagaikan sebuah lukisan."
   },
   {
    "id": "5206",
    "h": "于",
    "p": "yú",
-   "m": "di, pada; daripada"
+   "m": "di, pada; daripada",
+   "ex": "这座大桥建于一九五七年。 Zhè zuò dàqiáo jiàn yú yī jiǔ wǔ qī nián. — Jembatan besar ini dibangun pada tahun 1957."
   },
   {
    "id": "5208",
    "h": "与其",
    "p": "yǔqí",
-   "m": "daripada"
+   "m": "daripada",
+   "ex": "与其在家等，不如出去找找。 Yǔqí zài jiā děng, bùrú chūqu zhǎozhao. — Daripada menunggu di rumah, lebih baik keluar mencarinya."
   },
   {
    "id": "5215",
    "h": "原本",
    "p": "yuánběn",
-   "m": "semula, sebenarnya"
+   "m": "semula, sebenarnya",
+   "ex": "我原本打算今天走，后来改了计划。 Wǒ yuánběn dǎsuàn jīntiān zǒu, hòulái gǎile jìhuà. — Semula aku berencana berangkat hari ini, lalu rencananya berubah."
   },
   {
    "id": "5225",
    "h": "源于",
    "p": "yuányú",
-   "m": "berasal dari"
+   "m": "berasal dari",
+   "ex": "这个故事源于一个真实事件。 Zhège gùshi yuányú yí ge zhēnshí shìjiàn. — Cerita ini berasal dari sebuah kejadian nyata."
   },
   {
    "id": "5243",
    "h": "再三",
    "p": "zàisān",
-   "m": "berulang-ulang"
+   "m": "berulang-ulang",
+   "ex": "考虑再三，我决定接受这份工作。 Kǎolǜ zàisān, wǒ juédìng jiēshòu zhè fèn gōngzuò. — Setelah berulang kali mempertimbangkan, aku memutuskan menerima pekerjaan ini."
   },
   {
    "id": "5253",
    "h": "则",
    "p": "zé",
-   "m": "maka; tetapi"
+   "m": "maka; tetapi",
+   "ex": "学习如逆水行舟，不进则退。 Xuéxí rú nì shuǐ xíng zhōu, bú jìn zé tuì. — Belajar ibarat mendayung melawan arus, tidak maju maka mundur."
   },
   {
    "id": "5299",
    "h": "之所以",
    "p": "zhīsuǒyǐ",
-   "m": "alasan mengapa ..."
+   "m": "alasan mengapa ...",
+   "ex": "他之所以成功，是因为他非常努力。 Tā zhīsuǒyǐ chénggōng, shì yīnwèi tā fēicháng nǔlì. — Dia berhasil karena dia sangat bekerja keras."
   },
   {
    "id": "5306",
    "h": "只得",
    "p": "zhǐdé",
-   "m": "terpaksa"
+   "m": "terpaksa",
+   "ex": "最后一班车走了，我只得打车回家。 Zuìhòu yì bān chē zǒu le, wǒ zhǐdé dǎchē huí jiā. — Bus terakhir sudah berangkat, aku terpaksa naik taksi pulang."
   },
   {
    "id": "5308",
    "h": "只顾",
    "p": "zhǐgù",
-   "m": "hanya memikirkan"
+   "m": "hanya memikirkan",
+   "ex": "他只顾玩手机，不理别人。 Tā zhǐgù wán shǒujī, bù lǐ biérén. — Dia hanya sibuk main ponsel, mengacuhkan orang lain."
   },
   {
    "id": "5319",
    "h": "至于",
    "p": "zhìyú",
-   "m": "sampai pada; adapun"
+   "m": "sampai pada; adapun",
+   "ex": "我负责买票，至于住的地方，你来安排。 Wǒ fùzé mǎi piào, zhìyú zhù de dìfang, nǐ lái ānpái. — Aku urus tiketnya, adapun tempat menginap, kamu yang atur."
   },
   {
    "id": "5334",
    "h": "众所周知",
    "p": "zhòngsuǒzhōuzhī",
-   "m": "seperti diketahui semua orang"
+   "m": "seperti diketahui semua orang",
+   "ex": "众所周知，吸烟有害健康。 Zhòngsuǒzhōuzhī, xīyān yǒuhài jiànkāng. — Seperti yang diketahui semua orang, merokok berbahaya bagi kesehatan."
   },
   {
    "id": "5390",
    "h": "总算",
    "p": "zǒngsuàn",
-   "m": "akhirnya"
+   "m": "akhirnya",
+   "ex": "等了一个小时，车总算来了。 Děngle yí ge xiǎoshí, chē zǒngsuàn lái le. — Setelah menunggu satu jam, akhirnya kendaraannya datang."
   },
   {
    "id": "5394",
    "h": "足以",
    "p": "zúyǐ",
-   "m": "cukup untuk"
+   "m": "cukup untuk",
+   "ex": "这些钱足以买一辆车。 Zhèxiē qián zúyǐ mǎi yí liàng chē. — Uang ini cukup untuk membeli sebuah mobil."
   }
  ]
 }

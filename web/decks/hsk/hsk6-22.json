@@ -2,223 +2,259 @@
  "id": "hsk6-22",
  "title": "HSK 6 · Bab 22: Alam, Cuaca & Hewan (2/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4420",
    "h": "狼",
    "p": "láng",
-   "m": "serigala"
+   "m": "serigala",
+   "ex": "晚上山里有狼。 Wǎnshang shān li yǒu láng. — Malam hari di gunung ada serigala."
   },
   {
    "id": "4425",
    "h": "老鼠",
    "p": "lǎoshǔ",
-   "m": "tikus"
+   "m": "tikus",
+   "ex": "厨房里有一只老鼠。 Chúfáng li yǒu yì zhī lǎoshǔ. — Di dapur ada seekor tikus."
   },
   {
    "id": "4428",
    "h": "雷",
    "p": "léi",
-   "m": "guntur, petir"
+   "m": "guntur, petir",
+   "ex": "外面电闪雷鸣。 Wàimiàn diànshǎn léimíng. — Di luar kilat menyambar dan guntur menggelegar."
   },
   {
    "id": "4448",
    "h": "两极",
    "p": "liǎngjí",
-   "m": "dua kutub"
+   "m": "dua kutub",
+   "ex": "地球有南北两极。 Dìqiú yǒu nán běi liǎngjí. — Bumi punya dua kutub, utara dan selatan."
   },
   {
    "id": "4452",
    "h": "淋",
    "p": "lín",
-   "m": "mengguyur, kehujanan"
+   "m": "mengguyur, kehujanan",
+   "ex": "我没带伞，被雨淋湿了。 Wǒ méi dài sǎn, bèi yǔ línshī le. — Aku tidak bawa payung, basah kuyup kehujanan."
   },
   {
    "id": "4474",
    "h": "绿化",
    "p": "lǜhuà",
-   "m": "menghijaukan"
+   "m": "menghijaukan",
+   "ex": "城市绿化做得很好。 Chéngshì lǜhuà zuò de hěn hǎo. — Penghijauan kota dilakukan dengan sangat baik."
   },
   {
    "id": "4485",
    "h": "蚂蚁",
    "p": "mǎyǐ",
-   "m": "semut"
+   "m": "semut",
+   "ex": "地上有很多蚂蚁。 Dì shang yǒu hěn duō mǎyǐ. — Di tanah ada banyak semut."
   },
   {
    "id": "4496",
    "h": "煤",
    "p": "méi",
-   "m": "batu bara"
+   "m": "batu bara",
+   "ex": "以前人们用煤做饭。 Yǐqián rénmen yòng méi zuò fàn. — Dulu orang memasak dengan batu bara."
   },
   {
    "id": "4497",
    "h": "梅花",
    "p": "méihuā",
-   "m": "bunga plum"
+   "m": "bunga plum",
+   "ex": "冬天梅花开了。 Dōngtiān méihuā kāi le. — Di musim dingin bunga plum mekar."
   },
   {
    "id": "4504",
    "h": "蜜蜂",
    "p": "mìfēng",
-   "m": "lebah"
+   "m": "lebah",
+   "ex": "蜜蜂在花丛中飞来飞去。 Mìfēng zài huācóng zhōng fēi lái fēi qù. — Lebah terbang ke sana kemari di antara bunga."
   },
   {
    "id": "4538",
    "h": "母",
    "p": "mǔ",
-   "m": "betina, induk"
+   "m": "betina, induk",
+   "ex": "院子里有几只母鸡。 Yuànzi li yǒu jǐ zhī mǔjī. — Di halaman ada beberapa ekor ayam betina."
   },
   {
    "id": "4540",
    "h": "木材",
    "p": "mùcái",
-   "m": "kayu (bahan)"
+   "m": "kayu (bahan)",
+   "ex": "这些木材是用来做家具的。 Zhèxiē mùcái shì yònglái zuò jiājù de. — Kayu-kayu ini dipakai untuk membuat perabot."
   },
   {
    "id": "4553",
    "h": "能量",
    "p": "néngliàng",
-   "m": "energi"
+   "m": "energi",
+   "ex": "早餐给我们一天的能量。 Zǎocān gěi wǒmen yì tiān de néngliàng. — Sarapan memberi kita energi untuk seharian."
   },
   {
    "id": "4554",
    "h": "能源",
    "p": "néngyuán",
-   "m": "sumber energi"
+   "m": "sumber energi",
+   "ex": "太阳能是一种清洁能源。 Tàiyángnéng shì yì zhǒng qīngjié néngyuán. — Tenaga surya adalah sumber energi yang bersih."
   },
   {
    "id": "4555",
    "h": "泥",
    "p": "ní",
-   "m": "lumpur, tanah liat"
+   "m": "lumpur, tanah liat",
+   "ex": "下雨后路上都是泥。 Xià yǔ hòu lù shang dōu shì ní. — Setelah hujan jalanan penuh lumpur."
   },
   {
    "id": "4560",
    "h": "农产品",
    "p": "nóngchǎnpǐn",
-   "m": "hasil pertanian"
+   "m": "hasil pertanian",
+   "ex": "这里的农产品很有名。 Zhèli de nóngchǎnpǐn hěn yǒumíng. — Hasil pertanian di sini sangat terkenal."
   },
   {
    "id": "4562",
    "h": "农田",
    "p": "nóngtián",
-   "m": "sawah, lahan pertanian"
+   "m": "sawah, lahan pertanian",
+   "ex": "农田里种满了水稻。 Nóngtián li zhòngmǎnle shuǐdào. — Sawah penuh ditanami padi."
   },
   {
    "id": "4563",
    "h": "暖",
    "p": "nuǎn",
-   "m": "hangat; menghangatkan"
+   "m": "hangat; menghangatkan",
+   "ex": "春天来了，天气暖了。 Chūntiān lái le, tiānqì nuǎn le. — Musim semi datang, cuaca menjadi hangat."
   },
   {
    "id": "4567",
    "h": "排放",
    "p": "páifàng",
-   "m": "membuang (limbah, emisi)"
+   "m": "membuang (limbah, emisi)",
+   "ex": "工厂不能随便排放废水。 Gōngchǎng bù néng suíbiàn páifàng fèishuǐ. — Pabrik tidak boleh sembarangan membuang limbah cair."
   },
   {
    "id": "4604",
    "h": "坡",
    "p": "pō",
-   "m": "lereng; landai"
+   "m": "lereng; landai",
+   "ex": "这个坡太陡了，骑车上不去。 Zhège pō tài dǒu le, qí chē shàng bu qù. — Tanjakan ini terlalu curam, tidak bisa dinaiki dengan sepeda."
   },
   {
    "id": "4610",
    "h": "扑灭",
    "p": "pūmiè",
-   "m": "memadamkan (api)"
+   "m": "memadamkan (api)",
+   "ex": "消防员很快扑灭了大火。 Xiāofángyuán hěn kuài pūmièle dàhuǒ. — Petugas pemadam dengan cepat memadamkan kebakaran besar itu."
   },
   {
    "id": "4626",
    "h": "气体",
    "p": "qìtǐ",
-   "m": "gas"
+   "m": "gas",
+   "ex": "这种气体对人体有害。 Zhè zhǒng qìtǐ duì réntǐ yǒuhài. — Gas ini berbahaya bagi tubuh manusia."
   },
   {
    "id": "4666",
    "h": "晴朗",
    "p": "qínglǎng",
-   "m": "cerah"
+   "m": "cerah",
+   "ex": "今天天气晴朗。 Jīntiān tiānqì qínglǎng. — Hari ini cuacanya cerah."
   },
   {
    "id": "4686",
    "h": "燃料",
    "p": "ránliào",
-   "m": "bahan bakar"
+   "m": "bahan bakar",
+   "ex": "汽车用的燃料越来越贵。 Qìchē yòng de ránliào yuè lái yuè guì. — Bahan bakar mobil semakin mahal."
   },
   {
    "id": "4714",
    "h": "融化",
    "p": "rónghuà",
-   "m": "mencair, meleleh"
+   "m": "mencair, meleleh",
+   "ex": "太阳出来了，雪慢慢融化了。 Tàiyáng chūlai le, xuě mànmàn rónghuà le. — Matahari muncul, salju perlahan mencair."
   },
   {
    "id": "4735",
    "h": "鲨鱼",
    "p": "shāyú",
-   "m": "ikan hiu"
+   "m": "ikan hiu",
+   "ex": "海里有鲨鱼，不要游太远。 Hǎi li yǒu shāyú, búyào yóu tài yuǎn. — Di laut ada hiu, jangan berenang terlalu jauh."
   },
   {
    "id": "4737",
    "h": "山顶",
    "p": "shāndǐng",
-   "m": "puncak gunung"
+   "m": "puncak gunung",
+   "ex": "我们终于爬上了山顶，看到了日出。 Wǒmen zhōngyú páshangle shāndǐng, kàndàole rìchū. — Kami akhirnya mendaki sampai puncak gunung dan melihat matahari terbit."
   },
   {
    "id": "4738",
    "h": "山峰",
    "p": "shānfēng",
-   "m": "puncak gunung"
+   "m": "puncak gunung",
+   "ex": "远处的山峰被白雪覆盖。 Yuǎnchù de shānfēng bèi báixuě fùgài. — Puncak gunung di kejauhan tertutup salju putih."
   },
   {
    "id": "4739",
    "h": "山坡",
    "p": "shānpō",
-   "m": "lereng gunung"
+   "m": "lereng gunung",
+   "ex": "山坡上开满了野花。 Shānpō shang kāimǎnle yěhuā. — Lereng gunung penuh dengan bunga liar."
   },
   {
    "id": "4741",
    "h": "闪电",
    "p": "shǎndiàn",
-   "m": "kilat"
+   "m": "kilat",
+   "ex": "一道闪电划过天空。 Yí dào shǎndiàn huáguò tiānkōng. — Sebuah kilat membelah langit."
   },
   {
    "id": "4773",
    "h": "生态",
    "p": "shēngtài",
-   "m": "ekologi"
+   "m": "ekologi",
+   "ex": "我们要保护生态环境。 Wǒmen yào bǎohù shēngtài huánjìng. — Kita harus melindungi lingkungan ekologis."
   },
   {
    "id": "4777",
    "h": "湿度",
    "p": "shīdù",
-   "m": "kelembapan"
+   "m": "kelembapan",
+   "ex": "南方空气的湿度很大。 Nánfāng kōngqì de shīdù hěn dà. — Kelembapan udara di selatan sangat tinggi."
   },
   {
    "id": "4780",
    "h": "狮子",
    "p": "shīzi",
-   "m": "singa"
+   "m": "singa",
+   "ex": "动物园里有两只狮子。 Dòngwùyuán li yǒu liǎng zhī shīzi. — Di kebun binatang ada dua ekor singa."
   },
   {
    "id": "4791",
    "h": "石油",
    "p": "shíyóu",
-   "m": "minyak bumi"
+   "m": "minyak bumi",
+   "ex": "石油价格又上涨了。 Shíyóu jiàgé yòu shàngzhǎng le. — Harga minyak bumi naik lagi."
   },
   {
    "id": "4817",
    "h": "受灾",
    "p": "shòuzāi",
-   "m": "terkena bencana"
+   "m": "terkena bencana",
+   "ex": "洪水使很多村子受灾。 Hóngshuǐ shǐ hěn duō cūnzi shòuzāi. — Banjir membuat banyak desa terkena bencana."
   },
   {
    "id": "4833",
    "h": "水稻",
    "p": "shuǐdào",
-   "m": "padi"
+   "m": "padi",
+   "ex": "南方的农民种水稻。 Nánfāng de nóngmín zhòng shuǐdào. — Petani di selatan menanam padi."
   }
  ]
 }

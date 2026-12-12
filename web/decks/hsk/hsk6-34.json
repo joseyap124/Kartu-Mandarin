@@ -2,223 +2,259 @@
  "id": "hsk6-34",
  "title": "HSK 6 · Bab 34: Berpikir & Berbicara (2/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4370",
    "h": "看好",
    "p": "kànhǎo",
-   "m": "optimis terhadap (prospek)"
+   "m": "optimis terhadap (prospek)",
+   "ex": "大家都很看好这个年轻人。 Dàjiā dōu hěn kànhǎo zhège niánqīngrén. — Semua orang optimis terhadap anak muda ini."
   },
   {
    "id": "4371",
    "h": "看似",
    "p": "kànsì",
-   "m": "tampaknya"
+   "m": "tampaknya",
+   "ex": "这道题看似简单，其实很难。 Zhè dào tí kànsì jiǎndān, qíshí hěn nán. — Soal ini tampaknya mudah, padahal sulit."
   },
   {
    "id": "4372",
    "h": "看中",
    "p": "kànzhòng",
-   "m": "tertarik pada, memilih"
+   "m": "tertarik pada, memilih",
+   "ex": "她看中了一件红色的大衣。 Tā kànzhòngle yí jiàn hóngsè de dàyī. — Dia tertarik pada sebuah mantel merah."
   },
   {
    "id": "4373",
    "h": "看重",
    "p": "kànzhòng",
-   "m": "menganggap penting"
+   "m": "menganggap penting",
+   "ex": "公司很看重员工的能力。 Gōngsī hěn kànzhòng yuángōng de nénglì. — Perusahaan sangat menganggap penting kemampuan karyawan."
   },
   {
    "id": "4377",
    "h": "考核",
    "p": "kǎohé",
-   "m": "menilai (kinerja)"
+   "m": "menilai (kinerja)",
+   "ex": "公司每年都会考核员工。 Gōngsī měi nián dōu huì kǎohé yuángōng. — Perusahaan menilai kinerja karyawan setiap tahun."
   },
   {
    "id": "4385",
    "h": "渴望",
    "p": "kěwàng",
-   "m": "mendambakan"
+   "m": "mendambakan",
+   "ex": "孩子们渴望得到父母的关心。 Háizimen kěwàng dédào fùmǔ de guānxīn. — Anak-anak mendambakan perhatian orang tua."
   },
   {
    "id": "4396",
    "h": "口头",
    "p": "kǒutóu",
-   "m": "lisan"
+   "m": "lisan",
+   "ex": "这只是一个口头约定。 Zhè zhǐshì yí ge kǒutóu yuēdìng. — Ini hanya janji lisan."
   },
   {
    "id": "4400",
    "h": "夸",
    "p": "kuā",
-   "m": "memuji; membual"
+   "m": "memuji; membual",
+   "ex": "老师夸我进步很快。 Lǎoshī kuā wǒ jìnbù hěn kuài. — Guru memujiku karena kemajuanku cepat."
   },
   {
    "id": "4401",
    "h": "夸奖",
    "p": "kuājiǎng",
-   "m": "memuji"
+   "m": "memuji",
+   "ex": "老师夸奖他作业写得好。 Lǎoshī kuājiǎng tā zuòyè xiě de hǎo. — Guru memujinya karena PR-nya bagus."
   },
   {
    "id": "4430",
    "h": "理",
    "p": "lǐ",
-   "m": "alur, logika; mengurus, merapikan"
+   "m": "alur, logika; mengurus, merapikan",
+   "ex": "他生气了，谁也不理。 Tā shēngqì le, shéi yě bù lǐ. — Dia marah, tidak menghiraukan siapa pun."
   },
   {
    "id": "4433",
    "h": "理念",
    "p": "lǐniàn",
-   "m": "konsep, filosofi"
+   "m": "konsep, filosofi",
+   "ex": "我很认同这家公司的理念。 Wǒ hěn rèntóng zhè jiā gōngsī de lǐniàn. — Aku sangat setuju dengan filosofi perusahaan ini."
   },
   {
    "id": "4434",
    "h": "理性",
    "p": "lǐxìng",
-   "m": "rasional; rasio, nalar"
+   "m": "rasional; rasio, nalar",
+   "ex": "遇到问题要理性思考。 Yùdào wèntí yào lǐxìng sīkǎo. — Saat menghadapi masalah harus berpikir rasional."
   },
   {
    "id": "4437",
    "h": "立场",
    "p": "lìchǎng",
-   "m": "pendirian, posisi"
+   "m": "pendirian, posisi",
+   "ex": "在这个问题上，我的立场很明确。 Zài zhège wèntí shang, wǒ de lìchǎng hěn míngquè. — Dalam masalah ini, pendirianku sangat jelas."
   },
   {
    "id": "4445",
    "h": "联想",
    "p": "liánxiǎng",
-   "m": "mengasosiasikan"
+   "m": "mengasosiasikan",
+   "ex": "看到雪，我就联想到了家乡。 Kàndào xuě, wǒ jiù liánxiǎng dàole jiāxiāng. — Melihat salju, aku teringat kampung halaman."
   },
   {
    "id": "4451",
    "h": "料",
    "p": "liào",
-   "m": "memperkirakan, menduga"
+   "m": "memperkirakan, menduga",
+   "ex": "没料到他会来。 Méi liàodào tā huì lái. — Tidak disangka dia akan datang."
   },
   {
    "id": "4514",
    "h": "描绘",
    "p": "miáohuì",
-   "m": "melukiskan, menggambarkan"
+   "m": "melukiskan, menggambarkan",
+   "ex": "这幅画描绘了农村的生活。 Zhè fú huà miáohuìle nóngcūn de shēnghuó. — Lukisan ini melukiskan kehidupan desa."
   },
   {
    "id": "4515",
    "h": "描写",
    "p": "miáoxiě",
-   "m": "mendeskripsikan"
+   "m": "mendeskripsikan",
+   "ex": "作者描写了一个美丽的小城。 Zuòzhě miáoxiěle yí ge měilì de xiǎo chéng. — Penulis mendeskripsikan sebuah kota kecil yang indah."
   },
   {
    "id": "4549",
    "h": "内涵",
    "p": "nèihán",
-   "m": "makna tersirat, kedalaman"
+   "m": "makna tersirat, kedalaman",
+   "ex": "这首诗的内涵很丰富。 Zhè shǒu shī de nèihán hěn fēngfù. — Makna yang tersirat dalam puisi ini sangat kaya."
   },
   {
    "id": "4571",
    "h": "盼望",
    "p": "pànwàng",
-   "m": "mengharapkan"
+   "m": "mengharapkan",
+   "ex": "孩子们盼望着放假。 Háizimen pànwàngzhe fàngjià. — Anak-anak sangat mengharapkan liburan."
   },
   {
    "id": "4588",
    "h": "片面",
    "p": "piànmiàn",
-   "m": "sepihak, berat sebelah"
+   "m": "sepihak, berat sebelah",
+   "ex": "你的看法有点儿片面。 Nǐ de kànfǎ yǒudiǎnr piànmiàn. — Pandanganmu agak sepihak."
   },
   {
    "id": "4601",
    "h": "评估",
    "p": "pínggū",
-   "m": "menilai, mengevaluasi"
+   "m": "menilai, mengevaluasi",
+   "ex": "专家正在评估这个项目的风险。 Zhuānjiā zhèngzài pínggū zhège xiàngmù de fēngxiǎn. — Para ahli sedang menilai risiko proyek ini."
   },
   {
    "id": "4602",
    "h": "评论",
    "p": "pínglùn",
-   "m": "mengomentari; komentar, ulasan"
+   "m": "mengomentari; komentar, ulasan",
+   "ex": "很多网友在下面评论。 Hěn duō wǎngyǒu zài xiàmiàn pínglùn. — Banyak warganet berkomentar di bawahnya."
   },
   {
    "id": "4613",
    "h": "期望",
    "p": "qīwàng",
-   "m": "mengharapkan; harapan"
+   "m": "mengharapkan; harapan",
+   "ex": "父母对他的期望很高。 Fùmǔ duì tā de qīwàng hěn gāo. — Harapan orang tua terhadapnya sangat tinggi."
   },
   {
    "id": "4621",
    "h": "启发",
    "p": "qǐfā",
-   "m": "memberi inspirasi"
+   "m": "memberi inspirasi",
+   "ex": "老师的话给了我很大的启发。 Lǎoshī de huà gěile wǒ hěn dà de qǐfā. — Kata-kata guru memberiku inspirasi besar."
   },
   {
    "id": "4663",
    "h": "倾向",
    "p": "qīngxiàng",
-   "m": "cenderung; kecenderungan"
+   "m": "cenderung; kecenderungan",
+   "ex": "他倾向于选择第二个方案。 Tā qīngxiàng yú xuǎnzé dì èr ge fāng'àn. — Dia cenderung memilih rencana kedua."
   },
   {
    "id": "4673",
    "h": "区分",
    "p": "qūfēn",
-   "m": "membedakan"
+   "m": "membedakan",
+   "ex": "我区分不了这两个字。 Wǒ qūfēn bùliǎo zhè liǎng ge zì. — Aku tidak bisa membedakan dua aksara ini."
   },
   {
    "id": "4703",
    "h": "认错",
    "p": "rèncuò",
-   "m": "mengaku salah"
+   "m": "mengaku salah",
+   "ex": "做错了事就要认错。 Zuò cuòle shì jiù yào rèncuò. — Kalau berbuat salah harus mengaku salah."
   },
   {
    "id": "4704",
    "h": "认定",
    "p": "rèndìng",
-   "m": "menetapkan, menganggap pasti"
+   "m": "menetapkan, menganggap pasti",
+   "ex": "警方认定他是这起事故的责任人。 Jǐngfāng rèndìng tā shì zhè qǐ shìgù de zérènrén. — Polisi menetapkan dia sebagai penanggung jawab kecelakaan ini."
   },
   {
    "id": "4705",
    "h": "认可",
    "p": "rènkě",
-   "m": "mengakui, menyetujui"
+   "m": "mengakui, menyetujui",
+   "ex": "他的能力得到了老板的认可。 Tā de nénglì dédàole lǎobǎn de rènkě. — Kemampuannya diakui oleh bos."
   },
   {
    "id": "4706",
    "h": "认同",
    "p": "rèntóng",
-   "m": "setuju, mengakui"
+   "m": "setuju, mengakui",
+   "ex": "我不太认同你的观点。 Wǒ bú tài rèntóng nǐ de guāndiǎn. — Aku kurang setuju dengan pandanganmu."
   },
   {
    "id": "4707",
    "h": "认知",
    "p": "rènzhī",
-   "m": "mengenali, kognisi"
+   "m": "mengenali, kognisi",
+   "ex": "孩子的认知能力发展得很快。 Háizi de rènzhī nénglì fāzhǎn de hěn kuài. — Kemampuan kognitif anak berkembang sangat cepat."
   },
   {
    "id": "4761",
    "h": "设想",
    "p": "shèxiǎng",
-   "m": "membayangkan; rencana"
+   "m": "membayangkan; rencana",
+   "ex": "这只是我的一个设想。 Zhè zhǐ shì wǒ de yí ge shèxiǎng. — Ini hanya salah satu gagasanku."
   },
   {
    "id": "4768",
    "h": "审美",
    "p": "shěnměi",
-   "m": "estetika, menilai keindahan"
+   "m": "estetika, menilai keindahan",
+   "ex": "每个人的审美都不一样。 Měi ge rén de shěnměi dōu bù yíyàng. — Selera estetika setiap orang berbeda-beda."
   },
   {
    "id": "4781",
    "h": "识",
    "p": "shí",
-   "m": "mengenal, mengetahui"
+   "m": "mengenal, mengetahui",
+   "ex": "他识字不多。 Tā shízì bù duō. — Dia tidak banyak mengenal aksara."
   },
   {
    "id": "4783",
    "h": "识别",
    "p": "shíbié",
-   "m": "mengenali, mengidentifikasi"
+   "m": "mengenali, mengidentifikasi",
+   "ex": "这个软件能识别人脸。 Zhège ruǎnjiàn néng shíbié rénliǎn. — Perangkat lunak ini bisa mengenali wajah."
   },
   {
    "id": "4785",
    "h": "实话",
    "p": "shíhuà",
-   "m": "kata-kata jujur"
+   "m": "kata-kata jujur",
+   "ex": "你跟我说实话吧。 Nǐ gēn wǒ shuō shíhuà ba. — Katakan yang sebenarnya padaku."
   }
  ]
 }

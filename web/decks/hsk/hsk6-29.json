@@ -2,163 +2,189 @@
  "id": "hsk6-29",
  "title": "HSK 6 · Bab 29: Teknologi & Media (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4688",
    "h": "热点",
    "p": "rèdiǎn",
-   "m": "isu hangat, tempat populer"
+   "m": "isu hangat, tempat populer",
+   "ex": "这个话题成了网上的热点。 Zhège huàtí chéngle wǎng shang de rèdiǎn. — Topik ini menjadi isu hangat di internet."
   },
   {
    "id": "4689",
    "h": "热度",
    "p": "rèdù",
-   "m": "panas, popularitas"
+   "m": "panas, popularitas",
+   "ex": "这部电影的热度一直很高。 Zhè bù diànyǐng de rèdù yìzhí hěn gāo. — Popularitas film ini terus tinggi."
   },
   {
    "id": "4692",
    "h": "热线",
    "p": "rèxiàn",
-   "m": "saluran siaga (hotline)"
+   "m": "saluran siaga (hotline)",
+   "ex": "有问题可以打服务热线。 Yǒu wèntí kěyǐ dǎ fúwù rèxiàn. — Kalau ada masalah, bisa menelepon hotline layanan."
   },
   {
    "id": "4693",
    "h": "热议",
    "p": "rèyì",
-   "m": "diperbincangkan hangat"
+   "m": "diperbincangkan hangat",
+   "ex": "这件事引起了网友热议。 Zhè jiàn shì yǐnqǐle wǎngyǒu rèyì. — Kejadian ini menjadi perbincangan hangat warganet."
   },
   {
    "id": "4694",
    "h": "人工智能",
    "p": "réngōng zhìnéng",
-   "m": "kecerdasan buatan (AI)"
+   "m": "kecerdasan buatan (AI)",
+   "ex": "人工智能改变了我们的生活。 Réngōng zhìnéng gǎibiànle wǒmen de shēnghuó. — Kecerdasan buatan telah mengubah hidup kita."
   },
   {
    "id": "4732",
    "h": "扫描",
    "p": "sǎomiáo",
-   "m": "memindai"
+   "m": "memindai",
+   "ex": "用手机扫描二维码就能付款。 Yòng shǒujī sǎomiáo èrwéimǎ jiù néng fùkuǎn. — Pindai kode QR dengan ponsel untuk membayar."
   },
   {
    "id": "4760",
    "h": "摄像",
    "p": "shèxiàng",
-   "m": "merekam video"
+   "m": "merekam video",
+   "ex": "会场里禁止摄像。 Huìchǎng li jìnzhǐ shèxiàng. — Di ruang pertemuan dilarang merekam video."
   },
   {
    "id": "4762",
    "h": "摄像头",
    "p": "shèxiàngtóu",
-   "m": "kamera (webcam, CCTV)"
+   "m": "kamera (webcam, CCTV)",
+   "ex": "路口装了很多摄像头。 Lùkǒu zhuāngle hěn duō shèxiàngtóu. — Di persimpangan dipasang banyak kamera pengawas."
   },
   {
    "id": "4829",
    "h": "数字化",
    "p": "shùzìhuà",
-   "m": "digitalisasi"
+   "m": "digitalisasi",
+   "ex": "图书馆正在推进数字化。 Túshūguǎn zhèngzài tuījìn shùzìhuà. — Perpustakaan sedang mendorong digitalisasi."
   },
   {
    "id": "4886",
    "h": "体系",
    "p": "tǐxì",
-   "m": "sistem"
+   "m": "sistem",
+   "ex": "这个国家的教育体系很完善。 Zhège guójiā de jiàoyù tǐxì hěn wánshàn. — Sistem pendidikan negara ini sangat lengkap."
   },
   {
    "id": "4892",
    "h": "天文",
    "p": "tiānwén",
-   "m": "astronomi"
+   "m": "astronomi",
+   "ex": "他对天文很感兴趣。 Tā duì tiānwén hěn gǎn xìngqù. — Dia sangat tertarik pada astronomi."
   },
   {
    "id": "4905",
    "h": "通话",
    "p": "tōnghuà",
-   "m": "bercakap di telepon"
+   "m": "bercakap di telepon",
+   "ex": "我们通话了半个小时。 Wǒmen tōnghuàle bàn ge xiǎoshí. — Kami bertelepon selama setengah jam."
   },
   {
    "id": "4906",
    "h": "通信",
    "p": "tōngxìn",
-   "m": "berkirim surat; berkomunikasi"
+   "m": "berkirim surat; berkomunikasi",
+   "ex": "以前我们经常通信。 Yǐqián wǒmen jīngcháng tōngxìn. — Dulu kami sering berkirim surat."
   },
   {
    "id": "4907",
    "h": "通讯",
    "p": "tōngxùn",
-   "m": "komunikasi; berita (reportase)"
+   "m": "komunikasi; berita (reportase)",
+   "ex": "地震以后，通讯中断了。 Dìzhèn yǐhòu, tōngxùn zhōngduàn le. — Setelah gempa, komunikasi terputus."
   },
   {
    "id": "4932",
    "h": "图像",
    "p": "túxiàng",
-   "m": "gambar, citra"
+   "m": "gambar, citra",
+   "ex": "电视的图像不太清楚。 Diànshì de túxiàng bú tài qīngchu. — Gambar televisinya kurang jelas."
   },
   {
    "id": "4961",
    "h": "网",
    "p": "wǎng",
-   "m": "jaring; internet; menjaring"
+   "m": "jaring; internet; menjaring",
+   "ex": "渔民们正在海上撒网。 Yúmínmen zhèngzài hǎi shang sā wǎng. — Para nelayan sedang menebar jaring di laut."
   },
   {
    "id": "4986",
    "h": "文档",
    "p": "wéndàng",
-   "m": "dokumen (file)"
+   "m": "dokumen (file)",
+   "ex": "请把文档发到我的邮箱。 Qǐng bǎ wéndàng fādào wǒ de yóuxiāng. — Tolong kirim dokumennya ke emailku."
   },
   {
    "id": "5064",
    "h": "新媒体",
    "p": "xīnméitǐ",
-   "m": "media baru"
+   "m": "media baru",
+   "ex": "新媒体改变了人们获取信息的方式。 Xīnméitǐ gǎibiànle rénmen huòqǔ xìnxī de fāngshì. — Media baru mengubah cara orang mendapatkan informasi."
   },
   {
    "id": "5099",
    "h": "压缩",
    "p": "yāsuō",
-   "m": "memampatkan, mengompres"
+   "m": "memampatkan, mengompres",
+   "ex": "这个文件太大了，需要压缩一下。 Zhège wénjiàn tài dà le, xūyào yāsuō yíxià. — File ini terlalu besar, perlu dikompres."
   },
   {
    "id": "5185",
    "h": "印",
    "p": "yìn",
-   "m": "cap, bekas; mencetak"
+   "m": "cap, bekas; mencetak",
+   "ex": "他在书上印了自己的名字。 Tā zài shū shang yìnle zìjǐ de míngzi. — Dia mencetak namanya sendiri di buku itu."
   },
   {
    "id": "5236",
    "h": "运行",
    "p": "yùnxíng",
-   "m": "beroperasi, berjalan (sistem); bergerak (orbit)"
+   "m": "beroperasi, berjalan (sistem); bergerak (orbit)",
+   "ex": "新地铁线下个月开始运行。 Xīn dìtiěxiàn xià ge yuè kāishǐ yùnxíng. — Jalur kereta bawah tanah baru mulai beroperasi bulan depan."
   },
   {
    "id": "5257",
    "h": "粘贴",
    "p": "zhāntiē",
-   "m": "menempelkan (paste)"
+   "m": "menempelkan (paste)",
+   "ex": "把这段文字复制粘贴到文档里。 Bǎ zhè duàn wénzì fùzhì zhāntiē dào wéndàng li. — Salin dan tempel teks ini ke dalam dokumen."
   },
   {
    "id": "5345",
    "h": "主播",
    "p": "zhǔbō",
-   "m": "menyiarkan; penyiar, streamer"
+   "m": "menyiarkan; penyiar, streamer",
+   "ex": "她是一名网络主播。 Tā shì yì míng wǎngluò zhǔbō. — Dia seorang streamer online."
   },
   {
    "id": "5360",
    "h": "专利",
    "p": "zhuānlì",
-   "m": "paten"
+   "m": "paten",
+   "ex": "他发明的机器获得了专利。 Tā fāmíng de jīqì huòdéle zhuānlì. — Mesin yang ditemukannya memperoleh paten."
   },
   {
    "id": "5364",
    "h": "转换",
    "p": "zhuǎnhuàn",
-   "m": "mengubah, mengonversi"
+   "m": "mengubah, mengonversi",
+   "ex": "这个软件可以把文字转换成声音。 Zhège ruǎnjiàn kěyǐ bǎ wénzì zhuǎnhuàn chéng shēngyīn. — Perangkat lunak ini bisa mengubah teks menjadi suara."
   },
   {
    "id": "5380",
    "h": "字幕",
    "p": "zìmù",
-   "m": "teks terjemahan (subtitle)"
+   "m": "teks terjemahan (subtitle)",
+   "ex": "这部电影有中文字幕。 Zhè bù diànyǐng yǒu Zhōngwén zìmù. — Film ini ada subtitle bahasa Mandarin."
   }
  ]
 }

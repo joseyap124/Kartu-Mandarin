@@ -2,211 +2,245 @@
  "id": "hsk6-26",
  "title": "HSK 6 · Bab 26: Hobi, Olahraga & Seni (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3619",
    "h": "扮演",
    "p": "bànyǎn",
-   "m": "memerankan"
+   "m": "memerankan",
+   "ex": "她在电影里扮演一个医生。 Tā zài diànyǐng li bànyǎn yí ge yīshēng. — Dia memerankan seorang dokter di film itu."
   },
   {
    "id": "3621",
    "h": "棒球",
    "p": "bàngqiú",
-   "m": "bisbol"
+   "m": "bisbol",
+   "ex": "棒球在日本很受欢迎。 Bàngqiú zài Rìběn hěn shòu huānyíng. — Bisbol sangat populer di Jepang."
   },
   {
    "id": "3635",
    "h": "悲剧",
    "p": "bēijù",
-   "m": "tragedi"
+   "m": "tragedi",
+   "ex": "这部电影是一个悲剧。 Zhè bù diànyǐng shì yí ge bēijù. — Film ini adalah sebuah tragedi."
   },
   {
    "id": "3664",
    "h": "博览会",
    "p": "bólǎnhuì",
-   "m": "pameran besar, ekspo"
+   "m": "pameran besar, ekspo",
+   "ex": "我们公司参加了这次博览会。 Wǒmen gōngsī cānjiāle zhè cì bólǎnhuì. — Perusahaan kami ikut ekspo kali ini."
   },
   {
    "id": "3707",
    "h": "参展",
    "p": "cānzhǎn",
-   "m": "ikut pameran"
+   "m": "ikut pameran",
+   "ex": "这次有两百家公司参展。 Zhè cì yǒu liǎngbǎi jiā gōngsī cānzhǎn. — Kali ini ada dua ratus perusahaan yang ikut pameran."
   },
   {
    "id": "3730",
    "h": "场次",
    "p": "chǎngcì",
-   "m": "jumlah pertunjukan, jadwal tayang"
+   "m": "jumlah pertunjukan, jadwal tayang",
+   "ex": "这部电影今天有五个场次。 Zhè bù diànyǐng jīntiān yǒu wǔ ge chǎngcì. — Film ini hari ini ada lima jadwal tayang."
   },
   {
    "id": "3780",
    "h": "抽奖",
    "p": "chōujiǎng",
-   "m": "undian berhadiah"
+   "m": "undian berhadiah",
+   "ex": "年会上有抽奖活动。 Niánhuì shang yǒu chōujiǎng huódòng. — Di acara tahunan ada undian berhadiah."
   },
   {
    "id": "3785",
    "h": "出场",
    "p": "chūchǎng",
-   "m": "tampil, masuk arena"
+   "m": "tampil, masuk arena",
+   "ex": "明星一出场，观众就欢呼起来。 Míngxīng yì chūchǎng, guānzhòng jiù huānhū qilai. — Begitu bintang itu tampil, penonton langsung bersorak."
   },
   {
    "id": "3885",
    "h": "灯笼",
    "p": "dēnglong",
-   "m": "lampion"
+   "m": "lampion",
+   "ex": "元宵节街上挂满了灯笼。 Yuánxiāojié jiē shang guàmǎnle dēnglong. — Saat Cap Go Meh jalanan penuh lampion."
   },
   {
    "id": "3897",
    "h": "典礼",
    "p": "diǎnlǐ",
-   "m": "upacara"
+   "m": "upacara",
+   "ex": "毕业典礼在下周举行。 Bìyè diǎnlǐ zài xià zhōu jǔxíng. — Upacara wisuda diadakan minggu depan."
   },
   {
    "id": "3906",
    "h": "钓鱼",
    "p": "diàoyú",
-   "m": "memancing ikan"
+   "m": "memancing ikan",
+   "ex": "爷爷周末喜欢去河边钓鱼。 Yéye zhōumò xǐhuan qù hé biān diàoyú. — Kakek suka memancing di tepi sungai pada akhir pekan."
   },
   {
    "id": "3919",
    "h": "动漫",
    "p": "dòngmàn",
-   "m": "animasi dan komik"
+   "m": "animasi dan komik",
+   "ex": "很多年轻人喜欢日本动漫。 Hěn duō niánqīngrén xǐhuan Rìběn dòngmàn. — Banyak anak muda menyukai anime dan komik Jepang."
   },
   {
    "id": "3921",
    "h": "动听",
    "p": "dòngtīng",
-   "m": "merdu"
+   "m": "merdu",
+   "ex": "她的歌声很动听。 Tā de gēshēng hěn dòngtīng. — Suara nyanyiannya sangat merdu."
   },
   {
    "id": "3977",
    "h": "放飞",
    "p": "fàngfēi",
-   "m": "menerbangkan, melepas (layang-layang, burung)"
+   "m": "menerbangkan, melepas (layang-layang, burung)",
+   "ex": "孩子们在公园里放飞风筝。 Háizimen zài gōngyuán li fàngfēi fēngzheng. — Anak-anak menerbangkan layang-layang di taman."
   },
   {
    "id": "4014",
    "h": "改编",
    "p": "gǎibiān",
-   "m": "mengadaptasi"
+   "m": "mengadaptasi",
+   "ex": "这部电视剧是根据小说改编的。 Zhè bù diànshìjù shì gēnjù xiǎoshuō gǎibiān de. — Serial TV ini diadaptasi dari novel."
   },
   {
    "id": "4042",
    "h": "歌唱",
    "p": "gēchàng",
-   "m": "bernyanyi"
+   "m": "bernyanyi",
+   "ex": "孩子们在大声歌唱。 Háizimen zài dàshēng gēchàng. — Anak-anak bernyanyi dengan suara lantang."
   },
   {
    "id": "4110",
    "h": "国歌",
    "p": "guógē",
-   "m": "lagu kebangsaan"
+   "m": "lagu kebangsaan",
+   "ex": "比赛前要唱国歌。 Bǐsài qián yào chàng guógē. — Sebelum pertandingan menyanyikan lagu kebangsaan."
   },
   {
    "id": "4164",
    "h": "滑冰",
    "p": "huábīng",
-   "m": "berseluncur es"
+   "m": "berseluncur es",
+   "ex": "冬天我们去湖上滑冰。 Dōngtiān wǒmen qù hú shang huábīng. — Musim dingin kami berseluncur es di danau."
   },
   {
    "id": "4165",
    "h": "滑行",
    "p": "huáxíng",
-   "m": "meluncur"
+   "m": "meluncur",
+   "ex": "飞机在跑道上滑行。 Fēijī zài pǎodào shang huáxíng. — Pesawat meluncur di landasan."
   },
   {
    "id": "4166",
    "h": "滑雪",
    "p": "huáxuě",
-   "m": "bermain ski"
+   "m": "bermain ski",
+   "ex": "我第一次滑雪就摔倒了。 Wǒ dì yī cì huáxuě jiù shuāidǎo le. — Pertama kali bermain ski aku langsung jatuh."
   },
   {
    "id": "4190",
    "h": "绘画",
    "p": "huìhuà",
-   "m": "melukis; lukisan"
+   "m": "melukis; lukisan",
+   "ex": "她对绘画很感兴趣。 Tā duì huìhuà hěn gǎn xìngqù. — Dia sangat tertarik pada seni lukis."
   },
   {
    "id": "4223",
    "h": "季军",
    "p": "jìjūn",
-   "m": "juara ketiga"
+   "m": "juara ketiga",
+   "ex": "我们队获得了季军。 Wǒmen duì huòdéle jìjūn. — Tim kami meraih juara ketiga."
   },
   {
    "id": "4266",
    "h": "奖牌",
    "p": "jiǎngpái",
-   "m": "medali"
+   "m": "medali",
+   "ex": "他在比赛中获得了一块奖牌。 Tā zài bǐsài zhōng huòdéle yí kuài jiǎngpái. — Dia meraih sebuah medali dalam pertandingan."
   },
   {
    "id": "4267",
    "h": "奖品",
    "p": "jiǎngpǐn",
-   "m": "hadiah (lomba)"
+   "m": "hadiah (lomba)",
+   "ex": "第一名的奖品是一台电脑。 Dì yī míng de jiǎngpǐn shì yì tái diànnǎo. — Hadiah juara pertama adalah sebuah komputer."
   },
   {
    "id": "4291",
    "h": "节奏",
    "p": "jiézòu",
-   "m": "irama, tempo"
+   "m": "irama, tempo",
+   "ex": "这首歌的节奏很快。 Zhè shǒu gē de jiézòu hěn kuài. — Irama lagu ini sangat cepat."
   },
   {
    "id": "4301",
    "h": "金牌",
    "p": "jīnpái",
-   "m": "medali emas"
+   "m": "medali emas",
+   "ex": "她获得了两枚金牌。 Tā huòdéle liǎng méi jīnpái. — Dia meraih dua medali emas."
   },
   {
    "id": "4328",
    "h": "竞赛",
    "p": "jìngsài",
-   "m": "berlomba; kompetisi"
+   "m": "berlomba; kompetisi",
+   "ex": "他参加了数学竞赛。 Tā cānjiāle shùxué jìngsài. — Dia mengikuti kompetisi matematika."
   },
   {
    "id": "4329",
    "h": "镜头",
    "p": "jìngtóu",
-   "m": "lensa kamera; adegan, shot"
+   "m": "lensa kamera; adegan, shot",
+   "ex": "这部电影有很多美丽的镜头。 Zhè bù diànyǐng yǒu hěn duō měilì de jìngtóu. — Film ini punya banyak adegan yang indah."
   },
   {
    "id": "4347",
    "h": "剧本",
    "p": "jùběn",
-   "m": "naskah drama, skenario"
+   "m": "naskah drama, skenario",
+   "ex": "这个剧本写得很好。 Zhège jùběn xiě de hěn hǎo. — Skenario ini ditulis dengan sangat baik."
   },
   {
    "id": "4349",
    "h": "俱乐部",
    "p": "jùlèbù",
-   "m": "klub"
+   "m": "klub",
+   "ex": "他参加了学校的足球俱乐部。 Tā cānjiāle xuéxiào de zúqiú jùlèbù. — Dia ikut klub sepak bola sekolah."
   },
   {
    "id": "4469",
    "h": "录制",
    "p": "lùzhì",
-   "m": "merekam (acara, lagu)"
+   "m": "merekam (acara, lagu)",
+   "ex": "歌手正在录制新歌。 Gēshǒu zhèngzài lùzhì xīn gē. — Penyanyi sedang merekam lagu baru."
   },
   {
    "id": "4491",
    "h": "漫画",
    "p": "mànhuà",
-   "m": "komik, kartun"
+   "m": "komik, kartun",
+   "ex": "我小时候喜欢看漫画。 Wǒ xiǎoshíhou xǐhuan kàn mànhuà. — Waktu kecil aku suka membaca komik."
   },
   {
    "id": "4518",
    "h": "民歌",
    "p": "míngē",
-   "m": "lagu rakyat"
+   "m": "lagu rakyat",
+   "ex": "奶奶会唱很多民歌。 Nǎinai huì chàng hěn duō míngē. — Nenek bisa menyanyikan banyak lagu rakyat."
   },
   {
    "id": "4533",
    "h": "模特儿",
    "p": "mótèr",
-   "m": "model (peragawati)"
+   "m": "model (peragawati)",
+   "ex": "她是一位时装模特儿。 Tā shì yí wèi shízhuāng mótèr. — Dia adalah seorang model busana."
   }
  ]
 }

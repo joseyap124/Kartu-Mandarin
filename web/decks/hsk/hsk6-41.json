@@ -2,295 +2,343 @@
  "id": "hsk6-41",
  "title": "HSK 6 · Bab 41: Kata Kerja & Tindakan (6/6)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "5120",
    "h": "仰",
    "p": "yǎng",
-   "m": "menengadah"
+   "m": "menengadah",
+   "ex": "他仰起头看天上的星星。 Tā yǎngqǐ tóu kàn tiān shang de xīngxing. — Dia menengadah melihat bintang di langit."
   },
   {
    "id": "5137",
    "h": "依赖",
    "p": "yīlài",
-   "m": "bergantung pada"
+   "m": "bergantung pada",
+   "ex": "孩子不能总依赖父母。 Háizi bù néng zǒng yīlài fùmǔ. — Anak tidak boleh selalu bergantung pada orang tua."
   },
   {
    "id": "5173",
    "h": "抑制",
    "p": "yìzhì",
-   "m": "menahan, menekan"
+   "m": "menahan, menekan",
+   "ex": "这种药可以抑制细菌生长。 Zhè zhǒng yào kěyǐ yìzhì xìjūn shēngzhǎng. — Obat ini bisa menekan pertumbuhan bakteri."
   },
   {
    "id": "5178",
    "h": "引",
    "p": "yǐn",
-   "m": "menuntun, mengutip; menarik"
+   "m": "menuntun, mengutip; menarik",
+   "ex": "他的话引起了大家的注意。 Tā de huà yǐnqǐle dàjiā de zhùyì. — Kata-katanya menarik perhatian semua orang."
   },
   {
    "id": "5179",
    "h": "隐藏",
    "p": "yǐncáng",
-   "m": "menyembunyikan"
+   "m": "menyembunyikan",
+   "ex": "他把礼物隐藏在床底下。 Tā bǎ lǐwù yǐncáng zài chuáng dǐxia. — Dia menyembunyikan hadiah di bawah tempat tidur."
   },
   {
    "id": "5180",
    "h": "引导",
    "p": "yǐndǎo",
-   "m": "membimbing, mengarahkan"
+   "m": "membimbing, mengarahkan",
+   "ex": "老师引导学生自己思考。 Lǎoshī yǐndǎo xuésheng zìjǐ sīkǎo. — Guru membimbing murid untuk berpikir sendiri."
   },
   {
    "id": "5181",
    "h": "引发",
    "p": "yǐnfā",
-   "m": "memicu"
+   "m": "memicu",
+   "ex": "这条新闻引发了很多讨论。 Zhè tiáo xīnwén yǐnfāle hěn duō tǎolùn. — Berita ini memicu banyak diskusi."
   },
   {
    "id": "5182",
    "h": "引入",
    "p": "yǐnrù",
-   "m": "memperkenalkan, memasukkan"
+   "m": "memperkenalkan, memasukkan",
+   "ex": "公司引入了新的管理方法。 Gōngsī yǐnrùle xīn de guǎnlǐ fāngfǎ. — Perusahaan memperkenalkan metode manajemen baru."
   },
   {
    "id": "5190",
    "h": "涌现",
    "p": "yǒngxiàn",
-   "m": "bermunculan"
+   "m": "bermunculan",
+   "ex": "这几年涌现出很多年轻作家。 Zhè jǐ nián yǒngxiàn chū hěn duō niánqīng zuòjiā. — Beberapa tahun ini bermunculan banyak penulis muda."
   },
   {
    "id": "5197",
    "h": "优化",
    "p": "yōuhuà",
-   "m": "mengoptimalkan"
+   "m": "mengoptimalkan",
+   "ex": "我们需要优化工作流程。 Wǒmen xūyào yōuhuà gōngzuò liúchéng. — Kita perlu mengoptimalkan alur kerja."
   },
   {
    "id": "5198",
    "h": "优先",
    "p": "yōuxiān",
-   "m": "mendahulukan, prioritas"
+   "m": "mendahulukan, prioritas",
+   "ex": "老人和孩子优先上车。 Lǎorén hé háizi yōuxiān shàng chē. — Lansia dan anak-anak didahulukan naik kendaraan."
   },
   {
    "id": "5204",
    "h": "有劲",
    "p": "yǒujìn",
-   "m": "bertenaga; menarik, asyik"
+   "m": "bertenaga; menarik, asyik",
+   "ex": "这个游戏越玩越有劲。 Zhège yóuxì yuè wán yuè yǒujìn. — Permainan ini makin dimainkan makin seru."
   },
   {
    "id": "5210",
    "h": "预定",
    "p": "yùdìng",
-   "m": "memesan (reservasi)"
+   "m": "memesan (reservasi)",
+   "ex": "我已经在网上预定了酒店。 Wǒ yǐjīng zài wǎng shang yùdìngle jiǔdiàn. — Aku sudah memesan hotel secara online."
   },
   {
    "id": "5228",
    "h": "约束",
    "p": "yuēshù",
-   "m": "mengekang, membatasi"
+   "m": "mengekang, membatasi",
+   "ex": "法律约束着每个人的行为。 Fǎlǜ yuēshùzhe měi ge rén de xíngwéi. — Hukum membatasi perilaku setiap orang."
   },
   {
    "id": "5248",
    "h": "遭到",
    "p": "zāodào",
-   "m": "mengalami (hal buruk), dikenai"
+   "m": "mengalami (hal buruk), dikenai",
+   "ex": "这个计划遭到了很多人的反对。 Zhège jìhuà zāodàole hěn duō rén de fǎnduì. — Rencana ini mendapat penolakan dari banyak orang."
   },
   {
    "id": "5249",
    "h": "遭受",
    "p": "zāoshòu",
-   "m": "menderita (kerugian, serangan)"
+   "m": "menderita (kerugian, serangan)",
+   "ex": "这个地区遭受了严重的旱灾。 Zhège dìqū zāoshòule yánzhòng de hànzāi. — Daerah ini menderita kekeringan parah."
   },
   {
    "id": "5250",
    "h": "遭遇",
    "p": "zāoyù",
-   "m": "mengalami (hal buruk); pengalaman pahit"
+   "m": "mengalami (hal buruk); pengalaman pahit",
+   "ex": "他在旅途中遭遇了车祸。 Tā zài lǚtú zhōng zāoyùle chēhuò. — Dia mengalami kecelakaan mobil dalam perjalanan."
   },
   {
    "id": "5252",
    "h": "造型",
    "p": "zàoxíng",
-   "m": "membentuk; bentuk, gaya"
+   "m": "membentuk; bentuk, gaya",
+   "ex": "这座建筑的造型很特别。 Zhè zuò jiànzhù de zàoxíng hěn tèbié. — Bentuk bangunan ini sangat unik."
   },
   {
    "id": "5254",
    "h": "扎",
    "p": "zhā",
-   "m": "menusuk; mengikat; menetap"
+   "m": "menusuk; mengikat; menetap",
+   "ex": "我的手被针扎了一下。 Wǒ de shǒu bèi zhēn zhāle yíxià. — Tanganku tertusuk jarum."
   },
   {
    "id": "5256",
    "h": "粘",
    "p": "zhān",
-   "m": "menempel, merekat"
+   "m": "menempel, merekat",
+   "ex": "糖粘在我的手上了。 Táng zhān zài wǒ de shǒu shang le. — Permennya menempel di tanganku."
   },
   {
    "id": "5261",
    "h": "占据",
    "p": "zhànjù",
-   "m": "menduduki, menguasai"
+   "m": "menduduki, menguasai",
+   "ex": "这家公司占据了很大的市场份额。 Zhè jiā gōngsī zhànjùle hěn dà de shìchǎng fèn'é. — Perusahaan ini menguasai pangsa pasar yang besar."
   },
   {
    "id": "5262",
    "h": "战胜",
    "p": "zhànshèng",
-   "m": "mengalahkan, menaklukkan"
+   "m": "mengalahkan, menaklukkan",
+   "ex": "我们一定能战胜困难。 Wǒmen yídìng néng zhànshèng kùnnan. — Kita pasti bisa menaklukkan kesulitan."
   },
   {
    "id": "5263",
    "h": "占有",
    "p": "zhànyǒu",
-   "m": "memiliki, menguasai"
+   "m": "memiliki, menguasai",
+   "ex": "他占有了大量的资料。 Tā zhànyǒule dàliàng de zīliào. — Dia memiliki banyak sekali bahan."
   },
   {
    "id": "5267",
    "h": "障碍",
    "p": "zhàng’ài",
-   "m": "rintangan; menghalangi"
+   "m": "rintangan; menghalangi",
+   "ex": "语言障碍让他很难交朋友。 Yǔyán zhàng'ài ràng tā hěn nán jiāo péngyou. — Hambatan bahasa membuatnya sulit berteman."
   },
   {
    "id": "5269",
    "h": "招",
    "p": "zhāo",
-   "m": "melambai, memanggil; menarik (perhatian)"
+   "m": "melambai, memanggil; menarik (perhatian)",
+   "ex": "我们公司在招人。 Wǒmen gōngsī zài zhāo rén. — Perusahaan kami sedang merekrut orang."
   },
   {
    "id": "5272",
    "h": "招手",
    "p": "zhāoshǒu",
-   "m": "melambaikan tangan"
+   "m": "melambaikan tangan",
+   "ex": "她站在门口向我招手。 Tā zhàn zài ménkǒu xiàng wǒ zhāoshǒu. — Dia berdiri di depan pintu melambaikan tangan kepadaku."
   },
   {
    "id": "5275",
    "h": "折",
    "p": "zhé",
-   "m": "melipat, mematahkan; diskon"
+   "m": "melipat, mematahkan; diskon",
+   "ex": "这件衣服打八折。 Zhè jiàn yīfu dǎ bā zhé. — Baju ini diskon dua puluh persen."
   },
   {
    "id": "5284",
    "h": "争夺",
    "p": "zhēngduó",
-   "m": "memperebutkan"
+   "m": "memperebutkan",
+   "ex": "两支球队正在争夺冠军。 Liǎng zhī qiúduì zhèngzài zhēngduó guànjūn. — Dua tim sedang memperebutkan gelar juara."
   },
   {
    "id": "5294",
    "h": "支",
    "p": "zhī",
-   "m": "menopang; mengulurkan; mengambil (uang), mengeluarkan"
+   "m": "menopang; mengulurkan; mengambil (uang), mengeluarkan",
+   "ex": "他用手支着头，在想问题。 Tā yòng shǒu zhīzhe tóu, zài xiǎng wèntí. — Dia menopang kepala dengan tangan sambil memikirkan masalah."
   },
   {
    "id": "5296",
    "h": "支撑",
    "p": "zhīchēng",
-   "m": "menopang"
+   "m": "menopang",
+   "ex": "几根柱子支撑着屋顶。 Jǐ gēn zhùzi zhīchēngzhe wūdǐng. — Beberapa tiang menopang atap."
   },
   {
    "id": "5307",
    "h": "指定",
    "p": "zhǐdìng",
-   "m": "menentukan, menunjuk"
+   "m": "menentukan, menunjuk",
+   "ex": "请在指定地点停车。 Qǐng zài zhǐdìng dìdiǎn tíngchē. — Silakan parkir di tempat yang ditentukan."
   },
   {
    "id": "5310",
    "h": "指示",
    "p": "zhǐshì",
-   "m": "menginstruksikan; instruksi"
+   "m": "menginstruksikan; instruksi",
+   "ex": "请按照老师的指示去做。 Qǐng ànzhào lǎoshī de zhǐshì qù zuò. — Silakan lakukan sesuai instruksi guru."
   },
   {
    "id": "5312",
    "h": "制",
    "p": "zhì",
-   "m": "membuat; membatasi"
+   "m": "membuat; membatasi",
+   "ex": "这些家具是用竹子制成的。 Zhèxiē jiājù shì yòng zhúzi zhìchéng de. — Perabot ini dibuat dari bambu."
   },
   {
    "id": "5322",
    "h": "中断",
    "p": "zhōngduàn",
-   "m": "terputus"
+   "m": "terputus",
+   "ex": "信号突然中断了。 Xìnhào tūrán zhōngduàn le. — Sinyalnya tiba-tiba terputus."
   },
   {
    "id": "5328",
    "h": "中",
    "p": "zhòng",
-   "m": "kena, tepat sasaran"
+   "m": "kena, tepat sasaran",
+   "ex": "他一枪就打中了目标。 Tā yì qiāng jiù dǎzhòngle mùbiāo. — Dia mengenai sasaran dengan sekali tembak."
   },
   {
    "id": "5346",
    "h": "主导",
    "p": "zhǔdǎo",
-   "m": "memimpin, mendominasi; peran utama"
+   "m": "memimpin, mendominasi; peran utama",
+   "ex": "年轻人在这个市场上占主导地位。 Niánqīngrén zài zhège shìchǎng shang zhàn zhǔdǎo dìwèi. — Anak muda mendominasi pasar ini."
   },
   {
    "id": "5362",
    "h": "专用",
    "p": "zhuānyòng",
-   "m": "untuk penggunaan khusus"
+   "m": "untuk penggunaan khusus",
+   "ex": "这是公交专用车道。 Zhè shì gōngjiāo zhuānyòng chēdào. — Ini adalah jalur khusus bus."
   },
   {
    "id": "5365",
    "h": "转交",
    "p": "zhuǎnjiāo",
-   "m": "meneruskan (barang ke orang lain)"
+   "m": "meneruskan (barang ke orang lain)",
+   "ex": "请把这封信转交给你的老师。 Qǐng bǎ zhè fēng xìn zhuǎnjiāo gěi nǐ de lǎoshī. — Tolong teruskan surat ini kepada gurumu."
   },
   {
    "id": "5366",
    "h": "转让",
    "p": "zhuǎnràng",
-   "m": "memindahtangankan"
+   "m": "memindahtangankan",
+   "ex": "他把店转让给了别人。 Tā bǎ diàn zhuǎnràng gěile biérén. — Dia memindahtangankan tokonya kepada orang lain."
   },
   {
    "id": "5368",
    "h": "转移",
    "p": "zhuǎnyí",
-   "m": "memindahkan, mengalihkan"
+   "m": "memindahkan, mengalihkan",
+   "ex": "他想转移大家的注意力。 Tā xiǎng zhuǎnyí dàjiā de zhùyìlì. — Dia ingin mengalihkan perhatian semua orang."
   },
   {
    "id": "5369",
    "h": "转",
    "p": "zhuàn",
-   "m": "berputar, memutar"
+   "m": "berputar, memutar",
+   "ex": "风车在风中不停地转。 Fēngchē zài fēng zhōng bù tíng de zhuàn. — Kincir angin terus berputar di tengah angin."
   },
   {
    "id": "5370",
    "h": "转动",
    "p": "zhuàndòng",
-   "m": "memutar, berputar"
+   "m": "memutar, berputar",
+   "ex": "钥匙转动不了，门打不开。 Yàoshi zhuàndòng bùliǎo, mén dǎ bu kāi. — Kuncinya tidak bisa diputar, pintunya tidak bisa dibuka."
   },
   {
    "id": "5371",
    "h": "装备",
    "p": "zhuāngbèi",
-   "m": "melengkapi; perlengkapan"
+   "m": "melengkapi; perlengkapan",
+   "ex": "爬雪山需要专业的装备。 Pá xuěshān xūyào zhuānyè de zhuāngbèi. — Mendaki gunung bersalju memerlukan perlengkapan profesional."
   },
   {
    "id": "5374",
    "h": "捉",
    "p": "zhuō",
-   "m": "menangkap"
+   "m": "menangkap",
+   "ex": "小时候我常在河边捉鱼。 Xiǎoshíhou wǒ cháng zài hébiān zhuō yú. — Waktu kecil aku sering menangkap ikan di tepi sungai."
   },
   {
    "id": "5384",
    "h": "自愿",
    "p": "zìyuàn",
-   "m": "sukarela"
+   "m": "sukarela",
+   "ex": "参加活动完全是自愿的。 Cānjiā huódòng wánquán shì zìyuàn de. — Ikut kegiatan ini sepenuhnya sukarela."
   },
   {
    "id": "5395",
    "h": "阻碍",
    "p": "zǔ’ài",
-   "m": "menghambat; hambatan"
+   "m": "menghambat; hambatan",
+   "ex": "缺少资金阻碍了公司的发展。 Quēshǎo zījīn zǔ'àile gōngsī de fāzhǎn. — Kekurangan dana menghambat perkembangan perusahaan."
   },
   {
    "id": "5396",
    "h": "阻挡",
    "p": "zǔdǎng",
-   "m": "menghadang"
+   "m": "menghadang",
+   "ex": "什么也阻挡不了他前进的脚步。 Shénme yě zǔdǎng bùliǎo tā qiánjìn de jiǎobù. — Tidak ada yang bisa menghadang langkahnya untuk maju."
   },
   {
    "id": "5399",
    "h": "钻",
    "p": "zuān",
-   "m": "mengebor, menembus; menekuni"
+   "m": "mengebor, menembus; menekuni",
+   "ex": "孩子钻到了桌子底下。 Háizi zuāndàole zhuōzi dǐxia. — Anak itu menyusup ke bawah meja."
   }
  ]
 }

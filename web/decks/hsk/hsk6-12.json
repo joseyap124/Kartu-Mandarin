@@ -2,163 +2,189 @@
  "id": "hsk6-12",
  "title": "HSK 6 · Bab 12: Angka, Ukuran & Kata Satuan (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4436",
    "h": "粒",
    "p": "lì",
-   "m": "butir; (kata satuan: butir)"
+   "m": "butir; (kata satuan: butir)",
+   "ex": "每次吃两粒药。 Měi cì chī liǎng lì yào. — Setiap kali minum dua butir obat."
   },
   {
    "id": "4438",
    "h": "力度",
    "p": "lìdù",
-   "m": "kekuatan, intensitas"
+   "m": "kekuatan, intensitas",
+   "ex": "政府加大了环保的力度。 Zhèngfǔ jiādàle huánbǎo de lìdù. — Pemerintah meningkatkan intensitas pelestarian lingkungan."
   },
   {
    "id": "4503",
    "h": "密度",
    "p": "mìdù",
-   "m": "kepadatan"
+   "m": "kepadatan",
+   "ex": "这个城市的人口密度很高。 Zhège chéngshì de rénkǒu mìdù hěn gāo. — Kepadatan penduduk kota ini sangat tinggi."
   },
   {
    "id": "4524",
    "h": "名额",
    "p": "míng’é",
-   "m": "kuota (jumlah tempat)"
+   "m": "kuota (jumlah tempat)",
+   "ex": "这次比赛的名额有限。 Zhè cì bǐsài de míng’é yǒuxiàn. — Kuota peserta lomba ini terbatas."
   },
   {
    "id": "4570",
    "h": "盘",
    "p": "pán",
-   "m": "(kata satuan: piring; ronde permainan)"
+   "m": "(kata satuan: piring; ronde permainan)",
+   "ex": "服务员端来了一盘饺子。 Fúwùyuán duānláile yì pán jiǎozi. — Pelayan membawakan sepiring pangsit."
   },
   {
    "id": "4595",
    "h": "频率",
    "p": "pínlǜ",
-   "m": "frekuensi"
+   "m": "frekuensi",
+   "ex": "心跳的频率有点儿快。 Xīntiào de pínlǜ yǒudiǎnr kuài. — Frekuensi detak jantung agak cepat."
   },
   {
    "id": "4599",
    "h": "平方",
    "p": "píngfāng",
-   "m": "kuadrat; meter persegi"
+   "m": "kuadrat; meter persegi",
+   "ex": "三的平方是九。 Sān de píngfāng shì jiǔ. — Tiga kuadrat adalah sembilan."
   },
   {
    "id": "4600",
    "h": "平方米",
    "p": "píngfāngmǐ",
-   "m": "meter persegi"
+   "m": "meter persegi",
+   "ex": "这个房间有二十平方米。 Zhège fángjiān yǒu èrshí píngfāngmǐ. — Kamar ini luasnya dua puluh meter persegi."
   },
   {
    "id": "4696",
    "h": "人均",
    "p": "rénjūn",
-   "m": "per orang, rata-rata per kapita"
+   "m": "per orang, rata-rata per kapita",
+   "ex": "这个城市人均收入很高。 Zhège chéngshì rénjūn shōurù hěn gāo. — Pendapatan per kapita kota ini sangat tinggi."
   },
   {
    "id": "4715",
    "h": "容量",
    "p": "róngliàng",
-   "m": "kapasitas"
+   "m": "kapasitas",
+   "ex": "这个硬盘的容量很大。 Zhège yìngpán de róngliàng hěn dà. — Kapasitas hard disk ini sangat besar."
   },
   {
    "id": "4742",
    "h": "扇",
    "p": "shàn",
-   "m": "(kata satuan untuk pintu, jendela)"
+   "m": "(kata satuan untuk pintu, jendela)",
+   "ex": "请把那扇窗户关上。 Qǐng bǎ nà shàn chuānghu guānshang. — Tolong tutup jendela itu."
   },
   {
    "id": "4769",
    "h": "升",
    "p": "shēng",
-   "m": "liter"
+   "m": "liter",
+   "ex": "这瓶水有一升。 Zhè píng shuǐ yǒu yì shēng. — Botol air ini isinya satu liter."
   },
   {
    "id": "4828",
    "h": "数目",
    "p": "shùmù",
-   "m": "jumlah, angka"
+   "m": "jumlah, angka",
+   "ex": "这笔钱的数目不小。 Zhè bǐ qián de shùmù bù xiǎo. — Jumlah uang ini tidak sedikit."
   },
   {
    "id": "4843",
    "h": "艘",
    "p": "sōu",
-   "m": "(kata satuan untuk kapal)"
+   "m": "(kata satuan untuk kapal)",
+   "ex": "港口停着几艘大船。 Gǎngkǒu tíngzhe jǐ sōu dà chuán. — Di pelabuhan berlabuh beberapa kapal besar."
   },
   {
    "id": "4885",
    "h": "体积",
    "p": "tǐjī",
-   "m": "volume (isi)"
+   "m": "volume (isi)",
+   "ex": "这个箱子的体积太大了。 Zhège xiāngzi de tǐjī tài dà le. — Volume kotak ini terlalu besar."
   },
   {
    "id": "5026",
    "h": "限",
    "p": "xiàn",
-   "m": "membatasi"
+   "m": "membatasi",
+   "ex": "每人限买两件。 Měi rén xiàn mǎi liǎng jiàn. — Setiap orang dibatasi membeli dua buah."
   },
   {
    "id": "5029",
    "h": "限度",
    "p": "xiàndù",
-   "m": "batas"
+   "m": "batas",
+   "ex": "我的耐心是有限度的。 Wǒ de nàixīn shì yǒu xiàndù de. — Kesabaranku ada batasnya."
   },
   {
    "id": "5034",
    "h": "相差",
    "p": "xiāngchà",
-   "m": "berbeda (sebanyak)"
+   "m": "berbeda (sebanyak)",
+   "ex": "我们俩相差三岁。 Wǒmen liǎ xiāngchà sān suì. — Usia kami berdua berbeda tiga tahun."
   },
   {
    "id": "5037",
    "h": "相等",
    "p": "xiāngděng",
-   "m": "sama, setara"
+   "m": "sama, setara",
+   "ex": "这两个数相等。 Zhè liǎng ge shù xiāngděng. — Kedua bilangan ini sama."
   },
   {
    "id": "5076",
    "h": "型号",
    "p": "xínghào",
-   "m": "tipe, model (nomor)"
+   "m": "tipe, model (nomor)",
+   "ex": "你的手机是什么型号？ Nǐ de shǒujī shì shénme xínghào? — Ponselmu tipe apa?"
   },
   {
    "id": "5125",
    "h": "样",
    "p": "yàng",
-   "m": "(kata satuan: macam, jenis)"
+   "m": "(kata satuan: macam, jenis)",
+   "ex": "桌子上摆了好几样菜。 Zhuōzi shang bǎile hǎo jǐ yàng cài. — Di meja terhidang beberapa macam masakan."
   },
   {
    "id": "5157",
    "h": "一阵",
    "p": "yízhèn",
-   "m": "sejenak, sebentar (embusan)"
+   "m": "sejenak, sebentar (embusan)",
+   "ex": "外面下了一阵雨。 Wàimiàn xiàle yízhèn yǔ. — Di luar sempat turun hujan sebentar."
   },
   {
    "id": "5259",
    "h": "占比",
    "p": "zhànbǐ",
-   "m": "persentase, proporsi"
+   "m": "persentase, proporsi",
+   "ex": "女生在班里的占比超过一半。 Nǚshēng zài bān li de zhànbǐ chāoguò yíbàn. — Proporsi siswi di kelas lebih dari separuh."
   },
   {
    "id": "5265",
    "h": "章",
    "p": "zhāng",
-   "m": "bab; (kata satuan untuk bab)"
+   "m": "bab; (kata satuan untuk bab)",
+   "ex": "这本书一共有十章。 Zhè běn shū yígòng yǒu shí zhāng. — Buku ini total punya sepuluh bab."
   },
   {
    "id": "5341",
    "h": "株",
    "p": "zhū",
-   "m": "(kata satuan untuk tanaman: batang, pohon)"
+   "m": "(kata satuan untuk tanaman: batang, pohon)",
+   "ex": "院子里种了几株桃树。 Yuànzi li zhòngle jǐ zhū táoshù. — Di halaman ditanam beberapa batang pohon persik."
   },
   {
    "id": "5388",
    "h": "总计",
    "p": "zǒngjì",
-   "m": "berjumlah total"
+   "m": "berjumlah total",
+   "ex": "这次旅行总计花了五千元。 Zhè cì lǚxíng zǒngjì huāle wǔqiān yuán. — Perjalanan ini menghabiskan total lima ribu yuan."
   }
  ]
 }

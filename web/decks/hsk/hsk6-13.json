@@ -2,247 +2,287 @@
  "id": "hsk6-13",
  "title": "HSK 6 · Bab 13: Tempat & Arah",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3637",
    "h": "北极",
    "p": "běijí",
-   "m": "Kutub Utara"
+   "m": "Kutub Utara",
+   "ex": "北极熊生活在北极。 Běijíxióng shēnghuó zài Běijí. — Beruang kutub hidup di Kutub Utara."
   },
   {
    "id": "3638",
    "h": "北美洲",
    "p": "Běiměizhōu",
-   "m": "Amerika Utara"
+   "m": "Amerika Utara",
+   "ex": "美国和加拿大都在北美洲。 Měiguó hé Jiānádà dōu zài Běiměizhōu. — Amerika Serikat dan Kanada sama-sama di Amerika Utara."
   },
   {
    "id": "3647",
    "h": "本土",
    "p": "běntǔ",
-   "m": "lokal, dalam negeri"
+   "m": "lokal, dalam negeri",
+   "ex": "这是一家本土企业。 Zhè shì yì jiā běntǔ qǐyè. — Ini adalah perusahaan lokal."
   },
   {
    "id": "3711",
    "h": "侧",
    "p": "cè",
-   "m": "sisi, samping; memiringkan"
+   "m": "sisi, samping; memiringkan",
+   "ex": "路的两侧种满了树。 Lù de liǎng cè zhòngmǎnle shù. — Kedua sisi jalan penuh ditanami pohon."
   },
   {
    "id": "3723",
    "h": "产地",
    "p": "chǎndì",
-   "m": "daerah asal produk"
+   "m": "daerah asal produk",
+   "ex": "这种茶的产地是云南。 Zhè zhǒng chá de chǎndì shì Yúnnán. — Daerah asal teh ini adalah Yunnan."
   },
   {
    "id": "3731",
    "h": "场地",
    "p": "chǎngdì",
-   "m": "lapangan, tempat"
+   "m": "lapangan, tempat",
+   "ex": "比赛场地已经准备好了。 Bǐsài chǎngdì yǐjīng zhǔnbèi hǎo le. — Lapangan pertandingan sudah siap."
   },
   {
    "id": "3732",
    "h": "场馆",
    "p": "chǎngguǎn",
-   "m": "gedung olahraga, arena"
+   "m": "gedung olahraga, arena",
+   "ex": "这个体育场馆可以坐五万人。 Zhège tǐyù chǎngguǎn kěyǐ zuò wǔwàn rén. — Arena olahraga ini bisa menampung lima puluh ribu orang."
   },
   {
    "id": "3768",
    "h": "城镇",
    "p": "chéngzhèn",
-   "m": "kota dan kota kecil"
+   "m": "kota dan kota kecil",
+   "ex": "越来越多的农民搬到城镇生活。 Yuè lái yuè duō de nóngmín bāndào chéngzhèn shēnghuó. — Semakin banyak petani pindah ke kota."
   },
   {
    "id": "3829",
    "h": "村庄",
    "p": "cūnzhuāng",
-   "m": "desa"
+   "m": "desa",
+   "ex": "这个村庄很安静。 Zhège cūnzhuāng hěn ānjìng. — Desa ini sangat tenang."
   },
   {
    "id": "3853",
    "h": "大洋洲",
    "p": "Dàyángzhōu",
-   "m": "Oseania"
+   "m": "Oseania",
+   "ex": "澳大利亚在大洋洲。 Àodàlìyà zài Dàyángzhōu. — Australia berada di Oseania."
   },
   {
    "id": "3892",
    "h": "地方",
    "p": "dìfāng",
-   "m": "daerah, lokal (pemerintah daerah)"
+   "m": "daerah, lokal (pemerintah daerah)",
+   "ex": "地方政府很重视这个问题。 Dìfāng zhèngfǔ hěn zhòngshì zhège wèntí. — Pemerintah daerah sangat memperhatikan masalah ini."
   },
   {
    "id": "3894",
    "h": "地域",
    "p": "dìyù",
-   "m": "wilayah, kawasan"
+   "m": "wilayah, kawasan",
+   "ex": "中国地域辽阔。 Zhōngguó dìyù liáokuò. — Wilayah Tiongkok sangat luas."
   },
   {
    "id": "3902",
    "h": "店铺",
    "p": "diànpù",
-   "m": "toko"
+   "m": "toko",
+   "ex": "这条街上有很多小店铺。 Zhè tiáo jiē shang yǒu hěn duō xiǎo diànpù. — Di jalan ini ada banyak toko kecil."
   },
   {
    "id": "3924",
    "h": "都市",
    "p": "dūshì",
-   "m": "kota besar"
+   "m": "kota besar",
+   "ex": "都市生活节奏很快。 Dūshì shēnghuó jiézòu hěn kuài. — Ritme kehidupan kota besar sangat cepat."
   },
   {
    "id": "3970",
    "h": "方位",
    "p": "fāngwèi",
-   "m": "arah dan posisi"
+   "m": "arah dan posisi",
+   "ex": "我在山里分不清方位了。 Wǒ zài shān li fēn bu qīng fāngwèi le. — Di gunung aku tidak bisa membedakan arah."
   },
   {
    "id": "4030",
    "h": "高层",
    "p": "gāocéng",
-   "m": "lantai atas; pimpinan tinggi"
+   "m": "lantai atas; pimpinan tinggi",
+   "ex": "公司高层决定裁员。 Gōngsī gāocéng juédìng cáiyuán. — Pimpinan perusahaan memutuskan mengurangi karyawan."
   },
   {
    "id": "4047",
    "h": "跟前",
    "p": "gēnqián",
-   "m": "di depan, di dekat"
+   "m": "di depan, di dekat",
+   "ex": "孩子跑到妈妈跟前。 Háizi pǎodào māma gēnqián. — Anak itu berlari ke depan ibunya."
   },
   {
    "id": "4053",
    "h": "工地",
    "p": "gōngdì",
-   "m": "lokasi proyek bangunan"
+   "m": "lokasi proyek bangunan",
+   "ex": "工地上很危险，不要进去。 Gōngdì shang hěn wēixiǎn, búyào jìnqu. — Lokasi proyek sangat berbahaya, jangan masuk."
   },
   {
    "id": "4117",
    "h": "海内外",
    "p": "hǎi nèiwài",
-   "m": "dalam dan luar negeri"
+   "m": "dalam dan luar negeri",
+   "ex": "这件事引起了海内外的关注。 Zhè jiàn shì yǐnqǐle hǎi nèiwài de guānzhù. — Hal ini menarik perhatian dalam dan luar negeri."
   },
   {
    "id": "4119",
    "h": "海拔",
    "p": "hǎibá",
-   "m": "ketinggian di atas permukaan laut"
+   "m": "ketinggian di atas permukaan laut",
+   "ex": "这座山海拔三千米。 Zhè zuò shān hǎibá sānqiān mǐ. — Gunung ini tingginya tiga ribu meter di atas permukaan laut."
   },
   {
    "id": "4121",
    "h": "海域",
    "p": "hǎiyù",
-   "m": "wilayah laut, perairan"
+   "m": "wilayah laut, perairan",
+   "ex": "这片海域有很多鱼。 Zhè piàn hǎiyù yǒu hěn duō yú. — Perairan ini punya banyak ikan."
   },
   {
    "id": "4236",
    "h": "家园",
    "p": "jiāyuán",
-   "m": "kampung halaman, tanah air"
+   "m": "kampung halaman, tanah air",
+   "ex": "我们要保护共同的家园。 Wǒmen yào bǎohù gòngtóng de jiāyuán. — Kita harus melindungi tanah air kita bersama."
   },
   {
    "id": "4263",
    "h": "建筑物",
    "p": "jiànzhùwù",
-   "m": "bangunan"
+   "m": "bangunan",
+   "ex": "这是城市里最高的建筑物。 Zhè shì chéngshì li zuì gāo de jiànzhùwù. — Ini adalah bangunan tertinggi di kota."
   },
   {
    "id": "4276",
    "h": "郊外",
    "p": "jiāowài",
-   "m": "pinggiran kota"
+   "m": "pinggiran kota",
+   "ex": "周末我们去郊外野餐。 Zhōumò wǒmen qù jiāowài yěcān. — Akhir pekan kami piknik di pinggiran kota."
   },
   {
    "id": "4447",
    "h": "两岸",
    "p": "liǎng’àn",
-   "m": "kedua tepi (sungai); kedua sisi Selat Taiwan"
+   "m": "kedua tepi (sungai); kedua sisi Selat Taiwan",
+   "ex": "河的两岸都是高楼。 Hé de liǎng’àn dōu shì gāolóu. — Di kedua tepi sungai berdiri gedung-gedung tinggi."
   },
   {
    "id": "4460",
    "h": "楼道",
    "p": "lóudào",
-   "m": "lorong gedung, koridor"
+   "m": "lorong gedung, koridor",
+   "ex": "楼道里不要放东西。 Lóudào li búyào fàng dōngxi. — Jangan menaruh barang di koridor."
   },
   {
    "id": "4544",
    "h": "南极洲",
    "p": "Nánjízhōu",
-   "m": "Antarktika"
+   "m": "Antarktika",
+   "ex": "南极洲非常寒冷。 Nánjízhōu fēicháng hánlěng. — Antarktika sangat dingin."
   },
   {
    "id": "4545",
    "h": "南美洲",
    "p": "Nánměizhōu",
-   "m": "Amerika Selatan"
+   "m": "Amerika Selatan",
+   "ex": "巴西在南美洲。 Bāxī zài Nánměizhōu. — Brasil berada di Amerika Selatan."
   },
   {
    "id": "4551",
    "h": "内外",
    "p": "nèiwài",
-   "m": "dalam dan luar"
+   "m": "dalam dan luar",
+   "ex": "这个房子内外都很干净。 Zhège fángzi nèiwài dōu hěn gānjìng. — Rumah ini bersih di dalam dan di luar."
   },
   {
    "id": "4893",
    "h": "天下",
    "p": "tiānxià",
-   "m": "dunia, seluruh negeri"
+   "m": "dunia, seluruh negeri",
+   "ex": "天下没有免费的午餐。 Tiānxià méiyǒu miǎnfèi de wǔcān. — Di dunia ini tidak ada makan siang gratis."
   },
   {
    "id": "4953",
    "h": "外界",
    "p": "wàijiè",
-   "m": "dunia luar"
+   "m": "dunia luar",
+   "ex": "他不太关心外界的看法。 Tā bú tài guānxīn wàijiè de kànfǎ. — Dia tidak terlalu peduli dengan pandangan dunia luar."
   },
   {
    "id": "4955",
    "h": "外来",
    "p": "wàilái",
-   "m": "dari luar, asing"
+   "m": "dari luar, asing",
+   "ex": "汉语里有不少外来词。 Hànyǔ li yǒu bù shǎo wàiláicí. — Bahasa Mandarin punya cukup banyak kata serapan."
   },
   {
    "id": "5146",
    "h": "一带",
    "p": "yídài",
-   "m": "sekitar (daerah)"
+   "m": "sekitar (daerah)",
+   "ex": "这一带有很多饭馆。 Zhè yídài yǒu hěn duō fànguǎn. — Di sekitar sini ada banyak rumah makan."
   },
   {
    "id": "5219",
    "h": "园林",
    "p": "yuánlín",
-   "m": "taman (klasik)"
+   "m": "taman (klasik)",
+   "ex": "苏州的园林非常有名。 Sūzhōu de yuánlín fēicháng yǒumíng. — Taman klasik Suzhou sangat terkenal."
   },
   {
    "id": "5227",
    "h": "远方",
    "p": "yuǎnfāng",
-   "m": "tempat jauh"
+   "m": "tempat jauh",
+   "ex": "他常常一个人望着远方。 Tā chángcháng yí ge rén wàngzhe yuǎnfāng. — Dia sering sendirian memandang ke kejauhan."
   },
   {
    "id": "5242",
    "h": "灾区",
    "p": "zāiqū",
-   "m": "daerah bencana"
+   "m": "daerah bencana",
+   "ex": "志愿者们来到灾区帮忙。 Zhìyuànzhěmen láidào zāiqū bāngmáng. — Para relawan datang ke daerah bencana untuk membantu."
   },
   {
    "id": "5280",
    "h": "镇",
    "p": "zhèn",
-   "m": "menekan, menenangkan; kota kecil"
+   "m": "menekan, menenangkan; kota kecil",
+   "ex": "把西瓜放在冰箱里镇一下。 Bǎ xīguā fàng zài bīngxiāng li zhèn yíxià. — Taruh semangka di kulkas supaya dingin."
   },
   {
    "id": "5326",
    "h": "中央",
    "p": "zhōngyāng",
-   "m": "pusat; pemerintah pusat"
+   "m": "pusat; pemerintah pusat",
+   "ex": "广场中央有一座雕像。 Guǎngchǎng zhōngyāng yǒu yí zuò diāoxiàng. — Di tengah alun-alun ada sebuah patung."
   },
   {
    "id": "5336",
    "h": "州",
    "p": "zhōu",
-   "m": "negara bagian, provinsi"
+   "m": "negara bagian, provinsi",
+   "ex": "加利福尼亚是美国人口最多的州。 Jiālìfúníyà shì Měiguó rénkǒu zuì duō de zhōu. — California adalah negara bagian berpenduduk terbanyak di Amerika."
   },
   {
    "id": "5338",
    "h": "周边",
    "p": "zhōubiān",
-   "m": "sekitar, sekeliling"
+   "m": "sekitar, sekeliling",
+   "ex": "学校周边有很多小吃店。 Xuéxiào zhōubiān yǒu hěn duō xiǎochīdiàn. — Di sekitar sekolah ada banyak warung jajanan."
   }
  ]
 }

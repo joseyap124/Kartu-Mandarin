@@ -2,301 +2,350 @@
  "id": "hsk6-40",
  "title": "HSK 6 · Bab 40: Kata Kerja & Tindakan (5/6)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4782",
    "h": "拾",
    "p": "shí",
-   "m": "memungut"
+   "m": "memungut",
+   "ex": "他在路上拾到一个钱包。 Tā zài lù shang shídào yí ge qiánbāo. — Dia memungut sebuah dompet di jalan."
   },
   {
    "id": "4795",
    "h": "使劲",
    "p": "shǐjìn",
-   "m": "mengerahkan tenaga"
+   "m": "mengerahkan tenaga",
+   "ex": "大家一起使劲推车。 Dàjiā yìqǐ shǐjìn tuī chē. — Semua orang bersama-sama mendorong mobil sekuat tenaga."
   },
   {
    "id": "4799",
    "h": "释放",
    "p": "shìfàng",
-   "m": "membebaskan, melepaskan"
+   "m": "membebaskan, melepaskan",
+   "ex": "警察释放了那个人。 Jǐngchá shìfàngle nàge rén. — Polisi membebaskan orang itu."
   },
   {
    "id": "4804",
    "h": "试图",
    "p": "shìtú",
-   "m": "mencoba, berusaha"
+   "m": "mencoba, berusaha",
+   "ex": "他试图说服我，但没有成功。 Tā shìtú shuōfú wǒ, dàn méiyǒu chénggōng. — Dia berusaha membujukku, tapi tidak berhasil."
   },
   {
    "id": "4818",
    "h": "输出",
    "p": "shūchū",
-   "m": "mengeluarkan, mengekspor (output)"
+   "m": "mengeluarkan, mengekspor (output)",
+   "ex": "这个国家向外输出大量石油。 Zhège guójiā xiàng wài shūchū dàliàng shíyóu. — Negara ini mengekspor minyak bumi dalam jumlah besar."
   },
   {
    "id": "4824",
    "h": "属",
    "p": "shǔ",
-   "m": "termasuk; bershio"
+   "m": "termasuk; bershio",
+   "ex": "我属龙，你属什么？ Wǒ shǔ lóng, nǐ shǔ shénme? — Shio-ku naga, shio-mu apa?"
   },
   {
    "id": "4827",
    "h": "树立",
    "p": "shùlì",
-   "m": "menegakkan, membangun (citra)"
+   "m": "menegakkan, membangun (citra)",
+   "ex": "父母要给孩子树立好榜样。 Fùmǔ yào gěi háizi shùlì hǎo bǎngyàng. — Orang tua harus memberi teladan yang baik bagi anak."
   },
   {
    "id": "4844",
    "h": "搜集",
    "p": "sōují",
-   "m": "mengumpulkan (bahan, data)"
+   "m": "mengumpulkan (bahan, data)",
+   "ex": "我在为论文搜集资料。 Wǒ zài wèi lùnwén sōují zīliào. — Aku sedang mengumpulkan bahan untuk skripsi."
   },
   {
    "id": "4845",
    "h": "塑造",
    "p": "sùzào",
-   "m": "membentuk, menciptakan (tokoh)"
+   "m": "membentuk, menciptakan (tokoh)",
+   "ex": "作者成功地塑造了一个英雄形象。 Zuòzhě chénggōng de sùzàole yí ge yīngxióng xíngxiàng. — Penulis berhasil menciptakan sosok seorang pahlawan."
   },
   {
    "id": "4852",
    "h": "损坏",
    "p": "sǔnhuài",
-   "m": "rusak, merusak"
+   "m": "rusak, merusak",
+   "ex": "快递在路上损坏了。 Kuàidì zài lù shang sǔnhuài le. — Paketnya rusak di perjalanan."
   },
   {
    "id": "4864",
    "h": "探索",
    "p": "tànsuǒ",
-   "m": "menjelajahi, mengeksplorasi"
+   "m": "menjelajahi, mengeksplorasi",
+   "ex": "人类一直在探索宇宙。 Rénlèi yìzhí zài tànsuǒ yǔzhòu. — Manusia terus menjelajahi alam semesta."
   },
   {
    "id": "4869",
    "h": "掏",
    "p": "tāo",
-   "m": "merogoh, mengeluarkan (dari saku)"
+   "m": "merogoh, mengeluarkan (dari saku)",
+   "ex": "他从口袋里掏出一张纸。 Tā cóng kǒudai li tāochū yì zhāng zhǐ. — Dia merogoh selembar kertas dari sakunya."
   },
   {
    "id": "4873",
    "h": "淘汰",
    "p": "táotài",
-   "m": "menyingkirkan, mengeliminasi"
+   "m": "menyingkirkan, mengeliminasi",
+   "ex": "我们队在第一轮就被淘汰了。 Wǒmen duì zài dì yī lún jiù bèi táotài le. — Tim kami sudah tersingkir di babak pertama."
   },
   {
    "id": "4887",
    "h": "添",
    "p": "tiān",
-   "m": "menambah"
+   "m": "menambah",
+   "ex": "给你添麻烦了。 Gěi nǐ tiān máfan le. — Maaf sudah merepotkanmu."
   },
   {
    "id": "4889",
    "h": "添加",
    "p": "tiānjiā",
-   "m": "menambahkan"
+   "m": "menambahkan",
+   "ex": "这种饮料没有添加糖。 Zhè zhǒng yǐnliào méiyǒu tiānjiā táng. — Minuman ini tidak ditambahkan gula."
   },
   {
    "id": "4897",
    "h": "调节",
    "p": "tiáojié",
-   "m": "mengatur, menyesuaikan"
+   "m": "mengatur, menyesuaikan",
+   "ex": "空调可以调节室内温度。 Kōngtiáo kěyǐ tiáojié shìnèi wēndù. — AC bisa mengatur suhu ruangan."
   },
   {
    "id": "4908",
    "h": "通用",
    "p": "tōngyòng",
-   "m": "berlaku umum"
+   "m": "berlaku umum",
+   "ex": "英语是国际通用的语言。 Yīngyǔ shì guójì tōngyòng de yǔyán. — Bahasa Inggris adalah bahasa yang berlaku umum secara internasional."
   },
   {
    "id": "4923",
    "h": "透过",
    "p": "tòuguò",
-   "m": "melalui, menembus"
+   "m": "melalui, menembus",
+   "ex": "阳光透过树叶照下来。 Yángguāng tòuguò shùyè zhào xiàlai. — Sinar matahari menembus dedaunan."
   },
   {
    "id": "4926",
    "h": "突发",
    "p": "tūfā",
-   "m": "terjadi tiba-tiba"
+   "m": "terjadi tiba-tiba",
+   "ex": "医院要做好应对突发事件的准备。 Yīyuàn yào zuòhǎo yìngduì tūfā shìjiàn de zhǔnbèi. — Rumah sakit harus siap menghadapi kejadian mendadak."
   },
   {
    "id": "4927",
    "h": "突破",
    "p": "tūpò",
-   "m": "menerobos; terobosan"
+   "m": "menerobos; terobosan",
+   "ex": "科学家在这方面取得了重大突破。 Kēxuéjiā zài zhè fāngmiàn qǔdéle zhòngdà tūpò. — Para ilmuwan meraih terobosan besar di bidang ini."
   },
   {
    "id": "4941",
    "h": "推行",
    "p": "tuīxíng",
-   "m": "menerapkan, menjalankan"
+   "m": "menerapkan, menjalankan",
+   "ex": "政府正在推行垃圾分类。 Zhèngfǔ zhèngzài tuīxíng lājī fēnlèi. — Pemerintah sedang menerapkan pemilahan sampah."
   },
   {
    "id": "4943",
    "h": "吞",
    "p": "tūn",
-   "m": "menelan"
+   "m": "menelan",
+   "ex": "药片太大，我吞不下去。 Yàopiàn tài dà, wǒ tūn bu xiàqù. — Tabletnya terlalu besar, aku tidak bisa menelannya."
   },
   {
    "id": "4944",
    "h": "拖",
    "p": "tuō",
-   "m": "menyeret; menunda"
+   "m": "menyeret; menunda",
+   "ex": "他拖着行李箱走出了车站。 Tā tuōzhe xínglixiāng zǒuchūle chēzhàn. — Dia menyeret koper keluar dari stasiun."
   },
   {
    "id": "4945",
    "h": "拖延",
    "p": "tuōyán",
-   "m": "menunda-nunda"
+   "m": "menunda-nunda",
+   "ex": "别再拖延了，今天就做完。 Bié zài tuōyán le, jīntiān jiù zuòwán. — Jangan menunda-nunda lagi, selesaikan hari ini."
   },
   {
    "id": "4947",
    "h": "挖",
    "p": "wā",
-   "m": "menggali"
+   "m": "menggali",
+   "ex": "工人们正在挖一条沟。 Gōngrénmen zhèngzài wā yì tiáo gōu. — Para pekerja sedang menggali parit."
   },
   {
    "id": "4965",
    "h": "望",
    "p": "wàng",
-   "m": "memandang; berharap"
+   "m": "memandang; berharap",
+   "ex": "他站在窗前望着远方。 Tā zhàn zài chuāng qián wàngzhe yuǎnfāng. — Dia berdiri di depan jendela memandang ke kejauhan."
   },
   {
    "id": "4969",
    "h": "维护",
    "p": "wéihù",
-   "m": "menjaga, memelihara"
+   "m": "menjaga, memelihara",
+   "ex": "我们要维护世界和平。 Wǒmen yào wéihù shìjiè hépíng. — Kita harus menjaga perdamaian dunia."
   },
   {
    "id": "4976",
    "h": "委托",
    "p": "wěituō",
-   "m": "mempercayakan, menitipkan"
+   "m": "mempercayakan, menitipkan",
+   "ex": "我委托朋友帮我取包裹。 Wǒ wěituō péngyou bāng wǒ qǔ bāoguǒ. — Aku menitipkan pada temanku untuk mengambilkan paketku."
   },
   {
    "id": "4990",
    "h": "闻名",
    "p": "wénmíng",
-   "m": "terkenal"
+   "m": "terkenal",
+   "ex": "这个小镇以美食闻名。 Zhège xiǎozhèn yǐ měishí wénmíng. — Kota kecil ini terkenal dengan kulinernya."
   },
   {
    "id": "4999",
    "h": "误",
    "p": "wù",
-   "m": "terlambat, ketinggalan; salah"
+   "m": "terlambat, ketinggalan; salah",
+   "ex": "快点儿走，别误了火车。 Kuài diǎnr zǒu, bié wùle huǒchē. — Ayo cepat, jangan sampai ketinggalan kereta."
   },
   {
    "id": "5013",
    "h": "吓",
    "p": "xià",
-   "m": "menakut-nakuti, mengagetkan"
+   "m": "menakut-nakuti, mengagetkan",
+   "ex": "你吓了我一跳！ Nǐ xiàle wǒ yí tiào! — Kamu mengagetkanku!"
   },
   {
    "id": "5014",
    "h": "下功夫",
    "p": "xià gōngfu",
-   "m": "berusaha keras, mencurahkan tenaga"
+   "m": "berusaha keras, mencurahkan tenaga",
+   "ex": "学好汉语要下功夫。 Xuéhǎo Hànyǔ yào xià gōngfu. — Untuk menguasai bahasa Mandarin harus berusaha keras."
   },
   {
    "id": "5028",
    "h": "现存",
    "p": "xiàncún",
-   "m": "masih ada, tersimpan"
+   "m": "masih ada, tersimpan",
+   "ex": "这是现存最古老的木塔。 Zhè shì xiàncún zuì gǔlǎo de mù tǎ. — Ini adalah pagoda kayu tertua yang masih ada."
   },
   {
    "id": "5031",
    "h": "陷入",
    "p": "xiànrù",
-   "m": "terjerumus, terjebak"
+   "m": "terjerumus, terjebak",
+   "ex": "他陷入了深深的思考。 Tā xiànrùle shēnshēn de sīkǎo. — Dia tenggelam dalam pikiran yang dalam."
   },
   {
    "id": "5038",
    "h": "相连",
    "p": "xiānglián",
-   "m": "saling terhubung"
+   "m": "saling terhubung",
+   "ex": "两个房间是相连的。 Liǎng ge fángjiān shì xiānglián de. — Kedua kamar ini saling terhubung."
   },
   {
    "id": "5040",
    "h": "相应",
    "p": "xiāngyìng",
-   "m": "yang sesuai, bersesuaian"
+   "m": "yang sesuai, bersesuaian",
+   "ex": "情况变了，计划也要相应调整。 Qíngkuàng biàn le, jìhuà yě yào xiāngyìng tiáozhěng. — Situasinya berubah, rencananya juga harus disesuaikan."
   },
   {
    "id": "5045",
    "h": "消除",
    "p": "xiāochú",
-   "m": "menghilangkan"
+   "m": "menghilangkan",
+   "ex": "我们要消除误会。 Wǒmen yào xiāochú wùhuì. — Kita harus menghilangkan kesalahpahaman."
   },
   {
    "id": "5049",
    "h": "消灭",
    "p": "xiāomiè",
-   "m": "memusnahkan"
+   "m": "memusnahkan",
+   "ex": "我们要消灭蚊子。 Wǒmen yào xiāomiè wénzi. — Kita harus membasmi nyamuk."
   },
   {
    "id": "5055",
    "h": "歇",
    "p": "xiē",
-   "m": "beristirahat"
+   "m": "beristirahat",
+   "ex": "走累了，我们歇一会儿吧。 Zǒu lèi le, wǒmen xiē yíhuìr ba. — Sudah capek berjalan, kita istirahat sebentar yuk."
   },
   {
    "id": "5059",
    "h": "协助",
    "p": "xiézhù",
-   "m": "membantu"
+   "m": "membantu",
+   "ex": "当地居民协助警察找到了孩子。 Dāngdì jūmín xiézhù jǐngchá zhǎodàole háizi. — Warga setempat membantu polisi menemukan anak itu."
   },
   {
    "id": "5075",
    "h": "兴起",
    "p": "xīngqǐ",
-   "m": "muncul, mulai populer"
+   "m": "muncul, mulai populer",
+   "ex": "最近兴起了一股学汉语的热潮。 Zuìjìn xīngqǐle yì gǔ xué Hànyǔ de rècháo. — Belakangan muncul tren belajar bahasa Mandarin."
   },
   {
    "id": "5082",
    "h": "修复",
    "p": "xiūfù",
-   "m": "memperbaiki, memulihkan"
+   "m": "memperbaiki, memulihkan",
+   "ex": "专家们正在修复这幅古画。 Zhuānjiāmen zhèngzài xiūfù zhè fú gǔ huà. — Para ahli sedang memulihkan lukisan kuno ini."
   },
   {
    "id": "5084",
    "h": "许可",
    "p": "xǔkě",
-   "m": "mengizinkan; izin"
+   "m": "mengizinkan; izin",
+   "ex": "没有许可，不能进入这个地方。 Méiyǒu xǔkě, bù néng jìnrù zhège dìfang. — Tanpa izin, tidak boleh memasuki tempat ini."
   },
   {
    "id": "5086",
    "h": "旋转",
    "p": "xuánzhuǎn",
-   "m": "berputar"
+   "m": "berputar",
+   "ex": "地球一直在旋转。 Dìqiú yìzhí zài xuánzhuǎn. — Bumi terus berputar."
   },
   {
    "id": "5097",
    "h": "循环",
    "p": "xúnhuán",
-   "m": "berputar, bersirkulasi; siklus"
+   "m": "berputar, bersirkulasi; siklus",
+   "ex": "这首歌在我脑子里循环播放。 Zhè shǒu gē zài wǒ nǎozi li xúnhuán bōfàng. — Lagu ini terus terputar berulang-ulang di kepalaku."
   },
   {
    "id": "5108",
    "h": "延期",
    "p": "yánqī",
-   "m": "menunda"
+   "m": "menunda",
+   "ex": "因为下雨，比赛延期了。 Yīnwèi xià yǔ, bǐsài yánqī le. — Karena hujan, pertandingan ditunda."
   },
   {
    "id": "5110",
    "h": "延伸",
    "p": "yánshēn",
-   "m": "memanjang, memperluas"
+   "m": "memanjang, memperluas",
+   "ex": "这条路一直延伸到海边。 Zhè tiáo lù yìzhí yánshēn dào hǎibiān. — Jalan ini memanjang sampai ke tepi laut."
   },
   {
    "id": "5112",
    "h": "延续",
    "p": "yánxù",
-   "m": "berlanjut"
+   "m": "berlanjut",
+   "ex": "这个传统已经延续了几百年。 Zhège chuántǒng yǐjīng yánxùle jǐ bǎi nián. — Tradisi ini sudah berlanjut ratusan tahun."
   },
   {
    "id": "5119",
    "h": "验证",
    "p": "yànzhèng",
-   "m": "memverifikasi"
+   "m": "memverifikasi",
+   "ex": "请输入验证码。 Qǐng shūrù yànzhèngmǎ. — Silakan masukkan kode verifikasi."
   }
  ]
 }

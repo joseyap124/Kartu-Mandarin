@@ -2,301 +2,350 @@
  "id": "hsk6-45",
  "title": "HSK 6 · Bab 45: Benda & Konsep Umum (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3692",
    "h": "步骤",
    "p": "bùzhòu",
-   "m": "langkah, tahapan"
+   "m": "langkah, tahapan",
+   "ex": "请按照步骤操作。 Qǐng ànzhào bùzhòu cāozuò. — Silakan lakukan sesuai langkah-langkahnya."
   },
   {
    "id": "3696",
    "h": "才华",
    "p": "cáihuá",
-   "m": "bakat"
+   "m": "bakat",
+   "ex": "她是一个很有才华的音乐家。 Tā shì yí ge hěn yǒu cáihuá de yīnyuèjiā. — Dia adalah musisi yang sangat berbakat."
   },
   {
    "id": "3697",
    "h": "才能",
    "p": "cáinéng",
-   "m": "bakat, kemampuan"
+   "m": "bakat, kemampuan",
+   "ex": "他在管理方面很有才能。 Tā zài guǎnlǐ fāngmiàn hěn yǒu cáinéng. — Dia sangat berbakat di bidang manajemen."
   },
   {
    "id": "3700",
    "h": "材质",
    "p": "cáizhì",
-   "m": "bahan, material"
+   "m": "bahan, material",
+   "ex": "这件衣服的材质很舒服。 Zhè jiàn yīfu de cáizhì hěn shūfu. — Bahan baju ini sangat nyaman."
   },
   {
    "id": "3714",
    "h": "策略",
    "p": "cèlüè",
-   "m": "strategi, taktik"
+   "m": "strategi, taktik",
+   "ex": "我们需要改变销售策略。 Wǒmen xūyào gǎibiàn xiāoshòu cèlüè. — Kita perlu mengubah strategi penjualan."
   },
   {
    "id": "3715",
    "h": "层次",
    "p": "céngcì",
-   "m": "tingkatan, lapisan"
+   "m": "tingkatan, lapisan",
+   "ex": "这篇文章层次很清楚。 Zhè piān wénzhāng céngcì hěn qīngchu. — Artikel ini tingkatannya sangat jelas."
   },
   {
    "id": "3716",
    "h": "层面",
    "p": "céngmiàn",
-   "m": "aspek, tingkat"
+   "m": "aspek, tingkat",
+   "ex": "我们要从多个层面分析问题。 Wǒmen yào cóng duō ge céngmiàn fēnxī wèntí. — Kita harus menganalisis masalah dari berbagai aspek."
   },
   {
    "id": "3718",
    "h": "差异",
    "p": "chāyì",
-   "m": "perbedaan"
+   "m": "perbedaan",
+   "ex": "南北方的饮食习惯有很大差异。 Nán běi fāng de yǐnshí xíguàn yǒu hěn dà chāyì. — Kebiasaan makan di utara dan selatan sangat berbeda."
   },
   {
    "id": "3725",
    "h": "长短",
    "p": "chángduǎn",
-   "m": "panjang pendek; untung rugi"
+   "m": "panjang pendek; untung rugi",
+   "ex": "这两根绳子长短不一样。 Zhè liǎng gēn shéngzi chángduǎn bù yíyàng. — Panjang kedua tali ini berbeda."
   },
   {
    "id": "3733",
    "h": "场合",
    "p": "chǎnghé",
-   "m": "kesempatan, situasi (acara)"
+   "m": "kesempatan, situasi (acara)",
+   "ex": "在正式场合要穿正装。 Zài zhèngshì chǎnghé yào chuān zhèngzhuāng. — Di acara resmi harus memakai pakaian formal."
   },
   {
    "id": "3735",
    "h": "场景",
    "p": "chǎngjǐng",
-   "m": "adegan, pemandangan"
+   "m": "adegan, pemandangan",
+   "ex": "电影里的这个场景很感人。 Diànyǐng li de zhège chǎngjǐng hěn gǎnrén. — Adegan di film ini sangat menyentuh."
   },
   {
    "id": "3736",
    "h": "场面",
    "p": "chǎngmiàn",
-   "m": "adegan, suasana"
+   "m": "adegan, suasana",
+   "ex": "婚礼的场面很热闹。 Hūnlǐ de chǎngmiàn hěn rènao. — Suasana pernikahan sangat meriah."
   },
   {
    "id": "3743",
    "h": "潮流",
    "p": "cháoliú",
-   "m": "tren, arus"
+   "m": "tren, arus",
+   "ex": "年轻人喜欢追赶潮流。 Niánqīngrén xǐhuan zhuīgǎn cháoliú. — Anak muda suka mengikuti tren."
   },
   {
    "id": "3765",
    "h": "成效",
    "p": "chéngxiào",
-   "m": "hasil, efek"
+   "m": "hasil, efek",
+   "ex": "这个办法很有成效。 Zhège bànfǎ hěn yǒu chéngxiào. — Cara ini sangat efektif."
   },
   {
    "id": "3790",
    "h": "出入",
    "p": "chūrù",
-   "m": "perbedaan, ketidaksesuaian"
+   "m": "perbedaan, ketidaksesuaian",
+   "ex": "他说的和事实有很大出入。 Tā shuō de hé shìshí yǒu hěn dà chūrù. — Yang dia katakan sangat berbeda dengan fakta."
   },
   {
    "id": "3836",
    "h": "打交道",
    "p": "dǎ jiāodao",
-   "m": "berurusan dengan"
+   "m": "berurusan dengan",
+   "ex": "我经常和客户打交道。 Wǒ jīngcháng hé kèhù dǎ jiāodao. — Aku sering berurusan dengan klien."
   },
   {
    "id": "3857",
    "h": "代价",
    "p": "dàijià",
-   "m": "harga yang harus dibayar, pengorbanan"
+   "m": "harga yang harus dibayar, pengorbanan",
+   "ex": "成功是要付出代价的。 Chénggōng shì yào fùchū dàijià de. — Kesuksesan ada harga yang harus dibayar."
   },
   {
    "id": "3874",
    "h": "档案",
    "p": "dàng’àn",
-   "m": "arsip"
+   "m": "arsip",
+   "ex": "公司保存了所有员工的档案。 Gōngsī bǎocúnle suǒyǒu yuángōng de dàng’àn. — Perusahaan menyimpan arsip semua karyawan."
   },
   {
    "id": "3918",
    "h": "动力",
    "p": "dònglì",
-   "m": "daya, tenaga penggerak; motivasi"
+   "m": "daya, tenaga penggerak; motivasi",
+   "ex": "兴趣是学习的动力。 Xìngqù shì xuéxí de dònglì. — Minat adalah tenaga penggerak belajar."
   },
   {
    "id": "3969",
    "h": "方方面面",
    "p": "fāngfāngmiànmiàn",
-   "m": "segala aspek"
+   "m": "segala aspek",
+   "ex": "这个计划要考虑到方方面面。 Zhège jìhuà yào kǎolǜ dào fāngfāngmiànmiàn. — Rencana ini harus mempertimbangkan segala aspek."
   },
   {
    "id": "3988",
    "h": "氛围",
    "p": "fēnwéi",
-   "m": "suasana"
+   "m": "suasana",
+   "ex": "这家咖啡馆的氛围很好。 Zhè jiā kāfēiguǎn de fēnwéi hěn hǎo. — Suasana kafe ini sangat menyenangkan."
   },
   {
    "id": "3992",
    "h": "风光",
    "p": "fēngguāng",
-   "m": "pemandangan"
+   "m": "pemandangan",
+   "ex": "这里的风光很美。 Zhèli de fēngguāng hěn měi. — Pemandangan di sini sangat indah."
   },
   {
    "id": "4002",
    "h": "符号",
    "p": "fúhào",
-   "m": "simbol, tanda"
+   "m": "simbol, tanda",
+   "ex": "这个符号是什么意思？ Zhège fúhào shì shénme yìsi? — Apa arti simbol ini?"
   },
   {
    "id": "4061",
    "h": "功效",
    "p": "gōngxiào",
-   "m": "khasiat, efek"
+   "m": "khasiat, efek",
+   "ex": "这种茶有减肥的功效。 Zhè zhǒng chá yǒu jiǎnféi de gōngxiào. — Teh ini berkhasiat menurunkan berat badan."
   },
   {
    "id": "4083",
    "h": "固体",
    "p": "gùtǐ",
-   "m": "benda padat"
+   "m": "benda padat",
+   "ex": "冰是固体，水是液体。 Bīng shì gùtǐ, shuǐ shì yètǐ. — Es adalah benda padat, air adalah benda cair."
   },
   {
    "id": "4142",
    "h": "核心",
    "p": "héxīn",
-   "m": "inti"
+   "m": "inti",
+   "ex": "这是问题的核心。 Zhè shì wèntí de héxīn. — Ini adalah inti masalahnya."
   },
   {
    "id": "4145",
    "h": "痕迹",
    "p": "hénjì",
-   "m": "jejak, bekas"
+   "m": "jejak, bekas",
+   "ex": "桌子上有咖啡的痕迹。 Zhuōzi shang yǒu kāfēi de hénjì. — Di meja ada bekas kopi."
   },
   {
    "id": "4181",
    "h": "黄",
    "p": "huáng",
-   "m": "kuning; (lisan) gagal, batal"
+   "m": "kuning; (lisan) gagal, batal",
+   "ex": "秋天树叶都黄了。 Qiūtiān shùyè dōu huáng le. — Di musim gugur daun-daun menguning."
   },
   {
    "id": "4200",
    "h": "火灾",
    "p": "huǒzāi",
-   "m": "kebakaran"
+   "m": "kebakaran",
+   "ex": "这场火灾造成了很大的损失。 Zhè chǎng huǒzāi zàochéngle hěn dà de sǔnshī. — Kebakaran ini menimbulkan kerugian besar."
   },
   {
    "id": "4213",
    "h": "机遇",
    "p": "jīyù",
-   "m": "peluang, kesempatan"
+   "m": "peluang, kesempatan",
+   "ex": "我们要抓住这个机遇。 Wǒmen yào zhuāzhù zhège jīyù. — Kita harus menangkap peluang ini."
   },
   {
    "id": "4214",
    "h": "机制",
    "p": "jīzhì",
-   "m": "mekanisme"
+   "m": "mekanisme",
+   "ex": "公司建立了新的管理机制。 Gōngsī jiànlìle xīn de guǎnlǐ jīzhì. — Perusahaan membangun mekanisme manajemen baru."
   },
   {
    "id": "4226",
    "h": "技巧",
    "p": "jìqiǎo",
-   "m": "teknik, kiat"
+   "m": "teknik, kiat",
+   "ex": "学习也需要技巧。 Xuéxí yě xūyào jìqiǎo. — Belajar juga butuh kiat."
   },
   {
    "id": "4227",
    "h": "技艺",
    "p": "jìyì",
-   "m": "keterampilan, keahlian"
+   "m": "keterampilan, keahlian",
+   "ex": "这位师傅的技艺很高。 Zhè wèi shīfu de jìyì hěn gāo. — Keahlian tukang ini sangat tinggi."
   },
   {
    "id": "4271",
    "h": "焦点",
    "p": "jiāodiǎn",
-   "m": "fokus, titik pusat"
+   "m": "fokus, titik pusat",
+   "ex": "他成了大家关注的焦点。 Tā chéngle dàjiā guānzhù de jiāodiǎn. — Dia menjadi pusat perhatian semua orang."
   },
   {
    "id": "4277",
    "h": "角落",
    "p": "jiǎoluò",
-   "m": "sudut, pojok"
+   "m": "sudut, pojok",
+   "ex": "房间的角落里有一张桌子。 Fángjiān de jiǎoluò li yǒu yì zhāng zhuōzi. — Di sudut kamar ada sebuah meja."
   },
   {
    "id": "4285",
    "h": "街头",
    "p": "jiētóu",
-   "m": "jalanan"
+   "m": "jalanan",
+   "ex": "街头有很多人在唱歌。 Jiētóu yǒu hěn duō rén zài chàng gē. — Di jalanan banyak orang bernyanyi."
   },
   {
    "id": "4308",
    "h": "进度",
    "p": "jìndù",
-   "m": "kemajuan, progres"
+   "m": "kemajuan, progres",
+   "ex": "我们要加快工作进度。 Wǒmen yào jiākuài gōngzuò jìndù. — Kita harus mempercepat progres pekerjaan."
   },
   {
    "id": "4324",
    "h": "景观",
    "p": "jǐngguān",
-   "m": "lanskap, pemandangan"
+   "m": "lanskap, pemandangan",
+   "ex": "这里的自然景观很美。 Zhèli de zìrán jǐngguān hěn měi. — Lanskap alam di sini sangat indah."
   },
   {
    "id": "4325",
    "h": "景象",
    "p": "jǐngxiàng",
-   "m": "pemandangan, suasana"
+   "m": "pemandangan, suasana",
+   "ex": "节日的街上一片热闹的景象。 Jiérì de jiē shang yí piàn rènao de jǐngxiàng. — Jalanan saat hari raya tampak sangat ramai."
   },
   {
    "id": "4344",
    "h": "局面",
    "p": "júmiàn",
-   "m": "situasi, keadaan"
+   "m": "situasi, keadaan",
+   "ex": "新经理改变了公司的局面。 Xīn jīnglǐ gǎibiànle gōngsī de júmiàn. — Manajer baru mengubah situasi perusahaan."
   },
   {
    "id": "4346",
    "h": "举动",
    "p": "jǔdòng",
-   "m": "tindakan, gerak-gerik"
+   "m": "tindakan, gerak-gerik",
+   "ex": "他的举动让大家很吃惊。 Tā de jǔdòng ràng dàjiā hěn chījīng. — Tindakannya membuat semua orang terkejut."
   },
   {
    "id": "4391",
    "h": "空地",
    "p": "kòngdì",
-   "m": "lahan kosong"
+   "m": "lahan kosong",
+   "ex": "孩子们在空地上踢球。 Háizimen zài kòngdì shang tī qiú. — Anak-anak bermain bola di lahan kosong."
   },
   {
    "id": "4394",
    "h": "口号",
    "p": "kǒuhào",
-   "m": "slogan"
+   "m": "slogan",
+   "ex": "我们喊着口号前进。 Wǒmen hǎnzhe kǒuhào qiánjìn. — Kami maju sambil meneriakkan slogan."
   },
   {
    "id": "4429",
    "h": "类别",
    "p": "lèibié",
-   "m": "kategori"
+   "m": "kategori",
+   "ex": "这些书按类别放好。 Zhèxiē shū àn lèibié fànghǎo. — Taruh buku-buku ini sesuai kategorinya."
   },
   {
    "id": "4450",
    "h": "料",
    "p": "liào",
-   "m": "bahan, material"
+   "m": "bahan, material",
+   "ex": "这件衣服的布料很好。 Zhè jiàn yīfu de bùliào hěn hǎo. — Bahan kain baju ini sangat bagus."
   },
   {
    "id": "4462",
    "h": "漏洞",
    "p": "lòudòng",
-   "m": "celah, kelemahan"
+   "m": "celah, kelemahan",
+   "ex": "这个系统有很多漏洞。 Zhège xìtǒng yǒu hěn duō lòudòng. — Sistem ini punya banyak celah."
   },
   {
    "id": "4535",
    "h": "模型",
    "p": "móxíng",
-   "m": "model, maket"
+   "m": "model, maket",
+   "ex": "他做了一个飞机模型。 Tā zuòle yí ge fēijī móxíng. — Dia membuat model pesawat."
   },
   {
    "id": "4537",
    "h": "模样",
    "p": "múyàng",
-   "m": "rupa, penampilan"
+   "m": "rupa, penampilan",
+   "ex": "他长得什么模样？ Tā zhǎng de shénme múyàng? — Seperti apa rupanya?"
   },
   {
    "id": "4619",
    "h": "起点",
    "p": "qǐdiǎn",
-   "m": "titik awal"
+   "m": "titik awal",
+   "ex": "毕业不是终点，而是新的起点。 Bìyè bú shì zhōngdiǎn, ér shì xīn de qǐdiǎn. — Lulus bukanlah akhir, melainkan titik awal yang baru."
   }
  ]
 }

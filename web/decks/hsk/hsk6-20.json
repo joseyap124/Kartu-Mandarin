@@ -2,205 +2,238 @@
  "id": "hsk6-20",
  "title": "HSK 6 · Bab 20: Uang & Belanja (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4351",
    "h": "捐款",
    "p": "juānkuǎn",
-   "m": "menyumbang uang; donasi"
+   "m": "menyumbang uang; donasi",
+   "ex": "大家纷纷为灾区捐款。 Dàjiā fēnfēn wèi zāiqū juānkuǎn. — Semua orang berbondong-bondong menyumbang uang untuk daerah bencana."
   },
   {
    "id": "4405",
    "h": "款",
    "p": "kuǎn",
-   "m": "dana; model; (kata satuan untuk model produk)"
+   "m": "dana; model; (kata satuan untuk model produk)",
+   "ex": "这款手机卖得很好。 Zhè kuǎn shǒujī mài de hěn hǎo. — Model ponsel ini laris."
   },
   {
    "id": "4406",
    "h": "款式",
    "p": "kuǎnshì",
-   "m": "model, gaya (desain)"
+   "m": "model, gaya (desain)",
+   "ex": "这件衣服的款式很新。 Zhè jiàn yīfu de kuǎnshì hěn xīn. — Model baju ini sangat baru."
   },
   {
    "id": "4407",
    "h": "亏损",
    "p": "kuīsǔn",
-   "m": "merugi; kerugian"
+   "m": "merugi; kerugian",
+   "ex": "公司去年亏损了很多钱。 Gōngsī qùnián kuīsǔnle hěn duō qián. — Perusahaan merugi banyak uang tahun lalu."
   },
   {
    "id": "4431",
    "h": "理财",
    "p": "lǐcái",
-   "m": "mengelola keuangan"
+   "m": "mengelola keuangan",
+   "ex": "年轻人也要学会理财。 Niánqīngrén yě yào xuéhuì lǐcái. — Anak muda juga harus belajar mengelola keuangan."
   },
   {
    "id": "4442",
    "h": "利息",
    "p": "lìxī",
-   "m": "bunga (bank)"
+   "m": "bunga (bank)",
+   "ex": "银行的存款利息很低。 Yínháng de cúnkuǎn lìxī hěn dī. — Bunga tabungan bank sangat rendah."
   },
   {
    "id": "4459",
    "h": "流通",
    "p": "liútōng",
-   "m": "beredar, beredarnya (uang, udara)"
+   "m": "beredar, beredarnya (uang, udara)",
+   "ex": "这种硬币已经不流通了。 Zhè zhǒng yìngbì yǐjīng bù liútōng le. — Koin jenis ini sudah tidak beredar."
   },
   {
    "id": "4495",
    "h": "贸易",
    "p": "màoyì",
-   "m": "perdagangan"
+   "m": "perdagangan",
+   "ex": "两国之间的贸易越来越多。 Liǎng guó zhījiān de màoyì yuè lái yuè duō. — Perdagangan antara kedua negara semakin banyak."
   },
   {
    "id": "4509",
    "h": "免税",
    "p": "miǎnshuì",
-   "m": "bebas pajak"
+   "m": "bebas pajak",
+   "ex": "机场有免税商店。 Jīchǎng yǒu miǎnshuì shāngdiàn. — Di bandara ada toko bebas pajak."
   },
   {
    "id": "4575",
    "h": "赔偿",
    "p": "péicháng",
-   "m": "mengganti rugi"
+   "m": "mengganti rugi",
+   "ex": "公司赔偿了顾客的损失。 Gōngsī péichángle gùkè de sǔnshī. — Perusahaan mengganti kerugian pelanggan."
   },
   {
    "id": "4594",
    "h": "贫困",
    "p": "pínkùn",
-   "m": "miskin"
+   "m": "miskin",
+   "ex": "政府帮助贫困地区发展经济。 Zhèngfǔ bāngzhù pínkùn dìqū fāzhǎn jīngjì. — Pemerintah membantu daerah miskin mengembangkan ekonomi."
   },
   {
    "id": "4682",
    "h": "券",
    "p": "quàn",
-   "m": "kupon, voucher"
+   "m": "kupon, voucher",
+   "ex": "我有一张五十块的代金券。 Wǒ yǒu yì zhāng wǔshí kuài de dàijīnquàn. — Aku punya voucher senilai lima puluh yuan."
   },
   {
    "id": "4690",
    "h": "热门",
    "p": "rèmén",
-   "m": "populer, laris"
+   "m": "populer, laris",
+   "ex": "计算机是热门专业。 Jìsuànjī shì rèmén zhuānyè. — Ilmu komputer adalah jurusan yang populer."
   },
   {
    "id": "4743",
    "h": "商标",
    "p": "shāngbiāo",
-   "m": "merek dagang"
+   "m": "merek dagang",
+   "ex": "这个商标已经注册了。 Zhège shāngbiāo yǐjīng zhùcè le. — Merek dagang ini sudah didaftarkan."
   },
   {
    "id": "4750",
    "h": "上市",
    "p": "shàngshì",
-   "m": "diluncurkan ke pasar; go public"
+   "m": "diluncurkan ke pasar; go public",
+   "ex": "新手机下个月上市。 Xīn shǒujī xià ge yuè shàngshì. — Ponsel baru diluncurkan bulan depan."
   },
   {
    "id": "4786",
    "h": "实惠",
    "p": "shíhuì",
-   "m": "keuntungan nyata; terjangkau, hemat"
+   "m": "keuntungan nyata; terjangkau, hemat",
+   "ex": "这家店的菜又好吃又实惠。 Zhè jiā diàn de cài yòu hǎochī yòu shíhuì. — Masakan di toko ini enak dan terjangkau."
   },
   {
    "id": "4809",
    "h": "收购",
    "p": "shōugòu",
-   "m": "membeli (mengakuisisi)"
+   "m": "membeli (mengakuisisi)",
+   "ex": "这家公司被一家大企业收购了。 Zhè jiā gōngsī bèi yì jiā dà qǐyè shōugòu le. — Perusahaan ini diakuisisi oleh sebuah perusahaan besar."
   },
   {
    "id": "4810",
    "h": "收取",
    "p": "shōuqǔ",
-   "m": "memungut (biaya)"
+   "m": "memungut (biaya)",
+   "ex": "银行会收取一定的手续费。 Yínháng huì shōuqǔ yídìng de shǒuxùfèi. — Bank akan memungut sejumlah biaya administrasi."
   },
   {
    "id": "4811",
    "h": "收益",
    "p": "shōuyì",
-   "m": "pendapatan, keuntungan"
+   "m": "pendapatan, keuntungan",
+   "ex": "这个项目的收益很可观。 Zhège xiàngmù de shōuyì hěn kěguān. — Keuntungan proyek ini cukup besar."
   },
   {
    "id": "4882",
    "h": "提取",
    "p": "tíqǔ",
-   "m": "menarik (uang), mengekstrak"
+   "m": "menarik (uang), mengekstrak",
+   "ex": "我去银行提取一些现金。 Wǒ qù yínháng tíqǔ yìxiē xiànjīn. — Aku pergi ke bank untuk menarik sejumlah uang tunai."
   },
   {
    "id": "4921",
    "h": "投资",
    "p": "tóuzī",
-   "m": "berinvestasi; investasi"
+   "m": "berinvestasi; investasi",
+   "ex": "他把钱投资在房地产上。 Tā bǎ qián tóuzī zài fángdìchǎn shang. — Dia menginvestasikan uangnya di properti."
   },
   {
    "id": "4942",
    "h": "退税",
    "p": "tuìshuì",
-   "m": "pengembalian pajak"
+   "m": "pengembalian pajak",
+   "ex": "外国游客购物可以办理退税。 Wàiguó yóukè gòuwù kěyǐ bànlǐ tuìshuì. — Wisatawan asing yang berbelanja bisa mengurus pengembalian pajak."
   },
   {
    "id": "5015",
    "h": "下单",
    "p": "xiàdān",
-   "m": "memesan (online)"
+   "m": "memesan (online)",
+   "ex": "我昨天在网上下单买了一双鞋。 Wǒ zuótiān zài wǎng shang xiàdān mǎile yì shuāng xié. — Kemarin aku memesan sepasang sepatu secara online."
   },
   {
    "id": "5030",
    "h": "现货",
    "p": "xiànhuò",
-   "m": "barang tersedia (ready stock)"
+   "m": "barang tersedia (ready stock)",
+   "ex": "这款手机有现货吗？ Zhè kuǎn shǒujī yǒu xiànhuò ma? — Ponsel model ini ada stok yang tersedia?"
   },
   {
    "id": "5048",
    "h": "消耗",
    "p": "xiāohào",
-   "m": "menghabiskan, mengonsumsi"
+   "m": "menghabiskan, mengonsumsi",
+   "ex": "跑步能消耗很多热量。 Pǎobù néng xiāohào hěn duō rèliàng. — Berlari bisa membakar banyak kalori."
   },
   {
    "id": "5062",
    "h": "新款",
    "p": "xīnkuǎn",
-   "m": "model baru"
+   "m": "model baru",
+   "ex": "这是今年的新款。 Zhè shì jīnnián de xīnkuǎn. — Ini model baru tahun ini."
   },
   {
    "id": "5067",
    "h": "薪水",
    "p": "xīnshui",
-   "m": "gaji"
+   "m": "gaji",
+   "ex": "他的薪水不高，但工作很稳定。 Tā de xīnshui bù gāo, dàn gōngzuò hěn wěndìng. — Gajinya tidak tinggi, tapi pekerjaannya sangat stabil."
   },
   {
    "id": "5078",
    "h": "性价比",
    "p": "xìngjiàbǐ",
-   "m": "rasio harga dan kualitas"
+   "m": "rasio harga dan kualitas",
+   "ex": "这台电脑的性价比很高。 Zhè tái diànnǎo de xìngjiàbǐ hěn gāo. — Komputer ini sepadan dengan harganya."
   },
   {
    "id": "5207",
    "h": "余额",
    "p": "yú’é",
-   "m": "saldo"
+   "m": "saldo",
+   "ex": "我的银行卡余额不足了。 Wǒ de yínhángkǎ yú'é bùzú le. — Saldo kartu bankku tidak cukup."
   },
   {
    "id": "5268",
    "h": "账单",
    "p": "zhàngdān",
-   "m": "tagihan"
+   "m": "tagihan",
+   "ex": "这个月的电话账单很高。 Zhège yuè de diànhuà zhàngdān hěn gāo. — Tagihan telepon bulan ini sangat tinggi."
   },
   {
    "id": "5297",
    "h": "支出",
    "p": "zhīchū",
-   "m": "mengeluarkan (uang); pengeluaran"
+   "m": "mengeluarkan (uang); pengeluaran",
+   "ex": "这个月的支出比收入还多。 Zhège yuè de zhīchū bǐ shōurù hái duō. — Pengeluaran bulan ini lebih banyak daripada pemasukan."
   },
   {
    "id": "5375",
    "h": "资本",
    "p": "zīběn",
-   "m": "modal"
+   "m": "modal",
+   "ex": "开公司需要一定的资本。 Kāi gōngsī xūyào yídìng de zīběn. — Membuka perusahaan memerlukan sejumlah modal."
   },
   {
    "id": "5376",
    "h": "资产",
    "p": "zīchǎn",
-   "m": "aset"
+   "m": "aset",
+   "ex": "这家公司的资产超过十亿元。 Zhè jiā gōngsī de zīchǎn chāoguò shí yì yuán. — Aset perusahaan ini melebihi satu miliar yuan."
   }
  ]
 }

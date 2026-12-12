@@ -2,205 +2,238 @@
  "id": "hsk6-19",
  "title": "HSK 6 · Bab 19: Uang & Belanja (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3605",
    "h": "昂贵",
    "p": "ángguì",
-   "m": "mahal"
+   "m": "mahal",
+   "ex": "这里的房租非常昂贵。 Zhèli de fángzū fēicháng ángguì. — Sewa rumah di sini sangat mahal."
   },
   {
    "id": "3611",
    "h": "百货",
    "p": "bǎihuò",
-   "m": "barang kebutuhan sehari-hari; toserba"
+   "m": "barang kebutuhan sehari-hari; toserba",
+   "ex": "这家百货商店很大。 Zhè jiā bǎihuò shāngdiàn hěn dà. — Toserba ini sangat besar."
   },
   {
    "id": "3625",
    "h": "保修",
    "p": "bǎoxiū",
-   "m": "garansi perbaikan"
+   "m": "garansi perbaikan",
+   "ex": "这台电脑保修一年。 Zhè tái diànnǎo bǎoxiū yì nián. — Komputer ini bergaransi satu tahun."
   },
   {
    "id": "3674",
    "h": "补偿",
    "p": "bǔcháng",
-   "m": "mengganti rugi; kompensasi"
+   "m": "mengganti rugi; kompensasi",
+   "ex": "公司会补偿你的损失。 Gōngsī huì bǔcháng nǐ de sǔnshī. — Perusahaan akan mengganti kerugianmu."
   },
   {
    "id": "3676",
    "h": "补贴",
    "p": "bǔtiē",
-   "m": "memberi subsidi; tunjangan"
+   "m": "memberi subsidi; tunjangan",
+   "ex": "政府给农民发了补贴。 Zhèngfǔ gěi nóngmín fāle bǔtiē. — Pemerintah memberi subsidi kepada petani."
   },
   {
    "id": "3694",
    "h": "财产",
    "p": "cáichǎn",
-   "m": "harta, properti"
+   "m": "harta, properti",
+   "ex": "他把全部财产都捐了。 Tā bǎ quánbù cáichǎn dōu juān le. — Dia menyumbangkan seluruh hartanya."
   },
   {
    "id": "3695",
    "h": "财富",
    "p": "cáifù",
-   "m": "kekayaan"
+   "m": "kekayaan",
+   "ex": "健康是最大的财富。 Jiànkāng shì zuì dà de cáifù. — Kesehatan adalah kekayaan terbesar."
   },
   {
    "id": "3698",
    "h": "财务",
    "p": "cáiwù",
-   "m": "keuangan"
+   "m": "keuangan",
+   "ex": "她在公司负责财务工作。 Tā zài gōngsī fùzé cáiwù gōngzuò. — Dia bertanggung jawab atas keuangan di perusahaan."
   },
   {
    "id": "3699",
    "h": "财物",
    "p": "cáiwù",
-   "m": "harta benda"
+   "m": "harta benda",
+   "ex": "请保管好自己的财物。 Qǐng bǎoguǎn hǎo zìjǐ de cáiwù. — Tolong jaga harta benda Anda baik-baik."
   },
   {
    "id": "3702",
    "h": "采购",
    "p": "cǎigòu",
-   "m": "membeli (pengadaan); pengadaan barang"
+   "m": "membeli (pengadaan); pengadaan barang",
+   "ex": "他负责公司的采购工作。 Tā fùzé gōngsī de cǎigòu gōngzuò. — Dia bertanggung jawab atas pengadaan barang perusahaan."
   },
   {
    "id": "3706",
    "h": "彩票",
    "p": "cǎipiào",
-   "m": "lotre"
+   "m": "lotre",
+   "ex": "他每周都买彩票。 Tā měi zhōu dōu mǎi cǎipiào. — Dia membeli lotre setiap minggu."
   },
   {
    "id": "3739",
    "h": "畅销",
    "p": "chàngxiāo",
-   "m": "laris"
+   "m": "laris",
+   "ex": "这本书非常畅销。 Zhè běn shū fēicháng chàngxiāo. — Buku ini sangat laris."
   },
   {
    "id": "3746",
    "h": "炒股",
    "p": "chǎogǔ",
-   "m": "bermain saham"
+   "m": "bermain saham",
+   "ex": "他炒股亏了很多钱。 Tā chǎogǔ kuīle hěn duō qián. — Dia rugi banyak uang karena bermain saham."
   },
   {
    "id": "3761",
    "h": "成交",
    "p": "chéngjiāo",
-   "m": "transaksi berhasil, deal"
+   "m": "transaksi berhasil, deal",
+   "ex": "这笔生意终于成交了。 Zhè bǐ shēngyi zhōngyú chéngjiāo le. — Transaksi bisnis ini akhirnya berhasil."
   },
   {
    "id": "3798",
    "h": "储蓄",
    "p": "chǔxù",
-   "m": "menabung; tabungan"
+   "m": "menabung; tabungan",
+   "ex": "他每个月都把一部分工资用来储蓄。 Tā měi ge yuè dōu bǎ yí bùfen gōngzī yònglái chǔxù. — Setiap bulan dia menabung sebagian gajinya."
   },
   {
    "id": "3858",
    "h": "贷款",
    "p": "dàikuǎn",
-   "m": "meminjam (uang ke bank); pinjaman"
+   "m": "meminjam (uang ke bank); pinjaman",
+   "ex": "他向银行贷款买了房子。 Tā xiàng yínháng dàikuǎn mǎile fángzi. — Dia meminjam uang dari bank untuk membeli rumah."
   },
   {
    "id": "3911",
    "h": "定价",
    "p": "dìngjià",
-   "m": "menetapkan harga; harga yang ditetapkan"
+   "m": "menetapkan harga; harga yang ditetapkan",
+   "ex": "这款产品的定价太高了。 Zhè kuǎn chǎnpǐn de dìngjià tài gāo le. — Harga produk ini terlalu tinggi."
   },
   {
    "id": "3955",
    "h": "发票",
    "p": "fāpiào",
-   "m": "faktur, kuitansi"
+   "m": "faktur, kuitansi",
+   "ex": "请给我开一张发票。 Qǐng gěi wǒ kāi yì zhāng fāpiào. — Tolong buatkan aku sebuah faktur."
   },
   {
    "id": "3973",
    "h": "房价",
    "p": "fángjià",
-   "m": "harga rumah"
+   "m": "harga rumah",
+   "ex": "大城市的房价越来越高。 Dà chéngshì de fángjià yuè lái yuè gāo. — Harga rumah di kota besar semakin tinggi."
   },
   {
    "id": "3986",
    "h": "分期",
    "p": "fēnqī",
-   "m": "mencicil; bertahap"
+   "m": "mencicil; bertahap",
+   "ex": "这台电脑可以分期付款。 Zhè tái diànnǎo kěyǐ fēnqī fùkuǎn. — Komputer ini bisa dibayar dengan cicilan."
   },
   {
    "id": "4003",
    "h": "福利",
    "p": "fúlì",
-   "m": "kesejahteraan, tunjangan"
+   "m": "kesejahteraan, tunjangan",
+   "ex": "这家公司的福利很好。 Zhè jiā gōngsī de fúlì hěn hǎo. — Tunjangan di perusahaan ini sangat bagus."
   },
   {
    "id": "4011",
    "h": "富裕",
    "p": "fùyù",
-   "m": "makmur; memakmurkan"
+   "m": "makmur; memakmurkan",
+   "ex": "这里的人们生活很富裕。 Zhèli de rénmen shēnghuó hěn fùyù. — Kehidupan orang-orang di sini sangat makmur."
   },
   {
    "id": "4033",
    "h": "高端",
    "p": "gāoduān",
-   "m": "kelas atas, premium"
+   "m": "kelas atas, premium",
+   "ex": "这是一款高端手机。 Zhè shì yì kuǎn gāoduān shǒujī. — Ini adalah ponsel kelas atas."
   },
   {
    "id": "4077",
    "h": "股票",
    "p": "gǔpiào",
-   "m": "saham"
+   "m": "saham",
+   "ex": "他把钱都买了股票。 Tā bǎ qián dōu mǎile gǔpiào. — Dia membelikan seluruh uangnya untuk saham."
   },
   {
    "id": "4079",
    "h": "股市",
    "p": "gǔshì",
-   "m": "pasar saham"
+   "m": "pasar saham",
+   "ex": "最近股市不太好。 Zuìjìn gǔshì bú tài hǎo. — Akhir-akhir ini pasar saham kurang bagus."
   },
   {
    "id": "4109",
    "h": "国产",
    "p": "guóchǎn",
-   "m": "buatan dalam negeri"
+   "m": "buatan dalam negeri",
+   "ex": "现在国产手机的质量很好。 Xiànzài guóchǎn shǒujī de zhìliàng hěn hǎo. — Sekarang kualitas ponsel buatan dalam negeri sangat bagus."
   },
   {
    "id": "4188",
    "h": "汇",
    "p": "huì",
-   "m": "mengirim (uang); berkumpul"
+   "m": "mengirim (uang); berkumpul",
+   "ex": "我已经把钱汇给你了。 Wǒ yǐjīng bǎ qián huì gěi nǐ le. — Aku sudah mengirimkan uangnya kepadamu."
   },
   {
    "id": "4192",
    "h": "汇款",
    "p": "huìkuǎn",
-   "m": "mengirim uang; kiriman uang"
+   "m": "mengirim uang; kiriman uang",
+   "ex": "我去银行汇款。 Wǒ qù yínháng huìkuǎn. — Aku pergi ke bank untuk mengirim uang."
   },
   {
    "id": "4201",
    "h": "货币",
    "p": "huòbì",
-   "m": "mata uang"
+   "m": "mata uang",
+   "ex": "人民币是中国的货币。 Rénmínbì shì Zhōngguó de huòbì. — Renminbi adalah mata uang Tiongkok."
   },
   {
    "id": "4208",
    "h": "基金",
    "p": "jījīn",
-   "m": "dana (yayasan), reksa dana"
+   "m": "dana (yayasan), reksa dana",
+   "ex": "他把钱投在了基金里。 Tā bǎ qián tóu zàile jījīn li. — Dia menanamkan uangnya di reksa dana."
   },
   {
    "id": "4300",
    "h": "金额",
    "p": "jīn’é",
-   "m": "jumlah uang"
+   "m": "jumlah uang",
+   "ex": "请再确认一下转账的金额。 Qǐng zài quèrèn yíxià zhuǎnzhàng de jīn’é. — Tolong konfirmasi lagi jumlah transfernya."
   },
   {
    "id": "4302",
    "h": "金钱",
    "p": "jīnqián",
-   "m": "uang"
+   "m": "uang",
+   "ex": "金钱买不到幸福。 Jīnqián mǎi bu dào xìngfú. — Uang tidak bisa membeli kebahagiaan."
   },
   {
    "id": "4303",
    "h": "金融",
    "p": "jīnróng",
-   "m": "keuangan, finansial"
+   "m": "keuangan, finansial",
+   "ex": "他在金融行业工作。 Tā zài jīnróng hángyè gōngzuò. — Dia bekerja di sektor keuangan."
   }
  ]
 }

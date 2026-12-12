@@ -2,187 +2,217 @@
  "id": "hsk6-18",
  "title": "HSK 6 · Bab 18: Pekerjaan & Bisnis (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4403",
    "h": "会计",
    "p": "kuàijì",
-   "m": "akuntan"
+   "m": "akuntan",
+   "ex": "她在一家公司当会计。 Tā zài yì jiā gōngsī dāng kuàijì. — Dia bekerja sebagai akuntan di sebuah perusahaan."
   },
   {
    "id": "4423",
    "h": "劳动力",
    "p": "láodònglì",
-   "m": "tenaga kerja"
+   "m": "tenaga kerja",
+   "ex": "这个地区劳动力很便宜。 Zhège dìqū láodònglì hěn piányi. — Tenaga kerja di daerah ini sangat murah."
   },
   {
    "id": "4454",
    "h": "流程",
    "p": "liúchéng",
-   "m": "alur proses"
+   "m": "alur proses",
+   "ex": "请按照流程办理手续。 Qǐng ànzhào liúchéng bànlǐ shǒuxù. — Silakan urus prosedurnya sesuai alur."
   },
   {
    "id": "4468",
    "h": "录用",
    "p": "lùyòng",
-   "m": "menerima (pegawai)"
+   "m": "menerima (pegawai)",
+   "ex": "她被这家公司录用了。 Tā bèi zhè jiā gōngsī lùyòng le. — Dia diterima bekerja di perusahaan ini."
   },
   {
    "id": "4606",
    "h": "破产",
    "p": "pòchǎn",
-   "m": "bangkrut"
+   "m": "bangkrut",
+   "ex": "那家公司去年破产了。 Nà jiā gōngsī qùnián pòchǎn le. — Perusahaan itu bangkrut tahun lalu."
   },
   {
    "id": "4671",
    "h": "求职",
    "p": "qiúzhí",
-   "m": "mencari kerja"
+   "m": "mencari kerja",
+   "ex": "毕业后他忙着求职。 Bìyè hòu tā mángzhe qiúzhí. — Setelah lulus dia sibuk mencari kerja."
   },
   {
    "id": "4699",
    "h": "人事",
    "p": "rénshì",
-   "m": "urusan personalia; dunia manusia"
+   "m": "urusan personalia; dunia manusia",
+   "ex": "她在公司的人事部工作。 Tā zài gōngsī de rénshìbù gōngzuò. — Dia bekerja di bagian personalia perusahaan."
   },
   {
    "id": "4748",
    "h": "上级",
    "p": "shàngjí",
-   "m": "atasan"
+   "m": "atasan",
+   "ex": "这件事要向上级汇报。 Zhè jiàn shì yào xiàng shàngjí huìbào. — Hal ini harus dilaporkan ke atasan."
   },
   {
    "id": "4756",
    "h": "社",
    "p": "shè",
-   "m": "organisasi, perkumpulan"
+   "m": "organisasi, perkumpulan",
+   "ex": "他是我们文学社的社长。 Tā shì wǒmen wénxuéshè de shèzhǎng. — Dia ketua klub sastra kami."
   },
   {
    "id": "4805",
    "h": "事务",
    "p": "shìwù",
-   "m": "urusan, tugas"
+   "m": "urusan, tugas",
+   "ex": "她负责处理公司的日常事务。 Tā fùzé chǔlǐ gōngsī de rìcháng shìwù. — Dia bertanggung jawab mengurus urusan harian perusahaan."
   },
   {
    "id": "4862",
    "h": "谈判",
    "p": "tánpàn",
-   "m": "bernegosiasi"
+   "m": "bernegosiasi",
+   "ex": "两家公司正在谈判。 Liǎng jiā gōngsī zhèngzài tánpàn. — Kedua perusahaan sedang bernegosiasi."
   },
   {
    "id": "4876",
    "h": "特长",
    "p": "tècháng",
-   "m": "keahlian khusus"
+   "m": "keahlian khusus",
+   "ex": "你有什么特长？ Nǐ yǒu shénme tècháng? — Kamu punya keahlian khusus apa?"
   },
   {
    "id": "4937",
    "h": "团体",
    "p": "tuántǐ",
-   "m": "kelompok, organisasi"
+   "m": "kelompok, organisasi",
+   "ex": "我们是一个旅游团体。 Wǒmen shì yí ge lǚyóu tuántǐ. — Kami adalah satu rombongan wisata."
   },
   {
    "id": "4940",
    "h": "推销",
    "p": "tuīxiāo",
-   "m": "memasarkan, menjajakan"
+   "m": "memasarkan, menjajakan",
+   "ex": "有人在门口推销保险。 Yǒu rén zài ménkǒu tuīxiāo bǎoxiǎn. — Ada orang menawarkan asuransi di depan pintu."
   },
   {
    "id": "5017",
    "h": "下线",
    "p": "xiàxiàn",
-   "m": "keluar (offline); berhenti produksi"
+   "m": "keluar (offline); berhenti produksi",
+   "ex": "他十点就下线了。 Tā shí diǎn jiù xiàxiàn le. — Dia sudah offline sejak jam sepuluh."
   },
   {
    "id": "5057",
    "h": "协会",
    "p": "xiéhuì",
-   "m": "asosiasi, perhimpunan"
+   "m": "asosiasi, perhimpunan",
+   "ex": "她是作家协会的会员。 Tā shì zuòjiā xiéhuì de huìyuán. — Dia anggota asosiasi penulis."
   },
   {
    "id": "5195",
    "h": "用人",
    "p": "yòngrén",
-   "m": "memakai orang, merekrut"
+   "m": "memakai orang, merekrut",
+   "ex": "好老板懂得用人。 Hǎo lǎobǎn dǒngde yòngrén. — Bos yang baik tahu cara menempatkan orang."
   },
   {
    "id": "5237",
    "h": "运营",
    "p": "yùnyíng",
-   "m": "mengoperasikan (bisnis, layanan)"
+   "m": "mengoperasikan (bisnis, layanan)",
+   "ex": "这家公司负责运营机场。 Zhè jiā gōngsī fùzé yùnyíng jīchǎng. — Perusahaan ini bertanggung jawab mengoperasikan bandara."
   },
   {
    "id": "5300",
    "h": "值班",
    "p": "zhíbān",
-   "m": "piket, bertugas jaga"
+   "m": "piket, bertugas jaga",
+   "ex": "今晚轮到我值班。 Jīnwǎn lúndào wǒ zhíbān. — Malam ini giliranku bertugas jaga."
   },
   {
    "id": "5301",
    "h": "职位",
    "p": "zhíwèi",
-   "m": "jabatan, posisi"
+   "m": "jabatan, posisi",
+   "ex": "她申请了经理的职位。 Tā shēnqǐngle jīnglǐ de zhíwèi. — Dia melamar posisi manajer."
   },
   {
    "id": "5302",
    "h": "职务",
    "p": "zhíwù",
-   "m": "jabatan, tugas"
+   "m": "jabatan, tugas",
+   "ex": "他担任了公司的重要职务。 Tā dānrènle gōngsī de zhòngyào zhíwù. — Dia memegang jabatan penting di perusahaan."
   },
   {
    "id": "5303",
    "h": "职员",
    "p": "zhíyuán",
-   "m": "pegawai, staf"
+   "m": "pegawai, staf",
+   "ex": "这家公司有两百名职员。 Zhè jiā gōngsī yǒu liǎngbǎi míng zhíyuán. — Perusahaan ini memiliki dua ratus pegawai."
   },
   {
    "id": "5304",
    "h": "职责",
    "p": "zhízé",
-   "m": "tanggung jawab jabatan"
+   "m": "tanggung jawab jabatan",
+   "ex": "保护病人是医生的职责。 Bǎohù bìngrén shì yīshēng de zhízé. — Melindungi pasien adalah tanggung jawab dokter."
   },
   {
    "id": "5315",
    "h": "治理",
    "p": "zhìlǐ",
-   "m": "mengelola, menanggulangi"
+   "m": "mengelola, menanggulangi",
+   "ex": "政府花了很多钱治理污染。 Zhèngfǔ huāle hěn duō qián zhìlǐ wūrǎn. — Pemerintah menghabiskan banyak uang untuk menanggulangi polusi."
   },
   {
    "id": "5316",
    "h": "制品",
    "p": "zhìpǐn",
-   "m": "produk (olahan)"
+   "m": "produk (olahan)",
+   "ex": "这家店卖各种塑料制品。 Zhè jiā diàn mài gè zhǒng sùliào zhìpǐn. — Toko ini menjual berbagai produk plastik."
   },
   {
    "id": "5344",
    "h": "主办",
    "p": "zhǔbàn",
-   "m": "menyelenggarakan"
+   "m": "menyelenggarakan",
+   "ex": "这次比赛由我们学校主办。 Zhè cì bǐsài yóu wǒmen xuéxiào zhǔbàn. — Lomba ini diselenggarakan oleh sekolah kami."
   },
   {
    "id": "5347",
    "h": "主管",
    "p": "zhǔguǎn",
-   "m": "membawahi; supervisor, manajer"
+   "m": "membawahi; supervisor, manajer",
+   "ex": "他是我们部门的主管。 Tā shì wǒmen bùmén de zhǔguǎn. — Dia supervisor di departemen kami."
   },
   {
    "id": "5353",
    "h": "助理",
    "p": "zhùlǐ",
-   "m": "asisten"
+   "m": "asisten",
+   "ex": "她是总经理的助理。 Tā shì zǒngjīnglǐ de zhùlǐ. — Dia asisten direktur utama."
   },
   {
    "id": "5354",
    "h": "助手",
    "p": "zhùshǒu",
-   "m": "asisten, pembantu"
+   "m": "asisten, pembantu",
+   "ex": "他是我工作上的好助手。 Tā shì wǒ gōngzuò shang de hǎo zhùshǒu. — Dia asisten yang baik dalam pekerjaanku."
   },
   {
    "id": "5387",
    "h": "总裁",
    "p": "zǒngcái",
-   "m": "presiden direktur, CEO"
+   "m": "presiden direktur, CEO",
+   "ex": "他是这家公司的总裁。 Tā shì zhè jiā gōngsī de zǒngcái. — Dia adalah presiden direktur perusahaan ini."
   }
  ]
 }

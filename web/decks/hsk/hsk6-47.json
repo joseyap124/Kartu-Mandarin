@@ -2,217 +2,252 @@
  "id": "hsk6-47",
  "title": "HSK 6 · Bab 47: Kata Tugas (1/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3606",
    "h": "白白",
    "p": "báibái",
-   "m": "sia-sia, percuma"
+   "m": "sia-sia, percuma",
+   "ex": "我白白等了一个下午。 Wǒ báibái děngle yí ge xiàwǔ. — Aku menunggu sia-sia sepanjang sore."
   },
   {
    "id": "3646",
    "h": "本身",
    "p": "běnshēn",
-   "m": "itu sendiri"
+   "m": "itu sendiri",
+   "ex": "问题本身并不难。 Wèntí běnshēn bìng bù nán. — Masalah itu sendiri sebenarnya tidak sulit."
   },
   {
    "id": "3657",
    "h": "遍地",
    "p": "biàndì",
-   "m": "di mana-mana"
+   "m": "di mana-mana",
+   "ex": "秋天，落叶遍地。 Qiūtiān, luòyè biàndì. — Di musim gugur, daun berguguran di mana-mana."
   },
   {
    "id": "3669",
    "h": "不料",
    "p": "búliào",
-   "m": "tak disangka"
+   "m": "tak disangka",
+   "ex": "本想去爬山，不料下起了大雨。 Běn xiǎng qù pá shān, búliào xiàqǐle dàyǔ. — Tadinya ingin mendaki gunung, tak disangka hujan deras turun."
   },
   {
    "id": "3671",
    "h": "不至于",
    "p": "búzhìyú",
-   "m": "tidak sampai (separah itu)"
+   "m": "tidak sampai (separah itu)",
+   "ex": "这点儿小事不至于生气吧。 Zhè diǎnr xiǎo shì búzhìyú shēngqì ba. — Hal sekecil ini tidak sampai membuatmu marah, kan."
   },
   {
    "id": "3680",
    "h": "不曾",
    "p": "bùcéng",
-   "m": "belum pernah"
+   "m": "belum pernah",
+   "ex": "我不曾去过那个地方。 Wǒ bùcéng qùguo nàge dìfang. — Aku belum pernah pergi ke tempat itu."
   },
   {
    "id": "3681",
    "h": "不成",
    "p": "bùchéng",
-   "m": "tidak mungkin; masa sih; gagal"
+   "m": "tidak mungkin; masa sih; gagal",
+   "ex": "难道你要一个人去不成？ Nándào nǐ yào yí ge rén qù bùchéng? — Masa kamu mau pergi sendirian?"
   },
   {
    "id": "3682",
    "h": "不得",
    "p": "bùdé",
-   "m": "tidak boleh, dilarang"
+   "m": "tidak boleh, dilarang",
+   "ex": "这里不得吸烟。 Zhèli bùdé xīyān. — Di sini dilarang merokok."
   },
   {
    "id": "3684",
    "h": "不禁",
    "p": "bùjīn",
-   "m": "tak dapat menahan diri, tanpa sadar"
+   "m": "tak dapat menahan diri, tanpa sadar",
+   "ex": "看到这一幕，她不禁哭了。 Kàndào zhè yí mù, tā bùjīn kū le. — Melihat adegan ini, dia tak kuasa menahan tangis."
   },
   {
    "id": "3687",
    "h": "不许",
    "p": "bùxǔ",
-   "m": "tidak diizinkan"
+   "m": "tidak diizinkan",
+   "ex": "这里不许停车。 Zhèli bùxǔ tíngchē. — Di sini tidak diizinkan parkir."
   },
   {
    "id": "3688",
    "h": "不宜",
    "p": "bùyí",
-   "m": "tidak cocok, tidak sebaiknya"
+   "m": "tidak cocok, tidak sebaiknya",
+   "ex": "饭后不宜马上运动。 Fàn hòu bùyí mǎshàng yùndòng. — Setelah makan sebaiknya tidak langsung berolahraga."
   },
   {
    "id": "3689",
    "h": "不已",
    "p": "bùyǐ",
-   "m": "tak henti-hentinya"
+   "m": "tak henti-hentinya",
+   "ex": "大家听了都感动不已。 Dàjiā tīngle dōu gǎndòng bùyǐ. — Semua orang yang mendengar terharu tak henti-hentinya."
   },
   {
    "id": "3691",
    "h": "不止",
    "p": "bùzhǐ",
-   "m": "lebih dari; tidak hanya"
+   "m": "lebih dari; tidak hanya",
+   "ex": "来参观的人不止一百个。 Lái cānguān de rén bùzhǐ yìbǎi ge. — Pengunjung yang datang lebih dari seratus orang."
   },
   {
    "id": "3751",
    "h": "趁",
    "p": "chèn",
-   "m": "memanfaatkan (kesempatan), selagi"
+   "m": "memanfaatkan (kesempatan), selagi",
+   "ex": "趁天气好，我们出去走走吧。 Chèn tiānqì hǎo, wǒmen chūqu zǒuzou ba. — Selagi cuaca bagus, ayo kita jalan-jalan."
   },
   {
    "id": "3793",
    "h": "出于",
    "p": "chūyú",
-   "m": "berasal dari, karena"
+   "m": "berasal dari, karena",
+   "ex": "他这样做是出于好心。 Tā zhèyàng zuò shì chūyú hǎoxīn. — Dia melakukan ini karena niat baik."
   },
   {
    "id": "3795",
    "h": "除非",
    "p": "chúfēi",
-   "m": "kecuali, hanya jika"
+   "m": "kecuali, hanya jika",
+   "ex": "除非下雨，否则我们明天去爬山。 Chúfēi xià yǔ, fǒuzé wǒmen míngtiān qù pá shān. — Kecuali hujan, besok kita mendaki gunung."
   },
   {
    "id": "3799",
    "h": "处处",
    "p": "chùchù",
-   "m": "di mana-mana"
+   "m": "di mana-mana",
+   "ex": "春天到了，处处都是鲜花。 Chūntiān dào le, chùchù dōu shì xiānhuā. — Musim semi tiba, di mana-mana ada bunga."
   },
   {
    "id": "3824",
    "h": "从未",
    "p": "cóngwèi",
-   "m": "tidak pernah"
+   "m": "tidak pernah",
+   "ex": "我从未见过这么美的风景。 Wǒ cóngwèi jiànguo zhème měi de fēngjǐng. — Aku tidak pernah melihat pemandangan seindah ini."
   },
   {
    "id": "3847",
    "h": "大都",
    "p": "dàdū",
-   "m": "sebagian besar"
+   "m": "sebagian besar",
+   "ex": "来这里的游客大都是年轻人。 Lái zhèli de yóukè dàdū shì niánqīngrén. — Wisatawan yang datang ke sini sebagian besar anak muda."
   },
   {
    "id": "3849",
    "h": "大幅",
    "p": "dàfú",
-   "m": "secara signifikan"
+   "m": "secara signifikan",
+   "ex": "今年的销量大幅增加。 Jīnnián de xiāoliàng dàfú zēngjiā. — Penjualan tahun ini meningkat secara signifikan."
   },
   {
    "id": "3867",
    "h": "当场",
    "p": "dāngchǎng",
-   "m": "di tempat, saat itu juga"
+   "m": "di tempat, saat itu juga",
+   "ex": "小偷被当场抓住了。 Xiǎotōu bèi dāngchǎng zhuāzhù le. — Pencuri itu tertangkap di tempat."
   },
   {
    "id": "3871",
    "h": "当面",
    "p": "dāngmiàn",
-   "m": "berhadapan langsung"
+   "m": "berhadapan langsung",
+   "ex": "这件事我想当面跟你说。 Zhè jiàn shì wǒ xiǎng dāngmiàn gēn nǐ shuō. — Hal ini ingin kusampaikan langsung padamu."
   },
   {
    "id": "3881",
    "h": "倒是",
    "p": "dàoshì",
-   "m": "malah, justru"
+   "m": "malah, justru",
+   "ex": "天气不好，他倒是很开心。 Tiānqì bù hǎo, tā dàoshì hěn kāixīn. — Cuaca buruk, dia malah sangat senang."
   },
   {
    "id": "3883",
    "h": "得以",
    "p": "déyǐ",
-   "m": "sehingga dapat"
+   "m": "sehingga dapat",
+   "ex": "在大家的帮助下，问题得以解决。 Zài dàjiā de bāngzhù xià, wèntí déyǐ jiějué. — Berkat bantuan semua orang, masalah dapat diselesaikan."
   },
   {
    "id": "3935",
    "h": "顿时",
    "p": "dùnshí",
-   "m": "seketika"
+   "m": "seketika",
+   "ex": "听到这个消息，她顿时哭了。 Tīngdào zhège xiāoxi, tā dùnshí kū le. — Mendengar kabar ini, dia seketika menangis."
   },
   {
    "id": "3937",
    "h": "多亏",
    "p": "duōkuī",
-   "m": "berkat, untung ada"
+   "m": "berkat, untung ada",
+   "ex": "多亏你帮我，不然我就迟到了。 Duōkuī nǐ bāng wǒ, bùrán wǒ jiù chídào le. — Untung ada bantuanmu, kalau tidak aku pasti terlambat."
   },
   {
    "id": "3964",
    "h": "凡是",
    "p": "fánshì",
-   "m": "semua yang, setiap"
+   "m": "semua yang, setiap",
+   "ex": "凡是来参加的人都有礼物。 Fánshì lái cānjiā de rén dōu yǒu lǐwù. — Setiap orang yang datang mendapat hadiah."
   },
   {
    "id": "3978",
    "h": "飞速",
    "p": "fēisù",
-   "m": "sangat cepat"
+   "m": "sangat cepat",
+   "ex": "中国经济飞速发展。 Zhōngguó jīngjì fēisù fāzhǎn. — Ekonomi Tiongkok berkembang sangat cepat."
   },
   {
    "id": "4013",
    "h": "该",
    "p": "gāi",
-   "m": "tersebut (yang tadi disebut)"
+   "m": "tersebut (yang tadi disebut)",
+   "ex": "该公司成立于二十年前。 Gāi gōngsī chénglì yú èrshí nián qián. — Perusahaan tersebut didirikan dua puluh tahun lalu."
   },
   {
    "id": "4018",
    "h": "干脆",
    "p": "gāncuì",
-   "m": "terus terang; sekalian saja"
+   "m": "terus terang; sekalian saja",
+   "ex": "既然要去，干脆现在就走吧。 Jìrán yào qù, gāncuì xiànzài jiù zǒu ba. — Karena memang mau pergi, sekalian saja berangkat sekarang."
   },
   {
    "id": "4024",
    "h": "赶忙",
    "p": "gǎnmáng",
-   "m": "buru-buru"
+   "m": "buru-buru",
+   "ex": "看到老师进来，他赶忙站了起来。 Kàndào lǎoshī jìnlai, tā gǎnmáng zhànle qilai. — Melihat guru masuk, dia buru-buru berdiri."
   },
   {
    "id": "4128",
    "h": "毫不",
    "p": "háo bù",
-   "m": "sama sekali tidak"
+   "m": "sama sekali tidak",
+   "ex": "他毫不犹豫地答应了。 Tā háo bù yóuyù de dāying le. — Dia menyetujuinya tanpa ragu sedikit pun."
   },
   {
    "id": "4129",
    "h": "毫无",
    "p": "háo wú",
-   "m": "sama sekali tanpa"
+   "m": "sama sekali tanpa",
+   "ex": "这样做毫无意义。 Zhèyàng zuò háo wú yìyì. — Melakukan ini sama sekali tidak ada artinya."
   },
   {
    "id": "4132",
    "h": "好不",
    "p": "hǎobù",
-   "m": "sungguh, betapa"
+   "m": "sungguh, betapa",
+   "ex": "街上好不热闹！ Jiē shang hǎobù rènao! — Jalanan sungguh ramai!"
   },
   {
    "id": "4134",
    "h": "好容易",
    "p": "hǎoróngyì",
-   "m": "dengan susah payah"
+   "m": "dengan susah payah",
+   "ex": "我好容易才找到这家店。 Wǒ hǎoróngyì cái zhǎodào zhè jiā diàn. — Dengan susah payah aku baru menemukan toko ini."
   }
  ]
 }

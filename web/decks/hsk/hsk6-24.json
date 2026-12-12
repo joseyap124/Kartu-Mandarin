@@ -2,289 +2,336 @@
  "id": "hsk6-24",
  "title": "HSK 6 · Bab 24: Perasaan & Sifat (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3634",
    "h": "悲观",
    "p": "bēiguān",
-   "m": "pesimis"
+   "m": "pesimis",
+   "ex": "别那么悲观，事情会好起来的。 Bié nàme bēiguān, shìqing huì hǎo qilai de. — Jangan begitu pesimis, keadaan akan membaik."
   },
   {
    "id": "3636",
    "h": "悲伤",
    "p": "bēishāng",
-   "m": "sedih, berduka"
+   "m": "sedih, berduka",
+   "ex": "听到这个消息，她非常悲伤。 Tīngdào zhège xiāoxi, tā fēicháng bēishāng. — Mendengar kabar ini, dia sangat sedih."
   },
   {
    "id": "3645",
    "h": "本能",
    "p": "běnnéng",
-   "m": "naluri; secara naluriah"
+   "m": "naluri; secara naluriah",
+   "ex": "保护孩子是母亲的本能。 Bǎohù háizi shì mǔqīn de běnnéng. — Melindungi anak adalah naluri seorang ibu."
   },
   {
    "id": "3667",
    "h": "不耐烦",
    "p": "bú nàifán",
-   "m": "tidak sabar"
+   "m": "tidak sabar",
+   "ex": "他等得有点儿不耐烦了。 Tā děng de yǒudiǎnr bú nàifán le. — Dia mulai tidak sabar menunggu."
   },
   {
    "id": "3679",
    "h": "不安",
    "p": "bù’ān",
-   "m": "gelisah, cemas"
+   "m": "gelisah, cemas",
+   "ex": "他一个人在家，心里很不安。 Tā yí ge rén zài jiā, xīnli hěn bù’ān. — Dia sendirian di rumah, hatinya sangat gelisah."
   },
   {
    "id": "3766",
    "h": "诚信",
    "p": "chéngxìn",
-   "m": "jujur, dapat dipercaya; integritas"
+   "m": "jujur, dapat dipercaya; integritas",
+   "ex": "做生意最重要的是诚信。 Zuò shēngyi zuì zhòngyào de shì chéngxìn. — Hal terpenting dalam berbisnis adalah kejujuran."
   },
   {
    "id": "3773",
    "h": "冲动",
    "p": "chōngdòng",
-   "m": "dorongan hati; impulsif"
+   "m": "dorongan hati; impulsif",
+   "ex": "做决定的时候不要太冲动。 Zuò juédìng de shíhou búyào tài chōngdòng. — Saat mengambil keputusan jangan terlalu impulsif."
   },
   {
    "id": "3782",
    "h": "愁",
    "p": "chóu",
-   "m": "khawatir, risau"
+   "m": "khawatir, risau",
+   "ex": "别愁了，办法总会有的。 Bié chóu le, bànfǎ zǒng huì yǒu de. — Jangan risau, pasti ada jalan keluarnya."
   },
   {
    "id": "3837",
    "h": "打动",
    "p": "dǎdòng",
-   "m": "menyentuh hati"
+   "m": "menyentuh hati",
+   "ex": "他的真诚打动了我。 Tā de zhēnchéng dǎdòngle wǒ. — Ketulusannya menyentuh hatiku."
   },
   {
    "id": "3845",
    "h": "大吃一惊",
    "p": "dàchī-yìjīng",
-   "m": "sangat terkejut"
+   "m": "sangat terkejut",
+   "ex": "听到这个消息，大家都大吃一惊。 Tīngdào zhège xiāoxi, dàjiā dōu dàchī-yìjīng. — Mendengar kabar ini, semua orang sangat terkejut."
   },
   {
    "id": "3848",
    "h": "大方",
    "p": "dàfang",
-   "m": "murah hati; anggun, wajar"
+   "m": "murah hati; anggun, wajar",
+   "ex": "他对朋友很大方。 Tā duì péngyou hěn dàfang. — Dia sangat murah hati kepada teman."
   },
   {
    "id": "3855",
    "h": "呆",
    "p": "dāi",
-   "m": "bengong, bodoh"
+   "m": "bengong, bodoh",
+   "ex": "他站在那儿发呆。 Tā zhàn zài nàr fādāi. — Dia berdiri di sana bengong."
   },
   {
    "id": "3861",
    "h": "单纯",
    "p": "dānchún",
-   "m": "sederhana, polos"
+   "m": "sederhana, polos",
+   "ex": "孩子的想法很单纯。 Háizi de xiǎngfǎ hěn dānchún. — Pikiran anak-anak sangat polos."
   },
   {
    "id": "3864",
    "h": "担忧",
    "p": "dānyōu",
-   "m": "khawatir"
+   "m": "khawatir",
+   "ex": "父母很担忧孩子的健康。 Fùmǔ hěn dānyōu háizi de jiànkāng. — Orang tua sangat khawatir akan kesehatan anak."
   },
   {
    "id": "3917",
    "h": "动机",
    "p": "dòngjī",
-   "m": "motif"
+   "m": "motif",
+   "ex": "警察在调查他的动机。 Jǐngchá zài diàochá tā de dòngjī. — Polisi sedang menyelidiki motifnya."
   },
   {
    "id": "3922",
    "h": "逗",
    "p": "dòu",
-   "m": "menggoda, mengajak bercanda; lucu"
+   "m": "menggoda, mengajak bercanda; lucu",
+   "ex": "他很会逗孩子开心。 Tā hěn huì dòu háizi kāixīn. — Dia pandai menghibur anak-anak."
   },
   {
    "id": "3936",
    "h": "多才多艺",
    "p": "duōcái-duōyì",
-   "m": "serba bisa, berbakat banyak"
+   "m": "serba bisa, berbakat banyak",
+   "ex": "她多才多艺，会唱歌也会画画儿。 Tā duōcái-duōyì, huì chàng gē yě huì huà huàr. — Dia serba bisa, bisa bernyanyi juga bisa melukis."
   },
   {
    "id": "3950",
    "h": "发愁",
    "p": "fāchóu",
-   "m": "cemas, risau"
+   "m": "cemas, risau",
+   "ex": "她正在为找工作发愁。 Tā zhèngzài wèi zhǎo gōngzuò fāchóu. — Dia sedang risau soal mencari pekerjaan."
   },
   {
    "id": "3990",
    "h": "愤怒",
    "p": "fènnù",
-   "m": "marah besar"
+   "m": "marah besar",
+   "ex": "听到这个消息，大家都很愤怒。 Tīngdào zhège xiāoxi, dàjiā dōu hěn fènnù. — Mendengar kabar ini, semua orang sangat marah."
   },
   {
    "id": "3995",
    "h": "风雨",
    "p": "fēngyǔ",
-   "m": "angin dan hujan; cobaan hidup"
+   "m": "angin dan hujan; cobaan hidup",
+   "ex": "我们一起经历了很多风雨。 Wǒmen yìqǐ jīnglìle hěn duō fēngyǔ. — Kita sudah melewati banyak cobaan bersama."
   },
   {
    "id": "3998",
    "h": "服",
    "p": "fú",
-   "m": "tunduk, menerima; meminum (obat)"
+   "m": "tunduk, menerima; meminum (obat)",
+   "ex": "他输了比赛，可是心里不服。 Tā shūle bǐsài, kěshì xīnli bù fú. — Dia kalah dalam pertandingan, tapi hatinya tidak terima."
   },
   {
    "id": "4019",
    "h": "尴尬",
    "p": "gāngà",
-   "m": "canggung, malu"
+   "m": "canggung, malu",
+   "ex": "我叫错了他的名字，很尴尬。 Wǒ jiàocuòle tā de míngzi, hěn gāngà. — Aku salah menyebut namanya, sangat canggung."
   },
   {
    "id": "4023",
    "h": "感激",
    "p": "gǎnjī",
-   "m": "berterima kasih (sangat)"
+   "m": "berterima kasih (sangat)",
+   "ex": "我非常感激你的帮助。 Wǒ fēicháng gǎnjī nǐ de bāngzhù. — Aku sangat berterima kasih atas bantuanmu."
   },
   {
    "id": "4035",
    "h": "高尚",
    "p": "gāoshàng",
-   "m": "luhur, mulia"
+   "m": "luhur, mulia",
+   "ex": "他是一个品德高尚的人。 Tā shì yí ge pǐndé gāoshàng de rén. — Dia adalah orang yang berbudi luhur."
   },
   {
    "id": "4073",
    "h": "孤独",
    "p": "gūdú",
-   "m": "kesepian"
+   "m": "kesepian",
+   "ex": "一个人在国外有时会觉得很孤独。 Yí ge rén zài guówài yǒushí huì juéde hěn gūdú. — Sendirian di luar negeri kadang terasa sangat kesepian."
   },
   {
    "id": "4081",
    "h": "鼓舞",
    "p": "gǔwǔ",
-   "m": "menyemangati; bersemangat"
+   "m": "menyemangati; bersemangat",
+   "ex": "老师的话鼓舞了大家。 Lǎoshī de huà gǔwǔle dàjiā. — Kata-kata guru menyemangati semua orang."
   },
   {
    "id": "4089",
    "h": "关爱",
    "p": "guān’ài",
-   "m": "menyayangi, memperhatikan"
+   "m": "menyayangi, memperhatikan",
+   "ex": "社会应该关爱老人。 Shèhuì yīnggāi guān’ài lǎorén. — Masyarakat harus menyayangi orang lanjut usia."
   },
   {
    "id": "4092",
    "h": "关怀",
    "p": "guānhuái",
-   "m": "memperhatikan, peduli"
+   "m": "memperhatikan, peduli",
+   "ex": "谢谢大家对我的关怀。 Xièxie dàjiā duì wǒ de guānhuái. — Terima kasih atas perhatian semua kepadaku."
   },
   {
    "id": "4133",
    "h": "好感",
    "p": "hǎogǎn",
-   "m": "kesan baik, rasa suka"
+   "m": "kesan baik, rasa suka",
+   "ex": "我对他很有好感。 Wǒ duì tā hěn yǒu hǎogǎn. — Aku punya kesan baik terhadapnya."
   },
   {
    "id": "4135",
    "h": "好客",
    "p": "hàokè",
-   "m": "ramah terhadap tamu"
+   "m": "ramah terhadap tamu",
+   "ex": "这里的人非常好客。 Zhèli de rén fēicháng hàokè. — Orang-orang di sini sangat ramah terhadap tamu."
   },
   {
    "id": "4146",
    "h": "狠",
    "p": "hěn",
-   "m": "kejam; tegas; dengan keras"
+   "m": "kejam; tegas; dengan keras",
+   "ex": "他狠狠地批评了我。 Tā hěnhěn de pīpíngle wǒ. — Dia mengkritikku dengan keras."
   },
   {
    "id": "4147",
    "h": "恨",
    "p": "hèn",
-   "m": "membenci"
+   "m": "membenci",
+   "ex": "我恨自己太粗心了。 Wǒ hèn zìjǐ tài cūxīn le. — Aku benci diriku yang terlalu ceroboh."
   },
   {
    "id": "4173",
    "h": "怀念",
    "p": "huáiniàn",
-   "m": "merindukan, mengenang"
+   "m": "merindukan, mengenang",
+   "ex": "我很怀念大学的生活。 Wǒ hěn huáiniàn dàxué de shēnghuó. — Aku sangat merindukan masa kuliah."
   },
   {
    "id": "4175",
    "h": "欢乐",
    "p": "huānlè",
-   "m": "gembira, riang"
+   "m": "gembira, riang",
+   "ex": "节日里到处充满了欢乐。 Jiérì li dàochù chōngmǎnle huānlè. — Saat hari raya di mana-mana penuh keriangan."
   },
   {
    "id": "4184",
    "h": "灰心",
    "p": "huīxīn",
-   "m": "putus asa, patah semangat"
+   "m": "putus asa, patah semangat",
+   "ex": "失败了也不要灰心。 Shībàile yě búyào huīxīn. — Meskipun gagal jangan putus asa."
   },
   {
    "id": "4197",
    "h": "活力",
    "p": "huólì",
-   "m": "vitalitas, energi"
+   "m": "vitalitas, energi",
+   "ex": "年轻人充满了活力。 Niánqīngrén chōngmǎnle huólì. — Anak muda penuh dengan energi."
   },
   {
    "id": "4198",
    "h": "活跃",
    "p": "huóyuè",
-   "m": "aktif, bersemangat; menghidupkan"
+   "m": "aktif, bersemangat; menghidupkan",
+   "ex": "她在课堂上很活跃。 Tā zài kètáng shang hěn huóyuè. — Dia sangat aktif di kelas."
   },
   {
    "id": "4210",
    "h": "激情",
    "p": "jīqíng",
-   "m": "gairah, semangat"
+   "m": "gairah, semangat",
+   "ex": "他对工作充满激情。 Tā duì gōngzuò chōngmǎn jīqíng. — Dia penuh gairah terhadap pekerjaannya."
   },
   {
    "id": "4218",
    "h": "急切",
    "p": "jíqiè",
-   "m": "tidak sabar, mendesak"
+   "m": "tidak sabar, mendesak",
+   "ex": "他急切地想知道结果。 Tā jíqiè de xiǎng zhīdào jiéguǒ. — Dia tidak sabar ingin tahu hasilnya."
   },
   {
    "id": "4224",
    "h": "纪律",
    "p": "jìlǜ",
-   "m": "disiplin"
+   "m": "disiplin",
+   "ex": "军人必须遵守纪律。 Jūnrén bìxū zūnshǒu jìlǜ. — Tentara wajib mematuhi disiplin."
   },
   {
    "id": "4225",
    "h": "寂寞",
    "p": "jìmò",
-   "m": "kesepian"
+   "m": "kesepian",
+   "ex": "一个人住有时候很寂寞。 Yí ge rén zhù yǒu shíhou hěn jìmò. — Tinggal sendirian kadang sangat kesepian."
   },
   {
    "id": "4243",
    "h": "坚定",
    "p": "jiāndìng",
-   "m": "teguh, tegas; meneguhkan"
+   "m": "teguh, tegas; meneguhkan",
+   "ex": "他的态度很坚定。 Tā de tàidu hěn jiāndìng. — Sikapnya sangat teguh."
   },
   {
    "id": "4246",
    "h": "坚决",
    "p": "jiānjué",
-   "m": "tegas, mantap"
+   "m": "tegas, mantap",
+   "ex": "他坚决反对这个计划。 Tā jiānjué fǎnduì zhège jìhuà. — Dia dengan tegas menentang rencana ini."
   },
   {
    "id": "4273",
    "h": "焦虑",
    "p": "jiāolǜ",
-   "m": "cemas"
+   "m": "cemas",
+   "ex": "考试前他很焦虑。 Kǎoshì qián tā hěn jiāolǜ. — Sebelum ujian dia sangat cemas."
   },
   {
    "id": "4318",
    "h": "精心",
    "p": "jīngxīn",
-   "m": "cermat, teliti"
+   "m": "cermat, teliti",
+   "ex": "妈妈精心准备了一桌菜。 Māma jīngxīn zhǔnbèile yì zhuō cài. — Ibu dengan cermat menyiapkan semeja masakan."
   },
   {
    "id": "4319",
    "h": "惊讶",
    "p": "jīngyà",
-   "m": "heran, kaget"
+   "m": "heran, kaget",
+   "ex": "听到这个消息，大家都很惊讶。 Tīngdào zhège xiāoxi, dàjiā dōu hěn jīngyà. — Mendengar kabar ini, semua orang heran."
   },
   {
    "id": "4356",
    "h": "绝望",
    "p": "juéwàng",
-   "m": "putus asa"
+   "m": "putus asa",
+   "ex": "不管遇到什么困难，都不要绝望。 Bùguǎn yùdào shénme kùnnan, dōu búyào juéwàng. — Apa pun kesulitan yang dihadapi, jangan putus asa."
   }
  ]
 }

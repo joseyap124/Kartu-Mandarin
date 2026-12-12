@@ -2,283 +2,329 @@
  "id": "hsk6-25",
  "title": "HSK 6 · Bab 25: Perasaan & Sifat (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4369",
    "h": "看得起",
    "p": "kàndeqǐ",
-   "m": "menghargai, memandang tinggi"
+   "m": "menghargai, memandang tinggi",
+   "ex": "你看得起我，我很高兴。 Nǐ kàndeqǐ wǒ, wǒ hěn gāoxìng. — Aku senang kamu menghargaiku."
   },
   {
    "id": "4384",
    "h": "可怜",
    "p": "kělián",
-   "m": "kasihan; mengasihani"
+   "m": "kasihan; mengasihani",
+   "ex": "这只小狗真可怜。 Zhè zhī xiǎo gǒu zhēn kělián. — Anjing kecil ini kasihan sekali."
   },
   {
    "id": "4390",
    "h": "恐惧",
    "p": "kǒngjù",
-   "m": "takut, ngeri"
+   "m": "takut, ngeri",
+   "ex": "他对黑暗有一种恐惧。 Tā duì hēi’àn yǒu yì zhǒng kǒngjù. — Dia punya rasa takut terhadap kegelapan."
   },
   {
    "id": "4424",
    "h": "老实",
    "p": "lǎoshi",
-   "m": "jujur, polos"
+   "m": "jujur, polos",
+   "ex": "他是一个很老实的人。 Tā shì yí ge hěn lǎoshi de rén. — Dia orang yang sangat jujur."
   },
   {
    "id": "4427",
    "h": "乐于",
    "p": "lèyú",
-   "m": "senang (melakukan sesuatu)"
+   "m": "senang (melakukan sesuatu)",
+   "ex": "他总是乐于帮助别人。 Tā zǒngshì lèyú bāngzhù biérén. — Dia selalu senang membantu orang lain."
   },
   {
    "id": "4483",
    "h": "马虎",
    "p": "mǎhu",
-   "m": "ceroboh"
+   "m": "ceroboh",
+   "ex": "他做事太马虎了。 Tā zuò shì tài mǎhu le. — Dia terlalu ceroboh dalam bekerja."
   },
   {
    "id": "4513",
    "h": "面子",
    "p": "miànzi",
-   "m": "harga diri, muka"
+   "m": "harga diri, muka",
+   "ex": "在中国，面子很重要。 Zài Zhōngguó, miànzi hěn zhòngyào. — Di Tiongkok, harga diri sangat penting."
   },
   {
    "id": "4527",
    "h": "名气",
    "p": "míngqi",
-   "m": "ketenaran"
+   "m": "ketenaran",
+   "ex": "这家饭店很有名气。 Zhè jiā fàndiàn hěn yǒu míngqi. — Restoran ini sangat terkenal."
   },
   {
    "id": "4579",
    "h": "佩服",
    "p": "pèifú",
-   "m": "mengagumi"
+   "m": "mengagumi",
+   "ex": "我很佩服他的勇气。 Wǒ hěn pèifú tā de yǒngqì. — Aku sangat mengagumi keberaniannya."
   },
   {
    "id": "4628",
    "h": "气质",
    "p": "qìzhì",
-   "m": "pembawaan, karakter"
+   "m": "pembawaan, karakter",
+   "ex": "她的气质很优雅。 Tā de qìzhì hěn yōuyǎ. — Pembawaannya sangat anggun."
   },
   {
    "id": "4634",
    "h": "谦虚",
    "p": "qiānxū",
-   "m": "rendah hati; merendah"
+   "m": "rendah hati; merendah",
+   "ex": "他取得了好成绩，但还是很谦虚。 Tā qǔdéle hǎo chéngjì, dàn háishi hěn qiānxū. — Dia meraih hasil bagus, tapi tetap rendah hati."
   },
   {
    "id": "4647",
    "h": "巧妙",
    "p": "qiǎomiào",
-   "m": "cerdik, pintar"
+   "m": "cerdik, pintar",
+   "ex": "他用巧妙的方法解决了问题。 Tā yòng qiǎomiào de fāngfǎ jiějuéle wèntí. — Dia memecahkan masalah dengan cara yang cerdik."
   },
   {
    "id": "4651",
    "h": "勤劳",
    "p": "qínláo",
-   "m": "rajin"
+   "m": "rajin",
+   "ex": "她是一个勤劳的农民。 Tā shì yí ge qínláo de nóngmín. — Dia seorang petani yang rajin."
   },
   {
    "id": "4678",
    "h": "趣味",
    "p": "qùwèi",
-   "m": "daya tarik, keasyikan"
+   "m": "daya tarik, keasyikan",
+   "ex": "这本书很有趣味。 Zhè běn shū hěn yǒu qùwèi. — Buku ini sangat menarik."
   },
   {
    "id": "4840",
    "h": "思念",
    "p": "sīniàn",
-   "m": "merindukan"
+   "m": "merindukan",
+   "ex": "在国外的时候，我很思念家人。 Zài guówài de shíhou, wǒ hěn sīniàn jiārén. — Saat di luar negeri, aku sangat merindukan keluarga."
   },
   {
    "id": "4855",
    "h": "踏实",
    "p": "tāshi",
-   "m": "tenang, mantap; tekun"
+   "m": "tenang, mantap; tekun",
+   "ex": "他工作很踏实。 Tā gōngzuò hěn tāshi. — Dia bekerja dengan tekun."
   },
   {
    "id": "4872",
    "h": "淘气",
    "p": "táoqì",
-   "m": "nakal"
+   "m": "nakal",
+   "ex": "这个孩子太淘气了。 Zhège háizi tài táoqì le. — Anak ini nakal sekali."
   },
   {
    "id": "4894",
    "h": "天真",
    "p": "tiānzhēn",
-   "m": "polos, lugu"
+   "m": "polos, lugu",
+   "ex": "小孩子的想法很天真。 Xiǎo háizi de xiǎngfǎ hěn tiānzhēn. — Pikiran anak kecil sangat polos."
   },
   {
    "id": "4900",
    "h": "听话",
    "p": "tīnghuà",
-   "m": "penurut"
+   "m": "penurut",
+   "ex": "这孩子很听话。 Zhè háizi hěn tīnghuà. — Anak ini sangat penurut."
   },
   {
    "id": "4915",
    "h": "痛快",
    "p": "tòngkuài",
-   "m": "puas, lega; terus terang"
+   "m": "puas, lega; terus terang",
+   "ex": "今天玩得真痛快！ Jīntiān wán de zhēn tòngkuài! — Hari ini mainnya benar-benar puas!"
   },
   {
    "id": "4958",
    "h": "顽强",
    "p": "wánqiáng",
-   "m": "gigih, ulet"
+   "m": "gigih, ulet",
+   "ex": "他和病魔进行了顽强的斗争。 Tā hé bìngmó jìnxíngle wánqiáng de dòuzhēng. — Dia berjuang gigih melawan penyakit."
   },
   {
    "id": "4970",
    "h": "为难",
    "p": "wéinán",
-   "m": "sulit, serba salah; mempersulit"
+   "m": "sulit, serba salah; mempersulit",
+   "ex": "你别让我为难了。 Nǐ bié ràng wǒ wéinán le. — Jangan membuatku serba salah."
   },
   {
    "id": "4975",
    "h": "委屈",
    "p": "wěiqu",
-   "m": "merasa diperlakukan tidak adil; mengorbankan perasaan"
+   "m": "merasa diperlakukan tidak adil; mengorbankan perasaan",
+   "ex": "她觉得很委屈，哭了起来。 Tā juéde hěn wěiqu, kūle qǐlai. — Dia merasa diperlakukan tidak adil, lalu menangis."
   },
   {
    "id": "4984",
    "h": "温和",
    "p": "wēnhé",
-   "m": "lembut, sejuk (cuaca, sikap)"
+   "m": "lembut, sejuk (cuaca, sikap)",
+   "ex": "他性格温和，从来不发脾气。 Tā xìnggé wēnhé, cónglái bù fā píqi. — Wataknya lembut, tidak pernah marah."
   },
   {
    "id": "4985",
    "h": "温柔",
    "p": "wēnróu",
-   "m": "lembut, halus (sikap)"
+   "m": "lembut, halus (sikap)",
+   "ex": "她说话的声音很温柔。 Tā shuōhuà de shēngyīn hěn wēnróu. — Suaranya saat berbicara sangat lembut."
   },
   {
    "id": "4996",
    "h": "无所谓",
    "p": "wúsuǒwèi",
-   "m": "tidak masalah, tidak peduli"
+   "m": "tidak masalah, tidak peduli",
+   "ex": "吃什么都无所谓，我不挑食。 Chī shénme dōu wúsuǒwèi, wǒ bù tiāoshí. — Makan apa saja tidak masalah, aku tidak pilih-pilih makanan."
   },
   {
    "id": "5012",
    "h": "细致",
    "p": "xìzhì",
-   "m": "teliti, cermat"
+   "m": "teliti, cermat",
+   "ex": "她做事非常细致。 Tā zuò shì fēicháng xìzhì. — Dia bekerja dengan sangat cermat."
   },
   {
    "id": "5022",
    "h": "嫌",
    "p": "xián",
-   "m": "tidak suka, keberatan"
+   "m": "tidak suka, keberatan",
+   "ex": "你别嫌我说话直。 Nǐ bié xián wǒ shuōhuà zhí. — Jangan keberatan kalau bicaraku blak-blakan."
   },
   {
    "id": "5051",
    "h": "小气",
    "p": "xiǎoqi",
-   "m": "pelit"
+   "m": "pelit",
+   "ex": "他太小气了，一分钱都不给。 Tā tài xiǎoqi le, yì fēn qián dōu bù gěi. — Dia pelit sekali, sepeser pun tidak memberi."
   },
   {
    "id": "5053",
    "h": "笑容",
    "p": "xiàoróng",
-   "m": "senyuman"
+   "m": "senyuman",
+   "ex": "她脸上总是带着笑容。 Tā liǎn shang zǒngshì dàizhe xiàoróng. — Wajahnya selalu tersenyum."
   },
   {
    "id": "5060",
    "h": "心爱",
    "p": "xīn’ài",
-   "m": "tersayang"
+   "m": "tersayang",
+   "ex": "我心爱的手机摔坏了。 Wǒ xīn'ài de shǒujī shuāihuài le. — Ponsel kesayanganku jatuh dan rusak."
   },
   {
    "id": "5061",
    "h": "心底",
    "p": "xīndǐ",
-   "m": "lubuk hati"
+   "m": "lubuk hati",
+   "ex": "我从心底感谢你。 Wǒ cóng xīndǐ gǎnxiè nǐ. — Aku berterima kasih padamu dari lubuk hati."
   },
   {
    "id": "5063",
    "h": "心灵",
    "p": "xīnlíng",
-   "m": "jiwa, hati"
+   "m": "jiwa, hati",
+   "ex": "音乐可以安慰人的心灵。 Yīnyuè kěyǐ ānwèi rén de xīnlíng. — Musik bisa menghibur jiwa manusia."
   },
   {
    "id": "5065",
    "h": "心目",
    "p": "xīnmù",
-   "m": "dalam pandangan, di hati"
+   "m": "dalam pandangan, di hati",
+   "ex": "在我心目中，她是最好的老师。 Zài wǒ xīnmù zhōng, tā shì zuì hǎo de lǎoshī. — Di mataku, dia adalah guru terbaik."
   },
   {
    "id": "5068",
    "h": "心疼",
    "p": "xīnténg",
-   "m": "sayang (sekali); merasa iba"
+   "m": "sayang (sekali); merasa iba",
+   "ex": "看到孩子生病，妈妈很心疼。 Kàndào háizi shēngbìng, māma hěn xīnténg. — Melihat anaknya sakit, hati ibu sangat pilu."
   },
   {
    "id": "5074",
    "h": "信念",
    "p": "xìnniàn",
-   "m": "keyakinan"
+   "m": "keyakinan",
+   "ex": "他从来没有放弃过自己的信念。 Tā cónglái méiyǒu fàngqìguo zìjǐ de xìnniàn. — Dia tidak pernah melepaskan keyakinannya."
   },
   {
    "id": "5103",
    "h": "严",
    "p": "yán",
-   "m": "ketat, tegas"
+   "m": "ketat, tegas",
+   "ex": "这位老师对学生很严。 Zhè wèi lǎoshī duì xuésheng hěn yán. — Guru ini sangat tegas terhadap muridnya."
   },
   {
    "id": "5107",
    "h": "严厉",
    "p": "yánlì",
-   "m": "keras, tegas"
+   "m": "keras, tegas",
+   "ex": "爸爸严厉地批评了他。 Bàba yánlì de pīpíngle tā. — Ayah memarahinya dengan keras."
   },
   {
    "id": "5191",
    "h": "勇于",
    "p": "yǒngyú",
-   "m": "berani (melakukan)"
+   "m": "berani (melakukan)",
+   "ex": "年轻人要勇于尝试新事物。 Niánqīngrén yào yǒngyú chángshì xīn shìwù. — Anak muda harus berani mencoba hal-hal baru."
   },
   {
    "id": "5196",
    "h": "用心",
    "p": "yòngxīn",
-   "m": "sungguh-sungguh, dengan sepenuh hati"
+   "m": "sungguh-sungguh, dengan sepenuh hati",
+   "ex": "他做什么都很用心。 Tā zuò shénme dōu hěn yòngxīn. — Apa pun yang dikerjakannya, dia lakukan dengan sungguh-sungguh."
   },
   {
    "id": "5214",
    "h": "欲望",
    "p": "yùwàng",
-   "m": "hasrat, nafsu"
+   "m": "hasrat, nafsu",
+   "ex": "人的欲望是没有止境的。 Rén de yùwàng shì méiyǒu zhǐjìng de. — Hasrat manusia tidak ada habisnya."
   },
   {
    "id": "5245",
    "h": "在意",
    "p": "zàiyì",
-   "m": "mempermasalahkan, peduli"
+   "m": "mempermasalahkan, peduli",
+   "ex": "别人怎么说，我不在意。 Biérén zěnme shuō, wǒ bú zàiyì. — Apa kata orang lain, aku tidak peduli."
   },
   {
    "id": "5339",
    "h": "周到",
    "p": "zhōudào",
-   "m": "penuh perhatian, saksama"
+   "m": "penuh perhatian, saksama",
+   "ex": "这家酒店的服务非常周到。 Zhè jiā jiǔdiàn de fúwù fēicháng zhōudào. — Pelayanan hotel ini sangat penuh perhatian."
   },
   {
    "id": "5363",
    "h": "专注",
    "p": "zhuānzhù",
-   "m": "fokus, tekun"
+   "m": "fokus, tekun",
+   "ex": "他学习的时候非常专注。 Tā xuéxí de shíhou fēicháng zhuānzhù. — Dia sangat fokus saat belajar."
   },
   {
    "id": "5377",
    "h": "自豪",
    "p": "zìháo",
-   "m": "bangga"
+   "m": "bangga",
+   "ex": "父母为我感到自豪。 Fùmǔ wèi wǒ gǎndào zìháo. — Orang tua merasa bangga padaku."
   },
   {
    "id": "5379",
    "h": "自律",
    "p": "zìlǜ",
-   "m": "disiplin diri"
+   "m": "disiplin diri",
+   "ex": "成功的人都很自律。 Chénggōng de rén dōu hěn zìlǜ. — Orang-orang sukses semuanya punya disiplin diri."
   }
  ]
 }

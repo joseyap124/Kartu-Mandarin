@@ -2,223 +2,259 @@
  "id": "hsk6-35",
  "title": "HSK 6 · Bab 35: Berpikir & Berbicara (3/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4806",
    "h": "事项",
    "p": "shìxiàng",
-   "m": "hal-hal (yang perlu diperhatikan)"
+   "m": "hal-hal (yang perlu diperhatikan)",
+   "ex": "出发前请看一下注意事项。 Chūfā qián qǐng kàn yíxià zhùyì shìxiàng. — Sebelum berangkat, silakan baca hal-hal yang perlu diperhatikan."
   },
   {
    "id": "4813",
    "h": "手法",
    "p": "shǒufǎ",
-   "m": "teknik, cara"
+   "m": "teknik, cara",
+   "ex": "这位画家的手法很独特。 Zhè wèi huàjiā de shǒufǎ hěn dútè. — Teknik pelukis ini sangat unik."
   },
   {
    "id": "4839",
    "h": "思路",
    "p": "sīlù",
-   "m": "alur pikiran"
+   "m": "alur pikiran",
+   "ex": "你的思路很清楚。 Nǐ de sīlù hěn qīngchu. — Alur pikiranmu sangat jelas."
   },
   {
    "id": "4861",
    "h": "谈论",
    "p": "tánlùn",
-   "m": "membicarakan"
+   "m": "membicarakan",
+   "ex": "大家都在谈论这部新电影。 Dàjiā dōu zài tánlùn zhè bù xīn diànyǐng. — Semua orang sedang membicarakan film baru ini."
   },
   {
    "id": "4865",
    "h": "探讨",
    "p": "tàntǎo",
-   "m": "membahas, mendiskusikan"
+   "m": "membahas, mendiskusikan",
+   "ex": "今天我们来探讨一下这个问题。 Jīntiān wǒmen lái tàntǎo yíxià zhège wèntí. — Hari ini mari kita bahas masalah ini."
   },
   {
    "id": "4883",
    "h": "提示",
    "p": "tíshì",
-   "m": "mengingatkan; petunjuk"
+   "m": "mengingatkan; petunjuk",
+   "ex": "请按照屏幕上的提示操作。 Qǐng ànzhào píngmù shang de tíshì cāozuò. — Silakan ikuti petunjuk di layar."
   },
   {
    "id": "4902",
    "h": "听取",
    "p": "tīngqǔ",
-   "m": "mendengarkan (laporan, pendapat)"
+   "m": "mendengarkan (laporan, pendapat)",
+   "ex": "经理听取了大家的建议。 Jīnglǐ tīngqǔle dàjiā de jiànyì. — Manajer mendengarkan saran semua orang."
   },
   {
    "id": "4920",
    "h": "投诉",
    "p": "tóusù",
-   "m": "mengadu, mengajukan keluhan"
+   "m": "mengadu, mengajukan keluhan",
+   "ex": "顾客投诉了这家店的服务。 Gùkè tóusùle zhè jiā diàn de fúwù. — Pelanggan mengadukan pelayanan toko ini."
   },
   {
    "id": "4924",
    "h": "透露",
    "p": "tòulù",
-   "m": "membocorkan, mengungkapkan"
+   "m": "membocorkan, mengungkapkan",
+   "ex": "他没有透露比赛的结果。 Tā méiyǒu tòulù bǐsài de jiéguǒ. — Dia tidak membocorkan hasil pertandingan."
   },
   {
    "id": "4939",
    "h": "推测",
    "p": "tuīcè",
-   "m": "menduga, memperkirakan"
+   "m": "menduga, memperkirakan",
+   "ex": "专家推测明年房价会下降。 Zhuānjiā tuīcè míngnián fángjià huì xiàjiàng. — Para ahli memperkirakan harga rumah akan turun tahun depan."
   },
   {
    "id": "4997",
    "h": "无疑",
    "p": "wúyí",
-   "m": "tidak diragukan lagi"
+   "m": "tidak diragukan lagi",
+   "ex": "他无疑是最好的人选。 Tā wúyí shì zuì hǎo de rénxuǎn. — Tidak diragukan lagi dia calon terbaik."
   },
   {
    "id": "5000",
    "h": "误解",
    "p": "wùjiě",
-   "m": "salah paham; kesalahpahaman"
+   "m": "salah paham; kesalahpahaman",
+   "ex": "我们之间可能有些误解。 Wǒmen zhījiān kěnéng yǒuxiē wùjiě. — Mungkin ada sedikit kesalahpahaman di antara kita."
   },
   {
    "id": "5044",
    "h": "向往",
    "p": "xiàngwǎng",
-   "m": "mendambakan"
+   "m": "mendambakan",
+   "ex": "我很向往大海边的生活。 Wǒ hěn xiàngwǎng dàhǎi biān de shēnghuó. — Aku sangat mendambakan kehidupan di tepi laut."
   },
   {
    "id": "5071",
    "h": "心愿",
    "p": "xīnyuàn",
-   "m": "keinginan, cita-cita"
+   "m": "keinginan, cita-cita",
+   "ex": "我的心愿是去中国旅行。 Wǒ de xīnyuàn shì qù Zhōngguó lǚxíng. — Keinginanku adalah berwisata ke Tiongkok."
   },
   {
    "id": "5073",
    "h": "信赖",
    "p": "xìnlài",
-   "m": "memercayai"
+   "m": "memercayai",
+   "ex": "她是一个值得信赖的朋友。 Tā shì yí ge zhíde xìnlài de péngyou. — Dia teman yang bisa dipercaya."
   },
   {
    "id": "5085",
    "h": "叙述",
    "p": "xùshù",
-   "m": "menceritakan, menuturkan"
+   "m": "menceritakan, menuturkan",
+   "ex": "请叙述一下事情的经过。 Qǐng xùshù yíxià shìqing de jīngguò. — Silakan ceritakan jalannya kejadian."
   },
   {
    "id": "5098",
    "h": "寻求",
    "p": "xúnqiú",
-   "m": "mencari (dukungan, solusi)"
+   "m": "mencari (dukungan, solusi)",
+   "ex": "他向朋友寻求帮助。 Tā xiàng péngyou xúnqiú bāngzhù. — Dia mencari bantuan dari temannya."
   },
   {
    "id": "5111",
    "h": "研讨",
    "p": "yántǎo",
-   "m": "membahas (seminar)"
+   "m": "membahas (seminar)",
+   "ex": "专家们在会上研讨了这个问题。 Zhuānjiāmen zài huì shang yántǎole zhège wèntí. — Para ahli membahas masalah ini dalam pertemuan."
   },
   {
    "id": "5113",
    "h": "言语",
    "p": "yányǔ",
-   "m": "ucapan, kata-kata"
+   "m": "ucapan, kata-kata",
+   "ex": "他的言语中充满了感激。 Tā de yányǔ zhōng chōngmǎnle gǎnjī. — Kata-katanya penuh rasa terima kasih."
   },
   {
    "id": "5115",
    "h": "眼光",
    "p": "yǎnguāng",
-   "m": "pandangan, wawasan"
+   "m": "pandangan, wawasan",
+   "ex": "她看人的眼光很准。 Tā kàn rén de yǎnguāng hěn zhǔn. — Penilaiannya terhadap orang sangat tepat."
   },
   {
    "id": "5149",
    "h": "疑惑",
    "p": "yíhuò",
-   "m": "bingung; keraguan"
+   "m": "bingung; keraguan",
+   "ex": "她疑惑地看着我。 Tā yíhuò de kànzhe wǒ. — Dia menatapku dengan bingung."
   },
   {
    "id": "5166",
    "h": "议论",
    "p": "yìlùn",
-   "m": "memperbincangkan; pembicaraan"
+   "m": "memperbincangkan; pembicaraan",
+   "ex": "别在背后议论别人。 Bié zài bèihòu yìlùn biérén. — Jangan membicarakan orang lain di belakangnya."
   },
   {
    "id": "5211",
    "h": "预料",
    "p": "yùliào",
-   "m": "menduga; perkiraan"
+   "m": "menduga; perkiraan",
+   "ex": "结果和我们预料的一样。 Jiéguǒ hé wǒmen yùliào de yíyàng. — Hasilnya sama seperti yang kami duga."
   },
   {
    "id": "5212",
    "h": "预期",
    "p": "yùqī",
-   "m": "mengharapkan; ekspektasi"
+   "m": "mengharapkan; ekspektasi",
+   "ex": "这次的成绩没有达到预期。 Zhè cì de chéngjì méiyǒu dádào yùqī. — Hasil kali ini tidak mencapai yang diharapkan."
   },
   {
    "id": "5217",
    "h": "原理",
    "p": "yuánlǐ",
-   "m": "prinsip, teori dasar"
+   "m": "prinsip, teori dasar",
+   "ex": "老师给我们讲了发电机的原理。 Lǎoshī gěi wǒmen jiǎngle fādiànjī de yuánlǐ. — Guru menjelaskan prinsip kerja generator kepada kami."
   },
   {
    "id": "5246",
    "h": "赞赏",
    "p": "zànshǎng",
-   "m": "menghargai, memuji"
+   "m": "menghargai, memuji",
+   "ex": "老板很赞赏他的工作态度。 Lǎobǎn hěn zànshǎng tā de gōngzuò tàidu. — Bos sangat menghargai sikap kerjanya."
   },
   {
    "id": "5247",
    "h": "赞同",
    "p": "zàntóng",
-   "m": "menyetujui"
+   "m": "menyetujui",
+   "ex": "大多数人赞同这个方案。 Dàduōshù rén zàntóng zhège fāng'àn. — Kebanyakan orang menyetujui rencana ini."
   },
   {
    "id": "5283",
    "h": "争吵",
    "p": "zhēngchǎo",
-   "m": "bertengkar"
+   "m": "bertengkar",
+   "ex": "邻居家又在争吵了。 Línjū jiā yòu zài zhēngchǎo le. — Keluarga tetangga bertengkar lagi."
   },
   {
    "id": "5285",
    "h": "争论",
    "p": "zhēnglùn",
-   "m": "berdebat"
+   "m": "berdebat",
+   "ex": "他们为这个问题争论了很久。 Tāmen wèi zhège wèntí zhēnglùnle hěn jiǔ. — Mereka berdebat lama soal masalah ini."
   },
   {
    "id": "5286",
    "h": "征求",
    "p": "zhēngqiú",
-   "m": "meminta (pendapat)"
+   "m": "meminta (pendapat)",
+   "ex": "老师征求了学生的意见。 Lǎoshī zhēngqiúle xuésheng de yìjiàn. — Guru meminta pendapat para murid."
   },
   {
    "id": "5287",
    "h": "争议",
    "p": "zhēngyì",
-   "m": "memperdebatkan; kontroversi"
+   "m": "memperdebatkan; kontroversi",
+   "ex": "这个决定引起了很大的争议。 Zhège juédìng yǐnqǐle hěn dà de zhēngyì. — Keputusan ini menimbulkan kontroversi besar."
   },
   {
    "id": "5291",
    "h": "证实",
    "p": "zhèngshí",
-   "m": "membuktikan, mengonfirmasi"
+   "m": "membuktikan, mengonfirmasi",
+   "ex": "医生证实他已经没有危险了。 Yīshēng zhèngshí tā yǐjīng méiyǒu wēixiǎn le. — Dokter memastikan dia sudah tidak dalam bahaya."
   },
   {
    "id": "5311",
    "h": "指责",
    "p": "zhǐzé",
-   "m": "menyalahkan, mengecam"
+   "m": "menyalahkan, mengecam",
+   "ex": "你不应该随便指责别人。 Nǐ bù yīnggāi suíbiàn zhǐzé biérén. — Kamu tidak seharusnya sembarangan menyalahkan orang lain."
   },
   {
    "id": "5318",
    "h": "质疑",
    "p": "zhìyí",
-   "m": "mempertanyakan, meragukan"
+   "m": "mempertanyakan, meragukan",
+   "ex": "很多人质疑这个数据的准确性。 Hěn duō rén zhìyí zhège shùjù de zhǔnquèxìng. — Banyak orang mempertanyakan keakuratan data ini."
   },
   {
    "id": "5351",
    "h": "主张",
    "p": "zhǔzhāng",
-   "m": "berpendapat, menganjurkan; pendapat"
+   "m": "berpendapat, menganjurkan; pendapat",
+   "ex": "我主张大家一起讨论再决定。 Wǒ zhǔzhāng dàjiā yìqǐ tǎolùn zài juédìng. — Aku berpendapat kita diskusikan bersama dulu baru memutuskan."
   },
   {
    "id": "5383",
    "h": "自言自语",
    "p": "zìyán-zìyǔ",
-   "m": "bicara sendiri"
+   "m": "bicara sendiri",
+   "ex": "他一边走一边自言自语。 Tā yìbiān zǒu yìbiān zìyán-zìyǔ. — Dia berbicara sendiri sambil berjalan."
   }
  ]
 }

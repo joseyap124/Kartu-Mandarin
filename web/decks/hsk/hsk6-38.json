@@ -2,301 +2,350 @@
  "id": "hsk6-38",
  "title": "HSK 6 · Bab 38: Kata Kerja & Tindakan (3/6)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4203",
    "h": "击败",
    "p": "jībài",
-   "m": "mengalahkan"
+   "m": "mengalahkan",
+   "ex": "我们队击败了去年的冠军。 Wǒmen duì jībàile qùnián de guànjūn. — Tim kami mengalahkan juara tahun lalu."
   },
   {
    "id": "4207",
    "h": "激发",
    "p": "jīfā",
-   "m": "membangkitkan, memicu"
+   "m": "membangkitkan, memicu",
+   "ex": "好老师能激发学生的兴趣。 Hǎo lǎoshī néng jīfā xuésheng de xìngqù. — Guru yang baik bisa membangkitkan minat murid."
   },
   {
    "id": "4209",
    "h": "激励",
    "p": "jīlì",
-   "m": "memotivasi, mendorong"
+   "m": "memotivasi, mendorong",
+   "ex": "老师的话激励我继续努力。 Lǎoshī de huà jīlì wǒ jìxù nǔlì. — Kata-kata guru memotivasiku untuk terus berusaha."
   },
   {
    "id": "4221",
    "h": "吉祥",
    "p": "jíxiáng",
-   "m": "membawa keberuntungan"
+   "m": "membawa keberuntungan",
+   "ex": "红色在中国代表吉祥。 Hóngsè zài Zhōngguó dàibiǎo jíxiáng. — Warna merah di Tiongkok melambangkan keberuntungan."
   },
   {
    "id": "4222",
    "h": "继承",
    "p": "jìchéng",
-   "m": "mewarisi"
+   "m": "mewarisi",
+   "ex": "他继承了父亲的公司。 Tā jìchéngle fùqin de gōngsī. — Dia mewarisi perusahaan ayahnya."
   },
   {
    "id": "4228",
    "h": "夹",
    "p": "jiā",
-   "m": "menjepit, mengapit"
+   "m": "menjepit, mengapit",
+   "ex": "他用筷子夹了一块肉。 Tā yòng kuàizi jiāle yí kuài ròu. — Dia menjepit sepotong daging dengan sumpit."
   },
   {
    "id": "4232",
    "h": "加剧",
    "p": "jiājù",
-   "m": "memperparah"
+   "m": "memperparah",
+   "ex": "这样做只会加剧矛盾。 Zhèyàng zuò zhǐ huì jiājù máodùn. — Melakukan ini hanya akan memperparah konflik."
   },
   {
    "id": "4237",
    "h": "加重",
    "p": "jiāzhòng",
-   "m": "memperberat"
+   "m": "memperberat",
+   "ex": "不按时吃药会加重病情。 Bú ànshí chī yào huì jiāzhòng bìngqíng. — Tidak minum obat tepat waktu bisa memperberat penyakit."
   },
   {
    "id": "4242",
    "h": "监测",
    "p": "jiāncè",
-   "m": "memantau"
+   "m": "memantau",
+   "ex": "我们每天监测空气质量。 Wǒmen měi tiān jiāncè kōngqì zhìliàng. — Kami memantau kualitas udara setiap hari."
   },
   {
    "id": "4244",
    "h": "监督",
    "p": "jiāndū",
-   "m": "mengawasi"
+   "m": "mengawasi",
+   "ex": "欢迎大家监督我们的工作。 Huānyíng dàjiā jiāndū wǒmen de gōngzuò. — Kami persilakan semua mengawasi pekerjaan kami."
   },
   {
    "id": "4251",
    "h": "检测",
    "p": "jiǎncè",
-   "m": "menguji, mendeteksi"
+   "m": "menguji, mendeteksi",
+   "ex": "这些食品都经过了检测。 Zhèxiē shípǐn dōu jīngguòle jiǎncè. — Makanan-makanan ini sudah melalui pengujian."
   },
   {
    "id": "4252",
    "h": "简化",
    "p": "jiǎnhuà",
-   "m": "menyederhanakan"
+   "m": "menyederhanakan",
+   "ex": "我们简化了申请的手续。 Wǒmen jiǎnhuàle shēnqǐng de shǒuxù. — Kami menyederhanakan prosedur pendaftaran."
   },
   {
    "id": "4254",
    "h": "减弱",
    "p": "jiǎnruò",
-   "m": "melemah"
+   "m": "melemah",
+   "ex": "台风的力量正在减弱。 Táifēng de lìliàng zhèngzài jiǎnruò. — Kekuatan topan sedang melemah."
   },
   {
    "id": "4256",
    "h": "检验",
    "p": "jiǎnyàn",
-   "m": "menguji, memeriksa"
+   "m": "menguji, memeriksa",
+   "ex": "实践是检验真理的标准。 Shíjiàn shì jiǎnyàn zhēnlǐ de biāozhǔn. — Praktik adalah standar untuk menguji kebenaran."
   },
   {
    "id": "4260",
    "h": "间隔",
    "p": "jiàngé",
-   "m": "jarak, selang; memisahkan"
+   "m": "jarak, selang; memisahkan",
+   "ex": "两次服药要间隔四个小时。 Liǎng cì fú yào yào jiàngé sì ge xiǎoshí. — Jarak antara dua kali minum obat harus empat jam."
   },
   {
    "id": "4288",
    "h": "结尾",
    "p": "jiéwěi",
-   "m": "berakhir; bagian akhir"
+   "m": "berakhir; bagian akhir",
+   "ex": "这个故事的结尾很感人。 Zhège gùshi de jiéwěi hěn gǎnrén. — Akhir cerita ini sangat menyentuh."
   },
   {
    "id": "4292",
    "h": "解",
    "p": "jiě",
-   "m": "membuka; menyelesaikan; memahami"
+   "m": "membuka; menyelesaikan; memahami",
+   "ex": "他解开了衬衫的扣子。 Tā jiěkāile chènshān de kòuzi. — Dia membuka kancing kemejanya."
   },
   {
    "id": "4306",
    "h": "尽",
    "p": "jìn",
-   "m": "menghabiskan; berusaha sepenuhnya"
+   "m": "menghabiskan; berusaha sepenuhnya",
+   "ex": "我已经尽了最大的努力。 Wǒ yǐjīng jìnle zuì dà de nǔlì. — Aku sudah mengerahkan usaha terbaikku."
   },
   {
    "id": "4312",
    "h": "进展",
    "p": "jìnzhǎn",
-   "m": "berkembang; kemajuan"
+   "m": "berkembang; kemajuan",
+   "ex": "谈判有了新的进展。 Tánpàn yǒule xīn de jìnzhǎn. — Perundingan mengalami kemajuan baru."
   },
   {
    "id": "4331",
    "h": "纠正",
    "p": "jiūzhèng",
-   "m": "membetulkan, mengoreksi"
+   "m": "membetulkan, mengoreksi",
+   "ex": "老师纠正了我的发音。 Lǎoshī jiūzhèngle wǒ de fāyīn. — Guru membetulkan pelafalanku."
   },
   {
    "id": "4345",
    "h": "局限",
    "p": "júxiàn",
-   "m": "membatasi; keterbatasan"
+   "m": "membatasi; keterbatasan",
+   "ex": "不要把眼光局限在小事上。 Búyào bǎ yǎnguāng júxiàn zài xiǎo shì shang. — Jangan batasi pandanganmu pada hal-hal kecil."
   },
   {
    "id": "4348",
    "h": "聚集",
    "p": "jùjí",
-   "m": "berkumpul"
+   "m": "berkumpul",
+   "ex": "广场上聚集了很多人。 Guǎngchǎng shang jùjíle hěn duō rén. — Banyak orang berkumpul di alun-alun."
   },
   {
    "id": "4352",
    "h": "捐赠",
    "p": "juānzèng",
-   "m": "menyumbangkan"
+   "m": "menyumbangkan",
+   "ex": "他向学校捐赠了一批图书。 Tā xiàng xuéxiào juānzèngle yì pī túshū. — Dia menyumbangkan sejumlah buku ke sekolah."
   },
   {
    "id": "4363",
    "h": "开启",
    "p": "kāiqǐ",
-   "m": "membuka, memulai"
+   "m": "membuka, memulai",
+   "ex": "毕业开启了人生的新阶段。 Bìyè kāiqǐle rénshēng de xīn jiēduàn. — Kelulusan membuka tahap baru dalam hidup."
   },
   {
    "id": "4365",
    "h": "开头",
    "p": "kāitóu",
-   "m": "memulai; awal"
+   "m": "memulai; awal",
+   "ex": "万事开头难。 Wànshì kāitóu nán. — Segala hal sulit di awalnya."
   },
   {
    "id": "4366",
    "h": "砍",
    "p": "kǎn",
-   "m": "menebang, memotong"
+   "m": "menebang, memotong",
+   "ex": "不要随便砍树。 Búyào suíbiàn kǎn shù. — Jangan sembarangan menebang pohon."
   },
   {
    "id": "4375",
    "h": "考察",
    "p": "kǎochá",
-   "m": "meninjau, menyelidiki"
+   "m": "meninjau, menyelidiki",
+   "ex": "专家们到农村考察。 Zhuānjiāmen dào nóngcūn kǎochá. — Para ahli meninjau ke desa."
   },
   {
    "id": "4376",
    "h": "考古",
    "p": "kǎogǔ",
-   "m": "melakukan penggalian purbakala; arkeologi"
+   "m": "melakukan penggalian purbakala; arkeologi",
+   "ex": "考古学家发现了一座古墓。 Kǎogǔxuéjiā fāxiànle yí zuò gǔmù. — Para arkeolog menemukan sebuah makam kuno."
   },
   {
    "id": "4397",
    "h": "扣",
    "p": "kòu",
-   "m": "mengancingkan; memotong (gaji); kancing"
+   "m": "mengancingkan; memotong (gaji); kancing",
+   "ex": "天冷，把扣子扣好。 Tiān lěng, bǎ kòuzi kòuhǎo. — Cuaca dingin, kancingkan bajumu."
   },
   {
    "id": "4408",
    "h": "困扰",
    "p": "kùnrǎo",
-   "m": "mengganggu, meresahkan"
+   "m": "mengganggu, meresahkan",
+   "ex": "这个问题一直困扰着我。 Zhège wèntí yìzhí kùnrǎozhe wǒ. — Masalah ini terus menggangguku."
   },
   {
    "id": "4409",
    "h": "扩展",
    "p": "kuòzhǎn",
-   "m": "memperluas"
+   "m": "memperluas",
+   "ex": "公司打算扩展海外业务。 Gōngsī dǎsuàn kuòzhǎn hǎiwài yèwù. — Perusahaan berencana memperluas bisnis luar negeri."
   },
   {
    "id": "4410",
    "h": "落",
    "p": "là",
-   "m": "tertinggal, ketinggalan"
+   "m": "tertinggal, ketinggalan",
+   "ex": "我把手机落在家里了。 Wǒ bǎ shǒujī là zài jiā li le. — Ponselku ketinggalan di rumah."
   },
   {
    "id": "4413",
    "h": "来临",
    "p": "láilín",
-   "m": "tiba, datang"
+   "m": "tiba, datang",
+   "ex": "新年即将来临。 Xīnnián jíjiāng láilín. — Tahun baru akan segera tiba."
   },
   {
    "id": "4416",
    "h": "拦",
    "p": "lán",
-   "m": "menghalangi, menghadang"
+   "m": "menghalangi, menghadang",
+   "ex": "警察拦住了那辆车。 Jǐngchá lánzhùle nà liàng chē. — Polisi menghadang mobil itu."
   },
   {
    "id": "4435",
    "h": "立",
    "p": "lì",
-   "m": "berdiri; mendirikan"
+   "m": "berdiri; mendirikan",
+   "ex": "门口立着一块牌子。 Ménkǒu lìzhe yí kuài páizi. — Di depan pintu berdiri sebuah papan."
   },
   {
    "id": "4439",
    "h": "历经",
    "p": "lìjīng",
-   "m": "melewati, mengalami"
+   "m": "melewati, mengalami",
+   "ex": "这座古城历经了千年风雨。 Zhè zuò gǔ chéng lìjīngle qiān nián fēngyǔ. — Kota kuno ini telah melewati seribu tahun cobaan."
   },
   {
    "id": "4441",
    "h": "例外",
    "p": "lìwài",
-   "m": "pengecualian; dikecualikan"
+   "m": "pengecualian; dikecualikan",
+   "ex": "大家都要参加，谁也不能例外。 Dàjiā dōu yào cānjiā, shéi yě bù néng lìwài. — Semua orang harus ikut, tidak ada pengecualian."
   },
   {
    "id": "4455",
    "h": "流动",
    "p": "liúdòng",
-   "m": "mengalir, berpindah"
+   "m": "mengalir, berpindah",
+   "ex": "城市里的人口流动很大。 Chéngshì li de rénkǒu liúdòng hěn dà. — Perpindahan penduduk di kota sangat besar."
   },
   {
    "id": "4458",
    "h": "流入",
    "p": "liúrù",
-   "m": "mengalir masuk"
+   "m": "mengalir masuk",
+   "ex": "这条河最后流入大海。 Zhè tiáo hé zuìhòu liúrù dàhǎi. — Sungai ini akhirnya mengalir ke laut."
   },
   {
    "id": "4461",
    "h": "露",
    "p": "lòu",
-   "m": "menampakkan, memperlihatkan"
+   "m": "menampakkan, memperlihatkan",
+   "ex": "听到这个消息，他露出了笑容。 Tīngdào zhège xiāoxi, tā lòuchūle xiàoróng. — Mendengar kabar ini, dia menampakkan senyuman."
   },
   {
    "id": "4463",
    "h": "露",
    "p": "lù",
-   "m": "menampakkan (formal: terbuka)"
+   "m": "menampakkan (formal: terbuka)",
+   "ex": "晚上我们去看露天电影。 Wǎnshang wǒmen qù kàn lùtiān diànyǐng. — Malam ini kita nonton film layar terbuka."
   },
   {
    "id": "4475",
    "h": "轮",
    "p": "lún",
-   "m": "roda; bergiliran; putaran (ronde)"
+   "m": "roda; bergiliran; putaran (ronde)",
+   "ex": "下一个轮到你了。 Xià yí ge lúndào nǐ le. — Berikutnya giliranmu."
   },
   {
    "id": "4477",
    "h": "轮流",
    "p": "lúnliú",
-   "m": "bergiliran"
+   "m": "bergiliran",
+   "ex": "我们轮流打扫教室。 Wǒmen lúnliú dǎsǎo jiàoshì. — Kami bergiliran membersihkan kelas."
   },
   {
    "id": "4487",
    "h": "埋",
    "p": "mái",
-   "m": "mengubur"
+   "m": "mengubur",
+   "ex": "小狗把骨头埋在土里。 Xiǎo gǒu bǎ gǔtou mái zài tǔ li. — Anjing kecil mengubur tulang di dalam tanah."
   },
   {
    "id": "4488",
    "h": "迈",
    "p": "mài",
-   "m": "melangkah"
+   "m": "melangkah",
+   "ex": "他迈出了成功的第一步。 Tā màichūle chénggōng de dì yī bù. — Dia melangkahkan langkah pertama menuju sukses."
   },
   {
    "id": "4493",
    "h": "冒",
    "p": "mào",
-   "m": "mengeluarkan (asap, keringat); mengambil risiko"
+   "m": "mengeluarkan (asap, keringat); mengambil risiko",
+   "ex": "锅里冒着热气。 Guō li màozhe rèqì. — Uap panas mengepul dari panci."
   },
   {
    "id": "4494",
    "h": "冒险",
    "p": "màoxiǎn",
-   "m": "berpetualang, mengambil risiko"
+   "m": "berpetualang, mengambil risiko",
+   "ex": "他喜欢冒险。 Tā xǐhuan màoxiǎn. — Dia suka berpetualang."
   },
   {
    "id": "4500",
    "h": "弥补",
    "p": "míbǔ",
-   "m": "menutupi (kekurangan), menebus"
+   "m": "menutupi (kekurangan), menebus",
+   "ex": "我想弥补我的错误。 Wǒ xiǎng míbǔ wǒ de cuòwù. — Aku ingin menebus kesalahanku."
   },
   {
    "id": "4507",
    "h": "免",
    "p": "miǎn",
-   "m": "membebaskan dari; menghindari"
+   "m": "membebaskan dari; menghindari",
+   "ex": "六岁以下的儿童免票。 Liù suì yǐxià de értóng miǎn piào. — Anak di bawah enam tahun bebas tiket."
   }
  ]
 }

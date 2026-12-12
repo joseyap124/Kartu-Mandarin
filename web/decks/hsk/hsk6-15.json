@@ -2,217 +2,252 @@
  "id": "hsk6-15",
  "title": "HSK 6 · Bab 15: Sekolah & Bahasa (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3602",
    "h": "案例",
    "p": "ànlì",
-   "m": "contoh kasus"
+   "m": "contoh kasus",
+   "ex": "老师给我们讲了几个真实的案例。 Lǎoshī gěi wǒmen jiǎngle jǐ ge zhēnshí de ànlì. — Guru menceritakan beberapa contoh kasus nyata kepada kami."
   },
   {
    "id": "3620",
    "h": "榜样",
    "p": "bǎngyàng",
-   "m": "teladan, panutan"
+   "m": "teladan, panutan",
+   "ex": "父母是孩子的榜样。 Fùmǔ shì háizi de bǎngyàng. — Orang tua adalah teladan bagi anak."
   },
   {
    "id": "3653",
    "h": "必修",
    "p": "bìxiū",
-   "m": "wajib (mata kuliah)"
+   "m": "wajib (mata kuliah)",
+   "ex": "这门课是必修课。 Zhè mén kè shì bìxiū kè. — Mata kuliah ini wajib."
   },
   {
    "id": "3656",
    "h": "编写",
    "p": "biānxiě",
-   "m": "menyusun, menulis (buku)"
+   "m": "menyusun, menulis (buku)",
+   "ex": "这本教材是几位老师一起编写的。 Zhè běn jiàocái shì jǐ wèi lǎoshī yìqǐ biānxiě de. — Buku ajar ini disusun bersama oleh beberapa guru."
   },
   {
    "id": "3675",
    "h": "补课",
    "p": "bǔkè",
-   "m": "kelas pengganti, mengejar pelajaran"
+   "m": "kelas pengganti, mengejar pelajaran",
+   "ex": "老师周六给我们补课。 Lǎoshī zhōuliù gěi wǒmen bǔkè. — Guru memberi kami kelas pengganti hari Sabtu."
   },
   {
    "id": "3677",
    "h": "补习",
    "p": "bǔxí",
-   "m": "les, bimbingan belajar"
+   "m": "les, bimbingan belajar",
+   "ex": "很多孩子周末去补习班。 Hěn duō háizi zhōumò qù bǔxíbān. — Banyak anak pergi ke tempat les di akhir pekan."
   },
   {
    "id": "3753",
    "h": "称号",
    "p": "chēnghào",
-   "m": "gelar, sebutan"
+   "m": "gelar, sebutan",
+   "ex": "他获得了“优秀教师”的称号。 Tā huòdéle “yōuxiù jiàoshī” de chēnghào. — Dia mendapat gelar \"guru teladan\"."
   },
   {
    "id": "3767",
    "h": "成语",
    "p": "chéngyǔ",
-   "m": "peribahasa empat karakter, chengyu"
+   "m": "peribahasa empat karakter, chengyu",
+   "ex": "“一心一意”是一个成语。 “Yìxīn-yíyì” shì yí ge chéngyǔ. — \"Yixin yiyi\" adalah sebuah peribahasa empat karakter."
   },
   {
    "id": "3805",
    "h": "传授",
    "p": "chuánshòu",
-   "m": "mengajarkan, mewariskan ilmu"
+   "m": "mengajarkan, mewariskan ilmu",
+   "ex": "老师把经验传授给了学生。 Lǎoshī bǎ jīngyàn chuánshòu gěile xuésheng. — Guru mengajarkan pengalamannya kepada murid."
   },
   {
    "id": "3852",
    "h": "大师",
    "p": "dàshī",
-   "m": "maestro, guru besar"
+   "m": "maestro, guru besar",
+   "ex": "他是一位京剧大师。 Tā shì yí wèi jīngjù dàshī. — Dia adalah maestro opera Beijing."
   },
   {
    "id": "3879",
    "h": "导师",
    "p": "dǎoshī",
-   "m": "pembimbing, mentor"
+   "m": "pembimbing, mentor",
+   "ex": "我的导师对我帮助很大。 Wǒ de dǎoshī duì wǒ bāngzhù hěn dà. — Pembimbingku sangat banyak membantuku."
   },
   {
    "id": "3971",
    "h": "方言",
    "p": "fāngyán",
-   "m": "dialek"
+   "m": "dialek",
+   "ex": "他说的是上海方言。 Tā shuō de shì Shànghǎi fāngyán. — Yang dia ucapkan adalah dialek Shanghai."
   },
   {
    "id": "4005",
    "h": "辅导",
    "p": "fǔdǎo",
-   "m": "membimbing (belajar)"
+   "m": "membimbing (belajar)",
+   "ex": "姐姐每天晚上辅导我做作业。 Jiějie měi tiān wǎnshang fǔdǎo wǒ zuò zuòyè. — Setiap malam kakak membimbingku mengerjakan PR."
   },
   {
    "id": "4027",
    "h": "钢笔",
    "p": "gāngbǐ",
-   "m": "pulpen (pena tinta)"
+   "m": "pulpen (pena tinta)",
+   "ex": "爷爷送给我一支钢笔。 Yéye sòng gěi wǒ yì zhī gāngbǐ. — Kakek memberiku sebatang pulpen."
   },
   {
    "id": "4032",
    "h": "高等",
    "p": "gāoděng",
-   "m": "tinggi (tingkat pendidikan)"
+   "m": "tinggi (tingkat pendidikan)",
+   "ex": "每个人都有接受高等教育的权利。 Měi ge rén dōu yǒu jiēshòu gāoděng jiàoyù de quánlì. — Setiap orang berhak mendapat pendidikan tinggi."
   },
   {
    "id": "4039",
    "h": "稿件",
    "p": "gǎojiàn",
-   "m": "naskah"
+   "m": "naskah",
+   "ex": "编辑正在审阅稿件。 Biānjí zhèngzài shěnyuè gǎojiàn. — Editor sedang memeriksa naskah."
   },
   {
    "id": "4040",
    "h": "稿子",
    "p": "gǎozi",
-   "m": "naskah, draf"
+   "m": "naskah, draf",
+   "ex": "我的演讲稿子还没写完。 Wǒ de yǎnjiǎng gǎozi hái méi xiěwán. — Naskah pidatoku belum selesai ditulis."
   },
   {
    "id": "4136",
    "h": "好学",
    "p": "hàoxué",
-   "m": "rajin belajar, suka belajar"
+   "m": "rajin belajar, suka belajar",
+   "ex": "她是一个好学的孩子。 Tā shì yí ge hàoxué de háizi. — Dia anak yang suka belajar."
   },
   {
    "id": "4280",
    "h": "教训",
    "p": "jiàoxùn",
-   "m": "menasihati, mengajari; pelajaran (dari pengalaman)"
+   "m": "menasihati, mengajari; pelajaran (dari pengalaman)",
+   "ex": "这次失败给了我一个深刻的教训。 Zhè cì shībài gěile wǒ yí ge shēnkè de jiàoxùn. — Kegagalan ini memberiku pelajaran yang mendalam."
   },
   {
    "id": "4297",
    "h": "借鉴",
    "p": "jièjiàn",
-   "m": "mengambil pelajaran dari, mencontoh"
+   "m": "mengambil pelajaran dari, mencontoh",
+   "ex": "我们可以借鉴别人的经验。 Wǒmen kěyǐ jièjiàn biérén de jīngyàn. — Kita bisa mengambil pelajaran dari pengalaman orang lain."
   },
   {
    "id": "4317",
    "h": "精通",
    "p": "jīngtōng",
-   "m": "mahir, menguasai"
+   "m": "mahir, menguasai",
+   "ex": "他精通三种语言。 Tā jīngtōng sān zhǒng yǔyán. — Dia mahir tiga bahasa."
   },
   {
    "id": "4334",
    "h": "就读",
    "p": "jiùdú",
-   "m": "bersekolah di"
+   "m": "bersekolah di",
+   "ex": "他在北京大学就读。 Tā zài Běijīng Dàxué jiùdú. — Dia bersekolah di Universitas Peking."
   },
   {
    "id": "4353",
    "h": "卷",
    "p": "juǎn",
-   "m": "menggulung; gulungan; (kata satuan: gulung)"
+   "m": "menggulung; gulungan; (kata satuan: gulung)",
+   "ex": "请把这张画卷起来。 Qǐng bǎ zhè zhāng huà juǎn qilai. — Tolong gulung lukisan ini."
   },
   {
    "id": "4354",
    "h": "卷",
    "p": "juàn",
-   "m": "jilid, volume; lembar ujian"
+   "m": "jilid, volume; lembar ujian",
+   "ex": "老师正在批改试卷。 Lǎoshī zhèngzài pīgǎi shìjuàn. — Guru sedang memeriksa lembar ujian."
   },
   {
    "id": "4364",
    "h": "开设",
    "p": "kāishè",
-   "m": "membuka (kelas, cabang)"
+   "m": "membuka (kelas, cabang)",
+   "ex": "学校开设了中文课。 Xuéxiào kāishèle Zhōngwén kè. — Sekolah membuka kelas bahasa Mandarin."
   },
   {
    "id": "4378",
    "h": "考验",
    "p": "kǎoyàn",
-   "m": "menguji; ujian (cobaan)"
+   "m": "menguji; ujian (cobaan)",
+   "ex": "这是对我们的一次考验。 Zhè shì duì wǒmen de yí cì kǎoyàn. — Ini adalah ujian bagi kita."
   },
   {
    "id": "4379",
    "h": "科",
    "p": "kē",
-   "m": "bidang ilmu; departemen, bagian"
+   "m": "bidang ilmu; departemen, bagian",
+   "ex": "你应该去看内科。 Nǐ yīnggāi qù kàn nèikē. — Kamu seharusnya berobat ke bagian penyakit dalam."
   },
   {
    "id": "4380",
    "h": "科幻",
    "p": "kēhuàn",
-   "m": "fiksi ilmiah"
+   "m": "fiksi ilmiah",
+   "ex": "我很喜欢看科幻电影。 Wǒ hěn xǐhuan kàn kēhuàn diànyǐng. — Aku sangat suka menonton film fiksi ilmiah."
   },
   {
    "id": "4381",
    "h": "科目",
    "p": "kēmù",
-   "m": "mata pelajaran, mata ujian"
+   "m": "mata pelajaran, mata ujian",
+   "ex": "这学期我有六个考试科目。 Zhè xuéqī wǒ yǒu liù ge kǎoshì kēmù. — Semester ini aku punya enam mata ujian."
   },
   {
    "id": "4382",
    "h": "科普",
    "p": "kēpǔ",
-   "m": "memasyarakatkan ilmu pengetahuan"
+   "m": "memasyarakatkan ilmu pengetahuan",
+   "ex": "这本书是一本科普读物。 Zhè běn shū shì yì běn kēpǔ dúwù. — Buku ini adalah bacaan sains populer."
   },
   {
    "id": "4388",
    "h": "课题",
    "p": "kètí",
-   "m": "topik penelitian"
+   "m": "topik penelitian",
+   "ex": "这是一个很有意思的研究课题。 Zhè shì yí ge hěn yǒu yìsi de yánjiū kètí. — Ini adalah topik penelitian yang sangat menarik."
   },
   {
    "id": "4421",
    "h": "朗读",
    "p": "lǎngdú",
-   "m": "membaca nyaring"
+   "m": "membaca nyaring",
+   "ex": "请大家一起朗读课文。 Qǐng dàjiā yìqǐ lǎngdú kèwén. — Mari semua membaca teks pelajaran dengan nyaring."
   },
   {
    "id": "4432",
    "h": "理科",
    "p": "lǐkē",
-   "m": "jurusan IPA"
+   "m": "jurusan IPA",
+   "ex": "他高中学的是理科。 Tā gāozhōng xué de shì lǐkē. — Waktu SMA dia jurusan IPA."
   },
   {
    "id": "4539",
    "h": "母语",
    "p": "mǔyǔ",
-   "m": "bahasa ibu"
+   "m": "bahasa ibu",
+   "ex": "我的母语是印尼语。 Wǒ de mǔyǔ shì Yìnníyǔ. — Bahasa ibuku adalah bahasa Indonesia."
   },
   {
    "id": "4541",
    "h": "目录",
    "p": "mùlù",
-   "m": "daftar isi, katalog"
+   "m": "daftar isi, katalog",
+   "ex": "请先看一下书的目录。 Qǐng xiān kàn yíxià shū de mùlù. — Silakan lihat dulu daftar isi buku."
   }
  ]
 }

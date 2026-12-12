@@ -2,205 +2,238 @@
  "id": "hsk6-32",
  "title": "HSK 6 · Bab 32: Masyarakat & Pemerintah (3/3)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "4759",
    "h": "射击",
    "p": "shèjī",
-   "m": "menembak"
+   "m": "menembak",
+   "ex": "他在射击比赛中得了冠军。 Tā zài shèjī bǐsài zhōng déle guànjūn. — Dia menjadi juara dalam lomba menembak."
   },
   {
    "id": "4796",
    "h": "士兵",
    "p": "shìbīng",
-   "m": "prajurit"
+   "m": "prajurit",
+   "ex": "士兵们在操场上训练。 Shìbīngmen zài cāochǎng shang xùnliàn. — Para prajurit berlatih di lapangan."
   },
   {
    "id": "4802",
    "h": "势力",
    "p": "shìlì",
-   "m": "kekuatan, pengaruh (kelompok)"
+   "m": "kekuatan, pengaruh (kelompok)",
+   "ex": "这个家族在当地的势力很大。 Zhège jiāzú zài dāngdì de shìlì hěn dà. — Pengaruh keluarga besar ini di daerah setempat sangat kuat."
   },
   {
    "id": "4831",
    "h": "率领",
    "p": "shuàilǐng",
-   "m": "memimpin (pasukan, rombongan)"
+   "m": "memimpin (pasukan, rombongan)",
+   "ex": "校长率领代表团访问了北京。 Xiàozhǎng shuàilǐng dàibiǎotuán fǎngwènle Běijīng. — Kepala sekolah memimpin rombongan delegasi mengunjungi Beijing."
   },
   {
    "id": "4916",
    "h": "偷",
    "p": "tōu",
-   "m": "mencuri; diam-diam"
+   "m": "mencuri; diam-diam",
+   "ex": "他的自行车被偷了。 Tā de zìxíngchē bèi tōu le. — Sepedanya dicuri."
   },
   {
    "id": "4919",
    "h": "投票",
    "p": "tóupiào",
-   "m": "memberikan suara, voting"
+   "m": "memberikan suara, voting",
+   "ex": "大家投票选出了新班长。 Dàjiā tóupiào xuǎnchūle xīn bānzhǎng. — Semua orang memberikan suara untuk memilih ketua kelas baru."
   },
   {
    "id": "4936",
    "h": "团结",
    "p": "tuánjié",
-   "m": "bersatu; kompak"
+   "m": "bersatu; kompak",
+   "ex": "只要我们团结，就能克服困难。 Zhǐyào wǒmen tuánjié, jiù néng kèfú kùnnan. — Asalkan kita bersatu, kita bisa mengatasi kesulitan."
   },
   {
    "id": "4952",
    "h": "外交",
    "p": "wàijiāo",
-   "m": "diplomasi, hubungan luar negeri"
+   "m": "diplomasi, hubungan luar negeri",
+   "ex": "两国建立了外交关系。 Liǎng guó jiànlìle wàijiāo guānxì. — Kedua negara menjalin hubungan diplomatik."
   },
   {
    "id": "4960",
    "h": "王子",
    "p": "wángzǐ",
-   "m": "pangeran"
+   "m": "pangeran",
+   "ex": "童话里王子和公主幸福地生活在一起。 Tónghuà li wángzǐ hé gōngzhǔ xìngfú de shēnghuó zài yìqǐ. — Dalam dongeng, pangeran dan putri hidup bahagia bersama."
   },
   {
    "id": "4968",
    "h": "违规",
    "p": "wéiguī",
-   "m": "melanggar aturan"
+   "m": "melanggar aturan",
+   "ex": "违规停车要罚款。 Wéiguī tíngchē yào fákuǎn. — Parkir yang melanggar aturan akan didenda."
   },
   {
    "id": "4989",
    "h": "文明",
    "p": "wénmíng",
-   "m": "peradaban; beradab"
+   "m": "peradaban; beradab",
+   "ex": "中国是一个文明古国。 Zhōngguó shì yí ge wénmíng gǔguó. — Tiongkok adalah negeri berperadaban kuno."
   },
   {
    "id": "4991",
    "h": "文物",
    "p": "wénwù",
-   "m": "benda bersejarah, cagar budaya"
+   "m": "benda bersejarah, cagar budaya",
+   "ex": "博物馆里有很多珍贵的文物。 Bówùguǎn li yǒu hěn duō zhēnguì de wénwù. — Di museum ada banyak benda bersejarah yang berharga."
   },
   {
    "id": "4998",
    "h": "武器",
    "p": "wǔqì",
-   "m": "senjata"
+   "m": "senjata",
+   "ex": "知识是最有力的武器。 Zhīshi shì zuì yǒulì de wǔqì. — Pengetahuan adalah senjata paling ampuh."
   },
   {
    "id": "5004",
    "h": "习俗",
    "p": "xísú",
-   "m": "adat istiadat"
+   "m": "adat istiadat",
+   "ex": "每个地方都有自己的习俗。 Měi ge dìfang dōu yǒu zìjǐ de xísú. — Setiap tempat punya adat istiadatnya sendiri."
   },
   {
    "id": "5036",
    "h": "相传",
    "p": "xiāngchuán",
-   "m": "konon, diwariskan turun-temurun"
+   "m": "konon, diwariskan turun-temurun",
+   "ex": "相传这里曾经住过一位仙人。 Xiāngchuán zhèli céngjīng zhùguo yí wèi xiānrén. — Konon di sini pernah tinggal seorang dewa."
   },
   {
    "id": "5047",
    "h": "消防",
    "p": "xiāofáng",
-   "m": "pemadam kebakaran"
+   "m": "pemadam kebakaran",
+   "ex": "消防车很快就到了。 Xiāofángchē hěn kuài jiù dào le. — Mobil pemadam kebakaran cepat tiba."
   },
   {
    "id": "5052",
    "h": "小偷儿",
    "p": "xiǎotōur",
-   "m": "pencuri"
+   "m": "pencuri",
+   "ex": "小偷儿被警察抓住了。 Xiǎotōur bèi jǐngchá zhuāzhù le. — Pencuri itu ditangkap polisi."
   },
   {
    "id": "5087",
    "h": "选拔",
    "p": "xuǎnbá",
-   "m": "menyeleksi, memilih"
+   "m": "menyeleksi, memilih",
+   "ex": "学校正在选拔参赛选手。 Xuéxiào zhèngzài xuǎnbá cānsài xuǎnshǒu. — Sekolah sedang menyeleksi peserta lomba."
   },
   {
    "id": "5106",
    "h": "严禁",
    "p": "yánjìn",
-   "m": "dilarang keras"
+   "m": "dilarang keras",
+   "ex": "加油站严禁吸烟。 Jiāyóuzhàn yánjìn xīyān. — Di pom bensin dilarang keras merokok."
   },
   {
    "id": "5151",
    "h": "移民",
    "p": "yímín",
-   "m": "berimigrasi; imigran"
+   "m": "berimigrasi; imigran",
+   "ex": "他们全家移民到了澳大利亚。 Tāmen quánjiā yímín dàole Àodàlìyà. — Seluruh keluarganya beremigrasi ke Australia."
   },
   {
    "id": "5158",
    "h": "遗址",
    "p": "yízhǐ",
-   "m": "situs reruntuhan"
+   "m": "situs reruntuhan",
+   "ex": "这里是一座古城的遗址。 Zhèli shì yí zuò gǔ chéng de yízhǐ. — Ini adalah situs reruntuhan sebuah kota kuno."
   },
   {
    "id": "5187",
    "h": "英雄",
    "p": "yīngxióng",
-   "m": "pahlawan"
+   "m": "pahlawan",
+   "ex": "他救了三个孩子，大家都说他是英雄。 Tā jiùle sān ge háizi, dàjiā dōu shuō tā shì yīngxióng. — Dia menyelamatkan tiga anak, semua orang menyebutnya pahlawan."
   },
   {
    "id": "5260",
    "h": "战斗",
    "p": "zhàndòu",
-   "m": "pertempuran; bertempur"
+   "m": "pertempuran; bertempur",
+   "ex": "战斗持续了三天三夜。 Zhàndòu chíxùle sān tiān sān yè. — Pertempuran berlangsung tiga hari tiga malam."
   },
   {
    "id": "5264",
    "h": "战争",
    "p": "zhànzhēng",
-   "m": "perang"
+   "m": "perang",
+   "ex": "谁也不希望发生战争。 Shéi yě bù xīwàng fāshēng zhànzhēng. — Tidak ada yang ingin perang terjadi."
   },
   {
    "id": "5288",
    "h": "政策",
    "p": "zhèngcè",
-   "m": "kebijakan"
+   "m": "kebijakan",
+   "ex": "政府出台了新的住房政策。 Zhèngfǔ chūtáile xīn de zhùfáng zhèngcè. — Pemerintah mengeluarkan kebijakan perumahan baru."
   },
   {
    "id": "5292",
    "h": "正义",
    "p": "zhèngyì",
-   "m": "keadilan; adil"
+   "m": "keadilan; adil",
+   "ex": "正义最终会战胜邪恶。 Zhèngyì zuìzhōng huì zhànshèng xié'è. — Keadilan pada akhirnya akan mengalahkan kejahatan."
   },
   {
    "id": "5309",
    "h": "指挥",
    "p": "zhǐhuī",
-   "m": "memimpin (orkestra, pasukan); dirigen, komandan"
+   "m": "memimpin (orkestra, pasukan); dirigen, komandan",
+   "ex": "他在音乐会上指挥乐队。 Tā zài yīnyuèhuì shang zhǐhuī yuèduì. — Dia memimpin orkestra di konser."
   },
   {
    "id": "5317",
    "h": "秩序",
    "p": "zhìxù",
-   "m": "ketertiban, urutan"
+   "m": "ketertiban, urutan",
+   "ex": "大家要遵守秩序，排队上车。 Dàjiā yào zūnshǒu zhìxù, páiduì shàng chē. — Semua orang harus tertib, antre naik kendaraan."
   },
   {
    "id": "5373",
    "h": "追究",
    "p": "zhuījiū",
-   "m": "menyelidiki (tanggung jawab), mengusut"
+   "m": "menyelidiki (tanggung jawab), mengusut",
+   "ex": "公司要追究这次事故的责任。 Gōngsī yào zhuījiū zhè cì shìgù de zérèn. — Perusahaan akan menyelidiki siapa yang bertanggung jawab atas kecelakaan ini."
   },
   {
    "id": "5381",
    "h": "自杀",
    "p": "zìshā",
-   "m": "bunuh diri"
+   "m": "bunuh diri",
+   "ex": "遇到困难时要寻求帮助，自杀不是出路。 Yùdào kùnnan shí yào xúnqiú bāngzhù, zìshā bú shì chūlù. — Saat menghadapi kesulitan carilah bantuan, bunuh diri bukanlah jalan keluar."
   },
   {
    "id": "5389",
    "h": "总理",
    "p": "zǒnglǐ",
-   "m": "perdana menteri"
+   "m": "perdana menteri",
+   "ex": "总理会见了外国客人。 Zǒnglǐ huìjiànle wàiguó kèrén. — Perdana menteri menerima tamu asing."
   },
   {
    "id": "5397",
    "h": "祖国",
    "p": "zǔguó",
-   "m": "tanah air"
+   "m": "tanah air",
+   "ex": "不管在哪里，我都爱我的祖国。 Bùguǎn zài nǎli, wǒ dōu ài wǒ de zǔguó. — Di mana pun aku berada, aku mencintai tanah airku."
   },
   {
    "id": "5400",
    "h": "罪",
    "p": "zuì",
-   "m": "kejahatan, dosa"
+   "m": "kejahatan, dosa",
+   "ex": "偷东西是犯罪。 Tōu dōngxi shì fànzuì. — Mencuri adalah tindak kejahatan."
   }
  ]
 }
