@@ -2,187 +2,217 @@
  "id": "hsk2-12",
  "title": "HSK 2 · Bab 12: Kata Kerja & Tindakan",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "305",
    "h": "帮",
    "p": "bāng",
-   "m": "membantu, menolong"
+   "m": "membantu, menolong",
+   "ex": "你能帮我一下吗？ Nǐ néng bāng wǒ yíxià ma? — Bisa bantu aku sebentar?"
   },
   {
    "id": "306",
    "h": "帮忙",
    "p": "bāngmáng",
-   "m": "membantu, menolong"
+   "m": "membantu, menolong",
+   "ex": "谢谢你帮忙！ Xièxie nǐ bāngmáng! — Terima kasih atas bantuanmu!"
   },
   {
    "id": "316",
    "h": "出",
    "p": "chū",
-   "m": "keluar"
+   "m": "keluar",
+   "ex": "他出门了。 Tā chūmén le. — Dia sudah keluar rumah."
   },
   {
    "id": "318",
    "h": "出来",
    "p": "chūlái",
-   "m": "keluar (ke arah pembicara)"
+   "m": "keluar (ke arah pembicara)",
+   "ex": "你快出来吧！ Nǐ kuài chūlai ba! — Cepat keluar!"
   },
   {
    "id": "320",
    "h": "出去",
    "p": "chūqù",
-   "m": "keluar (menjauhi pembicara)"
+   "m": "keluar (menjauhi pembicara)",
+   "ex": "我们出去走走吧。 Wǒmen chūqu zǒuzou ba. — Ayo kita keluar jalan-jalan."
   },
   {
    "id": "329",
    "h": "打开",
    "p": "dǎkāi",
-   "m": "membuka"
+   "m": "membuka",
+   "ex": "请打开书。 Qǐng dǎkāi shū. — Silakan buka bukunya."
   },
   {
    "id": "334",
    "h": "等",
    "p": "děng",
-   "m": "menunggu"
+   "m": "menunggu",
+   "ex": "请等我一下。 Qǐng děng wǒ yíxià. — Tolong tunggu aku sebentar."
   },
   {
    "id": "338",
    "h": "动",
    "p": "dòng",
-   "m": "bergerak"
+   "m": "bergerak",
+   "ex": "别动！ Bié dòng! — Jangan bergerak!"
   },
   {
    "id": "347",
    "h": "过",
    "p": "guò",
-   "m": "melewati, menyeberang; merayakan"
+   "m": "melewati, menyeberang; merayakan",
+   "ex": "过马路的时候要小心。 Guò mǎlù de shíhou yào xiǎoxīn. — Hati-hati waktu menyeberang jalan."
   },
   {
    "id": "348",
    "h": "过来",
    "p": "guòlái",
-   "m": "datang ke sini, mendekat"
+   "m": "datang ke sini, mendekat",
+   "ex": "你过来一下。 Nǐ guòlai yíxià. — Sini sebentar."
   },
   {
    "id": "350",
    "h": "过去",
    "p": "guòqù",
-   "m": "lewat, melewati (menjauh)"
+   "m": "lewat, melewati (menjauh)",
+   "ex": "我们走过去吧。 Wǒmen zǒu guòqu ba. — Ayo kita jalan ke sana."
   },
   {
    "id": "361",
    "h": "回来",
    "p": "huílái",
-   "m": "kembali (ke sini), pulang"
+   "m": "kembali (ke sini), pulang",
+   "ex": "妈妈什么时候回来？ Māma shénme shíhou huílai? — Ibu pulang kapan?"
   },
   {
    "id": "362",
    "h": "回去",
    "p": "huíqù",
-   "m": "kembali (ke sana), pulang"
+   "m": "kembali (ke sana), pulang",
+   "ex": "太晚了，我要回去了。 Tài wǎn le, wǒ yào huíqu le. — Sudah malam, aku mau pulang."
   },
   {
    "id": "370",
    "h": "进",
    "p": "jìn",
-   "m": "masuk"
+   "m": "masuk",
+   "ex": "请进！ Qǐng jìn! — Silakan masuk!"
   },
   {
    "id": "372",
    "h": "进来",
    "p": "jìnlái",
-   "m": "masuk (ke sini)"
+   "m": "masuk (ke sini)",
+   "ex": "外边很冷，快进来吧。 Wàibian hěn lěng, kuài jìnlai ba. — Di luar dingin, cepat masuk."
   },
   {
    "id": "373",
    "h": "进去",
    "p": "jìnqù",
-   "m": "masuk (ke sana)"
+   "m": "masuk (ke sana)",
+   "ex": "你先进去，我马上来。 Nǐ xiān jìnqu, wǒ mǎshàng lái. — Kamu masuk duluan, aku segera menyusul."
   },
   {
    "id": "378",
    "h": "开始",
    "p": "kāishǐ",
-   "m": "mulai; permulaan"
+   "m": "mulai; permulaan",
+   "ex": "电影几点开始？ Diànyǐng jǐ diǎn kāishǐ? — Filmnya mulai jam berapa?"
   },
   {
    "id": "405",
    "h": "拿",
    "p": "ná",
-   "m": "mengambil, memegang"
+   "m": "mengambil, memegang",
+   "ex": "请帮我拿一下这个包。 Qǐng bāng wǒ ná yíxià zhège bāo. — Tolong bawakan tas ini sebentar."
   },
   {
    "id": "418",
    "h": "起来",
    "p": "qǐlái",
-   "m": "bangun, berdiri; (sesudah kata kerja: mulai)"
+   "m": "bangun, berdiri; (sesudah kata kerja: mulai)",
+   "ex": "快起来，七点了！ Kuài qǐlai, qī diǎn le! — Cepat bangun, sudah jam tujuh!"
   },
   {
    "id": "425",
    "h": "上来",
    "p": "shànglái",
-   "m": "naik (ke sini)"
+   "m": "naik (ke sini)",
+   "ex": "你上来看看吧。 Nǐ shànglai kànkan ba. — Naik ke sini dan lihatlah."
   },
   {
    "id": "427",
    "h": "上去",
    "p": "shàngqù",
-   "m": "naik (ke sana)"
+   "m": "naik (ke sana)",
+   "ex": "我们走上去吧。 Wǒmen zǒu shàngqu ba. — Ayo kita naik ke atas jalan kaki."
   },
   {
    "id": "437",
    "h": "送",
    "p": "sòng",
-   "m": "mengantar, memberi (hadiah)"
+   "m": "mengantar, memberi (hadiah)",
+   "ex": "我送你回家吧。 Wǒ sòng nǐ huí jiā ba. — Kuantar kamu pulang, ya."
   },
   {
    "id": "441",
    "h": "踢",
    "p": "tī",
-   "m": "menendang"
+   "m": "menendang",
+   "ex": "他很喜欢踢足球。 Tā hěn xǐhuan tī zúqiú. — Dia sangat suka main sepak bola."
   },
   {
    "id": "448",
    "h": "完",
    "p": "wán",
-   "m": "selesai"
+   "m": "selesai",
+   "ex": "我吃完饭了。 Wǒ chī wán fàn le. — Aku sudah selesai makan."
   },
   {
    "id": "458",
    "h": "下来",
    "p": "xiàlái",
-   "m": "turun (ke sini)"
+   "m": "turun (ke sini)",
+   "ex": "你快下来吧。 Nǐ kuài xiàlai ba. — Cepat turun ke sini."
   },
   {
    "id": "460",
    "h": "下去",
    "p": "xiàqù",
-   "m": "turun (ke sana); terus (melanjutkan)"
+   "m": "turun (ke sana); terus (melanjutkan)",
+   "ex": "你说下去，我在听。 Nǐ shuō xiàqu, wǒ zài tīng. — Teruskan bicaramu, aku mendengarkan."
   },
   {
    "id": "463",
    "h": "笑",
    "p": "xiào",
-   "m": "tertawa, tersenyum"
+   "m": "tertawa, tersenyum",
+   "ex": "她笑得很开心。 Tā xiào de hěn kāixīn. — Dia tertawa dengan gembira."
   },
   {
    "id": "493",
    "h": "准备",
    "p": "zhǔnbèi",
-   "m": "bersiap, menyiapkan"
+   "m": "bersiap, menyiapkan",
+   "ex": "你准备好了吗？ Nǐ zhǔnbèi hǎo le ma? — Kamu sudah siap?"
   },
   {
    "id": "495",
    "h": "走",
    "p": "zǒu",
-   "m": "berjalan, pergi"
+   "m": "berjalan, pergi",
+   "ex": "我先走了，明天见。 Wǒ xiān zǒu le, míngtiān jiàn. — Aku pergi duluan ya, sampai besok."
   },
   {
    "id": "496",
    "h": "走路",
    "p": "zǒulù",
-   "m": "berjalan kaki"
+   "m": "berjalan kaki",
+   "ex": "我每天走路去学校。 Wǒ měi tiān zǒulù qù xuéxiào. — Aku jalan kaki ke sekolah setiap hari."
   }
  ]
 }

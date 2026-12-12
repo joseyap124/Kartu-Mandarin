@@ -2,211 +2,245 @@
  "id": "hsk2-14",
  "title": "HSK 2 · Bab 14: Kata Tugas",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "301",
    "h": "啊",
    "p": "a",
-   "m": "(partikel di akhir kalimat: ya, lho, kok)"
+   "m": "(partikel di akhir kalimat: ya, lho, kok)",
+   "ex": "今天天气真好啊！ Jīntiān tiānqì zhēn hǎo a! — Cuaca hari ini bagus sekali!"
   },
   {
    "id": "309",
    "h": "比",
    "p": "bǐ",
-   "m": "dibandingkan, daripada; membandingkan"
+   "m": "dibandingkan, daripada; membandingkan",
+   "ex": "今天比昨天冷。 Jīntiān bǐ zuótiān lěng. — Hari ini lebih dingin daripada kemarin."
   },
   {
    "id": "311",
    "h": "别",
    "p": "bié",
-   "m": "jangan"
+   "m": "jangan",
+   "ex": "别说话，老师来了。 Bié shuōhuà, lǎoshī lái le. — Jangan bicara, guru datang."
   },
   {
    "id": "324",
    "h": "从",
    "p": "cóng",
-   "m": "dari"
+   "m": "dari",
+   "ex": "我从印度尼西亚来。 Wǒ cóng Yìndùníxīyà lái. — Aku datang dari Indonesia."
   },
   {
    "id": "325",
    "h": "从小",
    "p": "cóngxiǎo",
-   "m": "sejak kecil"
+   "m": "sejak kecil",
+   "ex": "他从小就喜欢足球。 Tā cóngxiǎo jiù xǐhuan zúqiú. — Dia suka sepak bola sejak kecil."
   },
   {
    "id": "330",
    "h": "但",
    "p": "dàn",
-   "m": "tetapi"
+   "m": "tetapi",
+   "ex": "这件衣服很好看，但太贵了。 Zhè jiàn yīfu hěn hǎokàn, dàn tài guì le. — Baju ini bagus, tapi terlalu mahal."
   },
   {
    "id": "331",
    "h": "但是",
    "p": "dànshì",
-   "m": "tetapi, namun"
+   "m": "tetapi, namun",
+   "ex": "我想去，但是没有时间。 Wǒ xiǎng qù, dànshì méiyǒu shíjiān. — Aku ingin pergi, tetapi tidak ada waktu."
   },
   {
    "id": "332",
    "h": "得",
    "p": "de",
-   "m": "(partikel pelengkap sesudah kata kerja)"
+   "m": "(partikel pelengkap sesudah kata kerja)",
+   "ex": "他跑得很快。 Tā pǎo de hěn kuài. — Dia berlari dengan cepat."
   },
   {
    "id": "333",
    "h": "地",
    "p": "de",
-   "m": "(partikel keterangan cara, sebelum kata kerja)"
+   "m": "(partikel keterangan cara, sebelum kata kerja)",
+   "ex": "孩子们高兴地唱歌。 Háizimen gāoxìng de chàng gē. — Anak-anak bernyanyi dengan gembira."
   },
   {
    "id": "345",
    "h": "跟",
    "p": "gēn",
-   "m": "dengan, bersama; dan"
+   "m": "dengan, bersama; dan",
+   "ex": "我跟朋友一起去看电影。 Wǒ gēn péngyou yìqǐ qù kàn diànyǐng. — Aku nonton film bersama teman."
   },
   {
    "id": "351",
    "h": "过",
    "p": "guo",
-   "m": "(partikel pengalaman: pernah)"
+   "m": "(partikel pengalaman: pernah)",
+   "ex": "你吃过饺子吗？ Nǐ chīguo jiǎozi ma? — Kamu pernah makan jiaozi?"
   },
   {
    "id": "352",
    "h": "还是",
    "p": "háishi",
-   "m": "masih; atau (dalam pertanyaan)"
+   "m": "masih; atau (dalam pertanyaan)",
+   "ex": "你喝茶还是喝咖啡？ Nǐ hē chá háishi hē kāfēi? — Kamu minum teh atau kopi?"
   },
   {
    "id": "374",
    "h": "经常",
    "p": "jīngcháng",
-   "m": "sering"
+   "m": "sering",
+   "ex": "我经常去那家咖啡店。 Wǒ jīngcháng qù nà jiā kāfēidiàn. — Aku sering ke kedai kopi itu."
   },
   {
    "id": "376",
    "h": "就",
    "p": "jiù",
-   "m": "langsung, segera; justru, hanya"
+   "m": "langsung, segera; justru, hanya",
+   "ex": "我马上就来。 Wǒ mǎshàng jiù lái. — Aku segera datang."
   },
   {
    "id": "382",
    "h": "可能",
    "p": "kěnéng",
-   "m": "mungkin; kemungkinan"
+   "m": "mungkin; kemungkinan",
+   "ex": "明天可能会下雨。 Míngtiān kěnéng huì xià yǔ. — Besok mungkin akan hujan."
   },
   {
    "id": "386",
    "h": "快要",
    "p": "kuàiyào",
-   "m": "hampir, sebentar lagi"
+   "m": "hampir, sebentar lagi",
+   "ex": "快要下雨了。 Kuàiyào xià yǔ le. — Sebentar lagi hujan."
   },
   {
    "id": "399",
    "h": "每",
    "p": "měi",
-   "m": "setiap, tiap"
+   "m": "setiap, tiap",
+   "ex": "我每天都学习汉语。 Wǒ měi tiān dōu xuéxí Hànyǔ. — Aku belajar bahasa Mandarin setiap hari."
   },
   {
    "id": "403",
    "h": "面",
    "p": "miàn",
-   "m": "(akhiran arah: sisi, bagian)"
+   "m": "(akhiran arah: sisi, bagian)",
+   "ex": "书包在桌子下面。 Shūbāo zài zhuōzi xiàmiàn. — Tas sekolahnya di bawah meja."
   },
   {
    "id": "406",
    "h": "那么",
    "p": "nàme",
-   "m": "begitu; kalau begitu"
+   "m": "begitu; kalau begitu",
+   "ex": "今天怎么那么热？ Jīntiān zěnme nàme rè? — Kenapa hari ini panas begitu?"
   },
   {
    "id": "407",
    "h": "那样",
    "p": "nàyàng",
-   "m": "seperti itu, begitu"
+   "m": "seperti itu, begitu",
+   "ex": "你别那样说话。 Nǐ bié nàyàng shuōhuà. — Jangan bicara seperti itu."
   },
   {
    "id": "422",
    "h": "让",
    "p": "ràng",
-   "m": "membiarkan, menyuruh"
+   "m": "membiarkan, menyuruh",
+   "ex": "妈妈不让我看电视。 Māma bú ràng wǒ kàn diànshì. — Ibu tidak membolehkanku menonton TV."
   },
   {
    "id": "438",
    "h": "虽然",
    "p": "suīrán",
-   "m": "meskipun"
+   "m": "meskipun",
+   "ex": "虽然很累，但是我很高兴。 Suīrán hěn lèi, dànshì wǒ hěn gāoxìng. — Meskipun capek, aku senang."
   },
   {
    "id": "439",
    "h": "所以",
    "p": "suǒyǐ",
-   "m": "jadi, oleh karena itu"
+   "m": "jadi, oleh karena itu",
+   "ex": "下雨了，所以我没去。 Xià yǔ le, suǒyǐ wǒ méi qù. — Hujan, jadi aku tidak pergi."
   },
   {
    "id": "454",
    "h": "为什么",
    "p": "wèi shénme",
-   "m": "mengapa, kenapa"
+   "m": "mengapa, kenapa",
+   "ex": "你为什么不来？ Nǐ wèi shénme bù lái? — Kenapa kamu tidak datang?"
   },
   {
    "id": "472",
    "h": "已经",
    "p": "yǐjīng",
-   "m": "sudah"
+   "m": "sudah",
+   "ex": "我已经吃饭了。 Wǒ yǐjīng chī fàn le. — Aku sudah makan."
   },
   {
    "id": "473",
    "h": "一起",
    "p": "yìqǐ",
-   "m": "bersama"
+   "m": "bersama",
+   "ex": "我们一起去吧。 Wǒmen yìqǐ qù ba. — Ayo kita pergi bersama."
   },
   {
    "id": "476",
    "h": "因为",
    "p": "yīnwèi",
-   "m": "karena"
+   "m": "karena",
+   "ex": "因为下雨，所以我没去。 Yīnwèi xià yǔ, suǒyǐ wǒ méi qù. — Karena hujan, aku tidak pergi."
   },
   {
    "id": "480",
    "h": "有时",
    "p": "yǒushí",
-   "m": "kadang-kadang"
+   "m": "kadang-kadang",
+   "ex": "我有时坐地铁，有时打车。 Wǒ yǒushí zuò dìtiě, yǒushí dǎchē. — Kadang aku naik MRT, kadang naik taksi."
   },
   {
    "id": "488",
    "h": "这么",
    "p": "zhème",
-   "m": "begini, sedemikian"
+   "m": "begini, sedemikian",
+   "ex": "你怎么来得这么早？ Nǐ zěnme lái de zhème zǎo? — Kenapa kamu datang sepagi ini?"
   },
   {
    "id": "489",
    "h": "这样",
    "p": "zhèyàng",
-   "m": "seperti ini, begini"
+   "m": "seperti ini, begini",
+   "ex": "这个字应该这样写。 Zhège zì yīnggāi zhèyàng xiě. — Huruf ini seharusnya ditulis begini."
   },
   {
    "id": "490",
    "h": "着",
    "p": "zhe",
-   "m": "(partikel keadaan: sedang, sambil)"
+   "m": "(partikel keadaan: sedang, sambil)",
+   "ex": "门开着呢。 Mén kāizhe ne. — Pintunya terbuka."
   },
   {
    "id": "491",
    "h": "正",
    "p": "zhèng",
-   "m": "sedang, tepat"
+   "m": "sedang, tepat",
+   "ex": "我正吃饭呢。 Wǒ zhèng chī fàn ne. — Aku sedang makan."
   },
   {
    "id": "494",
    "h": "自己",
    "p": "zìjǐ",
-   "m": "diri sendiri"
+   "m": "diri sendiri",
+   "ex": "我自己做饭。 Wǒ zìjǐ zuò fàn. — Aku masak sendiri."
   },
   {
    "id": "498",
    "h": "最",
    "p": "zuì",
-   "m": "paling"
+   "m": "paling",
+   "ex": "这是我最喜欢的歌。 Zhè shì wǒ zuì xǐhuan de gē. — Ini lagu yang paling kusukai."
   }
  ]
 }

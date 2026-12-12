@@ -2,37 +2,42 @@
  "id": "hsk2-06",
  "title": "HSK 2 · Bab 6: Angka, Ukuran & Kata Satuan",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "323",
    "h": "次",
    "p": "cì",
-   "m": "kali"
+   "m": "kali",
+   "ex": "我去过北京两次。 Wǒ qùguo Běijīng liǎng cì. — Aku pernah ke Beijing dua kali."
   },
   {
    "id": "366",
    "h": "间",
    "p": "jiān",
-   "m": "(kata satuan untuk ruangan, kamar)"
+   "m": "(kata satuan untuk ruangan, kamar)",
+   "ex": "我家有三间房间。 Wǒ jiā yǒu sān jiān fángjiān. — Rumahku punya tiga kamar."
   },
   {
    "id": "443",
    "h": "条",
    "p": "tiáo",
-   "m": "(kata satuan untuk benda panjang: ekor ikan, celana, jalan)"
+   "m": "(kata satuan untuk benda panjang: ekor ikan, celana, jalan)",
+   "ex": "我买了一条裤子。 Wǒ mǎile yì tiáo kùzi. — Aku membeli sepotong celana."
   },
   {
    "id": "449",
    "h": "万",
    "p": "wàn",
-   "m": "sepuluh ribu"
+   "m": "sepuluh ribu",
+   "ex": "这个手机一万块。 Zhège shǒujī yíwàn kuài. — HP ini sepuluh ribu yuan."
   },
   {
    "id": "453",
    "h": "位",
    "p": "wèi",
-   "m": "(kata satuan sopan untuk orang)"
+   "m": "(kata satuan sopan untuk orang)",
+   "ex": "这位是我们的新老师。 Zhè wèi shì wǒmen de xīn lǎoshī. — Beliau ini guru baru kami."
   }
  ]
 }

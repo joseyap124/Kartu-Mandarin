@@ -216,7 +216,7 @@
    "title": "HSK 2 · Bab 1: Orang & Keluarga",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 10,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "人"
@@ -227,7 +227,7 @@
    "title": "HSK 2 · Bab 2: Tubuh & Kesehatan",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 10,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "身"
@@ -238,7 +238,7 @@
    "title": "HSK 2 · Bab 3: Makanan & Minuman",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 8,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "吃"
@@ -249,7 +249,7 @@
    "title": "HSK 2 · Bab 4: Rumah & Barang Sehari-hari",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 7,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "家"
@@ -260,7 +260,7 @@
    "title": "HSK 2 · Bab 5: Waktu",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 6,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "时"
@@ -271,7 +271,7 @@
    "title": "HSK 2 · Bab 6: Angka, Ukuran & Kata Satuan",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 5,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "数"
@@ -282,7 +282,7 @@
    "title": "HSK 2 · Bab 7: Tempat & Arah",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 17,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "地"
@@ -293,7 +293,7 @@
    "title": "HSK 2 · Bab 8: Transportasi & Perjalanan",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 16,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "车"
@@ -304,7 +304,7 @@
    "title": "HSK 2 · Bab 9: Sekolah & Bahasa",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 12,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "学"
@@ -315,7 +315,7 @@
    "title": "HSK 2 · Bab 10: Hobi, Olahraga & Seni",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 12,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "玩"
@@ -326,7 +326,7 @@
    "title": "HSK 2 · Bab 11: Berpikir & Berbicara",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 7,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "想"
@@ -337,7 +337,7 @@
    "title": "HSK 2 · Bab 12: Kata Kerja & Tindakan",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 30,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "做"
@@ -348,7 +348,7 @@
    "title": "HSK 2 · Bab 13: Kata Sifat & Keadaan",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 14,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "好"
@@ -359,7 +359,7 @@
    "title": "HSK 2 · Bab 14: Kata Tugas",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 34,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "的"
@@ -370,7 +370,7 @@
    "title": "HSK 2 · Bab 15: Kosakata Lain-lain",
    "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
    "count": 12,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "HSK 2",
    "mark": "杂"

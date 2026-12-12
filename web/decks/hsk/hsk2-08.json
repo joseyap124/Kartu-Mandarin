@@ -2,103 +2,119 @@
  "id": "hsk2-08",
  "title": "HSK 2 · Bab 8: Transportasi & Perjalanan",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "315",
    "h": "车站",
    "p": "chēzhàn",
-   "m": "halte, stasiun"
+   "m": "halte, stasiun",
+   "ex": "车站离这儿不远。 Chēzhàn lí zhèr bù yuǎn. — Halte tidak jauh dari sini."
   },
   {
    "id": "317",
    "h": "出国",
    "p": "chūguó",
-   "m": "pergi ke luar negeri"
+   "m": "pergi ke luar negeri",
+   "ex": "明年我想出国学习。 Míngnián wǒ xiǎng chūguó xuéxí. — Tahun depan aku ingin belajar ke luar negeri."
   },
   {
    "id": "319",
    "h": "出门",
    "p": "chūmén",
-   "m": "keluar rumah, bepergian"
+   "m": "keluar rumah, bepergian",
+   "ex": "下雨了，别出门了。 Xià yǔ le, bié chūmén le. — Hujan, jangan keluar rumah."
   },
   {
    "id": "328",
    "h": "打车",
    "p": "dǎchē",
-   "m": "naik taksi"
+   "m": "naik taksi",
+   "ex": "太晚了，我们打车回家吧。 Tài wǎn le, wǒmen dǎchē huí jiā ba. — Sudah malam, kita naik taksi pulang saja."
   },
   {
    "id": "335",
    "h": "地铁",
    "p": "dìtiě",
-   "m": "kereta bawah tanah, MRT"
+   "m": "kereta bawah tanah, MRT",
+   "ex": "我每天坐地铁上班。 Wǒ měi tiān zuò dìtiě shàngbān. — Aku naik MRT ke kantor setiap hari."
   },
   {
    "id": "340",
    "h": "飞",
    "p": "fēi",
-   "m": "terbang"
+   "m": "terbang",
+   "ex": "鸟在天上飞。 Niǎo zài tiān shang fēi. — Burung terbang di langit."
   },
   {
    "id": "346",
    "h": "公交车",
    "p": "gōngjiāochē",
-   "m": "bus kota"
+   "m": "bus kota",
+   "ex": "我坐公交车去学校。 Wǒ zuò gōngjiāochē qù xuéxiào. — Aku naik bus ke sekolah."
   },
   {
    "id": "363",
    "h": "机场",
    "p": "jīchǎng",
-   "m": "bandara"
+   "m": "bandara",
+   "ex": "我去机场接朋友。 Wǒ qù jīchǎng jiē péngyou. — Aku ke bandara menjemput teman."
   },
   {
    "id": "364",
    "h": "机票",
    "p": "jīpiào",
-   "m": "tiket pesawat"
+   "m": "tiket pesawat",
+   "ex": "我买了明天的机票。 Wǒ mǎile míngtiān de jīpiào. — Aku sudah beli tiket pesawat untuk besok."
   },
   {
    "id": "375",
    "h": "酒店",
    "p": "jiǔdiàn",
-   "m": "hotel"
+   "m": "hotel",
+   "ex": "这家酒店很干净。 Zhè jiā jiǔdiàn hěn gānjìng. — Hotel ini bersih."
   },
   {
    "id": "392",
    "h": "路",
    "p": "lù",
-   "m": "jalan"
+   "m": "jalan",
+   "ex": "这条路很长。 Zhè tiáo lù hěn cháng. — Jalan ini panjang."
   },
   {
    "id": "393",
    "h": "路上",
    "p": "lùshang",
-   "m": "di jalan, dalam perjalanan"
+   "m": "di jalan, dalam perjalanan",
+   "ex": "路上小心！ Lùshang xiǎoxīn! — Hati-hati di jalan!"
   },
   {
    "id": "394",
    "h": "旅游",
    "p": "lǚyóu",
-   "m": "berwisata, jalan-jalan"
+   "m": "berwisata, jalan-jalan",
+   "ex": "我们暑假去旅游吧。 Wǒmen shǔjià qù lǚyóu ba. — Liburan musim panas ayo kita jalan-jalan."
   },
   {
    "id": "402",
    "h": "门票",
    "p": "ménpiào",
-   "m": "tiket masuk"
+   "m": "tiket masuk",
+   "ex": "门票多少钱一张？ Ménpiào duōshao qián yì zhāng? — Tiket masuknya berapa per lembar?"
   },
   {
    "id": "416",
    "h": "票",
    "p": "piào",
-   "m": "tiket, karcis"
+   "m": "tiket, karcis",
+   "ex": "我买了两张电影票。 Wǒ mǎile liǎng zhāng diànyǐngpiào. — Aku membeli dua tiket film."
   },
   {
    "id": "486",
    "h": "站",
    "p": "zhàn",
-   "m": "stasiun, halte"
+   "m": "stasiun, halte",
+   "ex": "我在下一站下车。 Wǒ zài xià yí zhàn xià chē. — Aku turun di halte berikutnya."
   }
  ]
 }

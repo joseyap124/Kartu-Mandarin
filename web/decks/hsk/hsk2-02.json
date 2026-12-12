@@ -2,67 +2,77 @@
  "id": "hsk2-02",
  "title": "HSK 2 · Bab 2: Tubuh & Kesehatan",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "344",
    "h": "个子",
    "p": "gèzi",
-   "m": "tinggi badan, perawakan"
+   "m": "tinggi badan, perawakan",
+   "ex": "他个子不高。 Tā gèzi bù gāo. — Badannya tidak tinggi."
   },
   {
    "id": "388",
    "h": "累",
    "p": "lèi",
-   "m": "lelah, capek"
+   "m": "lelah, capek",
+   "ex": "我今天很累。 Wǒ jīntiān hěn lèi. — Hari ini aku capek sekali."
   },
   {
    "id": "429",
    "h": "身体",
    "p": "shēntǐ",
-   "m": "tubuh, badan; kesehatan"
+   "m": "tubuh, badan; kesehatan",
+   "ex": "爷爷的身体很好。 Yéye de shēntǐ hěn hǎo. — Kesehatan kakek baik."
   },
   {
    "id": "433",
    "h": "手",
    "p": "shǒu",
-   "m": "tangan"
+   "m": "tangan",
+   "ex": "吃饭前要洗手。 Chī fàn qián yào xǐ shǒu. — Sebelum makan harus cuci tangan."
   },
   {
    "id": "436",
    "h": "舒服",
    "p": "shūfu",
-   "m": "nyaman, enak (badan)"
+   "m": "nyaman, enak (badan)",
+   "ex": "我今天不太舒服。 Wǒ jīntiān bú tài shūfu. — Hari ini badanku kurang enak."
   },
   {
    "id": "440",
    "h": "疼",
    "p": "téng",
-   "m": "sakit, nyeri"
+   "m": "sakit, nyeri",
+   "ex": "我头疼。 Wǒ tóu téng. — Kepalaku sakit."
   },
   {
    "id": "445",
    "h": "头",
    "p": "tóu",
-   "m": "kepala"
+   "m": "kepala",
+   "ex": "我头有点儿疼。 Wǒ tóu yǒudiǎnr téng. — Kepalaku agak sakit."
   },
   {
    "id": "467",
    "h": "眼睛",
    "p": "yǎnjing",
-   "m": "mata"
+   "m": "mata",
+   "ex": "她的眼睛很大。 Tā de yǎnjing hěn dà. — Matanya besar."
   },
   {
    "id": "468",
    "h": "药",
    "p": "yào",
-   "m": "obat"
+   "m": "obat",
+   "ex": "你吃药了吗？ Nǐ chī yào le ma? — Kamu sudah minum obat?"
   },
   {
    "id": "469",
    "h": "药店",
    "p": "yàodiàn",
-   "m": "apotek"
+   "m": "apotek",
+   "ex": "药店在医院旁边。 Yàodiàn zài yīyuàn pángbiān. — Apotek ada di samping rumah sakit."
   }
  ]
 }

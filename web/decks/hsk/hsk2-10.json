@@ -2,79 +2,91 @@
  "id": "hsk2-10",
  "title": "HSK 2 · Bab 10: Hobi, Olahraga & Seni",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "302",
    "h": "爱好",
    "p": "àihào",
-   "m": "hobi, kegemaran; gemar"
+   "m": "hobi, kegemaran; gemar",
+   "ex": "你有什么爱好？ Nǐ yǒu shénme àihào? — Apa hobimu?"
   },
   {
    "id": "327",
    "h": "打",
    "p": "dǎ",
-   "m": "memukul, bermain (bola)"
+   "m": "memukul, bermain (bola)",
+   "ex": "我们下午去打篮球吧。 Wǒmen xiàwǔ qù dǎ lánqiú ba. — Sore ini ayo main basket."
   },
   {
    "id": "359",
    "h": "画",
    "p": "huà",
-   "m": "menggambar, melukis; gambar, lukisan"
+   "m": "menggambar, melukis; gambar, lukisan",
+   "ex": "这张画是我画的。 Zhè zhāng huà shì wǒ huà de. — Lukisan ini aku yang menggambar."
   },
   {
    "id": "387",
    "h": "篮球",
    "p": "lánqiú",
-   "m": "bola basket"
+   "m": "bola basket",
+   "ex": "他篮球打得很好。 Tā lánqiú dǎ de hěn hǎo. — Dia pandai main basket."
   },
   {
    "id": "414",
    "h": "跑",
    "p": "pǎo",
-   "m": "lari, berlari"
+   "m": "lari, berlari",
+   "ex": "他跑得比我快。 Tā pǎo de bǐ wǒ kuài. — Dia berlari lebih cepat dariku."
   },
   {
    "id": "415",
    "h": "跑步",
    "p": "pǎobù",
-   "m": "lari, joging"
+   "m": "lari, joging",
+   "ex": "我每天早上去跑步。 Wǒ měi tiān zǎoshang qù pǎobù. — Setiap pagi aku pergi joging."
   },
   {
    "id": "421",
    "h": "球",
    "p": "qiú",
-   "m": "bola"
+   "m": "bola",
+   "ex": "孩子们在外面踢球。 Háizimen zài wàimiàn tī qiú. — Anak-anak bermain bola di luar."
   },
   {
    "id": "444",
    "h": "跳舞",
    "p": "tiàowǔ",
-   "m": "menari, berdansa"
+   "m": "menari, berdansa",
+   "ex": "她跳舞跳得很好。 Tā tiàowǔ tiào de hěn hǎo. — Dia pandai menari."
   },
   {
    "id": "477",
    "h": "游",
    "p": "yóu",
-   "m": "berenang"
+   "m": "berenang",
+   "ex": "他游得很快。 Tā yóu de hěn kuài. — Dia berenang dengan cepat."
   },
   {
    "id": "478",
    "h": "游泳",
    "p": "yóuyǒng",
-   "m": "berenang"
+   "m": "berenang",
+   "ex": "你会游泳吗？ Nǐ huì yóuyǒng ma? — Kamu bisa berenang?"
   },
   {
    "id": "485",
    "h": "运动",
    "p": "yùndòng",
-   "m": "berolahraga; olahraga"
+   "m": "berolahraga; olahraga",
+   "ex": "你喜欢什么运动？ Nǐ xǐhuan shénme yùndòng? — Kamu suka olahraga apa?"
   },
   {
    "id": "497",
    "h": "足球",
    "p": "zúqiú",
-   "m": "sepak bola"
+   "m": "sepak bola",
+   "ex": "我们去踢足球吧。 Wǒmen qù tī zúqiú ba. — Ayo kita main sepak bola."
   }
  ]
 }

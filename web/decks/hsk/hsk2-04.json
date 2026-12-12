@@ -2,49 +2,56 @@
  "id": "hsk2-04",
  "title": "HSK 2 · Bab 4: Rumah & Barang Sehari-hari",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "307",
    "h": "包",
    "p": "bāo",
-   "m": "membungkus; tas, bungkus; (kata satuan: bungkus, bungkus rokok)"
+   "m": "membungkus; tas, bungkus; (kata satuan: bungkus, bungkus rokok)",
+   "ex": "我的包在椅子上。 Wǒ de bāo zài yǐzi shang. — Tasku ada di atas kursi."
   },
   {
    "id": "321",
    "h": "床",
    "p": "chuáng",
-   "m": "tempat tidur, ranjang"
+   "m": "tempat tidur, ranjang",
+   "ex": "这张床很舒服。 Zhè zhāng chuáng hěn shūfu. — Ranjang ini nyaman."
   },
   {
    "id": "383",
    "h": "裤子",
    "p": "kùzi",
-   "m": "celana"
+   "m": "celana",
+   "ex": "这条裤子多少钱？ Zhè tiáo kùzi duōshao qián? — Celana ini berapa harganya?"
   },
   {
    "id": "400",
    "h": "门",
    "p": "mén",
-   "m": "pintu"
+   "m": "pintu",
+   "ex": "请关门。 Qǐng guān mén. — Tolong tutup pintunya."
   },
   {
    "id": "434",
    "h": "手表",
    "p": "shǒubiǎo",
-   "m": "jam tangan"
+   "m": "jam tangan",
+   "ex": "这块手表是爸爸送我的。 Zhè kuài shǒubiǎo shì bàba sòng wǒ de. — Jam tangan ini hadiah dari ayah."
   },
   {
    "id": "456",
    "h": "洗",
    "p": "xǐ",
-   "m": "mencuci"
+   "m": "mencuci",
+   "ex": "我在洗衣服。 Wǒ zài xǐ yīfu. — Aku sedang mencuci baju."
   },
   {
    "id": "457",
    "h": "洗手间",
    "p": "xǐshǒujiān",
-   "m": "toilet, kamar kecil"
+   "m": "toilet, kamar kecil",
+   "ex": "请问，洗手间在哪儿？ Qǐngwèn, xǐshǒujiān zài nǎr? — Permisi, toiletnya di mana?"
   }
  ]
 }

@@ -2,55 +2,63 @@
  "id": "hsk2-03",
  "title": "HSK 2 · Bab 3: Makanan & Minuman",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "336",
    "h": "点",
    "p": "diǎn",
-   "m": "memesan (makanan); menyalakan"
+   "m": "memesan (makanan); menyalakan",
+   "ex": "你想点什么菜？ Nǐ xiǎng diǎn shénme cài? — Kamu mau pesan masakan apa?"
   },
   {
    "id": "339",
    "h": "饭馆",
    "p": "fànguǎn",
-   "m": "rumah makan, restoran"
+   "m": "rumah makan, restoran",
+   "ex": "学校旁边有一家饭馆。 Xuéxiào pángbiān yǒu yì jiā fànguǎn. — Di samping sekolah ada rumah makan."
   },
   {
    "id": "354",
    "h": "红茶",
    "p": "hóngchá",
-   "m": "teh hitam"
+   "m": "teh hitam",
+   "ex": "我喜欢喝红茶。 Wǒ xǐhuan hē hóngchá. — Aku suka minum teh hitam."
   },
   {
    "id": "377",
    "h": "咖啡",
    "p": "kāfēi",
-   "m": "kopi"
+   "m": "kopi",
+   "ex": "我每天早上喝一杯咖啡。 Wǒ měi tiān zǎoshang hē yì bēi kāfēi. — Setiap pagi aku minum secangkir kopi."
   },
   {
    "id": "395",
    "h": "绿茶",
    "p": "lǜchá",
-   "m": "teh hijau"
+   "m": "teh hijau",
+   "ex": "你喜欢喝绿茶吗？ Nǐ xǐhuan hē lǜchá ma? — Kamu suka teh hijau?"
   },
   {
    "id": "408",
    "h": "奶茶",
    "p": "nǎichá",
-   "m": "teh susu"
+   "m": "teh susu",
+   "ex": "我想喝一杯奶茶。 Wǒ xiǎng hē yì bēi nǎichá. — Aku mau minum segelas teh susu."
   },
   {
    "id": "423",
    "h": "肉",
    "p": "ròu",
-   "m": "daging"
+   "m": "daging",
+   "ex": "我不吃肉。 Wǒ bù chī ròu. — Aku tidak makan daging."
   },
   {
    "id": "483",
    "h": "鱼",
    "p": "yú",
-   "m": "ikan"
+   "m": "ikan",
+   "ex": "我爱吃鱼。 Wǒ ài chī yú. — Aku suka makan ikan."
   }
  ]
 }

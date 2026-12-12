@@ -2,43 +2,49 @@
  "id": "hsk2-05",
  "title": "HSK 2 · Bab 5: Waktu",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "349",
    "h": "过年",
    "p": "guònián",
-   "m": "merayakan Tahun Baru Imlek"
+   "m": "merayakan Tahun Baru Imlek",
+   "ex": "过年的时候我们都回家。 Guònián de shíhou wǒmen dōu huí jiā. — Waktu Imlek kami semua pulang ke rumah."
   },
   {
    "id": "430",
    "h": "生日",
    "p": "shēngrì",
-   "m": "ulang tahun"
+   "m": "ulang tahun",
+   "ex": "你的生日是几月几号？ Nǐ de shēngrì shì jǐ yuè jǐ hào? — Ulang tahunmu tanggal berapa?"
   },
   {
    "id": "431",
    "h": "时",
    "p": "shí",
-   "m": "waktu, ketika"
+   "m": "waktu, ketika",
+   "ex": "上课时不要玩手机。 Shàngkè shí búyào wán shǒujī. — Waktu pelajaran jangan main HP."
   },
   {
    "id": "462",
    "h": "小时候",
    "p": "xiǎoshíhou",
-   "m": "waktu kecil, masa kecil"
+   "m": "waktu kecil, masa kecil",
+   "ex": "我小时候住在北京。 Wǒ xiǎoshíhou zhù zài Běijīng. — Waktu kecil aku tinggal di Beijing."
   },
   {
    "id": "471",
    "h": "一会儿",
    "p": "yíhuìr",
-   "m": "sebentar"
+   "m": "sebentar",
+   "ex": "请等一会儿。 Qǐng děng yíhuìr. — Tolong tunggu sebentar."
   },
   {
    "id": "492",
    "h": "周",
    "p": "zhōu",
-   "m": "minggu, pekan"
+   "m": "minggu, pekan",
+   "ex": "这周我很忙。 Zhè zhōu wǒ hěn máng. — Minggu ini aku sibuk sekali."
   }
  ]
 }

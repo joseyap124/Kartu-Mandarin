@@ -2,79 +2,91 @@
  "id": "hsk2-15",
  "title": "HSK 2 · Bab 15: Kosakata Lain-lain",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "313",
    "h": "不好意思",
    "p": "bù hǎoyìsi",
-   "m": "maaf (merasa tidak enak), sungkan"
+   "m": "maaf (merasa tidak enak), sungkan",
+   "ex": "不好意思，我来晚了。 Bù hǎoyìsi, wǒ lái wǎn le. — Maaf ya, aku terlambat."
   },
   {
    "id": "357",
    "h": "花",
    "p": "huā",
-   "m": "menghabiskan (uang, waktu)"
+   "m": "menghabiskan (uang, waktu)",
+   "ex": "我买衣服花了很多钱。 Wǒ mǎi yīfu huāle hěn duō qián. — Aku menghabiskan banyak uang untuk beli baju."
   },
   {
    "id": "358",
    "h": "花",
    "p": "huā",
-   "m": "bunga"
+   "m": "bunga",
+   "ex": "这些花真漂亮！ Zhèxiē huā zhēn piàoliang! — Bunga-bunga ini cantik sekali!"
   },
   {
    "id": "385",
    "h": "快乐",
    "p": "kuàilè",
-   "m": "bahagia, gembira"
+   "m": "bahagia, gembira",
+   "ex": "生日快乐！ Shēngrì kuàilè! — Selamat ulang tahun!"
   },
   {
    "id": "398",
    "h": "没意思",
    "p": "méi yìsi",
-   "m": "membosankan, tidak menarik"
+   "m": "membosankan, tidak menarik",
+   "ex": "这个电影真没意思。 Zhège diànyǐng zhēn méi yìsi. — Film ini membosankan sekali."
   },
   {
    "id": "411",
    "h": "鸟",
    "p": "niǎo",
-   "m": "burung"
+   "m": "burung",
+   "ex": "树上有一只小鸟。 Shù shang yǒu yì zhī xiǎo niǎo. — Di pohon ada seekor burung kecil."
   },
   {
    "id": "420",
    "h": "晴",
    "p": "qíng",
-   "m": "cerah"
+   "m": "cerah",
+   "ex": "今天是晴天。 Jīntiān shì qíngtiān. — Hari ini cerah."
   },
   {
    "id": "428",
    "h": "上网",
    "p": "shàngwǎng",
-   "m": "berselancar di internet, online"
+   "m": "berselancar di internet, online",
+   "ex": "我晚上经常上网。 Wǒ wǎnshang jīngcháng shàngwǎng. — Malam hari aku sering online."
   },
   {
    "id": "432",
    "h": "事情",
    "p": "shìqing",
-   "m": "urusan, hal"
+   "m": "urusan, hal",
+   "ex": "我有件事情想问你。 Wǒ yǒu jiàn shìqing xiǎng wèn nǐ. — Ada hal yang ingin kutanyakan padamu."
   },
   {
    "id": "451",
    "h": "网上",
    "p": "wǎngshang",
-   "m": "di internet, online"
+   "m": "di internet, online",
+   "ex": "我经常在网上买东西。 Wǒ jīngcháng zài wǎngshang mǎi dōngxi. — Aku sering belanja online."
   },
   {
    "id": "475",
    "h": "阴",
    "p": "yīn",
-   "m": "mendung"
+   "m": "mendung",
+   "ex": "今天阴天，可能要下雨。 Jīntiān yīntiān, kěnéng yào xià yǔ. — Hari ini mendung, mungkin akan hujan."
   },
   {
    "id": "479",
    "h": "有意思",
    "p": "yǒu yìsi",
-   "m": "menarik, seru"
+   "m": "menarik, seru",
+   "ex": "这本书很有意思。 Zhè běn shū hěn yǒu yìsi. — Buku ini menarik sekali."
   }
  ]
 }

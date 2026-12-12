@@ -2,67 +2,77 @@
  "id": "hsk2-01",
  "title": "HSK 2 · Bab 1: Orang & Keluarga",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "404",
    "h": "名",
    "p": "míng",
-   "m": "nama; (kata satuan untuk orang, peringkat)"
+   "m": "nama; (kata satuan untuk orang, peringkat)",
+   "ex": "我们班有三十名学生。 Wǒmen bān yǒu sānshí míng xuéshēng. — Kelas kami punya tiga puluh murid."
   },
   {
    "id": "409",
    "h": "奶奶",
    "p": "nǎinai",
-   "m": "nenek (dari pihak ayah)"
+   "m": "nenek (dari pihak ayah)",
+   "ex": "我奶奶今年八十岁了。 Wǒ nǎinai jīnnián bāshí suì le. — Nenekku tahun ini berumur delapan puluh tahun."
   },
   {
    "id": "410",
    "h": "男孩儿",
    "p": "nánháir",
-   "m": "anak laki-laki"
+   "m": "anak laki-laki",
+   "ex": "那个男孩儿是我弟弟。 Nàge nánháir shì wǒ dìdi. — Anak laki-laki itu adikku."
   },
   {
    "id": "412",
    "h": "女孩儿",
    "p": "nǚháir",
-   "m": "anak perempuan"
+   "m": "anak perempuan",
+   "ex": "那个女孩儿很爱笑。 Nàge nǚháir hěn ài xiào. — Anak perempuan itu suka tersenyum."
   },
   {
    "id": "417",
    "h": "妻子",
    "p": "qīzi",
-   "m": "istri"
+   "m": "istri",
+   "ex": "他的妻子是老师。 Tā de qīzi shì lǎoshī. — Istrinya seorang guru."
   },
   {
    "id": "461",
    "h": "小孩儿",
    "p": "xiǎoháir",
-   "m": "anak kecil"
+   "m": "anak kecil",
+   "ex": "那个小孩儿很可爱。 Nàge xiǎoháir hěn kě’ài. — Anak kecil itu lucu sekali."
   },
   {
    "id": "464",
    "h": "姓",
    "p": "xìng",
-   "m": "nama keluarga, marga; bermarga"
+   "m": "nama keluarga, marga; bermarga",
+   "ex": "您贵姓？我姓王。 Nín guìxìng? Wǒ xìng Wáng. — Marga Anda apa? Margaku Wang."
   },
   {
    "id": "465",
    "h": "姓名",
    "p": "xìngmíng",
-   "m": "nama lengkap"
+   "m": "nama lengkap",
+   "ex": "请写一下你的姓名。 Qǐng xiě yíxià nǐ de xìngmíng. — Silakan tulis nama lengkapmu."
   },
   {
    "id": "470",
    "h": "爷爷",
    "p": "yéye",
-   "m": "kakek (dari pihak ayah)"
+   "m": "kakek (dari pihak ayah)",
+   "ex": "爷爷每天早上去公园。 Yéye měi tiān zǎoshang qù gōngyuán. — Kakek pergi ke taman setiap pagi."
   },
   {
    "id": "487",
    "h": "丈夫",
    "p": "zhàngfu",
-   "m": "suami"
+   "m": "suami",
+   "ex": "她丈夫是医生。 Tā zhàngfu shì yīshēng. — Suaminya seorang dokter."
   }
  ]
 }

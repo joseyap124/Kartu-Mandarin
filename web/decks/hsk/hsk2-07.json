@@ -2,109 +2,126 @@
  "id": "hsk2-07",
  "title": "HSK 2 · Bab 7: Tempat & Arah",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "356",
    "h": "后面",
    "p": "hòumiàn",
-   "m": "belakang, di belakang"
+   "m": "belakang, di belakang",
+   "ex": "商店在学校后面。 Shāngdiàn zài xuéxiào hòumiàn. — Tokonya ada di belakang sekolah."
   },
   {
    "id": "389",
    "h": "离",
    "p": "lí",
-   "m": "berjarak dari"
+   "m": "berjarak dari",
+   "ex": "你家离这儿远吗？ Nǐ jiā lí zhèr yuǎn ma? — Rumahmu jauh dari sini?"
   },
   {
    "id": "390",
    "h": "里面",
    "p": "lǐmiàn",
-   "m": "dalam, di dalam"
+   "m": "dalam, di dalam",
+   "ex": "房间里面有人吗？ Fángjiān lǐmiàn yǒu rén ma? — Ada orang di dalam kamar?"
   },
   {
    "id": "391",
    "h": "楼",
    "p": "lóu",
-   "m": "gedung, lantai"
+   "m": "gedung, lantai",
+   "ex": "我住在三楼。 Wǒ zhù zài sān lóu. — Aku tinggal di lantai tiga."
   },
   {
    "id": "401",
    "h": "门口",
    "p": "ménkǒu",
-   "m": "depan pintu, pintu masuk"
+   "m": "depan pintu, pintu masuk",
+   "ex": "我在门口等你。 Wǒ zài ménkǒu děng nǐ. — Aku menunggumu di depan pintu."
   },
   {
    "id": "413",
    "h": "旁边",
    "p": "pángbiān",
-   "m": "samping, sebelah"
+   "m": "samping, sebelah",
+   "ex": "我家旁边有一个超市。 Wǒ jiā pángbiān yǒu yí ge chāoshì. — Di samping rumahku ada supermarket."
   },
   {
    "id": "419",
    "h": "前面",
    "p": "qiánmiàn",
-   "m": "depan, di depan"
+   "m": "depan, di depan",
+   "ex": "前面就是火车站。 Qiánmiàn jiù shì huǒchēzhàn. — Di depan itulah stasiun kereta."
   },
   {
    "id": "424",
    "h": "商场",
    "p": "shāngchǎng",
-   "m": "mal, pusat perbelanjaan"
+   "m": "mal, pusat perbelanjaan",
+   "ex": "周末商场里人很多。 Zhōumò shāngchǎng li rén hěn duō. — Akhir pekan mal ramai sekali."
   },
   {
    "id": "426",
    "h": "上面",
    "p": "shàngmiàn",
-   "m": "atas, di atas"
+   "m": "atas, di atas",
+   "ex": "桌子上面有一本书。 Zhuōzi shàngmiàn yǒu yì běn shū. — Di atas meja ada sebuah buku."
   },
   {
    "id": "446",
    "h": "外国",
    "p": "wàiguó",
-   "m": "luar negeri, negara asing"
+   "m": "luar negeri, negara asing",
+   "ex": "你去过外国吗？ Nǐ qùguo wàiguó ma? — Kamu pernah ke luar negeri?"
   },
   {
    "id": "447",
    "h": "外面",
    "p": "wàimiàn",
-   "m": "luar, di luar"
+   "m": "luar, di luar",
+   "ex": "外面下雨了。 Wàimiàn xià yǔ le. — Di luar sedang hujan."
   },
   {
    "id": "450",
    "h": "往",
    "p": "wǎng",
-   "m": "ke arah, menuju"
+   "m": "ke arah, menuju",
+   "ex": "一直往前走。 Yìzhí wǎng qián zǒu. — Jalan lurus terus ke depan."
   },
   {
    "id": "459",
    "h": "下面",
    "p": "xiàmiàn",
-   "m": "bawah, di bawah; berikutnya"
+   "m": "bawah, di bawah; berikutnya",
+   "ex": "下面我们学习第五课。 Xiàmiàn wǒmen xuéxí dì wǔ kè. — Berikutnya kita belajar pelajaran kelima."
   },
   {
    "id": "481",
    "h": "右",
    "p": "yòu",
-   "m": "kanan"
+   "m": "kanan",
+   "ex": "到了路口往右走。 Dàole lùkǒu wǎng yòu zǒu. — Sampai di persimpangan, belok kanan."
   },
   {
    "id": "482",
    "h": "右边",
    "p": "yòubian",
-   "m": "sebelah kanan"
+   "m": "sebelah kanan",
+   "ex": "银行在超市右边。 Yínháng zài chāoshì yòubian. — Bank ada di sebelah kanan supermarket."
   },
   {
    "id": "499",
    "h": "左",
    "p": "zuǒ",
-   "m": "kiri"
+   "m": "kiri",
+   "ex": "到了路口往左走。 Dàole lùkǒu wǎng zuǒ zǒu. — Sampai di persimpangan, belok kiri."
   },
   {
    "id": "500",
    "h": "左边",
    "p": "zuǒbian",
-   "m": "sebelah kiri"
+   "m": "sebelah kiri",
+   "ex": "我坐在他左边。 Wǒ zuò zài tā zuǒbian. — Aku duduk di sebelah kirinya."
   }
  ]
 }

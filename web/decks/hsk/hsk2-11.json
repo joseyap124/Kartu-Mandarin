@@ -2,49 +2,56 @@
  "id": "hsk2-11",
  "title": "HSK 2 · Bab 11: Berpikir & Berbicara",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "337",
    "h": "懂",
    "p": "dǒng",
-   "m": "mengerti, paham"
+   "m": "mengerti, paham",
+   "ex": "你懂我的意思吗？ Nǐ dǒng wǒ de yìsi ma? — Kamu paham maksudku?"
   },
   {
    "id": "343",
    "h": "告诉",
    "p": "gàosu",
-   "m": "memberi tahu"
+   "m": "memberi tahu",
+   "ex": "请告诉我你的电话。 Qǐng gàosu wǒ nǐ de diànhuà. — Tolong beri tahu nomor teleponmu."
   },
   {
    "id": "365",
    "h": "记得",
    "p": "jìde",
-   "m": "ingat"
+   "m": "ingat",
+   "ex": "你还记得我吗？ Nǐ hái jìde wǒ ma? — Kamu masih ingat aku?"
   },
   {
    "id": "369",
    "h": "介绍",
    "p": "jièshào",
-   "m": "memperkenalkan"
+   "m": "memperkenalkan",
+   "ex": "我来介绍一下，这是我朋友。 Wǒ lái jièshào yíxià, zhè shì wǒ péngyou. — Kuperkenalkan, ini temanku."
   },
   {
    "id": "452",
    "h": "忘",
    "p": "wàng",
-   "m": "lupa"
+   "m": "lupa",
+   "ex": "我忘了他的名字。 Wǒ wàngle tā de míngzi. — Aku lupa namanya."
   },
   {
    "id": "455",
    "h": "希望",
    "p": "xīwàng",
-   "m": "berharap, harapan"
+   "m": "berharap, harapan",
+   "ex": "我希望明天不下雨。 Wǒ xīwàng míngtiān bú xià yǔ. — Aku berharap besok tidak hujan."
   },
   {
    "id": "474",
    "h": "意思",
    "p": "yìsi",
-   "m": "arti, maksud"
+   "m": "arti, maksud",
+   "ex": "这个字是什么意思？ Zhège zì shì shénme yìsi? — Huruf ini artinya apa?"
   }
  ]
 }

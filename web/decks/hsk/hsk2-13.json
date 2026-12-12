@@ -2,91 +2,105 @@
  "id": "hsk2-13",
  "title": "HSK 2 · Bab 13: Kata Sifat & Keadaan",
  "desc": "HSK 3.0 (silabus 2025), 15 bab di tingkat 2",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "303",
    "h": "白色",
    "p": "báisè",
-   "m": "warna putih"
+   "m": "warna putih",
+   "ex": "我喜欢白色的衣服。 Wǒ xǐhuan báisè de yīfu. — Aku suka baju putih."
   },
   {
    "id": "312",
    "h": "不错",
    "p": "búcuò",
-   "m": "lumayan, bagus"
+   "m": "lumayan, bagus",
+   "ex": "你的汉语说得很不错。 Nǐ de Hànyǔ shuō de hěn búcuò. — Bahasa Mandarinmu cukup bagus."
   },
   {
    "id": "314",
    "h": "长",
    "p": "cháng",
-   "m": "panjang"
+   "m": "panjang",
+   "ex": "这条裤子太长了。 Zhè tiáo kùzi tài cháng le. — Celana ini terlalu panjang."
   },
   {
    "id": "326",
    "h": "错",
    "p": "cuò",
-   "m": "salah"
+   "m": "salah",
+   "ex": "对不起，我写错了。 Duìbuqǐ, wǒ xiě cuò le. — Maaf, aku salah tulis."
   },
   {
    "id": "341",
    "h": "高",
    "p": "gāo",
-   "m": "tinggi"
+   "m": "tinggi",
+   "ex": "我哥哥很高。 Wǒ gēge hěn gāo. — Kakak laki-lakiku tinggi."
   },
   {
    "id": "353",
    "h": "黑色",
    "p": "hēisè",
-   "m": "warna hitam"
+   "m": "warna hitam",
+   "ex": "我的手机是黑色的。 Wǒ de shǒujī shì hēisè de. — HP-ku warna hitam."
   },
   {
    "id": "355",
    "h": "红色",
    "p": "hóngsè",
-   "m": "warna merah"
+   "m": "warna merah",
+   "ex": "她穿着一件红色的衣服。 Tā chuānzhe yí jiàn hóngsè de yīfu. — Dia memakai baju merah."
   },
   {
    "id": "360",
    "h": "坏",
    "p": "huài",
-   "m": "rusak, jahat, buruk"
+   "m": "rusak, jahat, buruk",
+   "ex": "我的手机坏了。 Wǒ de shǒujī huài le. — HP-ku rusak."
   },
   {
    "id": "371",
    "h": "近",
    "p": "jìn",
-   "m": "dekat"
+   "m": "dekat",
+   "ex": "我家离学校很近。 Wǒ jiā lí xuéxiào hěn jìn. — Rumahku dekat dari sekolah."
   },
   {
    "id": "384",
    "h": "快",
    "p": "kuài",
-   "m": "cepat; segera"
+   "m": "cepat; segera",
+   "ex": "快走吧，要迟到了！ Kuài zǒu ba, yào chídào le! — Cepat pergi, sudah mau telat!"
   },
   {
    "id": "396",
    "h": "绿色",
    "p": "lǜsè",
-   "m": "warna hijau"
+   "m": "warna hijau",
+   "ex": "春天到处都是绿色。 Chūntiān dàochù dōu shì lǜsè. — Musim semi semuanya hijau."
   },
   {
    "id": "397",
    "h": "慢",
    "p": "màn",
-   "m": "lambat, pelan"
+   "m": "lambat, pelan",
+   "ex": "请说慢一点儿。 Qǐng shuō màn yìdiǎnr. — Tolong bicara lebih pelan."
   },
   {
    "id": "466",
    "h": "颜色",
    "p": "yánsè",
-   "m": "warna"
+   "m": "warna",
+   "ex": "你最喜欢什么颜色？ Nǐ zuì xǐhuan shénme yánsè? — Warna apa yang paling kamu suka?"
   },
   {
    "id": "484",
    "h": "远",
    "p": "yuǎn",
-   "m": "jauh"
+   "m": "jauh",
+   "ex": "机场离这儿很远。 Jīchǎng lí zhèr hěn yuǎn. — Bandara jauh dari sini."
   }
  ]
 }
