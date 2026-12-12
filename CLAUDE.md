@@ -22,6 +22,7 @@ ikut di dalam build.
    - Setiap kali isi file diubah, naikkan `rev` di file **dan** di index. Perangkat yang sudah
      punya set itu akan memperbarui teks kartu tanpa menghapus progres.
 3. Kalau set baru memuat hanzi yang belum pernah ada, jalankan `npm run hanzi-data` supaya data goresannya ikut.
+   Jalankan juga `npm run dict` supaya kata-katanya masuk kamus ketuk-kata (tes gagal kalau `web/dict.json` tertinggal).
 4. Jalankan `npm test`. Tes memeriksa setiap file di `web/decks` dan kecocokannya dengan index.
    Commit, lalu push ke `main`.
 

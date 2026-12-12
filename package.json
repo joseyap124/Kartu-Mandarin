@@ -12,7 +12,8 @@
     "android:sync": "npm run build && npx cap sync android",
     "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug",
     "test:e2e": "node --test \"e2e/*.e2e.js\"",
-    "hanzi-data": "node scripts/hanzi-data.js"
+    "hanzi-data": "node scripts/hanzi-data.js",
+    "dict": "node scripts/dict.js"
   },
   "engines": {
     "node": ">=20"

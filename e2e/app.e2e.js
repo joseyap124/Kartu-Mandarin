@@ -77,6 +77,24 @@ test('flashcards flip, sort, and finish a round', async () => {
   assert.deepEqual(errors, []);
 });
 
+test('tapping a word in the example sentence shows its meaning without flipping the card', async () => {
+  const { page, errors } = await open(360);
+  const id = await deckId(page);
+  await page.goto(`${URL}#flash/${id}`);
+  await page.locator('#card').click();
+  await page.waitForTimeout(500);
+  // 你好，我是学生。 splits into 你好 / 我 / 是 / 学生.
+  assert.deepEqual(await page.locator('.back .ex .w').allInnerTexts(), ['你好', '我', '是', '学生']);
+  await page.locator('.back .ex .w', { hasText: '学生' }).click();
+  await page.waitForSelector('#wpop');
+  assert.match(await page.locator('#wpop').innerText(), /^学生\nxuésh\S+ [^\n]*pelajar$/);
+  assert.ok(await page.locator('#card.flip').count(), 'the card stayed on its back');
+  await shot(page, '4b-word');
+  await page.locator('.count').click();
+  assert.equal(await page.locator('#wpop').count(), 0);
+  assert.deepEqual(errors, []);
+});
+
 test('learn: multiple choice, then writing pinyin with tone numbers', async () => {
   const { page, errors } = await open();
   const id = await deckId(page);

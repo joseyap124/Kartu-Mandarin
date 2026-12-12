@@ -6,6 +6,7 @@ import { meaningMatches } from './lib/answer.js';
 import { makeCard, makeDeck, parseImport, exportText, readBackup, starterDecks } from './lib/decks.js';
 import { validateDeckFile, deckFromFile, mergeDeck, plan } from './lib/sync.js';
 import { toneTargets, gradeTones, listenChoices, writableChars } from './lib/drill.js';
+import { segment } from './lib/segment.js';
 
 const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
@@ -16,7 +17,7 @@ const app = document.getElementById('app');
 
 /* ---------- state ---------- */
 
-const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8, autoSay: false, listenMode: 'mc', writeOutline: false };
+const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8, autoSay: false, listenMode: 'mc', writeOutline: false, toneColor: true };
 let S = load();
 
 function load() {
@@ -94,14 +95,15 @@ const ICONS = {
   ear: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/>',
   tone: '<path d="M3 7h4M9 17l4-10M15 7l3 10 3-6"/>',
   pen: '<path d="M4 20l4-1L19 8l-3-3L5 16l-1 4z"/><path d="M14 7l3 3"/><path d="M13 20h8"/>',
+  swap: '<path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/>',
   shuffle: '<path d="M3 7h3c5 0 7 10 12 10h3M3 17h3c2 0 3.2-1.6 4.4-3.6M14 7.6C15 7.2 16.4 7 18 7h3"/><path d="M18 4l3 3-3 3M18 14l3 3-3 3"/>',
 };
 const icon = (n, fill = false) => `<svg viewBox="0 0 24 24" fill="${fill ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>`;
 
-function top(title, { back = '#', actions = '', big = false, extra = '' } = {}) {
+function top(title, { back = '#', actions = '', big = false, extra = '', kicker = '' } = {}) {
   return `<header class="top ${big ? 'big' : ''}"><div class="bar">
     ${back ? `<a class="icon" href="${back}" aria-label="Kembali">${icon('back')}</a>` : ''}
-    <h1>${esc(title)}</h1>${actions}</div>${extra}</header>`;
+    <h1>${kicker ? `<small>${esc(kicker)}</small>` : ''}${esc(title)}</h1>${actions}</div>${extra}</header>`;
 }
 
 let toastTimer;
@@ -200,7 +202,7 @@ function homeView() {
       <div><b>${streakNow()}</b><span>hari beruntun</span></div>
       <div><b>${due}</b><span>perlu diulang</span></div>
       <div><b>${mastered}<small style="font-size:14px;opacity:.85">/${cards.length}</small></b><span>dikuasai</span></div></div>
-      ${due + fresh ? `<a class="btn review-cta" href="#review/all">Ulas sekarang: ${[due ? `${due} ulangan` : '', fresh ? `${fresh} kartu baru` : ''].filter(Boolean).join(' + ')}</a>` : ''}`,
+      ${due + fresh ? `<a class="btn review-cta" href="#review/all">${due ? `Ulas sekarang: ${due} kartu${fresh ? ` + ${fresh} kata baru` : ''}` : `Pelajari ${fresh} kata baru`}</a>` : ''}`,
   })}
   <div class="page">
     ${S.decks.length ? `<div class="decks">${tiles}</div>` : `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Ambil set HSK dari Pustaka, buat set sendiri, atau tempel daftar kata dari Quizlet/Knowt.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>`}
@@ -221,7 +223,14 @@ function deckView(d) {
   app.innerHTML = `${top(d.title, { actions: `<a class="icon" href="#edit/${esc(d.id)}" aria-label="Ubah set">${icon('edit')}</a>` })}
   <div class="page">
     ${d.desc ? `<p class="muted" style="margin-bottom:12px">${esc(d.desc)}</p>` : ''}
-    ${n ? `<div class="modes">
+    ${n ? `${(() => {
+      const left = n - m;
+      if (left) return `<a class="btn primary wide start" href="#learn/${d.id}">${icon('learn')} ${m + learning ? 'Lanjut belajar' : 'Mulai belajar'}<small>${left} kata belum dikuasai</small></a>`;
+      return due ? `<a class="btn primary wide start" href="#review/${d.id}">${icon('review')} Ulas sekarang<small>${due} kartu siap diulas</small></a>` : '';
+    })()}
+    <p class="legend"><a href="#settings">Warna nada</a>: <span class="t1">1</span> <span class="t2">2</span> <span class="t3">3</span> <span class="t4">4</span> <span class="t5">netral</span></p>
+    <h2 class="sub">Semua mode</h2>
+    <div class="modes">
       ${mode(`#flash/${d.id}`, 'cards', 'Kartu', 'Balik dan pilah')}
       ${mode(`#learn/${d.id}`, 'learn', 'Belajar', 'Pilihan ganda lalu tulis')}
       ${mode(`#review/${d.id}`, 'review', 'Ulasan', due ? `${due} siap diulas` : 'Selesai untuk hari ini')}
@@ -365,7 +374,7 @@ function flashView(d) {
     const hanziSide = `${grid(c)}${S.set.showPy || !frontIsHanzi() ? `<div class="pyb">${py(c.p)}</div>` : ''}`;
     const front = frontIsHanzi() ? hanziSide : `<div class="bigm">${esc(c.m)}</div>`;
     const back = frontIsHanzi()
-      ? `<div class="pyb">${py(c.p)}</div><div class="mb">${esc(c.m)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`
+      ? `<div class="hzs">${hz(c)}</div><div class="pyb">${py(c.p)}</div><div class="mb">${esc(c.m)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`
       : `${grid(c)}<div class="pyb">${py(c.p)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`;
     $('#stage').innerHTML = `<div class="count"><span>${st.i + 1} / ${n}</span><span class="row"><span style="color:var(--bad)">${st.still.size} belum</span> · <span style="color:var(--ok)">${st.known.size} tahu</span></span></div>
       <div class="progress"><i style="width:${(st.i / n) * 100}%"></i></div>
@@ -408,7 +417,7 @@ function flashView(d) {
   };
   app.innerHTML = `${top(d.title, { back: `#deck/${d.id}` })}<div class="page study">
     <div class="tools"><button type="button" class="chip" id="shuf" aria-pressed="false">${icon('shuffle')} Acak</button>
-      <button type="button" class="chip" id="front" aria-pressed="${!frontIsHanzi()}">Depan: ${frontIsHanzi() ? 'hanzi' : 'arti'}</button>
+      <button type="button" class="chip" id="front">${icon('swap')}<span>Depan: ${frontIsHanzi() ? 'hanzi' : 'arti'}</span></button>
       <button type="button" class="chip" id="showpy" aria-pressed="${S.set.showPy}">Pinyin di depan</button>
       <button type="button" class="chip" id="autosay" aria-pressed="${S.set.autoSay}">${icon('sound')} Suara otomatis</button></div>
     <div class="study" id="stage"></div></div>`;
@@ -419,7 +428,7 @@ function flashView(d) {
     st.order = [...st.order.slice(0, st.i), ...(st.shuffled ? shuffle(rest) : pool(d).filter((c) => rest.includes(c)))];
     st.flip = false; draw();
   });
-  $('#front').addEventListener('click', (e) => { S.set.front = frontIsHanzi() ? 'm' : 'h'; save(); e.currentTarget.textContent = `Depan: ${frontIsHanzi() ? 'hanzi' : 'arti'}`; e.currentTarget.setAttribute('aria-pressed', !frontIsHanzi()); st.flip = false; draw(); });
+  $('#front').addEventListener('click', (e) => { S.set.front = frontIsHanzi() ? 'm' : 'h'; save(); e.currentTarget.querySelector('span').textContent = `Depan: ${frontIsHanzi() ? 'hanzi' : 'arti'}`; st.flip = false; draw(); });
   $('#showpy').addEventListener('click', (e) => { S.set.showPy = !S.set.showPy; save(); e.currentTarget.setAttribute('aria-pressed', S.set.showPy); draw(); });
   $('#autosay').addEventListener('click', (e) => {
     S.set.autoSay = !S.set.autoSay; save();
@@ -443,8 +452,71 @@ function flashView(d) {
 function exHtml(ex) {
   // "汉字。 Pinyin. Arti." – the hanzi part is set in the CJK face.
   const m = String(ex).match(/^([\p{Script=Han}\p{P}\s]+?)\s+(.*)$/u);
-  return m && /\p{Script=Han}/u.test(m[1]) ? `<span class="hz">${esc(m[1])}</span><br>${esc(m[2])}` : esc(ex);
+  if (!m || !/\p{Script=Han}/u.test(m[1])) return esc(ex);
+  const [pin, ...rest] = m[2].split(/\s+[—–]\s+/);
+  const words = DICT ? segment(m[1], (w) => DICT.has(w), DICT.maxLen).map((x) => (x.word
+    ? `<button type="button" class="w" data-w="${esc(x.text)}">${esc(x.text)}</button>` : esc(x.text))).join('') : `<span data-ex="${esc(m[1])}">${esc(m[1])}</span>`;
+  return `<span class="hz">${words}</span><span class="expy">${esc(pin)}</span>${rest.length ? `<span class="exm">${esc(rest.join(' — '))}</span>` : ''}`;
 }
+
+/* ---------- tap a word in an example sentence ---------- */
+
+let DICT = null;
+async function loadDict() {
+  const map = new Map();
+  const add = (h, p, m) => {
+    if (!h || !/\p{Script=Han}/u.test(h)) return;
+    // One line per reading: the same word from two sets (xuéshēng / xuésheng) merges its meanings.
+    const key = String(p).normalize('NFD').replace(/[\u0300-\u036f\s’'-]/g, '').toLowerCase();
+    const list = map.get(h) || [];
+    const row = list.find((x) => x[2] === key);
+    if (!row) list.push([p, m, key]);
+    else {
+      const parts = (t) => String(t).split(/\s*[,;]\s*/).filter(Boolean);
+      row[1] = [...new Set([...parts(row[1]), ...parts(m)])].join(', ');
+    }
+    map.set(h, list);
+  };
+  try {
+    const r = await fetch('dict.json');
+    if (r.ok) Object.entries(await r.json()).forEach(([h, list]) => list.forEach(([p, m]) => add(h, p, m)));
+  } catch (e) { /* offline without cache: own sets still work */ }
+  S.decks.forEach((d) => d.cards.forEach((c) => add(String(c.h).trim(), c.p, c.m)));
+  map.maxLen = Math.max(1, ...[...map.keys()].map((k) => [...k].length));
+  DICT = map;
+}
+
+function closeWord() { document.getElementById('wpop')?.remove(); $$('.w.on').forEach((b) => b.classList.remove('on')); }
+function showWord(btn) {
+  const same = btn.classList.contains('on');
+  closeWord();
+  if (same) return;
+  const w = btn.dataset.w;
+  const list = DICT?.get(w) || [];
+  btn.classList.add('on');
+  const pop = document.createElement('div');
+  pop.id = 'wpop';
+  pop.className = 'wpop';
+  pop.setAttribute('role', 'dialog');
+  pop.innerHTML = `<div class="wh hz">${hz({ h: w, p: list[0]?.[0] || '' })}</div>${list.map(([p, m]) => `<div class="wl"><b>${py(p)}</b> ${esc(m)}</div>`).join('')}`;
+  document.body.append(pop);
+  const r = btn.getBoundingClientRect();
+  const pw = pop.offsetWidth; const ph = pop.offsetHeight;
+  const left = Math.max(8, Math.min(innerWidth - pw - 8, r.left + r.width / 2 - pw / 2));
+  const below = r.bottom + 8 + ph < innerHeight;
+  pop.style.left = `${left}px`;
+  pop.style.top = `${below ? r.bottom + 8 : Math.max(8, r.top - ph - 8)}px`;
+  speak(w);
+}
+// Capture phase: a tap on a word must not also flip the card underneath.
+document.addEventListener('click', (e) => {
+  const b = e.target.closest?.('.w');
+  if (b && app.contains(b)) { e.preventDefault(); e.stopPropagation(); showWord(b); return; }
+  if (!e.target.closest?.('#wpop')) closeWord();
+}, true);
+addEventListener('hashchange', closeWord);
+addEventListener('scroll', closeWord, { passive: true });
+addEventListener('resize', closeWord);
 
 /** Swipe right = know, left = still learning; a short tap is left to the click handler. */
 function swipe(el, onSwipe) {
@@ -581,7 +653,7 @@ function learnView(d) {
       <div class="row"><a class="btn primary" href="#review/${esc(d.id)}">Mulai Ulasan</a><button type="button" class="btn" id="restart">Belajar dari awal</button></div>`;
     $('#restart').addEventListener('click', () => { cards.forEach((c) => { c.lv = 0; }); save(); round = []; newRound(true); });
   };
-  app.innerHTML = `${top(`Belajar: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
+  app.innerHTML = `${top(d.title, { kicker: 'Belajar', back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
   const keys = (e) => {
     if (e.target.matches('input, textarea')) return;
     const n = Number(e.key);
@@ -597,7 +669,7 @@ function learnView(d) {
 function testView(d) {
   const cards = pool(d);
   const setup = () => {
-    app.innerHTML = `${top(`Tes: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study">
+    app.innerHTML = `${top(d.title, { kicker: 'Tes', back: `#deck/${d.id}` })}<div class="page study">
       <form id="cfg" class="q">
         <div class="field"><label for="nq">Jumlah soal (maks. ${cards.length})</label><input type="number" id="nq" min="1" max="${cards.length}" value="${Math.min(15, cards.length)}"></div>
         <div class="field"><span class="lab">Jenis soal</span>
@@ -627,7 +699,7 @@ function testView(d) {
     return { c, type };
   };
   const run = (qs) => {
-    app.innerHTML = `${top(`Tes: ${d.title}`, { back: `#deck/${d.id}` })}<form class="page study" id="test" autocomplete="off">
+    app.innerHTML = `${top(d.title, { kicker: 'Tes', back: `#deck/${d.id}` })}<form class="page study" id="test" autocomplete="off">
       ${qs.map((q, k) => {
         const c = q.c;
         const n = `<span class="n">${k + 1} dari ${qs.length}</span>`;
@@ -668,7 +740,7 @@ function testView(d) {
     studied(); save();
     const pct = Math.round((right / qs.length) * 100);
     const wrong = res.filter((r) => !r.ok);
-    app.innerHTML = `${top(`Tes: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study">
+    app.innerHTML = `${top(d.title, { kicker: 'Tes', back: `#deck/${d.id}` })}<div class="page study">
       <div class="score"><b>${pct}%</b><div><h2>${right} dari ${qs.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 80 ? 'Bagus, tinggal sedikit lagi.' : 'Ulangi kartu yang salah di mode Belajar.'}</p></div></div>
       ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="terms">${wrong.map((r) => `<li><div><span class="h">${hz(r.q.c)}</span><span class="p">${py(r.q.c.p)}</span><div class="m">${esc(r.q.c.m)}</div>${r.v && !['mc', 'mcr', 'tf'].includes(r.q.type) ? `<div class="m" style="color:var(--bad)">Jawabanmu: ${esc(r.v)}</div>` : ''}</div>${sayBtn(r.q.c.h)}</li>`).join('')}</ul></div>` : ''}
       <div class="row"><button type="button" class="btn primary" id="again">Tes baru</button><a class="btn" href="#learn/${esc(d.id)}">Ke mode Belajar</a></div></div>`;
@@ -718,7 +790,7 @@ function matchView(d) {
       <button type="button" class="btn primary" id="again">Main lagi</button>`;
     $('#again').addEventListener('click', play);
   };
-  app.innerHTML = `${top(`Cocokkan: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
+  app.innerHTML = `${top(d.title, { kicker: 'Cocokkan', back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
   if (pool(d).length < 2) { $('#stage').innerHTML = '<p class="muted">Butuh minimal 2 kartu.</p>'; return; }
   cleanup = () => clearInterval(timer);
   play();
@@ -812,7 +884,7 @@ function listenView(d) {
     }
   };
   const tools = `<div class="tools"><button type="button" class="chip" id="lmode" aria-pressed="${S.set.listenMode === 'py'}">Jawab: ${S.set.listenMode === 'py' ? 'tulis pinyin' : 'pilih hanzi'}</button></div>`;
-  app.innerHTML = `${top(`Dengar: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study">${tools}<div id="stage"></div></div>`;
+  app.innerHTML = `${top(d.title, { kicker: 'Dengar', back: `#deck/${d.id}` })}<div class="page study">${tools}<div id="stage"></div></div>`;
   $('#lmode', document).addEventListener('click', () => {
     S.set.listenMode = S.set.listenMode === 'py' ? 'mc' : 'py';
     save();
@@ -881,7 +953,7 @@ function tonesView(d) {
     keyPick = (n) => { const k = picks.findIndex((x) => !x); pick(k < 0 ? picks.length - 1 : k, n); };
   };
   let keyPick = () => {};
-  app.innerHTML = `${top(`Nada: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
+  app.innerHTML = `${top(d.title, { kicker: 'Nada', back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
   const keys = (e) => {
     if (e.target.matches('input, textarea')) return;
     const n = Number(e.key);
@@ -1001,7 +1073,7 @@ function writeView(d) {
     $('#skip').addEventListener('click', () => { writer?.cancelQuiz(); mistakes += 3; markChar(k, false); k++; nextChar(); });
     nextChar();
   };
-  app.innerHTML = `${top(`Tulis: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
+  app.innerHTML = `${top(d.title, { kicker: 'Tulis', back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
   cleanup = () => { writer?.cancelQuiz?.(); writer = null; };
   if (!all.length) { $('#stage').innerHTML = '<p class="muted">Set ini belum punya kartu berhanzi.</p>'; return; }
   start();
@@ -1044,7 +1116,7 @@ function reviewView(d) {
       <p class="muted">${tomorrow ? `${tomorrow} kartu dijadwalkan dalam 1–2 hari ke depan.` : 'Tambah kartu baru atau atur batas kartu baru per sesi di Pengaturan.'}</p>
       <a class="btn primary" href="${d ? `#deck/${esc(d.id)}` : '#'}">Selesai</a></div>`;
   };
-  app.innerHTML = `${top(d ? `Ulasan: ${d.title}` : 'Ulasan semua set', { back: d ? `#deck/${d.id}` : '#' })}<div class="page study" id="stage"></div>`;
+  app.innerHTML = `${top(d ? d.title : 'Semua set', { kicker: 'Ulasan', back: d ? `#deck/${d.id}` : '#' })}<div class="page study" id="stage"></div>`;
   const keys = (e) => {
     if (e.target.matches('input, textarea')) return;
     if ((e.key === ' ' || e.key === 'Enter') && $('#show')) { e.preventDefault(); $('#show').click(); }
@@ -1207,7 +1279,8 @@ function settingsView() {
       <details><summary>Pulihkan dari teks yang ditempel</summary><textarea id="paste" placeholder="Tempel isi cadangan di sini"></textarea><button type="button" class="btn" id="restore" style="margin-top:8px">Pulihkan</button></details>
     </div>
     <div class="q"><h2 style="font-size:18px">Warna nada</h2>
-      <p style="font-size:20px;font-weight:700"><span class="t1">mā 1</span> · <span class="t2">má 2</span> · <span class="t3">mǎ 3</span> · <span class="t4">mà 4</span> · <span class="t5">ma netral</span></p>
+      <label class="switch"><input type="checkbox" id="toneColor" ${s.toneColor ? 'checked' : ''}> Warnai hanzi dan pinyin menurut nada</label>
+      <p style="font-size:20px;font-weight:700" class="keep-tone"><span class="t1">mā 1</span> · <span class="t2">má 2</span> · <span class="t3">mǎ 3</span> · <span class="t4">mà 4</span> · <span class="t5">ma netral</span></p>
       <p class="help">Saat menulis, nada boleh berupa angka (<code>ma3</code>) atau tanda (<code>mǎ</code>). Perubahan nada 不 dan 一 diterima dua-duanya.</p>
     </div>
     <p class="help">Kartu Mandarin · ${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${S.streak.best || 0} hari</p>
@@ -1217,6 +1290,7 @@ function settingsView() {
   bind('strict', (el) => { s.strict = el.checked; });
   bind('showPy', (el) => { s.showPy = el.checked; });
   bind('autoSay', (el) => { s.autoSay = el.checked; });
+  bind('toneColor', (el) => { s.toneColor = el.checked; applyTheme(); });
   bind('front', (el) => { s.front = el.value; });
   bind('newLimit', (el) => { s.newLimit = Math.max(0, Math.min(200, Number(el.value) || 0)); });
   bind('rate', (el) => { s.rate = Number(el.value); });
@@ -1249,6 +1323,7 @@ function settingsView() {
 function applyTheme() {
   const t = S.set.theme;
   if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme;
+  document.documentElement.classList.toggle('no-tone', S.set.toneColor === false);
   const dark = t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
   document.querySelector('meta[name=theme-color]').content = dark ? '#b80f2a' : '#c8102e';
 }
@@ -1256,6 +1331,9 @@ function applyTheme() {
 /* ---------- start ---------- */
 
 applyTheme();
+// Sentences drawn before the dictionary arrived become tappable in place, without redrawing the screen.
+loadDict().then(() => $$('[data-ex]').forEach((el) => { el.outerHTML = segment(el.dataset.ex, (w) => DICT.has(w), DICT.maxLen)
+  .map((x) => (x.word ? `<button type="button" class="w" data-w="${esc(x.text)}">${esc(x.text)}</button>` : esc(x.text))).join(''); }));
 route();
 syncDecks();
 if (window.speechSynthesis) window.speechSynthesis.getVoices();

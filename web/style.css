@@ -240,3 +240,29 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
 .btn[aria-pressed=true] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .tone-btn.t5 small { font-size: 12px; }
 .study > .tools { margin-bottom: 12px; }
+
+/* ---------- polish ---------- */
+.top h1 small { display: block; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; opacity: .82; line-height: 1.2; }
+.no-tone :is(.t1, .t2, .t3, .t4, .t5):not(.tone-btn):not(.keep-tone *) { color: inherit; }
+.no-tone .legend { display: none; }
+.face .hzs { font-size: 26px; font-family: var(--hz); color: var(--ink); line-height: 1.2; }
+.face .ex { display: flex; flex-direction: column; gap: 2px; align-items: center; }
+.face .ex .expy { font-size: 14px; }
+.face .ex .exm { font-size: 15px; color: var(--ink); opacity: .85; }
+.sort .btn.no { color: var(--ink); border-color: var(--line); }
+.btn.start { flex-direction: column; gap: 2px; min-height: 64px; font-size: 18px; margin-bottom: 10px; }
+.btn.start small { font-size: 13px; font-weight: 500; opacity: .9; }
+.btn.start svg { display: none; }
+.legend { font-size: 14px; color: var(--mute); margin: 0 0 14px; }
+.legend a { color: inherit; }
+.legend span { font-weight: 800; margin-right: 6px; }
+h2.sub { font-size: 15px; font-weight: 800; margin: 0 0 8px; color: var(--mute); }
+summary { list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ''; width: 9px; height: 9px; margin-left: auto; flex: none; border-right: 2px solid var(--mute); border-bottom: 2px solid var(--mute); transform: rotate(45deg); transition: transform .15s; }
+details[open] > summary::after { transform: rotate(-135deg); }
+.ex .w { font: inherit; color: inherit; background: none; border: 0; padding: 0 1px; margin: 0; cursor: pointer; border-bottom: 1.5px dotted var(--mute); border-radius: 3px; }
+.ex .w:hover, .ex .w.on { background: var(--gold-bg); border-bottom-color: var(--gold); }
+.wpop { position: fixed; z-index: 50; max-width: min(320px, calc(100vw - 16px)); background: var(--surface); color: var(--ink); border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 14px; box-shadow: 0 8px 28px rgba(0,0,0,.18); text-align: left; }
+.wpop .wh { font-size: 26px; line-height: 1.2; }
+.wpop .wl { font-size: 15px; margin-top: 4px; }

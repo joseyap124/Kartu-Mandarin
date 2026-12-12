@@ -15,6 +15,7 @@ Aplikasi flashcard untuk belajar bahasa Mandarin, mirip **Quizlet** dan **Knowt*
 | **Dengar** | Aplikasi membacakan kata, lalu kamu pilih hanzi yang terdengar atau tulis pinyinnya. Pilihan jawabannya tidak pernah berbunyi sama (他/她/它 tidak muncul bersama). Ada tombol *Pelan*. |
 | **Nada** | Dengarkan kata, lalu pilih nada setiap suku kata (1–4 atau netral). Perubahan nada 不/一 dan nada 3 yang dibaca nada 2 sebelum nada 3 juga diterima. |
 | **Tulis** | Tulis hanzi goresan demi goresan di kotak 田字格. Goresan yang salah ditolak, dan setelah 3 kali salah muncul petunjuk. Ada tombol *Lihat contoh* (animasi urutan goresan) dan *Bayangan*. |
+| **Ketuk kata** | Di kalimat contoh, sentuh sebuah kata untuk melihat pinyin dan artinya (kamus dari 5400 kata HSK + set milikmu). |
 | **Ulasan** | Pengulangan berjarak (SM-2 yang disederhanakan, seperti Anki atau ulasan Knowt). Tombolnya Lagi, Sulit, Baik, dan Mudah, masing-masing dengan jadwal berikutnya. Kartu yang jatuh tempo dari semua set bisa diulas sekaligus dari beranda. |
 
 Khusus Mandarin:
