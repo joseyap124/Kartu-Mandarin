@@ -2,7 +2,7 @@
  "id": "hsk1-01",
  "title": "HSK 1 · Bab 1: Salam & Ungkapan",
  "desc": "HSK 3.0 (silabus 2025), 19 bab di tingkat 1",
- "rev": 2,
+ "rev": 3,
  "cards": [
   {
    "id": "14",
@@ -51,7 +51,7 @@
    "h": "喂",
    "p": "wèi",
    "m": "halo (di telepon), hei",
-   "ex": "喂，你好！请问你找谁？ Wéi, nǐ hǎo! Qǐngwèn nǐ zhǎo shéi? — Halo! Maaf, mau bicara dengan siapa?"
+   "ex": "喂，你好！请问你找谁？ Wèi, nǐ hǎo! Qǐngwèn nǐ zhǎo shéi? — Halo! Maaf, mau bicara dengan siapa?"
   },
   {
    "id": "241",

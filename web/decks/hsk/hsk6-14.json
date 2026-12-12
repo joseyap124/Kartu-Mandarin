@@ -2,7 +2,7 @@
  "id": "hsk6-14",
  "title": "HSK 6 · Bab 14: Transportasi & Perjalanan",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 2,
+ "rev": 3,
  "cards": [
   {
    "id": "3738",
@@ -64,8 +64,8 @@
    "id": "3878",
    "h": "倒车",
    "p": "dǎochē",
-   "m": "memundurkan mobil",
-   "ex": "倒车的时候要小心。 Dàochē de shíhou yào xiǎoxīn. — Hati-hati saat memundurkan mobil."
+   "m": "ganti kendaraan (bus, kereta) di tengah perjalanan",
+   "ex": "从这儿去机场不用倒车。 Cóng zhèr qù jīchǎng búyòng dǎochē. — Dari sini ke bandara tidak perlu ganti kendaraan."
   },
   {
    "id": "3889",

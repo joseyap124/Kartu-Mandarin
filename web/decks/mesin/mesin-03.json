@@ -2,7 +2,7 @@
  "id": "mesin-03",
  "title": "Permesinan · Pemesinan & proses",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
@@ -91,9 +91,9 @@
   {
    "id": "13",
    "h": "冲压",
-   "p": "chōngyā",
+   "p": "chòngyā",
    "m": "mengepres (stamping)",
-   "ex": "汽车门是冲压出来的。 Qìchē mén shì chōngyā chūlai de. — Pintu mobil dibentuk dengan mesin pres."
+   "ex": "汽车门是冲压出来的。 Qìchē mén shì chòngyā chūlai de. — Pintu mobil dibentuk dengan mesin pres."
   },
   {
    "id": "14",

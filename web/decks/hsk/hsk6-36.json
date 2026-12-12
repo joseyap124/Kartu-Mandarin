@@ -2,7 +2,7 @@
  "id": "hsk6-36",
  "title": "HSK 6 · Bab 36: Kata Kerja & Tindakan (1/6)",
  "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 2,
+ "rev": 3,
  "cards": [
   {
    "id": "3608",
@@ -330,8 +330,8 @@
    "id": "3856",
    "h": "待",
    "p": "dài",
-   "m": "tinggal (sementara)",
-   "ex": "我在北京待了一个星期就回来了。 Wǒ zài Běijīng dāile yí ge xīngqī jiù huílai le. — Aku tinggal di Beijing seminggu lalu pulang."
+   "m": "memperlakukan; menunggu",
+   "ex": "他待人很热情。 Tā dài rén hěn rèqíng. — Dia memperlakukan orang dengan ramah."
   },
   {
    "id": "3859",

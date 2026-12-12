@@ -108,6 +108,22 @@ function checkSentence(where, hz, py) {
   }
 }
 
+const sentenceKeys = (py) => py.toLowerCase().replace(/[^a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüńňǹḿ'’\s]/g, ' ').split(/\s+/).filter(Boolean).flatMap((w) => sylKeys(w));
+
+/** The card's own word must be read in its example sentence as the card reads it (倒车 dǎochē, not dàochē). */
+function checkCardInSentence(where, c, hz, py) {
+  const chars = [...hz].filter((x) => HAN.test(x)); const ks = sentenceKeys(py); const us = units(chars, ks);
+  const word = [...c.h].filter((x) => HAN.test(x)).join('');
+  if (!us || !word || word.includes('儿')) return;
+  const readings = String(c.p).split('/').map((p) => sylKeys(p.trim()));
+  const n = [...word].length; const seen = [];
+  for (let i = 0; i + n <= us.length; i++) if (us.slice(i, i + n).join('') === word) seen.push(ks.slice(i, i + n));
+  // 扇扇子 shān shànzi: the word may appear more than once with other readings; one must match.
+  if (seen.length && !seen.some((got) => readings.some((r) => r.length === n && r.every((k, j) => fits([...word][j], got[j], k))))) {
+    bad(where, `kartu ${word} ${readings.map((r) => r.join(' ')).join('/')}, di kalimat ${seen.map((g) => g.join(' ')).join(', ')}: ${hz}`);
+  }
+}
+
 const deckDir = join(root, 'web', 'decks');
 const files = [];
 const walk = (d) => readdirSync(d, { withFileTypes: true }).forEach((e) => {
@@ -126,6 +142,7 @@ for (const f of files.sort()) {
     if (!m) { bad(`${deck.id}#${c.id}`, `contoh tidak terbaca: ${c.ex}`); continue; }
     sentences++;
     checkSentence(`${deck.id}#${c.id} contoh`, m[1], m[2]);
+    checkCardInSentence(`${deck.id}#${c.id} contoh`, c, m[1], m[2]);
   }
 }
 for (const r of JSON.parse(readFileSync(join(root, 'web', 'readings.json'), 'utf8'))) {
