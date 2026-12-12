@@ -612,7 +612,7 @@ test('ujian HSK: 20 timed questions, a score, and a set from the wrong answers',
     await page.locator('#xdeck').click();
     await page.waitForFunction(() => location.hash.startsWith('#deck/'));
     await page.waitForSelector('.modes');
-    assert.match(await page.locator('h1').innerText(), /Ujian HSK 1: kata yang salah/);
+    assert.match(await page.locator('h1').innerText(), /Kuis HSK 1: kata yang salah/);
   }
   assert.deepEqual(errors, []);
   await page.close();
@@ -636,4 +636,55 @@ test('rekam suara: records with the microphone, then offers play and compare', a
   await shot(page, '27-rekam');
   assert.deepEqual(errors, []);
   await b.close();
+});
+
+test('simulasi HSK 3.0: three sections, answers can change, survives a reload, graded when handed in', async () => {
+  const { page, errors } = await open();
+  await page.goto(`${URL}#latihan/2`);
+  await page.locator('.mockcta').click();
+  await page.waitForSelector('#go');
+  assert.match(await page.locator('.fmt').innerText(), /Mendengar\s+25 soal[\s\S]*Membaca\s+25 soal[\s\S]*Menulis\s+10 soal[\s\S]*60 soal/);
+  await shot(page, '28-simulasi-intro');
+  await page.locator('#go').click();
+  await page.waitForSelector('.mockbar');
+  assert.match(await page.locator('.mockbar').innerText(), /Mendengar · Soal 1 dari 25/);
+  await page.locator('#play').click();
+  await page.locator('#play').click();
+  assert.equal(await page.locator('#play').isDisabled(), true, 'plays at most twice');
+  await page.locator('.opt').nth(1).click();
+  assert.equal(await page.locator('.opt.picked').count(), 1);
+  await page.locator('.opt').nth(0).click(); // change the answer
+  assert.equal(await page.locator('.opt').nth(0).getAttribute('aria-pressed'), 'true');
+  await shot(page, '29-simulasi-soal');
+  await page.locator('#next').click();
+  assert.match(await page.locator('.mockbar').innerText(), /Soal 2 dari 25/);
+  // Reloading keeps the exam and its answers.
+  await page.reload();
+  await page.waitForSelector('.mockbar');
+  assert.match(await page.locator('.mockbar').innerText(), /Soal 2 dari 25[\s\S]*1\/60 dijawab/);
+  // Jump to a reading gap question and to the writing section through the list.
+  await page.locator('#grid').click();
+  await page.locator('.qgrid').nth(2).locator('.qn').first().click();
+  assert.match(await page.locator('.mockbar').innerText(), /Menulis · Soal 1 dari 10/);
+  await page.locator('.bank .wtile').first().click();
+  assert.equal(await page.locator('#build .wtile').count(), 1);
+  await shot(page, '30-simulasi-menulis');
+  await page.locator('#grid').click();
+  await page.locator('.qgrid').nth(1).locator('.qn').nth(5).click();
+  await page.waitForSelector('.prompt .label');
+  await shot(page, '31-simulasi-membaca');
+  // Hand in with unanswered questions.
+  await page.locator('#grid').click();
+  await page.locator('#hand2').click();
+  assert.match(await page.locator('dialog').innerText(), /belum dijawab/);
+  await page.locator('#dlg-yes').click();
+  await page.waitForSelector('.secscores');
+  assert.equal(await page.locator('.secscores > div').count(), 3);
+  assert.match(await page.locator('.score h2').innerText(), /dari 300/);
+  assert.ok(await page.locator('#review li').count() >= 57, 'the wrong and unanswered ones are listed');
+  await shot(page, '32-simulasi-hasil');
+  const st = await page.evaluate(() => { const S = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); return { run: S.mockRun, hist: S.mocks[2].length }; });
+  assert.equal(st.run, null); assert.equal(st.hist, 1);
+  assert.deepEqual(errors, []);
+  await page.close();
 });

@@ -126,3 +126,11 @@ test('exam scores: the best of both devices stays, the newest result is the last
   assert.deepEqual(out[2], { best: 50, last: 50, at: 1 });
   assert.deepEqual(out[3], { best: 90, last: 90, at: 1 });
 });
+
+test('mock exam history from two devices is joined by time', () => {
+  const S = { decks: [], mocks: { 2: [{ at: 3, total: 200 }, { at: 1, total: 150 }] } };
+  const remote = { app: 'kartu-mandarin', decks: [], mocks: { 2: [{ at: 2, total: 180 }, { at: 1, total: 150 }], 4: [{ at: 5, total: 90 }] } };
+  const out = mergeState(S, remote, 'dev').mocks;
+  assert.deepEqual(out[2].map((m) => m.at), [3, 2, 1]);
+  assert.deepEqual(out[4], [{ at: 5, total: 90 }]);
+});

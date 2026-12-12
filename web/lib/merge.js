@@ -96,7 +96,7 @@ export function toSyncFile(S, device, now = Date.now()) {
     app: 'kartu-mandarin', v: 1, saved: now,
     decks: S.decks, tomb: S.tomb || {}, removed: S.removed || [],
     streak: S.streak, logs: { ...(S.logsOther || {}), [device]: S.log || {} },
-    reads: S.reads || {}, myReads: S.myReads || [], exams: S.exams || {},
+    reads: S.reads || {}, myReads: S.myReads || [], exams: S.exams || {}, mocks: S.mocks || {},
   };
 }
 
@@ -129,7 +129,13 @@ export function mergeState(S, remote, device) {
     const o = exams[lv];
     exams[lv] = !o ? e : { ...((e.at || 0) >= (o.at || 0) ? e : o), best: Math.max(e.best || 0, o.best || 0) };
   }
-  return { ...S, decks, tomb, removed, streak, logsOther, reads, myReads, exams };
+  // Mock exam history: both lists joined by time, newest first, at most 10 per level.
+  const mocks = {};
+  for (const lv of new Set([...Object.keys(S.mocks || {}), ...Object.keys(remote.mocks || {})])) {
+    const byAt = new Map([...(remote.mocks?.[lv] || []), ...(S.mocks?.[lv] || [])].map((m) => [m.at, m]));
+    mocks[lv] = [...byAt.values()].sort((x, y) => y.at - x.at).slice(0, 10);
+  }
+  return { ...S, decks, tomb, removed, streak, logsOther, reads, myReads, exams, mocks };
 }
 
 /** Answers per day from every device: { day: [total, right] }. */

@@ -53,6 +53,8 @@ sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/
 
 - Susun kalimat dan Dikte memakai kalimat `readings.json` lewat `web/lib/sentence.js`; Ujian HSK memakai
   `dict.json` lewat `web/lib/exam.js`. Keduanya murni dan dites di `test/`.
+- Simulasi HSK 3.0: `web/lib/mock.js` (`FORMAT` berisi jumlah soal per bagian dan waktu; ubah di sana bila format
+  resmi berbeda). Ujian yang sedang berjalan disimpan di `S.mockRun` (tidak ikut sinkron), riwayat nilai di `S.mocks`.
 - Widget Android: `WordWidget.java` (tampilan) dan `WidgetPlugin.java` (plugin lokal `KartuWidget`, didaftarkan di
   `MainActivity.onCreate`). Aplikasi mengirim 30 kata dan waktu jatuh tempo kartu lewat `pushWidget()`.
 - Rekam suara memakai `MediaRecorder`; izin `RECORD_AUDIO` ada di `AndroidManifest.xml`.

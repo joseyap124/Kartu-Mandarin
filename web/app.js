@@ -11,6 +11,7 @@ import { searchWords, wordsWithChar, levelOf } from './lib/search.js';
 import { stamp, mergeState, toSyncFile, allLogs, deckKey } from './lib/merge.js';
 import { sentencesOf, tilesFor, orderOk, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
 import { buildExam, grade, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
+import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
 
 const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
@@ -208,9 +209,9 @@ function route() {
   if (recNow) recNow.stop();
   const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
   const deck = id && id !== 'all' ? deckById(id) : null;
-  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian'].includes(name)) { location.replace('#'); return; }
+  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi'].includes(name)) { location.replace('#'); return; }
   window.scrollTo(0, 0);
-  const views = { library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView };
+  const views = { library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView };
   (views[name] || homeView)(deck, id);
 }
 window.addEventListener('hashchange', route);
@@ -264,7 +265,7 @@ function homeView() {
     ${S.decks.length ? `<div class="decks">${tiles}</div>` : `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Tambahkan set HSK dari Pustaka, buat set sendiri, atau tempelkan daftar kata dari Quizlet atau Knowt.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>`}
     <div class="homelinks"><a class="btn wide" href="#library">${icon('book')} Pustaka HSK 1–6 dan set lainnya</a>
     <a class="btn wide" href="#read">${icon('read')} Bacaan bertingkat HSK 1–6</a>
-    <a class="btn wide" href="#latihan">${icon('swap')} Latihan kalimat dan ujian HSK</a></div>
+    <a class="btn wide" href="#latihan">${icon('test')} Latihan dan simulasi ujian HSK</a></div>
   </div>
   <a class="fab" href="#new">${icon('plus')} Buat set</a>`;
 }
@@ -1624,12 +1625,13 @@ function practiceView(_, raw) {
   const mode = (href, ic, title, sub) => `<a class="mode" href="${href}">${icon(ic)}<span>${title}</span><small>${sub}</small></a>`;
   app.innerHTML = `${top('Latihan', { kicker: 'Kalimat dan ujian per tingkat HSK' })}
   <div class="page"><div class="tools levels">${levelChips(lv, 'latihan')}</div>
+    <a class="mockcta" href="#simulasi/${lv}">${icon('test')}<span><b>Simulasi ujian HSK ${lv} (HSK 3.0)</b><small>${MOCK_FORMAT[lv].L + MOCK_FORMAT[lv].R + MOCK_FORMAT[lv].W} soal: ${MOCK_FORMAT[lv].W ? 'mendengar, membaca, dan menulis' : 'mendengar dan membaca'} · ${MOCK_FORMAT[lv].min} menit · dinilai setelah dikumpulkan${S.mockRun?.mock.lv === lv ? ' · <b>sedang berlangsung</b>' : ''}</small></span>${icon('right')}</a>
     <div class="modes">
       ${mode(`#susun/${lv}`, 'swap', 'Susun kalimat', `Mengurutkan kata menjadi kalimat HSK ${lv}`)}
       ${mode(`#dikte/${lv}`, 'ear', 'Dikte', 'Mendengarkan kalimat, lalu menulisnya')}
-      ${mode(`#ujian/${lv}`, 'test', `Ujian HSK ${lv}`, ex ? `Nilai terbaik ${ex.best}` : '20 soal dalam 10 menit')}
+      ${mode(`#ujian/${lv}`, 'learn', `Kuis kosakata HSK ${lv}`, ex ? `Nilai terbaik ${ex.best}` : '20 soal dalam 10 menit')}
     </div>
-    <p class="muted intro" style="margin-top:14px">Kalimat diambil dari bacaan bertingkat HSK ${lv}. Soal ujian diambil dari daftar kata HSK ${lv} dan berbentuk pilihan ganda: arti, hanzi, pinyin, dan menyimak.</p>
+    <p class="muted intro" style="margin-top:14px">Kalimat diambil dari bacaan bertingkat HSK ${lv}. Simulasi memakai jumlah soal per bagian seperti HSK 3.0, dengan soal yang dibuat dari kosakata dan bacaan aplikasi ini.</p>
   </div>`;
 }
 
@@ -1756,7 +1758,7 @@ function dikteView(_, raw) {
 
 function ujianView(_, raw) {
   const lv = practLv(raw);
-  app.innerHTML = `${top(`Ujian HSK ${lv}`, { kicker: 'Latihan', back: `#latihan/${lv}` })}<div class="page study"><div id="stage"><p class="muted">Memuat kamus…</p></div></div>`;
+  app.innerHTML = `${top(`Kuis kosakata HSK ${lv}`, { kicker: 'Latihan', back: `#latihan/${lv}` })}<div class="page study"><div id="stage"><p class="muted">Memuat kamus…</p></div></div>`;
   let timer = null;
   dictReady.then(() => {
     const [now, nowRaw] = location.hash.replace(/^#\/?/, '').split('/');
@@ -1764,7 +1766,7 @@ function ujianView(_, raw) {
     const best = (S.exams || {})[lv];
     const intro = () => {
       clearInterval(timer);
-      $('#stage').innerHTML = `<div class="q"><h2>Ujian HSK ${lv}</h2>
+      $('#stage').innerHTML = `<div class="q"><h2>Kuis kosakata HSK ${lv}</h2>
         <p>${EXAM_SIZE} soal pilihan ganda tentang kosakata HSK ${lv}: arti, hanzi, pinyin, dan menyimak. Waktu ${EXAM_SECONDS / 60} menit. Jawaban tidak dapat diubah setelah dipilih. Nilai lulus ${PASS}.</p>
         ${best ? `<p class="muted">Nilai terbaik ${best.best}, terakhir ${best.last}.</p>` : ''}
         <button type="button" class="btn primary wide" id="go">Mulai ujian</button></div>`;
@@ -1820,7 +1822,7 @@ function ujianView(_, raw) {
           <div class="row"><button type="button" class="btn primary" id="again">Ujian baru</button><a class="btn ghost" href="#latihan/${lv}">Selesai</a></div>`;
         $('#again').addEventListener('click', run);
         $('#xdeck')?.addEventListener('click', () => {
-          const deck = makeDeck(`Ujian HSK ${lv}: kata yang salah`, wrong.map((q) => makeCard({ h: q.w.h, p: q.w.p, m: q.w.m })), { desc: `Kata yang salah dijawab pada ujian HSK ${lv}.` });
+          const deck = makeDeck(`Kuis HSK ${lv}: kata yang salah`, wrong.map((q) => makeCard({ h: q.w.h, p: q.w.p, m: q.w.m })), { desc: `Kata yang salah dijawab pada kuis kosakata HSK ${lv}.` });
           S.decks.unshift(deck); save();
           location.hash = `#deck/${deck.id}`;
         });
@@ -1838,6 +1840,201 @@ function ujianView(_, raw) {
   };
   document.addEventListener('keydown', keys);
   cleanup = () => { clearInterval(timer); document.removeEventListener('keydown', keys); };
+}
+
+/* ---------- simulasi ujian HSK 3.0: full mock exam, graded when handed in ---------- */
+
+const MOCK_PLAYS = 2; // each recording plays at most twice, as in the exam
+const secName = (k) => SECTIONS[k];
+const hzRuby = (words, show, gap) => words.map(([w, p], k) => (k === gap ? '<span class="gap">＿＿＿</span>' : isWord([w]) && show ? `<ruby>${esc(w)}<rt>${esc(p)}</rt></ruby>` : esc(w))).join('');
+const typeLabel = {
+  lw: 'Dengarkan, lalu pilih kata yang Anda dengar.',
+  ltf: 'Dengarkan kalimat. Apakah pernyataan di bawah sesuai dengan isinya?',
+  lsm: 'Dengarkan kalimat, lalu pilih artinya.',
+  lpq: 'Dengarkan teks, lalu jawab pertanyaannya.',
+  rvoc: 'Pilih arti kata ini.',
+  rblank: 'Pilih kata yang tepat untuk mengisi bagian kosong. Setiap kata di daftar dipakai satu kali.',
+  rsm: 'Pilih arti kalimat ini.',
+  rpq: 'Baca teks, lalu jawab pertanyaannya.',
+  wo: 'Susun kata-kata ini menjadi kalimat yang sesuai dengan terjemahannya.',
+  wh: 'Tulis hanzi untuk kata yang ditulis dalam pinyin.',
+};
+
+function mockView(_, raw) {
+  const lv = practLv(raw);
+  const run = S.mockRun && S.mockRun.mock.lv === lv ? S.mockRun : null;
+  app.innerHTML = `${top(`Simulasi HSK ${lv}`, { kicker: 'HSK 3.0', back: `#latihan/${lv}` })}<div class="page study"><div id="stage"><p class="muted">Memuat soal…</p></div></div>`;
+  let timer = null;
+  const keys = (e) => {
+    if (e.target.matches('input, textarea')) return;
+    const n = Number(e.key);
+    if (n >= 1 && n <= 6) $$('#stage .opt')[n - 1]?.click();
+    if (e.key === 'ArrowRight') $('#next')?.click();
+    if (e.key === 'ArrowLeft') $('#prev')?.click();
+  };
+  document.addEventListener('keydown', keys);
+  cleanup = () => { clearInterval(timer); document.removeEventListener('keydown', keys); };
+  Promise.all([dictReady, loadReadings()]).then(([, all]) => {
+    const [now, nowRaw] = location.hash.replace(/^#\/?/, '').split('/');
+    if (now !== 'simulasi' || nowRaw !== raw) return;
+    if (run) exam(run); else intro(all);
+  });
+
+  function intro(all) {
+    const f = MOCK_FORMAT[lv];
+    const hist = (S.mocks || {})[lv] || [];
+    const row = (k) => (f[k] ? `<tr><td>${secName(k)}</td><td>${f[k]} soal</td></tr>` : '');
+    $('#stage').innerHTML = `<div class="q"><h2>Simulasi ujian HSK ${lv} (HSK 3.0)</h2>
+      <table class="fmt"><tbody>${row('L')}${row('R')}${row('W')}<tr><td><b>Jumlah</b></td><td><b>${f.L + f.R + f.W} soal · ${f.min} menit</b></td></tr></tbody></table>
+      <p>Jawaban dapat diubah selama waktu masih ada, lalu dinilai setelah Anda menekan <b>Kumpulkan</b>. Setiap bagian bernilai 100. Rekaman di bagian Mendengar dapat diputar paling banyak ${MOCK_PLAYS} kali.</p>
+      <p class="muted" style="font-size:14px">Jumlah soal per bagian mengikuti format HSK 3.0 yang dilaporkan situs persiapan HSK. Waktu, bobot nilai, dan batas lulus ${MOCK_PASS}% adalah perkiraan karena belum dapat diperiksa dari sumber resmi. Soalnya dibuat dari daftar kata dan bacaan aplikasi ini, bukan dari soal ujian asli.${lv >= 5 ? ' Bagian Menulis HSK 5–6 yang asli berupa karangan; di sini diganti dengan menyusun kalimat panjang karena karangan tidak dapat dinilai otomatis.' : ''}</p>
+      <button type="button" class="btn primary wide" id="go">Mulai simulasi</button>
+      ${S.mockLast?.mock.lv === lv ? '<button type="button" class="btn wide" id="lastrev" style="margin-top:8px">Lihat pembahasan simulasi terakhir</button>' : ''}</div>
+      ${hist.length ? `<div class="sec"><h2>Riwayat</h2><ul class="terms">${hist.map((h) => `<li><div><b>${h.total}/${h.max}</b> ${h.pass ? '<span class="tag ok">Lulus</span>' : '<span class="tag">Belum lulus</span>'}<div class="m">${new Date(h.at).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })} · ${Object.entries(h.secs).map(([k, s]) => `${secName(k)} ${s}`).join(' · ')}</div></div></li>`).join('')}</ul></div>` : ''}`;
+    $('#go').addEventListener('click', () => {
+      const mock = buildMock({ words: WORDS, readings: all, lv });
+      S.mockRun = { mock, answers: [], plays: [], k: 0, t0: Date.now() };
+      saveQuiet();
+      exam(S.mockRun);
+    });
+    $('#lastrev')?.addEventListener('click', () => result(S.mockLast.mock, S.mockLast.answers, S.mockLast.used, false));
+  }
+
+  function exam(r) {
+    const { mock } = r;
+    const qs = mock.qs;
+    const end = r.t0 + mock.min * 60_000;
+    const clock = () => { const s = Math.max(0, Math.round((end - Date.now()) / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+    const answered = (k) => { const a = r.answers[k]; return a !== undefined && a !== null && a !== '' && !(Array.isArray(a) && !a.length); };
+    clearInterval(timer);
+    timer = setInterval(() => {
+      const el = document.getElementById('clock');
+      if (el) { el.textContent = clock(); el.classList.toggle('low', end - Date.now() < 5 * 60_000); }
+      if (Date.now() >= end) { clearInterval(timer); toast('Waktu habis. Jawaban dikumpulkan.'); submit(); }
+    }, 1000);
+    const keep = () => saveQuiet();
+    const submit = () => {
+      clearInterval(timer);
+      const used = Math.min(mock.min * 60, Math.round((Date.now() - r.t0) / 1000));
+      S.mockRun = null;
+      S.mockLast = { mock, answers: r.answers, used };
+      result(mock, r.answers, used, true);
+    };
+    const draw = () => {
+      const k = r.k;
+      const q = qs[k];
+      const inSec = qs.filter((x) => x.sec === q.sec);
+      const n = inSec.indexOf(q) + 1;
+      const a = r.answers[k];
+      const py = lv <= 2; // HSK 1–2 papers print pinyin over the hanzi
+      const plays = r.plays[k] || 0;
+      const audio = q.audio ? `<div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play" ${plays >= MOCK_PLAYS ? 'disabled' : ''}>${icon('sound')} Putar${plays ? ` (sisa ${MOCK_PLAYS - plays})` : ''}</button></div>` : '';
+      let body = '';
+      if (q.type === 'lw' || q.type === 'ltf' || q.type === 'lsm' || q.type === 'lpq' || q.type === 'rvoc' || q.type === 'rsm' || q.type === 'rpq' || q.type === 'rblank') {
+        let prompt = '';
+        if (q.type === 'ltf') prompt = `<p class="stmt">${esc(q.statement)}</p>`;
+        if (q.type === 'lpq' || q.type === 'rpq') prompt = `${q.type === 'rpq' ? `<article class="mtext hz" lang="zh-CN"><h3>${esc(q.title)}</h3>${q.ps.map((para) => `<p>${para.map((s) => hzRuby(s[1], py)).join('')}</p>`).join('')}</article>` : ''}<p class="stmt">${esc(q.q)}</p>`;
+        if (q.type === 'rvoc') prompt = `<span class="hz big">${py ? `<ruby>${esc(q.w.h)}<rt>${esc(q.w.p)}</rt></ruby>` : esc(q.w.h)}</span>`;
+        if (q.type === 'rsm' || q.type === 'rblank') prompt = `<p class="sent hz" lang="zh-CN">${hzRuby(q.s.words, py, q.type === 'rblank' ? q.gap : -1)}</p>`;
+        const label = (o) => (q.type === 'lw' ? plainHz(o) : q.type === 'rblank' ? `<span class="hz">${esc(o)}</span>` : esc(o));
+        body = `${prompt}<div class="opts">${q.opts.map((o, j) => `<button type="button" class="opt${a === j ? ' picked' : ''}" data-j="${j}" aria-pressed="${a === j}"><kbd>${String.fromCharCode(65 + j)}</kbd>${label(o)}</button>`).join('')}</div>`;
+      } else if (q.type === 'wo') {
+        const picked = Array.isArray(a) ? a : [];
+        const left = [...q.tiles];
+        for (const w of picked) { const i = left.findIndex((t) => t.w === w); if (i >= 0) left.splice(i, 1); }
+        // The translation pins down one order (医院旁边的药店 and 药店旁边的医院 are both Chinese).
+        body = `<p class="trq">${esc(q.s.tr)}</p><div class="build" id="build">${picked.length ? picked.map((w, j) => `<button type="button" class="wtile hz" data-j="${j}">${esc(w)}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
+          <div class="bank">${left.map((t) => `<button type="button" class="wtile hz" data-w="${esc(t.w)}">${esc(t.w)}</button>`).join('')}</div>`;
+      } else if (q.type === 'wh') {
+        body = `<p class="sent hz" lang="zh-CN">${q.s.words.map(([w], j) => (j === q.gap ? `<span class="gap">${esc(q.pinyin)}</span>` : esc(w))).join('')}</p>
+          <div class="field"><label for="wh">Hanzi untuk <b>${esc(q.pinyin)}</b></label><input type="text" id="wh" lang="zh-CN" class="hz-in" autocomplete="off" value="${esc(a || '')}"></div>`;
+      }
+      const done = qs.filter((_, j) => answered(j)).length;
+      $('#stage').innerHTML = `<div class="mockbar"><span><b>${secName(q.sec)}</b> · Soal ${n} dari ${inSec.length}</span><span>${icon('chart')} ${done}/${qs.length} dijawab</span><span class="clock">Sisa <b id="clock">${clock()}</b></span></div>
+        <div class="progress"><i style="width:${(done / qs.length) * 100}%"></i></div>
+        <div class="q"><div class="prompt"><span class="label">${typeLabel[q.type]}</span>${audio}</div>${body}</div>
+        <div class="row mocknav"><button type="button" class="btn" id="prev" ${k ? '' : 'disabled'}>${icon('left')} Sebelumnya</button><button type="button" class="btn ghost" id="grid">Daftar soal</button>${k < qs.length - 1 ? `<button type="button" class="btn primary" id="next">Berikutnya ${icon('right')}</button>` : '<button type="button" class="btn primary" id="hand">Kumpulkan</button>'}</div>
+        <div id="gridbox" hidden>${['L', 'R', 'W'].filter((s) => qs.some((x) => x.sec === s)).map((s) => `<h3 class="gridh">${secName(s)}</h3><div class="qgrid">${qs.map((x, j) => (x.sec === s ? `<button type="button" class="qn${answered(j) ? ' done' : ''}${j === k ? ' now' : ''}" data-go="${j}">${qs.filter((y, i) => y.sec === s && i <= j).length}</button>` : '')).join('')}</div>`).join('')}
+          <button type="button" class="btn primary wide" id="hand2" style="margin-top:12px">Kumpulkan dan nilai</button></div>`;
+      const go = (j) => { r.k = Math.max(0, Math.min(qs.length - 1, j)); keep(); draw(); window.scrollTo(0, 0); };
+      $('#prev').addEventListener('click', () => go(k - 1));
+      $('#next')?.addEventListener('click', () => go(k + 1));
+      $('#grid').addEventListener('click', () => { $('#gridbox').hidden = !$('#gridbox').hidden; });
+      $$('[data-go]').forEach((b) => b.addEventListener('click', () => go(Number(b.dataset.go))));
+      const hand = async () => {
+        const left = qs.length - done;
+        if (!(await ask(left ? `Masih ada ${left} soal yang belum dijawab. Kumpulkan sekarang?` : 'Kumpulkan jawaban dan lihat nilainya?', 'Kumpulkan'))) return;
+        submit();
+      };
+      $('#hand')?.addEventListener('click', hand);
+      $('#hand2').addEventListener('click', hand);
+      $('#play')?.addEventListener('click', () => {
+        if ((r.plays[k] || 0) >= MOCK_PLAYS) return;
+        r.plays[k] = (r.plays[k] || 0) + 1; keep();
+        speak(q.audio);
+        const b = $('#play');
+        b.innerHTML = `${icon('sound')} Putar (sisa ${MOCK_PLAYS - r.plays[k]})`;
+        b.disabled = r.plays[k] >= MOCK_PLAYS;
+      });
+      $$('#stage .opt').forEach((b) => b.addEventListener('click', () => { r.answers[k] = Number(b.dataset.j); keep(); draw(); }));
+      $$('#stage .bank .wtile').forEach((b) => b.addEventListener('click', () => { r.answers[k] = [...(Array.isArray(a) ? a : []), b.dataset.w]; keep(); draw(); }));
+      $$('#build .wtile').forEach((b) => b.addEventListener('click', () => { const list = [...a]; list.splice(Number(b.dataset.j), 1); r.answers[k] = list; keep(); draw(); }));
+      $('#wh')?.addEventListener('input', (e) => { r.answers[k] = e.target.value; keep(); });
+    };
+    draw();
+  }
+
+  function result(mock, answers, used, fresh) {
+    const g = gradeMock(mock, answers);
+    if (fresh) {
+      const right = Object.values(g.secs).reduce((x, s) => x + s.right, 0);
+      studied(right, mock.qs.length);
+      const all = S.mocks || (S.mocks = {});
+      all[lv] = [{ at: Date.now(), total: g.total, max: g.max, pass: g.pass, secs: Object.fromEntries(Object.entries(g.secs).map(([k, s]) => [k, s.score])) }, ...(all[lv] || [])].slice(0, 10);
+      save();
+    }
+    const qs = mock.qs;
+    const shown = (q, a) => {
+      if (a === undefined || a === null || a === '' || (Array.isArray(a) && !a.length)) return '<i>tidak dijawab</i>';
+      if (q.type === 'wo') return `<span class="hz">${esc(a.join(''))}</span>`;
+      if (q.type === 'wh') return `<span class="hz">${esc(a)}</span>`;
+      const o = q.opts[a];
+      return q.type === 'lw' ? `<span class="hz">${esc(o.h)}</span>` : q.type === 'rblank' ? `<span class="hz">${esc(o)}</span>` : esc(o);
+    };
+    const correct = (q) => (q.type === 'wo' ? `<span class="hz">${esc(q.s.zh)}</span>` : q.type === 'wh' ? `<span class="hz">${esc(q.answer)}</span>` : shown(q, q.answer));
+    // What each question was about (each entry is a function: only the question's own fields exist).
+    const what = (q) => ({
+      lw: () => `Kata: <span class="hz">${esc(q.w.h)}</span> ${esc(q.w.p)} (${esc(q.w.m)})`,
+      ltf: () => `${sentHtml(q.s.words)}<div class="m">${esc(q.s.tr)}</div><div class="m">Pernyataan: ${esc(q.statement)}</div>`,
+      lsm: () => `${sentHtml(q.s.words)}`,
+      lpq: () => `Teks: <span class="hz">${esc(q.title)}</span>. ${esc(q.q)}`,
+      rvoc: () => `<span class="hz">${esc(q.w.h)}</span> ${esc(q.w.p)}`,
+      rblank: () => `${sentHtml(q.s.words)}<div class="m">${esc(q.s.tr)}</div>`,
+      rsm: () => `${sentHtml(q.s.words)}`,
+      rpq: () => `Teks: <span class="hz">${esc(q.title)}</span>. ${esc(q.q)}`,
+      wo: () => `${sentHtml(q.s.words)}<div class="m">${esc(q.s.tr)}</div>`,
+      wh: () => `${sentHtml(q.s.words)}<div class="m">${esc(q.s.tr)}</div>`,
+    }[q.type]());
+    const review = (onlyWrong) => qs.map((q, j) => {
+      const ok = isRight(q, answers[j]);
+      if (onlyWrong && ok) return '';
+      const n = qs.filter((y, i) => y.sec === q.sec && i <= j).length;
+      return `<li class="${ok ? 'ok' : 'bad'}"><div class="rvh"><b>${secName(q.sec)} ${n}</b><span class="tag ${ok ? 'ok' : ''}">${ok ? 'Benar' : 'Salah'}</span></div>
+        <div>${what(q)}</div><div class="m">Jawaban Anda: ${shown(q, answers[j])}${ok ? '' : ` · Jawaban benar: ${correct(q)}`}</div></li>`;
+    }).join('');
+    const mins = `${Math.floor(used / 60)} menit ${used % 60} detik`;
+    $('#stage').innerHTML = `<div class="score"><b>${g.total}</b><div><h2>${g.pass ? 'Lulus' : 'Belum lulus'} · dari ${g.max}</h2><p class="muted">Batas lulus ${Math.round((g.max * MOCK_PASS) / 100)} (perkiraan). Waktu ${mins}.</p></div></div>
+      <div class="secscores">${Object.entries(g.secs).map(([k, s]) => `<div><span>${secName(k)}</span><b>${s.score}</b><small>${s.right} dari ${s.total} benar</small><div class="bar-p"><i style="width:${s.score}%"></i></div></div>`).join('')}</div>
+      <div class="sec"><div class="row" style="justify-content:space-between"><h2>Pembahasan</h2><button type="button" class="chip" id="onlywrong" aria-pressed="true">Hanya yang salah</button></div><ul class="review" id="review">${review(true)}</ul></div>
+      <div class="row"><button type="button" class="btn primary" id="again">Simulasi baru</button><a class="btn ghost" href="#latihan/${lv}">Selesai</a></div>`;
+    $('#onlywrong').addEventListener('click', (e) => {
+      const on = e.currentTarget.getAttribute('aria-pressed') !== 'true';
+      e.currentTarget.setAttribute('aria-pressed', on);
+      $('#review').innerHTML = review(on);
+    });
+    $('#again').addEventListener('click', () => { loadReadings().then(intro); });
+    window.scrollTo(0, 0);
+  }
 }
 
 /* ---------- record and compare pronunciation ---------- */

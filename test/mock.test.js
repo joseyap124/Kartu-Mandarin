@@ -1,0 +1,49 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { buildMock, gradeMock, isRight, FORMAT } from '../web/lib/mock.js';
+import { isWord } from '../web/lib/sentence.js';
+
+const dict = JSON.parse(readFileSync(new URL('../web/dict.json', import.meta.url)));
+const readings = JSON.parse(readFileSync(new URL('../web/readings.json', import.meta.url)));
+const words = Object.entries(dict).flatMap(([h, list]) => list.map(([p, m, deck]) => ({ h, p, m, deck })));
+let seed = 11;
+const rand = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+const plain = (p) => p.normalize('NFD').replace(/[̀-ͯ\s'’-]/g, '').toLowerCase();
+
+for (let lv = 1; lv <= 6; lv++) {
+  test(`HSK ${lv}: section sizes follow the HSK 3.0 format and every question is answerable`, () => {
+    for (let run = 0; run < 5; run++) {
+      const m = buildMock({ words, readings, lv, rand });
+      const count = (sec) => m.qs.filter((q) => q.sec === sec).length;
+      assert.deepEqual([count('L'), count('R'), count('W')], [FORMAT[lv].L, FORMAT[lv].R, FORMAT[lv].W]);
+      const sentences = m.qs.filter((q) => q.s).map((q) => q.s.zh);
+      assert.equal(new Set(sentences).size, sentences.length, 'no sentence used twice');
+      for (const q of m.qs) {
+        if (q.opts) {
+          assert.ok(q.opts.length >= 2 && q.answer >= 0 && q.answer < q.opts.length, `${q.type} has its answer among the choices`);
+          if (q.type !== 'ltf') assert.equal(new Set(q.opts.map((o) => (q.type === 'lw' ? plain(o.p) : String(o).toLowerCase()))).size, q.opts.length, `${q.type}: two choices look or sound the same`);
+          assert.ok(isRight(q, q.answer));
+        }
+        if (q.type === 'rblank') {
+          const group = m.qs.filter((x) => x.type === 'rblank' && x.group === q.group);
+          assert.equal(q.opts.length, group.length + 1, 'bank: the group answers plus one extra');
+          assert.deepEqual(group.map((x) => x.answer).sort(), [...new Set(group.map((x) => x.answer))].sort(), 'each bank word answers one gap');
+        }
+        if (q.type === 'wo') assert.ok(isRight(q, q.s.words.filter(isWord).map((t) => t[0])));
+        if (q.type === 'wh') { assert.ok(isRight(q, q.answer)); assert.ok(!isRight(q, '')); }
+      }
+    }
+  });
+}
+
+test('grading: each section is worth 100, and 60% of the total passes', () => {
+  const m = buildMock({ words, readings, lv: 2, rand });
+  const all = m.qs.map((q) => (q.type === 'wo' ? q.s.words.filter(isWord).map((t) => t[0]) : q.type === 'wh' ? q.answer : q.answer));
+  assert.deepEqual(gradeMock(m, all), { secs: { L: { right: 25, total: 25, score: 100 }, R: { right: 25, total: 25, score: 100 }, W: { right: 10, total: 10, score: 100 } }, total: 300, max: 300, pass: true });
+  const none = gradeMock(m, []);
+  assert.equal(none.total, 0); assert.equal(none.pass, false);
+  const some = m.qs.map((q, k) => (k % 2 ? all[k] : undefined));
+  const g = gradeMock(m, some);
+  assert.equal(g.pass, g.total >= 180);
+});
