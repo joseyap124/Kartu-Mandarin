@@ -2,61 +2,70 @@
  "id": "hsk3-10",
  "title": "HSK 3 · Bab 10: Pekerjaan & Bisnis",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "510",
    "h": "办",
    "p": "bàn",
-   "m": "mengurus, menangani"
+   "m": "mengurus, menangani",
+   "ex": "我去银行办点儿事。 Wǒ qù yínháng bàn diǎnr shì. — Aku ke bank mengurus sesuatu."
   },
   {
    "id": "512",
    "h": "办公室",
    "p": "bàngōngshì",
-   "m": "kantor, ruang kantor"
+   "m": "kantor, ruang kantor",
+   "ex": "经理在办公室里。 Jīnglǐ zài bàngōngshì li. — Manajer ada di kantornya."
   },
   {
    "id": "632",
    "h": "服务",
    "p": "fúwù",
-   "m": "melayani; layanan"
+   "m": "melayani; layanan",
+   "ex": "这家饭店的服务很好。 Zhè jiā fàndiàn de fúwù hěn hǎo. — Layanan restoran ini bagus."
   },
   {
    "id": "683",
    "h": "会",
    "p": "huì",
-   "m": "rapat, pertemuan"
+   "m": "rapat, pertemuan",
+   "ex": "下午我们开个会。 Xiàwǔ wǒmen kāi ge huì. — Sore nanti kita rapat."
   },
   {
    "id": "684",
    "h": "会议",
    "p": "huìyì",
-   "m": "rapat, konferensi"
+   "m": "rapat, konferensi",
+   "ex": "会议九点开始。 Huìyì jiǔ diǎn kāishǐ. — Rapatnya mulai jam sembilan."
   },
   {
    "id": "718",
    "h": "经理",
    "p": "jīnglǐ",
-   "m": "manajer"
+   "m": "manajer",
+   "ex": "我们经理今天不在。 Wǒmen jīnglǐ jīntiān bú zài. — Manajer kami hari ini tidak ada."
   },
   {
    "id": "727",
    "h": "开会",
    "p": "kāihuì",
-   "m": "rapat, mengadakan pertemuan"
+   "m": "rapat, mengadakan pertemuan",
+   "ex": "经理在开会。 Jīnglǐ zài kāihuì. — Manajer sedang rapat."
   },
   {
    "id": "808",
    "h": "请假",
    "p": "qǐngjià",
-   "m": "minta izin, cuti"
+   "m": "minta izin, cuti",
+   "ex": "我明天要请假。 Wǒ míngtiān yào qǐngjià. — Besok aku mau minta izin."
   },
   {
    "id": "911",
    "h": "休假",
    "p": "xiūjià",
-   "m": "cuti, berlibur"
+   "m": "cuti, berlibur",
+   "ex": "我下个月休假。 Wǒ xià ge yuè xiūjià. — Bulan depan aku cuti."
   }
  ]
 }

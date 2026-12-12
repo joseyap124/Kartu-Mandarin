@@ -2,211 +2,245 @@
  "id": "hsk3-20",
  "title": "HSK 3 · Bab 20: Kata Tugas (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "819",
    "h": "如果",
    "p": "rúguǒ",
-   "m": "jika, kalau"
+   "m": "jika, kalau",
+   "ex": "如果明天下雨，我们就不去了。 Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le. — Kalau besok hujan, kita tidak jadi pergi."
   },
   {
    "id": "858",
    "h": "挺",
    "p": "tǐng",
-   "m": "cukup, sangat"
+   "m": "cukup, sangat",
+   "ex": "这个电影挺好看的。 Zhège diànyǐng tǐng hǎokàn de. — Film ini cukup bagus."
   },
   {
    "id": "862",
    "h": "突然",
    "p": "tūrán",
-   "m": "tiba-tiba"
+   "m": "tiba-tiba",
+   "ex": "突然下起了大雨。 Tūrán xià qǐle dà yǔ. — Tiba-tiba turun hujan deras."
   },
   {
    "id": "875",
    "h": "为",
    "p": "wèi",
-   "m": "untuk, demi"
+   "m": "untuk, demi",
+   "ex": "为我们的友谊干杯！ Wèi wǒmen de yǒuyì gānbēi! — Bersulang untuk persahabatan kita!"
   },
   {
    "id": "876",
    "h": "为了",
    "p": "wèile",
-   "m": "demi, agar"
+   "m": "demi, agar",
+   "ex": "为了学好汉语，他每天练习。 Wèile xué hǎo Hànyǔ, tā měi tiān liànxí. — Supaya mahir berbahasa Mandarin, dia berlatih setiap hari."
   },
   {
    "id": "890",
    "h": "先",
    "p": "xiān",
-   "m": "dulu, lebih dahulu"
+   "m": "dulu, lebih dahulu",
+   "ex": "你先走吧，我等一会儿。 Nǐ xiān zǒu ba, wǒ děng yíhuìr. — Kamu duluan saja, aku tunggu sebentar."
   },
   {
    "id": "894",
    "h": "向",
    "p": "xiàng",
-   "m": "ke arah, kepada"
+   "m": "ke arah, kepada",
+   "ex": "向前走两百米就到了。 Xiàng qián zǒu liǎngbǎi mǐ jiù dào le. — Jalan lurus dua ratus meter, sampai."
   },
   {
    "id": "895",
    "h": "像",
    "p": "xiàng",
-   "m": "mirip, seperti"
+   "m": "mirip, seperti",
+   "ex": "她长得很像她妈妈。 Tā zhǎng de hěn xiàng tā māma. — Dia sangat mirip ibunya."
   },
   {
    "id": "922",
    "h": "一定",
    "p": "yídìng",
-   "m": "pasti, tentu"
+   "m": "pasti, tentu",
+   "ex": "我一定会来的。 Wǒ yídìng huì lái de. — Aku pasti datang."
   },
   {
    "id": "923",
    "h": "一共",
    "p": "yígòng",
-   "m": "seluruhnya, totalnya"
+   "m": "seluruhnya, totalnya",
+   "ex": "一共多少钱？ Yígòng duōshao qián? — Semuanya berapa?"
   },
   {
    "id": "924",
    "h": "一块儿",
    "p": "yíkuàir",
-   "m": "bersama-sama"
+   "m": "bersama-sama",
+   "ex": "我们一块儿去吧。 Wǒmen yíkuàir qù ba. — Ayo kita pergi bersama."
   },
   {
    "id": "928",
    "h": "以上",
    "p": "yǐshàng",
-   "m": "di atas, lebih dari"
+   "m": "di atas, lebih dari",
+   "ex": "十八岁以上的人才可以进。 Shíbā suì yǐshàng de rén cái kěyǐ jìn. — Hanya yang berumur delapan belas tahun ke atas yang boleh masuk."
   },
   {
    "id": "929",
    "h": "以外",
    "p": "yǐwài",
-   "m": "selain, di luar"
+   "m": "selain, di luar",
+   "ex": "除了汉语以外，他还会说英语。 Chúle Hànyǔ yǐwài, tā hái huì shuō Yīngyǔ. — Selain bahasa Mandarin, dia juga bisa bahasa Inggris."
   },
   {
    "id": "931",
    "h": "以下",
    "p": "yǐxià",
-   "m": "di bawah, kurang dari"
+   "m": "di bawah, kurang dari",
+   "ex": "六岁以下的孩子不用买票。 Liù suì yǐxià de háizi búyòng mǎi piào. — Anak di bawah enam tahun tidak perlu beli tiket."
   },
   {
    "id": "933",
    "h": "一边",
    "p": "yìbiān",
-   "m": "sambil"
+   "m": "sambil",
+   "ex": "他一边吃饭一边看手机。 Tā yìbiān chī fàn yìbiān kàn shǒujī. — Dia makan sambil melihat HP."
   },
   {
    "id": "934",
    "h": "一直",
    "p": "yìzhí",
-   "m": "terus-menerus, selalu"
+   "m": "terus-menerus, selalu",
+   "ex": "雨一直下了一天。 Yǔ yìzhí xiàle yì tiān. — Hujan turun terus seharian."
   },
   {
    "id": "939",
    "h": "应该",
    "p": "yīnggāi",
-   "m": "seharusnya, sebaiknya"
+   "m": "seharusnya, sebaiknya",
+   "ex": "你应该早点儿休息。 Nǐ yīnggāi zǎo diǎnr xiūxi. — Kamu sebaiknya istirahat lebih awal."
   },
   {
    "id": "946",
    "h": "有关",
    "p": "yǒuguān",
-   "m": "berkaitan dengan"
+   "m": "berkaitan dengan",
+   "ex": "我想看一些有关中国历史的书。 Wǒ xiǎng kàn yìxiē yǒuguān Zhōngguó lìshǐ de shū. — Aku ingin membaca buku tentang sejarah Tiongkok."
   },
   {
    "id": "949",
    "h": "又",
    "p": "yòu",
-   "m": "lagi (sudah terjadi)"
+   "m": "lagi (sudah terjadi)",
+   "ex": "他昨天来了，今天又来了。 Tā zuótiān lái le, jīntiān yòu lái le. — Dia datang kemarin, hari ini datang lagi."
   },
   {
    "id": "956",
    "h": "员",
    "p": "yuán",
-   "m": "(akhiran: anggota, petugas, -wan)"
+   "m": "(akhiran: anggota, petugas, -wan)",
+   "ex": "服务员，请过来一下。 Fúwùyuán, qǐng guòlai yíxià. — Pelayan, tolong ke sini sebentar."
   },
   {
    "id": "958",
    "h": "越",
    "p": "yuè",
-   "m": "makin, semakin"
+   "m": "makin, semakin",
+   "ex": "雨越下越大。 Yǔ yuè xià yuè dà. — Hujan makin lama makin deras."
   },
   {
    "id": "962",
    "h": "咱们",
    "p": "zánmen",
-   "m": "kita"
+   "m": "kita",
+   "ex": "咱们一起走吧。 Zánmen yìqǐ zǒu ba. — Ayo kita pergi bareng."
   },
   {
    "id": "965",
    "h": "怎样",
    "p": "zěnyàng",
-   "m": "bagaimana"
+   "m": "bagaimana",
+   "ex": "你觉得这个计划怎样？ Nǐ juéde zhège jìhuà zěnyàng? — Menurutmu rencana ini bagaimana?"
   },
   {
    "id": "974",
    "h": "直到",
    "p": "zhídào",
-   "m": "sampai, hingga"
+   "m": "sampai, hingga",
+   "ex": "他直到十二点才睡觉。 Tā zhídào shí’èr diǎn cái shuìjiào. — Dia baru tidur pukul dua belas."
   },
   {
    "id": "975",
    "h": "只",
    "p": "zhǐ",
-   "m": "hanya"
+   "m": "hanya",
+   "ex": "我只有十块钱。 Wǒ zhǐ yǒu shí kuài qián. — Aku hanya punya sepuluh yuan."
   },
   {
    "id": "977",
    "h": "只能",
    "p": "zhǐ néng",
-   "m": "hanya bisa, terpaksa"
+   "m": "hanya bisa, terpaksa",
+   "ex": "没有车了，我们只能走路回去。 Méiyǒu chē le, wǒmen zhǐ néng zǒulù huíqu. — Tidak ada kendaraan lagi, kita terpaksa jalan kaki pulang."
   },
   {
    "id": "978",
    "h": "只是",
    "p": "zhǐshì",
-   "m": "hanya; hanya saja"
+   "m": "hanya; hanya saja",
+   "ex": "我只是想帮你。 Wǒ zhǐshì xiǎng bāng nǐ. — Aku hanya ingin membantumu."
   },
   {
    "id": "979",
    "h": "只要",
    "p": "zhǐyào",
-   "m": "asalkan"
+   "m": "asalkan",
+   "ex": "只要努力，就能学好。 Zhǐyào nǔlì, jiù néng xué hǎo. — Asalkan berusaha keras, pasti bisa menguasainya."
   },
   {
    "id": "980",
    "h": "只有",
    "p": "zhǐyǒu",
-   "m": "hanya jika, hanya dengan"
+   "m": "hanya jika, hanya dengan",
+   "ex": "只有多练习，才能说好汉语。 Zhǐyǒu duō liànxí, cái néng shuō hǎo Hànyǔ. — Hanya dengan banyak berlatih, bahasa Mandarinmu bisa lancar."
   },
   {
    "id": "983",
    "h": "终于",
    "p": "zhōngyú",
-   "m": "akhirnya"
+   "m": "akhirnya",
+   "ex": "我终于找到工作了。 Wǒ zhōngyú zhǎodào gōngzuò le. — Akhirnya aku dapat pekerjaan."
   },
   {
    "id": "992",
    "h": "子",
    "p": "zi",
-   "m": "(akhiran kata benda)"
+   "m": "(akhiran kata benda)",
+   "ex": "桌子上有一个杯子。 Zhuōzi shang yǒu yí ge bēizi. — Di atas meja ada sebuah gelas."
   },
   {
    "id": "993",
    "h": "总",
    "p": "zǒng",
-   "m": "selalu"
+   "m": "selalu",
+   "ex": "他总迟到。 Tā zǒng chídào. — Dia selalu terlambat."
   },
   {
    "id": "994",
    "h": "总是",
    "p": "zǒngshì",
-   "m": "selalu"
+   "m": "selalu",
+   "ex": "她总是很开心。 Tā zǒngshì hěn kāixīn. — Dia selalu gembira."
   },
   {
    "id": "996",
    "h": "最好",
    "p": "zuìhǎo",
-   "m": "sebaiknya"
+   "m": "sebaiknya",
+   "ex": "你最好早点儿出发。 Nǐ zuìhǎo zǎo diǎnr chūfā. — Sebaiknya kamu berangkat lebih awal."
   }
  ]
 }

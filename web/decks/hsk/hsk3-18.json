@@ -2,211 +2,245 @@
  "id": "hsk3-18",
  "title": "HSK 3 · Bab 18: Kata Sifat & Keadaan",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "505",
    "h": "安全",
    "p": "ānquán",
-   "m": "aman"
+   "m": "aman",
+   "ex": "晚上一个人出门不安全。 Wǎnshang yí ge rén chūmén bù ānquán. — Keluar sendirian malam hari tidak aman."
   },
   {
    "id": "526",
    "h": "变",
    "p": "biàn",
-   "m": "berubah"
+   "m": "berubah",
+   "ex": "天气变冷了。 Tiānqì biàn lěng le. — Cuacanya jadi dingin."
   },
   {
    "id": "528",
    "h": "变成",
    "p": "biànchéng",
-   "m": "berubah menjadi"
+   "m": "berubah menjadi",
+   "ex": "水变成了冰。 Shuǐ biànchéngle bīng. — Air berubah menjadi es."
   },
   {
    "id": "529",
    "h": "变化",
    "p": "biànhuà",
-   "m": "berubah; perubahan"
+   "m": "berubah; perubahan",
+   "ex": "这几年北京的变化很大。 Zhè jǐ nián Běijīng de biànhuà hěn dà. — Beberapa tahun ini Beijing banyak berubah."
   },
   {
    "id": "541",
    "h": "不同",
    "p": "bù tóng",
-   "m": "berbeda, tidak sama"
+   "m": "berbeda, tidak sama",
+   "ex": "我们的想法不同。 Wǒmen de xiǎngfǎ bù tóng. — Pendapat kami berbeda."
   },
   {
    "id": "551",
    "h": "差",
    "p": "chà",
-   "m": "buruk, kurang; kurang (selisih)"
+   "m": "buruk, kurang; kurang (selisih)",
+   "ex": "现在差五分八点。 Xiànzài chà wǔ fēn bā diǎn. — Sekarang jam delapan kurang lima menit."
   },
   {
    "id": "552",
    "h": "差不多",
    "p": "chàbuduō",
-   "m": "hampir sama, kurang lebih"
+   "m": "hampir sama, kurang lebih",
+   "ex": "我们俩差不多高。 Wǒmen liǎ chàbuduō gāo. — Kami berdua hampir sama tinggi."
   },
   {
    "id": "555",
    "h": "常见",
    "p": "cháng jiàn",
-   "m": "sering dijumpai, umum"
+   "m": "sering dijumpai, umum",
+   "ex": "这是一种常见的病。 Zhè shì yì zhǒng cháng jiàn de bìng. — Ini penyakit yang umum."
   },
   {
    "id": "556",
    "h": "常用",
    "p": "cháng yòng",
-   "m": "sering dipakai, umum digunakan"
+   "m": "sering dipakai, umum digunakan",
+   "ex": "这些是常用的汉字。 Zhèxiē shì cháng yòng de Hànzì. — Ini hanzi yang sering dipakai."
   },
   {
    "id": "605",
    "h": "短",
    "p": "duǎn",
-   "m": "pendek"
+   "m": "pendek",
+   "ex": "她的头发很短。 Tā de tóufa hěn duǎn. — Rambutnya pendek."
   },
   {
    "id": "619",
    "h": "方便",
    "p": "fāngbiàn",
-   "m": "praktis, mudah"
+   "m": "praktis, mudah",
+   "ex": "住在这儿很方便。 Zhù zài zhèr hěn fāngbiàn. — Tinggal di sini sangat praktis."
   },
   {
    "id": "636",
    "h": "干净",
    "p": "gānjìng",
-   "m": "bersih"
+   "m": "bersih",
+   "ex": "房间打扫得很干净。 Fángjiān dǎsǎo de hěn gānjìng. — Kamarnya dibersihkan dengan rapi."
   },
   {
    "id": "668",
    "h": "合适",
    "p": "héshì",
-   "m": "cocok, pas"
+   "m": "cocok, pas",
+   "ex": "这件衣服你穿很合适。 Zhè jiàn yīfu nǐ chuān hěn héshì. — Baju ini cocok kamu pakai."
   },
   {
    "id": "681",
    "h": "黄色",
    "p": "huángsè",
-   "m": "warna kuning"
+   "m": "warna kuning",
+   "ex": "秋天树叶变成了黄色。 Qiūtiān shùyè biànchéngle huángsè. — Musim gugur daun berubah menjadi kuning."
   },
   {
    "id": "699",
    "h": "简单",
    "p": "jiǎndān",
-   "m": "sederhana, mudah"
+   "m": "sederhana, mudah",
+   "ex": "这个问题很简单。 Zhège wèntí hěn jiǎndān. — Pertanyaan ini sederhana."
   },
   {
    "id": "721",
    "h": "旧",
    "p": "jiù",
-   "m": "lama, bekas, usang"
+   "m": "lama, bekas, usang",
+   "ex": "这辆车太旧了。 Zhè liàng chē tài jiù le. — Mobil ini sudah terlalu tua."
   },
   {
    "id": "744",
    "h": "蓝",
    "p": "lán",
-   "m": "biru"
+   "m": "biru",
+   "ex": "今天的天特别蓝。 Jīntiān de tiān tèbié lán. — Langit hari ini biru sekali."
   },
   {
    "id": "745",
    "h": "老",
    "p": "lǎo",
-   "m": "tua, lama"
+   "m": "tua, lama",
+   "ex": "我爷爷老了。 Wǒ yéye lǎo le. — Kakekku sudah tua."
   },
   {
    "id": "775",
    "h": "难",
    "p": "nán",
-   "m": "sulit, susah"
+   "m": "sulit, susah",
+   "ex": "汉字难不难？ Hànzì nán bu nán? — Hanzi sulit tidak?"
   },
   {
    "id": "778",
    "h": "难看",
    "p": "nánkàn",
-   "m": "jelek"
+   "m": "jelek",
+   "ex": "这件衣服太难看了。 Zhè jiàn yīfu tài nánkàn le. — Baju ini jelek sekali."
   },
   {
    "id": "782",
    "h": "难听",
    "p": "nántīng",
-   "m": "tidak enak didengar"
+   "m": "tidak enak didengar",
+   "ex": "这首歌真难听。 Zhè shǒu gē zhēn nántīng. — Lagu ini tidak enak didengar."
   },
   {
    "id": "784",
    "h": "年轻",
    "p": "niánqīng",
-   "m": "muda"
+   "m": "muda",
+   "ex": "我们的老师很年轻。 Wǒmen de lǎoshī hěn niánqīng. — Guru kami masih muda."
   },
   {
    "id": "793",
    "h": "胖",
    "p": "pàng",
-   "m": "gemuk"
+   "m": "gemuk",
+   "ex": "我最近胖了。 Wǒ zuìjìn pàng le. — Akhir-akhir ini aku jadi gemuk."
   },
   {
    "id": "798",
    "h": "奇怪",
    "p": "qíguài",
-   "m": "aneh"
+   "m": "aneh",
+   "ex": "真奇怪，他怎么还没来？ Zhēn qíguài, tā zěnme hái méi lái? — Aneh sekali, kenapa dia belum datang?"
   },
   {
    "id": "818",
    "h": "容易",
    "p": "róngyì",
-   "m": "mudah"
+   "m": "mudah",
+   "ex": "这个问题很容易。 Zhège wèntí hěn róngyì. — Pertanyaan ini mudah."
   },
   {
    "id": "839",
    "h": "瘦",
    "p": "shòu",
-   "m": "kurus"
+   "m": "kurus",
+   "ex": "你太瘦了，多吃点儿。 Nǐ tài shòu le, duō chī diǎnr. — Kamu terlalu kurus, makanlah lebih banyak."
   },
   {
    "id": "851",
    "h": "特别",
    "p": "tèbié",
-   "m": "khusus, istimewa; terutama"
+   "m": "khusus, istimewa; terutama",
+   "ex": "今天特别冷。 Jīntiān tèbié lěng. — Hari ini dingin sekali."
   },
   {
    "id": "925",
    "h": "一样",
    "p": "yíyàng",
-   "m": "sama"
+   "m": "sama",
+   "ex": "我和你一样高。 Wǒ hé nǐ yíyàng gāo. — Aku setinggi kamu."
   },
   {
    "id": "932",
    "h": "一般",
    "p": "yìbān",
-   "m": "umum, biasa"
+   "m": "umum, biasa",
+   "ex": "我一般七点起床。 Wǒ yìbān qī diǎn qǐchuáng. — Biasanya aku bangun jam tujuh."
   },
   {
    "id": "947",
    "h": "有名",
    "p": "yǒumíng",
-   "m": "terkenal"
+   "m": "terkenal",
+   "ex": "这家饭馆很有名。 Zhè jiā fànguǎn hěn yǒumíng. — Rumah makan ini sangat terkenal."
   },
   {
    "id": "948",
    "h": "有用",
    "p": "yǒuyòng",
-   "m": "berguna"
+   "m": "berguna",
+   "ex": "这本书对我很有用。 Zhè běn shū duì wǒ hěn yǒuyòng. — Buku ini sangat berguna bagiku."
   },
   {
    "id": "963",
    "h": "脏",
    "p": "zāng",
-   "m": "kotor"
+   "m": "kotor",
+   "ex": "你的衣服脏了。 Nǐ de yīfu zāng le. — Bajumu kotor."
   },
   {
    "id": "985",
    "h": "重要",
    "p": "zhòngyào",
-   "m": "penting"
+   "m": "penting",
+   "ex": "这件事很重要。 Zhè jiàn shì hěn zhòngyào. — Hal ini sangat penting."
   },
   {
    "id": "987",
    "h": "主要",
    "p": "zhǔyào",
-   "m": "utama, terutama"
+   "m": "utama, terutama",
+   "ex": "我来中国主要是为了学汉语。 Wǒ lái Zhōngguó zhǔyào shì wèile xué Hànyǔ. — Aku datang ke Tiongkok terutama untuk belajar bahasa Mandarin."
   }
  ]
 }

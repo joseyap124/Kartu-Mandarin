@@ -2,181 +2,210 @@
  "id": "hsk3-16",
  "title": "HSK 3 · Bab 16: Berpikir & Berbicara",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "511",
    "h": "办法",
    "p": "bànfǎ",
-   "m": "cara, jalan keluar"
+   "m": "cara, jalan keluar",
+   "ex": "别担心，我们会有办法的。 Bié dānxīn, wǒmen huì yǒu bànfǎ de. — Jangan khawatir, pasti ada jalan keluarnya."
   },
   {
    "id": "521",
    "h": "比较",
    "p": "bǐjiào",
-   "m": "membandingkan; relatif, cukup"
+   "m": "membandingkan; relatif, cukup",
+   "ex": "今天比较冷。 Jīntiān bǐjiào lěng. — Hari ini agak dingin."
   },
   {
    "id": "572",
    "h": "打算",
    "p": "dǎsuàn",
-   "m": "berencana; rencana"
+   "m": "berencana; rencana",
+   "ex": "你暑假打算做什么？ Nǐ shǔjià dǎsuàn zuò shénme? — Liburan musim panas kamu berencana apa?"
   },
   {
    "id": "602",
    "h": "懂得",
    "p": "dǒngde",
-   "m": "mengerti, paham"
+   "m": "mengerti, paham",
+   "ex": "他懂得很多。 Tā dǒngde hěn duō. — Dia tahu banyak hal."
   },
   {
    "id": "609",
    "h": "对话",
    "p": "duìhuà",
-   "m": "bercakap; percakapan, dialog"
+   "m": "bercakap; percakapan, dialog",
+   "ex": "请大家听这段对话。 Qǐng dàjiā tīng zhè duàn duìhuà. — Silakan semua mendengarkan percakapan ini."
   },
   {
    "id": "617",
    "h": "发现",
    "p": "fāxiàn",
-   "m": "menemukan, mengetahui"
+   "m": "menemukan, mengetahui",
+   "ex": "我发现他不太高兴。 Wǒ fāxiàn tā bú tài gāoxìng. — Aku menyadari dia kurang senang."
   },
   {
    "id": "621",
    "h": "方法",
    "p": "fāngfǎ",
-   "m": "cara, metode"
+   "m": "cara, metode",
+   "ex": "学汉语有什么好方法？ Xué Hànyǔ yǒu shénme hǎo fāngfǎ? — Ada cara bagus untuk belajar bahasa Mandarin?"
   },
   {
    "id": "682",
    "h": "回答",
    "p": "huídá",
-   "m": "menjawab; jawaban"
+   "m": "menjawab; jawaban",
+   "ex": "请回答我的问题。 Qǐng huídá wǒ de wèntí. — Tolong jawab pertanyaanku."
   },
   {
    "id": "692",
    "h": "记",
    "p": "jì",
-   "m": "mencatat, mengingat"
+   "m": "mencatat, mengingat",
+   "ex": "我记住了他的电话号码。 Wǒ jìzhùle tā de diànhuà hàomǎ. — Aku sudah mengingat nomor teleponnya."
   },
   {
    "id": "703",
    "h": "讲",
    "p": "jiǎng",
-   "m": "berbicara, menjelaskan"
+   "m": "berbicara, menjelaskan",
+   "ex": "老师讲得很清楚。 Lǎoshī jiǎng de hěn qīngchu. — Guru menjelaskan dengan jelas."
   },
   {
    "id": "713",
    "h": "解决",
    "p": "jiějué",
-   "m": "menyelesaikan, memecahkan"
+   "m": "menyelesaikan, memecahkan",
+   "ex": "这个问题怎么解决？ Zhège wèntí zěnme jiějué? — Masalah ini diselesaikan bagaimana?"
   },
   {
    "id": "724",
    "h": "决定",
    "p": "juédìng",
-   "m": "memutuskan; keputusan"
+   "m": "memutuskan; keputusan",
+   "ex": "我决定明年去中国。 Wǒ juédìng míngnián qù Zhōngguó. — Aku memutuskan pergi ke Tiongkok tahun depan."
   },
   {
    "id": "755",
    "h": "聊",
    "p": "liáo",
-   "m": "mengobrol"
+   "m": "mengobrol",
+   "ex": "我们聊了很久。 Wǒmen liáole hěn jiǔ. — Kami mengobrol lama sekali."
   },
   {
    "id": "756",
    "h": "聊天儿",
    "p": "liáotiānr",
-   "m": "mengobrol"
+   "m": "mengobrol",
+   "ex": "我们一边喝茶一边聊天儿。 Wǒmen yìbiān hē chá yìbiān liáotiānr. — Kami mengobrol sambil minum teh."
   },
   {
    "id": "757",
    "h": "了解",
    "p": "liǎojiě",
-   "m": "memahami, mengetahui"
+   "m": "memahami, mengetahui",
+   "ex": "我想多了解中国文化。 Wǒ xiǎng duō liǎojiě Zhōngguó wénhuà. — Aku ingin lebih memahami budaya Tiongkok."
   },
   {
    "id": "771",
    "h": "明白",
    "p": "míngbai",
-   "m": "jelas; mengerti"
+   "m": "jelas; mengerti",
+   "ex": "我明白你的意思了。 Wǒ míngbai nǐ de yìsi le. — Aku sudah mengerti maksudmu."
   },
   {
    "id": "807",
    "h": "清楚",
    "p": "qīngchu",
-   "m": "jelas; memahami"
+   "m": "jelas; memahami",
+   "ex": "你说得很清楚。 Nǐ shuō de hěn qīngchu. — Penjelasanmu sangat jelas."
   },
   {
    "id": "815",
    "h": "认得",
    "p": "rènde",
-   "m": "kenal, mengenali"
+   "m": "kenal, mengenali",
+   "ex": "你还认得我吗？ Nǐ hái rènde wǒ ma? — Kamu masih mengenaliku?"
   },
   {
    "id": "816",
    "h": "认为",
    "p": "rènwéi",
-   "m": "beranggapan, berpendapat"
+   "m": "beranggapan, berpendapat",
+   "ex": "我认为这个办法很好。 Wǒ rènwéi zhège bànfǎ hěn hǎo. — Menurutku cara ini bagus."
   },
   {
    "id": "857",
    "h": "听说",
    "p": "tīngshuō",
-   "m": "dengar-dengar, kabarnya"
+   "m": "dengar-dengar, kabarnya",
+   "ex": "听说你要去中国了？ Tīngshuō nǐ yào qù Zhōngguó le? — Kabarnya kamu mau ke Tiongkok?"
   },
   {
    "id": "860",
    "h": "同意",
    "p": "tóngyì",
-   "m": "setuju"
+   "m": "setuju",
+   "ex": "我同意你的看法。 Wǒ tóngyì nǐ de kànfǎ. — Aku setuju dengan pendapatmu."
   },
   {
    "id": "874",
    "h": "忘记",
    "p": "wàngjì",
-   "m": "lupa"
+   "m": "lupa",
+   "ex": "我忘记带钥匙了。 Wǒ wàngjì dài yàoshi le. — Aku lupa bawa kunci."
   },
   {
    "id": "892",
    "h": "相信",
    "p": "xiāngxìn",
-   "m": "percaya"
+   "m": "percaya",
+   "ex": "我相信你。 Wǒ xiāngxìn nǐ. — Aku percaya padamu."
   },
   {
    "id": "906",
    "h": "信",
    "p": "xìn",
-   "m": "surat; percaya"
+   "m": "surat; percaya",
+   "ex": "我给朋友写了一封信。 Wǒ gěi péngyou xiěle yì fēng xìn. — Aku menulis surat untuk teman."
   },
   {
    "id": "912",
    "h": "需要",
    "p": "xūyào",
-   "m": "perlu, membutuhkan; kebutuhan"
+   "m": "perlu, membutuhkan; kebutuhan",
+   "ex": "你需要帮助吗？ Nǐ xūyào bāngzhù ma? — Kamu butuh bantuan?"
   },
   {
    "id": "913",
    "h": "选",
    "p": "xuǎn",
-   "m": "memilih"
+   "m": "memilih",
+   "ex": "你选哪一个？ Nǐ xuǎn nǎ yí ge? — Kamu pilih yang mana?"
   },
   {
    "id": "914",
    "h": "选择",
    "p": "xuǎnzé",
-   "m": "memilih; pilihan"
+   "m": "memilih; pilihan",
+   "ex": "这是一个很难的选择。 Zhè shì yí ge hěn nán de xuǎnzé. — Ini pilihan yang sulit."
   },
   {
    "id": "930",
    "h": "以为",
    "p": "yǐwéi",
-   "m": "mengira"
+   "m": "mengira",
+   "ex": "我以为你不来了。 Wǒ yǐwéi nǐ bù lái le. — Kukira kamu tidak datang."
   },
   {
    "id": "957",
    "h": "愿意",
    "p": "yuànyì",
-   "m": "bersedia, mau"
+   "m": "bersedia, mau",
+   "ex": "你愿意跟我一起去吗？ Nǐ yuànyì gēn wǒ yìqǐ qù ma? — Kamu mau pergi bersamaku?"
   }
  ]
 }

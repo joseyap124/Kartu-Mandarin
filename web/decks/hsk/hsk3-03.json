@@ -2,145 +2,168 @@
  "id": "hsk3-03",
  "title": "HSK 3 · Bab 3: Makanan & Minuman",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "515",
    "h": "饱",
    "p": "bǎo",
-   "m": "kenyang"
+   "m": "kenyang",
+   "ex": "我吃饱了。 Wǒ chī bǎo le. — Aku sudah kenyang."
   },
   {
    "id": "535",
    "h": "冰激凌",
    "p": "bīngjīlíng",
-   "m": "es krim"
+   "m": "es krim",
+   "ex": "孩子们都喜欢吃冰激凌。 Háizimen dōu xǐhuan chī bīngjīlíng. — Anak-anak semua suka es krim."
   },
   {
    "id": "545",
    "h": "菜单",
    "p": "càidān",
-   "m": "menu, daftar makanan"
+   "m": "menu, daftar makanan",
+   "ex": "服务员，请给我菜单。 Fúwùyuán, qǐng gěi wǒ càidān. — Pelayan, tolong berikan menunya."
   },
   {
    "id": "553",
    "h": "尝",
    "p": "cháng",
-   "m": "mencicipi"
+   "m": "mencicipi",
+   "ex": "你尝尝这个菜。 Nǐ chángchang zhège cài. — Coba cicipi masakan ini."
   },
   {
    "id": "580",
    "h": "蛋糕",
    "p": "dàngāo",
-   "m": "kue, kue tar"
+   "m": "kue, kue tar",
+   "ex": "我给你买了一个生日蛋糕。 Wǒ gěi nǐ mǎile yí ge shēngrì dàngāo. — Aku membelikanmu kue ulang tahun."
   },
   {
    "id": "610",
    "h": "饿",
    "p": "è",
-   "m": "lapar"
+   "m": "lapar",
+   "ex": "我饿了，我们去吃饭吧。 Wǒ è le, wǒmen qù chī fàn ba. — Aku lapar, ayo kita makan."
   },
   {
    "id": "620",
    "h": "方便面",
    "p": "fāngbiànmiàn",
-   "m": "mi instan"
+   "m": "mi instan",
+   "ex": "我晚饭吃了方便面。 Wǒ wǎnfàn chīle fāngbiànmiàn. — Makan malamku mi instan."
   },
   {
    "id": "720",
    "h": "酒",
    "p": "jiǔ",
-   "m": "minuman keras, arak"
+   "m": "minuman keras, arak",
+   "ex": "我不喝酒。 Wǒ bù hē jiǔ. — Aku tidak minum alkohol."
   },
   {
    "id": "732",
    "h": "渴",
    "p": "kě",
-   "m": "haus"
+   "m": "haus",
+   "ex": "我渴了，想喝水。 Wǒ kě le, xiǎng hē shuǐ. — Aku haus, mau minum air."
   },
   {
    "id": "741",
    "h": "筷子",
    "p": "kuàizi",
-   "m": "sumpit"
+   "m": "sumpit",
+   "ex": "你会用筷子吗？ Nǐ huì yòng kuàizi ma? — Kamu bisa pakai sumpit?"
   },
   {
    "id": "742",
    "h": "矿泉水",
    "p": "kuàngquánshuǐ",
-   "m": "air mineral"
+   "m": "air mineral",
+   "ex": "我要一瓶矿泉水。 Wǒ yào yì píng kuàngquánshuǐ. — Saya mau sebotol air mineral."
   },
   {
    "id": "792",
    "h": "盘子",
    "p": "pánzi",
-   "m": "piring"
+   "m": "piring",
+   "ex": "把盘子放在桌子上。 Bǎ pánzi fàng zài zhuōzi shang. — Taruh piringnya di atas meja."
   },
   {
    "id": "794",
    "h": "啤酒",
    "p": "píjiǔ",
-   "m": "bir"
+   "m": "bir",
+   "ex": "他喜欢喝啤酒。 Tā xǐhuan hē píjiǔ. — Dia suka minum bir."
   },
   {
    "id": "809",
    "h": "请客",
    "p": "qǐngkè",
-   "m": "mentraktir"
+   "m": "mentraktir",
+   "ex": "今天我请客！ Jīntiān wǒ qǐngkè! — Hari ini aku yang traktir!"
   },
   {
    "id": "825",
    "h": "勺子",
    "p": "sháozi",
-   "m": "sendok"
+   "m": "sendok",
+   "ex": "请给我一把勺子。 Qǐng gěi wǒ yì bǎ sháozi. — Tolong beri aku sebuah sendok."
   },
   {
    "id": "850",
    "h": "糖",
    "p": "táng",
-   "m": "gula, permen"
+   "m": "gula, permen",
+   "ex": "咖啡里要放糖吗？ Kāfēi li yào fàng táng ma? — Kopinya mau pakai gula?"
   },
   {
    "id": "855",
    "h": "甜",
    "p": "tián",
-   "m": "manis"
+   "m": "manis",
+   "ex": "这个西瓜很甜。 Zhège xīguā hěn tián. — Semangka ini manis."
   },
   {
    "id": "866",
    "h": "外卖",
    "p": "wàimài",
-   "m": "pesan antar makanan"
+   "m": "pesan antar makanan",
+   "ex": "今天不想做饭，叫外卖吧。 Jīntiān bù xiǎng zuò fàn, jiào wàimài ba. — Hari ini malas masak, pesan antar saja."
   },
   {
    "id": "869",
    "h": "碗",
    "p": "wǎn",
-   "m": "mangkuk"
+   "m": "mangkuk",
+   "ex": "我吃了两碗米饭。 Wǒ chīle liǎng wǎn mǐfàn. — Aku makan dua mangkuk nasi."
   },
   {
    "id": "883",
    "h": "西瓜",
    "p": "xīguā",
-   "m": "semangka"
+   "m": "semangka",
+   "ex": "夏天我最喜欢吃西瓜。 Xiàtiān wǒ zuì xǐhuan chī xīguā. — Di musim panas aku paling suka makan semangka."
   },
   {
    "id": "891",
    "h": "香蕉",
    "p": "xiāngjiāo",
-   "m": "pisang"
+   "m": "pisang",
+   "ex": "猴子喜欢吃香蕉。 Hóuzi xǐhuan chī xiāngjiāo. — Monyet suka makan pisang."
   },
   {
    "id": "905",
    "h": "新鲜",
    "p": "xīnxiān",
-   "m": "segar"
+   "m": "segar",
+   "ex": "这些水果很新鲜。 Zhèxiē shuǐguǒ hěn xīnxiān. — Buah-buahan ini segar."
   },
   {
    "id": "938",
    "h": "饮料",
    "p": "yǐnliào",
-   "m": "minuman"
+   "m": "minuman",
+   "ex": "你想喝什么饮料？ Nǐ xiǎng hē shénme yǐnliào? — Kamu mau minum apa?"
   }
  ]
 }

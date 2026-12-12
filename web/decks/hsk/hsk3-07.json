@@ -2,205 +2,238 @@
  "id": "hsk3-07",
  "title": "HSK 3 · Bab 7: Tempat & Arah",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "517",
    "h": "北",
    "p": "běi",
-   "m": "utara"
+   "m": "utara",
+   "ex": "学校在公园北边。 Xuéxiào zài gōngyuán běibian. — Sekolahnya di sebelah utara taman."
   },
   {
    "id": "518",
    "h": "北方",
    "p": "běifāng",
-   "m": "daerah utara"
+   "m": "daerah utara",
+   "ex": "北方的冬天很冷。 Běifāng de dōngtiān hěn lěng. — Musim dingin di daerah utara sangat dingin."
   },
   {
    "id": "560",
    "h": "城市",
    "p": "chéngshì",
-   "m": "kota"
+   "m": "kota",
+   "ex": "上海是一个大城市。 Shànghǎi shì yí ge dà chéngshì. — Shanghai adalah kota besar."
   },
   {
    "id": "590",
    "h": "地点",
    "p": "dìdiǎn",
-   "m": "tempat, lokasi"
+   "m": "tempat, lokasi",
+   "ex": "开会的时间和地点还没定。 Kāihuì de shíjiān hé dìdiǎn hái méi dìng. — Waktu dan tempat rapat belum ditentukan."
   },
   {
    "id": "591",
    "h": "地方",
    "p": "dìfang",
-   "m": "tempat"
+   "m": "tempat",
+   "ex": "这是什么地方？ Zhè shì shénme dìfang? — Ini tempat apa?"
   },
   {
    "id": "592",
    "h": "地图",
    "p": "dìtú",
-   "m": "peta"
+   "m": "peta",
+   "ex": "我们看看地图吧。 Wǒmen kànkan dìtú ba. — Ayo kita lihat peta."
   },
   {
    "id": "597",
    "h": "东",
    "p": "dōng",
-   "m": "timur"
+   "m": "timur",
+   "ex": "太阳从东边出来。 Tàiyáng cóng dōngbian chūlai. — Matahari terbit dari timur."
   },
   {
    "id": "598",
    "h": "东北",
    "p": "dōngběi",
-   "m": "timur laut; Dongbei (Tiongkok timur laut)"
+   "m": "timur laut; Dongbei (Tiongkok timur laut)",
+   "ex": "东北的冬天非常冷。 Dōngběi de dōngtiān fēicháng lěng. — Musim dingin di Dongbei sangat dingin."
   },
   {
    "id": "599",
    "h": "东方",
    "p": "dōngfāng",
-   "m": "timur, dunia timur"
+   "m": "timur, dunia timur",
+   "ex": "他对东方文化很感兴趣。 Tā duì dōngfāng wénhuà hěn gǎn xìngqù. — Dia sangat tertarik pada budaya timur."
   },
   {
    "id": "600",
    "h": "东南",
    "p": "dōngnán",
-   "m": "tenggara"
+   "m": "tenggara",
+   "ex": "印度尼西亚在东南亚。 Yìndùníxīyà zài Dōngnányà. — Indonesia ada di Asia Tenggara."
   },
   {
    "id": "622",
    "h": "方向",
    "p": "fāngxiàng",
-   "m": "arah"
+   "m": "arah",
+   "ex": "我们走错方向了。 Wǒmen zǒu cuò fāngxiàng le. — Kita salah arah."
   },
   {
    "id": "633",
    "h": "附近",
    "p": "fùjìn",
-   "m": "sekitar, dekat"
+   "m": "sekitar, dekat",
+   "ex": "附近有银行吗？ Fùjìn yǒu yínháng ma? — Di sekitar sini ada bank?"
   },
   {
    "id": "648",
    "h": "公园",
    "p": "gōngyuán",
-   "m": "taman"
+   "m": "taman",
+   "ex": "我们去公园散步吧。 Wǒmen qù gōngyuán sànbù ba. — Ayo kita jalan-jalan ke taman."
   },
   {
    "id": "658",
    "h": "国家",
    "p": "guójiā",
-   "m": "negara"
+   "m": "negara",
+   "ex": "中国是一个很大的国家。 Zhōngguó shì yí ge hěn dà de guójiā. — Tiongkok adalah negara yang sangat besar."
   },
   {
    "id": "675",
    "h": "花园",
    "p": "huāyuán",
-   "m": "taman, kebun"
+   "m": "taman, kebun",
+   "ex": "我家有一个小花园。 Wǒ jiā yǒu yí ge xiǎo huāyuán. — Rumahku punya kebun kecil."
   },
   {
    "id": "743",
    "h": "来自",
    "p": "láizì",
-   "m": "berasal dari"
+   "m": "berasal dari",
+   "ex": "她来自印度尼西亚。 Tā láizì Yìndùníxīyà. — Dia berasal dari Indonesia."
   },
   {
    "id": "770",
    "h": "面前",
    "p": "miànqián",
-   "m": "di hadapan"
+   "m": "di hadapan",
+   "ex": "他站在我面前。 Tā zhàn zài wǒ miànqián. — Dia berdiri di hadapanku."
   },
   {
    "id": "774",
    "h": "南",
    "p": "nán",
-   "m": "selatan"
+   "m": "selatan",
+   "ex": "这个城市在中国的南边。 Zhège chéngshì zài Zhōngguó de nánbian. — Kota ini ada di sebelah selatan Tiongkok."
   },
   {
    "id": "776",
    "h": "南方",
    "p": "nánfāng",
-   "m": "daerah selatan"
+   "m": "daerah selatan",
+   "ex": "南方的冬天不太冷。 Nánfāng de dōngtiān bú tài lěng. — Musim dingin di selatan tidak terlalu dingin."
   },
   {
    "id": "826",
    "h": "身边",
    "p": "shēnbiān",
-   "m": "di sisi, di dekat"
+   "m": "di sisi, di dekat",
+   "ex": "妈妈总是在我身边。 Māma zǒngshì zài wǒ shēnbiān. — Ibu selalu ada di sisiku."
   },
   {
    "id": "832",
    "h": "市",
    "p": "shì",
-   "m": "kota"
+   "m": "kota",
+   "ex": "我住在上海市。 Wǒ zhù zài Shànghǎi shì. — Aku tinggal di kota Shanghai."
   },
   {
    "id": "835",
    "h": "世界",
    "p": "shìjiè",
-   "m": "dunia"
+   "m": "dunia",
+   "ex": "我想去世界各地旅游。 Wǒ xiǎng qù shìjiè gè dì lǚyóu. — Aku ingin berwisata ke seluruh penjuru dunia."
   },
   {
    "id": "854",
    "h": "体育馆",
    "p": "tǐyùguǎn",
-   "m": "gedung olahraga"
+   "m": "gedung olahraga",
+   "ex": "比赛在体育馆举行。 Bǐsài zài tǐyùguǎn jǔxíng. — Pertandingannya diadakan di gedung olahraga."
   },
   {
    "id": "863",
    "h": "图书馆",
    "p": "túshūguǎn",
-   "m": "perpustakaan"
+   "m": "perpustakaan",
+   "ex": "我在图书馆看书。 Wǒ zài túshūguǎn kàn shū. — Aku membaca di perpustakaan."
   },
   {
    "id": "865",
    "h": "外地",
    "p": "wàidì",
-   "m": "daerah lain, luar kota"
+   "m": "daerah lain, luar kota",
+   "ex": "他是从外地来的。 Tā shì cóng wàidì lái de. — Dia datang dari luar kota."
   },
   {
    "id": "880",
    "h": "西",
    "p": "xī",
-   "m": "barat"
+   "m": "barat",
+   "ex": "太阳从西边下去了。 Tàiyáng cóng xībian xiàqu le. — Matahari terbenam di barat."
   },
   {
    "id": "881",
    "h": "西北",
    "p": "xīběi",
-   "m": "barat laut"
+   "m": "barat laut",
+   "ex": "西北的天气很干。 Xīběi de tiānqì hěn gān. — Cuaca di barat laut sangat kering."
   },
   {
    "id": "882",
    "h": "西方",
    "p": "xīfāng",
-   "m": "barat, dunia Barat"
+   "m": "barat, dunia Barat",
+   "ex": "他在西方国家生活了很多年。 Tā zài xīfāng guójiā shēnghuóle hěn duō nián. — Dia tinggal di negara Barat selama bertahun-tahun."
   },
   {
    "id": "884",
    "h": "西南",
    "p": "xīnán",
-   "m": "barat daya"
+   "m": "barat daya",
+   "ex": "成都在中国的西南。 Chéngdū zài Zhōngguó de xīnán. — Chengdu ada di barat daya Tiongkok."
   },
   {
    "id": "897",
    "h": "小区",
    "p": "xiǎoqū",
-   "m": "kompleks perumahan"
+   "m": "kompleks perumahan",
+   "ex": "我们小区很安静。 Wǒmen xiǎoqū hěn ānjìng. — Kompleks perumahan kami tenang."
   },
   {
    "id": "955",
    "h": "园",
    "p": "yuán",
-   "m": "taman, kebun"
+   "m": "taman, kebun",
+   "ex": "这个公园里有一个小动物园。 Zhège gōngyuán li yǒu yí ge xiǎo dòngwùyuán. — Di taman ini ada kebun binatang kecil."
   },
   {
    "id": "981",
    "h": "中",
    "p": "zhōng",
-   "m": "tengah, dalam"
+   "m": "tengah, dalam",
+   "ex": "在学习中我认识了很多朋友。 Zài xuéxí zhōng wǒ rènshile hěn duō péngyou. — Selama belajar aku mengenal banyak teman."
   },
   {
    "id": "982",
    "h": "中间",
    "p": "zhōngjiān",
-   "m": "tengah, di antara"
+   "m": "tengah, di antara",
+   "ex": "银行在超市和书店中间。 Yínháng zài chāoshì hé shūdiàn zhōngjiān. — Bank ada di antara supermarket dan toko buku."
   }
  ]
 }

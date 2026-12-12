@@ -2,145 +2,168 @@
  "id": "hsk3-12",
  "title": "HSK 3 · Bab 12: Alam, Cuaca & Hewan",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "534",
    "h": "冰",
    "p": "bīng",
-   "m": "es"
+   "m": "es",
+   "ex": "我想喝冰水。 Wǒ xiǎng hē bīng shuǐ. — Aku mau minum air es."
   },
   {
    "id": "547",
    "h": "草",
    "p": "cǎo",
-   "m": "rumput"
+   "m": "rumput",
+   "ex": "春天草绿了。 Chūntiān cǎo lǜ le. — Musim semi rumput jadi hijau."
   },
   {
    "id": "548",
    "h": "草地",
    "p": "cǎodì",
-   "m": "padang rumput, halaman berumput"
+   "m": "padang rumput, halaman berumput",
+   "ex": "孩子们在草地上玩儿。 Háizimen zài cǎodì shang wánr. — Anak-anak bermain di halaman rumput."
   },
   {
    "id": "576",
    "h": "大熊猫",
    "p": "dàxióngmāo",
-   "m": "panda raksasa"
+   "m": "panda raksasa",
+   "ex": "大熊猫很可爱。 Dàxióngmāo hěn kě’ài. — Panda raksasa sangat lucu."
   },
   {
    "id": "589",
    "h": "地",
    "p": "dì",
-   "m": "tanah, bumi"
+   "m": "tanah, bumi",
+   "ex": "地上有一本书。 Dì shang yǒu yì běn shū. — Ada sebuah buku di lantai."
   },
   {
    "id": "603",
    "h": "动物",
    "p": "dòngwù",
-   "m": "binatang, hewan"
+   "m": "binatang, hewan",
+   "ex": "你喜欢什么动物？ Nǐ xǐhuan shénme dòngwù? — Kamu suka binatang apa?"
   },
   {
    "id": "604",
    "h": "动物园",
    "p": "dòngwùyuán",
-   "m": "kebun binatang"
+   "m": "kebun binatang",
+   "ex": "周末我们去动物园吧。 Zhōumò wǒmen qù dòngwùyuán ba. — Akhir pekan ayo kita ke kebun binatang."
   },
   {
    "id": "629",
    "h": "风",
    "p": "fēng",
-   "m": "angin"
+   "m": "angin",
+   "ex": "今天风很大。 Jīntiān fēng hěn dà. — Hari ini anginnya kencang."
   },
   {
    "id": "651",
    "h": "刮",
    "p": "guā",
-   "m": "bertiup (angin); mengerik"
+   "m": "bertiup (angin); mengerik",
+   "ex": "外面在刮大风。 Wàimiàn zài guā dà fēng. — Di luar angin bertiup kencang."
   },
   {
    "id": "661",
    "h": "海",
    "p": "hǎi",
-   "m": "laut"
+   "m": "laut",
+   "ex": "我很想去海边。 Wǒ hěn xiǎng qù hǎibiān. — Aku ingin sekali pergi ke pantai."
   },
   {
    "id": "667",
    "h": "河",
    "p": "hé",
-   "m": "sungai"
+   "m": "sungai",
+   "ex": "这条河很长。 Zhè tiáo hé hěn cháng. — Sungai ini panjang."
   },
   {
    "id": "679",
    "h": "环境",
    "p": "huánjìng",
-   "m": "lingkungan"
+   "m": "lingkungan",
+   "ex": "这里的环境很好。 Zhèlǐ de huánjìng hěn hǎo. — Lingkungan di sini bagus."
   },
   {
    "id": "687",
    "h": "鸡",
    "p": "jī",
-   "m": "ayam"
+   "m": "ayam",
+   "ex": "我奶奶家养了很多鸡。 Wǒ nǎinai jiā yǎngle hěn duō jī. — Rumah nenekku memelihara banyak ayam."
   },
   {
    "id": "726",
    "h": "开花",
    "p": "kāihuā",
-   "m": "berbunga, mekar"
+   "m": "berbunga, mekar",
+   "ex": "春天到了，树都开花了。 Chūntiān dào le, shù dōu kāihuā le. — Musim semi tiba, pohon-pohon berbunga."
   },
   {
    "id": "753",
    "h": "凉快",
    "p": "liángkuai",
-   "m": "sejuk"
+   "m": "sejuk",
+   "ex": "今天很凉快。 Jīntiān hěn liángkuai. — Hari ini sejuk."
   },
   {
    "id": "764",
    "h": "马",
    "p": "mǎ",
-   "m": "kuda"
+   "m": "kuda",
+   "ex": "你会骑马吗？ Nǐ huì qí mǎ ma? — Kamu bisa naik kuda?"
   },
   {
    "id": "785",
    "h": "牛",
    "p": "niú",
-   "m": "sapi"
+   "m": "sapi",
+   "ex": "草地上有几头牛。 Cǎodì shang yǒu jǐ tóu niú. — Di padang rumput ada beberapa ekor sapi."
   },
   {
    "id": "823",
    "h": "山",
    "p": "shān",
-   "m": "gunung"
+   "m": "gunung",
+   "ex": "这座山很高。 Zhè zuò shān hěn gāo. — Gunung ini tinggi."
   },
   {
    "id": "842",
    "h": "树",
    "p": "shù",
-   "m": "pohon"
+   "m": "pohon",
+   "ex": "院子里有一棵大树。 Yuànzi li yǒu yì kē dà shù. — Di halaman ada sebatang pohon besar."
   },
   {
    "id": "849",
    "h": "太阳",
    "p": "tàiyáng",
-   "m": "matahari"
+   "m": "matahari",
+   "ex": "太阳出来了。 Tàiyáng chūlai le. — Matahari sudah terbit."
   },
   {
    "id": "918",
    "h": "羊",
    "p": "yáng",
-   "m": "domba, kambing"
+   "m": "domba, kambing",
+   "ex": "山上有很多羊。 Shān shang yǒu hěn duō yáng. — Di gunung banyak domba."
   },
   {
    "id": "919",
    "h": "养",
    "p": "yǎng",
-   "m": "memelihara, merawat"
+   "m": "memelihara, merawat",
+   "ex": "我家养了一只猫。 Wǒ jiā yǎngle yì zhī māo. — Di rumah kami memelihara seekor kucing."
   },
   {
    "id": "959",
    "h": "月亮",
    "p": "yuèliang",
-   "m": "bulan (di langit)"
+   "m": "bulan (di langit)",
+   "ex": "今天晚上的月亮很圆。 Jīntiān wǎnshang de yuèliang hěn yuán. — Bulan malam ini bulat sekali."
   }
  ]
 }

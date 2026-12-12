@@ -2,181 +2,210 @@
  "id": "hsk3-04",
  "title": "HSK 3 · Bab 4: Rumah & Barang Sehari-hari",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "509",
    "h": "搬家",
    "p": "bānjiā",
-   "m": "pindah rumah"
+   "m": "pindah rumah",
+   "ex": "我们下个月搬家。 Wǒmen xià ge yuè bānjiā. — Kami pindah rumah bulan depan."
   },
   {
    "id": "536",
    "h": "冰箱",
    "p": "bīngxiāng",
-   "m": "kulkas, lemari es"
+   "m": "kulkas, lemari es",
+   "ex": "牛奶在冰箱里。 Niúnǎi zài bīngxiāng li. — Susunya di dalam kulkas."
   },
   {
    "id": "558",
    "h": "衬衫",
    "p": "chènshān",
-   "m": "kemeja"
+   "m": "kemeja",
+   "ex": "他今天穿了一件白衬衫。 Tā jīntiān chuānle yí jiàn bái chènshān. — Hari ini dia memakai kemeja putih."
   },
   {
    "id": "571",
    "h": "打扫",
    "p": "dǎsǎo",
-   "m": "membersihkan, menyapu"
+   "m": "membersihkan, menyapu",
+   "ex": "我每个周末打扫房间。 Wǒ měi ge zhōumò dǎsǎo fángjiān. — Setiap akhir pekan aku membersihkan kamar."
   },
   {
    "id": "577",
    "h": "大衣",
    "p": "dàyī",
-   "m": "mantel"
+   "m": "mantel",
+   "ex": "外面冷，穿上大衣吧。 Wàimiàn lěng, chuān shang dàyī ba. — Di luar dingin, pakai mantelmu."
   },
   {
    "id": "588",
    "h": "灯",
    "p": "dēng",
-   "m": "lampu"
+   "m": "lampu",
+   "ex": "请把灯打开。 Qǐng bǎ dēng dǎkāi. — Tolong nyalakan lampunya."
   },
   {
    "id": "594",
    "h": "电梯",
    "p": "diàntī",
-   "m": "lift"
+   "m": "lift",
+   "ex": "我们坐电梯上去吧。 Wǒmen zuò diàntī shàngqu ba. — Ayo kita naik lift."
   },
   {
    "id": "606",
    "h": "短裤",
    "p": "duǎnkù",
-   "m": "celana pendek"
+   "m": "celana pendek",
+   "ex": "天太热了，我穿短裤。 Tiān tài rè le, wǒ chuān duǎnkù. — Cuacanya panas sekali, aku pakai celana pendek."
   },
   {
    "id": "623",
    "h": "房子",
    "p": "fángzi",
-   "m": "rumah"
+   "m": "rumah",
+   "ex": "他们买了一套新房子。 Tāmen mǎile yí tào xīn fángzi. — Mereka membeli rumah baru."
   },
   {
    "id": "706",
    "h": "接",
    "p": "jiē",
-   "m": "menjemput, menerima (telepon)"
+   "m": "menjemput, menerima (telepon)",
+   "ex": "我去机场接你。 Wǒ qù jīchǎng jiē nǐ. — Aku jemput kamu di bandara."
   },
   {
    "id": "739",
    "h": "空调",
    "p": "kōngtiáo",
-   "m": "AC, pendingin ruangan"
+   "m": "AC, pendingin ruangan",
+   "ex": "太热了，开空调吧。 Tài rè le, kāi kōngtiáo ba. — Panas sekali, nyalakan AC saja."
   },
   {
    "id": "748",
    "h": "礼物",
    "p": "lǐwù",
-   "m": "hadiah"
+   "m": "hadiah",
+   "ex": "这是我送你的礼物。 Zhè shì wǒ sòng nǐ de lǐwù. — Ini hadiah dariku untukmu."
   },
   {
    "id": "761",
    "h": "楼梯",
    "p": "lóutī",
-   "m": "tangga"
+   "m": "tangga",
+   "ex": "电梯坏了，我们走楼梯吧。 Diàntī huài le, wǒmen zǒu lóutī ba. — Liftnya rusak, kita naik tangga saja."
   },
   {
    "id": "796",
    "h": "瓶子",
    "p": "píngzi",
-   "m": "botol"
+   "m": "botol",
+   "ex": "这个瓶子是空的。 Zhège píngzi shì kōng de. — Botol ini kosong."
   },
   {
    "id": "812",
    "h": "裙子",
    "p": "qúnzi",
-   "m": "rok"
+   "m": "rok",
+   "ex": "她穿了一条红裙子。 Tā chuānle yì tiáo hóng qúnzi. — Dia memakai rok merah."
   },
   {
    "id": "820",
    "h": "伞",
    "p": "sǎn",
-   "m": "payung"
+   "m": "payung",
+   "ex": "外面在下雨，带把伞吧。 Wàimiàn zài xià yǔ, dài bǎ sǎn ba. — Di luar hujan, bawalah payung."
   },
   {
    "id": "821",
    "h": "扫",
    "p": "sǎo",
-   "m": "menyapu"
+   "m": "menyapu",
+   "ex": "请把地扫一下。 Qǐng bǎ dì sǎo yíxià. — Tolong sapu lantainya."
   },
   {
    "id": "822",
    "h": "沙发",
    "p": "shāfā",
-   "m": "sofa"
+   "m": "sofa",
+   "ex": "他坐在沙发上看电视。 Tā zuò zài shāfā shang kàn diànshì. — Dia duduk di sofa menonton TV."
   },
   {
    "id": "824",
    "h": "上衣",
    "p": "shàngyī",
-   "m": "baju atasan"
+   "m": "baju atasan",
+   "ex": "这件上衣多少钱？ Zhè jiàn shàngyī duōshao qián? — Baju atasan ini berapa harganya?"
   },
   {
    "id": "829",
    "h": "生活",
    "p": "shēnghuó",
-   "m": "kehidupan; hidup"
+   "m": "kehidupan; hidup",
+   "ex": "我很习惯这里的生活。 Wǒ hěn xíguàn zhèlǐ de shēnghuó. — Aku sudah terbiasa dengan kehidupan di sini."
   },
   {
    "id": "834",
    "h": "室",
    "p": "shì",
-   "m": "ruang, kamar"
+   "m": "ruang, kamar",
+   "ex": "经理在会议室。 Jīnglǐ zài huìyìshì. — Manajer ada di ruang rapat."
   },
   {
    "id": "877",
    "h": "卫生间",
    "p": "wèishēngjiān",
-   "m": "kamar mandi, toilet"
+   "m": "kamar mandi, toilet",
+   "ex": "卫生间在哪儿？ Wèishēngjiān zài nǎr? — Kamar mandinya di mana?"
   },
   {
    "id": "879",
    "h": "屋子",
    "p": "wūzi",
-   "m": "kamar, ruangan"
+   "m": "kamar, ruangan",
+   "ex": "屋子里太热了。 Wūzi li tài rè le. — Di dalam ruangan terlalu panas."
   },
   {
    "id": "887",
    "h": "洗衣机",
    "p": "xǐyījī",
-   "m": "mesin cuci"
+   "m": "mesin cuci",
+   "ex": "洗衣机坏了。 Xǐyījī huài le. — Mesin cucinya rusak."
   },
   {
    "id": "888",
    "h": "洗澡",
    "p": "xǐzǎo",
-   "m": "mandi"
+   "m": "mandi",
+   "ex": "我每天晚上洗澡。 Wǒ měi tiān wǎnshang xǐzǎo. — Aku mandi setiap malam."
   },
   {
    "id": "901",
    "h": "鞋",
    "p": "xié",
-   "m": "sepatu"
+   "m": "sepatu",
+   "ex": "这双鞋有点儿小。 Zhè shuāng xié yǒudiǎnr xiǎo. — Sepatu ini agak kecil."
   },
   {
    "id": "917",
    "h": "牙刷",
    "p": "yáshuā",
-   "m": "sikat gigi"
+   "m": "sikat gigi",
+   "ex": "我买了一把新牙刷。 Wǒ mǎile yì bǎ xīn yáshuā. — Aku membeli sikat gigi baru."
   },
   {
    "id": "945",
    "h": "邮箱",
    "p": "yóuxiāng",
-   "m": "kotak surat, email"
+   "m": "kotak surat, email",
+   "ex": "请把你的邮箱告诉我。 Qǐng bǎ nǐ de yóuxiāng gàosu wǒ. — Tolong beri tahu alamat emailmu."
   },
   {
    "id": "952",
    "h": "雨衣",
    "p": "yǔyī",
-   "m": "jas hujan"
+   "m": "jas hujan",
+   "ex": "下雨了，穿上雨衣吧。 Xià yǔ le, chuān shang yǔyī ba. — Hujan, pakai jas hujanmu."
   }
  ]
 }

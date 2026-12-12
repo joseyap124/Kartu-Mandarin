@@ -2,199 +2,231 @@
  "id": "hsk3-05",
  "title": "HSK 3 · Bab 5: Waktu",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "513",
    "h": "半天",
    "p": "bàntiān",
-   "m": "setengah hari, lama sekali"
+   "m": "setengah hari, lama sekali",
+   "ex": "我等了你半天了。 Wǒ děngle nǐ bàntiān le. — Aku sudah lama sekali menunggumu."
   },
   {
    "id": "542",
    "h": "不久",
    "p": "bùjiǔ",
-   "m": "tidak lama, segera"
+   "m": "tidak lama, segera",
+   "ex": "他不久就回来了。 Tā bùjiǔ jiù huílai le. — Tak lama kemudian dia kembali."
   },
   {
    "id": "561",
    "h": "迟到",
    "p": "chídào",
-   "m": "terlambat"
+   "m": "terlambat",
+   "ex": "对不起，我迟到了。 Duìbuqǐ, wǒ chídào le. — Maaf, aku terlambat."
   },
   {
    "id": "568",
    "h": "春天",
    "p": "chūntiān",
-   "m": "musim semi"
+   "m": "musim semi",
+   "ex": "春天来了，花都开了。 Chūntiān lái le, huā dōu kāi le. — Musim semi tiba, bunga-bunga mekar."
   },
   {
    "id": "601",
    "h": "冬天",
    "p": "dōngtiān",
-   "m": "musim dingin"
+   "m": "musim dingin",
+   "ex": "我不喜欢冬天。 Wǒ bù xǐhuan dōngtiān. — Aku tidak suka musim dingin."
   },
   {
    "id": "642",
    "h": "刚才",
    "p": "gāngcái",
-   "m": "tadi"
+   "m": "tadi",
+   "ex": "刚才谁给我打电话了？ Gāngcái shéi gěi wǒ dǎ diànhuà le? — Siapa yang meneleponku tadi?"
   },
   {
    "id": "649",
    "h": "工作日",
    "p": "gōngzuòrì",
-   "m": "hari kerja"
+   "m": "hari kerja",
+   "ex": "工作日地铁里人很多。 Gōngzuòrì dìtiě li rén hěn duō. — Di hari kerja MRT penuh orang."
   },
   {
    "id": "659",
    "h": "过节",
    "p": "guòjié",
-   "m": "merayakan hari raya"
+   "m": "merayakan hari raya",
+   "ex": "我们一家人一起过节。 Wǒmen yì jiā rén yìqǐ guòjié. — Kami sekeluarga merayakan hari raya bersama."
   },
   {
    "id": "660",
    "h": "过去",
    "p": "guòqù",
-   "m": "masa lalu, dahulu"
+   "m": "masa lalu, dahulu",
+   "ex": "过去的事就别想了。 Guòqù de shì jiù bié xiǎng le. — Yang sudah lalu jangan dipikirkan lagi."
   },
   {
    "id": "664",
    "h": "好久",
    "p": "hǎojiǔ",
-   "m": "lama sekali"
+   "m": "lama sekali",
+   "ex": "好久不见！ Hǎojiǔ bú jiàn! — Lama tidak bertemu!"
   },
   {
    "id": "671",
    "h": "后来",
    "p": "hòulái",
-   "m": "kemudian, belakangan"
+   "m": "kemudian, belakangan",
+   "ex": "后来他去了中国。 Hòulái tā qùle Zhōngguó. — Kemudian dia pergi ke Tiongkok."
   },
   {
    "id": "672",
    "h": "后年",
    "p": "hòunián",
-   "m": "dua tahun lagi"
+   "m": "dua tahun lagi",
+   "ex": "我后年大学毕业。 Wǒ hòunián dàxué bìyè. — Dua tahun lagi aku lulus kuliah."
   },
   {
    "id": "673",
    "h": "后天",
    "p": "hòutiān",
-   "m": "lusa"
+   "m": "lusa",
+   "ex": "我们后天见。 Wǒmen hòutiān jiàn. — Sampai jumpa lusa."
   },
   {
    "id": "693",
    "h": "季",
    "p": "jì",
-   "m": "musim"
+   "m": "musim",
+   "ex": "这里一年有四季。 Zhèlǐ yì nián yǒu sì jì. — Di sini setahun ada empat musim."
   },
   {
    "id": "694",
    "h": "季节",
    "p": "jìjié",
-   "m": "musim"
+   "m": "musim",
+   "ex": "你最喜欢哪个季节？ Nǐ zuì xǐhuan nǎge jìjié? — Musim apa yang paling kamu suka?"
   },
   {
    "id": "696",
    "h": "假期",
    "p": "jiàqī",
-   "m": "masa liburan"
+   "m": "masa liburan",
+   "ex": "假期你打算去哪儿？ Jiàqī nǐ dǎsuàn qù nǎr? — Liburan nanti kamu berencana ke mana?"
   },
   {
    "id": "711",
    "h": "节日",
    "p": "jiérì",
-   "m": "hari raya, festival"
+   "m": "hari raya, festival",
+   "ex": "春节是中国最重要的节日。 Chūnjié shì Zhōngguó zuì zhòngyào de jiérì. — Imlek adalah hari raya terpenting di Tiongkok."
   },
   {
    "id": "719",
    "h": "久",
    "p": "jiǔ",
-   "m": "lama"
+   "m": "lama",
+   "ex": "你等了多久？ Nǐ děngle duō jiǔ? — Kamu sudah menunggu berapa lama?"
   },
   {
    "id": "735",
    "h": "刻",
    "p": "kè",
-   "m": "seperempat jam"
+   "m": "seperempat jam",
+   "ex": "现在是八点一刻。 Xiànzài shì bā diǎn yí kè. — Sekarang jam delapan lewat seperempat."
   },
   {
    "id": "795",
    "h": "平时",
    "p": "píngshí",
-   "m": "biasanya, sehari-hari"
+   "m": "biasanya, sehari-hari",
+   "ex": "你平时几点起床？ Nǐ píngshí jǐ diǎn qǐchuáng? — Biasanya kamu bangun jam berapa?"
   },
   {
    "id": "805",
    "h": "前年",
    "p": "qiánnián",
-   "m": "dua tahun lalu"
+   "m": "dua tahun lalu",
+   "ex": "我前年去过上海。 Wǒ qiánnián qùguo Shànghǎi. — Dua tahun lalu aku pernah ke Shanghai."
   },
   {
    "id": "806",
    "h": "前天",
    "p": "qiántiān",
-   "m": "kemarin lusa"
+   "m": "kemarin lusa",
+   "ex": "前天我见到他了。 Qiántiān wǒ jiàndào tā le. — Kemarin lusa aku bertemu dia."
   },
   {
    "id": "810",
    "h": "秋天",
    "p": "qiūtiān",
-   "m": "musim gugur"
+   "m": "musim gugur",
+   "ex": "北京的秋天很美。 Běijīng de qiūtiān hěn měi. — Musim gugur di Beijing sangat indah."
   },
   {
    "id": "848",
    "h": "四季",
    "p": "sìjì",
-   "m": "empat musim"
+   "m": "empat musim",
+   "ex": "这里四季都很美。 Zhèlǐ sìjì dōu hěn měi. — Di sini keempat musimnya indah."
   },
   {
    "id": "871",
    "h": "晚会",
    "p": "wǎnhuì",
-   "m": "pesta malam, acara malam"
+   "m": "pesta malam, acara malam",
+   "ex": "新年晚会八点开始。 Xīnnián wǎnhuì bā diǎn kāishǐ. — Acara malam tahun baru mulai jam delapan."
   },
   {
    "id": "889",
    "h": "夏天",
    "p": "xiàtiān",
-   "m": "musim panas"
+   "m": "musim panas",
+   "ex": "夏天很热。 Xiàtiān hěn rè. — Musim panas sangat panas."
   },
   {
    "id": "903",
    "h": "新年",
    "p": "xīnnián",
-   "m": "tahun baru"
+   "m": "tahun baru",
+   "ex": "新年快乐！ Xīnnián kuàilè! — Selamat tahun baru!"
   },
   {
    "id": "926",
    "h": "以后",
    "p": "yǐhòu",
-   "m": "setelah, nanti"
+   "m": "setelah, nanti",
+   "ex": "以后我想当医生。 Yǐhòu wǒ xiǎng dāng yīshēng. — Nanti aku ingin menjadi dokter."
   },
   {
    "id": "927",
    "h": "以前",
    "p": "yǐqián",
-   "m": "sebelum, dulu"
+   "m": "sebelum, dulu",
+   "ex": "以前我住在北京。 Yǐqián wǒ zhù zài Běijīng. — Dulu aku tinggal di Beijing."
   },
   {
    "id": "986",
    "h": "周末",
    "p": "zhōumò",
-   "m": "akhir pekan"
+   "m": "akhir pekan",
+   "ex": "周末你有什么打算？ Zhōumò nǐ yǒu shénme dǎsuàn? — Akhir pekan kamu punya rencana apa?"
   },
   {
    "id": "997",
    "h": "最后",
    "p": "zuìhòu",
-   "m": "terakhir, akhirnya"
+   "m": "terakhir, akhirnya",
+   "ex": "最后一个问题很难。 Zuìhòu yí ge wèntí hěn nán. — Pertanyaan terakhir sangat sulit."
   },
   {
    "id": "998",
    "h": "最近",
    "p": "zuìjìn",
-   "m": "akhir-akhir ini"
+   "m": "akhir-akhir ini",
+   "ex": "你最近忙吗？ Nǐ zuìjìn máng ma? — Akhir-akhir ini kamu sibuk?"
   }
  ]
 }

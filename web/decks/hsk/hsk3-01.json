@@ -2,133 +2,154 @@
  "id": "hsk3-01",
  "title": "HSK 3 · Bab 1: Orang & Keluarga",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "501",
    "h": "阿姨",
    "p": "āyí",
-   "m": "bibi, tante"
+   "m": "bibi, tante",
+   "ex": "阿姨，您好！ Āyí, nín hǎo! — Halo, Tante!"
   },
   {
    "id": "503",
    "h": "爱人",
    "p": "àiren",
-   "m": "suami atau istri, pasangan"
+   "m": "suami atau istri, pasangan",
+   "ex": "这是我爱人。 Zhè shì wǒ àiren. — Ini suami/istri saya."
   },
   {
    "id": "532",
    "h": "别人",
    "p": "biérén",
-   "m": "orang lain"
+   "m": "orang lain",
+   "ex": "别人的东西不要拿。 Biérén de dōngxi búyào ná. — Jangan ambil barang orang lain."
   },
   {
    "id": "563",
    "h": "出生",
    "p": "chūshēng",
-   "m": "lahir"
+   "m": "lahir",
+   "ex": "我出生在雅加达。 Wǒ chūshēng zài Yǎjiādá. — Aku lahir di Jakarta."
   },
   {
    "id": "574",
    "h": "大人",
    "p": "dàren",
-   "m": "orang dewasa"
+   "m": "orang dewasa",
+   "ex": "这件事大人知道吗？ Zhè jiàn shì dàren zhīdào ma? — Orang dewasa tahu soal ini?"
   },
   {
    "id": "631",
    "h": "夫妻",
    "p": "fūqī",
-   "m": "suami istri"
+   "m": "suami istri",
+   "ex": "他们是一对老夫妻。 Tāmen shì yí duì lǎo fūqī. — Mereka pasangan suami istri yang sudah tua."
   },
   {
    "id": "654",
    "h": "关系",
    "p": "guānxì",
-   "m": "hubungan, relasi"
+   "m": "hubungan, relasi",
+   "ex": "我们的关系很好。 Wǒmen de guānxi hěn hǎo. — Hubungan kami baik."
   },
   {
    "id": "709",
    "h": "结婚",
    "p": "jiéhūn",
-   "m": "menikah"
+   "m": "menikah",
+   "ex": "他们去年结婚了。 Tāmen qùnián jiéhūn le. — Mereka menikah tahun lalu."
   },
   {
    "id": "714",
    "h": "姐妹",
    "p": "jiěmèi",
-   "m": "saudara perempuan"
+   "m": "saudara perempuan",
+   "ex": "她们姐妹俩长得很像。 Tāmen jiěmèi liǎ zhǎng de hěn xiàng. — Kakak beradik itu sangat mirip."
   },
   {
    "id": "737",
    "h": "客人",
    "p": "kèrén",
-   "m": "tamu"
+   "m": "tamu",
+   "ex": "今天家里来了客人。 Jīntiān jiā li láile kèrén. — Hari ini ada tamu datang ke rumah."
   },
   {
    "id": "746",
    "h": "老人",
    "p": "lǎorén",
-   "m": "orang tua, lansia"
+   "m": "orang tua, lansia",
+   "ex": "在公交车上要给老人让座。 Zài gōngjiāochē shang yào gěi lǎorén ràng zuò. — Di bus harus memberi tempat duduk kepada lansia."
   },
   {
    "id": "758",
    "h": "邻居",
    "p": "línjū",
-   "m": "tetangga"
+   "m": "tetangga",
+   "ex": "我的邻居很热情。 Wǒ de línjū hěn rèqíng. — Tetanggaku sangat ramah."
   },
   {
    "id": "773",
    "h": "名人",
    "p": "míngrén",
-   "m": "orang terkenal"
+   "m": "orang terkenal",
+   "ex": "他是一个名人。 Tā shì yí ge míngrén. — Dia orang terkenal."
   },
   {
    "id": "779",
    "h": "男人",
    "p": "nánrén",
-   "m": "laki-laki, pria"
+   "m": "laki-laki, pria",
+   "ex": "那个男人是谁？ Nàge nánrén shì shéi? — Laki-laki itu siapa?"
   },
   {
    "id": "780",
    "h": "男生",
    "p": "nánshēng",
-   "m": "siswa laki-laki"
+   "m": "siswa laki-laki",
+   "ex": "我们班男生比女生多。 Wǒmen bān nánshēng bǐ nǚshēng duō. — Di kelas kami siswa laki-laki lebih banyak daripada siswi."
   },
   {
    "id": "787",
    "h": "女人",
    "p": "nǚrén",
-   "m": "perempuan, wanita"
+   "m": "perempuan, wanita",
+   "ex": "那个女人是我的老师。 Nàge nǚrén shì wǒ de lǎoshī. — Perempuan itu guruku."
   },
   {
    "id": "788",
    "h": "女生",
    "p": "nǚshēng",
-   "m": "siswi"
+   "m": "siswi",
+   "ex": "女生们在跳舞。 Nǚshēngmen zài tiàowǔ. — Para siswi sedang menari."
   },
   {
    "id": "841",
    "h": "叔叔",
    "p": "shūshu",
-   "m": "paman (adik ayah), om"
+   "m": "paman (adik ayah), om",
+   "ex": "叔叔给了我一个礼物。 Shūshu gěile wǒ yí ge lǐwù. — Paman memberiku sebuah hadiah."
   },
   {
    "id": "859",
    "h": "同事",
    "p": "tóngshì",
-   "m": "rekan kerja"
+   "m": "rekan kerja",
+   "ex": "我和同事一起吃午饭。 Wǒ hé tóngshì yìqǐ chī wǔfàn. — Aku makan siang bersama rekan kerja."
   },
   {
    "id": "971",
    "h": "照顾",
    "p": "zhàogù",
-   "m": "merawat, menjaga"
+   "m": "merawat, menjaga",
+   "ex": "谢谢你照顾我的孩子。 Xièxie nǐ zhàogù wǒ de háizi. — Terima kasih sudah menjaga anakku."
   },
   {
    "id": "999",
    "h": "做客",
    "p": "zuòkè",
-   "m": "bertamu"
+   "m": "bertamu",
+   "ex": "欢迎你来我家做客。 Huānyíng nǐ lái wǒ jiā zuòkè. — Silakan bertamu ke rumahku."
   }
  ]
 }

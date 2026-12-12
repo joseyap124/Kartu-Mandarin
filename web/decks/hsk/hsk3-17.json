@@ -2,295 +2,343 @@
  "id": "hsk3-17",
  "title": "HSK 3 · Bab 17: Kata Kerja & Tindakan",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "507",
    "h": "搬",
    "p": "bān",
-   "m": "memindahkan, mengangkut"
+   "m": "memindahkan, mengangkut",
+   "ex": "你能帮我搬一下桌子吗？ Nǐ néng bāng wǒ bān yíxià zhuōzi ma? — Bisa bantu aku memindahkan meja?"
   },
   {
    "id": "514",
    "h": "帮助",
    "p": "bāngzhù",
-   "m": "membantu, menolong; bantuan"
+   "m": "membantu, menolong; bantuan",
+   "ex": "谢谢你的帮助。 Xièxie nǐ de bāngzhù. — Terima kasih atas bantuanmu."
   },
   {
    "id": "539",
    "h": "不见",
    "p": "bújiàn",
-   "m": "hilang, tidak bertemu"
+   "m": "hilang, tidak bertemu",
+   "ex": "我的钥匙不见了。 Wǒ de yàoshi bújiàn le. — Kunciku hilang."
   },
   {
    "id": "546",
    "h": "参加",
    "p": "cānjiā",
-   "m": "ikut serta, mengikuti"
+   "m": "ikut serta, mengikuti",
+   "ex": "你参加明天的比赛吗？ Nǐ cānjiā míngtiān de bǐsài ma? — Kamu ikut pertandingan besok?"
   },
   {
    "id": "550",
    "h": "查",
    "p": "chá",
-   "m": "memeriksa, mencari (informasi)"
+   "m": "memeriksa, mencari (informasi)",
+   "ex": "我在网上查一下。 Wǒ zài wǎngshang chá yíxià. — Aku cari dulu di internet."
   },
   {
    "id": "578",
    "h": "带",
    "p": "dài",
-   "m": "membawa"
+   "m": "membawa",
+   "ex": "别忘了带护照。 Bié wàngle dài hùzhào. — Jangan lupa bawa paspor."
   },
   {
    "id": "583",
    "h": "得",
    "p": "dé",
-   "m": "mendapat, memperoleh"
+   "m": "mendapat, memperoleh",
+   "ex": "他这次考试得了第一名。 Tā zhè cì kǎoshì déle dì yī míng. — Dia mendapat juara satu di ujian kali ini."
   },
   {
    "id": "584",
    "h": "得到",
    "p": "dédào",
-   "m": "mendapat, memperoleh"
+   "m": "mendapat, memperoleh",
+   "ex": "我得到了一个好机会。 Wǒ dédàole yí ge hǎo jīhuì. — Aku mendapat kesempatan bagus."
   },
   {
    "id": "596",
    "h": "丢",
    "p": "diū",
-   "m": "hilang, kehilangan; membuang"
+   "m": "hilang, kehilangan; membuang",
+   "ex": "我的钱包丢了。 Wǒ de qiánbāo diū le. — Dompetku hilang."
   },
   {
    "id": "614",
    "h": "发",
    "p": "fā",
-   "m": "mengirim; mengeluarkan"
+   "m": "mengirim; mengeluarkan",
+   "ex": "我给你发了一封邮件。 Wǒ gěi nǐ fāle yì fēng yóujiàn. — Aku mengirimimu sebuah email."
   },
   {
    "id": "616",
    "h": "发生",
    "p": "fāshēng",
-   "m": "terjadi"
+   "m": "terjadi",
+   "ex": "这里发生了什么事？ Zhèlǐ fāshēngle shénme shì? — Apa yang terjadi di sini?"
   },
   {
    "id": "618",
    "h": "发展",
    "p": "fāzhǎn",
-   "m": "berkembang; perkembangan"
+   "m": "berkembang; perkembangan",
+   "ex": "这个城市发展得很快。 Zhège chéngshì fāzhǎn de hěn kuài. — Kota ini berkembang dengan cepat."
   },
   {
    "id": "624",
    "h": "放",
    "p": "fàng",
-   "m": "menaruh, meletakkan; melepaskan"
+   "m": "menaruh, meletakkan; melepaskan",
+   "ex": "把书放在桌子上吧。 Bǎ shū fàng zài zhuōzi shang ba. — Taruh bukunya di atas meja."
   },
   {
    "id": "628",
    "h": "分开",
    "p": "fēnkāi",
-   "m": "berpisah, memisahkan"
+   "m": "berpisah, memisahkan",
+   "ex": "我们分开走吧。 Wǒmen fēnkāi zǒu ba. — Kita jalan terpisah saja."
   },
   {
    "id": "638",
    "h": "感到",
    "p": "gǎndào",
-   "m": "merasa"
+   "m": "merasa",
+   "ex": "我感到很累。 Wǒ gǎndào hěn lèi. — Aku merasa sangat lelah."
   },
   {
    "id": "640",
    "h": "干",
    "p": "gàn",
-   "m": "melakukan, mengerjakan"
+   "m": "melakukan, mengerjakan",
+   "ex": "你在干什么？ Nǐ zài gàn shénme? — Kamu sedang apa?"
   },
   {
    "id": "652",
    "h": "关",
    "p": "guān",
-   "m": "menutup, mematikan"
+   "m": "menutup, mematikan",
+   "ex": "出门的时候别忘了关灯。 Chūmén de shíhou bié wàngle guān dēng. — Waktu keluar jangan lupa matikan lampu."
   },
   {
    "id": "678",
    "h": "还",
    "p": "huán",
-   "m": "mengembalikan"
+   "m": "mengembalikan",
+   "ex": "我明天还你书。 Wǒ míngtiān huán nǐ shū. — Besok kukembalikan bukumu."
   },
   {
    "id": "680",
    "h": "换",
    "p": "huàn",
-   "m": "menukar, mengganti"
+   "m": "menukar, mengganti",
+   "ex": "我想换一件衣服。 Wǒ xiǎng huàn yí jiàn yīfu. — Aku mau ganti baju."
   },
   {
    "id": "697",
    "h": "坚持",
    "p": "jiānchí",
-   "m": "bertahan, tetap melakukan"
+   "m": "bertahan, tetap melakukan",
+   "ex": "学习要坚持。 Xuéxí yào jiānchí. — Belajar harus tekun."
   },
   {
    "id": "698",
    "h": "检查",
    "p": "jiǎnchá",
-   "m": "memeriksa; pemeriksaan"
+   "m": "memeriksa; pemeriksaan",
+   "ex": "医生给我检查了身体。 Yīshēng gěi wǒ jiǎnchále shēntǐ. — Dokter memeriksa badanku."
   },
   {
    "id": "702",
    "h": "见面",
    "p": "jiànmiàn",
-   "m": "bertemu, berjumpa"
+   "m": "bertemu, berjumpa",
+   "ex": "我们明天在哪儿见面？ Wǒmen míngtiān zài nǎr jiànmiàn? — Besok kita bertemu di mana?"
   },
   {
    "id": "712",
    "h": "结束",
    "p": "jiéshù",
-   "m": "selesai, berakhir"
+   "m": "selesai, berakhir",
+   "ex": "会议结束了。 Huìyì jiéshù le. — Rapatnya sudah selesai."
   },
   {
    "id": "715",
    "h": "借",
    "p": "jiè",
-   "m": "meminjam, meminjamkan"
+   "m": "meminjam, meminjamkan",
+   "ex": "我可以借你的词典吗？ Wǒ kěyǐ jiè nǐ de cídiǎn ma? — Boleh aku pinjam kamusmu?"
   },
   {
    "id": "717",
    "h": "经过",
    "p": "jīngguò",
-   "m": "melewati; proses"
+   "m": "melewati; proses",
+   "ex": "我每天上班经过这个公园。 Wǒ měi tiān shàngbān jīngguò zhège gōngyuán. — Setiap hari aku melewati taman ini waktu berangkat kerja."
   },
   {
    "id": "740",
    "h": "哭",
    "p": "kū",
-   "m": "menangis"
+   "m": "menangis",
+   "ex": "孩子为什么在哭？ Háizi wèi shénme zài kū? — Kenapa anak itu menangis?"
   },
   {
    "id": "747",
    "h": "离开",
    "p": "líkāi",
-   "m": "meninggalkan, pergi dari"
+   "m": "meninggalkan, pergi dari",
+   "ex": "他昨天离开了北京。 Tā zuótiān líkāile Běijīng. — Dia meninggalkan Beijing kemarin."
   },
   {
    "id": "751",
    "h": "练",
    "p": "liàn",
-   "m": "berlatih"
+   "m": "berlatih",
+   "ex": "他每天练两个小时钢琴。 Tā měi tiān liàn liǎng ge xiǎoshí gāngqín. — Dia berlatih piano dua jam setiap hari."
   },
   {
    "id": "752",
    "h": "练习",
    "p": "liànxí",
-   "m": "berlatih; latihan"
+   "m": "berlatih; latihan",
+   "ex": "我们要多练习说汉语。 Wǒmen yào duō liànxí shuō Hànyǔ. — Kita harus banyak berlatih bicara bahasa Mandarin."
   },
   {
    "id": "789",
    "h": "爬",
    "p": "pá",
-   "m": "memanjat, merangkak"
+   "m": "memanjat, merangkak",
+   "ex": "我们周末去爬山吧。 Wǒmen zhōumò qù pá shān ba. — Akhir pekan ayo kita naik gunung."
   },
   {
    "id": "801",
    "h": "起",
    "p": "qǐ",
-   "m": "bangun, bangkit"
+   "m": "bangun, bangkit",
+   "ex": "我每天六点起。 Wǒ měi tiān liù diǎn qǐ. — Aku bangun jam enam setiap hari."
   },
   {
    "id": "833",
    "h": "试",
    "p": "shì",
-   "m": "mencoba"
+   "m": "mencoba",
+   "ex": "我可以试一下这件衣服吗？ Wǒ kěyǐ shì yíxià zhè jiàn yīfu ma? — Boleh aku coba baju ini?"
   },
   {
    "id": "836",
    "h": "收",
    "p": "shōu",
-   "m": "menerima, mengumpulkan"
+   "m": "menerima, mengumpulkan",
+   "ex": "老师在收作业。 Lǎoshī zài shōu zuòyè. — Guru sedang mengumpulkan PR."
   },
   {
    "id": "837",
    "h": "收到",
    "p": "shōudào",
-   "m": "menerima"
+   "m": "menerima",
+   "ex": "你收到我的邮件了吗？ Nǐ shōudào wǒ de yóujiàn le ma? — Kamu sudah menerima emailku?"
   },
   {
    "id": "838",
    "h": "受",
    "p": "shòu",
-   "m": "menerima, mengalami"
+   "m": "menerima, mengalami",
+   "ex": "他受了一点儿伤。 Tā shòule yìdiǎnr shāng. — Dia sedikit terluka."
   },
   {
    "id": "840",
    "h": "受到",
    "p": "shòudào",
-   "m": "menerima, mendapat (pengaruh, perlakuan)"
+   "m": "menerima, mendapat (pengaruh, perlakuan)",
+   "ex": "他受到了老师的表扬。 Tā shòudàole lǎoshī de biǎoyáng. — Dia mendapat pujian dari guru."
   },
   {
    "id": "844",
    "h": "刷",
    "p": "shuā",
-   "m": "menyikat; menggesek (kartu)"
+   "m": "menyikat; menggesek (kartu)",
+   "ex": "睡觉前要刷牙。 Shuìjiào qián yào shuā yá. — Sebelum tidur harus sikat gigi."
   },
   {
    "id": "852",
    "h": "提高",
    "p": "tígāo",
-   "m": "meningkatkan"
+   "m": "meningkatkan",
+   "ex": "我想提高我的汉语水平。 Wǒ xiǎng tígāo wǒ de Hànyǔ shuǐpíng. — Aku ingin meningkatkan kemampuan bahasa Mandarinku."
   },
   {
    "id": "856",
    "h": "跳",
    "p": "tiào",
-   "m": "melompat"
+   "m": "melompat",
+   "ex": "他跳得很高。 Tā tiào de hěn gāo. — Dia melompat tinggi."
   },
   {
    "id": "868",
    "h": "完成",
    "p": "wánchéng",
-   "m": "menyelesaikan"
+   "m": "menyelesaikan",
+   "ex": "我已经完成作业了。 Wǒ yǐjīng wánchéng zuòyè le. — Aku sudah menyelesaikan PR."
   },
   {
    "id": "885",
    "h": "习惯",
    "p": "xíguàn",
-   "m": "terbiasa; kebiasaan"
+   "m": "terbiasa; kebiasaan",
+   "ex": "我已经习惯了这里的天气。 Wǒ yǐjīng xíguànle zhèlǐ de tiānqì. — Aku sudah terbiasa dengan cuaca di sini."
   },
   {
    "id": "920",
    "h": "要求",
    "p": "yāoqiú",
-   "m": "meminta, menuntut; tuntutan, syarat"
+   "m": "meminta, menuntut; tuntutan, syarat",
+   "ex": "老师要求我们每天写日记。 Lǎoshī yāoqiú wǒmen měi tiān xiě rìjì. — Guru meminta kami menulis buku harian setiap hari."
   },
   {
    "id": "940",
    "h": "影响",
    "p": "yǐngxiǎng",
-   "m": "memengaruhi; pengaruh"
+   "m": "memengaruhi; pengaruh",
+   "ex": "天气会影响我的心情。 Tiānqì huì yǐngxiǎng wǒ de xīnqíng. — Cuaca bisa memengaruhi suasana hatiku."
   },
   {
    "id": "941",
    "h": "用",
    "p": "yòng",
-   "m": "memakai, menggunakan"
+   "m": "memakai, menggunakan",
+   "ex": "我可以用你的电脑吗？ Wǒ kěyǐ yòng nǐ de diànnǎo ma? — Boleh aku pakai komputermu?"
   },
   {
    "id": "953",
    "h": "遇到",
    "p": "yùdào",
-   "m": "menjumpai, mengalami"
+   "m": "menjumpai, mengalami",
+   "ex": "学习中遇到问题可以问老师。 Xuéxí zhōng yùdào wèntí kěyǐ wèn lǎoshī. — Kalau menemui masalah dalam belajar, boleh tanya guru."
   },
   {
    "id": "954",
    "h": "遇见",
    "p": "yùjiàn",
-   "m": "bertemu (tak sengaja)"
+   "m": "bertemu (tak sengaja)",
+   "ex": "我在超市遇见了老同学。 Wǒ zài chāoshì yùjiànle lǎo tóngxué. — Aku bertemu teman sekolah lama di supermarket."
   },
   {
    "id": "966",
    "h": "站",
    "p": "zhàn",
-   "m": "berdiri"
+   "m": "berdiri",
+   "ex": "别站着，请坐吧。 Bié zhànzhe, qǐng zuò ba. — Jangan berdiri saja, silakan duduk."
   },
   {
    "id": "968",
    "h": "长",
    "p": "zhǎng",
-   "m": "tumbuh; (akhiran: kepala, ketua)"
+   "m": "tumbuh; (akhiran: kepala, ketua)",
+   "ex": "孩子长得真快。 Háizi zhǎng de zhēn kuài. — Anak-anak cepat sekali besar."
   }
  ]
 }

@@ -2,211 +2,245 @@
  "id": "hsk3-19",
  "title": "HSK 3 · Bab 19: Kata Tugas (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "519",
    "h": "被",
    "p": "bèi",
-   "m": "oleh (bentuk pasif)"
+   "m": "oleh (bentuk pasif)",
+   "ex": "我的手机被弟弟拿走了。 Wǒ de shǒujī bèi dìdi ná zǒu le. — HP-ku diambil adikku."
   },
   {
    "id": "523",
    "h": "比如",
    "p": "bǐrú",
-   "m": "misalnya"
+   "m": "misalnya",
+   "ex": "我喜欢水果，比如苹果和香蕉。 Wǒ xǐhuan shuǐguǒ, bǐrú píngguǒ hé xiāngjiāo. — Aku suka buah, misalnya apel dan pisang."
   },
   {
    "id": "525",
    "h": "必须",
    "p": "bìxū",
-   "m": "harus"
+   "m": "harus",
+   "ex": "你必须早点儿睡觉。 Nǐ bìxū zǎo diǎnr shuìjiào. — Kamu harus tidur lebih awal."
   },
   {
    "id": "531",
    "h": "别的",
    "p": "biéde",
-   "m": "yang lain"
+   "m": "yang lain",
+   "ex": "你还要别的吗？ Nǐ hái yào biéde ma? — Kamu mau yang lain lagi?"
   },
   {
    "id": "538",
    "h": "不但",
    "p": "búdàn",
-   "m": "bukan hanya, tidak hanya"
+   "m": "bukan hanya, tidak hanya",
+   "ex": "她不但会说汉语，而且会写汉字。 Tā búdàn huì shuō Hànyǔ, érqiě huì xiě Hànzì. — Dia tidak hanya bisa bicara Mandarin, tapi juga bisa menulis hanzi."
   },
   {
    "id": "540",
    "h": "不用",
    "p": "búyòng",
-   "m": "tidak perlu"
+   "m": "tidak perlu",
+   "ex": "不用谢！ Búyòng xiè! — Tidak usah berterima kasih!"
   },
   {
    "id": "544",
    "h": "才",
    "p": "cái",
-   "m": "baru (saja); hanya"
+   "m": "baru (saja); hanya",
+   "ex": "我十点才起床。 Wǒ shí diǎn cái qǐchuáng. — Aku baru bangun jam sepuluh."
   },
   {
    "id": "554",
    "h": "常",
    "p": "cháng",
-   "m": "sering"
+   "m": "sering",
+   "ex": "有空常来玩儿。 Yǒu kòng cháng lái wánr. — Kalau ada waktu sering-seringlah main ke sini."
   },
   {
    "id": "557",
    "h": "常常",
    "p": "chángcháng",
-   "m": "sering"
+   "m": "sering",
+   "ex": "我常常去图书馆看书。 Wǒ chángcháng qù túshūguǎn kàn shū. — Aku sering membaca di perpustakaan."
   },
   {
    "id": "566",
    "h": "除了",
    "p": "chúle",
-   "m": "selain, kecuali"
+   "m": "selain, kecuali",
+   "ex": "除了他，大家都来了。 Chúle tā, dàjiā dōu lái le. — Selain dia, semuanya sudah datang."
   },
   {
    "id": "573",
    "h": "大概",
    "p": "dàgài",
-   "m": "kira-kira, mungkin"
+   "m": "kira-kira, mungkin",
+   "ex": "他大概八点到。 Tā dàgài bā diǎn dào. — Dia kira-kira tiba jam delapan."
   },
   {
    "id": "581",
    "h": "当然",
    "p": "dāngrán",
-   "m": "tentu saja"
+   "m": "tentu saja",
+   "ex": "当然可以！ Dāngrán kěyǐ! — Tentu saja boleh!"
   },
   {
    "id": "582",
    "h": "到处",
    "p": "dàochù",
-   "m": "di mana-mana"
+   "m": "di mana-mana",
+   "ex": "春节的时候到处都很热闹。 Chūnjié de shíhou dàochù dōu hěn rènao. — Waktu Imlek di mana-mana ramai."
   },
   {
    "id": "586",
    "h": "的话",
    "p": "dehuà",
-   "m": "kalau, jika (di akhir anak kalimat)"
+   "m": "kalau, jika (di akhir anak kalimat)",
+   "ex": "明天下雨的话，我们就不去了。 Míngtiān xià yǔ dehuà, wǒmen jiù bú qù le. — Kalau besok hujan, kita tidak jadi pergi."
   },
   {
    "id": "587",
    "h": "得",
    "p": "děi",
-   "m": "harus, perlu"
+   "m": "harus, perlu",
+   "ex": "我得走了。 Wǒ děi zǒu le. — Aku harus pergi."
   },
   {
    "id": "611",
    "h": "而且",
    "p": "érqiě",
-   "m": "lagi pula, dan juga"
+   "m": "lagi pula, dan juga",
+   "ex": "这家饭馆很便宜，而且很好吃。 Zhè jiā fànguǎn hěn piányi, érqiě hěn hǎochī. — Rumah makan ini murah, lagi pula enak."
   },
   {
    "id": "635",
    "h": "该",
    "p": "gāi",
-   "m": "seharusnya, wajib"
+   "m": "seharusnya, wajib",
+   "ex": "十点了，该睡觉了。 Shí diǎn le, gāi shuìjiào le. — Sudah jam sepuluh, waktunya tidur."
   },
   {
    "id": "641",
    "h": "刚",
    "p": "gāng",
-   "m": "baru saja"
+   "m": "baru saja",
+   "ex": "我刚到家。 Wǒ gāng dào jiā. — Aku baru sampai rumah."
   },
   {
    "id": "643",
    "h": "刚刚",
    "p": "gānggāng",
-   "m": "baru saja"
+   "m": "baru saja",
+   "ex": "电影刚刚开始。 Diànyǐng gānggāng kāishǐ. — Filmnya baru saja mulai."
   },
   {
    "id": "645",
    "h": "根据",
    "p": "gēnjù",
-   "m": "berdasarkan; dasar"
+   "m": "berdasarkan; dasar",
+   "ex": "根据天气预报，明天有雨。 Gēnjù tiānqì yùbào, míngtiān yǒu yǔ. — Menurut prakiraan cuaca, besok hujan."
   },
   {
    "id": "646",
    "h": "更",
    "p": "gèng",
-   "m": "lebih"
+   "m": "lebih",
+   "ex": "今天比昨天更热。 Jīntiān bǐ zuótiān gèng rè. — Hari ini lebih panas daripada kemarin."
   },
   {
    "id": "656",
    "h": "关于",
    "p": "guānyú",
-   "m": "tentang, mengenai"
+   "m": "tentang, mengenai",
+   "ex": "这是一本关于中国的书。 Zhè shì yì běn guānyú Zhōngguó de shū. — Ini buku tentang Tiongkok."
   },
   {
    "id": "665",
    "h": "好像",
    "p": "hǎoxiàng",
-   "m": "sepertinya, seolah-olah"
+   "m": "sepertinya, seolah-olah",
+   "ex": "他好像生病了。 Tā hǎoxiàng shēngbìng le. — Sepertinya dia sakit."
   },
   {
    "id": "685",
    "h": "或",
    "p": "huò",
-   "m": "atau"
+   "m": "atau",
+   "ex": "周六或周日都可以。 Zhōuliù huò zhōurì dōu kěyǐ. — Sabtu atau Minggu dua-duanya bisa."
   },
   {
    "id": "686",
    "h": "或者",
    "p": "huòzhě",
-   "m": "atau"
+   "m": "atau",
+   "ex": "你可以坐地铁或者打车。 Nǐ kěyǐ zuò dìtiě huòzhě dǎchē. — Kamu bisa naik MRT atau taksi."
   },
   {
    "id": "688",
    "h": "几乎",
    "p": "jīhū",
-   "m": "hampir"
+   "m": "hampir",
+   "ex": "我几乎每天都喝咖啡。 Wǒ jīhū měi tiān dōu hē kāfēi. — Hampir setiap hari aku minum kopi."
   },
   {
    "id": "690",
    "h": "极",
    "p": "jí",
-   "m": "sangat, amat"
+   "m": "sangat, amat",
+   "ex": "今天天气好极了。 Jīntiān tiānqì hǎo jí le. — Cuaca hari ini bagus sekali."
   },
   {
    "id": "730",
    "h": "看来",
    "p": "kànlái",
-   "m": "tampaknya, kelihatannya"
+   "m": "tampaknya, kelihatannya",
+   "ex": "看来他今天不会来了。 Kànlái tā jīntiān bú huì lái le. — Kelihatannya dia tidak akan datang hari ini."
   },
   {
    "id": "731",
    "h": "可",
    "p": "kě",
-   "m": "tetapi"
+   "m": "tetapi",
+   "ex": "我想去，可没有时间。 Wǒ xiǎng qù, kě méiyǒu shíjiān. — Aku ingin pergi, tapi tidak ada waktu."
   },
   {
    "id": "734",
    "h": "可是",
    "p": "kěshì",
-   "m": "tetapi, namun"
+   "m": "tetapi, namun",
+   "ex": "这件衣服很漂亮，可是太贵了。 Zhè jiàn yīfu hěn piàoliang, kěshì tài guì le. — Baju ini cantik, tapi terlalu mahal."
   },
   {
    "id": "766",
    "h": "马上",
    "p": "mǎshàng",
-   "m": "segera"
+   "m": "segera",
+   "ex": "我马上回来。 Wǒ mǎshàng huílai. — Aku segera kembali."
   },
   {
    "id": "799",
    "h": "其实",
    "p": "qíshí",
-   "m": "sebenarnya"
+   "m": "sebenarnya",
+   "ex": "其实我不喜欢吃辣的。 Qíshí wǒ bù xǐhuan chī là de. — Sebenarnya aku tidak suka makanan pedas."
   },
   {
    "id": "800",
    "h": "其他",
    "p": "qítā",
-   "m": "yang lain, lainnya"
+   "m": "yang lain, lainnya",
+   "ex": "其他人都走了。 Qítā rén dōu zǒu le. — Orang lainnya sudah pergi semua."
   },
   {
    "id": "813",
    "h": "然后",
    "p": "ránhòu",
-   "m": "kemudian, lalu"
+   "m": "kemudian, lalu",
+   "ex": "我先吃饭，然后去学校。 Wǒ xiān chī fàn, ránhòu qù xuéxiào. — Aku makan dulu, lalu ke sekolah."
   }
  ]
 }

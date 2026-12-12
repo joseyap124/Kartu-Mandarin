@@ -2,103 +2,119 @@
  "id": "hsk3-02",
  "title": "HSK 3 · Bab 2: Tubuh & Kesehatan",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "502",
    "h": "矮",
    "p": "ǎi",
-   "m": "pendek (tubuh), rendah"
+   "m": "pendek (tubuh), rendah",
+   "ex": "他比他哥哥矮一点儿。 Tā bǐ tā gēge ǎi yìdiǎnr. — Dia sedikit lebih pendek daripada kakaknya."
   },
   {
    "id": "537",
    "h": "病人",
    "p": "bìngrén",
-   "m": "pasien, orang sakit"
+   "m": "pasien, orang sakit",
+   "ex": "医生正在看病人。 Yīshēng zhèngzài kàn bìngrén. — Dokter sedang memeriksa pasien."
   },
   {
    "id": "564",
    "h": "出院",
    "p": "chūyuàn",
-   "m": "keluar dari rumah sakit"
+   "m": "keluar dari rumah sakit",
+   "ex": "奶奶明天出院。 Nǎinai míngtiān chūyuàn. — Nenek keluar dari rumah sakit besok."
   },
   {
    "id": "608",
    "h": "锻炼",
    "p": "duànliàn",
-   "m": "berlatih (fisik), berolahraga"
+   "m": "berlatih (fisik), berolahraga",
+   "ex": "我每天早上锻炼身体。 Wǒ měi tiān zǎoshang duànliàn shēntǐ. — Setiap pagi aku berolahraga."
   },
   {
    "id": "612",
    "h": "耳朵",
    "p": "ěrduo",
-   "m": "telinga"
+   "m": "telinga",
+   "ex": "我的耳朵有点儿疼。 Wǒ de ěrduo yǒudiǎnr téng. — Telingaku agak sakit."
   },
   {
    "id": "615",
    "h": "发烧",
    "p": "fāshāo",
-   "m": "demam"
+   "m": "demam",
+   "ex": "孩子发烧了。 Háizi fāshāo le. — Anaknya demam."
   },
   {
    "id": "639",
    "h": "感冒",
    "p": "gǎnmào",
-   "m": "pilek, flu; masuk angin"
+   "m": "pilek, flu; masuk angin",
+   "ex": "我感冒了，有点儿发烧。 Wǒ gǎnmào le, yǒudiǎnr fāshāo. — Aku flu, agak demam."
   },
   {
    "id": "701",
    "h": "健康",
    "p": "jiànkāng",
-   "m": "sehat"
+   "m": "sehat",
+   "ex": "祝你身体健康！ Zhù nǐ shēntǐ jiànkāng! — Semoga kamu sehat selalu!"
   },
   {
    "id": "705",
    "h": "脚",
    "p": "jiǎo",
-   "m": "kaki"
+   "m": "kaki",
+   "ex": "我的脚很疼。 Wǒ de jiǎo hěn téng. — Kakiku sakit sekali."
   },
   {
    "id": "750",
    "h": "脸",
    "p": "liǎn",
-   "m": "wajah, muka"
+   "m": "wajah, muka",
+   "ex": "快去洗脸吧。 Kuài qù xǐ liǎn ba. — Cepat cuci muka."
   },
   {
    "id": "827",
    "h": "身高",
    "p": "shēngāo",
-   "m": "tinggi badan"
+   "m": "tinggi badan",
+   "ex": "你的身高是多少？ Nǐ de shēngāo shì duōshao? — Tinggi badanmu berapa?"
   },
   {
    "id": "861",
    "h": "头发",
    "p": "tóufa",
-   "m": "rambut"
+   "m": "rambut",
+   "ex": "她的头发很长。 Tā de tóufa hěn cháng. — Rambutnya panjang."
   },
   {
    "id": "864",
    "h": "腿",
    "p": "tuǐ",
-   "m": "kaki (tungkai)"
+   "m": "kaki (tungkai)",
+   "ex": "我走了一天，腿很累。 Wǒ zǒule yì tiān, tuǐ hěn lèi. — Seharian jalan, kakiku pegal."
   },
   {
    "id": "916",
    "h": "牙",
    "p": "yá",
-   "m": "gigi"
+   "m": "gigi",
+   "ex": "我牙疼。 Wǒ yá téng. — Gigiku sakit."
   },
   {
    "id": "989",
    "h": "住院",
    "p": "zhùyuàn",
-   "m": "dirawat di rumah sakit"
+   "m": "dirawat di rumah sakit",
+   "ex": "他生病住院了。 Tā shēngbìng zhùyuàn le. — Dia sakit dan dirawat di rumah sakit."
   },
   {
    "id": "995",
    "h": "嘴",
    "p": "zuǐ",
-   "m": "mulut"
+   "m": "mulut",
+   "ex": "请张开嘴，说“啊”。 Qǐng zhāngkāi zuǐ, shuō “a”. — Buka mulutnya, katakan \"a\"."
   }
  ]
 }

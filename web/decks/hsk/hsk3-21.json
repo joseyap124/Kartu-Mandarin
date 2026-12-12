@@ -2,61 +2,70 @@
  "id": "hsk3-21",
  "title": "HSK 3 · Bab 21: Kosakata Lain-lain",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "543",
    "h": "不行",
    "p": "bùxíng",
-   "m": "tidak boleh, tidak bisa; payah"
+   "m": "tidak boleh, tidak bisa; payah",
+   "ex": "这样做不行。 Zhèyàng zuò bùxíng. — Melakukannya begini tidak boleh."
   },
   {
    "id": "677",
    "h": "欢迎",
    "p": "huānyíng",
-   "m": "menyambut, selamat datang"
+   "m": "menyambut, selamat datang",
+   "ex": "欢迎你来我家！ Huānyíng nǐ lái wǒ jiā! — Selamat datang di rumahku!"
   },
   {
    "id": "689",
    "h": "机会",
    "p": "jīhuì",
-   "m": "kesempatan"
+   "m": "kesempatan",
+   "ex": "这是一个很好的机会。 Zhè shì yí ge hěn hǎo de jīhuì. — Ini kesempatan yang sangat bagus."
   },
   {
    "id": "772",
    "h": "名单",
    "p": "míngdān",
-   "m": "daftar nama"
+   "m": "daftar nama",
+   "ex": "名单上有你的名字。 Míngdān shang yǒu nǐ de míngzi. — Ada namamu di daftar."
   },
   {
    "id": "831",
    "h": "声音",
    "p": "shēngyīn",
-   "m": "suara, bunyi"
+   "m": "suara, bunyi",
+   "ex": "她的声音很好听。 Tā de shēngyīn hěn hǎotīng. — Suaranya merdu."
   },
   {
    "id": "846",
    "h": "水平",
    "p": "shuǐpíng",
-   "m": "tingkat, taraf, kemampuan"
+   "m": "tingkat, taraf, kemampuan",
+   "ex": "他的汉语水平很高。 Tā de Hànyǔ shuǐpíng hěn gāo. — Kemampuan bahasa Mandarinnya tinggi."
   },
   {
    "id": "878",
    "h": "文化",
    "p": "wénhuà",
-   "m": "budaya"
+   "m": "budaya",
+   "ex": "我对中国文化很感兴趣。 Wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù. — Aku sangat tertarik pada budaya Tiongkok."
   },
   {
    "id": "908",
    "h": "行",
    "p": "xíng",
-   "m": "boleh, bisa; oke"
+   "m": "boleh, bisa; oke",
+   "ex": "明天三点见，行吗？ Míngtiān sān diǎn jiàn, xíng ma? — Besok ketemu jam tiga, oke?"
   },
   {
    "id": "964",
    "h": "怎么办",
    "p": "zěnme bàn",
-   "m": "bagaimana ini, harus bagaimana"
+   "m": "bagaimana ini, harus bagaimana",
+   "ex": "钱包丢了，怎么办？ Qiánbāo diū le, zěnme bàn? — Dompetnya hilang, bagaimana ini?"
   }
  ]
 }

@@ -2,67 +2,77 @@
  "id": "hsk3-15",
  "title": "HSK 3 · Bab 15: Teknologi & Media",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "516",
    "h": "报纸",
    "p": "bàozhǐ",
-   "m": "koran"
+   "m": "koran",
+   "ex": "爷爷每天看报纸。 Yéye měi tiān kàn bàozhǐ. — Kakek membaca koran setiap hari."
   },
   {
    "id": "593",
    "h": "电",
    "p": "diàn",
-   "m": "listrik"
+   "m": "listrik",
+   "ex": "停电了。 Tíng diàn le. — Listriknya padam."
   },
   {
    "id": "613",
    "h": "耳机",
    "p": "ěrjī",
-   "m": "earphone, headphone"
+   "m": "earphone, headphone",
+   "ex": "我坐地铁的时候戴耳机听歌。 Wǒ zuò dìtiě de shíhou dài ěrjī tīng gē. — Waktu naik MRT aku pakai earphone mendengarkan lagu."
   },
   {
    "id": "653",
    "h": "关机",
    "p": "guānjī",
-   "m": "mematikan (perangkat)"
+   "m": "mematikan (perangkat)",
+   "ex": "上课的时候请关机。 Shàngkè de shíhou qǐng guānjī. — Waktu pelajaran tolong matikan HP."
   },
   {
    "id": "657",
    "h": "关注",
    "p": "guānzhù",
-   "m": "memperhatikan, mengikuti (berita, akun)"
+   "m": "memperhatikan, mengikuti (berita, akun)",
+   "ex": "很多人关注这件事。 Hěn duō rén guānzhù zhè jiàn shì. — Banyak orang memperhatikan masalah ini."
   },
   {
    "id": "710",
    "h": "节目",
    "p": "jiémù",
-   "m": "acara, program"
+   "m": "acara, program",
+   "ex": "这个电视节目很有意思。 Zhège diànshì jiémù hěn yǒu yìsi. — Acara TV ini menarik."
   },
   {
    "id": "728",
    "h": "开机",
    "p": "kāijī",
-   "m": "menyalakan (perangkat)"
+   "m": "menyalakan (perangkat)",
+   "ex": "下飞机以后再开机。 Xià fēijī yǐhòu zài kāijī. — Nyalakan HP setelah turun dari pesawat."
   },
   {
    "id": "873",
    "h": "网站",
    "p": "wǎngzhàn",
-   "m": "situs web"
+   "m": "situs web",
+   "ex": "你可以在这个网站上买票。 Nǐ kěyǐ zài zhège wǎngzhàn shang mǎi piào. — Kamu bisa beli tiket di situs ini."
   },
   {
    "id": "904",
    "h": "新闻",
    "p": "xīnwén",
-   "m": "berita"
+   "m": "berita",
+   "ex": "爸爸每天晚上看新闻。 Bàba měi tiān wǎnshang kàn xīnwén. — Ayah menonton berita setiap malam."
   },
   {
    "id": "942",
    "h": "邮件",
    "p": "yóujiàn",
-   "m": "surat, email"
+   "m": "surat, email",
+   "ex": "我每天要回很多邮件。 Wǒ měi tiān yào huí hěn duō yóujiàn. — Setiap hari aku harus membalas banyak email."
   }
  ]
 }

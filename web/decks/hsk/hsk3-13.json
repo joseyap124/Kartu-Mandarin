@@ -2,145 +2,168 @@
  "id": "hsk3-13",
  "title": "HSK 3 · Bab 13: Perasaan & Sifat",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "504",
    "h": "安静",
    "p": "ānjìng",
-   "m": "tenang, sunyi"
+   "m": "tenang, sunyi",
+   "ex": "图书馆里很安静。 Túshūguǎn li hěn ānjìng. — Di perpustakaan sangat tenang."
   },
   {
    "id": "570",
    "h": "聪明",
    "p": "cōngmíng",
-   "m": "pintar, cerdas"
+   "m": "pintar, cerdas",
+   "ex": "这个孩子很聪明。 Zhège háizi hěn cōngmíng. — Anak ini pintar."
   },
   {
    "id": "579",
    "h": "担心",
    "p": "dānxīn",
-   "m": "khawatir, cemas"
+   "m": "khawatir, cemas",
+   "ex": "妈妈很担心我。 Māma hěn dānxīn wǒ. — Ibu sangat mengkhawatirkanku."
   },
   {
    "id": "626",
    "h": "放心",
    "p": "fàngxīn",
-   "m": "tenang, tidak khawatir"
+   "m": "tenang, tidak khawatir",
+   "ex": "放心吧，我会注意的。 Fàngxīn ba, wǒ huì zhùyì de. — Tenang saja, aku akan berhati-hati."
   },
   {
    "id": "637",
    "h": "感兴趣",
    "p": "gǎn xìngqù",
-   "m": "tertarik, berminat"
+   "m": "tertarik, berminat",
+   "ex": "我对中国历史很感兴趣。 Wǒ duì Zhōngguó lìshǐ hěn gǎn xìngqù. — Aku sangat tertarik pada sejarah Tiongkok."
   },
   {
    "id": "655",
    "h": "关心",
    "p": "guānxīn",
-   "m": "peduli, memperhatikan"
+   "m": "peduli, memperhatikan",
+   "ex": "谢谢你的关心。 Xièxie nǐ de guānxīn. — Terima kasih atas perhatianmu."
   },
   {
    "id": "662",
    "h": "害怕",
    "p": "hàipà",
-   "m": "takut"
+   "m": "takut",
+   "ex": "你害怕狗吗？ Nǐ hàipà gǒu ma? — Kamu takut anjing?"
   },
   {
    "id": "691",
    "h": "急",
    "p": "jí",
-   "m": "terburu-buru, cemas; mendesak"
+   "m": "terburu-buru, cemas; mendesak",
+   "ex": "别急，慢慢说。 Bié jí, mànmàn shuō. — Jangan buru-buru, bicaralah pelan-pelan."
   },
   {
    "id": "729",
    "h": "开心",
    "p": "kāixīn",
-   "m": "senang, gembira"
+   "m": "senang, gembira",
+   "ex": "祝你玩得开心！ Zhù nǐ wán de kāixīn! — Selamat bersenang-senang!"
   },
   {
    "id": "733",
    "h": "可爱",
    "p": "kě’ài",
-   "m": "lucu, menggemaskan"
+   "m": "lucu, menggemaskan",
+   "ex": "这只小狗真可爱！ Zhè zhī xiǎo gǒu zhēn kě’ài! — Anak anjing ini lucu sekali!"
   },
   {
    "id": "767",
    "h": "满意",
    "p": "mǎnyì",
-   "m": "puas"
+   "m": "puas",
+   "ex": "你对这个房间满意吗？ Nǐ duì zhège fángjiān mǎnyì ma? — Kamu puas dengan kamar ini?"
   },
   {
    "id": "777",
    "h": "难过",
    "p": "nánguò",
-   "m": "sedih"
+   "m": "sedih",
+   "ex": "听到这个消息，她很难过。 Tīngdào zhège xiāoxi, tā hěn nánguò. — Mendengar kabar ini, dia sangat sedih."
   },
   {
    "id": "786",
    "h": "努力",
    "p": "nǔlì",
-   "m": "berusaha keras; rajin"
+   "m": "berusaha keras; rajin",
+   "ex": "他学习很努力。 Tā xuéxí hěn nǔlì. — Dia belajar dengan giat."
   },
   {
    "id": "790",
    "h": "怕",
    "p": "pà",
-   "m": "takut"
+   "m": "takut",
+   "ex": "我怕冷。 Wǒ pà lěng. — Aku tidak tahan dingin."
   },
   {
    "id": "814",
    "h": "热情",
    "p": "rèqíng",
-   "m": "ramah, antusias"
+   "m": "ramah, antusias",
+   "ex": "这里的人都很热情。 Zhèlǐ de rén dōu hěn rèqíng. — Orang-orang di sini sangat ramah."
   },
   {
    "id": "817",
    "h": "认真",
    "p": "rènzhēn",
-   "m": "serius, sungguh-sungguh"
+   "m": "serius, sungguh-sungguh",
+   "ex": "他工作很认真。 Tā gōngzuò hěn rènzhēn. — Dia bekerja dengan sungguh-sungguh."
   },
   {
    "id": "830",
    "h": "生气",
    "p": "shēngqì",
-   "m": "marah"
+   "m": "marah",
+   "ex": "别生气了。 Bié shēngqì le. — Jangan marah lagi."
   },
   {
    "id": "886",
    "h": "喜爱",
    "p": "xǐ’ài",
-   "m": "menyukai, mencintai"
+   "m": "menyukai, mencintai",
+   "ex": "这是孩子们喜爱的动画片。 Zhè shì háizimen xǐ’ài de dònghuàpiàn. — Ini film kartun yang disukai anak-anak."
   },
   {
    "id": "898",
    "h": "小心",
    "p": "xiǎoxīn",
-   "m": "hati-hati"
+   "m": "hati-hati",
+   "ex": "小心！车来了。 Xiǎoxīn! Chē lái le. — Awas! Ada mobil."
   },
   {
    "id": "902",
    "h": "心里",
    "p": "xīnlǐ",
-   "m": "dalam hati"
+   "m": "dalam hati",
+   "ex": "我心里很高兴。 Wǒ xīnli hěn gāoxìng. — Dalam hati aku sangat senang."
   },
   {
    "id": "910",
    "h": "兴趣",
    "p": "xìngqù",
-   "m": "minat"
+   "m": "minat",
+   "ex": "他对音乐很有兴趣。 Tā duì yīnyuè hěn yǒu xìngqù. — Dia sangat berminat pada musik."
   },
   {
    "id": "969",
    "h": "着急",
    "p": "zháojí",
-   "m": "cemas, gelisah"
+   "m": "cemas, gelisah",
+   "ex": "别着急，还有时间。 Bié zháojí, hái yǒu shíjiān. — Jangan cemas, masih ada waktu."
   },
   {
    "id": "988",
    "h": "注意",
    "p": "zhùyì",
-   "m": "memperhatikan, berhati-hati"
+   "m": "memperhatikan, berhati-hati",
+   "ex": "请注意安全。 Qǐng zhùyì ānquán. — Harap perhatikan keselamatan."
   }
  ]
 }

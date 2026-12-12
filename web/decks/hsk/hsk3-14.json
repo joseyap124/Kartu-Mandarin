@@ -2,115 +2,133 @@
  "id": "hsk3-14",
  "title": "HSK 3 · Bab 14: Hobi, Olahraga & Seni",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "524",
    "h": "比赛",
    "p": "bǐsài",
-   "m": "bertanding; pertandingan, lomba"
+   "m": "bertanding; pertandingan, lomba",
+   "ex": "明天有足球比赛。 Míngtiān yǒu zúqiú bǐsài. — Besok ada pertandingan sepak bola."
   },
   {
    "id": "530",
    "h": "表演",
    "p": "biǎoyǎn",
-   "m": "tampil, mempertunjukkan"
+   "m": "tampil, mempertunjukkan",
+   "ex": "学生们在表演节目。 Xuéshengmen zài biǎoyǎn jiémù. — Para murid sedang menampilkan pertunjukan."
   },
   {
    "id": "585",
    "h": "得分",
    "p": "défēn",
-   "m": "mencetak angka; skor"
+   "m": "mencetak angka; skor",
+   "ex": "这场比赛他得分最多。 Zhè chǎng bǐsài tā défēn zuì duō. — Di pertandingan ini dialah yang mencetak angka terbanyak."
   },
   {
    "id": "625",
    "h": "放假",
    "p": "fàngjià",
-   "m": "libur, liburan"
+   "m": "libur, liburan",
+   "ex": "我们下周放假。 Wǒmen xià zhōu fàngjià. — Kami libur minggu depan."
   },
   {
    "id": "650",
    "h": "故事",
    "p": "gùshi",
-   "m": "cerita, kisah"
+   "m": "cerita, kisah",
+   "ex": "奶奶给我讲了一个故事。 Nǎinai gěi wǒ jiǎngle yí ge gùshi. — Nenek menceritakan sebuah kisah kepadaku."
   },
   {
    "id": "676",
    "h": "画家",
    "p": "huàjiā",
-   "m": "pelukis"
+   "m": "pelukis",
+   "ex": "他是一位有名的画家。 Tā shì yí wèi yǒumíng de huàjiā. — Dia seorang pelukis terkenal."
   },
   {
    "id": "791",
    "h": "拍照",
    "p": "pāizhào",
-   "m": "memotret, berfoto"
+   "m": "memotret, berfoto",
+   "ex": "这里不能拍照。 Zhèlǐ bù néng pāizhào. — Di sini tidak boleh memotret."
   },
   {
    "id": "811",
    "h": "球场",
    "p": "qiúchǎng",
-   "m": "lapangan (bola)"
+   "m": "lapangan (bola)",
+   "ex": "学校有一个大球场。 Xuéxiào yǒu yí ge dà qiúchǎng. — Sekolah punya lapangan besar."
   },
   {
    "id": "872",
    "h": "网球",
    "p": "wǎngqiú",
-   "m": "tenis"
+   "m": "tenis",
+   "ex": "他每个周末打网球。 Tā měi ge zhōumò dǎ wǎngqiú. — Setiap akhir pekan dia main tenis."
   },
   {
    "id": "896",
    "h": "相机",
    "p": "xiàngjī",
-   "m": "kamera"
+   "m": "kamera",
+   "ex": "我的相机是新买的。 Wǒ de xiàngjī shì xīn mǎi de. — Kameraku baru dibeli."
   },
   {
    "id": "935",
    "h": "音乐",
    "p": "yīnyuè",
-   "m": "musik"
+   "m": "musik",
+   "ex": "我喜欢听音乐。 Wǒ xǐhuan tīng yīnyuè. — Aku suka mendengarkan musik."
   },
   {
    "id": "944",
    "h": "游戏",
    "p": "yóuxì",
-   "m": "permainan, game"
+   "m": "permainan, game",
+   "ex": "孩子们在玩游戏。 Háizimen zài wán yóuxì. — Anak-anak sedang bermain game."
   },
   {
    "id": "950",
    "h": "羽毛球",
    "p": "yǔmáoqiú",
-   "m": "bulu tangkis"
+   "m": "bulu tangkis",
+   "ex": "你会打羽毛球吗？ Nǐ huì dǎ yǔmáoqiú ma? — Kamu bisa main bulu tangkis?"
   },
   {
    "id": "960",
    "h": "运动会",
    "p": "yùndònghuì",
-   "m": "pekan olahraga"
+   "m": "pekan olahraga",
+   "ex": "学校下个月开运动会。 Xuéxiào xià ge yuè kāi yùndònghuì. — Sekolah mengadakan pekan olahraga bulan depan."
   },
   {
    "id": "961",
    "h": "运动员",
    "p": "yùndòngyuán",
-   "m": "atlet, olahragawan"
+   "m": "atlet, olahragawan",
+   "ex": "他是一名足球运动员。 Tā shì yì míng zúqiú yùndòngyuán. — Dia seorang pemain sepak bola."
   },
   {
    "id": "970",
    "h": "照",
    "p": "zhào",
-   "m": "menyinari; memotret; bercermin"
+   "m": "menyinari; memotret; bercermin",
+   "ex": "阳光照在窗户上。 Yángguāng zhào zài chuānghu shang. — Sinar matahari menyinari jendela."
   },
   {
    "id": "972",
    "h": "照片",
    "p": "zhàopiàn",
-   "m": "foto"
+   "m": "foto",
+   "ex": "这张照片拍得真好。 Zhè zhāng zhàopiàn pāi de zhēn hǎo. — Foto ini bagus sekali."
   },
   {
    "id": "973",
    "h": "照相",
    "p": "zhàoxiàng",
-   "m": "memotret, berfoto"
+   "m": "memotret, berfoto",
+   "ex": "我们在这儿照相吧。 Wǒmen zài zhèr zhàoxiàng ba. — Ayo kita berfoto di sini."
   }
  ]
 }

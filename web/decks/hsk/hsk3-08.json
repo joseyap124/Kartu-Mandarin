@@ -2,127 +2,147 @@
  "id": "hsk3-08",
  "title": "HSK 3 · Bab 8: Transportasi & Perjalanan",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "533",
    "h": "宾馆",
    "p": "bīnguǎn",
-   "m": "hotel, penginapan"
+   "m": "hotel, penginapan",
+   "ex": "我们住在火车站旁边的宾馆。 Wǒmen zhù zài huǒchēzhàn pángbiān de bīnguǎn. — Kami menginap di hotel dekat stasiun kereta."
   },
   {
    "id": "562",
    "h": "出发",
    "p": "chūfā",
-   "m": "berangkat"
+   "m": "berangkat",
+   "ex": "我们明天早上八点出发。 Wǒmen míngtiān zǎoshang bā diǎn chūfā. — Kita berangkat besok jam delapan pagi."
   },
   {
    "id": "567",
    "h": "船",
    "p": "chuán",
-   "m": "kapal, perahu"
+   "m": "kapal, perahu",
+   "ex": "我们坐船去那个岛。 Wǒmen zuò chuán qù nàge dǎo. — Kami naik kapal ke pulau itu."
   },
   {
    "id": "644",
    "h": "高铁",
    "p": "gāotiě",
-   "m": "kereta cepat"
+   "m": "kereta cepat",
+   "ex": "坐高铁去上海只要五个小时。 Zuò gāotiě qù Shànghǎi zhǐ yào wǔ ge xiǎoshí. — Naik kereta cepat ke Shanghai hanya lima jam."
   },
   {
    "id": "670",
    "h": "红绿灯",
    "p": "hóng-lǜdēng",
-   "m": "lampu lalu lintas"
+   "m": "lampu lalu lintas",
+   "ex": "过马路要看红绿灯。 Guò mǎlù yào kàn hóng-lǜdēng. — Menyeberang jalan harus melihat lampu lalu lintas."
   },
   {
    "id": "674",
    "h": "护照",
    "p": "hùzhào",
-   "m": "paspor"
+   "m": "paspor",
+   "ex": "出国一定要带护照。 Chūguó yídìng yào dài hùzhào. — Ke luar negeri wajib bawa paspor."
   },
   {
    "id": "700",
    "h": "检票",
    "p": "jiǎnpiào",
-   "m": "memeriksa tiket"
+   "m": "memeriksa tiket",
+   "ex": "上车前要检票。 Shàng chē qián yào jiǎnpiào. — Sebelum naik tiket diperiksa."
   },
   {
    "id": "707",
    "h": "街",
    "p": "jiē",
-   "m": "jalan raya"
+   "m": "jalan raya",
+   "ex": "这条街上有很多饭馆。 Zhè tiáo jiē shang yǒu hěn duō fànguǎn. — Di jalan ini banyak rumah makan."
   },
   {
    "id": "762",
    "h": "路边",
    "p": "lùbiān",
-   "m": "pinggir jalan"
+   "m": "pinggir jalan",
+   "ex": "路边有很多小吃店。 Lùbiān yǒu hěn duō xiǎochīdiàn. — Di pinggir jalan banyak kedai jajanan."
   },
   {
    "id": "763",
    "h": "路口",
    "p": "lùkǒu",
-   "m": "persimpangan jalan"
+   "m": "persimpangan jalan",
+   "ex": "在下一个路口往左走。 Zài xià yí ge lùkǒu wǎng zuǒ zǒu. — Di persimpangan berikutnya belok kiri."
   },
   {
    "id": "765",
    "h": "马路",
    "p": "mǎlù",
-   "m": "jalan raya"
+   "m": "jalan raya",
+   "ex": "过马路要小心。 Guò mǎlù yào xiǎoxīn. — Hati-hati menyeberang jalan raya."
   },
   {
    "id": "797",
    "h": "骑",
    "p": "qí",
-   "m": "naik (sepeda, kuda), mengendarai"
+   "m": "naik (sepeda, kuda), mengendarai",
+   "ex": "我骑自行车上学。 Wǒ qí zìxíngchē shàngxué. — Aku naik sepeda ke sekolah."
   },
   {
    "id": "802",
    "h": "起飞",
    "p": "qǐfēi",
-   "m": "lepas landas"
+   "m": "lepas landas",
+   "ex": "飞机马上就要起飞了。 Fēijī mǎshàng jiù yào qǐfēi le. — Pesawat sebentar lagi lepas landas."
   },
   {
    "id": "803",
    "h": "汽车",
    "p": "qìchē",
-   "m": "mobil"
+   "m": "mobil",
+   "ex": "这辆汽车是新的。 Zhè liàng qìchē shì xīn de. — Mobil ini baru."
   },
   {
    "id": "847",
    "h": "司机",
    "p": "sījī",
-   "m": "sopir"
+   "m": "sopir",
+   "ex": "司机，请在前面停一下。 Sījī, qǐng zài qiánmiàn tíng yíxià. — Pak sopir, tolong berhenti di depan."
   },
   {
    "id": "870",
    "h": "晚点",
    "p": "wǎndiǎn",
-   "m": "terlambat (jadwal kendaraan)"
+   "m": "terlambat (jadwal kendaraan)",
+   "ex": "飞机晚点了一个小时。 Fēijī wǎndiǎnle yí ge xiǎoshí. — Pesawatnya terlambat satu jam."
   },
   {
    "id": "893",
    "h": "箱子",
    "p": "xiāngzi",
-   "m": "koper, kotak"
+   "m": "koper, kotak",
+   "ex": "这个箱子太重了。 Zhège xiāngzi tài zhòng le. — Koper ini terlalu berat."
   },
   {
    "id": "909",
    "h": "行李",
    "p": "xíngli",
-   "m": "barang bawaan, bagasi"
+   "m": "barang bawaan, bagasi",
+   "ex": "你的行李太多了。 Nǐ de xíngli tài duō le. — Barang bawaanmu terlalu banyak."
   },
   {
    "id": "943",
    "h": "游客",
    "p": "yóukè",
-   "m": "wisatawan, turis"
+   "m": "wisatawan, turis",
+   "ex": "长城上有很多游客。 Chángchéng shang yǒu hěn duō yóukè. — Di Tembok Besar ada banyak turis."
   },
   {
    "id": "991",
    "h": "自行车",
    "p": "zìxíngchē",
-   "m": "sepeda"
+   "m": "sepeda",
+   "ex": "我每天骑自行车上班。 Wǒ měi tiān qí zìxíngchē shàngbān. — Aku naik sepeda ke kantor setiap hari."
   }
  ]
 }

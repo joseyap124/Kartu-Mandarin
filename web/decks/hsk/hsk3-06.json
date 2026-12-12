@@ -2,121 +2,140 @@
  "id": "hsk3-06",
  "title": "HSK 3 · Bab 6: Angka, Ukuran & Kata Satuan",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "506",
    "h": "把",
    "p": "bǎ",
-   "m": "(kata satuan untuk benda bergagang: kursi, pisau); (partikel objek di depan kata kerja)"
+   "m": "(kata satuan untuk benda bergagang: kursi, pisau); (partikel objek di depan kata kerja)",
+   "ex": "这把椅子是新买的。 Zhè bǎ yǐzi shì xīn mǎi de. — Kursi ini baru dibeli."
   },
   {
    "id": "527",
    "h": "遍",
    "p": "biàn",
-   "m": "kali (dari awal sampai akhir)"
+   "m": "kali (dari awal sampai akhir)",
+   "ex": "请再读一遍。 Qǐng zài dú yí biàn. — Tolong baca sekali lagi."
   },
   {
    "id": "549",
    "h": "层",
    "p": "céng",
-   "m": "lantai, tingkat; lapisan"
+   "m": "lantai, tingkat; lapisan",
+   "ex": "我家住在五层。 Wǒ jiā zhù zài wǔ céng. — Rumahku di lantai lima."
   },
   {
    "id": "575",
    "h": "大小",
    "p": "dàxiǎo",
-   "m": "ukuran, besar kecilnya"
+   "m": "ukuran, besar kecilnya",
+   "ex": "这双鞋大小正合适。 Zhè shuāng xié dàxiǎo zhèng héshì. — Ukuran sepatu ini pas sekali."
   },
   {
    "id": "607",
    "h": "段",
    "p": "duàn",
-   "m": "(kata satuan: bagian, potong, periode)"
+   "m": "(kata satuan: bagian, potong, periode)",
+   "ex": "这段路不太好走。 Zhè duàn lù bú tài hǎo zǒu. — Bagian jalan ini kurang enak dilewati."
   },
   {
    "id": "630",
    "h": "封",
    "p": "fēng",
-   "m": "(kata satuan untuk surat)"
+   "m": "(kata satuan untuk surat)",
+   "ex": "我收到了一封信。 Wǒ shōudàole yì fēng xìn. — Aku menerima sebuah surat."
   },
   {
    "id": "647",
    "h": "公斤",
    "p": "gōngjīn",
-   "m": "kilogram"
+   "m": "kilogram",
+   "ex": "我买了两公斤苹果。 Wǒ mǎile liǎng gōngjīn píngguǒ. — Aku membeli dua kilogram apel."
   },
   {
    "id": "663",
    "h": "好多",
    "p": "hǎoduō",
-   "m": "banyak sekali"
+   "m": "banyak sekali",
+   "ex": "公园里有好多人。 Gōngyuán li yǒu hǎoduō rén. — Di taman banyak sekali orang."
   },
   {
    "id": "666",
    "h": "号码",
    "p": "hàomǎ",
-   "m": "nomor"
+   "m": "nomor",
+   "ex": "你的手机号码是多少？ Nǐ de shǒujī hàomǎ shì duōshao? — Nomor HP-mu berapa?"
   },
   {
    "id": "695",
    "h": "加",
    "p": "jiā",
-   "m": "menambah, menjumlahkan"
+   "m": "menambah, menjumlahkan",
+   "ex": "三加五等于八。 Sān jiā wǔ děngyú bā. — Tiga tambah lima sama dengan delapan."
   },
   {
    "id": "708",
    "h": "节",
    "p": "jié",
-   "m": "(kata satuan untuk jam pelajaran); hari raya"
+   "m": "(kata satuan untuk jam pelajaran); hari raya",
+   "ex": "我今天有四节课。 Wǒ jīntiān yǒu sì jié kè. — Hari ini aku ada empat jam pelajaran."
   },
   {
    "id": "716",
    "h": "斤",
    "p": "jīn",
-   "m": "jin (setengah kilogram)"
+   "m": "jin (setengah kilogram)",
+   "ex": "苹果多少钱一斤？ Píngguǒ duōshao qián yì jīn? — Apel berapa harganya per jin?"
   },
   {
    "id": "722",
    "h": "句",
    "p": "jù",
-   "m": "(kata satuan untuk kalimat)"
+   "m": "(kata satuan untuk kalimat)",
+   "ex": "我想跟你说几句话。 Wǒ xiǎng gēn nǐ shuō jǐ jù huà. — Aku ingin bicara sedikit denganmu."
   },
   {
    "id": "754",
    "h": "辆",
    "p": "liàng",
-   "m": "(kata satuan untuk kendaraan)"
+   "m": "(kata satuan untuk kendaraan)",
+   "ex": "门口停着一辆车。 Ménkǒu tíngzhe yí liàng chē. — Di depan pintu ada sebuah mobil parkir."
   },
   {
    "id": "769",
    "h": "米",
    "p": "mǐ",
-   "m": "meter"
+   "m": "meter",
+   "ex": "他身高一米八。 Tā shēngāo yì mǐ bā. — Tingginya 1,8 meter."
   },
   {
    "id": "845",
    "h": "双",
    "p": "shuāng",
-   "m": "(kata satuan untuk pasangan: sepasang)"
+   "m": "(kata satuan untuk pasangan: sepasang)",
+   "ex": "我买了一双新鞋。 Wǒ mǎile yì shuāng xīn xié. — Aku membeli sepasang sepatu baru."
   },
   {
    "id": "921",
    "h": "页",
    "p": "yè",
-   "m": "halaman"
+   "m": "halaman",
+   "ex": "请打开书，看第十页。 Qǐng dǎkāi shū, kàn dì shí yè. — Silakan buka buku halaman sepuluh."
   },
   {
    "id": "967",
    "h": "张",
    "p": "zhāng",
-   "m": "membuka (mulut, tangan); (kata satuan untuk benda pipih: lembar)"
+   "m": "membuka (mulut, tangan); (kata satuan untuk benda pipih: lembar)",
+   "ex": "请张开嘴。 Qǐng zhāngkāi zuǐ. — Tolong buka mulutnya."
   },
   {
    "id": "984",
    "h": "种",
    "p": "zhǒng",
-   "m": "jenis, macam"
+   "m": "jenis, macam",
+   "ex": "你喜欢哪种水果？ Nǐ xǐhuan nǎ zhǒng shuǐguǒ? — Kamu suka buah jenis apa?"
   }
  ]
 }

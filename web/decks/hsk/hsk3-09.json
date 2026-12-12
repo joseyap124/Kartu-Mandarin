@@ -2,187 +2,217 @@
  "id": "hsk3-09",
  "title": "HSK 3 · Bab 9: Sekolah & Bahasa",
  "desc": "HSK 3.0 (silabus 2025), 21 bab di tingkat 3",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "508",
    "h": "班级",
    "p": "bānjí",
-   "m": "kelas (rombongan belajar)"
+   "m": "kelas (rombongan belajar)",
+   "ex": "我们班级有很多外国学生。 Wǒmen bānjí yǒu hěn duō wàiguó xuéshēng. — Kelas kami punya banyak murid asing."
   },
   {
    "id": "520",
    "h": "笔记",
    "p": "bǐjì",
-   "m": "catatan"
+   "m": "catatan",
+   "ex": "能借我看看你的笔记吗？ Néng jiè wǒ kànkan nǐ de bǐjì ma? — Boleh aku pinjam catatanmu?"
   },
   {
    "id": "522",
    "h": "笔记本",
    "p": "bǐjìběn",
-   "m": "buku catatan, laptop"
+   "m": "buku catatan, laptop",
+   "ex": "我买了一个新笔记本。 Wǒ mǎile yí ge xīn bǐjìběn. — Aku membeli buku catatan baru."
   },
   {
    "id": "559",
    "h": "成绩",
    "p": "chéngjì",
-   "m": "nilai, prestasi"
+   "m": "nilai, prestasi",
+   "ex": "他的成绩很好。 Tā de chéngjì hěn hǎo. — Nilainya bagus."
   },
   {
    "id": "565",
    "h": "初中",
    "p": "chūzhōng",
-   "m": "SMP"
+   "m": "SMP",
+   "ex": "我弟弟在上初中。 Wǒ dìdi zài shàng chūzhōng. — Adik laki-lakiku sedang SMP."
   },
   {
    "id": "569",
    "h": "词典",
    "p": "cídiǎn",
-   "m": "kamus"
+   "m": "kamus",
+   "ex": "这个词你可以查词典。 Zhège cí nǐ kěyǐ chá cídiǎn. — Kata ini bisa kamu cari di kamus."
   },
   {
    "id": "595",
    "h": "电子书",
    "p": "diànzǐshū",
-   "m": "buku elektronik, e-book"
+   "m": "buku elektronik, e-book",
+   "ex": "我现在常看电子书。 Wǒ xiànzài cháng kàn diànzǐshū. — Sekarang aku sering membaca e-book."
   },
   {
    "id": "627",
    "h": "放学",
    "p": "fàngxué",
-   "m": "pulang sekolah"
+   "m": "pulang sekolah",
+   "ex": "放学以后我去打篮球。 Fàngxué yǐhòu wǒ qù dǎ lánqiú. — Sepulang sekolah aku main basket."
   },
   {
    "id": "634",
    "h": "复习",
    "p": "fùxí",
-   "m": "mengulang pelajaran"
+   "m": "mengulang pelajaran",
+   "ex": "考试前要好好复习。 Kǎoshì qián yào hǎohǎo fùxí. — Sebelum ujian harus mengulang pelajaran dengan baik."
   },
   {
    "id": "669",
    "h": "黑板",
    "p": "hēibǎn",
-   "m": "papan tulis"
+   "m": "papan tulis",
+   "ex": "老师在黑板上写字。 Lǎoshī zài hēibǎn shang xiě zì. — Guru menulis di papan tulis."
   },
   {
    "id": "723",
    "h": "句子",
    "p": "jùzi",
-   "m": "kalimat"
+   "m": "kalimat",
+   "ex": "请用这个词造一个句子。 Qǐng yòng zhège cí zào yí ge jùzi. — Buatlah satu kalimat dengan kata ini."
   },
   {
    "id": "736",
    "h": "课本",
    "p": "kèběn",
-   "m": "buku pelajaran"
+   "m": "buku pelajaran",
+   "ex": "请大家打开课本。 Qǐng dàjiā dǎkāi kèběn. — Silakan semua buka buku pelajaran."
   },
   {
    "id": "738",
    "h": "课文",
    "p": "kèwén",
-   "m": "teks pelajaran"
+   "m": "teks pelajaran",
+   "ex": "请读一下课文。 Qǐng dú yíxià kèwén. — Tolong baca teks pelajarannya."
   },
   {
    "id": "749",
    "h": "历史",
    "p": "lìshǐ",
-   "m": "sejarah"
+   "m": "sejarah",
+   "ex": "我喜欢学习历史。 Wǒ xǐhuan xuéxí lìshǐ. — Aku suka belajar sejarah."
   },
   {
    "id": "759",
    "h": "留学",
    "p": "liúxué",
-   "m": "belajar di luar negeri"
+   "m": "belajar di luar negeri",
+   "ex": "她打算去中国留学。 Tā dǎsuàn qù Zhōngguó liúxué. — Dia berencana kuliah di Tiongkok."
   },
   {
    "id": "760",
    "h": "留学生",
    "p": "liúxuéshēng",
-   "m": "mahasiswa asing"
+   "m": "mahasiswa asing",
+   "ex": "我们学校有很多留学生。 Wǒmen xuéxiào yǒu hěn duō liúxuéshēng. — Sekolah kami punya banyak mahasiswa asing."
   },
   {
    "id": "781",
    "h": "难题",
    "p": "nántí",
-   "m": "soal sulit, masalah pelik"
+   "m": "soal sulit, masalah pelik",
+   "ex": "这是一道难题。 Zhè shì yí dào nántí. — Ini soal yang sulit."
   },
   {
    "id": "783",
    "h": "年级",
    "p": "niánjí",
-   "m": "tingkat kelas"
+   "m": "tingkat kelas",
+   "ex": "你上几年级？ Nǐ shàng jǐ niánjí? — Kamu kelas berapa?"
   },
   {
    "id": "804",
    "h": "铅笔",
    "p": "qiānbǐ",
-   "m": "pensil"
+   "m": "pensil",
+   "ex": "我可以用一下你的铅笔吗？ Wǒ kěyǐ yòng yíxià nǐ de qiānbǐ ma? — Boleh aku pinjam pensilmu sebentar?"
   },
   {
    "id": "828",
    "h": "声",
    "p": "shēng",
-   "m": "suara; (kata satuan untuk bunyi)"
+   "m": "suara; (kata satuan untuk bunyi)",
+   "ex": "请大声一点儿。 Qǐng dà shēng yìdiǎnr. — Tolong suaranya lebih keras."
   },
   {
    "id": "843",
    "h": "数学",
    "p": "shùxué",
-   "m": "matematika"
+   "m": "matematika",
+   "ex": "我的数学不太好。 Wǒ de shùxué bú tài hǎo. — Matematikaku kurang bagus."
   },
   {
    "id": "853",
    "h": "体育",
    "p": "tǐyù",
-   "m": "olahraga, pendidikan jasmani"
+   "m": "olahraga, pendidikan jasmani",
+   "ex": "我们每周有两节体育课。 Wǒmen měi zhōu yǒu liǎng jié tǐyù kè. — Setiap minggu kami ada dua jam pelajaran olahraga."
   },
   {
    "id": "867",
    "h": "外语",
    "p": "wàiyǔ",
-   "m": "bahasa asing"
+   "m": "bahasa asing",
+   "ex": "你会说几种外语？ Nǐ huì shuō jǐ zhǒng wàiyǔ? — Kamu bisa berapa bahasa asing?"
   },
   {
    "id": "899",
    "h": "校园",
    "p": "xiàoyuán",
-   "m": "lingkungan kampus"
+   "m": "lingkungan kampus",
+   "ex": "我们的校园很漂亮。 Wǒmen de xiàoyuán hěn piàoliang. — Lingkungan kampus kami indah."
   },
   {
    "id": "900",
    "h": "校长",
    "p": "xiàozhǎng",
-   "m": "kepala sekolah, rektor"
+   "m": "kepala sekolah, rektor",
+   "ex": "校长在开会。 Xiàozhǎng zài kāihuì. — Kepala sekolah sedang rapat."
   },
   {
    "id": "915",
    "h": "学期",
    "p": "xuéqī",
-   "m": "semester"
+   "m": "semester",
+   "ex": "这个学期我有五门课。 Zhège xuéqī wǒ yǒu wǔ mén kè. — Semester ini aku ada lima mata kuliah."
   },
   {
    "id": "951",
    "h": "语言",
    "p": "yǔyán",
-   "m": "bahasa"
+   "m": "bahasa",
+   "ex": "汉语是一种很有意思的语言。 Hànyǔ shì yì zhǒng hěn yǒu yìsi de yǔyán. — Bahasa Mandarin adalah bahasa yang menarik."
   },
   {
    "id": "976",
    "h": "纸",
    "p": "zhǐ",
-   "m": "kertas"
+   "m": "kertas",
+   "ex": "请给我一张纸。 Qǐng gěi wǒ yì zhāng zhǐ. — Tolong beri aku selembar kertas."
   },
   {
    "id": "990",
    "h": "字典",
    "p": "zìdiǎn",
-   "m": "kamus (huruf)"
+   "m": "kamus (huruf)",
+   "ex": "这个字我要查一下字典。 Zhège zì wǒ yào chá yíxià zìdiǎn. — Huruf ini perlu kucari di kamus."
   },
   {
    "id": "1000",
    "h": "作业",
    "p": "zuòyè",
-   "m": "pekerjaan rumah, PR"
+   "m": "pekerjaan rumah, PR",
+   "ex": "今天的作业很多。 Jīntiān de zuòyè hěn duō. — PR hari ini banyak."
   }
  ]
 }
