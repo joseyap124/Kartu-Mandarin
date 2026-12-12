@@ -8,6 +8,7 @@ import { validateDeckFile, deckFromFile, mergeDeck, plan } from './lib/sync.js';
 import { toneTargets, gradeTones, listenChoices, writableChars } from './lib/drill.js';
 import { segment } from './lib/segment.js';
 import { searchWords, wordsWithChar, levelOf } from './lib/search.js';
+import { stamp, mergeState, toSyncFile, allLogs, deckKey } from './lib/merge.js';
 
 const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
@@ -20,18 +21,32 @@ const app = document.getElementById('app');
 
 const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8, autoSay: false, listenMode: 'mc', writeOutline: false, toneColor: true };
 let S = load();
+let gToken = null; // Google access token { token, exp }, kept in memory only
+let syncBusy = false;
+let syncTimer = null;
+let nativeReady = null;
 
 function load() {
   try {
     const raw = JSON.parse(localStorage.getItem(KEY) || 'null');
-    if (raw && Array.isArray(raw.decks)) return { removed: [], library: [], ...raw, set: { ...DEFAULT_SET, ...raw.set }, streak: raw.streak || { last: '', n: 0, best: 0 } };
+    if (raw && Array.isArray(raw.decks)) return { removed: [], library: [], tomb: {}, sync: { on: false }, ...raw, set: { ...DEFAULT_SET, ...raw.set }, streak: raw.streak || { last: '', n: 0, best: 0 } };
   } catch (e) { /* fall through to a first run */ }
-  return { decks: starterDecks(), set: { ...DEFAULT_SET }, streak: { last: '', n: 0, best: 0 }, removed: [], library: [] };
+  return { decks: starterDecks(), set: { ...DEFAULT_SET }, streak: { last: '', n: 0, best: 0 }, removed: [], library: [], tomb: {}, sync: { on: false } };
 }
-function save() {
+if (!S.dev) S.dev = Math.random().toString(36).slice(2, 10); // this device, for the per-device answer log
+// Built-in sets made before sync existed get their `seed`, so two devices see them as one set.
+for (const d of S.decks) if (!d.src && !d.seed && ['HSK 1: kata dasar', 'Angka dasar'].includes(d.title)) d.seed = d.title;
+// Every save marks changed decks and cards with the time (mt), so a sync knows which copy is newer.
+let SIGS = stamp(S.decks);
+function saveQuiet() {
   try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Penyimpanan penuh atau tidak tersedia. Simpan cadangan melalui menu Pengaturan.'); }
 }
-save();
+function save() {
+  SIGS = stamp(S.decks, SIGS);
+  saveQuiet();
+  syncSoon();
+}
+saveQuiet();
 
 const deckById = (id) => S.decks.find((d) => d.id === id);
 const pool = (d) => (d.onlyStar && d.cards.some((c) => c.star) ? d.cards.filter((c) => c.star) : d.cards);
@@ -101,6 +116,7 @@ const ICONS = {
   ear: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/>',
   tone: '<path d="M3 7h4M9 17l4-10M15 7l3 10 3-6"/>',
   pen: '<path d="M4 20l4-1L19 8l-3-3L5 16l-1 4z"/><path d="M14 7l3 3"/><path d="M13 20h8"/>',
+  google: '<path d="M21 12.2c0-.7-.1-1.3-.2-1.9H12v3.6h5.1a4.4 4.4 0 0 1-1.9 2.9v2.4h3c1.8-1.6 2.8-4.1 2.8-7z"/><path d="M12 21c2.5 0 4.6-.8 6.2-2.3l-3-2.4c-.8.6-1.9.9-3.2.9-2.5 0-4.6-1.7-5.3-3.9H3.6v2.4A9.4 9.4 0 0 0 12 21z"/><path d="M6.7 13.3a5.6 5.6 0 0 1 0-3.6V7.3H3.6a9.4 9.4 0 0 0 0 8.4z"/><path d="M12 6.4c1.4 0 2.6.5 3.6 1.4l2.7-2.7A9.4 9.4 0 0 0 3.6 7.3l3.1 2.4C7.4 7.9 9.5 6.4 12 6.4z"/>',
   read: '<path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/>',
   search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
   chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
@@ -284,6 +300,7 @@ function deckView(d) {
   $('#del')?.addEventListener('click', async () => {
     if (!(await ask(`Hapus set "${d.title}" beserta ${n} kartu di dalamnya?`))) return;
     S.decks = S.decks.filter((x) => x !== d);
+    S.tomb[deckKey(d)] = Date.now();
     if (d.src && !S.removed.includes(d.src)) S.removed.push(d.src);
     save();
     location.replace('#');
@@ -1511,7 +1528,7 @@ function renderRead(p, all) {
     $('#rdone')?.addEventListener('click', () => { readLog()[p.id] = { at: Date.now(), score: 0, n: 0 }; studied(); save(); draw(); toast('Bacaan ditandai selesai.'); });
     $('#rdel')?.addEventListener('click', async () => {
       if (!(await ask('Hapus bacaan ini dari perangkat?'))) return;
-      S.myReads = myReads().filter((o) => o.id !== p.id); delete readLog()[p.id]; save(); location.replace('#read/saya');
+      S.myReads = myReads().filter((o) => o.id !== p.id); delete readLog()[p.id]; S.tomb[`read:${p.id}`] = Date.now(); save(); location.replace('#read/saya');
     });
     $('#rdeck')?.addEventListener('click', () => {
       const cards = v.map(([h, [pin, m]]) => makeCard({ h, p: pin, m }));
@@ -1624,7 +1641,7 @@ function wordView(_, raw) {
 /* ---------- statistics ---------- */
 
 function statsView() {
-  const log = S.log || {};
+  const log = allLogs(S);
   const day = (n) => { const t = new Date(); t.setDate(t.getDate() - n); return localDay(t); };
   const days = Array.from({ length: 30 }, (_, k) => day(29 - k));
   const rows = days.map((d) => ({ d, n: log[d]?.[0] || 0, ok: log[d]?.[1] || 0 }));
@@ -1699,6 +1716,180 @@ async function scheduleReminders() {
 
 /* ---------- settings ---------- */
 
+/* ---------- sinkronisasi lewat Google Drive ---------- */
+
+// The sync file lives in the app's hidden folder in the person's own Google Drive (appDataFolder):
+// no server, and other apps cannot read it. The Web client ID comes from Google Cloud Console
+// (see README, "Sinkronisasi Google"); it is public by design, not a secret.
+const GOOGLE_CLIENT_ID = window.__KARTU_TEST_GOOGLE_ID || ''; // put the Web client ID in place of ''; __KARTU_TEST_GOOGLE_ID is set only by e2e tests
+const DRIVE_SCOPE = 'https://www.googleapis.com/auth/drive.appdata';
+const SYNC_NAME = 'kartu-mandarin-sync.json';
+
+function loadScript(src) {
+  return new Promise((resolve, reject) => {
+    if ([...document.scripts].some((s) => s.src === src)) { resolve(); return; }
+    const s = document.createElement('script');
+    s.src = src; s.async = true; s.onload = resolve; s.onerror = () => reject(new Error('Tidak dapat memuat layanan Google. Periksa koneksi internet.'));
+    document.head.append(s);
+  });
+}
+
+async function googleToken(interactive) {
+  if (gToken && gToken.exp > Date.now() + 60_000) return gToken.token;
+  if (!GOOGLE_CLIENT_ID) throw new Error('Sinkronisasi Google belum diatur di aplikasi ini.');
+  if (NATIVE) {
+    const SL = Plugins.SocialLogin;
+    if (!SL) throw new Error('Versi aplikasi ini belum mendukung masuk dengan Google. Pasang APK terbaru.');
+    nativeReady = nativeReady || SL.initialize({ google: { webClientId: GOOGLE_CLIENT_ID, mode: 'online' } });
+    await nativeReady;
+    // After the first sign-in, pick the same account without asking again.
+    const quiet = !interactive && S.sync.email ? { style: 'bottom', filterByAuthorizedAccounts: true, autoSelectEnabled: true } : {};
+    const res = await SL.login({ provider: 'google', options: { scopes: [DRIVE_SCOPE], ...quiet } });
+    const r = res?.result || {};
+    if (!r.accessToken?.token) throw new Error('Google tidak memberikan izin Google Drive. Coba masuk lagi.');
+    gToken = { token: r.accessToken.token, exp: Date.now() + 50 * 60_000 };
+    if (r.profile?.email) S.sync.email = r.profile.email;
+    return gToken.token;
+  }
+  if (!interactive) return null; // the browser opens Google's window only after a tap
+  await loadScript('https://accounts.google.com/gsi/client');
+  return new Promise((resolve, reject) => {
+    const client = window.google.accounts.oauth2.initTokenClient({
+      client_id: GOOGLE_CLIENT_ID,
+      scope: DRIVE_SCOPE,
+      prompt: S.sync.email ? '' : 'consent',
+      login_hint: S.sync.email || undefined,
+      callback: (r) => {
+        if (r.error) { reject(new Error('Izin Google Drive tidak diberikan.')); return; }
+        gToken = { token: r.access_token, exp: Date.now() + (Number(r.expires_in) || 3600) * 1000 };
+        resolve(r.access_token);
+      },
+      error_callback: (e) => reject(new Error(e?.type === 'popup_closed' ? 'Jendela masuk Google ditutup.' : e?.type === 'popup_failed_to_open' ? 'Jendela masuk Google diblokir oleh peramban. Izinkan pop-up untuk situs ini.' : 'Gagal masuk ke Google.')),
+    });
+    client.requestAccessToken();
+  });
+}
+
+async function drive(path, token, { method = 'GET', body, type, upload = false } = {}) {
+  const r = await fetch(`https://www.googleapis.com/${upload ? 'upload/' : ''}drive/v3/${path}`, {
+    method, body, headers: { Authorization: `Bearer ${token}`, ...(type ? { 'Content-Type': type } : {}) },
+  });
+  if (r.status === 401) { gToken = null; throw new Error('Sesi Google telah berakhir. Ketuk Sinkronkan sekarang untuk masuk lagi.'); }
+  return r;
+}
+
+// Screens where nothing is being studied or edited, so the data can be swapped underneath.
+const QUIET_VIEWS = ['', 'library', 'settings', 'stats', 'search', 'read', 'word'];
+const quietView = () => QUIET_VIEWS.includes(location.hash.replace(/^#\/?/, '').split('/')[0]);
+
+async function syncNow({ interactive = false } = {}) {
+  if (syncBusy || !S.sync.on) return false;
+  syncBusy = true;
+  showSync();
+  try {
+    const token = await googleToken(interactive);
+    if (!token) return false;
+    let id = S.sync.fileId;
+    let remote = null;
+    if (id) {
+      const r = await drive(`files/${id}?alt=media`, token);
+      if (r.status === 404) id = null; else if (r.ok) remote = await r.json(); else throw new Error(`Google Drive menolak permintaan (${r.status}).`);
+    }
+    if (!id) {
+      const q = encodeURIComponent(`name='${SYNC_NAME}'`);
+      const r = await drive(`files?spaces=appDataFolder&q=${q}&fields=files(id)`, token);
+      if (!r.ok) throw new Error(`Google Drive menolak permintaan (${r.status}).`);
+      id = (await r.json()).files?.[0]?.id || null;
+      if (id) { const f = await drive(`files/${id}?alt=media`, token); if (f.ok) remote = await f.json(); }
+    }
+    let changed = false;
+    if (remote) {
+      const before = JSON.stringify([S.decks, S.reads, S.myReads, S.logsOther]);
+      const merged = mergeState(S, remote, S.dev);
+      S = merged;
+      SIGS = stamp(S.decks);
+      changed = JSON.stringify([S.decks, S.reads, S.myReads, S.logsOther]) !== before;
+    }
+    const body = JSON.stringify(toSyncFile(S, S.dev));
+    if (!id) {
+      const r = await drive('files?fields=id', token, { method: 'POST', type: 'application/json', body: JSON.stringify({ name: SYNC_NAME, parents: ['appDataFolder'] }) });
+      if (!r.ok) throw new Error(`Google Drive menolak permintaan (${r.status}).`);
+      id = (await r.json()).id;
+    }
+    const up = await drive(`files/${id}?uploadType=media`, token, { method: 'PATCH', upload: true, type: 'application/json', body });
+    if (!up.ok) throw new Error(`Gagal mengunggah ke Google Drive (${up.status}).`);
+    if (!S.sync.email) {
+      const me = await drive('about?fields=user(emailAddress)', token).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+      if (me?.user?.emailAddress) S.sync.email = me.user.emailAddress;
+    }
+    Object.assign(S.sync, { fileId: id, last: Date.now(), err: '' });
+    saveQuiet();
+    if (changed) { dictReady = loadDict(); if (quietView()) route(); }
+    if (interactive) toast(changed ? 'Sinkronisasi selesai. Data dari perangkat lain sudah digabungkan.' : 'Sinkronisasi selesai.');
+    return true;
+  } catch (e) {
+    S.sync.err = e.message || 'Sinkronisasi gagal.';
+    saveQuiet();
+    if (interactive) toast(S.sync.err);
+    return false;
+  } finally {
+    syncBusy = false;
+    showSync();
+  }
+}
+
+/** After changes: sync a little later, once the person is back on a quiet screen. */
+function syncSoon(ms = 20_000) {
+  if (!S.sync?.on || (!NATIVE && !gToken)) return;
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(() => { if (quietView()) syncNow(); else syncSoon(10_000); }, ms);
+}
+
+function syncStatusText() {
+  if (syncBusy) return 'Menyinkronkan…';
+  if (S.sync.err) return S.sync.err;
+  if (!S.sync.last) return 'Belum pernah disinkronkan.';
+  const t = new Date(S.sync.last);
+  return `Terakhir disinkronkan ${localDay(t) === localDay() ? 'hari ini' : t.toLocaleDateString('id-ID', { day: 'numeric', month: 'long' })} pukul ${t.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}.`;
+}
+function showSync() {
+  const el = document.getElementById('sync-status');
+  if (el) { el.textContent = syncStatusText(); el.classList.toggle('bad', Boolean(S.sync.err) && !syncBusy); }
+  const b = document.getElementById('sync-now');
+  if (b) b.disabled = syncBusy;
+}
+
+function syncSettingsHtml() {
+  if (!GOOGLE_CLIENT_ID) return '<p class="help">Sinkronisasi dengan akun Google belum diatur di versi aplikasi ini. Sementara itu, pindahkan data dengan Cadangan di bawah.</p>';
+  if (!S.sync.on) {
+    return `<p class="help">Simpan set kartu, progres, statistik, dan bacaan di Google Drive Anda, lalu lanjutkan belajar di ponsel maupun peramban. Data disimpan di folder khusus aplikasi yang tidak tampil di Drive dan tidak dapat dibuka aplikasi lain.</p>
+      <button type="button" class="btn primary" id="sync-in">${icon('google')} Masuk dengan Google</button>`;
+  }
+  return `<p>Tersambung${S.sync.email ? ` sebagai <b>${esc(S.sync.email)}</b>` : ''}.</p>
+    <p class="help" id="sync-status" aria-live="polite">${esc(syncStatusText())}</p>
+    <div class="row"><button type="button" class="btn primary" id="sync-now">${icon('review')} Sinkronkan sekarang</button><button type="button" class="btn ghost" id="sync-out">Keluar</button></div>
+    ${NATIVE ? '<p class="help">Aplikasi menyinkronkan data secara otomatis saat dibuka dan setelah Anda belajar.</p>' : '<p class="help">Di peramban, Google meminta Anda mengetuk Sinkronkan sekarang setiap kali situs ini dibuka kembali. Setelah itu, data disinkronkan otomatis selama sekitar satu jam.</p>'}`;
+}
+
+function bindSyncSettings(rerender) {
+  $('#sync-in')?.addEventListener('click', async () => {
+    S.sync = { ...S.sync, on: true, err: '' };
+    const ok = await syncNow({ interactive: true });
+    if (!ok && !S.sync.last) { S.sync.on = false; saveQuiet(); }
+    rerender();
+  });
+  $('#sync-now')?.addEventListener('click', async () => { await syncNow({ interactive: true }); rerender(); });
+  $('#sync-out')?.addEventListener('click', async () => {
+    if (!(await ask('Keluar dari akun Google? Data di perangkat ini dan di Google Drive tetap tersimpan, tetapi tidak lagi disinkronkan.', 'Keluar'))) return;
+    if (NATIVE) await Plugins.SocialLogin?.logout({ provider: 'google' }).catch(() => {});
+    if (!NATIVE && gToken) window.google?.accounts?.oauth2?.revoke?.(gToken.token, () => {});
+    gToken = null;
+    S.sync = { on: false };
+    saveQuiet();
+    rerender();
+  });
+}
+
 function settingsView() {
   const s = S.set;
   app.innerHTML = `${top('Pengaturan')}<div class="page" style="display:flex;flex-direction:column;gap:18px">
@@ -1718,8 +1909,9 @@ function settingsView() {
       <p class="help">Notifikasi menyebutkan jumlah kartu yang perlu diulas pada hari itu. Pengingat tidak dikirim jika tidak ada kartu yang perlu diulas.</p>`
       : '<p class="help">Pengingat harian hanya tersedia di aplikasi Android. Di peramban, tambahkan aplikasi ini ke layar utama dan buka setiap hari.</p>'}
     </div>
+    <div class="q" id="sync-box"><h2 style="font-size:18px">Sinkronisasi akun Google</h2>${syncSettingsHtml()}</div>
     <div class="q"><h2 style="font-size:18px">Cadangan</h2>
-      <p class="help">Data hanya tersimpan di perangkat ini. Simpan cadangan sebelum berganti ponsel atau menghapus data aplikasi.</p>
+      <p class="help">${S.sync.on ? 'Cadangan berupa file yang Anda simpan sendiri, terpisah dari sinkronisasi Google.' : 'Data hanya tersimpan di perangkat ini. Simpan cadangan sebelum berganti ponsel atau menghapus data aplikasi.'}</p>
       <div class="row"><button type="button" class="btn" id="backup">Salin cadangan</button>${NATIVE ? '' : '<button type="button" class="btn" id="dl">Unduh file .json</button>'}
         <label class="btn" for="file">Pulihkan dari file</label><input type="file" id="file" accept=".json,application/json,text/plain" hidden></div>
       <details><summary>Pulihkan dari teks yang ditempel</summary><textarea id="paste" placeholder="Tempel isi cadangan di sini"></textarea><button type="button" class="btn" id="restore" style="margin-top:8px">Pulihkan</button></details>
@@ -1732,6 +1924,7 @@ function settingsView() {
     <p class="help">Kartu Mandarin · ${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${S.streak.best || 0} hari</p>
   </div>`;
   $('#front').value = s.front; $('#rate').value = String(s.rate); $('#theme').value = s.theme;
+  bindSyncSettings(settingsView);
   const bind = (id, fn) => $(`#${id}`).addEventListener('change', (e) => { fn(e.target); save(); });
   bind('strict', (el) => { s.strict = el.checked; });
   bind('showPy', (el) => { s.showPy = el.checked; });
@@ -1798,6 +1991,9 @@ dictReady.then(() => $$('[data-ex]').forEach((el) => { el.outerHTML = segment(el
 route();
 syncDecks();
 scheduleReminders();
-document.addEventListener('visibilitychange', () => { if (document.hidden) scheduleReminders(); });
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { scheduleReminders(); if (quietView()) syncNow(); } else if (NATIVE && S.sync.on && Date.now() - (S.sync.last || 0) > 5 * 60_000 && quietView()) syncNow();
+});
+if (S.sync.on && NATIVE) setTimeout(() => { if (quietView()) syncNow(); }, 1500);
 if (window.speechSynthesis) window.speechSynthesis.getVoices();
 if (!NATIVE && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

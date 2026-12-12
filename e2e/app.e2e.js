@@ -485,3 +485,59 @@ test('reading: an own text is saved on the device and split into words', async (
   assert.match(await page.locator('.rcard').innerText(), /Pelajaran 1[\s\S]*Sudah dibaca/);
   assert.deepEqual(errors, []);
 });
+
+test('sync: two devices merge through Google Drive (Google and Drive are simulated)', async () => {
+  const drive = { file: null };
+  const fake = async (page) => {
+    await page.addInitScript(() => { window.__KARTU_TEST_GOOGLE_ID = 'test.apps.googleusercontent.com'; });
+    await page.route('https://accounts.google.com/gsi/client', (r) => r.fulfill({ contentType: 'text/javascript', body: `window.google = { accounts: { oauth2: { initTokenClient: (o) => ({ requestAccessToken: () => setTimeout(() => o.callback({ access_token: 'tok', expires_in: 3600 }), 10) }), revoke: () => {} } } };` }));
+    await page.route('https://www.googleapis.com/**', async (r) => {
+      const req = r.request(); const url = new globalThis.URL(req.url());
+      assert.equal(req.headers().authorization, 'Bearer tok');
+      if (url.pathname === '/drive/v3/files' && req.method() === 'GET') return r.fulfill({ json: { files: drive.file ? [{ id: 'f1' }] : [] } });
+      if (url.pathname === '/drive/v3/files' && req.method() === 'POST') { assert.deepEqual(JSON.parse(req.postData()).parents, ['appDataFolder']); return r.fulfill({ json: { id: 'f1' } }); }
+      if (url.pathname === '/drive/v3/files/f1' && req.method() === 'GET') return drive.file ? r.fulfill({ body: drive.file, contentType: 'application/json' }) : r.fulfill({ status: 404, body: '' });
+      if (url.pathname === '/upload/drive/v3/files/f1' && req.method() === 'PATCH') { drive.file = req.postData(); return r.fulfill({ json: { id: 'f1' } }); }
+      if (url.pathname === '/drive/v3/about') return r.fulfill({ json: { user: { emailAddress: 'anda@example.com' } } });
+      return r.fulfill({ status: 400, body: '' });
+    });
+  };
+  const signIn = async (page) => {
+    await page.goto(`${URL}#settings`);
+    await page.locator('#sync-in').click();
+    await page.waitForSelector('#sync-now');
+    assert.match(await page.locator('#sync-box').innerText(), /anda@example\.com[\s\S]*Terakhir disinkronkan hari ini/);
+  };
+  // Device A: stars a card and makes its own set.
+  const A = await browser.newPage(); await fake(A);
+  await A.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await A.goto(URL); await A.waitForSelector('.tile');
+  await A.evaluate(() => { const S = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); S.decks[0].cards[0].star = true; S.decks[0].cards[0].reps = 3; localStorage.setItem('kartu-mandarin.v1', JSON.stringify(S)); });
+  await A.goto(`${URL}#new`); await A.reload();
+  await A.fill('#title', 'Set dari HP');
+  await A.fill('#bulk', '猫 | mao1 | kucing');
+  await A.locator('#add-bulk').click();
+  await A.locator('#save').click();
+  await A.waitForFunction(() => location.hash.startsWith('#deck/'));
+  await signIn(A);
+  await shot(A, '20-sync');
+  const fileA = JSON.parse(drive.file);
+  assert.ok(fileA.decks.some((d) => d.title === 'Set dari HP'));
+  // Device B: fresh, answers one card, then signs in: it gets A's set and star, and keeps its own log.
+  const B = await browser.newPage(); await fake(B);
+  await B.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await B.goto(URL); await B.waitForSelector('.tile');
+  await signIn(B);
+  await B.goto(URL); await B.waitForSelector('.tile');
+  const titles = await B.locator('.tile h3').allInnerTexts();
+  assert.equal(new Set(titles).size, titles.length, 'no set is duplicated');
+  assert.ok(titles.some((t) => /Set dari HP/.test(t)));
+  const first = await B.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].cards[0]);
+  assert.equal(first.star, true); assert.equal(first.reps, 3);
+  // Sign out keeps the data.
+  await B.goto(`${URL}#settings`);
+  await B.locator('#sync-out').click();
+  await B.locator('#dlg-yes').click();
+  await B.waitForSelector('#sync-in');
+  await A.close(); await B.close();
+});

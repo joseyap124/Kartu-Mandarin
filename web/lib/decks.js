@@ -104,7 +104,7 @@ const toCards = (rows) => rows.map(([h, p, m, ex]) => makeCard({ h, p, m, ex }))
 /** Starter decks for a first run. `starter` marks them as examples in the list. */
 export function starterDecks() {
   return [
-    makeDeck('HSK 1: kata dasar', toCards(HSK1), { desc: 'Salam, kata ganti, makanan, dan waktu.', starter: true }),
-    makeDeck('Angka dasar', toCards(NUMBERS), { desc: 'Satu sampai sepuluh, seratus, dan 两 untuk menghitung benda.', starter: true }),
+    makeDeck('HSK 1: kata dasar', toCards(HSK1), { desc: 'Salam, kata ganti, makanan, dan waktu.', starter: true, seed: 'HSK 1: kata dasar' }),
+    makeDeck('Angka dasar', toCards(NUMBERS), { desc: 'Satu sampai sepuluh, seratus, dan 两 untuk menghitung benda.', starter: true, seed: 'Angka dasar' }),
   ];
 }

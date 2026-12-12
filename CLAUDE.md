@@ -49,6 +49,18 @@ Kata seperti itu diperbaiki dengan mengganti katanya, menambahkannya ke glosariu
 pemisah `_` bila pemotongan katanya keliru (`每个_人`). Untuk pinyin yang salah pilih, tambahkan `{bacaan}`
 sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/hanzi-font.py`.
 
+## Sinkronisasi Google
+
+- Aturan penggabungan ada di `web/lib/merge.js` (murni, dites di `test/merge.test.js`). Setiap kartu dan set
+  punya `mt`, yang diisi `stamp()` di `save()`. Kartu dari pustaka hanya dianggap berubah bila progresnya berubah.
+- Set dicocokkan dengan `deckKey()`: `src` untuk set pustaka, `seed` untuk set bawaan (kartunya dicocokkan lewat
+  hanzi + pinyin karena ID-nya acak di tiap perangkat), selain itu `id`. Set yang dihapus meninggalkan `S.tomb`.
+- Data baru di `S` yang perlu ikut sinkron harus ditambahkan ke `toSyncFile()` dan `mergeState()`.
+- File sinkron: `kartu-mandarin-sync.json` di `appDataFolder` Drive. Web memakai Google Identity Services;
+  Android memakai `@capgo/capacitor-social-login`, yang butuh `MainActivity` khusus (jangan dikembalikan ke versi bawaan).
+- `GOOGLE_CLIENT_ID` di `web/app.js` adalah Client ID **Web** (bukan rahasia). Tes e2e memalsukan Google dan Drive
+  lewat `window.__KARTU_TEST_GOOGLE_ID` dan `page.route`.
+
 ## Tes
 
 - `npm test`: tes unit (node:test).

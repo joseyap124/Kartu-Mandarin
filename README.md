@@ -20,6 +20,7 @@ Aplikasi flashcard untuk belajar bahasa Mandarin, mirip **Quizlet** dan **Knowt*
 | **Detail kata** | Semua bacaan dan arti, tingkat HSK dan babnya, lalu untuk setiap hanzi: radikal, komponen (dengan peran *makna*/*bunyi* bila datanya ada), dan kata lain yang memakai hanzi itu. Dibuka dari Cari, daftar kartu, atau sembulan ketuk-kata. |
 | **Bacaan** | 30 teks bertingkat (5 per tingkat HSK 1–6) yang ditulis khusus untuk aplikasi ini, bukan salinan buku pelajaran. Kosakatanya dibatasi sampai tingkatnya, dan kata di atas tingkat itu masuk glosarium. Teks dilengkapi pinyin di atas tiap kata (bisa disembunyikan), terjemahan per paragraf, ketuk-kata, pelafalan, soal pemahaman, dan tombol untuk membuat set kartu dari kosakatanya. Di *Bacaan saya* Anda bisa menambahkan teks sendiri, misalnya dari buku yang Anda miliki, yang hanya disimpan di perangkat. |
 | **Statistik** | Jumlah jawaban dan persentase benar per hari selama 30 hari, jadwal ulasan 7 hari ke depan, dan penguasaan per tingkat HSK. |
+| **Sinkronisasi** | Masuk dengan akun Google (Pengaturan → Sinkronisasi akun Google) untuk menyimpan set, progres, statistik, dan bacaan di Google Drive Anda sendiri, lalu melanjutkan belajar di HP dan di peramban. Data disimpan di folder khusus aplikasi (`appDataFolder`) yang tidak tampil di Drive. Perubahan dari dua perangkat digabungkan per kartu: yang terbaru menang, dan set yang dihapus tetap terhapus. Fitur ini baru aktif setelah penyiapan sekali di Google Cloud (lihat di bawah). |
 | **Pengingat** | Notifikasi harian di Android pada jam pilihan Anda, berisi jumlah kartu yang perlu diulas hari itu (Pengaturan → Pengingat harian). |
 | **Ulasan** | Pengulangan berjarak (SM-2 yang disederhanakan, seperti Anki atau ulasan Knowt). Tombolnya Lagi, Sulit, Baik, dan Mudah, masing-masing dengan jadwal berikutnya. Kartu yang jatuh tempo dari semua set bisa diulas sekaligus dari beranda. |
 
@@ -66,7 +67,30 @@ Set di `web/decks/` muncul sendiri di aplikasi. Saat dibuka dengan internet, apl
 
 Setiap kali `main` diperbarui, GitHub Actions otomatis membangun APK baru. APK itu bisa dipasang di atas versi lama tanpa kehilangan data. Aplikasi ini terpisah dari Grow, dengan ID `com.joseyap.kartumandarin`.
 
-> Data tersimpan di HP itu sendiri. Buat cadangan di **Pengaturan → Cadangan** sebelum ganti HP.
+> Data tersimpan di HP itu sendiri. Untuk pindah HP, pakai **Sinkronisasi akun Google** atau buat cadangan di **Pengaturan → Cadangan**.
+
+## Sinkronisasi Google (penyiapan sekali)
+
+Aplikasi ini tidak memakai server sendiri. Data disimpan di Google Drive pemilik akun, sehingga diperlukan *OAuth Client ID* dari Google Cloud. Client ID bukan rahasia: ID ini memang tertulis di kode aplikasi web mana pun yang memakai login Google.
+
+1. Buka [console.cloud.google.com](https://console.cloud.google.com/), lalu buat proyek baru, misalnya `Kartu Mandarin`.
+2. **APIs & Services → Library** → cari **Google Drive API** → **Enable**.
+3. **Google Auth Platform** (dulu *OAuth consent screen*):
+   - *Branding*: nama aplikasi `Kartu Mandarin` dan email dukungan Anda.
+   - *Audience*: **External**, status **Testing**, lalu tambahkan alamat Gmail Anda di **Test users**. Hanya akun di daftar ini yang bisa masuk.
+   - *Data access*: tambahkan scope `https://www.googleapis.com/auth/drive.appdata`.
+4. **Clients → Create client → Web application**:
+   - *Authorized JavaScript origins*: `https://joseyap124.github.io` (tambahkan `http://localhost:5174` untuk pengembangan).
+   - Salin **Client ID** yang berakhiran `.apps.googleusercontent.com`.
+5. **Clients → Create client → Android**:
+   - *Package name*: `com.joseyap.kartumandarin`
+   - *SHA-1*: `38:D8:BE:9B:2E:97:7D:0C:6C:E5:99:80:6A:E7:99:8C:0B:41:0E:66` (dari `android/app/kartu-sideload.keystore`, yang dipakai semua APK di Releases).
+   - Client Android tidak perlu disalin ke kode; Google mencocokkannya lewat nama paket dan SHA-1.
+6. Isi Client ID **Web** dari langkah 4 di `web/app.js`, pada baris `const GOOGLE_CLIENT_ID = ...` (ganti `''` di akhir baris dengan ID itu), lalu push ke `main`.
+
+Catatan:
+- Di peramban, Google meminta satu ketukan *Sinkronkan sekarang* setiap kali situs dibuka kembali, karena izin akses hanya berlaku sekitar satu jam dan peramban tidak boleh membuka jendela login tanpa ketukan. Di aplikasi Android, sinkronisasi berjalan otomatis saat aplikasi dibuka, setelah belajar, dan saat aplikasi ditutup.
+- Selama proyek berstatus **Testing**, Google menampilkan peringatan "Google hasn't verified this app". Untuk pemakaian pribadi, pilih **Continue**.
 
 ## Web / PWA
 
