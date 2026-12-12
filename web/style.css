@@ -214,3 +214,29 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
 }
 @media (prefers-reduced-motion: reduce) { .card, .cell, .progress i { transition: none; } }
 .fab svg, .btn svg, .chip svg { width: 20px; height: 20px; flex: none; }
+
+/* listening, tone and writing drills */
+.big-say { min-height: 52px; padding: 0 22px; }
+.big-say svg { width: 22px; height: 22px; }
+.tone-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 6px 0 12px; }
+.tone-col { display: flex; flex-direction: column; align-items: stretch; gap: 5px; padding: 8px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--surface); min-width: 64px; }
+.tone-col .syl { text-align: center; font-size: 18px; }
+.tone-col > .hz { text-align: center; font-size: 22px; color: var(--mute); }
+.tone-col.right { border-color: var(--ok); background: var(--ok-bg); }
+.tone-col.wrong { border-color: var(--bad); background: var(--bad-bg); }
+.tone-btn { min-height: 40px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--bg); font-weight: 800; font-size: 16px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 4px; }
+.tone-btn small { font-size: 18px; line-height: 1; }
+.tone-btn.t1[aria-pressed=true] { background: var(--t1); border-color: var(--t1); color: #fff; }
+.tone-btn.t2[aria-pressed=true] { background: var(--t2); border-color: var(--t2); color: #fff; }
+.tone-btn.t3[aria-pressed=true] { background: var(--t3); border-color: var(--t3); color: #fff; }
+.tone-btn.t4[aria-pressed=true] { background: var(--t4); border-color: var(--t4); color: #fff; }
+.tone-btn.t5[aria-pressed=true] { background: var(--t5); border-color: var(--t5); color: #fff; }
+.tzg.writer { width: min(300px, 82vw); margin: 4px auto 12px; touch-action: none; }
+.tzg.writer svg { position: relative; display: block; }
+.write-done { display: flex; gap: 6px; justify-content: center; margin-bottom: 8px; }
+.tzg.sm { width: 46px; border-width: 1.5px; }
+.tzg.sm span { font-size: 30px; }
+.tzg.sm.good { border-color: var(--ok); } .tzg.sm.meh { border-color: var(--gold); }
+.btn[aria-pressed=true] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.tone-btn.t5 small { font-size: 12px; }
+.study > .tools { margin-bottom: 12px; }

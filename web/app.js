@@ -5,6 +5,7 @@ import { schedule, nextInterval, reviewQueue, intervalLabel, isMastered, isNew, 
 import { meaningMatches } from './lib/answer.js';
 import { makeCard, makeDeck, parseImport, exportText, readBackup, starterDecks } from './lib/decks.js';
 import { validateDeckFile, deckFromFile, mergeDeck, plan } from './lib/sync.js';
+import { toneTargets, gradeTones, listenChoices, writableChars } from './lib/drill.js';
 
 const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
@@ -15,7 +16,7 @@ const app = document.getElementById('app');
 
 /* ---------- state ---------- */
 
-const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8, autoSay: false };
+const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8, autoSay: false, listenMode: 'mc', writeOutline: false };
 let S = load();
 
 function load() {
@@ -90,6 +91,9 @@ const ICONS = {
   left: '<path d="M15 5l-7 7 7 7"/>',
   right: '<path d="M9 5l7 7-7 7"/>',
   book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/><path d="M9 7h6"/>',
+  ear: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/>',
+  tone: '<path d="M3 7h4M9 17l4-10M15 7l3 10 3-6"/>',
+  pen: '<path d="M4 20l4-1L19 8l-3-3L5 16l-1 4z"/><path d="M14 7l3 3"/><path d="M13 20h8"/>',
   shuffle: '<path d="M3 7h3c5 0 7 10 12 10h3M3 17h3c2 0 3.2-1.6 4.4-3.6M14 7.6C15 7.2 16.4 7 18 7h3"/><path d="M18 4l3 3-3 3M18 14l3 3-3 3"/>',
 };
 const icon = (n, fill = false) => `<svg viewBox="0 0 24 24" fill="${fill ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>`;
@@ -124,9 +128,9 @@ function ask(msg, yes = 'Hapus') {
 /* ---------- speech ---------- */
 
 let warnedVoice = false;
-async function speak(text) {
+async function speak(text, slow = 0) {
   if (!text) return;
-  const rate = S.set.rate || 0.8;
+  const rate = slow || S.set.rate || 0.8;
   if (NATIVE && Plugins.TextToSpeech) {
     try {
       await Plugins.TextToSpeech.stop().catch(() => {});
@@ -160,7 +164,7 @@ function route() {
   const deck = id && id !== 'all' ? deckById(id) : null;
   if (id && id !== 'all' && !deck && name !== 'new') { location.replace('#'); return; }
   window.scrollTo(0, 0);
-  const views = { library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, review: reviewView, settings: settingsView };
+  const views = { library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView };
   (views[name] || homeView)(deck, id);
 }
 window.addEventListener('hashchange', route);
@@ -223,6 +227,9 @@ function deckView(d) {
       ${mode(`#review/${d.id}`, 'review', 'Ulasan', due ? `${due} siap diulas` : 'Selesai untuk hari ini')}
       ${mode(`#test/${d.id}`, 'test', 'Tes', 'Soal campuran + nilai')}
       ${mode(`#match/${d.id}`, 'match', 'Cocokkan', d.best ? `Rekor ${(d.best / 1000).toFixed(1)} dtk` : 'Lawan waktu')}
+      ${mode(`#listen/${d.id}`, 'ear', 'Dengar', 'Dengar lalu pilih kata')}
+      ${mode(`#tones/${d.id}`, 'tone', 'Nada', 'Tebak nada 1–4')}
+      ${mode(`#write/${d.id}`, 'pen', 'Tulis', 'Urutan goresan hanzi')}
     </div>
     ${stars ? `<label class="switch" style="margin-top:8px"><input type="checkbox" id="only-star" ${d.onlyStar ? 'checked' : ''}> Pelajari yang berbintang saja (${stars})</label>` : ''}
     <div class="sec"><div class="stats3">
@@ -715,6 +722,289 @@ function matchView(d) {
   if (pool(d).length < 2) { $('#stage').innerHTML = '<p class="muted">Butuh minimal 2 kartu.</p>'; return; }
   cleanup = () => clearInterval(timer);
   play();
+}
+
+/* ---------- shared by the listening, tone and writing drills ---------- */
+
+const ROUND = 10;
+function drillHead(k, n, right) {
+  return `<div class="progress"><i style="width:${(k / n) * 100}%"></i></div>
+    <div class="lvl"><span><b>${k + 1 > n ? n : k + 1}</b> dari ${n}</span>·<span><b>${right}</b> benar</span></div>`;
+}
+/** A wrong answer in any drill sends a mastered card back to "recognised" in Belajar. */
+function drillMark(c, ok) {
+  if (!ok && c.lv >= 2) c.lv = 1;
+  studied(); save();
+}
+function drillDone(d, results, again) {
+  const right = results.filter((r) => r.ok).length;
+  const pct = Math.round((right / results.length) * 100);
+  const wrong = results.filter((r) => !r.ok);
+  $('#stage').innerHTML = `<div class="score"><b>${pct}%</b><div><h2>${right} dari ${results.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 80 ? 'Bagus, tinggal sedikit lagi.' : 'Ulangi ronde ini, atau pelajari dulu di mode Kartu.'}</p></div></div>
+    ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="terms">${wrong.map((r) => `<li><div><span class="h">${hz(r.c)}</span><span class="p">${py(r.c.p)}</span><div class="m">${esc(r.c.m)}</div>${r.note ? `<div class="m" style="color:var(--bad)">${esc(r.note)}</div>` : ''}</div>${sayBtn(r.c.h)}</li>`).join('')}</ul></div>` : ''}
+    <div class="row"><button type="button" class="btn primary" id="again">Ronde baru</button>${wrong.length ? '<button type="button" class="btn" id="redo">Ulangi yang salah</button>' : ''}<a class="btn ghost" href="#deck/${esc(d.id)}">Selesai</a></div>`;
+  $('#again').addEventListener('click', () => again());
+  $('#redo')?.addEventListener('click', () => again(wrong.map((r) => r.c)));
+  $('#again').focus();
+}
+const plainHz = (c) => `<span class="hz">${esc(c.h)}</span>`;
+const playBtns = (c) => `<div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play">${icon('sound')} Putar</button><button type="button" class="btn" id="slow">Pelan</button></div>`;
+function bindPlay(c) {
+  $('#play').addEventListener('click', () => speak(c.h));
+  $('#slow').addEventListener('click', () => speak(c.h, 0.45));
+}
+
+/* ---------- listen: hear a word, pick or type it ---------- */
+
+function listenView(d) {
+  const all = pool(d);
+  let qs = []; let i = 0; let results = [];
+  const start = (only) => {
+    qs = shuffle(only || all).slice(0, ROUND); i = 0; results = [];
+    ask1();
+  };
+  const ask1 = () => {
+    if (i >= qs.length) { drillDone(d, results, start); return; }
+    const c = qs[i];
+    const typing = S.set.listenMode === 'py' || all.length < 2;
+    const right = results.filter((r) => r.ok).length;
+    $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
+      <div class="prompt"><span class="label">${typing ? 'Dengarkan, lalu tulis pinyinnya' : 'Dengarkan, lalu pilih kata yang kamu dengar'}</span>${playBtns(c)}</div>
+      ${typing ? `<form id="f" class="field" autocomplete="off"><label for="ans">Pinyin ${S.set.strict ? 'dengan nada (angka atau tanda)' : '(nada boleh diabaikan)'}</label>
+        <input type="text" id="ans" autocapitalize="off" spellcheck="false" placeholder="${S.set.strict ? 'mis. ni3 hao3' : 'mis. ni hao'}">${S.set.strict ? pinyinPad() : ''}
+        <div class="row"><button class="btn primary grow">Periksa</button><button type="button" class="btn ghost" id="idk">Tidak tahu</button></div></form>`
+        : `<div class="opts">${listenChoices(c, d.cards).map((o, k) => `<button type="button" class="opt" data-id="${esc(o.id)}"><kbd>${k + 1}</kbd>${plainHz(o)}</button>`).join('')}</div>`}
+      <div id="fb"></div></div>`;
+    bindPlay(c);
+    speak(c.h);
+    let done = false;
+    const finish = (ok, note = '') => {
+      if (done) return;
+      done = true;
+      results.push({ c, ok, note });
+      drillMark(c, ok);
+      $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? 'Benar!' : note ? `Kurang tepat. ${esc(note)}` : 'Belum tepat.'}
+        <span class="ans"><span class="hz" style="font-size:22px">${hz(c)}</span> ${py(c.p)}: ${esc(c.m)}</span></div>
+        <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>`;
+      $('#cont').addEventListener('click', () => { i++; ask1(); });
+      $('#cont').focus();
+    };
+    if (typing) {
+      const input = $('#ans');
+      input.focus();
+      bindPad(input);
+      $('#f').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!input.value.trim()) return;
+        $('#f').hidden = true;
+        const ok = pinyinMatches(input.value, c.p, { strictTones: S.set.strict });
+        finish(ok, ok ? '' : `Jawabanmu: ${input.value.trim()}`);
+      });
+      $('#idk').addEventListener('click', () => { $('#f').hidden = true; finish(false); });
+    } else {
+      $$('.opt').forEach((b) => b.addEventListener('click', () => {
+        if (done) return;
+        const ok = b.dataset.id === c.id;
+        $$('.opt').forEach((x) => { x.disabled = true; if (x.dataset.id === c.id) x.classList.add('right'); });
+        if (!ok) b.classList.add('wrong');
+        finish(ok, ok ? '' : `Kamu memilih ${d.cards.find((x) => x.id === b.dataset.id)?.h || ''}.`);
+      }));
+    }
+  };
+  const tools = `<div class="tools"><button type="button" class="chip" id="lmode" aria-pressed="${S.set.listenMode === 'py'}">Jawab: ${S.set.listenMode === 'py' ? 'tulis pinyin' : 'pilih hanzi'}</button></div>`;
+  app.innerHTML = `${top(`Dengar: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study">${tools}<div id="stage"></div></div>`;
+  $('#lmode', document).addEventListener('click', () => {
+    S.set.listenMode = S.set.listenMode === 'py' ? 'mc' : 'py';
+    save();
+    listenView(d);
+  });
+  const keys = (e) => {
+    if (e.target.matches('input, textarea')) return;
+    const n = Number(e.key);
+    if (n >= 1 && n <= 4) $$('.opt')[n - 1]?.click();
+    if (e.key === ' ') { e.preventDefault(); $('#play')?.click(); }
+  };
+  document.addEventListener('keydown', keys);
+  cleanup = () => document.removeEventListener('keydown', keys);
+  if (!all.length) { $('#stage').innerHTML = '<p class="muted">Set ini belum punya kartu.</p>'; return; }
+  start();
+}
+
+/* ---------- tones: hear a word, mark the tone of each syllable ---------- */
+
+const TONE_KEYS = [[1, 'ˉ', 'datar'], [2, 'ˊ', 'naik'], [3, 'ˇ', 'turun-naik'], [4, 'ˋ', 'turun'], [5, '·', 'netral']];
+function tonesView(d) {
+  const all = pool(d).filter((c) => toneTargets(c.p, c.h).length);
+  let qs = []; let i = 0; let results = [];
+  const start = (only) => { qs = shuffle(only || all).slice(0, ROUND); i = 0; results = []; ask1(); };
+  const ask1 = () => {
+    if (i >= qs.length) { drillDone(d, results, start); return; }
+    const c = qs[i];
+    const ts = toneTargets(c.p, c.h);
+    const picks = ts.map(() => 0);
+    const right = results.filter((r) => r.ok).length;
+    $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
+      <div class="prompt"><span class="label">Dengarkan, lalu pilih nada setiap suku kata</span>
+        <div class="hz" style="font-size:44px">${esc(c.h)}</div><div class="muted" style="font-weight:600">${esc(c.m)}</div>${playBtns(c)}</div>
+      <div class="tone-grid">${ts.map((t, k) => `<div class="tone-col" data-k="${k}"><b class="syl" id="syl${k}">${esc(t.plain)}</b>${t.char ? `<span class="hz">${esc(t.char)}</span>` : ''}
+        ${TONE_KEYS.map(([n, mark, name]) => `<button type="button" class="tone-btn t${n}" data-t="${n}" aria-pressed="false" aria-label="Suku kata ${k + 1}: nada ${n === 5 ? 'netral' : n} (${name})">${n === 5 ? '<small>netral</small>' : `${n}<small>${mark}</small>`}</button>`).join('')}</div>`).join('')}</div>
+      <button type="button" class="btn primary wide" id="check" disabled>Periksa</button>
+      <p class="muted" style="font-size:13px">Nada ditulis seperti di kamus. Perubahan nada 不 dan 一, serta nada 3 yang dibaca nada 2 sebelum nada 3, juga diterima.</p>
+      <div id="fb"></div></div>`;
+    bindPlay(c);
+    speak(c.h);
+    let done = false;
+    const pick = (k, n) => {
+      if (done) return;
+      picks[k] = n;
+      $$(`.tone-col[data-k="${k}"] .tone-btn`).forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.t) === n)));
+      $('#check').disabled = picks.some((x) => !x);
+    };
+    $$('.tone-btn').forEach((b) => b.addEventListener('click', () => pick(Number(b.closest('.tone-col').dataset.k), Number(b.dataset.t))));
+    $('#check').addEventListener('click', () => {
+      if (done || picks.some((x) => !x)) return;
+      done = true;
+      const marks = gradeTones(ts, picks);
+      const ok = marks.every(Boolean);
+      marks.forEach((m, k) => $(`.tone-col[data-k="${k}"]`).classList.add(m ? 'right' : 'wrong'));
+      $$('.tone-btn').forEach((b) => { b.disabled = true; });
+      results.push({ c, ok, note: ok ? '' : `Nadamu: ${picks.map((x) => (x === 5 ? 'netral' : x)).join(' ')}` });
+      drillMark(c, ok);
+      $('#check').hidden = true;
+      $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? 'Benar!' : 'Ada nada yang belum tepat.'}
+        <span class="ans"><span class="hz" style="font-size:22px">${hz(c)}</span> ${py(c.p)}: ${esc(c.m)}</span></div>
+        <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>`;
+      $('#cont').addEventListener('click', () => { i++; ask1(); });
+      $('#cont').focus();
+    });
+    // Keyboard: 1–5 fills the next empty syllable, Enter checks.
+    keyPick = (n) => { const k = picks.findIndex((x) => !x); pick(k < 0 ? picks.length - 1 : k, n); };
+  };
+  let keyPick = () => {};
+  app.innerHTML = `${top(`Nada: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
+  const keys = (e) => {
+    if (e.target.matches('input, textarea')) return;
+    const n = Number(e.key);
+    if (n >= 1 && n <= 5) keyPick(n);
+    if (e.key === ' ') { e.preventDefault(); $('#play')?.click(); }
+  };
+  document.addEventListener('keydown', keys);
+  cleanup = () => document.removeEventListener('keydown', keys);
+  if (!all.length) { $('#stage').innerHTML = '<p class="muted">Set ini belum punya kartu dengan pinyin.</p>'; return; }
+  start();
+}
+
+/* ---------- write: draw each hanzi stroke by stroke (Hanzi Writer) ---------- */
+
+let writerLib = null;
+function loadWriter() {
+  writerLib ||= new Promise((resolve, reject) => {
+    if (window.HanziWriter) { resolve(window.HanziWriter); return; }
+    const s = document.createElement('script');
+    s.src = 'vendor/hanzi-writer.min.js';
+    s.onload = () => resolve(window.HanziWriter);
+    s.onerror = () => { writerLib = null; reject(new Error('Hanzi Writer tidak bisa dimuat')); };
+    document.head.append(s);
+  });
+  return writerLib;
+}
+/** Stroke data: bundled for every hanzi in the repo's sets, otherwise from jsDelivr. */
+const strokeCache = new Map();
+function strokeData(ch) {
+  if (!strokeCache.has(ch)) {
+    const local = `hanzi/${ch.codePointAt(0).toString(16)}.json`;
+    const cdn = `https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/${encodeURIComponent(ch)}.json`;
+    const get = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
+    strokeCache.set(ch, get(local).catch(() => get(cdn)).catch((e) => { strokeCache.delete(ch); throw e; }));
+  }
+  return strokeCache.get(ch);
+}
+const TONE_HEX = { light: ['#c8102e', '#d9600b', '#11743f', '#1d5fd1', '#7a706a'], dark: ['#ff6b6b', '#ffa94d', '#5fd385', '#78a9ff', '#a69c96'] };
+function toneColor(tone) {
+  const dark = document.documentElement.dataset.theme === 'dark'
+    || (document.documentElement.dataset.theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+  return (dark ? TONE_HEX.dark : TONE_HEX.light)[(tone || 5) - 1];
+}
+
+function writeView(d) {
+  const all = pool(d).filter((c) => writableChars(c.h).length);
+  let qs = []; let i = 0; let results = [];
+  let writer = null;
+  const start = (only) => { qs = shuffle(only || all).slice(0, ROUND); i = 0; results = []; ask1(); };
+  const ask1 = async () => {
+    if (i >= qs.length) { drillDone(d, results, start); return; }
+    const c = qs[i];
+    const chars = writableChars(c.h);
+    const tones = tonePieces(c.h, 'hanzi', c.p).filter((x) => /\p{Script=Han}/u.test(x.text)).map((x) => x.tone);
+    let k = 0; let mistakes = 0; let skipped = 0;
+    const right = results.filter((r) => r.ok).length;
+    $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
+      <div class="prompt"><span class="label">Tulis hanzinya, goresan demi goresan</span>
+        <div class="pyb" style="font-size:22px;font-weight:700">${py(c.p)}</div><div class="muted" style="font-weight:600">${esc(c.m)}</div>${sayBtn(c.h)}</div>
+      <div class="write-done" id="wdone">${chars.map((ch, n) => `<span class="tzg sm" data-n="${n}"><span></span></span>`).join('')}</div>
+      <div class="tzg writer" id="pad"></div>
+      <div class="row" style="justify-content:center"><button type="button" class="btn" id="demo">Lihat contoh</button><button type="button" class="btn" id="hint">Bayangan</button><button type="button" class="btn ghost" id="skip">Lewati</button></div>
+      <div id="fb"></div></div>`;
+    $('#hint').setAttribute('aria-pressed', String(Boolean(S.set.writeOutline)));
+    let HW;
+    try { HW = await loadWriter(); } catch (e) { $('#pad').innerHTML = `<p class="muted" style="padding:12px">${esc(e.message)}</p>`; return; }
+    const size = Math.min(300, $('#pad').clientWidth || 280);
+    const nextChar = () => {
+      if (k >= chars.length) { wordDone(); return; }
+      $('#pad').innerHTML = '';
+      writer = HW.create($('#pad'), chars[k], {
+        width: size, height: size, padding: 12,
+        showOutline: Boolean(S.set.writeOutline), showCharacter: false,
+        strokeColor: toneColor(tones[k]), drawingColor: toneColor(tones[k]), highlightColor: '#f2b53c', outlineColor: 'rgba(120,112,106,.28)',
+        drawingWidth: 26, showHintAfterMisses: 3, highlightOnComplete: true, strokeAnimationSpeed: 1.4, delayBetweenStrokes: 180,
+        charDataLoader: (ch, onLoad, onError) => { strokeData(ch).then(onLoad, onError); },
+        onLoadCharDataError: () => {
+          toast(`Data goresan ${chars[k]} tidak tersedia${navigator.onLine ? '' : ' tanpa internet'}. Hanzi ini dilewati.`);
+          skipped++; markChar(k, false); k++; nextChar();
+        },
+      });
+      writer.quiz({
+        onMistake: () => { mistakes++; },
+        onComplete: (sum) => { markChar(k, sum.totalMistakes <= 2); k++; setTimeout(nextChar, 550); },
+      });
+    };
+    const markChar = (n, good) => {
+      const el = $(`#wdone [data-n="${n}"]`);
+      if (!el) return;
+      el.firstElementChild.textContent = chars[n];
+      el.firstElementChild.className = `t${tones[n] || 5}`;
+      el.classList.add(good ? 'good' : 'meh');
+    };
+    const wordDone = () => {
+      const ok = skipped < chars.length && mistakes <= chars.length * 2;
+      results.push({ c, ok, note: ok ? '' : `${mistakes} goresan salah.` });
+      drillMark(c, ok);
+      $('#demo').disabled = true; $('#hint').disabled = true; $('#skip').disabled = true;
+      speak(c.h);
+      $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? (mistakes ? `Bagus! ${mistakes} goresan salah.` : 'Sempurna!') : `${mistakes} goresan salah. Coba lagi nanti.`}
+        <span class="ans"><span class="hz" style="font-size:22px">${hz(c)}</span> ${py(c.p)}: ${esc(c.m)}</span></div>
+        <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>`;
+      $('#cont').addEventListener('click', () => { i++; ask1(); });
+      $('#cont').focus();
+    };
+    $('#demo').addEventListener('click', () => {
+      if (!writer) return;
+      mistakes += 1; // watching the answer counts as one slip
+      writer.cancelQuiz();
+      writer.animateCharacter({ onComplete: () => { writer.hideCharacter(); writer.quiz({ onMistake: () => { mistakes++; }, onComplete: (sum) => { markChar(k, false); k++; setTimeout(nextChar, 550); } }); } });
+    });
+    $('#hint').addEventListener('click', () => {
+      S.set.writeOutline = !S.set.writeOutline; save();
+      $('#hint').setAttribute('aria-pressed', String(S.set.writeOutline));
+      if (S.set.writeOutline) writer?.showOutline(); else writer?.hideOutline();
+    });
+    $('#skip').addEventListener('click', () => { writer?.cancelQuiz(); mistakes += 3; markChar(k, false); k++; nextChar(); });
+    nextChar();
+  };
+  app.innerHTML = `${top(`Tulis: ${d.title}`, { back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
+  cleanup = () => { writer?.cancelQuiz?.(); writer = null; };
+  if (!all.length) { $('#stage').innerHTML = '<p class="muted">Set ini belum punya kartu berhanzi.</p>'; return; }
+  start();
 }
 
 /* ---------- spaced-repetition review ---------- */

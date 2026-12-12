@@ -11,9 +11,12 @@
     "build": "node scripts/build.js",
     "android:sync": "npm run build && npx cap sync android",
     "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug",
-    "test:e2e": "node --test \"e2e/*.e2e.js\""
+    "test:e2e": "node --test \"e2e/*.e2e.js\"",
+    "hanzi-data": "node scripts/hanzi-data.js"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "@capacitor-community/text-to-speech": "^8.0.2",
     "@capacitor/android": "^8.5.2",
@@ -21,6 +24,8 @@
   },
   "devDependencies": {
     "@capacitor/cli": "^8.5.2",
+    "hanzi-writer": "^3.7.3",
+    "hanzi-writer-data": "^2.0.1",
     "playwright": "1.63.0"
   }
 }

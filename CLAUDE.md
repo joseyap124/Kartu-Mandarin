@@ -21,7 +21,8 @@ ikut di dalam build.
    - `auto: true` berarti set ditambahkan otomatis. `auto: false` berarti set hanya muncul di **Pustaka**.
    - Setiap kali isi file diubah, naikkan `rev` di file **dan** di index. Perangkat yang sudah
      punya set itu akan memperbarui teks kartu tanpa menghapus progres.
-3. Jalankan `npm test`. Tes memeriksa setiap file di `web/decks` dan kecocokannya dengan index.
+3. Kalau set baru memuat hanzi yang belum pernah ada, jalankan `npm run hanzi-data` supaya data goresannya ikut.
+4. Jalankan `npm test`. Tes memeriksa setiap file di `web/decks` dan kecocokannya dengan index.
    Commit, lalu push ke `main`.
 
 Cara ini hanya bekerja selama repo publik, karena raw.githubusercontent.com tidak bisa membaca repo privat

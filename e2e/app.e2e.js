@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import { serve } from '../scripts/serve.js';
 import { syllables, baseOf, toneOf } from '../web/lib/pinyin.js';
+import { toneTargets } from '../web/lib/drill.js';
 
 const PORT = 5199;
 const URL = `http://localhost:${PORT}/`;
@@ -31,6 +32,12 @@ async function open(width = 400) {
 const shot = async (page, name) => { if (shots) await page.screenshot({ path: `${shots}/${name}.png` }); };
 const noOverflow = async (page) => assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'page scrolls sideways');
 const deckId = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].id);
+/** The answer button whose text (without its 1–4 key hint) is exactly `text`. */
+const exactOpt = async (page, text) => {
+  const k = await page.locator('.opt').evaluateAll((els, t) => els.findIndex((e) => e.textContent.replace(/^\s*\d/, '').trim() === t), text);
+  assert.ok(k >= 0, `no choice reads exactly ${text}`);
+  return page.locator('.opt').nth(k);
+};
 const card = (page, h) => page.evaluate((h) => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.flatMap((d) => d.cards).find((c) => c.h === h), h);
 
 test('home lists the starter decks and a deck shows its cards', async () => {
@@ -81,7 +88,7 @@ test('learn: multiple choice, then writing pinyin with tone numbers', async () =
     const h = await page.locator('.prompt .tzgs').innerText().catch(() => null);
     if (!h) break;
     const c = await card(page, h.replace(/\s/g, ''));
-    await page.locator('.opt', { hasText: c.m }).first().click();
+    await (await exactOpt(page, c.m)).click();
     assert.ok(await page.locator('.feedback.ok').count());
     await page.locator('#cont').click();
   }
@@ -239,5 +246,109 @@ test('flashcards can read each hanzi aloud automatically', async () => {
   const said = await page.evaluate(() => window.__said);
   const first = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].cards.slice(0, 2).map((c) => c.h));
   assert.deepEqual(said, first);
+  assert.deepEqual(errors, []);
+});
+
+const stubSpeech = (page) => page.evaluate(() => {
+  window.__said = [];
+  window.speechSynthesis.speak = (u) => window.__said.push(u.text);
+});
+const lastSaid = (page) => page.evaluate(() => window.__said.at(-1));
+
+test('listen: hear a word and pick it, then type its pinyin', async () => {
+  const { page, errors } = await open();
+  await stubSpeech(page);
+  const id = await deckId(page);
+  await page.goto(`${URL}#listen/${id}`);
+  await page.waitForSelector('.opt');
+  await shot(page, '10-listen');
+  for (let k = 0; k < 10; k++) {
+    const h = await lastSaid(page);
+    // Choices show plain hanzi with no tone colours or pinyin, so only the ear can tell.
+    assert.equal(await page.locator('.opt .t1, .opt .t2, .opt .t3, .opt .t4, .opt .pyb').count(), 0);
+    await (await exactOpt(page, h)).click();
+    assert.ok(await page.locator('.feedback.ok').count(), `picked ${h}`);
+    await page.locator('#cont').click();
+  }
+  assert.match(await page.locator('.score').innerText(), /100%/);
+  await page.locator('#lmode').click();
+  await page.waitForSelector('#ans');
+  const h = await lastSaid(page);
+  const c = await card(page, h);
+  await page.fill('#ans', syllables(c.p).map((x) => baseOf(x.text) + toneOf(x.text)).join(' '));
+  await page.keyboard.press('Enter');
+  assert.ok(await page.locator('.feedback.ok').count(), `typed ${c.p}`);
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).set.listenMode), 'py');
+  await noOverflow(page);
+  assert.deepEqual(errors, []);
+});
+
+test('tones: mark each syllable, wrong tones are shown', async () => {
+  const { page, errors } = await open(360);
+  await stubSpeech(page);
+  const id = await deckId(page);
+  await page.goto(`${URL}#tones/${id}`);
+  await page.waitForSelector('.tone-col');
+  for (let k = 0; k < 10; k++) {
+    const c = await card(page, await lastSaid(page));
+    const tones = syllables(c.p.split('/')[0]).map((x) => toneOf(x.text));
+    assert.equal(await page.locator('.tone-col').count(), tones.length, c.p);
+    assert.ok(await page.locator('#check').isDisabled());
+    if (k === 0) {
+      // Get the first one wrong on purpose: every syllable one tone off.
+      for (const [n, t] of toneTargets(c.p, c.h).entries()) await page.locator(`.tone-col[data-k="${n}"] [data-t="${[1, 2, 3, 4, 5].find((x) => !t.accept.includes(x))}"]`).click();
+      await shot(page, '11-tones');
+      await page.locator('#check').click();
+      assert.ok(await page.locator('.feedback.bad').count());
+      assert.ok(await page.locator('.tone-col.wrong').count());
+    } else {
+      for (const t of tones) await page.keyboard.press(String(t));
+      await page.locator('#check').click();
+      assert.ok(await page.locator('.feedback.ok').count(), c.p);
+    }
+    await page.locator('#cont').click();
+  }
+  assert.match(await page.locator('.score').innerText(), /90%/);
+  await noOverflow(page);
+  assert.deepEqual(errors, []);
+});
+
+test('write: drawing each stroke along its path completes the hanzi', async () => {
+  const { page, errors } = await open();
+  await stubSpeech(page);
+  const id = await deckId(page);
+  await page.evaluate((id) => { // a one-card set keeps the test short
+    const s = JSON.parse(localStorage.getItem('kartu-mandarin.v1'));
+    const d = s.decks.find((x) => x.id === id);
+    d.cards = d.cards.filter((c) => c.h === '你好');
+    localStorage.setItem('kartu-mandarin.v1', JSON.stringify(s));
+  }, id);
+  await page.goto(URL);
+  await page.goto(`${URL}#write/${id}`);
+  for (const ch of ['你', '好']) {
+    // The next hanzi gets a fresh drawing board shortly after the previous one is finished.
+    await page.waitForFunction(() => { const s = document.querySelector('#pad svg'); return s && !s.dataset.used && s.querySelector(':scope > g path'); });
+    await page.evaluate(() => { document.querySelector('#pad svg').dataset.used = '1'; });
+    const data = await page.evaluate((ch) => fetch(`hanzi/${ch.codePointAt(0).toString(16)}.json`).then((r) => r.json()), ch);
+    if (ch === '你') await shot(page, '12-write');
+    for (const median of data.medians) {
+      const pts = await page.evaluate((median) => {
+        const svg = document.querySelector('#pad svg');
+        const ctm = svg.querySelector(':scope > g path').getScreenCTM();
+        return median.map(([x, y]) => { const p = new DOMPoint(x, y).matrixTransform(ctm); return [p.x, p.y]; });
+      }, median);
+      await page.mouse.move(...pts[0]);
+      await page.mouse.down();
+      for (const p of pts.slice(1)) await page.mouse.move(...p, { steps: 4 });
+      await page.mouse.up();
+      await page.waitForTimeout(120);
+    }
+    await page.waitForSelector(`#wdone .good >> text=${ch}`);
+  }
+  await page.waitForSelector('.feedback.ok');
+  assert.match(await page.locator('.feedback').innerText(), /Sempurna/);
+  await shot(page, '13-write-done');
+  await page.locator('#cont').click();
+  assert.match(await page.locator('.score').innerText(), /100%/);
   assert.deepEqual(errors, []);
 });
