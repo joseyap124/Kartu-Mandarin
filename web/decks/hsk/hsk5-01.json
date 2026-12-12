@@ -2,73 +2,84 @@
  "id": "hsk5-01",
  "title": "HSK 5 · Bab 1: Salam & Ungkapan",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2001",
    "h": "哎",
    "p": "āi",
-   "m": "hei, aduh (seruan)"
+   "m": "hei, aduh (seruan)",
+   "ex": "哎，你等等我！ Āi, nǐ děngdeng wǒ! — Hei, tunggu aku!"
   },
   {
    "id": "2002",
    "h": "哎呀",
    "p": "āiyā",
-   "m": "aduh, astaga"
+   "m": "aduh, astaga",
+   "ex": "哎呀，我忘带钥匙了！ Āiyā, wǒ wàng dài yàoshi le! — Aduh, aku lupa bawa kunci!"
   },
   {
    "id": "2003",
    "h": "唉",
    "p": "ài",
-   "m": "ah, aduh (mengeluh)"
+   "m": "ah, aduh (mengeluh)",
+   "ex": "唉，又下雨了。 Ài, yòu xià yǔ le. — Ah, hujan lagi."
   },
   {
    "id": "2075",
    "h": "不要紧",
    "p": "búyàojǐn",
-   "m": "tidak apa-apa, tidak serius"
+   "m": "tidak apa-apa, tidak serius",
+   "ex": "只是小感冒，不要紧。 Zhǐ shì xiǎo gǎnmào, búyàojǐn. — Hanya flu ringan, tidak apa-apa."
   },
   {
    "id": "2414",
    "h": "恭喜",
    "p": "gōngxǐ",
-   "m": "selamat (mengucapkan)"
+   "m": "selamat (mengucapkan)",
+   "ex": "恭喜你考上了大学！ Gōngxǐ nǐ kǎoshangle dàxué! — Selamat kamu diterima di universitas!"
   },
   {
    "id": "2436",
    "h": "光临",
    "p": "guānglín",
-   "m": "berkunjung (hormat), selamat datang"
+   "m": "berkunjung (hormat), selamat datang",
+   "ex": "欢迎光临！ Huānyíng guānglín! — Selamat datang!"
   },
   {
    "id": "2446",
    "h": "贵姓",
    "p": "guìxìng",
-   "m": "marga Anda (sopan)"
+   "m": "marga Anda (sopan)",
+   "ex": "请问您贵姓？ Qǐngwèn nín guìxìng? — Boleh tahu marga Anda?"
   },
   {
    "id": "2459",
    "h": "哈",
    "p": "hā",
-   "m": "haha"
+   "m": "haha",
+   "ex": "哈哈，太好笑了！ Hāhā, tài hǎoxiào le! — Haha, lucu sekali!"
   },
   {
    "id": "2807",
    "h": "哦",
    "p": "ò",
-   "m": "oh (paham)"
+   "m": "oh (paham)",
+   "ex": "哦，我明白了。 Ò, wǒ míngbai le. — Oh, aku mengerti."
   },
   {
    "id": "2840",
    "h": "平安",
    "p": "píng’ān",
-   "m": "aman, selamat"
+   "m": "aman, selamat",
+   "ex": "祝你一路平安！ Zhù nǐ yílù píng’ān! — Semoga selamat di perjalanan!"
   },
   {
    "id": "3320",
    "h": "呀",
    "p": "yā",
-   "m": "ah, wah (seruan)"
+   "m": "ah, wah (seruan)",
+   "ex": "呀，下雪了！ Yā, xià xuě le! — Wah, turun salju!"
   }
  ]
 }

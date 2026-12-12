@@ -2,289 +2,336 @@
  "id": "hsk5-35",
  "title": "HSK 5 · Bab 35: Kata Kerja & Tindakan (4/6)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2737",
    "h": "漏",
    "p": "lòu",
-   "m": "bocor"
+   "m": "bocor",
+   "ex": "屋顶漏水了。 Wūdǐng lòu shuǐ le. — Atapnya bocor."
   },
   {
    "id": "2748",
    "h": "骂",
    "p": "mà",
-   "m": "memaki, memarahi"
+   "m": "memaki, memarahi",
+   "ex": "别骂孩子，好好说。 Bié mà háizi, hǎohǎo shuō. — Jangan memarahi anak, bicaralah baik-baik."
   },
   {
    "id": "2750",
    "h": "满足",
    "p": "mǎnzú",
-   "m": "memuaskan, memenuhi"
+   "m": "memuaskan, memenuhi",
+   "ex": "我们会尽量满足顾客的要求。 Wǒmen huì jǐnliàng mǎnzú gùkè de yāoqiú. — Kami akan berusaha memenuhi permintaan pelanggan."
   },
   {
    "id": "2762",
    "h": "迷",
    "p": "mí",
-   "m": "terpikat; tersesat"
+   "m": "terpikat; tersesat",
+   "ex": "他是个电影迷，每周都去电影院。 Tā shì ge diànyǐng mí, měi zhōu dōu qù diànyǐngyuàn. — Dia penggemar film, setiap minggu pergi ke bioskop."
   },
   {
    "id": "2769",
    "h": "面临",
    "p": "miànlín",
-   "m": "menghadapi"
+   "m": "menghadapi",
+   "ex": "公司面临很大的困难。 Gōngsī miànlín hěn dà de kùnnan. — Perusahaan menghadapi kesulitan besar."
   },
   {
    "id": "2770",
    "h": "面向",
    "p": "miànxiàng",
-   "m": "menghadap; ditujukan untuk"
+   "m": "menghadap; ditujukan untuk",
+   "ex": "这本书是面向初学者的。 Zhè běn shū shì miànxiàng chūxuézhě de. — Buku ini ditujukan untuk pemula."
   },
   {
    "id": "2781",
    "h": "摸",
    "p": "mō",
-   "m": "meraba, menyentuh"
+   "m": "meraba, menyentuh",
+   "ex": "请不要摸展品。 Qǐng búyào mō zhǎnpǐn. — Tolong jangan menyentuh barang pameran."
   },
   {
    "id": "2793",
    "h": "闹",
    "p": "nào",
-   "m": "ribut; membuat keributan"
+   "m": "ribut; membuat keributan",
+   "ex": "孩子们在外面闹。 Háizimen zài wàimiàn nào. — Anak-anak membuat keributan di luar."
   },
   {
    "id": "2811",
    "h": "排列",
    "p": "páiliè",
-   "m": "menyusun, berbaris"
+   "m": "menyusun, berbaris",
+   "ex": "请按顺序排列这些句子。 Qǐng àn shùnxù páiliè zhèxiē jùzi. — Silakan susun kalimat-kalimat ini sesuai urutan."
   },
   {
    "id": "2818",
    "h": "培养",
    "p": "péiyǎng",
-   "m": "membina, memupuk"
+   "m": "membina, memupuk",
+   "ex": "我们要培养孩子的阅读习惯。 Wǒmen yào péiyǎng háizi de yuèdú xíguàn. — Kita harus memupuk kebiasaan membaca anak."
   },
   {
    "id": "2819",
    "h": "配",
    "p": "pèi",
-   "m": "mencocokkan; serasi, pantas"
+   "m": "mencocokkan; serasi, pantas",
+   "ex": "这件衣服配这条裤子很好看。 Zhè jiàn yīfu pèi zhè tiáo kùzi hěn hǎokàn. — Baju ini serasi dengan celana ini."
   },
   {
    "id": "2823",
    "h": "碰",
    "p": "pèng",
-   "m": "menyentuh, menabrak"
+   "m": "menyentuh, menabrak",
+   "ex": "别碰我的东西。 Bié pèng wǒ de dōngxi. — Jangan sentuh barang-barangku."
   },
   {
    "id": "2824",
    "h": "碰见",
    "p": "pèngjiàn",
-   "m": "bertemu (tak sengaja)"
+   "m": "bertemu (tak sengaja)",
+   "ex": "我在超市碰见了老同学。 Wǒ zài chāoshì pèngjiànle lǎo tóngxué. — Aku tak sengaja bertemu teman lama di supermarket."
   },
   {
    "id": "2830",
    "h": "拼",
    "p": "pīn",
-   "m": "menyatukan, menyusun; berjuang keras"
+   "m": "menyatukan, menyusun; berjuang keras",
+   "ex": "我们把两张桌子拼在一起吧。 Wǒmen bǎ liǎng zhāng zhuōzi pīn zài yìqǐ ba. — Ayo kita satukan dua meja ini."
   },
   {
    "id": "2839",
    "h": "凭",
    "p": "píng",
-   "m": "mengandalkan; berdasarkan"
+   "m": "mengandalkan; berdasarkan",
+   "ex": "凭票进场。 Píng piào jìn chǎng. — Masuk dengan menunjukkan tiket."
   },
   {
    "id": "2843",
    "h": "凭借",
    "p": "píngjiè",
-   "m": "mengandalkan"
+   "m": "mengandalkan",
+   "ex": "他凭借自己的努力获得了成功。 Tā píngjiè zìjǐ de nǔlì huòdéle chénggōng. — Dia meraih sukses dengan mengandalkan usahanya sendiri."
   },
   {
    "id": "2848",
    "h": "破坏",
    "p": "pòhuài",
-   "m": "merusak"
+   "m": "merusak",
+   "ex": "不要破坏公共设施。 Búyào pòhuài gōnggòng shèshī. — Jangan merusak fasilitas umum."
   },
   {
    "id": "2849",
    "h": "普及",
    "p": "pǔjí",
-   "m": "memopulerkan, menyebarluaskan"
+   "m": "memopulerkan, menyebarluaskan",
+   "ex": "现在手机已经非常普及了。 Xiànzài shǒujī yǐjīng fēicháng pǔjí le. — Sekarang ponsel sudah sangat umum."
   },
   {
    "id": "2864",
    "h": "前来",
    "p": "qiánlái",
-   "m": "datang (ke sini)"
+   "m": "datang (ke sini)",
+   "ex": "感谢各位前来参加。 Gǎnxiè gè wèi qiánlái cānjiā. — Terima kasih kepada semuanya yang sudah datang."
   },
   {
    "id": "2874",
    "h": "抢",
    "p": "qiǎng",
-   "m": "merebut, merampas"
+   "m": "merebut, merampas",
+   "ex": "他的包被人抢了。 Tā de bāo bèi rén qiǎng le. — Tasnya dirampas orang."
   },
   {
    "id": "2905",
    "h": "缺乏",
    "p": "quēfá",
-   "m": "kekurangan"
+   "m": "kekurangan",
+   "ex": "他缺乏工作经验。 Tā quēfá gōngzuò jīngyàn. — Dia kurang pengalaman kerja."
   },
   {
    "id": "2906",
    "h": "确保",
    "p": "quèbǎo",
-   "m": "memastikan, menjamin"
+   "m": "memastikan, menjamin",
+   "ex": "我们要确保大家的安全。 Wǒmen yào quèbǎo dàjiā de ānquán. — Kita harus memastikan keselamatan semua orang."
   },
   {
    "id": "2912",
    "h": "绕",
    "p": "rào",
-   "m": "memutari, melilit"
+   "m": "memutari, melilit",
+   "ex": "我们绕湖走了一圈。 Wǒmen rào hú zǒule yì quān. — Kami berjalan memutari danau satu kali."
   },
   {
    "id": "2928",
    "h": "忍",
    "p": "rěn",
-   "m": "menahan, bersabar"
+   "m": "menahan, bersabar",
+   "ex": "我实在忍不住笑了。 Wǒ shízài rěn bu zhù xiào le. — Aku benar-benar tidak bisa menahan tawa."
   },
   {
    "id": "2941",
    "h": "洒",
    "p": "sǎ",
-   "m": "menaburkan, memercikkan"
+   "m": "menaburkan, memercikkan",
+   "ex": "他在地上洒了一些水。 Tā zài dì shang sǎle yìxiē shuǐ. — Dia memercikkan sedikit air ke lantai."
   },
   {
    "id": "2949",
    "h": "扇",
    "p": "shān",
-   "m": "mengipasi"
+   "m": "mengipasi",
+   "ex": "太热了，她不停地扇扇子。 Tài rè le, tā bù tíng de shān shànzi. — Terlalu panas, dia terus mengipasi diri dengan kipas."
   },
   {
    "id": "2962",
    "h": "赏",
    "p": "shǎng",
-   "m": "menikmati; memberi hadiah"
+   "m": "menikmati; memberi hadiah",
+   "ex": "中秋节我们一起赏月。 Zhōngqiūjié wǒmen yìqǐ shǎng yuè. — Saat Festival Pertengahan Musim Gugur kami menikmati bulan bersama."
   },
   {
    "id": "2964",
    "h": "上升",
    "p": "shàngshēng",
-   "m": "naik, meningkat"
+   "m": "naik, meningkat",
+   "ex": "气温开始上升了。 Qìwēn kāishǐ shàngshēng le. — Suhu mulai naik."
   },
   {
    "id": "2967",
    "h": "烧",
    "p": "shāo",
-   "m": "membakar, memasak; demam"
+   "m": "membakar, memasak; demam",
+   "ex": "孩子发烧了，烧到三十九度。 Háizi fāshāo le, shāodào sānshíjiǔ dù. — Anak itu demam, sampai tiga puluh sembilan derajat."
   },
   {
    "id": "2973",
    "h": "设计",
    "p": "shèjì",
-   "m": "mendesain; desain"
+   "m": "mendesain; desain",
+   "ex": "这个房子是他设计的。 Zhège fángzi shì tā shèjì de. — Rumah ini dia yang mendesain."
   },
   {
    "id": "2979",
    "h": "伸",
    "p": "shēn",
-   "m": "menjulurkan"
+   "m": "menjulurkan",
+   "ex": "不要把头伸出车窗。 Búyào bǎ tóu shēnchū chēchuāng. — Jangan menjulurkan kepala ke luar jendela mobil."
   },
   {
    "id": "2989",
    "h": "升",
    "p": "shēng",
-   "m": "naik, meningkat"
+   "m": "naik, meningkat",
+   "ex": "太阳升起来了。 Tàiyáng shēng qilai le. — Matahari sudah terbit."
   },
   {
    "id": "2991",
    "h": "生存",
    "p": "shēngcún",
-   "m": "bertahan hidup"
+   "m": "bertahan hidup",
+   "ex": "动物要学会在自然中生存。 Dòngwù yào xuéhuì zài zìrán zhōng shēngcún. — Hewan harus belajar bertahan hidup di alam."
   },
   {
    "id": "2992",
    "h": "生动",
    "p": "shēngdòng",
-   "m": "hidup, menarik (penggambaran)"
+   "m": "hidup, menarik (penggambaran)",
+   "ex": "老师讲课很生动。 Lǎoshī jiǎng kè hěn shēngdòng. — Guru mengajar dengan sangat menarik."
   },
   {
    "id": "3008",
    "h": "失误",
    "p": "shīwù",
-   "m": "melakukan kesalahan; kekeliruan"
+   "m": "melakukan kesalahan; kekeliruan",
+   "ex": "他在比赛中出现了失误。 Tā zài bǐsài zhōng chūxiànle shīwù. — Dia melakukan kesalahan dalam pertandingan."
   },
   {
    "id": "3020",
    "h": "实现",
    "p": "shíxiàn",
-   "m": "mewujudkan"
+   "m": "mewujudkan",
+   "ex": "我终于实现了自己的梦想。 Wǒ zhōngyú shíxiànle zìjǐ de mèngxiǎng. — Aku akhirnya mewujudkan impianku."
   },
   {
    "id": "3026",
    "h": "使得",
    "p": "shǐde",
-   "m": "membuat, menyebabkan"
+   "m": "membuat, menyebabkan",
+   "ex": "大雨使得比赛推迟了。 Dàyǔ shǐde bǐsài tuīchí le. — Hujan deras membuat pertandingan ditunda."
   },
   {
    "id": "3039",
    "h": "试验",
    "p": "shìyàn",
-   "m": "menguji coba"
+   "m": "menguji coba",
+   "ex": "新药正在试验中。 Xīn yào zhèngzài shìyàn zhōng. — Obat baru sedang diuji coba."
   },
   {
    "id": "3041",
    "h": "试用",
    "p": "shìyòng",
-   "m": "mencoba pakai, uji coba"
+   "m": "mencoba pakai, uji coba",
+   "ex": "这个软件可以免费试用一个月。 Zhège ruǎnjiàn kěyǐ miǎnfèi shìyòng yí ge yuè. — Aplikasi ini bisa dicoba gratis selama sebulan."
   },
   {
    "id": "3043",
    "h": "收获",
    "p": "shōuhuò",
-   "m": "memanen; hasil, perolehan"
+   "m": "memanen; hasil, perolehan",
+   "ex": "这次旅行我收获很大。 Zhè cì lǚxíng wǒ shōuhuò hěn dà. — Perjalanan ini memberiku banyak hal."
   },
   {
    "id": "3044",
    "h": "收集",
    "p": "shōují",
-   "m": "mengumpulkan"
+   "m": "mengumpulkan",
+   "ex": "他喜欢收集邮票。 Tā xǐhuan shōují yóupiào. — Dia suka mengumpulkan perangko."
   },
   {
    "id": "3065",
    "h": "属于",
    "p": "shǔyú",
-   "m": "termasuk, milik"
+   "m": "termasuk, milik",
+   "ex": "这本书属于图书馆。 Zhè běn shū shǔyú túshūguǎn. — Buku ini milik perpustakaan."
   },
   {
    "id": "3069",
    "h": "摔",
    "p": "shuāi",
-   "m": "jatuh, terjatuh; membanting"
+   "m": "jatuh, terjatuh; membanting",
+   "ex": "他骑车时摔倒了。 Tā qí chē shí shuāidǎo le. — Dia terjatuh saat naik sepeda."
   },
   {
    "id": "3074",
    "h": "顺",
    "p": "shùn",
-   "m": "mengikuti; sepanjang; lancar"
+   "m": "mengikuti; sepanjang; lancar",
+   "ex": "顺着这条路一直走就到了。 Shùnzhe zhè tiáo lù yìzhí zǒu jiù dào le. — Ikuti jalan ini lurus terus dan kamu akan sampai."
   },
   {
    "id": "3084",
    "h": "搜",
    "p": "sōu",
-   "m": "mencari, menggeledah"
+   "m": "mencari, menggeledah",
+   "ex": "警察搜了他的包。 Jǐngchá sōule tā de bāo. — Polisi menggeledah tasnya."
   },
   {
    "id": "3088",
    "h": "随",
    "p": "suí",
-   "m": "mengikuti"
+   "m": "mengikuti",
+   "ex": "你随我来吧。 Nǐ suí wǒ lái ba. — Ikutlah denganku."
   },
   {
    "id": "3094",
    "h": "损害",
    "p": "sǔnhài",
-   "m": "merusak, merugikan"
+   "m": "merusak, merugikan",
+   "ex": "抽烟会损害健康。 Chōuyān huì sǔnhài jiànkāng. — Merokok bisa merusak kesehatan."
   }
  ]
 }

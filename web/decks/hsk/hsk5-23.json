@@ -2,187 +2,217 @@
  "id": "hsk5-23",
  "title": "HSK 5 · Bab 23: Perasaan & Sifat (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2889",
    "h": "情感",
    "p": "qínggǎn",
-   "m": "emosi, perasaan"
+   "m": "emosi, perasaan",
+   "ex": "这首诗表达了作者的情感。 Zhè shǒu shī biǎodále zuòzhě de qínggǎn. — Puisi ini mengungkapkan perasaan penulis."
   },
   {
    "id": "2891",
    "h": "情绪",
    "p": "qíngxù",
-   "m": "emosi, suasana hati"
+   "m": "emosi, suasana hati",
+   "ex": "他今天情绪不太好。 Tā jīntiān qíngxù bú tài hǎo. — Suasana hatinya hari ini kurang baik."
   },
   {
    "id": "2913",
    "h": "热爱",
    "p": "rè’ài",
-   "m": "sangat mencintai"
+   "m": "sangat mencintai",
+   "ex": "他热爱自己的工作。 Tā rè’ài zìjǐ de gōngzuò. — Dia sangat mencintai pekerjaannya."
   },
   {
    "id": "2915",
    "h": "热烈",
    "p": "rèliè",
-   "m": "meriah, hangat"
+   "m": "meriah, hangat",
+   "ex": "观众热烈欢迎他们。 Guānzhòng rèliè huānyíng tāmen. — Penonton menyambut mereka dengan meriah."
   },
   {
    "id": "2916",
    "h": "热心",
    "p": "rèxīn",
-   "m": "antusias, suka menolong"
+   "m": "antusias, suka menolong",
+   "ex": "邻居很热心，经常帮助我们。 Línjū hěn rèxīn, jīngcháng bāngzhù wǒmen. — Tetangga sangat suka menolong, sering membantu kami."
   },
   {
    "id": "2946",
    "h": "傻",
    "p": "shǎ",
-   "m": "bodoh, tolol"
+   "m": "bodoh, tolol",
+   "ex": "你真傻，他在骗你呢。 Nǐ zhēn shǎ, tā zài piàn nǐ ne. — Kamu bodoh sekali, dia sedang menipumu."
   },
   {
    "id": "2953",
    "h": "善良",
    "p": "shànliáng",
-   "m": "baik hati"
+   "m": "baik hati",
+   "ex": "她是一个善良的姑娘。 Tā shì yí ge shànliáng de gūniang. — Dia gadis yang baik hati."
   },
   {
    "id": "2970",
    "h": "舍不得",
    "p": "shěbude",
-   "m": "tidak rela, berat hati"
+   "m": "tidak rela, berat hati",
+   "ex": "要离开了，我真舍不得你们。 Yào líkāi le, wǒ zhēn shěbude nǐmen. — Akan berpisah, aku sungguh berat hati meninggalkan kalian."
   },
   {
    "id": "2971",
    "h": "舍得",
    "p": "shěde",
-   "m": "rela, tidak sayang"
+   "m": "rela, tidak sayang",
+   "ex": "她舍得花钱买书。 Tā shěde huā qián mǎi shū. — Dia rela mengeluarkan uang untuk membeli buku."
   },
   {
    "id": "3005",
    "h": "失恋",
    "p": "shīliàn",
-   "m": "patah hati, putus cinta"
+   "m": "patah hati, putus cinta",
+   "ex": "他失恋了，心情很不好。 Tā shīliàn le, xīnqíng hěn bù hǎo. — Dia patah hati, suasana hatinya sangat buruk."
   },
   {
    "id": "3087",
    "h": "酸甜苦辣",
    "p": "suān-tián-kǔ-là",
-   "m": "manis asam pahit pedas, suka duka kehidupan"
+   "m": "manis asam pahit pedas, suka duka kehidupan",
+   "ex": "生活中有酸甜苦辣。 Shēnghuó zhōng yǒu suān-tián-kǔ-là. — Dalam hidup ada manis asam pahit pedasnya."
   },
   {
    "id": "3092",
    "h": "随意",
    "p": "suíyì",
-   "m": "sesuka hati"
+   "m": "sesuka hati",
+   "ex": "大家随意坐吧。 Dàjiā suíyì zuò ba. — Silakan semua duduk sesuka hati."
   },
   {
    "id": "3131",
    "h": "调皮",
    "p": "tiáopí",
-   "m": "nakal, jahil"
+   "m": "nakal, jahil",
+   "ex": "这个孩子很调皮。 Zhège háizi hěn tiáopí. — Anak ini sangat nakal."
   },
   {
    "id": "3142",
    "h": "同情",
    "p": "tóngqíng",
-   "m": "bersimpati, kasihan"
+   "m": "bersimpati, kasihan",
+   "ex": "大家都很同情他的遭遇。 Dàjiā dōu hěn tóngqíng tā de zāoyù. — Semua orang bersimpati atas nasib yang dialaminya."
   },
   {
    "id": "3253",
    "h": "想念",
    "p": "xiǎngniàn",
-   "m": "merindukan"
+   "m": "merindukan",
+   "ex": "我很想念家乡的饭菜。 Wǒ hěn xiǎngniàn jiāxiāng de fàncài. — Aku sangat merindukan masakan kampung halaman."
   },
   {
    "id": "3277",
    "h": "心理",
    "p": "xīnlǐ",
-   "m": "psikologi, kejiwaan"
+   "m": "psikologi, kejiwaan",
+   "ex": "他在大学研究心理学。 Tā zài dàxué yánjiū xīnlǐxué. — Dia meneliti psikologi di universitas."
   },
   {
    "id": "3280",
    "h": "欣赏",
    "p": "xīnshǎng",
-   "m": "menikmati, mengagumi"
+   "m": "menikmati, mengagumi",
+   "ex": "我们一起欣赏这幅画吧。 Wǒmen yìqǐ xīnshǎng zhè fú huà ba. — Mari kita nikmati lukisan ini bersama."
   },
   {
    "id": "3281",
    "h": "心态",
    "p": "xīntài",
-   "m": "sikap mental"
+   "m": "sikap mental",
+   "ex": "保持良好的心态很重要。 Bǎochí liánghǎo de xīntài hěn zhòngyào. — Menjaga sikap mental yang baik sangat penting."
   },
   {
    "id": "3298",
    "h": "幸运",
    "p": "xìngyùn",
-   "m": "keberuntungan; beruntung"
+   "m": "keberuntungan; beruntung",
+   "ex": "能认识你，我很幸运。 Néng rènshi nǐ, wǒ hěn xìngyùn. — Aku beruntung bisa mengenalmu."
   },
   {
    "id": "3305",
    "h": "虚心",
    "p": "xūxīn",
-   "m": "rendah hati"
+   "m": "rendah hati",
+   "ex": "他很虚心地听取别人的意见。 Tā hěn xūxīn de tīngqǔ biérén de yìjiàn. — Dia mendengarkan pendapat orang lain dengan rendah hati."
   },
   {
    "id": "3328",
    "h": "严肃",
    "p": "yánsù",
-   "m": "serius, khidmat"
+   "m": "serius, khidmat",
+   "ex": "会议的气氛很严肃。 Huìyì de qìfēn hěn yánsù. — Suasana rapat sangat serius."
   },
   {
    "id": "3356",
    "h": "遗憾",
    "p": "yíhàn",
-   "m": "penyesalan; sayang sekali"
+   "m": "penyesalan; sayang sekali",
+   "ex": "你没能来，真是太遗憾了。 Nǐ méi néng lái, zhēn shì tài yíhàn le. — Sayang sekali kamu tidak bisa datang."
   },
   {
    "id": "3390",
    "h": "勇气",
    "p": "yǒngqì",
-   "m": "keberanian"
+   "m": "keberanian",
+   "ex": "承认错误需要勇气。 Chéngrèn cuòwù xūyào yǒngqì. — Mengakui kesalahan butuh keberanian."
   },
   {
    "id": "3408",
    "h": "犹豫",
    "p": "yóuyù",
-   "m": "ragu-ragu"
+   "m": "ragu-ragu",
+   "ex": "他犹豫了一下，还是同意了。 Tā yóuyùle yíxià, háishi tóngyì le. — Dia ragu sejenak, tapi akhirnya setuju."
   },
   {
    "id": "3439",
    "h": "运气",
    "p": "yùnqi",
-   "m": "keberuntungan, nasib"
+   "m": "keberuntungan, nasib",
+   "ex": "今天运气真好，我中奖了！ Jīntiān yùnqi zhēn hǎo, wǒ zhòngjiǎng le! — Hari ini beruntung sekali, aku menang undian!"
   },
   {
    "id": "3443",
    "h": "在乎",
    "p": "zàihu",
-   "m": "peduli, memedulikan"
+   "m": "peduli, memedulikan",
+   "ex": "我不在乎别人怎么说。 Wǒ bú zàihu biérén zěnme shuō. — Aku tidak peduli apa kata orang lain."
   },
   {
    "id": "3481",
    "h": "真诚",
    "p": "zhēnchéng",
-   "m": "tulus"
+   "m": "tulus",
+   "ex": "谢谢你真诚的帮助。 Xièxie nǐ zhēnchéng de bāngzhù. — Terima kasih atas bantuanmu yang tulus."
   },
   {
    "id": "3542",
    "h": "主动",
    "p": "zhǔdòng",
-   "m": "proaktif"
+   "m": "proaktif",
+   "ex": "他主动帮助新同学。 Tā zhǔdòng bāngzhù xīn tóngxué. — Dia dengan inisiatif sendiri membantu teman baru."
   },
   {
    "id": "3557",
    "h": "专心",
    "p": "zhuānxīn",
-   "m": "fokus, tekun"
+   "m": "fokus, tekun",
+   "ex": "上课要专心听讲。 Shàng kè yào zhuānxīn tīngjiǎng. — Saat pelajaran harus fokus mendengarkan."
   },
   {
    "id": "3598",
    "h": "尊敬",
    "p": "zūnjìng",
-   "m": "menghormati; terhormat"
+   "m": "menghormati; terhormat",
+   "ex": "尊敬的各位来宾，大家好！ Zūnjìng de gè wèi láibīn, dàjiā hǎo! — Para tamu yang terhormat, halo semuanya!"
   }
  ]
 }

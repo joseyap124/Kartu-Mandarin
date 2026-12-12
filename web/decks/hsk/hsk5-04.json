@@ -2,187 +2,217 @@
  "id": "hsk5-04",
  "title": "HSK 5 · Bab 4: Tubuh & Kesehatan (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2010",
    "h": "熬夜",
    "p": "áoyè",
-   "m": "begadang"
+   "m": "begadang",
+   "ex": "经常熬夜对身体不好。 Jīngcháng áoyè duì shēntǐ bù hǎo. — Sering begadang tidak baik untuk tubuh."
   },
   {
    "id": "2036",
    "h": "背",
    "p": "bèi",
-   "m": "punggung; menghafal; membelakangi; sial"
+   "m": "punggung; menghafal; membelakangi; sial",
+   "ex": "我每天背二十个生词。 Wǒ měi tiān bèi èrshí ge shēngcí. — Setiap hari aku menghafal dua puluh kosakata baru."
   },
   {
    "id": "2065",
    "h": "表情",
    "p": "biǎoqíng",
-   "m": "ekspresi wajah"
+   "m": "ekspresi wajah",
+   "ex": "看他的表情，他好像不太高兴。 Kàn tā de biǎoqíng, tā hǎoxiàng bú tài gāoxìng. — Dilihat dari ekspresinya, sepertinya dia kurang senang."
   },
   {
    "id": "2068",
    "h": "病房",
    "p": "bìngfáng",
-   "m": "kamar pasien, bangsal"
+   "m": "kamar pasien, bangsal",
+   "ex": "病房里很安静。 Bìngfáng li hěn ānjìng. — Di kamar pasien sangat tenang."
   },
   {
    "id": "2069",
    "h": "病情",
    "p": "bìngqíng",
-   "m": "kondisi penyakit"
+   "m": "kondisi penyakit",
+   "ex": "医生说他的病情好多了。 Yīshēng shuō tā de bìngqíng hǎo duō le. — Dokter bilang kondisinya sudah jauh membaik."
   },
   {
    "id": "2224",
    "h": "大脑",
    "p": "dànǎo",
-   "m": "otak"
+   "m": "otak",
+   "ex": "多用大脑，少玩手机。 Duō yòng dànǎo, shǎo wán shǒujī. — Lebih banyak gunakan otak, kurangi main ponsel."
   },
   {
    "id": "2266",
    "h": "低头",
    "p": "dītóu",
-   "m": "menundukkan kepala"
+   "m": "menundukkan kepala",
+   "ex": "他不好意思地低头了。 Tā bù hǎoyìsi de dītóu le. — Dia menundukkan kepala karena malu."
   },
   {
    "id": "2429",
    "h": "挂号",
    "p": "guàhào",
-   "m": "mendaftar (di rumah sakit)"
+   "m": "mendaftar (di rumah sakit)",
+   "ex": "看病要先挂号。 Kàn bìng yào xiān guàhào. — Berobat harus mendaftar dulu."
   },
   {
    "id": "2456",
    "h": "过敏",
    "p": "guòmǐn",
-   "m": "alergi"
+   "m": "alergi",
+   "ex": "我对海鲜过敏。 Wǒ duì hǎixiān guòmǐn. — Aku alergi makanan laut."
   },
   {
    "id": "2466",
    "h": "汗水",
    "p": "hànshuǐ",
-   "m": "keringat"
+   "m": "keringat",
+   "ex": "成功需要汗水。 Chénggōng xūyào hànshuǐ. — Kesuksesan butuh keringat."
   },
   {
    "id": "2471",
    "h": "好转",
    "p": "hǎozhuǎn",
-   "m": "membaik"
+   "m": "membaik",
+   "ex": "他的病情开始好转了。 Tā de bìngqíng kāishǐ hǎozhuǎn le. — Kondisi penyakitnya mulai membaik."
   },
   {
    "id": "2488",
    "h": "呼吸",
    "p": "hūxī",
-   "m": "bernapas"
+   "m": "bernapas",
+   "ex": "深呼吸，放松一下。 Shēn hūxī, fàngsōng yíxià. — Tarik napas dalam-dalam, rileks sebentar."
   },
   {
    "id": "2503",
    "h": "缓解",
    "p": "huǎnjiě",
-   "m": "meredakan"
+   "m": "meredakan",
+   "ex": "运动可以缓解压力。 Yùndòng kěyǐ huǎnjiě yālì. — Olahraga bisa meredakan stres."
   },
   {
    "id": "2509",
    "h": "恢复",
    "p": "huīfù",
-   "m": "memulihkan, pulih"
+   "m": "memulihkan, pulih",
+   "ex": "他的身体已经恢复了。 Tā de shēntǐ yǐjīng huīfù le. — Kesehatannya sudah pulih."
   },
   {
    "id": "2524",
    "h": "肌肉",
    "p": "jīròu",
-   "m": "otot"
+   "m": "otot",
+   "ex": "他每天锻炼肌肉。 Tā měi tiān duànliàn jīròu. — Dia melatih ototnya setiap hari."
   },
   {
    "id": "2528",
    "h": "疾病",
    "p": "jíbìng",
-   "m": "penyakit"
+   "m": "penyakit",
+   "ex": "这种疾病可以预防。 Zhè zhǒng jíbìng kěyǐ yùfáng. — Penyakit ini bisa dicegah."
   },
   {
    "id": "2536",
    "h": "急诊",
    "p": "jízhěn",
-   "m": "gawat darurat"
+   "m": "gawat darurat",
+   "ex": "他被送到了急诊室。 Tā bèi sòngdàole jízhěnshì. — Dia dibawa ke ruang gawat darurat."
   },
   {
    "id": "2569",
    "h": "减肥",
    "p": "jiǎnféi",
-   "m": "diet, menurunkan berat badan"
+   "m": "diet, menurunkan berat badan",
+   "ex": "她正在减肥，不吃晚饭。 Tā zhèngzài jiǎnféi, bù chī wǎnfàn. — Dia sedang diet, tidak makan malam."
   },
   {
    "id": "2591",
    "h": "脚步",
    "p": "jiǎobù",
-   "m": "langkah kaki"
+   "m": "langkah kaki",
+   "ex": "我听到了他的脚步声。 Wǒ tīngdàole tā de jiǎobù shēng. — Aku mendengar suara langkah kakinya."
   },
   {
    "id": "2622",
    "h": "精力",
    "p": "jīnglì",
-   "m": "tenaga, energi"
+   "m": "tenaga, energi",
+   "ex": "孩子们的精力很旺盛。 Háizimen de jīnglì hěn wàngshèng. — Tenaga anak-anak sangat berlimpah."
   },
   {
    "id": "2630",
    "h": "救护车",
    "p": "jiùhùchē",
-   "m": "ambulans"
+   "m": "ambulans",
+   "ex": "快叫救护车！ Kuài jiào jiùhùchē! — Cepat panggil ambulans!"
   },
   {
    "id": "2692",
    "h": "泪",
    "p": "lèi",
-   "m": "air mata"
+   "m": "air mata",
+   "ex": "她流下了眼泪。 Tā liúxiàle yǎnlèi. — Dia meneteskan air mata."
   },
   {
    "id": "2694",
    "h": "泪水",
    "p": "lèishuǐ",
-   "m": "air mata"
+   "m": "air mata",
+   "ex": "她的眼里充满了泪水。 Tā de yǎn li chōngmǎnle lèishuǐ. — Matanya penuh dengan air mata."
   },
   {
    "id": "2715",
    "h": "脸色",
    "p": "liǎnsè",
-   "m": "raut muka, warna wajah"
+   "m": "raut muka, warna wajah",
+   "ex": "你的脸色不太好，生病了吗？ Nǐ de liǎnsè bú tài hǎo, shēngbìng le ma? — Wajahmu pucat, apakah kamu sakit?"
   },
   {
    "id": "2733",
    "h": "流感",
    "p": "liúgǎn",
-   "m": "flu, influenza"
+   "m": "flu, influenza",
+   "ex": "冬天容易得流感。 Dōngtiān róngyì dé liúgǎn. — Musim dingin mudah terkena flu."
   },
   {
    "id": "2761",
    "h": "门诊",
    "p": "ménzhěn",
-   "m": "rawat jalan"
+   "m": "rawat jalan",
+   "ex": "门诊早上八点开始。 Ménzhěn zǎoshang bā diǎn kāishǐ. — Rawat jalan mulai jam delapan pagi."
   },
   {
    "id": "2786",
    "h": "目光",
    "p": "mùguāng",
-   "m": "pandangan mata"
+   "m": "pandangan mata",
+   "ex": "大家的目光都集中在他身上。 Dàjiā de mùguāng dōu jízhōng zài tā shēn shang. — Pandangan semua orang tertuju padanya."
   },
   {
    "id": "2799",
    "h": "年纪",
    "p": "niánjì",
-   "m": "umur, usia"
+   "m": "umur, usia",
+   "ex": "爷爷年纪大了，耳朵不好。 Yéye niánjì dà le, ěrduo bù hǎo. — Kakek sudah tua, pendengarannya kurang baik."
   },
   {
    "id": "2875",
    "h": "抢救",
    "p": "qiǎngjiù",
-   "m": "menyelamatkan (nyawa)"
+   "m": "menyelamatkan (nyawa)",
+   "ex": "医生正在抢救病人。 Yīshēng zhèngzài qiǎngjiù bìngrén. — Dokter sedang menyelamatkan nyawa pasien."
   },
   {
    "id": "2897",
    "h": "去世",
    "p": "qùshì",
-   "m": "meninggal dunia"
+   "m": "meninggal dunia",
+   "ex": "他爷爷去年去世了。 Tā yéye qùnián qùshì le. — Kakeknya meninggal dunia tahun lalu."
   }
  ]
 }

@@ -2,181 +2,210 @@
  "id": "hsk5-05",
  "title": "HSK 5 · Bab 5: Tubuh & Kesehatan (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2926",
    "h": "人体",
    "p": "réntǐ",
-   "m": "tubuh manusia"
+   "m": "tubuh manusia",
+   "ex": "人体百分之七十是水。 Réntǐ bǎi fēn zhī qīshí shì shuǐ. — Tujuh puluh persen tubuh manusia adalah air."
   },
   {
    "id": "2956",
    "h": "伤",
    "p": "shāng",
-   "m": "luka; melukai"
+   "m": "luka; melukai",
+   "ex": "他的腿受伤了。 Tā de tuǐ shòu shāng le. — Kakinya terluka."
   },
   {
    "id": "2957",
    "h": "伤害",
    "p": "shānghài",
-   "m": "melukai, merugikan"
+   "m": "melukai, merugikan",
+   "ex": "你的话伤害了她。 Nǐ de huà shānghàile tā. — Perkataanmu menyakiti hatinya."
   },
   {
    "id": "2980",
    "h": "身材",
    "p": "shēncái",
-   "m": "bentuk tubuh"
+   "m": "bentuk tubuh",
+   "ex": "她的身材很好。 Tā de shēncái hěn hǎo. — Bentuk tubuhnya sangat bagus."
   },
   {
    "id": "3006",
    "h": "失眠",
    "p": "shīmián",
-   "m": "susah tidur, insomnia"
+   "m": "susah tidur, insomnia",
+   "ex": "我最近经常失眠。 Wǒ zuìjìn jīngcháng shīmián. — Akhir-akhir ini aku sering susah tidur."
   },
   {
    "id": "3050",
    "h": "手术",
    "p": "shǒushù",
-   "m": "operasi (bedah); mengoperasi"
+   "m": "operasi (bedah); mengoperasi",
+   "ex": "他明天要做手术。 Tā míngtiān yào zuò shǒushù. — Besok dia akan dioperasi."
   },
   {
    "id": "3053",
    "h": "手指",
    "p": "shǒuzhǐ",
-   "m": "jari tangan"
+   "m": "jari tangan",
+   "ex": "她的手指又细又长。 Tā de shǒuzhǐ yòu xì yòu cháng. — Jari-jarinya ramping dan panjang."
   },
   {
    "id": "3073",
    "h": "睡眠",
    "p": "shuìmián",
-   "m": "tidur (istirahat)"
+   "m": "tidur (istirahat)",
+   "ex": "充足的睡眠对健康很重要。 Chōngzú de shuìmián duì jiànkāng hěn zhòngyào. — Tidur yang cukup sangat penting untuk kesehatan."
   },
   {
    "id": "3112",
    "h": "疼痛",
    "p": "téngtòng",
-   "m": "sakit, nyeri"
+   "m": "sakit, nyeri",
+   "ex": "吃了药以后，疼痛减轻了。 Chīle yào yǐhòu, téngtòng jiǎnqīng le. — Setelah minum obat, rasa sakitnya berkurang."
   },
   {
    "id": "3120",
    "h": "体力",
    "p": "tǐlì",
-   "m": "tenaga fisik"
+   "m": "tenaga fisik",
+   "ex": "爬山很消耗体力。 Pá shān hěn xiāohào tǐlì. — Mendaki gunung sangat menguras tenaga fisik."
   },
   {
    "id": "3146",
    "h": "痛苦",
    "p": "tòngkǔ",
-   "m": "menderita, sakit"
+   "m": "menderita, sakit",
+   "ex": "失去亲人是很痛苦的。 Shīqù qīnrén shì hěn tòngkǔ de. — Kehilangan keluarga sangat menyakitkan."
   },
   {
    "id": "3194",
    "h": "胃",
    "p": "wèi",
-   "m": "lambung"
+   "m": "lambung",
+   "ex": "我的胃不舒服。 Wǒ de wèi bù shūfu. — Lambungku tidak enak."
   },
   {
    "id": "3324",
    "h": "牙齿",
    "p": "yáchǐ",
-   "m": "gigi"
+   "m": "gigi",
+   "ex": "每天要刷两次牙齿。 Měi tiān yào shuā liǎng cì yáchǐ. — Setiap hari harus menyikat gigi dua kali."
   },
   {
    "id": "3330",
    "h": "眼",
    "p": "yǎn",
-   "m": "mata; (kata satuan untuk sumur, pandangan)"
+   "m": "mata; (kata satuan untuk sumur, pandangan)",
+   "ex": "他看了我一眼，没说话。 Tā kànle wǒ yì yǎn, méi shuōhuà. — Dia melirikku sekilas, tidak berkata apa-apa."
   },
   {
    "id": "3332",
    "h": "眼泪",
    "p": "yǎnlèi",
-   "m": "air mata"
+   "m": "air mata",
+   "ex": "她感动得流下了眼泪。 Tā gǎndòng de liúxiàle yǎnlèi. — Dia terharu sampai meneteskan air mata."
   },
   {
    "id": "3335",
    "h": "腰",
    "p": "yāo",
-   "m": "pinggang"
+   "m": "pinggang",
+   "ex": "坐了一天，我的腰很疼。 Zuòle yì tiān, wǒ de yāo hěn téng. — Duduk seharian, pinggangku sangat sakit."
   },
   {
    "id": "3340",
    "h": "药品",
    "p": "yàopǐn",
-   "m": "obat-obatan"
+   "m": "obat-obatan",
+   "ex": "药品要放在孩子拿不到的地方。 Yàopǐn yào fàng zài háizi ná bu dào de dìfang. — Obat-obatan harus disimpan di tempat yang tidak terjangkau anak."
   },
   {
    "id": "3341",
    "h": "药物",
    "p": "yàowù",
-   "m": "obat-obatan"
+   "m": "obat-obatan",
+   "ex": "这种药物有副作用。 Zhè zhǒng yàowù yǒu fùzuòyòng. — Obat jenis ini punya efek samping."
   },
   {
    "id": "3348",
    "h": "医疗",
    "p": "yīliáo",
-   "m": "pengobatan, medis"
+   "m": "pengobatan, medis",
+   "ex": "这里的医疗条件很好。 Zhèli de yīliáo tiáojiàn hěn hǎo. — Fasilitas medis di sini sangat baik."
   },
   {
    "id": "3350",
    "h": "医学",
    "p": "yīxué",
-   "m": "ilmu kedokteran"
+   "m": "ilmu kedokteran",
+   "ex": "她在大学学医学。 Tā zài dàxué xué yīxué. — Dia belajar ilmu kedokteran di universitas."
   },
   {
    "id": "3380",
    "h": "营养",
    "p": "yíngyǎng",
-   "m": "gizi, nutrisi"
+   "m": "gizi, nutrisi",
+   "ex": "早餐要吃得有营养。 Zǎocān yào chī de yǒu yíngyǎng. — Sarapan harus bergizi."
   },
   {
    "id": "3477",
    "h": "着凉",
    "p": "zháoliáng",
-   "m": "masuk angin"
+   "m": "masuk angin",
+   "ex": "晚上冷，别着凉了。 Wǎnshang lěng, bié zháoliáng le. — Malam hari dingin, jangan sampai masuk angin."
   },
   {
    "id": "3486",
    "h": "诊断",
    "p": "zhěnduàn",
-   "m": "mendiagnosis"
+   "m": "mendiagnosis",
+   "ex": "医生诊断他得了感冒。 Yīshēng zhěnduàn tā déle gǎnmào. — Dokter mendiagnosisnya terkena flu."
   },
   {
    "id": "3509",
    "h": "治",
    "p": "zhì",
-   "m": "mengobati; mengatur"
+   "m": "mengobati; mengatur",
+   "ex": "这种病很难治。 Zhè zhǒng bìng hěn nán zhì. — Penyakit ini sulit diobati."
   },
   {
    "id": "3515",
    "h": "治疗",
    "p": "zhìliáo",
-   "m": "mengobati; pengobatan"
+   "m": "mengobati; pengobatan",
+   "ex": "他在医院接受治疗。 Tā zài yīyuàn jiēshòu zhìliáo. — Dia menjalani pengobatan di rumah sakit."
   },
   {
    "id": "3527",
    "h": "中药",
    "p": "zhōngyào",
-   "m": "obat tradisional Tiongkok"
+   "m": "obat tradisional Tiongkok",
+   "ex": "中药的味道很苦。 Zhōngyào de wèidào hěn kǔ. — Rasa obat tradisional Tiongkok sangat pahit."
   },
   {
    "id": "3528",
    "h": "中医",
    "p": "zhōngyī",
-   "m": "pengobatan tradisional Tiongkok"
+   "m": "pengobatan tradisional Tiongkok",
+   "ex": "她去看中医了。 Tā qù kàn zhōngyī le. — Dia pergi berobat ke tabib tradisional Tiongkok."
   },
   {
    "id": "3569",
    "h": "姿势",
    "p": "zīshì",
-   "m": "postur, sikap tubuh"
+   "m": "postur, sikap tubuh",
+   "ex": "写字的时候要注意姿势。 Xiě zì de shíhou yào zhùyì zīshì. — Saat menulis harus memperhatikan postur tubuh."
   },
   {
    "id": "3594",
    "h": "嘴巴",
    "p": "zuǐba",
-   "m": "mulut"
+   "m": "mulut",
+   "ex": "把嘴巴张开，说“啊”。 Bǎ zuǐba zhāngkāi, shuō “ā”. — Buka mulutmu, katakan \"a\"."
   }
  ]
 }

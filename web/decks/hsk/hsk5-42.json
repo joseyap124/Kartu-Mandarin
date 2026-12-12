@@ -2,247 +2,287 @@
  "id": "hsk5-42",
  "title": "HSK 5 · Bab 42: Benda & Konsep Umum (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2783",
    "h": "模式",
    "p": "móshì",
-   "m": "pola, model"
+   "m": "pola, model",
+   "ex": "这是一种新的商业模式。 Zhè shì yì zhǒng xīn de shāngyè móshì. — Ini adalah model bisnis baru."
   },
   {
    "id": "2834",
    "h": "品质",
    "p": "pǐnzhì",
-   "m": "kualitas"
+   "m": "kualitas",
+   "ex": "这家店的产品品质很好。 Zhè jiā diàn de chǎnpǐn pǐnzhì hěn hǎo. — Kualitas produk toko ini sangat bagus."
   },
   {
    "id": "2835",
    "h": "品种",
    "p": "pǐnzhǒng",
-   "m": "jenis, varietas"
+   "m": "jenis, varietas",
+   "ex": "这种苹果是新品种。 Zhè zhǒng píngguǒ shì xīn pǐnzhǒng. — Apel ini adalah varietas baru."
   },
   {
    "id": "2854",
    "h": "奇迹",
    "p": "qíjì",
-   "m": "keajaiban"
+   "m": "keajaiban",
+   "ex": "他能活下来真是一个奇迹。 Tā néng huó xialai zhēn shì yí ge qíjì. — Dia bisa selamat sungguh sebuah keajaiban."
   },
   {
    "id": "2888",
    "h": "轻重",
    "p": "qīngzhòng",
-   "m": "berat ringan, prioritas"
+   "m": "berat ringan, prioritas",
+   "ex": "做事要分清轻重。 Zuò shì yào fēnqīng qīngzhòng. — Bekerja harus bisa membedakan mana yang penting."
   },
   {
    "id": "2890",
    "h": "情景",
    "p": "qíngjǐng",
-   "m": "situasi, pemandangan"
+   "m": "situasi, pemandangan",
+   "ex": "我还记得第一次见面的情景。 Wǒ hái jìde dì yī cì jiànmiàn de qíngjǐng. — Aku masih ingat suasana saat pertama kali bertemu."
   },
   {
    "id": "2895",
    "h": "趋势",
    "p": "qūshì",
-   "m": "kecenderungan, tren"
+   "m": "kecenderungan, tren",
+   "ex": "网上购物是一种趋势。 Wǎng shang gòuwù shì yì zhǒng qūshì. — Belanja online adalah sebuah tren."
   },
   {
    "id": "2922",
    "h": "人力",
    "p": "rénlì",
-   "m": "tenaga manusia"
+   "m": "tenaga manusia",
+   "ex": "机器代替了很多人力。 Jīqì dàitìle hěn duō rénlì. — Mesin menggantikan banyak tenaga manusia."
   },
   {
    "id": "2943",
    "h": "色彩",
    "p": "sècǎi",
-   "m": "warna, nuansa"
+   "m": "warna, nuansa",
+   "ex": "这幅画的色彩很丰富。 Zhè fú huà de sècǎi hěn fēngfù. — Warna lukisan ini sangat kaya."
   },
   {
    "id": "3015",
    "h": "实力",
    "p": "shílì",
-   "m": "kekuatan nyata, kemampuan"
+   "m": "kekuatan nyata, kemampuan",
+   "ex": "这支球队的实力很强。 Zhè zhī qiúduì de shílì hěn qiáng. — Kekuatan tim ini sangat besar."
   },
   {
    "id": "3035",
    "h": "事实",
    "p": "shìshí",
-   "m": "fakta"
+   "m": "fakta",
+   "ex": "事实证明，他的判断没错。 Shìshí zhèngmíng, tā de pànduàn méi cuò. — Fakta membuktikan penilaiannya tidak salah."
   },
   {
    "id": "3037",
    "h": "事物",
    "p": "shìwù",
-   "m": "benda, hal"
+   "m": "benda, hal",
+   "ex": "孩子对新事物很好奇。 Háizi duì xīn shìwù hěn hàoqí. — Anak-anak penasaran dengan hal-hal baru."
   },
   {
    "id": "3052",
    "h": "手续",
    "p": "shǒuxù",
-   "m": "prosedur, formalitas"
+   "m": "prosedur, formalitas",
+   "ex": "办签证的手续很麻烦。 Bàn qiānzhèng de shǒuxù hěn máfan. — Prosedur mengurus visa sangat merepotkan."
   },
   {
    "id": "3108",
    "h": "特色",
    "p": "tèsè",
-   "m": "ciri khas"
+   "m": "ciri khas",
+   "ex": "这个城市很有特色。 Zhège chéngshì hěn yǒu tèsè. — Kota ini sangat khas."
   },
   {
    "id": "3111",
    "h": "特征",
    "p": "tèzhēng",
-   "m": "ciri, karakteristik"
+   "m": "ciri, karakteristik",
+   "ex": "这种鸟的特征是尾巴很长。 Zhè zhǒng niǎo de tèzhēng shì wěiba hěn cháng. — Ciri burung ini adalah ekornya yang panjang."
   },
   {
    "id": "3214",
    "h": "五颜六色",
    "p": "wǔyán-liùsè",
-   "m": "warna-warni"
+   "m": "warna-warni",
+   "ex": "花园里开满了五颜六色的花。 Huāyuán li kāimǎnle wǔyán-liùsè de huā. — Taman penuh dengan bunga warna-warni."
   },
   {
    "id": "3220",
    "h": "物质",
    "p": "wùzhì",
-   "m": "materi, zat"
+   "m": "materi, zat",
+   "ex": "人不能只追求物质生活。 Rén bù néng zhǐ zhuīqiú wùzhì shēnghuó. — Orang tidak boleh hanya mengejar kehidupan materi."
   },
   {
    "id": "3227",
    "h": "细节",
    "p": "xìjié",
-   "m": "detail, rincian"
+   "m": "detail, rincian",
+   "ex": "这个计划还有很多细节要讨论。 Zhège jìhuà hái yǒu hěn duō xìjié yào tǎolùn. — Rencana ini masih punya banyak detail yang perlu dibahas."
   },
   {
    "id": "3243",
    "h": "现象",
    "p": "xiànxiàng",
-   "m": "fenomena, gejala"
+   "m": "fenomena, gejala",
+   "ex": "这是一种很常见的现象。 Zhè shì yì zhǒng hěn chángjiàn de xiànxiàng. — Ini adalah fenomena yang sangat umum."
   },
   {
    "id": "3245",
    "h": "现状",
    "p": "xiànzhuàng",
-   "m": "keadaan sekarang"
+   "m": "keadaan sekarang",
+   "ex": "我们不能满足于现状。 Wǒmen bù néng mǎnzú yú xiànzhuàng. — Kita tidak boleh puas dengan keadaan sekarang."
   },
   {
    "id": "3254",
    "h": "响声",
    "p": "xiǎngshēng",
-   "m": "suara, bunyi"
+   "m": "suara, bunyi",
+   "ex": "外面传来一声很大的响声。 Wàimiàn chuánlái yì shēng hěn dà de xiǎngshēng. — Dari luar terdengar bunyi yang sangat keras."
   },
   {
    "id": "3291",
    "h": "形式",
    "p": "xíngshì",
-   "m": "bentuk, format"
+   "m": "bentuk, format",
+   "ex": "这次考试的形式是口试。 Zhè cì kǎoshì de xíngshì shì kǒushì. — Format ujian kali ini adalah ujian lisan."
   },
   {
    "id": "3292",
    "h": "形势",
    "p": "xíngshì",
-   "m": "situasi, keadaan"
+   "m": "situasi, keadaan",
+   "ex": "目前的经济形势不太好。 Mùqián de jīngjì xíngshì bú tài hǎo. — Situasi ekonomi saat ini kurang baik."
   },
   {
    "id": "3294",
    "h": "行为",
    "p": "xíngwéi",
-   "m": "perilaku"
+   "m": "perilaku",
+   "ex": "这种行为是不对的。 Zhè zhǒng xíngwéi shì bú duì de. — Perilaku seperti ini tidak benar."
   },
   {
    "id": "3296",
    "h": "形状",
    "p": "xíngzhuàng",
-   "m": "bentuk, wujud"
+   "m": "bentuk, wujud",
+   "ex": "这块石头的形状像一只兔子。 Zhè kuài shítou de xíngzhuàng xiàng yì zhī tùzi. — Bentuk batu ini seperti seekor kelinci."
   },
   {
    "id": "3299",
    "h": "性质",
    "p": "xìngzhì",
-   "m": "sifat, hakikat"
+   "m": "sifat, hakikat",
+   "ex": "这两个问题的性质不一样。 Zhè liǎng ge wèntí de xìngzhì bù yíyàng. — Sifat kedua masalah ini berbeda."
   },
   {
    "id": "3334",
    "h": "样式",
    "p": "yàngshì",
-   "m": "model, gaya"
+   "m": "model, gaya",
+   "ex": "这双鞋的样式很时尚。 Zhè shuāng xié de yàngshì hěn shíshàng. — Model sepatu ini sangat modis."
   },
   {
    "id": "3373",
    "h": "因素",
    "p": "yīnsù",
-   "m": "faktor"
+   "m": "faktor",
+   "ex": "天气是影响比赛的重要因素。 Tiānqì shì yǐngxiǎng bǐsài de zhòngyào yīnsù. — Cuaca adalah faktor penting yang memengaruhi pertandingan."
   },
   {
    "id": "3395",
    "h": "用途",
    "p": "yòngtú",
-   "m": "kegunaan"
+   "m": "kegunaan",
+   "ex": "这种植物有很多用途。 Zhè zhǒng zhíwù yǒu hěn duō yòngtú. — Tanaman ini punya banyak kegunaan."
   },
   {
    "id": "3400",
    "h": "优势",
    "p": "yōushì",
-   "m": "keunggulan"
+   "m": "keunggulan",
+   "ex": "我们的产品有价格优势。 Wǒmen de chǎnpǐn yǒu jiàgé yōushì. — Produk kami punya keunggulan harga."
   },
   {
    "id": "3409",
    "h": "有害",
    "p": "yǒu hài",
-   "m": "berbahaya, merugikan"
+   "m": "berbahaya, merugikan",
+   "ex": "抽烟对身体有害。 Chōuyān duì shēntǐ yǒu hài. — Merokok berbahaya bagi tubuh."
   },
   {
    "id": "3430",
    "h": "原有",
    "p": "yuán yǒu",
-   "m": "yang sudah ada sebelumnya"
+   "m": "yang sudah ada sebelumnya",
+   "ex": "在原有的基础上，我们又增加了新功能。 Zài yuán yǒu de jīchǔ shang, wǒmen yòu zēngjiāle xīn gōngnéng. — Di atas dasar yang sudah ada, kami menambahkan fungsi baru."
   },
   {
    "id": "3491",
    "h": "整体",
    "p": "zhěngtǐ",
-   "m": "keseluruhan"
+   "m": "keseluruhan",
+   "ex": "从整体来看，这次活动很成功。 Cóng zhěngtǐ lái kàn, zhè cì huódòng hěn chénggōng. — Secara keseluruhan, kegiatan ini sangat sukses."
   },
   {
    "id": "3513",
    "h": "智慧",
    "p": "zhìhuì",
-   "m": "kebijaksanaan"
+   "m": "kebijaksanaan",
+   "ex": "这个故事充满了智慧。 Zhège gùshi chōngmǎnle zhìhuì. — Cerita ini penuh kebijaksanaan."
   },
   {
    "id": "3529",
    "h": "种类",
    "p": "zhǒnglèi",
-   "m": "jenis, macam"
+   "m": "jenis, macam",
+   "ex": "这家店的水果种类很多。 Zhè jiā diàn de shuǐguǒ zhǒnglèi hěn duō. — Jenis buah di toko ini sangat banyak."
   },
   {
    "id": "3547",
    "h": "主题",
    "p": "zhǔtí",
-   "m": "tema"
+   "m": "tema",
+   "ex": "这次比赛的主题是环保。 Zhè cì bǐsài de zhǔtí shì huánbǎo. — Tema lomba kali ini adalah pelestarian lingkungan."
   },
   {
    "id": "3563",
    "h": "状况",
    "p": "zhuàngkuàng",
-   "m": "keadaan, kondisi"
+   "m": "keadaan, kondisi",
+   "ex": "医生说他的身体状况很好。 Yīshēng shuō tā de shēntǐ zhuàngkuàng hěn hǎo. — Dokter bilang kondisi tubuhnya sangat baik."
   },
   {
    "id": "3564",
    "h": "状态",
    "p": "zhuàngtài",
-   "m": "keadaan, status"
+   "m": "keadaan, status",
+   "ex": "他今天的状态不太好。 Tā jīntiān de zhuàngtài bú tài hǎo. — Keadaannya hari ini kurang baik."
   },
   {
    "id": "3571",
    "h": "资源",
    "p": "zīyuán",
-   "m": "sumber daya"
+   "m": "sumber daya",
+   "ex": "我们要节约水资源。 Wǒmen yào jiéyuē shuǐ zīyuán. — Kita harus menghemat sumber daya air."
   },
   {
    "id": "3584",
    "h": "总体",
    "p": "zǒngtǐ",
-   "m": "keseluruhan"
+   "m": "keseluruhan",
+   "ex": "总体来说，我对这次旅行很满意。 Zǒngtǐ lái shuō, wǒ duì zhè cì lǚxíng hěn mǎnyì. — Secara keseluruhan, aku puas dengan perjalanan ini."
   }
  ]
 }

@@ -2,265 +2,308 @@
  "id": "hsk5-06",
  "title": "HSK 5 · Bab 6: Makanan & Minuman",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2029",
    "h": "保质期",
    "p": "bǎozhìqī",
-   "m": "masa kedaluwarsa"
+   "m": "masa kedaluwarsa",
+   "ex": "买牛奶要看保质期。 Mǎi niúnǎi yào kàn bǎozhìqī. — Beli susu harus lihat tanggal kedaluwarsanya."
   },
   {
    "id": "2067",
    "h": "饼",
    "p": "bǐng",
-   "m": "kue pipih, roti panggang"
+   "m": "kue pipih, roti panggang",
+   "ex": "早上我吃了一个鸡蛋饼。 Zǎoshang wǒ chīle yí ge jīdànbǐng. — Pagi tadi aku makan sepotong roti telur."
   },
   {
    "id": "2090",
    "h": "餐饮",
    "p": "cānyǐn",
-   "m": "kuliner, usaha makanan dan minuman"
+   "m": "kuliner, usaha makanan dan minuman",
+   "ex": "他在餐饮行业工作。 Tā zài cānyǐn hángyè gōngzuò. — Dia bekerja di bidang kuliner."
   },
   {
    "id": "2123",
    "h": "炒",
    "p": "chǎo",
-   "m": "menumis, menggoreng"
+   "m": "menumis, menggoreng",
+   "ex": "妈妈在厨房炒菜。 Māma zài chúfáng chǎo cài. — Ibu sedang menumis sayur di dapur."
   },
   {
    "id": "2153",
    "h": "橙子",
    "p": "chéngzi",
-   "m": "jeruk"
+   "m": "jeruk",
+   "ex": "橙子里有很多维生素。 Chéngzi li yǒu hěn duō wéishēngsù. — Jeruk mengandung banyak vitamin."
   },
   {
    "id": "2214",
    "h": "打包",
    "p": "dǎbāo",
-   "m": "membungkus (makanan dibawa pulang)"
+   "m": "membungkus (makanan dibawa pulang)",
+   "ex": "这些菜吃不完，我们打包吧。 Zhèxiē cài chī bu wán, wǒmen dǎbāo ba. — Makanan ini tidak habis, kita bungkus saja."
   },
   {
    "id": "2223",
    "h": "大米",
    "p": "dàmǐ",
-   "m": "beras"
+   "m": "beras",
+   "ex": "南方人喜欢吃大米。 Nánfāng rén xǐhuan chī dàmǐ. — Orang selatan suka makan nasi."
   },
   {
    "id": "2276",
    "h": "点心",
    "p": "diǎnxin",
-   "m": "kue-kue, camilan"
+   "m": "kue-kue, camilan",
+   "ex": "下午我们喝茶吃点心。 Xiàwǔ wǒmen hē chá chī diǎnxin. — Sore hari kami minum teh dan makan kue."
   },
   {
    "id": "2293",
    "h": "豆腐",
    "p": "dòufu",
-   "m": "tahu (makanan)"
+   "m": "tahu (makanan)",
+   "ex": "我很喜欢吃豆腐。 Wǒ hěn xǐhuan chī dòufu. — Aku sangat suka makan tahu."
   },
   {
    "id": "2294",
    "h": "豆浆",
    "p": "dòujiāng",
-   "m": "susu kedelai"
+   "m": "susu kedelai",
+   "ex": "早上我喝了一杯豆浆。 Zǎoshang wǒ hēle yì bēi dòujiāng. — Pagi ini aku minum segelas susu kedelai."
   },
   {
    "id": "2328",
    "h": "番茄",
    "p": "fānqié",
-   "m": "tomat"
+   "m": "tomat",
+   "ex": "我会做番茄炒鸡蛋。 Wǒ huì zuò fānqié chǎo jīdàn. — Aku bisa membuat tumis tomat telur."
   },
   {
    "id": "2462",
    "h": "海鲜",
    "p": "hǎixiān",
-   "m": "makanan laut, seafood"
+   "m": "makanan laut, seafood",
+   "ex": "这家饭店的海鲜很新鲜。 Zhè jiā fàndiàn de hǎixiān hěn xīnxiān. — Makanan laut di restoran ini sangat segar."
   },
   {
    "id": "2464",
    "h": "含量",
    "p": "hánliàng",
-   "m": "kadar"
+   "m": "kadar",
+   "ex": "这种饮料的糖含量很高。 Zhè zhǒng yǐnliào de táng hánliàng hěn gāo. — Kadar gula minuman ini sangat tinggi."
   },
   {
    "id": "2476",
    "h": "盒饭",
    "p": "héfàn",
-   "m": "nasi kotak"
+   "m": "nasi kotak",
+   "ex": "中午我们吃盒饭。 Zhōngwǔ wǒmen chī héfàn. — Siang ini kami makan nasi kotak."
   },
   {
    "id": "2505",
    "h": "黄瓜",
    "p": "huángguā",
-   "m": "mentimun"
+   "m": "mentimun",
+   "ex": "我喜欢吃凉拌黄瓜。 Wǒ xǐhuan chī liángbàn huángguā. — Aku suka makan salad mentimun."
   },
   {
    "id": "2516",
    "h": "火锅",
    "p": "huǒguō",
-   "m": "hotpot"
+   "m": "hotpot",
+   "ex": "冬天吃火锅最舒服了。 Dōngtiān chī huǒguō zuì shūfu le. — Makan hotpot di musim dingin paling nyaman."
   },
   {
    "id": "2554",
    "h": "加热",
    "p": "jiārè",
-   "m": "memanaskan"
+   "m": "memanaskan",
+   "ex": "把饭放进微波炉加热一下。 Bǎ fàn fàngjìn wēibōlú jiārè yíxià. — Masukkan nasinya ke microwave untuk dipanaskan."
   },
   {
    "id": "2635",
    "h": "橘子",
    "p": "júzi",
-   "m": "jeruk"
+   "m": "jeruk",
+   "ex": "冬天的橘子特别甜。 Dōngtiān de júzi tèbié tián. — Jeruk di musim dingin sangat manis."
   },
   {
    "id": "2653",
    "h": "开水",
    "p": "kāishuǐ",
-   "m": "air mendidih"
+   "m": "air mendidih",
+   "ex": "小心，杯子里是开水。 Xiǎoxīn, bēizi li shì kāishuǐ. — Hati-hati, isi gelasnya air mendidih."
   },
   {
    "id": "2675",
    "h": "口味",
    "p": "kǒuwèi",
-   "m": "selera rasa"
+   "m": "selera rasa",
+   "ex": "这道菜很合我的口味。 Zhè dào cài hěn hé wǒ de kǒuwèi. — Masakan ini sangat cocok dengan seleraku."
   },
   {
    "id": "2697",
    "h": "梨",
    "p": "lí",
-   "m": "pir"
+   "m": "pir",
+   "ex": "这个梨又大又甜。 Zhège lí yòu dà yòu tián. — Pir ini besar dan manis."
   },
   {
    "id": "2718",
    "h": "粮食",
    "p": "liángshi",
-   "m": "bahan pangan"
+   "m": "bahan pangan",
+   "ex": "我们不能浪费粮食。 Wǒmen bù néng làngfèi liángshi. — Kita tidak boleh membuang-buang bahan pangan."
   },
   {
    "id": "2759",
    "h": "美味",
    "p": "měiwèi",
-   "m": "makanan lezat"
+   "m": "makanan lezat",
+   "ex": "桌上摆满了美味。 Zhuō shang bǎimǎnle měiwèi. — Meja penuh dengan makanan lezat."
   },
   {
    "id": "2800",
    "h": "年夜饭",
    "p": "niányèfàn",
-   "m": "makan malam Tahun Baru Imlek"
+   "m": "makan malam Tahun Baru Imlek",
+   "ex": "全家人一起吃年夜饭。 Quán jiā rén yìqǐ chī niányèfàn. — Seluruh keluarga makan malam Tahun Baru bersama."
   },
   {
    "id": "2877",
    "h": "切",
    "p": "qiē",
-   "m": "memotong, mengiris"
+   "m": "memotong, mengiris",
+   "ex": "请把西瓜切成小块。 Qǐng bǎ xīguā qiēchéng xiǎo kuài. — Tolong potong semangka menjadi potongan kecil."
   },
   {
    "id": "2914",
    "h": "热量",
    "p": "rèliàng",
-   "m": "kalori, panas"
+   "m": "kalori, panas",
+   "ex": "这种蛋糕的热量很高。 Zhè zhǒng dàngāo de rèliàng hěn gāo. — Kalori kue ini sangat tinggi."
   },
   {
    "id": "2968",
    "h": "烧烤",
    "p": "shāokǎo",
-   "m": "barbekyu, sate panggang"
+   "m": "barbekyu, sate panggang",
+   "ex": "晚上我们去吃烧烤吧。 Wǎnshang wǒmen qù chī shāokǎo ba. — Malam ini ayo kita makan barbekyu."
   },
   {
    "id": "3025",
    "h": "食用",
    "p": "shíyòng",
-   "m": "mengonsumsi, untuk dimakan"
+   "m": "mengonsumsi, untuk dimakan",
+   "ex": "这种蘑菇不能食用。 Zhè zhǒng mógu bù néng shíyòng. — Jamur jenis ini tidak bisa dimakan."
   },
   {
    "id": "3055",
    "h": "蔬菜",
    "p": "shūcài",
-   "m": "sayur-mayur"
+   "m": "sayur-mayur",
+   "ex": "多吃蔬菜对身体好。 Duō chī shūcài duì shēntǐ hǎo. — Banyak makan sayur baik untuk tubuh."
   },
   {
    "id": "3105",
    "h": "桃",
    "p": "táo",
-   "m": "persik"
+   "m": "persik",
+   "ex": "这些桃又大又甜。 Zhèxiē táo yòu dà yòu tián. — Buah persik ini besar dan manis."
   },
   {
    "id": "3127",
    "h": "甜品",
    "p": "tiánpǐn",
-   "m": "makanan penutup, dessert"
+   "m": "makanan penutup, dessert",
+   "ex": "这家店的甜品很好吃。 Zhè jiā diàn de tiánpǐn hěn hǎochī. — Makanan penutup di toko ini sangat enak."
   },
   {
    "id": "3154",
    "h": "土豆",
    "p": "tǔdòu",
-   "m": "kentang"
+   "m": "kentang",
+   "ex": "我最喜欢吃土豆。 Wǒ zuì xǐhuan chī tǔdòu. — Aku paling suka makan kentang."
   },
   {
    "id": "3195",
    "h": "喂",
    "p": "wèi",
-   "m": "memberi makan, menyuapi"
+   "m": "memberi makan, menyuapi",
+   "ex": "她在给孩子喂饭。 Tā zài gěi háizi wèi fàn. — Dia sedang menyuapi anaknya."
   },
   {
    "id": "3221",
    "h": "西餐",
    "p": "xīcān",
-   "m": "makanan Barat"
+   "m": "makanan Barat",
+   "ex": "这家西餐厅的牛排很好吃。 Zhè jiā xīcāntīng de niúpái hěn hǎochī. — Steak di restoran Barat ini sangat enak."
   },
   {
    "id": "3264",
    "h": "消化",
    "p": "xiāohuà",
-   "m": "mencerna"
+   "m": "mencerna",
+   "ex": "吃得太快不好消化。 Chī de tài kuài bù hǎo xiāohuà. — Makan terlalu cepat sulit dicerna."
   },
   {
    "id": "3315",
    "h": "雪糕",
    "p": "xuěgāo",
-   "m": "es krim batangan"
+   "m": "es krim batangan",
+   "ex": "夏天我最喜欢吃雪糕。 Xiàtiān wǒ zuì xǐhuan chī xuěgāo. — Di musim panas aku paling suka makan es krim."
   },
   {
    "id": "3375",
    "h": "饮食",
    "p": "yǐnshí",
-   "m": "makanan dan minuman, pola makan"
+   "m": "makanan dan minuman, pola makan",
+   "ex": "要注意饮食健康。 Yào zhùyì yǐnshí jiànkāng. — Harus memperhatikan pola makan yang sehat."
   },
   {
    "id": "3407",
    "h": "油条",
    "p": "yóutiáo",
-   "m": "cakwe"
+   "m": "cakwe",
+   "ex": "早饭我吃了油条和豆浆。 Zǎofàn wǒ chīle yóutiáo hé dòujiāng. — Sarapanku cakwe dan susu kedelai."
   },
   {
    "id": "3426",
    "h": "玉米",
    "p": "yùmǐ",
-   "m": "jagung"
+   "m": "jagung",
+   "ex": "我喜欢吃煮玉米。 Wǒ xǐhuan chī zhǔ yùmǐ. — Aku suka makan jagung rebus."
   },
   {
    "id": "3460",
    "h": "炸",
    "p": "zhá",
-   "m": "menggoreng"
+   "m": "menggoreng",
+   "ex": "妈妈在厨房炸鸡。 Māma zài chúfáng zhá jī. — Ibu sedang menggoreng ayam di dapur."
   },
   {
    "id": "3540",
    "h": "煮",
    "p": "zhǔ",
-   "m": "merebus"
+   "m": "merebus",
+   "ex": "妈妈在煮饺子。 Māma zài zhǔ jiǎozi. — Ibu sedang merebus pangsit."
   },
   {
    "id": "3546",
    "h": "主食",
    "p": "zhǔshí",
-   "m": "makanan pokok"
+   "m": "makanan pokok",
+   "ex": "南方人的主食是米饭。 Nánfāng rén de zhǔshí shì mǐfàn. — Makanan pokok orang selatan adalah nasi."
   },
   {
    "id": "3595",
    "h": "醉",
    "p": "zuì",
-   "m": "mabuk"
+   "m": "mabuk",
+   "ex": "他喝醉了。 Tā hēzuì le. — Dia mabuk."
   }
  ]
 }

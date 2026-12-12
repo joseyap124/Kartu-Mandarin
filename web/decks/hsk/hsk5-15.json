@@ -2,163 +2,189 @@
  "id": "hsk5-15",
  "title": "HSK 5 · Bab 15: Sekolah & Bahasa (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2060",
    "h": "标题",
    "p": "biāotí",
-   "m": "judul"
+   "m": "judul",
+   "ex": "这篇文章的标题很有意思。 Zhè piān wénzhāng de biāotí hěn yǒu yìsi. — Judul artikel ini sangat menarik."
   },
   {
    "id": "2112",
    "h": "常识",
    "p": "chángshí",
-   "m": "pengetahuan umum, akal sehat"
+   "m": "pengetahuan umum, akal sehat",
+   "ex": "这是生活常识。 Zhè shì shēnghuó chángshí. — Ini pengetahuan umum sehari-hari."
   },
   {
    "id": "2172",
    "h": "初级",
    "p": "chūjí",
-   "m": "tingkat dasar, pemula"
+   "m": "tingkat dasar, pemula",
+   "ex": "我在上初级汉语课。 Wǒ zài shàng chūjí Hànyǔ kè. — Aku sedang ikut kelas bahasa Mandarin tingkat dasar."
   },
   {
    "id": "2194",
    "h": "词汇",
    "p": "cíhuì",
-   "m": "kosakata"
+   "m": "kosakata",
+   "ex": "多看书可以增加词汇量。 Duō kàn shū kěyǐ zēngjiā cíhuìliàng. — Banyak membaca bisa menambah kosakata."
   },
   {
    "id": "2242",
    "h": "单元",
    "p": "dānyuán",
-   "m": "unit; bab (buku pelajaran)"
+   "m": "unit; bab (buku pelajaran)",
+   "ex": "今天我们学习第三单元。 Jīntiān wǒmen xuéxí dì sān dānyuán. — Hari ini kita belajar unit ketiga."
   },
   {
    "id": "2270",
    "h": "地理",
    "p": "dìlǐ",
-   "m": "geografi"
+   "m": "geografi",
+   "ex": "我对地理很感兴趣。 Wǒ duì dìlǐ hěn gǎn xìngqù. — Aku sangat tertarik pada geografi."
   },
   {
    "id": "2285",
    "h": "调研",
    "p": "diàoyán",
-   "m": "meneliti dan menyurvei"
+   "m": "meneliti dan menyurvei",
+   "ex": "我们要先做调研再决定。 Wǒmen yào xiān zuò diàoyán zài juédìng. — Kita harus melakukan survei dulu baru memutuskan."
   },
   {
    "id": "2297",
    "h": "读音",
    "p": "dúyīn",
-   "m": "lafal, cara baca"
+   "m": "lafal, cara baca",
+   "ex": "这个字的读音是什么？ Zhège zì de dúyīn shì shénme? — Bagaimana cara baca huruf ini?"
   },
   {
    "id": "2323",
    "h": "发音",
    "p": "fāyīn",
-   "m": "melafalkan; pelafalan"
+   "m": "melafalkan; pelafalan",
+   "ex": "她的中文发音很标准。 Tā de Zhōngwén fāyīn hěn biāozhǔn. — Pelafalan bahasa Mandarinnya sangat baku."
   },
   {
    "id": "2501",
    "h": "化学",
    "p": "huàxué",
-   "m": "kimia"
+   "m": "kimia",
+   "ex": "我最喜欢的课是化学。 Wǒ zuì xǐhuan de kè shì huàxué. — Pelajaran favoritku adalah kimia."
   },
   {
    "id": "2529",
    "h": "及格",
    "p": "jígé",
-   "m": "lulus (nilai cukup)"
+   "m": "lulus (nilai cukup)",
+   "ex": "这次考试我及格了。 Zhè cì kǎoshì wǒ jígé le. — Aku lulus ujian kali ini."
   },
   {
    "id": "2541",
    "h": "记录",
    "p": "jìlù",
-   "m": "mencatat; catatan"
+   "m": "mencatat; catatan",
+   "ex": "请把会议内容记录下来。 Qǐng bǎ huìyì nèiróng jìlù xialai. — Tolong catat isi rapatnya."
   },
   {
    "id": "2550",
    "h": "记载",
    "p": "jìzǎi",
-   "m": "mencatat (dalam tulisan)"
+   "m": "mencatat (dalam tulisan)",
+   "ex": "历史书上记载了这件事。 Lìshǐ shū shang jìzǎile zhè jiàn shì. — Buku sejarah mencatat peristiwa ini."
   },
   {
    "id": "2585",
    "h": "讲座",
    "p": "jiǎngzuò",
-   "m": "ceramah, kuliah umum"
+   "m": "ceramah, kuliah umum",
+   "ex": "明天下午有一个讲座。 Míngtiān xiàwǔ yǒu yí ge jiǎngzuò. — Besok sore ada sebuah ceramah."
   },
   {
    "id": "2594",
    "h": "教材",
    "p": "jiàocái",
-   "m": "bahan ajar"
+   "m": "bahan ajar",
+   "ex": "这套教材很适合初学者。 Zhè tào jiàocái hěn shìhé chūxuézhě. — Bahan ajar ini sangat cocok untuk pemula."
   },
   {
    "id": "2663",
    "h": "科研",
    "p": "kēyán",
-   "m": "penelitian ilmiah"
+   "m": "penelitian ilmiah",
+   "ex": "他在大学做科研工作。 Tā zài dàxué zuò kēyán gōngzuò. — Dia bekerja di bidang penelitian ilmiah di universitas."
   },
   {
    "id": "2740",
    "h": "录取",
    "p": "lùqǔ",
-   "m": "menerima (calon mahasiswa)"
+   "m": "menerima (calon mahasiswa)",
+   "ex": "她被北京大学录取了。 Tā bèi Běijīng Dàxué lùqǔ le. — Dia diterima di Universitas Peking."
   },
   {
    "id": "2746",
    "h": "论文",
    "p": "lùnwén",
-   "m": "makalah, skripsi"
+   "m": "makalah, skripsi",
+   "ex": "他正在写毕业论文。 Tā zhèngzài xiě bìyè lùnwén. — Dia sedang menulis skripsi."
   },
   {
    "id": "2752",
    "h": "毛笔",
    "p": "máobǐ",
-   "m": "kuas tulis"
+   "m": "kuas tulis",
+   "ex": "爷爷用毛笔写字。 Yéye yòng máobǐ xiě zì. — Kakek menulis dengan kuas."
   },
   {
    "id": "2801",
    "h": "念",
    "p": "niàn",
-   "m": "membaca (bersuara); merindukan"
+   "m": "membaca (bersuara); merindukan",
+   "ex": "请大声念课文。 Qǐng dàshēng niàn kèwén. — Silakan baca teks pelajaran dengan suara keras."
   },
   {
    "id": "2831",
    "h": "拼音",
    "p": "pīnyīn",
-   "m": "pinyin; mengeja"
+   "m": "pinyin; mengeja",
+   "ex": "学中文要先学拼音。 Xué Zhōngwén yào xiān xué pīnyīn. — Belajar Mandarin harus belajar pinyin dulu."
   },
   {
    "id": "2995",
    "h": "生物",
    "p": "shēngwù",
-   "m": "makhluk hidup, biologi"
+   "m": "makhluk hidup, biologi",
+   "ex": "我对生物很感兴趣。 Wǒ duì shēngwù hěn gǎn xìngqù. — Aku sangat tertarik pada biologi."
   },
   {
    "id": "3003",
    "h": "诗",
    "p": "shī",
-   "m": "puisi"
+   "m": "puisi",
+   "ex": "他会背很多唐诗。 Tā huì bèi hěn duō Tángshī. — Dia hafal banyak puisi Dinasti Tang."
   },
   {
    "id": "3007",
    "h": "诗人",
    "p": "shīrén",
-   "m": "penyair"
+   "m": "penyair",
+   "ex": "李白是唐代著名的诗人。 Lǐ Bái shì Tángdài zhùmíng de shīrén. — Li Bai adalah penyair terkenal Dinasti Tang."
   },
   {
    "id": "3013",
    "h": "实践",
    "p": "shíjiàn",
-   "m": "mempraktikkan; praktik"
+   "m": "mempraktikkan; praktik",
+   "ex": "实践是最好的老师。 Shíjiàn shì zuì hǎo de lǎoshī. — Praktik adalah guru terbaik."
   },
   {
    "id": "3033",
    "h": "试卷",
    "p": "shìjuàn",
-   "m": "lembar ujian"
+   "m": "lembar ujian",
+   "ex": "请把试卷交上来。 Qǐng bǎ shìjuàn jiāo shanglai. — Silakan kumpulkan lembar ujiannya."
   }
  ]
 }

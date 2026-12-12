@@ -2,181 +2,210 @@
  "id": "hsk5-19",
  "title": "HSK 5 · Bab 19: Uang & Belanja (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2028",
    "h": "保险",
    "p": "bǎoxiǎn",
-   "m": "asuransi; aman"
+   "m": "asuransi; aman",
+   "ex": "出国旅游最好买个保险。 Chūguó lǚyóu zuìhǎo mǎi ge bǎoxiǎn. — Berwisata ke luar negeri sebaiknya beli asuransi."
   },
   {
    "id": "2136",
    "h": "成本",
    "p": "chéngběn",
-   "m": "biaya produksi, modal"
+   "m": "biaya produksi, modal",
+   "ex": "我们要降低生产成本。 Wǒmen yào jiàngdī shēngchǎn chéngběn. — Kita harus menurunkan biaya produksi."
   },
   {
    "id": "2162",
    "h": "充值",
    "p": "chōngzhí",
-   "m": "mengisi saldo, top up"
+   "m": "mengisi saldo, top up",
+   "ex": "我的手机要充值了。 Wǒ de shǒujī yào chōngzhí le. — Pulsa HP-ku harus diisi."
   },
   {
    "id": "2175",
    "h": "出售",
    "p": "chūshòu",
-   "m": "menjual"
+   "m": "menjual",
+   "ex": "这套房子正在出售。 Zhè tào fángzi zhèngzài chūshòu. — Rumah ini sedang dijual."
   },
   {
    "id": "2206",
    "h": "促销",
    "p": "cùxiāo",
-   "m": "promosi penjualan"
+   "m": "promosi penjualan",
+   "ex": "超市正在搞促销活动。 Chāoshì zhèngzài gǎo cùxiāo huódòng. — Supermarket sedang mengadakan promosi."
   },
   {
    "id": "2209",
    "h": "存款",
    "p": "cúnkuǎn",
-   "m": "menabung; tabungan"
+   "m": "menabung; tabungan",
+   "ex": "我每个月都会存一点儿存款。 Wǒ měi ge yuè dōu huì cún yìdiǎnr cúnkuǎn. — Setiap bulan aku menabung sedikit."
   },
   {
    "id": "2281",
    "h": "电商",
    "p": "diànshāng",
-   "m": "e-commerce, toko online"
+   "m": "e-commerce, toko online",
+   "ex": "电商改变了人们的购物习惯。 Diànshāng gǎibiànle rénmen de gòuwù xíguàn. — E-commerce mengubah kebiasaan belanja orang."
   },
   {
    "id": "2314",
    "h": "二手",
    "p": "èrshǒu",
-   "m": "bekas, second"
+   "m": "bekas, second",
+   "ex": "我买了一辆二手车。 Wǒ mǎile yí liàng èrshǒu chē. — Aku membeli sebuah mobil bekas."
   },
   {
    "id": "2329",
    "h": "繁荣",
    "p": "fánróng",
-   "m": "makmur; memakmurkan"
+   "m": "makmur; memakmurkan",
+   "ex": "这个城市越来越繁荣。 Zhège chéngshì yuè lái yuè fánróng. — Kota ini semakin makmur."
   },
   {
    "id": "2370",
    "h": "富",
    "p": "fù",
-   "m": "kaya"
+   "m": "kaya",
+   "ex": "他家很富。 Tā jiā hěn fù. — Keluarganya sangat kaya."
   },
   {
    "id": "2374",
    "h": "富有",
    "p": "fùyǒu",
-   "m": "kaya; penuh dengan"
+   "m": "kaya; penuh dengan",
+   "ex": "这片土地很富有。 Zhè piàn tǔdì hěn fùyǒu. — Tanah ini sangat kaya."
   },
   {
    "id": "2387",
    "h": "高档",
    "p": "gāodàng",
-   "m": "kelas atas, mewah"
+   "m": "kelas atas, mewah",
+   "ex": "这是一家高档饭店。 Zhè shì yì jiā gāodàng fàndiàn. — Ini adalah restoran kelas atas."
   },
   {
    "id": "2494",
    "h": "花费",
    "p": "huāfèi",
-   "m": "menghabiskan (uang, waktu)"
+   "m": "menghabiskan (uang, waktu)",
+   "ex": "这次旅行花费了很多钱。 Zhè cì lǚxíng huāfèile hěn duō qián. — Perjalanan ini menghabiskan banyak uang."
   },
   {
    "id": "2498",
    "h": "话费",
    "p": "huàfèi",
-   "m": "biaya telepon, pulsa"
+   "m": "biaya telepon, pulsa",
+   "ex": "这个月的话费太多了。 Zhège yuè de huàfèi tài duō le. — Biaya telepon bulan ini terlalu banyak."
   },
   {
    "id": "2512",
    "h": "汇率",
    "p": "huìlǜ",
-   "m": "kurs, nilai tukar"
+   "m": "kurs, nilai tukar",
+   "ex": "今天的汇率是多少？ Jīntiān de huìlǜ shì duōshao? — Berapa kurs hari ini?"
   },
   {
    "id": "2518",
    "h": "货物",
    "p": "huòwù",
-   "m": "barang, muatan"
+   "m": "barang, muatan",
+   "ex": "这艘船运了很多货物。 Zhè sōu chuán yùnle hěn duō huòwù. — Kapal ini mengangkut banyak barang."
   },
   {
    "id": "2590",
    "h": "交易",
    "p": "jiāoyì",
-   "m": "berdagang; transaksi"
+   "m": "berdagang; transaksi",
+   "ex": "这笔交易很成功。 Zhè bǐ jiāoyì hěn chénggōng. — Transaksi ini sangat sukses."
   },
   {
    "id": "2604",
    "h": "节省",
    "p": "jiéshěng",
-   "m": "menghemat"
+   "m": "menghemat",
+   "ex": "坐地铁可以节省时间。 Zuò dìtiě kěyǐ jiéshěng shíjiān. — Naik kereta bawah tanah bisa menghemat waktu."
   },
   {
    "id": "2615",
    "h": "进口",
    "p": "jìnkǒu",
-   "m": "mengimpor"
+   "m": "mengimpor",
+   "ex": "这些水果是从国外进口的。 Zhèxiē shuǐguǒ shì cóng guówài jìnkǒu de. — Buah-buahan ini diimpor dari luar negeri."
   },
   {
    "id": "2679",
    "h": "亏",
    "p": "kuī",
-   "m": "merugi"
+   "m": "merugi",
+   "ex": "这次生意亏了很多钱。 Zhè cì shēngyi kuīle hěn duō qián. — Bisnis kali ini rugi banyak uang."
   },
   {
    "id": "2708",
    "h": "利润",
    "p": "lìrùn",
-   "m": "laba, keuntungan"
+   "m": "laba, keuntungan",
+   "ex": "今年公司的利润增加了。 Jīnnián gōngsī de lìrùn zēngjiā le. — Tahun ini laba perusahaan meningkat."
   },
   {
    "id": "2709",
    "h": "利益",
    "p": "lìyì",
-   "m": "kepentingan, keuntungan"
+   "m": "kepentingan, keuntungan",
+   "ex": "我们要保护消费者的利益。 Wǒmen yào bǎohù xiāofèizhě de lìyì. — Kita harus melindungi kepentingan konsumen."
   },
   {
    "id": "2749",
    "h": "买卖",
    "p": "mǎimai",
-   "m": "jual beli, bisnis"
+   "m": "jual beli, bisnis",
+   "ex": "他做买卖赚了不少钱。 Tā zuò mǎimai zhuànle bù shǎo qián. — Dia mendapat banyak uang dari berbisnis."
   },
   {
    "id": "2815",
    "h": "赔",
    "p": "péi",
-   "m": "mengganti rugi"
+   "m": "mengganti rugi",
+   "ex": "你弄坏了我的手机，要赔我。 Nǐ nònghuàile wǒ de shǒujī, yào péi wǒ. — Kamu merusak ponselku, harus mengganti rugi."
   },
   {
    "id": "2821",
    "h": "配送",
    "p": "pèisòng",
-   "m": "mengantar (barang)"
+   "m": "mengantar (barang)",
+   "ex": "这家店免费配送。 Zhè jiā diàn miǎnfèi pèisòng. — Toko ini mengantar barang secara gratis."
   },
   {
    "id": "2868",
    "h": "欠",
    "p": "qiàn",
-   "m": "berutang"
+   "m": "berutang",
+   "ex": "我还欠他一百块钱。 Wǒ hái qiàn tā yìbǎi kuài qián. — Aku masih berutang seratus yuan padanya."
   },
   {
    "id": "2894",
    "h": "穷",
    "p": "qióng",
-   "m": "miskin"
+   "m": "miskin",
+   "ex": "他小时候家里很穷。 Tā xiǎoshíhou jiā li hěn qióng. — Waktu kecil keluarganya sangat miskin."
   },
   {
    "id": "2924",
    "h": "人民币",
    "p": "rénmínbì",
-   "m": "renminbi (RMB)"
+   "m": "renminbi (RMB)",
+   "ex": "这件衣服两百元人民币。 Zhè jiàn yīfu liǎngbǎi yuán rénmínbì. — Baju ini dua ratus yuan renminbi."
   },
   {
    "id": "2958",
    "h": "商家",
    "p": "shāngjiā",
-   "m": "penjual, pedagang"
+   "m": "penjual, pedagang",
+   "ex": "节日的时候商家都在打折。 Jiérì de shíhou shāngjiā dōu zài dǎzhé. — Saat hari raya para penjual memberi diskon."
   }
  ]
 }

@@ -2,283 +2,329 @@
  "id": "hsk5-37",
  "title": "HSK 5 · Bab 37: Kata Kerja & Tindakan (6/6)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3317",
    "h": "寻找",
    "p": "xúnzhǎo",
-   "m": "mencari"
+   "m": "mencari",
+   "ex": "我们在寻找失踪的小狗。 Wǒmen zài xúnzhǎo shīzōng de xiǎo gǒu. — Kami sedang mencari anjing kecil yang hilang."
   },
   {
    "id": "3325",
    "h": "沿",
    "p": "yán",
-   "m": "menyusuri, sepanjang; tepi"
+   "m": "menyusuri, sepanjang; tepi",
+   "ex": "我们沿着河边散步。 Wǒmen yánzhe hé biān sànbù. — Kami berjalan-jalan menyusuri tepi sungai."
   },
   {
    "id": "3326",
    "h": "延长",
    "p": "yáncháng",
-   "m": "memperpanjang"
+   "m": "memperpanjang",
+   "ex": "比赛时间延长了十分钟。 Bǐsài shíjiān yánchángle shí fēnzhōng. — Waktu pertandingan diperpanjang sepuluh menit."
   },
   {
    "id": "3336",
    "h": "摇",
    "p": "yáo",
-   "m": "menggoyang, melambaikan"
+   "m": "menggoyang, melambaikan",
+   "ex": "他摇了摇头，表示不同意。 Tā yáole yáo tóu, biǎoshì bù tóngyì. — Dia menggelengkan kepala tanda tidak setuju."
   },
   {
    "id": "3337",
    "h": "咬",
    "p": "yǎo",
-   "m": "menggigit"
+   "m": "menggigit",
+   "ex": "小狗咬了我一口。 Xiǎo gǒu yǎole wǒ yì kǒu. — Anjing kecil itu menggigitku."
   },
   {
    "id": "3347",
    "h": "依靠",
    "p": "yīkào",
-   "m": "mengandalkan; sandaran"
+   "m": "mengandalkan; sandaran",
+   "ex": "我们不能总是依靠父母。 Wǒmen bù néng zǒngshì yīkào fùmǔ. — Kita tidak boleh selalu mengandalkan orang tua."
   },
   {
    "id": "3351",
    "h": "移",
    "p": "yí",
-   "m": "memindahkan"
+   "m": "memindahkan",
+   "ex": "请把桌子往左边移一下。 Qǐng bǎ zhuōzi wǎng zuǒbian yí yíxià. — Tolong geser mejanya sedikit ke kiri."
   },
   {
    "id": "3355",
    "h": "移动",
    "p": "yídòng",
-   "m": "bergerak, berpindah; seluler"
+   "m": "bergerak, berpindah; seluler",
+   "ex": "请不要移动这些东西。 Qǐng búyào yídòng zhèxiē dōngxi. — Tolong jangan memindahkan barang-barang ini."
   },
   {
    "id": "3378",
    "h": "迎",
    "p": "yíng",
-   "m": "menyambut"
+   "m": "menyambut",
+   "ex": "迎面走来一个人。 Yíngmiàn zǒulái yí ge rén. — Dari arah depan datang seseorang."
   },
   {
    "id": "3379",
    "h": "迎接",
    "p": "yíngjiē",
-   "m": "menyambut"
+   "m": "menyambut",
+   "ex": "我们去机场迎接客人。 Wǒmen qù jīchǎng yíngjiē kèrén. — Kami pergi ke bandara menyambut tamu."
   },
   {
    "id": "3385",
    "h": "应对",
    "p": "yìngduì",
-   "m": "menanggapi, menghadapi"
+   "m": "menanggapi, menghadapi",
+   "ex": "我们要冷静地应对困难。 Wǒmen yào lěngjìng de yìngduì kùnnan. — Kita harus menghadapi kesulitan dengan tenang."
   },
   {
    "id": "3389",
    "h": "拥有",
    "p": "yōngyǒu",
-   "m": "memiliki"
+   "m": "memiliki",
+   "ex": "他拥有一家自己的公司。 Tā yōngyǒu yì jiā zìjǐ de gōngsī. — Dia memiliki perusahaannya sendiri."
   },
   {
    "id": "3393",
    "h": "用力",
    "p": "yònglì",
-   "m": "mengerahkan tenaga"
+   "m": "mengerahkan tenaga",
+   "ex": "他用力地敲了敲门。 Tā yònglì de qiāole qiāo mén. — Dia mengetuk pintu dengan keras."
   },
   {
    "id": "3414",
    "h": "有助于",
    "p": "yǒuzhùyú",
-   "m": "membantu, berguna untuk"
+   "m": "membantu, berguna untuk",
+   "ex": "运动有助于睡眠。 Yùndòng yǒuzhùyú shuìmián. — Olahraga membantu tidur."
   },
   {
    "id": "3424",
    "h": "预防",
    "p": "yùfáng",
-   "m": "mencegah"
+   "m": "mencegah",
+   "ex": "勤洗手可以预防疾病。 Qín xǐ shǒu kěyǐ yùfáng jíbìng. — Sering mencuci tangan bisa mencegah penyakit."
   },
   {
    "id": "3441",
    "h": "运用",
    "p": "yùnyòng",
-   "m": "menggunakan, menerapkan"
+   "m": "menggunakan, menerapkan",
+   "ex": "要学会运用学到的知识。 Yào xuéhuì yùnyòng xuédào de zhīshi. — Harus belajar menerapkan pengetahuan yang sudah dipelajari."
   },
   {
    "id": "3453",
    "h": "造",
    "p": "zào",
-   "m": "membuat, membangun"
+   "m": "membuat, membangun",
+   "ex": "这座桥是一百年前造的。 Zhè zuò qiáo shì yìbǎi nián qián zào de. — Jembatan ini dibangun seratus tahun yang lalu."
   },
   {
    "id": "3454",
    "h": "造成",
    "p": "zàochéng",
-   "m": "menyebabkan"
+   "m": "menyebabkan",
+   "ex": "大雨造成了交通堵塞。 Dàyǔ zàochéngle jiāotōng dǔsè. — Hujan deras menyebabkan kemacetan lalu lintas."
   },
   {
    "id": "3456",
    "h": "增进",
    "p": "zēngjìn",
-   "m": "meningkatkan (hubungan, pemahaman)"
+   "m": "meningkatkan (hubungan, pemahaman)",
+   "ex": "这次活动增进了大家的了解。 Zhè cì huódòng zēngjìnle dàjiā de liǎojiě. — Kegiatan ini meningkatkan saling pengertian semua orang."
   },
   {
    "id": "3457",
    "h": "增强",
    "p": "zēngqiáng",
-   "m": "memperkuat"
+   "m": "memperkuat",
+   "ex": "多锻炼可以增强体质。 Duō duànliàn kěyǐ zēngqiáng tǐzhì. — Banyak berolahraga bisa memperkuat daya tahan tubuh."
   },
   {
    "id": "3458",
    "h": "赠",
    "p": "zèng",
-   "m": "menghadiahkan"
+   "m": "menghadiahkan",
+   "ex": "这本书是作者赠给我的。 Zhè běn shū shì zuòzhě zèng gěi wǒ de. — Buku ini dihadiahkan penulisnya kepadaku."
   },
   {
    "id": "3459",
    "h": "赠送",
    "p": "zèngsòng",
-   "m": "memberi hadiah"
+   "m": "memberi hadiah",
+   "ex": "买一送一，赠送一瓶饮料。 Mǎi yī sòng yī, zèngsòng yì píng yǐnliào. — Beli satu gratis satu, diberi hadiah sebotol minuman."
   },
   {
    "id": "3461",
    "h": "摘",
    "p": "zhāi",
-   "m": "memetik, melepas (kacamata, topi)"
+   "m": "memetik, melepas (kacamata, topi)",
+   "ex": "进门以后请摘下帽子。 Jìn mén yǐhòu qǐng zhāixià màozi. — Setelah masuk, silakan lepas topi."
   },
   {
    "id": "3464",
    "h": "展开",
    "p": "zhǎnkāi",
-   "m": "membentangkan, melancarkan"
+   "m": "membentangkan, melancarkan",
+   "ex": "调查工作已经展开了。 Diàochá gōngzuò yǐjīng zhǎnkāi le. — Pekerjaan penyelidikan sudah dilancarkan."
   },
   {
    "id": "3466",
    "h": "展示",
    "p": "zhǎnshì",
-   "m": "memperlihatkan, memamerkan"
+   "m": "memperlihatkan, memamerkan",
+   "ex": "学生们展示了自己的作品。 Xuéshengmen zhǎnshìle zìjǐ de zuòpǐn. — Para siswa memamerkan karya mereka."
   },
   {
    "id": "3467",
    "h": "展现",
    "p": "zhǎnxiàn",
-   "m": "menampakkan"
+   "m": "menampakkan",
+   "ex": "这部电影展现了农村的美丽。 Zhè bù diànyǐng zhǎnxiànle nóngcūn de měilì. — Film ini menampakkan keindahan desa."
   },
   {
    "id": "3468",
    "h": "占",
    "p": "zhàn",
-   "m": "menempati, menguasai"
+   "m": "menempati, menguasai",
+   "ex": "请不要占座位。 Qǐng búyào zhàn zuòwèi. — Tolong jangan menyerobot tempat duduk."
   },
   {
    "id": "3474",
    "h": "掌握",
    "p": "zhǎngwò",
-   "m": "menguasai"
+   "m": "menguasai",
+   "ex": "他已经掌握了这门技术。 Tā yǐjīng zhǎngwòle zhè mén jìshù. — Dia sudah menguasai teknik ini."
   },
   {
    "id": "3482",
    "h": "针对",
    "p": "zhēnduì",
-   "m": "ditujukan pada, menyasar"
+   "m": "ditujukan pada, menyasar",
+   "ex": "这本书是针对初学者写的。 Zhè běn shū shì zhēnduì chūxuézhě xiě de. — Buku ini ditulis untuk pemula."
   },
   {
    "id": "3485",
    "h": "珍惜",
    "p": "zhēnxī",
-   "m": "menghargai"
+   "m": "menghargai",
+   "ex": "我们要珍惜现在的生活。 Wǒmen yào zhēnxī xiànzài de shēnghuó. — Kita harus menghargai kehidupan sekarang."
   },
   {
    "id": "3488",
    "h": "争",
    "p": "zhēng",
-   "m": "berebut, bersaing"
+   "m": "berebut, bersaing",
+   "ex": "两个孩子在争一个玩具。 Liǎng ge háizi zài zhēng yí ge wánjù. — Dua anak sedang berebut sebuah mainan."
   },
   {
    "id": "3489",
    "h": "争取",
    "p": "zhēngqǔ",
-   "m": "berusaha meraih"
+   "m": "berusaha meraih",
+   "ex": "我们要争取更好的成绩。 Wǒmen yào zhēngqǔ gèng hǎo de chéngjì. — Kita harus berusaha meraih nilai yang lebih baik."
   },
   {
    "id": "3506",
    "h": "止",
    "p": "zhǐ",
-   "m": "berhenti, menghentikan"
+   "m": "berhenti, menghentikan",
+   "ex": "这个药可以止疼。 Zhège yào kěyǐ zhǐ téng. — Obat ini bisa menghentikan rasa sakit."
   },
   {
    "id": "3511",
    "h": "制定",
    "p": "zhìdìng",
-   "m": "menetapkan, merumuskan"
+   "m": "menetapkan, merumuskan",
+   "ex": "政府制定了新的法律。 Zhèngfǔ zhìdìngle xīn de fǎlǜ. — Pemerintah menetapkan undang-undang baru."
   },
   {
    "id": "3553",
    "h": "注重",
    "p": "zhùzhòng",
-   "m": "mengutamakan"
+   "m": "mengutamakan",
+   "ex": "这家公司很注重质量。 Zhè jiā gōngsī hěn zhùzhòng zhìliàng. — Perusahaan ini sangat mengutamakan kualitas."
   },
   {
    "id": "3554",
    "h": "抓",
    "p": "zhuā",
-   "m": "menangkap, mencakar"
+   "m": "menangkap, mencakar",
+   "ex": "警察抓住了小偷。 Jǐngchá zhuāzhùle xiǎotōu. — Polisi menangkap pencurinya."
   },
   {
    "id": "3555",
    "h": "抓紧",
    "p": "zhuājǐn",
-   "m": "memanfaatkan (waktu), bergegas"
+   "m": "memanfaatkan (waktu), bergegas",
+   "ex": "考试快到了，要抓紧时间复习。 Kǎoshì kuài dào le, yào zhuājǐn shíjiān fùxí. — Ujian sudah dekat, harus memanfaatkan waktu untuk mengulang pelajaran."
   },
   {
    "id": "3558",
    "h": "转变",
    "p": "zhuǎnbiàn",
-   "m": "berubah"
+   "m": "berubah",
+   "ex": "他的态度发生了很大的转变。 Tā de tàidu fāshēngle hěn dà de zhuǎnbiàn. — Sikapnya mengalami perubahan besar."
   },
   {
    "id": "3562",
    "h": "撞",
    "p": "zhuàng",
-   "m": "menabrak"
+   "m": "menabrak",
+   "ex": "他不小心撞到了门上。 Tā bù xiǎoxīn zhuàngdàole mén shang. — Dia tidak sengaja menabrak pintu."
   },
   {
    "id": "3565",
    "h": "追",
    "p": "zhuī",
-   "m": "mengejar"
+   "m": "mengejar",
+   "ex": "小狗在后面追我。 Xiǎo gǒu zài hòumiàn zhuī wǒ. — Anjing kecil mengejarku dari belakang."
   },
   {
    "id": "3570",
    "h": "咨询",
    "p": "zīxún",
-   "m": "berkonsultasi"
+   "m": "berkonsultasi",
+   "ex": "有问题可以打电话咨询。 Yǒu wèntí kěyǐ dǎ diànhuà zīxún. — Kalau ada masalah bisa berkonsultasi lewat telepon."
   },
   {
    "id": "3580",
    "h": "综合",
    "p": "zōnghé",
-   "m": "menggabungkan; komprehensif"
+   "m": "menggabungkan; komprehensif",
+   "ex": "我们要综合考虑各方面的意见。 Wǒmen yào zōnghé kǎolǜ gè fāngmiàn de yìjiàn. — Kita harus mempertimbangkan pendapat dari berbagai pihak secara menyeluruh."
   },
   {
    "id": "3589",
    "h": "足够",
    "p": "zúgòu",
-   "m": "cukup"
+   "m": "cukup",
+   "ex": "我们有足够的时间。 Wǒmen yǒu zúgòu de shíjiān. — Kita punya cukup waktu."
   },
   {
    "id": "3590",
    "h": "组成",
    "p": "zǔchéng",
-   "m": "membentuk, terdiri dari"
+   "m": "membentuk, terdiri dari",
+   "ex": "我们的乐队由五个人组成。 Wǒmen de yuèduì yóu wǔ ge rén zǔchéng. — Band kami terdiri dari lima orang."
   },
   {
    "id": "3591",
    "h": "组合",
    "p": "zǔhé",
-   "m": "menggabungkan; kombinasi"
+   "m": "menggabungkan; kombinasi",
+   "ex": "这两种颜色组合在一起很好看。 Zhè liǎng zhǒng yánsè zǔhé zài yìqǐ hěn hǎokàn. — Kedua warna ini bagus jika digabungkan."
   },
   {
    "id": "3592",
    "h": "阻止",
    "p": "zǔzhǐ",
-   "m": "mencegah, menghalangi"
+   "m": "mencegah, menghalangi",
+   "ex": "我想阻止他，可是已经晚了。 Wǒ xiǎng zǔzhǐ tā, kěshì yǐjīng wǎn le. — Aku ingin mencegahnya, tapi sudah terlambat."
   }
  ]
 }

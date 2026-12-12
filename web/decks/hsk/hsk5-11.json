@@ -2,163 +2,189 @@
  "id": "hsk5-11",
  "title": "HSK 5 · Bab 11: Angka, Ukuran & Kata Satuan (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2047",
    "h": "比例",
    "p": "bǐlì",
-   "m": "perbandingan, proporsi"
+   "m": "perbandingan, proporsi",
+   "ex": "我们班男女生的比例是一比一。 Wǒmen bān nán-nǚshēng de bǐlì shì yī bǐ yī. — Perbandingan siswa laki-laki dan perempuan di kelas kami satu banding satu."
   },
   {
    "id": "2094",
    "h": "册",
    "p": "cè",
-   "m": "(kata satuan untuk jilid buku)"
+   "m": "(kata satuan untuk jilid buku)",
+   "ex": "这套书一共有五册。 Zhè tào shū yígòng yǒu wǔ cè. — Seri buku ini terdiri dari lima jilid."
   },
   {
    "id": "2095",
    "h": "测",
    "p": "cè",
-   "m": "mengukur"
+   "m": "mengukur",
+   "ex": "护士给我测了血压。 Hùshi gěi wǒ cèle xuèyā. — Perawat mengukur tekanan darahku."
   },
   {
    "id": "2096",
    "h": "测试",
    "p": "cèshì",
-   "m": "menguji; tes"
+   "m": "menguji; tes",
+   "ex": "下周有一个汉语测试。 Xià zhōu yǒu yí ge Hànyǔ cèshì. — Minggu depan ada tes bahasa Mandarin."
   },
   {
    "id": "2109",
    "h": "长度",
    "p": "chángdù",
-   "m": "panjang (ukuran)"
+   "m": "panjang (ukuran)",
+   "ex": "这条裤子的长度正好。 Zhè tiáo kùzi de chángdù zhènghǎo. — Panjang celana ini pas."
   },
   {
    "id": "2117",
    "h": "超",
    "p": "chāo",
-   "m": "melampaui, melebihi"
+   "m": "melampaui, melebihi",
+   "ex": "这辆车超载了。 Zhè liàng chē chāozài le. — Kendaraan ini kelebihan muatan."
   },
   {
    "id": "2118",
    "h": "超出",
    "p": "chāochū",
-   "m": "melampaui, melebihi"
+   "m": "melampaui, melebihi",
+   "ex": "费用超出了我们的预算。 Fèiyong chāochūle wǒmen de yùsuàn. — Biayanya melebihi anggaran kami."
   },
   {
    "id": "2133",
    "h": "称",
    "p": "chēng",
-   "m": "menimbang"
+   "m": "menimbang",
+   "ex": "请帮我称一下这些苹果。 Qǐng bāng wǒ chēng yíxià zhèxiē píngguǒ. — Tolong timbangkan apel-apel ini."
   },
   {
    "id": "2138",
    "h": "程度",
    "p": "chéngdù",
-   "m": "tingkat, taraf"
+   "m": "tingkat, taraf",
+   "ex": "他的汉语已经达到了很高的程度。 Tā de Hànyǔ yǐjīng dádàole hěn gāo de chéngdù. — Bahasa Mandarinnya sudah mencapai tingkat yang tinggi."
   },
   {
    "id": "2225",
    "h": "大批",
    "p": "dàpī",
-   "m": "dalam jumlah besar"
+   "m": "dalam jumlah besar",
+   "ex": "大批游客来到了这个小城。 Dàpī yóukè láidàole zhège xiǎo chéng. — Wisatawan dalam jumlah besar datang ke kota kecil ini."
   },
   {
    "id": "2300",
    "h": "度",
    "p": "dù",
-   "m": "derajat; tingkat; melewatkan (waktu)"
+   "m": "derajat; tingkat; melewatkan (waktu)",
+   "ex": "今天气温三十度。 Jīntiān qìwēn sānshí dù. — Suhu hari ini tiga puluh derajat."
   },
   {
    "id": "2310",
    "h": "吨",
    "p": "dūn",
-   "m": "ton"
+   "m": "ton",
+   "ex": "这辆车能装五吨货。 Zhè liàng chē néng zhuāng wǔ dūn huò. — Truk ini bisa memuat lima ton barang."
   },
   {
    "id": "2311",
    "h": "朵",
    "p": "duǒ",
-   "m": "(kata satuan untuk bunga, awan)"
+   "m": "(kata satuan untuk bunga, awan)",
+   "ex": "他送给我一朵花。 Tā sòng gěi wǒ yì duǒ huā. — Dia memberiku setangkai bunga."
   },
   {
    "id": "2369",
    "h": "副",
    "p": "fù",
-   "m": "(kata satuan untuk pasangan: kacamata, sarung tangan)"
+   "m": "(kata satuan untuk pasangan: kacamata, sarung tangan)",
+   "ex": "我买了一副眼镜。 Wǒ mǎile yí fù yǎnjìng. — Aku membeli sepasang kacamata."
   },
   {
    "id": "2388",
    "h": "高度",
    "p": "gāodù",
-   "m": "ketinggian; tingkat tinggi"
+   "m": "ketinggian; tingkat tinggi",
+   "ex": "这座山的高度是两千米。 Zhè zuò shān de gāodù shì liǎngqiān mǐ. — Ketinggian gunung ini dua ribu meter."
   },
   {
    "id": "2403",
    "h": "根",
    "p": "gēn",
-   "m": "akar; (kata satuan untuk benda panjang tipis: batang)"
+   "m": "akar; (kata satuan untuk benda panjang tipis: batang)",
+   "ex": "请给我一根筷子。 Qǐng gěi wǒ yì gēn kuàizi. — Tolong beri aku sebatang sumpit."
   },
   {
    "id": "2444",
    "h": "规模",
    "p": "guīmó",
-   "m": "skala"
+   "m": "skala",
+   "ex": "这家公司的规模不大。 Zhè jiā gōngsī de guīmó bú dà. — Skala perusahaan ini tidak besar."
   },
   {
    "id": "2467",
    "h": "行",
    "p": "háng",
-   "m": "baris; profesi; (kata satuan untuk baris)"
+   "m": "baris; profesi; (kata satuan untuk baris)",
+   "ex": "请看第三行。 Qǐng kàn dì sān háng. — Silakan lihat baris ketiga."
   },
   {
    "id": "2485",
    "h": "厚度",
    "p": "hòudù",
-   "m": "ketebalan"
+   "m": "ketebalan",
+   "ex": "这块木板的厚度是两厘米。 Zhè kuài mùbǎn de hòudù shì liǎng límǐ. — Ketebalan papan kayu ini dua sentimeter."
   },
   {
    "id": "2514",
    "h": "伙",
    "p": "huǒ",
-   "m": "(kata satuan untuk sekelompok orang)"
+   "m": "(kata satuan untuk sekelompok orang)",
+   "ex": "门口来了一伙人。 Ménkǒu láile yì huǒ rén. — Sekelompok orang datang ke depan pintu."
   },
   {
    "id": "2526",
    "h": "级",
    "p": "jí",
-   "m": "tingkat; (kata satuan untuk anak tangga)"
+   "m": "tingkat; (kata satuan untuk anak tangga)",
+   "ex": "你今年上几年级？ Nǐ jīnnián shàng jǐ niánjí? — Tahun ini kamu kelas berapa?"
   },
   {
    "id": "2527",
    "h": "集",
    "p": "jí",
-   "m": "pasar; episode, jilid"
+   "m": "pasar; episode, jilid",
+   "ex": "这部电视剧一共有四十集。 Zhè bù diànshìjù yígòng yǒu sìshí jí. — Serial TV ini totalnya empat puluh episode."
   },
   {
    "id": "2547",
    "h": "计算",
    "p": "jìsuàn",
-   "m": "menghitung"
+   "m": "menghitung",
+   "ex": "请计算一下一共多少钱。 Qǐng jìsuàn yíxià yígòng duōshao qián. — Tolong hitung totalnya berapa."
   },
   {
    "id": "2560",
    "h": "架",
    "p": "jià",
-   "m": "rak, kerangka; menopang; (kata satuan untuk pesawat, piano)"
+   "m": "rak, kerangka; menopang; (kata satuan untuk pesawat, piano)",
+   "ex": "书架上放满了书。 Shūjià shang fàngmǎnle shū. — Rak buku penuh dengan buku."
   },
   {
    "id": "2605",
    "h": "届",
    "p": "jiè",
-   "m": "(kata satuan untuk angkatan, sesi)"
+   "m": "(kata satuan untuk angkatan, sesi)",
+   "ex": "他是我们学校第一届学生。 Tā shì wǒmen xuéxiào dì yī jiè xuésheng. — Dia adalah siswa angkatan pertama sekolah kami."
   },
   {
    "id": "2662",
    "h": "颗",
    "p": "kē",
-   "m": "(kata satuan untuk benda kecil bulat: butir)"
+   "m": "(kata satuan untuk benda kecil bulat: butir)",
+   "ex": "天上有一颗很亮的星星。 Tiān shang yǒu yì kē hěn liàng de xīngxing. — Di langit ada sebuah bintang yang sangat terang."
   }
  ]
 }

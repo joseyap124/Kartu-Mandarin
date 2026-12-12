@@ -2,169 +2,196 @@
  "id": "hsk5-24",
  "title": "HSK 5 · Bab 24: Hobi, Olahraga & Seni (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2046",
    "h": "比分",
    "p": "bǐfēn",
-   "m": "skor (pertandingan)"
+   "m": "skor (pertandingan)",
+   "ex": "现在比分是二比一。 Xiànzài bǐfēn shì èr bǐ yī. — Sekarang skornya dua lawan satu."
   },
   {
    "id": "2052",
    "h": "闭幕式",
    "p": "bìmùshì",
-   "m": "upacara penutupan"
+   "m": "upacara penutupan",
+   "ex": "运动会的闭幕式非常精彩。 Yùndònghuì de bìmùshì fēicháng jīngcǎi. — Upacara penutupan pekan olahraga sangat meriah."
   },
   {
    "id": "2084",
    "h": "裁判",
    "p": "cáipàn",
-   "m": "menjadi wasit; wasit"
+   "m": "menjadi wasit; wasit",
+   "ex": "裁判的决定是正确的。 Cáipàn de juédìng shì zhèngquè de. — Keputusan wasit itu benar."
   },
   {
    "id": "2193",
    "h": "创作",
    "p": "chuàngzuò",
-   "m": "berkarya; karya"
+   "m": "berkarya; karya",
+   "ex": "这首歌是他自己创作的。 Zhè shǒu gē shì tā zìjǐ chuàngzuò de. — Lagu ini ciptaannya sendiri."
   },
   {
    "id": "2216",
    "h": "打破",
    "p": "dǎpò",
-   "m": "memecahkan (rekor)"
+   "m": "memecahkan (rekor)",
+   "ex": "他打破了世界纪录。 Tā dǎpòle shìjiè jìlù. — Dia memecahkan rekor dunia."
   },
   {
    "id": "2254",
    "h": "导演",
    "p": "dǎoyǎn",
-   "m": "menyutradarai; sutradara"
+   "m": "menyutradarai; sutradara",
+   "ex": "这部电影的导演很有名。 Zhè bù diànyǐng de dǎoyǎn hěn yǒumíng. — Sutradara film ini sangat terkenal."
   },
   {
    "id": "2290",
    "h": "动画",
    "p": "dònghuà",
-   "m": "animasi, kartun"
+   "m": "animasi, kartun",
+   "ex": "孩子们都喜欢看动画片。 Háizimen dōu xǐhuan kàn dònghuàpiàn. — Anak-anak suka menonton film kartun."
   },
   {
    "id": "2307",
    "h": "对手",
    "p": "duìshǒu",
-   "m": "lawan"
+   "m": "lawan",
+   "ex": "他是一个很强的对手。 Tā shì yí ge hěn qiáng de duìshǒu. — Dia adalah lawan yang sangat kuat."
   },
   {
    "id": "2394",
    "h": "歌词",
    "p": "gēcí",
-   "m": "lirik lagu"
+   "m": "lirik lagu",
+   "ex": "这首歌的歌词很美。 Zhè shǒu gē de gēcí hěn měi. — Lirik lagu ini sangat indah."
   },
   {
    "id": "2395",
    "h": "歌曲",
    "p": "gēqǔ",
-   "m": "lagu"
+   "m": "lagu",
+   "ex": "这是一首很老的歌曲。 Zhè shì yì shǒu hěn lǎo de gēqǔ. — Ini adalah lagu yang sangat lama."
   },
   {
    "id": "2423",
    "h": "鼓",
    "p": "gǔ",
-   "m": "gendang; menabuh; menggembung"
+   "m": "gendang; menabuh; menggembung",
+   "ex": "老师鼓励我继续努力。 Lǎoshī gǔlì wǒ jìxù nǔlì. — Guru menyemangatiku untuk terus berusaha."
   },
   {
    "id": "2435",
    "h": "冠军",
    "p": "guànjūn",
-   "m": "juara"
+   "m": "juara",
+   "ex": "他获得了比赛的冠军。 Tā huòdéle bǐsài de guànjūn. — Dia menjadi juara pertandingan."
   },
   {
    "id": "2450",
    "h": "国画",
    "p": "guóhuà",
-   "m": "lukisan tradisional Tiongkok"
+   "m": "lukisan tradisional Tiongkok",
+   "ex": "爷爷喜欢画国画。 Yéye xǐhuan huà guóhuà. — Kakek suka melukis lukisan tradisional Tiongkok."
   },
   {
    "id": "2480",
    "h": "合影",
    "p": "héyǐng",
-   "m": "berfoto bersama; foto bersama"
+   "m": "berfoto bersama; foto bersama",
+   "ex": "毕业那天我们一起合影。 Bìyè nà tiān wǒmen yìqǐ héyǐng. — Pada hari kelulusan kami berfoto bersama."
   },
   {
    "id": "2499",
    "h": "画面",
    "p": "huàmiàn",
-   "m": "gambar, tampilan layar"
+   "m": "gambar, tampilan layar",
+   "ex": "这部电影的画面很美。 Zhè bù diànyǐng de huàmiàn hěn měi. — Gambar film ini sangat indah."
   },
   {
    "id": "2542",
    "h": "纪录",
    "p": "jìlù",
-   "m": "rekor"
+   "m": "rekor",
+   "ex": "这个纪录保持了十年。 Zhège jìlù bǎochíle shí nián. — Rekor ini bertahan selama sepuluh tahun."
   },
   {
    "id": "2543",
    "h": "纪录片",
    "p": "jìlùpiàn",
-   "m": "film dokumenter"
+   "m": "film dokumenter",
+   "ex": "我喜欢看动物纪录片。 Wǒ xǐhuan kàn dòngwù jìlùpiàn. — Aku suka menonton film dokumenter hewan."
   },
   {
    "id": "2621",
    "h": "经典",
    "p": "jīngdiǎn",
-   "m": "klasik; karya klasik"
+   "m": "klasik; karya klasik",
+   "ex": "这是一部经典电影。 Zhè shì yí bù jīngdiǎn diànyǐng. — Ini adalah film klasik."
   },
   {
    "id": "2639",
    "h": "剧场",
    "p": "jùchǎng",
-   "m": "teater, gedung pertunjukan"
+   "m": "teater, gedung pertunjukan",
+   "ex": "剧场里坐满了观众。 Jùchǎng li zuòmǎnle guānzhòng. — Teater penuh dengan penonton."
   },
   {
    "id": "2646",
    "h": "决赛",
    "p": "juésài",
-   "m": "final; bertanding di final"
+   "m": "final; bertanding di final",
+   "ex": "我们队进入了决赛。 Wǒmen duì jìnrùle juésài. — Tim kami masuk ke final."
   },
   {
    "id": "2652",
    "h": "开幕式",
    "p": "kāimùshì",
-   "m": "upacara pembukaan"
+   "m": "upacara pembukaan",
+   "ex": "很多人观看了开幕式。 Hěn duō rén guānkànle kāimùshì. — Banyak orang menonton upacara pembukaan."
   },
   {
    "id": "2729",
    "h": "领先",
    "p": "lǐngxiān",
-   "m": "memimpin, unggul"
+   "m": "memimpin, unggul",
+   "ex": "我们队一直领先。 Wǒmen duì yìzhí lǐngxiān. — Tim kami terus memimpin."
   },
   {
    "id": "2758",
    "h": "美术",
    "p": "měishù",
-   "m": "seni rupa"
+   "m": "seni rupa",
+   "ex": "她在大学学习美术。 Tā zài dàxué xuéxí měishù. — Dia belajar seni rupa di universitas."
   },
   {
    "id": "2778",
    "h": "明星",
    "p": "míngxīng",
-   "m": "bintang (artis)"
+   "m": "bintang (artis)",
+   "ex": "她是一个电影明星。 Tā shì yí ge diànyǐng míngxīng. — Dia adalah seorang bintang film."
   },
   {
    "id": "2810",
    "h": "拍摄",
    "p": "pāishè",
-   "m": "memotret, merekam (video)"
+   "m": "memotret, merekam (video)",
+   "ex": "这部电影是在云南拍摄的。 Zhè bù diànyǐng shì zài Yúnnán pāishè de. — Film ini direkam di Yunnan."
   },
   {
    "id": "2814",
    "h": "跑道",
    "p": "pǎodào",
-   "m": "lintasan lari, landasan pacu"
+   "m": "lintasan lari, landasan pacu",
+   "ex": "他每天在操场跑道上跑步。 Tā měi tiān zài cāochǎng pǎodào shang pǎobù. — Dia lari di lintasan lapangan setiap hari."
   },
   {
    "id": "2942",
    "h": "赛场",
    "p": "sàichǎng",
-   "m": "arena pertandingan"
+   "m": "arena pertandingan",
+   "ex": "运动员们走进了赛场。 Yùndòngyuánmen zǒujìnle sàichǎng. — Para atlet memasuki arena pertandingan."
   }
  ]
 }

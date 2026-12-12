@@ -2,271 +2,315 @@
  "id": "hsk5-17",
  "title": "HSK 5 · Bab 17: Pekerjaan & Bisnis (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2022",
    "h": "保安",
    "p": "bǎo’ān",
-   "m": "menjaga keamanan; satpam"
+   "m": "menjaga keamanan; satpam",
+   "ex": "小区门口有保安。 Xiǎoqū ménkǒu yǒu bǎo’ān. — Di gerbang kompleks ada satpam."
   },
   {
    "id": "2030",
    "h": "报到",
    "p": "bàodào",
-   "m": "melapor diri, mendaftar ulang"
+   "m": "melapor diri, mendaftar ulang",
+   "ex": "新生九月一号报到。 Xīnshēng jiǔ yuè yī hào bàodào. — Mahasiswa baru melapor diri tanggal 1 September."
   },
   {
    "id": "2032",
    "h": "报告",
    "p": "bàogào",
-   "m": "melaporkan; laporan"
+   "m": "melaporkan; laporan",
+   "ex": "我要写一份工作报告。 Wǒ yào xiě yí fèn gōngzuò bàogào. — Aku harus menulis laporan kerja."
   },
   {
    "id": "2042",
    "h": "本领",
    "p": "běnlǐng",
-   "m": "kecakapan, keahlian"
+   "m": "kecakapan, keahlian",
+   "ex": "他有很多本领。 Tā yǒu hěn duō běnlǐng. — Dia punya banyak keahlian."
   },
   {
    "id": "2083",
    "h": "才",
    "p": "cái",
-   "m": "bakat"
+   "m": "bakat",
+   "ex": "他是一个多才多艺的人。 Tā shì yí ge duō cái duō yì de rén. — Dia orang yang berbakat dalam banyak hal."
   },
   {
    "id": "2093",
    "h": "操作",
    "p": "cāozuò",
-   "m": "mengoperasikan"
+   "m": "mengoperasikan",
+   "ex": "这台机器操作很简单。 Zhè tái jīqì cāozuò hěn jiǎndān. — Mesin ini mudah dioperasikan."
   },
   {
    "id": "2105",
    "h": "产量",
    "p": "chǎnliàng",
-   "m": "hasil produksi"
+   "m": "hasil produksi",
+   "ex": "今年粮食的产量提高了。 Jīnnián liángshi de chǎnliàng tígāo le. — Hasil panen tahun ini meningkat."
   },
   {
    "id": "2106",
    "h": "产品",
    "p": "chǎnpǐn",
-   "m": "produk"
+   "m": "produk",
+   "ex": "这家公司的产品质量很好。 Zhè jiā gōngsī de chǎnpǐn zhìliàng hěn hǎo. — Kualitas produk perusahaan ini bagus."
   },
   {
    "id": "2107",
    "h": "产业",
    "p": "chǎnyè",
-   "m": "industri"
+   "m": "industri",
+   "ex": "旅游产业发展得很快。 Lǚyóu chǎnyè fāzhǎn de hěn kuài. — Industri pariwisata berkembang pesat."
   },
   {
    "id": "2142",
    "h": "成立",
    "p": "chénglì",
-   "m": "mendirikan, didirikan"
+   "m": "mendirikan, didirikan",
+   "ex": "这家公司成立于一九九八年。 Zhè jiā gōngsī chénglì yú yī jiǔ jiǔ bā nián. — Perusahaan ini didirikan pada tahun 1998."
   },
   {
    "id": "2191",
    "h": "创业",
    "p": "chuàngyè",
-   "m": "merintis usaha"
+   "m": "merintis usaha",
+   "ex": "大学毕业后他决定自己创业。 Dàxué bìyè hòu tā juédìng zìjǐ chuàngyè. — Setelah lulus kuliah dia memutuskan merintis usaha sendiri."
   },
   {
    "id": "2195",
    "h": "辞职",
    "p": "cízhí",
-   "m": "mengundurkan diri (dari pekerjaan)"
+   "m": "mengundurkan diri (dari pekerjaan)",
+   "ex": "他上个月辞职了。 Tā shàng ge yuè cízhí le. — Dia mengundurkan diri bulan lalu."
   },
   {
    "id": "2203",
    "h": "从事",
    "p": "cóngshì",
-   "m": "bekerja di bidang, menekuni"
+   "m": "bekerja di bidang, menekuni",
+   "ex": "我爸爸从事教育工作。 Wǒ bàba cóngshì jiàoyù gōngzuò. — Ayahku bekerja di bidang pendidikan."
   },
   {
    "id": "2220",
    "h": "大会",
    "p": "dàhuì",
-   "m": "rapat besar, kongres"
+   "m": "rapat besar, kongres",
+   "ex": "明天公司要开大会。 Míngtiān gōngsī yào kāi dàhuì. — Besok perusahaan akan mengadakan rapat besar."
   },
   {
    "id": "2237",
    "h": "待遇",
    "p": "dàiyù",
-   "m": "perlakuan; gaji dan tunjangan"
+   "m": "perlakuan; gaji dan tunjangan",
+   "ex": "这家公司的待遇很好。 Zhè jiā gōngsī de dàiyù hěn hǎo. — Gaji dan tunjangan di perusahaan ini sangat bagus."
   },
   {
    "id": "2240",
    "h": "担任",
    "p": "dānrèn",
-   "m": "menjabat"
+   "m": "menjabat",
+   "ex": "她担任我们的班长。 Tā dānrèn wǒmen de bānzhǎng. — Dia menjabat sebagai ketua kelas kami."
   },
   {
    "id": "2284",
    "h": "调",
    "p": "diào",
-   "m": "memindahkan (tugas); menyetel"
+   "m": "memindahkan (tugas); menyetel",
+   "ex": "他被调到北京工作了。 Tā bèi diàodào Běijīng gōngzuò le. — Dia dipindahtugaskan ke Beijing."
   },
   {
    "id": "2308",
    "h": "队伍",
    "p": "duìwu",
-   "m": "barisan, tim"
+   "m": "barisan, tim",
+   "ex": "我们的队伍越来越大。 Wǒmen de duìwu yuè lái yuè dà. — Tim kami semakin besar."
   },
   {
    "id": "2399",
    "h": "各行各业",
    "p": "gèháng-gèyè",
-   "m": "segala bidang pekerjaan"
+   "m": "segala bidang pekerjaan",
+   "ex": "各行各业的人都来了。 Gèháng-gèyè de rén dōu lái le. — Orang-orang dari segala bidang pekerjaan datang."
   },
   {
    "id": "2408",
    "h": "工程",
    "p": "gōngchéng",
-   "m": "proyek, teknik (rekayasa)"
+   "m": "proyek, teknik (rekayasa)",
+   "ex": "这项工程明年完成。 Zhè xiàng gōngchéng míngnián wánchéng. — Proyek ini selesai tahun depan."
   },
   {
    "id": "2409",
    "h": "工程师",
    "p": "gōngchéngshī",
-   "m": "insinyur"
+   "m": "insinyur",
+   "ex": "我哥哥是一名工程师。 Wǒ gēge shì yì míng gōngchéngshī. — Kakak laki-lakiku adalah seorang insinyur."
   },
   {
    "id": "2413",
    "h": "公务员",
    "p": "gōngwùyuán",
-   "m": "pegawai negeri"
+   "m": "pegawai negeri",
+   "ex": "她想考公务员。 Tā xiǎng kǎo gōngwùyuán. — Dia ingin ikut ujian pegawai negeri."
   },
   {
    "id": "2415",
    "h": "工业",
    "p": "gōngyè",
-   "m": "industri"
+   "m": "industri",
+   "ex": "这个城市的工业很发达。 Zhège chéngshì de gōngyè hěn fādá. — Industri di kota ini sangat maju."
   },
   {
    "id": "2468",
    "h": "行业",
    "p": "hángyè",
-   "m": "industri, bidang usaha"
+   "m": "industri, bidang usaha",
+   "ex": "他在旅游行业工作。 Tā zài lǚyóu hángyè gōngzuò. — Dia bekerja di industri pariwisata."
   },
   {
    "id": "2479",
    "h": "合同",
    "p": "hétóng",
-   "m": "kontrak"
+   "m": "kontrak",
+   "ex": "双方签了合同。 Shuāngfāng qiānle hétóng. — Kedua pihak menandatangani kontrak."
   },
   {
    "id": "2481",
    "h": "合作",
    "p": "hézuò",
-   "m": "bekerja sama"
+   "m": "bekerja sama",
+   "ex": "我们合作得很愉快。 Wǒmen hézuò de hěn yúkuài. — Kerja sama kita sangat menyenangkan."
   },
   {
    "id": "2520",
    "h": "机构",
    "p": "jīgòu",
-   "m": "lembaga, institusi"
+   "m": "lembaga, institusi",
+   "ex": "这是一家教育机构。 Zhè shì yì jiā jiàoyù jīgòu. — Ini adalah sebuah lembaga pendidikan."
   },
   {
    "id": "2544",
    "h": "技能",
    "p": "jìnéng",
-   "m": "keterampilan"
+   "m": "keterampilan",
+   "ex": "找工作需要一些专业技能。 Zhǎo gōngzuò xūyào yìxiē zhuānyè jìnéng. — Mencari kerja membutuhkan beberapa keterampilan profesional."
   },
   {
    "id": "2553",
    "h": "加工",
    "p": "jiāgōng",
-   "m": "mengolah, memproses"
+   "m": "mengolah, memproses",
+   "ex": "这些水果要加工成果汁。 Zhèxiē shuǐguǒ yào jiāgōng chéng guǒzhī. — Buah-buahan ini akan diolah menjadi jus."
   },
   {
    "id": "2570",
    "h": "简历",
    "p": "jiǎnlì",
-   "m": "daftar riwayat hidup, CV"
+   "m": "daftar riwayat hidup, CV",
+   "ex": "请把你的简历发给我。 Qǐng bǎ nǐ de jiǎnlì fā gěi wǒ. — Tolong kirimkan CV-mu kepadaku."
   },
   {
    "id": "2596",
    "h": "接待",
    "p": "jiēdài",
-   "m": "menerima (tamu), melayani"
+   "m": "menerima (tamu), melayani",
+   "ex": "她负责接待客人。 Tā fùzé jiēdài kèrén. — Dia bertugas menerima tamu."
   },
   {
    "id": "2625",
    "h": "经营",
    "p": "jīngyíng",
-   "m": "mengelola (usaha)"
+   "m": "mengelola (usaha)",
+   "ex": "他经营着一家小饭馆。 Tā jīngyíngzhe yì jiā xiǎo fànguǎn. — Dia mengelola sebuah rumah makan kecil."
   },
   {
    "id": "2631",
    "h": "就业",
    "p": "jiùyè",
-   "m": "mendapat pekerjaan"
+   "m": "mendapat pekerjaan",
+   "ex": "毕业生就业越来越难。 Bìyèshēng jiùyè yuè lái yuè nán. — Lulusan semakin sulit mendapat pekerjaan."
   },
   {
    "id": "2649",
    "h": "开发",
    "p": "kāifā",
-   "m": "mengembangkan, membuka (lahan)"
+   "m": "mengembangkan, membuka (lahan)",
+   "ex": "公司正在开发新产品。 Gōngsī zhèngzài kāifā xīn chǎnpǐn. — Perusahaan sedang mengembangkan produk baru."
   },
   {
    "id": "2654",
    "h": "开通",
    "p": "kāitōng",
-   "m": "membuka (layanan, jalur)"
+   "m": "membuka (layanan, jalur)",
+   "ex": "这条地铁线下个月开通。 Zhè tiáo dìtiě xiàn xià ge yuè kāitōng. — Jalur kereta bawah tanah ini dibuka bulan depan."
   },
   {
    "id": "2655",
    "h": "开业",
    "p": "kāiyè",
-   "m": "mulai beroperasi, buka usaha"
+   "m": "mulai beroperasi, buka usaha",
+   "ex": "这家超市昨天开业了。 Zhè jiā chāoshì zuótiān kāiyè le. — Supermarket ini mulai beroperasi kemarin."
   },
   {
    "id": "2656",
    "h": "开展",
    "p": "kāizhǎn",
-   "m": "melaksanakan, mengembangkan"
+   "m": "melaksanakan, mengembangkan",
+   "ex": "学校开展了很多活动。 Xuéxiào kāizhǎnle hěn duō huódòng. — Sekolah mengadakan banyak kegiatan."
   },
   {
    "id": "2668",
    "h": "客服",
    "p": "kèfú",
-   "m": "layanan pelanggan"
+   "m": "layanan pelanggan",
+   "ex": "有问题可以联系客服。 Yǒu wèntí kěyǐ liánxì kèfú. — Jika ada masalah, bisa menghubungi layanan pelanggan."
   },
   {
    "id": "2670",
    "h": "客户",
    "p": "kèhù",
-   "m": "klien, pelanggan"
+   "m": "klien, pelanggan",
+   "ex": "他今天要去见一个重要客户。 Tā jīntiān yào qù jiàn yí ge zhòngyào kèhù. — Hari ini dia akan menemui klien penting."
   },
   {
    "id": "2683",
    "h": "劳动",
    "p": "láodòng",
-   "m": "kerja (fisik); bekerja"
+   "m": "kerja (fisik); bekerja",
+   "ex": "劳动最光荣。 Láodòng zuì guāngróng. — Bekerja adalah hal yang paling mulia."
   },
   {
    "id": "2685",
    "h": "老板",
    "p": "lǎobǎn",
-   "m": "bos, pemilik usaha"
+   "m": "bos, pemilik usaha",
+   "ex": "我们老板人很好。 Wǒmen lǎobǎn rén hěn hǎo. — Bos kami orangnya sangat baik."
   },
   {
    "id": "2700",
    "h": "离职",
    "p": "lízhí",
-   "m": "berhenti bekerja"
+   "m": "berhenti bekerja",
+   "ex": "她上个月离职了。 Tā shàng ge yuè lízhí le. — Dia berhenti bekerja bulan lalu."
   },
   {
    "id": "2727",
    "h": "领导",
    "p": "lǐngdǎo",
-   "m": "memimpin; pemimpin"
+   "m": "memimpin; pemimpin",
+   "ex": "在他的领导下，公司发展得很快。 Zài tā de lǐngdǎo xià, gōngsī fāzhǎn de hěn kuài. — Di bawah kepemimpinannya, perusahaan berkembang pesat."
   },
   {
    "id": "2766",
    "h": "秘书",
    "p": "mìshū",
-   "m": "sekretaris"
+   "m": "sekretaris",
+   "ex": "她是经理的秘书。 Tā shì jīnglǐ de mìshū. — Dia adalah sekretaris manajer."
   }
  ]
 }

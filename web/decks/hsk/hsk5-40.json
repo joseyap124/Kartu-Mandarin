@@ -2,289 +2,336 @@
  "id": "hsk5-40",
  "title": "HSK 5 · Bab 40: Kata Sifat & Keadaan (3/3)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3169",
    "h": "外观",
    "p": "wàiguān",
-   "m": "penampilan luar"
+   "m": "penampilan luar",
+   "ex": "这辆车的外观很漂亮。 Zhè liàng chē de wàiguān hěn piàoliang. — Penampilan luar mobil ini sangat bagus."
   },
   {
    "id": "3171",
    "h": "外形",
    "p": "wàixíng",
-   "m": "bentuk luar"
+   "m": "bentuk luar",
+   "ex": "这座楼的外形很特别。 Zhè zuò lóu de wàixíng hěn tèbié. — Bentuk luar gedung ini sangat unik."
   },
   {
    "id": "3172",
    "h": "弯",
    "p": "wān",
-   "m": "bengkok; membengkokkan; tikungan"
+   "m": "bengkok; membengkokkan; tikungan",
+   "ex": "这条路很弯。 Zhè tiáo lù hěn wān. — Jalan ini sangat berkelok."
   },
   {
    "id": "3174",
    "h": "完美",
    "p": "wánměi",
-   "m": "sempurna"
+   "m": "sempurna",
+   "ex": "世界上没有完美的人。 Shìjiè shang méiyǒu wánměi de rén. — Di dunia tidak ada orang yang sempurna."
   },
   {
    "id": "3175",
    "h": "完善",
    "p": "wánshàn",
-   "m": "lengkap; menyempurnakan"
+   "m": "lengkap; menyempurnakan",
+   "ex": "这里的交通设施很完善。 Zhèli de jiāotōng shèshī hěn wánshàn. — Fasilitas transportasi di sini sangat lengkap."
   },
   {
    "id": "3176",
    "h": "完整",
    "p": "wánzhěng",
-   "m": "utuh, lengkap"
+   "m": "utuh, lengkap",
+   "ex": "请把句子写完整。 Qǐng bǎ jùzi xiě wánzhěng. — Silakan tulis kalimatnya dengan lengkap."
   },
   {
    "id": "3193",
    "h": "伟大",
    "p": "wěidà",
-   "m": "agung, besar"
+   "m": "agung, besar",
+   "ex": "长城是一项伟大的工程。 Chángchéng shì yí xiàng wěidà de gōngchéng. — Tembok Besar adalah sebuah proyek yang agung."
   },
   {
    "id": "3201",
    "h": "稳定",
    "p": "wěndìng",
-   "m": "stabil; menstabilkan"
+   "m": "stabil; menstabilkan",
+   "ex": "他的工作很稳定。 Tā de gōngzuò hěn wěndìng. — Pekerjaannya sangat stabil."
   },
   {
    "id": "3208",
    "h": "无数",
    "p": "wúshù",
-   "m": "tak terhitung"
+   "m": "tak terhitung",
+   "ex": "天上有无数颗星星。 Tiān shang yǒu wúshù kē xīngxing. — Di langit ada bintang yang tak terhitung jumlahnya."
   },
   {
    "id": "3209",
    "h": "无限",
    "p": "wúxiàn",
-   "m": "tak terbatas"
+   "m": "tak terbatas",
+   "ex": "年轻人有无限的可能。 Niánqīngrén yǒu wúxiàn de kěnéng. — Anak muda punya kemungkinan yang tak terbatas."
   },
   {
    "id": "3232",
    "h": "先进",
    "p": "xiānjìn",
-   "m": "maju, canggih; teladan"
+   "m": "maju, canggih; teladan",
+   "ex": "这家医院的技术很先进。 Zhè jiā yīyuàn de jìshù hěn xiānjìn. — Teknologi rumah sakit ini sangat canggih."
   },
   {
    "id": "3233",
    "h": "闲",
    "p": "xián",
-   "m": "senggang, menganggur"
+   "m": "senggang, menganggur",
+   "ex": "周末我在家闲着没事。 Zhōumò wǒ zài jiā xiánzhe méi shì. — Akhir pekan aku menganggur di rumah tanpa kegiatan."
   },
   {
    "id": "3235",
    "h": "显然",
    "p": "xiǎnrán",
-   "m": "jelas, nyata"
+   "m": "jelas, nyata",
+   "ex": "他显然不知道这件事。 Tā xiǎnrán bù zhīdào zhè jiàn shì. — Jelas dia tidak tahu tentang hal ini."
   },
   {
    "id": "3242",
    "h": "现实",
    "p": "xiànshí",
-   "m": "kenyataan; realistis"
+   "m": "kenyataan; realistis",
+   "ex": "理想和现实常常不一样。 Lǐxiǎng hé xiànshí chángcháng bù yíyàng. — Cita-cita dan kenyataan sering berbeda."
   },
   {
    "id": "3250",
    "h": "相对",
    "p": "xiāngduì",
-   "m": "berhadapan; relatif"
+   "m": "berhadapan; relatif",
+   "ex": "这里的房价相对便宜。 Zhèli de fángjià xiāngduì piányi. — Harga rumah di sini relatif murah."
   },
   {
    "id": "3252",
    "h": "相似",
    "p": "xiāngsì",
-   "m": "mirip"
+   "m": "mirip",
+   "ex": "这两个字长得很相似。 Zhè liǎng ge zì zhǎng de hěn xiāngsì. — Dua huruf ini bentuknya sangat mirip."
   },
   {
    "id": "3265",
    "h": "消极",
    "p": "xiāojí",
-   "m": "negatif, pasif"
+   "m": "negatif, pasif",
+   "ex": "不要有消极的想法。 Búyào yǒu xiāojí de xiǎngfǎ. — Jangan berpikiran negatif."
   },
   {
    "id": "3270",
    "h": "小型",
    "p": "xiǎoxíng",
-   "m": "berukuran kecil"
+   "m": "berukuran kecil",
+   "ex": "我们开了一个小型会议。 Wǒmen kāile yí ge xiǎoxíng huìyì. — Kami mengadakan rapat kecil."
   },
   {
    "id": "3273",
    "h": "斜",
    "p": "xié",
-   "m": "miring; memiringkan"
+   "m": "miring; memiringkan",
+   "ex": "墙上的画挂斜了。 Qiáng shang de huà guàxié le. — Lukisan di dinding tergantung miring."
   },
   {
    "id": "3282",
    "h": "新型",
    "p": "xīnxíng",
-   "m": "tipe baru, model baru"
+   "m": "tipe baru, model baru",
+   "ex": "这是一种新型材料。 Zhè shì yì zhǒng xīnxíng cáiliào. — Ini adalah jenis bahan baru."
   },
   {
    "id": "3295",
    "h": "形象",
    "p": "xíngxiàng",
-   "m": "citra; hidup (penggambaran)"
+   "m": "citra; hidup (penggambaran)",
+   "ex": "这家公司很重视自己的形象。 Zhè jiā gōngsī hěn zhòngshì zìjǐ de xíngxiàng. — Perusahaan ini sangat memperhatikan citranya."
   },
   {
    "id": "3319",
    "h": "迅速",
    "p": "xùnsù",
-   "m": "cepat, kilat"
+   "m": "cepat, kilat",
+   "ex": "消息迅速传开了。 Xiāoxi xùnsù chuánkāi le. — Kabar itu dengan cepat menyebar."
   },
   {
    "id": "3352",
    "h": "一次性",
    "p": "yícìxìng",
-   "m": "sekali pakai"
+   "m": "sekali pakai",
+   "ex": "为了保护环境，少用一次性筷子。 Wèile bǎohù huánjìng, shǎo yòng yícìxìng kuàizi. — Demi lingkungan, kurangi pemakaian sumpit sekali pakai."
   },
   {
    "id": "3360",
    "h": "一致",
    "p": "yízhì",
-   "m": "sepakat, sama; serentak"
+   "m": "sepakat, sama; serentak",
+   "ex": "大家的意见很一致。 Dàjiā de yìjiàn hěn yízhì. — Pendapat semua orang sangat sama."
   },
   {
    "id": "3367",
    "h": "意外",
    "p": "yìwài",
-   "m": "tak terduga; kecelakaan"
+   "m": "tak terduga; kecelakaan",
+   "ex": "这个结果很让人意外。 Zhège jiéguǒ hěn ràng rén yìwài. — Hasil ini sangat tak terduga."
   },
   {
    "id": "3384",
    "h": "硬",
    "p": "yìng",
-   "m": "keras; memaksa"
+   "m": "keras; memaksa",
+   "ex": "这个面包太硬了。 Zhège miànbāo tài yìng le. — Roti ini terlalu keras."
   },
   {
    "id": "3398",
    "h": "优良",
    "p": "yōuliáng",
-   "m": "unggul, bagus"
+   "m": "unggul, bagus",
+   "ex": "这是一个优良的品种。 Zhè shì yí ge yōuliáng de pǐnzhǒng. — Ini adalah varietas yang unggul."
   },
   {
    "id": "3399",
    "h": "优美",
    "p": "yōuměi",
-   "m": "indah, elok"
+   "m": "indah, elok",
+   "ex": "这里的风景很优美。 Zhèli de fēngjǐng hěn yōuměi. — Pemandangan di sini sangat indah."
   },
   {
    "id": "3401",
    "h": "优质",
    "p": "yōuzhì",
-   "m": "berkualitas tinggi"
+   "m": "berkualitas tinggi",
+   "ex": "这家店提供优质的服务。 Zhè jiā diàn tígōng yōuzhì de fúwù. — Toko ini memberikan layanan berkualitas tinggi."
   },
   {
    "id": "3410",
    "h": "有力",
    "p": "yǒulì",
-   "m": "kuat, bertenaga"
+   "m": "kuat, bertenaga",
+   "ex": "他的手很有力。 Tā de shǒu hěn yǒulì. — Tangannya sangat kuat."
   },
   {
    "id": "3411",
    "h": "有利",
    "p": "yǒulì",
-   "m": "menguntungkan"
+   "m": "menguntungkan",
+   "ex": "这个条件对我们很有利。 Zhège tiáojiàn duì wǒmen hěn yǒulì. — Syarat ini sangat menguntungkan kita."
   },
   {
    "id": "3412",
    "h": "有限",
    "p": "yǒuxiàn",
-   "m": "terbatas"
+   "m": "terbatas",
+   "ex": "时间有限，我们快开始吧。 Shíjiān yǒuxiàn, wǒmen kuài kāishǐ ba. — Waktu terbatas, ayo cepat mulai."
   },
   {
    "id": "3413",
    "h": "有益",
    "p": "yǒuyì",
-   "m": "bermanfaat"
+   "m": "bermanfaat",
+   "ex": "多读书对孩子有益。 Duō dú shū duì háizi yǒuyì. — Banyak membaca bermanfaat bagi anak."
   },
   {
    "id": "3428",
    "h": "原",
    "p": "yuán",
-   "m": "semula, asli"
+   "m": "semula, asli",
+   "ex": "这件衣服原价五百元。 Zhè jiàn yīfu yuánjià wǔbǎi yuán. — Harga asli baju ini lima ratus yuan."
   },
   {
    "id": "3429",
    "h": "圆",
    "p": "yuán",
-   "m": "lingkaran; bulat"
+   "m": "lingkaran; bulat",
+   "ex": "今晚的月亮又大又圆。 Jīnwǎn de yuèliang yòu dà yòu yuán. — Bulan malam ini besar dan bulat."
   },
   {
    "id": "3448",
    "h": "糟",
    "p": "zāo",
-   "m": "buruk, rusak"
+   "m": "buruk, rusak",
+   "ex": "事情越来越糟了。 Shìqing yuè lái yuè zāo le. — Keadaannya semakin buruk."
   },
   {
    "id": "3449",
    "h": "糟糕",
    "p": "zāogāo",
-   "m": "gawat, buruk sekali"
+   "m": "gawat, buruk sekali",
+   "ex": "糟糕，我忘带钱包了！ Zāogāo, wǒ wàng dài qiánbāo le! — Gawat, aku lupa bawa dompet!"
   },
   {
    "id": "3462",
    "h": "窄",
    "p": "zhǎi",
-   "m": "sempit"
+   "m": "sempit",
+   "ex": "这条路太窄了，车开不过去。 Zhè tiáo lù tài zhǎi le, chē kāi bu guòqù. — Jalan ini terlalu sempit, mobil tidak bisa lewat."
   },
   {
    "id": "3483",
    "h": "珍贵",
    "p": "zhēnguì",
-   "m": "berharga, langka"
+   "m": "berharga, langka",
+   "ex": "这些照片对我来说很珍贵。 Zhèxiē zhàopiàn duì wǒ lái shuō hěn zhēnguì. — Foto-foto ini sangat berharga bagiku."
   },
   {
    "id": "3484",
    "h": "真实",
    "p": "zhēnshí",
-   "m": "nyata, benar"
+   "m": "nyata, benar",
+   "ex": "这部电影是根据真实故事改编的。 Zhè bù diànyǐng shì gēnjù zhēnshí gùshi gǎibiān de. — Film ini diadaptasi dari kisah nyata."
   },
   {
    "id": "3490",
    "h": "整齐",
    "p": "zhěngqí",
-   "m": "rapi"
+   "m": "rapi",
+   "ex": "他的房间收拾得很整齐。 Tā de fángjiān shōushi de hěn zhěngqí. — Kamarnya dibereskan dengan sangat rapi."
   },
   {
    "id": "3500",
    "h": "知名",
    "p": "zhīmíng",
-   "m": "terkenal"
+   "m": "terkenal",
+   "ex": "她是一位知名的作家。 Tā shì yí wèi zhīmíng de zuòjiā. — Dia adalah penulis terkenal."
   },
   {
    "id": "3501",
    "h": "直",
    "p": "zhí",
-   "m": "lurus; meluruskan; langsung"
+   "m": "lurus; meluruskan; langsung",
+   "ex": "一直往前走，别拐弯。 Yìzhí wǎng qián zǒu, bié guǎiwān. — Jalan lurus terus ke depan, jangan belok."
   },
   {
    "id": "3531",
    "h": "重大",
    "p": "zhòngdà",
-   "m": "besar, penting"
+   "m": "besar, penting",
+   "ex": "这是一个重大的决定。 Zhè shì yí ge zhòngdà de juédìng. — Ini adalah keputusan yang sangat penting."
   },
   {
    "id": "3532",
    "h": "众多",
    "p": "zhòngduō",
-   "m": "banyak"
+   "m": "banyak",
+   "ex": "这里有众多的名胜古迹。 Zhèli yǒu zhòngduō de míngshèng gǔjì. — Di sini ada banyak tempat bersejarah terkenal."
   },
   {
    "id": "3572",
    "h": "紫",
    "p": "zǐ",
-   "m": "ungu"
+   "m": "ungu",
+   "ex": "她穿了一条紫色的裙子。 Tā chuānle yì tiáo zǐsè de qúnzi. — Dia memakai rok ungu."
   },
   {
    "id": "3597",
    "h": "最佳",
    "p": "zuìjiā",
-   "m": "terbaik"
+   "m": "terbaik",
+   "ex": "她获得了最佳女演员奖。 Tā huòdéle zuìjiā nǚ yǎnyuán jiǎng. — Dia meraih penghargaan aktris terbaik."
   }
  ]
 }

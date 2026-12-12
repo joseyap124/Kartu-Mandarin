@@ -2,295 +2,343 @@
  "id": "hsk5-39",
  "title": "HSK 5 · Bab 39: Kata Sifat & Keadaan (2/3)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2608",
    "h": "紧急",
    "p": "jǐnjí",
-   "m": "darurat, mendesak"
+   "m": "darurat, mendesak",
+   "ex": "遇到紧急情况请打电话。 Yùdào jǐnjí qíngkuàng qǐng dǎ diànhuà. — Jika menghadapi keadaan darurat, silakan telepon."
   },
   {
    "id": "2611",
    "h": "紧密",
    "p": "jǐnmì",
-   "m": "erat"
+   "m": "erat",
+   "ex": "两国的关系很紧密。 Liǎng guó de guānxi hěn jǐnmì. — Hubungan kedua negara sangat erat."
   },
   {
    "id": "2640",
    "h": "巨大",
    "p": "jùdà",
-   "m": "besar sekali"
+   "m": "besar sekali",
+   "ex": "这几年城市发生了巨大的变化。 Zhè jǐ nián chéngshì fāshēngle jùdà de biànhuà. — Beberapa tahun ini kota mengalami perubahan besar sekali."
   },
   {
    "id": "2642",
    "h": "具体",
    "p": "jùtǐ",
-   "m": "konkret, spesifik"
+   "m": "konkret, spesifik",
+   "ex": "请说得具体一点儿。 Qǐng shuō de jùtǐ yìdiǎnr. — Tolong jelaskan lebih spesifik."
   },
   {
    "id": "2665",
    "h": "可靠",
    "p": "kěkào",
-   "m": "dapat diandalkan"
+   "m": "dapat diandalkan",
+   "ex": "这个消息来源很可靠。 Zhège xiāoxi láiyuán hěn kěkào. — Sumber berita ini sangat dapat diandalkan."
   },
   {
    "id": "2717",
    "h": "良好",
    "p": "liánghǎo",
-   "m": "baik"
+   "m": "baik",
+   "ex": "他养成了良好的习惯。 Tā yǎngchéngle liánghǎo de xíguàn. — Dia membentuk kebiasaan yang baik."
   },
   {
    "id": "2720",
    "h": "了不起",
    "p": "liǎobuqǐ",
-   "m": "hebat, luar biasa"
+   "m": "hebat, luar biasa",
+   "ex": "你一个人完成了这么多工作，真了不起！ Nǐ yí ge rén wánchéngle zhème duō gōngzuò, zhēn liǎobuqǐ! — Kamu menyelesaikan pekerjaan sebanyak ini sendirian, sungguh hebat!"
   },
   {
    "id": "2724",
    "h": "灵活",
    "p": "línghuó",
-   "m": "fleksibel, lincah"
+   "m": "fleksibel, lincah",
+   "ex": "他的手指很灵活。 Tā de shǒuzhǐ hěn línghuó. — Jari-jarinya sangat lincah."
   },
   {
    "id": "2751",
    "h": "忙碌",
    "p": "mánglù",
-   "m": "sibuk"
+   "m": "sibuk",
+   "ex": "她每天都很忙碌。 Tā měi tiān dōu hěn mánglù. — Dia sibuk setiap hari."
   },
   {
    "id": "2765",
    "h": "密切",
    "p": "mìqiè",
-   "m": "erat; mempererat"
+   "m": "erat; mempererat",
+   "ex": "我们和他们保持密切联系。 Wǒmen hé tāmen bǎochí mìqiè liánxì. — Kami menjaga hubungan erat dengan mereka."
   },
   {
    "id": "2776",
    "h": "明确",
    "p": "míngquè",
-   "m": "jelas, tegas; menegaskan"
+   "m": "jelas, tegas; menegaskan",
+   "ex": "我们的目标很明确。 Wǒmen de mùbiāo hěn míngquè. — Tujuan kita sangat jelas."
   },
   {
    "id": "2777",
    "h": "明显",
    "p": "míngxiǎn",
-   "m": "jelas, nyata"
+   "m": "jelas, nyata",
+   "ex": "他的进步很明显。 Tā de jìnbù hěn míngxiǎn. — Kemajuannya sangat nyata."
   },
   {
    "id": "2782",
    "h": "模糊",
    "p": "móhu",
-   "m": "kabur, samar"
+   "m": "kabur, samar",
+   "ex": "这张照片有点儿模糊。 Zhè zhāng zhàopiàn yǒudiǎnr móhu. — Foto ini agak kabur."
   },
   {
    "id": "2784",
    "h": "陌生",
    "p": "mòshēng",
-   "m": "asing, tidak dikenal"
+   "m": "asing, tidak dikenal",
+   "ex": "不要给陌生人开门。 Búyào gěi mòshēngrén kāi mén. — Jangan membukakan pintu untuk orang asing."
   },
   {
    "id": "2789",
    "h": "难得",
    "p": "nándé",
-   "m": "langka, jarang"
+   "m": "langka, jarang",
+   "ex": "这是一个难得的机会。 Zhè shì yí ge nándé de jīhuì. — Ini adalah kesempatan yang langka."
   },
   {
    "id": "2803",
    "h": "浓",
    "p": "nóng",
-   "m": "pekat, kental"
+   "m": "pekat, kental",
+   "ex": "这杯咖啡太浓了。 Zhè bēi kāfēi tài nóng le. — Kopi ini terlalu pekat."
   },
   {
    "id": "2809",
    "h": "偶然",
    "p": "ǒurán",
-   "m": "kebetulan"
+   "m": "kebetulan",
+   "ex": "我们是在一次偶然的机会认识的。 Wǒmen shì zài yí cì ǒurán de jīhuì rènshi de. — Kami berkenalan secara kebetulan."
   },
   {
    "id": "2837",
    "h": "平",
    "p": "píng",
-   "m": "datar, rata"
+   "m": "datar, rata",
+   "ex": "这条路很平。 Zhè tiáo lù hěn píng. — Jalan ini sangat rata."
   },
   {
    "id": "2841",
    "h": "平衡",
    "p": "pínghéng",
-   "m": "seimbang; menyeimbangkan"
+   "m": "seimbang; menyeimbangkan",
+   "ex": "工作和生活要保持平衡。 Gōngzuò hé shēnghuó yào bǎochí pínghéng. — Pekerjaan dan kehidupan harus seimbang."
   },
   {
    "id": "2852",
    "h": "齐",
    "p": "qí",
-   "m": "lengkap, rapi, serempak"
+   "m": "lengkap, rapi, serempak",
+   "ex": "人都到齐了吗？ Rén dōu dàoqí le ma? — Apakah semua orang sudah lengkap?"
   },
   {
    "id": "2867",
    "h": "浅",
    "p": "qiǎn",
-   "m": "dangkal; muda (warna)"
+   "m": "dangkal; muda (warna)",
+   "ex": "这里的水很浅。 Zhèli de shuǐ hěn qiǎn. — Air di sini sangat dangkal."
   },
   {
    "id": "2870",
    "h": "强大",
    "p": "qiángdà",
-   "m": "kuat, perkasa"
+   "m": "kuat, perkasa",
+   "ex": "我们的国家越来越强大。 Wǒmen de guójiā yuè lái yuè qiángdà. — Negara kita semakin kuat."
   },
   {
    "id": "2873",
    "h": "强烈",
    "p": "qiángliè",
-   "m": "kuat, hebat"
+   "m": "kuat, hebat",
+   "ex": "他有强烈的愿望要成功。 Tā yǒu qiángliè de yuànwàng yào chénggōng. — Dia punya keinginan kuat untuk sukses."
   },
   {
    "id": "2886",
    "h": "青",
    "p": "qīng",
-   "m": "hijau kebiruan; muda"
+   "m": "hijau kebiruan; muda",
+   "ex": "山上到处是青草。 Shān shang dàochù shì qīngcǎo. — Di gunung di mana-mana ada rumput hijau."
   },
   {
    "id": "2901",
    "h": "全面",
    "p": "quánmiàn",
-   "m": "menyeluruh, komprehensif"
+   "m": "menyeluruh, komprehensif",
+   "ex": "我们要全面了解情况。 Wǒmen yào quánmiàn liǎojiě qíngkuàng. — Kita harus memahami situasi secara menyeluruh."
   },
   {
    "id": "2903",
    "h": "全新",
    "p": "quánxīn",
-   "m": "serba baru"
+   "m": "serba baru",
+   "ex": "这是一辆全新的车。 Zhè shì yí liàng quánxīn de chē. — Ini adalah mobil serba baru."
   },
   {
    "id": "2918",
    "h": "人工",
    "p": "réngōng",
-   "m": "buatan manusia; tenaga manusia"
+   "m": "buatan manusia; tenaga manusia",
+   "ex": "这是一个人工湖。 Zhè shì yí ge réngōng hú. — Ini adalah danau buatan."
   },
   {
    "id": "2938",
    "h": "软",
    "p": "ruǎn",
-   "m": "lunak, lembut"
+   "m": "lunak, lembut",
+   "ex": "这个面包很软。 Zhège miànbāo hěn ruǎn. — Roti ini sangat lembut."
   },
   {
    "id": "2940",
    "h": "弱",
    "p": "ruò",
-   "m": "lemah"
+   "m": "lemah",
+   "ex": "病后他的身体很弱。 Bìng hòu tā de shēntǐ hěn ruò. — Setelah sakit tubuhnya sangat lemah."
   },
   {
    "id": "2952",
    "h": "擅长",
    "p": "shàncháng",
-   "m": "pandai dalam, ahli dalam"
+   "m": "pandai dalam, ahli dalam",
+   "ex": "她擅长唱歌。 Tā shàncháng chàng gē. — Dia pandai bernyanyi."
   },
   {
    "id": "2954",
    "h": "善于",
    "p": "shànyú",
-   "m": "pandai dalam"
+   "m": "pandai dalam",
+   "ex": "他善于和别人交流。 Tā shànyú hé biérén jiāoliú. — Dia pandai berkomunikasi dengan orang lain."
   },
   {
    "id": "2981",
    "h": "深度",
    "p": "shēndù",
-   "m": "kedalaman; mendalam"
+   "m": "kedalaman; mendalam",
+   "ex": "这篇文章很有深度。 Zhè piān wénzhāng hěn yǒu shēndù. — Artikel ini sangat mendalam."
   },
   {
    "id": "2983",
    "h": "深厚",
    "p": "shēnhòu",
-   "m": "dalam, kokoh (hubungan)"
+   "m": "dalam, kokoh (hubungan)",
+   "ex": "他们之间有深厚的友谊。 Tāmen zhījiān yǒu shēnhòu de yǒuyì. — Di antara mereka ada persahabatan yang dalam."
   },
   {
    "id": "2984",
    "h": "深刻",
    "p": "shēnkè",
-   "m": "mendalam"
+   "m": "mendalam",
+   "ex": "这本书给我留下了深刻的印象。 Zhè běn shū gěi wǒ liúxiàle shēnkè de yìnxiàng. — Buku ini meninggalkan kesan mendalam bagiku."
   },
   {
    "id": "2985",
    "h": "深入",
    "p": "shēnrù",
-   "m": "mendalami; mendalam"
+   "m": "mendalami; mendalam",
+   "ex": "我们需要深入研究这个问题。 Wǒmen xūyào shēnrù yánjiū zhège wèntí. — Kita perlu meneliti masalah ini secara mendalam."
   },
   {
    "id": "2986",
    "h": "深远",
    "p": "shēnyuǎn",
-   "m": "jauh, berdampak luas"
+   "m": "jauh, berdampak luas",
+   "ex": "这个决定的影响很深远。 Zhège juédìng de yǐngxiǎng hěn shēnyuǎn. — Dampak keputusan ini sangat luas."
   },
   {
    "id": "2988",
    "h": "神秘",
    "p": "shénmì",
-   "m": "misterius"
+   "m": "misterius",
+   "ex": "那个地方很神秘。 Nàge dìfang hěn shénmì. — Tempat itu sangat misterius."
   },
   {
    "id": "3004",
    "h": "湿",
    "p": "shī",
-   "m": "basah"
+   "m": "basah",
+   "ex": "下雨了，我的衣服都湿了。 Xià yǔ le, wǒ de yīfu dōu shī le. — Hujan turun, bajuku basah semua."
   },
   {
    "id": "3024",
    "h": "实用",
    "p": "shíyòng",
-   "m": "praktis, berguna"
+   "m": "praktis, berguna",
+   "ex": "这本书的内容很实用。 Zhè běn shū de nèiróng hěn shíyòng. — Isi buku ini sangat praktis."
   },
   {
    "id": "3029",
    "h": "适当",
    "p": "shìdàng",
-   "m": "tepat, sesuai"
+   "m": "tepat, sesuai",
+   "ex": "适当运动对身体有好处。 Shìdàng yùndòng duì shēntǐ yǒu hǎochù. — Olahraga secukupnya bermanfaat bagi tubuh."
   },
   {
    "id": "3042",
    "h": "适用",
    "p": "shìyòng",
-   "m": "cocok dipakai, berlaku"
+   "m": "cocok dipakai, berlaku",
+   "ex": "这个方法不适用于所有人。 Zhège fāngfǎ bú shìyòng yú suǒyǒu rén. — Cara ini tidak cocok untuk semua orang."
   },
   {
    "id": "3060",
    "h": "舒适",
    "p": "shūshì",
-   "m": "nyaman"
+   "m": "nyaman",
+   "ex": "这个酒店的房间很舒适。 Zhège jiǔdiàn de fángjiān hěn shūshì. — Kamar hotel ini sangat nyaman."
   },
   {
    "id": "3061",
    "h": "熟练",
    "p": "shúliàn",
-   "m": "mahir, terampil"
+   "m": "mahir, terampil",
+   "ex": "他开车开得很熟练。 Tā kāichē kāi de hěn shúliàn. — Dia sangat mahir menyetir."
   },
   {
    "id": "3093",
    "h": "碎",
    "p": "suì",
-   "m": "pecah, hancur; berkeping-keping"
+   "m": "pecah, hancur; berkeping-keping",
+   "ex": "杯子摔碎了。 Bēizi shuāisuì le. — Gelasnya jatuh dan pecah."
   },
   {
    "id": "3109",
    "h": "特殊",
    "p": "tèshū",
-   "m": "khusus, istimewa"
+   "m": "khusus, istimewa",
+   "ex": "今天是一个特殊的日子。 Jīntiān shì yí ge tèshū de rìzi. — Hari ini adalah hari yang istimewa."
   },
   {
    "id": "3110",
    "h": "特有",
    "p": "tèyǒu",
-   "m": "khas, unik"
+   "m": "khas, unik",
+   "ex": "熊猫是中国特有的动物。 Xióngmāo shì Zhōngguó tèyǒu de dòngwù. — Panda adalah hewan khas Tiongkok."
   },
   {
    "id": "3143",
    "h": "同一",
    "p": "tóngyī",
-   "m": "sama, yang sama"
+   "m": "sama, yang sama",
+   "ex": "我们是同一天出生的。 Wǒmen shì tóngyī tiān chūshēng de. — Kami lahir pada hari yang sama."
   },
   {
    "id": "3150",
    "h": "突出",
    "p": "tūchū",
-   "m": "menonjolkan; menonjol"
+   "m": "menonjolkan; menonjol",
+   "ex": "他的成绩很突出。 Tā de chéngjì hěn tūchū. — Prestasinya sangat menonjol."
   }
  ]
 }

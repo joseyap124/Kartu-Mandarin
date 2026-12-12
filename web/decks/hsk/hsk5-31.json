@@ -2,211 +2,245 @@
  "id": "hsk5-31",
  "title": "HSK 5 · Bab 31: Berpikir & Berbicara (3/3)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3113",
    "h": "提倡",
    "p": "tíchàng",
-   "m": "menganjurkan, menggalakkan"
+   "m": "menganjurkan, menggalakkan",
+   "ex": "学校提倡学生多读书。 Xuéxiào tíchàng xuésheng duō dú shū. — Sekolah menganjurkan siswa banyak membaca."
   },
   {
    "id": "3116",
    "h": "提起",
    "p": "tíqǐ",
-   "m": "menyebut, mengungkit; mengangkat"
+   "m": "menyebut, mengungkit; mengangkat",
+   "ex": "别再提起那件事了。 Bié zài tíqǐ nà jiàn shì le. — Jangan ungkit hal itu lagi."
   },
   {
    "id": "3118",
    "h": "提问",
    "p": "tíwèn",
-   "m": "bertanya"
+   "m": "bertanya",
+   "ex": "有问题可以举手提问。 Yǒu wèntí kěyǐ jǔ shǒu tíwèn. — Kalau ada masalah, bisa angkat tangan untuk bertanya."
   },
   {
    "id": "3119",
    "h": "体会",
    "p": "tǐhuì",
-   "m": "memahami lewat pengalaman; kesan"
+   "m": "memahami lewat pengalaman; kesan",
+   "ex": "当了父母才能体会父母的辛苦。 Dāngle fùmǔ cái néng tǐhuì fùmǔ de xīnkǔ. — Setelah jadi orang tua baru bisa memahami jerih payah orang tua."
   },
   {
    "id": "3160",
    "h": "推荐",
    "p": "tuījiàn",
-   "m": "merekomendasikan"
+   "m": "merekomendasikan",
+   "ex": "你能给我推荐一本书吗？ Nǐ néng gěi wǒ tuījiàn yì běn shū ma? — Bisakah kamu merekomendasikan sebuah buku untukku?"
   },
   {
    "id": "3256",
    "h": "想象",
    "p": "xiǎngxiàng",
-   "m": "membayangkan"
+   "m": "membayangkan",
+   "ex": "我无法想象没有手机的生活。 Wǒ wúfǎ xiǎngxiàng méiyǒu shǒujī de shēnghuó. — Aku tidak bisa membayangkan hidup tanpa ponsel."
   },
   {
    "id": "3284",
    "h": "信任",
    "p": "xìnrèn",
-   "m": "memercayai"
+   "m": "memercayai",
+   "ex": "我很信任我的朋友。 Wǒ hěn xìnrèn wǒ de péngyou. — Aku sangat memercayai temanku."
   },
   {
    "id": "3290",
    "h": "形容",
    "p": "xíngróng",
-   "m": "menggambarkan"
+   "m": "menggambarkan",
+   "ex": "我不知道怎么形容那种感觉。 Wǒ bù zhīdào zěnme xíngróng nà zhǒng gǎnjué. — Aku tidak tahu bagaimana menggambarkan perasaan itu."
   },
   {
    "id": "3303",
    "h": "需",
    "p": "xū",
-   "m": "membutuhkan"
+   "m": "membutuhkan",
+   "ex": "这个工作需三个人完成。 Zhège gōngzuò xū sān ge rén wánchéng. — Pekerjaan ini membutuhkan tiga orang untuk diselesaikan."
   },
   {
    "id": "3304",
    "h": "需求",
    "p": "xūqiú",
-   "m": "kebutuhan, permintaan"
+   "m": "kebutuhan, permintaan",
+   "ex": "我们要满足顾客的需求。 Wǒmen yào mǎnzú gùkè de xūqiú. — Kita harus memenuhi kebutuhan pelanggan."
   },
   {
    "id": "3306",
    "h": "宣布",
    "p": "xuānbù",
-   "m": "mengumumkan"
+   "m": "mengumumkan",
+   "ex": "校长宣布明天放假。 Xiàozhǎng xuānbù míngtiān fàngjià. — Kepala sekolah mengumumkan besok libur."
   },
   {
    "id": "3316",
    "h": "询问",
    "p": "xúnwèn",
-   "m": "menanyakan"
+   "m": "menanyakan",
+   "ex": "他向服务员询问了价格。 Tā xiàng fúwùyuán xúnwènle jiàgé. — Dia menanyakan harga kepada pelayan."
   },
   {
    "id": "3331",
    "h": "演讲",
    "p": "yǎnjiǎng",
-   "m": "berpidato"
+   "m": "berpidato",
+   "ex": "明天我要在全校同学面前演讲。 Míngtiān wǒ yào zài quán xiào tóngxué miànqián yǎnjiǎng. — Besok aku akan berpidato di depan seluruh siswa sekolah."
   },
   {
    "id": "3359",
    "h": "疑问",
    "p": "yíwèn",
-   "m": "keraguan, pertanyaan"
+   "m": "keraguan, pertanyaan",
+   "ex": "如果有疑问，请随时问我。 Rúguǒ yǒu yíwèn, qǐng suíshí wèn wǒ. — Jika ada pertanyaan, silakan tanya aku kapan saja."
   },
   {
    "id": "3366",
    "h": "意识",
    "p": "yìshí",
-   "m": "menyadari; kesadaran"
+   "m": "menyadari; kesadaran",
+   "ex": "他意识到自己错了。 Tā yìshí dào zìjǐ cuò le. — Dia menyadari bahwa dirinya salah."
   },
   {
    "id": "3368",
    "h": "意味着",
    "p": "yìwèizhe",
-   "m": "berarti"
+   "m": "berarti",
+   "ex": "毕业意味着新的开始。 Bìyè yìwèizhe xīn de kāishǐ. — Lulus berarti awal yang baru."
   },
   {
    "id": "3370",
    "h": "意义",
    "p": "yìyì",
-   "m": "makna, arti"
+   "m": "makna, arti",
+   "ex": "这次旅行对我很有意义。 Zhè cì lǚxíng duì wǒ hěn yǒu yìyì. — Perjalanan ini sangat bermakna bagiku."
   },
   {
    "id": "3391",
    "h": "用法",
    "p": "yòngfǎ",
-   "m": "cara pemakaian"
+   "m": "cara pemakaian",
+   "ex": "请先看一下这个药的用法。 Qǐng xiān kàn yíxià zhège yào de yòngfǎ. — Silakan baca dulu cara pemakaian obat ini."
   },
   {
    "id": "3417",
    "h": "语气",
    "p": "yǔqì",
-   "m": "nada bicara"
+   "m": "nada bicara",
+   "ex": "他说话的语气很温和。 Tā shuōhuà de yǔqì hěn wēnhé. — Nada bicaranya sangat lembut."
   },
   {
    "id": "3421",
    "h": "预报",
    "p": "yùbào",
-   "m": "meramalkan; prakiraan"
+   "m": "meramalkan; prakiraan",
+   "ex": "天气预报说明天有雨。 Tiānqì yùbào shuō míngtiān yǒu yǔ. — Prakiraan cuaca bilang besok hujan."
   },
   {
    "id": "3422",
    "h": "预测",
    "p": "yùcè",
-   "m": "memprediksi"
+   "m": "memprediksi",
+   "ex": "谁也无法预测未来。 Shéi yě wúfǎ yùcè wèilái. — Tidak ada yang bisa memprediksi masa depan."
   },
   {
    "id": "3425",
    "h": "预计",
    "p": "yùjì",
-   "m": "memperkirakan"
+   "m": "memperkirakan",
+   "ex": "预计明天会有很多游客。 Yùjì míngtiān huì yǒu hěn duō yóukè. — Diperkirakan besok akan ada banyak wisatawan."
   },
   {
    "id": "3427",
    "h": "预约",
    "p": "yùyuē",
-   "m": "membuat janji, reservasi"
+   "m": "membuat janji, reservasi",
+   "ex": "看病要先在网上预约。 Kàn bìng yào xiān zài wǎng shang yùyuē. — Berobat harus membuat janji dulu secara online."
   },
   {
    "id": "3433",
    "h": "原则",
    "p": "yuánzé",
-   "m": "prinsip"
+   "m": "prinsip",
+   "ex": "这是原则问题，不能让步。 Zhè shì yuánzé wèntí, bù néng ràngbù. — Ini masalah prinsip, tidak bisa mengalah."
   },
   {
    "id": "3434",
    "h": "愿",
    "p": "yuàn",
-   "m": "bersedia, ingin"
+   "m": "bersedia, ingin",
+   "ex": "我愿和你一起努力。 Wǒ yuàn hé nǐ yìqǐ nǔlì. — Aku bersedia berusaha bersamamu."
   },
   {
    "id": "3435",
    "h": "愿望",
    "p": "yuànwàng",
-   "m": "keinginan, harapan"
+   "m": "keinginan, harapan",
+   "ex": "我的愿望是去世界各地旅行。 Wǒ de yuànwàng shì qù shìjiè gè dì lǚxíng. — Keinginanku adalah berwisata ke berbagai penjuru dunia."
   },
   {
    "id": "3436",
    "h": "约定",
    "p": "yuēdìng",
-   "m": "berjanji, menyepakati"
+   "m": "berjanji, menyepakati",
+   "ex": "我们约定明年再见。 Wǒmen yuēdìng míngnián zàijiàn. — Kami berjanji bertemu lagi tahun depan."
   },
   {
    "id": "3447",
    "h": "赞成",
    "p": "zànchéng",
-   "m": "setuju"
+   "m": "setuju",
+   "ex": "我赞成你的意见。 Wǒ zànchéng nǐ de yìjiàn. — Aku setuju dengan pendapatmu."
   },
   {
    "id": "3510",
    "h": "制订",
    "p": "zhìdìng",
-   "m": "menyusun (rencana)"
+   "m": "menyusun (rencana)",
+   "ex": "我们一起制订一个学习计划吧。 Wǒmen yìqǐ zhìdìng yí ge xuéxí jìhuà ba. — Ayo kita susun rencana belajar bersama."
   },
   {
    "id": "3543",
    "h": "主观",
    "p": "zhǔguān",
-   "m": "subjektif"
+   "m": "subjektif",
+   "ex": "你的看法太主观了。 Nǐ de kànfǎ tài zhǔguān le. — Pandanganmu terlalu subjektif."
   },
   {
    "id": "3559",
    "h": "转告",
    "p": "zhuǎngào",
-   "m": "menyampaikan (pesan)"
+   "m": "menyampaikan (pesan)",
+   "ex": "请你转告他，明天的会取消了。 Qǐng nǐ zhuǎngào tā, míngtiān de huì qǔxiāo le. — Tolong sampaikan padanya, rapat besok dibatalkan."
   },
   {
    "id": "3566",
    "h": "追求",
    "p": "zhuīqiú",
-   "m": "mengejar (tujuan)"
+   "m": "mengejar (tujuan)",
+   "ex": "每个人都在追求幸福。 Měi ge rén dōu zài zhuīqiú xìngfú. — Setiap orang mengejar kebahagiaan."
   },
   {
    "id": "3576",
    "h": "自觉",
    "p": "zìjué",
-   "m": "menyadari; sadar diri"
+   "m": "menyadari; sadar diri",
+   "ex": "大家都很自觉地排队。 Dàjiā dōu hěn zìjué de páiduì. — Semua orang dengan sadar mengantre."
   },
   {
    "id": "3600",
    "h": "作出",
    "p": "zuòchū",
-   "m": "membuat (keputusan), memberikan"
+   "m": "membuat (keputusan), memberikan",
+   "ex": "他终于作出了决定。 Tā zhōngyú zuòchūle juédìng. — Dia akhirnya membuat keputusan."
   }
  ]
 }

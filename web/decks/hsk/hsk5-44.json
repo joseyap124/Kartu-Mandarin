@@ -2,223 +2,259 @@
  "id": "hsk5-44",
  "title": "HSK 5 · Bab 44: Kata Tugas (2/3)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2558",
    "h": "甲",
    "p": "jiǎ",
-   "m": "yang pertama, A; kuku, cangkang"
+   "m": "yang pertama, A; kuku, cangkang",
+   "ex": "甲队赢了乙队。 Jiǎ duì yíngle yǐ duì. — Tim A mengalahkan tim B."
   },
   {
    "id": "2559",
    "h": "假如",
    "p": "jiǎrú",
-   "m": "seandainya"
+   "m": "seandainya",
+   "ex": "假如明天下雨，我们就不去了。 Jiǎrú míngtiān xià yǔ, wǒmen jiù bú qù le. — Seandainya besok hujan, kita tidak jadi pergi."
   },
   {
    "id": "2571",
    "h": "简直",
    "p": "jiǎnzhí",
-   "m": "benar-benar, sungguh"
+   "m": "benar-benar, sungguh",
+   "ex": "这简直太好了！ Zhè jiǎnzhí tài hǎo le! — Ini benar-benar luar biasa!"
   },
   {
    "id": "2574",
    "h": "渐渐",
    "p": "jiànjiàn",
-   "m": "perlahan-lahan, berangsur-angsur"
+   "m": "perlahan-lahan, berangsur-angsur",
+   "ex": "天渐渐黑了。 Tiān jiànjiàn hēi le. — Hari perlahan-lahan menjadi gelap."
   },
   {
    "id": "2580",
    "h": "将近",
    "p": "jiāngjìn",
-   "m": "hampir, mendekati"
+   "m": "hampir, mendekati",
+   "ex": "我在这里住了将近十年。 Wǒ zài zhèli zhùle jiāngjìn shí nián. — Aku sudah tinggal di sini hampir sepuluh tahun."
   },
   {
    "id": "2593",
    "h": "较",
    "p": "jiào",
-   "m": "lebih, relatif"
+   "m": "lebih, relatif",
+   "ex": "今天的温度较高。 Jīntiān de wēndù jiào gāo. — Suhu hari ini relatif tinggi."
   },
   {
    "id": "2609",
    "h": "尽快",
    "p": "jǐnkuài",
-   "m": "secepatnya"
+   "m": "secepatnya",
+   "ex": "请尽快回复我。 Qǐng jǐnkuài huífù wǒ. — Tolong balas aku secepatnya."
   },
   {
    "id": "2610",
    "h": "尽量",
    "p": "jǐnliàng",
-   "m": "sebisa mungkin"
+   "m": "sebisa mungkin",
+   "ex": "我会尽量早点儿来。 Wǒ huì jǐnliàng zǎo diǎnr lái. — Aku akan berusaha datang lebih awal."
   },
   {
    "id": "2620",
    "h": "进一步",
    "p": "jìnyíbù",
-   "m": "lebih lanjut"
+   "m": "lebih lanjut",
+   "ex": "我们需要进一步讨论。 Wǒmen xūyào jìnyíbù tǎolùn. — Kita perlu berdiskusi lebih lanjut."
   },
   {
    "id": "2633",
    "h": "居然",
    "p": "jūrán",
-   "m": "ternyata, tidak disangka"
+   "m": "ternyata, tidak disangka",
+   "ex": "他居然忘了自己的生日。 Tā jūrán wàngle zìjǐ de shēngrì. — Tidak disangka dia lupa ulang tahunnya sendiri."
   },
   {
    "id": "2636",
    "h": "据",
    "p": "jù",
-   "m": "menurut"
+   "m": "menurut",
+   "ex": "据报道，明天会降温。 Jù bàodào, míngtiān huì jiàngwēn. — Menurut berita, besok suhu akan turun."
   },
   {
    "id": "2637",
    "h": "距",
    "p": "jù",
-   "m": "berjarak"
+   "m": "berjarak",
+   "ex": "学校距火车站两公里。 Xuéxiào jù huǒchēzhàn liǎng gōnglǐ. — Sekolah berjarak dua kilometer dari stasiun kereta."
   },
   {
    "id": "2645",
    "h": "绝对",
    "p": "juéduì",
-   "m": "mutlak; pasti"
+   "m": "mutlak; pasti",
+   "ex": "我绝对不会告诉别人。 Wǒ juéduì bú huì gàosu biérén. — Aku pasti tidak akan memberi tahu orang lain."
   },
   {
    "id": "2664",
    "h": "可见",
    "p": "kějiàn",
-   "m": "terlihat bahwa"
+   "m": "terlihat bahwa",
+   "ex": "他天天迟到，可见他不重视这份工作。 Tā tiāntiān chídào, kějiàn tā bú zhòngshì zhè fèn gōngzuò. — Dia setiap hari terlambat, terlihat bahwa dia tidak menghargai pekerjaan ini."
   },
   {
    "id": "2705",
    "h": "立即",
    "p": "lìjí",
-   "m": "segera"
+   "m": "segera",
+   "ex": "收到通知后请立即出发。 Shōudào tōngzhī hòu qǐng lìjí chūfā. — Setelah menerima pemberitahuan, segera berangkat."
   },
   {
    "id": "2706",
    "h": "立刻",
    "p": "lìkè",
-   "m": "segera, seketika"
+   "m": "segera, seketika",
+   "ex": "听到消息，他立刻跑了过来。 Tīngdào xiāoxi, tā lìkè pǎole guolai. — Mendengar kabar itu, dia segera berlari kemari."
   },
   {
    "id": "2713",
    "h": "连忙",
    "p": "liánmáng",
-   "m": "cepat-cepat"
+   "m": "cepat-cepat",
+   "ex": "看到老师来了，他连忙站起来。 Kàndào lǎoshī lái le, tā liánmáng zhàn qilai. — Melihat guru datang, dia cepat-cepat berdiri."
   },
   {
    "id": "2743",
    "h": "陆续",
    "p": "lùxù",
-   "m": "satu per satu, berturut-turut"
+   "m": "satu per satu, berturut-turut",
+   "ex": "客人们陆续到了。 Kèrénmen lùxù dào le. — Para tamu datang satu per satu."
   },
   {
    "id": "2785",
    "h": "某",
    "p": "mǒu",
-   "m": "suatu, tertentu"
+   "m": "suatu, tertentu",
+   "ex": "我在某个地方见过他。 Wǒ zài mǒu ge dìfang jiànguo tā. — Aku pernah melihatnya di suatu tempat."
   },
   {
    "id": "2788",
    "h": "哪怕",
    "p": "nǎpà",
-   "m": "meskipun, sekalipun"
+   "m": "meskipun, sekalipun",
+   "ex": "哪怕再忙，我也要锻炼。 Nǎpà zài máng, wǒ yě yào duànliàn. — Sesibuk apa pun, aku tetap harus berolahraga."
   },
   {
    "id": "2791",
    "h": "难以",
    "p": "nányǐ",
-   "m": "sulit untuk"
+   "m": "sulit untuk",
+   "ex": "这种感觉难以形容。 Zhè zhǒng gǎnjué nányǐ xíngróng. — Perasaan ini sulit untuk digambarkan."
   },
   {
    "id": "2832",
    "h": "品",
    "p": "pǐn",
-   "m": "(akhiran: barang, produk)"
+   "m": "(akhiran: barang, produk)",
+   "ex": "这家商店卖很多日用品。 Zhè jiā shāngdiàn mài hěn duō rìyòngpǐn. — Toko ini menjual banyak barang kebutuhan sehari-hari."
   },
   {
    "id": "2853",
    "h": "其",
    "p": "qí",
-   "m": "nya, itu (formal)"
+   "m": "nya, itu (formal)",
+   "ex": "这座城市以其美食出名。 Zhè zuò chéngshì yǐ qí měishí chūmíng. — Kota ini terkenal karena makanannya yang lezat."
   },
   {
    "id": "2855",
    "h": "其余",
    "p": "qíyú",
-   "m": "sisanya, yang lain"
+   "m": "sisanya, yang lain",
+   "ex": "我留下两个，其余的都给你。 Wǒ liúxià liǎng ge, qíyú de dōu gěi nǐ. — Aku simpan dua, sisanya semua untukmu."
   },
   {
    "id": "2876",
    "h": "悄悄",
    "p": "qiāoqiāo",
-   "m": "diam-diam"
+   "m": "diam-diam",
+   "ex": "他悄悄地走进了房间。 Tā qiāoqiāo de zǒujìnle fángjiān. — Dia diam-diam masuk ke kamar."
   },
   {
    "id": "2884",
    "h": "亲自",
    "p": "qīnzì",
-   "m": "sendiri, secara langsung"
+   "m": "sendiri, secara langsung",
+   "ex": "这件事我要亲自去办。 Zhè jiàn shì wǒ yào qīnzì qù bàn. — Urusan ini harus aku tangani sendiri."
   },
   {
    "id": "2887",
    "h": "轻易",
    "p": "qīngyì",
-   "m": "mudah; dengan mudah"
+   "m": "mudah; dengan mudah",
+   "ex": "不要轻易放弃。 Búyào qīngyì fàngqì. — Jangan mudah menyerah."
   },
   {
    "id": "2900",
    "h": "全力",
    "p": "quánlì",
-   "m": "sekuat tenaga"
+   "m": "sekuat tenaga",
+   "ex": "我们会全力支持你。 Wǒmen huì quánlì zhīchí nǐ. — Kami akan mendukungmu sekuat tenaga."
   },
   {
    "id": "2932",
    "h": "如",
    "p": "rú",
-   "m": "seperti; jika"
+   "m": "seperti; jika",
+   "ex": "如有问题，请联系我们。 Rú yǒu wèntí, qǐng liánxì wǒmen. — Jika ada masalah, silakan hubungi kami."
   },
   {
    "id": "2933",
    "h": "如此",
    "p": "rúcǐ",
-   "m": "begini, sedemikian"
+   "m": "begini, sedemikian",
+   "ex": "原来如此！ Yuánlái rúcǐ! — Oh, ternyata begitu!"
   },
   {
    "id": "2934",
    "h": "如何",
    "p": "rúhé",
-   "m": "bagaimana"
+   "m": "bagaimana",
+   "ex": "这个问题该如何解决？ Zhège wèntí gāi rúhé jiějué? — Bagaimana masalah ini harus diselesaikan?"
   },
   {
    "id": "2936",
    "h": "如同",
    "p": "rútóng",
-   "m": "seperti, bagaikan"
+   "m": "seperti, bagaikan",
+   "ex": "我们的关系如同一家人。 Wǒmen de guānxi rútóng yì jiā rén. — Hubungan kami bagaikan satu keluarga."
   },
   {
    "id": "2937",
    "h": "如下",
    "p": "rúxià",
-   "m": "sebagai berikut"
+   "m": "sebagai berikut",
+   "ex": "具体安排如下。 Jùtǐ ānpái rúxià. — Rincian jadwalnya sebagai berikut."
   },
   {
    "id": "3011",
    "h": "时常",
    "p": "shícháng",
-   "m": "sering"
+   "m": "sering",
+   "ex": "他时常去图书馆看书。 Tā shícháng qù túshūguǎn kàn shū. — Dia sering pergi ke perpustakaan untuk membaca."
   },
   {
    "id": "3028",
    "h": "式",
    "p": "shì",
-   "m": "(akhiran: gaya, model)"
+   "m": "(akhiran: gaya, model)",
+   "ex": "我喜欢中式的家具。 Wǒ xǐhuan Zhōngshì de jiājù. — Aku suka perabot bergaya Tiongkok."
   },
   {
    "id": "3030",
    "h": "似的",
    "p": "shìde",
-   "m": "seperti, seakan-akan"
+   "m": "seperti, seakan-akan",
+   "ex": "他高兴得像个孩子似的。 Tā gāoxìng de xiàng ge háizi shìde. — Dia gembira seperti anak kecil."
   }
  ]
 }

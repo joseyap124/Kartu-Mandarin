@@ -2,175 +2,203 @@
  "id": "hsk5-20",
  "title": "HSK 5 · Bab 20: Uang & Belanja (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2961",
    "h": "商业",
    "p": "shāngyè",
-   "m": "perdagangan, bisnis"
+   "m": "perdagangan, bisnis",
+   "ex": "这条街是商业中心。 Zhè tiáo jiē shì shāngyè zhōngxīn. — Jalan ini adalah pusat perdagangan."
   },
   {
    "id": "2966",
    "h": "上涨",
    "p": "shàngzhǎng",
-   "m": "naik (harga)"
+   "m": "naik (harga)",
+   "ex": "最近房价不断上涨。 Zuìjìn fángjià búduàn shàngzhǎng. — Akhir-akhir ini harga rumah terus naik."
   },
   {
    "id": "2998",
    "h": "省",
    "p": "shěng",
-   "m": "menghemat"
+   "m": "menghemat",
+   "ex": "这样做可以省不少钱。 Zhèyàng zuò kěyǐ shěng bù shǎo qián. — Dengan begini bisa menghemat banyak uang."
   },
   {
    "id": "3054",
    "h": "售价",
    "p": "shòujià",
-   "m": "harga jual"
+   "m": "harga jual",
+   "ex": "这款手机的售价是三千元。 Zhè kuǎn shǒujī de shòujià shì sānqiān yuán. — Harga jual ponsel ini tiga ribu yuan."
   },
   {
    "id": "3072",
    "h": "税",
    "p": "shuì",
-   "m": "pajak"
+   "m": "pajak",
+   "ex": "每个公民都要交税。 Měi ge gōngmín dōu yào jiāo shuì. — Setiap warga negara harus membayar pajak."
   },
   {
    "id": "3095",
    "h": "损失",
    "p": "sǔnshī",
-   "m": "merugi; kerugian"
+   "m": "merugi; kerugian",
+   "ex": "这次地震造成了很大损失。 Zhè cì dìzhèn zàochéngle hěn dà sǔnshī. — Gempa ini menimbulkan kerugian besar."
   },
   {
    "id": "3107",
    "h": "特产",
    "p": "tèchǎn",
-   "m": "produk khas daerah, oleh-oleh khas"
+   "m": "produk khas daerah, oleh-oleh khas",
+   "ex": "这是我们家乡的特产。 Zhè shì wǒmen jiāxiāng de tèchǎn. — Ini adalah oleh-oleh khas kampung halaman kami."
   },
   {
    "id": "3148",
    "h": "投入",
    "p": "tóurù",
-   "m": "memasukkan, menanamkan; tekun; investasi"
+   "m": "memasukkan, menanamkan; tekun; investasi",
+   "ex": "他把所有时间都投入到工作中。 Tā bǎ suǒyǒu shíjiān dōu tóurù dào gōngzuò zhōng. — Dia mencurahkan seluruh waktunya untuk pekerjaan."
   },
   {
    "id": "3216",
    "h": "物价",
    "p": "wùjià",
-   "m": "harga barang"
+   "m": "harga barang",
+   "ex": "这几年物价涨了不少。 Zhè jǐ nián wùjià zhǎngle bù shǎo. — Beberapa tahun ini harga barang naik cukup banyak."
   },
   {
    "id": "3262",
    "h": "消费",
    "p": "xiāofèi",
-   "m": "mengonsumsi, berbelanja"
+   "m": "mengonsumsi, berbelanja",
+   "ex": "年轻人的消费习惯变了。 Niánqīngrén de xiāofèi xíguàn biàn le. — Kebiasaan belanja anak muda sudah berubah."
   },
   {
    "id": "3263",
    "h": "消费者",
    "p": "xiāofèizhě",
-   "m": "konsumen"
+   "m": "konsumen",
+   "ex": "商家应该保护消费者的权利。 Shāngjiā yīnggāi bǎohù xiāofèizhě de quánlì. — Penjual seharusnya melindungi hak konsumen."
   },
   {
    "id": "3266",
    "h": "销量",
    "p": "xiāoliàng",
-   "m": "volume penjualan"
+   "m": "volume penjualan",
+   "ex": "这款手机的销量很好。 Zhè kuǎn shǒujī de xiāoliàng hěn hǎo. — Penjualan ponsel ini sangat bagus."
   },
   {
    "id": "3268",
    "h": "销售",
    "p": "xiāoshòu",
-   "m": "menjual, memasarkan"
+   "m": "menjual, memasarkan",
+   "ex": "他在一家公司做销售。 Tā zài yì jiā gōngsī zuò xiāoshòu. — Dia bekerja di bagian penjualan di sebuah perusahaan."
   },
   {
    "id": "3285",
    "h": "信用",
    "p": "xìnyòng",
-   "m": "kredit, kepercayaan"
+   "m": "kredit, kepercayaan",
+   "ex": "做生意要讲信用。 Zuò shēngyi yào jiǎng xìnyòng. — Berbisnis harus menjaga kepercayaan."
   },
   {
    "id": "3321",
    "h": "押金",
    "p": "yājīn",
-   "m": "uang jaminan, deposit"
+   "m": "uang jaminan, deposit",
+   "ex": "租房子要先交押金。 Zū fángzi yào xiān jiāo yājīn. — Menyewa rumah harus membayar uang jaminan dulu."
   },
   {
    "id": "3322",
    "h": "压岁钱",
    "p": "yāsuìqián",
-   "m": "angpao Tahun Baru"
+   "m": "angpao Tahun Baru",
+   "ex": "过年的时候，孩子们都能拿到压岁钱。 Guònián de shíhou, háizimen dōu néng nádào yāsuìqián. — Saat Tahun Baru, anak-anak semua mendapat angpao."
   },
   {
    "id": "3343",
    "h": "夜市",
    "p": "yèshì",
-   "m": "pasar malam"
+   "m": "pasar malam",
+   "ex": "晚上我们去逛夜市吧。 Wǎnshang wǒmen qù guàng yèshì ba. — Malam ini ayo kita jalan-jalan ke pasar malam."
   },
   {
    "id": "3396",
    "h": "优惠",
    "p": "yōuhuì",
-   "m": "diskon, harga khusus"
+   "m": "diskon, harga khusus",
+   "ex": "周末买东西有优惠。 Zhōumò mǎi dōngxi yǒu yōuhuì. — Belanja di akhir pekan ada diskon."
   },
   {
    "id": "3423",
    "h": "预订",
    "p": "yùdìng",
-   "m": "memesan, reservasi"
+   "m": "memesan, reservasi",
+   "ex": "我已经预订了酒店。 Wǒ yǐjīng yùdìngle jiǔdiàn. — Aku sudah memesan hotel."
   },
   {
    "id": "3438",
    "h": "运费",
    "p": "yùnfèi",
-   "m": "ongkos kirim"
+   "m": "ongkos kirim",
+   "ex": "买满一百元免运费。 Mǎimǎn yìbǎi yuán miǎn yùnfèi. — Belanja minimal seratus yuan gratis ongkos kirim."
   },
   {
    "id": "3471",
    "h": "涨",
    "p": "zhǎng",
-   "m": "naik (air, harga)"
+   "m": "naik (air, harga)",
+   "ex": "下了几天雨，河水涨了。 Xiàle jǐ tiān yǔ, héshuǐ zhǎng le. — Setelah hujan beberapa hari, air sungai naik."
   },
   {
    "id": "3472",
    "h": "涨价",
    "p": "zhǎngjià",
-   "m": "naik harga"
+   "m": "naik harga",
+   "ex": "听说下个月水果要涨价。 Tīngshuō xià ge yuè shuǐguǒ yào zhǎngjià. — Katanya bulan depan harga buah akan naik."
   },
   {
    "id": "3476",
    "h": "账户",
    "p": "zhànghù",
-   "m": "rekening"
+   "m": "rekening",
+   "ex": "钱已经转到你的账户了。 Qián yǐjīng zhuǎndào nǐ de zhànghù le. — Uangnya sudah ditransfer ke rekeningmu."
   },
   {
    "id": "3479",
    "h": "折扣",
    "p": "zhékòu",
-   "m": "diskon, potongan harga"
+   "m": "diskon, potongan harga",
+   "ex": "会员可以享受八折折扣。 Huìyuán kěyǐ xiǎngshòu bā zhé zhékòu. — Anggota bisa menikmati diskon dua puluh persen."
   },
   {
    "id": "3493",
    "h": "挣",
    "p": "zhèng",
-   "m": "mencari (uang)"
+   "m": "mencari (uang)",
+   "ex": "他打工挣钱上大学。 Tā dǎgōng zhèng qián shàng dàxué. — Dia bekerja paruh waktu mencari uang untuk kuliah."
   },
   {
    "id": "3523",
    "h": "中介",
    "p": "zhōngjiè",
-   "m": "perantara, agen"
+   "m": "perantara, agen",
+   "ex": "我是通过中介租的房子。 Wǒ shì tōngguò zhōngjiè zū de fángzi. — Aku menyewa rumah lewat agen."
   },
   {
    "id": "3568",
    "h": "资金",
    "p": "zījīn",
-   "m": "dana"
+   "m": "dana",
+   "ex": "我们缺少资金。 Wǒmen quēshǎo zījīn. — Kami kekurangan dana."
   },
   {
    "id": "3587",
    "h": "租金",
    "p": "zūjīn",
-   "m": "uang sewa"
+   "m": "uang sewa",
+   "ex": "这套房子的租金很贵。 Zhè tào fángzi de zūjīn hěn guì. — Uang sewa rumah ini sangat mahal."
   }
  ]
 }

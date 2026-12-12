@@ -2,289 +2,336 @@
  "id": "hsk5-28",
  "title": "HSK 5 · Bab 28: Masyarakat & Pemerintah",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2033",
    "h": "报警",
    "p": "bàojǐng",
-   "m": "melapor ke polisi"
+   "m": "melapor ke polisi",
+   "ex": "我的钱包被偷了，我要报警。 Wǒ de qiánbāo bèi tōu le, wǒ yào bàojǐng. — Dompetku dicuri, aku mau lapor polisi."
   },
   {
    "id": "2187",
    "h": "传统",
    "p": "chuántǒng",
-   "m": "tradisi; tradisional"
+   "m": "tradisi; tradisional",
+   "ex": "春节是中国的传统节日。 Chūnjié shì Zhōngguó de chuántǒng jiérì. — Imlek adalah hari raya tradisional Tiongkok."
   },
   {
    "id": "2232",
    "h": "大众",
    "p": "dàzhòng",
-   "m": "masyarakat umum, publik"
+   "m": "masyarakat umum, publik",
+   "ex": "这首歌很受大众欢迎。 Zhè shǒu gē hěn shòu dàzhòng huānyíng. — Lagu ini sangat disukai masyarakat umum."
   },
   {
    "id": "2234",
    "h": "代表",
    "p": "dàibiǎo",
-   "m": "wakil, perwakilan; mewakili"
+   "m": "wakil, perwakilan; mewakili",
+   "ex": "他代表我们班参加比赛。 Tā dàibiǎo wǒmen bān cānjiā bǐsài. — Dia mewakili kelas kami ikut lomba."
   },
   {
    "id": "2273",
    "h": "地位",
    "p": "dìwèi",
-   "m": "kedudukan, status"
+   "m": "kedudukan, status",
+   "ex": "女性的社会地位提高了。 Nǚxìng de shèhuì dìwèi tígāo le. — Kedudukan sosial perempuan sudah meningkat."
   },
   {
    "id": "2324",
    "h": "罚",
    "p": "fá",
-   "m": "menghukum, mendenda"
+   "m": "menghukum, mendenda",
+   "ex": "迟到的人要被罚。 Chídào de rén yào bèi fá. — Orang yang terlambat akan dihukum."
   },
   {
    "id": "2325",
    "h": "罚款",
    "p": "fákuǎn",
-   "m": "mendenda; denda"
+   "m": "mendenda; denda",
+   "ex": "闯红灯要罚款。 Chuǎng hóngdēng yào fákuǎn. — Menerobos lampu merah akan didenda."
   },
   {
    "id": "2326",
    "h": "法院",
    "p": "fǎyuàn",
-   "m": "pengadilan"
+   "m": "pengadilan",
+   "ex": "这件事最后闹到了法院。 Zhè jiàn shì zuìhòu nàodàole fǎyuàn. — Masalah ini akhirnya sampai ke pengadilan."
   },
   {
    "id": "2357",
    "h": "奋斗",
    "p": "fèndòu",
-   "m": "berjuang"
+   "m": "berjuang",
+   "ex": "为了梦想，他一直在奋斗。 Wèile mèngxiǎng, tā yìzhí zài fèndòu. — Demi cita-citanya, dia terus berjuang."
   },
   {
    "id": "2361",
    "h": "风俗",
    "p": "fēngsú",
-   "m": "adat istiadat"
+   "m": "adat istiadat",
+   "ex": "每个地方都有自己的风俗。 Měi ge dìfang dōu yǒu zìjǐ de fēngsú. — Setiap daerah punya adat istiadatnya sendiri."
   },
   {
    "id": "2376",
    "h": "改革",
    "p": "gǎigé",
-   "m": "mereformasi"
+   "m": "mereformasi",
+   "ex": "国家进行了经济改革。 Guójiā jìnxíngle jīngjì gǎigé. — Negara melakukan reformasi ekonomi."
   },
   {
    "id": "2412",
    "h": "公平",
    "p": "gōngpíng",
-   "m": "adil"
+   "m": "adil",
+   "ex": "这样做对他不公平。 Zhèyàng zuò duì tā bù gōngpíng. — Melakukan ini tidak adil baginya."
   },
   {
    "id": "2445",
    "h": "规则",
    "p": "guīzé",
-   "m": "aturan, peraturan"
+   "m": "aturan, peraturan",
+   "ex": "大家都要遵守比赛规则。 Dàjiā dōu yào zūnshǒu bǐsài guīzé. — Semua orang harus mematuhi aturan pertandingan."
   },
   {
    "id": "2460",
    "h": "海关",
    "p": "hǎiguān",
-   "m": "bea cukai"
+   "m": "bea cukai",
+   "ex": "过海关的时候要检查行李。 Guò hǎiguān de shíhou yào jiǎnchá xíngli. — Saat melewati bea cukai, bagasi harus diperiksa."
   },
   {
    "id": "2475",
    "h": "合法",
    "p": "héfǎ",
-   "m": "legal, sah"
+   "m": "legal, sah",
+   "ex": "这样做不合法。 Zhèyàng zuò bù héfǎ. — Melakukan ini tidak sah."
   },
   {
    "id": "2632",
    "h": "居民",
    "p": "jūmín",
-   "m": "penduduk"
+   "m": "penduduk",
+   "ex": "这个小区的居民很友好。 Zhège xiǎoqū de jūmín hěn yǒuhǎo. — Penduduk kompleks ini sangat ramah."
   },
   {
    "id": "2644",
    "h": "捐",
    "p": "juān",
-   "m": "menyumbang"
+   "m": "menyumbang",
+   "ex": "大家给灾区捐了很多钱。 Dàjiā gěi zāiqū juānle hěn duō qián. — Semua orang menyumbang banyak uang untuk daerah bencana."
   },
   {
    "id": "2684",
    "h": "老百姓",
    "p": "lǎobǎixìng",
-   "m": "rakyat biasa"
+   "m": "rakyat biasa",
+   "ex": "老百姓的生活越来越好。 Lǎobǎixìng de shēnghuó yuè lái yuè hǎo. — Kehidupan rakyat biasa semakin baik."
   },
   {
    "id": "2711",
    "h": "联合",
    "p": "liánhé",
-   "m": "bersatu, gabungan"
+   "m": "bersatu, gabungan",
+   "ex": "几家公司联合举办了这次活动。 Jǐ jiā gōngsī liánhé jǔbànle zhè cì huódòng. — Beberapa perusahaan bersama-sama menyelenggarakan acara ini."
   },
   {
    "id": "2732",
    "h": "流传",
    "p": "liúchuán",
-   "m": "tersebar turun-temurun"
+   "m": "tersebar turun-temurun",
+   "ex": "这个故事流传了几百年。 Zhège gùshi liúchuánle jǐ bǎi nián. — Cerita ini tersebar turun-temurun selama ratusan tahun."
   },
   {
    "id": "2813",
    "h": "派出所",
    "p": "pàichūsuǒ",
-   "m": "pos polisi"
+   "m": "pos polisi",
+   "ex": "丢了东西可以去派出所。 Diūle dōngxi kěyǐ qù pàichūsuǒ. — Kalau kehilangan barang, bisa pergi ke pos polisi."
   },
   {
    "id": "2826",
    "h": "批",
    "p": "pī",
-   "m": "memberi persetujuan; mengkritik"
+   "m": "memberi persetujuan; mengkritik",
+   "ex": "老师在批作业。 Lǎoshī zài pī zuòyè. — Guru sedang memeriksa PR."
   },
   {
    "id": "2827",
    "h": "批准",
    "p": "pīzhǔn",
-   "m": "menyetujui, mengesahkan"
+   "m": "menyetujui, mengesahkan",
+   "ex": "经理批准了我的请假。 Jīnglǐ pīzhǔnle wǒ de qǐngjià. — Manajer menyetujui permohonan cutiku."
   },
   {
    "id": "2898",
    "h": "权",
    "p": "quán",
-   "m": "hak, kekuasaan"
+   "m": "hak, kekuasaan",
+   "ex": "每个人都有选择权。 Měi ge rén dōu yǒu xuǎnzéquán. — Setiap orang punya hak untuk memilih."
   },
   {
    "id": "2899",
    "h": "权利",
    "p": "quánlì",
-   "m": "hak"
+   "m": "hak",
+   "ex": "孩子也有自己的权利。 Háizi yě yǒu zìjǐ de quánlì. — Anak-anak juga punya hak sendiri."
   },
   {
    "id": "2920",
    "h": "人口",
    "p": "rénkǒu",
-   "m": "penduduk, populasi"
+   "m": "penduduk, populasi",
+   "ex": "中国人口很多。 Zhōngguó rénkǒu hěn duō. — Penduduk Tiongkok sangat banyak."
   },
   {
    "id": "2923",
    "h": "人民",
    "p": "rénmín",
-   "m": "rakyat"
+   "m": "rakyat",
+   "ex": "政府要为人民服务。 Zhèngfǔ yào wèi rénmín fúwù. — Pemerintah harus melayani rakyat."
   },
   {
    "id": "2975",
    "h": "社区",
    "p": "shèqū",
-   "m": "komunitas, lingkungan"
+   "m": "komunitas, lingkungan",
+   "ex": "我们社区经常举办活动。 Wǒmen shèqū jīngcháng jǔbàn huódòng. — Lingkungan kami sering mengadakan kegiatan."
   },
   {
    "id": "2982",
    "h": "身份",
    "p": "shēnfèn",
-   "m": "identitas, status"
+   "m": "identitas, status",
+   "ex": "请出示你的身份证。 Qǐng chūshì nǐ de shēnfènzhèng. — Silakan tunjukkan kartu identitasmu."
   },
   {
    "id": "3031",
    "h": "事故",
    "p": "shìgù",
-   "m": "kecelakaan"
+   "m": "kecelakaan",
+   "ex": "昨天这里发生了一起交通事故。 Zuótiān zhèli fāshēngle yì qǐ jiāotōng shìgù. — Kemarin terjadi kecelakaan lalu lintas di sini."
   },
   {
    "id": "3032",
    "h": "事件",
    "p": "shìjiàn",
-   "m": "peristiwa, kejadian"
+   "m": "peristiwa, kejadian",
+   "ex": "这个事件引起了大家的关注。 Zhège shìjiàn yǐnqǐle dàjiā de guānzhù. — Peristiwa ini menarik perhatian semua orang."
   },
   {
    "id": "3034",
    "h": "市民",
    "p": "shìmín",
-   "m": "warga kota"
+   "m": "warga kota",
+   "ex": "很多市民参加了这次活动。 Hěn duō shìmín cānjiāle zhè cì huódòng. — Banyak warga kota mengikuti acara ini."
   },
   {
    "id": "3046",
    "h": "守",
    "p": "shǒu",
-   "m": "menjaga; mematuhi"
+   "m": "menjaga; mematuhi",
+   "ex": "他是一个守时的人。 Tā shì yí ge shǒushí de rén. — Dia orang yang tepat waktu."
   },
   {
    "id": "3145",
    "h": "统一",
    "p": "tǒngyī",
-   "m": "menyatukan; seragam"
+   "m": "menyatukan; seragam",
+   "ex": "学校要求学生穿统一的校服。 Xuéxiào yāoqiú xuésheng chuān tǒngyī de xiàofú. — Sekolah mewajibkan siswa memakai seragam yang sama."
   },
   {
    "id": "3186",
    "h": "违法",
    "p": "wéifǎ",
-   "m": "melanggar hukum"
+   "m": "melanggar hukum",
+   "ex": "酒后开车是违法的。 Jiǔ hòu kāichē shì wéifǎ de. — Menyetir setelah minum alkohol melanggar hukum."
   },
   {
    "id": "3187",
    "h": "违反",
    "p": "wéifǎn",
-   "m": "melanggar"
+   "m": "melanggar",
+   "ex": "他违反了交通规则。 Tā wéifǎnle jiāotōng guīzé. — Dia melanggar peraturan lalu lintas."
   },
   {
    "id": "3369",
    "h": "义务",
    "p": "yìwù",
-   "m": "kewajiban; sukarela"
+   "m": "kewajiban; sukarela",
+   "ex": "保护环境是每个人的义务。 Bǎohù huánjìng shì měi ge rén de yìwù. — Melindungi lingkungan adalah kewajiban setiap orang."
   },
   {
    "id": "3494",
    "h": "政府",
    "p": "zhèngfǔ",
-   "m": "pemerintah"
+   "m": "pemerintah",
+   "ex": "政府决定修一条新路。 Zhèngfǔ juédìng xiū yì tiáo xīn lù. — Pemerintah memutuskan membangun jalan baru."
   },
   {
    "id": "3495",
    "h": "证据",
    "p": "zhèngjù",
-   "m": "bukti"
+   "m": "bukti",
+   "ex": "你有什么证据？ Nǐ yǒu shénme zhèngjù? — Apa buktimu?"
   },
   {
    "id": "3498",
    "h": "政治",
    "p": "zhèngzhì",
-   "m": "politik"
+   "m": "politik",
+   "ex": "我对政治不太感兴趣。 Wǒ duì zhèngzhì bú tài gǎn xìngqù. — Aku kurang tertarik pada politik."
   },
   {
    "id": "3512",
    "h": "制度",
    "p": "zhìdù",
-   "m": "sistem, aturan"
+   "m": "sistem, aturan",
+   "ex": "公司有严格的管理制度。 Gōngsī yǒu yángé de guǎnlǐ zhìdù. — Perusahaan punya sistem manajemen yang ketat."
   },
   {
    "id": "3517",
    "h": "志愿者",
    "p": "zhìyuànzhě",
-   "m": "sukarelawan"
+   "m": "sukarelawan",
+   "ex": "很多志愿者来帮忙了。 Hěn duō zhìyuànzhě lái bāngmáng le. — Banyak sukarelawan datang membantu."
   },
   {
    "id": "3521",
    "h": "中华民族",
    "p": "Zhōnghuá Mínzú",
-   "m": "bangsa Tionghoa"
+   "m": "bangsa Tionghoa",
+   "ex": "春节是中华民族最重要的节日。 Chūnjié shì Zhōnghuá Mínzú zuì zhòngyào de jiérì. — Imlek adalah hari raya terpenting bangsa Tionghoa."
   },
   {
    "id": "3548",
    "h": "主席",
    "p": "zhǔxí",
-   "m": "ketua, presiden"
+   "m": "ketua, presiden",
+   "ex": "他被选为学生会主席。 Tā bèi xuǎnwéi xuéshenghuì zhǔxí. — Dia terpilih sebagai ketua dewan siswa."
   },
   {
    "id": "3579",
    "h": "自由",
    "p": "zìyóu",
-   "m": "bebas; kebebasan"
+   "m": "bebas; kebebasan",
+   "ex": "放假了，我终于自由了！ Fàngjià le, wǒ zhōngyú zìyóu le! — Sudah libur, akhirnya aku bebas!"
   },
   {
    "id": "3585",
    "h": "总统",
    "p": "zǒngtǒng",
-   "m": "presiden"
+   "m": "presiden",
+   "ex": "总统发表了重要讲话。 Zǒngtǒng fābiǎole zhòngyào jiǎnghuà. — Presiden menyampaikan pidato penting."
   },
   {
    "id": "3599",
    "h": "遵守",
    "p": "zūnshǒu",
-   "m": "mematuhi"
+   "m": "mematuhi",
+   "ex": "开车要遵守交通规则。 Kāichē yào zūnshǒu jiāotōng guīzé. — Menyetir harus mematuhi peraturan lalu lintas."
   }
  ]
 }

@@ -2,181 +2,210 @@
  "id": "hsk5-03",
  "title": "HSK 5 · Bab 3: Orang & Keluarga (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2816",
    "h": "陪伴",
    "p": "péibàn",
-   "m": "menemani"
+   "m": "menemani",
+   "ex": "谢谢你一直陪伴着我。 Xièxie nǐ yìzhí péibànzhe wǒ. — Terima kasih selalu menemaniku."
   },
   {
    "id": "2878",
    "h": "亲",
    "p": "qīn",
-   "m": "dekat, kandung; mencium"
+   "m": "dekat, kandung; mencium",
+   "ex": "她是我的亲姐姐。 Tā shì wǒ de qīn jiějie. — Dia adalah kakak kandungku."
   },
   {
    "id": "2879",
    "h": "亲爱",
    "p": "qīn’ài",
-   "m": "tercinta, terkasih"
+   "m": "tercinta, terkasih",
+   "ex": "亲爱的朋友们，大家好！ Qīn’ài de péngyoumen, dàjiā hǎo! — Teman-teman tercinta, halo semuanya!"
   },
   {
    "id": "2880",
    "h": "亲朋好友",
    "p": "qīnpéng-hǎoyǒu",
-   "m": "sanak saudara dan teman"
+   "m": "sanak saudara dan teman",
+   "ex": "过年时亲朋好友都来了。 Guònián shí qīnpéng-hǎoyǒu dōu lái le. — Saat Tahun Baru, sanak saudara dan teman semua datang."
   },
   {
    "id": "2882",
    "h": "亲情",
    "p": "qīnqíng",
-   "m": "kasih sayang keluarga"
+   "m": "kasih sayang keluarga",
+   "ex": "这部电影讲的是亲情。 Zhè bù diànyǐng jiǎng de shì qīnqíng. — Film ini bercerita tentang kasih sayang keluarga."
   },
   {
    "id": "2883",
    "h": "亲人",
    "p": "qīnrén",
-   "m": "keluarga dekat"
+   "m": "keluarga dekat",
+   "ex": "他在国外没有亲人。 Tā zài guówài méiyǒu qīnrén. — Dia tidak punya keluarga dekat di luar negeri."
   },
   {
    "id": "2902",
    "h": "全体",
    "p": "quántǐ",
-   "m": "seluruh (anggota)"
+   "m": "seluruh (anggota)",
+   "ex": "全体同学都参加了。 Quántǐ tóngxué dōu cānjiā le. — Seluruh siswa ikut serta."
   },
   {
    "id": "2910",
    "h": "群体",
    "p": "qúntǐ",
-   "m": "kelompok"
+   "m": "kelompok",
+   "ex": "年轻人是一个特殊的消费群体。 Niánqīngrén shì yí ge tèshū de xiāofèi qúntǐ. — Anak muda adalah kelompok konsumen yang khusus."
   },
   {
    "id": "2919",
    "h": "人际",
    "p": "rénjì",
-   "m": "antarpribadi"
+   "m": "antarpribadi",
+   "ex": "他很会处理人际关系。 Tā hěn huì chǔlǐ rénjì guānxi. — Dia pandai menangani hubungan antarpribadi."
   },
   {
    "id": "2921",
    "h": "人类",
    "p": "rénlèi",
-   "m": "umat manusia"
+   "m": "umat manusia",
+   "ex": "水是人类生存的基础。 Shuǐ shì rénlèi shēngcún de jīchǔ. — Air adalah dasar kelangsungan hidup manusia."
   },
   {
    "id": "2925",
    "h": "人群",
    "p": "rénqún",
-   "m": "kerumunan orang"
+   "m": "kerumunan orang",
+   "ex": "他消失在人群中。 Tā xiāoshī zài rénqún zhōng. — Dia menghilang di tengah kerumunan."
   },
   {
    "id": "2927",
    "h": "人物",
    "p": "rénwù",
-   "m": "tokoh"
+   "m": "tokoh",
+   "ex": "他是这部小说的主要人物。 Tā shì zhè bù xiǎoshuō de zhǔyào rénwù. — Dia adalah tokoh utama novel ini."
   },
   {
    "id": "3062",
    "h": "熟人",
    "p": "shúrén",
-   "m": "kenalan"
+   "m": "kenalan",
+   "ex": "在这里我没有一个熟人。 Zài zhèli wǒ méiyǒu yí ge shúrén. — Di sini aku tidak punya seorang kenalan pun."
   },
   {
    "id": "3070",
    "h": "双方",
    "p": "shuāngfāng",
-   "m": "kedua belah pihak"
+   "m": "kedua belah pihak",
+   "ex": "双方都很满意这个结果。 Shuāngfāng dōu hěn mǎnyì zhège jiéguǒ. — Kedua belah pihak puas dengan hasil ini."
   },
   {
    "id": "3078",
    "h": "私人",
    "p": "sīrén",
-   "m": "pribadi, swasta"
+   "m": "pribadi, swasta",
+   "ex": "这是我的私人问题。 Zhè shì wǒ de sīrén wèntí. — Ini masalah pribadiku."
   },
   {
    "id": "3100",
    "h": "他人",
    "p": "tārén",
-   "m": "orang lain"
+   "m": "orang lain",
+   "ex": "我们要尊重他人。 Wǒmen yào zūnzhòng tārén. — Kita harus menghormati orang lain."
   },
   {
    "id": "3103",
    "h": "太太",
    "p": "tàitai",
-   "m": "nyonya, istri"
+   "m": "nyonya, istri",
+   "ex": "王太太，您好！ Wáng tàitai, nín hǎo! — Halo, Nyonya Wang!"
   },
   {
    "id": "3168",
    "h": "外公",
    "p": "wàigōng",
-   "m": "kakek (dari pihak ibu)"
+   "m": "kakek (dari pihak ibu)",
+   "ex": "外公很喜欢钓鱼。 Wàigōng hěn xǐhuan diào yú. — Kakek sangat suka memancing."
   },
   {
    "id": "3170",
    "h": "外婆",
    "p": "wàipó",
-   "m": "nenek (dari pihak ibu)"
+   "m": "nenek (dari pihak ibu)",
+   "ex": "外婆做的饭最好吃。 Wàipó zuò de fàn zuì hǎochī. — Masakan nenek paling enak."
   },
   {
    "id": "3247",
    "h": "相处",
    "p": "xiāngchǔ",
-   "m": "bergaul, hidup bersama"
+   "m": "bergaul, hidup bersama",
+   "ex": "她很好相处。 Tā hěn hǎo xiāngchǔ. — Dia mudah diajak bergaul."
   },
   {
    "id": "3269",
    "h": "小姐",
    "p": "xiǎojiě",
-   "m": "nona"
+   "m": "nona",
+   "ex": "王小姐，请这边走。 Wáng xiǎojiě, qǐng zhèbiān zǒu. — Nona Wang, silakan lewat sini."
   },
   {
    "id": "3276",
    "h": "新郎",
    "p": "xīnláng",
-   "m": "pengantin pria"
+   "m": "pengantin pria",
+   "ex": "新郎和新娘都很紧张。 Xīnláng hé xīnniáng dōu hěn jǐnzhāng. — Pengantin pria dan wanita sama-sama gugup."
   },
   {
    "id": "3278",
    "h": "新娘",
    "p": "xīnniáng",
-   "m": "pengantin wanita"
+   "m": "pengantin wanita",
+   "ex": "新娘今天真漂亮。 Xīnniáng jīntiān zhēn piàoliang. — Pengantin wanita hari ini cantik sekali."
   },
   {
    "id": "3279",
    "h": "新人",
    "p": "xīnrén",
-   "m": "orang baru, pendatang baru"
+   "m": "orang baru, pendatang baru",
+   "ex": "他是公司的新人，还不太熟悉。 Tā shì gōngsī de xīnrén, hái bú tài shúxī. — Dia orang baru di perusahaan, belum terlalu terbiasa."
   },
   {
    "id": "3353",
    "h": "一代",
    "p": "yídài",
-   "m": "satu generasi"
+   "m": "satu generasi",
+   "ex": "他们那一代人吃了很多苦。 Tāmen nà yídài rén chīle hěn duō kǔ. — Generasi mereka sudah banyak menderita."
   },
   {
    "id": "3388",
    "h": "拥抱",
    "p": "yōngbào",
-   "m": "berpelukan, memeluk"
+   "m": "berpelukan, memeluk",
+   "ex": "见到妈妈，她高兴地拥抱了她。 Jiàndào māma, tā gāoxìng de yōngbàole tā. — Melihat ibunya, dia memeluknya dengan gembira."
   },
   {
    "id": "3544",
    "h": "主人",
    "p": "zhǔrén",
-   "m": "tuan rumah, pemilik"
+   "m": "tuan rumah, pemilik",
+   "ex": "主人热情地招待了我们。 Zhǔrén rèqíng de zhāodàile wǒmen. — Tuan rumah menjamu kami dengan hangat."
   },
   {
    "id": "3573",
    "h": "子女",
    "p": "zǐnǚ",
-   "m": "anak-anak (putra-putri)"
+   "m": "anak-anak (putra-putri)",
+   "ex": "父母都希望子女幸福。 Fùmǔ dōu xīwàng zǐnǚ xìngfú. — Semua orang tua berharap anak-anaknya bahagia."
   },
   {
    "id": "3578",
    "h": "自身",
    "p": "zìshēn",
-   "m": "diri sendiri"
+   "m": "diri sendiri",
+   "ex": "要先找自身的原因。 Yào xiān zhǎo zìshēn de yuányīn. — Harus mencari penyebab dari diri sendiri dulu."
   }
  ]
 }

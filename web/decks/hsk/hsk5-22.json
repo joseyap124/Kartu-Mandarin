@@ -2,193 +2,224 @@
  "id": "hsk5-22",
  "title": "HSK 5 · Bab 22: Perasaan & Sifat (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2004",
    "h": "爱护",
    "p": "àihù",
-   "m": "merawat, menyayangi"
+   "m": "merawat, menyayangi",
+   "ex": "我们要爱护公共财物。 Wǒmen yào àihù gōnggòng cáiwù. — Kita harus merawat fasilitas umum."
   },
   {
    "id": "2007",
    "h": "安慰",
    "p": "ānwèi",
-   "m": "menghibur; lega"
+   "m": "menghibur; lega",
+   "ex": "朋友们都来安慰她。 Péngyoumen dōu lái ānwèi tā. — Teman-teman datang menghiburnya."
   },
   {
    "id": "2074",
    "h": "不幸",
    "p": "búxìng",
-   "m": "malang; kemalangan"
+   "m": "malang; kemalangan",
+   "ex": "他不幸在车祸中受了伤。 Tā búxìng zài chēhuò zhōng shòule shāng. — Malangnya dia terluka dalam kecelakaan."
   },
   {
    "id": "2122",
    "h": "吵",
    "p": "chǎo",
-   "m": "berisik; bertengkar"
+   "m": "berisik; bertengkar",
+   "ex": "邻居家太吵了。 Línjū jiā tài chǎo le. — Rumah tetangga berisik sekali."
   },
   {
    "id": "2218",
    "h": "大胆",
    "p": "dàdǎn",
-   "m": "berani"
+   "m": "berani",
+   "ex": "你大胆地说吧，没关系。 Nǐ dàdǎn de shuō ba, méi guānxi. — Bicaralah dengan berani, tidak apa-apa."
   },
   {
    "id": "2243",
    "h": "胆小",
    "p": "dǎnxiǎo",
-   "m": "penakut"
+   "m": "penakut",
+   "ex": "我弟弟很胆小，怕黑。 Wǒ dìdi hěn dǎnxiǎo, pà hēi. — Adikku penakut, takut gelap."
   },
   {
    "id": "2360",
    "h": "疯狂",
    "p": "fēngkuáng",
-   "m": "gila, liar"
+   "m": "gila, liar",
+   "ex": "球迷们都疯狂了。 Qiúmímen dōu fēngkuáng le. — Para penggemar bola menjadi gila."
   },
   {
    "id": "2367",
    "h": "福",
    "p": "fú",
-   "m": "berkah, keberuntungan"
+   "m": "berkah, keberuntungan",
+   "ex": "春节的时候，家家门上都贴着福字。 Chūnjié de shíhou, jiājiā mén shang dōu tiēzhe fú zì. — Saat Imlek, di pintu setiap rumah tertempel huruf fu."
   },
   {
    "id": "2384",
    "h": "敢于",
    "p": "gǎnyú",
-   "m": "berani untuk"
+   "m": "berani untuk",
+   "ex": "年轻人要敢于尝试。 Niánqīngrén yào gǎnyú chángshì. — Anak muda harus berani mencoba."
   },
   {
    "id": "2401",
    "h": "个性",
    "p": "gèxìng",
-   "m": "kepribadian, karakter khas"
+   "m": "kepribadian, karakter khas",
+   "ex": "她很有个性。 Tā hěn yǒu gèxìng. — Dia punya kepribadian yang kuat."
   },
   {
    "id": "2430",
    "h": "怪",
    "p": "guài",
-   "m": "aneh; menyalahkan; sangat"
+   "m": "aneh; menyalahkan; sangat",
+   "ex": "这件事不能怪他。 Zhè jiàn shì bù néng guài tā. — Masalah ini tidak bisa disalahkan padanya."
   },
   {
    "id": "2470",
    "h": "好运",
    "p": "hǎoyùn",
-   "m": "nasib baik"
+   "m": "nasib baik",
+   "ex": "祝你好运！ Zhù nǐ hǎoyùn! — Semoga beruntung!"
   },
   {
    "id": "2472",
    "h": "好",
    "p": "hào",
-   "m": "gemar, suka"
+   "m": "gemar, suka",
+   "ex": "这个孩子很好学。 Zhège háizi hěn hàoxué. — Anak ini sangat gemar belajar."
   },
   {
    "id": "2473",
    "h": "好奇",
    "p": "hàoqí",
-   "m": "penasaran, ingin tahu"
+   "m": "penasaran, ingin tahu",
+   "ex": "孩子对什么都很好奇。 Háizi duì shénme dōu hěn hàoqí. — Anak-anak penasaran terhadap segala hal."
   },
   {
    "id": "2565",
    "h": "坚强",
    "p": "jiānqiáng",
-   "m": "tegar, kuat"
+   "m": "tegar, kuat",
+   "ex": "她是一个坚强的女孩。 Tā shì yí ge jiānqiáng de nǚhái. — Dia adalah gadis yang tegar."
   },
   {
    "id": "2582",
    "h": "讲究",
    "p": "jiǎngjiu",
-   "m": "mementingkan; teliti, berkelas"
+   "m": "mementingkan; teliti, berkelas",
+   "ex": "她穿衣服很讲究。 Tā chuān yīfu hěn jiǎngjiu. — Dia sangat memperhatikan cara berpakaian."
   },
   {
    "id": "2612",
    "h": "谨慎",
    "p": "jǐnshèn",
-   "m": "hati-hati, cermat"
+   "m": "hati-hati, cermat",
+   "ex": "做决定的时候要谨慎。 Zuò juédìng de shíhou yào jǐnshèn. — Saat mengambil keputusan harus hati-hati."
   },
   {
    "id": "2623",
    "h": "精神",
    "p": "jīngshen",
-   "m": "semangat, jiwa; bersemangat"
+   "m": "semangat, jiwa; bersemangat",
+   "ex": "睡了一觉，现在很有精神。 Shuìle yí jiào, xiànzài hěn yǒu jīngshen. — Setelah tidur, sekarang aku sangat bersemangat."
   },
   {
    "id": "2624",
    "h": "惊喜",
    "p": "jīngxǐ",
-   "m": "kejutan menyenangkan, senang sekali"
+   "m": "kejutan menyenangkan, senang sekali",
+   "ex": "这真是一个惊喜！ Zhè zhēn shì yí ge jīngxǐ! — Ini benar-benar kejutan yang menyenangkan!"
   },
   {
    "id": "2626",
    "h": "静",
    "p": "jìng",
-   "m": "tenang, sunyi"
+   "m": "tenang, sunyi",
+   "ex": "晚上这里很静。 Wǎnshang zhèli hěn jìng. — Malam hari tempat ini sangat sunyi."
   },
   {
    "id": "2666",
    "h": "可怕",
    "p": "kěpà",
-   "m": "menakutkan"
+   "m": "menakutkan",
+   "ex": "昨天晚上我做了一个可怕的梦。 Zuótiān wǎnshang wǒ zuòle yí ge kěpà de mèng. — Tadi malam aku bermimpi menakutkan."
   },
   {
    "id": "2690",
    "h": "乐观",
    "p": "lèguān",
-   "m": "optimis"
+   "m": "optimis",
+   "ex": "他是一个很乐观的人。 Tā shì yí ge hěn lèguān de rén. — Dia adalah orang yang sangat optimis."
   },
   {
    "id": "2691",
    "h": "乐趣",
    "p": "lèqù",
-   "m": "kesenangan"
+   "m": "kesenangan",
+   "ex": "我发现了学中文的乐趣。 Wǒ fāxiànle xué Zhōngwén de lèqù. — Aku menemukan kesenangan belajar Mandarin."
   },
   {
    "id": "2760",
    "h": "魅力",
    "p": "mèilì",
-   "m": "daya tarik, pesona"
+   "m": "daya tarik, pesona",
+   "ex": "这座城市很有魅力。 Zhè zuò chéngshì hěn yǒu mèilì. — Kota ini sangat memesona."
   },
   {
    "id": "2772",
    "h": "敏感",
    "p": "mǐngǎn",
-   "m": "sensitif"
+   "m": "sensitif",
+   "ex": "她的皮肤很敏感。 Tā de pífū hěn mǐngǎn. — Kulitnya sangat sensitif."
   },
   {
    "id": "2779",
    "h": "命",
    "p": "mìng",
-   "m": "nyawa; takdir"
+   "m": "nyawa; takdir",
+   "ex": "医生救了他的命。 Yīshēng jiùle tā de mìng. — Dokter menyelamatkan nyawanya."
   },
   {
    "id": "2780",
    "h": "命运",
    "p": "mìngyùn",
-   "m": "nasib, takdir"
+   "m": "nasib, takdir",
+   "ex": "每个人都要掌握自己的命运。 Měi ge rén dōu yào zhǎngwò zìjǐ de mìngyùn. — Setiap orang harus menentukan nasibnya sendiri."
   },
   {
    "id": "2796",
    "h": "能干",
    "p": "nénggàn",
-   "m": "cakap, cekatan"
+   "m": "cakap, cekatan",
+   "ex": "他的妻子很能干。 Tā de qīzi hěn nénggàn. — Istrinya sangat cakap."
   },
   {
    "id": "2844",
    "h": "平静",
    "p": "píngjìng",
-   "m": "tenang"
+   "m": "tenang",
+   "ex": "听到这个消息，她心里很不平静。 Tīngdào zhège xiāoxi, tā xīnli hěn bù píngjìng. — Mendengar kabar ini, hatinya sangat tidak tenang."
   },
   {
    "id": "2881",
    "h": "亲切",
    "p": "qīnqiè",
-   "m": "ramah, akrab"
+   "m": "ramah, akrab",
+   "ex": "这位老师很亲切。 Zhè wèi lǎoshī hěn qīnqiè. — Guru ini sangat ramah."
   },
   {
    "id": "2885",
    "h": "勤奋",
    "p": "qínfèn",
-   "m": "rajin"
+   "m": "rajin",
+   "ex": "她学习很勤奋。 Tā xuéxí hěn qínfèn. — Dia belajar dengan sangat rajin."
   }
  ]
 }

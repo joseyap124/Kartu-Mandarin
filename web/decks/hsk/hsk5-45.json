@@ -2,223 +2,259 @@
  "id": "hsk5-45",
  "title": "HSK 5 · Bab 45: Kata Tugas (3/3)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3082",
    "h": "似乎",
    "p": "sìhū",
-   "m": "seakan-akan, tampaknya"
+   "m": "seakan-akan, tampaknya",
+   "ex": "他似乎不太高兴。 Tā sìhū bú tài gāoxìng. — Dia tampaknya kurang senang."
   },
   {
    "id": "3089",
    "h": "随后",
    "p": "suíhòu",
-   "m": "segera setelah itu"
+   "m": "segera setelah itu",
+   "ex": "他先到了，随后我们也到了。 Tā xiān dào le, suíhòu wǒmen yě dào le. — Dia tiba lebih dulu, segera setelah itu kami juga tiba."
   },
   {
    "id": "3090",
    "h": "随时",
    "p": "suíshí",
-   "m": "kapan saja"
+   "m": "kapan saja",
+   "ex": "有问题随时找我。 Yǒu wèntí suíshí zhǎo wǒ. — Kalau ada masalah, cari aku kapan saja."
   },
   {
    "id": "3091",
    "h": "随手",
    "p": "suíshǒu",
-   "m": "sekalian, sambil lalu"
+   "m": "sekalian, sambil lalu",
+   "ex": "出门时请随手关灯。 Chūmén shí qǐng suíshǒu guān dēng. — Saat keluar, tolong sekalian matikan lampu."
   },
   {
    "id": "3139",
    "h": "通常",
    "p": "tōngcháng",
-   "m": "biasa; biasanya"
+   "m": "biasa; biasanya",
+   "ex": "我通常七点起床。 Wǒ tōngcháng qī diǎn qǐchuáng. — Aku biasanya bangun jam tujuh."
   },
   {
    "id": "3141",
    "h": "同",
    "p": "tóng",
-   "m": "sama; bersama; dengan, dan"
+   "m": "sama; bersama; dengan, dan",
+   "ex": "我同他一起去了北京。 Wǒ tóng tā yìqǐ qùle Běijīng. — Aku pergi ke Beijing bersama dia."
   },
   {
    "id": "3149",
    "h": "头",
    "p": "tou",
-   "m": "(akhiran kata benda)"
+   "m": "(akhiran kata benda)",
+   "ex": "外头很冷，多穿点儿。 Wàitou hěn lěng, duō chuān diǎnr. — Di luar sangat dingin, pakai baju lebih tebal."
   },
   {
    "id": "3177",
    "h": "万一",
    "p": "wànyī",
-   "m": "kalau-kalau, seandainya"
+   "m": "kalau-kalau, seandainya",
+   "ex": "带把伞吧，万一下雨呢。 Dài bǎ sǎn ba, wànyī xià yǔ ne. — Bawalah payung, kalau-kalau hujan."
   },
   {
    "id": "3184",
    "h": "为",
    "p": "wéi",
-   "m": "oleh (bentuk pasif formal)"
+   "m": "oleh (bentuk pasif formal)",
+   "ex": "这首歌为大家所熟悉。 Zhè shǒu gē wéi dàjiā suǒ shúxī. — Lagu ini dikenal oleh semua orang."
   },
   {
    "id": "3191",
    "h": "唯一",
    "p": "wéiyī",
-   "m": "satu-satunya"
+   "m": "satu-satunya",
+   "ex": "他是我唯一的朋友。 Tā shì wǒ wéiyī de péngyou. — Dia adalah satu-satunya temanku."
   },
   {
    "id": "3206",
    "h": "无关",
    "p": "wúguān",
-   "m": "tidak berhubungan"
+   "m": "tidak berhubungan",
+   "ex": "这件事和你无关。 Zhè jiàn shì hé nǐ wúguān. — Hal ini tidak ada hubungannya denganmu."
   },
   {
    "id": "3271",
    "h": "小于",
    "p": "xiǎoyú",
-   "m": "lebih kecil dari"
+   "m": "lebih kecil dari",
+   "ex": "五小于七。 Wǔ xiǎoyú qī. — Lima lebih kecil dari tujuh."
   },
   {
    "id": "3338",
    "h": "要不",
    "p": "yàobù",
-   "m": "kalau tidak; bagaimana kalau"
+   "m": "kalau tidak; bagaimana kalau",
+   "ex": "快走吧，要不就迟到了。 Kuài zǒu ba, yàobù jiù chídào le. — Cepat jalan, kalau tidak nanti terlambat."
   },
   {
    "id": "3339",
    "h": "要不是",
    "p": "yàobúshì",
-   "m": "kalau bukan karena"
+   "m": "kalau bukan karena",
+   "ex": "要不是你帮我，我肯定完成不了。 Yàobúshì nǐ bāng wǒ, wǒ kěndìng wánchéng bu liǎo. — Kalau bukan karena bantuanmu, aku pasti tidak bisa menyelesaikannya."
   },
   {
    "id": "3346",
    "h": "依据",
    "p": "yījù",
-   "m": "dasar; berdasarkan"
+   "m": "dasar; berdasarkan",
+   "ex": "你这样说有什么依据？ Nǐ zhèyàng shuō yǒu shénme yījù? — Apa dasarmu berkata begitu?"
   },
   {
    "id": "3349",
    "h": "依然",
    "p": "yīrán",
-   "m": "masih, tetap"
+   "m": "masih, tetap",
+   "ex": "多年过去了，她依然很美。 Duō nián guòqu le, tā yīrán hěn měi. — Bertahun-tahun berlalu, dia masih tetap cantik."
   },
   {
    "id": "3354",
    "h": "一旦",
    "p": "yídàn",
-   "m": "begitu, sekali (terjadi)"
+   "m": "begitu, sekali (terjadi)",
+   "ex": "一旦下了决心，就不要放弃。 Yídàn xiàle juéxīn, jiù búyào fàngqì. — Begitu sudah bertekad, jangan menyerah."
   },
   {
    "id": "3361",
    "h": "乙",
    "p": "yǐ",
-   "m": "yang kedua, B"
+   "m": "yang kedua, B",
+   "ex": "甲方和乙方都签字了。 Jiǎfāng hé yǐfāng dōu qiānzì le. — Pihak pertama dan pihak kedua sudah menandatangani."
   },
   {
    "id": "3362",
    "h": "以",
    "p": "yǐ",
-   "m": "dengan, menggunakan"
+   "m": "dengan, menggunakan",
+   "ex": "他以第一名的成绩毕业了。 Tā yǐ dì yī míng de chéngjì bìyè le. — Dia lulus dengan nilai peringkat pertama."
   },
   {
    "id": "3363",
    "h": "以及",
    "p": "yǐjí",
-   "m": "dan juga, serta"
+   "m": "dan juga, serta",
+   "ex": "我们需要纸、笔以及其他文具。 Wǒmen xūyào zhǐ, bǐ yǐjí qítā wénjù. — Kita membutuhkan kertas, pena, serta alat tulis lainnya."
   },
   {
    "id": "3371",
    "h": "因而",
    "p": "yīn’ér",
-   "m": "oleh karena itu"
+   "m": "oleh karena itu",
+   "ex": "他每天练习，因而进步很快。 Tā měi tiān liànxí, yīn’ér jìnbù hěn kuài. — Dia berlatih setiap hari, oleh karena itu kemajuannya cepat."
   },
   {
    "id": "3377",
    "h": "应当",
    "p": "yīngdāng",
-   "m": "seharusnya"
+   "m": "seharusnya",
+   "ex": "我们应当互相帮助。 Wǒmen yīngdāng hùxiāng bāngzhù. — Kita seharusnya saling membantu."
   },
   {
    "id": "3402",
    "h": "由此",
    "p": "yóu cǐ",
-   "m": "dari sini, dengan demikian"
+   "m": "dari sini, dengan demikian",
+   "ex": "他天天迟到，由此可见他不重视工作。 Tā tiāntiān chídào, yóucǐ kějiàn tā bú zhòngshì gōngzuò. — Dia setiap hari terlambat, dari sini terlihat dia tidak menghargai pekerjaan."
   },
   {
    "id": "3444",
    "h": "在内",
    "p": "zàinèi",
-   "m": "termasuk"
+   "m": "termasuk",
+   "ex": "包括我在内，一共十个人。 Bāokuò wǒ zàinèi, yígòng shí ge rén. — Termasuk aku, totalnya sepuluh orang."
   },
   {
    "id": "3446",
    "h": "在于",
    "p": "zàiyú",
-   "m": "terletak pada"
+   "m": "terletak pada",
+   "ex": "成功的关键在于坚持。 Chénggōng de guānjiàn zàiyú jiānchí. — Kunci kesuksesan terletak pada ketekunan."
   },
   {
    "id": "3452",
    "h": "早已",
    "p": "zǎoyǐ",
-   "m": "sudah lama"
+   "m": "sudah lama",
+   "ex": "我早已忘了这件事。 Wǒ zǎoyǐ wàngle zhè jiàn shì. — Aku sudah lama melupakan hal ini."
   },
   {
    "id": "3492",
    "h": "整整",
    "p": "zhěngzhěng",
-   "m": "genap, penuh"
+   "m": "genap, penuh",
+   "ex": "我整整等了你两个小时。 Wǒ zhěngzhěng děngle nǐ liǎng ge xiǎoshí. — Aku menunggumu genap dua jam."
   },
   {
    "id": "3496",
    "h": "正如",
    "p": "zhèngrú",
-   "m": "seperti halnya"
+   "m": "seperti halnya",
+   "ex": "正如老师说的那样，考试很难。 Zhèngrú lǎoshī shuō de nàyàng, kǎoshì hěn nán. — Seperti halnya yang dikatakan guru, ujiannya sulit."
   },
   {
    "id": "3508",
    "h": "至",
    "p": "zhì",
-   "m": "sampai, hingga"
+   "m": "sampai, hingga",
+   "ex": "展览从五月一日至十日。 Zhǎnlǎn cóng wǔ yuè yī rì zhì shí rì. — Pameran berlangsung dari tanggal satu sampai sepuluh Mei."
   },
   {
    "id": "3514",
    "h": "至今",
    "p": "zhìjīn",
-   "m": "sampai sekarang"
+   "m": "sampai sekarang",
+   "ex": "这个问题至今还没有解决。 Zhège wèntí zhìjīn hái méiyǒu jiějué. — Masalah ini sampai sekarang belum terselesaikan."
   },
   {
    "id": "3537",
    "h": "逐步",
    "p": "zhúbù",
-   "m": "selangkah demi selangkah"
+   "m": "selangkah demi selangkah",
+   "ex": "我们要逐步解决这些问题。 Wǒmen yào zhúbù jiějué zhèxiē wèntí. — Kita harus menyelesaikan masalah-masalah ini selangkah demi selangkah."
   },
   {
    "id": "3538",
    "h": "逐渐",
    "p": "zhújiàn",
-   "m": "berangsur-angsur"
+   "m": "berangsur-angsur",
+   "ex": "天气逐渐变冷了。 Tiānqì zhújiàn biàn lěng le. — Cuaca berangsur-angsur menjadi dingin."
   },
   {
    "id": "3574",
    "h": "自从",
    "p": "zìcóng",
-   "m": "sejak"
+   "m": "sejak",
+   "ex": "自从学了中文，我交了很多中国朋友。 Zìcóng xuéle Zhōngwén, wǒ jiāole hěn duō Zhōngguó péngyou. — Sejak belajar Mandarin, aku punya banyak teman orang Tiongkok."
   },
   {
    "id": "3582",
    "h": "总共",
    "p": "zǒnggòng",
-   "m": "seluruhnya"
+   "m": "seluruhnya",
+   "ex": "我们班总共有三十个学生。 Wǒmen bān zǒnggòng yǒu sānshí ge xuésheng. — Kelas kami seluruhnya ada tiga puluh siswa."
   },
   {
    "id": "3586",
    "h": "总之",
    "p": "zǒngzhī",
-   "m": "pendek kata, singkatnya"
+   "m": "pendek kata, singkatnya",
+   "ex": "总之，我们要努力学习。 Zǒngzhī, wǒmen yào nǔlì xuéxí. — Pendek kata, kita harus belajar dengan giat."
   },
   {
    "id": "3588",
    "h": "族",
    "p": "zú",
-   "m": "(akhiran: kaum, suku)"
+   "m": "(akhiran: kaum, suku)",
+   "ex": "很多上班族每天坐地铁。 Hěn duō shàngbānzú měi tiān zuò dìtiě. — Banyak kaum pekerja kantoran naik kereta bawah tanah setiap hari."
   }
  ]
 }

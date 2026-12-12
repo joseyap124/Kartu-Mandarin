@@ -2,169 +2,196 @@
  "id": "hsk5-10",
  "title": "HSK 5 · Bab 10: Waktu (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2619",
    "h": "近日",
    "p": "jìnrì",
-   "m": "akhir-akhir ini"
+   "m": "akhir-akhir ini",
+   "ex": "近日天气变化很大。 Jìnrì tiānqì biànhuà hěn dà. — Akhir-akhir ini cuaca sangat berubah-ubah."
   },
   {
    "id": "2628",
    "h": "久远",
    "p": "jiǔyuǎn",
-   "m": "sudah lama sekali"
+   "m": "sudah lama sekali",
+   "ex": "这是一个年代久远的传说。 Zhè shì yí ge niándài jiǔyuǎn de chuánshuō. — Ini adalah legenda dari zaman yang sudah lama sekali."
   },
   {
    "id": "2722",
    "h": "临时",
    "p": "línshí",
-   "m": "sementara, mendadak"
+   "m": "sementara, mendadak",
+   "ex": "我临时有事，不能来了。 Wǒ línshí yǒu shì, bù néng lái le. — Aku mendadak ada urusan, tidak bisa datang."
   },
   {
    "id": "2797",
    "h": "年初",
    "p": "niánchū",
-   "m": "awal tahun"
+   "m": "awal tahun",
+   "ex": "我们年初定了一个计划。 Wǒmen niánchū dìngle yí ge jìhuà. — Kami membuat sebuah rencana di awal tahun."
   },
   {
    "id": "2798",
    "h": "年代",
    "p": "niándài",
-   "m": "dekade, zaman"
+   "m": "dekade, zaman",
+   "ex": "这首歌是八十年代的。 Zhè shǒu gē shì bāshí niándài de. — Lagu ini dari tahun delapan puluhan."
   },
   {
    "id": "2851",
    "h": "期间",
    "p": "qījiān",
-   "m": "selama, periode"
+   "m": "selama, periode",
+   "ex": "春节期间，商店都关门了。 Chūnjié qījiān, shāngdiàn dōu guān mén le. — Selama Imlek, toko-toko semuanya tutup."
   },
   {
    "id": "2865",
    "h": "前途",
    "p": "qiántú",
-   "m": "masa depan, prospek"
+   "m": "masa depan, prospek",
+   "ex": "这个工作很有前途。 Zhège gōngzuò hěn yǒu qiántú. — Pekerjaan ini sangat menjanjikan."
   },
   {
    "id": "2930",
    "h": "日历",
    "p": "rìlì",
-   "m": "kalender"
+   "m": "kalender",
+   "ex": "墙上挂着一本日历。 Qiáng shang guàzhe yì běn rìlì. — Di dinding tergantung sebuah kalender."
   },
   {
    "id": "2935",
    "h": "如今",
    "p": "rújīn",
-   "m": "sekarang, dewasa ini"
+   "m": "sekarang, dewasa ini",
+   "ex": "如今的生活比以前方便多了。 Rújīn de shēnghuó bǐ yǐqián fāngbiàn duō le. — Kehidupan sekarang jauh lebih praktis dari dulu."
   },
   {
    "id": "3012",
    "h": "时代",
    "p": "shídài",
-   "m": "zaman, era"
+   "m": "zaman, era",
+   "ex": "我们生活在一个信息时代。 Wǒmen shēnghuó zài yí ge xìnxī shídài. — Kita hidup di zaman informasi."
   },
   {
    "id": "3014",
    "h": "时刻",
    "p": "shíkè",
-   "m": "saat, momen; setiap saat"
+   "m": "saat, momen; setiap saat",
+   "ex": "这是我一生中最幸福的时刻。 Zhè shì wǒ yìshēng zhōng zuì xìngfú de shíkè. — Ini adalah momen paling bahagia dalam hidupku."
   },
   {
    "id": "3016",
    "h": "时期",
    "p": "shíqī",
-   "m": "masa, periode"
+   "m": "masa, periode",
+   "ex": "大学时期是我最难忘的日子。 Dàxué shíqī shì wǒ zuì nánwàng de rìzi. — Masa kuliah adalah hari-hari yang paling tak terlupakan bagiku."
   },
   {
    "id": "3027",
    "h": "始终",
    "p": "shǐzhōng",
-   "m": "dari awal sampai akhir; selalu"
+   "m": "dari awal sampai akhir; selalu",
+   "ex": "他始终没有放弃。 Tā shǐzhōng méiyǒu fàngqì. — Dari awal sampai akhir dia tidak menyerah."
   },
   {
    "id": "3038",
    "h": "事先",
    "p": "shìxiān",
-   "m": "sebelumnya"
+   "m": "sebelumnya",
+   "ex": "你应该事先告诉我。 Nǐ yīnggāi shìxiān gàosu wǒ. — Kamu seharusnya memberitahuku sebelumnya."
   },
   {
    "id": "3047",
    "h": "首次",
    "p": "shǒucì",
-   "m": "pertama kali"
+   "m": "pertama kali",
+   "ex": "这是我首次来中国。 Zhè shì wǒ shǒucì lái Zhōngguó. — Ini pertama kalinya aku datang ke Tiongkok."
   },
   {
    "id": "3196",
    "h": "未来",
    "p": "wèilái",
-   "m": "masa depan; yang akan datang"
+   "m": "masa depan; yang akan datang",
+   "ex": "我们的未来充满希望。 Wǒmen de wèilái chōngmǎn xīwàng. — Masa depan kita penuh harapan."
   },
   {
    "id": "3231",
    "h": "先后",
    "p": "xiānhòu",
-   "m": "berturut-turut; urutan"
+   "m": "berturut-turut; urutan",
+   "ex": "他先后去过十几个国家。 Tā xiānhòu qùguo shí jǐ ge guójiā. — Dia berturut-turut sudah pergi ke belasan negara."
   },
   {
    "id": "3239",
    "h": "现代",
    "p": "xiàndài",
-   "m": "zaman modern; modern"
+   "m": "zaman modern; modern",
+   "ex": "这座城市很现代。 Zhè zuò chéngshì hěn xiàndài. — Kota ini sangat modern."
   },
   {
    "id": "3342",
    "h": "夜间",
    "p": "yèjiān",
-   "m": "malam hari"
+   "m": "malam hari",
+   "ex": "夜间开车要特别小心。 Yèjiān kāichē yào tèbié xiǎoxīn. — Menyetir di malam hari harus sangat hati-hati."
   },
   {
    "id": "3364",
    "h": "以来",
    "p": "yǐlái",
-   "m": "sejak, selama ini"
+   "m": "sejak, selama ini",
+   "ex": "来中国以来，我认识了很多朋友。 Lái Zhōngguó yǐlái, wǒ rènshile hěn duō péngyou. — Sejak datang ke Tiongkok, aku mengenal banyak teman."
   },
   {
    "id": "3397",
    "h": "悠久",
    "p": "yōujiǔ",
-   "m": "lama, bersejarah panjang"
+   "m": "lama, bersejarah panjang",
+   "ex": "中国有悠久的历史。 Zhōngguó yǒu yōujiǔ de lìshǐ. — Tiongkok punya sejarah yang panjang."
   },
   {
    "id": "3431",
    "h": "元旦",
    "p": "Yuándàn",
-   "m": "Tahun Baru Masehi (1 Januari)"
+   "m": "Tahun Baru Masehi (1 Januari)",
+   "ex": "元旦放三天假。 Yuándàn fàng sān tiān jià. — Tahun Baru Masehi libur tiga hari."
   },
   {
    "id": "3450",
    "h": "早期",
    "p": "zǎoqī",
-   "m": "tahap awal"
+   "m": "tahap awal",
+   "ex": "这是他早期的作品。 Zhè shì tā zǎoqī de zuòpǐn. — Ini adalah karya awalnya."
   },
   {
    "id": "3451",
    "h": "早晚",
    "p": "zǎowǎn",
-   "m": "pagi dan malam; cepat atau lambat"
+   "m": "pagi dan malam; cepat atau lambat",
+   "ex": "你早晚会明白的。 Nǐ zǎowǎn huì míngbai de. — Cepat atau lambat kamu akan mengerti."
   },
   {
    "id": "3524",
    "h": "中期",
    "p": "zhōngqī",
-   "m": "tahap tengah"
+   "m": "tahap tengah",
+   "ex": "下周有期中考试，中期报告也要交。 Xià zhōu yǒu qīzhōng kǎoshì, zhōngqī bàogào yě yào jiāo. — Minggu depan ada ujian tengah semester, laporan tahap tengah juga harus diserahkan."
   },
   {
    "id": "3535",
    "h": "周年",
    "p": "zhōunián",
-   "m": "ulang tahun (peringatan)"
+   "m": "ulang tahun (peringatan)",
+   "ex": "今天是我们公司成立十周年。 Jīntiān shì wǒmen gōngsī chénglì shí zhōunián. — Hari ini ulang tahun kesepuluh berdirinya perusahaan kami."
   },
   {
    "id": "3596",
    "h": "最初",
    "p": "zuìchū",
-   "m": "semula, awalnya"
+   "m": "semula, awalnya",
+   "ex": "最初我不喜欢这个城市，后来慢慢喜欢上了。 Zuìchū wǒ bù xǐhuan zhège chéngshì, hòulái mànmàn xǐhuan shang le. — Awalnya aku tidak suka kota ini, lama-lama aku menyukainya."
   }
  ]
 }

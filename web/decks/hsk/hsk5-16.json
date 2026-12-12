@@ -2,163 +2,189 @@
  "id": "hsk5-16",
  "title": "HSK 5 · Bab 16: Sekolah & Bahasa (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3058",
    "h": "书架",
    "p": "shūjià",
-   "m": "rak buku"
+   "m": "rak buku",
+   "ex": "请把书放回书架上。 Qǐng bǎ shū fànghuí shūjià shang. — Tolong kembalikan buku ke rak."
   },
   {
    "id": "3086",
    "h": "宿舍",
    "p": "sùshè",
-   "m": "asrama"
+   "m": "asrama",
+   "ex": "我住在学校宿舍。 Wǒ zhù zài xuéxiào sùshè. — Aku tinggal di asrama sekolah."
   },
   {
    "id": "3115",
    "h": "题目",
    "p": "tímù",
-   "m": "judul, soal"
+   "m": "judul, soal",
+   "ex": "这道题目太难了。 Zhè dào tímù tài nán le. — Soal ini terlalu sulit."
   },
   {
    "id": "3152",
    "h": "图书",
    "p": "túshū",
-   "m": "buku"
+   "m": "buku",
+   "ex": "这家书店有各种图书。 Zhè jiā shūdiàn yǒu gè zhǒng túshū. — Toko buku ini punya berbagai macam buku."
   },
   {
    "id": "3200",
    "h": "文学",
    "p": "wénxué",
-   "m": "sastra"
+   "m": "sastra",
+   "ex": "他对中国文学很感兴趣。 Tā duì Zhōngguó wénxué hěn gǎn xìngqù. — Dia sangat tertarik pada sastra Tiongkok."
   },
   {
    "id": "3202",
    "h": "问卷",
    "p": "wènjuàn",
-   "m": "kuesioner, angket"
+   "m": "kuesioner, angket",
+   "ex": "请大家填一下这份问卷。 Qǐng dàjiā tián yíxià zhè fèn wènjuàn. — Mohon semua mengisi kuesioner ini."
   },
   {
    "id": "3217",
    "h": "物理",
    "p": "wùlǐ",
-   "m": "fisika"
+   "m": "fisika",
+   "ex": "我觉得物理很难。 Wǒ juéde wùlǐ hěn nán. — Menurutku fisika sangat sulit."
   },
   {
    "id": "3226",
    "h": "系",
    "p": "xì",
-   "m": "jurusan, fakultas; sistem"
+   "m": "jurusan, fakultas; sistem",
+   "ex": "他是中文系的学生。 Tā shì Zhōngwénxì de xuésheng. — Dia mahasiswa jurusan bahasa Mandarin."
   },
   {
    "id": "3259",
    "h": "橡皮",
    "p": "xiàngpí",
-   "m": "penghapus"
+   "m": "penghapus",
+   "ex": "我可以借一下你的橡皮吗？ Wǒ kěyǐ jiè yíxià nǐ de xiàngpí ma? — Boleh aku pinjam penghapusmu?"
   },
   {
    "id": "3275",
    "h": "写作",
    "p": "xiězuò",
-   "m": "menulis (karangan)"
+   "m": "menulis (karangan)",
+   "ex": "她从小就喜欢写作。 Tā cóngxiǎo jiù xǐhuan xiězuò. — Sejak kecil dia suka menulis."
   },
   {
    "id": "3309",
    "h": "学分",
    "p": "xuéfēn",
-   "m": "SKS, kredit kuliah"
+   "m": "SKS, kredit kuliah",
+   "ex": "这门课有三个学分。 Zhè mén kè yǒu sān ge xuéfēn. — Mata kuliah ini bernilai tiga SKS."
   },
   {
    "id": "3310",
    "h": "学科",
    "p": "xuékē",
-   "m": "mata pelajaran, disiplin ilmu"
+   "m": "mata pelajaran, disiplin ilmu",
+   "ex": "你最喜欢哪个学科？ Nǐ zuì xǐhuan nǎge xuékē? — Mata pelajaran apa yang paling kamu suka?"
   },
   {
    "id": "3311",
    "h": "学历",
    "p": "xuélì",
-   "m": "riwayat pendidikan"
+   "m": "riwayat pendidikan",
+   "ex": "这份工作对学历要求很高。 Zhè fèn gōngzuò duì xuélì yāoqiú hěn gāo. — Pekerjaan ini menuntut riwayat pendidikan yang tinggi."
   },
   {
    "id": "3312",
    "h": "学年",
    "p": "xuénián",
-   "m": "tahun ajaran"
+   "m": "tahun ajaran",
+   "ex": "新的学年开始了。 Xīn de xuénián kāishǐ le. — Tahun ajaran baru sudah dimulai."
   },
   {
    "id": "3313",
    "h": "学术",
    "p": "xuéshù",
-   "m": "akademik, ilmiah"
+   "m": "akademik, ilmiah",
+   "ex": "他发表了很多学术文章。 Tā fābiǎole hěn duō xuéshù wénzhāng. — Dia menerbitkan banyak artikel ilmiah."
   },
   {
    "id": "3314",
    "h": "学者",
    "p": "xuézhě",
-   "m": "sarjana, cendekiawan"
+   "m": "sarjana, cendekiawan",
+   "ex": "他是一位著名的学者。 Tā shì yí wèi zhùmíng de xuézhě. — Dia adalah seorang cendekiawan terkenal."
   },
   {
    "id": "3327",
    "h": "研发",
    "p": "yánfā",
-   "m": "meneliti dan mengembangkan (R&D)"
+   "m": "meneliti dan mengembangkan (R&D)",
+   "ex": "这家公司很重视研发。 Zhè jiā gōngsī hěn zhòngshì yánfā. — Perusahaan ini sangat mementingkan riset dan pengembangan."
   },
   {
    "id": "3329",
    "h": "研制",
    "p": "yánzhì",
-   "m": "meneliti dan membuat"
+   "m": "meneliti dan membuat",
+   "ex": "科学家研制出了新药。 Kēxuéjiā yánzhì chūle xīn yào. — Para ilmuwan berhasil meneliti dan membuat obat baru."
   },
   {
    "id": "3415",
    "h": "幼儿园",
    "p": "yòu’éryuán",
-   "m": "taman kanak-kanak, TK"
+   "m": "taman kanak-kanak, TK",
+   "ex": "我妹妹在上幼儿园。 Wǒ mèimei zài shàng yòu’éryuán. — Adik perempuanku bersekolah di TK."
   },
   {
    "id": "3419",
    "h": "语文",
    "p": "yǔwén",
-   "m": "pelajaran bahasa (Mandarin di sekolah)"
+   "m": "pelajaran bahasa (Mandarin di sekolah)",
+   "ex": "我最喜欢上语文课。 Wǒ zuì xǐhuan shàng yǔwén kè. — Aku paling suka pelajaran bahasa."
   },
   {
    "id": "3480",
    "h": "哲学",
    "p": "zhéxué",
-   "m": "filsafat"
+   "m": "filsafat",
+   "ex": "他在大学教哲学。 Tā zài dàxué jiāo zhéxué. — Dia mengajar filsafat di universitas."
   },
   {
    "id": "3497",
    "h": "证书",
    "p": "zhèngshū",
-   "m": "sertifikat, ijazah"
+   "m": "sertifikat, ijazah",
+   "ex": "他拿到了汉语水平证书。 Tā nádàole Hànyǔ shuǐpíng zhèngshū. — Dia mendapatkan sertifikat kemampuan bahasa Mandarin."
   },
   {
    "id": "3507",
    "h": "指导",
    "p": "zhǐdǎo",
-   "m": "membimbing"
+   "m": "membimbing",
+   "ex": "谢谢老师的指导。 Xièxie lǎoshī de zhǐdǎo. — Terima kasih atas bimbingan guru."
   },
   {
    "id": "3522",
    "h": "中级",
    "p": "zhōngjí",
-   "m": "tingkat menengah"
+   "m": "tingkat menengah",
+   "ex": "我在上中级汉语课。 Wǒ zài shàng zhōngjí Hànyǔ kè. — Aku sedang ikut kelas bahasa Mandarin tingkat menengah."
   },
   {
    "id": "3549",
    "h": "注册",
    "p": "zhùcè",
-   "m": "mendaftar (registrasi)"
+   "m": "mendaftar (registrasi)",
+   "ex": "使用这个网站要先注册。 Shǐyòng zhège wǎngzhàn yào xiān zhùcè. — Untuk memakai situs ini harus mendaftar dulu."
   },
   {
    "id": "3577",
    "h": "字母",
    "p": "zìmǔ",
-   "m": "huruf (alfabet)"
+   "m": "huruf (alfabet)",
+   "ex": "英语有二十六个字母。 Yīngyǔ yǒu èrshíliù ge zìmǔ. — Bahasa Inggris punya dua puluh enam huruf."
   }
  ]
 }

@@ -2,169 +2,196 @@
  "id": "hsk5-08",
  "title": "HSK 5 · Bab 8: Rumah & Barang Sehari-hari (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2822",
    "h": "盆",
    "p": "pén",
-   "m": "baskom, pot"
+   "m": "baskom, pot",
+   "ex": "窗台上有几盆花。 Chuāngtái shang yǒu jǐ pén huā. — Di ambang jendela ada beberapa pot bunga."
   },
   {
    "id": "2857",
    "h": "气球",
    "p": "qìqiú",
-   "m": "balon"
+   "m": "balon",
+   "ex": "孩子手里拿着一个红气球。 Háizi shǒu li názhe yí ge hóng qìqiú. — Anak itu memegang sebuah balon merah."
   },
   {
    "id": "2869",
    "h": "墙",
    "p": "qiáng",
-   "m": "tembok, dinding"
+   "m": "tembok, dinding",
+   "ex": "墙上贴满了照片。 Qiáng shang tiēmǎnle zhàopiàn. — Dinding penuh dengan foto yang ditempel."
   },
   {
    "id": "2931",
    "h": "日用品",
    "p": "rìyòngpǐn",
-   "m": "barang kebutuhan sehari-hari"
+   "m": "barang kebutuhan sehari-hari",
+   "ex": "我去超市买点儿日用品。 Wǒ qù chāoshì mǎi diǎnr rìyòngpǐn. — Aku ke supermarket membeli barang kebutuhan sehari-hari."
   },
   {
    "id": "2955",
    "h": "扇子",
    "p": "shànzi",
-   "m": "kipas"
+   "m": "kipas",
+   "ex": "这把扇子很漂亮。 Zhè bǎ shànzi hěn piàoliang. — Kipas ini sangat cantik."
   },
   {
    "id": "2972",
    "h": "设备",
    "p": "shèbèi",
-   "m": "peralatan"
+   "m": "peralatan",
+   "ex": "这家医院的设备很先进。 Zhè jiā yīyuàn de shèbèi hěn xiānjìn. — Peralatan rumah sakit ini sangat canggih."
   },
   {
    "id": "2976",
    "h": "设施",
    "p": "shèshī",
-   "m": "fasilitas"
+   "m": "fasilitas",
+   "ex": "这里的生活设施很完善。 Zhèli de shēnghuó shèshī hěn wánshàn. — Fasilitas kehidupan di sini sangat lengkap."
   },
   {
    "id": "3051",
    "h": "手套",
    "p": "shǒutào",
-   "m": "sarung tangan"
+   "m": "sarung tangan",
+   "ex": "天冷了，戴上手套吧。 Tiān lěng le, dàishang shǒutào ba. — Cuaca dingin, pakailah sarung tangan."
   },
   {
    "id": "3057",
    "h": "书房",
    "p": "shūfáng",
-   "m": "ruang baca"
+   "m": "ruang baca",
+   "ex": "爸爸在书房看书。 Bàba zài shūfáng kàn shū. — Ayah membaca buku di ruang baca."
   },
   {
    "id": "3099",
    "h": "锁",
    "p": "suǒ",
-   "m": "gembok, kunci; mengunci"
+   "m": "gembok, kunci; mengunci",
+   "ex": "出门别忘了锁门。 Chūmén bié wàngle suǒ mén. — Saat keluar jangan lupa mengunci pintu."
   },
   {
    "id": "3101",
    "h": "台灯",
    "p": "táidēng",
-   "m": "lampu meja"
+   "m": "lampu meja",
+   "ex": "书桌上放着一盏台灯。 Shūzhuō shang fàngzhe yì zhǎn táidēng. — Di meja belajar ada sebuah lampu meja."
   },
   {
    "id": "3102",
    "h": "台阶",
    "p": "táijiē",
-   "m": "anak tangga"
+   "m": "anak tangga",
+   "ex": "上台阶的时候小心点儿。 Shàng táijiē de shíhou xiǎoxīn diǎnr. — Hati-hati saat menaiki anak tangga."
   },
   {
    "id": "3136",
    "h": "贴",
    "p": "tiē",
-   "m": "menempelkan"
+   "m": "menempelkan",
+   "ex": "春节的时候家家户户都贴春联。 Chūnjié de shíhou jiājiā-hùhù dōu tiē chūnlián. — Saat Imlek setiap rumah menempelkan sajak Musim Semi."
   },
   {
    "id": "3166",
    "h": "拖鞋",
    "p": "tuōxié",
-   "m": "sandal"
+   "m": "sandal",
+   "ex": "进门请换拖鞋。 Jìn mén qǐng huàn tuōxié. — Saat masuk, silakan ganti sandal."
   },
   {
    "id": "3173",
    "h": "玩具",
    "p": "wánjù",
-   "m": "mainan"
+   "m": "mainan",
+   "ex": "孩子的房间里都是玩具。 Háizi de fángjiān li dōu shì wánjù. — Kamar anak itu penuh mainan."
   },
   {
    "id": "3188",
    "h": "围巾",
    "p": "wéijīn",
-   "m": "syal"
+   "m": "syal",
+   "ex": "妈妈给我织了一条围巾。 Māma gěi wǒ zhīle yì tiáo wéijīn. — Ibu merajutkan sebuah syal untukku."
   },
   {
    "id": "3204",
    "h": "卧室",
    "p": "wòshì",
-   "m": "kamar tidur"
+   "m": "kamar tidur",
+   "ex": "我的卧室很小。 Wǒ de wòshì hěn xiǎo. — Kamar tidurku sangat kecil."
   },
   {
    "id": "3218",
    "h": "物品",
    "p": "wùpǐn",
-   "m": "barang, benda"
+   "m": "barang, benda",
+   "ex": "请保管好自己的物品。 Qǐng bǎoguǎn hǎo zìjǐ de wùpǐn. — Tolong jaga barang-barang pribadi Anda."
   },
   {
    "id": "3219",
    "h": "物业",
    "p": "wùyè",
-   "m": "pengelola properti"
+   "m": "pengelola properti",
+   "ex": "水管坏了，快给物业打电话。 Shuǐguǎn huài le, kuài gěi wùyè dǎ diànhuà. — Pipa airnya rusak, cepat telepon pengelola gedung."
   },
   {
    "id": "3222",
    "h": "吸管",
    "p": "xīguǎn",
-   "m": "sedotan"
+   "m": "sedotan",
+   "ex": "为了保护环境，我不用吸管。 Wèile bǎohù huánjìng, wǒ bú yòng xīguǎn. — Demi melindungi lingkungan, aku tidak memakai sedotan."
   },
   {
    "id": "3224",
    "h": "西装",
    "p": "xīzhuāng",
-   "m": "setelan jas"
+   "m": "setelan jas",
+   "ex": "他穿了一套黑色的西装。 Tā chuānle yí tào hēisè de xīzhuāng. — Dia memakai setelan jas hitam."
   },
   {
    "id": "3283",
    "h": "信封",
    "p": "xìnfēng",
-   "m": "amplop"
+   "m": "amplop",
+   "ex": "请把信放进信封里。 Qǐng bǎ xìn fàngjìn xìnfēng li. — Tolong masukkan surat ke dalam amplop."
   },
   {
    "id": "3333",
    "h": "阳台",
    "p": "yángtái",
-   "m": "balkon"
+   "m": "balkon",
+   "ex": "妈妈在阳台上种了很多花。 Māma zài yángtái shang zhòngle hěn duō huā. — Ibu menanam banyak bunga di balkon."
   },
   {
    "id": "3394",
    "h": "用品",
    "p": "yòngpǐn",
-   "m": "perlengkapan, barang keperluan"
+   "m": "perlengkapan, barang keperluan",
+   "ex": "超市里有各种生活用品。 Chāoshì li yǒu gè zhǒng shēnghuó yòngpǐn. — Di supermarket ada berbagai perlengkapan sehari-hari."
   },
   {
    "id": "3550",
    "h": "住房",
    "p": "zhùfáng",
-   "m": "perumahan"
+   "m": "perumahan",
+   "ex": "大城市的住房很贵。 Dà chéngshì de zhùfáng hěn guì. — Perumahan di kota besar sangat mahal."
   },
   {
    "id": "3560",
    "h": "装饰",
    "p": "zhuāngshì",
-   "m": "menghias; hiasan"
+   "m": "menghias; hiasan",
+   "ex": "我们用气球装饰了教室。 Wǒmen yòng qìqiú zhuāngshìle jiàoshì. — Kami menghias kelas dengan balon."
   },
   {
    "id": "3561",
    "h": "装修",
    "p": "zhuāngxiū",
-   "m": "merenovasi"
+   "m": "merenovasi",
+   "ex": "我家正在装修，很吵。 Wǒ jiā zhèngzài zhuāngxiū, hěn chǎo. — Rumahku sedang direnovasi, sangat berisik."
   }
  ]
 }

@@ -2,247 +2,287 @@
  "id": "hsk5-14",
  "title": "HSK 5 · Bab 14: Transportasi & Perjalanan",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2006",
    "h": "安全带",
    "p": "ānquándài",
-   "m": "sabuk pengaman"
+   "m": "sabuk pengaman",
+   "ex": "坐车时请系好安全带。 Zuò chē shí qǐng jì hǎo ānquándài. — Saat naik mobil harap pasang sabuk pengaman."
   },
   {
    "id": "2081",
    "h": "步行",
    "p": "bùxíng",
-   "m": "berjalan kaki"
+   "m": "berjalan kaki",
+   "ex": "从这儿步行到车站要十分钟。 Cóng zhèr bùxíng dào chēzhàn yào shí fēnzhōng. — Dari sini jalan kaki ke halte sepuluh menit."
   },
   {
    "id": "2114",
    "h": "长途",
    "p": "chángtú",
-   "m": "jarak jauh, antarkota"
+   "m": "jarak jauh, antarkota",
+   "ex": "我们坐长途汽车去西安。 Wǒmen zuò chángtú qìchē qù Xī’ān. — Kami naik bus antarkota ke Xi'an."
   },
   {
    "id": "2120",
    "h": "超速",
    "p": "chāosù",
-   "m": "melebihi batas kecepatan"
+   "m": "melebihi batas kecepatan",
+   "ex": "开车不要超速。 Kāichē búyào chāosù. — Menyetir jangan melebihi batas kecepatan."
   },
   {
    "id": "2124",
    "h": "车祸",
    "p": "chēhuò",
-   "m": "kecelakaan lalu lintas"
+   "m": "kecelakaan lalu lintas",
+   "ex": "昨天这里发生了一起车祸。 Zuótiān zhèlǐ fāshēngle yì qǐ chēhuò. — Kemarin di sini terjadi kecelakaan lalu lintas."
   },
   {
    "id": "2125",
    "h": "车库",
    "p": "chēkù",
-   "m": "garasi"
+   "m": "garasi",
+   "ex": "车停在车库里。 Chē tíng zài chēkù li. — Mobilnya diparkir di garasi."
   },
   {
    "id": "2126",
    "h": "车辆",
    "p": "chēliàng",
-   "m": "kendaraan"
+   "m": "kendaraan",
+   "ex": "路上的车辆越来越多。 Lù shang de chēliàng yuè lái yuè duō. — Kendaraan di jalan makin banyak."
   },
   {
    "id": "2127",
    "h": "车厢",
    "p": "chēxiāng",
-   "m": "gerbong"
+   "m": "gerbong",
+   "ex": "我们在第五节车厢。 Wǒmen zài dì wǔ jié chēxiāng. — Kami di gerbong kelima."
   },
   {
    "id": "2128",
    "h": "车主",
    "p": "chēzhǔ",
-   "m": "pemilik kendaraan"
+   "m": "pemilik kendaraan",
+   "ex": "请车主马上把车开走。 Qǐng chēzhǔ mǎshàng bǎ chē kāi zǒu. — Pemilik kendaraan harap segera memindahkan mobilnya."
   },
   {
    "id": "2149",
    "h": "乘务员",
    "p": "chéngwùyuán",
-   "m": "pramugari, awak kendaraan"
+   "m": "pramugari, awak kendaraan",
+   "ex": "乘务员给乘客送水。 Chéngwùyuán gěi chéngkè sòng shuǐ. — Pramugari membagikan air kepada penumpang."
   },
   {
    "id": "2256",
    "h": "到达",
    "p": "dàodá",
-   "m": "tiba, sampai"
+   "m": "tiba, sampai",
+   "ex": "火车下午三点到达北京。 Huǒchē xiàwǔ sān diǎn dàodá Běijīng. — Kereta tiba di Beijing jam tiga sore."
   },
   {
    "id": "2299",
    "h": "堵",
    "p": "dǔ",
-   "m": "menghalangi, macet; (kata satuan untuk tembok)"
+   "m": "menghalangi, macet; (kata satuan untuk tembok)",
+   "ex": "路上堵车堵得很厉害。 Lù shang dǔchē dǔ de hěn lìhai. — Jalanan macet parah."
   },
   {
    "id": "2333",
    "h": "返回",
    "p": "fǎnhuí",
-   "m": "kembali, pulang"
+   "m": "kembali, pulang",
+   "ex": "我们明天返回上海。 Wǒmen míngtiān fǎnhuí Shànghǎi. — Kami kembali ke Shanghai besok."
   },
   {
    "id": "2345",
    "h": "飞行",
    "p": "fēixíng",
-   "m": "terbang"
+   "m": "terbang",
+   "ex": "这次飞行用了十个小时。 Zhè cì fēixíng yòngle shí ge xiǎoshí. — Penerbangan kali ini memakan waktu sepuluh jam."
   },
   {
    "id": "2346",
    "h": "飞行员",
    "p": "fēixíngyuán",
-   "m": "pilot"
+   "m": "pilot",
+   "ex": "他的梦想是当飞行员。 Tā de mèngxiǎng shì dāng fēixíngyuán. — Cita-citanya adalah menjadi pilot."
   },
   {
    "id": "2561",
    "h": "驾驶",
    "p": "jiàshǐ",
-   "m": "mengemudi"
+   "m": "mengemudi",
+   "ex": "开车的时候不要打电话，安全驾驶。 Kāichē de shíhou búyào dǎ diànhuà, ānquán jiàshǐ. — Jangan menelepon saat menyetir, mengemudilah dengan aman."
   },
   {
    "id": "2562",
    "h": "驾照",
    "p": "jiàzhào",
-   "m": "SIM"
+   "m": "SIM",
+   "ex": "我去年考了驾照。 Wǒ qùnián kǎole jiàzhào. — Tahun lalu aku ujian SIM."
   },
   {
    "id": "2721",
    "h": "列车",
    "p": "lièchē",
-   "m": "kereta api"
+   "m": "kereta api",
+   "ex": "这趟列车开往北京。 Zhè tàng lièchē kāiwǎng Běijīng. — Kereta api ini menuju Beijing."
   },
   {
    "id": "2742",
    "h": "路线",
    "p": "lùxiàn",
-   "m": "rute"
+   "m": "rute",
+   "ex": "我们换一条路线吧。 Wǒmen huàn yì tiáo lùxiàn ba. — Ayo kita ganti rute."
   },
   {
    "id": "2745",
    "h": "旅行社",
    "p": "lǚxíngshè",
-   "m": "agen perjalanan"
+   "m": "agen perjalanan",
+   "ex": "我们通过旅行社订了机票。 Wǒmen tōngguò lǚxíngshè dìngle jīpiào. — Kami memesan tiket pesawat lewat agen perjalanan."
   },
   {
    "id": "2763",
    "h": "迷路",
    "p": "mílù",
-   "m": "tersesat"
+   "m": "tersesat",
+   "ex": "我在山里迷路了。 Wǒ zài shān li mílù le. — Aku tersesat di gunung."
   },
   {
    "id": "2858",
    "h": "汽油",
    "p": "qìyóu",
-   "m": "bensin"
+   "m": "bensin",
+   "ex": "汽油又涨价了。 Qìyóu yòu zhǎngjià le. — Harga bensin naik lagi."
   },
   {
    "id": "2863",
    "h": "前进",
    "p": "qiánjìn",
-   "m": "maju"
+   "m": "maju",
+   "ex": "我们要不断前进。 Wǒmen yào búduàn qiánjìn. — Kita harus terus maju."
   },
   {
    "id": "2866",
    "h": "前往",
    "p": "qiánwǎng",
-   "m": "menuju, pergi ke"
+   "m": "menuju, pergi ke",
+   "ex": "他们明天前往上海。 Tāmen míngtiān qiánwǎng Shànghǎi. — Besok mereka pergi ke Shanghai."
   },
   {
    "id": "3010",
    "h": "时差",
    "p": "shíchā",
-   "m": "perbedaan waktu, jet lag"
+   "m": "perbedaan waktu, jet lag",
+   "ex": "我刚回国，还在倒时差。 Wǒ gāng huí guó, hái zài dǎo shíchā. — Aku baru pulang, masih menyesuaikan diri dengan perbedaan waktu."
   },
   {
    "id": "3137",
    "h": "铁路",
    "p": "tiělù",
-   "m": "jalur kereta api"
+   "m": "jalur kereta api",
+   "ex": "这条铁路连接南北两个城市。 Zhè tiáo tiělù liánjiē nán běi liǎng ge chéngshì. — Jalur kereta ini menghubungkan dua kota di utara dan selatan."
   },
   {
    "id": "3138",
    "h": "停留",
    "p": "tíngliú",
-   "m": "singgah, tinggal sementara"
+   "m": "singgah, tinggal sementara",
+   "ex": "我们在杭州停留了三天。 Wǒmen zài Hángzhōu tíngliúle sān tiān. — Kami singgah di Hangzhou selama tiga hari."
   },
   {
    "id": "3178",
    "h": "往返",
    "p": "wǎngfǎn",
-   "m": "pulang pergi"
+   "m": "pulang pergi",
+   "ex": "往返的机票多少钱？ Wǎngfǎn de jīpiào duōshao qián? — Berapa harga tiket pesawat pulang pergi?"
   },
   {
    "id": "3241",
    "h": "线路",
    "p": "xiànlù",
-   "m": "jalur, rute"
+   "m": "jalur, rute",
+   "ex": "这条公交线路经过火车站。 Zhè tiáo gōngjiāo xiànlù jīngguò huǒchēzhàn. — Jalur bus ini melewati stasiun kereta."
   },
   {
    "id": "3286",
    "h": "行程",
    "p": "xíngchéng",
-   "m": "rencana perjalanan"
+   "m": "rencana perjalanan",
+   "ex": "这次旅游的行程安排得很好。 Zhè cì lǚyóu de xíngchéng ānpái de hěn hǎo. — Rencana perjalanan wisata ini diatur dengan sangat baik."
   },
   {
    "id": "3289",
    "h": "行人",
    "p": "xíngrén",
-   "m": "pejalan kaki"
+   "m": "pejalan kaki",
+   "ex": "行人要走人行道。 Xíngrén yào zǒu rénxíngdào. — Pejalan kaki harus berjalan di trotoar."
   },
   {
    "id": "3293",
    "h": "行驶",
    "p": "xíngshǐ",
-   "m": "melaju (kendaraan)"
+   "m": "melaju (kendaraan)",
+   "ex": "汽车在高速公路上行驶。 Qìchē zài gāosù gōnglù shang xíngshǐ. — Mobil melaju di jalan tol."
   },
   {
    "id": "3297",
    "h": "行走",
    "p": "xíngzǒu",
-   "m": "berjalan"
+   "m": "berjalan",
+   "ex": "他在雪地里慢慢行走。 Tā zài xuědì li mànmàn xíngzǒu. — Dia berjalan perlahan di atas salju."
   },
   {
    "id": "3357",
    "h": "一路",
    "p": "yílù",
-   "m": "sepanjang jalan"
+   "m": "sepanjang jalan",
+   "ex": "一路上我们聊得很开心。 Yílù shang wǒmen liáo de hěn kāixīn. — Sepanjang jalan kami mengobrol dengan gembira."
   },
   {
    "id": "3358",
    "h": "一路顺风",
    "p": "yílù-shùnfēng",
-   "m": "selamat jalan, semoga lancar"
+   "m": "selamat jalan, semoga lancar",
+   "ex": "祝你一路顺风！ Zhù nǐ yílù-shùnfēng! — Selamat jalan, semoga lancar!"
   },
   {
    "id": "3403",
    "h": "邮寄",
    "p": "yóujì",
-   "m": "mengirim lewat pos"
+   "m": "mengirim lewat pos",
+   "ex": "我把礼物邮寄给了朋友。 Wǒ bǎ lǐwù yóujì gěile péngyou. — Aku mengirim hadiah lewat pos kepada teman."
   },
   {
    "id": "3437",
    "h": "运",
    "p": "yùn",
-   "m": "mengangkut"
+   "m": "mengangkut",
+   "ex": "这些货要用船运到国外。 Zhèxiē huò yào yòng chuán yùndào guówài. — Barang-barang ini akan diangkut ke luar negeri dengan kapal."
   },
   {
    "id": "3440",
    "h": "运输",
    "p": "yùnshū",
-   "m": "mengangkut; transportasi"
+   "m": "mengangkut; transportasi",
+   "ex": "这家公司负责运输货物。 Zhè jiā gōngsī fùzé yùnshū huòwù. — Perusahaan ini bertugas mengangkut barang."
   },
   {
    "id": "3469",
    "h": "站台",
    "p": "zhàntái",
-   "m": "peron"
+   "m": "peron",
+   "ex": "火车已经到站台了。 Huǒchē yǐjīng dào zhàntái le. — Kereta sudah tiba di peron."
   },
   {
    "id": "3551",
    "h": "住宿",
    "p": "zhùsù",
-   "m": "menginap; akomodasi"
+   "m": "menginap; akomodasi",
+   "ex": "学校为新生提供住宿。 Xuéxiào wèi xīnshēng tígōng zhùsù. — Sekolah menyediakan tempat tinggal untuk siswa baru."
   }
  ]
 }

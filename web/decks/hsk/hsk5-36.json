@@ -2,289 +2,336 @@
  "id": "hsk5-36",
  "title": "HSK 5 · Bab 36: Kata Kerja & Tindakan (5/6)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "3096",
    "h": "缩短",
    "p": "suōduǎn",
-   "m": "memperpendek"
+   "m": "memperpendek",
+   "ex": "新铁路缩短了两地的距离。 Xīn tiělù suōduǎnle liǎng dì de jùlí. — Jalur kereta baru memperpendek jarak kedua tempat."
   },
   {
    "id": "3097",
    "h": "缩小",
    "p": "suōxiǎo",
-   "m": "memperkecil"
+   "m": "memperkecil",
+   "ex": "请把图片缩小一点儿。 Qǐng bǎ túpiàn suōxiǎo yìdiǎnr. — Tolong perkecil gambarnya sedikit."
   },
   {
    "id": "3114",
    "h": "提交",
    "p": "tíjiāo",
-   "m": "menyerahkan, mengajukan"
+   "m": "menyerahkan, mengajukan",
+   "ex": "请在周五以前提交报告。 Qǐng zài zhōuwǔ yǐqián tíjiāo bàogào. — Silakan serahkan laporan sebelum hari Jumat."
   },
   {
    "id": "3117",
    "h": "提升",
    "p": "tíshēng",
-   "m": "meningkatkan"
+   "m": "meningkatkan",
+   "ex": "我们要提升服务质量。 Wǒmen yào tíshēng fúwù zhìliàng. — Kita harus meningkatkan kualitas layanan."
   },
   {
    "id": "3121",
    "h": "体现",
    "p": "tǐxiàn",
-   "m": "mencerminkan, mewujudkan"
+   "m": "mencerminkan, mewujudkan",
+   "ex": "这件小事体现了他的善良。 Zhè jiàn xiǎo shì tǐxiànle tā de shànliáng. — Hal kecil ini mencerminkan kebaikan hatinya."
   },
   {
    "id": "3122",
    "h": "体验",
    "p": "tǐyàn",
-   "m": "mengalami langsung"
+   "m": "mengalami langsung",
+   "ex": "我想体验一下农村生活。 Wǒ xiǎng tǐyàn yíxià nóngcūn shēnghuó. — Aku ingin merasakan langsung kehidupan desa."
   },
   {
    "id": "3123",
    "h": "替",
    "p": "tì",
-   "m": "menggantikan; untuk"
+   "m": "menggantikan; untuk",
+   "ex": "我替你高兴。 Wǒ tì nǐ gāoxìng. — Aku ikut senang untukmu."
   },
   {
    "id": "3126",
    "h": "填",
    "p": "tián",
-   "m": "mengisi"
+   "m": "mengisi",
+   "ex": "请用黑笔填写，不要填错。 Qǐng yòng hēi bǐ tiánxiě, búyào tiáncuò. — Silakan isi dengan pena hitam, jangan sampai salah."
   },
   {
    "id": "3128",
    "h": "挑",
    "p": "tiāo",
-   "m": "memilih; memikul"
+   "m": "memilih; memikul",
+   "ex": "你挑一个你喜欢的吧。 Nǐ tiāo yí ge nǐ xǐhuan de ba. — Pilihlah satu yang kamu suka."
   },
   {
    "id": "3129",
    "h": "挑选",
    "p": "tiāoxuǎn",
-   "m": "memilih"
+   "m": "memilih",
+   "ex": "她花了很长时间挑选礼物。 Tā huāle hěn cháng shíjiān tiāoxuǎn lǐwù. — Dia menghabiskan waktu lama untuk memilih hadiah."
   },
   {
    "id": "3130",
    "h": "调",
    "p": "tiáo",
-   "m": "menyesuaikan, mengatur"
+   "m": "menyesuaikan, mengatur",
+   "ex": "请把空调温度调低一点儿。 Qǐng bǎ kōngtiáo wēndù tiáodī yìdiǎnr. — Tolong turunkan sedikit suhu AC-nya."
   },
   {
    "id": "3132",
    "h": "调整",
    "p": "tiáozhěng",
-   "m": "menyesuaikan, mengatur ulang"
+   "m": "menyesuaikan, mengatur ulang",
+   "ex": "公司调整了上班时间。 Gōngsī tiáozhěngle shàngbān shíjiān. — Perusahaan menyesuaikan jam kerja."
   },
   {
    "id": "3133",
    "h": "挑战",
    "p": "tiǎozhàn",
-   "m": "menantang; tantangan"
+   "m": "menantang; tantangan",
+   "ex": "这对我来说是一个很大的挑战。 Zhè duì wǒ lái shuō shì yí ge hěn dà de tiǎozhàn. — Bagiku ini adalah tantangan besar."
   },
   {
    "id": "3140",
    "h": "通行",
    "p": "tōngxíng",
-   "m": "melintas, berlaku"
+   "m": "melintas, berlaku",
+   "ex": "前面修路，禁止通行。 Qiánmiàn xiū lù, jìnzhǐ tōngxíng. — Di depan ada perbaikan jalan, dilarang melintas."
   },
   {
    "id": "3147",
    "h": "投",
    "p": "tóu",
-   "m": "melempar; berinvestasi"
+   "m": "melempar; berinvestasi",
+   "ex": "他把球投进了篮筐。 Tā bǎ qiú tóujìnle lánkuāng. — Dia melempar bola masuk ke keranjang."
   },
   {
    "id": "3158",
    "h": "推动",
    "p": "tuīdòng",
-   "m": "mendorong, menggerakkan"
+   "m": "mendorong, menggerakkan",
+   "ex": "科技推动了社会发展。 Kējì tuīdòngle shèhuì fāzhǎn. — Teknologi mendorong perkembangan masyarakat."
   },
   {
    "id": "3159",
    "h": "推广",
    "p": "tuīguǎng",
-   "m": "mempromosikan, memperluas"
+   "m": "mempromosikan, memperluas",
+   "ex": "我们要推广普通话。 Wǒmen yào tuīguǎng pǔtōnghuà. — Kita harus memperluas penggunaan bahasa Mandarin standar."
   },
   {
    "id": "3161",
    "h": "推进",
    "p": "tuījìn",
-   "m": "mendorong maju"
+   "m": "mendorong maju",
+   "ex": "这个项目推进得很顺利。 Zhège xiàngmù tuījìn de hěn shùnlì. — Proyek ini berjalan maju dengan lancar."
   },
   {
    "id": "3162",
    "h": "退",
    "p": "tuì",
-   "m": "mundur; mengembalikan"
+   "m": "mundur; mengembalikan",
+   "ex": "这件衣服太小了，我想退了。 Zhè jiàn yīfu tài xiǎo le, wǒ xiǎng tuì le. — Baju ini terlalu kecil, aku ingin mengembalikannya."
   },
   {
    "id": "3163",
    "h": "退出",
    "p": "tuìchū",
-   "m": "keluar, mengundurkan diri"
+   "m": "keluar, mengundurkan diri",
+   "ex": "他退出了比赛。 Tā tuìchūle bǐsài. — Dia mengundurkan diri dari pertandingan."
   },
   {
    "id": "3164",
    "h": "退还",
    "p": "tuìhuán",
-   "m": "mengembalikan"
+   "m": "mengembalikan",
+   "ex": "商店把钱退还给了我。 Shāngdiàn bǎ qián tuìhuán gěile wǒ. — Toko mengembalikan uangnya kepadaku."
   },
   {
    "id": "3180",
    "h": "危害",
    "p": "wēihài",
-   "m": "membahayakan"
+   "m": "membahayakan",
+   "ex": "抽烟危害健康。 Chōuyān wēihài jiànkāng. — Merokok membahayakan kesehatan."
   },
   {
    "id": "3181",
    "h": "微笑",
    "p": "wēixiào",
-   "m": "tersenyum; senyuman"
+   "m": "tersenyum; senyuman",
+   "ex": "她对我微笑了一下。 Tā duì wǒ wēixiàole yíxià. — Dia tersenyum padaku."
   },
   {
    "id": "3182",
    "h": "威胁",
    "p": "wēixié",
-   "m": "mengancam"
+   "m": "mengancam",
+   "ex": "环境污染威胁着人类的健康。 Huánjìng wūrǎn wēixiézhe rénlèi de jiànkāng. — Pencemaran lingkungan mengancam kesehatan manusia."
   },
   {
    "id": "3183",
    "h": "围",
    "p": "wéi",
-   "m": "mengelilingi"
+   "m": "mengelilingi",
+   "ex": "大家围着桌子坐下了。 Dàjiā wéizhe zhuōzi zuòxià le. — Semua orang duduk mengelilingi meja."
   },
   {
    "id": "3185",
    "h": "维持",
    "p": "wéichí",
-   "m": "mempertahankan"
+   "m": "mempertahankan",
+   "ex": "他靠打工维持生活。 Tā kào dǎgōng wéichí shēnghuó. — Dia bertahan hidup dengan bekerja paruh waktu."
   },
   {
    "id": "3189",
    "h": "围绕",
    "p": "wéirào",
-   "m": "mengelilingi; berkisar pada"
+   "m": "mengelilingi; berkisar pada",
+   "ex": "我们围绕这个问题讨论了很久。 Wǒmen wéirào zhège wèntí tǎolùnle hěn jiǔ. — Kami berdiskusi lama seputar masalah ini."
   },
   {
    "id": "3190",
    "h": "维修",
    "p": "wéixiū",
-   "m": "memperbaiki, merawat (mesin)"
+   "m": "memperbaiki, merawat (mesin)",
+   "ex": "电梯正在维修。 Diàntī zhèngzài wéixiū. — Lift sedang diperbaiki."
   },
   {
    "id": "3197",
    "h": "位于",
    "p": "wèiyú",
-   "m": "terletak di"
+   "m": "terletak di",
+   "ex": "学校位于城市中心。 Xuéxiào wèiyú chéngshì zhōngxīn. — Sekolah terletak di pusat kota."
   },
   {
    "id": "3203",
    "h": "握",
    "p": "wò",
-   "m": "menggenggam"
+   "m": "menggenggam",
+   "ex": "她紧紧地握着我的手。 Tā jǐnjǐn de wòzhe wǒ de shǒu. — Dia menggenggam tanganku erat-erat."
   },
   {
    "id": "3205",
    "h": "握手",
    "p": "wòshǒu",
-   "m": "berjabat tangan"
+   "m": "berjabat tangan",
+   "ex": "两个人见面时握了握手。 Liǎng ge rén jiànmiàn shí wòle wòshǒu. — Kedua orang itu berjabat tangan saat bertemu."
   },
   {
    "id": "3207",
    "h": "无奈",
    "p": "wúnài",
-   "m": "terpaksa; apa boleh buat"
+   "m": "terpaksa; apa boleh buat",
+   "ex": "下大雨了，我们只好无奈地回家。 Xià dàyǔ le, wǒmen zhǐhǎo wúnài de huí jiā. — Hujan deras, apa boleh buat kami terpaksa pulang."
   },
   {
    "id": "3210",
    "h": "无效",
    "p": "wúxiào",
-   "m": "tidak berlaku"
+   "m": "tidak berlaku",
+   "ex": "这张票已经无效了。 Zhè zhāng piào yǐjīng wúxiào le. — Tiket ini sudah tidak berlaku."
   },
   {
    "id": "3223",
    "h": "吸收",
    "p": "xīshōu",
-   "m": "menyerap"
+   "m": "menyerap",
+   "ex": "植物通过根吸收水分。 Zhíwù tōngguò gēn xīshōu shuǐfèn. — Tumbuhan menyerap air melalui akarnya."
   },
   {
    "id": "3234",
    "h": "显得",
    "p": "xiǎnde",
-   "m": "tampak, kelihatan"
+   "m": "tampak, kelihatan",
+   "ex": "她穿上这件衣服显得更年轻了。 Tā chuānshang zhè jiàn yīfu xiǎnde gèng niánqīng le. — Dengan baju ini dia tampak lebih muda."
   },
   {
    "id": "3240",
    "h": "现代化",
    "p": "xiàndàihuà",
-   "m": "memodernisasi"
+   "m": "memodernisasi",
+   "ex": "这个国家在努力实现现代化。 Zhège guójiā zài nǔlì shíxiàn xiàndàihuà. — Negara ini berusaha mewujudkan modernisasi."
   },
   {
    "id": "3244",
    "h": "限制",
    "p": "xiànzhì",
-   "m": "membatasi; batasan"
+   "m": "membatasi; batasan",
+   "ex": "每个人只能买两张票，有数量限制。 Měi ge rén zhǐ néng mǎi liǎng zhāng piào, yǒu shùliàng xiànzhì. — Setiap orang hanya boleh membeli dua tiket, ada batasan jumlah."
   },
   {
    "id": "3249",
    "h": "相当",
    "p": "xiāngdāng",
-   "m": "setara; cukup, lumayan"
+   "m": "setara; cukup, lumayan",
+   "ex": "他的中文水平相当高。 Tā de Zhōngwén shuǐpíng xiāngdāng gāo. — Kemampuan bahasa Mandarinnya cukup tinggi."
   },
   {
    "id": "3251",
    "h": "相关",
    "p": "xiāngguān",
-   "m": "terkait, berhubungan"
+   "m": "terkait, berhubungan",
+   "ex": "请带上相关的材料。 Qǐng dàishang xiāngguān de cáiliào. — Silakan bawa dokumen yang terkait."
   },
   {
    "id": "3255",
    "h": "享受",
    "p": "xiǎngshòu",
-   "m": "menikmati"
+   "m": "menikmati",
+   "ex": "周末我想好好享受一下。 Zhōumò wǒ xiǎng hǎohǎo xiǎngshòu yíxià. — Akhir pekan aku ingin benar-benar menikmatinya."
   },
   {
    "id": "3261",
    "h": "象征",
    "p": "xiàngzhēng",
-   "m": "melambangkan; simbol"
+   "m": "melambangkan; simbol",
+   "ex": "白色象征着纯洁。 Báisè xiàngzhēngzhe chúnjié. — Warna putih melambangkan kesucian."
   },
   {
    "id": "3267",
    "h": "消失",
    "p": "xiāoshī",
-   "m": "menghilang"
+   "m": "menghilang",
+   "ex": "太阳出来后，雾消失了。 Tàiyáng chūlai hòu, wù xiāoshī le. — Setelah matahari terbit, kabutnya menghilang."
   },
   {
    "id": "3287",
    "h": "形成",
    "p": "xíngchéng",
-   "m": "membentuk, terbentuk"
+   "m": "membentuk, terbentuk",
+   "ex": "好习惯是慢慢形成的。 Hǎo xíguàn shì mànmàn xíngchéng de. — Kebiasaan baik terbentuk perlahan-lahan."
   },
   {
    "id": "3288",
    "h": "行动",
    "p": "xíngdòng",
-   "m": "bertindak; tindakan"
+   "m": "bertindak; tindakan",
+   "ex": "别光说，快行动吧！ Bié guāng shuō, kuài xíngdòng ba! — Jangan cuma bicara, cepat bertindak!"
   },
   {
    "id": "3300",
    "h": "修改",
    "p": "xiūgǎi",
-   "m": "mengubah, merevisi"
+   "m": "mengubah, merevisi",
+   "ex": "我修改了一下这篇文章。 Wǒ xiūgǎile yíxià zhè piān wénzhāng. — Aku merevisi artikel ini sedikit."
   },
   {
    "id": "3301",
    "h": "修建",
    "p": "xiūjiàn",
-   "m": "membangun"
+   "m": "membangun",
+   "ex": "这里正在修建一座新机场。 Zhèli zhèngzài xiūjiàn yí zuò xīn jīchǎng. — Di sini sedang dibangun bandara baru."
   },
   {
    "id": "3307",
    "h": "宣传",
    "p": "xuānchuán",
-   "m": "mempromosikan, menyosialisasikan"
+   "m": "mempromosikan, menyosialisasikan",
+   "ex": "我们要宣传环保知识。 Wǒmen yào xuānchuán huánbǎo zhīshi. — Kita harus menyosialisasikan pengetahuan tentang lingkungan."
   }
  ]
 }

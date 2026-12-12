@@ -2,211 +2,245 @@
  "id": "hsk5-29",
  "title": "HSK 5 · Bab 29: Berpikir & Berbicara (1/3)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2011",
    "h": "把握",
    "p": "bǎwò",
-   "m": "menguasai, memegang; keyakinan, peluang"
+   "m": "menguasai, memegang; keyakinan, peluang",
+   "ex": "这次比赛我很有把握。 Zhè cì bǐsài wǒ hěn yǒu bǎwò. — Aku sangat yakin dengan pertandingan kali ini."
   },
   {
    "id": "2035",
    "h": "抱怨",
    "p": "bàoyuàn",
-   "m": "mengeluh"
+   "m": "mengeluh",
+   "ex": "他总是抱怨工作太累。 Tā zǒngshì bàoyuàn gōngzuò tài lèi. — Dia selalu mengeluh pekerjaannya terlalu melelahkan."
   },
   {
    "id": "2048",
    "h": "比喻",
    "p": "bǐyù",
-   "m": "mengibaratkan; kiasan"
+   "m": "mengibaratkan; kiasan",
+   "ex": "人们常把老师比喻成园丁。 Rénmen cháng bǎ lǎoshī bǐyù chéng yuándīng. — Orang sering mengibaratkan guru sebagai tukang kebun."
   },
   {
    "id": "2055",
    "h": "必要",
    "p": "bìyào",
-   "m": "perlu, penting"
+   "m": "perlu, penting",
+   "ex": "没有必要担心。 Méiyǒu bìyào dānxīn. — Tidak perlu khawatir."
   },
   {
    "id": "2062",
    "h": "表达",
    "p": "biǎodá",
-   "m": "mengungkapkan, menyatakan"
+   "m": "mengungkapkan, menyatakan",
+   "ex": "我不知道怎么表达我的感谢。 Wǒ bù zhīdào zěnme biǎodá wǒ de gǎnxiè. — Aku tidak tahu bagaimana mengungkapkan terima kasihku."
   },
   {
    "id": "2064",
    "h": "表明",
    "p": "biǎomíng",
-   "m": "menunjukkan dengan jelas"
+   "m": "menunjukkan dengan jelas",
+   "ex": "调查表明，很多人喜欢网购。 Diàochá biǎomíng, hěn duō rén xǐhuan wǎnggòu. — Survei menunjukkan banyak orang suka belanja online."
   },
   {
    "id": "2089",
    "h": "参考",
    "p": "cānkǎo",
-   "m": "merujuk, berkonsultasi"
+   "m": "merujuk, berkonsultasi",
+   "ex": "这本书可以作为参考。 Zhè běn shū kěyǐ zuòwéi cānkǎo. — Buku ini bisa dijadikan rujukan."
   },
   {
    "id": "2132",
    "h": "称",
    "p": "chēng",
-   "m": "menyebut, menamai"
+   "m": "menyebut, menamai",
+   "ex": "大家都称他为“老王”。 Dàjiā dōu chēng tā wéi “Lǎo Wáng”. — Semua orang memanggilnya \"Lao Wang\"."
   },
   {
    "id": "2134",
    "h": "称为",
    "p": "chēngwéi",
-   "m": "disebut sebagai"
+   "m": "disebut sebagai",
+   "ex": "熊猫被称为中国的国宝。 Xióngmāo bèi chēngwéi Zhōngguó de guóbǎo. — Panda disebut harta nasional Tiongkok."
   },
   {
    "id": "2135",
    "h": "称赞",
    "p": "chēngzàn",
-   "m": "memuji"
+   "m": "memuji",
+   "ex": "老师称赞他做得很好。 Lǎoshī chēngzàn tā zuò de hěn hǎo. — Guru memujinya karena melakukannya dengan baik."
   },
   {
    "id": "2146",
    "h": "承认",
    "p": "chéngrèn",
-   "m": "mengakui"
+   "m": "mengakui",
+   "ex": "他承认自己错了。 Tā chéngrèn zìjǐ cuò le. — Dia mengakui dirinya salah."
   },
   {
    "id": "2185",
    "h": "传递",
    "p": "chuándì",
-   "m": "menyampaikan, meneruskan"
+   "m": "menyampaikan, meneruskan",
+   "ex": "请把这个文件传递给经理。 Qǐng bǎ zhège wénjiàn chuándì gěi jīnglǐ. — Tolong teruskan dokumen ini kepada manajer."
   },
   {
    "id": "2186",
    "h": "传说",
    "p": "chuánshuō",
-   "m": "konon; legenda"
+   "m": "konon; legenda",
+   "ex": "传说这里以前住着一条龙。 Chuánshuō zhèlǐ yǐqián zhùzhe yì tiáo lóng. — Konon dulu di sini tinggal seekor naga."
   },
   {
    "id": "2215",
    "h": "打断",
    "p": "dǎduàn",
-   "m": "memotong (pembicaraan), menyela"
+   "m": "memotong (pembicaraan), menyela",
+   "ex": "别打断别人说话。 Bié dǎduàn biérén shuōhuà. — Jangan memotong pembicaraan orang lain."
   },
   {
    "id": "2217",
    "h": "打听",
    "p": "dǎting",
-   "m": "mencari tahu, menanyakan"
+   "m": "mencari tahu, menanyakan",
+   "ex": "我去打听一下他的消息。 Wǒ qù dǎting yíxià tā de xiāoxi. — Aku akan mencari tahu kabarnya."
   },
   {
    "id": "2250",
    "h": "当",
    "p": "dàng",
-   "m": "menganggap sebagai"
+   "m": "menganggap sebagai",
+   "ex": "他把我当朋友。 Tā bǎ wǒ dàng péngyou. — Dia menganggapku sebagai teman."
   },
   {
    "id": "2251",
    "h": "当成",
    "p": "dàngchéng",
-   "m": "menganggap sebagai"
+   "m": "menganggap sebagai",
+   "ex": "别把我的话当成玩笑。 Bié bǎ wǒ de huà dàngchéng wánxiào. — Jangan anggap kata-kataku sebagai lelucon."
   },
   {
    "id": "2252",
    "h": "当作",
    "p": "dàngzuò",
-   "m": "menganggap sebagai"
+   "m": "menganggap sebagai",
+   "ex": "她把这里当作自己的家。 Tā bǎ zhèli dàngzuò zìjǐ de jiā. — Dia menganggap tempat ini sebagai rumahnya sendiri."
   },
   {
    "id": "2257",
    "h": "道理",
    "p": "dàolǐ",
-   "m": "alasan, logika"
+   "m": "alasan, logika",
+   "ex": "你说的很有道理。 Nǐ shuō de hěn yǒu dàolǐ. — Yang kamu katakan sangat masuk akal."
   },
   {
    "id": "2305",
    "h": "对比",
    "p": "duìbǐ",
-   "m": "membandingkan; perbandingan"
+   "m": "membandingkan; perbandingan",
+   "ex": "对比一下这两张照片。 Duìbǐ yíxià zhè liǎng zhāng zhàopiàn. — Bandingkan kedua foto ini."
   },
   {
    "id": "2306",
    "h": "对待",
    "p": "duìdài",
-   "m": "memperlakukan, menyikapi"
+   "m": "memperlakukan, menyikapi",
+   "ex": "我们要认真对待这个问题。 Wǒmen yào rènzhēn duìdài zhège wèntí. — Kita harus menyikapi masalah ini dengan serius."
   },
   {
    "id": "2322",
    "h": "发言",
    "p": "fāyán",
-   "m": "berpidato; pernyataan"
+   "m": "berpidato; pernyataan",
+   "ex": "下面请王老师发言。 Xiàmiàn qǐng Wáng lǎoshī fāyán. — Selanjutnya kami persilakan Guru Wang berbicara."
   },
   {
    "id": "2339",
    "h": "方案",
    "p": "fāng’àn",
-   "m": "rencana, rancangan"
+   "m": "rencana, rancangan",
+   "ex": "我们想出了一个新方案。 Wǒmen xiǎngchūle yí ge xīn fāng’àn. — Kami memikirkan sebuah rencana baru."
   },
   {
    "id": "2355",
    "h": "分析",
    "p": "fēnxī",
-   "m": "menganalisis"
+   "m": "menganalisis",
+   "ex": "我们来分析一下原因。 Wǒmen lái fēnxī yíxià yuányīn. — Mari kita analisis penyebabnya."
   },
   {
    "id": "2363",
    "h": "否定",
    "p": "fǒudìng",
-   "m": "menyangkal; negatif"
+   "m": "menyangkal; negatif",
+   "ex": "他否定了我的想法。 Tā fǒudìngle wǒ de xiǎngfǎ. — Dia menolak gagasanku."
   },
   {
    "id": "2364",
    "h": "否认",
    "p": "fǒurèn",
-   "m": "menyangkal"
+   "m": "menyangkal",
+   "ex": "他否认自己拿了钱。 Tā fǒurèn zìjǐ nále qián. — Dia menyangkal telah mengambil uang itu."
   },
   {
    "id": "2382",
    "h": "概括",
    "p": "gàikuò",
-   "m": "merangkum; ringkas"
+   "m": "merangkum; ringkas",
+   "ex": "请用一句话概括这篇文章。 Qǐng yòng yí jù huà gàikuò zhè piān wénzhāng. — Silakan rangkum artikel ini dalam satu kalimat."
   },
   {
    "id": "2383",
    "h": "概念",
    "p": "gàiniàn",
-   "m": "konsep"
+   "m": "konsep",
+   "ex": "这个概念很难理解。 Zhège gàiniàn hěn nán lǐjiě. — Konsep ini sulit dipahami."
   },
   {
    "id": "2407",
    "h": "公布",
    "p": "gōngbù",
-   "m": "mengumumkan"
+   "m": "mengumumkan",
+   "ex": "考试成绩明天公布。 Kǎoshì chéngjì míngtiān gōngbù. — Nilai ujian diumumkan besok."
   },
   {
    "id": "2420",
    "h": "沟通",
    "p": "gōutōng",
-   "m": "berkomunikasi"
+   "m": "berkomunikasi",
+   "ex": "父母要多和孩子沟通。 Fùmǔ yào duō hé háizi gōutōng. — Orang tua harus sering berkomunikasi dengan anak."
   },
   {
    "id": "2432",
    "h": "观察",
    "p": "guānchá",
-   "m": "mengamati"
+   "m": "mengamati",
+   "ex": "他喜欢观察小动物。 Tā xǐhuan guānchá xiǎo dòngwù. — Dia suka mengamati hewan kecil."
   },
   {
    "id": "2433",
    "h": "观点",
    "p": "guāndiǎn",
-   "m": "sudut pandang, pendapat"
+   "m": "sudut pandang, pendapat",
+   "ex": "我同意你的观点。 Wǒ tóngyì nǐ de guāndiǎn. — Aku setuju dengan pendapatmu."
   },
   {
    "id": "2434",
    "h": "观念",
    "p": "guānniàn",
-   "m": "konsep, pandangan"
+   "m": "konsep, pandangan",
+   "ex": "年轻人的观念变了。 Niánqīngrén de guānniàn biàn le. — Pandangan anak muda sudah berubah."
   },
   {
    "id": "2486",
    "h": "后果",
    "p": "hòuguǒ",
-   "m": "akibat"
+   "m": "akibat",
+   "ex": "你想过后果吗？ Nǐ xiǎngguo hòuguǒ ma? — Apakah kamu sudah memikirkan akibatnya?"
   }
  ]
 }

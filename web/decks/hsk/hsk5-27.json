@@ -2,187 +2,217 @@
  "id": "hsk5-27",
  "title": "HSK 5 · Bab 27: Teknologi & Media (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2846",
    "h": "屏幕",
    "p": "píngmù",
-   "m": "layar"
+   "m": "layar",
+   "ex": "手机屏幕摔坏了。 Shǒujī píngmù shuāihuài le. — Layar ponselnya rusak karena jatuh."
   },
   {
    "id": "2847",
    "h": "平台",
    "p": "píngtái",
-   "m": "platform"
+   "m": "platform",
+   "ex": "这个平台上有很多学习资料。 Zhège píngtái shang yǒu hěn duō xuéxí zīliào. — Di platform ini ada banyak bahan belajar."
   },
   {
    "id": "2939",
    "h": "软件",
    "p": "ruǎnjiàn",
-   "m": "perangkat lunak, aplikasi"
+   "m": "perangkat lunak, aplikasi",
+   "ex": "你用什么软件学中文？ Nǐ yòng shénme ruǎnjiàn xué Zhōngwén? — Kamu pakai aplikasi apa untuk belajar Mandarin?"
   },
   {
    "id": "2948",
    "h": "删",
    "p": "shān",
-   "m": "menghapus"
+   "m": "menghapus",
+   "ex": "这张照片我已经删了。 Zhè zhāng zhàopiàn wǒ yǐjīng shān le. — Foto ini sudah kuhapus."
   },
   {
    "id": "2950",
    "h": "删除",
    "p": "shānchú",
-   "m": "menghapus"
+   "m": "menghapus",
+   "ex": "请不要删除这个文件。 Qǐng búyào shānchú zhège wénjiàn. — Tolong jangan hapus berkas ini."
   },
   {
    "id": "2963",
    "h": "上传",
    "p": "shàngchuán",
-   "m": "mengunggah"
+   "m": "mengunggah",
+   "ex": "我把照片上传到网上了。 Wǒ bǎ zhàopiàn shàngchuán dào wǎng shang le. — Aku sudah mengunggah fotonya ke internet."
   },
   {
    "id": "2978",
    "h": "设置",
    "p": "shèzhì",
-   "m": "mengatur, menyetel"
+   "m": "mengatur, menyetel",
+   "ex": "你可以在手机上设置闹钟。 Nǐ kěyǐ zài shǒujī shang shèzhì nàozhōng. — Kamu bisa menyetel alarm di ponsel."
   },
   {
    "id": "2993",
    "h": "升级",
    "p": "shēngjí",
-   "m": "meningkatkan, upgrade"
+   "m": "meningkatkan, upgrade",
+   "ex": "这个软件需要升级。 Zhège ruǎnjiàn xūyào shēngjí. — Aplikasi ini perlu di-upgrade."
   },
   {
    "id": "3022",
    "h": "实验",
    "p": "shíyàn",
-   "m": "bereksperimen; eksperimen"
+   "m": "bereksperimen; eksperimen",
+   "ex": "这个实验失败了很多次。 Zhège shíyàn shībàile hěn duō cì. — Eksperimen ini sudah gagal berkali-kali."
   },
   {
    "id": "3023",
    "h": "实验室",
    "p": "shíyànshì",
-   "m": "laboratorium"
+   "m": "laboratorium",
+   "ex": "学生们在实验室做实验。 Xuéshengmen zài shíyànshì zuò shíyàn. — Para siswa melakukan eksperimen di laboratorium."
   },
   {
    "id": "3045",
    "h": "收看",
    "p": "shōukàn",
-   "m": "menonton (TV)"
+   "m": "menonton (TV)",
+   "ex": "很多人收看了这场比赛。 Hěn duō rén shōukànle zhè chǎng bǐsài. — Banyak orang menonton pertandingan ini."
   },
   {
    "id": "3059",
    "h": "输入",
    "p": "shūrù",
-   "m": "memasukkan (data), mengetik"
+   "m": "memasukkan (data), mengetik",
+   "ex": "请输入你的用户名。 Qǐng shūrù nǐ de yònghùmíng. — Silakan masukkan nama penggunamu."
   },
   {
    "id": "3064",
    "h": "鼠标",
    "p": "shǔbiāo",
-   "m": "tetikus, mouse"
+   "m": "tetikus, mouse",
+   "ex": "我的鼠标坏了。 Wǒ de shǔbiāo huài le. — Mouse-ku rusak."
   },
   {
    "id": "3067",
    "h": "数据",
    "p": "shùjù",
-   "m": "data"
+   "m": "data",
+   "ex": "这些数据很重要。 Zhèxiē shùjù hěn zhòngyào. — Data ini sangat penting."
   },
   {
    "id": "3085",
    "h": "搜索",
    "p": "sōusuǒ",
-   "m": "mencari (di internet)"
+   "m": "mencari (di internet)",
+   "ex": "不懂的词可以上网搜索。 Bù dǒng de cí kěyǐ shàngwǎng sōusuǒ. — Kata yang tidak dimengerti bisa dicari di internet."
   },
   {
    "id": "3179",
    "h": "网络",
    "p": "wǎngluò",
-   "m": "jaringan, internet"
+   "m": "jaringan, internet",
+   "ex": "这里的网络不太好。 Zhèli de wǎngluò bú tài hǎo. — Jaringan internet di sini kurang bagus."
   },
   {
    "id": "3229",
    "h": "系统",
    "p": "xìtǒng",
-   "m": "sistem; sistematis"
+   "m": "sistem; sistematis",
+   "ex": "电脑系统出了问题。 Diànnǎo xìtǒng chūle wèntí. — Sistem komputer bermasalah."
   },
   {
    "id": "3230",
    "h": "下载",
    "p": "xiàzài",
-   "m": "mengunduh"
+   "m": "mengunduh",
+   "ex": "这个软件可以免费下载。 Zhège ruǎnjiàn kěyǐ miǎnfèi xiàzài. — Aplikasi ini bisa diunduh gratis."
   },
   {
    "id": "3236",
    "h": "显示",
    "p": "xiǎnshì",
-   "m": "menampilkan, menunjukkan"
+   "m": "menampilkan, menunjukkan",
+   "ex": "屏幕上显示了今天的天气。 Píngmù shang xiǎnshìle jīntiān de tiānqì. — Layar menampilkan cuaca hari ini."
   },
   {
    "id": "3376",
    "h": "印刷",
    "p": "yìnshuā",
-   "m": "mencetak"
+   "m": "mencetak",
+   "ex": "这本书印刷得很清楚。 Zhè běn shū yìnshuā de hěn qīngchu. — Buku ini dicetak dengan sangat jelas."
   },
   {
    "id": "3386",
    "h": "硬件",
    "p": "yìngjiàn",
-   "m": "perangkat keras"
+   "m": "perangkat keras",
+   "ex": "这台电脑的硬件很好。 Zhè tái diànnǎo de yìngjiàn hěn hǎo. — Perangkat keras komputer ini sangat bagus."
   },
   {
    "id": "3387",
    "h": "应用",
    "p": "yìngyòng",
-   "m": "menerapkan; terapan"
+   "m": "menerapkan; terapan",
+   "ex": "新技术已经应用到生活中了。 Xīn jìshù yǐjīng yìngyòng dào shēnghuó zhōng le. — Teknologi baru sudah diterapkan dalam kehidupan."
   },
   {
    "id": "3406",
    "h": "邮票",
    "p": "yóupiào",
-   "m": "perangko"
+   "m": "perangko",
+   "ex": "我在信封上贴了一张邮票。 Wǒ zài xìnfēng shang tiēle yì zhāng yóupiào. — Aku menempelkan sebuah perangko di amplop."
   },
   {
    "id": "3420",
    "h": "语音",
    "p": "yǔyīn",
-   "m": "suara, fonetik; pesan suara"
+   "m": "suara, fonetik; pesan suara",
+   "ex": "他给我发了一条语音。 Tā gěi wǒ fāle yì tiáo yǔyīn. — Dia mengirimiku sebuah pesan suara."
   },
   {
    "id": "3445",
    "h": "在线",
    "p": "zàixiàn",
-   "m": "daring, online"
+   "m": "daring, online",
+   "ex": "现在很多人在线学习。 Xiànzài hěn duō rén zàixiàn xuéxí. — Sekarang banyak orang belajar secara online."
   },
   {
    "id": "3470",
    "h": "占线",
    "p": "zhànxiàn",
-   "m": "sedang sibuk (telepon)"
+   "m": "sedang sibuk (telepon)",
+   "ex": "我打了好几次，电话一直占线。 Wǒ dǎle hǎo jǐ cì, diànhuà yìzhí zhànxiàn. — Aku menelepon beberapa kali, teleponnya terus sibuk."
   },
   {
    "id": "3475",
    "h": "账号",
    "p": "zhànghào",
-   "m": "akun"
+   "m": "akun",
+   "ex": "我忘了我的账号和密码。 Wǒ wàngle wǒ de zhànghào hé mìmǎ. — Aku lupa akun dan kata sandiku."
   },
   {
    "id": "3502",
    "h": "直播",
    "p": "zhíbō",
-   "m": "siaran langsung"
+   "m": "siaran langsung",
+   "ex": "这场比赛会在网上直播。 Zhè chǎng bǐsài huì zài wǎng shang zhíbō. — Pertandingan ini akan disiarkan langsung di internet."
   },
   {
    "id": "3516",
    "h": "智能",
    "p": "zhìnéng",
-   "m": "kecerdasan; pintar (perangkat)"
+   "m": "kecerdasan; pintar (perangkat)",
+   "ex": "现在的手机都是智能手机。 Xiànzài de shǒujī dōu shì zhìnéng shǒujī. — Ponsel sekarang semuanya ponsel pintar."
   },
   {
    "id": "3575",
    "h": "自动",
    "p": "zìdòng",
-   "m": "otomatis"
+   "m": "otomatis",
+   "ex": "门会自动打开。 Mén huì zìdòng dǎkāi. — Pintunya akan terbuka otomatis."
   }
  ]
 }

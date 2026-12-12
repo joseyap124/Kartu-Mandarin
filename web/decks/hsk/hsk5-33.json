@@ -2,289 +2,336 @@
  "id": "hsk5-33",
  "title": "HSK 5 · Bab 33: Kata Kerja & Tindakan (2/6)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2249",
    "h": "挡",
    "p": "dǎng",
-   "m": "menghalangi"
+   "m": "menghalangi",
+   "ex": "前面的人挡住了我。 Qiánmiàn de rén dǎngzhùle wǒ. — Orang di depan menghalangiku."
   },
   {
    "id": "2253",
    "h": "倒",
    "p": "dǎo",
-   "m": "jatuh, roboh; ganti (kendaraan)"
+   "m": "jatuh, roboh; ganti (kendaraan)",
+   "ex": "大风把树刮倒了。 Dà fēng bǎ shù guādǎo le. — Angin kencang merobohkan pohon."
   },
   {
    "id": "2255",
    "h": "导致",
    "p": "dǎozhì",
-   "m": "menyebabkan, mengakibatkan"
+   "m": "menyebabkan, mengakibatkan",
+   "ex": "粗心导致了这次失败。 Cūxīn dǎozhìle zhè cì shībài. — Kecerobohan menyebabkan kegagalan ini."
   },
   {
    "id": "2259",
    "h": "登",
    "p": "dēng",
-   "m": "naik, mendaki; memuat (berita)"
+   "m": "naik, mendaki; memuat (berita)",
+   "ex": "我们明天去登山。 Wǒmen míngtiān qù dēng shān. — Besok kami pergi mendaki gunung."
   },
   {
    "id": "2261",
    "h": "登记",
    "p": "dēngjì",
-   "m": "mendaftar, mencatat"
+   "m": "mendaftar, mencatat",
+   "ex": "住酒店要先登记。 Zhù jiǔdiàn yào xiān dēngjì. — Menginap di hotel harus mendaftar dulu."
   },
   {
    "id": "2263",
    "h": "等待",
    "p": "děngdài",
-   "m": "menunggu"
+   "m": "menunggu",
+   "ex": "我们在耐心地等待结果。 Wǒmen zài nàixīn de děngdài jiéguǒ. — Kami sedang menunggu hasilnya dengan sabar."
   },
   {
    "id": "2264",
    "h": "等候",
    "p": "děnghòu",
-   "m": "menunggu"
+   "m": "menunggu",
+   "ex": "请在门外等候。 Qǐng zài mén wài děnghòu. — Silakan menunggu di luar pintu."
   },
   {
    "id": "2269",
    "h": "递",
    "p": "dì",
-   "m": "menyerahkan, mengoper"
+   "m": "menyerahkan, mengoper",
+   "ex": "请把盐递给我。 Qǐng bǎ yán dì gěi wǒ. — Tolong oper garamnya padaku."
   },
   {
    "id": "2287",
    "h": "丢失",
    "p": "diūshī",
-   "m": "hilang, kehilangan"
+   "m": "hilang, kehilangan",
+   "ex": "我的钱包丢失了。 Wǒ de qiánbāo diūshī le. — Dompetku hilang."
   },
   {
    "id": "2291",
    "h": "动人",
    "p": "dòngrén",
-   "m": "mengharukan, menyentuh"
+   "m": "mengharukan, menyentuh",
+   "ex": "这个故事很动人。 Zhège gùshi hěn dòngrén. — Cerita ini sangat mengharukan."
   },
   {
    "id": "2292",
    "h": "动手",
    "p": "dòngshǒu",
-   "m": "mulai mengerjakan; main tangan"
+   "m": "mulai mengerjakan; main tangan",
+   "ex": "别光说，快动手吧！ Bié guāng shuō, kuài dòngshǒu ba! — Jangan cuma bicara, ayo mulai kerjakan!"
   },
   {
    "id": "2303",
    "h": "断",
    "p": "duàn",
-   "m": "putus, memutuskan"
+   "m": "putus, memutuskan",
+   "ex": "电话突然断了。 Diànhuà tūrán duàn le. — Teleponnya tiba-tiba terputus."
   },
   {
    "id": "2304",
    "h": "堆",
    "p": "duī",
-   "m": "menumpuk; tumpukan"
+   "m": "menumpuk; tumpukan",
+   "ex": "桌子上堆着很多书。 Zhuōzi shang duīzhe hěn duō shū. — Di atas meja menumpuk banyak buku."
   },
   {
    "id": "2312",
    "h": "躲",
    "p": "duǒ",
-   "m": "bersembunyi, menghindar"
+   "m": "bersembunyi, menghindar",
+   "ex": "小猫躲在床下面。 Xiǎo māo duǒ zài chuáng xiàmiàn. — Anak kucing bersembunyi di bawah ranjang."
   },
   {
    "id": "2319",
    "h": "发挥",
    "p": "fāhuī",
-   "m": "mengerahkan, menunjukkan (kemampuan)"
+   "m": "mengerahkan, menunjukkan (kemampuan)",
+   "ex": "他在比赛中发挥得很好。 Tā zài bǐsài zhōng fāhuī de hěn hǎo. — Dia tampil sangat baik dalam pertandingan."
   },
   {
    "id": "2321",
    "h": "发起",
    "p": "fāqǐ",
-   "m": "memprakarsai"
+   "m": "memprakarsai",
+   "ex": "这次活动是学生发起的。 Zhè cì huódòng shì xuésheng fāqǐ de. — Kegiatan ini diprakarsai oleh para siswa."
   },
   {
    "id": "2327",
    "h": "翻",
    "p": "fān",
-   "m": "membalik, menerjemahkan; memanjat (melewati)"
+   "m": "membalik, menerjemahkan; memanjat (melewati)",
+   "ex": "请翻到第十页。 Qǐng fāndào dì shí yè. — Silakan buka halaman sepuluh."
   },
   {
    "id": "2332",
    "h": "反复",
    "p": "fǎnfù",
-   "m": "berulang-ulang"
+   "m": "berulang-ulang",
+   "ex": "他反复读了好几遍。 Tā fǎnfù dúle hǎo jǐ biàn. — Dia membacanya berulang-ulang beberapa kali."
   },
   {
    "id": "2334",
    "h": "反应",
    "p": "fǎnyìng",
-   "m": "bereaksi; reaksi"
+   "m": "bereaksi; reaksi",
+   "ex": "他的反应很快。 Tā de fǎnyìng hěn kuài. — Reaksinya sangat cepat."
   },
   {
    "id": "2335",
    "h": "反映",
    "p": "fǎnyìng",
-   "m": "mencerminkan, melaporkan"
+   "m": "mencerminkan, melaporkan",
+   "ex": "这部电影反映了农村的生活。 Zhè bù diànyǐng fǎnyìngle nóngcūn de shēnghuó. — Film ini mencerminkan kehidupan desa."
   },
   {
    "id": "2340",
    "h": "防",
    "p": "fáng",
-   "m": "mencegah, menjaga dari"
+   "m": "mencegah, menjaga dari",
+   "ex": "多喝水可以防感冒。 Duō hē shuǐ kěyǐ fáng gǎnmào. — Banyak minum air bisa mencegah flu."
   },
   {
    "id": "2342",
    "h": "防止",
    "p": "fángzhǐ",
-   "m": "mencegah"
+   "m": "mencegah",
+   "ex": "要防止孩子玩火。 Yào fángzhǐ háizi wán huǒ. — Harus mencegah anak bermain api."
   },
   {
    "id": "2344",
    "h": "访问",
    "p": "fǎngwèn",
-   "m": "mengunjungi"
+   "m": "mengunjungi",
+   "ex": "总统访问了中国。 Zǒngtǒng fǎngwènle Zhōngguó. — Presiden mengunjungi Tiongkok."
   },
   {
    "id": "2348",
    "h": "分别",
    "p": "fēnbié",
-   "m": "berpisah; masing-masing; perbedaan"
+   "m": "berpisah; masing-masing; perbedaan",
+   "ex": "我们在机场分别了。 Wǒmen zài jīchǎng fēnbié le. — Kami berpisah di bandara."
   },
   {
    "id": "2349",
    "h": "分布",
    "p": "fēnbù",
-   "m": "tersebar"
+   "m": "tersebar",
+   "ex": "中国的人口分布不平均。 Zhōngguó de rénkǒu fēnbù bù píngjūn. — Persebaran penduduk Tiongkok tidak merata."
   },
   {
    "id": "2351",
    "h": "分类",
    "p": "fēnlèi",
-   "m": "mengelompokkan, memilah"
+   "m": "mengelompokkan, memilah",
+   "ex": "垃圾要分类。 Lājī yào fēnlèi. — Sampah harus dipilah."
   },
   {
    "id": "2352",
    "h": "分离",
    "p": "fēnlí",
-   "m": "berpisah, memisahkan"
+   "m": "berpisah, memisahkan",
+   "ex": "他和家人分离了十年。 Tā hé jiārén fēnlíle shí nián. — Dia terpisah dari keluarganya selama sepuluh tahun."
   },
   {
    "id": "2353",
    "h": "分配",
    "p": "fēnpèi",
-   "m": "membagikan, mengalokasikan"
+   "m": "membagikan, mengalokasikan",
+   "ex": "老师给每个人分配了任务。 Lǎoshī gěi měi ge rén fēnpèile rènwu. — Guru membagikan tugas kepada setiap orang."
   },
   {
    "id": "2356",
    "h": "分享",
    "p": "fēnxiǎng",
-   "m": "berbagi"
+   "m": "berbagi",
+   "ex": "谢谢你和我们分享你的经验。 Xièxie nǐ hé wǒmen fēnxiǎng nǐ de jīngyàn. — Terima kasih sudah berbagi pengalamanmu dengan kami."
   },
   {
    "id": "2366",
    "h": "扶",
    "p": "fú",
-   "m": "memapah, menopang"
+   "m": "memapah, menopang",
+   "ex": "他扶着奶奶过马路。 Tā fúzhe nǎinai guò mǎlù. — Dia memapah nenek menyeberang jalan."
   },
   {
    "id": "2371",
    "h": "付出",
    "p": "fùchū",
-   "m": "mencurahkan, mengorbankan"
+   "m": "mencurahkan, mengorbankan",
+   "ex": "父母为我们付出了很多。 Fùmǔ wèi wǒmen fùchūle hěn duō. — Orang tua sudah banyak berkorban untuk kita."
   },
   {
    "id": "2372",
    "h": "负担",
    "p": "fùdān",
-   "m": "menanggung; beban"
+   "m": "menanggung; beban",
+   "ex": "房租是我最大的负担。 Fángzū shì wǒ zuì dà de fùdān. — Sewa rumah adalah beban terbesarku."
   },
   {
    "id": "2377",
    "h": "改进",
    "p": "gǎijìn",
-   "m": "menyempurnakan, memperbaiki"
+   "m": "menyempurnakan, memperbaiki",
+   "ex": "我们的工作还需要改进。 Wǒmen de gōngzuò hái xūyào gǎijìn. — Pekerjaan kita masih perlu disempurnakan."
   },
   {
    "id": "2378",
    "h": "改善",
    "p": "gǎishàn",
-   "m": "memperbaiki, meningkatkan"
+   "m": "memperbaiki, meningkatkan",
+   "ex": "人们的生活条件改善了。 Rénmen de shēnghuó tiáojiàn gǎishàn le. — Kondisi hidup masyarakat sudah membaik."
   },
   {
    "id": "2380",
    "h": "改正",
    "p": "gǎizhèng",
-   "m": "membetulkan, mengoreksi"
+   "m": "membetulkan, mengoreksi",
+   "ex": "请改正作业里的错误。 Qǐng gǎizhèng zuòyè li de cuòwù. — Silakan betulkan kesalahan di PR."
   },
   {
    "id": "2392",
    "h": "搞",
    "p": "gǎo",
-   "m": "melakukan, mengerjakan"
+   "m": "melakukan, mengerjakan",
+   "ex": "你在搞什么？ Nǐ zài gǎo shénme? — Kamu sedang melakukan apa?"
   },
   {
    "id": "2396",
    "h": "隔",
    "p": "gé",
-   "m": "terpisah, berselang"
+   "m": "terpisah, berselang",
+   "ex": "我们两家只隔一条街。 Wǒmen liǎng jiā zhǐ gé yì tiáo jiē. — Rumah kami hanya terpisah satu jalan."
   },
   {
    "id": "2405",
    "h": "更换",
    "p": "gēnghuàn",
-   "m": "mengganti"
+   "m": "mengganti",
+   "ex": "我想更换一个房间。 Wǒ xiǎng gēnghuàn yí ge fángjiān. — Aku ingin mengganti kamar."
   },
   {
    "id": "2418",
    "h": "贡献",
    "p": "gòngxiàn",
-   "m": "menyumbangkan; kontribusi"
+   "m": "menyumbangkan; kontribusi",
+   "ex": "他为国家做出了很大贡献。 Tā wèi guójiā zuòchūle hěn dà gòngxiàn. — Dia memberikan kontribusi besar bagi negara."
   },
   {
    "id": "2419",
    "h": "共享",
    "p": "gòngxiǎng",
-   "m": "berbagi, berbagi pakai"
+   "m": "berbagi, berbagi pakai",
+   "ex": "现在很多人用共享单车。 Xiànzài hěn duō rén yòng gòngxiǎng dānchē. — Sekarang banyak orang memakai sepeda sewa bersama."
   },
   {
    "id": "2421",
    "h": "构成",
    "p": "gòuchéng",
-   "m": "membentuk; susunan"
+   "m": "membentuk; susunan",
+   "ex": "水是由氢和氧构成的。 Shuǐ shì yóu qīng hé yǎng gòuchéng de. — Air terbentuk dari hidrogen dan oksigen."
   },
   {
    "id": "2426",
    "h": "鼓掌",
    "p": "gǔzhǎng",
-   "m": "bertepuk tangan"
+   "m": "bertepuk tangan",
+   "ex": "表演结束后，观众热烈鼓掌。 Biǎoyǎn jiéshù hòu, guānzhòng rèliè gǔzhǎng. — Setelah pertunjukan selesai, penonton bertepuk tangan meriah."
   },
   {
    "id": "2427",
    "h": "固定",
    "p": "gùdìng",
-   "m": "tetap; menetapkan"
+   "m": "tetap; menetapkan",
+   "ex": "他没有固定的工作。 Tā méiyǒu gùdìng de gōngzuò. — Dia tidak punya pekerjaan tetap."
   },
   {
    "id": "2431",
    "h": "关闭",
    "p": "guānbì",
-   "m": "menutup"
+   "m": "menutup",
+   "ex": "商店晚上十点关闭。 Shāngdiàn wǎnshang shí diǎn guānbì. — Toko tutup jam sepuluh malam."
   },
   {
    "id": "2448",
    "h": "滚",
    "p": "gǔn",
-   "m": "menggelinding; pergi sana (kasar)"
+   "m": "menggelinding; pergi sana (kasar)",
+   "ex": "球滚到桌子下面去了。 Qiú gǔndào zhuōzi xiàmiàn qù le. — Bolanya menggelinding ke bawah meja."
   },
   {
    "id": "2457",
    "h": "过期",
    "p": "guòqī",
-   "m": "kedaluwarsa"
+   "m": "kedaluwarsa",
+   "ex": "这瓶牛奶已经过期了。 Zhè píng niúnǎi yǐjīng guòqī le. — Susu sebotol ini sudah kedaluwarsa."
   },
   {
    "id": "2463",
    "h": "含",
    "p": "hán",
-   "m": "mengandung; mengulum"
+   "m": "mengandung; mengulum",
+   "ex": "这种水果含很多维生素。 Zhè zhǒng shuǐguǒ hán hěn duō wéishēngsù. — Buah ini mengandung banyak vitamin."
   }
  ]
 }

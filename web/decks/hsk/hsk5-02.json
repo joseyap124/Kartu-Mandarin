@@ -2,181 +2,210 @@
  "id": "hsk5-02",
  "title": "HSK 5 · Bab 2: Orang & Keluarga (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2023",
    "h": "宝贝",
    "p": "bǎobèi",
-   "m": "harta berharga; sayang (sebutan untuk anak)"
+   "m": "harta berharga; sayang (sebutan untuk anak)",
+   "ex": "宝贝，快来吃饭！ Bǎobèi, kuài lái chī fàn! — Sayang, ayo cepat makan!"
   },
   {
    "id": "2143",
    "h": "成年",
    "p": "chéngnián",
-   "m": "menjadi dewasa"
+   "m": "menjadi dewasa",
+   "ex": "他已经成年了。 Tā yǐjīng chéngnián le. — Dia sudah dewasa."
   },
   {
    "id": "2145",
    "h": "成人",
    "p": "chéngrén",
-   "m": "menjadi dewasa; orang dewasa"
+   "m": "menjadi dewasa; orang dewasa",
+   "ex": "这部电影只适合成人看。 Zhè bù diànyǐng zhǐ shìhé chéngrén kàn. — Film ini hanya cocok ditonton orang dewasa."
   },
   {
    "id": "2151",
    "h": "成员",
    "p": "chéngyuán",
-   "m": "anggota"
+   "m": "anggota",
+   "ex": "他是我们乐队的成员。 Tā shì wǒmen yuèduì de chéngyuán. — Dia anggota band kami."
   },
   {
    "id": "2152",
    "h": "成长",
    "p": "chéngzhǎng",
-   "m": "tumbuh, berkembang"
+   "m": "tumbuh, berkembang",
+   "ex": "父母希望孩子健康成长。 Fùmǔ xīwàng háizi jiànkāng chéngzhǎng. — Orang tua berharap anak tumbuh sehat."
   },
   {
    "id": "2222",
    "h": "大妈",
    "p": "dàmā",
-   "m": "ibu-ibu, bibi (sapaan)"
+   "m": "ibu-ibu, bibi (sapaan)",
+   "ex": "公园里有很多大妈在跳舞。 Gōngyuán li yǒu hěn duō dàmā zài tiàowǔ. — Di taman banyak ibu-ibu sedang menari."
   },
   {
    "id": "2230",
    "h": "大爷",
    "p": "dàye",
-   "m": "bapak tua, paman (sapaan)"
+   "m": "bapak tua, paman (sapaan)",
+   "ex": "大爷，您要去哪儿？ Dàye, nín yào qù nǎr? — Pak, Bapak mau ke mana?"
   },
   {
    "id": "2268",
    "h": "敌人",
    "p": "dírén",
-   "m": "musuh"
+   "m": "musuh",
+   "ex": "他们以前是敌人，现在是朋友。 Tāmen yǐqián shì dírén, xiànzài shì péngyou. — Dulu mereka musuh, sekarang teman."
   },
   {
    "id": "2309",
    "h": "对象",
    "p": "duìxiàng",
-   "m": "objek, sasaran; pacar"
+   "m": "objek, sasaran; pacar",
+   "ex": "她有对象了吗？ Tā yǒu duìxiàng le ma? — Apakah dia sudah punya pacar?"
   },
   {
    "id": "2313",
    "h": "儿女",
    "p": "érnǚ",
-   "m": "anak-anak (putra dan putri)"
+   "m": "anak-anak (putra dan putri)",
+   "ex": "老人的儿女都在外地工作。 Lǎorén de érnǚ dōu zài wàidì gōngzuò. — Anak-anak orang tua itu semuanya bekerja di luar kota."
   },
   {
    "id": "2354",
    "h": "分手",
    "p": "fēnshǒu",
-   "m": "putus (hubungan)"
+   "m": "putus (hubungan)",
+   "ex": "他们上个月分手了。 Tāmen shàng ge yuè fēnshǒu le. — Mereka putus bulan lalu."
   },
   {
    "id": "2365",
    "h": "夫妇",
    "p": "fūfù",
-   "m": "pasangan suami istri"
+   "m": "pasangan suami istri",
+   "ex": "那对夫妇结婚三十年了。 Nà duì fūfù jiéhūn sānshí nián le. — Pasangan suami istri itu sudah menikah tiga puluh tahun."
   },
   {
    "id": "2373",
    "h": "妇女",
    "p": "fùnǚ",
-   "m": "kaum wanita"
+   "m": "kaum wanita",
+   "ex": "三月八日是国际妇女节。 Sān yuè bā rì shì Guójì Fùnǚ Jié. — Tanggal delapan Maret adalah Hari Perempuan Internasional."
   },
   {
    "id": "2393",
    "h": "告别",
    "p": "gàobié",
-   "m": "berpamitan"
+   "m": "berpamitan",
+   "ex": "毕业了，我们要告别学校了。 Bìyè le, wǒmen yào gàobié xuéxiào le. — Sudah lulus, kita harus berpamitan dengan sekolah."
   },
   {
    "id": "2400",
    "h": "个人",
    "p": "gèrén",
-   "m": "pribadi, individu"
+   "m": "pribadi, individu",
+   "ex": "这是我的个人意见。 Zhè shì wǒ de gèrén yìjiàn. — Ini pendapat pribadiku."
   },
   {
    "id": "2515",
    "h": "伙伴",
    "p": "huǒbàn",
-   "m": "rekan, teman"
+   "m": "rekan, teman",
+   "ex": "他是我最好的伙伴。 Tā shì wǒ zuì hǎo de huǒbàn. — Dia adalah rekan terbaikku."
   },
   {
    "id": "2534",
    "h": "集体",
    "p": "jítǐ",
-   "m": "kolektif, kelompok"
+   "m": "kolektif, kelompok",
+   "ex": "我们班是一个团结的集体。 Wǒmen bān shì yí ge tuánjié de jítǐ. — Kelas kami adalah kelompok yang kompak."
   },
   {
    "id": "2551",
    "h": "嘉宾",
    "p": "jiābīn",
-   "m": "tamu kehormatan, bintang tamu"
+   "m": "tamu kehormatan, bintang tamu",
+   "ex": "今天的节目请来了两位嘉宾。 Jīntiān de jiémù qǐngláile liǎng wèi jiābīn. — Acara hari ini mengundang dua bintang tamu."
   },
   {
    "id": "2589",
    "h": "交往",
    "p": "jiāowǎng",
-   "m": "bergaul"
+   "m": "bergaul",
+   "ex": "他不太喜欢和别人交往。 Tā bú tài xǐhuan hé biérén jiāowǎng. — Dia tidak terlalu suka bergaul dengan orang lain."
   },
   {
    "id": "2658",
    "h": "看望",
    "p": "kànwàng",
-   "m": "menjenguk"
+   "m": "menjenguk",
+   "ex": "周末我去医院看望爷爷。 Zhōumò wǒ qù yīyuàn kànwàng yéye. — Akhir pekan aku menjenguk kakek di rumah sakit."
   },
   {
    "id": "2686",
    "h": "老公",
    "p": "lǎogōng",
-   "m": "suami (lisan)"
+   "m": "suami (lisan)",
+   "ex": "我老公做饭很好吃。 Wǒ lǎogōng zuò fàn hěn hǎochī. — Masakan suamiku sangat enak."
   },
   {
    "id": "2687",
    "h": "姥姥",
    "p": "lǎolao",
-   "m": "nenek (dari pihak ibu)"
+   "m": "nenek (dari pihak ibu)",
+   "ex": "姥姥住在乡下。 Lǎolao zhù zài xiāngxia. — Nenek tinggal di desa."
   },
   {
    "id": "2688",
    "h": "老婆",
    "p": "lǎopo",
-   "m": "istri (lisan)"
+   "m": "istri (lisan)",
+   "ex": "他很怕老婆。 Tā hěn pà lǎopo. — Dia sangat takut pada istrinya."
   },
   {
    "id": "2689",
    "h": "姥爷",
    "p": "lǎoye",
-   "m": "kakek (dari pihak ibu)"
+   "m": "kakek (dari pihak ibu)",
+   "ex": "姥爷每天早上去公园散步。 Lǎoye měi tiān zǎoshang qù gōngyuán sànbù. — Kakek berjalan-jalan di taman setiap pagi."
   },
   {
    "id": "2698",
    "h": "离婚",
    "p": "líhūn",
-   "m": "bercerai"
+   "m": "bercerai",
+   "ex": "他们结婚两年就离婚了。 Tāmen jiéhūn liǎng nián jiù líhūn le. — Mereka bercerai setelah dua tahun menikah."
   },
   {
    "id": "2716",
    "h": "恋爱",
    "p": "liàn’ài",
-   "m": "berpacaran; percintaan"
+   "m": "berpacaran; percintaan",
+   "ex": "他们恋爱三年了。 Tāmen liàn’ài sān nián le. — Mereka sudah berpacaran tiga tahun."
   },
   {
    "id": "2741",
    "h": "路人",
    "p": "lùrén",
-   "m": "orang yang lewat"
+   "m": "orang yang lewat",
+   "ex": "一个路人帮我指了路。 Yí ge lùrén bāng wǒ zhǐle lù. — Seorang yang lewat menunjukkan jalan padaku."
   },
   {
    "id": "2792",
    "h": "男子",
    "p": "nánzǐ",
-   "m": "laki-laki, pria"
+   "m": "laki-laki, pria",
+   "ex": "他获得了男子一百米冠军。 Tā huòdéle nánzǐ yìbǎi mǐ guànjūn. — Dia menjadi juara lari seratus meter putra."
   },
   {
    "id": "2806",
    "h": "女子",
    "p": "nǚzǐ",
-   "m": "perempuan, wanita"
+   "m": "perempuan, wanita",
+   "ex": "她获得了女子跳高冠军。 Tā huòdéle nǚzǐ tiàogāo guànjūn. — Dia menjadi juara lompat tinggi putri."
   }
  ]
 }

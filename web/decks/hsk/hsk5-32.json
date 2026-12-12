@@ -2,289 +2,336 @@
  "id": "hsk5-32",
  "title": "HSK 5 · Bab 32: Kata Kerja & Tindakan (1/6)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2016",
    "h": "包含",
    "p": "bāohán",
-   "m": "mengandung, mencakup"
+   "m": "mengandung, mencakup",
+   "ex": "这个价格包含早餐。 Zhège jiàgé bāohán zǎocān. — Harga ini sudah termasuk sarapan."
   },
   {
    "id": "2017",
    "h": "包括",
    "p": "bāokuò",
-   "m": "termasuk, mencakup"
+   "m": "termasuk, mencakup",
+   "ex": "我们班包括我一共二十个人。 Wǒmen bān bāokuò wǒ yígòng èrshí ge rén. — Kelas kami termasuk aku totalnya dua puluh orang."
   },
   {
    "id": "2021",
    "h": "保",
    "p": "bǎo",
-   "m": "menjaga, menjamin"
+   "m": "menjaga, menjamin",
+   "ex": "多吃水果可以保护身体，保你健康。 Duō chī shuǐguǒ kěyǐ bǎohù shēntǐ, bǎo nǐ jiànkāng. — Banyak makan buah bisa melindungi tubuh dan menjagamu tetap sehat."
   },
   {
    "id": "2024",
    "h": "保持",
    "p": "bǎochí",
-   "m": "menjaga, mempertahankan"
+   "m": "menjaga, mempertahankan",
+   "ex": "我们要保持联系。 Wǒmen yào bǎochí liánxì. — Kita harus tetap berhubungan."
   },
   {
    "id": "2025",
    "h": "保存",
    "p": "bǎocún",
-   "m": "menyimpan"
+   "m": "menyimpan",
+   "ex": "请保存好你的车票。 Qǐng bǎocún hǎo nǐ de chēpiào. — Simpan baik-baik tiketmu."
   },
   {
    "id": "2027",
    "h": "保留",
    "p": "bǎoliú",
-   "m": "menyimpan, mempertahankan"
+   "m": "menyimpan, mempertahankan",
+   "ex": "我还保留着小时候的照片。 Wǒ hái bǎoliúzhe xiǎoshíhou de zhàopiàn. — Aku masih menyimpan foto masa kecilku."
   },
   {
    "id": "2051",
    "h": "避免",
    "p": "bìmiǎn",
-   "m": "menghindari"
+   "m": "menghindari",
+   "ex": "我们要避免犯同样的错误。 Wǒmen yào bìmiǎn fàn tóngyàng de cuòwù. — Kita harus menghindari kesalahan yang sama."
   },
   {
    "id": "2054",
    "h": "必需",
    "p": "bìxū",
-   "m": "sangat diperlukan"
+   "m": "sangat diperlukan",
+   "ex": "水是生活的必需品。 Shuǐ shì shēnghuó de bìxūpǐn. — Air adalah kebutuhan pokok hidup."
   },
   {
    "id": "2057",
    "h": "变动",
    "p": "biàndòng",
-   "m": "berubah, perubahan"
+   "m": "berubah, perubahan",
+   "ex": "时间有变动，请大家注意。 Shíjiān yǒu biàndòng, qǐng dàjiā zhùyì. — Ada perubahan waktu, harap semua memperhatikan."
   },
   {
    "id": "2061",
    "h": "标志",
    "p": "biāozhì",
-   "m": "tanda, simbol; menandai"
+   "m": "tanda, simbol; menandai",
+   "ex": "长城是中国的标志之一。 Chángchéng shì Zhōngguó de biāozhì zhī yī. — Tembok Besar adalah salah satu simbol Tiongkok."
   },
   {
    "id": "2066",
    "h": "别",
    "p": "bié",
-   "m": "menyematkan, menjepit"
+   "m": "menyematkan, menjepit",
+   "ex": "她胸前别着一朵花。 Tā xiōng qián biézhe yì duǒ huā. — Di dadanya tersemat setangkai bunga."
   },
   {
    "id": "2076",
    "h": "补充",
    "p": "bǔchōng",
-   "m": "menambahkan, melengkapi"
+   "m": "menambahkan, melengkapi",
+   "ex": "我想补充一点。 Wǒ xiǎng bǔchōng yì diǎn. — Aku ingin menambahkan satu hal."
   },
   {
    "id": "2078",
    "h": "不符",
    "p": "bùfú",
-   "m": "tidak sesuai"
+   "m": "tidak sesuai",
+   "ex": "你说的跟事实不符。 Nǐ shuō de gēn shìshí bùfú. — Ucapanmu tidak sesuai dengan kenyataan."
   },
   {
    "id": "2082",
    "h": "不足",
    "p": "bùzú",
-   "m": "kurang; kekurangan"
+   "m": "kurang; kekurangan",
+   "ex": "他的经验还不足。 Tā de jīngyàn hái bùzú. — Pengalamannya masih kurang."
   },
   {
    "id": "2086",
    "h": "采取",
    "p": "cǎiqǔ",
-   "m": "mengambil (tindakan)"
+   "m": "mengambil (tindakan)",
+   "ex": "我们必须马上采取行动。 Wǒmen bìxū mǎshàng cǎiqǔ xíngdòng. — Kita harus segera mengambil tindakan."
   },
   {
    "id": "2088",
    "h": "采用",
    "p": "cǎiyòng",
-   "m": "memakai, menerapkan"
+   "m": "memakai, menerapkan",
+   "ex": "这家工厂采用了新技术。 Zhè jiā gōngchǎng cǎiyòngle xīn jìshù. — Pabrik ini menerapkan teknologi baru."
   },
   {
    "id": "2091",
    "h": "参与",
    "p": "cānyù",
-   "m": "berpartisipasi"
+   "m": "berpartisipasi",
+   "ex": "欢迎大家积极参与。 Huānyíng dàjiā jījí cānyù. — Semua dipersilakan untuk aktif berpartisipasi."
   },
   {
    "id": "2092",
    "h": "藏",
    "p": "cáng",
-   "m": "menyembunyikan, bersembunyi"
+   "m": "menyembunyikan, bersembunyi",
+   "ex": "孩子藏在床底下。 Háizi cáng zài chuáng dǐxia. — Anak itu bersembunyi di bawah ranjang."
   },
   {
    "id": "2099",
    "h": "插",
    "p": "chā",
-   "m": "menyisipkan, menancapkan"
+   "m": "menyisipkan, menancapkan",
+   "ex": "请把花插在瓶子里。 Qǐng bǎ huā chā zài píngzi li. — Tolong tancapkan bunganya di vas."
   },
   {
    "id": "2103",
    "h": "拆",
    "p": "chāi",
-   "m": "membongkar"
+   "m": "membongkar",
+   "ex": "这栋旧楼要拆了。 Zhè dòng jiù lóu yào chāi le. — Gedung tua ini akan dibongkar."
   },
   {
    "id": "2104",
    "h": "产",
    "p": "chǎn",
-   "m": "menghasilkan, memproduksi"
+   "m": "menghasilkan, memproduksi",
+   "ex": "这个地方盛产水果。 Zhège dìfang shèngchǎn shuǐguǒ. — Daerah ini banyak menghasilkan buah."
   },
   {
    "id": "2113",
    "h": "尝试",
    "p": "chángshì",
-   "m": "mencoba"
+   "m": "mencoba",
+   "ex": "你可以尝试用汉语写日记。 Nǐ kěyǐ chángshì yòng Hànyǔ xiě rìjì. — Kamu bisa mencoba menulis buku harian dalam bahasa Mandarin."
   },
   {
    "id": "2131",
    "h": "沉默",
    "p": "chénmò",
-   "m": "diam, membisu"
+   "m": "diam, membisu",
+   "ex": "听到这个问题，他沉默了。 Tīngdào zhège wèntí, tā chénmò le. — Mendengar pertanyaan itu, dia terdiam."
   },
   {
    "id": "2137",
    "h": "承担",
    "p": "chéngdān",
-   "m": "menanggung"
+   "m": "menanggung",
+   "ex": "我愿意承担这个责任。 Wǒ yuànyì chéngdān zhège zérèn. — Aku bersedia menanggung tanggung jawab ini."
   },
   {
    "id": "2141",
    "h": "成就",
    "p": "chéngjiù",
-   "m": "prestasi; mencapai"
+   "m": "prestasi; mencapai",
+   "ex": "他在科学上取得了很大的成就。 Tā zài kēxué shang qǔdéle hěn dà de chéngjiù. — Dia meraih prestasi besar di bidang ilmu pengetahuan."
   },
   {
    "id": "2147",
    "h": "承受",
    "p": "chéngshòu",
-   "m": "menanggung, menahan"
+   "m": "menanggung, menahan",
+   "ex": "他承受了很大的压力。 Tā chéngshòule hěn dà de yālì. — Dia menanggung tekanan yang besar."
   },
   {
    "id": "2155",
    "h": "持续",
    "p": "chíxù",
-   "m": "berlanjut, terus-menerus"
+   "m": "berlanjut, terus-menerus",
+   "ex": "高温天气还将持续一周。 Gāowēn tiānqì hái jiāng chíxù yì zhōu. — Cuaca panas masih akan berlanjut seminggu."
   },
   {
    "id": "2158",
    "h": "冲",
    "p": "chōng",
-   "m": "menerjang, menyiram (air)"
+   "m": "menerjang, menyiram (air)",
+   "ex": "他冲进了房间。 Tā chōng jìnle fángjiān. — Dia menerjang masuk ke kamar."
   },
   {
    "id": "2161",
    "h": "充满",
    "p": "chōngmǎn",
-   "m": "penuh dengan"
+   "m": "penuh dengan",
+   "ex": "他的心里充满了希望。 Tā de xīnli chōngmǎnle xīwàng. — Hatinya penuh harapan."
   },
   {
    "id": "2164",
    "h": "重复",
    "p": "chóngfù",
-   "m": "mengulang"
+   "m": "mengulang",
+   "ex": "请重复一遍你的问题。 Qǐng chóngfù yí biàn nǐ de wèntí. — Tolong ulangi pertanyaanmu sekali lagi."
   },
   {
    "id": "2167",
    "h": "抽",
    "p": "chōu",
-   "m": "mengambil (undian); menghisap (rokok)"
+   "m": "mengambil (undian); menghisap (rokok)",
+   "ex": "他抽到了一等奖。 Tā chōudàole yī děng jiǎng. — Dia mendapat hadiah utama dari undian."
   },
   {
    "id": "2176",
    "h": "出席",
    "p": "chūxí",
-   "m": "menghadiri"
+   "m": "menghadiri",
+   "ex": "很多名人出席了晚会。 Hěn duō míngrén chūxíle wǎnhuì. — Banyak orang terkenal menghadiri acara malam itu."
   },
   {
    "id": "2177",
    "h": "出自",
    "p": "chūzì",
-   "m": "berasal dari"
+   "m": "berasal dari",
+   "ex": "这句话出自一本古书。 Zhè jù huà chūzì yì běn gǔ shū. — Kalimat ini berasal dari sebuah buku kuno."
   },
   {
    "id": "2179",
    "h": "处",
    "p": "chǔ",
-   "m": "bergaul; berada (dalam situasi)"
+   "m": "bergaul; berada (dalam situasi)",
+   "ex": "他很好相处。 Tā hěn hǎo xiāngchǔ. — Dia mudah bergaul."
   },
   {
    "id": "2180",
    "h": "处理",
    "p": "chǔlǐ",
-   "m": "menangani, memproses"
+   "m": "menangani, memproses",
+   "ex": "这件事我来处理。 Zhè jiàn shì wǒ lái chǔlǐ. — Urusan ini biar aku yang menangani."
   },
   {
    "id": "2183",
    "h": "传",
    "p": "chuán",
-   "m": "menyampaikan, menularkan, mengoper"
+   "m": "menyampaikan, menularkan, mengoper",
+   "ex": "这个消息很快就传开了。 Zhège xiāoxi hěn kuài jiù chuán kāi le. — Kabar ini cepat sekali menyebar."
   },
   {
    "id": "2192",
    "h": "创造",
    "p": "chuàngzào",
-   "m": "menciptakan"
+   "m": "menciptakan",
+   "ex": "劳动创造了财富。 Láodòng chuàngzàole cáifù. — Kerja keras menciptakan kekayaan."
   },
   {
    "id": "2199",
    "h": "刺激",
    "p": "cìjī",
-   "m": "merangsang; rangsangan"
+   "m": "merangsang; rangsangan",
+   "ex": "辣的食物会刺激胃。 Là de shíwù huì cìjī wèi. — Makanan pedas bisa merangsang lambung."
   },
   {
    "id": "2204",
    "h": "促进",
    "p": "cùjìn",
-   "m": "mendorong, memajukan"
+   "m": "mendorong, memajukan",
+   "ex": "旅游业促进了经济发展。 Lǚyóuyè cùjìnle jīngjì fāzhǎn. — Industri pariwisata mendorong perkembangan ekonomi."
   },
   {
    "id": "2205",
    "h": "促使",
    "p": "cùshǐ",
-   "m": "mendorong, menyebabkan"
+   "m": "mendorong, menyebabkan",
+   "ex": "这件事促使他改变了主意。 Zhè jiàn shì cùshǐ tā gǎibiànle zhǔyi. — Kejadian ini mendorongnya mengubah pikiran."
   },
   {
    "id": "2207",
    "h": "催",
    "p": "cuī",
-   "m": "mendesak, menyuruh cepat"
+   "m": "mendesak, menyuruh cepat",
+   "ex": "妈妈催我快点儿起床。 Māma cuī wǒ kuài diǎnr qǐchuáng. — Ibu mendesakku cepat bangun."
   },
   {
    "id": "2208",
    "h": "存放",
    "p": "cúnfàng",
-   "m": "menyimpan, menitipkan"
+   "m": "menyimpan, menitipkan",
+   "ex": "行李可以存放在前台。 Xíngli kěyǐ cúnfàng zài qiántái. — Bagasi bisa dititipkan di resepsionis."
   },
   {
    "id": "2210",
    "h": "存在",
    "p": "cúnzài",
-   "m": "ada, eksis"
+   "m": "ada, eksis",
+   "ex": "这个问题一直存在。 Zhège wèntí yìzhí cúnzài. — Masalah ini selalu ada."
   },
   {
    "id": "2212",
    "h": "达成",
    "p": "dáchéng",
-   "m": "mencapai (kesepakatan)"
+   "m": "mencapai (kesepakatan)",
+   "ex": "双方终于达成了协议。 Shuāngfāng zhōngyú dáchéngle xiéyì. — Kedua pihak akhirnya mencapai kesepakatan."
   },
   {
    "id": "2235",
    "h": "带动",
    "p": "dàidòng",
-   "m": "menggerakkan, mendorong"
+   "m": "menggerakkan, mendorong",
+   "ex": "旅游带动了当地的经济。 Lǚyóu dàidòngle dāngdì de jīngjì. — Pariwisata menggerakkan ekonomi setempat."
   },
   {
    "id": "2236",
    "h": "代替",
    "p": "dàitì",
-   "m": "menggantikan"
+   "m": "menggantikan",
+   "ex": "电脑不能完全代替老师。 Diànnǎo bù néng wánquán dàitì lǎoshī. — Komputer tidak bisa sepenuhnya menggantikan guru."
   },
   {
    "id": "2247",
    "h": "当前",
    "p": "dāngqián",
-   "m": "saat ini; menghadapi"
+   "m": "saat ini; menghadapi",
+   "ex": "当前最重要的是学好中文。 Dāngqián zuì zhòngyào de shì xuéhǎo Zhōngwén. — Saat ini yang terpenting adalah belajar bahasa Mandarin dengan baik."
   }
  ]
 }

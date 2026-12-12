@@ -2,169 +2,196 @@
  "id": "hsk5-25",
  "title": "HSK 5 · Bab 25: Hobi, Olahraga & Seni (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2977",
    "h": "摄影",
    "p": "shèyǐng",
-   "m": "fotografi, memotret"
+   "m": "fotografi, memotret",
+   "ex": "他的爱好是摄影。 Tā de àihào shì shèyǐng. — Hobinya adalah fotografi."
   },
   {
    "id": "2987",
    "h": "神话",
    "p": "shénhuà",
-   "m": "mitos"
+   "m": "mitos",
+   "ex": "我小时候喜欢听神话故事。 Wǒ xiǎoshíhou xǐhuan tīng shénhuà gùshi. — Waktu kecil aku suka mendengar cerita mitos."
   },
   {
    "id": "2996",
    "h": "生肖",
    "p": "shēngxiào",
-   "m": "shio"
+   "m": "shio",
+   "ex": "你的生肖是什么？ Nǐ de shēngxiào shì shénme? — Apa shiomu?"
   },
   {
    "id": "3001",
    "h": "胜",
    "p": "shèng",
-   "m": "menang, mengalahkan"
+   "m": "menang, mengalahkan",
+   "ex": "我们队以三比一胜了。 Wǒmen duì yǐ sān bǐ yī shèng le. — Tim kami menang tiga lawan satu."
   },
   {
    "id": "3002",
    "h": "胜利",
    "p": "shènglì",
-   "m": "menang; kemenangan"
+   "m": "menang; kemenangan",
+   "ex": "我们终于取得了胜利。 Wǒmen zhōngyú qǔdéle shènglì. — Kami akhirnya meraih kemenangan."
   },
   {
    "id": "3049",
    "h": "手工",
    "p": "shǒugōng",
-   "m": "kerajinan tangan, buatan tangan"
+   "m": "kerajinan tangan, buatan tangan",
+   "ex": "这个包是手工做的。 Zhège bāo shì shǒugōng zuò de. — Tas ini buatan tangan."
   },
   {
    "id": "3056",
    "h": "书法",
    "p": "shūfǎ",
-   "m": "kaligrafi"
+   "m": "kaligrafi",
+   "ex": "我在学习中国书法。 Wǒ zài xuéxí Zhōngguó shūfǎ. — Aku sedang belajar kaligrafi Tiongkok."
   },
   {
    "id": "3134",
    "h": "跳高",
    "p": "tiàogāo",
-   "m": "lompat tinggi"
+   "m": "lompat tinggi",
+   "ex": "他跳高跳得很好。 Tā tiàogāo tiào de hěn hǎo. — Dia sangat pandai lompat tinggi."
   },
   {
    "id": "3135",
    "h": "跳远",
    "p": "tiàoyuǎn",
-   "m": "lompat jauh"
+   "m": "lompat jauh",
+   "ex": "她获得了跳远比赛的第一名。 Tā huòdéle tiàoyuǎn bǐsài de dì yī míng. — Dia meraih juara pertama lomba lompat jauh."
   },
   {
    "id": "3151",
    "h": "图画",
    "p": "túhuà",
-   "m": "gambar, lukisan"
+   "m": "gambar, lukisan",
+   "ex": "孩子们在墙上画了很多图画。 Háizimen zài qiáng shang huàle hěn duō túhuà. — Anak-anak menggambar banyak gambar di dinding."
   },
   {
    "id": "3211",
    "h": "舞蹈",
    "p": "wǔdǎo",
-   "m": "tarian"
+   "m": "tarian",
+   "ex": "她从小学习舞蹈。 Tā cóngxiǎo xuéxí wǔdǎo. — Dia belajar menari sejak kecil."
   },
   {
    "id": "3212",
    "h": "武术",
    "p": "wǔshù",
-   "m": "seni bela diri"
+   "m": "seni bela diri",
+   "ex": "他每天早上练武术。 Tā měi tiān zǎoshang liàn wǔshù. — Dia berlatih bela diri setiap pagi."
   },
   {
    "id": "3213",
    "h": "舞台",
    "p": "wǔtái",
-   "m": "panggung"
+   "m": "panggung",
+   "ex": "演员们走上了舞台。 Yǎnyuánmen zǒushangle wǔtái. — Para aktor naik ke panggung."
   },
   {
    "id": "3225",
    "h": "戏",
    "p": "xì",
-   "m": "drama, pertunjukan"
+   "m": "drama, pertunjukan",
+   "ex": "爷爷喜欢听戏。 Yéye xǐhuan tīng xì. — Kakek suka menonton opera."
   },
   {
    "id": "3228",
    "h": "戏剧",
    "p": "xìjù",
-   "m": "drama, seni teater"
+   "m": "drama, seni teater",
+   "ex": "她在大学学习戏剧。 Tā zài dàxué xuéxí xìjù. — Dia belajar seni teater di universitas."
   },
   {
    "id": "3257",
    "h": "相册",
    "p": "xiàngcè",
-   "m": "album foto"
+   "m": "album foto",
+   "ex": "这本相册里都是小时候的照片。 Zhè běn xiàngcè li dōu shì xiǎoshíhou de zhàopiàn. — Album foto ini berisi foto-foto masa kecil."
   },
   {
    "id": "3302",
    "h": "休闲",
    "p": "xiūxián",
-   "m": "bersantai"
+   "m": "bersantai",
+   "ex": "周末我喜欢去咖啡馆休闲一下。 Zhōumò wǒ xǐhuan qù kāfēiguǎn xiūxián yíxià. — Akhir pekan aku suka bersantai di kafe."
   },
   {
    "id": "3308",
    "h": "选手",
    "p": "xuǎnshǒu",
-   "m": "peserta lomba, atlet"
+   "m": "peserta lomba, atlet",
+   "ex": "这位选手表现得非常好。 Zhè wèi xuǎnshǒu biǎoxiàn de fēicháng hǎo. — Peserta ini tampil sangat baik."
   },
   {
    "id": "3318",
    "h": "训练",
    "p": "xùnliàn",
-   "m": "melatih, berlatih"
+   "m": "melatih, berlatih",
+   "ex": "运动员每天都要训练。 Yùndòngyuán měi tiān dōu yào xùnliàn. — Para atlet harus berlatih setiap hari."
   },
   {
    "id": "3345",
    "h": "业余",
    "p": "yèyú",
-   "m": "amatir, waktu senggang"
+   "m": "amatir, waktu senggang",
+   "ex": "他业余时间喜欢画画儿。 Tā yèyú shíjiān xǐhuan huà huàr. — Di waktu senggang dia suka menggambar."
   },
   {
    "id": "3382",
    "h": "影片",
    "p": "yǐngpiàn",
-   "m": "film"
+   "m": "film",
+   "ex": "这部影片很受欢迎。 Zhè bù yǐngpiàn hěn shòu huānyíng. — Film ini sangat populer."
   },
   {
    "id": "3383",
    "h": "影视",
    "p": "yǐngshì",
-   "m": "film dan televisi"
+   "m": "film dan televisi",
+   "ex": "她想在影视公司工作。 Tā xiǎng zài yǐngshì gōngsī gōngzuò. — Dia ingin bekerja di perusahaan film dan televisi."
   },
   {
    "id": "3405",
    "h": "游览",
    "p": "yóulǎn",
-   "m": "bertamasya, berkunjung"
+   "m": "bertamasya, berkunjung",
+   "ex": "我们游览了很多名胜古迹。 Wǒmen yóulǎnle hěn duō míngshèng gǔjì. — Kami mengunjungi banyak tempat bersejarah terkenal."
   },
   {
    "id": "3416",
    "h": "娱乐",
    "p": "yúlè",
-   "m": "bersenang-senang; hiburan"
+   "m": "bersenang-senang; hiburan",
+   "ex": "周末是娱乐的时间。 Zhōumò shì yúlè de shíjiān. — Akhir pekan adalah waktu untuk bersenang-senang."
   },
   {
    "id": "3463",
    "h": "展出",
    "p": "zhǎnchū",
-   "m": "dipamerkan"
+   "m": "dipamerkan",
+   "ex": "他的画在博物馆展出了。 Tā de huà zài bówùguǎn zhǎnchū le. — Lukisannya dipamerkan di museum."
   },
   {
    "id": "3465",
    "h": "展览",
    "p": "zhǎnlǎn",
-   "m": "memamerkan; pameran"
+   "m": "memamerkan; pameran",
+   "ex": "我们去看汽车展览吧。 Wǒmen qù kàn qìchē zhǎnlǎn ba. — Ayo kita lihat pameran mobil."
   },
   {
    "id": "3473",
    "h": "掌声",
    "p": "zhǎngshēng",
-   "m": "tepuk tangan"
+   "m": "tepuk tangan",
+   "ex": "台下响起了热烈的掌声。 Tái xià xiǎngqǐle rèliè de zhǎngshēng. — Di bawah panggung terdengar tepuk tangan meriah."
   }
  ]
 }

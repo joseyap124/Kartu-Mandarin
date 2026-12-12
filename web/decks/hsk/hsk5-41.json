@@ -2,253 +2,294 @@
  "id": "hsk5-41",
  "title": "HSK 5 · Bab 41: Benda & Konsep Umum (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2020",
    "h": "宝",
    "p": "bǎo",
-   "m": "harta, permata"
+   "m": "harta, permata",
+   "ex": "孩子是父母的宝。 Háizi shì fùmǔ de bǎo. — Anak adalah harta orang tua."
   },
   {
    "id": "2038",
    "h": "背景",
    "p": "bèijǐng",
-   "m": "latar belakang"
+   "m": "latar belakang",
+   "ex": "这首诗的写作背景是什么？ Zhè shǒu shī de xiězuò bèijǐng shì shénme? — Apa latar belakang penulisan puisi ini?"
   },
   {
    "id": "2044",
    "h": "本质",
    "p": "běnzhì",
-   "m": "hakikat, esensi"
+   "m": "hakikat, esensi",
+   "ex": "这两个问题的本质是一样的。 Zhè liǎng ge wèntí de běnzhì shì yíyàng de. — Hakikat kedua masalah ini sama."
   },
   {
    "id": "2063",
    "h": "表面",
    "p": "biǎomiàn",
-   "m": "permukaan"
+   "m": "permukaan",
+   "ex": "桌子表面很光滑。 Zhuōzi biǎomiàn hěn guānghuá. — Permukaan meja sangat licin."
   },
   {
    "id": "2087",
    "h": "彩色",
    "p": "cǎisè",
-   "m": "berwarna"
+   "m": "berwarna",
+   "ex": "这是一张彩色照片。 Zhè shì yì zhāng cǎisè zhàopiàn. — Ini foto berwarna."
   },
   {
    "id": "2100",
    "h": "差别",
    "p": "chābié",
-   "m": "perbedaan"
+   "m": "perbedaan",
+   "ex": "这两种手机没什么差别。 Zhè liǎng zhǒng shǒujī méi shénme chābié. — Kedua HP ini tidak ada bedanya."
   },
   {
    "id": "2101",
    "h": "差距",
    "p": "chājù",
-   "m": "kesenjangan, selisih"
+   "m": "kesenjangan, selisih",
+   "ex": "城市和农村的差距越来越小。 Chéngshì hé nóngcūn de chājù yuè lái yuè xiǎo. — Kesenjangan antara kota dan desa makin kecil."
   },
   {
    "id": "2108",
    "h": "长处",
    "p": "chángchù",
-   "m": "kelebihan, kekuatan"
+   "m": "kelebihan, kekuatan",
+   "ex": "每个人都有自己的长处。 Měi ge rén dōu yǒu zìjǐ de chángchù. — Setiap orang punya kelebihan masing-masing."
   },
   {
    "id": "2139",
    "h": "成分",
    "p": "chéngfèn",
-   "m": "unsur, komposisi"
+   "m": "unsur, komposisi",
+   "ex": "这种饮料的成分是什么？ Zhè zhǒng yǐnliào de chéngfèn shì shénme? — Apa komposisi minuman ini?"
   },
   {
    "id": "2140",
    "h": "成果",
    "p": "chéngguǒ",
-   "m": "hasil, buah (usaha)"
+   "m": "hasil, buah (usaha)",
+   "ex": "这是大家共同努力的成果。 Zhè shì dàjiā gòngtóng nǔlì de chéngguǒ. — Ini hasil kerja keras kita bersama."
   },
   {
    "id": "2211",
    "h": "措施",
    "p": "cuòshī",
-   "m": "langkah, tindakan"
+   "m": "langkah, tindakan",
+   "ex": "政府采取了很多措施。 Zhèngfǔ cǎiqǔle hěn duō cuòshī. — Pemerintah mengambil banyak langkah."
   },
   {
    "id": "2227",
    "h": "大事",
    "p": "dàshì",
-   "m": "peristiwa penting"
+   "m": "peristiwa penting",
+   "ex": "结婚是人生大事。 Jiéhūn shì rénshēng dàshì. — Menikah adalah peristiwa penting dalam hidup."
   },
   {
    "id": "2301",
    "h": "短处",
    "p": "duǎnchù",
-   "m": "kekurangan, kelemahan"
+   "m": "kekurangan, kelemahan",
+   "ex": "每个人都有长处和短处。 Měi ge rén dōu yǒu chángchù hé duǎnchù. — Setiap orang punya kelebihan dan kekurangan."
   },
   {
    "id": "2337",
    "h": "范围",
    "p": "fànwéi",
-   "m": "ruang lingkup, cakupan"
+   "m": "ruang lingkup, cakupan",
+   "ex": "考试范围是第一到第五课。 Kǎoshì fànwéi shì dì yī dào dì wǔ kè. — Cakupan ujiannya pelajaran satu sampai lima."
   },
   {
    "id": "2358",
    "h": "丰富多彩",
    "p": "fēngfù-duōcǎi",
-   "m": "beraneka ragam dan semarak"
+   "m": "beraneka ragam dan semarak",
+   "ex": "大学生活丰富多彩。 Dàxué shēnghuó fēngfù-duōcǎi. — Kehidupan kuliah beraneka ragam dan semarak."
   },
   {
    "id": "2359",
    "h": "风格",
    "p": "fēnggé",
-   "m": "gaya"
+   "m": "gaya",
+   "ex": "我喜欢这种设计风格。 Wǒ xǐhuan zhè zhǒng shèjì fēnggé. — Aku suka gaya desain seperti ini."
   },
   {
    "id": "2362",
    "h": "风险",
    "p": "fēngxiǎn",
-   "m": "risiko"
+   "m": "risiko",
+   "ex": "投资有风险。 Tóuzī yǒu fēngxiǎn. — Investasi ada risikonya."
   },
   {
    "id": "2411",
    "h": "功能",
    "p": "gōngnéng",
-   "m": "fungsi"
+   "m": "fungsi",
+   "ex": "这个手机的功能很多。 Zhège shǒujī de gōngnéng hěn duō. — Ponsel ini punya banyak fungsi."
   },
   {
    "id": "2416",
    "h": "工艺",
    "p": "gōngyì",
-   "m": "kerajinan, teknik pembuatan"
+   "m": "kerajinan, teknik pembuatan",
+   "ex": "这些工艺品都是手工做的。 Zhèxiē gōngyìpǐn dōu shì shǒugōng zuò de. — Kerajinan ini semuanya buatan tangan."
   },
   {
    "id": "2438",
    "h": "光线",
    "p": "guāngxiàn",
-   "m": "cahaya, pencahayaan"
+   "m": "cahaya, pencahayaan",
+   "ex": "这里光线太暗了。 Zhèli guāngxiàn tài àn le. — Pencahayaan di sini terlalu gelap."
   },
   {
    "id": "2443",
    "h": "规律",
    "p": "guīlǜ",
-   "m": "hukum, pola; teratur"
+   "m": "hukum, pola; teratur",
+   "ex": "他的生活很有规律。 Tā de shēnghuó hěn yǒu guīlǜ. — Hidupnya sangat teratur."
   },
   {
    "id": "2469",
    "h": "好评",
    "p": "hǎopíng",
-   "m": "ulasan positif"
+   "m": "ulasan positif",
+   "ex": "这家店得到了很多好评。 Zhè jiā diàn dédàole hěn duō hǎopíng. — Toko ini mendapat banyak ulasan positif."
   },
   {
    "id": "2500",
    "h": "话题",
    "p": "huàtí",
-   "m": "topik"
+   "m": "topik",
+   "ex": "我们换个话题吧。 Wǒmen huàn ge huàtí ba. — Ayo kita ganti topik."
   },
   {
    "id": "2502",
    "h": "环节",
    "p": "huánjié",
-   "m": "tahap, bagian"
+   "m": "tahap, bagian",
+   "ex": "这是最重要的一个环节。 Zhè shì zuì zhòngyào de yí ge huánjié. — Ini adalah tahap yang paling penting."
   },
   {
    "id": "2513",
    "h": "婚礼",
    "p": "hūnlǐ",
-   "m": "upacara pernikahan"
+   "m": "upacara pernikahan",
+   "ex": "他们的婚礼在下个月。 Tāmen de hūnlǐ zài xià ge yuè. — Pernikahan mereka bulan depan."
   },
   {
    "id": "2563",
    "h": "价值",
    "p": "jiàzhí",
-   "m": "nilai"
+   "m": "nilai",
+   "ex": "这幅画的价值很高。 Zhè fú huà de jiàzhí hěn gāo. — Nilai lukisan ini sangat tinggi."
   },
   {
    "id": "2592",
    "h": "角度",
    "p": "jiǎodù",
-   "m": "sudut pandang, sudut"
+   "m": "sudut pandang, sudut",
+   "ex": "换个角度想一想。 Huàn ge jiǎodù xiǎng yi xiǎng. — Cobalah berpikir dari sudut pandang lain."
   },
   {
    "id": "2601",
    "h": "结构",
    "p": "jiégòu",
-   "m": "struktur"
+   "m": "struktur",
+   "ex": "这篇文章的结构很清楚。 Zhè piān wénzhāng de jiégòu hěn qīngchu. — Struktur artikel ini sangat jelas."
   },
   {
    "id": "2613",
    "h": "进步",
    "p": "jìnbù",
-   "m": "maju; kemajuan"
+   "m": "maju; kemajuan",
+   "ex": "你的中文进步很快。 Nǐ de Zhōngwén jìnbù hěn kuài. — Bahasa Mandarinmu maju dengan cepat."
   },
   {
    "id": "2647",
    "h": "角色",
    "p": "juésè",
-   "m": "peran"
+   "m": "peran",
+   "ex": "她在电影里演一个老师的角色。 Tā zài diànyǐng li yǎn yí ge lǎoshī de juésè. — Di film itu dia memerankan seorang guru."
   },
   {
    "id": "2671",
    "h": "空间",
    "p": "kōngjiān",
-   "m": "ruang"
+   "m": "ruang",
+   "ex": "这个房间的空间很大。 Zhège fángjiān de kōngjiān hěn dà. — Ruangan kamar ini sangat luas."
   },
   {
    "id": "2676",
    "h": "库",
    "p": "kù",
-   "m": "gudang"
+   "m": "gudang",
+   "ex": "货都放在仓库里。 Huò dōu fàng zài cāngkù li. — Barangnya semua disimpan di gudang."
   },
   {
    "id": "2693",
    "h": "类",
    "p": "lèi",
-   "m": "jenis, golongan"
+   "m": "jenis, golongan",
+   "ex": "这类问题很常见。 Zhè lèi wèntí hěn chángjiàn. — Masalah jenis ini sangat umum."
   },
   {
    "id": "2696",
    "h": "类型",
    "p": "lèixíng",
-   "m": "tipe, jenis"
+   "m": "tipe, jenis",
+   "ex": "你喜欢什么类型的电影？ Nǐ xǐhuan shénme lèixíng de diànyǐng? — Kamu suka film jenis apa?"
   },
   {
    "id": "2704",
    "h": "力",
    "p": "lì",
-   "m": "kekuatan, tenaga"
+   "m": "kekuatan, tenaga",
+   "ex": "他用力推开了门。 Tā yònglì tuīkāile mén. — Dia mendorong pintu dengan sekuat tenaga."
   },
   {
    "id": "2707",
    "h": "力量",
    "p": "lìliàng",
-   "m": "kekuatan"
+   "m": "kekuatan",
+   "ex": "团结就是力量。 Tuánjié jiù shì lìliàng. — Persatuan adalah kekuatan."
   },
   {
    "id": "2730",
    "h": "领域",
    "p": "lǐngyù",
-   "m": "bidang"
+   "m": "bidang",
+   "ex": "他在这个领域很有名。 Tā zài zhège lǐngyù hěn yǒumíng. — Dia sangat terkenal di bidang ini."
   },
   {
    "id": "2753",
    "h": "毛病",
    "p": "máobìng",
-   "m": "kebiasaan buruk, kerusakan"
+   "m": "kebiasaan buruk, kerusakan",
+   "ex": "我的电脑出毛病了。 Wǒ de diànnǎo chū máobìng le. — Komputerku rusak."
   },
   {
    "id": "2764",
    "h": "秘密",
    "p": "mìmì",
-   "m": "rahasia"
+   "m": "rahasia",
+   "ex": "这是我们之间的秘密。 Zhè shì wǒmen zhījiān de mìmì. — Ini rahasia di antara kita."
   },
   {
    "id": "2767",
    "h": "面",
    "p": "miàn",
-   "m": "muka, permukaan; tepung, mi"
+   "m": "muka, permukaan; tepung, mi",
+   "ex": "我们在门口见面吧。 Wǒmen zài ménkǒu jiànmiàn ba. — Ayo kita bertemu di depan pintu."
   },
   {
    "id": "2773",
    "h": "名称",
    "p": "míngchēng",
-   "m": "nama (benda)"
+   "m": "nama (benda)",
+   "ex": "这家公司的名称很好记。 Zhè jiā gōngsī de míngchēng hěn hǎo jì. — Nama perusahaan ini mudah diingat."
   }
  ]
 }

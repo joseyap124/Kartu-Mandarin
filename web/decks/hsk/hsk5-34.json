@@ -2,289 +2,336 @@
  "id": "hsk5-34",
  "title": "HSK 5 · Bab 34: Kata Kerja & Tindakan (3/6)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2465",
    "h": "含有",
    "p": "hányǒu",
-   "m": "mengandung"
+   "m": "mengandung",
+   "ex": "牛奶含有丰富的营养。 Niúnǎi hányǒu fēngfù de yíngyǎng. — Susu mengandung gizi yang kaya."
   },
   {
    "id": "2474",
    "h": "合",
    "p": "hé",
-   "m": "menutup, menyatukan; cocok"
+   "m": "menutup, menyatukan; cocok",
+   "ex": "请把书合上。 Qǐng bǎ shū héshang. — Silakan tutup bukunya."
   },
   {
    "id": "2477",
    "h": "合理",
    "p": "hélǐ",
-   "m": "masuk akal, wajar"
+   "m": "masuk akal, wajar",
+   "ex": "这个价格很合理。 Zhège jiàgé hěn hélǐ. — Harga ini sangat wajar."
   },
   {
    "id": "2487",
    "h": "忽视",
    "p": "hūshì",
-   "m": "mengabaikan"
+   "m": "mengabaikan",
+   "ex": "不要忽视小问题。 Búyào hūshì xiǎo wèntí. — Jangan mengabaikan masalah kecil."
   },
   {
    "id": "2492",
    "h": "互动",
    "p": "hùdòng",
-   "m": "berinteraksi"
+   "m": "berinteraksi",
+   "ex": "老师经常和学生互动。 Lǎoshī jīngcháng hé xuésheng hùdòng. — Guru sering berinteraksi dengan murid."
   },
   {
    "id": "2496",
    "h": "划",
    "p": "huá",
-   "m": "mendayung; menggores"
+   "m": "mendayung; menggores",
+   "ex": "我们去湖上划船吧。 Wǒmen qù hú shang huá chuán ba. — Ayo kita mendayung perahu di danau."
   },
   {
    "id": "2508",
    "h": "挥",
    "p": "huī",
-   "m": "melambaikan"
+   "m": "melambaikan",
+   "ex": "她向我挥了挥手。 Tā xiàng wǒ huīle huī shǒu. — Dia melambaikan tangan padaku."
   },
   {
    "id": "2511",
    "h": "回收",
    "p": "huíshōu",
-   "m": "mendaur ulang, menarik kembali"
+   "m": "mendaur ulang, menarik kembali",
+   "ex": "这些瓶子可以回收。 Zhèxiē píngzi kěyǐ huíshōu. — Botol-botol ini bisa didaur ulang."
   },
   {
    "id": "2530",
    "h": "集合",
    "p": "jíhé",
-   "m": "berkumpul"
+   "m": "berkumpul",
+   "ex": "我们八点在门口集合。 Wǒmen bā diǎn zài ménkǒu jíhé. — Kita berkumpul di depan pintu jam delapan."
   },
   {
    "id": "2538",
    "h": "挤",
    "p": "jǐ",
-   "m": "berdesakan; memeras; sesak"
+   "m": "berdesakan; memeras; sesak",
+   "ex": "早上的地铁太挤了。 Zǎoshang de dìtiě tài jǐ le. — Kereta bawah tanah di pagi hari terlalu penuh sesak."
   },
   {
    "id": "2545",
    "h": "纪念",
    "p": "jìniàn",
-   "m": "memperingati; kenang-kenangan"
+   "m": "memperingati; kenang-kenangan",
+   "ex": "这张照片很有纪念意义。 Zhè zhāng zhàopiàn hěn yǒu jìniàn yìyì. — Foto ini sangat bernilai kenangan."
   },
   {
    "id": "2555",
    "h": "加深",
    "p": "jiāshēn",
-   "m": "memperdalam"
+   "m": "memperdalam",
+   "ex": "这次旅行加深了我们的友谊。 Zhè cì lǚxíng jiāshēnle wǒmen de yǒuyì. — Perjalanan ini memperdalam persahabatan kami."
   },
   {
    "id": "2556",
    "h": "加速",
    "p": "jiāsù",
-   "m": "mempercepat"
+   "m": "mempercepat",
+   "ex": "汽车突然加速了。 Qìchē tūrán jiāsù le. — Mobil itu tiba-tiba melaju lebih cepat."
   },
   {
    "id": "2566",
    "h": "捡",
    "p": "jiǎn",
-   "m": "memungut"
+   "m": "memungut",
+   "ex": "我在路上捡到了一个钱包。 Wǒ zài lù shang jiǎndàole yí ge qiánbāo. — Aku memungut sebuah dompet di jalan."
   },
   {
    "id": "2567",
    "h": "剪",
    "p": "jiǎn",
-   "m": "menggunting"
+   "m": "menggunting",
+   "ex": "我想去剪头发。 Wǒ xiǎng qù jiǎn tóufa. — Aku ingin pergi potong rambut."
   },
   {
    "id": "2572",
    "h": "建",
    "p": "jiàn",
-   "m": "membangun"
+   "m": "membangun",
+   "ex": "这座桥是去年建的。 Zhè zuò qiáo shì qùnián jiàn de. — Jembatan ini dibangun tahun lalu."
   },
   {
    "id": "2575",
    "h": "建立",
    "p": "jiànlì",
-   "m": "mendirikan, membangun"
+   "m": "mendirikan, membangun",
+   "ex": "两国建立了友好关系。 Liǎng guó jiànlìle yǒuhǎo guānxi. — Kedua negara menjalin hubungan persahabatan."
   },
   {
    "id": "2577",
    "h": "建设",
    "p": "jiànshè",
-   "m": "membangun; pembangunan"
+   "m": "membangun; pembangunan",
+   "ex": "我们要把家乡建设得更美。 Wǒmen yào bǎ jiāxiāng jiànshè de gèng měi. — Kita harus membangun kampung halaman menjadi lebih indah."
   },
   {
    "id": "2578",
    "h": "建造",
    "p": "jiànzào",
-   "m": "membangun"
+   "m": "membangun",
+   "ex": "这座塔建造于一千年前。 Zhè zuò tǎ jiànzào yú yìqiān nián qián. — Menara ini dibangun seribu tahun yang lalu."
   },
   {
    "id": "2583",
    "h": "奖励",
    "p": "jiǎnglì",
-   "m": "memberi penghargaan"
+   "m": "memberi penghargaan",
+   "ex": "公司奖励了表现好的员工。 Gōngsī jiǎnglìle biǎoxiàn hǎo de yuángōng. — Perusahaan memberi penghargaan kepada karyawan berprestasi."
   },
   {
    "id": "2588",
    "h": "交换",
    "p": "jiāohuàn",
-   "m": "menukar, bertukar"
+   "m": "menukar, bertukar",
+   "ex": "我们交换一下电话号码吧。 Wǒmen jiāohuàn yíxià diànhuà hàomǎ ba. — Ayo kita bertukar nomor telepon."
   },
   {
    "id": "2595",
    "h": "接触",
    "p": "jiēchù",
-   "m": "bersentuhan, berhubungan"
+   "m": "bersentuhan, berhubungan",
+   "ex": "我很少接触外国人。 Wǒ hěn shǎo jiēchù wàiguórén. — Aku jarang berhubungan dengan orang asing."
   },
   {
    "id": "2598",
    "h": "接近",
    "p": "jiējìn",
-   "m": "mendekati"
+   "m": "mendekati",
+   "ex": "温度已经接近零度了。 Wēndù yǐjīng jiējìn líng dù le. — Suhu sudah mendekati nol derajat."
   },
   {
    "id": "2599",
    "h": "接收",
    "p": "jiēshōu",
-   "m": "menerima"
+   "m": "menerima",
+   "ex": "我没有接收到你的邮件。 Wǒ méiyǒu jiēshōu dào nǐ de yóujiàn. — Aku tidak menerima emailmu."
   },
   {
    "id": "2600",
    "h": "结",
    "p": "jié",
-   "m": "mengikat; berbuah; simpul"
+   "m": "mengikat; berbuah; simpul",
+   "ex": "鞋带上打了一个结。 Xiédài shang dǎle yí ge jié. — Tali sepatunya diikat simpul."
   },
   {
    "id": "2602",
    "h": "结合",
    "p": "jiéhé",
-   "m": "menggabungkan"
+   "m": "menggabungkan",
+   "ex": "学习要把理论和实践结合起来。 Xuéxí yào bǎ lǐlùn hé shíjiàn jiéhé qilai. — Belajar harus menggabungkan teori dan praktik."
   },
   {
    "id": "2616",
    "h": "尽力",
    "p": "jìnlì",
-   "m": "berusaha sekuat tenaga"
+   "m": "berusaha sekuat tenaga",
+   "ex": "我已经尽力了。 Wǒ yǐjīng jìnlì le. — Aku sudah berusaha sekuat tenaga."
   },
   {
    "id": "2629",
    "h": "救",
    "p": "jiù",
-   "m": "menyelamatkan, menolong"
+   "m": "menyelamatkan, menolong",
+   "ex": "快来人啊，救命！ Kuài lái rén a, jiùmìng! — Cepat ada orang, tolong!"
   },
   {
    "id": "2634",
    "h": "居住",
    "p": "jūzhù",
-   "m": "bertempat tinggal"
+   "m": "bertempat tinggal",
+   "ex": "他们一家居住在农村。 Tāmen yì jiā jūzhù zài nóngcūn. — Keluarga mereka tinggal di desa."
   },
   {
    "id": "2638",
    "h": "具备",
    "p": "jùbèi",
-   "m": "memiliki, memenuhi (syarat)"
+   "m": "memiliki, memenuhi (syarat)",
+   "ex": "他具备当老师的条件。 Tā jùbèi dāng lǎoshī de tiáojiàn. — Dia memenuhi syarat untuk menjadi guru."
   },
   {
    "id": "2643",
    "h": "具有",
    "p": "jùyǒu",
-   "m": "memiliki"
+   "m": "memiliki",
+   "ex": "这件事具有重要意义。 Zhè jiàn shì jùyǒu zhòngyào yìyì. — Hal ini memiliki arti penting."
   },
   {
    "id": "2650",
    "h": "开放",
    "p": "kāifàng",
-   "m": "membuka; terbuka"
+   "m": "membuka; terbuka",
+   "ex": "博物馆周一不开放。 Bówùguǎn zhōuyī bù kāifàng. — Museum tidak buka pada hari Senin."
   },
   {
    "id": "2651",
    "h": "开幕",
    "p": "kāimù",
-   "m": "membuka acara, pembukaan"
+   "m": "membuka acara, pembukaan",
+   "ex": "运动会明天开幕。 Yùndònghuì míngtiān kāimù. — Pekan olahraga dibuka besok."
   },
   {
    "id": "2657",
    "h": "看",
    "p": "kān",
-   "m": "menjaga, mengawasi"
+   "m": "menjaga, mengawasi",
+   "ex": "奶奶在家看孩子。 Nǎinai zài jiā kān háizi. — Nenek menjaga anak di rumah."
   },
   {
    "id": "2660",
    "h": "靠",
    "p": "kào",
-   "m": "bersandar; mengandalkan; dekat"
+   "m": "bersandar; mengandalkan; dekat",
+   "ex": "成功要靠自己的努力。 Chénggōng yào kào zìjǐ de nǔlì. — Kesuksesan harus mengandalkan usaha sendiri."
   },
   {
    "id": "2661",
    "h": "靠近",
    "p": "kàojìn",
-   "m": "mendekati"
+   "m": "mendekati",
+   "ex": "请不要靠近窗户。 Qǐng búyào kàojìn chuānghu. — Tolong jangan mendekati jendela."
   },
   {
    "id": "2667",
    "h": "克服",
    "p": "kèfú",
-   "m": "mengatasi"
+   "m": "mengatasi",
+   "ex": "我们一起克服困难。 Wǒmen yìqǐ kèfú kùnnan. — Mari kita atasi kesulitan bersama."
   },
   {
    "id": "2673",
    "h": "控制",
    "p": "kòngzhì",
-   "m": "mengendalikan"
+   "m": "mengendalikan",
+   "ex": "他控制不了自己的情绪。 Tā kòngzhì bù liǎo zìjǐ de qíngxù. — Dia tidak bisa mengendalikan emosinya."
   },
   {
    "id": "2681",
    "h": "扩大",
    "p": "kuòdà",
-   "m": "memperluas"
+   "m": "memperluas",
+   "ex": "公司打算扩大规模。 Gōngsī dǎsuàn kuòdà guīmó. — Perusahaan berencana memperluas skala."
   },
   {
    "id": "2682",
    "h": "来源",
    "p": "láiyuán",
-   "m": "sumber; berasal dari"
+   "m": "sumber; berasal dari",
+   "ex": "这是他唯一的收入来源。 Zhè shì tā wéiyī de shōurù láiyuán. — Ini adalah satu-satunya sumber penghasilannya."
   },
   {
    "id": "2695",
    "h": "类似",
    "p": "lèisì",
-   "m": "mirip, serupa"
+   "m": "mirip, serupa",
+   "ex": "我也遇到过类似的问题。 Wǒ yě yùdàoguo lèisì de wèntí. — Aku juga pernah mengalami masalah serupa."
   },
   {
    "id": "2710",
    "h": "利用",
    "p": "lìyòng",
-   "m": "memanfaatkan"
+   "m": "memanfaatkan",
+   "ex": "我们要好好利用时间。 Wǒmen yào hǎohǎo lìyòng shíjiān. — Kita harus memanfaatkan waktu dengan baik."
   },
   {
    "id": "2712",
    "h": "连接",
    "p": "liánjiē",
-   "m": "menghubungkan"
+   "m": "menghubungkan",
+   "ex": "这座桥连接了两个城市。 Zhè zuò qiáo liánjiēle liǎng ge chéngshì. — Jembatan ini menghubungkan dua kota."
   },
   {
    "id": "2714",
    "h": "连续",
    "p": "liánxù",
-   "m": "berturut-turut"
+   "m": "berturut-turut",
+   "ex": "已经连续下了三天雨了。 Yǐjīng liánxù xiàle sān tiān yǔ le. — Sudah tiga hari berturut-turut hujan."
   },
   {
    "id": "2725",
    "h": "领",
    "p": "lǐng",
-   "m": "kerah; memimpin, menerima"
+   "m": "kerah; memimpin, menerima",
+   "ex": "我去前台领钥匙。 Wǒ qù qiántái lǐng yàoshi. — Aku mengambil kunci di resepsionis."
   },
   {
    "id": "2728",
    "h": "领取",
    "p": "lǐngqǔ",
-   "m": "mengambil, menerima (barang)"
+   "m": "mengambil, menerima (barang)",
+   "ex": "请到这里领取门票。 Qǐng dào zhèli lǐngqǔ ménpiào. — Silakan ambil tiket masuk di sini."
   },
   {
    "id": "2731",
    "h": "令",
    "p": "lìng",
-   "m": "membuat (merasa); perintah"
+   "m": "membuat (merasa); perintah",
+   "ex": "这个结果令人满意。 Zhège jiéguǒ lìng rén mǎnyì. — Hasil ini memuaskan."
   }
  ]
 }

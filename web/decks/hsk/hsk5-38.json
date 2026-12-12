@@ -2,295 +2,343 @@
  "id": "hsk5-38",
  "title": "HSK 5 · Bab 38: Kata Sifat & Keadaan (1/3)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2005",
    "h": "安",
    "p": "ān",
-   "m": "aman, tenang; memasang"
+   "m": "aman, tenang; memasang",
+   "ex": "我们在客厅里安了一台空调。 Wǒmen zài kètīng li ānle yì tái kōngtiáo. — Kami memasang AC di ruang tamu."
   },
   {
    "id": "2009",
    "h": "暗",
    "p": "àn",
-   "m": "gelap, redup"
+   "m": "gelap, redup",
+   "ex": "房间里太暗了，开灯吧。 Fángjiān li tài àn le, kāi dēng ba. — Kamarnya terlalu gelap, nyalakan lampu."
   },
   {
    "id": "2012",
    "h": "白",
    "p": "bái",
-   "m": "putih; sia-sia, percuma"
+   "m": "putih; sia-sia, percuma",
+   "ex": "我白跑了一趟，他不在家。 Wǒ bái pǎole yí tàng, tā bú zài jiā. — Aku datang sia-sia, dia tidak di rumah."
   },
   {
    "id": "2019",
    "h": "薄",
    "p": "báo",
-   "m": "tipis"
+   "m": "tipis",
+   "ex": "这件衣服太薄了。 Zhè jiàn yīfu tài báo le. — Baju ini terlalu tipis."
   },
   {
    "id": "2026",
    "h": "宝贵",
    "p": "bǎoguì",
-   "m": "berharga"
+   "m": "berharga",
+   "ex": "谢谢你宝贵的意见。 Xièxie nǐ bǎoguì de yìjiàn. — Terima kasih atas masukanmu yang berharga."
   },
   {
    "id": "2058",
    "h": "便利",
    "p": "biànlì",
-   "m": "praktis, mudah; memudahkan"
+   "m": "praktis, mudah; memudahkan",
+   "ex": "这里交通很便利。 Zhèlǐ jiāotōng hěn biànlì. — Transportasi di sini sangat praktis."
   },
   {
    "id": "2073",
    "h": "不利",
    "p": "búlì",
-   "m": "merugikan, tidak menguntungkan"
+   "m": "merugikan, tidak menguntungkan",
+   "ex": "天气不好对比赛很不利。 Tiānqì bù hǎo duì bǐsài hěn búlì. — Cuaca buruk sangat merugikan pertandingan."
   },
   {
    "id": "2077",
    "h": "不得了",
    "p": "bùdéliǎo",
-   "m": "luar biasa, gawat"
+   "m": "luar biasa, gawat",
+   "ex": "这孩子才五岁就会说三种语言，真不得了！ Zhè háizi cái wǔ suì jiù huì shuō sān zhǒng yǔyán, zhēn bùdéliǎo! — Anak ini baru lima tahun sudah bisa tiga bahasa, luar biasa!"
   },
   {
    "id": "2079",
    "h": "不良",
    "p": "bùliáng",
-   "m": "buruk, tidak baik"
+   "m": "buruk, tidak baik",
+   "ex": "我们要改掉不良的习惯。 Wǒmen yào gǎi diào bùliáng de xíguàn. — Kita harus menghilangkan kebiasaan buruk."
   },
   {
    "id": "2119",
    "h": "超级",
    "p": "chāojí",
-   "m": "super"
+   "m": "super",
+   "ex": "这部电影超级好看！ Zhè bù diànyǐng chāojí hǎokàn! — Film ini super bagus!"
   },
   {
    "id": "2129",
    "h": "彻底",
    "p": "chèdǐ",
-   "m": "tuntas, menyeluruh"
+   "m": "tuntas, menyeluruh",
+   "ex": "我们要彻底解决这个问题。 Wǒmen yào chèdǐ jiějué zhège wèntí. — Kita harus menyelesaikan masalah ini sampai tuntas."
   },
   {
    "id": "2130",
    "h": "沉",
    "p": "chén",
-   "m": "tenggelam; berat"
+   "m": "tenggelam; berat",
+   "ex": "船慢慢地沉下去了。 Chuán mànmàn de chén xiàqu le. — Kapal itu perlahan-lahan tenggelam."
   },
   {
    "id": "2148",
    "h": "成熟",
    "p": "chéngshú",
-   "m": "matang, dewasa"
+   "m": "matang, dewasa",
+   "ex": "他比同龄人更成熟。 Tā bǐ tónglíngrén gèng chéngshú. — Dia lebih dewasa daripada teman sebayanya."
   },
   {
    "id": "2160",
    "h": "充分",
    "p": "chōngfèn",
-   "m": "cukup, sepenuhnya"
+   "m": "cukup, sepenuhnya",
+   "ex": "考试前我做了充分的准备。 Kǎoshì qián wǒ zuòle chōngfèn de zhǔnbèi. — Sebelum ujian aku sudah bersiap sepenuhnya."
   },
   {
    "id": "2163",
    "h": "充足",
    "p": "chōngzú",
-   "m": "cukup, memadai"
+   "m": "cukup, memadai",
+   "ex": "这里阳光充足。 Zhèlǐ yángguāng chōngzú. — Di sini sinar mataharinya cukup."
   },
   {
    "id": "2168",
    "h": "丑",
    "p": "chǒu",
-   "m": "jelek"
+   "m": "jelek",
+   "ex": "这只小狗虽然丑，但是很可爱。 Zhè zhī xiǎo gǒu suīrán chǒu, dànshì hěn kě’ài. — Anak anjing ini memang jelek, tapi lucu."
   },
   {
    "id": "2169",
    "h": "臭",
    "p": "chòu",
-   "m": "bau busuk"
+   "m": "bau busuk",
+   "ex": "这个鸡蛋臭了。 Zhège jīdàn chòu le. — Telur ini sudah busuk."
   },
   {
    "id": "2174",
    "h": "出色",
    "p": "chūsè",
-   "m": "menonjol, luar biasa"
+   "m": "menonjol, luar biasa",
+   "ex": "她在比赛中表现得非常出色。 Tā zài bǐsài zhōng biǎoxiàn de fēicháng chūsè. — Dia tampil sangat menonjol di pertandingan."
   },
   {
    "id": "2229",
    "h": "大型",
    "p": "dàxíng",
-   "m": "berukuran besar"
+   "m": "berukuran besar",
+   "ex": "这里要建一个大型商场。 Zhèli yào jiàn yí ge dàxíng shāngchǎng. — Di sini akan dibangun mal besar."
   },
   {
    "id": "2238",
    "h": "单",
    "p": "dān",
-   "m": "tunggal; hanya; daftar"
+   "m": "tunggal; hanya; daftar",
+   "ex": "请把菜单给我看看。 Qǐng bǎ càidān gěi wǒ kànkan. — Tolong berikan daftar menunya padaku."
   },
   {
    "id": "2241",
    "h": "单一",
    "p": "dānyī",
-   "m": "tunggal, monoton"
+   "m": "tunggal, monoton",
+   "ex": "每天的生活太单一了。 Měi tiān de shēnghuó tài dānyī le. — Kehidupan sehari-hari terlalu monoton."
   },
   {
    "id": "2244",
    "h": "淡",
    "p": "dàn",
-   "m": "tawar, hambar; pudar"
+   "m": "tawar, hambar; pudar",
+   "ex": "这个汤太淡了，再加点儿盐吧。 Zhège tāng tài dàn le, zài jiā diǎnr yán ba. — Sup ini terlalu hambar, tambahkan sedikit garam."
   },
   {
    "id": "2295",
    "h": "独立",
    "p": "dúlì",
-   "m": "merdeka, mandiri"
+   "m": "merdeka, mandiri",
+   "ex": "孩子长大了，要学会独立。 Háizi zhǎngdà le, yào xuéhuì dúlì. — Anak sudah besar, harus belajar mandiri."
   },
   {
    "id": "2296",
    "h": "独特",
    "p": "dútè",
-   "m": "unik, khas"
+   "m": "unik, khas",
+   "ex": "这道菜的味道很独特。 Zhè dào cài de wèidào hěn dútè. — Rasa masakan ini sangat khas."
   },
   {
    "id": "2318",
    "h": "发达",
    "p": "fādá",
-   "m": "maju, berkembang"
+   "m": "maju, berkembang",
+   "ex": "这个城市的交通很发达。 Zhège chéngshì de jiāotōng hěn fādá. — Transportasi di kota ini sangat maju."
   },
   {
    "id": "2330",
    "h": "反",
    "p": "fǎn",
-   "m": "terbalik; menentang; malah"
+   "m": "terbalik; menentang; malah",
+   "ex": "你把衣服穿反了。 Nǐ bǎ yīfu chuānfǎn le. — Bajumu terpakai terbalik."
   },
   {
    "id": "2386",
    "h": "高大",
    "p": "gāodà",
-   "m": "tinggi besar"
+   "m": "tinggi besar",
+   "ex": "她的男朋友很高大。 Tā de nán péngyou hěn gāodà. — Pacarnya tinggi besar."
   },
   {
    "id": "2389",
    "h": "高级",
    "p": "gāojí",
-   "m": "tingkat tinggi, mewah"
+   "m": "tingkat tinggi, mewah",
+   "ex": "他住在一家高级酒店。 Tā zhù zài yì jiā gāojí jiǔdiàn. — Dia menginap di hotel mewah."
   },
   {
    "id": "2391",
    "h": "高效",
    "p": "gāoxiào",
-   "m": "efisien"
+   "m": "efisien",
+   "ex": "这种方法既简单又高效。 Zhè zhǒng fāngfǎ jì jiǎndān yòu gāoxiào. — Cara ini sederhana sekaligus efisien."
   },
   {
    "id": "2404",
    "h": "根本",
    "p": "gēnběn",
-   "m": "dasar; mendasar; sama sekali"
+   "m": "dasar; mendasar; sama sekali",
+   "ex": "我根本不认识他。 Wǒ gēnběn bú rènshi tā. — Aku sama sekali tidak mengenalnya."
   },
   {
    "id": "2422",
    "h": "古",
    "p": "gǔ",
-   "m": "kuno"
+   "m": "kuno",
+   "ex": "这是一座古城。 Zhè shì yí zuò gǔ chéng. — Ini adalah sebuah kota kuno."
   },
   {
    "id": "2425",
    "h": "古老",
    "p": "gǔlǎo",
-   "m": "kuno, tua"
+   "m": "kuno, tua",
+   "ex": "这是一个古老的故事。 Zhè shì yí ge gǔlǎo de gùshi. — Ini adalah sebuah cerita kuno."
   },
   {
    "id": "2437",
    "h": "光明",
    "p": "guāngmíng",
-   "m": "terang; cerah (masa depan)"
+   "m": "terang; cerah (masa depan)",
+   "ex": "孩子们的未来很光明。 Háizimen de wèilái hěn guāngmíng. — Masa depan anak-anak sangat cerah."
   },
   {
    "id": "2439",
    "h": "广",
    "p": "guǎng",
-   "m": "luas"
+   "m": "luas",
+   "ex": "他的知识面很广。 Tā de zhīshi miàn hěn guǎng. — Wawasannya sangat luas."
   },
   {
    "id": "2441",
    "h": "广大",
    "p": "guǎngdà",
-   "m": "luas, banyak (orang)"
+   "m": "luas, banyak (orang)",
+   "ex": "这本书受到广大读者的喜爱。 Zhè běn shū shòudào guǎngdà dúzhě de xǐ’ài. — Buku ini disukai banyak pembaca."
   },
   {
    "id": "2442",
    "h": "广泛",
    "p": "guǎngfàn",
-   "m": "luas, ekstensif"
+   "m": "luas, ekstensif",
+   "ex": "这个问题引起了广泛关注。 Zhège wèntí yǐnqǐle guǎngfàn guānzhù. — Masalah ini menarik perhatian luas."
   },
   {
    "id": "2454",
    "h": "过度",
    "p": "guòdù",
-   "m": "berlebihan"
+   "m": "berlebihan",
+   "ex": "过度饮酒对身体不好。 Guòdù yǐn jiǔ duì shēntǐ bù hǎo. — Minum alkohol berlebihan tidak baik untuk tubuh."
   },
   {
    "id": "2455",
    "h": "过分",
    "p": "guòfèn",
-   "m": "keterlaluan"
+   "m": "keterlaluan",
+   "ex": "你这样说太过分了！ Nǐ zhèyàng shuō tài guòfèn le! — Kamu bicara begitu keterlaluan!"
   },
   {
    "id": "2482",
    "h": "黑",
    "p": "hēi",
-   "m": "hitam, gelap"
+   "m": "hitam, gelap",
+   "ex": "天黑了，快回家吧。 Tiān hēi le, kuài huí jiā ba. — Hari sudah gelap, cepat pulang."
   },
   {
    "id": "2483",
    "h": "红",
    "p": "hóng",
-   "m": "merah; populer"
+   "m": "merah; populer",
+   "ex": "这个歌手最近很红。 Zhège gēshǒu zuìjìn hěn hóng. — Penyanyi ini akhir-akhir ini sangat populer."
   },
   {
    "id": "2495",
    "h": "滑",
    "p": "huá",
-   "m": "licin; meluncur"
+   "m": "licin; meluncur",
+   "ex": "下雪后路很滑。 Xià xuě hòu lù hěn huá. — Setelah salju turun, jalanan licin."
   },
   {
    "id": "2504",
    "h": "缓慢",
    "p": "huǎnmàn",
-   "m": "lambat, pelan"
+   "m": "lambat, pelan",
+   "ex": "车流缓慢地前进。 Chēliú huǎnmàn de qiánjìn. — Arus kendaraan bergerak maju perlahan."
   },
   {
    "id": "2507",
    "h": "灰",
    "p": "huī",
-   "m": "abu, debu; abu-abu"
+   "m": "abu, debu; abu-abu",
+   "ex": "桌子上有很多灰。 Zhuōzi shang yǒu hěn duō huī. — Di atas meja banyak debu."
   },
   {
    "id": "2510",
    "h": "灰色",
    "p": "huīsè",
-   "m": "warna abu-abu"
+   "m": "warna abu-abu",
+   "ex": "我想买一件灰色的大衣。 Wǒ xiǎng mǎi yí jiàn huīsè de dàyī. — Aku ingin membeli mantel abu-abu."
   },
   {
    "id": "2521",
    "h": "激烈",
    "p": "jīliè",
-   "m": "sengit, intens"
+   "m": "sengit, intens",
+   "ex": "比赛非常激烈。 Bǐsài fēicháng jīliè. — Pertandingannya sangat sengit."
   },
   {
    "id": "2537",
    "h": "集中",
    "p": "jízhōng",
-   "m": "memusatkan; terpusat"
+   "m": "memusatkan; terpusat",
+   "ex": "上课时要集中注意力。 Shàng kè shí yào jízhōng zhùyìlì. — Saat pelajaran harus memusatkan perhatian."
   },
   {
    "id": "2564",
    "h": "艰苦",
    "p": "jiānkǔ",
-   "m": "sulit dan berat"
+   "m": "sulit dan berat",
+   "ex": "那时候的生活很艰苦。 Nà shíhou de shēnghuó hěn jiānkǔ. — Kehidupan waktu itu sangat sulit."
   },
   {
    "id": "2607",
    "h": "紧",
    "p": "jǐn",
-   "m": "ketat, kencang; mengencangkan"
+   "m": "ketat, kencang; mengencangkan",
+   "ex": "这双鞋太紧了。 Zhè shuāng xié tài jǐn le. — Sepatu ini terlalu sempit."
   }
  ]
 }

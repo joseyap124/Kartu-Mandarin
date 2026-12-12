@@ -2,193 +2,224 @@
  "id": "hsk5-26",
  "title": "HSK 5 · Bab 26: Teknologi & Media (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2008",
    "h": "安装",
    "p": "ānzhuāng",
-   "m": "memasang, menginstal"
+   "m": "memasang, menginstal",
+   "ex": "我在电脑上安装了一个新软件。 Wǒ zài diànnǎo shang ānzhuāngle yí ge xīn ruǎnjiàn. — Aku menginstal software baru di komputer."
   },
   {
    "id": "2031",
    "h": "报道",
    "p": "bàodào",
-   "m": "memberitakan; laporan berita"
+   "m": "memberitakan; laporan berita",
+   "ex": "报纸报道了这件事。 Bàozhǐ bàodàole zhè jiàn shì. — Koran memberitakan peristiwa ini."
   },
   {
    "id": "2070",
    "h": "拨打",
    "p": "bōdǎ",
-   "m": "menelepon, memutar nomor"
+   "m": "menelepon, memutar nomor",
+   "ex": "有问题请拨打这个电话。 Yǒu wèntí qǐng bōdǎ zhège diànhuà. — Kalau ada masalah silakan telepon nomor ini."
   },
   {
    "id": "2085",
    "h": "采访",
    "p": "cǎifǎng",
-   "m": "mewawancarai, meliput"
+   "m": "mewawancarai, meliput",
+   "ex": "记者采访了这位作家。 Jìzhě cǎifǎngle zhè wèi zuòjiā. — Wartawan mewawancarai penulis ini."
   },
   {
    "id": "2150",
    "h": "程序",
    "p": "chéngxù",
-   "m": "prosedur; program (komputer)"
+   "m": "prosedur; program (komputer)",
+   "ex": "请按照程序办理。 Qǐng ànzhào chéngxù bànlǐ. — Silakan urus sesuai prosedur."
   },
   {
    "id": "2159",
    "h": "充电",
    "p": "chōngdiàn",
-   "m": "mengisi daya, menge-charge"
+   "m": "mengisi daya, menge-charge",
+   "ex": "我的手机需要充电了。 Wǒ de shǒujī xūyào chōngdiàn le. — HP-ku perlu di-charge."
   },
   {
    "id": "2171",
    "h": "出版",
    "p": "chūbǎn",
-   "m": "menerbitkan"
+   "m": "menerbitkan",
+   "ex": "他的新书下个月出版。 Tā de xīn shū xià ge yuè chūbǎn. — Buku barunya terbit bulan depan."
   },
   {
    "id": "2184",
    "h": "传播",
    "p": "chuánbō",
-   "m": "menyebarkan"
+   "m": "menyebarkan",
+   "ex": "互联网让信息传播得更快。 Hùliánwǎng ràng xìnxī chuánbō de gèng kuài. — Internet membuat informasi menyebar lebih cepat."
   },
   {
    "id": "2190",
    "h": "创新",
    "p": "chuàngxīn",
-   "m": "berinovasi; inovasi"
+   "m": "berinovasi; inovasi",
+   "ex": "公司鼓励员工创新。 Gōngsī gǔlì yuángōng chuàngxīn. — Perusahaan mendorong karyawan berinovasi."
   },
   {
    "id": "2262",
    "h": "登录",
    "p": "dēnglù",
-   "m": "masuk (log in)"
+   "m": "masuk (log in)",
+   "ex": "请输入密码登录。 Qǐng shūrù mìmǎ dēnglù. — Silakan masukkan kata sandi untuk masuk."
   },
   {
    "id": "2277",
    "h": "点赞",
    "p": "diǎnzàn",
-   "m": "memberi like"
+   "m": "memberi like",
+   "ex": "很多人给这条视频点赞。 Hěn duō rén gěi zhè tiáo shìpín diǎnzàn. — Banyak orang memberi like pada video ini."
   },
   {
    "id": "2279",
    "h": "电动",
    "p": "diàndòng",
-   "m": "elektrik, bertenaga listrik"
+   "m": "elektrik, bertenaga listrik",
+   "ex": "现在很多人骑电动自行车。 Xiànzài hěn duō rén qí diàndòng zìxíngchē. — Sekarang banyak orang naik sepeda listrik."
   },
   {
    "id": "2282",
    "h": "电视台",
    "p": "diànshìtái",
-   "m": "stasiun televisi"
+   "m": "stasiun televisi",
+   "ex": "她在电视台工作。 Tā zài diànshìtái gōngzuò. — Dia bekerja di stasiun televisi."
   },
   {
    "id": "2283",
    "h": "电子版",
    "p": "diànzǐbǎn",
-   "m": "versi elektronik"
+   "m": "versi elektronik",
+   "ex": "这本书有电子版吗？ Zhè běn shū yǒu diànzǐbǎn ma? — Apakah buku ini ada versi elektroniknya?"
   },
   {
    "id": "2315",
    "h": "二维码",
    "p": "èrwéimǎ",
-   "m": "kode QR"
+   "m": "kode QR",
+   "ex": "请扫一下这个二维码。 Qǐng sǎo yíxià zhège èrwéimǎ. — Silakan pindai kode QR ini."
   },
   {
    "id": "2316",
    "h": "发表",
    "p": "fābiǎo",
-   "m": "mengumumkan, menerbitkan"
+   "m": "mengumumkan, menerbitkan",
+   "ex": "他发表了一篇文章。 Tā fābiǎole yì piān wénzhāng. — Dia menerbitkan sebuah artikel."
   },
   {
    "id": "2317",
    "h": "发布",
    "p": "fābù",
-   "m": "merilis, mengumumkan"
+   "m": "merilis, mengumumkan",
+   "ex": "公司发布了新产品。 Gōngsī fābùle xīn chǎnpǐn. — Perusahaan merilis produk baru."
   },
   {
    "id": "2320",
    "h": "发明",
    "p": "fāmíng",
-   "m": "menciptakan; penemuan"
+   "m": "menciptakan; penemuan",
+   "ex": "纸是中国人发明的。 Zhǐ shì Zhōngguórén fāmíng de. — Kertas diciptakan oleh orang Tiongkok."
   },
   {
    "id": "2375",
    "h": "复制",
    "p": "fùzhì",
-   "m": "menyalin, menduplikasi"
+   "m": "menyalin, menduplikasi",
+   "ex": "把这个文件复制一份。 Bǎ zhège wénjiàn fùzhì yí fèn. — Salin dokumen ini satu kali."
   },
   {
    "id": "2390",
    "h": "高科技",
    "p": "gāokējì",
-   "m": "teknologi tinggi"
+   "m": "teknologi tinggi",
+   "ex": "这是一家高科技公司。 Zhè shì yì jiā gāokējì gōngsī. — Ini adalah perusahaan teknologi tinggi."
   },
   {
    "id": "2406",
    "h": "更新",
    "p": "gēngxīn",
-   "m": "memperbarui"
+   "m": "memperbarui",
+   "ex": "手机系统需要更新。 Shǒujī xìtǒng xūyào gēngxīn. — Sistem ponsel perlu diperbarui."
   },
   {
    "id": "2522",
    "h": "机器",
    "p": "jīqì",
-   "m": "mesin"
+   "m": "mesin",
+   "ex": "这台机器坏了。 Zhè tái jīqì huài le. — Mesin ini rusak."
   },
   {
    "id": "2523",
    "h": "机器人",
    "p": "jīqìrén",
-   "m": "robot"
+   "m": "robot",
+   "ex": "这个机器人会说话。 Zhège jīqìrén huì shuōhuà. — Robot ini bisa bicara."
   },
   {
    "id": "2548",
    "h": "计算机",
    "p": "jìsuànjī",
-   "m": "komputer"
+   "m": "komputer",
+   "ex": "他在大学学习计算机。 Tā zài dàxué xuéxí jìsuànjī. — Dia belajar ilmu komputer di universitas."
   },
   {
    "id": "2573",
    "h": "键",
    "p": "jiàn",
-   "m": "tombol"
+   "m": "tombol",
+   "ex": "按这个键就可以开机。 Àn zhège jiàn jiù kěyǐ kāijī. — Tekan tombol ini untuk menyalakan."
   },
   {
    "id": "2576",
    "h": "键盘",
    "p": "jiànpán",
-   "m": "papan ketik, keyboard"
+   "m": "papan ketik, keyboard",
+   "ex": "这个键盘用起来很舒服。 Zhège jiànpán yòng qilai hěn shūfu. — Keyboard ini nyaman dipakai."
   },
   {
    "id": "2734",
    "h": "浏览",
    "p": "liúlǎn",
-   "m": "menjelajah, membaca sekilas"
+   "m": "menjelajah, membaca sekilas",
+   "ex": "我每天上网浏览新闻。 Wǒ měi tiān shàngwǎng liúlǎn xīnwén. — Setiap hari aku membaca berita sekilas di internet."
   },
   {
    "id": "2735",
    "h": "留言",
    "p": "liúyán",
-   "m": "meninggalkan pesan; pesan"
+   "m": "meninggalkan pesan; pesan",
+   "ex": "他不在，你可以给他留言。 Tā bú zài, nǐ kěyǐ gěi tā liúyán. — Dia tidak ada, kamu bisa meninggalkan pesan untuknya."
   },
   {
    "id": "2738",
    "h": "录",
    "p": "lù",
-   "m": "merekam"
+   "m": "merekam",
+   "ex": "我把老师的话录了下来。 Wǒ bǎ lǎoshī de huà lùle xialai. — Aku merekam kata-kata guru."
   },
   {
    "id": "2744",
    "h": "录音",
    "p": "lùyīn",
-   "m": "merekam suara; rekaman"
+   "m": "merekam suara; rekaman",
+   "ex": "请听录音，回答问题。 Qǐng tīng lùyīn, huídá wèntí. — Dengarkan rekaman, lalu jawab pertanyaannya."
   },
   {
    "id": "2757",
    "h": "媒体",
    "p": "méitǐ",
-   "m": "media"
+   "m": "media",
+   "ex": "很多媒体报道了这件事。 Hěn duō méitǐ bàodàole zhè jiàn shì. — Banyak media memberitakan peristiwa ini."
   }
  ]
 }

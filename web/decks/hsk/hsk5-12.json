@@ -2,157 +2,182 @@
  "id": "hsk5-12",
  "title": "HSK 5 · Bab 12: Angka, Ukuran & Kata Satuan (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2677",
    "h": "宽",
    "p": "kuān",
-   "m": "lebar; lebar (ukuran)"
+   "m": "lebar; lebar (ukuran)",
+   "ex": "这条马路很宽。 Zhè tiáo mǎlù hěn kuān. — Jalan raya ini sangat lebar."
   },
   {
    "id": "2678",
    "h": "宽度",
    "p": "kuāndù",
-   "m": "lebar"
+   "m": "lebar",
+   "ex": "这条河的宽度是一百米。 Zhè tiáo hé de kuāndù shì yìbǎi mǐ. — Lebar sungai ini seratus meter."
   },
   {
    "id": "2699",
    "h": "厘米",
    "p": "límǐ",
-   "m": "sentimeter"
+   "m": "sentimeter",
+   "ex": "我的身高是一百七十厘米。 Wǒ de shēngāo shì yìbǎi qīshí límǐ. — Tinggi badanku seratus tujuh puluh sentimeter."
   },
   {
    "id": "2719",
    "h": "量",
    "p": "liàng",
-   "m": "jumlah, volume"
+   "m": "jumlah, volume",
+   "ex": "他的饭量很大。 Tā de fànliàng hěn dà. — Porsi makannya sangat besar."
   },
   {
    "id": "2768",
    "h": "面积",
    "p": "miànjī",
-   "m": "luas (area)"
+   "m": "luas (area)",
+   "ex": "这套房子的面积是一百平方米。 Zhè tào fángzi de miànjī shì yìbǎi píngfāngmǐ. — Luas rumah ini seratus meter persegi."
   },
   {
    "id": "2790",
    "h": "难度",
    "p": "nándù",
-   "m": "tingkat kesulitan"
+   "m": "tingkat kesulitan",
+   "ex": "这道题的难度很大。 Zhè dào tí de nándù hěn dà. — Tingkat kesulitan soal ini sangat tinggi."
   },
   {
    "id": "2825",
    "h": "批",
    "p": "pī",
-   "m": "(kata satuan untuk kelompok: angkatan, partai)"
+   "m": "(kata satuan untuk kelompok: angkatan, partai)",
+   "ex": "这批货明天到。 Zhè pī huò míngtiān dào. — Kiriman barang ini tiba besok."
   },
   {
    "id": "2828",
    "h": "匹",
    "p": "pǐ",
-   "m": "(kata satuan untuk kuda, kain)"
+   "m": "(kata satuan untuk kuda, kain)",
+   "ex": "草原上有一匹白马。 Cǎoyuán shang yǒu yì pǐ bái mǎ. — Di padang rumput ada seekor kuda putih."
   },
   {
    "id": "2845",
    "h": "平均",
    "p": "píngjūn",
-   "m": "rata-rata"
+   "m": "rata-rata",
+   "ex": "我们班的平均分是八十分。 Wǒmen bān de píngjūn fēn shì bāshí fēn. — Nilai rata-rata kelas kami delapan puluh."
   },
   {
    "id": "2872",
    "h": "强度",
    "p": "qiángdù",
-   "m": "intensitas, kekuatan"
+   "m": "intensitas, kekuatan",
+   "ex": "这种运动的强度太大了。 Zhè zhǒng yùndòng de qiángdù tài dà le. — Intensitas olahraga ini terlalu tinggi."
   },
   {
    "id": "2909",
    "h": "群",
    "p": "qún",
-   "m": "kelompok; (kata satuan untuk kerumunan)"
+   "m": "kelompok; (kata satuan untuk kerumunan)",
+   "ex": "一群孩子在操场上玩。 Yì qún háizi zài cāochǎng shang wán. — Sekelompok anak bermain di lapangan."
   },
   {
    "id": "3063",
    "h": "数",
    "p": "shǔ",
-   "m": "menghitung"
+   "m": "menghitung",
+   "ex": "你数一数有多少人。 Nǐ shǔ yi shǔ yǒu duōshao rén. — Coba hitung ada berapa orang."
   },
   {
    "id": "3066",
    "h": "束",
    "p": "shù",
-   "m": "(kata satuan: ikat, buket)"
+   "m": "(kata satuan: ikat, buket)",
+   "ex": "他买了一束花送给妈妈。 Tā mǎile yí shù huā sòng gěi māma. — Dia membeli seikat bunga untuk ibunya."
   },
   {
    "id": "3098",
    "h": "所",
    "p": "suǒ",
-   "m": "(kata satuan untuk sekolah, rumah); tempat"
+   "m": "(kata satuan untuk sekolah, rumah); tempat",
+   "ex": "这里有一所大学。 Zhèli yǒu yì suǒ dàxué. — Di sini ada sebuah universitas."
   },
   {
    "id": "3106",
    "h": "套",
    "p": "tào",
-   "m": "sarung; memakaikan; (kata satuan: set, setel)"
+   "m": "sarung; memakaikan; (kata satuan: set, setel)",
+   "ex": "我买了一套新家具。 Wǒ mǎile yí tào xīn jiājù. — Aku membeli satu set perabot baru."
   },
   {
    "id": "3144",
    "h": "统计",
    "p": "tǒngjì",
-   "m": "menghitung statistik"
+   "m": "menghitung statistik",
+   "ex": "请统计一下参加的人数。 Qǐng tǒngjì yíxià cānjiā de rénshù. — Tolong hitung jumlah peserta."
   },
   {
    "id": "3156",
    "h": "团",
    "p": "tuán",
-   "m": "bulat; kelompok; (kata satuan untuk gumpalan)"
+   "m": "bulat; kelompok; (kata satuan untuk gumpalan)",
+   "ex": "我们跟旅游团去了云南。 Wǒmen gēn lǚyóutuán qùle Yúnnán. — Kami pergi ke Yunnan bersama rombongan wisata."
   },
   {
    "id": "3272",
    "h": "效率",
    "p": "xiàolǜ",
-   "m": "efisiensi"
+   "m": "efisiensi",
+   "ex": "这样做可以提高工作效率。 Zhèyàng zuò kěyǐ tígāo gōngzuò xiàolǜ. — Dengan begini bisa meningkatkan efisiensi kerja."
   },
   {
    "id": "3365",
    "h": "亿",
    "p": "yì",
-   "m": "seratus juta"
+   "m": "seratus juta",
+   "ex": "中国有十四亿人口。 Zhōngguó yǒu shísì yì rénkǒu. — Tiongkok punya penduduk satu miliar empat ratus juta."
   },
   {
    "id": "3372",
    "h": "音量",
    "p": "yīnliàng",
-   "m": "volume suara"
+   "m": "volume suara",
+   "ex": "请把音量调小一点儿。 Qǐng bǎ yīnliàng tiáoxiǎo yìdiǎnr. — Tolong kecilkan volumenya sedikit."
   },
   {
    "id": "3455",
    "h": "增",
    "p": "zēng",
-   "m": "menambah"
+   "m": "menambah",
+   "ex": "今年公司的员工增了一倍。 Jīnnián gōngsī de yuángōng zēngle yí bèi. — Tahun ini karyawan perusahaan bertambah dua kali lipat."
   },
   {
    "id": "3487",
    "h": "阵",
    "p": "zhèn",
-   "m": "(kata satuan untuk sesaat: sebentar, embusan)"
+   "m": "(kata satuan untuk sesaat: sebentar, embusan)",
+   "ex": "一阵风吹来，很凉快。 Yí zhèn fēng chuīlái, hěn liángkuai. — Seembus angin bertiup, terasa sejuk."
   },
   {
    "id": "3499",
    "h": "支",
    "p": "zhī",
-   "m": "(kata satuan untuk pena, lagu, pasukan)"
+   "m": "(kata satuan untuk pena, lagu, pasukan)",
+   "ex": "借我一支笔，好吗？ Jiè wǒ yì zhī bǐ, hǎo ma? — Boleh pinjam sebatang pena?"
   },
   {
    "id": "3533",
    "h": "重量",
    "p": "zhòngliàng",
-   "m": "berat"
+   "m": "berat",
+   "ex": "行李的重量不能超过二十公斤。 Xíngli de zhòngliàng bù néng chāoguò èrshí gōngjīn. — Berat bagasi tidak boleh melebihi dua puluh kilogram."
   },
   {
    "id": "3583",
    "h": "总数",
    "p": "zǒngshù",
-   "m": "jumlah total"
+   "m": "jumlah total",
+   "ex": "参加活动的总数是两百人。 Cānjiā huódòng de zǒngshù shì liǎngbǎi rén. — Jumlah total peserta kegiatan dua ratus orang."
   }
  ]
 }

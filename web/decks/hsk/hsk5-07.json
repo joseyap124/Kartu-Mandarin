@@ -2,175 +2,203 @@
  "id": "hsk5-07",
  "title": "HSK 5 · Bab 7: Rumah & Barang Sehari-hari (1/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2015",
    "h": "包裹",
    "p": "bāoguǒ",
-   "m": "membungkus; paket, bingkisan"
+   "m": "membungkus; paket, bingkisan",
+   "ex": "我去邮局取包裹。 Wǒ qù yóujú qǔ bāoguǒ. — Aku ke kantor pos mengambil paket."
   },
   {
    "id": "2018",
    "h": "包装",
    "p": "bāozhuāng",
-   "m": "mengemas; kemasan"
+   "m": "mengemas; kemasan",
+   "ex": "这个礼物的包装很漂亮。 Zhège lǐwù de bāozhuāng hěn piàoliang. — Kemasan hadiah ini sangat cantik."
   },
   {
    "id": "2039",
    "h": "被子",
    "p": "bèizi",
-   "m": "selimut"
+   "m": "selimut",
+   "ex": "天冷了，换一床厚被子吧。 Tiān lěng le, huàn yì chuáng hòu bèizi ba. — Cuaca dingin, ganti dengan selimut tebal."
   },
   {
    "id": "2071",
    "h": "玻璃",
    "p": "bōli",
-   "m": "kaca"
+   "m": "kaca",
+   "ex": "小心，地上有玻璃。 Xiǎoxīn, dì shang yǒu bōli. — Hati-hati, ada kaca di lantai."
   },
   {
    "id": "2102",
    "h": "叉子",
    "p": "chāzi",
-   "m": "garpu"
+   "m": "garpu",
+   "ex": "吃西餐要用刀和叉子。 Chī xīcān yào yòng dāo hé chāzi. — Makan masakan Barat pakai pisau dan garpu."
   },
   {
    "id": "2154",
    "h": "池",
    "p": "chí",
-   "m": "kolam"
+   "m": "kolam",
+   "ex": "公园里有一个小池子。 Gōngyuán li yǒu yí ge xiǎo chízi. — Di taman ada kolam kecil."
   },
   {
    "id": "2156",
    "h": "尺子",
    "p": "chǐzi",
-   "m": "penggaris"
+   "m": "penggaris",
+   "ex": "借我用一下你的尺子。 Jiè wǒ yòng yíxià nǐ de chǐzi. — Pinjam penggarismu sebentar."
   },
   {
    "id": "2188",
    "h": "窗台",
    "p": "chuāngtái",
-   "m": "ambang jendela"
+   "m": "ambang jendela",
+   "ex": "窗台上放着几盆花。 Chuāngtái shang fàngzhe jǐ pén huā. — Di ambang jendela ada beberapa pot bunga."
   },
   {
    "id": "2189",
    "h": "床单",
    "p": "chuángdān",
-   "m": "seprai"
+   "m": "seprai",
+   "ex": "我每周换一次床单。 Wǒ měi zhōu huàn yí cì chuángdān. — Aku ganti seprai seminggu sekali."
   },
   {
    "id": "2213",
    "h": "打扮",
    "p": "dǎban",
-   "m": "berdandan"
+   "m": "berdandan",
+   "ex": "她打扮得很漂亮。 Tā dǎban de hěn piàoliang. — Dia berdandan dengan sangat cantik."
   },
   {
    "id": "2260",
    "h": "灯光",
    "p": "dēngguāng",
-   "m": "cahaya lampu"
+   "m": "cahaya lampu",
+   "ex": "舞台上的灯光很美。 Wǔtái shang de dēngguāng hěn měi. — Cahaya lampu di panggung sangat indah."
   },
   {
    "id": "2278",
    "h": "电池",
    "p": "diànchí",
-   "m": "baterai"
+   "m": "baterai",
+   "ex": "手机电池没电了。 Shǒujī diànchí méi diàn le. — Baterai ponselnya habis."
   },
   {
    "id": "2280",
    "h": "电器",
    "p": "diànqì",
-   "m": "alat listrik, elektronik rumah tangga"
+   "m": "alat listrik, elektronik rumah tangga",
+   "ex": "这家商店卖各种电器。 Zhè jiā shāngdiàn mài gè zhǒng diànqì. — Toko ini menjual berbagai alat elektronik."
   },
   {
    "id": "2368",
    "h": "服装",
    "p": "fúzhuāng",
-   "m": "busana, pakaian"
+   "m": "busana, pakaian",
+   "ex": "这家店的服装很时尚。 Zhè jiā diàn de fúzhuāng hěn shíshàng. — Busana di toko ini sangat modis."
   },
   {
    "id": "2381",
    "h": "盖",
    "p": "gài",
-   "m": "tutup; menutup; membangun"
+   "m": "tutup; menutup; membangun",
+   "ex": "这里要盖一座新学校。 Zhèli yào gài yí zuò xīn xuéxiào. — Di sini akan dibangun sekolah baru."
   },
   {
    "id": "2410",
    "h": "工具",
    "p": "gōngjù",
-   "m": "alat, perkakas"
+   "m": "alat, perkakas",
+   "ex": "手机是很重要的工具。 Shǒujī shì hěn zhòngyào de gōngjù. — Ponsel adalah alat yang sangat penting."
   },
   {
    "id": "2417",
    "h": "公寓",
    "p": "gōngyù",
-   "m": "apartemen"
+   "m": "apartemen",
+   "ex": "我住在一套小公寓里。 Wǒ zhù zài yí tào xiǎo gōngyù li. — Aku tinggal di sebuah apartemen kecil."
   },
   {
    "id": "2447",
    "h": "柜子",
    "p": "guìzi",
-   "m": "lemari"
+   "m": "lemari",
+   "ex": "衣服在柜子里。 Yīfu zài guìzi li. — Bajunya ada di dalam lemari."
   },
   {
    "id": "2449",
    "h": "锅",
    "p": "guō",
-   "m": "panci, wajan"
+   "m": "panci, wajan",
+   "ex": "锅里的水开了。 Guō li de shuǐ kāi le. — Air di panci sudah mendidih."
   },
   {
    "id": "2539",
    "h": "系",
    "p": "jì",
-   "m": "mengikat (tali, dasi)"
+   "m": "mengikat (tali, dasi)",
+   "ex": "他不会系领带。 Tā bú huì jì lǐngdài. — Dia tidak bisa mengikat dasi."
   },
   {
    "id": "2552",
    "h": "家电",
    "p": "jiādiàn",
-   "m": "peralatan listrik rumah tangga"
+   "m": "peralatan listrik rumah tangga",
+   "ex": "我们买了一些新家电。 Wǒmen mǎile yìxiē xīn jiādiàn. — Kami membeli beberapa alat elektronik rumah tangga baru."
   },
   {
    "id": "2557",
    "h": "家务",
    "p": "jiāwù",
-   "m": "pekerjaan rumah tangga"
+   "m": "pekerjaan rumah tangga",
+   "ex": "周末我帮妈妈做家务。 Zhōumò wǒ bāng māma zuò jiāwù. — Akhir pekan aku membantu ibu mengerjakan pekerjaan rumah."
   },
   {
    "id": "2568",
    "h": "剪刀",
    "p": "jiǎndāo",
-   "m": "gunting"
+   "m": "gunting",
+   "ex": "请把剪刀递给我。 Qǐng bǎ jiǎndāo dì gěi wǒ. — Tolong berikan guntingnya padaku."
   },
   {
    "id": "2674",
    "h": "口袋",
    "p": "kǒudai",
-   "m": "kantong, saku"
+   "m": "kantong, saku",
+   "ex": "钥匙在我口袋里。 Yàoshi zài wǒ kǒudai li. — Kuncinya ada di sakuku."
   },
   {
    "id": "2723",
    "h": "铃",
    "p": "líng",
-   "m": "bel, lonceng"
+   "m": "bel, lonceng",
+   "ex": "下课铃响了。 Xià kè líng xiǎng le. — Bel pulang pelajaran berbunyi."
   },
   {
    "id": "2726",
    "h": "领带",
    "p": "lǐngdài",
-   "m": "dasi"
+   "m": "dasi",
+   "ex": "他今天系了一条红领带。 Tā jīntiān jìle yì tiáo hóng lǐngdài. — Hari ini dia memakai dasi merah."
   },
   {
    "id": "2794",
    "h": "闹钟",
    "p": "nàozhōng",
-   "m": "jam weker"
+   "m": "jam weker",
+   "ex": "我的闹钟没响。 Wǒ de nàozhōng méi xiǎng. — Jam wekerku tidak berbunyi."
   },
   {
    "id": "2802",
    "h": "牛仔裤",
    "p": "niúzǎikù",
-   "m": "celana jin"
+   "m": "celana jin",
+   "ex": "他喜欢穿牛仔裤。 Tā xǐhuan chuān niúzǎikù. — Dia suka memakai celana jin."
   }
  ]
 }

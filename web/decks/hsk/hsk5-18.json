@@ -2,271 +2,315 @@
  "id": "hsk5-18",
  "title": "HSK 5 · Bab 18: Pekerjaan & Bisnis (2/2)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2774",
    "h": "名牌",
    "p": "míngpái",
-   "m": "merek terkenal"
+   "m": "merek terkenal",
+   "ex": "他只穿名牌衣服。 Tā zhǐ chuān míngpái yīfu. — Dia hanya memakai baju merek terkenal."
   },
   {
    "id": "2775",
    "h": "名片",
    "p": "míngpiàn",
-   "m": "kartu nama"
+   "m": "kartu nama",
+   "ex": "这是我的名片，有事请联系我。 Zhè shì wǒ de míngpiàn, yǒu shì qǐng liánxì wǒ. — Ini kartu namaku, kalau ada perlu silakan hubungi aku."
   },
   {
    "id": "2804",
    "h": "农民",
    "p": "nóngmín",
-   "m": "petani"
+   "m": "petani",
+   "ex": "农民们正在田里干活。 Nóngmínmen zhèngzài tián li gàn huó. — Para petani sedang bekerja di sawah."
   },
   {
    "id": "2812",
    "h": "派",
    "p": "pài",
-   "m": "mengutus, mengirim (orang)"
+   "m": "mengutus, mengirim (orang)",
+   "ex": "公司派他去上海工作。 Gōngsī pài tā qù Shànghǎi gōngzuò. — Perusahaan mengutusnya bekerja di Shanghai."
   },
   {
    "id": "2817",
    "h": "培训",
    "p": "péixùn",
-   "m": "melatih; pelatihan"
+   "m": "melatih; pelatihan",
+   "ex": "新员工要参加三天培训。 Xīn yuángōng yào cānjiā sān tiān péixùn. — Karyawan baru harus mengikuti pelatihan tiga hari."
   },
   {
    "id": "2820",
    "h": "配合",
    "p": "pèihé",
-   "m": "bekerja sama, berkoordinasi"
+   "m": "bekerja sama, berkoordinasi",
+   "ex": "请大家配合我们的工作。 Qǐng dàjiā pèihé wǒmen de gōngzuò. — Mohon semua bekerja sama dengan kami."
   },
   {
    "id": "2833",
    "h": "品牌",
    "p": "pǐnpái",
-   "m": "merek"
+   "m": "merek",
+   "ex": "你喜欢哪个品牌的手机？ Nǐ xǐhuan nǎge pǐnpái de shǒujī? — Kamu suka ponsel merek apa?"
   },
   {
    "id": "2836",
    "h": "聘请",
    "p": "pìnqǐng",
-   "m": "mempekerjakan, merekrut"
+   "m": "mempekerjakan, merekrut",
+   "ex": "公司聘请了一位外国专家。 Gōngsī pìnqǐngle yí wèi wàiguó zhuānjiā. — Perusahaan merekrut seorang ahli asing."
   },
   {
    "id": "2856",
    "h": "企业",
    "p": "qǐyè",
-   "m": "perusahaan"
+   "m": "perusahaan",
+   "ex": "他在一家大企业工作。 Tā zài yì jiā dà qǐyè gōngzuò. — Dia bekerja di sebuah perusahaan besar."
   },
   {
    "id": "2859",
    "h": "签",
    "p": "qiān",
-   "m": "menandatangani"
+   "m": "menandatangani",
+   "ex": "请在这里签上你的名字。 Qǐng zài zhèli qiānshang nǐ de míngzi. — Silakan tanda tangani namamu di sini."
   },
   {
    "id": "2860",
    "h": "签订",
    "p": "qiāndìng",
-   "m": "menandatangani (perjanjian)"
+   "m": "menandatangani (perjanjian)",
+   "ex": "两家公司签订了合同。 Liǎng jiā gōngsī qiāndìngle hétóng. — Dua perusahaan menandatangani kontrak."
   },
   {
    "id": "2861",
    "h": "签名",
    "p": "qiānmíng",
-   "m": "menandatangani; tanda tangan"
+   "m": "menandatangani; tanda tangan",
+   "ex": "我请那位作家签名。 Wǒ qǐng nà wèi zuòjiā qiānmíng. — Aku meminta tanda tangan penulis itu."
   },
   {
    "id": "2862",
    "h": "签字",
    "p": "qiānzì",
-   "m": "menandatangani; tanda tangan"
+   "m": "menandatangani; tanda tangan",
+   "ex": "这份文件需要经理签字。 Zhè fèn wénjiàn xūyào jīnglǐ qiānzì. — Dokumen ini perlu ditandatangani manajer."
   },
   {
    "id": "2917",
    "h": "人才",
    "p": "réncái",
-   "m": "orang berbakat, talenta"
+   "m": "orang berbakat, talenta",
+   "ex": "公司需要更多的人才。 Gōngsī xūyào gèng duō de réncái. — Perusahaan membutuhkan lebih banyak orang berbakat."
   },
   {
    "id": "2959",
    "h": "商人",
    "p": "shāngrén",
-   "m": "pedagang, pengusaha"
+   "m": "pedagang, pengusaha",
+   "ex": "他是一个成功的商人。 Tā shì yí ge chénggōng de shāngrén. — Dia adalah pengusaha yang sukses."
   },
   {
    "id": "2960",
    "h": "商务",
    "p": "shāngwù",
-   "m": "urusan bisnis"
+   "m": "urusan bisnis",
+   "ex": "他这次来中国是为了商务。 Tā zhè cì lái Zhōngguó shì wèile shāngwù. — Kedatangannya ke Tiongkok kali ini untuk urusan bisnis."
   },
   {
    "id": "2974",
    "h": "设立",
    "p": "shèlì",
-   "m": "mendirikan"
+   "m": "mendirikan",
+   "ex": "学校设立了奖学金。 Xuéxiào shèlìle jiǎngxuéjīn. — Sekolah mendirikan program beasiswa."
   },
   {
    "id": "2990",
    "h": "生产",
    "p": "shēngchǎn",
-   "m": "memproduksi; produksi"
+   "m": "memproduksi; produksi",
+   "ex": "这个工厂生产汽车。 Zhège gōngchǎng shēngchǎn qìchē. — Pabrik ini memproduksi mobil."
   },
   {
    "id": "3009",
    "h": "失业",
    "p": "shīyè",
-   "m": "kehilangan pekerjaan, menganggur"
+   "m": "kehilangan pekerjaan, menganggur",
+   "ex": "他失业半年了。 Tā shīyè bàn nián le. — Dia sudah menganggur setengah tahun."
   },
   {
    "id": "3017",
    "h": "实施",
    "p": "shíshī",
-   "m": "melaksanakan"
+   "m": "melaksanakan",
+   "ex": "新规定下个月开始实施。 Xīn guīdìng xià ge yuè kāishǐ shíshī. — Peraturan baru mulai dilaksanakan bulan depan."
   },
   {
    "id": "3019",
    "h": "实习",
    "p": "shíxí",
-   "m": "magang, praktik kerja"
+   "m": "magang, praktik kerja",
+   "ex": "暑假我在一家公司实习。 Shǔjià wǒ zài yì jiā gōngsī shíxí. — Saat libur musim panas aku magang di sebuah perusahaan."
   },
   {
    "id": "3021",
    "h": "实行",
    "p": "shíxíng",
-   "m": "menjalankan, memberlakukan"
+   "m": "menjalankan, memberlakukan",
+   "ex": "这个城市实行垃圾分类。 Zhège chéngshì shíxíng lājī fēnlèi. — Kota ini memberlakukan pemilahan sampah."
   },
   {
    "id": "3040",
    "h": "事业",
    "p": "shìyè",
-   "m": "karier, usaha"
+   "m": "karier, usaha",
+   "ex": "他把全部精力都放在事业上。 Tā bǎ quánbù jīnglì dōu fàng zài shìyè shang. — Dia mencurahkan seluruh tenaganya untuk kariernya."
   },
   {
    "id": "3157",
    "h": "团队",
    "p": "tuánduì",
-   "m": "tim"
+   "m": "tim",
+   "ex": "我们是一个很好的团队。 Wǒmen shì yí ge hěn hǎo de tuánduì. — Kita adalah tim yang sangat baik."
   },
   {
    "id": "3165",
    "h": "退休",
    "p": "tuìxiū",
-   "m": "pensiun"
+   "m": "pensiun",
+   "ex": "我爸爸明年退休。 Wǒ bàba míngnián tuìxiū. — Ayahku pensiun tahun depan."
   },
   {
    "id": "3258",
    "h": "项目",
    "p": "xiàngmù",
-   "m": "proyek, cabang (olahraga)"
+   "m": "proyek, cabang (olahraga)",
+   "ex": "这个项目明年完成。 Zhège xiàngmù míngnián wánchéng. — Proyek ini selesai tahun depan."
   },
   {
    "id": "3274",
    "h": "协议",
    "p": "xiéyì",
-   "m": "menyepakati; perjanjian"
+   "m": "menyepakati; perjanjian",
+   "ex": "双方签订了合作协议。 Shuāngfāng qiāndìngle hézuò xiéyì. — Kedua pihak menandatangani perjanjian kerja sama."
   },
   {
    "id": "3344",
    "h": "业务",
    "p": "yèwù",
-   "m": "urusan bisnis, pekerjaan"
+   "m": "urusan bisnis, pekerjaan",
+   "ex": "公司的业务越来越多。 Gōngsī de yèwù yuè lái yuè duō. — Urusan bisnis perusahaan semakin banyak."
   },
   {
    "id": "3374",
    "h": "引进",
    "p": "yǐnjìn",
-   "m": "memperkenalkan dari luar, mengimpor"
+   "m": "memperkenalkan dari luar, mengimpor",
+   "ex": "公司引进了新的技术。 Gōngsī yǐnjìnle xīn de jìshù. — Perusahaan memperkenalkan teknologi baru dari luar."
   },
   {
    "id": "3381",
    "h": "营业",
    "p": "yíngyè",
-   "m": "beroperasi, buka (usaha)"
+   "m": "beroperasi, buka (usaha)",
+   "ex": "这家商店二十四小时营业。 Zhè jiā shāngdiàn èrshísì xiǎoshí yíngyè. — Toko ini buka dua puluh empat jam."
   },
   {
    "id": "3392",
    "h": "用户",
    "p": "yònghù",
-   "m": "pengguna"
+   "m": "pengguna",
+   "ex": "这个软件有一亿用户。 Zhège ruǎnjiàn yǒu yí yì yònghù. — Aplikasi ini punya seratus juta pengguna."
   },
   {
    "id": "3432",
    "h": "员工",
    "p": "yuángōng",
-   "m": "karyawan"
+   "m": "karyawan",
+   "ex": "公司有两百多名员工。 Gōngsī yǒu liǎngbǎi duō míng yuángōng. — Perusahaan punya lebih dari dua ratus karyawan."
   },
   {
    "id": "3478",
    "h": "召开",
    "p": "zhàokāi",
-   "m": "menyelenggarakan (rapat)"
+   "m": "menyelenggarakan (rapat)",
+   "ex": "公司明天召开大会。 Gōngsī míngtiān zhàokāi dàhuì. — Perusahaan menyelenggarakan rapat besar besok."
   },
   {
    "id": "3503",
    "h": "职场",
    "p": "zhíchǎng",
-   "m": "dunia kerja"
+   "m": "dunia kerja",
+   "ex": "刚进入职场的人要多学习。 Gāng jìnrù zhíchǎng de rén yào duō xuéxí. — Orang yang baru masuk dunia kerja harus banyak belajar."
   },
   {
    "id": "3504",
    "h": "职工",
    "p": "zhígōng",
-   "m": "karyawan, staf"
+   "m": "karyawan, staf",
+   "ex": "工厂有五百名职工。 Gōngchǎng yǒu wǔbǎi míng zhígōng. — Pabrik punya lima ratus karyawan."
   },
   {
    "id": "3505",
    "h": "执行",
    "p": "zhíxíng",
-   "m": "melaksanakan"
+   "m": "melaksanakan",
+   "ex": "大家必须执行这个规定。 Dàjiā bìxū zhíxíng zhège guīdìng. — Semua orang wajib melaksanakan peraturan ini."
   },
   {
    "id": "3518",
    "h": "制造",
    "p": "zhìzào",
-   "m": "memproduksi, membuat"
+   "m": "memproduksi, membuat",
+   "ex": "这家工厂制造汽车零件。 Zhè jiā gōngchǎng zhìzào qìchē língjiàn. — Pabrik ini memproduksi suku cadang mobil."
   },
   {
    "id": "3519",
    "h": "制作",
    "p": "zhìzuò",
-   "m": "membuat, memproduksi"
+   "m": "membuat, memproduksi",
+   "ex": "孩子们自己制作了贺卡。 Háizimen zìjǐ zhìzuòle hèkǎ. — Anak-anak membuat kartu ucapan sendiri."
   },
   {
    "id": "3541",
    "h": "主持",
    "p": "zhǔchí",
-   "m": "memimpin, menjadi pembawa acara"
+   "m": "memimpin, menjadi pembawa acara",
+   "ex": "今天的晚会由她主持。 Jīntiān de wǎnhuì yóu tā zhǔchí. — Pesta malam ini dipandu olehnya."
   },
   {
    "id": "3545",
    "h": "主任",
    "p": "zhǔrèn",
-   "m": "direktur, kepala"
+   "m": "direktur, kepala",
+   "ex": "他是我们部门的主任。 Tā shì wǒmen bùmén de zhǔrèn. — Dia adalah kepala bagian kami."
   },
   {
    "id": "3556",
    "h": "专家",
    "p": "zhuānjiā",
-   "m": "ahli, pakar"
+   "m": "ahli, pakar",
+   "ex": "他是这方面的专家。 Tā shì zhè fāngmiàn de zhuānjiā. — Dia adalah pakar di bidang ini."
   },
   {
    "id": "3567",
    "h": "资格",
    "p": "zīgé",
-   "m": "kualifikasi"
+   "m": "kualifikasi",
+   "ex": "他没有参加比赛的资格。 Tā méiyǒu cānjiā bǐsài de zīgé. — Dia tidak punya kualifikasi untuk ikut lomba."
   },
   {
    "id": "3581",
    "h": "总部",
    "p": "zǒngbù",
-   "m": "kantor pusat"
+   "m": "kantor pusat",
+   "ex": "公司的总部在北京。 Gōngsī de zǒngbù zài Běijīng. — Kantor pusat perusahaan ada di Beijing."
   },
   {
    "id": "3593",
    "h": "组织",
    "p": "zǔzhī",
-   "m": "mengorganisasi; organisasi"
+   "m": "mengorganisasi; organisasi",
+   "ex": "这次活动是学生会组织的。 Zhè cì huódòng shì xuéshenghuì zǔzhī de. — Kegiatan ini diorganisasi oleh dewan siswa."
   }
  ]
 }

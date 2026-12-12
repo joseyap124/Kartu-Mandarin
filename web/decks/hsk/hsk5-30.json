@@ -2,211 +2,245 @@
  "id": "hsk5-30",
  "title": "HSK 5 · Bab 30: Berpikir & Berbicara (2/3)",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2535",
    "h": "急需",
    "p": "jíxū",
-   "m": "sangat membutuhkan"
+   "m": "sangat membutuhkan",
+   "ex": "灾区急需食品和水。 Zāiqū jíxū shípǐn hé shuǐ. — Daerah bencana sangat membutuhkan makanan dan air."
   },
   {
    "id": "2549",
    "h": "记忆",
    "p": "jìyì",
-   "m": "mengingat; ingatan"
+   "m": "mengingat; ingatan",
+   "ex": "这段记忆让我很难忘。 Zhè duàn jìyì ràng wǒ hěn nánwàng. — Kenangan ini sulit kulupakan."
   },
   {
    "id": "2581",
    "h": "讲话",
    "p": "jiǎnghuà",
-   "m": "pidato, ceramah"
+   "m": "pidato, ceramah",
+   "ex": "校长的讲话很精彩。 Xiàozhǎng de jiǎnghuà hěn jīngcǎi. — Pidato kepala sekolah sangat bagus."
   },
   {
    "id": "2584",
    "h": "讲述",
    "p": "jiǎngshù",
-   "m": "menceritakan"
+   "m": "menceritakan",
+   "ex": "这本书讲述了一个爱情故事。 Zhè běn shū jiǎngshùle yí ge àiqíng gùshi. — Buku ini menceritakan sebuah kisah cinta."
   },
   {
    "id": "2603",
    "h": "结论",
    "p": "jiélùn",
-   "m": "kesimpulan"
+   "m": "kesimpulan",
+   "ex": "现在还不能下结论。 Xiànzài hái bù néng xià jiélùn. — Sekarang belum bisa menarik kesimpulan."
   },
   {
    "id": "2641",
    "h": "据说",
    "p": "jùshuō",
-   "m": "katanya, konon"
+   "m": "katanya, konon",
+   "ex": "据说这家饭馆的菜很好吃。 Jùshuō zhè jiā fànguǎn de cài hěn hǎochī. — Katanya masakan rumah makan ini sangat enak."
   },
   {
    "id": "2648",
    "h": "决心",
    "p": "juéxīn",
-   "m": "tekad; bertekad"
+   "m": "tekad; bertekad",
+   "ex": "我下决心要学好中文。 Wǒ xià juéxīn yào xuéhǎo Zhōngwén. — Aku bertekad belajar bahasa Mandarin dengan baik."
   },
   {
    "id": "2659",
    "h": "看作",
    "p": "kànzuò",
-   "m": "menganggap sebagai"
+   "m": "menganggap sebagai",
+   "ex": "我把她看作自己的妹妹。 Wǒ bǎ tā kànzuò zìjǐ de mèimei. — Aku menganggapnya sebagai adikku sendiri."
   },
   {
    "id": "2669",
    "h": "客观",
    "p": "kèguān",
-   "m": "objektif"
+   "m": "objektif",
+   "ex": "我们要客观地看问题。 Wǒmen yào kèguān de kàn wèntí. — Kita harus melihat masalah secara objektif."
   },
   {
    "id": "2701",
    "h": "理论",
    "p": "lǐlùn",
-   "m": "teori; berdebat"
+   "m": "teori; berdebat",
+   "ex": "这个理论很难懂。 Zhège lǐlùn hěn nán dǒng. — Teori ini sulit dipahami."
   },
   {
    "id": "2703",
    "h": "理由",
    "p": "lǐyóu",
-   "m": "alasan"
+   "m": "alasan",
+   "ex": "你迟到的理由是什么？ Nǐ chídào de lǐyóu shì shénme? — Apa alasanmu terlambat?"
   },
   {
    "id": "2747",
    "h": "逻辑",
    "p": "luójí",
-   "m": "logika"
+   "m": "logika",
+   "ex": "你的话没有逻辑。 Nǐ de huà méiyǒu luójí. — Perkataanmu tidak logis."
   },
   {
    "id": "2754",
    "h": "矛盾",
    "p": "máodùn",
-   "m": "kontradiksi; bertentangan"
+   "m": "kontradiksi; bertentangan",
+   "ex": "他说的话前后矛盾。 Tā shuō de huà qiánhòu máodùn. — Perkataannya saling bertentangan."
   },
   {
    "id": "2755",
    "h": "没法儿",
    "p": "méifǎr",
-   "m": "tidak bisa, tidak ada cara"
+   "m": "tidak bisa, tidak ada cara",
+   "ex": "雨太大了，没法儿出门。 Yǔ tài dà le, méifǎr chūmén. — Hujan terlalu deras, tidak bisa keluar rumah."
   },
   {
    "id": "2771",
    "h": "描述",
    "p": "miáoshù",
-   "m": "menggambarkan"
+   "m": "menggambarkan",
+   "ex": "请描述一下那个人的样子。 Qǐng miáoshù yíxià nàge rén de yàngzi. — Tolong gambarkan rupa orang itu."
   },
   {
    "id": "2829",
    "h": "骗",
    "p": "piàn",
-   "m": "menipu"
+   "m": "menipu",
+   "ex": "你别骗我了。 Nǐ bié piàn wǒ le. — Jangan bohongi aku lagi."
   },
   {
    "id": "2838",
    "h": "评",
    "p": "píng",
-   "m": "menilai"
+   "m": "menilai",
+   "ex": "他被评为优秀学生。 Tā bèi píngwéi yōuxiù xuésheng. — Dia dinilai sebagai siswa teladan."
   },
   {
    "id": "2842",
    "h": "评价",
    "p": "píngjià",
-   "m": "menilai; penilaian"
+   "m": "menilai; penilaian",
+   "ex": "大家对他的评价很高。 Dàjiā duì tā de píngjià hěn gāo. — Penilaian semua orang terhadapnya sangat tinggi."
   },
   {
    "id": "2850",
    "h": "期待",
    "p": "qīdài",
-   "m": "menantikan"
+   "m": "menantikan",
+   "ex": "我很期待和你见面。 Wǒ hěn qīdài hé nǐ jiànmiàn. — Aku sangat menantikan bertemu denganmu."
   },
   {
    "id": "2871",
    "h": "强调",
    "p": "qiángdiào",
-   "m": "menekankan"
+   "m": "menekankan",
+   "ex": "老师强调了这个问题的重要性。 Lǎoshī qiángdiàole zhège wèntí de zhòngyàoxìng. — Guru menekankan pentingnya masalah ini."
   },
   {
    "id": "2892",
    "h": "请教",
    "p": "qǐngjiào",
-   "m": "meminta petunjuk"
+   "m": "meminta petunjuk",
+   "ex": "我想向您请教一个问题。 Wǒ xiǎng xiàng nín qǐngjiào yí ge wèntí. — Saya ingin meminta petunjuk Anda tentang satu masalah."
   },
   {
    "id": "2893",
    "h": "请求",
    "p": "qǐngqiú",
-   "m": "memohon; permohonan"
+   "m": "memohon; permohonan",
+   "ex": "他拒绝了我的请求。 Tā jùjuéle wǒ de qǐngqiú. — Dia menolak permohonanku."
   },
   {
    "id": "2904",
    "h": "劝",
    "p": "quàn",
-   "m": "membujuk, menasihati"
+   "m": "membujuk, menasihati",
+   "ex": "我劝他别抽烟了。 Wǒ quàn tā bié chōuyān le. — Aku menasihatinya untuk berhenti merokok."
   },
   {
    "id": "2907",
    "h": "确定",
    "p": "quèdìng",
-   "m": "pasti; memastikan"
+   "m": "pasti; memastikan",
+   "ex": "时间还没确定。 Shíjiān hái méi quèdìng. — Waktunya belum pasti."
   },
   {
    "id": "2908",
    "h": "确认",
    "p": "quèrèn",
-   "m": "mengonfirmasi"
+   "m": "mengonfirmasi",
+   "ex": "请确认你的订单。 Qǐng quèrèn nǐ de dìngdān. — Silakan konfirmasi pesananmu."
   },
   {
    "id": "2929",
    "h": "认",
    "p": "rèn",
-   "m": "mengenali, mengakui"
+   "m": "mengenali, mengakui",
+   "ex": "好久不见，我都认不出你了。 Hǎojiǔ bú jiàn, wǒ dōu rèn bu chū nǐ le. — Lama tidak bertemu, aku sampai tidak mengenalimu."
   },
   {
    "id": "3036",
    "h": "视为",
    "p": "shìwéi",
-   "m": "dianggap sebagai"
+   "m": "dianggap sebagai",
+   "ex": "熊猫被视为中国的国宝。 Xióngmāo bèi shìwéi Zhōngguó de guóbǎo. — Panda dianggap sebagai harta nasional Tiongkok."
   },
   {
    "id": "3048",
    "h": "手段",
    "p": "shǒuduàn",
-   "m": "cara, sarana"
+   "m": "cara, sarana",
+   "ex": "教育是改变命运的重要手段。 Jiàoyù shì gǎibiàn mìngyùn de zhòngyào shǒuduàn. — Pendidikan adalah sarana penting untuk mengubah nasib."
   },
   {
    "id": "3075",
    "h": "说不定",
    "p": "shuōbudìng",
-   "m": "mungkin saja, belum tentu"
+   "m": "mungkin saja, belum tentu",
+   "ex": "说不定他已经到家了。 Shuōbudìng tā yǐjīng dào jiā le. — Mungkin saja dia sudah sampai di rumah."
   },
   {
    "id": "3076",
    "h": "说服",
    "p": "shuōfú",
-   "m": "membujuk, meyakinkan"
+   "m": "membujuk, meyakinkan",
+   "ex": "我终于说服了爸爸。 Wǒ zhōngyú shuōfúle bàba. — Aku akhirnya berhasil meyakinkan ayah."
   },
   {
    "id": "3077",
    "h": "思考",
    "p": "sīkǎo",
-   "m": "berpikir, merenungkan"
+   "m": "berpikir, merenungkan",
+   "ex": "遇到问题要多思考。 Yùdào wèntí yào duō sīkǎo. — Saat menghadapi masalah harus banyak berpikir."
   },
   {
    "id": "3079",
    "h": "思维",
    "p": "sīwéi",
-   "m": "cara berpikir; berpikir"
+   "m": "cara berpikir; berpikir",
+   "ex": "学数学可以锻炼思维。 Xué shùxué kěyǐ duànliàn sīwéi. — Belajar matematika bisa melatih cara berpikir."
   },
   {
    "id": "3080",
    "h": "思想",
    "p": "sīxiǎng",
-   "m": "pemikiran, ide"
+   "m": "pemikiran, ide",
+   "ex": "这本书的思想很深刻。 Zhè běn shū de sīxiǎng hěn shēnkè. — Pemikiran dalam buku ini sangat mendalam."
   },
   {
    "id": "3104",
    "h": "谈话",
    "p": "tánhuà",
-   "m": "bercakap, berbicara"
+   "m": "bercakap, berbicara",
+   "ex": "老师想找你谈话。 Lǎoshī xiǎng zhǎo nǐ tánhuà. — Guru ingin berbicara denganmu."
   }
  ]
 }

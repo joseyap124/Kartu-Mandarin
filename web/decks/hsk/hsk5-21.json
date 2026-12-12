@@ -2,283 +2,329 @@
  "id": "hsk5-21",
  "title": "HSK 5 · Bab 21: Alam, Cuaca & Hewan",
  "desc": "HSK 3.0 (silabus 2025), 45 bab di tingkat 5",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "2034",
    "h": "暴雨",
    "p": "bàoyǔ",
-   "m": "hujan lebat"
+   "m": "hujan lebat",
+   "ex": "明天有暴雨，不要出门。 Míngtiān yǒu bàoyǔ, búyào chūmén. — Besok hujan lebat, jangan keluar rumah."
   },
   {
    "id": "2157",
    "h": "翅膀",
    "p": "chìbǎng",
-   "m": "sayap"
+   "m": "sayap",
+   "ex": "小鸟张开翅膀飞走了。 Xiǎo niǎo zhāngkāi chìbǎng fēi zǒu le. — Burung kecil itu membentangkan sayap lalu terbang."
   },
   {
    "id": "2165",
    "h": "虫子",
    "p": "chóngzi",
-   "m": "serangga, cacing"
+   "m": "serangga, cacing",
+   "ex": "苹果里有一条虫子。 Píngguǒ li yǒu yì tiáo chóngzi. — Di dalam apel ada seekor ulat."
   },
   {
    "id": "2166",
    "h": "宠物",
    "p": "chǒngwù",
-   "m": "hewan peliharaan"
+   "m": "hewan peliharaan",
+   "ex": "你养宠物吗？ Nǐ yǎng chǒngwù ma? — Kamu memelihara hewan peliharaan?"
   },
   {
    "id": "2228",
    "h": "大象",
    "p": "dàxiàng",
-   "m": "gajah"
+   "m": "gajah",
+   "ex": "大象的鼻子很长。 Dàxiàng de bízi hěn cháng. — Belalai gajah sangat panjang."
   },
   {
    "id": "2271",
    "h": "地面",
    "p": "dìmiàn",
-   "m": "permukaan tanah, lantai"
+   "m": "permukaan tanah, lantai",
+   "ex": "地面很滑，小心点儿。 Dìmiàn hěn huá, xiǎoxīn diǎnr. — Lantainya licin, hati-hati."
   },
   {
    "id": "2275",
    "h": "地震",
    "p": "dìzhèn",
-   "m": "gempa bumi"
+   "m": "gempa bumi",
+   "ex": "昨天晚上发生了地震。 Zuótiān wǎnshang fāshēngle dìzhèn. — Tadi malam terjadi gempa bumi."
   },
   {
    "id": "2288",
    "h": "冻",
    "p": "dòng",
-   "m": "membeku, membekukan"
+   "m": "membeku, membekukan",
+   "ex": "天太冷了，水管冻住了。 Tiān tài lěng le, shuǐguǎn dòngzhù le. — Cuaca terlalu dingin, pipa airnya membeku."
   },
   {
    "id": "2289",
    "h": "洞",
    "p": "dòng",
-   "m": "lubang, gua"
+   "m": "lubang, gua",
+   "ex": "墙上有一个洞。 Qiáng shang yǒu yí ge dòng. — Ada sebuah lubang di dinding."
   },
   {
    "id": "2453",
    "h": "果实",
    "p": "guǒshí",
-   "m": "buah, hasil"
+   "m": "buah, hasil",
+   "ex": "秋天，树上结满了果实。 Qiūtiān, shù shang jiēmǎnle guǒshí. — Di musim gugur, pohon penuh dengan buah."
   },
   {
    "id": "2478",
    "h": "河流",
    "p": "héliú",
-   "m": "sungai"
+   "m": "sungai",
+   "ex": "这条河流很长。 Zhè tiáo héliú hěn cháng. — Sungai ini sangat panjang."
   },
   {
    "id": "2484",
    "h": "猴子",
    "p": "hóuzi",
-   "m": "monyet"
+   "m": "monyet",
+   "ex": "猴子在树上跳来跳去。 Hóuzi zài shù shang tiào lái tiào qù. — Monyet melompat ke sana kemari di pohon."
   },
   {
    "id": "2489",
    "h": "湖",
    "p": "hú",
-   "m": "danau"
+   "m": "danau",
+   "ex": "湖边的风景很美。 Hú biān de fēngjǐng hěn měi. — Pemandangan di tepi danau sangat indah."
   },
   {
    "id": "2490",
    "h": "蝴蝶",
    "p": "húdié",
-   "m": "kupu-kupu"
+   "m": "kupu-kupu",
+   "ex": "花园里有很多蝴蝶。 Huāyuán li yǒu hěn duō húdié. — Di taman ada banyak kupu-kupu."
   },
   {
    "id": "2506",
    "h": "黄金",
    "p": "huángjīn",
-   "m": "emas"
+   "m": "emas",
+   "ex": "黄金的价格又涨了。 Huángjīn de jiàgé yòu zhǎng le. — Harga emas naik lagi."
   },
   {
    "id": "2586",
    "h": "降水",
    "p": "jiàngshuǐ",
-   "m": "curah hujan"
+   "m": "curah hujan",
+   "ex": "今年的降水比去年少。 Jīnnián de jiàngshuǐ bǐ qùnián shǎo. — Curah hujan tahun ini lebih sedikit dari tahun lalu."
   },
   {
    "id": "2587",
    "h": "浇",
    "p": "jiāo",
-   "m": "menyiram"
+   "m": "menyiram",
+   "ex": "我每天给花浇水。 Wǒ měi tiān gěi huā jiāo shuǐ. — Aku menyiram bunga setiap hari."
   },
   {
    "id": "2672",
    "h": "空中",
    "p": "kōngzhōng",
-   "m": "di udara"
+   "m": "di udara",
+   "ex": "风筝在空中飞。 Fēngzheng zài kōngzhōng fēi. — Layang-layang terbang di udara."
   },
   {
    "id": "2680",
    "h": "昆虫",
    "p": "kūnchóng",
-   "m": "serangga"
+   "m": "serangga",
+   "ex": "夏天昆虫特别多。 Xiàtiān kūnchóng tèbié duō. — Di musim panas serangga sangat banyak."
   },
   {
    "id": "2736",
    "h": "龙",
    "p": "lóng",
-   "m": "naga"
+   "m": "naga",
+   "ex": "龙是中国文化的象征。 Lóng shì Zhōngguó wénhuà de xiàngzhēng. — Naga adalah simbol budaya Tiongkok."
   },
   {
    "id": "2756",
    "h": "玫瑰",
    "p": "méigui",
-   "m": "mawar"
+   "m": "mawar",
+   "ex": "他送给她一束玫瑰。 Tā sòng gěi tā yí shù méigui. — Dia memberinya seikat bunga mawar."
   },
   {
    "id": "2787",
    "h": "木头",
    "p": "mùtou",
-   "m": "kayu"
+   "m": "kayu",
+   "ex": "这张桌子是木头做的。 Zhè zhāng zhuōzi shì mùtou zuò de. — Meja ini terbuat dari kayu."
   },
   {
    "id": "2805",
    "h": "农业",
    "p": "nóngyè",
-   "m": "pertanian"
+   "m": "pertanian",
+   "ex": "这个国家的农业很发达。 Zhège guójiā de nóngyè hěn fādá. — Pertanian negara ini sangat maju."
   },
   {
    "id": "2911",
    "h": "燃烧",
    "p": "ránshāo",
-   "m": "terbakar"
+   "m": "terbakar",
+   "ex": "木头燃烧得很快。 Mùtou ránshāo de hěn kuài. — Kayu terbakar dengan cepat."
   },
   {
    "id": "2944",
    "h": "沙漠",
    "p": "shāmò",
-   "m": "gurun"
+   "m": "gurun",
+   "ex": "沙漠里很少下雨。 Shāmò li hěn shǎo xià yǔ. — Di gurun jarang turun hujan."
   },
   {
    "id": "2945",
    "h": "沙子",
    "p": "shāzi",
-   "m": "pasir"
+   "m": "pasir",
+   "ex": "孩子们在海边玩沙子。 Háizimen zài hǎibiān wán shāzi. — Anak-anak bermain pasir di tepi pantai."
   },
   {
    "id": "2947",
    "h": "晒",
    "p": "shài",
-   "m": "menjemur, berjemur"
+   "m": "menjemur, berjemur",
+   "ex": "天气好，我们把被子拿出去晒晒。 Tiānqì hǎo, wǒmen bǎ bèizi ná chuqu shàishai. — Cuaca bagus, ayo kita jemur selimut di luar."
   },
   {
    "id": "2969",
    "h": "蛇",
    "p": "shé",
-   "m": "ular"
+   "m": "ular",
+   "ex": "我最怕蛇了。 Wǒ zuì pà shé le. — Aku paling takut ular."
   },
   {
    "id": "2994",
    "h": "升温",
    "p": "shēngwēn",
-   "m": "suhu naik"
+   "m": "suhu naik",
+   "ex": "明天开始升温了。 Míngtiān kāishǐ shēngwēn le. — Mulai besok suhu naik."
   },
   {
    "id": "2997",
    "h": "生长",
    "p": "shēngzhǎng",
-   "m": "tumbuh"
+   "m": "tumbuh",
+   "ex": "这种植物生长得很快。 Zhè zhǒng zhíwù shēngzhǎng de hěn kuài. — Tanaman ini tumbuh dengan cepat."
   },
   {
    "id": "3018",
    "h": "石头",
    "p": "shítou",
-   "m": "batu"
+   "m": "batu",
+   "ex": "河里有很多石头。 Hé li yǒu hěn duō shítou. — Di sungai ada banyak batu."
   },
   {
    "id": "3068",
    "h": "树木",
    "p": "shùmù",
-   "m": "pepohonan"
+   "m": "pepohonan",
+   "ex": "山上的树木都绿了。 Shān shang de shùmù dōu lǜ le. — Pepohonan di gunung sudah hijau."
   },
   {
    "id": "3071",
    "h": "水分",
    "p": "shuǐfèn",
-   "m": "kadar air"
+   "m": "kadar air",
+   "ex": "这种水果的水分很多。 Zhè zhǒng shuǐguǒ de shuǐfèn hěn duō. — Buah ini kadar airnya tinggi."
   },
   {
    "id": "3124",
    "h": "天空",
    "p": "tiānkōng",
-   "m": "langit"
+   "m": "langit",
+   "ex": "天空中飘着白云。 Tiānkōng zhōng piāozhe bái yún. — Di langit melayang awan putih."
   },
   {
    "id": "3125",
    "h": "天上",
    "p": "tiānshàng",
-   "m": "di langit"
+   "m": "di langit",
+   "ex": "天上的星星真多啊。 Tiān shang de xīngxing zhēn duō a. — Bintang di langit banyak sekali."
   },
   {
    "id": "3153",
    "h": "土地",
    "p": "tǔdì",
-   "m": "tanah, lahan"
+   "m": "tanah, lahan",
+   "ex": "这片土地很肥。 Zhè piàn tǔdì hěn féi. — Tanah ini sangat subur."
   },
   {
    "id": "3155",
    "h": "兔子",
    "p": "tùzi",
-   "m": "kelinci"
+   "m": "kelinci",
+   "ex": "兔子喜欢吃胡萝卜。 Tùzi xǐhuan chī húluóbo. — Kelinci suka makan wortel."
   },
   {
    "id": "3192",
    "h": "尾巴",
    "p": "wěiba",
-   "m": "ekor"
+   "m": "ekor",
+   "ex": "小狗高兴地摇尾巴。 Xiǎo gǒu gāoxìng de yáo wěiba. — Anjing kecil itu mengibaskan ekornya dengan gembira."
   },
   {
    "id": "3199",
    "h": "温暖",
    "p": "wēnnuǎn",
-   "m": "hangat; menghangatkan"
+   "m": "hangat; menghangatkan",
+   "ex": "妈妈的话让我感到很温暖。 Māma de huà ràng wǒ gǎndào hěn wēnnuǎn. — Kata-kata ibu membuatku merasa sangat hangat."
   },
   {
    "id": "3215",
    "h": "雾",
    "p": "wù",
-   "m": "kabut"
+   "m": "kabut",
+   "ex": "今天早上雾很大。 Jīntiān zǎoshang wù hěn dà. — Pagi ini kabutnya sangat tebal."
   },
   {
    "id": "3323",
    "h": "鸭子",
    "p": "yāzi",
-   "m": "bebek"
+   "m": "bebek",
+   "ex": "河里有几只鸭子在游泳。 Hé li yǒu jǐ zhī yāzi zài yóuyǒng. — Di sungai ada beberapa ekor bebek berenang."
   },
   {
    "id": "3418",
    "h": "雨水",
    "p": "yǔshuǐ",
-   "m": "air hujan"
+   "m": "air hujan",
+   "ex": "今年的雨水很多。 Jīnnián de yǔshuǐ hěn duō. — Tahun ini curah air hujannya banyak."
   },
   {
    "id": "3530",
    "h": "种子",
    "p": "zhǒngzi",
-   "m": "benih, biji"
+   "m": "benih, biji",
+   "ex": "春天农民们开始播种子。 Chūntiān nóngmínmen kāishǐ bō zhǒngzi. — Di musim semi para petani mulai menabur benih."
   },
   {
    "id": "3534",
    "h": "种植",
    "p": "zhòngzhí",
-   "m": "menanam"
+   "m": "menanam",
+   "ex": "这里的农民主要种植水稻。 Zhèli de nóngmín zhǔyào zhòngzhí shuǐdào. — Petani di sini terutama menanam padi."
   },
   {
    "id": "3536",
    "h": "猪",
    "p": "zhū",
-   "m": "babi"
+   "m": "babi",
+   "ex": "猪是十二生肖之一。 Zhū shì shí’èr shēngxiào zhī yī. — Babi adalah salah satu dari dua belas shio."
   },
   {
    "id": "3539",
    "h": "竹子",
    "p": "zhúzi",
-   "m": "bambu"
+   "m": "bambu",
+   "ex": "熊猫喜欢吃竹子。 Xióngmāo xǐhuan chī zhúzi. — Panda suka makan bambu."
   }
  ]
 }
