@@ -787,3 +787,56 @@ test('suara: a recording heard once plays again without the network', async () =
   assert.deepEqual(errors, []);
   await ctx.close();
 });
+
+test('suara kalimat: optional sentence audio from word recordings, device voice by default', async () => {
+  const { page, errors } = await open();
+  const heard = [];
+  page.on('request', (r) => { const m = /\/audio\/(w|s)\/(.+)\.mp3$/.exec(decodeURIComponent(r.url())); if (m) heard.push(`${m[1]}/${m[2]}`); });
+  const words = [['我', 'Wǒ'], ['叫', 'jiào'], ['小明', 'Xiǎo Míng'], ['，', ','], ['你', 'nǐ'], ['也', 'yě'], ['是', 'shì'], ['学生', 'xuésheng'], ['。', '.']];
+  const press = () => page.evaluate((w) => {
+    const b = document.createElement('button');
+    b.dataset.say = w.map((x) => x[0]).join(''); b.dataset.sw = JSON.stringify(w);
+    document.getElementById('app').append(b); b.click(); b.remove();
+  }, words);
+  await stubSpeech(page);
+  await press();
+  await page.waitForTimeout(400);
+  assert.deepEqual(heard, [], 'the device voice by default');
+  assert.ok((await page.evaluate(() => window.__said)).includes('我叫小明，你也是学生。'));
+  await page.goto(`${URL}#settings`);
+  await page.selectOption('#sentVoice', 'rec');
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).set.sentVoice), 'rec');
+  await stubSpeech(page);
+  await press();
+  await page.waitForTimeout(800);
+  // 你也 nǐ yě is said ní yě; each word from its own pinyin.
+  assert.deepEqual(heard, ['s/wo3', 's/jiao4', 's/xiao3', 's/ming2', 's/ni2', 's/ye3', 's/shi4', 's/xue2', 's/sheng5']);
+  assert.ok(!(await page.evaluate(() => window.speechSynthesis.speaking)));
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('halus: going back returns to the scroll position, a new visit starts at the top', async () => {
+  const { page, errors } = await open(360);
+  await page.locator('.tile').first().click();
+  await page.waitForSelector('.terms li');
+  const deckHash = await page.evaluate(() => location.hash);
+  await page.evaluate(() => window.scrollTo(0, 1200));
+  const y = await page.evaluate(() => window.scrollY);
+  assert.ok(y > 600, `deck page scrolls (${y})`);
+  await page.goto(`${URL}#search`);
+  await page.waitForSelector('#q');
+  await page.goBack();
+  await page.waitForSelector('.terms li');
+  await page.waitForFunction((want) => Math.abs(window.scrollY - want) < 5, y, { timeout: 2000 })
+    .catch(async () => assert.equal(await page.evaluate(() => window.scrollY), y));
+  // Opening the same set again from a link is a new visit.
+  await page.goto(`${URL}#`);
+  await page.waitForSelector('.tile');
+  await page.evaluate((h) => { location.hash = h; }, deckHash);
+  await page.waitForSelector('.terms li');
+  await page.waitForTimeout(100);
+  assert.equal(await page.evaluate(() => window.scrollY), 0);
+  assert.deepEqual(errors, []);
+  await page.close();
+});

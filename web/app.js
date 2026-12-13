@@ -11,7 +11,7 @@ import { searchWords, wordsWithChar, levelOf } from './lib/search.js';
 import { stamp, mergeState, toSyncFile, allLogs, deckKey } from './lib/merge.js';
 import { sentencesOf, tilesFor, orderOk, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
 import { buildExam, grade, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
-import { audioPlan, sylKeys, sameReading } from './lib/audio.js';
+import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
 import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
 
 const KEY = 'kartu-mandarin.v1';
@@ -176,6 +176,7 @@ function ask(msg, yes = 'Hapus') {
 let warnedVoice = false;
 async function speak(text, slow = 0) {
   if (!text) return;
+  stopFiles();
   const rate = slow || S.set.rate || 0.8;
   if (NATIVE && Plugins.TextToSpeech) {
     try {
@@ -237,14 +238,17 @@ async function playFiles(urls, rate = 1) {
   const token = {};
   playingFiles = [];
   playingFiles.token = token;
-  const srcs = await Promise.all(urls.map(fileUrl));
+  // A number in `urls` is a pause in milliseconds (between the phrases of a sentence).
+  const srcs = await Promise.all(urls.map((u) => (typeof u === 'number' ? u : fileUrl(u))));
   if (playingFiles?.token !== token) return;
-  const els = srcs.map((u) => { const a = new Audio(u); a.preload = 'auto'; a.playbackRate = rate; a.preservesPitch = true; return a; });
-  playingFiles = els;
+  const els = srcs.map((u) => { if (typeof u === 'number') return u; const a = new Audio(u); a.preload = 'auto'; a.playbackRate = rate; a.preservesPitch = true; return a; });
+  playingFiles = els.filter((a) => typeof a !== 'number');
+  const mine = playingFiles;
   // Load every piece first, so the syllables of a word follow each other without gaps.
-  await Promise.all(els.map((a) => (a.readyState >= 3 ? null : new Promise((ok, bad) => { a.oncanplaythrough = ok; a.onerror = () => bad(new Error('audio')); setTimeout(ok, 2500); }))));
+  await Promise.all(mine.map((a) => (a.readyState >= 3 ? null : new Promise((ok, bad) => { a.oncanplaythrough = ok; a.onerror = () => bad(new Error('audio')); setTimeout(ok, 2500); }))));
   for (const a of els) {
-    if (playingFiles !== els) return;
+    if (playingFiles !== mine) return;
+    if (typeof a === 'number') { await new Promise((ok) => setTimeout(ok, a / rate)); continue; }
     await new Promise((ok, bad) => { a.onended = ok; a.onerror = () => bad(new Error('audio')); a.play().catch(bad); });
   }
 }
@@ -262,11 +266,38 @@ async function say(h, p, slow = 0) {
   }
   await speak(h, slow);
 }
+/**
+ * Says a sentence. Its words `words` ([[hanzi, pinyin], ...], from the graded readings) are put
+ * together from recordings when Pengaturan → Suara kalimat asks for it and every word has one;
+ * otherwise, and by default, the device voice reads `zh`, which sounds more natural.
+ */
+async function saySentence(zh, words, slow = 0) {
+  document.dispatchEvent(new CustomEvent('kartu:say', { detail: { h: zh, sentence: true } }));
+  if (S.set.sentVoice === 'rec' && words?.length) {
+    const plan = sentencePlan(words, await audioIndex());
+    if (plan) {
+      const urls = plan.flatMap((x) => (x.pause ? [x.pause] : planUrls(x)));
+      try { await playFiles(urls, slow ? 0.7 : 1); return; } catch (e) { /* missing or blocked: use the device voice */ }
+    }
+  }
+  await speak(zh, slow);
+}
+/** A listen button for a sentence with its words, so it can be said from recordings. */
+const sentBtn = (s, cls = 'icon plain') => `<button type="button" class="${cls}" data-say="${esc(s.zh)}" data-sw="${esc(JSON.stringify(s.words || []))}" aria-label="Dengarkan kalimat">${icon('sound')}</button>`;
 
 /* ---------- router ---------- */
 
 let cleanup = null;
+// Going back returns to where the page was scrolled. Each history entry gets a number in its
+// state; a new page has none yet, so only back and forward restore a position.
+const scrollAt = new Map(); // history entry number → scrollY
+let entry = null; let nextEntry = Date.now();
+const KEEP_SCROLL = ['', 'library', 'deck', 'search', 'read', 'stats', 'latihan', 'word'];
 function route() {
+  if (entry !== null) { scrollAt.set(entry, window.scrollY); if (scrollAt.size > 60) scrollAt.delete(scrollAt.keys().next().value); }
+  const known = Number.isFinite(history.state?.k);
+  if (!known) history.replaceState({ ...(history.state || {}), k: nextEntry++ }, '');
+  entry = history.state.k;
   if (cleanup) { cleanup(); cleanup = null; }
   if (recNow) recNow.stop();
   const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
@@ -275,12 +306,20 @@ function route() {
   window.scrollTo(0, 0);
   const views = { library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView };
   (views[name] || homeView)(deck, id);
+  const y = known && KEEP_SCROLL.includes(name || '') ? scrollAt.get(entry) : 0;
+  if (y) requestAnimationFrame(() => window.scrollTo(0, y));
+  // A short fade-in for a new page; later redraws of the same page do not animate.
+  app.classList.remove('enter'); void app.offsetWidth; app.classList.add('enter');
 }
+app.addEventListener('animationend', (e) => { if (e.target.parentElement === app) app.classList.remove('enter'); });
 window.addEventListener('hashchange', route);
 
 app.addEventListener('click', (e) => {
   const s = e.target.closest('[data-say]');
-  if (s) { e.preventDefault(); e.stopPropagation(); if (s.dataset.py) say(s.dataset.say, s.dataset.py); else speak(s.dataset.say); }
+  if (s) {
+    e.preventDefault(); e.stopPropagation();
+    if (s.dataset.sw) { let w = null; try { w = JSON.parse(s.dataset.sw); } catch (x) { /* plain text */ } saySentence(s.dataset.say, w); } else if (s.dataset.py) say(s.dataset.say, s.dataset.py); else speak(s.dataset.say);
+  }
 });
 
 /* ---------- home ---------- */
@@ -1630,7 +1669,7 @@ function renderRead(p, all) {
     </div>`;
     $('#rpy').addEventListener('click', () => { S.set.readPy = S.set.readPy === false; save(); draw(); });
     $('#rtrb').addEventListener('click', () => { S.set.readTr = !tr; save(); draw(); });
-    $('#rplay').addEventListener('click', () => speak(p.ps.flat().map((s) => s[0]).join(''), (S.set.rate || 0.8) * 0.95));
+    $('#rplay').addEventListener('click', () => { const ss = p.ps.flat(); saySentence(ss.map((s) => s[0]).join(''), ss.every((s) => Array.isArray(s[1])) ? ss.flatMap((s) => [...s[1], ['。', '.']]) : null, S.set.sentVoice === 'rec' ? 0 : (S.set.rate || 0.8) * 0.95); });
     $('#rdone')?.addEventListener('click', () => { readLog()[p.id] = { at: Date.now(), score: 0, n: 0 }; studied(); save(); draw(); toast('Bacaan ditandai selesai.'); });
     $('#rdel')?.addEventListener('click', async () => {
       if (!(await ask('Hapus bacaan ini dari perangkat?'))) return;
@@ -1716,7 +1755,7 @@ function sentDone(results, again, back) {
   const pct = Math.round((right / results.length) * 100);
   const wrong = results.filter((r) => !r.ok);
   $('#stage').innerHTML = `<div class="score"><b>${pct}%</b><div><h2>${right} dari ${results.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 75 ? 'Bagus, sedikit lagi sempurna.' : 'Ulangi kalimat yang salah, atau baca dulu bacaannya.'}</p></div></div>
-    ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="slist">${wrong.map((r) => `<li>${sentHtml(r.s.words)}<div class="m">${esc(r.s.tr)}</div>${sayBtn(r.s.zh)}</li>`).join('')}</ul></div>` : ''}
+    ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="slist">${wrong.map((r) => `<li>${sentHtml(r.s.words)}<div class="m">${esc(r.s.tr)}</div>${sentBtn(r.s)}</li>`).join('')}</ul></div>` : ''}
     <div class="row"><button type="button" class="btn primary" id="again">Ronde baru</button>${wrong.length ? '<button type="button" class="btn" id="redo">Ulangi yang salah</button>' : ''}<a class="btn ghost" href="${back}">Selesai</a></div>`;
   $('#again').addEventListener('click', () => again());
   $('#redo')?.addEventListener('click', () => again(wrong.map((r) => r.s)));
@@ -1767,7 +1806,7 @@ function susunView(_, raw) {
         $('#check')?.addEventListener('click', () => finish(orderOk(picked.map((k) => tiles[k].w), s.words)));
         $('#idk')?.addEventListener('click', () => finish(false));
         $('#cont')?.addEventListener('click', () => { i++; ask1(); });
-        if (verdict) { $('#cont').focus(); if (verdict.ok) speak(s.zh); }
+        if (verdict) { $('#cont').focus(); if (verdict.ok) saySentence(s.zh, s.words); }
       };
       draw();
     };
@@ -1797,10 +1836,10 @@ function dikteView(_, raw) {
           <textarea id="ans" rows="2" ${hzMode ? 'lang="zh-CN" class="hz-in"' : 'autocapitalize="off" spellcheck="false"'} placeholder="${hzMode ? 'mis. 我是学生' : S.set.strict ? 'mis. wo3 shi4 xue2sheng' : 'mis. wo shi xuesheng'}"></textarea>
           <div class="row"><button class="btn primary grow">Periksa</button><button type="button" class="btn ghost" id="idk">Tidak tahu</button></div></form>
         <div id="fb"></div></div>`;
-      $('#play').addEventListener('click', () => speak(s.zh));
-      $('#slow').addEventListener('click', () => speak(s.zh, 0.5));
+      $('#play').addEventListener('click', () => saySentence(s.zh, s.words));
+      $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5));
       $('#hint').addEventListener('click', () => { $('#hinttext').hidden = false; $('#hint').disabled = true; });
-      speak(s.zh);
+      saySentence(s.zh, s.words);
       const input = $('#ans');
       input.focus();
       const finish = (ok, note) => {
@@ -2516,6 +2555,8 @@ function settingsView() {
       <div class="field"><label for="newLimit">Kartu baru per sesi Ulasan</label><input type="number" id="newLimit" min="0" max="200" value="${s.newLimit}"></div>
       <div class="field"><label for="goal">Target harian (jumlah jawaban, 0 = nonaktif)</label><input type="number" id="goal" min="0" max="500" step="5" value="${s.goal ?? 20}"></div>
       <div class="field"><label for="voice">Sumber suara kata</label><select id="voice"><option value="rec">Rekaman penutur asli, sesuai pinyin kartu</option><option value="tts">Suara perangkat (text-to-speech)</option></select></div>
+      <div class="field"><label for="sentVoice">Suara kalimat (Dikte, Susun kalimat, Bacaan)</label><select id="sentVoice"><option value="tts">Suara perangkat, lebih alami</option><option value="rec">Rekaman per kata, sesuai pinyin (percobaan)</option></select>
+        <small class="muted">Rekaman per kata dibaca satu per satu sehingga terdengar terputus. Nada 3 yang berurutan diubah menjadi nada 2. Kalimat yang kata-katanya belum semuanya terekam tetap memakai suara perangkat.</small></div>
       <div class="field"><label for="rate">Kecepatan suara</label><select id="rate"><option value="0.6">Lambat</option><option value="0.8">Sedang</option><option value="1">Normal</option></select></div>
       <div class="field"><label for="theme">Tema</label><select id="theme"><option value="auto">Ikuti sistem</option><option value="light">Terang</option><option value="dark">Gelap</option></select></div>
       <button type="button" class="btn" id="test-voice">${icon('sound')} Uji suara: 你好</button>
@@ -2542,9 +2583,11 @@ function settingsView() {
   </div>`;
   $('#front').value = s.front; $('#rate').value = String(s.rate); $('#theme').value = s.theme;
   $('#voice').value = s.voice === 'tts' ? 'tts' : 'rec';
+  $('#sentVoice').value = s.sentVoice === 'rec' ? 'rec' : 'tts';
   bindSyncSettings(settingsView);
   const bind = (id, fn) => $(`#${id}`).addEventListener('change', (e) => { fn(e.target); save(); });
   bind('voice', (el) => { s.voice = el.value; });
+  bind('sentVoice', (el) => { s.sentVoice = el.value; });
   bind('strict', (el) => { s.strict = el.checked; });
   bind('showPy', (el) => { s.showPy = el.checked; });
   bind('autoSay', (el) => { s.autoSay = el.checked; });

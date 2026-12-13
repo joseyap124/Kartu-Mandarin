@@ -71,6 +71,12 @@ sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/
   `sayBtn(text, cls, p)` butuh pinyin supaya kata berbacaan ganda tidak dibaca salah.
 - Bunyi harus sesuai pinyin kartu. Rekaman kata utuh hanya dipakai bila CC-CEDICT memberi tepat satu bacaan dan
   bacaan itu sama dengan pinyin kartu (不/一 dan 儿 disamakan dulu).
+- `sentencePlan(words, index)` menyusun kalimat dari `[[hanzi, pinyin], ...]` bacaan: jeda di tanda baca, sandhi
+  3-3 juga antarkata (kata yang berubah dibaca per suku kata karena rekaman kata utuh tidak bisa diubah), dan
+  `null` bila satu kata saja tidak punya rekaman. Tidak boleh mencampur rekaman dan TTS dalam satu kalimat.
+  Dipakai `saySentence()` di app.js hanya bila `S.set.sentVoice === 'rec'` (bawaan TTS). Tombol kalimat:
+  `sentBtn(s)` dengan `data-sw`. Banyak suku kata nada 2 tidak ada rekamannya (wo2, hen2, …), jadi kalimat
+  dengan sandhi itu jatuh ke TTS; jangan mengganti dengan nada aslinya karena bunyinya salah.
 - Setelah menambah kata ke set, jalankan ulang `node scripts/audio.js <checkout audio-cmn> <cedict.json>`.
   Checkout audio-cmn cukup sparse: `24k-abr/hsk` dan `24k-abr/syllabs`. `cedict.json` diambil dari paket npm
   `cedict-json`. Butuh `ffmpeg`.
@@ -80,6 +86,13 @@ sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/
   Kalau `scripts/audio.js` dijalankan ulang dan isi rekaman berubah, naikkan juga `AUDIO` di `web/sw.js`.
 - Encode 32 kbps MP3 mono 22,05 kHz. Sumber audio-cmn `24k-abr` sendiri ±24 kbps. Opus tidak lebih kecil untuk
   file sependek ini, dan versi sumber 64k hanya sedikit lebih baik.
+
+## Navigasi dan gerak
+
+- `route()` memberi setiap entri riwayat nomor di `history.state.k`. Kembali/maju memulihkan posisi gulir
+  halaman daftar (`KEEP_SCROLL`); kunjungan baru mulai dari atas.
+- Halaman baru memudar masuk (`#app.enter > .page`). Penggambaran ulang dalam halaman yang sama tidak
+  dianimasikan. Tombol mengecil sedikit saat ditekan. Semua gerak mati bila `prefers-reduced-motion`.
 
 ## Gambar kartu
 

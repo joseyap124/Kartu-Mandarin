@@ -47,3 +47,52 @@ export function audioPlan(h, p, index) {
   const have = index.sset || (index.sset = new Set(index.s || []));
   return syl.every((k) => have.has(k)) ? { syl } : null;
 }
+
+/**
+ * How to say a sentence from recordings, given its words as [[hanzi, pinyin], ...] (the form the
+ * graded readings store). Returns a list of { word } / { syl } plans and { pause: ms } for
+ * punctuation, or null when any word has no recording (the caller then uses the device voice).
+ * The readings already write 不 and 一 with their changed tones (bú shì, yí ge); the 3rd-tone
+ * sandhi is applied here across word boundaries too (我很好 wǒ hěn hǎo → wó hén hǎo), which is
+ * the textbook rule; real speech groups words more loosely, so this is an approximation.
+ */
+export function sentencePlan(words, index) {
+  if (!index || !Array.isArray(words) || !words.length) return null;
+  const toks = [];
+  for (const w of words) {
+    const h = String(w?.[0] ?? '').trim();
+    if (!h) continue;
+    if (!/\p{Script=Han}/u.test(h)) {
+      if (!/^[\p{P}\s]+$/u.test(h)) return null; // digits or Latin letters: leave to the device voice
+      const ms = /[。！？!?；;…]/u.test(h) ? 450 : 250;
+      if (toks.length && !toks[toks.length - 1].pause) toks.push({ pause: ms });
+      continue;
+    }
+    const keys = sylKeys(w[1]);
+    if (!keys.length) return null;
+    toks.push({ h, p: w[1], keys });
+  }
+  while (toks.length && toks[toks.length - 1].pause) toks.pop();
+  if (!toks.length) return null;
+  const have = index.sset || (index.sset = new Set(index.s || []));
+  const out = [];
+  for (let i = 0; i < toks.length; i++) {
+    const t = toks[i];
+    if (t.pause) { out.push(t); continue; }
+    const next = toks[i + 1];
+    const before3 = t.keys[t.keys.length - 1].endsWith('3') && next && !next.pause && next.keys[0].endsWith('3');
+    if (!before3) {
+      const plan = audioPlan(t.h, t.p, index);
+      if (!plan) return null;
+      out.push(plan);
+      continue;
+    }
+    const han = t.h.match(HAN) || [];
+    if (han.length !== [...t.h].length || han.length !== t.keys.length) return null;
+    const syl = sandhi3(t.keys);
+    syl[syl.length - 1] = `${syl[syl.length - 1].slice(0, -1)}2`;
+    if (!syl.every((k) => have.has(k))) return null;
+    out.push({ syl });
+  }
+  return out;
+}

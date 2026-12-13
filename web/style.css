@@ -478,3 +478,15 @@ input[type=search]:focus-visible, input[type=time]:focus-visible { outline: 2px 
 .cimg { display: block; width: 88px; height: 88px; margin: 0 auto 6px; background: var(--ink); -webkit-mask: var(--img) center / contain no-repeat; mask: var(--img) center / contain no-repeat; opacity: .85; flex: none; }
 .cimg.sm { display: inline-block; width: 28px; height: 28px; margin: 0 8px 0 0; vertical-align: middle; }
 .wrow .cimg.sm { float: right; margin: 2px 0 0 10px; }
+
+/* Smoother feel: a new page fades in, and anything pressed gives way a little under the finger. */
+#app.enter > .page { animation: page-in .18s ease-out; }
+@keyframes page-in { from { opacity: 0; transform: translateY(6px); } }
+.btn, .opt, .tile, .mode, .chip, .mockcta, .icon { touch-action: manipulation; transition: transform .12s ease, background-color .15s, border-color .15s, color .15s; }
+.btn:active:not(:disabled), .opt:active:not(:disabled), .tile:active, .mode:active, .chip:active, .mockcta:active { transform: scale(.97); }
+.icon:active { transform: scale(.92); }
+@media (prefers-reduced-motion: reduce) {
+  #app.enter > .page { animation: none; }
+  .btn, .opt, .tile, .mode, .chip, .mockcta, .icon { transition: none; }
+  .btn:active:not(:disabled), .opt:active:not(:disabled), .tile:active, .mode:active, .chip:active, .mockcta:active, .icon:active { transform: none; }
+}
