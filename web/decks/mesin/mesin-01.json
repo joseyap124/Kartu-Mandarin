@@ -2,7 +2,7 @@
  "id": "mesin-01",
  "title": "Permesinan · Komponen mesin",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
@@ -30,126 +30,144 @@
    "h": "齿轮",
    "p": "chǐlún",
    "m": "roda gigi",
-   "ex": "齿轮转得很慢。 Chǐlún zhuàn de hěn màn. — Roda gigi berputar sangat lambat."
+   "ex": "齿轮转得很慢。 Chǐlún zhuàn de hěn màn. — Roda gigi berputar sangat lambat.",
+   "img": "img/mesin/齿轮.svg"
   },
   {
    "id": "5",
    "h": "轴",
    "p": "zhóu",
    "m": "poros, as",
-   "ex": "这根轴有点儿弯。 Zhè gēn zhóu yǒudiǎnr wān. — Poros ini agak bengkok."
+   "ex": "这根轴有点儿弯。 Zhè gēn zhóu yǒudiǎnr wān. — Poros ini agak bengkok.",
+   "img": "img/mesin/轴.svg"
   },
   {
    "id": "6",
    "h": "轴承",
    "p": "zhóuchéng",
    "m": "bantalan (bearing)",
-   "ex": "轴承需要加油。 Zhóuchéng xūyào jiā yóu. — Bantalan perlu diberi pelumas."
+   "ex": "轴承需要加油。 Zhóuchéng xūyào jiā yóu. — Bantalan perlu diberi pelumas.",
+   "img": "img/mesin/轴承.svg"
   },
   {
    "id": "7",
    "h": "螺丝",
    "p": "luósī",
    "m": "sekrup",
-   "ex": "桌子上有几颗螺丝。 Zhuōzi shang yǒu jǐ kē luósī. — Ada beberapa sekrup di atas meja."
+   "ex": "桌子上有几颗螺丝。 Zhuōzi shang yǒu jǐ kē luósī. — Ada beberapa sekrup di atas meja.",
+   "img": "img/mesin/螺丝.svg"
   },
   {
    "id": "8",
    "h": "螺栓",
    "p": "luóshuān",
    "m": "baut",
-   "ex": "请把螺栓拧紧。 Qǐng bǎ luóshuān nǐngjǐn. — Tolong kencangkan bautnya."
+   "ex": "请把螺栓拧紧。 Qǐng bǎ luóshuān nǐngjǐn. — Tolong kencangkan bautnya.",
+   "img": "img/mesin/螺栓.svg"
   },
   {
    "id": "9",
    "h": "螺母",
    "p": "luómǔ",
    "m": "mur",
-   "ex": "螺母松了。 Luómǔ sōng le. — Murnya kendur."
+   "ex": "螺母松了。 Luómǔ sōng le. — Murnya kendur.",
+   "img": "img/mesin/螺母.svg"
   },
   {
    "id": "10",
    "h": "垫圈",
    "p": "diànquān",
    "m": "ring, cincin ganjal (washer)",
-   "ex": "螺母下面要放一个垫圈。 Luómǔ xiàmian yào fàng yí ge diànquān. — Di bawah mur harus dipasang sebuah ring."
+   "ex": "螺母下面要放一个垫圈。 Luómǔ xiàmian yào fàng yí ge diànquān. — Di bawah mur harus dipasang sebuah ring.",
+   "img": "img/mesin/垫圈.svg"
   },
   {
    "id": "11",
    "h": "弹簧",
    "p": "tánhuáng",
    "m": "pegas, per",
-   "ex": "这个弹簧没有弹力了。 Zhège tánhuáng méiyǒu tánlì le. — Pegas ini sudah tidak lentur lagi."
+   "ex": "这个弹簧没有弹力了。 Zhège tánhuáng méiyǒu tánlì le. — Pegas ini sudah tidak lentur lagi.",
+   "img": "img/mesin/弹簧.svg"
   },
   {
    "id": "12",
    "h": "皮带",
    "p": "pídài",
    "m": "sabuk, belt",
-   "ex": "皮带太松了。 Pídài tài sōng le. — Sabuknya terlalu kendur."
+   "ex": "皮带太松了。 Pídài tài sōng le. — Sabuknya terlalu kendur.",
+   "img": "img/mesin/皮带.svg"
   },
   {
    "id": "13",
    "h": "链条",
    "p": "liàntiáo",
    "m": "rantai",
-   "ex": "自行车的链条掉了。 Zìxíngchē de liàntiáo diào le. — Rantai sepedanya lepas."
+   "ex": "自行车的链条掉了。 Zìxíngchē de liàntiáo diào le. — Rantai sepedanya lepas.",
+   "img": "img/mesin/链条.svg"
   },
   {
    "id": "14",
    "h": "活塞",
    "p": "huósāi",
    "m": "piston, torak",
-   "ex": "活塞在气缸里上下运动。 Huósāi zài qìgāng li shàngxià yùndòng. — Piston bergerak naik turun di dalam silinder."
+   "ex": "活塞在气缸里上下运动。 Huósāi zài qìgāng li shàngxià yùndòng. — Piston bergerak naik turun di dalam silinder.",
+   "img": "img/mesin/活塞.svg"
   },
   {
    "id": "15",
    "h": "曲轴",
    "p": "qūzhóu",
    "m": "poros engkol",
-   "ex": "曲轴把活塞的运动变成转动。 Qūzhóu bǎ huósāi de yùndòng biànchéng zhuàndòng. — Poros engkol mengubah gerak piston menjadi putaran."
+   "ex": "曲轴把活塞的运动变成转动。 Qūzhóu bǎ huósāi de yùndòng biànchéng zhuàndòng. — Poros engkol mengubah gerak piston menjadi putaran.",
+   "img": "img/mesin/曲轴.svg"
   },
   {
    "id": "16",
    "h": "阀门",
    "p": "fámén",
    "m": "katup",
-   "ex": "先关阀门，再修管子。 Xiān guān fámén, zài xiū guǎnzi. — Tutup katupnya dulu, baru perbaiki pipanya."
+   "ex": "先关阀门，再修管子。 Xiān guān fámén, zài xiū guǎnzi. — Tutup katupnya dulu, baru perbaiki pipanya.",
+   "img": "img/mesin/阀门.svg"
   },
   {
    "id": "17",
    "h": "法兰",
    "p": "fǎlán",
    "m": "flensa (flange)",
-   "ex": "两个法兰之间要加垫片。 Liǎng ge fǎlán zhījiān yào jiā diànpiàn. — Di antara dua flensa harus dipasang paking."
+   "ex": "两个法兰之间要加垫片。 Liǎng ge fǎlán zhījiān yào jiā diànpiàn. — Di antara dua flensa harus dipasang paking.",
+   "img": "img/mesin/法兰.svg"
   },
   {
    "id": "18",
    "h": "联轴器",
    "p": "liánzhóuqì",
    "m": "kopling poros (coupling)",
-   "ex": "联轴器把电机和泵连在一起。 Liánzhóuqì bǎ diànjī hé bèng lián zài yìqǐ. — Kopling poros menyambungkan motor listrik dengan pompa."
+   "ex": "联轴器把电机和泵连在一起。 Liánzhóuqì bǎ diànjī hé bèng lián zài yìqǐ. — Kopling poros menyambungkan motor listrik dengan pompa.",
+   "img": "img/mesin/联轴器.svg"
   },
   {
    "id": "19",
    "h": "密封圈",
    "p": "mìfēngquān",
    "m": "cincin perapat (seal, O-ring)",
-   "ex": "密封圈老化了，所以漏油。 Mìfēngquān lǎohuà le, suǒyǐ lòu yóu. — Cincin perapatnya sudah getas, jadi olinya bocor."
+   "ex": "密封圈老化了，所以漏油。 Mìfēngquān lǎohuà le, suǒyǐ lòu yóu. — Cincin perapatnya sudah getas, jadi olinya bocor.",
+   "img": "img/mesin/密封圈.svg"
   },
   {
    "id": "20",
    "h": "滑轮",
    "p": "huálún",
    "m": "katrol",
-   "ex": "用滑轮可以省力。 Yòng huálún kěyǐ shěng lì. — Dengan katrol, tenaga bisa dihemat."
+   "ex": "用滑轮可以省力。 Yòng huálún kěyǐ shěng lì. — Dengan katrol, tenaga bisa dihemat.",
+   "img": "img/mesin/滑轮.svg"
   },
   {
    "id": "21",
    "h": "减速器",
    "p": "jiǎnsùqì",
    "m": "gearbox reduksi (penurun putaran)",
-   "ex": "减速器让转速降下来。 Jiǎnsùqì ràng zhuànsù jiàng xiàlai. — Gearbox reduksi menurunkan kecepatan putar."
+   "ex": "减速器让转速降下来。 Jiǎnsùqì ràng zhuànsù jiàng xiàlai. — Gearbox reduksi menurunkan kecepatan putar.",
+   "img": "img/mesin/减速器.svg"
   }
  ]
 }

@@ -207,12 +207,39 @@ const sayBtn = (text, cls = 'icon plain', p = '') => `<button type="button" clas
 
 let AUDIO_INDEX = null;
 const audioIndex = () => AUDIO_INDEX || (AUDIO_INDEX = fetch('audio/index.json').then((r) => (r.ok ? r.json() : null)).catch(() => null));
+// Recordings are fetched whole and played from memory: the service worker can then keep them
+// for offline use, and a word heard again starts at once. Up to 300 are kept in memory.
+const fileBlobs = new Map(); // url → Promise<object URL>
+function fileUrl(u) {
+  let got = fileBlobs.get(u);
+  if (got) { fileBlobs.delete(u); fileBlobs.set(u, got); return got; }
+  got = fetch(u).then((r) => { if (!r.ok) throw new Error('audio'); return r.blob(); }).then((b) => URL.createObjectURL(b));
+  got.catch(() => fileBlobs.delete(u));
+  fileBlobs.set(u, got);
+  if (fileBlobs.size > 300) {
+    const [oldest, url] = fileBlobs.entries().next().value;
+    fileBlobs.delete(oldest); url.then((x) => URL.revokeObjectURL(x), () => {});
+  }
+  return got;
+}
+const planUrls = (plan) => (plan.word ? [`audio/w/${encodeURIComponent(plan.word)}.mp3`] : plan.syl.map((k) => `audio/s/${k}.mp3`));
+/** Loads the recordings of word `h` read as `p` ahead of time, so pressing play starts at once. */
+async function preloadSay(h, p) {
+  if (S.set.voice === 'tts' || !p || !h) return;
+  const plan = audioPlan(h, p, await audioIndex());
+  if (plan) planUrls(plan).forEach((u) => fileUrl(u).catch(() => {}));
+}
 let playingFiles = null;
 function stopFiles() { if (playingFiles) playingFiles.forEach((a) => a.pause()); playingFiles = null; }
 async function playFiles(urls, rate = 1) {
   stopFiles();
   window.speechSynthesis?.cancel();
-  const els = urls.map((u) => { const a = new Audio(u); a.preload = 'auto'; a.playbackRate = rate; a.preservesPitch = true; return a; });
+  const token = {};
+  playingFiles = [];
+  playingFiles.token = token;
+  const srcs = await Promise.all(urls.map(fileUrl));
+  if (playingFiles?.token !== token) return;
+  const els = srcs.map((u) => { const a = new Audio(u); a.preload = 'auto'; a.playbackRate = rate; a.preservesPitch = true; return a; });
   playingFiles = els;
   // Load every piece first, so the syllables of a word follow each other without gaps.
   await Promise.all(els.map((a) => (a.readyState >= 3 ? null : new Promise((ok, bad) => { a.oncanplaythrough = ok; a.onerror = () => bad(new Error('audio')); setTimeout(ok, 2500); }))));
@@ -230,8 +257,7 @@ async function say(h, p, slow = 0) {
   if (S.set.voice !== 'tts' && p) {
     const plan = audioPlan(h, p, await audioIndex());
     if (plan) {
-      const urls = plan.word ? [`audio/w/${encodeURIComponent(plan.word)}.mp3`] : plan.syl.map((k) => `audio/s/${k}.mp3`);
-      try { await playFiles(urls, slow ? 0.7 : 1); return; } catch (e) { /* missing or blocked: use the device voice */ }
+      try { await playFiles(planUrls(plan), slow ? 0.7 : 1); return; } catch (e) { /* missing or blocked: use the device voice */ }
     }
   }
   await speak(h, slow);
@@ -340,7 +366,7 @@ function deckView(d) {
       <div><b>${m}</b><span>dikuasai</span></div><div><b>${learning}</b><span>sedang dipelajari</span></div><div><b>${n - m - learning}</b><span>belum dipelajari</span></div>
     </div></div>
     <div class="sec"><h2>${n} kartu</h2><ul class="terms">${d.cards.map((c) => `<li data-id="${esc(c.id)}">
-      <a class="wrow" href="${wordHref(String(c.h).trim())}"><span class="h">${hz(c)}</span><span class="p">${py(c.p)}</span><div class="m">${esc(c.m)}</div></a>
+      <a class="wrow" href="${wordHref(String(c.h).trim())}">${cardImg(c, 'cimg sm')}<span class="h">${hz(c)}</span><span class="p">${py(c.p)}</span><div class="m">${esc(c.m)}</div></a>
       <div class="row">${sayBtn(c.h, undefined, c.p)}<button type="button" class="icon plain star" data-star aria-pressed="${c.star}" aria-label="Bintangi">${icon('star', c.star)}</button></div></li>`).join('')}</ul></div>
     <div class="sec row">
       <button type="button" class="btn" id="copy">Salin sebagai teks</button>
@@ -460,6 +486,11 @@ function editView(d) {
 
 /* ---------- flashcards ---------- */
 
+/** A card's picture (built-in sets such as Permesinan): shown with the meaning, never with the hanzi alone. */
+const IMG_PATH = /^img\/[\w/\u4e00-\u9fff-]+\.svg$/u;
+// Drawn as a mask in the text colour, so it follows the light and dark themes.
+const cardImg = (c, cls = 'cimg') => (c.img && IMG_PATH.test(c.img) ? `<span class="${cls}" aria-hidden="true" style="--img:url('${encodeURI(c.img)}')"></span>` : '');
+
 function flashView(d) {
   const st = { order: pool(d), i: 0, flip: false, known: new Set(), still: new Set(), shuffled: false, undo: [] };
   const frontIsHanzi = () => S.set.front === 'h';
@@ -470,9 +501,9 @@ function flashView(d) {
     if (st.i >= n) return done();
     const c = st.order[st.i];
     const hanziSide = `${grid(c)}${S.set.showPy || !frontIsHanzi() ? `<div class="pyb">${py(c.p)}</div>` : ''}`;
-    const front = frontIsHanzi() ? hanziSide : `<div class="bigm">${esc(c.m)}</div>`;
+    const front = frontIsHanzi() ? hanziSide : `${cardImg(c)}<div class="bigm">${esc(c.m)}</div>`;
     const back = frontIsHanzi()
-      ? `<div class="hzs">${hz(c)}</div><div class="pyb">${py(c.p)}</div><div class="mb">${esc(c.m)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`
+      ? `${cardImg(c)}<div class="hzs">${hz(c)}</div><div class="pyb">${py(c.p)}</div><div class="mb">${esc(c.m)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`
       : `${grid(c)}<div class="pyb">${py(c.p)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`;
     const star = `<button type="button" class="icon plain star cstar" data-cstar aria-pressed="${Boolean(c.star)}" aria-label="Bintangi kartu (S)">${icon('star', c.star)}</button>`;
     $('#stage').innerHTML = `<div class="count"><span>${st.i + 1} / ${n}</span>${tracking() ? `<span class="row"><span class="tally no" id="c-no">${st.still.size} masih dipelajari</span> · <span class="tally yes" id="c-yes">${st.known.size} sudah tahu</span></span>` : ''}</div>
@@ -485,6 +516,9 @@ function flashView(d) {
         <button type="button" class="btn yes" id="yes">Sudah tahu</button></div>`
       : `<div class="sort browse"><button type="button" class="btn" id="prev" aria-label="Kartu sebelumnya" ${st.i ? '' : 'disabled'}>${icon('left')} Sebelumnya</button>
         <button type="button" class="btn" id="next" aria-label="Kartu berikutnya">Berikutnya ${icon('right')}</button></div>`}`;
+    preloadSay(c.h, c.p);
+    const nx = st.order[st.i + 1];
+    if (nx) preloadSay(nx.h, nx.p);
     $('#card').addEventListener('click', flip);
     $$('[data-cstar]').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); toggleStar(); }));
     $('#no')?.addEventListener('click', () => mark(false));

@@ -724,3 +724,66 @@ test('suara: a word is played from the recording of its own pinyin (只 zhī ≠
   assert.deepEqual(errors, []);
   await page.close();
 });
+
+test('permesinan: a card with a picture shows it with the meaning, in the theme colour', async () => {
+  const { page, errors } = await open();
+  await page.goto(`${URL}#library`);
+  const g = page.locator('details[data-group="Permesinan"]');
+  await g.locator('summary').click();
+  await g.locator('[data-add]').first().click();
+  const href = await g.locator('a.btn[href^="#deck/"]').first().getAttribute('href');
+  await page.goto(`${URL}${href}`);
+  await page.waitForSelector('.wrow');
+  assert.ok(await page.locator('.wrow .cimg.sm').count() >= 10, 'thumbnails in the word list');
+  await page.locator('.wrow').nth(3).scrollIntoViewIfNeeded();
+  await shot(page, '34-mesin-deck');
+  await page.goto(`${URL}${href.replace('#deck/', '#flash/')}`);
+  // Cards come in order; find 齿轮 (gear), which has a picture, and flip it.
+  for (let i = 0; i < 25 && !(await page.locator('.face.back .hzs', { hasText: '齿轮' }).count()); i++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(700); }
+  await page.locator('#card').click();
+  await page.waitForSelector('#card.flip');
+  const img = page.locator('.face.back .cimg');
+  assert.equal(await img.count(), 1);
+  const st = await img.evaluate((e) => ({ mask: getComputedStyle(e).maskImage || getComputedStyle(e).webkitMaskImage, w: e.getBoundingClientRect().width }));
+  assert.match(st.mask, /img\/mesin\/.+\.svg/);
+  assert.ok(st.w > 40);
+  // The front shows only the hanzi: the picture would give the meaning away.
+  assert.equal(await page.locator('.face.front .cimg').count(), 0);
+  const ok = await page.evaluate(async () => (await fetch('img/mesin/齿轮.svg')).ok);
+  assert.ok(ok);
+  await page.waitForTimeout(800);
+  await shot(page, '35-mesin-card');
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('suara: a recording heard once plays again without the network', async () => {
+  // Its own server, stopped halfway, and its own context: page.route (used by open()) keeps
+  // requests away from the service worker.
+  const own = serve(PORT + 1);
+  const base = `http://localhost:${PORT + 1}/`;
+  const ctx = await browser.newContext();
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.goto(base);
+  // The app registers its service worker on https only; localhost registers it here.
+  await page.evaluate(async () => { await navigator.serviceWorker.register('sw.js'); await navigator.serviceWorker.ready; });
+  await page.reload();
+  await page.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 10000 });
+  await page.goto(`${base}#word/${encodeURIComponent('学习')}`);
+  await page.locator('.worddet [data-py]').first().click();
+  const u = `audio/w/${encodeURIComponent('学习')}.mp3`;
+  // (waitForFunction does not await an async predicate, so poll by hand.)
+  let cached = false;
+  for (let i = 0; i < 50 && !cached; i++) {
+    cached = await page.evaluate(async (u) => Boolean(await (await caches.open('kartu-mandarin-audio-v1')).match(u)), u);
+    if (!cached) await page.waitForTimeout(100);
+  }
+  assert.ok(cached, 'the recording is in the audio cache');
+  await new Promise((ok) => { own.close(ok); own.closeAllConnections?.(); });
+  const size = await page.evaluate(async (u) => { const r = await fetch(u); return r.ok ? (await r.blob()).size : 0; }, u);
+  assert.ok(size > 1000, 'served from the cache with the server gone');
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});

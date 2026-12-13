@@ -2,84 +2,95 @@
  "id": "mesin-02",
  "title": "Permesinan · Perkakas & alat ukur",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
    "h": "工具",
    "p": "gōngjù",
    "m": "alat, perkakas",
-   "ex": "修车需要很多工具。 Xiū chē xūyào hěn duō gōngjù. — Memperbaiki mobil butuh banyak perkakas."
+   "ex": "修车需要很多工具。 Xiū chē xūyào hěn duō gōngjù. — Memperbaiki mobil butuh banyak perkakas.",
+   "img": "img/mesin/工具.svg"
   },
   {
    "id": "2",
    "h": "扳手",
    "p": "bānshǒu",
    "m": "kunci pas, kunci inggris",
-   "ex": "给我一把扳手。 Gěi wǒ yì bǎ bānshǒu. — Berikan saya sebuah kunci pas."
+   "ex": "给我一把扳手。 Gěi wǒ yì bǎ bānshǒu. — Berikan saya sebuah kunci pas.",
+   "img": "img/mesin/扳手.svg"
   },
   {
    "id": "3",
    "h": "螺丝刀",
    "p": "luósīdāo",
    "m": "obeng",
-   "ex": "这颗螺丝要用十字螺丝刀。 Zhè kē luósī yào yòng shízì luósīdāo. — Sekrup ini harus memakai obeng plus."
+   "ex": "这颗螺丝要用十字螺丝刀。 Zhè kē luósī yào yòng shízì luósīdāo. — Sekrup ini harus memakai obeng plus.",
+   "img": "img/mesin/螺丝刀.svg"
   },
   {
    "id": "4",
    "h": "钳子",
    "p": "qiánzi",
    "m": "tang",
-   "ex": "用钳子把铁丝剪断。 Yòng qiánzi bǎ tiěsī jiǎnduàn. — Potong kawatnya dengan tang."
+   "ex": "用钳子把铁丝剪断。 Yòng qiánzi bǎ tiěsī jiǎnduàn. — Potong kawatnya dengan tang.",
+   "img": "img/mesin/钳子.svg"
   },
   {
    "id": "5",
    "h": "锤子",
    "p": "chuízi",
    "m": "palu",
-   "ex": "他用锤子敲了几下。 Tā yòng chuízi qiāo le jǐ xià. — Dia memukul beberapa kali dengan palu."
+   "ex": "他用锤子敲了几下。 Tā yòng chuízi qiāo le jǐ xià. — Dia memukul beberapa kali dengan palu.",
+   "img": "img/mesin/锤子.svg"
   },
   {
    "id": "6",
    "h": "锉刀",
    "p": "cuòdāo",
    "m": "kikir",
-   "ex": "用锉刀把边磨平。 Yòng cuòdāo bǎ biān mó píng. — Ratakan tepinya dengan kikir."
+   "ex": "用锉刀把边磨平。 Yòng cuòdāo bǎ biān mó píng. — Ratakan tepinya dengan kikir.",
+   "img": "img/mesin/锉刀.svg"
   },
   {
    "id": "7",
    "h": "钻头",
    "p": "zuàntóu",
    "m": "mata bor",
-   "ex": "钻头太钝了，换一个吧。 Zuàntóu tài dùn le, huàn yí ge ba. — Mata bornya terlalu tumpul, ganti saja."
+   "ex": "钻头太钝了，换一个吧。 Zuàntóu tài dùn le, huàn yí ge ba. — Mata bornya terlalu tumpul, ganti saja.",
+   "img": "img/mesin/钻头.svg"
   },
   {
    "id": "8",
    "h": "电钻",
    "p": "diànzuàn",
    "m": "bor listrik",
-   "ex": "在墙上打孔要用电钻。 Zài qiáng shang dǎ kǒng yào yòng diànzuàn. — Membuat lubang di dinding harus memakai bor listrik."
+   "ex": "在墙上打孔要用电钻。 Zài qiáng shang dǎ kǒng yào yòng diànzuàn. — Membuat lubang di dinding harus memakai bor listrik.",
+   "img": "img/mesin/电钻.svg"
   },
   {
    "id": "9",
    "h": "卡尺",
    "p": "kǎchǐ",
    "m": "jangka sorong",
-   "ex": "用卡尺量一下这个孔。 Yòng kǎchǐ liáng yíxià zhège kǒng. — Ukur lubang ini dengan jangka sorong."
+   "ex": "用卡尺量一下这个孔。 Yòng kǎchǐ liáng yíxià zhège kǒng. — Ukur lubang ini dengan jangka sorong.",
+   "img": "img/mesin/卡尺.svg"
   },
   {
    "id": "10",
    "h": "千分尺",
    "p": "qiānfēnchǐ",
    "m": "mikrometer",
-   "ex": "千分尺比卡尺更精确。 Qiānfēnchǐ bǐ kǎchǐ gèng jīngquè. — Mikrometer lebih presisi daripada jangka sorong."
+   "ex": "千分尺比卡尺更精确。 Qiānfēnchǐ bǐ kǎchǐ gèng jīngquè. — Mikrometer lebih presisi daripada jangka sorong.",
+   "img": "img/mesin/千分尺.svg"
   },
   {
    "id": "11",
    "h": "卷尺",
    "p": "juǎnchǐ",
    "m": "meteran gulung",
-   "ex": "这个卷尺有五米长。 Zhège juǎnchǐ yǒu wǔ mǐ cháng. — Meteran gulung ini panjangnya lima meter."
+   "ex": "这个卷尺有五米长。 Zhège juǎnchǐ yǒu wǔ mǐ cháng. — Meteran gulung ini panjangnya lima meter.",
+   "img": "img/mesin/卷尺.svg"
   },
   {
    "id": "12",
@@ -100,28 +111,32 @@
    "h": "砂轮",
    "p": "shālún",
    "m": "batu gerinda",
-   "ex": "砂轮转得很快，要戴眼镜。 Shālún zhuàn de hěn kuài, yào dài yǎnjìng. — Batu gerinda berputar sangat cepat, harus memakai kacamata."
+   "ex": "砂轮转得很快，要戴眼镜。 Shālún zhuàn de hěn kuài, yào dài yǎnjìng. — Batu gerinda berputar sangat cepat, harus memakai kacamata.",
+   "img": "img/mesin/砂轮.svg"
   },
   {
    "id": "15",
    "h": "台虎钳",
    "p": "táihǔqián",
    "m": "ragum, catok meja",
-   "ex": "先用台虎钳把零件夹紧。 Xiān yòng táihǔqián bǎ língjiàn jiājǐn. — Jepit dulu komponennya dengan ragum."
+   "ex": "先用台虎钳把零件夹紧。 Xiān yòng táihǔqián bǎ língjiàn jiājǐn. — Jepit dulu komponennya dengan ragum.",
+   "img": "img/mesin/台虎钳.svg"
   },
   {
    "id": "16",
    "h": "千斤顶",
    "p": "qiānjīndǐng",
    "m": "dongkrak",
-   "ex": "用千斤顶把车抬起来。 Yòng qiānjīndǐng bǎ chē tái qǐlai. — Angkat mobilnya dengan dongkrak."
+   "ex": "用千斤顶把车抬起来。 Yòng qiānjīndǐng bǎ chē tái qǐlai. — Angkat mobilnya dengan dongkrak.",
+   "img": "img/mesin/千斤顶.svg"
   },
   {
    "id": "17",
    "h": "润滑油",
    "p": "rùnhuáyóu",
    "m": "oli pelumas",
-   "ex": "每个月加一次润滑油。 Měi ge yuè jiā yí cì rùnhuáyóu. — Tambahkan oli pelumas sebulan sekali."
+   "ex": "每个月加一次润滑油。 Měi ge yuè jiā yí cì rùnhuáyóu. — Tambahkan oli pelumas sebulan sekali.",
+   "img": "img/mesin/润滑油.svg"
   },
   {
    "id": "18",

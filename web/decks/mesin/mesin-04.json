@@ -2,28 +2,31 @@
  "id": "mesin-04",
  "title": "Permesinan · Mesin penggerak & tenaga",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
    "h": "发动机",
    "p": "fādòngjī",
    "m": "mesin (penggerak), engine",
-   "ex": "发动机的声音很大。 Fādòngjī de shēngyīn hěn dà. — Suara mesinnya sangat keras."
+   "ex": "发动机的声音很大。 Fādòngjī de shēngyīn hěn dà. — Suara mesinnya sangat keras.",
+   "img": "img/mesin/发动机.svg"
   },
   {
    "id": "2",
    "h": "电动机",
    "p": "diàndòngjī",
    "m": "motor listrik",
-   "ex": "这台电动机的功率是五千瓦。 Zhè tái diàndòngjī de gōnglǜ shì wǔ qiānwǎ. — Daya motor listrik ini lima kilowatt."
+   "ex": "这台电动机的功率是五千瓦。 Zhè tái diàndòngjī de gōnglǜ shì wǔ qiānwǎ. — Daya motor listrik ini lima kilowatt.",
+   "img": "img/mesin/电动机.svg"
   },
   {
    "id": "3",
    "h": "马达",
    "p": "mǎdá",
    "m": "motor, dinamo",
-   "ex": "马达不转了。 Mǎdá bú zhuàn le. — Motornya tidak berputar lagi."
+   "ex": "马达不转了。 Mǎdá bú zhuàn le. — Motornya tidak berputar lagi.",
+   "img": "img/mesin/马达.svg"
   },
   {
    "id": "4",
@@ -37,14 +40,16 @@
    "h": "气缸",
    "p": "qìgāng",
    "m": "silinder (mesin)",
-   "ex": "这台发动机有四个气缸。 Zhè tái fādòngjī yǒu sì ge qìgāng. — Mesin ini punya empat silinder."
+   "ex": "这台发动机有四个气缸。 Zhè tái fādòngjī yǒu sì ge qìgāng. — Mesin ini punya empat silinder.",
+   "img": "img/mesin/气缸.svg"
   },
   {
    "id": "6",
    "h": "变速箱",
    "p": "biànsùxiāng",
    "m": "girboks, transmisi",
-   "ex": "变速箱里的油该换了。 Biànsùxiāng li de yóu gāi huàn le. — Oli girboksnya sudah waktunya diganti."
+   "ex": "变速箱里的油该换了。 Biànsùxiāng li de yóu gāi huàn le. — Oli girboksnya sudah waktunya diganti.",
+   "img": "img/mesin/变速箱.svg"
   },
   {
    "id": "7",
@@ -79,7 +84,8 @@
    "h": "泵",
    "p": "bèng",
    "m": "pompa",
-   "ex": "泵把水送到楼上。 Bèng bǎ shuǐ sòngdào lóu shang. — Pompa mengalirkan air ke lantai atas."
+   "ex": "泵把水送到楼上。 Bèng bǎ shuǐ sòngdào lóu shang. — Pompa mengalirkan air ke lantai atas.",
+   "img": "img/mesin/泵.svg"
   },
   {
    "id": "12",
@@ -93,7 +99,8 @@
    "h": "涡轮",
    "p": "wōlún",
    "m": "turbin",
-   "ex": "涡轮转得非常快。 Wōlún zhuàn de fēicháng kuài. — Turbinnya berputar sangat cepat."
+   "ex": "涡轮转得非常快。 Wōlún zhuàn de fēicháng kuài. — Turbinnya berputar sangat cepat.",
+   "img": "img/mesin/涡轮.svg"
   },
   {
    "id": "14",
@@ -128,21 +135,24 @@
    "h": "散热器",
    "p": "sànrèqì",
    "m": "radiator",
-   "ex": "散热器里没有水了。 Sànrèqì li méiyǒu shuǐ le. — Radiatornya kehabisan air."
+   "ex": "散热器里没有水了。 Sànrèqì li méiyǒu shuǐ le. — Radiatornya kehabisan air.",
+   "img": "img/mesin/散热器.svg"
   },
   {
    "id": "19",
    "h": "燃油",
    "p": "rányóu",
    "m": "bahan bakar minyak",
-   "ex": "燃油快用完了。 Rányóu kuài yòngwán le. — Bahan bakarnya hampir habis."
+   "ex": "燃油快用完了。 Rányóu kuài yòngwán le. — Bahan bakarnya hampir habis.",
+   "img": "img/mesin/燃油.svg"
   },
   {
    "id": "20",
    "h": "排气管",
    "p": "páiqìguǎn",
    "m": "knalpot, pipa buang",
-   "ex": "排气管冒黑烟。 Páiqìguǎn mào hēi yān. — Knalpotnya mengeluarkan asap hitam."
+   "ex": "排气管冒黑烟。 Páiqìguǎn mào hēi yān. — Knalpotnya mengeluarkan asap hitam.",
+   "img": "img/mesin/排气管.svg"
   }
  ]
 }

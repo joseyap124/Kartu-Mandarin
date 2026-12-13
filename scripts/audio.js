@@ -88,7 +88,7 @@ index.s.sort();
 // Audio: trim silence at both ends, same loudness, mono mp3.
 const TRIM = 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,areverse';
 const LOUD = 'loudnorm=I=-18:TP=-2:LRA=11';
-const ff = (input, filter, out) => execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', input, '-af', filter, '-ac', '1', '-ar', '22050', '-c:a', 'libmp3lame', '-b:a', '40k', out]);
+const ff = (input, filter, out) => execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', input, '-af', filter, '-ac', '1', '-ar', '22050', '-c:a', 'libmp3lame', '-b:a', '32k', out]);
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(join(OUT, 'w'), { recursive: true });
 mkdirSync(join(OUT, 's'), { recursive: true });
@@ -105,7 +105,7 @@ http://packs.shtooka.net/cmn-caen-tan/readme.txt).
 Sumber: proyek audio-cmn (https://github.com/hugolpz/audio-cmn), dikelola Hugo Lopez (PLIDAM, INALCO).
 - w/ (kata): suara Yue Tan, dari proyek Shtooka (http://packs.shtooka.net/cmn-caen-tan/).
 - s/ (suku kata): suara Chen Wang.
-Perubahan: hening di awal dan akhir dipotong, volume disamakan, dikodekan ulang ke MP3 40 kbps.
+Perubahan: hening di awal dan akhir dipotong, volume disamakan, dikodekan ulang ke MP3 32 kbps.
 Suku kata bernada netral yang tidak ada rekamannya dibuat dari rekaman nada 1 suku kata yang sama
 (nada diturunkan dan dipendekkan).
 `);

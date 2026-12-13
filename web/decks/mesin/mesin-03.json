@@ -2,7 +2,7 @@
  "id": "mesin-03",
  "title": "Permesinan · Pemesinan & proses",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 2,
+ "rev": 3,
  "cards": [
   {
    "id": "1",
@@ -16,7 +16,8 @@
    "h": "车床",
    "p": "chēchuáng",
    "m": "mesin bubut",
-   "ex": "他在车床上加工一根轴。 Tā zài chēchuáng shang jiāgōng yì gēn zhóu. — Dia sedang mengerjakan sebuah poros di mesin bubut."
+   "ex": "他在车床上加工一根轴。 Tā zài chēchuáng shang jiāgōng yì gēn zhóu. — Dia sedang mengerjakan sebuah poros di mesin bubut.",
+   "img": "img/mesin/车床.svg"
   },
   {
    "id": "3",
@@ -30,7 +31,8 @@
    "h": "钻床",
    "p": "zuànchuáng",
    "m": "mesin bor",
-   "ex": "钻床可以打很深的孔。 Zuànchuáng kěyǐ dǎ hěn shēn de kǒng. — Mesin bor bisa membuat lubang yang sangat dalam."
+   "ex": "钻床可以打很深的孔。 Zuànchuáng kěyǐ dǎ hěn shēn de kǒng. — Mesin bor bisa membuat lubang yang sangat dalam.",
+   "img": "img/mesin/钻床.svg"
   },
   {
    "id": "5",
@@ -72,21 +74,24 @@
    "h": "焊接",
    "p": "hànjiē",
    "m": "mengelas, pengelasan",
-   "ex": "这两块钢板要焊接在一起。 Zhè liǎng kuài gāngbǎn yào hànjiē zài yìqǐ. — Dua pelat baja ini harus dilas menjadi satu."
+   "ex": "这两块钢板要焊接在一起。 Zhè liǎng kuài gāngbǎn yào hànjiē zài yìqǐ. — Dua pelat baja ini harus dilas menjadi satu.",
+   "img": "img/mesin/焊接.svg"
   },
   {
    "id": "11",
    "h": "铸造",
    "p": "zhùzào",
    "m": "mengecor, pengecoran",
-   "ex": "这个零件是铸造的。 Zhège língjiàn shì zhùzào de. — Komponen ini dibuat dengan pengecoran."
+   "ex": "这个零件是铸造的。 Zhège língjiàn shì zhùzào de. — Komponen ini dibuat dengan pengecoran.",
+   "img": "img/mesin/铸造.svg"
   },
   {
    "id": "12",
    "h": "锻造",
    "p": "duànzào",
    "m": "menempa, penempaan",
-   "ex": "锻造的零件比较结实。 Duànzào de língjiàn bǐjiào jiēshi. — Komponen tempa relatif kuat."
+   "ex": "锻造的零件比较结实。 Duànzào de língjiàn bǐjiào jiēshi. — Komponen tempa relatif kuat.",
+   "img": "img/mesin/锻造.svg"
   },
   {
    "id": "13",
@@ -142,7 +147,8 @@
    "h": "图纸",
    "p": "túzhǐ",
    "m": "gambar teknik",
-   "ex": "请按照图纸加工。 Qǐng ànzhào túzhǐ jiāgōng. — Kerjakan sesuai gambar teknik."
+   "ex": "请按照图纸加工。 Qǐng ànzhào túzhǐ jiāgōng. — Kerjakan sesuai gambar teknik.",
+   "img": "img/mesin/图纸.svg"
   },
   {
    "id": "21",

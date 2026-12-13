@@ -4,6 +4,6 @@ http://packs.shtooka.net/cmn-caen-tan/readme.txt).
 Sumber: proyek audio-cmn (https://github.com/hugolpz/audio-cmn), dikelola Hugo Lopez (PLIDAM, INALCO).
 - w/ (kata): suara Yue Tan, dari proyek Shtooka (http://packs.shtooka.net/cmn-caen-tan/).
 - s/ (suku kata): suara Chen Wang.
-Perubahan: hening di awal dan akhir dipotong, volume disamakan, dikodekan ulang ke MP3 40 kbps.
+Perubahan: hening di awal dan akhir dipotong, volume disamakan, dikodekan ulang ke MP3 32 kbps.
 Suku kata bernada netral yang tidak ada rekamannya dibuat dari rekaman nada 1 suku kata yang sama
 (nada diturunkan dan dipendekkan).

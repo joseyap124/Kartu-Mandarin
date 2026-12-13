@@ -7,13 +7,15 @@ import { isWord, sentencesOf, tilesFor, hanziOnly } from './sentence.js';
 import { levelWords } from './exam.js';
 
 // Questions per section [listening, reading, writing] and minutes, by level. The counts follow
-// what HSK preparation sites report for HSK 3.0 (40/60/70/70/72/82 questions); the times are
-// estimates, since sources disagree.
+// what HSK preparation sites report for HSK 3.0 (40/60/70/70/72/82 questions). The minutes are
+// the written-exam times in CTI's notice for the 2nd global HSK 3.0 trial (20 Sep 2026):
+// 35/55/78/80/105/120, without the 5 minutes for personal details; another CTI news item gives
+// about 5 minutes more for levels 4-6.
 export const FORMAT = {
-  1: { L: 20, R: 20, W: 0, min: 40 },
+  1: { L: 20, R: 20, W: 0, min: 35 },
   2: { L: 25, R: 25, W: 10, min: 55 },
-  3: { L: 30, R: 30, W: 10, min: 80 },
-  4: { L: 32, R: 32, W: 6, min: 85 },
+  3: { L: 30, R: 30, W: 10, min: 78 },
+  4: { L: 32, R: 32, W: 6, min: 80 },
   5: { L: 35, R: 35, W: 2, min: 105 },
   6: { L: 40, R: 40, W: 2, min: 120 },
 };

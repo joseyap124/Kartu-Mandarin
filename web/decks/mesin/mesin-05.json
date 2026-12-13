@@ -2,7 +2,7 @@
  "id": "mesin-05",
  "title": "Permesinan · Perawatan & keselamatan",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
@@ -58,7 +58,8 @@
    "h": "漏油",
    "p": "lòuyóu",
    "m": "bocor oli",
-   "ex": "发动机下面漏油了。 Fādòngjī xiàmian lòuyóu le. — Ada oli bocor di bawah mesin."
+   "ex": "发动机下面漏油了。 Fādòngjī xiàmian lòuyóu le. — Ada oli bocor di bawah mesin.",
+   "img": "img/mesin/漏油.svg"
   },
   {
    "id": "9",
@@ -121,7 +122,8 @@
    "h": "车间",
    "p": "chējiān",
    "m": "bengkel produksi (workshop pabrik)",
-   "ex": "他在三号车间工作。 Tā zài sān hào chējiān gōngzuò. — Dia bekerja di bengkel produksi nomor tiga."
+   "ex": "他在三号车间工作。 Tā zài sān hào chējiān gōngzuò. — Dia bekerja di bengkel produksi nomor tiga.",
+   "img": "img/mesin/车间.svg"
   },
   {
    "id": "18",
@@ -142,7 +144,8 @@
    "h": "安全帽",
    "p": "ānquánmào",
    "m": "helm pengaman",
-   "ex": "进车间要戴安全帽。 Jìn chējiān yào dài ānquánmào. — Masuk bengkel produksi harus memakai helm pengaman."
+   "ex": "进车间要戴安全帽。 Jìn chējiān yào dài ānquánmào. — Masuk bengkel produksi harus memakai helm pengaman.",
+   "img": "img/mesin/安全帽.svg"
   },
   {
    "id": "21",

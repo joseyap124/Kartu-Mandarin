@@ -74,7 +74,18 @@ sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/
 - Setelah menambah kata ke set, jalankan ulang `node scripts/audio.js <checkout audio-cmn> <cedict.json>`.
   Checkout audio-cmn cukup sparse: `24k-abr/hsk` dan `24k-abr/syllabs`. `cedict.json` diambil dari paket npm
   `cedict-json`. Butuh `ffmpeg`.
-- `web/sw.js` tidak menyimpan `audio/w|s` di cache karena pemutar memakai permintaan range.
+- Pemutar mengambil file rekaman utuh dengan `fetch` lalu memutarnya dari blob (`fileUrl` di `app.js`).
+  Karena itu `web/sw.js` bisa menyimpannya di cache tersendiri, `kartu-mandarin-audio-vN`, yang tidak ikut
+  terhapus saat `CACHE` naik versi. Permintaan range (dari `<audio src>` biasa) tetap langsung ke jaringan.
+  Kalau `scripts/audio.js` dijalankan ulang dan isi rekaman berubah, naikkan juga `AUDIO` di `web/sw.js`.
+- Encode 32 kbps MP3 mono 22,05 kHz. Sumber audio-cmn `24k-abr` sendiri ±24 kbps. Opus tidak lebih kecil untuk
+  file sependek ini, dan versi sumber 64k hanya sedikit lebih baik.
+
+## Gambar kartu
+
+- Kartu boleh punya `img`: path SVG di bawah `web/img/` (mis. `img/mesin/齿轮.svg`). Gambar tampil di sisi arti
+  dan di daftar kata sebagai mask berwarna `--ink`, jadi ikut tema terang/gelap. Jangan tampilkan di sisi hanzi.
+- Gambar Permesinan dibuat oleh `scripts/mesin-img.mjs` (lihat komentarnya). Setelah menambah `img`, naikkan `rev`.
 
 ## Sinkronisasi Google
 

@@ -1965,7 +1965,7 @@
    "title": "Permesinan · Komponen mesin",
    "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
    "count": 21,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Permesinan",
    "mark": "机"
@@ -1976,7 +1976,7 @@
    "title": "Permesinan · Perkakas & alat ukur",
    "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
    "count": 18,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Permesinan",
    "mark": "钳"
@@ -1987,7 +1987,7 @@
    "title": "Permesinan · Pemesinan & proses",
    "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
    "count": 21,
-   "rev": 2,
+   "rev": 3,
    "auto": false,
    "group": "Permesinan",
    "mark": "床"
@@ -1998,7 +1998,7 @@
    "title": "Permesinan · Mesin penggerak & tenaga",
    "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
    "count": 20,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Permesinan",
    "mark": "动"
@@ -2009,7 +2009,7 @@
    "title": "Permesinan · Perawatan & keselamatan",
    "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
    "count": 21,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Permesinan",
    "mark": "修"

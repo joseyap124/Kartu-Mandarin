@@ -28,10 +28,16 @@ export function validateDeckFile(file) {
 function sourceCard(c) {
   return { h: String(c.h).trim(), p: numToMark(String(c.p ?? '').trim()), m: String(c.m).trim(), ex: String(c.ex ?? '').trim() };
 }
+/** A card of a set file as a local card; a picture (img, a path under web/img) is kept. */
+function fileCard(c, id) {
+  const card = { ...makeCard(sourceCard(c)), id, src: true };
+  if (typeof c.img === 'string' && c.img) card.img = c.img;
+  return card;
+}
 
 /** A new local deck from a set file. Card ids are kept so later updates find them. */
 export function deckFromFile(file, meta = {}) {
-  const cards = file.cards.map((c) => ({ ...makeCard(sourceCard(c)), id: `${file.id}:${c.id}`, src: true }));
+  const cards = file.cards.map((c) => fileCard(c, `${file.id}:${c.id}`));
   return makeDeck(file.title, cards, { desc: file.desc || '', src: file.id, rev: file.rev || 1, ...meta });
 }
 
@@ -45,7 +51,7 @@ export function mergeDeck(local, file) {
   const fromFile = file.cards.map((c) => {
     const id = `${file.id}:${c.id}`;
     const old = byId.get(id);
-    const fresh = { ...makeCard(sourceCard(c)), id, src: true };
+    const fresh = fileCard(c, id);
     if (!old) return fresh;
     const keep = {};
     for (const k of PROGRESS) if (k in old) keep[k] = old[k];

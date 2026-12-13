@@ -120,3 +120,24 @@ test('HSK 3.0 levels 1–6 hold the full syllabus, by theme, at most 50 words a 
     assert.equal(words, n, `HSK ${lv}: ${words} kata`);
   }
 });
+
+test('a picture (img) of a set card is kept, and updated with the set', () => {
+  const file = { id: 'm', title: 'M', rev: 1, cards: [{ id: '1', h: '齿轮', p: 'chǐlún', m: 'roda gigi', img: 'img/mesin/齿轮.svg' }, { id: '2', h: '公差', p: 'gōngchā', m: 'toleransi' }] };
+  const d = deckFromFile(file);
+  assert.equal(d.cards[0].img, 'img/mesin/齿轮.svg');
+  assert.ok(!('img' in d.cards[1]));
+  d.cards[1].reps = 3;
+  const up = mergeDeck(d, { ...file, rev: 2, cards: [file.cards[0], { ...file.cards[1], img: 'img/mesin/x.svg' }] });
+  assert.equal(up.cards[1].img, 'img/mesin/x.svg');
+  assert.equal(up.cards[1].reps, 3);
+});
+
+test('every card picture in web/decks exists', () => {
+  const index = JSON.parse(readFileSync(new URL('../web/decks/index.json', import.meta.url), 'utf8'));
+  let n = 0;
+  for (const e of index.decks) {
+    const f = JSON.parse(readFileSync(new URL(`../web/decks/${e.file}`, import.meta.url), 'utf8'));
+    for (const c of f.cards) if (c.img) { n++; assert.match(c.img, /^img\/[\w/一-鿿-]+\.svg$/u); assert.ok(readFileSync(new URL(`../web/${c.img}`, import.meta.url), 'utf8').startsWith('<svg'), c.img); }
+  }
+  assert.ok(n >= 50);
+});

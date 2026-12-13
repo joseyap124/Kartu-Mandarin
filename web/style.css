@@ -473,3 +473,8 @@ input[type=search]:focus-visible, input[type=time]:focus-visible { outline: 2px 
 .review li.bad { border-left-color: var(--bad); }
 .review .rvh { display: flex; justify-content: space-between; align-items: center; }
 .review .m { color: var(--mute); font-size: 14px; }
+
+/* Card pictures (Permesinan): an SVG line drawing used as a mask, painted in the text colour. */
+.cimg { display: block; width: 88px; height: 88px; margin: 0 auto 6px; background: var(--ink); -webkit-mask: var(--img) center / contain no-repeat; mask: var(--img) center / contain no-repeat; opacity: .85; flex: none; }
+.cimg.sm { display: inline-block; width: 28px; height: 28px; margin: 0 8px 0 0; vertical-align: middle; }
+.wrow .cimg.sm { float: right; margin: 2px 0 0 10px; }
