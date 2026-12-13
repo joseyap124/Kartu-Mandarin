@@ -1,6 +1,6 @@
 # Bacaan HSK 4. Teks asli (bukan salinan buku), memakai kosakata HSK 1–4 + glosarium.
 
-@ h4-01 | 网上购物 | Belanja daring
+@ h4-01 | 网上购物 | Belanja daring | tekno
 ! 退货 | tuìhuò | mengembalikan barang
 ! 评价 | píngjià | ulasan, penilaian
 这几年，网上购物变得越来越普遍。 | Beberapa tahun terakhir, belanja daring menjadi semakin umum.
@@ -17,7 +17,7 @@
 ? Apa masalah dengan mantel yang dibeli penulis? | *Warnanya berbeda dan kualitasnya biasa | Ukurannya terlalu kecil | Tidak pernah sampai | Harganya naik
 ? Apa saran penulis? | *Membaca ulasan dengan teliti sebelum membeli | Jangan pernah belanja daring | Selalu membeli yang termurah | Membeli di toko saja
 
-@ h4-02 | 留学生活 | Kehidupan sebagai mahasiswa asing
+@ h4-02 | 留学生活 | Kehidupan sebagai mahasiswa asing | sekolah
 ! 安娜 | Ānnà | Anna (nama orang)
 安娜来中国留学已经一年了。 | Anna sudah setahun kuliah di Tiongkok.
 刚来的时候，她几乎听不懂老师说的话，去超市买东西也很困难，所以常常觉得很孤单。 | Ketika baru datang, dia hampir tidak bisa memahami ucapan guru, berbelanja di supermarket pun sulit, sehingga dia sering merasa kesepian.
@@ -35,7 +35,7 @@
 ? Apa hasil Anna dalam lomba kaligrafi? | *Tidak juara pertama, tetapi mendapat banyak teman | Juara pertama | Tidak ikut | Juara kedua
 ? Menurut Anna, apa yang paling penting dalam belajar bahasa? | *Tidak takut salah bicara | Banyak menonton televisi | Mempunyai guru yang baik | Menghafal kamus
 
-@ h4-03 | 一次面试 | Sebuah wawancara kerja
+@ h4-03 | 一次面试 | Sebuah wawancara kerja | kerja
 ! 李明 | Lǐ Míng | Li Ming (nama orang)
 李明大学毕业以后，申请了一家大公司的工作。 | Setelah lulus kuliah, Li Ming melamar pekerjaan di sebuah perusahaan besar.
 面试那天，他提前半个小时就到了，可是在门口等电梯的时候，他看见一位老人的东西掉在了地上。 | Pada hari wawancara, ia sudah tiba setengah jam lebih awal, tetapi ketika menunggu lift di depan pintu, ia melihat barang seorang kakek jatuh ke lantai.
@@ -53,7 +53,7 @@
 ? Siapa kakek itu sebenarnya? | *Manajer perusahaan | Petugas keamanan | Ayah Li Ming | Pelamar lain
 ? Apa yang dihargai manajer itu? | *Sikap mau menolong orang lain | Nilai kuliah | Pengalaman kerja | Penampilan
 
-@ h4-04 | 春节 | Tahun Baru Imlek
+@ h4-04 | 春节 | Tahun Baru Imlek | budaya
 ! 春节 | Chūnjié | Tahun Baru Imlek
 春节是中国最重要的节日，一般在一月或者二月。 | Tahun Baru Imlek adalah hari raya terpenting di Tiongkok, biasanya jatuh pada Januari atau Februari.
 春节以前，人们要打扫房间、买新衣服、准备年货。 | Sebelum Imlek, orang-orang membersihkan rumah, membeli baju baru, dan menyiapkan kebutuhan Tahun Baru.
@@ -75,7 +75,7 @@
 ? Apa yang dilakukan sebelum Imlek? | *Membersihkan rumah dan membeli baju baru | Pergi berlibur ke luar negeri | Menanam pohon | Mengikuti ujian
 ? Mengapa anak-anak paling gembira? | *Mereka mendapat angpao | Mereka libur sekolah | Mereka boleh tidur larut | Mereka mendapat ponsel
 
-@ h4-05 | 保护环境从小事做起 | Menjaga lingkungan dimulai dari hal kecil
+@ h4-05 | 保护环境从小事做起 | Menjaga lingkungan dimulai dari hal kecil | alam
 很多人认为，保护环境是政府的事，跟普通人没有多大关系。 | Banyak orang menganggap menjaga lingkungan adalah urusan pemerintah dan tidak banyak hubungannya dengan orang biasa.
 其实，我们每个_人都可以为环境做一些事情，而且这些事情并不难。 | Sebenarnya, setiap orang bisa berbuat sesuatu untuk lingkungan, dan hal-hal itu sama sekali tidak sulit.
 

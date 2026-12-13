@@ -5,7 +5,7 @@
   python3 scripts/readings.py --check  # same report, exit 1 on any problem, write nothing
 
 Source format (one passage per "@" block):
-  @ h1-01 | 我的家 | Keluarga saya
+  @ h1-01 | 我的家 | Keluarga saya | keluarga     tema: kunci dari web/lib/themes.js
   ! 小明 | Xiǎo Míng | Xiaoming (nama orang)    glossary: names and the few words above the level
   我叫小明。 | Nama saya Xiaoming.              one sentence per line: hanzi | Indonesian
   (blank line)                                  new paragraph
@@ -77,8 +77,8 @@ def parse(path):
             if cur:
                 if para: cur['ps'].append(para)
                 passages.append(cur)
-            pid, t, ti = [x.strip() for x in line[1:].split('|')]
-            cur, para = {'id': pid, 'lv': int(pid[1]), 't': t, 'ti': ti, 'gl': {}, 'ps': [], 'q': []}, []
+            pid, t, ti, tg = [x.strip() for x in line[1:].split('|')]  # tg: tema, lihat web/lib/themes.js
+            cur, para = {'id': pid, 'lv': int(pid[1]), 't': t, 'ti': ti, 'tg': tg, 'gl': {}, 'ps': [], 'q': []}, []
         elif not line:
             if cur and para: cur['ps'].append(para); para = []
         elif line.startswith('!'):

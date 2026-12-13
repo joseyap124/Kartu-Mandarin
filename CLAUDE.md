@@ -52,6 +52,8 @@ menulis `web/readings.json` dan melaporkan kata di atas level (`DI ATAS LEVEL`) 
 Kata seperti itu diperbaiki dengan mengganti katanya, menambahkannya ke glosarium (`! 词 | cí | arti`), atau memberi
 pemisah `_` bila pemotongan katanya keliru (`每个_人`). Untuk pinyin yang salah pilih, tambahkan `{bacaan}`
 sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/hanzi-font.py`.
+Setiap bacaan wajib punya tema (kolom keempat baris `@`), dengan kunci dari `web/lib/themes.js`. Tema baru
+ditambahkan di sana, dan `test/readings.test.js` memeriksa bahwa setiap tema punya bacaan.
 
 ## Latihan, ujian, widget
 

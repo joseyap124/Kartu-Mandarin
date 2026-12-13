@@ -840,3 +840,23 @@ test('halus: going back returns to the scroll position, a new visit starts at th
   assert.deepEqual(errors, []);
   await page.close();
 });
+
+test('bacaan per tema: grouped by theme, next and back stay in the theme', async () => {
+  const { page, errors } = await open();
+  await page.goto(`${URL}#read/tema`);
+  await page.waitForSelector('#tema-makanan .rcard');
+  assert.equal(await page.locator('#rlist .sec').count(), 10);
+  assert.equal(await page.locator('#rlist .rcard').count(), 30);
+  const food = await page.locator('#tema-makanan .rcard .rt').allInnerTexts();
+  assert.deepEqual(food, ['在饭店', '学做中国菜', '喝茶的学问']);
+  await shot(page, '36-bacaan-tema');
+  await page.locator('#tema-makanan .rcard').first().click();
+  await page.waitForSelector('a.btn.wide[href="#readp/h3-04"]');
+  assert.equal(await page.locator('.top a[href="#read/tema"], header a[href="#read/tema"]').count(), 1);
+  // The level list is still there and remembered.
+  await page.goto(`${URL}#read/2`);
+  await page.waitForSelector('#rlist .rcard');
+  assert.equal(await page.locator('#rlist .rcard').count(), 5);
+  assert.deepEqual(errors, []);
+  await page.close();
+});

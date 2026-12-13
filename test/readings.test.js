@@ -34,3 +34,13 @@ test('setiap soal punya jawaban yang sah dan pilihan yang berbeda', () => {
     }
   }
 });
+
+test('setiap bacaan punya tema yang dikenal, dan setiap tema punya bacaan', async () => {
+  const { THEMES, byTheme } = await import('../web/lib/themes.js');
+  const keys = new Set(THEMES.map(([k]) => k));
+  for (const p of all) assert.ok(keys.has(p.tg), `${p.id}: tema ${p.tg}`);
+  const groups = byTheme(all);
+  assert.equal(groups.length, THEMES.length);
+  assert.equal(groups.reduce((n, [, , l]) => n + l.length, 0), all.length);
+  for (const [, , l] of groups) assert.deepEqual(l.map((p) => p.lv), [...l.map((p) => p.lv)].sort((a, b) => a - b));
+});

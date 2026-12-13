@@ -1,6 +1,6 @@
 # Bacaan HSK 6. Teks asli (bukan salinan buku), memakai kosakata HSK 1–6 + glosarium.
 
-@ h6-01 | 郑和与印度尼西亚 | Zheng He dan Indonesia
+@ h6-01 | 郑和与印度尼西亚 | Zheng He dan Indonesia | budaya
 ! 东南亚 | Dōngnányà | Asia Tenggara
 ! 南亚 | Nányà | Asia Selatan
 ! 西亚 | Xīyà | Asia Barat
@@ -37,7 +37,7 @@
 ? Apa yang dibawa armada dari Tiongkok? | *Sutra, porselen, dan daun teh | Rempah-rempah | Emas dan perak | Kuda
 ? Bangunan terkenal apa di Semarang yang berkaitan dengan Zheng He? | *Sam Poo Kong | Candi Borobudur | Masjid Istiqlal | Keraton Yogyakarta
 
-@ h6-02 | 人工智能会取代老师吗？ | Akankah kecerdasan buatan menggantikan guru?
+@ h6-02 | 人工智能会取代老师吗？ | Akankah kecerdasan buatan menggantikan guru? | tekno
 ! 不知疲倦 | bù zhī píjuàn | tak kenal lelah
 ! 言行 | yánxíng | ucapan dan tindakan
 ! 人工智能 | réngōng zhìnéng | kecerdasan buatan (AI)
@@ -63,7 +63,7 @@
 ? Apa yang sulit dilakukan mesin? | *Menangkap perasaan siswa dan membentuk wataknya | Mengoreksi karangan | Menjawab pertanyaan | Memberi latihan
 ? Apa pendapat penulis? | *Lebih baik memanfaatkan teknologi daripada khawatir | Guru pasti akan digantikan | Kecerdasan buatan harus dilarang | Siswa tidak perlu guru lagi
 
-@ h6-03 | 失败的价值 | Nilai sebuah kegagalan
+@ h6-03 | 失败的价值 | Nilai sebuah kegagalan | renungan
 ! 宁可 | nìngkě | lebih baik, lebih memilih
 ! 爱迪生 | Àidíshēng | Edison
 ! 灯泡 | dēngpào | bola lampu
@@ -86,7 +86,7 @@
 ? Menurut kisah dalam teks, apa jawaban Edison? | *Ia tidak gagal, hanya menemukan banyak cara yang tidak berhasil | Ia sangat putus asa | Ia akan berhenti mencoba | Ia beruntung
 ? Apa kesimpulan penulis? | *Kuncinya adalah cara kita memandang kegagalan | Kegagalan harus dihindari | Kegagalan adalah aib | Hanya orang pintar yang berhasil
 
-@ h6-04 | 城市化与乡愁 | Urbanisasi dan rindu kampung halaman
+@ h6-04 | 城市化与乡愁 | Urbanisasi dan rindu kampung halaman | alam
 ! 进程 | jìnchéng | proses, perkembangan
 ! 面貌 | miànmào | wajah, rupa
 ! 失落 | shīluò | rasa kehilangan
@@ -115,7 +115,7 @@
 ? Apa yang dirasakan orang saat pulang kampung? | *Tidak sepenuhnya milik kota, tetapi sulit kembali ke kehidupan desa | Sangat senang dan ingin menetap | Tidak merasakan apa-apa | Marah pada kota
 ? Apa yang mulai dilakukan beberapa daerah? | *Melestarikan desa tradisional | Membongkar semua rumah tua | Melarang orang pindah ke kota | Membangun bandara di desa
 
-@ h6-05 | 慢下来的勇气 | Keberanian untuk melambat
+@ h6-05 | 慢下来的勇气 | Keberanian untuk melambat | renungan
 ! 懒惰 | lǎnduò | malas
 ! 刷 | shuā | menggulir (layar ponsel)
 在这个讲究效率的时代，“快”似乎成了一种美德。 | Di zaman yang mengutamakan efisiensi ini, "cepat" seakan-akan menjadi sebuah kebajikan.
