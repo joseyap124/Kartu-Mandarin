@@ -12,7 +12,6 @@ import { stamp, mergeState, toSyncFile, allLogs, deckKey } from './lib/merge.js'
 import { sentencesOf, tilesFor, orderOk, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
 import { buildExam, grade, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
 import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
-import { byTheme } from './lib/themes.js';
 import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
 
 const KEY = 'kartu-mandarin.v1';
@@ -1568,18 +1567,17 @@ function ownPassage(o) {
 }
 
 function readListView(_, raw) {
-  const tab = raw === 'saya' || raw === 'tema' ? raw : Number(raw) || S.set.readLv || 1;
-  const chips = `<a class="chip" href="#read/tema" aria-pressed="${tab === 'tema'}">Per tema</a>`
-    + [1, 2, 3, 4, 5, 6].map((l) => `<a class="chip" href="#read/${l}" aria-pressed="${tab === l}">HSK ${l}</a>`).join('') + `<a class="chip" href="#read/saya" aria-pressed="${tab === 'saya'}">Bacaan saya</a>`;
+  const tab = raw === 'saya' ? raw : Number(raw) || Number(S.set.readLv) || 1;
+  const chips = [1, 2, 3, 4, 5, 6].map((l) => `<a class="chip" href="#read/${l}" aria-pressed="${tab === l}">HSK ${l}</a>`).join('') + `<a class="chip" href="#read/saya" aria-pressed="${tab === 'saya'}">Bacaan saya</a>`;
   app.innerHTML = `${top('Bacaan', { kicker: 'Teks bertingkat HSK 1–6' })}
   <div class="page"><div class="tools levels">${chips}</div><div id="rlist"><p class="muted">Memuat bacaan…</p></div></div>
   ${tab === 'saya' ? `<a class="fab" href="#readnew">${icon('plus')} Tambah bacaan</a>` : ''}`;
   if (tab !== 'saya') { S.set.readLv = tab; save(); }
-  const item = (p, showLv) => {
+  const item = (p) => {
     const log = readLog()[p.id];
     const status = log ? `<span class="tag ok">${p.q.length ? `Selesai · ${log.score}/${log.n} benar` : 'Sudah dibaca'}</span>` : '';
     return `<a class="rcard" href="#readp/${esc(p.id)}"><span class="rt hz">${esc(p.t)}</span>${p.ti ? `<span class="ri">${esc(p.ti)}</span>` : ''}
-      <span class="meta">${showLv ? `HSK ${p.lv} · ` : ''}${p.n} hanzi${p.q.length ? ` · ${p.q.length} soal` : ''} ${status}</span></a>`;
+      <span class="meta">${p.n} hanzi${p.q.length ? ` · ${p.q.length} soal` : ''} ${status}</span></a>`;
   };
   if (tab === 'saya') {
     const list = myReads().map((o) => item({ ...o, n: hanCount(o.text), q: [] }));
@@ -1589,12 +1587,6 @@ function readListView(_, raw) {
   }
   loadReadings().then((all) => {
     if (!$('#rlist')) return;
-    if (tab === 'tema') {
-      const groups = byTheme(all);
-      $('#rlist').innerHTML = `<p class="muted intro">Bacaan dikelompokkan menurut tema, dari yang paling mudah. Pilih HSK 1–6 di atas untuk melihat per tingkat.</p>
-        ${groups.length ? groups.map(([k, label, list]) => `<div class="sec" id="tema-${k}"><h2>${esc(label)} <small class="muted">${list.length}</small></h2><div class="rlist">${list.map((p) => item(p, true)).join('')}</div></div>`).join('') : '<p class="muted">Bacaan belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'}`;
-      return;
-    }
     const list = all.filter((p) => p.lv === tab && !p.bab);
     const babs = all.filter((p) => p.lv === tab && p.bab).sort((a, b) => a.id.localeCompare(b.id));
     $('#rlist').innerHTML = `<p class="muted intro">Teks ini ditulis khusus untuk aplikasi ini dengan kosakata HSK ${tab === 1 ? '1' : `1–${tab}`}. Nama orang dan kata di atas level ini dicantumkan di bagian Kosakata. Ketuk kata mana pun untuk melihat arti dan mendengarkan pelafalannya.</p>
@@ -1637,12 +1629,9 @@ function readView(_, rawId) {
 }
 
 function renderRead(p, all) {
-  // Coming from the theme list, "next" stays in the theme; otherwise it follows the level.
-  const inTheme = S.set.readLv === 'tema' && p.tg;
-  const theme = inTheme ? byTheme(all).find(([k]) => k === p.tg)[2] : null;
   const lvAll = all.filter((x) => x.lv === p.lv);
-  const order = theme || [...lvAll.filter((x) => x.bab).sort((a, b) => a.id.localeCompare(b.id)), ...lvAll.filter((x) => !x.bab)];
-  const next = p.own ? null : order[order.findIndex((x) => x.id === p.id) + 1] || (theme ? null : all.find((x) => x.lv === p.lv + 1));
+  const order = [...lvAll.filter((x) => x.bab).sort((a, b) => a.id.localeCompare(b.id)), ...lvAll.filter((x) => !x.bab)];
+  const next = p.own ? null : order[order.findIndex((x) => x.id === p.id) + 1] || all.find((x) => x.lv === p.lv + 1 && x.bab) || all.find((x) => x.lv === p.lv + 1);
   const qs = p.q.map((q) => ({ ...q, order: shuffle(q.o.map((_, k) => k)) }));
   const answers = [];
   const word = ([w, pin]) => {
@@ -1680,7 +1669,7 @@ function renderRead(p, all) {
     const text = p.ps.map((para) => `<p class="rp">${para.map((s) => `<span class="rs">${groups(s[1])}</span>`).join('')}${sayBtn(para.map((s) => s[0]).join(''), 'icon plain rsay')}</p>${tr && para.some((s) => s[2]) ? `<p class="rtr">${esc(para.map((s) => s[2]).filter(Boolean).join(' '))}</p>` : ''}`).join('');
     const v = vocab();
     const log = readLog()[p.id];
-    app.innerHTML = `${top(p.t, { back: p.own ? '#read/saya' : inTheme ? '#read/tema' : `#read/${p.lv}`, kicker: p.own ? 'Bacaan saya' : p.bab ? `HSK ${p.lv} · ${p.bt.replace(/:.*/, '')} · ${p.ti}` : `HSK ${p.lv} · ${p.ti}` })}
+    app.innerHTML = `${top(p.t, { back: p.own ? '#read/saya' : `#read/${p.lv}`, kicker: p.own ? 'Bacaan saya' : p.bab ? `HSK ${p.lv} · ${p.bt.replace(/:.*/, '')} · ${p.ti}` : `HSK ${p.lv} · ${p.ti}` })}
     <div class="page read">
       <div class="tools"><button type="button" class="chip" id="rpy" aria-pressed="${S.set.readPy !== false}">Pinyin</button>
         <button type="button" class="chip" id="rtrb" aria-pressed="${tr}">Terjemahan</button>

@@ -1,6 +1,6 @@
 # Bacaan HSK 5. Teks asli (bukan salinan buku), memakai kosakata HSK 1–5 + glosarium.
 
-@ h5-01 | 外卖骑手的一天 | Sehari bersama pengantar makanan | kerja
+@ h5-01 | 外卖骑手的一天 | Sehari bersama pengantar makanan
 ! 没想到 | méi xiǎngdào | tak disangka
 ! 杯 | bēi | cangkir, gelas (kata penggolong)
 ! 老周 | Lǎo Zhōu | Pak Zhou (panggilan akrab)
@@ -24,7 +24,7 @@
 ? Apa akibat jika ia terlambat mengantar? | *Bisa mendapat ulasan buruk dan penghasilannya terpengaruh | Ia dipecat | Makanannya gratis | Tidak ada akibat
 ? Apa yang dilakukan nenek saat hujan deras? | *Memberinya teh panas dan menasihatinya agar hati-hati | Memarahinya | Menolak pesanan | Memberinya uang tambahan
 
-@ h5-02 | 大熊猫 | Panda raksasa | alam
+@ h5-02 | 大熊猫 | Panda raksasa
 ! 能量 | néngliàng | energi
 ! 野外 | yěwài | alam liar
 ! 野生动物 | yěshēng dòngwù | satwa liar
@@ -48,7 +48,7 @@
 ? Mengapa panda banyak tidur? | *Untuk menghemat energi | Karena malas | Karena cuaca dingin | Karena sakit
 ? Apa yang terjadi setelah puluhan tahun perlindungan? | *Jumlah panda liar perlahan bertambah | Panda punah | Hutan semakin rusak | Panda pindah ke kota
 
-@ h5-03 | 在家办公 | Bekerja dari rumah | kerja
+@ h5-03 | 在家办公 | Bekerja dari rumah
 ! 孤独 | gūdú | kesepian
 ! 身心 | shēnxīn | jasmani dan rohani
 这几年，越来越多的公司允许员工在家办公。 | Beberapa tahun terakhir, semakin banyak perusahaan mengizinkan karyawan bekerja dari rumah.
@@ -68,7 +68,7 @@
 ? Apa salah satu tantangannya? | *Batas antara pekerjaan dan kehidupan pribadi menjadi kabur | Komputer terlalu mahal | Tidak ada internet | Atasan selalu datang
 ? Apa saran para ahli? | *Menetapkan jam dan area kerja yang tetap | Bekerja sampai larut malam | Tidak pernah rapat | Bekerja di kafe setiap hari
 
-@ h5-04 | 喝茶的学问 | Seluk-beluk minum teh | makanan
+@ h5-04 | 喝茶的学问 | Seluk-beluk minum teh
 ! 英语 | Yīngyǔ | bahasa Inggris
 ! 嫩 | nèn | muda, lembut
 ! 水温 | shuǐwēn | suhu air
@@ -93,7 +93,7 @@
 ? Mengapa teh hijau tidak diseduh dengan air yang terlalu panas? | *Daunnya bisa rusak | Rasanya terlalu manis | Warnanya menjadi merah | Airnya cepat dingin
 ? Apa arti mengetuk meja dua kali saat dituangkan teh? | *Terima kasih | Minta tambah | Tehnya tidak enak | Ingin pulang
 
-@ h5-05 | 写给十年后的自己 | Untuk diriku sepuluh tahun lagi | renungan
+@ h5-05 | 写给十年后的自己 | Untuk diriku sepuluh tahun lagi
 亲爱的自己： | Diriku yang tersayang,
 你好！写这封信的时候，我刚刚大学毕业，正在为找工作而烦恼。 | Halo! Ketika menulis surat ini, aku baru saja lulus kuliah dan sedang pusing mencari pekerjaan.
 我投了几十份简历，只收到了三次面试通知，有时真怀疑自己是不是不够优秀。 | Aku sudah mengirim puluhan lamaran, tetapi hanya menerima tiga panggilan wawancara; kadang aku benar-benar ragu apakah aku kurang hebat.

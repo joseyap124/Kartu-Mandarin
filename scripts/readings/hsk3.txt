@@ -1,6 +1,6 @@
 # Bacaan HSK 3. Teks asli (bukan salinan buku), memakai kosakata HSK 1–3 + glosarium.
 
-@ h3-01 | 搬家 | Pindah rumah | harian
+@ h3-01 | 搬家 | Pindah rumah
 ! 小林 | Xiǎo Lín | Xiao Lin (nama orang)
 小林最近换了工作，新公司离他住的地方很远。 | Xiao Lin baru saja berganti pekerjaan, kantor barunya jauh dari tempat tinggalnya.
 每天_上班要坐一个多小时的地铁，他觉得太累了，所以决定搬家。 | Setiap hari ia harus naik kereta bawah tanah lebih dari satu jam untuk berangkat kerja. Ia merasa terlalu lelah, jadi ia memutuskan untuk pindah rumah.
@@ -17,7 +17,7 @@
 ? Berapa jauh rumah baru dari kantor? | *Sepuluh menit | Satu jam | Setengah jam | Lima menit
 ? Apa yang dilakukan Xiao Lin setelah pindahan? | *Mentraktir teman-temannya makan | Langsung tidur | Pergi ke bank | Berbelanja di supermarket
 
-@ h3-02 | 周末去爬山 | Mendaki gunung di akhir pekan | harian
+@ h3-02 | 周末去爬山 | Mendaki gunung di akhir pekan
 上个周末，天气特别好，我和同事们一起去爬山。 | Akhir pekan lalu cuacanya sangat bagus, saya dan rekan-rekan kerja pergi mendaki gunung bersama.
 我们早上七点在公司门口见面，然后坐公交车去山下。 | Kami bertemu di depan kantor pukul tujuh pagi, lalu naik bus ke kaki gunung.
 
@@ -35,7 +35,7 @@
 ? Apa yang terjadi setelah satu jam mendaki? | *Kaki penulis mulai sakit | Hujan turun | Mereka tersesat | Mereka sampai di puncak
 ? Apa yang bisa dilihat dari atas gunung? | *Kota mereka | Laut | Sekolah penulis | Rumah Xiao Wang
 
-@ h3-03 | 第一天上班 | Hari pertama bekerja | kerja
+@ h3-03 | 第一天上班 | Hari pertama bekerja
 ! 张 | Zhāng | Zhang (marga)
 ! 英语 | Yīngyǔ | bahasa Inggris
 今天是我第一天_上班，我有点儿担心，也很高兴。 | Hari ini hari pertama saya bekerja, saya agak cemas, tetapi juga senang.
@@ -53,7 +53,7 @@
 ? Apa pekerjaan penulis? | *Membantu pelanggan menyelesaikan masalah | Mengajar bahasa Inggris | Memperbaiki komputer | Menjadi manajer
 ? Siapa yang membantu jika ada yang tidak dipahami? | *Rekan kerja di sebelahnya | Pelanggan | Keluarganya | Tidak ada
 
-@ h3-04 | 学做中国菜 | Belajar memasak masakan Tiongkok | makanan
+@ h3-04 | 学做中国菜 | Belajar memasak masakan Tiongkok
 我很喜欢吃中国菜，特别是西红柿炒鸡蛋。 | Saya sangat suka masakan Tiongkok, terutama tumis tomat dan telur.
 上个月，我的中国朋友教我做这个菜。 | Bulan lalu, teman saya yang orang Tiongkok mengajari saya memasak hidangan ini.
 
@@ -75,7 +75,7 @@
 ? Mengapa masakan pertama penulis gagal? | *Terlalu banyak garam | Gosong | Kurang gula | Telurnya mentah
 ? Siapa yang mengajari penulis? | *Teman orang Tiongkok | Ibunya | Seorang koki | Gurunya
 
-@ h3-05 | 手机让生活更方便 | Ponsel membuat hidup lebih praktis | tekno
+@ h3-05 | 手机让生活更方便 | Ponsel membuat hidup lebih praktis
 ! 付钱 | fù qián | membayar
 现在，几乎每个_人都有手机。 | Sekarang hampir setiap orang punya ponsel.
 手机不只能打电话，还可以做很多别的事情。 | Ponsel bukan hanya untuk menelepon, tetapi juga bisa dipakai untuk banyak hal lain.

@@ -56,10 +56,7 @@ Cerita per bab ada di `scripts/readings/bab<level>.txt` dengan id `b<level>-<bab
 `hsk1-04`). Pembangun menambahkan `bab` dan `bt` (judul bab) dan melaporkan `kata bab: x/y`. Uji meminta setiap
 cerita memakai minimal 60% kata babnya. Cerita satu tingkat bersambung (tokoh yang sama), dan kosakatanya
 boleh dari seluruh tingkat itu karena bab HSK disusun per topik, bukan berurutan. Setelah menulis, jalankan juga
-`node scripts/check-pinyin.js <cedict.json>` (nama tokoh pun dicek; 安妮 = Ānnī). Cerita bab tidak
-punya tema.
-Bacaan tambahan (`hsk*.txt`) wajib punya tema (kolom keempat baris `@`), dengan kunci dari `web/lib/themes.js`. Tema baru
-ditambahkan di sana, dan `test/readings.test.js` memeriksa bahwa setiap tema punya bacaan.
+`node scripts/check-pinyin.js <cedict.json>` (nama tokoh pun dicek; 安妮 = Ānnī).
 
 ## Latihan, ujian, widget
 

@@ -1,6 +1,6 @@
 # Bacaan HSK 1. Teks asli (bukan salinan buku), memakai kosakata HSK 1 + glosarium.
 
-@ h1-01 | 我的家 | Keluarga saya | keluarga
+@ h1-01 | 我的家 | Keluarga saya
 ! 小明 | Xiǎo Míng | Xiao Ming (nama orang)
 ! 北京 | Běijīng | Beijing
 我叫小明，我是中学生。 | Nama saya Xiao Ming, saya murid sekolah menengah.
@@ -16,7 +16,7 @@
 ? Di mana kakak perempuan Xiao Ming belajar? | *Di Beijing | Di sekolah dasar | Di rumah sakit | Di rumah
 ? Berapa orang di keluarga Xiao Ming? | *Empat | Tiga | Lima | Dua
 
-@ h1-02 | 星期天 | Hari Minggu | harian
+@ h1-02 | 星期天 | Hari Minggu
 今天是星期天，天气很好。 | Hari ini hari Minggu, cuacanya bagus.
 我早上八点起床。 | Saya bangun pukul delapan pagi.
 上午，我和朋友去商店买东西。 | Pagi hari, saya dan teman pergi ke toko untuk berbelanja.
@@ -31,7 +31,7 @@
 ? Apa yang ia makan siang hari? | *Jiaozi | Mi | Nasi | Roti
 ? Apa yang ia lakukan pada malam hari? | *Menelepon ibu | Menonton film | Pergi ke supermarket | Membaca buku
 
-@ h1-03 | 我的好朋友 | Sahabat saya | keluarga
+@ h1-03 | 我的好朋友 | Sahabat saya
 ! 王丽 | Wáng Lì | Wang Li (nama orang)
 ! 多多 | Duōduo | Duoduo (nama anjing)
 我有一个好朋友，她叫王丽。 | Saya punya seorang sahabat, namanya Wang Li.
@@ -47,7 +47,7 @@
 ? Berapa umur Wang Li? | *Dua puluh tahun | Dua belas tahun | Dua puluh dua tahun | Sepuluh tahun
 ? Siapa Duoduo? | *Anjing Wang Li | Kucing Wang Li | Teman sekelas | Guru
 
-@ h1-04 | 在饭店 | Di restoran | makanan
+@ h1-04 | 在饭店 | Di restoran
 星期五晚上，我和爸爸去饭店吃饭。 | Jumat malam, saya dan ayah pergi makan di restoran.
 爸爸问我：“你想吃什么？” | Ayah bertanya kepada saya, "Kamu mau makan apa?"
 我说：“我想吃米饭和鸡蛋，还想喝茶。” | Saya menjawab, "Saya mau makan nasi dan telur, juga mau minum teh."
@@ -60,7 +60,7 @@
 ? Bagaimana mereka pulang? | *Naik taksi | Naik kereta | Menyetir mobil | Berjalan kaki
 ? Bagaimana masakan di restoran itu? | *Enak dan tidak mahal | Enak tetapi mahal | Tidak enak | Dingin
 
-@ h1-05 | 我在中国学汉语 | Saya belajar bahasa Mandarin di Tiongkok | sekolah
+@ h1-05 | 我在中国学汉语 | Saya belajar bahasa Mandarin di Tiongkok
 ! 印度尼西亚 | Yìndùníxīyà | Indonesia
 ! 北京 | Běijīng | Beijing
 ! 李 | Lǐ | Li (marga)

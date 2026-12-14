@@ -35,17 +35,6 @@ test('setiap soal punya jawaban yang sah dan pilihan yang berbeda', () => {
   }
 });
 
-test('setiap bacaan punya tema yang dikenal, dan setiap tema punya bacaan', async () => {
-  const { THEMES, byTheme } = await import('../web/lib/themes.js');
-  const keys = new Set(THEMES.map(([k]) => k));
-  const extra = all.filter((p) => !p.bab);
-  for (const p of extra) assert.ok(keys.has(p.tg), `${p.id}: tema ${p.tg}`);
-  const groups = byTheme(all);
-  assert.equal(groups.length, THEMES.length);
-  assert.equal(groups.reduce((n, [, , l]) => n + l.length, 0), extra.length);
-  for (const [, , l] of groups) assert.deepEqual(l.map((p) => p.lv), [...l.map((p) => p.lv)].sort((a, b) => a - b));
-});
-
 test('cerita bab: satu per bab HSK, memakai sebagian besar kosakata babnya', () => {
   const index = JSON.parse(readFileSync(new URL('../web/decks/index.json', import.meta.url), 'utf8'));
   const babs = all.filter((p) => p.bab);
@@ -59,7 +48,9 @@ test('cerita bab: satu per bab HSK, memakai sebagian besar kosakata babnya', () 
     const used = deck.cards.filter((c) => text.includes(c.h)).length;
     assert.ok(used / deck.cards.length >= 0.6, `${p.id}: ${used}/${deck.cards.length} kata bab`);
   }
-  // Bab tanpa celah: HSK 1 lengkap.
-  const lv1 = index.decks.filter((d) => d.group === 'HSK 1').map((d) => d.id);
-  assert.deepEqual(babs.filter((p) => p.lv === 1).map((p) => p.bab).sort(), lv1.sort());
+  // Tanpa celah: tingkat yang sudah punya cerita bab punya cerita untuk setiap babnya.
+  for (const lv of new Set(babs.map((p) => p.lv))) {
+    const want = index.decks.filter((d) => d.group === `HSK ${lv}`).map((d) => d.id).sort();
+    assert.deepEqual(babs.filter((p) => p.lv === lv).map((p) => p.bab).sort(), want, `HSK ${lv}`);
+  }
 });
