@@ -411,13 +411,13 @@ function homeView() {
     extra: `<div class="today">
       <div><b>${streakNow()}</b><span>hari beruntun</span></div>
       <div><b>${due}</b><span>perlu diulas</span></div>
-      <div><b>${mastered}<small style="font-size:14px;opacity:.85">/${cards.length}</small></b><span>dikuasai</span></div></div>
+      <div><b>${mastered}<small style="font-size:14px">/${cards.length}</small></b><span>dikuasai</span></div></div>
       ${goalHtml()}
       ${due + fresh ? `<a class="btn review-cta" href="#review/all">${due ? `Ulas sekarang: ${due} kartu${fresh ? ` dan ${fresh} kata baru` : ''}` : `Pelajari ${fresh} kata baru`}</a>` : ''}`,
   })}
   <div class="page">
     ${!S.decks.length ? `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Tambahkan set HSK dari Pustaka, buat set sendiri, atau tempelkan daftar kata dari Quizlet atau Knowt.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>`
-      : few ? `<div class="decks rows">${S.decks.map((d) => deckRow(d)).join('')}</div>`
+      : few ? `<h2 class="sec">Set saya</h2><div class="decks rows">${S.decks.map((d) => deckRow(d)).join('')}</div>`
       : `<h2 class="sec">Terakhir dibuka</h2><div class="decks rows">${pick.map((d) => deckRow(d)).join('')}</div>
         <h2 class="sec">Set saya <a href="#mine">Lihat semua (${S.decks.length})</a></h2><div class="folders">${folders}</div>`}
     <div class="homelinks"><a class="btn wide" href="#library">${icon('book')} Pustaka HSK 1–6 dan set lainnya</a>

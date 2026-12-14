@@ -64,7 +64,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .today { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
 .today div { background: rgba(255, 255, 255, .13); border-radius: 12px; padding: 8px 10px; }
 .today b { display: block; font-size: 24px; line-height: 1.1; font-variant-numeric: tabular-nums; }
-.today span { font-size: 13px; opacity: .9; }
+.today span { font-size: 13px; }
 .review-cta { margin-top: 12px; background: #fff; color: var(--red); border-color: #fff; width: 100%; }
 .decks { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; }
 .tile { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 14px; align-items: center; padding: 14px; border: 1.5px solid var(--line); border-radius: 16px; background: var(--bg); color: inherit; text-decoration: none; cursor: pointer; }
@@ -140,7 +140,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 @keyframes card-out-l { to { transform: translateX(-115%) rotate(-10deg); opacity: 0; } }
 .card-wrap.enter { animation: card-in .14s ease-out; }
 @keyframes card-in { from { transform: translateY(10px) scale(.96); opacity: 0; } }
-.stamp { position: absolute; top: 26px; z-index: 3; padding: 8px 14px; border: 3px solid currentColor; border-radius: 12px; font-weight: 800; font-size: 20px; letter-spacing: .02em; background: var(--bg); pointer-events: none; animation: stamp .14s cubic-bezier(.2, 1.6, .4, 1) both; }
+.stamp { position: absolute; top: 26px; z-index: 3; padding: 8px 14px; border: 3px solid currentColor; border-radius: 12px; font-weight: 800; font-size: 20px; letter-spacing: .02em; background: var(--bg); pointer-events: none; animation: stamp .14s cubic-bezier(.16, 1, .3, 1) both; }
 .stamp.yes { color: var(--ok); left: 18px; transform: rotate(-10deg); }
 .stamp.no { color: var(--bad); right: 18px; transform: rotate(10deg); }
 @keyframes stamp { from { scale: 1.8; opacity: 0; } }
@@ -263,7 +263,7 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
 .study > .tools { margin-bottom: 12px; }
 
 /* ---------- polish ---------- */
-.top h1 small { display: block; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; opacity: .82; line-height: 1.2; }
+.top h1 small { display: block; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; line-height: 1.2; }
 .no-tone :is(.t1, .t2, .t3, .t4, .t5):not(.tone-btn):not(.keep-tone *) { color: inherit; }
 .no-tone .legend { display: none; }
 .face .hzs { font-size: 26px; font-family: var(--hz); color: var(--ink); line-height: 1.2; }
@@ -272,7 +272,7 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
 .face .ex .exm { font-size: 15px; color: var(--ink); opacity: .85; }
 .sort .btn.no { color: var(--ink); border-color: var(--line); }
 .btn.start { flex-direction: column; gap: 2px; min-height: 64px; font-size: 18px; margin-bottom: 10px; }
-.btn.start small { font-size: 13px; font-weight: 500; opacity: .9; }
+.btn.start small { font-size: 13px; font-weight: 500; }
 .btn.start svg { display: none; }
 .legend { font-size: 14px; color: var(--mute); margin: 0 0 14px; }
 .legend a { color: inherit; }
@@ -448,13 +448,13 @@ input[type=search]:focus-visible, input[type=time]:focus-visible { outline: 2px 
 .goal circle { fill: none; stroke: rgba(255, 255, 255, .3); stroke-width: 5; }
 .goal circle.fill { stroke: #fff; stroke-linecap: round; }
 .goal b { display: block; font-size: 15px; }
-.goal small { font-size: 13px; opacity: .9; }
+.goal small { font-size: 13px; }
 
 /* simulasi ujian HSK 3.0 */
 .mockcta { display: flex; align-items: center; gap: 12px; padding: 16px; margin-bottom: 10px; border-radius: 16px; background: var(--red); color: #fff; text-decoration: none; }
 .mockcta > svg { width: 28px; height: 28px; flex: none; }
 .mockcta span { flex: 1; display: grid; gap: 4px; }
-.mockcta small { opacity: .92; font-size: 13px; }
+.mockcta small { font-size: 13px; }
 .fmt { border-collapse: collapse; margin: 6px 0 12px; }
 .fmt td { padding: 4px 16px 4px 0; border-bottom: 1px solid var(--line); }
 .mockbar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; font-size: 14px; margin-bottom: 6px; }
@@ -481,8 +481,8 @@ input[type=search]:focus-visible, input[type=time]:focus-visible { outline: 2px 
 .secscores b { font-size: 28px; color: var(--red); line-height: 1.1; }
 .secscores small { color: var(--mute); }
 .review { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-.review li { padding: 12px 14px; border-radius: 14px; background: var(--surface); border-left: 4px solid var(--ok); display: grid; gap: 4px; }
-.review li.bad { border-left-color: var(--bad); }
+.review li { padding: 12px 14px; border-radius: 14px; background: var(--surface); border: 1.5px solid transparent; display: grid; gap: 4px; }
+.review li.bad { border-color: var(--bad); background: var(--bad-bg); }
 .review .rvh { display: flex; justify-content: space-between; align-items: center; }
 .review .m { color: var(--mute); font-size: 14px; }
 
