@@ -1665,3 +1665,151 @@
 ? Mengapa Ani membatasi jumlah peserta hanya delapan orang? | *Tempat tinggal di desa terlalu sempit | Universitas melarang lebih | Uangnya hanya cukup untuk delapan | Desa hanya mengundang delapan orang
 ? Dari mana sisa dua puluh ribu yuan didapat? | *Perusahaan Da Wen | Universitas | Desa | Pak Hasan
 ? Mengapa Xiao Zhou paling berkesan bagi Ani? | *Dia mengajar matematika dengan menghitung kacang | Dia paling pintar | Dia membawa banyak buku | Dia dari Yunnan
+
+@ b6-13 | 咖啡博览会 | Pameran kopi
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 北京 | Běijīng | Beijing
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 博览会 | bólǎnhuì | pameran (ekspo)
+六月中旬，北京要举办一个国际咖啡博览会。 | Pertengahan Juni, Beijing akan menyelenggarakan sebuah pameran kopi internasional.
+博览会在郊外的一个新场馆里，场地很大，有三个足球场那么大。 | Pameran itu diadakan di sebuah gedung pameran baru di pinggiran kota; tempatnya sangat luas, seluas tiga lapangan sepak bola.
+来参加的有三百多家公司，来自海内外二十多个国家和地区。 | Yang ikut serta ada lebih dari tiga ratus perusahaan, berasal dari dalam dan luar negeri, lebih dari dua puluh negara dan wilayah.
+大文的公司第一次参加这么大的展会，他提前一个月就开始准备。 | Ini pertama kalinya perusahaan Da Wen ikut pameran sebesar ini, dan dia sudah mulai bersiap sebulan sebelumnya.
+他租了一个九平方米的小展位，不在中央，在大厅的东侧，旁边就是一个通往停车场的楼道。 | Dia menyewa sebuah stan kecil berukuran sembilan meter persegi; letaknya tidak di tengah, melainkan di sisi timur aula, tepat di samping lorong menuju tempat parkir.
+阿强看了位置图，说：“这个方位不太好，人都从正门进来，走到你这里，脚都累了。” | A Qiang melihat denah lokasi dan berkata, "Posisi ini kurang bagus; orang-orang masuk dari pintu utama, sampai di tempatmu kakinya sudah lelah."
+大文说：“没有办法，好位置早被大公司订走了。” | Da Wen berkata, "Tidak ada cara lain; posisi yang bagus sudah lama dipesan perusahaan besar."
+! 举办 | jǔbàn | menyelenggarakan
+! 杯 | bēi | cangkir (kata satuan)
+! 足球场 | zúqiúchǎng | lapangan sepak bola
+! 展会 | zhǎnhuì | pameran
+! 租 | zū | menyewa
+! 展位 | zhǎnwèi | stan pameran
+! 大厅 | dàtīng | aula
+! 通往 | tōngwǎng | menuju
+! 停车场 | tíngchēchǎng | tempat parkir
+! 位置图 | wèizhìtú | denah lokasi
+! 正门 | zhèngmén | pintu utama
+
+开幕那天，安妮也请了假来帮忙。 | Pada hari pembukaan, Ani juga mengambil cuti untuk membantu.
+场馆外面还{hái}是一个工地，到处都是灰，可是一走进去，就像进了另外一个世界。 | Di luar gedung pameran masih berupa lokasi proyek bangunan, debu di mana-mana, tapi begitu masuk ke dalam, rasanya seperti memasuki dunia yang lain.
+大厅里挂着一张巨大的世界地图，上面用红色标出了全球的咖啡产地。 | Di aula tergantung sebuah peta dunia raksasa, dan di atasnya ditandai dengan warna merah daerah-daerah penghasil kopi di seluruh dunia.
+安妮发现，咖啡树都种在赤道附近的一带：南美洲的巴西、哥伦比亚，非洲的埃塞俄比亚，亚洲的印度尼西亚和越南，还{hái}有大洋洲的一些岛国。 | Ani mendapati bahwa pohon kopi semuanya ditanam di sekitar khatulistiwa: Brasil dan Kolombia di Amerika Selatan, Etiopia di Afrika, Indonesia dan Vietnam di Asia, serta beberapa negara kepulauan di Oseania.
+北美洲几乎没有咖啡产地，只有夏威夷州种一点儿。 | Amerika Utara hampir tidak punya daerah penghasil kopi; hanya negara bagian Hawaii yang menanam sedikit.
+当然，北极和南极洲一棵咖啡树也没有。 | Tentu saja, di Kutub Utara dan Antarktika tidak ada sebatang pohon kopi pun.
+山山指着地图上的一大片白色，问：“这是什么？” | Shanshan menunjuk sebidang besar warna putih di peta dan bertanya, "Ini apa?"
+大文说：“这是南极洲，那里只有企鹅，企鹅不喝咖啡。” | Da Wen berkata, "Ini Antarktika; di sana hanya ada penguin, dan penguin tidak minum kopi."
+! 开幕 | kāimù | pembukaan
+! 请假 | qǐngjià | mengambil cuti
+! 灰 | huī | debu
+! 巨大 | jùdà | raksasa
+! 地图 | dìtú | peta
+! 标 | biāo | menandai
+! 全球 | quánqiú | seluruh dunia
+! 赤道 | chìdào | khatulistiwa
+! 巴西 | Bāxī | Brasil
+! 哥伦比亚 | Gēlúnbǐyà | Kolombia
+! 非洲 | Fēizhōu | Afrika
+! 埃塞俄比亚 | Āisài'ébǐyà | Etiopia
+! 亚洲 | Yàzhōu | Asia
+! 越南 | Yuènán | Vietnam
+! 岛国 | dǎoguó | negara kepulauan
+! 夏威夷 | Xiàwēiyí | Hawaii
+! 企鹅 | qǐ'é | penguin
+
+上午人不多，大文就让安妮看着展位，自己去周边的展位转转。 | Pagi hari pengunjung belum banyak, jadi Da Wen meminta Ani menjaga stan, sementara dia sendiri berkeliling melihat stan-stan di sekitarnya.
+他发现，外来的大品牌都在大厅中央，展位又大又漂亮，像一个个小店铺。 | Dia mendapati bahwa merek-merek besar dari luar semuanya berada di tengah aula; stan mereka besar dan indah, masing-masing seperti sebuah toko kecil.
+本土的公司大多在两侧，规模小，可是很有特色。 | Perusahaan lokal kebanyakan berada di kedua sisi; skalanya kecil, tapi sangat khas.
+有一家公司来自澳大利亚的昆士兰州，老板说他们的咖啡长在海拔很低的地方，味道很柔和。 | Ada sebuah perusahaan dari negara bagian Queensland di Australia; pemiliknya berkata kopi mereka tumbuh di tempat yang ketinggiannya sangat rendah, rasanya sangat lembut.
+大文告诉他，云南的咖啡长在海拔一千多米的山上，白天热，晚上凉，所以味道更丰富。 | Da Wen memberitahunya bahwa kopi Yunnan tumbuh di gunung dengan ketinggian lebih dari seribu meter; siang panas, malam sejuk, sehingga rasanya lebih kaya.
+两个人聊了半个小时，交换了名片。 | Keduanya mengobrol setengah jam dan bertukar kartu nama.
+! 转 | zhuàn | berkeliling
+! 品牌 | pǐnpái | merek
+! 规模 | guīmó | skala
+! 特色 | tèsè | ciri khas
+! 澳大利亚 | Àodàlìyà | Australia
+! 昆士兰 | Kūnshìlán | Queensland
+! 柔和 | róuhé | lembut
+! 凉 | liáng | sejuk
+! 丰富 | fēngfù | kaya
+! 交换 | jiāohuàn | bertukar
+! 名片 | míngpiàn | kartu nama
+
+下午，展位跟前终于热闹起来了。 | Sore harinya, depan stan akhirnya mulai ramai.
+安妮在展位上放了一张大照片：照片上是舅舅的村庄，山上种满了咖啡树，远方是一片白云。 | Ani memasang sebuah foto besar di stan: di foto itu tampak desa Paman, gunungnya penuh pohon kopi, dan di kejauhan ada hamparan awan putih.
+照片下面写着一行字：“从灾区到家园。” | Di bawah foto tertulis sebaris kalimat, "Dari daerah bencana menjadi kampung halaman."
+很多人停下来看，问这是什么意思。 | Banyak orang berhenti untuk melihat dan bertanya apa maksudnya.
+安妮就给他们讲村子的故事：山体滑坡，咖啡树倒了，村里人怎么一棵一棵重{chóng}新种起来。 | Ani pun menceritakan kisah desa itu: tanah longsor, pohon kopi tumbang, dan bagaimana orang-orang desa menanamnya kembali satu per satu.
+她讲得很平静，可是听的人都很感动。 | Dia bercerita dengan tenang, tapi orang-orang yang mendengarnya sangat terharu.
+有一个老人说，他的老家也在那一带，听完以后，买了十包咖啡，说要寄给他在国外的儿子。 | Seorang lansia berkata kampung halamannya juga di daerah itu; setelah mendengarkan, dia membeli sepuluh bungkus kopi dan berkata akan mengirimkannya kepada putranya di luar negeri.
+! 白云 | báiyún | awan putih
+! 山体滑坡 | shāntǐ huápō | tanah longsor
+! 平静 | píngjìng | tenang
+! 国外 | guówài | luar negeri
+
+中午休息的时候，阿强带安妮和山山去参观场馆后面的园林。 | Saat istirahat siang, A Qiang mengajak Ani dan Shanshan melihat taman klasik di belakang gedung pameran.
+园林是按照江南的风格设计的，有小桥、流水、假山，跟外面的工地比起来，好像是两个世界。 | Taman itu dirancang dengan gaya Jiangnan, ada jembatan kecil, air mengalir, dan bukit batu buatan; dibanding lokasi proyek di luar, seolah dua dunia yang berbeda.
+阿强说，他最近在做海运生意，把咖啡从东南亚运到中国。 | A Qiang berkata, akhir-akhir ini dia menjalankan bisnis angkutan laut, mengangkut kopi dari Asia Tenggara ke Tiongkok.
+船要经过好几个国家的海域，路上要走二十多天。 | Kapalnya harus melewati perairan beberapa negara, dan perjalanannya memakan lebih dari dua puluh hari.
+“咖啡这东西，地域性特别强，”他说，“同样的树，种在不同的地方，味道就完全不一样。 | "Kopi itu sifat kewilayahannya sangat kuat," katanya, "pohon yang sama, ditanam di tempat berbeda, rasanya sama sekali tidak sama.
+所以，懂咖啡的人，喝一口就知道它的家乡在哪儿。” | Karena itu, orang yang paham kopi, sekali teguk langsung tahu di mana kampung halamannya."
+安妮笑着说：“就像人一样，一开口，就知道是哪里人。” | Ani berkata sambil tersenyum, "Sama seperti manusia; begitu membuka mulut, langsung tahu orang mana."
+阿强说：“那你呢？你说中文，我已经听不出来你是外国人了。” | A Qiang berkata, "Lalu kamu? Kamu berbahasa Mandarin, aku sudah tidak bisa mendengar bahwa kamu orang asing."
+安妮听了，心里美滋滋的。 | Mendengarnya, hati Ani berbunga-bunga.
+! 参观 | cānguān | mengunjungi, melihat-lihat
+! 江南 | Jiāngnán | Jiangnan (selatan Sungai Yangtze)
+! 风格 | fēnggé | gaya
+! 设计 | shèjì | merancang
+! 流水 | liúshuǐ | air mengalir
+! 假山 | jiǎshān | bukit batu buatan
+! 海运 | hǎiyùn | angkutan laut
+! 东南亚 | Dōngnányà | Asia Tenggara
+! 地域性 | dìyùxìng | sifat kewilayahan
+! 开口 | kāikǒu | membuka mulut, berbicara
+! 美滋滋 | měizīzī | berbunga-bunga
+
+第二天，一家大超市的高层来到了展位。 | Hari kedua, seorang petinggi dari sebuah supermarket besar datang ke stan.
+他说，他们超市在全国有两千多家店，从大都市到小城镇都有。 | Dia berkata, supermarket mereka punya lebih dari dua ribu toko di seluruh negeri, dari kota besar sampai kota kecil.
+现在很多顾客喜欢有故事的产品，希望知道自己喝的咖啡是从哪里来的。 | Sekarang banyak pelanggan menyukai produk yang punya cerita, dan ingin tahu kopi yang mereka minum berasal dari mana.
+“你们的咖啡，产地清楚，故事也好，可以先在我们北京和周边的店里试一试。” | "Kopi kalian jelas daerah asalnya, ceritanya juga bagus; bisa dicoba dulu di toko-toko kami di Beijing dan sekitarnya."
+大文听了，激动得手都有点儿抖。 | Mendengarnya, Da Wen begitu bersemangat sampai tangannya agak gemetar.
+这是他们公司第一次有机会进入大超市，以后的产品就能卖到千家万户了。 | Ini pertama kalinya perusahaan mereka berkesempatan masuk ke supermarket besar; ke depannya produk mereka bisa terjual ke berbagai rumah tangga.
+! 超市 | chāoshì | supermarket
+! 顾客 | gùkè | pelanggan
+! 产品 | chǎnpǐn | produk
+! 激动 | jīdòng | bersemangat, terharu
+! 抖 | dǒu | gemetar
+! 千家万户 | qiānjiā-wànhù | setiap rumah tangga
+
+博览会的最后一天，有一个论坛，题目是“咖啡与地方发展”。 | Pada hari terakhir pameran ada sebuah forum dengan tema "Kopi dan Pembangunan Daerah".
+大文被请上台讲了十_分钟。 | Da Wen diundang naik ke panggung untuk berbicara selama sepuluh menit.
+他说，外界常常以为，咖啡是城市里的东西，是高楼和建筑物之间的一种生活方式。 | Dia berkata, dunia luar sering mengira kopi adalah sesuatu milik kota, suatu gaya hidup di antara gedung tinggi dan bangunan.
+其实，每一杯咖啡后面，都有一个村庄，有一群在山上流汗的人。 | Padahal, di balik setiap cangkir kopi ada sebuah desa, ada sekelompok orang yang berkeringat di gunung.
+“我们想做的，就是把城市和村庄连在一起，让大山里的人，也能靠自己的双手，过上好日子。” | "Yang ingin kami lakukan adalah menghubungkan kota dan desa, sehingga orang-orang di pegunungan pun bisa hidup layak dengan kedua tangan mereka sendiri."
+台下响起了很长时间的掌声。 | Dari bawah panggung terdengar tepuk tangan yang panjang.
+下台以后，好几个记者跑过来采访他，问他明年还{hái}来不来参加博览会。 | Setelah turun dari panggung, beberapa wartawan berlari menghampiri untuk mewawancarainya, menanyakan apakah tahun depan dia akan ikut pameran lagi.
+大文说：“一定来，而且明年我们要一个大一点儿的展位，就在中央。” | Da Wen berkata, "Pasti datang, dan tahun depan kami mau stan yang lebih besar, tepat di tengah."
+! 论坛 | lùntán | forum
+! 题目 | tímù | tema, judul
+! 台 | tái | panggung
+! 群 | qún | kelompok
+! 流汗 | liúhàn | berkeringat
+! 双手 | shuāngshǒu | kedua tangan
+! 掌声 | zhǎngshēng | tepuk tangan
+! 记者 | jìzhě | wartawan
+! 采访 | cǎifǎng | mewawancarai
+
+晚上回家的路上，一家人坐在车里，看着窗外的城市。 | Dalam perjalanan pulang malam itu, satu keluarga duduk di mobil memandangi kota di luar jendela.
+北京的夜很亮，到处都是高楼，可是安妮想到的，是云南那个小镇旁边安静的村子，和河两岸的咖啡树。 | Malam Beijing sangat terang, gedung tinggi ada di mana-mana, tapi yang terpikir oleh Ani adalah desa sunyi di samping kota kecil di Yunnan itu, dan pohon-pohon kopi di kedua tepi sungai.
+她说：“古人说，‘天下’很大。可是我觉得，天下再大，也是由一个一个村子组成的。” | Dia berkata, "Orang zaman dulu bilang 'dunia' itu luas. Tapi menurutku, seluas apa pun dunia, ia tersusun dari desa-desa, satu demi satu."
+大文说：“还{hái}有一个一个的家。” | Da Wen berkata, "Juga dari rumah-rumah, satu demi satu."
+山山已经在后座睡着了，手里还{hái}拿着一张地图，地图上的南极洲被她用笔画了一杯咖啡。 | Shanshan sudah tertidur di kursi belakang, tangannya masih memegang sebuah peta; di peta itu, Antarktika sudah dia coret dengan gambar secangkir kopi.
+! 组成 | zǔchéng | tersusun
+! 后座 | hòuzuò | kursi belakang
+! 画 | huà | menggambar
+? Di mana posisi stan Da Wen di pameran? | *Di sisi timur aula, di samping lorong menuju parkir | Di tengah aula | Di pintu utama | Di luar gedung
+? Menurut peta di aula, di mana kopi ditanam? | *Di sekitar khatulistiwa | Di Kutub Utara | Terutama di Amerika Utara | Di Antarktika
+? Apa tawaran petinggi supermarket kepada Da Wen? | *Mencoba menjual kopinya di toko-toko di Beijing dan sekitarnya | Membeli perusahaannya | Menyewa stan bersama | Membuka kedai di Yunnan
