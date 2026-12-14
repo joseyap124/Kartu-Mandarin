@@ -2105,3 +2105,138 @@
 ? Mengapa anak-anak tidak mengerti bacaan Xiaomei pada hari pertama? | *Dia berbicara terlalu cepat dan memakai banyak peribahasa | Bukunya terlalu tebal | Anak-anak mengantuk | Dia membaca dalam bahasa Inggris
 ? Apa yang dilakukan Ani saat listrik padam dan mahasiswa rindu rumah? | *Mengajak mereka menyusun buku kecil tentang anak-anak desa | Membawa mereka pulang | Memarahi mereka | Membelikan senter
 ? Apa saran pembimbing Ani setelah membaca naskah-naskah itu? | *Menjadikan masalah belajar bahasa Mandarin anak pegunungan sebagai topik penelitian | Menerbitkan buku segera | Berhenti mengajar di desa | Menulis novel
+
+@ b6-16 | 新学期 | Semester baru
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 小周 | Xiǎo Zhōu | Xiao Zhou (nama orang)
+! 小美 | Xiǎoměi | Xiaomei (nama orang)
+! 杨 | Yáng | Yang (nama marga)
+! 林 | Lín | Lin (nama marga)
+! 北京 | Běijīng | Beijing
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 印度尼西亚语 | Yìndùníxīyàyǔ | bahasa Indonesia
+九月，新学期开始了。 | Bulan September, semester baru dimulai.
+从云南回来以后，安妮觉得自己好像变了一个人，看问题的角度跟以前不一样了。 | Sejak kembali dari Yunnan, Ani merasa seolah dirinya menjadi orang lain; sudut pandangnya terhadap masalah berbeda dengan sebelumnya.
+这个学期，学院同意她开一门新的选修课：“印度尼西亚语入门”。 | Semester ini, fakultas menyetujui dia membuka sebuah mata kuliah pilihan baru: "Pengantar Bahasa Indonesia".
+以前，学印度尼西亚语的只有外语学院的学生，这门课却对全校招生，什么专业的学生都可以选修。 | Dulu yang belajar bahasa Indonesia hanya mahasiswa fakultas bahasa asing, tapi mata kuliah ini menerima mahasiswa dari seluruh universitas, mahasiswa jurusan apa pun boleh mengambilnya.
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 阿花 | Āhuā | A Hua (nama orang)
+! 全校 | quánxiào | seluruh universitas
+! 角度 | jiǎodù | sudut pandang
+! 学期 | xuéqī | semester
+! 学院 | xuéyuàn | fakultas
+! 门 | mén | kata satuan untuk mata kuliah
+! 专业 | zhuānyè | jurusan
+
+她本来以为最多十几个人报名，结果报名的有一百二十多个，可是教室只能坐四十个人。 | Awalnya dia mengira paling banyak belasan orang yang mendaftar, ternyata pendaftarnya lebih dari seratus dua puluh orang, padahal kelasnya hanya muat empat puluh orang.
+林院长说：“只能招收四十个，你自己定个办法选吧。” | Dekan Lin berkata, "Hanya bisa menerima empat puluh orang; kamu sendiri tentukan cara memilihnya."
+安妮想了想，没有考试，而是请每个报名的学生用书面的方式回答一个问题：“你为什么想学这门语言？” | Ani berpikir sejenak; dia tidak mengadakan ujian, melainkan meminta setiap pendaftar menjawab satu pertanyaan secara tertulis, "Mengapa kamu ingin belajar bahasa ini?"
+有的人说想去巴厘岛旅游，有的人说将来想去东南亚工作，有的人说喜欢印度尼西亚的音乐。 | Ada yang bilang ingin berwisata ke Bali, ada yang bilang kelak ingin bekerja di Asia Tenggara, ada yang bilang menyukai musik Indonesia.
+还{hái}有一个文科的女生写：“我奶奶是印度尼西亚华侨，她说的话我一句也听不懂，我想跟她聊聊天。” | Ada juga seorang mahasiswi jurusan IPS yang menulis, "Nenekku orang Tionghoa perantauan dari Indonesia; aku tidak mengerti satu kalimat pun yang dia ucapkan, aku ingin mengobrol dengannya."
+安妮看到这一句，马上把她的名字写在了名单的第一行。 | Begitu membaca kalimat ini, Ani langsung menulis namanya di baris pertama daftar.
+! 报名 | bàomíng | mendaftar
+! 院长 | yuànzhǎng | dekan
+! 巴厘岛 | Bālídǎo | Bali
+! 东南亚 | Dōngnányà | Asia Tenggara
+! 女生 | nǚshēng | mahasiswi
+! 华侨 | huáqiáo | orang Tionghoa perantauan
+! 名单 | míngdān | daftar nama
+
+第一节课，安妮先给学生们示范了几个简单的句子。 | Pada pertemuan pertama, Ani terlebih dahulu memperagakan beberapa kalimat sederhana kepada para mahasiswa.
+学生们发现，印度尼西亚语跟汉语很不一样：没有声调，每个音节的高低不改变意思；书写用的是拉丁字母，不用记汉字。 | Para mahasiswa mendapati bahwa bahasa Indonesia sangat berbeda dengan bahasa Mandarin: tidak ada nada, tinggi rendahnya setiap suku kata tidak mengubah arti; penulisannya memakai huruf Latin, tidak perlu menghafal hanzi.
+“太好了，比汉语简单多了！”一个男生说。 | "Bagus sekali, jauh lebih mudah daripada bahasa Mandarin!" kata seorang mahasiswa.
+安妮笑着说：“别高兴得太早，它也有它的难点。” | Ani berkata sambil tersenyum, "Jangan senang terlalu cepat, bahasa ini juga punya bagian sulitnya."
+她在黑板上画了一个图表，把动词前后能加的东西都列了出来，一个词能变出十几种样子。 | Dia menggambar sebuah diagram di papan tulis, mendaftar semua imbuhan yang bisa ditambahkan di depan dan di belakang kata kerja; satu kata bisa berubah menjadi belasan bentuk.
+学生们看了，一个个都安静下来了。 | Setelah melihatnya, para mahasiswa satu per satu menjadi diam.
+! 节 | jié | kata satuan untuk jam pelajaran
+! 句子 | jùzi | kalimat
+! 拉丁字母 | Lādīng zìmǔ | huruf Latin
+! 男生 | nánshēng | mahasiswa
+! 黑板 | hēibǎn | papan tulis
+! 动词 | dòngcí | kata kerja
+! 列 | liè | mendaftar
+
+周末，安妮还{hái}在大文的公司开了一个小班，学员是公司里要跟印度尼西亚客户打交道的员工。 | Pada akhir pekan, Ani juga membuka kelas kecil di perusahaan Da Wen; pesertanya adalah karyawan perusahaan yang harus berurusan dengan pelanggan Indonesia.
+这些学员比大学生年纪大，记东西慢，可是特别用功。 | Peserta-peserta ini lebih tua daripada mahasiswa dan lebih lambat menghafal, tapi sangat rajin.
+有一位四十多岁的大姐，每天坐地铁的时候都在念单词，一个月就能用印度尼西亚语跟客户打招呼了。 | Ada seorang ibu berusia empat puluhan yang setiap hari menghafal kosakata saat naik kereta bawah tanah; dalam sebulan dia sudah bisa menyapa pelanggan dalam bahasa Indonesia.
+大文开玩笑说：“你现在是我们公司的师父，大家都是你的徒弟。” | Da Wen bercanda, "Sekarang kamu guru di perusahaan kami, dan semua orang muridmu."
+安妮说：“那你呢？你学了这么多年，还{hái}是只会说‘谢谢’和‘好吃’。” | Ani berkata, "Lalu kamu? Kamu sudah belajar bertahun-tahun, tapi masih hanya bisa bilang 'terima kasih' dan 'enak'."
+! 打交道 | dǎ jiāodao | berurusan
+! 员工 | yuángōng | karyawan
+! 大姐 | dàjiě | kakak perempuan (sapaan)
+! 地铁 | dìtiě | kereta bawah tanah
+! 单词 | dāncí | kosakata
+! 打招呼 | dǎ zhāohu | menyapa
+! 开玩笑 | kāi wánxiào | bercanda
+
+同时，安妮也在忙那本小书。 | Pada saat yang sama, Ani juga sibuk dengan buku kecil itu.
+从山里带回来的二十多篇稿子，她和学生们又修订了三遍，加上了孩子们画的画，取名叫《山里的课堂》。 | Lebih dari dua puluh naskah yang dibawa dari gunung itu, dia dan para mahasiswa merevisinya lagi tiga kali, menambahkan gambar-gambar karya anak-anak, dan memberinya judul "Kelas di Pegunungan".
+小美写的一篇散文《阿花的蜂蜜》写得特别好，被学校的文艺杂志选中了。 | Sebuah esai karya Xiaomei berjudul "Madu A Hua" ditulis dengan sangat bagus dan dipilih oleh majalah sastra dan seni universitas.
+小美说，她以前只喜欢读古代的诗词，觉得现代的诗歌和散文都太简单，现在才{cái}明白，好的文字不在于难，而在于真。 | Xiaomei berkata, dulu dia hanya suka membaca puisi klasik zaman kuno dan merasa puisi dan esai modern terlalu sederhana; sekarang baru dia paham bahwa tulisan yang baik bukan terletak pada kesulitannya, melainkan pada kejujurannya.
+一家出版社听说了这本书，愿意免费帮他们印五百本，送给云南和别的山区的小学。 | Sebuah penerbit mendengar tentang buku ini dan bersedia mencetak lima ratus eksemplar secara gratis untuk dibagikan ke sekolah-sekolah dasar di Yunnan dan daerah pegunungan lainnya.
+! 取名 | qǔmíng | memberi judul, menamai
+! 蜂蜜 | fēngmì | madu
+! 选中 | xuǎnzhòng | memilih, terpilih
+! 杂志 | zázhì | majalah
+! 古代 | gǔdài | zaman kuno
+! 现代 | xiàndài | modern
+! 文字 | wénzì | tulisan
+! 出版社 | chūbǎnshè | penerbit
+! 免费 | miǎnfèi | gratis
+! 印 | yìn | mencetak
+
+十月，安妮去参加了一个语言学会的年会。 | Bulan Oktober, Ani menghadiri pertemuan tahunan sebuah perhimpunan linguistik.
+她第一次在这么多专家面前报告，讲的就是山区孩子学普通话的专题。 | Untuk pertama kalinya dia memberi presentasi di depan begitu banyak pakar, dan yang dia bahas adalah topik khusus tentang anak-anak pegunungan belajar bahasa Mandarin baku.
+为了准备这个报告，她看了很多文献，读了几十本书籍和著作，还{hái}请导师帮她改了好几次。 | Untuk menyiapkan presentasi ini, dia membaca banyak literatur, puluhan buku dan karya tulis, dan juga meminta pembimbingnya membantu merevisinya beberapa kali.
+报告结束以后，一位老教授站起来说：“这个研究给了我们一个很重要的启示：语言教育不能只看课本，要看孩子们的生活。” | Setelah presentasi selesai, seorang profesor senior berdiri dan berkata, "Penelitian ini memberi kita pelajaran yang sangat penting: pendidikan bahasa tidak boleh hanya melihat buku pelajaran, tapi harus melihat kehidupan anak-anak."
+安妮心里很激动，觉得这一年的辛苦都值得了。 | Hati Ani sangat terharu; dia merasa jerih payah setahun ini sepadan.
+! 年会 | niánhuì | pertemuan tahunan
+! 专家 | zhuānjiā | pakar
+! 报告 | bàogào | presentasi, laporan
+! 普通话 | pǔtōnghuà | bahasa Mandarin baku
+! 导师 | dǎoshī | pembimbing
+! 教授 | jiàoshòu | profesor
+! 研究 | yánjiū | penelitian
+! 课本 | kèběn | buku pelajaran
+! 激动 | jīdòng | terharu
+! 值得 | zhídé | sepadan
+
+在家里，安妮也在上一门特别的课，学生只有一个：山山。 | Di rumah, Ani juga sedang mengajar sebuah kelas istimewa yang muridnya hanya satu: Shanshan.
+山山快两岁了，正是学说话的时候。 | Shanshan hampir berusia dua tahun, tepat masa belajar berbicara.
+安妮跟她说印度尼西亚语，大文和奶奶跟她说汉语，结果山山说出来的句子常常是两种语言混在一起的。 | Ani berbicara dengannya dalam bahasa Indonesia, Da Wen dan Nenek berbicara dalam bahasa Mandarin; akibatnya kalimat yang diucapkan Shanshan sering merupakan campuran dua bahasa.
+有一天，她指着桌子上的香蕉，大声说：“妈妈，我要pisang！” | Suatu hari, dia menunjuk pisang di meja dan berkata keras, "Mama, aku mau pisang!"
+奶奶有点儿担心：“这样会不会把孩子弄糊涂了？她的母语到底是哪一种？” | Nenek agak khawatir, "Apakah begini tidak akan membuat anak bingung? Sebenarnya bahasa ibunya yang mana?"
+安妮说，她看过很多研究，两种语言一起学的孩子，一开始会说得慢一点儿，可是长大以后，两种都能说得很好。 | Ani berkata, dia sudah membaca banyak penelitian: anak yang belajar dua bahasa sekaligus awalnya akan berbicara sedikit lebih lambat, tapi setelah besar bisa berbicara dengan baik dalam keduanya.
+“她有两个母语，”安妮说，“就像她有两个家乡一样。” | "Dia punya dua bahasa ibu," kata Ani, "sama seperti dia punya dua kampung halaman."
+奶奶想了想，点点头，又拿起一个苹果，教山山：“这个，叫苹果。” | Nenek berpikir sejenak, mengangguk, lalu mengambil sebuah apel dan mengajari Shanshan, "Yang ini namanya apel."
+山山很认真地{de}看着苹果，说：“Apel！” | Shanshan memandangi apel itu dengan sangat serius dan berkata, "Apel!"
+全家人都笑了。 | Seluruh keluarga tertawa.
+! 香蕉 | xiāngjiāo | pisang
+! 混 | hùn | bercampur
+! 糊涂 | hútu | bingung
+! 母语 | mǔyǔ | bahasa ibu
+! 苹果 | píngguǒ | apel
+
+几天以后，小周来办公室找她。 | Beberapa hari kemudian, Xiao Zhou datang ke kantornya.
+他说他想读研究生，可是还{hái}没有想好：是继续读理科，还{hái}是改学教育。 | Dia berkata ingin melanjutkan ke S2, tapi belum memutuskan: melanjutkan jurusan IPA, atau beralih belajar pendidikan.
+“去了一趟云南，我觉得做老师也很有意思。 | "Setelah pergi ke Yunnan, aku merasa menjadi guru juga sangat menarik.
+杨老师只读过专科，可是他教出来的学生，有的已经拿到了硕士学位。” | Pak Yang hanya lulusan diploma, tapi murid-murid didikannya ada yang sudah meraih gelar magister."
+安妮说：“读什么都可以，重要的是吸取这次的经验，想清楚自己想要什么。 | Ani berkata, "Belajar apa pun boleh; yang penting ambil pelajaran dari pengalaman kali ini dan pikirkan dengan jelas apa yang kamu inginkan.
+学问可以在书里找，也可以在山里找。” | Ilmu bisa dicari di buku, bisa juga dicari di gunung."
+小周走的时候，从包里拿出一个信封：“老师，这是那个想造飞机的男孩儿写给您的。” | Saat Xiao Zhou hendak pergi, dia mengeluarkan sebuah amplop dari tasnya, "Bu, ini surat dari anak laki-laki yang ingin membuat pesawat itu untuk Ibu."
+信是用铅笔写的，字歪歪扭扭的：“老师，我会好好念书，以后升学去北京，到时候我请您坐我造的飞机。” | Suratnya ditulis dengan pensil, tulisannya bengkok-bengkok, "Bu Guru, aku akan belajar dengan baik, nanti melanjutkan sekolah ke Beijing; saat itu aku akan mengajak Ibu naik pesawat buatanku."
+信封里还{hái}有一样东西：一支用了很久的旧文具——一支短短的铅笔。 | Di dalam amplop juga ada satu benda lagi: sebuah alat tulis tua yang sudah lama dipakai—sebatang pensil pendek.
+! 研究生 | yánjiūshēng | mahasiswa pascasarjana
+! 趟 | tàng | kali (perjalanan)
+! 硕士 | shuòshì | magister
+! 经验 | jīngyàn | pengalaman
+! 信封 | xìnfēng | amplop
+! 男孩儿 | nánháir | anak laki-laki
+! 造 | zào | membuat
+! 铅笔 | qiānbǐ | pensil
+! 歪歪扭扭 | wāiwāi-niǔniǔ | bengkok-bengkok
+? Bagaimana Ani memilih mahasiswa untuk mata kuliah pilihannya? | *Meminta jawaban tertulis tentang alasan ingin belajar bahasa itu | Mengadakan ujian | Mengundi | Memilih yang mendaftar paling awal
+? Menurut Ani, apa bagian sulit bahasa Indonesia bagi mahasiswanya? | *Imbuhan yang mengubah bentuk kata kerja | Nada | Hanzi | Pelafalan suku kata
+? Apa isi amplop yang dibawa Xiao Zhou? | *Surat dan sebatang pensil pendek dari anak di desa | Uang | Foto kelas | Undangan pernikahan
