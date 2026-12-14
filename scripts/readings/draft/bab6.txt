@@ -3792,3 +3792,179 @@
 ? Apa yang dilepaskan para mahasiswa di akhir upacara pembukaan? | *Seratus balon merah putih | Seratus burung merpati | Lampion merah | Bendera kecil
 ? Peran apa yang dimainkan Dila dalam drama? | *Sang ibu | Anak yang durhaka | Putri orang kaya | Pedagang
 ? Apa yang paling diminati di stan pameran "Kopi dari Gunung"? | *Komik buatan Lele | Model terkenal | Mesin kopi baru | Tiket pesawat
+
+@ b6-27 | 小兔子上台 | Kelinci Kecil Naik Panggung
+元旦快到了，山山的幼儿园要举办一场新年晚会。 | Tahun Baru Masehi sudah dekat, dan TK Shanshan akan mengadakan sebuah pertunjukan malam tahun baru.
+每个班都要准备一个节目，山山的班演的是一个童话：《小兔子找妈妈》。 | Setiap kelas harus menyiapkan satu acara; kelas Shanshan mementaskan sebuah dongeng, "Kelinci Kecil Mencari Ibunya".
+李老师让山山演主角小兔子，因为她的声音最大。 | Bu Li meminta Shanshan memerankan tokoh utama, si kelinci kecil, karena suaranya paling keras.
+山山回家就宣布：“我是主演！” | Begitu pulang, Shanshan mengumumkan, "Aku pemeran utama!"
+大文笑着问：“你知道什么是主演吗？” | Da Wen tertawa dan bertanya, "Kamu tahu apa itu pemeran utama?"
+“就是……站在最中间的。” | "Itu... yang berdiri paling tengah."
+! 元旦 | Yuándàn | Tahun Baru Masehi
+! 山山 | Shānshan | Shanshan (nama anak)
+! 幼儿园 | yòu'éryuán | taman kanak-kanak
+! 举办 | jǔbàn | mengadakan
+! 场 | chǎng | kata satuan untuk pertunjukan
+! 晚会 | wǎnhuì | pertunjukan malam
+! 节目 | jiémù | acara
+! 演 | yǎn | memerankan, mementaskan
+! 兔子 | tùzi | kelinci
+! 李 | Lǐ | Li (nama marga)
+! 宣布 | xuānbù | mengumumkan
+! 大文 | Dà Wén | Da Wen (nama orang)
+
+接下来的两个星期，家里每天晚上都在排练。 | Dua minggu berikutnya, setiap malam di rumah ada latihan.
+安妮演兔子妈妈，大文演大灰狼，馒头不愿意参加，躲到了床底下。 | Ani memerankan ibu kelinci, Da Wen memerankan serigala abu-abu besar, sedangkan Mantou tidak mau ikut dan bersembunyi di bawah ranjang.
+故事的情节很简单：小兔子在森林里迷了路，遇到了大灰狼，最后靠自己的聪明找到了妈妈。 | Alur ceritanya sederhana: kelinci kecil tersesat di hutan, bertemu serigala abu-abu besar, dan akhirnya menemukan ibunya berkat kecerdikannya sendiri.
+山山的台词只有六句，可是她每次都会忘一两句。 | Dialog Shanshan hanya enam kalimat, tetapi setiap kali dia lupa satu atau dua.
+忘了的时候，她就自己编，越编越长，有一次还{hái}让大灰狼跟小兔子一起去吃冰淇淋。 | Kalau lupa, dia mengarang sendiri, makin lama makin panjang; suatu kali dia bahkan membuat serigala abu-abu dan kelinci kecil pergi makan es krim bersama.
+! 安妮 | Ānnī | Ani (nama orang)
+! 灰 | huī | abu-abu
+! 馒头 | Mántou | Mantou (nama kucing)
+! 躲 | duǒ | bersembunyi
+! 森林 | sēnlín | hutan
+! 迷路 | mílù | tersesat
+! 靠 | kào | berkat, mengandalkan
+! 台词 | táicí | dialog
+! 编 | biān | mengarang
+! 冰淇淋 | bīngqílín | es krim
+
+晚会那天，礼堂里坐满了爸爸妈妈和爷爷奶奶。 | Pada malam pertunjukan, aula penuh dengan para ayah, ibu, kakek, dan nenek.
+山山穿着白色的兔子衣服，头上戴着两只长耳朵。 | Shanshan memakai kostum kelinci putih, di kepalanya ada dua telinga panjang.
+上台以前，她一直拉着安妮的手，小声说：“妈妈，我怕。” | Sebelum naik panggung, dia terus memegang tangan Ani dan berbisik, "Ibu, aku takut."
+安妮说：“不怕。你忘了也没关系，就像在家里一样，自己编。” | Ani berkata, "Jangan takut. Kalau lupa tidak apa-apa, seperti di rumah saja, karang sendiri."
+果然，演到一半，山山就忘了。 | Benar saja, di tengah pementasan Shanshan lupa.
+她站在台中间想了一会儿，突然对着演大灰狼的小男孩说：“你饿了吗？我请你吃冰淇淋吧！” | Dia berdiri di tengah panggung berpikir sejenak, lalu tiba-tiba berkata kepada anak laki-laki yang memerankan serigala, "Kamu lapar? Aku traktir kamu es krim ya!"
+那个小男孩愣住了，过了几秒，大声说：“好！” | Anak laki-laki itu tertegun; beberapa detik kemudian dia berkata keras, "Mau!"
+台下的家长笑成了一片。一个悲伤的童话，就这样变成了一个喜剧。 | Para orang tua di bawah panggung tertawa riuh. Sebuah dongeng sedih pun berubah menjadi sebuah komedi.
+李老师后来说，这是幼儿园十年来最受欢迎的一个节目。 | Bu Li kemudian berkata, ini acara paling populer di TK itu dalam sepuluh tahun.
+! 礼堂 | lǐtáng | aula
+! 戴 | dài | memakai (di kepala)
+! 耳朵 | ěrduo | telinga
+! 拉 | lā | memegang
+! 果然 | guǒrán | benar saja
+! 男孩 | nánhái | anak laki-laki
+! 愣 | lèng | tertegun
+! 秒 | miǎo | detik
+! 台下 | táixià | bawah panggung
+! 家长 | jiāzhǎng | orang tua murid
+! 悲伤 | bēishāng | sedih
+
+晚会上还{hái}有一个特别的节目。 | Di pertunjukan itu juga ada satu acara istimewa.
+迪拉带着十个大班的孩子，演奏了一首印尼的乐曲。 | Dila membawa sepuluh anak dari kelas besar memainkan sebuah lagu Indonesia.
+他们用的乐器叫“昂格隆”，是用竹子做的，每个人手里拿一个，每个只能发一个音。 | Alat musik yang mereka pakai bernama "angklung", terbuat dari bambu; setiap anak memegang satu, dan masing-masing hanya bisa menghasilkan satu nada.
+迪拉站在前面，指到谁，谁就摇。 | Dila berdiri di depan; siapa yang ditunjuk, dialah yang menggoyangkan.
+十个孩子，十个音，合在一起，就成了一支完整的曲子。 | Sepuluh anak, sepuluh nada, digabungkan menjadi sebuah lagu yang utuh.
+迪拉说，这就是昂格隆的意思：一个人不行，大家一起才{cái}好听。 | Dila berkata, inilah makna angklung: satu orang tidak bisa, semua bersama barulah merdu.
+! 迪拉 | Dílā | Dila (nama orang)
+! 大班 | dàbān | kelas besar (TK)
+! 首 | shǒu | kata satuan untuk lagu
+! 印尼 | Yìnní | Indonesia
+! 昂格隆 | ánggélóng | angklung
+! 竹子 | zhúzi | bambu
+! 音 | yīn | nada
+! 指 | zhǐ | menunjuk
+! 摇 | yáo | menggoyangkan
+! 支 | zhī | kata satuan untuk lagu
+! 完整 | wánzhěng | utuh
+! 曲子 | qǔzi | lagu
+
+元旦放假，山山去爷爷奶奶家住了两天。 | Saat libur Tahun Baru, Shanshan menginap dua hari di rumah Kakek dan Nenek.
+爷爷的爱好很多。他每天_下午都去公园下象棋，在那一片很有名，排名第二。 | Kakek punya banyak hobi. Setiap sore dia pergi ke taman bermain catur Tiongkok; dia cukup terkenal di daerah itu, peringkat kedua.
+排名第一的是一个八十岁的老人，爷爷跟他下了五年，只赢过三次。 | Yang peringkat pertama seorang lansia berusia delapan puluh tahun; Kakek sudah lima tahun bermain melawannya dan hanya menang tiga kali.
+爷爷还{hái}会下围棋。他想教山山，可是山山对规则没有兴趣，只喜欢用黑白棋子在棋盘上摆图案，一会儿摆一朵花，一会儿摆一只猫。 | Kakek juga bisa bermain go. Dia ingin mengajari Shanshan, tetapi Shanshan tidak tertarik pada aturannya; dia hanya suka menyusun pola di papan dengan biji hitam putih, sebentar menyusun bunga, sebentar menyusun kucing.
+爷爷看了半天，说：“也好，说不定以后是个画家。” | Kakek memperhatikan lama, lalu berkata, "Tidak apa-apa, siapa tahu nanti jadi pelukis."
+爷爷的书房里收藏了很多书画，都是他这几十年一张一张买来的，有的是朋友送的。 | Di ruang kerja Kakek tersimpan banyak lukisan dan kaligrafi, semuanya dia beli satu per satu selama puluhan tahun, sebagian pemberian teman.
+他最喜欢的是一张画，画的是山里的小村子，他说跟舅舅的村子很像。 | Yang paling dia sukai adalah sebuah lukisan desa kecil di gunung; katanya mirip desa Paman.
+! 爷爷 | yéye | kakek
+! 奶奶 | nǎinai | nenek
+! 爱好 | àihào | hobi
+! 公园 | gōngyuán | taman
+! 下 | xià | bermain (catur)
+! 片 | piàn | daerah
+! 赢 | yíng | menang
+! 规则 | guīzé | aturan
+! 兴趣 | xìngqù | minat
+! 棋盘 | qípán | papan catur
+! 摆 | bǎi | menyusun
+! 朵 | duǒ | kata satuan untuk bunga
+! 画家 | huàjiā | pelukis
+! 书房 | shūfáng | ruang kerja
+! 舅舅 | jiùjiu | paman
+
+奶奶的爱好跟爷爷完全不一样。她最喜欢听戏曲，尤其是京剧。 | Hobi Nenek sama sekali berbeda dengan Kakek. Dia paling suka mendengarkan opera tradisional, terutama Opera Peking.
+年轻的时候，她还{hái}在工厂的晚会上唱过一段，到现在都还{hái}记得每一句。 | Waktu muda, dia pernah menyanyikan satu bagian di pertunjukan malam pabrik, dan sampai sekarang masih ingat setiap kalimatnya.
+晚上，一家人一起看电视里的相声，两个演员你一句我一句，说得大家笑个不停。 | Malam hari, sekeluarga menonton lawak Tiongkok di televisi; dua pemain bersahut-sahutan, membuat semua orang tertawa tiada henti.
+山山听不懂，可是看大家笑，她也跟着笑，笑得最大声。 | Shanshan tidak mengerti, tetapi melihat semua tertawa, dia ikut tertawa, paling keras.
+! 完全 | wánquán | sama sekali
+! 尤其 | yóuqí | terutama
+! 京剧 | jīngjù | Opera Peking
+! 段 | duàn | bagian
+! 演员 | yǎnyuán | pemain, aktor
+
+一月中旬，“山里的咖啡”开了第一次年会。 | Pertengahan Januari, "Kopi dari Gunung" mengadakan pertemuan tahunan yang pertama.
+公司现在有二十多个人了，小周当主持人，每个部门都准备了节目。 | Perusahaan sekarang sudah punya lebih dari dua puluh orang; Xiao Zhou menjadi pembawa acara, dan setiap divisi menyiapkan pertunjukan.
+最后是抽奖，一等奖是一台新的咖啡机。 | Terakhir ada undian, hadiah pertamanya sebuah mesin kopi baru.
+没有想到，中奖的是高会计。 | Tak disangka, yang menang adalah Akuntan Gao.
+她拿着奖品，笑着说：“这下好了，以后公司的咖啡机坏了，我就不用批钱买新的了。” | Sambil memegang hadiahnya, dia tertawa, "Bagus, nanti kalau mesin kopi kantor rusak, saya tidak perlu menyetujui uang untuk membeli yang baru."
+年会结束以后，大文和阿强去打了几局台球。 | Setelah pertemuan tahunan selesai, Da Wen dan A Qiang bermain beberapa babak biliar.
+阿强打得很好，大文一局也没有赢。 | A Qiang bermain sangat bagus, dan Da Wen tidak menang satu babak pun.
+
+那个周末，安妮和大文难得有时间，两个人去电影院看了一部电影。 | Akhir pekan itu, Ani dan Da Wen jarang-jarang punya waktu, dan keduanya pergi ke bioskop menonton sebuah film.
+电影的题材很特别，讲的是云南山里一个种咖啡的家庭。 | Tema film itu sangat istimewa, mengisahkan sebuah keluarga petani kopi di pegunungan Yunnan.
+主演是一个很有名的演员，为了演好这个角色，他在咖啡园里住了三个月，每天跟农民一起摘咖啡。 | Pemeran utamanya seorang aktor terkenal; untuk memerankan tokoh ini dengan baik, dia tinggal tiga bulan di kebun kopi, setiap hari memetik kopi bersama para petani.
+看到一半，大文就小声说：“这个镜头，跟舅舅的院子一模一样。” | Di tengah film, Da Wen berbisik, "Adegan ini persis sama dengan halaman rumah Paman."
+看完电影出来，外面下起了小雪。 | Keluar dari bioskop, di luar turun salju tipis.
+安妮说：“明年的文化周，我们也放这部电影吧。” | Ani berkata, "Pekan budaya tahun depan, kita putar film ini juga, ya."
+大文说：“好。再请舅舅来讲一讲，真正的咖啡园是什么样子。” | Da Wen berkata, "Baik. Lalu undang Paman untuk bercerita seperti apa kebun kopi yang sesungguhnya."
+! 中旬 | zhōngxún | pertengahan bulan
+! 山里的咖啡 | Shānli de Kāfēi | "Kopi dari Gunung" (nama perusahaan)
+! 年会 | niánhuì | pertemuan tahunan
+! 小周 | Xiǎo Zhōu | Xiao Zhou (nama orang)
+! 主持人 | zhǔchírén | pembawa acara
+! 部门 | bùmén | divisi
+! 一等奖 | yīděngjiǎng | hadiah pertama
+! 台 | tái | kata satuan untuk mesin
+! 咖啡机 | kāfēijī | mesin kopi
+! 高 | Gāo | Gao (nama marga)
+! 会计 | kuàijì | akuntan
+! 批 | pī | menyetujui
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 局 | jú | babak, ronde
+
+舅舅家的乐乐，这个冬天也很忙。 | Lele dari keluarga Paman juga sangat sibuk musim dingin ini.
+学校开运动会，他参加了田径，跑八百米拿了银牌，跳远拿了铜牌。 | Sekolahnya mengadakan pekan olahraga; dia ikut atletik, meraih medali perak di lari delapan ratus meter dan medali perunggu di lompat jauh.
+他的偶像是一个跳水运动员，那个运动员在奥运会上拿过两块金牌。 | Idolanya seorang atlet loncat indah yang pernah meraih dua medali emas di Olimpiade.
+别的同学喜欢唱歌的艺人，乐乐却只关心体育赛事，跳水、体操，什么比赛都看。 | Teman-temannya menyukai artis penyanyi, tetapi Lele hanya peduli pada pertandingan olahraga; loncat indah, senam, pertandingan apa pun dia tonton.
+他已经跟爸爸说好了，明年暑假要去参加一个跳水夏令营。 | Dia sudah sepakat dengan ayahnya bahwa libur musim panas tahun depan dia akan ikut perkemahan musim panas loncat indah.
+舅舅说：“去吧。不过先说好，拿不到亚军就别回来。” | Paman berkata, "Pergilah. Tapi janji dulu, kalau tidak dapat juara kedua, jangan pulang."
+乐乐知道爸爸是在开玩笑，可是他还{hái}是认真地{de}回答：“我要拿冠军。” | Lele tahu ayahnya bercanda, tetapi dia tetap menjawab dengan serius, "Aku mau juara satu."
+从那天起，他每天放学以后都去游泳馆练一个小时，连周末也不休息。 | Sejak hari itu, setiap hari sepulang sekolah dia berlatih satu jam di kolam renang, bahkan akhir pekan pun tidak libur.
+! 难得 | nándé | jarang-jarang
+! 电影院 | diànyǐngyuàn | bioskop
+! 部 | bù | kata satuan untuk film
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 家庭 | jiātíng | keluarga
+! 角色 | juésè | tokoh, peran
+! 农民 | nóngmín | petani
+! 摘 | zhāi | memetik
+! 一模一样 | yìmú-yíyàng | persis sama
+! 雪 | xuě | salju
+! 放 | fàng | memutar (film)
+! 乐乐 | Lèle | Lele (nama orang)
+! 运动会 | yùndònghuì | pekan olahraga
+! 米 | mǐ | meter
+! 跳远 | tiàoyuǎn | lompat jauh
+! 运动员 | yùndòngyuán | atlet
+! 奥运会 | Àoyùnhuì | Olimpiade
+! 块 | kuài | kata satuan untuk medali
+! 体育 | tǐyù | olahraga
+! 暑假 | shǔjià | libur musim panas
+! 开玩笑 | kāi wánxiào | bercanda
+! 冠军 | guànjūn | juara satu
+! 放学 | fàngxué | pulang sekolah
+! 游泳馆 | yóuyǒngguǎn | kolam renang
+! 练 | liàn | berlatih
+? Mengapa Shanshan dipilih memerankan kelinci kecil? | *Suaranya paling keras | Dia paling tinggi | Dia bisa menari | Ibunya guru
+? Apa yang dilakukan Shanshan ketika lupa dialog di panggung? | *Mengajak serigala makan es krim | Menangis dan turun panggung | Memanggil ibunya | Diam saja
+? Apa makna angklung menurut Dila? | *Semua bersama barulah merdu | Satu orang cukup | Musik harus keras | Bambu lebih baik dari kayu
