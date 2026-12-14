@@ -3403,3 +3403,112 @@
 ? Di mana Ani pertama kali bertemu bapak tua itu? | *Di pintu perpustakaan saat gerimis | Di ruang kelas | Di kedai kopi Ani | Di kereta bawah tanah
 ? Siapa sebenarnya bapak tua itu? | *Profesor Qian, sarjana terkenal di bidang linguistik | Ayah Profesor Liu | Kakek Da Wen | Pemilik perpustakaan
 ? Menurut Ani, apa yang paling langka dalam penelitian? | *Perasaan terhadap manusia | Data yang banyak | Uang penelitian | Waktu luang
+
+@ b5-40 | 小店开张 | Toko kecil dibuka
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 美子 | Měizǐ | Miko (nama orang)
+! 舅舅 | jiùjiu | paman (saudara laki-laki ibu)
+! 山里的咖啡 | Shānli de Kāfēi | "Kopi dari Gunung" (nama toko)
+! 开张 | kāizhāng | membuka usaha
+四月，安妮收到了一个好消息：她被录取为{wéi}博士生了！ | Bulan April, Ani menerima kabar baik: dia diterima sebagai mahasiswa doktoral!
+几天以后，又有一个重大的决定在等着她。 | Beberapa hari kemudian, ada lagi sebuah keputusan penting yang menantinya.
+“山里的咖啡”在网上卖得越来越好，收入也比较稳定了。 | "Kopi dari Gunung" makin laris di internet, pendapatannya pun sudah cukup stabil.
+很多客人留言说，希望能有一个真实的地方，可以坐下来慢慢地{de}喝咖啡。 | Banyak pelanggan berkomentar bahwa mereka berharap ada tempat nyata untuk duduk dan menikmati kopi dengan santai.
+大文说：“现在开一家小型的咖啡店，条件已经比较有利了。” | Da Wen berkata, "Sekarang kondisinya sudah cukup menguntungkan untuk membuka kedai kopi kecil."
+安妮想了很久，最后大家的意见一致：开！ | Ani berpikir lama, akhirnya semua sepakat: buka!
+! 录取 | lùqǔ | diterima (sekolah)
+! 博士生 | bóshìshēng | mahasiswa doktoral
+! 收入 | shōurù | pendapatan
+! 条件 | tiáojiàn | kondisi
+! 意见 | yìjiàn | pendapat
+
+可是现实没有那么简单。 | Namun kenyataannya tidak semudah itu.
+他们的钱很有限，只{zhǐ}能租一个很小的房子。 | Uang mereka sangat terbatas, hanya bisa menyewa tempat yang sangat kecil.
+找了一个月，终于在学校附近的一条胡同里找到了一个地方。 | Setelah mencari sebulan, akhirnya mereka menemukan tempat di sebuah gang dekat kampus.
+胡同很窄，路也是弯弯的，可是周围有众多的学生和年轻人，位置相对不错。 | Gangnya sempit, jalannya pun berkelok-kelok, tapi di sekitarnya ada banyak mahasiswa dan anak muda; lokasinya relatif bagus.
+房子的情况却很糟糕：墙是斜的，地也不平，窗户上的玻璃碎了一块，门也关不上。 | Namun kondisi tempatnya sangat buruk: dindingnya miring, lantainya tidak rata, satu kaca jendelanya pecah, pintunya pun tidak bisa ditutup.
+美子来看了以后，显然有点儿担心：“这里能开咖啡店吗？” | Setelah Miko datang melihat, jelas dia agak khawatir, "Apa di sini bisa membuka kedai kopi?"
+! 租 | zū | menyewa
+! 胡同 | hútòng | gang tradisional Beijing
+! 周围 | zhōuwéi | sekitar
+! 位置 | wèizhì | lokasi
+! 情况 | qíngkuàng | kondisi
+! 墙 | qiáng | dinding
+! 窗户 | chuānghu | jendela
+! 玻璃 | bōli | kaca
+
+大文却一点儿也不消极。 | Namun Da Wen sama sekali tidak pesimis.
+他说：“越糟的地方，越能看出我们的本事。” | Dia berkata, "Makin buruk tempatnya, makin terlihat kemampuan kita."
+接下来的两个月，他们利用所有的闲时间修房子。 | Dua bulan berikutnya, mereka memanfaatkan seluruh waktu luang untuk memperbaiki tempat itu.
+大文把墙修直了，把地面修平了，又换了新的门窗。 | Da Wen meluruskan dinding, meratakan lantai, lalu mengganti pintu dan jendela baru.
+安妮负责设计店的外观：门是紫色的，窗户是圆的，很像山里的小房子。 | Ani bertanggung jawab merancang tampilan luar toko: pintunya ungu, jendelanya bundar, sangat mirip rumah kecil di pegunungan.
+店里只{zhǐ}有六张小桌子，放得整整齐齐。 | Di dalam toko hanya ada enam meja kecil, ditata rapi.
+! 本事 | běnshi | kemampuan
+! 利用 | lìyòng | memanfaatkan
+! 地面 | dìmiàn | lantai
+! 负责 | fùzé | bertanggung jawab
+! 设计 | shèjì | merancang
+! 紫色 | zǐsè | ungu
+! 桌子 | zhuōzi | meja
+
+最重要的是咖啡。 | Yang paling penting adalah kopinya.
+舅舅从云南寄来了最优质的咖啡豆，都是从无数棵咖啡树里挑出来的。 | Paman mengirim biji kopi berkualitas terbaik dari Yunnan, semuanya dipilih dari pohon kopi yang tak terhitung jumlahnya.
+大文的公司送了他们一台新型的咖啡机，是德国生产的，技术很先进，做出来的咖啡味道很稳定。 | Perusahaan Da Wen menghadiahi mereka sebuah mesin kopi model baru buatan Jerman; teknologinya sangat maju, rasa kopi yang dihasilkan sangat konsisten.
+安妮决定不用一次性的杯子，客人可以用店里的杯子，也可以带自己的。 | Ani memutuskan tidak memakai gelas sekali pakai; pelanggan boleh memakai gelas toko, atau membawa sendiri.
+她说：“少用一次性的东西，对环境有益。” | Dia berkata, "Mengurangi barang sekali pakai bermanfaat bagi lingkungan."
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 豆 | dòu | biji
+! 棵 | kē | kata satuan untuk pohon
+! 咖啡机 | kāfēijī | mesin kopi
+! 德国 | Déguó | Jerman
+! 生产 | shēngchǎn | memproduksi
+! 技术 | jìshù | teknologi
+! 杯子 | bēizi | gelas, cangkir
+! 环境 | huánjìng | lingkungan
+
+店里的墙上，安妮挂了一张很大的照片：舅舅站在山上的咖啡园里，后面是优美的风景。 | Di dinding toko, Ani menggantung sebuah foto besar: Paman berdiri di kebun kopi di gunung, di belakangnya pemandangan yang indah.
+旁边是村里的孩子们写给她的信，还{hái}有那个小女孩送鸡蛋的故事。 | Di sebelahnya ada surat-surat anak-anak desa untuknya, juga kisah gadis kecil yang memberinya telur.
+这些东西都很珍贵，它们构成了“山里的咖啡”最真实的形象。 | Barang-barang ini sangat berharga; semuanya membentuk citra paling nyata dari "Kopi dari Gunung".
+安妮说：“我想让客人知道，每一份咖啡后面，都有一群伟大的普通人。” | Ani berkata, "Aku ingin pelanggan tahu bahwa di balik setiap cangkir kopi ada sekelompok orang biasa yang luar biasa."
+! 咖啡园 | kāfēiyuán | kebun kopi
+! 风景 | fēngjǐng | pemandangan
+! 村 | cūn | desa
+! 女孩 | nǚhái | anak perempuan
+! 鸡蛋 | jīdàn | telur ayam
+! 群 | qún | kelompok
+! 普通 | pǔtōng | biasa
+
+六月一日，小店开张了。 | Tanggal satu Juni, toko kecil itu dibuka.
+没有想到，开张的第一天就发生了一件意外：中午的时候，整条胡同停电了！ | Tak disangka, pada hari pertama pembukaan terjadi sebuah kejadian tak terduga: siang hari, seluruh gang mati listrik!
+咖啡机不能用了，外面还{hái}有十几个客人在排队。 | Mesin kopi tidak bisa dipakai, di luar masih ada belasan pelanggan yang mengantre.
+安妮急得不知道怎么_办，大文迅速想了一个办法：用火来烧水，用最原始的方法做咖啡。 | Ani begitu cemas sampai tidak tahu harus berbuat apa; Da Wen dengan cepat memikirkan sebuah cara: memasak air dengan api, membuat kopi dengan cara paling sederhana.
+客人们不但没有走，还{hái}觉得很有意思，说这个味道跟山里的咖啡相似。 | Para pelanggan bukan hanya tidak pergi, malah merasa sangat menarik; mereka bilang rasanya mirip kopi di pegunungan.
+! 停电 | tíngdiàn | mati listrik
+! 排队 | páiduì | mengantre
+! 原始 | yuánshǐ | sederhana, asli
+
+下午，电来了，一个知名的美食博主也来了。 | Sore harinya listrik menyala kembali, seorang blogger kuliner terkenal juga datang.
+她拍了小店的外形，拍了紫色的门和圆窗户，还{hái}把中午停电的故事写进了文章里。 | Dia memotret bentuk luar toko, pintu ungu dan jendela bundar, bahkan menuliskan kisah mati listrik siang itu ke dalam artikelnya.
+她写道：“这家小店不完美，椅子有点儿硬，地方也很小，可是它的咖啡有一种很有力的味道，像山一样。” | Dia menulis, "Toko kecil ini tidak sempurna, kursinya agak keras, tempatnya pun kecil, tapi kopinya punya rasa yang sangat kuat, seperti gunung."
+文章发出以后，小店的客人一下子多了起来。 | Setelah artikel itu terbit, pelanggan toko kecil itu tiba-tiba bertambah banyak.
+! 博主 | bózhǔ | blogger
+! 美食 | měishí | kuliner
+! 窗户 | chuānghu | jendela
+! 文章 | wénzhāng | artikel
+! 椅子 | yǐzi | kursi
+
+晚上关门以后，安妮和大文坐在店里，数着第一天的收入。 | Malam setelah tutup, Ani dan Da Wen duduk di toko menghitung pendapatan hari pertama.
+大文说：“店里还{hái}有很多地方要完善，比如菜单太简单，服务也不够快。” | Da Wen berkata, "Masih banyak yang harus disempurnakan di toko, misalnya menunya terlalu sederhana, pelayanannya juga kurang cepat."
+安妮说：“没关系，我们慢慢来。今天我已经很满足了。” | Ani berkata, "Tidak apa-apa, kita pelan-pelan. Hari ini aku sudah sangat puas."
+她把今天的照片都保存了下来，做了一个完整的相册，给远在印度尼西亚的爸爸妈妈发了过去。 | Dia menyimpan semua foto hari itu, membuat album yang lengkap, lalu mengirimkannya kepada ayah dan ibu yang jauh di Indonesia.
+妈妈马上回了一句：“我的女儿，前途无限！” | Ibu langsung membalas satu kalimat, "Putriku, masa depanmu tanpa batas!"
+! 数 | shǔ | menghitung
+! 菜单 | càidān | menu
+! 服务 | fúwù | pelayanan
+! 相册 | xiàngcè | album foto
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 前途 | qiántú | masa depan
+? Mengapa Ani dan Da Wen memilih tempat di gang itu meski kondisinya buruk? | *Uang mereka terbatas dan di sekitarnya banyak mahasiswa | Pemiliknya teman mereka | Tempatnya sangat luas | Dekat rumah Nenek
+? Apa yang terjadi pada hari pertama toko dibuka? | *Seluruh gang mati listrik | Pintu toko rusak | Hujan lebat | Paman datang dari Yunnan
+? Mengapa Ani tidak memakai gelas sekali pakai? | *Agar bermanfaat bagi lingkungan | Karena harganya mahal | Karena pelanggan tidak suka | Karena tidak ada yang menjual
