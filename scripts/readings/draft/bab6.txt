@@ -6874,3 +6874,153 @@
 ? Apa sasaran utama Da Wen untuk Double 11 tahun ini? | *Tidak membuat kesalahan | Menjual paling banyak | Membuka toko baru | Menurunkan harga
 ? Apa yang terjadi pada pukul dua dini hari? | *Alamat lebih dari seratus pesanan rusak | Gudang kebakaran | Siaran langsung berhenti | Kopinya habis
 ? Apa ciri kemasan baru buatan Qiaoqiao? | *Ada jendela transparan dan warna-warna alami | Terbuat dari kertas cokelat polos | Bergambar kucing besar | Berbentuk kotak kayu
+
+@ b6-45 | 老地方 | Tempat Lama
+十二月的一个晚上，大文接到一个电话：胡同里那家老咖啡馆着火了。 | Suatu malam di bulan Desember, Da Wen menerima telepon: kedai kopi tua di gang itu terbakar.
+他赶到的时候，消防车已经把火灭了，没有人受伤，可是店里一半的东西都烧坏了。 | Ketika dia tiba, mobil pemadam sudah memadamkan apinya; tidak ada yang terluka, tetapi separuh isi toko hangus.
+秦老板站在街头，看着墙上一大片黑色的痕迹，半天说不出一个字来。 | Pak Qin berdiri di pinggir jalan, memandangi bekas hitam yang luas di dinding, dan lama sekali tak sanggup berkata sepatah pun.
+消防员说，这次火灾是因为电线太老了。 | Petugas pemadam kebakaran mengatakan kebakaran ini terjadi karena kabel listriknya sudah terlalu tua.
+这家店开了三十年，秦老板本来打算明年把店转让出去，回老家养老，谁能想到，最后会是这样的局面。 | Toko ini sudah berdiri tiga puluh tahun; Pak Qin semula berencana memindahtangankannya tahun depan lalu pulang kampung menikmati masa tua, tak disangka akhirnya keadaannya jadi begini.
+! 大文 | Dàwén | Da Wen (nama orang)
+! 胡同 | hútòng | gang
+! 咖啡馆 | kāfēiguǎn | kedai kopi
+! 着火 | zháohuǒ | terbakar
+! 赶 | gǎn | bergegas
+! 消防车 | xiāofángchē | mobil pemadam kebakaran
+! 灭 | miè | memadamkan
+! 受伤 | shòushāng | terluka
+! 烧 | shāo | membakar, hangus
+! 秦 | Qín | Qin (nama keluarga)
+! 老板 | lǎobǎn | pemilik toko
+! 墙 | qiáng | dinding
+! 消防员 | xiāofángyuán | petugas pemadam kebakaran
+! 电线 | diànxiàn | kabel listrik
+! 转让 | zhuǎnràng | memindahtangankan
+! 老家 | lǎojiā | kampung halaman
+! 养老 | yǎnglǎo | menikmati masa tua
+
+店里最让秦老板心疼的，不是机器，而是角落里的一个旧柜子。 | Yang paling membuat Pak Qin sedih bukanlah mesin, melainkan sebuah lemari tua di pojok.
+柜子里放着这家店三十年的档案：开店时的照片，客人写的留言本，还{hái}有他去云南时记的笔记。 | Di dalam lemari tersimpan arsip tiga puluh tahun toko ini: foto-foto saat toko dibuka, buku pesan dari para tamu, dan catatan yang dia tulis waktu pergi ke Yunnan.
+柜子是铁的，外面烧黑了，里面的东西大部分还{hái}在，只是很多纸被水泡过。 | Lemari itu dari besi; bagian luarnya hangus menghitam, sebagian besar isinya masih ada, hanya banyak kertas yang sempat terendam air.
+安妮听说以后，带着两个学生来帮忙。 | Setelah mendengar kabar itu, Ani datang membantu bersama dua mahasiswanya.
+她做研究的时候学过整理档案的技巧，知道每一个步骤应该怎么做。 | Waktu melakukan penelitian, dia pernah mempelajari teknik merapikan arsip, jadi dia tahu bagaimana setiap langkah harus dikerjakan.
+第一步，把湿的纸一张一张分开，放在阴凉的地方慢慢晾干，不能用火烤，也不能放在太阳下面晒。 | Langkah pertama, kertas yang basah dipisahkan lembar demi lembar, ditaruh di tempat teduh agar kering perlahan; tidak boleh dipanggang dengan api, juga tidak boleh dijemur di bawah matahari.
+第二步，按照类别整理：照片一类，信一类，笔记一类。 | Langkah kedua, dirapikan menurut kategori: foto satu kelompok, surat satu kelompok, catatan satu kelompok.
+第三步，把每一张都扫描一遍，这样就算纸坏了，内容也不会丢。 | Langkah ketiga, setiap lembar dipindai, sehingga meskipun kertasnya rusak, isinya tidak akan hilang.
+安妮的办法很有成效，一个星期以后，大部分的照片和信都救了回来。 | Cara Ani sangat membuahkan hasil; seminggu kemudian, sebagian besar foto dan surat berhasil diselamatkan.
+! 心疼 | xīnténg | sedih, sayang
+! 柜子 | guìzi | lemari
+! 留言本 | liúyánběn | buku pesan tamu
+! 云南 | Yúnnán | Yunnan
+! 笔记 | bǐjì | catatan
+! 铁 | tiě | besi
+! 泡 | pào | merendam
+! 安妮 | Ānnī | Ani (nama orang)
+! 研究 | yánjiū | penelitian
+! 湿 | shī | basah
+! 阴凉 | yīnliáng | teduh dan sejuk
+! 晾干 | liànggān | mengeringkan (dengan diangin-anginkan)
+! 烤 | kǎo | memanggang
+! 晒 | shài | menjemur
+! 扫描 | sǎomiáo | memindai
+! 丢 | diū | hilang
+
+在一本旧笔记里，他们发现了一张二十年前的照片。 | Di dalam sebuah buku catatan tua, mereka menemukan sebuah foto dari dua puluh tahun lalu.
+照片上，两个年轻人站在一块空地上，后面是一座小山。 | Dalam foto itu, dua pemuda berdiri di sebidang lahan kosong, dengan sebuah bukit di belakang mereka.
+大文一眼就认了出来，左边那个瘦瘦的年轻人，就是舅舅。 | Da Wen langsung mengenalinya: pemuda kurus di sebelah kiri adalah Paman.
+秦老板说，那时候村里还{hái}没有咖啡树，只有玉米，他第一次跟舅舅聊起咖啡，就是在那块空地上。 | Pak Qin berkata, waktu itu desa belum punya pohon kopi, hanya jagung; pertama kali dia mengobrol dengan Paman tentang kopi justru di lahan kosong itu.
+“后来你舅舅在那里种{zhòng}下了村里的第一批咖啡树。说起来，那块空地，就是我们两个人的起点。” | "Kemudian pamanmu menanam pohon-pohon kopi pertama desa itu di sana. Kalau dipikir-pikir, lahan kosong itu adalah titik awal kami berdua."
+! 认 | rèn | mengenali
+! 瘦 | shòu | kurus
+! 舅舅 | jiùjiu | paman (saudara laki-laki ibu)
+! 玉米 | yùmǐ | jagung
+! 聊 | liáo | mengobrol
+! 批 | pī | kelompok, angkatan
+
+火灾以后，秦老板的身体也不太好，好几天都没有出门。 | Setelah kebakaran itu, kesehatan Pak Qin juga menurun; berhari-hari dia tidak keluar rumah.
+大文想了很久，觉得这也许是一个机遇。 | Da Wen berpikir lama, dan merasa ini mungkin sebuah peluang.
+夏天的时候，公司为了村里的项目放弃了这家店；双十一以后，公司的情况好了很多，在北京开一家自己的店，已经不再是一件做不到的事。 | Musim panas lalu, perusahaan melepaskan toko ini demi proyek desa; setelah Double 11, keadaan perusahaan jauh membaik, dan membuka toko sendiri di Beijing bukan lagi hal yang mustahil.
+他和阿强一起商量了一个策略：店不叫“山里的咖啡”，还{hái}用原来的名字，秦老板继续当店长，公司负责咖啡豆和装修。 | Dia dan A Qiang menyusun sebuah strategi: toko itu tidak dinamai "Kopi dari Gunung", tetap memakai nama lamanya; Pak Qin tetap menjadi kepala toko, dan perusahaan menangani biji kopi serta renovasi.
+这样，老客人不会觉得陌生，公司也不用付出太大的代价。 | Dengan begitu, pelanggan lama tidak akan merasa asing, dan perusahaan juga tidak perlu membayar harga yang terlalu mahal.
+阿强觉得这个合作的机制很好，双方的长短正好可以互相补充：秦老板最会跟客人打交道，公司最懂咖啡豆。 | A Qiang merasa mekanisme kerja sama ini sangat baik; kelebihan dan kekurangan kedua pihak justru bisa saling melengkapi: Pak Qin paling pandai berurusan dengan tamu, sedangkan perusahaan paling paham biji kopi.
+不过高会计看了合同以后，发现里面有几个漏洞，比如装修的进度没有写清楚，如果拖到明年夏天，损失谁来负责？ | Namun setelah Akuntan Gao membaca kontraknya, dia menemukan beberapa celah, misalnya progres renovasi tidak ditulis dengan jelas; kalau molor sampai musim panas tahun depan, siapa yang menanggung kerugiannya?
+双方又改了两次，才在合同上签了字，中间有一次，这件事差点儿又黄了。 | Kedua pihak merevisinya dua kali lagi sebelum menandatangani kontrak; di tengah jalan, sekali urusan ini hampir batal lagi.
+! 放弃 | fàngqì | melepaskan
+! 双十一 | Shuāng Shíyī | Double 11
+! 北京 | Běijīng | Beijing
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 店长 | diànzhǎng | kepala toko
+! 咖啡豆 | kāfēidòu | biji kopi
+! 装修 | zhuāngxiū | renovasi
+! 陌生 | mòshēng | asing
+! 补充 | bǔchōng | melengkapi
+! 高会计 | Gāo kuàijì | Akuntan Gao
+! 合同 | hétong | kontrak
+! 拖 | tuō | molor
+! 损失 | sǔnshī | kerugian
+! 签字 | qiānzì | menandatangani
+! 差点儿 | chàdiǎnr | hampir
+
+设计的工作又交给了乔乔，她先做了一个小小的模型，把店的模样、桌子的位置和灯光都放了进去。 | Pekerjaan desain lagi-lagi diserahkan kepada Qiaoqiao; dia lebih dulu membuat sebuah maket kecil yang memuat rupa toko, letak meja, dan pencahayaan.
+现在的潮流是把老房子改成网红店，到处都是一样的白墙和一样的灯。 | Tren sekarang adalah mengubah rumah tua menjadi toko yang viral di internet, di mana-mana dinding putih dan lampu yang serupa.
+乔乔不想追这种潮流，她说这家店的核心不是“新”，而是“老”。 | Qiaoqiao tidak ingin mengikuti tren itu; katanya inti toko ini bukan "baru", melainkan "lama".
+被火烧过的那面墙，她不让工人重新刷，而是留下火的痕迹，用一块透明的玻璃盖起来，让客人知道这里发生过什么。 | Dinding yang pernah terbakar tidak dia izinkan dicat ulang oleh para pekerja; bekas apinya dibiarkan dan ditutup dengan kaca bening, supaya tamu tahu apa yang pernah terjadi di sini.
+用的材质也尽量是旧的：旧木头，旧砖，还{hái}有那个烧黑了的铁柜子，它成了全店的焦点。 | Bahan-bahan yang dipakai sebisa mungkin juga yang lama: kayu tua, bata tua, dan lemari besi yang hangus itu, yang menjadi titik pusat seluruh toko.
+店里的空间也分成了两个层次：楼下喝咖啡，楼上是一个小小的展览，展出这三十年的档案。 | Ruang toko juga dibagi menjadi dua lapisan: lantai bawah untuk minum kopi, lantai atas berupa pameran kecil yang memajang arsip tiga puluh tahun itu.
+门口的牌子上只画了一个简单的符号：一座山，下面一个杯子。 | Papan nama di depan pintu hanya bergambar sebuah simbol sederhana: sebuah gunung, dan sebuah cangkir di bawahnya.
+乔乔还{hái}想了一个口号：“老地方，新故事。” | Qiaoqiao juga membuat sebuah slogan: "Tempat lama, cerita baru."
+! 乔乔 | Qiáoqiao | Qiaoqiao (nama orang)
+! 网红 | wǎnghóng | viral di internet
+! 追 | zhuī | mengikuti, mengejar
+! 工人 | gōngrén | pekerja
+! 刷 | shuā | mengecat
+! 玻璃 | bōli | kaca
+! 盖 | gài | menutup
+! 木头 | mùtou | kayu
+! 砖 | zhuān | bata
+! 空间 | kōngjiān | ruang
+! 展览 | zhǎnlǎn | pameran
+! 展出 | zhǎnchū | memajang
+! 牌子 | páizi | papan nama
+! 杯子 | bēizi | cangkir
+
+一开始，秦老板对乔乔的设计有一些看法，跟他想象的有不少出入。 | Awalnya Pak Qin punya beberapa pendapat tentang desain Qiaoqiao, yang cukup berbeda dari bayangannya.
+他觉得把烧黑的墙留下来，好像在提醒大家这里出过事，不吉利。 | Dia merasa membiarkan dinding hangus itu seperti mengingatkan orang bahwa di sini pernah ada musibah, dan itu tidak membawa keberuntungan.
+乔乔就耐心地跟他解释：年轻人和老人在看法上有差异，这很正常，但是从不同的层面来看，这面墙讲的不是火，而是这家店怎么活了下来。 | Qiaoqiao dengan sabar menjelaskan: anak muda dan orang tua memang berbeda pandangan, itu wajar, tetapi dilihat dari aspek yang berbeda, dinding itu tidak bercerita tentang api, melainkan tentang bagaimana toko ini bertahan hidup.
+秦老板想了两天，最后同意了。 | Pak Qin memikirkannya dua hari, dan akhirnya setuju.
+他说，这个年轻人的才华不在于画得多漂亮，而在于她能看到别人看不到的东西。 | Katanya, bakat anak muda ini bukan terletak pada seberapa indah gambarnya, melainkan pada kemampuannya melihat apa yang tak terlihat oleh orang lain.
+大文也说，公司以后要多给这样有才能的年轻人机会。 | Da Wen juga berkata, ke depannya perusahaan harus lebih banyak memberi kesempatan kepada anak muda berbakat seperti ini.
+开一家店，方方面面都要考虑，装修的那几个星期，秦老板每天都来，帮工人找料，给大家冲咖啡。 | Membuka toko berarti segala aspek harus dipikirkan; selama beberapa minggu renovasi, Pak Qin datang setiap hari, membantu pekerja mencari bahan dan menyeduhkan kopi untuk semua orang.
+他说，这家店又给了他新的动力，他还{hái}想再干十年。 | Katanya, toko ini memberinya semangat baru lagi, dan dia ingin bekerja sepuluh tahun lagi.
+他烤咖啡的技艺是几十年练出来的，大文专门让岩温从云南过来跟他学了一个星期，两个人一老一少，常常聊到半夜。 | Keahliannya menyangrai kopi terasah selama puluhan tahun; Da Wen khusus mendatangkan Yanwen dari Yunnan untuk belajar padanya selama seminggu, dan keduanya, yang tua dan yang muda, sering mengobrol sampai tengah malam.
+秦老板说，以前很多人喝咖啡只是为了它提神的功效，现在的年轻人却更关心味道，也更关心一杯咖啡后面的故事。 | Pak Qin berkata, dulu banyak orang minum kopi hanya demi khasiatnya menghilangkan kantuk, sedangkan anak muda sekarang lebih peduli pada rasa, juga pada cerita di balik secangkir kopi.
+! 提神 | tíshén | menghilangkan kantuk
+! 关心 | guānxīn | peduli
+! 杯 | bēi | kata satuan untuk cangkir
+! 救 | jiù | menyelamatkan
+! 吉利 | jílì | membawa keberuntungan
+! 耐心 | nàixīn | sabar
+! 正常 | zhèngcháng | wajar
+! 在于 | zàiyú | terletak pada
+! 考虑 | kǎolǜ | mempertimbangkan
+! 冲 | chōng | menyeduh
+! 岩温 | Yánwēn | Yanwen (nama orang)
+
+春节前一个星期，店重新开门了。 | Seminggu sebelum Imlek, toko itu dibuka kembali.
+那天胡同里一片热闹的景象，来了很多老客人，有的人已经搬到了很远的地方，听说以后专门赶回来。 | Hari itu gang tampak sangat ramai; banyak pelanggan lama datang, sebagian sudah pindah ke tempat jauh dan sengaja kembali setelah mendengar kabarnya.
+墙上挂着云南的风光照片，跟窗外北京胡同的景观放在一起，一点儿也不奇怪。 | Di dinding tergantung foto-foto pemandangan Yunnan, berdampingan dengan lanskap gang Beijing di luar jendela, dan sama sekali tidak terasa janggal.
+店里的氛围很温暖，山山说，这里像电影里的场景。 | Suasana di toko sangat hangat; Shanshan bilang tempat ini seperti adegan dalam film.
+最让人感动的是一位老客人的举动：他拿出一个旧杯子，说是二十年前在这里借的，一直没有还{huán}，今天终于还{huán}回来了。 | Yang paling mengharukan adalah tindakan seorang pelanggan lama: dia mengeluarkan sebuah cangkir tua, katanya dipinjam di sini dua puluh tahun lalu dan belum pernah dikembalikan, dan hari ini akhirnya dia mengembalikannya.
+大家都笑了，那个场面，秦老板说他一辈子都忘不了。 | Semua orang tertawa; suasana itu, kata Pak Qin, tidak akan pernah dia lupakan seumur hidup.
+秦老板平时不习惯在正式的场合讲话，那天却拿起杯子，对大家说：“这里是我的起点，今天，也是我们大家的新起点。” | Pak Qin biasanya tidak terbiasa berbicara dalam acara resmi, tetapi hari itu dia mengangkat cangkir dan berkata kepada semua orang, "Tempat ini adalah titik awalku, dan hari ini juga titik awal baru bagi kita semua."
+! 春节 | Chūnjié | Imlek
+! 搬 | bān | pindah
+! 山山 | Shānshan | Shanshan (nama orang)
+! 电影 | diànyǐng | film
+! 借 | jiè | meminjam
+! 一辈子 | yíbèizi | seumur hidup
+! 正式 | zhèngshì | resmi
+
+? Apa penyebab kebakaran di kedai kopi tua itu? | *Kabel listrik yang sudah terlalu tua | Mesin sangrai meledak | Seorang tamu merokok | Petir
+? Mengapa Qiaoqiao membiarkan bekas api di dinding? | *Agar tamu tahu bagaimana toko ini bertahan | Karena tidak ada uang untuk mengecat | Karena Pak Qin memintanya | Agar toko tampak viral
+? Apa yang dilakukan seorang pelanggan lama pada hari pembukaan? | *Mengembalikan cangkir yang dia pinjam dua puluh tahun lalu | Membeli toko itu | Memberi lukisan | Memesan seratus cangkir kopi
