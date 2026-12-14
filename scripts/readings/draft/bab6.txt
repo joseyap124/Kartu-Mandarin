@@ -4140,3 +4140,167 @@
 ? Bagaimana Da Wen berhenti merasa gugup saat wawancara? | *Pembawa acara bertanya tentang pertama kali dia minum kopi | Ani menemaninya di studio | Dia minum obat | Wawancaranya dibatalkan
 ? Apa yang terjadi pada toko daring setelah program ditayangkan? | *Mengalami gangguan karena terlalu banyak pengunjung | Ditutup oleh pemerintah | Diretas | Tidak ada yang berkunjung
 ? Mengapa Paman tidak bisa dihubungi? | *Desa mati listrik karena salju memutus kabel | Dia sedang di Beijing | Ponselnya hilang | Dia marah kepada Da Wen
+
+@ b6-29 | 直播 | Siaran Langsung
+上电视以后，小周想出了一个新主意：自己做直播。 | Setelah masuk televisi, Xiao Zhou punya ide baru: membuat siaran langsung sendiri.
+她说：“现在年轻人都不看电视了，都在手机上看新媒体。我们不能每次都等电视台来找我们。” | Dia berkata, "Sekarang anak muda tidak menonton televisi lagi, semua menonton media baru di ponsel. Kita tidak bisa setiap kali menunggu stasiun televisi mencari kita."
+大文问：“谁来当主播？” | Da Wen bertanya, "Siapa yang jadi penyiarnya?"
+小周指了指自己：“我。我大学的时候就拍过视频，有经验。” | Xiao Zhou menunjuk dirinya sendiri, "Saya. Waktu kuliah saya sudah pernah membuat video, ada pengalaman."
+! 小周 | Xiǎo Zhōu | Xiao Zhou (nama orang)
+! 主意 | zhǔyi | ide
+! 直播 | zhíbō | siaran langsung
+! 电视台 | diànshìtái | stasiun televisi
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 指 | zhǐ | menunjuk
+! 视频 | shìpín | video
+! 经验 | jīngyàn | pengalaman
+
+第一次直播是在办公室里做的。 | Siaran langsung pertama dilakukan di kantor.
+小周买了一个摄像头，放在电脑上面，开始给大家介绍不同的咖啡。 | Xiao Zhou membeli sebuah kamera web, menaruhnya di atas komputer, dan mulai memperkenalkan berbagai jenis kopi kepada semua orang.
+可是摄像头的图像不太清楚，咖啡豆在屏幕上看起来都是黑黑的一片。 | Tetapi gambar kamera web itu kurang jelas; biji kopi di layar terlihat seperti gumpalan hitam semua.
+一个小时下来，在线的观众最多只有三十个人，其中有十个是公司的同事。 | Selama satu jam, penonton daring paling banyak hanya tiga puluh orang, sepuluh di antaranya rekan kerja di perusahaan.
+小周有点儿灰心，大文却说：“第一次能有二十个陌生人来看，已经很好了。” | Xiao Zhou agak patah semangat, tetapi Da Wen berkata, "Pertama kali bisa ada dua puluh orang asing yang menonton, itu sudah bagus."
+! 办公室 | bàngōngshì | kantor
+! 咖啡豆 | kāfēidòu | biji kopi
+! 屏幕 | píngmù | layar
+! 片 | piàn | gumpalan, hamparan
+! 在线 | zàixiàn | daring
+! 观众 | guānzhòng | penonton
+! 其中 | qízhōng | di antaranya
+! 同事 | tóngshì | rekan kerja
+! 灰心 | huīxīn | patah semangat
+! 陌生人 | mòshēngrén | orang asing
+
+三月，小周跟着第一批体验周的客人去了云南，决定在咖啡园里直播。 | Bulan Maret, Xiao Zhou ikut rombongan pertama tamu pekan pengalaman ke Yunnan dan memutuskan melakukan siaran langsung dari kebun kopi.
+这一次，她带了专门摄像用的机器，还{hái}请舅舅一起上镜。 | Kali ini dia membawa alat khusus untuk merekam video, dan juga mengajak Paman tampil di depan kamera.
+舅舅一开始很不自在，站在树旁边，两只手不知道应该往哪儿放，说一句就要停下来想一想。 | Awalnya Paman sangat canggung; berdiri di samping pohon, kedua tangannya tidak tahu harus ditaruh di mana, dan setiap mengucapkan satu kalimat dia harus berhenti untuk berpikir.
+后来小周让他摘咖啡，他一边摘一边讲，就越讲越自然了。 | Kemudian Xiao Zhou memintanya memetik kopi; dia memetik sambil bercerita, dan makin lama makin wajar.
+他讲咖啡树怎么开花，怎么结果，讲去年的干旱，讲他小时候村子里连一条路都没有。 | Dia bercerita bagaimana pohon kopi berbunga dan berbuah, tentang kekeringan tahun lalu, dan tentang masa kecilnya ketika desa bahkan tidak punya jalan.
+直播的热度一下子就上来了，在线人数从几百涨到了几万。 | Popularitas siaran langsung itu langsung naik, jumlah penonton daring melonjak dari ratusan menjadi puluhan ribu.
+很多人在评论里问：“这个大叔是谁？太可爱了！” | Banyak orang bertanya di kolom komentar, "Siapa bapak ini? Lucu sekali!"
+! 批 | pī | rombongan
+! 体验 | tǐyàn | pengalaman
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 专门 | zhuānmén | khusus
+! 机器 | jīqì | alat, mesin
+! 舅舅 | jiùjiu | paman
+! 上镜 | shàngjìng | tampil di depan kamera
+! 自在 | zìzai | nyaman, leluasa
+! 摘 | zhāi | memetik
+! 自然 | zìrán | wajar
+! 干旱 | gānhàn | kekeringan
+! 人数 | rénshù | jumlah orang
+! 涨 | zhǎng | naik, melonjak
+! 评论 | pínglùn | komentar
+! 大叔 | dàshū | bapak, paman (sapaan)
+! 可爱 | kě'ài | lucu, menggemaskan
+
+第二天，“云南咖啡大叔”成了网上的一个热点，很多人都在热议这个视频。 | Keesokan harinya, "Paman Kopi Yunnan" menjadi topik hangat di internet, dan banyak orang memperbincangkan video itu.
+有人说，现在的直播都在大声卖东西，难得看到一个这么安静、这么真的人。 | Ada yang bilang, siaran langsung sekarang semuanya berteriak-teriak menjual barang; jarang melihat orang yang begitu tenang dan begitu tulus.
+一个大的通讯社还{hái}写了一篇通讯，讲舅舅和他的咖啡园。 | Sebuah kantor berita besar bahkan menulis sebuah reportase tentang Paman dan kebun kopinya.
+公司的客服热线从早响到晚，小周不得不又找了两个人来接电话。 | Saluran layanan pelanggan perusahaan berdering dari pagi sampai malam, sehingga Xiao Zhou terpaksa mencari dua orang lagi untuk menerima telepon.
+有一个老人打来，通话了半个小时，没有买咖啡，就是想说说他年轻时候在云南当知青的事。 | Seorang lansia menelepon dan berbicara setengah jam; dia tidak membeli kopi, hanya ingin bercerita tentang masa mudanya sebagai pemuda terpelajar yang dikirim ke Yunnan.
+! 难得 | nándé | jarang
+! 通讯社 | tōngxùnshè | kantor berita
+! 篇 | piān | kata satuan untuk tulisan
+! 客服 | kèfú | layanan pelanggan
+! 响 | xiǎng | berdering
+! 不得不 | bùdébù | terpaksa
+! 知青 | zhīqīng | pemuda terpelajar (yang dikirim ke desa)
+
+这个视频也传到了印尼。 | Video ini juga sampai ke Indonesia.
+哈山把它发到了自己的网上，可是很多印尼人听不懂中文。 | Hasan mengunggahnya ke akun daringnya, tetapi banyak orang Indonesia tidak mengerti bahasa Mandarin.
+小周就用一个_人工智能软件，把中文自动转换成了印尼语字幕。 | Maka Xiao Zhou memakai sebuah perangkat lunak kecerdasan buatan untuk mengubah bahasa Mandarin secara otomatis menjadi teks terjemahan berbahasa Indonesia.
+结果，舅舅说的是云南话，人工智能听不懂，翻译出来的字幕非常奇怪。 | Hasilnya, Paman berbicara dalam dialek Yunnan; kecerdasan buatan itu tidak memahaminya, dan teks terjemahannya sangat aneh.
+舅舅说“这棵树结得好”，字幕上却写着“这只猫很好吃”。 | Paman berkata "pohon ini berbuah lebat", tetapi teksnya malah tertulis "kucing ini sangat enak".
+迪拉看了以后笑得停不下来，最后还{hái}是她一句一句地{de}重新翻译，复制、粘贴，改了一个晚上。 | Setelah melihatnya, Dila tertawa tak bisa berhenti; akhirnya dia sendiri yang menerjemahkan ulang kalimat demi kalimat, menyalin dan menempel, memperbaikinya semalaman.
+她说：“机器很聪明，可是它没有在云南的山里住过。” | Dia berkata, "Mesin itu pintar, tapi dia belum pernah tinggal di pegunungan Yunnan."
+改好的视频重新发出去以后，在印尼也火了。 | Setelah video yang sudah diperbaiki diunggah ulang, video itu juga viral di Indonesia.
+很多印尼人留言说，舅舅让他们想起了自己村子里的老人，也是这样，不爱说话，手上全是土。 | Banyak orang Indonesia meninggalkan komentar bahwa Paman mengingatkan mereka pada orang tua di desa mereka sendiri, sama seperti itu: tidak banyak bicara, tangannya penuh tanah.
+舅舅听小周念这些留言，听着听着，笑了：“原来全世界种地的人，都差不多。” | Paman mendengarkan Xiao Zhou membacakan komentar-komentar itu, lalu tersenyum, "Ternyata petani di seluruh dunia hampir sama semua."
+! 印尼 | Yìnní | Indonesia
+! 哈山 | Hāshān | Hasan (nama orang)
+! 软件 | ruǎnjiàn | perangkat lunak
+! 自动 | zìdòng | otomatis
+! 印尼语 | Yìnníyǔ | bahasa Indonesia
+! 云南话 | Yúnnánhuà | dialek Yunnan
+! 翻译 | fānyì | menerjemahkan
+! 棵 | kē | kata satuan untuk pohon
+! 只 | zhī | kata satuan untuk hewan
+! 迪拉 | Dílā | Dila (nama orang)
+! 火 | huǒ | viral, populer
+! 留言 | liúyán | meninggalkan komentar
+! 土 | tǔ | tanah
+! 念 | niàn | membacakan
+! 种地 | zhòngdì | bertani
+! 复制 | fùzhì | menyalin
+! 重新 | chóngxīn | ulang
+
+同一个月，安妮的学院开始做图书馆的数字化工作。 | Pada bulan yang sama, fakultas Ani mulai mengerjakan digitalisasi perpustakaan.
+一些很老的资料，要一页一页地{de}扫描到电脑里，变成文档保存起来。 | Sejumlah bahan yang sangat tua harus dipindai halaman demi halaman ke komputer, lalu disimpan sebagai dokumen.
+安妮学会了这个方法以后，想到了一件事。 | Setelah Ani mempelajari cara ini, dia teringat sesuatu.
+太奶奶有一个旧盒子，里面放着她跟太爷爷年轻时候的几十封信。 | Nenek Buyut punya sebuah kotak tua, berisi puluhan surat antara dia dan Kakek Buyut semasa muda.
+那时候太爷爷在外地工作，两个人只能靠通信联系，一封信要走半个月。 | Waktu itu Kakek Buyut bekerja di luar daerah, dan keduanya hanya bisa berhubungan lewat surat; satu surat butuh setengah bulan untuk sampai.
+这些信的纸已经黄了，有的字也看不清楚了。 | Kertas surat-surat itu sudah menguning, dan sebagian tulisannya sudah tidak jelas.
+安妮借来以后，把每一封信都扫描下来，把图像调亮，再压缩成一个小文件，存在电脑里。 | Setelah meminjamnya, Ani memindai setiap surat, mencerahkan gambarnya, lalu memampatkannya menjadi sebuah berkas kecil dan menyimpannya di komputer.
+后来，她又把这些信印成了一本小书。 | Kemudian dia juga mencetak surat-surat itu menjadi sebuah buku kecil.
+太奶奶九十三岁生日那天，安妮把书送给了她。 | Pada ulang tahun Nenek Buyut yang kesembilan puluh tiga, Ani memberikan buku itu kepadanya.
+太奶奶戴上眼镜，翻了几页，就不说话了，手一直放在书上，很久很久。 | Nenek Buyut memakai kacamata, membalik beberapa halaman, lalu terdiam; tangannya terus diletakkan di atas buku itu, lama sekali.
+! 安妮 | Ānnī | Ani (nama orang)
+! 学院 | xuéyuàn | fakultas
+! 图书馆 | túshūguǎn | perpustakaan
+! 资料 | zīliào | bahan
+! 页 | yè | halaman
+! 保存 | bǎocún | menyimpan
+! 太奶奶 | tàinǎinai | nenek buyut
+! 盒子 | hézi | kotak
+! 太爷爷 | tàiyéye | kakek buyut
+! 封 | fēng | kata satuan untuk surat
+! 外地 | wàidì | luar daerah
+! 联系 | liánxì | berhubungan
+! 调 | tiáo | mengatur
+! 亮 | liàng | terang
+! 文件 | wénjiàn | berkas
+! 戴 | dài | memakai
+! 眼镜 | yǎnjìng | kacamata
+! 翻 | fān | membalik
+
+四月初，阿强给大文带来了一个好消息。 | Awal April, A Qiang membawa kabar baik untuk Da Wen.
+他们一起设计的一台小烘焙机，终于拿到了国家的专利。 | Sebuah mesin sangrai kecil yang mereka rancang bersama akhirnya mendapatkan paten negara.
+这台机器很小，在村子里就能用，舅舅他们以后可以自己烘焙咖啡豆，不用再运到城里来。 | Mesin ini sangat kecil dan bisa dipakai di desa; ke depannya Paman dan kawan-kawan bisa menyangrai biji kopi sendiri, tanpa harus mengangkutnya ke kota.
+机器在村子里试着运行了一个月，一次故障也没有。 | Mesin itu diuji coba beroperasi di desa selama sebulan, tanpa satu kali pun gangguan.
+阿强说：“我们这几年，从种到卖，终于有了自己的一个完整的体系。” | A Qiang berkata, "Beberapa tahun ini, dari menanam sampai menjual, akhirnya kita punya sebuah sistem sendiri yang utuh."
+大文却想到了另一件事：要是全国的小咖啡园都能用上这台机器，就好了。 | Tetapi Da Wen memikirkan hal lain: alangkah baiknya kalau semua kebun kopi kecil di seluruh negeri bisa memakai mesin ini.
+阿强笑他：“你呀，自己的事还{hái}没有做完，又开始想别人的事了。” | A Qiang menertawakannya, "Kamu ini, urusan sendiri belum selesai, sudah mulai memikirkan urusan orang lain."
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 消息 | xiāoxi | kabar
+! 设计 | shèjì | merancang
+! 台 | tái | kata satuan untuk mesin
+! 烘焙机 | hōngbèijī | mesin sangrai
+! 国家 | guójiā | negara
+! 烘焙 | hōngbèi | menyangrai
+! 运 | yùn | mengangkut
+! 故障 | gùzhàng | gangguan
+! 完整 | wánzhěng | utuh
+
+那个周末，大文带山山去了天文馆。 | Akhir pekan itu, Da Wen membawa Shanshan ke planetarium.
+屋顶上是一片假的星空，山山躺在椅子上，看着一颗一颗的星星，半天没有说话。 | Langit-langit berupa langit berbintang buatan; Shanshan berbaring di kursi, memandangi bintang satu per satu, dan lama tidak berbicara.
+讲解员说，有的星星的光，要走几百万年才{cái}能到地球，我们现在看到的，其实是它很久以前的样子。 | Pemandu menjelaskan bahwa cahaya sebagian bintang harus menempuh jutaan tahun untuk sampai ke bumi; yang kita lihat sekarang sebenarnya adalah wujudnya di masa lampau.
+大文想起了太奶奶的那些信。 | Da Wen teringat surat-surat Nenek Buyut.
+写信的人已经不在了，可是那些字，还{hái}像星星的光一样，一直走到了今天。 | Orang yang menulis surat itu sudah tiada, tetapi tulisan-tulisan itu, seperti cahaya bintang, terus berjalan hingga hari ini.
+出来以后，山山说她长大了要当天文学家，要用一张很大的网，把星星都抓回来，送给太奶奶。 | Setelah keluar, Shanshan bilang kalau besar nanti dia mau jadi astronom, dan mau memakai jaring yang sangat besar untuk menangkap semua bintang dan memberikannya kepada Nenek Buyut.
+! 山山 | Shānshan | Shanshan (nama anak)
+! 天文馆 | tiānwénguǎn | planetarium
+! 屋顶 | wūdǐng | langit-langit, atap
+! 星空 | xīngkōng | langit berbintang
+! 躺 | tǎng | berbaring
+! 颗 | kē | kata satuan untuk bintang
+! 星星 | xīngxing | bintang
+! 讲解员 | jiǎngjiěyuán | pemandu
+! 光 | guāng | cahaya
+! 地球 | dìqiú | bumi
+! 天文学家 | tiānwénxuéjiā | astronom
+! 抓 | zhuā | menangkap
+? Mengapa siaran langsung pertama di kantor kurang berhasil? | *Gambar kamera web kurang jelas dan penontonnya sedikit | Xiao Zhou sakit | Internetnya terputus | Kopinya habis
+? Mengapa teks terjemahan otomatis video Paman sangat aneh? | *Kecerdasan buatan tidak memahami dialek Yunnan | Dila salah mengetik | Hasan mengubahnya | Videonya terlalu pendek
+? Apa yang Ani berikan kepada Nenek Buyut pada ulang tahunnya? | *Buku kecil berisi surat-surat lama yang dicetak | Sebuah kamera | Teleskop | Foto Shanshan
