@@ -2240,3 +2240,155 @@
 ? Bagaimana Ani memilih mahasiswa untuk mata kuliah pilihannya? | *Meminta jawaban tertulis tentang alasan ingin belajar bahasa itu | Mengadakan ujian | Mengundi | Memilih yang mendaftar paling awal
 ? Menurut Ani, apa bagian sulit bahasa Indonesia bagi mahasiswanya? | *Imbuhan yang mengubah bentuk kata kerja | Nada | Hanzi | Pelafalan suku kata
 ? Apa isi amplop yang dibawa Xiao Zhou? | *Surat dan sebatang pensil pendek dari anak di desa | Uang | Foto kelas | Undangan pernikahan
+
+@ b6-17 | 不卖的公司 | Perusahaan yang tidak dijual
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 王 | Wáng | Wang (nama marga)
+! 赵 | Zhào | Zhao (nama marga)
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 北京 | Běijīng | Beijing
+! 山里的咖啡 | Shānli de Kāfēi | "Kopi dari Gunung" (nama perusahaan)
+进了大超市以后，“山里的咖啡”的订单一下子多了好几倍。 | Setelah masuk ke supermarket besar, pesanan "Kopi dari Gunung" tiba-tiba bertambah beberapa kali lipat.
+以前公司只有十二个人，一个人干好几样活儿；现在事情多了，必须重新分工。 | Dulu perusahaan hanya punya dua belas orang, satu orang mengerjakan beberapa jenis pekerjaan; sekarang urusannya bertambah banyak, sehingga pembagian tugas harus diatur ulang.
+大文把公司分成了三个部门：采购、生产和销售，每个岗位都写清楚了职责。 | Da Wen membagi perusahaan menjadi tiga departemen: pengadaan, produksi, dan penjualan, dan setiap jabatan dituliskan tanggung jawabnya dengan jelas.
+他还{hái}请阿强做公司的顾问，每个月来一次，听大家汇报工作，帮着出主意。 | Dia juga meminta A Qiang menjadi penasihat perusahaan; A Qiang datang sebulan sekali, mendengarkan laporan pekerjaan semua orang, dan membantu memberi masukan.
+阿强说：“我不要钱，你请我喝咖啡就行。” | A Qiang berkata, "Aku tidak mau uang; cukup traktir aku minum kopi."
+! 倍 | bèi | kali lipat
+! 活儿 | huór | pekerjaan
+! 部门 | bùmén | departemen
+! 采购 | cǎigòu | pengadaan
+! 生产 | shēngchǎn | produksi
+! 销售 | xiāoshòu | penjualan
+
+生产是最大的问题。 | Produksi adalah masalah terbesar.
+从咖啡豆到超市里的一包咖啡，要经过很多道工序：挑豆、烘焙、磨粉、包装、检验。 | Dari biji kopi sampai sebungkus kopi di supermarket harus melewati banyak tahap proses: memilih biji, menyangrai, menggiling, mengemas, dan memeriksa.
+以前这些都是在公司的小房间里做的，现在量太大了，只好找外面的厂家帮忙包装。 | Dulu semua ini dikerjakan di ruangan kecil kantor; sekarang jumlahnya terlalu besar, jadi terpaksa mencari pabrik luar untuk membantu pengemasan.
+大文跑了五家厂商，最后选了一家不大但很认真的工厂。 | Da Wen mendatangi lima produsen, dan akhirnya memilih sebuah pabrik yang tidak besar tapi sangat teliti.
+烘焙却不能交给别人，这是咖啡味道的关键。 | Namun penyangraian tidak boleh diserahkan kepada orang lain; inilah kunci rasa kopi.
+公司里最会烘焙的是老赵，他以前在一家咖啡店干了十五年，是业内有名的高手。 | Orang yang paling pandai menyangrai di perusahaan adalah Lao Zhao; dulu dia bekerja lima belas tahun di sebuah kedai kopi, dan dia ahli yang terkenal di kalangan industri.
+他说，烘焙的时间差三十秒，味道就完全不一样。 | Dia berkata, selisih waktu penyangraian tiga puluh detik saja, rasanya sudah sama sekali berbeda.
+! 豆 | dòu | biji
+! 道 | dào | kata satuan untuk tahap
+! 烘焙 | hōngbèi | menyangrai
+! 磨粉 | mófěn | menggiling menjadi bubuk
+! 包装 | bāozhuāng | mengemas
+! 检验 | jiǎnyàn | memeriksa
+! 量 | liàng | jumlah
+! 工厂 | gōngchǎng | pabrik
+! 关键 | guānjiàn | kunci
+! 业内 | yènèi | kalangan industri
+! 秒 | miǎo | detik
+
+为了应付年底的订单，大文请了几个大学生来做兼职。 | Untuk menangani pesanan akhir tahun, Da Wen mempekerjakan beberapa mahasiswa untuk kerja sampingan.
+他们每天早上来公司打卡，下午五点下班，主要负责包装和发货。 | Setiap pagi mereka datang ke kantor untuk absen, pulang pukul lima sore, terutama bertugas mengemas dan mengirim barang.
+其中有两个是安妮的学生，听说是“山里的咖啡”，主动来报名的。 | Dua di antaranya mahasiswa Ani; mendengar bahwa ini "Kopi dari Gunung", mereka datang mendaftar atas inisiatif sendiri.
+月底，大文给每个人发放了工资，还{hái}多给了每人一包新烘的咖啡。 | Di akhir bulan, Da Wen membagikan gaji kepada setiap orang, dan masih memberi tambahan sebungkus kopi yang baru disangrai untuk masing-masing.
+一个学生说：“这是我第一份工作，以后我毕业了，也想自己经商。” | Seorang mahasiswa berkata, "Ini pekerjaan pertamaku; nanti setelah lulus, aku juga ingin berdagang sendiri."
+! 应付 | yìngfu | menangani
+! 年底 | niándǐ | akhir tahun
+! 发货 | fāhuò | mengirim barang
+! 主动 | zhǔdòng | atas inisiatif sendiri
+! 报名 | bàomíng | mendaftar
+! 工资 | gōngzī | gaji
+! 烘 | hōng | menyangrai
+! 毕业 | bìyè | lulus
+
+十一月初，公司还{hái}承办了一个小活动：区里的商务局主办了一个“本地好产品”展览，请他们负责现场的咖啡。 | Awal November, perusahaan juga menyelenggarakan sebuah acara kecil: Biro Perdagangan distrik mengadakan pameran "Produk Lokal Unggulan" dan meminta mereka mengurus kopi di lokasi.
+来参观的人里，有很多是在咖啡行业从业多年的老板，大家一边喝一边交流，有人说这是他们喝过最好的国产咖啡。 | Di antara pengunjung, banyak pemilik usaha yang sudah bertahun-tahun bekerja di industri kopi; mereka minum sambil bertukar pikiran, dan ada yang berkata ini kopi produksi dalam negeri terbaik yang pernah mereka minum.
+局里的一位负责人还{hái}建议大文创建一个网上商店，让外地的顾客也能买到。 | Seorang pejabat dari biro itu juga menyarankan Da Wen membuat toko daring agar pelanggan dari luar daerah juga bisa membelinya.
+大文觉得这个主意很好，回家以后马上就跟安妮商量这件事。 | Da Wen merasa ide itu bagus; setelah pulang ia langsung merundingkannya dengan Ani.
+
+十一月中旬，一家报社的编辑打电话来，说想采访大文。 | Bulan November, seorang editor dari sebuah kantor surat kabar menelepon dan berkata ingin mewawancarai Da Wen.
+他们的报纸在北京发行量很大，有一个栏目专门介绍年轻人创业的故事。 | Surat kabar mereka beroplah besar di Beijing, dan punya sebuah rubrik khusus yang memperkenalkan kisah anak muda merintis usaha.
+采访那天，编辑问了很多问题：公司是哪一年创办的？当初为什么要辞职？最难的时候是什么时候？ | Pada hari wawancara, editor itu bertanya banyak hal: perusahaan didirikan tahun berapa? Mengapa dulu berhenti dari pekerjaan? Kapan masa yang paling sulit?
+大文讲了很多：怎么从一个白领变成一个卖咖啡的，怎么跟云南的村子合作，怎么在大雪里差点儿丢了最大的客户。 | Da Wen bercerita banyak: bagaimana dia berubah dari pekerja kantoran menjadi penjual kopi, bagaimana bekerja sama dengan desa di Yunnan, dan bagaimana dia hampir kehilangan pelanggan terbesarnya di tengah salju lebat.
+编辑最后问：“您觉得自己成功了吗？” | Editor itu akhirnya bertanya, "Apakah Anda merasa sudah berhasil?"
+大文想了想，说：“公司是我和我太太一起创立的，可是开创这条路的，是村里那些种咖啡的人。 | Da Wen berpikir sejenak dan berkata, "Perusahaan ini didirikan oleh saya dan istri saya, tapi yang merintis jalan ini adalah orang-orang desa yang menanam kopi.
+等他们的孩子都能上大学了，我再说成功吧。” | Kalau anak-anak mereka semua sudah bisa kuliah, baru saya akan bilang berhasil."
+! 编辑 | biānjí | editor
+! 区 | qū | distrik
+! 商务局 | shāngwùjú | Biro Perdagangan
+! 展览 | zhǎnlǎn | pameran
+! 现场 | xiànchǎng | lokasi
+! 参观 | cānguān | mengunjungi
+! 行业 | hángyè | industri
+! 交流 | jiāoliú | bertukar pikiran
+! 国产 | guóchǎn | produksi dalam negeri
+! 网上商店 | wǎngshàng shāngdiàn | toko daring
+! 顾客 | gùkè | pelanggan
+! 采访 | cǎifǎng | mewawancarai
+! 报纸 | bàozhǐ | surat kabar
+! 发行量 | fāxíngliàng | oplah
+! 栏目 | lánmù | rubrik
+! 创业 | chuàngyè | merintis usaha
+! 辞职 | cízhí | berhenti dari pekerjaan
+! 太太 | tàitai | istri
+! 成功 | chénggōng | berhasil
+
+文章发表以后，来找大文的人突然多了。 | Setelah artikel itu terbit, orang yang datang mencari Da Wen tiba-tiba bertambah banyak.
+有人想加盟，有人想投资，还{hái}有一家很大的食品集团，直接派了一位副总裁来谈。 | Ada yang ingin bergabung sebagai waralaba, ada yang ingin berinvestasi, dan ada sebuah grup makanan yang sangat besar yang langsung mengutus seorang wakil presiden direktur untuk berunding.
+这位王副总裁四十多岁，说话很客气，可是条件很直接：集团想把“山里的咖啡”整个买下来。 | Wakil Presdir Wang ini berusia empat puluhan; bicaranya sangat sopan, tapi syaratnya sangat lugas: grup itu ingin membeli "Kopi dari Gunung" seluruhnya.
+“你们的定位很好，有故事，有质量，可是规模太小了。 | "Posisi pasar kalian sangat bagus, punya cerita, punya kualitas, tapi skalanya terlalu kecil.
+加入我们集团，你可以继续做总经理，我们出钱建工厂，三年以后，全国每个超市都有你们的咖啡。” | Bergabunglah dengan grup kami; Anda bisa tetap menjadi direktur utama, kami yang mengeluarkan uang untuk membangun pabrik, dan tiga tahun kemudian setiap supermarket di seluruh negeri ada kopi kalian."
+他说出的价格，比大文想象的高得多。 | Harga yang dia sebutkan jauh lebih tinggi daripada yang dibayangkan Da Wen.
+! 发表 | fābiǎo | terbit
+! 加盟 | jiāméng | bergabung (waralaba)
+! 投资 | tóuzī | berinvestasi
+! 食品 | shípǐn | makanan
+! 派 | pài | mengutus
+! 总裁 | zǒngcái | presiden direktur
+! 客气 | kèqi | sopan
+! 直接 | zhíjiē | lugas, langsung
+! 规模 | guīmó | skala
+! 建 | jiàn | membangun
+! 想象 | xiǎngxiàng | membayangkan
+
+那天晚上，大文失眠了。 | Malam itu Da Wen tidak bisa tidur.
+他跟安妮一起算账：如果卖了公司，他们马上就有一大笔钱，以后不用再担心房贷，山山上什么学校都没有问题。 | Dia menghitung bersama Ani: kalau perusahaan dijual, mereka langsung punya sejumlah besar uang, ke depannya tidak perlu lagi khawatir cicilan rumah, dan Shanshan bisa sekolah di mana pun tanpa masalah.
+可是，集团会不会继续跟村子签五年的合同？会不会为了降低成本，去买更便宜的豆子？ | Tapi, apakah grup itu akan tetap menandatangani kontrak lima tahun dengan desa? Apakah demi menekan biaya, mereka akan membeli biji yang lebih murah?
+他问过王副总裁，对方只说：“这些具体的事务，以后可以再谈。” | Dia sudah bertanya kepada Wakil Presdir Wang, tapi pihak itu hanya berkata, "Urusan-urusan spesifik ini bisa dibicarakan lagi nanti."
+安妮说：“你还{hái}记得你当初为什么从公司出来吗？” | Ani berkata, "Kamu masih ingat dulu kenapa kamu keluar dari perusahaan?"
+大文说：“因为我想做一件对很多人有用的事。” | Da Wen berkata, "Karena aku ingin melakukan sesuatu yang berguna bagi banyak orang."
+“那这件事，现在做完了吗？” | "Lalu apakah hal itu sekarang sudah selesai?"
+大文没有回答，可是心里已经有了答案。 | Da Wen tidak menjawab, tapi dalam hatinya sudah ada jawaban.
+! 失眠 | shīmián | tidak bisa tidur
+! 笔 | bǐ | kata satuan untuk jumlah uang
+! 算账 | suànzhàng | menghitung
+! 房贷 | fángdài | cicilan rumah
+! 签 | qiān | menandatangani
+! 合同 | hétong | kontrak
+! 降低 | jiàngdī | menekan, menurunkan
+! 成本 | chéngběn | biaya
+! 豆子 | dòuzi | biji
+! 具体 | jùtǐ | spesifik
+
+第二天，他去见阿强，阿强听了，只问了一个问题：“这几年，跟你一起起步的咖啡公司，还{hái}剩几家？” | Keesokan harinya dia menemui A Qiang; A Qiang mendengarkan dan hanya bertanya satu hal, "Beberapa tahun ini, perusahaan kopi yang memulai bersamamu masih tersisa berapa?"
+大文想了想：“五家里倒闭了三家，还{hái}有一家被集团买了。” | Da Wen berpikir sejenak, "Dari lima, tiga bangkrut, dan satu lagi dibeli grup."
+“被买的那家现在怎么样？” | "Yang dibeli itu sekarang bagaimana?"
+“老板被调动到别的部门去了，咖啡换了产地，现在……味道跟别的牌子差不多。” | "Pemiliknya dipindahkan ke departemen lain, kopinya ganti daerah asal, sekarang... rasanya hampir sama dengan merek lain."
+阿强没有再_说话，给大文倒了一杯咖啡。 | A Qiang tidak berkata apa-apa lagi, dan menuangkan secangkir kopi untuk Da Wen.
+! 起步 | qǐbù | memulai
+! 部门 | bùmén | departemen
+! 产地 | chǎndì | daerah asal
+! 牌子 | páizi | merek
+! 倒 | dào | menuang
+! 杯 | bēi | cangkir
+
+一个星期以后，大文给王副总裁写了一封信，很客气地{de}拒绝了。 | Seminggu kemudian, Da Wen menulis surat kepada Wakil Presdir Wang dan menolaknya dengan sangat sopan.
+信的最后，他写道：“谢谢您看得起我们。我们想先慢慢地{de}走，走得稳一点儿。 | Di akhir surat, dia menulis, "Terima kasih Bapak telah menghargai kami. Kami ingin berjalan pelan-pelan dulu, berjalan lebih mantap.
+如果有一天我们需要帮助，我一定第一个想到您。” | Kalau suatu hari kami membutuhkan bantuan, saya pasti akan pertama-tama mengingat Bapak."
+没有想到，王副总裁很快就回信了：“我理解。说实话，我年轻的时候，也想做一家这样的公司。祝你们好运。” | Tak disangka, Wakil Presdir Wang segera membalas, "Saya mengerti. Terus terang, waktu muda saya juga ingin membangun perusahaan seperti ini. Semoga kalian beruntung."
+大文把这封信打印出来，贴在了办公室的墙上，旁边是舅舅村子的那张大照片。 | Da Wen mencetak surat itu dan menempelkannya di dinding kantor, di samping foto besar desa Paman.
+! 封 | fēng | kata satuan untuk surat
+! 拒绝 | jùjué | menolak
+! 看得起 | kàndeqǐ | menghargai
+! 稳 | wěn | mantap
+! 说实话 | shuō shíhuà | terus terang
+! 好运 | hǎoyùn | keberuntungan
+! 打印 | dǎyìn | mencetak
+? Mengapa Da Wen mempekerjakan mahasiswa untuk kerja sampingan? | *Untuk menangani pesanan akhir tahun | Untuk belajar bahasa Indonesia | Karena karyawan berhenti | Untuk menyangrai kopi
+? Apa tawaran grup makanan besar kepada Da Wen? | *Membeli seluruh perusahaannya | Bekerja sama di Yunnan | Meminjamkan uang | Membeli kopi dalam jumlah besar
+? Apa keputusan akhir Da Wen? | *Menolak tawaran itu dengan sopan | Menjual perusahaan | Menjual separuh perusahaan | Bergabung dengan A Qiang
