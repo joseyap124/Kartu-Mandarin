@@ -7485,3 +7485,166 @@
 ? Bagaimana Ani membagi kata-kata yang dia kumpulkan? | *Kata sehari-hari dan kata yang hanya diketahui orang tua | Kata benda dan kata kerja | Kata Jawa dan kata Sunda | Kata lama dan kata asing
 ? Siapa akademisi muda yang berdiri saat sesi tanya jawab? | *Cucu nenek dalam rekaman Ani | Mahasiswa Ani di Beijing | Teman Hasan | Dosen dari Eropa
 ? Apa yang dilakukan Shanshan saat menonton siaran langsung? | *Diam-diam menggambar mamanya di panggung | Tertidur di sofa | Menelepon Kakek | Pergi ke ruang konferensi
+
+@ b6-49 | 山里的博物馆 | Museum di Pegunungan
+七月，小雨生了一个儿子，七斤重，哭声特别大。 | Bulan Juli, Xiaoyu melahirkan seorang putra seberat tujuh jin (3,5 kg), dengan tangis yang sangat keras.
+刘军在医院门口等了一夜，孩子一出生，他就给家里的每个人一一打了电话。 | Liu Jun menunggu semalaman di depan rumah sakit; begitu bayinya lahir, dia menelepon setiap anggota keluarga satu per satu.
+山山第一次见到这个弟弟，盯着他看了很久，问：“他为何这么小？我小时候也这么小吗？” | Pertama kali melihat adik ini, Shanshan menatapnya lama sekali dan bertanya, "Mengapa dia sekecil ini? Apa waktu kecil aku juga sekecil ini?"
+安妮找出了四年多以前的一张照片：那是山山的第一个春节，她躺在奶奶怀里，小小的，白白的，犹如一个刚出锅的馒头。 | Ani mencari sebuah foto dari lebih dari empat tahun lalu: Imlek pertama Shanshan, dia berbaring dalam pelukan Nenek, kecil dan putih, bagaikan bakpao yang baru keluar dari panci.
+山山看了以后笑个不停：“原来我以前跟馒头一样！” | Setelah melihatnya, Shanshan tertawa tanpa henti, "Ternyata dulu aku seperti Mantou!"
+! 小雨 | Xiǎoyǔ | Xiaoyu (nama orang)
+! 斤 | jīn | jin (setengah kilogram)
+! 刘军 | Liú Jūn | Liu Jun (nama orang)
+! 医院 | yīyuàn | rumah sakit
+! 出生 | chūshēng | lahir
+! 山山 | Shānshan | Shanshan (nama orang)
+! 弟弟 | dìdi | adik laki-laki
+! 盯 | dīng | menatap
+! 安妮 | Ānnī | Ani (nama orang)
+! 春节 | Chūnjié | Imlek
+! 躺 | tǎng | berbaring
+! 怀 | huái | pelukan
+! 锅 | guō | panci
+! 馒头 | mántou | bakpao; Mantou (nama kucing)
+
+八月，舅舅的村子里有一个咖啡博物馆要开馆了。 | Bulan Agustus, sebuah museum kopi di desa Paman akan dibuka.
+这个博物馆原本只是村里学校旁边的一个小小的展览室，后来因古道的发现，县里决定把它扩大，以便让更多的游客了解这里的历史。 | Museum ini semula hanya sebuah ruang pameran kecil di samping sekolah desa; kemudian karena penemuan jalan kuno, kabupaten memutuskan memperluasnya agar lebih banyak wisatawan memahami sejarah tempat ini.
+博物馆里有茶马古道上找到的石头，有老人们讲的故事，有岩温修过的那台老烘豆机，还{hái}有秦老板二十年前在那块空地上拍的照片。 | Di dalam museum ada batu-batu yang ditemukan di Jalur Kuda Teh, cerita-cerita yang dituturkan para orang tua, mesin sangrai tua yang pernah diperbaiki Yanwen, dan foto yang diambil Pak Qin di lahan kosong itu dua puluh tahun lalu.
+舅舅一再邀请全家人一同去参加开馆的仪式。 | Paman berulang kali mengundang seluruh keluarga untuk bersama-sama menghadiri upacara pembukaan.
+爷爷一向不喜欢坐飞机，原本说自己年纪大了，要么不去，要么只去两天。 | Kakek selama ini tidak suka naik pesawat, dan semula bilang dirinya sudah tua; entah tidak pergi, entah pergi dua hari saja.
+奶奶说：“与其在家里等电话，不如自己去看一看。” | Nenek berkata, "Daripada menunggu telepon di rumah, lebih baik pergi melihatnya sendiri."
+太奶奶年纪太大了，小雨刚生完孩子，也不宜坐飞机，刘军留在北京陪她们，只得在家里看直播。 | Buyut terlalu tua, Xiaoyu baru melahirkan dan tidak sebaiknya naik pesawat, jadi Liu Jun tinggal di Beijing menemani mereka, dan mereka terpaksa menonton siaran langsung di rumah.
+其他的人，爷爷奶奶、姑姑、从雅加达来的外公外婆，连哈山也来了，大家一道坐上了去云南的飞机。 | Yang lain, Kakek dan Nenek, Bibi, Kakek dan Nenek dari Jakarta, bahkan Hasan pun datang; semuanya bersama-sama naik pesawat ke Yunnan.
+! 舅舅 | jiùjiu | paman (saudara laki-laki ibu)
+! 博物馆 | bówùguǎn | museum
+! 开馆 | kāiguǎn | membuka (museum)
+! 展览室 | zhǎnlǎnshì | ruang pameran
+! 古道 | gǔdào | jalan kuno
+! 县 | xiàn | kabupaten
+! 扩大 | kuòdà | memperluas
+! 游客 | yóukè | wisatawan
+! 茶马古道 | Chámǎ Gǔdào | Jalur Kuda Teh
+! 岩温 | Yánwēn | Yanwen (nama orang)
+! 台 | tái | kata satuan untuk mesin
+! 烘豆机 | hōngdòujī | mesin sangrai kopi
+! 秦 | Qín | Qin (nama keluarga)
+! 老板 | lǎobǎn | pemilik toko
+! 邀请 | yāoqǐng | mengundang
+! 仪式 | yíshì | upacara
+! 陪 | péi | menemani
+! 直播 | zhíbō | siaran langsung
+! 太奶奶 | tàinǎinai | buyut (nenek dari ayah)
+! 姑姑 | gūgu | bibi (saudara perempuan ayah)
+! 雅加达 | Yǎjiādá | Jakarta
+! 北京 | Běijīng | Beijing
+! 外公 | wàigōng | kakek (dari pihak ibu)
+! 外婆 | wàipó | nenek (dari pihak ibu)
+! 哈山 | Hāshān | Hasan (nama orang)
+! 云南 | Yúnnán | Yunnan
+
+众所周知，云南是中国最大的咖啡产地，可是二十年前，这里的咖啡业还{hái}没有什么名气，舅舅的村子里则连一棵咖啡树都没有。 | Seperti diketahui semua orang, Yunnan adalah daerah penghasil kopi terbesar di Tiongkok, tetapi dua puluh tahun lalu industri kopi di sini belum terkenal, sedangkan di desa Paman bahkan sebatang pohon kopi pun tidak ada.
+开馆那天，山上的雾很大，来的人却很多，县里的领导、村里的老人、咖啡学校的学员都来了。 | Pada hari pembukaan, kabut di gunung sangat tebal, tetapi yang datang sangat banyak: pejabat kabupaten, para orang tua desa, dan peserta Sekolah Kopi semuanya hadir.
+仪式很简单，县里规定，这种活动一律不超过半个小时，也不许摆宴席。 | Upacaranya sangat sederhana; kabupaten menetapkan acara semacam ini tanpa kecuali tidak boleh lebih dari setengah jam, dan tidak boleh mengadakan jamuan.
+舅舅只讲了几_分钟。 | Paman hanya berbicara beberapa menit.
+他说，村里的咖啡源于二十年前的一次聊天：那天在空地上，秦老板随口说了一句，这里的土也许能种{zhòng}咖啡。 | Katanya, kopi di desa ini berawal dari sebuah obrolan dua puluh tahun lalu: hari itu di lahan kosong, Pak Qin berkata sambil lalu bahwa tanah di sini mungkin bisa ditanami kopi.
+“那时候，谁也不知道这句玩笑会变成今天的样子。村子之所以能有今天，不是因为某一个人，而是因为每个人都没有放弃。” | "Waktu itu, tak seorang pun tahu bahwa candaan itu akan menjadi seperti hari ini. Alasan desa ini bisa seperti sekarang bukan karena satu orang tertentu, melainkan karena setiap orang tidak menyerah."
+秦老板站在下面，眼睛红红的，一句也说不出来。 | Pak Qin berdiri di bawah dengan mata memerah, tak sanggup berkata sepatah pun.
+
+在北京，太奶奶戴着眼镜，坐在电视前面看完了整个仪式。 | Di Beijing, Buyut memakai kacamata dan duduk di depan televisi menonton seluruh upacara sampai selesai.
+刘军抱着刚出生的儿子坐在她旁边，说要让孩子也“参加”一次。 | Liu Jun duduk di sebelahnya sambil menggendong putranya yang baru lahir, katanya supaya anak itu juga ikut "hadir" sekali.
+仪式结束以后，太奶奶给安妮打了一个电话，说她活了九十多年，从来没有想到，自己家的人会在那么远的山里做成这么一件事。 | Setelah upacara selesai, Buyut menelepon Ani; katanya selama sembilan puluh tahun lebih hidupnya, tak pernah terbayang olehnya bahwa anggota keluarganya akan mewujudkan hal seperti ini di pegunungan sejauh itu.
+她还{hái}说，等这个孩子长大了，一定要带他去村里看看博物馆的那面墙，“让他知道，他的家人是怎么一步一步走过来的。” | Dia juga berkata, setelah anak itu besar nanti, dia harus dibawa ke desa untuk melihat dinding museum itu, "supaya dia tahu bagaimana keluarganya melangkah sampai sejauh ini, setapak demi setapak."
+! 戴 | dài | memakai
+! 眼镜 | yǎnjìng | kacamata
+! 抱 | bào | menggendong
+! 产地 | chǎndì | daerah penghasil
+! 名气 | míngqi | ketenaran
+! 棵 | kē | kata satuan untuk pohon
+! 雾 | wù | kabut
+! 领导 | lǐngdǎo | pejabat, pemimpin
+! 学员 | xuéyuán | peserta
+! 规定 | guīdìng | menetapkan
+! 超过 | chāoguò | melebihi
+! 摆 | bǎi | mengadakan (jamuan)
+! 宴席 | yànxí | jamuan
+! 聊天 | liáotiān | mengobrol
+! 空地 | kòngdì | lahan kosong
+! 随口 | suíkǒu | sambil lalu
+! 土 | tǔ | tanah
+! 玩笑 | wánxiào | candaan
+! 某 | mǒu | tertentu
+! 放弃 | fàngqì | menyerah
+
+阿花也来了，她毕业于村里的小学，现在在县里读初中，学习一直很好。 | A Hua juga datang; dia lulusan SD desa, sekarang bersekolah di SMP kabupaten, dan prestasinya selalu baik.
+她说她以后想上大学，学跟咖啡有关的专业，再回到村里来。 | Katanya, kelak dia ingin kuliah, mengambil jurusan yang berkaitan dengan kopi, lalu kembali ke desa.
+杨老师听了很高兴，可是又对她说：“学习未必限于书本，你在咖啡园里学到的东西，跟在教室里学到的一样重要。” | Guru Yang senang mendengarnya, tetapi juga berkata kepadanya, "Belajar belum tentu terbatas pada buku; apa yang kamu pelajari di kebun kopi sama pentingnya dengan yang kamu pelajari di kelas."
+岩温也在旁边，他把这几年烤咖啡的经验写成了一本易于理解的小册子，送给了每一个学员。 | Yanwen juga ada di sebelahnya; dia menuliskan pengalamannya menyangrai kopi selama beberapa tahun ini menjadi buku kecil yang mudah dipahami, dan memberikannya kepada setiap peserta.
+他说，与其让经验留在一个人的脑子里，不如让大家都会。 | Katanya, daripada pengalaman tersimpan di kepala satu orang, lebih baik semua orang menguasainya.
+! 阿花 | Āhuā | A Hua (nama orang)
+! 毕业 | bìyè | lulus
+! 初中 | chūzhōng | SMP
+! 专业 | zhuānyè | jurusan
+! 杨老师 | Yáng lǎoshī | Guru Yang
+! 书本 | shūběn | buku
+! 咖啡园 | kāfēiyuán | kebun kopi
+! 教室 | jiàoshì | kelas
+! 烤 | kǎo | menyangrai
+! 经验 | jīngyàn | pengalaman
+! 理解 | lǐjiě | memahami
+! 小册子 | xiǎocèzi | buku kecil
+! 脑子 | nǎozi | kepala, otak
+
+博物馆的最后一面墙上，挂满了这些年的照片。 | Di dinding terakhir museum, tergantung penuh foto-foto dari tahun-tahun ini.
+有大文第一次来村里时拍的，有咖啡学校第一批学员的，也有山山第一次来村里时坐在咖啡树下面的。 | Ada yang diambil saat Da Wen pertama kali datang ke desa, ada foto angkatan pertama Sekolah Kopi, ada juga foto Shanshan duduk di bawah pohon kopi saat pertama kali datang ke desa.
+山山一口气跑到墙前面，指着照片下面的一个字大声说：“这个字我认识！是我的名字！” | Shanshan berlari sekaligus ke depan dinding, menunjuk sebuah huruf di bawah foto, dan berseru, "Huruf ini aku tahu! Itu namaku!"
+那是“山里的咖啡”的“山”字。 | Itu huruf "Shan" dari "Kopi dari Gunung".
+安妮蹲下来，对她说：“对，是你的名字，也是这些山的名字。” | Ani berjongkok dan berkata kepadanya, "Benar, itu namamu, juga nama gunung-gunung ini."
+! 批 | pī | angkatan
+! 大文 | Dàwén | Da Wen (nama orang)
+! 指 | zhǐ | menunjuk
+! 认识 | rènshi | tahu, mengenal
+! 蹲 | dūn | berjongkok
+
+晚上，大家坐在舅舅家的院子里，大人们喝咖啡聊天，孩子们则在院子里捉萤火虫。 | Malamnya, semua duduk di halaman rumah Paman; orang dewasa minum kopi sambil mengobrol, sedangkan anak-anak menangkap kunang-kunang di halaman.
+山上的夜很冷，奶奶让每个人都多穿一件衣服，以免感冒。 | Malam di pegunungan sangat dingin; Nenek menyuruh semua orang memakai satu lapis baju lagi agar tidak masuk angin.
+外公喝了一口咖啡，再三地说，这是他这辈子喝过最好的咖啡。 | Kakek dari Jakarta meneguk kopi dan berulang-ulang berkata bahwa ini kopi terbaik yang pernah dia minum seumur hidup.
+哈山笑着说：“您在雅加达也是这么说的。” | Hasan tertawa, "Di Jakarta Bapak juga bilang begitu."
+哈山说，明年雅加达的“两座山”要开第二家店，他想在新店里也做一面这样的照片墙。 | Hasan berkata tahun depan kedai "Dua Gunung" di Jakarta akan membuka toko kedua, dan dia ingin membuat dinding foto seperti ini juga di toko baru.
+外婆说，下次一定要请村里的老人们去雅加达，让他们看看自己种{zhòng}的咖啡到了海那边是什么样子。 | Nenek dari Jakarta berkata lain kali para orang tua desa harus diundang ke Jakarta, supaya mereka bisa melihat seperti apa kopi yang mereka tanam setelah sampai di seberang lautan.
+舅舅的儿子乐乐刚参加完省里的比赛回来，晒得黑黑的，一直给山山讲跳水的事。 | Lele, putra Paman, baru pulang dari lomba tingkat provinsi, kulitnya gosong, dan terus bercerita kepada Shanshan tentang loncat indah.
+山山听完说，她长大以后要么当跳水运动员，要么开一家咖啡馆，大家都笑了。 | Setelah mendengarnya Shanshan berkata, kalau sudah besar nanti dia mau jadi atlet loncat indah atau membuka kedai kopi, dan semua orang tertawa.
+! 两座山 | Liǎng Zuò Shān | Dua Gunung (nama kedai)
+! 墙 | qiáng | dinding
+! 海 | hǎi | laut
+! 乐乐 | Lèle | Lele (nama orang)
+! 省 | shěng | provinsi
+! 晒 | shài | terbakar matahari
+! 跳水 | tiàoshuǐ | loncat indah
+! 运动员 | yùndòngyuán | atlet
+! 咖啡馆 | kāfēiguǎn | kedai kopi
+爷爷总算亲眼看到了儿子这些年做的事，他拍着大文的肩膀，什么也没有说，可是那一下，已经足以说明一切。 | Kakek akhirnya menyaksikan dengan mata kepala sendiri apa yang dikerjakan putranya selama tahun-tahun ini; dia menepuk bahu Da Wen tanpa berkata apa-apa, tetapi tepukan itu sudah cukup untuk menjelaskan segalanya.
+大文这几年只顾着忙公司，陪家人的时间很少，为此，他决定今年秋天休息一个月，哪儿也不去，就在家陪山山。 | Beberapa tahun ini Da Wen hanya memikirkan kesibukan perusahaan dan jarang menemani keluarga; untuk itu, dia memutuskan musim gugur ini beristirahat sebulan, tidak pergi ke mana-mana, hanya menemani Shanshan di rumah.
+! 院子 | yuànzi | halaman
+! 捉 | zhuō | menangkap
+! 萤火虫 | yínghuǒchóng | kunang-kunang
+! 感冒 | gǎnmào | masuk angin
+! 口 | kǒu | kata satuan untuk tegukan
+! 辈子 | bèizi | seumur hidup
+! 亲眼 | qīnyǎn | dengan mata kepala sendiri
+! 拍 | pāi | menepuk
+! 肩膀 | jiānbǎng | bahu
+! 休息 | xiūxi | beristirahat
+
+安妮抬头看着天上的星星，想起了这几年。 | Ani menengadah memandang bintang-bintang di langit dan teringat tahun-tahun ini.
+几年前，山山还{hái}未学会走路，公司才{cái}刚刚开始，村里的咖啡树也还{hái}未长大。 | Beberapa tahun lalu, Shanshan belum bisa berjalan, perusahaan baru saja dimulai, dan pohon-pohon kopi di desa pun belum besar.
+这些年，累也好，难也好，一家人一直在一起。 | Selama tahun-tahun ini, entah lelah entah sulit, keluarga ini selalu bersama.
+至于以后会怎么样，谁也不知道。 | Adapun bagaimana masa depan nanti, tak seorang pun tahu.
+可是她相信，山依旧是那座山，咖啡依旧会一年一年地开花、结果，而山山，也会一年一年地长大。 | Tetapi dia percaya, gunung tetaplah gunung yang sama, kopi tetap akan berbunga dan berbuah tahun demi tahun, dan Shanshan pun akan tumbuh besar tahun demi tahun.
+! 抬头 | táitóu | menengadah
+! 星星 | xīngxing | bintang
+! 结果 | jiéguǒ | berbuah
+! 相信 | xiāngxìn | percaya
+
+? Apa yang ada di dalam museum kopi desa? | *Batu dari Jalur Kuda Teh, mesin sangrai tua, dan foto-foto lama | Lukisan klasik Tiongkok | Mesin sangrai impor baru | Pakaian batik Indonesia
+? Menurut Paman, dari mana kopi di desa itu berawal? | *Dari obrolan dengan Pak Qin dua puluh tahun lalu | Dari bantuan pemerintah | Dari buku yang dia baca | Dari Hasan di Jakarta
+? Apa yang diputuskan Da Wen di akhir cerita? | *Beristirahat sebulan untuk menemani Shanshan | Membuka toko di Jakarta | Pindah ke Yunnan | Menjual perusahaannya
