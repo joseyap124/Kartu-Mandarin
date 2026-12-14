@@ -2095,3 +2095,299 @@
 ? Bagaimana Ani menjual kopi kali ini? | *Melalui siaran langsung bersama pamannya | Di pasar malam | Lewat robot kopi | Di toko dekat kampus
 ? Apa yang Ani ajarkan kepada Kakek agar tidak perlu mengetik? | *Menggunakan masukan suara | Menulis kaligrafi | Memakai tetikus | Mengirim surat
 ? Mengapa data tesis Ani tidak hilang? | *Data diunggah otomatis ke internet setiap malam | Dia mencetaknya | Kakek menyimpannya | Laboratorium punya salinannya
+
+@ b5-28 | 社区志愿者 | Relawan lingkungan
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 刘 | Liú | Liu (nama keluarga)
+! 舅舅 | jiùjiu | paman (saudara laki-laki ibu)
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 北京 | Běijīng | Beijing
+新年以后，安妮的居留证快到期了。 | Setelah tahun baru, izin tinggal Ani hampir habis masa berlakunya.
+她先去了附近的派出所，带着护照、学校的证明和房子的合同。 | Dia lebih dulu pergi ke kantor polisi terdekat, membawa paspor, surat keterangan kampus, dan kontrak rumah.
+警察看了她的材料，说：“你结婚以后，身份变了，要按新的规定重{chóng}新办。” | Polisi memeriksa berkasnya dan berkata, "Setelah menikah, statusmu berubah; harus diurus ulang menurut ketentuan baru."
+安妮跑了三次，交了很多材料，等了两个星期，申请终于被批准了。 | Ani bolak-balik tiga kali, menyerahkan banyak berkas, menunggu dua minggu; permohonannya akhirnya disetujui.
+拿到新的证件的时候，她觉得自己在中国的生活更合法、更安心了。 | Saat menerima dokumen barunya, dia merasa kehidupannya di Tiongkok lebih sah dan lebih tenang.
+! 居留证 | jūliúzhèng | izin tinggal
+! 到期 | dàoqī | habis masa berlaku
+! 护照 | hùzhào | paspor
+! 证明 | zhèngmíng | surat keterangan
+! 合同 | hétong | kontrak
+! 警察 | jǐngchá | polisi
+! 材料 | cáiliào | berkas, dokumen
+! 规定 | guīdìng | ketentuan
+! 申请 | shēnqǐng | permohonan
+! 证件 | zhèngjiàn | dokumen identitas
+
+可是，几天以后，她就遇到了麻烦。 | Namun, beberapa hari kemudian dia mendapat masalah.
+那天她骑电动自行车去送咖啡，因为着{zháo}急，在人行道上骑了一段。 | Hari itu dia mengendarai sepeda listrik untuk mengantar kopi; karena terburu-buru, dia mengendarainya sebentar di trotoar.
+一个交通警察拦住了她：“你违反了交通规则，要罚款五十块。” | Seorang polisi lalu lintas menghentikannya, "Kamu melanggar peraturan lalu lintas, harus didenda lima puluh yuan."
+安妮说：“对不起，我不知道这是违法的。” | Ani berkata, "Maaf, saya tidak tahu ini melanggar hukum."
+警察说：“不管是中国人还是外国人，大家都要遵守同样的规则，这样才{cái}公平。” | Polisi berkata, "Entah orang Tiongkok atau orang asing, semua harus mematuhi peraturan yang sama; dengan begitu barulah adil."
+安妮交了罚款，心里很不好意思。 | Ani membayar dendanya; dalam hati dia merasa sangat malu.
+! 骑 | qí | mengendarai (sepeda)
+! 自行车 | zìxíngchē | sepeda
+! 人行道 | rénxíngdào | trotoar
+! 交通 | jiāotōng | lalu lintas
+! 拦 | lán | menghadang, menghentikan
+! 外国人 | wàiguórén | orang asing
+
+更大的麻烦在后面。 | Masalah yang lebih besar ada di belakang.
+一个星期以后，她在地铁上发现自己的钱包不见了，里面有银行卡和新的证件。 | Seminggu kemudian, di kereta bawah tanah dia mendapati dompetnya hilang; di dalamnya ada kartu bank dan dokumen barunya.
+她马上下车报警。 | Dia segera turun dan melapor ke polisi.
+警察让她说清楚时间和地点，然后去看了地铁里的录像。 | Polisi memintanya menjelaskan waktu dan tempat dengan jelas, lalu memeriksa rekaman video di kereta bawah tanah.
+录像里，一个男人从她的包里拿走了钱包，这就是最好的证据。 | Di rekaman itu, seorang laki-laki mengambil dompet dari tasnya; inilah bukti terbaik.
+三天以后，警察找到了那个人，钱包也还{huán}给了她。 | Tiga hari kemudian, polisi menemukan orang itu, dan dompetnya pun dikembalikan kepadanya.
+警察说，这个人以前也偷过{guo}东西，这次可能要上法院了。 | Polisi bilang orang ini dulu juga pernah mencuri; kali ini mungkin harus ke pengadilan.
+! 地铁 | dìtiě | kereta bawah tanah
+! 钱包 | qiánbāo | dompet
+! 地点 | dìdiǎn | tempat, lokasi
+! 录像 | lùxiàng | rekaman video
+! 偷 | tōu | mencuri
+
+这件事以后，安妮对她住的社区有了新的认识。 | Setelah kejadian ini, Ani punya pemahaman baru tentang lingkungan tempat tinggalnya.
+社区里有很多志愿者，大部分是退休的老人。 | Di lingkungan itu ada banyak relawan, sebagian besar orang tua yang sudah pensiun.
+他们帮居民收快递，照顾一个人住的老人，还{hái}教小孩子写_作业。 | Mereka membantu warga menerima paket, merawat orang tua yang tinggal sendiri, dan mengajari anak-anak mengerjakan PR.
+社区的王阿姨问安妮：“我们这里住着三十多个外国人，可是他们很多不会说汉语。你愿意当{dāng}志愿者，帮帮他们吗？” | Bibi Wang dari pengurus lingkungan bertanya kepada Ani, "Di sini tinggal lebih dari tiga puluh orang asing, tapi banyak yang tidak bisa berbahasa Mandarin. Maukah kamu menjadi relawan untuk membantu mereka?"
+安妮马上答应了。 | Ani langsung menyanggupi.
+她帮一个韩国家庭办手续，帮一个美国老师看医生，还{hái}用英语翻译了社区的通知。 | Dia membantu sebuah keluarga Korea mengurus prosedur, menemani seorang guru Amerika ke dokter, dan menerjemahkan pengumuman lingkungan ke bahasa Inggris.
+! 退休 | tuìxiū | pensiun
+! 快递 | kuàidì | paket kiriman
+! 作业 | zuòyè | pekerjaan rumah (PR)
+! 王 | Wáng | Wang (nama keluarga)
+! 韩国 | Hánguó | Korea Selatan
+! 手续 | shǒuxù | prosedur
+! 通知 | tōngzhī | pengumuman
+! 翻译 | fānyì | menerjemahkan
+! 英语 | Yīngyǔ | bahasa Inggris
+
+元宵节的时候，社区举行了一个活动，给外国居民介绍中国的传统风俗。 | Saat Festival Lampion, lingkungan itu mengadakan acara untuk memperkenalkan adat tradisional Tiongkok kepada warga asing.
+王阿姨讲了一个在民间流传了很久的故事，大家一起包元宵、猜灯谜。 | Bibi Wang menceritakan sebuah kisah rakyat yang sudah lama beredar, lalu semua orang bersama-sama membuat yuanxiao dan menebak teka-teki lampion.
+活动最后，安妮站起来说：“我的舅舅住在云南的山上，去年那里发生了一次很大的事故，很多人的咖啡树都没有了。” | Di akhir acara, Ani berdiri dan berkata, "Pamanku tinggal di gunung di Yunnan; tahun lalu di sana terjadi musibah besar, pohon kopi banyak orang habis semua."
+没有想到，很多市民听了以后都愿意捐钱，有的老百姓自己生活也不容易，也捐了一百块。 | Tak disangka, banyak warga kota yang mendengarnya mau menyumbang uang; ada rakyat biasa yang hidupnya sendiri pun tidak mudah, ikut menyumbang seratus yuan.
+一共捐了八千多块，安妮代表舅舅的村子感谢了大家。 | Totalnya terkumpul lebih dari delapan ribu yuan; Ani mewakili desa pamannya berterima kasih kepada semua orang.
+! 元宵节 | Yuánxiāojié | Festival Lampion
+! 民间 | mínjiān | rakyat, kalangan rakyat
+! 元宵 | yuánxiāo | bola ketan isi (khas Festival Lampion)
+! 猜 | cāi | menebak
+! 灯谜 | dēngmí | teka-teki lampion
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 村子 | cūnzi | desa
+
+那个月，学校里还{hái}有一件让留学生很关心的事件：印度尼西亚的总统来中国访问，跟中国的国家主席见了面。 | Bulan itu, di kampus juga ada peristiwa yang sangat diperhatikan mahasiswa asing: Presiden Indonesia berkunjung ke Tiongkok dan bertemu Presiden Tiongkok.
+两国联合发表了一个声明，要在教育、农业等方面多合作。 | Kedua negara bersama-sama mengeluarkan pernyataan untuk lebih banyak bekerja sama di bidang pendidikan, pertanian, dan lainnya.
+上课的时候，刘教授请安妮介绍一下印度尼西亚。 | Di kelas, Profesor Liu meminta Ani memperkenalkan Indonesia.
+安妮说，印度尼西亚人口很多，有很多不同的民族，可是大家说同一种语言，有一个统一的国家。 | Ani berkata, Indonesia berpenduduk sangat banyak, ada banyak suku yang berbeda, tetapi semua berbicara bahasa yang sama dan ada dalam satu negara yang bersatu.
+刘教授说，中国也有五十六个民族，大家合在一起，叫中华民族。 | Profesor Liu berkata, Tiongkok juga punya lima puluh enam suku bangsa; semuanya bersatu disebut bangsa Tionghoa.
+他又讲了中国四十多年来的改革，讲了政府的一些制度怎么_变化，人民的生活怎么_变好。 | Dia lalu menjelaskan reformasi Tiongkok selama lebih dari empat puluh tahun, bagaimana beberapa sistem pemerintah berubah dan bagaimana kehidupan rakyat membaik.
+他说：“我不想给大家讲政治，我只{zhǐ}想讲普通人的奋斗。” | Dia berkata, "Saya tidak ingin berbicara politik kepada kalian; saya hanya ingin bercerita tentang perjuangan orang biasa."
+! 访问 | fǎngwèn | berkunjung
+! 国家 | guójiā | negara
+! 声明 | shēngmíng | pernyataan
+! 教育 | jiàoyù | pendidikan
+! 农业 | nóngyè | pertanian
+! 方面 | fāngmiàn | bidang, aspek
+! 民族 | mínzú | suku bangsa
+! 变化 | biànhuà | berubah
+! 普通 | pǔtōng | biasa
+
+课后，大家讨论好的社会应该是什么样子。 | Setelah kelas, semua berdiskusi seperti apa seharusnya masyarakat yang baik.
+有人说要有自由，有人说每个人都要有自己的权利，也要尽自己的义务。 | Ada yang bilang harus ada kebebasan; ada yang bilang setiap orang harus punya haknya sendiri dan juga menjalankan kewajibannya.
+一个德国同学说：“女人的地位也很重要，大众都应该尊重她们。” | Seorang teman dari Jerman berkata, "Kedudukan perempuan juga sangat penting; masyarakat luas harus menghormati mereka."
+安妮想起那个罚她五十块的警察，说：“我觉得，好的社会就是规则对每个人都一样。” | Ani teringat polisi yang mendendanya lima puluh yuan, lalu berkata, "Menurutku, masyarakat yang baik adalah masyarakat yang aturannya sama untuk setiap orang."
+晚上，她收到妈妈寄来的一个包裹，里面是印度尼西亚的点心。 | Malamnya, dia menerima paket kiriman ibunya, isinya kue-kue Indonesia.
+包裹在海关放了一个星期，可是点心还{hái}很好吃。 | Paket itu tertahan di bea cukai selama seminggu, tapi kuenya masih enak.
+! 社会 | shèhuì | masyarakat
+! 尽 | jìn | menunaikan
+! 德国 | Déguó | Jerman
+! 尊重 | zūnzhòng | menghormati
+! 包裹 | bāoguǒ | paket
+! 点心 | diǎnxin | kue, kudapan
+? Apa yang Ani lakukan setelah dompetnya hilang? | *Turun dari kereta dan melapor ke polisi | Pulang ke rumah | Menelepon Da Wen | Membeli dompet baru
+? Mengapa Ani didenda? | *Mengendarai sepeda listrik di trotoar | Menyeberang sembarangan | Parkir sembarangan | Tidak membawa paspor
+? Menurut Ani, masyarakat yang baik adalah... | *Masyarakat yang aturannya sama untuk setiap orang | Masyarakat yang kaya | Masyarakat tanpa polisi | Masyarakat yang punya banyak relawan
+
+@ b5-29 | 开题报告 | Seminar proposal
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 刘 | Liú | Liu (nama keluarga)
+! 赵 | Zhào | Zhao (nama keluarga)
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+三月，研究生要做开题报告，向老师们说明自己的论文打算怎么写。 | Bulan Maret, mahasiswa pascasarjana harus menyampaikan seminar proposal, menjelaskan kepada para dosen bagaimana tesis mereka akan ditulis.
+安妮的题目是：印度尼西亚学生学习汉语声调的问题。 | Judul Ani adalah: masalah mahasiswa Indonesia dalam mempelajari nada bahasa Mandarin.
+她准备了一个月，参考了三十多本书和文章。 | Dia bersiap selama sebulan dan merujuk lebih dari tiga puluh buku dan artikel.
+! 研究生 | yánjiūshēng | mahasiswa pascasarjana
+! 开题 | kāití | mengajukan proposal penelitian
+! 报告 | bàogào | laporan, presentasi
+! 说明 | shuōmíng | menjelaskan
+! 论文 | lùnwén | tesis
+! 题目 | tímù | judul
+! 声调 | shēngdiào | nada (bahasa Mandarin)
+! 文章 | wénzhāng | artikel
+
+开题以前，同学们都在打听：今年谁{shéi}来听报告？ | Sebelum seminar, teman-teman sekelas sibuk mencari tahu: tahun ini siapa yang akan mendengarkan presentasi?
+后来学校公布了名单，除了刘教授，还{hái}有赵教授。 | Kemudian kampus mengumumkan daftar namanya; selain Profesor Liu, ada juga Profesor Zhao.
+同学们一听都紧张了。 | Begitu mendengarnya, teman-teman sekelas langsung tegang.
+学校里有一个传说：赵教授一年只{zhǐ}笑一次，被学生称为“不笑的老师”。 | Di kampus ada cerita yang beredar: Profesor Zhao hanya tersenyum sekali setahun, dan mahasiswa menyebutnya "dosen yang tidak tersenyum".
+听说有一个学生的方案被他从头到尾否定了，只{zhǐ}好重{chóng}新写。 | Konon ada mahasiswa yang rancangannya ditolak olehnya dari awal sampai akhir, sehingga terpaksa menulis ulang.
+! 名单 | míngdān | daftar nama
+! 从头到尾 | cóng tóu dào wěi | dari awal sampai akhir
+
+那天轮到安妮发言。 | Hari itu tiba giliran Ani berbicara.
+她先概括了自己的研究：第一，观察两个班的学生上课；第二，把他们的录音拿来对比；第三，分析他们说错的声调有什么特点。 | Dia lebih dulu merangkum penelitiannya: pertama, mengamati mahasiswa dari dua kelas saat belajar; kedua, membandingkan rekaman suara mereka; ketiga, menganalisis ciri-ciri nada yang mereka ucapkan dengan salah.
+她又解释了几个重要的概念，还{hái}用了一个比喻：“学声调就像学唱歌，光看歌词是不够的，一定要听，一定要唱。” | Dia lalu menjelaskan beberapa konsep penting, bahkan memakai sebuah perumpamaan, "Belajar nada itu seperti belajar menyanyi; hanya melihat lirik tidak cukup, harus mendengar, harus bernyanyi."
+! 轮到 | lúndào | tiba giliran
+! 研究 | yánjiū | penelitian
+! 录音 | lùyīn | rekaman suara
+! 特点 | tèdiǎn | ciri khas
+! 解释 | jiěshì | menjelaskan
+
+她还{hái}没有说完，赵教授就打断了她。 | Dia belum selesai berbicara, Profesor Zhao sudah memotongnya.
+“你只{zhǐ}观察两个班，人太少了，你的结论能说明什么？” | "Kamu hanya mengamati dua kelas, orangnya terlalu sedikit; kesimpulanmu bisa menunjukkan apa?"
+安妮的脸一下子红了。 | Wajah Ani langsung memerah.
+她承认，这是她的方案里最大的问题。 | Dia mengakui bahwa itulah masalah terbesar dalam rancangannya.
+她说：“我也想过{guo}多找几个班，可是时间不够。” | Dia berkata, "Saya juga pernah berpikir untuk mencari lebih banyak kelas, tapi waktunya tidak cukup."
+赵教授说：“时间不够不是理由。研究做得不好，后果比晚一点儿毕业严重得多。” | Profesor Zhao berkata, "Waktu tidak cukup bukan alasan. Kalau penelitiannya tidak baik, akibatnya jauh lebih serius daripada lulus sedikit terlambat."
+! 结论 | jiélùn | kesimpulan
+! 脸 | liǎn | wajah
+! 毕业 | bìyè | lulus
+! 严重 | yánzhòng | serius, parah
+
+可是接下来，赵教授的话让大家都没有想到。 | Namun selanjutnya, kata-kata Profesor Zhao membuat semua orang tak menyangka.
+他说：“不过，你的题目很有意思，你的比喻我也喜欢。 | Dia berkata, "Namun, judulmu sangat menarik, dan aku juga suka perumpamaanmu.
+很多人把声调当作一个小问题，其实，声调错了，意思就错了，沟通就会出问题。 | Banyak orang menganggap nada sebagai masalah kecil; sebenarnya, kalau nadanya salah, artinya salah, dan komunikasi akan bermasalah.
+这个研究有必要做下去。” | Penelitian ini perlu dilanjutkan."
+他还{hái}笑了一下。 | Dia bahkan tersenyum sejenak.
+后来同学们都说，安妮让赵教授今年的那一次笑提前用完了。 | Kemudian teman-teman sekelas bilang, Ani membuat senyum Profesor Zhao yang sekali setahun itu terpakai lebih awal.
+! 其实 | qíshí | sebenarnya
+! 意思 | yìsi | arti
+! 提前 | tíqián | lebih awal
+
+刘教授最后也发言了。 | Profesor Liu akhirnya juga menyampaikan pendapat.
+他先称赞了安妮的准备，然后说：“赵老师的观点很对，我同意。 | Dia lebih dulu memuji persiapan Ani, lalu berkata, "Pendapat Pak Zhao sangat tepat, saya setuju.
+做研究，第一要有好的问题，第二要有把握，结论一定要有数据来表明。” | Dalam penelitian, pertama harus ada pertanyaan yang baik, kedua harus ada keyakinan yang kuat; kesimpulan harus dibuktikan dengan data."
+他建议安妮跟别的学校的老师合作，多找几百个学生做调查。 | Dia menyarankan Ani bekerja sama dengan dosen dari kampus lain untuk mencari beberapa ratus mahasiswa lagi untuk survei.
+那天一共有八个同学做报告，有三个同学的方案没有通过，要下个月再来一次。 | Hari itu ada delapan mahasiswa yang presentasi; rancangan tiga di antaranya tidak lolos dan harus mengulang bulan depan.
+安妮的方案通过了，可是赵教授要求她两个星期以内交一个新的计划。 | Rancangan Ani lolos, tapi Profesor Zhao memintanya menyerahkan rencana baru dalam dua minggu.
+走出会议室的时候，一个同学拍拍她的肩膀说：“你真厉害，敢在赵教授面前说‘时间不够’！” | Saat keluar dari ruang rapat, seorang teman menepuk bahunya dan berkata, "Kamu hebat sekali, berani bilang 'waktunya tidak cukup' di depan Profesor Zhao!"
+! 通过 | tōngguò | lolos
+! 会议室 | huìyìshì | ruang rapat
+! 拍 | pāi | menepuk
+! 肩膀 | jiānbǎng | bahu
+! 数据 | shùjù | data
+! 调查 | diàochá | survei
+
+报告结束以后，安妮回到家，对大文抱怨了半天。 | Setelah presentasi selesai, Ani pulang dan mengeluh lama kepada Da Wen.
+“我准备了一个月，他三分钟就把我的方案否定了一半！” | "Aku bersiap sebulan, dia dalam tiga menit sudah menolak separuh rancanganku!"
+大文听完说：“他没有否认你的题目，只{zhǐ}是要你做得更好。 | Setelah mendengarkan, Da Wen berkata, "Dia tidak menyangkal judulmu, dia hanya ingin kamu mengerjakannya lebih baik.
+你想想，如果他什么都不说，那才{cái}是不关心你。” | Coba pikir, kalau dia tidak berkata apa-apa, justru itu tandanya tidak peduli padamu."
+安妮想了想，觉得他说得有道理。 | Ani berpikir sejenak dan merasa kata-katanya masuk akal.
+她以前有一个观念：老师说你不好，就是不喜欢你。 | Dulu dia punya anggapan: kalau dosen bilang kamu kurang baik, artinya dia tidak menyukaimu.
+现在她明白了，好的老师会用不同的方法对待不同的学生，严格也是一种关心。 | Sekarang dia mengerti bahwa dosen yang baik memperlakukan mahasiswa yang berbeda dengan cara yang berbeda; tegas juga salah satu bentuk kepedulian.
+! 严格 | yángé | tegas, ketat
+! 方法 | fāngfǎ | cara
+
+第二天，安妮给赵教授写了一封电子邮件，表达了她的感谢，还{hái}问了几个问题。 | Keesokan harinya, Ani menulis surel kepada Profesor Zhao untuk menyampaikan terima kasihnya, juga menanyakan beberapa hal.
+没有想到，赵教授很快就回了信，写了很长很长的一封，还{hái}给她介绍了两个别的学校的老师。 | Tak disangka, Profesor Zhao cepat membalas, menulis surat yang sangat panjang, bahkan memperkenalkannya kepada dua dosen dari kampus lain.
+信的最后，他写道：“老师的工作，就是把知识传递下去。我不是要难为你，我是把你当成真正的研究者。” | Di akhir surat, dia menulis, "Tugas dosen adalah meneruskan pengetahuan. Aku tidak bermaksud menyulitkanmu; aku menganggapmu peneliti sejati."
+安妮把这封信打印出来，贴在了书桌_前面。 | Ani mencetak surat itu dan menempelkannya di depan meja belajarnya.
+! 电子邮件 | diànzǐ yóujiàn | surel
+! 知识 | zhīshi | pengetahuan
+! 难为 | nánwei | menyulitkan
+! 研究者 | yánjiūzhě | peneliti
+! 打印 | dǎyìn | mencetak
+! 贴 | tiē | menempel
+! 书桌 | shūzhuō | meja belajar
+? Mengapa mahasiswa takut kepada Profesor Zhao? | *Ada cerita bahwa dia sangat tegas dan jarang tersenyum | Dia sering marah di kelas | Dia memberi nilai rendah | Dia tidak bisa bahasa Indonesia
+? Apa masalah terbesar dalam rancangan penelitian Ani? | *Jumlah mahasiswa yang diamati terlalu sedikit | Judulnya tidak menarik | Dia tidak punya rekaman | Dia tidak membaca buku
+? Apa yang Ani lakukan keesokan harinya? | *Menulis surel kepada Profesor Zhao | Mengganti judul tesis | Pindah dosen pembimbing | Berhenti kuliah
+
+@ b5-30 | 一个奇怪的电话 | Telepon yang aneh
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 姥爷 | lǎoye | kakek (dari pihak ibu)
+! 姥姥 | lǎolao | nenek (dari pihak ibu)
+! 赵 | Zhào | Zhao (nama keluarga)
+! 刘 | Liú | Liu (nama keluarga)
+! 王总 | Wáng zǒng | Direktur Wang
+! 天津 | Tiānjīn | Tianjin (kota)
+开题以后，安妮下决心把研究做好。 | Setelah seminar proposal, Ani bertekad menyelesaikan penelitiannya dengan baik.
+她按赵教授介绍的，去了天津的两所大学，在那里请求老师们让她听课、录音。 | Sesuai yang diperkenalkan Profesor Zhao, dia pergi ke dua universitas di Tianjin dan meminta para dosen di sana mengizinkannya mengikuti kelas dan merekam.
+三个星期，她一共收集了两百多个学生的录音。 | Selama tiga minggu, dia mengumpulkan rekaman lebih dari dua ratus mahasiswa.
+可是，分析数据的时候，她发现了一个矛盾：有的学生学了三年，声调反而比学了一年的学生还{hái}差。 | Namun, saat menganalisis data, dia menemukan sebuah kontradiksi: ada mahasiswa yang sudah belajar tiga tahun, nadanya justru lebih buruk daripada yang baru belajar setahun.
+她想了很久，也没法儿解释。 | Dia memikirkannya lama, tetap tidak bisa menjelaskannya.
+! 研究 | yánjiū | penelitian
+! 所 | suǒ | kata satuan untuk sekolah
+! 录音 | lùyīn | rekaman suara
+! 收集 | shōují | mengumpulkan
+! 数据 | shùjù | data
+! 声调 | shēngdiào | nada (bahasa Mandarin)
+! 反而 | fǎn'ér | justru
+! 解释 | jiěshì | menjelaskan
+
+她去向赵教授请教。 | Dia pergi meminta petunjuk kepada Profesor Zhao.
+赵教授听她描述完，说：“做研究要客观，不能先有结论，再去找理由。 | Setelah mendengarkan uraiannya, Profesor Zhao berkata, "Penelitian harus objektif; tidak boleh punya kesimpulan dulu, baru mencari alasan.
+数据跟你想的不一样，说不定正是最有意思的地方。” | Kalau datanya berbeda dari yang kamu pikirkan, bisa jadi justru di situlah bagian paling menarik."
+他强调，理论很重要，可是逻辑更重要：“你要一步一步地{de}思考，每一步都要确定，然后再走下一步。” | Dia menekankan bahwa teori itu penting, tapi logika lebih penting, "Kamu harus berpikir selangkah demi selangkah; setiap langkah harus dipastikan dulu, baru melangkah berikutnya."
+这次谈话进行了两个小时，安妮记了满满三页笔记。 | Percakapan ini berlangsung dua jam; Ani mencatat penuh tiga halaman.
+! 进行 | jìnxíng | berlangsung
+! 满 | mǎn | penuh
+! 页 | yè | halaman
+! 笔记 | bǐjì | catatan
+
+那天_下午，安妮正在实验室里听录音，姥爷忽然打来电话，声音很急。 | Sore itu, Ani sedang mendengarkan rekaman di laboratorium; Kakek tiba-tiba menelepon dengan suara sangat terburu-buru.
+“安妮，大文是不是出事了？” | "Ani, apakah Da Wen mengalami musibah?"
+原来，半个小时以前，姥姥接到了一个电话。 | Ternyata setengah jam yang lalu, Nenek menerima telepon.
+电话里的人说：“姥姥，我是大文，我开车撞了人，现在在派出所，急需三万块钱，您千万别告诉别人。” | Orang di telepon berkata, "Nenek, ini Da Wen. Aku menabrak orang dengan mobil, sekarang di kantor polisi, butuh tiga puluh ribu yuan segera; Nenek jangan sampai memberi tahu orang lain."
+姥姥说声音不太像，那个人说他感冒了。 | Nenek bilang suaranya kurang mirip; orang itu bilang dia sedang flu.
+姥姥的记忆不太好，也没有认出来，马上就要去银行。 | Ingatan Nenek kurang baik, dia juga tidak mengenali suaranya, dan langsung hendak pergi ke bank.
+幸亏姥爷在家，他觉得不对，说：“说不定是骗子，我们先问问安妮。” | Untung Kakek di rumah; dia merasa ada yang tidak beres dan berkata, "Bisa jadi itu penipu, kita tanya Ani dulu."
+! 实验室 | shíyànshì | laboratorium
+! 忽然 | hūrán | tiba-tiba
+! 出事 | chūshì | mengalami musibah
+! 撞 | zhuàng | menabrak
+! 派出所 | pàichūsuǒ | kantor polisi
+! 千万 | qiānwàn | jangan sampai
+! 幸亏 | xìngkuī | untung, untunglah
+! 骗子 | piànzi | penipu
+
+安妮马上给大文打电话，可是没有人接。 | Ani segera menelepon Da Wen, tapi tidak ada yang mengangkat.
+她心里也有点儿怕，又给大文的同事打电话。 | Dalam hati dia juga agak takut, lalu menelepon rekan kerja Da Wen.
+同事说：“大文正在大会上讲话呢，王总请他给大家讲述新软件的故事。” | Rekan kerjanya berkata, "Da Wen sedang berpidato di rapat besar; Direktur Wang memintanya menceritakan kisah perangkat lunak baru kepada semua orang."
+安妮这才{cái}放心了，她马上打回去，确认大文没事，让姥姥千万不要去银行。 | Barulah Ani lega; dia segera menelepon balik, memastikan Da Wen baik-baik saja, dan meminta Nenek jangan sampai pergi ke bank.
+! 同事 | tóngshì | rekan kerja
+! 软件 | ruǎnjiàn | perangkat lunak
+
+晚上，大文和安妮一起去看姥姥。 | Malamnya, Da Wen dan Ani bersama-sama menjenguk Nenek.
+姥姥还{hái}在难过：“我怎么_连自己孙子的声音都听不出来？” | Nenek masih sedih, "Bagaimana bisa aku tidak mengenali suara cucuku sendiri?"
+大文劝她：“姥姥，这不是您的错。据说这种骗人的手段，已经骗了很多老人，他们专门在大家最着{zháo}急的时候打电话。” | Da Wen menghiburnya, "Nenek, ini bukan salah Nenek. Katanya cara menipu seperti ini sudah menipu banyak orang tua; mereka sengaja menelepon saat orang paling panik."
+大文跟姥姥约好了一个只{zhǐ}有家里人知道的问题：以后谁{shéi}打电话要钱，先问“我们家的猫叫什么名字”。 | Da Wen membuat kesepakatan dengan Nenek tentang satu pertanyaan yang hanya diketahui keluarga: nanti siapa pun yang menelepon minta uang, tanya dulu "siapa nama kucing keluarga kita".
+姥姥笑了：“这个办法好，骗子再聪明，也不知道我们的猫叫‘馒头’。” | Nenek tersenyum, "Cara ini bagus; sepintar apa pun penipunya, dia tidak tahu kucing kita bernama 'Mantou'."
+! 孙子 | sūnzi | cucu laki-laki
+! 专门 | zhuānmén | khusus, sengaja
+! 猫 | māo | kucing
+! 聪明 | cōngming | pintar
+! 馒头 | mántou | bakpao tawar (nama kucing)
+
+这件事也给了安妮一个想法。 | Kejadian ini juga memberi Ani sebuah gagasan.
+姥姥听了几十年大文的声音，可是在着{zháo}急的时候，也会听错。 | Nenek sudah puluhan tahun mendengar suara Da Wen, tapi ketika panik dia pun bisa salah dengar.
+那么，学生的声调问题，说不定也不只{zhǐ}是耳朵的问题，还{hái}跟紧张和思维习惯有关系。 | Kalau begitu, masalah nada para mahasiswa bisa jadi bukan hanya masalah telinga, tapi juga berkaitan dengan rasa gugup dan kebiasaan berpikir.
+她回去重{chóng}新看了数据，发现那些学了三年的学生，大部分是在考试的时候录音的。 | Dia kembali memeriksa datanya dan menemukan bahwa sebagian besar mahasiswa yang sudah belajar tiga tahun direkam saat ujian.
+考试的时候紧张，声调就乱了。 | Saat ujian mereka gugup, nadanya pun kacau.
+为了确认这个想法，她又请那些学生在轻松的时候再录一次，结果他们的声调好多了。 | Untuk memastikan gagasan ini, dia meminta mahasiswa-mahasiswa itu merekam sekali lagi dalam suasana santai; hasilnya nada mereka jauh lebih baik.
+! 轻松 | qīngsōng | santai
+! 耳朵 | ěrduo | telinga
+! 习惯 | xíguàn | kebiasaan
+! 乱 | luàn | kacau
+
+她把这个发现告诉了赵教授。 | Dia memberi tahu Profesor Zhao tentang temuan ini.
+赵教授看了很久，说：“很好，这个想法很有思想。你要用更多的数据说服我。” | Profesor Zhao melihatnya lama, lalu berkata, "Sangat bagus, gagasan ini sangat bernas. Kamu harus meyakinkan saya dengan lebih banyak data."
+安妮知道，赵教授很少这样评价学生。 | Ani tahu Profesor Zhao jarang menilai mahasiswa seperti ini.
+后来刘教授告诉她，赵教授在老师们的会上也评了她的方案，把它视为今年最好的一个。 | Kemudian Profesor Liu memberitahunya bahwa dalam rapat dosen, Profesor Zhao juga menilai rancangannya dan menganggapnya yang terbaik tahun ini.
+安妮不敢把这句看作称赞，她只{zhǐ}觉得自己的责任更大了。 | Ani tidak berani menganggap kalimat itu sebagai pujian; dia hanya merasa tanggung jawabnya makin besar.
+她期待着下一次跟赵教授的谈话，也期待着早一天把论文写完。 | Dia menantikan percakapan berikutnya dengan Profesor Zhao, juga menantikan tesisnya cepat selesai.
+! 论文 | lùnwén | tesis
+! 责任 | zérèn | tanggung jawab
+? Kontradiksi apa yang Ani temukan dalam datanya? | *Ada mahasiswa yang belajar lebih lama justru nadanya lebih buruk | Rekamannya hilang | Semua mahasiswa nadanya sempurna | Data dari Tianjin dan Beijing sama persis
+? Mengapa Kakek curiga pada telepon itu? | *Dia merasa ada yang tidak beres dan menduga itu penipu | Da Wen sedang di sebelahnya | Penelepon berbicara bahasa Inggris | Nomornya dari luar negeri
+? Pertanyaan rahasia apa yang disepakati keluarga? | *Nama kucing keluarga | Tanggal lahir Nenek | Nama sekolah Da Wen | Warna mobil Da Wen
