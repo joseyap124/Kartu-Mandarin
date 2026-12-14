@@ -787,3 +787,152 @@
 ? Mengapa Ani tidak setuju dengan paket menu termahal? | *Ada hidangan babi dan minuman beralkohol | Terlalu sedikit makanannya | Restorannya terlalu jauh | Tamunya vegetarian
 ? Apa yang dibawa Ani untuk karyawan yang suka pedas? | *Sebotol sambal buatannya sendiri | Cabai segar | Kecap asin | Keripik pedas
 ? Apa yang ditemukan Ani di lemari setelah tamu pergi? | *Susu formula yang mungkin rusak dan camilan milik Da Wen | Uang | Surat dari Pak Hasan | Kopi dari Yunnan
+
+@ b6-07 | 老院子里的宝贝 | Harta di halaman tua
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 太奶奶 | tàinǎinai | nenek buyut
+! 北京 | Běijīng | Beijing
+太奶奶搬进养老院以后，她住了六十年的老院子就空了下来。 | Setelah Nenek Buyut pindah ke panti jompo, halaman tua yang dia tinggali selama enam puluh tahun menjadi kosong.
+姑姑和舅舅商量，打算把房子租出去，可是在出租以前，得先把里面的东西清理一下。 | Bibi dan Paman berunding dan berencana menyewakan rumah itu, tapi sebelum disewakan, barang-barang di dalamnya harus dibereskan dulu.
+十月初的一个周末，大伙儿都来帮忙，安妮和大文也带着山山来了。 | Pada suatu akhir pekan di awal Oktober, semua orang datang membantu; Ani dan Da Wen juga datang membawa Shanshan.
+! 出租 | chūzū | menyewakan
+! 盒 | hé | kotak (kata satuan)
+! 街道办事处 | jiēdào bànshìchù | kantor kelurahan
+! 手续 | shǒuxù | prosedur
+! 租房 | zūfáng | sewa rumah
+! 网站 | wǎngzhàn | situs web
+! 清理 | qīnglǐ | membereskan
+
+这是一个典型的北京四合院，院子中间有一棵老枣树，角落里还{hái}有一口井。 | Ini adalah siheyuan khas Beijing; di tengah halaman ada sebatang pohon kurma tua, dan di sudutnya masih ada sebuah sumur.
+大文说，他小时候夏天常常从井里打水，把西瓜泡在里面，下午拿出来，凉得像从冰箱里拿出来的一样。 | Da Wen berkata, waktu kecil di musim panas dia sering menimba air dari sumur dan merendam semangka di dalamnya; sore harinya diangkat, dinginnya seperti baru diambil dari kulkas.
+现在井早就不用了，家家户户都用上了自来水，井口上盖着一块大石头。 | Sekarang sumur itu sudah lama tidak dipakai; setiap rumah tangga sudah memakai air ledeng, dan mulut sumurnya ditutup batu besar.
+两棵树之间拉着一根绳子，以前太奶奶就在这里晾衣服。 | Di antara dua pohon terbentang seutas tali; dulu Nenek Buyut menjemur pakaian di sini.
+安妮站在院子里，好像能看到很多年前的样子：孩子们跑来跑去，大人们坐在树下聊天。 | Ani berdiri di halaman, seolah bisa melihat suasana bertahun-tahun lalu: anak-anak berlarian, orang dewasa duduk mengobrol di bawah pohon.
+! 典型 | diǎnxíng | khas
+! 四合院 | sìhéyuàn | siheyuan (rumah berhalaman tradisional Beijing)
+! 枣树 | zǎoshù | pohon kurma (jujube)
+! 角落 | jiǎoluò | sudut
+! 口 | kǒu | kata satuan untuk sumur
+! 打水 | dǎshuǐ | menimba air
+! 西瓜 | xīguā | semangka
+! 凉 | liáng | dingin, sejuk
+! 盖 | gài | menutup
+! 绳子 | shéngzi | tali
+
+屋子里的东西多得吓人。 | Barang-barang di dalam rumah banyaknya menakutkan.
+太奶奶什么都舍不得扔：旧报纸、空罐子、坏了的收音机，还{hái}有几十个装满了东西的纸盒子。 | Nenek Buyut tidak rela membuang apa pun: koran lama, kaleng kosong, radio rusak, juga puluhan kardus yang penuh barang.
+后面有一间小屋子，以前是厨房，后来变成了仓库，门一打开，灰尘就飞了起来。 | Di belakang ada sebuah ruangan kecil yang dulunya dapur, lalu menjadi gudang; begitu pintunya dibuka, debu langsung beterbangan.
+大文咳嗽了几声，找了半天，才{cái}找到电灯的开关。 | Da Wen terbatuk beberapa kali dan mencari lama, baru menemukan sakelar lampunya.
+灯一亮，大家都愣住了：墙上挂着、地上放着、架子上摆着，全是几十年前的老东西。 | Begitu lampu menyala, semua orang tertegun: yang tergantung di dinding, diletakkan di lantai, dan dipajang di rak, semuanya barang-barang lama dari puluhan tahun lalu.
+! 收音机 | shōuyīnjī | radio
+! 盒子 | hézi | kotak
+! 咳嗽 | késou | batuk
+! 愣 | lèng | tertegun
+! 架子 | jiàzi | rak
+
+姑姑负责分类：有用的留下，没有用的扔掉，有纪念意义的拿回家。 | Bibi bertugas memilah: yang berguna disimpan, yang tidak berguna dibuang, yang punya nilai kenangan dibawa pulang.
+大文从架子上拿下来一个旧铁壶，上面全是灰。 | Da Wen mengambil sebuah teko besi tua dari rak, yang seluruhnya tertutup debu.
+舅舅说：“这个壶是你爷爷的，他每天早上都用它烧水泡茶。” | Paman berkata, "Teko ini milik kakekmu; setiap pagi dia memakainya untuk merebus air dan menyeduh teh."
+旁边还{hái}有一盒火柴，盒子上印着“一九八五年”。 | Di sampingnya masih ada sekotak korek api, dan di kotaknya tercetak "tahun 1985".
+大文打开一看，里面的火柴还{hái}能用。 | Da Wen membukanya, dan korek api di dalamnya masih bisa dipakai.
+安妮问：“以前做饭要用火柴点火吗？” | Ani bertanya, "Dulu memasak harus menyalakan api dengan korek api?"
+舅舅说：“那当然，那时候还{hái}没有天然气管道，冬天烧煤，一不小心，屋子里全是烟。” | Paman berkata, "Tentu saja; waktu itu belum ada pipa gas alam; musim dingin membakar batu bara, sedikit lengah saja ruangan penuh asap."
+! 分类 | fēnlèi | memilah, mengelompokkan
+! 纪念意义 | jìniàn yìyì | nilai kenangan
+! 铁 | tiě | besi
+! 灰 | huī | debu
+! 烧水 | shāoshuǐ | merebus air
+! 印 | yìn | mencetak
+! 点火 | diǎnhuǒ | menyalakan api
+! 天然气 | tiānránqì | gas alam
+! 煤 | méi | batu bara
+! 烟 | yān | asap
+
+在一个柜子的最下面，安妮发现了一个用布包着的小木盒。 | Di bagian paling bawah sebuah lemari, Ani menemukan sebuah kotak kayu kecil yang terbungkus kain.
+布已经很旧了，颜色也看不清了。 | Kainnya sudah sangat usang, warnanya pun sudah tidak jelas.
+她小心地{de}打开，里面有一对银耳环，一个金戒指，还{hái}有一张发黄的卡片。 | Dia membukanya dengan hati-hati; di dalamnya ada sepasang anting perak, sebuah cincin emas, dan selembar kartu yang sudah menguning.
+卡片上写着两个名字，还{hái}有一个日期：一九五二年十月。 | Di kartu itu tertulis dua nama, dan sebuah tanggal: Oktober 1952.
+姑姑看了半天，眼睛红了：“这是太奶奶结婚的时候戴的。 | Bibi memandanginya lama, dan matanya memerah, "Ini yang dipakai Nenek Buyut ketika menikah.
+那时候家里穷，这个戒指是太爷爷攒了两年的钱才{cái}买的。” | Waktu itu keluarga miskin; cincin ini dibeli Kakek Buyut setelah menabung dua tahun."
+大家都安静了下来，谁也没有说话。 | Semua orang menjadi hening, tidak ada yang berbicara.
+! 柜子 | guìzi | lemari
+! 木 | mù | kayu
+! 银 | yín | perak
+! 金 | jīn | emas
+! 发黄 | fāhuáng | menguning
+! 日期 | rìqī | tanggal
+! 太爷爷 | tàiyéye | kakek buyut
+! 攒 | zǎn | menabung, mengumpulkan
+
+除了这些，仓库里还{hái}有不少宝贝。 | Selain itu, di gudang juga ada tidak sedikit harta.
+有一套白底蓝花的瓷器，碗和盘子一个都没有破；有一个大陶罐，以前用来做咸菜；还{hái}有一根木棍，是太爷爷以前挑水用的。 | Ada satu set porselen putih bermotif bunga biru, mangkuk dan piringnya tidak ada satu pun yang pecah; ada sebuah guci tanah liat besar yang dulu dipakai membuat acar; juga ada sebatang tongkat kayu yang dulu dipakai Kakek Buyut memikul air.
+墙角还{hái}放着一件旧棉背心，是太奶奶亲手做的，冬天穿在里面，又轻又保暖。 | Di sudut dinding juga ada sebuah rompi katun tua buatan tangan Nenek Buyut; dipakai di dalam pada musim dingin, ringan sekaligus hangat.
+大文的爸爸拿起来看了看，说：“我上中学的时候，每年冬天都穿它。” | Ayah Da Wen mengangkatnya dan melihatnya, lalu berkata, "Waktu aku SMP, setiap musim dingin aku memakainya."
+! 底 | dǐ | dasar (warna)
+! 盘子 | pánzi | piring
+! 陶 | táo | tanah liat
+! 咸菜 | xiáncài | acar asin
+! 挑水 | tiāoshuǐ | memikul air
+! 墙角 | qiángjiǎo | sudut dinding
+! 棉 | mián | katun
+! 亲手 | qīnshǒu | dengan tangan sendiri
+
+忙了一整天，院子终于清理干净了。 | Setelah sibuk seharian, halaman akhirnya bersih.
+舅舅说，明天他要去街道办事处的窗口问问出租房子要办什么手续。 | Paman berkata, besok dia akan ke loket kantor kelurahan untuk menanyakan prosedur apa yang perlu diurus untuk menyewakan rumah.
+姑姑已经拍了几张照片，打算放在一个租房网站的“老房子”一栏里。 | Bibi sudah memotret beberapa foto dan berencana memasangnya di kolom "rumah lama" sebuah situs sewa rumah.
+她说：“现在很多年轻人就喜欢这种老院子，有味道。” | Dia berkata, "Sekarang banyak anak muda justru suka halaman tua seperti ini; ada nuansanya."
+姑姑说，这些老东西，有的可以放在新家的客厅里，跟现在的家居风格配在一起，也挺好看的。 | Bibi berkata, sebagian barang lama ini bisa ditaruh di ruang tamu rumah baru; dipadukan dengan gaya perabot rumah sekarang juga cukup bagus.
+大文选了那把铁壶和一盒火柴，安妮选了那块旧布。 | Da Wen memilih teko besi dan sekotak korek api itu, sedangkan Ani memilih kain lama itu.
+姑姑问她：“你要这块布做什么？” | Bibi bertanya kepadanya, "Untuk apa kamu mau kain ini?"
+安妮说：“下个星期是山山一岁生日，我想用它布置一下。” | Ani berkata, "Minggu depan ulang tahun pertama Shanshan; aku ingin memakainya untuk mendekorasi."
+! 风格 | fēnggé | gaya
+! 配 | pèi | dipadukan
+
+一个星期以后，山山的生日到了。 | Seminggu kemudian, ulang tahun Shanshan tiba.
+安妮把那块旧布洗干净，铺在客厅的地上，在周围用胶带贴了一圈彩色的卡片。 | Ani mencuci bersih kain lama itu, membentangkannya di lantai ruang tamu, dan menempelkan selingkar kartu berwarna di sekelilingnya dengan selotip.
+每张卡片都是家里人写给山山的话，有的用中文，有的用印度尼西亚语。 | Setiap kartu berisi kata-kata dari anggota keluarga untuk Shanshan; ada yang dalam bahasa Mandarin, ada yang dalam bahasa Indonesia.
+有一张卡片掉了，大文又用胶水把它粘好。 | Ada satu kartu yang jatuh, dan Da Wen menempelkannya kembali dengan lem.
+奶奶说，在中国，孩子一岁的时候要“抓周”：在孩子面前放很多东西，看孩子先抓哪一样，就知道她将来喜欢做什么。 | Nenek berkata, di Tiongkok, saat anak berumur satu tahun ada tradisi "zhuazhou": banyak barang diletakkan di depan anak, dan dari barang mana yang dia ambil lebih dulu, bisa diketahui apa yang dia sukai di masa depan.
+! 铺 | pū | membentangkan
+! 圈 | quān | lingkaran
+! 彩色 | cǎisè | berwarna-warni
+! 印度尼西亚语 | Yìndùníxīyàyǔ | bahasa Indonesia
+! 粘 | zhān | menempel
+! 抓周 | zhuāzhōu | tradisi memilih benda pada ulang tahun pertama
+! 抓 | zhuā | mengambil, meraih
+
+于是，大家在布上摆满了东西：一本书、一支笔、一个计算器、一个话筒、一把小叉子、一支化妆用的口红、一个算盘，还{hái}有大文偷偷放的一包咖啡豆。 | Maka semua orang menata banyak barang di atas kain: sebuah buku, sebatang pena, sebuah kalkulator, sebuah mikrofon, sebuah garpu kecil, sebatang lipstik untuk berdandan, sebuah sempoa, dan sebungkus biji kopi yang diam-diam diletakkan Da Wen.
+舅舅说：“拿书，以后当教授；拿话筒，以后当歌星；拿叉子，以后当美食家。” | Paman berkata, "Ambil buku, nanti jadi profesor; ambil mikrofon, nanti jadi penyanyi; ambil garpu, nanti jadi pencinta kuliner."
+姑姑说：“拿口红，以后爱化妆，是个大美女。” | Bibi berkata, "Ambil lipstik, nanti suka berdandan, jadi gadis cantik."
+大文小声说：“拿咖啡，以后接爸爸的班。” | Da Wen berkata pelan, "Ambil kopi, nanti meneruskan usaha ayahnya."
+安妮瞪了他一眼：“这不公平！” | Ani melotot kepadanya, "Ini tidak adil!"
+! 计算器 | jìsuànqì | kalkulator
+! 口红 | kǒuhóng | lipstik
+! 算盘 | suànpán | sempoa
+! 偷偷 | tōutōu | diam-diam
+! 豆 | dòu | biji
+! 歌星 | gēxīng | penyanyi terkenal
+! 美食家 | měishíjiā | pencinta kuliner
+! 接班 | jiēbān | meneruskan (tugas, usaha)
+! 瞪 | dèng | melotot
+
+山山被放在布的中间。 | Shanshan diletakkan di tengah kain.
+她看了看左边，又看了看右边，好像在认真思考。 | Dia melihat ke kiri, lalu ke kanan, seolah sedang berpikir dengan serius.
+大家都屏住呼吸，客厅里安静得连插座上充电器的声音都听得见。 | Semua orang menahan napas; ruang tamu begitu hening sampai suara pengisi daya di stopkontak pun terdengar.
+山山慢慢地{de}爬过去，经过了书，经过了话筒，经过了咖啡豆…… | Shanshan perlahan merangkak, melewati buku, melewati mikrofon, melewati biji kopi...
+最后，她一把抓住了布边上的一张卡片——那是太奶奶从养老院寄来的，上面画着一棵枣树。 | Akhirnya, dia langsung meraih sebuah kartu di tepi kain—kartu yang dikirim Nenek Buyut dari panti jompo, bergambar sebatang pohon kurma.
+大家先是一愣，然后都笑了。 | Semua orang tertegun sejenak, lalu tertawa.
+奶奶说：“这说明她以后最重视家人！” | Nenek berkata, "Ini artinya nanti dia paling mementingkan keluarga!"
+大文说：“也可能说明她以后当画家。” | Da Wen berkata, "Bisa juga artinya nanti dia jadi pelukis."
+安妮把卡片从山山手里拿过来，放进了那个小木盒，跟太奶奶的戒指和耳环放在一起。 | Ani mengambil kartu itu dari tangan Shanshan dan memasukkannya ke kotak kayu kecil, menyimpannya bersama cincin dan anting Nenek Buyut.
+她想，这个盒子以后就是山山的了，里面装着一家人一百年的故事。 | Dia berpikir, kotak ini nantinya akan menjadi milik Shanshan, berisi kisah seratus tahun satu keluarga.
+! 思考 | sīkǎo | berpikir
+! 屏住呼吸 | bǐngzhù hūxī | menahan napas
+! 充电器 | chōngdiànqì | pengisi daya
+! 爬 | pá | merangkak
+! 画家 | huàjiā | pelukis
+? Apa yang dulu dilakukan Da Wen dengan sumur di halaman? | *Merendam semangka agar dingin | Mencuci pakaian | Memelihara ikan | Menyimpan barang
+? Apa isi kotak kayu kecil yang ditemukan Ani? | *Anting perak, cincin emas, dan kartu bertanggal 1952 | Uang lama dan foto | Korek api dan teko | Surat cinta
+? Benda apa yang diambil Shanshan dalam tradisi "zhuazhou"? | *Kartu dari Nenek Buyut | Biji kopi | Mikrofon | Buku
