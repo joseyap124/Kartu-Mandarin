@@ -511,3 +511,138 @@
 ? Apa yang pertama-tama diperiksa Ani pada lansia yang tertabrak? | *Apakah lingkungan aman dan apakah dia sadar | Apakah dia membawa dompet | Siapa yang salah | Apakah kakinya patah
 ? Apa pekerjaan Kakek Zhou? | *Penyetem piano | Dokter | Kurir pesan-antar | Guru musik
 ? Apa saran dokter untuk Da Wen? | *Mengurangi stres karena dia terlalu lelah | Operasi leher | Memakai kursi roda | Berhenti bekerja
+
+@ b6-05 | 最热的一天 | Hari terpanas
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 北京 | Běijīng | Beijing
+七月中旬，北京连续十天都在三十八度以上。 | Pertengahan Juli, suhu di Beijing selama sepuluh hari berturut-turut di atas tiga puluh delapan derajat.
+新闻里说，这是五十年来最热的夏天，提醒老人和婴儿尽量不要出门。 | Berita mengatakan ini musim panas terpanas dalam lima puluh tahun, dan mengingatkan agar lansia dan bayi sebisa mungkin tidak keluar rumah.
+每天早上，安妮洗漱完，第一件事就是看天气预报。 | Setiap pagi, setelah mandi dan menggosok gigi, hal pertama yang dilakukan Ani adalah melihat prakiraan cuaca.
+山山怕热，晚上睡觉的时候出一身汗，背上长了很多小红点。 | Shanshan tidak tahan panas; saat tidur malam dia berkeringat di sekujur tubuh, dan di punggungnya tumbuh banyak bintik merah kecil.
+更糟糕的是，她的胳膊上被蚊子咬了好几个包，又红又肿。 | Lebih parah lagi, lengannya digigit nyamuk sampai ada beberapa bentol, merah dan bengkak.
+她觉得痒，总是用小手去抓。 | Dia merasa gatal dan terus menggaruknya dengan tangan kecilnya.
+! 中旬 | zhōngxún | pertengahan bulan
+! 天气预报 | tiānqì yùbào | prakiraan cuaca
+! 汗 | hàn | keringat
+! 胳膊 | gēbo | lengan
+! 蚊子 | wénzi | nyamuk
+! 包 | bāo | bentol
+! 抓 | zhuā | menggaruk
+
+安妮怕她把皮肤抓破了，引起炎症，就给她剪了指甲，又用消毒的湿纸巾给她擦了擦。 | Ani khawatir dia menggaruk sampai kulitnya luka dan menimbulkan peradangan, jadi dia memotong kukunya, lalu menyekanya dengan tisu basah antiseptik.
+奶奶看见了，说：“不用这么紧张，小孩子哪有不被蚊子咬的？” | Nenek melihatnya dan berkata, "Tidak perlu setegang ini; mana ada anak kecil yang tidak digigit nyamuk?"
+安妮说：“妈妈，网上说手上有很多细菌，抓破了容易感染。” | Ani berkata, "Ma, di internet dikatakan tangan punya banyak bakteri; kalau tergaruk sampai luka mudah terinfeksi."
+奶奶摇摇头：“你们现在的年轻人，什么都看网上。我们那时候没有网，孩子不也长得好好的？” | Nenek menggelengkan kepala, "Kalian anak muda zaman sekarang, apa-apa melihat internet. Zaman kami dulu tidak ada internet, bukankah anak-anak juga tumbuh dengan baik?"
+安妮笑了笑，没有跟她争。 | Ani tersenyum dan tidak berdebat dengannya.
+她已经学会了：跟长辈说话，有_时候点点头比讲道理更有用。 | Dia sudah belajar: berbicara dengan orang yang lebih tua, kadang mengangguk lebih berguna daripada beradu argumen.
+! 剪 | jiǎn | memotong (dengan gunting)
+! 指甲 | zhǐjia | kuku
+! 湿纸巾 | shī zhǐjīn | tisu basah
+! 擦 | cā | menyeka
+
+这天是星期天，奶奶在大文家帮忙照顾山山，爷爷一个人去了河边钓鱼。 | Hari itu hari Minggu; Nenek berada di rumah Da Wen membantu mengurus Shanshan, sementara Kakek pergi memancing sendirian di tepi sungai.
+大文出门前给爷爷打了电话：“爸爸，今天四十度，您这么大岁数了，别去了。” | Sebelum keluar rumah, Da Wen menelepon Kakek, "Pa, hari ini empat puluh derajat; Papa sudah setua ini, jangan pergi."
+爷爷在电话里哈哈一笑：“我钓了四十年的鱼，还{hái}怕这么一点儿太阳？” | Kakek tertawa di telepon, "Aku sudah memancing empat puluh tahun; masa takut dengan sedikit matahari ini?"
+中午一点，奶奶的手机响了，是一个陌生的号码。 | Pukul satu siang, ponsel Nenek berbunyi; nomornya tidak dikenal.
+对方说：“您是这位老先生的家属吗？他在河边晕倒了，我们已经叫了救护车。” | Orang di seberang berkata, "Apakah Ibu keluarga bapak tua ini? Dia pingsan di tepi sungai, dan kami sudah memanggil ambulans."
+奶奶的脸一下子白了，手机差点儿掉在地上。 | Wajah Nenek seketika pucat, dan ponselnya hampir jatuh ke lantai.
+! 钓鱼 | diàoyú | memancing
+! 钓 | diào | memancing
+! 号码 | hàomǎ | nomor
+! 救护车 | jiùhùchē | ambulans
+
+他们赶到医院的时候，爷爷已经醒过来了，躺在病床上打着点滴。 | Ketika mereka tiba di rumah sakit, Kakek sudah siuman dan berbaring di ranjang dengan infus terpasang.
+他睁开眼睛，看见一家人都来了，有点儿不好意思：“没有什么事，就是有点儿晕。” | Dia membuka matanya, melihat seluruh keluarga datang, dan merasa agak malu, "Tidak apa-apa, cuma agak pusing."
+医生说是中暑，幸好发现得早。 | Dokter berkata itu sengatan panas, untungnya diketahui lebih awal.
+“每年夏天，都有老人因为中暑送到医院来，严重的甚至会死亡。 | "Setiap musim panas, selalu ada lansia yang dibawa ke rumah sakit karena sengatan panas; yang parah bahkan bisa meninggal.
+老人对热的感觉没有年轻人那么灵敏，等觉得不舒服的时候，往往已经晚了。” | Kepekaan lansia terhadap panas tidak setajam anak muda; ketika merasa tidak enak badan, sering kali sudah terlambat."
+! 点滴 | diǎndī | infus
+! 幸好 | xìnghǎo | untungnya
+! 灵敏 | língmǐn | peka
+
+医生又给爷爷做了几项检查，发现他的血压很高，心脏也不太好。 | Dokter lalu melakukan beberapa pemeriksaan pada Kakek, dan mendapati tekanan darahnya sangat tinggi dan jantungnya juga kurang baik.
+“您最近有没有胸口闷、喘不上气这样的症状？” | "Akhir-akhir ini apakah Bapak punya gejala seperti dada terasa sesak atau sulit bernapas?"
+爷爷想了想，说：“有_时候爬楼梯，胸口是有点儿闷。” | Kakek berpikir sejenak dan berkata, "Kadang kalau naik tangga, dada memang agak sesak."
+奶奶在旁边生气地{de}说：“你怎么从来不说？” | Nenek berkata dengan marah di sampingnya, "Kenapa kamu tidak pernah bilang?"
+医生说，爷爷的血管有一点儿堵，血液流得不太顺，需要长期吃药，定期检查。 | Dokter berkata pembuluh darah Kakek sedikit tersumbat dan darahnya kurang lancar mengalir; dia perlu minum obat jangka panjang dan diperiksa secara berkala.
+好在情况不严重，不需要做手术，也不用转到外科。 | Untungnya kondisinya tidak parah; tidak perlu operasi dan tidak perlu dipindahkan ke bagian bedah.
+! 胸口 | xiōngkǒu | dada
+! 闷 | mèn | sesak
+! 喘不上气 | chuǎn bú shàng qì | sulit bernapas
+! 堵 | dǔ | tersumbat
+! 定期 | dìngqī | berkala
+! 手术 | shǒushù | operasi
+
+医生还{hái}问：“家里还{hái}有谁血压高？” | Dokter juga bertanya, "Siapa lagi di keluarga yang tekanan darahnya tinggi?"
+爷爷说，他的父亲和哥哥都是高血压，哥哥六十多岁就因为心脏病去世了。 | Kakek berkata, ayah dan kakak laki-lakinya sama-sama bertekanan darah tinggi; kakaknya meninggal karena penyakit jantung pada usia enam puluhan.
+医生转身对大文说：“高血压是会遗传的，你也要注意，最好每年都检查一次。” | Dokter berbalik badan dan berkata kepada Da Wen, "Tekanan darah tinggi bisa menurun; kamu juga harus memperhatikannya, sebaiknya periksa sekali setiap tahun."
+大文心里一紧。 | Hati Da Wen menjadi tegang.
+他最近工作压力大，经常熬夜，还{hái}很少运动。 | Akhir-akhir ini tekanan kerjanya besar; dia sering begadang dan jarang berolahraga.
+当天下午，他就在医院抽血做了检查，顺便查了自己的血型。 | Sore itu juga, dia mengambil darah di rumah sakit, menjalani pemeriksaan, sekalian memeriksa golongan darahnya.
+结果出来了，他的血压正常，可是血液里的脂肪有点儿高。 | Hasilnya keluar: tekanan darahnya normal, tapi lemak dalam darahnya agak tinggi.
+医生说：“你还{hái}年轻，现在开始改，来得及。” | Dokter berkata, "Kamu masih muda; kalau mulai berubah sekarang, masih sempat."
+! 去世 | qùshì | meninggal dunia
+! 熬夜 | áoyè | begadang
+! 抽血 | chōuxuè | mengambil darah
+! 脂肪 | zhīfáng | lemak
+
+晚上，爷爷可以出院了。 | Malam harinya, Kakek sudah boleh pulang dari rumah sakit.
+医生开了一些药，又写了一张单子：少吃盐，少喝酒，不抽烟，每天散步半个小时。 | Dokter meresepkan beberapa obat dan menulis selembar daftar: kurangi garam, kurangi minum arak, jangan merokok, jalan kaki setengah jam setiap hari.
+奶奶把单子贴在冰箱上，说：“从今天开始，家里的菜我说了算。” | Nenek menempelkan daftar itu di kulkas dan berkata, "Mulai hari ini, masakan di rumah aku yang menentukan."
+她还{hái}把冰箱里放了好几天的剩菜都倒了：“天这么热，剩菜里细菌多，吃了容易中毒。” | Dia juga membuang semua sisa makanan yang sudah beberapa hari disimpan di kulkas, "Cuaca sepanas ini, sisa makanan banyak bakterinya; kalau dimakan mudah keracunan."
+然后她又把爷爷的药放进家里的医药箱，每一种都写上了吃法。 | Lalu dia menaruh obat-obatan Kakek di kotak obat rumah, dan menuliskan cara minum pada setiap jenisnya.
+爷爷叹了口气：“少放盐，菜还{hái}有什么味道？” | Kakek menghela napas, "Kalau garamnya dikurangi, masakannya masih ada rasanya?"
+奶奶说：“你年纪大了，味觉不灵了，才{cái}觉得菜不咸。你问问孩子们，你做的菜咸不咸？” | Nenek berkata, "Kamu sudah tua, indra perasamu tidak peka lagi, makanya merasa masakannya tidak asin. Coba tanya anak-anak, masakanmu asin atau tidak?"
+大文和安妮互相看了一眼，谁也没有说话，可是答案已经很清楚了。 | Da Wen dan Ani saling berpandangan; tidak ada yang berbicara, tapi jawabannya sudah sangat jelas.
+! 盐 | yán | garam
+! 剩菜 | shèngcài | sisa makanan
+! 倒 | dào | membuang (menuang)
+! 医药箱 | yīyàoxiāng | kotak obat
+! 吃法 | chīfǎ | cara minum (obat)
+! 冰箱 | bīngxiāng | kulkas
+! 叹 | tàn | menghela (napas)
+! 咸 | xián | asin
+! 灵 | líng | peka
+
+几天以后，山山要去社区医院打针。 | Beberapa hari kemudian, Shanshan harus pergi ke klinik komunitas untuk disuntik.
+这是她的第九次疫苗，安妮已经很有经验了。 | Ini vaksin kesembilannya, dan Ani sudah sangat berpengalaman.
+护士拿着针走过来，山山还{hái}好奇地{de}看着她，一点儿也不知道要发生什么。 | Perawat menghampiri sambil membawa jarum; Shanshan masih memandanginya dengan penasaran, sama sekali tidak tahu apa yang akan terjadi.
+针一打进去，她愣了一秒，然后“哇”地{de}大哭起来。 | Begitu jarum disuntikkan, dia tertegun sedetik, lalu menangis keras "waaa".
+安妮赶紧把她抱在胸前，轻轻地{de}拍着。 | Ani buru-buru memeluknya ke dada dan menepuknya dengan lembut.
+护士说：“哭得这么响，说明身体好，肺活量大！” | Perawat berkata, "Menangis sekeras ini berarti tubuhnya sehat, kapasitas paru-parunya besar!"
+! 社区 | shèqū | komunitas, lingkungan
+! 疫苗 | yìmiáo | vaksin
+! 愣 | lèng | tertegun
+! 秒 | miǎo | detik
+! 肺活量 | fèihuóliàng | kapasitas paru-paru
+
+回家以后，奶奶给山山尝了一点儿柠檬水。 | Setelah pulang, Nenek memberi Shanshan sedikit air lemon untuk dicicipi.
+山山皱着小脸，马上把它吐{tǔ}了出来，大家都笑了。 | Shanshan mengerutkan wajah kecilnya dan langsung meludahkannya; semua orang tertawa.
+奶奶说：“你看，她知道酸，味觉好着呢。” | Nenek berkata, "Lihat, dia tahu rasa asam; indra perasanya bagus sekali."
+然后她又拍了拍手，山山马上转过头来找声音在哪儿。 | Lalu dia bertepuk tangan, dan Shanshan langsung menoleh mencari dari mana suaranya.
+“听觉也好。”奶奶很满意，“这孩子头脑灵活，以后智力一定差不了。” | "Pendengarannya juga bagus." Nenek sangat puas, "Anak ini otaknya cerdas; nanti kecerdasannya pasti tidak kalah."
+安妮笑着说：“妈妈，她才{cái}九个月，您就知道她的智力了？” | Ani berkata sambil tersenyum, "Ma, dia baru sembilan bulan, Mama sudah tahu kecerdasannya?"
+奶奶说：“那当然，我看了一辈子孩子，错不了。” | Nenek berkata, "Tentu saja; seumur hidup aku mengurus anak, tidak mungkin salah."
+可是还{hái}没有等她说完，山山就把刚喝的奶吐{tù}了奶奶一身。 | Tapi belum selesai dia bicara, Shanshan sudah memuntahkan susu yang baru diminumnya ke sekujur badan Nenek.
+! 尝 | cháng | mencicipi
+! 柠檬 | níngméng | lemon
+! 皱 | zhòu | mengerutkan
+! 酸 | suān | asam
+! 灵活 | línghuó | cerdas, lincah
+! 一辈子 | yíbèizi | seumur hidup
+! 奶 | nǎi | susu
+
+那天晚上，大文看了很多关于健康的文章。 | Malam itu, Da Wen membaca banyak artikel tentang kesehatan.
+有一篇文章说，人身上每天都有很多细胞死去，又有很多新的细胞长出来。 | Ada sebuah artikel yang mengatakan, setiap hari banyak sel di tubuh manusia yang mati, dan banyak sel baru yang tumbuh.
+长时间熬夜、不运动，会损伤身体，可是只要改变生活习惯，身体也会慢慢恢复。 | Begadang lama dan tidak berolahraga akan merusak tubuh, tetapi asalkan kebiasaan hidup diubah, tubuh juga akan perlahan pulih.
+他把手机放下，对安妮说：“从明天开始，我每天早上跟爸爸一起去散步。” | Dia meletakkan ponselnya dan berkata kepada Ani, "Mulai besok, setiap pagi aku akan jalan kaki bersama Papa."
+安妮说：“你能坚持几天？” | Ani berkata, "Kamu bisa bertahan berapa hari?"
+大文想了想，认真地{de}说：“至少比我爸爸钓鱼的时间长。” | Da Wen berpikir sejenak dan berkata dengan serius, "Setidaknya lebih lama daripada waktu ayahku memancing."
+安妮笑了：“那可是四十年！” | Ani tertawa, "Itu empat puluh tahun lho!"
+! 熬夜 | áoyè | begadang
+! 恢复 | huīfù | pulih
+? Mengapa Kakek pingsan di tepi sungai? | *Dia terkena sengatan panas | Dia jatuh ke sungai | Dia keracunan makanan | Dia digigit nyamuk
+? Apa kata dokter tentang tekanan darah tinggi? | *Bisa menurun dalam keluarga | Hanya dialami anak muda | Disebabkan oleh nyamuk | Tidak berbahaya sama sekali
+? Apa yang dilakukan Shanshan setelah Nenek memuji kecerdasannya? | *Memuntahkan susu ke badan Nenek | Tertawa keras | Tertidur | Memanggil "Nenek"
