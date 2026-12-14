@@ -6283,3 +6283,150 @@
 ? Mengapa Ani pergi ke Yunnan bulan Juli? | *Membantu tim arkeologi mengumpulkan cerita para lansia | Menghadiri pernikahan | Mengajar di Sekolah Kopi | Berlibur ke Tibet
 ? Apa yang membuktikan cerita para lansia desa? | *Ruas jalan batu yang tersambung dengan persinggahan kecil | Sebuah peta lama | Foto kuda | Surat dari Tibet
 ? Masalah apa yang dipecahkan Yan Wen? | *Air limbah dari pengolahan buah kopi | Kekurangan biji kopi | Jalan yang rusak | Mesin sangrai yang hilang
+
+@ b6-41 | 风筝 | Layang-layang
+八月，山山从云南回到北京，脸晒得很黑，整个人却特别有精神。 | Bulan Agustus, Shanshan kembali dari Yunnan ke Beijing; wajahnya gosong terbakar matahari, tetapi dia sangat bersemangat.
+她一进门就向爷爷招手：“爷爷，我在古道上捉到了一只大蝴蝶，可是舅舅说要让它飞走。” | Begitu masuk rumah dia melambai ke Kakek, "Kakek, aku menangkap kupu-kupu besar di jalan kuno, tapi Paman bilang harus dilepas terbang."
+爷爷笑着把她抱起来，说：“让它飞走是对的。今年秋天，爷爷带你做一样更有意思的东西，它也会飞。” | Kakek tertawa sambil menggendongnya, "Melepasnya memang benar. Musim gugur ini, Kakek akan mengajakmu membuat sesuatu yang lebih menarik, dan itu juga bisa terbang."
+“是什么？”山山仰着头问。 | "Apa itu?" tanya Shanshan sambil menengadah.
+“风筝。” | "Layang-layang."
+! 山山 | Shānshan | Shanshan (nama orang)
+! 云南 | Yúnnán | Yunnan
+! 北京 | Běijīng | Beijing
+! 晒 | shài | terbakar matahari
+! 精神 | jīngshen | semangat
+! 古道 | gǔdào | jalan kuno
+! 风筝 | fēngzheng | layang-layang
+
+原来，区里每年秋天都要举办风筝节，今年第一次引入了一个新的比赛项目：一家三代人一起做风筝，一起放。 | Ternyata, setiap musim gugur distrik mengadakan festival layang-layang, dan tahun ini untuk pertama kalinya diperkenalkan nomor lomba baru: tiga generasi satu keluarga membuat layang-layang bersama dan menerbangkannya bersama.
+奶奶在报纸上看到以后，没有问爷爷，就替他报名了。 | Setelah melihatnya di koran, Nenek langsung mendaftarkan Kakek tanpa bertanya dulu.
+爷爷年轻的时候在工厂里做过木工，手很巧，可是已经三十多年没有做过风筝了。 | Waktu muda Kakek pernah menjadi tukang kayu di pabrik, tangannya terampil, tetapi sudah lebih dari tiga puluh tahun dia tidak membuat layang-layang.
+他嘴上说“早就忘了”，晚上却一个人在书房里偷偷画了好几张图。 | Di mulut dia bilang "sudah lupa sejak lama", tetapi malamnya diam-diam dia menggambar beberapa rancangan sendirian di ruang kerja.
+! 区 | qū | distrik
+! 节 | jié | festival
+! 代 | dài | generasi
+! 木工 | mùgōng | tukang kayu
+! 巧 | qiǎo | terampil
+! 书房 | shūfáng | ruang kerja
+
+做风筝的第一步是扎骨架。 | Langkah pertama membuat layang-layang adalah mengikat rangkanya.
+爷爷从市场上买来几根竹子，用刀把竹子切成细细的长条，再放在火上烤一下，慢慢地折成需要的形状。 | Kakek membeli beberapa batang bambu di pasar, memotongnya dengan pisau menjadi bilah-bilah panjang yang tipis, lalu memanggangnya sebentar di atas api, dan pelan-pelan melipatnya menjadi bentuk yang diperlukan.
+竹子烤得太久会断，烤得不够又折不动，全靠手上的感觉。 | Bambu yang dipanggang terlalu lama akan patah, kalau kurang malah tidak bisa dilipat; semuanya bergantung pada rasa di tangan.
+山山也想帮忙，爷爷就给她指定了一个任务：把纸剪好，再用胶水粘到骨架上。 | Shanshan juga ingin membantu, jadi Kakek menugaskannya satu tugas tertentu: menggunting kertas, lalu menempelkannya ke rangka dengan lem.
+她剪得一点儿也不直，胶水也粘得到处都是，连头发上都有。 | Guntingannya sama sekali tidak lurus, lemnya juga menempel di mana-mana, sampai ke rambut.
+胶水不见了，她就钻到桌子下面去找，出来的时候，衣服上又粘了好几张小纸片。 | Ketika lemnya hilang, dia menyusup ke bawah meja untuk mencarinya, dan waktu keluar, bajunya sudah ditempeli beberapa sobekan kertas kecil lagi.
+可是爷爷一点儿也不着急，还{hái}夸她剪得“很有自己的风格”。 | Tetapi Kakek sama sekali tidak kesal, malah memuji guntingannya "sangat punya gaya sendiri".
+! 扎 | zhā | mengikat
+! 骨架 | gǔjià | rangka
+! 根 | gēn | kata satuan untuk benda panjang
+! 竹子 | zhúzi | bambu
+! 刀 | dāo | pisau
+! 条 | tiáo | bilah
+! 烤 | kǎo | memanggang
+! 胶水 | jiāoshuǐ | lem
+! 纸片 | zhǐpiàn | sobekan kertas
+
+风筝做成什么造型，一家人争论了好几天。 | Layang-layang mau dibuat berbentuk apa, sekeluarga berdebat berhari-hari.
+奶奶想做一只燕子，说这是北京最传统的样子；大文想做一条长长的龙；山山却坚持要做一只猫，“要像馒头一样胖”。 | Nenek ingin membuat burung walet, katanya itu bentuk paling tradisional di Beijing; Da Wen ingin membuat naga yang panjang; tetapi Shanshan bersikeras membuat kucing, "harus gendut seperti Mantou".
+奶奶的意见遭到了山山的强烈反对，大文的龙又被爷爷说太难。 | Usul Nenek ditentang keras oleh Shanshan, sedangkan naga Da Wen dibilang Kakek terlalu sulit.
+最后是安妮主导了这场讨论：“规则说，三代人都要参加，那就听最小的那个人的吧。” | Akhirnya Ani yang memimpin diskusi itu, "Aturannya bilang tiga generasi harus ikut, jadi kita turuti saja yang paling kecil."
+于是，他们决定做一只黄色的大猫，尾巴上再挂十个小灯笼。 | Maka mereka memutuskan membuat kucing kuning besar, dengan sepuluh lampion kecil tergantung di ekornya.
+! 燕子 | yànzi | burung walet
+! 大文 | Dàwén | Da Wen (nama orang)
+! 龙 | lóng | naga
+! 馒头 | Mántou | Mantou (nama kucing)
+! 胖 | pàng | gendut
+! 安妮 | Ānnī | Ani (nama orang)
+! 灯笼 | dēnglong | lampion
+
+第一次试飞，风筝刚飞起来，就一头扎进了树里。 | Pada uji terbang pertama, layang-layang baru saja naik, langsung menukik masuk ke pohon.
+大文爬上去，花了很长时间才把它拿下来，大猫的一只耳朵已经破了。 | Da Wen memanjat dan butuh waktu lama baru bisa mengambilnya; satu telinga si kucing besar sudah robek.
+公园东边的树太多，阻挡了风，是放风筝最大的障碍。 | Di sisi timur taman pohonnya terlalu banyak, menghadang angin, dan itulah rintangan terbesar untuk menerbangkan layang-layang.
+爷爷仔细看了看，说问题还{hái}出在尾巴上：小灯笼太重，把风筝往下拉，风再大，骨架也支撑不住。 | Kakek memeriksanya dengan teliti, katanya masalahnya juga ada di ekor: lampionnya terlalu berat, menarik layang-layang ke bawah, sekencang apa pun anginnya, rangkanya tidak sanggup menopang.
+他把设计又优化了一次：灯笼从十个减少到五个，骨架中间又支了一根更细的竹子，左右两边也重新调整了平衡。 | Dia mengoptimalkan rancangannya sekali lagi: lampion dikurangi dari sepuluh menjadi lima, di tengah rangka dipasang penopang bambu yang lebih tipis, dan keseimbangan kiri-kanan juga disetel ulang.
+第二次试飞，他们换到了公园西边的草地上，大猫终于顺利地飞上了天。 | Pada uji terbang kedua, mereka pindah ke padang rumput di sisi barat taman, dan kucing besar itu akhirnya berhasil terbang ke langit.
+山山拉着线，觉得手里的线很有劲，好像风筝在跟她说话。 | Shanshan memegang talinya dan merasa tali di tangannya bertenaga, seolah layang-layang sedang berbicara dengannya.
+公园门口有人卖小风车，风一吹，就转{zhuàn}个不停。 | Di gerbang taman ada orang menjual kincir angin kecil; begitu angin berembus, kincirnya berputar tanpa henti.
+爷爷给她买了一个，她一手拿着风车，一手拉着线，高兴得一直跳。 | Kakek membelikannya satu; dengan satu tangan memegang kincir dan tangan lain menarik tali, dia melompat-lompat kegirangan.
+! 耳朵 | ěrduo | telinga
+! 破 | pò | robek
+! 公园 | gōngyuán | taman
+! 草地 | cǎodì | padang rumput
+! 线 | xiàn | tali, benang
+! 风车 | fēngchē | kincir angin
+
+这段时间，大文在公司里也遇到了一件头痛的事。 | Selama masa itu, Da Wen juga menghadapi satu masalah yang memusingkan di perusahaan.
+北京一家老咖啡馆的老板要退休了，想把店转让给“山里的咖啡”。 | Pemilik sebuah kedai kopi tua di Beijing akan pensiun dan ingin memindahtangankan tokonya kepada "Kopi dari Gunung".
+店的位置很好，在一条老胡同里，每天都有很多游客经过，招来了不少回头客。 | Lokasinya sangat bagus, di sebuah gang tua, setiap hari banyak wisatawan lewat, dan sudah menarik banyak pelanggan tetap.
+可是高会计算了算，发现如果接下这家店，公司的钱有一半要转移到店里，村里的项目就要等一年。 | Tetapi Akuntan Gao menghitung-hitung dan mendapati bahwa jika mengambil alih toko itu, separuh uang perusahaan harus dialihkan ke toko, dan proyek di desa harus menunggu setahun.
+阿强也提醒大文：公司现在太依赖网上的生意，开一家店当然好，但是不能为了占有一个好位置，阻碍了更重要的事情。 | A Qiang juga mengingatkan Da Wen: perusahaan sekarang terlalu bergantung pada bisnis daring; membuka toko tentu bagus, tetapi jangan sampai demi menguasai lokasi bagus, hal yang lebih penting jadi terhambat.
+大文想了很久，最后决定优先照顾村里，店先不接。 | Da Wen berpikir lama, dan akhirnya memutuskan memprioritaskan desa; tokonya tidak diambil dulu.
+老板有点儿失望，但还{hái}是请大文把一封信转交给舅舅。 | Pemiliknya agak kecewa, tetapi tetap meminta Da Wen meneruskan sepucuk surat kepada Paman.
+原来，他们二十年前就在云南认识了，那时候舅舅的村子还{hái}没有一棵咖啡树。 | Ternyata, mereka sudah saling kenal di Yunnan dua puluh tahun lalu, ketika desa Paman belum punya sebatang pohon kopi pun.
+! 咖啡馆 | kāfēiguǎn | kedai kopi
+! 老板 | lǎobǎn | pemilik
+! 胡同 | hútòng | gang
+! 回头客 | huítóukè | pelanggan tetap
+! 高会计 | Gāo kuàijì | Akuntan Gao
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 舅舅 | jiùjiu | paman (saudara laki-laki ibu)
+! 封 | fēng | kata satuan untuk surat
+! 棵 | kē | kata satuan untuk pohon
+
+风筝节那天，公园里人山人海。 | Pada hari festival layang-layang, taman penuh sesak.
+奶奶早就预定了公园旁边的饭店，说比赛完了一家人要好好吃一顿。 | Nenek sudah lama memesan tempat di restoran sebelah taman, katanya setelah lomba sekeluarga harus makan enak.
+大文把放风筝的装备都准备好了：线、手套、帽子和水，连备用的胶水都带上了。 | Da Wen menyiapkan semua perlengkapan untuk menerbangkan layang-layang: tali, sarung tangan, topi, dan air, bahkan lem cadangan pun dibawa.
+为了安全，比赛有专用的场地，观众只能站在外面，工作人员按照地上的指示，引导大家排队进去。 | Demi keamanan, lomba punya area khusus; penonton hanya boleh berdiri di luar, dan petugas mengarahkan semua orang mengantre masuk sesuai petunjuk di tanah.
+还{hái}有很多自愿来帮忙的大学生，有的给大家发水，有的帮小朋友拿东西。 | Ada juga banyak mahasiswa yang sukarela membantu; sebagian membagikan air, sebagian membantu anak-anak membawa barang.
+比赛开始以后，各种风筝一下子涌现在天空中：有鱼，有鸟，有蝴蝶，还{hái}有一条一百多米长的龙。 | Setelah lomba dimulai, berbagai layang-layang sekaligus bermunculan di langit: ada ikan, burung, kupu-kupu, dan seekor naga sepanjang lebih dari seratus meter.
+那条龙很快就占据了天空中最高的位置。 | Naga itu dengan cepat menguasai posisi tertinggi di langit.
+为了争夺一个风大的好位置，有两家人吵了起来，后来工作人员过来，按照报名的顺序重新安排，大家才安静下来。 | Demi memperebutkan posisi bagus yang anginnya kencang, dua keluarga bertengkar, lalu petugas datang dan mengatur ulang sesuai urutan pendaftaran, barulah semuanya tenang.
+比赛的规则对大人有一定的约束：大人可以帮忙，但是线必须由孩子拉。 | Aturan lomba memberi batasan tertentu bagi orang dewasa: orang dewasa boleh membantu, tetapi tali harus dipegang anak-anak.
+这条规则一开始引发了不少争论，可是后来大家都觉得很有道理。 | Aturan ini awalnya memicu banyak perdebatan, tetapi kemudian semua orang merasa itu masuk akal.
+! 人山人海 | rénshān-rénhǎi | lautan manusia
+! 饭店 | fàndiàn | restoran
+! 顿 | dùn | kata satuan untuk makan
+! 手套 | shǒutào | sarung tangan
+! 备用 | bèiyòng | cadangan
+! 场地 | chǎngdì | area, lapangan
+! 工作人员 | gōngzuò rényuán | petugas
+! 排队 | páiduì | mengantre
+! 鸟 | niǎo | burung
+! 米 | mǐ | meter
+
+比赛进行到一半，忽然遭遇了一阵大风。 | Ketika lomba sudah separuh jalan, tiba-tiba datang embusan angin kencang.
+好几只风筝的线断了，比赛只好中断了十_分钟。 | Tali beberapa layang-layang putus, dan lomba terpaksa dihentikan sepuluh menit.
+一只红色的蝴蝶风筝遭受的损失最大，直接掉到了湖里，它的主人是一个五岁的小女孩，伤心地哭了起来。 | Sebuah layang-layang kupu-kupu merah mengalami kerugian paling besar, langsung jatuh ke danau; pemiliknya seorang gadis kecil berusia lima tahun, yang menangis sedih.
+山山看了看她，又看了看自己手里的线，忽然做了一个决定。 | Shanshan memandangnya, lalu memandang tali di tangannya sendiri, dan tiba-tiba membuat keputusan.
+她跑过去，把爷爷做的一只备用的小猫风筝送给了那个女孩，说：“你跟我一起放吧。” | Dia berlari ke sana, memberikan layang-layang kucing kecil cadangan buatan Kakek kepada anak itu, dan berkata, "Ayo terbangkan bersamaku."
+两只猫在天上一高一低，好像一大一小两个好朋友。 | Kedua kucing itu di langit, satu tinggi satu rendah, seperti dua sahabat, satu besar satu kecil.
+! 湖 | hú | danau
+! 主人 | zhǔrén | pemilik
+! 女孩 | nǚhái | anak perempuan
+
+最后，他们的风筝没有战胜那条一百多米长的龙，只得了第三名。 | Akhirnya, layang-layang mereka tidak berhasil mengalahkan naga sepanjang lebih dari seratus meter itu, dan hanya meraih juara ketiga.
+可是评委专门给山山发了一个“最佳友谊奖”，说她做的事比风筝飞得还{hái}高。 | Tetapi juri secara khusus memberi Shanshan "Penghargaan Persahabatan Terbaik", katanya perbuatannya terbang lebih tinggi daripada layang-layang.
+发奖的时候，评委问她：“你最喜欢风筝的哪一部分？” | Saat penyerahan hadiah, juri bertanya kepadanya, "Bagian layang-layang mana yang paling kamu suka?"
+山山想了想，说：“线。因为线把我和风筝连在一起，也把我和爷爷连在一起。” | Shanshan berpikir sejenak, lalu berkata, "Talinya. Karena tali menghubungkan aku dengan layang-layang, juga menghubungkan aku dengan Kakek."
+台下的人都笑了，有人说：“这个孩子说中{zhòng}了风筝最重要的地方。” | Orang-orang di bawah panggung tertawa, ada yang berkata, "Anak ini tepat menyebut bagian terpenting dari layang-layang."
+爷爷站在下面，把感动隐藏在笑里，努力抑制着自己的感情，可是奶奶还{hái}是看见他偷偷地擦了擦眼睛。 | Kakek berdiri di bawah, menyembunyikan rasa harunya di balik senyum, berusaha keras menahan perasaannya, tetapi Nenek tetap melihat dia diam-diam mengusap matanya.
+! 评委 | píngwěi | juri
+! 最佳 | zuìjiā | terbaik
+! 台 | tái | panggung
+
+吃饭的时候，安妮问爷爷，为什么这么多年都不做风筝了。 | Saat makan, Ani bertanya kepada Kakek mengapa bertahun-tahun dia tidak membuat layang-layang lagi.
+爷爷说，他小时候的风筝都是他的父亲教他做的，父亲去世以后，他就再也没有做过。 | Kakek berkata, waktu kecil semua layang-layangnya diajari membuat oleh ayahnya; setelah ayahnya meninggal, dia tidak pernah membuatnya lagi.
+“今天在公园里，我好像又看见了他。” | "Hari ini di taman, rasanya aku melihatnya lagi."
+安妮没有说什么，只是轻轻地握住了爷爷的手。 | Ani tidak berkata apa-apa, hanya menggenggam tangan Kakek dengan lembut.
+晚上回到家，山山把那只大猫风筝挂在墙上，又让爷爷把小风车放在旁边。 | Malamnya sesampai di rumah, Shanshan menggantung layang-layang kucing besar itu di dinding, lalu meminta Kakek menaruh kincir kecil di sebelahnya.
+窗户开着，风一吹，风车就慢慢地转动起来。 | Jendela terbuka; begitu angin berembus, kincir itu pelan-pelan mulai berputar.
+馒头跳到桌子上，仰着头看了很久，好像也想飞上去。 | Mantou melompat ke meja, menengadah lama sekali, seolah juga ingin terbang ke atas.
+! 父亲 | fùqīn | ayah
+! 去世 | qùshì | meninggal
+! 握 | wò | menggenggam
+! 墙 | qiáng | dinding
+! 窗户 | chuānghu | jendela
+
+? Mengapa Kakek awalnya enggan membuat layang-layang? | *Ayahnya yang dulu mengajarinya sudah meninggal | Dia tidak punya bambu | Dokter melarangnya | Dia tidak suka festival
+? Mengapa Da Wen tidak mengambil alih kedai kopi tua itu? | *Uang perusahaan harus didahulukan untuk proyek desa | Lokasinya buruk | Pemiliknya menolak | Pamannya melarang
+? Apa yang dilakukan Shanshan saat angin kencang datang? | *Memberikan layang-layang cadangan kepada anak yang menangis | Pulang ke rumah | Memotong talinya | Mengambil layang-layang dari danau
