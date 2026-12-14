@@ -1278,7 +1278,7 @@ function tonesView(d) {
       <div class="tone-grid">${ts.map((t, k) => `<div class="tone-col" data-k="${k}"><b class="syl" id="syl${k}">${esc(t.plain)}</b>${t.char ? `<span class="hz">${esc(t.char)}</span>` : ''}
         ${TONE_KEYS.map(([n, mark, name]) => `<button type="button" class="tone-btn t${n}" data-t="${n}" aria-pressed="false" aria-label="Suku kata ${k + 1}: nada ${n === 5 ? 'netral' : n} (${name})">${n === 5 ? '<small>netral</small>' : `${n}<small>${mark}</small>`}</button>`).join('')}</div>`).join('')}</div>
       <button type="button" class="btn primary wide" id="check" disabled>Periksa</button>
-      <p class="muted" style="font-size:13px">Nada ditulis seperti di kamus. Perubahan nada 不 dan 一, serta nada 3 yang dibaca nada 2 sebelum nada 3, juga diterima.</p>
+      <p class="muted" style="font-size:13px">Nada ditulis seperti di kamus. Perubahan nada <span class="hz">不</span> (bù) dan <span class="hz">一</span> (yī), serta nada 3 yang dibaca nada 2 sebelum nada 3, juga diterima.</p>
       <div id="fb"></div></div>`;
     bindPlay(c);
     say(c.h, c.p);
@@ -1569,7 +1569,7 @@ function libraryView(_, __, keep = false) {
       const left = g.items.length - added;
       const desc = g.items[0].desc || '';
       const same = g.items.every((e) => (e.desc || '') === desc);
-      return `<details class="libgroup" data-group="${esc(g.name)}" ${libOpenNow.has(g.name) ? 'open' : ''}><summary><span class="fmark">${folderMark(g.name)}</span><span><b>${esc(g.name)}</b><small>${g.items.length} set · ${words} kata${added ? ` · ${added} ditambahkan` : ''}</small></span></summary>
+      return `<details class="libgroup" data-group="${esc(g.name)}" ${libOpenNow.has(g.name) ? 'open' : ''}><summary><span class="fmark">${folderMark(g.name)}</span><span><h2>${esc(g.name)}</h2><small>${g.items.length} set · ${words} kata${added ? ` · ${added} ditambahkan` : ''}</small></span></summary>
         ${same && desc ? `<p class="help">${esc(desc)}</p>` : ''}
         ${left > 1 ? `<button type="button" class="btn" data-addall="${esc(g.name)}" style="margin:2px 0 10px">${icon('plus')} Tambahkan semua (${left})</button>` : ''}
         <div class="decks rows">${g.items.map((e) => row(e, same)).join('')}</div></details>`;
@@ -2349,8 +2349,8 @@ function wordView(_, raw) {
     const rel = wordsWithChar(WORDS, ch, h, 12);
     return `<div class="q charinfo"><div class="row" style="align-items:center;gap:14px"><span class="hz big1">${hz({ h: ch, p: WORDS.find((x) => x.h === ch)?.p || '' })}</span><div>${gloss(ch) || '<span class="muted">Belum ada di kamus sebagai kata tunggal.</span>'}
       ${radical ? `<div class="muted" style="font-size:14px">Radikal: <span class="hz">${esc(radical)}</span></div>` : ''}</div></div>
-      ${parts.length ? `<div><h3>Komponen</h3><ul class="parts">${parts.map((x) => `<li><span class="pt"><span class="hz">${esc(x)}</span>${role(x) ? `<span class="tag">${role(x)}</span>` : ''}</span>${gloss(x) ? `<span>${gloss(x)}</span>` : ''}</li>`).join('')}</ul></div>` : ''}
-      ${rel.length ? `<div><h3>Kata lain dengan <span class="hz">${esc(ch)}</span></h3><ul class="terms">${rel.map(wordRow).join('')}</ul></div>` : ''}</div>`;
+      ${parts.length ? `<div><h2>Komponen</h2><ul class="parts">${parts.map((x) => `<li><span class="pt"><span class="hz">${esc(x)}</span>${role(x) ? `<span class="tag">${role(x)}</span>` : ''}</span>${gloss(x) ? `<span>${gloss(x)}</span>` : ''}</li>`).join('')}</ul></div>` : ''}
+      ${rel.length ? `<div><h2>Kata lain dengan <span class="hz">${esc(ch)}</span></h2><ul class="terms">${rel.map(wordRow).join('')}</ul></div>` : ''}</div>`;
   };
   app.innerHTML = `${top(h, { kicker: 'Kata', back: '#search' })}<div class="page stack">
     ${readings.length || !WORDS.length ? '' : '<p class="muted">Kata ini belum ada di kamus.</p>'}

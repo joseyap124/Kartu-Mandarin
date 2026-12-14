@@ -15,7 +15,7 @@
   --red: #c8102e; --red-2: #a00d25; --on-red: #fff;
   --bg: #ffffff; --surface: #f6f3f1; --surface-2: #ece7e3; --ink: #1d1715; --mute: #675e59; --line: #e2dcd8;
   --gold: #b97800; --gold-bg: #fff1cc; --ok: #11743f; --ok-bg: #e3f5ea; --bad: #c8102e; --bad-bg: #fde6e9;
-  --t1: #d3121f; --t2: #c96a00; --t3: #13803a; --t4: #1a56c4; --t5: #7a716c;
+  --t1: #d3121f; --t2: #a85800; --t3: #13803a; --t4: #1a56c4; --t5: #6e6560;
   --grid: rgba(200, 16, 46, .28);
   --hz: "Kartu Hanzi", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", "WenQuanYi Zen Hei", sans-serif;
   --top: max(env(safe-area-inset-top, 0px), var(--safe-area-inset-top, 0px));
@@ -160,6 +160,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .tools { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
 .chip { min-height: 40px; padding: 6px 12px; border-radius: 99px; border: 1.5px solid var(--line); background: var(--bg); font-size: 14px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
 .chip[aria-pressed=true] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.chip[aria-pressed=true] .muted { color: inherit; }
 
 /* Learn and test */
 .q { background: var(--surface); border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 14px; }
@@ -215,6 +216,8 @@ details { border: 1.5px solid var(--line); border-radius: 14px; padding: 4px 14p
 details[open] { padding-bottom: 14px; }
 summary { min-height: 44px; display: flex; align-items: center; font-weight: 700; cursor: pointer; }
 .help { font-size: 14px; color: var(--mute); }
+.page p.help, .page p.muted { max-width: 68ch; text-wrap: pretty; }
+.page :is(p, small) a:not([class]) { color: inherit; text-decoration-color: var(--red); text-underline-offset: 3px; }
 code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-size: 14px; overflow-wrap: anywhere; }
 .empty { text-align: center; padding: 30px 10px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .empty .tzg { width: 110px; } .empty .tzg span { font-size: 76px; }
@@ -240,7 +243,7 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
 .big-say { min-height: 52px; padding: 0 22px; }
 .big-say svg { width: 22px; height: 22px; }
 .tone-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 6px 0 12px; }
-.tone-col { display: flex; flex-direction: column; align-items: stretch; gap: 5px; padding: 8px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--surface); min-width: 64px; }
+.tone-col { display: flex; flex-direction: column; align-items: stretch; gap: 5px; padding: 8px; border-radius: 14px; border: 1.5px solid transparent; min-width: 64px; }
 .tone-col .syl { text-align: center; font-size: 18px; }
 .tone-col > .hz { text-align: center; font-size: 22px; color: var(--mute); }
 .tone-col.right { border-color: var(--ok); background: var(--ok-bg); }
@@ -304,7 +307,7 @@ details[open] > summary::after { transform: rotate(-135deg); }
 .worddet .hzbig { font-size: clamp(56px, 18vw, 96px); line-height: 1.1; }
 .worddet .wl { font-size: 17px; }
 .worddet .ex { text-align: left; align-self: stretch; }
-.charinfo h3 { font-size: 15px; margin: 4px 0 8px; }
+.charinfo h2 { font-size: 15px; margin: 4px 0 8px; }
 .charinfo .big1 { font-size: 52px; line-height: 1; }
 .charinfo .p { font-weight: 600; }
 .parts { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
@@ -525,7 +528,7 @@ h2.sec a { margin-left: auto; font-size: 14px; font-weight: 700; color: var(--re
 .folders { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); gap: 10px; }
 .folder { display: flex; gap: 10px; align-items: center; padding: 12px; border: 1.5px solid var(--line); border-radius: 14px; color: inherit; text-decoration: none; background: var(--bg); }
 .folder:hover { border-color: var(--red); }
-.folder b, .libgroup summary b { display: block; font-size: 16px; }
+.folder b, .libgroup summary b, .libgroup summary h2 { display: block; font-size: 16px; font-weight: 700; }
 .folder small, .libgroup summary small { display: block; font-size: 13px; color: var(--mute); font-weight: 500; }
 .folder .tag { margin: 4px 0 0; }
 .fmark { width: 40px; height: 40px; flex: none; border-radius: 10px; background: var(--red); color: #fff; display: grid; place-items: center; font-family: var(--hz); font-size: 22px; font-weight: 700; }
