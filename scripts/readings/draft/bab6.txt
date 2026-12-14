@@ -1383,3 +1383,149 @@
 ? Bagaimana keadaan Nenek Buyut setelah tinggal di panti jompo? | *Dia jauh lebih bahagia dan populer | Dia sering sakit | Dia ingin pulang | Dia jarang berbicara
 ? Bagaimana Nenek Buyut mengenal Kakek Buyut? | *Kakek Buyut memperbaiki mesinnya di pabrik tekstil | Mereka bertetangga | Mereka sekelas di sekolah | Dijodohkan oleh ayahnya
 ? Apa yang dilakukan Lele menjelang akhir pesta? | *Merekam video cerita Nenek Buyut untuk tugas sekolah | Pulang lebih dulu | Bermain gim | Bertengkar dengan ibunya
+
+@ b6-11 | 咖啡园里的数字 | Angka-angka di kebun kopi
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 北京 | Běijīng | Beijing
+! 咖啡园 | kāfēiyuán | kebun kopi
+四月，大文和安妮带着山山去了一趟云南。 | Bulan April, Da Wen dan Ani membawa Shanshan pergi ke Yunnan.
+这是山山第一次坐飞机，也是安妮第一次以“老板娘”的身份去看舅舅村子里的咖啡园。 | Ini pertama kalinya Shanshan naik pesawat, dan juga pertama kalinya Ani mengunjungi kebun kopi di desa Paman dengan status sebagai "istri bos".
+两年前，一场山体滑坡毁了村里一大半的咖啡树，大文的公司帮村子重{chóng}建了咖啡园。 | Dua tahun lalu, sebuah tanah longsor menghancurkan lebih dari separuh pohon kopi di desa, dan perusahaan Da Wen membantu desa itu membangun kembali kebun kopinya.
+现在，新种的树已经开始结果了，舅舅特别邀请他们来看看。 | Sekarang pohon yang baru ditanam sudah mulai berbuah, dan Paman secara khusus mengundang mereka datang melihat.
+! 趟 | tàng | kali (perjalanan)
+! 老板娘 | lǎobǎnniáng | istri bos
+! 身份 | shēnfèn | status
+! 村子 | cūnzi | desa
+! 山体滑坡 | shāntǐ huápō | tanah longsor
+! 毁 | huǐ | menghancurkan
+! 结果 | jiēguǒ | berbuah
+
+舅舅在机场接他们，头上戴着一顶旧草帽，脸晒得黑黑的。 | Paman menjemput mereka di bandara; di kepalanya ada sebuah topi jerami tua, dan wajahnya hitam terbakar matahari.
+从机场到村子要开四个小时的车，路越走越窄，最后只能走一条土路。 | Dari bandara ke desa harus menyetir empat jam; jalannya makin lama makin sempit, dan akhirnya hanya bisa melalui jalan tanah.
+一路上，舅舅不停地{de}介绍村里的变化。 | Sepanjang jalan, Paman tak henti-hentinya menceritakan perubahan di desa.
+他说，村里共计一百二十户人家，以前种咖啡的只有三成，现在占了七成。 | Dia berkata, desa itu berjumlah total seratus dua puluh rumah tangga; dulu yang menanam kopi hanya tiga puluh persen, sekarang mencapai tujuh puluh persen.
+咖啡在村里收入中的比重，也从百分之二十多涨到了百分之六十。 | Porsi kopi dalam pendapatan desa juga naik dari dua puluh lebih persen menjadi enam puluh persen.
+“去年比前年又高了八个百分点！”舅舅说这句的时候，声音特别大。 | "Tahun lalu naik delapan poin persentase lagi dibanding tahun sebelumnya!" Saat mengucapkan kalimat ini, suara Paman sangat keras.
+! 草帽 | cǎomào | topi jerami
+! 晒 | shài | terbakar matahari
+! 窄 | zhǎi | sempit
+! 土路 | tǔlù | jalan tanah
+! 收入 | shōurù | pendapatan
+! 涨 | zhǎng | naik
+
+到了村子，安妮简直不敢相信自己的眼睛。 | Setibanya di desa, Ani hampir tidak percaya dengan matanya.
+两年前她来的时候，到处是倒下的树和泥土；现在，整座山都是绿色的，成千上万棵咖啡树一排一排地{de}站在山坡上。 | Dua tahun lalu ketika dia datang, di mana-mana ada pohon tumbang dan lumpur; sekarang seluruh gunung hijau, puluhan ribu pohon kopi berdiri berbaris di lereng gunung.
+村口还{hái}盖了一栋两层的小楼，是新的咖啡加工厂。 | Di pintu masuk desa juga dibangun sebuah gedung kecil dua lantai, yaitu pabrik pengolahan kopi yang baru.
+舅舅说：“这栋楼也是用你们公司的钱盖的，村里人都叫它‘北京楼’。” | Paman berkata, "Gedung ini juga dibangun dengan uang perusahaan kalian; orang desa semua menyebutnya 'Gedung Beijing'."
+大文有点儿不好意思：“我们只是出了一点儿钱，活儿都是你们干的。” | Da Wen agak malu, "Kami hanya mengeluarkan sedikit uang; pekerjaannya semua kalian yang melakukan."
+! 简直 | jiǎnzhí | hampir, sungguh
+! 泥土 | nítǔ | lumpur, tanah
+! 排 | pái | baris
+! 山坡 | shānpō | lereng gunung
+! 盖 | gài | membangun
+! 加工厂 | jiāgōngchǎng | pabrik pengolahan
+! 活儿 | huór | pekerjaan
+
+第二天一早，舅舅带他们去看咖啡树。 | Keesokan paginya, Paman membawa mereka melihat pohon kopi.
+树上挂着一串一串红色的果子，像小小的樱桃。 | Di pohon tergantung untaian-untaian buah merah, seperti ceri kecil.
+舅舅摘下一颗，让山山拿着。山山闻了闻，想放进嘴里，被安妮一把拦住了。 | Paman memetik sebutir dan menyuruh Shanshan memegangnya. Shanshan mengendusnya dan ingin memasukkannya ke mulut, tapi langsung dicegah Ani.
+舅舅拿出一把旧尺子，测量了一下树的高度：“四尺五寸，正好。 | Paman mengeluarkan sebuah penggaris tua dan mengukur tinggi pohon, "Empat chi lima cun, pas.
+太高了不好摘，太矮了果子少。” | Terlalu tinggi sulit dipetik, terlalu pendek buahnya sedikit."
+安妮问：“一尺是多少？” | Ani bertanya, "Satu chi itu berapa?"
+大文说：“大概三十三厘米。现在城里人都用米，只有老人还{hái}说尺和寸。” | Da Wen berkata, "Kira-kira tiga puluh tiga sentimeter. Sekarang orang kota semua memakai meter; hanya orang tua yang masih menyebut chi dan cun."
+! 果子 | guǒzi | buah
+! 樱桃 | yīngtáo | ceri
+! 摘 | zhāi | memetik
+! 颗 | kē | butir
+! 闻 | wén | mengendus
+! 拦 | lán | mencegah
+! 尺子 | chǐzi | penggaris
+! 高度 | gāodù | tinggi
+! 矮 | ǎi | pendek
+! 厘米 | límǐ | sentimeter
+
+舅舅说，种咖啡最怕的是天气。 | Paman berkata, yang paling ditakuti dalam menanam kopi adalah cuaca.
+雨太少，果子长不大；雨太多，又容易生病。 | Kalau hujan terlalu sedikit, buahnya tidak bisa besar; kalau hujan terlalu banyak, mudah terkena penyakit.
+他每天都要看天气预报，记下每天的降雨量，精确到毫米。 | Setiap hari dia melihat prakiraan cuaca dan mencatat curah hujan harian, tepat sampai milimeter.
+“预报说明天下雨的概率是百分之七十，那我们今天就得把这片摘完。” | "Prakiraan bilang peluang hujan besok tujuh puluh persen, jadi hari ini kita harus selesai memetik petak ini."
+浇水的次数也有讲究，旱季一个星期两次，雨季就不用浇了。 | Frekuensi menyiram juga ada aturannya: musim kemarau dua kali seminggu, musim hujan tidak perlu disiram.
+! 天气预报 | tiānqì yùbào | prakiraan cuaca
+! 降雨量 | jiàngyǔliàng | curah hujan
+! 精确 | jīngquè | tepat
+! 浇水 | jiāoshuǐ | menyiram
+! 讲究 | jiǎngjiu | aturan, seluk-beluk
+! 旱季 | hànjì | musim kemarau
+! 雨季 | yǔjì | musim hujan
+
+下午，他们去了加工厂。 | Sore harinya mereka pergi ke pabrik pengolahan.
+工人们把摘下来的果子去皮、洗干净、晒干，最后要给豆子分级。 | Para pekerja mengupas buah yang dipetik, mencucinya bersih, menjemurnya sampai kering, dan terakhir biji kopinya harus dikelompokkan berdasarkan tingkatan.
+分级主要看豆子的尺寸：工人把豆子倒在一个有很多小洞的筛子上，大的留在上面，小的掉下去。 | Pengelompokan terutama dilihat dari ukuran bijinya: pekerja menuang biji kopi ke saringan dengan banyak lubang kecil; yang besar tertinggal di atas, yang kecil jatuh ke bawah.
+最大的豆子超过七毫米，是最高的等级，价钱比最低等级的贵一倍。 | Biji terbesar melebihi tujuh milimeter, termasuk tingkatan tertinggi, dan harganya dua kali lipat lebih mahal daripada tingkatan terendah.
+舅舅说：“以前我们不懂这些，好的坏的混在一起卖，城里来的人随便说一个价钱，我们就卖了。 | Paman berkata, "Dulu kami tidak paham hal-hal ini; yang bagus dan yang jelek dicampur lalu dijual, orang dari kota memberi harga seenaknya, kami pun menjualnya.
+现在分了级，好豆子的价格加倍了，大家的收入也跟着倍增。” | Sekarang setelah dikelompokkan, harga biji yang bagus naik dua kali lipat, dan pendapatan semua orang pun ikut berlipat ganda."
+! 去皮 | qùpí | mengupas
+! 晒干 | shàigān | menjemur sampai kering
+! 豆子 | dòuzi | biji
+! 倒 | dào | menuang
+! 洞 | dòng | lubang
+! 筛子 | shāizi | saringan
+! 混 | hùn | mencampur
+
+晚上，舅舅请他们品尝今年的新豆子。 | Malam harinya, Paman mengajak mereka mencicipi biji kopi baru tahun ini.
+他用一个小秤称了十五克咖啡粉，又用量杯倒了二百五十毫升热水，动作非常认真。 | Dia menimbang lima belas gram bubuk kopi dengan timbangan kecil, lalu menuang dua ratus lima puluh mililiter air panas dengan gelas takar; gerakannya sangat cermat.
+咖啡一滴一滴地{de}流下来，满屋子都是香味。 | Kopi menetes setetes demi setetes, dan seluruh ruangan dipenuhi aroma harum.
+大文喝了一口，闭上眼睛，半天没有说话。 | Da Wen minum seteguk, memejamkan mata, dan lama tidak berbicara.
+然后他说：“这是我喝过最好的云南咖啡。” | Lalu dia berkata, "Ini kopi Yunnan terbaik yang pernah kuminum."
+舅舅高兴得像个孩子，又拉着大文下了两局象棋，结果一局也没有赢。 | Paman begitu senang seperti anak kecil; dia lalu mengajak Da Wen main dua babak catur gajah, dan ternyata tidak menang satu babak pun.
+! 秤 | chèng | timbangan
+! 称 | chēng | menimbang
+! 克 | kè | gram
+! 粉 | fěn | bubuk
+! 量杯 | liángbēi | gelas takar
+! 倒 | dào | menuang
+! 香味 | xiāngwèi | aroma harum
+! 象棋 | xiàngqí | catur gajah
+! 赢 | yíng | menang
+
+第三天，安妮带着山山在村子里走了走。 | Hari ketiga, Ani mengajak Shanshan berjalan-jalan di desa.
+村里的孩子们从来没有见过外国人，一开始都躲在门后面偷偷看她。 | Anak-anak desa belum pernah melihat orang asing; awalnya mereka semua bersembunyi di balik pintu dan mengintipnya diam-diam.
+后来有一个胆子大的女孩儿走过来，问她：“阿姨，你是从哪儿来的？” | Kemudian seorang gadis kecil yang berani menghampiri dan bertanya kepadanya, "Tante, Tante dari mana?"
+安妮说：“我是从印度尼西亚来的，那里也种咖啡。” | Ani berkata, "Tante dari Indonesia; di sana juga menanam kopi."
+女孩儿很吃惊：“外国也有咖啡？我还{hái}以为只有我们村有呢！” | Gadis itu sangat terkejut, "Di luar negeri juga ada kopi? Kukira hanya desa kami yang punya!"
+安妮哈哈大笑，在地上画了一张世界地图，告诉她们咖啡是从非洲来的，后来才{cái}传到亚洲和美洲。 | Ani tertawa terbahak-bahak, lalu menggambar peta dunia di tanah dan memberi tahu mereka bahwa kopi berasal dari Afrika, lalu baru menyebar ke Asia dan Amerika.
+孩子们越来越多，围成了一个圈，连山山也坐在中间，好像在认真听课。 | Anak-anak makin banyak dan membentuk lingkaran; bahkan Shanshan pun duduk di tengah, seolah sedang mendengarkan pelajaran dengan serius.
+最后，安妮教她们用印度尼西亚语说“咖啡”和“谢谢”。 | Terakhir, Ani mengajari mereka mengucapkan "kopi" dan "terima kasih" dalam bahasa Indonesia.
+孩子们学得很快，一边跑一边喊，整个村子都听得见。 | Anak-anak cepat belajar; mereka berlari sambil berteriak, sampai seluruh desa bisa mendengarnya.
+村里的小学只有两个老师，一个教语文，一个教数学，音乐和外语都没有人教。 | Sekolah dasar di desa itu hanya punya dua guru, satu mengajar bahasa Mandarin, satu mengajar matematika; musik dan bahasa asing tidak ada yang mengajar.
+安妮心里有了一个想法：也许以后每年放假的时候，她可以带学生来这里，给孩子们上上课。 | Ani pun mendapat sebuah gagasan: mungkin nanti setiap liburan, dia bisa membawa mahasiswanya ke sini untuk mengajar anak-anak.
+! 胆子 | dǎnzi | keberanian
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 印度尼西亚语 | Yìndùníxīyàyǔ | bahasa Indonesia
+! 地图 | dìtú | peta
+! 非洲 | Fēizhōu | Afrika
+! 亚洲 | Yàzhōu | Asia
+! 美洲 | Měizhōu | Amerika
+! 围 | wéi | mengelilingi
+! 圈 | quān | lingkaran
+! 语文 | yǔwén | pelajaran bahasa Mandarin
+
+睡觉以前，大文和舅舅认真地{de}谈了一番。 | Sebelum tidur, Da Wen berbicara dengan serius bersama Paman.
+舅舅担心，咖啡的价格每年变化的幅度太大，今年好卖，明年也许就卖不出去了。 | Paman khawatir harga kopi setiap tahun berubah terlalu besar; tahun ini laku, tahun depan mungkin tidak bisa terjual.
+大文说，他打算跟村里签一个五年的合同，价格固定，每年最多只能上下变化百分之十。 | Da Wen berkata, dia berencana menandatangani kontrak lima tahun dengan desa; harganya tetap, dan setiap tahun hanya boleh naik atau turun paling banyak sepuluh persen.
+“这样，咖啡卖得好，大家多挣一点儿；卖得不好，也不会亏太多。” | "Dengan begitu, kalau kopinya laku, semua orang mendapat sedikit lebih banyak; kalau tidak laku, juga tidak akan rugi terlalu banyak."
+舅舅听了，点点头，又摇摇头：“你这么做，你自己的风险就大了。” | Paman mendengarkan, mengangguk, lalu menggeleng, "Kalau kamu begini, risikomu sendiri jadi besar."
+大文笑着说：“我们住在北京的四环外，你们住在山里，可是我们是一家人。一家人的风险，就该一起分担。” | Da Wen berkata sambil tersenyum, "Kami tinggal di luar lingkar keempat Beijing, kalian tinggal di gunung, tapi kita satu keluarga. Risiko satu keluarga memang harus ditanggung bersama."
+! 签 | qiān | menandatangani
+! 合同 | hétong | kontrak
+! 固定 | gùdìng | tetap
+! 挣 | zhèng | mendapat (uang)
+! 亏 | kuī | rugi
+! 风险 | fēngxiǎn | risiko
+! 四环 | sìhuán | jalan lingkar keempat
+! 分担 | fēndān | menanggung bersama
+? Berapa persen keluarga di desa yang sekarang menanam kopi? | *Tujuh puluh persen | Tiga puluh persen | Enam puluh persen | Seratus persen
+? Bagaimana biji kopi dikelompokkan di pabrik? | *Berdasarkan ukurannya dengan saringan | Berdasarkan warnanya | Berdasarkan beratnya | Berdasarkan pohonnya
+? Apa usul Da Wen kepada Paman? | *Kontrak lima tahun dengan harga tetap | Menjual kebun kopi | Membuka pabrik di Beijing | Menanam teh
