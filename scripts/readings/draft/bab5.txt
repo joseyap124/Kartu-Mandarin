@@ -3713,3 +3713,98 @@
 ? Apa yang membuat Da Wen terkejut di Jakarta? | *Kondisi lalu lintas dengan banyak sepeda motor | Makanannya pedas | Bahasa Indonesianya | Gedung-gedung tinggi
 ? Apa yang terjadi di tengah pernikahan? | *Hujan lebat lalu berhenti dan muncul pelangi | Listrik padam | Pengantin terlambat | Musik berhenti
 ? Apa gagasan Da Wen setelah mengunjungi kebun kopi? | *Saling membawa kopi Indonesia ke Beijing dan kopi Yunnan ke Jakarta | Membuka hotel | Pindah ke Jakarta | Menanam kopi di Beijing
+
+@ b5-43 | 大文的决定 | Keputusan Da Wen
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 王总 | Wáng zǒng | Direktur Wang
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 北京 | Běijīng | Beijing
+从印度尼西亚回来以后，大文常常一个_人坐在阳台上想事情。 | Sejak kembali dari Indonesia, Da Wen sering duduk sendirian di balkon memikirkan sesuatu.
+安妮知道他在想什么：要不要离开公司，跟她一起把咖啡的生意做大。 | Ani tahu apa yang dia pikirkan: perlu tidaknya keluar dari perusahaan dan bersama dia membesarkan usaha kopi.
+大文在公司已经工作了六年，现在是技术经理，收入不错，工作也稳定。 | Da Wen sudah bekerja enam tahun di perusahaan; sekarang dia manajer teknik, pendapatannya lumayan, pekerjaannya pun stabil.
+他说：“毕竟这是一个很大的风险。如果失败了，我们的生活必然会受到影响。” | Dia berkata, "Bagaimanapun ini risiko yang sangat besar. Kalau gagal, hidup kita pasti akan terdampak."
+! 阳台 | yángtái | balkon
+! 生意 | shēngyi | usaha
+! 技术 | jìshù | teknik
+! 经理 | jīnglǐ | manajer
+! 收入 | shōurù | pendapatan
+! 失败 | shībài | gagal
+! 影响 | yǐngxiǎng | memengaruhi
+
+安妮没有催他。 | Ani tidak mendesaknya.
+她知道，这样的决定必须由他本人来决定，别人不能替他。 | Dia tahu keputusan seperti ini harus diambil oleh dirinya sendiri; orang lain tidak bisa menggantikannya.
+她只{zhǐ}是说：“你曾经跟我说过{guo}，你最大的梦想是做一件对很多人有用的事。 | Dia hanya berkata, "Kamu pernah bilang kepadaku, impian terbesarmu adalah melakukan sesuatu yang berguna bagi banyak orang.
+不管你选择什么，我都支持你。反正我们是一家人。” | Apa pun yang kamu pilih, aku mendukungmu. Toh kita satu keluarga."
+! 必须 | bìxū | harus
+! 由 | yóu | oleh
+! 梦想 | mèngxiǎng | impian
+! 选择 | xuǎnzé | memilih
+! 支持 | zhīchí | mendukung
+
+一个星期以后，大文去找了阿强。 | Seminggu kemudian, Da Wen pergi menemui A Qiang.
+阿强两年前离开公司，自己开了一家小公司，那时候他们约好“两年后见”。 | Dua tahun lalu A Qiang keluar dari perusahaan dan membuka perusahaan kecil sendiri; saat itu mereka berjanji "bertemu lagi dua tahun kemudian".
+阿强的公司现在处于发展得最快的时候，员工从三个_人变成_了三十个。 | Perusahaan A Qiang sekarang sedang berada di masa perkembangan tercepat; karyawannya dari tiga orang bertambah menjadi tiga puluh.
+他说：“自己做老板，收入或许没有以前多，可是每一天都是为自己的梦想工作。 | Dia berkata, "Menjadi bos sendiri, pendapatannya mungkin tidak sebanyak dulu, tapi setiap hari bekerja untuk impian sendiri.
+最难的不是钱，是开始。很多人想了很多年，却从不开始。” | Yang paling sulit bukan uang, tapi memulai. Banyak orang berpikir bertahun-tahun, tapi tidak pernah memulai."
+大文听了，仿佛一下子看清楚了自己要走的路。 | Mendengarnya, Da Wen seolah-olah langsung melihat dengan jelas jalan yang harus dia tempuh.
+! 发展 | fāzhǎn | berkembang
+! 员工 | yuángōng | karyawan
+! 老板 | lǎobǎn | bos
+
+第二天，大文急忙去找王总，把自己的想法说了。 | Keesokan harinya Da Wen bergegas menemui Direktur Wang dan menyampaikan pemikirannya.
+他以为王总会生气，没有想到王总果然像大家说的那样，是一个极其开明的人。 | Dia kira Direktur Wang akan marah; ternyata Direktur Wang memang seperti yang dikatakan orang-orang, seorang yang sangat berpikiran terbuka.
+王总说：“我跟你说，我的确舍不得你走。可是年轻人有自己的梦想，这是好事。 | Direktur Wang berkata, "Kukatakan padamu, aku memang berat melepasmu. Tapi anak muda punya impiannya sendiri, ini hal yang baik.
+本公司以后也想往国际化的方向发展，我们会大力支持你，或是投一点儿钱，或是帮你找客户。” | Perusahaan kami ke depannya juga ingin berkembang ke arah internasional; kami akan mendukungmu sepenuhnya, entah dengan menanamkan sedikit modal, atau membantu mencarikan pelanggan."
+大文没有想到会是这样的结果，反而有点儿不知道说什么了。 | Da Wen tidak menyangka hasilnya akan begini; malah dia jadi agak tidak tahu harus berkata apa.
+他站起来，用力地{de}握了握王总的手，说：“谢谢您这六年对我的照顾。” | Dia berdiri, menjabat tangan Direktur Wang erat-erat, dan berkata, "Terima kasih atas bimbingan Bapak selama enam tahun ini."
+! 开明 | kāimíng | berpikiran terbuka
+! 舍不得 | shěbude | berat melepas
+! 国际 | guójì | internasional
+! 方向 | fāngxiàng | arah
+! 客户 | kèhù | pelanggan
+
+消息传出去以后，同事们纷纷来跟大文告别。 | Setelah kabar itu tersebar, rekan-rekan kerja berbondong-bondong datang berpamitan dengan Da Wen.
+大多数人都祝他成功，只{zhǐ}有个别的人觉得他过于冒险。 | Sebagian besar mendoakan dia sukses; hanya segelintir orang yang merasa dia terlalu nekat.
+一个老同事说：“离开大公司，就等于从头开始。你要想好，不然以后后悔就来不及了。” | Seorang rekan senior berkata, "Keluar dari perusahaan besar sama saja dengan mulai dari nol. Pikirkan baik-baik; kalau tidak, nanti menyesal pun sudah terlambat."
+大文说：“想好了。如果开始的困难大于我想象的，我也不怕。” | Da Wen berkata, "Sudah. Sekalipun kesulitan di awal lebih besar dari yang kubayangkan, aku tidak takut."
+最后一天_下班的时候，大家在办公室给他办了一个小小的告别会。 | Pada hari terakhir saat pulang kerja, semua orang mengadakan pesta perpisahan kecil untuknya di kantor.
+那天的夕阳格外美，大文走出公司大楼，向后看了一眼，然后便大步向前走了。 | Matahari senja hari itu sangat indah; Da Wen keluar dari gedung perusahaan, menoleh sekali, lalu melangkah maju dengan langkah besar.
+! 同事 | tóngshì | rekan kerja
+! 告别 | gàobié | berpamitan
+! 成功 | chénggōng | sukses
+! 冒险 | màoxiǎn | nekat, mengambil risiko
+! 困难 | kùnnan | kesulitan
+! 办公室 | bàngōngshì | kantor
+! 夕阳 | xīyáng | matahari senja
+! 大楼 | dàlóu | gedung
+
+一月，大文和安妮的新公司成立了。 | Bulan Januari, perusahaan baru Da Wen dan Ani resmi berdiri.
+两个_人分工很清楚：大文负责网站及客户，安妮负责咖啡和故事。 | Pembagian tugas keduanya sangat jelas: Da Wen bertanggung jawab atas situs web dan pelanggan, Ani bertanggung jawab atas kopi dan cerita.
+他们各自有各自的长处，彼此信任，从而让公司在第一个月就有了收入。 | Masing-masing punya kelebihan sendiri, dan saling percaya; dengan demikian perusahaan sudah punya pendapatan di bulan pertama.
+有_时候，大文需要单独去云南或者雅加达出差，安妮就独自在北京管店。 | Kadang Da Wen perlu pergi sendiri ke Yunnan atau Jakarta untuk dinas, dan Ani mengurus toko sendirian di Beijing.
+刚好那个学期安妮的博士课不多，她觉得时间刚好够用。 | Kebetulan semester itu kuliah doktor Ani tidak banyak; dia merasa waktunya pas cukup.
+第一个月，他们从印度尼西亚进了五百公斤咖啡豆，三个星期就卖完了。 | Bulan pertama, mereka mendatangkan lima ratus kilogram biji kopi dari Indonesia; dalam tiga minggu sudah habis terjual.
+很多客人说，以前只{zhǐ}知道云南有咖啡，不知道印度尼西亚的咖啡也这么好喝。 | Banyak pelanggan bilang dulu mereka hanya tahu Yunnan punya kopi, tidak tahu kopi Indonesia juga seenak ini.
+雅加达那边，丽莎也帮他们找了几家咖啡店，愿意试试云南的咖啡。 | Di Jakarta, Lisa juga membantu mencarikan beberapa kedai kopi yang mau mencoba kopi Yunnan.
+! 进 | jìn | mendatangkan (barang)
+! 公斤 | gōngjīn | kilogram
+! 豆 | dòu | biji
+! 丽莎 | Lìshā | Lisa (nama orang)
+她对大文说：“我们以前在两个公司，现在在同一个公司，你说这算不算一种进步？” | Dia berkata kepada Da Wen, "Dulu kita di dua perusahaan, sekarang di satu perusahaan; menurutmu ini termasuk kemajuan atau bukan?"
+大文笑着说：“这必是最大的进步，因为现在我的老板是你。” | Da Wen tersenyum dan berkata, "Ini pasti kemajuan terbesar, karena sekarang bosku adalah kamu."
+! 成立 | chénglì | berdiri (didirikan)
+! 分工 | fēngōng | pembagian tugas
+! 负责 | fùzé | bertanggung jawab
+! 网站 | wǎngzhàn | situs web
+! 长处 | chángchu | kelebihan
+! 信任 | xìnrèn | percaya
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 雅加达 | Yǎjiādá | Jakarta
+! 出差 | chūchāi | dinas
+! 学期 | xuéqī | semester
+! 后悔 | hòuhuǐ | menyesal
+? Mengapa Da Wen ragu untuk keluar dari perusahaan? | *Karena itu risiko besar dan hidup mereka bisa terdampak | Karena Ani tidak setuju | Karena gajinya kecil | Karena dia akan dipromosikan
+? Bagaimana reaksi Direktur Wang? | *Dia mendukung dan menawarkan bantuan | Dia marah | Dia menaikkan gaji Da Wen | Dia memecat Da Wen
+? Bagaimana pembagian tugas Da Wen dan Ani? | *Da Wen mengurus situs web dan pelanggan, Ani mengurus kopi dan cerita | Keduanya mengurus kopi | Ani mengurus situs web | Da Wen mengurus toko sendirian
