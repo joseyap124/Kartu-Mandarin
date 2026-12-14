@@ -1252,3 +1252,134 @@
 ? Mengapa biji kopi dari Yunnan terlambat? | *Musim dingin datang awal dan salju lebat membuat jalan sulit dilalui | Sopirnya sakit | Pak Hasan membatalkan pesanan | Kopinya belum dipanen
 ? Bagaimana tanggapan Pak Hasan setelah Da Wen menjelaskan situasinya? | *Dia mengizinkan memakai biji kopi Hainan dan memperpanjang batas waktu | Dia membatalkan kontrak | Dia meminta ganti rugi | Dia tidak membalas
 ? Apa yang dilewatkan Da Wen karena pulang larut? | *Pertama kali Shanshan memanggil "Papa" | Ulang tahun Shanshan | Langkah pertama Shanshan | Kunjungan Pak Hasan
+
+@ b6-10 | 太奶奶的青春 | Masa muda Nenek Buyut
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 刘军 | Liú Jūn | Liu Jun (nama orang)
+! 小雨 | Xiǎoyǔ | Xiaoyu (nama orang)
+! 乐乐 | Lèle | Lele (nama orang)
+! 太奶奶 | tàinǎinai | nenek buyut
+! 太爷爷 | tàiyéye | kakek buyut
+! 山东 | Shāndōng | Shandong (provinsi)
+! 天津 | Tiānjīn | Tianjin (kota)
+! 北京 | Běijīng | Beijing
+三月上旬，是太奶奶九十二岁的生日。 | Awal Maret adalah ulang tahun Nenek Buyut yang kesembilan puluh dua.
+往年，大家都是在她的老院子里过生日，今年她住在养老院，大伙儿就商量在养老院给她办一个小小的生日会。 | Pada tahun-tahun sebelumnya, semua orang merayakan ulang tahunnya di halaman tuanya; tahun ini dia tinggal di panti jompo, jadi semua orang sepakat mengadakan pesta ulang tahun kecil untuknya di panti jompo.
+养老院的负责人很支持，给他们安排了一间活动室，还{hái}说别的老人也可以一起来热闹热闹。 | Penanggung jawab panti jompo sangat mendukung; dia menyiapkan sebuah ruang kegiatan untuk mereka, dan berkata lansia lainnya juga boleh ikut meramaikan.
+! 活动室 | huódòngshì | ruang kegiatan
+! 许 | xǔ | mengucapkan (permohonan)
+! 愿 | yuàn | permohonan
+! 句子 | jùzi | kalimat
+! 婚纱照 | hūnshāzhào | foto pranikah
+! 请帖 | qǐngtiě | undangan
+! 印 | yìn | mencetak
+! 请假 | qǐngjià | mengambil cuti
+! 手表 | shǒubiǎo | jam tangan
+! 拍 | pāi | memotret
+
+太奶奶住进养老院已经快一年了。 | Nenek Buyut sudah hampir setahun tinggal di panti jompo.
+起初，大家都担心她不习惯，可是事实证明，她比先前在家里的时候快乐多了。 | Pada mulanya semua orang khawatir dia tidak terbiasa, tapi kenyataan membuktikan dia jauh lebih bahagia daripada ketika dulu tinggal di rumah.
+原先她一个人在家，一天也说不了几句；现在每天_上午跟别的老太太打牌，下午学唱京剧，晚上还{hái}看电视剧。 | Dulu dia sendirian di rumah, sehari tidak sampai berbicara beberapa kalimat; sekarang setiap pagi dia main kartu dengan nenek-nenek lain, sore belajar menyanyi opera Beijing, malamnya masih menonton serial televisi.
+护士说，她是这里最受欢迎的老人，大家都叫她“老班长”。 | Perawat berkata, dia lansia paling populer di sini; semua orang memanggilnya "Ketua Kelas Senior".
+! 证明 | zhèngmíng | membuktikan
+! 打牌 | dǎpái | main kartu
+! 京剧 | jīngjù | opera Beijing
+! 电视剧 | diànshìjù | serial televisi
+! 受欢迎 | shòu huānyíng | populer, disukai
+! 班长 | bānzhǎng | ketua kelas
+
+生日会那天，来的人不少。 | Pada hari pesta ulang tahun itu, yang datang tidak sedikit.
+刘军和小雨也来了，他们的婚礼定在五月下旬，眼看就只剩两个多月了。 | Liu Jun dan Xiaoyu juga datang; pernikahan mereka ditetapkan pada akhir Mei, sebentar lagi tinggal dua bulan lebih.
+小雨说，婚礼的前期准备已经差不多了，饭店订好了，请帖也印好了，三月中旬他们还{hái}要去拍婚纱照。 | Xiaoyu berkata, persiapan tahap awal pernikahan sudah hampir selesai: restoran sudah dipesan, undangan sudah dicetak, dan pertengahan Maret mereka masih akan memotret foto pranikah.
+刘军这次只请了三天假，说话的时候不时看看手表，好像总是在算时间。 | Kali ini Liu Jun hanya mengambil cuti tiga hari; saat berbicara dia sesekali melihat jam tangannya, seolah selalu menghitung waktu.
+舅舅家的外甥乐乐也来了，他今年十四岁，正是青春期，个子长得比他妈妈还{hái}高，可是什么也不爱说。 | Lele, keponakan dari keluarga Paman, juga datang; dia tahun ini berusia empat belas tahun, sedang masa puber; badannya tumbuh lebih tinggi daripada ibunya, tapi sama sekali tidak suka bicara.
+他一进门就找了个角落坐下，拿出手机开始打游戏，谁跟他说话，他就“哦”一声。 | Begitu masuk, dia mencari sudut untuk duduk, mengeluarkan ponsel dan mulai bermain gim; siapa pun yang mengajaknya bicara, dia hanya menjawab "hmm".
+他妈妈小声对安妮说：“这孩子日前跟我吵了一架，到现在还{hái}在生气呢。” | Ibunya berbisik kepada Ani, "Anak ini beberapa hari lalu bertengkar denganku, sampai sekarang masih marah."
+! 个子 | gèzi | tinggi badan
+! 角落 | jiǎoluò | sudut
+! 游戏 | yóuxì | gim
+! 哦 | ò | oh
+! 吵架 | chǎojià | bertengkar
+
+蛋糕上点了九根蜡烛，一根代表十岁，另外两根小的代表两岁。 | Di atas kue dinyalakan sembilan batang lilin, satu batang mewakili sepuluh tahun, ditambah dua batang kecil yang mewakili dua tahun.
+太奶奶许了一个愿，一口气就把蜡烛都吹灭了，大家都鼓掌。 | Nenek Buyut mengucapkan permohonan, lalu meniup semua lilin dalam satu tarikan napas, dan semua orang bertepuk tangan.
+小雨问她：“太奶奶，您许的什么愿？” | Xiaoyu bertanya kepadanya, "Nenek Buyut, Nenek memohon apa?"
+太奶奶笑着说：“我这把年纪了，还{hái}能许什么愿？就是希望往后的日子，你们都平平安安的。” | Nenek Buyut berkata sambil tersenyum, "Di usiaku ini, masih bisa memohon apa? Hanya berharap hari-hari ke depannya kalian semua selamat dan sejahtera."
+! 蜡烛 | làzhú | lilin
+! 代表 | dàibiǎo | mewakili
+! 许愿 | xǔyuàn | mengucapkan permohonan
+! 吹灭 | chuīmiè | meniup padam
+
+吃蛋糕的时候，小雨请太奶奶讲讲她年轻时候的事。 | Saat makan kue, Xiaoyu meminta Nenek Buyut bercerita tentang masa mudanya.
+太奶奶想了片刻，好像一瞬间回到了七十年前。 | Nenek Buyut berpikir sejenak, seolah dalam sekejap kembali ke tujuh puluh tahun lalu.
+她说，她十八岁那年，在天津的一家纺织厂当工人。 | Dia berkata, pada tahun dia berusia delapan belas, dia bekerja sebagai buruh di sebuah pabrik tekstil di Tianjin.
+那时候，工人每天要工作十个钟头，清晨五点起床，深夜才{cái}能睡觉。 | Waktu itu, buruh setiap hari harus bekerja sepuluh jam, bangun pagi-pagi buta pukul lima, dan baru bisa tidur larut malam.
+机器日夜不停，工人们分成三班，一个周期是一个星期。 | Mesinnya berjalan siang dan malam tanpa henti; para buruh dibagi menjadi tiga giliran, dan satu siklusnya seminggu.
+“苦是苦，可是那是我的青春啊，”太奶奶说，“我们一群小姑娘，下了班就一起去河边唱歌，觉得日子过得特别有意思。” | "Susah memang susah, tapi itulah masa mudaku," kata Nenek Buyut, "kami sekelompok gadis muda, selesai kerja bersama-sama pergi ke tepi sungai bernyanyi, dan merasa hari-hari terasa sangat menyenangkan."
+! 纺织厂 | fǎngzhīchǎng | pabrik tekstil
+! 工人 | gōngrén | buruh
+! 机器 | jīqì | mesin
+! 班 | bān | giliran kerja
+! 群 | qún | kelompok
+
+就在那个时候，她认识了太爷爷。 | Pada saat itulah dia mengenal Kakek Buyut.
+太爷爷是厂里修机器的，比她大三岁，长得不高，也不爱说话，可是人特别好。 | Kakek Buyut bertugas memperbaiki mesin di pabrik; dia tiga tahun lebih tua darinya, tidak tinggi, tidak banyak bicara, tapi orangnya sangat baik.
+有一次，太奶奶的机器坏了，急得直哭，太爷爷二话不说，在旁边修了两个钟头，一直修到深夜。 | Suatu kali, mesin Nenek Buyut rusak dan dia sampai menangis karena cemas; Kakek Buyut tanpa banyak bicara memperbaikinya di sampingnya selama dua jam, sampai larut malam.
+事后，太奶奶请他吃了一碗面，算是谢谢他。 | Setelah itu, Nenek Buyut mentraktirnya semangkuk mi sebagai tanda terima kasih.
+“那碗面，”太奶奶笑着说，“他后来说了一辈子，说那是他吃过最好吃的面。” | "Mi semangkuk itu," kata Nenek Buyut sambil tertawa, "kemudian dia membicarakannya seumur hidup; katanya itu mi terenak yang pernah dia makan."
+! 修 | xiū | memperbaiki
+! 二话不说 | èrhuà bù shuō | tanpa banyak bicara
+
+大家都笑了。 | Semua orang tertawa.
+小雨问：“那是谁先说喜欢谁的？” | Xiaoyu bertanya, "Lalu siapa yang lebih dulu bilang suka?"
+太奶奶说：“那时候的人，哪儿好意思说‘喜欢’？ | Nenek Buyut berkata, "Orang zaman dulu, mana berani mengucapkan 'suka'?
+他等了一年，才{cái}找到一个好时机，托一个老乡来我家提亲。 | Dia menunggu setahun, baru menemukan saat yang tepat, lalu menitipkan seorang sekampung untuk datang ke rumahku melamar.
+我爸爸起初不_同意，说他家太穷。 | Ayahku pada mulanya tidak setuju, katanya keluarganya terlalu miskin.
+我一时着急，就说：‘这是我的终身大事，我自己做主！’ | Karena saat itu panik, aku berkata, 'Ini urusan seumur hidupku, aku sendiri yang memutuskan!'
+其间吵了好几个月，最后我爸爸还{hái}是同意了。” | Selama itu kami bertengkar beberapa bulan, tapi akhirnya ayahku setuju juga."
+! 托 | tuō | menitipkan, meminta tolong
+! 老乡 | lǎoxiāng | orang sekampung
+! 提亲 | tíqīn | melamar (melalui perantara)
+! 做主 | zuòzhǔ | memutuskan sendiri
+
+这时候，安妮发现，角落里的乐乐不知道什么时候放下了手机，正认真地{de}听着。 | Saat itu Ani menyadari bahwa Lele di sudut entah sejak kapan sudah meletakkan ponselnya dan sedang mendengarkan dengan serius.
+乐乐忽然问：“太奶奶，您那时候跟您爸爸吵架，后来后悔吗？” | Lele tiba-tiba bertanya, "Nenek Buyut, waktu itu Nenek bertengkar dengan ayah Nenek; apakah kemudian menyesal?"
+大家都很意外，这是他今天第一次说出一个完整的句子。 | Semua orang terkejut; ini kalimat lengkap pertama yang dia ucapkan hari itu.
+太奶奶看着他，慢慢地{de}说：“不后悔吵架，可是后悔当时说话太伤人。 | Nenek Buyut memandangnya dan berkata perlahan, "Tidak menyesal bertengkar, tapi menyesal mengucapkan beberapa kata yang menyakitkan.
+我爸爸后来身体不好，我日夜照顾他，他一句也没有怪过我。 | Belakangan ayahku sakit-sakitan; aku merawatnya siang dan malam, dan dia tidak pernah sekali pun menyalahkanku.
+孩子，跟家里人吵架不要紧，吵完了，要记得回头。” | Nak, bertengkar dengan keluarga itu tidak apa-apa; selesai bertengkar, ingatlah untuk kembali."
+乐乐低下头，没有说话。 | Lele menunduk dan tidak berkata apa-apa.
+过了一会儿，他站起来，走到他妈妈身边，小声说了一句什么。 | Sesaat kemudian, dia berdiri, berjalan ke samping ibunya, dan mengucapkan sesuatu dengan pelan.
+他妈妈的眼睛一下子红了。 | Mata ibunya seketika memerah.
+! 后悔 | hòuhuǐ | menyesal
+! 完整 | wánzhěng | lengkap, utuh
+! 伤人 | shāngrén | menyakiti
+! 怪 | guài | menyalahkan
+
+生日会快结束的时候，乐乐主动拿出手机，说要给太奶奶录一段视频。 | Menjelang akhir pesta ulang tahun, Lele dengan sendirinya mengeluarkan ponsel dan berkata ingin merekam sebuah video untuk Nenek Buyut.
+“我们班老师让我们做一个作业，叫‘家里的老故事’。 | "Guru di kelas kami menyuruh kami mengerjakan tugas yang berjudul 'Kisah lama di keluarga'.
+以往我不知道写什么，现在知道了。” | Dulu aku tidak tahu harus menulis apa, sekarang aku tahu."
+太奶奶很高兴，对着镜头又讲了半个钟头，从纺织厂讲到搬来北京，从太爷爷讲到她的孩子们。 | Nenek Buyut sangat senang; dia bercerita setengah jam lagi di depan kamera, dari pabrik tekstil sampai pindah ke Beijing, dari Kakek Buyut sampai anak-anaknya.
+乐乐说，日后他要把这些视频剪成一个小电影，送给家里每一个人。 | Lele berkata kelak dia akan menyunting video-video itu menjadi sebuah film pendek dan memberikannya kepada setiap anggota keluarga.
+! 主动 | zhǔdòng | atas inisiatif sendiri
+! 录 | lù | merekam
+! 视频 | shìpín | video
+! 作业 | zuòyè | tugas sekolah
+! 镜头 | jìngtóu | kamera (lensa)
+! 剪 | jiǎn | menyunting (video)
+
+回家的路上，天快黑了。 | Dalam perjalanan pulang, hari hampir gelap.
+安妮抱着山山，对大文说：“岁月真快啊。太奶奶十八岁的时候，大概也没有想到，七十多年以后，会有一个从印度尼西亚来的媳妇听她讲故事。” | Ani menggendong Shanshan dan berkata kepada Da Wen, "Waktu benar-benar cepat. Ketika Nenek Buyut berusia delapan belas, mungkin dia tidak pernah membayangkan bahwa lebih dari tujuh puluh tahun kemudian, ada seorang menantu dari Indonesia yang mendengarkan ceritanya."
+大文说：“山山以后也会给她的孩子讲我们的故事吧。” | Da Wen berkata, "Shanshan nanti juga akan menceritakan kisah kita kepada anak-anaknya."
+“那我们得做一些值得讲的事。” | "Kalau begitu kita harus melakukan sesuatu yang layak diceritakan."
+大文想了想，笑着说：“比如，在山山的婚礼上，我也要讲一碗面的故事。” | Da Wen berpikir sejenak dan berkata sambil tersenyum, "Misalnya, di pernikahan Shanshan nanti, aku juga akan menceritakan kisah semangkuk mi."
+安妮问：“哪碗面？” | Ani bertanya, "Mi yang mana?"
+“我们第一次见面那天，你请我吃的那碗。你忘了？” | "Mi yang kamu traktirkan padaku pada hari pertama kita bertemu. Kamu lupa?"
+安妮当然没有忘，那些时光，她会记一辈子。 | Ani tentu tidak lupa; masa-masa itu akan dia ingat seumur hidup.
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 值得 | zhídé | layak
+? Bagaimana keadaan Nenek Buyut setelah tinggal di panti jompo? | *Dia jauh lebih bahagia dan populer | Dia sering sakit | Dia ingin pulang | Dia jarang berbicara
+? Bagaimana Nenek Buyut mengenal Kakek Buyut? | *Kakek Buyut memperbaiki mesinnya di pabrik tekstil | Mereka bertetangga | Mereka sekelas di sekolah | Dijodohkan oleh ayahnya
+? Apa yang dilakukan Lele menjelang akhir pesta? | *Merekam video cerita Nenek Buyut untuk tugas sekolah | Pulang lebih dulu | Bermain gim | Bertengkar dengan ibunya
