@@ -4465,3 +4465,187 @@
 ? Apa masalah Budi di restoran? | *Gajinya tidak dibayar penuh dan dia dipukul | Dia dipecat karena malas | Dia sakit | Restorannya terbakar
 ? Apa yang paling dikhawatirkan Budi? | *Pengadilan tidak memperlakukannya dengan adil karena dia orang asing | Dia akan dipulangkan | Kehilangan pekerjaan | Tidak bisa membayar penerjemah
 ? Apa yang dikatakan kakek buyut Ani tentang perjuangan? | *Mereka berjuang agar anak-anak tidak perlu takut kepada orang lain | Perang itu menyenangkan | Mereka ingin ditakuti | Belanda adalah teman
+
+@ b6-31 | 荣誉 | Kehormatan
+六月初，刘军来北京参加表彰大会。 | Awal Juni, Liu Jun datang ke Beijing untuk menghadiri upacara penghargaan.
+这次评选，全军一共选出了一百名优秀士兵，刘军是其中年纪最小的几个之一。 | Dalam pemilihan kali ini, seluruh angkatan bersenjata memilih seratus prajurit teladan, dan Liu Jun termasuk salah satu yang paling muda.
+大会开始以前，礼堂外面升起了国旗，所有的士兵都站得笔直。 | Sebelum upacara dimulai, bendera nasional dikibarkan di luar aula, dan semua prajurit berdiri tegak lurus.
+姑姑和小雨坐在家属区，小雨手里拿着手机，准备拍下刘军上台的那一刻。 | Bibi dan Xiaoyu duduk di area keluarga; Xiaoyu memegang ponsel, siap merekam saat Liu Jun naik panggung.
+一位头发花白的将军亲自给每个人戴上了奖章。 | Seorang jenderal berambut beruban secara langsung menyematkan medali kepada setiap orang.
+轮到刘军的时候，将军拍了拍他的肩膀，说：“我看过你们去年救援的报道。干得好。” | Ketika tiba giliran Liu Jun, sang jenderal menepuk bahunya dan berkata, "Saya sudah membaca laporan penyelamatan kalian tahun lalu. Kerja bagus."
+刘军敬了一个礼，大声回答：“这是军人的荣誉，也是军人的责任！” | Liu Jun memberi hormat dan menjawab dengan lantang, "Ini kehormatan seorang tentara, juga tanggung jawab seorang tentara!"
+姑姑在台下哭得一句也说不出来。 | Bibi di bawah panggung menangis sampai tak bisa berkata-kata.
+! 刘军 | Liú Jūn | Liu Jun (nama orang)
+! 北京 | Běijīng | Beijing
+! 表彰 | biǎozhāng | penghargaan
+! 大会 | dàhuì | upacara besar
+! 全军 | quánjūn | seluruh angkatan bersenjata
+! 名 | míng | kata satuan untuk orang
+! 优秀 | yōuxiù | teladan
+! 士兵 | shìbīng | prajurit
+! 其中 | qízhōng | di antaranya
+! 之一 | zhīyī | salah satu
+! 礼堂 | lǐtáng | aula
+! 升 | shēng | mengibarkan
+! 笔直 | bǐzhí | tegak lurus
+! 姑姑 | gūgu | bibi
+! 小雨 | Xiǎoyǔ | Xiaoyu (nama orang)
+! 家属 | jiāshǔ | keluarga
+! 区 | qū | area
+! 一刻 | yíkè | saat
+! 花白 | huābái | beruban
+! 亲自 | qīnzì | secara langsung
+! 戴 | dài | menyematkan, memakaikan
+! 奖章 | jiǎngzhāng | medali
+! 轮到 | lúndào | tiba giliran
+! 拍 | pāi | menepuk
+! 肩膀 | jiānbǎng | bahu
+! 报道 | bàodào | laporan
+! 敬礼 | jìnglǐ | memberi hormat
+! 敬 | jìng | memberi (hormat)
+! 礼 | lǐ | hormat
+! 军人 | jūnrén | tentara
+! 责任 | zérèn | tanggung jawab
+
+大会结束以后，一家人在姑姑家吃饭。 | Setelah upacara selesai, sekeluarga makan di rumah Bibi.
+吃到一半，刘军放下筷子，说有一件事要告诉大家。 | Di tengah makan, Liu Jun meletakkan sumpit dan berkata ada satu hal yang ingin dia sampaikan kepada semua.
+他报名参加了联合国的维和部队，已经通过了，九月就要去非洲，在那里待一年。 | Dia sudah mendaftar ikut pasukan penjaga perdamaian PBB dan sudah lolos; bulan September dia akan berangkat ke Afrika dan tinggal di sana setahun.
+桌子上一下子安静了。 | Meja makan seketika menjadi hening.
+姑姑问：“那边……安全吗？” | Bibi bertanya, "Di sana... aman?"
+刘军说，他们的任务是保护和平，帮助当地的民众：修路、看病、保护难民。 | Liu Jun berkata, tugas mereka adalah menjaga perdamaian dan membantu rakyat setempat: memperbaiki jalan, mengobati orang sakit, melindungi pengungsi.
+他们住在一个基地里，没有命令不能随便出去，出去的时候也有人保护。 | Mereka tinggal di sebuah pangkalan; tanpa perintah tidak boleh keluar sembarangan, dan saat keluar pun ada yang melindungi.
+“我们带枪，不是为了打仗，是为了让别人不用再打仗。” | "Kami membawa senjata bukan untuk berperang, melainkan supaya orang lain tidak perlu berperang lagi."
+小雨一直没有说话，最后只说了一句：“你答应我，每个星期都要打电话。” | Xiaoyu terus diam, dan akhirnya hanya berkata satu kalimat, "Kamu janji padaku, setiap minggu harus menelepon."
+刘军说：“我答应你。军人答应过的事，一定履行。” | Liu Jun berkata, "Aku janji. Apa yang sudah dijanjikan seorang tentara, pasti dilaksanakan."
+他告诉大家，中国军队参加联合国的维和行动，已经三十多年了，去过很多国家。 | Dia memberi tahu semua bahwa angkatan bersenjata Tiongkok sudah lebih dari tiga puluh tahun ikut operasi penjaga perdamaian PBB dan sudah pergi ke banyak negara.
+他们部队里有一个老班长，十年前就去过非洲，回来以后常常说，那里的孩子看到中国士兵，会跑过来喊“你好”。 | Di pasukannya ada seorang mantan komandan regu yang sepuluh tahun lalu sudah pernah ke Afrika; setelah pulang dia sering bercerita, anak-anak di sana kalau melihat prajurit Tiongkok akan berlari mendekat dan berseru "nǐ hǎo".
+吃完饭，山山跑过来，要看刘军的奖章。 | Selesai makan, Shanshan berlari mendekat ingin melihat medali Liu Jun.
+刘军把奖章放在她的小手里，山山看了半天，问：“这个能吃吗？” | Liu Jun menaruh medali itu di tangan kecilnya; Shanshan memandanginya lama, lalu bertanya, "Ini bisa dimakan?"
+大家都笑了，桌子上的气氛这才{cái}又轻松起来。 | Semua tertawa, dan barulah suasana di meja makan kembali santai.
+! 筷子 | kuàizi | sumpit
+! 报名 | bàomíng | mendaftar
+! 维和部队 | wéihé bùduì | pasukan penjaga perdamaian
+! 部队 | bùduì | pasukan
+! 非洲 | Fēizhōu | Afrika
+! 待 | dāi | tinggal
+! 安全 | ānquán | aman
+! 任务 | rènwu | tugas
+! 保护 | bǎohù | melindungi
+! 当地 | dāngdì | setempat
+! 修 | xiū | memperbaiki
+! 看病 | kànbìng | mengobati
+! 难民 | nànmín | pengungsi
+! 随便 | suíbiàn | sembarangan
+! 打仗 | dǎzhàng | berperang
+! 答应 | dāying | berjanji
+! 维和 | wéihé | menjaga perdamaian
+! 行动 | xíngdòng | operasi
+! 班长 | bānzhǎng | komandan regu
+! 喊 | hǎn | berseru
+! 山山 | Shānshan | Shanshan (nama anak)
+! 气氛 | qìfēn | suasana
+! 轻松 | qīngsōng | santai
+
+就在那个星期，爷爷差点儿被骗子骗了。 | Pada minggu itu juga, Kakek hampir tertipu oleh penipu.
+那天_上午，他接到一个电话，对方说自己是公安局的，说爷爷的银行卡被人用来洗钱，要马上把钱转到一个“安全账户”里，不然就要被抓去坐牢。 | Pagi itu dia menerima telepon; si penelepon mengaku dari kantor polisi, mengatakan kartu bank Kakek dipakai orang untuk mencuci uang, dan dia harus segera memindahkan uangnya ke sebuah "rekening aman", kalau tidak dia akan ditangkap dan dipenjara.
+对方说得很像真的，还{hái}知道爷爷的名字和地址。 | Si penelepon berbicara sangat meyakinkan, bahkan tahu nama dan alamat Kakek.
+爷爷越听越害怕，拿着银行卡就要出门。 | Makin mendengarkan, Kakek makin takut, dan sudah hendak keluar membawa kartu banknya.
+对方还{hái}一再提醒他：“这件事是秘密，不能告诉任何人，连家里人也不行。” | Si penelepon berulang kali mengingatkannya, "Hal ini rahasia, tidak boleh diberitahukan kepada siapa pun, bahkan keluarga sendiri."
+还{hái}好奶奶在家，她一把拉住爷爷：“公安局什么时候打电话让人转钱了？这是骗子！” | Untung Nenek ada di rumah; dia langsung menarik Kakek, "Sejak kapan kantor polisi menelepon menyuruh orang memindahkan uang? Ini penipu!"
+后来大文带爷爷去了派出所。 | Kemudian Da Wen membawa Kakek ke pos polisi.
+警察说，这种欺骗老人的事最近很多，他们正在号召群众，特别是老人，接到这种电话一定要先跟家人商量。 | Polisi berkata kasus penipuan terhadap lansia seperti ini belakangan banyak terjadi, dan mereka sedang mengimbau masyarakat, terutama para lansia, agar setiap menerima telepon seperti itu harus berunding dulu dengan keluarga.
+一个月以后，警察打电话告诉爷爷，那伙骗子被抓到了，要坐好几年牢。 | Sebulan kemudian, polisi menelepon Kakek dan memberitahunya bahwa komplotan penipu itu sudah tertangkap dan akan dipenjara beberapa tahun.
+爷爷说：“抓到就好。我这一辈子没有被人骗过，差点儿晚节不保。” | Kakek berkata, "Syukurlah tertangkap. Seumur hidup aku belum pernah ditipu orang, hampir saja nama baikku di hari tua tercoreng."
+! 爷爷 | yéye | kakek
+! 差点儿 | chàdiǎnr | hampir
+! 骗 | piàn | menipu
+! 对方 | duìfāng | pihak lain, si penelepon
+! 公安局 | gōng'ānjú | kantor polisi
+! 银行卡 | yínhángkǎ | kartu bank
+! 洗钱 | xǐqián | mencuci uang
+! 转 | zhuǎn | memindahkan
+! 账户 | zhànghù | rekening
+! 不然 | bùrán | kalau tidak
+! 抓 | zhuā | menangkap
+! 坐牢 | zuòláo | dipenjara
+! 一再 | yízài | berulang kali
+! 提醒 | tíxǐng | mengingatkan
+! 秘密 | mìmì | rahasia
+! 任何 | rènhé | siapa pun
+! 地址 | dìzhǐ | alamat
+! 奶奶 | nǎinai | nenek
+! 拉 | lā | menarik
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 派出所 | pàichūsuǒ | pos polisi
+! 警察 | jǐngchá | polisi
+! 伙 | huǒ | komplotan
+! 一辈子 | yíbèizi | seumur hidup
+! 晚节不保 | wǎnjié bù bǎo | nama baik di hari tua tercoreng
+
+六月中旬，安妮带迪拉去了国家博物馆。 | Pertengahan Juni, Ani membawa Dila ke Museum Nasional.
+迪拉正在写一篇关于中国和印尼民俗的论文，想多看看中国古代的东西。 | Dila sedang menulis makalah tentang adat istiadat Tiongkok dan Indonesia, dan ingin melihat lebih banyak benda Tiongkok kuno.
+博物馆里有很多国宝，有几千年前的青铜器，也有皇帝用过的东西。 | Di museum ada banyak pusaka nasional: perunggu kuno dari ribuan tahun lalu, juga benda-benda yang pernah dipakai kaisar.
+有一个展厅里放着古代的剑和箭，旁边的介绍说，两千多年前，这些武器在战场上杀过很多人。 | Di sebuah ruang pamer terdapat pedang dan anak panah kuno; keterangan di sampingnya mengatakan, lebih dari dua ribu tahun lalu, senjata-senjata ini telah membunuh banyak orang di medan perang.
+迪拉看了很久，说：“印尼以前也有很多国王，他们打来打去，最后受苦的都是普通人。” | Dila memandangi lama, lalu berkata, "Indonesia dulu juga punya banyak raja; mereka saling berperang, dan pada akhirnya yang menderita selalu orang biasa."
+另一个展厅讲的是民间的生活：年画、剪纸、灯笼，还{hái}有各地不同的婚礼风俗。 | Ruang pamer lain menampilkan kehidupan rakyat: lukisan tahun baru, potongan kertas, lampion, dan berbagai adat pernikahan dari berbagai daerah.
+迪拉一边看一边记，说这些东西跟印尼的很像，又很不一样。 | Dila mencatat sambil melihat, berkata benda-benda ini mirip sekaligus sangat berbeda dengan yang ada di Indonesia.
+博物馆的最后一部分，讲的是近代的历史。 | Bagian terakhir museum menampilkan sejarah modern.
+从一百多年前开始，中国被别的国家一次一次地{de}欺负，中国人也一次一次地{de}抵抗，最后在一九四九年，全国基本上都解放了。 | Sejak lebih dari seratus tahun lalu, Tiongkok berulang kali ditindas negara lain, dan rakyat Tiongkok pun berulang kali melawan, hingga akhirnya pada tahun 1949 hampir seluruh negeri telah dibebaskan.
+迪拉看着墙上的老照片，说：“一九四九年，也是荷兰终于承认印尼独立的那一年。” | Dila memandangi foto-foto lama di dinding, lalu berkata, "Tahun 1949 juga tahun ketika Belanda akhirnya mengakui kemerdekaan Indonesia."
+安妮点点头。两个国家，在同一个时候，都走出了最难的一段路。 | Ani mengangguk. Dua negara, pada waktu yang sama, sama-sama keluar dari jalan yang paling berat.
+! 中旬 | zhōngxún | pertengahan bulan
+! 安妮 | Ānnī | Ani (nama orang)
+! 迪拉 | Dílā | Dila (nama orang)
+! 国家博物馆 | Guójiā Bówùguǎn | Museum Nasional
+! 篇 | piān | kata satuan untuk tulisan
+! 印尼 | Yìnní | Indonesia
+! 论文 | lùnwén | makalah
+! 古代 | gǔdài | kuno, zaman dahulu
+! 青铜器 | qīngtóngqì | benda perunggu
+! 展厅 | zhǎntīng | ruang pamer
+! 武器 | wǔqì | senjata
+! 战场 | zhànchǎng | medan perang
+! 受苦 | shòukǔ | menderita
+! 普通 | pǔtōng | biasa
+! 年画 | niánhuà | lukisan tahun baru
+! 剪纸 | jiǎnzhǐ | seni potong kertas
+! 灯笼 | dēnglong | lampion
+! 各地 | gèdì | berbagai daerah
+! 婚礼 | hūnlǐ | pernikahan
+! 风俗 | fēngsú | adat
+! 部分 | bùfen | bagian
+! 近代 | jìndài | zaman modern
+! 欺负 | qīfu | menindas
+! 抵抗 | dǐkàng | melawan
+! 基本上 | jīběnshang | pada dasarnya, hampir
+! 荷兰 | Hélán | Belanda
+! 承认 | chéngrèn | mengakui
+! 独立 | dúlì | kemerdekaan
+! 段 | duàn | bagian, ruas
+
+月底，安妮在大使馆办了第一次公益法律讲座。 | Di akhir bulan, Ani mengadakan ceramah hukum gratis yang pertama di kedutaan.
+来了一百多个在北京工作和学习的印尼人，还{hái}有几位中国的法律界人士。 | Lebih dari seratus orang Indonesia yang bekerja dan belajar di Beijing datang, juga beberapa tokoh dari kalangan hukum Tiongkok.
+布迪也来了，他站起来，讲了自己的经历。 | Budi juga datang; dia berdiri dan menceritakan pengalamannya.
+他说，以前他以为，外国人在别的国家没有权力，遇到纠纷只能忍。 | Dia berkata, dulu dia mengira orang asing di negara lain tidak punya kekuasaan apa-apa, dan kalau ada sengketa hanya bisa menahan diri.
+“现在我知道了，在法律面前，人人平等。” | "Sekarang saya tahu, di hadapan hukum, semua orang setara."
+一位中国律师补充说，了解一个国家的国情和法律，是保护自己最好的办法。 | Seorang pengacara Tiongkok menambahkan bahwa memahami kondisi nasional dan hukum suatu negara adalah cara terbaik untuk melindungi diri.
+讲座结束的时候，大使说，这样的活动以后每个季度办一次，具体怎么办，请大家一起出主意，一起决策，越民主越好。 | Di akhir ceramah, Duta Besar berkata kegiatan seperti ini ke depannya akan diadakan setiap triwulan, dan bagaimana pelaksanaannya, semua diajak urun ide dan memutuskan bersama; makin demokratis makin baik.
+安妮想，一年前，她只是一个普通的老师；现在，她好像又多了一个身份。 | Ani berpikir, setahun lalu dia hanya seorang dosen biasa; sekarang, sepertinya dia punya satu peran lagi.
+回到家，她把这件事告诉大文，大文笑着说：“安妮老师，以后我们公司有了纠纷，也请你帮忙。” | Sampai di rumah, dia menceritakan hal ini kepada Da Wen, dan Da Wen tertawa, "Bu Ani, nanti kalau perusahaan kita ada sengketa, tolong bantu juga ya."
+! 大使馆 | dàshǐguǎn | kedutaan
+! 讲座 | jiǎngzuò | ceramah
+! 法律界 | fǎlǜjiè | kalangan hukum
+! 布迪 | Bùdí | Budi (nama orang)
+! 经历 | jīnglì | pengalaman
+! 忍 | rěn | menahan diri
+! 法律 | fǎlǜ | hukum
+! 律师 | lǜshī | pengacara
+! 补充 | bǔchōng | menambahkan
+! 大使 | dàshǐ | duta besar
+! 季度 | jìdù | triwulan
+! 具体 | jùtǐ | spesifik
+! 主意 | zhǔyi | ide
+! 身份 | shēnfèn | peran, identitas
+? Apa yang akan dilakukan Liu Jun pada bulan September? | *Bergabung dengan pasukan penjaga perdamaian PBB di Afrika | Menikah dengan Xiaoyu | Berhenti dari militer | Pindah ke Beijing
+? Bagaimana Kakek terhindar dari penipuan? | *Nenek menghentikannya karena tahu polisi tidak menyuruh orang memindahkan uang | Bank memblokir kartunya | Da Wen menelepon penipu | Penipunya menyerah
+? Apa yang dikatakan Budi di ceramah hukum? | *Di hadapan hukum semua orang setara | Orang asing tidak punya hak | Hukum hanya untuk orang kaya | Dia ingin pulang ke Indonesia
