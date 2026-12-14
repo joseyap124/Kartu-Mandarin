@@ -52,7 +52,13 @@ menulis `web/readings.json` dan melaporkan kata di atas level (`DI ATAS LEVEL`) 
 Kata seperti itu diperbaiki dengan mengganti katanya, menambahkannya ke glosarium (`! 词 | cí | arti`), atau memberi
 pemisah `_` bila pemotongan katanya keliru (`每个_人`). Untuk pinyin yang salah pilih, tambahkan `{bacaan}`
 sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/hanzi-font.py`.
-Setiap bacaan wajib punya tema (kolom keempat baris `@`), dengan kunci dari `web/lib/themes.js`. Tema baru
+Cerita per bab ada di `scripts/readings/bab<level>.txt` dengan id `b<level>-<bab>` (mis. `b1-04` untuk set
+`hsk1-04`). Pembangun menambahkan `bab` dan `bt` (judul bab) dan melaporkan `kata bab: x/y`. Uji meminta setiap
+cerita memakai minimal 60% kata babnya. Cerita satu tingkat bersambung (tokoh yang sama), dan kosakatanya
+boleh dari seluruh tingkat itu karena bab HSK disusun per topik, bukan berurutan. Setelah menulis, jalankan juga
+`node scripts/check-pinyin.js <cedict.json>` (nama tokoh pun dicek; 安妮 = Ānnī). Cerita bab tidak
+punya tema.
+Bacaan tambahan (`hsk*.txt`) wajib punya tema (kolom keempat baris `@`), dengan kunci dari `web/lib/themes.js`. Tema baru
 ditambahkan di sana, dan `test/readings.test.js` memeriksa bahwa setiap tema punya bacaan.
 
 ## Latihan, ujian, widget

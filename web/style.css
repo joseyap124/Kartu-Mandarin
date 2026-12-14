@@ -490,3 +490,6 @@ input[type=search]:focus-visible, input[type=time]:focus-visible { outline: 2px 
   .btn, .opt, .tile, .mode, .chip, .mockcta, .icon { transition: none; }
   .btn:active:not(:disabled), .opt:active:not(:disabled), .tile:active, .mode:active, .chip:active, .mockcta:active, .icon:active { transform: none; }
 }
+/* Pinyin above hanzi: one unbreakable box. Chromium spreads ruby text that is narrower than its
+   hanzi and then pulls apart a capital toned vowel (Ā → "A ¯"), which a box prevents. */
+rt > span { display: inline-block; }

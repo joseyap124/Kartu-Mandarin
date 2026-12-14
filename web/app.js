@@ -374,7 +374,20 @@ function homeView() {
 
 /* ---------- deck ---------- */
 
+/** On an HSK chapter set, a link to that chapter's story (cerita bab). */
+function showChapterStory(d) {
+  if (!/^hsk\d-\d\d$/.test(d.src || '')) return;
+  loadReadings().then((all) => {
+    const p = all.find((x) => x.bab === d.src);
+    const at = $('#babstory');
+    if (!p || !at) return;
+    const done = readLog()[p.id];
+    at.innerHTML = `<a class="mockcta" href="#readp/${esc(p.id)}" style="margin-top:12px">${icon('read')}<span><b>Cerita bab ini: <span class="hz">${esc(p.t)}</span></b><small>${esc(p.ti)} · ${p.n} hanzi · memakai kosakata bab ini${done ? ' · sudah dibaca' : ''}</small></span>${icon('right')}</a>`;
+  });
+}
+
 function deckView(d) {
+  queueMicrotask(() => showChapterStory(d));
   const n = d.cards.length;
   const m = d.cards.filter(isMastered).length;
   const learning = d.cards.filter((c) => !isMastered(c) && (c.lv > 0 || c.reps > 0)).length;
@@ -401,6 +414,7 @@ function deckView(d) {
       ${mode(`#tones/${d.id}`, 'tone', 'Nada', 'Menentukan nada 1–4')}
       ${mode(`#write/${d.id}`, 'pen', 'Tulis', 'Urutan goresan hanzi')}
     </div>
+    <div id="babstory"></div>
     ${stars ? `<label class="switch" style="margin-top:8px"><input type="checkbox" id="only-star" ${d.onlyStar ? 'checked' : ''}> Pelajari kartu berbintang saja (${stars})</label>` : ''}
     <div class="sec"><div class="stats3">
       <div><b>${m}</b><span>dikuasai</span></div><div><b>${learning}</b><span>sedang dipelajari</span></div><div><b>${n - m - learning}</b><span>belum dipelajari</span></div>
@@ -1581,9 +1595,11 @@ function readListView(_, raw) {
         ${groups.length ? groups.map(([k, label, list]) => `<div class="sec" id="tema-${k}"><h2>${esc(label)} <small class="muted">${list.length}</small></h2><div class="rlist">${list.map((p) => item(p, true)).join('')}</div></div>`).join('') : '<p class="muted">Bacaan belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'}`;
       return;
     }
-    const list = all.filter((p) => p.lv === tab);
+    const list = all.filter((p) => p.lv === tab && !p.bab);
+    const babs = all.filter((p) => p.lv === tab && p.bab).sort((a, b) => a.id.localeCompare(b.id));
     $('#rlist').innerHTML = `<p class="muted intro">Teks ini ditulis khusus untuk aplikasi ini dengan kosakata HSK ${tab === 1 ? '1' : `1–${tab}`}. Nama orang dan kata di atas level ini dicantumkan di bagian Kosakata. Ketuk kata mana pun untuk melihat arti dan mendengarkan pelafalannya.</p>
-      ${list.length ? `<div class="rlist">${list.map(item).join('')}</div>` : '<p class="muted">Bacaan belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'}`;
+      ${babs.length ? `<div class="sec"><h2>Cerita per bab <small class="muted">${babs.length}</small></h2><p class="muted" style="font-size:14px;margin:-4px 0 10px">Satu cerita bersambung; setiap bagian memakai kosakata bab HSK ${tab} yang sama.</p><div class="rlist">${babs.map((p) => item({ ...p, ti: `${p.bt.replace(/:.*/, '')} · ${p.ti}` })).join('')}</div></div>` : ''}
+      ${list.length ? `<div class="sec">${babs.length ? '<h2>Bacaan tambahan</h2>' : ''}<div class="rlist">${list.map((p) => item(p)).join('')}</div></div>` : babs.length ? '' : '<p class="muted">Bacaan belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'}`;
   });
 }
 
@@ -1624,14 +1640,15 @@ function renderRead(p, all) {
   // Coming from the theme list, "next" stays in the theme; otherwise it follows the level.
   const inTheme = S.set.readLv === 'tema' && p.tg;
   const theme = inTheme ? byTheme(all).find(([k]) => k === p.tg)[2] : null;
-  const order = theme || all.filter((x) => x.lv === p.lv);
+  const lvAll = all.filter((x) => x.lv === p.lv);
+  const order = theme || [...lvAll.filter((x) => x.bab).sort((a, b) => a.id.localeCompare(b.id)), ...lvAll.filter((x) => !x.bab)];
   const next = p.own ? null : order[order.findIndex((x) => x.id === p.id) + 1] || (theme ? null : all.find((x) => x.lv === p.lv + 1));
   const qs = p.q.map((q) => ({ ...q, order: shuffle(q.o.map((_, k) => k)) }));
   const answers = [];
   const word = ([w, pin]) => {
     if (!pin || !/\p{Script=Han}/u.test(w)) return esc(w);
     const inner = hz({ h: w, p: pin });
-    return `<button type="button" class="w" data-w="${esc(w)}" data-p="${esc(pin)}">${S.set.readPy !== false ? `<ruby>${inner}<rt>${esc(pin)}</rt></ruby>` : inner}</button>`;
+    return `<button type="button" class="w" data-w="${esc(w)}" data-p="${esc(pin)}">${S.set.readPy !== false ? `<ruby>${inner}<rt><span>${esc(pin)}</span></rt></ruby>` : inner}</button>`;
   };
   // Punctuation sticks to its word so a line never starts with "，" or ends with "“".
   const groups = (toks) => {
@@ -1663,7 +1680,7 @@ function renderRead(p, all) {
     const text = p.ps.map((para) => `<p class="rp">${para.map((s) => `<span class="rs">${groups(s[1])}</span>`).join('')}${sayBtn(para.map((s) => s[0]).join(''), 'icon plain rsay')}</p>${tr && para.some((s) => s[2]) ? `<p class="rtr">${esc(para.map((s) => s[2]).filter(Boolean).join(' '))}</p>` : ''}`).join('');
     const v = vocab();
     const log = readLog()[p.id];
-    app.innerHTML = `${top(p.t, { back: p.own ? '#read/saya' : inTheme ? '#read/tema' : `#read/${p.lv}`, kicker: p.own ? 'Bacaan saya' : `HSK ${p.lv} · ${p.ti}` })}
+    app.innerHTML = `${top(p.t, { back: p.own ? '#read/saya' : inTheme ? '#read/tema' : `#read/${p.lv}`, kicker: p.own ? 'Bacaan saya' : p.bab ? `HSK ${p.lv} · ${p.bt.replace(/:.*/, '')} · ${p.ti}` : `HSK ${p.lv} · ${p.ti}` })}
     <div class="page read">
       <div class="tools"><button type="button" class="chip" id="rpy" aria-pressed="${S.set.readPy !== false}">Pinyin</button>
         <button type="button" class="chip" id="rtrb" aria-pressed="${tr}">Terjemahan</button>
@@ -1739,7 +1756,7 @@ const PRACT_ROUND = 8;
 const practLv = (raw) => Math.min(6, Math.max(1, Number(raw) || S.set.practLv || 1));
 const levelChips = (lv, base) => [1, 2, 3, 4, 5, 6].map((l) => `<a class="chip" href="#${base}/${l}" aria-pressed="${lv === l}">HSK ${l}</a>`).join('');
 /** A sentence with pinyin over each word (no tap-to-look-up: it is the answer). */
-const sentHtml = (words) => `<span class="sent hz" lang="zh-CN">${words.map(([w, p]) => (isWord([w]) ? `<ruby>${esc(w)}<rt>${esc(p)}</rt></ruby>` : esc(w))).join('')}</span>`;
+const sentHtml = (words) => `<span class="sent hz" lang="zh-CN">${words.map(([w, p]) => (isWord([w]) ? `<ruby>${esc(w)}<rt><span>${esc(p)}</span></rt></ruby>` : esc(w))).join('')}</span>`;
 /** The right answer under a drill question: sentence, translation, listen and record. */
 const sentAnswer = (s) => `<div class="sentans">${sentHtml(s.words)}<div class="m">${esc(s.tr)}</div><div class="row">${sayBtn(s.zh, 'btn')}${recBtns(s.zh)}</div></div>`;
 
@@ -1971,7 +1988,7 @@ function ujianView(_, raw) {
 
 const MOCK_PLAYS = 2; // each recording plays at most twice, as in the exam
 const secName = (k) => SECTIONS[k];
-const hzRuby = (words, show, gap) => words.map(([w, p], k) => (k === gap ? '<span class="gap">＿＿＿</span>' : isWord([w]) && show ? `<ruby>${esc(w)}<rt>${esc(p)}</rt></ruby>` : esc(w))).join('');
+const hzRuby = (words, show, gap) => words.map(([w, p], k) => (k === gap ? '<span class="gap">＿＿＿</span>' : isWord([w]) && show ? `<ruby>${esc(w)}<rt><span>${esc(p)}</span></rt></ruby>` : esc(w))).join('');
 const typeLabel = {
   lw: 'Dengarkan, lalu pilih kata yang Anda dengar.',
   ltf: 'Dengarkan kalimat. Apakah pernyataan di bawah sesuai dengan isinya?',
@@ -2059,7 +2076,7 @@ function mockView(_, raw) {
         let prompt = '';
         if (q.type === 'ltf') prompt = `<p class="stmt">${esc(q.statement)}</p>`;
         if (q.type === 'lpq' || q.type === 'rpq') prompt = `${q.type === 'rpq' ? `<article class="mtext hz" lang="zh-CN"><h3>${esc(q.title)}</h3>${q.ps.map((para) => `<p>${para.map((s) => hzRuby(s[1], py)).join('')}</p>`).join('')}</article>` : ''}<p class="stmt">${esc(q.q)}</p>`;
-        if (q.type === 'rvoc') prompt = `<span class="hz big">${py ? `<ruby>${esc(q.w.h)}<rt>${esc(q.w.p)}</rt></ruby>` : esc(q.w.h)}</span>`;
+        if (q.type === 'rvoc') prompt = `<span class="hz big">${py ? `<ruby>${esc(q.w.h)}<rt><span>${esc(q.w.p)}</span></rt></ruby>` : esc(q.w.h)}</span>`;
         if (q.type === 'rsm' || q.type === 'rblank') prompt = `<p class="sent hz" lang="zh-CN">${hzRuby(q.s.words, py, q.type === 'rblank' ? q.gap : -1)}</p>`;
         const label = (o) => (q.type === 'lw' ? plainHz(o) : q.type === 'rblank' ? `<span class="hz">${esc(o)}</span>` : esc(o));
         body = `${prompt}<div class="opts">${q.opts.map((o, j) => `<button type="button" class="opt${a === j ? ' picked' : ''}" data-j="${j}" aria-pressed="${a === j}"><kbd>${String.fromCharCode(65 + j)}</kbd>${label(o)}</button>`).join('')}</div>`;

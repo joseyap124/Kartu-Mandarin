@@ -38,9 +38,28 @@ test('setiap soal punya jawaban yang sah dan pilihan yang berbeda', () => {
 test('setiap bacaan punya tema yang dikenal, dan setiap tema punya bacaan', async () => {
   const { THEMES, byTheme } = await import('../web/lib/themes.js');
   const keys = new Set(THEMES.map(([k]) => k));
-  for (const p of all) assert.ok(keys.has(p.tg), `${p.id}: tema ${p.tg}`);
+  const extra = all.filter((p) => !p.bab);
+  for (const p of extra) assert.ok(keys.has(p.tg), `${p.id}: tema ${p.tg}`);
   const groups = byTheme(all);
   assert.equal(groups.length, THEMES.length);
-  assert.equal(groups.reduce((n, [, , l]) => n + l.length, 0), all.length);
+  assert.equal(groups.reduce((n, [, , l]) => n + l.length, 0), extra.length);
   for (const [, , l] of groups) assert.deepEqual(l.map((p) => p.lv), [...l.map((p) => p.lv)].sort((a, b) => a - b));
+});
+
+test('cerita bab: satu per bab HSK, memakai sebagian besar kosakata babnya', () => {
+  const index = JSON.parse(readFileSync(new URL('../web/decks/index.json', import.meta.url), 'utf8'));
+  const babs = all.filter((p) => p.bab);
+  assert.ok(babs.length >= 19);
+  for (const p of babs) {
+    assert.equal(p.bab, `hsk${p.id.slice(1)}`, p.id);
+    assert.equal(p.lv, Number(p.id[1]), p.id);
+    const deck = JSON.parse(readFileSync(new URL(`../web/decks/hsk/${p.bab}.json`, import.meta.url), 'utf8'));
+    assert.match(p.bt, /^Bab \d+: /, p.id);
+    const text = p.ps.flat().map((s) => s[0]).join('');
+    const used = deck.cards.filter((c) => text.includes(c.h)).length;
+    assert.ok(used / deck.cards.length >= 0.6, `${p.id}: ${used}/${deck.cards.length} kata bab`);
+  }
+  // Bab tanpa celah: HSK 1 lengkap.
+  const lv1 = index.decks.filter((d) => d.group === 'HSK 1').map((d) => d.id);
+  assert.deepEqual(babs.filter((p) => p.lv === 1).map((p) => p.bab).sort(), lv1.sort());
 });

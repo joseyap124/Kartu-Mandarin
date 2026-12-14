@@ -77,8 +77,11 @@ def parse(path):
             if cur:
                 if para: cur['ps'].append(para)
                 passages.append(cur)
-            pid, t, ti, tg = [x.strip() for x in line[1:].split('|')]  # tg: tema, lihat web/lib/themes.js
-            cur, para = {'id': pid, 'lv': int(pid[1]), 't': t, 'ti': ti, 'tg': tg, 'gl': {}, 'ps': [], 'q': []}, []
+            pid, t, ti, *tg = [x.strip() for x in line[1:].split('|')]  # tg: tema, lihat web/lib/themes.js
+            cur, para = {'id': pid, 'lv': int(pid[1]), 't': t, 'ti': ti, 'gl': {}, 'ps': [], 'q': []}, []
+            if tg: cur['tg'] = tg[0]
+            # Cerita bab: id b<level>-<bab>, terikat ke set kartu hsk<level>-<bab>.
+            if pid.startswith('b'): cur['bab'] = f"hsk{pid[1:]}"
         elif not line:
             if cur and para: cur['ps'].append(para); para = []
         elif line.startswith('!'):
@@ -147,7 +150,8 @@ def tokens(zh, gl, report):
 def main():
     check = '--check' in sys.argv
     allp, problems = [], 0
-    for f in sorted((ROOT / 'scripts/readings').glob('hsk*.txt')):
+    files = sorted((ROOT / 'scripts/readings').glob('hsk*.txt')) + sorted((ROOT / 'scripts/readings').glob('bab*.txt'))
+    for f in files:
         for ps in parse(f):
             report = {'poly': [], 'unknown': set()}
             above = {}
@@ -162,6 +166,14 @@ def main():
             n = sum(len(re.findall(HAN, s[0])) for para in ps['ps'] for s in para)
             ps['n'] = n
             print(f"{ps['id']} {ps['t']}: {n} hanzi, {len(ps['q'])} soal, glosarium {len(ps['gl'])}")
+            if 'bab' in ps:
+                deck = json.loads((ROOT / f"web/decks/hsk/{ps['bab']}.json").read_text())
+                used = {w for para in ps['ps'] for s in para for w, _ in s[1]}
+                text = ''.join(s[0] for para in ps['ps'] for s in para)
+                want = [c['h'] for c in deck['cards']]
+                got = [w for w in want if w in used or w in text]
+                ps['bt'] = re.sub(r'^HSK \d · ', '', deck['title'])
+                print(f"   kata bab: {len(got)}/{len(want)}", '' if '-v' not in sys.argv else 'belum: ' + ' '.join(w for w in want if w not in got))
             if above: print('   DI ATAS LEVEL:', ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items())); problems += 1
             if report['unknown']: print('   TIDAK DI KAMUS:', ' '.join(sorted(report['unknown']))); problems += 1
             if '-v' in sys.argv:

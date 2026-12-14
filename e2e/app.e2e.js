@@ -448,10 +448,10 @@ test('reading: graded text with pinyin, tap a word, translation, questions and a
   const { page, errors } = await open(360);
   await page.locator('a[href="#read"]').click();
   await page.waitForSelector('.rcard');
-  assert.equal(await page.locator('.rcard').count(), 5);
+  assert.equal(await page.locator('.rcard').count(), 24, '19 chapter stories and 5 extra readings');
   await noOverflow(page);
   await shot(page, '10-read-list');
-  await page.locator('.rcard').first().click();
+  await page.locator('.rcard[href="#readp/h1-01"]').click();
   await page.waitForSelector('.rtext ruby');
   // 我叫小明 → 我 wǒ / 叫 jiào / 小明 (glossary name).
   assert.deepEqual(await page.locator('.rtext .rp').first().locator('rt').evaluateAll((r) => r.slice(0, 3).map((x) => x.textContent)), ['Wǒ', 'jiào', 'Xiǎo Míng']);
@@ -857,6 +857,32 @@ test('bacaan per tema: grouped by theme, next and back stay in the theme', async
   await page.goto(`${URL}#read/2`);
   await page.waitForSelector('#rlist .rcard');
   assert.equal(await page.locator('#rlist .rcard').count(), 5);
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('cerita bab: each HSK 1 chapter has a story, linked from its set, next goes to the next chapter', async () => {
+  const { page, errors } = await open();
+  await page.goto(`${URL}#read/1`);
+  await page.waitForSelector('#rlist .rcard');
+  const titles = await page.locator('#rlist .sec').first().locator('.ri').allInnerTexts();
+  assert.equal(titles.length, 19);
+  assert.match(titles[0], /^Bab 1 · /);
+  assert.equal(await page.locator('#rlist .rcard').count(), 24, '19 chapter stories and 5 extra readings');
+  assert.equal(await page.locator('#rlist .meta', { hasText: 'HSK 1 ·' }).count(), 0, 'no level label in a level list');
+  await shot(page, '37-cerita-bab');
+  // From the HSK 1 chapter 4 set.
+  await page.goto(`${URL}#library`);
+  await page.locator('details[data-group="HSK 1"] summary').click();
+  await page.locator('[data-add="hsk1-04"]').click();
+  await page.waitForFunction(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.some((d) => d.src === 'hsk1-04'));
+  const id = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.find((d) => d.src === 'hsk1-04').id);
+  await page.goto(`${URL}#deck/${id}`);
+  await page.waitForSelector('#babstory a[href="#readp/b1-04"]');
+  await shot(page, '38-set-cerita-bab');
+  await page.goto(`${URL}#readp/b1-04`);
+  await page.waitForSelector('a.btn.wide[href="#readp/b1-05"]');
+  assert.match(await page.locator('.top, header').first().innerText(), /Bab 4/i);
   assert.deepEqual(errors, []);
   await page.close();
 });
