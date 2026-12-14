@@ -3454,3 +3454,171 @@
 ? Bagaimana perasaan Dila pada minggu pertamanya di Beijing? | *Sangat kesepian dan gelisah | Sangat gembira | Marah kepada dosen | Biasa saja
 ? Apa yang dilakukan Xiao Mei ketika tahu esainya disalin? | *Karena emosi, dia mengirim pesan panjang di grup kelas | Langsung melapor ke dekan diam-diam | Tidak melakukan apa-apa | Pindah kampus
 ? Mengapa teman Xiao Mei menyalin esainya? | *Keluarganya kesulitan uang dan dia sangat menginginkan beasiswa | Dia malas menulis | Dia membenci Xiao Mei | Dia ingin membantu Dila
+
+@ b6-25 | 外公外婆来了 | Kakek dan Nenek dari Jakarta Datang
+十月，山山就要三岁了。 | Bulan Oktober, Shanshan akan berusia tiga tahun.
+安妮的爸爸妈妈专门从雅加达飞来北京，要在这里住两个星期。 | Ayah dan ibu Ani sengaja terbang dari Jakarta ke Beijing dan akan tinggal di sini dua minggu.
+这是山山第一次见到外公外婆。 | Ini pertama kalinya Shanshan bertemu kakek dan nenek dari pihak ibunya.
+在机场，外婆一看见山山，眼泪就流下来了。 | Di bandara, begitu melihat Shanshan, air mata Nenek langsung mengalir.
+她蹲下来，把山山抱在怀里，半天什么也说不出来。 | Dia berjongkok, memeluk Shanshan dalam dekapannya, dan lama tidak bisa berkata-kata.
+这三年，她对这个小外孙女的思念，全在这一抱里了。 | Selama tiga tahun ini, seluruh kerinduannya pada cucu perempuan kecil ini tertuang dalam satu pelukan itu.
+! 山山 | Shānshan | Shanshan (nama anak)
+! 安妮 | Ānnī | Ani (nama orang)
+! 专门 | zhuānmén | sengaja, khusus
+! 雅加达 | Yǎjiādá | Jakarta
+! 北京 | Běijīng | Beijing
+! 外公 | wàigōng | kakek (dari pihak ibu)
+! 外婆 | wàipó | nenek (dari pihak ibu)
+! 眼泪 | yǎnlèi | air mata
+! 蹲 | dūn | berjongkok
+! 抱 | bào | memeluk; pelukan
+! 怀里 | huáili | dekapan
+! 外孙女 | wàisūnnǚ | cucu perempuan (dari anak perempuan)
+
+安妮的爸爸妈妈性格很不一样。 | Ayah dan ibu Ani berkepribadian sangat berbeda.
+外公说话声音大，爱开玩笑，什么事都无所谓，到哪儿都能交朋友。 | Kakek bersuara keras, suka bercanda, tidak ambil pusing soal apa pun, dan di mana saja bisa berteman.
+外婆却很温和，说话轻轻的，做事特别细致。 | Sebaliknya Nenek sangat lembut, berbicara pelan, dan bekerja sangat teliti.
+她勤劳了一辈子，在家里一刻也闲不下来。 | Seumur hidup dia pekerja keras; di rumah tak sedetik pun bisa diam.
+来北京的第二天，她就把安妮家的厨房从里到外打扫了一遍，连冰箱上面都擦得干干净净。 | Hari kedua di Beijing, dia sudah membersihkan dapur rumah Ani dari dalam sampai luar, bahkan bagian atas kulkas pun dilap sampai bersih.
+安妮心疼地{de}说：“妈，你是来休息的，不是来干活的。” | Ani berkata dengan iba, "Bu, Ibu datang untuk istirahat, bukan untuk bekerja."
+外婆笑着说：“我闲着才{cái}难受呢。” | Nenek tersenyum, "Kalau menganggur, justru aku tidak enak badan."
+外公看起来马马虎虎，其实很自律：每天早上六点起床，在小区里走一个小时，十年来从来没有停过。 | Kakek kelihatannya serampangan, padahal sangat disiplin: setiap pagi bangun pukul enam, berjalan satu jam di kompleks, dan sepuluh tahun ini tidak pernah berhenti.
+来北京才{cái}三天，小区里的老人就都认识他了。 | Baru tiga hari di Beijing, para lansia di kompleks sudah mengenalnya semua.
+他乐于帮助别人，看见楼下的老奶奶提着菜上楼，就马上过去帮她拿。 | Dia senang membantu orang; melihat nenek tua dari lantai bawah membawa belanjaan naik tangga, dia langsung menghampiri dan membantunya.
+有一次他走错了楼，敲错了门，也勇于承认，笑着跟人家道歉，结果又多交了一个朋友。 | Suatu kali dia salah masuk gedung dan salah mengetuk pintu, tetapi berani mengakuinya, meminta maaf sambil tertawa, dan akhirnya malah bertambah satu teman.
+! 性格 | xìnggé | kepribadian
+! 开玩笑 | kāi wánxiào | bercanda
+! 一辈子 | yíbèizi | seumur hidup
+! 一刻 | yíkè | sedetik, sejenak
+! 闲 | xián | menganggur, diam
+! 厨房 | chúfáng | dapur
+! 打扫 | dǎsǎo | membersihkan
+! 冰箱 | bīngxiāng | kulkas
+! 擦 | cā | mengelap
+! 妈 | mā | ibu (sapaan)
+! 干活 | gànhuó | bekerja
+! 难受 | nánshòu | tidak enak
+
+山山很快就跟外公成了好朋友。 | Shanshan cepat menjadi sahabat Kakek.
+外公教她说印尼语，还{hái}趴在地上给她当马骑。 | Kakek mengajarinya berbahasa Indonesia, bahkan merangkak di lantai menjadi kuda untuk ditunggangi.
+山山越来越淘气，有一次把外公的眼镜藏了起来，害得外公找了一个上午。 | Shanshan makin nakal; suatu kali dia menyembunyikan kacamata Kakek, sampai Kakek mencari sepanjang pagi.
+安妮要批评她，外公却说：“她才三岁，多天真啊。你小时候比她还{hái}淘气呢。” | Ani hendak memarahinya, tetapi Kakek berkata, "Dia baru tiga tahun, betapa polosnya. Kamu waktu kecil lebih nakal daripada dia."
+安妮小时候，爸爸对她很严，现在当了外公，却什么都依着山山。 | Waktu Ani kecil, ayahnya sangat keras padanya; sekarang setelah menjadi kakek, dia malah menuruti semua kemauan Shanshan.
+安妮有点儿委屈地{de}对妈妈说：“爸爸以前可从来不这样对我。” | Ani berkata kepada ibunya dengan sedikit merasa diperlakukan tidak adil, "Dulu Ayah tidak pernah begini padaku."
+外婆笑了：“当爸爸的要严，当外公的只要疼。等你当了外婆，你也一样。” | Nenek tertawa, "Jadi ayah harus tegas, jadi kakek cukup menyayangi. Nanti kalau kamu jadi nenek, kamu juga sama."
+
+有一天，外婆去幼儿园接山山，认识了山山的李老师。 | Suatu hari Nenek menjemput Shanshan di TK dan berkenalan dengan guru Shanshan, Bu Li.
+李老师说话很温柔，可是该严厉的时候也很严厉。 | Bu Li berbicara dengan lembut, tetapi saat harus tegas, dia juga sangat tegas.
+那天中午，山山不听话，睡午觉的时候一直在床上跳。 | Siang itu Shanshan tidak menurut; saat tidur siang dia terus melompat-lompat di ranjang.
+李老师没有骂她，而是让她帮忙给别的小朋友盖被子，山山一下子就安静了。 | Bu Li tidak memarahinya, melainkan memintanya membantu menyelimuti teman-teman lain, dan Shanshan langsung tenang.
+外婆说，好的老师不是让孩子怕她，而是让孩子在意她的看法。 | Nenek berkata, guru yang baik bukan membuat anak takut padanya, melainkan membuat anak peduli pada pendapatnya.
+在山山的心目中，李老师是世界上最好看的人，比妈妈还{hái}好看。 | Di mata Shanshan, Bu Li adalah orang tercantik di dunia, lebih cantik daripada ibunya.
+安妮听了，装出一副很可怜的样子：“那妈妈呢？” | Mendengar itu, Ani berpura-pura memelas, "Lalu Ibu bagaimana?"
+山山想了想，说：“妈妈第二好看。” | Shanshan berpikir sejenak, "Ibu nomor dua tercantik."
+! 李 | Lǐ | Li (nama marga)
+! 骂 | mà | memarahi
+! 盖 | gài | menyelimuti
+! 被子 | bèizi | selimut
+! 装 | zhuāng | berpura-pura
+! 副 | fù | kata satuan untuk raut wajah
+! 马马虎虎 | mǎmahūhū | serampangan
+! 小区 | xiǎoqū | kompleks perumahan
+! 提 | tí | menjinjing
+! 敲 | qiāo | mengetuk
+! 承认 | chéngrèn | mengakui
+! 印尼语 | Yìnníyǔ | bahasa Indonesia
+! 趴 | pā | merangkak, tengkurap
+! 骑 | qí | menunggangi
+! 眼镜 | yǎnjìng | kacamata
+! 藏 | cáng | menyembunyikan
+! 害 | hài | menyebabkan (hal buruk)
+! 批评 | pīpíng | memarahi, menegur
+! 依 | yī | menuruti
+! 疼 | téng | menyayangi
+
+山山的生日，怎么过，大家却有不同的想法。 | Soal bagaimana merayakan ulang tahun Shanshan, semua punya pendapat berbeda.
+爷爷奶奶觉得应该热闹一点儿，在饭店订一个大房间，请所有的亲戚朋友。 | Kakek dan Nenek dari pihak Da Wen merasa harus meriah, memesan ruangan besar di restoran dan mengundang semua kerabat dan teman.
+奶奶说：“外公外婆从那么远来，我们不能让人家觉得我们小气，这是面子问题。” | Nenek berkata, "Kakek dan Nenek datang dari jauh, kita tidak boleh membuat mereka merasa kita pelit; ini soal gengsi."
+外婆却觉得，孩子的生日，一家人在家里吃顿饭就好，不用花那么多钱。 | Tetapi Nenek dari Jakarta merasa ulang tahun anak cukup makan bersama sekeluarga di rumah, tidak perlu menghabiskan uang sebanyak itu.
+大文夹在中间，很为难。 | Da Wen terjepit di tengah, serba salah.
+他不想让自己的妈妈不高兴，也不想让安妮的妈妈嫌他们太讲究。 | Dia tidak ingin membuat ibunya sendiri kecewa, juga tidak ingin ibu Ani menganggap mereka terlalu berlebihan.
+! 热闹 | rènao | meriah
+! 订 | dìng | memesan
+! 亲戚 | qīnqi | kerabat
+! 人家 | rénjia | mereka, orang lain
+! 顿 | dùn | kata satuan untuk makan
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 夹 | jiā | terjepit
+! 讲究 | jiǎngjiu | berlebihan, terlalu memperhatikan
+
+最后，是安妮想出了一个巧妙的办法。 | Akhirnya, Ani yang menemukan cara yang cerdik.
+生日那天中午，两家人在家里一起包饺子、做印尼的黄米饭，下午再去公园，请几个山山幼儿园的小朋友一起玩。 | Pada siang hari ulang tahun itu, kedua keluarga bersama-sama membuat pangsit dan nasi kuning Indonesia di rumah, lalu sore harinya pergi ke taman dan mengajak beberapa teman TK Shanshan bermain bersama.
+既热闹，又不浪费，两边的老人都很满意。 | Meriah sekaligus tidak boros, dan orang tua dari kedua pihak sama-sama puas.
+奶奶跟外婆一起包饺子，一个不会说印尼语，一个不会说中文，却聊得很痛快，靠的全是手和笑容。 | Nenek dan Nenek dari Jakarta membuat pangsit bersama; yang satu tidak bisa bahasa Indonesia, yang satu tidak bisa bahasa Mandarin, tetapi mereka mengobrol dengan asyik, hanya mengandalkan tangan dan senyuman.
+奶奶后来对大文说：“你丈母娘真了不起。我包了五十年饺子，她第一次包就比我包得好看，真让人佩服。” | Belakangan Nenek berkata kepada Da Wen, "Ibu mertuamu sungguh hebat. Aku membuat pangsit lima puluh tahun, dia baru pertama kali sudah lebih rapi dariku, sungguh mengagumkan."
+外婆听安妮翻译了以后，很谦虚地{de}说：“哪里哪里，是您教得好。” | Setelah mendengar terjemahan Ani, Nenek dari Jakarta berkata dengan sangat rendah hati, "Ah, tidak, karena Ibu mengajarinya dengan baik."
+! 包 | bāo | membungkus (pangsit); bungkus
+! 饺子 | jiǎozi | pangsit
+! 印尼 | Yìnní | Indonesia
+! 黄米饭 | huángmǐfàn | nasi kuning
+! 公园 | gōngyuán | taman
+! 幼儿园 | yòu'éryuán | taman kanak-kanak
+! 浪费 | làngfèi | boros
+! 满意 | mǎnyì | puas
+! 靠 | kào | mengandalkan
+! 丈母娘 | zhàngmuniáng | ibu mertua (ibu istri)
+! 了不起 | liǎobuqǐ | hebat
+! 翻译 | fānyì | menerjemahkan
+! 哪里哪里 | nǎli nǎli | ah, tidak (merendah)
+
+外公在北京最想看的，是大文的公司。 | Yang paling ingin dilihat Kakek di Beijing adalah perusahaan Da Wen.
+这两年，“山里的咖啡”在北京已经有了一点儿名气，有好几家报纸写过他们的故事。 | Dua tahun ini, "Kopi dari Gunung" sudah cukup terkenal di Beijing; beberapa surat kabar pernah menulis kisah mereka.
+外公一进办公室，就看见了墙上王副总裁的那封信和舅舅村子的照片。 | Begitu masuk kantor, Kakek melihat surat Wakil Presdir Wang di dinding dan foto desa Paman.
+小周给他介绍公司：每一包咖啡从哪棵树上来，谁种的，谁炒的，都写得很清楚。 | Xiao Zhou memperkenalkan perusahaan kepadanya: setiap bungkus kopi berasal dari pohon mana, siapa yang menanam, siapa yang menyangrai, semuanya tertulis dengan jelas.
+外公听得很专注，一边听一边点头。 | Kakek mendengarkan dengan sangat serius sambil mengangguk-angguk.
+! 山里的咖啡 | Shānli de Kāfēi | "Kopi dari Gunung" (nama perusahaan)
+! 报纸 | bàozhǐ | surat kabar
+! 王 | Wáng | Wang (nama marga)
+! 副总裁 | fùzǒngcái | wakil presiden direktur
+! 封 | fēng | kata satuan untuk surat
+! 舅舅 | jiùjiu | paman
+! 小周 | Xiǎo Zhōu | Xiao Zhou (nama orang)
+! 棵 | kē | kata satuan untuk pohon
+! 炒 | chǎo | menyangrai
+
+那天晚上，外公跟大文喝了两杯，把藏在心底很多年的想法都说了出来。 | Malam itu Kakek minum dua gelas bersama Da Wen dan berbicara banyak dari lubuk hatinya.
+他说，安妮刚说要嫁给一个中国人的时候，他心里其实有点儿恐惧：女儿要去那么远的地方，以后过得好不好，他都看不到。 | Dia berkata, ketika Ani baru bilang akan menikah dengan orang Tionghoa, sebenarnya dia agak takut: putrinya akan pergi ke tempat sejauh itu, dan baik-buruk hidupnya kelak tidak akan bisa dia lihat.
+“那时候我觉得，做生意的人，心里都是赚钱的欲望。 | "Waktu itu aku pikir, orang yang berbisnis, hatinya penuh hasrat mencari uang.
+今天看了你的公司，我才{cái}知道，你是个老实人，做事踏实，有自己的信念。” | Hari ini setelah melihat perusahaanmu, baru aku tahu kamu orang jujur, bekerja dengan tekun, dan punya keyakinan sendiri."
+他举起杯子：“我为你自豪，也为安妮自豪。她找对人了。” | Dia mengangkat gelas, "Aku bangga padamu, juga bangga pada Ani. Dia menemukan orang yang tepat."
+
+两个星期很快就过去了。 | Dua minggu cepat berlalu.
+外婆走之前，给每个人都准备了礼物，想得非常周到。 | Sebelum pulang, Nenek menyiapkan hadiah untuk setiap orang; pemikirannya sangat matang.
+她给奶奶的是一条印尼的蜡染围巾。奶奶围上以后，整个人的气质都不一样了。 | Untuk Nenek dari Beijing, dia memberikan sehelai syal batik Indonesia. Setelah Nenek memakainya, auranya jadi berbeda sama sekali.
+她给山山的，是一个小小的木头娃娃，是她最心爱的东西，安妮小时候天天抱着它睡觉。 | Untuk Shanshan, dia memberikan sebuah boneka kayu kecil, barang yang paling dia sayangi; waktu kecil Ani setiap hari memeluknya saat tidur.
+安妮看到这个娃娃，才{cái}知道妈妈这么多年一直留着它，什么都记得，什么都用心留着。 | Melihat boneka itu, Ani baru tahu ibunya selama bertahun-tahun terus menyimpannya; dia mengingat segalanya dan menyimpan semuanya dengan sepenuh hati.
+娃娃的一只手已经掉了，外婆又用线缝好了，跟这一家人一样，经过了很多事，还{hái}是那么顽强。 | Salah satu tangan boneka itu sudah lepas, dan Nenek menjahitnya kembali dengan benang; seperti keluarga ini, sudah melewati banyak hal, tetapi tetap begitu tegar.
+在机场，外公说，这是他这辈子最有趣味的一次旅行。 | Di bandara, Kakek berkata ini perjalanan paling menarik dalam hidupnya.
+外婆没有多说，只是拉着安妮的手说：“看到你过得好，我的心灵就安静了。” | Nenek tidak berkata banyak, hanya menggenggam tangan Ani, "Melihat hidupmu baik, jiwaku jadi tenang."
+大文的眼睛红了。他说：“谢谢爸。您看得起我，我一定好好照顾安妮和山山。” | Mata Da Wen memerah. Dia berkata, "Terima kasih, Ayah. Ayah menghargai saya, saya pasti akan menjaga Ani dan Shanshan dengan baik."
+! 杯 | bēi | gelas
+! 蜡染 | làrǎn | batik
+! 围巾 | wéijīn | syal
+! 围 | wéi | memakai (syal)
+! 整个 | zhěnggè | seluruh
+! 木头 | mùtou | kayu
+! 娃娃 | wáwa | boneka
+! 掉 | diào | lepas
+! 线 | xiàn | benang
+! 缝 | féng | menjahit
+! 辈子 | bèizi | seumur hidup
+! 拉 | lā | menggenggam
+! 嫁 | jià | menikah (bagi perempuan)
+! 赚钱 | zhuànqián | mencari uang
+! 举 | jǔ | mengangkat
+! 杯子 | bēizi | gelas
+! 爸 | bà | ayah (sapaan)
+! 照顾 | zhàogu | menjaga, merawat
+? Bagaimana sifat Nenek dari Jakarta? | *Lembut, teliti, dan pekerja keras | Bersuara keras dan suka bercanda | Pelit dan cerewet | Pemalas
+? Mengapa Da Wen merasa serba salah? | *Kedua pihak keluarga punya pendapat berbeda soal pesta ulang tahun | Dia lupa ulang tahun Shanshan | Perusahaannya rugi | Ayah Ani marah padanya
+? Apa yang dikatakan Kakek kepada Da Wen setelah melihat perusahaannya? | *Bahwa dia bangga dan Ani menemukan orang yang tepat | Bahwa perusahaannya terlalu kecil | Bahwa dia harus pindah ke Jakarta | Bahwa kopinya kurang enak
