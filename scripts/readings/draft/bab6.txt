@@ -1529,3 +1529,139 @@
 ? Berapa persen keluarga di desa yang sekarang menanam kopi? | *Tujuh puluh persen | Tiga puluh persen | Enam puluh persen | Seratus persen
 ? Bagaimana biji kopi dikelompokkan di pabrik? | *Berdasarkan ukurannya dengan saringan | Berdasarkan warnanya | Berdasarkan beratnya | Berdasarkan pohonnya
 ? Apa usul Da Wen kepada Paman? | *Kontrak lima tahun dengan harga tetap | Menjual kebun kopi | Membuka pabrik di Beijing | Menanam teh
+
+@ b6-12 | 八个名额 | Delapan kuota
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 林 | Lín | Lin (nama marga)
+! 小周 | Xiǎo Zhōu | Xiao Zhou (nama orang)
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 北京 | Běijīng | Beijing
+从云南回来以后，安妮一直想着村里那些孩子。 | Sejak kembali dari Yunnan, Ani terus memikirkan anak-anak di desa itu.
+她决定写一份计划书，请学校支持她暑假带学生去村里支教。 | Dia memutuskan menulis sebuah proposal, meminta universitas mendukungnya membawa mahasiswa mengajar sukarela di desa itu pada liburan musim panas.
+计划书一共分五章：第一章介绍村子的情况，第二章写孩子们需要什么，第三章是课程安排，第四章是安全问题，第五章是费用。 | Proposal itu terbagi menjadi lima bab: bab pertama memperkenalkan keadaan desa, bab kedua menulis apa yang dibutuhkan anak-anak, bab ketiga jadwal pelajaran, bab keempat soal keamanan, dan bab kelima biaya.
+她写了整整两个星期，每天晚上等山山睡了以后，就坐在书房里写到深夜。 | Dia menulis selama dua minggu penuh; setiap malam setelah Shanshan tidur, dia duduk di ruang kerja menulis sampai larut malam.
+! 计划书 | jìhuàshū | proposal
+! 暑假 | shǔjià | liburan musim panas
+! 支教 | zhījiào | mengajar sukarela (di daerah terpencil)
+! 课程 | kèchéng | pelajaran, kurikulum
+! 费用 | fèiyong | biaya
+! 书房 | shūfáng | ruang kerja
+
+写第一章的时候，她查了很多数据。 | Saat menulis bab pertama, dia mencari banyak data.
+那个县面积很大，可是人口密度很低，每平方公里只有六十多个人，比北京相差了二十多倍。 | Kabupaten itu sangat luas, tapi kepadatan penduduknya sangat rendah; setiap kilometer persegi hanya ada enam puluh lebih orang, berbeda lebih dari dua puluh kali lipat dibanding Beijing.
+村里人均收入虽然这几年涨得很快，但是跟城市比，还{hái}是低很多。 | Pendapatan rata-rata per orang di desa memang naik cepat beberapa tahun ini, tapi dibanding kota masih jauh lebih rendah.
+全村一共有六十三个孩子，其中留守儿童的占比超过一半，他们的父母都在外地打工，一年只回来一次。 | Di seluruh desa ada enam puluh tiga anak, dan di antaranya anak yang ditinggal orang tua bekerja proporsinya lebih dari separuh; orang tua mereka semua bekerja di luar daerah dan hanya pulang sekali setahun.
+写到这里，安妮停了很久。 | Sampai di sini, Ani berhenti lama.
+这个数目对她来说，不只是一个数字，而是一张一张她见过的小脸。 | Angka ini baginya bukan sekadar angka, melainkan wajah-wajah kecil yang pernah dia lihat, satu per satu.
+! 数据 | shùjù | data
+! 县 | xiàn | kabupaten
+! 面积 | miànjī | luas
+! 人口 | rénkǒu | penduduk
+! 公里 | gōnglǐ | kilometer
+! 倍 | bèi | kali lipat
+! 涨 | zhǎng | naik
+! 留守儿童 | liúshǒu értóng | anak yang ditinggal orang tua bekerja
+! 打工 | dǎgōng | bekerja (sebagai buruh)
+
+第五章最难写，因为要算钱。 | Bab kelima paling sulit ditulis, karena harus menghitung uang.
+路费、住宿、吃饭、保险、给孩子们买书和文具，总计大约需要六万块。 | Ongkos perjalanan, penginapan, makan, asuransi, membeli buku dan alat tulis untuk anak-anak, totalnya kira-kira enam puluh ribu yuan.
+村里能提供的住处是小学旁边的两间空房子，每间只有二十平方米。 | Tempat tinggal yang bisa disediakan desa adalah dua ruangan kosong di samping sekolah dasar, masing-masing hanya dua puluh meter persegi.
+如果去十个人，人均才{cái}四平方米，连放床都不够。 | Kalau sepuluh orang yang pergi, rata-rata per orang hanya empat meter persegi, menaruh ranjang pun tidak cukup.
+所以她只能把人数限在八个人以内：她自己，再加上七个学生。 | Karena itu dia hanya bisa membatasi jumlah orang maksimal delapan: dirinya sendiri, ditambah tujuh mahasiswa.
+! 路费 | lùfèi | ongkos perjalanan
+! 住宿 | zhùsù | penginapan
+! 保险 | bǎoxiǎn | asuransi
+! 文具 | wénjù | alat tulis
+! 块 | kuài | yuan (lisan)
+! 住处 | zhùchù | tempat tinggal
+! 人数 | rénshù | jumlah orang
+
+计划书交上去以后，过了一个月，学院的林院长找她谈话。 | Sebulan setelah proposal diserahkan, Dekan Lin dari fakultas memanggilnya untuk berbicara.
+林院长说，学校很支持这样的活动，这几年对社会实践的支持力度也越来越大。 | Dekan Lin berkata, universitas sangat mendukung kegiatan seperti ini, dan beberapa tahun ini dukungan terhadap praktik sosial juga makin kuat.
+但是钱有限度，学校最多只能出四万，剩下的两万要她自己想办法。 | Namun uangnya ada batasnya; universitas paling banyak hanya bisa mengeluarkan empat puluh ribu, dan sisa dua puluh ribu harus dia cari sendiri.
+另外，学生的名额只有七个，可是报名的人肯定不少，要公平地{de}选。 | Selain itu, kuota mahasiswa hanya tujuh, tapi yang mendaftar pasti tidak sedikit, jadi harus dipilih dengan adil.
+安妮走出办公室，心里一阵高兴，又一阵发愁。 | Ani keluar dari kantor itu; hatinya sebentar senang, sebentar lagi cemas.
+! 学院 | xuéyuàn | fakultas
+! 院长 | yuànzhǎng | dekan
+! 社会实践 | shèhuì shíjiàn | praktik sosial
+! 报名 | bàomíng | mendaftar
+! 公平 | gōngpíng | adil
+! 发愁 | fāchóu | cemas, susah hati
+
+钱的问题，比她想的解决得快。 | Masalah uang terselesaikan lebih cepat daripada yang dia bayangkan.
+大文听说以后，马上说：“剩下的两万，公司出。那个村子是我们的合作伙伴，帮孩子们就是帮我们自己。” | Begitu mendengarnya, Da Wen langsung berkata, "Sisa dua puluh ribu, perusahaan yang keluarkan. Desa itu mitra kerja kita; membantu anak-anak sama dengan membantu diri kita sendiri."
+安妮说：“你们公司今年不是要买新机器吗？钱够吗？” | Ani berkata, "Bukankah perusahaanmu tahun ini mau membeli mesin baru? Uangnya cukup?"
+原来，大文最近一直在看咖啡烘焙机，比较了好几个型号。 | Ternyata akhir-akhir ini Da Wen terus melihat-lihat mesin sangrai kopi dan membandingkan beberapa tipe.
+大一点儿的那台，一次能烘十五公斤，可是体积太大，公司的房间放不下；小一点儿的那台，容量只有一半，价格却差不多相等。 | Yang lebih besar bisa menyangrai lima belas kilogram sekali jalan, tapi volumenya terlalu besar sehingga tidak muat di ruangan kantor; yang lebih kecil kapasitasnya hanya setengahnya, tapi harganya hampir sama.
+大文算了算，按现在的订单，机器每天要用三四次，使用的频率很高，还{hái}是买大的划算。 | Da Wen menghitung: berdasarkan pesanan saat ini, mesinnya harus dipakai tiga atau empat kali sehari, frekuensi pemakaiannya tinggi, jadi lebih menguntungkan membeli yang besar.
+“机器可以晚两个月买，”他说，“孩子们的暑假可不等人。” | "Mesinnya bisa dibeli dua bulan lebih lambat," katanya, "tapi liburan musim panas anak-anak tidak menunggu siapa pun."
+! 合作伙伴 | hézuò huǒbàn | mitra kerja
+! 机器 | jīqì | mesin
+! 烘焙机 | hōngbèijī | mesin sangrai
+! 台 | tái | kata satuan untuk mesin
+! 烘 | hōng | menyangrai
+! 公斤 | gōngjīn | kilogram
+! 订单 | dìngdān | pesanan
+! 划算 | huásuàn | menguntungkan
+
+那个周末，为了让安妮休息一下，大文带全家去公园划船。 | Akhir pekan itu, supaya Ani bisa beristirahat, Da Wen mengajak seluruh keluarga ke taman untuk naik perahu.
+湖上有几十艘小船，有的是人自己划的，有的是电动的。 | Di danau ada puluhan perahu kecil; ada yang didayung sendiri, ada yang bertenaga listrik.
+大文租了一艘最小的，可是他划得不好，船总是在原地转圈。 | Da Wen menyewa satu yang paling kecil, tapi dia tidak pandai mendayung, sehingga perahunya terus berputar di tempat.
+旁边船上的一个老大爷看不下去了，大声教他：“两边的力度要相等！你左手太用力了！” | Seorang bapak tua di perahu sebelah tidak tahan melihatnya dan mengajarinya dengan keras, "Kekuatan kedua sisi harus sama! Tangan kirimu terlalu kuat!"
+大文按他说的试了试，船果然往前走了。 | Da Wen mencoba sesuai perkataannya, dan perahu itu benar-benar bergerak maju.
+山山坐在安妮怀里，指着湖上的船一艘一艘地{de}数：“一、二、三、五、八……” | Shanshan duduk di pelukan Ani, menunjuk perahu di danau dan menghitungnya satu per satu, "Satu, dua, tiga, lima, delapan..."
+安妮笑着说：“你跟小周学学吧，他会用豆子教你数数。” | Ani berkata sambil tersenyum, "Kamu belajar saja dengan Xiao Zhou; dia bisa mengajarimu berhitung pakai kacang."
+大文问：“小周是谁？” | Da Wen bertanya, "Xiao Zhou itu siapa?"
+安妮说：“还{hái}不知道，可能是我下个星期要选的学生。” | Ani berkata, "Belum tahu, mungkin mahasiswa yang akan kupilih minggu depan."
+其实她早就在报名表上看到了这个名字，旁边写着：“我来自山区，想把我得到的，再给山区的孩子。” | Sebenarnya dia sudah lama melihat nama ini di formulir pendaftaran, dan di sampingnya tertulis, "Saya berasal dari daerah pegunungan; saya ingin memberikan kembali apa yang saya dapat kepada anak-anak di pegunungan."
+! 划船 | huáchuán | mendayung perahu
+! 湖 | hú | danau
+! 划 | huá | mendayung
+! 电动 | diàndòng | bertenaga listrik
+! 租 | zū | menyewa
+! 原地 | yuándì | tempat semula
+! 转圈 | zhuànquān | berputar
+! 大爷 | dàye | bapak (sapaan untuk pria tua)
+! 用力 | yònglì | mengerahkan tenaga
+! 报名表 | bàomíngbiǎo | formulir pendaftaran
+! 来自 | láizì | berasal dari
+
+选学生的那天，来了三十多个人。 | Pada hari pemilihan mahasiswa, datang lebih dari tiga puluh orang.
+安妮让每个人准备一节十_分钟的课，讲给“小学生”听——“小学生”就是别的报名的同学。 | Ani menyuruh setiap orang menyiapkan pelajaran sepuluh menit untuk diajarkan kepada "murid SD"—"murid SD" itu adalah sesama pendaftar.
+有的学生讲得很专业，可是太难了，小学生肯定听不懂；有的学生很会玩，可是一节课下来什么也没有教。 | Ada mahasiswa yang menjelaskan dengan sangat profesional, tapi terlalu sulit, murid SD pasti tidak akan mengerti; ada yang sangat pandai bermain, tapi setelah satu pelajaran tidak mengajarkan apa pun.
+一个叫小周的男生让安妮印象最深。 | Seorang mahasiswa bernama Xiao Zhou paling berkesan bagi Ani.
+他拿出一盘豆子，有红豆、绿豆、黄豆，让“小学生”数一数每样有多少粒，再比一比哪样多、哪样少、相差多少。 | Dia mengeluarkan sepiring kacang-kacangan—kacang merah, kacang hijau, dan kedelai—lalu menyuruh "murid SD" menghitung berapa butir setiap jenisnya, lalu membandingkan mana yang lebih banyak, mana yang lebih sedikit, dan berapa selisihnya.
+一节数学课，大家玩得特别开心，连当评委的老师都笑了一阵。 | Satu pelajaran matematika itu membuat semua orang bermain dengan sangat senang; bahkan para dosen yang menjadi juri pun ikut tertawa beberapa saat.
+小周说，他自己就是在山区长大的，小时候学校里也没有书，他就是这样数豆子学会算数的。 | Xiao Zhou berkata, dia sendiri dibesarkan di daerah pegunungan; waktu kecil sekolahnya juga tidak punya buku, dan dengan menghitung kacang seperti inilah dia belajar berhitung.
+! 节 | jié | kata satuan untuk jam pelajaran
+! 专业 | zhuānyè | profesional
+! 男生 | nánshēng | mahasiswa laki-laki
+! 印象 | yìnxiàng | kesan
+! 豆子 | dòuzi | kacang-kacangan
+! 红豆 | hóngdòu | kacang merah
+! 绿豆 | lǜdòu | kacang hijau
+! 黄豆 | huángdòu | kedelai
+! 评委 | píngwěi | juri
+! 山区 | shānqū | daerah pegunungan
+! 算数 | suànshù | berhitung
+
+最后选出来的七个学生里，小周是第一个。 | Di antara tujuh mahasiswa yang akhirnya terpilih, Xiao Zhou yang pertama.
+晚上回到家，安妮在阳台上看见一样新东西：一个小花盆，里面种着一株小小的咖啡苗。 | Malam harinya pulang ke rumah, Ani melihat satu benda baru di balkon: sebuah pot bunga kecil, di dalamnya tertanam sebatang bibit kopi mungil.
+大文说，这是舅舅从云南寄来的，是用村里最好的一粒种子种出来的。 | Da Wen berkata, ini dikirim Paman dari Yunnan, ditanam dari sebutir benih terbaik di desa.
+山山蹲在花盆旁边，拿着一个小杯子，非常认真地{de}给它浇水。 | Shanshan berjongkok di samping pot bunga, memegang sebuah gelas kecil, dan menyiraminya dengan sangat serius.
+安妮赶紧说：“少浇一点儿！舅舅说了，一天最多半升水，浇多了会死的。” | Ani buru-buru berkata, "Sedikit saja menyiramnya! Paman bilang sehari paling banyak setengah liter air; kalau terlalu banyak bisa mati."
+这时一阵风从窗外吹进来，小苗的叶子轻轻地{de}动了动，好像在点头。 | Saat itu seembus angin bertiup masuk dari luar jendela; daun bibit kecil itu bergoyang pelan, seolah sedang mengangguk.
+大文把那扇窗关小了一点儿，说：“它刚到北京，还{hái}不习惯这里的风。” | Da Wen menutup sedikit jendela itu dan berkata, "Ia baru tiba di Beijing, belum terbiasa dengan angin di sini."
+安妮看着那株小苗，想：再过几个月，她也要带着七个年轻人，到小苗出生的地方去了。 | Ani memandangi bibit kecil itu dan berpikir: beberapa bulan lagi, dia juga akan membawa tujuh anak muda ke tempat kelahiran bibit kecil itu.
+! 阳台 | yángtái | balkon
+! 花盆 | huāpén | pot bunga
+! 苗 | miáo | bibit
+! 种子 | zhǒngzi | benih
+! 蹲 | dūn | berjongkok
+! 浇水 | jiāoshuǐ | menyiram
+! 叶子 | yèzi | daun
+? Mengapa Ani membatasi jumlah peserta hanya delapan orang? | *Tempat tinggal di desa terlalu sempit | Universitas melarang lebih | Uangnya hanya cukup untuk delapan | Desa hanya mengundang delapan orang
+? Dari mana sisa dua puluh ribu yuan didapat? | *Perusahaan Da Wen | Universitas | Desa | Pak Hasan
+? Mengapa Xiao Zhou paling berkesan bagi Ani? | *Dia mengajar matematika dengan menghitung kacang | Dia paling pintar | Dia membawa banyak buku | Dia dari Yunnan
