@@ -5551,3 +5551,168 @@
 ? Mengapa bangunan sekolah desa harus dibongkar? | *Ada retakan panjang di dinding yang membuatnya tidak aman | Akan dibangun jalan | Sekolahnya pindah ke kota | Terkena banjir
 ? Apa yang dilakukan Paman dengan bata lama? | *Menyimpannya untuk membangun dinding kenangan di sekolah baru | Menjualnya | Membuangnya | Membangun rumahnya sendiri
 ? Apa nasihat atlet idola kepada Lele? | *Melampaui dirinya yang kemarin dan banyak berlatih | Berhenti loncat indah | Pindah ke cabang olahraga lain | Tidak usah ikut lomba lagi
+
+@ b6-37 | 两座山 | Dua Gunung
+春节，安妮一家三口真的去了雅加达，在外公外婆家过年。 | Saat Imlek, Ani sekeluarga bertiga benar-benar pergi ke Jakarta dan merayakan tahun baru di rumah Kakek dan Nenek.
+外婆早就把家里布置好了：门口吊着两个大红灯笼，晚上一点亮，整条街都能看到它们发光。 | Nenek sudah lama menghias rumah: di depan pintu tergantung dua lampion merah besar, dan begitu dinyalakan malam hari, seluruh jalan bisa melihat cahayanya.
+外公说，这是他第一次在家里挂灯笼，是专门为大文和山山挂的。 | Kakek berkata, ini pertama kalinya dia menggantung lampion di rumah, khusus untuk Da Wen dan Shanshan.
+隔壁那户华人家里更热闹，年夜饭的时候，他们请安妮一家过去一起吃。 | Rumah keluarga Tionghoa di sebelah lebih ramai lagi; saat makan malam tahun baru, mereka mengundang keluarga Ani untuk makan bersama.
+老人的孙子们一个一个跪下来给爷爷奶奶拜年，山山看了，也跟着跪下来，给外公外婆磕头拜年。 | Cucu-cucu orang tua itu satu per satu berlutut memberi salam tahun baru kepada kakek-nenek mereka; Shanshan melihatnya lalu ikut berlutut dan bersujud kepada Kakek dan Nenek dari Jakarta.
+外公高兴得眼睛都湿了，从口袋里拿出一个红包，一定要塞给她。 | Kakek begitu senang sampai matanya basah, lalu mengeluarkan sebuah angpau dari sakunya dan bersikeras menyelipkannya kepada Shanshan.
+! 春节 | Chūnjié | Tahun Baru Imlek
+! 安妮 | Ānnī | Ani (nama orang)
+! 一家三口 | yì jiā sān kǒu | keluarga bertiga
+! 雅加达 | Yǎjiādá | Jakarta
+! 外公 | wàigōng | kakek (dari pihak ibu)
+! 外婆 | wàipó | nenek (dari pihak ibu)
+! 过年 | guònián | merayakan tahun baru
+! 布置 | bùzhì | menghias
+! 灯笼 | dēnglong | lampion
+! 亮 | liàng | menyala
+! 挂 | guà | menggantung
+! 专门 | zhuānmén | khusus
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama anak)
+! 隔壁 | gébì | sebelah
+! 户 | hù | kata satuan untuk keluarga
+! 印尼 | Yìnní | Indonesia
+! 华人 | huárén | orang Tionghoa
+! 热闹 | rènao | ramai
+! 年夜饭 | niányèfàn | makan malam tahun baru
+! 孙子 | sūnzi | cucu
+! 拜年 | bàinián | memberi salam tahun baru
+! 磕头 | kētóu | bersujud
+! 湿 | shī | basah
+! 口袋 | kǒudai | saku
+! 红包 | hóngbāo | angpau
+! 塞 | sāi | menyelipkan
+
+这次来雅加达，大文还{hái}有一件大事：哈山的咖啡馆要开业了。 | Kali ini ke Jakarta, Da Wen juga punya satu urusan besar: kedai kopi Hasan akan dibuka.
+咖啡馆在雅加达的老城区，是一栋一百多年前的老房子，以前是一家荷兰人开的商店。 | Kedai kopi itu berada di kawasan kota tua Jakarta, sebuah bangunan tua berumur lebih dari seratus tahun yang dulunya toko milik orang Belanda.
+房子空了很多年，院子里的草长得比人还{hái}高，哈山请人割了整整三天。 | Bangunan itu kosong bertahun-tahun; rumput di halamannya tumbuh lebih tinggi dari orang, dan Hasan menyewa orang untuk memotongnya selama tiga hari penuh.
+改造的时候，他们没有改变房子原来的构造，木头的楼梯、高高的窗户都留了下来，还{hái}尽量还原了它一百年前的样子。 | Saat merenovasi, mereka tidak mengubah struktur asli bangunan; tangga kayu dan jendela-jendela tinggi dipertahankan, dan mereka sebisa mungkin mengembalikan wujudnya seperti seratus tahun lalu.
+墙上挂着舅舅和咖啡农的照片，还{hái}有一张大地图，上面用一条红线，把云南和雅加达连在了一起。 | Di dinding tergantung foto Paman dan para petani kopi, juga sebuah peta besar yang menghubungkan Yunnan dan Jakarta dengan sebuah garis merah.
+店里用的杯子，是大文在景德镇专门定制的，每个杯子上都有一个图案：一座中国的山和一座印尼的山，用电脑合成在一起，看起来像一座山。 | Cangkir yang dipakai di kedai itu dipesan khusus oleh Da Wen di Jingdezhen; setiap cangkir bergambar sebuah gunung Tiongkok dan sebuah gunung Indonesia yang digabungkan dengan komputer, sehingga tampak seperti satu gunung.
+哈山说，现在是从装修到开业的过渡时间，什么都可能出问题。 | Hasan berkata, sekarang adalah masa peralihan dari renovasi menuju pembukaan, dan apa saja bisa bermasalah.
+! 哈山 | Hāshān | Hasan (nama orang)
+! 咖啡馆 | kāfēiguǎn | kedai kopi
+! 开业 | kāiyè | dibuka (usaha)
+! 城区 | chéngqū | kawasan kota
+! 栋 | dòng | kata satuan untuk bangunan
+! 荷兰 | Hélán | Belanda
+! 空 | kōng | kosong
+! 整整 | zhěngzhěng | penuh
+! 木头 | mùtou | kayu
+! 楼梯 | lóutī | tangga
+! 窗户 | chuānghu | jendela
+! 尽量 | jǐnliàng | sebisa mungkin
+! 舅舅 | jiùjiu | paman
+! 咖啡农 | kāfēinóng | petani kopi
+! 景德镇 | Jǐngdézhèn | Jingdezhen (kota porselen)
+! 图案 | tú'àn | gambar, pola
+! 装修 | zhuāngxiū | renovasi
+! 地图 | dìtú | peta
+! 线 | xiàn | garis
+! 云南 | Yúnnán | Yunnan (provinsi)
+
+可是开业前三天，雅加达下了一场大雨。 | Tetapi tiga hari sebelum pembukaan, Jakarta diguyur hujan lebat.
+雨下了一天一夜，老城区很多街道都被水覆盖了，有的地方水深到了膝盖，路上浮着树枝和塑料瓶。 | Hujan turun sehari semalam; banyak jalan di kota tua tertutup air, di beberapa tempat air sampai setinggi lutut, dan ranting pohon serta botol plastik mengapung di jalan.
+政府封闭了好几条路，汽车都过不去。 | Pemerintah menutup beberapa ruas jalan, sehingga mobil tidak bisa lewat.
+咖啡馆的一楼也进了水，大家只好把桌子和椅子都搬到了二楼。 | Lantai satu kedai kopi juga kemasukan air, sehingga semua orang terpaksa memindahkan meja dan kursi ke lantai dua.
+更麻烦的是，从中国运来的咖啡豆还{hái}在港口，因为下雨，没有办法送过来。 | Yang lebih merepotkan, biji kopi yang dikirim dari Tiongkok masih di pelabuhan dan tidak bisa diantar karena hujan.
+如果豆子到不了，开业那天就会出现供应短缺。 | Kalau biji kopinya tidak sampai, pada hari pembukaan akan terjadi kekurangan pasokan.
+雨还{hái}干扰了网络，大文的手机一会儿有信号，一会儿没有信号，害得他一个晚上都没有睡好。 | Hujan juga mengganggu jaringan; ponsel Da Wen sebentar ada sinyal, sebentar tidak, sampai dia semalaman tidak bisa tidur nyenyak.
+停在路边的汽车被水冲得歪歪斜斜，妨碍了救援车过去。 | Mobil-mobil yang diparkir di tepi jalan terseret air hingga miring tak beraturan, menghalangi kendaraan penyelamat lewat.
+! 场 | cháng | kata satuan untuk hujan
+! 街道 | jiēdào | jalan
+! 膝盖 | xīgài | lutut
+! 树枝 | shùzhī | ranting
+! 塑料瓶 | sùliàopíng | botol plastik
+! 政府 | zhèngfǔ | pemerintah
+! 搬 | bān | memindahkan
+! 运 | yùn | mengirim
+! 咖啡豆 | kāfēidòu | biji kopi
+! 港口 | gǎngkǒu | pelabuhan
+! 豆子 | dòuzi | biji
+
+哈山和大文马上分工。 | Hasan dan Da Wen membagi tugas.
+哈山负责跟港口对接，大文负责在网上跟踪这批豆子的情况。 | Hasan bertanggung jawab berkoordinasi dengan pelabuhan, dan Da Wen bertanggung jawab memantau status kiriman biji kopi itu secara daring.
+港口的人说，雨停以前，任何车都不能出去。 | Orang pelabuhan berkata, sebelum hujan berhenti, tidak ada kendaraan yang boleh keluar.
+哈山想了一个办法：他找到一个开小船的朋友，从水路把豆子运过来。 | Hasan mendapat akal: dia menemui seorang teman yang mengemudikan perahu kecil, dan mengangkut biji kopi itu lewat jalur air.
+大文不顾安妮的反对，也跟随他们上了船。 | Tanpa memedulikan penolakan Ani, Da Wen juga ikut mereka naik perahu.
+小船在水里划了两个小时，好几次被雨打得几乎看不见前面的路。 | Perahu kecil itu didayung dua jam di air, dan beberapa kali hujan begitu deras sampai jalan di depan hampir tidak terlihat.
+他们在一个桥下面躲避了半个小时，等雨小一点儿再走。 | Mereka berlindung setengah jam di bawah sebuah jembatan, menunggu hujan agak reda sebelum melanjutkan.
+最后，二十袋豆子一袋不少，都送到了咖啡馆。 | Akhirnya, dua puluh karung biji kopi sampai di kedai kopi tanpa kurang satu karung pun.
+第二天，他们把船归还给哈山的朋友，还{hái}送了他两袋咖啡表示感谢。 | Keesokan harinya, mereka mengembalikan perahu itu kepada teman Hasan dan memberinya dua karung kopi sebagai tanda terima kasih.
+! 网络 | wǎngluò | jaringan
+! 信号 | xìnhào | sinyal
+! 冲 | chōng | menyeret (air)
+! 歪歪斜斜 | wāiwāixiéxié | miring tak beraturan
+! 救援车 | jiùyuánchē | kendaraan penyelamat
+! 分工 | fēngōng | membagi tugas
+! 批 | pī | kiriman
+! 任何 | rènhé | apa pun
+! 船 | chuán | perahu
+! 水路 | shuǐlù | jalur air
+! 反对 | fǎnduì | penolakan
+! 桥 | qiáo | jembatan
+! 袋 | dài | karung
+
+开业那天，天晴了。 | Pada hari pembukaan, cuaca cerah.
+咖啡馆门口挤满了人，有附近的居民，有来旅游的外国人，还{hái}有一位印尼咖啡协会的负责人，专门来会见大文。 | Depan kedai kopi dipenuhi orang: ada warga sekitar, turis asing, dan juga seorang pengurus asosiasi kopi Indonesia yang khusus datang untuk bertemu Da Wen.
+咖啡馆向公众公开的第一个小时，服务员就端出了两百多杯咖啡。 | Pada jam pertama kedai kopi dibuka untuk umum, para pelayan sudah menyajikan lebih dari dua ratus cangkir kopi.
+山山也学着服务员的样子，小心地{de}端了一杯给外公，一滴也没有洒出来。 | Shanshan pun meniru para pelayan, dengan hati-hati membawakan secangkir untuk Kakek tanpa menumpahkan setetes pun.
+哈山点燃了门口的一排蜡烛，请大家喝第一杯咖啡。 | Hasan menyalakan sederet lilin di depan pintu dan mengundang semua orang minum cangkir kopi pertama.
+这杯咖啡是他和大文一起做的，叫“两座山”：一半是云南的豆子，一半是爪哇的豆子，两种豆子混在一起，味道很特别。 | Kopi ini dibuat bersama oleh dia dan Da Wen, bernama "Dua Gunung": separuh biji Yunnan, separuh biji Jawa; kedua jenis biji itu dicampur dan rasanya sangat istimewa.
+大文说，他们赋予这杯咖啡的意思很简单：两个国家，两座山，两种人，混合在一起，可以比原来更好。 | Da Wen berkata, makna yang mereka berikan pada kopi ini sangat sederhana: dua negara, dua gunung, dua bangsa, dicampur bersama, bisa menjadi lebih baik daripada sebelumnya.
+每卖出一杯“两座山”，咖啡馆就会给予两边的咖啡农一点儿回报，一半给云南，一半给爪哇。 | Setiap secangkir "Dua Gunung" terjual, kedai kopi akan memberikan sedikit imbalan kepada petani kopi di kedua pihak, separuh untuk Yunnan, separuh untuk Jawa.
+协会的负责人听了，说：“你们这样做，是在为两个国家的农民奉献。” | Pengurus asosiasi itu mendengarnya dan berkata, "Apa yang kalian lakukan ini adalah sumbangsih bagi para petani di dua negara."
+他还{hái}透露，印尼有两个小咖啡协会正在商量合并，以后可以跟中国的协会一起办活动，让两国的咖啡农有更多的关联。 | Dia juga mengungkapkan bahwa dua asosiasi kopi kecil di Indonesia sedang merundingkan penggabungan, dan ke depannya bisa mengadakan kegiatan bersama asosiasi di Tiongkok, agar petani kopi kedua negara punya lebih banyak keterkaitan.
+! 表示 | biǎoshì | menyatakan
+! 公众 | gōngzhòng | umum
+! 服务员 | fúwùyuán | pelayan
+! 滴 | dī | tetes
+! 洒 | sǎ | tumpah
+! 挤满 | jǐmǎn | dipenuhi
+! 附近 | fùjìn | sekitar
+! 居民 | jūmín | warga
+! 旅游 | lǚyóu | berwisata
+! 协会 | xiéhuì | asosiasi
+! 负责人 | fùzérén | pengurus
+! 排 | pái | deretan
+! 蜡烛 | làzhú | lilin
+! 杯 | bēi | cangkir
+! 爪哇 | Zhǎowā | Jawa
+! 国家 | guójiā | negara
+! 农民 | nóngmín | petani
+
+晚上，大文和哈山坐下来，把以后的工作划分清楚。 | Malam itu, Da Wen dan Hasan duduk bersama dan membagi pekerjaan ke depan dengan jelas.
+印尼的事归哈山管，中国的事归大文管，两边互相辅助，有什么问题马上商量。 | Urusan Indonesia dipegang Hasan, urusan Tiongkok dipegang Da Wen; kedua pihak saling membantu, dan kalau ada masalah langsung berunding.
+哈山开玩笑说：“我们两个人，以后是一个公司的了。你说的话我要服从吗？” | Hasan bercanda, "Kita berdua mulai sekarang satu perusahaan. Apakah aku harus menurut pada perkataanmu?"
+大文说：“不用服从，可是不能忽略。” | Da Wen berkata, "Tidak usah menurut, tapi jangan diabaikan."
+两个人都笑了。 | Keduanya tertawa.
+外公最近买的股票又跌了，他却一点儿也不在乎，坐在客厅里看足球，两个队对抗得很激烈，一个队最后在加时赛里夺取了冠军。 | Saham yang baru dibeli Kakek turun lagi, tetapi dia sama sekali tidak peduli; dia duduk menonton sepak bola di ruang tamu; dua tim bertanding dengan sengit, dan salah satu tim akhirnya merebut gelar juara di babak perpanjangan waktu.
+山山不懂足球，蹲在外公旁边，用外公送的红包给馒头折了一顶小帽子。 | Shanshan tidak paham sepak bola; dia berjongkok di samping Kakek dan melipat sebuah topi kecil untuk Mantou dari angpau pemberian Kakek.
+安妮看着这一屋子的人，想起当年她说要嫁给大文的时候，爸爸还{hái}担心两家人的习惯太不一样，会互相对立。 | Ani memandangi seisi rumah dan teringat dulu, ketika dia bilang akan menikah dengan Da Wen, ayahnya masih khawatir kebiasaan kedua keluarga terlalu berbeda sehingga akan saling bertentangan.
+现在，两家人早就像一家人一样了。 | Sekarang, kedua keluarga sudah lama seperti satu keluarga.
+! 透露 | tòulù | mengungkapkan
+! 股票 | gǔpiào | saham
+! 在乎 | zàihu | peduli
+! 嫁 | jià | menikah
+! 习惯 | xíguàn | kebiasaan
+! 互相 | hùxiāng | saling
+! 开玩笑 | kāi wánxiào | bercanda
+! 客厅 | kètīng | ruang tamu
+! 足球 | zúqiú | sepak bola
+! 队 | duì | tim
+! 激烈 | jīliè | sengit
+! 加时赛 | jiāshísài | perpanjangan waktu
+! 冠军 | guànjūn | juara
+! 馒头 | Mántou | Mantou (nama kucing)
+! 折 | zhé | melipat
+! 顶 | dǐng | kata satuan untuk topi
+! 帽子 | màozi | topi
+! 屋子 | wūzi | rumah, ruangan
+? Apa yang dilakukan Shanshan saat makan malam tahun baru di rumah tetangga? | *Ikut berlutut memberi salam tahun baru kepada kakek-neneknya | Menyanyi lagu Indonesia | Menangis karena takut | Tidur lebih awal
+? Bagaimana biji kopi akhirnya sampai ke kedai saat banjir? | *Diangkut dengan perahu kecil lewat jalur air | Dikirim dengan pesawat | Dibawa truk besar | Tidak sampai
+? Apa arti nama kopi "Dua Gunung"? | *Campuran biji Yunnan dan Jawa, dua negara bersatu | Dua kebun milik Paman | Dua jenis gula | Dua kedai kopi
