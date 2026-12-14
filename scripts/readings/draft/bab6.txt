@@ -4649,3 +4649,211 @@
 ? Apa yang akan dilakukan Liu Jun pada bulan September? | *Bergabung dengan pasukan penjaga perdamaian PBB di Afrika | Menikah dengan Xiaoyu | Berhenti dari militer | Pindah ke Beijing
 ? Bagaimana Kakek terhindar dari penipuan? | *Nenek menghentikannya karena tahu polisi tidak menyuruh orang memindahkan uang | Bank memblokir kartunya | Da Wen menelepon penipu | Penipunya menyerah
 ? Apa yang dikatakan Budi di ceramah hukum? | *Di hadapan hukum semua orang setara | Orang asing tidak punya hak | Hukum hanya untuk orang kaya | Dia ingin pulang ke Indonesia
+
+@ b6-32 | 回雅加达 | Pulang ke Jakarta
+七月，学校放暑假了，安妮一家三口坐上了去雅加达的飞机。 | Bulan Juli, kampus libur musim panas, dan Ani sekeluarga bertiga naik pesawat menuju Jakarta.
+这是山山第一次去妈妈的祖国。 | Ini pertama kalinya Shanshan pergi ke tanah air ibunya.
+在北京机场安检的时候，山山指着墙上的牌子问：“妈妈，这上面写的是什么？” | Saat pemeriksaan keamanan di bandara Beijing, Shanshan menunjuk papan di dinding dan bertanya, "Ibu, itu tulisannya apa?"
+安妮念给她听：“严禁携带武器、刀具……”山山马上把手里的塑料小刀交了出来，那是她吃蛋糕时用的。 | Ani membacakannya, "Dilarang keras membawa senjata, pisau..." Shanshan langsung menyerahkan pisau plastik kecil di tangannya, yang dia pakai untuk makan kue.
+工作人员笑着还{huán}给她：“小朋友，这个不违规，可以带。” | Petugas tersenyum dan mengembalikannya, "Adik kecil, yang ini tidak melanggar aturan, boleh dibawa."
+! 暑假 | shǔjià | libur musim panas
+! 安妮 | Ānnī | Ani (nama orang)
+! 一家三口 | yì jiā sān kǒu | keluarga bertiga
+! 雅加达 | Yǎjiādá | Jakarta
+! 山山 | Shānshan | Shanshan (nama anak)
+! 北京 | Běijīng | Beijing
+! 安检 | ānjiǎn | pemeriksaan keamanan
+! 指 | zhǐ | menunjuk
+! 牌子 | páizi | papan
+! 念 | niàn | membacakan
+! 携带 | xiédài | membawa
+! 刀具 | dāojù | pisau
+! 塑料 | sùliào | plastik
+! 刀 | dāo | pisau
+! 蛋糕 | dàngāo | kue
+! 工作人员 | gōngzuò rényuán | petugas
+! 还 | huán | mengembalikan
+
+到了雅加达，外公外婆早就在机场等着了。 | Sampai di Jakarta, Kakek dan Nenek sudah lama menunggu di bandara.
+机场外面热得像蒸笼，到处都是车和人，可是大家都很有秩序地{de}排队。 | Di luar bandara panasnya seperti kukusan, mobil dan orang di mana-mana, tetapi semua mengantre dengan tertib.
+外婆家在雅加达的老城区，街上很热闹，卖什么的都有。 | Rumah Nenek ada di kawasan kota tua Jakarta; jalannya ramai, semua jenis barang dijual.
+隔壁住着一户华人，祖上是一百多年前从福建来的移民，到现在家里的老人还{hái}会说几句闽南话。 | Di sebelah rumah tinggal sebuah keluarga Tionghoa; leluhur mereka adalah imigran dari Fujian lebih dari seratus tahun lalu, dan sampai sekarang orang tua di keluarga itu masih bisa beberapa kalimat bahasa Hokkien.
+大文用普通话跟他们打招呼，老人听懂了一半，高兴得拉着他聊了一个下午。 | Da Wen menyapa mereka dalam bahasa Mandarin; orang tua itu mengerti separuh, dan dengan gembira menariknya mengobrol sepanjang sore.
+老人告诉大文，他小时候，有很长一段时间，印尼的政策不允许华人公开过春节，学校也不能教中文。 | Orang tua itu bercerita kepada Da Wen bahwa waktu dia kecil, untuk waktu yang cukup lama kebijakan Indonesia tidak mengizinkan orang Tionghoa merayakan Imlek secara terbuka, dan sekolah juga tidak boleh mengajarkan bahasa Mandarin.
+后来政策变了，现在春节已经是全国的假日，到了过年的时候，街上到处都挂着红灯笼。 | Kemudian kebijakannya berubah; sekarang Imlek sudah menjadi hari libur nasional, dan saat tahun baru, di jalan-jalan bergantungan lampion merah di mana-mana.
+他的孙子在大学里学中文，说以后想去北京留学。 | Cucunya belajar bahasa Mandarin di universitas, dan bilang ingin kuliah di Beijing nanti.
+老人说：“我爷爷那一代人回不去，我这一代人不敢说，到了孙子这一代，终于可以大大方方地{de}去了。” | Orang tua itu berkata, "Generasi kakekku tidak bisa kembali, generasiku tidak berani bicara, dan sampai generasi cucuku, akhirnya bisa pergi dengan leluasa."
+! 外公 | wàigōng | kakek (dari pihak ibu)
+! 外婆 | wàipó | nenek (dari pihak ibu)
+! 蒸笼 | zhēnglóng | kukusan
+! 排队 | páiduì | mengantre
+! 城区 | chéngqū | kawasan kota
+! 热闹 | rènao | ramai
+! 隔壁 | gébì | sebelah
+! 户 | hù | kata satuan untuk keluarga
+! 华人 | huárén | orang Tionghoa
+! 祖上 | zǔshàng | leluhur
+! 福建 | Fújiàn | Fujian (provinsi)
+! 闽南话 | Mǐnnánhuà | bahasa Hokkien
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 普通话 | pǔtōnghuà | bahasa Mandarin
+! 允许 | yǔnxǔ | mengizinkan
+! 公开 | gōngkāi | secara terbuka
+! 春节 | Chūnjié | Tahun Baru Imlek
+! 假日 | jiàrì | hari libur
+! 过年 | guònián | tahun baru
+! 挂 | guà | bergantungan
+! 灯笼 | dēnglong | lampion
+! 孙子 | sūnzi | cucu
+! 代 | dài | generasi
+! 大大方方 | dàdafāngfāng | leluasa
+! 打招呼 | dǎ zhāohu | menyapa
+! 拉 | lā | menarik
+
+第三天晚上，街口一家小店突然着火了。 | Malam ketiga, sebuah toko kecil di mulut jalan tiba-tiba terbakar.
+火很大，烟一下子冲上了天。 | Apinya besar, dan asap langsung membubung ke langit.
+消防车还{hái}没有到，附近的人就都跑出来了，有的提水，有的搬东西，有的把老人和孩子带到安全的地方。 | Sebelum mobil pemadam kebakaran tiba, orang-orang sekitar sudah berlarian keluar: ada yang membawa air, ada yang mengangkut barang, ada yang membawa orang tua dan anak-anak ke tempat aman.
+大文也跟着外公去帮忙，一直忙到半夜。 | Da Wen juga ikut Kakek membantu, sibuk sampai tengah malam.
+还{hái}好没有人受伤。 | Untunglah tidak ada yang terluka.
+外公说：“在我们这里，有一句老话：一家有难，大家帮忙。这就是团结。” | Kakek berkata, "Di sini kami punya pepatah lama: satu keluarga kesusahan, semua membantu. Itulah persatuan."
+大文想，这跟中国的老习俗一模一样。 | Da Wen berpikir, ini persis sama dengan adat lama di Tiongkok.
+! 街口 | jiēkǒu | mulut jalan
+! 着火 | zháohuǒ | terbakar
+! 烟 | yān | asap
+! 冲 | chōng | membubung
+! 消防车 | xiāofángchē | mobil pemadam kebakaran
+! 附近 | fùjìn | sekitar
+! 提 | tí | membawa (dengan tangan)
+! 搬 | bān | mengangkut
+! 安全 | ānquán | aman
+! 受伤 | shòushāng | terluka
+! 老话 | lǎohuà | pepatah lama
+! 难 | nàn | kesusahan
+! 一模一样 | yìmú-yíyàng | persis sama
+
+不过，雅加达也给大文上了一课。 | Namun, Jakarta juga memberi Da Wen sebuah pelajaran.
+有一天在市场里，他正在看水果，钱包被一个小偷儿偷走了。 | Suatu hari di pasar, ketika dia sedang melihat-lihat buah, dompetnya dicuri seorang pencopet.
+旁边的几个人马上追了上去，在路口把小偷儿抓住了。 | Beberapa orang di dekatnya langsung mengejar dan menangkap pencopet itu di persimpangan jalan.
+警察来了以后说，这个人已经偷了好几次，这次一定要追究他的罪。 | Setelah polisi datang, mereka berkata orang ini sudah beberapa kali mencuri, dan kali ini kejahatannya pasti akan diusut.
+钱包里的钱一分都没有少。 | Uang di dompet itu tidak berkurang sepeser pun.
+大文想给帮忙的人一点儿钱表示感谢，可是他们都不要，笑着说：“这是应该做的。” | Da Wen ingin memberi sedikit uang kepada orang-orang yang membantu sebagai tanda terima kasih, tetapi mereka semua menolak sambil tertawa, "Ini sudah seharusnya."
+安妮说，在印尼，大家对正义的看法很简单：看到坏事，就要站出来。 | Ani berkata, di Indonesia pandangan orang tentang keadilan sangat sederhana: melihat perbuatan buruk, harus berani bertindak.
+! 市场 | shìchǎng | pasar
+! 钱包 | qiánbāo | dompet
+! 追 | zhuī | mengejar
+! 路口 | lùkǒu | persimpangan jalan
+! 抓住 | zhuāzhù | menangkap
+! 警察 | jǐngchá | polisi
+! 表示 | biǎoshì | menyatakan
+! 印尼 | Yìnní | Indonesia
+! 看法 | kànfǎ | pandangan
+! 站出来 | zhàn chūlai | berani bertindak
+
+在雅加达住了一个星期以后，他们坐火车去了万隆。 | Setelah tinggal seminggu di Jakarta, mereka naik kereta ke Bandung.
+万隆有一个亚非会议博物馆，一九五五年，二十九个亚洲和非洲国家在这里开了一次很重要的会议。 | Di Bandung ada Museum Konferensi Asia Afrika; pada tahun 1955, dua puluh sembilan negara Asia dan Afrika mengadakan sebuah konferensi yang sangat penting di sini.
+那时候，很多国家刚刚从殖民势力的手里获得独立，大家希望团结起来，用和平的方法解决问题。 | Saat itu banyak negara baru saja memperoleh kemerdekaan dari tangan kekuatan kolonial, dan mereka berharap bisa bersatu dan menyelesaikan masalah dengan cara damai.
+博物馆里有一张照片，是当时的中国总理周恩来在会上讲话。 | Di museum ada sebuah foto Perdana Menteri Tiongkok saat itu, Zhou Enlai, sedang berpidato di konferensi.
+讲解员说，那次会议是新中国外交历史上很重要的一页。 | Pemandu menjelaskan bahwa konferensi itu adalah satu halaman penting dalam sejarah diplomasi Tiongkok baru.
+大文站在照片前面，觉得很奇妙：自己的国家和妻子的国家，七十年前就在这里握过手。 | Da Wen berdiri di depan foto itu dan merasa takjub: negaranya sendiri dan negara istrinya sudah berjabat tangan di sini tujuh puluh tahun lalu.
+! 火车 | huǒchē | kereta
+! 万隆 | Wànlóng | Bandung
+! 亚非会议 | Yà-Fēi Huìyì | Konferensi Asia Afrika
+! 博物馆 | bówùguǎn | museum
+! 亚洲 | Yàzhōu | Asia
+! 非洲 | Fēizhōu | Afrika
+! 国家 | guójiā | negara
+! 会议 | huìyì | konferensi
+! 殖民 | zhímín | kolonial
+! 获得 | huòdé | memperoleh
+! 独立 | dúlì | kemerdekaan
+! 和平 | hépíng | damai
+! 当时 | dāngshí | saat itu
+! 周恩来 | Zhōu Ēnlái | Zhou Enlai
+! 讲话 | jiǎnghuà | berpidato
+! 讲解员 | jiǎngjiěyuán | pemandu
+! 新中国 | Xīn Zhōngguó | Tiongkok baru (setelah 1949)
+! 页 | yè | halaman
+! 奇妙 | qímiào | menakjubkan
+! 妻子 | qīzi | istri
+! 握手 | wòshǒu | berjabat tangan
+
+他们又去了日惹，看了婆罗浮屠。 | Mereka lalu pergi ke Yogyakarta dan melihat Borobudur.
+婆罗浮屠是一千二百多年前建的，是世界上最大的佛教遗址之一。 | Borobudur dibangun lebih dari seribu dua ratus tahun lalu dan merupakan salah satu situs Buddha terbesar di dunia.
+它曾经被火山灰埋了几百年，后来才{cái}被重新发现。 | Candi itu pernah terkubur abu vulkanik selama ratusan tahun, kemudian baru ditemukan kembali.
+在附近的博物馆里，还{hái}能看到很多文物，告诉人们当年这里的文明有多么发达。 | Di museum terdekat masih bisa dilihat banyak benda bersejarah, yang menunjukkan betapa majunya peradaban di sini pada masa itu.
+离这里不远，还{hái}有一座印度教的神庙，叫普兰巴南。 | Tidak jauh dari sini, ada juga sebuah candi Hindu bernama Prambanan.
+相传，很久以前，一个王子想娶一位公主，公主不愿意，就提出一个条件：一个晚上建一千座庙。 | Konon, dahulu kala seorang pangeran ingin menikahi seorang putri; sang putri tidak mau, lalu mengajukan syarat: membangun seribu candi dalam satu malam.
+王子差一点儿就做到了，公主却想办法让天提前亮了。 | Sang pangeran hampir berhasil, tetapi sang putri mencari cara agar hari lebih cepat terang.
+王子生气极了，把公主变成了第一千座庙里的一座石像。 | Sang pangeran sangat marah dan mengubah sang putri menjadi sebuah arca batu di candi yang keseribu.
+山山听完，抱着妈妈说：“我不嫁给王子了。” | Mendengar itu, Shanshan memeluk ibunya, "Aku tidak mau menikah dengan pangeran."
+大文在旁边小声说：“这个王子的脾气也太坏了。” | Da Wen berbisik di samping, "Pangeran ini wataknya buruk sekali."
+! 日惹 | Rìrě | Yogyakarta
+! 婆罗浮屠 | Póluófútú | Borobudur
+! 建 | jiàn | membangun
+! 佛教 | Fójiào | agama Buddha
+! 之一 | zhīyī | salah satu
+! 曾经 | céngjīng | pernah
+! 火山灰 | huǒshānhuī | abu vulkanik
+! 埋 | mái | mengubur
+! 重新 | chóngxīn | kembali
+! 当年 | dāngnián | masa itu
+! 发达 | fādá | maju
+! 座 | zuò | kata satuan untuk bangunan
+! 印度教 | Yìndùjiào | agama Hindu
+! 神庙 | shénmiào | candi
+! 普兰巴南 | Pǔlánbānán | Prambanan
+! 娶 | qǔ | menikahi
+! 公主 | gōngzhǔ | putri
+! 条件 | tiáojiàn | syarat
+! 庙 | miào | candi
+! 提前 | tíqián | lebih awal
+! 亮 | liàng | terang
+! 石像 | shíxiàng | arca batu
+! 抱 | bào | memeluk
+! 嫁 | jià | menikah
+! 脾气 | píqi | watak
+
+八月十七日是印尼的独立日。 | Tanggal 17 Agustus adalah Hari Kemerdekaan Indonesia.
+这一天，外公带着全家去广场看升旗。 | Hari itu, Kakek membawa seluruh keluarga ke lapangan untuk melihat pengibaran bendera.
+他给山山讲了印尼的英雄苏迪曼将军的故事。 | Dia menceritakan kepada Shanshan kisah pahlawan Indonesia, Jenderal Sudirman.
+战争的时候，苏迪曼得了很重的病，可是他坐在担架上，率领士兵在山里跟敌人战斗了好几个月。 | Pada masa perang, Sudirman menderita sakit yang sangat parah, tetapi dengan duduk di atas tandu dia memimpin para prajurit bertempur melawan musuh di pegunungan selama berbulan-bulan.
+他们的武器很少，可是他指挥得很好，敌人一直没有抓到他。 | Senjata mereka sangat sedikit, tetapi dia memimpin dengan sangat baik, dan musuh tidak pernah berhasil menangkapnya.
+外公说：“一个人身体再弱，只要心不倒，就是英雄。” | Kakek berkata, "Betapapun lemahnya tubuh seseorang, asalkan hatinya tidak roboh, dialah pahlawan."
+! 独立日 | dúlìrì | Hari Kemerdekaan
+! 广场 | guǎngchǎng | lapangan
+! 升旗 | shēngqí | pengibaran bendera
+! 苏迪曼 | Sūdímàn | Sudirman
+! 将军 | jiāngjūn | jenderal
+! 担架 | dānjià | tandu
+! 敌人 | dírén | musuh
+! 抓 | zhuā | menangkap
+! 弱 | ruò | lemah
+! 倒 | dǎo | roboh
+
+假期快结束的时候，大文接到了舅舅的电话。 | Menjelang akhir liburan, Da Wen menerima telepon dari Paman.
+乐乐在跳水夏令营里表现很好，被选拔进了省里的少年跳水队。 | Lele tampil sangat baik di perkemahan musim panas loncat indah dan terpilih masuk tim loncat indah remaja tingkat provinsi.
+舅舅高兴得声音都变了：“队里投票选队长，他也当选了！” | Paman begitu senang sampai suaranya berubah, "Di tim diadakan pemungutan suara untuk memilih kapten, dan dia juga terpilih!"
+刘军也从部队发来了一张照片：他在基地参加射击训练，成绩是全连第一。 | Liu Jun juga mengirim sebuah foto dari pasukannya: dia sedang ikut latihan menembak di pangkalan, dan nilainya peringkat pertama di seluruh kompi.
+大文看着照片，又看了看在海边玩沙子的山山，心想：这一家人，每个人都在自己的路上，好好地{de}往前走。 | Da Wen memandangi foto itu, lalu melihat Shanshan yang bermain pasir di tepi pantai, dan berpikir: di keluarga ini, setiap orang sedang melangkah maju dengan baik di jalannya masing-masing.
+! 假期 | jiàqī | liburan
+! 舅舅 | jiùjiu | paman
+! 乐乐 | Lèle | Lele (nama orang)
+! 跳水 | tiàoshuǐ | loncat indah
+! 夏令营 | xiàlìngyíng | perkemahan musim panas
+! 表现 | biǎoxiàn | tampil
+! 省 | shěng | provinsi
+! 少年 | shàonián | remaja
+! 队 | duì | tim
+! 队长 | duìzhǎng | kapten
+! 当选 | dāngxuǎn | terpilih
+! 刘军 | Liú Jūn | Liu Jun (nama orang)
+! 部队 | bùduì | pasukan
+! 基地 | jīdì | pangkalan
+! 训练 | xùnliàn | latihan
+! 成绩 | chéngjì | nilai, hasil
+! 连 | lián | kompi
+! 海边 | hǎibiān | tepi pantai
+! 沙子 | shāzi | pasir
+? Apa yang terjadi pada malam ketiga di Jakarta? | *Sebuah toko di mulut jalan terbakar | Rumah Nenek kebanjiran | Shanshan sakit | Ada gempa bumi
+? Apa yang dilihat Da Wen di museum di Bandung? | *Foto Zhou Enlai berpidato di Konferensi Asia Afrika | Arca seorang putri | Pedang kuno | Foto Jenderal Sudirman
+? Menurut legenda, apa syarat sang putri kepada pangeran? | *Membangun seribu candi dalam satu malam | Membawa seribu ekor gajah | Menulis seribu puisi | Menyeberangi lautan
