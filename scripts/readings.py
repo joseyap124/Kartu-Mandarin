@@ -35,6 +35,7 @@ HAN = re.compile('[\u3400-\u9fff\uf900-\ufaff]')
 PUNCT = {'。': '.', '，': ',', '？': '?', '！': '!', '：': ':', '；': ';', '、': ',', '“': '“', '”': '”', '（': '(', '）': ')', '…': '…', '—': '—', '《': '«', '》': '»'}
 # pypinyin often guesses these wrong (游得很快 → dé, 很长时间 → zhǎng); use the common reading and
 # mark the exceptions in the source with braces, e.g. 吃惊地{de}, 长{zhǎng}大.
+DE_BEFORE = set('我 你 他 她 它 我们 你们 他们 她们 咱们 大家 都 还 就 也 又 可 只 总 才 先 那 那么 所以 而且 最后 没有 没 不 一定 必须 恐怕 今天 明天 现在 马上 还是 是 总是'.split())
 PREFER = {'得': 'de', '长': 'cháng', '地方': 'dìfang', '地': 'dì', '谁': 'shéi'}
 
 
@@ -137,6 +138,13 @@ def tokens(zh, gl, report):
         nxt = out[k + 1][0] if k + 1 < len(out) else '。'
         if HAN.match(nxt[0]) and nxt[0] not in '上下里面':
             report.setdefault('di', []).append(''.join(t[0] for t in out[max(0, k - 3):k + 3]))
+    # 得 is de after a verb or adjective (跑得快), but děi (must) or dé (get) after a pronoun, an
+    # adverb or at the start of a clause (我们得走了, 还得去, 得出结论): those need a mark.
+    for k, (w, p) in enumerate(out):
+        if w != '得' or k in fixed: continue
+        prev = out[k - 1][0] if k else '。'
+        if not HAN.match(prev[0]) or prev in DE_BEFORE:
+            report.setdefault('dei', []).append(''.join(t[0] for t in out[max(0, k - 3):k + 3]))
     # 不 and 一 change tone before a 4th tone (bú qù, yí gè), as textbooks print them.
     for k, (w, p) in enumerate(out):
         if w not in ('不', '一') or k + 1 >= len(out) or k in fixed: continue
@@ -183,6 +191,7 @@ def main():
             if above: print('   DI ATAS LEVEL:', ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items())); problems += 1
             if report['unknown']: print('   TIDAK DI KAMUS:', ' '.join(sorted(report['unknown']))); problems += 1
             if report.get('di'): print('   地 de/dì? tandai 地{de} atau 地{dì}:', ' | '.join(report['di'])); problems += 1
+            if report.get('dei'): print('   得 děi/dé? tandai 得{děi}, 得{dé} atau 得{de}:', ' | '.join(report['dei'])); problems += 1
             if '-v' in sys.argv:
                 for x in report['poly']: print('   ', x)
             if len(ps['q']) < 2: print('   KURANG SOAL'); problems += 1
