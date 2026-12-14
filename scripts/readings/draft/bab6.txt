@@ -4304,3 +4304,164 @@
 ? Mengapa siaran langsung pertama di kantor kurang berhasil? | *Gambar kamera web kurang jelas dan penontonnya sedikit | Xiao Zhou sakit | Internetnya terputus | Kopinya habis
 ? Mengapa teks terjemahan otomatis video Paman sangat aneh? | *Kecerdasan buatan tidak memahami dialek Yunnan | Dila salah mengetik | Hasan mengubahnya | Videonya terlalu pendek
 ? Apa yang Ani berikan kepada Nenek Buyut pada ulang tahunnya? | *Buku kecil berisi surat-surat lama yang dicetak | Sebuah kamera | Teleskop | Foto Shanshan
+
+@ b6-30 | 法庭上的翻译 | Penerjemah di Ruang Sidang
+四月底的一个下午，安妮接到了印尼大使馆的电话。 | Suatu sore di akhir April, Ani menerima telepon dari Kedutaan Besar Indonesia.
+大使馆的一位官员说，有一个印尼公民在北京遇到了麻烦，下个星期要上法庭，需要一个中文和印尼语都很好的翻译。 | Seorang pejabat kedutaan berkata ada seorang warga negara Indonesia yang tertimpa masalah di Beijing dan minggu depan harus ke pengadilan, sehingga membutuhkan penerjemah yang mahir bahasa Mandarin dan bahasa Indonesia.
+“法院有官方的翻译，可是他很紧张，希望有一个印尼人在旁边。” | "Pengadilan punya penerjemah resmi, tetapi dia sangat gugup dan berharap ada seorang Indonesia di sampingnya."
+安妮马上就答应了。 | Ani langsung menyanggupi.
+! 安妮 | Ānnī | Ani (nama orang)
+! 印尼 | Yìnní | Indonesia
+! 大使馆 | dàshǐguǎn | kedutaan besar
+! 北京 | Běijīng | Beijing
+! 法庭 | fǎtíng | ruang sidang, pengadilan
+! 印尼语 | Yìnníyǔ | bahasa Indonesia
+! 翻译 | fānyì | penerjemah; menerjemahkan
+! 法院 | fǎyuàn | pengadilan
+! 答应 | dāying | menyanggupi
+
+这个人叫布迪，二十四岁，在北京一家东南亚饭馆当厨师。 | Orang itu bernama Budi, dua puluh empat tahun, bekerja sebagai juru masak di sebuah restoran Asia Tenggara di Beijing.
+他在饭馆干了八个月，老板只给了他三个月的工资。 | Dia sudah bekerja delapan bulan di restoran itu, tetapi bosnya hanya membayar gaji tiga bulan.
+他去找老板要钱，老板总是说“下个月再说”。 | Dia menemui bosnya untuk meminta uang, tetapi bosnya selalu bilang "nanti bulan depan saja".
+有一天，两个人在厨房里吵了起来，几个月的矛盾一下子爆发了，老板的一个亲戚动手打了布迪，把他的手打伤了。 | Suatu hari keduanya bertengkar di dapur, konflik berbulan-bulan tiba-tiba meledak, dan seorang kerabat bos turun tangan memukul Budi sampai tangannya terluka.
+旁边的服务员马上报警，公安很快就来了，当场把打人的那个人捕了。 | Seorang pelayan di dekatnya melapor ke polisi; polisi segera datang dan langsung menangkap orang yang memukul itu di tempat.
+! 布迪 | Bùdí | Budi (nama orang)
+! 东南亚 | Dōngnányà | Asia Tenggara
+! 饭馆 | fànguǎn | restoran
+! 厨师 | chúshī | juru masak
+! 干 | gàn | bekerja
+! 工资 | gōngzī | gaji
+! 厨房 | chúfáng | dapur
+! 吵 | chǎo | bertengkar
+! 亲戚 | qīnqi | kerabat
+! 动手 | dòngshǒu | turun tangan (memukul)
+! 伤 | shāng | melukai
+! 服务员 | fúwùyuán | pelayan
+! 报警 | bàojǐng | melapor ke polisi
+! 当场 | dāngchǎng | di tempat
+
+安妮第一次见到布迪，是在大使馆的一个小会议室里。 | Ani pertama kali bertemu Budi di sebuah ruang rapat kecil di kedutaan.
+他的右手还{hái}包着纱布，说话的声音很小。 | Tangan kanannya masih dibalut kain kasa, dan suaranya sangat pelan.
+他说他最担心的不是钱，而是怕自己是外国人，法院不会公正地{de}对待他。 | Dia berkata yang paling dia khawatirkan bukan uangnya, melainkan takut karena dia orang asing, pengadilan tidak akan memperlakukannya dengan adil.
+“在我们村子里，大家都说，出了国，就没有人保护你了。” | "Di desa kami, semua orang bilang, kalau sudah keluar negeri, tidak ada lagi yang melindungimu."
+安妮告诉他，在中国，外国人的合法权益也受法律保障。 | Ani memberitahunya bahwa di Tiongkok, hak dan kepentingan sah orang asing juga dijamin oleh hukum.
+法定的工资，一分都不能少；打人是犯法的，一定会受到处罚。 | Gaji yang ditetapkan hukum tidak boleh kurang sepeser pun; memukul orang itu melanggar hukum dan pasti akan dikenai sanksi.
+! 会议室 | huìyìshì | ruang rapat
+! 右手 | yòushǒu | tangan kanan
+! 包 | bāo | membalut
+! 纱布 | shābù | kain kasa
+! 对待 | duìdài | memperlakukan
+! 出国 | chūguó | ke luar negeri
+! 保护 | bǎohù | melindungi
+! 合法 | héfǎ | sah menurut hukum
+! 权益 | quányì | hak dan kepentingan
+! 法律 | fǎlǜ | hukum
+! 犯法 | fànfǎ | melanggar hukum
+
+开庭那天，法官是一位五十多岁的女士，说话不快，但是每一个字都很清楚。 | Pada hari sidang, hakimnya seorang wanita berusia lima puluhan; dia tidak berbicara cepat, tetapi setiap katanya sangat jelas.
+她先问了布迪工作的时间、工资的数字，又让饭馆老板说明为什么不给钱。 | Dia lebih dulu menanyakan jam kerja Budi dan jumlah gajinya, lalu meminta pemilik restoran menjelaskan mengapa dia tidak membayar.
+老板说饭馆的生意不好，又说布迪做菜太慢，不守规矩。 | Bos itu berkata usaha restorannya sedang sepi, lalu bilang Budi memasak terlalu lambat dan tidak menaati aturan.
+法官听完，拿出了相关的法规，一条一条地{de}念给他听。 | Setelah mendengarkan, hakim mengeluarkan peraturan hukum yang terkait dan membacakannya pasal demi pasal kepadanya.
+“生意好不好，是你的事。工人干了活，就要拿到工资，这是法律规定的。” | "Usaha ramai atau sepi itu urusan Anda. Pekerja yang sudah bekerja harus menerima gajinya; itu ketentuan hukum."
+安妮在旁边小声翻译，布迪一边听，一边不停地{de}点头。 | Ani menerjemahkan dengan suara pelan di samping, dan Budi terus mengangguk sambil mendengarkan.
+老板的律师又说，那天是布迪先攻击了老板的亲戚，打人的人只是保护自己。 | Pengacara bos itu lalu berkata, hari itu Budi yang lebih dulu menyerang kerabat bos, dan orang yang memukul hanya membela diri.
+布迪听了安妮的翻译，急得站了起来：“不是这样的！我没有碰他，我只是想要回我的钱！” | Mendengar terjemahan Ani, Budi berdiri dengan panik, "Bukan begitu! Saya tidak menyentuhnya, saya hanya ingin uang saya kembali!"
+法官让他坐下，然后让工作人员放了一段厨房里的监控录像。 | Hakim memintanya duduk, lalu menyuruh petugas memutar rekaman CCTV di dapur.
+录像里看得很清楚：布迪一直站在原地说话，是那个亲戚先冲过来动的手。 | Dalam rekaman itu terlihat jelas: Budi terus berdiri di tempatnya sambil berbicara, dan kerabat itulah yang lebih dulu menerjang dan memukul.
+律师没有再说什么。 | Pengacara itu tidak berkata apa-apa lagi.
+! 矛盾 | máodùn | konflik
+! 律师 | lǜshī | pengacara
+! 碰 | pèng | menyentuh
+! 工作人员 | gōngzuò rényuán | petugas
+! 监控 | jiānkòng | CCTV, pemantauan
+! 录像 | lùxiàng | rekaman video
+! 原地 | yuándì | tempat semula
+! 冲 | chōng | menerjang
+! 开庭 | kāitíng | membuka sidang
+! 女士 | nǚshì | wanita
+! 说明 | shuōmíng | menjelaskan
+! 守 | shǒu | menaati
+! 相关 | xiāngguān | terkait
+! 条 | tiáo | pasal
+! 念 | niàn | membacakan
+! 工人 | gōngrén | pekerja
+! 规定 | guīdìng | ketentuan
+
+最后，法院判老板在一个月以内付清布迪全部的工资，还{hái}要赔偿他看病的钱。 | Akhirnya pengadilan memutuskan bos itu harus melunasi seluruh gaji Budi dalam satu bulan, dan juga mengganti biaya pengobatannya.
+打人的那个亲戚，也因为使用暴力受到了惩罚。 | Kerabat yang memukul itu juga dihukum karena menggunakan kekerasan.
+走出法院的时候，布迪哭了。 | Ketika keluar dari gedung pengadilan, Budi menangis.
+他说：“老师，我以前觉得，法律是有钱人的。今天我才{cái}知道，法律也是我的。” | Dia berkata, "Bu, dulu saya kira hukum itu milik orang kaya. Hari ini baru saya tahu, hukum juga milik saya."
+几天以后，印尼大使专门给安妮写了一封感谢信。 | Beberapa hari kemudian, Duta Besar Indonesia secara khusus menulis surat ucapan terima kasih kepada Ani.
+大使在信里说，在中国的印尼人越来越多了，大使馆想请安妮帮忙，办一个公益的法律讲座，用印尼语给大家讲一讲在中国工作要注意的事情。 | Dalam suratnya, Duta Besar berkata orang Indonesia di Tiongkok makin banyak, dan kedutaan ingin meminta bantuan Ani mengadakan ceramah hukum gratis untuk kepentingan umum, menjelaskan dalam bahasa Indonesia hal-hal yang perlu diperhatikan saat bekerja di Tiongkok.
+! 判 | pàn | memutuskan (vonis)
+! 付清 | fùqīng | melunasi
+! 全部 | quánbù | seluruh
+! 赔偿 | péicháng | mengganti
+! 看病 | kànbìng | berobat
+! 使用 | shǐyòng | menggunakan
+! 专门 | zhuānmén | secara khusus
+! 封 | fēng | kata satuan untuk surat
+! 讲座 | jiǎngzuò | ceramah
+
+五一放假，安妮和大文带着山山，还{hái}有迪拉，一起去了故宫。 | Saat libur Hari Buruh, Ani dan Da Wen membawa Shanshan, juga Dila, pergi bersama ke Kota Terlarang.
+故宫是明朝和清朝两个朝代的皇宫，有六百多年的历史，是北京最有名的古迹。 | Kota Terlarang adalah istana kekaisaran dua dinasti, Ming dan Qing, dengan sejarah lebih dari enam ratus tahun, dan merupakan situs bersejarah paling terkenal di Beijing.
+导游说，以前普通人是不能进来的，就连大臣和官员，进宫也有很多规矩：在哪个门下车，走哪条路，见了皇帝怎么说话，都有严格的规定。 | Pemandu wisata berkata, dulu orang biasa tidak boleh masuk; bahkan menteri dan pejabat pun punya banyak aturan saat masuk istana: di gerbang mana turun dari kendaraan, lewat jalan mana, bagaimana berbicara saat bertemu kaisar, semuanya ada ketentuan yang ketat.
+山山对这些都不感兴趣，她只想知道公主住在哪里。 | Shanshan tidak tertarik pada semua itu; dia hanya ingin tahu di mana putri raja tinggal.
+导游笑着指了指后面的一排房子：“公主小时候住在那边。可是她们不能随便出门，也不能想吃什么就吃什么。” | Pemandu tertawa dan menunjuk sederet bangunan di belakang, "Waktu kecil, para putri tinggal di sana. Tapi mereka tidak boleh keluar sembarangan, juga tidak bisa makan apa saja yang mereka mau."
+山山想了想，说：“那我不当公主了。我要吃冰淇淋。” | Shanshan berpikir sejenak, "Kalau begitu aku tidak mau jadi putri. Aku mau makan es krim."
+! 五一 | Wǔ-Yī | Hari Buruh (1 Mei)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama anak)
+! 迪拉 | Dílā | Dila (nama orang)
+! 故宫 | Gùgōng | Kota Terlarang
+! 明朝 | Míngcháo | Dinasti Ming
+! 清朝 | Qīngcháo | Dinasti Qing
+! 皇宫 | huánggōng | istana kekaisaran
+! 历史 | lìshǐ | sejarah
+! 导游 | dǎoyóu | pemandu wisata
+! 普通 | pǔtōng | biasa
+! 皇帝 | huángdì | kaisar
+! 严格 | yángé | ketat
+! 感兴趣 | gǎn xìngqù | tertarik
+! 指 | zhǐ | menunjuk
+! 排 | pái | deretan
+! 随便 | suíbiàn | sembarangan
+! 冰淇淋 | bīngqílín | es krim
+
+在故宫里走了一整天，迪拉问了很多问题。 | Setelah seharian berjalan di Kota Terlarang, Dila banyak bertanya.
+她说，印尼的历史跟中国很不一样。 | Dia berkata sejarah Indonesia sangat berbeda dengan Tiongkok.
+一九四五年，印尼宣布独立，可是荷兰不承认，又派兵打了回来。 | Pada tahun 1945 Indonesia memproklamasikan kemerdekaan, tetapi Belanda tidak mengakuinya dan mengirim pasukan untuk kembali menyerang.
+印尼人只好拿起武器抵抗，打仗打了四年多，这就是印尼的革命。 | Rakyat Indonesia terpaksa mengangkat senjata untuk melawan; perang berlangsung lebih dari empat tahun, dan inilah revolusi Indonesia.
+“我爷爷的爸爸，就是那时候的兵。他十六岁就参加了部队。” | "Ayah dari kakekku adalah seorang prajurit pada masa itu. Dia sudah bergabung dengan pasukan pada usia enam belas tahun."
+安妮说，她的太爷爷也是。小时候，每年八月十七号，太爷爷都会穿上旧军装，带着全家去参加升旗。 | Ani berkata kakek buyutnya juga begitu. Waktu dia kecil, setiap tanggal 17 Agustus kakek buyutnya selalu memakai seragam militer lamanya dan membawa seluruh keluarga mengikuti upacara pengibaran bendera.
+他常说：“我们斗争了那么多年，不是为了让别人怕我们，而是为了让我们的孩子不用再怕别人。” | Dia sering berkata, "Kami berjuang bertahun-tahun bukan supaya orang lain takut kepada kami, melainkan supaya anak-anak kami tidak perlu lagi takut kepada orang lain."
+! 宣布 | xuānbù | memproklamasikan
+! 独立 | dúlì | kemerdekaan
+! 荷兰 | Hélán | Belanda
+! 承认 | chéngrèn | mengakui
+! 派 | pài | mengirim
+! 武器 | wǔqì | senjata
+! 军装 | jūnzhuāng | seragam militer
+! 升旗 | shēngqí | pengibaran bendera
+
+回家的路上，大文接到了刘军的电话。 | Dalam perjalanan pulang, Da Wen menerima telepon dari Liu Jun.
+刘军说，他在部队里当选了“优秀士兵”，下个月要去北京参加一个表彰大会。 | Liu Jun berkata dia terpilih sebagai "Prajurit Teladan" di pasukannya, dan bulan depan akan ke Beijing untuk menghadiri sebuah upacara penghargaan.
+他说，去年救灾的事被公众知道以后，很多人给部队写信，有的还{hái}寄来了自己做的饭菜。 | Katanya, setelah kisah penanggulangan bencana tahun lalu diketahui publik, banyak orang menulis surat kepada pasukannya, bahkan ada yang mengirim masakan buatan sendiri.
+“其实我们做的，只是兵应该做的。” | "Sebenarnya yang kami lakukan hanyalah apa yang memang seharusnya dilakukan seorang prajurit."
+他又说，他最近在读历史书，越读越觉得，一个国家最重要的不是宫殿有多大，而是普通人能不能安心过日子。 | Dia juga berkata, belakangan dia membaca buku sejarah, dan makin dibaca makin merasa yang terpenting bagi sebuah negara bukan seberapa besar istananya, melainkan apakah orang biasa bisa hidup dengan tenang.
+安妮想起了布迪，觉得刘军说得很对。 | Ani teringat Budi dan merasa perkataan Liu Jun sangat benar.
+法官、公安、士兵，还{hái}有每一个讲道德、守规矩的普通人，都是在保障这件事。 | Hakim, polisi, prajurit, dan setiap orang biasa yang bermoral dan taat aturan, semuanya sedang menjamin hal itu.
+! 刘军 | Liú Jūn | Liu Jun (nama orang)
+! 优秀 | yōuxiù | teladan, unggul
+! 士兵 | shìbīng | prajurit
+! 表彰 | biǎozhāng | penghargaan
+! 大会 | dàhuì | upacara besar
+! 救灾 | jiùzāi | penanggulangan bencana
+! 寄 | jì | mengirim
+! 饭菜 | fàncài | masakan
+! 国家 | guójiā | negara
+! 宫殿 | gōngdiàn | istana
+! 安心 | ānxīn | tenang
+? Apa masalah Budi di restoran? | *Gajinya tidak dibayar penuh dan dia dipukul | Dia dipecat karena malas | Dia sakit | Restorannya terbakar
+? Apa yang paling dikhawatirkan Budi? | *Pengadilan tidak memperlakukannya dengan adil karena dia orang asing | Dia akan dipulangkan | Kehilangan pekerjaan | Tidak bisa membayar penerjemah
+? Apa yang dikatakan kakek buyut Ani tentang perjuangan? | *Mereka berjuang agar anak-anak tidak perlu takut kepada orang lain | Perang itu menyenangkan | Mereka ingin ditakuti | Belanda adalah teman
