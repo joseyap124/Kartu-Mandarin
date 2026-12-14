@@ -641,7 +641,6 @@
 安妮说：“你能坚持几天？” | Ani berkata, "Kamu bisa bertahan berapa hari?"
 大文想了想，认真地{de}说：“至少比我爸爸钓鱼的时间长。” | Da Wen berpikir sejenak dan berkata dengan serius, "Setidaknya lebih lama daripada waktu ayahku memancing."
 安妮笑了：“那可是四十年！” | Ani tertawa, "Itu empat puluh tahun lho!"
-! 熬夜 | áoyè | begadang
 ! 恢复 | huīfù | pulih
 ? Mengapa Kakek pingsan di tepi sungai? | *Dia terkena sengatan panas | Dia jatuh ke sungai | Dia keracunan makanan | Dia digigit nyamuk
 ? Apa kata dokter tentang tekanan darah tinggi? | *Bisa menurun dalam keluarga | Hanya dialami anak muda | Disebabkan oleh nyamuk | Tidak berbahaya sama sekali
@@ -1485,7 +1484,6 @@
 ! 克 | kè | gram
 ! 粉 | fěn | bubuk
 ! 量杯 | liángbēi | gelas takar
-! 倒 | dào | menuang
 ! 香味 | xiāngwèi | aroma harum
 ! 象棋 | xiàngqí | catur gajah
 ! 赢 | yíng | menang
@@ -1915,7 +1913,6 @@
 码头很小，不像大城市的港口，没有大轮船，只有几艘木头做的小船。 | Dermaganya sangat kecil, tidak seperti pelabuhan kota besar; tidak ada kapal uap besar, hanya beberapa perahu kecil yang terbuat dari kayu.
 河上的船只来来往往，有的运送粮食，有的运送水果，还{hái}有一艘船上站着几只羊。 | Kapal-kapal di sungai berlalu-lalang; ada yang mengangkut bahan pangan, ada yang mengangkut buah, dan ada sebuah perahu yang di atasnya berdiri beberapa ekor kambing.
 ! 洪水 | hóngshuǐ | banjir
-! 冲 | chōng | menerjang
 ! 修 | xiū | membangun, memperbaiki
 ! 木头 | mùtou | kayu
 ! 粮食 | liángshi | bahan pangan
@@ -2371,7 +2368,6 @@
 “老板被调动到别的部门去了，咖啡换了产地，现在……味道跟别的牌子差不多。” | "Pemiliknya dipindahkan ke departemen lain, kopinya ganti daerah asal, sekarang... rasanya hampir sama dengan merek lain."
 阿强没有再_说话，给大文倒了一杯咖啡。 | A Qiang tidak berkata apa-apa lagi, dan menuangkan secangkir kopi untuk Da Wen.
 ! 起步 | qǐbù | memulai
-! 部门 | bùmén | departemen
 ! 产地 | chǎndì | daerah asal
 ! 牌子 | páizi | merek
 ! 倒 | dào | menuang
@@ -3112,3 +3108,185 @@
 ? Apa yang diceritakan Kakek tentang Beijing waktu dia kecil? | *Musim semi sering berangin kencang dan berpasir | Beijing sering banjir | Tidak ada pohon sama sekali | Udaranya selalu bersih
 ? Mengapa mereka berteduh di gazebo kayu? | *Tiba-tiba turun hujan deras dengan petir | Shanshan lelah | Kakek sakit kaki | Mereka ingin makan siang
 ? Apa yang dilakukan Mantou ketika Ani dan Shanshan pulang? | *Duduk di pintu sambil menggigit seekor tikus | Tidur di sofa | Bermain dengan semut | Menunggu di jendela
+
+@ b6-23 | 台风来了 | Topan Datang
+七月的北京非常炎热，白天常常有三十七八度。 | Beijing pada bulan Juli sangat panas terik; siang hari sering mencapai tiga puluh tujuh, tiga puluh delapan derajat.
+有_时候下午会下一场阵雨，可是雨停了以后，空气更热、更闷了。 | Kadang-kadang sore hari turun hujan sebentar, tetapi setelah hujan berhenti, udara malah makin panas dan pengap.
+幼儿园放暑假了，安妮和大文白天都要上班，就把山山送到了爷爷奶奶家。 | TK sudah libur musim panas; Ani dan Da Wen harus bekerja di siang hari, jadi Shanshan dititipkan di rumah Kakek dan Nenek.
+! 北京 | Běijīng | Beijing
+! 度 | dù | derajat
+! 闷 | mēn | pengap
+! 幼儿园 | yòu'éryuán | taman kanak-kanak
+! 暑假 | shǔjià | libur musim panas
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama anak)
+! 爷爷 | yéye | kakek
+! 奶奶 | nǎinai | nenek
+
+爷爷家的楼顶上有一块小小的菜地，是他退休以后自己开的。 | Di atap gedung rumah Kakek ada sepetak kebun sayur kecil, yang dia buka sendiri setelah pensiun.
+他种了西红柿、黄瓜和辣椒，从来不用化肥，只用厨房里剩下的菜叶做肥料。 | Dia menanam tomat, mentimun, dan cabai; tidak pernah memakai pupuk kimia, hanya memakai sisa daun sayur dari dapur sebagai pupuk.
+他很得意地{de}说：“这才是真正的有机蔬菜。” | Dia berkata dengan bangga, "Inilah sayuran organik yang sesungguhnya."
+奶奶却说他是“在楼顶上种地”，一年种的菜，还{hái}不够一家人吃一个星期。 | Tetapi Nenek bilang dia "bertani di atap"; sayur yang ditanam setahun pun tidak cukup untuk dimakan sekeluarga seminggu.
+奶奶小时候在农村长大，家里有十几亩田，种的是小麦和玉米。 | Nenek dibesarkan di desa waktu kecil; keluarganya punya belasan mu sawah, yang ditanami gandum dan jagung.
+她说：“种庄稼最怕两件事，一是不下雨，二是下太多。全家人的饭，都看老天的脸色。” | Dia berkata, "Menanam tanaman pertanian paling takut dua hal: pertama tidak hujan, kedua hujan terlalu banyak. Makan seluruh keluarga bergantung pada suasana hati langit."
+山山每天早上都跟着爷爷上楼浇水。 | Setiap pagi Shanshan ikut Kakek naik ke atap untuk menyiram.
+她最喜欢用小手摸一摸土壤，看看是干的还{hái}是湿的。 | Dia paling suka meraba tanah dengan tangan kecilnya, untuk melihat kering atau basah.
+! 楼顶 | lóudǐng | atap gedung
+! 块 | kuài | kata satuan untuk lahan
+! 菜地 | càidì | kebun sayur
+! 退休 | tuìxiū | pensiun
+! 西红柿 | xīhóngshì | tomat
+! 黄瓜 | huánggua | mentimun
+! 辣椒 | làjiāo | cabai
+! 化肥 | huàféi | pupuk kimia
+! 厨房 | chúfáng | dapur
+! 菜叶 | càiyè | daun sayur
+! 肥料 | féiliào | pupuk
+! 得意 | déyì | bangga
+! 蔬菜 | shūcài | sayuran
+! 农村 | nóngcūn | desa
+! 亩 | mǔ | mu (satuan luas tanah)
+! 玉米 | yùmǐ | jagung
+! 老天 | lǎotiān | langit, alam
+! 脸色 | liǎnsè | raut wajah
+! 浇 | jiāo | menyiram
+! 摸 | mō | meraba
+
+七月中旬，一个很强的台风从海上过来，往南方的沿海城市走。 | Pertengahan Juli, sebuah topan yang sangat kuat datang dari laut, bergerak menuju kota-kota pesisir di selatan.
+电视里每天都在报道：风有多大，雨有多大，哪里的房子被淹了，哪里的路被淹没了。 | Televisi setiap hari memberitakan: seberapa kencang anginnya, seberapa deras hujannya, rumah mana yang terendam, jalan mana yang tenggelam.
+姑姑一家特别紧张，因为刘军的部队就在那个城市旁边。 | Keluarga Bibi sangat tegang, karena pasukan Liu Jun berada tepat di dekat kota itu.
+台风来的那天晚上，刘军只发了一条消息：“部队要去救灾，这几天可能联系不上，别担心。” | Malam ketika topan datang, Liu Jun hanya mengirim satu pesan, "Pasukan akan pergi menanggulangi bencana, beberapa hari ini mungkin tidak bisa dihubungi, jangan khawatir."
+小雨看到这条消息，一个晚上都没有睡着。 | Melihat pesan ini, Xiaoyu tidak bisa tidur semalaman.
+她给姑姑打电话，两个人在电话里都不说话，就那么拿着手机，听着对方的呼吸。 | Dia menelepon Bibi; keduanya tidak berbicara di telepon, hanya memegang ponsel sambil mendengarkan napas satu sama lain.
+! 中旬 | zhōngxún | pertengahan bulan
+! 报道 | bàodào | memberitakan
+! 姑姑 | gūgu | bibi (adik/kakak ayah)
+! 刘军 | Liú Jūn | Liu Jun (nama orang)
+! 部队 | bùduì | pasukan
+! 救灾 | jiùzāi | menanggulangi bencana
+! 消息 | xiāoxi | pesan
+! 联系 | liánxì | menghubungi
+! 小雨 | Xiǎoyǔ | Xiaoyu (nama orang)
+! 呼吸 | hūxī | napas
+
+城市北边有一个很大的水库。 | Di utara kota itu ada sebuah waduk yang sangat besar.
+连着下了三天大雨，水库的水面越来越高，眼看就要满了。 | Hujan deras turun tiga hari berturut-turut; permukaan air waduk makin tinggi dan sebentar lagi penuh.
+如果水库出了问题，下面的几个村子和一大片农田都会被淹没。 | Kalau waduk itu bermasalah, beberapa desa dan sebidang luas lahan pertanian di bawahnya akan tenggelam.
+刘军他们的任务，就是把这些村子里的人全部转移出去。 | Tugas Liu Jun dan kawan-kawan adalah memindahkan semua penduduk desa-desa itu.
+路已经被淹了，他们只能坐小船进村，水流很急，船好几次差点儿翻了。 | Jalan sudah terendam, mereka hanya bisa masuk desa naik perahu kecil; arusnya sangat deras, dan beberapa kali perahu hampir terbalik.
+! 连着 | liánzhe | berturut-turut
+! 眼看 | yǎnkàn | sebentar lagi
+! 满 | mǎn | penuh
+! 片 | piàn | kata satuan untuk hamparan
+! 任务 | rènwu | tugas
+! 全部 | quánbù | semua
+! 转移 | zhuǎnyí | memindahkan
+! 船 | chuán | perahu
+! 急 | jí | deras
+! 差点儿 | chàdiǎnr | hampir
+! 翻 | fān | terbalik
+
+五天以后，台风终于走了，刘军给家里打了一个视频电话。 | Lima hari kemudian, topan akhirnya pergi, dan Liu Jun menelepon keluarganya lewat panggilan video.
+他瘦了，也晒黑了，可是精神很好。 | Dia lebih kurus dan lebih hitam terbakar matahari, tetapi semangatnya baik.
+他说，他们一共从村子里转移出来一千多人，没有一个人受伤。 | Dia berkata, mereka total memindahkan lebih dari seribu orang dari desa-desa itu, tanpa ada satu pun yang terluka.
+最难的是一个八十多岁的老爷爷，怎么劝都不肯走，非要带上他养了三十年的乌龟。 | Yang paling sulit adalah seorang kakek berusia delapan puluhan yang bagaimanapun dibujuk tidak mau pergi, bersikeras membawa kura-kura yang sudah dia pelihara tiga puluh tahun.
+“最后我只好一只手扶着老爷爷，一只手抱着乌龟，上了船。” | "Akhirnya aku terpaksa satu tangan memapah kakek itu, satu tangan memeluk kura-kura, lalu naik perahu."
+大家都笑了，小雨却哭了。 | Semua tertawa, tetapi Xiaoyu menangis.
+刘军说，台风虽然走了，可是灾害还{hái}没有结束。 | Liu Jun berkata, meskipun topan sudah pergi, bencananya belum berakhir.
+水退了以后，到处都是泥和污水，很多人家的东西都泡坏了，还{hái}要防止生病。 | Setelah air surut, di mana-mana ada lumpur dan air limbah, barang-barang banyak keluarga rusak terendam, dan masih harus mencegah penyakit.
+“受了灾的人，比我们辛苦多了。” | "Orang-orang yang terkena bencana jauh lebih menderita daripada kami."
+
+山山听说了乌龟的故事，从那天起，每天都要问一次：“乌龟后来怎么样了？” | Sejak mendengar cerita kura-kura itu, Shanshan setiap hari bertanya, "Lalu kura-kuranya bagaimana?"
+后来，她也想养一只乌龟。 | Kemudian dia juga ingin memelihara seekor kura-kura.
+爷爷告诉她，乌龟能活很久很久，有的比人活得还{hái}长，养了就要负责到底。 | Kakek memberi tahu dia bahwa kura-kura bisa hidup sangat lama, ada yang lebih panjang umurnya daripada manusia; kalau memelihara harus bertanggung jawab sampai akhir.
+山山很认真地{de}点头：“我负责。” | Shanshan mengangguk dengan sangat serius, "Aku bertanggung jawab."
+第二个周末，奶奶带她去市场，买了一只只有手心那么大的小乌龟。 | Akhir pekan berikutnya, Nenek membawanya ke pasar dan membeli seekor kura-kura kecil yang hanya sebesar telapak tangan.
+山山给它起了一个名字，叫“刘军叔叔”。 | Shanshan memberinya nama "Paman Liu Jun".
+刘军知道以后，在电话里笑了半天：“好，以后它就是我的战友了。” | Setelah tahu, Liu Jun tertawa lama di telepon, "Baik, mulai sekarang dia rekan seperjuanganku."
+! 视频 | shìpín | video
+! 瘦 | shòu | kurus
+! 晒 | shài | terbakar matahari
+! 精神 | jīngshen | semangat
+! 受伤 | shòushāng | terluka
+! 劝 | quàn | membujuk
+! 肯 | kěn | mau
+! 非要 | fēiyào | bersikeras
+! 养 | yǎng | memelihara
+! 只 | zhī | kata satuan untuk hewan; sebelah (tangan)
+! 扶 | fú | memapah
+! 抱 | bào | memeluk
+! 退 | tuì | surut
+! 泥 | ní | lumpur
+! 泡 | pào | terendam
+! 防止 | fángzhǐ | mencegah
+! 负责 | fùzé | bertanggung jawab
+! 到底 | dàodǐ | sampai akhir
+! 市场 | shìchǎng | pasar
+! 手心 | shǒuxīn | telapak tangan
+! 叔叔 | shūshu | paman (sapaan)
+! 战友 | zhànyǒu | rekan seperjuangan
+
+台风过去以后，新闻里又讨论起了能源的问题。 | Setelah topan berlalu, berita-berita kembali membahas masalah energi.
+台风刮倒了很多电线，有的地方停了一个星期的电。 | Topan merobohkan banyak kabel listrik; di beberapa tempat listrik padam seminggu.
+可是那些在屋顶上装了太阳能板的人家，晚上还{hái}能开灯，用天然气的厨房也照样能做饭。 | Tetapi keluarga-keluarga yang memasang panel surya di atap masih bisa menyalakan lampu di malam hari, dan dapur yang memakai gas alam tetap bisa memasak seperti biasa.
+大文看了新闻说，公司明年的新工厂，也要用新能源。 | Setelah menonton berita, Da Wen berkata bahwa pabrik baru perusahaan tahun depan juga harus memakai energi baru.
+他还{hái}打算把用过的咖啡渣收集起来，再生成肥料，送给爷爷种菜。 | Dia juga berencana mengumpulkan ampas kopi bekas, mengolahnya kembali menjadi pupuk, dan memberikannya kepada Kakek untuk menanam sayur.
+爷爷说：“好啊。我的西红柿也要喝咖啡了。” | Kakek berkata, "Bagus. Tomatku juga mau minum kopi."
+! 刮 | guā | bertiup (angin)
+! 倒 | dǎo | roboh
+! 电线 | diànxiàn | kabel listrik
+! 停电 | tíngdiàn | listrik padam
+! 屋顶 | wūdǐng | atap
+! 装 | zhuāng | memasang
+! 板 | bǎn | panel
+! 照样 | zhàoyàng | tetap seperti biasa
+! 咖啡渣 | kāfēizhā | ampas kopi
+! 收集 | shōují | mengumpulkan
+
+那天晚上，月光很亮。 | Malam itu, cahaya bulan sangat terang.
+爷爷搬了两把椅子到楼顶，跟山山一起看月亮。 | Kakek membawa dua kursi ke atap dan menonton bulan bersama Shanshan.
+山山问：“月亮上有人吗？” | Shanshan bertanya, "Di bulan ada orang tidak?"
+爷爷说：“现在没有。不过，很多国家都想把人送到月球上去，我们中国在太空里也有自己的空间站了。” | Kakek berkata, "Sekarang tidak ada. Tetapi banyak negara ingin mengirim orang ke bulan, dan negara kita juga sudah punya stasiun luar angkasa sendiri di luar angkasa."
+“那他们在太空里怎么呼吸？” | "Lalu bagaimana mereka bernapas di luar angkasa?"
+“他们要带着氧气。太空里什么都没有，没有空气，没有水，也没有西红柿。” | "Mereka harus membawa oksigen. Di luar angkasa tidak ada apa-apa: tidak ada udara, tidak ada air, juga tidak ada tomat."
+山山想了很久，说：“那我不去了。我要跟爷爷种西红柿。” | Shanshan berpikir lama, lalu berkata, "Kalau begitu aku tidak mau pergi. Aku mau menanam tomat bersama Kakek."
+爷爷哈哈大笑：“对，地球上有万物，还{hái}是地球好。” | Kakek tertawa terbahak-bahak, "Benar, di bumi ada segala sesuatu, bumi tetap yang terbaik."
+! 亮 | liàng | terang
+! 搬 | bān | memindahkan
+! 把 | bǎ | kata satuan untuk kursi
+! 月亮 | yuèliang | bulan
+! 空间站 | kōngjiānzhàn | stasiun luar angkasa
+! 空气 | kōngqì | udara
+! 哈哈 | hāhā | (suara tertawa)
+! 地球 | dìqiú | bumi
+
+八月初，舅舅家的乐乐参加了学校组织的野外夏令营，去了东北的大森林。 | Awal Agustus, Lele dari keluarga Paman ikut perkemahan musim panas di alam bebas yang diadakan sekolah, pergi ke hutan besar di timur laut.
+他每天都给家里发照片：高高的松树、树枝上的松鼠，还{hái}有一片开满野花的草地。 | Setiap hari dia mengirim foto ke rumah: pohon pinus yang tinggi, tupai di ranting pohon, dan padang rumput penuh bunga liar.
+有一天，他们在河边看到了一只野生的鹿，大家都不敢出声，怕把它吓跑了。 | Suatu hari mereka melihat seekor rusa liar di tepi sungai; semua tidak berani bersuara, takut membuatnya lari ketakutan.
+老师告诉他们，东北的冬天非常严寒，可以到零下三十度，可是这些动物都能活下来。 | Guru memberi tahu mereka bahwa musim dingin di timur laut sangat dingin, bisa sampai minus tiga puluh derajat, tetapi hewan-hewan ini tetap bisa bertahan hidup.
+回来的时候，乐乐给山山带了一个小礼物：一个铜做的小鹿，还{hái}有一个银做的小铃铛。 | Ketika pulang, Lele membawakan hadiah kecil untuk Shanshan: seekor rusa kecil dari tembaga dan sebuah lonceng kecil berwarna perak.
+山山把铃铛挂在了馒头的脖子上。从那天起，馒头再也抓不到老鼠了。 | Shanshan menggantungkan lonceng itu di leher Mantou. Sejak hari itu, Mantou tidak pernah bisa menangkap tikus lagi.
+! 舅舅 | jiùjiu | paman
+! 乐乐 | Lèle | Lele (nama orang)
+! 组织 | zǔzhī | mengadakan
+! 夏令营 | xiàlìngyíng | perkemahan musim panas
+! 东北 | Dōngběi | timur laut (Tiongkok)
+! 森林 | sēnlín | hutan
+! 松树 | sōngshù | pohon pinus
+! 树枝 | shùzhī | ranting pohon
+! 松鼠 | sōngshǔ | tupai
+! 野花 | yěhuā | bunga liar
+! 草地 | cǎodì | padang rumput
+! 鹿 | lù | rusa
+! 吓 | xià | menakuti
+! 零下 | língxià | di bawah nol
+! 铃铛 | língdang | lonceng
+! 挂 | guà | menggantung
+! 馒头 | Mántou | Mantou (nama kucing)
+! 脖子 | bózi | leher
+! 抓 | zhuā | menangkap
+! 老鼠 | lǎoshǔ | tikus
+? Mengapa keluarga Bibi sangat tegang? | *Pasukan Liu Jun berada dekat kota yang dilanda topan | Xiaoyu sakit | Rumah Bibi kebanjiran | Liu Jun akan pindah ke luar negeri
+? Apa yang dibawa kakek tua saat dipindahkan? | *Kura-kura yang dipeliharanya tiga puluh tahun | Seekor kucing | Uang tabungannya | Foto keluarga
+? Mengapa Mantou tidak bisa menangkap tikus lagi? | *Shanshan menggantung lonceng di lehernya | Dia sudah terlalu tua | Tikusnya sudah habis | Dia sakit
