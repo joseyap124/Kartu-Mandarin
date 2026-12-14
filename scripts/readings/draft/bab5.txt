@@ -1523,3 +1523,240 @@
 ? Mengapa Ani tidak menaikkan harga kopi saat tahun baru? | *Tahun baru pengeluaran orang sudah banyak | Kopinya kurang enak | A Qiang melarangnya | Pajaknya turun
 ? Mengapa mereka akhirnya tidak pindah rumah? | *Biaya pindah lebih besar daripada kenaikan sewa | Pemilik rumah melarang | Tidak ada rumah lain | Ani tidak mau
 ? Apa rencana Da Wen untuk bulan Mei? | *Berbulan madu | Pindah rumah | Membuka toko | Pulang ke Indonesia
+
+@ b5-21 | 云南的蜜月 | Bulan madu di Yunnan
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 北京 | Běijīng | Beijing
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 蜜月 | mìyuè | bulan madu
+五月，安妮和大文终于去度蜜月了。 | Bulan Mei, Ani dan Da Wen akhirnya pergi berbulan madu.
+他们选了云南，因为那里的天气一年四季都很温暖，风景也特别美。 | Mereka memilih Yunnan, karena cuaca di sana hangat sepanjang tahun dan pemandangannya sangat indah.
+从北京出发的时候，北方刚开始升温，路边的树木才长{zhǎng}出新叶子。 | Saat berangkat dari Beijing, wilayah utara baru mulai menghangat; pepohonan di pinggir jalan baru menumbuhkan daun baru.
+飞机在空中飞了三个多_小时，下面的土地上，树木越来越多。 | Pesawat terbang di udara lebih dari tiga jam; di daratan di bawah, pepohonan makin banyak.
+大文指着窗户外边说：“你看，北方的西边还有沙漠，到处是沙子和石头；云南就完全不一样了。” | Da Wen menunjuk ke luar jendela, "Lihat, di barat wilayah utara masih ada gurun, di mana-mana pasir dan batu; Yunnan sama sekali berbeda."
+! 叶子 | yèzi | daun
+
+他们先去了一座古城。古城旁边有一个湖，城外有一座很高的雪山，叫“玉龙雪山”。 | Mereka pertama-tama pergi ke sebuah kota tua. Di samping kota tua ada sebuah danau; di luar kota ada sebuah gunung salju yang sangat tinggi bernama "Gunung Salju Naga Giok".
+当地人说，雪山像一条白色的龙躺在天上。 | Penduduk setempat bilang gunung salju itu seperti seekor naga putih yang berbaring di langit.
+他们坐车上山，越往上越冷，安妮冻得直发抖。 | Mereka naik mobil ke atas gunung; makin ke atas makin dingin, Ani sampai menggigil kedinginan.
+山上有雾，什么都看不清楚。可是过了一会儿，雾不见了，太阳出来了。 | Di atas gunung berkabut, tidak ada yang terlihat jelas. Tapi tak lama kemudian kabutnya hilang dan matahari muncul.
+雪山在阳光下闪着光，像黄金一样。 | Gunung salju berkilau di bawah sinar matahari, bagaikan emas.
+安妮说：“我在印度尼西亚长{zhǎng}大，从来没有离雪这么近过{guo}。” | Ani berkata, "Aku dibesarkan di Indonesia, belum pernah sedekat ini dengan salju."
+! 古城 | gǔchéng | kota tua
+! 玉龙雪山 | Yùlóng Xuěshān | Gunung Salju Naga Giok
+! 发抖 | fādǒu | menggigil
+! 闪 | shǎn | berkilau
+
+下山以后，他们住在一个小村子里。 | Setelah turun gunung, mereka menginap di sebuah desa kecil.
+村子旁边有一条河流，河边种{zhòng}着竹子，地上跑着鸭子和小猪。 | Di sebelah desa ada sebuah sungai; di tepinya tumbuh bambu, di tanah berlarian bebek dan anak babi.
+主人家的女儿养了一只{zhī}兔子当{dàng}宠物，每天抱着它，给它吃青菜。 | Putri pemilik rumah memelihara seekor kelinci sebagai hewan peliharaan, setiap hari menggendongnya dan memberinya sayuran.
+这里的农业主要是种植茶叶。 | Pertanian di sini terutama menanam daun teh.
+主人带他们去山上的茶园，告诉他们，茶树需要很多雨水，土地里的水分多，茶叶才长{zhǎng}得好。 | Pemilik rumah mengajak mereka ke kebun teh di gunung dan menjelaskan bahwa pohon teh butuh banyak air hujan; kalau tanah banyak mengandung air, daun teh baru tumbuh dengan baik.
+“这里一年的降水，比北京多三倍。” | "Curah hujan setahun di sini tiga kali lipat Beijing."
+安妮说：“跟我的家乡一样！我们那里种{zhòng}咖啡，也是靠雨水。” | Ani berkata, "Sama seperti kampung halamanku! Di sana kami menanam kopi, juga bergantung pada air hujan."
+! 茶叶 | cháyè | daun teh
+! 茶园 | cháyuán | kebun teh
+
+第三天_下午，突然下起了暴雨。 | Sore hari ketiga, tiba-tiba turun hujan lebat.
+他们正在山里走，只好躲进了一个石头洞里。 | Mereka sedang berjalan di gunung dan terpaksa berlindung di sebuah gua batu.
+洞里很暗，地面湿湿的，到处都是小虫子。 | Gua itu gelap, lantainya basah, di mana-mana serangga kecil.
+安妮胆子很大，可是最怕蛇。她小声问：“这里……不会有蛇吧？” | Ani pemberani, tapi paling takut ular. Dia bertanya pelan, "Di sini... tidak ada ular, kan?"
+大文说：“别怕，蛇也怕人。” 可是他自己也往洞外看了好几次。 | Da Wen berkata, "Jangan takut, ular juga takut manusia." Tapi dia sendiri beberapa kali melirik ke luar gua.
+他们在洞里等了一个_小时，雨才停。 | Mereka menunggu sejam di gua, baru hujannya berhenti.
+走出来的时候，天空出现了彩虹。 | Saat keluar, di langit muncul sebuah pelangi.
+! 躲 | duǒ | berlindung, bersembunyi
+! 胆子 | dǎnzi | nyali
+! 彩虹 | cǎihóng | pelangi
+
+最后几天，他们去了云南的南部，那里有热带雨林。 | Beberapa hari terakhir, mereka pergi ke Yunnan bagian selatan, di sana ada hutan hujan tropis.
+在一个保护区里，他们远远地{de}看见了野生的大象。 | Di sebuah kawasan konservasi, mereka melihat gajah liar dari kejauhan.
+一群大象在河边喝水，小大象跟在妈妈后面，甩着小尾巴。 | Sekawanan gajah minum di tepi sungai; anak gajah mengikuti di belakang induknya sambil mengibaskan ekor kecilnya.
+树上的猴子跳来跳去，一只{zhī}猴子还抢走了大文手里的香蕉。 | Monyet-monyet di pohon melompat ke sana kemari; seekor monyet bahkan merebut pisang di tangan Da Wen.
+森林里到处都是昆虫和蝴蝶，有一只{zhī}很漂亮的蝴蝶落在安妮的头发上，翅膀慢慢地{de}张开又合上。 | Di hutan penuh serangga dan kupu-kupu; seekor kupu-kupu yang sangat cantik hinggap di rambut Ani, sayapnya perlahan membuka dan menutup.
+导游说，这片森林里的很多植物，种子是被鸟带到这里的，在这里生长了几百年。 | Pemandu bilang banyak tumbuhan di hutan ini bijinya dibawa burung ke sini, dan sudah tumbuh di sini selama ratusan tahun.
+树上挂满了各种颜色的果实，地上也掉了很多。 | Pohon-pohon penuh buah beraneka warna, banyak juga yang jatuh ke tanah.
+! 热带雨林 | rèdài yǔlín | hutan hujan tropis
+! 保护区 | bǎohùqū | kawasan konservasi
+! 野生 | yěshēng | liar
+! 甩 | shuǎi | mengibaskan
+! 抢 | qiǎng | merebut
+! 森林 | sēnlín | hutan
+! 导游 | dǎoyóu | pemandu wisata
+! 植物 | zhíwù | tumbuhan
+
+最后一天晚上，村子里的人在广场上点了一堆火，大家围着燃烧的木头唱歌跳舞。 | Malam terakhir, warga desa menyalakan api unggun di lapangan; semua orang menari dan bernyanyi mengelilingi kayu yang terbakar.
+大文拉着安妮也加入了。 | Da Wen menarik Ani untuk ikut bergabung.
+安妮说：“这次旅行，我看到了雪山，也看到了大象。可是我最喜欢的，是在洞里躲雨的那一个_小时。” | Ani berkata, "Perjalanan ini aku melihat gunung salju, juga melihat gajah. Tapi yang paling kusukai adalah satu jam berlindung dari hujan di gua itu."
+大文问：“为什么？那里又黑又湿。” | Da Wen bertanya, "Kenapa? Di sana gelap dan basah."
+安妮说：“因为那时候，你明明也怕蛇，可是一直站在我前面。” | Ani berkata, "Karena saat itu, kamu jelas-jelas juga takut ular, tapi terus berdiri di depanku."
+大文不好意思地{de}笑了。 | Da Wen tersenyum malu-malu.
+回北京以后，安妮在阳台上种{zhòng}了一盆从云南带回来的玫瑰，每天早上都去浇水、晒太阳。 | Setelah pulang ke Beijing, Ani menanam sepot mawar yang dibawa dari Yunnan di balkon, setiap pagi menyiramnya dan menjemurnya di bawah matahari.
+导游说过{guo}，云南有时会地震，可是这里的人们说：“山会动，可是我们的家一直在这里。” | Pemandu pernah bilang Yunnan kadang dilanda gempa, tapi penduduk di sana berkata, "Gunung bisa bergerak, tapi rumah kami selalu di sini."
+安妮觉得，这一句也像是在说婚姻。 | Ani merasa kalimat itu juga seperti berbicara tentang pernikahan.
+! 堆 | duī | kata satuan untuk tumpukan
+! 围 | wéi | mengelilingi
+! 明明 | míngmíng | jelas-jelas
+! 婚姻 | hūnyīn | pernikahan
+? Mengapa mereka memilih Yunnan untuk bulan madu? | *Cuacanya hangat sepanjang tahun dan pemandangannya indah | Dekat dengan Beijing | Tiketnya gratis | Ada keluarga di sana
+? Apa yang dilakukan monyet kepada Da Wen? | *Merebut pisang di tangannya | Menggigit tangannya | Mengambil kameranya | Mengikutinya ke hotel
+? Apa yang paling disukai Ani dari perjalanan itu? | *Satu jam berlindung dari hujan di gua | Melihat gajah | Gunung salju | Api unggun
+
+@ b5-22 | 第一次吵架 | Pertengkaran pertama
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 北京 | Běijīng | Beijing
+七月的一个晚上，安妮接到了妈妈的电话。 | Suatu malam di bulan Juli, Ani menerima telepon dari ibunya.
+妈妈的声音很不平静：“安妮，家乡下了一个星期的大雨，山上的土都冲下来了。” | Suara ibu tidak tenang, "Ani, di kampung hujan deras seminggu penuh; tanah di gunung longsor semua."
+“你叔叔的咖啡园，一大半都被冲坏了。” | "Kebun kopi pamanmu, lebih dari separuhnya rusak tersapu."
+安妮的心一下子凉了：“人呢？人没有事吧？” | Hati Ani seketika menciut, "Orangnya? Orangnya tidak apa-apa, kan?"
+“人没事，这是不幸中的大幸。可是今年的咖啡，恐怕没有了。” | "Orangnya selamat, itu keberuntungan di tengah musibah. Tapi kopi tahun ini, sepertinya habis."
+挂了电话，安妮坐在沙发上，很久都没有动。 | Setelah menutup telepon, Ani duduk di sofa dan lama tidak bergerak.
+她看着视频里那些被泥土盖住的咖啡树，觉得太可怕了。 | Dia melihat di video pohon-pohon kopi yang tertimbun lumpur dan merasa itu sangat mengerikan.
+! 冲 | chōng | tersapu (air)
+! 不幸中的大幸 | búxìng zhōng de dàxìng | keberuntungan di tengah musibah
+! 恐怕 | kǒngpà | sepertinya, khawatir
+! 视频 | shìpín | video
+! 泥土 | nítǔ | lumpur, tanah
+
+那天晚上，安妮对大文说：“我想把我们的存款拿出一半，寄给叔叔，帮他重新种{zhòng}咖啡。” | Malam itu Ani berkata kepada Da Wen, "Aku ingin mengambil separuh tabungan kita dan mengirimkannya ke paman untuk membantunya menanam kopi kembali."
+大文想了想，说：“帮是一定要帮的。可是一半太多了，我们下个月还要交房租。” | Da Wen berpikir sejenak, "Membantu pasti harus. Tapi separuh terlalu banyak; bulan depan kita masih harus bayar sewa."
+“我们先寄一部分，再想别的办法，可以吗？” | "Kita kirim sebagian dulu, lalu pikirkan cara lain, ya?"
+安妮突然生气了：“你就是太谨慎了！那是我的家人，你怎么能这么冷静？” | Ani tiba-tiba marah, "Kamu terlalu hati-hati! Itu keluargaku, bagaimana kamu bisa setenang ini?"
+大文也有点儿生气：“我不是不关心，我是在想怎么帮最好！” | Da Wen juga agak marah, "Bukannya aku tidak peduli, aku sedang memikirkan cara terbaik untuk membantu!"
+两个_人越说声音越大，这是他们结婚以后第一次吵架。 | Makin lama suara mereka makin keras; ini pertengkaran pertama mereka sejak menikah.
+最后，安妮哭着走进了卧室，关上了门。 | Akhirnya Ani masuk ke kamar sambil menangis dan menutup pintu.
+! 冷静 | lěngjìng | tenang, dingin kepala
+! 吵架 | chǎojià | bertengkar
+
+屋子里突然变得很静。 | Rumah tiba-tiba menjadi sangat sunyi.
+大文一个_人坐在客厅里，想了很久。 | Da Wen duduk sendirian di ruang tamu dan berpikir lama.
+他知道，安妮的个性就是这样：大胆，热心，什么事都敢于去做，可是有_时候太着急。 | Dia tahu sifat Ani memang begitu: berani, bersemangat membantu, berani melakukan apa saja, tetapi kadang terlalu terburu-buru.
+而他自己呢，胆小，做事讲究计划，可是有_时候让人觉得不够热情。 | Sedangkan dirinya, penakut, mengerjakan sesuatu serba terencana, tetapi kadang membuat orang merasa kurang hangat.
+他想起姥姥说过{guo}的话：“两个_人在一起，就是互相让一让。” | Dia teringat kata-kata nenek, "Dua orang yang bersama, harus saling mengalah."
+
+第二天早上，安妮起来的时候，发现大文已经不在家了。 | Keesokan paginya, saat Ani bangun, Da Wen sudah tidak ada di rumah.
+桌子上放着一份早饭，旁边有一张纸：“对不起，我昨天说话太急了。晚上给你一个惊喜。” | Di meja ada sarapan, di sebelahnya secarik kertas, "Maaf, kemarin aku bicara terlalu ketus. Nanti malam ada kejutan untukmu."
+安妮看着那张纸，心里的气一下子消了一半。 | Ani memandangi kertas itu; separuh kemarahannya seketika hilang.
+她其实也知道，自己太敏感了，大文说的也有道理。 | Sebenarnya dia juga tahu dirinya terlalu sensitif, dan kata-kata Da Wen juga masuk akal.
+! 消 | xiāo | mereda, hilang
+! 道理 | dàoli | alasan, masuk akal
+
+晚上，大文回来了，手里拿着手机，脸上带着笑。 | Malam harinya Da Wen pulang membawa ponsel dengan wajah tersenyum.
+“你看。”他把手机给安妮看。 | "Lihat." Dia memperlihatkan ponselnya kepada Ani.
+原来，他在安妮小店的网页上写了一篇文章，讲了叔叔的咖啡园的故事，还放了几张照片。 | Ternyata dia menulis sebuah artikel di halaman toko kecil Ani, menceritakan kisah kebun kopi paman, lengkap dengan beberapa foto.
+最后写着：“如果您喜欢这里的咖啡，可以先预订明年的咖啡，帮助农民重新种{zhòng}树。” | Di akhir tertulis, "Jika Anda menyukai kopi dari sini, Anda bisa memesan kopi tahun depan lebih dulu untuk membantu petani menanam pohon kembali."
+一天之内，就有两百多个顾客预订了，有的人还多付了钱，说：“不用找了，给农民加油！” | Dalam sehari sudah lebih dari dua ratus pembeli memesan; ada yang membayar lebih dan berkata, "Tidak usah dikembalikan, semangat untuk para petani!"
+安妮看着一条一条的留言，眼泪流了下来。 | Ani membaca pesan-pesan itu satu per satu, air matanya mengalir.
+她抱住大文：“对不起，我昨天不应该那么说你。” | Dia memeluk Da Wen, "Maaf, kemarin aku tidak seharusnya bicara begitu padamu."
+大文安慰她：“你没有错。你是太爱护家人了，这也是我喜欢你的地方。” | Da Wen menghiburnya, "Kamu tidak salah. Kamu terlalu menyayangi keluarga, itu juga yang kusuka darimu."
+! 网页 | wǎngyè | halaman web
+! 顾客 | gùkè | pembeli
+! 找 | zhǎo | memberi kembalian
+! 留言 | liúyán | pesan, komentar
+
+几天以后，叔叔打来了视频电话。 | Beberapa hari kemudian, paman menelepon lewat video.
+他站在被冲坏的咖啡园里，脸被太阳晒得很黑，可是精神很好。 | Dia berdiri di kebun kopi yang rusak; wajahnya hitam terbakar matahari, tetapi semangatnya bagus.
+“谢谢你们！有了这些钱，我们村可以买新的树苗了。” | "Terima kasih! Dengan uang ini, desa kami bisa membeli bibit pohon baru."
+“种{zhòng}咖啡的人，命就是这样，看天吃饭。可是我不怕，明年再来！” | "Nasib penanam kopi memang begini, makan tergantung langit. Tapi aku tidak takut, tahun depan coba lagi!"
+安妮觉得叔叔真坚强。 | Ani merasa pamannya sungguh tegar.
+他一辈子勤奋、能干，遇到这么大的事，还这么乐观。 | Seumur hidup dia rajin dan cakap; menghadapi kejadian sebesar ini pun masih begitu optimis.
+大文说：“你们家的人，都有一种特别的魅力。” | Da Wen berkata, "Orang-orang di keluargamu semua punya daya tarik yang istimewa."
+安妮问：“什么魅力？” 大文说：“不服命运的魅力。” | Ani bertanya, "Daya tarik apa?" Da Wen berkata, "Daya tarik pantang menyerah pada nasib."
+! 树苗 | shùmiáo | bibit pohon
+! 看天吃饭 | kàn tiān chī fàn | bergantung pada cuaca
+! 一辈子 | yíbèizi | seumur hidup
+! 服 | fú | tunduk, menyerah
+
+那个周末，他们去看姥姥姥爷，把这件事告诉了他们。 | Akhir pekan itu mereka menjenguk kakek dan nenek dan menceritakan kejadian itu.
+姥姥听了，很亲切地{de}拉着安妮的手：“吵架不怕，怕的是不说话。你们能吵，也能好，这就是福气。” | Mendengarnya, nenek menggenggam tangan Ani dengan hangat, "Bertengkar tidak apa-apa, yang menakutkan adalah tidak saling bicara. Kalian bisa bertengkar dan bisa berbaikan, itulah keberuntungan."
+姥爷在旁边开玩笑：“我跟你姥姥吵了五十多年，越吵越好！吵架也有吵架的乐趣。” | Kakek bercanda di sebelahnya, "Aku dan nenekmu sudah bertengkar lebih dari lima puluh tahun, makin bertengkar makin akur! Bertengkar juga ada serunya."
+大家都笑了。 | Semua tertawa.
+回家的路上，安妮好奇地{de}问大文：“姥爷说的是真的吗？吵架真的有乐趣？” | Dalam perjalanan pulang, Ani bertanya penasaran kepada Da Wen, "Benarkah kata kakek? Bertengkar benar-benar ada serunya?"
+大文说：“有。最大的乐趣是吵完以后，你给我做的那顿饭。” | Da Wen berkata, "Ada. Keseruan terbesarnya adalah makanan yang kamu masak untukku setelah bertengkar."
+安妮笑着打了他一下：“你想得美！” | Ani tertawa sambil memukulnya pelan, "Enak saja!"
+! 福气 | fúqi | keberuntungan
+? Apa yang terjadi pada kebun kopi paman? | *Rusak tersapu tanah longsor setelah hujan deras | Terbakar | Dijual | Dicuri orang
+? Apa kejutan yang disiapkan Da Wen? | *Menulis artikel agar pembeli memesan kopi tahun depan | Membeli tiket ke Indonesia | Memasak makan malam | Membeli bunga
+? Menurut nenek, apa yang paling menakutkan dalam pernikahan? | *Tidak saling bicara | Bertengkar | Kekurangan uang | Tinggal jauh
+
+@ b5-23 | 美子失恋了 | Miko patah hati
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 美子 | Měizǐ | Miko (nama orang)
+! 刘 | Liú | Liu (nama marga)
+! 日本 | Rìběn | Jepang
+九月初的一个晚上，美子突然给安妮打电话，声音哑哑的。 | Suatu malam di awal September, Miko tiba-tiba menelepon Ani dengan suara serak.
+“安妮，你有空吗？我想见你。” | "Ani, kamu ada waktu? Aku ingin bertemu denganmu."
+安妮马上去了学校附近的一家咖啡馆。 | Ani segera pergi ke sebuah kafe di dekat kampus.
+美子坐在角落里，眼睛红红的，桌子上的咖啡已经凉了。 | Miko duduk di sudut dengan mata merah; kopi di mejanya sudah dingin.
+原来，美子失恋了。 | Ternyata Miko patah hati.
+她和男朋友在一起三年，男朋友是她在日本的大学同学。 | Dia sudah bersama pacarnya tiga tahun; pacarnya teman kuliahnya di Jepang.
+因为两个_人分开在两个国家，见面越来越少，电话也越来越短。 | Karena mereka terpisah di dua negara, pertemuan makin jarang dan telepon makin singkat.
+昨天，男朋友说：“我们分手吧，我累了。” | Kemarin pacarnya berkata, "Kita putus saja, aku lelah."
+! 哑 | yǎ | serak
+! 咖啡馆 | kāfēiguǎn | kafe
+! 角落 | jiǎoluò | sudut
+
+美子一边哭一边说：“我是不是很傻？为了来中国读书，我放弃了这么多。” | Miko berkata sambil menangis, "Apakah aku bodoh? Demi kuliah di Tiongkok, aku sudah mengorbankan begitu banyak."
+安妮很同情她，因为她自己也经历过{guo}异地恋。 | Ani sangat bersimpati padanya, karena dia sendiri pernah menjalani hubungan jarak jauh.
+她没有马上说很多大道理，只是安静地{de}听，让美子把情绪都说出来。 | Dia tidak langsung memberi banyak nasihat besar, hanya mendengarkan dengan tenang dan membiarkan Miko mencurahkan seluruh perasaannya.
+过了很久，美子平静了一些。 | Setelah cukup lama, Miko sedikit lebih tenang.
+安妮才说：“你不傻。你热爱你的专业，你有勇气一个_人来到外国，这不是傻，是勇敢。” | Barulah Ani berkata, "Kamu tidak bodoh. Kamu mencintai bidangmu, kamu punya keberanian datang sendirian ke negeri asing; itu bukan bodoh, itu berani."
+“一段感情结束了，很遗憾。可是你在乎的那些东西，你的梦想、你的朋友，都还在。” | "Sebuah hubungan berakhir, itu sangat disayangkan. Tapi hal-hal yang kamu pedulikan, mimpimu, teman-temanmu, semuanya masih ada."
+美子说：“道理我都懂，可是心里还是舍不得。” | Miko berkata, "Aku mengerti semua itu, tapi hatiku tetap belum rela."
+安妮说：“舍不得是正常的。人生就是酸甜苦辣都有，慢慢来。” | Ani berkata, "Belum rela itu wajar. Hidup memang penuh asam manis pahit pedasnya, pelan-pelan saja."
+! 异地恋 | yìdìliàn | hubungan jarak jauh
+! 大道理 | dà dàoli | nasihat besar, teori muluk
+! 专业 | zhuānyè | bidang studi, jurusan
+! 勇敢 | yǒnggǎn | berani
+! 梦想 | mèngxiǎng | mimpi, cita-cita
+
+那个周末，安妮请美子来家里吃饭。 | Akhir pekan itu, Ani mengundang Miko makan di rumah.
+大文也很热心，做了他最拿手的番茄炒鸡蛋。 | Da Wen juga sangat bersemangat membantu, memasak tumis tomat telur andalannya.
+吃饭的时候，大家随意地{de}聊天，谁{shéi}也没有提那件事。 | Saat makan, semua mengobrol santai; tak seorang pun menyinggung hal itu.
+大文讲了很多他一个_人在上海工作的时候的趣事，美子笑了好几次。 | Da Wen menceritakan banyak kejadian lucu saat dia bekerja sendirian di Shanghai; Miko tertawa beberapa kali.
+走的时候，美子拥抱了安妮：“谢谢你们。跟你们在一起，我觉得自己很幸运。” | Saat pulang, Miko memeluk Ani, "Terima kasih. Bersama kalian, aku merasa sangat beruntung."
+安妮知道，美子是一个很善良的人，对每一段情感都很认真，所以才会这么难过。 | Ani tahu Miko orang yang sangat baik hati, serius dalam setiap hubungan perasaan, karena itu dia begitu sedih.
+美子说，她这几天特别想念日本的妈妈，想念妈妈做的饭。 | Miko berkata beberapa hari ini dia sangat merindukan ibunya di Jepang, merindukan masakan ibunya.
+安妮说：“那就给妈妈打个电话吧。有些事，只有妈妈能听懂。” | Ani berkata, "Kalau begitu telepon ibumu. Ada hal-hal yang hanya ibu yang bisa mengerti."
+! 拿手 | náshǒu | andalan, mahir
+! 上海 | Shànghǎi | Shanghai
+! 趣事 | qùshì | kejadian lucu
+
+送走美子，安妮对大文说：“我觉得，人在心理上最需要的，不是别人给你答案，而是有人真诚地{de}陪着你。” | Setelah mengantar Miko, Ani berkata pada Da Wen, "Menurutku, yang paling dibutuhkan manusia secara psikologis bukanlah orang yang memberi jawaban, melainkan orang yang menemani dengan tulus."
+大文说：“你说得对。你今天就像一个心理老师。” | Da Wen berkata, "Kamu benar. Hari ini kamu seperti guru psikologi."
+安妮说：“说到老师，我还有一件事一直很犹豫。” | Ani berkata, "Ngomong-ngomong soal guru, ada satu hal yang selama ini membuatku ragu."
+“刘教授又问我了，到底读不读博士。下个月就要报名了。” | "Profesor Liu menanyaiku lagi, sebenarnya mau lanjut S3 atau tidak. Bulan depan sudah harus mendaftar."
+! 博士 | bóshì | doktor (S3)
+
+大文问：“你自己的心态是什么？想，还是不想？” | Da Wen bertanya, "Bagaimana sikap hatimu sendiri? Mau atau tidak?"
+安妮说：“想。我欣赏刘教授做学问的方式，我也想像他一样，一辈子研究汉语教学。” | Ani berkata, "Mau. Aku mengagumi cara Profesor Liu menekuni ilmu; aku juga ingin seperti dia, seumur hidup meneliti pengajaran bahasa Mandarin."
+“可是读博士要四五年，要很专心，可能没有时间做咖啡小店，也没有时间陪你。” | "Tapi kuliah S3 butuh empat lima tahun, harus sangat fokus; mungkin tidak ada waktu mengurus toko kopi, juga tidak ada waktu menemanimu."
+“而且，我舍得把那么多时间花在读书上吗？我已经快三十岁了。” | "Lagi pula, apakah aku rela menghabiskan begitu banyak waktu untuk belajar? Usiaku sudah hampir tiga puluh."
+大文很严肃地{de}看着她：“安妮，你还记得你对美子说的吗？” | Da Wen menatapnya dengan serius, "Ani, kamu masih ingat apa yang kamu katakan pada Miko?"
+“你在乎的东西都还在。我也会一直在。” | "Hal-hal yang kamu pedulikan semuanya masih ada. Aku juga akan selalu ada."
+“咖啡小店我来帮你管，家里的事我们一起做。你只要主动去追你的梦想就行。” | "Toko kopi aku bantu urus, urusan rumah kita kerjakan bersama. Kamu cukup aktif mengejar mimpimu."
+! 学问 | xuéwen | ilmu
+! 一辈子 | yíbèizi | seumur hidup
+! 追 | zhuī | mengejar
+
+第二天，安妮去了刘教授的办公室。 | Keesokan harinya Ani pergi ke kantor Profesor Liu.
+她说：“刘教授，我想好了，我想读博士。” | Dia berkata, "Profesor Liu, saya sudah memutuskan, saya ingin melanjutkan S3."
+刘教授笑了，说：“我一直在等你这一句。” | Profesor Liu tersenyum, "Aku sudah lama menunggu kalimat ini darimu."
+“做学问，最重要的是虚心，还要能坐得住。这两点，你都有。” | "Menekuni ilmu, yang terpenting adalah rendah hati, dan juga harus tahan duduk lama. Kedua hal itu kamu punya."
+“能走到今天，不是靠运气，是靠你自己。” | "Bisa sampai di titik ini bukan karena keberuntungan, melainkan karena dirimu sendiri."
+办公室外边，几个同学听说了这个消息，热烈地{de}给她鼓掌。 | Di luar kantor, beberapa teman sekelas mendengar kabar ini dan bertepuk tangan meriah untuknya.
+! 鼓掌 | gǔzhǎng | bertepuk tangan
+安妮心里对这位老教授充满了尊敬。 | Hati Ani dipenuhi rasa hormat kepada profesor tua ini.
+从办公室出来，她看见幼儿园的孩子们正在操场上玩。 | Keluar dari kantor, dia melihat anak-anak taman kanak-kanak sedang bermain di lapangan.
+那个最调皮的小男生跑过来，大声说：“安妮老师，你今天怎么这么高兴？” | Bocah laki-laki yang paling nakal berlari menghampiri dan berseru, "Bu Guru Ani, kenapa hari ini Ibu senang sekali?"
+安妮说：“因为老师今天也要开始当学生了。” | Ani berkata, "Karena mulai hari ini Ibu Guru juga akan menjadi murid."
+小男生歪着头，想了半天也没有想明白。 | Bocah itu memiringkan kepala, berpikir lama tapi tetap tidak mengerti.
+! 操场 | cāochǎng | lapangan
+! 歪 | wāi | miring
+? Mengapa Miko patah hati? | *Pacarnya di Jepang memutuskannya | Dia gagal ujian | Dia kehilangan pekerjaan | Ani bertengkar dengannya
+? Apa yang dilakukan Ani pertama kali saat menemui Miko? | *Mendengarkan dengan tenang | Memberi banyak nasihat | Menelepon pacar Miko | Mengajaknya belanja
+? Apa keputusan Ani di akhir cerita? | *Melanjutkan kuliah S3 | Menutup toko kopi | Pulang ke Indonesia | Berhenti mengajar
