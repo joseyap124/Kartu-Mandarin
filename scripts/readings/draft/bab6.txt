@@ -2946,3 +2946,169 @@
 ? Apa masalah utama di Yunnan musim semi itu? | *Kekeringan yang panjang | Banjir besar | Gempa bumi | Hama di kebun kopi
 ? Mengapa Paman tidak gembira melihat bunga kopi? | *Kalau tidak hujan, bunga rontok dan pohon tidak berbuah | Bunganya terlalu sedikit | Bunganya berwarna salah | Dia tidak suka bau bunga
 ? Apa yang ditulis Da Wen di papan logam kecil? | *Pohon Shanshan | Kopi dari Gunung | Kebun Paman | Hari Buruh
+
+@ b6-22 | 爬山 | Mendaki Gunung
+五月底的一个周末，天气特别晴朗。 | Suatu akhir pekan di akhir Mei, cuacanya sangat cerah.
+爷爷一早就打来电话：“今天湿度低，又不太热，我们去爬香山吧！” | Pagi-pagi Kakek sudah menelepon, "Hari ini kelembapannya rendah dan tidak terlalu panas, ayo kita mendaki Xiangshan!"
+奶奶在电话那头说：“你都七十岁了，还{hái}爬什么山？” | Nenek berkata di ujung telepon, "Kamu sudah tujuh puluh tahun, masih mau mendaki gunung segala?"
+爷爷说：“七十岁怎么了？我的能量比山山还{hái}多。” | Kakek berkata, "Memangnya kenapa kalau tujuh puluh? Energiku lebih banyak daripada Shanshan."
+! 爷爷 | yéye | kakek
+! 香山 | Xiāngshān | Xiangshan (gunung di Beijing)
+! 奶奶 | nǎinai | nenek
+! 那头 | nàtóu | ujung sana
+! 山山 | Shānshan | Shanshan (nama anak)
+
+香山在北京的西边，不算很高，可是山坡很陡。 | Xiangshan ada di sebelah barat Beijing; tidak terlalu tinggi, tetapi lerengnya curam.
+大文背着山山，安妮拿着水和吃的，爷爷走在最前面。 | Da Wen menggendong Shanshan, Ani membawa air dan makanan, dan Kakek berjalan paling depan.
+爬到一半，山山饿了，安妮拿出一块蛋糕给她。 | Di tengah pendakian Shanshan lapar, dan Ani memberinya sepotong kue.
+蛋糕刚掉了一点儿在地上，马上就来了一排蚂蚁，把蛋糕一点儿一点儿地{de}搬走了。 | Baru saja sedikit kue jatuh ke tanah, langsung datang barisan semut yang mengangkut kue itu sedikit demi sedikit.
+山山蹲在地上看了很久：“它们那么小，怎么搬得动？” | Shanshan berjongkok lama memperhatikan, "Mereka sekecil itu, bagaimana bisa mengangkatnya?"
+旁边的花丛里，还{hái}有几只蜜蜂飞来飞去。 | Di semak bunga di sampingnya, juga ada beberapa ekor lebah terbang ke sana kemari.
+山山吓得抱住了爸爸的腿，爷爷笑着说：“别怕，你不碰它，它就不会碰你。” | Shanshan ketakutan dan memeluk kaki ayahnya; Kakek tertawa, "Jangan takut, kalau kamu tidak mengganggunya, dia tidak akan mengganggumu."
+! 北京 | Běijīng | Beijing
+! 陡 | dǒu | curam
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 背 | bēi | menggendong
+! 安妮 | Ānnī | Ani (nama orang)
+! 蛋糕 | dàngāo | kue
+! 掉 | diào | jatuh
+! 排 | pái | barisan
+! 搬 | bān | mengangkut
+! 蹲 | dūn | berjongkok
+! 花丛 | huācóng | semak bunga
+! 只 | zhī | kata satuan untuk hewan
+! 吓 | xià | ketakutan
+! 抱 | bào | memeluk
+! 腿 | tuǐ | kaki
+! 碰 | pèng | menyentuh, mengganggu
+
+两个小时以后，他们终于爬到了山顶。 | Dua jam kemudian, akhirnya mereka sampai di puncak gunung.
+站在上面往远处看，西边是一座一座的山峰，东边是整个北京城。 | Berdiri di atas dan memandang jauh, di barat ada puncak-puncak gunung berderet, di timur seluruh kota Beijing.
+爷爷说，他小时候，北京一到春天就刮大风，满天都是沙子，出门回来，嘴里都是土。 | Kakek berkata, waktu dia kecil, setiap musim semi Beijing dilanda angin kencang, langit penuh pasir, dan setiap pulang dari luar mulutnya penuh tanah.
+后来，政府花了几十年时间搞绿化，在城市的北边种了很多很多树。 | Kemudian pemerintah menghabiskan puluhan tahun untuk penghijauan, menanam sangat banyak pohon di utara kota.
+“现在的生态比那时候好多了。你看，这些山上的树，很多都是我们那一代人种的。” | "Ekologinya sekarang jauh lebih baik daripada dulu. Lihat, pohon-pohon di gunung ini banyak yang ditanam oleh generasi kami."
+爷爷指着山坡下面的一片树林，又说：“那里是梅花，现在已经开完了。 | Kakek menunjuk sebidang hutan di bawah lereng, lalu berkata, "Di sana pohon plum, sekarang bunganya sudah habis mekar.
+四十多年前，我第一次约你奶奶出来，就是来这儿看梅花。 | Lebih dari empat puluh tahun lalu, pertama kali aku mengajak nenekmu keluar, ya ke sini melihat bunga plum.
+那天也下雨了，我只带了一把伞，两个人都淋湿了一半。” | Hari itu juga hujan; aku cuma membawa satu payung, jadi kami berdua basah separuh badan."
+安妮笑着问：“那奶奶生气了吗？” | Ani tertawa dan bertanya, "Lalu Nenek marah?"
+爷爷说：“生气了。可是第二年春天，她又跟我来了。” | Kakek berkata, "Marah. Tapi musim semi tahun berikutnya, dia ikut lagi denganku."
+他摸了摸山山的头：“明年春天，爷爷带你来看梅花，好不好？” | Dia mengusap kepala Shanshan, "Musim semi tahun depan, Kakek ajak kamu melihat bunga plum, ya?"
+! 座 | zuò | kata satuan untuk gunung
+! 整个 | zhěnggè | seluruh
+! 刮 | guā | bertiup
+! 沙子 | shāzi | pasir
+! 土 | tǔ | tanah, debu
+! 政府 | zhèngfǔ | pemerintah
+! 搞 | gǎo | melakukan
+! 代 | dài | generasi
+
+爷爷年轻的时候，在一家发电厂工作。 | Waktu muda, Kakek bekerja di sebuah pembangkit listrik.
+那时候发电用的燃料都是煤，烟囱一天到晚冒黑烟。 | Saat itu bahan bakar pembangkitnya semuanya batu bara, dan cerobongnya mengepulkan asap hitam dari pagi sampai malam.
+他说：“那时候我们不懂，以为排放一点儿气体没有什么关系。 | Dia berkata, "Dulu kami tidak paham, mengira membuang sedikit gas bukan masalah.
+现在才知道，煤和石油烧得太多，地球会越来越暖，连两极的冰都在融化。” | Sekarang baru tahu, kalau batu bara dan minyak bumi dibakar terlalu banyak, bumi akan makin hangat, bahkan es di kedua kutub pun mencair."
+大文说：“现在新能源越来越多了，舅舅那边的山上，都建了风力发电站。” | Da Wen berkata, "Sekarang energi baru makin banyak; di gunung dekat tempat Paman pun sudah dibangun pembangkit listrik tenaga angin."
+爷爷点点头：“那就好。地球不是我们这一代人的，是山山他们的。” | Kakek mengangguk, "Baguslah. Bumi ini bukan milik generasi kami, tapi milik Shanshan dan teman-temannya."
+! 片 | piàn | kata satuan untuk hamparan
+! 树林 | shùlín | hutan kecil
+! 约 | yuē | mengajak (kencan)
+! 把 | bǎ | kata satuan untuk payung
+! 伞 | sǎn | payung
+! 发电厂 | fādiànchǎng | pembangkit listrik
+! 烟囱 | yāncōng | cerobong asap
+! 冒 | mào | mengepulkan
+! 烟 | yān | asap
+! 烧 | shāo | membakar
+! 地球 | dìqiú | bumi
+! 冰 | bīng | es
+! 舅舅 | jiùjiu | paman
+! 风力 | fēnglì | tenaga angin
+! 发电站 | fādiànzhàn | pembangkit listrik
+
+正说着，西边的天突然黑了。 | Sedang berbicara begitu, langit di barat tiba-tiba menjadi gelap.
+一道闪电从山峰上划过，接着是很响的雷声。 | Sebuah kilat melintas di atas puncak gunung, disusul suara guntur yang keras.
+“快走！”爷爷喊。 | "Cepat jalan!" teriak Kakek.
+可是已经来不及了，大雨一下子就下来了，四个人都被淋得像落汤鸡。 | Tetapi sudah terlambat; hujan deras langsung turun, dan keempatnya basah kuyup seperti ayam tercebur.
+下山的路全是泥，大文差点儿摔倒。 | Jalan turun penuh lumpur, dan Da Wen hampir terjatuh.
+他们只好躲进路边一个木头的小亭子里，等雨停。 | Mereka terpaksa berteduh di sebuah gazebo kayu kecil di tepi jalan, menunggu hujan reda.
+爷爷摸着亭子的柱子说：“这么好的木材，现在很少见了。” | Kakek meraba tiang gazebo, "Kayu sebagus ini sekarang jarang terlihat."
+山山却一点儿也不怕，伸出手去接雨水，笑个不停。 | Shanshan malah sama sekali tidak takut; dia menjulurkan tangan menampung air hujan, tertawa tanpa henti.
+安妮看着外面的雨，想起了印尼的茂物。 | Ani memandangi hujan di luar dan teringat Bogor di Indonesia.
+她告诉爷爷，茂物被叫做“雨城”，差不多每天_下午都会打雷下雨，她读中学的时候，书包里永远放着一把伞。 | Dia bercerita kepada Kakek bahwa Bogor dijuluki "Kota Hujan"; hampir setiap sore ada petir dan hujan, dan ketika dia SMP-SMA, di tasnya selalu ada payung.
+爷爷说：“那你今天怎么没有带？” | Kakek berkata, "Lalu kenapa hari ini kamu tidak bawa?"
+安妮不好意思地{de}说：“来北京太久了，忘了天气也会变。” | Ani berkata dengan malu, "Sudah terlalu lama di Beijing, sampai lupa cuaca juga bisa berubah."
+半个小时以后，雨停了，太阳又出来了，好像什么也没有发生过。 | Setengah jam kemudian hujan berhenti, matahari muncul lagi, seolah-olah tidak terjadi apa-apa.
+! 道 | dào | kata satuan untuk kilat
+! 茂物 | Màowù | Bogor
+! 永远 | yǒngyuǎn | selalu
+! 划 | huá | melintas
+! 响 | xiǎng | keras (suara)
+! 雷声 | léishēng | suara guntur
+! 喊 | hǎn | berteriak
+! 落汤鸡 | luòtāngjī | basah kuyup
+! 差点儿 | chàdiǎnr | hampir
+! 摔倒 | shuāidǎo | terjatuh
+! 躲 | duǒ | berteduh, bersembunyi
+! 木头 | mùtou | kayu
+! 亭子 | tíngzi | gazebo, paviliun
+! 摸 | mō | meraba
+! 柱子 | zhùzi | tiang
+! 伸 | shēn | menjulurkan
+! 接 | jiē | menampung
+
+回到家，奶奶给每个人煮了一碗姜汤。 | Sampai di rumah, Nenek merebuskan semangkuk wedang jahe untuk setiap orang.
+电视里正在播新闻：南方好几个省下了一个星期的大雨，很多农田受灾，水稻都泡在水里。 | Televisi sedang menyiarkan berita: beberapa provinsi di selatan diguyur hujan deras seminggu, banyak lahan pertanian terkena bencana, dan padi semuanya terendam air.
+记者说，今年一些农产品的价格可能会上涨。 | Wartawan mengatakan, harga beberapa hasil pertanian tahun ini mungkin akan naik.
+另一条新闻说，西南的一场山火，经过三天三夜，终于被扑灭了。 | Berita lain mengatakan, sebuah kebakaran hutan di barat daya akhirnya berhasil dipadamkan setelah tiga hari tiga malam.
+奶奶叹了一口气：“北边旱，南边涝，这天气真是越来越奇怪了。” | Nenek menghela napas, "Utara kekeringan, selatan kebanjiran, cuaca ini benar-benar makin aneh."
+大文马上给舅舅打了一个电话，问村子里怎么样。 | Da Wen langsung menelepon Paman, menanyakan keadaan desa.
+舅舅说，村子在山上，这次没有受灾，咖啡树也都很好，就是有几条路被冲坏了，运东西不太方便。 | Paman berkata desanya di gunung, kali ini tidak terkena bencana, pohon kopinya juga baik-baik saja; hanya beberapa jalan rusak diterjang air, sehingga mengangkut barang agak repot.
+“你们放心吧。倒是你爸爸，七十岁了还{hái}去爬山，让他小心一点儿。” | "Kalian tenang saja. Justru ayahmu, sudah tujuh puluh masih mendaki gunung; suruh dia hati-hati."
+爷爷在旁边听见了，大声说：“我比你年轻！” | Kakek mendengar dari samping dan berkata keras, "Aku lebih muda darimu!"
+! 冲 | chōng | menerjang
+! 运 | yùn | mengangkut
+! 倒是 | dàoshì | justru
+! 煮 | zhǔ | merebus
+! 碗 | wǎn | mangkuk
+! 姜汤 | jiāngtāng | wedang jahe
+! 播 | bō | menyiarkan
+! 省 | shěng | provinsi
+! 泡 | pào | terendam
+! 记者 | jìzhě | wartawan
+! 上涨 | shàngzhǎng | naik (harga)
+! 场 | cháng | kata satuan untuk kejadian
+! 山火 | shānhuǒ | kebakaran hutan
+! 叹气 | tànqì | menghela napas
+! 叹 | tàn | menghela
+! 旱 | hàn | kering
+! 涝 | lào | kebanjiran
+
+下一个周末，安妮带山山去了动物园和海洋馆。 | Akhir pekan berikutnya, Ani membawa Shanshan ke kebun binatang dan akuarium.
+在动物园里，她们看到了一只母狮子，身边有三只小狮子在玩。 | Di kebun binatang mereka melihat seekor singa betina, dengan tiga anak singa bermain di sekitarnya.
+旁边是狼，狼一直在笼子里走来走去，山山说它一定是想回家了。 | Di sebelahnya ada serigala yang terus mondar-mandir di kandang; Shanshan bilang dia pasti ingin pulang.
+在海洋馆里，一条很大的鲨鱼从她们头上游过去，山山吓得把脸埋在妈妈怀里。 | Di akuarium, seekor hiu besar berenang lewat di atas kepala mereka, dan Shanshan ketakutan sampai membenamkan wajah di pelukan ibunya.
+讲解员说，鲨鱼看起来很可怕，其实它们自己也很危险：每年都有很多鲨鱼被人抓走，有的地方的鲨鱼已经快没有了。 | Pemandu menjelaskan bahwa hiu tampak menakutkan, tetapi sebenarnya mereka sendiri dalam bahaya: setiap tahun banyak hiu ditangkap orang, dan di beberapa tempat hiu hampir habis.
+安妮想起小时候在印尼的海边，常常能看见很多鱼。 | Ani teringat waktu kecil di tepi laut di Indonesia, dia sering melihat banyak ikan.
+上次回去，她发现海水没有以前那么清了，鱼也少了很多。 | Terakhir kali pulang, dia mendapati air laut tidak sejernih dulu, dan ikannya juga jauh berkurang.
+回家的路上，山山说她最喜欢的还{hái}是家里的馒头。 | Dalam perjalanan pulang, Shanshan bilang yang paling dia sukai tetap Mantou di rumah.
+没有想到，一进门，就看见馒头嘴里叼着一只老鼠，很骄傲地{de}坐在门口。 | Tak disangka, begitu masuk pintu, mereka melihat Mantou menggigit seekor tikus dan duduk dengan bangga di depan pintu.
+安妮吓得叫了起来，山山却拍着手说：“馒头比狮子还{hái}厉害！” | Ani menjerit ketakutan, tetapi Shanshan bertepuk tangan, "Mantou lebih hebat daripada singa!"
+! 讲解员 | jiǎngjiěyuán | pemandu
+! 可怕 | kěpà | menakutkan
+! 抓 | zhuā | menangkap
+! 印尼 | Yìnní | Indonesia
+! 海边 | hǎibiān | tepi laut
+! 清 | qīng | jernih
+! 动物园 | dòngwùyuán | kebun binatang
+! 海洋馆 | hǎiyángguǎn | akuarium besar
+! 笼子 | lóngzi | kandang
+! 条 | tiáo | kata satuan untuk ikan
+! 游 | yóu | berenang
+! 埋 | mái | membenamkan
+! 怀里 | huáili | pelukan
+! 馒头 | Mántou | Mantou (nama kucing)
+! 叼 | diāo | menggigit (dengan mulut)
+! 骄傲 | jiāo'ào | bangga
+! 拍 | pāi | menepuk
+? Apa yang diceritakan Kakek tentang Beijing waktu dia kecil? | *Musim semi sering berangin kencang dan berpasir | Beijing sering banjir | Tidak ada pohon sama sekali | Udaranya selalu bersih
+? Mengapa mereka berteduh di gazebo kayu? | *Tiba-tiba turun hujan deras dengan petir | Shanshan lelah | Kakek sakit kaki | Mereka ingin makan siang
+? Apa yang dilakukan Mantou ketika Ani dan Shanshan pulang? | *Duduk di pintu sambil menggigit seekor tikus | Tidur di sofa | Bermain dengan semut | Menunggu di jendela
