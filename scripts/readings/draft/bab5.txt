@@ -2391,3 +2391,302 @@
 ? Kontradiksi apa yang Ani temukan dalam datanya? | *Ada mahasiswa yang belajar lebih lama justru nadanya lebih buruk | Rekamannya hilang | Semua mahasiswa nadanya sempurna | Data dari Tianjin dan Beijing sama persis
 ? Mengapa Kakek curiga pada telepon itu? | *Dia merasa ada yang tidak beres dan menduga itu penipu | Da Wen sedang di sebelahnya | Penelepon berbicara bahasa Inggris | Nomornya dari luar negeri
 ? Pertanyaan rahasia apa yang disepakati keluarga? | *Nama kucing keluarga | Tanggal lahir Nenek | Nama sekolah Da Wen | Warna mobil Da Wen
+
+@ b5-31 | 第一次演讲 | Pidato pertama
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 刘 | Liú | Liu (nama keluarga)
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+四月，刘教授把安妮推荐给了一所中学。 | Bulan April, Profesor Liu merekomendasikan Ani kepada sebuah sekolah menengah.
+那所中学最近在提倡学生多学外语、多了解世界，想请一个外国研究生给学生们做一次演讲。 | Sekolah itu belakangan menganjurkan siswanya lebih banyak belajar bahasa asing dan lebih memahami dunia, dan ingin mengundang seorang mahasiswa pascasarjana asing untuk berpidato di depan para siswa.
+安妮从来没有在几百个人面前演讲过{guo}，一开始有点儿想拒绝。 | Ani belum pernah berbicara di depan ratusan orang; awalnya dia agak ingin menolak.
+刘教授说：“我信任你。你就讲你自己的故事，不需要讲大道理。” | Profesor Liu berkata, "Saya percaya padamu. Ceritakan saja kisahmu sendiri, tidak perlu menyampaikan teori yang muluk-muluk."
+安妮想了一个晚上，最后作出了决定：去！ | Ani berpikir semalaman, akhirnya mengambil keputusan: pergi!
+! 所 | suǒ | kata satuan untuk sekolah
+! 中学 | zhōngxué | sekolah menengah
+! 外语 | wàiyǔ | bahasa asing
+! 研究生 | yánjiūshēng | mahasiswa pascasarjana
+! 拒绝 | jùjué | menolak
+! 大道理 | dà dàoli | teori muluk-muluk
+
+她先给自己制订了一个计划：第一个星期写稿子，第二个星期练习，第三个星期请朋友来听。 | Dia lebih dulu menyusun rencana untuk dirinya: minggu pertama menulis naskah, minggu kedua berlatih, minggu ketiga mengundang teman untuk mendengarkan.
+她还{hái}打电话询问了学校的老师，想知道学生们的需求：他们几年级？对什么感兴趣？有什么疑问？ | Dia juga menelepon guru di sekolah itu untuk menanyakan kebutuhan para siswa: mereka kelas berapa? Tertarik pada apa? Punya pertanyaan apa?
+老师说，学生们都是高一的，最想知道的是：学一门外语有什么意义？ | Guru itu bilang para siswa semuanya kelas sepuluh; yang paling ingin mereka ketahui adalah: apa makna belajar sebuah bahasa asing?
+! 稿子 | gǎozi | naskah
+! 练习 | liànxí | berlatih
+! 年级 | niánjí | tingkat kelas
+! 感兴趣 | gǎn xìngqù | tertarik
+! 高一 | gāoyī | kelas sepuluh (SMA tahun pertama)
+! 门 | mén | kata satuan untuk mata pelajaran/bahasa
+
+为了练习，安妮在学校图书馆预约了一个小房间。 | Untuk berlatih, Ani memesan sebuah ruangan kecil di perpustakaan kampus.
+她对着墙讲了一遍又一遍，大文每天晚上听她讲一次。 | Dia berbicara menghadap dinding berulang-ulang; setiap malam Da Wen mendengarkannya sekali.
+大文说：“你讲得很好，可是语气太像在念书了，要像跟朋友聊天一样。” | Da Wen berkata, "Kamu bicara dengan baik, tapi nadamu terlalu seperti membaca buku; harus seperti mengobrol dengan teman."
+安妮说：“你这是主观的看法。” | Ani berkata, "Itu pandangan subjektifmu."
+大文说：“那你明天请美子听听，看她赞成不赞成我的看法。” | Da Wen berkata, "Kalau begitu besok minta Miko mendengarkan, lihat dia setuju atau tidak dengan pendapatku."
+第二天，美子听完，说的跟大文一模一样。 | Keesokan harinya, setelah mendengarkan, Miko berkata persis sama dengan Da Wen.
+安妮只{zhǐ}好把稿子改了，把很多书上的句子改得更简单、更自然。 | Ani terpaksa mengubah naskahnya, membuat banyak kalimat dari buku menjadi lebih sederhana dan lebih alami.
+! 墙 | qiáng | dinding
+! 念书 | niànshū | membaca buku (dengan suara)
+! 一模一样 | yì mú yí yàng | persis sama
+! 句子 | jùzi | kalimat
+
+演讲的前一天，天气预报说第二天有大雨。 | Sehari sebelum pidato, prakiraan cuaca mengatakan besok akan hujan lebat.
+安妮很担心，她预测来听的学生会很少。 | Ani sangat cemas; dia memperkirakan siswa yang datang mendengarkan akan sedikit.
+晚上，大文转告她，学校的校长打电话来了，说下雨没关系，演讲在大礼堂，预计有五百个学生参加。 | Malamnya Da Wen menyampaikan kepadanya bahwa kepala sekolah menelepon; hujan tidak masalah, pidatonya di aula besar, diperkirakan lima ratus siswa akan hadir.
+安妮一听，更紧张了。 | Mendengar itu, Ani makin gugup.
+那天晚上她几乎没有睡觉，在心里把稿子念了一遍又一遍。 | Malam itu dia hampir tidak tidur, mengulang naskahnya dalam hati berkali-kali.
+大文给她热了一点儿牛奶，说：“别想了，明天你只{zhǐ}要像平时一样就行。” | Da Wen menghangatkan sedikit susu untuknya dan berkata, "Jangan dipikirkan lagi; besok kamu cukup bersikap seperti biasa."
+! 几乎 | jīhū | hampir
+! 牛奶 | niúnǎi | susu
+! 平时 | píngshí | biasanya
+! 校长 | xiàozhǎng | kepala sekolah
+! 礼堂 | lǐtáng | aula
+
+第二天，礼堂里坐满了学生。 | Keesokan harinya, aula penuh dengan siswa.
+校长宣布演讲开始，安妮走上了台。 | Kepala sekolah mengumumkan pidato dimulai, Ani naik ke panggung.
+她先提起了自己刚来中国的第一天：在机场，她想说“我要去学校”，可是说错了，说的是“我要去小笑”，出租车司机笑了一路。 | Dia lebih dulu menyinggung hari pertamanya di Tiongkok: di bandara dia ingin berkata "saya mau ke sekolah", tapi salah ucap, yang keluar "saya mau ke tawa kecil"; sopir taksi tertawa sepanjang jalan.
+学生们也都笑了，安妮一下子就不紧张了。 | Para siswa juga tertawa, dan Ani seketika tidak gugup lagi.
+! 机场 | jīchǎng | bandara
+! 出租车 | chūzūchē | taksi
+! 司机 | sījī | sopir
+
+她讲了自己怎么学汉语，讲了中国朋友对她的帮助，讲了一个人在国外的困难。 | Dia bercerita bagaimana dia belajar bahasa Mandarin, bantuan teman-teman Tiongkok kepadanya, dan kesulitan hidup sendirian di luar negeri.
+她说：“很难形容我第一次听懂中国电视的时候有多高兴。 | Dia berkata, "Sulit menggambarkan betapa senangnya aku saat pertama kali mengerti siaran televisi Tiongkok.
+那一刻我意识到，学一门语言，意味着多了一双看世界的眼睛。 | Saat itu aku sadar, mempelajari sebuah bahasa berarti memiliki sepasang mata lagi untuk melihat dunia.
+你们可以想象一下：如果你会说五种语言，你就有五个世界。” | Kalian bisa membayangkannya: kalau kalian bisa berbicara lima bahasa, kalian punya lima dunia."
+! 困难 | kùnnan | kesulitan
+! 刻 | kè | saat, momen
+! 双 | shuāng | sepasang
+! 眼睛 | yǎnjing | mata
+
+演讲结束以后，很多学生举手提问。 | Setelah pidato selesai, banyak siswa mengangkat tangan untuk bertanya.
+一个男生问：“‘了’的用法太难了，您是怎么学好的？” | Seorang siswa laki-laki bertanya, "Penggunaan 'le' sangat sulit; bagaimana Kakak mempelajarinya?"
+安妮笑着说：“我到现在也没有完全学好。我的体会是，不要只{zhǐ}看规则，要多听中国人怎么说。” | Ani tersenyum, "Sampai sekarang pun aku belum sepenuhnya menguasainya. Pengalamanku, jangan hanya melihat aturan; banyaklah mendengarkan bagaimana orang Tiongkok berbicara."
+一个女生问她有什么愿望。 | Seorang siswi menanyakan apa keinginannya.
+安妮说：“我的愿望是当{dāng}一个好老师。我做事有一个原则：自己不明白的，就不教给别人。” | Ani berkata, "Keinginanku adalah menjadi guru yang baik. Aku punya satu prinsip dalam bekerja: yang aku sendiri tidak pahami, tidak akan aku ajarkan kepada orang lain."
+! 举手 | jǔshǒu | mengangkat tangan
+! 规则 | guīzé | aturan
+
+最后，那个女生说她想学印度尼西亚语。 | Terakhir, siswi itu bilang dia ingin belajar bahasa Indonesia.
+安妮跟她约定：只{zhǐ}要她每天自觉地{de}学习半个小时，一年以后，安妮就请她去印度尼西亚玩。 | Ani membuat janji dengannya: asalkan setiap hari dia belajar dengan kesadaran sendiri selama setengah jam, setahun kemudian Ani akan mengajaknya berlibur ke Indonesia.
+女生说：“我愿意！” | Siswi itu berkata, "Aku mau!"
+回家的路上，雨下得很大，可是安妮心里很亮。 | Di perjalanan pulang hujan turun sangat lebat, tapi hati Ani terasa sangat terang.
+她想，她追求的，也许就是这样的时刻：自己学到的东西，可以帮别人打开一扇门。 | Dia berpikir, yang dia kejar mungkin adalah saat-saat seperti ini: apa yang dia pelajari bisa membantu orang lain membuka sebuah pintu.
+! 印度尼西亚语 | Yìndùníxīyàyǔ | bahasa Indonesia
+! 亮 | liàng | terang
+! 时刻 | shíkè | saat
+! 扇 | shàn | kata satuan untuk pintu
+? Apa yang dikatakan Da Wen tentang latihan pidato Ani? | *Nadanya terlalu seperti membaca buku | Suaranya terlalu pelan | Pidatonya terlalu panjang | Bahasa Mandarinnya salah
+? Bagaimana Ani menghilangkan rasa gugupnya di panggung? | *Menceritakan kesalahan lucu di hari pertamanya | Minum air | Menatap Da Wen | Membaca naskah
+? Apa janji Ani kepada siswi itu? | *Mengajaknya ke Indonesia jika dia rajin belajar setahun | Memberinya buku | Mengajarinya setiap hari | Menulis surat kepadanya
+
+@ b5-32 | 老房子 | Rumah tua
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 姥爷 | lǎoye | kakek (dari pihak ibu)
+! 姥姥 | lǎolao | nenek (dari pihak ibu)
+! 舅舅 | jiùjiu | paman (saudara laki-laki ibu)
+! 胡同 | hútòng | gang tradisional Beijing
+! 四合院 | sìhéyuàn | rumah tradisional berhalaman tengah
+五月，姥姥家住的那条胡同有了一个大变动。 | Bulan Mei, gang tempat tinggal Nenek mengalami perubahan besar.
+政府要改造这一片老房子，有的要拆，有的要保留。 | Pemerintah hendak merenovasi kawasan rumah tua ini; ada yang akan dibongkar, ada yang akan dipertahankan.
+居民们可以选择：搬到新的楼房里去，或者留下来，参与老房子的修理。 | Warga bisa memilih: pindah ke gedung apartemen baru, atau tetap tinggal dan ikut serta memperbaiki rumah lama.
+姥姥家的四合院已经有一百多年了，是这条胡同里最老的房子之一。 | Siheyuan Nenek sudah berusia lebih dari seratus tahun, salah satu rumah tertua di gang itu.
+! 改造 | gǎizào | merenovasi
+! 片 | piàn | kawasan
+! 选择 | xuǎnzé | memilih
+! 搬 | bān | pindah
+! 楼房 | lóufáng | gedung bertingkat
+! 修理 | xiūlǐ | memperbaiki
+! 之一 | zhīyī | salah satu
+
+社区开了一个会，请每家派一个人出席。 | Pengurus lingkungan mengadakan rapat dan meminta setiap keluarga mengutus satu orang untuk hadir.
+大文陪着姥爷去了。 | Da Wen menemani Kakek pergi.
+工作人员介绍了两个方案：第一个方案是把房子全部拆了，重{chóng}新盖；第二个方案是采用老办法修理，保持房子原来的样子。 | Petugas memperkenalkan dua rancangan: rancangan pertama membongkar seluruh rumah dan membangun ulang; rancangan kedua memperbaikinya dengan cara lama, mempertahankan bentuk aslinya.
+第二个方案花钱多，时间也长，可是能让胡同的历史继续存在下去。 | Rancangan kedua lebih mahal dan lebih lama, tetapi bisa membuat sejarah gang itu terus ada.
+工作人员说，修理的钱，政府承担一半，居民自己承担一半。 | Petugas bilang biaya perbaikan setengahnya ditanggung pemerintah, setengahnya oleh warga sendiri.
+他还{hái}说，当前最大的问题是时间：政府催大家在一个月以内作出决定。 | Dia juga bilang masalah terbesar saat ini adalah waktu: pemerintah mendesak semua orang mengambil keputusan dalam sebulan.
+! 工作人员 | gōngzuò rényuán | petugas
+! 盖 | gài | membangun
+! 历史 | lìshǐ | sejarah
+! 继续 | jìxù | terus, melanjutkan
+
+回到家，一家人坐在一起讨论。 | Sesampainya di rumah, sekeluarga duduk bersama untuk berdiskusi.
+舅舅说：“新楼房有电梯，冬天有暖气，对姥姥姥爷的身体好，还{hái}可以避免很多麻烦。” | Paman berkata, "Gedung baru ada lift, musim dingin ada pemanas, baik untuk kesehatan Nenek dan Kakek, juga bisa menghindari banyak kerepotan."
+大文说：“可是老房子拆了就没有了，这样的房子是北京的标志。” | Da Wen berkata, "Tapi rumah tua kalau dibongkar akan hilang selamanya; rumah seperti ini adalah lambang Beijing."
+两个_人说来说去，重复着自己的理由，谁{shéi}也说服不了谁{shéi}。 | Keduanya berdebat bolak-balik, mengulang-ulang alasan masing-masing; tidak ada yang bisa meyakinkan yang lain.
+姥爷一直沉默着，抽着烟，一句也没有说。 | Kakek terus diam sambil merokok, tidak berkata sepatah kata pun.
+! 讨论 | tǎolùn | berdiskusi
+! 电梯 | diàntī | lift
+! 暖气 | nuǎnqì | pemanas ruangan
+! 北京 | Běijīng | Beijing
+! 烟 | yān | rokok
+
+最后，姥爷把烟放下，说：“我在这个院子里出生，在这里结婚，在这里看着孩子们长{zhǎng}大。 | Akhirnya Kakek meletakkan rokoknya dan berkata, "Aku lahir di halaman ini, menikah di sini, dan melihat anak-anak tumbuh besar di sini.
+让我住到楼上去，我承受不了。 | Kalau aku disuruh tinggal di gedung bertingkat, aku tidak sanggup menanggungnya.
+钱不足的部分，我拿我的存款补充。” | Kekurangan uangnya akan kututup dengan tabunganku."
+舅舅想了很久，说：“好吧，那我也出一部分钱。” | Paman berpikir lama, lalu berkata, "Baiklah, kalau begitu aku juga ikut membayar sebagian."
+一家人终于达成了一致：保留老房子。 | Sekeluarga akhirnya mencapai kesepakatan: mempertahankan rumah tua.
+为了让姥姥姥爷冬天不冷，他们决定采取一个新办法：用电暖气代替以前的煤炉。 | Agar Nenek dan Kakek tidak kedinginan di musim dingin, mereka memutuskan menempuh cara baru: memakai pemanas listrik untuk menggantikan tungku batu bara yang dulu.
+大文说：“我们可以先尝试一个冬天，如果不行，再想别的办法。” | Da Wen berkata, "Kita bisa mencobanya satu musim dingin dulu; kalau tidak berhasil, kita pikirkan cara lain."
+! 煤炉 | méilú | tungku batu bara
+! 院子 | yuànzi | halaman
+! 出生 | chūshēng | lahir
+! 存款 | cúnkuǎn | tabungan
+! 部分 | bùfen | bagian
+! 一致 | yízhì | kesepakatan, sepakat
+
+修理以前，要先把屋子里的东西搬出来，存放到别的地方。 | Sebelum perbaikan, barang-barang di dalam rumah harus dikeluarkan dulu dan disimpan di tempat lain.
+周末，安妮和大文都来帮忙。 | Akhir pekan, Ani dan Da Wen datang membantu.
+东西多得让人吃惊，包括几十年前的报纸、旧衣服、孩子们的玩具，还{hái}有姥姥结婚时候的一块红布。 | Barangnya begitu banyak sampai mengejutkan, termasuk koran puluhan tahun lalu, baju-baju lama, mainan anak-anak, juga sehelai kain merah dari pernikahan Nenek.
+有些东西没有用了，要处理掉；有些东西包含着一家人的记忆，一定要保存好。 | Sebagian barang sudah tidak berguna dan harus dibuang; sebagian mengandung kenangan keluarga dan harus disimpan baik-baik.
+! 屋子 | wūzi | ruangan, rumah
+! 吃惊 | chījīng | terkejut
+! 报纸 | bàozhǐ | koran
+! 旧 | jiù | lama, usang
+! 玩具 | wánjù | mainan
+! 布 | bù | kain
+
+搬到最后，大文在床下面发现地上有一块砖是松的。 | Menjelang akhir, Da Wen menemukan sebuah bata di lantai bawah ranjang yang longgar.
+他把砖拿起来，下面藏着一个小木箱子！ | Dia mengangkat batanya; di bawahnya tersembunyi sebuah kotak kayu kecil!
+箱子里有一些旧信，还{hái}有一张画，画的是这个院子，院子里有一棵大树，树下有一个孩子。 | Di dalam kotak ada beberapa surat lama, juga sebuah lukisan; yang dilukis adalah halaman ini, di halaman ada sebuah pohon besar, di bawah pohon ada seorang anak kecil.
+姥爷看了半天，眼睛红了：“这个孩子就是我。这张画出自我爸爸的手，我以为早就丢了。” | Kakek memandanginya lama, matanya memerah, "Anak kecil ini aku. Lukisan ini buatan tangan ayahku; kukira sudah lama hilang."
+原来，姥爷的爸爸年轻的时候是一个画家，那个年代生活很难，他把最喜欢的画藏了起来，后来一直没有人知道。 | Ternyata ayah Kakek ketika muda adalah seorang pelukis; zaman itu hidup sangat sulit, dia menyembunyikan lukisan favoritnya, dan sejak itu tidak ada yang tahu.
+! 砖 | zhuān | batu bata
+! 松 | sōng | longgar
+! 木 | mù | kayu
+! 箱子 | xiāngzi | kotak, peti
+! 棵 | kē | kata satuan untuk pohon
+! 画家 | huàjiā | pelukis
+! 年代 | niándài | zaman, masa
+
+这个发现给了大家很大的刺激，也促使舅舅改变了想法。 | Penemuan ini sangat mengguncang semua orang, dan juga mendorong Paman mengubah pikirannya.
+舅舅说：“幸亏我们没有选择拆房子，如果拆了，这张画就永远没有了。” | Paman berkata, "Untung kita tidak memilih membongkar rumah; kalau dibongkar, lukisan ini akan hilang selamanya."
+社区的工作人员知道以后，也来看了这张画。 | Setelah petugas lingkungan tahu, mereka juga datang melihat lukisan itu.
+他们说，这样的故事正是老胡同最有价值的东西，可以促进更多人关心老房子的保护。 | Mereka bilang kisah seperti ini justru hal paling berharga dari gang tua, bisa mendorong lebih banyak orang peduli pada pelestarian rumah tua.
+他们还{hái}想把这张画放在社区的展览里，带动别的居民也拿出_自己家的老照片、老东西。 | Mereka juga ingin memajang lukisan itu dalam pameran lingkungan, untuk mendorong warga lain ikut mengeluarkan foto lama dan barang lama keluarga mereka.
+! 幸亏 | xìngkuī | untunglah
+! 永远 | yǒngyuǎn | selamanya
+! 价值 | jiàzhí | nilai
+! 保护 | bǎohù | melindungi, pelestarian
+
+晚上，姥姥冲了一壶茶，大家坐在院子里那棵大树下。 | Malamnya, Nenek menyeduh seteko teh; semua orang duduk di bawah pohon besar di halaman.
+大树还在，跟画里的一模一样，只{zhǐ}是更高了。 | Pohon besar itu masih ada, persis seperti di lukisan, hanya lebih tinggi.
+姥爷说：“一个人能创造多大的成就，我不知道。可是能把一个家传下去，我就满意了。” | Kakek berkata, "Seberapa besar prestasi yang bisa diciptakan seseorang, aku tidak tahu. Tapi kalau bisa meneruskan sebuah keluarga, aku sudah puas."
+安妮看着这个充满故事的院子，觉得自己也是这个家的一部分了。 | Ani memandang halaman yang penuh cerita ini dan merasa dirinya juga sudah menjadi bagian dari keluarga ini.
+! 壶 | hú | teko
+! 一模一样 | yì mú yí yàng | persis sama
+? Apa dua pilihan bagi warga gang itu? | *Pindah ke gedung baru atau tetap tinggal dan ikut memperbaiki rumah | Menjual rumah atau menyewakannya | Membangun hotel atau taman | Pindah ke desa atau ke kota lain
+? Mengapa Kakek tidak mau pindah? | *Dia lahir, menikah, dan membesarkan anak di rumah itu | Gedung baru terlalu mahal | Dia takut lift | Nenek tidak mau
+? Apa yang ditemukan Da Wen di bawah bata? | *Kotak kayu berisi surat lama dan lukisan | Uang emas | Foto pernikahan | Buku harian
+
+@ b5-33 | 回到山里 | Kembali ke gunung
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 舅舅 | jiùjiu | paman (saudara laki-laki ibu)
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 王总 | Wáng zǒng | Direktur Wang
+六月，大文的公司发起了一个志愿活动：去云南帮安妮舅舅的村子重{chóng}建咖啡园。 | Bulan Juni, perusahaan Da Wen memprakarsai kegiatan sukarela: pergi ke Yunnan membantu desa paman Ani membangun kembali kebun kopinya.
+王总说：“去年的山体滑坡导致很多咖啡树都倒{dǎo}了，到现在还{hái}没有完全恢复。我们公司也应该做一点儿贡献。” | Direktur Wang berkata, "Tanah longsor tahun lalu menyebabkan banyak pohon kopi tumbang, sampai sekarang belum sepenuhnya pulih. Perusahaan kita juga sebaiknya memberi sedikit sumbangsih."
+一共有二十个人登记参加，安妮也请了一个星期的假{jià}。 | Totalnya dua puluh orang mendaftar ikut; Ani juga mengambil cuti seminggu.
+! 志愿 | zhìyuàn | sukarela
+! 村子 | cūnzi | desa
+! 重建 | chóngjiàn | membangun kembali
+! 咖啡园 | kāfēiyuán | kebun kopi
+! 山体滑坡 | shāntǐ huápō | tanah longsor
+! 恢复 | huīfù | pulih
+
+出发以前，大家把要带的东西分类：工具一箱子，药一箱子，给村里小学的书和文具一箱子。 | Sebelum berangkat, semua orang memilah barang bawaan: satu kotak alat, satu kotak obat, dan satu kotak buku serta alat tulis untuk sekolah dasar desa.
+安妮检查药的时候，发现有一些感冒药已经过期了，马上更换了新的。 | Saat memeriksa obat, Ani mendapati sebagian obat flu sudah kedaluwarsa, lalu segera menggantinya dengan yang baru.
+到了昆明，他们在车站等候去山里的汽车，一等就是三个小时。 | Sampai di Kunming, mereka menunggu bus ke pegunungan di terminal; sekali menunggu langsung tiga jam.
+更麻烦的是，一个同事的行李在飞机上丢失了，只{zhǐ}好穿安妮带的大文的衣服。 | Yang lebih merepotkan, koper seorang rekan hilang di pesawat; terpaksa dia memakai baju Da Wen yang dibawa Ani.
+! 工具 | gōngjù | alat
+! 小学 | xiǎoxué | sekolah dasar
+! 文具 | wénjù | alat tulis
+! 检查 | jiǎnchá | memeriksa
+! 昆明 | Kūnmíng | Kunming (kota)
+! 车站 | chēzhàn | terminal, stasiun
+! 同事 | tóngshì | rekan kerja
+! 行李 | xíngli | koper, bagasi
+
+去村子的路很难走。 | Jalan ke desa itu sangat sulit dilalui.
+有一段路被山体滑坡断了，路上堆着很多大石头，挡住了汽车。 | Satu bagian jalan terputus karena longsor; banyak batu besar menumpuk dan menghalangi bus.
+司机说这段路已经关闭了，大家只{zhǐ}好下车，背着东西翻过一座小山。 | Sopir bilang jalan ini sudah ditutup; semua orang terpaksa turun dan memanggul barang melintasi sebuah bukit kecil.
+走到一半，忽然下起了大雨，大家急忙躲到一块大石头下面。 | Di tengah jalan, tiba-tiba hujan lebat turun; semua orang buru-buru berlindung di bawah sebuah batu besar.
+山上有小石头滚下来，舅舅大声喊：“别站在那里！靠着石头！” | Batu-batu kecil berguguran dari atas gunung; Paman berteriak keras, "Jangan berdiri di sana! Merapat ke batu!"
+等雨停了，他们才{cái}继续往上爬。 | Setelah hujan berhenti, barulah mereka melanjutkan mendaki.
+! 石头 | shítou | batu
+! 司机 | sījī | sopir
+! 背 | bēi | memanggul
+! 座 | zuò | kata satuan untuk gunung
+! 忽然 | hūrán | tiba-tiba
+! 急忙 | jímáng | buru-buru
+! 喊 | hǎn | berteriak
+! 继续 | jìxù | melanjutkan
+! 爬 | pá | mendaki
+
+村子里的人家分布在山上各个地方，隔得很远。 | Rumah-rumah penduduk desa tersebar di berbagai tempat di gunung, berjauhan satu sama lain.
+舅舅先给大家分配了工作：男的跟他去咖啡园种{zhòng}树，女的去小学帮忙。 | Paman lebih dulu membagi tugas: yang laki-laki ikut dia ke kebun kopi menanam pohon, yang perempuan pergi membantu di sekolah dasar.
+大家分别以后，大文就跟着舅舅动手干活了。 | Setelah berpisah, Da Wen pun ikut Paman mulai bekerja.
+他们先在山坡上种{zhòng}一排一排的树，用来防止再次发生山体滑坡，然后再种{zhòng}小咖啡树。 | Mereka lebih dulu menanam barisan-barisan pohon di lereng untuk mencegah longsor lagi, baru kemudian menanam pohon kopi kecil.
+每一棵小树都要用木头固定好，防风吹倒{dǎo}。 | Setiap pohon kecil harus diikat kuat pada kayu agar tidak tumbang tertiup angin.
+大文以前没有干过{guo}农活，一天_下来，手上全是泡，可是他一句也没有抱怨。 | Da Wen belum pernah bekerja di ladang; seharian bekerja, tangannya penuh lepuh, tapi dia tidak mengeluh sepatah kata pun.
+! 人家 | rénjiā | rumah tangga, keluarga
+! 干活 | gànhuó | bekerja (fisik)
+! 山坡 | shānpō | lereng gunung
+! 排 | pái | barisan
+! 棵 | kē | kata satuan untuk pohon
+! 木头 | mùtou | kayu
+! 农活 | nónghuó | pekerjaan ladang
+! 泡 | pào | lepuh
+
+安妮在小学教孩子们汉语和印度尼西亚语。 | Ani mengajar anak-anak di sekolah dasar bahasa Mandarin dan bahasa Indonesia.
+学校很小，只{zhǐ}有一个老师，四十个学生分在两个班里。 | Sekolahnya sangat kecil, hanya ada seorang guru; empat puluh murid terbagi dalam dua kelas.
+孩子们的反应特别快，安妮教一遍，他们就能反复地{de}说给对方听，还{hái}互相改正发音。 | Reaksi anak-anak sangat cepat; Ani mengajar sekali, mereka sudah bisa mengulang-ulang mengucapkannya kepada teman, bahkan saling membetulkan pelafalan.
+下课的时候，一个小女孩给安妮递了一个鸡蛋：“老师，这是我家的鸡下的，给你吃。” | Saat istirahat, seorang gadis kecil menyodorkan sebutir telur kepada Ani, "Bu guru, ini telur dari ayam di rumahku, untuk Ibu."
+安妮感动得一句也说不出来，只{zhǐ}觉得这是她收到过{guo}的最动人的礼物。 | Ani begitu terharu sampai tak bisa berkata sepatah pun; dia hanya merasa ini hadiah paling mengharukan yang pernah dia terima.
+那个老师告诉安妮，学校的电脑坏了一年了，因为负担不起，一直没有修。 | Guru itu memberi tahu Ani bahwa komputer sekolah sudah rusak setahun; karena tidak sanggup menanggung biayanya, belum pernah diperbaiki.
+! 印度尼西亚语 | Yìndùníxīyàyǔ | bahasa Indonesia
+! 对方 | duìfāng | pihak lain, lawan bicara
+! 互相 | hùxiāng | saling
+! 发音 | fāyīn | pelafalan
+! 女孩 | nǚhái | anak perempuan
+! 鸡蛋 | jīdàn | telur ayam
+! 鸡 | jī | ayam
+! 礼物 | lǐwù | hadiah
+! 坏 | huài | rusak
+
+晚上，安妮把这件事告诉了大文。 | Malamnya, Ani menceritakan hal ini kepada Da Wen.
+大文第二天就去了学校，发挥了自己的特长：他把电脑修好了，还{hái}搞了一个小网络，让学校跟村委会可以共享网络。 | Keesokan harinya Da Wen pergi ke sekolah dan mengerahkan keahliannya: dia memperbaiki komputer itu, bahkan membuat jaringan kecil agar sekolah dan kantor desa bisa berbagi satu jaringan internet.
+他还{hái}帮舅舅改进了卖咖啡的网站，让村里每家的咖啡都可以在上面卖。 | Dia juga membantu Paman memperbaiki situs penjualan kopi, agar kopi dari setiap keluarga di desa bisa dijual di situ.
+舅舅说：“村子的收入主要由咖啡构成，有了这个网站，大家的生活会改善很多。” | Paman berkata, "Pendapatan desa terutama terdiri dari kopi; dengan situs ini, kehidupan semua orang akan jauh membaik."
+! 特长 | tècháng | keahlian
+! 村委会 | cūnwěihuì | kantor/pengurus desa
+! 网站 | wǎngzhàn | situs web
+! 收入 | shōurù | pendapatan
+! 由 | yóu | oleh, dari
+
+最后一天，村里的人请志愿者们吃饭。 | Hari terakhir, penduduk desa mengundang para relawan makan.
+桌子上都是山里的菜，舅舅说这些野菜含有很多对身体好的东西。 | Di meja penuh masakan pegunungan; Paman bilang sayuran liar ini mengandung banyak zat yang baik untuk tubuh.
+村长站起来讲话，感谢大家的付出，还{hái}说他已经把路的问题反映给了县里，县里答应下个月就修。 | Kepala desa berdiri berpidato, berterima kasih atas pengorbanan semua orang, juga bilang dia sudah melaporkan masalah jalan ke kabupaten, dan kabupaten berjanji memperbaikinya bulan depan.
+大家都热烈地{de}鼓掌。 | Semua orang bertepuk tangan dengan meriah.
+有一位八十多岁的老奶奶也来了，大文急忙过去扶她坐下。 | Seorang nenek berusia delapan puluh lebih juga datang; Da Wen bergegas menghampiri dan memapahnya duduk.
+老奶奶拉着他的手说：“你们城里人来访问我们，我们永远记得。” | Nenek itu menggenggam tangannya dan berkata, "Kalian orang kota datang mengunjungi kami; kami akan selalu mengingatnya."
+! 野菜 | yěcài | sayuran liar
+! 村长 | cūnzhǎng | kepala desa
+! 县 | xiàn | kabupaten
+! 热烈 | rèliè | meriah
+! 奶奶 | nǎinai | nenek
+! 永远 | yǒngyuǎn | selamanya
+
+离开的时候，孩子们都来送他们，很多孩子哭了。 | Saat mereka pergi, anak-anak datang mengantar; banyak yang menangis.
+安妮也很难过，她不喜欢分离。 | Ani juga sangat sedih; dia tidak suka perpisahan.
+那个送鸡蛋的小女孩跑过来，大声说：“老师，明年你还{hái}来吗？” | Gadis kecil yang memberi telur itu berlari menghampiri dan berkata keras, "Bu guru, tahun depan Ibu datang lagi?"
+安妮说：“我一定来。你们在等待我，我也会在北京想你们。” | Ani berkata, "Pasti datang. Kalian menungguku, aku juga akan merindukan kalian di Beijing."
+回去的路上，大家在汽车上分享这几天的照片。 | Dalam perjalanan pulang, semua orang saling berbagi foto beberapa hari itu di bus.
+王总说：“明年，我们还{hái}要再来。” | Direktur Wang berkata, "Tahun depan, kita akan datang lagi."
+! 北京 | Běijīng | Beijing
+? Apa tujuan kegiatan sukarela perusahaan Da Wen? | *Membantu desa paman Ani membangun kembali kebun kopi | Liburan ke Yunnan | Membuka kantor baru | Membeli kopi murah
+? Mengapa pohon-pohon ditanam berbaris di lereng lebih dulu? | *Untuk mencegah longsor lagi | Untuk dijual | Untuk menghias desa | Untuk tempat berteduh
+? Apa yang dilakukan Da Wen di sekolah? | *Memperbaiki komputer dan membuat jaringan kecil | Mengajar bahasa Inggris | Mengecat dinding | Membangun kelas baru
