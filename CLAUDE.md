@@ -57,6 +57,12 @@ Cerita per bab ada di `scripts/readings/bab<level>.txt` dengan id `b<level>-<bab
 cerita memakai minimal 60% kata babnya. Cerita satu tingkat bersambung (tokoh yang sama), dan kosakatanya
 boleh dari seluruh tingkat itu karena bab HSK disusun per topik, bukan berurutan. Setelah menulis, jalankan juga
 `node scripts/check-pinyin.js <cedict.json>` (nama tokoh pun dicek; 安妮 = Ānnī).
+Uji juga meminta panjang minimal cerita bab HSK 4/5/6: 580/900/1350 hanzi (target ±700/1000/1500, setara teks
+buku pelajaran). Jebakan pemotongan yang sering muncul: `有_时候`, `那天_下午` (天下 = HSK 6), `X十_分钟`,
+`才_能`, 没 → 没有, 杯/瓶/袋/箱/盒/桌 tidak ada di kamus sebagai satuan (ganti kalimat atau pakai glosarium),
+`成` tunggal dianggap HSK 6 (说成/换成 → ubah kalimat), `学会` = HSK 6. Draf boleh ditaruh di
+`scripts/readings/draft/` (tidak ikut dibangun) lalu dipindah bila semua bab sudah lengkap, karena uji
+meminta setiap bab dalam satu tingkat punya cerita.
 
 ## Latihan, ujian, widget
 

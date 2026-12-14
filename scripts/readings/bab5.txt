@@ -3922,3 +3922,119 @@
 ? Mengapa Ani merasa tidak enak saat mencium aroma kopi? | *Karena dia sedang hamil | Karena kopinya basi | Karena dia sedang flu | Karena kopinya terlalu pahit
 ? Apa isi poin kedua dari catatan dokter? | *Kurangi minum kopi | Banyak berolahraga | Jangan bekerja | Makan banyak daging
 ? Bagaimana Da Wen dan Ani membagi tugas lebih lanjut? | *Ani mengurus studi dan anak, Da Wen mengurus perusahaan dan Ani | Da Wen mengurus anak | Ani berhenti kuliah | Nenek mengurus perusahaan
+
+@ b5-45 | 新的开始 | Awal yang baru
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 姥姥 | lǎolao | nenek (dari pihak ibu)
+! 姥爷 | lǎoye | kakek (dari pihak ibu)
+! 美子 | Měizǐ | Miko (nama orang)
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 北京 | Běijīng | Beijing
+! 汉族 | Hànzú | suku Han
+十月的一个晚上，北京下了那年秋天的第一场雨。 | Pada suatu malam di bulan Oktober, Beijing diguyur hujan pertama musim gugur tahun itu.
+安妮的肚子忽然疼了起来。 | Perut Ani tiba-tiba terasa sakit.
+医生早已说过{guo}，孩子随时可能出生，所以东西早就准备好了。 | Dokter sudah lama bilang bayinya bisa lahir kapan saja, jadi barang-barang sudah lama disiapkan.
+大文随手拿起包，扶着安妮下楼，妈妈跟在后面。 | Da Wen menyambar tas begitu saja, memapah Ani turun tangga, ibu mengikuti di belakang.
+妈妈七月就来了北京，至今已经住了三个月。 | Ibu sudah datang ke Beijing sejak Juli, sampai sekarang sudah tinggal tiga bulan.
+她说：“万一路上堵车怎么办？”大文说：“别担心，我早就查好了路，走小路只{zhǐ}要十五_分钟。” | Dia berkata, "Bagaimana kalau di jalan macet?" Da Wen berkata, "Jangan khawatir, aku sudah lama memeriksa rutenya; lewat jalan kecil hanya lima belas menit."
+! 肚子 | dùzi | perut
+! 疼 | téng | sakit
+! 出生 | chūshēng | lahir
+! 扶 | fú | memapah
+! 堵车 | dǔchē | macet
+
+到了医院，医生检查以后说一切正常。 | Sampai di rumah sakit, dokter memeriksa dan bilang semuanya normal.
+可是安妮在产房里整整待{dāi}了十个小时。 | Namun Ani berada di ruang bersalin selama sepuluh jam penuh.
+大文在门外走来走去，似乎比安妮还{hái}紧张。 | Da Wen mondar-mandir di luar pintu, tampaknya lebih tegang daripada Ani.
+姥姥姥爷也来了，姥爷通常晚上九点就睡觉，那天却一直坐在走廊里，什么也不说。 | Nenek dan Kakek juga datang; Kakek biasanya tidur pukul sembilan malam, tapi hari itu terus duduk di lorong tanpa berkata sepatah pun.
+早上六点，产房里传来了孩子的哭声。 | Pukul enam pagi, dari ruang bersalin terdengar tangisan bayi.
+随后，护士抱着一个小小的女孩走了出来：“恭喜，是个女儿，母女平安！” | Kemudian, seorang perawat keluar menggendong seorang bayi perempuan mungil, "Selamat, anak perempuan, ibu dan anak selamat!"
+! 医院 | yīyuàn | rumah sakit
+! 检查 | jiǎnchá | memeriksa
+! 一切 | yíqiè | semuanya
+! 正常 | zhèngcháng | normal
+! 产房 | chǎnfáng | ruang bersalin
+! 走廊 | zǒuláng | lorong
+! 哭声 | kūshēng | tangisan
+! 护士 | hùshi | perawat
+! 女孩 | nǚhái | anak perempuan
+! 恭喜 | gōngxǐ | selamat
+! 母女 | mǔnǚ | ibu dan anak perempuan
+! 平安 | píng'ān | selamat
+
+孩子很小，总共只{zhǐ}有三公斤，小于一般的孩子，可是哭的声音很大。 | Bayinya sangat kecil, totalnya hanya tiga kilogram, lebih kecil dari bayi pada umumnya, tapi suara tangisnya sangat keras.
+姥爷看了一眼，说：“这孩子以后一定能说两种语言，你听她的声音，多有力！” | Kakek melihat sekilas dan berkata, "Anak ini nanti pasti bisa dua bahasa; dengar suaranya, betapa kuatnya!"
+大家都笑了。 | Semua orang tertawa.
+大文抱着女儿，手都在抖。 | Da Wen menggendong putrinya, tangannya pun gemetar.
+山山在他怀里哭了一会儿，声音逐渐小了，最后安安静静地{de}睡着{zháo}了，小手还{hái}紧紧地{de}抓着大文的手指。 | Shanshan menangis sebentar dalam pelukannya; suaranya perlahan mengecil, akhirnya dia tertidur dengan tenang, tangan mungilnya masih erat menggenggam jari Da Wen.
+! 怀 | huái | pelukan
+! 安静 | ānjìng | tenang
+! 手指 | shǒuzhǐ | jari tangan
+他说：“这是我头一次觉得，自己的手这么大，她这么小。” | Dia berkata, "Ini pertama kalinya aku merasa tanganku begitu besar dan dia begitu kecil."
+! 公斤 | gōngjīn | kilogram
+! 一般 | yìbān | pada umumnya
+! 语言 | yǔyán | bahasa
+! 抖 | dǒu | gemetar
+
+给孩子起名字是全家最大的问题。 | Memberi nama bayi menjadi masalah terbesar seluruh keluarga.
+姥爷说，依据中国的习惯，名字应当有一个好的意思；妈妈说，名字要让印度尼西亚的亲人也容易叫。 | Kakek bilang, menurut kebiasaan Tiongkok, nama harus punya arti yang baik; Ibu bilang nama itu harus mudah dipanggil oleh kerabat di Indonesia juga.
+大家讨论了一个星期，列了总共二十多个名字，有甲方案，有乙方案，最后依然没有决定。 | Semua orang berdiskusi seminggu, mencatat lebih dari dua puluh nama, ada rencana A, ada rencana B, tapi tetap belum memutuskan.
+最后，安妮说：“要不叫她‘山山’吧。 | Akhirnya Ani berkata, "Bagaimana kalau kita namai dia 'Shanshan'.
+要不是那些山，就没有咖啡；要不是咖啡，我跟大文也许早已分开了。” | Kalau bukan karena gunung-gunung itu, tidak akan ada kopi; kalau bukan karena kopi, aku dan Da Wen mungkin sudah lama berpisah."
+大家都同意了。 | Semua orang setuju.
+中文名字叫“大山山”，印度尼西亚名字叫“Shanti”，意思是“平安”。 | Nama Mandarinnya "Da Shanshan", nama Indonesianya "Shanti", artinya "damai".
+! 习惯 | xíguàn | kebiasaan
+! 亲人 | qīnrén | kerabat
+! 讨论 | tǎolùn | berdiskusi
+! 列 | liè | mencatat, mendaftar
+! 方案 | fāng'àn | rencana
+! 分开 | fēnkāi | berpisah
+! 同意 | tóngyì | setuju
+! 中文 | Zhōngwén | bahasa Mandarin
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 大山山 | Dà Shānshan | Da Shanshan (nama bayi)
+
+一个月以后，大家为山山办了满月酒。 | Sebulan kemudian, semua orang mengadakan pesta sebulan untuk Shanshan.
+来的人很多，包括刘教授和赵教授在内，还{hái}有美子和她的男朋友，以及店里的老客人。 | Yang datang banyak sekali, termasuk Profesor Liu dan Profesor Zhao, juga Miko dan pacarnya, serta pelanggan lama toko.
+大家来自不同的国家，有汉族，有日本人，有印度尼西亚人，可是在这一天，他们似乎都成为了一家人。 | Semua datang dari negara yang berbeda: ada orang suku Han, orang Jepang, orang Indonesia; tapi hari itu mereka seolah-olah semua menjadi satu keluarga.
+正如那年运动会上那首歌里说的：“我们来自不同的地方，在这里成为一家人。” | Seperti lagu di pekan olahraga tahun itu, "Kita datang dari tempat yang berbeda, di sini menjadi satu keluarga."
+! 满月酒 | mǎnyuèjiǔ | pesta sebulan bayi
+! 刘 | Liú | Liu (nama keluarga)
+! 赵 | Zhào | Zhao (nama keluarga)
+! 日本人 | Rìběnrén | orang Jepang
+! 运动会 | yùndònghuì | pekan olahraga
+
+晚上，客人们走了，山山睡着{zháo}了。 | Malamnya para tamu pulang, Shanshan tertidur.
+安妮坐在窗前，想起自从她来到中国以后的日子。 | Ani duduk di depan jendela dan teringat hari-hari sejak dia datang ke Tiongkok.
+刚来的时候，她连一句完整的汉语都说不好，在机场把“学校”说错了，说的是“小笑”。 | Waktu baru datang, satu kalimat Mandarin yang utuh pun tidak bisa dia ucapkan dengan baik; di bandara dia salah mengucapkan "sekolah" menjadi "tawa kecil".
+后来，她的汉语逐步进步，交了朋友，读了硕士，又读了博士，开了自己的小店。 | Kemudian bahasa Mandarinnya perlahan maju; dia berteman, menyelesaikan S2, melanjutkan S3, dan membuka tokonya sendiri.
+她以为成功在于聪明，现在才{cái}知道，成功的秘密在于坚持，以及身边的人。 | Dulu dia mengira keberhasilan terletak pada kepintaran; sekarang baru dia tahu, rahasia keberhasilan terletak pada ketekunan, serta orang-orang di sekitarnya.
+一个_人的力量是有限的，因而我们需要家人和朋友。 | Kekuatan seseorang itu terbatas; karena itu kita membutuhkan keluarga dan teman.
+由此可见，学一门语言，跟语言无关的东西，往往更重要：勇气、耐心，还{hái}有爱。 | Dari situ terlihat bahwa dalam mempelajari sebuah bahasa, hal-hal yang tidak berkaitan dengan bahasa sering kali lebih penting: keberanian, kesabaran, dan cinta.
+! 机场 | jīchǎng | bandara
+! 硕士 | shuòshì | magister (S2)
+! 博士 | bóshì | doktor
+! 成功 | chénggōng | keberhasilan
+! 聪明 | cōngming | pintar
+! 秘密 | mìmì | rahasia
+! 坚持 | jiānchí | ketekunan
+! 门 | mén | kata satuan untuk bahasa
+! 往往 | wǎngwǎng | sering kali
+! 勇气 | yǒngqì | keberanian
+! 耐心 | nàixīn | kesabaran
+
+大文走过来，把一条毯子盖在她身上。 | Da Wen menghampiri dan menyelimutinya dengan selembar selimut.
+“在想什么？” | "Sedang memikirkan apa?"
+“在想，一旦开始了，就不要停。” | "Sedang berpikir, begitu sudah dimulai, jangan berhenti."
+大文笑了：“总之，我们的故事才{cái}刚刚开始。” | Da Wen tersenyum, "Pokoknya, kisah kita baru saja dimulai."
+窗外，雨停了，北京的夜空里，有一颗唯一的星星，亮亮的，好像在对山山微笑。 | Di luar jendela hujan telah berhenti; di langit malam Beijing ada satu-satunya bintang, terang benderang, seolah-olah tersenyum kepada Shanshan.
+! 毯子 | tǎnzi | selimut
+! 盖 | gài | menyelimuti
+! 夜空 | yèkōng | langit malam
+! 颗 | kē | kata satuan untuk bintang
+! 星星 | xīngxing | bintang
+! 亮 | liàng | terang
+? Berapa lama Ani berada di ruang bersalin? | *Sepuluh jam penuh | Dua jam | Satu hari | Lima belas menit
+? Mengapa bayi itu dinamai "Shanshan"? | *Karena gunung-gunung yang menghasilkan kopi mempertemukan keluarga mereka | Karena Kakek memilihnya | Karena lahir di gunung | Karena nama artis terkenal
+? Menurut Ani, apa rahasia keberhasilan? | *Ketekunan dan orang-orang di sekitarnya | Kepintaran | Uang | Keberuntungan

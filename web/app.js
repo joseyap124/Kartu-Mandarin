@@ -698,7 +698,7 @@ function flashView(d) {
     wrap.classList.add(ok ? 'sw-r' : 'sw-l', ok ? 'out-r' : 'out-l');
     wrap.insertAdjacentHTML('beforeend', `<div class="stamp ${ok ? 'yes' : 'no'}" aria-hidden="true">${ok ? '✓ Sudah tahu' : '↺ Masih dipelajari'}</div>`);
     $(ok ? '#yes' : '#no')?.classList.add('hit');
-    pending = { run: next, t: setTimeout(next, 540) };
+    pending = { run: next, t: setTimeout(next, 280) };
   };
   const undo = () => {
     settle();

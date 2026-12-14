@@ -44,6 +44,7 @@ export const ALLOW = {
   '着花|zhe5 hua1': '散发着 + 花香',
   '地上|de5 shang4': '有序地 + 上车',
   '美的|mei3 de5': '美 + 的',
+  '一二零|yao1 er4 ling2': 'nomor telepon 120: 一 dibaca yāo',
 };
 
 
