@@ -221,7 +221,7 @@
 
 真正的大事在周日晚上。 | Peristiwa besar yang sesungguhnya terjadi pada Minggu malam.
 刘军在一家饭馆订了一个大房间，请了两家所有的亲属。 | Liu Jun memesan sebuah ruangan besar di sebuah restoran dan mengundang semua kerabat kedua keluarga.
-他的女朋友小雨是一位少儿_英文老师，长得很秀气，说话轻轻的。 | Pacarnya, Xiaoyu, seorang guru bahasa Inggris untuk anak-anak; wajahnya manis dan bicaranya lembut.
+他的女朋友小雨是一位少儿外语老师，长得很秀气，说话轻轻的。 | Pacarnya, Xiaoyu, seorang guru bahasa asing untuk anak-anak; wajahnya manis dan bicaranya lembut.
 她以为今天只是普通的家庭聚会，一点儿也不知道要发生什么。 | Dia mengira hari ini hanyalah pertemuan keluarga biasa, sama sekali tidak tahu apa yang akan terjadi.
 吃到一半，灯突然暗了，音乐响了起来。 | Di tengah makan, lampu tiba-tiba meredup dan musik mulai mengalun.
 刘军穿着军装走到小雨面前，单膝跪下，拿出了一枚戒指。 | Liu Jun berjalan dalam seragam militer ke hadapan Xiaoyu, berlutut dengan satu kaki, dan mengeluarkan sebuah cincin.
@@ -258,6 +258,126 @@
 ! 当事人 | dāngshìrén | orang yang bersangkutan
 ! 后座 | hòuzuò | kursi belakang
 ! 布 | bù | kain
-? Apa pekerjaan Liu Jun? | *Tentara | Guru bahasa Inggris | Dokter | Pedagang
+? Apa pekerjaan Liu Jun? | *Tentara | Guru bahasa asing | Dokter | Pedagang
 ? Mengapa Nenek Buyut ingin tinggal di panti jompo? | *Dia takut kesepian dan ingin punya teman | Rumahnya akan dijual | Anak-anaknya memaksanya | Dia sakit parah
 ? Apa yang terjadi pada Minggu malam di restoran? | *Liu Jun melamar Xiaoyu | Nenek Buyut berulang tahun | Bibi dan Paman bertengkar | Ani mengumumkan kehamilan
+
+@ b6-03 | 半夜发烧 | Demam tengah malam
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 美子 | Měizǐ | Miko (nama orang)
+! 太奶奶 | tàinǎinai | nenek buyut
+五月底的一个晚上，山山突然发起了高烧。 | Pada suatu malam di akhir Mei, Shanshan tiba-tiba demam tinggi.
+晚饭的时候她还{hái}好好的，吃了半碗米粥，还{hái}对着大文笑。 | Saat makan malam dia masih baik-baik saja; dia makan setengah mangkuk bubur dan masih tersenyum kepada Da Wen.
+到了十一点，安妮去看她，发现她的脸红红的，摸一下额头，烫得吓人。 | Pukul sebelas, Ani menengoknya dan mendapati wajahnya merah; ketika dahinya disentuh, panasnya menakutkan.
+体温计一量，三十九度五。 | Begitu diukur dengan termometer, suhunya tiga puluh sembilan koma lima derajat.
+安妮的手都在抖：“怎么办？她才{cái}七个月！” | Tangan Ani sampai gemetar, "Bagaimana ini? Dia baru tujuh bulan!"
+大文虽然也很紧张，但比她冷静一点儿：“别急，咱们马上去医院，儿童医院的儿科晚上也有医生。” | Meskipun juga sangat tegang, Da Wen sedikit lebih tenang daripada dia, "Jangan panik, kita segera ke rumah sakit; poli anak di rumah sakit anak juga ada dokter pada malam hari."
+! 米粥 | mǐzhōu | bubur nasi
+! 吃奶 | chīnǎi | menyusu
+! 额头 | étóu | dahi
+! 烫 | tàng | panas sekali
+! 体温计 | tǐwēnjì | termometer
+! 抖 | dǒu | gemetar
+
+半夜十二点的医院，比安妮想的热闹得多。 | Rumah sakit pada tengah malam jauh lebih ramai daripada yang Ani bayangkan.
+儿科门口坐满了抱着孩子的父母，有的孩子在哭，有的孩子在咳嗽。 | Di depan poli anak penuh dengan orang tua yang menggendong anak; ada anak yang menangis, ada yang batuk.
+护士说，最近天气变化大，得流感的孩子特别多，患者一天比一天多。 | Perawat berkata, akhir-akhir ini cuaca sangat berubah-ubah, anak yang terkena flu sangat banyak, dan pasien makin hari makin banyak.
+她让大家都戴上口罩，因为流感是传染病，很容易互相传染。 | Dia menyuruh semua orang memakai masker, karena flu adalah penyakit menular yang mudah menular satu sama lain.
+大文把山山抱在怀里，让她的头靠在自己的肩膀上。 | Da Wen menggendong Shanshan di pelukannya dan menyandarkan kepalanya di bahunya.
+山山闭着眼睛，小嘴一张一张的，呼吸很快，看得出来她全身都很不适。 | Shanshan memejamkan mata; mulut kecilnya membuka-tutup dan napasnya cepat; terlihat seluruh tubuhnya merasa tidak nyaman.
+安妮看着她，心里难受极了，恨不得生病的是自己。 | Ani memandanginya dengan hati sangat pedih; dia berharap sekali dirinyalah yang sakit.
+! 流感 | liúgǎn | flu
+! 咳嗽 | késou | batuk
+! 口罩 | kǒuzhào | masker
+! 呼吸 | hūxī | bernapas
+! 恨不得 | hènbude | sangat berharap
+
+等了一个多小时，终于轮到他们了。 | Setelah menunggu lebih dari satu jam, akhirnya tiba giliran mereka.
+医生是个年轻的女医生，看上去也很累，但是说话很温和。 | Dokternya seorang dokter perempuan muda; dia juga tampak lelah, tapi bicaranya sangat lembut.
+她先问了几个问题：什么时候开始发烧的？有没有吐？吃奶怎么样？ | Dia terlebih dahulu mengajukan beberapa pertanyaan: kapan mulai demam? Apakah muntah? Bagaimana minum susunya?
+然后她用小手电看了看山山的嗓子：“嗓子有点儿发炎。” | Lalu dia melihat tenggorokan Shanshan dengan senter kecil, "Tenggorokannya agak meradang."
+她又把耳朵贴在听诊器上，仔细地{de}听了听山山的肺。 | Dia lalu mendengarkan paru-paru Shanshan dengan teliti menggunakan stetoskop.
+安妮紧张地{de}问：“医生，不会是肺炎吧？” | Ani bertanya dengan tegang, "Dokter, bukan radang paru-paru, kan?"
+医生摇摇头：“肺没有问题，听起来很干净。应该是病毒感染，就是一般的流感。” | Dokter menggelengkan kepala, "Paru-parunya tidak bermasalah, terdengar bersih. Seharusnya ini infeksi virus, flu biasa saja."
+! 轮到 | lúndào | tiba giliran
+! 温和 | wēnhé | lembut, ramah
+! 手电 | shǒudiàn | senter
+! 嗓子 | sǎngzi | tenggorokan
+! 听诊器 | tīngzhěnqì | stetoskop
+
+医生说，这种病发病快，好得也快，一般三五天就退烧了。 | Dokter berkata, penyakit seperti ini cepat munculnya dan cepat sembuhnya; biasanya dalam tiga sampai lima hari demamnya turun.
+她开了一种退烧药，告诉他们怎么服用：体温超过三十八度五才{cái}吃，两次之间至少隔四个小时。 | Dia meresepkan obat penurun demam dan memberi tahu cara meminumnya: diminum hanya bila suhu di atas tiga puluh delapan koma lima, dan jarak antara dua kali minum setidaknya empat jam.
+“别的药先不用吃，是药三分毒，孩子越小越要小心。” | "Obat lain belum perlu diminum; setiap obat ada racunnya, makin kecil anaknya makin harus hati-hati."
+她又提醒他们：要是孩子呼吸很困难，或者一直不吃不喝，就要马上回来。 | Dia juga mengingatkan mereka: kalau anaknya sangat sulit bernapas, atau terus tidak mau makan dan minum, harus segera kembali.
+最后，医生看了看山山的病历，说：“孩子发育得很好，身高体重都正常。” | Terakhir, dokter melihat rekam medis Shanshan dan berkata, "Anaknya tumbuh dengan sangat baik; tinggi dan berat badannya normal semua."
+大文不放心地{de}问：“她是不是有点儿胖？她奶奶说她太胖了。” | Da Wen bertanya dengan cemas, "Apakah dia agak gemuk? Neneknya bilang dia terlalu gemuk."
+医生笑了：“七个月的孩子，胖一点儿很正常，这跟肥胖是两回事。” | Dokter tertawa, "Anak tujuh bulan agak gemuk itu sangat normal; ini lain hal dengan obesitas."
+! 退烧 | tuìshāo | demam turun
+! 隔 | gé | berjarak
+! 病历 | bìnglì | rekam medis
+! 体重 | tǐzhòng | berat badan
+
+回到家，已经快三点了。 | Sampai di rumah, sudah hampir pukul tiga.
+吃了药以后，山山的体温慢慢降了下来，终于睡着了。 | Setelah minum obat, suhu Shanshan perlahan turun dan akhirnya dia tertidur.
+可是她只要一离开大人的怀，就醒过来哭。 | Namun begitu dia lepas dari pelukan orang dewasa, dia langsung terbangun dan menangis.
+大文只好抱着她坐在沙发上，一坐就是一夜。 | Da Wen terpaksa menggendongnya sambil duduk di sofa, dan duduk seperti itu sepanjang malam.
+早上，他的脖子和肩膀疼得动不了，连转头都困难。 | Paginya, leher dan bahunya begitu sakit sampai tidak bisa digerakkan; bahkan menoleh pun sulit.
+安妮问他：“哪个部位最疼？” | Ani bertanya kepadanya, "Bagian mana yang paling sakit?"
+大文指了指后脖子：“这儿，好像骨头都硬了。” | Da Wen menunjuk ke tengkuknya, "Di sini, rasanya seperti tulangnya pun jadi kaku."
+
+上午，爷爷奶奶听说山山病了，马上赶了过来。 | Pagi itu, Kakek dan Nenek mendengar Shanshan sakit dan segera bergegas datang.
+爷爷年轻的时候学过中医，最会按摩。 | Waktu muda, Kakek pernah belajar pengobatan Tiongkok dan paling pandai memijat.
+他让大文趴在床上，在他的肩膀上按了几下。 | Dia menyuruh Da Wen tengkurap di ranjang, lalu menekan bahunya beberapa kali.
+大文疼得大叫：“哎哟，爸，轻一点儿！” | Da Wen berteriak kesakitan, "Aduh, Pa, pelan sedikit!"
+爷爷摸了摸自己的白胡子，得意地{de}说：“疼就对了，疼过了才{cái}舒服。” | Kakek mengelus jenggot putihnya dan berkata dengan bangga, "Sakit berarti benar; setelah sakit baru terasa enak."
+按了二十_分钟，大文果然觉得轻松多了，脖子也能转了。 | Setelah dipijat dua puluh menit, Da Wen memang merasa jauh lebih ringan, dan lehernya pun bisa diputar.
+! 中医 | zhōngyī | pengobatan Tiongkok
+! 趴 | pā | tengkurap
+! 按 | àn | menekan
+! 哎哟 | āiyō | aduh
+! 爸 | bà | pa (ayah)
+
+吃午饭的时候，奶奶开始讲她的保健经验。 | Saat makan siang, Nenek mulai menceritakan pengalamannya menjaga kesehatan.
+她说，太奶奶九十多岁了，还{hái}那么健康，一是因为每天早睡早起，二是因为心情好。 | Dia berkata, Nenek Buyut sudah berusia sembilan puluh lebih dan masih begitu sehat; pertama karena setiap hari tidur dan bangun lebih awal, kedua karena suasana hatinya baik.
+爷爷却说：“长寿主要是靠基因，我们家的人都活得长。” | Kakek justru berkata, "Panjang umur itu terutama bergantung pada gen; orang di keluarga kita semuanya berumur panjang."
+奶奶不_同意：“基因再好，你天天喝酒，也没有用！你忘了前年你的肝出了问题？” | Nenek tidak setuju, "Sebagus apa pun gennya, kalau kamu minum arak setiap hari juga tidak ada gunanya! Kamu lupa dua tahun lalu hatimu bermasalah?"
+爷爷不说话了，低头吃饭。 | Kakek terdiam dan menunduk makan.
+原来两年前，爷爷因为喝酒太多，肝和肠胃都不太好，在医院住了半个月。 | Ternyata dua tahun lalu, karena terlalu banyak minum arak, hati dan pencernaan Kakek kurang baik, dan dia dirawat di rumah sakit selama setengah bulan.
+从那以后，奶奶就把家里的酒都藏起来了。 | Sejak saat itu, Nenek menyembunyikan semua arak di rumah.
+! 肠胃 | chángwèi | pencernaan (lambung dan usus)
+! 藏 | cáng | menyembunyikan
+
+下午，美子打电话来问山山怎么样了。 | Sore harinya, Miko menelepon menanyakan keadaan Shanshan.
+听说是流感，她松了一口气，然后神秘地{de}说：“我也有一件事要告诉你，我怀孕了！” | Mendengar bahwa itu flu, dia menghela napas lega, lalu berkata dengan misterius, "Aku juga punya satu kabar untukmu: aku hamil!"
+安妮高兴得差点儿跳起来：“真的？几个月了？” | Ani begitu senang sampai hampir melompat, "Sungguh? Sudah berapa bulan?"
+“两个多月。可是我最近每天都恶心，什么都吃不下，闻到油味就想吐。” | "Dua bulan lebih. Tapi akhir-akhir ini setiap hari aku mual, tidak bisa makan apa pun, mencium bau minyak langsung ingin muntah."
+安妮笑着说：“我那时候也一样，过了三个月就好了。不过你这几天别来我家，山山的病会传染。” | Ani berkata sambil tersenyum, "Aku dulu juga begitu; lewat tiga bulan langsung membaik. Tapi beberapa hari ini jangan datang ke rumahku; penyakit Shanshan bisa menular."
+美子说：“我知道，孕妇最怕感染了。” | Miko berkata, "Aku tahu, ibu hamil paling takut terkena infeksi."
+! 闻 | wén | mencium (bau)
+! 孕妇 | yùnfù | ibu hamil
+
+晚上，山山的烧退了，又开始对着大家笑。 | Malam harinya demam Shanshan turun, dan dia kembali tersenyum kepada semua orang.
+安妮坐在她的床边，想起了这两天的事。 | Ani duduk di samping ranjangnya dan teringat kejadian dua hari ini.
+她发现自己对孩子的健康知道得太少了：怎么量体温，什么时候该去医院，怎么急救，她都不太清楚。 | Dia menyadari dirinya terlalu sedikit tahu tentang kesehatan anak: cara mengukur suhu, kapan harus ke rumah sakit, bagaimana memberi pertolongan pertama, semuanya kurang dia pahami.
+她在网上找到了一个社区开的课，专门教父母儿童急救和传染病防治。 | Dia menemukan di internet sebuah kelas yang diadakan komunitas, khusus mengajari orang tua pertolongan pertama untuk anak serta pencegahan dan pengobatan penyakit menular.
+老师是一位退休的医生，以前在医院工作了三十年。 | Gurunya seorang dokter pensiunan yang dulu bekerja di rumah sakit selama tiga puluh tahun.
+上课的人里，有一位坐轮椅的妈妈，她的腿是小时候生病留下的残疾。 | Di antara peserta kelas ada seorang ibu yang duduk di kursi roda; kakinya cacat akibat penyakit yang dideritanya waktu kecil.
+她说：“我小时候患了一场病，那时候医疗条件不好，父母也不懂，耽误了。 | Dia berkata, "Waktu kecil aku menderita suatu penyakit; waktu itu fasilitas kesehatan kurang baik, orang tuaku juga tidak paham, jadi terlambat ditangani.
+所以我现在要多学一点儿，不能让我的孩子再吃这样的苦。” | Karena itu sekarang aku mau belajar lebih banyak; aku tidak boleh membiarkan anakku mengalami penderitaan seperti ini lagi."
+安妮听了，心里很感动，也很不是滋味。 | Mendengarnya, Ani sangat terharu sekaligus merasa getir.
+她马上报名，决定每个星期六都去上课。 | Dia mendaftar dan memutuskan untuk ikut kelas setiap hari Sabtu.
+! 社区 | shèqū | komunitas, lingkungan
+! 轮椅 | lúnyǐ | kursi roda
+! 医疗 | yīliáo | layanan kesehatan
+! 耽误 | dānwu | terlambat ditangani, tertunda
+! 滋味 | zīwèi | rasa (perasaan)
+
+那天夜里，大文又抱着山山在客厅走来走去，嘴里唱着一首小时候的歌。 | Malam itu, Da Wen kembali menggendong Shanshan sambil mondar-mandir di ruang tamu, menyanyikan sebuah lagu masa kecilnya.
+安妮问他：“你的脖子不疼了？” | Ani bertanya kepadanya, "Lehermu sudah tidak sakit?"
+大文说：“疼啊，可是她喜欢我抱着，我有什么办法？” | Da Wen berkata, "Sakit, tapi dia suka kugendong; apa lagi yang bisa kulakukan?"
+安妮笑了，心想：当了父母以后，人好像就不怕疼了。 | Ani tersenyum dan berpikir dalam hati: setelah menjadi orang tua, orang sepertinya tidak lagi takut sakit.
+? Menurut dokter, Shanshan sakit apa? | *Flu karena infeksi virus | Radang paru-paru | Keracunan makanan | Sakit perut
+? Mengapa leher dan bahu Da Wen sakit? | *Dia menggendong Shanshan sambil duduk semalaman | Dia jatuh di rumah sakit | Dia dipijat Kakek | Dia bekerja terlalu lama
+? Kabar apa yang disampaikan Miko kepada Ani? | *Miko hamil | Miko akan pindah | Miko juga sakit flu | Miko akan menikah
