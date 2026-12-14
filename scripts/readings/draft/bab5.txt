@@ -3609,3 +3609,107 @@
 ? Apa yang ditekankan Profesor Zhao sebelum sidang? | *Dosen akan menanyakan hakikat dan nilai penelitian | Presentasi harus singkat | Jangan memakai gambar | Harus berbahasa Inggris
 ? Apa kelemahan penelitian Ani menurut dirinya sendiri? | *Jumlah mahasiswa kurang banyak dan dari jenis kampus yang sama | Datanya hilang | Judulnya terlalu luas | Tidak ada kesimpulan
 ? Kabar apa yang Ani terima dari Lisa? | *Lisa akan menikah dan meminta Ani menjadi pendamping pengantin | Lisa akan datang ke Beijing | Lisa lulus kuliah | Lisa membuka kedai kopi
+
+@ b5-42 | 雅加达的婚礼 | Pernikahan di Jakarta
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 丽莎 | Lìshā | Lisa (nama orang)
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 雅加达 | Yǎjiādá | Jakarta
+! 爪哇 | Zhǎowā | Jawa
+十二月，安妮和大文飞到了雅加达。 | Bulan Desember, Ani dan Da Wen terbang ke Jakarta.
+这是大文第一次来印度尼西亚，出发以前，他办了很多手续，还{hái}在网上看了很多关于印度尼西亚的介绍。 | Ini pertama kalinya Da Wen datang ke Indonesia; sebelum berangkat dia mengurus banyak prosedur, juga membaca banyak pengenalan tentang Indonesia di internet.
+一下飞机，热空气就扑面而来。 | Begitu turun dari pesawat, udara panas langsung menerpa wajah.
+大文说：“北京现在是零下五度，这里是三十度，我的身体还{hái}处于冬天的状态！” | Da Wen berkata, "Beijing sekarang minus lima derajat, di sini tiga puluh derajat; tubuhku masih dalam keadaan musim dingin!"
+! 空气 | kōngqì | udara
+! 扑面而来 | pū miàn ér lái | menerpa wajah
+! 北京 | Běijīng | Beijing
+! 零下 | língxià | di bawah nol
+! 度 | dù | derajat
+
+雅加达的交通状况让大文非常吃惊。 | Kondisi lalu lintas Jakarta membuat Da Wen terkejut.
+路上有无数的摩托车，像河水一样流来流去，喇叭的响声从早到晚都没有停过{guo}。 | Di jalan ada sepeda motor tak terhitung jumlahnya, mengalir ke sana kemari seperti air sungai; bunyi klakson tidak berhenti dari pagi sampai malam.
+安妮说，这是大城市常见的现象，人口多，汽车多，是很多因素一起造成的。 | Ani bilang ini fenomena umum di kota besar; penduduk banyak, kendaraan banyak, disebabkan banyak faktor bersamaan.
+大文是做交通系统的，他认真地{de}观察了一个下午，说：“这里的形势跟北京十年前很像。北京能解决，雅加达也一定能。” | Da Wen yang bekerja di bidang sistem lalu lintas mengamati dengan serius sepanjang sore, lalu berkata, "Situasi di sini sangat mirip Beijing sepuluh tahun lalu. Beijing bisa mengatasinya, Jakarta pasti juga bisa."
+! 交通 | jiāotōng | lalu lintas
+! 吃惊 | chījīng | terkejut
+! 摩托车 | mótuōchē | sepeda motor
+! 河水 | héshuǐ | air sungai
+! 流 | liú | mengalir
+! 喇叭 | lǎba | klakson
+! 常见 | chángjiàn | umum, sering terlihat
+! 人口 | rénkǒu | penduduk
+! 系统 | xìtǒng | sistem
+
+婚礼以前，丽莎带安妮和大文去买衣服。 | Sebelum pernikahan, Lisa mengajak Ani dan Da Wen membeli pakaian.
+她们去了一个很大的市场，里面都是蜡染布，五颜六色，形状和样式非常多。 | Mereka pergi ke sebuah pasar yang sangat besar, isinya kain batik penuh warna; bentuk dan modelnya sangat banyak.
+丽莎说，每一种花的形状都有不同的意思，有的代表长寿，有的代表爱情。 | Lisa bilang setiap bentuk motif bunga punya arti berbeda; ada yang melambangkan panjang umur, ada yang melambangkan cinta.
+大文挑了一件蓝色的衬衫，上面的花纹很有特色。 | Da Wen memilih sebuah kemeja biru dengan motif yang sangat khas.
+卖布的老奶奶说，这种布是用手工画的，一件要画一个月，跟机器做的比，品质完全不一样。 | Nenek penjual kain bilang kain seperti ini dilukis dengan tangan, satu helai butuh sebulan, dan kualitasnya sama sekali berbeda dengan buatan mesin.
+! 市场 | shìchǎng | pasar
+! 蜡染 | làrǎn | batik
+! 布 | bù | kain
+! 长寿 | chángshòu | panjang umur
+! 爱情 | àiqíng | cinta
+! 蓝色 | lánsè | biru
+! 衬衫 | chènshān | kemeja
+! 花纹 | huāwén | motif
+! 奶奶 | nǎinai | nenek
+! 机器 | jīqì | mesin
+
+丽莎的婚礼是传统的爪哇形式，主题是“两个家庭成为一个家”。 | Pernikahan Lisa berbentuk adat Jawa tradisional, bertema "dua keluarga menjadi satu keluarga".
+每一个细节都很讲究：新娘头上的花，新郎手里的东西，家人站的位置，都有特别的意思。 | Setiap detailnya sangat diperhatikan: bunga di kepala pengantin wanita, benda di tangan pengantin pria, posisi berdiri keluarga, semuanya punya arti khusus.
+安妮当{dāng}伴娘，忙得没有时间吃饭。 | Ani menjadi pendamping pengantin, begitu sibuk sampai tidak sempat makan.
+大文站在客人中间，听着加美兰的音乐，看着眼前的情景，觉得像在看一部色彩很浓的电影。 | Da Wen berdiri di antara para tamu, mendengarkan musik gamelan dan memandang pemandangan di depannya; dia merasa seperti menonton film yang warnanya sangat pekat.
+! 传统 | chuántǒng | tradisional
+! 家庭 | jiātíng | keluarga
+! 讲究 | jiǎngjiu | sangat diperhatikan
+! 新娘 | xīnniáng | pengantin wanita
+! 新郎 | xīnláng | pengantin pria
+! 位置 | wèizhì | posisi
+! 伴娘 | bànniáng | pendamping pengantin wanita
+! 加美兰 | jiāměilán | gamelan
+! 电影 | diànyǐng | film
+
+婚礼进行到一半，天上忽然下起了大雨。 | Di tengah pernikahan, hujan lebat tiba-tiba turun.
+婚礼是在花园里举行的，大家都很着{zháo}急。 | Pernikahan diadakan di taman; semua orang sangat cemas.
+可是不到十_分钟，雨就停了，太阳出来了，天上还{hái}出现了彩虹。 | Namun kurang dari sepuluh menit, hujan berhenti, matahari muncul, bahkan pelangi tampak di langit.
+丽莎的奶奶说：“这是一个奇迹，老天也在祝福他们。” | Nenek Lisa berkata, "Ini sebuah keajaiban; langit pun memberkati mereka."
+奶奶已经九十岁了，大家都说她是家里最有智慧的人。 | Nenek sudah berusia sembilan puluh tahun; semua orang bilang dia orang paling bijak di keluarga.
+她拉着丽莎的手说：“结婚以后，物质的东西不是最重要的，两个_人要知道事情的轻重，互相理解。” | Dia menggenggam tangan Lisa dan berkata, "Setelah menikah, hal-hal materi bukanlah yang terpenting; kalian berdua harus bisa membedakan mana yang penting dan tidak, dan saling memahami."
+! 进行 | jìnxíng | berlangsung
+! 花园 | huāyuán | taman
+! 彩虹 | cǎihóng | pelangi
+! 祝福 | zhùfú | memberkati
+! 互相 | hùxiāng | saling
+! 理解 | lǐjiě | memahami
+
+婚礼以后，安妮带大文去了爪哇的一个咖啡园。 | Setelah pernikahan, Ani mengajak Da Wen ke sebuah kebun kopi di Jawa.
+园里的人介绍说，印度尼西亚的咖啡品种和种类都很多，这是印度尼西亚的一个大优势。 | Orang di kebun itu menjelaskan bahwa varietas dan jenis kopi Indonesia sangat banyak; ini salah satu keunggulan besar Indonesia.
+大文问了很多关于咖啡的问题：用途、价格、现状、以后的发展趋势。 | Da Wen menanyakan banyak hal tentang kopi: kegunaannya, harganya, kondisinya saat ini, dan tren perkembangannya ke depan.
+园主说，爪哇咖啡最大的特征是味道浓，酸味少。 | Pemilik kebun bilang ciri utama kopi Jawa adalah rasanya pekat dan sedikit asam.
+他们种{zhòng}咖啡不用对土地有害的东西，还{hái}保留了山上原有的大树，让咖啡树在树下慢慢地{de}长{zhǎng}。 | Mereka menanam kopi tanpa memakai bahan yang merusak tanah, juga mempertahankan pohon-pohon besar asli di gunung, membiarkan pohon kopi tumbuh perlahan di bawahnya.
+这样做需要更多的人力，收的咖啡也少一点儿，可是总体来说，咖啡的品质更好，整体的环境也更健康。 | Cara ini butuh lebih banyak tenaga manusia, panen kopinya pun sedikit lebih sedikit, tapi secara keseluruhan mutu kopinya lebih baik, lingkungan secara utuh juga lebih sehat.
+园主笑着说：“我们做的不只{zhǐ}是生意，也是保护山的工作，这两种性质的事情应该放在一起。” | Pemilik kebun tersenyum dan berkata, "Yang kami lakukan bukan hanya usaha, tapi juga pekerjaan melindungi gunung; dua hal yang sifatnya berbeda ini seharusnya berjalan bersama."
+他还{hái}说，有的游客来了以后乱扔东西，这种行为让他很生气；可是也有很多年轻人来学习，对新事物很感兴趣。 | Dia juga bilang ada wisatawan yang datang lalu membuang sampah sembarangan, perilaku seperti itu membuatnya sangat marah; tapi banyak juga anak muda yang datang belajar dan sangat tertarik pada hal-hal baru.
+! 园主 | yuánzhǔ | pemilik kebun
+! 酸 | suān | asam
+! 土地 | tǔdì | tanah
+! 环境 | huánjìng | lingkungan
+! 健康 | jiànkāng | sehat
+! 生意 | shēngyi | usaha
+! 保护 | bǎohù | melindungi
+! 游客 | yóukè | wisatawan
+! 扔 | rēng | membuang
+! 感兴趣 | gǎn xìngqù | tertarik
+回到酒店，他对安妮说：“我有一个想法。我们可以试试一种新的模式：把印度尼西亚的咖啡带到北京，把云南的咖啡带到雅加达。 | Kembali ke hotel, dia berkata kepada Ani, "Aku punya gagasan. Kita bisa mencoba sebuah model baru: membawa kopi Indonesia ke Beijing, dan membawa kopi Yunnan ke Jakarta.
+两个地方都有很好的资源，我们有实力把它们连在一起。” | Kedua tempat punya sumber daya yang sangat baik; kita punya kemampuan untuk menghubungkannya."
+安妮看着他，说：“事实上，我也是这么想的。” | Ani memandangnya dan berkata, "Sebenarnya, aku juga berpikir begitu."
+! 咖啡园 | kāfēiyuán | kebun kopi
+! 价格 | jiàgé | harga
+! 发展 | fāzhǎn | perkembangan
+! 酒店 | jiǔdiàn | hotel
+! 云南 | Yúnnán | Yunnan (provinsi)
+? Apa yang membuat Da Wen terkejut di Jakarta? | *Kondisi lalu lintas dengan banyak sepeda motor | Makanannya pedas | Bahasa Indonesianya | Gedung-gedung tinggi
+? Apa yang terjadi di tengah pernikahan? | *Hujan lebat lalu berhenti dan muncul pelangi | Listrik padam | Pengantin terlambat | Musik berhenti
+? Apa gagasan Da Wen setelah mengunjungi kebun kopi? | *Saling membawa kopi Indonesia ke Beijing dan kopi Yunnan ke Jakarta | Membuka hotel | Pindah ke Jakarta | Menanam kopi di Beijing
