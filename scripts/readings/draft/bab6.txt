@@ -2782,3 +2782,167 @@
 ? Apa yang dilakukan toko "Kopi di Tengah Gunung"? | *Meniru kemasan dan nama "Kopi dari Gunung" | Membeli kopi dari Da Wen | Membuka cabang di Jakarta | Menyumbang ke sekolah desa
 ? Mengapa Da Wen menolak perusahaan investasi dari Jakarta? | *Kebun kopi desa tidak cukup untuk seratus kedai | Hasan tidak menyukainya | Mereka meminta harga terlalu murah | Ani tidak setuju
 ? Bagaimana dana untuk anak-anak desa dikumpulkan? | *Satu yuan dari setiap bungkus kopi yang terjual | Dari ganti rugi toko palsu | Dari tabungan Shanshan | Dari pinjaman bank
+
+@ b6-21 | 等雨 | Menunggu Hujan
+五一放假，安妮和大文带着山山，第一次一起去云南的村子。 | Saat libur Hari Buruh, Ani dan Da Wen membawa Shanshan, untuk pertama kalinya pergi bersama ke desa di Yunnan.
+飞机快到昆明的时候，安妮让山山看窗外：下面是一片一片的山，山和山之间，是很深的沟。 | Ketika pesawat hampir tiba di Kunming, Ani menyuruh Shanshan melihat ke luar jendela: di bawah ada gunung-gunung yang berderet, dan di antara gunung-gunung itu ada lembah-lembah yang dalam.
+大文说：“云南大部分地方都是高原，地形很复杂，有高山，有平地，也有草原。” | Da Wen berkata, "Sebagian besar Yunnan adalah dataran tinggi, topografinya rumit: ada gunung tinggi, tanah datar, juga padang rumput."
+山山听不懂，只是拍着手说：“山！好多山！” | Shanshan tidak mengerti, hanya bertepuk tangan dan berkata, "Gunung! Banyak gunung!"
+! 五一 | Wǔ-Yī | Hari Buruh (1 Mei)
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama anak)
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 昆明 | Kūnmíng | Kunming (kota)
+! 窗外 | chuāngwài | luar jendela
+! 片 | piàn | kata satuan untuk hamparan
+! 复杂 | fùzá | rumit
+! 平地 | píngdì | tanah datar
+! 拍 | pāi | menepuk
+
+他们在昆明住了一个晚上，第二天去了博物馆。 | Mereka menginap semalam di Kunming, dan keesokan harinya pergi ke museum.
+博物馆里有一个很大的恐龙化石，比两层楼还{hái}高。 | Di museum ada fosil dinosaurus yang sangat besar, lebih tinggi daripada gedung dua lantai.
+讲解员说，云南的地质很特别，几亿年以前，这里有很多恐龙。 | Pemandu menjelaskan bahwa geologi Yunnan sangat istimewa; ratusan juta tahun lalu, di sini ada banyak dinosaurus.
+后来，一些动物慢慢进化，变成了今天的鸟。 | Kemudian, sebagian hewan perlahan berevolusi dan menjadi burung yang kita kenal sekarang.
+山山站在恐龙下面，一动也不动，最后小声问：“它饿不饿？” | Shanshan berdiri di bawah dinosaurus itu tanpa bergerak, lalu akhirnya bertanya pelan, "Dia lapar tidak?"
+! 博物馆 | bówùguǎn | museum
+! 恐龙 | kǒnglóng | dinosaurus
+! 层 | céng | lantai, tingkat
+! 讲解员 | jiǎngjiěyuán | pemandu
+! 亿 | yì | seratus juta
+! 鸟 | niǎo | burung
+
+从昆明到村子，开车要六个小时。 | Dari Kunming ke desa, perjalanan dengan mobil memakan enam jam.
+一路上，安妮发现路边的田都是干的，很多地方的土都裂开了。 | Sepanjang jalan, Ani melihat sawah di tepi jalan semuanya kering, dan tanah di banyak tempat sudah retak.
+司机说，今年春天一直没有下雨，云南很多地方都在闹干旱。 | Sopir berkata, musim semi ini terus tidak turun hujan, dan banyak tempat di Yunnan dilanda kekeringan.
+“有的村子，连喝的水都要从外面运进来。这是十年来最大的一次旱灾。” | "Ada desa yang air minumnya pun harus didatangkan dari luar. Ini bencana kekeringan terbesar dalam sepuluh tahun."
+空气非常干燥，安妮的嘴唇都干得疼了。 | Udaranya sangat kering, sampai bibir Ani terasa perih.
+她想起雅加达，那里一年四季都很潮湿，衣服洗了常常两天都不干。 | Dia teringat Jakarta, yang sepanjang tahun sangat lembap; baju yang dicuci sering dua hari pun belum kering.
+! 田 | tián | sawah, ladang
+! 土 | tǔ | tanah
+! 裂 | liè | retak
+! 司机 | sījī | sopir
+! 闹 | nào | dilanda
+! 运 | yùn | mengangkut
+! 嘴唇 | zuǐchún | bibir
+! 雅加达 | Yǎjiādá | Jakarta
+! 四季 | sìjì | empat musim
+
+到了村子，舅舅早就在村口等着了。 | Sesampainya di desa, Paman sudah lama menunggu di mulut desa.
+他看起来比去年老了很多，脸也晒得更黑了。 | Dia kelihatan jauh lebih tua daripada tahun lalu, wajahnya juga makin gosong terbakar matahari.
+舅舅带他们去看咖啡园。正是咖啡开花的季节，树上开满了白色的花朵，闻起来有点儿像茉莉花。 | Paman mengajak mereka melihat kebun kopi. Saat itu tepat musim kopi berbunga; pohon-pohon penuh kuntum bunga putih, baunya agak mirip melati.
+可是舅舅一点儿也不高兴。 | Tetapi Paman sama sekali tidak gembira.
+他说：“花开得再多也没有用。要是这个月还{hái}不下雨，花就会掉，树就结不了果。” | Dia berkata, "Bunganya mekar sebanyak apa pun tidak ada gunanya. Kalau bulan ini masih tidak hujan, bunganya akan rontok, dan pohonnya tidak bisa berbuah."
+“去年丰收，大家都很高兴。今年……不知道了。” | "Tahun lalu panen raya, semua senang. Tahun ini... entahlah."
+! 舅舅 | jiùjiu | paman
+! 村口 | cūnkǒu | mulut desa
+! 晒 | shài | terbakar matahari
+! 季节 | jìjié | musim
+! 闻 | wén | mencium (bau)
+! 茉莉花 | mòlìhuā | bunga melati
+! 掉 | diào | rontok, jatuh
+! 果 | guǒ | buah
+
+杨老师也来了，手里拿着一盆兰花，是送给安妮的。 | Guru Yang juga datang, membawa sepot anggrek sebagai hadiah untuk Ani.
+她说，这种兰花是山里自己长的，不用怎么管，放在常温的屋子里就行。 | Katanya, anggrek jenis ini tumbuh sendiri di gunung, tidak perlu banyak dirawat, cukup ditaruh di ruangan bersuhu ruang.
+学校门口还{hái}种着一排黄色的菊花，是孩子们去年秋天种的。 | Di depan sekolah juga ditanam sederet bunga krisan kuning, yang ditanam anak-anak musim gugur lalu.
+因为干旱，孩子们每天都从家里带一瓶水来浇花。 | Karena kekeringan, anak-anak setiap hari membawa sebotol air dari rumah untuk menyiram bunga.
+阿花说：“我们喝的水可以少一点儿，花不能死。” | A Hua berkata, "Air minum kami boleh dikurangi sedikit, tapi bunganya tidak boleh mati."
+! 杨 | Yáng | Yang (nama marga)
+! 盆 | pén | pot
+! 屋子 | wūzi | ruangan
+! 排 | pái | deretan
+! 瓶 | píng | botol
+! 浇 | jiāo | menyiram
+! 阿花 | Āhuā | A Hua (nama orang)
+
+第三天晚上，天上突然打雷了。 | Malam ketiga, tiba-tiba terdengar guntur di langit.
+全村的人都跑出来，站在院子里抬头看天。 | Seluruh warga desa berlari keluar, berdiri di halaman sambil menengadah ke langit.
+过了一会儿，大雨下来了。 | Tak lama kemudian, hujan deras pun turun.
+舅舅没有打伞，站在雨里，像个孩子一样笑。 | Paman tidak memakai payung; dia berdiri di tengah hujan, tertawa seperti anak kecil.
+可是雨越下越大，一直下到天亮。 | Tetapi hujan makin deras, terus turun sampai fajar.
+村子下面的那条沟里，水一下子涨了起来，变成了一条小河。 | Di lembah di bawah desa, air tiba-tiba naik dan berubah menjadi sebuah sungai kecil.
+有两户人家的房子靠沟太近，被洪水冲坏了一面墙。 | Rumah dua keluarga yang terlalu dekat dengan lembah itu, salah satu dindingnya rusak diterjang banjir.
+! 抬头 | táitóu | menengadah
+! 伞 | sǎn | payung
+! 天亮 | tiānliàng | fajar
+! 涨 | zhǎng | naik (air)
+! 户 | hù | kata satuan untuk rumah tangga
+! 靠 | kào | dekat dengan
+! 冲 | chōng | menerjang
+
+第二天一早，村里的男人都去帮忙救灾。 | Pagi-pagi keesokan harinya, semua laki-laki di desa pergi membantu menanggulangi bencana.
+大文也去了，跟大家一起搬石头、修墙，忙了整整一天。 | Da Wen juga ikut, bersama semua orang mengangkut batu dan memperbaiki dinding, sibuk seharian penuh.
+还{hái}好没有人受伤。 | Untunglah tidak ada yang terluka.
+到了下午，雨停了，太阳出来了，对面的山上出现了一道彩虹。 | Sore harinya hujan berhenti, matahari muncul, dan di gunung seberang tampak sebuah pelangi.
+山山高兴得跳了起来：“妈妈，桥！天上有一座桥！” | Shanshan melompat kegirangan, "Ibu, jembatan! Ada jembatan di langit!"
+
+下过雨的大地，好像一下子醒了过来。 | Bumi yang baru diguyur hujan seakan tiba-tiba terbangun.
+干了几个月的田里，长出了绿色的小草；晚上，到处都是青蛙的叫声。 | Di sawah yang kering berbulan-bulan tumbuh rumput hijau kecil; malam hari, di mana-mana terdengar suara katak.
+阿花带着山山去田边找青蛙，两个人的鞋上全是泥。 | A Hua mengajak Shanshan mencari katak di tepi sawah; sepatu keduanya penuh lumpur.
+阿花告诉山山，青蛙最喜欢下雨，一下雨它们就开始繁殖，过几个星期，水里就会有很多小蝌蚪。 | A Hua memberi tahu Shanshan bahwa katak paling suka hujan; begitu hujan mereka mulai berkembang biak, dan beberapa minggu kemudian di air akan ada banyak berudu kecil.
+山山问：“小蝌蚪的妈妈在哪儿？” | Shanshan bertanya, "Ibu berudu kecil di mana?"
+阿花想了想说：“它们的妈妈去找吃的了，一会儿就回来。” | A Hua berpikir sejenak, "Ibunya sedang pergi mencari makan, sebentar lagi pulang."
+不过，舅舅却有点儿担心：天气一热一湿，虫子也繁殖得特别快。 | Namun Paman agak khawatir: begitu cuaca panas dan lembap, serangga juga berkembang biak sangat cepat.
+他说，接下来的一个月，每天都要去咖啡园看一看，叶子上有没有虫。 | Katanya, sebulan ke depan dia harus ke kebun kopi setiap hari untuk melihat apakah ada ulat di daun.
+种地就是这样，老天给你一点儿，又要你自己去守住一点儿。 | Bertani memang begitu: langit memberimu sedikit, lalu kamu sendiri harus menjaga yang sedikit itu.
+! 搬 | bān | mengangkut
+! 石头 | shítou | batu
+! 修 | xiū | memperbaiki
+! 整整 | zhěngzhěng | penuh, genap
+! 受伤 | shòushāng | terluka
+! 道 | dào | kata satuan untuk pelangi
+! 座 | zuò | kata satuan untuk jembatan
+! 桥 | qiáo | jembatan
+! 青蛙 | qīngwā | katak
+! 叫声 | jiàoshēng | suara
+! 泥 | ní | lumpur
+! 蝌蚪 | kēdǒu | berudu
+! 虫子 | chóngzi | serangga
+! 叶子 | yèzi | daun
+! 虫 | chóng | ulat, serangga
+! 老天 | lǎotiān | langit, alam
+! 守 | shǒu | menjaga
+
+晚上，大家坐在舅舅家的院子里聊天。 | Malam harinya, semua duduk mengobrol di halaman rumah Paman.
+舅舅说：“我种了三十年地，从来没有见过这样的天气。一会儿干得要命，一会儿又下这么大的雨。” | Paman berkata, "Aku bertani tiga puluh tahun, belum pernah melihat cuaca seperti ini. Sebentar kering bukan main, sebentar hujan sederas ini."
+安妮说，印尼也一样。 | Ani berkata, Indonesia juga sama.
+印尼有一万多个岛，很多人住在海岸边。 | Indonesia punya lebih dari sepuluh ribu pulau, dan banyak orang tinggal di tepi pantai.
+空气里的二氧化碳越来越多，天气越来越热，海面也在慢慢升高。 | Karbon dioksida di udara makin banyak, cuaca makin panas, dan permukaan laut juga perlahan naik.
+雅加达北边的一些地方，以前是在岸上的，现在常常被海水淹。 | Beberapa tempat di utara Jakarta yang dulu berada di darat, sekarang sering tergenang air laut.
+大文说：“所以我们公司今年也要做一点儿事情：用节能的机器，包装尽量低碳。” | Da Wen berkata, "Karena itu tahun ini perusahaan kita juga harus berbuat sesuatu: memakai mesin hemat energi, dan kemasan serendah mungkin karbonnya."
+舅舅指着远处山顶上的几个白色的大风车，说：“那是去年建的，用风力发电。” | Paman menunjuk beberapa kincir angin putih besar di puncak gunung jauh di sana, "Itu dibangun tahun lalu, untuk pembangkit listrik tenaga angin."
+! 种地 | zhòngdì | bertani
+! 要命 | yàomìng | bukan main
+! 印尼 | Yìnní | Indonesia
+! 升高 | shēnggāo | naik
+! 淹 | yān | tergenang
+! 机器 | jīqì | mesin
+! 包装 | bāozhuāng | kemasan
+! 尽量 | jǐnliàng | sebisa mungkin
+! 指 | zhǐ | menunjuk
+! 风车 | fēngchē | kincir angin
+! 发电 | fādiàn | membangkitkan listrik
+
+离开村子的前一天，舅舅带大文去看新开的一块地。 | Sehari sebelum meninggalkan desa, Paman mengajak Da Wen melihat sebidang tanah yang baru dibuka.
+雨后的土又黑又软，舅舅抓起一把，说：“你看，多肥沃。” | Tanah setelah hujan hitam dan gembur; Paman meraup segenggam, "Lihat, betapa suburnya."
+他们一起在这块地上播种，种下了两百棵小咖啡树。 | Mereka bersama-sama menabur benih di tanah ini, menanam dua ratus pohon kopi kecil.
+舅舅说：“四年以后，这些树才会结果。到时候，山山应该上小学了。” | Paman berkata, "Empat tahun lagi baru pohon-pohon ini berbuah. Saat itu Shanshan mestinya sudah masuk SD."
+大文看着这片地，觉得这些小树比金子还{hái}贵重。 | Da Wen memandangi tanah itu dan merasa pohon-pohon kecil ini lebih berharga daripada emas.
+回北京以前，他在每棵树旁边插了一块小小的金属牌子，上面写着：山山的树。 | Sebelum pulang ke Beijing, di samping setiap pohon dia menancapkan sebuah papan logam kecil bertuliskan: pohon Shanshan.
+在回北京的飞机上，山山睡着了，手里还{hái}拿着阿花送给她的一朵小黄花。 | Di pesawat pulang ke Beijing, Shanshan tertidur, tangannya masih menggenggam sekuntum bunga kuning kecil pemberian A Hua.
+安妮轻轻地{de}问大文：“四年以后，我们再一起来看这些树，好不好？” | Ani bertanya pelan kepada Da Wen, "Empat tahun lagi, kita datang bersama lagi melihat pohon-pohon ini, ya?"
+大文说：“不用等四年，每年都来。” | Da Wen berkata, "Tidak usah menunggu empat tahun, kita datang setiap tahun."
+! 块 | kuài | kata satuan untuk tanah
+! 软 | ruǎn | lunak, gembur
+! 抓 | zhuā | meraup
+! 把 | bǎ | genggam
+! 棵 | kē | kata satuan untuk pohon
+! 贵重 | guìzhòng | berharga
+! 北京 | Běijīng | Beijing
+! 插 | chā | menancapkan
+! 朵 | duǒ | kata satuan untuk bunga
+! 牌子 | páizi | papan
+? Apa masalah utama di Yunnan musim semi itu? | *Kekeringan yang panjang | Banjir besar | Gempa bumi | Hama di kebun kopi
+? Mengapa Paman tidak gembira melihat bunga kopi? | *Kalau tidak hujan, bunga rontok dan pohon tidak berbuah | Bunganya terlalu sedikit | Bunganya berwarna salah | Dia tidak suka bau bunga
+? Apa yang ditulis Da Wen di papan logam kecil? | *Pohon Shanshan | Kopi dari Gunung | Kebun Paman | Hari Buruh
