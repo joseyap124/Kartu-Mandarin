@@ -51,6 +51,9 @@ def first_tone(p):
     return 5
 
 
+SPLIT_BEFORE = {('有时', '间'), ('十分', '钟'), ('不同', '意')}
+
+
 def segment(text, gl):
     """Forward longest match; '_' in the source forces a word break (每_天上午 → 每 天 上午)."""
     if '_' in text:
@@ -65,6 +68,8 @@ def segment(text, gl):
             out.append(text[i:j]); i = j; continue
         n = min(maxlen, len(text) - i)
         while n > 1 and not (all(HAN.match(c) for c in text[i:i + n]) and has(text[i:i + n])): n -= 1
+        # Longest match is wrong here: 有时+间 → 有 时间, 十分+钟 → 十 分钟, 不同+意 → 不 同意.
+        if (text[i:i + n], text[i + n:i + n + 1]) in SPLIT_BEFORE: n = 1
         out.append(text[i:i + n]); i += n
     return out
 
@@ -138,6 +143,9 @@ def tokens(zh, gl, report):
         nxt = out[k + 1][0] if k + 1 < len(out) else '。'
         if HAN.match(nxt[0]) and nxt[0] not in '上下里面':
             report.setdefault('di', []).append(''.join(t[0] for t in out[max(0, k - 3):k + 3]))
+    # 了 right after 不 is the complement liǎo (吃不了, 忘不了), not the particle le.
+    for k, (w, p) in enumerate(out):
+        if w == '了' and k and out[k - 1][0] == '不' and k not in fixed: out[k][1] = 'liǎo'
     # 得 is de after a verb or adjective (跑得快), but děi (must) or dé (get) after a pronoun, an
     # adverb or at the start of a clause (我们得走了, 还得去, 得出结论): those need a mark.
     for k, (w, p) in enumerate(out):
