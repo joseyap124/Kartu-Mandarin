@@ -5903,3 +5903,198 @@
 ? Apa yang ditemukan pekerja saat menggali fondasi? | *Mangkuk pecah, koin tembaga, dan batu berukir | Emas | Fosil dinosaurus | Sumber air panas
 ? Menurut tim arkeologi, tempat itu dulunya apa? | *Persinggahan kecil di Jalur Kuda Teh | Istana kerajaan | Sekolah kuno | Pasar besar
 ? Mengapa pohon tua di samping sekolah tidak ditebang? | *Guru Yang tidak setuju karena anak-anak membaca di bawahnya | Pohon itu milik pemerintah | Truknya terlalu kecil | Paman melarangnya
+
+@ b6-39 | 咖啡学校 | Sekolah Kopi
+从村子回来以后，大文一直在想那个问题：年轻人都走了，以后谁来种咖啡？ | Sejak pulang dari desa, Da Wen terus memikirkan masalah itu: anak-anak muda sudah pergi semua, siapa yang akan menanam kopi nanti?
+有一天晚上，他看着山山在纸上画圈，一圈一圈地{de}画，突然有了一个主意。 | Suatu malam, dia memperhatikan Shanshan menggambar lingkaran di kertas, lingkaran demi lingkaran, dan tiba-tiba mendapat ide.
+他要在新学校里办一个“咖啡学校”：周末和假期，学校的教室空着，可以用来培育年轻的咖啡农。 | Dia ingin membuka sebuah "Sekolah Kopi" di sekolah baru: pada akhir pekan dan liburan, ruang-ruang kelas kosong dan bisa dipakai untuk membina petani kopi muda.
+他把这个想法告诉了阿强和舅舅，两个人都很赞同。 | Dia menyampaikan gagasan ini kepada A Qiang dan Paman, dan keduanya sangat setuju.
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama anak)
+! 主意 | zhǔyi | ide
+! 假期 | jiàqī | liburan
+! 空 | kōng | kosong
+! 咖啡农 | kāfēinóng | petani kopi
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 舅舅 | jiùjiu | paman
+! 赞同 | zàntóng | setuju
+
+五月，“咖啡学校”正式启动了。 | Bulan Mei, "Sekolah Kopi" resmi dimulai.
+报名的有五十多个人，大部分是在外面打工的年轻人。 | Lebih dari lima puluh orang mendaftar, sebagian besar anak muda yang bekerja merantau.
+可是第一期只能收二十个，舅舅和杨老师花了一个星期，一个一个地{de}跟他们谈话，最后筛选出了二十个人。 | Tetapi angkatan pertama hanya bisa menerima dua puluh orang; Paman dan Guru Yang menghabiskan seminggu berbicara dengan mereka satu per satu, dan akhirnya menyaring dua puluh orang.
+学校给每个人配备了一台小烘焙机，还{hái}有配套的宿舍和食堂。 | Sekolah menyediakan sebuah mesin sangrai kecil untuk setiap orang, beserta asrama dan kantin pendukungnya.
+课程涉及很多方面：怎么种树，怎么烘焙，怎么在网上卖东西，还{hái}有怎么跟顾客说话。 | Kurikulumnya mencakup banyak aspek: cara menanam pohon, cara menyangrai, cara berjualan daring, dan cara berbicara dengan pelanggan.
+小周专门从北京来上直播课，让学员们模仿她的样子，自己模拟开一次直播。 | Xiao Zhou khusus datang dari Beijing untuk mengajar kelas siaran langsung; dia meminta para peserta meniru caranya dan menyimulasikan siaran langsung sendiri.
+! 正式 | zhèngshì | resmi
+! 报名 | bàomíng | mendaftar
+! 打工 | dǎgōng | bekerja (merantau)
+! 期 | qī | angkatan
+! 杨 | Yáng | Yang (nama marga)
+! 谈话 | tánhuà | berbicara
+! 台 | tái | kata satuan untuk mesin
+! 烘焙机 | hōngbèijī | mesin sangrai
+! 宿舍 | sùshè | asrama
+! 食堂 | shítáng | kantin
+! 课程 | kèchéng | kurikulum
+! 方面 | fāngmiàn | aspek
+! 烘焙 | hōngbèi | menyangrai
+! 顾客 | gùkè | pelanggan
+! 小周 | Xiǎo Zhōu | Xiao Zhou (nama orang)
+! 北京 | Běijīng | Beijing
+! 直播 | zhíbō | siaran langsung
+! 学员 | xuéyuán | peserta
+
+入选的学员里，有一个傣族小伙子叫岩温，二十二岁，是从西双版纳来的。 | Di antara peserta yang terpilih ada seorang pemuda suku Dai bernama Yan Wen, dua puluh dua tahun, yang datang dari Xishuangbanna.
+他在广东的工厂干了四年，每天站十二个小时，什么都忍受下来了，可是慢慢地{de}，他对生活丧失了兴趣。 | Dia bekerja empat tahun di pabrik di Guangdong, berdiri dua belas jam setiap hari; semuanya dia tahan, tetapi perlahan-lahan dia kehilangan minat pada hidup.
+“我觉得自己像一台机器，被人强迫着转，转到最后，连自己是谁都忘了。” | "Aku merasa diriku seperti mesin, dipaksa orang terus berputar, sampai akhirnya lupa siapa diriku."
+他在网上看到舅舅的视频，就辞了工作，坐了两天的车来到了这里。 | Dia melihat video Paman di internet, lalu berhenti bekerja dan naik kendaraan selama dua hari untuk datang ke sini.
+岩温很上进，每天第一个到教室，最后一个走。 | Yan Wen sangat tekun; setiap hari dia yang pertama tiba di kelas dan yang terakhir pulang.
+他学得很快，过了不久，烘焙出来的咖啡豆就散发出很好闻的香味。 | Dia belajar dengan cepat; tak lama kemudian, biji kopi yang dia sangrai sudah mengeluarkan aroma yang sangat harum.
+舅舅瞧了瞧他的豆子，又闻了闻，说：“这个小伙子，以后能取代我。” | Paman melihat biji kopinya, lalu menciumnya, dan berkata, "Pemuda ini kelak bisa menggantikanku."
+! 傣族 | Dǎizú | suku Dai
+! 小伙子 | xiǎohuǒzi | pemuda
+! 岩温 | Yán Wēn | Yan Wen (nama orang)
+! 西双版纳 | Xīshuāngbǎnnà | Xishuangbanna
+! 广东 | Guǎngdōng | Guangdong (provinsi)
+! 工厂 | gōngchǎng | pabrik
+! 干 | gàn | bekerja
+! 兴趣 | xìngqù | minat
+! 机器 | jīqì | mesin
+! 转 | zhuàn | berputar
+! 视频 | shìpín | video
+! 辞 | cí | berhenti (kerja)
+! 咖啡豆 | kāfēidòu | biji kopi
+! 豆子 | dòuzi | biji
+! 香味 | xiāngwèi | aroma
+! 闻 | wén | mencium
+
+岩温常常给大家讲他家乡的事。 | Yan Wen sering bercerita tentang kampung halamannya.
+他说，每年四月中旬，傣族人都要过泼水节，那是他们的新年。 | Katanya, setiap pertengahan April suku Dai merayakan Festival Siram Air, yang merupakan tahun baru mereka.
+那几天，大家穿上新衣服，女孩子披着长头发，手里捧着一碗清水，见到人就往他身上泼。 | Selama beberapa hari itu, semua orang memakai baju baru, para gadis membiarkan rambut panjang mereka tergerai, menadahkan semangkuk air bersih, dan menyiramkannya kepada siapa saja yang mereka temui.
+有的年轻人还{hái}用水枪喷，街上到处都是笑声。 | Sebagian anak muda bahkan menyemprot dengan pistol air, dan di jalan ada suara tawa di mana-mana.
+“被泼得越多，就越有福气。”岩温说，“明年四月，你们都来我家，我请你们吃竹筒饭。” | "Makin banyak disiram, makin banyak berkah," kata Yan Wen. "April tahun depan, kalian semua datang ke rumahku, aku traktir nasi bambu."
+舅舅说，傣族的文化和咖啡的文化，说不定可以融合在一起。 | Paman berkata, budaya suku Dai dan budaya kopi mungkin saja bisa dipadukan.
+后来，岩温烘焙的第一批咖啡，被命名为“泼水节”，包装是他自己设计的，上面撒满了金色的小花。 | Kemudian, kopi angkatan pertama yang disangrai Yan Wen diberi nama "Festival Siram Air"; kemasannya dia rancang sendiri, bertaburan bunga-bunga kecil keemasan.
+! 家乡 | jiāxiāng | kampung halaman
+! 中旬 | zhōngxún | pertengahan bulan
+! 泼水节 | Pōshuǐ Jié | Festival Siram Air
+! 碗 | wǎn | mangkuk
+! 清水 | qīngshuǐ | air bersih
+! 水枪 | shuǐqiāng | pistol air
+! 福气 | fúqi | berkah
+! 竹筒饭 | zhútǒngfàn | nasi bambu
+! 文化 | wénhuà | budaya
+! 说不定 | shuōbudìng | mungkin saja
+! 批 | pī | angkatan
+! 包装 | bāozhuāng | kemasan
+! 设计 | shèjì | merancang
+! 金色 | jīnsè | keemasan
+
+学员们也不是一帆风顺的。 | Para peserta juga tidak selalu mulus.
+有一个学员在网上买咖啡苗，看到价格很便宜，就买了五百棵，结果上当了，寄来的苗一半都是死的。 | Seorang peserta membeli bibit kopi secara daring; melihat harganya murah, dia membeli lima ratus batang, tetapi ternyata tertipu: separuh bibit yang dikirim sudah mati.
+他很难过，来向舅舅求助。 | Dia sangat sedih dan datang meminta bantuan Paman.
+舅舅没有骂他，只是认真地{de}倾听他讲完，然后带着他把剩余的苗一棵一棵地{de}检查，排除了有病的，把好的铺上新土，重新种下。 | Paman tidak memarahinya, hanya mendengarkan ceritanya dengan saksama sampai selesai, lalu mengajaknya memeriksa sisa bibit satu per satu, menyingkirkan yang berpenyakit, menaburkan tanah baru untuk yang bagus, dan menanamnya kembali.
+最后活下来的，还{hái}有两百多棵。 | Akhirnya yang bertahan hidup masih ada lebih dari dua ratus batang.
+舅舅说：“种地跟做人一样，吃一次亏，就学一次乖。” | Paman berkata, "Bertani sama dengan menjalani hidup: sekali rugi, sekali belajar."
+! 一帆风顺 | yìfān-fēngshùn | mulus
+! 苗 | miáo | bibit
+! 棵 | kē | kata satuan untuk pohon
+! 寄 | jì | mengirim
+! 骂 | mà | memarahi
+! 病 | bìng | penyakit
+! 土 | tǔ | tanah
+! 重新 | chóngxīn | kembali
+! 种地 | zhòngdì | bertani
+! 吃亏 | chīkuī | rugi
+! 乖 | guāi | pintar, paham
+
+六月初的一个下午，天上突然闪了几道电，接着是一声很响的雷。 | Suatu sore awal Juni, beberapa kilat tiba-tiba menyambar di langit, disusul suara guntur yang sangat keras.
+学校后面放工具的小木房被雷击中了，冒起了黑烟。 | Gudang kayu kecil tempat menyimpan peralatan di belakang sekolah tersambar petir dan mengepulkan asap hitam.
+岩温第一个冲了过去，抓起一块湿布就往火上扑，其他学员提着水桶跟在后面。 | Yan Wen yang pertama berlari ke sana, menyambar sehelai kain basah dan memukulkannya ke api, sementara peserta lain menyusul membawa ember air.
+几分钟以后，火就灭了。 | Beberapa menit kemudian, api pun padam.
+可是岩温在跑的时候扭了脚，坐在地上起不来。 | Tetapi saat berlari, kaki Yan Wen terkilir, dan dia duduk di tanah tidak bisa bangun.
+大家扶着他回到宿舍，杨老师打电话向镇上的医生求救。 | Semua orang memapahnya kembali ke asrama, dan Guru Yang menelepon dokter di kota kecamatan untuk meminta pertolongan.
+医生来看了，说只是扭伤，休息一个星期就好。 | Dokter datang memeriksa dan berkata hanya terkilir; istirahat seminggu akan sembuh.
+围着看的人这才{cái}慢慢散了。 | Orang-orang yang berkerumun baru perlahan bubar.
+那一个星期，岩温不能下地，就坐在教室里，帮别的学员看他们直播的录像，一条一条地{de}写意见。 | Selama seminggu itu Yan Wen tidak bisa turun ke ladang, jadi dia duduk di kelas membantu menonton rekaman siaran langsung peserta lain dan menuliskan masukan satu per satu.
+
+六月底，第一期学员结业了。 | Akhir Juni, peserta angkatan pertama menyelesaikan pelatihan.
+大文带着安妮和山山，专门从北京赶来参加结业式。 | Da Wen membawa Ani dan Shanshan, khusus datang dari Beijing untuk menghadiri upacara penutupan.
+这两个月，老咖啡农和年轻学员之间有过很多碰撞：老人相信经验，年轻人相信手机。 | Selama dua bulan ini, antara petani kopi senior dan peserta muda sering terjadi benturan: yang tua percaya pengalaman, yang muda percaya ponsel.
+可是慢慢地{de}，两边都学会了听对方的。 | Tetapi perlahan-lahan, kedua pihak belajar mendengarkan satu sama lain.
+学员们用手机记录每一块地的温度、湿度和产量，电脑会自动生成一张表，舅舅看了说比他记在本子上的清楚多了。 | Para peserta mencatat suhu, kelembapan, dan hasil panen setiap petak dengan ponsel, dan komputer otomatis membuat sebuah tabel; Paman melihatnya dan berkata jauh lebih jelas daripada catatan di bukunya.
+根据这些数据，大家一起确立了一套“咖啡学校”的标准，下一期的课还{hái}要强化这一部分。 | Berdasarkan data ini, semua bersama-sama menetapkan seperangkat standar "Sekolah Kopi", dan kelas angkatan berikutnya akan memperkuat bagian ini.
+岩温已经完全融入了村子，村里的老人都把他当成自己家的孩子，他也决定留下来，帮舅舅管理新的咖啡园。 | Yan Wen sudah sepenuhnya menyatu dengan desa; para orang tua di desa menganggapnya anak sendiri, dan dia pun memutuskan tinggal untuk membantu Paman mengelola kebun kopi yang baru.
+
+结业式以后，安妮牵着山山的手，去学校后面的小河边散步。 | Setelah upacara penutupan, Ani menggandeng tangan Shanshan berjalan-jalan ke tepi sungai kecil di belakang sekolah.
+阳光从树叶之间射下来，河面上漂着几片红色的花瓣。 | Sinar matahari menerobos di antara dedaunan, dan beberapa kelopak bunga merah mengapung di permukaan sungai.
+山山在咖啡园里摘了很多红红的咖啡果，口袋里塞得满满的，手指都被染红了。 | Shanshan memetik banyak buah kopi merah di kebun, kantongnya dijejali penuh, dan jari-jarinya sampai merah ternoda.
+她捡起一块小石头，用力往河里一抛，石头“咚”的一声落进了水里。 | Dia memungut sebuah batu kecil dan melemparkannya sekuat tenaga ke sungai; batu itu jatuh ke air dengan bunyi "plung".
+她问：“妈妈，这条河流到哪里去？” | Dia bertanya, "Ibu, sungai ini mengalir ke mana?"
+安妮说：“流到很远很远的地方，一直流到大海。” | Ani berkata, "Mengalir ke tempat yang sangat jauh, terus sampai ke laut."
+山山想了想：“那它会流到雅加达吗？我想让它给外婆带一颗咖啡果。” | Shanshan berpikir sejenak, "Apakah dia akan mengalir sampai ke Jakarta? Aku mau dia membawakan sebutir buah kopi untuk Nenek."
+! 道 | dào | kata satuan untuk kilat
+! 电 | diàn | kilat
+! 响 | xiǎng | keras
+! 雷 | léi | guntur
+! 工具 | gōngjù | peralatan
+! 木房 | mùfáng | gudang kayu
+! 击中 | jīzhòng | menyambar
+! 冒 | mào | mengepulkan
+! 烟 | yān | asap
+! 冲 | chōng | berlari menerjang
+! 抓 | zhuā | menyambar
+! 湿 | shī | basah
+! 布 | bù | kain
+! 提 | tí | membawa
+! 水桶 | shuǐtǒng | ember
+! 扶 | fú | memapah
+! 镇 | zhèn | kota kecamatan
+! 扭伤 | niǔshāng | terkilir
+! 围 | wéi | berkerumun
+! 下地 | xiàdì | turun ke ladang
+! 录像 | lùxiàng | rekaman
+! 意见 | yìjiàn | masukan
+! 结业 | jiéyè | menyelesaikan pelatihan
+! 安妮 | Ānnī | Ani (nama orang)
+! 赶 | gǎn | bergegas datang
+! 结业式 | jiéyèshì | upacara penutupan
+! 经验 | jīngyàn | pengalaman
+! 对方 | duìfāng | pihak lain
+! 记录 | jìlù | mencatat
+! 块 | kuài | petak
+! 温度 | wēndù | suhu
+! 湿度 | shīdù | kelembapan
+! 产量 | chǎnliàng | hasil panen
+! 自动 | zìdòng | otomatis
+! 表 | biǎo | tabel
+! 本子 | běnzi | buku
+! 根据 | gēnjù | berdasarkan
+! 数据 | shùjù | data
+! 套 | tào | perangkat
+! 标准 | biāozhǔn | standar
+! 部分 | bùfen | bagian
+! 完全 | wánquán | sepenuhnya
+! 当成 | dàngchéng | menganggap sebagai
+! 管理 | guǎnlǐ | mengelola
+! 散步 | sànbù | berjalan-jalan
+! 阳光 | yángguāng | sinar matahari
+! 树叶 | shùyè | daun
+! 河面 | hémiàn | permukaan sungai
+! 片 | piàn | kata satuan untuk kelopak
+! 花瓣 | huābàn | kelopak bunga
+! 摘 | zhāi | memetik
+! 咖啡果 | kāfēiguǒ | buah kopi
+! 口袋 | kǒudai | kantong
+! 手指 | shǒuzhǐ | jari
+! 捡 | jiǎn | memungut
+! 石头 | shítou | batu
+! 用力 | yònglì | sekuat tenaga
+! 咚 | dōng | (bunyi benda jatuh)
+! 大海 | dàhǎi | laut
+! 雅加达 | Yǎjiādá | Jakarta
+! 外婆 | wàipó | nenek (dari pihak ibu)
+! 颗 | kē | butir
+? Mengapa Da Wen membuka "Sekolah Kopi"? | *Agar ada petani kopi muda karena anak muda pergi ke kota | Untuk mengajar Shanshan | Untuk menjual mesin sangrai | Karena sekolah desa tutup
+? Mengapa Yan Wen berhenti bekerja di pabrik di Guangdong? | *Dia merasa seperti mesin dan kehilangan minat pada hidup | Pabriknya bangkrut | Gajinya tidak dibayar | Dia sakit parah
+? Apa yang terjadi pada gudang kayu kecil di belakang sekolah? | *Tersambar petir dan terbakar | Roboh karena hujan | Dicuri | Dijadikan asrama
