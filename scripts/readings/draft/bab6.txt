@@ -2392,3 +2392,123 @@
 ? Mengapa Da Wen mempekerjakan mahasiswa untuk kerja sampingan? | *Untuk menangani pesanan akhir tahun | Untuk belajar bahasa Indonesia | Karena karyawan berhenti | Untuk menyangrai kopi
 ? Apa tawaran grup makanan besar kepada Da Wen? | *Membeli seluruh perusahaannya | Bekerja sama di Yunnan | Meminjamkan uang | Membeli kopi dalam jumlah besar
 ? Apa keputusan akhir Da Wen? | *Menolak tawaran itu dengan sopan | Menjual perusahaan | Menjual separuh perusahaan | Bergabung dengan A Qiang
+
+@ b6-18 | 新同事 | Rekan Kerja Baru
+十二月，“山里的咖啡”的网上商店开始运营了。 | Bulan Desember, toko daring "Kopi dari Gunung" mulai beroperasi.
+第一个星期，订单比大文想象的多了一倍，公司里的几个职员忙得连午饭都没有时间吃。 | Minggu pertama, pesanan dua kali lipat dari yang dibayangkan Da Wen; beberapa pegawai di perusahaan sampai tidak sempat makan siang.
+大文明白，只靠现在这几个人是不够的，公司必须用人了。 | Da Wen paham, hanya mengandalkan beberapa orang ini tidak cukup; perusahaan harus merekrut orang.
+他跟阿强商量以后，决定先找一个助理、一个会计和两个负责网上商店的职员。 | Setelah berunding dengan A Qiang, dia memutuskan mencari seorang asisten, seorang akuntan, dan dua pegawai untuk mengurus toko daring.
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 山里的咖啡 | Shānli de Kāfēi | "Kopi dari Gunung" (nama perusahaan)
+! 网上商店 | wǎngshàng shāngdiàn | toko daring
+! 订单 | dìngdān | pesanan
+
+大文在网上发了一个通知，写清楚了每个职位的职责和要求。 | Da Wen memasang pengumuman di internet, menuliskan dengan jelas tanggung jawab dan syarat setiap posisi.
+没有想到，三天就收到了两百多份简历。 | Tak disangka, dalam tiga hari dia menerima lebih dari dua ratus surat lamaran.
+来求职的人里，有刚毕业的大学生，有在大公司工作过的人，也有从外地来北京找工作的年轻人。 | Di antara pencari kerja itu ada lulusan baru, ada yang pernah bekerja di perusahaan besar, dan ada anak muda dari luar daerah yang datang ke Beijing mencari kerja.
+大文一份一份地{de}看，看到半夜还{hái}没有看完。 | Da Wen membacanya satu per satu, sampai tengah malam pun belum selesai.
+安妮笑他：“你当了这么多年老板，第一次知道人事工作这么难吧？” | Ani menertawakannya, "Kamu sudah bertahun-tahun jadi bos, baru pertama kali tahu urusan personalia sesulit ini, ya?"
+大文说：“以前公司小，用人都是朋友介绍的。现在不一样了，每一个人都很重要。” | Da Wen berkata, "Dulu perusahaannya kecil, orang yang dipakai semuanya kenalan teman. Sekarang berbeda, setiap orang sangat penting."
+! 北京 | Běijīng | Beijing
+! 简历 | jiǎnlì | riwayat hidup, surat lamaran
+
+让安妮没有想到的是，简历里有一份是她的学生小周的。 | Yang tidak disangka Ani, salah satu lamaran itu milik mahasiswanya, Xiao Zhou.
+小周明年夏天毕业，学的是印尼语，特长是写文章和拍视频。 | Xiao Zhou lulus musim panas tahun depan; dia belajar bahasa Indonesia, dan keahliannya menulis artikel serta membuat video.
+她在信里写道：“我喝过很多次‘山里的咖啡’，也去过云南的咖啡园。 | Dalam suratnya dia menulis, "Saya sudah sering minum 'Kopi dari Gunung', dan pernah ke kebun kopi di Yunnan.
+我想让更多的人知道这些咖啡背后的故事。” | Saya ingin lebih banyak orang tahu cerita di balik kopi-kopi ini."
+大文问安妮：“你觉得她怎么样？” | Da Wen bertanya kepada Ani, "Menurutmu dia bagaimana?"
+安妮想了想说：“她是我的学生，所以这件事我不能决定。你按照公司的流程来吧。” | Ani berpikir sejenak lalu berkata, "Dia mahasiswaku, jadi soal ini aku tidak bisa memutuskan. Ikuti saja alur proses perusahaan."
+! 印尼语 | Yìnníyǔ | bahasa Indonesia
+! 视频 | shìpín | video
+! 背后 | bèihòu | di balik
+
+公司的录用流程有三步：先看简历，再面试，最后由大文和阿强一起决定。 | Alur penerimaan pegawai di perusahaan ada tiga langkah: pertama melihat lamaran, lalu wawancara, terakhir Da Wen dan A Qiang memutuskan bersama.
+面试那天，大文请了一位朋友来帮忙。 | Pada hari wawancara, Da Wen mengundang seorang teman untuk membantu.
+这位朋友姓张，以前是一家外国公司的人事主管，见过几千个求职的人。 | Teman ini bermarga Zhang, dulunya manajer personalia di sebuah perusahaan asing, dan sudah bertemu ribuan pencari kerja.
+张主管说：“面试的时候，不要只听他们说自己有什么特长，要问他们遇到困难的时候怎么做。” | Manajer Zhang berkata, "Waktu wawancara, jangan hanya mendengar mereka bilang keahlian mereka apa; tanyakan apa yang mereka lakukan saat menghadapi kesulitan."
+小周来面试的时候，有点儿紧张，但是回答问题很清楚。 | Ketika Xiao Zhou datang wawancara, dia agak gugup, tetapi menjawab pertanyaan dengan jelas.
+张主管问她：“如果一个顾客在网上说我们的咖啡不好喝，你会怎么回答？” | Manajer Zhang bertanya, "Kalau seorang pelanggan bilang di internet kopi kita tidak enak, bagaimana kamu menjawabnya?"
+小周说：“我会先问他具体是什么问题，是豆子不新鲜，还是做咖啡的方法不对。 | Xiao Zhou berkata, "Saya akan bertanya dulu masalahnya apa secara spesifik, apakah bijinya tidak segar, atau cara membuat kopinya yang salah.
+如果是我们的问题，我们就应该道歉，再给他寄一包新的。” | Kalau itu masalah kita, kita harus minta maaf dan mengirimkan sebungkus yang baru."
+张主管点点头，在本子上写了几个字。 | Manajer Zhang mengangguk dan menulis beberapa kata di bukunya.
+! 面试 | miànshì | wawancara kerja
+! 顾客 | gùkè | pelanggan
+! 豆子 | dòuzi | biji
+! 具体 | jùtǐ | spesifik
+! 寄 | jì | mengirim
+! 包 | bāo | bungkus
+
+会计的职位，最后录用了一位四十多岁的女士，姓高。 | Untuk posisi akuntan, akhirnya diterima seorang wanita berusia empat puluhan, bermarga Gao.
+高会计以前在一家小工厂工作，后来工厂破产了，她找了半年工作都没有找到。 | Akuntan Gao dulu bekerja di sebuah pabrik kecil; kemudian pabrik itu bangkrut, dan setengah tahun dia mencari kerja tanpa hasil.
+她说：“很多公司觉得我年纪大了，不愿意要我。” | Dia berkata, "Banyak perusahaan merasa saya sudah tua dan tidak mau menerima saya."
+张主管小声对大文说：“会计这个工作，经验比年龄重要得多。” | Manajer Zhang berkata pelan kepada Da Wen, "Pekerjaan akuntan itu, pengalaman jauh lebih penting daripada usia."
+就这样，高会计成了公司的第一位会计。 | Begitulah, Akuntan Gao menjadi akuntan pertama perusahaan.
+以前公司的钱都是大文自己管，常常算错，现在他终于可以放心了。 | Dulu uang perusahaan diurus Da Wen sendiri dan sering salah hitung; sekarang akhirnya dia bisa tenang.
+! 女士 | nǚshì | ibu, nyonya
+
+小周也被录用了。她先做大文的助理，每个星期来公司三天，毕业以后再正式上班。 | Xiao Zhou juga diterima. Dia menjadi asisten Da Wen dulu, datang ke kantor tiga hari seminggu, dan setelah lulus baru bekerja penuh.
+她的职务是帮大文处理日常事务：回邮件、安排会议、整理客户的资料。 | Tugasnya membantu Da Wen menangani urusan sehari-hari: membalas surel, mengatur rapat, dan merapikan data klien.
+第一天上班，她就发现大文的电脑里有一百多个文件，什么名字的都有。 | Hari pertama bekerja, dia langsung menemukan lebih dari seratus berkas di komputer Da Wen, dengan nama macam-macam.
+她花了一个下午，把这些文件整理得很清楚。 | Dia menghabiskan satu sore untuk merapikan berkas-berkas itu dengan sangat rapi.
+大文说：“你比我以前的助手厉害多了。” | Da Wen berkata, "Kamu jauh lebih hebat daripada asistenku sebelumnya."
+小周笑着说：“您以前没有助手吧？” | Xiao Zhou tertawa, "Bapak dulu tidak punya asisten, kan?"
+“对，所以你是最厉害的。” | "Benar, makanya kamu yang paling hebat."
+! 日常 | rìcháng | sehari-hari
+! 邮件 | yóujiàn | surel
+! 客户 | kèhù | klien
+! 资料 | zīliào | data, bahan
+! 文件 | wénjiàn | berkas
+
+一月初，一家做咖啡制品的工厂来找大文谈判。 | Awal Januari, sebuah pabrik produk olahan kopi datang untuk bernegosiasi dengan Da Wen.
+这家工厂生产咖啡糖、咖啡饼干这些东西，想用“山里的咖啡”的豆子，做一种新的制品。 | Pabrik ini memproduksi permen kopi, biskuit kopi, dan semacamnya; mereka ingin memakai biji "Kopi dari Gunung" untuk membuat produk baru.
+工厂的总裁亲自来了，还{hái}带着一个推销经理。 | Presiden direktur pabrik datang sendiri, membawa seorang manajer pemasaran.
+推销经理一坐下就说了很多数字，说他们的产品在全国几千个商店里卖。 | Begitu duduk, manajer pemasaran itu menyebut banyak angka, bilang produk mereka dijual di ribuan toko di seluruh negeri.
+大文让小周在旁边记下来，自己只问了几个问题：用多少豆子？价钱怎么算？包装上写不写咖啡园的名字？ | Da Wen menyuruh Xiao Zhou mencatat di sampingnya, dan dia sendiri hanya bertanya beberapa hal: berapa banyak biji yang dipakai? Bagaimana harganya dihitung? Apakah nama kebun kopi ditulis di kemasan?
+谈判进行了三个小时。 | Negosiasi berlangsung tiga jam.
+最后双方同意先试一年，包装上一定要写上咖啡园的名字和村子的故事。 | Akhirnya kedua pihak sepakat mencoba setahun dulu, dan di kemasan wajib ditulis nama kebun kopi serta cerita desanya.
+总裁走的时候说：“我做了二十年生意，很少见到像你这么关心包装上几个字的人。” | Saat pergi, sang presdir berkata, "Saya berbisnis dua puluh tahun, jarang bertemu orang yang begitu memperhatikan beberapa kata di kemasan seperti Anda."
+! 饼干 | bǐnggān | biskuit
+! 亲自 | qīnzì | sendiri, secara langsung
+! 经理 | jīnglǐ | manajer
+! 包装 | bāozhuāng | kemasan
+! 双方 | shuāngfāng | kedua pihak
+
+同一个月，北京的咖啡协会主办了一次年会，请大文去讲一讲小公司怎么运营。 | Bulan yang sama, asosiasi kopi Beijing menyelenggarakan pertemuan tahunan dan mengundang Da Wen berbicara tentang cara mengoperasikan perusahaan kecil.
+协会里有很多团体会员，有大公司，也有像大文这样的小公司。 | Asosiasi itu punya banyak anggota kelompok: ada perusahaan besar, ada juga perusahaan kecil seperti milik Da Wen.
+大文在会上讲了村子里的事：年轻人都去城市打工了，村子里缺少劳动力，很多咖啡树没有人管。 | Di pertemuan itu Da Wen bercerita tentang desa: anak-anak muda semuanya pergi bekerja ke kota, desa kekurangan tenaga kerja, dan banyak pohon kopi tidak terurus.
+后来，舅舅和几家人成立了一个合作社，大家一起种、一起卖，收入比以前高了不少。 | Kemudian Paman dan beberapa keluarga mendirikan sebuah koperasi; semua menanam bersama dan menjual bersama, dan penghasilan jauh lebih tinggi daripada dulu.
+现在社里有二十多家人，有些出去打工的年轻人，也回到了村子。 | Sekarang koperasi itu beranggotakan lebih dari dua puluh keluarga, dan sebagian anak muda yang pergi merantau juga sudah kembali ke desa.
+讲完以后，一位上级部门的领导来找他。 | Setelah selesai berbicara, seorang pejabat dari instansi atasan datang menemuinya.
+他说，政府正在治理那一带的河水，希望咖啡园少用农药。 | Dia berkata pemerintah sedang menanggulangi masalah air sungai di sekitar daerah itu, dan berharap kebun kopi mengurangi pestisida.
+大文告诉他，合作社三年前就不用农药了，大家都非常支持。 | Da Wen memberitahunya bahwa koperasi sudah tidak memakai pestisida sejak tiga tahun lalu, dan semua orang sangat mendukung.
+! 年会 | niánhuì | pertemuan tahunan
+! 会员 | huìyuán | anggota
+! 打工 | dǎgōng | bekerja (merantau)
+! 缺少 | quēshǎo | kekurangan
+! 成立 | chénglì | mendirikan
+! 合作社 | hézuòshè | koperasi
+! 收入 | shōurù | penghasilan
+! 部门 | bùmén | instansi, departemen
+! 领导 | lǐngdǎo | pimpinan, pejabat
+! 一带 | yídài | sekitar daerah
+! 农药 | nóngyào | pestisida
+
+春节前的最后一个星期，网上的订单特别多。 | Minggu terakhir sebelum Imlek, pesanan daring sangat banyak.
+公司决定每天晚上留一个人值班，回答顾客的问题。 | Perusahaan memutuskan setiap malam ada satu orang yang piket untuk menjawab pertanyaan pelanggan.
+第一天晚上值班的是大文自己。到了十二点，他才在网上下线。 | Malam pertama, yang piket Da Wen sendiri. Sampai pukul dua belas baru dia keluar dari jaringan.
+回到家，他发现安妮和山山都已经睡了，桌子上留着一张纸条。 | Sampai di rumah, dia mendapati Ani dan Shanshan sudah tidur, dan di meja ada secarik kertas.
+纸条上是山山画的画：一个大人和一个小人，手拉着手。 | Di kertas itu ada gambar buatan Shanshan: seorang dewasa dan seorang anak kecil, bergandengan tangan.
+下面是安妮写的字：“早一点儿回家。” | Di bawahnya ada tulisan Ani, "Pulanglah lebih awal."
+大文看着这张画，看了很久。 | Da Wen memandangi gambar itu lama sekali.
+第二天，他重新安排了值班表：每个人一个星期只值一个晚上，他自己也一样。 | Keesokan harinya, dia menyusun ulang jadwal piket: setiap orang hanya piket satu malam seminggu, termasuk dirinya sendiri.
+他对大家说：“工作是我们的职责，家也是。” | Dia berkata kepada semua orang, "Pekerjaan adalah tanggung jawab kita, keluarga juga."
+! 春节 | Chūnjié | Tahun Baru Imlek
+! 山山 | Shānshan | Shanshan (nama anak)
+! 纸条 | zhǐtiáo | secarik kertas
+! 拉 | lā | menggandeng
+! 值班表 | zhíbānbiǎo | jadwal piket
+? Mengapa Da Wen perlu merekrut pegawai baru? | *Pesanan toko daring jauh lebih banyak dari dugaan | Ada pegawai yang berhenti | Kantornya pindah | Dia ingin membuka kebun baru
+? Mengapa Akuntan Gao sulit mendapat pekerjaan? | *Banyak perusahaan menganggapnya terlalu tua | Dia tidak berpengalaman | Dia tidak tinggal di Beijing | Dia tidak bisa memakai komputer
+? Apa yang dilakukan Da Wen setelah melihat gambar Shanshan? | *Menyusun ulang jadwal piket | Berhenti bekerja | Menjual toko daring | Merekrut lebih banyak orang
