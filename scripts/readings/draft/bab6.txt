@@ -2512,3 +2512,128 @@
 ? Mengapa Da Wen perlu merekrut pegawai baru? | *Pesanan toko daring jauh lebih banyak dari dugaan | Ada pegawai yang berhenti | Kantornya pindah | Dia ingin membuka kebun baru
 ? Mengapa Akuntan Gao sulit mendapat pekerjaan? | *Banyak perusahaan menganggapnya terlalu tua | Dia tidak berpengalaman | Dia tidak tinggal di Beijing | Dia tidak bisa memakai komputer
 ? Apa yang dilakukan Da Wen setelah melihat gambar Shanshan? | *Menyusun ulang jadwal piket | Berhenti bekerja | Menjual toko daring | Merekrut lebih banyak orang
+
+@ b6-19 | 一家人的钱 | Uang Satu Keluarga
+春节放假，安妮和大文带着山山回爷爷奶奶家过年。 | Saat libur Imlek, Ani dan Da Wen membawa Shanshan ke rumah Kakek dan Nenek untuk merayakan tahun baru.
+吃完年夜饭，一家人坐在电视前聊天，聊着聊着，就聊到了钱。 | Selesai makan malam tahun baru, sekeluarga duduk mengobrol di depan televisi, dan lama-lama obrolan sampai ke soal uang.
+爷爷退休以后，每天的事情就是看股市。 | Sejak pensiun, kegiatan Kakek setiap hari adalah memantau pasar saham.
+他拿出手机，给大家看他买的几只股票：“去年炒股，我赚了两万块！” | Dia mengeluarkan ponsel dan memperlihatkan beberapa saham yang dibelinya, "Tahun lalu main saham, aku untung dua puluh ribu yuan!"
+奶奶在旁边说：“你怎么不说前年亏了三万？” | Nenek menimpali dari samping, "Kenapa kamu tidak bilang dua tahun lalu rugi tiga puluh ribu?"
+大家都笑了。爷爷有点儿不好意思，说：“股市就是这样，有上有下嘛。” | Semua tertawa. Kakek agak malu dan berkata, "Pasar saham memang begitu, ada naik ada turun."
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama anak)
+! 春节 | Chūnjié | Tahun Baru Imlek
+! 过年 | guònián | merayakan tahun baru
+! 年夜饭 | niányèfàn | makan malam tahun baru
+! 退休 | tuìxiū | pensiun
+! 只 | zhī | kata satuan untuk saham
+! 赚 | zhuàn | mendapat untung
+! 亏 | kuī | rugi
+! 嘛 | ma | partikel penegas
+
+奶奶跟爷爷不一样，她从来不买股票，也不买基金，只相信银行。 | Nenek berbeda dengan Kakek; dia tidak pernah membeli saham, juga tidak membeli reksa dana, hanya percaya pada bank.
+她年轻的时候在工厂上班，每个月的工资不多，但是她每个月都要存一点儿。 | Waktu muda dia bekerja di pabrik; gajinya tiap bulan tidak banyak, tetapi setiap bulan dia selalu menabung sedikit.
+她说：“我们那时候没有什么财富，储蓄就是一家人的安全感。” | Dia berkata, "Zaman kami dulu tidak punya kekayaan apa-apa; tabungan itulah rasa aman satu keluarga."
+奶奶还{hái}说了一件以前的事：有一年家里发了大水，很多财物都被冲走了。 | Nenek juga menceritakan kejadian dulu: suatu tahun rumah mereka kebanjiran, dan banyak harta benda terbawa arus.
+后来单位给每家发了一点儿补贴，可是这些钱根本不够。 | Kemudian kantor memberi tunjangan sedikit kepada tiap keluarga, tetapi uang segitu sama sekali tidak cukup.
+“那时候要不是我存了钱，你爸爸就上不了大学了。” | "Kalau waktu itu aku tidak menabung, ayahmu tidak akan bisa kuliah."
+大文第一次听到这件事，看了看爸爸。 | Da Wen baru pertama kali mendengar cerita itu, dan menoleh ke ayahnya.
+爷爷点点头，难得没有开玩笑。 | Kakek mengangguk; tumben dia tidak bercanda.
+! 工资 | gōngzī | gaji
+! 存 | cún | menabung
+! 安全感 | ānquángǎn | rasa aman
+! 冲 | chōng | menghanyutkan
+! 单位 | dānwèi | kantor, tempat kerja
+! 根本 | gēnběn | sama sekali
+! 难得 | nándé | jarang, tumben
+! 开玩笑 | kāi wánxiào | bercanda
+
+过了一会儿，奶奶问起了安妮和大文的打算：“山山越来越大了，你们那个房子是不是有点儿小？” | Beberapa saat kemudian, Nenek menanyakan rencana Ani dan Da Wen, "Shanshan makin besar, rumah kalian itu bukankah agak kecil?"
+安妮和大文看了看对方。这件事他们已经讨论了好几个月了。 | Ani dan Da Wen saling memandang. Hal ini sudah mereka bahas berbulan-bulan.
+他们现在住的是租的房子，只有两个房间。 | Mereka sekarang tinggal di rumah sewaan yang hanya punya dua kamar.
+如果要买房子，北京的房价太高了，就算买一个不大的，也要好几百万。 | Kalau mau membeli rumah, harga rumah di Beijing terlalu tinggi; walau membeli yang tidak besar pun perlu beberapa juta yuan.
+他们的储蓄只够付首付，剩下的钱都要向银行贷款，分三十年还{huán}。 | Tabungan mereka hanya cukup untuk uang muka, sisanya harus pinjam ke bank dan dicicil selama tiga puluh tahun.
+大文算了算：每个月要还{huán}一万多，差不多是安妮一个月的薪水。 | Da Wen menghitung: setiap bulan harus membayar lebih dari sepuluh ribu, hampir sama dengan gaji Ani sebulan.
+爷爷说：“我们这套房子以后也是你们的。你们不用急。” | Kakek berkata, "Rumah kami ini nanti juga milik kalian. Kalian tidak perlu terburu-buru."
+奶奶却说：“财产以后再说，孩子上学可不能等。” | Tetapi Nenek berkata, "Soal harta nanti saja, sekolah anak tidak bisa menunggu."
+! 租 | zū | menyewa
+! 北京 | Běijīng | Beijing
+! 就算 | jiùsuàn | walaupun
+! 首付 | shǒufù | uang muka
+! 还 | huán | membayar kembali
+! 套 | tào | kata satuan untuk rumah
+
+回北京的路上，安妮一直在想奶奶说的事。 | Dalam perjalanan pulang ke Beijing, Ani terus memikirkan perkataan Nenek.
+她在印尼的时候，家里也不富裕。 | Waktu di Indonesia, keluarganya juga tidak berada.
+她记得爸爸常说：“金钱不是最重要的，可是没有钱，很多事都做不成。” | Dia ingat ayahnya sering berkata, "Uang bukan yang paling penting, tetapi tanpa uang, banyak hal tidak bisa terlaksana."
+她来中国读书的第一年，爸爸每个月都从雅加达给她汇款。 | Pada tahun pertama dia kuliah di Tiongkok, ayahnya setiap bulan mengirim uang dari Jakarta.
+金额不大，因为印尼盾换成_人民币，数字一下子就变小了。 | Jumlahnya tidak besar, karena rupiah ditukar ke renminbi, angkanya langsung jadi kecil.
+那时候她才发现，不同国家的货币就像不同的语言，换来换去，总会少一点儿什么。 | Saat itulah dia sadar, mata uang berbagai negara itu seperti bahasa yang berbeda-beda; ditukar ke sana kemari, selalu ada sesuatu yang berkurang.
+后来她得到了奖学金，就打电话告诉爸爸：“以后不用再给我汇钱了。” | Kemudian dia mendapat beasiswa, lalu menelepon ayahnya, "Mulai sekarang tidak usah mengirimiku uang lagi."
+现在，轮到她给爸爸妈妈汇钱了。 | Sekarang, gilirannya yang mengirim uang kepada ayah dan ibunya.
+! 印尼 | Yìnní | Indonesia
+! 雅加达 | Yǎjiādá | Jakarta
+! 印尼盾 | Yìnnídùn | rupiah
+! 人民币 | rénmínbì | renminbi (mata uang Tiongkok)
+! 奖学金 | jiǎngxuéjīn | beasiswa
+! 轮到 | lúndào | tiba gilirannya
+
+节后上班第一天，高会计就把公司去年的财务情况交给了大文。 | Hari pertama masuk kerja setelah libur, Akuntan Gao menyerahkan laporan keuangan perusahaan tahun lalu kepada Da Wen.
+她做得非常仔细，每一张发票都整理好了，哪一笔钱花在哪里，一看就明白。 | Dia mengerjakannya dengan sangat teliti; setiap faktur sudah dirapikan, dan setiap uang dipakai untuk apa langsung kelihatan.
+大文这才发现，去年公司在采购上花的钱太多了。 | Baru saat itulah Da Wen sadar bahwa tahun lalu perusahaan terlalu banyak menghabiskan uang untuk pengadaan barang.
+比如办公室那台咖啡机，是从国外买的，非常昂贵，可是用了半年就坏了。 | Misalnya mesin kopi di kantor itu dibeli dari luar negeri, sangat mahal, tetapi baru dipakai setengah tahun sudah rusak.
+因为过了保修期，修一次就要好几千。 | Karena masa garansinya sudah lewat, sekali perbaikan perlu beberapa ribu yuan.
+高会计建议：“其实国产的咖啡机现在也很好，价格只有一半，还{hái}保修三年。” | Akuntan Gao menyarankan, "Sebenarnya mesin kopi buatan dalam negeri sekarang juga bagus, harganya cuma separuh, dan bergaransi tiga tahun."
+大文同意了。他还{hái}请高会计帮公司做一个新年的计划。 | Da Wen setuju. Dia juga meminta Akuntan Gao membantu membuat rencana tahun baru untuk perusahaan.
+! 高 | Gāo | Gao (nama marga)
+! 仔细 | zǐxì | teliti
+! 笔 | bǐ | kata satuan untuk jumlah uang
+! 台 | tái | kata satuan untuk mesin
+! 咖啡机 | kāfēijī | mesin kopi
+! 保修期 | bǎoxiūqī | masa garansi
+
+新年的第一个大问题是定价。 | Masalah besar pertama di tahun baru adalah penetapan harga.
+公司准备推出一款高端咖啡，只用舅舅的咖啡园里最好的豆子，一年只有三百公斤。 | Perusahaan berencana meluncurkan kopi kelas atas yang hanya memakai biji terbaik dari kebun Paman, setahun hanya tiga ratus kilogram.
+阿强觉得应该卖得贵一点儿：“好东西就应该有好价钱。” | A Qiang merasa harganya harus lebih mahal, "Barang bagus seharusnya berharga bagus."
+小周却担心太贵了，年轻人买不起。 | Tetapi Xiao Zhou khawatir terlalu mahal sehingga anak muda tidak sanggup membeli.
+大家讨论了一个下午，最后决定了一个中间的价格，还{hái}可以分期付款。 | Semua berdiskusi sepanjang sore, akhirnya memutuskan harga di tengah-tengah, dan bisa dibayar dengan cicilan.
+没有想到，新产品一上网就成了畅销货。第一天就成交了五百多单。 | Tak disangka, begitu produk baru itu muncul di internet langsung jadi barang laris. Hari pertama saja terjadi lebih dari lima ratus transaksi.
+一家有名的百货商店也打电话来，想在店里卖他们的咖啡。 | Sebuah toko serba ada terkenal juga menelepon, ingin menjual kopi mereka di tokonya.
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 小周 | Xiǎo Zhōu | Xiao Zhou (nama orang)
+! 推出 | tuīchū | meluncurkan
+! 款 | kuǎn | kata satuan untuk produk
+! 豆子 | dòuzi | biji
+! 公斤 | gōngjīn | kilogram
+! 付款 | fùkuǎn | membayar
+! 单 | dān | pesanan
+! 百货商店 | bǎihuò shāngdiàn | toko serba ada
+
+高会计看了看数字，说：“今年应该能多赚一些。我建议给员工加一点儿福利。” | Akuntan Gao melihat angka-angka itu dan berkata, "Tahun ini seharusnya bisa untung lebih. Saya sarankan menambah sedikit tunjangan untuk karyawan."
+大文说：“好。还{hái}有，春节值班的同事，要给他们补偿。” | Da Wen berkata, "Baik. Selain itu, rekan yang piket waktu Imlek harus diberi kompensasi."
+于是，每个值班的人都多拿了三天的工资，还{hái}多放了两天假。 | Maka setiap orang yang piket mendapat tambahan gaji tiga hari, dan libur dua hari ekstra.
+有个同事开玩笑说：“我买了十年彩票，从来没有中过，没有想到在这儿中奖了。” | Seorang rekan bercanda, "Sepuluh tahun aku beli lotre tidak pernah menang, tak kusangka menang di sini."
+! 员工 | yuángōng | karyawan
+! 值班 | zhíbān | piket
+! 放假 | fàngjià | libur
+! 中 | zhòng | menang (undian)
+! 中奖 | zhòngjiǎng | menang undian
+
+那天晚上，大文跟安妮谈起房子的事。 | Malam itu Da Wen membicarakan soal rumah dengan Ani.
+他说：“公司现在情况不错。要是再等两年，我们也许就不用借那么多钱了。” | Dia berkata, "Perusahaan sekarang kondisinya bagus. Kalau menunggu dua tahun lagi, mungkin kita tidak perlu meminjam sebanyak itu."
+安妮想了想，说：“我同意等。不过，我们先给山山开一个储蓄账户吧。” | Ani berpikir sejenak, "Aku setuju menunggu. Tapi kita buka dulu rekening tabungan untuk Shanshan."
+第二天，他们去银行给山山开了一个储蓄账户，存进去的第一笔钱，是爷爷奶奶给山山的压岁钱。 | Keesokan harinya mereka ke bank membuka rekening tabungan untuk Shanshan; uang pertama yang disetor adalah angpau dari Kakek dan Nenek.
+银行的工作人员还{hái}给他们介绍了几种金融产品，说收益比储蓄高得多。 | Petugas bank juga memperkenalkan beberapa produk keuangan kepada mereka, katanya keuntungannya jauh lebih tinggi daripada tabungan.
+大文认真地{de}听完，最后还是决定只存在银行。 | Da Wen mendengarkan dengan serius sampai selesai, tetapi akhirnya tetap memutuskan hanya menabung di bank.
+他笑着说：“我们家已经有一个炒股的爷爷了，不需要第二个。” | Dia tertawa, "Keluarga kami sudah punya satu kakek yang main saham, tidak perlu yang kedua."
+银行的工作人员问山山：“小朋友，这些钱你想用来做什么？” | Petugas bank bertanya kepada Shanshan, "Adik kecil, uang ini mau dipakai untuk apa?"
+山山想了半天，大声说：“买馒头！” | Shanshan berpikir lama, lalu berkata keras, "Beli Mantou!"
+安妮笑着解释：“馒头是我们家的猫。她的意思是，给猫买吃的。” | Ani tertawa menjelaskan, "Mantou itu kucing kami. Maksudnya, beli makanan untuk kucing."
+! 收益 | shōuyì | keuntungan
+! 账户 | zhànghù | rekening
+! 压岁钱 | yāsuìqián | angpau tahun baru
+! 馒头 | Mántou | Mantou (nama kucing)
+? Apa kebiasaan Kakek setelah pensiun? | *Memantau pasar saham | Membeli lotre | Bekerja di pabrik | Menulis buku
+? Mengapa Ani dan Da Wen menunda membeli rumah? | *Harga rumah tinggi dan pinjamannya akan terlalu besar | Mereka akan pindah ke Indonesia | Kakek melarang | Mereka sudah punya rumah
+? Apa yang dilakukan perusahaan untuk rekan yang piket saat Imlek? | *Memberi tambahan gaji dan libur | Memberi tiket lotre | Memberi mesin kopi | Tidak memberi apa-apa
