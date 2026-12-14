@@ -47,6 +47,9 @@ test('cerita bab: satu per bab HSK, memakai sebagian besar kosakata babnya', () 
     const text = p.ps.flat().map((s) => s[0]).join('');
     const used = deck.cards.filter((c) => text.includes(c.h)).length;
     assert.ok(used / deck.cards.length >= 0.6, `${p.id}: ${used}/${deck.cards.length} kata bab`);
+    // HSK 4–6: kira-kira sepanjang teks bacaan buku pelajaran (target ±700/1000/1500 hanzi).
+    const floor = { 4: 580, 5: 900, 6: 1350 }[p.lv] || 0;
+    assert.ok(p.n >= floor, `${p.id}: ${p.n} hanzi < ${floor}`);
   }
   // Tanpa celah: tingkat yang sudah punya cerita bab punya cerita untuk setiap babnya.
   for (const lv of new Set(babs.map((p) => p.lv))) {
