@@ -6098,3 +6098,188 @@
 ? Mengapa Da Wen membuka "Sekolah Kopi"? | *Agar ada petani kopi muda karena anak muda pergi ke kota | Untuk mengajar Shanshan | Untuk menjual mesin sangrai | Karena sekolah desa tutup
 ? Mengapa Yan Wen berhenti bekerja di pabrik di Guangdong? | *Dia merasa seperti mesin dan kehilangan minat pada hidup | Pabriknya bangkrut | Gajinya tidak dibayar | Dia sakit parah
 ? Apa yang terjadi pada gudang kayu kecil di belakang sekolah? | *Tersambar petir dan terbakar | Roboh karena hujan | Dicuri | Dijadikan asrama
+
+@ b6-40 | 古道 | Jalan Kuno
+七月，安妮本来打算去印尼做调查，可是对方大学的许可还{hái}没有下来，计划只好延期。 | Bulan Juli, Ani semula berencana pergi ke Indonesia untuk melakukan survei, tetapi izin dari universitas mitra belum turun, sehingga rencananya terpaksa ditunda.
+正好县博物馆的考古队委托她帮一个忙：他们要沿着茶马古道做一次考察，想请她协助搜集村里老人讲的故事。 | Kebetulan tim arkeologi museum kabupaten meminta bantuannya: mereka akan menelusuri Jalur Kuda Teh, dan ingin dia membantu mengumpulkan cerita-cerita yang dituturkan para lansia di desa.
+安妮小时候就喜欢听老人讲故事，马上就答应了。 | Sejak kecil Ani suka mendengar orang tua bercerita, jadi dia langsung menyanggupi.
+大文要管公司，走不开，她就带着山山去了云南。 | Da Wen harus mengurus perusahaan dan tidak bisa pergi, jadi Ani membawa Shanshan ke Yunnan.
+! 安妮 | Ānnī | Ani (nama orang)
+! 本来 | běnlái | semula
+! 印尼 | Yìnní | Indonesia
+! 调查 | diàochá | survei
+! 对方 | duìfāng | pihak mitra
+! 县 | xiàn | kabupaten
+! 博物馆 | bówùguǎn | museum
+! 考古队 | kǎogǔduì | tim arkeologi
+! 沿着 | yánzhe | menyusuri
+! 茶马古道 | Chámǎ Gǔdào | Jalur Kuda Teh
+! 考察 | kǎochá | penelusuran
+! 答应 | dāying | menyanggupi
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 走不开 | zǒubukāi | tidak bisa pergi
+! 山山 | Shānshan | Shanshan (nama anak)
+! 云南 | Yúnnán | Yunnan (provinsi)
+
+普洱自古就以茶闻名，茶马古道就是从这一带开始，一直延伸到西藏，甚至更远的地方。 | Sejak zaman dahulu Pu'er terkenal karena tehnya, dan Jalur Kuda Teh bermula dari daerah ini, membentang sampai ke Tibet, bahkan lebih jauh lagi.
+考古队的队长说，古道已经有一千多年的历史了，可是现存的路不多了，很多都被新修的公路盖住了。 | Ketua tim arkeologi berkata, jalur kuno itu sudah berusia lebih dari seribu tahun, tetapi jalan yang masih tersisa tidak banyak; sebagian besar tertutup jalan raya yang baru dibangun.
+他们这次要探索的，是村子后面山上的一段老路。 | Yang akan mereka jelajahi kali ini adalah seruas jalan lama di gunung belakang desa.
+大家顺着村里老人指的方向，在草里找了两天，终于找到了一段石头铺的台阶。 | Semua orang mengikuti arah yang ditunjuk para lansia desa, mencari di antara rerumputan selama dua hari, dan akhirnya menemukan seruas anak tangga berlapis batu.
+台阶上有很多小坑，队长说，那是马走了几百年踩出来的。 | Di anak tangga itu ada banyak lubang kecil; kata ketua tim, itu bekas pijakan kuda selama ratusan tahun.
+这段路跟上次在学校后面挖出来的小站正好相连，验证了村里老人一直说的那个故事。 | Ruas jalan ini tepat tersambung dengan persinggahan kecil yang digali di belakang sekolah waktu itu, membuktikan cerita yang selama ini dituturkan para lansia desa.
+! 普洱 | Pǔ'ěr | Pu'er
+! 自古 | zìgǔ | sejak zaman dahulu
+! 一带 | yídài | daerah
+! 西藏 | Xīzàng | Tibet
+! 甚至 | shènzhì | bahkan
+! 队长 | duìzhǎng | ketua tim
+! 历史 | lìshǐ | sejarah
+! 修 | xiū | membangun
+! 公路 | gōnglù | jalan raya
+! 盖 | gài | menutupi
+! 段 | duàn | ruas
+! 顺着 | shùnzhe | mengikuti
+! 指 | zhǐ | menunjuk
+! 石头 | shítou | batu
+! 铺 | pū | melapisi
+! 台阶 | táijiē | anak tangga
+! 坑 | kēng | lubang
+! 踩 | cǎi | memijak
+! 站 | zhàn | persinggahan
+
+安妮每天跟着考古队上山，晚上就去村里老人家里聊天。 | Setiap hari Ani ikut tim arkeologi naik gunung, dan malamnya mengobrol di rumah para lansia desa.
+她发现，老人们讲的故事，有很多跟印尼的民间故事很像，比如马会说话、山里住着神仙。 | Dia mendapati banyak cerita yang dituturkan para lansia mirip dengan cerita rakyat Indonesia, misalnya kuda yang bisa bicara dan dewa yang tinggal di gunung.
+她在这件事上很下功夫，把每一个故事都录下来，再写成文字。 | Dia bekerja keras merekam setiap cerita, lalu menuliskannya.
+有个九十岁的老奶奶，年轻的时候跟着马队走过古道。 | Ada seorang nenek berusia sembilan puluh tahun yang waktu muda pernah ikut rombongan kuda menempuh jalur kuno itu.
+她说，那时候一趟要走三个月，路上最怕的是突发的山洪和土匪。 | Katanya, dulu satu perjalanan memakan waktu tiga bulan, dan yang paling ditakuti di jalan adalah banjir bandang yang datang tiba-tiba dan para perampok.
+有一次，她的马陷入了泥里，几个男人使劲拖了半天，才{cái}把它拖出来。 | Suatu kali kudanya terperosok ke lumpur, dan beberapa pria menariknya sekuat tenaga cukup lama, barulah kudanya bisa ditarik keluar.
+“我们走一段，歇一段，晚上就在小站里住。现在你们坐车，一天就到了。” | "Kami berjalan seruas, beristirahat seruas, malamnya menginap di persinggahan kecil. Sekarang kalian naik mobil, sehari sudah sampai."
+安妮问她，想不想再去看看那条路。 | Ani bertanya apakah dia ingin melihat jalan itu lagi.
+老奶奶透过窗户望着远处的山，说：“想。可是走不动了。你们替我去看吧。” | Nenek itu memandang gunung di kejauhan melalui jendela, lalu berkata, "Mau. Tapi sudah tidak kuat berjalan. Kalian saja yang melihatnya untukku."
+! 民间 | mínjiān | rakyat
+! 神仙 | shénxiān | dewa
+! 下功夫 | xià gōngfu | bekerja keras
+! 录 | lù | merekam
+! 文字 | wénzì | tulisan
+! 马队 | mǎduì | rombongan kuda
+! 趟 | tàng | kali (perjalanan)
+! 山洪 | shānhóng | banjir bandang
+! 土匪 | tǔfěi | perampok
+! 泥 | ní | lumpur
+! 窗户 | chuānghu | jendela
+! 替 | tì | untuk, menggantikan
+
+考察的最后一天，下山的时候，天突然变了，下起了大雨。 | Pada hari terakhir penelusuran, saat turun gunung, cuaca tiba-tiba berubah dan turun hujan deras.
+考古队的车开到半路，一个轮子陷入了泥里，怎么也开不出来。 | Mobil tim arkeologi baru setengah jalan ketika salah satu rodanya terperosok ke lumpur dan tidak bisa keluar bagaimanapun caranya.
+大家只好下车，在雨里一起使劲推。 | Semua terpaksa turun dan bersama-sama mendorong sekuat tenaga di tengah hujan.
+山山坐在车里，透过玻璃看着外面，一点儿也不害怕，还{hái}给大家喊“加油”。 | Shanshan duduk di dalam mobil, memandang keluar melalui kaca, sama sekali tidak takut, bahkan meneriakkan "semangat" untuk semua.
+推了二十_分钟，车终于出来了，每个人身上都是泥。 | Setelah didorong dua puluh menit, mobil itu akhirnya keluar, dan badan setiap orang penuh lumpur.
+队长笑着说：“今天我们也算走了一回真正的茶马古道。” | Ketua tim tertawa, "Hari ini kita juga bisa dibilang menempuh Jalur Kuda Teh yang sesungguhnya."
+! 轮子 | lúnzi | roda
+! 推 | tuī | mendorong
+! 玻璃 | bōli | kaca
+! 喊 | hǎn | meneriakkan
+! 加油 | jiāyóu | semangat
+! 回 | huí | kali
+
+那几天，咖啡学校也很热闹。 | Beberapa hari itu, Sekolah Kopi juga ramai.
+岩温在试图解决一个老问题：咖啡果加工的时候，要用很多水，用过的水又脏又臭，以前都直接倒进河里。 | Yan Wen sedang mencoba memecahkan sebuah masalah lama: saat mengolah buah kopi dibutuhkan banyak air, dan air bekasnya kotor dan bau, yang dulu langsung dibuang ke sungai.
+他设计了一个小小的循环系统，把用过的水过滤以后再用，基本消除了污水。 | Dia merancang sebuah sistem sirkulasi kecil yang menyaring air bekas lalu memakainya kembali, sehingga air limbah pada dasarnya hilang.
+县里的人来看了，说要在全县推行。 | Orang dari kabupaten datang melihat dan berkata akan menerapkannya di seluruh kabupaten.
+舅舅说：“这是咖啡学校的第一个突破。” | Paman berkata, "Ini terobosan pertama Sekolah Kopi."
+学校里那台旧的烘焙机，转筒已经损坏了，旋转的时候声音很大。 | Mesin sangrai lama di sekolah, tabung putarnya sudah rusak, dan suaranya sangat keras saat berputar.
+岩温没有把它淘汰，而是自己拆开，换了零件，又把它修复了。 | Yan Wen tidak membuangnya, melainkan membongkarnya sendiri, mengganti suku cadangnya, dan memperbaikinya kembali.
+他说，机器跟人一样，要经常维护，温度也要慢慢调节，不能急。 | Katanya, mesin sama seperti manusia, harus sering dirawat, dan suhunya juga harus diatur perlahan, tidak boleh terburu-buru.
+
+咖啡园里也有新变化。 | Di kebun kopi juga ada perubahan baru.
+今年夏天虫子特别多，以前大家都用农药来消灭，可是咖啡学校的学员想了一个新办法：在园子里释放了几千只七星瓢虫，让它们去吃虫子。 | Musim panas ini serangganya sangat banyak; dulu semua orang memakai pestisida untuk membasminya, tetapi para peserta Sekolah Kopi punya cara baru: melepaskan beberapa ribu ekor kumbang koksi di kebun agar memakan hama itu.
+一个月以后，虫子少了一大半，农药一滴也没有用。 | Sebulan kemudian, hamanya berkurang lebih dari separuh, tanpa setetes pestisida pun.
+孩子们放了学，就来园子里帮忙拾地上掉下来的咖啡果，再给树根添一点儿土。 | Sepulang sekolah, anak-anak datang ke kebun membantu memungut buah kopi yang jatuh ke tanah, lalu menambahkan sedikit tanah di akar pohon.
+舅舅说，这是他爷爷那一代人就有的习惯，到了孩子们这一代，还{hái}在延续。 | Paman berkata, ini kebiasaan sejak generasi kakeknya, dan sampai generasi anak-anak ini masih berlanjut.
+
+在北京，大文也忙得不可开交。 | Di Beijing, Da Wen juga sibuk bukan main.
+这两年，国内兴起了一股“咖啡旅游”的热，很多城里人想去咖啡园住几天。 | Dua tahun ini, di dalam negeri sedang marak tren "wisata kopi", dan banyak orang kota ingin tinggal beberapa hari di kebun kopi.
+公司决定把体验周从一年一次增加到一年四次，相应地{de}，村里也要多准备一些住的地方。 | Perusahaan memutuskan menambah pekan pengalaman dari setahun sekali menjadi setahun empat kali; sejalan dengan itu, desa juga harus menyiapkan lebih banyak tempat menginap.
+哈山那边也想多进一些货，把更多的咖啡输出到印尼。 | Hasan juga ingin menambah pasokan barang dan mengekspor lebih banyak kopi ke Indonesia.
+为了让两个国家的顾客都看得懂，公司在包装上添加了印尼文，又加了国际通用的二维码。 | Agar pelanggan di kedua negara sama-sama bisa memahaminya, perusahaan menambahkan tulisan bahasa Indonesia pada kemasan, ditambah kode QR yang berlaku secara internasional.
+可是第一批货在海关拖延了半个月，差点儿误了咖啡馆的活动。 | Tetapi kiriman pertama tertahan setengah bulan di bea cukai, hampir saja membuat acara di kedai kopi terlewat.
+阿强说：“我们这几年树立的，不只是一个牌子，还{hái}是一个说到做到的形象。所以再难，也不能让顾客等。” | A Qiang berkata, "Yang kita bangun beberapa tahun ini bukan hanya sebuah merek, tapi juga citra sebagai pihak yang menepati kata-katanya. Jadi sesulit apa pun, jangan biarkan pelanggan menunggu."
+大文点点头。他知道，一个品牌是一点儿一点儿塑造出来的，可是要毁掉，只需要一次。 | Da Wen mengangguk. Dia tahu, sebuah merek dibentuk sedikit demi sedikit, tetapi untuk menghancurkannya hanya perlu sekali.
+! 岩温 | Yán Wēn | Yan Wen (nama orang)
+! 咖啡果 | kāfēiguǒ | buah kopi
+! 加工 | jiāgōng | mengolah
+! 臭 | chòu | bau
+! 倒 | dào | membuang (cairan)
+! 设计 | shèjì | merancang
+! 系统 | xìtǒng | sistem
+! 过滤 | guòlǜ | menyaring
+! 基本 | jīběn | pada dasarnya
+! 污水 | wūshuǐ | air limbah
+! 舅舅 | jiùjiu | paman
+! 台 | tái | kata satuan untuk mesin
+! 烘焙机 | hōngbèijī | mesin sangrai
+! 转筒 | zhuàntǒng | tabung putar
+! 拆 | chāi | membongkar
+! 零件 | língjiàn | suku cadang
+! 机器 | jīqì | mesin
+! 经常 | jīngcháng | sering
+! 温度 | wēndù | suhu
+
+回北京以前，山山在咖啡园里看到了一条小蛇，正在吞一只青蛙。 | Sebelum pulang ke Beijing, Shanshan melihat seekor ular kecil di kebun kopi yang sedang menelan seekor katak.
+她吓得大叫，躲到了舅舅身后。 | Dia menjerit ketakutan dan bersembunyi di belakang Paman.
+舅舅说：“别怕，它不吃人。它把青蛙吃了，青蛙就不会把咖啡花吃光。山里的东西，都是一个连一个的。” | Paman berkata, "Jangan takut, dia tidak makan orang. Dia memakan katak, jadi katak tidak menghabiskan bunga kopi. Segala sesuatu di gunung itu saling terhubung satu sama lain."
+山山想了想，问：“舅爷爷，你属什么？” | Shanshan berpikir sejenak, lalu bertanya, "Kakek Paman, shio Kakek apa?"
+“我属马。” | "Shioku kuda."
+“那你也是茶马古道上的马吗？” | "Kalau begitu, Kakek juga kuda di Jalur Kuda Teh?"
+舅舅哈哈大笑，从口袋里掏出一颗糖，塞给她：“对，我是一匹老马，走了一辈子的路。” | Paman tertawa terbahak-bahak, mengeluarkan sebutir permen dari sakunya dan menyelipkannya kepada Shanshan, "Benar, aku seekor kuda tua yang sudah berjalan seumur hidup."
+! 北京 | Běijīng | Beijing
+! 虫子 | chóngzi | serangga, hama
+! 农药 | nóngyào | pestisida
+! 学员 | xuéyuán | peserta
+! 园子 | yuánzi | kebun
+! 七星瓢虫 | qīxīng piáochóng | kumbang koksi
+! 滴 | dī | tetes
+! 放学 | fàngxué | pulang sekolah
+! 掉 | diào | jatuh
+! 树根 | shùgēn | akar pohon
+! 土 | tǔ | tanah
+! 代 | dài | generasi
+! 习惯 | xíguàn | kebiasaan
+! 不可开交 | bùkě-kāijiāo | bukan main
+! 国内 | guónèi | dalam negeri
+! 股 | gǔ | kata satuan untuk tren
+! 热 | rè | tren, demam
+! 旅游 | lǚyóu | wisata
+! 体验 | tǐyàn | pengalaman
+! 增加 | zēngjiā | menambah
+! 哈山 | Hāshān | Hasan (nama orang)
+! 货 | huò | barang
+! 国家 | guójiā | negara
+! 顾客 | gùkè | pelanggan
+! 包装 | bāozhuāng | kemasan
+! 印尼文 | Yìnníwén | tulisan bahasa Indonesia
+! 国际 | guójì | internasional
+! 二维码 | èrwéimǎ | kode QR
+! 批 | pī | kiriman
+! 海关 | hǎiguān | bea cukai
+! 差点儿 | chàdiǎnr | hampir
+! 咖啡馆 | kāfēiguǎn | kedai kopi
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 牌子 | páizi | merek
+! 形象 | xíngxiàng | citra
+! 品牌 | pǐnpái | merek
+! 毁 | huǐ | menghancurkan
+! 蛇 | shé | ular
+! 只 | zhī | kata satuan untuk hewan
+! 青蛙 | qīngwā | katak
+! 躲 | duǒ | bersembunyi
+! 舅爷爷 | jiùyéye | kakek paman
+! 哈哈 | hāhā | (tertawa)
+! 口袋 | kǒudai | saku
+! 颗 | kē | butir
+! 塞 | sāi | menyelipkan
+! 匹 | pǐ | kata satuan untuk kuda
+! 一辈子 | yíbèizi | seumur hidup
+? Mengapa Ani pergi ke Yunnan bulan Juli? | *Membantu tim arkeologi mengumpulkan cerita para lansia | Menghadiri pernikahan | Mengajar di Sekolah Kopi | Berlibur ke Tibet
+? Apa yang membuktikan cerita para lansia desa? | *Ruas jalan batu yang tersambung dengan persinggahan kecil | Sebuah peta lama | Foto kuda | Surat dari Tibet
+? Masalah apa yang dipecahkan Yan Wen? | *Air limbah dari pengolahan buah kopi | Kekurangan biji kopi | Jalan yang rusak | Mesin sangrai yang hilang
