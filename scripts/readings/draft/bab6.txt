@@ -381,3 +381,133 @@
 ? Menurut dokter, Shanshan sakit apa? | *Flu karena infeksi virus | Radang paru-paru | Keracunan makanan | Sakit perut
 ? Mengapa leher dan bahu Da Wen sakit? | *Dia menggendong Shanshan sambil duduk semalaman | Dia jatuh di rumah sakit | Dia dipijat Kakek | Dia bekerja terlalu lama
 ? Kabar apa yang disampaikan Miko kepada Ani? | *Miko hamil | Miko akan pindah | Miko juga sakit flu | Miko akan menikah
+
+@ b6-04 | 路上的意外 | Kecelakaan di jalan
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 周 | Zhōu | Zhou (nama marga)
+六月的一个星期六，急救课上完了，安妮骑着共享单车回家。 | Pada suatu Sabtu di bulan Juni, setelah kelas pertolongan pertama selesai, Ani pulang naik sepeda sewaan.
+天很热，马路上的人不多。 | Hari sangat panas, dan tidak banyak orang di jalan.
+在一个十字路口，她听见“砰”的一声，接着有人大喊：“救命啊！” | Di sebuah perempatan, dia mendengar suara "brak", disusul seseorang berteriak keras, "Tolong!"
+她回头一看，一辆电动车撞上了一位过马路的老人，两个人都倒在地上。 | Dia menoleh dan melihat sebuah sepeda listrik menabrak seorang lansia yang sedang menyeberang jalan; keduanya jatuh ke tanah.
+骑车的是个外卖员，他很快爬了起来，手臂上流着血。 | Pengendaranya seorang kurir pesan-antar makanan; dia cepat bangkit, dan lengannya berdarah.
+老人却躺在地上一动不动。 | Namun lansia itu terbaring di tanah tanpa bergerak.
+! 共享单车 | gòngxiǎng dānchē | sepeda sewaan
+! 砰 | pēng | brak, dor (bunyi)
+! 电动车 | diàndòngchē | sepeda listrik
+! 撞 | zhuàng | menabrak
+! 外卖员 | wàimàiyuán | kurir pesan-antar makanan
+
+安妮的脑子里“嗡”的一下，什么都想不起来了。 | Kepala Ani seperti berdengung; dia tidak bisa memikirkan apa pun.
+可是只过了几秒钟，老师上课时说的话就回到了她的脑袋里：先看环境安全不安全，再看伤员清醒不清醒。 | Tapi hanya beberapa detik kemudian, kata-kata guru saat kelas kembali ke kepalanya: pertama periksa apakah lingkungannya aman, lalu periksa apakah korban yang terluka sadar.
+她把车停在路边，跑过去，跪在老人身边，大声问：“大爷，您听得见吗？” | Dia memarkir sepedanya di pinggir jalan, berlari menghampiri, berlutut di samping lansia itu, dan bertanya keras, "Pak, Bapak bisa mendengar saya?"
+老人慢慢地{de}睁开眼睛，说：“听……听得见。” | Lansia itu perlahan membuka matanya dan berkata, "Bi... bisa."
+安妮松了一口气，至少他是清醒的。 | Ani menghela napas lega; setidaknya dia sadar.
+她发现老人的眼睛好像看不见东西，旁边的地上还{hái}有一根白色的盲杖。 | Dia menyadari mata lansia itu sepertinya tidak bisa melihat; di tanah di sampingnya juga ada sebuah tongkat putih tunanetra.
+原来他是一位盲人。 | Ternyata dia seorang tunanetra.
+! 嗡 | wēng | berdengung
+! 秒钟 | miǎozhōng | detik
+! 跪 | guì | berlutut
+! 大爷 | dàye | bapak (sapaan untuk pria tua)
+! 盲杖 | mángzhàng | tongkat tunanetra
+
+安妮让旁边的人打一二零，自己检查老人的伤。 | Ani menyuruh orang di sekitarnya menelepon 120, sementara dia sendiri memeriksa luka lansia itu.
+老人的额头破了，伤口不大，但是一直在流血。 | Dahi lansia itu robek; lukanya tidak besar, tapi terus berdarah.
+她从包里拿出一包纸巾，按在伤口上，又问：“您哪儿疼？脖子能动吗？” | Dia mengeluarkan sebungkus tisu dari tasnya, menekannya ke luka, lalu bertanya, "Bagian mana yang sakit? Leher Bapak bisa digerakkan?"
+老人说腿很疼，不敢动。 | Lansia itu berkata kakinya sangat sakit dan dia tidak berani bergerak.
+安妮记得老师说过，不知道伤在哪里的时候，千万不要随便搬动伤员。 | Ani ingat guru pernah berkata, kalau tidak tahu di mana lukanya, jangan sekali-kali sembarangan memindahkan korban.
+她就一直跪在旁边，握着老人的手，跟他说话，让他保持清醒。 | Maka dia terus berlutut di sampingnya, menggenggam tangan lansia itu dan mengajaknya bicara agar dia tetap sadar.
+那个外卖员也走过来，脸色发白，说：“都怪我，我骑得太快了。” | Kurir itu juga menghampiri dengan wajah pucat dan berkata, "Ini semua salahku; aku mengendarainya terlalu cepat."
+安妮看了看他的手臂：“你的伤也要处理，先坐下，别乱动。” | Ani melihat lengannya, "Lukamu juga harus ditangani; duduk dulu, jangan banyak bergerak."
+! 一二零 | yāo'èrlíng | 120 (nomor darurat medis)
+! 额头 | étóu | dahi
+! 纸巾 | zhǐjīn | tisu
+! 搬动 | bāndòng | memindahkan
+
+十_分钟后，救护车到了。 | Sepuluh menit kemudian, ambulans tiba.
+医生检查了一下，说老人的腿可能骨折了，需要马上去医院。 | Dokter memeriksa sebentar dan berkata kaki lansia itu mungkin patah, dan dia perlu segera dibawa ke rumah sakit.
+他对安妮说：“你处理得很对，伤口按得好，也没有乱搬他。” | Dia berkata kepada Ani, "Penanganan Anda sangat tepat; luka ditekan dengan baik, dan dia juga tidak sembarangan dipindahkan."
+警察也来了，记下了大家说的情况。 | Polisi juga datang dan mencatat keterangan semua orang.
+一位警察说，这个路口每年都有好几起交通事故，幸好这次没有伤亡。 | Seorang polisi berkata, di perempatan ini setiap tahun ada beberapa kecelakaan lalu lintas; untungnya kali ini tidak ada korban jiwa.
+安妮这才{cái}发现，自己的衣服上全是血，手也在发抖。 | Baru saat itulah Ani sadar bajunya penuh darah dan tangannya pun gemetar.
+! 救护车 | jiùhùchē | ambulans
+! 骨折 | gǔzhé | patah tulang
+! 警察 | jǐngchá | polisi
+! 起 | qǐ | kata satuan untuk kejadian
+! 交通事故 | jiāotōng shìgù | kecelakaan lalu lintas
+! 幸好 | xìnghǎo | untungnya
+! 发抖 | fādǒu | gemetar
+
+过了三天，安妮带着一些水果去医院看那位老人。 | Tiga hari kemudian, Ani membawa beberapa buah ke rumah sakit untuk menjenguk lansia itu.
+老人姓周，今年七十二岁，是一位钢琴调音师，眼睛是三十多岁的时候因为一种眼病失明的。 | Lansia itu bermarga Zhou, berusia tujuh puluh dua tahun, seorang penyetem piano; matanya menjadi buta karena suatu penyakit mata saat dia berusia tiga puluhan.
+他的腿果然骨折了，做了手术，现在要坐轮椅，医生说至少三个月才{cái}能康复。 | Kakinya memang patah; dia sudah dioperasi dan sekarang harus duduk di kursi roda; dokter berkata setidaknya perlu tiga bulan baru bisa pulih.
+一听见安妮的声音，周大爷就笑了：“是你啊，那天要不是你，我这条老命就危险了。” | Begitu mendengar suara Ani, Kakek Zhou langsung tersenyum, "Ternyata kamu; hari itu kalau bukan karena kamu, nyawa tuaku ini sudah dalam bahaya."
+安妮说：“大爷，您别这么说，换了谁都会这么做的。” | Ani berkata, "Pak, jangan berkata begitu; siapa pun pasti akan melakukan hal yang sama."
+周大爷摇摇头：“不是谁都会的。现在很多人看见有人倒在地上，怕麻烦，不敢救助。” | Kakek Zhou menggelengkan kepala, "Tidak semua orang. Sekarang banyak orang yang melihat ada orang jatuh di tanah, takut repot dan tidak berani menolong."
+! 钢琴 | gāngqín | piano
+! 调音师 | tiáoyīnshī | penyetem (alat musik)
+! 失明 | shīmíng | menjadi buta
+! 手术 | shǒushù | operasi
+
+他们聊了很久。 | Mereka mengobrol lama sekali.
+周大爷说，失去视力以后，他整整一年不愿意出门，觉得自己没有用了。 | Kakek Zhou berkata, setelah kehilangan penglihatan, selama setahun penuh dia tidak mau keluar rumah dan merasa dirinya tidak berguna.
+后来，一个朋友教他调钢琴，他发现，没有了视觉，他的耳朵反而更灵了。 | Kemudian seorang teman mengajarinya menyetem piano, dan dia menyadari bahwa tanpa penglihatan, telinganya justru lebih peka.
+“人的身体真奇怪，关上一扇门，就会打开一扇窗。 | "Tubuh manusia benar-benar aneh; menutup satu pintu, akan terbuka satu jendela.
+你看，我现在七十多了，还{hái}在工作，脑子比很多年轻人还{hái}清楚。” | Lihat, sekarang aku sudah tujuh puluh lebih dan masih bekerja; pikiranku lebih jernih daripada banyak anak muda."
+安妮问他，看不见别人的脸，怎么知道别人是高兴还{hái}是生气。 | Ani bertanya kepadanya, kalau tidak bisa melihat wajah orang lain, bagaimana dia tahu orang itu senang atau marah.
+周大爷说：“面部表情我看不见，可是声音里什么都有。 | Kakek Zhou berkata, "Ekspresi wajah memang tidak bisa kulihat, tapi di dalam suara ada segalanya.
+你刚才进门的时候，声音很轻，说明你有点儿紧张；现在你说话快了，说明你放松了。” | Waktu kamu masuk tadi, suaramu sangat pelan, artinya kamu agak tegang; sekarang bicaramu lebih cepat, artinya kamu sudah santai."
+安妮吃了一惊，因为他说得完全对。 | Ani terkejut, karena yang dia katakan sepenuhnya benar.
+她又问，他怎么能听出钢琴哪个音不准。 | Dia bertanya lagi, bagaimana dia bisa mendengar nada piano mana yang tidak tepat.
+周大爷说，耳朵的神经跟肌肉一样，越练越灵；他每天都要练两个小时。 | Kakek Zhou berkata, saraf telinga sama seperti otot, makin dilatih makin peka; setiap hari dia berlatih dua jam.
+说着，他清了清嗓子，用很低的声音唱了一个音：“你听，这就是钢琴中间的那个音。” | Sambil berkata begitu, dia berdeham, lalu menyanyikan satu nada dengan suara sangat rendah, "Dengar, inilah nada di tengah piano itu."
+安妮不懂音乐，但是她相信，他唱得一点儿也不差。 | Ani tidak paham musik, tapi dia percaya nyanyiannya sama sekali tidak meleset.
+! 吃了一惊 | chīle yì jīng | terkejut
+! 肌肉 | jīròu | otot
+! 音 | yīn | nada, bunyi
+! 清嗓子 | qīng sǎngzi | berdeham
+! 扇 | shàn | kata satuan untuk pintu atau jendela
+! 灵 | líng | peka, tajam
+! 表情 | biǎoqíng | ekspresi
+
+周大爷的女儿也在病房里。 | Putri Kakek Zhou juga ada di kamar pasien.
+她说，医生检查的时候发现，父亲的身体比同岁数的人强壮得多，免疫力也很好，所以伤口长得很快。 | Dia berkata, ketika dokter memeriksa, ternyata tubuh ayahnya jauh lebih kuat daripada orang seusianya, dan daya tahan tubuhnya juga sangat baik, jadi lukanya cepat sembuh.
+医生还{hái}说，衰老是没有办法的事，可是心态好的人，寿命一般也长一点儿。 | Dokter juga berkata, menua adalah hal yang tidak bisa dihindari, tetapi orang yang sikap mentalnya baik biasanya umurnya juga sedikit lebih panjang.
+周大爷笑着说：“我这个人，就是生命力强，跟野草一样。” | Kakek Zhou berkata sambil tertawa, "Aku ini memang daya hidupnya kuat, seperti rumput liar."
+! 免疫力 | miǎnyìlì | daya tahan tubuh
+! 心态 | xīntài | sikap mental
+! 野草 | yěcǎo | rumput liar
+
+安妮回到家，把这件事告诉了大文。 | Ani pulang dan menceritakan peristiwa ini kepada Da Wen.
+大文正坐在电脑前面，一边揉眼睛，一边揉脖子。 | Da Wen sedang duduk di depan komputer sambil mengucek mata dan memijat lehernya.
+最近公司事情多，他每天看屏幕十几个小时，近视越来越严重，颈椎也开始疼了。 | Akhir-akhir ini perusahaan banyak urusan; setiap hari dia menatap layar belasan jam, rabun jauhnya makin parah, dan tulang lehernya pun mulai sakit.
+上个星期他去医院内科看了看，医生说他没有什么大病，就是太疲劳了，需要减压。 | Minggu lalu dia periksa ke poli penyakit dalam di rumah sakit; dokter berkata dia tidak punya penyakit serius, hanya terlalu lelah dan perlu mengurangi stres.
+安妮说：“周大爷说，身心是连在一起的，心累了，身体也会累。 | Ani berkata, "Kakek Zhou bilang, jiwa dan raga itu terhubung; kalau hati lelah, tubuh juga akan lelah.
+你以后晚上十点以后不准看电脑。” | Mulai sekarang kamu tidak boleh melihat komputer setelah pukul sepuluh malam."
+大文做了一个“好的”的手势，又把眉毛一挑：“那手机呢？” | Da Wen membuat isyarat tangan "oke", lalu mengangkat alisnya, "Lalu bagaimana dengan ponsel?"
+“手机也不行！” | "Ponsel juga tidak boleh!"
+! 揉 | róu | mengucek, memijat
+! 屏幕 | píngmù | layar
+! 挑 | tiǎo | mengangkat (alis)
+
+这时候，山山在地上爬过来，一把抓住了大文的裤子。 | Saat itu, Shanshan merangkak di lantai menghampiri dan langsung mencengkeram celana Da Wen.
+她最近刚长出两颗小牙，口腔医生说长得很好，可是她现在什么东西都要放进嘴里咬一咬。 | Baru-baru ini tumbuh dua gigi kecilnya; dokter gigi berkata tumbuhnya bagus, tapi sekarang dia ingin memasukkan apa saja ke mulut dan menggigitnya.
+大文把她抱起来，她就伸出小舌头，对着大文“噗噗”地{de}吹泡泡。 | Da Wen menggendongnya, lalu dia menjulurkan lidah kecilnya dan meniup gelembung "pfft pfft" ke arah Da Wen.
+“你看你，真皮！”大文笑着说。 | "Lihat kamu, nakal sekali!" kata Da Wen sambil tertawa.
+安妮突然有了一个主意。 | Ani tiba-tiba mendapat ide.
+她拿来一盒印泥，把山山的小脚轻轻按在一张白纸上，留下了两个小小的脚印。 | Dia mengambil sekotak tinta stempel, lalu dengan lembut menekan kaki kecil Shanshan ke selembar kertas putih, meninggalkan dua jejak kaki mungil.
+她在纸上写下日期，说：“等她长大了，看看她的脚长了多少。” | Dia menuliskan tanggal di kertas itu dan berkata, "Nanti kalau dia sudah besar, kita lihat berapa banyak kakinya tumbuh."
+大文看着那两个脚印，突然觉得眼睛不那么累了。 | Da Wen memandangi dua jejak kaki itu dan tiba-tiba merasa matanya tidak begitu lelah lagi.
+! 爬 | pá | merangkak
+! 抓 | zhuā | mencengkeram
+! 颗 | kē | kata satuan untuk gigi
+! 咬 | yǎo | menggigit
+! 噗噗 | pūpū | pfft pfft (bunyi meniup)
+! 吹泡泡 | chuī pàopao | meniup gelembung
+! 印泥 | yìnní | tinta stempel
+! 盒 | hé | kotak (kata satuan)
+! 日期 | rìqī | tanggal
+? Apa yang pertama-tama diperiksa Ani pada lansia yang tertabrak? | *Apakah lingkungan aman dan apakah dia sadar | Apakah dia membawa dompet | Siapa yang salah | Apakah kakinya patah
+? Apa pekerjaan Kakek Zhou? | *Penyetem piano | Dokter | Kurir pesan-antar | Guru musik
+? Apa saran dokter untuk Da Wen? | *Mengurangi stres karena dia terlalu lelah | Operasi leher | Memakai kursi roda | Berhenti bekerja
