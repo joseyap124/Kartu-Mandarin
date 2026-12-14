@@ -2,3 +2,5 @@ node_modules/
 dist/
 *.tmp
 .DS_Store
+# Engine binary is fetched per platform by the launcher, never tracked.
+.claude/skills/impeccable/scripts/bin/
