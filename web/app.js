@@ -127,6 +127,7 @@ const ICONS = {
   review: '<path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/><path d="M12 8v4l3 2"/>',
   left: '<path d="M15 5l-7 7 7 7"/>',
   right: '<path d="M9 5l7 7-7 7"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7"/>',
   book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/><path d="M9 7h6"/>',
   ear: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/>',
   tone: '<path d="M3 7h4M9 17l4-10M15 7l3 10 3-6"/>',
@@ -1651,14 +1652,14 @@ function readListView(_, raw) {
   const tab = raw === 'saya' ? raw : Number(raw) || Number(S.set.readLv) || 1;
   const chips = [1, 2, 3, 4, 5, 6].map((l) => `<a class="chip" href="#read/${l}" aria-pressed="${tab === l}">HSK ${l}</a>`).join('') + `<a class="chip" href="#read/saya" aria-pressed="${tab === 'saya'}">Bacaan saya</a>`;
   app.innerHTML = `${top('Bacaan', { kicker: 'Teks bertingkat HSK 1–6' })}
-  <div class="page"><div class="tools levels">${chips}</div><div id="rlist"><p class="muted">Memuat bacaan…</p></div></div>
+  <div class="page"><div class="tools levels tabs" role="navigation" aria-label="Tingkat">${chips}</div><div id="rlist"><p class="muted">Memuat bacaan…</p></div></div>
   ${tab === 'saya' ? `<a class="fab" href="#readnew">${icon('plus')} Tambah bacaan</a>` : ''}`;
   if (tab !== 'saya') { S.set.readLv = tab; save(); }
-  const item = (p) => {
+  const item = (p, num) => {
     const log = readLog()[p.id];
     const status = log ? `<span class="tag ok">${p.q.length ? `Selesai · ${log.score}/${log.n} benar` : 'Sudah dibaca'}</span>` : '';
-    return `<a class="rcard" href="#readp/${esc(p.id)}"><span class="rt hz">${esc(p.t)}</span>${p.ti ? `<span class="ri">${esc(p.ti)}</span>` : ''}
-      <span class="meta">${p.n} hanzi${p.q.length ? ` · ${p.q.length} soal` : ''} ${status}</span></a>`;
+    return `<a class="rcard${num ? ' num' : ''}${log ? ' done' : ''}" href="#readp/${esc(p.id)}">${num ? `<span class="rno" aria-hidden="true">${log ? icon('check') : num}</span>` : ''}<span class="rbody"><span class="rt hz">${esc(p.t)}</span>${p.ti ? `<span class="ri">${esc(p.ti)}</span>` : ''}
+      <span class="meta">${p.n} hanzi${p.q.length ? ` · ${p.q.length} soal` : ''} ${status}</span></span></a>`;
   };
   if (tab === 'saya') {
     const list = myReads().map((o) => item({ ...o, n: hanCount(o.text), q: [] }));
@@ -1670,9 +1671,16 @@ function readListView(_, raw) {
     if (!$('#rlist')) return;
     const list = all.filter((p) => p.lv === tab && !p.bab);
     const babs = all.filter((p) => p.lv === tab && p.bab).sort((a, b) => a.id.localeCompare(b.id));
-    $('#rlist').innerHTML = `<p class="muted intro">Teks ini ditulis khusus untuk aplikasi ini dengan kosakata HSK ${tab === 1 ? '1' : `1–${tab}`}. Nama orang dan kata di atas level ini dicantumkan di bagian Kosakata. Ketuk kata mana pun untuk melihat arti dan mendengarkan pelafalannya.</p>
-      ${babs.length ? `<div class="sec"><h2>Cerita per bab <small class="muted">${babs.length}</small></h2><p class="muted" style="font-size:14px;margin:-4px 0 10px">Satu cerita bersambung; setiap bagian memakai kosakata bab HSK ${tab} yang sama.</p><div class="rlist">${babs.map((p) => item({ ...p, ti: `${p.bt.replace(/:.*/, '')} · ${p.ti}` })).join('')}</div></div>` : ''}
-      ${list.length ? `<div class="sec">${babs.length ? '<h2>Bacaan tambahan</h2>' : ''}<div class="rlist">${list.map((p) => item(p)).join('')}</div></div>` : babs.length ? '' : '<p class="muted">Bacaan belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'}`;
+    const logs = readLog();
+    const doneN = babs.filter((p) => logs[p.id]).length;
+    // Continue from the chapter after the last one read; otherwise start at chapter 1.
+    const lastK = babs.reduce((k, p, i) => (logs[p.id] && (k < 0 || logs[p.id].at > logs[babs[k].id].at) ? i : k), -1);
+    const nextBab = babs[lastK + 1] || (lastK < 0 ? babs[0] : null);
+    const cont = nextBab ? `<a class="mockcta" href="#readp/${esc(nextBab.id)}">${icon('read')}<span><b>${lastK < 0 ? 'Mulai membaca' : 'Lanjutkan'}: <span class="hz">${esc(nextBab.t)}</span></b><small>${esc(nextBab.bt.replace(/:.*/, ''))} · ${esc(nextBab.ti)} · ${nextBab.n} hanzi</small></span>${icon('right')}</a>` : '';
+    $('#rlist').innerHTML = `${babs.length ? `${cont}<div class="rprog"><div class="bar-p"><i style="width:${Math.round((doneN / babs.length) * 100)}%"></i></div><span class="muted">${doneN} dari ${babs.length} bab sudah dibaca</span></div>` : ''}
+      <details class="rhelp"><summary>Tentang bacaan HSK ${tab}</summary><p class="muted">Teks ini ditulis khusus untuk aplikasi ini dengan kosakata HSK ${tab === 1 ? '1' : `1–${tab}`}. ${babs.length ? `Cerita per bab adalah satu cerita bersambung; setiap bagian memakai kosakata bab HSK ${tab} yang sama. ` : ''}Nama orang dan kata di atas level ini dicantumkan di bagian Kosakata. Ketuk kata mana pun untuk melihat arti dan mendengarkan pelafalannya.</p></details>
+      ${babs.length ? `<h2 class="sec">Cerita per bab <small class="muted">${babs.length}</small></h2><div class="rlist">${babs.map((p) => item(p, Number(p.id.split('-')[1]))).join('')}</div>` : ''}
+      ${list.length ? `${babs.length ? '<h2 class="sec" style="margin-top:24px">Bacaan tambahan</h2>' : ''}<div class="rlist">${list.map((p) => item(p)).join('')}</div>` : babs.length ? '' : '<p class="muted">Bacaan belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'}`;
   });
 }
 

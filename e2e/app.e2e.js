@@ -863,9 +863,11 @@ test('cerita bab: each HSK 1 chapter has a story, linked from its set, next goes
   const { page, errors } = await open();
   await page.goto(`${URL}#read/1`);
   await page.waitForSelector('#rlist .rcard');
-  const titles = await page.locator('#rlist .sec').first().locator('.ri').allInnerTexts();
-  assert.equal(titles.length, 19);
-  assert.match(titles[0], /^Bab 1 · /);
+  const nums = await page.locator('#rlist .rcard.num .rno').allInnerTexts();
+  assert.equal(nums.length, 19);
+  assert.deepEqual(nums.slice(0, 3), ['1', '2', '3']);
+  assert.equal(await page.locator('#rlist .mockcta[href="#readp/b1-01"]').count(), 1, 'a start button points at chapter 1');
+  assert.match(await page.locator('#rlist .rprog').innerText(), /0 dari 19 bab/);
   assert.equal(await page.locator('#rlist .rcard').count(), 24, '19 chapter stories and 5 extra readings');
   assert.equal(await page.locator('#rlist .meta', { hasText: 'HSK 1 ·' }).count(), 0, 'no level label in a level list');
   await shot(page, '37-cerita-bab');
