@@ -5716,3 +5716,190 @@
 ? Apa yang dilakukan Shanshan saat makan malam tahun baru di rumah tetangga? | *Ikut berlutut memberi salam tahun baru kepada kakek-neneknya | Menyanyi lagu Indonesia | Menangis karena takut | Tidur lebih awal
 ? Bagaimana biji kopi akhirnya sampai ke kedai saat banjir? | *Diangkut dengan perahu kecil lewat jalur air | Dikirim dengan pesawat | Dibawa truk besar | Tidak sampai
 ? Apa arti nama kopi "Dua Gunung"? | *Campuran biji Yunnan dan Jawa, dua negara bersatu | Dua kebun milik Paman | Dua jenis gula | Dua kedai kopi
+
+@ b6-38 | 地下的路 | Jalan di Bawah Tanah
+春天来临的时候，村子里的新学校已经盖了一半。 | Ketika musim semi tiba, sekolah baru di desa sudah setengah jadi.
+工程的进展比预期的快，村里的人轮流来工地帮忙，舅舅和杨老师每天轮流去监督，看工人用的材料对不对。 | Kemajuan proyek lebih cepat dari yang diharapkan; warga desa bergiliran datang ke lokasi untuk membantu, dan Paman serta Guru Yang setiap hari bergiliran mengawasi apakah bahan yang dipakai pekerja sudah benar.
+县里的人也来检测过两次，水泥和钢筋都检验合格了。 | Orang dari kabupaten juga sudah dua kali datang menguji, dan semen serta besi tulangannya lolos pemeriksaan.
+大文在北京，每天都要看舅舅发来的照片，看着一面一面的墙立起来，比看公司的销量还{hái}高兴。 | Da Wen di Beijing setiap hari melihat foto-foto yang dikirim Paman; melihat dinding demi dinding berdiri, dia lebih senang daripada melihat angka penjualan perusahaan.
+不过，公司最近也有一件事一直困扰着他。 | Namun, belakangan ada satu hal di perusahaan yang terus mengganggu pikirannya.
+现在的咖啡只来自两个村子，产量有局限，订单却越来越多。 | Kopi saat ini hanya berasal dari dua desa, hasil panennya terbatas, sementara pesanan makin banyak.
+阿强主张扩展到更多的村子，可是舅舅说，年轻人都往城里流动，愿意种咖啡的人越来越少，哪个村子都一样，没有例外。 | A Qiang berpendapat perlu diperluas ke lebih banyak desa, tetapi Paman berkata anak muda semuanya berpindah ke kota, dan orang yang mau menanam kopi makin sedikit; semua desa sama, tidak ada pengecualian.
+这个问题怎么解，大文还{hái}没有想好。 | Bagaimana memecahkan masalah ini, Da Wen belum menemukan jawabannya.
+! 盖 | gài | membangun
+! 工程 | gōngchéng | proyek
+! 预期 | yùqī | harapan
+! 工地 | gōngdì | lokasi proyek
+! 舅舅 | jiùjiu | paman
+! 杨 | Yáng | Yang (nama marga)
+! 工人 | gōngrén | pekerja
+! 材料 | cáiliào | bahan
+! 县 | xiàn | kabupaten
+! 水泥 | shuǐní | semen
+! 钢筋 | gāngjīn | besi tulangan
+! 合格 | hégé | lolos, memenuhi syarat
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 北京 | Běijīng | Beijing
+! 销量 | xiāoliàng | penjualan
+
+可是三月中旬，工程突然停了下来。 | Tetapi pertengahan Maret, proyek itu tiba-tiba terhenti.
+工人在学校后面挖地基的时候，挖出了一些旧的东西：几个破碗，一些铜钱，还{hái}有一块刻着字的石头。 | Ketika para pekerja menggali fondasi di belakang sekolah, mereka menemukan beberapa benda lama: beberapa mangkuk pecah, sejumlah koin tembaga, dan sebuah batu bertuliskan ukiran.
+这些东西埋在土里不知道多少年了，有一半还{hái}露在外面。 | Benda-benda ini sudah terkubur di tanah entah berapa tahun, dan separuhnya masih menyembul keluar.
+舅舅马上让工人停下来，拦住了想来捡铜钱的孩子，然后给县里打了电话。 | Paman langsung menyuruh para pekerja berhenti, mencegah anak-anak yang ingin memungut koin tembaga, lalu menelepon kabupaten.
+三天以后，省里的考古队来了。 | Tiga hari kemudian, tim arkeologi dari provinsi datang.
+他们在村子里考察了一个星期，最后得出了结论：这里两百多年前是茶马古道上的一个小站，赶马的人走累了，就在这里休息、喝茶、换马。 | Mereka meneliti di desa selama seminggu, dan akhirnya menyimpulkan: dua ratus tahun lalu tempat ini adalah sebuah persinggahan kecil di Jalur Kuda Teh; para penggiring kuda yang lelah beristirahat, minum teh, dan berganti kuda di sini.
+那块石头上刻的字，是当年一个商人留下的，意思是“一路平安”。 | Tulisan yang terukir di batu itu ditinggalkan seorang pedagang pada masa itu, artinya "selamat sepanjang jalan".
+! 来自 | láizì | berasal dari
+! 产量 | chǎnliàng | hasil panen
+! 订单 | dìngdān | pesanan
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 主张 | zhǔzhāng | berpendapat
+! 中旬 | zhōngxún | pertengahan bulan
+! 挖 | wā | menggali
+! 地基 | dìjī | fondasi
+! 破 | pò | pecah
+! 碗 | wǎn | mangkuk
+! 铜钱 | tóngqián | koin tembaga
+! 刻 | kè | mengukir
+! 石头 | shítou | batu
+! 土 | tǔ | tanah
+! 捡 | jiǎn | memungut
+! 省 | shěng | provinsi
+! 考古队 | kǎogǔduì | tim arkeologi
+! 结论 | jiélùn | kesimpulan
+! 茶马古道 | Chámǎ Gǔdào | Jalur Kuda Teh
+! 站 | zhàn | persinggahan
+! 赶 | gǎn | menggiring
+! 当年 | dāngnián | masa itu
+! 商人 | shāngrén | pedagang
+! 一路平安 | yílù píng'ān | selamat sepanjang jalan
+
+村里的人都聚集在工地上看热闹。 | Warga desa berkumpul di lokasi proyek untuk menonton.
+有个老人说，他小时候听爷爷讲过，村子后面以前有一条路，马队从这里经过，把普洱的茶运到很远的地方去。 | Seorang lansia berkata, waktu kecil dia pernah mendengar kakeknya bercerita bahwa dulu di belakang desa ada sebuah jalan; rombongan kuda lewat di sini, mengangkut teh Pu'er ke tempat-tempat yang sangat jauh.
+可是大家都以为那只是一个故事。 | Tetapi semua orang mengira itu hanya sebuah cerita.
+考古队的人说，这些东西都要交给国家，村里人主动捐赠，还{hái}可以在县博物馆里留下他们的名字。 | Tim arkeologi berkata, semua benda ini harus diserahkan kepada negara; kalau warga desa menyumbangkannya secara sukarela, nama mereka bahkan bisa dicantumkan di museum kabupaten.
+舅舅第一个签了字。 | Paman yang pertama menandatangani.
+他说：“祖先留下的东西，不是我们一家的，是大家的。我们能继承的，是他们走路的那股劲儿。” | Dia berkata, "Barang peninggalan leluhur bukan milik satu keluarga kita, melainkan milik semua. Yang bisa kita warisi adalah semangat mereka dalam menempuh perjalanan."
+! 聚集 | jùjí | berkumpul
+! 看热闹 | kàn rènao | menonton keramaian
+! 马队 | mǎduì | rombongan kuda
+! 普洱 | Pǔ'ěr | Pu'er
+! 运 | yùn | mengangkut
+! 国家 | guójiā | negara
+! 主动 | zhǔdòng | secara sukarela
+! 博物馆 | bówùguǎn | museum
+! 签字 | qiānzì | menandatangani
+! 祖先 | zǔxiān | leluhur
+! 股 | gǔ | kata satuan untuk semangat
+! 劲儿 | jìnr | semangat, tenaga
+
+考古的工作结束以后，工程又开始了。 | Setelah pekerjaan arkeologi selesai, proyek dimulai lagi.
+中间间隔了整整两个星期，雨季又快来了，大家都很着急。 | Ada jeda dua minggu penuh di antaranya, dan musim hujan sudah hampir tiba, sehingga semua orang sangat cemas.
+为了弥补耽误的时间，工人们每天早上提前一个小时开工。 | Untuk menebus waktu yang tertunda, para pekerja setiap pagi mulai bekerja satu jam lebih awal.
+设计师也简化了一些不重要的地方，比如把屋顶上的花纹去掉了，可是安全的部分一点儿也不能减。 | Perancang juga menyederhanakan beberapa bagian yang tidak penting, misalnya menghilangkan motif hias di atap, tetapi bagian yang menyangkut keamanan tidak boleh dikurangi sedikit pun.
+有人想砍掉学校旁边的一棵老树，好让卡车开进来，杨老师不_同意：“这棵树比学校还{hái}老，孩子们夏天都在下面读书。” | Ada yang ingin menebang sebatang pohon tua di samping sekolah agar truk bisa masuk, tetapi Guru Yang tidak setuju, "Pohon ini lebih tua dari sekolah; di musim panas anak-anak membaca di bawahnya."
+最后，卡车绕了一条远路，老树留了下来。 | Akhirnya, truk itu memutar lewat jalan yang lebih jauh, dan pohon tua itu tetap berdiri.
+
+四月中旬，雨季提前来了。 | Pertengahan April, musim hujan datang lebih awal.
+县里的气象站一直在监测天气，有一天晚上发来通知：后半夜雨势会加剧，请各村做好准备。 | Stasiun cuaca kabupaten terus memantau cuaca, dan suatu malam mengirim pemberitahuan: setelah tengah malam hujan akan makin deras, setiap desa diminta bersiap.
+工地上还{hái}放着很多水泥，要是被雨淋了，就全都不能用了。 | Di lokasi proyek masih ada banyak semen; kalau kehujanan, semuanya tidak bisa dipakai lagi.
+舅舅带着十几个人，把一块一块的大塑料布扣在水泥上，又用石头压住。 | Paman membawa belasan orang menutupkan lembaran-lembaran terpal plastik besar di atas semen, lalu menindihnya dengan batu.
+山上的水顺着沟往下流，有一部分流入了刚挖好的地基。 | Air dari gunung mengalir turun mengikuti parit, dan sebagian masuk ke fondasi yang baru digali.
+大家拿着桶，一桶一桶地{de}往外舀，一直干到天亮。 | Semua orang membawa ember dan menimba keluar ember demi ember, bekerja sampai fajar.
+天亮以后，雨慢慢减弱了，太阳从云里露了出来，雨水一滴一滴地{de}从树叶上落下来。 | Setelah fajar, hujan perlahan mereda, matahari menyembul dari balik awan, dan air hujan menetes satu per satu dari dedaunan.
+水泥一包也没有湿，大家尽了全力，总算免了一次大损失。 | Tidak sebungkus semen pun basah; semua sudah mengerahkan segenap tenaga, dan akhirnya terhindar dari kerugian besar.
+! 整整 | zhěngzhěng | penuh
+! 雨季 | yǔjì | musim hujan
+! 耽误 | dānwu | tertunda
+! 提前 | tíqián | lebih awal
+! 开工 | kāigōng | mulai bekerja
+! 设计师 | shèjìshī | perancang
+! 屋顶 | wūdǐng | atap
+! 花纹 | huāwén | motif hias
+! 安全 | ānquán | keamanan
+! 部分 | bùfen | bagian
+! 减 | jiǎn | mengurangi
+! 棵 | kē | kata satuan untuk pohon
+! 卡车 | kǎchē | truk
+! 绕 | rào | memutar
+
+四月底，新学校历经四个多月，终于盖好了。 | Akhir April, setelah melalui lebih dari empat bulan, sekolah baru akhirnya selesai dibangun.
+开学典礼那天，村里请了舞狮队，鼓声一响，红色的狮子在院子里跳来跳去，大家都说这是一个吉祥的开头。 | Pada hari upacara pembukaan sekolah, desa mengundang tim barongsai; begitu genderang berbunyi, singa merah itu melompat-lompat di halaman, dan semua bilang ini awal yang membawa keberuntungan.
+大文和安妮也带着山山来了。 | Da Wen dan Ani juga datang membawa Shanshan.
+学校门口立着那面用旧砖砌的墙，墙上那行“知识改变命运”的字，是阿花照着她抄下来的样子，重新写上去的。 | Di depan sekolah berdiri dinding yang dibangun dari bata lama itu; tulisan "Ilmu mengubah nasib" di atasnya ditulis ulang oleh A Hua berdasarkan salinannya.
+墙的旁边，还{hái}放着一块新石头，上面刻着四个字：一路平安。 | Di samping dinding itu juga diletakkan sebuah batu baru yang terukir empat huruf: selamat sepanjang jalan.
+阿花代表以前的学生讲话。 | A Hua berbicara mewakili para alumni.
+她的讲话开头很紧张，声音都在抖，可是越讲越好。 | Awal pidatonya sangat gugup, suaranya sampai bergetar, tetapi makin lama makin baik.
+结尾的时候，她说：“两百年前，有人从这里出发，走到很远的地方。今天，我们也要从这里出发。” | Di akhir pidato, dia berkata, "Dua ratus tahun lalu, ada orang yang berangkat dari sini menuju tempat yang sangat jauh. Hari ini, kita juga akan berangkat dari sini."
+大家鼓掌鼓了很久。 | Semua bertepuk tangan lama sekali.
+杨老师说，这是给全村的孩子开启了一扇新的门。 | Guru Yang berkata, ini membukakan sebuah pintu baru bagi anak-anak seluruh desa.
+典礼结束以后，村里请大家吃饭，摆了二十桌。 | Setelah upacara selesai, desa menjamu semua orang makan, sampai dua puluh meja.
+山山第一次自己用筷子，夹了一块肉，还{hái}没有送到嘴边就掉了，旁边的孩子都笑了，她也跟着笑。 | Shanshan pertama kali memakai sumpit sendiri; dia menjepit sepotong daging, tetapi belum sampai ke mulut sudah jatuh; anak-anak di sampingnya tertawa, dan dia ikut tertawa.
+! 气象站 | qìxiàngzhàn | stasiun cuaca
+! 通知 | tōngzhī | pemberitahuan
+! 雨势 | yǔshì | intensitas hujan
+! 淋 | lín | kehujanan
+! 塑料布 | sùliàobù | terpal plastik
+! 压 | yā | menindih
+! 顺着 | shùnzhe | mengikuti
+! 沟 | gōu | parit
+! 桶 | tǒng | ember
+! 舀 | yǎo | menimba
+! 干 | gàn | bekerja
+! 天亮 | tiānliàng | fajar
+! 滴 | dī | tetes
+! 树叶 | shùyè | daun
+! 湿 | shī | basah
+! 全力 | quánlì | segenap tenaga
+! 总算 | zǒngsuàn | akhirnya
+! 损失 | sǔnshī | kerugian
+! 典礼 | diǎnlǐ | upacara
+! 舞狮队 | wǔshīduì | tim barongsai
+! 鼓声 | gǔshēng | suara genderang
+! 响 | xiǎng | berbunyi
+! 狮子 | shīzi | singa
+! 安妮 | Ānnī | Ani (nama orang)
+! 山山 | Shānshan | Shanshan (nama anak)
+! 砖 | zhuān | bata
+! 砌 | qì | menyusun (bata)
+! 行 | háng | baris
+! 知识 | zhīshi | ilmu
+! 命运 | mìngyùn | nasib
+! 阿花 | Āhuā | A Hua (nama orang)
+! 照着 | zhàozhe | berdasarkan
+! 抄 | chāo | menyalin
+! 重新 | chóngxīn | ulang
+! 代表 | dàibiǎo | mewakili
+! 讲话 | jiǎnghuà | berpidato; pidato
+! 抖 | dǒu | bergetar
+! 出发 | chūfā | berangkat
+! 鼓掌 | gǔzhǎng | bertepuk tangan
+! 扇 | shàn | kata satuan untuk pintu
+
+就在同一个星期，乐乐也传来了好消息。 | Pada minggu yang sama, Lele juga mengirim kabar baik.
+在省里的少年跳水比赛上，他击败了去年的冠军，拿了第一名。 | Di lomba loncat indah remaja tingkat provinsi, dia mengalahkan juara tahun lalu dan meraih peringkat pertama.
+这几个月，教练一直在纠正他入水的动作，还{hái}让他冒险试了一个更难的动作。 | Beberapa bulan ini, pelatihnya terus memperbaiki gerakan masuk airnya, bahkan memintanya mengambil risiko mencoba gerakan yang lebih sulit.
+最后一跳，他就用了这个动作，几乎没有水花。 | Di loncatan terakhir, dia memakai gerakan ini, nyaris tanpa cipratan.
+乐乐说，是那个运动员的信激励了他，也激发了他想跳得更好的心。 | Lele berkata, surat dari atlet itulah yang memotivasinya, juga membangkitkan keinginannya untuk meloncat lebih baik.
+舅舅说：“去年是一个坑，今年他迈过去了。” | Paman berkata, "Tahun lalu itu sebuah lubang, tahun ini dia sudah melangkahinya."
+! 桌 | zhuō | kata satuan untuk meja makan
+! 筷子 | kuàizi | sumpit
+! 块 | kuài | potong
+! 嘴边 | zuǐbiān | mulut
+! 掉 | diào | jatuh
+! 乐乐 | Lèle | Lele (nama orang)
+! 消息 | xiāoxi | kabar
+! 少年 | shàonián | remaja
+! 跳水 | tiàoshuǐ | loncat indah
+! 比赛 | bǐsài | lomba
+! 冠军 | guànjūn | juara
+! 教练 | jiàoliàn | pelatih
+! 入水 | rùshuǐ | masuk air
+! 动作 | dòngzuò | gerakan
+! 跳 | tiào | loncatan; meloncat
+! 水花 | shuǐhuā | cipratan
+! 运动员 | yùndòngyuán | atlet
+! 坑 | kēng | lubang
+? Apa yang ditemukan pekerja saat menggali fondasi? | *Mangkuk pecah, koin tembaga, dan batu berukir | Emas | Fosil dinosaurus | Sumber air panas
+? Menurut tim arkeologi, tempat itu dulunya apa? | *Persinggahan kecil di Jalur Kuda Teh | Istana kerajaan | Sekolah kuno | Pasar besar
+? Mengapa pohon tua di samping sekolah tidak ditebang? | *Guru Yang tidak setuju karena anak-anak membaca di bawahnya | Pohon itu milik pemerintah | Truknya terlalu kecil | Paman melarangnya
