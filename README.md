@@ -58,7 +58,9 @@ Ada dua set contoh untuk mulai: **HSK 1: kata dasar** (30 kata) dan **Angka dasa
 
 ### Pustaka HSK 3.0
 
-Menu **Pustaka** berisi semua 5400 kata HSK 3.0 (silabus 2025), tingkat 1–6. Kata dibagi menjadi 178 bab per tema, misalnya *HSK 1 · Bab 2: Orang & Keluarga*. Setiap bab berisi paling banyak 50 kata dari satu tingkat, dan urutannya HSK 1 → 6. Bab bisa ditambahkan satu per satu, atau satu tingkat sekaligus.
+Menu **Pustaka** berisi semua 5400 kata HSK 3.0 (silabus 2025), tingkat 1–6. Kata dibagi menjadi 178 bab per tema, misalnya *HSK 1 · Bab 2: Orang & Keluarga*. Setiap bab berisi paling banyak 50 kata dari satu tingkat, dan urutannya HSK 1 → 6. Bab bisa ditambahkan satu per satu, atau satu tingkat sekaligus. Grup di Pustaka tertutup setiap kali halaman dibuka dan hanya satu grup yang terbuka sekaligus; tiap bab tampil sebagai satu baris ringkas.
+
+Set yang sudah ditambahkan masuk ke **Set saya**, dengan satu tab per folder: HSK 1–6, unduhan lain, *Buatan sendiri*, dan *Contoh*, mirip pustaka Quizlet. Jika set lebih dari empat, halaman awal hanya menampilkan empat set yang terakhir dibuka dan satu kotak folder per tingkat, sehingga tidak menumpuk.
 
 Daftar katanya berasal dari [`hsk3.1-syllabus`](https://www.npmjs.com/package/hsk3.1-syllabus) (MIT). **Arti dalam bahasa Indonesia diterjemahkan oleh Claude**, jadi mungkin ada yang keliru. Laporkan atau perbaiki di `web/decks/hsk/`.
 

@@ -320,9 +320,27 @@ test('the library adds one HSK chapter, then a whole level, and keeps them after
   await page.goto(URL);
   await page.reload();
   await page.waitForSelector('.tile');
-  assert.equal(await page.locator('.tile').count(), 2 + n);
+  // With many sets the home page stays short: four recent sets and one folder per level.
+  assert.equal(await page.locator('.tile').count(), 4);
+  assert.match(await page.locator('.folder[href="#mine/HSK%201"]').innerText(), new RegExp(`${n} set`));
   await shot(page, '10-home-with-hsk');
   await noOverflow(page);
+  // "Set saya" lists the level's chapters in order, without the "HSK 1 · " prefix.
+  await page.locator('.folder[href="#mine/HSK%201"]').click();
+  await page.waitForSelector('.tools.tabs .chip[aria-pressed="true"]');
+  const rows = await page.locator('.tile.row h3').allInnerTexts();
+  assert.equal(rows.length, n);
+  assert.match(rows[0], /^Bab 1: /);
+  assert.match(rows[1], /^Bab 2: /);
+  await noOverflow(page);
+  // A set opened from the folder goes back to the folder.
+  await page.locator('.tile.row').nth(1).click();
+  await page.locator('header .icon[aria-label="Kembali"]').click();
+  await page.waitForURL(/#mine\/HSK%201$/);
+  // The library opens with every group closed.
+  await page.goto(`${URL}#library`);
+  await page.waitForSelector('details[data-group]');
+  assert.equal(await page.locator('details[data-group][open]').count(), 0);
   assert.deepEqual(errors, []);
 });
 

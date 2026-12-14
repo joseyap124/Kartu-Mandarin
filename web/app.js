@@ -292,7 +292,7 @@ let cleanup = null;
 // state; a new page has none yet, so only back and forward restore a position.
 const scrollAt = new Map(); // history entry number → scrollY
 let entry = null; let nextEntry = Date.now();
-const KEEP_SCROLL = ['', 'library', 'deck', 'search', 'read', 'stats', 'latihan', 'word'];
+const KEEP_SCROLL = ['', 'mine', 'library', 'deck', 'search', 'read', 'stats', 'latihan', 'word'];
 function route() {
   if (entry !== null) { scrollAt.set(entry, window.scrollY); if (scrollAt.size > 60) scrollAt.delete(scrollAt.keys().next().value); }
   const known = Number.isFinite(history.state?.k);
@@ -302,9 +302,9 @@ function route() {
   if (recNow) recNow.stop();
   const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
   const deck = id && id !== 'all' ? deckById(id) : null;
-  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi'].includes(name)) { location.replace('#'); return; }
+  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine'].includes(name)) { location.replace('#'); return; }
   window.scrollTo(0, 0);
-  const views = { library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView };
+  const views = { mine: mineView, library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView };
   (views[name] || homeView)(deck, id);
   const y = known && KEEP_SCROLL.includes(name || '') ? scrollAt.get(entry) : 0;
   if (y) requestAnimationFrame(() => window.scrollTo(0, y));
@@ -335,22 +335,74 @@ function goalHtml() {
     <span><b>${n >= goal ? 'Target harian tercapai' : `Target harian: ${n} dari ${goal}`}</b><small>${n >= goal ? `${n} jawaban hari ini` : `${goal - n} jawaban lagi hari ini`}</small></span></a>`;
 }
 
+/* ---------- home and Set saya (my sets, Quizlet-style folders) ---------- */
+
+const LEVEL_MARK = ['一', '二', '三', '四', '五', '六'];
+/** Folder of a deck on "Set saya": its HSK level, its library group, Buatan sendiri, or Contoh. */
+function deckGroup(d) {
+  if (d.starter) return 'Contoh';
+  if (d.src) {
+    const m = d.src.match(/^hsk(\d)-/);
+    if (m) return `HSK ${m[1]}`;
+    return S.library.find((e) => e.id === d.src)?.group || 'Unduhan lain';
+  }
+  return 'Buatan sendiri';
+}
+/** [[folder, decks], ...]: HSK 1–6 first, then other downloads, own sets, examples. */
+function deckGroups() {
+  const map = new Map();
+  for (const d of S.decks) {
+    const g = deckGroup(d);
+    if (!map.has(g)) map.set(g, []);
+    map.get(g).push(d);
+  }
+  // Chapters in order (adding a whole level downloads them in parallel, so S.decks may not be).
+  for (const [g, ds] of map) if (/^HSK \d$/.test(g)) ds.sort((x, y) => x.src.localeCompare(y.src));
+  const rank = (g) => (/^HSK \d$/.test(g) ? Number(g[4]) : g === 'Buatan sendiri' ? 60 : g === 'Contoh' ? 99 : 50);
+  return [...map.entries()].sort((a, b) => rank(a[0]) - rank(b[0]) || a[0].localeCompare(b[0]));
+}
+const folderMark = (g) => (/^HSK \d$/.test(g) ? LEVEL_MARK[Number(g[4]) - 1] : g === 'Buatan sendiri' ? '我' : g === 'Contoh' ? '例' : '书');
+
+/** One compact row for a deck (title, counts, progress). `strip` drops the "HSK n · " prefix inside a folder. */
+function deckRow(d, strip = false) {
+  const n = d.cards.length;
+  const m = d.cards.filter(isMastered).length;
+  const learning = d.cards.filter((c) => !isMastered(c) && (c.lv > 0 || c.reps > 0)).length;
+  const dd = reviewQueue(d.cards, { newLimit: 0 }).length;
+  const first = d.cards[0];
+  const title = strip ? d.title.replace(/^HSK \d · /, '') : d.title;
+  return `<a class="tile row" href="#deck/${esc(d.id)}">
+    <span class="mini ${first ? `t${tonePieces(first.h, 'hanzi', first.p)[0]?.tone || 0}` : ''}">${esc(first ? [...first.h][0] : '字')}</span>
+    <span class="rbody"><h3>${esc(title)}${d.starter ? '<span class="tag">contoh</span>' : ''}${dd ? `<span class="tag due">${dd} perlu diulas</span>` : ''}</h3>
+    <span class="meta">${n} kartu · ${m} dikuasai</span>
+    <span class="bar-p" aria-hidden="true"><i style="width:${n ? (m / n) * 100 : 0}%"></i><i style="width:${n ? (learning / n) * 100 : 0}%"></i></span></span></a>`;
+}
+
+/** Remembers the last few opened decks for "Terakhir dibuka" on the home page. */
+function markRecent(d) {
+  S.recent = [d.id, ...(S.recent || []).filter((x) => x !== d.id && deckById(x))].slice(0, 8);
+  saveQuiet();
+}
+let listBack = '#';
+
 function homeView() {
+  listBack = '#';
   const cards = allCards();
   const due = reviewQueue(cards, { newLimit: 0 }).length;
   const fresh = Math.min(cards.filter(isNew).length, S.set.newLimit);
   const mastered = cards.filter(isMastered).length;
-  const tiles = S.decks.map((d) => {
-    const n = d.cards.length;
-    const m = d.cards.filter(isMastered).length;
-    const learning = d.cards.filter((c) => !isMastered(c) && (c.lv > 0 || c.reps > 0)).length;
-    const dd = reviewQueue(d.cards, { newLimit: 0 }).length;
-    const first = d.cards[0];
-    return `<a class="tile" href="#deck/${esc(d.id)}">
-      <div class="tzg"><span class="${first ? `t${tonePieces(first.h, 'hanzi', first.p)[0]?.tone || 0}` : ''}">${esc(first ? [...first.h][0] : '字')}</span></div>
-      <div><h3>${esc(d.title)}${d.starter ? '<span class="tag">contoh</span>' : ''}${dd ? `<span class="tag due">${dd} perlu diulas</span>` : ''}</h3>
-      <div class="meta">${n} kartu · ${m} dikuasai</div>
-      <div class="bar-p" aria-hidden="true"><i style="width:${n ? (m / n) * 100 : 0}%"></i><i style="width:${n ? (learning / n) * 100 : 0}%"></i></div></div></a>`;
+  const few = S.decks.length <= 4;
+  // Recently opened first, then sets with reviews due, then the rest, four at most.
+  const pick = [];
+  const add = (d) => { if (d && !pick.includes(d) && pick.length < 4) pick.push(d); };
+  (S.recent || []).forEach((id) => add(deckById(id)));
+  [...S.decks].map((d) => [d, reviewQueue(d.cards, { newLimit: 0 }).length]).filter(([, n]) => n).sort((a, b) => b[1] - a[1]).forEach(([d]) => add(d));
+  S.decks.forEach(add);
+  const folders = deckGroups().map(([g, ds]) => {
+    const dd = ds.reduce((k, d) => k + reviewQueue(d.cards, { newLimit: 0 }).length, 0);
+    const n = ds.reduce((k, d) => k + d.cards.length, 0);
+    return `<a class="folder" href="#mine/${encodeURIComponent(g)}"><span class="fmark">${folderMark(g)}</span>
+      <span><b>${esc(g)}</b><small>${ds.length} set · ${n} kartu</small>${dd ? `<span class="tag due">${dd} perlu diulas</span>` : ''}</span></a>`;
   }).join('');
   app.innerHTML = `${top('Kartu Mandarin', {
     back: '', big: true,
@@ -363,10 +415,31 @@ function homeView() {
       ${due + fresh ? `<a class="btn review-cta" href="#review/all">${due ? `Ulas sekarang: ${due} kartu${fresh ? ` dan ${fresh} kata baru` : ''}` : `Pelajari ${fresh} kata baru`}</a>` : ''}`,
   })}
   <div class="page">
-    ${S.decks.length ? `<div class="decks">${tiles}</div>` : `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Tambahkan set HSK dari Pustaka, buat set sendiri, atau tempelkan daftar kata dari Quizlet atau Knowt.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>`}
+    ${!S.decks.length ? `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Tambahkan set HSK dari Pustaka, buat set sendiri, atau tempelkan daftar kata dari Quizlet atau Knowt.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>`
+      : few ? `<div class="decks rows">${S.decks.map((d) => deckRow(d)).join('')}</div>`
+      : `<h2 class="sec">Terakhir dibuka</h2><div class="decks rows">${pick.map((d) => deckRow(d)).join('')}</div>
+        <h2 class="sec">Set saya <a href="#mine">Lihat semua (${S.decks.length})</a></h2><div class="folders">${folders}</div>`}
     <div class="homelinks"><a class="btn wide" href="#library">${icon('book')} Pustaka HSK 1–6 dan set lainnya</a>
     <a class="btn wide" href="#read">${icon('read')} Bacaan bertingkat HSK 1–6</a>
     <a class="btn wide" href="#latihan">${icon('test')} Latihan dan simulasi ujian HSK</a></div>
+  </div>
+  <a class="fab" href="#new">${icon('plus')} Buat set</a>`;
+}
+
+/** "Set saya": every set, one tab per folder (HSK 1, HSK 2, …, Buatan sendiri), like Quizlet's library. */
+function mineView(_, arg) {
+  const groups = deckGroups();
+  const tab = arg ? decodeURIComponent(arg) : '';
+  const cur = groups.find(([g]) => g === tab);
+  listBack = cur ? `#mine/${encodeURIComponent(tab)}` : '#mine';
+  const chip = (g, n) => `<a class="chip" href="#mine${g ? `/${encodeURIComponent(g)}` : ''}" aria-pressed="${(g || '') === (cur ? tab : '')}">${esc(g || 'Semua')} <span class="muted">${n}</span></a>`;
+  const section = ([g, ds]) => `<h2 class="sec">${esc(g)} <small class="muted">${ds.length} set</small></h2>
+    <div class="decks rows">${ds.map((d) => deckRow(d, /^HSK \d$/.test(g))).join('')}</div>`;
+  app.innerHTML = `${top('Set saya')}
+  <div class="page">
+    <div class="tools levels tabs" role="navigation" aria-label="Folder">${chip('', S.decks.length)}${groups.map(([g, ds]) => chip(g, ds.length)).join('')}</div>
+    ${!S.decks.length ? '<div class="empty"><p>Belum ada set. Tambahkan dari Pustaka atau buat set sendiri.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>'
+      : cur ? section(cur) : groups.map(section).join('')}
   </div>
   <a class="fab" href="#new">${icon('plus')} Buat set</a>`;
 }
@@ -387,13 +460,14 @@ function showChapterStory(d) {
 
 function deckView(d) {
   queueMicrotask(() => showChapterStory(d));
+  if ((S.recent || [])[0] !== d.id) markRecent(d);
   const n = d.cards.length;
   const m = d.cards.filter(isMastered).length;
   const learning = d.cards.filter((c) => !isMastered(c) && (c.lv > 0 || c.reps > 0)).length;
   const due = reviewQueue(d.cards, { newLimit: S.set.newLimit }).length;
   const stars = d.cards.filter((c) => c.star).length;
   const mode = (href, ic, title, sub) => `<a class="mode" href="${href}">${icon(ic)}<span>${title}</span><small>${sub}</small></a>`;
-  app.innerHTML = `${top(d.title, { actions: `<a class="icon" href="#edit/${esc(d.id)}" aria-label="Ubah set">${icon('edit')}</a>` })}
+  app.innerHTML = `${top(d.title, { back: listBack, actions: `<a class="icon" href="#edit/${esc(d.id)}" aria-label="Ubah set">${icon('edit')}</a>` })}
   <div class="page">
     ${d.desc ? `<p class="muted" style="margin-bottom:12px">${esc(d.desc)}</p>` : ''}
     ${n ? `${(() => {
@@ -1459,13 +1533,17 @@ function syncDecks({ quiet = true } = {}) {
     if (changed) toast(`${changed} set diperbarui dari repositori.`);
     else if (!quiet) toast('Semua set sudah dalam versi terbaru.');
     const name = location.hash.replace(/^#\/?/, '').split('/')[0];
-    if (['', 'library'].includes(name)) route();
+    if (name === 'library') libraryView(null, null, true); else if (name === '') route();
     return changed;
   })().finally(() => { syncing = null; });
   return syncing;
 }
 
-function libraryView() {
+let libOpenNow = new Set();
+/** Pustaka: one collapsible group per level, compact rows like Quizlet. Groups start closed on every visit;
+ * `keep` (a redraw after adding a set) keeps the open group open. */
+function libraryView(_, __, keep = false) {
+  if (!keep) libOpenNow = new Set();
   const have = new Map(S.decks.filter((d) => d.src).map((d) => [d.src, d]));
   const groups = [];
   for (const e of S.library) {
@@ -1474,33 +1552,36 @@ function libraryView() {
     if (!row) groups.push(row = { name: g, items: [] });
     row.items.push(e);
   }
-  const tile = (e) => {
+  const row = (e, sameDesc) => {
     const d = have.get(e.id);
     const mark = e.mark || (e.title.match(/\p{Script=Han}/u) || ['字'])[0];
-    return `<div class="tile" style="cursor:default"><div class="tzg"><span>${esc(mark)}</span></div>
-      <div><h3>${esc(e.title)}</h3><div class="meta">${e.count} kata${e.desc ? ` · ${esc(e.desc)}` : ''}</div>
-      <div class="row" style="margin-top:8px">${d ? `<a class="btn" href="#deck/${esc(d.id)}">Buka</a><span class="muted" style="font-size:13px">Sudah ditambahkan</span>` : `<button type="button" class="btn primary" data-add="${esc(e.id)}">Tambahkan</button>`}</div></div></div>`;
+    return `<div class="tile row lib"><span class="mini">${esc(mark)}</span>
+      <span class="rbody"><h3>${esc(e.title.replace(/^HSK \d · /, ''))}</h3><span class="meta">${e.count} kata${e.desc && !sameDesc ? ` · ${esc(e.desc)}` : ''}</span></span>
+      ${d ? `<a class="btn sm" href="#deck/${esc(d.id)}" aria-label="Buka ${esc(e.title)}">Buka</a>` : `<button type="button" class="btn primary sm" data-add="${esc(e.id)}" aria-label="Tambahkan ${esc(e.title)}">${icon('plus')} Tambah</button>`}</div>`;
   };
-  const open = new Set(S.libOpen || []);
   app.innerHTML = `${top('Pustaka', { actions: '<button type="button" class="btn" id="sync" style="border-color:#fff;background:transparent;color:#fff">Periksa pembaruan</button>' })}
-  <div class="page" style="display:flex;flex-direction:column;gap:14px">
-    <p class="help">Set di sini disimpan di repositori GitHub. Set baru yang dibuat melalui Claude Code akan masuk secara otomatis saat aplikasi dibuka. Kosakata HSK dibagi per bab: satu tema per bab dengan paling banyak 50 kata. Kemajuan belajar Anda tetap tersimpan saat set diperbarui.</p>
+  <div class="page" style="display:flex;flex-direction:column;gap:12px">
+    <p class="help">Set di sini disimpan di repositori GitHub dan diperbarui otomatis. Kosakata HSK dibagi per bab (paling banyak 50 kata). Set yang Anda tambahkan masuk ke <a href="#mine">Set saya</a>, dikelompokkan per tingkat HSK. Kemajuan belajar tetap tersimpan saat set diperbarui.</p>
     ${groups.length ? groups.map((g) => {
       const added = g.items.filter((e) => have.has(e.id)).length;
       const words = g.items.reduce((n, e) => n + (e.count || 0), 0);
       const left = g.items.length - added;
-      return `<details data-group="${esc(g.name)}" ${open.has(g.name) ? 'open' : ''}><summary>${esc(g.name)}<span class="muted" style="font-weight:500;margin-left:8px">${g.items.length} bab · ${words} kata${added ? ` · ${added} ditambahkan` : ''}</span></summary>
-        ${left > 1 ? `<button type="button" class="btn" data-addall="${esc(g.name)}" style="margin:4px 0 12px">Tambahkan semua bab (${left})</button>` : ''}
-        <div class="decks">${g.items.map(tile).join('')}</div></details>`;
+      const desc = g.items[0].desc || '';
+      const same = g.items.every((e) => (e.desc || '') === desc);
+      return `<details class="libgroup" data-group="${esc(g.name)}" ${libOpenNow.has(g.name) ? 'open' : ''}><summary><span class="fmark">${folderMark(g.name)}</span><span><b>${esc(g.name)}</b><small>${g.items.length} set · ${words} kata${added ? ` · ${added} ditambahkan` : ''}</small></span></summary>
+        ${same && desc ? `<p class="help">${esc(desc)}</p>` : ''}
+        ${left > 1 ? `<button type="button" class="btn" data-addall="${esc(g.name)}" style="margin:2px 0 10px">${icon('plus')} Tambahkan semua (${left})</button>` : ''}
+        <div class="decks rows">${g.items.map((e) => row(e, same)).join('')}</div></details>`;
     }).join('') : '<div class="empty"><p>Pustaka sedang dimuat…</p></div>'}
     ${S.lastSync ? `<p class="help">Terakhir diperiksa ${new Date(S.lastSync).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short' })}.</p>` : ''}
   </div>`;
   $('#sync').addEventListener('click', () => syncDecks({ quiet: false }));
+  // One group open at a time keeps the page short.
   $$('details[data-group]').forEach((el) => el.addEventListener('toggle', () => {
-    const set = new Set(S.libOpen || []);
-    if (el.open) set.add(el.dataset.group); else set.delete(el.dataset.group);
-    S.libOpen = [...set];
-    save();
+    if (el.open) {
+      libOpenNow = new Set([el.dataset.group]);
+      $$('details[data-group][open]').forEach((o) => { if (o !== el) o.open = false; });
+    } else libOpenNow.delete(el.dataset.group);
   }));
   const addOne = async (e) => {
     const deck = deckFromFile(await fetchSet(e));
@@ -1516,7 +1597,7 @@ function libraryView() {
       const n = await addOne(e);
       save();
       toast(`${e.title} berhasil ditambahkan (${n} kartu).`);
-      libraryView();
+      libraryView(null, null, true);
     } catch (err) { toast(`Gagal menambahkan: ${err.message}`); b.disabled = false; b.textContent = 'Tambahkan'; }
   }));
   $$('[data-addall]').forEach((b) => b.addEventListener('click', async () => {
@@ -1534,7 +1615,7 @@ function libraryView() {
     await Promise.all(Array.from({ length: 4 }, worker));
     save();
     toast(failed ? `${todo.length - failed} bab berhasil ditambahkan, ${failed} gagal. Silakan coba lagi nanti.` : `${todo.length} bab berhasil ditambahkan (${cards} kartu).`);
-    libraryView();
+    libraryView(null, null, true);
   }));
   if (!S.library.length) syncDecks();
 }
