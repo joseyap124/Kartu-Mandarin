@@ -936,3 +936,166 @@
 ? Apa yang dulu dilakukan Da Wen dengan sumur di halaman? | *Merendam semangka agar dingin | Mencuci pakaian | Memelihara ikan | Menyimpan barang
 ? Apa isi kotak kayu kecil yang ditemukan Ani? | *Anting perak, cincin emas, dan kartu bertanggal 1952 | Uang lama dan foto | Korek api dan teko | Surat cinta
 ? Benda apa yang diambil Shanshan dalam tradisi "zhuazhou"? | *Kartu dari Nenek Buyut | Biji kopi | Mikrofon | Buku
+
+@ b6-08 | 搬家 | Pindah rumah
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 馒头 | Mántou | Mantou (nama kucing)
+! 北京 | Běijīng | Beijing
+! 雅加达 | Yǎjiādá | Jakarta
+山山会走路以后，家里一下子变小了。 | Setelah Shanshan bisa berjalan, rumah tiba-tiba terasa kecil.
+他们原来住的是一套五十平米的房子，客厅里放了一张婴儿床，就连转身的地方都没有了。 | Rumah yang mereka tempati sebelumnya berukuran lima puluh meter persegi; setelah sebuah ranjang bayi diletakkan di ruang tamu, bahkan tempat untuk berbalik badan pun tidak ada.
+奶奶每天坐一个小时的地铁过来帮忙，晚上再坐一个小时回去，非常辛苦。 | Setiap hari Nenek naik kereta bawah tanah satu jam untuk datang membantu, lalu malamnya naik satu jam lagi untuk pulang; sangat melelahkan.
+大文和安妮商量了很久，决定在爷爷奶奶家附近买一套大一点儿的房子。 | Da Wen dan Ani berunding lama sekali, lalu memutuskan membeli rumah yang lebih besar di dekat rumah Kakek dan Nenek.
+! 平米 | píngmǐ | meter persegi
+! 盒 | hé | kotak (kata satuan)
+! 婴儿床 | yīng'érchuáng | ranjang bayi
+! 地铁 | dìtiě | kereta bawah tanah
+
+他们看了二十多套房子，最后选了一个老小区里的住宅。 | Mereka melihat lebih dari dua puluh rumah, dan akhirnya memilih sebuah tempat tinggal di kompleks perumahan lama.
+房子有九十平米，三个房间，在六楼，窗户朝南，阳光很好。 | Rumahnya sembilan puluh meter persegi, tiga kamar, di lantai enam, jendelanya menghadap selatan, dan sinar mataharinya bagus.
+缺点是楼太老了，是九十年代盖的，里面很多东西都要换。 | Kekurangannya, gedungnya terlalu tua, dibangun tahun sembilan puluhan, dan banyak hal di dalamnya harus diganti.
+装修师傅来看了一下，说：“墙壁有裂缝，浴室的热水器也太旧了，自来水管道最好全部换新的。” | Tukang renovasi datang melihat sebentar dan berkata, "Dindingnya retak, pemanas air di kamar mandi juga terlalu tua, dan pipa air ledeng sebaiknya diganti baru semua."
+他又敲了敲墙：“这面墙是砖的，不能拆，别的可以改。” | Dia mengetuk-ngetuk dinding, "Dinding ini dari batu bata, tidak boleh dibongkar; yang lain bisa diubah."
+! 小区 | xiǎoqū | kompleks perumahan
+! 朝 | cháo | menghadap
+! 年代 | niándài | dekade
+! 盖 | gài | membangun
+! 装修 | zhuāngxiū | merenovasi
+! 师傅 | shīfu | tukang (sapaan untuk orang yang ahli)
+! 裂缝 | lièfèng | retakan
+! 敲 | qiāo | mengetuk
+! 拆 | chāi | membongkar
+
+装修花了两个月。 | Renovasinya memakan waktu dua bulan.
+那段时间，大文每个周末都去看进度，回来的时候一身都是灰，衣服袖子上还{hái}沾着水泥。 | Selama masa itu, setiap akhir pekan Da Wen pergi melihat perkembangannya; ketika pulang, sekujur badannya penuh debu, dan lengan bajunya masih berlumuran semen.
+安妮负责选颜色和照明。 | Ani bertugas memilih warna dan penerangan.
+她想让客厅亮一点儿，就在天花板上装了一排小灯，又在走廊上装了一个感应灯，晚上起来不用摸黑找开关。 | Dia ingin ruang tamu lebih terang, jadi dia memasang sederet lampu kecil di langit-langit, lalu memasang lampu sensor di koridor, supaya bangun malam tidak perlu meraba-raba dalam gelap mencari sakelar.
+电线全部重新拉了，每个房间都多装了几个插座。 | Semua kabel listrik ditarik ulang, dan setiap kamar dipasangi beberapa stopkontak tambahan.
+大文还{hái}专门拉了一根网线到书房，说在家工作的时候网速要快。 | Da Wen juga khusus menarik sebuah kabel internet ke ruang kerja; katanya saat bekerja di rumah kecepatan internetnya harus cepat.
+! 进度 | jìndù | perkembangan, kemajuan
+! 灰 | huī | debu
+! 沾 | zhān | berlumuran
+! 天花板 | tiānhuābǎn | langit-langit
+! 排 | pái | deret
+! 感应灯 | gǎnyìngdēng | lampu sensor
+! 摸黑 | mōhēi | meraba-raba dalam gelap
+! 电线 | diànxiàn | kabel listrik
+! 网线 | wǎngxiàn | kabel internet
+! 书房 | shūfáng | ruang kerja
+! 网速 | wǎngsù | kecepatan internet
+
+装修完了，师傅提醒他们：“新刷的墙有气味，至少要通风一个月再搬进去，特别是有孩子的家庭。” | Setelah renovasi selesai, tukang mengingatkan mereka, "Dinding yang baru dicat ada baunya; setidaknya harus diangin-anginkan sebulan baru pindah masuk, terutama untuk keluarga yang punya anak."
+于是他们每天都去开窗户，十一月中旬才{cái}搬家。 | Maka setiap hari mereka pergi membuka jendela, dan baru pindah rumah pada pertengahan November.
+北京的暖气每年十一月十五号开始供应，搬家那天，正好暖气来了。 | Pemanas ruangan di Beijing setiap tahun mulai dialirkan pada tanggal lima belas November; pada hari pindah rumah, pemanasnya kebetulan baru menyala.
+安妮摸着热乎乎的暖气片，觉得很神奇：一个城市里千家万户在同一天变暖和，这在雅加达是不可能想象的。 | Ani meraba radiator yang hangat dan merasa sangat ajaib: di satu kota, puluhan ribu rumah tangga menjadi hangat pada hari yang sama; ini tidak mungkin dibayangkan di Jakarta.
+! 刷 | shuā | mengecat
+! 中旬 | zhōngxún | pertengahan bulan
+! 供应 | gōngyìng | dialirkan, dipasok
+! 热乎乎 | rèhūhū | hangat
+! 暖气片 | nuǎnqìpiàn | radiator
+! 神奇 | shénqí | ajaib
+! 想象 | xiǎngxiàng | membayangkan
+
+搬家公司的报价太贵了，大文决定“自助搬家”：租一辆小货车，请几个朋友帮忙，自己搬。 | Penawaran harga perusahaan jasa pindahan terlalu mahal, jadi Da Wen memutuskan untuk "pindahan mandiri": menyewa sebuah mobil bak kecil, meminta beberapa teman membantu, dan mengangkut sendiri.
+安妮一开始觉得这个主意不错，可是收拾东西的时候，她才{cái}知道有多难。 | Awalnya Ani merasa ide itu bagus, tapi saat membereskan barang, baru dia tahu betapa sulitnya.
+光是衣服就装了十几个箱子：冬天的羽绒服、棉被、毛衣，夏天的背心、短裤，还{hái}有一大堆内衣和袜子。 | Pakaian saja sudah mengisi belasan kardus: jaket bulu angsa, selimut kapas, dan sweter untuk musim dingin; singlet dan celana pendek untuk musim panas; juga setumpuk besar pakaian dalam dan kaus kaki.
+山山的东西比两个大人的还{hái}多。 | Barang-barang Shanshan bahkan lebih banyak daripada milik dua orang dewasa.
+大文的那个行李箱用了十年，搬到一半，一个轮子掉了，他只好提着走。 | Koper Da Wen sudah dipakai sepuluh tahun; di tengah pengangkutan, satu rodanya copot, sehingga dia terpaksa menjinjingnya.
+! 报价 | bàojià | penawaran harga
+! 租 | zū | menyewa
+! 货车 | huòchē | mobil barang
+! 箱子 | xiāngzi | kardus, koper
+! 棉被 | miánbèi | selimut kapas
+! 毛衣 | máoyī | sweter
+! 短裤 | duǎnkù | celana pendek
+! 堆 | duī | tumpukan
+! 袜子 | wàzi | kaus kaki
+! 行李箱 | xínglixiāng | koper
+
+最难搬的是沙发。 | Yang paling sulit diangkut adalah sofa.
+楼里没有电梯，走廊又窄，四个大男人抬着沙发，在楼梯拐弯的地方卡住了，上不去也下不来。 | Gedungnya tidak punya lift dan koridornya sempit; empat pria dewasa menggotong sofa, lalu tersangkut di belokan tangga, tidak bisa naik dan tidak bisa turun.
+一个朋友出主意：“把沙发的腿拆下来试试。” | Seorang teman memberi ide, "Coba lepas kaki sofanya."
+拆了腿，又斜着转了半天，沙发终于进了门。 | Setelah kakinya dilepas dan diputar miring cukup lama, sofa itu akhirnya masuk pintu.
+大家都累得坐在地上，满头大汗。 | Semua orang begitu lelah sampai duduk di lantai, bermandi keringat.
+大文说：“以后谁再说自助搬家省钱，我就跟谁急。” | Da Wen berkata, "Mulai sekarang siapa pun yang bilang pindahan mandiri itu hemat, akan kumarahi."
+! 电梯 | diàntī | lift
+! 窄 | zhǎi | sempit
+! 抬 | tái | menggotong
+! 拐弯 | guǎiwān | belokan
+! 卡 | qiǎ | tersangkut
+! 斜 | xié | miring
+! 满头大汗 | mǎntóu dàhàn | bermandi keringat
+
+搬家以前，安妮的妈妈从雅加达打电话来，特别叮嘱她：“贵重的东西一定要自己携带，别放在箱子里。” | Sebelum pindah, ibu Ani menelepon dari Jakarta dan secara khusus berpesan, "Barang berharga harus kamu bawa sendiri, jangan ditaruh di kardus."
+安妮其实没有什么珠宝，最值钱的就是结婚时妈妈送的一条金项链，还{hái}有太奶奶留下的那个小木盒。 | Sebenarnya Ani tidak punya banyak perhiasan; yang paling berharga hanyalah seuntai kalung emas pemberian ibunya ketika menikah, serta kotak kayu kecil peninggalan Nenek Buyut.
+她把它们放在一个小包里，一直背在身上。 | Dia menaruhnya di sebuah tas kecil dan terus menyandangnya.
+倒是大文，把一瓶安妮最喜欢的香水放在箱子里，结果瓶子打破了，整个箱子香了一个月。 | Justru Da Wen yang menaruh sebotol parfum kesukaan Ani di dalam kardus; akibatnya botolnya pecah dan seluruh kardus harum selama sebulan.
+! 叮嘱 | dīngzhǔ | berpesan
+! 贵重 | guìzhòng | berharga
+! 值钱 | zhíqián | bernilai, mahal
+! 金 | jīn | emas
+! 木 | mù | kayu
+! 背 | bēi | menyandang
+! 瓶 | píng | botol
+
+东西搬完了，还{hái}要清理旧房子。 | Setelah barang-barang selesai diangkut, rumah lama masih harus dibereskan.
+房东说，退房以前要打扫干净，否则押金要扣一部分。 | Pemilik rumah berkata, sebelum keluar rumah harus dibersihkan, kalau tidak sebagian uang jaminan akan dipotong.
+安妮和大文花了一整天，把地板清扫了三遍，把厨房的油烟机拆下来清洗，连窗户上的灰都擦得干干净净。 | Ani dan Da Wen menghabiskan seharian penuh: menyapu bersih lantai tiga kali, membongkar penyedot asap dapur untuk dicuci, bahkan debu di jendela pun dilap sampai bersih.
+房东来检查的时候，摸了摸窗台，满意地{de}说：“比你们搬进来的时候还{hái}干净。” | Ketika pemilik rumah datang memeriksa, dia meraba ambang jendela dan berkata dengan puas, "Lebih bersih daripada ketika kalian pindah masuk."
+! 房东 | fángdōng | pemilik rumah sewa
+! 退房 | tuìfáng | keluar dari rumah sewa
+! 押金 | yājīn | uang jaminan
+! 扣 | kòu | memotong
+! 地板 | dìbǎn | lantai
+! 遍 | biàn | kali
+! 油烟机 | yóuyānjī | penyedot asap dapur
+! 擦 | cā | mengelap
+! 窗台 | chuāngtái | ambang jendela
+
+第一天晚上在新家，大家都累坏了。 | Malam pertama di rumah baru, semua orang sangat kelelahan.
+床还{hái}没有装好，他们就把床垫放在地上，枕头和被子随便一铺，就睡下了。 | Ranjangnya belum selesai dipasang, jadi mereka meletakkan kasur di lantai, membentangkan bantal dan selimut seadanya, lalu tidur.
+猫馒头比人还{hái}紧张，在每个房间里闻来闻去，最后躲在了洗衣机后面，怎么叫都不出来。 | Mantou si kucing lebih tegang daripada manusia; dia mengendus-endus setiap kamar, dan akhirnya bersembunyi di belakang mesin cuci, dipanggil bagaimanapun tidak mau keluar.
+山山倒是很兴奋，在空空的客厅里跑来跑去，听自己的脚步声在墙壁之间回响。 | Shanshan justru sangat bersemangat; dia berlarian di ruang tamu yang kosong, mendengarkan suara langkah kakinya sendiri bergema di antara dinding.
+! 床垫 | chuángdiàn | kasur
+! 被子 | bèizi | selimut
+! 铺 | pū | membentangkan
+! 闻 | wén | mengendus
+! 躲 | duǒ | bersembunyi
+! 洗衣机 | xǐyījī | mesin cuci
+! 兴奋 | xīngfèn | bersemangat
+! 脚步声 | jiǎobùshēng | suara langkah kaki
+! 回响 | huíxiǎng | bergema
+
+睡觉以前，安妮靠在暖气旁边，对大文说：“我妈妈常说，人生就是衣食住行四个字。 | Sebelum tidur, Ani bersandar di dekat pemanas dan berkata kepada Da Wen, "Ibuku sering bilang, hidup itu hanyalah sandang, pangan, papan, dan transportasi.
+以前我觉得这四个字很简单，现在才{cái}知道，每一个字都不容易。” | Dulu aku kira keempatnya sangat sederhana; sekarang baru tahu, setiap satunya tidak mudah."
+大文说：“可是有了你们，每一个字都值得。” | Da Wen berkata, "Tapi karena ada kalian, setiap satunya sepadan."
+窗外开始下今年的第一场雪，屋子里暖暖的，安静极了。 | Di luar jendela mulai turun salju pertama tahun ini; di dalam rumah hangat dan sangat tenang.
+! 值得 | zhídé | sepadan, layak
+
+第二天早上，安妮第一个起床，想用热水洗澡。 | Keesokan paginya, Ani bangun paling awal dan ingin mandi air hangat.
+可是她打开浴室的水龙头，等了五_分钟，流出来的还{hái}是冷水。 | Namun dia membuka keran di kamar mandi, menunggu lima menit, dan yang mengalir masih air dingin.
+她叫醒大文，大文看了半天，才{cái}发现热水器的电源插头根本没有插上。 | Dia membangunkan Da Wen; Da Wen memeriksa lama, baru menyadari steker listrik pemanas air sama sekali belum dicolokkan.
+两个人对看了一眼，都哈哈大笑起来。 | Keduanya saling berpandangan dan tertawa terbahak-bahak.
+八点，奶奶提着一锅热粥来了。 | Pukul delapan, Nenek datang menenteng sepanci bubur hangat.
+从她家走到这里，只要十_分钟。 | Dari rumahnya berjalan kaki ke sini hanya sepuluh menit.
+她一进门就说：“以后我每天早上都能来，再也不用挤地铁了。” | Begitu masuk dia berkata, "Mulai sekarang aku bisa datang setiap pagi, tidak perlu berdesakan di kereta bawah tanah lagi."
+她在每个房间都看了看，摸摸新的墙，开开新的灯，最后站在阳台上，看着楼下的小区。 | Dia melihat setiap kamar, meraba dinding baru, menyalakan lampu baru, lalu akhirnya berdiri di balkon memandangi kompleks perumahan di bawah.
+楼下有几个老人在打太极拳，几个孩子在雪地里堆雪人。 | Di bawah ada beberapa lansia yang sedang berlatih taiji, dan beberapa anak membuat boneka salju di atas salju.
+奶奶说：“这里好，有_人气儿。等山山再大一点儿，也能下去跟他们一起玩。” | Nenek berkata, "Di sini bagus, terasa hidup. Kalau Shanshan sedikit lebih besar, dia juga bisa turun bermain dengan mereka."
+山山好像听懂了，跑到窗户边上，把小脸贴在玻璃上，看了很久很久。 | Shanshan seolah mengerti; dia berlari ke dekat jendela, menempelkan wajah kecilnya ke kaca, dan memandang lama sekali.
+! 水龙头 | shuǐlóngtóu | keran
+! 电源 | diànyuán | sumber listrik
+! 插头 | chātóu | steker
+! 插 | chā | mencolokkan
+! 锅 | guō | panci
+! 挤 | jǐ | berdesakan
+! 阳台 | yángtái | balkon
+! 太极拳 | tàijíquán | taiji
+! 堆雪人 | duī xuěrén | membuat boneka salju
+! 人气儿 | rénqìr | suasana ramai, terasa hidup
+! 玻璃 | bōli | kaca
+? Mengapa Ani dan Da Wen memutuskan pindah rumah? | *Rumah lama terlalu kecil dan Nenek harus pulang-pergi jauh | Pemilik rumah menaikkan sewa | Mereka pindah ke Jakarta | Rumah lama rusak
+? Mengapa mereka menunggu sebulan sebelum pindah masuk? | *Dinding baru dicat dan perlu diangin-anginkan | Pemanas belum menyala | Sofa belum datang | Mereka sedang ke luar negeri
+? Apa yang terjadi pada parfum yang ditaruh Da Wen di kardus? | *Botolnya pecah dan kardusnya harum sebulan | Hilang dicuri | Diberikan kepada ibu Ani | Dipakai Shanshan
