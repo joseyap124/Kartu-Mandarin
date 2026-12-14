@@ -1813,3 +1813,154 @@
 ? Di mana posisi stan Da Wen di pameran? | *Di sisi timur aula, di samping lorong menuju parkir | Di tengah aula | Di pintu utama | Di luar gedung
 ? Menurut peta di aula, di mana kopi ditanam? | *Di sekitar khatulistiwa | Di Kutub Utara | Terutama di Amerika Utara | Di Antarktika
 ? Apa tawaran petinggi supermarket kepada Da Wen? | *Mencoba menjual kopinya di toko-toko di Beijing dan sekitarnya | Membeli perusahaannya | Menyewa stan bersama | Membuka kedai di Yunnan
+
+@ b6-14 | 去村子的路 | Jalan menuju desa
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 小周 | Xiǎo Zhōu | Xiao Zhou (nama orang)
+! 小美 | Xiǎoměi | Xiaomei (nama orang)
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 昆明 | Kūnmíng | Kunming (kota)
+! 北京 | Běijīng | Beijing
+! 缅甸 | Miǎndiàn | Myanmar
+七月初，安妮带着七个学生出发了。 | Awal Juli, Ani berangkat membawa tujuh mahasiswa.
+从北京到舅舅的村子，全程三千多公里，要乘飞机、坐客车、过河，最后还{hái}要走一段山路。 | Dari Beijing ke desa Paman, seluruh perjalanan lebih dari tiga ribu kilometer: harus naik pesawat, naik bus, menyeberangi sungai, dan terakhir masih harus berjalan menyusuri jalan gunung.
+出发以前，安妮把路程画在一张大纸上，贴在教室的墙上，每一段都写清楚了时间和注意事项。 | Sebelum berangkat, Ani menggambar rute perjalanan di selembar kertas besar, menempelnya di dinding kelas, dan menuliskan dengan jelas waktu dan hal-hal yang perlu diperhatikan untuk setiap bagian.
+学生们都很兴奋，有的人以前从来没有离开过北京。 | Para mahasiswa sangat bersemangat; ada yang sebelumnya belum pernah meninggalkan Beijing.
+其实也可以坐高铁去昆明，高铁的轨道已经修到了云南，可是要坐十个多小时，所以他们还{hái}是选了飞机。 | Sebenarnya bisa juga naik kereta cepat ke Kunming; rel kereta cepat sudah dibangun sampai Yunnan, tapi perjalanannya lebih dari sepuluh jam, jadi mereka tetap memilih pesawat.
+! 公里 | gōnglǐ | kilometer
+! 桌 | zhuō | kata satuan untuk meja penuh hidangan
+! 高铁 | gāotiě | kereta cepat
+! 注意事项 | zhùyì shìxiàng | hal-hal yang perlu diperhatikan
+! 兴奋 | xīngfèn | bersemangat
+
+他们带的东西很多，除了自己的行李，还{hái}有八大箱书和文具，都是给村里小学的。 | Barang bawaan mereka sangat banyak; selain koper masing-masing, ada delapan kardus besar berisi buku dan alat tulis, semuanya untuk sekolah dasar di desa.
+在机场托运的时候，工作人员称了一下，一共超重了四十公斤。 | Saat menitipkan bagasi di bandara, petugas menimbangnya, dan totalnya kelebihan empat puluh kilogram.
+安妮跟航空公司的人解释了半天，说这些书是送给山区孩子的。 | Ani menjelaskan panjang lebar kepada petugas maskapai bahwa buku-buku itu untuk anak-anak di pegunungan.
+一位经理走过来，听了以后说：“这样吧，超重的费用我们给你们减一半。” | Seorang manajer datang, setelah mendengarkan dia berkata, "Begini saja, biaya kelebihan bagasi kami potong setengah untuk kalian."
+学生们都鼓掌，旁边排队的游人也跟着笑了。 | Para mahasiswa bertepuk tangan, dan para pelancong yang mengantre di samping pun ikut tersenyum.
+! 行李 | xíngli | barang bawaan, koper
+! 箱 | xiāng | kardus
+! 文具 | wénjù | alat tulis
+! 称 | chēng | menimbang
+! 超重 | chāozhòng | kelebihan berat
+! 公斤 | gōngjīn | kilogram
+! 解释 | jiěshì | menjelaskan
+! 费用 | fèiyong | biaya
+! 排队 | páiduì | mengantre
+
+过安检的时候，每个人都要出示身份证。 | Saat melewati pemeriksaan keamanan, setiap orang harus memperlihatkan kartu identitas.
+小周排在最后，在包里翻了半天，脸都红了：“老师，我的身份证……好像忘在宿舍了。” | Xiao Zhou mengantre paling belakang; dia mengobrak-abrik tasnya lama sekali sampai wajahnya memerah, "Bu, kartu identitas saya... sepertinya ketinggalan di asrama."
+大家都紧张起来，离飞机起飞只有一个小时了。 | Semua orang menjadi tegang; pesawat lepas landas tinggal satu jam lagi.
+还好机场有一个临时身份_证明的窗口，小周跑过去，二十_分钟就办好了。 | Untungnya bandara punya loket surat keterangan identitas sementara; Xiao Zhou berlari ke sana dan dalam dua puluh menit sudah selesai.
+他从安检通道里出来，满头大汗，说：“这是我这辈子跑得最快的一次。” | Dia keluar dari jalur pemeriksaan keamanan dengan bermandi keringat dan berkata, "Ini lari tercepat saya seumur hidup."
+! 安检 | ānjiǎn | pemeriksaan keamanan
+! 身份证 | shēnfènzhèng | kartu identitas
+! 翻 | fān | mengobrak-abrik
+! 宿舍 | sùshè | asrama
+! 起飞 | qǐfēi | lepas landas
+! 临时 | línshí | sementara
+! 证明 | zhèngmíng | surat keterangan
+! 满头大汗 | mǎntóu dàhàn | bermandi keringat
+! 这辈子 | zhè bèizi | seumur hidup ini
+
+飞机在昆明落地以后，他们要在汽车站倒车，坐六个小时的客车到县城。 | Setelah pesawat mendarat di Kunming, mereka harus berganti kendaraan di terminal bus dan naik bus enam jam ke kota kabupaten.
+前一段是高速公路，路况很好，车开得又快又稳，时速有一百公里。 | Bagian pertama adalah jalan tol; kondisi jalannya sangat baik, bus melaju cepat dan stabil dengan kecepatan seratus kilometer per jam.
+后来下了高速，路就越来越窄，一会儿上坡，一会儿下坡，一会儿向左拐，一会儿向右拐。 | Kemudian setelah keluar dari jalan tol, jalannya makin sempit; sebentar menanjak, sebentar menurun, sebentar berbelok ke kiri, sebentar ke kanan.
+有一个叫小美的女生晕车晕得厉害，吐了两次，脸白得像纸一样。 | Seorang mahasiswi bernama Xiaomei mabuk kendaraan parah; dia muntah dua kali, wajahnya pucat seperti kertas.
+安妮让她坐到最前面，把窗户打开，又给了她一个橘子，让她闻橘子皮的味道。 | Ani menyuruhnya duduk paling depan, membukakan jendela, lalu memberinya sebuah jeruk dan menyuruhnya mencium aroma kulit jeruk.
+这是她妈妈教她的老办法，没有想到真的有用。 | Ini cara lama yang diajarkan ibunya, dan tak disangka benar-benar berguna.
+! 汽车站 | qìchēzhàn | terminal bus
+! 县城 | xiànchéng | kota kabupaten
+! 高速公路 | gāosù gōnglù | jalan tol
+! 稳 | wěn | stabil
+! 窄 | zhǎi | sempit
+! 上坡 | shàngpō | menanjak
+! 下坡 | xiàpō | menurun
+! 女生 | nǚshēng | mahasiswi
+! 吐 | tù | muntah
+! 橘子 | júzi | jeruk
+
+车在一个拐弯的地方突然刹车，大家都往前一冲。 | Di sebuah tikungan, bus tiba-tiba mengerem, dan semua orang terdorong ke depan.
+原来前面有一辆大货车坏了，停在路中间，后面的机动车排成了长队。 | Ternyata di depan ada sebuah truk barang besar yang mogok dan berhenti di tengah jalan, sehingga kendaraan bermotor di belakangnya mengantre panjang.
+司机下去看了看，说这条路太窄，大客车过不去，只能后退到上一个路口，绕另一条路走。 | Sopir turun untuk melihat, dan berkata jalan ini terlalu sempit, bus besar tidak bisa lewat, sehingga harus mundur ke persimpangan sebelumnya dan memutar lewat jalan lain.
+车慢慢地{de}后退了五百米，左边就是山崖，学生们一个个都不敢说话。 | Bus perlahan mundur lima ratus meter; di sebelah kiri ada tebing, dan para mahasiswa satu per satu tidak berani berbicara.
+直到车重{chóng}新开上了大路，大家才{cái}松了一口气。 | Sampai bus kembali melaju di jalan besar, barulah semua orang menghela napas lega.
+新的路面很平，交通也很畅通，司机说：“刚才那条路，下雨的时候更危险，你们运气好。” | Permukaan jalan yang baru sangat rata dan lalu lintasnya lancar; sopir berkata, "Jalan tadi lebih berbahaya kalau hujan; kalian beruntung."
+小美靠在窗户边，小声说：“我觉得我的运气已经用完了。” | Xiaomei bersandar di dekat jendela dan berkata pelan, "Rasanya keberuntunganku sudah habis."
+! 冲 | chōng | terdorong
+! 运气 | yùnqi | keberuntungan
+! 司机 | sījī | sopir
+! 路口 | lùkǒu | persimpangan
+! 绕 | rào | memutar
+! 山崖 | shānyá | tebing
+
+天黑以前，他们终于抵达了县城。 | Sebelum gelap, mereka akhirnya tiba di kota kabupaten.
+县城不大，但是旁边有一个很有名的古镇，是当地的名胜，暑假出游的人特别多，街上人挤人。 | Kota kabupaten itu tidak besar, tapi di sampingnya ada sebuah kota kuno yang sangat terkenal, menjadi tempat wisata terkenal setempat; pada liburan musim panas yang bepergian sangat banyak, dan jalanan penuh sesak.
+安妮提前订了一家民宿，老板是一位热情的大姐，给他们做了一桌当地的菜。 | Ani sudah memesan sebuah homestay sebelumnya; pemiliknya seorang perempuan ramah yang memasakkan semeja hidangan khas setempat untuk mereka.
+老板说，这里离缅甸不远，很多外国游人从这里入境，观光以后再出境回去。 | Pemiliknya berkata, tempat ini tidak jauh dari Myanmar; banyak pelancong asing yang masuk wilayah negara dari sini, lalu setelah bertamasya keluar lagi.
+晚上，学生们去古镇转了转，观赏了一会儿河边的灯，可是很快就回来睡觉了，因为第二天要早起。 | Malam harinya, para mahasiswa berkeliling di kota kuno dan menikmati sebentar lampu-lampu di tepi sungai, tapi segera pulang untuk tidur karena keesokan harinya harus bangun pagi.
+! 暑假 | shǔjià | liburan musim panas
+! 挤 | jǐ | berdesakan
+! 古镇 | gǔzhèn | kota kuno
+! 热情 | rèqíng | ramah
+! 大姐 | dàjiě | kakak perempuan (sapaan)
+! 当地 | dāngdì | setempat
+! 转 | zhuàn | berkeliling
+
+第二天的旅途更有意思。 | Perjalanan hari kedua lebih menarik.
+去村子要先过一条大河，原来河上有一座桥，可是去年被洪水冲坏了，新的桥梁还{hái}在修。 | Untuk ke desa harus menyeberangi sebuah sungai besar dulu; dulu di atas sungai ada sebuah jembatan, tapi tahun lalu rusak diterjang banjir, dan jembatan yang baru masih dibangun.
+所以，大家只能到码头去，坐船渡河。 | Karena itu, semua orang hanya bisa pergi ke dermaga dan menyeberangi sungai dengan perahu.
+码头很小，不像大城市的港口，没有大轮船，只有几艘木头做的小船。 | Dermaganya sangat kecil, tidak seperti pelabuhan kota besar; tidak ada kapal uap besar, hanya beberapa perahu kecil yang terbuat dari kayu.
+河上的船只来来往往，有的运送粮食，有的运送水果，还{hái}有一艘船上站着几只羊。 | Kapal-kapal di sungai berlalu-lalang; ada yang mengangkut bahan pangan, ada yang mengangkut buah, dan ada sebuah perahu yang di atasnya berdiri beberapa ekor kambing.
+! 洪水 | hóngshuǐ | banjir
+! 冲 | chōng | menerjang
+! 修 | xiū | membangun, memperbaiki
+! 木头 | mùtou | kayu
+! 粮食 | liángshi | bahan pangan
+! 只 | zhī | ekor (kata satuan)
+! 羊 | yáng | kambing
+
+船开到河中间，一只小羊不知道怎么跳了起来，想从船上逃跑。 | Ketika perahu sampai di tengah sungai, seekor anak kambing entah bagaimana melompat, mencoba kabur dari perahu.
+船主一把抓住了它的腿，小羊“咩咩”地{de}叫，可是怎么也逃不掉。 | Pemilik perahu langsung menangkap kakinya; anak kambing itu mengembik "mbek mbek", tapi bagaimanapun tidak bisa lolos.
+学生们笑得前仰后合，连晕车的小美也笑了。 | Para mahasiswa tertawa terpingkal-pingkal; bahkan Xiaomei yang mabuk kendaraan pun ikut tertawa.
+小周说：“它大概也不想去上学。” | Xiao Zhou berkata, "Mungkin dia juga tidak mau pergi sekolah."
+! 船主 | chuánzhǔ | pemilik perahu
+! 抓 | zhuā | menangkap
+! 咩咩 | miēmiē | mbek mbek (suara kambing)
+! 前仰后合 | qiányǎng-hòuhé | terpingkal-pingkal
+
+过了河，舅舅已经带着几个村里的年轻人在等他们了。 | Setelah menyeberangi sungai, Paman sudah menunggu mereka bersama beberapa anak muda desa.
+从河边到村子是一条土路，没有人行道，也没有路灯，汽车开不进去。 | Dari tepi sungai ke desa adalah jalan tanah, tanpa trotoar dan tanpa lampu jalan, sehingga mobil tidak bisa masuk.
+年轻人们骑着摩托车，把八箱书一箱一箱地{de}运上山。 | Anak-anak muda itu mengendarai sepeda motor, mengangkut delapan kardus buku ke atas gunung satu per satu.
+舅舅说，以前村里的东西都靠人背，后来有了摩托车，现在政府又在修一条水泥路，明年就能通车了。 | Paman berkata, dulu barang-barang desa semuanya dipikul orang; kemudian ada sepeda motor, dan sekarang pemerintah sedang membangun jalan semen, tahun depan sudah bisa dilalui mobil.
+“路一通，咖啡就能直接用货车输送出去，路上就不用花那么多时间了。” | "Begitu jalannya terbuka, kopi bisa langsung diangkut keluar dengan truk barang, dan tidak perlu menghabiskan banyak waktu di jalan."
+安妮和学生们走在后面，穿过一片竹林，又爬了一个小时的山。 | Ani dan para mahasiswa berjalan di belakang, menembus hutan bambu, lalu mendaki gunung selama satu jam lagi.
+有的学生想搭舅舅的摩托车，可是舅舅笑着说：“年轻人，走走路，对身体好！” | Ada mahasiswa yang ingin menumpang sepeda motor Paman, tapi Paman berkata sambil tertawa, "Anak muda, jalan kaki itu bagus untuk badan!"
+! 土路 | tǔlù | jalan tanah
+! 路灯 | lùdēng | lampu jalan
+! 背 | bēi | memikul
+! 政府 | zhèngfǔ | pemerintah
+! 水泥路 | shuǐnílù | jalan semen
+! 通车 | tōngchē | dapat dilalui kendaraan
+! 竹林 | zhúlín | hutan bambu
+! 爬 | pá | mendaki
+
+中午，他们终于到达了终点——村里的小学。 | Siang harinya, mereka akhirnya tiba di tujuan akhir—sekolah dasar desa.
+六十多个孩子站在学校门口，手里拿着自己画的小旗子，一起大声喊：“老师好！” | Lebih dari enam puluh anak berdiri di depan gerbang sekolah, memegang bendera kecil yang mereka gambar sendiri, dan berseru bersama, "Selamat siang, Bapak Ibu Guru!"
+那个曾经问安妮外国有没有咖啡的女孩儿跑过来，用印度尼西亚语说：“谢谢！” | Gadis kecil yang dulu pernah bertanya kepada Ani apakah di luar negeri ada kopi berlari menghampiri dan berkata dalam bahasa Indonesia, "Terima kasih!"
+安妮一下子愣住了，三天的累，好像都不见了。 | Ani langsung tertegun; kelelahan tiga hari seolah lenyap seketika.
+晚上她给大文打电话，说：“路上很辛苦，可是这是我走过最美的一段旅程。” | Malam itu dia menelepon Da Wen dan berkata, "Perjalanannya sangat melelahkan, tapi ini perjalanan terindah yang pernah kulalui."
+大文说：“那就好。山山让我告诉你，你的那株咖啡苗今天又长了一片叶子。” | Da Wen berkata, "Syukurlah. Shanshan menyuruhku memberitahumu, bibit kopimu hari ini tumbuh satu daun lagi."
+! 到达 | dàodá | tiba
+! 旗子 | qízi | bendera
+! 曾经 | céngjīng | pernah
+! 印度尼西亚语 | Yìndùníxīyàyǔ | bahasa Indonesia
+! 愣 | lèng | tertegun
+! 株 | zhū | kata satuan untuk tanaman
+! 苗 | miáo | bibit
+! 叶子 | yèzi | daun
+? Mengapa biaya kelebihan bagasi dipotong setengah? | *Buku-bukunya untuk anak-anak di pegunungan | Ani kenal manajernya | Mereka mahasiswa | Pesawatnya terlambat
+? Mengapa bus harus mundur di jalan gunung? | *Ada truk barang mogok di tengah jalan yang sempit | Jalannya longsor | Sopirnya salah jalan | Ada kambing di jalan
+? Mengapa mereka menyeberangi sungai dengan perahu? | *Jembatannya rusak diterjang banjir dan masih dibangun | Perahu lebih murah | Mereka ingin bertamasya | Tidak ada jalan lain sejak dulu
