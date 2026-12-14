@@ -822,7 +822,7 @@ test('suara kalimat: optional sentence audio from word recordings, device voice 
   assert.deepEqual(heard, [], 'the device voice by default');
   assert.ok((await page.evaluate(() => window.__said)).includes('我叫小明，你也是学生。'));
   await page.goto(`${URL}#settings`);
-  await page.selectOption('#sentVoice', 'rec');
+  await page.locator('#sentVoice input[value=rec]').check();
   assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).set.sentVoice), 'rec');
   await stubSpeech(page);
   await press();
