@@ -6722,3 +6722,155 @@
 ? Mengapa Yanwen memasang sensor pada mesin lama? | *Agar suhu bisa dikendalikan dengan akurat tanpa membeli mesin mahal | Karena mesin baru tidak dijual di Tiongkok | Agar mesin bisa menyangrai teh | Karena Paman memintanya
 ? Bagaimana hasil cara baru Yanwen membantu petani? | *Uang yang dihemat dipakai untuk menaikkan harga beli kopi | Petani mendapat mesin gratis | Petani tidak perlu lagi memanen | Petani diajak ke Beijing
 ? Apa permohonan ulang tahun Shanshan? | *Tahun depan masih merayakan bersama semuanya | Mendapat kucing baru | Pergi ke Jakarta | Mendapat kue lebih besar
+
+@ b6-44 | 双十一 | Festival Belanja 11.11
+十一月，公司迎来了一年中最忙的时候——“双十一”。 | Bulan November, perusahaan menyambut masa tersibuk dalam setahun: "Double 11".
+这一天网上很多东西都打折，不少人从半夜就开始抢。 | Hari itu banyak barang di internet didiskon, dan tidak sedikit orang mulai berebut sejak tengah malam.
+今年，大文给公司定了一个首要目标：不是卖得最多，而是不出错。 | Tahun ini, Da Wen menetapkan satu sasaran utama bagi perusahaan: bukan menjual paling banyak, melainkan tidak membuat kesalahan.
+去年双十一，订单多得异常，仓库里又拥挤又乱，有好几百个包裹发错了地方，顾客的投诉一直到春节还{hái}没有处理完。 | Pada Double 11 tahun lalu, pesanan banyaknya tidak normal, gudang sesak dan kacau, beberapa ratus paket terkirim ke tempat yang salah, dan keluhan pelanggan sampai Imlek pun belum selesai ditangani.
+! 双十一 | Shuāng Shíyī | Double 11 (festival belanja 11 November)
+! 大文 | Dàwén | Da Wen (nama orang)
+! 打折 | dǎzhé | didiskon
+! 抢 | qiǎng | berebut
+! 订单 | dìngdān | pesanan
+! 仓库 | cāngkù | gudang
+! 包裹 | bāoguǒ | paket
+! 顾客 | gùkè | pelanggan
+! 投诉 | tóusù | keluhan
+! 春节 | Chūnjié | Imlek
+! 处理 | chǔlǐ | menangani
+
+为了这次活动，公司先换了一个崭新的包装。 | Untuk acara kali ini, perusahaan lebih dulu mengganti kemasan dengan yang baru gres.
+以前的包装是牛皮纸的，外表很原始，跟同类的咖啡放在一起，一点儿也显不出来。 | Kemasan lama terbuat dari kertas cokelat, penampilannya sangat sederhana, dan bila ditaruh bersama kopi sejenis, sama sekali tidak menonjol.
+新的包装是一位年轻的设计师做的，她叫乔乔，在一家新兴的设计公司工作。 | Kemasan baru dibuat oleh seorang desainer muda bernama Qiaoqiao, yang bekerja di sebuah perusahaan desain yang baru berkembang.
+乔乔的想法很新颖：袋子正面有一个透明的小窗户，顾客一眼就能看见里面的咖啡豆；颜色用了云南少数民族衣服上那种鲜艳的红色和绿色，风格非常鲜明，又很时尚。 | Gagasan Qiaoqiao baru dan unik: di sisi depan kantong ada jendela kecil transparan, sehingga pelanggan sekilas bisa melihat biji kopi di dalamnya; warnanya memakai merah dan hijau menyala dari pakaian suku minoritas Yunnan, gayanya sangat mencolok dan juga modis.
+可是阿强一开始觉得颜色太杂了，怕看起来不协调。 | Tetapi A Qiang awalnya merasa warnanya terlalu campur aduk dan khawatir tampak tidak serasi.
+乔乔把设计改了好几次，最后只留下三种颜色：咖啡树叶子的绿色，果子的红色，还{hái}有土的颜色。 | Qiaoqiao mengubah rancangannya beberapa kali, dan akhirnya hanya menyisakan tiga warna: hijau daun pohon kopi, merah buahnya, dan warna tanah.
+这三种都是天然的颜色，放在一起十分协调。 | Ketiganya warna alami, dan sangat serasi bila dipadukan.
+袋子上还{hái}画着一条弯曲的小路，从山下一直通到山上，旁边印着几个竖着写的小字：“从遥远的山里来。” | Di kantong juga tergambar jalan kecil berkelok dari kaki gunung sampai ke puncak, dengan beberapa huruf kecil yang ditulis tegak di sampingnya: "Datang dari pegunungan yang jauh."
+大家看了都说，这是一流的设计。 | Semua orang yang melihatnya bilang itu desain kelas satu.
+! 包装 | bāozhuāng | kemasan
+! 牛皮纸 | niúpízhǐ | kertas cokelat
+! 设计师 | shèjìshī | desainer
+! 乔乔 | Qiáoqiao | Qiaoqiao (nama orang)
+! 设计 | shèjì | desain
+! 袋子 | dàizi | kantong
+! 咖啡豆 | kāfēidòu | biji kopi
+! 云南 | Yúnnán | Yunnan
+! 少数民族 | shǎoshù mínzú | suku minoritas
+! 风格 | fēnggé | gaya
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 叶子 | yèzi | daun
+! 果子 | guǒzi | buah
+! 土 | tǔ | tanah
+! 通 | tōng | menuju, tembus
+! 印 | yìn | mencetak
+
+哈山在雅加达也参加了准备工作，他每天晚上都跟北京远程开会，帮忙安排印尼那边的活动。 | Hasan di Jakarta juga ikut bersiap; setiap malam dia rapat jarak jauh dengan Beijing dan membantu mengatur acara di Indonesia.
+小周负责直播，她做事一贯很认真，提前一个星期就开始练习，把每一种咖啡的特点都背得很熟。 | Xiao Zhou bertanggung jawab atas siaran langsung; dia memang selalu serius bekerja, berlatih seminggu sebelumnya, dan menghafal ciri setiap jenis kopi di luar kepala.
+高会计把订单的流程重新整理了一遍，在仓库里贴了一系列的说明：哪一种豆子放在哪个特定的架子上，什么时候打包，谁来检查。 | Akuntan Gao menata ulang alur pesanan dan menempelkan serangkaian petunjuk di gudang: biji jenis apa ditaruh di rak tertentu yang mana, kapan dikemas, dan siapa yang memeriksa.
+山山周末也来帮忙，她的任务是在每个包裹上贴一张小猫的贴纸，可是她贴得歪歪的，有的猫头朝下。 | Shanshan juga datang membantu di akhir pekan; tugasnya menempelkan stiker kucing kecil di setiap paket, tetapi tempelannya miring-miring, ada kucing yang kepalanya menghadap ke bawah.
+乔乔看了却说：“没关系，这样的包裹更有人情味。” | Namun Qiaoqiao melihatnya dan berkata, "Tidak apa-apa, paket seperti ini malah terasa lebih manusiawi."
+! 哈山 | Hāshān | Hasan (nama orang)
+! 雅加达 | Yǎjiādá | Jakarta
+! 北京 | Běijīng | Beijing
+! 远程 | yuǎnchéng | jarak jauh
+! 印尼 | Yìnní | Indonesia
+! 小周 | Xiǎo Zhōu | Xiao Zhou (nama orang)
+! 直播 | zhíbō | siaran langsung
+! 背 | bèi | menghafal
+! 高会计 | Gāo kuàijì | Akuntan Gao
+! 流程 | liúchéng | alur
+! 豆子 | dòuzi | biji
+! 架子 | jiàzi | rak
+! 打包 | dǎbāo | mengemas
+! 山山 | Shānshan | Shanshan (nama orang)
+! 贴纸 | tiēzhǐ | stiker
+! 朝 | cháo | menghadap
+! 人情味 | rénqíngwèi | sentuhan manusiawi
+
+十一号一到，订单像雪花一样飞来。 | Begitu tanggal sebelas tiba, pesanan berdatangan seperti kepingan salju.
+小周在直播里给大家冲咖啡，她说水要九十度左右：“太烫了会把咖啡烫坏，太凉了味道又出不来，温度一定要适度。” | Dalam siaran langsung, Xiao Zhou menyeduh kopi untuk semua orang; katanya air harus sekitar sembilan puluh derajat, "Terlalu panas akan merusak kopinya, terlalu dingin rasanya tidak keluar, jadi suhunya harus pas."
+她还{hái}介绍说，这种咖啡的酸味很微小，适宜早上喝，“中等烘焙，最贴近云南咖啡原来的味道。” | Dia juga menjelaskan bahwa kopi ini rasa asamnya sangat tipis, cocok diminum pagi hari, "Sangrai sedang, paling mendekati rasa asli kopi Yunnan."
+有人在下面问：“为什么你们的咖啡这么贵？” | Ada yang bertanya di kolom komentar, "Kenapa kopi kalian semahal ini?"
+小周说：“因为每一颗豆子都是农民用手摘下来的，他们每天都要走很险的山路。” | Xiao Zhou menjawab, "Karena setiap biji dipetik dengan tangan oleh petani, dan setiap hari mereka harus menempuh jalan gunung yang berbahaya."
+! 雪花 | xuěhuā | kepingan salju
+! 冲 | chōng | menyeduh
+! 度 | dù | derajat
+! 凉 | liáng | dingin
+! 酸 | suān | asam
+! 烘焙 | hōngbèi | sangrai
+! 颗 | kē | kata satuan untuk biji
+! 农民 | nóngmín | petani
+! 摘 | zhāi | memetik
+
+凌晨两点，系统突然出现了异常，有一百多个订单的地址变成了乱码。 | Pukul dua dini hari, sistem tiba-tiba mengalami gangguan, dan alamat lebih dari seratus pesanan berubah menjadi karakter acak.
+如果这些包裹发出去，一个也收不到。 | Kalau paket-paket itu terkirim, tidak satu pun akan sampai.
+大文和高会计马上停下打包，一个一个地给顾客发消息，请他们重新确认地址。 | Da Wen dan Akuntan Gao segera menghentikan pengemasan dan mengirim pesan kepada pelanggan satu per satu, meminta mereka mengonfirmasi ulang alamat.
+等到最后一个地址改好，天已经亮了。 | Ketika alamat terakhir selesai diperbaiki, hari sudah terang.
+高会计喝了一口咖啡，说：“真险！差点儿又跟去年一样。” | Akuntan Gao meneguk kopi dan berkata, "Nyaris sekali! Hampir saja seperti tahun lalu lagi."
+不过这一次，仓库里虽然人很多，但是每个人都知道自己该做什么，一点儿也不乱，一切都很有序。 | Namun kali ini, meski gudang penuh orang, setiap orang tahu apa yang harus dikerjakan; sama sekali tidak kacau, semuanya tertib.
+到了中午，大家都累透了，有人坐在箱子上就睡着了。 | Menjelang siang semua orang benar-benar kelelahan; ada yang tertidur sambil duduk di atas kardus.
+! 凌晨 | língchén | dini hari
+! 系统 | xìtǒng | sistem
+! 地址 | dìzhǐ | alamat
+! 乱码 | luànmǎ | karakter acak (rusak)
+! 消息 | xiāoxi | pesan
+! 确认 | quèrèn | mengonfirmasi
+! 口 | kǒu | kata satuan untuk tegukan
+! 差点儿 | chàdiǎnr | hampir
+! 箱子 | xiāngzi | kardus, kotak
+
+在雅加达，十一月十一号也很热闹，印尼的年轻人也喜欢在这一天上网买东西。 | Di Jakarta, tanggal sebelas November juga ramai; anak muda Indonesia juga suka berbelanja daring pada hari itu.
+哈山在“两座山”咖啡馆里办了一个品尝会，把新包装的咖啡摆在门口，来的人比平时多了好几倍。 | Hasan mengadakan acara mencicipi kopi di kedai "Dua Gunung", memajang kopi berkemasan baru di depan pintu, dan pengunjung yang datang beberapa kali lipat lebih banyak dari biasanya.
+有一位印尼老奶奶拿起袋子看了很久，说上面的红色和绿色让她想起了自己年轻时穿的蜡染裙子。 | Seorang nenek Indonesia mengangkat kantongnya dan memandanginya lama, katanya warna merah dan hijau di situ mengingatkannya pada rok batik yang dia pakai waktu muda.
+哈山把这件事告诉了乔乔，乔乔高兴极了。 | Hasan menceritakan hal ini kepada Qiaoqiao, dan Qiaoqiao senang sekali.
+她说她设计的时候，最希望的就是让两个国家的人都能在包装上找到自己熟悉的东西。 | Katanya, ketika merancang, harapan terbesarnya justru agar orang dari kedua negara sama-sama bisa menemukan sesuatu yang akrab bagi mereka pada kemasan itu.
+后来，哈山又提议明年给印尼专门设计一款包装，用印尼文写上“从遥远的山里来”这几个字。 | Kemudian Hasan mengusulkan agar tahun depan dibuat kemasan khusus untuk Indonesia, dengan tulisan "Datang dari pegunungan yang jauh" dalam bahasa Indonesia.
+乔乔听了，当天晚上就开始画草图了。 | Mendengar itu, Qiaoqiao langsung mulai membuat sketsa malam itu juga.
+! 咖啡馆 | kāfēiguǎn | kedai kopi
+! 品尝会 | pǐnchánghuì | acara mencicipi
+! 摆 | bǎi | memajang
+! 蜡染 | làrǎn | batik
+! 裙子 | qúnzi | rok
+! 熟悉 | shúxī | akrab, dikenal
+! 提议 | tíyì | mengusulkan
+! 款 | kuǎn | model, jenis
+! 印尼文 | Yìnníwén | bahasa Indonesia (tulisan)
+! 草图 | cǎotú | sketsa
+
+活动结束以后，结果非常显著：订单比去年多了一倍多，可是发错的只有三个。 | Setelah acara selesai, hasilnya sangat mencolok: pesanan lebih dari dua kali lipat tahun lalu, tetapi yang salah kirim hanya tiga.
+顾客的评价也很正面，很多人说包装漂亮，咖啡也新鲜。 | Ulasan pelanggan juga sangat positif; banyak yang bilang kemasannya cantik dan kopinya segar.
+一家正规的大超市看到以后，主动来找公司谈合作。 | Sebuah supermarket besar yang resmi melihatnya dan datang sendiri menawarkan kerja sama.
+在诸多评论里，大文最喜欢的一条是一个中学生写的：“我从来没有去过云南，可是喝到这杯咖啡的时候，好像闻到了那里的山。” | Di antara sekian banyak komentar, yang paling disukai Da Wen ditulis oleh seorang siswa SMP/SMA: "Aku belum pernah ke Yunnan, tetapi waktu meminum kopi ini, rasanya seperti mencium bau pegunungannya."
+乔乔的设计后来还{hái}在一个比赛里得了优异的成绩。 | Belakangan, desain Qiaoqiao juga meraih hasil yang unggul dalam sebuah lomba.
+大文对大家说，这次双十一能圆满结束，靠的不是什么神奇的办法，而是每个人都做足了准备。 | Da Wen berkata kepada semua orang, keberhasilan Double 11 kali ini bukan karena cara ajaib apa pun, melainkan karena setiap orang bersiap sepenuhnya.
+他给每个人都发了一个红包，又请大家去吃火锅。 | Dia memberi setiap orang angpao, lalu mentraktir semuanya makan hot pot.
+吃饭的时候，小周说，她最难忘的不是卖了多少，而是凌晨那几个小时：没有人抱怨，也没有人回家，大家一直坐在一起改地址。 | Saat makan, Xiao Zhou berkata yang paling tak terlupakan baginya bukan berapa banyak yang terjual, melainkan beberapa jam dini hari itu: tak seorang pun mengeluh atau pulang, semua terus duduk bersama memperbaiki alamat.
+高会计也难得地笑了，说她干了二十年会计，第一次觉得加班也可以是一件快乐的事。 | Akuntan Gao pun tersenyum, hal yang jarang terjadi, dan berkata sudah dua puluh tahun dia menjadi akuntan, baru kali ini merasa lembur pun bisa menyenangkan.
+大文听了，心里暗暗地想：公司越来越大了，可是这种一家人的感觉，一定不能丢。 | Mendengarnya, Da Wen diam-diam berpikir: perusahaan makin besar, tetapi rasa kekeluargaan seperti ini sama sekali tidak boleh hilang.
+阿强说，乔乔的包装让公司的形象一下子年轻了很多，现在大家都信心十足，准备明年做得更好。 | A Qiang berkata, kemasan Qiaoqiao membuat citra perusahaan langsung jauh lebih muda, dan kini semua orang penuh percaya diri untuk berbuat lebih baik tahun depan.
+! 倍 | bèi | kali lipat
+! 评价 | píngjià | ulasan
+! 新鲜 | xīnxiān | segar
+! 超市 | chāoshì | supermarket
+! 合作 | hézuò | kerja sama
+! 评论 | pínglùn | komentar
+! 闻 | wén | mencium (bau)
+! 杯 | bēi | kata satuan untuk cangkir
+! 成绩 | chéngjì | hasil, prestasi
+! 红包 | hóngbāo | angpao
+! 难忘 | nánwàng | tak terlupakan
+! 抱怨 | bàoyuàn | mengeluh
+! 难得 | nándé | jarang
+! 会计 | kuàijì | akuntan
+! 加班 | jiābān | lembur
+! 暗暗 | àn'àn | diam-diam
+! 丢 | diū | hilang
+! 火锅 | huǒguō | hot pot
+! 形象 | xíngxiàng | citra
+! 信心 | xìnxīn | rasa percaya diri
+
+? Apa sasaran utama Da Wen untuk Double 11 tahun ini? | *Tidak membuat kesalahan | Menjual paling banyak | Membuka toko baru | Menurunkan harga
+? Apa yang terjadi pada pukul dua dini hari? | *Alamat lebih dari seratus pesanan rusak | Gudang kebakaran | Siaran langsung berhenti | Kopinya habis
+? Apa ciri kemasan baru buatan Qiaoqiao? | *Ada jendela transparan dan warna-warna alami | Terbuat dari kertas cokelat polos | Bergambar kucing besar | Berbentuk kotak kayu
