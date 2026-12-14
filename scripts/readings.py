@@ -130,6 +130,13 @@ def tokens(zh, gl, report):
         else:
             report['unknown'].add(w); p = ''.join(ctx[start:pos])
         out.append([w, p])
+    # 地 alone is the particle de (慢慢地走) or the noun dì (地上, 一地); only 地上/下/里/面 or a
+    # following punctuation mark is taken as dì without a mark. Everything else needs 地{de} or 地{dì}.
+    for k, (w, p) in enumerate(out):
+        if w != '地' or k in fixed: continue
+        nxt = out[k + 1][0] if k + 1 < len(out) else '。'
+        if HAN.match(nxt[0]) and nxt[0] not in '上下里面':
+            report.setdefault('di', []).append(''.join(t[0] for t in out[max(0, k - 3):k + 3]))
     # 不 and 一 change tone before a 4th tone (bú qù, yí gè), as textbooks print them.
     for k, (w, p) in enumerate(out):
         if w not in ('不', '一') or k + 1 >= len(out) or k in fixed: continue
@@ -138,7 +145,7 @@ def tokens(zh, gl, report):
         t = [first_tone(nxt)]
         prev = out[k - 1][0] if k else ''
         if w == '不' and t == [4]: out[k][1] = 'bú'
-        if w == '一' and not re.search(r'[第十零期]$', prev) and out[k + 1][0][0] not in '月号日年点十百千万':
+        if w == '一' and not re.search(r'[第十零期]$', prev) and out[k + 1][0][0] not in '月号日年点十':
             out[k][1] = 'yí' if t == [4] or nxt == 'ge' else 'yì' if t and t[0] in (1, 2, 3) else 'yī'
     for t in out:  # capital letter at the start of the sentence
         if t[1] and HAN.match(t[0][0]):
@@ -175,6 +182,7 @@ def main():
                 print(f"   kata bab: {len(got)}/{len(want)}", '' if '-v' not in sys.argv else 'belum: ' + ' '.join(w for w in want if w not in got))
             if above: print('   DI ATAS LEVEL:', ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items())); problems += 1
             if report['unknown']: print('   TIDAK DI KAMUS:', ' '.join(sorted(report['unknown']))); problems += 1
+            if report.get('di'): print('   地 de/dì? tandai 地{de} atau 地{dì}:', ' | '.join(report['di'])); problems += 1
             if '-v' in sys.argv:
                 for x in report['poly']: print('   ', x)
             if len(ps['q']) < 2: print('   KURANG SOAL'); problems += 1

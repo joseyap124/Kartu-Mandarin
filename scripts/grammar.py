@@ -105,6 +105,7 @@ def main():
             print(f"{p['id']} {p['t']}: {len(exs)} contoh")
             if above: print('   DI ATAS LEVEL:', ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items())); problems += 1
             if report['unknown']: print('   TIDAK DI KAMUS:', ' '.join(sorted(report['unknown']))); problems += 1
+            if report.get('di'): print('   地 de/dì? tandai 地{de} atau 地{dì}:', ' | '.join(report['di'])); problems += 1
             for e in errs: print('   ', e); problems += 1
             if '-v' in sys.argv:
                 for x in report['poly']: print('   ', x)

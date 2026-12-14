@@ -63,7 +63,8 @@ buku pelajaran). Jebakan pemotongan yang sering muncul: `有_时候`, `那天_�
 `成` tunggal dianggap HSK 6 (说成/换成 → ubah kalimat), `学会` = HSK 6.
 Jebakan lain: 话 tunggal (一句话, 说不出话) dan 的话 yang rakus (第四天的话剧) → ubah kalimat; 点儿 tanpa 一;
 kata pisah seperti 报了名/道了歉/费了劲 → 报名了/向…道歉; 妈/爸 → 妈妈/爸爸; X色 selain kata kamus → hindari.
-Satu kata hanya punya satu entri glosarium per bab, jadi hanzi berbacaan ganda (倒 dào/dǎo) dipakai satu bacaan
+地 tunggal wajib ditandai `地{de}` (partikel: 慢慢地走) atau `地{dì}` (tanah, tempat), kecuali sebelum 上/下/里/面
+atau tanda baca; pembangun melaporkannya. Satu kata hanya punya satu entri glosarium per bab, jadi hanzi berbacaan ganda (倒 dào/dǎo) dipakai satu bacaan
 saja dalam satu bab. Draf boleh ditaruh di
 `scripts/readings/draft/` (tidak ikut dibangun) lalu dipindah bila semua bab sudah lengkap, karena uji
 meminta setiap bab dalam satu tingkat punya cerita.
