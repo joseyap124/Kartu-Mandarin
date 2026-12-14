@@ -3512,3 +3512,100 @@
 ? Mengapa Ani dan Da Wen memilih tempat di gang itu meski kondisinya buruk? | *Uang mereka terbatas dan di sekitarnya banyak mahasiswa | Pemiliknya teman mereka | Tempatnya sangat luas | Dekat rumah Nenek
 ? Apa yang terjadi pada hari pertama toko dibuka? | *Seluruh gang mati listrik | Pintu toko rusak | Hujan lebat | Paman datang dari Yunnan
 ? Mengapa Ani tidak memakai gelas sekali pakai? | *Agar bermanfaat bagi lingkungan | Karena harganya mahal | Karena pelanggan tidak suka | Karena tidak ada yang menjual
+
+@ b5-41 | 论文答辩 | Sidang tesis
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 刘 | Liú | Liu (nama keluarga)
+! 赵 | Zhào | Zhao (nama keluarga)
+! 钱 | Qián | Qian (nama keluarga)
+! 丽莎 | Lìshā | Lisa (nama orang)
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 答辩 | dábiàn | sidang (mempertahankan tesis)
+! 论文 | lùnwén | tesis
+六月中，安妮的硕士论文答辩终于到了。 | Pertengahan Juni, sidang tesis magister Ani akhirnya tiba.
+答辩是毕业以前最重要的一个环节，如果不通过，就不能毕业，读博士的计划也会有风险。 | Sidang adalah tahap terpenting sebelum lulus; kalau tidak lolos, dia tidak bisa lulus, dan rencana kuliah doktornya pun berisiko.
+答辩以前，赵教授给了她一个秘密：“老师们最喜欢问的，不是表面的问题，而是你研究的本质。 | Sebelum sidang, Profesor Zhao memberinya sebuah rahasia, "Yang paling suka ditanyakan para dosen bukan pertanyaan di permukaan, melainkan hakikat penelitianmu.
+你要想清楚：你的研究在这个领域里有什么价值？” | Kamu harus memikirkannya dengan jelas: apa nilai penelitianmu di bidang ini?"
+! 硕士 | shuòshì | magister (S2)
+! 毕业 | bìyè | lulus
+! 通过 | tōngguò | lolos
+! 博士 | bóshì | doktor
+! 研究 | yánjiū | penelitian
+
+安妮每天晚上都在家里练习，大文扮演答辩老师的角色。 | Setiap malam Ani berlatih di rumah; Da Wen memerankan dosen penguji.
+大文问的问题有_时候很奇怪，比如：“如果学生是外星人，你的结论还{hái}对吗？” | Pertanyaan Da Wen kadang sangat aneh, misalnya, "Kalau mahasiswanya alien, apakah kesimpulanmu masih benar?"
+安妮笑得一句也说不出来，可是这样练习，她慢慢地{de}不紧张了。 | Ani tertawa sampai tak bisa bicara, tapi dengan berlatih begini, perlahan dia tidak gugup lagi.
+她还{hái}把论文的结构重{chóng}新整理了一遍：研究背景、研究范围、研究方法、成果和不足。 | Dia juga menata ulang struktur tesisnya: latar belakang penelitian, cakupan penelitian, metode penelitian, hasil, dan kekurangan.
+! 练习 | liànxí | berlatih
+! 扮演 | bànyǎn | memerankan
+! 外星人 | wàixīngrén | alien
+! 结论 | jiélùn | kesimpulan
+! 整理 | zhěnglǐ | menata
+为了答辩，大文还{hái}帮她做了一个小软件，有一个很实用的功能：把学生的录音放进去，软件就能自动找出声调的错误，再按类型分好。 | Untuk sidang, Da Wen juga membuatkannya sebuah perangkat lunak kecil dengan fungsi yang sangat praktis: masukkan rekaman mahasiswa, perangkat lunak itu otomatis menemukan kesalahan nada lalu memilahnya menurut jenis.
+两千多条录音都放在一个数据库里，什么时候想查都很方便。 | Lebih dari dua ribu rekaman disimpan dalam satu basis data; kapan pun ingin dicari sangat mudah.
+安妮给这个软件起了一个名称，叫“声调医生”。 | Ani memberi perangkat lunak itu nama "Dokter Nada".
+她说：“这个软件是我的宝，没有它，我的论文至少要晚写半年。” | Dia berkata, "Perangkat lunak ini hartaku; tanpanya, tesisku setidaknya terlambat setengah tahun."
+大文说：“软件只{zhǐ}是工具，论文里最重要的成分，还{hái}是你的想法。” | Da Wen berkata, "Perangkat lunak hanyalah alat; unsur terpenting dalam tesis tetaplah pemikiranmu."
+! 软件 | ruǎnjiàn | perangkat lunak
+! 录音 | lùyīn | rekaman suara
+! 自动 | zìdòng | otomatis
+! 错误 | cuòwù | kesalahan
+! 数据库 | shùjùkù | basis data
+! 工具 | gōngjù | alat
+! 至少 | zhìshǎo | setidaknya
+! 方法 | fāngfǎ | metode
+
+答辩那天，教室里坐着五位老师，钱教授也来了。 | Pada hari sidang, lima dosen duduk di ruang kelas; Profesor Qian juga datang.
+安妮先用二十_分钟介绍了自己的研究成果。 | Ani lebih dulu memperkenalkan hasil penelitiannya selama dua puluh menit.
+她用了很多彩色的图，让大家一眼就能看出两组学生的差别。 | Dia memakai banyak grafik berwarna agar semua orang bisa langsung melihat perbedaan dua kelompok mahasiswa.
+她的结论是：学生的声调问题，有一部分来自紧张。 | Kesimpulannya: masalah nada mahasiswa sebagian berasal dari rasa gugup.
+她还{hái}提出了几个具体的措施，比如老师在课上要多鼓励，少批评，给学生一个放松的空间。 | Dia juga mengusulkan beberapa langkah konkret, misalnya dosen di kelas harus lebih banyak memberi semangat, lebih sedikit mengkritik, dan memberi mahasiswa ruang yang santai.
+! 图 | tú | grafik, gambar
+! 组 | zǔ | kelompok
+! 声调 | shēngdiào | nada (bahasa Mandarin)
+! 部分 | bùfen | bagian
+! 鼓励 | gǔlì | memberi semangat
+! 批评 | pīpíng | mengkritik
+! 放松 | fàngsōng | santai
+
+然后是提问的环节。 | Kemudian sesi tanya jawab.
+一位老师问：“你的研究有什么短处？” | Seorang dosen bertanya, "Apa kelemahan penelitianmu?"
+安妮说：“最大的毛病是学生的数量还{hái}不够多，而且都来自同一类学校。我以后读博士的时候，会扩大范围。” | Ani berkata, "Kekurangan terbesarnya adalah jumlah mahasiswanya masih kurang banyak, dan semuanya berasal dari satu jenis kampus yang sama. Nanti saat kuliah doktor, saya akan memperluas cakupannya."
+另一位老师问：“跟别的研究比，你的长处是什么？” | Dosen lain bertanya, "Dibanding penelitian lain, apa kelebihanmu?"
+安妮说：“我是从学生的角度看问题的，因为我自己也是这样学过{guo}来的。” | Ani berkata, "Saya melihat masalah dari sudut pandang mahasiswa, karena saya sendiri juga belajar dengan cara itu."
+钱教授最后说：“这篇论文跟两年前的你比，进步很大。虽然跟一流的研究还{hái}有差距，可是你找到了一个很好的话题，也找到了研究的规律。” | Profesor Qian terakhir berkata, "Tesis ini, dibanding dirimu dua tahun lalu, kemajuannya sangat besar. Meski masih ada jarak dengan penelitian kelas satu, kamu sudah menemukan topik yang sangat baik, juga menemukan pola penelitiannya."
+! 数量 | shùliàng | jumlah
+! 扩大 | kuòdà | memperluas
+! 篇 | piān | kata satuan untuk tulisan
+! 一流 | yīliú | kelas satu
+
+半个小时以后，老师们宣布：安妮的论文以优秀的成绩通过了！ | Setengah jam kemudian, para dosen mengumumkan: tesis Ani lulus dengan predikat sangat baik!
+她的论文还{hái}得到了很多好评，刘教授说要推荐到一本杂志上发表。 | Tesisnya juga mendapat banyak tanggapan positif; Profesor Liu bilang akan merekomendasikannya untuk diterbitkan di sebuah jurnal.
+走出教室，大文拿着一束花在门口等她。 | Keluar dari ruang kelas, Da Wen menunggunya di pintu sambil membawa seikat bunga.
+安妮抱住他说：“这是我们家今年的一件大事！” | Ani memeluknya dan berkata, "Ini peristiwa besar keluarga kita tahun ini!"
+! 优秀 | yōuxiù | sangat baik
+! 成绩 | chéngjì | nilai, prestasi
+! 杂志 | zázhì | jurnal, majalah
+! 束 | shù | ikat
+
+一个星期以后是毕业典礼。 | Seminggu kemudian adalah upacara wisuda.
+那天的天气很好，阳光照在学生们的黑色衣服上，光线特别美。 | Hari itu cuacanya sangat cerah; sinar matahari menyinari baju hitam para mahasiswa, cahayanya sangat indah.
+同学们来自各个国家，有不同的文化，不同的风格，大家穿着同样的衣服，在学校门口拍了很多照片。 | Teman-teman sekelas berasal dari berbagai negara, dengan budaya dan gaya yang berbeda; semua mengenakan baju yang sama dan berfoto banyak di gerbang kampus.
+安妮想起两年前刚来的时候，一个_人也不认识，现在她的生活变得这么丰富多彩。 | Ani teringat dua tahun lalu ketika baru datang, tidak mengenal seorang pun; sekarang hidupnya menjadi begitu penuh warna.
+她觉得，知识是一种力量，朋友和家人是另一种力量。 | Dia merasa, pengetahuan adalah sebuah kekuatan; teman dan keluarga adalah kekuatan yang lain.
+! 典礼 | diǎnlǐ | upacara
+! 阳光 | yángguāng | sinar matahari
+! 黑色 | hēisè | hitam
+! 文化 | wénhuà | budaya
+! 知识 | zhīshi | pengetahuan
+
+晚上，她收到了一封邮件，是印度尼西亚的好朋友丽莎发来的。 | Malamnya, dia menerima sebuah surel dari sahabatnya di Indonesia, Lisa.
+丽莎要结婚了！婚礼在十二月，她请安妮当{dāng}伴娘。 | Lisa akan menikah! Pernikahannya bulan Desember, dan dia meminta Ani menjadi pendamping pengantin.
+邮件的最后写着：“你说过{guo}，好朋友的婚礼不能少了你。我们说好的！” | Di akhir surel tertulis, "Kamu pernah bilang, pernikahan sahabat tidak boleh tanpamu. Kita sudah janji!"
+安妮看着邮件，笑了。她知道，下一个故事，要在印度尼西亚开始了。 | Ani memandangi surel itu dan tersenyum. Dia tahu, kisah berikutnya akan dimulai di Indonesia.
+! 邮件 | yóujiàn | surel
+! 伴娘 | bànniáng | pendamping pengantin wanita
+? Apa yang ditekankan Profesor Zhao sebelum sidang? | *Dosen akan menanyakan hakikat dan nilai penelitian | Presentasi harus singkat | Jangan memakai gambar | Harus berbahasa Inggris
+? Apa kelemahan penelitian Ani menurut dirinya sendiri? | *Jumlah mahasiswa kurang banyak dan dari jenis kampus yang sama | Datanya hilang | Judulnya terlalu luas | Tidak ada kesimpulan
+? Kabar apa yang Ani terima dari Lisa? | *Lisa akan menikah dan meminta Ani menjadi pendamping pengantin | Lisa akan datang ke Beijing | Lisa lulus kuliah | Lisa membuka kedai kopi
