@@ -2637,3 +2637,148 @@
 ? Apa kebiasaan Kakek setelah pensiun? | *Memantau pasar saham | Membeli lotre | Bekerja di pabrik | Menulis buku
 ? Mengapa Ani dan Da Wen menunda membeli rumah? | *Harga rumah tinggi dan pinjamannya akan terlalu besar | Mereka akan pindah ke Indonesia | Kakek melarang | Mereka sudah punya rumah
 ? Apa yang dilakukan perusahaan untuk rekan yang piket saat Imlek? | *Memberi tambahan gaji dan libur | Memberi tiket lotre | Memberi mesin kopi | Tidak memberi apa-apa
+
+@ b6-20 | 假的“山里的咖啡” | "Kopi dari Gunung" Palsu
+三月初的一个晚上，安妮坐在沙发上，打开手机看这个月的账单。 | Suatu malam di awal Maret, Ani duduk di sofa dan membuka ponselnya untuk melihat tagihan bulan ini.
+房租、水电、山山的幼儿园、给印尼爸爸妈妈的钱……一笔一笔加起来，支出比上个月多了不少。 | Sewa rumah, air dan listrik, TK Shanshan, uang untuk ayah-ibu di Indonesia... dijumlahkan satu per satu, pengeluaran jauh lebih banyak daripada bulan lalu.
+她的薪水不算低，可是每个月月底，卡里的余额总是不多。 | Gajinya tidak bisa dibilang rendah, tetapi setiap akhir bulan saldo di kartunya selalu tidak banyak.
+她的同事建议她学一学理财：“钱放在银行里，利息太少了。” | Rekan kerjanya menyarankan dia belajar mengelola keuangan, "Uang disimpan di bank, bunganya terlalu kecil."
+安妮说：“我知道。可是我更怕亏钱。我们家已经有一个炒股的爷爷了。” | Ani berkata, "Aku tahu. Tapi aku lebih takut rugi. Keluarga kami sudah punya satu kakek yang main saham."
+不过，安妮还{hái}是认真地{de}想了想自己的问题：钱不是太少，而是花得太随便了。 | Meski begitu, Ani tetap memikirkan masalahnya dengan serius: uangnya bukan terlalu sedikit, melainkan dibelanjakan terlalu sembarangan.
+她给自己定了两条规定。 | Dia membuat dua aturan untuk dirinya sendiri.
+第一，每个月发薪水的那一天，先把三分之一的钱存起来，剩下的再花。 | Pertama, setiap hari gajian, sepertiga uangnya ditabung dulu, baru sisanya dipakai.
+第二，买任何超过五百块的东西，都要先等三天，三天以后还{hái}想要，再买。 | Kedua, membeli barang apa pun di atas lima ratus yuan harus menunggu tiga hari dulu; kalau tiga hari kemudian masih ingin, baru dibeli.
+第一个月，她就发现自己少买了两双鞋和一个根本用不上的锅。 | Bulan pertama saja dia mendapati dirinya batal membeli dua pasang sepatu dan sebuah panci yang sama sekali tidak terpakai.
+! 安妮 | Ānnī | Ani (nama orang)
+! 山里的咖啡 | Shānli de Kāfēi | "Kopi dari Gunung" (nama perusahaan)
+! 沙发 | shāfā | sofa
+! 房租 | fángzū | sewa rumah
+! 水电 | shuǐdiàn | air dan listrik
+! 山山 | Shānshan | Shanshan (nama anak)
+! 幼儿园 | yòu'éryuán | taman kanak-kanak
+! 印尼 | Yìnní | Indonesia
+! 笔 | bǐ | kata satuan untuk jumlah uang
+! 卡 | kǎ | kartu
+! 亏 | kuī | rugi
+! 随便 | suíbiàn | sembarangan
+! 规定 | guīdìng | aturan
+! 任何 | rènhé | apa pun
+! 双 | shuāng | pasang
+! 锅 | guō | panci
+! 炒股 | chǎogǔ | main saham
+
+正说着，大文从书房里走出来，脸色很难看。 | Sedang berbicara begitu, Da Wen keluar dari ruang kerja dengan wajah muram.
+“你看这个。”他把电脑放在安妮面前。 | "Lihat ini." Dia meletakkan laptop di depan Ani.
+网上有一家店，在卖一种叫“山中的咖啡”的产品。 | Di internet ada sebuah toko yang menjual produk bernama "Kopi di Tengah Gunung".
+包装的颜色、款式，甚至上面的那棵咖啡树，都跟他们的几乎一样。 | Warna dan model kemasannya, bahkan pohon kopi di atasnya, hampir sama dengan milik mereka.
+价格却只有他们的一半，还{hái}写着“性价比最高”“现货，今天下单明天到”。 | Tetapi harganya hanya separuh, bahkan bertuliskan "rasio harga-kualitas terbaik" dan "barang tersedia, pesan hari ini besok sampai".
+这家店的东西卖得很好，已经成了网上的热门产品。 | Barang toko itu laku keras dan sudah jadi produk populer di internet.
+最近几天，公司收到了好几个顾客的电话，说买的咖啡味道不对。 | Beberapa hari terakhir, perusahaan menerima beberapa telepon dari pelanggan yang mengatakan rasa kopi yang mereka beli tidak benar.
+一问才知道，他们买的根本不是“山里的咖啡”。 | Setelah ditanya baru ketahuan, yang mereka beli sama sekali bukan "Kopi dari Gunung".
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 书房 | shūfáng | ruang kerja
+! 脸色 | liǎnsè | raut wajah
+! 包装 | bāozhuāng | kemasan
+! 甚至 | shènzhì | bahkan
+! 棵 | kē | kata satuan untuk pohon
+! 顾客 | gùkè | pelanggan
+! 根本 | gēnběn | sama sekali
+
+第二天，大文去找了一位律师朋友。 | Keesokan harinya Da Wen menemui seorang teman pengacara.
+律师问：“你们的名字注册商标了吗？” | Pengacara bertanya, "Nama kalian sudah didaftarkan sebagai merek dagang?"
+还{hái}好，公司刚成立的时候，阿强就提醒大文去注册了。 | Untunglah, ketika perusahaan baru berdiri, A Qiang sudah mengingatkan Da Wen untuk mendaftarkannya.
+律师说：“很多小公司刚开始的时候不重视商标，等到出了问题，已经来不及了。你们很幸运。” | Pengacara berkata, "Banyak perusahaan kecil di awal tidak memperhatikan merek dagang; begitu ada masalah, sudah terlambat. Kalian beruntung."
+律师看了看那家店的东西，说：“这个很明显是在模仿你们，你们可以要求他们赔偿。” | Pengacara itu melihat barang toko tersebut dan berkata, "Ini jelas meniru kalian; kalian bisa menuntut ganti rugi."
+两个月以后，事情解决了。 | Dua bulan kemudian, masalahnya selesai.
+那家店把所有的产品都下了架，赔偿了公司十万块，还{hái}在网上公开道歉。 | Toko itu menurunkan semua produknya, membayar ganti rugi seratus ribu yuan kepada perusahaan, dan meminta maaf secara terbuka di internet.
+大文把这笔钱的一半，补偿给了那些买错的顾客。 | Separuh uang itu diberikan Da Wen sebagai kompensasi kepada para pelanggan yang salah beli.
+每个人都收到了一张优惠券，可以免费换一包真的“山里的咖啡”。 | Setiap orang mendapat sebuah kupon diskon yang bisa ditukar gratis dengan sebungkus "Kopi dari Gunung" yang asli.
+! 重视 | zhòngshì | memperhatikan
+! 幸运 | xìngyùn | beruntung
+! 律师 | lǜshī | pengacara
+! 注册 | zhùcè | mendaftarkan
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 成立 | chénglì | berdiri, didirikan
+! 提醒 | tíxǐng | mengingatkan
+! 明显 | míngxiǎn | jelas
+! 模仿 | mófǎng | meniru
+! 下架 | xiàjià | menurunkan dari rak
+! 公开 | gōngkāi | secara terbuka
+! 优惠券 | yōuhuìquàn | kupon diskon
+! 包 | bāo | bungkus
+
+四月，雅加达的哈山来北京参加一个国际贸易展览会。 | Pada bulan April, Hasan dari Jakarta datang ke Beijing untuk menghadiri sebuah pameran perdagangan internasional.
+他一下飞机，就先去机场的免税店买了两瓶酒，说是给大文的礼物。 | Begitu turun dari pesawat, dia langsung ke toko bebas pajak di bandara membeli dua botol minuman keras, katanya hadiah untuk Da Wen.
+安妮带他去逛商店，告诉他外国游客买东西，离开中国的时候可以退税。 | Ani mengajaknya berbelanja dan memberitahunya bahwa turis asing yang berbelanja bisa mendapat pengembalian pajak saat meninggalkan Tiongkok.
+哈山很高兴：“这么实惠？那我要多买几件衣服。” | Hasan senang sekali, "Seuntung itu? Kalau begitu aku mau beli beberapa baju lagi."
+在公司里，哈山喝了新款的高端咖啡，马上决定下单。 | Di kantor, Hasan mencicipi kopi kelas atas model baru dan langsung memutuskan memesan.
+他问：“有现货吗？我想下个月就在雅加达卖。” | Dia bertanya, "Ada barang tersedia? Aku mau menjualnya di Jakarta bulan depan."
+大文说：“现在只有一百公斤，剩下的要等新的豆子。” | Da Wen berkata, "Sekarang hanya ada seratus kilogram, sisanya harus menunggu biji baru."
+“一百公斤我全要了！” | "Seratus kilogram itu kuambil semua!"
+
+哈山在北京这几天，最让他吃惊的不是房价，而是几乎没有人用现金。 | Selama beberapa hari di Beijing, yang paling mengejutkan Hasan bukan harga rumah, melainkan hampir tidak ada orang yang memakai uang tunai.
+有一天早上，他去买早饭，拿出一张一百块的人民币。 | Suatu pagi dia membeli sarapan dan mengeluarkan selembar uang seratus yuan.
+卖早饭的阿姨看了半天，说没有零钱，只好让他用手机付。 | Ibu penjual sarapan memandanginya lama, bilang tidak punya uang kembalian, sehingga terpaksa memintanya membayar dengan ponsel.
+安妮告诉他，在中国的大城市里，现金流通得越来越少，大家买东西几乎都用手机。 | Ani memberitahunya bahwa di kota-kota besar Tiongkok, uang tunai makin jarang beredar; orang membeli barang hampir semuanya dengan ponsel.
+哈山说：“在雅加达，很多年轻人也开始用手机付钱了，可是我妈妈还{hái}是只相信现金。” | Hasan berkata, "Di Jakarta, banyak anak muda juga mulai membayar dengan ponsel, tetapi ibuku tetap hanya percaya uang tunai."
+安妮说：“山山的奶奶也一样。每次过年，她给山山的压岁钱，一定是新的纸币。” | Ani berkata, "Nenek Shanshan juga begitu. Setiap tahun baru, angpau yang dia berikan untuk Shanshan pasti uang kertas baru."
+! 雅加达 | Yǎjiādá | Jakarta
+! 哈山 | Hāshān | Hasan (nama orang)
+! 北京 | Běijīng | Beijing
+! 国际 | guójì | internasional
+! 展览会 | zhǎnlǎnhuì | pameran
+! 瓶 | píng | botol
+! 酒 | jiǔ | minuman keras
+! 逛 | guàng | berjalan-jalan (berbelanja)
+! 游客 | yóukè | turis
+! 件 | jiàn | kata satuan untuk baju
+! 高端 | gāoduān | kelas atas
+! 公斤 | gōngjīn | kilogram
+! 豆子 | dòuzi | biji
+
+晚上吃饭的时候，哈山说了一件事。 | Saat makan malam, Hasan menceritakan sesuatu.
+雅加达有一家投资公司，听说了“山里的咖啡”，想来北京谈一谈。 | Sebuah perusahaan investasi di Jakarta mendengar tentang "Kopi dari Gunung" dan ingin datang ke Beijing untuk berbicara.
+他们手里有很多资本，最近刚收购了一家亏损的咖啡店，想在印尼开一百家分店。 | Mereka memiliki banyak modal, baru-baru ini mengakuisisi sebuah kedai kopi yang merugi, dan ingin membuka seratus cabang di Indonesia.
+“他们说，三年以后公司就可以上市。到时候，你们的资产可以翻好几倍。” | "Mereka bilang, tiga tahun lagi perusahaan bisa go public. Saat itu aset kalian bisa berlipat beberapa kali."
+大文听完，笑了：“哈山，你知道一百家店一年要消耗多少咖啡豆吗？” | Da Wen mendengarkan lalu tersenyum, "Hasan, kamu tahu berapa banyak biji kopi yang dihabiskan seratus kedai dalam setahun?"
+“多少？” | "Berapa?"
+“比舅舅的村子十年种的还{hái}多。” | "Lebih banyak daripada yang ditanam desa Paman dalam sepuluh tahun."
+哈山明白了。他说：“好，我替你拒绝他们。” | Hasan mengerti. Dia berkata, "Baik, aku yang menolak mereka untukmu."
+! 房价 | fángjià | harga rumah
+! 现金 | xiànjīn | uang tunai
+! 零钱 | língqián | uang kecil, kembalian
+! 阿姨 | āyí | bibi, ibu (sapaan)
+! 过年 | guònián | merayakan tahun baru
+! 压岁钱 | yāsuìqián | angpau tahun baru
+! 纸币 | zhǐbì | uang kertas
+! 人民币 | rénmínbì | renminbi
+! 分店 | fēndiàn | cabang toko
+! 翻 | fān | berlipat
+! 倍 | bèi | kali lipat
+! 咖啡豆 | kāfēidòu | biji kopi
+! 舅舅 | jiùjiu | paman
+! 替 | tì | menggantikan, untuk
+! 拒绝 | jùjué | menolak
+
+哈山走之前，大文带他去看了公司的另一个计划。 | Sebelum Hasan pulang, Da Wen mengajaknya melihat rencana lain perusahaan.
+杨老师来信说，村子里的小学想建一个小图书馆，可是村里很多人家还{hái}比较贫困，没有钱捐款。 | Guru Yang menulis surat bahwa SD di desa ingin membangun perpustakaan kecil, tetapi banyak keluarga di desa masih cukup miskin dan tidak punya uang untuk menyumbang.
+大文决定，从今年起，公司每卖出一包咖啡，就拿出一块钱，放进一个专门的款里，用来帮助村子里的孩子。 | Da Wen memutuskan, mulai tahun ini, setiap sebungkus kopi terjual, perusahaan menyisihkan satu yuan ke dana khusus untuk membantu anak-anak desa.
+这笔钱不收取任何费用，每一分钱怎么用，都会在网上公开。 | Dana ini tidak memungut biaya apa pun, dan penggunaan setiap sen akan diumumkan di internet.
+高会计负责管这笔钱，每个月提取一次，直接汇给学校。 | Akuntan Gao bertanggung jawab mengelola dana ini, menariknya sebulan sekali, dan langsung mengirimnya ke sekolah.
+第一个月，就有一万多块。很多顾客知道以后，还{hái}自己另外捐了钱。 | Bulan pertama saja terkumpul lebih dari sepuluh ribu yuan. Banyak pelanggan, setelah tahu, juga menyumbang sendiri.
+哈山听了，从钱包里拿出所有的人民币，放在桌子上：“这是我的。别告诉我太太，她会说我在北京乱花钱。” | Mendengar itu, Hasan mengeluarkan semua renminbi dari dompetnya dan menaruhnya di meja, "Ini dariku. Jangan bilang istriku, dia akan bilang aku menghamburkan uang di Beijing."
+大家都笑了。那天晚上，大文在本子上写了一句：钱最好的收益，是让别人的生活好一点儿。 | Semua tertawa. Malam itu Da Wen menulis sebaris kalimat di bukunya: keuntungan terbaik dari uang adalah membuat hidup orang lain sedikit lebih baik.
+! 杨 | Yáng | Yang (nama marga)
+! 图书馆 | túshūguǎn | perpustakaan
+! 专门 | zhuānmén | khusus
+! 费用 | fèiyòng | biaya
+! 高 | Gāo | Gao (nama marga)
+! 会计 | kuàijì | akuntan
+! 汇 | huì | mengirim (uang)
+! 捐 | juān | menyumbang
+! 钱包 | qiánbāo | dompet
+! 太太 | tàitai | istri
+! 乱 | luàn | sembarangan
+? Apa yang dilakukan toko "Kopi di Tengah Gunung"? | *Meniru kemasan dan nama "Kopi dari Gunung" | Membeli kopi dari Da Wen | Membuka cabang di Jakarta | Menyumbang ke sekolah desa
+? Mengapa Da Wen menolak perusahaan investasi dari Jakarta? | *Kebun kopi desa tidak cukup untuk seratus kedai | Hasan tidak menyukainya | Mereka meminta harga terlalu murah | Ani tidak setuju
+? Bagaimana dana untuk anak-anak desa dikumpulkan? | *Satu yuan dari setiap bungkus kopi yang terjual | Dari ganti rugi toko palsu | Dari tabungan Shanshan | Dari pinjaman bank
