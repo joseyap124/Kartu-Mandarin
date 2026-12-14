@@ -7187,3 +7187,155 @@
 ? Apa yang diberikan Buyut kepada Ani? | *Kalung mutiara warisan keluarga | Kotak berisi uang | Surat dari ibunya | Gelang emas
 ? Mengapa Shanshan menggantung kalung di puncak menara? | *Takut monster Nian datang mengambilnya | Ingin menjualnya | Kucingnya menyembunyikannya di sana | Disuruh Kakek
 ? Kabar gembira apa yang diumumkan Xiaoyu? | *Keluarga akan bertambah satu orang musim panas depan | Dia naik jabatan | Mereka pindah ke Jakarta | Liu Jun pensiun dari tentara
+
+@ b6-47 | 三宝垄 | Semarang
+三月，安妮去印尼做调查的许可终于批下来了。 | Bulan Maret, izin Ani untuk melakukan survei di Indonesia akhirnya disetujui.
+这个计划去年夏天就该开始了，因为手续的问题，拖了大半年，她差一点儿以为前面的准备都白白浪费了。 | Rencana ini seharusnya sudah dimulai musim panas lalu, tetapi karena masalah prosedur, tertunda lebih dari setengah tahun, dan dia hampir mengira semua persiapannya sia-sia belaka.
+她研究的题目是印尼语里的汉语借词。 | Topik penelitiannya adalah kata serapan dari bahasa Tionghoa dalam bahasa Indonesia.
+印尼语里有不止几百个词是从闽南话来的，比如“豆腐”“面条”“茶壶”，发音跟闽南话几乎一模一样。 | Bahasa Indonesia punya lebih dari beberapa ratus kata yang berasal dari bahasa Hokkien, misalnya tahu, mi, dan teko, yang pelafalannya hampir persis sama dengan bahasa Hokkien.
+这些词本身就是历史：几百年前，凡是从福建坐船来的人，都把自己的语言带到了这里。 | Kata-kata ini sendiri adalah sejarah: ratusan tahun lalu, setiap orang yang datang dengan kapal dari Fujian membawa bahasa mereka ke sini.
+她选的地方是中爪哇的三宝垄，那里的华人历史很长，很多老人还{hái}会说一点儿闽南话。 | Tempat yang dia pilih adalah Semarang di Jawa Tengah; sejarah orang Tionghoa di sana sangat panjang, dan banyak orang tua masih bisa sedikit berbahasa Hokkien.
+! 安妮 | Ānnī | Ani (nama orang)
+! 印尼 | Yìnní | Indonesia
+! 印尼语 | Yìnníyǔ | bahasa Indonesia
+! 调查 | diàochá | survei
+! 许可 | xǔkě | izin
+! 批 | pī | menyetujui
+! 手续 | shǒuxù | prosedur
+! 拖 | tuō | tertunda
+! 浪费 | làngfèi | sia-sia, terbuang
+! 研究 | yánjiū | penelitian
+! 题目 | tímù | topik
+! 借词 | jiècí | kata serapan
+! 闽南话 | Mǐnnánhuà | bahasa Hokkien
+! 面条 | miàntiáo | mi
+! 茶壶 | cháhú | teko
+! 发音 | fāyīn | pelafalan
+! 历史 | lìshǐ | sejarah
+! 福建 | Fújiàn | Fujian
+! 船 | chuán | kapal
+! 中爪哇 | Zhōng Zhǎowā | Jawa Tengah
+! 三宝垄 | Sānbǎolǒng | Semarang
+! 华人 | Huárén | orang Tionghoa
+
+这一次，山山要上幼儿园，留在北京，外公从雅加达过来陪安妮一起去。 | Kali ini Shanshan harus bersekolah di TK dan tetap di Beijing; Kakek dari ibu datang dari Jakarta untuk menemani Ani.
+外公年纪大了，医生说他不宜走太多路，可是他毫不在乎，说：“我从未去过三宝垄，趁我还{hái}走得动，干脆跟你去看看。” | Kakek sudah tua, dan dokter bilang dia sebaiknya tidak terlalu banyak berjalan, tetapi dia sama sekali tidak peduli dan berkata, "Aku belum pernah ke Semarang. Selagi aku masih kuat berjalan, sekalian saja aku ikut melihat-lihat."
+不料，一下飞机就出了问题：安妮的箱子没有到，里面有她的电脑和所有的录音设备。 | Tak disangka, begitu turun dari pesawat sudah ada masalah: koper Ani tidak sampai, padahal di dalamnya ada laptop dan semua peralatan rekamannya.
+她顿时急得满头是汗，赶忙去机场的服务台问。 | Seketika dia begitu cemas sampai berkeringat, dan buru-buru bertanya ke meja layanan bandara.
+工作人员查了半天，说箱子被送到了别的城市，最快也要后天才能送回来。 | Petugas memeriksa lama sekali, lalu mengatakan kopernya terkirim ke kota lain dan paling cepat baru bisa diantar kembali lusa.
+外公倒是一点儿也不着急，他说：“不至于这么倒霉吧，箱子又不会自己跑掉，难道还{hái}会丢了不成？” | Kakek justru sama sekali tidak cemas; katanya, "Masa sih sesial itu. Koper kan tidak bisa kabur sendiri; masa iya bakal hilang?"
+多亏哈山在三宝垄有一个朋友，借给了安妮一台电脑和一个录音笔，她的工作才得以按时开始。 | Untunglah Hasan punya seorang teman di Semarang yang meminjamkan sebuah laptop dan alat perekam kepada Ani, sehingga pekerjaannya bisa dimulai tepat waktu.
+! 山山 | Shānshan | Shanshan (nama orang)
+! 幼儿园 | yòu'éryuán | taman kanak-kanak
+! 北京 | Běijīng | Beijing
+! 外公 | wàigōng | kakek (dari pihak ibu)
+! 雅加达 | Yǎjiādá | Jakarta
+! 陪 | péi | menemani
+! 在乎 | zàihu | peduli
+! 箱子 | xiāngzi | koper
+! 录音 | lùyīn | rekaman
+! 设备 | shèbèi | peralatan
+! 汗 | hàn | keringat
+! 机场 | jīchǎng | bandara
+! 服务台 | fúwùtái | meja layanan
+! 工作人员 | gōngzuò rényuán | petugas
+! 倒霉 | dǎoméi | sial
+! 丢 | diū | hilang
+! 哈山 | Hāshān | Hasan (nama orang)
+! 借 | jiè | meminjamkan
+! 录音笔 | lùyīnbǐ | alat perekam suara
+! 按时 | ànshí | tepat waktu
+
+三宝垄的老城区好不热闹，街上处处都能看到红色的灯笼和写着中文的招牌，卖小吃的地方遍地都是。 | Kawasan kota tua Semarang sungguh ramai; di jalan-jalan di mana-mana terlihat lampion merah dan papan nama bertuliskan huruf Mandarin, dan penjual jajanan ada di mana-mana.
+安妮第一个要见的人，是一位八十八岁的老太太，她从来不曾离开过三宝垄。 | Orang pertama yang ingin ditemui Ani adalah seorang nenek berusia delapan puluh delapan tahun yang belum pernah sekali pun meninggalkan Semarang.
+老太太的祖先是两百年前从福建来的，到了她这一代，已经不会写汉字了，可是有很多闽南话的词，她还{hái}说得很清楚。 | Leluhurnya datang dari Fujian dua ratus tahun lalu; sampai generasinya, dia sudah tidak bisa menulis huruf Han, tetapi banyak kata Hokkien masih dia ucapkan dengan sangat jelas.
+安妮的问题，她大都能回答，凡是她记得的词，她都一个一个地念给安妮听。 | Sebagian besar pertanyaan Ani bisa dia jawab, dan setiap kata yang dia ingat dia ucapkan satu per satu untuk Ani.
+安妮把这些当场录了下来，一个下午就记了不止一百个词。 | Ani langsung merekam semuanya di tempat; dalam satu sore saja dia mencatat lebih dari seratus kata.
+! 城区 | chéngqū | kawasan kota
+! 灯笼 | dēnglong | lampion
+! 招牌 | zhāopai | papan nama
+! 小吃 | xiǎochī | jajanan
+! 老太太 | lǎotàitai | nenek, wanita tua
+! 祖先 | zǔxiān | leluhur
+! 代 | dài | generasi
+! 汉字 | Hànzì | huruf Han
+! 念 | niàn | mengucapkan, membaca
+
+说到一半，老太太忽然问安妮：“你是从中国来的，你能用普通话说一说‘妈妈’吗？” | Di tengah percakapan, nenek itu tiba-tiba bertanya kepada Ani, "Kamu datang dari Tiongkok; bisakah kamu mengucapkan 'mama' dalam bahasa Mandarin?"
+安妮说了，老太太听了以后，不禁哭了起来。 | Ani mengucapkannya, dan setelah mendengarnya, nenek itu tak kuasa menahan tangis.
+她说，她的妈妈去世已经六十年了，这是她第一次听到一个外人用祖先的语言叫“妈妈”。 | Katanya, ibunya sudah meninggal enam puluh tahun lalu, dan inilah pertama kalinya dia mendengar orang luar memanggil "mama" dalam bahasa leluhurnya.
+房间里顿时安静了下来，外公也在旁边感动不已。 | Ruangan seketika menjadi hening, dan Kakek di sebelahnya juga terharu tak henti-henti.
+离开的时候，老太太拉着安妮的手，说下次一定要带女儿来，让她当面看一看这个“北京的小孙女”。 | Ketika berpamitan, nenek itu menggenggam tangan Ani dan berkata lain kali dia harus membawa putrinya, supaya dia bisa melihat langsung "cucu kecil dari Beijing" itu.
+! 普通话 | pǔtōnghuà | bahasa Mandarin standar
+! 去世 | qùshì | meninggal
+! 外人 | wàirén | orang luar
+! 语言 | yǔyán | bahasa
+! 孙女 | sūnnǚ | cucu perempuan
+
+接下来的两个星期，安妮几乎每天都在外面跑。 | Dua minggu berikutnya, hampir setiap hari Ani bepergian ke luar.
+她发现，会说闽南话的人大都已经七八十岁了，年轻人大部分只会说印尼语。 | Dia mendapati orang yang bisa berbahasa Hokkien kebanyakan sudah berumur tujuh puluh atau delapan puluh tahun, sedangkan sebagian besar anak muda hanya bisa berbahasa Indonesia.
+有一位老先生说，除非家里有老人，不然孩子们根本没有机会听到这些词。 | Seorang bapak tua berkata, kecuali di rumah ada orang tua, kalau tidak anak-anak sama sekali tidak punya kesempatan mendengar kata-kata ini.
+城市发展得飞速，老房子一座一座地被拆掉，会说这些老词的人也越来越少。 | Kota berkembang sangat cepat; rumah-rumah tua dirobohkan satu demi satu, dan orang yang bisa berbahasa lama pun makin sedikit.
+安妮心里很着急，她知道，如果现在不记下来，再过十年，这些声音就毫无办法找回来了。 | Ani sangat cemas; dia tahu kalau tidak dicatat sekarang, sepuluh tahun lagi suara-suara ini sama sekali tidak bisa ditemukan kembali.
+她还{hái}去了当地的一个档案馆，可是该档案馆规定，里面不得拍照，也不许用录音笔，她只好用手一个字一个字地抄。 | Dia juga pergi ke sebuah balai arsip setempat, tetapi balai arsip tersebut menetapkan bahwa di dalam ruangan dilarang memotret dan tidak diizinkan memakai alat perekam, jadi dia terpaksa menyalin dengan tangan huruf demi huruf.
+好容易抄完了一本，她的手已经累得拿不住笔了。 | Setelah dengan susah payah menyelesaikan satu buku, tangannya sudah terlalu lelah untuk memegang pena.
+! 老先生 | lǎoxiānsheng | bapak tua
+! 根本 | gēnběn | sama sekali
+! 发展 | fāzhǎn | berkembang
+! 拆 | chāi | merobohkan
+! 当地 | dāngdì | setempat
+! 档案馆 | dàng'ànguǎn | balai arsip
+! 规定 | guīdìng | menetapkan
+! 抄 | chāo | menyalin
+
+一个星期天，外公说想去看看三宝洞。 | Pada suatu hari Minggu, Kakek bilang ingin melihat Sam Poo Kong.
+据说六百多年前，郑和的船队到过爪哇，三宝垄这个名字，也跟郑和有关系，因为人们叫他“三宝”。 | Konon lebih dari enam ratus tahun lalu armada Zheng He pernah singgah di Jawa, dan nama Semarang dalam bahasa Mandarin pun berkaitan dengan Zheng He, karena orang menyebutnya "Sam Poo".
+三宝洞前面的广场上人很多，有华人，也有穿着传统衣服的爪哇人，有的来拜神，有的只是来拍照。 | Di lapangan depan Sam Poo Kong banyak orang, ada orang Tionghoa, ada juga orang Jawa berpakaian tradisional; sebagian datang bersembahyang, sebagian hanya datang berfoto.
+一位导游告诉他们，这里的建筑既有中国的样子，也有爪哇的样子，几百年来，两种文化在这里慢慢地长在了一起。 | Seorang pemandu memberi tahu mereka bahwa bangunan di sini bergaya Tiongkok sekaligus Jawa; selama ratusan tahun, kedua budaya pelan-pelan tumbuh menyatu di tempat ini.
+外公站在大树下面看了很久，说：“你做的研究，跟这座庙其实是一样的，都是在讲两个民族怎么变成了邻居。” | Kakek berdiri lama di bawah pohon besar dan berkata, "Penelitianmu sebenarnya sama seperti kuil ini; sama-sama bercerita tentang bagaimana dua bangsa menjadi tetangga."
+安妮觉得，这是她听过的对自己研究最好的总结。 | Ani merasa itulah rangkuman terbaik tentang penelitiannya yang pernah dia dengar.
+! 三宝洞 | Sānbǎodòng | Sam Poo Kong (kuil di Semarang)
+! 据说 | jùshuō | konon
+! 郑和 | Zhèng Hé | Zheng He
+! 船队 | chuánduì | armada
+! 爪哇 | Zhǎowā | Jawa
+! 广场 | guǎngchǎng | lapangan
+! 拜 | bài | bersembahyang
+! 导游 | dǎoyóu | pemandu wisata
+! 建筑 | jiànzhù | bangunan
+! 庙 | miào | kuil
+! 民族 | mínzú | bangsa
+! 邻居 | línjū | tetangga
+! 总结 | zǒngjié | rangkuman
+
+从三宝洞回来，外公带安妮去吃三宝垄最出名的小吃——春卷。 | Sepulang dari Sam Poo Kong, Kakek mengajak Ani makan jajanan paling terkenal di Semarang: lumpia.
+卖春卷的是一家开了一百多年的小店，老板是第四代，他说店里的做法是祖先从福建带来的，可是里面放的竹笋和虾，却是爪哇的味道。 | Penjualnya sebuah toko kecil yang sudah berdiri lebih dari seratus tahun, dan pemiliknya generasi keempat; katanya resep toko itu dibawa leluhurnya dari Fujian, tetapi isi rebung dan udangnya justru bercita rasa Jawa.
+安妮问他，印尼人叫春卷的那个词是从哪里来的。 | Ani bertanya kepadanya dari mana asal kata yang dipakai orang Indonesia untuk menyebut lumpia.
+老板想了想，用闽南话说了一个词，安妮一听就笑了：那个发音，跟印尼语里的说法几乎一样。 | Pemilik toko berpikir sejenak, lalu mengucapkan sebuah kata dalam bahasa Hokkien, dan Ani langsung tertawa mendengarnya: pelafalannya hampir sama dengan sebutannya dalam bahasa Indonesia.
+她赶忙拿出录音笔，又多录了一个词。 | Dia buru-buru mengeluarkan alat perekam dan merekam satu kata lagi.
+外公在旁边一边吃一边说：“你看，你连吃饭都在工作。” | Kakek di sebelahnya berkata sambil makan, "Lihat, bahkan saat makan pun kamu bekerja."
+! 春卷 | chūnjuǎn | lumpia
+! 老板 | lǎobǎn | pemilik toko
+! 竹笋 | zhúsǔn | rebung
+! 虾 | xiā | udang
+! 说法 | shuōfǎ | sebutan
+
+外公每天都陪着她，有_时候帮她找人，有_时候在旁边给老人们倒茶。 | Kakek menemaninya setiap hari, kadang membantu mencari orang, kadang menuangkan teh untuk para orang tua di sebelahnya.
+安妮本来担心他太累，可是外公说，他来这里，一半是出于好奇，一半是想看看女儿工作的样子。 | Ani semula khawatir dia terlalu lelah, tetapi Kakek berkata dia datang ke sini separuh karena penasaran, separuh lagi ingin melihat bagaimana putrinya bekerja.
+“你小时候说要当老师，我还{hái}不相信，现在你让我看到了。” | "Waktu kecil kamu bilang ingin jadi guru, aku sampai tidak percaya; sekarang kamu sudah memperlihatkannya padaku."
+那天晚上，安妮的箱子终于送到了，里面的东西一样也没有少。 | Malam itu, koper Ani akhirnya tiba, dan isinya tidak ada yang kurang satu pun.
+她打开电脑，看了看这两个星期的记录：一共五百多个词，四十多个小时的录音。 | Dia menyalakan laptop dan melihat catatan dua minggu ini: total lebih dari lima ratus kata, dan lebih dari empat puluh jam rekaman.
+跟原来的计划比，进度大幅提前了。 | Dibandingkan rencana semula, kemajuannya jauh lebih cepat dari jadwal.
+她给大文打了一个视频电话，山山在那边大声地喊：“妈妈，你什么时候回来？我会说闽南话的‘豆腐’了！” | Dia menelepon video Da Wen, dan Shanshan di seberang berteriak, "Mama, kapan pulang? Aku sudah bisa bilang 'tahu' dalam bahasa Hokkien!"
+! 倒 | dào | menuangkan
+! 好奇 | hàoqí | penasaran
+! 相信 | xiāngxìn | percaya
+! 记录 | jìlù | catatan
+! 提前 | tíqián | lebih awal
+! 大文 | Dàwén | Da Wen (nama orang)
+! 视频 | shìpín | video
+! 喊 | hǎn | berteriak
+
+? Apa topik penelitian Ani di Semarang? | *Kata serapan bahasa Tionghoa dalam bahasa Indonesia | Sejarah perdagangan kopi | Arsitektur rumah tua | Musik tradisional Jawa
+? Bagaimana Ani bisa memulai pekerjaannya walau kopernya tidak sampai? | *Teman Hasan meminjamkan laptop dan alat perekam | Dia membeli peralatan baru | Kakek membawa laptop cadangan | Dia menunda pekerjaannya
+? Mengapa nenek berusia 88 tahun itu menangis? | *Pertama kali mendengar orang luar memanggil "mama" dalam bahasa leluhurnya | Kopernya hilang | Rumahnya akan dirobohkan | Dia teringat cucunya di Beijing
