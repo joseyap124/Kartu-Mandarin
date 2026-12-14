@@ -12,6 +12,7 @@ import { stamp, mergeState, toSyncFile, allLogs, deckKey } from './lib/merge.js'
 import { sentencesOf, tilesFor, orderOk, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
 import { buildExam, grade, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
 import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
+import { storySentences, meaningChoices } from './lib/listen.js';
 import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
 
 const KEY = 'kartu-mandarin.v1';
@@ -138,6 +139,9 @@ const ICONS = {
   chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
   keyboard: '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/>',
   undo: '<path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>',
+  play: '<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>',
+  pause: '<path d="M8 5v14M16 5v14" stroke-width="3"/>',
+  bubble: '<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/>',
   mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
   stop: '<rect x="6" y="6" width="12" height="12" rx="2"/>',
   swap: '<path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/>',
@@ -278,7 +282,7 @@ async function saySentence(zh, words, slow = 0) {
     const plan = sentencePlan(words, await audioIndex());
     if (plan) {
       const urls = plan.flatMap((x) => (x.pause ? [x.pause] : planUrls(x)));
-      try { await playFiles(urls, slow ? 0.7 : 1); return; } catch (e) { /* missing or blocked: use the device voice */ }
+      try { await playFiles(urls, slow && slow < 1 ? 0.7 : 1); return; } catch (e) { /* missing or blocked: use the device voice */ }
     }
   }
   await speak(zh, slow);
@@ -293,7 +297,7 @@ let cleanup = null;
 // state; a new page has none yet, so only back and forward restore a position.
 const scrollAt = new Map(); // history entry number → scrollY
 let entry = null; let nextEntry = Date.now();
-const KEEP_SCROLL = ['', 'mine', 'library', 'deck', 'search', 'read', 'stats', 'latihan', 'word'];
+const KEEP_SCROLL = ['', 'mine', 'library', 'deck', 'search', 'read', 'stats', 'latihan', 'word', 'simak'];
 function route() {
   if (entry !== null) { scrollAt.set(entry, window.scrollY); if (scrollAt.size > 60) scrollAt.delete(scrollAt.keys().next().value); }
   const known = Number.isFinite(history.state?.k);
@@ -303,9 +307,9 @@ function route() {
   if (recNow) recNow.stop();
   const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
   const deck = id && id !== 'all' ? deckById(id) : null;
-  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine'].includes(name)) { location.replace('#'); return; }
+  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik'].includes(name)) { location.replace('#'); return; }
   window.scrollTo(0, 0);
-  const views = { mine: mineView, library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView };
+  const views = { mine: mineView, library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView };
   (views[name] || homeView)(deck, id);
   const y = known && KEEP_SCROLL.includes(name || '') ? scrollAt.get(entry) : 0;
   if (y) requestAnimationFrame(() => window.scrollTo(0, y));
@@ -1762,7 +1766,7 @@ function renderRead(p, all) {
     <div class="page read">
       <div class="tools"><button type="button" class="chip" id="rpy" aria-pressed="${S.set.readPy !== false}">Pinyin</button>
         <button type="button" class="chip" id="rtrb" aria-pressed="${tr}">Terjemahan</button>
-        <button type="button" class="chip" id="rplay">${icon('sound')} Dengarkan semua</button></div>
+        <a class="chip" id="rplay" href="#dengarp/${esc(p.id)}">${icon('ear')} Dengarkan per kalimat</a></div>
       <article class="rtext hz" lang="zh-CN">${text}</article>
       ${v.length ? `<div class="sec"><h2>Kosakata</h2><ul class="terms">${v.map(([h, [pin, m, g]]) => `<li><a class="wrow" href="${wordHref(h)}"><span class="h">${hz({ h, p: pin })}</span><span class="p">${py(pin)}</span><div class="m">${esc(m)}${g ? ' <span class="tag">glosarium</span>' : ''}</div></a><div class="row">${sayBtn(h, undefined, pin)}</div></li>`).join('')}</ul>
         <button type="button" class="btn wide" id="rdeck" style="margin-top:12px">${icon('cards')} Buat set kartu dari kosakata ini</button></div>` : ''}
@@ -1775,7 +1779,6 @@ function renderRead(p, all) {
     </div>`;
     $('#rpy').addEventListener('click', () => { S.set.readPy = S.set.readPy === false; save(); draw(); });
     $('#rtrb').addEventListener('click', () => { S.set.readTr = !tr; save(); draw(); });
-    $('#rplay').addEventListener('click', () => { const ss = p.ps.flat(); saySentence(ss.map((s) => s[0]).join(''), ss.every((s) => Array.isArray(s[1])) ? ss.flatMap((s) => [...s[1], ['。', '.']]) : null, S.set.sentVoice === 'rec' ? 0 : (S.set.rate || 0.8) * 0.95); });
     $('#rdone')?.addEventListener('click', () => { readLog()[p.id] = { at: Date.now(), score: 0, n: 0 }; studied(); save(); draw(); toast('Bacaan ditandai selesai.'); });
     $('#rdel')?.addEventListener('click', async () => {
       if (!(await ask('Hapus bacaan ini dari perangkat?'))) return;
@@ -1848,7 +1851,9 @@ function practiceView(_, raw) {
     <a class="mockcta" href="#simulasi/${lv}">${icon('test')}<span><b>Simulasi ujian HSK ${lv} (HSK 3.0)</b><small>${MOCK_FORMAT[lv].L + MOCK_FORMAT[lv].R + MOCK_FORMAT[lv].W} soal: ${MOCK_FORMAT[lv].W ? 'mendengar, membaca, dan menulis' : 'mendengar dan membaca'} · ${MOCK_FORMAT[lv].min} menit · dinilai setelah dikumpulkan${S.mockRun?.mock.lv === lv ? ' · <b>sedang berlangsung</b>' : ''}</small></span>${icon('right')}</a>
     <div class="modes">
       ${mode(`#susun/${lv}`, 'swap', 'Susun kalimat', `Mengurutkan kata menjadi kalimat HSK ${lv}`)}
-      ${mode(`#dikte/${lv}`, 'ear', 'Dikte', 'Mendengarkan kalimat, lalu menulisnya')}
+      ${mode(`#simak/${lv}`, 'ear', 'Simak cerita', 'Mendengarkan cerita per kalimat, lalu menjawab soal')}
+      ${mode(`#artik/${lv}`, 'bubble', 'Arti kalimat', 'Mendengarkan kalimat, lalu memilih artinya')}
+      ${mode(`#dikte/${lv}`, 'keyboard', 'Dikte', 'Mendengarkan kalimat, lalu menulisnya')}
       ${mode(`#ujian/${lv}`, 'learn', `Kuis kosakata HSK ${lv}`, ex ? `Nilai terbaik ${ex.best}` : '20 soal dalam 10 menit')}
     </div>
     <p class="muted intro" style="margin-top:14px">Kalimat diambil dari bacaan bertingkat HSK ${lv}. Simulasi memakai jumlah soal per bagian seperti HSK 3.0, dengan soal yang dibuat dari kosakata dan bacaan aplikasi ini.</p>
@@ -1971,6 +1976,206 @@ function dikteView(_, raw) {
         }
       });
       $('#idk').addEventListener('click', () => finish(false, ''));
+    };
+    start();
+  });
+}
+
+/* ---------- listening: a story sentence by sentence, and the meaning of a heard sentence ---------- */
+
+const listenLog = () => S.listens || (S.listens = {});
+function stopSpeech() {
+  stopFiles();
+  window.speechSynthesis?.cancel();
+  if (NATIVE) Plugins.TextToSpeech?.stop().catch(() => {});
+}
+
+function simakView(_, raw) {
+  const lv = practLv(raw);
+  if (S.set.practLv !== lv) { S.set.practLv = lv; saveQuiet(); }
+  app.innerHTML = `${top('Simak cerita', { kicker: `HSK ${lv}`, back: `#latihan/${lv}` })}
+  <div class="page"><div class="tools levels tabs" role="navigation" aria-label="Tingkat">${levelChips(lv, 'simak')}</div><div id="slist"><p class="muted">Memuat cerita…</p></div></div>`;
+  loadReadings().then((all) => {
+    if (!$('#slist') || location.hash.replace(/^#\/?/, '').split('/')[0] !== 'simak') return;
+    const babs = all.filter((p) => p.lv === lv && p.bab).sort((a, b) => a.id.localeCompare(b.id));
+    const extra = all.filter((p) => p.lv === lv && !p.bab);
+    const logs = listenLog();
+    const item = (p, num) => {
+      const log = logs[p.id];
+      return `<a class="rcard${num ? ' num' : ''}${log ? ' done' : ''}" href="#dengarp/${esc(p.id)}">${num ? `<span class="rno" aria-hidden="true">${log ? icon('check') : num}</span>` : ''}<span class="rbody"><span class="rt hz">${esc(p.t)}</span><span class="ri">${esc(p.ti)}</span>
+        <span class="meta">${storySentences(p).length} kalimat${p.q.length ? ` · ${p.q.length} soal` : ''}${log ? ` <span class="tag ok">${log.n ? `${log.score}/${log.n} benar` : 'Sudah didengar'}</span>` : ''}</span></span></a>`;
+    };
+    $('#slist').innerHTML = `<p class="muted intro">Dengarkan cerita kalimat demi kalimat tanpa melihat teks, lalu jawab soal pemahaman. Hanzi, pinyin, dan terjemahan bisa dibuka kapan saja.</p>
+      ${babs.length ? `<h2 class="sec">Cerita per bab <small class="muted">${babs.length}</small></h2><div class="rlist">${babs.map((p) => item(p, Number(p.id.split('-')[1]))).join('')}</div>` : ''}
+      ${extra.length ? `<h2 class="sec"${babs.length ? ' style="margin-top:24px"' : ''}>Bacaan tambahan</h2><div class="rlist">${extra.map((p) => item(p)).join('')}</div>` : ''}
+      ${babs.length + extra.length ? '' : '<p class="muted">Cerita belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'}`;
+  });
+}
+
+function dengarView(_, rawId) {
+  const id = decodeURIComponent(rawId || '');
+  app.innerHTML = `${top('Simak cerita', { back: '#simak' })}<div class="page"><p class="muted">Memuat cerita…</p></div>`;
+  Promise.all([loadReadings(), dictReady]).then(([all]) => {
+    if (location.hash !== `#dengarp/${rawId}`) return;
+    const own = myReads().find((o) => o.id === id);
+    const p = own ? ownPassage(own) : all.find((x) => x.id === id);
+    if (!p) { location.replace('#simak'); return; }
+    renderListen(p, all);
+  });
+}
+
+const LISTEN_SHOW = [['none', 'Tutup'], ['hz', 'Hanzi'], ['py', '+ Pinyin'], ['tr', '+ Arti']];
+const LISTEN_RATE = [['0.6', 'Lambat'], ['0.8', 'Sedang'], ['1', 'Normal']];
+
+function renderListen(p, all) {
+  const ss = storySentences(p);
+  const order = p.own ? [] : [...all.filter((x) => x.lv === p.lv && x.bab).sort((a, b) => a.id.localeCompare(b.id)), ...all.filter((x) => x.lv === p.lv && !x.bab)];
+  const next = order[order.findIndex((x) => x.id === p.id) + 1];
+  const qs = p.q.map((q) => ({ ...q, order: shuffle(q.o.map((_, k) => k)) }));
+  const answers = [];
+  // at: the sentence highlighted (playing, or the last one played); done: it was heard to the end.
+  let at = 0; let done = false; let started = false; let playing = false; let run = 0;
+  const show = () => S.set.listenShow || 'none';
+  const rate = () => Number(S.set.listenRate) || 0.8;
+  const seg = (name, cur, opts, label) => `<div class="lopt"><span class="lab" id="${name}-l">${label}</span><div class="seg" role="radiogroup" aria-labelledby="${name}-l">${opts.map(([v, t]) => `<label><input type="radio" name="${name}" value="${v}" ${String(cur) === v ? 'checked' : ''}><span>${t}</span></label>`).join('')}</div></div>`;
+  const line = (s, i) => {
+    const m = show();
+    const body = m === 'none' ? `<span class="lhide">Kalimat ${i + 1}</span>`
+      : m === 'hz' ? `<span class="sent hz" lang="zh-CN">${esc(s.zh)}</span>`
+        : `${sentHtml(s.words)}${m === 'tr' && s.tr ? `<span class="m">${esc(s.tr)}</span>` : ''}`;
+    return `<li class="${i && s.para !== ss[i - 1].para ? 'pnew' : ''}"><button type="button" class="lrow${i === at && started ? ' now' : ''}" data-i="${i}" aria-label="Putar kalimat ${i + 1}">${body}</button></li>`;
+  };
+  const paint = () => {
+    $('#ltrans').innerHTML = ss.map(line).join('');
+    $('#ltrans').classList.toggle('hidden-text', show() === 'none');
+    mark();
+  };
+  const mark = () => {
+    $$('#ltrans .lrow').forEach((b) => b.classList.toggle('now', started && Number(b.dataset.i) === at));
+    $('#lpos').textContent = started ? `Kalimat ${at + 1} dari ${ss.length}` : `${ss.length} kalimat`;
+    $('#lbar').style.width = `${started ? ((at + (done ? 1 : 0)) / ss.length) * 100 : 0}%`;
+    $('#lplay').innerHTML = playing ? `${icon('pause')}<span>Jeda</span>` : `${icon('play')}<span>${!started ? 'Mulai' : done && at === ss.length - 1 ? 'Ulang dari awal' : 'Putar'}</span>`;
+    $('#lplay').setAttribute('aria-pressed', String(playing));
+    if (started && show() !== 'none') $(`#ltrans .lrow[data-i="${at}"]`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  };
+  const stop = () => { run++; playing = false; stopSpeech(); mark(); };
+  const play = async (from, once = false) => {
+    const my = ++run;
+    stopSpeech();
+    started = true; playing = true; at = Math.max(0, Math.min(ss.length - 1, from)); done = false;
+    mark();
+    for (;;) {
+      await saySentence(ss[at].zh, ss[at].words, rate());
+      if (my !== run) return;
+      done = true;
+      if (once || S.set.listenStep || at === ss.length - 1) {
+        playing = false;
+        if (at === ss.length - 1 && !once && !listenLog()[p.id]) { listenLog()[p.id] = { at: Date.now(), score: 0, n: 0 }; studied(); save(); }
+        mark();
+        return;
+      }
+      const gap = ss[at + 1].para !== ss[at].para ? 900 : 350;
+      await new Promise((ok) => setTimeout(ok, gap));
+      if (my !== run) return;
+      at++; done = false;
+      mark();
+    }
+  };
+  cleanup = () => { run++; stopSpeech(); document.removeEventListener('keydown', keys); };
+  const keys = (e) => {
+    if (e.target.closest('input, textarea, select') || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === ' ' || e.key === 'k') { e.preventDefault(); $('#lplay').click(); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); $('#lprev').click(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); $('#lnext').click(); }
+    else if (e.key === 'r') $('#lrep').click();
+  };
+  document.addEventListener('keydown', keys);
+  const log = listenLog()[p.id];
+  app.innerHTML = `${top(p.t, { back: p.own ? '#read/saya' : `#simak/${p.lv}`, kicker: p.own ? 'Simak · Bacaan saya' : `Simak · HSK ${p.lv} · ${p.ti}` })}
+  <div class="page listen">
+    <div class="lplayer">
+      <div class="lmeta"><span id="lpos"></span><span class="muted">Spasi: putar/jeda · ←/→: kalimat</span></div>
+      <div class="progress"><i id="lbar"></i></div>
+      <div class="lctl">
+        <button type="button" class="icon plain" id="lprev" aria-label="Kalimat sebelumnya">${icon('left')}</button>
+        <button type="button" class="icon plain" id="lrep" aria-label="Ulangi kalimat ini">${icon('undo')}</button>
+        <button type="button" class="btn primary lplay" id="lplay"></button>
+        <button type="button" class="icon plain" id="lnext" aria-label="Kalimat berikutnya">${icon('right')}</button>
+      </div>
+    </div>
+    ${seg('lshow', show(), LISTEN_SHOW, 'Teks')}
+    ${seg('lrate', String(rate()), LISTEN_RATE, 'Kecepatan')}
+    <div class="set-group"><label class="set-row" for="lstepc"><span class="txt"><b>Berhenti setiap kalimat</b><small>Untuk menirukan (shadowing) atau menulis ulang yang didengar.</small></span><input type="checkbox" class="tg" id="lstepc" ${S.set.listenStep ? 'checked' : ''}></label></div>
+    <ol class="ltrans" id="ltrans"></ol>
+    ${qs.length ? `<div class="sec"><h2>Pertanyaan pemahaman</h2><p class="muted" style="margin-bottom:10px">Coba jawab sebelum membuka teks.</p>${qs.map((q, k) => `<fieldset class="rq" data-k="${k}"><legend>${k + 1}. ${esc(q.q)}</legend>
+      <div class="opts">${q.order.map((o) => `<button type="button" class="opt" data-o="${o}">${esc(q.o[o])}</button>`).join('')}</div></fieldset>`).join('')}
+      <div id="lres" class="rres" aria-live="polite">${log?.n ? `<p class="muted">Hasil terakhir: ${log.score} dari ${log.n} benar.</p>` : ''}</div></div>` : ''}
+    <div class="row" style="margin-top:14px">${p.own ? '' : `<a class="btn" href="#readp/${esc(p.id)}">${icon('read')} Buka di Bacaan</a>`}
+      ${next ? `<a class="btn grow" href="#dengarp/${esc(next.id)}"><span>Berikutnya: <span class="hz">${esc(next.t)}</span></span> ${icon('right')}</a>` : ''}</div>
+  </div>`;
+  paint();
+  $('#lplay').addEventListener('click', () => {
+    if (playing) { stop(); return; }
+    if (!started || (done && at === ss.length - 1)) play(0);
+    else play(done ? at + 1 : at);
+  });
+  $('#lprev').addEventListener('click', () => play(started ? at - 1 : 0));
+  $('#lnext').addEventListener('click', () => play(started ? at + 1 : 0));
+  $('#lrep').addEventListener('click', () => play(at, true));
+  $('#ltrans').addEventListener('click', (e) => { const b = e.target.closest('.lrow'); if (b) play(Number(b.dataset.i)); });
+  $('#lstepc').addEventListener('change', (e) => { S.set.listenStep = e.target.checked; save(); });
+  $$('input[name=lshow]').forEach((r) => r.addEventListener('change', () => { S.set.listenShow = r.value; save(); paint(); }));
+  $$('input[name=lrate]').forEach((r) => r.addEventListener('change', () => { S.set.listenRate = Number(r.value); save(); }));
+  $$('.rq').forEach((f) => f.querySelectorAll('.opt').forEach((b) => b.addEventListener('click', () => {
+    const k = Number(f.dataset.k);
+    if (answers[k] !== undefined) return;
+    answers[k] = Number(b.dataset.o) === qs[k].a;
+    f.querySelectorAll('.opt').forEach((x) => { x.disabled = true; if (Number(x.dataset.o) === qs[k].a) x.classList.add('right'); });
+    if (!answers[k]) b.classList.add('wrong');
+    if (answers.filter((x) => x !== undefined).length === qs.length) {
+      const score = answers.filter(Boolean).length;
+      listenLog()[p.id] = { at: Date.now(), score, n: qs.length };
+      studied(score, qs.length); save();
+      $('#lres').innerHTML = `<div class="score small"><b>${score}/${qs.length}</b><div><h2>${score === qs.length ? 'Semua jawaban benar!' : 'Cerita selesai'}</h2><p class="muted">${score === qs.length ? 'Pendengaran Anda sudah menangkap isi cerita.' : 'Buka teksnya dan dengarkan lagi bagian yang terlewat.'}</p></div></div>`;
+    }
+  })));
+}
+
+function artikView(_, raw) {
+  const lv = practLv(raw);
+  app.innerHTML = `${top('Arti kalimat', { kicker: `HSK ${lv}`, back: `#latihan/${lv}` })}<div class="page study"><div id="stage"><p class="muted">Memuat kalimat…</p></div></div>`;
+  withSentences(lv, raw, 'artik', (list) => {
+    let qs = []; let i = 0; let results = []; let pick = null;
+    const keys = (e) => { if (/^[1-4]$/.test(e.key) && pick) pick(Number(e.key) - 1); };
+    document.addEventListener('keydown', keys);
+    cleanup = () => { stopSpeech(); document.removeEventListener('keydown', keys); };
+    const start = (only) => { qs = shuffle(only || list).slice(0, PRACT_ROUND); i = 0; results = []; ask1(); };
+    const ask1 = () => {
+      if (i >= qs.length) { pick = null; sentDone(results, start, `#latihan/${lv}`); return; }
+      const s = qs[i];
+      const { opts, a } = meaningChoices(s, list);
+      const right = results.filter((r) => r.ok).length;
+      $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
+        <div class="prompt"><span class="label">Dengarkan kalimat, lalu pilih artinya</span>
+          <div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play">${icon('sound')} Putar</button><button type="button" class="btn" id="slow">Pelan</button></div></div>
+        <div class="opts one">${opts.map((o, k) => `<button type="button" class="opt" data-k="${k}"><kbd>${k + 1}</kbd><span>${esc(o)}</span></button>`).join('')}</div>
+        <div id="fb"></div></div>`;
+      $('#play').addEventListener('click', () => saySentence(s.zh, s.words));
+      $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5));
+      saySentence(s.zh, s.words);
+      pick = (k) => {
+        if (k >= opts.length) return;
+        pick = null;
+        const ok = k === a;
+        $$('#stage .opt').forEach((b) => { b.disabled = true; const n = Number(b.dataset.k); if (n === a) b.classList.add('right'); else if (n === k) b.classList.add('wrong'); });
+        results.push({ s, ok });
+        studied(ok ? 1 : 0, 1); save();
+        $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? 'Benar!' : 'Belum tepat.'}</div>${sentAnswer(s)}
+          <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>`;
+        $('#cont').addEventListener('click', () => { i++; ask1(); });
+        $('#cont').focus();
+      };
+      $$('#stage .opt').forEach((b) => b.addEventListener('click', () => pick?.(Number(b.dataset.k))));
     };
     start();
   });
@@ -2564,11 +2769,11 @@ async function syncNow({ interactive = false } = {}) {
     }
     let changed = false;
     if (remote) {
-      const before = JSON.stringify([S.decks, S.reads, S.myReads, S.logsOther]);
+      const before = JSON.stringify([S.decks, S.reads, S.listens, S.myReads, S.logsOther]);
       const merged = mergeState(S, remote, S.dev);
       S = merged;
       SIGS = stamp(S.decks);
-      changed = JSON.stringify([S.decks, S.reads, S.myReads, S.logsOther]) !== before;
+      changed = JSON.stringify([S.decks, S.reads, S.listens, S.myReads, S.logsOther]) !== before;
     }
     const body = JSON.stringify(toSyncFile(S, S.dev));
     if (!id) {
@@ -2719,7 +2924,7 @@ function settingsView() {
   bind('rate', (el) => { s.rate = Number(el.value); });
   bind('theme', (el) => { s.theme = el.value; applyTheme(); });
   $('#test-voice').addEventListener('click', () => say('你好', 'nǐ hǎo'));
-  const backup = () => JSON.stringify({ app: 'kartu-mandarin', version: 1, saved: new Date().toISOString(), decks: S.decks, streak: S.streak, reads: S.reads || {}, myReads: S.myReads || [], exams: S.exams || {} }, null, 1);
+  const backup = () => JSON.stringify({ app: 'kartu-mandarin', version: 1, saved: new Date().toISOString(), decks: S.decks, streak: S.streak, reads: S.reads || {}, listens: S.listens || {}, myReads: S.myReads || [], exams: S.exams || {} }, null, 1);
   $('#backup').addEventListener('click', () => copy(backup(), 'Cadangan berhasil disalin. Simpan di aplikasi catatan atau kirimkan ke surel Anda sendiri.'));
   $('#dl')?.addEventListener('click', () => {
     const a = document.createElement('a');
@@ -2738,6 +2943,7 @@ function settingsView() {
       const data = JSON.parse(text);
       if (data.streak && typeof data.streak.n === 'number') S.streak = data.streak;
       if (data.reads && typeof data.reads === 'object') S.reads = data.reads;
+      if (data.listens && typeof data.listens === 'object') S.listens = data.listens;
       if (Array.isArray(data.myReads)) S.myReads = data.myReads.filter((o) => o && o.id && o.text);
       if (data.exams && typeof data.exams === 'object') S.exams = data.exams;
     } catch (e) { /* streak and readings are optional */ }

@@ -134,3 +134,11 @@ test('mock exam history from two devices is joined by time', () => {
   assert.deepEqual(out[2].map((m) => m.at), [3, 2, 1]);
   assert.deepEqual(out[4], [{ at: 5, total: 90 }]);
 });
+
+test('hasil simak cerita digabung per cerita, yang terbaru menang', () => {
+  const S = { decks: [], listens: { a: { at: 10, score: 1, n: 3 }, b: { at: 50, score: 3, n: 3 } } };
+  const remote = { app: 'kartu-mandarin', decks: [], listens: { a: { at: 20, score: 2, n: 3 }, b: { at: 40, score: 0, n: 3 }, c: { at: 5, score: 0, n: 0 } } };
+  const m = mergeState(S, remote, 'dev1');
+  assert.deepEqual(m.listens, { a: { at: 20, score: 2, n: 3 }, b: { at: 50, score: 3, n: 3 }, c: { at: 5, score: 0, n: 0 } });
+  assert.deepEqual(toSyncFile(m, 'dev1').listens, m.listens);
+});

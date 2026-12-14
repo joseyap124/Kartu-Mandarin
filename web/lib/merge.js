@@ -96,7 +96,7 @@ export function toSyncFile(S, device, now = Date.now()) {
     app: 'kartu-mandarin', v: 1, saved: now,
     decks: S.decks, tomb: S.tomb || {}, removed: S.removed || [],
     streak: S.streak, logs: { ...(S.logsOther || {}), [device]: S.log || {} },
-    reads: S.reads || {}, myReads: S.myReads || [], exams: S.exams || {}, mocks: S.mocks || {},
+    reads: S.reads || {}, listens: S.listens || {}, myReads: S.myReads || [], exams: S.exams || {}, mocks: S.mocks || {},
   };
 }
 
@@ -118,6 +118,8 @@ export function mergeState(S, remote, device) {
   for (const [dev, log] of Object.entries(remote.logs || {})) if (dev !== device) logsOther[dev] = log;
   const reads = { ...(remote.reads || {}) };
   for (const [id, r] of Object.entries(S.reads || {})) if (!reads[id] || (r.at || 0) >= (reads[id].at || 0)) reads[id] = r;
+  const listens = { ...(remote.listens || {}) };
+  for (const [id, r] of Object.entries(S.listens || {})) if (!listens[id] || (r.at || 0) >= (listens[id].at || 0)) listens[id] = r;
   const mine = new Map();
   for (const o of [...(remote.myReads || []), ...(S.myReads || [])]) {
     const have = mine.get(o.id);
@@ -135,7 +137,7 @@ export function mergeState(S, remote, device) {
     const byAt = new Map([...(remote.mocks?.[lv] || []), ...(S.mocks?.[lv] || [])].map((m) => [m.at, m]));
     mocks[lv] = [...byAt.values()].sort((x, y) => y.at - x.at).slice(0, 10);
   }
-  return { ...S, decks, tomb, removed, streak, logsOther, reads, myReads, exams, mocks };
+  return { ...S, decks, tomb, removed, streak, logsOther, reads, listens, myReads, exams, mocks };
 }
 
 /** Answers per day from every device: { day: [total, right] }. */

@@ -886,3 +886,57 @@ test('cerita bab: each HSK 1 chapter has a story, linked from its set, next goes
   assert.deepEqual(errors, []);
   await page.close();
 });
+
+test('simak cerita: plays sentence by sentence, pauses, shows text, saves the quiz; arti kalimat scores', async () => {
+  const { page, errors } = await open();
+  await stubSpeech(page);
+  await page.goto(`${URL}#latihan/1`);
+  await page.locator('a[href="#simak/1"]').click();
+  await page.waitForSelector('#slist a[href="#dengarp/b1-01"]');
+  assert.equal(await page.locator('#slist .rcard.num').count(), 19);
+  await page.locator('#slist a[href="#dengarp/b1-01"]').click();
+  await page.waitForSelector('#lplay');
+  // Text starts hidden: only numbered rows.
+  assert.equal(await page.locator('#ltrans .lhide').count(), 8);
+  assert.equal(await page.locator('#ltrans .sent').count(), 0);
+  // Stop after each sentence: one press plays exactly one sentence, the next press the next one.
+  await page.locator('label[for=lstepc]').click();
+  await page.locator('#lplay').click();
+  await page.waitForFunction(() => new Set(window.__said).size === 1 && document.querySelector('#lplay').getAttribute('aria-pressed') === 'false');
+  await page.locator('#lplay').click();
+  await page.waitForFunction(() => new Set(window.__said).size === 2);
+  // The stub hears both the app's say event and the speech call, so count distinct sentences.
+  const said = await page.evaluate(() => [...new Set(window.__said)]);
+  const all = await page.evaluate(async () => (await (await fetch('readings.json')).json()).find((p) => p.id === 'b1-01').ps.flat().map((s) => s[0]));
+  assert.deepEqual(said, all.slice(0, 2));
+  await page.waitForFunction(() => document.querySelector('#lpos').textContent === 'Kalimat 2 dari 8');
+  // Show hanzi + pinyin + meaning; the current sentence is marked.
+  await page.locator('input[name=lshow][value=tr]').check({ force: true });
+  assert.equal(await page.locator('#ltrans .sent').count(), 8);
+  assert.equal(await page.locator('#ltrans .lrow.now').getAttribute('data-i'), '1');
+  await shot(page, '39-simak');
+  // Tapping a row plays it.
+  await page.locator('#ltrans .lrow[data-i="5"]').click();
+  await page.waitForFunction((t) => window.__said.at(-1) === t, all[5]);
+  // Quiz: the right answers are saved for this story.
+  const qs = await page.evaluate(async () => (await (await fetch('readings.json')).json()).find((p) => p.id === 'b1-01').q);
+  for (let k = 0; k < qs.length; k++) await page.locator(`.rq[data-k="${k}"] .opt[data-o="${qs[k].a}"]`).click();
+  assert.match(await page.locator('#lres').innerText(), new RegExp(`${qs.length}/${qs.length}`));
+  const log = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).listens['b1-01']);
+  assert.equal(log.score, qs.length);
+  await page.goto(`${URL}#simak/1`);
+  await page.waitForSelector('#slist .rcard.done');
+  // Arti kalimat: the sentence is said, and choosing its meaning counts as right.
+  await page.goto(`${URL}#artik/2`);
+  await page.waitForSelector('#stage .opt');
+  const heard = await page.evaluate(() => window.__said.at(-1));
+  const tr = await page.evaluate(async (zh) => { for (const p of await (await fetch('readings.json')).json()) for (const s of p.ps.flat()) if (s[0] === zh) return s[2]; return null; }, heard);
+  assert.ok(tr, 'the said sentence is a reading sentence');
+  const k = await page.locator('#stage .opt span').evaluateAll((els, t) => els.findIndex((e) => e.textContent === t), tr);
+  assert.ok(k >= 0);
+  await page.keyboard.press(String(k + 1));
+  await page.waitForSelector('.feedback.ok');
+  assert.match(await page.locator('.count, .drill-head, #stage').first().innerText(), /1/);
+  assert.deepEqual(errors, []);
+  await page.close();
+});
