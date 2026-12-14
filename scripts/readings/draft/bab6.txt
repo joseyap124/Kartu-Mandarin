@@ -1099,3 +1099,156 @@
 ? Mengapa Ani dan Da Wen memutuskan pindah rumah? | *Rumah lama terlalu kecil dan Nenek harus pulang-pergi jauh | Pemilik rumah menaikkan sewa | Mereka pindah ke Jakarta | Rumah lama rusak
 ? Mengapa mereka menunggu sebulan sebelum pindah masuk? | *Dinding baru dicat dan perlu diangin-anginkan | Pemanas belum menyala | Sofa belum datang | Mereka sedang ke luar negeri
 ? Apa yang terjadi pada parfum yang ditaruh Da Wen di kardus? | *Botolnya pecah dan kardusnya harum sebulan | Hilang dicuri | Diberikan kepada ibu Ani | Dipakai Shanshan
+
+@ b6-09 | 年终 | Akhir tahun
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 哈山 | Hāshān | Hasan (nama orang)
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 雅加达 | Yǎjiādá | Jakarta
+! 北京 | Běijīng | Beijing
+十二月是大文一年里最忙的时候。 | Desember adalah waktu tersibuk Da Wen dalam setahun.
+公司要做年度总结，要算账，要给员工发年终奖，还{hái}要准备明年的计划。 | Perusahaan harus membuat laporan tahunan, menghitung keuangan, membagikan bonus akhir tahun kepada karyawan, dan juga menyiapkan rencana tahun depan.
+更麻烦的是，哈山先生的咖啡店要在春节以前进一大批货，合同上写着：截止日期是一月十号，过了期限，就要赔钱。 | Yang lebih merepotkan, kedai kopi Pak Hasan harus memasok barang dalam jumlah besar sebelum Imlek; di kontrak tertulis batas waktunya tanggal sepuluh Januari, dan lewat dari batas waktu itu harus membayar ganti rugi.
+截至十二月中旬，货才{cái}准备了一半。 | Sampai pertengahan Desember, barangnya baru siap separuh.
+! 春节 | Chūnjié | Tahun Baru Imlek
+! 总结 | zǒngjié | laporan, ringkasan
+! 算账 | suànzhàng | menghitung keuangan
+! 员工 | yuángōng | karyawan
+! 年终奖 | niánzhōngjiǎng | bonus akhir tahun
+! 批 | pī | kelompok, angkatan (barang)
+! 合同 | hétong | kontrak
+! 日期 | rìqī | tanggal
+! 赔钱 | péiqián | membayar ganti rugi
+! 中旬 | zhōngxún | pertengahan bulan
+
+问题出在云南。 | Masalahnya ada di Yunnan.
+今年的寒冬来得特别早，山里下了几场大雪，路不好走，运货的卡车走走停停。 | Musim dingin yang keras tahun ini datang sangat awal; di pegunungan turun beberapa kali salju lebat, jalannya sulit dilalui, dan truk pengangkut barang jalan-berhenti.
+往年这个时候，咖啡豆早就运到北京了，今年却一直在路上。 | Pada tahun-tahun sebelumnya, saat seperti ini biji kopi sudah lama tiba di Beijing, tapi tahun ini terus tertahan di jalan.
+大文每天给云南打好几个电话，可是司机也没有办法：“老板，雪这么大，我总不能飞过去吧？” | Setiap hari Da Wen menelepon ke Yunnan beberapa kali, tapi sopirnya juga tidak berdaya, "Bos, saljunya selebat ini, masa aku terbang ke sana?"
+! 运货 | yùnhuò | mengangkut barang
+! 卡车 | kǎchē | truk
+! 豆 | dòu | biji
+! 司机 | sījī | sopir
+
+近来，大文常常凌晨两三点才{cái}睡，早上七点又起床去公司。 | Akhir-akhir ini Da Wen sering baru tidur pukul dua atau tiga dini hari, lalu pukul tujuh pagi bangun lagi untuk ke kantor.
+为了避开早高峰，他六点半就出门，路上还{hái}是堵得厉害。 | Untuk menghindari jam sibuk pagi, dia sudah keluar rumah pukul setengah tujuh, tapi jalanan tetap macet parah.
+他在车里不时看看手机，回几封邮件，等红灯的工夫，又打了两个电话。 | Di dalam mobil dia sesekali melihat ponsel dan membalas beberapa surel; sambil menunggu lampu merah, dia menelepon dua kali lagi.
+安妮跟他说话，他总是说：“回头再说，回头再说。” | Kalau Ani berbicara dengannya, dia selalu berkata, "Nanti saja, nanti saja."
+可是“回头”一直没有来。 | Namun "nanti" itu tidak pernah datang.
+! 避开 | bìkāi | menghindari
+! 堵 | dǔ | macet
+! 封 | fēng | kata satuan untuk surat
+! 邮件 | yóujiàn | surel
+! 红灯 | hóngdēng | lampu merah
+
+安妮自己也很忙。 | Ani sendiri juga sangat sibuk.
+她在大学里教印度尼西亚语，学期快结束了，要出考试题，还{hái}要改一百多份试卷。 | Dia mengajar bahasa Indonesia di universitas; semester hampir berakhir, dia harus membuat soal ujian dan juga memeriksa lebih dari seratus lembar jawaban.
+另外，她写的一篇论文要投给一个杂志，截止时间是十二月三十一号。 | Selain itu, sebuah makalah yang dia tulis akan dikirim ke sebuah jurnal, dan batas waktunya tanggal tiga puluh satu Desember.
+论文写的是咖啡的历史：据说公元九世纪，埃塞俄比亚的一个牧羊人发现他的羊吃了一种红色的果子以后特别兴奋，这就是人类第一次认识咖啡。 | Makalah itu membahas sejarah kopi: konon pada abad kesembilan Masehi, seorang penggembala kambing di Etiopia mendapati kambingnya sangat bersemangat setelah memakan sejenis buah merah; inilah pertama kalinya manusia mengenal kopi.
+论文的前半部分她早就写好了，可是后期的修改花的工夫比她想的多得多。 | Bagian awal makalah sudah lama selesai ditulis, tapi revisi tahap akhir memakan tenaga jauh lebih banyak daripada yang dia bayangkan.
+导师看了以后说，有几个数据已经过时了，要换成当今最新的。 | Setelah membacanya, pembimbingnya berkata beberapa datanya sudah ketinggalan zaman dan harus diganti dengan data terbaru saat ini.
+她只好每天晚上等山山睡着以后，再打开电脑工作。 | Dia terpaksa setiap malam menunggu Shanshan tidur dulu, baru membuka komputer untuk bekerja.
+! 印度尼西亚语 | Yìndùníxīyàyǔ | bahasa Indonesia
+! 学期 | xuéqī | semester
+! 试卷 | shìjuàn | lembar jawaban ujian
+! 论文 | lùnwén | makalah
+! 投 | tóu | mengirim (naskah)
+! 杂志 | zázhì | jurnal, majalah
+! 埃塞俄比亚 | Āisài'ébǐyà | Etiopia
+! 世纪 | shìjì | abad
+! 牧羊人 | mùyángrén | penggembala kambing
+! 据说 | jùshuō | konon
+! 羊 | yáng | kambing
+! 果子 | guǒzi | buah
+! 兴奋 | xīngfèn | bersemangat
+! 人类 | rénlèi | manusia
+! 修改 | xiūgǎi | merevisi
+! 导师 | dǎoshī | pembimbing
+! 数据 | shùjù | data
+
+两个人都忙，家里的事就全靠奶奶了。 | Karena keduanya sibuk, urusan rumah sepenuhnya bergantung pada Nenek.
+好在奶奶现在住得近，每天早上八点准时来，晚上吃了饭再走。 | Untungnya Nenek sekarang tinggal dekat; setiap pagi dia datang tepat pukul delapan, dan malam setelah makan baru pulang.
+她说：“你们年轻人赶上了好时代，也赶上了最累的时代。 | Dia berkata, "Kalian anak muda mendapat zaman yang baik, sekaligus zaman yang paling melelahkan.
+我们当初工作的时候，下了班就是下了班，哪有人半夜还{hái}打电话？” | Waktu kami bekerja dulu, selesai kerja ya selesai kerja; mana ada orang yang menelepon tengah malam?"
+安妮觉得奶奶说得有道理。 | Ani merasa perkataan Nenek masuk akal.
+当代人有了手机，好像随时随地都在工作，再也没有真正空闲的时间了。 | Orang masa kini punya ponsel, seolah selalu bekerja kapan saja dan di mana saja, dan tidak pernah lagi punya waktu yang benar-benar senggang.
+! 好在 | hǎozài | untungnya
+! 赶上 | gǎnshang | mendapat, kebetulan mengalami
+! 时代 | shídài | zaman
+! 随时随地 | suíshí suídì | kapan saja di mana saja
+
+十二月二十号，最坏的消息来了：一辆运货的卡车在山路上滑到了沟里。 | Tanggal dua puluh Desember, kabar terburuk datang: sebuah truk pengangkut barang tergelincir ke parit di jalan pegunungan.
+司机只受了一点儿轻伤，可是车上的两吨咖啡豆有一半被雪水泡坏了。 | Sopirnya hanya luka ringan, tapi setengah dari dua ton biji kopi di truk itu rusak terendam air salju.
+大文接到电话，在办公室里站了片刻，什么也说不出来。 | Da Wen menerima telepon itu dan berdiri sejenak di kantornya, tidak bisa mengucapkan sepatah kata pun.
+此刻，离交货只有二十天了。 | Saat ini, waktu pengiriman tinggal dua puluh hari.
+他算了一下：如果重新从云南收豆子、加工、运输，至少要一个月。 | Dia menghitung: kalau mengumpulkan biji kopi lagi dari Yunnan, mengolahnya, dan mengangkutnya, setidaknya butuh sebulan.
+怎么算，都来不及了。 | Bagaimanapun dihitung, tetap tidak keburu.
+对大文来说，这个冬天好像特别漫长。 | Bagi Da Wen, musim dingin kali ini terasa sangat panjang.
+! 滑 | huá | tergelincir
+! 沟 | gōu | parit
+! 轻伤 | qīngshāng | luka ringan
+! 吨 | dūn | ton
+! 泡 | pào | terendam
+! 交货 | jiāohuò | menyerahkan barang
+! 豆子 | dòuzi | biji
+! 加工 | jiāgōng | mengolah
+! 运输 | yùnshū | mengangkut
+
+那天晚上，大文很晚才{cái}回家。 | Malam itu, Da Wen pulang sangat larut.
+安妮还{hái}没有睡，在客厅里等他。 | Ani belum tidur dan menunggunya di ruang tamu.
+大文把事情说了一遍，最后说：“当初我要是早一点儿把货运出来，就不会这样了。是我耽误了。” | Da Wen menceritakan semuanya, dan akhirnya berkata, "Seandainya dulu aku mengirim barangnya lebih awal, tidak akan begini. Akulah yang membuatnya tertunda."
+安妮说：“下雪是谁也想不到的。现在最重要的不是后悔，是想办法。 | Ani berkata, "Salju itu tidak bisa diduga siapa pun. Sekarang yang paling penting bukan menyesal, tapi mencari jalan keluar.
+你为什么不问问阿强？他做了这么多年生意，常年跟各地的供应商打交道，说不定有办法。” | Kenapa kamu tidak bertanya kepada A Qiang? Dia sudah berbisnis bertahun-tahun dan sepanjang tahun berurusan dengan pemasok dari berbagai daerah; siapa tahu dia punya cara."
+! 后悔 | hòuhuǐ | menyesal
+! 供应商 | gōngyìngshāng | pemasok
+! 打交道 | dǎ jiāodao | berurusan
+! 说不定 | shuōbudìng | siapa tahu
+
+第二天一大早，大文就去找阿强。 | Keesokan paginya, Da Wen langsung pergi menemui A Qiang.
+阿强听完，想了想，说：“我认识一个在海南的朋友，他那里有一批好豆子，本来是给别人准备的，那个客户临时不要了。 | A Qiang mendengarkan, berpikir sejenak, lalu berkata, "Aku kenal seorang teman di Hainan; dia punya sekelompok biji kopi yang bagus, tadinya disiapkan untuk orang lain, tapi pelanggan itu mendadak membatalkannya.
+质量比不上云南的，可是也不错。你可以先用它补上一半，跟哈山先生说清楚。” | Kualitasnya tidak sebagus yang dari Yunnan, tapi juga lumayan. Kamu bisa memakainya dulu untuk menutup separuhnya, dan menjelaskannya kepada Pak Hasan."
+大文当天就给海南打了电话，又给哈山先生发了一封很长的邮件，把情况说得很清楚。 | Hari itu juga Da Wen menelepon ke Hainan, lalu mengirim surel yang sangat panjang kepada Pak Hasan, menjelaskan situasinya dengan sangat jelas.
+! 海南 | Hǎinán | Hainan (provinsi)
+! 临时 | línshí | mendadak
+! 补 | bǔ | menutup (kekurangan)
+
+哈山先生的回信比大文想的快。 | Balasan Pak Hasan datang lebih cepat daripada yang Da Wen bayangkan.
+他说，做生意总会遇到意外，最重要的是诚实。 | Dia berkata, dalam berbisnis pasti akan menghadapi kejadian tak terduga; yang paling penting adalah kejujuran.
+海南的豆子可以先用，价钱便宜一点儿就行，期限也可以延长到一月底。 | Biji kopi Hainan boleh dipakai dulu, cukup harganya sedikit lebih murah, dan batas waktunya juga bisa diperpanjang sampai akhir Januari.
+“我看过你们公司历年的记录，从来没有晚过一次。偶尔晚一次，没关系。” | "Saya sudah melihat catatan perusahaan kalian dari tahun ke tahun; tidak pernah terlambat sekali pun. Sesekali terlambat, tidak apa-apa."
+大文读完邮件，长长地{de}出了一口气，好像几个星期以来压在身上的石头一下子没有了。 | Setelah membaca surel itu, Da Wen menghembuskan napas panjang, seolah batu yang menindih tubuhnya selama beberapa minggu tiba-tiba lenyap.
+! 回信 | huíxìn | balasan
+! 诚实 | chéngshí | kejujuran
+! 延长 | yáncháng | memperpanjang
+! 记录 | jìlù | catatan
+! 偶尔 | ǒu'ěr | sesekali
+
+问题解决了，可是有一件事，让大文后悔了很久。 | Masalahnya selesai, tapi ada satu hal yang membuat Da Wen menyesal lama.
+那天晚上他回到家，奶奶高兴地{de}告诉他：“山山今天会叫‘爸爸’了！” | Malam itu dia pulang, dan Nenek dengan gembira memberitahunya, "Hari ini Shanshan sudah bisa memanggil 'Papa'!"
+原来，下午奶奶拿着大文的照片给山山看，山山指着照片，很清楚地{de}叫了一声“爸爸”。 | Ternyata sore itu Nenek memperlihatkan foto Da Wen kepada Shanshan, dan Shanshan menunjuk foto itu sambil memanggil dengan sangat jelas, "Papa".
+大文赶紧跑进房间，可是山山已经睡着了。 | Da Wen buru-buru berlari ke kamar, tapi Shanshan sudah tertidur.
+他站在床边，看着女儿的小脸，心里又高兴又难过。 | Dia berdiri di samping ranjang, memandangi wajah kecil putrinya, hatinya senang sekaligus sedih.
+女儿第一次叫爸爸，他却不在身边。 | Putrinya pertama kali memanggil "Papa", tapi dia justru tidak ada di sisinya.
+! 指 | zhǐ | menunjuk
+
+那天夜里，大文想了很久。 | Malam itu Da Wen berpikir lama.
+第二天早上，他在手机上定时设置了一个提醒：每天晚上七点，自动关掉工作的消息。 | Keesokan paginya, di ponselnya dia mengatur pengingat berjadwal: setiap malam pukul tujuh, pesan-pesan pekerjaan dimatikan secara otomatis.
+他对安妮说：“当下最重要的事，不是公司，是你们。 | Dia berkata kepada Ani, "Hal terpenting saat ini bukan perusahaan, tapi kalian.
+公司的事，过后还{hái}能补；山山长大，过去了就再也回不来了。” | Urusan perusahaan masih bisa dikejar nanti; Shanshan tumbuh besar, sekali terlewat tidak akan pernah kembali."
+安妮说：“你已经说过很多次了。” | Ani berkata, "Kata-kata ini sudah kamu ucapkan berkali-kali."
+大文说：“这次是真的。你看，提醒我都设置好了。” | Da Wen berkata, "Kali ini sungguhan. Lihat, pengingatnya pun sudah kuatur."
+晚上七点，他的手机果然“叮”了一声，屏幕上出现一行字：“现在是家庭时间。” | Pukul tujuh malam, ponselnya benar-benar berbunyi "ting", dan di layar muncul sebaris tulisan, "Sekarang waktunya keluarga."
+山山爬到他腿上，指着他的手机，大声说：“爸爸！” | Shanshan memanjat ke pangkuannya, menunjuk ponselnya, dan berkata keras, "Papa!"
+这一次，他听见了。 | Kali ini, dia mendengarnya.
+! 设置 | shèzhì | mengatur
+! 提醒 | tíxǐng | pengingat
+! 自动 | zìdòng | otomatis
+! 叮 | dīng | ting (bunyi)
+! 屏幕 | píngmù | layar
+! 爬 | pá | memanjat
+? Mengapa biji kopi dari Yunnan terlambat? | *Musim dingin datang awal dan salju lebat membuat jalan sulit dilalui | Sopirnya sakit | Pak Hasan membatalkan pesanan | Kopinya belum dipanen
+? Bagaimana tanggapan Pak Hasan setelah Da Wen menjelaskan situasinya? | *Dia mengizinkan memakai biji kopi Hainan dan memperpanjang batas waktu | Dia membatalkan kontrak | Dia meminta ganti rugi | Dia tidak membalas
+? Apa yang dilewatkan Da Wen karena pulang larut? | *Pertama kali Shanshan memanggil "Papa" | Ulang tahun Shanshan | Langkah pertama Shanshan | Kunjungan Pak Hasan
