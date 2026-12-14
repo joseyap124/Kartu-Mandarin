@@ -3808,3 +3808,117 @@
 ? Mengapa Da Wen ragu untuk keluar dari perusahaan? | *Karena itu risiko besar dan hidup mereka bisa terdampak | Karena Ani tidak setuju | Karena gajinya kecil | Karena dia akan dipromosikan
 ? Bagaimana reaksi Direktur Wang? | *Dia mendukung dan menawarkan bantuan | Dia marah | Dia menaikkan gaji Da Wen | Dia memecat Da Wen
 ? Bagaimana pembagian tugas Da Wen dan Ani? | *Da Wen mengurus situs web dan pelanggan, Ani mengurus kopi dan cerita | Keduanya mengurus kopi | Ani mengurus situs web | Da Wen mengurus toko sendirian
+
+@ b5-44 | 好消息 | Kabar baik
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 姥姥 | lǎolao | nenek (dari pihak ibu)
+! 姥爷 | lǎoye | kakek (dari pihak ibu)
+! 美子 | Měizǐ | Miko (nama orang)
+! 赵 | Zhào | Zhao (nama keluarga)
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 雅加达 | Yǎjiādá | Jakarta
+三月，公司的生意渐渐稳定了。 | Bulan Maret, usaha perusahaan mereka perlahan stabil.
+雅加达的一家咖啡店想跟他们签一份长期的合同，每个月买五百公斤云南咖啡。 | Sebuah kedai kopi di Jakarta ingin menandatangani kontrak jangka panjang dengan mereka, membeli lima ratus kilogram kopi Yunnan setiap bulan.
+合同上，那家店是甲方，他们是乙方。 | Dalam kontrak itu, kedai tersebut adalah pihak pertama, mereka pihak kedua.
+大文亲自把合同看了三遍，每个字都不轻易放过{guo}。 | Da Wen sendiri membaca kontrak itu tiga kali, tidak melewatkan satu kata pun dengan gampang.
+他说：“合同上的事，绝对不能马虎。” | Dia berkata, "Urusan kontrak sama sekali tidak boleh ceroboh."
+他发现有一条写得不清楚：如果咖啡在路上坏了，谁{shéi}来负责？ | Dia menemukan satu pasal yang ditulis tidak jelas: kalau kopinya rusak di perjalanan, siapa yang bertanggung jawab?
+他立即给对方打了电话，两边商量了一个小时，最后把这一条改了。 | Dia segera menelepon pihak lain; kedua belah pihak berunding satu jam, akhirnya pasal itu diubah.
+签完合同，对方的老板说：“跟你们这样认真的人合作，我们很放心。” | Setelah kontrak ditandatangani, bos pihak lain berkata, "Bekerja sama dengan orang seserius kalian, kami sangat tenang."
+! 坏 | huài | rusak
+! 负责 | fùzé | bertanggung jawab
+! 对方 | duìfāng | pihak lain
+! 商量 | shāngliang | berunding
+! 老板 | lǎobǎn | bos
+! 放心 | fàngxīn | tenang, lega
+! 生意 | shēngyi | usaha
+! 签 | qiān | menandatangani
+! 长期 | chángqī | jangka panjang
+! 合同 | hétong | kontrak
+! 公斤 | gōngjīn | kilogram
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 乙方 | yǐfāng | pihak kedua
+! 马虎 | mǎhu | ceroboh
+
+那段时间，安妮时常觉得很累，早上起来还{hái}想吐。 | Selama masa itu, Ani sering merasa sangat lelah, bangun pagi pun ingin muntah.
+以前她最喜欢闻咖啡的味道，现在一闻到就难受。 | Dulu dia paling suka aroma kopi, sekarang begitu menciumnya langsung merasa tidak enak.
+美子听了，悄悄地{de}问她：“你是不是……有了？” | Mendengarnya, Miko diam-diam bertanya, "Jangan-jangan kamu... hamil?"
+安妮愣了一下，立刻去药店买了一个小东西回来试。 | Ani tertegun sejenak, lalu langsung pergi ke apotek membeli alat kecil untuk mencoba.
+结果出来，她简直不敢相信自己的眼睛：两条红线！ | Hasilnya keluar, dia benar-benar tidak berani percaya pada matanya: dua garis merah!
+! 吐 | tù | muntah
+! 闻 | wén | mencium (bau)
+! 难受 | nánshòu | tidak enak (badan)
+! 有了 | yǒu le | hamil (lisan)
+! 愣 | lèng | tertegun
+! 药店 | yàodiàn | apotek
+! 相信 | xiāngxìn | percaya
+! 眼睛 | yǎnjing | mata
+! 线 | xiàn | garis
+
+那天晚上，大文从外面回来，安妮把那个小东西放在他手里。 | Malam itu Da Wen pulang dari luar; Ani meletakkan alat kecil itu di tangannya.
+大文看了半天，问：“这是什么新式的温度计？” | Da Wen melihatnya lama dan bertanya, "Ini termometer model baru apa?"
+安妮笑着说：“你要当{dāng}爸爸了。” | Ani tersenyum dan berkata, "Kamu akan menjadi ayah."
+大文一下子站了起来，好像被电了似的，然后连忙把安妮扶到沙发上：“你快坐下！别累着！” | Da Wen langsung berdiri seperti tersetrum, lalu buru-buru memapah Ani ke sofa, "Cepat duduk! Jangan sampai lelah!"
+安妮说：“我又不是病人。” | Ani berkata, "Aku kan bukan orang sakit."
+大文说：“从今天开始，你如同我们家的国宝。” | Da Wen berkata, "Mulai hari ini, kamu seperti harta nasional keluarga kita."
+! 温度计 | wēndùjì | termometer
+! 电 | diàn | menyetrum
+! 沙发 | shāfā | sofa
+! 病人 | bìngrén | orang sakit
+! 国宝 | guóbǎo | harta nasional
+
+第二天，他们去医院检查。 | Keesokan harinya mereka pergi ke rumah sakit untuk diperiksa.
+医生说孩子已经将近八个星期了，一切都很好，距生孩子还{hái}有七个月左右。 | Dokter bilang usia kandungannya sudah hampir delapan minggu, semuanya baik; jarak ke persalinan masih sekitar tujuh bulan.
+医生给了他们一张纸，上面写着要注意的事情，内容如下： | Dokter memberi mereka selembar kertas berisi hal-hal yang harus diperhatikan, isinya sebagai berikut:
+第一，尽量多休息，不要太累；第二，少喝咖啡；第三，如有不舒服，要尽快来医院。 | Pertama, sebisa mungkin banyak istirahat, jangan terlalu lelah; kedua, kurangi minum kopi; ketiga, jika merasa tidak nyaman, segera datang ke rumah sakit.
+大文看到第二条，问：“一个卖咖啡的人，不能喝咖啡，这该如何是好？” | Da Wen melihat poin kedua dan bertanya, "Orang yang berjualan kopi tidak boleh minum kopi; bagaimana baiknya?"
+医生笑了：“不是不能喝，是少喝。据研究，每天喝一点儿是没有问题的。” | Dokter tertawa, "Bukan tidak boleh, tapi kurangi. Menurut penelitian, minum sedikit setiap hari tidak masalah."
+! 医院 | yīyuàn | rumah sakit
+! 检查 | jiǎnchá | memeriksa
+! 一切 | yíqiè | semuanya
+! 左右 | zuǒyòu | sekitar
+! 内容 | nèiróng | isi
+! 研究 | yánjiū | penelitian
+
+好消息陆续传了出去。 | Kabar baik itu berangsur-angsur tersebar.
+姥姥听说以后，第二天一早就提着一只{zhī}鸡来了，说要给安妮做鸡汤。 | Setelah mendengarnya, Nenek keesokan paginya langsung datang membawa seekor ayam, katanya mau membuatkan sup ayam untuk Ani.
+姥爷写了一幅大字：“喜”，比结婚的时候写的那个还{hái}大。 | Kakek menulis kaligrafi besar: "Bahagia", lebih besar daripada yang dia tulis saat pernikahan.
+安妮给印度尼西亚的爸爸妈妈打视频电话，妈妈居然哭了，爸爸在旁边说：“哭什么？这是好事！”说着说着，自己的眼睛也红了。 | Ani melakukan panggilan video kepada ayah dan ibu di Indonesia; ibu sampai menangis, ayah di sebelahnya berkata, "Kenapa menangis? Ini kabar baik!" Sambil berkata begitu, matanya sendiri pun memerah.
+妈妈说她七月就来北京，一直住到孩子出生。 | Ibu bilang dia akan datang ke Beijing bulan Juli dan tinggal sampai bayinya lahir.
+! 鸡 | jī | ayam
+! 鸡汤 | jītāng | sup ayam
+! 幅 | fú | kata satuan untuk lukisan/kaligrafi
+! 喜 | xǐ | bahagia
+! 视频 | shìpín | video
+! 北京 | Běijīng | Beijing
+! 出生 | chūshēng | lahir
+
+其余的人知道以后，也都为他们高兴。 | Orang-orang lain yang tahu juga ikut senang untuk mereka.
+赵教授给安妮发了一条消息：“恭喜！博士的课可以较晚交作业，身体第一。” | Profesor Zhao mengirim pesan kepada Ani, "Selamat! Tugas kuliah doktormu boleh dikumpulkan agak terlambat; kesehatan nomor satu."
+连他都这么说，可见大家多么关心安妮。 | Bahkan dia pun berkata begitu; terlihat betapa semua orang peduli pada Ani.
+可是安妮觉得，哪怕有了孩子，她也要全力把博士读完，把公司做好。 | Namun Ani merasa, sekalipun sudah punya anak, dia tetap harus berusaha sekuat tenaga menyelesaikan doktornya dan menjalankan perusahaan dengan baik.
+她说：“我难以想象一个只{zhǐ}在家里等孩子的自己。” | Dia berkata, "Aku sulit membayangkan diriku yang hanya menunggu anak di rumah."
+大文说：“那我们就进一步分工：你负责学习和孩子，我负责公司和你。” | Da Wen berkata, "Kalau begitu kita bagi tugas lebih lanjut: kamu bertanggung jawab atas studi dan anak, aku bertanggung jawab atas perusahaan dan kamu."
+! 恭喜 | gōngxǐ | selamat
+! 作业 | zuòyè | tugas
+! 多么 | duōme | betapa
+! 关心 | guānxīn | peduli
+! 分工 | fēngōng | membagi tugas
+
+晚上，大文给安妮冲了一点儿很淡的咖啡。 | Malam itu, Da Wen menyeduhkan sedikit kopi yang sangat encer untuk Ani.
+安妮慢慢地{de}品着，说：“假如是个女孩，我希望她像你一样认真。” | Ani menyesapnya perlahan dan berkata, "Seandainya perempuan, aku berharap dia serius sepertimu."
+大文说：“假如是个男孩，我希望他像你一样勇敢。” | Da Wen berkata, "Seandainya laki-laki, aku berharap dia berani sepertimu."
+两个_人都笑了，笑得眼泪都快出来了。 | Keduanya tertawa, sampai hampir keluar air mata.
+! 眼泪 | yǎnlèi | air mata
+窗外，某个邻居家正在放音乐，是一首很老的中式情歌。 | Di luar jendela, tetangga entah yang mana sedang memutar musik, sebuah lagu cinta Tiongkok yang sangat lama.
+安妮想，生活如此美好，她要好好珍惜每一天。 | Ani berpikir, hidup begitu indah; dia harus benar-benar menghargai setiap hari.
+! 女孩 | nǚhái | anak perempuan
+! 男孩 | nánhái | anak laki-laki
+! 勇敢 | yǒnggǎn | berani
+! 窗 | chuāng | jendela
+! 邻居 | línjū | tetangga
+! 情歌 | qínggē | lagu cinta
+? Mengapa Ani merasa tidak enak saat mencium aroma kopi? | *Karena dia sedang hamil | Karena kopinya basi | Karena dia sedang flu | Karena kopinya terlalu pahit
+? Apa isi poin kedua dari catatan dokter? | *Kurangi minum kopi | Banyak berolahraga | Jangan bekerja | Makan banyak daging
+? Bagaimana Da Wen dan Ani membagi tugas lebih lanjut? | *Ani mengurus studi dan anak, Da Wen mengurus perusahaan dan Ani | Da Wen mengurus anak | Ani berhenti kuliah | Nenek mengurus perusahaan
