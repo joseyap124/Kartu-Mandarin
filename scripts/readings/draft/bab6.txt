@@ -5355,3 +5355,199 @@
 ? Apa isi keluhan pelanggan di internet? | *Rasa kopinya berbeda dan dia menduga bijinya diganti yang murah | Kopinya terlambat dikirim | Harganya terlalu mahal | Kemasannya rusak
 ? Mengapa rasa kopi yang dibeli pelanggan itu berbeda? | *Kopi itu berasal dari desa baru di Pu'er yang ketinggian dan tanahnya berbeda | Perusahaan memakai biji murah | Kopinya sudah kedaluwarsa | Pelanggan salah menyeduh
 ? Apa saran Ani kepada Xiao Mei? | *Mengajak ibunya ke Indonesia agar melihat sendiri | Tidak usah pulang ke Indonesia | Pindah ke Beijing bersama ibunya | Berhenti kuliah
+
+@ b6-36 | 新教室 | Ruang Kelas Baru
+十二月初，杨老师给大文打来电话，声音很急。 | Awal Desember, Guru Yang menelepon Da Wen dengan suara cemas.
+县里派人来检查学校的房子，发现教室的墙上有好几条很长的裂缝，有一条从屋顶一直裂到地上，几乎是垂直的。 | Kabupaten mengirim orang untuk memeriksa bangunan sekolah, dan mereka menemukan beberapa retakan panjang di dinding ruang kelas; salah satunya merekah dari atap hingga ke lantai, hampir tegak lurus.
+检查的人说，这栋楼是四十多年前建的，以前的问题被墙上的画挡住了，这次刷墙才{cái}暴露出来。 | Pemeriksa berkata gedung ini dibangun lebih dari empat puluh tahun lalu; masalahnya selama ini tertutup lukisan di dinding, dan baru terlihat saat dindingnya dicat ulang.
+房子不安全，必须拆除。 | Bangunan itu tidak aman dan harus dibongkar.
+孩子们被迫搬到了村委会的两个小房间里上课，三十多个孩子挤在一起，连桌子都摆不下。 | Anak-anak terpaksa pindah belajar di dua ruangan kecil di kantor desa; lebih dari tiga puluh anak berdesakan, sampai meja pun tidak muat ditata.
+! 杨 | Yáng | Yang (nama marga)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 县 | xiàn | kabupaten
+! 派 | pài | mengirim
+! 裂缝 | lièfèng | retakan
+! 屋顶 | wūdǐng | atap
+! 裂 | liè | merekah, retak
+! 栋 | dòng | kata satuan untuk gedung
+! 建 | jiàn | membangun
+! 挡 | dǎng | menutupi
+! 刷 | shuā | mengecat
+! 安全 | ānquán | aman
+! 搬 | bān | pindah
+! 村委会 | cūnwěihuì | kantor desa
+! 挤 | jǐ | berdesakan
+
+大文马上跟公司的人商量。 | Da Wen langsung berunding dengan orang-orang di perusahaan.
+这两年，每卖一包咖啡拿出一块钱的那笔款，已经存了五十多万。 | Selama dua tahun ini, dana satu yuan dari setiap bungkus kopi yang terjual sudah terkumpul lebih dari lima ratus ribu yuan.
+高会计查询了账户，说：“盖一栋新的教学楼，差不多够了。” | Akuntan Gao memeriksa rekeningnya dan berkata, "Untuk membangun satu gedung kelas baru, kurang lebih cukup."
+于是，重建学校的事就这样定了下来。 | Maka, urusan membangun kembali sekolah pun diputuskan begitu saja.
+筹备工作由舅舅带领，村里的男人能出力的都出力，女人们轮流给工人做饭。 | Persiapannya dipimpin oleh Paman; para lelaki di desa yang bisa menyumbang tenaga semuanya ikut, dan para perempuan bergiliran memasak untuk para pekerja.
+旧的房子拆了三天。拆到最后一面墙的时候，杨老师一个人站在旁边，看了很久。 | Bangunan lama dibongkar selama tiga hari. Ketika tinggal dinding terakhir, Guru Yang berdiri sendirian di samping, memandanginya lama.
+她在这里教了二十年书，墙上还{hái}有她刚来时候写的一行字：“知识改变命运。” | Dia sudah mengajar dua puluh tahun di sini, dan di dinding masih ada sebaris tulisan yang dia tulis ketika baru datang, "Ilmu mengubah nasib."
+杨老师待每个孩子都像待自己的孩子一样，村里很多人都是她教出来的。 | Guru Yang memperlakukan setiap anak seperti anaknya sendiri, dan banyak orang di desa adalah murid didikannya.
+阿花看到老师难过，就拿出本子，把墙上的那行字抄了下来。 | Melihat gurunya sedih, A Hua mengeluarkan buku dan menyalin tulisan di dinding itu.
+最后一面墙倒下的时候，伴随着一声巨响，扬起了很多灰。 | Ketika dinding terakhir roboh, disertai suara dentuman keras, debu banyak beterbangan.
+! 块 | kuài | yuan
+! 笔 | bǐ | kata satuan untuk dana
+! 款 | kuǎn | dana
+! 存 | cún | terkumpul, tersimpan
+! 高 | Gāo | Gao (nama marga)
+! 会计 | kuàijì | akuntan
+! 账户 | zhànghù | rekening
+! 盖 | gài | membangun
+! 教学楼 | jiàoxuélóu | gedung kelas
+! 舅舅 | jiùjiu | paman
+! 轮流 | lúnliú | bergiliran
+! 工人 | gōngrén | pekerja
+! 行 | háng | baris
+! 知识 | zhīshi | ilmu
+! 命运 | mìngyùn | nasib
+
+拆下来的旧砖，舅舅没有让人扔掉，而是一块一块地{de}擦干净，好好地{de}保管起来。 | Batu bata lama yang dibongkar tidak dibuang oleh Paman; dia menyuruh orang membersihkannya satu per satu dan menyimpannya baik-baik.
+他说，新学校的门口，要用这些砖砌一面墙。 | Katanya, di depan sekolah baru akan dibangun sebuah dinding dari bata-bata ini.
+“老房子不在了，可是它的故事要传承下去。以后的孩子走过这面墙，就知道以前的人是怎么读书的。” | "Bangunan lama sudah tiada, tetapi kisahnya harus diwariskan. Kelak anak-anak yang melewati dinding ini akan tahu bagaimana orang-orang dulu bersekolah."
+阿花现在已经上初中了，周末也回来帮忙搬砖。 | A Hua sekarang sudah SMP, dan pada akhir pekan juga pulang untuk membantu mengangkut bata.
+她的手被砖上的一根铁丝刺破了，流了很多血，可是她不顾大人的劝，包了一下就接着干。 | Tangannya tertusuk seutas kawat di bata dan berdarah banyak, tetapi dia tidak memedulikan bujukan orang dewasa; setelah dibalut sebentar dia lanjut bekerja.
+她说：“我在这里读了六年书，现在轮到我为它做一点儿事了。” | Dia berkata, "Aku sekolah enam tahun di sini; sekarang giliranku berbuat sesuatu untuknya."
+! 砖 | zhuān | batu bata
+! 本子 | běnzi | buku
+! 倒 | dǎo | roboh
+! 巨响 | jùxiǎng | dentuman keras
+! 扬 | yáng | beterbangan
+! 灰 | huī | debu
+! 扔 | rēng | membuang
+! 擦 | cā | membersihkan
+! 砌 | qì | menyusun (bata)
+! 阿花 | Āhuā | A Hua (nama orang)
+! 初中 | chūzhōng | SMP
+! 根 | gēn | kata satuan untuk benda panjang
+! 铁丝 | tiěsī | kawat
+! 破 | pò | terluka, sobek
+! 血 | xiě | darah
+! 劝 | quàn | bujukan
+! 包 | bāo | membalut
+! 干 | gàn | bekerja
+! 轮到 | lúndào | tiba giliran
+
+同一个月，非洲那边也传来了让人紧张的消息。 | Pada bulan yang sama, kabar yang menegangkan juga datang dari Afrika.
+刘军所在的地方附近，两个部落之间发生了冲突，有一天晚上，离基地不远的地方发生了爆炸。 | Di dekat tempat Liu Jun bertugas, terjadi konflik antara dua suku; suatu malam, terjadi ledakan tidak jauh dari pangkalan.
+维和部队接到命令，所有人都要留在基地里避一避，原来的任务也暂时撤销了。 | Pasukan penjaga perdamaian menerima perintah bahwa semua orang harus tetap di pangkalan untuk berlindung, dan tugas semula untuk sementara dibatalkan.
+后来刘军说，冲突开始的时候，只是两个村子的年轻人在市场上打架，后来越闹越大，有人拿着枪闯进了市场。 | Belakangan Liu Jun bercerita, konflik itu awalnya hanya perkelahian pemuda dari dua desa di pasar, lalu makin lama makin besar, sampai ada yang menerobos masuk pasar membawa senapan.
+这次冲突对当地的冲击很大，很多人家被迫离开了自己的房子。 | Konflik ini berdampak sangat besar bagi warga setempat; banyak keluarga terpaksa meninggalkan rumah mereka.
+一个星期以后，危险过去了，命令撤回，他们又出去帮当地人补房子、修路。 | Seminggu kemudian bahayanya berlalu, perintah itu dicabut, dan mereka kembali keluar membantu warga setempat menambal rumah dan memperbaiki jalan.
+那几天，基地里的电也断了，只能用备用的发电机。 | Beberapa hari itu, listrik di pangkalan juga padam, dan hanya bisa memakai generator cadangan.
+小雨在北京等电话等了五天，一点儿消息也没有。 | Xiaoyu menunggu telepon di Beijing selama lima hari tanpa kabar sedikit pun.
+第六天晚上，电话终于响了。刘军的声音很累，却很平静：“我没事。我答应过你，每个星期都打电话，这次晚了两天，对不起。” | Malam keenam, telepon akhirnya berdering. Suara Liu Jun terdengar lelah, tetapi tenang, "Aku baik-baik saja. Aku sudah janji meneleponmu setiap minggu; kali ini terlambat dua hari, maaf."
+小雨拿着电话，哭得一句也说不出来。 | Xiaoyu memegang telepon, menangis sampai tak bisa mengucapkan sepatah kata pun.
+! 非洲 | Fēizhōu | Afrika
+! 消息 | xiāoxi | kabar
+! 刘军 | Liú Jūn | Liu Jun (nama orang)
+! 所在 | suǒzài | tempat berada
+! 部落 | bùluò | suku
+! 市场 | shìchǎng | pasar
+! 枪 | qiāng | senapan
+! 当地 | dāngdì | setempat
+! 危险 | wēixiǎn | bahaya
+! 修 | xiū | memperbaiki
+! 基地 | jīdì | pangkalan
+! 维和部队 | wéihé bùduì | pasukan penjaga perdamaian
+! 命令 | mìnglìng | perintah
+! 任务 | rènwu | tugas
+! 暂时 | zànshí | sementara
+! 断 | duàn | putus, padam
+! 发电机 | fādiànjī | generator
+! 小雨 | Xiǎoyǔ | Xiaoyu (nama orang)
+! 北京 | Běijīng | Beijing
+! 响 | xiǎng | berdering
+! 平静 | píngjìng | tenang
+! 答应 | dāying | berjanji
+
+乐乐这个冬天也遇到了挫折。 | Lele juga mengalami kemunduran musim dingin ini.
+他第一次参加全国的少年跳水比赛，最后一跳的时候太紧张，入水的时候水花很大，一下子从第二名掉到了第五名。 | Pertama kali ikut lomba loncat indah remaja tingkat nasional, pada loncatan terakhir dia terlalu gugup; saat masuk air, cipratannya sangat besar, sehingga dia langsung turun dari peringkat kedua ke peringkat kelima.
+这次失败对他的打击很大，回家以后，好几天都不愿意出门。 | Kegagalan ini sangat memukulnya; setelah pulang, berhari-hari dia tidak mau keluar rumah.
+教练没有逼他，只是对他说：“想休息就休息，想好了再回来。” | Pelatihnya tidak memaksanya, hanya berkata, "Kalau mau istirahat, istirahatlah; kalau sudah mantap, kembalilah."
+舅舅不知道该怎么安慰他，就给大文打电话。 | Paman tidak tahu bagaimana menghiburnya, lalu menelepon Da Wen.
+大文想了想，让乐乐自己给他崇拜的那个跳水运动员写一封信。 | Da Wen berpikir sejenak, lalu menyuruh Lele menulis surat sendiri kepada atlet loncat indah yang dia idolakan.
+没有想到，一个月以后，乐乐真的收到了回信。 | Tak disangka, sebulan kemudian Lele benar-benar menerima balasan.
+信里只有几句：“我十五岁的时候，也败过，还{hái}败得比你惨。 | Surat itu hanya berisi beberapa kalimat, "Waktu aku lima belas tahun, aku juga pernah kalah, bahkan lebih parah darimu.
+你要做的，不是超越别人，而是超越昨天的自己。 | Yang harus kamu lakukan bukan melampaui orang lain, melainkan melampaui dirimu yang kemarin.
+想摆脱紧张，最好的办法就是多练，练到身体比脑子还{hái}记得清楚。” | Kalau ingin lepas dari rasa gugup, cara terbaik adalah banyak berlatih, sampai tubuhmu mengingatnya lebih jelas daripada otakmu."
+乐乐把这封信贴在床头，第二天早上六点，就奔跑着去了游泳馆。 | Lele menempelkan surat itu di kepala ranjangnya, dan keesokan paginya pukul enam dia sudah berlari kencang menuju kolam renang.
+后来的几个月，是他最难的一段时间，他每天练到腿都发抖，可是咬着牙撑了下来。 | Beberapa bulan berikutnya adalah masa tersulitnya; setiap hari dia berlatih sampai kakinya gemetar, tetapi dia bertahan dengan menggertakkan gigi.
+! 乐乐 | Lèle | Lele (nama orang)
+! 少年 | shàonián | remaja
+! 跳水 | tiàoshuǐ | loncat indah
+! 比赛 | bǐsài | lomba
+! 跳 | tiào | loncatan
+! 入水 | rùshuǐ | masuk air
+! 水花 | shuǐhuā | cipratan air
+! 掉 | diào | turun, jatuh
+! 失败 | shībài | kegagalan
+! 安慰 | ānwèi | menghibur
+! 运动员 | yùndòngyuán | atlet
+! 封 | fēng | kata satuan untuk surat
+! 惨 | cǎn | parah
+! 教练 | jiàoliàn | pelatih
+! 段 | duàn | kurun
+! 腿 | tuǐ | kaki
+! 发抖 | fādǒu | gemetar
+! 咬牙 | yǎoyá | menggertakkan gigi
+! 咬 | yǎo | menggigit
+! 牙 | yá | gigi
+! 练 | liàn | berlatih
+! 脑子 | nǎozi | otak
+! 贴 | tiē | menempel
+! 床头 | chuángtóu | kepala ranjang
+! 游泳馆 | yóuyǒngguǎn | kolam renang
+
+年底，哈山从雅加达来北京拜访大文，带来了一个大消息。 | Akhir tahun, Hasan datang dari Jakarta ke Beijing berkunjung ke Da Wen, membawa sebuah kabar besar.
+他想正式当“山里的咖啡”在印尼的代理，还{hái}想跟公司一起，在雅加达打造一家小小的咖啡馆。 | Dia ingin resmi menjadi agen "Kopi dari Gunung" di Indonesia, dan juga ingin bersama perusahaan membangun sebuah kedai kopi kecil di Jakarta.
+按照他的计划，咖啡馆由两边一起投资，哈山持有一半。 | Menurut rencananya, kedai kopi itu akan diinvestasikan bersama oleh kedua pihak, dan Hasan memegang separuhnya.
+咖啡馆的设计，要呈现出云南山里的感觉：木头的桌子，竹子的灯，墙上挂着舅舅和咖啡农的照片。 | Desain kedai kopi itu harus menampilkan nuansa pegunungan Yunnan: meja kayu, lampu bambu, dan foto Paman serta para petani kopi di dinding.
+大文算了一下，两个村子一年的产出，再供应一家咖啡馆，没有问题。 | Da Wen menghitung, hasil panen kedua desa dalam setahun cukup untuk memasok satu kedai kopi lagi, tidak masalah.
+大文带他去看了公司新租的仓库。 | Da Wen mengajaknya melihat gudang yang baru disewa perusahaan.
+仓库里专门用来储存咖啡豆，温度和湿度都要控制好，每一袋豆子的产地和时间都要采集下来，输进电脑里。 | Gudang itu khusus untuk menyimpan biji kopi; suhu dan kelembapannya harus dikendalikan, dan asal serta waktu setiap karung biji kopi harus dicatat dan dimasukkan ke komputer.
+一袋一袋的豆子整整齐齐地{de}摆放在架子上，看起来像一个图书馆。 | Karung-karung biji kopi itu tertata rapi di rak, tampak seperti sebuah perpustakaan.
+哈山看了，说：“这比我的仓库干净多了。我回去也要这样做。” | Setelah melihatnya, Hasan berkata, "Ini jauh lebih bersih daripada gudangku. Sepulang nanti aku juga mau begini."
+山山跟着来了，在仓库里跑来跑去，有一次还{hái}踩到了一个空袋子，差点儿摔倒，最后指着最高的那排架子问：“那上面的豆子是给谁的？” | Shanshan ikut datang, berlari ke sana kemari di gudang, bahkan sekali menginjak karung kosong dan hampir jatuh, lalu menunjuk deretan rak tertinggi dan bertanya, "Biji kopi di atas itu untuk siapa?"
+大文说：“是给印尼的。” | Da Wen berkata, "Untuk Indonesia."
+山山说：“那我也要跟它们一起去，过年的时候去看外婆。” | Shanshan berkata, "Kalau begitu aku juga mau ikut mereka, waktu tahun baru pergi menengok Nenek."
+! 哈山 | Hāshān | Hasan (nama orang)
+! 投资 | tóuzī | berinvestasi
+! 设计 | shèjì | desain
+! 木头 | mùtou | kayu
+! 竹子 | zhúzi | bambu
+! 灯 | dēng | lampu
+! 挂 | guà | menggantung
+! 咖啡农 | kāfēinóng | petani kopi
+! 供应 | gōngyìng | memasok
+! 空 | kōng | kosong
+! 差点儿 | chàdiǎnr | hampir
+! 摔倒 | shuāidǎo | jatuh
+! 雅加达 | Yǎjiādá | Jakarta
+! 正式 | zhèngshì | resmi
+! 山里的咖啡 | Shānli de Kāfēi | "Kopi dari Gunung" (nama perusahaan)
+! 印尼 | Yìnní | Indonesia
+! 咖啡馆 | kāfēiguǎn | kedai kopi
+! 租 | zū | menyewa
+! 仓库 | cāngkù | gudang
+! 咖啡豆 | kāfēidòu | biji kopi
+! 温度 | wēndù | suhu
+! 湿度 | shīdù | kelembapan
+! 控制 | kòngzhì | mengendalikan
+! 袋 | dài | karung
+! 豆子 | dòuzi | biji
+! 产地 | chǎndì | daerah asal
+! 输 | shū | memasukkan (data)
+! 整整齐齐 | zhěngzhěngqíqí | rapi
+! 架子 | jiàzi | rak
+! 图书馆 | túshūguǎn | perpustakaan
+! 山山 | Shānshan | Shanshan (nama anak)
+! 指 | zhǐ | menunjuk
+! 排 | pái | deretan
+! 过年 | guònián | tahun baru
+! 外婆 | wàipó | nenek (dari pihak ibu)
+? Mengapa bangunan sekolah desa harus dibongkar? | *Ada retakan panjang di dinding yang membuatnya tidak aman | Akan dibangun jalan | Sekolahnya pindah ke kota | Terkena banjir
+? Apa yang dilakukan Paman dengan bata lama? | *Menyimpannya untuk membangun dinding kenangan di sekolah baru | Menjualnya | Membuangnya | Membangun rumahnya sendiri
+? Apa nasihat atlet idola kepada Lele? | *Melampaui dirinya yang kemarin dan banyak berlatih | Berhenti loncat indah | Pindah ke cabang olahraga lain | Tidak usah ikut lomba lagi
