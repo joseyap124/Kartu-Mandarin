@@ -1964,3 +1964,144 @@
 ? Mengapa biaya kelebihan bagasi dipotong setengah? | *Buku-bukunya untuk anak-anak di pegunungan | Ani kenal manajernya | Mereka mahasiswa | Pesawatnya terlambat
 ? Mengapa bus harus mundur di jalan gunung? | *Ada truk barang mogok di tengah jalan yang sempit | Jalannya longsor | Sopirnya salah jalan | Ada kambing di jalan
 ? Mengapa mereka menyeberangi sungai dengan perahu? | *Jembatannya rusak diterjang banjir dan masih dibangun | Perahu lebih murah | Mereka ingin bertamasya | Tidak ada jalan lain sejak dulu
+
+@ b6-15 | 山里的课堂 | Kelas di pegunungan
+! 安妮 | Ānnī | Ani (nama orang)
+! 小周 | Xiǎo Zhōu | Xiao Zhou (nama orang)
+! 小美 | Xiǎoměi | Xiaomei (nama orang)
+! 杨 | Yáng | Yang (nama marga)
+! 阿花 | Āhuā | A Hua (nama orang)
+! 北京 | Běijīng | Beijing
+! 云南 | Yúnnán | Yunnan (provinsi)
+村里的小学只有一栋两层的旧楼，六个年级，一共六十三个学生。 | Sekolah dasar di desa itu hanya punya sebuah gedung tua dua lantai, enam tingkat kelas, totalnya enam puluh tiga murid.
+平时学校只有两位老师，杨老师是校长，也是语文老师、数学老师，有_时候还{hái}是厨师。 | Biasanya sekolah itu hanya punya dua guru; Pak Yang adalah kepala sekolah, sekaligus guru bahasa Mandarin, guru matematika, dan kadang-kadang juga juru masak.
+他在这里教了二十六年书，前年县里给了他一个“优秀乡村教师”的称号。 | Dia sudah mengajar di sini dua puluh enam tahun; dua tahun lalu kabupaten memberinya gelar "Guru Desa Teladan".
+村里人都说，杨老师是孩子们的榜样，村里第一个考上大学的年轻人，就是他教出来的。 | Orang-orang desa semua berkata, Pak Yang adalah panutan anak-anak; anak muda pertama dari desa yang diterima di universitas adalah hasil didikannya.
+! 年级 | niánjí | tingkat kelas
+! 豆子 | dòuzi | kacang
+! 句子 | jùzi | kalimat
+! 绿 | lǜ | hijau
+! 校长 | xiàozhǎng | kepala sekolah
+! 语文 | yǔwén | pelajaran bahasa Mandarin
+! 厨师 | chúshī | juru masak
+! 优秀 | yōuxiù | teladan, unggul
+! 乡村 | xiāngcūn | desa
+! 考上 | kǎoshang | diterima (lewat ujian)
+
+第一天，安妮和学生们开了一个会，商量开设哪些课。 | Pada hari pertama, Ani dan para mahasiswa mengadakan rapat untuk merundingkan kelas apa saja yang akan dibuka.
+杨老师说，语文和数学是必修的，孩子们最缺的是音乐、美术、外语和科学这几个科目。 | Pak Yang berkata bahasa Mandarin dan matematika adalah wajib; yang paling kurang bagi anak-anak adalah mata pelajaran musik, seni rupa, bahasa asing, dan sains.
+最后他们决定：上午帮孩子们补课，下午上兴趣课。 | Akhirnya mereka memutuskan: pagi hari membantu anak-anak mengejar pelajaran, sore hari mengadakan kelas minat.
+小周是理科生，负责数学辅导和科普课；小美喜欢文学，负责朗读和写作；其他人有的教唱歌，有的教画画。 | Xiao Zhou dari jurusan IPA, bertanggung jawab atas bimbingan matematika dan kelas sains populer; Xiaomei suka sastra, bertanggung jawab atas membaca nyaring dan menulis; yang lain ada yang mengajar menyanyi, ada yang mengajar menggambar.
+安妮自己教英文？不，她教的是一门新课：“世界在哪里”。 | Ani sendiri mengajar bahasa Inggris? Bukan, dia mengajar sebuah pelajaran baru: "Di mana dunia itu".
+! 美术 | měishù | seni rupa
+! 科学 | kēxué | sains
+! 兴趣 | xìngqù | minat
+! 文学 | wénxué | sastra
+! 写作 | xiězuò | menulis
+! 英文 | Yīngwén | bahasa Inggris
+! 门 | mén | kata satuan untuk mata pelajaran
+
+上课以后，问题一个接一个地{de}来了。 | Setelah kelas dimulai, masalah datang satu demi satu.
+第一个问题是语言。 | Masalah pertama adalah bahasa.
+很多孩子在家里说方言，有的孩子的母语是当地的一种少数民族语言，普通话说得不太好。 | Banyak anak berbicara dialek di rumah; ada anak yang bahasa ibunya adalah salah satu bahasa suku minoritas setempat, dan bahasa Mandarin bakunya kurang baik.
+小美第一天上朗读课，读了一篇课文，孩子们一个个都瞪着大眼睛，好像在听外语。 | Pada hari pertama kelas membaca nyaring, Xiaomei membaca sebuah teks pelajaran, dan anak-anak satu per satu membelalakkan mata, seolah sedang mendengarkan bahasa asing.
+后来杨老师告诉她，她说得太快了，又用了很多成语，孩子们根本听不懂。 | Kemudian Pak Yang memberitahunya bahwa dia berbicara terlalu cepat dan memakai banyak peribahasa, sehingga anak-anak sama sekali tidak mengerti.
+小美很不好意思，说：“这是我第一个教训：不能用北京大学生的方式跟山里的孩子说话。” | Xiaomei sangat malu dan berkata, "Ini pelajaran pertamaku: tidak boleh berbicara dengan anak-anak gunung memakai cara mahasiswa Beijing."
+! 少数民族 | shǎoshù mínzú | suku minoritas
+! 普通话 | pǔtōnghuà | bahasa Mandarin baku
+! 课文 | kèwén | teks pelajaran
+! 瞪 | dèng | membelalakkan
+! 根本 | gēnběn | sama sekali
+! 方式 | fāngshì | cara
+
+第二天，小美借鉴了小周数豆子的办法。 | Hari kedua, Xiaomei meniru cara Xiao Zhou menghitung kacang.
+她不再站在讲台上读，而是让孩子们围成一个圈，先用方言讲一个自己家里的故事，再一起把它翻译成普通话。 | Dia tidak lagi membaca sambil berdiri di depan kelas, melainkan menyuruh anak-anak duduk melingkar, pertama-tama menceritakan sebuah kisah keluarganya sendiri dalam dialek, lalu bersama-sama menerjemahkannya ke bahasa Mandarin baku.
+一个叫阿花的女孩儿讲了她奶奶养蜜蜂的故事，讲得特别生动，大家听得哈哈大笑。 | Seorang gadis kecil bernama A Hua menceritakan kisah neneknya memelihara lebah; ceritanya sangat hidup, dan semua orang tertawa terbahak-bahak mendengarnya.
+小美把这个故事写在黑板上，让大家一句一句地{de}朗读。 | Xiaomei menuliskan kisah itu di papan tulis dan menyuruh semua orang membacanya dengan nyaring kalimat demi kalimat.
+这一次，孩子们读得特别大声，因为这是他们自己的故事。 | Kali ini, anak-anak membaca dengan sangat keras, karena itu kisah mereka sendiri.
+! 讲台 | jiǎngtái | mimbar, depan kelas
+! 围 | wéi | mengelilingi
+! 圈 | quān | lingkaran
+! 养 | yǎng | memelihara
+! 蜜蜂 | mìfēng | lebah
+! 生动 | shēngdòng | hidup, menarik
+! 黑板 | hēibǎn | papan tulis
+
+小周的科普课也很受欢迎。 | Kelas sains populer Xiao Zhou juga sangat disukai.
+他带来了很多科幻小说，还{hái}用一个手电和一个橘子给孩子们讲为什么会有白天和黑夜。 | Dia membawa banyak novel fiksi ilmiah, dan memakai sebuah senter dan sebuah jeruk untuk menjelaskan kepada anak-anak mengapa ada siang dan malam.
+有一个男孩儿问了一个问题，把小周难住了：“老师，如果地球是转的，为什么我们不会掉下去？” | Seorang anak laki-laki mengajukan pertanyaan yang membuat Xiao Zhou kewalahan, "Pak Guru, kalau bumi berputar, kenapa kita tidak jatuh?"
+小周想了半天，说：“这个问题，牛顿想了很多年。你要是好好念书，以后也能成为一个科学大师。” | Xiao Zhou berpikir lama, lalu berkata, "Pertanyaan ini dipikirkan Newton bertahun-tahun. Kalau kamu belajar dengan baik, nanti kamu juga bisa menjadi maestro sains."
+那个男孩儿特别好学，每天下课以后都留下来问问题，小周就在教室里给他补习一个小时。 | Anak laki-laki itu sangat suka belajar; setiap selesai kelas dia tinggal untuk bertanya, dan Xiao Zhou memberinya les selama satu jam di kelas.
+他说，他的梦想是去北京就读一所高等学校，学习怎么造飞机。 | Dia berkata, mimpinya adalah bersekolah di sebuah perguruan tinggi di Beijing dan belajar cara membuat pesawat.
+! 受欢迎 | shòu huānyíng | disukai
+! 小说 | xiǎoshuō | novel
+! 手电 | shǒudiàn | senter
+! 橘子 | júzi | jeruk
+! 男孩儿 | nánháir | anak laki-laki
+! 难住 | nánzhù | membuat kewalahan
+! 地球 | dìqiú | bumi
+! 牛顿 | Niúdùn | Newton
+! 所 | suǒ | kata satuan untuk sekolah
+! 造 | zào | membuat
+
+安妮的课，是在教室的墙上挂一卷大大的世界地图。 | Pelajaran Ani dimulai dengan menggantungkan segulung peta dunia yang besar di dinding kelas.
+每天，她选一个国家，讲那里的孩子吃什么、玩什么、怎么上学。 | Setiap hari dia memilih satu negara dan menceritakan apa yang dimakan anak-anak di sana, apa yang mereka mainkan, dan bagaimana mereka bersekolah.
+讲到印度尼西亚的时候，她教大家用印度尼西亚语数数，孩子们学得特别快。 | Saat sampai di Indonesia, dia mengajari semua orang berhitung dalam bahasa Indonesia, dan anak-anak belajar dengan sangat cepat.
+她发现，这些孩子并不比城里的孩子笨，他们只是缺少机会。 | Dia menyadari bahwa anak-anak ini sama sekali tidak lebih bodoh daripada anak-anak kota; mereka hanya kekurangan kesempatan.
+! 地图 | dìtú | peta
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 印度尼西亚语 | Yìndùníxīyàyǔ | bahasa Indonesia
+! 数数 | shǔshù | berhitung
+! 笨 | bèn | bodoh
+! 缺少 | quēshǎo | kekurangan
+
+星期五下午，阿花的奶奶来学校了。 | Jumat sore, nenek A Hua datang ke sekolah.
+她背着一个竹筐，里面装着两大瓶自己家的蜂蜜，一定要送给北京来的老师们。 | Dia memikul sebuah keranjang bambu berisi dua botol besar madu dari rumahnya sendiri, dan bersikeras memberikannya kepada guru-guru dari Beijing.
+安妮不肯收，奶奶就用方言说了很久，谁也听不懂。 | Ani tidak mau menerimanya, lalu nenek itu berbicara panjang dalam dialek, dan tidak ada yang mengerti.
+最后还{hái}是阿花当翻译：“奶奶说，你们教阿花说普通话，以后阿花就能给在外地打工的爸爸妈妈打电话，说得很清楚。 | Akhirnya A Hua yang menjadi penerjemah, "Nenek bilang, kalian mengajari A Hua berbahasa Mandarin baku, jadi nanti A Hua bisa menelepon ayah dan ibu yang bekerja di luar daerah dan berbicara dengan jelas.
+这个蜂蜜，是谢谢你们的。” | Madu ini untuk berterima kasih kepada kalian."
+安妮这才{cái}知道，阿花的父母都在广东的工厂里打工，一年只回家一次。 | Barulah Ani tahu bahwa kedua orang tua A Hua bekerja di pabrik di Guangdong dan hanya pulang sekali setahun.
+每个星期天晚上，阿花都要用奶奶的旧手机给他们打电话，可是常常不知道说什么。 | Setiap Minggu malam, A Hua menelepon mereka dengan ponsel tua neneknya, tapi sering tidak tahu harus berkata apa.
+那天晚上，小美帮阿花写了一张小纸条，上面是她想对爸爸妈妈说的五个句子。 | Malam itu Xiaomei membantu A Hua menulis secarik kertas kecil berisi lima kalimat yang ingin dia sampaikan kepada ayah dan ibunya.
+第一句是：“我今天学会了一首新歌，我唱给你们听。” | Kalimat pertama berbunyi, "Hari ini aku bisa menyanyikan sebuah lagu baru; akan kunyanyikan untuk kalian."
+! 背 | bēi | memikul
+! 竹筐 | zhúkuāng | keranjang bambu
+! 瓶 | píng | botol
+! 蜂蜜 | fēngmì | madu
+! 肯 | kěn | mau
+! 打工 | dǎgōng | bekerja (sebagai buruh)
+! 广东 | Guǎngdōng | Guangdong (provinsi)
+! 工厂 | gōngchǎng | pabrik
+! 纸条 | zhǐtiáo | secarik kertas
+
+第二个星期，真正的考验来了：一连下了五天的大雨，村里停了电。 | Minggu kedua, ujian yang sesungguhnya datang: hujan lebat turun lima hari berturut-turut, dan listrik di desa padam.
+晚上没有灯，学生们只能点着蜡烛备课，手机也没有信号。 | Malam hari tidak ada lampu; para mahasiswa hanya bisa menyiapkan pelajaran dengan cahaya lilin, dan ponsel pun tidak ada sinyal.
+有两个学生开始想家，晚上偷偷地{de}哭。 | Dua mahasiswa mulai rindu rumah dan menangis diam-diam di malam hari.
+安妮没有批评他们，而是给每个人发了一支钢笔和一个本子，说：“我们一起编写一本小书吧，就写这些孩子的故事。” | Ani tidak memarahi mereka, melainkan membagikan sebatang pulpen dan sebuah buku catatan kepada setiap orang, lalu berkata, "Ayo kita bersama-sama menyusun sebuah buku kecil, menulis kisah anak-anak ini."
+大家都觉得这个主意好。 | Semua orang merasa ide ini bagus.
+每天晚上，他们在蜡烛下写稿子，写完了互相改，小美负责编目录。 | Setiap malam mereka menulis naskah di bawah cahaya lilin, setelah selesai saling mengoreksi, dan Xiaomei bertanggung jawab menyusun daftar isi.
+雨停的那天，二十多篇稿件已经写好了。 | Pada hari hujan berhenti, lebih dari dua puluh naskah sudah selesai ditulis.
+! 停电 | tíngdiàn | listrik padam
+! 蜡烛 | làzhú | lilin
+! 备课 | bèikè | menyiapkan pelajaran
+! 信号 | xìnhào | sinyal
+! 批评 | pīpíng | memarahi, mengkritik
+! 本子 | běnzi | buku catatan
+
+安妮把这些稿子拍下来，发给了她的导师。 | Ani memotret naskah-naskah itu dan mengirimkannya kepada pembimbingnya.
+导师是一位精通语言学的老教授，他回信说：“这些都是非常好的案例。 | Pembimbingnya seorang profesor senior yang menguasai linguistik; dia membalas, "Semua ini contoh kasus yang sangat bagus.
+你可以把山区孩子学习普通话这个问题当作你下一个研究课题。 | Kamu bisa menjadikan masalah anak-anak pegunungan belajar bahasa Mandarin baku sebagai topik penelitianmu berikutnya.
+做学问，最好的老师就是生活。” | Dalam menuntut ilmu, guru terbaik adalah kehidupan."
+安妮看着窗外，雨后的山特别绿，孩子们在操场上跑来跑去。 | Ani memandang ke luar jendela; gunung setelah hujan sangat hijau, dan anak-anak berlarian di lapangan.
+她想，她来这里是为了传授知识，可是这些孩子教给她的，也许比她教给他们的还{hái}多。 | Dia berpikir, dia datang ke sini untuk mengajarkan ilmu, tapi apa yang diajarkan anak-anak ini kepadanya mungkin lebih banyak daripada yang dia ajarkan kepada mereka.
+! 语言学 | yǔyánxué | linguistik
+! 教授 | jiàoshòu | profesor
+! 回信 | huíxìn | membalas surat
+! 当作 | dàngzuò | menjadikan sebagai
+! 研究 | yánjiū | penelitian
+! 学问 | xuéwen | ilmu
+! 操场 | cāochǎng | lapangan
+! 知识 | zhīshi | ilmu pengetahuan
+? Mengapa anak-anak tidak mengerti bacaan Xiaomei pada hari pertama? | *Dia berbicara terlalu cepat dan memakai banyak peribahasa | Bukunya terlalu tebal | Anak-anak mengantuk | Dia membaca dalam bahasa Inggris
+? Apa yang dilakukan Ani saat listrik padam dan mahasiswa rindu rumah? | *Mengajak mereka menyusun buku kecil tentang anak-anak desa | Membawa mereka pulang | Memarahi mereka | Membelikan senter
+? Apa saran pembimbing Ani setelah membaca naskah-naskah itu? | *Menjadikan masalah belajar bahasa Mandarin anak pegunungan sebagai topik penelitian | Menerbitkan buku segera | Berhenti mengajar di desa | Menulis novel
