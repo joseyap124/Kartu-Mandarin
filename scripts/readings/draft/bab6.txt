@@ -5023,3 +5023,173 @@
 ? Apa ide pertama perusahaan periklanan? | *Mengganti nama dan memakai aktor terkenal dalam iklan mewah | Mewawancarai para petani | Membuat iklan tentang Shanshan | Membuka kedai kopi
 ? Apa yang membuat Ani bertengkar dengan Da Wen? | *Da Wen lupa janjinya kepada Shanshan | Da Wen membeli teko mahal | Da Wen ingin pindah kota | Da Wen menolak iklan
 ? Berapa harga teko Kakek sebenarnya? | *Tiga puluh yuan | Puluhan ribu yuan | Tiga ribu yuan | Gratis
+
+@ b6-34 | 考核 | Penilaian
+十月，安妮申请评副教授。 | Bulan Oktober, Ani mengajukan diri untuk dinilai menjadi lektor kepala.
+这是她来中国以后最重要的一次考核。 | Ini penilaian terpenting sejak dia datang ke Tiongkok.
+学校会从三个方面评估她：教学、研究，还{hái}有为学校和社会做的事情。 | Kampus akan menilainya dari tiga aspek: pengajaran, penelitian, dan apa yang telah dia lakukan untuk kampus dan masyarakat.
+学生们对她的评论都很好，有一个学生写道：“安妮老师上课从来不只教语言，她让我们看到语言后面的人。” | Ulasan mahasiswa tentang dia semuanya bagus; seorang mahasiswa menulis, "Bu Ani tidak pernah hanya mengajarkan bahasa di kelas; beliau membuat kami melihat manusia di balik bahasa itu."
+林院长也很看重她这两年在大使馆做的公益讲座，说这是“真正把书本上的东西用到了生活里”。 | Dekan Lin juga sangat menghargai ceramah amal yang dia adakan di kedutaan selama dua tahun ini, dan menyebutnya "benar-benar menerapkan isi buku dalam kehidupan".
+! 安妮 | Ānnī | Ani (nama orang)
+! 申请 | shēnqǐng | mengajukan
+! 评 | píng | menilai
+! 副教授 | fùjiàoshòu | lektor kepala
+! 方面 | fāngmiàn | aspek
+! 教学 | jiàoxué | pengajaran
+! 研究 | yánjiū | penelitian
+! 社会 | shèhuì | masyarakat
+! 语言 | yǔyán | bahasa
+! 林 | Lín | Lin (nama marga)
+! 院长 | yuànzhǎng | dekan
+! 大使馆 | dàshǐguǎn | kedutaan
+! 公益 | gōngyì | amal, kepentingan umum
+! 讲座 | jiǎngzuò | ceramah
+! 书本 | shūběn | buku
+
+安妮这几年的研究，是中国人和印尼人对同一个词的不同认知。 | Penelitian Ani beberapa tahun ini adalah tentang perbedaan pemahaman orang Tiongkok dan orang Indonesia terhadap kata yang sama.
+比如“家”，中国人听到这个字，常常联想到父母、老房子和过年的团圆饭；很多印尼人联想到的，却是整个村子，甚至是邻居。 | Misalnya "rumah": orang Tiongkok yang mendengar kata ini sering terbayang orang tua, rumah lama, dan makan malam reuni tahun baru; tetapi yang terbayang oleh banyak orang Indonesia justru seluruh desa, bahkan para tetangga.
+她认为，学外语的时候，如果只记住词的意思，不了解它的内涵，就很难真正跟别人交流。 | Dia berpendapat, saat belajar bahasa asing, kalau hanya menghafal arti kata tanpa memahami makna yang terkandung di dalamnya, akan sulit benar-benar berkomunikasi dengan orang lain.
+面试的时候，一位老教授提了一个尖锐的问题：“你只调查了两百个人，结论会不会太片面了？” | Saat wawancara, seorang profesor senior mengajukan pertanyaan tajam, "Anda hanya menyurvei dua ratus orang; apakah kesimpulannya tidak terlalu sepihak?"
+安妮没有紧张，很理性地{de}回答：“您说得对，两百个人确实不够。 | Ani tidak gugup dan menjawab dengan rasional, "Bapak benar, dua ratus orang memang tidak cukup.
+我的立场不是说所有的中国人或者印尼人都这样想，而是说，有这样一种倾向。 | Posisi saya bukan mengatakan bahwa semua orang Tiongkok atau Indonesia berpikir begitu, melainkan bahwa ada kecenderungan seperti itu.
+下一步，我设想跟印尼的大学合作，把调查扩大到两千人。” | Langkah berikutnya, saya membayangkan bekerja sama dengan universitas di Indonesia untuk memperluas survei menjadi dua ribu orang."
+老教授点点头，在本子上写了几个字。 | Profesor senior itu mengangguk dan menulis beberapa kata di bukunya.
+! 印尼 | Yìnní | Indonesia
+! 父母 | fùmǔ | orang tua
+! 过年 | guònián | tahun baru
+! 团圆饭 | tuányuánfàn | makan malam reuni
+! 整个 | zhěnggè | seluruh
+! 甚至 | shènzhì | bahkan
+! 邻居 | línjū | tetangga
+! 外语 | wàiyǔ | bahasa asing
+! 交流 | jiāoliú | berkomunikasi
+! 面试 | miànshì | wawancara
+! 教授 | jiàoshòu | profesor
+! 尖锐 | jiānruì | tajam
+! 调查 | diàochá | menyurvei
+! 结论 | jiélùn | kesimpulan
+! 确实 | quèshí | memang
+! 合作 | hézuò | bekerja sama
+! 扩大 | kuòdà | memperluas
+! 本子 | běnzi | buku catatan
+
+同一个月，迪拉参加了一个外国留学生的中文写作比赛。 | Pada bulan yang sama, Dila mengikuti sebuah lomba menulis bahasa Mandarin untuk mahasiswa asing.
+她写的是北京的胡同。 | Yang dia tulis adalah hutong di Beijing.
+文章里，她描写了胡同里的早上：卖早饭的阿姨，下棋的老人，骑着自行车去上学的孩子，还{hái}有墙上一只晒太阳的猫。 | Dalam karangannya, dia menggambarkan pagi di hutong: ibu penjual sarapan, para lansia yang bermain catur, anak-anak yang bersepeda ke sekolah, dan seekor kucing yang berjemur di atas tembok.
+她把这一切描绘得像一幅画，读的人好像能闻到包子的味道。 | Dia melukiskan semua itu seperti sebuah lukisan, sampai pembaca seakan bisa mencium aroma bakpao.
+安妮读了以后，夸她写得好：“你的审美很特别，别人看到的是旧房子，你看到的是生活。” | Setelah membacanya, Ani memujinya, "Selera estetismu sangat istimewa; orang lain melihat rumah tua, kamu melihat kehidupan."
+迪拉不好意思地{de}说：“老师，您总是夸我，我会骄傲的。” | Dila berkata dengan malu, "Bu, Ibu selalu memuji saya, nanti saya jadi sombong."
+最后，她得了二等奖。 | Akhirnya dia meraih juara kedua.
+颁奖的时候，评委说，她的文章看似简单，其实每一句都很用心。 | Saat penyerahan hadiah, juri berkata karangannya tampak sederhana, padahal setiap kalimatnya ditulis dengan sepenuh hati.
+迪拉说，她现在最渴望的，就是明年能留在中国读研究生。 | Dila berkata, yang paling dia dambakan sekarang adalah bisa tetap di Tiongkok tahun depan untuk melanjutkan studi magister.
+! 迪拉 | Dílā | Dila (nama orang)
+! 留学生 | liúxuéshēng | mahasiswa asing
+! 写作 | xiězuò | menulis
+! 比赛 | bǐsài | lomba
+! 北京 | Běijīng | Beijing
+! 胡同 | hútòng | gang tradisional Beijing
+! 阿姨 | āyí | ibu (sapaan)
+! 下棋 | xiàqí | bermain catur
+! 骑 | qí | mengendarai
+! 自行车 | zìxíngchē | sepeda
+! 只 | zhī | kata satuan untuk hewan
+! 晒太阳 | shài tàiyáng | berjemur
+! 幅 | fú | kata satuan untuk lukisan
+! 闻 | wén | mencium
+! 包子 | bāozi | bakpao
+! 骄傲 | jiāo'ào | sombong
+! 二等奖 | èrděngjiǎng | juara kedua
+! 颁奖 | bānjiǎng | penyerahan hadiah
+! 评委 | píngwěi | juri
+! 用心 | yòngxīn | sepenuh hati
+! 研究生 | yánjiūshēng | mahasiswa pascasarjana
+
+十月底，山山过四岁生日。 | Akhir Oktober, Shanshan berulang tahun keempat.
+这一年，她开始识字了。 | Tahun ini, dia mulai mengenal huruf.
+她最先认识的字是“山”，因为这是她名字里的字。 | Huruf pertama yang dia kenal adalah "山" (gunung), karena itu huruf dalam namanya.
+后来，她看到什么都要识别一下，看到超市的牌子，看到咖啡的包装，只要上面有“山”字，就大声喊：“我的名字！” | Kemudian, dia ingin mengenali apa saja yang dia lihat; melihat papan supermarket, melihat kemasan kopi, asalkan ada huruf "山", dia langsung berteriak, "Namaku!"
+爷爷奶奶夸她聪明，她就更得意了。 | Kakek dan Nenek memujinya pintar, dan dia makin bangga.
+有一天，她把爷爷的“三十块”茶壶打碎了。 | Suatu hari, dia memecahkan teko "Tiga Puluh Yuan" milik Kakek.
+她吓得躲在门后面，过了好一会儿，才{cái}自己走出来认错：“爷爷，对不起，我不是故意的。” | Dia ketakutan dan bersembunyi di balik pintu; setelah cukup lama, barulah dia keluar sendiri dan mengakui kesalahannya, "Kakek, maaf, aku tidak sengaja."
+爷爷不但没有生气，还{hái}夸奖她：“敢认错，比认识一百个字还{hái}了不起。” | Kakek bukan hanya tidak marah, malah memujinya, "Berani mengakui kesalahan itu lebih hebat daripada mengenal seratus huruf."
+
+不过，山山也常常认错字。 | Namun, Shanshan juga sering salah mengenali huruf.
+有一次，她看到路边的牌子上写着“出口”，就高兴地{de}说：“这里有两个我！” | Suatu kali dia melihat papan di tepi jalan bertuliskan "出口" (pintu keluar), lalu berkata dengan gembira, "Di sini ada dua aku!"
+安妮笑了半天，才{cái}蹲下来，教她怎么区分“山”和“出”：“山”是一座山，“出”像两座山叠在一起，可是中间的那一竖是连着的。 | Ani tertawa lama, baru kemudian berjongkok dan mengajarinya cara membedakan "山" dan "出": "山" itu satu gunung, "出" seperti dua gunung bertumpuk, tetapi garis tegak di tengahnya tersambung.
+山山看了很久，说：“那‘出’就是山山的妈妈背着山山。” | Shanshan memperhatikan lama, lalu berkata, "Kalau begitu '出' itu ibu Shanshan yang menggendong Shanshan."
+安妮把山山说的这些拍成视频，发给了雅加达的外婆。 | Ani merekam ucapan itu menjadi video dan mengirimkannya kepada Nenek di Jakarta.
+外婆马上打来电话，说她每天都盼望着看山山的视频，看一遍不够，要看好几遍。 | Nenek langsung menelepon, berkata setiap hari dia menantikan video Shanshan; menonton sekali tidak cukup, harus berkali-kali.
+“你们春节回来吗？外公已经开始数日子了。” | "Imlek nanti kalian pulang? Kakek sudah mulai menghitung hari."
+安妮看了看大文，大文马上点头：“回！今年春节，我们去雅加达过。” | Ani melirik Da Wen, dan Da Wen langsung mengangguk, "Pulang! Imlek tahun ini kita rayakan di Jakarta."
+外婆在电话那头高兴得叫了起来，连外公都抢过手机，说了一大串山山听不懂的印尼语。 | Di ujung telepon Nenek berseru kegirangan, bahkan Kakek merebut ponselnya dan mengucapkan serentetan kalimat bahasa Indonesia yang tidak dimengerti Shanshan.
+! 山山 | Shānshan | Shanshan (nama anak)
+! 超市 | chāoshì | supermarket
+! 牌子 | páizi | papan
+! 包装 | bāozhuāng | kemasan
+! 喊 | hǎn | berteriak
+! 得意 | déyì | bangga
+! 茶壶 | cháhú | teko teh
+! 打碎 | dǎsuì | memecahkan
+! 吓 | xià | ketakutan
+! 躲 | duǒ | bersembunyi
+! 故意 | gùyì | sengaja
+! 了不起 | liǎobuqǐ | hebat
+! 出口 | chūkǒu | pintu keluar
+! 蹲 | dūn | berjongkok
+! 座 | zuò | kata satuan untuk gunung
+! 叠 | dié | bertumpuk
+! 竖 | shù | garis tegak
+! 连 | lián | tersambung
+! 背 | bēi | menggendong
+! 视频 | shìpín | video
+! 雅加达 | Yǎjiādá | Jakarta
+! 外婆 | wàipó | nenek (dari pihak ibu)
+! 遍 | biàn | kali
+! 春节 | Chūnjié | Tahun Baru Imlek
+! 外公 | wàigōng | kakek (dari pihak ibu)
+! 数 | shǔ | menghitung
+! 那头 | nàtóu | ujung sana
+! 抢 | qiǎng | merebut
+! 串 | chuàn | serentetan
+! 印尼语 | Yìnníyǔ | bahasa Indonesia
+
+这段时间，大文也在想公司的下一步。 | Selama masa ini, Da Wen juga memikirkan langkah perusahaan selanjutnya.
+舅舅介绍他认识了普洱的一个村子，那里的咖啡豆质量也很好，可是因为路远，一直卖不出好价钱。 | Paman memperkenalkannya pada sebuah desa di Pu'er; biji kopi di sana juga berkualitas bagus, tetapi karena jalannya jauh, selama ini tidak pernah bisa dijual dengan harga bagus.
+大文去看了一次，一眼就看中了那里的咖啡园。 | Da Wen pergi melihatnya sekali, dan langsung tertarik pada kebun kopi di sana.
+阿强也很看好这个合作，可是他提醒大文：“上次跟舅舅，是一家人，口头说好了就行。这次不一样，一定要签合同。” | A Qiang juga optimis dengan kerja sama ini, tetapi dia mengingatkan Da Wen, "Waktu dengan Paman, itu keluarga sendiri, kesepakatan lisan sudah cukup. Kali ini berbeda, harus menandatangani kontrak."
+村长是个直爽的人，说：“说实话，我们以前也被骗过，有的老板来了，说得好听，收了豆子就不理我们了。 | Kepala desa itu orang yang terus terang, "Sejujurnya, dulu kami juga pernah ditipu; ada bos yang datang, bicaranya manis, tetapi setelah mengambil biji kopi tidak peduli lagi pada kami.
+所以我们对外面来的人，期望不敢太高。” | Jadi terhadap orang dari luar, kami tidak berani berharap terlalu tinggi."
+大文说：“我理解。您不用相信我说的，您去问问舅舅的村子就知道了。” | Da Wen berkata, "Saya mengerti. Bapak tidak perlu percaya kata-kata saya; Bapak tanyakan saja ke desa Paman, nanti akan tahu."
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 舅舅 | jiùjiu | paman
+! 普洱 | Pǔ'ěr | Pu'er (kota)
+! 咖啡豆 | kāfēidòu | biji kopi
+! 质量 | zhìliàng | kualitas
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 提醒 | tíxǐng | mengingatkan
+! 签 | qiān | menandatangani
+! 合同 | hétong | kontrak
+! 村长 | cūnzhǎng | kepala desa
+! 直爽 | zhíshuǎng | terus terang
+! 骗 | piàn | menipu
+! 豆子 | dòuzi | biji
+! 理 | lǐ | mempedulikan
+
+一个星期以后，村长打来电话，说他去了舅舅的村子，跟那里的人聊了两天。 | Seminggu kemudian, kepala desa menelepon, mengatakan dia sudah pergi ke desa Paman dan mengobrol dengan orang-orang di sana selama dua hari.
+“他们都认可你，说你是个讲理的人。我们也认同你们的理念，合同下个月就签。” | "Mereka semua mengakuimu, bilang kamu orang yang masuk akal. Kami juga sepakat dengan prinsip kalian; kontraknya kita tanda tangani bulan depan."
+谁也没有料到，事情会这么顺利。 | Tak seorang pun menyangka urusannya akan semulus ini.
+同一天，安妮也收到了学校的通知：她的副教授考核通过了。 | Pada hari yang sama, Ani juga menerima pemberitahuan dari kampus: penilaian lektor kepalanya lulus.
+那位老教授在评语里写道：她的研究给人很多启发。 | Profesor senior itu menulis dalam catatan penilaiannya: penelitiannya memberikan banyak inspirasi.
+那天晚上，一家人去吃了一顿火锅。 | Malam itu, sekeluarga pergi makan hotpot.
+山山问：“今天为什么吃好吃的？” | Shanshan bertanya, "Kenapa hari ini makan enak?"
+大文说：“因为爸爸妈妈今天都被别人认定是好人了。” | Da Wen berkata, "Karena hari ini Ayah dan Ibu sama-sama diakui orang lain sebagai orang baik."
+山山想了想，说：“我早就知道了。” | Shanshan berpikir sejenak, "Aku sudah tahu dari dulu."
+! 讲理 | jiǎnglǐ | masuk akal
+! 顺利 | shùnlì | lancar
+! 通知 | tōngzhī | pemberitahuan
+! 评语 | píngyǔ | catatan penilaian
+! 顿 | dùn | kata satuan untuk makan
+! 火锅 | huǒguō | hotpot
+? Apa topik penelitian Ani? | *Perbedaan pemahaman orang Tiongkok dan Indonesia terhadap kata yang sama | Sejarah kopi di Yunnan | Cara mengajar anak membaca | Hukum ketenagakerjaan
+? Apa yang ditulis Dila dalam lomba menulis? | *Pagi hari di hutong Beijing | Pantai di Jakarta | Kebun kopi Paman | Kota Terlarang
+? Mengapa kepala desa di Pu'er akhirnya setuju bekerja sama? | *Orang-orang di desa Paman mengakui Da Wen | Da Wen membayar lebih dulu | Pemerintah memerintahkannya | Ani membujuknya
