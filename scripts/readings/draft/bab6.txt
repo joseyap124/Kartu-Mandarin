@@ -7,6 +7,7 @@
 ! 山山 | Shānshan | Shanshan (nama bayi)
 ! 北京 | Běijīng | Beijing
 ! 雅加达 | Yǎjiādá | Jakarta
+! 愣 | lèng | tertegun
 ! 印度尼西亚 | Yìndùníxīyà | Indonesia
 ! 春节 | Chūnjié | Tahun Baru Imlek
 ! 红包 | hóngbāo | angpau
@@ -135,3 +136,128 @@
 ? Mengapa Shanshan menangis ketika Paman ingin menggendongnya? | *Dia tidak mengenal pria berjanggut itu | Dia lapar | Ada suara petasan | Dia mengantuk
 ? Menurut Bibi, apa arti pangsit yang pecah? | *Tahun depan akan mendapat banyak uang | Pembuatnya kurang terampil | Tahun depan akan banyak hujan | Pangsit itu harus dibuang
 ? Apa yang ditemukan Ani di dalam angpau dari Nenek? | *Secarik kertas berisi doa untuk Shanshan | Foto keluarga | Kunci rumah | Surat dari Jakarta
+
+@ b6-02 | 一家人 | Satu keluarga
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama bayi)
+! 刘军 | Liú Jūn | Liu Jun (nama orang)
+! 小雨 | Xiǎoyǔ | Xiaoyu (nama orang)
+! 太奶奶 | tàinǎinai | nenek buyut
+! 山东 | Shāndōng | Shandong (provinsi)
+! 北京 | Běijīng | Beijing
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+四月的一个周末，姑姑打电话来，说有一件大喜事要告诉大伙儿。 | Pada suatu akhir pekan di bulan April, Bibi menelepon dan berkata ada satu kabar sangat bahagia yang ingin dia sampaikan kepada semua orang.
+她的儿子刘军要回北京了。 | Putranya, Liu Jun, akan pulang ke Beijing.
+刘军是个军人，在南方当兵已经六年了，平时很少回家。 | Liu Jun seorang tentara; dia sudah enam tahun bertugas di selatan dan biasanya jarang pulang.
+这次他请了半个月的假，打算做一件人生大事：向女朋友求婚。 | Kali ini dia mengambil cuti setengah bulan dan berencana melakukan satu hal besar dalam hidupnya: melamar pacarnya.
+姑姑在电话里说：“你们都得来，人越多越好，我们家好久没有这么团圆了！” | Bibi berkata di telepon, "Kalian semua harus datang; makin banyak orang makin baik; keluarga kita sudah lama sekali tidak berkumpul selengkap ini!"
+! 当兵 | dāngbīng | menjadi tentara
+! 请假 | qǐngjià | minta cuti
+
+安妮这才{cái}发现，大文家的亲属比她想的多得多。 | Baru saat itulah Ani sadar bahwa kerabat keluarga Da Wen jauh lebih banyak daripada yang dia bayangkan.
+大文给她画了一张图：爸爸这边有姑姑，妈妈那边有舅舅和姨。 | Da Wen menggambarkan sebuah bagan untuknya: dari pihak ayah ada Bibi, dari pihak ibu ada Paman dan Tante.
+姑姑的儿子是刘军，舅舅家有个侄子，姨家有个女儿。 | Putra Bibi adalah Liu Jun, keluarga Paman punya seorang keponakan laki-laki, dan keluarga Tante punya seorang putri.
+“等等，”安妮说，“舅舅的儿子，你也叫侄子吗？” | "Tunggu," kata Ani, "putra Paman, apakah kamu juga menyebutnya keponakan?"
+大文挠挠头：“不对，那是我表弟。侄子是我哥哥的儿子。” | Da Wen menggaruk kepalanya, "Bukan, itu sepupuku. Keponakan laki-laki itu putra kakakku."
+“那你姐姐的儿子呢？” | "Lalu putra kakak perempuanmu?"
+“那叫外甥。” | "Itu disebut waisheng."
+安妮叹了一口气：“在印度尼西亚，这些人我都叫‘侄子’就行了，中文怎么这么复杂？” | Ani menghela napas, "Di Indonesia, semua orang ini cukup kusebut 'keponakan'; kenapa bahasa Mandarin serumit ini?"
+大文笑着说：“因为古人很重视家族，谁是爸爸那边的，谁是妈妈那边的，都要分得很清楚。” | Da Wen berkata sambil tersenyum, "Karena orang zaman dulu sangat mementingkan keluarga besar; siapa dari pihak ayah, siapa dari pihak ibu, semuanya harus dibedakan dengan jelas."
+! 挠 | náo | menggaruk
+! 叹 | tàn | menghela (napas)
+! 表弟 | biǎodì | sepupu laki-laki (lebih muda)
+! 家族 | jiāzú | keluarga besar, marga
+
+周六中午，大家在姑姑家团圆。 | Sabtu siang, semua orang berkumpul di rumah Bibi.
+最重要的客人是太奶奶，大文的奶奶，今年已经九十一岁了。 | Tamu yang paling penting adalah Nenek Buyut, nenek Da Wen, yang tahun ini sudah berusia sembilan puluh satu tahun.
+老太太耳朵不太好，可是眼睛很亮，一进门就认出了每一个人。 | Nenek tua itu pendengarannya kurang baik, tapi matanya masih awas; begitu masuk dia langsung mengenali setiap orang.
+她拉着安妮的手说：“你就是那个从很远的地方嫁过来的媳妇吧？” | Dia menggenggam tangan Ani dan berkata, "Kamu pasti menantu yang menikah dan datang dari tempat yang sangat jauh itu, ya?"
+安妮点点头，把山山抱给她看。 | Ani mengangguk dan menggendong Shanshan untuk diperlihatkan kepadanya.
+太奶奶看了半天，笑着说：“好，好，我们家又多了一个后代。” | Nenek Buyut memandangnya lama sekali, lalu berkata sambil tersenyum, "Bagus, bagus, keluarga kita bertambah satu keturunan lagi."
+
+吃饭的时候，太奶奶讲起了家里的历史。 | Saat makan, Nenek Buyut mulai bercerita tentang sejarah keluarga.
+她说，他们的祖先是山东人，一百多年前到北京来做小_生意。 | Dia berkata, leluhur mereka orang Shandong yang lebih dari seratus tahun lalu datang ke Beijing untuk berdagang kecil-kecilan.
+那时候日子很苦，几家亲戚住在一个院子里，大家互助，才{cái}活了下来。 | Waktu itu hidup sangat susah; beberapa keluarga kerabat tinggal dalam satu halaman dan saling membantu, baru bisa bertahan hidup.
+谁家有困难，众人就一起帮忙；谁家有喜事，全院子的人都来喝酒。 | Kalau ada keluarga yang kesulitan, semua orang bersama-sama membantu; kalau ada keluarga yang punya acara bahagia, seluruh penghuni halaman datang minum arak.
+“那时候，隔壁就是亲人，”太奶奶说，“现在的人住在楼里，跟隔壁的人来往很少，连名字都不知道。” | "Waktu itu, tetangga sebelah adalah keluarga," kata Nenek Buyut, "sekarang orang tinggal di gedung, jarang berhubungan dengan tetangga sebelah, bahkan namanya pun tidak tahu."
+大文的爸爸说：“妈妈，时代不一样了，现在大家都忙。” | Ayah Da Wen berkata, "Ma, zamannya sudah berbeda; sekarang semua orang sibuk."
+太奶奶摇摇头：“再忙，亲人之间也要常往来。” | Nenek Buyut menggelengkan kepala, "Sesibuk apa pun, antarkeluarga tetap harus sering berkunjung."
+! 院子 | yuànzi | halaman (rumah)
+
+饭吃到一半，姑姑提起了一件让大家都很头疼的事。 | Di tengah makan, Bibi mengungkit satu hal yang membuat semua orang pusing.
+太奶奶一个人住在老房子里，上个月在家里摔倒了，还好隔壁的邻居发现得早。 | Nenek Buyut tinggal sendirian di rumah lama; bulan lalu dia jatuh di rumah, untungnya tetangga sebelah cepat mengetahuinya.
+姑姑想让她搬到养老院去，那里有医生和护士，二十四小时有人照顾。 | Bibi ingin memindahkannya ke panti jompo; di sana ada dokter dan perawat, dan ada yang merawat selama dua puluh empat jam.
+舅舅却不_同意：“把老人送到养老院，别人会怎么说？说我们这些后人不孝顺！” | Paman justru tidak setuju, "Kalau orang tua dikirim ke panti jompo, apa kata orang? Mereka akan bilang kita, generasi penerus ini, tidak berbakti!"
+姑姑也急了：“你说得好听，那你接她去你家住，你天天照顾？” | Bibi pun ikut panas, "Gampang kamu bicara; kalau begitu kamu bawa dia tinggal di rumahmu dan merawatnya setiap hari?"
+舅舅不说话了，桌子上一下子安静下来。 | Paman terdiam, dan meja makan seketika menjadi hening.
+! 孝顺 | xiàoshùn | berbakti kepada orang tua
+
+安妮想起了印度尼西亚的习惯。 | Ani teringat kebiasaan di Indonesia.
+在她的老家，老人一般跟儿女住在一起，很少有人去养老院。 | Di kampung halamannya, orang tua biasanya tinggal bersama anak-anaknya; jarang ada yang pergi ke panti jompo.
+可是她也知道，北京的生活跟雅加达不一样，年轻人_工作压力大，房子也小。 | Namun dia juga tahu bahwa kehidupan di Beijing berbeda dengan Jakarta; tekanan kerja anak muda besar dan rumahnya pun kecil.
+她犹豫了一下，小声说：“要不，先问问太奶奶自己的想法？” | Dia ragu sejenak, lalu berkata pelan, "Bagaimana kalau kita tanyakan dulu pendapat Nenek Buyut sendiri?"
+大家都愣了，好像这才{cái}想起来，老太太就坐在旁边。 | Semua orang tertegun, seolah baru teringat bahwa nenek tua itu duduk tepat di samping mereka.
+! 雅加达 | Yǎjiādá | Jakarta
+! 愣 | lèng | tertegun
+
+太奶奶放下筷子，慢慢地{de}说：“你们吵了半天，没有一个人问我。 | Nenek Buyut meletakkan sumpitnya dan berkata perlahan, "Kalian sudah bertengkar lama sekali, tapi tidak seorang pun bertanya kepadaku.
+我老了，可是我还{hái}有自我，我自己的事，我自己做主。” | Aku memang sudah tua, tapi aku masih punya diri sendiri; urusanku, aku sendiri yang memutuskan."
+她说，她去看过一家养老院，就在她老房子附近，里面有很多老太太，可以一起打牌、唱歌。 | Dia berkata, dia pernah melihat sebuah panti jompo yang letaknya dekat rumah lamanya; di dalamnya ada banyak nenek-nenek yang bisa bersama-sama main kartu dan bernyanyi.
+“我不是怕给你们添麻烦，我是怕一个人太寂寞。 | "Bukan karena aku takut merepotkan kalian; aku takut terlalu kesepian sendirian.
+在那儿，我有同伴，你们周末来看我，不就行了？” | Di sana aku punya teman; kalian datang menjengukku di akhir pekan, bukankah itu sudah cukup?"
+舅舅想了半天，说：“妈妈，只要您愿意，我们就支持。” | Paman berpikir lama, lalu berkata, "Ma, asalkan Mama mau, kami mendukung."
+! 做主 | zuòzhǔ | memutuskan sendiri
+! 打牌 | dǎpái | main kartu
+! 寂寞 | jìmò | kesepian
+
+下个星期，安妮和大文陪同太奶奶去养老院看了看。 | Minggu berikutnya, Ani dan Da Wen menemani Nenek Buyut melihat-lihat panti jompo.
+养老院比安妮想的好，房间干净，阳光很好，院子里种满了花。 | Panti jompo itu lebih baik daripada yang Ani bayangkan: kamarnya bersih, sinar mataharinya bagus, dan halamannya penuh tanaman bunga.
+负责人是一位五十多岁的女士，她说这里不只是养老的地方，也是交际的地方。 | Penanggung jawabnya seorang wanita berusia lima puluhan; dia berkata tempat ini bukan hanya tempat menghabiskan masa tua, tapi juga tempat bersosialisasi.
+很多老人刚来的时候不爱说话，住了一段时间，就交了很多朋友。 | Banyak orang tua yang waktu baru datang tidak suka bicara, tapi setelah tinggal beberapa waktu, mereka mendapat banyak teman.
+她还{hái}说，家属每个周末都可以来，平时也可以打视频电话。 | Dia juga berkata, anggota keluarga boleh datang setiap akhir pekan, dan sehari-hari juga boleh menelepon video.
+太奶奶在一个房间里坐了坐，看了看窗外，说：“就这儿吧。” | Nenek Buyut duduk sebentar di sebuah kamar, memandang ke luar jendela, lalu berkata, "Di sini saja."
+! 视频 | shìpín | video
+
+真正的大事在周日晚上。 | Peristiwa besar yang sesungguhnya terjadi pada Minggu malam.
+刘军在一家饭馆订了一个大房间，请了两家所有的亲属。 | Liu Jun memesan sebuah ruangan besar di sebuah restoran dan mengundang semua kerabat kedua keluarga.
+他的女朋友小雨是一位少儿_英文老师，长得很秀气，说话轻轻的。 | Pacarnya, Xiaoyu, seorang guru bahasa Inggris untuk anak-anak; wajahnya manis dan bicaranya lembut.
+她以为今天只是普通的家庭聚会，一点儿也不知道要发生什么。 | Dia mengira hari ini hanyalah pertemuan keluarga biasa, sama sekali tidak tahu apa yang akan terjadi.
+吃到一半，灯突然暗了，音乐响了起来。 | Di tengah makan, lampu tiba-tiba meredup dan musik mulai mengalun.
+刘军穿着军装走到小雨面前，单膝跪下，拿出了一枚戒指。 | Liu Jun berjalan dalam seragam militer ke hadapan Xiaoyu, berlutut dengan satu kaki, dan mengeluarkan sebuah cincin.
+他平时说话很快，这时候却紧张得有点儿结巴：“小雨，我……我是个军人，常常不在你身边。 | Biasanya dia bicara cepat, tapi saat itu dia begitu tegang sampai agak terbata-bata, "Xiaoyu, aku... aku seorang tentara, sering tidak ada di sisimu.
+可是我保证，这辈子只娶你一个人。你愿意嫁给我吗？” | Tapi aku berjanji, seumur hidup ini aku hanya akan menikahimu seorang. Maukah kamu menikah denganku?"
+小雨捂着嘴，眼泪一下子流了出来，半天才{cái}说出一个字：“愿意。” | Xiaoyu menutup mulutnya; air matanya langsung mengalir, lama sekali baru dia mengucapkan satu kata, "Mau."
+众人一起鼓掌，姑姑哭得比小雨还{hái}厉害。 | Semua orang bersama-sama bertepuk tangan, dan Bibi menangis lebih hebat daripada Xiaoyu.
+! 秀气 | xiùqi | manis, halus (rupa)
+! 聚会 | jùhuì | pertemuan
+! 军装 | jūnzhuāng | seragam militer
+! 单膝跪下 | dānxī guìxià | berlutut dengan satu kaki
+! 枚 | méi | kata satuan untuk cincin
+! 戒指 | jièzhi | cincin
+! 结巴 | jiēba | terbata-bata
+! 这辈子 | zhè bèizi | seumur hidup ini
+! 捂 | wǔ | menutupi (dengan tangan)
+
+两家人商量好了，先订婚，等刘军明年回来，再办婚礼。 | Kedua keluarga sepakat untuk bertunangan dulu, lalu menggelar pernikahan setelah Liu Jun pulang tahun depan.
+小雨的妈妈拉着姑姑的手说：“以后我们就是亲戚了，要多走动。” | Ibu Xiaoyu menggenggam tangan Bibi dan berkata, "Mulai sekarang kita sudah jadi kerabat, harus sering saling berkunjung."
+姑姑说：“那当然，以后两家就是一家人。” | Bibi berkata, "Tentu saja, mulai sekarang dua keluarga ini satu keluarga."
+太奶奶坐在最中间，看着这么多人，笑得特别开心。 | Nenek Buyut duduk di tengah-tengah, memandang begitu banyak orang, dan tertawa sangat gembira.
+她说：“我活了九十多年，最喜欢的就是这种日子：人多，热闹，有喜事。” | Dia berkata, "Aku sudah hidup lebih dari sembilan puluh tahun; yang paling kusukai adalah hari-hari seperti ini: banyak orang, ramai, ada kabar bahagia."
+! 走动 | zǒudòng | saling berkunjung
+
+回家的路上，安妮问大文：“你觉得婚姻是两个人的事，还{hái}是两家人的事？” | Dalam perjalanan pulang, Ani bertanya kepada Da Wen, "Menurutmu pernikahan itu urusan dua orang, atau urusan dua keluarga?"
+大文想了想：“在中国，大概是两家人的事吧。你看今天，人山人海的。” | Da Wen berpikir sejenak, "Di Tiongkok, mungkin urusan dua keluarga. Lihat saja hari ini, ramai sekali."
+安妮笑了：“在印度尼西亚也一样，我们结婚的时候，来了三百多个人，我一半都不认识。” | Ani tertawa, "Di Indonesia juga sama; waktu kita menikah, datang lebih dari tiga ratus orang, separuhnya tidak kukenal."
+“可是，”她又说，“我觉得每个人首先是一个个体，有自己的想法。 | "Tapi," katanya lagi, "menurutku setiap orang pertama-tama adalah seorang individu yang punya pikirannya sendiri.
+今天太奶奶说得对，家人再亲密，也应该先听听当事人怎么说。” | Hari ini Nenek Buyut benar: sedekat apa pun keluarga, tetap harus terlebih dulu mendengar apa kata orang yang bersangkutan."
+大文点点头，回头看了一眼后座。 | Da Wen mengangguk dan menoleh sekilas ke kursi belakang.
+山山抱着姑姑送的布娃娃，睡得正香。 | Shanshan sedang tidur nyenyak sambil memeluk boneka kain pemberian Bibi.
+安妮想，等这个小家伙长大了，她会有自己的想法，自己的婚姻，自己的家。 | Ani berpikir, kalau si kecil ini sudah besar, dia akan punya pikirannya sendiri, pernikahannya sendiri, keluarganya sendiri.
+到那时候，她一定要记住今天：先问问山山自己怎么想。 | Ketika saat itu tiba, dia pasti harus ingat hari ini: tanyakan dulu apa pendapat Shanshan sendiri.
+! 当事人 | dāngshìrén | orang yang bersangkutan
+! 后座 | hòuzuò | kursi belakang
+! 布 | bù | kain
+? Apa pekerjaan Liu Jun? | *Tentara | Guru bahasa Inggris | Dokter | Pedagang
+? Mengapa Nenek Buyut ingin tinggal di panti jompo? | *Dia takut kesepian dan ingin punya teman | Rumahnya akan dijual | Anak-anaknya memaksanya | Dia sakit parah
+? Apa yang terjadi pada Minggu malam di restoran? | *Liu Jun melamar Xiaoyu | Nenek Buyut berulang tahun | Bibi dan Paman bertengkar | Ani mengumumkan kehamilan
