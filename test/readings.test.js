@@ -19,7 +19,7 @@ test('kata-kata tiap kalimat membentuk kalimatnya dan semua hanzi berpinyin', ()
     for (const s of p.ps.flat()) {
       const [zh, words, tr] = s;
       assert.equal(words.map((w) => w[0]).join(''), zh, `${p.id}: ${zh}`);
-      for (const [w, pin] of words) if (han.test(w)) assert.match(pin, /[a-zü]/i, `${p.id}: ${w}`);
+      for (const [w, pin] of words) if (han.test(w)) assert.match(pin, /\p{L}/u, `${p.id}: ${w}`); // è (饿) is pinyin too
       assert.ok(tr && !han.test(tr), `${p.id}: terjemahan ${zh}`);
     }
   }
