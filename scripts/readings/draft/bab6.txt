@@ -6430,3 +6430,129 @@
 ? Mengapa Kakek awalnya enggan membuat layang-layang? | *Ayahnya yang dulu mengajarinya sudah meninggal | Dia tidak punya bambu | Dokter melarangnya | Dia tidak suka festival
 ? Mengapa Da Wen tidak mengambil alih kedai kopi tua itu? | *Uang perusahaan harus didahulukan untuk proyek desa | Lokasinya buruk | Pemiliknya menolak | Pamannya melarang
 ? Apa yang dilakukan Shanshan saat angin kencang datang? | *Memberikan layang-layang cadangan kepada anak yang menangis | Pulang ke rumah | Memotong talinya | Mengambil layang-layang dari danau
+
+@ b6-42 | 两种蜡染 | Dua Batik
+九月，小美给安妮打电话，说她想办一个小小的画展。 | Bulan September, Xiaomei menelepon Ani, katanya dia ingin mengadakan pameran lukisan kecil-kecilan.
+小美从印尼回来以后，在一所小学教美术，课不多，可是她觉得生活有点儿单调。 | Sepulang dari Indonesia, Xiaomei mengajar seni rupa di sebuah sekolah dasar; jam pelajarannya tidak banyak, tetapi dia merasa hidupnya agak monoton.
+在印尼的那一年，她跟一位老师学了蜡染，回国以后又去贵州住了一个月，向当地的苗族老奶奶学习。 | Selama setahun di Indonesia, dia belajar membatik dari seorang guru, dan setelah pulang dia tinggal sebulan di Guizhou untuk belajar dari nenek-nenek suku Miao setempat.
+“印尼的蜡染和贵州的蜡染，大致的方法是一样的，可是图案和颜色完全不一样。我想把两种放在一起，让大家看一看。” | "Batik Indonesia dan batik Guizhou secara garis besar caranya sama, tetapi motif dan warnanya sama sekali berbeda. Aku ingin menaruh keduanya berdampingan supaya orang bisa melihatnya."
+安妮听了很感兴趣，马上答应帮她找地方。 | Ani sangat tertarik mendengarnya dan langsung berjanji membantu mencarikan tempat.
+! 小美 | Xiǎoměi | Xiaomei (nama orang)
+! 安妮 | Ānnī | Ani (nama orang)
+! 画展 | huàzhǎn | pameran lukisan
+! 印尼 | Yìnní | Indonesia
+! 所 | suǒ | kata satuan untuk sekolah
+! 美术 | měishù | seni rupa
+! 蜡染 | làrǎn | batik
+! 贵州 | Guìzhōu | Guizhou
+! 当地 | dāngdì | setempat
+! 苗族 | Miáozú | suku Miao
+! 图案 | tú'àn | motif
+
+小美把她的作品大致分成了两类。 | Xiaomei membagi karyanya secara garis besar menjadi dua jenis.
+贵州的蜡染多用蓝的和白的，图案常常是鸟、鱼和花，看起来很简单，却非常和谐。 | Batik Guizhou kebanyakan memakai biru dan putih, motifnya sering burung, ikan, dan bunga; tampak sederhana, tetapi sangat harmonis.
+印尼的蜡染颜色多元得多，有红的、黄的，也有咖啡的颜色，有的图案很古典，是几百年前宫里用的，有的却很抽象，只有一些线和点。 | Warna batik Indonesia jauh lebih beragam, ada merah, kuning, juga warna cokelat kopi; sebagian motifnya sangat klasik, dipakai di keraton ratusan tahun lalu, sebagian lagi sangat abstrak, hanya berupa garis dan titik.
+她发现很多图案都是对称的，左边一只鸟，右边就有一只对应的鸟，中间再画一棵树。 | Dia menemukan banyak motif yang simetris: di kiri ada seekor burung, di kanan ada burung pasangannya, dan di tengah digambar sebatang pohon.
+“这是很典型的设计，”她说，“两个地方的人从来没有见过面，却都喜欢对称，你说奇怪不奇怪？” | "Ini rancangan yang sangat khas," katanya, "orang di dua tempat itu tidak pernah bertemu, tapi sama-sama menyukai simetri. Aneh, kan?"
+最让安妮吃惊的是一块很旧的布，上面画着一只鸡。 | Yang paling mengejutkan Ani adalah sehelai kain yang sangat tua, bergambar seekor ayam.
+这只鸡是公的，尾巴又长又尖，样子很神气。 | Ayam itu jantan, ekornya panjang dan runcing, tampak gagah.
+这块布是小美在印尼的老师送给她的，已经有一百多年了，非常贵重，在市场上很罕见。 | Kain ini hadiah dari guru Xiaomei di Indonesia, usianya sudah lebih dari seratus tahun, sangat berharga, dan langka di pasaran.
+画它的人技术非常高超，每一条线都一样细，好像是用机器画的。 | Orang yang melukisnya sangat mahir; setiap garisnya sama tipis, seolah dilukis dengan mesin.
+因为太旧，布已经很脆弱了，手一碰就可能破。 | Karena terlalu tua, kainnya sudah sangat rapuh; tersentuh tangan saja bisa robek.
+! 鸟 | niǎo | burung
+! 宫 | gōng | keraton, istana
+! 线 | xiàn | garis
+! 棵 | kē | kata satuan untuk pohon
+! 布 | bù | kain
+! 鸡 | jī | ayam
+! 神气 | shénqì | gagah
+! 碰 | pèng | menyentuh
+! 破 | pò | robek
+
+办画展比小美想象的艰难得多。 | Mengadakan pameran jauh lebih sulit daripada yang dibayangkan Xiaomei.
+学校旁边的文化中心同意借给她一个小房间，可是房间里灯光很暗，四面墙都是白的，又单调又空。 | Pusat kebudayaan di sebelah sekolah setuju meminjamkan sebuah ruangan kecil, tetapi lampunya redup, keempat dindingnya putih, monoton dan kosong.
+作品的框子都很沉重，有的要两个人才搬得动。 | Bingkai karya-karyanya semua berat, ada yang baru bisa diangkat oleh dua orang.
+为了保护那块老布，安妮的学生迪拉建议做一个坚固的玻璃柜子，上面再加一把锁。 | Untuk melindungi kain tua itu, Dila, mahasiswi Ani, menyarankan membuat lemari kaca yang kokoh, lalu diberi gembok.
+迪拉是印尼人，从小就看妈妈穿蜡染的衣服，她说小美的作品是“地道的印尼味道”。 | Dila orang Indonesia, sejak kecil melihat ibunya memakai baju batik; katanya karya Xiaomei punya "rasa Indonesia yang asli".
+小美的基础其实很薄弱，她不是专业学画的，很多地方都是自己慢慢学出来的。 | Dasar Xiaomei sebenarnya lemah; dia bukan lulusan seni lukis, banyak hal dia pelajari sendiri pelan-pelan.
+她在小学教的也只是初等美术，可是她很认真，每天下了课都在练习。 | Yang dia ajarkan di SD pun hanya seni rupa tingkat dasar, tetapi dia sangat tekun, setiap hari sepulang mengajar dia berlatih.
+“常规的画展都是把画挂在墙上，”她说，“我想让大家自己动手。” | "Pameran biasa itu lukisannya digantung di dinding," katanya, "aku ingin pengunjung mencoba sendiri."
+于是她又准备了一张横着放的长桌子，让观众可以在上面试一下画蜡。 | Maka dia menyiapkan sebuah meja panjang yang diletakkan melintang, supaya pengunjung bisa mencoba melukis dengan malam di atasnya.
+! 文化 | wénhuà | kebudayaan
+! 中心 | zhōngxīn | pusat
+! 暗 | àn | redup
+! 墙 | qiáng | dinding
+! 框子 | kuàngzi | bingkai
+! 迪拉 | Dílā | Dila (nama orang)
+! 玻璃 | bōli | kaca
+! 柜子 | guìzi | lemari
+! 锁 | suǒ | gembok
+! 蜡 | là | malam (lilin batik)
+
+画展第一天，天气特别恶劣，下着大雨，刮着大风。 | Pada hari pertama pameran, cuacanya sangat buruk, hujan deras dan angin kencang.
+小美匆匆地赶到文化中心，衣服都湿了。 | Xiaomei bergegas ke pusat kebudayaan, bajunya basah kuyup.
+因为出门太匆忙，她连伞都忘了带。 | Karena keluar rumah terlalu terburu-buru, payung pun lupa dia bawa.
+结果刚开门半个小时，整个楼就停电了，房间里黑得什么也看不见。 | Ternyata baru setengah jam dibuka, seluruh gedung mati listrik, dan ruangan begitu gelap sampai tidak terlihat apa pun.
+在黑暗中，来看画展的人有的往外走，有的找手机，现场一下子变得很混乱。 | Dalam kegelapan, sebagian pengunjung berjalan keluar, sebagian mencari ponsel, dan suasana mendadak kacau.
+迪拉反应很快，她大声说：“大家别动，小心玻璃！”又让每个人打开手机的灯。 | Dila bereaksi cepat; dia berseru, "Semua jangan bergerak, hati-hati kaca!" lalu meminta semua orang menyalakan lampu ponsel.
+几十个小小的灯光分散在房间的各个地方，照在蜡染上，图案好像活了一样。 | Puluhan cahaya kecil tersebar di seluruh penjuru ruangan, menyinari batik, dan motifnya seakan hidup.
+大家安静下来以后，反而觉得这样看很有意思。 | Setelah semua tenang, justru mereka merasa melihat dengan cara ini sangat menarik.
+一位老人说：“我年轻的时候，村里晚上也没有电，大家就是在这样的灯光下画画的。” | Seorang lansia berkata, "Waktu aku muda, di desa malam hari juga tidak ada listrik; orang-orang melukis di bawah cahaya seperti ini."
+! 刮 | guā | (angin) bertiup
+! 湿 | shī | basah
+! 楼 | lóu | gedung
+! 停电 | tíngdiàn | mati listrik
+! 现场 | xiànchǎng | lokasi, suasana di tempat
+! 照 | zhào | menyinari
+
+第二天，一位参观的大学生把那天晚上的照片发到了网上，很快就出名了。 | Hari berikutnya, seorang mahasiswa pengunjung mengunggah foto malam itu ke internet, dan foto itu segera terkenal.
+很多人在下面留言，说这是“最浪漫的画展”。 | Banyak orang berkomentar di bawahnya, menyebutnya "pameran paling romantis".
+当然也有负面的评论，有人说停电说明组织得不规范，还{hái}有人用很极端的语言批评小美“不懂中国文化”。 | Tentu ada juga komentar negatif; ada yang bilang mati listrik menunjukkan penyelenggaraannya tidak sesuai standar, bahkan ada yang memakai bahasa ekstrem mengkritik Xiaomei "tidak paham budaya Tiongkok".
+小美看了很难过，一开始她只是被动地解释，一条一条地回复，后来越写越累。 | Xiaomei sedih membacanya; awalnya dia hanya menjelaskan secara pasif, membalas satu per satu, lalu makin lama makin lelah.
+安妮对她说：“别人怎么说，你控制不了。你要做的，是把自己的作品做好。” | Ani berkata kepadanya, "Apa yang orang lain katakan tidak bisa kamu kendalikan. Yang perlu kamu lakukan adalah membuat karyamu sebaik-baiknya."
+小美想了想，把那些评论都放在一边，开始关注画展的新动态：每天来了多少人，大家最喜欢哪一件作品。 | Xiaomei berpikir sejenak, menyingkirkan komentar-komentar itu, dan mulai memperhatikan perkembangan terbaru pameran: berapa orang datang tiap hari, karya mana yang paling disukai.
+! 留言 | liúyán | berkomentar
+! 浪漫 | làngmàn | romantis
+! 评论 | pínglùn | komentar
+! 组织 | zǔzhī | menyelenggarakan
+! 批评 | pīpíng | mengkritik
+! 回复 | huífù | membalas
+
+那个星期六，安妮带山山来了。 | Sabtu itu, Ani datang membawa Shanshan.
+山山对那只公的鸡特别感兴趣，问它为什么“穿得这么漂亮”。 | Shanshan sangat tertarik pada ayam jantan itu, dan bertanya kenapa ia "berpakaian secantik ini".
+小美告诉她，在印尼和中国的很多地方，鸡都代表早上和希望，因为它一叫，黑暗就过去了。 | Xiaomei memberitahunya, di banyak tempat di Indonesia dan Tiongkok, ayam melambangkan pagi dan harapan, karena begitu ia berkokok, kegelapan pun berlalu.
+山山在长桌子上也画了一只鸡，颜色搭配得乱七八糟，红色的旁边是绿色，却很有精神。 | Shanshan juga menggambar seekor ayam di meja panjang; padu padan warnanya berantakan, merah di samping hijau, tetapi tampak bersemangat.
+小美说这是她见过最“多元”的鸡，把它挂在了门口。 | Xiaomei bilang itu ayam paling "beragam" yang pernah dia lihat, lalu menggantungnya di pintu masuk.
+! 山山 | Shānshan | Shanshan (nama orang)
+! 代表 | dàibiǎo | melambangkan
+! 乱七八糟 | luànqībāzāo | berantakan
+! 精神 | jīngshen | semangat
+
+画展本来只打算办一个星期，后来因为人太多，又延长了两个星期。 | Pameran semula hanya direncanakan seminggu, tetapi karena pengunjungnya banyak, diperpanjang dua minggu lagi.
+那段时间小美非常繁忙，白天上课，晚上看画展，周末还{hái}要给孩子们讲蜡染。 | Selama itu Xiaomei sangat sibuk: siang mengajar, malam menjaga pameran, akhir pekan masih harus menjelaskan batik kepada anak-anak.
+她说，虽然累，但这是她回国以后过得最充实的一个月。 | Katanya, meski lelah, itulah bulan paling berisi sejak dia pulang ke tanah air.
+画展结束以后，一家博物馆的人找到她，说他们正在计划一个宏大的项目，要介绍东南亚和中国西南的手工艺，想请她参加。 | Setelah pameran selesai, orang dari sebuah museum menemuinya; mereka sedang merencanakan proyek besar untuk memperkenalkan kerajinan tangan Asia Tenggara dan Tiongkok barat daya, dan ingin mengajaknya ikut.
+现在网上买东西很便捷，很多人都买机器印的“蜡染”，可是纯手工的蜡染越来越少了。 | Sekarang belanja daring sangat praktis, banyak orang membeli "batik" cetakan mesin, tetapi batik yang murni buatan tangan makin lama makin sedikit.
+博物馆希望通过这个项目，让这些手工艺能够持久地传下去。 | Museum berharap lewat proyek ini kerajinan tangan tersebut dapat diwariskan secara langgeng.
+双方初步谈了一次，大致定下了明年春天举办。 | Kedua pihak sudah berbicara secara pendahuluan, dan secara garis besar disepakati akan diadakan musim semi tahun depan.
+! 延长 | yáncháng | memperpanjang
+! 博物馆 | bówùguǎn | museum
+! 东南亚 | Dōngnányà | Asia Tenggara
+! 西南 | xīnán | barat daya
+! 手工艺 | shǒugōngyì | kerajinan tangan
+! 机器 | jīqì | mesin
+! 印 | yìn | mencetak
+! 手工 | shǒugōng | buatan tangan
+
+回家的路上，小美对安妮说，她以前总觉得自己的路很窄，现在才发现前面的世界这么广阔。 | Dalam perjalanan pulang, Xiaomei berkata kepada Ani bahwa dulu dia selalu merasa jalannya sempit, baru sekarang dia sadar dunia di depannya begitu luas.
+安妮说：“你的基础也要继续巩固。明年寒假，你再去一次贵州吧，路费我们来想办法。” | Ani berkata, "Dasarmu juga perlu terus diperkuat. Liburan musim dingin tahun depan, pergilah lagi ke Guizhou; ongkos perjalanannya biar kami yang carikan."
+小美笑着点点头，这几个星期压在心上的那块沉重的石头，终于放下了。 | Xiaomei tersenyum dan mengangguk; batu berat yang menindih hatinya selama beberapa minggu ini akhirnya terlepas.
+! 窄 | zhǎi | sempit
+! 寒假 | hánjià | liburan musim dingin
+! 路费 | lùfèi | ongkos perjalanan
+! 压 | yā | menindih
+! 石头 | shítou | batu
+
+? Apa yang ingin ditunjukkan Xiaomei lewat pamerannya? | *Perbedaan dan persamaan batik Indonesia dan Guizhou | Lukisan klasik Tiongkok | Foto-foto perjalanannya | Karya murid-muridnya
+? Apa yang terjadi pada hari pertama pameran? | *Mati listrik, lalu pengunjung memakai lampu ponsel | Kain tua itu dicuri | Tidak ada pengunjung | Pameran dibatalkan
+? Apa tawaran museum kepada Xiaomei? | *Ikut proyek besar tentang kerajinan tangan | Menjual kain tua itu | Menjadi direktur museum | Mengajar di universitas
