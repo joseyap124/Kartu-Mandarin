@@ -7339,3 +7339,149 @@
 ? Apa topik penelitian Ani di Semarang? | *Kata serapan bahasa Tionghoa dalam bahasa Indonesia | Sejarah perdagangan kopi | Arsitektur rumah tua | Musik tradisional Jawa
 ? Bagaimana Ani bisa memulai pekerjaannya walau kopernya tidak sampai? | *Teman Hasan meminjamkan laptop dan alat perekam | Dia membeli peralatan baru | Kakek membawa laptop cadangan | Dia menunda pekerjaannya
 ? Mengapa nenek berusia 88 tahun itu menangis? | *Pertama kali mendengar orang luar memanggil "mama" dalam bahasa leluhurnya | Kopernya hilang | Rumahnya akan dirobohkan | Dia teringat cucunya di Beijing
+
+@ b6-48 | 报告 | Presentasi
+四月底，北京有一个为期三天的国际语言学会议，安妮被邀请在会上做一个报告，讲她在三宝垄的研究。 | Akhir April, di Beijing diadakan konferensi linguistik internasional selama tiga hari, dan Ani diundang memberikan presentasi tentang penelitiannya di Semarang.
+从三宝垄回来以后，她一直在整理录音，到上个星期为止，五百多个词已经全部整理好了。 | Sejak pulang dari Semarang, dia terus merapikan rekaman; sampai minggu lalu, lebih dari lima ratus kata sudah selesai dirapikan seluruhnya.
+她把这些词分成了两类：前者是生活里每天都用的词，比如吃的、用的；后者是只有老人才{cái}知道的词，比如老的节日和家里人之间的称呼。 | Dia membagi kata-kata itu menjadi dua jenis: yang pertama kata-kata yang dipakai sehari-hari, misalnya untuk makanan dan barang; yang terakhir kata-kata yang hanya diketahui orang tua, misalnya hari raya lama dan sebutan antaranggota keluarga.
+她发现，前者在年轻人中的使用率仍旧很高，后者却日益减少，再过二十年，可能就没有人会说了。 | Dia mendapati tingkat penggunaan jenis pertama di kalangan anak muda masih tinggi, sedangkan jenis kedua makin hari makin berkurang; dua puluh tahun lagi, mungkin tak ada lagi yang bisa mengucapkannya.
+! 北京 | Běijīng | Beijing
+! 国际 | guójì | internasional
+! 语言学 | yǔyánxué | linguistik
+! 会议 | huìyì | konferensi
+! 安妮 | Ānnī | Ani (nama orang)
+! 邀请 | yāoqǐng | mengundang
+! 报告 | bàogào | presentasi, laporan
+! 三宝垄 | Sānbǎolǒng | Semarang
+! 研究 | yánjiū | penelitian
+! 整理 | zhěnglǐ | merapikan
+! 录音 | lùyīn | rekaman
+! 节日 | jiérì | hari raya
+! 称呼 | chēnghu | sebutan, panggilan
+! 使用 | shǐyòng | penggunaan
+! 减少 | jiǎnshǎo | berkurang
+
+准备报告的那几个星期，安妮每天都工作到很晚。 | Selama beberapa minggu menyiapkan presentasi, Ani bekerja sampai larut malam setiap hari.
+大文明明自己的公司也很忙，却默默地把家里的事都接了过去：早上送山山去幼儿园，晚上给她讲故事。 | Padahal perusahaan Da Wen sendiri juga sangat sibuk, tetapi diam-diam dia mengambil alih semua urusan rumah: pagi mengantar Shanshan ke TK, malam membacakan cerita untuknya.
+山山听说妈妈要去开会，非要跟着去：“人家也想听嘛！” | Mendengar mamanya akan pergi ke konferensi, Shanshan bersikeras ikut, "Aku juga mau dengar dong!"
+安妮说会场里小孩子不能进去，山山就不高兴了，一整天都不肯跟妈妈说话。 | Ani bilang anak kecil tidak boleh masuk ke ruang konferensi, dan Shanshan pun merajuk; seharian dia tidak mau berbicara dengan mamanya.
+后来大文想了一个办法：会议有实时的网上直播，山山可以在家里看。 | Kemudian Da Wen mendapat ide: konferensi itu punya siaran langsung daring secara real-time, jadi Shanshan bisa menontonnya di rumah.
+山山这才{cái}高兴起来，还{hái}偷偷地练习了好几遍闽南话的“豆腐”，说要在电视前面给妈妈加油。 | Barulah Shanshan gembira lagi, bahkan diam-diam berlatih mengucapkan "tahu" dalam bahasa Hokkien berkali-kali, katanya untuk menyemangati mamanya di depan layar.
+! 大文 | Dàwén | Da Wen (nama orang)
+! 山山 | Shānshan | Shanshan (nama orang)
+! 幼儿园 | yòu'éryuán | taman kanak-kanak
+! 非要 | fēiyào | bersikeras
+! 会场 | huìchǎng | ruang konferensi
+! 直播 | zhíbō | siaran langsung
+! 遍 | biàn | kali
+! 闽南话 | Mǐnnánhuà | bahasa Hokkien
+! 加油 | jiāyóu | menyemangati
+
+会议的第一天，来了三百多位学者，有中国的，也有东南亚和欧洲的。 | Pada hari pertama konferensi, datang lebih dari tiga ratus akademisi, dari Tiongkok, Asia Tenggara, dan Eropa.
+安妮的报告安排在第二天_上午，虽然她准备得很充分，可是站在台上的时候，仍旧难免有点儿紧张。 | Presentasi Ani dijadwalkan pada pagi hari kedua; meski persiapannya sangat matang, ketika berdiri di panggung dia tetap tak terhindarkan agak gugup.
+她的报告虽只有二十_分钟，内容却很丰富。 | Presentasinya walau hanya dua puluh menit, isinya sangat kaya.
+她借助录音和照片，把三宝垄老人们的声音放给大家听。 | Dengan bantuan rekaman dan foto, dia memperdengarkan suara para orang tua di Semarang kepada hadirin.
+当大家听到那位八十八岁的老太太用闽南话一个一个地念出那些词的时候，会场里极为安静。 | Ketika hadirin mendengar nenek berusia delapan puluh delapan tahun itu mengucapkan kata-kata itu satu per satu dalam bahasa Hokkien, ruang konferensi sangat hening.
+接着，她又放了一段录像：老太太听到“妈妈”以后哭了起来，有几位学者也不禁擦了擦眼睛。 | Lalu dia memutar sebuah rekaman video: nenek itu menangis setelah mendengar kata "mama", dan beberapa akademisi pun tak kuasa mengusap mata.
+她说，上述这些词虽然很小，却记录了几百年来两个民族怎么一起生活；如果不加以保护，它们就会跟老人们一起消失。 | Katanya, kata-kata tersebut di atas meski kecil, merekam bagaimana dua bangsa hidup bersama selama ratusan tahun; jika tidak dilindungi, kata-kata itu akan lenyap bersama para orang tua.
+“我希望我们能率先建立一个借词的数据库，进而让更多的年轻人了解自己的历史。” | "Saya berharap kita bisa memelopori pembangunan basis data kata serapan, lalu lebih jauh lagi membuat lebih banyak anak muda memahami sejarah mereka sendiri."
+跟别的报告比，安妮的报告较为特别，因为大家听到的不只是数字，还{hái}有人的声音。 | Dibandingkan presentasi lain, presentasi Ani cukup istimewa, karena yang didengar hadirin bukan hanya angka, tetapi juga suara manusia.
+报告结束以后，掌声接连响了好几次。 | Setelah presentasi selesai, tepuk tangan bergemuruh berturut-turut beberapa kali.
+也有一位老教授提出了不同的看法。 | Ada juga seorang profesor tua yang mengajukan pandangan berbeda.
+他说，语言本来就是会变的，旧词消失、新词出现，是很自然的事，我们有没有必要花这么多力气去保护？ | Katanya, bahasa memang pada dasarnya berubah; kata lama lenyap dan kata baru muncul itu hal yang wajar, jadi perlukah kita mengerahkan tenaga sebesar ini untuk melindunginya?
+安妮想了想，回答说：“您说得对，语言一定会变。我们所做的，不是不让它变，而是在它变以前，把它原来的样子记下来。 | Ani berpikir sejenak, lalu menjawab, "Anda benar, bahasa pasti berubah. Yang kami lakukan bukan mencegahnya berubah, melainkan mencatat wujud aslinya sebelum ia berubah.
+就像我们给孩子拍照片，不是为了不让他们长大，而是为了将来还{hái}能记得他们小时候的样子。” | Seperti kita memotret anak-anak, bukan supaya mereka tidak tumbuh besar, melainkan supaya kelak kita masih ingat rupa mereka waktu kecil."
+老教授听了，笑着点点头，第一个开始鼓掌。 | Profesor tua itu mendengarnya, tersenyum dan mengangguk, lalu menjadi orang pertama yang bertepuk tangan.
+! 教授 | jiàoshòu | profesor
+! 自然 | zìrán | wajar
+! 必要 | bìyào | perlu
+! 力气 | lìqi | tenaga
+! 拍照片 | pāi zhàopiàn | memotret
+! 将来 | jiānglái | kelak
+! 鼓掌 | gǔzhǎng | bertepuk tangan
+! 学者 | xuézhě | akademisi
+! 东南亚 | Dōngnányà | Asia Tenggara
+! 欧洲 | Ōuzhōu | Eropa
+! 充分 | chōngfèn | matang, cukup
+! 台 | tái | panggung
+! 紧张 | jǐnzhāng | gugup
+! 丰富 | fēngfù | kaya
+! 老太太 | lǎotàitai | nenek, wanita tua
+! 念 | niàn | mengucapkan
+! 录像 | lùxiàng | rekaman video
+! 擦 | cā | mengusap
+! 记录 | jìlù | merekam, mencatat
+! 民族 | mínzú | bangsa
+! 消失 | xiāoshī | lenyap
+! 建立 | jiànlì | membangun
+! 借词 | jiècí | kata serapan
+! 数据库 | shùjùkù | basis data
+! 了解 | liǎojiě | memahami
+! 数字 | shùzì | angka
+! 掌声 | zhǎngshēng | tepuk tangan
+! 响 | xiǎng | berbunyi
+
+提问的时候，一位叫丽娜的年轻女学者站了起来，说她是从三宝垄来的，现在在新加坡读博士。 | Pada sesi tanya jawab, seorang akademisi muda perempuan bernama Lina berdiri dan berkata dia berasal dari Semarang dan sekarang sedang menempuh S3 di Singapura.
+她说：“你录音里的那位老太太，恰好是我的外婆。” | Katanya, "Nenek dalam rekaman Anda kebetulan adalah nenek saya."
+会场里顿时响起了一片声音，大家都转过头去看她。 | Ruang konferensi seketika riuh, dan semua orang menoleh memandangnya.
+原来，她这次本来不打算来北京，可是在会议的名单上看到了一个关于三宝垄的报告，就特地改了机票。 | Ternyata, dia semula tidak berniat datang ke Beijing, tetapi melihat ada presentasi tentang Semarang dalam daftar acara konferensi, jadi dia khusus mengubah tiket pesawatnya.
+她说，就算只为了听这一个报告，这一次也值得。 | Katanya, sekalipun hanya untuk mendengar presentasi ini, perjalanan kali ini tetap sepadan.
+她还{hái}告诉安妮，自从安妮走了以后，外婆每天都在练习用普通话说“妈妈”，说下次见面的时候要说给安妮听。 | Dia juga memberi tahu Ani bahwa sejak Ani pergi, neneknya setiap hari berlatih mengucapkan "mama" dalam bahasa Mandarin, katanya ingin mengucapkannya untuk Ani saat bertemu lagi.
+会议结束以后，两个人一起去吃饭，一直聊到很晚，最后决定合作，把这个研究继续做下去。 | Setelah konferensi berakhir, keduanya makan bersama dan mengobrol sampai larut, lalu memutuskan bekerja sama melanjutkan penelitian ini.
+第三天的会议结束得比较早，安妮带丽娜去了胡同里的“老地方”咖啡馆。 | Konferensi hari ketiga selesai lebih awal, dan Ani mengajak Lina ke kedai kopi "Tempat Lama" di gang.
+秦老板听说她是从三宝垄来的，特地给她冲了一杯云南咖啡，又问了她很多关于印尼咖啡的问题。 | Pak Qin mendengar dia berasal dari Semarang, lalu khusus menyeduhkan secangkir kopi Yunnan untuknya dan menanyakan banyak hal tentang kopi Indonesia.
+丽娜说，她外婆每天早上都要喝一杯很甜的咖啡，一边喝一边听收音机里的老歌，几十年来一天都没有变过。 | Lina bercerita, setiap pagi neneknya harus minum secangkir kopi yang sangat manis sambil mendengarkan lagu-lagu lama di radio, dan selama puluhan tahun tidak pernah berubah sehari pun.
+她上楼看了那些被火烧过的档案，又看了看墙上留下的黑色痕迹，说：“这里跟我的研究很像，每一件旧东西后面，都有一个人的故事。” | Dia naik ke lantai atas melihat arsip-arsip yang pernah terbakar, lalu memandang bekas hitam di dinding, dan berkata, "Tempat ini mirip penelitianku; di balik setiap benda tua, ada cerita seseorang."
+临走的时候，秦老板送了她一包咖啡豆，让她带回去给外婆尝一尝。 | Saat berpamitan, Pak Qin memberinya sebungkus biji kopi untuk dibawa pulang dan dicicipi neneknya.
+! 丽娜 | Lìnà | Lina (nama orang)
+! 胡同 | hútòng | gang
+! 咖啡馆 | kāfēiguǎn | kedai kopi
+! 秦 | Qín | Qin (nama keluarga)
+! 老板 | lǎobǎn | pemilik toko
+! 冲 | chōng | menyeduh
+! 杯 | bēi | kata satuan untuk cangkir
+! 云南 | Yúnnán | Yunnan
+! 印尼 | Yìnní | Indonesia
+! 甜 | tián | manis
+! 收音机 | shōuyīnjī | radio
+! 烧 | shāo | membakar
+! 档案 | dàng'àn | arsip
+! 墙 | qiáng | dinding
+! 痕迹 | hénjì | bekas, jejak
+! 临 | lín | menjelang
+! 包 | bāo | bungkus
+! 咖啡豆 | kāfēidòu | biji kopi
+! 尝 | cháng | mencicipi
+! 提问 | tíwèn | sesi tanya jawab
+! 新加坡 | Xīnjiāpō | Singapura
+! 博士 | bóshì | (program) doktor, S3
+! 外婆 | wàipó | nenek (dari pihak ibu)
+! 顿时 | dùnshí | seketika
+! 名单 | míngdān | daftar
+! 机票 | jīpiào | tiket pesawat
+! 值得 | zhíde | sepadan
+! 普通话 | pǔtōnghuà | bahasa Mandarin standar
+! 合作 | hézuò | bekerja sama
+
+那天晚上回到家，山山已经睡了。 | Malam itu, ketika Ani sampai di rumah, Shanshan sudah tidur.
+大文说，她看直播的时候特认真，妈妈讲到一半，她就偷偷跑回房间，拿出一张纸，画了一个站在台上的妈妈。 | Da Wen bercerita, Shanshan menonton siaran langsung dengan sangat serius; ketika mamanya sampai di tengah presentasi, dia diam-diam lari ke kamar, mengambil selembar kertas, dan menggambar mamanya berdiri di panggung.
+画的下面，她让爸爸帮她写了几个字：“妈妈，你讲得特好。” | Di bawah gambar itu, dia meminta ayahnya menuliskan beberapa kata: "Mama, presentasimu bagus sekali."
+桌子上还{hái}有一束花，是大文特意买的，他说这是“家里的掌声”。 | Di meja juga ada seikat bunga yang sengaja dibeli Da Wen; katanya itu "tepuk tangan dari rumah".
+安妮看着这张画，觉得这几个月所有的辛苦，总算是有了回报。 | Ani memandangi gambar itu dan merasa semua jerih payah beberapa bulan ini akhirnya bisa dibilang terbayar.
+! 束 | shù | ikat
+! 辛苦 | xīnkǔ | jerih payah
+! 总算 | zǒngsuàn | akhirnya
+! 回报 | huíbào | balasan, ganjaran
+
+第二天早上，山山一睁开眼睛就问：“妈妈，那些外国的叔叔阿姨都听懂了吗？” | Keesokan paginya, begitu membuka mata Shanshan langsung bertanya, "Mama, om dan tante dari luar negeri itu semuanya mengerti?"
+安妮说：“听懂啦。” | Ani menjawab, "Mengerti, kok."
+山山想了想，又说：“即便他们听不懂，看到那个奶奶哭，也会明白的嘛。” | Shanshan berpikir sejenak, lalu berkata, "Sekalipun mereka tidak mengerti, melihat nenek itu menangis, mereka pasti paham juga, kan."
+安妮愣了一下，女儿说的，恰恰是她在报告里最想说的东西：语言所带来的，不只是意思，还{hái}有感情。 | Ani tertegun sejenak; apa yang dikatakan putrinya justru hal yang paling ingin dia sampaikan dalam presentasinya: apa yang dibawa oleh bahasa bukan hanya makna, tetapi juga perasaan.
+! 睁 | zhēng | membuka (mata)
+! 叔叔 | shūshu | om
+! 阿姨 | āyí | tante
+! 愣 | lèng | tertegun
+
+? Bagaimana Ani membagi kata-kata yang dia kumpulkan? | *Kata sehari-hari dan kata yang hanya diketahui orang tua | Kata benda dan kata kerja | Kata Jawa dan kata Sunda | Kata lama dan kata asing
+? Siapa akademisi muda yang berdiri saat sesi tanya jawab? | *Cucu nenek dalam rekaman Ani | Mahasiswa Ani di Beijing | Teman Hasan | Dosen dari Eropa
+? Apa yang dilakukan Shanshan saat menonton siaran langsung? | *Diam-diam menggambar mamanya di panggung | Tertidur di sofa | Menelepon Kakek | Pergi ke ruang konferensi
