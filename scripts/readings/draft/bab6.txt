@@ -3290,3 +3290,167 @@
 ? Mengapa keluarga Bibi sangat tegang? | *Pasukan Liu Jun berada dekat kota yang dilanda topan | Xiaoyu sakit | Rumah Bibi kebanjiran | Liu Jun akan pindah ke luar negeri
 ? Apa yang dibawa kakek tua saat dipindahkan? | *Kura-kura yang dipeliharanya tiga puluh tahun | Seekor kucing | Uang tabungannya | Foto keluarga
 ? Mengapa Mantou tidak bisa menangkap tikus lagi? | *Shanshan menggantung lonceng di lehernya | Dia sudah terlalu tua | Tikusnya sudah habis | Dia sakit
+
+@ b6-24 | 新来的迪拉 | Dila yang Baru Datang
+九月，新学期开始了。 | Bulan September, semester baru dimulai.
+这学期，安妮的学院来了一个印尼的交换学生，叫迪拉，十九岁，是第一次离开家。 | Semester ini, fakultas Ani kedatangan seorang mahasiswa pertukaran dari Indonesia bernama Dila, sembilan belas tahun, dan baru pertama kali meninggalkan rumah.
+学院让安妮关心一下她的生活，因为她是印尼人，又会说中文。 | Fakultas meminta Ani memperhatikan kehidupannya, karena Ani orang Indonesia dan bisa berbahasa Mandarin.
+安妮去机场接她的时候，迪拉一个人站在出口，拉着两个很大的箱子，脸上全是不安。 | Ketika Ani menjemputnya di bandara, Dila berdiri sendirian di pintu keluar, menarik dua koper yang sangat besar, wajahnya penuh kegelisahan.
+看到安妮举着的牌子，她好像一下子放松了，眼睛都红了。 | Melihat papan yang diangkat Ani, dia seakan langsung lega, matanya sampai memerah.
+! 安妮 | Ānnī | Ani (nama orang)
+! 学院 | xuéyuàn | fakultas
+! 印尼 | Yìnní | Indonesia
+! 交换学生 | jiāohuàn xuésheng | mahasiswa pertukaran
+! 迪拉 | Dílā | Dila (nama orang)
+! 出口 | chūkǒu | pintu keluar
+! 拉 | lā | menarik
+! 箱子 | xiāngzi | koper
+! 举 | jǔ | mengangkat
+! 牌子 | páizi | papan
+! 放松 | fàngsōng | lega, rileks
+
+第一个星期，迪拉过得很不好。 | Minggu pertama, Dila menjalaninya dengan berat.
+上课的时候，老师说得太快，她只能听懂一半。 | Saat kuliah, dosen berbicara terlalu cepat, dan dia hanya bisa mengerti separuh.
+去食堂买饭，她看不懂菜单，后面的人不耐烦地{de}催她，她只好随便指了一个，结果辣得吃不下去。 | Ketika membeli makanan di kantin, dia tidak bisa membaca menu; orang di belakangnya mendesaknya dengan tidak sabar, sehingga dia terpaksa menunjuk sembarangan, dan ternyata terlalu pedas sampai tidak bisa dimakan.
+晚上回到宿舍，同屋的同学都出去了，她一个人坐在床上，觉得特别孤独。 | Malam hari kembali ke asrama, teman sekamarnya semua keluar, dan dia duduk sendirian di ranjang, merasa sangat kesepian.
+她给妈妈打视频电话，妈妈问她习惯不习惯，她说“挺好的”，挂了电话就哭了。 | Dia menelepon ibunya lewat video; ibunya bertanya apakah dia sudah terbiasa, dia bilang "baik-baik saja", tetapi setelah menutup telepon dia menangis.
+她在日记里写道：北京这么大，人这么多，我却从来没有这么寂寞过。 | Di buku hariannya dia menulis: Beijing sebesar ini, orangnya sebanyak ini, tetapi aku belum pernah sesepi ini.
+她很怀念雅加达的一切：妈妈做的饭，街上的声音，甚至是每天_下午的那场大雨。 | Dia sangat merindukan segala hal tentang Jakarta: masakan ibunya, suara di jalanan, bahkan hujan deras setiap sore itu.
+分班考试快到了，她越来越焦虑，晚上常常两三点还{hái}睡不着。 | Ujian penempatan kelas sudah dekat; dia makin cemas, dan malam hari sering sampai pukul dua atau tiga belum bisa tidur.
+! 食堂 | shítáng | kantin
+! 菜单 | càidān | menu
+! 催 | cuī | mendesak
+! 随便 | suíbiàn | sembarangan
+! 指 | zhǐ | menunjuk
+! 辣 | là | pedas
+! 宿舍 | sùshè | asrama
+! 同屋 | tóngwū | teman sekamar
+! 视频 | shìpín | video
+! 挂 | guà | menutup (telepon)
+! 日记 | rìjì | buku harian
+! 北京 | Běijīng | Beijing
+! 分班考试 | fēnbān kǎoshì | ujian penempatan kelas
+! 雅加达 | Yǎjiādá | Jakarta
+! 场 | cháng | kata satuan untuk hujan
+
+安妮很快就注意到了。上课的时候，迪拉常常一个人发呆，问她问题，她要过好几秒才{cái}反应过来。 | Ani cepat menyadarinya. Di kelas, Dila sering melamun sendirian; kalau ditanya, dia perlu beberapa detik baru bereaksi.
+安妮想起了自己刚来中国的那一年。 | Ani teringat tahun pertamanya datang ke Tiongkok.
+那时候她也一样，想家想得睡不着，越想越悲观，甚至想过放弃。 | Waktu itu dia juga sama: rindu rumah sampai tidak bisa tidur, makin dipikir makin pesimis, bahkan pernah berpikir untuk menyerah.
+是她的老师常常请她去家里吃饭，她才{cái}慢慢地{de}走了出来。 | Dosennya yang sering mengundangnya makan di rumah, barulah dia perlahan-lahan bisa bangkit.
+现在，轮到她来关爱别人了。 | Sekarang, gilirannya menyayangi orang lain.
+! 发呆 | fādāi | melamun
+! 秒 | miǎo | detik
+! 反应 | fǎnyìng | bereaksi
+! 甚至 | shènzhì | bahkan
+! 放弃 | fàngqì | menyerah
+! 轮到 | lúndào | tiba gilirannya
+
+那个周末，安妮请迪拉来家里吃饭。 | Akhir pekan itu, Ani mengundang Dila makan di rumah.
+大文非常好客，一大早就去买菜，还{hái}照着网上的方法，精心做了一锅印尼的牛肉汤。 | Da Wen sangat ramah terhadap tamu; pagi-pagi dia sudah berbelanja sayur, dan mengikuti resep di internet, dengan cermat membuat sepanci sup daging sapi Indonesia.
+迪拉喝了一口，大吃一惊：“这跟我妈妈做的味道差不多！” | Dila mencicipi seteguk dan sangat terkejut, "Rasanya hampir sama dengan buatan ibuku!"
+大文得意地{de}说：“我练了三年了。安妮第一次吃的时候，可没有你这么客气。” | Da Wen berkata dengan bangga, "Aku sudah berlatih tiga tahun. Waktu Ani pertama kali makan, dia tidak sesopan kamu."
+山山一开始有点儿怕生，躲在妈妈后面，后来发现迪拉会唱很多印尼儿歌，就不肯离开她了。 | Shanshan awalnya agak takut pada orang asing, bersembunyi di belakang ibunya; kemudian mendapati Dila bisa menyanyikan banyak lagu anak-anak Indonesia, dan tidak mau lepas darinya.
+迪拉还{hái}会跳舞、会画画、会弹吉他，真是多才多艺。 | Dila juga bisa menari, menggambar, dan bermain gitar, benar-benar serba bisa.
+她故意做鬼脸逗山山，山山笑得在沙发上打滚。 | Dia sengaja membuat wajah lucu untuk menggoda Shanshan, sampai Shanshan tertawa berguling-guling di sofa.
+那天晚上，家里充满了欢乐。 | Malam itu, rumah dipenuhi kegembiraan.
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 照着 | zhàozhe | mengikuti
+! 锅 | guō | panci
+! 牛肉汤 | niúròutāng | sup daging sapi
+! 得意 | déyì | bangga
+! 练 | liàn | berlatih
+! 客气 | kèqi | sopan
+! 山山 | Shānshan | Shanshan (nama anak)
+! 怕生 | pàshēng | takut pada orang asing
+! 躲 | duǒ | bersembunyi
+! 儿歌 | érgē | lagu anak-anak
+! 肯 | kěn | mau
+! 跳舞 | tiàowǔ | menari
+! 弹 | tán | memetik (alat musik)
+! 吉他 | jítā | gitar
+! 故意 | gùyì | sengaja
+! 鬼脸 | guǐliǎn | wajah lucu
+! 沙发 | shāfā | sofa
+! 打滚 | dǎgǔn | berguling-guling
+! 充满 | chōngmǎn | dipenuhi
+
+送迪拉回学校的路上，她对安妮说：“老师，谢谢您。我真的很感激。” | Dalam perjalanan mengantar Dila kembali ke kampus, dia berkata kepada Ani, "Bu, terima kasih. Saya sungguh berterima kasih."
+安妮说：“不用谢谢我。以后你也会遇到需要帮助的人，那时候你帮他们就行了。” | Ani berkata, "Tidak usah berterima kasih padaku. Nanti kamu juga akan bertemu orang yang butuh bantuan; saat itu cukup bantu mereka."
+她还{hái}给迪拉介绍了一个语伴，就是她的学生小美。 | Dia juga memperkenalkan seorang teman bertukar bahasa kepada Dila, yaitu mahasiswanya, Xiao Mei.
+小美学了三年印尼语，性格很活跃，跟谁都能聊得来。 | Xiao Mei sudah tiga tahun belajar bahasa Indonesia, berkepribadian aktif, dan bisa mengobrol akrab dengan siapa saja.
+两个人第一次见面，就对对方很有好感。 | Pertama kali bertemu, keduanya langsung punya kesan baik satu sama lain.
+! 语伴 | yǔbàn | teman bertukar bahasa
+! 小美 | Xiǎo Měi | Xiao Mei (nama orang)
+! 印尼语 | Yìnníyǔ | bahasa Indonesia
+! 性格 | xìnggé | kepribadian
+! 聊得来 | liáodelái | cocok mengobrol
+
+可是，过了不久，小美自己遇到了麻烦。 | Namun tidak lama kemudian, Xiao Mei sendiri tertimpa masalah.
+学院有一个去印尼留学一年的名额，小美准备了很久，写了一篇很长的申请文章。 | Fakultas punya satu kuota untuk belajar setahun di Indonesia; Xiao Mei sudah lama bersiap dan menulis esai pendaftaran yang sangat panjang.
+没有想到，跟她一起申请的一个同学，文章里有好几段跟她的几乎一模一样。 | Tak disangka, esai seorang teman yang mendaftar bersamanya memiliki beberapa paragraf yang hampir persis sama dengan miliknya.
+小美非常愤怒，她知道一定是那个同学用过她的电脑，偷偷看了她的文章。 | Xiao Mei sangat marah; dia tahu teman itu pasti pernah memakai laptopnya dan diam-diam membaca esainya.
+她一冲动，就在班级群里发了一大段文字，说那个同学没有诚信。 | Karena terbawa emosi, dia langsung mengirim pesan panjang di grup kelas, mengatakan teman itu tidak jujur.
+这件事一下子闹大了，全班都知道了，两个人见面都很尴尬。 | Masalah ini langsung membesar, seluruh kelas tahu, dan keduanya canggung setiap bertemu.
+! 名额 | míng'é | kuota
+! 篇 | piān | kata satuan untuk tulisan
+! 申请 | shēnqǐng | mendaftar
+! 段 | duàn | paragraf
+! 一模一样 | yìmú-yíyàng | persis sama
+! 偷偷 | tōutōu | diam-diam
+! 班级群 | bānjí qún | grup kelas
+! 闹 | nào | membesar (masalah)
+
+学院很重视这件事。林院长说，学校有学校的纪律，抄别人的文章，是很严重的问题。 | Fakultas sangat serius menangani hal ini. Dekan Lin berkata, kampus punya disiplinnya sendiri; menyalin tulisan orang lain adalah masalah yang sangat serius.
+那个同学被取消了申请的资格，一个人躲在宿舍里，好几天没有来上课。 | Teman itu dicabut haknya untuk mendaftar, bersembunyi sendirian di asrama, dan beberapa hari tidak masuk kuliah.
+有人说，她每天都在哭，好像对什么都绝望了。 | Ada yang bilang dia menangis setiap hari, seakan putus asa terhadap segalanya.
+小美本来以为自己会很高兴，可是听到这些，心里却很不舒服。 | Xiao Mei tadinya mengira dirinya akan senang, tetapi mendengar ini hatinya malah tidak nyaman.
+她也有点儿担忧：这件事闹得这么大，会不会影响自己的申请？ | Dia juga agak khawatir: masalah ini sudah sebesar ini, apakah akan memengaruhi pendaftarannya sendiri?
+她来找安妮：“老师，我是不是做得太狠了？我是恨她，可是我没有想让她这样。” | Dia menemui Ani, "Bu, apakah saya bertindak terlalu keras? Saya memang benci dia, tapi saya tidak bermaksud membuatnya begini."
+! 林 | Lín | Lin (nama marga)
+! 院长 | yuànzhǎng | dekan
+! 重视 | zhòngshì | serius menangani
+! 抄 | chāo | menyalin
+! 严重 | yánzhòng | serius
+! 取消 | qǔxiāo | membatalkan
+! 资格 | zīgé | hak, kualifikasi
+
+安妮让她坐下，给她倒了一杯茶。 | Ani menyuruhnya duduk dan menuangkan secangkir teh untuknya.
+她说：“生气是人的本能，你没有错。可是你想过没有，她为什么要这么做？” | Dia berkata, "Marah itu naluri manusia, kamu tidak salah. Tapi pernahkah kamu berpikir, mengapa dia melakukan itu?"
+后来她们才{cái}知道，那个同学的动机其实很单纯：她家里很穷，爸爸去年生了病，全家都在为钱发愁。 | Belakangan mereka baru tahu, motif teman itu sebenarnya sangat sederhana: keluarganya miskin, ayahnya sakit tahun lalu, dan seluruh keluarga cemas soal uang.
+去印尼留学的同学可以拿到一笔奖学金，她太想要这个机会了，才{cái}做了错事。 | Mahasiswa yang belajar ke Indonesia bisa mendapat beasiswa; dia terlalu menginginkan kesempatan itu, sehingga berbuat salah.
+小美听完，半天没有说话。 | Mendengar itu, Xiao Mei lama tidak berkata apa-apa.
+! 倒 | dào | menuang
+! 杯 | bēi | cangkir
+! 穷 | qióng | miskin
+! 奖学金 | jiǎngxuéjīn | beasiswa
+
+第二天，小美在班级群里向大家道歉，说自己太冲动了。 | Keesokan harinya, Xiao Mei meminta maaf di grup kelas, mengakui dirinya terlalu terbawa emosi.
+她又去宿舍找那个同学，两个人抱在一起哭了很久。 | Dia lalu ke asrama menemui teman itu, dan keduanya berpelukan menangis lama.
+同学们都说小美很大方，安妮却觉得，这不只是大方，而是一种很高尚的东西。 | Teman-teman bilang Xiao Mei sangat berjiwa besar, tetapi Ani merasa ini bukan sekadar berjiwa besar, melainkan sesuatu yang sangat luhur.
+迪拉一直陪在小美身边。她说：“在印尼，我们说，朋友就是一起经历风雨的人。” | Dila terus menemani Xiao Mei. Dia berkata, "Di Indonesia kami bilang, sahabat adalah orang yang melewati badai bersama."
+小美说：“那我们现在就是朋友了。” | Xiao Mei berkata, "Kalau begitu, sekarang kita sudah bersahabat."
+
+一个月以后，学院公布了结果：小美得到了去印尼的名额。 | Sebulan kemudian, fakultas mengumumkan hasilnya: Xiao Mei mendapatkan kuota ke Indonesia.
+她第一个告诉的人，就是那个同学。 | Orang pertama yang dia beri tahu adalah teman itu.
+同学对她说：“你去吧，替我也看看印尼。”这几个字深深地{de}打动了小美。 | Teman itu berkata kepadanya, "Pergilah, lihatlah Indonesia untukku juga." Kata-kata itu sangat menyentuh hati Xiao Mei.
+林院长后来在会上说，这件事让他很惊讶，也很感动：年轻人犯了错，可以改；受了伤，也可以原谅。 | Dekan Lin kemudian berkata dalam rapat bahwa hal ini membuatnya heran dan juga terharu: anak muda berbuat salah bisa memperbaikinya; tersakiti pun bisa memaafkan.
+迪拉也变了。她不再灰心，上课的时候总是第一个举手，整个人充满了活力。 | Dila juga berubah. Dia tidak lagi patah semangat; di kelas dia selalu yang pertama mengangkat tangan, dan seluruh dirinya penuh energi.
+她说，是安妮老师和小美的关怀鼓舞了她。 | Katanya, perhatian Bu Ani dan Xiao Mei-lah yang menyemangatinya.
+现在她给妈妈打电话，不再只说“挺好的”，而是急切地{de}讲她在北京遇到的新鲜事，讲得满是激情。 | Sekarang ketika menelepon ibunya, dia tidak lagi hanya bilang "baik-baik saja", tetapi bersemangat menceritakan hal-hal baru yang dia alami di Beijing, penuh gairah.
+送小美去机场那天，迪拉有点儿悲伤，可是她说得很坚定：“明年我回雅加达，就轮到我带你去吃我妈妈做的牛肉汤。” | Pada hari mengantar Xiao Mei ke bandara, Dila agak sedih, tetapi dia berkata dengan teguh, "Tahun depan aku pulang ke Jakarta, giliranku mengajakmu makan sup daging sapi buatan ibuku."
+小美坚决地{de}说：“一言为定！” | Xiao Mei berkata dengan mantap, "Janji!"
+! 抱 | bào | berpelukan
+! 公布 | gōngbù | mengumumkan
+! 替 | tì | untuk, menggantikan
+! 深深 | shēnshēn | dalam-dalam
+! 感动 | gǎndòng | terharu
+! 犯 | fàn | berbuat (salah)
+! 原谅 | yuánliàng | memaafkan
+! 整个 | zhěnggè | seluruh
+! 新鲜事 | xīnxiānshì | hal baru
+! 一言为定 | yìyán-wéidìng | janji, sepakat
+! 陪 | péi | menemani
+! 经历 | jīnglì | mengalami, melewati
+? Bagaimana perasaan Dila pada minggu pertamanya di Beijing? | *Sangat kesepian dan gelisah | Sangat gembira | Marah kepada dosen | Biasa saja
+? Apa yang dilakukan Xiao Mei ketika tahu esainya disalin? | *Karena emosi, dia mengirim pesan panjang di grup kelas | Langsung melapor ke dekan diam-diam | Tidak melakukan apa-apa | Pindah kampus
+? Mengapa teman Xiao Mei menyalin esainya? | *Keluarganya kesulitan uang dan dia sangat menginginkan beasiswa | Dia malas menulis | Dia membenci Xiao Mei | Dia ingin membantu Dila
