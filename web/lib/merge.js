@@ -96,7 +96,7 @@ export function toSyncFile(S, device, now = Date.now()) {
     app: 'kartu-mandarin', v: 1, saved: now,
     decks: S.decks, tomb: S.tomb || {}, removed: S.removed || [],
     streak: S.streak, logs: { ...(S.logsOther || {}), [device]: S.log || {} },
-    reads: S.reads || {}, listens: S.listens || {}, myReads: S.myReads || [], exams: S.exams || {}, mocks: S.mocks || {},
+    reads: S.reads || {}, listens: S.listens || {}, myReads: S.myReads || [], exams: S.exams || {}, mocks: S.mocks || {}, grams: S.grams || {},
   };
 }
 
@@ -137,7 +137,13 @@ export function mergeState(S, remote, device) {
     const byAt = new Map([...(remote.mocks?.[lv] || []), ...(S.mocks?.[lv] || [])].map((m) => [m.at, m]));
     mocks[lv] = [...byAt.values()].sort((x, y) => y.at - x.at).slice(0, 10);
   }
-  return { ...S, decks, tomb, removed, streak, logsOther, reads, listens, myReads, exams, mocks };
+  // Grammar: points seen and quiz results per level; the newer entry wins, the best score is kept.
+  const grams = { ...(remote.grams || {}) };
+  for (const [k, g] of Object.entries(S.grams || {})) {
+    const o = grams[k];
+    grams[k] = !o ? g : { ...((g.at || 0) >= (o.at || 0) ? g : o), ...(g.best !== undefined || o.best !== undefined ? { best: Math.max(g.best || 0, o.best || 0) } : {}) };
+  }
+  return { ...S, decks, tomb, removed, streak, logsOther, reads, listens, myReads, exams, mocks, grams };
 }
 
 /** Answers per day from every device: { day: [total, right] }. */

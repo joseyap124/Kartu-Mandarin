@@ -142,3 +142,11 @@ test('hasil simak cerita digabung per cerita, yang terbaru menang', () => {
   assert.deepEqual(m.listens, { a: { at: 20, score: 2, n: 3 }, b: { at: 50, score: 3, n: 3 }, c: { at: 5, score: 0, n: 0 } });
   assert.deepEqual(toSyncFile(m, 'dev1').listens, m.listens);
 });
+
+test('tata bahasa: catatan terbaru menang, nilai terbaik disimpan', () => {
+  const S = { decks: [], grams: { 'g1-01': { at: 10 }, q1: { at: 50, best: 6, last: 6 } } };
+  const remote = { app: 'kartu-mandarin', decks: [], grams: { 'g1-02': { at: 5 }, q1: { at: 20, best: 9, last: 9 } } };
+  const m = mergeState(S, remote, 'dev1');
+  assert.deepEqual(m.grams, { 'g1-01': { at: 10 }, 'g1-02': { at: 5 }, q1: { at: 50, best: 9, last: 6 } });
+  assert.deepEqual(toSyncFile(m, 'dev1').grams, m.grams);
+});

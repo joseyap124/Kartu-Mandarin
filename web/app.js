@@ -13,6 +13,7 @@ import { sentencesOf, tilesFor, orderOk, isWord, dictationScore, pinyinSentenceO
 import { buildExam, grade, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
 import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
 import { storySentences, meaningChoices } from './lib/listen.js';
+import { buildQuiz, gapWords, QUIZ_SIZE } from './lib/grammar.js';
 import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
 
 const KEY = 'kartu-mandarin.v1';
@@ -297,7 +298,7 @@ let cleanup = null;
 // state; a new page has none yet, so only back and forward restore a position.
 const scrollAt = new Map(); // history entry number → scrollY
 let entry = null; let nextEntry = Date.now();
-const KEEP_SCROLL = ['', 'mine', 'library', 'deck', 'search', 'read', 'stats', 'latihan', 'word', 'simak'];
+const KEEP_SCROLL = ['', 'mine', 'library', 'deck', 'search', 'read', 'stats', 'latihan', 'word', 'simak', 'tb', 'tbp'];
 function route() {
   if (entry !== null) { scrollAt.set(entry, window.scrollY); if (scrollAt.size > 60) scrollAt.delete(scrollAt.keys().next().value); }
   const known = Number.isFinite(history.state?.k);
@@ -307,9 +308,9 @@ function route() {
   if (recNow) recNow.stop();
   const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
   const deck = id && id !== 'all' ? deckById(id) : null;
-  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik'].includes(name)) { location.replace('#'); return; }
+  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik', 'tb', 'tbp', 'tbq'].includes(name)) { location.replace('#'); return; }
   window.scrollTo(0, 0);
-  const views = { mine: mineView, library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView };
+  const views = { mine: mineView, library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView };
   (views[name] || homeView)(deck, id);
   const y = known && KEEP_SCROLL.includes(name || '') ? scrollAt.get(entry) : 0;
   if (y) requestAnimationFrame(() => window.scrollTo(0, y));
@@ -426,6 +427,7 @@ function homeView() {
         <h2 class="sec">Set saya <a href="#mine">Lihat semua (${S.decks.length})</a></h2><div class="folders">${folders}</div>`}
     <div class="homelinks"><a class="btn wide" href="#library">${icon('book')} Pustaka HSK 1–6 dan set lainnya</a>
     <a class="btn wide" href="#read">${icon('read')} Bacaan bertingkat HSK 1–6</a>
+    <a class="btn wide" href="#tb">${icon('learn')} Tata bahasa HSK 1–6</a>
     <a class="btn wide" href="#latihan">${icon('test')} Latihan dan simulasi ujian HSK</a></div>
   </div>
   <a class="fab" href="#new">${icon('plus')} Buat set</a>`;
@@ -1662,7 +1664,7 @@ function readListView(_, raw) {
   const item = (p, num) => {
     const log = readLog()[p.id];
     const status = log ? `<span class="tag ok">${p.q.length ? `Selesai · ${log.score}/${log.n} benar` : 'Sudah dibaca'}</span>` : '';
-    return `<a class="rcard${num ? ' num' : ''}${log ? ' done' : ''}" href="#readp/${esc(p.id)}">${num ? `<span class="rno" aria-hidden="true">${log ? icon('check') : num}</span>` : ''}<span class="rbody"><span class="rt hz">${esc(p.t)}</span>${p.ti ? `<span class="ri">${esc(p.ti)}</span>` : ''}
+    return `<a class="rcard${num ? ' num' : ''}${log ? ' done' : ''}" href="#readp/${esc(p.id)}">${num ? `<span class="rno" aria-hidden="true">${log ? icon('check') : num}</span>` : ''}<span class="rbody"><span class="rt hz">${esc(p.t)}</span>${p.ti ? `<span class="ri">${mixHz(p.ti)}</span>` : ''}
       <span class="meta">${p.n} hanzi${p.q.length ? ` · ${p.q.length} soal` : ''} ${status}</span></span></a>`;
   };
   if (tab === 'saya') {
@@ -1809,6 +1811,145 @@ function renderRead(p, all) {
   draw();
 }
 
+/* ---------- tata bahasa ---------- */
+
+// web/grammar.json is built by scripts/grammar.py: points per level, each with patterns, an
+// explanation, and examples whose key words the quiz blanks out; plus the official list of items.
+let GRAMMAR = null;
+async function loadGrammar() {
+  if (GRAMMAR) return GRAMMAR;
+  try { const r = await fetch('grammar.json'); GRAMMAR = r.ok ? await r.json() : null; } catch (e) { GRAMMAR = null; }
+  return GRAMMAR;
+}
+const gramLog = () => S.grams || (S.grams = {});
+const gramLv = (raw) => Math.min(6, Math.max(1, Number(raw) || S.set.gramLv || 1));
+/** Text with hanzi runs set in the hanzi font (explanations mix Indonesian and hanzi). */
+const mixHz = (t) => esc(t).replace(/[\p{Script=Han}…＋]+/gu, (m) => `<span class="hz" lang="zh-CN">${m}</span>`);
+/** An example: tappable words with pinyin, the key words marked. */
+function gramEx(ex) {
+  const [, words, , keys] = ex;
+  const showPy = S.set.readPy !== false;
+  return words.map(([w, p], k) => {
+    if (!p || !/\p{Script=Han}/u.test(w)) return esc(w);
+    const inner = hz({ h: w, p });
+    const b = `<button type="button" class="w" data-w="${esc(w)}" data-p="${esc(p)}">${showPy ? `<ruby>${inner}<rt><span>${esc(p)}</span></rt></ruby>` : inner}</button>`;
+    return keys.includes(k) ? `<mark class="gk">${b}</mark>` : b;
+  }).join('');
+}
+const gramGlossary = (pts) => pts.forEach((p) => Object.entries(p.gl || {}).forEach(([h, [p0, m]]) => { if (DICT && !DICT.has(h)) DICT.set(h, [[p0, m, '']]); }));
+
+function gramListView(_, raw) {
+  const lv = gramLv(raw);
+  if (S.set.gramLv !== lv) { S.set.gramLv = lv; saveQuiet(); }
+  app.innerHTML = `${top('Tata bahasa', { kicker: 'Pola kalimat per tingkat HSK' })}
+  <div class="page"><div class="tools levels tabs" role="navigation" aria-label="Tingkat">${levelChips(lv, 'tb')}</div><div id="glist"><p class="muted">Memuat tata bahasa…</p></div></div>`;
+  loadGrammar().then((g) => {
+    if (!$('#glist')) return;
+    const pts = g ? g.pts.filter((p) => p.lv === lv) : [];
+    if (!pts.length) { $('#glist').innerHTML = `<p class="muted">${g ? `Tata bahasa HSK ${lv} sedang disiapkan.` : 'Tata bahasa belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.'}</p>`; return; }
+    const log = gramLog();
+    const seen = pts.filter((p) => log[p.id]).length;
+    const q = log[`q${lv}`];
+    const syl = g.syl[lv] || [];
+    const owner = (i) => pts.find((p) => p.ref.includes(i));
+    $('#glist').innerHTML = `<a class="mockcta" href="#tbq/${lv}">${icon('test')}<span><b>Latihan tata bahasa HSK ${lv}</b><small>Isi bagian kalimat yang kosong · ${QUIZ_SIZE} soal${q ? ` · nilai terbaik ${q.best}/${q.n}` : ''}</small></span>${icon('right')}</a>
+      <div class="rprog"><div class="bar-p"><i style="width:${Math.round((seen / pts.length) * 100)}%"></i></div><span class="muted">${seen} dari ${pts.length} pola sudah dibuka</span></div>
+      <div class="rlist">${pts.map((p, k) => `<a class="rcard num${log[p.id] ? ' done' : ''}" href="#tbp/${esc(p.id)}"><span class="rno" aria-hidden="true">${log[p.id] ? icon('check') : k + 1}</span><span class="rbody"><span class="rt hz">${esc(p.t)}</span><span class="ri">${mixHz(p.ti)}</span></span></a>`).join('')}</div>
+      <details class="rhelp gsyl"><summary>Daftar resmi tata bahasa HSK ${lv} (${syl.length} butir)</summary>
+        <p class="muted">Butir tata bahasa tingkat ${lv} menurut silabus HSK 3.0 (新版HSK考试大纲, 2025). Ketuk butir untuk membuka pola yang membahasnya. Penjelasan dan contohnya ditulis sendiri untuk aplikasi ini.</p>
+        <ul>${syl.map(([cat, name, sub, content], i) => { const p = owner(i); const label = [cat, name, sub].filter(Boolean).join(' · '); return `<li>${p ? `<a href="#tbp/${esc(p.id)}">` : ''}<span class="gsl">${esc(label)}</span>${content ? `<span class="hz" lang="zh-CN">${esc(content)}</span>` : ''}${p ? '</a>' : ''}</li>`; }).join('')}</ul></details>`;
+  });
+}
+
+function gramPointView(_, rawId) {
+  const id = decodeURIComponent(rawId || '');
+  app.innerHTML = `${top('Tata bahasa', { back: '#tb' })}<div class="page"><p class="muted">Memuat…</p></div>`;
+  Promise.all([loadGrammar(), dictReady]).then(([g]) => {
+    if (location.hash !== `#tbp/${rawId}`) return;
+    const p = g?.pts.find((x) => x.id === id);
+    if (!p) { location.replace('#tb'); return; }
+    gramGlossary([p]);
+    const lvPts = g.pts.filter((x) => x.lv === p.lv);
+    const k = lvPts.indexOf(p);
+    const prev = lvPts[k - 1]; const next = lvPts[k + 1];
+    if (!gramLog()[p.id]) { gramLog()[p.id] = { at: Date.now() }; save(); }
+    const syl = g.syl[p.lv] || [];
+    const draw = () => {
+      app.innerHTML = `${top(p.t, { back: `#tb/${p.lv}`, kicker: `HSK ${p.lv} · Tata bahasa ${k + 1} dari ${lvPts.length}` })}
+      <div class="page read gram">
+        <h2 class="gti">${mixHz(p.ti)}</h2>
+        <div class="gpat">${p.pat.map((x) => `<div>${mixHz(x)}</div>`).join('')}</div>
+        <div class="gnote">${p.note.map((x) => `<p>${mixHz(x)}</p>`).join('')}</div>
+        <div class="sec"><h2>Contoh <button type="button" class="chip" id="gpy" aria-pressed="${S.set.readPy !== false}">Pinyin</button></h2>
+          <ul class="gex">${p.ex.map((ex) => `<li><div class="rtext hz" lang="zh-CN">${gramEx(ex)}</div><div class="m">${esc(ex[2])}</div>${sentBtn({ zh: ex[0], words: ex[1] })}</li>`).join('')}</ul></div>
+        ${Object.keys(p.gl).length ? `<div class="sec"><h2>Kosakata tambahan</h2><ul class="terms">${Object.entries(p.gl).map(([h, [pin, m]]) => `<li><a class="wrow" href="${wordHref(h)}"><span class="h">${hz({ h, p: pin })}</span><span class="p">${py(pin)}</span><div class="m">${esc(m)}</div></a><div class="row">${sayBtn(h, undefined, pin)}</div></li>`).join('')}</ul></div>` : ''}
+        ${p.ref.length ? `<details class="rhelp gsyl"><summary>Butir resmi HSK 3.0 yang dibahas (${p.ref.length})</summary><ul>${p.ref.map((i) => syl[i]).filter(Boolean).map(([cat, name, sub, content]) => `<li><span class="gsl">${esc([cat, name, sub].filter(Boolean).join(' · '))}</span>${content ? `<span class="hz" lang="zh-CN">${esc(content)}</span>` : ''}</li>`).join('')}</ul></details>` : ''}
+        <div class="row gnav">${prev ? `<a class="btn" href="#tbp/${esc(prev.id)}">${icon('left')} <span class="hz">${esc(prev.t)}</span></a>` : ''}${next ? `<a class="btn" href="#tbp/${esc(next.id)}"><span class="hz">${esc(next.t)}</span> ${icon('right')}</a>` : `<a class="btn primary" href="#tbq/${p.lv}">Latihan HSK ${p.lv} ${icon('right')}</a>`}</div>
+      </div>`;
+      $('#gpy').addEventListener('click', () => { S.set.readPy = S.set.readPy === false; save(); draw(); });
+    };
+    draw();
+  });
+}
+
+function gramQuizView(_, raw) {
+  const lv = gramLv(raw);
+  app.innerHTML = `${top('Latihan tata bahasa', { kicker: `HSK ${lv}`, back: `#tb/${lv}` })}<div class="page study"><div id="stage"><p class="muted">Memuat soal…</p></div></div>`;
+  Promise.all([loadGrammar(), dictReady]).then(([g]) => {
+    if (location.hash !== `#tbq/${raw}`) return;
+    const pts = g ? g.pts.filter((p) => p.lv === lv) : [];
+    if (!pts.length) { $('#stage').innerHTML = `<p class="muted">${g ? `Tata bahasa HSK ${lv} sedang disiapkan.` : 'Soal belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.'}</p>`; return; }
+    gramGlossary(pts);
+    let qs = []; let i = 0; let results = [];
+    const start = (only) => { qs = buildQuiz(g.pts, lv, QUIZ_SIZE, Math.random, only && only.map((s) => s.q)); i = 0; results = []; ask1(); };
+    const finish = () => {
+      const right = results.filter((r) => r.ok).length;
+      const old = gramLog()[`q${lv}`];
+      gramLog()[`q${lv}`] = { at: Date.now(), last: right, n: qs.length, best: Math.max(right, old?.best || 0) };
+      save();
+      sentDone(results, start, `#tb/${lv}`);
+    };
+    const ask1 = () => {
+      if (i >= qs.length) { finish(); return; }
+      const q = qs[i];
+      const s = { zh: q.ex[0], words: q.ex[1], tr: q.ex[2], q };
+      let picked = null;
+      const draw = () => {
+        const right = results.filter((r) => r.ok).length;
+        const sent = gapWords(q.ex).map((w) => (w.gap ? `<span class="gap">${picked === null ? '＿＿' : esc(q.ex[4])}</span>` : isWord([w[0]]) ? `<ruby>${esc(w[0])}<rt><span>${esc(w[1])}</span></rt></ruby>` : esc(w[0]))).join('');
+        $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
+          <div class="prompt"><span class="label">Pilih kata yang tepat untuk mengisi bagian yang kosong:</span>
+            <p class="sent hz gq" lang="zh-CN">${sent}</p><p class="trq">${esc(q.ex[2])}</p></div>
+          <div class="opts">${q.opts.map((o, k) => `<button type="button" class="opt${picked !== null && o === q.ex[4] ? ' right' : ''}${picked === k && o !== q.ex[4] ? ' wrong' : ''}" data-k="${k}" ${picked !== null ? 'disabled' : ''}><kbd>${k + 1}</kbd><span class="hz">${esc(o)}</span></button>`).join('')}</div>
+          <div id="fb">${picked !== null ? `<div class="feedback ${q.opts[picked] === q.ex[4] ? 'ok' : 'bad'}">${q.opts[picked] === q.ex[4] ? 'Benar!' : `Belum tepat. Jawabannya <span class="hz">${esc(q.ex[4])}</span>.`}</div>${sentAnswer(s)}
+            <p class="gfrom">Pola: <a href="#tbp/${esc(q.p.id)}"><span class="hz">${esc(q.p.t)}</span> · ${mixHz(q.p.ti)}</a></p>
+            <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>` : ''}</div></div>`;
+        $$('#stage .opt').forEach((b) => b.addEventListener('click', () => choose(Number(b.dataset.k))));
+        $('#cont')?.addEventListener('click', () => { i++; ask1(); });
+        if (picked !== null) $('#cont').focus();
+      };
+      const choose = (k) => {
+        if (picked !== null || !q.opts[k]) return;
+        picked = k;
+        const ok = q.opts[k] === q.ex[4];
+        results.push({ s, ok });
+        studied(ok ? 1 : 0, 1); save();
+        draw();
+        if (ok) saySentence(s.zh, s.words);
+      };
+      const onKey = (e) => {
+        if (!$('#stage') || e.target.closest('input, textarea')) return;
+        if (picked === null && /^[1-4]$/.test(e.key)) choose(Number(e.key) - 1);
+        else if (picked !== null && e.key === 'Enter' && document.activeElement?.id !== 'cont') { i++; ask1(); }
+      };
+      document.addEventListener('keydown', onKey);
+      cleanup = () => document.removeEventListener('keydown', onKey);
+      draw();
+    };
+    start();
+  });
+}
+
 function searchView() {
   app.innerHTML = `${top('Cari Kata', { back: '#' })}<div class="page">
     <div class="field"><label for="q">Hanzi, pinyin, atau arti</label><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Contoh: 学习, xuexi, xue2xi2, belajar" value="${esc(S.lastQuery || '')}"></div>
@@ -1854,6 +1995,7 @@ function practiceView(_, raw) {
       ${mode(`#simak/${lv}`, 'ear', 'Simak cerita', 'Mendengarkan cerita per kalimat, lalu menjawab soal')}
       ${mode(`#artik/${lv}`, 'bubble', 'Arti kalimat', 'Mendengarkan kalimat, lalu memilih artinya')}
       ${mode(`#dikte/${lv}`, 'keyboard', 'Dikte', 'Mendengarkan kalimat, lalu menulisnya')}
+      ${mode(`#tbq/${lv}`, 'pen', 'Tata bahasa', `Mengisi bagian kalimat yang kosong (HSK ${lv})`)}
       ${mode(`#ujian/${lv}`, 'learn', `Kuis kosakata HSK ${lv}`, ex ? `Nilai terbaik ${ex.best}` : '20 soal dalam 10 menit')}
     </div>
     <p class="muted intro" style="margin-top:14px">Kalimat diambil dari bacaan bertingkat HSK ${lv}. Simulasi memakai jumlah soal per bagian seperti HSK 3.0, dengan soal yang dibuat dari kosakata dan bacaan aplikasi ini.</p>
@@ -2002,7 +2144,7 @@ function simakView(_, raw) {
     const logs = listenLog();
     const item = (p, num) => {
       const log = logs[p.id];
-      return `<a class="rcard${num ? ' num' : ''}${log ? ' done' : ''}" href="#dengarp/${esc(p.id)}">${num ? `<span class="rno" aria-hidden="true">${log ? icon('check') : num}</span>` : ''}<span class="rbody"><span class="rt hz">${esc(p.t)}</span><span class="ri">${esc(p.ti)}</span>
+      return `<a class="rcard${num ? ' num' : ''}${log ? ' done' : ''}" href="#dengarp/${esc(p.id)}">${num ? `<span class="rno" aria-hidden="true">${log ? icon('check') : num}</span>` : ''}<span class="rbody"><span class="rt hz">${esc(p.t)}</span><span class="ri">${mixHz(p.ti)}</span>
         <span class="meta">${storySentences(p).length} kalimat${p.q.length ? ` · ${p.q.length} soal` : ''}${log ? ` <span class="tag ok">${log.n ? `${log.score}/${log.n} benar` : 'Sudah didengar'}</span>` : ''}</span></span></a>`;
     };
     $('#slist').innerHTML = `<p class="muted intro">Dengarkan cerita kalimat demi kalimat tanpa melihat teks, lalu jawab soal pemahaman. Hanzi, pinyin, dan terjemahan bisa dibuka kapan saja.</p>

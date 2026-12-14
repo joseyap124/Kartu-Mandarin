@@ -68,6 +68,16 @@ saja dalam satu bab. Draf boleh ditaruh di
 `scripts/readings/draft/` (tidak ikut dibangun) lalu dipindah bila semua bab sudah lengkap, karena uji
 meminta setiap bab dalam satu tingkat punya cerita.
 
+## Tata bahasa
+
+Sumbernya `scripts/grammar/hsk{1-6}.txt`; formatnya dijelaskan di bagian atas `scripts/grammar.py`, yang
+menulis `web/grammar.json`. Daftar butir resmi (新版HSK考试大纲 2025, dari repo krmanik/HSK-3.0) ada di
+`scripts/grammar/syllabus.json`; setiap butir resmi tingkat yang sudah punya sumber harus dirujuk (`& nomor`) oleh
+minimal satu pola. Contoh memakai kosakata sampai tingkat itu (jebakan pemotongan sama dengan Bacaan). Kata kunci
+ditulis dalam kurung siku `[...]`, dan setiap contoh membawa tiga pilihan salah yang **pasti salah**: bukan kalimat
+lain yang tetap gramatikal (mis. 很喜欢 untuk 都喜欢, 还去 untuk 再去, 是 + kata sifat yang bisa dibaca sebagai
+penegasan). Setelah mengubah, jalankan `python3 scripts/grammar.py`, `npm test`, dan `check-pinyin.js`.
+
 ## Latihan, ujian, widget
 
 - Susun kalimat dan Dikte memakai kalimat `readings.json` lewat `web/lib/sentence.js`; Ujian HSK memakai

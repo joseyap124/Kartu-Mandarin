@@ -32,11 +32,11 @@ Dipakai bersama buku pelajaran HSK dan kelas. Ritme harian: ulasan kartu yang ja
 
 ## Capabilities and Constraints
 
-- Fitur lengkap ada di README.md (Kartu, Belajar, Tes, Cocokkan, Dengar, Nada, Tulis, Bacaan, Latihan kalimat, Simulasi HSK, Statistik, Sinkronisasi).
+- Fitur lengkap ada di README.md (Kartu, Belajar, Tes, Cocokkan, Dengar, Nada, Tulis, Bacaan, Tata bahasa, Latihan kalimat, Simulasi HSK, Statistik, Sinkronisasi).
 - Data di localStorage; sinkronisasi Google Drive menunggu Client ID.
 - APK dipasang manual (sideload), belum di Play Store.
 - Teks buku pelajaran dan soal ujian asli tidak boleh disalin; cerita dan soal ditulis sendiri.
-- Belum diputuskan: mode dengar yang lebih lengkap, tata bahasa per tingkat, cerita HSK 6, hanzi tradisional.
+- Belum diputuskan: video dengan subtitle, hanzi tradisional.
 
 ## Brand Commitments
 

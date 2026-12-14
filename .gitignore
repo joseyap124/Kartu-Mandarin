@@ -4,3 +4,4 @@ dist/
 .DS_Store
 # Engine binary is fetched per platform by the launcher, never tracked.
 .claude/skills/impeccable/scripts/bin/
+__pycache__/

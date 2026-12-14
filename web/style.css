@@ -615,3 +615,26 @@ details.set-row summary { min-height: 56px; font-weight: 600; }
 .opts.one { grid-template-columns: minmax(0, 1fr); }
 .opts.one .opt { min-height: 52px; }
 @media (prefers-reduced-motion: reduce) { .lrow { transition: none; } }
+
+/* tata bahasa */
+.gram .gti { font-size: 20px; margin: 4px 0 12px; }
+.gpat { display: grid; gap: 6px; margin: 0 0 16px; }
+.gpat div { background: var(--surface); border-left: 4px solid var(--red); border-radius: 8px; padding: 10px 14px; font-size: 18px; font-weight: 600; }
+.gpat .hz { font-size: 22px; }
+.gnote p { margin: 0 0 10px; line-height: 1.6; }
+.gnote .hz, .gsyl .hz, .gfrom .hz { font-size: 1.1em; }
+.gex { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.gex li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 8px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.gex .rtext { font-size: 22px; line-height: 1.8; grid-column: 1; }
+.gex .m { color: var(--mute); font-size: 15px; grid-column: 1; }
+.gex li > button { grid-column: 2; grid-row: 1 / span 2; }
+mark.gk { background: var(--gold-bg); color: inherit; border-radius: 6px; box-shadow: inset 0 -2px 0 var(--gold); }
+.gsyl ul { margin: 8px 0 0; padding-left: 18px; font-size: 14px; }
+.gsyl li { margin: 4px 0; }
+.gsyl .gsl { color: var(--mute); margin-right: 8px; }
+.gsyl a { color: inherit; }
+.gnav { justify-content: space-between; margin-top: 18px; flex-wrap: wrap; gap: 8px; }
+.gq { font-size: 26px; line-height: 2; }
+.trq { color: var(--mute); margin: 4px 0 0; font-size: 15px; }
+.gfrom { font-size: 14px; color: var(--mute); margin: 8px 0 0; }
+.sec h2 .chip { margin-left: 8px; vertical-align: middle; font-size: 13px; }

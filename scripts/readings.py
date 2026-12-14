@@ -35,7 +35,7 @@ HAN = re.compile('[\u3400-\u9fff\uf900-\ufaff]')
 PUNCT = {'。': '.', '，': ',', '？': '?', '！': '!', '：': ':', '；': ';', '、': ',', '“': '“', '”': '”', '（': '(', '）': ')', '…': '…', '—': '—', '《': '«', '》': '»'}
 # pypinyin often guesses these wrong (游得很快 → dé, 很长时间 → zhǎng); use the common reading and
 # mark the exceptions in the source with braces, e.g. 吃惊地{de}, 长{zhǎng}大.
-PREFER = {'得': 'de', '长': 'cháng', '地方': 'dìfang', '地': 'dì'}
+PREFER = {'得': 'de', '长': 'cháng', '地方': 'dìfang', '地': 'dì', '谁': 'shéi'}
 
 
 def bare(p):

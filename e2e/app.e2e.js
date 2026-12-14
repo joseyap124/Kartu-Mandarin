@@ -940,3 +940,42 @@ test('simak cerita: plays sentence by sentence, pauses, shows text, saves the qu
   assert.deepEqual(errors, []);
   await page.close();
 });
+
+test('tata bahasa: list per level, a point with examples, a fill-the-gap quiz that saves its score', async () => {
+  const { page, errors } = await open();
+  await stubSpeech(page);
+  await page.locator('a[href="#tb"]').click();
+  await page.waitForSelector('#glist .rcard.num');
+  const n = await page.locator('#glist .rcard.num').count();
+  assert.ok(n >= 20, `HSK 1 has ${n} grammar points`);
+  assert.match(await page.locator('#glist .rprog').innerText(), new RegExp(`0 dari ${n} pola`));
+  await noOverflow(page);
+  await shot(page, '50-tata-bahasa');
+  await page.locator('#glist .rcard.num').first().click();
+  await page.waitForSelector('.gpat');
+  assert.ok(await page.locator('.gex li').count() >= 2);
+  assert.ok(await page.locator('.gex mark.gk').count() >= 2, 'key words are marked');
+  // Tapping a word shows its meaning.
+  await page.locator('.gex .w').first().click();
+  await page.waitForSelector('#wpop');
+  await noOverflow(page);
+  await shot(page, '51-pola');
+  await page.goBack();
+  await page.waitForSelector('#glist .rcard.done');
+  // Quiz.
+  await page.goto(`${URL}#tbq/1`);
+  await page.waitForSelector('.gq .gap');
+  for (let k = 0; k < 10; k++) {
+    await page.waitForSelector('.opt:not([disabled])');
+    await page.locator('.opt').first().click();
+    await page.waitForSelector('#cont');
+    if (k === 0) { assert.equal(await page.locator('.gfrom a').count(), 1); await shot(page, '52-kuis-tata-bahasa'); }
+    await page.locator('#cont').click();
+  }
+  await page.waitForSelector('.score');
+  const q = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).grams.q1);
+  assert.equal(q.n, 10);
+  assert.ok(q.best >= 0 && q.best <= 10);
+  assert.deepEqual(errors, []);
+  await page.close();
+});
