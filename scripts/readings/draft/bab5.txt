@@ -2932,3 +2932,253 @@
 ? Mengapa percobaan pertama Ani gagal? | *Suhu oven terlalu tinggi sehingga kue gosong | Tepungnya habis | Nenek tidak ada | Ovennya rusak
 ? Apa yang dilakukan Ani setelah tanggal di kotak tercetak salah? | *Menelepon pelanggan satu per satu dan mengembalikan uang | Menutup toko | Menyalahkan percetakan | Menurunkan harga
 ? Menurut Da Wen, bagaimana toko kecil bisa bertahan? | *Dengan mengandalkan ciri khas dan ceritanya | Dengan menjual lebih murah | Dengan beriklan di televisi | Dengan membuka banyak cabang
+
+@ b5-36 | 新的挑战 | Tantangan baru
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 刘 | Liú | Liu (nama keluarga)
+! 赵 | Zhào | Zhao (nama keluarga)
+! 王总 | Wáng zǒng | Direktur Wang
+! 北京 | Běijīng | Beijing
+十一月，安妮向赵教授提交了论文的初稿，一共一百二十页。 | Bulan November, Ani menyerahkan draf awal tesisnya kepada Profesor Zhao, totalnya seratus dua puluh halaman.
+一个星期以后，赵教授把论文还{huán}给她，上面写满了红字。 | Seminggu kemudian, Profesor Zhao mengembalikan tesis itu kepadanya; di atasnya penuh coretan merah.
+他说：“内容不错，可是太长了。第二章和第三章要缩短，相关的部分要放在一起，围绕一个问题来写。” | Dia berkata, "Isinya bagus, tapi terlalu panjang. Bab dua dan bab tiga harus dipersingkat; bagian yang berkaitan harus dijadikan satu, ditulis berpusat pada satu pertanyaan."
+他还{hái}说，有几个数据的计算方法是无效的，必须重{chóng}新算。 | Dia juga bilang metode perhitungan beberapa data tidak sah dan harus dihitung ulang.
+安妮看着满是红字的论文，觉得相当无奈。 | Ani memandangi tesis yang penuh coretan merah dan merasa sangat tak berdaya.
+! 论文 | lùnwén | tesis
+! 初稿 | chūgǎo | draf awal
+! 页 | yè | halaman
+! 红字 | hóngzì | tulisan merah
+! 内容 | nèiróng | isi
+! 章 | zhāng | bab
+! 部分 | bùfen | bagian
+! 数据 | shùjù | data
+! 计算 | jìsuàn | menghitung
+! 方法 | fāngfǎ | metode, cara
+! 必须 | bìxū | harus
+
+大文看她不开心，就替她做了一个计划：每天修改五页，一个月就能改完。 | Melihatnya tidak senang, Da Wen membuatkan rencana untuknya: setiap hari merevisi lima halaman, sebulan sudah selesai.
+安妮按照计划，每天早上去图书馆，把论文一点儿一点儿地{de}调整。 | Ani mengikuti rencana itu, setiap pagi pergi ke perpustakaan dan menyesuaikan tesisnya sedikit demi sedikit.
+她发现，删掉的部分越多，论文反而显得越清楚。 | Dia mendapati bahwa makin banyak bagian yang dihapus, tesisnya justru tampak makin jelas.
+她也慢慢地{de}吸收了赵教授的意见，明白了好的研究要缩小范围，把一个小问题说透。 | Dia juga perlahan menyerap masukan Profesor Zhao dan memahami bahwa penelitian yang baik harus mempersempit cakupan dan membahas satu masalah kecil sampai tuntas.
+! 按照 | ànzhào | menurut, mengikuti
+! 删 | shān | menghapus
+! 反而 | fǎn'ér | justru
+! 意见 | yìjiàn | masukan, pendapat
+! 研究 | yánjiū | penelitian
+! 范围 | fànwéi | cakupan
+! 透 | tòu | tuntas
+
+同时，安妮也在准备申请读博士。 | Pada saat yang sama, Ani juga sedang bersiap mendaftar program doktor.
+刘教授说，今年学校只{zhǐ}招三个外国博士生，竞争很激烈，对她来说是一个很大的挑战。 | Profesor Liu bilang tahun ini kampus hanya menerima tiga mahasiswa doktoral asing; persaingannya sangat ketat, merupakan tantangan besar baginya.
+申请表要填十几页，还{hái}要挑选三篇自己最好的文章。 | Formulir pendaftarannya harus diisi belasan halaman, dan dia juga harus memilih tiga artikel terbaiknya.
+安妮挑了很久，最后挑了一篇关于声调的、一篇关于学习动机的，还{hái}有一篇写的是她教中学生的体验。 | Ani memilih lama; akhirnya dia memilih satu tentang nada, satu tentang motivasi belajar, dan satu lagi tentang pengalamannya mengajar siswa sekolah menengah.
+! 同时 | tóngshí | pada saat yang sama
+! 申请 | shēnqǐng | mendaftar
+! 博士 | bóshì | doktor
+! 招 | zhāo | menerima (mahasiswa)
+! 竞争 | jìngzhēng | persaingan
+! 激烈 | jīliè | ketat, sengit
+! 申请表 | shēnqǐngbiǎo | formulir pendaftaran
+! 篇 | piān | kata satuan untuk artikel
+! 文章 | wénzhāng | artikel
+! 声调 | shēngdiào | nada (bahasa Mandarin)
+! 动机 | dòngjī | motivasi
+! 中学生 | zhōngxuéshēng | siswa sekolah menengah
+
+这段时间，大文也很忙。 | Pada masa ini, Da Wen juga sangat sibuk.
+他的公司正在推进一个大项目：帮北京东边一个新区做智能交通系统。 | Perusahaannya sedang menjalankan sebuah proyek besar: membuat sistem lalu lintas pintar untuk sebuah kawasan baru di timur Beijing.
+那个新区位于城市和农村的中间，这几年修建了很多新的路和楼，可是交通问题越来越严重。 | Kawasan baru itu terletak di antara kota dan desa; beberapa tahun ini banyak jalan dan gedung baru dibangun, tapi masalah lalu lintasnya makin parah.
+早上上班的时候，车多得把每个路口都围住了。 | Saat jam berangkat kerja pagi, mobilnya begitu banyak sampai setiap persimpangan terkepung.
+汽车排出的气体也危害着居民的健康，空气不好的时候，很多老人和孩子都不敢出门。 | Gas buang mobil juga membahayakan kesehatan warga; saat udara buruk, banyak orang tua dan anak-anak tidak berani keluar rumah.
+政府想采用新的办法：在高峰时间限制汽车通行，同时用智能系统控制红绿灯。 | Pemerintah ingin menerapkan cara baru: membatasi kendaraan yang melintas pada jam sibuk, sekaligus mengendalikan lampu lalu lintas dengan sistem pintar.
+! 项目 | xiàngmù | proyek
+! 新区 | xīnqū | kawasan baru
+! 智能 | zhìnéng | pintar
+! 交通 | jiāotōng | lalu lintas
+! 系统 | xìtǒng | sistem
+! 农村 | nóngcūn | pedesaan
+! 严重 | yánzhòng | parah
+! 路口 | lùkǒu | persimpangan
+! 排出 | páichū | mengeluarkan
+! 气体 | qìtǐ | gas
+! 居民 | jūmín | warga
+! 健康 | jiànkāng | kesehatan
+! 空气 | kōngqì | udara
+! 高峰 | gāofēng | jam sibuk
+! 控制 | kòngzhì | mengendalikan
+! 红绿灯 | hónglǜdēng | lampu lalu lintas
+
+可是，项目做到一半，遇到了大问题。 | Namun, ketika proyek berjalan setengah, muncul masalah besar.
+很多司机反对限制汽车，觉得这样会威胁他们的工作和收入。 | Banyak sopir menentang pembatasan kendaraan; mereka merasa ini mengancam pekerjaan dan pendapatan mereka.
+有一家合作公司也害怕了，宣布退出项目，还{hái}要求退还已经投的钱。 | Sebuah perusahaan mitra juga takut, mengumumkan keluar dari proyek, bahkan meminta uang yang sudah diinvestasikan dikembalikan.
+王总很着{zháo}急，开会的时候说：“如果这次失败了，公司很难维持下去。” | Direktur Wang sangat cemas; dalam rapat dia berkata, "Kalau kali ini gagal, perusahaan akan sulit bertahan."
+! 司机 | sījī | sopir
+! 反对 | fǎnduì | menentang
+! 收入 | shōurù | pendapatan
+! 害怕 | hàipà | takut
+! 要求 | yāoqiú | meminta, menuntut
+! 失败 | shībài | gagal
+
+大文想了一个办法。 | Da Wen memikirkan sebuah cara.
+他说：“我们不能只{zhǐ}在办公室里做计划，应该先行动起来，让大家看到好处。” | Dia berkata, "Kita tidak boleh hanya membuat rencana di kantor; kita harus bergerak dulu, biar semua orang melihat manfaatnya."
+他们先在一条路上试了一个月。 | Mereka lebih dulu mencobanya di satu jalan selama sebulan.
+结果，那条路上的等车时间缩短了一半，司机们每天可以多跑好几趟。 | Hasilnya, waktu tunggu di jalan itu berkurang setengahnya; para sopir bisa menempuh beberapa perjalanan lebih banyak setiap hari.
+公司又在网上宣传这个结果，帮政府推广新的系统。 | Perusahaan lalu mempublikasikan hasil ini di internet, membantu pemerintah memperkenalkan sistem baru itu secara luas.
+慢慢地{de}，反对的声音消失了，越来越多的人支持这个项目，那家退出的公司也回来了。 | Perlahan, suara-suara penentang menghilang; makin banyak orang mendukung proyek ini, perusahaan yang tadinya keluar pun kembali.
+! 办公室 | bàngōngshì | kantor
+! 好处 | hǎochù | manfaat
+! 趟 | tàng | kali perjalanan
+! 支持 | zhīchí | mendukung
+
+项目完成的那天，新区的负责人跟大文握手，微笑着说：“你们推动了我们这个地方的现代化。” | Pada hari proyek rampung, penanggung jawab kawasan baru itu menjabat tangan Da Wen dan berkata sambil tersenyum, "Kalian telah mendorong modernisasi tempat kami."
+他们握手的照片被放在了公司的墙上，王总说这是公司的象征。 | Foto jabat tangan mereka dipasang di dinding perusahaan; Direktur Wang bilang itu lambang perusahaan.
+这件事体现了大文的能力，也提升了他在公司的地位。 | Kejadian ini menunjukkan kemampuan Da Wen, sekaligus meningkatkan kedudukannya di perusahaan.
+! 负责人 | fùzérén | penanggung jawab
+! 墙 | qiáng | dinding
+! 能力 | nénglì | kemampuan
+! 地位 | dìwèi | kedudukan
+
+十二月底，安妮的论文终于改好了，从一百二十页改到了八十页。 | Akhir Desember, tesis Ani akhirnya selesai direvisi, dari seratus dua puluh halaman menjadi delapan puluh halaman.
+博士的申请也提交了，现在只{zhǐ}需要等结果。 | Pendaftaran doktornya juga sudah diserahkan; sekarang dia hanya perlu menunggu hasilnya.
+那个周末，两个_人什么也没有做，只{zhǐ}是在家里睡觉、看电影、享受难得的休息。 | Akhir pekan itu, keduanya tidak melakukan apa pun, hanya tidur, menonton film, dan menikmati istirahat yang langka.
+安妮说：“这一年，我们好像一直在跑步。” | Ani berkata, "Tahun ini, kita seperti terus berlari."
+大文说：“一直跑步也没关系，只{zhǐ}要我们是一起跑的。” | Da Wen berkata, "Terus berlari pun tidak apa-apa, asalkan kita berlari bersama."
+在这些日子里，他们形成了一个习惯：不管多忙，每个星期天的早上一起跑步，然后吃一顿早饭。 | Selama hari-hari ini, mereka membentuk sebuah kebiasaan: sesibuk apa pun, setiap Minggu pagi berlari bersama, lalu sarapan bersama.
+有_时候是在附近的小饭馆，有_时候是在家里；在家的时候，大文会认真地{de}做两个鸡蛋，还{hái}会替安妮维修一下她那辆总是坏的电动自行车。 | Kadang di rumah makan kecil dekat rumah, kadang di rumah; kalau di rumah, Da Wen akan dengan serius memasak dua telur, juga memperbaiki sepeda listrik Ani yang selalu rusak.
+! 电影 | diànyǐng | film
+! 难得 | nándé | langka
+! 习惯 | xíguàn | kebiasaan
+! 顿 | dùn | kata satuan untuk makan
+! 饭馆 | fànguǎn | rumah makan
+! 鸡蛋 | jīdàn | telur ayam
+! 电动 | diàndòng | listrik (bertenaga listrik)
+! 自行车 | zìxíngchē | sepeda
+! 坏 | huài | rusak
+? Apa masukan Profesor Zhao tentang tesis Ani? | *Terlalu panjang dan harus dipersingkat | Judulnya harus diganti | Datanya terlalu sedikit | Bahasanya terlalu sulit
+? Mengapa banyak sopir menentang proyek Da Wen? | *Mereka merasa pembatasan kendaraan mengancam pekerjaan mereka | Mereka tidak suka teknologi | Jalannya ditutup | Mereka harus membayar pajak
+? Apa yang dilakukan perusahaan Da Wen agar orang mendukung proyek? | *Mencoba sistem di satu jalan lalu mempublikasikan hasilnya | Memberi uang kepada sopir | Mengganti nama proyek | Meminta bantuan polisi
+
+@ b5-37 | 寻找馒头 | Mencari Mantou
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 姥姥 | lǎolao | nenek (dari pihak ibu)
+! 姥爷 | lǎoye | kakek (dari pihak ibu)
+! 馒头 | Mántou | Mantou (nama kucing)
+! 北京 | Běijīng | Beijing
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+一月底，安妮的爸爸妈妈又要来北京过春节了。 | Akhir Januari, ayah dan ibu Ani akan datang lagi ke Beijing untuk merayakan Tahun Baru Imlek.
+这次他们打算住一个月，比上次延长了两个星期。 | Kali ini mereka berencana tinggal sebulan, dua minggu lebih lama dari sebelumnya.
+大文提前制定了一个详细的计划：哪天去哪里玩，哪天在家休息，哪天跟姥姥姥爷一起吃饭。 | Da Wen jauh-jauh hari menyusun rencana terperinci: hari apa jalan-jalan ke mana, hari apa beristirahat di rumah, hari apa makan bersama Nenek dan Kakek.
+可是，爸爸妈妈来的前一天，发生了一件意外的事：姥姥家的猫馒头不见了！ | Namun, sehari sebelum ayah dan ibu datang, terjadi hal tak terduga: kucing Nenek, Mantou, hilang!
+! 春节 | Chūnjié | Tahun Baru Imlek
+! 提前 | tíqián | lebih awal
+! 详细 | xiángxì | terperinci
+! 意外 | yìwài | tak terduga
+! 猫 | māo | kucing
+
+姥姥急得一晚上没有睡觉。 | Nenek begitu cemas sampai semalaman tidak tidur.
+馒头已经十二岁了，在姥姥心里，它占着跟孩子一样重要的位置。 | Mantou sudah berumur dua belas tahun; di hati Nenek, ia menempati posisi sama pentingnya dengan seorang anak.
+第二天一早，全家人展开了寻找。 | Keesokan paginya, sekeluarga mulai melakukan pencarian.
+大家组成了三个组：姥爷沿着胡同往东找，大文往西找，安妮去附近的公园。 | Semua orang membentuk tiga kelompok: Kakek mencari menyusuri gang ke arah timur, Da Wen ke arah barat, Ani ke taman di dekat situ.
+安妮还{hái}做了一张找猫的通知，上面展示着馒头的照片，写着：“找到的人，我们赠送一份礼物。” | Ani juga membuat pengumuman pencarian kucing; di situ dipajang foto Mantou dan tertulis, "Bagi yang menemukannya, kami akan memberikan sebuah hadiah."
+! 位置 | wèizhì | posisi
+! 组 | zǔ | kelompok
+! 胡同 | hútòng | gang tradisional Beijing
+! 通知 | tōngzhī | pengumuman
+! 礼物 | lǐwù | hadiah
+
+找了一个上午，一点儿消息也没有。 | Mencari sepagian, tak ada kabar sedikit pun.
+大文说，猫丢了以后，常常会躲在离家不远的地方，人越多，它越不敢出来。 | Da Wen bilang setelah kucing hilang, biasanya ia bersembunyi tak jauh dari rumah; makin banyak orang, makin ia tidak berani keluar.
+他上网咨询了一个养猫的朋友，朋友建议他们针对猫的习惯想办法：“晚上人少的时候，拿着它喜欢吃的东西，轻轻地{de}叫它的名字。” | Dia bertanya lewat internet kepada seorang teman yang memelihara kucing; temannya menyarankan mereka mencari cara sesuai kebiasaan kucing, "Malam hari saat sepi, bawa makanan kesukaannya dan panggil namanya pelan-pelan."
+! 躲 | duǒ | bersembunyi
+! 养 | yǎng | memelihara
+! 习惯 | xíguàn | kebiasaan
+! 轻 | qīng | pelan, ringan
+
+可是下午，他们还{hái}得{děi}去机场迎接爸爸妈妈。 | Namun sore harinya, mereka masih harus ke bandara menjemput ayah dan ibu.
+飞机准时到了，妈妈一出来就抓住安妮的手：“你瘦了！”爸爸也笑着走过来，跟大文握了握手。 | Pesawat tiba tepat waktu; begitu keluar, ibu langsung memegang tangan Ani, "Kamu kurus!" Ayah juga tersenyum menghampiri dan menjabat tangan Da Wen.
+在车上，安妮把馒头的事告诉了他们。 | Di mobil, Ani menceritakan soal Mantou kepada mereka.
+爸爸说：“我们先别去饭店了，直接去姥姥家，帮着一起找。” | Ayah berkata, "Kita jangan ke hotel dulu, langsung ke rumah Nenek, bantu mencari bersama."
+大文想阻止他：“爸爸，您坐了这么长时间的飞机，太累了。” | Da Wen ingin mencegahnya, "Ayah, Ayah sudah lama naik pesawat, terlalu lelah."
+爸爸摇摇头：“一家人，不说这个。” | Ayah menggelengkan kepala, "Satu keluarga, jangan bicara begitu."
+! 机场 | jīchǎng | bandara
+! 准时 | zhǔnshí | tepat waktu
+! 瘦 | shòu | kurus
+! 饭店 | fàndiàn | hotel
+! 直接 | zhíjiē | langsung
+
+晚上十点，胡同里很安静。 | Pukul sepuluh malam, gang itu sangat sepi.
+大家抓紧时间，按照朋友说的办法，拿着鱼，在院子周围轻轻地{de}叫：“馒头，馒头……” | Semua orang bergegas memanfaatkan waktu; mengikuti cara yang disarankan teman, mereka membawa ikan dan memanggil pelan di sekitar halaman, "Mantou, Mantou..."
+忽然，爸爸指着邻居家的屋顶说：“那里有东西在动！” | Tiba-tiba ayah menunjuk atap rumah tetangga dan berkata, "Ada yang bergerak di sana!"
+大文用手机的灯一照，真的是馒头！ | Da Wen menyorotkan lampu ponselnya — benar, itu Mantou!
+它在屋顶上慢慢地{de}移动，可是不敢跳下来。 | Ia bergerak perlahan di atas atap, tapi tidak berani melompat turun.
+大文找来一个梯子，爬了上去。 | Da Wen mengambil tangga dan memanjat ke atas.
+他刚伸手，馒头就向后退，差点儿掉下去。 | Begitu dia mengulurkan tangan, Mantou mundur, hampir terjatuh.
+大文不敢用力，只{zhǐ}好把鱼放在手上，等它自己过来。 | Da Wen tidak berani memakai tenaga; dia terpaksa meletakkan ikan di tangannya dan menunggu kucing itu mendekat sendiri.
+等了十几分钟，馒头终于走过来，咬了一口鱼，大文这才{cái}一下子抓住了它。 | Setelah menunggu belasan menit, Mantou akhirnya mendekat dan menggigit ikan itu; barulah Da Wen menangkapnya dengan cepat.
+! 安静 | ānjìng | sepi, tenang
+! 鱼 | yú | ikan
+! 院子 | yuànzi | halaman
+! 周围 | zhōuwéi | sekitar
+! 忽然 | hūrán | tiba-tiba
+! 指 | zhǐ | menunjuk
+! 邻居 | línjū | tetangga
+! 屋顶 | wūdǐng | atap
+! 照 | zhào | menyorot
+! 梯子 | tīzi | tangga
+! 爬 | pá | memanjat
+! 差点儿 | chàdiǎnr | hampir
+! 掉 | diào | jatuh
+
+下来的时候，大文的脚不小心撞在了墙上，疼得他叫了一声。 | Saat turun, kaki Da Wen tidak sengaja membentur dinding, sakitnya membuat dia berteriak.
+可是他手里紧紧地{de}抱着馒头，一点儿也没有松开。 | Tapi tangannya memeluk Mantou erat-erat, sedikit pun tidak melepaskannya.
+姥姥接过馒头，眼泪止不住地{de}流下来。 | Nenek menerima Mantou, air matanya mengalir tak terbendung.
+馒头好像也知道自己错了，在姥姥怀里摇着尾巴。 | Mantou seolah tahu dirinya bersalah, mengibaskan ekornya di pelukan Nenek.
+! 脚 | jiǎo | kaki
+! 墙 | qiáng | dinding
+! 疼 | téng | sakit
+! 紧 | jǐn | erat
+! 松开 | sōngkāi | melepaskan
+! 眼泪 | yǎnlèi | air mata
+! 流 | liú | mengalir
+! 怀 | huái | pelukan
+! 尾巴 | wěiba | ekor
+
+第二天，大文的脚肿了，安妮陪他去看医生。 | Keesokan harinya kaki Da Wen bengkak; Ani menemaninya ke dokter.
+医生说没有大问题，给他开了一点儿止疼的药，还{hái}让他注重休息，一个星期以内别跑步。 | Dokter bilang tidak ada masalah besar, memberinya sedikit obat pereda nyeri, dan memintanya mengutamakan istirahat serta tidak berlari selama seminggu.
+爸爸也让医生检查了一下身体。 | Ayah juga meminta dokter memeriksa kesehatannya.
+医生说，爸爸的血压有点儿高，要运用综合的方法：少吃盐，多运动，按时吃药，这样有助于预防心脏的问题。 | Dokter bilang tekanan darah ayah agak tinggi; harus memakai cara yang menyeluruh: kurangi garam, perbanyak olahraga, minum obat tepat waktu; ini membantu mencegah masalah jantung.
+“光依靠吃药是不够的，要靠自己改变生活习惯。” | "Hanya mengandalkan obat tidak cukup; harus mengandalkan diri sendiri untuk mengubah kebiasaan hidup."
+! 肿 | zhǒng | bengkak
+! 检查 | jiǎnchá | memeriksa
+! 血压 | xuèyā | tekanan darah
+! 盐 | yán | garam
+! 按时 | ànshí | tepat waktu
+! 心脏 | xīnzàng | jantung
+! 改变 | gǎibiàn | mengubah
+
+从那天开始，爸爸每天早上跟姥爷一起在胡同里散步，下午跟姥爷下棋。 | Sejak hari itu, setiap pagi ayah berjalan-jalan di gang bersama Kakek, dan sore harinya bermain catur bersama Kakek.
+两个老人一个说印度尼西亚语，一个说北京话，可是好像能听懂对方。 | Dua orang tua itu, yang satu berbahasa Indonesia, yang satu berlogat Beijing, tapi seolah bisa saling mengerti.
+有_时候他们为了一步棋争得脸都红了，可是第二天又早早地{de}坐在一起。 | Terkadang mereka berdebat soal satu langkah catur sampai wajah memerah, tapi keesokan harinya duduk bersama lagi pagi-pagi.
+姥爷说：“这个组合不错，一个_人掌握中国的棋，一个_人拥有印度尼西亚的耐心。” | Kakek berkata, "Pasangan ini lumayan; yang satu menguasai catur Tiongkok, yang satu memiliki kesabaran Indonesia."
+! 散步 | sànbù | berjalan-jalan
+! 下棋 | xiàqí | bermain catur
+! 印度尼西亚语 | Yìndùníxīyàyǔ | bahasa Indonesia
+! 北京话 | Běijīnghuà | logat Beijing
+! 对方 | duìfāng | pihak lain
+! 棋 | qí | catur
+! 脸 | liǎn | wajah
+! 耐心 | nàixīn | kesabaran
+
+安妮看着他们，觉得这一个月增进的，不只{zhǐ}是两个老人的友谊，还{hái}有两个家庭之间的感情。 | Ani memandang mereka dan merasa bahwa yang bertambah erat selama sebulan ini bukan hanya persahabatan dua orang tua itu, tapi juga ikatan antara dua keluarga.
+以前，她担心两个家庭的文化不同，会造成很多问题。 | Dulu dia khawatir perbedaan budaya kedua keluarga akan menimbulkan banyak masalah.
+现在她的想法转变了：只{zhǐ}要大家都珍惜对方，不同的文化也可以在一起。 | Sekarang pikirannya berubah: asalkan semua orang saling menghargai, budaya yang berbeda pun bisa bersatu.
+! 友谊 | yǒuyì | persahabatan
+! 家庭 | jiātíng | keluarga
+! 之间 | zhījiān | antara
+! 感情 | gǎnqíng | ikatan perasaan
+! 文化 | wénhuà | budaya
+? Mengapa Nenek begitu cemas? | *Kucingnya, Mantou, hilang | Orang tua Ani terlambat | Kakek sakit | Rumahnya rusak
+? Di mana Mantou akhirnya ditemukan? | *Di atap rumah tetangga | Di taman | Di bawah ranjang | Di bandara
+? Apa saran dokter untuk ayah Ani? | *Kurangi garam, perbanyak olahraga, dan minum obat tepat waktu | Berhenti bermain catur | Pulang ke Indonesia | Tidak boleh berjalan
