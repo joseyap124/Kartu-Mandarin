@@ -1136,3 +1136,390 @@
 ? Apa yang ditulis kakek dengan kuas pada pagi hari pernikahan? | *Dua huruf "bahagia" di kertas merah | Nama kedua pengantin | Sebuah puisi | Undangan pernikahan
 ? Bagaimana ayah Ani bisa berbicara bahasa Mandarin di upacara? | *Membaca kalimat yang ditulis Ani dalam pinyin | Dia sudah lama belajar | Da Wen menerjemahkan | Dia menghafal dari TV
 ? Apa judul puisi teman Da Wen? | *Perpustakaan | Pernikahan | Beijing | Cinta
+
+@ b5-16 | 第一次当老师 | Pertama kali menjadi guru
+! 北京 | Běijīng | Beijing
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 刘 | Liú | Liu (nama marga)
+! 美子 | Měizǐ | Miko (nama orang)
+婚礼以后，新的学年开始了。 | Setelah pernikahan, tahun ajaran baru dimulai.
+安妮去学校注册的时候，发现自己的身份已经变了：表上“婚姻”那一栏，她第一次写了“已婚”。 | Saat mendaftar ulang di kampus, Ani menyadari statusnya sudah berubah: di kolom "status pernikahan" pada formulir, untuk pertama kalinya dia menulis "menikah".
+这个学年，她除了上课，还要完成教学实习，才_能拿到足够的学分。 | Tahun ajaran ini, selain kuliah, dia juga harus menyelesaikan praktik mengajar agar mendapat cukup SKS.
+刘教授是她的指导老师，他把安妮安排到了一个中级汉语班。 | Profesor Liu adalah dosen pembimbingnya; dia menempatkan Ani di sebuah kelas bahasa Mandarin tingkat menengah.
+刘教授说：“你自己学过{guo}汉语，最了解外国学生的困难，这是你的优势。” | Profesor Liu berkata, "Kamu sendiri pernah belajar bahasa Mandarin, paling memahami kesulitan mahasiswa asing; itu kelebihanmu."
+! 婚姻 | hūnyīn | pernikahan
+! 栏 | lán | kolom
+! 已婚 | yǐhūn | sudah menikah
+! 实习 | shíxí | praktik, magang
+! 优势 | yōushì | kelebihan, keunggulan
+
+第一节课前一天晚上，安妮紧张得睡不着{zháo}。 | Malam sebelum kelas pertama, Ani begitu gugup sampai tidak bisa tidur.
+她把教案改了五遍，每个题目、每个例子都想好了。 | Dia merevisi rencana mengajarnya lima kali; setiap soal dan setiap contoh sudah dipikirkan matang.
+大文说：“你就想，学生就是三年前的你自己。你那时候最需要什么，就给他们什么。” | Da Wen berkata, "Bayangkan saja mahasiswamu adalah dirimu tiga tahun lalu. Apa yang paling kamu butuhkan waktu itu, berikan itu kepada mereka."
+安妮想了想：“我那时候最需要的，是有人告诉我，说错了也没关系。” | Ani berpikir sejenak, "Yang paling kubutuhkan waktu itu adalah ada orang yang bilang salah bicara pun tidak apa-apa."
+! 教案 | jiào'àn | rencana mengajar
+
+第二天，安妮站在教室前面，下面坐着十五个学生，来自十个国家。 | Keesokan harinya Ani berdiri di depan kelas; di depannya duduk lima belas mahasiswa dari sepuluh negara.
+有一个德国学生，在自己的国家是学物理的；有一个法国女生，读的是哲学；还有一个年纪比较大的日本人，已经有了博士学历，是来研究中国文学的学者。 | Ada seorang mahasiswa Jerman yang di negaranya belajar fisika; seorang mahasiswi Prancis yang kuliah filsafat; dan seorang Jepang yang agak lebih tua, sudah bergelar doktor, seorang sarjana yang datang untuk meneliti sastra Tiongkok.
+安妮看着他们，心里想：“他们每一个人，在自己的学科里都比我厉害。” | Ani memandangi mereka dan berpikir, "Setiap orang dari mereka lebih hebat dariku di bidang ilmunya masing-masing."
+可是一开口，她就不紧张了。 | Namun begitu mulai berbicara, dia tidak gugup lagi.
+她先讲了自己刚来北京的时候，把“我要水饺”说得像“我要睡觉”的故事。 | Dia lebih dulu menceritakan kisahnya waktu baru datang ke Beijing, mengucapkan "aku mau pangsit rebus" sampai terdengar seperti "aku mau tidur".
+学生们都笑了，教室里的气氛一下子轻松了。 | Para mahasiswa tertawa; suasana kelas seketika menjadi santai.
+! 德国 | Déguó | Jerman
+! 法国 | Fǎguó | Prancis
+! 日本 | Rìběn | Jepang
+! 博士 | bóshì | doktor (S3)
+! 水饺 | shuǐjiǎo | pangsit rebus
+! 气氛 | qìfēn | suasana
+
+这个班最难的是写作。 | Yang paling sulit di kelas ini adalah menulis karangan.
+很多学生说得很好，可是一写就错，有的连汉字都忘了怎么写。 | Banyak mahasiswa pandai berbicara, tapi begitu menulis langsung salah; ada yang bahkan lupa cara menulis hanzi.
+安妮让他们每天写一篇小日记，用铅笔写，写错了就用橡皮擦掉重{chóng}写，不能用手机。 | Ani menyuruh mereka menulis buku harian pendek setiap hari, dengan pensil; kalau salah dihapus dengan penghapus lalu ditulis ulang, tidak boleh memakai ponsel.
+一开始大家都抱怨，可是一个月以后，他们写的字越来越好看了。 | Awalnya semua mengeluh, tapi sebulan kemudian tulisan tangan mereka makin bagus.
+那个日本学者交给她一篇日记，写的是他小_时候读中国诗的回忆，写得像文学作品一样美。 | Sarjana Jepang itu menyerahkan sebuah catatan harian tentang kenangan masa kecilnya membaca puisi Tiongkok, ditulis seindah karya sastra.
+安妮读完，在后面写了一句：“谢谢你，我也学到了很多。” | Selesai membaca, Ani menulis satu kalimat di belakangnya, "Terima kasih, aku juga belajar banyak."
+! 铅笔 | qiānbǐ | pensil
+! 擦 | cā | menghapus
+! 抱怨 | bàoyuàn | mengeluh
+! 回忆 | huíyì | kenangan
+! 作品 | zuòpǐn | karya
+
+除了这个班，刘教授还让她每周去一次学校附近的国际幼儿园，教孩子们学拼音。 | Selain kelas ini, Profesor Liu juga memintanya seminggu sekali ke taman kanak-kanak internasional di dekat kampus, mengajari anak-anak pinyin.
+孩子们才五六岁，坐不住，一会儿要喝水，一会儿要上厕所。 | Anak-anak itu baru lima enam tahun, tidak bisa duduk diam; sebentar mau minum, sebentar mau ke toilet.
+安妮教他们唱字母歌，a、o、e，一边唱一边跳，孩子们都很喜欢。 | Ani mengajari mereka lagu alfabet, a, o, e, sambil bernyanyi sambil menari; anak-anak sangat menyukainya.
+有一个女孩子每次见到她，都抱着她的腿说：“安妮老师，我爱你！” | Ada seorang gadis kecil yang setiap kali bertemu langsung memeluk kakinya dan berkata, "Bu Guru Ani, aku sayang Ibu!"
+安妮觉得，教小孩子比教大学生累多了，可是也开心多了。 | Ani merasa mengajar anak kecil jauh lebih melelahkan daripada mengajar mahasiswa, tapi juga jauh lebih menyenangkan.
+! 厕所 | cèsuǒ | toilet
+
+周末，安妮回了一次以前住的宿舍，去看她的老同学美子。 | Akhir pekan, Ani kembali sekali ke asrama tempat tinggalnya dulu untuk menjenguk teman lamanya, Miko.
+美子正在准备一个学术会议，书架上、桌子上都是图书馆借来的书。 | Miko sedang menyiapkan sebuah konferensi akademik; rak buku dan meja penuh buku pinjaman perpustakaan.
+美子说：“我们系下个月要开会，我要用汉语发言，题目是关于中日语文教育的比较。” | Miko berkata, "Bulan depan jurusan kami mengadakan konferensi; aku harus presentasi dalam bahasa Mandarin, topiknya tentang perbandingan pendidikan bahasa di Tiongkok dan Jepang."
+她还{hái}给安妮看了一份问卷：“你能帮我看看，这些问题写得清楚吗？” | Dia juga menunjukkan sebuah kuesioner kepada Ani, "Bisa bantu aku melihat, pertanyaan-pertanyaan ini sudah jelas belum?"
+两个_人在宿舍里聊了一个下午，好像回到了以前当学生的日子。 | Keduanya mengobrol di asrama sepanjang sore, seolah kembali ke masa ketika mereka masih mahasiswa.
+! 会议 | huìyì | konferensi, rapat
+! 发言 | fāyán | berbicara, presentasi
+
+晚上回到家，大文也有好消息：他们公司研发的一个新软件，研制了两年，终于成功了。 | Malam harinya di rumah, Da Wen juga punya kabar baik: sebuah perangkat lunak baru yang dikembangkan perusahaannya, setelah dua tahun dikembangkan, akhirnya berhasil.
+安妮也告诉他，刘教授说，实习结束以后，她可以拿到一个教汉语的证书。 | Ani juga memberitahunya bahwa menurut Profesor Liu, setelah praktik selesai dia bisa mendapat sertifikat mengajar bahasa Mandarin.
+大文说：“那我们今天庆祝一下吧！” | Da Wen berkata, "Kalau begitu, ayo kita rayakan hari ini!"
+安妮说：“庆祝可以，但是我先要改完二十篇日记。” | Ani berkata, "Merayakan boleh, tapi aku harus memeriksa dua puluh catatan harian dulu."
+大文叹气说：“当老师的老公，真不容易。” | Da Wen menghela napas, "Jadi suami seorang guru, sungguh tidak mudah."
+! 软件 | ruǎnjiàn | perangkat lunak
+! 庆祝 | qìngzhù | merayakan
+! 叹气 | tànqì | menghela napas
+? Apa nasihat Da Wen sebelum Ani mengajar pertama kali? | *Anggap mahasiswa sebagai dirinya tiga tahun lalu | Jangan bercanda di kelas | Siapkan banyak ujian | Bicara dengan sangat cepat
+? Bagaimana Ani melatih menulis mahasiswanya? | *Menulis buku harian dengan pensil setiap hari | Mengetik di ponsel | Menghafal puisi | Menyalin buku pelajaran
+? Apa yang diajarkan Ani di taman kanak-kanak? | *Pinyin dan lagu alfabet | Matematika | Puisi kuno | Kaligrafi
+
+@ b5-17 | 大文的选择 | Pilihan Da Wen
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 天津 | Tiānjīn | Tianjin
+! 王 | Wáng | Wang (nama marga)
+! 刘 | Liú | Liu (nama marga)
+! 北京 | Běijīng | Beijing
+十一月，大文的公司召开了一次大会。 | Bulan November, perusahaan Da Wen mengadakan rapat besar.
+因为新软件开发得很成功，老板在大会上表扬了大文的团队。 | Karena perangkat lunak baru berhasil dikembangkan, bos memuji tim Da Wen di rapat besar itu.
+会后，老板的秘书把大文叫到了办公室。 | Setelah rapat, sekretaris bos memanggil Da Wen ke kantor.
+王总说：“大文，你来公司五年了，本领大家都看到了。我想调你去新成立的部门，担任技术经理。” | Pak Direktur Wang berkata, "Da Wen, kamu sudah lima tahun di perusahaan; kemampuanmu sudah dilihat semua orang. Aku ingin memindahkanmu ke departemen yang baru dibentuk, menjabat sebagai manajer teknis."
+“待遇当然也会提高，工资多百分之三十。” | "Tentu saja kesejahteraannya juga naik; gajinya bertambah tiga puluh persen."
+大文又高兴又吃惊，说：“谢谢王总，我想回去考虑一下。” | Da Wen senang sekaligus terkejut, lalu berkata, "Terima kasih, Pak Wang, saya ingin pulang dan mempertimbangkannya dulu."
+! 软件 | ruǎnjiàn | perangkat lunak
+! 表扬 | biǎoyáng | memuji
+! 王总 | Wáng zǒng | Pak Direktur Wang
+! 部门 | bùmén | departemen
+
+他为什么要考虑呢？ | Kenapa dia harus mempertimbangkan?
+因为一个星期以前，他的大学同学阿强找过{guo}他，想跟他一起创业。 | Karena seminggu sebelumnya, teman kuliahnya, A Qiang, menemuinya dan mengajaknya merintis usaha bersama.
+阿强本来在一家大机构当工程师，上个月辞职了。 | A Qiang awalnya bekerja sebagai insinyur di sebuah lembaga besar, bulan lalu dia mengundurkan diri.
+他说：“现在各行各业都需要好的软件，这个行业的机会太多了。我们自己开公司，自己当老板！” | Dia berkata, "Sekarang semua bidang usaha butuh perangkat lunak yang bagus; peluang di industri ini sangat banyak. Kita buka perusahaan sendiri, jadi bos sendiri!"
+大文说：“创业很辛苦，也很危险。” | Da Wen berkata, "Merintis usaha itu sangat berat, juga berisiko."
+阿强说：“我知道。可是我不想一辈子给别人打工。” | A Qiang berkata, "Aku tahu. Tapi aku tidak mau seumur hidup bekerja untuk orang lain."
+! 打工 | dǎgōng | bekerja (untuk orang lain)
+! 一辈子 | yíbèizi | seumur hidup
+
+那天晚上，大文把两件事都告诉了安妮。 | Malam itu, Da Wen menceritakan kedua hal itu kepada Ani.
+安妮问：“你自己更想做什么？” | Ani bertanya, "Kamu sendiri lebih ingin melakukan apa?"
+大文想了很久：“我喜欢做技术，不太喜欢管人。可是创业的话，什么都要管：经营、客户、合同……” | Da Wen berpikir lama, "Aku suka mengerjakan teknis, kurang suka mengatur orang. Tapi kalau merintis usaha, semuanya harus diurus: pengelolaan, klien, kontrak..."
+安妮说：“那当技术经理呢？也要管人啊。” | Ani berkata, "Lalu jadi manajer teknis? Juga harus mengatur orang, lho."
+大文笑了：“对，看来两个都不是最理想的。” | Da Wen tertawa, "Benar, sepertinya keduanya bukan yang paling ideal."
+他的爸爸是公务员，一辈子都在同一个单位，最怕变化。 | Ayahnya pegawai negeri, seumur hidup bekerja di instansi yang sama, paling takut perubahan.
+爸爸听说以后，马上打电话来：“创业？现在就业这么难，多少人失去工作！你有这么好的工作，还想离职？” | Begitu mendengarnya, ayahnya langsung menelepon, "Merintis usaha? Sekarang cari kerja begini sulit, banyak sekali orang kehilangan pekerjaan! Kamu punya pekerjaan sebagus ini, masih mau berhenti?"
+! 理想 | lǐxiǎng | ideal
+! 单位 | dānwèi | instansi, kantor
+
+为了更了解情况，周末大文跟着阿强去了天津的一个工厂。 | Untuk lebih memahami situasinya, akhir pekan Da Wen ikut A Qiang ke sebuah pabrik di Tianjin.
+阿强说，这个工厂可能是他们的第一个客户。 | A Qiang berkata pabrik ini mungkin bisa menjadi klien pertama mereka.
+工厂门口的保安检查了他们的身份证，才让他们进去。 | Satpam di gerbang pabrik memeriksa kartu identitas mereka, baru mengizinkan masuk.
+负责接待他们的是一位姓刘的工程师。 | Yang bertugas menyambut mereka adalah seorang insinyur bermarga Liu.
+他带他们参观了生产车间：这里主要加工汽车用的小零件，每天的产量有十万个。 | Dia mengajak mereka melihat ruang produksi: di sini terutama mengolah suku cadang kecil untuk mobil, produksinya seratus ribu buah per hari.
+可是工人的劳动强度很大，很多机器还要用手操作。 | Namun beban kerja para buruh sangat berat; banyak mesin masih harus dioperasikan dengan tangan.
+刘工程师说：“我们想开展自动化，提高产品的质量。这需要好的软件，也需要会用的人。” | Insinyur Liu berkata, "Kami ingin menjalankan otomatisasi untuk meningkatkan kualitas produk. Ini butuh perangkat lunak yang bagus, juga orang yang bisa memakainya."
+“工人们的技能也要提高，以后我们还要给他们上课。” | "Keterampilan para buruh juga harus ditingkatkan; nanti kami juga akan memberi mereka pelatihan."
+! 身份证 | shēnfènzhèng | kartu identitas
+! 车间 | chējiān | ruang produksi
+! 零件 | língjiàn | suku cadang
+! 机器 | jīqì | mesin
+! 自动化 | zìdònghuà | otomatisasi
+
+回北京的火车上，大文一直看着窗户外边。 | Di kereta pulang ke Beijing, Da Wen terus memandang ke luar jendela.
+外边是一片一片的工厂，天津是中国北方重要的工业城市，汽车产业很发达。 | Di luar terhampar pabrik-pabrik; Tianjin adalah kota industri penting di utara Tiongkok, industri otomotifnya sangat maju.
+阿强说：“你看，中国有这么多工厂，每一个都需要我们这样的人。” | A Qiang berkata, "Lihat, Tiongkok punya begitu banyak pabrik, masing-masing butuh orang seperti kita."
+大文说：“你说得对。可是我还没有准备好。” | Da Wen berkata, "Kamu benar. Tapi aku belum siap."
+“我想先在公司里当两年经理，学习怎么管理一个队伍，怎么跟客户合作。” | "Aku ingin jadi manajer di perusahaan dulu selama dua tahun, belajar cara memimpin tim dan bekerja sama dengan klien."
+“两年以后，如果你的公司还需要人，我再来找你。” | "Dua tahun lagi, kalau perusahaanmu masih butuh orang, aku akan mencarimu."
+阿强有点儿失望，可是也理解：“好，一言为定。我先去把公司成立起来，等你！” | A Qiang agak kecewa tapi juga mengerti, "Baik, sepakat. Aku dirikan perusahaannya dulu, kutunggu kamu!"
+! 发达 | fādá | maju
+! 管理 | guǎnlǐ | mengelola, memimpin
+! 一言为定 | yìyánwéidìng | janji, sepakat
+
+星期一，大文去新部门报到了。 | Hari Senin, Da Wen melapor ke departemen baru.
+第一件事，是看几十份简历，给新部门招人。 | Hal pertama adalah membaca puluhan riwayat hidup untuk merekrut orang di departemen baru.
+第二件事，是写一份报告，说明新部门明年要做什么。 | Hal kedua adalah menulis laporan yang menjelaskan apa yang akan dikerjakan departemen baru tahun depan.
+第三件事，是给客服部门开通一个新的电话线路。 | Hal ketiga adalah membuka saluran telepon baru untuk bagian layanan pelanggan.
+晚上回家，他累得躺在沙发上不想动。 | Malam pulang ke rumah, dia begitu lelah sampai berbaring di sofa tidak mau bergerak.
+安妮问：“当领导的感觉怎么样？” | Ani bertanya, "Bagaimana rasanya jadi pemimpin?"
+大文说：“以前我只管电脑，现在要管二十个人。人比电脑难多了！” | Da Wen berkata, "Dulu aku hanya mengurus komputer, sekarang harus mengurus dua puluh orang. Manusia jauh lebih sulit daripada komputer!"
+一个月以后，阿强的小公司开业了。 | Sebulan kemudian, perusahaan kecil A Qiang mulai beroperasi.
+大文和安妮送去了一盆花，卡片上写着：“祝开业大吉，两年后见！” | Da Wen dan Ani mengirim sepot bunga, kartunya bertuliskan, "Selamat atas pembukaan usaha, sampai jumpa dua tahun lagi!"
+! 招人 | zhāorén | merekrut orang
+! 卡片 | kǎpiàn | kartu
+! 大吉 | dàjí | sangat beruntung
+? Apa tawaran bos kepada Da Wen? | *Menjadi manajer teknis di departemen baru | Pindah ke Shanghai | Membuka perusahaan sendiri | Menjadi sekretaris
+? Mengapa ayah Da Wen tidak setuju dia merintis usaha? | *Sekarang mencari kerja sulit dan pekerjaannya sudah bagus | Dia tidak suka A Qiang | Usahanya terlalu jauh | Da Wen baru menikah
+? Apa keputusan Da Wen? | *Menjadi manajer dua tahun dulu, lalu mungkin bergabung dengan A Qiang | Langsung merintis usaha | Berhenti bekerja | Pindah ke Tianjin
+
+@ b5-18 | 第一次出差 | Perjalanan dinas pertama
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 上海 | Shànghǎi | Shanghai
+! 北京 | Běijīng | Beijing
+! 周 | Zhōu | Zhou (nama marga)
+! 王 | Wáng | Wang (nama marga)
+当了经理以后，大文的第一个大项目，是跟一家德国企业合作。 | Setelah menjadi manajer, proyek besar pertama Da Wen adalah bekerja sama dengan sebuah perusahaan Jerman.
+这家企业是一个很有名的品牌，专门制造机器，它的中国总部设立在上海。 | Perusahaan itu merek yang sangat terkenal, khusus memproduksi mesin; kantor pusatnya di Tiongkok didirikan di Shanghai.
+他们想引进大文公司的软件，用在自己的工厂里。 | Mereka ingin mendatangkan perangkat lunak perusahaan Da Wen untuk dipakai di pabrik mereka sendiri.
+王总说：“这是我们公司今年最重要的业务，你去上海，把协议签了。” | Pak Wang berkata, "Ini bisnis terpenting perusahaan kita tahun ini; kamu pergi ke Shanghai dan tandatangani perjanjiannya."
+这是大文第一次一个_人去出差，而且是谈这么大的商务。 | Ini pertama kalinya Da Wen dinas sendirian, apalagi membicarakan urusan bisnis sebesar ini.
+! 德国 | Déguó | Jerman
+! 机器 | jīqì | mesin
+! 软件 | ruǎnjiàn | perangkat lunak
+! 出差 | chūchāi | perjalanan dinas
+
+出发前，安妮帮他收拾行李。 | Sebelum berangkat, Ani membantunya mengemas barang.
+她把他最好的西装和领带放进箱子，又检查了一遍名片。 | Dia memasukkan jas dan dasi terbaiknya ke koper, lalu memeriksa sekali lagi kartu namanya.
+名片是新印的，上面写着“技术部经理”。 | Kartu namanya baru dicetak, bertuliskan "Manajer Departemen Teknik".
+大文看着名片说：“我还是不习惯这个名字，好像在说别人。” | Da Wen memandangi kartu nama itu, "Aku masih belum terbiasa dengan jabatan ini, seperti sedang membicarakan orang lain."
+安妮说：“那你就把它当作一个新的角色。职场就是一个大舞台。” | Ani berkata, "Kalau begitu anggap saja itu peran baru. Dunia kerja adalah panggung besar."
+! 箱子 | xiāngzi | koper
+! 印 | yìn | mencetak
+! 当作 | dàngzuò | menganggap sebagai
+! 角色 | juésè | peran
+! 舞台 | wǔtái | panggung
+
+到了上海，对方的商务主任亲自来接他。 | Sesampainya di Shanghai, direktur urusan bisnis pihak mitra datang sendiri menjemputnya.
+第二天_上午，双方召开了会议，由德国公司的中国区总经理主持。 | Keesokan paginya kedua pihak mengadakan rapat, dipimpin oleh direktur utama wilayah Tiongkok perusahaan Jerman itu.
+会上还有一位从德国聘请来的专家，汉语说得非常好。 | Dalam rapat itu juga ada seorang ahli yang didatangkan dari Jerman; bahasa Mandarinnya sangat bagus.
+专家问了很多技术问题，大文一个一个地{de}回答，回答得很清楚。 | Ahli itu mengajukan banyak pertanyaan teknis; Da Wen menjawabnya satu per satu dengan sangat jelas.
+最后，总经理说：“我们对你们的产品很满意。不过，我们有一个要求：你们要派人来给我们的员工培训。” | Akhirnya direktur utama berkata, "Kami sangat puas dengan produk kalian. Namun kami punya satu syarat: kalian harus mengirim orang untuk melatih karyawan kami."
+大文说：“没有问题，我们会派最好的工程师来，配合你们的团队。” | Da Wen berkata, "Tidak masalah, kami akan mengirim insinyur terbaik untuk bekerja sama dengan tim kalian."
+
+下午，双方正式签订了合作协议。 | Sore harinya, kedua pihak resmi menandatangani perjanjian kerja sama.
+大文拿着笔，在协议的最后一页签字。 | Da Wen memegang pena dan menandatangani halaman terakhir perjanjian.
+他的手有点儿抖，签名写得歪歪扭扭的。 | Tangannya sedikit gemetar; tanda tangannya pun bengkok-bengkok.
+德国专家笑着说：“我第一次签合同的时候，也是这样。” | Ahli Jerman itu tertawa, "Saat pertama kali menandatangani kontrak, aku juga begitu."
+晚上，对方请大文吃饭。 | Malam harinya, pihak mitra mentraktir Da Wen makan.
+吃饭的时候，大家聊起了中国的变化。 | Saat makan, semua mengobrol tentang perubahan di Tiongkok.
+专家说：“三十年前，中国主要是生产便宜的东西；现在，中国企业也有了自己的名牌，很多年轻人有自己的事业。” | Ahli itu berkata, "Tiga puluh tahun lalu, Tiongkok terutama memproduksi barang murah; sekarang perusahaan Tiongkok juga punya merek terkenal sendiri, dan banyak anak muda punya usaha sendiri."
+“我的爷爷是农民，我的爸爸是工厂的职工，我是专家。三代人，三种生活。” | "Kakekku petani, ayahku buruh pabrik, aku seorang ahli. Tiga generasi, tiga kehidupan."
+大文说：“中国也一样。我姥爷是工人，我是工程师。” | Da Wen berkata, "Tiongkok juga sama. Kakekku buruh, aku insinyur."
+饭店的老板是一位很会说话的商人，听说他们刚签了合同，特别送来了一个菜。 | Pemilik restoran adalah seorang pedagang yang pandai bicara; mendengar mereka baru menandatangani kontrak, dia khusus mengirimkan satu hidangan.
+他说：“做生意就像做菜，材料要好，火候也要对。” | Dia berkata, "Berbisnis seperti memasak: bahannya harus bagus, apinya juga harus pas."
+! 火候 | huǒhou | besar kecilnya api
+! 抖 | dǒu | gemetar
+! 歪歪扭扭 | wāiwāiniǔniǔ | bengkok-bengkok
+
+回到北京，公司马上开始执行协议。 | Kembali ke Beijing, perusahaan segera mulai melaksanakan perjanjian itu.
+大文需要两个有经验的工程师去上海，可是部门里的人都很年轻。 | Da Wen membutuhkan dua insinyur berpengalaman untuk ke Shanghai, tapi orang-orang di departemennya masih muda semua.
+他去找了部门的老周。 | Dia menemui Pak Zhou di departemennya.
+老周五十八岁，在公司工作了二十年，明年就要退休了。 | Pak Zhou berusia lima puluh delapan tahun, sudah dua puluh tahun bekerja di perusahaan, tahun depan akan pensiun.
+老周说：“去上海？好啊，退休以前再做一件大事！” | Pak Zhou berkata, "Ke Shanghai? Baik, sebelum pensiun melakukan satu hal besar lagi!"
+“我退休以后要回乡下当农民，种{zhòng}菜养鸡，这是最后的机会了。” | "Setelah pensiun aku mau pulang ke kampung jadi petani, menanam sayur dan beternak ayam; ini kesempatan terakhir."
+另一个人选，是一个刚来公司实习的研究生，很聪明，可是还没有资格一个_人负责。 | Calon yang lain adalah seorang mahasiswa S2 yang baru magang di perusahaan; sangat pintar, tapi belum memenuhi syarat untuk bertanggung jawab sendirian.
+大文决定让老周带着他去，一边做一边学。 | Da Wen memutuskan Pak Zhou membawanya, bekerja sambil belajar.
+! 乡下 | xiāngxia | desa, kampung
+! 养 | yǎng | beternak, memelihara
+! 人选 | rénxuǎn | calon
+
+年底，公司的业务越来越多，用户也越来越多。 | Akhir tahun, bisnis perusahaan makin banyak, penggunanya juga makin banyak.
+王总在全体职工大会上说：“今年公司实行了新的制度，营业收入增加了百分之四十。” | Pak Wang berkata di rapat seluruh karyawan, "Tahun ini perusahaan menerapkan sistem baru; pendapatan usaha naik empat puluh persen."
+“明年，我们还要实施更大的计划，需要更多人才。” | "Tahun depan kita akan menjalankan rencana yang lebih besar, butuh lebih banyak orang berbakat."
+大会结束以后，公司还组织了一个晚会。 | Setelah rapat besar selesai, perusahaan juga mengadakan pesta malam.
+大文的团队制作了一个小视频，记录了这一年大家一起加班、一起吃盒饭的日子，很多人看得又笑又哭。 | Tim Da Wen membuat sebuah video pendek yang merekam hari-hari setahun ini ketika mereka lembur bersama dan makan nasi kotak bersama; banyak yang menontonnya sambil tertawa dan menangis.
+同事们都来祝贺大文。 | Rekan-rekan datang memberi selamat kepada Da Wen.
+! 视频 | shìpín | video
+可是大文知道，同一个城市里，也有很多人正在失业，到处找工作。 | Namun Da Wen tahu, di kota yang sama banyak orang sedang menganggur, mencari kerja ke mana-mana.
+他回家对安妮说：“我觉得自己很幸运。” | Dia pulang dan berkata pada Ani, "Aku merasa sangat beruntung."
+安妮说：“幸运是一部分，努力是另一部分。这两部分，你都有。” | Ani berkata, "Keberuntungan satu bagian, kerja keras bagian lainnya. Kedua bagian itu, kamu punya."
+! 制度 | zhìdù | sistem
+! 收入 | shōurù | pendapatan
+? Mengapa Da Wen pergi ke Shanghai? | *Menandatangani perjanjian dengan perusahaan Jerman | Mencari pekerjaan baru | Menjenguk keluarga | Mengikuti pelatihan
+? Apa syarat dari perusahaan Jerman? | *Mengirim orang untuk melatih karyawan mereka | Harga lebih murah | Pindah kantor ke Shanghai | Memakai bahasa Jerman
+? Apa rencana Pak Zhou setelah pensiun? | *Pulang ke kampung, menanam sayur dan beternak ayam | Membuka perusahaan | Pindah ke Jerman | Menjadi guru
+
+@ b5-19 | 家乡的咖啡 | Kopi dari kampung halaman
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 北京 | Běijīng | Beijing
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 印尼盾 | Yìnnídùn | rupiah
+安妮的家乡在山区，那里的很多家庭都种{zhòng}咖啡。 | Kampung halaman Ani ada di pegunungan; banyak keluarga di sana menanam kopi.
+她的叔叔有一片咖啡园，种{zhòng}出来的咖啡又香又浓。 | Pamannya punya sebidang kebun kopi; kopi yang dihasilkan harum dan pekat.
+可是叔叔的咖啡总是卖不出好价钱。 | Namun kopi pamannya selalu tidak laku dengan harga yang bagus.
+中间的商家从农民手里买得很便宜，再转手卖到城市，利润都被他们拿走了。 | Pedagang perantara membeli sangat murah dari petani, lalu menjualnya lagi ke kota; keuntungannya semua diambil mereka.
+村里的人虽然很努力，可是一直都很穷。 | Meski orang-orang desa bekerja keras, mereka selalu miskin.
+! 咖啡园 | kāfēiyuán | kebun kopi
+! 浓 | nóng | pekat
+! 转手 | zhuǎnshǒu | menjual kembali
+
+婚礼的时候，妈妈带来了几包叔叔的咖啡，大文的同事们喝了都说好。 | Saat pernikahan, ibu membawa beberapa bungkus kopi paman; rekan-rekan Da Wen yang meminumnya semua bilang enak.
+有一个同事问：“这种咖啡在哪儿能买到？我想买一些送人。” | Seorang rekan bertanya, "Kopi ini bisa dibeli di mana? Aku ingin membeli untuk dijadikan hadiah."
+安妮突然有了一个想法：为什么不在网上卖叔叔的咖啡呢？ | Ani tiba-tiba punya ide: kenapa tidak menjual kopi pamannya secara daring?
+现在中国的电商这么繁荣，很多人在网上开小店，做买卖。 | Sekarang perdagangan daring di Tiongkok begitu maju; banyak orang membuka toko kecil di internet dan berjualan.
+如果能直接把咖啡卖给中国的消费者，叔叔就能多挣一些钱。 | Kalau kopi bisa dijual langsung ke konsumen Tiongkok, paman bisa mendapat lebih banyak uang.
+! 消费者 | xiāofèizhě | konsumen
+
+大文很支持她，还请阿强来帮忙。阿强现在自己开公司，对做生意比较了解。 | Da Wen sangat mendukungnya, bahkan meminta A Qiang membantu. A Qiang sekarang punya perusahaan sendiri dan cukup memahami bisnis.
+阿强拿出一张纸，帮她算成本。 | A Qiang mengeluarkan selembar kertas dan membantunya menghitung biaya.
+“咖啡从印度尼西亚进口，要交税，还要买保险，路上万一货物坏了，可以赔。” | "Kopi diimpor dari Indonesia, harus bayar pajak, juga beli asuransi, supaya kalau barangnya rusak di jalan bisa diganti."
+“然后是汇率。现在一块人民币换两千多印尼盾，可是汇率每天都在变。” | "Lalu nilai tukar. Sekarang satu yuan setara lebih dari dua ribu rupiah, tapi nilai tukarnya berubah setiap hari."
+“还有配送的花费，北京到别的城市，一包要十几块。” | "Masih ada biaya pengiriman; dari Beijing ke kota lain, satu bungkus belasan yuan."
+安妮看着那些数字，头都大了：“这么算下来，我会不会亏？” | Ani memandangi angka-angka itu sampai pusing, "Kalau dihitung begini, apakah aku akan rugi?"
+阿强说：“第一年少挣一点儿没关系，重要的是先把牌子做出来。” | A Qiang berkata, "Tahun pertama untung sedikit tidak apa-apa; yang penting merek dibangun dulu."
+! 税 | shuì | pajak
+! 牌子 | páizi | merek
+
+为了节省钱，他们决定一切从小开始。 | Untuk menghemat uang, mereka memutuskan memulai semuanya dari kecil.
+安妮在网上买了一台二手的称，又买了一些包装袋。 | Ani membeli sebuah timbangan bekas secara daring, juga beberapa kantong kemasan.
+她用自己的存款付了第一批咖啡的钱，一共五十公斤。 | Dia membayar lima puluh kilogram kopi gelombang pertama dengan tabungannya sendiri.
+叔叔在电话里说：“你放心，我给你最好的豆子，钱不着{zháo}急，卖出去再给我。” | Paman berkata di telepon, "Tenang saja, kuberikan biji kopi terbaik; uangnya tidak usah buru-buru, setelah laku baru bayar."
+安妮说：“不行，我不能欠您的钱。做生意要讲信用。” | Ani berkata, "Tidak boleh, aku tidak mau berutang pada Paman. Berbisnis harus menjaga kepercayaan."
+叔叔笑了：“好，我女儿……不，我侄女长{zhǎng}大了！” | Paman tertawa, "Baik, putriku... eh, keponakanku sudah dewasa!"
+! 称 | chèng | timbangan
+! 袋 | dài | kantong
+! 公斤 | gōngjīn | kilogram
+! 豆子 | dòuzi | biji
+! 侄女 | zhínǚ | keponakan perempuan
+
+一个月以后，咖啡到了。 | Sebulan kemudian, kopinya tiba.
+安妮的小店也在网上开张了，名字叫“山里的咖啡”。 | Toko kecil Ani juga sudah dibuka di internet, namanya "Kopi dari Gunung".
+她不想做高档的东西，只想让普通人也喝得起好咖啡。 | Dia tidak ingin membuat barang mewah, hanya ingin orang biasa juga sanggup minum kopi yang enak.
+第一个星期，为了促销，她给每个顾客送一个小杯子。 | Minggu pertama, untuk promosi, dia memberi setiap pembeli sebuah cangkir kecil.
+第一笔交易，是大文的同事买的。 | Transaksi pertamanya dibeli oleh rekan kerja Da Wen.
+第二笔，是她班上的那个日本学者。 | Yang kedua oleh sarjana Jepang di kelasnya.
+第三笔，是一个她不认识的人，从很远的城市下的单。 | Yang ketiga dari orang yang tidak dikenalnya, memesan dari kota yang sangat jauh.
+安妮高兴得跳了起来：“有陌生人买我的咖啡了！” | Ani melompat kegirangan, "Ada orang asing yang membeli kopiku!"
+那个顾客还{hái}给她写了一句：“咖啡很香，让我想起了以前在南方喝过{guo}的味道。” | Pembeli itu bahkan menuliskan satu kalimat untuknya, "Kopinya harum sekali, mengingatkanku pada rasa yang dulu pernah kuminum di selatan."
+安妮把这一句打印出来，贴在了书房的墙上。 | Ani mencetak kalimat itu dan menempelkannya di dinding ruang belajar.
+从那以后，她每天晚上改完学生的作业，就开始打包、写地址、回答顾客的问题，常常忙到半夜。 | Sejak itu, setiap malam setelah memeriksa tugas mahasiswa, dia mulai mengemas, menulis alamat, dan menjawab pertanyaan pembeli, sering sibuk sampai tengah malam.
+! 打印 | dǎyìn | mencetak
+! 开张 | kāizhāng | mulai buka (usaha)
+! 顾客 | gùkè | pembeli
+! 笔 | bǐ | kata satuan untuk transaksi
+! 下单 | xiàdān | memesan
+! 陌生人 | mòshēngrén | orang tak dikenal
+
+到了月底，安妮算_了一下：一共出售了三十多包，减去成本，赚了八百块。 | Di akhir bulan, Ani menghitung sebentar: total terjual lebih dari tiga puluh bungkus; setelah dikurangi biaya, untung delapan ratus yuan.
+钱不多，连她一个月的话费和充值的钱都不太够。 | Uangnya tidak banyak, bahkan hampir tidak cukup untuk biaya pulsa dan isi ulang sebulan.
+可是她把钱按汇率换好，寄给了叔叔，告诉他：“这是第一批的钱，以后会越来越多。” | Tapi dia menukar uang itu sesuai nilai tukar dan mengirimkannya kepada paman, "Ini uang gelombang pertama; ke depannya akan makin banyak."
+叔叔收到钱，给她发了一段视频。 | Paman menerima uangnya dan mengirim sebuah video.
+视频里，村里的几个农民站在咖啡树下，对着手机说：“谢谢安妮！” | Di video itu, beberapa petani desa berdiri di bawah pohon kopi dan berkata ke ponsel, "Terima kasih, Ani!"
+安妮看着视频，觉得这比任何利益都重要。 | Ani menonton video itu dan merasa ini lebih penting daripada keuntungan apa pun.
+她对大文说：“我不想变得多富有，我只是希望家乡的人能过得好一点儿。” | Dia berkata pada Da Wen, "Aku tidak ingin menjadi sangat kaya, aku hanya berharap orang-orang di kampung halaman bisa hidup sedikit lebih baik."
+大文说：“你已经在做了。一个富的地方，是从一个人开始的。” | Da Wen berkata, "Kamu sudah melakukannya. Sebuah tempat yang makmur dimulai dari satu orang."
+! 赚 | zhuàn | mendapat untung
+! 视频 | shìpín | video
+! 任何 | rènhé | apa pun
+? Mengapa kopi paman Ani selalu dijual murah? | *Pedagang perantara mengambil keuntungannya | Kopinya kurang enak | Tidak ada pembeli sama sekali | Paman tidak mau menjual
+? Dengan uang apa Ani membayar kopi gelombang pertama? | *Tabungannya sendiri | Pinjaman dari paman | Uang dari A Qiang | Gaji Da Wen
+? Apa yang dilakukan Ani dengan keuntungan bulan pertama? | *Mengirimkannya kepada paman | Membeli cangkir baru | Membayar sewa rumah | Menabungnya
+
+@ b5-20 | 房租涨了 | Sewa rumah naik
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 刘 | Liú | Liu (nama marga)
+! 北京 | Běijīng | Beijing
+! 春节 | Chūnjié | Tahun Baru Imlek
+! 舅舅 | jiùjiu | paman (saudara laki-laki ibu)
+春节快到了，安妮的咖啡小店突然忙了起来。 | Imlek hampir tiba, toko kopi kecil Ani tiba-tiba menjadi sibuk.
+很多人买咖啡当{dàng}新年礼物，一个星期的销量比以前一个月还多。 | Banyak orang membeli kopi sebagai hadiah tahun baru; penjualan seminggu lebih banyak daripada sebulan sebelumnya.
+安妮把咖啡装进了礼盒，上面写着“印度尼西亚特产”，看起来很漂亮。 | Ani memasukkan kopi ke kotak hadiah bertuliskan "Produk khas Indonesia", kelihatan sangat cantik.
+大文说：“现在买的人多，你可以涨价了。” | Da Wen berkata, "Sekarang pembelinya banyak, kamu bisa menaikkan harga."
+安妮说：“不行，过年本来花钱就多。我不涨价，还要给老顾客打折扣。” | Ani berkata, "Tidak boleh, tahun baru memang banyak pengeluaran. Aku tidak menaikkan harga, malah memberi diskon untuk pelanggan lama."
+她给买过{guo}三次以上的顾客九折优惠，运费也由她出。 | Dia memberi potongan sepuluh persen untuk pembeli yang sudah membeli lebih dari tiga kali, ongkos kirim juga dia yang menanggung.
+阿强听说以后说：“售价不变，还包运费，你这样做，挣得太少了。” | A Qiang mendengarnya dan berkata, "Harga jual tidak berubah, ongkos kirim juga ditanggung; kalau begini, untungmu terlalu sedikit."
+安妮笑着说：“我不是在做商业，我是在交朋友。” | Ani berkata sambil tersenyum, "Aku bukan sedang berdagang, aku sedang berteman."
+她发现，消费者最在乎的，其实不只是价钱，还有信用。 | Dia mendapati bahwa yang paling diperhatikan konsumen sebenarnya bukan hanya harga, tetapi juga kepercayaan.
+有一次，一包咖啡在路上被压坏了，她马上给顾客重{chóng}寄了一包，还写了一张道歉的卡片。 | Suatu kali sebungkus kopi rusak tertindih di perjalanan; dia segera mengirim ulang sebungkus kepada pembeli itu, lengkap dengan kartu permintaan maaf.
+那个顾客后来介绍了十几个朋友来买，变成了她最好的“销售员”。 | Pembeli itu kemudian mengenalkan belasan temannya untuk membeli, dan menjadi "tenaga penjual" terbaiknya.
+! 在乎 | zàihu | peduli, memperhatikan
+! 压 | yā | menindih
+! 卡片 | kǎpiàn | kartu
+! 销售员 | xiāoshòuyuán | tenaga penjual
+! 礼盒 | lǐhé | kotak hadiah
+! 顾客 | gùkè | pembeli
+! 打折扣 | dǎ zhékòu | memberi diskon
+! 九折 | jiǔ zhé | diskon sepuluh persen
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 阿强 | Āqiáng | A Qiang (nama orang)
+
+过年的时候，安妮第一次以“新媳妇”的身份去姥姥家。 | Saat tahun baru, untuk pertama kalinya Ani pergi ke rumah nenek sebagai "menantu baru".
+按照习惯，结婚以后，要给家里的小孩子压岁钱。 | Menurut kebiasaan, setelah menikah, harus memberi angpau kepada anak-anak kecil di keluarga.
+舅舅的女儿收到红包，高兴地{de}说：“谢谢姐姐！以后每年都要给我哦！” | Putri paman menerima amplop merah dan berkata gembira, "Terima kasih, Kak! Setiap tahun harus kasih aku, ya!"
+姥姥在旁边说：“小孩子的压岁钱，妈妈先帮你存起来，长{zhǎng}大了再给你。” | Nenek berkata di sebelahnya, "Angpau anak kecil, ibumu simpan dulu, nanti setelah besar baru diberikan kepadamu."
+小姑娘不高兴了：“每年都这么说，可是我的钱都去哪儿了？” | Gadis kecil itu cemberut, "Setiap tahun bilangnya begitu, tapi uangku ke mana semua?"
+大家都哈哈大笑。 | Semua tertawa terbahak-bahak.
+! 媳妇 | xífù | menantu perempuan, istri
+! 红包 | hóngbāo | amplop merah, angpau
+! 姑娘 | gūniang | gadis
+
+初三晚上，大文带安妮去逛夜市。 | Malam hari ketiga tahun baru, Da Wen mengajak Ani berjalan-jalan ke pasar malam.
+夜市上人山人海，卖什么的都有：吃的、穿的、玩的。 | Pasar malam penuh sesak, segala macam dijual: makanan, pakaian, mainan.
+安妮发现，过了一年，很多东西都贵了。 | Ani mendapati setelah setahun banyak barang menjadi lebih mahal.
+去年五块钱一串的烤肉，今年要八块。 | Sate daging panggang yang tahun lalu lima yuan satu tusuk, tahun ini delapan yuan.
+卖烤肉的大爷说：“没有办法，物价上涨，肉也涨了，房子的租金也涨了，我也只能跟着涨。” | Bapak penjual sate berkata, "Tidak ada pilihan; harga-harga naik, daging naik, sewa tempat juga naik, aku hanya bisa ikut menaikkan."
+安妮听了，心里一动：她和大文的房子，下个月就到期了。 | Mendengarnya, hati Ani tersentak: rumah dia dan Da Wen akan habis masa sewanya bulan depan.
+! 人山人海 | rénshān-rénhǎi | lautan manusia
+! 串 | chuàn | tusuk
+! 烤肉 | kǎoròu | daging panggang
+
+果然，过完年，房东刘阿姨就打来了电话。 | Benar saja, setelah tahun baru, pemilik rumah Bu Liu menelepon.
+刘阿姨很客气，可是意思很清楚：明年的租金要涨百分之十五。 | Bu Liu sangat sopan, tapi maksudnya jelas: sewa tahun depan naik lima belas persen.
+“附近的房子都涨了，我也要交税，也要生活，希望你们理解。” | "Rumah di sekitar sini semuanya naik; aku juga harus bayar pajak, juga harus hidup; semoga kalian mengerti."
+挂了电话，安妮和大文坐下来算钱。 | Setelah menutup telepon, Ani dan Da Wen duduk menghitung uang.
+他们把两个_人的账户都打开，看了看存款。 | Mereka membuka rekening mereka berdua dan melihat tabungannya.
+婚礼花了不少钱，安妮的小店也投入了一些资金，现在存款不太多。 | Pernikahan menghabiskan cukup banyak uang, toko kecil Ani juga menghabiskan sebagian modal; sekarang tabungannya tidak terlalu banyak.
+! 房东 | fángdōng | pemilik rumah
+
+大文说：“我们去问问中介吧，看看有没有更合适的房子。” | Da Wen berkata, "Ayo tanya agen properti, lihat ada rumah yang lebih cocok atau tidak."
+中介是一个很会说话的年轻人，一个周末就带他们看了五套房子。 | Agennya seorang anak muda yang pandai bicara; dalam satu akhir pekan dia mengajak mereka melihat lima unit.
+有的便宜，可是太远；有的近，可是比现在的还贵。 | Ada yang murah tapi terlalu jauh; ada yang dekat tapi lebih mahal dari yang sekarang.
+而且换房子还要交新的押金，还要给中介一个月的租金。 | Lagi pula pindah rumah harus membayar uang jaminan baru, juga memberi agen uang sewa sebulan.
+安妮算_了一下：“搬家的钱、中介费、押金，加起来比涨的房租还多。我们搬家，反而会有损失。” | Ani menghitung sebentar, "Biaya pindahan, komisi agen, uang jaminan, kalau dijumlahkan lebih besar daripada kenaikan sewa. Kalau kita pindah, malah rugi."
+大文点点头：“那就不搬了。我们在别的地方省一点儿。” | Da Wen mengangguk, "Kalau begitu tidak pindah. Kita hemat di bagian lain."
+安妮也同意：“而且我已经习惯了这里，阳台上的花也舍不得搬。” | Ani juga setuju, "Lagi pula aku sudah terbiasa di sini, bunga-bunga di balkon juga sayang kalau dipindahkan."
+! 舍不得 | shěbude | tidak rela, sayang
+! 中介费 | zhōngjièfèi | komisi agen
+
+最后，他们跟刘阿姨商量，签了两年的合同，刘阿姨同意只涨百分之十。 | Akhirnya mereka berunding dengan Bu Liu dan menandatangani kontrak dua tahun; Bu Liu setuju hanya menaikkan sepuluh persen.
+回家的路上，安妮说：“我们是不是应该少一点儿消费？比如少在外边吃饭，少在网上买东西。” | Dalam perjalanan pulang, Ani berkata, "Apakah kita sebaiknya mengurangi pengeluaran? Misalnya jarang makan di luar, jarang belanja daring."
+大文说：“好。还有，五月的旅行，我们早一点儿预订，机票和酒店都便宜。” | Da Wen berkata, "Baik. Satu lagi, perjalanan bulan Mei, kita pesan lebih awal; tiket pesawat dan hotel lebih murah."
+安妮眼睛一亮：“五月的旅行？” | Mata Ani berbinar, "Perjalanan bulan Mei?"
+大文笑着说：“我们还没有度蜜月呢。不管多忙，这个钱不能省。” | Da Wen berkata sambil tersenyum, "Kita belum berbulan madu. Sesibuk apa pun, uang untuk ini tidak boleh dihemat."
+! 度蜜月 | dù mìyuè | berbulan madu
+? Mengapa Ani tidak menaikkan harga kopi saat tahun baru? | *Tahun baru pengeluaran orang sudah banyak | Kopinya kurang enak | A Qiang melarangnya | Pajaknya turun
+? Mengapa mereka akhirnya tidak pindah rumah? | *Biaya pindah lebih besar daripada kenaikan sewa | Pemilik rumah melarang | Tidak ada rumah lain | Ani tidak mau
+? Apa rencana Da Wen untuk bulan Mei? | *Berbulan madu | Pindah rumah | Membuka toko | Pulang ke Indonesia
