@@ -5193,3 +5193,165 @@
 ? Apa topik penelitian Ani? | *Perbedaan pemahaman orang Tiongkok dan Indonesia terhadap kata yang sama | Sejarah kopi di Yunnan | Cara mengajar anak membaca | Hukum ketenagakerjaan
 ? Apa yang ditulis Dila dalam lomba menulis? | *Pagi hari di hutong Beijing | Pantai di Jakarta | Kebun kopi Paman | Kota Terlarang
 ? Mengapa kepala desa di Pu'er akhirnya setuju bekerja sama? | *Orang-orang di desa Paman mengakui Da Wen | Da Wen membayar lebih dulu | Pemerintah memerintahkannya | Ani membujuknya
+
+@ b6-35 | 一条投诉 | Sebuah Keluhan
+十一月的一个早上，小周慌慌张张地{de}跑进大文的办公室：“大文哥，出事了！” | Suatu pagi di bulan November, Xiao Zhou berlari tergopoh-gopoh masuk ke kantor Da Wen, "Kak Da Wen, ada masalah!"
+网上有一个顾客发了一条很长的投诉，说他买的“山里的咖啡”，味道跟以前完全不一样。 | Di internet seorang pelanggan memposting keluhan yang sangat panjang, mengatakan "Kopi dari Gunung" yang dia beli rasanya sama sekali berbeda dengan sebelumnya.
+他推测公司为了赚钱，偷偷用便宜的豆子换掉了村子里的豆子。 | Dia menduga perusahaan diam-diam mengganti biji kopi desa dengan biji yang lebih murah demi keuntungan.
+他还{hái}质疑，广告里说的每一包都能查到是哪棵树上的，根本就是骗人的。 | Dia bahkan meragukan klaim iklan bahwa setiap bungkus bisa dilacak berasal dari pohon mana, dan menyebutnya hanya kebohongan.
+这条投诉一下子引起了很多人的议论。 | Keluhan ini seketika memicu banyak perbincangan.
+有人跟着指责他们，说“果然所有的故事都是假的”；也有人替他们说话，说“我买了三年，从来没有问题”。 | Ada yang ikut mengecam mereka, mengatakan "ternyata semua cerita itu palsu"; ada juga yang membela mereka, mengatakan "aku sudah beli tiga tahun, tidak pernah ada masalah".
+两边的人在评论里争论了一整天，这件事成了网上一个很有争议的话题。 | Kedua pihak berdebat di kolom komentar sepanjang hari, dan hal ini menjadi topik yang sangat kontroversial di internet.
+! 小周 | Xiǎo Zhōu | Xiao Zhou (nama orang)
+! 慌慌张张 | huānghuāngzhāngzhāng | tergopoh-gopoh
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 办公室 | bàngōngshì | kantor
+! 哥 | gē | kakak (sapaan)
+! 顾客 | gùkè | pelanggan
+! 山里的咖啡 | Shānli de Kāfēi | "Kopi dari Gunung" (nama perusahaan)
+! 完全 | wánquán | sama sekali
+! 赚钱 | zhuànqián | mencari untung
+! 偷偷 | tōutōu | diam-diam
+! 豆子 | dòuzi | biji
+! 棵 | kē | kata satuan untuk pohon
+! 根本 | gēnběn | sama sekali
+! 骗人 | piànrén | menipu orang
+! 引起 | yǐnqǐ | memicu
+! 果然 | guǒrán | ternyata
+! 替 | tì | membela, untuk
+! 评论 | pínglùn | komentar
+! 整天 | zhěngtiān | sepanjang hari
+! 话题 | huàtí | topik
+
+大文没有马上回答，而是先让小周查清楚这个顾客买的是哪一批咖啡。 | Da Wen tidak langsung menanggapi, melainkan menyuruh Xiao Zhou lebih dulu memeriksa kopi gelombang mana yang dibeli pelanggan itu.
+查了一个下午，事情终于清楚了。 | Setelah diperiksa sepanjang sore, masalahnya akhirnya jelas.
+那个顾客买的，是公司刚开始卖的普洱新村子的咖啡。 | Yang dibeli pelanggan itu adalah kopi dari desa baru di Pu'er yang baru mulai dijual perusahaan.
+两个村子的海拔不一样，土也不一样，咖啡的味道当然也不一样。 | Ketinggian kedua desa berbeda, tanahnya pun berbeda, jadi tentu saja rasa kopinya juga berbeda.
+可是包装上只写了“山里的咖啡”，没有写清楚是哪个村子的，顾客当然会误解。 | Tetapi kemasannya hanya bertuliskan "Kopi dari Gunung" tanpa menjelaskan dari desa mana, sehingga wajar jika pelanggan salah paham.
+为了让大家放心，公司还{hái}向一家专业的检测机构寻求帮助，把两个村子的豆子都送去检查。 | Agar semua orang tenang, perusahaan juga meminta bantuan sebuah lembaga pengujian profesional dan mengirimkan biji kopi dari kedua desa untuk diperiksa.
+三天以后，检查结果证实：两种豆子都是云南的高山咖啡，质量都很好，只是产地不同。 | Tiga hari kemudian, hasil pemeriksaan membuktikan: kedua jenis biji itu sama-sama kopi dataran tinggi Yunnan dengan kualitas bagus, hanya daerah asalnya yang berbeda.
+大文自言自语地{de}说：“是我们的错。我们没有提示顾客。” | Da Wen bergumam sendiri, "Ini kesalahan kita. Kita tidak memberi tahu pelanggan."
+! 批 | pī | gelombang
+! 普洱 | Pǔ'ěr | Pu'er (kota)
+! 海拔 | hǎibá | ketinggian
+! 土 | tǔ | tanah
+! 包装 | bāozhuāng | kemasan
+! 专业 | zhuānyè | profesional
+! 检测 | jiǎncè | pengujian
+! 机构 | jīgòu | lembaga
+! 云南 | Yúnnán | Yunnan (provinsi)
+! 质量 | zhìliàng | kualitas
+! 产地 | chǎndì | daerah asal
+
+公司里的人对怎么处理这件事，意见不一样。 | Orang-orang di perusahaan berbeda pendapat tentang cara menangani hal ini.
+阿强主张先不说话，等过几天，大家就忘了。 | A Qiang berpendapat sebaiknya diam dulu; beberapa hari lagi orang-orang akan lupa.
+高会计却不赞同：“这样做，顾客会觉得我们心里有鬼。” | Tetapi Akuntan Gao tidak setuju, "Kalau begitu, pelanggan akan mengira kita menyembunyikan sesuatu."
+小周的思路是，把两个村子的照片、海拔、土的情况都放到网上，让大家自己去比较。 | Pemikiran Xiao Zhou adalah memasang foto kedua desa, ketinggian, dan kondisi tanahnya di internet, agar orang-orang bisa membandingkan sendiri.
+大文听取了每个人的意见，最后决定：不躲，也不只是解释，而是把所有的事情都透露出来。 | Da Wen mendengarkan pendapat setiap orang, lalu akhirnya memutuskan: tidak bersembunyi, juga tidak sekadar menjelaskan, melainkan mengungkapkan semua hal.
+! 处理 | chǔlǐ | menangani
+! 意见 | yìjiàn | pendapat
+! 阿强 | Āqiáng | A Qiang (nama orang)
+! 高 | Gāo | Gao (nama marga)
+! 会计 | kuàijì | akuntan
+! 心里有鬼 | xīnli yǒu guǐ | menyembunyikan sesuatu
+! 比较 | bǐjiào | membandingkan
+! 躲 | duǒ | bersembunyi
+! 解释 | jiěshì | menjelaskan
+
+当天晚上，他自己写了一封公开信。 | Malam itu juga, dia menulis sendiri sebuah surat terbuka.
+在信里，他叙述了跟普洱那个村子合作的经过，承认了包装上的问题，向那位顾客道歉，还{hái}说要免费给他寄两个村子的咖啡，让他自己比较。 | Dalam surat itu dia menceritakan proses kerja sama dengan desa di Pu'er, mengakui masalah pada kemasan, meminta maaf kepada pelanggan itu, dan berjanji mengirimkan kopi dari kedua desa secara gratis agar dia bisa membandingkannya sendiri.
+最后，他写道：“我们也想征求大家的意见：以后的包装上，应该写些什么？” | Di akhir surat, dia menulis, "Kami juga ingin meminta pendapat semua orang: ke depannya, apa saja yang sebaiknya ditulis di kemasan?"
+信发出去以后，结果跟大家的预料完全不一样。 | Setelah surat itu dikirim, hasilnya sama sekali berbeda dengan dugaan semua orang.
+很多人在下面留言，赞赏他们说实话的态度，还{hái}给他们出了很多好主意。 | Banyak orang meninggalkan komentar di bawahnya, menghargai sikap mereka yang berkata jujur, dan memberi mereka banyak ide bagus.
+那个投诉的顾客也回复了：“我收到了两包咖啡，喝了才{cái}知道，两种都很好，只是不一样。我错怪你们了。” | Pelanggan yang mengeluh itu juga membalas, "Saya sudah menerima dua bungkus kopi; setelah meminumnya baru saya tahu, keduanya enak, hanya berbeda. Saya sudah salah menuduh kalian."
+那几天，连爷爷小区里的老人都在谈论这件事，爷爷每次都很得意地{de}说：“那是我儿子的公司。” | Beberapa hari itu, bahkan para lansia di kompleks Kakek pun membicarakan hal ini, dan setiap kali Kakek dengan bangga berkata, "Itu perusahaan anakku."
+! 封 | fēng | kata satuan untuk surat
+! 公开信 | gōngkāixìn | surat terbuka
+! 合作 | hézuò | kerja sama
+! 经过 | jīngguò | proses
+! 承认 | chéngrèn | mengakui
+! 免费 | miǎnfèi | gratis
+! 寄 | jì | mengirim
+! 留言 | liúyán | meninggalkan komentar
+! 实话 | shíhuà | perkataan jujur
+! 态度 | tàidu | sikap
+! 主意 | zhǔyi | ide
+! 回复 | huífù | membalas
+! 错怪 | cuòguài | salah menuduh
+
+这件事过去以后，公司的销量不但没有下降，反而比预期的还{hái}高了两成。 | Setelah masalah ini berlalu, penjualan perusahaan bukan hanya tidak turun, malah dua puluh persen lebih tinggi dari yang diharapkan.
+阿强说：“我做了二十年生意，以为顾客最在乎的是价钱。现在才{cái}知道，他们最在乎的，是能不能信赖你。” | A Qiang berkata, "Aku berbisnis dua puluh tahun, kukira yang paling diperhatikan pelanggan adalah harga. Sekarang baru aku tahu, yang paling mereka perhatikan adalah apakah mereka bisa memercayaimu."
+后来，公司在每一包咖啡上都多印了一行字：村子的名字、海拔，还{hái}有一句提示：“不同的山，不同的味道。” | Kemudian, perusahaan mencetak satu baris tambahan di setiap bungkus kopi: nama desa, ketinggian, dan sebuah petunjuk, "Gunung berbeda, rasa berbeda."
+! 爷爷 | yéye | kakek
+! 小区 | xiǎoqū | kompleks perumahan
+! 得意 | déyì | bangga
+! 销量 | xiāoliàng | penjualan
+! 下降 | xiàjiàng | turun
+! 反而 | fǎn'ér | malah
+! 成 | chéng | sepuluh persen
+! 在乎 | zàihu | memperhatikan, peduli
+! 印 | yìn | mencetak
+! 行 | háng | baris
+
+月底，安妮的学院开了一个研讨会，主题是“咖啡和农村的发展”。 | Di akhir bulan, fakultas Ani mengadakan sebuah seminar bertema "Kopi dan Pembangunan Desa".
+学院请大文去讲一讲他们的经验，还{hái}请了几位研究农业的教授。 | Fakultas mengundang Da Wen untuk berbagi pengalaman mereka, dan juga mengundang beberapa profesor yang meneliti pertanian.
+大文讲的时候，没有用什么理论，只是讲了这次投诉的事。 | Ketika Da Wen berbicara, dia tidak memakai teori apa pun, hanya menceritakan kejadian keluhan kali ini.
+一位教授说，大文讲的东西，其实跟经济学里的一个基本原理是一样的：做生意，信任是最重要的成本。 | Seorang profesor berkata, apa yang diceritakan Da Wen sebenarnya sama dengan sebuah prinsip dasar dalam ilmu ekonomi: dalam berbisnis, kepercayaan adalah biaya yang paling penting.
+另一位教授却有点儿疑惑：“小公司可以这么做，大公司能做到吗？” | Tetapi profesor lain agak ragu, "Perusahaan kecil bisa begini, apakah perusahaan besar bisa melakukannya?"
+大家就这个问题探讨了一个下午，没有得出结论，可是每个人都觉得很有收获。 | Semua orang membahas pertanyaan ini sepanjang sore tanpa mencapai kesimpulan, tetapi setiap orang merasa mendapat banyak manfaat.
+安妮在台下看着大文，觉得他讲故事的手法越来越好了。 | Ani memandang Da Wen dari bawah panggung, merasa teknik bercerita suaminya makin baik.
+! 安妮 | Ānnī | Ani (nama orang)
+! 学院 | xuéyuàn | fakultas
+! 研讨会 | yántǎohuì | seminar
+! 主题 | zhǔtí | tema
+! 农村 | nóngcūn | desa
+! 发展 | fāzhǎn | pembangunan
+! 经验 | jīngyàn | pengalaman
+! 研究 | yánjiū | meneliti
+! 农业 | nóngyè | pertanian
+! 教授 | jiàoshòu | profesor
+! 理论 | lǐlùn | teori
+! 经济学 | jīngjìxué | ilmu ekonomi
+! 基本 | jīběn | dasar
+! 信任 | xìnrèn | kepercayaan
+! 成本 | chéngběn | biaya
+! 结论 | jiélùn | kesimpulan
+! 收获 | shōuhuò | manfaat, hasil
+
+研讨会结束的时候，一个女孩儿跑过来抱住了安妮。 | Ketika seminar berakhir, seorang gadis berlari mendekat dan memeluk Ani.
+是小美！她在印尼留学了一年，上个星期刚回来。 | Itu Xiao Mei! Dia sudah setahun belajar di Indonesia dan baru pulang minggu lalu.
+她晒黑了，也瘦了，眼光却比以前亮多了。 | Kulitnya lebih gelap dan badannya lebih kurus, tetapi sorot matanya jauh lebih cerah dari sebelumnya.
+她告诉安妮，她在日惹的一个村子里教了半年中文，那里的孩子特别可爱。 | Dia bercerita kepada Ani bahwa dia mengajar bahasa Mandarin selama setengah tahun di sebuah desa di Yogyakarta, dan anak-anak di sana sangat menggemaskan.
+她的心愿是毕业以后回到印尼，当一名中文老师。 | Cita-citanya adalah kembali ke Indonesia setelah lulus untuk menjadi guru bahasa Mandarin.
+可是她妈妈不_同意，两个人为这件事争吵了好几次。 | Tetapi ibunya tidak setuju, dan keduanya sudah beberapa kali bertengkar karena hal ini.
+“我妈妈说，我是在向往一个不真实的生活。可是我在那里住了一年，那是真实的。” | "Ibuku bilang aku mendambakan kehidupan yang tidak nyata. Tapi aku tinggal setahun di sana, dan itu nyata."
+安妮没有马上回答。她想起了自己的妈妈，当年也说过差不多的言语。 | Ani tidak langsung menjawab. Dia teringat ibunya sendiri, yang dulu juga pernah mengucapkan kata-kata yang hampir sama.
+过了一会儿，她说：“你妈妈不是反对你，她是怕你走得太远。你回去以后，带她去一次印尼吧。让她亲眼看看，那无疑比你说一百遍都有用。” | Setelah beberapa saat, dia berkata, "Ibumu bukan menentangmu, dia takut kamu pergi terlalu jauh. Setelah pulang, ajaklah dia ke Indonesia sekali. Biarkan dia melihat dengan mata kepala sendiri; tak diragukan lagi, itu lebih berguna daripada kamu bicara seratus kali."
+小美点点头，又问：“老师，那时候您的妈妈后来是怎么同意的？” | Xiao Mei mengangguk, lalu bertanya, "Bu, waktu itu bagaimana akhirnya ibu Ibu setuju?"
+安妮笑了：“她来北京看了一次，就再也不担心了。还{hái}有一件需要注意的事项——别让她跟你的房东阿姨一起包饺子，不然她会不想回去的。” | Ani tertawa, "Dia datang ke Beijing sekali, dan sejak itu tidak pernah khawatir lagi. Ada satu hal lagi yang perlu diperhatikan—jangan biarkan dia membuat pangsit bersama ibu pemilik kosmu, nanti dia tidak mau pulang."
+! 女孩儿 | nǚháir | gadis
+! 抱 | bào | memeluk
+! 小美 | Xiǎo Měi | Xiao Mei (nama orang)
+! 印尼 | Yìnní | Indonesia
+! 留学 | liúxué | belajar di luar negeri
+! 晒 | shài | terbakar matahari
+! 瘦 | shòu | kurus
+! 亮 | liàng | cerah
+! 日惹 | Rìrě | Yogyakarta
+! 可爱 | kě'ài | menggemaskan
+! 毕业 | bìyè | lulus
+! 名 | míng | kata satuan untuk orang
+! 真实 | zhēnshí | nyata
+! 当年 | dāngnián | dulu
+! 反对 | fǎnduì | menentang
+! 亲眼 | qīnyǎn | dengan mata sendiri
+! 遍 | biàn | kali
+! 北京 | Běijīng | Beijing
+! 房东 | fángdōng | pemilik kos
+! 阿姨 | āyí | ibu (sapaan)
+! 包 | bāo | membuat (pangsit)
+! 饺子 | jiǎozi | pangsit
+! 不然 | bùrán | kalau tidak
+? Apa isi keluhan pelanggan di internet? | *Rasa kopinya berbeda dan dia menduga bijinya diganti yang murah | Kopinya terlambat dikirim | Harganya terlalu mahal | Kemasannya rusak
+? Mengapa rasa kopi yang dibeli pelanggan itu berbeda? | *Kopi itu berasal dari desa baru di Pu'er yang ketinggian dan tanahnya berbeda | Perusahaan memakai biji murah | Kopinya sudah kedaluwarsa | Pelanggan salah menyeduh
+? Apa saran Ani kepada Xiao Mei? | *Mengajak ibunya ke Indonesia agar melihat sendiri | Tidak usah pulang ke Indonesia | Pindah ke Beijing bersama ibunya | Berhenti kuliah
