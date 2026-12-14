@@ -3182,3 +3182,224 @@
 ? Mengapa Nenek begitu cemas? | *Kucingnya, Mantou, hilang | Orang tua Ani terlambat | Kakek sakit | Rumahnya rusak
 ? Di mana Mantou akhirnya ditemukan? | *Di atap rumah tetangga | Di taman | Di bawah ranjang | Di bandara
 ? Apa saran dokter untuk ayah Ani? | *Kurangi garam, perbanyak olahraga, dan minum obat tepat waktu | Berhenti bermain catur | Pulang ke Indonesia | Tidak boleh berjalan
+
+@ b5-38 | 古镇一日 | Sehari di kota kuno
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 北京 | Běijīng | Beijing
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+! 古镇 | gǔzhèn | kota kuno
+! 高铁 | gāotiě | kereta cepat
+! 春节 | Chūnjié | Tahun Baru Imlek
+春节以后的一个周末，安妮和大文带爸爸妈妈去北京附近的一个古镇玩。 | Pada suatu akhir pekan setelah Imlek, Ani dan Da Wen mengajak ayah dan ibu berwisata ke sebuah kota kuno di dekat Beijing.
+他们坐高铁去，只{zhǐ}用了一个小时。 | Mereka naik kereta cepat, hanya butuh satu jam.
+车站非常大，里面有餐厅、书店，还{hái}有一个大型的超级市场，买东西很便利。 | Stasiunnya sangat besar; di dalamnya ada restoran, toko buku, bahkan sebuah supermarket besar; berbelanja sangat praktis.
+车上很干净，座位也很舒服，像高级饭店一样，手机的信号也很充足。 | Di dalam kereta sangat bersih, kursinya pun nyaman seperti hotel mewah, sinyal ponselnya juga sangat kuat.
+! 餐厅 | cāntīng | restoran
+! 干净 | gānjìng | bersih
+! 座位 | zuòwèi | kursi
+! 饭店 | fàndiàn | hotel
+! 信号 | xìnhào | sinyal
+爸爸说：“中国的交通真发达，又快又高效。我们年轻的时候，从家里到城里，要走一天的路。” | Ayah berkata, "Transportasi Tiongkok sungguh maju, cepat dan efisien. Waktu kami muda, dari rumah ke kota harus berjalan seharian."
+妈妈说：“那时候生活很艰苦，你爸爸只{zhǐ}有一双鞋，下雨天舍不得穿，光着脚走。” | Ibu berkata, "Waktu itu hidup sangat susah; ayahmu hanya punya sepasang sepatu, saat hujan dia sayang memakainya, jadi berjalan bertelanjang kaki."
+! 交通 | jiāotōng | transportasi
+! 双 | shuāng | pasang
+! 鞋 | xié | sepatu
+! 舍不得 | shěbude | sayang (tidak rela)
+! 光着脚 | guāngzhe jiǎo | bertelanjang kaki
+
+古镇已经有八百多年的历史了，是这一带最古老的地方。 | Kota kuno itu sudah berusia lebih dari delapan ratus tahun, tempat tertua di wilayah ini.
+街道很窄，两边是灰色的墙、黑色的屋顶，门口挂着红红的灯笼，还{hái}留着春节的味道。 | Jalannya sempit; di kedua sisinya tembok kelabu dan atap hitam; di depan pintu tergantung lentera merah menyala, masih menyisakan suasana Imlek.
+前几天_下过{guo}雪，石头路上很滑，大家只{zhǐ}好缓慢地{de}往前走。 | Beberapa hari sebelumnya turun salju; jalan batu sangat licin, semua orang terpaksa berjalan perlahan.
+镇子中间有几棵高大的古树，导游说，最老的一棵已经五百岁了。 | Di tengah kota ada beberapa pohon tua yang tinggi besar; pemandu bilang yang paling tua sudah berusia lima ratus tahun.
+妈妈站在树下拍照，说：“这里的风景真独特，跟印度尼西亚完全不一样。” | Ibu berfoto di bawah pohon dan berkata, "Pemandangan di sini sungguh khas, sama sekali berbeda dengan Indonesia."
+! 历史 | lìshǐ | sejarah
+! 一带 | yídài | wilayah sekitar
+! 窄 | zhǎi | sempit
+! 墙 | qiáng | tembok
+! 黑色 | hēisè | hitam
+! 屋顶 | wūdǐng | atap
+! 灯笼 | dēnglong | lentera
+! 石头 | shítou | batu
+! 镇子 | zhènzi | kota kecil
+! 棵 | kē | kata satuan untuk pohon
+! 导游 | dǎoyóu | pemandu wisata
+! 风景 | fēngjǐng | pemandangan
+
+中午，他们在一条小街上吃东西。 | Siang harinya mereka makan di sebuah jalan kecil.
+大文让爸爸尝尝臭豆腐。 | Da Wen menyuruh ayah mencicipi tahu busuk.
+爸爸闻了一下，说：“这么臭，怎么_吃啊？” | Ayah mencium baunya dan berkata, "Bau begini, bagaimana makannya?"
+大文说：“闻着臭，吃着香。您试试。” | Da Wen berkata, "Baunya busuk, rasanya harum. Ayah coba saja."
+爸爸吃了一口，眼睛一下子亮了：“不得了！这么丑的东西，味道这么好！” | Ayah makan sesuap, matanya langsung berbinar, "Luar biasa! Makanan sejelek ini, rasanya begini enak!"
+他一个_人吃了两份。 | Dia sendiri menghabiskan dua porsi.
+妈妈喝了一点儿古镇的茶，觉得味道很淡，可是很清香。 | Ibu minum sedikit teh khas kota kuno itu; rasanya ringan, tapi harum segar.
+! 尝 | cháng | mencicipi
+! 臭豆腐 | chòudòufu | tahu busuk
+! 闻 | wén | mencium (bau)
+! 香 | xiāng | harum, sedap
+! 亮 | liàng | berbinar
+! 清香 | qīngxiāng | harum segar
+
+下午，妈妈在一家小店里喜欢上了一条围巾，是用很薄的丝做的，白色的底上画着淡淡的梅花。 | Sore harinya, Ibu tertarik pada sebuah syal di toko kecil; terbuat dari sutra yang sangat tipis, dasarnya putih dengan lukisan bunga plum samar-samar.
+老板说，这是古镇特有的手工，用的是最古老的方法，每一条都不一样。 | Pemilik toko bilang ini kerajinan tangan khas kota kuno itu, dibuat dengan cara paling kuno, setiap helainya berbeda.
+价格有点儿高，可是妈妈很喜欢。 | Harganya agak mahal, tapi Ibu sangat suka.
+安妮偷偷地{de}买了下来，晚上送给了妈妈。 | Ani diam-diam membelinya dan memberikannya kepada ibu malam itu.
+! 围巾 | wéijīn | syal
+! 丝 | sī | sutra
+! 底 | dǐ | dasar
+! 梅花 | méihuā | bunga plum
+! 价格 | jiàgé | harga
+! 偷偷 | tōutōu | diam-diam
+
+回去的高铁上，爸爸忽然问安妮：“你硕士快毕业了，以后有什么打算？” | Di kereta cepat dalam perjalanan pulang, Ayah tiba-tiba bertanya kepada Ani, "S2-mu hampir selesai; apa rencanamu nanti?"
+安妮说，她申请了读博士，如果通过，还{hái}要在北京再读四年。 | Ani bilang dia sudah mendaftar program doktor; kalau lolos, dia masih harus belajar empat tahun lagi di Beijing.
+妈妈马上说：“还{hái}要四年？我们以为你毕业就回去，在雅加达找一份好工作。” | Ibu langsung berkata, "Masih empat tahun lagi? Kami kira setelah lulus kamu akan pulang dan mencari pekerjaan yang bagus di Jakarta."
+安妮说：“妈妈，在中国读博士的机会很宝贵，对我以后当{dāng}老师很有帮助。” | Ani berkata, "Bu, kesempatan kuliah doktor di Tiongkok sangat berharga, sangat membantu bagiku untuk menjadi dosen nanti."
+妈妈说：“你一个_人在外面，生活压力那么大，对身体不利。你看你，瘦了这么多。” | Ibu berkata, "Kamu sendirian di luar negeri, tekanan hidup begitu besar, tidak baik untuk kesehatan. Lihat dirimu, kurus sekali."
+两个_人说得越来越激烈，车厢里的人都往这边看。 | Keduanya berbicara makin sengit, orang-orang di gerbong menoleh ke arah mereka.
+! 硕士 | shuòshì | magister (S2)
+! 毕业 | bìyè | lulus
+! 申请 | shēnqǐng | mendaftar
+! 博士 | bóshì | doktor
+! 通过 | tōngguò | lolos
+! 雅加达 | Yǎjiādá | Jakarta
+! 机会 | jīhuì | kesempatan
+! 压力 | yālì | tekanan
+! 瘦 | shòu | kurus
+! 车厢 | chēxiāng | gerbong
+
+大文一直没有说话，这时候他轻轻地{de}说：“妈妈，安妮不是一个_人，她有我，还{hái}有姥姥姥爷。 | Da Wen yang sejak tadi diam kini berkata pelan, "Bu, Ani tidak sendirian; dia punya aku, juga Nenek dan Kakek.
+我们会照顾好她，不会让她过度劳累。” | Kami akan menjaganya dengan baik, tidak akan membiarkannya terlalu lelah."
+妈妈沉默了一会儿，眼睛有点儿红。 | Ibu terdiam sejenak, matanya agak memerah.
+爸爸拍了拍妈妈的手，说：“我们不能太过分了。孩子已经长{zhǎng}大了，她的想法比我们年轻的时候成熟得多。 | Ayah menepuk tangan Ibu dan berkata, "Kita jangan terlalu berlebihan. Anak kita sudah besar; pemikirannya jauh lebih matang daripada kita waktu muda.
+她能独立生活，在中国做得这么出色，我们应该高兴。” | Dia bisa hidup mandiri dan berprestasi begitu baik di Tiongkok; kita seharusnya senang."
+他又对安妮说：“你要读，就要读好。时间要充分利用，精神要集中，别把自己累坏了。” | Dia lalu berkata kepada Ani, "Kalau mau kuliah, kuliahlah dengan baik. Waktunya harus dimanfaatkan sepenuhnya, pikiran harus fokus, jangan sampai kelelahan."
+安妮的心一下子安了。 | Hati Ani langsung tenang.
+! 劳累 | láolèi | lelah
+! 拍 | pāi | menepuk
+! 利用 | lìyòng | memanfaatkan
+! 精神 | jīngshén | pikiran, semangat
+
+那天晚上，妈妈戴着新围巾，跟安妮说了很久。 | Malam itu, Ibu memakai syal barunya dan berbicara lama dengan Ani.
+她说：“我反对，不是因为我根本不想让你读，而是因为我想你。” | Dia berkata, "Ibu menentang bukan karena sama sekali tidak ingin kamu kuliah, tetapi karena Ibu rindu kamu."
+安妮说：“我知道。以后每年春节，我们都一起过，好吗？” | Ani berkata, "Aku tahu. Mulai sekarang setiap Imlek kita rayakan bersama, ya?"
+妈妈点点头，说：“你的前途是光明的，我和你爸爸都相信你。” | Ibu mengangguk dan berkata, "Masa depanmu cerah, Ibu dan Ayah percaya padamu."
+窗外的天已经暗了，可是安妮觉得心里亮亮的，好像那条白色的围巾。 | Langit di luar jendela sudah gelap, tapi Ani merasa hatinya terang, seperti syal putih itu.
+! 戴 | dài | memakai (aksesori)
+! 前途 | qiántú | masa depan
+! 相信 | xiāngxìn | percaya
+! 窗 | chuāng | jendela
+! 亮 | liàng | terang
+? Bagaimana mereka pergi ke kota kuno? | *Naik kereta cepat | Naik bus | Naik mobil Da Wen | Berjalan kaki
+? Apa reaksi Ayah setelah mencicipi tahu busuk? | *Terkejut karena rasanya sangat enak | Langsung memuntahkannya | Tidak mau makan lagi | Memberikannya kepada Da Wen
+? Mengapa Ibu sebenarnya menentang rencana Ani? | *Karena merindukan Ani | Karena biayanya mahal | Karena tidak suka Tiongkok | Karena Da Wen tidak setuju
+
+@ b5-39 | 神秘的老先生 | Bapak tua yang misterius
+! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
+! 刘 | Liú | Liu (nama keluarga)
+! 赵 | Zhào | Zhao (nama keluarga)
+! 钱 | Qián | Qian (nama keluarga)
+! 印度尼西亚 | Yìndùníxīyà | Indonesia
+爸爸妈妈回印度尼西亚以后，安妮又开始了忙碌的生活。 | Setelah ayah dan ibu kembali ke Indonesia, Ani kembali menjalani kehidupan yang sibuk.
+三月初，她收到了学校的通知：博士面试定在三月二十日。 | Awal Maret, dia menerima pemberitahuan dari kampus: wawancara doktor dijadwalkan tanggal dua puluh Maret.
+通知写得很明确：每个人十五分钟，先介绍自己的研究计划，然后回答老师的问题。 | Pemberitahuan itu ditulis dengan jelas: setiap orang lima belas menit, memperkenalkan rencana penelitian dulu, lalu menjawab pertanyaan dosen.
+听说今年来面试的人很多，竞争很激烈，安妮的压力非常大。 | Konon tahun ini banyak yang ikut wawancara, persaingannya sangat ketat; tekanan pada Ani sangat besar.
+! 通知 | tōngzhī | pemberitahuan
+! 博士 | bóshì | doktor
+! 面试 | miànshì | wawancara
+! 研究 | yánjiū | penelitian
+! 竞争 | jìngzhēng | persaingan
+! 激烈 | jīliè | ketat, sengit
+! 压力 | yālì | tekanan
+
+面试前一个星期，安妮每天都在图书馆准备。 | Seminggu sebelum wawancara, Ani setiap hari bersiap di perpustakaan.
+有一天_下午，下着小雨，她偶然在图书馆门口碰到了一位老先生。 | Suatu sore, saat gerimis, dia secara kebetulan bertemu seorang bapak tua di pintu perpustakaan.
+老先生头发全白了，穿着一件很旧的青色衣服，手里拿着一大堆书，衣服已经湿了。 | Rambut bapak tua itu sudah putih semua; dia memakai baju biru kehijauan yang sangat lusuh, tangannya membawa setumpuk besar buku, bajunya sudah basah.
+他的身体看起来有点儿弱，走得很慢。 | Tubuhnya tampak agak lemah, jalannya sangat pelan.
+安妮赶紧跑过去，帮他拿书，又把自己的伞给他打着。 | Ani buru-buru menghampiri, membantu membawakan bukunya, lalu memayunginya dengan payungnya sendiri.
+! 头发 | tóufa | rambut
+! 青色 | qīngsè | biru kehijauan
+! 旧 | jiù | lusuh, lama
+! 堆 | duī | tumpukan
+! 赶紧 | gǎnjǐn | buru-buru
+! 伞 | sǎn | payung
+
+他们在图书馆的咖啡厅坐了下来。安妮给老先生要了一份热茶，给自己要了一份很浓的咖啡。 | Mereka duduk di kafe perpustakaan. Ani memesankan teh panas untuk bapak tua itu, dan secangkir kopi yang sangat kental untuk dirinya.
+老先生说：“我们是陌生人，你为什么帮我？”安妮说：“这是很普通的事，下雨天，谁{shéi}都需要一把伞。” | Bapak tua itu berkata, "Kita orang asing; mengapa kamu membantuku?" Ani berkata, "Ini hal biasa; saat hujan, siapa pun butuh payung."
+! 普通 | pǔtōng | biasa
+! 把 | bǎ | kata satuan untuk payung
+老先生看到安妮桌子上的论文，问她研究什么。 | Bapak tua itu melihat tesis di meja Ani dan bertanya apa yang dia teliti.
+安妮介绍了她关于声调的研究，还{hái}讲了她发现的那个特殊的现象：学生紧张的时候，声调就会乱。 | Ani memperkenalkan penelitiannya tentang nada, juga menceritakan fenomena khusus yang dia temukan: saat mahasiswa gugup, nadanya kacau.
+老先生听得很认真，问的问题都很有深度：“你说的紧张，怎么_量{liáng}？你的数据可靠吗？这个结论对别的国家的学生也适用吗？” | Bapak tua itu mendengarkan dengan serius; pertanyaannya sangat mendalam, "Gugup yang kamu maksud, bagaimana mengukurnya? Apakah datamu bisa diandalkan? Apakah kesimpulan ini berlaku bagi mahasiswa dari negara lain?"
+安妮一个一个地{de}回答，有的地方她自己也想得很模糊，老先生就帮她分析。 | Ani menjawab satu per satu; di beberapa bagian pemikirannya sendiri masih samar, dan bapak tua itu membantunya menganalisis.
+他对语言学的知识非常深厚，讲得深入浅出，简单几句就让安妮明白了很多以前不明白的问题。 | Pengetahuannya tentang linguistik sangat mendalam; dia menjelaskan hal rumit dengan cara sederhana, beberapa kalimat saja sudah membuat Ani memahami banyak hal yang dulu tidak dia mengerti.
+! 咖啡厅 | kāfēitīng | kafe
+! 论文 | lùnwén | tesis
+! 声调 | shēngdiào | nada (bahasa Mandarin)
+! 现象 | xiànxiàng | fenomena
+! 乱 | luàn | kacau
+! 数据 | shùjù | data
+! 结论 | jiélùn | kesimpulan
+! 分析 | fēnxī | menganalisis
+! 语言学 | yǔyánxué | linguistik
+! 知识 | zhīshi | pengetahuan
+! 深入浅出 | shēn rù qiǎn chū | menjelaskan hal rumit dengan sederhana
+
+两个小时很快就过去了。 | Dua jam berlalu dengan cepat.
+老先生站起来，说：“你的研究很有意思。不过要记住，研究不只{zhǐ}是要有数据，也要对人有感情。” | Bapak tua itu berdiri dan berkata, "Penelitianmu sangat menarik. Tapi ingat, penelitian bukan hanya butuh data, tapi juga perasaan terhadap manusia."
+他没有说自己是谁{shéi}，就慢慢地{de}走了。 | Dia tidak mengatakan siapa dirinya, lalu pergi perlahan.
+安妮觉得这位老先生很神秘，可是也没有多想。 | Ani merasa bapak tua itu sangat misterius, tapi tidak terlalu memikirkannya.
+! 感情 | gǎnqíng | perasaan
+
+面试那天，安妮早早地{de}起床，穿上了一套舒适又正式的衣服。 | Pada hari wawancara, Ani bangun pagi-pagi dan mengenakan setelan yang nyaman sekaligus resmi.
+大文给她做了早饭，说：“你对这个题目比谁{shéi}都熟悉，别紧张。” | Da Wen membuatkan sarapan dan berkata, "Kamu lebih menguasai topik ini daripada siapa pun, jangan gugup."
+面试的房间里坐着五位老师，刘教授和赵教授都在。 | Di ruang wawancara duduk lima dosen; Profesor Liu dan Profesor Zhao ada di sana.
+坐在中间的，正是那天在图书馆碰到的老先生！ | Yang duduk di tengah, ternyata bapak tua yang ditemuinya di perpustakaan hari itu!
+安妮非常吃惊，心跳一下子快了起来。 | Ani terkejut, jantungnya langsung berdebar kencang.
+老先生微笑着向她点了点头。 | Bapak tua itu tersenyum dan mengangguk kepadanya.
+! 套 | tào | setelan
+! 正式 | zhèngshì | resmi
+! 题目 | tímù | topik
+! 熟悉 | shúxī | menguasai, akrab dengan
+! 吃惊 | chījīng | terkejut
+! 心跳 | xīntiào | detak jantung
+! 点头 | diǎntóu | mengangguk
+
+后来安妮才{cái}知道，他就是有名的钱教授，是这个专业最了不起的学者之一，已经八十岁了，很少出来见学生。 | Belakangan Ani baru tahu, dia adalah Profesor Qian yang terkenal, salah satu sarjana terhebat di bidang ini; usianya sudah delapan puluh tahun dan jarang menemui mahasiswa.
+他写的书在语言学方面影响非常深远，安妮的论文里就参考了他的三本书。 | Buku-buku tulisannya sangat berpengaruh jangka panjang di bidang linguistik; dalam tesisnya Ani merujuk tiga bukunya.
+不过，在面试的时候，安妮已经来不及想这些了。 | Namun, saat wawancara, Ani sudah tidak sempat memikirkan semua itu.
+! 专业 | zhuānyè | bidang studi
+! 学者 | xuézhě | sarjana, cendekiawan
+! 之一 | zhīyī | salah satu
+! 方面 | fāngmiàn | bidang
+! 影响 | yǐngxiǎng | pengaruh
+
+因为那天_下午的谈话，她对自己的研究有了全新的认识。 | Karena percakapan sore itu, dia memiliki pemahaman yang sama sekali baru tentang penelitiannya.
+她的介绍很突出，内容具体，说得也很熟练，回答问题也很灵活。 | Presentasinya sangat menonjol, isinya konkret, disampaikan dengan lancar, jawabannya pun sangat luwes.
+赵教授问她怎么_平衡学习和生意，她说：“我擅长安排时间，咖啡店的工作有一个可靠的同学帮忙，不会影响学习。” | Profesor Zhao bertanya bagaimana dia menyeimbangkan studi dan usaha; dia menjawab, "Saya pandai mengatur waktu; pekerjaan di kedai kopi dibantu seorang teman yang bisa diandalkan, jadi tidak akan mengganggu studi."
+刘教授问她为什么想研究同一个国家的学生，她说：“因为我跟他们的关系最密切，我最了解他们的困难。” | Profesor Liu bertanya mengapa dia ingin meneliti mahasiswa dari negara yang sama; dia menjawab, "Karena hubungan saya dengan mereka paling erat, saya paling memahami kesulitan mereka."
+钱教授最后只{zhǐ}问了一个问题：“你觉得，研究最难得的东西是什么？” | Profesor Qian akhirnya hanya mengajukan satu pertanyaan, "Menurutmu, apa yang paling langka dalam penelitian?"
+安妮想了想，说：“是对人的感情。数据是死的，可是每个学生都是活的。” | Ani berpikir sejenak dan berkata, "Perasaan terhadap manusia. Data itu mati, tapi setiap mahasiswa itu hidup."
+钱教授笑了，在本子上写了几个字。 | Profesor Qian tersenyum dan menulis beberapa kata di bukunya.
+! 认识 | rènshi | pemahaman
+! 内容 | nèiróng | isi
+! 生意 | shēngyi | usaha
+! 影响 | yǐngxiǎng | mengganggu, memengaruhi
+! 关系 | guānxi | hubungan
+! 困难 | kùnnan | kesulitan
+! 本子 | běnzi | buku catatan
+
+走出房间，安妮觉得自己的腿都软了。 | Keluar dari ruangan, Ani merasa kakinya lemas.
+她给大文打电话，大文问：“怎么样？” | Dia menelepon Da Wen; Da Wen bertanya, "Bagaimana?"
+安妮说：“我不知道，可是我有一种强烈的感觉，这次面试，会给我留下很深刻的记忆。” | Ani berkata, "Aku tidak tahu, tapi aku punya firasat kuat bahwa wawancara ini akan meninggalkan kenangan yang sangat mendalam bagiku."
+那天晚上，她回想钱教授的那些问题，觉得自己以前的想法太浅了。 | Malam itu, dia merenungkan pertanyaan-pertanyaan Profesor Qian dan merasa pemikirannya dulu terlalu dangkal.
+真正强大的研究者，不是只{zhǐ}会算数据，而是善于理解人。 | Peneliti yang benar-benar hebat bukan hanya pandai menghitung data, tetapi pandai memahami manusia.
+! 腿 | tuǐ | kaki
+! 感觉 | gǎnjué | firasat, perasaan
+! 记忆 | jìyì | kenangan
+! 研究者 | yánjiūzhě | peneliti
+! 理解 | lǐjiě | memahami
+? Di mana Ani pertama kali bertemu bapak tua itu? | *Di pintu perpustakaan saat gerimis | Di ruang kelas | Di kedai kopi Ani | Di kereta bawah tanah
+? Siapa sebenarnya bapak tua itu? | *Profesor Qian, sarjana terkenal di bidang linguistik | Ayah Profesor Liu | Kakek Da Wen | Pemilik perpustakaan
+? Menurut Ani, apa yang paling langka dalam penelitian? | *Perasaan terhadap manusia | Data yang banyak | Uang penelitian | Waktu luang
