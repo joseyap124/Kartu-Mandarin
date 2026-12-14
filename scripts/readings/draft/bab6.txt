@@ -6556,3 +6556,169 @@
 ? Apa yang ingin ditunjukkan Xiaomei lewat pamerannya? | *Perbedaan dan persamaan batik Indonesia dan Guizhou | Lukisan klasik Tiongkok | Foto-foto perjalanannya | Karya murid-muridnya
 ? Apa yang terjadi pada hari pertama pameran? | *Mati listrik, lalu pengunjung memakai lampu ponsel | Kain tua itu dicuri | Tidak ada pengunjung | Pameran dibatalkan
 ? Apa tawaran museum kepada Xiaomei? | *Ikut proyek besar tentang kerajinan tangan | Menjual kain tua itu | Menjadi direktur museum | Mengajar di universitas
+
+@ b6-43 | 五岁 | Lima Tahun
+十月，云南的咖啡村遇到了一个迫切的问题。 | Bulan Oktober, desa kopi di Yunnan menghadapi sebuah masalah mendesak.
+订单越来越多，村里那台用了五年的烘豆机已经落后了：一次只能烤五公斤，温度也不够精确，豆子常常烤得不均匀，有的颜色深，有的颜色浅。 | Pesanan makin banyak, dan mesin sangrai berumur lima tahun di desa sudah ketinggalan: sekali hanya bisa menyangrai lima kilogram, suhunya kurang presisi, dan bijinya sering tersangrai tidak merata, ada yang warnanya gelap, ada yang terang.
+七月的时候，岩温刚刚修过它，可是到了收咖啡的季节，零件坏得越来越频繁，有一次机器还{hái}剧烈地摇了起来，把大家吓了一跳。 | Bulan Juli Yanwen baru saja memperbaikinya, tetapi begitu musim panen kopi tiba, suku cadangnya makin sering rusak; sekali mesinnya bahkan berguncang hebat dan membuat semua orang kaget.
+! 云南 | Yúnnán | Yunnan
+! 订单 | dìngdān | pesanan
+! 台 | tái | kata satuan untuk mesin
+! 烘豆机 | hōngdòujī | mesin sangrai kopi
+! 烤 | kǎo | menyangrai
+! 豆子 | dòuzi | biji
+! 咖啡豆 | kāfēidòu | biji kopi
+! 公斤 | gōngjīn | kilogram
+! 温度 | wēndù | suhu
+! 深 | shēn | gelap (warna)
+! 浅 | qiǎn | terang (warna)
+! 岩温 | Yánwēn | Yanwen (nama orang)
+! 零件 | língjiàn | suku cadang
+! 摇 | yáo | berguncang
+! 吓 | xià | membuat kaget
+
+大文从北京打来电话，跟舅舅和岩温商量办法。 | Da Wen menelepon dari Beijing untuk merundingkan jalan keluar dengan Paman dan Yanwen.
+最简单的办法是买一台新的进口机器，可是那种机器很庞大，价格也很惊人，要八十多万。 | Cara paling sederhana adalah membeli mesin impor baru, tetapi mesin semacam itu sangat besar dan harganya mencengangkan, lebih dari delapan ratus ribu yuan.
+岩温却有另一个想法：在老机器上装几个传感器，用手机来控制温度。 | Namun Yanwen punya gagasan lain: memasang beberapa sensor pada mesin lama dan mengendalikan suhunya dengan ponsel.
+“这样温度就能控制得很精准，每一分钟的数据都能在手机上清晰地显示出来，一共只要两万块钱。” | "Dengan begitu suhunya bisa dikendalikan dengan akurat, data setiap menit bisa tampil jelas di ponsel, dan totalnya hanya dua puluh ribu yuan."
+大文请了一位专家来看这个办法是否可行。 | Da Wen mengundang seorang ahli untuk menilai apakah cara itu layak.
+专家说可行，但是过程会很艰辛，因为老机器的每一个部分都要重新测量。 | Ahli itu berkata layak, tetapi prosesnya akan berat, karena setiap bagian mesin lama harus diukur ulang.
+一开始，舅舅只是勉强同意，他担心把老机器弄坏了，连现在的生意也做不成。 | Awalnya Paman hanya setuju dengan setengah hati; dia khawatir mesin lama malah rusak dan bisnis yang ada pun tidak bisa jalan.
+! 大文 | Dàwén | Da Wen (nama orang)
+! 北京 | Běijīng | Beijing
+! 舅舅 | jiùjiu | paman (saudara laki-laki ibu)
+! 进口 | jìnkǒu | impor
+! 传感器 | chuángǎnqì | sensor
+! 数据 | shùjù | data
+! 显示 | xiǎnshì | menampilkan
+! 专家 | zhuānjiā | ahli
+! 测量 | cèliáng | mengukur
+! 弄 | nòng | membuat (jadi)
+
+接下来的两个星期，岩温几乎每天都在烘焙间里，工作非常密集。 | Dua minggu berikutnya, Yanwen hampir setiap hari berada di ruang sangrai, dan pekerjaannya sangat padat.
+他把同一批豆子烤了几十次，每一次都把温度、时间和颜色记下来。 | Dia menyangrai biji dari angkatan yang sama puluhan kali, dan setiap kali mencatat suhu, waktu, dan warnanya.
+这种工作非常枯燥，可是他一点儿也不着急。 | Pekerjaan semacam ini sangat membosankan, tetapi dia sama sekali tidak terburu-buru.
+他说，咖啡豆生的时候很坚硬，烤到恰当的时候，里面会发出一种很轻的声音，香气也最浓厚，早一分钟、晚一分钟都不行。 | Katanya, biji kopi mentah sangat keras; ketika disangrai sampai saat yang tepat, di dalamnya akan muncul bunyi yang sangat pelan dan aromanya paling pekat; lebih cepat atau lebih lambat semenit pun tidak boleh.
+除了机器，他还{hái}建立了一套健全的检查制度：烂了的果子要先挑出来，机器每天用完都要清洁一次，每一批豆子都要有记录。 | Selain mesin, dia juga membangun sistem pemeriksaan yang lengkap: buah yang busuk harus disortir dulu, mesin harus dibersihkan setiap kali selesai dipakai, dan setiap angkatan biji harus tercatat.
+他说，很多问题都是人为的，只要每个人认真一点儿，就能避免。 | Katanya, banyak masalah itu ulah manusia; asalkan setiap orang sedikit lebih teliti, semuanya bisa dihindari.
+! 烘焙间 | hōngbèijiān | ruang sangrai
+! 批 | pī | angkatan, kelompok (barang)
+! 香气 | xiāngqì | aroma
+! 建立 | jiànlì | membangun
+! 制度 | zhìdù | sistem, aturan
+! 果子 | guǒzi | buah
+! 挑 | tiāo | memilih, menyortir
+! 记录 | jìlù | catatan
+! 避免 | bìmiǎn | menghindari
+
+结果非常惊人：新的办法让豆子烤得又快又均匀，一次能烤的量也多了一倍。 | Hasilnya sangat mengejutkan: cara baru membuat biji tersangrai cepat dan merata, dan jumlah sekali sangrai juga naik dua kali lipat.
+北京的顾客很快就发现，咖啡的味道比以前更稳定了，再加上快捷的快递，第二天就能收到。 | Pelanggan di Beijing segera menyadari rasa kopinya lebih stabil daripada sebelumnya, ditambah pengiriman kilat yang cepat, besoknya sudah bisa diterima.
+省下来的钱，公司用来提高收咖啡的价格，这样也间接地帮助了村里的农民。 | Uang yang dihemat dipakai perusahaan untuk menaikkan harga beli kopi, sehingga secara tidak langsung juga membantu para petani di desa.
+年底，县里把岩温评为“杰出青年”。 | Akhir tahun, kabupaten menetapkan Yanwen sebagai "Pemuda Berprestasi".
+他在会上只说了一句：“我做的都是很平凡的事，只是切实地把每一天的问题解决了。” | Di acara itu dia hanya berkata satu kalimat, "Yang kulakukan hanyalah hal-hal biasa; aku cuma benar-benar menyelesaikan masalah setiap hari."
+! 倍 | bèi | kali lipat
+! 顾客 | gùkè | pelanggan
+! 稳定 | wěndìng | stabil
+! 快递 | kuàidì | pengiriman kilat
+! 省 | shěng | menghemat
+! 农民 | nóngmín | petani
+! 县 | xiàn | kabupaten
+! 评 | píng | menilai, menetapkan
+! 青年 | qīngnián | pemuda
+
+舅舅后来专门请岩温吃了一顿饭，说当初自己不该怀疑他。 | Belakangan Paman khusus mentraktir Yanwen makan, dan berkata dulu dia tidak seharusnya meragukannya.
+岩温说，舅舅的担心是有道理的：老机器就像村里的老人，脾气不太好，但是经验丰富，要慢慢地跟它说话。 | Yanwen berkata, kekhawatiran Paman itu beralasan: mesin tua itu seperti orang tua di desa, wataknya kurang baik, tetapi pengalamannya kaya, jadi harus diajak bicara pelan-pelan.
+现在，他每天早上第一件事就是打开手机，看一看昨天晚上机器的数据，再决定今天烤哪一批豆子。 | Sekarang, hal pertama yang dia lakukan setiap pagi adalah membuka ponsel, melihat data mesin semalam, lalu memutuskan angkatan biji mana yang disangrai hari ini.
+别的村的人听说以后，也来向他学习，他就把自己的办法写成了一本小册子，免费送给大家。 | Setelah orang dari desa lain mendengarnya, mereka pun datang belajar kepadanya, dan dia menuliskan caranya menjadi sebuah buku kecil yang dibagikan gratis kepada semua orang.
+! 顿 | dùn | kata satuan untuk makan
+! 怀疑 | huáiyí | meragukan
+! 脾气 | píqi | watak
+! 经验 | jīngyàn | pengalaman
+! 丰富 | fēngfù | kaya, banyak
+! 小册子 | xiǎocèzi | buku kecil
+! 免费 | miǎnfèi | gratis
+
+同一个月，山山过了她的五岁生日。 | Di bulan yang sama, Shanshan merayakan ulang tahunnya yang kelima.
+那天家里非常热闹，客厅里飘着各种颜色的气球，窗户开着，阳光很明亮。 | Hari itu rumah sangat ramai; di ruang tamu melayang balon aneka warna, jendela terbuka, dan sinar matahari sangat terang.
+大文买了一个三层的大蛋糕，上面有一只用奶油做的猫，安妮觉得太夸张了，可是山山看了高兴得叫起来。 | Da Wen membeli kue besar tiga tingkat, di atasnya ada kucing dari krim; Ani merasa itu terlalu berlebihan, tetapi Shanshan berteriak kegirangan melihatnya.
+馒头也被奶奶戴上了一顶小帽子，它很勉强地坐了一会儿，然后就跑到沙发下面去了。 | Mantou pun dipakaikan topi kecil oleh Nenek; ia duduk sebentar dengan terpaksa, lalu lari ke bawah sofa.
+姑姑一家也来了，刘军九月刚从非洲回来，晒得比山山还{hái}黑。 | Keluarga Bibi juga datang; Liu Jun baru pulang dari Afrika bulan September, kulitnya lebih gosong daripada Shanshan.
+他在维和部队待了整整一年，每个星期都给家里打电话，现在终于可以跟大家坐在一张桌子上吃饭了。 | Dia bertugas di pasukan penjaga perdamaian genap setahun, setiap minggu menelepon ke rumah, dan sekarang akhirnya bisa makan semeja dengan semua orang.
+小雨笑着说，刘军在非洲的时候，最想的就是家里的饺子，所以今天她包了三百个。 | Xiaoyu tertawa dan berkata, ketika di Afrika, yang paling dirindukan Liu Jun adalah pangsit rumah, jadi hari ini dia membuat tiga ratus buah.
+! 姑姑 | gūgu | bibi (saudara perempuan ayah)
+! 刘军 | Liú Jūn | Liu Jun (nama orang)
+! 非洲 | Fēizhōu | Afrika
+! 晒 | shài | terbakar matahari
+! 维和部队 | wéihé bùduì | pasukan penjaga perdamaian
+! 待 | dāi | tinggal
+! 小雨 | Xiǎoyǔ | Xiaoyu (nama orang)
+! 饺子 | jiǎozi | pangsit
+! 包 | bāo | membungkus (membuat pangsit)
+! 山山 | Shānshan | Shanshan (nama orang)
+! 客厅 | kètīng | ruang tamu
+! 气球 | qìqiú | balon
+! 层 | céng | tingkat
+! 蛋糕 | dàngāo | kue
+! 奶油 | nǎiyóu | krim
+! 安妮 | Ānnī | Ani (nama orang)
+! 馒头 | Mántou | Mantou (nama kucing)
+! 戴 | dài | memakaikan (topi)
+! 顶 | dǐng | kata satuan untuk topi
+! 沙发 | shāfā | sofa
+
+每个人都准备了礼物。 | Setiap orang menyiapkan hadiah.
+爷爷用木头做了一把小椅子，又结实又美观，椅子背上还{hái}刻着一只小猫。 | Kakek membuat sebuah kursi kecil dari kayu, kokoh dan enak dipandang, dan di sandarannya terukir seekor kucing kecil.
+奶奶送了一套画画的工具，各种笔都很齐全。 | Nenek memberi satu set alat menggambar, berbagai pensil dan kuasnya lengkap.
+迪拉和安妮的几个学生做了一张精美的卡片，上面用中文和印尼文写着“生日快乐”。 | Dila dan beberapa mahasiswa Ani membuat kartu yang indah, bertuliskan "Selamat ulang tahun" dalam bahasa Mandarin dan Indonesia.
+最特别的是太奶奶寄来的一件小棉袄。 | Yang paling istimewa adalah sebuah jaket kapas kecil kiriman Buyut.
+太奶奶已经九十多岁了，眼睛不太好，可是这件棉袄是她一针一线缝出来的。 | Buyut sudah berusia lebih dari sembilan puluh tahun, matanya kurang baik, tetapi jaket itu dia jahit sendiri jarum demi jarum.
+布很柔软，针脚又密又均匀，样子虽然很朴素，做工却非常精致。 | Kainnya sangat lembut, jahitannya rapat dan rata; meski modelnya sederhana, pengerjaannya sangat halus.
+山山马上穿上，在镜子前面转了一圈，说：“真酷！” | Shanshan langsung memakainya, berputar sekali di depan cermin, dan berkata, "Keren sekali!"
+奶奶在旁边说：“不赖，大小正好。” | Nenek di sebelahnya berkata, "Lumayan, ukurannya pas."
+! 木头 | mùtou | kayu
+! 背 | bèi | sandaran
+! 刻 | kè | mengukir
+! 套 | tào | set
+! 迪拉 | Dílā | Dila (nama orang)
+! 卡片 | kǎpiàn | kartu
+! 印尼文 | Yìnníwén | bahasa Indonesia (tulisan)
+! 太奶奶 | tàinǎinai | buyut (nenek dari ayah)
+! 寄 | jì | mengirim
+! 棉袄 | mián'ǎo | jaket kapas
+! 针 | zhēn | jarum
+! 缝 | féng | menjahit
+! 布 | bù | kain
+! 针脚 | zhēnjiǎo | jahitan
+! 做工 | zuògōng | pengerjaan
+! 镜子 | jìngzi | cermin
+! 圈 | quān | putaran
+
+晚上，外公外婆从雅加达打来视频电话，画面很清晰，好像他们就坐在桌子对面。 | Malamnya, Kakek dan Nenek dari pihak ibu menelepon video dari Jakarta; gambarnya sangat jelas, seolah mereka duduk di seberang meja.
+大文给大家表演了一个魔术，把一个硬币变成了一块糖，山山说：“爸爸太神了！” | Da Wen mempertunjukkan sulap, mengubah sebuah koin menjadi sebutir permen, dan Shanshan berkata, "Ayah hebat sekali!"
+外公在电话里笑着说：“妙极了，比我年轻的时候变得好。” | Kakek dari ibu tertawa di telepon, "Bagus sekali, lebih baik daripada sulapku waktu muda."
+吹蜡烛以前，安妮让山山许愿。 | Sebelum meniup lilin, Ani menyuruh Shanshan membuat permohonan.
+山山闭上眼睛想了很久，然后大声说：“我希望明年还{hái}跟大家一起过生日。” | Shanshan memejamkan mata lama sekali, lalu berkata keras, "Aku berharap tahun depan masih merayakan ulang tahun bersama semuanya."
+大文笑她：“这孩子，净说一些不用说的愿望。” | Da Wen menggodanya, "Anak ini, yang diucapkan cuma harapan yang tidak perlu diucapkan."
+可是安妮觉得，这个平凡的愿望，也许是最难得的。 | Namun Ani merasa, permohonan yang sederhana ini mungkin justru yang paling berharga.
+蜡烛的光照在每个人的脸上，那一刻，她找不到恰当的词来形容心里的感觉，只觉得这一家人的样子特别迷人。 | Cahaya lilin menyinari wajah setiap orang; saat itu dia tidak menemukan kata yang tepat untuk menggambarkan perasaannya, hanya merasa keluarga ini tampak sangat memesona.
+晚上山山睡着以后，安妮又看了一眼那件小棉袄，衣服上的每一针都看得很清楚，像水一样清，也像太奶奶的心一样细。 | Malamnya setelah Shanshan tertidur, Ani melihat lagi jaket kapas kecil itu; setiap tusukan jarumnya terlihat jelas, jernih seperti air, dan teliti seperti hati Buyut.
+! 外公 | wàigōng | kakek (dari pihak ibu)
+! 外婆 | wàipó | nenek (dari pihak ibu)
+! 雅加达 | Yǎjiādá | Jakarta
+! 视频 | shìpín | video
+! 画面 | huàmiàn | gambar (layar)
+! 表演 | biǎoyǎn | mempertunjukkan
+! 魔术 | móshù | sulap
+! 硬币 | yìngbì | koin
+! 糖 | táng | permen
+! 吹 | chuī | meniup
+! 蜡烛 | làzhú | lilin
+! 许愿 | xǔyuàn | membuat permohonan
+! 闭 | bì | memejamkan
+! 愿望 | yuànwàng | permohonan, harapan
+! 难得 | nándé | langka, berharga
+! 形容 | xíngróng | menggambarkan
+
+? Mengapa Yanwen memasang sensor pada mesin lama? | *Agar suhu bisa dikendalikan dengan akurat tanpa membeli mesin mahal | Karena mesin baru tidak dijual di Tiongkok | Agar mesin bisa menyangrai teh | Karena Paman memintanya
+? Bagaimana hasil cara baru Yanwen membantu petani? | *Uang yang dihemat dipakai untuk menaikkan harga beli kopi | Petani mendapat mesin gratis | Petani tidak perlu lagi memanen | Petani diajak ke Beijing
+? Apa permohonan ulang tahun Shanshan? | *Tahun depan masih merayakan bersama semuanya | Mendapat kucing baru | Pergi ke Jakarta | Mendapat kue lebih besar
