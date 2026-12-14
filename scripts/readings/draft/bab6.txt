@@ -7024,3 +7024,166 @@
 ? Apa penyebab kebakaran di kedai kopi tua itu? | *Kabel listrik yang sudah terlalu tua | Mesin sangrai meledak | Seorang tamu merokok | Petir
 ? Mengapa Qiaoqiao membiarkan bekas api di dinding? | *Agar tamu tahu bagaimana toko ini bertahan | Karena tidak ada uang untuk mengecat | Karena Pak Qin memintanya | Agar toko tampak viral
 ? Apa yang dilakukan seorang pelanggan lama pada hari pembukaan? | *Mengembalikan cangkir yang dia pinjam dua puluh tahun lalu | Membeli toko itu | Memberi lukisan | Memesan seratus cangkir kopi
+
+@ b6-46 | 珍珠 | Mutiara
+春节前，太奶奶从老家来北京过年。 | Menjelang Imlek, Buyut datang dari kampung halaman ke Beijing untuk merayakan tahun baru.
+她已经九十五岁了，耳朵不太好，可是精神很好，一下火车就问山山长多高了。 | Usianya sudah sembilan puluh lima tahun, pendengarannya kurang baik, tetapi dia tetap bersemangat; begitu turun dari kereta dia langsung bertanya seberapa tinggi Shanshan sekarang.
+到了家，她从包里拿出一个棕色的小木盒子，交给了安妮。 | Sesampai di rumah, dia mengeluarkan sebuah kotak kayu kecil berwarna cokelat dari tasnya dan menyerahkannya kepada Ani.
+盒子里是一条珍珠项链，是太奶奶的妈妈留下来的，已经有一百多年了。 | Di dalam kotak ada seuntai kalung mutiara peninggalan ibu Buyut, usianya sudah lebih dari seratus tahun.
+太奶奶说：“这是我们家的遗产，以前传给了我，现在我要传给你。” | Buyut berkata, "Ini warisan keluarga kita; dulu diwariskan kepadaku, sekarang aku mewariskannya kepadamu."
+她坚持要举行一个小小的仪式：全家人坐在一起，她自己把项链给安妮戴上。 | Dia bersikeras mengadakan sebuah upacara kecil: seluruh keluarga duduk bersama, dan dia sendiri yang memakaikan kalung itu kepada Ani.
+安妮很感动，她明白这个举动的实质：太奶奶真正把她当成了这个家的人。 | Ani sangat terharu; dia memahami hakikat tindakan itu: Buyut benar-benar menganggapnya bagian dari keluarga ini.
+! 春节 | Chūnjié | Imlek
+! 太奶奶 | tàinǎinai | buyut (nenek dari ayah)
+! 老家 | lǎojiā | kampung halaman
+! 北京 | Běijīng | Beijing
+! 精神 | jīngshen | bersemangat
+! 火车 | huǒchē | kereta api
+! 山山 | Shānshan | Shanshan (nama orang)
+! 木 | mù | kayu
+! 盒子 | hézi | kotak
+! 安妮 | Ānnī | Ani (nama orang)
+! 项链 | xiàngliàn | kalung
+! 传 | chuán | mewariskan
+! 举行 | jǔxíng | mengadakan
+! 戴 | dài | memakaikan
+! 举动 | jǔdòng | tindakan
+
+山山对珍珠特别好奇，问太奶奶珍珠是从哪里来的。 | Shanshan sangat penasaran pada mutiara dan bertanya kepada Buyut dari mana mutiara berasal.
+安妮替太奶奶回答：有一种贝壳生活在水里，如果一个很小的物体进到它的身体里，它就会分泌一种液体，把这个东西一层一层地包起来，过了很多年，就变成了珍珠。 | Ani menjawab mewakili Buyut: ada sejenis kerang yang hidup di air; jika sebuah benda yang sangat kecil masuk ke tubuhnya, kerang itu akan mengeluarkan semacam cairan yang membungkus benda itu lapis demi lapis, dan setelah bertahun-tahun, jadilah mutiara.
+珍珠有一个特性，就是怕酸，所以不能跟醋放在一起，也不能用水泡。 | Mutiara punya satu sifat khas, yaitu tidak tahan asam, jadi tidak boleh ditaruh bersama cuka dan juga tidak boleh direndam air.
+太奶奶指着其中一颗说，这颗珍珠上有一个小小的缺陷，是她小时候不小心弄的。 | Buyut menunjuk salah satu butir dan berkata, mutiara ini punya cacat kecil, akibat kecerobohannya waktu kecil.
+“每颗珍珠都有缺陷，人也一样，都有自己的弱点，可是放在一起，还{hái}是很漂亮。” | "Setiap butir mutiara punya cacat, manusia pun begitu, masing-masing punya kelemahan, tetapi bila dirangkai bersama, tetap indah."
+! 好奇 | hàoqí | penasaran
+! 贝壳 | bèiké | kerang
+! 分泌 | fēnmì | mengeluarkan (cairan)
+! 层 | céng | lapis
+! 酸 | suān | asam
+! 醋 | cù | cuka
+! 泡 | pào | merendam
+! 颗 | kē | kata satuan untuk butir
+! 弄 | nòng | membuat (jadi)
+
+除夕晚上，一家人围在一起吃年夜饭，气氛非常热闹。 | Pada malam tahun baru Imlek, seluruh keluarga berkumpul makan malam tahun baru, dan suasananya sangat meriah.
+北京五环以内不能放鞭炮，窗外没有噪声，只有电视里的春晚。 | Di dalam Lingkar Kelima Beijing tidak boleh menyalakan petasan, jadi di luar jendela tidak ada kebisingan, hanya acara Gala Imlek di televisi.
+山山问太奶奶，以前过年为什么要放鞭炮。 | Shanshan bertanya kepada Buyut kenapa dulu orang menyalakan petasan saat tahun baru.
+太奶奶给她讲了“年”的由来：很久以前，有一种叫“年”的怪兽，每到冬天就出来，给村子带来灾难。 | Buyut menceritakan asal-usul "Nian": dahulu kala ada monster bernama "Nian" yang setiap musim dingin keluar dan membawa malapetaka bagi desa.
+后来人们发现，它怕红色，也怕很大的声音，就在门上贴红色的纸，晚上放鞭炮，“年”就再也不敢来了。 | Belakangan orang menemukan bahwa ia takut warna merah dan suara yang sangat keras, jadi mereka menempel kertas merah di pintu dan menyalakan petasan di malam hari, dan "Nian" pun tak berani datang lagi.
+“这是一个传说，”安妮小声对山山说，“关于春节的起源，还{hái}有很多别的说法。” | "Ini legenda," bisik Ani kepada Shanshan, "tentang asal mula Imlek masih ada banyak versi lain."
+山山却说：“我觉得是真的，因为馒头也怕鞭炮的声音。” | Tetapi Shanshan berkata, "Menurutku itu benar, karena Mantou juga takut suara petasan."
+! 除夕 | chúxī | malam tahun baru Imlek
+! 年夜饭 | niányèfàn | makan malam tahun baru
+! 五环 | Wǔhuán | Jalan Lingkar Kelima
+! 鞭炮 | biānpào | petasan
+! 春晚 | Chūnwǎn | Gala Imlek (acara TV)
+! 怪兽 | guàishòu | monster
+! 贴 | tiē | menempel
+! 敢 | gǎn | berani
+! 传说 | chuánshuō | legenda
+! 说法 | shuōfǎ | versi, pendapat
+! 馒头 | Mántou | Mantou (nama kucing)
+
+吃饭的时候，大家聊起了明年的计划。 | Sambil makan, semua orang membicarakan rencana tahun depan.
+大文说，今年全世界的咖啡豆都在涨价，原料贵了，包装的原材料也贵了，很多小公司都遇到了危机。 | Da Wen berkata, tahun ini harga biji kopi di seluruh dunia naik; bahan mentah makin mahal, bahan baku kemasan juga makin mahal, dan banyak perusahaan kecil menghadapi krisis.
+可是他觉得，这对云南咖啡也是一个机会：国外的豆子贵了，国内的豆子就有了更大的潜力。 | Tetapi menurutnya, ini juga peluang bagi kopi Yunnan: biji dari luar negeri makin mahal, sehingga biji dalam negeri punya potensi lebih besar.
+他打算明年把公司的重心放在国内，通过超市、网上和胡同里的店三个渠道一起卖。 | Dia berencana tahun depan memusatkan titik berat perusahaan di dalam negeri, menjual lewat tiga saluran sekaligus: supermarket, internet, dan toko di gang.
+爷爷炒股炒了几十年，他说自己只知道一个要点：“前景再好，也要有一个前提，就是东西的质量不能出问题。” | Kakek sudah puluhan tahun bermain saham; katanya dia hanya tahu satu poin penting: "Seberapa pun bagus prospeknya, tetap ada prasyaratnya, yaitu kualitas barang tidak boleh bermasalah."
+大文点点头，说对公司来说，村里农民的信任也至关重要，价格再难，也不能压低收咖啡的价格。 | Da Wen mengangguk, dan berkata bagi perusahaan, kepercayaan para petani desa juga sangat penting; sesulit apa pun harganya, harga beli kopi tidak boleh ditekan.
+奶奶在旁边提醒他，计划要有弹性，不要定得太死，“去年的情形，谁想得到？” | Nenek di sebelahnya mengingatkan bahwa rencana harus fleksibel, jangan dibuat terlalu kaku, "Keadaan tahun lalu, siapa yang bisa menduga?"
+! 大文 | Dàwén | Da Wen (nama orang)
+! 咖啡豆 | kāfēidòu | biji kopi
+! 涨价 | zhǎngjià | naik harga
+! 包装 | bāozhuāng | kemasan
+! 云南 | Yúnnán | Yunnan
+! 豆子 | dòuzi | biji
+! 国内 | guónèi | dalam negeri
+! 超市 | chāoshì | supermarket
+! 胡同 | hútòng | gang
+! 炒股 | chǎogǔ | bermain saham
+! 质量 | zhìliàng | kualitas
+! 信任 | xìnrèn | kepercayaan
+! 压低 | yādī | menekan (harga)
+
+姑姑一家也来了。 | Keluarga Bibi juga datang.
+大家问刘军和小雨什么时候要孩子，小雨先说这是他们的隐私，不告诉大家，可是说完就自己笑了：“明年夏天，家里又要多一个人了。” | Semua bertanya kepada Liu Jun dan Xiaoyu kapan mereka akan punya anak; Xiaoyu awalnya bilang itu privasi mereka dan tidak mau memberi tahu, tetapi setelah itu dia sendiri tertawa, "Musim panas tahun depan, keluarga ini akan bertambah satu orang lagi."
+全家人都高兴得站了起来，太奶奶拉着小雨的手，一直说：“好，好，好。” | Seluruh keluarga berdiri kegirangan, dan Buyut menggenggam tangan Xiaoyu sambil terus berkata, "Bagus, bagus, bagus."
+刘军给每个人倒了一杯酒，祝大家新的一年一帆风顺。 | Liu Jun menuangkan segelas arak untuk setiap orang dan mendoakan semuanya lancar jaya di tahun yang baru.
+
+初一早上，刘军用一个小仪器给太奶奶量了血压，这个仪器是他从非洲带回来的，又小又轻，性能却很好。 | Pagi hari pertama tahun baru, Liu Jun mengukur tekanan darah Buyut dengan sebuah alat kecil yang dia bawa pulang dari Afrika; ringan dan kecil, tetapi kinerjanya sangat baik.
+太奶奶的血压很正常，她说这是因为她每天都走路，走路的益处比吃什么药都多。 | Tekanan darah Buyut normal; katanya itu karena dia berjalan kaki setiap hari, dan manfaat berjalan kaki lebih banyak daripada minum obat apa pun.
+刘军说，他在部队里学到最重要的一点是：一个人的素质，不是看他说了什么，而是看他每天做了什么。 | Liu Jun berkata, hal terpenting yang dia pelajari di tentara adalah: kualitas diri seseorang tidak dilihat dari apa yang dia katakan, melainkan dari apa yang dia lakukan setiap hari.
+乔乔也发来了新年的祝福，还{hái}有她为公司设计的“春节系列”包装。 | Qiaoqiao juga mengirim ucapan tahun baru, beserta kemasan "Seri Imlek" yang dia rancang untuk perusahaan.
+她把“年”的传说放了进去，可是怪兽的形态一点儿也不可怕，胖胖的，圆圆的，像一只大猫。 | Dia memasukkan legenda "Nian", tetapi wujud monsternya sama sekali tidak menakutkan: gemuk dan bulat, seperti kucing besar.
+包装上还{hái}有红灯笼、饺子这些过年的元素，乔乔说，一个好设计最重要的要素，是让人一看就觉得高兴。 | Di kemasan juga ada unsur-unsur tahun baru seperti lampion merah dan pangsit; kata Qiaoqiao, elemen terpenting desain yang baik adalah membuat orang langsung gembira begitu melihatnya.
+大文说，现在主流的年轻人过年喜欢出去旅游，可是看到这样的包装，也会想起家里的年夜饭。 | Da Wen berkata, anak muda arus utama sekarang suka bepergian saat tahun baru, tetapi melihat kemasan seperti ini, mereka juga akan teringat makan malam tahun baru di rumah.
+果然，这个系列一上网就卖得很好，春节的效应非常明显。 | Benar saja, seri ini laris begitu dijual daring; efek Imlek sangat terasa.
+! 初一 | chūyī | hari pertama (tahun baru)
+! 量 | liáng | mengukur
+! 血压 | xuèyā | tekanan darah
+! 非洲 | Fēizhōu | Afrika
+! 正常 | zhèngcháng | normal
+! 药 | yào | obat
+! 部队 | bùduì | tentara, pasukan
+! 乔乔 | Qiáoqiao | Qiaoqiao (nama orang)
+! 祝福 | zhùfú | ucapan selamat
+! 灯笼 | dēnglong | lampion
+! 饺子 | jiǎozi | pangsit
+! 旅游 | lǚyóu | bepergian, berwisata
+! 姑姑 | gūgu | bibi (saudara perempuan ayah)
+! 刘军 | Liú Jūn | Liu Jun (nama orang)
+! 小雨 | Xiǎoyǔ | Xiaoyu (nama orang)
+! 倒 | dào | menuangkan
+! 杯 | bēi | kata satuan untuk gelas
+! 酒 | jiǔ | arak
+! 祝 | zhù | mendoakan
+
+第二天早上，安妮发现项链不见了。 | Keesokan paginya, Ani mendapati kalung itu hilang.
+她记得睡觉以前把它放回了那个棕色的盒子，可是现在盒子是空的。 | Dia ingat sebelum tidur sudah mengembalikannya ke kotak cokelat itu, tetapi sekarang kotaknya kosong.
+全家人找了一个上午，沙发下面、床下面、厨房的每一个角落都找遍了，也没有找到。 | Seluruh keluarga mencari sepanjang pagi; kolong sofa, kolong ranjang, setiap sudut dapur sudah digeledah, tetapi tidak ditemukan.
+安妮急得快哭了，她不敢告诉太奶奶。 | Ani begitu cemas sampai hampir menangis; dia tidak berani memberi tahu Buyut.
+大文在小区的群里发了一个寻物启事，又在胡同的咖啡馆门口贴了一张。 | Da Wen mengunggah pengumuman barang hilang di grup kompleks perumahan, dan menempelkan satu lagi di depan pintu kedai kopi di gang.
+然后，他像侦探一样开始找线索：昨天晚上，谁最后进过那个房间？ | Lalu, seperti detektif, dia mulai mencari petunjuk: tadi malam, siapa yang terakhir masuk ke kamar itu?
+爷爷说，他半夜看见山山起来过一次。 | Kakek berkata, tengah malam dia melihat Shanshan bangun sekali.
+山山说她只是去喝水，可是说话的时候，眼睛一直看着自己房间的门。 | Shanshan bilang dia hanya pergi minum, tetapi saat berbicara, matanya terus melirik ke pintu kamarnya sendiri.
+! 沙发 | shāfā | sofa
+! 角落 | jiǎoluò | sudut
+! 遍 | biàn | (mencari) ke seluruh tempat
+! 急 | jí | cemas
+! 小区 | xiǎoqū | kompleks perumahan
+! 群 | qún | grup (obrolan)
+! 寻物 | xúnwù | mencari barang hilang
+! 咖啡馆 | kāfēiguǎn | kedai kopi
+! 侦探 | zhēntàn | detektif
+
+中午，阳光照进山山的房间，大文忽然看见墙上有一个奇怪的影子。 | Siang hari, sinar matahari masuk ke kamar Shanshan, dan Da Wen tiba-tiba melihat sebuah bayangan aneh di dinding.
+影子是从窗台上来的：那里有一座山山用积木搭的高塔，塔顶上挂着一圈亮亮的东西。 | Bayangan itu berasal dari ambang jendela: di sana ada menara tinggi yang disusun Shanshan dari balok mainan, dan di puncaknya tergantung seuntai benda berkilau.
+真相终于清楚了。 | Kebenarannya akhirnya terungkap.
+原来，山山想给她的娃娃做一条跟太奶奶的一模一样的项链，半夜偷偷把真的拿出来比一比。 | Ternyata Shanshan ingin membuatkan bonekanya kalung yang persis sama dengan milik Buyut, dan tengah malam diam-diam mengambil yang asli untuk dibandingkan.
+后来她又想起“年”的故事，怕怪兽来拿，就把项链挂在了塔顶上，第二天早上却完全忘了。 | Kemudian dia teringat cerita "Nian", takut monster itu datang mengambilnya, jadi kalungnya dia gantung di puncak menara, tetapi keesokan paginya dia sama sekali lupa.
+爷爷在旁边说：“你们看，这个塔搭得多高，一块都没有掉下来，山山是个天才！” | Kakek di sebelahnya berkata, "Lihat, menara ini tinggi sekali dan tak satu balok pun jatuh. Shanshan memang jenius!"
+安妮又好气又好笑，认真地告诉山山，别人的东西，用以前一定要先问。 | Ani antara kesal dan geli, lalu dengan serius memberi tahu Shanshan bahwa barang milik orang lain harus ditanyakan dulu sebelum dipakai.
+! 照 | zhào | menyinari
+! 墙 | qiáng | dinding
+! 窗台 | chuāngtái | ambang jendela
+! 积木 | jīmù | balok mainan
+! 搭 | dā | menyusun
+! 顶 | dǐng | puncak
+! 圈 | quān | untai, lingkaran
+! 亮 | liàng | berkilau
+! 娃娃 | wáwa | boneka
+! 偷偷 | tōutōu | diam-diam
+
+太奶奶知道以后，一点儿也没有生气。 | Setelah tahu, Buyut sama sekali tidak marah.
+她笑着说，她五岁的时候，也偷偷戴过她妈妈的这条项链，还{hái}被她妈妈打了一顿。 | Dia tertawa dan berkata, waktu berusia lima tahun dia juga pernah diam-diam memakai kalung ibunya ini, dan malah dipukul ibunya.
+“东西是死的，人是活的。山山喜欢它，说明它还{hái}有用处。” | "Barang itu benda mati, manusia itu hidup. Shanshan menyukainya, berarti kalung itu masih ada gunanya."
+后来，小雨在网上给山山买了一条小小的假珍珠项链，山山天天戴着，说这是她自己的遗产。 | Kemudian, Xiaoyu membelikan Shanshan seuntai kalung mutiara imitasi kecil di internet; Shanshan memakainya setiap hari dan bilang itu warisannya sendiri.
+安妮把这件事讲给她的学生听，她说，让孩子了解传统，最好的途径不是上课，而是让他们自己走进故事里。 | Ani menceritakan kejadian ini kepada mahasiswanya; katanya, cara terbaik agar anak-anak memahami tradisi bukanlah lewat pelajaran, melainkan membiarkan mereka sendiri masuk ke dalam cerita.
+! 生气 | shēngqì | marah
+! 顿 | dùn | kata satuan (untuk pukulan, makian)
+! 假 | jiǎ | palsu, imitasi
+! 了解 | liǎojiě | memahami
+! 传统 | chuántǒng | tradisi
+
+? Apa yang diberikan Buyut kepada Ani? | *Kalung mutiara warisan keluarga | Kotak berisi uang | Surat dari ibunya | Gelang emas
+? Mengapa Shanshan menggantung kalung di puncak menara? | *Takut monster Nian datang mengambilnya | Ingin menjualnya | Kucingnya menyembunyikannya di sana | Disuruh Kakek
+? Kabar gembira apa yang diumumkan Xiaoyu? | *Keluarga akan bertambah satu orang musim panas depan | Dia naik jabatan | Mereka pindah ke Jakarta | Liu Jun pensiun dari tentara
