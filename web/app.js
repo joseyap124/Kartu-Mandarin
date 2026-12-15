@@ -10,7 +10,8 @@ import { segment } from './lib/segment.js';
 import { searchWords, wordsWithChar, levelOf } from './lib/search.js';
 import { stamp, mergeState, toSyncFile, allLogs, deckKey } from './lib/merge.js';
 import { sentencesOf, tilesFor, orderOk, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
-import { buildExam, grade, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
+import { buildExam, grade, levelWords, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
+import { pairItems, pairChoices, pairLabel, sandhiItems, sandhiRound, shuffled } from './lib/nada.js';
 import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
 import { storySentences, meaningChoices } from './lib/listen.js';
 import { buildQuiz, gapWords, QUIZ_SIZE } from './lib/grammar.js';
@@ -316,9 +317,9 @@ function route() {
   if (recNow) recNow.stop();
   const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
   const deck = id && id !== 'all' ? deckById(id) : null;
-  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik', 'tb', 'tbp', 'tbq'].includes(name)) { location.replace('#'); return; }
+  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik', 'tb', 'tbp', 'tbq', 'pasnada', 'sandhi'].includes(name)) { location.replace('#'); return; }
   window.scrollTo(0, 0);
-  const views = { mine: mineView, library: libraryView, deck: (d) => (d.virtual ? hardView(d) : deckView(d)), edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView };
+  const views = { mine: mineView, library: libraryView, deck: (d) => (d.virtual ? hardView(d) : deckView(d)), edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView, pasnada: pasnadaView, sandhi: sandhiView };
   studyNow = STUDY.includes(name);
   document.body.classList.toggle('study', studyNow);
   if (S.welcome && !name) { welcomeView(); drawTabs('welcome'); return; }
@@ -330,7 +331,7 @@ function route() {
   app.classList.remove('enter'); void app.offsetWidth; app.classList.add('enter');
 }
 /* Bottom navigation (as in the Quizlet and Knowt apps): only on the top-level pages, never inside a study mode. */
-const STUDY = ['flash', 'learn', 'test', 'match', 'listen', 'tones', 'write', 'review', 'susun', 'dikte', 'artik', 'dengarp', 'ujian', 'simulasi', 'tbq'];
+const STUDY = ['flash', 'learn', 'test', 'match', 'listen', 'tones', 'write', 'review', 'susun', 'dikte', 'artik', 'dengarp', 'ujian', 'simulasi', 'tbq', 'pasnada', 'sandhi'];
 const TAB_OF = { '': 'home', search: 'home', stats: 'home', settings: 'home', mine: 'mine', library: 'mine', read: 'read', latihan: 'latihan', tb: 'latihan' };
 function drawTabs(name) {
   const nav = document.getElementById('tabbar');
@@ -2152,6 +2153,8 @@ function practiceView(_, raw) {
       ${mode(`#simak/${lv}`, 'ear', 'Simak cerita', 'Mendengarkan cerita per kalimat, lalu menjawab soal')}
       ${mode(`#artik/${lv}`, 'bubble', 'Arti kalimat', 'Mendengarkan kalimat, lalu memilih artinya')}
       ${mode(`#dikte/${lv}`, 'keyboard', 'Dikte', 'Mendengarkan kalimat, lalu menulisnya')}
+      ${mode(`#pasnada/${lv}`, 'tone', 'Pasangan nada', 'Mendengarkan kata dua suku, lalu memilih nadanya')}
+      ${mode(`#sandhi/${lv}`, 'tone', 'Perubahan nada', 'Nada 3 + 3, serta bù dan yī yang berubah nada')}
       ${mode(`#tbq/${lv}`, 'pen', 'Tata bahasa', `Mengisi bagian kalimat yang kosong (HSK ${lv})`)}
       ${mode(`#ujian/${lv}`, 'learn', `Kuis kosakata HSK ${lv}`, ex ? `Nilai terbaik ${ex.best}` : '20 soal dalam 10 menit')}
     </div>
@@ -2477,6 +2480,144 @@ function artikView(_, raw) {
       $$('#stage .opt').forEach((b) => b.addEventListener('click', () => pick?.(Number(b.dataset.k))));
     };
     start();
+  });
+}
+
+/* ---------- tone pairs and tone sandhi (lib/nada.js) ---------- */
+
+const NADA_ROUND = 10;
+const TONE_NAME = { 1: 'datar', 2: 'naik', 3: 'turun-naik', 4: 'turun', 5: 'ringan' };
+/** The HSK words of levels 1 to `lv`, so a low level still has enough to drill. */
+const wordsUpTo = (lv) => [1, 2, 3, 4, 5, 6].filter((k) => k <= lv).flatMap((k) => levelWords(WORDS, k));
+const pairHtml = (pair) => `<b>${[...pair].map((t) => `<span class="t${t}">${t === '5' ? 'ringan' : t}</span>`).join(' + ')}</b><small>${[...pair].map((t) => TONE_NAME[t]).join(' · ')}</small>`;
+const upTo = (lv) => (lv === 1 ? 'HSK 1' : `HSK 1–${lv}`);
+
+/** Runs `run()` once the word list is loaded and the page is still `name/raw`. */
+function withWords(name, raw, run) {
+  dictReady.then(() => {
+    const [now, nowRaw] = location.hash.replace(/^#\/?/, '').split('/');
+    if (now !== name || nowRaw !== raw) return;
+    run();
+  });
+}
+
+/** Results of a word round: score, the words to repeat, and what to do next. */
+function wordDone(results, again, back, extra = '') {
+  const right = results.filter((r) => r.ok).length;
+  const pct = Math.round((right / results.length) * 100);
+  const wrong = results.filter((r) => !r.ok);
+  $('#stage').innerHTML = `<div class="score"><b>${pct}%</b><div><h2>${right} dari ${results.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 75 ? 'Bagus, sedikit lagi sempurna.' : 'Dengarkan lagi kata yang salah, lalu coba ronde baru.'}</p></div></div>
+    ${extra}
+    ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="slist">${wrong.map((r) => `<li><div><span class="hz" style="font-size:22px">${esc(r.w.h)}</span> ${py(r.w.p)}</div><div class="m">${esc(r.w.m)}${r.note ? ` · ${esc(r.note)}` : ''}</div>${sayBtn(r.w.h, 'icon plain', r.w.p)}</li>`).join('')}</ul></div>` : ''}
+    <div class="row"><button type="button" class="btn primary" id="again">Ronde baru</button>${wrong.length ? '<button type="button" class="btn" id="redo">Ulangi yang salah</button>' : ''}<a class="btn ghost" href="${back}">Selesai</a></div>`;
+  $('#again').addEventListener('click', () => again());
+  $('#redo')?.addEventListener('click', () => again(wrong.map((r) => r.q)));
+  $('#again').focus();
+}
+
+/**
+ * A multiple-choice round. `all()` gives the questions of a new round; `show(q)` returns
+ * { prompt, opts (html), a, one, bind, why, note(k), after(ok) }; `done(results, again)` ends it.
+ */
+function choiceRound(all, show, done) {
+  let qs = []; let i = 0; let results = []; let pick = null;
+  const keys = (e) => {
+    if (e.target.matches('input, textarea')) return;
+    if (/^[1-4]$/.test(e.key) && pick) pick(Number(e.key) - 1);
+    if (e.key === ' ' && $('#play')) { e.preventDefault(); $('#play').click(); }
+  };
+  document.addEventListener('keydown', keys);
+  cleanup = () => { stopSpeech(); document.removeEventListener('keydown', keys); };
+  const start = (only) => { qs = only ? shuffle(only) : all(); i = 0; results = []; ask1(); };
+  const ask1 = () => {
+    if (i >= qs.length) { pick = null; done(results, start); return; }
+    const q = qs[i];
+    const v = show(q);
+    const right = results.filter((r) => r.ok).length;
+    $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
+      <div class="prompt">${v.prompt}</div>
+      <div class="opts${v.one ? ' one' : ''}">${v.opts.map((o, k) => `<button type="button" class="opt" data-k="${k}"><kbd>${k + 1}</kbd><span>${o}</span></button>`).join('')}</div>
+      <div id="fb"></div></div>`;
+    v.bind?.();
+    pick = (k) => {
+      if (k >= v.opts.length) return;
+      pick = null;
+      const ok = k === v.a;
+      $$('#stage .opt').forEach((b) => { b.disabled = true; const n = Number(b.dataset.k); if (n === v.a) b.classList.add('right'); else if (n === k) b.classList.add('wrong'); });
+      results.push({ q, w: q.w, ok, note: ok ? '' : v.note?.(k) });
+      studied(ok ? 1 : 0, 1);
+      v.after?.(ok);
+      save();
+      $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? 'Benar!' : 'Belum tepat.'}
+        <span class="ans"><span class="hz" style="font-size:22px">${esc(q.w.h)}</span> ${py(q.w.p)}: ${esc(q.w.m)}</span>${v.why ? `<span class="why">${esc(v.why)}</span>` : ''}</div>
+        <div class="row" style="margin-top:10px"><button type="button" class="btn" id="again1">${icon('sound')} Dengar lagi</button><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>`;
+      say(q.w.h, q.w.p);
+      $('#again1').addEventListener('click', () => say(q.w.h, q.w.p));
+      $('#cont').addEventListener('click', () => { i++; ask1(); });
+      $('#cont').focus();
+    };
+    $$('#stage .opt').forEach((b) => b.addEventListener('click', () => pick?.(Number(b.dataset.k))));
+  };
+  start();
+}
+
+function pasnadaView(_, raw) {
+  const lv = practLv(raw);
+  const back = `#latihan/${lv}`;
+  app.innerHTML = `${top('Pasangan nada', { kicker: upTo(lv), back })}<div class="page study"><div id="stage"><p class="muted">Memuat kamus…</p></div></div>`;
+  withWords('pasnada', raw, () => {
+    const items = pairItems(wordsUpTo(lv));
+    if (items.length < 4) { $('#stage').innerHTML = '<p class="muted">Kamus belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'; return; }
+    const stats = (S.tonePairs ||= {});
+    // Pairs often missed before come up more often: up to half the round is drawn from them.
+    const round = () => {
+      const weak = new Set(Object.entries(stats).filter(([, [ok, n]]) => n >= 2 && ok / n < 0.8).map(([p]) => p));
+      const fromWeak = shuffle(items.filter((x) => weak.has(x.pair))).slice(0, NADA_ROUND / 2);
+      const used = new Set(fromWeak.map((x) => x.w.h));
+      return shuffle([...fromWeak, ...shuffle(items.filter((x) => !used.has(x.w.h))).slice(0, NADA_ROUND - fromWeak.length)]);
+    };
+    choiceRound(round, (q) => {
+      const { opts, a } = pairChoices(q.pair);
+      return {
+        prompt: `<span class="label">Dengarkan kata ini, lalu pilih pasangan nadanya</span>${playBtns(q.w)}`,
+        opts: opts.map(pairHtml),
+        a,
+        bind: () => { bindPlay(q.w); say(q.w.h, q.w.p); },
+        why: q.pair === '33' ? 'Ditulis 3 + 3, tetapi diucapkan seperti 2 + 3.' : '',
+        note: (k) => `pilihan Anda ${pairLabel(opts[k])}`,
+        after: (ok) => { const s = stats[q.pair] || [0, 0]; stats[q.pair] = [s[0] + (ok ? 1 : 0), s[1] + 1]; },
+      };
+    }, (results, again) => {
+      const weak = Object.entries(stats).filter(([, [ok, n]]) => n >= 3 && ok < n).sort((x, y) => x[1][0] / x[1][1] - y[1][0] / y[1][1]).slice(0, 4);
+      const extra = weak.length ? `<div class="sec"><h2>Pasangan yang paling sering salah</h2><ul class="slist">${weak.map(([p, [ok, n]]) => `<li class="pairstat">${pairHtml(p)}<span class="muted">${Math.round((ok / n) * 100)}% benar dari ${n}</span></li>`).join('')}</ul><p class="muted" style="font-size:13px">Pasangan ini muncul lebih sering di ronde berikutnya.</p></div>` : '';
+      wordDone(results, again, back, extra);
+    });
+  });
+}
+
+const SANDHI_ASK = {
+  t3: (q) => `Ditulis <b>${esc(q.written)}</b>. Bagaimana diucapkan?`,
+  bu: () => 'Bagaimana <span class="hz">不</span> diucapkan di kata ini?',
+  yi: () => 'Bagaimana <span class="hz">一</span> diucapkan di kata ini?',
+};
+function sandhiView(_, raw) {
+  const lv = practLv(raw);
+  const back = `#latihan/${lv}`;
+  app.innerHTML = `${top('Perubahan nada', { kicker: upTo(lv), back })}<div class="page study"><div id="stage"><p class="muted">Memuat kamus…</p></div></div>`;
+  withWords('sandhi', raw, () => {
+    const items = sandhiItems(wordsUpTo(lv));
+    if (items.length < 3) { $('#stage').innerHTML = '<p class="muted">Kamus belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'; return; }
+    choiceRound(() => sandhiRound(items, NADA_ROUND), (q) => {
+      const { opts, a } = shuffled(q);
+      return {
+        prompt: `<span class="label">${SANDHI_ASK[q.kind](q)}</span><div class="hz" style="font-size:44px">${esc(q.w.h)}</div><div class="muted" style="font-weight:600">${esc(q.w.m)}</div>`,
+        opts: opts.map((o) => `<span class="pyopt">${py(o)}</span>`),
+        a,
+        one: true,
+        why: q.why,
+        note: (k) => `pilihan Anda ${opts[k]}`,
+      };
+    }, (results, again) => wordDone(results, again, back, '<p class="muted intro">Aturan singkat: dua nada 3 berurutan, nada 3 pertama dibaca nada 2. <span class="hz">不</span> dibaca bú sebelum nada 4. <span class="hz">一</span> dibaca yí sebelum nada 4, yì sebelum nada 1, 2, dan 3.</p>'));
   });
 }
 

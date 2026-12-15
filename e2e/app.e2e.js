@@ -1040,3 +1040,36 @@ test('kata sering salah: a wrong answer is counted, two put the word on the list
   await page.waitForSelector('.prompt');
   assert.deepEqual(errors, []);
 });
+
+test('nada: tone pairs are heard and picked, missed pairs are counted; sandhi asks how 不, 一 and 3 + 3 are said', async () => {
+  const { page, errors } = await open();
+  await stubSpeech(page);
+  await page.locator('a[href="#latihan"]').click();
+  await page.locator('a[href="#pasnada/1"]').click();
+  await page.waitForSelector('.opt');
+  assert.equal(await page.locator('.opt').count(), 4);
+  assert.equal(await page.locator('.prompt .hz').count(), 0, 'the word is hidden until answered');
+  await page.waitForFunction(() => window.__said.length > 0);
+  // Ten answers, right or wrong: each is counted under its tone pair.
+  for (let k = 0; k < 10; k++) {
+    await page.waitForSelector('.opt:not([disabled])');
+    await page.locator('.opt').nth(k % 2 ? 0 : 1).click();
+    await page.waitForSelector('#cont');
+    if (k === 0) { await noOverflow(page); await shot(page, '60-pasangan-nada'); }
+    await page.locator('#cont').click();
+  }
+  await page.waitForSelector('.score');
+  const pairs = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).tonePairs);
+  assert.equal(Object.values(pairs).reduce((n, [, t]) => n + t, 0), 10);
+  await page.goto(`${URL}#sandhi/1`);
+  await page.waitForSelector('.pyopt');
+  const label = await page.locator('.prompt .label').innerText();
+  assert.match(label, /不|一|Ditulis/);
+  await page.locator('.opt').first().click();
+  await page.waitForSelector('.feedback .why');
+  assert.match(await page.locator('.feedback .why').innerText(), /nada|ringan|akhir/);
+  await noOverflow(page);
+  await shot(page, '61-perubahan-nada');
+  assert.deepEqual(errors, []);
+  await page.close();
+});

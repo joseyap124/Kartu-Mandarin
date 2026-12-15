@@ -786,3 +786,10 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) { --on-tone: #15110f; } }
 :root[data-theme=dark] { --on-tone: #15110f; }
 .tone-btn:is(.t1, .t2, .t3, .t4, .t5)[aria-pressed=true] { color: var(--on-tone); }
+
+/* Tone pairs and tone sandhi */
+.feedback .why { display: block; margin-top: 6px; font-size: 14px; font-weight: 500; color: var(--ink); }
+.opt > span > small { display: block; font-size: 12px; font-weight: 500; color: var(--mute); }
+.pyopt { font-size: 20px; font-weight: 600; letter-spacing: .01em; }
+.slist .pairstat { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.pairstat small { display: block; font-size: 12px; color: var(--mute); font-weight: 500; }

@@ -96,6 +96,12 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   Nada, Tulis, "Lagi"/"Baik"/"Mudah" di Ulasan) lewat `noteAnswer()` mengisi `miss` dan `okrun` kartu (ikut `PROGRESS`, jadi
   ikut sinkron dan bertahan saat set diperbarui). Mode Kartu tidak dihitung. Set maya `#deck/sulit` (`hardDeck()`) memakai
   objek kartu yang sama, jadi semua mode bisa dipakai di sana.
+- Pasangan nada (`#pasnada/lv`) dan Perubahan nada (`#sandhi/lv`): `web/lib/nada.js` (murni, dites di
+  `test/nada.test.js`), kata HSK 1 sampai tingkat itu dari `dict.json`. Set HSK sudah menulis 不/一 dengan nada yang
+  diucapkan (bú kèqi, yíyàng), jadi pinyin kartu adalah jawabannya; kata yang tidak mengikuti aturan (一流 yīliú, 一一)
+  dilewati. 3 + 3 hanya untuk dua nada 3 (deret tiga bergantung pengelompokan). 2 + 3 tidak pernah ditawarkan bersama
+  3 + 3 karena bunyinya sama. Statistik per pasangan di `S.tonePairs` (tidak ikut sinkron). Nama rute baru yang
+  memakai `/lv` harus masuk daftar pengecualian `deckById` di `route()`, kalau tidak dialihkan ke Beranda.
 - Susun kalimat dan Dikte memakai kalimat `readings.json` lewat `web/lib/sentence.js`; Ujian HSK memakai
   `dict.json` lewat `web/lib/exam.js`. Keduanya murni dan dites di `test/`.
 - Simulasi HSK 3.0: `web/lib/mock.js` (`FORMAT` berisi jumlah soal per bagian dan waktu; ubah di sana bila format
