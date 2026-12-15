@@ -744,3 +744,16 @@ body.study .sort, body.study .rate { position: sticky; bottom: calc(10px + var(-
 .score h2 { font-size: 20px; }
 @media (prefers-reduced-motion: reduce) { body.study #fb:not(:empty) { animation: none; } }
 body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
+
+/* First run */
+.welcome { max-width: 520px; margin: 0 auto; min-height: 100dvh; padding: calc(28px + var(--top)) 20px calc(24px + var(--bottom)); display: flex; flex-direction: column; gap: 14px; }
+.welcome h1 { font-size: clamp(26px, 7vw, 32px); line-height: 1.15; font-weight: 800; }
+.welcome .wmark { width: 84px; } .welcome .wmark span { font-size: 58px; }
+.welcome #ob-back { margin-left: -10px; }
+.wopts { display: grid; gap: 10px; margin: 6px 0; }
+.wopt { display: grid; grid-template-columns: 40px minmax(0, 1fr) 20px; gap: 12px; align-items: center; text-align: left; padding: 12px 14px; border-radius: 16px; border: 1px solid var(--line); background: var(--bg); box-shadow: var(--shadow); cursor: pointer; }
+.wopt:hover { border-color: var(--red); }
+.wopt b { display: block; font-size: 16px; }
+.wopt small { display: block; font-size: 13px; color: var(--mute); }
+.wopt > svg { width: 20px; height: 20px; color: var(--mute); }
+.empty.card { background: var(--bg); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); }

@@ -26,8 +26,14 @@ async function open(width = 400) {
   // Sets normally come from GitHub; tests use the copies inside the app.
   await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
   await page.goto(URL);
-  await page.waitForSelector('.tile');
+  await skipWelcome(page);
   return { page, errors };
+}
+/** A first run opens on the welcome screen; most tests start from the example sets instead. */
+async function skipWelcome(page) {
+  await page.waitForSelector('.tile, #ob-skip');
+  if (await page.locator('#ob-skip').count()) await page.locator('#ob-skip').click();
+  await page.waitForSelector('.tile');
 }
 /** Records each word said (recording or device voice) in window.__said, without real sound. */
 const stubSpeech = (page) => page.evaluate(() => {
@@ -535,7 +541,7 @@ test('sync: two devices merge through Google Drive (Google and Drive are simulat
   // Device A: stars a card and makes its own set.
   const A = await browser.newPage(); await fake(A);
   await A.route('https://raw.githubusercontent.com/**', (r) => r.abort());
-  await A.goto(URL); await A.waitForSelector('.tile');
+  await A.goto(URL); await skipWelcome(A);
   await A.evaluate(() => { const S = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); S.decks[0].cards[0].star = true; S.decks[0].cards[0].reps = 3; localStorage.setItem('kartu-mandarin.v1', JSON.stringify(S)); });
   await A.goto(`${URL}#new`); await A.reload();
   await A.fill('#title', 'Set dari HP');
@@ -554,7 +560,7 @@ test('sync: two devices merge through Google Drive (Google and Drive are simulat
   // Device B: fresh, answers one card, then signs in: it gets A's set and star, and keeps its own log.
   const B = await browser.newPage(); await fake(B);
   await B.route('https://raw.githubusercontent.com/**', (r) => r.abort());
-  await B.goto(URL); await B.waitForSelector('.tile');
+  await B.goto(URL); await skipWelcome(B);
   await signIn(B);
   await B.goto(URL); await B.waitForSelector('.tile');
   const titles = await B.locator('.tile h3').allInnerTexts();
@@ -980,6 +986,30 @@ test('tata bahasa: list per level, a point with examples, a fill-the-gap quiz th
   const q = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).grams.q1);
   assert.equal(q.n, 10);
   assert.ok(q.best >= 0 && q.best <= 10);
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('first run: pick a level and a daily goal, the level is added and the examples go', async () => {
+  const page = await browser.newPage({ viewport: { width: 400, height: 860 } });
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.goto(URL);
+  await page.waitForSelector('#ob-skip');
+  assert.equal(await page.locator('#tabbar a').count(), 0, 'no tab bar on the welcome screen');
+  await noOverflow(page);
+  await shot(page, '00-welcome');
+  await page.locator('[data-lv="2"]').click();
+  await page.locator('[data-goal="2"]').click();
+  await page.waitForSelector('.folder[href="#mine/HSK%202"]', { timeout: 20000 });
+  const st = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')));
+  assert.equal(st.welcome, false);
+  assert.deepEqual([st.set.goal, st.set.newLimit], [40, 25]);
+  assert.ok(st.decks.length > 5 && st.decks.every((d) => d.src?.startsWith('hsk2-')), 'only HSK 2 chapters, no example sets');
+  await page.reload();
+  await page.waitForSelector('.tile');
+  assert.equal(await page.locator('#ob-skip').count(), 0, 'the welcome screen shows once');
   assert.deepEqual(errors, []);
   await page.close();
 });

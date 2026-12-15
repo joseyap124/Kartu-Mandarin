@@ -127,6 +127,10 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 
 ## Navigasi dan gerak
 
+- Pembukaan pertama (`S.welcome`, hanya untuk data baru) menampilkan `welcomeView()`: pilih tingkat HSK lalu target harian;
+  semua bab tingkat itu ditambahkan dan set contoh yang belum disentuh dihapus. Tes e2e melewatinya lewat `skipWelcome()`.
+- Mode belajar (`STUDY` di `app.js`) memakai tombol ✕ Tutup, dan `#fb` tampil sebagai panel bawah (`body.study`).
+
 - Tata letak mengikuti Quizlet/Knowt: header terang sewarna halaman, kartu putih berbayang (`--shadow`), dan bilah tab bawah
   (`#tabbar` di `index.html`, diisi `drawTabs()`). Bilah tab hanya tampil di halaman yang ada di `TAB_OF`, tidak di dalam
   mode belajar. Halaman akar tab (Set saya, Bacaan, Latihan) tidak punya tombol kembali. Tombol + di tengah memakai kelas

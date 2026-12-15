@@ -45,7 +45,7 @@ function load() {
     const raw = JSON.parse(localStorage.getItem(KEY) || 'null');
     if (raw && Array.isArray(raw.decks)) return { removed: [], library: [], tomb: {}, sync: { on: false }, ...raw, set: { ...DEFAULT_SET, ...raw.set }, streak: raw.streak || { last: '', n: 0, best: 0 } };
   } catch (e) { /* fall through to a first run */ }
-  return { decks: starterDecks(), set: { ...DEFAULT_SET }, streak: { last: '', n: 0, best: 0 }, removed: [], library: [], tomb: {}, sync: { on: false } };
+  return { decks: starterDecks(), set: { ...DEFAULT_SET }, streak: { last: '', n: 0, best: 0 }, removed: [], library: [], tomb: {}, sync: { on: false }, welcome: true };
 }
 if (!S.dev) S.dev = Math.random().toString(36).slice(2, 10); // this device, for the per-device answer log
 // Built-in sets made before sync existed get their `seed`, so two devices see them as one set.
@@ -316,6 +316,7 @@ function route() {
   const views = { mine: mineView, library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView };
   studyNow = STUDY.includes(name);
   document.body.classList.toggle('study', studyNow);
+  if (S.welcome && !name) { welcomeView(); drawTabs('welcome'); return; }
   (views[name] || homeView)(deck, id);
   drawTabs(name || '');
   const y = known && KEEP_SCROLL.includes(name || '') ? scrollAt.get(entry) : 0;
@@ -349,6 +350,62 @@ app.addEventListener('click', (e) => {
     if (s.dataset.sw) { let w = null; try { w = JSON.parse(s.dataset.sw); } catch (x) { /* plain text */ } saySentence(s.dataset.say, w); } else if (s.dataset.py) say(s.dataset.say, s.dataset.py); else speak(s.dataset.say);
   }
 });
+
+/* ---------- first run: pick a level and a daily goal ---------- */
+
+const LEVEL_WORDS = [300, 200, 500, 1000, 1600, 1800];
+const LEVEL_HINT = ['Baru mulai belajar', 'Sudah kenal kata-kata dasar', 'Bisa bercakap sederhana', 'Bisa membaca teks pendek', 'Bisa membaca artikel umum', 'Hampir lancar'];
+const ob = { step: 1, lv: 0, busy: false };
+function welcomeView() {
+  if (ob.busy) return;
+  const page = (body) => { app.innerHTML = `<div class="welcome">${body}</div>`; };
+  if (ob.step === 1) {
+    page(`<div class="tzg wmark"><span>学</span></div>
+      <h1>Selamat datang di Kartu Mandarin</h1>
+      <p class="muted">Mulai dari tingkat berapa? Semua kata tingkat itu ditambahkan sebagai set per bab.</p>
+      <div class="wopts">${LEVEL_WORDS.map((n, k) => `<button type="button" class="wopt" data-lv="${k + 1}"><span class="fmark">${LEVEL_MARK[k]}</span><span><b>HSK ${k + 1}</b><small>${LEVEL_HINT[k]} · ${n} kata baru</small></span>${icon('right')}</button>`).join('')}</div>
+      <button type="button" class="btn ghost wide" id="ob-skip">Lewati, coba set contoh dulu</button>`);
+    $$('[data-lv]').forEach((b) => b.addEventListener('click', () => { ob.lv = Number(b.dataset.lv); ob.step = 2; welcomeView(); }));
+    $('#ob-skip').addEventListener('click', () => { S.welcome = false; save(); route(); });
+    return;
+  }
+  const goals = [[10, 8, 'Santai', 'sekitar 5 menit sehari'], [20, 15, 'Normal', 'sekitar 10 menit sehari'], [40, 25, 'Serius', 'sekitar 20 menit sehari']];
+  page(`<button type="button" class="icon" id="ob-back" aria-label="Kembali">${icon('back')}</button>
+    <h1>Target harian</h1>
+    <p class="muted">Berapa jawaban per hari? Target ini bisa diubah kapan saja di Pengaturan.</p>
+    <div class="wopts">${goals.map(([g, n, t, sub], k) => `<button type="button" class="wopt" data-goal="${k}"><span class="fmark">${g}</span><span><b>${t}</b><small>${g} jawaban, ${n} kata baru · ${sub}</small></span>${icon('right')}</button>`).join('')}</div>`);
+  $('#ob-back').addEventListener('click', () => { ob.step = 1; welcomeView(); });
+  $$('[data-goal]').forEach((b) => b.addEventListener('click', async () => {
+    const [goal, newLimit] = goals[Number(b.dataset.goal)];
+    Object.assign(S.set, { goal, newLimit });
+    ob.busy = true;
+    app.innerHTML = `<div class="welcome"><div class="tzg wmark"><span>学</span></div><h1>Menyiapkan HSK ${ob.lv}…</h1><p class="muted" id="ob-n">Mengunduh daftar bab.</p></div>`;
+    await syncDecks();
+    const todo = S.library.filter((e) => e.group === `HSK ${ob.lv}` && !S.decks.some((d) => d.src === e.id));
+    let done = 0;
+    const queue = [...todo];
+    const worker = async () => {
+      for (let e = queue.shift(); e; e = queue.shift()) {
+        try { const deck = deckFromFile(await fetchSet(e)); if (!S.decks.some((d) => d.src === e.id)) S.decks.push(deck); } catch (err) { /* added later from Pustaka */ }
+        done++;
+        const n = $('#ob-n'); if (n) n.textContent = `Bab ${done} dari ${todo.length}.`;
+      }
+    };
+    await Promise.all(Array.from({ length: 4 }, worker));
+    // The example sets repeat HSK 1 words; drop them if nothing was studied in them.
+    if (S.decks.some((d) => d.src)) {
+      S.decks = S.decks.filter((d) => {
+        const drop = d.starter && !d.cards.some((c) => c.reps || c.lv);
+        if (drop) S.tomb[deckKey(d)] = Date.now();
+        return !drop;
+      });
+    }
+    S.welcome = false; ob.busy = false;
+    save();
+    toast(`HSK ${ob.lv} siap: ${S.decks.filter((d) => d.src?.startsWith(`hsk${ob.lv}-`)).length} bab.`);
+    route();
+  }));
+}
 
 /* ---------- home ---------- */
 
@@ -2813,11 +2870,12 @@ function statsView() {
       <div><b>${total}</b><span>jawaban, 30 hari</span></div>
       <div><b>${total ? `${Math.round((right / total) * 100)}%` : '–'}</b><span>jawaban benar</span></div></div>
     ${S.streak.best ? `<p class="help" style="margin:-6px 0 0">Rekor beruntun terpanjang Anda: ${S.streak.best} hari.</p>` : ''}
+    ${!total && !seen.length ? `<div class="empty card"><div class="tzg"><span>始</span></div><p><b>Belum ada catatan belajar.</b><br>Jawab beberapa kartu, lalu grafik aktivitas dan jadwal ulasan Anda akan muncul di sini.</p><a class="btn primary" href="#review/all">Mulai belajar</a></div>` : `
     <div class="q"><h2 class="sub" style="margin:0">Aktivitas 30 hari terakhir</h2>
       ${total ? bars : '<p class="muted">Belum ada catatan. Statistik mulai tercatat setelah Anda menjawab kartu di mode mana pun.</p>'}
       ${total ? `<p class="help">Anda belajar pada ${active} dari 30 hari terakhir. Arahkan kursor atau sentuh lama sebuah batang untuk melihat rinciannya.</p>` : ''}</div>
     <div class="q"><h2 class="sub" style="margin:0">Jadwal ulasan 7 hari ke depan</h2>
-      <div class="fc">${fc.map((n, k) => `<div><span class="muted">${wd(k)}</span><div class="bar-p" aria-hidden="true"><i style="width:${(n / fmax) * 100}%"></i></div><b>${n}</b></div>`).join('')}</div></div>
+      <div class="fc">${fc.map((n, k) => `<div><span class="muted">${wd(k)}</span><div class="bar-p" aria-hidden="true"><i style="width:${(n / fmax) * 100}%"></i></div><b>${n}</b></div>`).join('')}</div></div>`}
     <div class="q"><h2 class="sub" style="margin:0">Penguasaan per tingkat HSK</h2>
       <div class="legend2"><span><i></i>Dikuasai</span><span><i class="add"></i>Sudah ditambahkan, belum dikuasai</span></div>
       ${levels.map((l) => meter(`HSK ${l.lv}`, l.m, l.all || l.added, l.added)).join('')}
