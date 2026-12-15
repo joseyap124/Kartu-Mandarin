@@ -52,7 +52,13 @@ for (const e of ced) {
 const bare = (keys) => keys.map((k) => k.replace(/\d$/, '')).join('').replace(/r/g, '');
 function formsFor(list, p) {
   for (const alt of p.split('/')) {
-    const keys = sylKeys(alt);
+    const found = formsByKeys(list, sylKeys(alt));
+    if (found.length) return found;
+  }
+  return [];
+}
+function formsByKeys(list, keys) {
+  {
     let hits = list.filter((x) => sameReading(x.keys, keys));
     if (!hits.length) hits = list.filter((x) => bare(x.keys) === bare(keys));
     if (hits.some((x) => !x.minor)) hits = hits.filter((x) => !x.minor);
@@ -60,11 +66,34 @@ function formsFor(list, p) {
   }
   return [];
 }
+// A word CC-CEDICT lacks (蒸发皿) is put together from words it has (蒸发 + 皿), longest first,
+// when every part has exactly one traditional form for its reading; otherwise it gets no entry.
+function composed(h, p) {
+  const chars = [...h]; const keys = sylKeys(p.split('/')[0]);
+  if (keys.length !== chars.length) return null;
+  let out = '';
+  for (let i = 0; i < chars.length;) {
+    let n = chars.length - i;
+    for (; n >= 1; n--) {
+      const list = entries.get(chars.slice(i, i + n).join(''));
+      const forms = list ? formsByKeys(list, keys.slice(i, i + n)) : [];
+      if (forms.length > 1) return null;
+      if (forms.length === 1) { out += forms[0]; break; }
+    }
+    if (!n) return null;
+    i += n;
+  }
+  return out;
+}
 
 const w = {};
 for (const [h, readings] of Object.entries(dict)) {
   const list = entries.get(h) || names.get(h);
-  if (!list) continue;
+  if (!list) {
+    const t = readings.length === 1 ? composed(h, readings[0][0]) : null;
+    if (t && t !== h) w[h] = t;
+    continue;
+  }
   // A reading with two traditional forms (干 gān: 乾 "dry" or 干 "concern") depends on the
   // meaning: it gets no entry, and the app shows nothing for it.
   const byReading = {};

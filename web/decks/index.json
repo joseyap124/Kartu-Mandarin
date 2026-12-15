@@ -2013,6 +2013,72 @@
    "auto": false,
    "group": "Permesinan",
    "mark": "修"
+  },
+  {
+   "id": "lab-01",
+   "file": "lab/lab-01.json",
+   "title": "Laboratorium · Alat gelas & dasar",
+   "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+   "count": 21,
+   "rev": 1,
+   "auto": false,
+   "group": "Laboratorium",
+   "mark": "杯"
+  },
+  {
+   "id": "lab-02",
+   "file": "lab/lab-02.json",
+   "title": "Laboratorium · Alat ukur & instrumen",
+   "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Laboratorium",
+   "mark": "仪"
+  },
+  {
+   "id": "lab-03",
+   "file": "lab/lab-03.json",
+   "title": "Laboratorium · Keselamatan",
+   "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+   "count": 18,
+   "rev": 1,
+   "auto": false,
+   "group": "Laboratorium",
+   "mark": "安"
+  },
+  {
+   "id": "lab-04",
+   "file": "lab/lab-04.json",
+   "title": "Laboratorium · Kimia: zat & larutan",
+   "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+   "count": 21,
+   "rev": 1,
+   "auto": false,
+   "group": "Laboratorium",
+   "mark": "液"
+  },
+  {
+   "id": "lab-05",
+   "file": "lab/lab-05.json",
+   "title": "Laboratorium · Kimia: reaksi & proses",
+   "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+   "count": 21,
+   "rev": 1,
+   "auto": false,
+   "group": "Laboratorium",
+   "mark": "反"
+  },
+  {
+   "id": "lab-06",
+   "file": "lab/lab-06.json",
+   "title": "Laboratorium · Kimia: unsur & senyawa umum",
+   "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Laboratorium",
+   "mark": "氧"
   }
  ]
 }

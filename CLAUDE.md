@@ -178,6 +178,7 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 - Kartu boleh punya `img`: path SVG di bawah `web/img/` (mis. `img/mesin/齿轮.svg`). Gambar tampil di sisi arti
   dan di daftar kata sebagai mask berwarna `--ink`, jadi ikut tema terang/gelap. Jangan tampilkan di sisi hanzi.
 - Gambar Permesinan dibuat oleh `scripts/mesin-img.mjs` (lihat komentarnya). Setelah menambah `img`, naikkan `rev`.
+- Set Laboratorium dibuat oleh `scripts/lab-sets.mjs` (kata, arti, dan kalimat ada di file itu; jalankan ulang setelah mengubahnya, dan naikkan `REV`). Gambarnya dibuat oleh `scripts/lab-img.mjs`, dan `lab-sets.mjs` memberi `img` pada kata yang punya gambar. Setelah menambah kata dengan hanzi baru, jalankan `node scripts/hanzi-data.js`, `npm run dict`, dan `node scripts/trad.js <cedict.json>`. `trad.js` menyusun bentuk tradisional kata yang tidak ada di CC-CEDICT dari bagian-bagiannya (蒸发 + 皿), asalkan setiap bagian hanya punya satu bentuk.
 
 ## Sinkronisasi Google
 

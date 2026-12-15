@@ -1,0 +1,145 @@
+{
+ "id": "lab-03",
+ "title": "Laboratorium · Keselamatan",
+ "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "实验服",
+   "p": "shíyànfú",
+   "m": "jas laboratorium",
+   "ex": "进实验室以前要穿好实验服。 Jìn shíyànshì yǐqián yào chuān hǎo shíyànfú. — Sebelum masuk laboratorium, kenakan jas lab.",
+   "img": "img/lab/实验服.svg"
+  },
+  {
+   "id": "2",
+   "h": "护目镜",
+   "p": "hùmùjìng",
+   "m": "kacamata pelindung",
+   "ex": "做实验的时候一定要戴护目镜。 Zuò shíyàn de shíhou yídìng yào dài hùmùjìng. — Saat melakukan percobaan wajib memakai kacamata pelindung.",
+   "img": "img/lab/护目镜.svg"
+  },
+  {
+   "id": "3",
+   "h": "手套",
+   "p": "shǒutào",
+   "m": "sarung tangan",
+   "ex": "拿酸的时候要戴手套。 Ná suān de shíhou yào dài shǒutào. — Pakai sarung tangan saat memegang asam.",
+   "img": "img/lab/手套.svg"
+  },
+  {
+   "id": "4",
+   "h": "口罩",
+   "p": "kǒuzhào",
+   "m": "masker",
+   "ex": "这种粉末很细，请戴口罩。 Zhè zhǒng fěnmò hěn xì, qǐng dài kǒuzhào. — Bubuk ini sangat halus, tolong pakai masker.",
+   "img": "img/lab/口罩.svg"
+  },
+  {
+   "id": "5",
+   "h": "灭火器",
+   "p": "mièhuǒqì",
+   "m": "alat pemadam api",
+   "ex": "灭火器就在门旁边。 Mièhuǒqì jiù zài mén pángbiān. — Alat pemadam api ada di samping pintu.",
+   "img": "img/lab/灭火器.svg"
+  },
+  {
+   "id": "6",
+   "h": "洗眼器",
+   "p": "xǐyǎnqì",
+   "m": "pencuci mata darurat",
+   "ex": "试剂进了眼睛，马上用洗眼器冲洗。 Shìjì jìn le yǎnjing, mǎshàng yòng xǐyǎnqì chōngxǐ. — Jika pereaksi masuk ke mata, segera bilas dengan pencuci mata.",
+   "img": "img/lab/洗眼器.svg"
+  },
+  {
+   "id": "7",
+   "h": "急救箱",
+   "p": "jíjiùxiāng",
+   "m": "kotak P3K",
+   "ex": "急救箱里有纱布和药。 Jíjiùxiāng li yǒu shābù hé yào. — Di kotak P3K ada kain kasa dan obat.",
+   "img": "img/lab/急救箱.svg"
+  },
+  {
+   "id": "8",
+   "h": "安全",
+   "p": "ānquán",
+   "m": "aman; keselamatan",
+   "ex": "安全第一，不要在实验室里跑。 Ānquán dì-yī, bú yào zài shíyànshì li pǎo. — Keselamatan nomor satu, jangan berlari di laboratorium."
+  },
+  {
+   "id": "9",
+   "h": "危险",
+   "p": "wēixiǎn",
+   "m": "berbahaya",
+   "ex": "这种试剂很危险，不能用手碰。 Zhè zhǒng shìjì hěn wēixiǎn, bù néng yòng shǒu pèng. — Pereaksi ini sangat berbahaya, jangan disentuh dengan tangan.",
+   "img": "img/lab/危险.svg"
+  },
+  {
+   "id": "10",
+   "h": "有毒",
+   "p": "yǒudú",
+   "m": "beracun",
+   "ex": "瓶子上写着“有毒”。 Píngzi shang xiě zhe “yǒudú”. — Di botol itu tertulis \"beracun\".",
+   "img": "img/lab/有毒.svg"
+  },
+  {
+   "id": "11",
+   "h": "易燃",
+   "p": "yìrán",
+   "m": "mudah terbakar",
+   "ex": "酒精是易燃的，要远离火。 Jiǔjīng shì yìrán de, yào yuǎnlí huǒ. — Alkohol mudah terbakar, jauhkan dari api.",
+   "img": "img/lab/易燃.svg"
+  },
+  {
+   "id": "12",
+   "h": "腐蚀性",
+   "p": "fǔshíxìng",
+   "m": "korosif",
+   "ex": "浓硫酸有很强的腐蚀性。 Nóng liúsuān yǒu hěn qiáng de fǔshíxìng. — Asam sulfat pekat sangat korosif."
+  },
+  {
+   "id": "13",
+   "h": "废液",
+   "p": "fèiyè",
+   "m": "limbah cair",
+   "ex": "废液不能倒进水池里。 Fèiyè bù néng dào jìn shuǐchí li. — Limbah cair tidak boleh dibuang ke bak cuci."
+  },
+  {
+   "id": "14",
+   "h": "通风",
+   "p": "tōngfēng",
+   "m": "ventilasi; berventilasi",
+   "ex": "实验室要保持通风。 Shíyànshì yào bǎochí tōngfēng. — Laboratorium harus selalu berventilasi."
+  },
+  {
+   "id": "15",
+   "h": "泄漏",
+   "p": "xièlòu",
+   "m": "bocor, kebocoran",
+   "ex": "发现气体泄漏，马上关上阀门。 Fāxiàn qìtǐ xièlòu, mǎshàng guān shang fámén. — Jika ada kebocoran gas, segera tutup katupnya."
+  },
+  {
+   "id": "16",
+   "h": "标签",
+   "p": "biāoqiān",
+   "m": "label",
+   "ex": "每个瓶子都要贴上标签。 Měi ge píngzi dōu yào tiē shang biāoqiān. — Setiap botol harus diberi label.",
+   "img": "img/lab/标签.svg"
+  },
+  {
+   "id": "17",
+   "h": "消毒",
+   "p": "xiāodú",
+   "m": "disinfeksi, mensterilkan",
+   "ex": "用过的工具要先消毒。 Yòng guo de gōngjù yào xiān xiāodú. — Alat yang sudah dipakai harus didisinfeksi dulu."
+  },
+  {
+   "id": "18",
+   "h": "注意",
+   "p": "zhùyì",
+   "m": "memperhatikan, berhati-hati",
+   "ex": "加热的时候要注意安全。 Jiārè de shíhou yào zhùyì ānquán. — Saat memanaskan, perhatikan keselamatan."
+  }
+ ]
+}

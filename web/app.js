@@ -514,7 +514,8 @@ function deckGroups() {
   const rank = (g) => (/^HSK \d$/.test(g) ? Number(g[4]) : g === 'Buatan sendiri' ? 60 : g === 'Contoh' ? 99 : 50);
   return [...map.entries()].sort((a, b) => rank(a[0]) - rank(b[0]) || a[0].localeCompare(b[0]));
 }
-const folderMark = (g) => (/^HSK \d$/.test(g) ? LEVEL_MARK[Number(g[4]) - 1] : g === 'Buatan sendiri' ? '我' : g === 'Contoh' ? '例' : '书');
+const GROUP_MARK = { 'Buatan sendiri': '我', Contoh: '例', Permesinan: '机', Laboratorium: '验' };
+const folderMark = (g) => (/^HSK \d$/.test(g) ? LEVEL_MARK[Number(g[4]) - 1] : GROUP_MARK[g] || '书');
 
 /** One compact row for a deck (title, counts, progress). `strip` drops the "HSK n · " prefix inside a folder. */
 function deckRow(d, strip = false) {

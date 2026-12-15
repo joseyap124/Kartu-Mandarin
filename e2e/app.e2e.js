@@ -316,7 +316,7 @@ test('the library adds one HSK chapter, then a whole level, and keeps them after
   await page.goto(`${URL}#library`);
   await page.waitForSelector('details[data-group]');
   assert.deepEqual(await page.locator('details[data-group]').evaluateAll((els) => els.map((e) => e.dataset.group)),
-    ['HSK 1', 'HSK 2', 'HSK 3', 'HSK 4', 'HSK 5', 'HSK 6', 'Permesinan']);
+    ['HSK 1', 'HSK 2', 'HSK 3', 'HSK 4', 'HSK 5', 'HSK 6', 'Permesinan', 'Laboratorium']);
   const hsk1 = page.locator('details[data-group="HSK 1"]');
   await hsk1.locator('summary').click();
   await shot(page, '9-library');
@@ -753,6 +753,24 @@ test('suara: a word is played from the recording of its own pinyin (只 zhī ≠
   await page.locator('.worddet [data-py]').first().click();
   await page.waitForTimeout(400);
   assert.deepEqual(heard, []);
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('laboratorium: six sets in their own group, glassware with pictures, traditional words composed', async () => {
+  const { page, errors } = await open();
+  await page.goto(`${URL}#library`);
+  const g = page.locator('details[data-group="Laboratorium"]');
+  assert.match(await g.locator('summary').innerText(), /6 set/);
+  assert.equal(await g.locator('.fmark').innerText(), '验');
+  await g.locator('summary').click();
+  await g.locator('[data-add]').first().click();
+  const href = await g.locator('a.btn[href^="#deck/"]').first().getAttribute('href');
+  await page.goto(`${URL}${href}`);
+  await page.waitForSelector('.wrow');
+  assert.ok(await page.locator('.wrow .cimg.sm').count() >= 15, 'thumbnails in the word list');
+  assert.ok(await page.evaluate(async () => (await fetch('img/lab/烧杯.svg')).ok));
+  await shot(page, '36-lab-deck');
   assert.deepEqual(errors, []);
   await page.close();
 });

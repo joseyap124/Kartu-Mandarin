@@ -1,0 +1,160 @@
+{
+ "id": "lab-02",
+ "title": "Laboratorium · Alat ukur & instrumen",
+ "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "仪器",
+   "p": "yíqì",
+   "m": "instrumen, alat",
+   "ex": "这台仪器很贵，要小心使用。 Zhè tái yíqì hěn guì, yào xiǎoxīn shǐyòng. — Instrumen ini mahal, pakailah dengan hati-hati."
+  },
+  {
+   "id": "2",
+   "h": "天平",
+   "p": "tiānpíng",
+   "m": "neraca",
+   "ex": "用天平称一下这个样品。 Yòng tiānpíng chēng yíxià zhège yàngpǐn. — Timbang sampel ini dengan neraca.",
+   "img": "img/lab/天平.svg"
+  },
+  {
+   "id": "3",
+   "h": "电子天平",
+   "p": "diànzǐ tiānpíng",
+   "m": "neraca digital",
+   "ex": "电子天平可以称到零点一毫克。 Diànzǐ tiānpíng kěyǐ chēng dào líng diǎn yī háokè. — Neraca digital bisa menimbang sampai 0,1 miligram.",
+   "img": "img/lab/电子天平.svg"
+  },
+  {
+   "id": "4",
+   "h": "称量",
+   "p": "chēngliáng",
+   "m": "menimbang",
+   "ex": "称量以前，先把天平归零。 Chēngliáng yǐqián, xiān bǎ tiānpíng guī líng. — Sebelum menimbang, nolkan dulu neracanya."
+  },
+  {
+   "id": "5",
+   "h": "温度计",
+   "p": "wēndùjì",
+   "m": "termometer",
+   "ex": "温度计显示八十度。 Wēndùjì xiǎnshì bāshí dù. — Termometer menunjukkan 80 derajat.",
+   "img": "img/lab/温度计.svg"
+  },
+  {
+   "id": "6",
+   "h": "显微镜",
+   "p": "xiǎnwēijìng",
+   "m": "mikroskop",
+   "ex": "在显微镜下可以看到细胞。 Zài xiǎnwēijìng xià kěyǐ kàn dào xìbāo. — Di bawah mikroskop sel-sel bisa terlihat.",
+   "img": "img/lab/显微镜.svg"
+  },
+  {
+   "id": "7",
+   "h": "放大镜",
+   "p": "fàngdàjìng",
+   "m": "kaca pembesar",
+   "ex": "用放大镜看看这些晶体。 Yòng fàngdàjìng kànkan zhèxiē jīngtǐ. — Lihatlah kristal-kristal ini dengan kaca pembesar.",
+   "img": "img/lab/放大镜.svg"
+  },
+  {
+   "id": "8",
+   "h": "离心机",
+   "p": "líxīnjī",
+   "m": "sentrifus",
+   "ex": "离心机转的时候不能打开盖子。 Líxīnjī zhuàn de shíhou bù néng dǎkāi gàizi. — Tutup sentrifus tidak boleh dibuka saat berputar.",
+   "img": "img/lab/离心机.svg"
+  },
+  {
+   "id": "9",
+   "h": "烘箱",
+   "p": "hōngxiāng",
+   "m": "oven pengering",
+   "ex": "把玻璃仪器放进烘箱里烘干。 Bǎ bōli yíqì fàng jìn hōngxiāng li hōnggān. — Masukkan alat-alat kaca ke oven untuk dikeringkan.",
+   "img": "img/lab/烘箱.svg"
+  },
+  {
+   "id": "10",
+   "h": "通风橱",
+   "p": "tōngfēngchú",
+   "m": "lemari asam (fume hood)",
+   "ex": "有气味的实验要在通风橱里做。 Yǒu qìwèi de shíyàn yào zài tōngfēngchú li zuò. — Percobaan yang berbau harus dilakukan di lemari asam.",
+   "img": "img/lab/通风橱.svg"
+  },
+  {
+   "id": "11",
+   "h": "水浴锅",
+   "p": "shuǐyùguō",
+   "m": "penangas air",
+   "ex": "把试管放在水浴锅里加热。 Bǎ shìguǎn fàng zài shuǐyùguō li jiārè. — Panaskan tabung reaksi di penangas air.",
+   "img": "img/lab/水浴锅.svg"
+  },
+  {
+   "id": "12",
+   "h": "搅拌器",
+   "p": "jiǎobànqì",
+   "m": "pengaduk (alat)",
+   "ex": "搅拌器开得太快，溶液溅出来了。 Jiǎobànqì kāi de tài kuài, róngyè jiàn chulai le. — Pengaduknya terlalu cepat, larutannya memercik keluar.",
+   "img": "img/lab/搅拌器.svg"
+  },
+  {
+   "id": "13",
+   "h": "酸度计",
+   "p": "suāndùjì",
+   "m": "pH meter",
+   "ex": "用酸度计测一下溶液的酸碱度。 Yòng suāndùjì cè yíxià róngyè de suānjiǎndù. — Ukur pH larutan dengan pH meter.",
+   "img": "img/lab/酸度计.svg"
+  },
+  {
+   "id": "14",
+   "h": "秒表",
+   "p": "miǎobiǎo",
+   "m": "stopwatch",
+   "ex": "用秒表记反应的时间。 Yòng miǎobiǎo jì fǎnyìng de shíjiān. — Catat waktu reaksinya dengan stopwatch.",
+   "img": "img/lab/秒表.svg"
+  },
+  {
+   "id": "15",
+   "h": "刻度",
+   "p": "kèdù",
+   "m": "skala, garis ukur",
+   "ex": "读刻度的时候，视线要和液面保持水平。 Dú kèdù de shíhou, shìxiàn yào hé yèmiàn bǎochí shuǐpíng. — Saat membaca skala, mata harus sejajar dengan permukaan cairan."
+  },
+  {
+   "id": "16",
+   "h": "读数",
+   "p": "dúshù",
+   "m": "hasil bacaan (alat ukur)",
+   "ex": "请把读数写在记录本上。 Qǐng bǎ dúshù xiě zài jìlùběn shang. — Tolong tulis hasil bacaannya di buku catatan."
+  },
+  {
+   "id": "17",
+   "h": "测量",
+   "p": "cèliáng",
+   "m": "mengukur",
+   "ex": "我们测量了三次，取平均值。 Wǒmen cèliáng le sān cì, qǔ píngjūnzhí. — Kami mengukur tiga kali dan mengambil rata-ratanya."
+  },
+  {
+   "id": "18",
+   "h": "校准",
+   "p": "jiàozhǔn",
+   "m": "kalibrasi",
+   "ex": "这台天平需要重新校准。 Zhè tái tiānpíng xūyào chóngxīn jiàozhǔn. — Neraca ini perlu dikalibrasi ulang."
+  },
+  {
+   "id": "19",
+   "h": "误差",
+   "p": "wùchā",
+   "m": "galat, kesalahan ukur",
+   "ex": "这次实验的误差很小。 Zhè cì shíyàn de wùchā hěn xiǎo. — Galat percobaan kali ini sangat kecil."
+  },
+  {
+   "id": "20",
+   "h": "精确",
+   "p": "jīngquè",
+   "m": "akurat, teliti",
+   "ex": "这个数据不够精确。 Zhège shùjù bú gòu jīngquè. — Data ini kurang akurat."
+  }
+ ]
+}

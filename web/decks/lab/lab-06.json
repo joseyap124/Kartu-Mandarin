@@ -1,0 +1,150 @@
+{
+ "id": "lab-06",
+ "title": "Laboratorium · Kimia: unsur & senyawa umum",
+ "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "氢",
+   "p": "qīng",
+   "m": "hidrogen",
+   "ex": "氢是最轻的元素。 Qīng shì zuì qīng de yuánsù. — Hidrogen adalah unsur paling ringan."
+  },
+  {
+   "id": "2",
+   "h": "氧",
+   "p": "yǎng",
+   "m": "oksigen (unsur)",
+   "ex": "燃烧需要氧。 Ránshāo xūyào yǎng. — Pembakaran memerlukan oksigen."
+  },
+  {
+   "id": "3",
+   "h": "碳",
+   "p": "tàn",
+   "m": "karbon",
+   "ex": "钻石是由碳组成的。 Zuànshí shì yóu tàn zǔchéng de. — Intan tersusun dari karbon."
+  },
+  {
+   "id": "4",
+   "h": "氮",
+   "p": "dàn",
+   "m": "nitrogen",
+   "ex": "空气里大部分是氮。 Kōngqì li dà bùfen shì dàn. — Sebagian besar udara adalah nitrogen."
+  },
+  {
+   "id": "5",
+   "h": "钠",
+   "p": "nà",
+   "m": "natrium",
+   "ex": "钠放进水里会发生剧烈的反应。 Nà fàng jìn shuǐ li huì fāshēng jùliè de fǎnyìng. — Natrium yang dimasukkan ke air bereaksi dengan hebat."
+  },
+  {
+   "id": "6",
+   "h": "氯",
+   "p": "lǜ",
+   "m": "klorin",
+   "ex": "游泳池的水里有氯。 Yóuyǒngchí de shuǐ li yǒu lǜ. — Air kolam renang mengandung klorin."
+  },
+  {
+   "id": "7",
+   "h": "铁",
+   "p": "tiě",
+   "m": "besi",
+   "ex": "铁在潮湿的空气里容易生锈。 Tiě zài cháoshī de kōngqì li róngyì shēng xiù. — Besi mudah berkarat di udara lembap."
+  },
+  {
+   "id": "8",
+   "h": "铜",
+   "p": "tóng",
+   "m": "tembaga",
+   "ex": "铜的导电性很好。 Tóng de dǎodiànxìng hěn hǎo. — Tembaga sangat baik menghantarkan listrik."
+  },
+  {
+   "id": "9",
+   "h": "氧气",
+   "p": "yǎngqì",
+   "m": "gas oksigen",
+   "ex": "这个反应产生了氧气。 Zhège fǎnyìng chǎnshēng le yǎngqì. — Reaksi ini menghasilkan gas oksigen."
+  },
+  {
+   "id": "10",
+   "h": "二氧化碳",
+   "p": "èryǎnghuàtàn",
+   "m": "karbon dioksida",
+   "ex": "我们呼出的气体里有二氧化碳。 Wǒmen hūchū de qìtǐ li yǒu èryǎnghuàtàn. — Udara yang kita embuskan mengandung karbon dioksida."
+  },
+  {
+   "id": "11",
+   "h": "氯化钠",
+   "p": "lǜhuànà",
+   "m": "natrium klorida",
+   "ex": "食盐的主要成分是氯化钠。 Shíyán de zhǔyào chéngfèn shì lǜhuànà. — Komponen utama garam dapur adalah natrium klorida."
+  },
+  {
+   "id": "12",
+   "h": "盐酸",
+   "p": "yánsuān",
+   "m": "asam klorida",
+   "ex": "盐酸和铁反应会放出氢气。 Yánsuān hé tiě fǎnyìng huì fàng chu qīngqì. — Asam klorida bereaksi dengan besi melepaskan gas hidrogen."
+  },
+  {
+   "id": "13",
+   "h": "硫酸",
+   "p": "liúsuān",
+   "m": "asam sulfat",
+   "ex": "稀释硫酸的时候，要把酸慢慢倒进水里。 Xīshì liúsuān de shíhou, yào bǎ suān mànmàn dào jìn shuǐ li. — Saat mengencerkan asam sulfat, tuang asamnya perlahan ke dalam air."
+  },
+  {
+   "id": "14",
+   "h": "氢氧化钠",
+   "p": "qīngyǎnghuànà",
+   "m": "natrium hidroksida",
+   "ex": "氢氧化钠是一种强碱。 Qīngyǎnghuànà shì yì zhǒng qiáng jiǎn. — Natrium hidroksida adalah basa kuat."
+  },
+  {
+   "id": "15",
+   "h": "氨水",
+   "p": "ānshuǐ",
+   "m": "larutan amonia",
+   "ex": "氨水的气味很刺鼻。 Ānshuǐ de qìwèi hěn cìbí. — Bau larutan amonia sangat menyengat."
+  },
+  {
+   "id": "16",
+   "h": "酒精",
+   "p": "jiǔjīng",
+   "m": "alkohol (etanol)",
+   "ex": "用酒精擦一下桌子。 Yòng jiǔjīng cā yíxià zhuōzi. — Lap meja dengan alkohol."
+  },
+  {
+   "id": "17",
+   "h": "蒸馏水",
+   "p": "zhēngliúshuǐ",
+   "m": "air suling",
+   "ex": "配溶液要用蒸馏水。 Pèi róngyè yào yòng zhēngliúshuǐ. — Untuk membuat larutan, pakailah air suling."
+  },
+  {
+   "id": "18",
+   "h": "石蕊",
+   "p": "shíruǐ",
+   "m": "lakmus",
+   "ex": "石蕊遇到酸会变红。 Shíruǐ yù dào suān huì biàn hóng. — Lakmus berubah merah bila terkena asam.",
+   "img": "img/lab/石蕊.svg"
+  },
+  {
+   "id": "19",
+   "h": "酚酞",
+   "p": "fēntài",
+   "m": "fenolftalein",
+   "ex": "酚酞遇到碱会变成红色。 Fēntài yù dào jiǎn huì biàn chéng hóngsè. — Fenolftalein berubah merah bila terkena basa."
+  },
+  {
+   "id": "20",
+   "h": "滤纸",
+   "p": "lǜzhǐ",
+   "m": "kertas saring",
+   "ex": "把滤纸折好，放进漏斗里。 Bǎ lǜzhǐ zhé hǎo, fàng jìn lòudǒu li. — Lipat kertas saring, lalu masukkan ke corong.",
+   "img": "img/lab/滤纸.svg"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "lab-05",
+ "title": "Laboratorium · Kimia: reaksi & proses",
+ "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "化学反应",
+   "p": "huàxué fǎnyìng",
+   "m": "reaksi kimia",
+   "ex": "铁生锈是一种化学反应。 Tiě shēng xiù shì yì zhǒng huàxué fǎnyìng. — Besi berkarat adalah sebuah reaksi kimia."
+  },
+  {
+   "id": "2",
+   "h": "反应",
+   "p": "fǎnyìng",
+   "m": "reaksi; bereaksi",
+   "ex": "这个反应放出很多热。 Zhège fǎnyìng fàng chu hěn duō rè. — Reaksi ini melepaskan banyak panas."
+  },
+  {
+   "id": "3",
+   "h": "试剂",
+   "p": "shìjì",
+   "m": "pereaksi, reagen",
+   "ex": "试剂用完了，要再买一瓶。 Shìjì yòng wán le, yào zài mǎi yì píng. — Pereaksinya habis, perlu beli sebotol lagi."
+  },
+  {
+   "id": "4",
+   "h": "催化剂",
+   "p": "cuīhuàjì",
+   "m": "katalis",
+   "ex": "加了催化剂，反应快多了。 Jiā le cuīhuàjì, fǎnyìng kuài duō le. — Setelah ditambah katalis, reaksinya jauh lebih cepat."
+  },
+  {
+   "id": "5",
+   "h": "氧化",
+   "p": "yǎnghuà",
+   "m": "oksidasi",
+   "ex": "苹果切开以后会慢慢氧化。 Píngguǒ qiē kāi yǐhòu huì mànmàn yǎnghuà. — Apel yang dipotong lama-lama teroksidasi."
+  },
+  {
+   "id": "6",
+   "h": "还原",
+   "p": "huányuán",
+   "m": "reduksi",
+   "ex": "氧化和还原总是同时发生。 Yǎnghuà hé huányuán zǒngshì tóngshí fāshēng. — Oksidasi dan reduksi selalu terjadi bersamaan."
+  },
+  {
+   "id": "7",
+   "h": "中和",
+   "p": "zhōnghé",
+   "m": "menetralkan, netralisasi",
+   "ex": "用碱来中和多余的酸。 Yòng jiǎn lái zhōnghé duōyú de suān. — Gunakan basa untuk menetralkan asam yang berlebih."
+  },
+  {
+   "id": "8",
+   "h": "沉淀",
+   "p": "chéndiàn",
+   "m": "endapan; mengendap",
+   "ex": "试管底部有白色沉淀。 Shìguǎn dǐbù yǒu báisè chéndiàn. — Ada endapan putih di dasar tabung reaksi.",
+   "img": "img/lab/沉淀.svg"
+  },
+  {
+   "id": "9",
+   "h": "加热",
+   "p": "jiārè",
+   "m": "memanaskan",
+   "ex": "用小火慢慢加热。 Yòng xiǎo huǒ mànmàn jiārè. — Panaskan perlahan dengan api kecil."
+  },
+  {
+   "id": "10",
+   "h": "冷却",
+   "p": "lěngquè",
+   "m": "mendinginkan; mendingin",
+   "ex": "等溶液冷却以后再过滤。 Děng róngyè lěngquè yǐhòu zài guòlǜ. — Tunggu larutan dingin, baru disaring."
+  },
+  {
+   "id": "11",
+   "h": "溶解",
+   "p": "róngjiě",
+   "m": "melarutkan; larut",
+   "ex": "糖在热水里溶解得很快。 Táng zài rè shuǐ li róngjiě de hěn kuài. — Gula larut dengan cepat di air panas."
+  },
+  {
+   "id": "12",
+   "h": "稀释",
+   "p": "xīshì",
+   "m": "mengencerkan",
+   "ex": "把浓溶液稀释十倍。 Bǎ nóng róngyè xīshì shí bèi. — Encerkan larutan pekat itu sepuluh kali."
+  },
+  {
+   "id": "13",
+   "h": "过滤",
+   "p": "guòlǜ",
+   "m": "menyaring, filtrasi",
+   "ex": "用滤纸过滤这个混合物。 Yòng lǜzhǐ guòlǜ zhège hùnhéwù. — Saring campuran ini dengan kertas saring.",
+   "img": "img/lab/过滤.svg"
+  },
+  {
+   "id": "14",
+   "h": "蒸发",
+   "p": "zhēngfā",
+   "m": "menguap; menguapkan",
+   "ex": "水蒸发以后，盐留在了蒸发皿里。 Shuǐ zhēngfā yǐhòu, yán liú zài le zhēngfāmǐn li. — Setelah airnya menguap, garamnya tertinggal di cawan."
+  },
+  {
+   "id": "15",
+   "h": "蒸馏",
+   "p": "zhēngliú",
+   "m": "distilasi, penyulingan",
+   "ex": "用蒸馏的方法分离酒精和水。 Yòng zhēngliú de fāngfǎ fēnlí jiǔjīng hé shuǐ. — Pisahkan alkohol dan air dengan cara distilasi."
+  },
+  {
+   "id": "16",
+   "h": "滴定",
+   "p": "dīdìng",
+   "m": "titrasi",
+   "ex": "滴定的时候要慢慢加碱。 Dīdìng de shíhou yào mànmàn jiā jiǎn. — Saat titrasi, tambahkan basa sedikit demi sedikit."
+  },
+  {
+   "id": "17",
+   "h": "指示剂",
+   "p": "zhǐshìjì",
+   "m": "indikator",
+   "ex": "加几滴指示剂，溶液变成了粉红色。 Jiā jǐ dī zhǐshìjì, róngyè biàn chéng le fěnhóngsè. — Setelah ditetesi indikator, larutan menjadi merah muda."
+  },
+  {
+   "id": "18",
+   "h": "燃烧",
+   "p": "ránshāo",
+   "m": "pembakaran; terbakar",
+   "ex": "镁燃烧的时候发出很亮的光。 Měi ránshāo de shíhou fāchū hěn liàng de guāng. — Magnesium yang terbakar memancarkan cahaya sangat terang."
+  },
+  {
+   "id": "19",
+   "h": "结晶",
+   "p": "jiéjīng",
+   "m": "kristalisasi; mengkristal",
+   "ex": "溶液慢慢冷却，盐就结晶了。 Róngyè mànmàn lěngquè, yán jiù jiéjīng le. — Larutan didinginkan perlahan, lalu garamnya mengkristal."
+  },
+  {
+   "id": "20",
+   "h": "观察",
+   "p": "guānchá",
+   "m": "mengamati",
+   "ex": "仔细观察颜色有什么变化。 Zǐxì guānchá yánsè yǒu shénme biànhuà. — Amati dengan teliti perubahan warnanya."
+  },
+  {
+   "id": "21",
+   "h": "记录",
+   "p": "jìlù",
+   "m": "mencatat; catatan",
+   "ex": "把实验结果记录下来。 Bǎ shíyàn jiéguǒ jìlù xialai. — Catat hasil percobaannya."
+  }
+ ]
+}

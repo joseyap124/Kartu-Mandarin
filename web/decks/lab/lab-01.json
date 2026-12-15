@@ -1,0 +1,174 @@
+{
+ "id": "lab-01",
+ "title": "Laboratorium · Alat gelas & dasar",
+ "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "实验室",
+   "p": "shíyànshì",
+   "m": "laboratorium",
+   "ex": "我们下午去实验室做实验。 Wǒmen xiàwǔ qù shíyànshì zuò shíyàn. — Sore ini kami ke laboratorium untuk melakukan percobaan."
+  },
+  {
+   "id": "2",
+   "h": "实验",
+   "p": "shíyàn",
+   "m": "percobaan, eksperimen",
+   "ex": "这个实验需要两个小时。 Zhège shíyàn xūyào liǎng ge xiǎoshí. — Percobaan ini memerlukan dua jam."
+  },
+  {
+   "id": "3",
+   "h": "烧杯",
+   "p": "shāobēi",
+   "m": "gelas kimia (beaker)",
+   "ex": "把水倒进烧杯里。 Bǎ shuǐ dào jìn shāobēi li. — Tuang air ke dalam gelas kimia.",
+   "img": "img/lab/烧杯.svg"
+  },
+  {
+   "id": "4",
+   "h": "试管",
+   "p": "shìguǎn",
+   "m": "tabung reaksi",
+   "ex": "试管里的液体变红了。 Shìguǎn li de yètǐ biàn hóng le. — Cairan di dalam tabung reaksi berubah merah.",
+   "img": "img/lab/试管.svg"
+  },
+  {
+   "id": "5",
+   "h": "试管架",
+   "p": "shìguǎnjià",
+   "m": "rak tabung reaksi",
+   "ex": "用完的试管放回试管架。 Yòng wán de shìguǎn fàng huí shìguǎnjià. — Tabung reaksi yang sudah dipakai dikembalikan ke rak.",
+   "img": "img/lab/试管架.svg"
+  },
+  {
+   "id": "6",
+   "h": "试管夹",
+   "p": "shìguǎnjiā",
+   "m": "penjepit tabung reaksi",
+   "ex": "加热试管的时候要用试管夹。 Jiārè shìguǎn de shíhou yào yòng shìguǎnjiā. — Saat memanaskan tabung reaksi, pakailah penjepit tabung.",
+   "img": "img/lab/试管夹.svg"
+  },
+  {
+   "id": "7",
+   "h": "量筒",
+   "p": "liángtǒng",
+   "m": "gelas ukur",
+   "ex": "用量筒量五十毫升水。 Yòng liángtǒng liáng wǔshí háoshēng shuǐ. — Ukur 50 mililiter air dengan gelas ukur.",
+   "img": "img/lab/量筒.svg"
+  },
+  {
+   "id": "8",
+   "h": "锥形瓶",
+   "p": "zhuīxíngpíng",
+   "m": "labu Erlenmeyer",
+   "ex": "滴定的时候，溶液放在锥形瓶里。 Dīdìng de shíhou, róngyè fàng zài zhuīxíngpíng li. — Saat titrasi, larutannya ditaruh di labu Erlenmeyer.",
+   "img": "img/lab/锥形瓶.svg"
+  },
+  {
+   "id": "9",
+   "h": "烧瓶",
+   "p": "shāopíng",
+   "m": "labu (alas bulat)",
+   "ex": "烧瓶放在铁架台上加热。 Shāopíng fàng zài tiějiàtái shang jiārè. — Labu dipanaskan di atas statif.",
+   "img": "img/lab/烧瓶.svg"
+  },
+  {
+   "id": "10",
+   "h": "容量瓶",
+   "p": "róngliàngpíng",
+   "m": "labu ukur",
+   "ex": "用容量瓶配一百毫升溶液。 Yòng róngliàngpíng pèi yìbǎi háoshēng róngyè. — Buat 100 mililiter larutan dengan labu ukur.",
+   "img": "img/lab/容量瓶.svg"
+  },
+  {
+   "id": "11",
+   "h": "滴管",
+   "p": "dīguǎn",
+   "m": "pipet tetes",
+   "ex": "用滴管加两滴试剂。 Yòng dīguǎn jiā liǎng dī shìjì. — Tambahkan dua tetes pereaksi dengan pipet tetes.",
+   "img": "img/lab/滴管.svg"
+  },
+  {
+   "id": "12",
+   "h": "移液管",
+   "p": "yíyèguǎn",
+   "m": "pipet volumetrik",
+   "ex": "移液管用之前要先洗干净。 Yíyèguǎn yòng zhīqián yào xiān xǐ gānjìng. — Pipet volumetrik harus dicuci bersih sebelum dipakai.",
+   "img": "img/lab/移液管.svg"
+  },
+  {
+   "id": "13",
+   "h": "漏斗",
+   "p": "lòudǒu",
+   "m": "corong",
+   "ex": "用漏斗把液体倒进瓶子里。 Yòng lòudǒu bǎ yètǐ dào jìn píngzi li. — Tuang cairan ke dalam botol dengan corong.",
+   "img": "img/lab/漏斗.svg"
+  },
+  {
+   "id": "14",
+   "h": "玻璃棒",
+   "p": "bōlibàng",
+   "m": "batang pengaduk kaca",
+   "ex": "用玻璃棒慢慢搅拌。 Yòng bōlibàng mànmàn jiǎobàn. — Aduk perlahan dengan batang kaca.",
+   "img": "img/lab/玻璃棒.svg"
+  },
+  {
+   "id": "15",
+   "h": "培养皿",
+   "p": "péiyǎngmǐn",
+   "m": "cawan petri",
+   "ex": "培养皿要盖好盖子。 Péiyǎngmǐn yào gài hǎo gàizi. — Cawan petri harus ditutup rapat.",
+   "img": "img/lab/培养皿.svg"
+  },
+  {
+   "id": "16",
+   "h": "酒精灯",
+   "p": "jiǔjīngdēng",
+   "m": "lampu spiritus",
+   "ex": "酒精灯用完要盖上灯帽。 Jiǔjīngdēng yòng wán yào gài shang dēngmào. — Setelah dipakai, lampu spiritus harus ditutup.",
+   "img": "img/lab/酒精灯.svg"
+  },
+  {
+   "id": "17",
+   "h": "铁架台",
+   "p": "tiějiàtái",
+   "m": "statif",
+   "ex": "把漏斗固定在铁架台上。 Bǎ lòudǒu gùdìng zài tiějiàtái shang. — Pasang corong pada statif.",
+   "img": "img/lab/铁架台.svg"
+  },
+  {
+   "id": "18",
+   "h": "研钵",
+   "p": "yánbō",
+   "m": "lumpang (mortar)",
+   "ex": "先在研钵里把固体研碎。 Xiān zài yánbō li bǎ gùtǐ yán suì. — Haluskan dulu padatannya di dalam lumpang.",
+   "img": "img/lab/研钵.svg"
+  },
+  {
+   "id": "19",
+   "h": "蒸发皿",
+   "p": "zhēngfāmǐn",
+   "m": "cawan penguap",
+   "ex": "把溶液倒进蒸发皿里加热。 Bǎ róngyè dào jìn zhēngfāmǐn li jiārè. — Tuang larutan ke cawan penguap, lalu panaskan.",
+   "img": "img/lab/蒸发皿.svg"
+  },
+  {
+   "id": "20",
+   "h": "坩埚",
+   "p": "gānguō",
+   "m": "krus (cawan lebur)",
+   "ex": "坩埚很耐高温。 Gānguō hěn nài gāowēn. — Krus sangat tahan suhu tinggi.",
+   "img": "img/lab/坩埚.svg"
+  },
+  {
+   "id": "21",
+   "h": "洗瓶",
+   "p": "xǐpíng",
+   "m": "botol semprot",
+   "ex": "用洗瓶冲一下烧杯。 Yòng xǐpíng chōng yíxià shāobēi. — Bilas gelas kimia dengan botol semprot.",
+   "img": "img/lab/洗瓶.svg"
+  }
+ ]
+}

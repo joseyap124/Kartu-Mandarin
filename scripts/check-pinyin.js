@@ -29,6 +29,8 @@ export const ALLOW = {
   '和面|he2 mian4': '和 + 面包 / 面条',
   '都会|dou1 hui4': '都 + 会 (all will), not 都会 dūhuì (city)',
   '人参|ren2 can1': '一百人 + 参赛',
+  '用量|yong4 liang2': '用 + 量筒 (with a measuring cylinder)',
+  '水分|shui3 fen1': '水 + 分子 (water molecule)',
   '没收|mei2 shou1': '没 + 收到',
   '地面|de5 mian4': '勇敢地 + 面对',
   '看中|kan4 zhong1': '看 + 中医',

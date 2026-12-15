@@ -1,0 +1,156 @@
+{
+ "id": "lab-04",
+ "title": "Laboratorium · Kimia: zat & larutan",
+ "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "化学",
+   "p": "huàxué",
+   "m": "kimia",
+   "ex": "我对化学很感兴趣。 Wǒ duì huàxué hěn gǎn xìngqù. — Saya sangat tertarik pada kimia."
+  },
+  {
+   "id": "2",
+   "h": "物质",
+   "p": "wùzhì",
+   "m": "zat, materi",
+   "ex": "这种物质在水里不溶解。 Zhè zhǒng wùzhì zài shuǐ li bù róngjiě. — Zat ini tidak larut dalam air."
+  },
+  {
+   "id": "3",
+   "h": "元素",
+   "p": "yuánsù",
+   "m": "unsur",
+   "ex": "水由氢和氧两种元素组成。 Shuǐ yóu qīng hé yǎng liǎng zhǒng yuánsù zǔchéng. — Air tersusun dari dua unsur, hidrogen dan oksigen."
+  },
+  {
+   "id": "4",
+   "h": "原子",
+   "p": "yuánzǐ",
+   "m": "atom",
+   "ex": "一个水分子有三个原子。 Yí ge shuǐ fēnzǐ yǒu sān ge yuánzǐ. — Satu molekul air memiliki tiga atom.",
+   "img": "img/lab/原子.svg"
+  },
+  {
+   "id": "5",
+   "h": "分子",
+   "p": "fēnzǐ",
+   "m": "molekul",
+   "ex": "气体分子运动得很快。 Qìtǐ fēnzǐ yùndòng de hěn kuài. — Molekul gas bergerak sangat cepat."
+  },
+  {
+   "id": "6",
+   "h": "离子",
+   "p": "lízǐ",
+   "m": "ion",
+   "ex": "盐在水里会变成离子。 Yán zài shuǐ li huì biàn chéng lízǐ. — Di dalam air, garam terurai menjadi ion."
+  },
+  {
+   "id": "7",
+   "h": "化合物",
+   "p": "huàhéwù",
+   "m": "senyawa",
+   "ex": "水是一种化合物。 Shuǐ shì yì zhǒng huàhéwù. — Air adalah sebuah senyawa."
+  },
+  {
+   "id": "8",
+   "h": "混合物",
+   "p": "hùnhéwù",
+   "m": "campuran",
+   "ex": "空气是一种混合物。 Kōngqì shì yì zhǒng hùnhéwù. — Udara adalah sebuah campuran."
+  },
+  {
+   "id": "9",
+   "h": "固体",
+   "p": "gùtǐ",
+   "m": "padatan, zat padat",
+   "ex": "冰是一种固体。 Bīng shì yì zhǒng gùtǐ. — Es adalah zat padat."
+  },
+  {
+   "id": "10",
+   "h": "液体",
+   "p": "yètǐ",
+   "m": "cairan, zat cair",
+   "ex": "这种液体没有颜色。 Zhè zhǒng yètǐ méiyǒu yánsè. — Cairan ini tidak berwarna."
+  },
+  {
+   "id": "11",
+   "h": "气体",
+   "p": "qìtǐ",
+   "m": "gas",
+   "ex": "反应的时候放出了一种气体。 Fǎnyìng de shíhou fàng chu le yì zhǒng qìtǐ. — Saat bereaksi, keluar sejenis gas."
+  },
+  {
+   "id": "12",
+   "h": "溶液",
+   "p": "róngyè",
+   "m": "larutan",
+   "ex": "溶液的颜色变深了。 Róngyè de yánsè biàn shēn le. — Warna larutannya menjadi lebih pekat."
+  },
+  {
+   "id": "13",
+   "h": "溶剂",
+   "p": "róngjì",
+   "m": "pelarut",
+   "ex": "水是最常用的溶剂。 Shuǐ shì zuì chángyòng de róngjì. — Air adalah pelarut yang paling umum."
+  },
+  {
+   "id": "14",
+   "h": "溶质",
+   "p": "róngzhì",
+   "m": "zat terlarut",
+   "ex": "盐水里的盐是溶质。 Yánshuǐ li de yán shì róngzhì. — Garam di dalam air garam adalah zat terlarut."
+  },
+  {
+   "id": "15",
+   "h": "浓度",
+   "p": "nóngdù",
+   "m": "konsentrasi",
+   "ex": "这瓶溶液的浓度太高了。 Zhè píng róngyè de nóngdù tài gāo le. — Konsentrasi larutan di botol ini terlalu tinggi."
+  },
+  {
+   "id": "16",
+   "h": "酸",
+   "p": "suān",
+   "m": "asam",
+   "ex": "柠檬汁里有酸。 Níngméngzhī li yǒu suān. — Air jeruk lemon mengandung asam."
+  },
+  {
+   "id": "17",
+   "h": "碱",
+   "p": "jiǎn",
+   "m": "basa",
+   "ex": "酸和碱会发生反应。 Suān hé jiǎn huì fāshēng fǎnyìng. — Asam dan basa akan bereaksi."
+  },
+  {
+   "id": "18",
+   "h": "盐",
+   "p": "yán",
+   "m": "garam",
+   "ex": "酸和碱反应生成盐和水。 Suān hé jiǎn fǎnyìng shēngchéng yán hé shuǐ. — Asam dan basa bereaksi menghasilkan garam dan air."
+  },
+  {
+   "id": "19",
+   "h": "晶体",
+   "p": "jīngtǐ",
+   "m": "kristal",
+   "ex": "溶液冷却以后出现了白色的晶体。 Róngyè lěngquè yǐhòu chūxiàn le báisè de jīngtǐ. — Setelah larutan didinginkan, muncul kristal putih."
+  },
+  {
+   "id": "20",
+   "h": "质量",
+   "p": "zhìliàng",
+   "m": "massa (juga: mutu)",
+   "ex": "反应前后物质的总质量不变。 Fǎnyìng qián hòu wùzhì de zǒng zhìliàng bú biàn. — Massa total zat sebelum dan sesudah reaksi tidak berubah."
+  },
+  {
+   "id": "21",
+   "h": "体积",
+   "p": "tǐjī",
+   "m": "volume",
+   "ex": "气体的体积随着温度变化。 Qìtǐ de tǐjī suízhe wēndù biànhuà. — Volume gas berubah mengikuti suhu."
+  }
+ ]
+}
