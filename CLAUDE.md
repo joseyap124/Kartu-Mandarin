@@ -71,6 +71,11 @@ klausa: tandai `得{děi}` (harus: 我们得走了), `得{dé}` (mendapat: 得�
 saja dalam satu bab. Draf boleh ditaruh di
 `scripts/readings/draft/` (tidak ikut dibangun) lalu dipindah bila semua bab sudah lengkap, karena uji
 meminta setiap bab dalam satu tingkat punya cerita.
+Soal bacaan (`? pertanyaan | *jawaban | salah | salah | salah`): opsi salah harus **pasti salah menurut teks** dan
+masuk akal (bukan lelucon), dan panjang opsi tidak boleh membocorkan jawaban. Uji meminta jawaban menjadi satu-satunya
+opsi terpanjang di paling banyak 40% soal (sekarang dicek untuk HSK 6; HSK 1–5 masih memakai opsi lama yang
+jawabannya biasanya terpanjang, tambahkan tingkatnya ke uji setelah ditulis ulang). Cara yang dipakai: padatkan
+jawaban, dan perpanjang pengecoh dengan detail yang tetap mempertahankan inti yang salah.
 
 ## Tata bahasa
 
@@ -87,7 +92,8 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 - Susun kalimat dan Dikte memakai kalimat `readings.json` lewat `web/lib/sentence.js`; Ujian HSK memakai
   `dict.json` lewat `web/lib/exam.js`. Keduanya murni dan dites di `test/`.
 - Simulasi HSK 3.0: `web/lib/mock.js` (`FORMAT` berisi jumlah soal per bagian dan waktu; ubah di sana bila format
-  resmi berbeda). Ujian yang sedang berjalan disimpan di `S.mockRun` (tidak ikut sinkron), riwayat nilai di `S.mocks`.
+  resmi berbeda). Teks Mendengar dibatasi `LISTEN_MAX` per tingkat (bab cerita terlalu panjang untuk didengar);
+  pengecoh arti kalimat diambil dari cerita yang sama dengan panjang terdekat. Ujian yang sedang berjalan disimpan di `S.mockRun` (tidak ikut sinkron), riwayat nilai di `S.mocks`.
 - Widget Android: `WordWidget.java` (tampilan) dan `WidgetPlugin.java` (plugin lokal `KartuWidget`, didaftarkan di
   `MainActivity.onCreate`). Aplikasi mengirim 30 kata dan waktu jatuh tempo kartu lewat `pushWidget()`.
 - Rekam suara memakai `MediaRecorder`; izin `RECORD_AUDIO` ada di `AndroidManifest.xml`.

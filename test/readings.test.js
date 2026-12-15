@@ -57,3 +57,15 @@ test('cerita bab: satu per bab HSK, memakai sebagian besar kosakata babnya', () 
     assert.deepEqual(babs.filter((p) => p.lv === lv).map((p) => p.bab).sort(), want, `HSK ${lv}`);
   }
 });
+
+// The right option must not give itself away by length: in a level that has been checked, it is
+// the single longest option in at most 40% of the questions (25% would be chance). HSK 1–5 still
+// have the old options, where the right one is usually much longer; add a level here once its
+// options are rewritten.
+test('reading questions: the answer is not usually the longest option', () => {
+  for (const lv of [6]) {
+    const qs = all.filter((p) => p.lv === lv).flatMap((p) => p.q);
+    const longest = qs.filter((q) => q.o.every((o, k) => k === q.a || o.length < q.o[q.a].length)).length;
+    assert.ok(longest / qs.length <= 0.4, `HSK ${lv}: answer longest in ${longest}/${qs.length}`);
+  }
+});

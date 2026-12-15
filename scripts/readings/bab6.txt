@@ -133,9 +133,9 @@
 ! 纸条 | zhǐtiáo | secarik kertas
 ! 一生 | yìshēng | seumur hidup
 ! 歪歪扭扭 | wāiwāi-niǔniǔ | bengkok-bengkok
-? Mengapa Shanshan menangis ketika Paman ingin menggendongnya? | *Dia tidak mengenal pria berjanggut itu | Dia lapar | Ada suara petasan | Dia mengantuk
-? Menurut Bibi, apa arti pangsit yang pecah? | *Tahun depan akan mendapat banyak uang | Pembuatnya kurang terampil | Tahun depan akan banyak hujan | Pangsit itu harus dibuang
-? Apa yang ditemukan Ani di dalam angpau dari Nenek? | *Secarik kertas berisi doa untuk Shanshan | Foto keluarga | Kunci rumah | Surat dari Jakarta
+? Mengapa Shanshan menangis ketika Paman ingin menggendongnya? | *Dia tidak mengenal pria berjanggut itu | Dia lapar karena belum minum susu | Dia kaget mendengar suara petasan | Dia mengantuk setelah perjalanan jauh
+? Menurut Bibi, apa arti pangsit yang pecah? | *Tahun depan akan mendapat banyak uang | Pembuatnya kurang terampil membungkus | Tahun depan akan banyak turun hujan | Pangsit itu harus dibuang, tidak dimakan
+? Apa yang ditemukan Ani di dalam angpau dari Nenek? | *Secarik kertas berisi doa untuk Shanshan | Selembar foto keluarga saat Imlek | Sebuah kunci rumah lama milik Nenek | Sepucuk surat dari keluarga di Jakarta
 
 @ b6-02 | 一家人 | Satu keluarga
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -258,9 +258,9 @@
 ! 当事人 | dāngshìrén | orang yang bersangkutan
 ! 后座 | hòuzuò | kursi belakang
 ! 布 | bù | kain
-? Apa pekerjaan Liu Jun? | *Tentara | Guru bahasa asing | Dokter | Pedagang
-? Mengapa Nenek Buyut ingin tinggal di panti jompo? | *Dia takut kesepian dan ingin punya teman | Rumahnya akan dijual | Anak-anaknya memaksanya | Dia sakit parah
-? Apa yang terjadi pada Minggu malam di restoran? | *Liu Jun melamar Xiaoyu | Nenek Buyut berulang tahun | Bibi dan Paman bertengkar | Ani mengumumkan kehamilan
+? Apa pekerjaan Liu Jun? | *Tentara | Guru | Dokter | Pedagang
+? Mengapa Nenek Buyut ingin tinggal di panti jompo? | *Dia takut kesepian dan ingin punya teman | Rumahnya akan segera dijual anaknya | Anak-anaknya memaksanya pindah ke sana | Dia sakit parah dan butuh perawat
+? Apa yang terjadi pada Minggu malam di restoran? | *Liu Jun melamar Xiaoyu | Nenek Buyut merayakan ulang tahun | Bibi dan Paman bertengkar hebat | Ani mengumumkan kehamilannya
 
 @ b6-03 | 半夜发烧 | Demam tengah malam
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -378,8 +378,8 @@
 安妮问他：“你的脖子不疼了？” | Ani bertanya kepadanya, "Lehermu sudah tidak sakit?"
 大文说：“疼啊，可是她喜欢我抱着，我有什么办法？” | Da Wen berkata, "Sakit, tapi dia suka kugendong; apa lagi yang bisa kulakukan?"
 安妮笑了，心想：当了父母以后，人好像就不怕疼了。 | Ani tersenyum dan berpikir dalam hati: setelah menjadi orang tua, orang sepertinya tidak lagi takut sakit.
-? Menurut dokter, Shanshan sakit apa? | *Flu karena infeksi virus | Radang paru-paru | Keracunan makanan | Sakit perut
-? Mengapa leher dan bahu Da Wen sakit? | *Dia menggendong Shanshan sambil duduk semalaman | Dia jatuh di rumah sakit | Dia dipijat Kakek | Dia bekerja terlalu lama
+? Menurut dokter, Shanshan sakit apa? | *Flu karena infeksi virus | Radang paru-paru yang parah | Keracunan makanan basi | Sakit perut karena masuk angin
+? Mengapa leher dan bahu Da Wen sakit? | *Menggendong Shanshan sambil duduk semalaman | Dia terjatuh di tangga rumah sakit | Dia dipijat terlalu keras oleh Kakek | Dia bekerja lembur terlalu lama di kantor
 ? Kabar apa yang disampaikan Miko kepada Ani? | *Miko hamil | Miko akan pindah | Miko juga sakit flu | Miko akan menikah
 
 @ b6-04 | 路上的意外 | Kecelakaan di jalan
@@ -508,9 +508,9 @@
 ! 印泥 | yìnní | tinta stempel
 ! 盒 | hé | kotak (kata satuan)
 ! 日期 | rìqī | tanggal
-? Apa yang pertama-tama diperiksa Ani pada lansia yang tertabrak? | *Apakah lingkungan aman dan apakah dia sadar | Apakah dia membawa dompet | Siapa yang salah | Apakah kakinya patah
+? Apa yang pertama-tama diperiksa Ani pada lansia yang tertabrak? | *Apakah tempatnya aman dan apakah dia sadar | Apakah dia membawa dompet dan kartu identitas | Siapa yang salah dalam kecelakaan itu | Siapa nama dan nomor telepon keluarganya
 ? Apa pekerjaan Kakek Zhou? | *Penyetem piano | Dokter | Kurir pesan-antar | Guru musik
-? Apa saran dokter untuk Da Wen? | *Mengurangi stres karena dia terlalu lelah | Operasi leher | Memakai kursi roda | Berhenti bekerja
+? Apa saran dokter untuk Da Wen? | *Mengurangi stres karena terlalu lelah | Menjalani operasi pada lehernya | Memakai kursi roda selama sebulan | Berhenti bekerja dan pindah ke desa
 
 @ b6-05 | 最热的一天 | Hari terpanas
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -642,9 +642,9 @@
 大文想了想，认真地{de}说：“至少比我爸爸钓鱼的时间长。” | Da Wen berpikir sejenak dan berkata dengan serius, "Setidaknya lebih lama daripada waktu ayahku memancing."
 安妮笑了：“那可是四十年！” | Ani tertawa, "Itu empat puluh tahun lho!"
 ! 恢复 | huīfù | pulih
-? Mengapa Kakek pingsan di tepi sungai? | *Dia terkena sengatan panas | Dia jatuh ke sungai | Dia keracunan makanan | Dia digigit nyamuk
-? Apa kata dokter tentang tekanan darah tinggi? | *Bisa menurun dalam keluarga | Hanya dialami anak muda | Disebabkan oleh nyamuk | Tidak berbahaya sama sekali
-? Apa yang dilakukan Shanshan setelah Nenek memuji kecerdasannya? | *Memuntahkan susu ke badan Nenek | Tertawa keras | Tertidur | Memanggil "Nenek"
+? Mengapa Kakek pingsan di tepi sungai? | *Dia terkena sengatan panas | Dia terjatuh ke dalam sungai | Dia keracunan makanan basi | Dia digigit serangga beracun
+? Apa kata dokter tentang tekanan darah tinggi? | *Bisa menurun dalam keluarga | Hanya dialami oleh anak muda | Disebabkan oleh gigitan nyamuk | Sama sekali tidak berbahaya
+? Apa yang dilakukan Shanshan setelah Nenek memuji kecerdasannya? | *Memuntahkan susu ke badan Nenek | Tertawa keras sambil bertepuk tangan | Langsung tertidur di pelukan Nenek | Memanggil "Nenek" untuk pertama kali
 
 @ b6-06 | 一桌家常菜 | Semeja masakan rumahan
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -783,9 +783,9 @@
 ! 端午节 | Duānwǔjié | Festival Perahu Naga
 ! 寄 | jì | mengirim
 ! 搞砸 | gǎozá | merusak, mengacaukan
-? Mengapa Ani tidak setuju dengan paket menu termahal? | *Ada hidangan babi dan minuman beralkohol | Terlalu sedikit makanannya | Restorannya terlalu jauh | Tamunya vegetarian
-? Apa yang dibawa Ani untuk karyawan yang suka pedas? | *Sebotol sambal buatannya sendiri | Cabai segar | Kecap asin | Keripik pedas
-? Apa yang ditemukan Ani di lemari setelah tamu pergi? | *Susu formula yang mungkin rusak dan camilan milik Da Wen | Uang | Surat dari Pak Hasan | Kopi dari Yunnan
+? Mengapa Ani tidak setuju dengan paket menu termahal? | *Ada hidangan babi dan minuman beralkohol | Porsi makanannya terlalu sedikit | Restorannya terlalu jauh dari kantor Da Wen | Sebagian besar tamunya vegetarian
+? Apa yang dibawa Ani untuk karyawan yang suka pedas? | *Sebotol sambal buatannya sendiri | Sekantong cabai segar dari pasar | Sebotol kecap asin dari Indonesia | Beberapa bungkus keripik pedas
+? Apa yang ditemukan Ani di lemari setelah tamu pergi? | *Susu formula yang mungkin rusak dan camilan Da Wen | Amplop berisi uang dari para tamu | Surat dari Pak Hasan yang belum sempat dibuka Da Wen | Sekantong biji kopi dari Yunnan
 
 @ b6-07 | 老院子里的宝贝 | Harta di halaman tua
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -932,9 +932,9 @@
 ! 充电器 | chōngdiànqì | pengisi daya
 ! 爬 | pá | merangkak
 ! 画家 | huàjiā | pelukis
-? Apa yang dulu dilakukan Da Wen dengan sumur di halaman? | *Merendam semangka agar dingin | Mencuci pakaian | Memelihara ikan | Menyimpan barang
-? Apa isi kotak kayu kecil yang ditemukan Ani? | *Anting perak, cincin emas, dan kartu bertanggal 1952 | Uang lama dan foto | Korek api dan teko | Surat cinta
-? Benda apa yang diambil Shanshan dalam tradisi "zhuazhou"? | *Kartu dari Nenek Buyut | Biji kopi | Mikrofon | Buku
+? Apa yang dulu dilakukan Da Wen dengan sumur di halaman? | *Merendam semangka agar dingin | Mencuci pakaian bersama Nenek | Memelihara ikan mas kecil | Menyimpan barang-barang lama
+? Apa isi kotak kayu kecil yang ditemukan Ani? | *Anting perak, cincin emas, dan kartu bertanggal 1952 | Beberapa lembar uang lama dan sebuah foto hitam putih keluarga | Sekotak korek api dan sebuah teko kecil | Setumpuk surat cinta yang diikat pita merah
+? Benda apa yang diambil Shanshan dalam tradisi "zhuazhou"? | *Kartu dari Nenek Buyut | Segenggam biji kopi | Sebuah mikrofon mainan | Sebuah buku cerita
 
 @ b6-08 | 搬家 | Pindah rumah
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1095,9 +1095,9 @@
 ! 堆雪人 | duī xuěrén | membuat boneka salju
 ! 人气儿 | rénqìr | suasana ramai, terasa hidup
 ! 玻璃 | bōli | kaca
-? Mengapa Ani dan Da Wen memutuskan pindah rumah? | *Rumah lama terlalu kecil dan Nenek harus pulang-pergi jauh | Pemilik rumah menaikkan sewa | Mereka pindah ke Jakarta | Rumah lama rusak
-? Mengapa mereka menunggu sebulan sebelum pindah masuk? | *Dinding baru dicat dan perlu diangin-anginkan | Pemanas belum menyala | Sofa belum datang | Mereka sedang ke luar negeri
-? Apa yang terjadi pada parfum yang ditaruh Da Wen di kardus? | *Botolnya pecah dan kardusnya harum sebulan | Hilang dicuri | Diberikan kepada ibu Ani | Dipakai Shanshan
+? Mengapa Ani dan Da Wen memutuskan pindah rumah? | *Rumah lama sempit dan Nenek harus pulang-pergi jauh | Pemilik rumah tiba-tiba menaikkan sewa | Mereka akan pindah ke Jakarta mulai tahun depan untuk bekerja | Rumah lama rusak parah karena hujan
+? Mengapa mereka menunggu sebulan sebelum pindah masuk? | *Dinding baru dicat dan perlu diangin-anginkan | Penghuni lama rumah itu belum pindah keluar | Sofa dan tempat tidur belum diantar | Mereka sedang pergi ke luar negeri
+? Apa yang terjadi pada parfum yang ditaruh Da Wen di kardus? | *Botolnya pecah dan kardusnya harum sebulan | Botolnya hilang dicuri saat pindahan | Diberikan kepada ibu Ani sebagai hadiah ulang tahun | Dipakai Shanshan sampai habis
 
 @ b6-09 | 年终 | Akhir tahun
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1248,9 +1248,9 @@
 ! 叮 | dīng | ting (bunyi)
 ! 屏幕 | píngmù | layar
 ! 爬 | pá | memanjat
-? Mengapa biji kopi dari Yunnan terlambat? | *Musim dingin datang awal dan salju lebat membuat jalan sulit dilalui | Sopirnya sakit | Pak Hasan membatalkan pesanan | Kopinya belum dipanen
-? Bagaimana tanggapan Pak Hasan setelah Da Wen menjelaskan situasinya? | *Dia mengizinkan memakai biji kopi Hainan dan memperpanjang batas waktu | Dia membatalkan kontrak | Dia meminta ganti rugi | Dia tidak membalas
-? Apa yang dilewatkan Da Wen karena pulang larut? | *Pertama kali Shanshan memanggil "Papa" | Ulang tahun Shanshan | Langkah pertama Shanshan | Kunjungan Pak Hasan
+? Mengapa biji kopi dari Yunnan terlambat? | *Salju lebat membuat jalan sulit dilalui | Sopir truknya jatuh sakit di tengah perjalanan | Pak Hasan membatalkan pesanannya | Kopinya belum selesai dipanen
+? Bagaimana tanggapan Pak Hasan setelah Da Wen menjelaskan situasinya? | *Mengizinkan biji Hainan dan memperpanjang batas waktu | Dia langsung membatalkan seluruh kontrak kerja sama mereka | Dia meminta ganti rugi atas keterlambatan | Dia sama sekali tidak membalas pesan Da Wen
+? Apa yang dilewatkan Da Wen karena pulang larut? | *Pertama kali Shanshan memanggil "Papa" | Pesta ulang tahun pertama Shanshan | Langkah pertama Shanshan di rumah | Kunjungan Pak Hasan ke rumah mereka
 
 @ b6-10 | 太奶奶的青春 | Masa muda Nenek Buyut
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1379,9 +1379,9 @@
 安妮当然没有忘，那些时光，她会记一辈子。 | Ani tentu tidak lupa; masa-masa itu akan dia ingat seumur hidup.
 ! 印度尼西亚 | Yìndùníxīyà | Indonesia
 ! 值得 | zhídé | layak
-? Bagaimana keadaan Nenek Buyut setelah tinggal di panti jompo? | *Dia jauh lebih bahagia dan populer | Dia sering sakit | Dia ingin pulang | Dia jarang berbicara
-? Bagaimana Nenek Buyut mengenal Kakek Buyut? | *Kakek Buyut memperbaiki mesinnya di pabrik tekstil | Mereka bertetangga | Mereka sekelas di sekolah | Dijodohkan oleh ayahnya
-? Apa yang dilakukan Lele menjelang akhir pesta? | *Merekam video cerita Nenek Buyut untuk tugas sekolah | Pulang lebih dulu | Bermain gim | Bertengkar dengan ibunya
+? Bagaimana keadaan Nenek Buyut setelah tinggal di panti jompo? | *Dia jauh lebih bahagia dan populer | Dia jadi sering sakit dan lemah | Dia terus ingin pulang ke rumah | Dia jadi jarang berbicara
+? Bagaimana Nenek Buyut mengenal Kakek Buyut? | *Kakek Buyut memperbaiki mesinnya di pabrik tekstil | Mereka bertetangga sejak masih kecil | Mereka teman sekelas di sekolah dasar | Mereka dijodohkan oleh ayah Nenek Buyut sejak masih muda
+? Apa yang dilakukan Lele menjelang akhir pesta? | *Merekam cerita Nenek Buyut untuk tugas sekolah | Pulang lebih dulu bersama ayahnya karena mengantuk | Bermain gim di ponsel ibunya | Bertengkar dengan ibunya soal PR
 
 @ b6-11 | 咖啡园里的数字 | Angka-angka di kebun kopi
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1525,8 +1525,8 @@
 ! 四环 | sìhuán | jalan lingkar keempat
 ! 分担 | fēndān | menanggung bersama
 ? Berapa persen keluarga di desa yang sekarang menanam kopi? | *Tujuh puluh persen | Tiga puluh persen | Enam puluh persen | Seratus persen
-? Bagaimana biji kopi dikelompokkan di pabrik? | *Berdasarkan ukurannya dengan saringan | Berdasarkan warnanya | Berdasarkan beratnya | Berdasarkan pohonnya
-? Apa usul Da Wen kepada Paman? | *Kontrak lima tahun dengan harga tetap | Menjual kebun kopi | Membuka pabrik di Beijing | Menanam teh
+? Bagaimana biji kopi dikelompokkan di pabrik? | *Berdasarkan ukurannya dengan saringan | Berdasarkan warnanya dengan mesin | Berdasarkan beratnya dengan timbangan | Berdasarkan pohon tempat dipetik
+? Apa usul Da Wen kepada Paman? | *Kontrak lima tahun dengan harga tetap | Menjual kebun kopi kepada perusahaan | Membuka pabrik pengolahan di Beijing | Mengganti kopi dengan tanaman teh
 
 @ b6-12 | 八个名额 | Delapan kuota
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1660,9 +1660,9 @@
 ! 蹲 | dūn | berjongkok
 ! 浇水 | jiāoshuǐ | menyiram
 ! 叶子 | yèzi | daun
-? Mengapa Ani membatasi jumlah peserta hanya delapan orang? | *Tempat tinggal di desa terlalu sempit | Universitas melarang lebih | Uangnya hanya cukup untuk delapan | Desa hanya mengundang delapan orang
+? Mengapa Ani membatasi jumlah peserta hanya delapan orang? | *Tempat tinggal di desa terlalu sempit | Universitas melarang peserta lebih banyak | Bus ke desa hanya muat delapan orang | Desa hanya mengundang delapan orang
 ? Dari mana sisa dua puluh ribu yuan didapat? | *Perusahaan Da Wen | Universitas | Desa | Pak Hasan
-? Mengapa Xiao Zhou paling berkesan bagi Ani? | *Dia mengajar matematika dengan menghitung kacang | Dia paling pintar | Dia membawa banyak buku | Dia dari Yunnan
+? Mengapa Xiao Zhou paling berkesan bagi Ani? | *Mengajar matematika dengan menghitung kacang | Dia mahasiswa paling pintar dan paling rajin di kelas | Dia membawa banyak sekali buku | Dia sendiri berasal dari Yunnan
 
 @ b6-13 | 咖啡博览会 | Pameran kopi
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1808,9 +1808,9 @@
 ! 组成 | zǔchéng | tersusun
 ! 后座 | hòuzuò | kursi belakang
 ! 画 | huà | menggambar
-? Di mana posisi stan Da Wen di pameran? | *Di sisi timur aula, di samping lorong menuju parkir | Di tengah aula | Di pintu utama | Di luar gedung
-? Menurut peta di aula, di mana kopi ditanam? | *Di sekitar khatulistiwa | Di Kutub Utara | Terutama di Amerika Utara | Di Antarktika
-? Apa tawaran petinggi supermarket kepada Da Wen? | *Mencoba menjual kopinya di toko-toko di Beijing dan sekitarnya | Membeli perusahaannya | Menyewa stan bersama | Membuka kedai di Yunnan
+? Di mana posisi stan Da Wen di pameran? | *Di sisi timur aula, dekat lorong ke parkir | Tepat di tengah aula pameran | Di samping pintu masuk utama | Di luar gedung pameran, di dekat air mancur
+? Menurut peta di aula, di mana kopi ditanam? | *Di sekitar khatulistiwa | Di sekitar Kutub Utara | Terutama di Amerika Utara | Di daerah dingin seperti Antarktika
+? Apa tawaran petinggi supermarket kepada Da Wen? | *Menjual kopinya di toko-toko di Beijing dan sekitarnya | Membeli seluruh perusahaannya dengan harga yang sangat tinggi | Menyewa stan pameran bersama tahun depan | Membuka kedai kopi bersama di Yunnan
 
 @ b6-14 | 去村子的路 | Jalan menuju desa
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1958,9 +1958,9 @@
 ! 株 | zhū | kata satuan untuk tanaman
 ! 苗 | miáo | bibit
 ! 叶子 | yèzi | daun
-? Mengapa biaya kelebihan bagasi dipotong setengah? | *Buku-bukunya untuk anak-anak di pegunungan | Ani kenal manajernya | Mereka mahasiswa | Pesawatnya terlambat
-? Mengapa bus harus mundur di jalan gunung? | *Ada truk barang mogok di tengah jalan yang sempit | Jalannya longsor | Sopirnya salah jalan | Ada kambing di jalan
-? Mengapa mereka menyeberangi sungai dengan perahu? | *Jembatannya rusak diterjang banjir dan masih dibangun | Perahu lebih murah | Mereka ingin bertamasya | Tidak ada jalan lain sejak dulu
+? Mengapa biaya kelebihan bagasi dipotong setengah? | *Buku-bukunya untuk anak-anak di pegunungan | Ani kenal baik dengan manajer bandara | Mereka semua masih berstatus mahasiswa universitas | Pesawat mereka terlambat dua jam
+? Mengapa bus harus mundur di jalan gunung? | *Truk barang mogok di tengah jalan yang sempit | Jalan di depan tertutup tanah longsor setelah hujan | Sopirnya salah mengambil jalan | Ada kawanan kambing menghalangi jalan
+? Mengapa mereka menyeberangi sungai dengan perahu? | *Jembatannya rusak diterjang banjir dan masih dibangun | Naik perahu jauh lebih murah dan cepat daripada naik bus | Mereka ingin bertamasya menikmati sungai | Sejak dulu memang tidak ada jalan lain
 
 @ b6-15 | 山里的课堂 | Kelas di pegunungan
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -2099,9 +2099,9 @@
 ! 学问 | xuéwen | ilmu
 ! 操场 | cāochǎng | lapangan
 ! 知识 | zhīshi | ilmu pengetahuan
-? Mengapa anak-anak tidak mengerti bacaan Xiaomei pada hari pertama? | *Dia berbicara terlalu cepat dan memakai banyak peribahasa | Bukunya terlalu tebal | Anak-anak mengantuk | Dia membaca dalam bahasa Inggris
-? Apa yang dilakukan Ani saat listrik padam dan mahasiswa rindu rumah? | *Mengajak mereka menyusun buku kecil tentang anak-anak desa | Membawa mereka pulang | Memarahi mereka | Membelikan senter
-? Apa saran pembimbing Ani setelah membaca naskah-naskah itu? | *Menjadikan masalah belajar bahasa Mandarin anak pegunungan sebagai topik penelitian | Menerbitkan buku segera | Berhenti mengajar di desa | Menulis novel
+? Mengapa anak-anak tidak mengerti bacaan Xiaomei pada hari pertama? | *Dia membaca terlalu cepat dan memakai banyak peribahasa | Buku yang dia bacakan terlalu tebal dan sulit | Anak-anak mengantuk karena bangun terlalu pagi untuk ke sekolah | Dia membacakannya dalam bahasa Inggris
+? Apa yang dilakukan Ani saat listrik padam dan mahasiswa rindu rumah? | *Mengajak mereka menyusun buku tentang anak-anak desa | Mengantar mereka pulang ke kota lebih awal dari jadwal | Memarahi mereka karena kurang tangguh | Membelikan mereka senter dan lilin baru
+? Apa saran pembimbing Ani setelah membaca naskah-naskah itu? | *Menjadikan bahasa Mandarin anak pegunungan topik penelitian | Segera menerbitkan naskah itu sebagai buku | Berhenti mengajar di desa dan fokus menulis di Beijing saja dulu | Mengubah naskah-naskah itu menjadi novel
 
 @ b6-16 | 新学期 | Semester baru
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -2234,9 +2234,9 @@
 ! 造 | zào | membuat
 ! 铅笔 | qiānbǐ | pensil
 ! 歪歪扭扭 | wāiwāi-niǔniǔ | bengkok-bengkok
-? Bagaimana Ani memilih mahasiswa untuk mata kuliah pilihannya? | *Meminta jawaban tertulis tentang alasan ingin belajar bahasa itu | Mengadakan ujian | Mengundi | Memilih yang mendaftar paling awal
-? Menurut Ani, apa bagian sulit bahasa Indonesia bagi mahasiswanya? | *Imbuhan yang mengubah bentuk kata kerja | Nada | Hanzi | Pelafalan suku kata
-? Apa isi amplop yang dibawa Xiao Zhou? | *Surat dan sebatang pensil pendek dari anak di desa | Uang | Foto kelas | Undangan pernikahan
+? Bagaimana Ani memilih mahasiswa untuk mata kuliah pilihannya? | *Meminta tulisan tentang alasan ingin belajar | Mengadakan ujian bahasa Indonesia tertulis | Mengundi nama semua pendaftar | Memilih yang mendaftar paling awal
+? Menurut Ani, apa bagian sulit bahasa Indonesia bagi mahasiswanya? | *Imbuhan yang mengubah bentuk kata kerja | Nada yang mengubah arti kata | Cara menulis hanzi yang rumit | Pelafalan suku kata yang panjang dan sulit diucapkan
+? Apa isi amplop yang dibawa Xiao Zhou? | *Surat dan pensil pendek dari anak di desa | Sejumlah uang untuk ongkos perjalanan Ani ke desa | Foto bersama seluruh murid di kelas | Undangan pernikahan seorang teman
 
 @ b6-17 | 不卖的公司 | Perusahaan yang tidak dijual
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -2385,9 +2385,9 @@
 ! 说实话 | shuō shíhuà | terus terang
 ! 好运 | hǎoyùn | keberuntungan
 ! 打印 | dǎyìn | mencetak
-? Mengapa Da Wen mempekerjakan mahasiswa untuk kerja sampingan? | *Untuk menangani pesanan akhir tahun | Untuk belajar bahasa Indonesia | Karena karyawan berhenti | Untuk menyangrai kopi
-? Apa tawaran grup makanan besar kepada Da Wen? | *Membeli seluruh perusahaannya | Bekerja sama di Yunnan | Meminjamkan uang | Membeli kopi dalam jumlah besar
-? Apa keputusan akhir Da Wen? | *Menolak tawaran itu dengan sopan | Menjual perusahaan | Menjual separuh perusahaan | Bergabung dengan A Qiang
+? Mengapa Da Wen mempekerjakan mahasiswa untuk kerja sampingan? | *Untuk menangani pesanan akhir tahun | Untuk belajar bahasa Indonesia | Karena beberapa karyawan berhenti | Untuk membantu menyangrai kopi
+? Apa tawaran grup makanan besar kepada Da Wen? | *Membeli seluruh perusahaannya | Bekerja sama membuka kebun di Yunnan | Meminjamkan uang tanpa bunga | Membeli kopi dalam jumlah besar
+? Apa keputusan akhir Da Wen? | *Menolak tawaran itu dengan sopan | Menjual seluruh perusahaannya | Menjual separuh perusahaannya | Menjual perusahaan kepada A Qiang
 
 @ b6-18 | 新同事 | Rekan Kerja Baru
 十二月，“山里的咖啡”的网上商店开始运营了。 | Bulan Desember, toko daring "Kopi dari Gunung" mulai beroperasi.
@@ -2505,9 +2505,9 @@
 ! 纸条 | zhǐtiáo | secarik kertas
 ! 拉 | lā | menggandeng
 ! 值班表 | zhíbānbiǎo | jadwal piket
-? Mengapa Da Wen perlu merekrut pegawai baru? | *Pesanan toko daring jauh lebih banyak dari dugaan | Ada pegawai yang berhenti | Kantornya pindah | Dia ingin membuka kebun baru
-? Mengapa Akuntan Gao sulit mendapat pekerjaan? | *Banyak perusahaan menganggapnya terlalu tua | Dia tidak berpengalaman | Dia tidak tinggal di Beijing | Dia tidak bisa memakai komputer
-? Apa yang dilakukan Da Wen setelah melihat gambar Shanshan? | *Menyusun ulang jadwal piket | Berhenti bekerja | Menjual toko daring | Merekrut lebih banyak orang
+? Mengapa Da Wen perlu merekrut pegawai baru? | *Pesanan toko daring jauh melebihi dugaan | Beberapa pegawai lama tiba-tiba berhenti | Kantornya pindah ke gedung yang lebih besar | Dia ingin membuka kebun kopi baru
+? Mengapa Akuntan Gao sulit mendapat pekerjaan? | *Banyak perusahaan menganggapnya terlalu tua | Dia sama sekali tidak berpengalaman dalam akuntansi | Dia tidak tinggal di Beijing | Dia tidak bisa memakai komputer
+? Apa yang dilakukan Da Wen setelah melihat gambar Shanshan? | *Menyusun ulang jadwal piket | Berhenti bekerja selama sebulan | Menutup toko daringnya | Merekrut lebih banyak pegawai
 
 @ b6-19 | 一家人的钱 | Uang Satu Keluarga
 春节放假，安妮和大文带着山山回爷爷奶奶家过年。 | Saat libur Imlek, Ani dan Da Wen membawa Shanshan ke rumah Kakek dan Nenek untuk merayakan tahun baru.
@@ -2630,9 +2630,9 @@
 ! 账户 | zhànghù | rekening
 ! 压岁钱 | yāsuìqián | angpau tahun baru
 ! 馒头 | Mántou | Mantou (nama kucing)
-? Apa kebiasaan Kakek setelah pensiun? | *Memantau pasar saham | Membeli lotre | Bekerja di pabrik | Menulis buku
-? Mengapa Ani dan Da Wen menunda membeli rumah? | *Harga rumah tinggi dan pinjamannya akan terlalu besar | Mereka akan pindah ke Indonesia | Kakek melarang | Mereka sudah punya rumah
-? Apa yang dilakukan perusahaan untuk rekan yang piket saat Imlek? | *Memberi tambahan gaji dan libur | Memberi tiket lotre | Memberi mesin kopi | Tidak memberi apa-apa
+? Apa kebiasaan Kakek setelah pensiun? | *Memantau pasar saham | Membeli lotre setiap minggu | Bekerja lagi di pabrik | Menulis buku tentang hidupnya
+? Mengapa Ani dan Da Wen menunda membeli rumah? | *Harga rumah tinggi dan pinjamannya terlalu besar | Mereka berencana pindah ke Indonesia | Kakek melarang mereka berutang ke bank untuk membeli rumah | Mereka sudah punya rumah sendiri
+? Apa yang dilakukan perusahaan untuk rekan yang piket saat Imlek? | *Memberi tambahan gaji dan libur | Memberi beberapa lembar tiket lotre | Memberi sebuah mesin kopi baru | Tidak memberi apa-apa sama sekali
 
 @ b6-20 | 假的“山里的咖啡” | "Kopi dari Gunung" Palsu
 三月初的一个晚上，安妮坐在沙发上，打开手机看这个月的账单。 | Suatu malam di awal Maret, Ani duduk di sofa dan membuka ponselnya untuk melihat tagihan bulan ini.
@@ -2775,9 +2775,9 @@
 ! 钱包 | qiánbāo | dompet
 ! 太太 | tàitai | istri
 ! 乱 | luàn | sembarangan
-? Apa yang dilakukan toko "Kopi di Tengah Gunung"? | *Meniru kemasan dan nama "Kopi dari Gunung" | Membeli kopi dari Da Wen | Membuka cabang di Jakarta | Menyumbang ke sekolah desa
-? Mengapa Da Wen menolak perusahaan investasi dari Jakarta? | *Kebun kopi desa tidak cukup untuk seratus kedai | Hasan tidak menyukainya | Mereka meminta harga terlalu murah | Ani tidak setuju
-? Bagaimana dana untuk anak-anak desa dikumpulkan? | *Satu yuan dari setiap bungkus kopi yang terjual | Dari ganti rugi toko palsu | Dari tabungan Shanshan | Dari pinjaman bank
+? Apa yang dilakukan toko "Kopi di Tengah Gunung"? | *Meniru kemasan dan nama "Kopi dari Gunung" | Membeli biji kopi dalam jumlah besar dari Da Wen | Membuka cabang baru di Jakarta | Menyumbang uang ke sekolah desa
+? Mengapa Da Wen menolak perusahaan investasi dari Jakarta? | *Kebun kopi desa tak cukup untuk seratus kedai | Pak Hasan sama sekali tidak menyukai perusahaan itu | Mereka menawar harga kopi terlalu murah | Ani tidak setuju dengan rencana itu
+? Bagaimana dana untuk anak-anak desa dikumpulkan? | *Satu yuan dari setiap bungkus kopi yang terjual | Dari ganti rugi seratus ribu yuan yang dibayar toko palsu | Dari tabungan Shanshan di bank | Dari pinjaman bank dengan bunga rendah
 
 @ b6-21 | 等雨 | Menunggu Hujan
 五一放假，安妮和大文带着山山，第一次一起去云南的村子。 | Saat libur Hari Buruh, Ani dan Da Wen membawa Shanshan, untuk pertama kalinya pergi bersama ke desa di Yunnan.
@@ -2939,8 +2939,8 @@
 ! 插 | chā | menancapkan
 ! 朵 | duǒ | kata satuan untuk bunga
 ! 牌子 | páizi | papan
-? Apa masalah utama di Yunnan musim semi itu? | *Kekeringan yang panjang | Banjir besar | Gempa bumi | Hama di kebun kopi
-? Mengapa Paman tidak gembira melihat bunga kopi? | *Kalau tidak hujan, bunga rontok dan pohon tidak berbuah | Bunganya terlalu sedikit | Bunganya berwarna salah | Dia tidak suka bau bunga
+? Apa masalah utama di Yunnan musim semi itu? | *Kekeringan yang panjang | Banjir besar di desa | Gempa bumi yang kuat | Hama di kebun kopi
+? Mengapa Paman tidak gembira melihat bunga kopi? | *Tanpa hujan, bunga rontok dan pohon tak berbuah | Bunganya terlalu sedikit dibanding tahun-tahun sebelumnya | Warna bunganya tidak seperti biasa | Dia tidak suka bau bunga kopi
 ? Apa yang ditulis Da Wen di papan logam kecil? | *Pohon Shanshan | Kopi dari Gunung | Kebun Paman | Hari Buruh
 
 @ b6-22 | 爬山 | Mendaki Gunung
@@ -3105,9 +3105,9 @@
 ! 叼 | diāo | menggigit (dengan mulut)
 ! 骄傲 | jiāo'ào | bangga
 ! 拍 | pāi | menepuk
-? Apa yang diceritakan Kakek tentang Beijing waktu dia kecil? | *Musim semi sering berangin kencang dan berpasir | Beijing sering banjir | Tidak ada pohon sama sekali | Udaranya selalu bersih
-? Mengapa mereka berteduh di gazebo kayu? | *Tiba-tiba turun hujan deras dengan petir | Shanshan lelah | Kakek sakit kaki | Mereka ingin makan siang
-? Apa yang dilakukan Mantou ketika Ani dan Shanshan pulang? | *Duduk di pintu sambil menggigit seekor tikus | Tidur di sofa | Bermain dengan semut | Menunggu di jendela
+? Apa yang diceritakan Kakek tentang Beijing waktu dia kecil? | *Musim semi sering berangin kencang dan berpasir | Musim panas sering dilanda banjir yang sangat besar | Tidak ada pohon sama sekali di kota | Udaranya selalu bersih sepanjang tahun
+? Mengapa mereka berteduh di gazebo kayu? | *Tiba-tiba turun hujan deras dengan petir | Shanshan lelah dan ingin beristirahat | Kaki Kakek sakit setelah lama berjalan | Mereka ingin makan siang di sana
+? Apa yang dilakukan Mantou ketika Ani dan Shanshan pulang? | *Duduk di pintu sambil menggigit tikus | Tidur nyenyak di atas sofa | Bermain dengan semut di halaman | Menunggu mereka dengan tenang di dekat jendela
 
 @ b6-23 | 台风来了 | Topan Datang
 七月的北京非常炎热，白天常常有三十七八度。 | Beijing pada bulan Juli sangat panas terik; siang hari sering mencapai tiga puluh tujuh, tiga puluh delapan derajat.
@@ -3287,9 +3287,9 @@
 ! 脖子 | bózi | leher
 ! 抓 | zhuā | menangkap
 ! 老鼠 | lǎoshǔ | tikus
-? Mengapa keluarga Bibi sangat tegang? | *Pasukan Liu Jun berada dekat kota yang dilanda topan | Xiaoyu sakit | Rumah Bibi kebanjiran | Liu Jun akan pindah ke luar negeri
-? Apa yang dibawa kakek tua saat dipindahkan? | *Kura-kura yang dipeliharanya tiga puluh tahun | Seekor kucing | Uang tabungannya | Foto keluarga
-? Mengapa Mantou tidak bisa menangkap tikus lagi? | *Shanshan menggantung lonceng di lehernya | Dia sudah terlalu tua | Tikusnya sudah habis | Dia sakit
+? Mengapa keluarga Bibi sangat tegang? | *Pasukan Liu Jun ada di dekat kota yang dilanda topan | Xiaoyu sakit dan dirawat di rumah sakit | Rumah Bibi di Beijing kebanjiran setelah hujan deras berhari-hari | Liu Jun akan pindah ke luar negeri
+? Apa yang dibawa kakek tua saat dipindahkan? | *Kura-kura yang dia pelihara tiga puluh tahun | Seekor kucing tua yang sudah sakit-sakitan sejak lama | Seluruh uang tabungannya | Album foto keluarganya
+? Mengapa Mantou tidak bisa menangkap tikus lagi? | *Shanshan menggantung lonceng di lehernya | Dia sudah terlalu tua dan lambat untuk berlari | Tikus di rumah sudah habis | Dia sakit dan tidak mau makan
 
 @ b6-24 | 新来的迪拉 | Dila yang Baru Datang
 九月，新学期开始了。 | Bulan September, semester baru dimulai.
@@ -3451,9 +3451,9 @@
 ! 一言为定 | yìyán-wéidìng | janji, sepakat
 ! 陪 | péi | menemani
 ! 经历 | jīnglì | mengalami, melewati
-? Bagaimana perasaan Dila pada minggu pertamanya di Beijing? | *Sangat kesepian dan gelisah | Sangat gembira | Marah kepada dosen | Biasa saja
-? Apa yang dilakukan Xiao Mei ketika tahu esainya disalin? | *Karena emosi, dia mengirim pesan panjang di grup kelas | Langsung melapor ke dekan diam-diam | Tidak melakukan apa-apa | Pindah kampus
-? Mengapa teman Xiao Mei menyalin esainya? | *Keluarganya kesulitan uang dan dia sangat menginginkan beasiswa | Dia malas menulis | Dia membenci Xiao Mei | Dia ingin membantu Dila
+? Bagaimana perasaan Dila pada minggu pertamanya di Beijing? | *Sangat kesepian dan gelisah | Sangat gembira dan bersemangat | Marah kepada dosennya | Biasa saja, tidak ada perubahan
+? Apa yang dilakukan Xiao Mei ketika tahu esainya disalin? | *Karena emosi, mengirim pesan panjang di grup kelas | Diam-diam langsung melaporkannya kepada dekan fakultas | Tidak melakukan apa-apa dan memendamnya | Memutuskan pindah ke kampus lain
+? Mengapa teman Xiao Mei menyalin esainya? | *Keluarganya kesulitan uang dan dia butuh beasiswa | Dia malas menulis esainya sendiri dan ingin cepat selesai | Dia membenci Xiao Mei sejak lama | Dia ingin membantu Dila menang
 
 @ b6-25 | 外公外婆来了 | Kakek dan Nenek dari Jakarta Datang
 十月，山山就要三岁了。 | Bulan Oktober, Shanshan akan berusia tiga tahun.
@@ -3619,9 +3619,9 @@
 ! 杯子 | bēizi | gelas
 ! 爸 | bà | ayah (sapaan)
 ! 照顾 | zhàogu | menjaga, merawat
-? Bagaimana sifat Nenek dari Jakarta? | *Lembut, teliti, dan pekerja keras | Bersuara keras dan suka bercanda | Pelit dan cerewet | Pemalas
-? Mengapa Da Wen merasa serba salah? | *Kedua pihak keluarga punya pendapat berbeda soal pesta ulang tahun | Dia lupa ulang tahun Shanshan | Perusahaannya rugi | Ayah Ani marah padanya
-? Apa yang dikatakan Kakek kepada Da Wen setelah melihat perusahaannya? | *Bahwa dia bangga dan Ani menemukan orang yang tepat | Bahwa perusahaannya terlalu kecil | Bahwa dia harus pindah ke Jakarta | Bahwa kopinya kurang enak
+? Bagaimana sifat Nenek dari Jakarta? | *Lembut, teliti, dan pekerja keras | Bersuara keras dan suka bercanda | Pelit, cerewet, dan mudah marah | Pemalas dan suka tidur siang
+? Mengapa Da Wen merasa serba salah? | *Dua keluarga berbeda pendapat soal pesta ulang tahun | Dia lupa hari ulang tahun Shanshan karena sibuk bekerja | Perusahaannya rugi besar tahun itu | Ayah Ani marah besar kepadanya
+? Apa yang dikatakan Kakek kepada Da Wen setelah melihat perusahaannya? | *Dia bangga, Ani menemukan orang yang tepat | Perusahaannya masih terlalu kecil untuk bisa berhasil | Da Wen harus pindah ke Jakarta | Kopi buatannya kurang enak
 
 @ b6-26 | 印尼文化周 | Pekan Budaya Indonesia
 十一月底，安妮的学院举办了第一届“印尼文化周”。 | Akhir November, fakultas Ani menyelenggarakan "Pekan Budaya Indonesia" yang pertama.
@@ -3789,9 +3789,9 @@
 ! 滑 | huá | meluncur
 ! 爷爷 | yéye | kakek
 ! 崇礼 | Chónglǐ | Chongli (daerah ski)
-? Apa yang dilepaskan para mahasiswa di akhir upacara pembukaan? | *Seratus balon merah putih | Seratus burung merpati | Lampion merah | Bendera kecil
-? Peran apa yang dimainkan Dila dalam drama? | *Sang ibu | Anak yang durhaka | Putri orang kaya | Pedagang
-? Apa yang paling diminati di stan pameran "Kopi dari Gunung"? | *Komik buatan Lele | Model terkenal | Mesin kopi baru | Tiket pesawat
+? Apa yang dilepaskan para mahasiswa di akhir upacara pembukaan? | *Seratus balon merah putih | Seratus ekor burung merpati | Puluhan lampion merah | Ratusan bendera kecil
+? Peran apa yang dimainkan Dila dalam drama? | *Sang ibu | Anak yang durhaka | Putri orang kaya | Pedagang di pasar
+? Apa yang paling diminati di stan pameran "Kopi dari Gunung"? | *Komik buatan Lele | Seorang model terkenal | Mesin kopi model baru | Undian tiket pesawat
 
 @ b6-27 | 小兔子上台 | Kelinci Kecil Naik Panggung
 元旦快到了，山山的幼儿园要举办一场新年晚会。 | Tahun Baru Masehi sudah dekat, dan TK Shanshan akan mengadakan sebuah pertunjukan malam tahun baru.
@@ -3965,9 +3965,9 @@
 ! 放学 | fàngxué | pulang sekolah
 ! 游泳馆 | yóuyǒngguǎn | kolam renang
 ! 练 | liàn | berlatih
-? Mengapa Shanshan dipilih memerankan kelinci kecil? | *Suaranya paling keras | Dia paling tinggi | Dia bisa menari | Ibunya guru
-? Apa yang dilakukan Shanshan ketika lupa dialog di panggung? | *Mengajak serigala makan es krim | Menangis dan turun panggung | Memanggil ibunya | Diam saja
-? Apa makna angklung menurut Dila? | *Semua bersama barulah merdu | Satu orang cukup | Musik harus keras | Bambu lebih baik dari kayu
+? Mengapa Shanshan dipilih memerankan kelinci kecil? | *Suaranya paling keras | Dia anak paling tinggi | Dia pandai menari | Ibunya seorang guru
+? Apa yang dilakukan Shanshan ketika lupa dialog di panggung? | *Mengajak serigala makan es krim | Menangis lalu turun dari panggung | Memanggil ibunya dari panggung | Diam saja sampai tirai ditutup
+? Apa makna angklung menurut Dila? | *Semua bersama barulah merdu | Satu orang saja sudah cukup | Musik harus dimainkan keras | Bambu lebih baik daripada kayu
 
 @ b6-28 | 上电视 | Masuk Televisi
 春节刚过，大文接到了一个电话。 | Imlek baru saja lewat ketika Da Wen menerima sebuah telepon.
@@ -4137,9 +4137,9 @@
 ! 数据 | shùjù | data
 ! 网络 | wǎngluò | jaringan
 ! 条件 | tiáojiàn | syarat
-? Bagaimana Da Wen berhenti merasa gugup saat wawancara? | *Pembawa acara bertanya tentang pertama kali dia minum kopi | Ani menemaninya di studio | Dia minum obat | Wawancaranya dibatalkan
-? Apa yang terjadi pada toko daring setelah program ditayangkan? | *Mengalami gangguan karena terlalu banyak pengunjung | Ditutup oleh pemerintah | Diretas | Tidak ada yang berkunjung
-? Mengapa Paman tidak bisa dihubungi? | *Desa mati listrik karena salju memutus kabel | Dia sedang di Beijing | Ponselnya hilang | Dia marah kepada Da Wen
+? Bagaimana Da Wen berhenti merasa gugup saat wawancara? | *Ditanya tentang pertama kali dia minum kopi | Ani menemaninya duduk di studio | Dia minum obat penenang sebelum masuk ke studio | Wawancaranya tiba-tiba dibatalkan
+? Apa yang terjadi pada toko daring setelah program ditayangkan? | *Terganggu karena terlalu banyak pengunjung | Ditutup sementara oleh pemerintah | Diretas dan datanya dicuri orang | Tidak ada satu pun yang berkunjung sampai malam
+? Mengapa Paman tidak bisa dihubungi? | *Desa mati listrik karena salju memutus kabel | Dia sedang dalam perjalanan ke Beijing naik kereta | Ponselnya hilang di kebun kopi | Dia sedang marah kepada Da Wen
 
 @ b6-29 | 直播 | Siaran Langsung
 上电视以后，小周想出了一个新主意：自己做直播。 | Setelah masuk televisi, Xiao Zhou punya ide baru: membuat siaran langsung sendiri.
@@ -4301,9 +4301,9 @@
 ! 地球 | dìqiú | bumi
 ! 天文学家 | tiānwénxuéjiā | astronom
 ! 抓 | zhuā | menangkap
-? Mengapa siaran langsung pertama di kantor kurang berhasil? | *Gambar kamera web kurang jelas dan penontonnya sedikit | Xiao Zhou sakit | Internetnya terputus | Kopinya habis
-? Mengapa teks terjemahan otomatis video Paman sangat aneh? | *Kecerdasan buatan tidak memahami dialek Yunnan | Dila salah mengetik | Hasan mengubahnya | Videonya terlalu pendek
-? Apa yang Ani berikan kepada Nenek Buyut pada ulang tahunnya? | *Buku kecil berisi surat-surat lama yang dicetak | Sebuah kamera | Teleskop | Foto Shanshan
+? Mengapa siaran langsung pertama di kantor kurang berhasil? | *Gambar kamera buram dan penontonnya sedikit | Xiao Zhou sakit dan tidak bisa hadir | Internet kantor terputus di tengah siaran | Stok kopi di gudang sudah habis
+? Mengapa teks terjemahan otomatis video Paman sangat aneh? | *Mesin tidak memahami dialek Yunnan | Dila salah mengetik teksnya karena terburu-buru | Hasan sengaja mengubahnya | Videonya terlalu pendek
+? Apa yang Ani berikan kepada Nenek Buyut pada ulang tahunnya? | *Buku kecil berisi surat-surat lama | Sebuah kamera digital baru | Sebuah teleskop kecil | Foto Shanshan yang dibingkai dengan sangat indah
 
 @ b6-30 | 法庭上的翻译 | Penerjemah di Ruang Sidang
 四月底的一个下午，安妮接到了印尼大使馆的电话。 | Suatu sore di akhir April, Ani menerima telepon dari Kedutaan Besar Indonesia.
@@ -4462,9 +4462,9 @@
 ! 国家 | guójiā | negara
 ! 宫殿 | gōngdiàn | istana
 ! 安心 | ānxīn | tenang
-? Apa masalah Budi di restoran? | *Gajinya tidak dibayar penuh dan dia dipukul | Dia dipecat karena malas | Dia sakit | Restorannya terbakar
-? Apa yang paling dikhawatirkan Budi? | *Pengadilan tidak memperlakukannya dengan adil karena dia orang asing | Dia akan dipulangkan | Kehilangan pekerjaan | Tidak bisa membayar penerjemah
-? Apa yang dikatakan kakek buyut Ani tentang perjuangan? | *Mereka berjuang agar anak-anak tidak perlu takut kepada orang lain | Perang itu menyenangkan | Mereka ingin ditakuti | Belanda adalah teman
+? Apa masalah Budi di restoran? | *Gajinya tak dibayar penuh dan dia dipukul | Dia dipecat karena dianggap malas | Dia sakit dan tidak bisa bekerja | Restoran tempatnya bekerja terbakar habis pada malam hari
+? Apa yang paling dikhawatirkan Budi? | *Diperlakukan tidak adil karena dia orang asing | Dia akan segera dipulangkan ke Indonesia oleh polisi | Dia akan kehilangan pekerjaannya | Dia tidak sanggup membayar penerjemah
+? Apa yang dikatakan kakek buyut Ani tentang perjuangan? | *Agar anak cucu tak perlu takut kepada orang lain | Agar keluarga mereka menjadi kaya dan terkenal | Agar nama mereka tercatat dalam buku sejarah | Agar mereka bisa membalas dendam kepada musuh
 
 @ b6-31 | 荣誉 | Kehormatan
 六月初，刘军来北京参加表彰大会。 | Awal Juni, Liu Jun datang ke Beijing untuk menghadiri upacara penghargaan.
@@ -4646,9 +4646,9 @@
 ! 具体 | jùtǐ | spesifik
 ! 主意 | zhǔyi | ide
 ! 身份 | shēnfèn | peran, identitas
-? Apa yang akan dilakukan Liu Jun pada bulan September? | *Bergabung dengan pasukan penjaga perdamaian PBB di Afrika | Menikah dengan Xiaoyu | Berhenti dari militer | Pindah ke Beijing
-? Bagaimana Kakek terhindar dari penipuan? | *Nenek menghentikannya karena tahu polisi tidak menyuruh orang memindahkan uang | Bank memblokir kartunya | Da Wen menelepon penipu | Penipunya menyerah
-? Apa yang dikatakan Budi di ceramah hukum? | *Di hadapan hukum semua orang setara | Orang asing tidak punya hak | Hukum hanya untuk orang kaya | Dia ingin pulang ke Indonesia
+? Apa yang akan dilakukan Liu Jun pada bulan September? | *Bergabung dengan pasukan perdamaian PBB di Afrika | Menikah dengan Xiaoyu dan mengadakan pesta yang besar | Berhenti dari militer dan mencari kerja | Pindah tugas ke kota Beijing
+? Bagaimana Kakek terhindar dari penipuan? | *Nenek tahu polisi tak menyuruh orang memindahkan uang | Bank memblokir kartunya karena curiga | Da Wen menelepon balik si penipu | Penipunya tiba-tiba menyerah dan menutup teleponnya sendiri
+? Apa yang dikatakan Budi di ceramah hukum? | *Di hadapan hukum semua orang setara | Hukum Tiongkok terlalu sulit dipahami | Hukum hanya melindungi orang kaya | Dia ingin segera pulang ke Indonesia
 
 @ b6-32 | 回雅加达 | Pulang ke Jakarta
 七月，学校放暑假了，安妮一家三口坐上了去雅加达的飞机。 | Bulan Juli, kampus libur musim panas, dan Ani sekeluarga bertiga naik pesawat menuju Jakarta.
@@ -4854,9 +4854,9 @@
 ! 连 | lián | kompi
 ! 海边 | hǎibiān | tepi pantai
 ! 沙子 | shāzi | pasir
-? Apa yang terjadi pada malam ketiga di Jakarta? | *Sebuah toko di mulut jalan terbakar | Rumah Nenek kebanjiran | Shanshan sakit | Ada gempa bumi
-? Apa yang dilihat Da Wen di museum di Bandung? | *Foto Zhou Enlai berpidato di Konferensi Asia Afrika | Arca seorang putri | Pedang kuno | Foto Jenderal Sudirman
-? Menurut legenda, apa syarat sang putri kepada pangeran? | *Membangun seribu candi dalam satu malam | Membawa seribu ekor gajah | Menulis seribu puisi | Menyeberangi lautan
+? Apa yang terjadi pada malam ketiga di Jakarta? | *Sebuah toko di mulut jalan terbakar | Rumah Nenek kebanjiran setelah hujan | Shanshan demam tinggi dan dibawa ke dokter | Terjadi gempa bumi kecil di kota
+? Apa yang dilihat Da Wen di museum di Bandung? | *Foto Zhou Enlai berpidato di konferensi | Arca seorang putri dari candi kuno | Sebilah pedang kuno milik seorang raja | Foto Jenderal Sudirman bersama pasukannya
+? Menurut legenda, apa syarat sang putri kepada pangeran? | *Membangun seribu candi dalam satu malam | Membawa seribu ekor gajah dalam sehari | Menulis seribu puisi dalam satu bulan | Menyeberangi lautan dalam satu malam
 
 @ b6-33 | 广告 | Iklan
 九月，“山里的咖啡”成立五年了。 | Bulan September, "Kopi dari Gunung" genap lima tahun berdiri.
@@ -5020,9 +5020,9 @@
 ! 手感 | shǒugǎn | rasa sentuhan
 ! 泡 | pào | menyeduh
 ! 壶 | hú | kata satuan untuk teko
-? Apa ide pertama perusahaan periklanan? | *Mengganti nama dan memakai aktor terkenal dalam iklan mewah | Mewawancarai para petani | Membuat iklan tentang Shanshan | Membuka kedai kopi
-? Apa yang membuat Ani bertengkar dengan Da Wen? | *Da Wen lupa janjinya kepada Shanshan | Da Wen membeli teko mahal | Da Wen ingin pindah kota | Da Wen menolak iklan
-? Berapa harga teko Kakek sebenarnya? | *Tiga puluh yuan | Puluhan ribu yuan | Tiga ribu yuan | Gratis
+? Apa ide pertama perusahaan periklanan? | *Mengganti nama dan memakai aktor terkenal | Mewawancarai para petani kopi sungguhan di desa | Membuat iklan tentang Shanshan | Membuka kedai kopi di pusat kota
+? Apa yang membuat Ani bertengkar dengan Da Wen? | *Da Wen lupa janjinya kepada Shanshan | Da Wen membeli teko yang sangat mahal | Da Wen ingin pindah ke kota lain | Da Wen menolak iklan dari perusahaan
+? Berapa harga teko Kakek sebenarnya? | *Tiga puluh yuan | Puluhan ribu yuan | Tiga ribu yuan | Gratis, hadiah teman
 
 @ b6-34 | 考核 | Penilaian
 十月，安妮申请评副教授。 | Bulan Oktober, Ani mengajukan diri untuk dinilai menjadi lektor kepala.
@@ -5190,9 +5190,9 @@
 ! 评语 | píngyǔ | catatan penilaian
 ! 顿 | dùn | kata satuan untuk makan
 ! 火锅 | huǒguō | hotpot
-? Apa topik penelitian Ani? | *Perbedaan pemahaman orang Tiongkok dan Indonesia terhadap kata yang sama | Sejarah kopi di Yunnan | Cara mengajar anak membaca | Hukum ketenagakerjaan
-? Apa yang ditulis Dila dalam lomba menulis? | *Pagi hari di hutong Beijing | Pantai di Jakarta | Kebun kopi Paman | Kota Terlarang
-? Mengapa kepala desa di Pu'er akhirnya setuju bekerja sama? | *Orang-orang di desa Paman mengakui Da Wen | Da Wen membayar lebih dulu | Pemerintah memerintahkannya | Ani membujuknya
+? Apa topik penelitian Ani? | *Beda pemahaman orang Tiongkok dan Indonesia atas kata yang sama | Sejarah perdagangan kopi di Yunnan dan sekitarnya | Cara mengajar anak-anak di pegunungan membaca | Hukum ketenagakerjaan bagi para pekerja asing yang tinggal di Tiongkok
+? Apa yang ditulis Dila dalam lomba menulis? | *Pagi hari di hutong Beijing | Pantai di Jakarta saat senja | Kebun kopi milik Paman | Sehari di Kota Terlarang
+? Mengapa kepala desa di Pu'er akhirnya setuju bekerja sama? | *Warga desa Paman mengakui Da Wen | Da Wen bersedia membayar lebih dulu | Pemerintah daerah memerintahkannya | Ani berhasil membujuknya
 
 @ b6-35 | 一条投诉 | Sebuah Keluhan
 十一月的一个早上，小周慌慌张张地{de}跑进大文的办公室：“大文哥，出事了！” | Suatu pagi di bulan November, Xiao Zhou berlari tergopoh-gopoh masuk ke kantor Da Wen, "Kak Da Wen, ada masalah!"
@@ -5352,9 +5352,9 @@
 ! 包 | bāo | membuat (pangsit)
 ! 饺子 | jiǎozi | pangsit
 ! 不然 | bùrán | kalau tidak
-? Apa isi keluhan pelanggan di internet? | *Rasa kopinya berbeda dan dia menduga bijinya diganti yang murah | Kopinya terlambat dikirim | Harganya terlalu mahal | Kemasannya rusak
-? Mengapa rasa kopi yang dibeli pelanggan itu berbeda? | *Kopi itu berasal dari desa baru di Pu'er yang ketinggian dan tanahnya berbeda | Perusahaan memakai biji murah | Kopinya sudah kedaluwarsa | Pelanggan salah menyeduh
-? Apa saran Ani kepada Xiao Mei? | *Mengajak ibunya ke Indonesia agar melihat sendiri | Tidak usah pulang ke Indonesia | Pindah ke Beijing bersama ibunya | Berhenti kuliah
+? Apa isi keluhan pelanggan di internet? | *Rasanya berbeda; dia menduga bijinya diganti | Kopinya terlambat dikirim seminggu | Harganya terlalu mahal dibandingkan dengan rasa kopinya | Kemasannya rusak saat diterima
+? Mengapa rasa kopi yang dibeli pelanggan itu berbeda? | *Berasal dari desa baru dengan ketinggian dan tanah berbeda | Perusahaan diam-diam memakai biji yang lebih murah demi untung | Kopinya sudah lewat tanggal kedaluwarsa | Pelanggan menyeduhnya dengan air yang kurang panas
+? Apa saran Ani kepada Xiao Mei? | *Mengajak ibunya ke Indonesia agar melihat sendiri | Tidak usah pulang ke Indonesia untuk sementara | Pindah ke Beijing bersama ibunya | Berhenti kuliah dan mencari kerja
 
 @ b6-36 | 新教室 | Ruang Kelas Baru
 十二月初，杨老师给大文打来电话，声音很急。 | Awal Desember, Guru Yang menelepon Da Wen dengan suara cemas.
@@ -5548,9 +5548,9 @@
 ! 排 | pái | deretan
 ! 过年 | guònián | tahun baru
 ! 外婆 | wàipó | nenek (dari pihak ibu)
-? Mengapa bangunan sekolah desa harus dibongkar? | *Ada retakan panjang di dinding yang membuatnya tidak aman | Akan dibangun jalan | Sekolahnya pindah ke kota | Terkena banjir
-? Apa yang dilakukan Paman dengan bata lama? | *Menyimpannya untuk membangun dinding kenangan di sekolah baru | Menjualnya | Membuangnya | Membangun rumahnya sendiri
-? Apa nasihat atlet idola kepada Lele? | *Melampaui dirinya yang kemarin dan banyak berlatih | Berhenti loncat indah | Pindah ke cabang olahraga lain | Tidak usah ikut lomba lagi
+? Mengapa bangunan sekolah desa harus dibongkar? | *Ada retakan panjang di dinding sehingga tak aman | Lahannya akan dipakai untuk membangun jalan semen yang baru | Sekolahnya akan dipindahkan ke kota | Gedungnya rusak terkena banjir besar
+? Apa yang dilakukan Paman dengan bata lama? | *Menyimpannya untuk dinding kenangan di sekolah baru | Menjualnya kepada pedagang bahan bangunan | Membuangnya ke lembah di bawah desa | Memakainya untuk membangun rumahnya sendiri di desa itu
+? Apa nasihat atlet idola kepada Lele? | *Melampaui dirinya yang kemarin dan banyak berlatih | Berhenti loncat indah dan lebih fokus pada pelajaran sekolah | Pindah ke cabang olahraga yang lebih mudah | Tidak usah ikut lomba lagi tahun ini
 
 @ b6-37 | 两座山 | Dua Gunung
 春节，安妮一家三口真的去了雅加达，在外公外婆家过年。 | Saat Imlek, Ani sekeluarga bertiga benar-benar pergi ke Jakarta dan merayakan tahun baru di rumah Kakek dan Nenek.
@@ -5713,9 +5713,9 @@
 ! 顶 | dǐng | kata satuan untuk topi
 ! 帽子 | màozi | topi
 ! 屋子 | wūzi | rumah, ruangan
-? Apa yang dilakukan Shanshan saat makan malam tahun baru di rumah tetangga? | *Ikut berlutut memberi salam tahun baru kepada kakek-neneknya | Menyanyi lagu Indonesia | Menangis karena takut | Tidur lebih awal
-? Bagaimana biji kopi akhirnya sampai ke kedai saat banjir? | *Diangkut dengan perahu kecil lewat jalur air | Dikirim dengan pesawat | Dibawa truk besar | Tidak sampai
-? Apa arti nama kopi "Dua Gunung"? | *Campuran biji Yunnan dan Jawa, dua negara bersatu | Dua kebun milik Paman | Dua jenis gula | Dua kedai kopi
+? Apa yang dilakukan Shanshan saat makan malam tahun baru di rumah tetangga? | *Ikut berlutut memberi salam kepada kakek-nenek | Menyanyikan lagu Indonesia untuk semua tamu | Menangis karena takut suara petasan | Tidur lebih awal di kamar tetangga
+? Bagaimana biji kopi akhirnya sampai ke kedai saat banjir? | *Diangkut dengan perahu kecil lewat jalur air | Dikirim dengan pesawat dari kota lain | Dibawa truk besar melewati jalan raya | Tidak sampai sehingga semua pesanannya terpaksa dibatalkan
+? Apa arti nama kopi "Dua Gunung"? | *Campuran biji Yunnan dan Jawa | Dua kebun kopi milik Paman | Dua jenis gula dalam satu cangkir | Dua kedai kopi di dua kota
 
 @ b6-38 | 地下的路 | Jalan di Bawah Tanah
 春天来临的时候，村子里的新学校已经盖了一半。 | Ketika musim semi tiba, sekolah baru di desa sudah setengah jadi.
@@ -5900,9 +5900,9 @@
 ! 水花 | shuǐhuā | cipratan
 ! 运动员 | yùndòngyuán | atlet
 ! 坑 | kēng | lubang
-? Apa yang ditemukan pekerja saat menggali fondasi? | *Mangkuk pecah, koin tembaga, dan batu berukir | Emas | Fosil dinosaurus | Sumber air panas
-? Menurut tim arkeologi, tempat itu dulunya apa? | *Persinggahan kecil di Jalur Kuda Teh | Istana kerajaan | Sekolah kuno | Pasar besar
-? Mengapa pohon tua di samping sekolah tidak ditebang? | *Guru Yang tidak setuju karena anak-anak membaca di bawahnya | Pohon itu milik pemerintah | Truknya terlalu kecil | Paman melarangnya
+? Apa yang ditemukan pekerja saat menggali fondasi? | *Mangkuk pecah, koin tembaga, dan batu berukir | Sebuah peti kecil penuh perhiasan emas dan perak | Tulang-tulang fosil dinosaurus | Sebuah sumber air panas
+? Menurut tim arkeologi, tempat itu dulunya apa? | *Persinggahan kecil di Jalur Kuda Teh | Istana seorang raja zaman dulu | Sekolah kuno untuk anak-anak desa | Pasar besar tempat jual beli kuda
+? Mengapa pohon tua di samping sekolah tidak ditebang? | *Guru Yang menolak karena anak-anak membaca di bawahnya | Pohon itu dilindungi oleh peraturan pemerintah daerah setempat | Truk untuk mengangkut kayunya terlalu kecil | Paman melarangnya karena pohon itu miliknya
 
 @ b6-39 | 咖啡学校 | Sekolah Kopi
 从村子回来以后，大文一直在想那个问题：年轻人都走了，以后谁来种咖啡？ | Sejak pulang dari desa, Da Wen terus memikirkan masalah itu: anak-anak muda sudah pergi semua, siapa yang akan menanam kopi nanti?
@@ -6095,9 +6095,9 @@
 ! 雅加达 | Yǎjiādá | Jakarta
 ! 外婆 | wàipó | nenek (dari pihak ibu)
 ! 颗 | kē | butir
-? Mengapa Da Wen membuka "Sekolah Kopi"? | *Agar ada petani kopi muda karena anak muda pergi ke kota | Untuk mengajar Shanshan | Untuk menjual mesin sangrai | Karena sekolah desa tutup
-? Mengapa Yan Wen berhenti bekerja di pabrik di Guangdong? | *Dia merasa seperti mesin dan kehilangan minat pada hidup | Pabriknya bangkrut | Gajinya tidak dibayar | Dia sakit parah
-? Apa yang terjadi pada gudang kayu kecil di belakang sekolah? | *Tersambar petir dan terbakar | Roboh karena hujan | Dicuri | Dijadikan asrama
+? Mengapa Da Wen membuka "Sekolah Kopi"? | *Agar ada petani kopi muda, karena anak muda pergi ke kota | Untuk mengajar Shanshan tentang kopi sejak dia masih kecil | Untuk menjual mesin sangrai kepada para petani | Karena sekolah dasar di desa itu sudah tutup
+? Mengapa Yan Wen berhenti bekerja di pabrik di Guangdong? | *Merasa seperti mesin dan kehilangan minat hidup | Pabrik tempatnya bekerja bangkrut | Gajinya berbulan-bulan tidak dibayar oleh pemilik pabrik | Dia sakit parah dan harus dirawat
+? Apa yang terjadi pada gudang kayu kecil di belakang sekolah? | *Tersambar petir dan terbakar | Roboh karena hujan deras | Dibobol pencuri pada malam hari | Dijadikan asrama untuk guru
 
 @ b6-40 | 古道 | Jalan Kuno
 七月，安妮本来打算去印尼做调查，可是对方大学的许可还{hái}没有下来，计划只好延期。 | Bulan Juli, Ani semula berencana pergi ke Indonesia untuk melakukan survei, tetapi izin dari universitas mitra belum turun, sehingga rencananya terpaksa ditunda.
@@ -6280,9 +6280,9 @@
 ! 塞 | sāi | menyelipkan
 ! 匹 | pǐ | kata satuan untuk kuda
 ! 一辈子 | yíbèizi | seumur hidup
-? Mengapa Ani pergi ke Yunnan bulan Juli? | *Membantu tim arkeologi mengumpulkan cerita para lansia | Menghadiri pernikahan | Mengajar di Sekolah Kopi | Berlibur ke Tibet
-? Apa yang membuktikan cerita para lansia desa? | *Ruas jalan batu yang tersambung dengan persinggahan kecil | Sebuah peta lama | Foto kuda | Surat dari Tibet
-? Masalah apa yang dipecahkan Yan Wen? | *Air limbah dari pengolahan buah kopi | Kekurangan biji kopi | Jalan yang rusak | Mesin sangrai yang hilang
+? Mengapa Ani pergi ke Yunnan bulan Juli? | *Membantu tim arkeologi merekam cerita para lansia | Menghadiri pernikahan keponakan Paman di desa itu juga | Mengajar kelas bahasa di Sekolah Kopi | Berlibur ke Tibet bersama keluarga
+? Apa yang membuktikan cerita para lansia desa? | *Jalan batu yang tersambung dengan persinggahan kecil | Sebuah peta tua yang selama ini disimpan oleh kepala desa | Foto-foto kuda pengangkut teh zaman dulu | Surat-surat lama yang dikirim dari Tibet
+? Masalah apa yang dipecahkan Yan Wen? | *Air limbah dari pengolahan buah kopi | Kekurangan biji kopi untuk dijual | Jalan ke desa yang rusak parah | Mesin sangrai yang hilang dicuri
 
 @ b6-41 | 风筝 | Layang-layang
 八月，山山从云南回到北京，脸晒得很黑，整个人却特别有精神。 | Bulan Agustus, Shanshan kembali dari Yunnan ke Beijing; wajahnya gosong terbakar matahari, tetapi dia sangat bersemangat.
@@ -6427,9 +6427,9 @@
 ! 墙 | qiáng | dinding
 ! 窗户 | chuānghu | jendela
 
-? Mengapa Kakek awalnya enggan membuat layang-layang? | *Ayahnya yang dulu mengajarinya sudah meninggal | Dia tidak punya bambu | Dokter melarangnya | Dia tidak suka festival
-? Mengapa Da Wen tidak mengambil alih kedai kopi tua itu? | *Uang perusahaan harus didahulukan untuk proyek desa | Lokasinya buruk | Pemiliknya menolak | Pamannya melarang
-? Apa yang dilakukan Shanshan saat angin kencang datang? | *Memberikan layang-layang cadangan kepada anak yang menangis | Pulang ke rumah | Memotong talinya | Mengambil layang-layang dari danau
+? Mengapa Kakek awalnya enggan membuat layang-layang? | *Ayah yang dulu mengajarinya sudah meninggal | Dia tidak punya bambu untuk membuat rangka | Dokter melarangnya bekerja terlalu lama | Dia tidak suka keramaian festival
+? Mengapa Da Wen tidak mengambil alih kedai kopi tua itu? | *Uang perusahaan harus didahulukan untuk desa | Lokasi kedai itu terlalu jauh dari pusat kota | Pemilik kedai menolak menjualnya | Pamannya melarang dia membelinya
+? Apa yang dilakukan Shanshan saat angin kencang datang? | *Memberi layang-layang cadangan kepada anak yang menangis | Mengajak Kakek pulang ke rumah sebelum hujan turun dengan deras | Memotong tali layang-layangnya sendiri | Mengambil layang-layang yang jatuh ke danau
 
 @ b6-42 | 两种蜡染 | Dua Batik
 九月，小美给安妮打电话，说她想办一个小小的画展。 | Bulan September, Xiaomei menelepon Ani, katanya dia ingin mengadakan pameran lukisan kecil-kecilan.
@@ -6553,9 +6553,9 @@
 ! 压 | yā | menindih
 ! 石头 | shítou | batu
 
-? Apa yang ingin ditunjukkan Xiaomei lewat pamerannya? | *Perbedaan dan persamaan batik Indonesia dan Guizhou | Lukisan klasik Tiongkok | Foto-foto perjalanannya | Karya murid-muridnya
-? Apa yang terjadi pada hari pertama pameran? | *Mati listrik, lalu pengunjung memakai lampu ponsel | Kain tua itu dicuri | Tidak ada pengunjung | Pameran dibatalkan
-? Apa tawaran museum kepada Xiaomei? | *Ikut proyek besar tentang kerajinan tangan | Menjual kain tua itu | Menjadi direktur museum | Mengajar di universitas
+? Apa yang ingin ditunjukkan Xiaomei lewat pamerannya? | *Beda dan persamaan batik Indonesia dan Guizhou | Lukisan-lukisan klasik Tiongkok yang dipinjam dari museum | Foto-foto perjalanannya di Indonesia | Karya murid-muridnya di desa
+? Apa yang terjadi pada hari pertama pameran? | *Mati listrik, pengunjung memakai lampu ponsel | Kain tua yang paling berharga dicuri | Tidak ada satu pun pengunjung yang datang | Pameran dibatalkan karena hujan deras
+? Apa tawaran museum kepada Xiaomei? | *Ikut proyek besar tentang kerajinan tangan | Menjual kain tua itu kepada museum | Menjadi direktur museum yang baru | Mengajar di universitas tempat Ani bekerja
 
 @ b6-43 | 五岁 | Lima Tahun
 十月，云南的咖啡村遇到了一个迫切的问题。 | Bulan Oktober, desa kopi di Yunnan menghadapi sebuah masalah mendesak.
@@ -6719,9 +6719,9 @@
 ! 难得 | nándé | langka, berharga
 ! 形容 | xíngróng | menggambarkan
 
-? Mengapa Yanwen memasang sensor pada mesin lama? | *Agar suhu bisa dikendalikan dengan akurat tanpa membeli mesin mahal | Karena mesin baru tidak dijual di Tiongkok | Agar mesin bisa menyangrai teh | Karena Paman memintanya
-? Bagaimana hasil cara baru Yanwen membantu petani? | *Uang yang dihemat dipakai untuk menaikkan harga beli kopi | Petani mendapat mesin gratis | Petani tidak perlu lagi memanen | Petani diajak ke Beijing
-? Apa permohonan ulang tahun Shanshan? | *Tahun depan masih merayakan bersama semuanya | Mendapat kucing baru | Pergi ke Jakarta | Mendapat kue lebih besar
+? Mengapa Yanwen memasang sensor pada mesin lama? | *Agar suhu terkendali tanpa membeli mesin mahal | Mesin baru tidak dijual di Tiongkok | Agar mesin itu juga bisa dipakai untuk menyangrai teh | Paman memintanya karena mesin itu rusak
+? Bagaimana hasil cara baru Yanwen membantu petani? | *Uang yang dihemat menaikkan harga beli kopi | Setiap petani mendapat satu mesin gratis | Petani tidak perlu memanen sendiri lagi | Para petani diajak berwisata ke Beijing
+? Apa permohonan ulang tahun Shanshan? | *Tahun depan merayakan bersama semuanya lagi | Mendapat seekor kucing baru yang lucu | Pergi berlibur ke Jakarta bersama Nenek | Mendapat kue ulang tahun yang lebih besar
 
 @ b6-44 | 双十一 | Festival Belanja 11.11
 十一月，公司迎来了一年中最忙的时候——“双十一”。 | Bulan November, perusahaan menyambut masa tersibuk dalam setahun: "Double 11".
@@ -6872,8 +6872,8 @@
 ! 信心 | xìnxīn | rasa percaya diri
 
 ? Apa sasaran utama Da Wen untuk Double 11 tahun ini? | *Tidak membuat kesalahan | Menjual paling banyak | Membuka toko baru | Menurunkan harga
-? Apa yang terjadi pada pukul dua dini hari? | *Alamat lebih dari seratus pesanan rusak | Gudang kebakaran | Siaran langsung berhenti | Kopinya habis
-? Apa ciri kemasan baru buatan Qiaoqiao? | *Ada jendela transparan dan warna-warna alami | Terbuat dari kertas cokelat polos | Bergambar kucing besar | Berbentuk kotak kayu
+? Apa yang terjadi pada pukul dua dini hari? | *Alamat lebih dari seratus pesanan rusak | Gudang kopi terbakar karena kabel tua | Siaran langsung tiba-tiba berhenti | Stok kopi di gudang sudah habis
+? Apa ciri kemasan baru buatan Qiaoqiao? | *Jendela transparan dan warna-warna alami | Terbuat dari kertas cokelat polos yang sederhana | Bergambar seekor kucing besar | Berbentuk kotak kayu kecil
 
 @ b6-45 | 老地方 | Tempat Lama
 十二月的一个晚上，大文接到一个电话：胡同里那家老咖啡馆着火了。 | Suatu malam di bulan Desember, Da Wen menerima telepon: kedai kopi tua di gang itu terbakar.
@@ -7021,9 +7021,9 @@
 ! 一辈子 | yíbèizi | seumur hidup
 ! 正式 | zhèngshì | resmi
 
-? Apa penyebab kebakaran di kedai kopi tua itu? | *Kabel listrik yang sudah terlalu tua | Mesin sangrai meledak | Seorang tamu merokok | Petir
-? Mengapa Qiaoqiao membiarkan bekas api di dinding? | *Agar tamu tahu bagaimana toko ini bertahan | Karena tidak ada uang untuk mengecat | Karena Pak Qin memintanya | Agar toko tampak viral
-? Apa yang dilakukan seorang pelanggan lama pada hari pembukaan? | *Mengembalikan cangkir yang dia pinjam dua puluh tahun lalu | Membeli toko itu | Memberi lukisan | Memesan seratus cangkir kopi
+? Apa penyebab kebakaran di kedai kopi tua itu? | *Kabel listrik yang sudah terlalu tua | Mesin sangrai yang tiba-tiba meledak | Seorang tamu merokok di dalam kedai | Sambaran petir saat hujan deras
+? Mengapa Qiaoqiao membiarkan bekas api di dinding? | *Agar tamu tahu bagaimana toko ini bertahan | Tidak ada cukup uang untuk mengecat ulang | Pak Qin memintanya agar tidak diubah | Agar toko itu tampak unik dan viral
+? Apa yang dilakukan seorang pelanggan lama pada hari pembukaan? | *Mengembalikan cangkir yang dia pinjam 20 tahun lalu | Menawarkan diri untuk membeli toko itu | Memberikan sebuah lukisan tua untuk dipajang di dinding | Memesan seratus cangkir kopi sekaligus
 
 @ b6-46 | 珍珠 | Mutiara
 春节前，太奶奶从老家来北京过年。 | Menjelang Imlek, Buyut datang dari kampung halaman ke Beijing untuk merayakan tahun baru.
@@ -7184,9 +7184,9 @@
 ! 了解 | liǎojiě | memahami
 ! 传统 | chuántǒng | tradisi
 
-? Apa yang diberikan Buyut kepada Ani? | *Kalung mutiara warisan keluarga | Kotak berisi uang | Surat dari ibunya | Gelang emas
-? Mengapa Shanshan menggantung kalung di puncak menara? | *Takut monster Nian datang mengambilnya | Ingin menjualnya | Kucingnya menyembunyikannya di sana | Disuruh Kakek
-? Kabar gembira apa yang diumumkan Xiaoyu? | *Keluarga akan bertambah satu orang musim panas depan | Dia naik jabatan | Mereka pindah ke Jakarta | Liu Jun pensiun dari tentara
+? Apa yang diberikan Buyut kepada Ani? | *Kalung mutiara warisan keluarga | Kotak kayu berisi uang lama | Surat yang ditulis ibu Ani | Sepasang gelang emas
+? Mengapa Shanshan menggantung kalung di puncak menara? | *Takut monster Nian datang mengambilnya | Ingin menjualnya di pasar malam | Kucingnya menyembunyikannya di sana | Kakek menyuruhnya menggantung di sana
+? Kabar gembira apa yang diumumkan Xiaoyu? | *Keluarga bertambah satu orang musim panas depan | Dia naik jabatan menjadi kepala sekolah | Mereka akan pindah ke Jakarta tahun depan | Liu Jun pensiun dari tentara bulan depan
 
 @ b6-47 | 三宝垄 | Semarang
 三月，安妮去印尼做调查的许可终于批下来了。 | Bulan Maret, izin Ani untuk melakukan survei di Indonesia akhirnya disetujui.
@@ -7336,9 +7336,9 @@
 ! 视频 | shìpín | video
 ! 喊 | hǎn | berteriak
 
-? Apa topik penelitian Ani di Semarang? | *Kata serapan bahasa Tionghoa dalam bahasa Indonesia | Sejarah perdagangan kopi | Arsitektur rumah tua | Musik tradisional Jawa
-? Bagaimana Ani bisa memulai pekerjaannya walau kopernya tidak sampai? | *Teman Hasan meminjamkan laptop dan alat perekam | Dia membeli peralatan baru | Kakek membawa laptop cadangan | Dia menunda pekerjaannya
-? Mengapa nenek berusia 88 tahun itu menangis? | *Pertama kali mendengar orang luar memanggil "mama" dalam bahasa leluhurnya | Kopernya hilang | Rumahnya akan dirobohkan | Dia teringat cucunya di Beijing
+? Apa topik penelitian Ani di Semarang? | *Kata serapan Tionghoa dalam bahasa Indonesia | Sejarah perdagangan kopi di pelabuhan | Arsitektur rumah-rumah tua di kota lama | Musik tradisional Jawa dan alat musiknya
+? Bagaimana Ani bisa memulai pekerjaannya walau kopernya tidak sampai? | *Teman Hasan meminjamkan laptop dan perekam | Dia membeli peralatan baru di toko | Kakek membawakan laptop cadangan | Dia menunda pekerjaan sampai koper tiba
+? Mengapa nenek berusia 88 tahun itu menangis? | *Orang luar memanggil "mama" dalam bahasa leluhurnya | Kopernya hilang dalam perjalanan pesawat ke Semarang | Rumah tuanya akan segera dirobohkan | Dia teringat cucunya yang tinggal di Beijing
 
 @ b6-48 | 报告 | Presentasi
 四月底，北京有一个为期三天的国际语言学会议，安妮被邀请在会上做一个报告，讲她在三宝垄的研究。 | Akhir April, di Beijing diadakan konferensi linguistik internasional selama tiga hari, dan Ani diundang memberikan presentasi tentang penelitiannya di Semarang.
@@ -7482,9 +7482,9 @@
 ! 阿姨 | āyí | tante
 ! 愣 | lèng | tertegun
 
-? Bagaimana Ani membagi kata-kata yang dia kumpulkan? | *Kata sehari-hari dan kata yang hanya diketahui orang tua | Kata benda dan kata kerja | Kata Jawa dan kata Sunda | Kata lama dan kata asing
-? Siapa akademisi muda yang berdiri saat sesi tanya jawab? | *Cucu nenek dalam rekaman Ani | Mahasiswa Ani di Beijing | Teman Hasan | Dosen dari Eropa
-? Apa yang dilakukan Shanshan saat menonton siaran langsung? | *Diam-diam menggambar mamanya di panggung | Tertidur di sofa | Menelepon Kakek | Pergi ke ruang konferensi
+? Bagaimana Ani membagi kata-kata yang dia kumpulkan? | *Kata sehari-hari dan kata yang hanya dikenal orang tua | Kata benda, kata kerja, dan kata sifat | Kata dari bahasa Jawa dan dari bahasa Sunda | Kata lama yang sudah hilang dan kata asing yang baru masuk
+? Siapa akademisi muda yang berdiri saat sesi tanya jawab? | *Cucu nenek dalam rekaman Ani | Mahasiswa Ani dari Beijing | Seorang teman Pak Hasan | Dosen tamu dari Eropa
+? Apa yang dilakukan Shanshan saat menonton siaran langsung? | *Diam-diam menggambar mamanya di panggung | Tertidur di sofa sebelum acaranya selesai | Menelepon Kakek untuk ikut menonton | Pergi sendiri ke ruang konferensi
 
 @ b6-49 | 山里的博物馆 | Museum di Pegunungan
 七月，小雨生了一个儿子，七斤重，哭声特别大。 | Bulan Juli, Xiaoyu melahirkan seorang putra seberat tujuh jin (3,5 kg), dengan tangis yang sangat keras.
@@ -7645,6 +7645,6 @@
 ! 结果 | jiéguǒ | berbuah
 ! 相信 | xiāngxìn | percaya
 
-? Apa yang ada di dalam museum kopi desa? | *Batu dari Jalur Kuda Teh, mesin sangrai tua, dan foto-foto lama | Lukisan klasik Tiongkok | Mesin sangrai impor baru | Pakaian batik Indonesia
-? Menurut Paman, dari mana kopi di desa itu berawal? | *Dari obrolan dengan Pak Qin dua puluh tahun lalu | Dari bantuan pemerintah | Dari buku yang dia baca | Dari Hasan di Jakarta
-? Apa yang diputuskan Da Wen di akhir cerita? | *Beristirahat sebulan untuk menemani Shanshan | Membuka toko di Jakarta | Pindah ke Yunnan | Menjual perusahaannya
+? Apa yang ada di dalam museum kopi desa? | *Batu Jalur Kuda Teh, mesin sangrai tua, dan foto lama | Lukisan-lukisan klasik Tiongkok dari kota | Mesin sangrai impor yang paling baru | Pakaian batik dari berbagai daerah di seluruh Indonesia
+? Menurut Paman, dari mana kopi di desa itu berawal? | *Dari obrolan dengan Pak Qin dua puluh tahun lalu | Dari program bantuan pemerintah daerah | Dari sebuah buku tentang pertanian yang pernah dia baca | Dari Pak Hasan yang datang dari Jakarta
+? Apa yang diputuskan Da Wen di akhir cerita? | *Beristirahat sebulan untuk menemani Shanshan | Membuka toko kopi baru di Jakarta | Pindah ke Yunnan bersama keluarga | Menjual perusahaannya kepada sebuah grup makanan besar

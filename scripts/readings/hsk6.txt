@@ -34,7 +34,7 @@
 每年都有许多游客和当地居民去那里参观，纪念这位六百多年前的航海家。 | Setiap tahun banyak wisatawan dan warga setempat berkunjung ke sana untuk mengenang pelaut dari lebih dari enam ratus tahun lalu ini.
 ! 印度尼西亚 | Yìndùníxīyà | Indonesia
 ? Berapa kali Zheng He memimpin armada ke Samudra Barat? | *Tujuh kali | Tiga kali | Lima kali | Sepuluh kali
-? Apa yang dibawa armada dari Tiongkok? | *Sutra, porselen, dan daun teh | Rempah-rempah | Emas dan perak | Kuda
+? Apa yang dibawa armada dari Tiongkok? | *Sutra, porselen, dan daun teh | Rempah-rempah, cendana, dan gading | Emas, perak, dan batu permata | Kuda, unta, dan senjata
 ? Bangunan terkenal apa di Semarang yang berkaitan dengan Zheng He? | *Sam Poo Kong | Candi Borobudur | Masjid Istiqlal | Keraton Yogyakarta
 
 @ h6-02 | 人工智能会取代老师吗？ | Akankah kecerdasan buatan menggantikan guru?
@@ -59,9 +59,9 @@
 
 因此，与其担心被取代，不如思考如何利用这项技术。 | Oleh karena itu, daripada khawatir digantikan, lebih baik memikirkan cara memanfaatkan teknologi ini.
 让机器去完成重复性的工作，老师就有更多的精力去关心每一个学生。 | Biarkan mesin mengerjakan pekerjaan yang berulang, sehingga guru punya lebih banyak tenaga untuk memperhatikan setiap siswa.
-? Apa keunggulan kecerdasan buatan menurut teks? | *Tidak kenal lelah dan bisa memberi latihan sesuai tingkat siswa | Bisa memahami perasaan siswa | Lebih murah daripada buku | Bisa menggantikan orang tua
-? Apa yang sulit dilakukan mesin? | *Menangkap perasaan siswa dan membentuk wataknya | Mengoreksi karangan | Menjawab pertanyaan | Memberi latihan
-? Apa pendapat penulis? | *Lebih baik memanfaatkan teknologi daripada khawatir | Guru pasti akan digantikan | Kecerdasan buatan harus dilarang | Siswa tidak perlu guru lagi
+? Apa keunggulan kecerdasan buatan menurut teks? | *Tak kenal lelah dan memberi latihan sesuai tingkat siswa | Lebih memahami perasaan siswa daripada guru | Harganya jauh lebih murah daripada buku pelajaran biasa di sekolah | Bisa sepenuhnya menggantikan peran orang tua
+? Apa yang sulit dilakukan mesin? | *Menangkap perasaan siswa dan membentuk wataknya | Mengoreksi karangan siswa dengan cepat dan sangat tepat | Menjawab pertanyaan siswa kapan saja | Memberi latihan sesuai tingkat siswa
+? Apa pendapat penulis? | *Lebih baik memanfaatkan teknologi daripada khawatir | Guru pasti segera digantikan oleh mesin | Kecerdasan buatan harus dilarang di sekolah | Siswa tidak perlu guru lagi karena sudah ada mesin pintar
 
 @ h6-03 | 失败的价值 | Nilai sebuah kegagalan
 ! 宁可 | nìngkě | lebih baik, lebih memilih
@@ -82,9 +82,9 @@
 由此可见，失败本身并不可怕，关键在于我们如何看待它。 | Dari sini terlihat bahwa kegagalan itu sendiri tidaklah menakutkan; kuncinya terletak pada cara kita memandangnya.
 如果能从失败中总结经验、调整方向，失败就会成为通往成功的台阶。 | Jika kita bisa menarik pelajaran dari kegagalan dan menyesuaikan arah, kegagalan akan menjadi anak tangga menuju keberhasilan.
 ! 台阶 | táijiē | anak tangga
-? Mengapa banyak orang memilih tidak mencoba? | *Takut menanggung risiko gagal | Tidak punya waktu | Tidak punya uang | Sudah berhasil
-? Menurut kisah dalam teks, apa jawaban Edison? | *Ia tidak gagal, hanya menemukan banyak cara yang tidak berhasil | Ia sangat putus asa | Ia akan berhenti mencoba | Ia beruntung
-? Apa kesimpulan penulis? | *Kuncinya adalah cara kita memandang kegagalan | Kegagalan harus dihindari | Kegagalan adalah aib | Hanya orang pintar yang berhasil
+? Mengapa banyak orang memilih tidak mencoba? | *Takut menanggung risiko gagal | Tidak punya cukup waktu untuk mencoba | Tidak punya cukup uang untuk memulai | Merasa dirinya sudah cukup berhasil
+? Menurut kisah dalam teks, apa jawaban Edison? | *Ia tidak gagal, hanya menemukan cara yang tidak berhasil | Ia sangat putus asa dan hampir menyerah berkali-kali | Ia akan berhenti dan beralih ke penemuan lain | Ia hanya beruntung pada percobaan terakhir
+? Apa kesimpulan penulis? | *Kuncinya adalah cara kita memandang kegagalan | Kegagalan harus dihindari dengan rencana matang | Kegagalan adalah aib yang sebaiknya disembunyikan | Hanya orang yang sangat pintar yang bisa berhasil
 
 @ h6-04 | 城市化与乡愁 | Urbanisasi dan rindu kampung halaman
 ! 进程 | jìnchéng | proses, perkembangan
@@ -111,9 +111,9 @@
 ! 村落 | cūnluò | desa, perkampungan
 ! 风貌 | fēngmào | wajah, ciri khas
 也许，真正的发展，不是让人们忘记来处，而是让每个_人都能记得住乡愁。 | Mungkin, pembangunan yang sejati bukanlah membuat orang melupakan asal-usulnya, melainkan membuat setiap orang tetap bisa mengenang kampung halamannya.
-? Mengapa penduduk desa pindah ke kota? | *Mencari peluang kerja dan kondisi hidup yang lebih baik | Karena desa banjir | Karena dipaksa | Untuk berlibur
-? Apa yang dirasakan orang saat pulang kampung? | *Tidak sepenuhnya milik kota, tetapi sulit kembali ke kehidupan desa | Sangat senang dan ingin menetap | Tidak merasakan apa-apa | Marah pada kota
-? Apa yang mulai dilakukan beberapa daerah? | *Melestarikan desa tradisional | Membongkar semua rumah tua | Melarang orang pindah ke kota | Membangun bandara di desa
+? Mengapa penduduk desa pindah ke kota? | *Mencari pekerjaan dan kehidupan yang lebih baik | Desa mereka sering dilanda banjir besar | Mereka dipaksa pindah oleh pemerintah | Mereka ingin berlibur dan melihat-lihat kota besar sebentar
+? Apa yang dirasakan orang saat pulang kampung? | *Tidak sepenuhnya milik kota, tetapi sulit kembali ke desa | Sangat senang dan ingin menetap lagi di desa | Tidak merasakan apa-apa karena sudah lama terbiasa hidup di kota | Marah pada kota yang membuat mereka pergi
+? Apa yang mulai dilakukan beberapa daerah? | *Melestarikan desa-desa tradisional | Membongkar semua rumah tua di desa | Melarang penduduk pindah ke kota | Membangun bandara di setiap desa
 
 @ h6-05 | 慢下来的勇气 | Keberanian untuk melambat
 ! 懒惰 | lǎnduò | malas
@@ -138,6 +138,6 @@
 这些看似“浪费”的时间，往往能让我们重新找回生活的节奏。 | Waktu-waktu yang tampak "terbuang" ini sering kali justru membuat kita menemukan kembali irama hidup.
 在人人都在奔跑的时代，敢于慢下来，也许需要更大的勇气。 | Di zaman ketika semua orang berlari, berani melambat mungkin membutuhkan keberanian yang lebih besar.
 ! 奔跑 | bēnpǎo | berlari kencang
-? Apa akibat waktu yang dihemat menurut teks? | *Orang justru semakin cemas | Orang menjadi lebih santai | Orang lebih sehat | Orang lebih kaya
-? Apa yang ditemukan para psikolog? | *Otak mudah letih dan konsentrasi menurun | Kecepatan membuat orang pintar | Video pendek baik untuk otak | Orang butuh tidur lebih sedikit
-? Menurut penulis, melambat itu... | *Bukan berarti malas, justru butuh keberanian | Tanda kemalasan | Membuat tertinggal | Tidak mungkin dilakukan
+? Apa akibat waktu yang dihemat menurut teks? | *Orang justru semakin cemas | Orang menjadi jauh lebih santai | Orang menjadi lebih sehat dan bugar | Orang menjadi lebih kaya dari dulu
+? Apa yang ditemukan para psikolog? | *Otak mudah letih dan konsentrasi menurun | Kecepatan membuat orang semakin pintar | Video pendek baik untuk melatih otak | Orang kini butuh waktu tidur lebih sedikit
+? Menurut penulis, melambat itu... | *Bukan berarti malas, justru butuh keberanian | Tanda kemalasan yang harus segera diubah | Membuat kita tertinggal dari orang lain | Tidak mungkin dilakukan di kota besar
