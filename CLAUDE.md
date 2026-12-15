@@ -92,6 +92,10 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 
 ## Latihan, ujian, widget
 
+- Kata sering salah: `web/lib/hard.js` (murni, dites di `test/hard.test.js`). Jawaban yang dinilai (Belajar, Tes, Dengar,
+  Nada, Tulis, "Lagi"/"Baik"/"Mudah" di Ulasan) lewat `noteAnswer()` mengisi `miss` dan `okrun` kartu (ikut `PROGRESS`, jadi
+  ikut sinkron dan bertahan saat set diperbarui). Mode Kartu tidak dihitung. Set maya `#deck/sulit` (`hardDeck()`) memakai
+  objek kartu yang sama, jadi semua mode bisa dipakai di sana.
 - Susun kalimat dan Dikte memakai kalimat `readings.json` lewat `web/lib/sentence.js`; Ujian HSK memakai
   `dict.json` lewat `web/lib/exam.js`. Keduanya murni dan dites di `test/`.
 - Simulasi HSK 3.0: `web/lib/mock.js` (`FORMAT` berisi jumlah soal per bagian dan waktu; ubah di sana bila format

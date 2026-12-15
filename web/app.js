@@ -15,6 +15,7 @@ import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
 import { storySentences, meaningChoices } from './lib/listen.js';
 import { buildQuiz, gapWords, QUIZ_SIZE } from './lib/grammar.js';
 import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
+import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 
 const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
@@ -62,7 +63,11 @@ function save() {
 }
 saveQuiet();
 
-const deckById = (id) => S.decks.find((d) => d.id === id);
+// "Kata sering salah" is a set made on the spot from the hard cards of every set (the same card objects,
+// so progress made there counts in their own sets too).
+const HARD_ID = 'sulit';
+const hardDeck = () => ({ id: HARD_ID, title: 'Kata sering salah', desc: '', virtual: true, cards: hardCards(S.decks.flatMap((d) => d.cards)) });
+const deckById = (id) => (id === HARD_ID ? hardDeck() : S.decks.find((d) => d.id === id));
 const pool = (d) => (d.onlyStar && d.cards.some((c) => c.star) ? d.cards.filter((c) => c.star) : d.cards);
 const allCards = () => S.decks.flatMap((d) => d.cards);
 
@@ -313,7 +318,7 @@ function route() {
   const deck = id && id !== 'all' ? deckById(id) : null;
   if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik', 'tb', 'tbp', 'tbq'].includes(name)) { location.replace('#'); return; }
   window.scrollTo(0, 0);
-  const views = { mine: mineView, library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView };
+  const views = { mine: mineView, library: libraryView, deck: (d) => (d.virtual ? hardView(d) : deckView(d)), edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView };
   studyNow = STUDY.includes(name);
   document.body.classList.toggle('study', studyNow);
   if (S.welcome && !name) { welcomeView(); drawTabs('welcome'); return; }
@@ -465,6 +470,7 @@ function deckRow(d, strip = false) {
 
 /** Remembers the last few opened decks for "Terakhir dibuka" on the home page. */
 function markRecent(d) {
+  if (d.virtual) return;
   S.recent = [d.id, ...(S.recent || []).filter((x) => x !== d.id && deckById(x))].slice(0, 8);
   saveQuiet();
 }
@@ -517,7 +523,8 @@ function homeView() {
         <div><b>${due}</b><span>perlu diulas</span></div>
         <div><b>${mastered}<small>/${cards.length}</small></b><span>dikuasai</span></div></div>
       ${goalHtml()}
-      ${due + fresh ? `<a class="btn primary wide review-cta" href="#review/all">${due ? `Ulas sekarang: ${due} kartu${fresh ? ` dan ${fresh} kata baru` : ''}` : `Pelajari ${fresh} kata baru`}</a>` : ''}
+      ${(() => { const n = hardDeck().cards.length; return n ? `<a class="hardrow" href="#deck/${HARD_ID}"><span class="fmark">错</span><span><b>${n} kata sering salah</b><small>Latih sampai ${HARD_CLEAR} kali benar berturut-turut</small></span>${icon('right')}</a>` : ''; })()}
+      ${due + fresh ? `<a class="btn primary wide review-cta" href="#review/all">${due ? `Ulas ${due} kartu${fresh ? ` + ${fresh} kata baru` : ''}` : `Pelajari ${fresh} kata baru`}</a>` : ''}
     </section>
     ${!S.decks.length ? `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Tambahkan set HSK dari Pustaka, buat set sendiri, atau tempelkan daftar kata dari Quizlet atau Knowt.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>`
       : `<h2 class="sec">${few ? 'Set saya' : 'Lanjutkan belajar'}</h2><div class="hscroll">${(few ? S.decks : pick).map(deckCard).join('')}</div>
@@ -546,6 +553,32 @@ function mineView(_, arg) {
     <div class="tools levels tabs" role="navigation" aria-label="Folder">${chip('', S.decks.length)}${groups.map(([g, ds]) => chip(g, ds.length)).join('')}</div>
     ${!S.decks.length ? '<div class="empty"><p>Belum ada set. Tambahkan dari Pustaka atau buat set sendiri.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>'
       : cur ? section(cur) : groups.map(section).join('')}
+  </div>`;
+}
+
+/* ---------- kata sering salah ---------- */
+
+function hardView(d) {
+  const n = d.cards.length;
+  const mode = (href, ic, title, sub) => `<a class="mode" href="${href}">${icon(ic)}<span>${title}</span><small>${sub}</small></a>`;
+  const from = (c) => S.decks.find((x) => x.cards.includes(c));
+  app.innerHTML = `${top(d.title, { back: '#' })}
+  <div class="page">
+    <p class="dmeta">Kata yang sudah dua kali atau lebih salah dijawab di Belajar, Tes, Dengar, Nada, Tulis, atau "Lagi" di Ulasan.
+      Sebuah kata keluar dari daftar ini setelah dijawab benar ${HARD_CLEAR} kali berturut-turut.</p>
+    ${n ? `<a class="btn primary wide start" href="#learn/${HARD_ID}">${icon('learn')} Latih kata sulit<small>${n} kata</small></a>
+    <h2 class="sub">Mode lain</h2>
+    <div class="modes">
+      ${mode(`#test/${HARD_ID}`, 'test', 'Tes', 'Soal campuran dengan nilai')}
+      ${mode(`#listen/${HARD_ID}`, 'ear', 'Dengar', 'Menyimak, lalu memilih kata')}
+      ${mode(`#flash/${HARD_ID}`, 'cards', 'Kartu', 'Membalik kartu')}
+      ${mode(`#write/${HARD_ID}`, 'pen', 'Tulis', 'Urutan goresan hanzi')}
+    </div>
+    <div class="sec"><h2>Daftar kata (${n})</h2><ul class="terms">${d.cards.map((c) => `<li>
+      <a class="wrow" href="${wordHref(String(c.h).trim())}"><span class="h">${hz(c)}</span><span class="p">${py(c.p)}</span><div class="m">${esc(c.m)}</div>
+      <div class="m hardmeta">Salah ${c.miss}× · benar berturut-turut ${c.okrun || 0} dari ${HARD_CLEAR}${from(c) ? ` · ${esc(from(c).title)}` : ''}</div></a>
+      <div class="row">${sayBtn(c.h, undefined, c.p)}</div></li>`).join('')}</ul></div>`
+    : `<div class="empty card"><div class="tzg"><span>好</span></div><p><b>Belum ada kata sering salah.</b><br>Kata yang dua kali salah dijawab akan dikumpulkan di sini supaya bisa dilatih khusus.</p><a class="btn primary" href="#">Kembali ke beranda</a></div>`}
   </div>`;
 }
 
@@ -1080,6 +1113,7 @@ function learnView(d) {
       $$('.opt').forEach((x) => { x.disabled = true; if (x.dataset.id === c.id) x.classList.add('right'); });
       if (!ok) b.classList.add('wrong');
       c.lv = ok ? 1 : 0;
+      noteAnswer(c, ok);
       if (ok) say(c.h, c.p);
       studied(ok ? 1 : 0, 1); save();
       feedback(ok, c);
@@ -1101,6 +1135,8 @@ function learnView(d) {
       answered = true;
       const ok = pinyinMatches(val, c.p, { strictTones: S.set.strict });
       c.lv = ok ? 2 : 1;
+      beforeOver = { miss: c.miss, okrun: c.okrun };
+      noteAnswer(c, ok);
       say(c.h, c.p);
       studied(ok ? 1 : 0, 1); save();
       $('#f').hidden = true;
@@ -1109,11 +1145,16 @@ function learnView(d) {
     $('#f').addEventListener('submit', (e) => { e.preventDefault(); if (input.value.trim()) grade(input.value); });
     $('#idk').addEventListener('click', () => grade(''));
   };
+  let beforeOver = null; // a typed answer's "Jawaban saya benar" undoes its wrong mark
   const feedback = (ok, c, typed = '', canOverride = false) => {
     $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? 'Benar!' : typed ? `Kurang tepat. Jawaban Anda: ${esc(typed)}` : 'Belum tepat.'}
       <span class="ans"><span class="hz" style="font-size:22px">${hz(c)}</span> ${py(c.p)}: ${esc(c.m)}</span></div>
       <div class="row" style="margin-top:10px">${canOverride ? '<button type="button" class="btn ghost" id="over">Jawaban saya benar</button>' : ''}<button type="button" class="btn primary grow" id="cont">Lanjut</button></div>`;
-    $('#over')?.addEventListener('click', () => { c.lv = 2; save(); i++; next(); });
+    $('#over')?.addEventListener('click', () => {
+      c.lv = 2;
+      if (beforeOver) { Object.assign(c, beforeOver); noteAnswer(c, true); }
+      save(); i++; next();
+    });
     $('#cont').addEventListener('click', () => { i++; next(); });
     $('#cont').focus();
   };
@@ -1204,6 +1245,7 @@ function testView(d) {
       else ok = meaningMatches(v, q.c.m);
       if (ok) right++;
       if (!ok && q.c.lv >= 2) q.c.lv = 1;
+      noteAnswer(q.c, ok);
       return { q, ok, v };
     });
     studied(right, qs.length); save();
@@ -1272,8 +1314,16 @@ function drillHead(k, n, right) {
   return `<div class="progress"><i style="width:${(k / n) * 100}%"></i></div>
     <div class="lvl"><span><b>${k + 1 > n ? n : k + 1}</b> dari ${n}</span>·<span><b>${right}</b> benar</span></div>`;
 }
+/** Counts a graded answer towards "Kata sering salah" (web/lib/hard.js). */
+function noteAnswer(c, ok) {
+  const r = markAnswer(c, ok);
+  if (r.miss || c.miss) Object.assign(c, r);
+  // A word missed again and again is not "dikuasai", so Belajar asks it again.
+  if (r.miss >= 2 && c.lv >= 2) c.lv = 1;
+}
 /** A wrong answer in any drill sends a mastered card back to "recognised" in Belajar. */
 function drillMark(c, ok) {
+  noteAnswer(c, ok);
   if (!ok && c.lv >= 2) c.lv = 1;
   studied(ok ? 1 : 0, 1); save();
 }
@@ -1573,6 +1623,7 @@ function reviewView(d) {
   const rate = (r) => {
     const c = queue.shift();
     Object.assign(c, schedule(c, r));
+    if (r !== 1) noteAnswer(c, r > 1);
     if (r === 0) queue.splice(Math.min(3, queue.length), 0, c); else doneCount++;
     const owner = S.decks.find((x) => x.cards.includes(c));
     if (owner) owner.starter = false;

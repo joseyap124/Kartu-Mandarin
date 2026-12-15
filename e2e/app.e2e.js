@@ -1013,3 +1013,30 @@ test('first run: pick a level and a daily goal, the level is added and the examp
   assert.deepEqual(errors, []);
   await page.close();
 });
+
+test('kata sering salah: a wrong answer is counted, two put the word on the list, which can be practised', async () => {
+  const { page, errors } = await open();
+  await stubSpeech(page);
+  const id = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].id);
+  await page.goto(`${URL}#learn/${id}`);
+  for (let k = 0; k < 10; k++) {
+    await page.locator('.opt').first().click();
+    if (await page.locator('.opt.wrong').count()) break;
+    await page.locator('#cont').click();
+  }
+  const missed = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].cards.filter((c) => c.miss === 1).length);
+  assert.equal(missed, 1);
+  await page.goto(URL);
+  assert.equal(await page.locator('.hardrow').count(), 0, 'one miss is not enough');
+  await page.evaluate(() => { const S = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); S.decks[0].cards.find((c) => c.miss === 1).miss = 2; localStorage.setItem('kartu-mandarin.v1', JSON.stringify(S)); });
+  await page.reload();
+  await page.waitForSelector('.hardrow');
+  assert.match(await page.locator('.hardrow').innerText(), /1 kata sering salah/);
+  await page.locator('.hardrow').click();
+  await countIsN(page, '.terms li', 1);
+  await noOverflow(page);
+  await shot(page, '30-sulit');
+  await page.locator('a.start').click();
+  await page.waitForSelector('.prompt');
+  assert.deepEqual(errors, []);
+});

@@ -3,7 +3,7 @@
 import { makeCard, makeDeck } from './decks.js';
 import { numToMark } from './pinyin.js';
 
-export const PROGRESS = ['lv', 'star', 'reps', 'ivl', 'ease', 'due', 'lapses'];
+export const PROGRESS = ['lv', 'star', 'reps', 'ivl', 'ease', 'due', 'lapses', 'miss', 'okrun'];
 
 /** Checks one set file; returns a list of problems (empty when it is fine). */
 export function validateDeckFile(file) {
