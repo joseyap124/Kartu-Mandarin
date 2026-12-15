@@ -15,9 +15,9 @@
 奶奶说：“他小时候是一个很好玩儿的小孩儿。” | Nenek berkata, "Waktu kecil dia anak yang sangat lucu."
 ! 北京 | Běijīng | Beijing
 ! 大山 | Dàshān | Dashan (nama orang)
-? Siapa yang datang ke Beijing hari Sabtu ini? | *Kakek dan nenek Xiao Yue | Orang tua Ani | Guru Wang | Da Wen
+? Siapa yang datang ke Beijing hari Sabtu ini? | *Kakek dan nenek Xiao Yue | Ayah dan ibu Ani dari Indonesia | Guru Wang dan suaminya | Da Wen dan kakaknya
 ? Apa marga kakek? | *Wang | Ani | Dashan | Tidak punya marga
-? Siapa ayah Xiao Yue? | *Anak laki-laki kakek dan nenek | Suami Guru Wang yang lain | Da Wen | Tidak disebutkan
+? Siapa ayah Xiao Yue? | *Anak laki-laki kakek dan nenek | Teman lama kakek dari Shanghai | Da Wen, teman sekelas Ani | Tidak disebutkan dalam cerita
 
 @ b2-02 | 头疼 | Sakit kepala
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -30,7 +30,7 @@
 药店的医生说：“你要多休息，眼睛也要休息，别一直看手机。” | Dokter di apotek berkata, "Kamu harus banyak istirahat, matamu juga harus istirahat, jangan terus-menerus melihat ponsel."
 吃了药，安妮睡了一会儿，就舒服多了。 | Setelah minum obat, Ani tidur sebentar dan merasa jauh lebih baik.
 ! 一直 | yìzhí | terus-menerus
-? Mengapa Ani sangat lelah? | *Ia belajar sampai larut setiap hari | Ia berolahraga | Ia bekerja | Ia bepergian jauh
+? Mengapa Ani sangat lelah? | *Ia belajar sampai larut setiap hari | Ia berolahraga setiap pagi | Ia bekerja di malam hari | Ia baru saja bepergian jauh
 ? Di mana apoteknya? | *Di sebelah sekolah | Di depan rumah | Di dalam rumah sakit | Di dekat bandara
 
 @ b2-03 | 在饭馆点菜 | Memesan makanan di rumah makan
@@ -60,7 +60,7 @@
 安妮也笑了：“太好了，谢谢你！” | Ani juga tertawa: "Bagus sekali, terima kasih!"
 ! 找不到 | zhǎo bu dào | tidak bisa menemukan
 ! 放 | fàng | menaruh
-? Apa yang dicari Ani? | *Jam tangan | Tas | Ponsel | Celana
+? Apa yang dicari Ani? | *Jam tangan | Tas sekolah | Ponsel lama | Celana
 ? Di mana jam tangan itu ternyata? | *Di celana Ani | Di kamar mandi | Di atas tempat tidur | Di dalam tas
 
 @ b2-05 | 生日快乐 | Selamat ulang tahun
@@ -96,7 +96,7 @@
 ! 房子 | fángzi | rumah
 ! 杯 | bēi | cangkir, gelas (kata satuan)
 ? Sudah berapa kali Da Wen ke Tembok Besar? | *Tiga kali | Sekali | Dua kali | Belum pernah
-? Berapa orang yang datang setiap hari? | *Lebih dari dua puluh ribu | Dua ribu | Dua ratus | Dua juta
+? Berapa orang yang datang setiap hari? | *Lebih dari dua puluh ribu | Sekitar dua ribu orang | Kurang dari dua ratus | Dua juta orang
 
 @ b2-07 | 商场在哪儿？ | Di mana mal?
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -129,8 +129,8 @@
 ! 放假 | fàngjià | libur
 ! 怕 | pà | takut
 ! 博物馆 | bówùguǎn | museum
-? Bagaimana mereka pergi ke bandara? | *Kereta bawah tanah lalu bus | Taksi | Mobil Tuan Wang | Berjalan kaki
-? Pukul berapa pesawatnya terbang? | *Pukul sembilan | Pukul delapan | Pukul sepuluh | Pukul tujuh
+? Bagaimana mereka pergi ke bandara? | *Kereta bawah tanah lalu bus | Naik taksi dari rumah | Diantar mobil Tuan Wang | Bus lalu kereta bawah tanah
+? Pukul berapa pesawatnya terbang? | *Pukul sembilan | Pukul delapan | Pukul sepuluh pagi | Pukul tujuh
 
 @ b2-09 | 快要考试了 | Sebentar lagi ujian
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -162,7 +162,7 @@
 ! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
 ! 画儿 | huàr | gambar, lukisan
 ! 张 | zhāng | lembar (kata satuan)
-? Apa hobi Da Wen? | *Basket dan sepak bola | Berenang | Menari | Menggambar
+? Apa hobi Da Wen? | *Basket dan sepak bola | Berenang dan berlari | Menari dan menggambar | Bermain tenis dan menyanyi
 ? Apa yang digambar Xiao Yue? | *Ani sedang berlari | Da Wen bermain bola | Kucingnya | Sekolahnya
 
 @ b2-11 | 这个词是什么意思？ | Apa arti kata ini?
@@ -181,7 +181,7 @@
 ! 美子 | Měizǐ | Miko (nama orang)
 ! 不好意思 | bù hǎoyìsi | malu, sungkan
 ? Dari mana teman sekelas yang baru? | *Jepang | Indonesia | Tiongkok | Korea
-? Apa yang dilupakan Ani? | *Nama teman barunya | Arti sebuah kata | Bukunya | Jam pelajaran
+? Apa yang dilupakan Ani? | *Nama teman barunya | Arti sebuah kata baru | Buku pelajarannya | Jam mulai pelajaran
 
 @ b2-12 | 帮忙搬东西 | Membantu memindahkan barang
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -230,7 +230,7 @@
 他们经常这样一起学习，快要到晚上了，雨还在下。 | Mereka sering belajar bersama seperti ini; sebentar lagi malam, hujan masih turun.
 ! 难过 | nánguò | sedih
 ? Mengapa Ani tidak keluar? | *Karena hujan | Karena sakit | Karena ujian | Karena lelah
-? Di mana Da Wen ketika Ani menyuruhnya datang? | *Sudah di jalan | Di rumah | Di sekolah | Di mal
+? Di mana Da Wen ketika Ani menyuruhnya datang? | *Sudah di jalan | Masih di rumah | Di sekolah | Di mal bersama Miko
 
 @ b2-15 | 春天来了 | Musim semi tiba
 ! 安妮 | Ānnī | Ani (nama orang)

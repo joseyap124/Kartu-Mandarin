@@ -17,7 +17,7 @@
 安妮说：“没事，没事！” | Ani berkata, "Tidak apa-apa, tidak apa-apa!"
 ? Ani berasal dari mana? | *Indonesia | Tiongkok | Beijing | Tidak disebutkan
 ? Siapa yang menelepon Ani? | *Guru Wang | Wanita yang ia temui | Ibunya | Temannya
-? Apa kata Guru Wang di telepon? | *Maaf, saya terlambat | Terima kasih | Sampai jumpa | Selamat datang
+? Apa kata Guru Wang di telepon? | *Maaf, saya terlambat | Terima kasih banyak, Ani | Sampai jumpa di sekolah | Selamat datang di Beijing
 
 @ b1-02 | 王老师的家 | Keluarga Guru Wang
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -46,8 +46,8 @@
 在医院，医生说：“没事，你要多喝水，多休息。” | Di rumah sakit, dokter berkata, "Tidak apa-apa, kamu harus banyak minum air dan banyak istirahat."
 下午，安妮在家睡觉。 | Sore hari, Ani tidur di rumah.
 小月说：“安妮，你的病明天会好吗？” | Xiao Yue berkata, "Ani, besok sakitmu akan sembuh?"
-? Ke mana Ani pergi pagi itu? | *Ke rumah sakit | Ke sekolah | Ke toko | Ke restoran
-? Apa kata dokter? | *Banyak minum air dan istirahat | Tidak boleh makan | Harus ke sekolah | Harus tidur di rumah sakit
+? Ke mana Ani pergi pagi itu? | *Ke rumah sakit | Ke sekolah bersama Xiao Yue | Ke toko obat | Ke restoran dekat rumah
+? Apa kata dokter? | *Banyak minum air dan istirahat | Tidak boleh makan apa pun hari ini | Harus pergi ke sekolah | Harus tidur di rumah sakit
 
 @ b1-04 | 好吃的中国菜 | Masakan Tiongkok yang enak
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -71,8 +71,8 @@
 她的衣服都在房间里。 | Semua bajunya ada di dalam kamar.
 今天很冷，安妮穿了很多衣服。 | Hari ini dingin sekali, Ani memakai banyak baju.
 她说：“我很喜欢住在这里，这里的东西都很好。” | Dia berkata, "Aku sangat suka tinggal di sini, barang-barang di sini semuanya bagus."
-? Apa yang ada di atas meja? | *Sebuah gelas dan banyak buku | Dua kursi | Baju | Ponsel
-? Mengapa Ani memakai banyak baju? | *Karena hari ini dingin | Karena ia sakit | Karena ia mau keluar | Karena bajunya baru
+? Apa yang ada di atas meja? | *Sebuah gelas dan banyak buku | Dua kursi | Semua baju Ani | Sebuah komputer dan banyak apel
+? Mengapa Ani memakai banyak baju? | *Karena hari ini dingin | Karena ia sedang sakit flu | Karena ia mau keluar rumah | Karena bajunya baru dibeli
 
 @ b1-06 | 安妮的一天 | Sehari bersama Ani
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -87,7 +87,7 @@
 她不知道。她现在要多学习！ | Dia tidak tahu. Sekarang dia harus banyak belajar!
 ! 印尼 | Yìnní | Indonesia
 ! 北京 | Běijīng | Beijing
-? Pukul berapa Ani bangun? | *Setengah tujuh | Tujuh | Delapan | Enam
+? Pukul berapa Ani bangun? | *Pukul setengah tujuh | Pukul tujuh tepat | Pukul delapan pagi | Pukul enam lewat sepuluh
 ? Berapa lama Ani belajar pada sore hari? | *Dua jam | Satu jam | Tiga jam | Setengah jam
 ? Kapan Ani bisa bangun agak siang? | *Hari Minggu | Hari Senin | Setiap hari | Tidak pernah
 
@@ -116,7 +116,7 @@
 桌子上边是汉语书，下边是英文书。 | Di atas meja ada buku bahasa Mandarin, di bawah ada buku bahasa Inggris.
 那边还有一个小店，可以喝茶。 | Di sebelah sana juga ada sebuah toko kecil, bisa minum teh.
 ! 英文 | Yīngwén | bahasa Inggris
-? Di mana letak toko buku? | *Di belakang pertokoan, di depan bioskop | Di depan pertokoan | Di dalam bioskop | Di sebelah sekolah
+? Di mana letak toko buku? | *Di belakang pertokoan, di depan bioskop | Di depan pertokoan | Di dalam bioskop | Di sebelah sekolah, dekat supermarket
 ? Buku apa yang ada di bawah meja? | *Buku bahasa Inggris | Buku bahasa Mandarin | Buku Tiongkok | Tidak ada buku
 
 @ b1-09 | 坐火车去玩 | Naik kereta untuk jalan-jalan
@@ -132,7 +132,7 @@
 ! 火车站 | huǒchēzhàn | stasiun kereta
 ! 还是 | háishi | atau (dalam pertanyaan)
 ? Bagaimana mereka pergi ke stasiun? | *Naik taksi | Tuan Wang menyetir | Naik pesawat | Berjalan kaki
-? Berapa lama Ani naik pesawat ke Tiongkok? | *Tujuh jam | Enam jam | Satu jam | Dua jam
+? Berapa lama Ani naik pesawat ke Tiongkok? | *Tujuh jam | Enam jam | Satu jam | Dua belas jam
 
 @ b1-10 | 学汉字 | Belajar hanzi
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -147,7 +147,7 @@
 晚上，小月和安妮在家学习。 | Malam hari, Xiao Yue dan Ani belajar di rumah.
 小月说：“我是你的小老师！” | Xiao Yue berkata, "Aku guru kecilmu!"
 ! 北京 | Běijīng | Beijing
-? Pukul berapa kelas Ani selesai? | *Pukul dua belas | Pukul delapan | Pukul sepuluh | Pukul satu
+? Pukul berapa kelas Ani selesai? | *Pukul dua belas | Pukul delapan | Pukul sepuluh pagi | Pukul satu siang
 ? Siapa yang menyebut dirinya "guru kecil"? | *Xiao Yue | Guru Wang | Ani | Tuan Wang
 
 @ b1-11 | 在超市买东西 | Berbelanja di supermarket
@@ -177,7 +177,7 @@
 猫想回家喝热水。 | Kucingnya mau pulang dan minum air hangat.
 ! 一样 | yíyàng | sama
 ! 常常 | chángcháng | sering
-? Bagaimana cuaca di Indonesia menurut cerita? | *Panas dan sering hujan | Dingin dan bersalju | Sejuk | Kering
+? Bagaimana cuaca di Indonesia menurut cerita? | *Panas dan sering hujan | Dingin dan sering turun salju | Sejuk sepanjang tahun | Kering dan jarang hujan
 ? Siapa yang tidak suka salju? | *Kucing | Anjing | Ani | Xiao Yue
 
 @ b1-13 | 给妈妈打电话 | Menelepon ibu
@@ -193,8 +193,8 @@
 ! 王 | Wáng | Wang (nama marga)
 ! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
 ! 北京 | Běijīng | Beijing
-? Apa pesan ibu kepada Ani? | *Pakai banyak baju, jangan sakit | Cepat pulang | Belajar yang rajin | Jangan menonton film
-? Apa yang dilakukan Ani sekarang? | *Menonton film di komputer | Menonton televisi | Tidur | Belajar hanzi
+? Apa pesan ibu kepada Ani? | *Pakai banyak baju, jangan sakit | Cepat pulang ke Indonesia | Belajar yang rajin setiap hari | Jangan menonton film
+? Apa yang dilakukan Ani sekarang? | *Menonton film di komputer | Menonton televisi | Tidur lebih awal | Belajar menulis hanzi
 
 @ b1-14 | 认识新同学 | Berkenalan dengan teman sekelas baru
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -211,7 +211,7 @@
 ! 印尼 | Yìnní | Indonesia
 ! 地方 | dìfang | tempat
 ? Dari mana asal Da Wen? | *Tiongkok | Indonesia | Tidak disebutkan | Beijing
-? Apa ajakan Da Wen? | *Melihat tempat-tempat seru hari Minggu | Belajar hanzi bersama | Makan di restoran | Menonton film
+? Apa ajakan Da Wen? | *Melihat tempat-tempat seru hari Minggu | Belajar hanzi bersama di perpustakaan | Makan di restoran hari Sabtu | Menonton film di bioskop
 
 @ b1-15 | 星期天很忙 | Hari Minggu yang sibuk
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -226,7 +226,7 @@
 她说：“明天见，大文！” | Dia berkata, "Sampai jumpa besok, Da Wen!"
 ! 地方 | dìfang | tempat
 ! 就 | jiù | (penegas) sudah, langsung
-? Di mana Ani menemui Da Wen? | *Di depan sekolah | Di restoran | Di rumah | Di toko buku
+? Di mana Ani menemui Da Wen? | *Di depan sekolah | Di restoran dekat sekolah | Di rumah Guru Wang | Di toko buku
 ? Pukul berapa Ani pulang? | *Pukul lima sore | Pukul tujuh pagi | Pukul dua belas | Pukul sepuluh malam
 
 @ b1-16 | 新衣服 | Baju baru
@@ -239,8 +239,8 @@
 现在安妮很忙，学习的东西很多，玩的时间很少。 | Sekarang Ani sangat sibuk; yang harus dipelajari banyak, waktu bermain sedikit.
 她觉得北京很好玩儿，她很高兴。 | Dia merasa Beijing sangat menyenangkan, dia senang.
 ! 北京 | Běijīng | Beijing
-? Menurut Xiao Yue, bagaimana ukuran bajunya? | *Pas, tidak besar dan tidak kecil | Terlalu besar | Terlalu kecil | Tidak cocok
-? Bagaimana perasaan Ani di Beijing? | *Senang | Sedih | Bosan | Takut
+? Menurut Xiao Yue, bagaimana ukuran bajunya? | *Pas, tidak besar dan tidak kecil | Terlalu besar | Agak kecil, tetapi cantik | Tidak cocok dengan warnanya
+? Bagaimana perasaan Ani di Beijing? | *Senang | Sedih | Bosan | Kesepian
 
 @ b1-17 | 你们去哪儿？ | Kalian mau ke mana?
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -254,7 +254,7 @@
 安妮说：“都很好看。你还想要哪些书？” | Ani berkata, "Semuanya bagus. Kamu masih mau buku yang mana lagi?"
 小月说：“不要了，我们回家吧！” | Xiao Yue berkata, "Sudah cukup, ayo kita pulang!"
 ? Ke mana Ani dan Da Wen pergi? | *Ke toko buku | Ke supermarket | Ke sekolah | Ke bioskop
-? Mengapa Xiao Yue awalnya ragu ikut? | *Ia tidak bisa membaca buku-buku itu | Ia sakit | Ia tidak punya uang | Ia harus sekolah
+? Mengapa Xiao Yue awalnya ragu ikut? | *Ia tidak bisa membaca buku-buku itu | Ia sedang sakit dan harus istirahat | Ia tidak punya uang | Ia harus pergi ke sekolah
 
 @ b1-18 | 谁的猫？ | Kucing siapa?
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -269,8 +269,8 @@
 女士说：“谢谢你们！你们怎么样？要_不要来我家喝茶？” | Wanita itu berkata, "Terima kasih! Bagaimana kalau kalian mampir ke rumah saya untuk minum teh?"
 安妮说：“谢谢您，太晚了，我们要回家，再见！” | Ani berkata, "Terima kasih, sudah terlalu malam, kami harus pulang, sampai jumpa!"
 ! 位 | wèi | kata satuan sopan untuk orang
-? Kucing itu milik siapa? | *Seorang wanita | Xiao Yue | Ani | Da Wen
-? Mengapa Ani menolak ajakan minum teh? | *Sudah terlalu malam | Tidak suka teh | Sedang sakit | Harus ke sekolah
+? Kucing itu milik siapa? | *Seorang wanita | Xiao Yue | Da Wen | Penjual di toko buku
+? Mengapa Ani menolak ajakan minum teh? | *Sudah terlalu malam | Ia tidak suka minum teh | Ia sedang sakit | Ia harus pergi ke sekolah
 
 @ b1-19 | 我爱北京 | Aku cinta Beijing
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -286,6 +286,6 @@
 “我爱北京，我也爱我的新家！” | "Aku cinta Beijing, aku juga cinta keluarga baruku!"
 ! 印尼 | Yìnní | Indonesia
 ! 每天 | měi tiān | setiap hari
-? Di mana Tuan Wang bekerja? | *Di sebuah perusahaan besar | Di sekolah | Di rumah sakit | Di toko buku
+? Di mana Tuan Wang bekerja? | *Di sebuah perusahaan besar | Di sekolah dasar Xiao Yue | Di rumah sakit | Di toko buku
 ? Lagu apa yang dinyanyikan Ani? | *Lagu Indonesia | Lagu Tiongkok | Lagu anak-anak | Tidak disebutkan
-? Apa yang mereka lakukan setelah bernyanyi? | *Menonton film | Pulang | Makan malam | Minum teh
+? Apa yang mereka lakukan setelah bernyanyi? | *Menonton film | Pulang ke rumah | Makan malam bersama | Minum teh

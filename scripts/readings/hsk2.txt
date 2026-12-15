@@ -26,8 +26,8 @@
 八点半我们到了机场。 | Pukul setengah sembilan kami tiba di bandara.
 快要上飞机的时候，我给爸爸打电话说：“我们走了，再见！” | Ketika hampir naik pesawat, saya menelepon ayah dan berkata, "Kami berangkat, sampai jumpa!"
 ? Ke mana mereka akan berwisata? | *Shanghai | Beijing | Bandara | Rumah nenek
-? Di mana tiket pesawat dibeli? | *Secara daring | Di bandara | Di toko | Di sekolah
-? Pukul berapa mereka tiba di bandara? | *Setengah sembilan | Pukul tujuh | Pukul delapan | Pukul sembilan
+? Di mana tiket pesawat dibeli? | *Secara daring | Di loket bandara | Di toko dekat rumah | Di sekolah
+? Pukul berapa mereka tiba di bandara? | *Pukul setengah sembilan | Pukul setengah delapan | Pukul tujuh | Pukul sembilan lewat seperempat
 
 @ h2-03 | 我生病了 | Saya sakit
 昨天晚上我头疼，眼睛也不舒服。 | Tadi malam kepala saya sakit, mata saya juga tidak nyaman.
@@ -42,9 +42,9 @@
 我们在医院旁边的药店买了药。 | Kami membeli obat di apotek di sebelah rumah sakit.
 晚上我吃了药，睡了十个小时。 | Malam harinya saya minum obat dan tidur sepuluh jam.
 第二天我的身体就好了。 | Keesokan harinya badan saya sudah sehat.
-? Apa keluhan penulis? | *Sakit kepala dan lelah | Sakit perut | Sakit kaki | Batuk
-? Di mana mereka membeli obat? | *Di apotek di sebelah rumah sakit | Di supermarket | Di sekolah | Secara daring
-? Apa saran dokter? | *Minum obat, banyak minum air, tidur lebih awal | Berolahraga | Pergi ke sekolah | Makan lebih banyak
+? Apa keluhan penulis? | *Sakit kepala dan lelah | Sakit perut dan mual | Sakit kaki | Batuk dan demam
+? Di mana mereka membeli obat? | *Di apotek di sebelah rumah sakit | Di supermarket | Di apotek di dalam sekolah | Secara daring lewat ponsel
+? Apa saran dokter? | *Minum obat, banyak minum air, tidur lebih awal | Banyak berolahraga dan berlari setiap pagi | Pergi ke sekolah seperti biasa | Makan lebih banyak daging
 
 @ h2-04 | 奶奶的生日 | Ulang tahun nenek
 今天是奶奶的生日，她七十岁了。 | Hari ini ulang tahun nenek, beliau berusia tujuh puluh tahun.
@@ -71,6 +71,6 @@
 地铁站就在饭馆的后面，走路五分钟就到了。” | Stasiunnya tepat di belakang restoran itu, jalan kaki lima menit sudah sampai."
 大明说：“谢谢你！” | Daming berkata, "Terima kasih!"
 女孩儿笑着说：“不客气！” | Gadis itu berkata sambil tersenyum, "Sama-sama!"
-? Ke mana Daming ingin pergi? | *Pusat perbelanjaan | Restoran | Sekolah | Bandara
+? Ke mana Daming ingin pergi? | *Pusat perbelanjaan | Restoran besar di dekat stasiun | Sekolah | Bandara
 ? Setelah melihat restoran besar, Daming harus... | *Belok kiri | Belok kanan | Jalan lurus | Kembali
 ? Berapa lama berjalan kaki ke stasiun? | *Lima menit | Sepuluh menit | Dua menit | Setengah jam

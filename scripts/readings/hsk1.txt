@@ -14,7 +14,7 @@
 我很爱我的家。 | Saya sangat menyayangi keluarga saya.
 ? Apa pekerjaan ayah Xiao Ming? | *Dokter | Guru | Sopir | Pegawai kantor
 ? Di mana kakak perempuan Xiao Ming belajar? | *Di Beijing | Di sekolah dasar | Di rumah sakit | Di rumah
-? Berapa orang di keluarga Xiao Ming? | *Empat | Tiga | Lima | Dua
+? Berapa orang di keluarga Xiao Ming? | *Empat orang | Tiga orang | Lima orang | Enam orang
 
 @ h1-02 | 星期天 | Hari Minggu
 今天是星期天，天气很好。 | Hari ini hari Minggu, cuacanya bagus.
@@ -28,7 +28,7 @@
 妈妈问我：“你今天怎么样？” | Ibu bertanya kepada saya, "Bagaimana harimu hari ini?"
 我说：“很好，我很高兴！” | Saya menjawab, "Baik sekali, saya sangat senang!"
 ? Pukul berapa ia bangun? | *Pukul delapan | Pukul tujuh | Pukul sembilan | Pukul sepuluh
-? Apa yang ia makan siang hari? | *Jiaozi | Mi | Nasi | Roti
+? Apa yang ia makan siang hari? | *Jiaozi | Mi daging | Nasi goreng | Roti dan telur
 ? Apa yang ia lakukan pada malam hari? | *Menelepon ibu | Menonton film | Pergi ke supermarket | Membaca buku
 
 @ h1-03 | 我的好朋友 | Sahabat saya
@@ -58,7 +58,7 @@
 我们没有开车，我们坐出租车回家。 | Kami tidak membawa mobil, kami pulang naik taksi.
 ? Apa yang dimakan ayah? | *Mi | Nasi | Telur | Jiaozi
 ? Bagaimana mereka pulang? | *Naik taksi | Naik kereta | Menyetir mobil | Berjalan kaki
-? Bagaimana masakan di restoran itu? | *Enak dan tidak mahal | Enak tetapi mahal | Tidak enak | Dingin
+? Bagaimana masakan di restoran itu? | *Enak dan tidak mahal | Enak tetapi mahal | Tidak enak dan mahal | Murah tetapi tidak enak
 
 @ h1-05 | 我在中国学汉语 | Saya belajar bahasa Mandarin di Tiongkok
 ! 印度尼西亚 | Yìndùníxīyà | Indonesia
@@ -74,4 +74,4 @@
 明年我想去北京的大学读书。 | Tahun depan saya ingin kuliah di sebuah universitas di Beijing.
 ? Dari mana penulis berasal? | *Indonesia | Tiongkok | Beijing | Tidak disebutkan
 ? Kapan penulis beristirahat? | *Sabtu dan Minggu | Senin sampai Jumat | Setiap sore | Tidak pernah
-? Menurut penulis, hanzi itu... | *Agak banyak, tetapi ia suka menulisnya | Sangat mudah | Membosankan | Tidak penting
+? Menurut penulis, hanzi itu... | *Agak banyak, tetapi ia suka menulisnya | Sangat sedikit, jadi mudah dihafal | Terlalu banyak, jadi ia tidak suka | Tidak penting untuk dipelajari
