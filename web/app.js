@@ -1216,11 +1216,11 @@ function testView(d) {
         if (q.type === 'mc' || q.type === 'mcr') {
           return `<fieldset class="tq" data-k="${k}" style="margin:0">${n}<legend class="sr" style="display:none">Soal ${k + 1}</legend>
             <div class="prompt">${q.type === 'mc' ? `<span class="hz" style="font-size:40px">${hz(c)}</span>` : `<b style="font-size:20px">${esc(c.m)}</b>`}</div>
-            <div class="opts">${q.opts.map((o) => `<label class="opt"><input type="radio" name="q${k}" value="${esc(o.id)}" style="accent-color:var(--red)">${q.type === 'mc' ? esc(o.m) : `<span class="hz">${hz(o)}</span>`}</label>`).join('')}</div></fieldset>`;
+            <div class="opts">${q.opts.map((o) => `<label class="opt"><input type="radio" name="q${k}" value="${esc(o.id)}" style="accent-color:var(--accent)">${q.type === 'mc' ? esc(o.m) : `<span class="hz">${hz(o)}</span>`}</label>`).join('')}</div></fieldset>`;
         }
         if (q.type === 'tf') {
           return `<fieldset class="tq" data-k="${k}" style="margin:0">${n}<div class="row" style="font-size:20px"><span class="hz" style="font-size:36px">${hz(c)}</span><span class="muted">artinya</span><b>${esc(q.shown.m)}</b></div>
-            <div class="opts"><label class="opt"><input type="radio" name="q${k}" value="1" style="accent-color:var(--red)">Benar</label><label class="opt"><input type="radio" name="q${k}" value="0" style="accent-color:var(--red)">Salah</label></div></fieldset>`;
+            <div class="opts"><label class="opt"><input type="radio" name="q${k}" value="1" style="accent-color:var(--accent)">Benar</label><label class="opt"><input type="radio" name="q${k}" value="0" style="accent-color:var(--accent)">Salah</label></div></fieldset>`;
         }
         return `<div class="tq" data-k="${k}">${n}<div class="row"><span class="hz" style="font-size:36px">${hz(c)}</span>${q.type === 'py' ? `<span class="muted">${esc(c.m)}</span>` : py(c.p)}</div>
           <input type="text" name="q${k}" aria-label="Jawaban soal ${k + 1}" autocapitalize="off" spellcheck="false" placeholder="${q.type === 'py' ? 'pinyin, mis. ni3 hao3' : 'arti dalam bahasa Indonesia'}"></div>`;
@@ -1510,7 +1510,7 @@ function strokeData(ch) {
   }
   return strokeCache.get(ch);
 }
-const TONE_HEX = { light: ['#c8102e', '#d9600b', '#11743f', '#1d5fd1', '#7a706a'], dark: ['#ff6b6b', '#ffa94d', '#5fd385', '#78a9ff', '#a69c96'] };
+const TONE_HEX = { light: ['#b5179e', '#d9600b', '#11743f', '#1d5fd1', '#7a706a'], dark: ['#e879d9', '#ffa94d', '#5fd385', '#78a9ff', '#a69c96'] };
 function toneColor(tone) {
   const dark = document.documentElement.dataset.theme === 'dark'
     || (document.documentElement.dataset.theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
