@@ -80,7 +80,7 @@ menulis `web/grammar.json`. Daftar butir resmi (新版HSK考试大纲 2025, dari
 minimal satu pola. Contoh memakai kosakata sampai tingkat itu (jebakan pemotongan sama dengan Bacaan). Kata kunci
 ditulis dalam kurung siku `[...]`, dan setiap contoh membawa tiga pilihan salah yang **pasti salah**: bukan kalimat
 lain yang tetap gramatikal (mis. 很喜欢 untuk 都喜欢, 还去 untuk 再去, 是 + kata sifat yang bisa dibaca sebagai
-penegasan). Setelah mengubah, jalankan `python3 scripts/grammar.py`, `npm test`, dan `check-pinyin.js`.
+penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memeriksanya. Setelah mengubah, jalankan `python3 scripts/grammar.py`, `npm test`, dan `check-pinyin.js`.
 
 ## Latihan, ujian, widget
 

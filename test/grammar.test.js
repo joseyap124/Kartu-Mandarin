@@ -36,6 +36,7 @@ test('contoh: kata membentuk kalimat, kata kunci ada, jawaban = kata kunci', () 
       assert.equal(new Set(opts).size, opts.length, `${p.id}: pilihan ganda ${zh}`);
       assert.ok(!opts.includes(ans), `${p.id}: jawaban di antara pilihan salah ${zh}`);
       opts.forEach((o) => assert.equal(o.split('…').length, runs, `${p.id}: bentuk pilihan ${o} untuk ${zh}`));
+      opts.forEach((o) => assert.ok(!/[{}_\[\]]/.test(o), `${p.id}: tanda sumber di pilihan ${o}`));
     }
   }
 });

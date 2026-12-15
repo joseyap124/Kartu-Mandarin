@@ -1,0 +1,398 @@
+# Tata bahasa HSK 6. Daftar butir resmi: scripts/grammar/syllabus.json ("6"). Format: lihat scripts/grammar.py.
+# Penjelasan dan contoh ditulis sendiri, bukan salinan buku pelajaran.
+
+@ g6-01 | 超—、无—、准—、—化、—性、—型 | Awalan dan akhiran pembentuk kata
+& 0 1
+= 超 / 多 / 反 / 无 / 亚 / 准 + kata
+= kata + 化 / 式 / 型 / 性
+> Beberapa morfem bekerja seperti awalan: 超 (super, melampaui: 超市, 超大), 多 (multi: 多功能), 反 (anti, balik: 反作用), 无 (tanpa: 无线), 亚 (sub, peringkat kedua: 亚洲 asalnya, 亚军 juara kedua), 准 (calon, hampir: 准妈妈 calon ibu).
+> Akhiran 化 membentuk kata kerja "menjadi …" (城市化 urbanisasi, 现代化 modernisasi); 式 berarti gaya/cara (中式 gaya Tiongkok); 型 berarti tipe/ukuran (大型 berukuran besar); 性 membentuk kata benda sifat (代表性 sifat mewakili, 重要性 pentingnya).
+现在很多家庭都用[无]线网络。 | Sekarang banyak keluarga memakai jaringan nirkabel. | 反 | 准 | 亚
+她是一位[准]妈妈。 | Dia seorang calon ibu. | 亚 | 反 | 无
+城市[化]的速度越来越快。 | Laju urbanisasi semakin cepat. | 性 | 式 | 型
+这个例子很有代表[性]。 | Contoh ini sangat mewakili. | 化 | 式 | 型
+附近新开了一家大[型]超市。 | Di dekat sini baru dibuka supermarket besar. | 化 | 式 | 性
+! 型 | xíng | tipe, model
+
+@ g6-02 | 人家 | Kata ganti 人家
+& 2
+= 人家 = orang lain; dia/mereka (orang ketiga tertentu); saya (nada manja)
+> 人家 (rénjia) bisa berarti "orang lain" secara umum, orang ketiga yang sudah jelas dari konteks, atau dipakai pembicara untuk menyebut dirinya sendiri dengan nada manja atau kesal.
+> Jangan tertukar dengan 人家 (rénjiā) "rumah tangga, keluarga": 村里有几十户人家.
+[人家]都走了，你怎么还不走？ | Orang lain sudah pergi semua, kenapa kamu belum pergi?
+你别生气，[人家]不是故意的。 | Jangan marah, dia tidak sengaja.
+你怎么才来？[人家]等了你半天！ | Kenapa baru datang? Aku sudah menunggumu lama sekali!
+x 家人家 | 人人家 | 人家家
+! 人家 | rénjia | orang lain; dia; aku (manja)
+
+@ g6-03 | 串、滴、枝、扇、卷 | Kata satuan khusus HSK 6
+& 3
+= 一串 + buah/kunci; 一滴 + cairan; 一枝 + bunga/pena; 一扇 + pintu/jendela; 一卷 + gulungan; 第一卷 (jilid)
+> 串 untuk benda yang berderet satu untaian (葡萄、钥匙); 滴 untuk tetesan (水、眼泪); 枝 untuk benda bertangkai (花、笔); 扇 untuk daun pintu dan jendela.
+> 卷 punya dua bacaan: juǎn untuk gulungan (一卷纸 segulung kertas) dan juàn untuk jilid buku (第二卷).
+他买了一[串]葡萄。 | Dia membeli seuntai anggur. | 扇 | 枝 | 滴
+桌子上有一[滴]水。 | Di meja ada setetes air. | 扇 | 串 | 卷
+她手里拿着一[枝]花。 | Dia memegang setangkai bunga. | 扇 | 滴 | 卷
+请把那[扇]门关上。 | Tolong tutup pintu itu. | 枝 | 滴 | 串
+我买了两[卷{juǎn}]纸。 | Saya membeli dua gulung kertas. | 扇 | 滴 | 枝
+这套书一共有三[卷{juàn}]。 | Seri buku ini terdiri dari tiga jilid. | 扇 | 滴 | 串
+
+@ g6-04 | 番 | Kata satuan tindakan 番
+& 4
+= Kata kerja + (了) + 一番
+= 经过一番 + usaha
+> 番 menghitung tindakan yang memakan waktu dan tenaga, biasanya dengan 一番: 考虑了一番 (menimbang dengan saksama), 打扮了一番 (berdandan dengan teliti). Nuansanya lebih resmi daripada 一下.
+他认真地{de}考虑了一[番]。 | Dia menimbangnya dengan sungguh-sungguh.
+经过一[番]努力，他终于成功了。 | Setelah berusaha keras, akhirnya dia berhasil.
+她打扮了一[番]才出门。 | Dia berdandan dulu baru keluar rumah.
+x 张 | 条 | 本
+
+@ g6-05 | 特、异常、较为 | Keterangan derajat HSK 6
+& 5
+= 特 + sifat (lisan: sangat)
+= 异常 / 较为 + sifat (tulis)
+> 特 dalam percakapan berarti 特别: 今天特冷. 异常 berarti "luar biasa, tidak seperti biasanya" dan bernada tulis. 较为 sama dengan 比较 tetapi lebih resmi, biasanya diikuti sifat dua suku kata.
+今天[特]冷。 | Hari ini dingin sekali. | 时 | 持 | 特特
+今天天气[异常]炎热。 | Hari ini cuacanya luar biasa panas. | 常异 | 异 | 异常常
+这个方法[较为]简单。 | Cara ini relatif sederhana. | 为较 | 较是 | 比较为
+
+@ g6-06 | 净、一同、大都 | Keterangan cakupan HSK 6
+& 6
+= 净 + kata kerja (melulu, hanya)
+= 一同 + kata kerja (bersama-sama)
+= 大都 + predikat (sebagian besar)
+> 净 dalam percakapan berarti "melulu, cuma" dan sering bernada mengeluh: 你别净说别人. 一同 sama dengan 一起 tetapi lebih resmi. 大都 (dàdōu) berarti "sebagian besar".
+你别[净]说别人。 | Jangan melulu membicarakan orang lain. | 静 | 争 | 挣
+我们[一同]去吧。 | Mari kita pergi bersama. | 同一 | 一同起 | 一个同
+来参加的[大都{dàdōu}]是年轻人。 | Yang datang sebagian besar anak muda. | 都大 | 大是都 | 太都
+
+@ g6-07 | 一时、不时、仍旧、依旧、一向 | Keterangan waktu HSK 6
+& 7
+= 一时 + kata kerja (sesaat, untuk sementara)
+= 不时 + kata kerja (sesekali)
+= 仍旧 / 依旧 (tetap seperti semula)
+= 一向 (selalu, sejak dulu)
+> 一时 menyatakan keadaan sesaat: 我一时想不起来 (saya lupa sejenak). 不时 berarti "sesekali, dari waktu ke waktu".
+> 仍旧 dan 依旧 berarti "masih tetap seperti dulu"; 依旧 lebih bernada sastra. 一向 menyatakan kebiasaan sejak dulu sampai sekarang.
+我[一时]想不起他的名字。 | Saya sejenak tidak bisa mengingat namanya. | 时一 | 一是 | 一次时
+他[不时]看看{kan}手表。 | Dia sesekali melihat jam tangannya. | 时不 | 不是时 | 不时时
+多年过去了，这里[仍旧]没有变化。 | Bertahun-tahun berlalu, tempat ini tetap tidak berubah. | 旧仍 | 仍是旧 | 仍旧旧
+春天来了，湖水[依旧]那么清。 | Musim semi tiba, air danau masih tetap jernih. | 旧依 | 衣旧 | 依依旧
+他[一向]很准时。 | Dia selalu tepat waktu. | 向一 | 一像 | 一向向
+
+@ g6-08 | 一再、再三 | Berulang kali
+& 8
+= 一再 / 再三 + kata kerja
+> 一再 dan 再三 berarti "berkali-kali", menekankan bahwa tindakan diulang dengan sungguh-sungguh. 再三 juga bisa ditaruh sesudah kata kerja: 考虑再三.
+他[一再]提醒我别忘了带护照。 | Dia berkali-kali mengingatkan saya agar tidak lupa membawa paspor. | 再一 | 一在 | 一再再
+我[再三]考虑，还是决定不去了。 | Saya menimbang berkali-kali, akhirnya memutuskan tidak pergi. | 三再 | 再再三 | 在三
+
+@ g6-09 | 不禁、赶忙、特地、特意、偷偷 | Keterangan cara HSK 6
+& 9
+= 不禁 + kata kerja (tak tertahan)
+= 赶忙 + kata kerja (buru-buru)
+= 特地 / 特意 + kata kerja (sengaja, khusus)
+= 偷偷(地) + kata kerja (diam-diam)
+> 不禁 berarti tanpa sadar atau tak bisa menahan diri: 她不禁笑了. 赶忙 berarti segera, buru-buru. 特地 dan 特意 berarti "khusus untuk itu"; 特意 lebih menekankan niat. 偷偷 berarti diam-diam agar tidak diketahui.
+听到这个好消息，她[不禁]笑了。 | Mendengar kabar baik itu, dia tak kuasa menahan senyum. | 禁不 | 不进 | 不禁禁
+看到老师来了，他[赶忙]站了起来。 | Melihat guru datang, dia buru-buru berdiri. | 忙赶 | 赶 | 赶忙忙
+这是我[特地]为你做的。 | Ini saya buat khusus untukmu. | 地特 | 特的 | 特特地
+她[特意]来机场接我。 | Dia sengaja datang ke bandara menjemput saya. | 意特 | 特义 | 特意意
+孩子[偷偷]地{de}吃了一块糖。 | Anak itu diam-diam makan sebutir permen. | 偷 | 投投 | 偷偷偷
+
+@ g6-10 | 未必 | Belum tentu
+& 10
+= 未必 + predikat
+> 未必 berarti "belum tentu" dan lebih halus daripada 不一定. Bentuk ini menyanggah anggapan umum dengan sopan.
+贵的东西[未必]好。 | Barang yang mahal belum tentu bagus.
+他说的[未必]是真的。 | Yang dia katakan belum tentu benar.
+x 必未 | 末必 | 未必必
+
+@ g6-11 | 恰好、倒是、干脆、明明、总算 | Keterangan sikap pembicara HSK 6
+& 11
+= 恰好 (kebetulan pas)
+= 倒是 (sih, memang …, tetapi)
+= 干脆 (sekalian saja, langsung saja)
+= 明明 (jelas-jelas, padahal)
+= 总算 (akhirnya, setelah lama)
+> 恰好 menyatakan kebetulan yang pas sekali. 倒是 mengakui satu hal sebelum menyampaikan keberatan. 干脆 mengusulkan jalan yang tegas dan langsung.
+> 明明 menegaskan fakta yang bertentangan dengan tindakan sesudahnya, biasanya diikuti 却 atau 还. 总算 menyatakan sesuatu akhirnya terjadi setelah ditunggu lama.
+我到的时候，他[恰好]出门了。 | Waktu saya tiba, kebetulan dia baru keluar. | 好恰 | 洽 | 恰好好
+东西[倒是]不错，就是太贵了。 | Barangnya sih bagus, hanya terlalu mahal. | 是倒 | 到是 | 倒是是
+既然这么麻烦，[干脆]别去了。 | Kalau serepot ini, sekalian saja tidak usah pergi. | 脆干 | 干 | 干脆脆
+他[明明]知道，却说不知道。 | Jelas-jelas dia tahu, tetapi bilang tidak tahu. | 名名 | 明明明 | 明白明
+等了一个小时，车[总算]来了。 | Setelah menunggu satu jam, akhirnya bus datang. | 算总 | 宗 | 总算算
+
+@ g6-12 | 于、因、除 | Kata depan bahasa tulis
+& 12 14 15
+= 于 + waktu / tempat (pada, di)
+= 因 + sebab (karena)
+= 除 + … + (以外/之外) (kecuali)
+> Dalam bahasa tulis, 于 menggantikan 在 untuk waktu dan tempat: 会议于明天举行. 因 menggantikan 因为 sebelum kata benda: 比赛因雨推迟. 除 adalah bentuk ringkas dari 除了.
+他[于]去年_来到北京。 | Dia datang ke Beijing tahun lalu. | 余 | 鱼 | 雨
+! 北京 | Běijīng | Beijing
+本次会议[于]明天上午举行。 | Rapat kali ini diadakan besok pagi. | 余 | 鱼 | 雨
+比赛[因]雨推迟了。 | Pertandingan ditunda karena hujan. | 音 | 阴 | 印
+[除]他以外，大家都同意了。 | Selain dia, semua orang setuju. | 出 | 处 | 初
+
+@ g6-13 | 至于 | Adapun, mengenai
+& 13
+= …，至于 + topik baru，…
+> 至于 memperkenalkan topik yang berkaitan setelah topik pertama selesai dibahas: "adapun …, mengenai …".
+我只负责这一部分，[至于]其他的，你去问经理吧。 | Saya hanya bertanggung jawab atas bagian ini; adapun yang lain, tanyakan ke manajer.
+他想出国留学，[至于]去哪个国家，还没决定。 | Dia ingin kuliah di luar negeri; mengenai negara mana, belum diputuskan.
+x 于至 | 直于 | 至于于
+! 没 | méi | belum, tidak
+
+@ g6-14 | 不料 | Tak disangka
+& 16
+= Rencana / dugaan，不料 + kejadian tak terduga
+> 不料 menghubungkan dugaan atau rencana dengan kenyataan yang berlawanan dan tidak disangka. Biasanya di awal klausa kedua.
+我本想出去走走{zou}，[不料]下起了大雨。 | Saya tadinya mau jalan-jalan, tak disangka turun hujan deras.
+他以为考试很简单，[不料]题目非常难。 | Dia kira ujiannya mudah, tak disangka soalnya sangat sulit.
+x 料不 | 不了 | 不料料
+
+@ g6-15 | 所 | Partikel 所
+& 17
+= Pelaku + 所 + kata kerja + 的 + (benda)
+= 被 / 为 + pelaku + 所 + kata kerja
+> 所 di depan kata kerja transitif membentuk frasa kata benda "apa yang …": 我所知道的 (yang saya ketahui). Bentuk ini bernada resmi.
+> Dalam kalimat pasif tulis, 所 muncul di antara pelaku dan kata kerja: 被他的话所感动 (tergerak oleh kata-katanya).
+这是我[所]知道的全部情况。 | Ini semua yang saya ketahui.
+大家都被他的_话[所]感动。 | Semua orang tersentuh oleh kata-katanya.
+我们[所]需要的是时间。 | Yang kita butuhkan adalah waktu.
+x 做 | 把 | 是
+! 话 | huà | perkataan
+
+@ g6-16 | 啦、嘛 | Partikel suasana 啦 dan 嘛
+& 18
+= Kalimat + 啦 (了 + 啊: gembira, heran)
+= Kalimat + 嘛 (memang begitu; ajakan)
+> 啦 adalah gabungan bunyi 了 dan 啊, dipakai untuk perubahan yang disambut dengan perasaan: 你终于来啦!
+> 嘛 menegaskan bahwa sesuatu sudah jelas (他是孩子嘛 dia kan masih anak-anak) atau melunakkan ajakan (有话就说嘛).
+你终于来[啦]！ | Akhirnya kamu datang juga! | 地 | 得 | 吗
+有话就说[嘛]，别不好意思。 | Kalau ada yang mau dikatakan, bilang saja, jangan sungkan.
+他是孩子[嘛]，你别生他的气。 | Dia kan masih anak-anak, jangan marah padanya.
+x 地 | 得 | 过
+! 话 | huà | perkataan
+
+@ g6-17 | 也好 | Partikel 也好
+& 19
+= A 也好，B 也好，都… (baik A maupun B)
+= …也好 (ya sudah, tidak apa-apa juga)
+> Diulang dua kali, 也好 berarti "baik A maupun B, hasilnya sama". Dipakai sekali di akhir kalimat, 也好 menyatakan menerima keadaan: 在家看书也好 (di rumah membaca juga tidak apa-apa).
+你去[也好]，不去[也好]，都要告诉我一声。 | Mau pergi atau tidak, kabari saya. | 好也…好也 | 也了…也了 | 也得…也得
+下雨了，在家看书[也好]。 | Hujan turun; membaca di rumah juga tidak apa-apa. | 好也 | 也了 | 也得
+
+@ g6-18 | 担心这担心那、左想右想 | Ungkapan empat kata A这A那 dan 左A右B
+& 20 21
+= kata kerja + 这 + kata kerja + 那
+= 左 + kata kerja + 右 + kata kerja
+> A这A那 berarti melakukan sesuatu terhadap macam-macam hal: 担心这担心那 (mencemaskan ini dan itu), 问这问那.
+> 左A右B menyatakan tindakan yang diulang berkali-kali: 左想右想 (berpikir bolak-balik), 左等右等 (menunggu lama sekali).
+她总是担心[这]担心[那]的。 | Dia selalu mencemaskan ini dan itu. | 了…了 | 是…是 | 过…过
+孩子们问[这]问[那]，一刻也不停。 | Anak-anak menanyakan ini dan itu tanpa henti. | 了…了 | 是…是 | 过…过
+他[左]想[右]想，还是拿不定主意。 | Dia berpikir bolak-balik, tetap tidak bisa memutuskan. | 左…左 | 上…下 | 大…小
+我[左]等[右]等，他就是不来。 | Saya menunggu dan menunggu, dia tetap tidak datang. | 左…左 | 上…下 | 大…小
+! 一刻 | yíkè | sesaat
+! 拿不定主意 | ná bu dìng zhǔyi | tidak bisa memutuskan
+
+@ g6-19 | 好不容易、好容易 | Dengan susah payah
+& 22
+= 好不容易 / 好容易 + (才) + kata kerja
+> 好不容易 dan 好容易 sama artinya: "dengan susah payah". Meskipun bentuknya berlawanan, keduanya menyatakan bahwa sesuatu sulit dicapai, biasanya diikuti 才.
+我[好不容易]才买到这张票。 | Dengan susah payah saya baru mendapatkan tiket ini. | 不好容易 | 好容易不 | 容易好不
+他[好容易]才找到工作。 | Dengan susah payah dia akhirnya mendapat pekerjaan. | 容易好 | 好易容 | 好容容易
+
+@ g6-20 | 那倒是、算了、得了 | Ungkapan tanggapan
+& 23 24 25
+= 那倒(也)是 (benar juga)
+= 算了 (sudahlah)
+= 得了 (sudahlah, cukup)
+> 那倒(也)是 menyetujui pendapat lawan bicara setelah tadinya berpikir lain. 算了 berarti "sudahlah, tidak usah dipikirkan". 得了 (déle) dipakai untuk menghentikan pembicaraan atau menolak dengan nada tidak sabar.
+“这家饭馆贵是贵，可是菜好吃啊。”“[那倒是]。” | "Restoran ini memang mahal, tapi makanannya enak." "Benar juga." | 那也倒是 | 倒那是 | 是那倒
+[算了]，别等他了，我们先走吧。 | Sudahlah, tidak usah menunggunya, kita pergi duluan. | 了算 | 算是了 | 算过
+你不想去就[算了]。 | Kalau kamu tidak mau pergi, ya sudah. | 了算 | 算是了 | 算过
+[得{dé}_了{le}]，别说了，我都知道了。 | Sudahlah, jangan bicara lagi, saya sudah tahu semuanya. | 了得 | 得过 | 得着
+
+@ g6-21 | 你一句我一句、东一本西一本 | Pola A一…B一… dan 东一A西一A
+& 26 27
+= A + 一 + satuan，B + 一 + satuan
+= 东 + 一 + satuan / kata kerja，西 + 一 + satuan / kata kerja
+> A一…B一… menggambarkan dua pihak yang bergantian: 你一句我一句 (saling bersahutan). 东一A西一A menggambarkan sesuatu yang berserakan atau tidak teratur: 东一本西一本 (buku di sana-sini).
+他[一]句，我[一]句，吵个不停。 | Dia sepatah, saya sepatah, bertengkar tanpa henti. | 是…是 | 了…了 | 的…的
+地上[东]一本[西]一本，全是书。 | Di lantai buku berserakan di sana-sini. | 南…北 | 中…中 | 是…是
+他说话[东]一句[西]一句的，让人听不懂。 | Dia bicara melompat-lompat, sulit dipahami. | 南…北 | 中…中 | 是…是
+
+@ g6-22 | 到……为止 | Sampai …
+& 28
+= 到 + waktu / titik + 为止
+> 到……为止 menandai batas akhir waktu atau kegiatan: 到今天为止 (sampai hari ini). Jangan memakai 从 di depannya.
+[到]今天[为止]，已经有一百多人报名了。 | Sampai hari ini sudah lebih dari seratus orang mendaftar.
+今天就学[到]这里[为止]吧。 | Hari ini kita belajar sampai di sini saja.
+x 从…为止 | 到…为了 | 为止…到
+
+@ g6-23 | 管到我头上来了 | X到Y头上来了
+& 29
+= kata kerja + 到 + orang + 头上来了
+> Pola ini menyatakan kekesalan karena suatu tindakan yang tidak pantas sampai mengenai diri pembicara atau orang dekatnya: 你怎么管到我头上来了? (kok kamu sampai mengatur saya?)
+你怎么管[到]我[头上_来_了]？ | Kok kamu sampai mengatur-atur saya?
+他竟然骗[到]老朋友[头上_来_了]。 | Dia sampai berani menipu teman lamanya.
+x 在…头上来了 | 到…头下来了 | 把…头上来了
+
+@ g6-24 | 不看不知道，一看吓一跳 | 不X不……，一X……
+& 30
+= 不 + V + 不知道，一 + V + (hasil mengejutkan)
+> Pola ini menyatakan bahwa baru setelah melakukan sesuatu, orang menyadari hal yang mengejutkan: 不看不知道，一看吓一跳 (kalau tidak dilihat tidak tahu, begitu dilihat langsung kaget).
+[不]看[不]知道，[一]看吓一跳。 | Kalau tidak dilihat tidak tahu; begitu dilihat, kaget.
+[不]比[不]知道，[一]比吓一跳。 | Kalau tidak dibandingkan tidak tahu; begitu dibandingkan, kaget.
+x 别…不…一 | 不…不…就 | 一…不…不
+! 吓一跳 | xià yí tiào | kaget
+
+@ g6-25 | 好你个小王 | 好你个X
+& 31
+= 好你个 + nama / sebutan，…
+> 好你个X diucapkan dengan nada pura-pura marah atau terkejut kepada orang yang dekat, biasanya karena dia melakukan sesuatu yang nakal: 好你个小王，原来是你!
+[好你个]小王，原来是你拿了我的书！ | Wah kamu ini, Xiao Wang, ternyata kamu yang mengambil buku saya!
+[好你个]坏孩子，又偷吃糖了！ | Dasar anak nakal, mencuri makan permen lagi!
+x 你好个 | 好个你 | 很你个
+! 小王 | Xiǎo Wáng | Xiao Wang (nama)
+! 偷吃 | tōuchī | makan diam-diam
+
+@ g6-26 | 早不来，晚不来 | 早(也)不X，晚(也)不X
+& 32
+= 早(也)不 + V，晚(也)不 + V，偏偏 + (saat yang tidak tepat)
+> Pola ini mengeluhkan sesuatu yang terjadi tepat pada saat yang paling tidak diinginkan, biasanya dilanjutkan dengan 偏偏 atau 就.
+他[早]不来，[晚]不来，偏偏这个时候来了。 | Tidak datang lebih awal, tidak juga lebih lambat, malah datang pas saat ini.
+雨[早]不下，[晚]不下，我们一出门就下起来了。 | Hujan tidak turun lebih awal atau lebih lambat, begitu kami keluar langsung turun.
+x 早…早 | 很…很 | 早了…晚了
+! 偏偏 | piānpiān | justru, malah
+
+@ g6-27 | 看把你高兴得、瞧你急的 | 看/瞧 + 把 + orang + X得；看你X的
+& 33 38
+= 看 / 瞧 + 把 + orang + kata sifat + 得
+= 看 / 瞧 + orang + kata sifat + 的
+> 看把你高兴得 menggambarkan keadaan seseorang yang berlebihan, dengan nada menggoda atau peduli; bagian sesudah 得 tidak diucapkan. Orang yang disebut sesudah 把 adalah yang mengalami keadaan itu.
+> 看你X的 / 瞧他X的 punya nada serupa: 看你急的 (lihat kamu, sampai panik begitu).
+[看把]你高兴得！ | Lihat dirimu, senang sekali sampai begitu! | 把看 | 看被 | 看比
+[瞧把]孩子累得，快让他休息吧。 | Lihat anak itu sampai kelelahan, cepat suruh istirahat. | 把瞧 | 瞧被 | 瞧比
+[看]你急[的]，慢慢说。 | Lihat dirimu panik begitu, bicaralah pelan-pelan. | 的…看 | 看…地 | 看…过
+[瞧]他美[的]！ | Lihat dia, senang sekali! | 的…瞧 | 瞧…地 | 瞧…过
+! 瞧 | qiáo | lihat
+
+@ g6-28 | 放着电梯不坐 | 放着X不Y
+& 34
+= 放着 + pilihan yang baik + 不 + kata kerja，(偏 / 非要) …
+> Pola ini mengkritik orang yang mengabaikan pilihan yang jelas lebih baik dan malah memilih yang lain.
+他[放着]好好的工作[不]做，非要去当演员。 | Pekerjaan bagus dia tinggalkan, malah ngotot jadi aktor.
+你[放着]电梯[不]坐，干吗走楼梯？ | Ada lift tidak kamu pakai, kenapa naik tangga?
+x 放过…不 | 不…放着 | 放着…别
+! 好好 | hǎohǎo | baik-baik
+! 非要 | fēiyào | ngotot harus
+! 干吗 | gànmá | kenapa
+
+@ g6-29 | 丢了就丢了 | X了就X了
+& 35
+= V / sifat + 了就 + V / sifat + 了，(没)有 …
+> Pola ini menerima sesuatu yang sudah terjadi dan menganggapnya tidak perlu dipersoalkan: 丢了就丢了，没什么大不了的 (hilang ya hilang, bukan masalah besar).
+丢[了就]丢[了]，没什么大不了的。 | Hilang ya sudah, bukan masalah besar.
+错[了就]错[了]，有什么好怕的？ | Salah ya salah, apa yang perlu ditakutkan?
+x 就了…了 | 了才…了 | 了就…着
+! 没 | méi | tidak
+! 大不了 | dàbuliǎo | (bukan) masalah besar
+
+@ g6-30 | 这也不吃，那也不吃 | 这也不X，那也不Y
+& 36
+= 这也不 + V，那也不 + V
+> Pola ini mengeluhkan orang yang menolak semua pilihan: 你这也不吃，那也不吃 (ini tidak mau, itu tidak mau).
+你[这]也不吃，[那]也不吃，到底想吃什么？ | Ini tidak mau, itu tidak mau, sebenarnya mau makan apa?
+他[这]也不_满意，[那]也不_满意。 | Ini dia tidak puas, itu juga tidak puas.
+x 这么…那么 | 那么…这么 | 是…是
+
+@ g6-31 | 朋友归朋友，钱归钱 | X归X，Y归Y
+& 37
+= X + 归 + X，Y + 归 + Y
+> Pola ini memisahkan dua hal yang tidak boleh dicampur: 朋友归朋友，钱归钱 (teman ya teman, uang ya uang).
+朋友[归]朋友，钱[归]钱。 | Teman ya teman, uang ya uang.
+工作[归]工作，休息[归]休息。 | Kerja ya kerja, istirahat ya istirahat.
+x 回…回 | 贵…贵 | 规…规
+
+@ g6-32 | 湿透了 | Pelengkap derajat 透了
+& 39
+= kata kerja / sifat + 透了
+> 透了 berarti "sepenuhnya, sampai tuntas". Sesudah kata kerja seperti 湿 atau 熟 artinya benar-benar basah atau matang; sesudah sifat negatif seperti 坏、糟糕 artinya "parah sekali".
+我的衣服都湿[透了]。 | Baju saya basah kuyup.
+这件事真是糟糕[透了]。 | Masalah ini benar-benar buruk sekali.
+x 了透 | 透过了 | 透着
+
+@ g6-33 | 大雨把路冲坏了 | 把 (lanjutan 3)
+& 40 41
+= Subjek tak bernyawa + 把 + benda + kata kerja + pelengkap
+= Penyebab + 把 + orang (yang mengalami) + kata kerja / sifat + pelengkap
+> Subjek kalimat 把 tidak harus manusia: 这场大雨把路冲坏了 (hujan deras merusak jalan).
+> Orang sesudah 把 juga bisa merupakan pihak yang mengalami atau melakukan kata kerja itu, sementara subjeknya adalah penyebab: 这么多活儿把他累坏了 (pekerjaan sebanyak ini membuatnya kelelahan).
+这场大雨[把]路冲坏了。 | Hujan deras ini merusak jalan.
+这么多活儿[把]他累坏了。 | Pekerjaan sebanyak ini membuatnya kelelahan.
+这个消息[把]大家高兴坏了。 | Kabar ini membuat semua orang sangat gembira.
+x 被 | 比 | 往
+! 活儿 | huór | pekerjaan
+
+@ g6-34 | 一时……一时…… | Sebentar …, sebentar …
+& 42
+= 一时 + A，一时 + B
+> 一时……一时…… menyatakan dua keadaan yang bergantian dengan cepat. Artinya mirip 一会儿……一会儿…… tetapi lebih tulis.
+天气[一时]冷[一时]热，容易感冒。 | Cuacanya sebentar dingin sebentar panas, mudah masuk angin.
+他[一时]哭[一时]笑，谁也不知道他怎么了。 | Dia sebentar menangis sebentar tertawa, tidak ada yang tahu ada apa dengannya.
+x 时一…时一 | 一是…一是 | 一时…一下
+
+@ g6-35 | 要么……要么…… | Entah …, atau …
+& 43
+= 要么 + pilihan A，要么 + pilihan B
+> 要么……要么…… menawarkan dua pilihan yang saling meniadakan: harus salah satu.
+[要么]你来，[要么]我去。 | Entah kamu yang datang, atau saya yang pergi.
+周末我[要么]在家看书，[要么]去公园跑步。 | Akhir pekan saya kalau tidak membaca di rumah, ya lari di taman.
+x 么要…么要 | 要么…或许 | 要…么
+
+@ g6-36 | 虽……，但/可/却/也…… | Meskipun (bentuk ringkas)
+& 44
+= Subjek + 虽 + …，但 / 可 / 却 / 也 + …
+> 虽 adalah bentuk ringkas 虽然 yang bernada tulis dan biasanya diletakkan sesudah subjek. Klausa kedua memakai 但、可、却 atau 也.
+他[虽]年轻，[却]很有经验。 | Meskipun muda, dia sangat berpengalaman.
+这里[虽]小，[但]很干净。 | Meskipun kecil, tempat ini sangat bersih.
+他[虽]没说，[可]我知道他不高兴。 | Meskipun dia tidak bilang, saya tahu dia tidak senang.
+x 虽然…而且 | 但…虽 | 因…却
+! 没 | méi | tidak
+
+@ g6-37 | 凡是……都…… | Semua yang …
+& 45
+= 凡是 + kelompok，都 + …
+> 凡是 menegaskan bahwa tidak ada kecualian dalam kelompok yang disebut; klausa kedua biasanya memakai 都.
+[凡是]去过那儿的人[都]说好。 | Semua orang yang pernah ke sana bilang bagus.
+[凡是]他答应的事，他[都]会做到。 | Semua yang dia janjikan pasti dia lakukan.
+x 凡是…也是 | 平是…都 | 都…凡是
+
+@ g6-38 | 除非……才……、除非……否则…… | Kecuali …
+& 46 47
+= 除非 + syarat satu-satunya，才 + hasil
+= 除非 + syarat，否则 / 不然 + akibat bila tidak terpenuhi
+> 除非……才…… berarti hasil hanya terjadi bila syarat itu dipenuhi. 除非……否则/不然…… menyatakan akibat bila syarat itu tidak dipenuhi.
+> Jangan tertukar dengan 除了 (selain).
+[除非]你去请他，他[才]会来。 | Hanya kalau kamu yang mengundangnya, dia baru mau datang. | 除非…就 | 除了…才 | 才…除非
+[除非]明天下雨，[否则]我们一定去。 | Kecuali besok hujan, kami pasti pergi. | 除非…所以 | 除了…否则 | 否则…除非
+[除非]你亲自跟他说，[不然]他不会同意的。 | Kecuali kamu sendiri yang bicara padanya, dia tidak akan setuju. | 除非…所以 | 除了…不然 | 不然…除非
+
+@ g6-39 | 就算……也…… | Sekalipun …, tetap …
+& 48
+= 就算 + pengandaian，也 + …
+> 就算 sama dengan 即使 tetapi lebih lisan: walaupun keadaan itu terjadi, hasilnya tidak berubah.
+[就算]明天下雨，我[也]要去。 | Sekalipun besok hujan, saya tetap akan pergi.
+[就算]你不说，我[也]知道。 | Sekalipun kamu tidak bilang, saya tetap tahu.
+x 就算…才 | 所以…也 | 也…就算
+
+@ g6-40 | 以便 | Supaya, agar mudah
+& 49
+= Tindakan，以便 + tujuan
+> 以便 berarti "supaya lebih mudah …" dan bernada tulis. Klausa sesudahnya menyatakan tujuan dari tindakan sebelumnya.
+请留下电话号码，[以便]我们联系你。 | Silakan tinggalkan nomor telepon agar kami mudah menghubungi Anda.
+他每天记笔记，[以便]复习。 | Dia mencatat setiap hari supaya mudah mengulang pelajaran.
+x 便以 | 以使便 | 便于以
