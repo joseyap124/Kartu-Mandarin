@@ -39,6 +39,10 @@ const stubSpeech = (page) => page.evaluate(() => {
 const shot = async (page, name) => { if (shots) await page.screenshot({ path: `${shots}/${name}.png` }); };
 const noOverflow = async (page) => assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'page scrolls sideways');
 const deckId = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].id);
+/** Waits until the text of the first element matching `sel` matches `re` (text can fill in after data loads). */
+const textIs = (page, sel, re) => page.waitForFunction(([s, src, fl]) => new RegExp(src, fl).test(document.querySelector(s)?.innerText || ''), [sel, re.source, re.flags], { timeout: 5000 });
+/** Waits until `sel` matches exactly `n` elements. */
+const countIsN = (page, sel, n) => page.waitForFunction(([s, k]) => document.querySelectorAll(s).length === k, [sel, n], { timeout: 5000 });
 /** The answer button whose text (without its 1–4 key hint) is exactly `text`. */
 const exactOpt = async (page, text) => {
   const k = await page.locator('.opt').evaluateAll((els, t) => els.findIndex((e) => e.textContent.replace(/^\s*\d/, '').trim() === t), text);
@@ -190,7 +194,7 @@ test('learn: multiple choice, then writing pinyin with tone numbers', async () =
   // Round summary, then the next round starts with written questions for those cards.
   await page.locator('#go').click();
   let wrote = false;
-  for (let k = 0; k < 14 && !wrote; k++) {
+  for (let k = 0; k < 30 && !wrote; k++) {
     if (await page.locator('#ans').count()) {
       const h = (await page.locator('.prompt .tzgs').innerText()).replace(/\s/g, '');
       const c = await card(page, h);
@@ -204,7 +208,9 @@ test('learn: multiple choice, then writing pinyin with tone numbers', async () =
     } else if (await page.locator('#go').count()) {
       await page.locator('#go').click(); // another round summary: the order is random
     } else {
-      await page.locator('.opt').first().click();
+      // Answer correctly, so every card moves on to its written question (a wrong answer sends it back).
+      const c = await card(page, (await page.locator('.prompt .tzgs').innerText()).replace(/\s/g, ''));
+      await (await exactOpt(page, c.m)).click();
       await page.locator('#cont').click();
     }
     await page.waitForSelector('#ans, .opt, #go');
@@ -465,8 +471,7 @@ test('write: drawing each stroke along its path completes the hanzi', async () =
 test('reading: graded text with pinyin, tap a word, translation, questions and a deck', async () => {
   const { page, errors } = await open(360);
   await page.locator('a[href="#read"]').click();
-  await page.waitForSelector('.rcard');
-  assert.equal(await page.locator('.rcard').count(), 24, '19 chapter stories and 5 extra readings');
+  await countIsN(page, '.rcard', 24); // 19 chapter stories and 5 extra readings
   await noOverflow(page);
   await shot(page, '10-read-list');
   await page.locator('.rcard[href="#readp/h1-01"]').click();
@@ -476,15 +481,14 @@ test('reading: graded text with pinyin, tap a word, translation, questions and a
   await noOverflow(page);
   await shot(page, '11-read');
   await page.locator('.rtext .w', { hasText: '小明' }).first().click();
-  assert.match(await page.locator('#wpop').innerText(), /Xiao Ming/);
+  await textIs(page, '#wpop', /Xiao Ming/);
   await page.locator('#rtrb').click();
-  assert.match(await page.locator('.rtr').first().innerText(), /Nama saya Xiao Ming/);
+  await textIs(page, '.rtr', /Nama saya Xiao Ming/);
   await page.locator('#rpy').click();
-  assert.equal(await page.locator('.rtext ruby').count(), 0, 'pinyin can be hidden');
+  await countIsN(page, '.rtext ruby', 0); // pinyin can be hidden
   const answers = ['Dokter', 'Di Beijing', 'Empat'];
   for (const [k, a] of answers.entries()) await page.locator(`.rq[data-k="${k}"] .opt`, { hasText: a }).first().click();
-  await page.waitForSelector('#rres .score');
-  assert.match(await page.locator('#rres').innerText(), /3\/3/);
+  await textIs(page, '#rres', /3\/3/);
   assert.deepEqual(await page.evaluate(() => { const r = JSON.parse(localStorage.getItem('kartu-mandarin.v1')).reads['h1-01']; return [r.score, r.n]; }), [3, 3]);
   await page.locator('#rdeck').click();
   await page.waitForFunction(() => /Bacaan: 我的家/.test(document.querySelector('h1')?.innerText), null, { timeout: 3000 });
