@@ -3,7 +3,7 @@
   "appName": "Kartu Mandarin",
   "webDir": "dist",
   "android": {
-    "backgroundColor": "#c8102e"
+    "backgroundColor": "#f7f5f3"
   },
   "plugins": {
     "SocialLogin": {

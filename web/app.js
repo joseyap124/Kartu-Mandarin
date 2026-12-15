@@ -137,6 +137,7 @@ const ICONS = {
   google: '<path d="M21 12.2c0-.7-.1-1.3-.2-1.9H12v3.6h5.1a4.4 4.4 0 0 1-1.9 2.9v2.4h3c1.8-1.6 2.8-4.1 2.8-7z"/><path d="M12 21c2.5 0 4.6-.8 6.2-2.3l-3-2.4c-.8.6-1.9.9-3.2.9-2.5 0-4.6-1.7-5.3-3.9H3.6v2.4A9.4 9.4 0 0 0 12 21z"/><path d="M6.7 13.3a5.6 5.6 0 0 1 0-3.6V7.3H3.6a9.4 9.4 0 0 0 0 8.4z"/><path d="M12 6.4c1.4 0 2.6.5 3.6 1.4l2.7-2.7A9.4 9.4 0 0 0 3.6 7.3l3.1 2.4C7.4 7.9 9.5 6.4 12 6.4z"/>',
   read: '<path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/>',
   search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+  home: '<path d="M3 11.5L12 4l9 7.5"/><path d="M5.5 10v10h13V10"/>',
   chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
   keyboard: '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/>',
   undo: '<path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>',
@@ -312,11 +313,27 @@ function route() {
   window.scrollTo(0, 0);
   const views = { mine: mineView, library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView };
   (views[name] || homeView)(deck, id);
+  drawTabs(name || '');
   const y = known && KEEP_SCROLL.includes(name || '') ? scrollAt.get(entry) : 0;
   if (y) requestAnimationFrame(() => window.scrollTo(0, y));
   // A short fade-in for a new page; later redraws of the same page do not animate.
   app.classList.remove('enter'); void app.offsetWidth; app.classList.add('enter');
 }
+/* Bottom navigation (as in the Quizlet and Knowt apps): only on the top-level pages, never inside a study mode. */
+const TAB_OF = { '': 'home', search: 'home', stats: 'home', settings: 'home', mine: 'mine', library: 'mine', read: 'read', latihan: 'latihan', tb: 'latihan' };
+function drawTabs(name) {
+  const nav = document.getElementById('tabbar');
+  const cur = TAB_OF[name];
+  document.body.classList.toggle('tabs', Boolean(cur));
+  if (!nav) return;
+  if (!cur) { nav.hidden = true; nav.innerHTML = ''; return; }
+  const t = (k, href, ic, label) => `<a href="${href}"${k === cur ? ' aria-current="page"' : ''}>${icon(ic)}<span>${label}</span></a>`;
+  nav.innerHTML = `${t('home', '#', 'home', 'Beranda')}${t('mine', '#mine', 'cards', 'Set saya')}<a class="fab tabfab" href="#new" aria-label="Buat set baru">${icon('plus')}<span>Buat</span></a>${t('read', '#read', 'read', 'Bacaan')}${t('latihan', '#latihan', 'test', 'Latihan')}`;
+  nav.hidden = false;
+}
+// The on-screen keyboard pushes fixed bars up; hide the tab bar while typing.
+document.addEventListener('focusin', (e) => { if (e.target.matches?.('input:not([type=checkbox]):not([type=radio]):not([type=range]), textarea')) document.body.classList.add('typing'); });
+document.addEventListener('focusout', () => document.body.classList.remove('typing'));
 app.addEventListener('animationend', (e) => { if (e.target.parentElement === app) app.classList.remove('enter'); });
 window.addEventListener('hashchange', route);
 
@@ -391,6 +408,21 @@ function markRecent(d) {
 }
 let listBack = '#';
 
+/** A deck as a card in a sideways row (Quizlet's "Jump back in"). */
+function deckCard(d) {
+  const n = d.cards.length;
+  const m = d.cards.filter(isMastered).length;
+  const learning = d.cards.filter((c) => !isMastered(c) && (c.lv > 0 || c.reps > 0)).length;
+  const dd = reviewQueue(d.cards, { newLimit: 0 }).length;
+  const first = d.cards[0];
+  return `<a class="tile dcard" href="#deck/${esc(d.id)}">
+    <span class="mini ${first ? `t${tonePieces(first.h, 'hanzi', first.p)[0]?.tone || 0}` : ''}">${esc(first ? [...first.h][0] : '字')}</span>
+    <h3>${esc(d.title)}</h3>
+    <span class="meta">${n} kartu${d.starter ? ' · contoh' : ''}</span>
+    <span class="bar-p" aria-hidden="true"><i style="width:${n ? (m / n) * 100 : 0}%"></i><i style="width:${n ? (learning / n) * 100 : 0}%"></i></span>
+    <span class="meta">${dd ? `<b class="due">${dd} perlu diulas</b>` : `${m} dari ${n} dikuasai`}</span></a>`;
+}
+
 function homeView() {
   listBack = '#';
   const cards = allCards();
@@ -410,27 +442,32 @@ function homeView() {
     return `<a class="folder" href="#mine/${encodeURIComponent(g)}"><span class="fmark">${folderMark(g)}</span>
       <span><b>${esc(g)}</b><small>${ds.length} set · ${n} kartu</small>${dd ? `<span class="tag due">${dd} perlu diulas</span>` : ''}</span></a>`;
   }).join('');
+  const explore = (href, ic, title, sub) => `<a class="xtile" href="${href}">${icon(ic)}<span><b>${title}</b><small>${sub}</small></span></a>`;
   app.innerHTML = `${top('Kartu Mandarin', {
     back: '', big: true,
-    actions: `<a class="icon" href="#search" aria-label="Cari kata">${icon('search')}</a><a class="icon" href="#stats" aria-label="Statistik">${icon('chart')}</a><a class="icon" href="#library" aria-label="Pustaka">${icon('book')}</a><a class="icon" href="#settings" aria-label="Pengaturan">${icon('gear')}</a>`,
-    extra: `<div class="today">
-      <div><b>${streakNow()}</b><span>hari beruntun</span></div>
-      <div><b>${due}</b><span>perlu diulas</span></div>
-      <div><b>${mastered}<small style="font-size:14px">/${cards.length}</small></b><span>dikuasai</span></div></div>
-      ${goalHtml()}
-      ${due + fresh ? `<a class="btn review-cta" href="#review/all">${due ? `Ulas sekarang: ${due} kartu${fresh ? ` dan ${fresh} kata baru` : ''}` : `Pelajari ${fresh} kata baru`}</a>` : ''}`,
+    actions: `<a class="icon" href="#stats" aria-label="Statistik">${icon('chart')}</a><a class="icon" href="#settings" aria-label="Pengaturan">${icon('gear')}</a>`,
+    extra: `<a class="searchbar" href="#search">${icon('search')}<span>Cari hanzi, pinyin, atau arti</span></a>`,
   })}
   <div class="page">
+    <section class="daycard">
+      <div class="today">
+        <div><b>${streakNow()}</b><span>hari beruntun</span></div>
+        <div><b>${due}</b><span>perlu diulas</span></div>
+        <div><b>${mastered}<small>/${cards.length}</small></b><span>dikuasai</span></div></div>
+      ${goalHtml()}
+      ${due + fresh ? `<a class="btn primary wide review-cta" href="#review/all">${due ? `Ulas sekarang: ${due} kartu${fresh ? ` dan ${fresh} kata baru` : ''}` : `Pelajari ${fresh} kata baru`}</a>` : ''}
+    </section>
     ${!S.decks.length ? `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Tambahkan set HSK dari Pustaka, buat set sendiri, atau tempelkan daftar kata dari Quizlet atau Knowt.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>`
-      : few ? `<h2 class="sec">Set saya</h2><div class="decks rows">${S.decks.map((d) => deckRow(d)).join('')}</div>`
-      : `<h2 class="sec">Terakhir dibuka</h2><div class="decks rows">${pick.map((d) => deckRow(d)).join('')}</div>
-        <h2 class="sec">Set saya <a href="#mine">Lihat semua (${S.decks.length})</a></h2><div class="folders">${folders}</div>`}
-    <div class="homelinks"><a class="btn wide" href="#library">${icon('book')} Pustaka HSK 1–6 dan set lainnya</a>
-    <a class="btn wide" href="#read">${icon('read')} Bacaan bertingkat HSK 1–6</a>
-    <a class="btn wide" href="#tb">${icon('learn')} Tata bahasa HSK 1–6</a>
-    <a class="btn wide" href="#latihan">${icon('test')} Latihan dan simulasi ujian HSK</a></div>
-  </div>
-  <a class="fab" href="#new">${icon('plus')} Buat set</a>`;
+      : `<h2 class="sec">${few ? 'Set saya' : 'Lanjutkan belajar'}</h2><div class="hscroll">${(few ? S.decks : pick).map(deckCard).join('')}</div>
+        ${few ? '' : `<h2 class="sec">Folder <a href="#mine">Lihat semua (${S.decks.length})</a></h2><div class="folders">${folders}</div>`}`}
+    <h2 class="sec">Jelajahi</h2>
+    <div class="xgrid">
+      ${explore('#library', 'book', 'Pustaka', 'Set HSK 1–6 dan lainnya')}
+      ${explore('#tb', 'learn', 'Tata bahasa', 'Pola kalimat per tingkat')}
+      ${explore('#search', 'search', 'Kamus', 'Cari kata di semua set')}
+      ${explore('#stats', 'chart', 'Statistik', 'Kemajuan dan jadwal ulasan')}
+    </div>
+  </div>`;
 }
 
 /** "Set saya": every set, one tab per folder (HSK 1, HSK 2, …, Buatan sendiri), like Quizlet's library. */
@@ -442,13 +479,12 @@ function mineView(_, arg) {
   const chip = (g, n) => `<a class="chip" href="#mine${g ? `/${encodeURIComponent(g)}` : ''}" aria-pressed="${(g || '') === (cur ? tab : '')}">${esc(g || 'Semua')} <span class="muted">${n}</span></a>`;
   const section = ([g, ds]) => `<h2 class="sec">${esc(g)} <small class="muted">${ds.length} set</small></h2>
     <div class="decks rows">${ds.map((d) => deckRow(d, /^HSK \d$/.test(g))).join('')}</div>`;
-  app.innerHTML = `${top('Set saya')}
+  app.innerHTML = `${top('Set saya', { back: '' })}
   <div class="page">
     <div class="tools levels tabs" role="navigation" aria-label="Folder">${chip('', S.decks.length)}${groups.map(([g, ds]) => chip(g, ds.length)).join('')}</div>
     ${!S.decks.length ? '<div class="empty"><p>Belum ada set. Tambahkan dari Pustaka atau buat set sendiri.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>'
       : cur ? section(cur) : groups.map(section).join('')}
-  </div>
-  <a class="fab" href="#new">${icon('plus')} Buat set</a>`;
+  </div>`;
 }
 
 /* ---------- deck ---------- */
@@ -476,14 +512,15 @@ function deckView(d) {
   const mode = (href, ic, title, sub) => `<a class="mode" href="${href}">${icon(ic)}<span>${title}</span><small>${sub}</small></a>`;
   app.innerHTML = `${top(d.title, { back: listBack, actions: `<a class="icon" href="#edit/${esc(d.id)}" aria-label="Ubah set">${icon('edit')}</a>` })}
   <div class="page">
-    ${d.desc ? `<p class="muted" style="margin-bottom:12px">${esc(d.desc)}</p>` : ''}
-    ${n ? `${(() => {
+    <p class="dmeta">${n} kartu${d.desc ? ` · ${esc(d.desc)}` : ''}</p>
+    ${n ? `<div class="preview" id="preview" aria-label="Pratinjau kartu">${d.cards.slice(0, 60).map((c) => `<button type="button" class="pcard" data-pid="${esc(c.id)}" aria-label="Balik kartu ${esc(c.h)}"><span class="pf"><span class="hzb">${hz(c)}</span><span class="pyb">${py(c.p)}</span></span><span class="pb">${cardImg(c)}<span class="mb">${esc(c.m)}</span></span></button>`).join('')}</div>
+    <p class="pnote">Ketuk untuk membalik · geser untuk kartu berikutnya · <a href="#flash/${esc(d.id)}">layar penuh</a></p>
+    ${(() => {
       const left = n - m;
       if (left) return `<a class="btn primary wide start" href="#learn/${d.id}">${icon('learn')} ${m + learning ? 'Lanjutkan belajar' : 'Mulai belajar'}<small>${left} kata belum dikuasai</small></a>`;
       return due ? `<a class="btn primary wide start" href="#review/${d.id}">${icon('review')} Ulas sekarang<small>${due} kartu siap diulas</small></a>` : '';
     })()}
-    <p class="legend"><a href="#settings">Warna nada</a>: <span class="t1">1</span> <span class="t2">2</span> <span class="t3">3</span> <span class="t4">4</span> <span class="t5">netral</span></p>
-    <h2 class="sub">Semua mode</h2>
+    <h2 class="sub">Mode belajar</h2>
     <div class="modes">
       ${mode(`#flash/${d.id}`, 'cards', 'Kartu', 'Membalik dan memilah kartu')}
       ${mode(`#learn/${d.id}`, 'learn', 'Belajar', 'Pilihan ganda, lalu menulis')}
@@ -499,7 +536,8 @@ function deckView(d) {
     <div class="sec"><div class="stats3">
       <div><b>${m}</b><span>dikuasai</span></div><div><b>${learning}</b><span>sedang dipelajari</span></div><div><b>${n - m - learning}</b><span>belum dipelajari</span></div>
     </div></div>
-    <div class="sec"><h2>${n} kartu</h2><ul class="terms">${d.cards.map((c) => `<li data-id="${esc(c.id)}">
+    <div class="sec"><h2>Kartu dalam set ini (${n})</h2>
+    <p class="legend"><a href="#settings">Warna nada</a>: <span class="t1">1</span> <span class="t2">2</span> <span class="t3">3</span> <span class="t4">4</span> <span class="t5">netral</span></p><ul class="terms">${d.cards.map((c) => `<li data-id="${esc(c.id)}">
       <a class="wrow" href="${wordHref(String(c.h).trim())}">${cardImg(c, 'cimg sm')}<span class="h">${hz(c)}</span><span class="p">${py(c.p)}</span><div class="m">${esc(c.m)}</div></a>
       <div class="row">${sayBtn(c.h, undefined, c.p)}<button type="button" class="icon plain star" data-star aria-pressed="${c.star}" aria-label="Bintangi">${icon('star', c.star)}</button></div></li>`).join('')}</ul></div>
     <div class="sec row">
@@ -508,6 +546,12 @@ function deckView(d) {
       <button type="button" class="btn ghost" id="del" style="color:var(--bad)">Hapus set</button>
     </div>` : `<div class="empty"><div class="tzg"><span>空</span></div><p>Set ini masih kosong.</p><a class="btn primary" href="#edit/${esc(d.id)}">Tambahkan kartu</a></div>`}
   </div>`;
+  $('#preview')?.addEventListener('click', (e) => {
+    const b = e.target.closest('.pcard');
+    if (!b) return;
+    b.classList.toggle('flip');
+    if (!b.classList.contains('flip')) { const c = d.cards.find((x) => x.id === b.dataset.pid); if (c) say(c.h, c.p); }
+  });
   $('#only-star')?.addEventListener('change', (e) => { d.onlyStar = e.target.checked; save(); });
   $$('[data-star]').forEach((b) => b.addEventListener('click', () => {
     const c = d.cards.find((x) => x.id === b.closest('li').dataset.id);
@@ -555,7 +599,7 @@ function editView(d) {
     <button type="button" class="icon plain" data-del aria-label="Hapus kartu ${i + 1}">${icon('x')}</button>
     <input type="text" class="ex-in" aria-label="Contoh kalimat kartu ${i + 1}" placeholder="contoh kalimat (opsional)" value="${esc(c.ex)}" data-f="ex">
   </div>`;
-  app.innerHTML = `${top(isNewDeck ? 'Set baru' : 'Ubah set', { back: isNewDeck ? '#' : `#deck/${d.id}`, actions: '<button type="button" class="btn primary" id="save" style="border-color:#fff">Simpan</button>' })}
+  app.innerHTML = `${top(isNewDeck ? 'Set baru' : 'Ubah set', { back: isNewDeck ? '#' : `#deck/${d.id}`, actions: '<button type="button" class="btn primary" id="save">Simpan</button>' })}
   <div class="page" style="display:flex;flex-direction:column;gap:14px">
     <div class="field"><label for="title">Judul</label><input type="text" id="title" value="${esc(d?.title || '')}" placeholder="mis. HSK 2: kata kerja"></div>
     <div class="field"><label for="desc">Keterangan</label><input type="text" id="desc" value="${esc(d?.desc || '')}" placeholder="opsional"></div>
@@ -1566,7 +1610,7 @@ function libraryView(_, __, keep = false) {
       <span class="rbody"><h3>${esc(e.title.replace(/^HSK \d · /, ''))}</h3><span class="meta">${e.count} kata${e.desc && !sameDesc ? ` · ${esc(e.desc)}` : ''}</span></span>
       ${d ? `<a class="btn sm" href="#deck/${esc(d.id)}" aria-label="Buka ${esc(e.title)}">Buka</a>` : `<button type="button" class="btn primary sm" data-add="${esc(e.id)}" aria-label="Tambahkan ${esc(e.title)}">${icon('plus')} Tambah</button>`}</div>`;
   };
-  app.innerHTML = `${top('Pustaka', { actions: '<button type="button" class="btn" id="sync" style="border-color:#fff;background:transparent;color:#fff">Periksa pembaruan</button>' })}
+  app.innerHTML = `${top('Pustaka', { actions: '<button type="button" class="btn" id="sync">Periksa pembaruan</button>' })}
   <div class="page" style="display:flex;flex-direction:column;gap:12px">
     <p class="help">Set di sini disimpan di repositori GitHub dan diperbarui otomatis. Kosakata HSK dibagi per bab (paling banyak 50 kata). Set yang Anda tambahkan masuk ke <a href="#mine">Set saya</a>, dikelompokkan per tingkat HSK. Kemajuan belajar tetap tersimpan saat set diperbarui.</p>
     ${groups.length ? groups.map((g) => {
@@ -1657,7 +1701,7 @@ function ownPassage(o) {
 function readListView(_, raw) {
   const tab = raw === 'saya' ? raw : Number(raw) || Number(S.set.readLv) || 1;
   const chips = [1, 2, 3, 4, 5, 6].map((l) => `<a class="chip" href="#read/${l}" aria-pressed="${tab === l}">HSK ${l}</a>`).join('') + `<a class="chip" href="#read/saya" aria-pressed="${tab === 'saya'}">Bacaan saya</a>`;
-  app.innerHTML = `${top('Bacaan', { kicker: 'Teks bertingkat HSK 1–6' })}
+  app.innerHTML = `${top('Bacaan', { back: '', kicker: 'Teks bertingkat HSK 1–6' })}
   <div class="page"><div class="tools levels tabs" role="navigation" aria-label="Tingkat">${chips}</div><div id="rlist"><p class="muted">Memuat bacaan…</p></div></div>
   ${tab === 'saya' ? `<a class="fab" href="#readnew">${icon('plus')} Tambah bacaan</a>` : ''}`;
   if (tab !== 'saya') { S.set.readLv = tab; save(); }
@@ -1987,7 +2031,7 @@ function practiceView(_, raw) {
   if (S.set.practLv !== lv) { S.set.practLv = lv; saveQuiet(); }
   const ex = (S.exams || {})[lv];
   const mode = (href, ic, title, sub) => `<a class="mode" href="${href}">${icon(ic)}<span>${title}</span><small>${sub}</small></a>`;
-  app.innerHTML = `${top('Latihan', { kicker: 'Kalimat dan ujian per tingkat HSK' })}
+  app.innerHTML = `${top('Latihan', { back: '', kicker: 'Kalimat dan ujian per tingkat HSK' })}
   <div class="page"><div class="tools levels">${levelChips(lv, 'latihan')}</div>
     <a class="mockcta" href="#simulasi/${lv}">${icon('test')}<span><b>Simulasi ujian HSK ${lv} (HSK 3.0)</b><small>${MOCK_FORMAT[lv].L + MOCK_FORMAT[lv].R + MOCK_FORMAT[lv].W} soal: ${MOCK_FORMAT[lv].W ? 'mendengar, membaca, dan menulis' : 'mendengar dan membaca'} · ${MOCK_FORMAT[lv].min} menit · dinilai setelah dikumpulkan${S.mockRun?.mock.lv === lv ? ' · <b>sedang berlangsung</b>' : ''}</small></span>${icon('right')}</a>
     <div class="modes">
@@ -3102,7 +3146,9 @@ function applyTheme() {
   if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme;
   document.documentElement.classList.toggle('no-tone', S.set.toneColor === false);
   const dark = t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
-  document.querySelector('meta[name=theme-color]').content = dark ? '#b80f2a' : '#c8102e';
+  document.querySelector('meta[name=theme-color]').content = dark ? '#100c0b' : '#f7f5f3';
+  // Android: dark status-bar icons on the light header, light icons on the dark one.
+  if (NATIVE) Plugins.SystemBars?.setStyle?.({ style: dark ? 'DARK' : 'LIGHT' }).catch?.(() => {});
 }
 
 /* ---------- start ---------- */

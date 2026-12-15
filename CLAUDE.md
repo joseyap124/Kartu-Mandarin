@@ -127,6 +127,11 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 
 ## Navigasi dan gerak
 
+- Tata letak mengikuti Quizlet/Knowt: header terang sewarna halaman, kartu putih berbayang (`--shadow`), dan bilah tab bawah
+  (`#tabbar` di `index.html`, diisi `drawTabs()`). Bilah tab hanya tampil di halaman yang ada di `TAB_OF`, tidak di dalam
+  mode belajar. Halaman akar tab (Set saya, Bacaan, Latihan) tidak punya tombol kembali. Tombol + di tengah memakai kelas
+  `.fab`; jangan menambah `a[href="#read"]` atau `a[href="#latihan"]` lain di beranda (tes e2e mengkliknya).
+
 - `route()` memberi setiap entri riwayat nomor di `history.state.k`. Kembali/maju memulihkan posisi gulir
   halaman daftar (`KEEP_SCROLL`); kunjungan baru mulai dari atas.
 - Halaman baru memudar masuk (`#app.enter > .page`). Penggambaran ulang dalam halaman yang sama tidak
