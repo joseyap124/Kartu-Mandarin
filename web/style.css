@@ -793,3 +793,8 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .pyopt { font-size: 20px; font-weight: 600; letter-spacing: .01em; }
 .slist .pairstat { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .pairstat small { display: block; font-size: 12px; color: var(--mute); font-weight: 500; }
+
+/* Measure words */
+.liangq { font-size: 44px; display: flex; align-items: center; justify-content: center; gap: 6px; }
+.liangq .gap { min-width: 0; width: 40px; height: 40px; border: 2px dashed var(--accent); border-radius: 8px; }
+.liangopt { font-size: 24px; margin-right: 4px; }

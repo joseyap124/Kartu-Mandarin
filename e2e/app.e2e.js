@@ -1073,3 +1073,27 @@ test('nada: tone pairs are heard and picked, missed pairs are counted; sandhi as
   assert.deepEqual(errors, []);
   await page.close();
 });
+
+test('kata penggolong: 一 ＿ noun, four choices, the phrase and the rule after the answer', async () => {
+  const { page, errors } = await open();
+  await stubSpeech(page);
+  await page.locator('a[href="#latihan"]').click();
+  await page.locator('a[href="#liang/1"]').click();
+  await page.waitForSelector('.liangq');
+  assert.equal(await page.locator('.opt').count(), 4);
+  assert.match(await page.locator('.liangq').innerText(), /^一/);
+  for (let k = 0; k < 10; k++) {
+    await page.waitForSelector('.opt:not([disabled])');
+    await page.locator('.opt').nth(k % 4).click();
+    await page.waitForSelector('#cont');
+    // The answer shown is the whole phrase, said aloud, with what the measure word counts.
+    assert.match(await page.locator('.feedback .ans').innerText(), /^一\p{Script=Han}{2,}/u);
+    assert.ok((await page.locator('.feedback .why').innerText()).length > 10);
+    if (k === 0) { await noOverflow(page); await shot(page, '62-kata-penggolong'); }
+    await page.locator('#cont').click();
+  }
+  await page.waitForSelector('.score');
+  assert.ok(await page.evaluate(() => window.__said.some((h) => /^一/.test(h))));
+  assert.deepEqual(errors, []);
+  await page.close();
+});

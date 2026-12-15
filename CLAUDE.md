@@ -102,6 +102,12 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   dilewati. 3 + 3 hanya untuk dua nada 3 (deret tiga bergantung pengelompokan). 2 + 3 tidak pernah ditawarkan bersama
   3 + 3 karena bunyinya sama. Statistik per pasangan di `S.tonePairs` (tidak ikut sinkron). Nama rute baru yang
   memakai `/lv` harus masuk daftar pengecualian `deckById` di `route()`, kalau tidak dialihkan ke Beranda.
+  Pasangan nada, Perubahan nada, dan Kata penggolong memakai `choiceRound()` dan `wordDone()` di `app.js`.
+- Kata penggolong (`#liang/lv`): `web/lib/measure.js` (murni, dites di `test/measure.test.js`) dan
+  `web/measure.json`. Bangun ulang dengan `node scripts/measure.js <cedict.json>` setelah `dict.json` berubah. Jawaban adalah
+  penggolong pertama di CC-CEDICT. Pengecoh tidak boleh muncul bersama penggolong kata itu di entri CC-CEDICT mana pun
+  (`co`), dan penggolong wadah (`GROUPS`) tidak saling menjadi pengecoh. Keluarga inti (`KIN`) tidak ditanyakan karena
+  memakai 个. Penggolong baru harus ditambahkan ke `CL_INFO` beserta penjelasannya.
 - Susun kalimat dan Dikte memakai kalimat `readings.json` lewat `web/lib/sentence.js`; Ujian HSK memakai
   `dict.json` lewat `web/lib/exam.js`. Keduanya murni dan dites di `test/`.
 - Simulasi HSK 3.0: `web/lib/mock.js` (`FORMAT` berisi jumlah soal per bagian dan waktu; ubah di sana bila format

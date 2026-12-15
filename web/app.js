@@ -12,6 +12,7 @@ import { stamp, mergeState, toSyncFile, allLogs, deckKey } from './lib/merge.js'
 import { sentencesOf, tilesFor, orderOk, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
 import { buildExam, grade, levelWords, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
 import { pairItems, pairChoices, pairLabel, sandhiItems, sandhiRound, shuffled } from './lib/nada.js';
+import { CL_INFO, measureItems, measureQuestion, yiWith } from './lib/measure.js';
 import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
 import { storySentences, meaningChoices } from './lib/listen.js';
 import { buildQuiz, gapWords, QUIZ_SIZE } from './lib/grammar.js';
@@ -317,9 +318,9 @@ function route() {
   if (recNow) recNow.stop();
   const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
   const deck = id && id !== 'all' ? deckById(id) : null;
-  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik', 'tb', 'tbp', 'tbq', 'pasnada', 'sandhi'].includes(name)) { location.replace('#'); return; }
+  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik', 'tb', 'tbp', 'tbq', 'pasnada', 'sandhi', 'liang'].includes(name)) { location.replace('#'); return; }
   window.scrollTo(0, 0);
-  const views = { mine: mineView, library: libraryView, deck: (d) => (d.virtual ? hardView(d) : deckView(d)), edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView, pasnada: pasnadaView, sandhi: sandhiView };
+  const views = { mine: mineView, library: libraryView, deck: (d) => (d.virtual ? hardView(d) : deckView(d)), edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView, pasnada: pasnadaView, sandhi: sandhiView, liang: liangView };
   studyNow = STUDY.includes(name);
   document.body.classList.toggle('study', studyNow);
   if (S.welcome && !name) { welcomeView(); drawTabs('welcome'); return; }
@@ -331,7 +332,7 @@ function route() {
   app.classList.remove('enter'); void app.offsetWidth; app.classList.add('enter');
 }
 /* Bottom navigation (as in the Quizlet and Knowt apps): only on the top-level pages, never inside a study mode. */
-const STUDY = ['flash', 'learn', 'test', 'match', 'listen', 'tones', 'write', 'review', 'susun', 'dikte', 'artik', 'dengarp', 'ujian', 'simulasi', 'tbq', 'pasnada', 'sandhi'];
+const STUDY = ['flash', 'learn', 'test', 'match', 'listen', 'tones', 'write', 'review', 'susun', 'dikte', 'artik', 'dengarp', 'ujian', 'simulasi', 'tbq', 'pasnada', 'sandhi', 'liang'];
 const TAB_OF = { '': 'home', search: 'home', stats: 'home', settings: 'home', mine: 'mine', library: 'mine', read: 'read', latihan: 'latihan', tb: 'latihan' };
 function drawTabs(name) {
   const nav = document.getElementById('tabbar');
@@ -2155,6 +2156,7 @@ function practiceView(_, raw) {
       ${mode(`#dikte/${lv}`, 'keyboard', 'Dikte', 'Mendengarkan kalimat, lalu menulisnya')}
       ${mode(`#pasnada/${lv}`, 'tone', 'Pasangan nada', 'Mendengarkan kata dua suku, lalu memilih nadanya')}
       ${mode(`#sandhi/${lv}`, 'tone', 'Perubahan nada', 'Nada 3 + 3, serta bù dan yī yang berubah nada')}
+      ${mode(`#liang/${lv}`, 'cards', 'Kata penggolong', 'Memilih kata penggolong yang tepat untuk kata benda')}
       ${mode(`#tbq/${lv}`, 'pen', 'Tata bahasa', `Mengisi bagian kalimat yang kosong (HSK ${lv})`)}
       ${mode(`#ujian/${lv}`, 'learn', `Kuis kosakata HSK ${lv}`, ex ? `Nilai terbaik ${ex.best}` : '20 soal dalam 10 menit')}
     </div>
@@ -2618,6 +2620,39 @@ function sandhiView(_, raw) {
         note: (k) => `pilihan Anda ${opts[k]}`,
       };
     }, (results, again) => wordDone(results, again, back, '<p class="muted intro">Aturan singkat: dua nada 3 berurutan, nada 3 pertama dibaca nada 2. <span class="hz">不</span> dibaca bú sebelum nada 4. <span class="hz">一</span> dibaca yí sebelum nada 4, yì sebelum nada 1, 2, dan 3.</p>'));
+  });
+}
+
+/* ---------- measure words (lib/measure.js, data in measure.json) ---------- */
+
+let MEASURE = null;
+const loadMeasure = () => MEASURE || (MEASURE = fetch('measure.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => { if (!d) MEASURE = null; return d; }));
+/** The meaning of `h` read as `p`, from the word list. */
+const meaningOf = (h, p) => { const list = DICT?.get(h) || []; return (list.find((x) => x[0] === p) || list[0])?.[1] || ''; };
+
+function liangView(_, raw) {
+  const lv = practLv(raw);
+  const back = `#latihan/${lv}`;
+  app.innerHTML = `${top('Kata penggolong', { kicker: upTo(lv), back })}<div class="page study"><div id="stage"><p class="muted">Memuat data…</p></div></div>`;
+  Promise.all([loadMeasure(), dictReady]).then(([data]) => {
+    const [now, nowRaw] = location.hash.replace(/^#\/?/, '').split('/');
+    if (now !== 'liang' || nowRaw !== raw) return;
+    const items = measureItems(data, lv);
+    if (items.length < 4) { $('#stage').innerHTML = '<p class="muted">Data kata penggolong belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'; return; }
+    const ask = (item) => {
+      const q = measureQuestion(item, data);
+      const clPy = data.py[q.cl];
+      // The whole phrase is what is shown and said afterwards: 一本书 yì běn shū.
+      q.w = { h: `一${q.cl}${item.h}`, p: `${yiWith(clPy)} ${clPy} ${item.p}`, m: meaningOf(item.h, item.p) };
+      return q;
+    };
+    choiceRound(() => shuffle(items).slice(0, NADA_ROUND).map(ask), (q) => ({
+      prompt: `<span class="label">Pilih kata penggolong yang tepat</span><div class="hz liangq">一<span class="gap"></span>${esc(q.item.h)}</div><div class="muted" style="font-weight:600">${py(q.item.p)} · ${esc(q.w.m)}</div>`,
+      opts: q.opts.map((c) => `<span class="hz liangopt">${esc(c)}</span> ${esc(data.py[c])}`),
+      a: q.a,
+      why: `${q.cl} ${data.py[q.cl]}: ${CL_INFO[q.cl]}.${q.also.length ? ` Juga bisa: ${q.also.join(', ')}.` : ''}`,
+      note: (k) => `pilihan Anda ${q.opts[k]}`,
+    }), (results, again) => wordDone(results, again, back, '<p class="muted intro">Kata penggolong diambil dari catatan CC-CEDICT. 个 bisa dipakai untuk banyak kata benda dalam percakapan, tetapi tidak ditanyakan di sini.</p>'));
   });
 }
 
