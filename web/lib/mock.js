@@ -19,6 +19,8 @@ export const FORMAT = {
   5: { L: 35, R: 35, W: 2, min: 105 },
   6: { L: 40, R: 40, W: 2, min: 120 },
 };
+// Longest text (characters, punctuation included) read aloud in the listening section.
+export const LISTEN_MAX = { 1: 150, 2: 200, 3: 300, 4: 400, 5: 500, 6: 600 };
 export const SECTIONS = { L: 'Mendengar', R: 'Membaca', W: 'Menulis' };
 export const PASS_PCT = 60; // of the total, as in the HSK 2.0 scoring; HSK 3.0 cut scores are not published here
 
@@ -65,9 +67,25 @@ export function buildMock({ words, readings, lv, rand = Math.random }) {
     sents = sents.filter((s) => { if (got.length < n && ok(s)) { got.push(s); return false; } return true; });
     return got;
   };
-  const trOthers = (s) => mix(sents.concat(...readings.filter((p) => p.lv === lv).map((p) => p.ps.flat().map(([zh, ws, tr]) => ({ zh, words: ws, tr }))))).filter((x) => x.zh !== s.zh).map((x) => x.tr);
-  const passages = mix(readings.filter((p) => p.lv === lv && p.q.length));
+  // Wrong meanings come from the same text first (same people and setting), closest in length, so
+  // neither the topic nor the length gives the answer away; then from the other texts of the level.
+  const trOf = (p) => p.ps.flat().map((x) => x[2]);
+  const levelTr = readings.filter((p) => p.lv === lv).flatMap(trOf);
+  const trOthers = (s) => {
+    const pid = s.id.split(':')[0];
+    const near = (list) => mix([...new Set(list)]).filter((t) => t !== s.tr)
+      .map((t) => [t, Math.abs(t.length - s.tr.length) / Math.max(t.length, s.tr.length)]).sort((x, y) => x[1] - y[1]).map((x) => x[0]);
+    const own = readings.find((p) => p.id === pid);
+    return [...near(own ? trOf(own) : []).filter((t, k, l) => k < 8), ...near(levelTr)];
+  };
+  // Listening texts must be short (a story chapter of 1000-1800 hanzi read in full takes several
+  // minutes): texts up to LISTEN_MAX[lv] characters, or the shortest ones if too few. Reading: any.
+  const hz = (p) => p.ps.flat().reduce((n, x) => n + x[0].length, 0);
+  const withQ = readings.filter((p) => p.lv === lv && p.q.length);
   const pL = lv <= 2 ? 1 : 2;
+  const fit = withQ.filter((p) => hz(p) <= LISTEN_MAX[lv]);
+  const listen = (fit.length >= pL ? mix(fit) : [...withQ].sort((x, y) => hz(x) - hz(y))).slice(0, pL);
+  const passages = [...listen, ...mix(withQ.filter((p) => !listen.includes(p)))];
   const qs = [];
   const passageQs = (p, sec) => p.q.map((q) => {
     const idx = mix(q.o.map((_, k) => k));

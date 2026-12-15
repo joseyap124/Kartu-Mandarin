@@ -15,7 +15,9 @@ export function sentencesOf(readings, lv) {
     if (p.lv !== lv) continue;
     p.ps.forEach((para) => para.forEach(([zh, words, tr], k) => {
       const n = words.filter(isWord).length;
-      if (n >= 3 && n <= max) out.push({ id: `${p.id}:${out.length}:${k}`, zh, words, tr });
+      // A sentence cut from the middle of a longer quotation has an unpaired quote mark: skip it.
+      const paired = (zh.match(/“/g) || []).length === (zh.match(/”/g) || []).length;
+      if (n >= 3 && n <= max && paired) out.push({ id: `${p.id}:${out.length}:${k}`, zh, words, tr });
     }));
   }
   return out;

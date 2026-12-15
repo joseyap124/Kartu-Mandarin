@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { buildMock, gradeMock, isRight, FORMAT } from '../web/lib/mock.js';
+import { buildMock, gradeMock, isRight, FORMAT, LISTEN_MAX } from '../web/lib/mock.js';
 import { isWord } from '../web/lib/sentence.js';
 
 const dict = JSON.parse(readFileSync(new URL('../web/dict.json', import.meta.url)));
@@ -17,6 +17,9 @@ for (let lv = 1; lv <= 6; lv++) {
       const m = buildMock({ words, readings, lv, rand });
       const count = (sec) => m.qs.filter((q) => q.sec === sec).length;
       assert.deepEqual([count('L'), count('R'), count('W')], [FORMAT[lv].L, FORMAT[lv].R, FORMAT[lv].W]);
+      const hz = (id) => readings.find((p) => p.id === id).ps.flat().reduce((n, x) => n + x[0].length, 0);
+      for (const id of new Set(m.qs.filter((q) => q.type === 'lpq').map((q) => q.pid))) assert.ok(hz(id) <= LISTEN_MAX[lv], `listening text ${id} is short`);
+      for (const q of m.qs.filter((x) => x.s)) assert.equal((q.s.zh.match(/“/g) || []).length, (q.s.zh.match(/”/g) || []).length, `quotes paired: ${q.s.zh}`);
       const sentences = m.qs.filter((q) => q.s).map((q) => q.s.zh);
       assert.equal(new Set(sentences).size, sentences.length, 'no sentence used twice');
       for (const q of m.qs) {
