@@ -94,3 +94,86 @@
 ? Menurut penulis, menjaga lingkungan adalah... | *Bisa dilakukan setiap orang lewat hal kecil | Hanya urusan pemerintah dan perusahaan besar | Sangat sulit dilakukan oleh orang biasa | Tidak penting bagi kehidupan sehari-hari
 ? Apa manfaat bersepeda atau berjalan kaki? | *Mengurangi polusi dan melatih tubuh | Lebih cepat sampai daripada naik mobil | Lebih murah daripada naik bus kota | Bisa membawa lebih banyak barang
 ? Apa arti 积少成多 dalam teks? | *Hal kecil, bila terkumpul, menjadi besar | Semakin sedikit barang yang dimiliki, semakin baik hidupnya | Jangan membuang sampah sembarangan | Belanja sedikit saja setiap hari
+
+@ h4-06 | 搬家 | Pindah rumah
+! 宿舍 | sùshè | asrama
+! 挤 | jǐ | berdesakan
+上个周末，我从学校宿舍搬到了公司附近的一个小房子。 | Akhir pekan lalu, saya pindah dari asrama kampus ke sebuah rumah kecil di dekat kantor.
+房子虽然不大，但是很干净，窗户外面就是一个小公园。 | Rumahnya tidak besar, tetapi sangat bersih; di luar jendela langsung ada sebuah taman kecil.
+搬家那天，两个好朋友来帮忙，我们一共搬了十几个箱子。 | Pada hari pindahan, dua sahabat datang membantu; kami memindahkan belasan kotak semuanya.
+最重的是书，我的书比衣服还多。 | Yang paling berat adalah buku; buku saya bahkan lebih banyak daripada baju.
+
+搬完以后，大家都累坏了，我就请他们去楼下的饭馆吃饭。 | Selesai pindahan, semua sangat lelah, jadi saya mentraktir mereka makan di rumah makan di lantai bawah.
+朋友笑着说：“以后你上班只要走十分钟，不用再早起挤公共汽车了。” | Teman saya berkata sambil tertawa, "Mulai sekarang kamu cukup berjalan sepuluh menit ke kantor, tidak perlu lagi bangun pagi dan berdesakan di bus."
+我也觉得很高兴，因为每天可以多睡半个小时。 | Saya juga merasa senang, karena setiap hari bisa tidur setengah jam lebih lama.
+? Ke mana penulis pindah? | *Ke rumah kecil di dekat kantor | Ke asrama kampus yang baru | Ke apartemen besar di pusat kota | Ke rumah orang tuanya
+? Barang apa yang paling berat? | *Buku-bukunya | Baju-bajunya | Lemari pakaian | Kotak berisi piring
+? Mengapa penulis merasa senang? | *Bisa tidur setengah jam lebih lama | Gajinya naik bulan ini | Rumahnya sangat besar dan murah | Teman-temannya tinggal di gedung yang sama
+
+@ h4-07 | 图书馆的新规定 | Aturan baru perpustakaan
+! 阅览室 | yuèlǎnshì | ruang baca
+! 开门 | kāimén | buka (toko, kantor)
+学校图书馆从下个月开始有几条新规定。 | Mulai bulan depan, perpustakaan kampus punya beberapa aturan baru.
+第一，周末开门的时间变了，从早上九点到晚上十点。 | Pertama, jam buka akhir pekan berubah, dari pukul sembilan pagi sampai pukul sepuluh malam.
+第二，每个学生一次最多可以借十本书，时间是一个月。 | Kedua, setiap mahasiswa sekali pinjam paling banyak sepuluh buku, untuk waktu satu bulan.
+如果需要更长的时间，可以在网上再借一次。 | Kalau butuh waktu lebih lama, bisa memperpanjang sekali lagi secara daring.
+第三，三楼的阅览室只能安静地{de}学习，不能打电话，也不能吃东西。 | Ketiga, ruang baca di lantai tiga hanya untuk belajar dengan tenang; tidak boleh menelepon dan tidak boleh makan.
+
+图书馆的老师说，这些规定是根据同学们的意见做的。 | Petugas perpustakaan mengatakan aturan-aturan ini dibuat berdasarkan masukan para mahasiswa.
+很多同学觉得周末开门的时间太短，考试以前常常找不到座位。 | Banyak mahasiswa merasa jam buka akhir pekan terlalu pendek, dan menjelang ujian sering tidak mendapat tempat duduk.
+现在这个问题应该能解决了。 | Sekarang masalah ini seharusnya bisa teratasi.
+? Berapa buku yang boleh dipinjam sekali? | *Paling banyak sepuluh buku | Paling banyak lima buku | Tidak dibatasi asal dikembalikan | Dua puluh buku selama dua bulan
+? Apa yang tidak boleh dilakukan di ruang baca lantai tiga? | *Menelepon dan makan | Membaca koran | Memakai komputer sendiri untuk belajar | Meminjam buku dari rak
+? Mengapa jam buka akhir pekan diubah? | *Mahasiswa merasa jam bukanya terlalu pendek | Petugas ingin libur lebih lama | Ada banyak buku baru yang harus disusun | Biaya listriknya terlalu mahal
+
+@ h4-08 | 第一次做饭 | Pertama kali memasak
+! 炒 | chǎo | menumis
+! 锅 | guō | wajan
+! 黑 | hēi | hitam
+! 淡 | dàn | hambar
+妈妈出差一个星期，爸爸工作很忙，我决定自己做晚饭。 | Ibu dinas ke luar kota seminggu dan ayah sangat sibuk bekerja, jadi saya memutuskan memasak makan malam sendiri.
+我在网上找了一个简单的菜：西红柿炒鸡蛋。 | Saya mencari sebuah masakan sederhana di internet: tumis tomat dan telur.
+看起来很容易，可是做起来就不一样了。 | Kelihatannya mudah, tetapi saat dikerjakan ternyata lain.
+我先把鸡蛋放进锅里，结果油太热，鸡蛋一下子就黑了。 | Saya memasukkan telur ke wajan lebih dulu, akibatnya minyaknya terlalu panas dan telurnya langsung gosong.
+第二次我小心多了，可是又忘了放盐。 | Kedua kalinya saya jauh lebih hati-hati, tetapi lupa memberi garam.
+
+爸爸回家以后，吃了一口，笑着说：“味道有点儿淡，不过第一次能做到这样，已经很不错了。” | Setelah ayah pulang, dia mencicipi sesuap dan berkata sambil tersenyum, "Rasanya agak hambar, tapi pertama kali bisa begini sudah sangat lumayan."
+那天晚上，我们一边吃，一边给妈妈打电话，告诉她这个好消息。 | Malam itu, kami makan sambil menelepon ibu dan memberitahunya kabar baik ini.
+? Mengapa penulis memasak sendiri? | *Ibu sedang dinas dan ayah sibuk | Ibu sedang dirawat di rumah sakit | Ia ingin ikut lomba memasak | Ayah memintanya belajar memasak
+? Apa yang terjadi pada percobaan pertama? | *Telurnya gosong karena minyak terlalu panas | Ia lupa memberi garam | Tomatnya ternyata sudah habis | Wajannya rusak di tengah memasak
+? Apa kata ayah tentang masakannya? | *Agak hambar, tapi sudah lumayan | Terlalu asin dan tidak bisa dimakan | Lebih enak daripada masakan ibu | Ia tidak mau mencicipinya
+
+@ h4-09 | 坐地铁上班 | Naik kereta bawah tanah ke kantor
+! 王 | Wáng | Wang (nama marga)
+! 单程 | dānchéng | sekali jalan
+! 挤 | jǐ | penuh sesak
+! 英文 | Yīngwén | bahasa Inggris
+! 进步 | jìnbù | kemajuan, maju
+王先生每天坐地铁上班，单程要一个多小时。 | Pak Wang setiap hari naik kereta bawah tanah ke kantor; sekali jalan lebih dari satu jam.
+早上七点到九点是地铁最挤的时候，车里的人多得连手机都拿不出来。 | Pukul tujuh sampai sembilan pagi adalah waktu kereta paling penuh; penumpangnya begitu banyak sampai ponsel pun tak bisa dikeluarkan.
+以前他觉得这段时间都浪费了，心情也不好。 | Dulu dia merasa waktu ini terbuang sia-sia, dan suasana hatinya pun buruk.
+
+后来，他决定早一点儿出门，六点半就上车。 | Kemudian dia memutuskan berangkat lebih awal, naik kereta pukul setengah tujuh.
+这时候人比较少，常常能找到座位。 | Saat itu penumpangnya relatif sedikit, dan dia sering mendapat tempat duduk.
+他用这一个小时听英文，或者看几页小说。 | Dia memakai satu jam itu untuk mendengarkan bahasa Inggris atau membaca beberapa halaman novel.
+半年下来，他已经读完了十本书，英文也进步了不少。 | Setelah setengah tahun, dia sudah selesai membaca sepuluh buku, dan bahasa Inggrisnya juga banyak kemajuan.
+? Berapa lama perjalanan Pak Wang sekali jalan? | *Lebih dari satu jam | Sekitar setengah jam | Dua jam lebih sedikit | Sepuluh menit saja
+? Apa yang diubah Pak Wang? | *Berangkat lebih awal, pukul setengah tujuh | Pindah rumah ke dekat kantornya | Naik taksi setiap pagi | Berangkat lebih siang, pukul sembilan
+? Apa hasilnya setelah setengah tahun? | *Sudah membaca sepuluh buku dan bahasa Inggrisnya maju | Ia mendapat mobil baru dari kantornya | Ia jadi sering terlambat ke kantor | Ia berhenti naik kereta bawah tanah
+
+@ h4-10 | 一张旧照片 | Sebuah foto lama
+! 小红 | Xiǎo Hóng | Xiao Hong (nama orang)
+! 抽屉 | chōuti | laci
+! 群 | qún | grup (obrolan)
+! 北京 | Běijīng | Beijing
+整理房间的时候，我在抽屉里发现了一张旧照片。 | Saat merapikan kamar, saya menemukan sebuah foto lama di dalam laci.
+照片上是小学三年级的我和同学小红，我们站在学校门口，笑得特别开心。 | Di foto itu ada saya waktu kelas tiga SD bersama teman sekelas, Xiao Hong; kami berdiri di depan gerbang sekolah dan tertawa sangat gembira.
+那时候我们每天一起上学，一起做作业，还说好以后要一起上大学。 | Waktu itu kami setiap hari berangkat sekolah bersama, mengerjakan PR bersama, bahkan berjanji kelak kuliah bersama.
+后来她跟父母搬到了南方，我们就慢慢没有了联系。 | Kemudian dia pindah ke selatan bersama orang tuanya, dan kami perlahan kehilangan kontak.
+
+我把照片发到了小学同学的群里，没有想到第二天就收到了小红的消息。 | Saya mengirim foto itu ke grup teman SD, tak disangka keesokan harinya saya menerima pesan dari Xiao Hong.
+她现在是一名医生，下个月正好要来北京开会。 | Sekarang dia seorang dokter, dan bulan depan kebetulan akan datang ke Beijing untuk rapat.
+我们约好了见面，我打算把这张照片送给她。 | Kami berjanji bertemu, dan saya berencana memberikan foto ini kepadanya.
+? Di mana penulis menemukan foto itu? | *Di dalam laci saat merapikan kamar | Di grup teman SD | Di depan gerbang sekolah lama | Di rumah orang tua Xiao Hong
+? Mengapa mereka kehilangan kontak? | *Xiao Hong pindah ke selatan bersama orang tuanya | Mereka bertengkar waktu kelas tiga | Penulis pindah ke luar negeri | Xiao Hong tidak punya ponsel
+? Apa pekerjaan Xiao Hong sekarang? | *Dokter | Guru SD | Wartawan | Polisi

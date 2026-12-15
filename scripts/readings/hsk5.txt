@@ -112,3 +112,112 @@
 ? Apa keadaan penulis saat menulis surat? | *Baru lulus kuliah dan sedang mencari kerja | Sudah punya kedai kopi kecil di dekat kampus | Masih kuliah di tingkat akhir | Sudah bekerja sepuluh tahun di sebuah bank
 ? Apa impian penulis? | *Membuka kedai kopi sendiri | Menjadi dokter di rumah sakit besar | Pindah dan bekerja di luar negeri | Menjadi guru di kampung halaman
 ? Menurut penulis, apa yang menakutkan? | *Tidak berani mencoba karena takut gagal | Kegagalan itu sendiri, apa pun bentuknya | Bekerja terlalu keras sampai jatuh sakit | Tidak punya cukup uang untuk memulai
+
+@ h5-06 | 共享单车 | Sepeda sewa bersama
+这几年，城市的街道两边出现了越来越多五颜六色的共享单车。 | Beberapa tahun ini, di kedua sisi jalan kota muncul semakin banyak sepeda sewa bersama yang berwarna-warni.
+只要用手机扫一下车上的二维码，就可以把车骑走，到了目的地再把车锁上，按骑的时间付钱。 | Cukup memindai kode QR di sepeda dengan ponsel, sepeda bisa langsung dipakai; setelah sampai tujuan, sepeda dikunci lagi dan dibayar sesuai lama pemakaian.
+! 共享单车 | gòngxiǎng dānchē | sepeda sewa bersama
+! 扫 | sǎo | memindai
+! 二维码 | èrwéimǎ | kode QR
+! 锁 | suǒ | mengunci
+
+对上班族来说，从地铁站到公司这段路走路太远，打车又太贵，骑共享单车正合适。 | Bagi pekerja kantoran, jarak dari stasiun kereta ke kantor terlalu jauh untuk berjalan kaki, sedangkan naik taksi terlalu mahal, jadi sepeda sewa paling pas.
+而且骑车不会污染空气，还能顺便锻炼身体。 | Selain itu, bersepeda tidak mencemari udara dan sekalian bisa berolahraga.
+
+不过，问题也跟着来了。 | Namun, masalah pun ikut datang.
+有的人骑完以后把车随便放在路中间，挡住了行人；有的车被弄坏了，却没有人修理。 | Ada orang yang setelah selesai menaruh sepeda sembarangan di tengah jalan sehingga menghalangi pejalan kaki; ada sepeda yang dirusak, tetapi tidak ada yang memperbaikinya.
+! 挡 | dǎng | menghalangi
+为了解决这些问题，很多城市在路边画出了专门的停车区，车必须停在区里才_能锁上。 | Untuk mengatasi masalah ini, banyak kota menggambar area parkir khusus di pinggir jalan; sepeda harus diparkir di dalam area itu baru bisa dikunci.
+看来，一件新东西是不是真的方便，不只看技术，也要看大家是不是遵守规则。 | Tampaknya, benar-benar praktis atau tidaknya sebuah hal baru bukan hanya bergantung pada teknologinya, tetapi juga pada apakah semua orang menaati aturan.
+? Bagaimana cara membayar sepeda sewa ini? | *Sesuai lama sepeda dipakai | Sesuai jarak yang ditempuh | Biaya tetap setiap kali naik | Gratis untuk setengah jam pertama
+? Masalah apa yang disebut dalam teks? | *Sepeda diparkir sembarangan dan dirusak | Tarifnya naik terlalu cepat | Aplikasinya sering tidak bisa dibuka | Jumlah sepedanya kurang banyak
+? Apa solusi yang dibuat banyak kota? | *Area parkir khusus di pinggir jalan | Denda besar bagi setiap pengguna | Larangan bersepeda di jalan besar | Petugas yang menjaga setiap sepeda
+
+@ h5-07 | 失眠 | Susah tidur
+! 小林 | Xiǎo Lín | Xiao Lin (nama orang)
+! 失眠 | shīmián | susah tidur, insomnia
+小林最近总是失眠，每天晚上躺在床上一两个小时都睡不着。 | Akhir-akhir ini Xiao Lin selalu susah tidur; setiap malam ia berbaring di ranjang satu-dua jam tetapi tetap tidak bisa tidur.
+第二天上班的时候，他头疼得厉害，工作也老出错。 | Keesokan harinya saat bekerja, kepalanya sakit sekali dan pekerjaannya pun sering salah.
+
+他去看了医生。 | Ia pergi ke dokter.
+医生问了他几个问题，发现他每天睡觉前都要玩一个多小时手机，有时还会在晚上喝咖啡。 | Dokter menanyakan beberapa hal dan mendapati bahwa setiap hari sebelum tidur ia bermain ponsel lebih dari satu jam, kadang juga minum kopi di malam hari.
+医生告诉他，手机的光会让大脑以为还是白天，咖啡也会让人兴奋，这些都是失眠的原因。 | Dokter memberitahunya bahwa cahaya ponsel membuat otak mengira masih siang, dan kopi juga membuat orang bersemangat; semua itu penyebab susah tidur.
+! 大脑 | dànǎo | otak
+
+医生没有给他开药，而是给了他三个建议：睡前一个小时不看手机；下午三点以后不喝咖啡；每天固定时间睡觉和起床。 | Dokter tidak memberinya obat, melainkan tiga saran: satu jam sebelum tidur tidak melihat ponsel; setelah pukul tiga sore tidak minum kopi; setiap hari tidur dan bangun pada jam yang tetap.
+一开始，小林觉得很难做到，可是坚持了两个星期以后，他发现自己躺下不久就能睡着了。 | Awalnya Xiao Lin merasa sulit melakukannya, tetapi setelah bertahan dua minggu, ia mendapati dirinya bisa tertidur tak lama setelah berbaring.
+? Apa akibat susah tidur bagi Xiao Lin? | *Sakit kepala dan sering salah saat bekerja | Ia sering terlambat datang ke kantor | Ia jadi tidak mau makan sama sekali | Ia tertidur di tengah rapat
+? Apa yang diberikan dokter? | *Tiga saran, tanpa obat | Obat tidur untuk dua minggu | Surat izin istirahat dari kantor | Teh khusus untuk diminum malam hari
+? Mana yang TIDAK termasuk saran dokter? | *Berolahraga sebelum tidur | Tidak melihat ponsel sejam sebelum tidur | Tidak minum kopi setelah pukul tiga | Tidur dan bangun pada jam yang tetap
+
+@ h5-08 | 马拉松志愿者 | Relawan maraton
+! 马拉松 | mǎlāsōng | maraton
+! 志愿者 | zhìyuànzhě | relawan
+上个周末，我们城市举行了一场马拉松比赛，我第一次报名当了志愿者。 | Akhir pekan lalu, kota kami mengadakan lomba maraton, dan untuk pertama kalinya saya mendaftar menjadi relawan.
+我的任务是在二十公里的地方给运动员送水。 | Tugas saya adalah membagikan air kepada para atlet di titik dua puluh kilometer.
+! 公里 | gōnglǐ | kilometer
+! 瓶 | píng | botol (kata penggolong)
+! 摆 | bǎi | menata
+
+那天早上五点我就到了，和其他志愿者一起把几千瓶水摆在桌子上。 | Pagi itu pukul lima saya sudah tiba, dan bersama relawan lain menata ribuan botol air di atas meja.
+七点半，第一批运动员跑过来了，他们跑得那么快，我差点儿来不及把水递过去。 | Pukul setengah delapan, rombongan atlet pertama berlari mendekat; mereka berlari begitu cepat sampai saya hampir tidak sempat menyerahkan air.
+! 递 | dì | menyerahkan
+
+后来，跑过来的人越来越多，有年轻人，也有头发白了的老人。 | Kemudian, yang berlari mendekat semakin banyak; ada anak muda, ada juga orang tua yang rambutnya sudah putih.
+最让我感动的是一位七十多岁的爷爷，他跑得很慢，可是每接过一瓶水，都会笑着对我们说“谢谢”。 | Yang paling membuat saya terharu adalah seorang kakek berusia tujuh puluhan; ia berlari sangat pelan, tetapi setiap kali menerima sebotol air, ia selalu berkata "terima kasih" sambil tersenyum.
+
+比赛结束的时候，我的腿和胳膊都很酸，可是心里特别高兴。 | Ketika lomba selesai, kaki dan lengan saya pegal semua, tetapi hati saya sangat gembira.
+我决定明年不当志愿者了，我要自己去跑。 | Saya memutuskan tahun depan tidak menjadi relawan lagi; saya mau ikut berlari sendiri.
+! 胳膊 | gēbo | lengan
+! 酸 | suān | pegal
+? Apa tugas penulis dalam lomba itu? | *Membagikan air di titik 20 kilometer | Mencatat waktu para pelari di garis akhir | Mengatur jalan untuk mobil di sekitar lomba | Memberi pertolongan pada pelari yang jatuh
+? Mengapa penulis terharu oleh seorang kakek? | *Ia selalu tersenyum dan berterima kasih | Ia menjadi juara di kelompok usianya | Ia berlari bersama cucunya | Ia tetap berlari meski kakinya terluka
+? Apa rencana penulis tahun depan? | *Ikut berlari sendiri | Menjadi relawan lagi di titik yang sama | Mengajak teman-temannya menjadi relawan | Menonton lomba dari pinggir jalan
+
+@ h5-09 | 周末的二手市场 | Pasar barang bekas akhir pekan
+! 二手 | èrshǒu | bekas, tangan kedua
+我家附近有一个二手市场，每到周六上午，广场上就摆满了各种旧东西。 | Di dekat rumah saya ada pasar barang bekas; setiap Sabtu pagi, alun-alun penuh dengan berbagai macam barang lama.
+有旧书、旧衣服、旧玩具，还有一些我连名字都叫不出来的老_家具。 | Ada buku lama, baju lama, mainan lama, dan beberapa perabot tua yang namanya pun tidak bisa saya sebutkan.
+! 广场 | guǎngchǎng | alun-alun
+! 摆 | bǎi | menata
+
+卖东西的人大部分不是为了赚钱，而是觉得东西扔了太可惜，希望它们能找到新主人。 | Sebagian besar penjual bukan untuk mencari untung, melainkan merasa sayang kalau barangnya dibuang, dan berharap barang itu menemukan pemilik baru.
+买东西的人也很开心，因为花很少的钱就能买到有用的东西。 | Pembeli juga senang karena dengan sedikit uang bisa mendapat barang yang berguna.
+! 赚钱 | zhuànqián | mencari untung, menghasilkan uang
+! 扔 | rēng | membuang
+
+上个周六，我在一个老奶奶的摊位上看到一台旧收音机。 | Sabtu lalu, saya melihat sebuah radio tua di lapak seorang nenek.
+她说那是她丈夫年轻时买的，丈夫去世以后，她一直舍不得卖。 | Ia bilang radio itu dibeli suaminya waktu muda; setelah suaminya meninggal, ia selalu tidak rela menjualnya.
+! 摊位 | tānwèi | lapak
+! 收音机 | shōuyīnjī | radio
+! 去世 | qùshì | meninggal dunia
+! 舍不得 | shěbude | tidak rela, sayang melepas
+我问她为什么现在要卖，她说：“放在家里没有人听，还不如让喜欢它的人带走。” | Saya bertanya mengapa sekarang ia mau menjualnya, ia berkata, "Disimpan di rumah tidak ada yang mendengarkan, lebih baik dibawa pulang oleh orang yang menyukainya."
+最后，我只花了二十块钱就把它买了回来，现在每天早上都用它听新闻。 | Akhirnya, saya membelinya hanya dengan dua puluh yuan, dan sekarang setiap pagi saya mendengarkan berita dengannya.
+? Mengapa kebanyakan penjual datang ke pasar itu? | *Sayang kalau barangnya dibuang | Mereka butuh uang untuk hidup | Mereka akan pindah ke kota lain | Pasar itu tidak memungut biaya lapak
+? Siapa yang dulu membeli radio itu? | *Suami nenek penjual | Nenek itu sendiri saat masih muda | Anak laki-laki nenek itu | Ayah si penulis
+? Untuk apa penulis memakai radio itu sekarang? | *Mendengarkan berita setiap pagi | Mendengarkan musik sebelum tidur | Hanya dipajang di ruang tamu | Dijual lagi dengan harga lebih mahal
+
+@ h5-10 | 爷爷学做菜 | Kakek belajar memasak
+我奶奶做了一辈子的饭，爷爷连鸡蛋都没有煎过。 | Nenek saya memasak seumur hidupnya, sedangkan kakek bahkan belum pernah menggoreng telur.
+! 一辈子 | yíbèizi | seumur hidup
+! 煎 | jiān | menggoreng (dengan sedikit minyak)
+去年奶奶的腰受了伤，医生说她至少三个月不能站太久。 | Tahun lalu pinggang nenek cedera, dan dokter bilang setidaknya tiga bulan ia tidak boleh berdiri terlalu lama.
+! 腰 | yāo | pinggang
+于是，七十五岁的爷爷第一次走进了厨房。 | Maka, kakek yang berusia tujuh puluh lima tahun untuk pertama kalinya masuk ke dapur.
+
+一开始，他连盐和糖都分不清楚，做的菜不是太咸就是太甜。 | Awalnya, ia bahkan tidak bisa membedakan garam dan gula; masakannya kalau tidak terlalu asin, ya terlalu manis.
+奶奶就坐在厨房门口的椅子上，一步一步地{de}教他。 | Nenek duduk di kursi di depan pintu dapur dan mengajarinya selangkah demi selangkah.
+我们也把做菜的视频发给他，他看不懂的地方，就打电话问我们。 | Kami juga mengirim video memasak kepadanya; bagian yang tidak ia pahami, ia tanyakan lewat telepon kepada kami.
+! 视频 | shìpín | video
+
+三个月以后，奶奶的腰好了，可是爷爷却不愿意离开厨房了。 | Tiga bulan kemudian, pinggang nenek sudah sembuh, tetapi kakek malah tidak mau meninggalkan dapur.
+他说，做了这么多年的饭，现在该让奶奶休息了。 | Katanya, nenek sudah memasak bertahun-tahun, sekarang giliran nenek beristirahat.
+今年_春节，全家人第一次吃到了爷爷做的年夜饭，他最拿手的是红烧鱼，大家都说比饭店的还好吃。 | Imlek tahun ini, seluruh keluarga untuk pertama kalinya menyantap makan malam Imlek buatan kakek; masakan andalannya ikan masak kecap, dan semua orang bilang lebih enak daripada di restoran.
+! 春节 | Chūnjié | Tahun Baru Imlek
+! 年夜饭 | niányèfàn | makan malam malam Tahun Baru Imlek
+! 拿手 | náshǒu | andalan, paling mahir
+! 红烧鱼 | hóngshāoyú | ikan masak kecap
+? Mengapa kakek mulai memasak? | *Pinggang nenek cedera | Nenek pergi ke luar kota | Ia ingin ikut kelas memasak | Dokter menyuruhnya lebih aktif
+? Bagaimana kakek belajar memasak? | *Diajari nenek dan menonton video | Ikut kursus di dekat rumah | Membaca buku resep tua milik nenek | Belajar dari koki di restoran
+? Apa masakan andalan kakek? | *Ikan masak kecap | Telur dadar sederhana | Sup tahu dan sayur | Tumis daging sapi

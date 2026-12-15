@@ -141,3 +141,128 @@
 ? Apa akibat waktu yang dihemat menurut teks? | *Orang justru semakin cemas | Orang menjadi jauh lebih santai | Orang menjadi lebih sehat dan bugar | Orang menjadi lebih kaya dari dulu
 ? Apa yang ditemukan para psikolog? | *Otak mudah letih dan konsentrasi menurun | Kecepatan membuat orang semakin pintar | Video pendek baik untuk melatih otak | Orang kini butuh waktu tidur lebih sedikit
 ? Menurut penulis, melambat itu... | *Bukan berarti malas, justru butuh keberanian | Tanda kemalasan yang harus segera diubah | Membuat kita tertinggal dari orang lain | Tidak mungkin dilakukan di kota besar
+
+@ h6-06 | 方言的未来 | Masa depan bahasa daerah
+! 方言 | fāngyán | dialek, bahasa daerah
+! 浙江 | Zhèjiāng | Zhejiang (provinsi)
+我的老家在浙江的一个小镇，那里的方言和普通话差别很大，外地人几乎一句也听不懂。 | Kampung halaman saya di sebuah kota kecil di Zhejiang; dialek di sana sangat berbeda dari bahasa Mandarin baku, orang luar hampir tidak paham satu kalimat pun.
+小时候，我在家跟父母说方言，在学校跟老师说普通话，两种语言切换得非常自然。 | Waktu kecil, di rumah saya berbicara dialek dengan orang tua dan di sekolah berbahasa Mandarin baku dengan guru; beralih di antara keduanya terasa sangat wajar.
+! 切换 | qiēhuàn | beralih
+
+可是到了我侄子这一代，情况完全变了。 | Namun pada generasi keponakan saya, keadaannya benar-benar berubah.
+他们从幼儿园起就只说普通话，回到家里，父母为了让他们将来不吃亏，也很少跟他们说方言。 | Sejak TK mereka hanya berbahasa Mandarin baku; di rumah pun, agar kelak anak-anak tidak dirugikan, orang tua jarang berbicara dialek dengan mereka.
+结果，孩子们能听懂一点儿，却已经说不出来了。 | Akibatnya, anak-anak masih bisa sedikit memahami, tetapi sudah tidak bisa mengucapkannya.
+! 侄子 | zhízi | keponakan laki-laki
+! 吃亏 | chīkuī | dirugikan
+
+有人认为，这是社会发展的必然结果，统一的语言有利于交流，没有必要为此担忧。 | Ada yang berpendapat ini akibat yang tak terhindarkan dari perkembangan masyarakat; bahasa yang seragam memudahkan komunikasi, jadi tidak perlu dikhawatirkan.
+但也有人指出，方言里保存着一个地方的历史、习俗和幽默，一种方言消失了，这些东西也会跟着消失。 | Namun ada juga yang menunjukkan bahwa dialek menyimpan sejarah, adat, dan humor suatu daerah; jika sebuah dialek hilang, semua itu ikut hilang.
+! 习俗 | xísú | adat kebiasaan
+! 幽默 | yōumò | humor
+近年来，一些地方开始把方言歌曲和故事录下来放到网上，还有学校开设了方言兴趣课。 | Beberapa tahun terakhir, sejumlah daerah mulai merekam lagu dan cerita berbahasa daerah lalu mengunggahnya ke internet, dan ada sekolah yang membuka kelas minat bahasa daerah.
+也许，普通话和方言并不是你死我活的关系，关键在于我们愿不愿意花一点儿力气去保留它。 | Mungkin bahasa Mandarin baku dan dialek tidak harus saling meniadakan; kuncinya adalah apakah kita mau sedikit berusaha melestarikannya.
+? Bagaimana kemampuan dialek generasi keponakan penulis? | *Masih sedikit paham tetapi tidak bisa berbicara | Sama sekali tidak paham satu kalimat pun | Lancar berbicara seperti orang tuanya | Lebih fasih berdialek daripada bahasa baku
+? Mengapa orang tua jarang berdialek dengan anaknya? | *Agar anaknya kelak tidak dirugikan | Mereka sendiri sudah lupa dialeknya | Sekolah melarang anak berbicara dialek | Anak-anak menolak mendengarkannya
+? Menurut pihak yang khawatir, apa yang hilang bersama dialek? | *Sejarah, adat, dan humor suatu daerah | Kemampuan anak belajar bahasa asing | Kesempatan kerja bagi orang desa | Hubungan baik antara guru dan murid
+
+@ h6-07 | 楼上的钢琴声 | Suara piano dari lantai atas
+! 钢琴 | gāngqín | piano
+搬进新家的第一个星期，我就发现了一个问题：楼上每天晚上八点准时传来钢琴声，一弹就是两个小时。 | Pada minggu pertama pindah ke rumah baru, saya langsung menemukan satu masalah: setiap malam tepat pukul delapan terdengar suara piano dari lantai atas, dan sekali main bisa dua jam.
+! 弹 | tán | memainkan (alat musik)
+而且弹来弹去总是同一首曲子，还常常在同一个地方弹错。 | Lagi pula yang dimainkan selalu lagu yang sama, dan sering salah di bagian yang sama.
+! 曲子 | qǔzi | lagu (instrumental)
+
+我忍了半个月，终于忍不住了，决定上楼去提意见。 | Saya menahan diri setengah bulan, akhirnya tidak tahan lagi dan memutuskan naik untuk menyampaikan keberatan.
+开门的是一个十来岁的小姑娘，眼睛红红的。 | Yang membuka pintu adalah seorang gadis kecil berusia sekitar sepuluh tahun, matanya merah.
+她妈妈告诉我，孩子下个月要参加考级，老师要求每天至少练两个小时，可她怎么练都弹不好那一段，刚才还因为这个哭了一场。 | Ibunya memberi tahu saya bahwa anaknya bulan depan akan ikut ujian tingkat, gurunya mewajibkan latihan minimal dua jam sehari, tetapi bagaimanapun berlatih ia tetap tidak bisa memainkan bagian itu dengan baik, dan barusan menangis karenanya.
+! 考级 | kǎojí | ujian kenaikan tingkat (musik)
+
+听到这里，我原本准备好的抱怨一句也说不出口了。 | Mendengar itu, keluhan yang sudah saya siapkan tak satu kalimat pun bisa terucap.
+我小时候也学过几年钢琴，就坐下来给她示范了那一段的指法。 | Waktu kecil saya juga pernah belajar piano beberapa tahun, jadi saya duduk dan memperagakan penjarian bagian itu.
+! 示范 | shìfàn | memperagakan, memberi contoh
+! 指法 | zhǐfǎ | penjarian (teknik jari)
+! 流畅 | liúchàng | lancar, mengalir
+后来，我们商量好，她每天晚上九点半以前练完。 | Kemudian kami sepakat bahwa ia selesai berlatih setiap malam sebelum pukul setengah sepuluh.
+一个月后，楼上传来的曲子终于完整流畅了，她还特地下楼来告诉我：考级通过了。 | Sebulan kemudian, lagu dari lantai atas akhirnya mengalir utuh dan lancar, dan ia bahkan sengaja turun untuk memberi tahu saya: ujiannya lulus.
+? Apa yang awalnya membuat penulis terganggu? | *Lagu yang sama dimainkan dua jam setiap malam | Piano dimainkan lewat tengah malam | Tetangga bertengkar setiap malam | Anak tetangga sering berlari di lantai atas
+? Mengapa penulis batal mengeluh? | *Ia tahu anak itu sedang tertekan menjelang ujian | Ibunya langsung meminta maaf berkali-kali | Ternyata suara itu dari rumah lain | Ia takut bertengkar dengan tetangga baru
+? Apa kesepakatan mereka? | *Latihan selesai sebelum pukul setengah sepuluh | Latihan hanya pada akhir pekan | Piano dipindah ke kamar lain | Penulis memberi les setiap malam
+
+@ h6-08 | 博物馆之夜 | Malam di museum
+! 博物馆 | bówùguǎn | museum
+过去，博物馆给人的印象总是安静、严肃，下午五点就关门，年轻人很少主动走进去。 | Dulu, museum selalu terkesan sunyi dan serius, tutup pukul lima sore, dan anak muda jarang masuk atas kemauan sendiri.
+! 严肃 | yánsù | serius, khidmat
+这两年，不少博物馆开始尝试在周末开放夜场，效果出人意料地{de}好。 | Dua tahun ini, tidak sedikit museum mulai mencoba membuka sesi malam pada akhir pekan, dan hasilnya ternyata bagus di luar dugaan.
+! 夜场 | yèchǎng | sesi malam
+! 出人意料 | chū rén yì liào | di luar dugaan
+
+晚上的博物馆和白天很不一样。 | Museum di malam hari sangat berbeda dengan siang hari.
+灯光暗下来以后，展品显得更加神秘；讲解员不再照着稿子念，而是像讲故事一样介绍每件文物背后的人和事。 | Setelah lampu diredupkan, benda pamer tampak lebih misterius; pemandu tidak lagi membaca naskah, melainkan memperkenalkan orang dan peristiwa di balik tiap benda bersejarah seperti bercerita.
+! 展品 | zhǎnpǐn | benda pamer
+! 讲解员 | jiǎngjiěyuán | pemandu museum
+! 稿子 | gǎozi | naskah
+! 文物 | wénwù | benda bersejarah
+有的博物馆还设计了互动游戏，让观众拿着地图寻找线索，最后解开一个历史谜题。 | Ada museum yang bahkan merancang permainan interaktif: pengunjung membawa peta untuk mencari petunjuk, lalu akhirnya memecahkan sebuah teka-teki sejarah.
+! 互动 | hùdòng | interaktif
+! 线索 | xiànsuǒ | petunjuk
+! 谜题 | mítí | teka-teki
+
+当然，也有人担心，热闹的活动会让博物馆变得像游乐场，影响文物的保护。 | Tentu saja, ada juga yang khawatir kegiatan yang ramai akan membuat museum seperti taman bermain dan mengganggu perlindungan benda bersejarah.
+对此，馆方的做法是严格限制每晚的人数，并且禁止在展厅里饮食。 | Menanggapi hal ini, pihak museum membatasi jumlah pengunjung setiap malam dengan ketat dan melarang makan-minum di ruang pamer.
+! 游乐场 | yóulèchǎng | taman bermain
+! 馆方 | guǎnfāng | pihak museum
+! 展厅 | zhǎntīng | ruang pamer
+! 饮食 | yǐnshí | makan dan minum
+一位馆长说：“文物不应该只躺在玻璃柜里，让更多人愿意走近它们，本身就是一种保护。” | Seorang kepala museum berkata, "Benda bersejarah tidak semestinya hanya terbaring di lemari kaca; membuat lebih banyak orang mau mendekatinya, itu sendiri adalah sebentuk perlindungan."
+! 馆长 | guǎnzhǎng | kepala museum
+! 柜 | guì | lemari
+? Apa yang berbeda dari cara pemandu di sesi malam? | *Bercerita, bukan membaca naskah | Berbicara dalam beberapa bahasa asing | Hanya memandu kelompok anak sekolah | Memakai pakaian tokoh sejarah
+? Apa kekhawatiran sebagian orang? | *Museum menjadi seperti taman bermain | Tiket malam terlalu mahal bagi pelajar | Pengunjung tersesat dalam gelap | Pemandu terlalu lelah bekerja malam
+? Apa yang dilakukan pihak museum untuk menanggapinya? | *Membatasi jumlah pengunjung dan melarang makan-minum | Menutup sesi malam untuk sementara | Menaikkan harga tiket dua kali lipat | Memindahkan benda berharga ke gudang
+
+@ h6-09 | 慢递 | Surat lambat
+! 慢递 | màndì | layanan surat lambat
+在一切都追求“快”的今天，有一种邮局服务却反其道而行之，名叫“慢递”。 | Di masa kini ketika segalanya mengejar "cepat", ada satu layanan pos yang justru melawan arus, namanya "surat lambat".
+! 反其道而行之 | fǎn qí dào ér xíng zhī | melakukan yang sebaliknya, melawan arus
+顾客写好一封信，自己选定一个将来的日期，邮局会把信保存起来，到了那一天再寄出去，最长可以等十年。 | Pelanggan menulis sepucuk surat dan memilih sendiri sebuah tanggal di masa depan; kantor pos akan menyimpan surat itu dan baru mengirimkannya pada hari tersebut, paling lama bisa menunggu sepuluh tahun.
+
+写慢递的人各有各的理由。 | Orang yang menulis surat lambat punya alasan masing-masing.
+有的是毕业生写给五年后的自己，记录下此刻的迷茫和期待；有的是新婚夫妻写给结婚十周年的对方；还有父母在孩子出生那天写下一封信，打算在孩子十八岁生日时寄到。 | Ada lulusan yang menulis untuk dirinya lima tahun lagi, mencatat kebingungan dan harapan saat ini; ada pasangan pengantin baru yang menulis untuk pasangannya pada ulang tahun pernikahan kesepuluh; ada juga orang tua yang menulis surat pada hari anaknya lahir, untuk dikirim tepat pada ulang tahun ke-18 sang anak.
+! 迷茫 | mímáng | bingung, tak tentu arah
+! 新婚 | xīnhūn | baru menikah
+! 周年 | zhōunián | ulang tahun (peringatan)
+
+不过，这项服务也面临着一个现实的难题：十年里，很多人会搬家、换手机号，信寄出去以后常常找不到收信人。 | Namun, layanan ini juga menghadapi masalah nyata: dalam sepuluh tahun, banyak orang pindah rumah dan mengganti nomor ponsel, sehingga surat yang dikirim sering tidak menemukan penerimanya.
+为此，一些慢递店会在寄信前一个月主动联系顾客，确认最新地址。 | Untuk itu, beberapa toko surat lambat menghubungi pelanggan sebulan sebelum surat dikirim untuk memastikan alamat terbaru.
+有人说，慢递寄出的不只是一张纸，而是一段被时间保存下来的心情。 | Ada yang berkata, yang dikirim surat lambat bukan sekadar selembar kertas, melainkan suasana hati yang diawetkan oleh waktu.
+? Bagaimana cara kerja layanan surat lambat? | *Surat disimpan lalu dikirim pada tanggal pilihan pelanggan | Surat dikirim lewat kapal laut yang lambat | Surat dikirim lewat jalan memutar yang jauh | Surat ditulis tangan oleh petugas pos
+? Siapa yang disebut menulis untuk ulang tahun ke-18 anaknya? | *Orang tua pada hari anaknya lahir | Kakek dan nenek pada hari pernikahan | Guru pada hari kelulusan murid | Lulusan baru untuk adik-adiknya
+? Masalah apa yang dihadapi layanan ini? | *Penerima sudah pindah atau ganti nomor | Kantor pos sering kehilangan surat | Ongkos penyimpanannya naik tiap tahun | Kertas surat rusak setelah lama disimpan
+
+@ h6-10 | 无人超市 | Supermarket tanpa kasir
+! 无人超市 | wúrén chāoshì | supermarket tanpa petugas
+公司楼下新开了一家无人超市，店里没有收银员，也看不到一个店员。 | Di bawah gedung kantor baru dibuka sebuah supermarket tanpa petugas; tidak ada kasir di dalamnya, dan tak terlihat seorang pegawai pun.
+! 收银员 | shōuyínyuán | kasir
+! 店员 | diànyuán | pegawai toko
+进门时用手机扫码，挑好东西以后直接走到出口，系统会自动识别你拿了什么，几秒后手机上就收到了账单。 | Saat masuk, pindai kode dengan ponsel; setelah memilih barang, langsung berjalan ke pintu keluar, sistem akan otomatis mengenali apa yang Anda ambil, dan beberapa detik kemudian tagihan sudah masuk di ponsel.
+! 扫码 | sǎomǎ | memindai kode
+! 识别 | shíbié | mengenali
+! 账单 | zhàngdān | tagihan
+
+第一次去的时候，我总觉得像在做什么坏事，走到门口还忍不住回头看了好几眼。 | Pertama kali ke sana, saya terus merasa seperti sedang berbuat sesuatu yang buruk; sampai di pintu pun saya tidak tahan menoleh beberapa kali.
+可是用了几次以后，我就离不开它了：中午排队买饭的时间本来就紧，在这里买一瓶水只要十几秒。 | Namun setelah beberapa kali, saya jadi bergantung padanya: waktu istirahat siang untuk antre beli makan memang sudah sempit, sedangkan di sini membeli sebotol air hanya butuh belasan detik.
+! 瓶 | píng | botol (kata penggolong)
+
+然而，并不是所有人都喜欢这种方式。 | Akan tetapi, tidak semua orang menyukai cara ini.
+楼里的保洁阿姨就说，她不会用手机付款，只好去远一点儿的小卖部。 | Bibi petugas kebersihan di gedung itu bilang ia tidak bisa membayar dengan ponsel, jadi terpaksa pergi ke warung yang sedikit lebih jauh.
+! 保洁 | bǎojié | (petugas) kebersihan
+! 小卖部 | xiǎomàibù | warung kecil
+还有人担心，摄像头无时无刻不在记录顾客的一举一动，个人隐私怎么保障？ | Ada pula yang khawatir kamera merekam setiap gerak-gerik pelanggan setiap saat; bagaimana privasi pribadi dijamin?
+! 摄像头 | shèxiàngtóu | kamera (pengawas)
+! 无时无刻 | wúshí-wúkè | setiap saat
+! 一举一动 | yìjǔ-yídòng | setiap gerak-gerik
+! 隐私 | yǐnsī | privasi
+技术让生活更方便了，但它也提醒我们：方便的同时，不能把一部分人落在后面。 | Teknologi membuat hidup lebih praktis, tetapi juga mengingatkan kita: sambil memudahkan, jangan sampai sebagian orang tertinggal.
+? Bagaimana cara membayar di supermarket itu? | *Sistem mengenali barang dan tagihan masuk ke ponsel | Membayar tunai ke mesin di pintu keluar | Memindai sendiri setiap barang di kasir | Membayar ke satpam di pintu keluar
+? Mengapa penulis akhirnya sering ke sana? | *Waktu istirahat siang sempit dan belanja di sana cepat | Harganya jauh lebih murah dari warung | Ada diskon khusus untuk karyawan | Toko itu buka dua puluh empat jam
+? Mengapa bibi petugas kebersihan tidak belanja di sana? | *Ia tidak bisa membayar dengan ponsel | Ia khawatir direkam kamera | Barang yang ia perlukan tidak dijual | Ia tidak boleh masuk saat jam kerja
