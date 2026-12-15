@@ -29,19 +29,25 @@ export function tradOf(data, h, p = '', known = false) {
   return out === word ? '' : out;
 }
 
-/** Traditional hanzi in `text` turned simplified, so a search typed in 學習 finds 学习. */
-export function toSimplified(data, text) {
+/**
+ * Traditional hanzi in `text` turned simplified, so a search typed in 學習 finds 学习. A hanzi for
+ * which `keep(ch)` is true stays: 著 is the traditional form of 着, but also simplified 著 (著名).
+ */
+export function toSimplified(data, text, keep = null) {
   if (!data) return text;
   if (!data.rev) {
     const rev = {};
-    for (const [s, t] of Object.entries(data.c || {})) rev[t] ||= s;
+    // Only to common hanzi: CC-CEDICT also lists rare ones (㝉, whose traditional form is 宁).
+    const common = /^[\u4e00-\u9fff]$/;
+    for (const [s, t] of Object.entries(data.c || {})) if (common.test(s)) rev[t] ||= s;
     for (const [s, v] of Object.entries(data.w || {})) {
       for (const t of typeof v === 'string' ? [v] : Object.values(v)) {
         const sc = [...s]; const tc = [...t];
-        if (sc.length === tc.length) tc.forEach((ch, i) => { if (ch !== sc[i]) rev[ch] ||= sc[i]; });
+        if (sc.length === tc.length) tc.forEach((ch, i) => { if (ch !== sc[i] && common.test(sc[i])) rev[ch] ||= sc[i]; });
       }
     }
+    for (const [t, ch] of Object.entries(data.r || {})) rev[t] ||= ch;
     data.rev = rev;
   }
-  return [...String(text ?? '')].map((ch) => data.rev[ch] || ch).join('');
+  return [...String(text ?? '')].map((ch) => (keep?.(ch) ? ch : data.rev[ch] || ch)).join('');
 }

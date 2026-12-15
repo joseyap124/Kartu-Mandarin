@@ -7,6 +7,7 @@
 //   c:   hanzi → traditional, for hanzi with exactly one traditional form that differs
 //        (used for words not in w, such as the user's own cards)
 //   amb: hanzi with more than one traditional form; a word not in w that has one is not converted
+//   r:   traditional → simplified for the forms of those hanzi (颱 → 台), for search and shared text
 // Output is CC BY-SA 4.0, like CC-CEDICT.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -86,7 +87,13 @@ for (const [ch, set] of perChar) {
   else { const t = [...set][0]; if (t !== ch) c[ch] = t; }
 }
 amb.sort();
-const out = { source: 'CC-CEDICT (https://cc-cedict.org/), CC BY-SA 4.0', w, c, amb: amb.join('') };
+// r: traditional → simplified for the hanzi above with more than one form (颱, 臺, 檯 → 台), which c
+// cannot hold. Going back is certain when a traditional hanzi has one simplified form.
+const back = new Map();
+for (const ch of amb) for (const t of perChar.get(ch)) if (t !== ch) (back.get(t) || back.set(t, new Set()).get(t)).add(ch);
+const r = {};
+for (const [t, set] of back) if (set.size === 1 && /^[\u4e00-\u9fff]$/.test([...set][0])) r[t] = [...set][0];
+const out = { source: 'CC-CEDICT (https://cc-cedict.org/), CC BY-SA 4.0', w, c, r, amb: amb.join('') };
 writeFileSync(join(root, 'web', 'trad.json'), `${JSON.stringify(out)}\n`);
 const split = Object.values(w).filter((x) => typeof x === 'object').length;
-console.log(`trad.json: ${Object.keys(w).length} kata (${split} berbeda menurut bacaan), ${Object.keys(c).length} hanzi pasti, ${amb.length} hanzi dengan lebih dari satu bentuk`);
+console.log(`trad.json: ${Object.keys(w).length} kata (${split} berbeda menurut bacaan), ${Object.keys(c).length} hanzi pasti, ${amb.length} hanzi dengan lebih dari satu bentuk, ${Object.keys(r).length} balik`);

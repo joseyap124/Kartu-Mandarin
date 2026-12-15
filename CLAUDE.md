@@ -110,6 +110,11 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   menulis, komponen hanzi, dan Simulasi HSK tetap sederhana. `trad.json` dimuat saat dibutuhkan, lalu halaman digambar
   ulang. Mode Tradisional memberi kelas `trad` pada `<html>` agar font TC dipakai lebih dulu. Pencarian selalu memakai
   `toSimplified()`.
+- Bagikan teks: `SharePlugin.java` (plugin `KartuShare`, intent `ACTION_SEND` text/plain di `AndroidManifest.xml`)
+  menyimpan teks sampai web memanggil `take()`. Versi web memakai `share_target` di `manifest.webmanifest`
+  (`?title=&text=&url=`). Keduanya masuk ke `openShared()` di `app.js`. Logika murninya (`cleanShared`, `shareKind`) ada
+  di `web/lib/share.js`, dites di `test/share.test.js`. Teks diubah ke sederhana dengan `simplified()`
+  (`toSimplified` + `keepChar`: hanzi yang ada di kamus tidak diubah).
 - Kata penggolong (`#liang/lv`): `web/lib/measure.js` (murni, dites di `test/measure.test.js`) dan
   `web/measure.json`. Bangun ulang dengan `node scripts/measure.js <cedict.json>` setelah `dict.json` berubah. Jawaban adalah
   penggolong pertama di CC-CEDICT. Pengecoh tidak boleh muncul bersama penggolong kata itu di entri CC-CEDICT mana pun

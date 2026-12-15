@@ -14,6 +14,7 @@ import { buildExam, grade, levelWords, EXAM_SIZE, EXAM_SECONDS, PASS } from './l
 import { pairItems, pairChoices, pairLabel, sandhiItems, sandhiRound, shuffled } from './lib/nada.js';
 import { CL_INFO, measureItems, measureQuestion, yiWith } from './lib/measure.js';
 import { tradOf, toSimplified } from './lib/trad.js';
+import { cleanShared, shareKind } from './lib/share.js';
 import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
 import { storySentences, meaningChoices } from './lib/listen.js';
 import { buildQuiz, gapWords, QUIZ_SIZE } from './lib/grammar.js';
@@ -137,6 +138,11 @@ function zh(text, p) {
   }).join('');
 }
 const applyScript = () => document.documentElement.classList.toggle('trad', tradOn());
+// Hanzi of the dictionary's words stay as they are when text is made simplified (著 in 著名).
+let dictChars = null;
+const keepChar = (ch) => Boolean(DICT) && (dictChars ||= new Set([...DICT.keys()].join(''))).has(ch);
+/** Text as the dictionary writes it: traditional hanzi made simplified once trad.json is loaded. */
+const simplified = (t) => (TRAD ? toSimplified(TRAD, t, keepChar) : t);
 let TRAD = null; let tradLoading = null;
 function loadTrad() {
   // Once loaded, a page drawn without it is drawn again (not a study round, which would restart,
@@ -1883,7 +1889,7 @@ function readListView(_, raw) {
   if (tab === 'saya') {
     const list = myReads().map((o) => item({ ...o, n: hanCount(o.text), q: [] }));
     $('#rlist').innerHTML = `<p class="muted intro">Ketik atau tempelkan teks bahasa Mandarin sendiri, misalnya bacaan dari buku pelajaran Anda. Teks hanya disimpan di perangkat ini dan tidak dibagikan. Setiap kata dapat diketuk untuk melihat artinya.</p>
-      ${list.length ? `<div class="rlist">${list.join('')}</div>` : `<div class="empty"><p>Belum ada bacaan sendiri.</p><a class="btn primary" href="#readnew">${icon('plus')} Tambah bacaan</a></div>`}`;
+      ${list.length ? `<div class="rlist">${list.join('')}</div>` : `<div class="empty"><p>Belum ada bacaan sendiri.</p>${NATIVE ? '<p class="muted">Teks Mandarin dari aplikasi lain juga bisa ditambahkan: pilih Bagikan, lalu Kartu Mandarin.</p>' : ''}<a class="btn primary" href="#readnew">${icon('plus')} Tambah bacaan</a></div>`}`;
     return;
   }
   loadReadings().then((all) => {
@@ -1903,6 +1909,34 @@ function readListView(_, raw) {
   });
 }
 
+/* ---------- text shared from another app ---------- */
+let SHARED = null; // { text, title } waiting for the reading editor
+/** A word or short phrase opens Cari Kata; longer text opens Tambah bacaan, filled in. */
+async function openShared(raw, subject) {
+  const sh = cleanShared(raw, subject);
+  const kind = shareKind(sh.text);
+  if (kind === 'none') { toast('Teks yang dibagikan tidak berisi hanzi.'); return; }
+  await Promise.all([dictReady, loadTrad()]);
+  const go = (hash) => { if (location.hash === hash) route(); else location.hash = hash; };
+  if (kind === 'word') { S.lastQuery = simplified(sh.text); saveQuiet(); go('#search'); return; }
+  SHARED = { text: sh.text, title: sh.title };
+  go('#readnew');
+}
+/** Android "Bagikan" (KartuShare plugin) and the installed web app's share target (?text=…). */
+function takeShared() {
+  const q = new URLSearchParams(location.search);
+  if (q.has('text') || q.has('title') || q.has('url')) {
+    const text = [q.get('text'), q.get('url')].filter(Boolean).join('\n');
+    history.replaceState(null, '', location.pathname + location.hash);
+    openShared(text, q.get('title') || '');
+  }
+  const P = Plugins.KartuShare;
+  if (!NATIVE || !P) return;
+  const take = () => P.take().then((r) => { if (r?.text) openShared(r.text, r.subject || ''); }).catch(() => {});
+  P.addListener('shared', take);
+  take();
+}
+
 function readNewView() {
   app.innerHTML = `${top('Tambah bacaan', { back: '#read/saya' })}
   <div class="page stack">
@@ -1912,11 +1946,19 @@ function readNewView() {
     <p class="muted" style="font-size:14px">Pinyin diambil dari kamus aplikasi. Untuk karakter yang memiliki lebih dari satu bacaan (misalnya 得, 长, 行), pinyin yang ditampilkan mungkin kurang tepat.</p>
     <button type="button" class="btn primary wide" id="rsave">Simpan bacaan</button>
   </div>`;
-  $('#rsave').addEventListener('click', () => {
-    const text = $('#rx').value.trim();
+  if (SHARED) {
+    $('#rt').value = SHARED.title;
+    $('#rx').value = SHARED.text;
+    $('#rx').insertAdjacentHTML('afterend', '<p class="help" id="rshared">Teks dari aplikasi lain. Periksa dan rapikan dulu bila perlu, lalu simpan.</p>');
+    SHARED = null;
+  }
+  loadTrad(); // traditional text is read with the simplified dictionary
+  $('#rsave').addEventListener('click', async () => {
+    await Promise.all([dictReady, loadTrad()]);
+    const text = simplified($('#rx').value.trim());
     if (!hanCount(text)) { toast('Teks belum berisi hanzi.'); return; }
     const id = `u-${Date.now().toString(36)}`;
-    myReads().unshift({ id, t: $('#rt').value.trim() || [...text].slice(0, 12).join(''), text, tr: $('#rr').value.trim(), at: Date.now() });
+    myReads().unshift({ id, t: simplified($('#rt').value.trim()) || [...text].slice(0, 12).join(''), text, tr: $('#rr').value.trim(), at: Date.now() });
     save();
     location.replace(`#readp/${id}`);
   });
@@ -2175,7 +2217,7 @@ function searchView() {
     S.lastQuery = q;
     if (!WORDS.length) { $('#res').innerHTML = '<p class="muted">Kamus sedang dimuat…</p>'; return; }
     if (!q.trim()) { $('#res').innerHTML = ''; return; }
-    const hits = searchWords(WORDS, TRAD ? toSimplified(TRAD, q) : q);
+    const hits = searchWords(WORDS, simplified(q));
     $('#res').innerHTML = hits.length ? `<h2 class="sub">${hits.length >= 60 ? '60 hasil teratas' : `${hits.length} hasil`}</h2><ul class="terms">${hits.map(wordRow).join('')}</ul>`
       : `<div class="empty"><p>Tidak ada kata yang cocok dengan “${esc(q)}”.</p></div>`;
   };
@@ -3512,6 +3554,7 @@ if (tradOn()) loadTrad();
 dictReady.then(() => $$('[data-ex]').forEach((el) => { el.outerHTML = segment(el.dataset.ex, (w) => DICT.has(w), DICT.maxLen)
   .map((x) => (x.word ? `<button type="button" class="w" data-w="${esc(x.text)}">${esc(zh(x.text))}</button>` : esc(zh(x.text)))).join(''); }));
 route();
+takeShared();
 syncDecks();
 scheduleReminders();
 pushWidget();

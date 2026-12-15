@@ -1139,3 +1139,25 @@ test('bentuk hanzi: simplified by default; Tradisional shows traditional hanzi i
   assert.deepEqual(errors, []);
   await page.close();
 });
+
+test('bagikan: shared long text opens Tambah bacaan filled in, saved simplified; a shared word opens Cari Kata', async () => {
+  const { page, errors } = await open();
+  const shared = (q) => `${URL.replace(/#.*$/, '')}?${new URLSearchParams(q)}`;
+  await page.goto(shared({ title: '週末', text: '今天天氣很好，我們去公園玩。\nhttps://example.com/a' }));
+  await page.waitForSelector('#rshared');
+  assert.equal(await page.inputValue('#rx'), '今天天氣很好，我們去公園玩。');
+  assert.equal(await page.inputValue('#rt'), '週末');
+  assert.equal(await page.evaluate(() => location.search), '', 'the shared text leaves the address');
+  await noOverflow(page);
+  await shot(page, '64-bagikan');
+  await page.click('#rsave');
+  await page.waitForSelector('button.w[data-w="天气"]');
+  const own = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).myReads?.[0] || null);
+  assert.equal(own?.text, '今天天气很好，我们去公园玩。');
+  await page.goto(shared({ text: '學習' }));
+  await page.waitForFunction(() => location.hash === '#search' && /学习/.test(document.querySelector('#res .wrow')?.textContent || ''));
+  await page.goto(shared({ text: 'hello world' }));
+  await page.waitForFunction(() => /tidak berisi hanzi/.test(document.body.textContent));
+  assert.deepEqual(errors, []);
+  await page.close();
+});
