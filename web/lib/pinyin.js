@@ -120,7 +120,7 @@ export function tonePieces(text, kind, pinyin = '') {
   let k = 0;
   for (const c of chars) {
     if (!HAN.test(c)) { out.push({ text: c, tone: 0 }); continue; }
-    if (c === '儿' && k > 0 && syls[k - 1].rhotic && !syls[k - 1].er) { syls[k - 1].er = true; out.push({ text: c, tone: syls[k - 1].tone }); continue; }
+    if ((c === '儿' || c === '兒') && k > 0 && syls[k - 1].rhotic && !syls[k - 1].er) { syls[k - 1].er = true; out.push({ text: c, tone: syls[k - 1].tone }); continue; }
     if (k >= syls.length) return [{ text: s, tone: 0 }];
     out.push({ text: c, tone: syls[k++].tone });
   }

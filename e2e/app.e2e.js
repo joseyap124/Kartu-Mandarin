@@ -31,7 +31,8 @@ async function open(width = 400) {
 }
 /** A first run opens on the welcome screen; most tests start from the example sets instead. */
 async function skipWelcome(page) {
-  await page.waitForSelector('.tile, #ob-skip');
+  await page.waitForSelector('.tile, [data-script]');
+  if (await page.locator('[data-script="simp"]').count()) await page.locator('[data-script="simp"]').click();
   if (await page.locator('#ob-skip').count()) await page.locator('#ob-skip').click();
   await page.waitForSelector('.tile');
 }
@@ -996,20 +997,25 @@ test('first run: pick a level and a daily goal, the level is added and the examp
   page.on('pageerror', (e) => errors.push(e.message));
   await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
   await page.goto(URL);
-  await page.waitForSelector('#ob-skip');
+  await page.waitForSelector('[data-script]');
   assert.equal(await page.locator('#tabbar a').count(), 0, 'no tab bar on the welcome screen');
+  // First question: simplified or traditional hanzi (simplified is the default).
+  assert.equal(await page.locator('[data-script="simp"]').getAttribute('aria-pressed'), 'true');
   await noOverflow(page);
   await shot(page, '00-welcome');
+  await page.locator('[data-script="trad"]').click();
+  await page.waitForSelector('#ob-skip');
+  await noOverflow(page);
   await page.locator('[data-lv="2"]').click();
   await page.locator('[data-goal="2"]').click();
   await page.waitForSelector('.folder[href="#mine/HSK%202"]', { timeout: 20000 });
   const st = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')));
   assert.equal(st.welcome, false);
-  assert.deepEqual([st.set.goal, st.set.newLimit], [40, 25]);
+  assert.deepEqual([st.set.goal, st.set.newLimit, st.set.script], [40, 25, 'trad']);
   assert.ok(st.decks.length > 5 && st.decks.every((d) => d.src?.startsWith('hsk2-')), 'only HSK 2 chapters, no example sets');
   await page.reload();
   await page.waitForSelector('.tile');
-  assert.equal(await page.locator('#ob-skip').count(), 0, 'the welcome screen shows once');
+  assert.equal(await page.locator('[data-script]').count(), 0, 'the welcome screen shows once');
   assert.deepEqual(errors, []);
   await page.close();
 });
@@ -1094,6 +1100,42 @@ test('kata penggolong: 一 ＿ noun, four choices, the phrase and the rule after
   }
   await page.waitForSelector('.score');
   assert.ok(await page.evaluate(() => window.__said.some((h) => /^一/.test(h))));
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('bentuk hanzi: simplified by default; Tradisional shows traditional hanzi in place, and search takes either', async () => {
+  const { page, errors } = await open();
+  const id = await deckId(page);
+  await page.goto(`${URL}#deck/${id}`);
+  await page.waitForSelector('.terms .h');
+  let terms = (await page.locator('.terms .h').allInnerTexts()).join(' ');
+  assert.match(terms, /我们/);
+  await page.goto(`${URL}#settings`);
+  assert.equal(await page.locator('#script input[value="simp"]').isChecked(), true);
+  await page.locator('#script label', { hasText: 'Tradisional' }).click();
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).set.script), 'trad');
+  assert.equal(await page.evaluate(() => document.documentElement.classList.contains('trad')), true);
+  // The settings page shows an icon beside each group title.
+  assert.ok(await page.locator('.set-h svg').count() >= 6);
+  await page.goto(`${URL}#deck/${id}`);
+  await page.waitForFunction(() => [...document.querySelectorAll('.terms .h')].some((el) => el.textContent.includes('我們')));
+  terms = (await page.locator('.terms .h').allInnerTexts()).join(' ');
+  assert.doesNotMatch(terms, /我们/);
+  assert.match(terms, /你好/); // written the same in both
+  await noOverflow(page);
+  await shot(page, '63-tradisional');
+  await page.goto(`${URL}#search`);
+  for (const q of ['學習', '学习']) {
+    await page.fill('#q', q);
+    await page.waitForFunction(() => /學習/.test(document.querySelector('#res .wrow')?.textContent || ''));
+  }
+  // Back to Sederhana: simplified again.
+  await page.goto(`${URL}#settings`);
+  await page.locator('#script label', { hasText: 'Sederhana' }).click();
+  await page.goto(`${URL}#deck/${id}`);
+  await page.waitForSelector('.terms .h');
+  assert.match((await page.locator('.terms .h').allInnerTexts()).join(' '), /我们/);
   assert.deepEqual(errors, []);
   await page.close();
 });

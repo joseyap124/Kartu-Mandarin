@@ -13,6 +13,7 @@ import { sentencesOf, tilesFor, orderOk, isWord, dictationScore, pinyinSentenceO
 import { buildExam, grade, levelWords, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
 import { pairItems, pairChoices, pairLabel, sandhiItems, sandhiRound, shuffled } from './lib/nada.js';
 import { CL_INFO, measureItems, measureQuestion, yiWith } from './lib/measure.js';
+import { tradOf, toSimplified } from './lib/trad.js';
 import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
 import { storySentences, meaningChoices } from './lib/listen.js';
 import { buildQuiz, gapWords, QUIZ_SIZE } from './lib/grammar.js';
@@ -28,7 +29,7 @@ const app = document.getElementById('app');
 
 /* ---------- state ---------- */
 
-const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8, autoSay: false, listenMode: 'mc', writeOutline: false, toneColor: true, goal: 20 };
+const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8, autoSay: false, listenMode: 'mc', writeOutline: false, toneColor: true, goal: 20, script: 'simp' };
 let S = load();
 // Google access token { token, exp }. In the browser it is also kept in localStorage until it
 // expires (about an hour), so reopening the site within that hour syncs without a tap. It can
@@ -110,7 +111,43 @@ function py(p) {
   return tonePieces(p, 'pinyin').map((x) => (x.tone ? `<span class="t${x.tone}">${esc(x.text)}</span>` : esc(x.text))).join('');
 }
 function hz(c) {
-  return tonePieces(c.h, 'hanzi', c.p).map((x) => (x.tone ? `<span class="t${x.tone}">${esc(x.text)}</span>` : esc(x.text))).join('');
+  return tonePieces(zh(c.h, c.p), 'hanzi', c.p).map((x) => (x.tone ? `<span class="t${x.tone}">${esc(x.text)}</span>` : esc(x.text))).join('');
+}
+/* Traditional hanzi (Pengaturan → Bentuk hanzi), loaded only when needed. Words are stored and
+   looked up simplified; only what is shown is converted. */
+const tradOn = () => S.set.script === 'trad';
+const isHan = (ch) => /\p{Script=Han}/u.test(ch);
+const tradChars = (t) => [...t].map((ch) => (isHan(ch) ? tradOf(TRAD, ch, '', false) || ch : ch)).join('');
+/**
+ * `text` as shown: traditional when chosen and known for certain, otherwise as stored. With the
+ * pinyin `p` the word is converted by reading; without it, text is split into dictionary words and a
+ * word is converted only when all its readings agree (发 in 头发 and 发现 differ: 髮, 發).
+ */
+function zh(text, p) {
+  const t = String(text ?? '');
+  if (!tradOn() || !/\p{Script=Han}/u.test(t)) return t;
+  if (!TRAD) { loadTrad(); return t; }
+  const k = t.trim();
+  if (p) return tradOf(TRAD, k, p, !!DICT?.has(k)) ? t.replace(k, tradOf(TRAD, k, p, !!DICT?.has(k))) : t;
+  if (!DICT) return tradChars(t);
+  return segment(t, (w) => DICT.has(w), DICT.maxLen).map((x) => {
+    if (!x.word) return tradChars(x.text);
+    const forms = DICT.get(x.text).map(([rp]) => tradOf(TRAD, x.text, rp, true));
+    return forms[0] && forms.every((f) => f === forms[0]) ? forms[0] : x.text;
+  }).join('');
+}
+const applyScript = () => document.documentElement.classList.toggle('trad', tradOn());
+let TRAD = null; let tradLoading = null;
+function loadTrad() {
+  // Once loaded, a page drawn without it is drawn again (not a study round, which would restart,
+  // nor the editor, which would lose what is typed).
+  tradLoading ||= fetch('trad.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => {
+    TRAD = d;
+    if (!d) tradLoading = null;
+    else if (tradOn() && !studyNow && !['settings', 'edit', 'new', 'search'].includes(location.hash.replace(/^#\/?/, '').split('/')[0])) route();
+    return d;
+  });
+  return tradLoading;
 }
 /** The hanzi of a card in 田字格 practice squares, coloured by tone. */
 function grid(c) {
@@ -123,7 +160,12 @@ function grid(c) {
 
 const ICONS = {
   back: '<path d="M15 5l-7 7 7 7"/>',
-  gear: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>',
+  gear: '<path d="M9.5 4.8 9.9 2.2h4.2l.4 2.6.8.4 2.1-1.6 3 3-1.6 2.1.4.8 2.6.4v4.2l-2.6.4-.4.8 1.6 2.1-3 3-2.1-1.6-.8.4-.4 2.6H9.9l-.4-2.6-.8-.4-2.1 1.6-3-3 1.6-2.1-.4-.8-2.6-.4V9.9l2.6-.4.4-.8-1.6-2.1 3-3 2.1 1.6z"/><circle cx="12" cy="12" r="3"/>',
+  bell: '<path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21a2 2 0 0 0 4 0"/>',
+  cloud: '<path d="M7 19h10.5a4 4 0 0 0 .6-8A6 6 0 0 0 6.5 10.6 4.2 4.2 0 0 0 7 19z"/>',
+  palette: '<path d="M12 3a9 9 0 1 0 0 18c1.3 0 2-.9 2-2 0-1.4-1.2-2-1.2-3.2 0-1 .8-1.8 1.8-1.8H17a4 4 0 0 0 4-4c0-3.9-4-7-9-7z"/><circle cx="7.5" cy="11.5" r="1.2"/><circle cx="10.5" cy="7.5" r="1.2"/><circle cx="15.5" cy="8" r="1.2"/>',
+  save: '<path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M4 20h16"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
   edit: '<path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/>',
   sound: '<path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
   star: '<path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/>',
@@ -369,10 +411,22 @@ function welcomeView() {
   if (ob.step === 1) {
     page(`<div class="tzg wmark"><span>学</span></div>
       <h1>Selamat datang di Kartu Mandarin</h1>
-      <p class="muted">Mulai dari tingkat berapa? Semua kata tingkat itu ditambahkan sebagai set per bab.</p>
+      <p class="muted">Hanzi mana yang ingin dipelajari? Pilihan ini bisa diubah kapan saja di Pengaturan.</p>
+      <div class="wopts">${[['simp', '学习 汉字', 'Sederhana', 'Tiongkok daratan, Singapura, dan ujian HSK', 'zh-CN'], ['trad', '學習 漢字', 'Tradisional', 'Taiwan dan Hong Kong', 'zh-Hant']].map(([v, ex, t, sub, lang]) => `<button type="button" class="wopt" data-script="${v}" aria-pressed="${(S.set.script || 'simp') === v}"><span class="fmark wide hz${v === 'trad' ? ' tc' : ''}" lang="${lang}">${ex}</span><span><b>${t}</b><small>${sub}</small></span>${icon('right')}</button>`).join('')}</div>`);
+    $$('[data-script]').forEach((b) => b.addEventListener('click', () => {
+      S.set.script = b.dataset.script; saveQuiet(); applyScript(); if (tradOn()) loadTrad();
+      ob.step = 2; welcomeView();
+    }));
+    return;
+  }
+  if (ob.step === 2) {
+    page(`<button type="button" class="icon" id="ob-back" aria-label="Kembali">${icon('back')}</button>
+      <h1>Mulai dari tingkat berapa?</h1>
+      <p class="muted">Semua kata tingkat itu ditambahkan sebagai set per bab. Semua kata tingkat itu ditambahkan sebagai set per bab.</p>
       <div class="wopts">${LEVEL_WORDS.map((n, k) => `<button type="button" class="wopt" data-lv="${k + 1}"><span class="fmark">${LEVEL_MARK[k]}</span><span><b>HSK ${k + 1}</b><small>${LEVEL_HINT[k]} · ${n} kata baru</small></span>${icon('right')}</button>`).join('')}</div>
       <button type="button" class="btn ghost wide" id="ob-skip">Lewati, coba set contoh dulu</button>`);
-    $$('[data-lv]').forEach((b) => b.addEventListener('click', () => { ob.lv = Number(b.dataset.lv); ob.step = 2; welcomeView(); }));
+    $$('[data-lv]').forEach((b) => b.addEventListener('click', () => { ob.lv = Number(b.dataset.lv); ob.step = 3; welcomeView(); }));
+    $('#ob-back').addEventListener('click', () => { ob.step = 1; welcomeView(); });
     $('#ob-skip').addEventListener('click', () => { S.welcome = false; save(); route(); });
     return;
   }
@@ -381,7 +435,7 @@ function welcomeView() {
     <h1>Target harian</h1>
     <p class="muted">Berapa jawaban per hari? Target ini bisa diubah kapan saja di Pengaturan.</p>
     <div class="wopts">${goals.map(([g, n, t, sub], k) => `<button type="button" class="wopt" data-goal="${k}"><span class="fmark">${g}</span><span><b>${t}</b><small>${g} jawaban, ${n} kata baru · ${sub}</small></span>${icon('right')}</button>`).join('')}</div>`);
-  $('#ob-back').addEventListener('click', () => { ob.step = 1; welcomeView(); });
+  $('#ob-back').addEventListener('click', () => { ob.step = 2; welcomeView(); });
   $$('[data-goal]').forEach((b) => b.addEventListener('click', async () => {
     const [goal, newLimit] = goals[Number(b.dataset.goal)];
     Object.assign(S.set, { goal, newLimit });
@@ -594,7 +648,7 @@ function showChapterStory(d) {
     const at = $('#babstory');
     if (!p || !at) return;
     const done = readLog()[p.id];
-    at.innerHTML = `<a class="mockcta" href="#readp/${esc(p.id)}" style="margin-top:12px">${icon('read')}<span><b>Cerita bab ini: <span class="hz">${esc(p.t)}</span></b><small>${esc(p.ti)} · ${p.n} hanzi · memakai kosakata bab ini${done ? ' · sudah dibaca' : ''}</small></span>${icon('right')}</a>`;
+    at.innerHTML = `<a class="mockcta" href="#readp/${esc(p.id)}" style="margin-top:12px">${icon('read')}<span><b>Cerita bab ini: <span class="hz">${esc(zh(p.t))}</span></b><small>${esc(p.ti)} · ${p.n} hanzi · memakai kosakata bab ini${done ? ' · sudah dibaca' : ''}</small></span>${icon('right')}</a>`;
   });
 }
 
@@ -947,7 +1001,7 @@ function exHtml(ex) {
   if (!m || !/\p{Script=Han}/u.test(m[1])) return esc(ex);
   const [pin, ...rest] = m[2].split(/\s+[—–]\s+/);
   const words = DICT ? segment(m[1], (w) => DICT.has(w), DICT.maxLen).map((x) => (x.word
-    ? `<button type="button" class="w" data-w="${esc(x.text)}">${esc(x.text)}</button>` : esc(x.text))).join('') : `<span data-ex="${esc(m[1])}">${esc(m[1])}</span>`;
+    ? `<button type="button" class="w" data-w="${esc(x.text)}">${esc(zh(x.text))}</button>` : esc(zh(x.text)))).join('') : `<span data-ex="${esc(m[1])}">${esc(zh(m[1]))}</span>`;
   return `<span class="hz">${words}</span><span class="expy">${esc(pin)}</span>${rest.length ? `<span class="exm">${esc(rest.join(' — '))}</span>` : ''}`;
 }
 
@@ -1340,7 +1394,7 @@ function drillDone(d, results, again) {
   $('#redo')?.addEventListener('click', () => again(wrong.map((r) => r.c)));
   $('#again').focus();
 }
-const plainHz = (c) => `<span class="hz">${esc(c.h)}</span>`;
+const plainHz = (c) => `<span class="hz">${esc(zh(c.h, c.p))}</span>`;
 const playBtns = (c) => `<div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play">${icon('sound')} Putar</button><button type="button" class="btn" id="slow">Pelan</button></div>`;
 function bindPlay(c) {
   $('#play').addEventListener('click', () => say(c.h, c.p));
@@ -1438,8 +1492,8 @@ function tonesView(d) {
     const right = results.filter((r) => r.ok).length;
     $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
       <div class="prompt"><span class="label">Dengarkan, lalu pilih nada setiap suku kata</span>
-        <div class="hz" style="font-size:44px">${esc(c.h)}</div><div class="muted" style="font-weight:600">${esc(c.m)}</div>${playBtns(c)}</div>
-      <div class="tone-grid">${ts.map((t, k) => `<div class="tone-col" data-k="${k}"><b class="syl" id="syl${k}">${esc(t.plain)}</b>${t.char ? `<span class="hz">${esc(t.char)}</span>` : ''}
+        <div class="hz" style="font-size:44px">${esc(zh(c.h, c.p))}</div><div class="muted" style="font-weight:600">${esc(c.m)}</div>${playBtns(c)}</div>
+      <div class="tone-grid">${ts.map((t, k) => `<div class="tone-col" data-k="${k}"><b class="syl" id="syl${k}">${esc(t.plain)}</b>${t.char ? `<span class="hz">${esc(zh(t.char, t.plain))}</span>` : ''}
         ${TONE_KEYS.map(([n, mark, name]) => `<button type="button" class="tone-btn t${n}" data-t="${n}" aria-pressed="false" aria-label="Suku kata ${k + 1}: nada ${n === 5 ? 'netral' : n} (${name})">${n === 5 ? '<small>netral</small>' : `${n}<small>${mark}</small>`}</button>`).join('')}</div>`).join('')}</div>
       <button type="button" class="btn primary wide" id="check" disabled>Periksa</button>
       <p class="muted" style="font-size:13px">Nada ditulis seperti di kamus. Perubahan nada <span class="hz">不</span> (bù) dan <span class="hz">一</span> (yī), serta nada 3 yang dibaca nada 2 sebelum nada 3, juga diterima.</p>
@@ -1823,7 +1877,7 @@ function readListView(_, raw) {
   const item = (p, num) => {
     const log = readLog()[p.id];
     const status = log ? `<span class="tag ok">${p.q.length ? `Selesai · ${log.score}/${log.n} benar` : 'Sudah dibaca'}</span>` : '';
-    return `<a class="rcard${num ? ' num' : ''}${log ? ' done' : ''}" href="#readp/${esc(p.id)}">${num ? `<span class="rno" aria-hidden="true">${log ? icon('check') : num}</span>` : ''}<span class="rbody"><span class="rt hz">${esc(p.t)}</span>${p.ti ? `<span class="ri">${mixHz(p.ti)}</span>` : ''}
+    return `<a class="rcard${num ? ' num' : ''}${log ? ' done' : ''}" href="#readp/${esc(p.id)}">${num ? `<span class="rno" aria-hidden="true">${log ? icon('check') : num}</span>` : ''}<span class="rbody"><span class="rt hz">${esc(zh(p.t))}</span>${p.ti ? `<span class="ri">${mixHz(p.ti)}</span>` : ''}
       <span class="meta">${p.n} hanzi${p.q.length ? ` · ${p.q.length} soal` : ''} ${status}</span></span></a>`;
   };
   if (tab === 'saya') {
@@ -1841,7 +1895,7 @@ function readListView(_, raw) {
     // Continue from the chapter after the last one read; otherwise start at chapter 1.
     const lastK = babs.reduce((k, p, i) => (logs[p.id] && (k < 0 || logs[p.id].at > logs[babs[k].id].at) ? i : k), -1);
     const nextBab = babs[lastK + 1] || (lastK < 0 ? babs[0] : null);
-    const cont = nextBab ? `<a class="mockcta" href="#readp/${esc(nextBab.id)}">${icon('read')}<span><b>${lastK < 0 ? 'Mulai membaca' : 'Lanjutkan'}: <span class="hz">${esc(nextBab.t)}</span></b><small>${esc(nextBab.bt.replace(/:.*/, ''))} · ${esc(nextBab.ti)} · ${nextBab.n} hanzi</small></span>${icon('right')}</a>` : '';
+    const cont = nextBab ? `<a class="mockcta" href="#readp/${esc(nextBab.id)}">${icon('read')}<span><b>${lastK < 0 ? 'Mulai membaca' : 'Lanjutkan'}: <span class="hz">${esc(zh(nextBab.t))}</span></b><small>${esc(nextBab.bt.replace(/:.*/, ''))} · ${esc(nextBab.ti)} · ${nextBab.n} hanzi</small></span>${icon('right')}</a>` : '';
     $('#rlist').innerHTML = `${babs.length ? `${cont}<div class="rprog"><div class="bar-p"><i style="width:${Math.round((doneN / babs.length) * 100)}%"></i></div><span class="muted">${doneN} dari ${babs.length} bab sudah dibaca</span></div>` : ''}
       <details class="rhelp"><summary>Tentang bacaan HSK ${tab}</summary><p class="muted">Teks ini ditulis khusus untuk aplikasi ini dengan kosakata HSK ${tab === 1 ? '1' : `1–${tab}`}. ${babs.length ? `Cerita per bab adalah satu cerita bersambung; setiap bagian memakai kosakata bab HSK ${tab} yang sama. ` : ''}Nama orang dan kata di atas level ini dicantumkan di bagian Kosakata. Ketuk kata mana pun untuk melihat arti dan mendengarkan pelafalannya.</p></details>
       ${babs.length ? `<h2 class="sec">Cerita per bab <small class="muted">${babs.length}</small></h2><div class="rlist">${babs.map((p) => item(p, Number(p.id.split('-')[1]))).join('')}</div>` : ''}
@@ -1935,7 +1989,7 @@ function renderRead(p, all) {
         <div class="opts">${q.order.map((o) => `<button type="button" class="opt" data-o="${o}">${esc(q.o[o])}</button>`).join('')}</div></fieldset>`).join('')}
         <div id="rres" class="rres" aria-live="polite">${log ? `<p class="muted">Hasil terakhir: ${log.score} dari ${log.n} benar.</p>` : ''}</div></div>`
         : `<div class="sec"><button type="button" class="btn ${log ? '' : 'primary'} wide" id="rdone">${log ? 'Sudah ditandai selesai dibaca' : 'Tandai selesai dibaca'}</button></div>`}
-      ${next ? `<a class="btn wide" href="#readp/${esc(next.id)}" style="margin-top:14px"><span>Berikutnya: <span class="hz">${esc(next.t)}</span></span> ${icon('right')}</a>` : ''}
+      ${next ? `<a class="btn wide" href="#readp/${esc(next.id)}" style="margin-top:14px"><span>Berikutnya: <span class="hz">${esc(zh(next.t))}</span></span> ${icon('right')}</a>` : ''}
       ${p.own ? `<div class="sec"><button type="button" class="btn danger wide" id="rdel">Hapus bacaan ini</button></div>` : ''}
     </div>`;
     $('#rpy').addEventListener('click', () => { S.set.readPy = S.set.readPy === false; save(); draw(); });
@@ -1983,7 +2037,7 @@ async function loadGrammar() {
 const gramLog = () => S.grams || (S.grams = {});
 const gramLv = (raw) => Math.min(6, Math.max(1, Number(raw) || S.set.gramLv || 1));
 /** Text with hanzi runs set in the hanzi font (explanations mix Indonesian and hanzi). */
-const mixHz = (t) => esc(t).replace(/[\p{Script=Han}…＋]+/gu, (m) => `<span class="hz" lang="zh-CN">${m}</span>`);
+const mixHz = (t) => esc(t).replace(/[\p{Script=Han}…＋]+/gu, (m) => `<span class="hz" lang="zh-CN">${zh(m)}</span>`);
 /** An example: tappable words with pinyin, the key words marked. */
 function gramEx(ex) {
   const [, words, , keys] = ex;
@@ -2013,7 +2067,7 @@ function gramListView(_, raw) {
     const owner = (i) => pts.find((p) => p.ref.includes(i));
     $('#glist').innerHTML = `<a class="mockcta" href="#tbq/${lv}">${icon('test')}<span><b>Latihan tata bahasa HSK ${lv}</b><small>Isi bagian kalimat yang kosong · ${QUIZ_SIZE} soal${q ? ` · nilai terbaik ${q.best}/${q.n}` : ''}</small></span>${icon('right')}</a>
       <div class="rprog"><div class="bar-p"><i style="width:${Math.round((seen / pts.length) * 100)}%"></i></div><span class="muted">${seen} dari ${pts.length} pola sudah dibuka</span></div>
-      <div class="rlist">${pts.map((p, k) => `<a class="rcard num${log[p.id] ? ' done' : ''}" href="#tbp/${esc(p.id)}"><span class="rno" aria-hidden="true">${log[p.id] ? icon('check') : k + 1}</span><span class="rbody"><span class="rt hz">${esc(p.t)}</span><span class="ri">${mixHz(p.ti)}</span></span></a>`).join('')}</div>
+      <div class="rlist">${pts.map((p, k) => `<a class="rcard num${log[p.id] ? ' done' : ''}" href="#tbp/${esc(p.id)}"><span class="rno" aria-hidden="true">${log[p.id] ? icon('check') : k + 1}</span><span class="rbody"><span class="rt hz">${esc(zh(p.t))}</span><span class="ri">${mixHz(p.ti)}</span></span></a>`).join('')}</div>
       <details class="rhelp gsyl"><summary>Daftar resmi tata bahasa HSK ${lv} (${syl.length} butir)</summary>
         <p class="muted">Butir tata bahasa tingkat ${lv} menurut silabus HSK 3.0 (新版HSK考试大纲, 2025). Ketuk butir untuk membuka pola yang membahasnya. Penjelasan dan contohnya ditulis sendiri untuk aplikasi ini.</p>
         <ul>${syl.map(([cat, name, sub, content], i) => { const p = owner(i); const label = [cat, name, sub].filter(Boolean).join(' · '); return `<li>${p ? `<a href="#tbp/${esc(p.id)}">` : ''}<span class="gsl">${esc(label)}</span>${content ? `<span class="hz" lang="zh-CN">${esc(content)}</span>` : ''}${p ? '</a>' : ''}</li>`; }).join('')}</ul></details>`;
@@ -2043,7 +2097,7 @@ function gramPointView(_, rawId) {
           <ul class="gex">${p.ex.map((ex) => `<li><div class="rtext hz" lang="zh-CN">${gramEx(ex)}</div><div class="m">${esc(ex[2])}</div>${sentBtn({ zh: ex[0], words: ex[1] })}</li>`).join('')}</ul></div>
         ${Object.keys(p.gl).length ? `<div class="sec"><h2>Kosakata tambahan</h2><ul class="terms">${Object.entries(p.gl).map(([h, [pin, m]]) => `<li><a class="wrow" href="${wordHref(h)}"><span class="h">${hz({ h, p: pin })}</span><span class="p">${py(pin)}</span><div class="m">${esc(m)}</div></a><div class="row">${sayBtn(h, undefined, pin)}</div></li>`).join('')}</ul></div>` : ''}
         ${p.ref.length ? `<details class="rhelp gsyl"><summary>Butir resmi HSK 3.0 yang dibahas (${p.ref.length})</summary><ul>${p.ref.map((i) => syl[i]).filter(Boolean).map(([cat, name, sub, content]) => `<li><span class="gsl">${esc([cat, name, sub].filter(Boolean).join(' · '))}</span>${content ? `<span class="hz" lang="zh-CN">${esc(content)}</span>` : ''}</li>`).join('')}</ul></details>` : ''}
-        <div class="row gnav">${prev ? `<a class="btn" href="#tbp/${esc(prev.id)}">${icon('left')} <span class="hz">${esc(prev.t)}</span></a>` : ''}${next ? `<a class="btn" href="#tbp/${esc(next.id)}"><span class="hz">${esc(next.t)}</span> ${icon('right')}</a>` : `<a class="btn primary" href="#tbq/${p.lv}">Latihan HSK ${p.lv} ${icon('right')}</a>`}</div>
+        <div class="row gnav">${prev ? `<a class="btn" href="#tbp/${esc(prev.id)}">${icon('left')} <span class="hz">${esc(zh(prev.t))}</span></a>` : ''}${next ? `<a class="btn" href="#tbp/${esc(next.id)}"><span class="hz">${esc(zh(next.t))}</span> ${icon('right')}</a>` : `<a class="btn primary" href="#tbq/${p.lv}">Latihan HSK ${p.lv} ${icon('right')}</a>`}</div>
       </div>`;
       $('#gpy').addEventListener('click', () => { S.set.readPy = S.set.readPy === false; save(); draw(); });
     };
@@ -2075,13 +2129,13 @@ function gramQuizView(_, raw) {
       let picked = null;
       const draw = () => {
         const right = results.filter((r) => r.ok).length;
-        const sent = gapWords(q.ex).map((w) => (w.gap ? `<span class="gap">${picked === null ? '＿＿' : esc(q.ex[4])}</span>` : isWord([w[0]]) ? `<ruby>${esc(w[0])}<rt><span>${esc(w[1])}</span></rt></ruby>` : esc(w[0]))).join('');
+        const sent = gapWords(q.ex).map((w) => (w.gap ? `<span class="gap">${picked === null ? '＿＿' : esc(q.ex[4])}</span>` : isWord([w[0]]) ? `<ruby>${esc(zh(w[0], w[1]))}<rt><span>${esc(w[1])}</span></rt></ruby>` : esc(w[0]))).join('');
         $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
           <div class="prompt"><span class="label">Pilih kata yang tepat untuk mengisi bagian yang kosong:</span>
             <p class="sent hz gq" lang="zh-CN">${sent}</p><p class="trq">${esc(q.ex[2])}</p></div>
-          <div class="opts">${q.opts.map((o, k) => `<button type="button" class="opt${picked !== null && o === q.ex[4] ? ' right' : ''}${picked === k && o !== q.ex[4] ? ' wrong' : ''}" data-k="${k}" ${picked !== null ? 'disabled' : ''}><kbd>${k + 1}</kbd><span class="hz">${esc(o)}</span></button>`).join('')}</div>
-          <div id="fb">${picked !== null ? `<div class="feedback ${q.opts[picked] === q.ex[4] ? 'ok' : 'bad'}">${q.opts[picked] === q.ex[4] ? 'Benar!' : `Belum tepat. Jawabannya <span class="hz">${esc(q.ex[4])}</span>.`}</div>${sentAnswer(s)}
-            <p class="gfrom">Pola: <a href="#tbp/${esc(q.p.id)}"><span class="hz">${esc(q.p.t)}</span> · ${mixHz(q.p.ti)}</a></p>
+          <div class="opts">${q.opts.map((o, k) => `<button type="button" class="opt${picked !== null && o === q.ex[4] ? ' right' : ''}${picked === k && o !== q.ex[4] ? ' wrong' : ''}" data-k="${k}" ${picked !== null ? 'disabled' : ''}><kbd>${k + 1}</kbd><span class="hz">${esc(zh(o))}</span></button>`).join('')}</div>
+          <div id="fb">${picked !== null ? `<div class="feedback ${q.opts[picked] === q.ex[4] ? 'ok' : 'bad'}">${q.opts[picked] === q.ex[4] ? 'Benar!' : `Belum tepat. Jawabannya <span class="hz">${esc(zh(q.ex[4]))}</span>.`}</div>${sentAnswer(s)}
+            <p class="gfrom">Pola: <a href="#tbp/${esc(q.p.id)}"><span class="hz">${esc(zh(q.p.t))}</span> · ${mixHz(q.p.ti)}</a></p>
             <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>` : ''}</div></div>`;
         $$('#stage .opt').forEach((b) => b.addEventListener('click', () => choose(Number(b.dataset.k))));
         $('#cont')?.addEventListener('click', () => { i++; ask1(); });
@@ -2112,21 +2166,23 @@ function gramQuizView(_, raw) {
 function searchView() {
   app.innerHTML = `${top('Cari Kata', { back: '#' })}<div class="page">
     <div class="field"><label for="q">Hanzi, pinyin, atau arti</label><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Contoh: 学习, xuexi, xue2xi2, belajar" value="${esc(S.lastQuery || '')}"></div>
-    <p class="help">Pinyin boleh ditulis tanpa nada atau dengan angka nada. Pencarian mencakup 5.400 kata HSK 1–6 dan kartu di set Anda.</p>
+    <p class="help">Pinyin boleh ditulis tanpa nada atau dengan angka nada. Hanzi tradisional juga bisa dipakai. Pencarian mencakup 5.400 kata HSK 1–6 dan kartu di set Anda.</p>
     <div id="res"></div></div>`;
   const input = $('#q');
   const run = () => {
+    if (!input.isConnected) return; // a late timer or load after leaving the page
     const q = input.value;
     S.lastQuery = q;
     if (!WORDS.length) { $('#res').innerHTML = '<p class="muted">Kamus sedang dimuat…</p>'; return; }
     if (!q.trim()) { $('#res').innerHTML = ''; return; }
-    const hits = searchWords(WORDS, q);
+    const hits = searchWords(WORDS, TRAD ? toSimplified(TRAD, q) : q);
     $('#res').innerHTML = hits.length ? `<h2 class="sub">${hits.length >= 60 ? '60 hasil teratas' : `${hits.length} hasil`}</h2><ul class="terms">${hits.map(wordRow).join('')}</ul>`
       : `<div class="empty"><p>Tidak ada kata yang cocok dengan “${esc(q)}”.</p></div>`;
   };
   let t = 0;
   input.addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 120); });
   dictReady.then(run);
+  loadTrad().then(() => { if ((tradOn() || /\p{Script=Han}/u.test(input.value))) run(); });
   run();
   if (!NATIVE || !input.value) input.focus();
 }
@@ -2137,7 +2193,7 @@ const PRACT_ROUND = 8;
 const practLv = (raw) => Math.min(6, Math.max(1, Number(raw) || S.set.practLv || 1));
 const levelChips = (lv, base) => [1, 2, 3, 4, 5, 6].map((l) => `<a class="chip" href="#${base}/${l}" aria-pressed="${lv === l}">HSK ${l}</a>`).join('');
 /** A sentence with pinyin over each word (no tap-to-look-up: it is the answer). */
-const sentHtml = (words) => `<span class="sent hz" lang="zh-CN">${words.map(([w, p]) => (isWord([w]) ? `<ruby>${esc(w)}<rt><span>${esc(p)}</span></rt></ruby>` : esc(w))).join('')}</span>`;
+const sentHtml = (words) => `<span class="sent hz" lang="zh-CN">${words.map(([w, p]) => (isWord([w]) ? `<ruby>${esc(zh(w, p))}<rt><span>${esc(p)}</span></rt></ruby>` : esc(w))).join('')}</span>`;
 /** The right answer under a drill question: sentence, translation, listen and record. */
 const sentAnswer = (s) => `<div class="sentans">${sentHtml(s.words)}<div class="m">${esc(s.tr)}</div><div class="row">${sayBtn(s.zh, 'btn')}${recBtns(s.zh)}</div></div>`;
 
@@ -2205,8 +2261,8 @@ function susunView(_, raw) {
         const full = picked.length === tiles.length;
         $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
           <div class="prompt"><span class="label">Susun kata-kata ini menjadi kalimat yang berarti:</span><p class="trq">${esc(s.tr)}</p></div>
-          <div class="build${verdict ? (verdict.ok ? ' ok' : ' bad') : ''}" id="build" aria-label="Kalimat Anda">${picked.length ? picked.map((k, j) => `<button type="button" class="wtile hz" data-j="${j}" ${verdict ? 'disabled' : ''}>${esc(tiles[k].w)}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
-          ${verdict ? '' : `<div class="bank">${tiles.map((t, k) => `<button type="button" class="wtile hz" data-k="${k}" ${picked.includes(k) ? 'disabled' : ''}>${esc(t.w)}</button>`).join('')}</div>
+          <div class="build${verdict ? (verdict.ok ? ' ok' : ' bad') : ''}" id="build" aria-label="Kalimat Anda">${picked.length ? picked.map((k, j) => `<button type="button" class="wtile hz" data-j="${j}" ${verdict ? 'disabled' : ''}>${esc(zh(tiles[k].w, s.words[tiles[k].k]?.[1]))}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
+          ${verdict ? '' : `<div class="bank">${tiles.map((t, k) => `<button type="button" class="wtile hz" data-k="${k}" ${picked.includes(k) ? 'disabled' : ''}>${esc(zh(t.w, s.words[t.k]?.[1]))}</button>`).join('')}</div>
           <div class="row"><button type="button" class="btn primary grow" id="check" ${full ? '' : 'disabled'}>Periksa</button><button type="button" class="btn ghost" id="idk">Tidak tahu</button></div>`}
           <div id="fb">${verdict ? `<div class="feedback ${verdict.ok ? 'ok' : 'bad'}">${verdict.ok ? 'Benar!' : 'Belum tepat. Urutan yang benar:'}</div>${sentAnswer(s)}
             <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>` : ''}</div></div>`;
@@ -2306,7 +2362,7 @@ function simakView(_, raw) {
     const logs = listenLog();
     const item = (p, num) => {
       const log = logs[p.id];
-      return `<a class="rcard${num ? ' num' : ''}${log ? ' done' : ''}" href="#dengarp/${esc(p.id)}">${num ? `<span class="rno" aria-hidden="true">${log ? icon('check') : num}</span>` : ''}<span class="rbody"><span class="rt hz">${esc(p.t)}</span><span class="ri">${mixHz(p.ti)}</span>
+      return `<a class="rcard${num ? ' num' : ''}${log ? ' done' : ''}" href="#dengarp/${esc(p.id)}">${num ? `<span class="rno" aria-hidden="true">${log ? icon('check') : num}</span>` : ''}<span class="rbody"><span class="rt hz">${esc(zh(p.t))}</span><span class="ri">${mixHz(p.ti)}</span>
         <span class="meta">${storySentences(p).length} kalimat${p.q.length ? ` · ${p.q.length} soal` : ''}${log ? ` <span class="tag ok">${log.n ? `${log.score}/${log.n} benar` : 'Sudah didengar'}</span>` : ''}</span></span></a>`;
     };
     $('#slist').innerHTML = `<p class="muted intro">Dengarkan cerita kalimat demi kalimat tanpa melihat teks, lalu jawab soal pemahaman. Hanzi, pinyin, dan terjemahan bisa dibuka kapan saja.</p>
@@ -2345,7 +2401,7 @@ function renderListen(p, all) {
   const line = (s, i) => {
     const m = show();
     const body = m === 'none' ? `<span class="lhide">Kalimat ${i + 1}</span>`
-      : m === 'hz' ? `<span class="sent hz" lang="zh-CN">${esc(s.zh)}</span>`
+      : m === 'hz' ? `<span class="sent hz" lang="zh-CN">${esc(zh(s.zh))}</span>`
         : `${sentHtml(s.words)}${m === 'tr' && s.tr ? `<span class="m">${esc(s.tr)}</span>` : ''}`;
     return `<li class="${i && s.para !== ss[i - 1].para ? 'pnew' : ''}"><button type="button" class="lrow${i === at && started ? ' now' : ''}" data-i="${i}" aria-label="Putar kalimat ${i + 1}">${body}</button></li>`;
   };
@@ -2415,7 +2471,7 @@ function renderListen(p, all) {
       <div class="opts">${q.order.map((o) => `<button type="button" class="opt" data-o="${o}">${esc(q.o[o])}</button>`).join('')}</div></fieldset>`).join('')}
       <div id="lres" class="rres" aria-live="polite">${log?.n ? `<p class="muted">Hasil terakhir: ${log.score} dari ${log.n} benar.</p>` : ''}</div></div>` : ''}
     <div class="row" style="margin-top:14px">${p.own ? '' : `<a class="btn" href="#readp/${esc(p.id)}">${icon('read')} Buka di Bacaan</a>`}
-      ${next ? `<a class="btn grow" href="#dengarp/${esc(next.id)}"><span>Berikutnya: <span class="hz">${esc(next.t)}</span></span> ${icon('right')}</a>` : ''}</div>
+      ${next ? `<a class="btn grow" href="#dengarp/${esc(next.id)}"><span>Berikutnya: <span class="hz">${esc(zh(next.t))}</span></span> ${icon('right')}</a>` : ''}</div>
   </div>`;
   paint();
   $('#lplay').addEventListener('click', () => {
@@ -2510,7 +2566,7 @@ function wordDone(results, again, back, extra = '') {
   const wrong = results.filter((r) => !r.ok);
   $('#stage').innerHTML = `<div class="score"><b>${pct}%</b><div><h2>${right} dari ${results.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 75 ? 'Bagus, sedikit lagi sempurna.' : 'Dengarkan lagi kata yang salah, lalu coba ronde baru.'}</p></div></div>
     ${extra}
-    ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="slist">${wrong.map((r) => `<li><div><span class="hz" style="font-size:22px">${esc(r.w.h)}</span> ${py(r.w.p)}</div><div class="m">${esc(r.w.m)}${r.note ? ` · ${esc(r.note)}` : ''}</div>${sayBtn(r.w.h, 'icon plain', r.w.p)}</li>`).join('')}</ul></div>` : ''}
+    ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="slist">${wrong.map((r) => `<li><div><span class="hz" style="font-size:22px">${esc(zh(r.w.h, r.w.p))}</span> ${py(r.w.p)}</div><div class="m">${esc(r.w.m)}${r.note ? ` · ${esc(r.note)}` : ''}</div>${sayBtn(r.w.h, 'icon plain', r.w.p)}</li>`).join('')}</ul></div>` : ''}
     <div class="row"><button type="button" class="btn primary" id="again">Ronde baru</button>${wrong.length ? '<button type="button" class="btn" id="redo">Ulangi yang salah</button>' : ''}<a class="btn ghost" href="${back}">Selesai</a></div>`;
   $('#again').addEventListener('click', () => again());
   $('#redo')?.addEventListener('click', () => again(wrong.map((r) => r.q)));
@@ -2551,7 +2607,7 @@ function choiceRound(all, show, done) {
       v.after?.(ok);
       save();
       $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? 'Benar!' : 'Belum tepat.'}
-        <span class="ans"><span class="hz" style="font-size:22px">${esc(q.w.h)}</span> ${py(q.w.p)}: ${esc(q.w.m)}</span>${v.why ? `<span class="why">${esc(v.why)}</span>` : ''}</div>
+        <span class="ans"><span class="hz" style="font-size:22px">${esc(zh(q.w.h, q.w.p))}</span> ${py(q.w.p)}: ${esc(q.w.m)}</span>${v.why ? `<span class="why">${esc(v.why)}</span>` : ''}</div>
         <div class="row" style="margin-top:10px"><button type="button" class="btn" id="again1">${icon('sound')} Dengar lagi</button><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>`;
       say(q.w.h, q.w.p);
       $('#again1').addEventListener('click', () => say(q.w.h, q.w.p));
@@ -2612,7 +2668,7 @@ function sandhiView(_, raw) {
     choiceRound(() => sandhiRound(items, NADA_ROUND), (q) => {
       const { opts, a } = shuffled(q);
       return {
-        prompt: `<span class="label">${SANDHI_ASK[q.kind](q)}</span><div class="hz" style="font-size:44px">${esc(q.w.h)}</div><div class="muted" style="font-weight:600">${esc(q.w.m)}</div>`,
+        prompt: `<span class="label">${SANDHI_ASK[q.kind](q)}</span><div class="hz" style="font-size:44px">${esc(zh(q.w.h, q.w.p))}</div><div class="muted" style="font-weight:600">${esc(q.w.m)}</div>`,
         opts: opts.map((o) => `<span class="pyopt">${py(o)}</span>`),
         a,
         one: true,
@@ -2648,7 +2704,7 @@ function liangView(_, raw) {
     };
     choiceRound(() => shuffle(items).slice(0, NADA_ROUND).map(ask), (q) => ({
       prompt: `<span class="label">Pilih kata penggolong yang tepat</span><div class="hz liangq">一<span class="gap"></span>${esc(q.item.h)}</div><div class="muted" style="font-weight:600">${py(q.item.p)} · ${esc(q.w.m)}</div>`,
-      opts: q.opts.map((c) => `<span class="hz liangopt">${esc(c)}</span> ${esc(data.py[c])}`),
+      opts: q.opts.map((c) => `<span class="hz liangopt">${esc(zh(c, data.py[c]))}</span> ${esc(data.py[c])}`),
       a: q.a,
       why: `${q.cl} ${data.py[q.cl]}: ${CL_INFO[q.cl]}.${q.also.length ? ` Juga bisa: ${q.also.join(', ')}.` : ''}`,
       note: (k) => `pilihan Anda ${q.opts[k]}`,
@@ -2691,9 +2747,9 @@ function ujianView(_, raw) {
         if (k >= qs.length) { finish(); return; }
         const q = qs[k];
         const prompt = {
-          hm: `<span class="label">Apa arti kata ini?</span><span class="hz big">${esc(q.w.h)}</span>`,
+          hm: `<span class="label">Apa arti kata ini?</span><span class="hz big">${esc(zh(q.w.h, q.w.p))}</span>`,
           mh: `<span class="label">Pilih hanzi untuk arti ini</span><span class="mean">${esc(q.w.m)}</span>`,
-          hp: `<span class="label">Pilih pinyin yang tepat</span><span class="hz big">${esc(q.w.h)}</span>`,
+          hp: `<span class="label">Pilih pinyin yang tepat</span><span class="hz big">${esc(zh(q.w.h, q.w.p))}</span>`,
           lh: `<span class="label">Dengarkan, lalu pilih kata yang Anda dengar</span><div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play">${icon('sound')} Putar</button></div>`,
         }[q.type];
         const label = (o) => (q.type === 'hm' ? esc(o.m) : q.type === 'hp' ? esc(o.p) : plainHz(o));
@@ -3339,7 +3395,9 @@ function settingsView() {
     <div class="seg" id="${id}" role="radiogroup" aria-labelledby="${id}-l">${opts.map(([v, t]) => `<label><input type="radio" name="${id}" value="${v}" ${String(cur) === v ? 'checked' : ''}><span>${t}</span></label>`).join('')}</div></div>`;
   const step = (id, val, title, desc, min, max, by) => `<div class="set-row"><span class="txt"><b id="${id}-l">${title}</b><small>${desc}</small></span>
     <span class="stepper"><button type="button" data-step="${id}" data-by="${-by}" aria-label="Kurangi">−</button><input type="number" inputmode="numeric" id="${id}" min="${min}" max="${max}" value="${val}" aria-labelledby="${id}-l"><button type="button" data-step="${id}" data-by="${by}" aria-label="Tambah">+</button></span></div>`;
-  const group = (title, rows) => `<section class="set-sec"><h2 class="set-h">${title}</h2><div class="set-group">${rows}</div></section>`;
+  // Each group has an icon beside its title, so the page can be scanned (as in Android's own Settings).
+  const GROUP_ICON = { Belajar: 'cards', Suara: 'sound', Tampilan: 'palette', 'Pengingat harian': 'bell', 'Sinkronisasi akun Google': 'cloud', Cadangan: 'save', Tentang: 'info' };
+  const group = (title, rows) => `<section class="set-sec"><h2 class="set-h">${GROUP_ICON[title] ? icon(GROUP_ICON[title]) : ''}${title}</h2><div class="set-group">${rows}</div></section>`;
   const frontHelp = (v) => (v === 'm' ? 'Lihat arti, ingat hanzinya.' : 'Lihat hanzi, ingat artinya.');
   app.innerHTML = `${top('Pengaturan')}<div class="page set-page">
     ${group('Belajar', `
@@ -3357,7 +3415,8 @@ function settingsView() {
     ${group('Tampilan', `
       ${seg('theme', s.theme || 'auto', 'Tema', [['auto', 'Ikuti sistem'], ['light', 'Terang'], ['dark', 'Gelap']])}
       ${tog('toneColor', s.toneColor, 'Warna nada', 'Warnai hanzi dan pinyin menurut nada.')}
-      <div class="set-row tone-sample keep-tone" aria-label="Contoh warna nada 1 sampai netral"><span class="t1">mā</span><span class="t2">má</span><span class="t3">mǎ</span><span class="t4">mà</span><span class="t5">ma</span></div>`)}
+      <div class="set-row tone-sample keep-tone" aria-label="Contoh warna nada 1 sampai netral"><span class="t1">mā</span><span class="t2">má</span><span class="t3">mǎ</span><span class="t4">mà</span><span class="t5">ma</span></div>
+      ${seg('script', tradOn() ? 'trad' : 'simp', 'Bentuk hanzi', [['simp', 'Sederhana'], ['trad', 'Tradisional']], 'Sederhana dipakai di Tiongkok daratan dan ujian HSK; tradisional di Taiwan dan Hong Kong, misalnya <span class="hz">书 学习</span> → <span class="hz" lang="zh-Hant">書 學習</span>. Bentuk tradisional mengikuti CC-CEDICT (umumnya standar Taiwan). Kata yang bentuknya bergantung pada arti, latihan menulis, komponen hanzi, dan Simulasi HSK tetap sederhana.')}`)}
     ${group('Pengingat harian', NATIVE ? `
       ${tog('remind', s.remind, 'Notifikasi harian', 'Menyebutkan jumlah kartu yang perlu diulas. Tidak dikirim jika tidak ada kartu.')}
       <label class="set-row" for="remindAt"><span class="txt"><b>Jam pengingat</b></span><input type="time" id="remindAt" value="${esc(s.remindAt || '19:00')}"></label>`
@@ -3385,6 +3444,7 @@ function settingsView() {
   bind('showPy', (el) => { s.showPy = el.checked; });
   bind('autoSay', (el) => { s.autoSay = el.checked; });
   bind('toneColor', (el) => { s.toneColor = el.checked; applyTheme(); });
+
   $('#remind')?.addEventListener('change', async (e) => {
     if (e.target.checked) {
       const perm = await NOTIF()?.requestPermissions?.().catch(() => null);
@@ -3399,6 +3459,7 @@ function settingsView() {
   bind('goal', (el) => { s.goal = Math.max(0, Math.min(500, Math.round(Number(el.value) || 0))); el.value = s.goal; });
   bind('rate', (el) => { s.rate = Number(el.value); });
   bind('theme', (el) => { s.theme = el.value; applyTheme(); });
+  bind('script', (el) => { s.script = el.value; applyScript(); if (tradOn()) loadTrad(); });
   $('#test-voice').addEventListener('click', () => say('你好', 'nǐ hǎo'));
   const backup = () => JSON.stringify({ app: 'kartu-mandarin', version: 1, saved: new Date().toISOString(), decks: S.decks, streak: S.streak, reads: S.reads || {}, listens: S.listens || {}, myReads: S.myReads || [], exams: S.exams || {} }, null, 1);
   $('#backup').addEventListener('click', () => copy(backup(), 'Cadangan berhasil disalin. Simpan di aplikasi catatan atau kirimkan ke surel Anda sendiri.'));
@@ -3446,8 +3507,10 @@ function applyTheme() {
 applyTheme();
 // Sentences drawn before the dictionary arrived become tappable in place, without redrawing the screen.
 dictReady = loadDict();
+applyScript();
+if (tradOn()) loadTrad();
 dictReady.then(() => $$('[data-ex]').forEach((el) => { el.outerHTML = segment(el.dataset.ex, (w) => DICT.has(w), DICT.maxLen)
-  .map((x) => (x.word ? `<button type="button" class="w" data-w="${esc(x.text)}">${esc(x.text)}</button>` : esc(x.text))).join(''); }));
+  .map((x) => (x.word ? `<button type="button" class="w" data-w="${esc(x.text)}">${esc(zh(x.text))}</button>` : esc(zh(x.text)))).join(''); }));
 route();
 syncDecks();
 scheduleReminders();

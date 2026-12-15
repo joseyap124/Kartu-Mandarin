@@ -103,6 +103,13 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   3 + 3 karena bunyinya sama. Statistik per pasangan di `S.tonePairs` (tidak ikut sinkron). Nama rute baru yang
   memakai `/lv` harus masuk daftar pengecualian `deckById` di `route()`, kalau tidak dialihkan ke Beranda.
   Pasangan nada, Perubahan nada, dan Kata penggolong memakai `choiceRound()` dan `wordDone()` di `app.js`.
+- Bentuk hanzi (`S.set.script`: `'simp'` bawaan atau `'trad'`, ditanyakan di layar pembuka): `web/lib/trad.js`
+  (murni, dites di `test/trad.test.js`) dan `web/trad.json`, dibangun ulang dengan `node scripts/trad.js <cedict.json>`
+  setelah `dict.json` berubah. Data selalu disimpan sederhana; hanya tampilan yang diubah lewat `zh(text, p)` di `app.js`
+  (`hz(c)` memakainya). Hanzi baru yang ditampilkan harus lewat `zh()`, sedangkan `data-w`, pemeriksaan jawaban, latihan
+  menulis, komponen hanzi, dan Simulasi HSK tetap sederhana. `trad.json` dimuat saat dibutuhkan, lalu halaman digambar
+  ulang. Mode Tradisional memberi kelas `trad` pada `<html>` agar font TC dipakai lebih dulu. Pencarian selalu memakai
+  `toSimplified()`.
 - Kata penggolong (`#liang/lv`): `web/lib/measure.js` (murni, dites di `test/measure.test.js`) dan
   `web/measure.json`. Bangun ulang dengan `node scripts/measure.js <cedict.json>` setelah `dict.json` berubah. Jawaban adalah
   penggolong pertama di CC-CEDICT. Pengecoh tidak boleh muncul bersama penggolong kata itu di entri CC-CEDICT mana pun

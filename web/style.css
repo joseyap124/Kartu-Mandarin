@@ -751,7 +751,7 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .welcome .wmark { width: 84px; } .welcome .wmark span { font-size: 58px; }
 .welcome #ob-back { margin-left: -10px; }
 .wopts { display: grid; gap: 10px; margin: 6px 0; }
-.wopt { display: grid; grid-template-columns: 40px minmax(0, 1fr) 20px; gap: 12px; align-items: center; text-align: left; padding: 12px 14px; border-radius: 16px; border: 1px solid var(--line); background: var(--bg); box-shadow: var(--shadow); cursor: pointer; }
+.wopt { display: grid; grid-template-columns: auto minmax(0, 1fr) 20px; gap: 12px; align-items: center; text-align: left; padding: 12px 14px; border-radius: 16px; border: 1px solid var(--line); background: var(--bg); box-shadow: var(--shadow); cursor: pointer; }
 .wopt:hover { border-color: var(--red); }
 .wopt b { display: block; font-size: 16px; }
 .wopt small { display: block; font-size: 13px; color: var(--mute); }
@@ -798,3 +798,15 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .liangq { font-size: 44px; display: flex; align-items: center; justify-content: center; gap: 6px; }
 .liangq .gap { min-width: 0; width: 40px; height: 40px; border: 2px dashed var(--accent); border-radius: 8px; }
 .liangopt { font-size: 24px; margin-right: 4px; }
+
+/* Settings: an icon beside each group title */
+.set-h { display: flex; align-items: center; gap: 8px; }
+.set-h svg { width: 20px; height: 20px; flex: none; color: var(--accent); }
+
+/* Traditional hanzi beside the simplified (Pengaturan → Hanzi tradisional) */
+/* Bentuk hanzi: Tradisional. The bundled subset has simplified hanzi only, so a traditional face comes
+   first (a word would otherwise mix two faces, 我 from the subset and 們 from the system). */
+.welcome .fmark.wide { width: auto; padding: 0 10px; font-size: 18px; font-weight: 500; }
+.tc { font-family: "Noto Sans TC", "Noto Sans CJK TC", "Source Han Sans TC", "PingFang TC", "Microsoft JhengHei", var(--hz); }
+.wopt[aria-pressed=true] { border-color: var(--accent); }
+:root.trad { --hz: "Noto Sans TC", "Noto Sans CJK TC", "Source Han Sans TC", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK SC", "Kartu Hanzi", sans-serif; }
