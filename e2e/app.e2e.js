@@ -6,6 +6,9 @@ import { chromium } from 'playwright';
 import { serve } from '../scripts/serve.js';
 import { syllables, baseOf, toneOf } from '../web/lib/pinyin.js';
 import { toneTargets } from '../web/lib/drill.js';
+import { writeFileSync, mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 
 const PORT = 5199;
 const URL = `http://localhost:${PORT}/`;
@@ -1160,4 +1163,53 @@ test('bagikan: shared long text opens Tambah bacaan filled in, saved simplified;
   await page.waitForFunction(() => /tidak berisi hanzi/.test(document.body.textContent));
   assert.deepEqual(errors, []);
   await page.close();
+});
+
+/** A WAV file of a voice-like sound: a level syllable, a pause, a falling one (医院 yīyuàn, tones 1 + 4). */
+function toneWav() {
+  const sr = 16000;
+  const parts = [[0.25, 0], [0.32, () => 250], [0.07, 0], [0.38, (t) => 300 * (160 / 300) ** t], [0.6, 0]];
+  const out = [];
+  let ph = 0;
+  for (const [sec, f] of parts) {
+    const n = Math.round(sec * sr);
+    for (let i = 0; i < n; i++) {
+      if (!f) { out.push(0); continue; }
+      ph += (2 * Math.PI * f(i / n)) / sr;
+      const env = Math.min(1, i / 300, (n - i) / 300);
+      out.push(env * (0.5 * Math.sin(ph) + 0.25 * Math.sin(2 * ph) + 0.12 * Math.sin(3 * ph)));
+    }
+  }
+  const buf = Buffer.alloc(44 + out.length * 2);
+  buf.write('RIFF', 0); buf.writeUInt32LE(36 + out.length * 2, 4); buf.write('WAVEfmt ', 8);
+  buf.writeUInt32LE(16, 16); buf.writeUInt16LE(1, 20); buf.writeUInt16LE(1, 22); buf.writeUInt32LE(sr, 24);
+  buf.writeUInt32LE(sr * 2, 28); buf.writeUInt16LE(2, 32); buf.writeUInt16LE(16, 34); buf.write('data', 36); buf.writeUInt32LE(out.length * 2, 40);
+  out.forEach((v, i) => buf.writeInt16LE(Math.round(v * 32000), 44 + i * 2));
+  const file = join(mkdtempSync(join(tmpdir(), 'km-')), 'yiyuan.wav');
+  writeFileSync(file, buf);
+  return file;
+}
+
+test('perkiraan nada: a recording on the word page gets each syllable\'s tone, with the expected shape beside it', async () => {
+  // Chromium's fake microphone plays the file in a loop; recording for the length of one loop.
+  const b = await chromium.launch({ ...(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {}), args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', `--use-file-for-fake-audio-capture=${toneWav()}`] });
+  const page = await b.newPage({ viewport: { width: 400, height: 860 } });
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.goto(URL);
+  await skipWelcome(page);
+  await page.goto(`${URL}#word/${encodeURIComponent('医院')}`);
+  await page.click('[data-rec]');
+  await page.waitForTimeout(1600);
+  await page.click('[data-rec]');
+  await page.waitForSelector('.tonefb .tf', { timeout: 15000 });
+  assert.equal(await page.locator('.tonefb .tf').count(), 2);
+  assert.match(await page.locator('.tonefb .tfh').innerText(), /dari 2 tepat/);
+  assert.equal(await page.locator('.tonefb .tf .ideal').count(), 2);
+  assert.ok(await page.locator('.tonefb .tf .you').count() >= 1);
+  await noOverflow(page);
+  await shot(page, '65-perkiraan-nada');
+  assert.deepEqual(errors, []);
+  await b.close();
 });

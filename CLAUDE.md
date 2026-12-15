@@ -115,6 +115,10 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   (`?title=&text=&url=`). Keduanya masuk ke `openShared()` di `app.js`. Logika murninya (`cleanShared`, `shareKind`) ada
   di `web/lib/share.js`, dites di `test/share.test.js`. Teks diubah ke sederhana dengan `simplified()`
   (`toSimplified` + `keepChar`: hanzi yang ada di kamus tidak diubah).
+- Perkiraan nada: `web/lib/tone.js` (murni: YIN `pitchTrack`, `syllableSpans`, `contours`, `classify`,
+  `spokenTones`; dites di `test/tone.test.js` dengan suara sintetis). Di aplikasi: `hearRec()`/`toneFb()` di `app.js`, hanya
+  bila tombol rekam punya `data-rec-py`. Ubah ambang di `classify` hanya setelah mengukur dengan
+  `node scripts/tone-eval.js` (perlu ffmpeg) dan perbarui angka di README. Tes e2e memakai mikrofon palsu Chromium.
 - Kata penggolong (`#liang/lv`): `web/lib/measure.js` (murni, dites di `test/measure.test.js`) dan
   `web/measure.json`. Bangun ulang dengan `node scripts/measure.js <cedict.json>` setelah `dict.json` berubah. Jawaban adalah
   penggolong pertama di CC-CEDICT. Pengecoh tidak boleh muncul bersama penggolong kata itu di entri CC-CEDICT mana pun

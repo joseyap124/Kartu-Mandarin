@@ -31,6 +31,7 @@ Aplikasi flashcard untuk belajar bahasa Mandarin, mirip **Quizlet** dan **Knowt*
 | **Kuis kosakata HSK** | 20 soal pilihan ganda per tingkat dalam 10 menit: arti, hanzi, pinyin, dan menyimak. Nilai terbaik disimpan, dan kata yang salah bisa dijadikan set kartu. |
 | **Suara rekaman** | Kata dibacakan dengan rekaman penutur asli, bukan suara mesin, dan bunyinya selalu mengikuti pinyin di kartu (只 zhī dan 只 zhǐ berbunyi berbeda). Rekaman satu kata utuh hanya dipakai bila CC-CEDICT memberi kata itu satu bacaan saja dan bacaan itu sama dengan pinyin kartu. Selain itu suara disusun dari rekaman per suku kata menurut pinyin kartu, dengan nada 3 yang dibaca nada 2 sebelum nada 3. Suara mesin (TTS) hanya dipakai bila tidak ada rekaman yang cocok, misalnya 10 kata berakhiran 儿 yang tidak ada di dataset. Kalimat (Dikte, Susun kalimat, Bacaan) dibacakan TTS secara bawaan karena lebih alami. Di Pengaturan → Suara kalimat ada pilihan percobaan untuk menyusun kalimat dari rekaman per kata menurut pinyin bacaan, dengan nada 3 berurutan dibaca nada 2 juga antarkata. Hasilnya terdengar terputus-putus, dan kalimat yang salah satu katanya belum ada rekamannya tetap memakai TTS. Saat ini sekitar 72% kalimat bacaan bisa disusun dari rekaman. Di versi web, rekaman yang pernah diputar tersimpan dan tetap bisa diputar tanpa internet. Pilihannya ada di Pengaturan → Sumber suara. |
 | **Rekam suara** | Di halaman detail kata dan di jawaban Latihan kalimat: rekam pelafalan Anda, putar kembali, atau *Bandingkan* (contoh lalu rekaman Anda). Rekaman tidak disimpan. |
+| **Perkiraan nada** | Di halaman detail kata, setelah merekam, aplikasi memperkirakan nada setiap suku kata dari tinggi-rendah suara Anda dan menggambar kurvanya di samping bentuk nada yang diharapkan. Perubahan nada ikut diperhitungkan (你好 diharapkan ní hǎo; 不 dan 一 juga). Nada ringan tidak dinilai. Semuanya dihitung di perangkat; rekaman tidak dikirim ke mana pun. Yang dinilai hanya nada, bukan bunyi huruf. Lihat *Ketepatan perkiraan nada* di bawah. |
 | **Target harian** | Jumlah jawaban per hari (bawaan 20, ubah atau matikan di Pengaturan), ditampilkan sebagai lingkaran di beranda. |
 | **Widget Android** | Widget *Kata hari ini* di layar utama: satu kata dari set Anda yang berganti setiap hari, dan jumlah kartu yang perlu diulas. Tahan layar utama → Widget → Kartu Mandarin. |
 | **Statistik** | Jumlah jawaban dan persentase benar per hari selama 30 hari, jadwal ulasan 7 hari ke depan, dan penguasaan per tingkat HSK. |
@@ -70,6 +71,16 @@ Menu **Pustaka** berisi semua 5400 kata HSK 3.0 (silabus 2025), tingkat 1–6. K
 Set yang sudah ditambahkan masuk ke **Set saya**, dengan satu tab per folder: HSK 1–6, unduhan lain, *Buatan sendiri*, dan *Contoh*, mirip pustaka Quizlet. Jika set lebih dari empat, halaman awal hanya menampilkan empat set yang terakhir dibuka dan satu kotak folder per tingkat, sehingga tidak menumpuk.
 
 Daftar katanya berasal dari [`hsk3.1-syllabus`](https://www.npmjs.com/package/hsk3.1-syllabus) (MIT). **Arti dalam bahasa Indonesia diterjemahkan oleh Claude**, jadi mungkin ada yang keliru. Laporkan atau perbaiki di `web/decks/hsk/`.
+
+### Ketepatan perkiraan nada
+
+Diukur dengan `node scripts/tone-eval.js` (perlu ffmpeg) pada rekaman penutur asli di aplikasi, dengan nada yang diharapkan sudah memperhitungkan perubahan nada:
+
+- Suku kata tunggal (penutur B, 832 rekaman): 90% nadanya terbaca benar.
+- Kata utuh yang diucapkan lancar (penutur A, 6.520 suku kata): hanya 70%. Nada 3 dan nada 4 paling sering tertukar, karena nada 3 sebelum suku kata lain diucapkan rendah lalu turun. Karena itu, di kata bersuku kata lebih dari satu, pasangan 3/4 yang tertukar ditulis *kurang jelas*, bukan salah.
+- Kata "tiruan" pelajar (suku kata penutur B disambung, dibandingkan dengan nada kata itu): 83% suku kata yang benar diterima, dan 94% suku kata yang sengaja diberi nada lain tertangkap.
+
+Ambang aturannya disetel pada data itu. Sebuah model yang belajar dari data juga dicoba; model itu lebih tepat untuk penutur yang dipakai melatihnya (76%), tetapi lebih buruk untuk penutur lain (71% pada suku kata tunggal), jadi tidak dipakai. Suara pelajar, mikrofon ponsel, dan tempat bising belum diukur, jadi angka sebenarnya bisa lebih rendah. Karena itu hasilnya ditampilkan sebagai perkiraan, bersama kurvanya.
 
 ### Permesinan
 

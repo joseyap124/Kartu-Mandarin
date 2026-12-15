@@ -1,6 +1,6 @@
 // Kartu Mandarin: the app shell. Screens are routed on the URL hash so Android's back button
 // and the browser's back button both step back one screen.
-import { numToMark, tonePieces, pinyinMatches, hanCount } from './lib/pinyin.js';
+import { numToMark, tonePieces, pinyinMatches, hanCount, syllables } from './lib/pinyin.js';
 import { schedule, nextInterval, reviewQueue, intervalLabel, isMastered, isNew, RATINGS } from './lib/srs.js';
 import { meaningMatches } from './lib/answer.js';
 import { makeCard, makeDeck, parseImport, exportText, readBackup, starterDecks } from './lib/decks.js';
@@ -16,6 +16,7 @@ import { CL_INFO, measureItems, measureQuestion, yiWith } from './lib/measure.js
 import { tradOf, toSimplified } from './lib/trad.js';
 import { cleanShared, shareKind } from './lib/share.js';
 import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
+import { hearTones, spokenTones } from './lib/tone.js';
 import { storySentences, meaningChoices } from './lib/listen.js';
 import { buildQuiz, gapWords, QUIZ_SIZE } from './lib/grammar.js';
 import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
@@ -3041,7 +3042,7 @@ const recs = new Map(); // text → object URL of the last recording (this visit
 let recNow = null;
 function recInner(text) {
   const has = recs.has(text);
-  return `<button type="button" class="btn" data-rec="${esc(text)}">${icon('mic')} ${has ? 'Rekam ulang' : 'Rekam suara saya'}</button>${has ? `<button type="button" class="btn" data-recplay="${esc(text)}">${icon('sound')} Rekaman saya</button><button type="button" class="btn" data-reccmp="${esc(text)}">Bandingkan</button>` : ''}`;
+  return `${toneFb(text)}<button type="button" class="btn" data-rec="${esc(text)}">${icon('mic')} ${has ? 'Rekam ulang' : 'Rekam suara saya'}</button>${has ? `<button type="button" class="btn" data-recplay="${esc(text)}">${icon('sound')} Rekaman saya</button><button type="button" class="btn" data-reccmp="${esc(text)}">Bandingkan</button>` : ''}`;
 }
 const recBtns = (text, p = '') => `<span class="rec" data-rec-for="${esc(text)}"${p ? ` data-rec-py="${esc(p)}"` : ''}>${recInner(text)}</span>`;
 function refreshRec(text) {
@@ -3074,7 +3075,10 @@ async function toggleRec(text, btn) {
     recNow = null;
     if (chunks.length) {
       if (recs.has(text)) URL.revokeObjectURL(recs.get(text));
-      recs.set(text, URL.createObjectURL(new Blob(chunks, { type: mr.mimeType || 'audio/webm' })));
+      const blob = new Blob(chunks, { type: mr.mimeType || 'audio/webm' });
+      recs.set(text, URL.createObjectURL(blob));
+      const p = btn.closest('[data-rec-py]')?.dataset.recPy;
+      if (p) { recTone.set(text, { busy: true }); hearRec(text, p, blob); }
     }
     refreshRec(text);
     playRec(text);
@@ -3095,6 +3099,58 @@ app.addEventListener('click', (e) => {
     (async () => { await (p ? say(r.dataset.reccmp, p) : speak(r.dataset.reccmp)); await playRec(r.dataset.reccmp); })();
   }
 });
+
+/* ---------- tone feedback on a recording (lib/tone.js) ---------- */
+
+const recTone = new Map(); // text → { busy } | { keys, want, got } | { fail }
+/** The recording at 16 kHz mono, then the tone of each syllable. Runs on the device only. */
+async function hearRec(text, p, blob) {
+  const keys = sylKeys(p);
+  const done = (r) => { recTone.set(text, r); refreshRec(text); };
+  if (!keys.length || keys.length > 6) { recTone.delete(text); refreshRec(text); return; }
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    const ac = new AC();
+    const buf = await ac.decodeAudioData(await blob.arrayBuffer());
+    ac.close?.();
+    const off = new OfflineAudioContext(1, Math.max(1, Math.ceil(buf.duration * 16000)), 16000);
+    const src = off.createBufferSource();
+    src.buffer = buf; src.connect(off.destination); src.start();
+    const x = (await off.startRendering()).getChannelData(0);
+    const got = hearTones(x, 16000, keys.length);
+    done(got ? { keys, want: spokenTones(text, keys), got, p } : { fail: true });
+  } catch (e) { done({ fail: true }); }
+}
+// Ideal pitch shapes in semitones from the middle of the voice (Chao's 55, 35, 214, 51); a 3rd
+// tone before another syllable is the low "half third".
+const TONE_SHAPE = { 1: [3, 3, 3, 3, 3, 3, 3, 3], 2: [-1, -0.7, -0.2, 0.6, 1.6, 2.7, 3.8, 4.5], 3: [-1, -2.5, -4, -5, -5, -4, -2, 0.5], 4: [5, 4.6, 3.8, 2.6, 1, -0.8, -2.5, -4] };
+const HALF3 = [-1.5, -2.5, -3.5, -4.3, -4.8, -5, -5, -5];
+const toneY = (v) => (24 - Math.max(-8, Math.min(8, v)) * 2.5).toFixed(1);
+const tonePath = (c) => c.map((v, i) => `${i ? 'L' : 'M'}${(4 + i * 7.43).toFixed(1)} ${toneY(v)}`).join(' ');
+function toneFb(text) {
+  const r = recTone.get(text);
+  if (!r) return '';
+  if (r.busy) return '<div class="tonefb"><p class="muted">Menilai nada…</p></div>';
+  if (r.fail) return '<div class="tonefb"><p class="muted">Nada belum bisa dinilai: suara kurang jelas atau jumlah suku katanya tidak terbaca. Rekam lagi lebih dekat ke mikrofon, di tempat yang tenang.</p></div>';
+  const n = r.keys.length;
+  const syl = syllables(r.p).map((x) => x.text);
+  let right = 0; let judged = 0;
+  const cells = r.want.map((w, i) => {
+    const g = r.got[i];
+    const ideal = w === 3 && i < n - 1 ? HALF3 : TONE_SHAPE[w];
+    let cls = 'na'; let note = 'nada ringan';
+    if (w !== 5) {
+      judged++;
+      if (g.tone === w) { cls = 'ok'; note = 'tepat'; right++; }
+      else if (!g.tone || (n > 1 && [3, 4].includes(w) && [3, 4].includes(g.tone))) { cls = 'warn'; note = 'kurang jelas'; }
+      else { cls = 'bad'; note = `terdengar nada ${g.tone}`; }
+    }
+    return `<figure class="tf ${cls}"><svg viewBox="0 0 60 48" aria-hidden="true">${ideal ? `<path class="ideal" d="${tonePath(ideal)}"/>` : ''}${g.contour ? `<path class="you" d="${tonePath(g.contour)}"/>` : ''}</svg>
+      <figcaption><b>${esc(syl[i] || r.keys[i])}</b> ${w === 5 ? '' : `nada ${w}`}<span>${note}</span></figcaption></figure>`;
+  }).join('');
+  return `<div class="tonefb" role="status"><p class="tfh"><b>Perkiraan nada: ${right} dari ${judged} tepat</b></p><div class="tfrow">${cells}</div>
+    <p class="muted tfnote">Garis putus-putus: bentuk nada yang diharapkan. Garis tebal: nada Anda. Ini perkiraan dari tinggi-rendah suara saja, bukan penilaian bunyi huruf, dan bisa keliru, terutama di tempat bising.</p></div>`;
+}
 
 /* ---------- word detail: readings, components, related words ---------- */
 
