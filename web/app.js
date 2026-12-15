@@ -151,9 +151,11 @@ const ICONS = {
 };
 const icon = (n, fill = false) => `<svg viewBox="0 0 24 24" fill="${fill ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>`;
 
+// Inside a study mode the way out is a close button (✕), as in Quizlet; route() sets this.
+let studyNow = false;
 function top(title, { back = '#', actions = '', big = false, extra = '', kicker = '' } = {}) {
   return `<header class="top ${big ? 'big' : ''}"><div class="bar">
-    ${back ? `<a class="icon" href="${back}" aria-label="Kembali">${icon('back')}</a>` : ''}
+    ${back ? (studyNow ? `<a class="icon" href="${back}" aria-label="Tutup">${icon('x')}</a>` : `<a class="icon" href="${back}" aria-label="Kembali">${icon('back')}</a>`) : ''}
     <h1>${kicker ? `<small>${esc(kicker)}</small>` : ''}${esc(title)}</h1>${actions}</div>${extra}</header>`;
 }
 
@@ -312,6 +314,8 @@ function route() {
   if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik', 'tb', 'tbp', 'tbq'].includes(name)) { location.replace('#'); return; }
   window.scrollTo(0, 0);
   const views = { mine: mineView, library: libraryView, deck: deckView, edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView };
+  studyNow = STUDY.includes(name);
+  document.body.classList.toggle('study', studyNow);
   (views[name] || homeView)(deck, id);
   drawTabs(name || '');
   const y = known && KEEP_SCROLL.includes(name || '') ? scrollAt.get(entry) : 0;
@@ -320,6 +324,7 @@ function route() {
   app.classList.remove('enter'); void app.offsetWidth; app.classList.add('enter');
 }
 /* Bottom navigation (as in the Quizlet and Knowt apps): only on the top-level pages, never inside a study mode. */
+const STUDY = ['flash', 'learn', 'test', 'match', 'listen', 'tones', 'write', 'review', 'susun', 'dikte', 'artik', 'dengarp', 'ujian', 'simulasi', 'tbq'];
 const TAB_OF = { '': 'home', search: 'home', stats: 'home', settings: 'home', mine: 'mine', library: 'mine', read: 'read', latihan: 'latihan', tb: 'latihan' };
 function drawTabs(name) {
   const nav = document.getElementById('tabbar');

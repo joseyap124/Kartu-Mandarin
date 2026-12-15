@@ -728,3 +728,19 @@ body.tabs .fab:not(.tabfab) { bottom: calc(84px + var(--bottom)); }
 .top:not(.big) .bar > h1:first-child { padding-left: 4px; }
 /* The flashcard fills the screen, with its buttons close to the thumb (as in Quizlet). */
 .card { min-height: max(320px, calc(100dvh - 300px - var(--top) - var(--bottom))); }
+
+/* ---------- Study modes (Quizlet-style) ----------
+   ✕ to close, the answer feedback as a sheet at the bottom of the screen, the sorting and rating
+   buttons kept within thumb reach, and a result card that stands out. */
+body.study .top h1 { text-align: center; padding-right: 44px; }
+body.study .top h1 small { text-align: center; }
+body.study .page { padding-bottom: calc(220px + var(--bottom)); }
+body.study #fb:not(:empty) { position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; max-height: 62vh; overflow: auto; padding: 14px max(16px, calc((100vw - 720px) / 2 + 16px)) calc(14px + var(--bottom)); background: var(--bg); border-top: 1px solid var(--line); border-radius: 20px 20px 0 0; box-shadow: 0 -6px 24px rgba(0, 0, 0, .12); animation: sheet-in .18s ease-out; }
+body.study #fb .feedback { font-size: 17px; }
+body.study #fb .btn.primary { min-height: 52px; font-size: 17px; }
+@keyframes sheet-in { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+body.study .sort, body.study .rate { position: sticky; bottom: calc(10px + var(--bottom)); z-index: 4; background: var(--page); padding-top: 8px; }
+.score { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 8px; padding: 24px 18px; background: var(--bg); border: 1px solid var(--line); box-shadow: var(--shadow); margin-bottom: 14px; }
+.score h2 { font-size: 20px; }
+@media (prefers-reduced-motion: reduce) { body.study #fb:not(:empty) { animation: none; } }
+body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
