@@ -62,8 +62,8 @@
 妈妈在旁边给他拍照，笑得停不下来。 | Ibu memotretnya dari samping sambil terus tertawa.
 大文的父母也来了，两家人一起在小区里散步，一边走一边聊，有说有笑。 | Orang tua Da Wen juga datang; kedua keluarga berjalan-jalan bersama di kompleks sambil mengobrol dan bercanda.
 安妮看着他们，心想：这是她来中国以后最幸福的一个冬天。 | Ani memandangi mereka dan berpikir: inilah musim dingin paling bahagia sejak dia datang ke Tiongkok.
-? Mengapa ayah Ani tidak menjawab pertanyaan "您贵姓"? | *Dia tidak mengerti bahasa Mandarin | Dia tidak mendengar | Dia sedang makan | Dia malu
-? Mengapa ibu Da Wen terus menaruh lauk di mangkuk tamu? | *Untuk menunjukkan keramahan | Makanannya terlalu banyak | Tamu tidak bisa memakai sumpit | Tamu memintanya
+? Mengapa ayah Ani tidak menjawab pertanyaan "您贵姓"? | *Dia tidak mengerti bahasa Mandarin | Dia tidak mendengar pertanyaannya | Dia sedang sibuk menyantap makanan | Dia terlalu malu untuk berbicara
+? Mengapa ibu Da Wen terus menaruh lauk di mangkuk tamu? | *Untuk menunjukkan keramahan | Makanannya terlalu banyak dan takut tersisa | Tamu tidak bisa memakai sumpit sendiri | Tamu sendiri yang memintanya berkali-kali
 ? Apa yang dilihat ayah Ani untuk pertama kalinya malam itu? | *Salju | Laut | Tembok Besar | Kembang api
 
 @ b5-02 | 看望姥姥姥爷 | Menjenguk kakek dan nenek
@@ -129,9 +129,9 @@
 “后来大家都搬走了，只有姥姥姥爷还住在这里。” | "Lalu semuanya pindah, hanya nenek dan kakek yang masih tinggal di sini."
 安妮说：“我个人觉得，这里比高楼有意思多了，有人情味儿。” | Ani berkata, "Menurutku pribadi, tempat ini jauh lebih menarik daripada gedung tinggi, ada kehangatan manusianya."
 ! 人情味儿 | rénqíngwèir | kehangatan, rasa kemanusiaan
-? Bagaimana nenek dan kakek Da Wen berkenalan? | *Bekerja di pabrik yang sama | Bertetangga di gang | Satu sekolah | Dikenalkan teman
-? Mengapa kakek dan nenek pernah putus tiga hari? | *Kakek lupa ulang tahun nenek | Nenek pindah kerja | Kakek kalah lomba | Orang tua melarang
-? Menurut nenek, apa rahasia pernikahan yang panjang? | *Saling mengalah | Banyak uang | Jarang bertemu | Tinggal di gang
+? Bagaimana nenek dan kakek Da Wen berkenalan? | *Bekerja di pabrik yang sama | Bertetangga di gang yang sama sejak kecil | Bersekolah di sekolah yang sama | Dikenalkan oleh seorang teman lama
+? Mengapa kakek dan nenek pernah putus tiga hari? | *Kakek lupa ulang tahun nenek | Nenek pindah kerja ke kota lain | Kakek kalah dalam lomba di pabrik | Orang tua nenek melarang hubungan mereka
+? Menurut nenek, apa rahasia pernikahan yang panjang? | *Saling mengalah | Punya banyak uang | Jarang bertemu muka | Tinggal di gang
 
 @ b5-03 | 小李的婚礼 | Pernikahan Xiao Li
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -196,9 +196,9 @@
 看着父母走进安检口，安妮哭了。 | Melihat orang tuanya masuk ke pemeriksaan keamanan, Ani menangis.
 大文拉着她的手，什么都没有说，只是静静地{de}陪在她身边。 | Da Wen menggenggam tangannya tanpa berkata apa-apa, hanya diam menemaninya.
 ! 安检口 | ānjiǎnkǒu | pos pemeriksaan keamanan
-? Siapa yang menikah dalam cerita ini? | *Xiao Li, mantan rekan kerja Ani | Sepupu Da Wen | Tetangga Ani | Teman sekelas Ani
-? Mengapa tamu di pernikahan Tiongkok sangat banyak? | *Mengundang kerabat, sahabat, dan kenalan orang tua kedua pihak | Siapa pun boleh datang | Diadakan di taman umum | Makanannya gratis
-? Pernikahan seperti apa yang diinginkan Ani? | *Lebih kecil, hanya orang terpenting | Lebih ramai dari ini | Di Indonesia saja | Tanpa makan bersama
+? Siapa yang menikah dalam cerita ini? | *Xiao Li, mantan rekan kerja Ani | Sepupu Da Wen dari Shanghai | Tetangga Ani di gedung apartemen lamanya | Teman sekelas Ani di kampus
+? Mengapa tamu di pernikahan Tiongkok sangat banyak? | *Mengundang kerabat, sahabat, dan kenalan orang tua kedua pihak | Siapa pun yang kebetulan lewat boleh masuk dan ikut makan bersama | Pestanya diadakan di taman umum yang terbuka | Makanannya gratis untuk semua orang di kota itu
+? Pernikahan seperti apa yang diinginkan Ani? | *Lebih kecil, hanya orang terpenting | Lebih ramai dan meriah daripada pesta ini | Diadakan di Indonesia saja tanpa tamu dari Tiongkok | Tanpa acara makan bersama
 
 @ b5-04 | 半夜的救护车 | Ambulans tengah malam
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -267,9 +267,9 @@
 她又笑着说：“还有，我也要锻炼身体。不是为了减肥，是为了以后跟你一样，活到八十岁还能开玩笑！” | Dia lalu berkata sambil tertawa, "Satu lagi, aku juga mau berolahraga. Bukan untuk diet, tapi supaya nanti sama sepertimu, umur delapan puluh masih bisa bercanda!"
 大文说：“是像姥爷一样。” | Da Wen berkata, "Maksudmu seperti kakek."
 安妮笑了：“对，像姥爷一样。到那时候，我们也要像姥爷姥姥一样，互相照顾。” | Ani tertawa, "Ya, seperti kakek. Saat itu, kita juga harus saling menjaga seperti kakek dan nenek."
-? Mengapa kakek dibawa ke rumah sakit? | *Tiba-tiba sulit bernapas dan jatuh | Terkena flu | Jatuh di taman | Alergi obat
-? Apa kata dokter setelah menangani kakek? | *Kakek sudah tidak dalam bahaya, tetapi harus dirawat | Kakek bisa langsung pulang | Kakek harus dioperasi besok | Kakek terkena flu
-? Apa yang diputuskan Ani setelah kejadian itu? | *Tidur sebelum pukul dua belas setiap hari | Berhenti kuliah | Pindah ke rumah nenek | Menjadi dokter
+? Mengapa kakek dibawa ke rumah sakit? | *Tiba-tiba sulit bernapas dan jatuh | Terkena flu berat selama seminggu | Jatuh saat berjalan-jalan di taman | Alergi terhadap obat yang baru diminumnya
+? Apa kata dokter setelah menangani kakek? | *Kakek sudah tidak dalam bahaya, tetapi harus dirawat | Kakek boleh langsung pulang malam itu juga | Kakek harus segera dioperasi besok pagi | Kakek hanya terkena flu biasa dan cukup istirahat di rumah
+? Apa yang diputuskan Ani setelah kejadian itu? | *Tidur sebelum pukul dua belas setiap hari | Berhenti kuliah untuk merawat kakek | Pindah ke rumah nenek agar bisa menjaga kakek | Belajar lagi supaya kelak menjadi dokter
 
 @ b5-05 | 去看中医 | Berobat ke tabib Tiongkok
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -342,9 +342,9 @@
 现在，很多医院既有中医，也有西医，可以一起治疗病人。 | Sekarang banyak rumah sakit memiliki pengobatan Tiongkok sekaligus pengobatan Barat, yang dapat merawat pasien bersama-sama.
 有的病，西医做手术好；有的病，中医慢慢治效果更好。 | Ada penyakit yang lebih baik dioperasi secara Barat; ada juga yang lebih manjur diobati perlahan dengan cara Tiongkok.
 她在日记里写：“药品和医生都很重要，可是最好的医生，是自己的生活习惯。” | Dia menulis di buku harian, "Obat dan dokter memang penting, tapi dokter terbaik adalah kebiasaan hidup kita sendiri."
-? Mengapa pinggang Ani sakit menurut dokter Zhang? | *Terlalu lelah, tertekan, dan posisi duduk salah | Jatuh saat berlari | Terkena flu | Kurang minum air
-? Bagaimana rasa akupunktur bagi Ani? | *Hanya sedikit kesemutan, tidak sakit | Sangat menyakitkan | Membuatnya menangis | Membuatnya tertidur
-? Apa yang paling ditakuti Da Wen? | *Pergi ke dokter gigi | Minum obat Tiongkok | Akupunktur | Rumah sakit
+? Mengapa pinggang Ani sakit menurut dokter Zhang? | *Terlalu lelah, tertekan, dan posisi duduk salah | Jatuh saat berlari pagi di taman kampus | Terkena flu yang membuat badannya pegal | Kurang minum air putih selama berminggu-minggu
+? Bagaimana rasa akupunktur bagi Ani? | *Hanya sedikit kesemutan, tidak sakit | Sangat menyakitkan sampai dia berteriak | Membuatnya menangis karena ketakutan | Membuatnya langsung tertidur nyenyak
+? Apa yang paling ditakuti Da Wen? | *Pergi ke dokter gigi | Minum obat Tiongkok yang pahit | Jarum akupunktur | Rumah sakit besar
 
 @ b5-06 | 年夜饭 | Makan malam tahun baru
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -424,8 +424,8 @@
 ! 过期 | guòqī | kedaluwarsa
 ! 根 | gēn | kata satuan untuk benda panjang
 ! 愿望 | yuànwàng | keinginan, harapan
-? Mengapa makan malam tahun baru harus banyak? | *Tidak habis berarti berkelimpahan | Tamunya sangat banyak | Semua orang sangat lapar | Supaya bisa dijual
-? Mengapa Da Wen menukar buah pir? | *Bunyi "pir" sama dengan "berpisah" | Pirnya busuk | Ani tidak suka pir | Harganya terlalu mahal
+? Mengapa makan malam tahun baru harus banyak? | *Tidak habis berarti berkelimpahan | Tamunya sangat banyak tahun itu | Semua orang sangat lapar setelah bekerja | Sisanya bisa dijual keesokan harinya
+? Mengapa Da Wen menukar buah pir? | *Bunyi "pir" sama dengan "berpisah" | Pirnya sudah busuk dan berbau | Ani sama sekali tidak suka buah pir | Harga buah pir di pasar itu terlalu mahal
 ? Apa yang didapat Ani di dalam pangsit? | *Sebuah koin | Sepotong udang | Sebuah cincin | Sepotong kertas
 
 @ b5-07 | 我们的公寓 | Apartemen kami
@@ -513,9 +513,9 @@
 ! 钥匙 | yàoshi | kunci
 ! 门铃 | ménlíng | bel pintu
 ! 递 | dì | menyerahkan
-? Mengapa Ani tertawa melihat Da Wen di hari bertemu pemilik rumah? | *Dia memakai jas dan dasi seperti mau wawancara | Dia lupa memakai sepatu | Dia datang terlambat | Bajunya kotor
-? Bagaimana hasil Da Wen memperbaiki keran? | *Airnya malah makin deras | Langsung beres | Kerannya patah | Dia tidak mencoba
-? Mengapa Da Wen bangun kesiangan? | *Baterai jam weker habis | Dia begadang | Ani tidak membangunkannya | Dia sakit
+? Mengapa Ani tertawa melihat Da Wen di hari bertemu pemilik rumah? | *Dia memakai jas dan dasi seperti mau wawancara | Dia lupa memakai sepatu sehingga datang dengan sandal jepit | Dia datang terlambat hampir satu jam | Bajunya kotor terkena kuah mi di jalan
+? Bagaimana hasil Da Wen memperbaiki keran? | *Airnya malah makin deras | Langsung beres dalam lima menit | Kerannya patah menjadi dua | Dia tidak berani mencobanya
+? Mengapa Da Wen bangun kesiangan? | *Baterai jam weker habis | Dia begadang menonton film | Ani lupa membangunkannya | Dia sedang sakit kepala
 
 @ b5-08 | 阳台上的生日 | Ulang tahun di balkon
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -598,8 +598,8 @@
 ! 牙膏 | yágāo | pasta gigi
 ! 周到 | zhōudào | perhatian, teliti
 ? Untuk apa kamar yang kecil dipakai? | *Ruang belajar | Kamar tamu | Gudang | Kamar anak
-? Mengapa Ani tidak bisa membuka pintu pada hari ulang tahunnya? | *Da Wen mengunci pintu dari dalam | Kuncinya hilang | Pintunya rusak | Dia salah rumah
-? Apa isi amplop dari Da Wen? | *Surat tulisan tangan | Uang | Tiket pesawat | Foto
+? Mengapa Ani tidak bisa membuka pintu pada hari ulang tahunnya? | *Da Wen mengunci pintu dari dalam | Kuncinya hilang dalam perjalanan pulang | Pintunya rusak karena hujan semalam | Dia salah masuk gedung apartemen
+? Apa isi amplop dari Da Wen? | *Surat tulisan tangan | Uang tunai untuk berbelanja | Tiket pesawat ke Jakarta | Foto mereka berdua
 
 @ b5-09 | 三周年纪念日 | Peringatan tiga tahun
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -676,9 +676,9 @@
 安妮说：“那你想想下一个除夕吧。到那时候，我们就是夫妻了。” | Ani berkata, "Kalau begitu bayangkan malam tahun baru Imlek berikutnya. Saat itu, kita sudah jadi suami istri."
 大文笑了，关了电脑：“好，睡觉。” | Da Wen tersenyum dan mematikan komputer, "Baik, tidur."
 ! 熬夜 | áoyè | begadang
-? Apa yang terjadi tiga tahun lalu pada hari yang sama? | *Da Wen membantu Ani mencari buku di perpustakaan | Mereka pergi ke kuil | Ani tiba di Beijing | Mereka bertunangan
-? Mengapa mereka memilih Hari Nasional untuk pernikahan? | *Liburnya panjang dan cuacanya bagus | Hari itu ulang tahun Ani | Hotelnya murah | Kampus sedang libur musim panas
-? Apa yang ingin dilakukan Ani setelah kontrak sewa habis? | *Menyewa jangka panjang dulu | Membeli rumah besar | Pindah ke Indonesia | Tinggal di rumah nenek
+? Apa yang terjadi tiga tahun lalu pada hari yang sama? | *Da Wen membantu Ani mencari buku di perpustakaan | Mereka pergi berdoa bersama ke sebuah kuil | Ani pertama kali tiba di Beijing dari Jakarta | Mereka bertunangan di depan keluarga besar
+? Mengapa mereka memilih Hari Nasional untuk pernikahan? | *Liburnya panjang dan cuacanya bagus | Hari itu bertepatan dengan ulang tahun Ani | Harga sewa hotelnya sedang murah | Kampus sedang libur musim panas
+? Apa yang ingin dilakukan Ani setelah kontrak sewa habis? | *Menyewa jangka panjang dulu | Membeli rumah besar di pinggir kota | Pindah kembali ke Indonesia | Tinggal di rumah nenek Da Wen
 
 @ b5-10 | 学校的一百周年 | Seratus tahun kampus
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -750,9 +750,9 @@
 大文拉着她的手说：“在这个时刻，你只要想清楚你自己要什么。别的事情，我们一起想办法。” | Da Wen menggenggam tangannya, "Pada saat seperti ini, kamu cukup memikirkan baik-baik apa yang kamu mau. Hal lain, kita cari jalan keluarnya bersama."
 ! 期末 | qīmò | akhir semester
 ! 论文 | lùnwén | tesis
-? Apa tugas Ani pada perayaan seratus tahun kampus? | *Menjadi pemandu pameran sejarah | Menyanyi di panggung | Memasak untuk tamu | Mengambil foto
-? Mengapa Da Wen tidak datang melihat Ani? | *Kantornya mendadak ada urusan dan dia harus lembur malam | Dia sakit | Dia lupa | Dia sedang di Shanghai
-? Apa yang ditanyakan Profesor Liu kepada Ani? | *Apakah dia mau melanjutkan S3 | Apakah dia mau bekerja di kampus | Kapan dia menikah | Apakah dia mau pulang ke Indonesia
+? Apa tugas Ani pada perayaan seratus tahun kampus? | *Menjadi pemandu pameran sejarah | Menyanyi di panggung pembukaan | Memasak makanan untuk para tamu | Memotret seluruh acara untuk kampus
+? Mengapa Da Wen tidak datang melihat Ani? | *Kantornya mendadak ada urusan dan dia harus lembur malam | Dia sakit demam sejak pagi dan tidur di rumah | Dia lupa karena tidak mencatat tanggalnya | Dia sedang dinas ke Shanghai selama seminggu penuh untuk rapat
+? Apa yang ditanyakan Profesor Liu kepada Ani? | *Apakah dia mau melanjutkan S3 | Apakah dia mau bekerja sebagai staf di kampus | Kapan dia dan Da Wen akan menikah | Apakah dia mau pulang ke Indonesia
 
 @ b5-11 | 问卷和预算 | Kuesioner dan anggaran
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -829,9 +829,9 @@
 安妮笑着说：“因为我们的是真的啊。” | Ani berkata sambil tertawa, "Karena punya kita sungguhan."
 ! 婚纱 | hūnshā | gaun pengantin
 ! 连续剧 | liánxùjù | drama bersambung
-? Mengapa Profesor Liu meminta Ani mengubah tesnya? | *Soalnya terlalu banyak dan terlalu lama | Soalnya terlalu mudah | Tidak ada kuesioner | Bahasanya salah
+? Mengapa Profesor Liu meminta Ani mengubah tesnya? | *Soalnya terlalu banyak dan terlalu lama | Soalnya terlalu mudah bagi mahasiswa | Tes itu tidak disertai kuesioner sama sekali | Bahasanya penuh kesalahan tata bahasa
 ? Berapa berat kertas kuesioner yang ditimbang Da Wen? | *Tiga kilogram | Satu ton | Tiga puluh lima kilogram | Sepuluh kilogram
-? Bagaimana Ani ingin menghemat biaya foto pernikahan? | *Meminta pacar Xiao Li memotret | Tidak memakai foto | Memakai foto lama | Memotret dengan ponsel sendiri
+? Bagaimana Ani ingin menghemat biaya foto pernikahan? | *Meminta pacar Xiao Li memotret | Tidak memakai foto pernikahan sama sekali | Memakai foto lama dari masa kuliah | Memotret sendiri dengan ponsel
 
 @ b5-12 | 找婚礼的地方 | Mencari tempat pernikahan
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -914,8 +914,8 @@
 ! 手臂 | shǒubì | lengan
 ! 合身 | héshēn | pas di badan
 ? Berapa jumlah tamu pernikahan mereka? | *Lebih dari delapan puluh orang | Lebih dari lima ratus orang | Empat puluh orang | Dua puluh orang
-? Mengapa Ani tidak memilih hotel besar? | *Aulanya terlalu besar dan mahal | Tempatnya terlalu jauh | Tidak ada musik | Manajernya tidak ramah
-? Untuk apa Da Wen mengukur lebar pintu (menurut leluconnya)? | *Ingin masuk menunggang kuda putih | Ingin membawa sofa | Ingin memasang bunga | Ingin membawa mobil
+? Mengapa Ani tidak memilih hotel besar? | *Aulanya terlalu besar dan mahal | Tempatnya terlalu jauh dari kota | Tidak boleh memutar musik di sana | Manajernya tidak ramah kepada tamu
+? Untuk apa Da Wen mengukur lebar pintu (menurut leluconnya)? | *Ingin masuk menunggang kuda putih | Ingin membawa masuk sofa yang besar | Ingin memasang rangkaian bunga | Ingin memasukkan mobil ke rumah
 
 @ b5-13 | 带朋友逛北京 | Mengajak teman berkeliling Beijing
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -986,9 +986,9 @@
 大文在旁边不好意思地{de}笑了。 | Da Wen di sebelahnya tersenyum malu-malu.
 ! 北方 | běifāng | utara
 ! 南方 | nánfāng | selatan
-? Di mana Lisa dan Dewi menginap? | *Di sebuah hotel di pusat kota | Di apartemen Ani | Di rumah nenek | Di hutong
-? Apa yang dikirim Lisa dari kantor pos? | *Kartu pos untuk keluarganya | Hadiah pernikahan | Paspor | Foto pernikahan
-? Menurut Ani, apa arti "rumah"? | *Seseorang, bukan sebuah tempat | Kampung halaman | Apartemen mereka | Kota Beijing
+? Di mana Lisa dan Dewi menginap? | *Di sebuah hotel di pusat kota | Di apartemen Ani dan Da Wen | Di rumah nenek di gang lama | Di sebuah hostel di hutong
+? Apa yang dikirim Lisa dari kantor pos? | *Kartu pos untuk keluarganya | Hadiah pernikahan untuk Ani | Paspor yang harus diperpanjang | Foto-foto pernikahan Ani
+? Menurut Ani, apa arti "rumah"? | *Seseorang, bukan sebuah tempat | Kampung halaman tempat ia lahir | Apartemen yang mereka sewa | Kota Beijing yang ramai
 
 @ b5-14 | 去机场接人 | Menjemput di bandara
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1060,7 +1060,7 @@
 ! 景区 | jǐngqū | kawasan wisata
 ! 丽莎 | Lìshā | Lisa (nama orang)
 ! 黛薇 | Dàiwēi | Dewi (nama orang)
-? Mengapa jalan ke bandara macet? | *Ada kecelakaan di depan | Ada perbaikan jalan | Hujan deras | Mobil kehabisan bensin
+? Mengapa jalan ke bandara macet? | *Ada kecelakaan di depan | Ada perbaikan jalan tol | Hujan deras sejak pagi | Mobil kehabisan bensin
 ? Berapa beda waktu Beijing dan Jakarta menurut cerita? | *Satu jam | Tujuh jam | Tidak ada | Dua jam
 ? Apa yang terjadi pada Lisa di kawasan wisata? | *Dia tersesat | Dia sakit | Dia kehilangan paspor | Dia ketinggalan bus
 
@@ -1133,8 +1133,8 @@
 她在最后一页写上：“今天，我结婚了。我不怕了，因为以后不是一个_人。” | Di halaman terakhir dia menulis, "Hari ini aku menikah. Aku tidak takut lagi, karena mulai sekarang aku tidak sendirian."
 ! 笔记本 | bǐjìběn | buku catatan
 ! 记号 | jìhao | tanda
-? Apa yang ditulis kakek dengan kuas pada pagi hari pernikahan? | *Dua huruf "bahagia" di kertas merah | Nama kedua pengantin | Sebuah puisi | Undangan pernikahan
-? Bagaimana ayah Ani bisa berbicara bahasa Mandarin di upacara? | *Membaca kalimat yang ditulis Ani dalam pinyin | Dia sudah lama belajar | Da Wen menerjemahkan | Dia menghafal dari TV
+? Apa yang ditulis kakek dengan kuas pada pagi hari pernikahan? | *Dua huruf "bahagia" di kertas merah | Nama kedua pengantin di kain putih | Sebuah puisi panjang tentang cinta | Undangan pernikahan untuk tetangga
+? Bagaimana ayah Ani bisa berbicara bahasa Mandarin di upacara? | *Membaca kalimat yang ditulis Ani dalam pinyin | Dia sudah lama belajar bahasa Mandarin di Jakarta | Da Wen menerjemahkan setiap kalimatnya | Dia menghafalnya dari acara televisi
 ? Apa judul puisi teman Da Wen? | *Perpustakaan | Pernikahan | Beijing | Cinta
 
 @ b5-16 | 第一次当老师 | Pertama kali menjadi guru
@@ -1208,9 +1208,9 @@
 ! 软件 | ruǎnjiàn | perangkat lunak
 ! 庆祝 | qìngzhù | merayakan
 ! 叹气 | tànqì | menghela napas
-? Apa nasihat Da Wen sebelum Ani mengajar pertama kali? | *Anggap mahasiswa sebagai dirinya tiga tahun lalu | Jangan bercanda di kelas | Siapkan banyak ujian | Bicara dengan sangat cepat
-? Bagaimana Ani melatih menulis mahasiswanya? | *Menulis buku harian dengan pensil setiap hari | Mengetik di ponsel | Menghafal puisi | Menyalin buku pelajaran
-? Apa yang diajarkan Ani di taman kanak-kanak? | *Pinyin dan lagu alfabet | Matematika | Puisi kuno | Kaligrafi
+? Apa nasihat Da Wen sebelum Ani mengajar pertama kali? | *Anggap mahasiswa sebagai dirinya tiga tahun lalu | Jangan pernah bercanda di dalam kelas | Siapkan banyak ujian untuk minggu pertama | Bicaralah dengan cepat supaya terdengar fasih
+? Bagaimana Ani melatih menulis mahasiswanya? | *Menulis buku harian dengan pensil setiap hari | Mengetik karangan di ponsel setiap malam | Menghafal puisi kuno setiap minggu | Menyalin buku pelajaran halaman demi halaman
+? Apa yang diajarkan Ani di taman kanak-kanak? | *Pinyin dan lagu alfabet | Matematika dasar | Puisi kuno Dinasti Tang | Kaligrafi dengan kuas
 
 @ b5-17 | 大文的选择 | Pilihan Da Wen
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1287,9 +1287,9 @@
 ! 招人 | zhāorén | merekrut orang
 ! 卡片 | kǎpiàn | kartu
 ! 大吉 | dàjí | sangat beruntung
-? Apa tawaran bos kepada Da Wen? | *Menjadi manajer teknis di departemen baru | Pindah ke Shanghai | Membuka perusahaan sendiri | Menjadi sekretaris
-? Mengapa ayah Da Wen tidak setuju dia merintis usaha? | *Sekarang mencari kerja sulit dan pekerjaannya sudah bagus | Dia tidak suka A Qiang | Usahanya terlalu jauh | Da Wen baru menikah
-? Apa keputusan Da Wen? | *Menjadi manajer dua tahun dulu, lalu mungkin bergabung dengan A Qiang | Langsung merintis usaha | Berhenti bekerja | Pindah ke Tianjin
+? Apa tawaran bos kepada Da Wen? | *Menjadi manajer teknis di departemen baru | Pindah ke kantor cabang di Shanghai | Membuka perusahaan sendiri dengan modal dari bos | Menjadi sekretaris pribadi direktur
+? Mengapa ayah Da Wen tidak setuju dia merintis usaha? | *Sekarang mencari kerja sulit dan pekerjaannya sudah bagus | Dia tidak suka dan sama sekali tidak percaya kepada A Qiang | Tempat usahanya terlalu jauh dari rumah | Da Wen baru saja menikah
+? Apa keputusan Da Wen? | *Menjadi manajer dua tahun dulu, lalu mungkin bergabung dengan A Qiang | Langsung keluar dari perusahaan dan merintis usaha bersama A Qiang bulan depan | Berhenti bekerja dan beristirahat setahun | Pindah ke Tianjin untuk bekerja di perusahaan lain
 
 @ b5-18 | 第一次出差 | Perjalanan dinas pertama
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1365,9 +1365,9 @@
 安妮说：“幸运是一部分，努力是另一部分。这两部分，你都有。” | Ani berkata, "Keberuntungan satu bagian, kerja keras bagian lainnya. Kedua bagian itu, kamu punya."
 ! 制度 | zhìdù | sistem
 ! 收入 | shōurù | pendapatan
-? Mengapa Da Wen pergi ke Shanghai? | *Menandatangani perjanjian dengan perusahaan Jerman | Mencari pekerjaan baru | Menjenguk keluarga | Mengikuti pelatihan
-? Apa syarat dari perusahaan Jerman? | *Mengirim orang untuk melatih karyawan mereka | Harga lebih murah | Pindah kantor ke Shanghai | Memakai bahasa Jerman
-? Apa rencana Pak Zhou setelah pensiun? | *Pulang ke kampung, menanam sayur dan beternak ayam | Membuka perusahaan | Pindah ke Jerman | Menjadi guru
+? Mengapa Da Wen pergi ke Shanghai? | *Menandatangani perjanjian dengan perusahaan Jerman | Mencari pekerjaan baru di perusahaan lain | Menjenguk keluarga yang tinggal di sana | Mengikuti pelatihan teknik selama sebulan
+? Apa syarat dari perusahaan Jerman? | *Mengirim orang untuk melatih karyawan mereka | Harga yang jauh lebih murah dari pesaing | Memindahkan kantor perusahaan ke Shanghai | Semua dokumen harus memakai bahasa Jerman
+? Apa rencana Pak Zhou setelah pensiun? | *Pulang ke kampung, menanam sayur dan beternak ayam | Membuka perusahaan kecil di dekat rumah | Pindah ke Jerman dan tinggal bersama anaknya di sana | Menjadi guru di sekolah dekat rumahnya
 
 @ b5-19 | 家乡的咖啡 | Kopi dari kampung halaman
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1443,9 +1443,9 @@
 ! 赚 | zhuàn | mendapat untung
 ! 视频 | shìpín | video
 ! 任何 | rènhé | apa pun
-? Mengapa kopi paman Ani selalu dijual murah? | *Pedagang perantara mengambil keuntungannya | Kopinya kurang enak | Tidak ada pembeli sama sekali | Paman tidak mau menjual
+? Mengapa kopi paman Ani selalu dijual murah? | *Pedagang perantara mengambil keuntungannya | Kopinya kurang enak dibandingkan kopi lain | Sama sekali tidak ada pembeli di desa | Paman sendiri tidak mau menjualnya mahal
 ? Dengan uang apa Ani membayar kopi gelombang pertama? | *Tabungannya sendiri | Pinjaman dari paman | Uang dari A Qiang | Gaji Da Wen
-? Apa yang dilakukan Ani dengan keuntungan bulan pertama? | *Mengirimkannya kepada paman | Membeli cangkir baru | Membayar sewa rumah | Menabungnya
+? Apa yang dilakukan Ani dengan keuntungan bulan pertama? | *Mengirimkannya kepada paman | Membeli cangkir dan mesin baru | Membayar sewa rumah bulan itu | Menabungnya di bank
 
 @ b5-20 | 房租涨了 | Sewa rumah naik
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1520,8 +1520,8 @@
 安妮眼睛一亮：“五月的旅行？” | Mata Ani berbinar, "Perjalanan bulan Mei?"
 大文笑着说：“我们还没有度蜜月呢。不管多忙，这个钱不能省。” | Da Wen berkata sambil tersenyum, "Kita belum berbulan madu. Sesibuk apa pun, uang untuk ini tidak boleh dihemat."
 ! 度蜜月 | dù mìyuè | berbulan madu
-? Mengapa Ani tidak menaikkan harga kopi saat tahun baru? | *Tahun baru pengeluaran orang sudah banyak | Kopinya kurang enak | A Qiang melarangnya | Pajaknya turun
-? Mengapa mereka akhirnya tidak pindah rumah? | *Biaya pindah lebih besar daripada kenaikan sewa | Pemilik rumah melarang | Tidak ada rumah lain | Ani tidak mau
+? Mengapa Ani tidak menaikkan harga kopi saat tahun baru? | *Tahun baru pengeluaran orang sudah banyak | Kopinya kurang enak setelah lama disimpan | A Qiang melarangnya menaikkan harga | Pajak penjualan kopi justru turun
+? Mengapa mereka akhirnya tidak pindah rumah? | *Biaya pindah lebih besar daripada kenaikan sewa | Pemilik rumah melarang mereka pindah sebelum kontrak habis | Tidak ada rumah lain di sekitar kampus | Ani tidak mau pindah
 ? Apa rencana Da Wen untuk bulan Mei? | *Berbulan madu | Pindah rumah | Membuka toko | Pulang ke Indonesia
 
 @ b5-21 | 云南的蜜月 | Bulan madu di Yunnan
@@ -1599,9 +1599,9 @@
 ! 围 | wéi | mengelilingi
 ! 明明 | míngmíng | jelas-jelas
 ! 婚姻 | hūnyīn | pernikahan
-? Mengapa mereka memilih Yunnan untuk bulan madu? | *Cuacanya hangat sepanjang tahun dan pemandangannya indah | Dekat dengan Beijing | Tiketnya gratis | Ada keluarga di sana
-? Apa yang dilakukan monyet kepada Da Wen? | *Merebut pisang di tangannya | Menggigit tangannya | Mengambil kameranya | Mengikutinya ke hotel
-? Apa yang paling disukai Ani dari perjalanan itu? | *Satu jam berlindung dari hujan di gua | Melihat gajah | Gunung salju | Api unggun
+? Mengapa mereka memilih Yunnan untuk bulan madu? | *Cuacanya hangat sepanjang tahun dan pemandangannya indah | Letaknya dekat sekali dengan Beijing | Tiket pesawat dan hotelnya diberikan gratis oleh perusahaan | Biaya perjalanannya paling murah dibanding tempat lain
+? Apa yang dilakukan monyet kepada Da Wen? | *Merebut pisang di tangannya | Menggigit tangannya sampai berdarah | Mengambil kameranya lalu kabur | Mengikutinya sampai ke hotel
+? Apa yang paling disukai Ani dari perjalanan itu? | *Satu jam berlindung dari hujan di gua | Melihat gajah liar di hutan | Mendaki gunung salju yang tinggi | Duduk di dekat api unggun malam hari
 
 @ b5-22 | 第一次吵架 | Pertengkaran pertama
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1678,9 +1678,9 @@
 大文说：“有。最大的乐趣是吵完以后，你给我做的那顿饭。” | Da Wen berkata, "Ada. Keseruan terbesarnya adalah makanan yang kamu masak untukku setelah bertengkar."
 安妮笑着打了他一下：“你想得美！” | Ani tertawa sambil memukulnya pelan, "Enak saja!"
 ! 福气 | fúqi | keberuntungan
-? Apa yang terjadi pada kebun kopi paman? | *Rusak tersapu tanah longsor setelah hujan deras | Terbakar | Dijual | Dicuri orang
-? Apa kejutan yang disiapkan Da Wen? | *Menulis artikel agar pembeli memesan kopi tahun depan | Membeli tiket ke Indonesia | Memasak makan malam | Membeli bunga
-? Menurut nenek, apa yang paling menakutkan dalam pernikahan? | *Tidak saling bicara | Bertengkar | Kekurangan uang | Tinggal jauh
+? Apa yang terjadi pada kebun kopi paman? | *Rusak tersapu tanah longsor setelah hujan deras | Terbakar habis saat musim kemarau yang sangat panjang | Dijual paman kepada perusahaan besar | Dicuri orang pada malam hari
+? Apa kejutan yang disiapkan Da Wen? | *Menulis artikel agar pembeli memesan kopi tahun depan | Membelikan Ani seikat bunga mawar dan sebuah kalung emas | Memasak makan malam istimewa di rumah | Membeli tiket liburan ke luar negeri
+? Menurut nenek, apa yang paling menakutkan dalam pernikahan? | *Tidak saling bicara | Sering bertengkar keras | Kekurangan uang | Tinggal berjauhan
 
 @ b5-23 | 美子失恋了 | Miko patah hati
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1757,9 +1757,9 @@
 小男生歪着头，想了半天也没有想明白。 | Bocah itu memiringkan kepala, berpikir lama tapi tetap tidak mengerti.
 ! 操场 | cāochǎng | lapangan
 ! 歪 | wāi | miring
-? Mengapa Miko patah hati? | *Pacarnya di Jepang memutuskannya | Dia gagal ujian | Dia kehilangan pekerjaan | Ani bertengkar dengannya
-? Apa yang dilakukan Ani pertama kali saat menemui Miko? | *Mendengarkan dengan tenang | Memberi banyak nasihat | Menelepon pacar Miko | Mengajaknya belanja
-? Apa keputusan Ani di akhir cerita? | *Melanjutkan kuliah S3 | Menutup toko kopi | Pulang ke Indonesia | Berhenti mengajar
+? Mengapa Miko patah hati? | *Pacarnya di Jepang memutuskannya | Dia gagal dalam ujian kenaikan jabatan | Dia kehilangan pekerjaan di Beijing | Ani bertengkar hebat dengannya
+? Apa yang dilakukan Ani pertama kali saat menemui Miko? | *Mendengarkan dengan tenang | Memberi banyak nasihat panjang | Menelepon pacar Miko di Jepang | Mengajaknya belanja di mal
+? Apa keputusan Ani di akhir cerita? | *Melanjutkan kuliah S3 | Menutup toko kopi | Pulang ke Indonesia selamanya | Berhenti mengajar
 
 @ b5-24 | 学校运动会 | Pekan olahraga kampus
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1836,9 +1836,9 @@
 安妮笑着说：“好，那我们从下个星期开始，每天早上继续训练。” | Ani tersenyum dan berkata, "Baik, kalau begitu mulai minggu depan kita lanjut berlatih setiap pagi."
 ! 油画 | yóuhuà | lukisan cat minyak
 ! 幅 | fú | kata satuan untuk lukisan
-? Lomba apa yang diikuti Ani? | *Lari lima ribu meter putri | Lari seratus meter | Lompat tinggi | Basket
-? Apa yang membuat Ani tiba-tiba berlari lebih cepat di putaran terakhir? | *Mendengar Da Wen meneriakkan namanya | Lawannya jatuh | Musiknya berbunyi | Miko menariknya
-? Apa yang dibuat pacar Xiao Li? | *Film dokumenter tentang mahasiswa asing | Lagu untuk pembukaan | Lukisan tradisional | Film animasi
+? Lomba apa yang diikuti Ani? | *Lari lima ribu meter putri | Lari seratus meter putri | Lompat tinggi putri | Lomba basket antarfakultas
+? Apa yang membuat Ani tiba-tiba berlari lebih cepat di putaran terakhir? | *Mendengar Da Wen meneriakkan namanya | Lawan yang di depannya tiba-tiba terjatuh | Musik penyemangat mulai berbunyi | Miko menarik tangannya dari pinggir
+? Apa yang dibuat pacar Xiao Li? | *Film dokumenter tentang mahasiswa asing | Lagu untuk acara pembukaan lomba | Lukisan tradisional tentang kampus | Film animasi pendek untuk anak-anak
 
 @ b5-25 | 影视城的一天 | Sehari di kota film
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1922,9 +1922,9 @@
 安妮回她：“下个周末，我们去看一场真正的京剧，可以吗？” | Ani membalas, "Akhir pekan depan, kita pergi menonton opera Peking sungguhan, bisa?"
 美子马上回了一个字：“好！” | Miko langsung membalas satu kata, "Oke!"
 ! 京剧 | jīngjù | opera Peking
-? Di mana perusahaan Da Wen mengajak karyawan berwisata? | *Kota studio film dan televisi | Taman bermain | Museum seni | Desa di pegunungan
-? Menurut drama, mengapa tikus menjadi yang pertama? | *Duduk di kepala sapi lalu melompat mendahuluinya | Dia berenang paling cepat | Kaisar menyukainya | Dia berangkat paling pagi
-? Siapa yang menang lomba lompat jauh? | *Putri Direktur Wang | Ani | Da Wen | Miko
+? Di mana perusahaan Da Wen mengajak karyawan berwisata? | *Kota studio film dan televisi | Taman bermain di pinggir kota | Museum seni di pusat kota | Desa wisata di pegunungan
+? Menurut drama, mengapa tikus menjadi yang pertama? | *Duduk di kepala sapi lalu melompat mendahuluinya | Dia berenang paling cepat menyeberangi sungai | Kaisar sejak awal paling menyukainya | Dia berangkat paling pagi sebelum hewan lain bangun
+? Siapa yang menang lomba lompat jauh? | *Putri Direktur Wang | Ani | Da Wen | Seorang rekan kerja Da Wen
 
 @ b5-26 | 上了电视 | Masuk televisi
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1996,9 +1996,9 @@
 ! 生意 | shēngyi | usaha, bisnis
 ! 自行车 | zìxíngchē | sepeda
 ! 骑 | qí | mengendarai (sepeda)
-? Mengapa wartawan ingin mewawancarai Ani? | *Kisah "Kopi dari Gunung" tersebar luas di internet | Ani juara lari | Ani menulis buku | Ani bekerja di stasiun televisi
-? Apa yang terjadi keesokan pagi setelah acara ditayangkan? | *Situsnya tidak bisa dibuka karena terlalu banyak pengunjung | Kopinya habis terbakar | Wartawan datang lagi | Ponsel Ani hilang
-? Mengapa Ani menolak bekerja sama dengan perusahaan robot? | *Dia ingin menjual kisah yang ada manusianya | Harganya terlalu mahal | Rasa kopinya buruk | Da Wen tidak setuju
+? Mengapa wartawan ingin mewawancarai Ani? | *Kisah "Kopi dari Gunung" tersebar luas di internet | Ani menjadi juara lomba lari di kampus | Ani baru saja menerbitkan sebuah buku tentang kopi | Ani pernah bekerja di stasiun televisi
+? Apa yang terjadi keesokan pagi setelah acara ditayangkan? | *Situsnya tidak bisa dibuka karena terlalu banyak pengunjung | Gudang kopinya terbakar pada malam itu | Wartawan yang sama datang lagi pagi-pagi untuk wawancara kedua | Ponsel Ani hilang di kereta bawah tanah
+? Mengapa Ani menolak bekerja sama dengan perusahaan robot? | *Dia ingin menjual kisah yang ada manusianya | Harga kerja samanya terlalu mahal baginya | Rasa kopi buatan robot itu buruk | Da Wen sama sekali tidak setuju dengan rencana itu
 
 @ b5-27 | 姥爷学上网 | Kakek belajar internet
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -2092,9 +2092,9 @@
 ! 信封 | xìnfēng | amplop
 ! 贴 | tiē | menempel
 ! 顺利 | shùnlì | lancar
-? Bagaimana Ani menjual kopi kali ini? | *Melalui siaran langsung bersama pamannya | Di pasar malam | Lewat robot kopi | Di toko dekat kampus
-? Apa yang Ani ajarkan kepada Kakek agar tidak perlu mengetik? | *Menggunakan masukan suara | Menulis kaligrafi | Memakai tetikus | Mengirim surat
-? Mengapa data tesis Ani tidak hilang? | *Data diunggah otomatis ke internet setiap malam | Dia mencetaknya | Kakek menyimpannya | Laboratorium punya salinannya
+? Bagaimana Ani menjual kopi kali ini? | *Melalui siaran langsung bersama pamannya | Di pasar malam dekat kampus | Lewat mesin robot kopi di stasiun | Menitipkannya di toko-toko kecil dekat kampus
+? Apa yang Ani ajarkan kepada Kakek agar tidak perlu mengetik? | *Menggunakan masukan suara | Menulis kaligrafi dengan kuas | Memakai tetikus dan papan klik | Mengirim surat lewat pos
+? Mengapa data tesis Ani tidak hilang? | *Data diunggah otomatis ke internet setiap malam | Dia selalu mencetak semua datanya di kertas | Kakek menyimpan salinannya di flashdisk | Laboratorium kampus menyimpan salinan cadangan semuanya
 
 @ b5-28 | 社区志愿者 | Relawan lingkungan
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -2203,9 +2203,9 @@
 ! 尊重 | zūnzhòng | menghormati
 ! 包裹 | bāoguǒ | paket
 ! 点心 | diǎnxin | kue, kudapan
-? Apa yang Ani lakukan setelah dompetnya hilang? | *Turun dari kereta dan melapor ke polisi | Pulang ke rumah | Menelepon Da Wen | Membeli dompet baru
-? Mengapa Ani didenda? | *Mengendarai sepeda listrik di trotoar | Menyeberang sembarangan | Parkir sembarangan | Tidak membawa paspor
-? Menurut Ani, masyarakat yang baik adalah... | *Masyarakat yang aturannya sama untuk setiap orang | Masyarakat yang kaya | Masyarakat tanpa polisi | Masyarakat yang punya banyak relawan
+? Apa yang Ani lakukan setelah dompetnya hilang? | *Turun dari kereta dan melapor ke polisi | Langsung pulang ke rumah dan menangis | Menelepon Da Wen dan memintanya segera menjemput | Membeli dompet baru di stasiun
+? Mengapa Ani didenda? | *Mengendarai sepeda listrik di trotoar | Menyeberang jalan sembarangan | Parkir sepeda di tempat terlarang | Tidak membawa paspor saat diperiksa
+? Menurut Ani, masyarakat yang baik adalah... | *Masyarakat yang aturannya sama untuk setiap orang | Masyarakat yang semua warganya kaya | Masyarakat yang tidak memerlukan polisi | Masyarakat yang punya banyak sekali relawan di setiap jalan
 
 @ b5-29 | 开题报告 | Seminar proposal
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -2298,9 +2298,9 @@
 ! 打印 | dǎyìn | mencetak
 ! 贴 | tiē | menempel
 ! 书桌 | shūzhuō | meja belajar
-? Mengapa mahasiswa takut kepada Profesor Zhao? | *Ada cerita bahwa dia sangat tegas dan jarang tersenyum | Dia sering marah di kelas | Dia memberi nilai rendah | Dia tidak bisa bahasa Indonesia
-? Apa masalah terbesar dalam rancangan penelitian Ani? | *Jumlah mahasiswa yang diamati terlalu sedikit | Judulnya tidak menarik | Dia tidak punya rekaman | Dia tidak membaca buku
-? Apa yang Ani lakukan keesokan harinya? | *Menulis surel kepada Profesor Zhao | Mengganti judul tesis | Pindah dosen pembimbing | Berhenti kuliah
+? Mengapa mahasiswa takut kepada Profesor Zhao? | *Ada cerita bahwa dia sangat tegas dan jarang tersenyum | Dia sering marah dan membentak di kelas | Dia selalu memberi nilai rendah kepada semua mahasiswa asing | Dia tidak bisa berbahasa Indonesia sama sekali
+? Apa masalah terbesar dalam rancangan penelitian Ani? | *Jumlah mahasiswa yang diamati terlalu sedikit | Judul penelitiannya tidak menarik | Dia sama sekali tidak punya rekaman suara mahasiswa | Dia belum membaca buku-buku penting
+? Apa yang Ani lakukan keesokan harinya? | *Menulis surel kepada Profesor Zhao | Mengganti judul tesis sepenuhnya | Pindah ke dosen pembimbing lain yang lebih ramah | Berhenti kuliah untuk sementara
 
 @ b5-30 | 一个奇怪的电话 | Telepon yang aneh
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -2388,9 +2388,9 @@
 她期待着下一次跟赵教授的谈话，也期待着早一天把论文写完。 | Dia menantikan percakapan berikutnya dengan Profesor Zhao, juga menantikan tesisnya cepat selesai.
 ! 论文 | lùnwén | tesis
 ! 责任 | zérèn | tanggung jawab
-? Kontradiksi apa yang Ani temukan dalam datanya? | *Ada mahasiswa yang belajar lebih lama justru nadanya lebih buruk | Rekamannya hilang | Semua mahasiswa nadanya sempurna | Data dari Tianjin dan Beijing sama persis
-? Mengapa Kakek curiga pada telepon itu? | *Dia merasa ada yang tidak beres dan menduga itu penipu | Da Wen sedang di sebelahnya | Penelepon berbicara bahasa Inggris | Nomornya dari luar negeri
-? Pertanyaan rahasia apa yang disepakati keluarga? | *Nama kucing keluarga | Tanggal lahir Nenek | Nama sekolah Da Wen | Warna mobil Da Wen
+? Kontradiksi apa yang Ani temukan dalam datanya? | *Ada mahasiswa yang belajar lebih lama justru nadanya lebih buruk | Semua rekaman suaranya hilang dari komputer | Semua mahasiswa ternyata nadanya sempurna | Data dari Tianjin dan Beijing ternyata sama persis hingga angka terakhir
+? Mengapa Kakek curiga pada telepon itu? | *Dia merasa ada yang tidak beres dan menduga itu penipu | Da Wen sedang duduk di sebelahnya saat itu | Penelepon itu berbicara dalam bahasa Inggris yang tidak dia pahami | Nomornya berasal dari luar negeri
+? Pertanyaan rahasia apa yang disepakati keluarga? | *Nama kucing keluarga | Tanggal lahir Nenek | Nama sekolah dasar Da Wen | Warna mobil Da Wen
 
 @ b5-31 | 第一次演讲 | Pidato pertama
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -2477,9 +2477,9 @@
 ! 亮 | liàng | terang
 ! 时刻 | shíkè | saat
 ! 扇 | shàn | kata satuan untuk pintu
-? Apa yang dikatakan Da Wen tentang latihan pidato Ani? | *Nadanya terlalu seperti membaca buku | Suaranya terlalu pelan | Pidatonya terlalu panjang | Bahasa Mandarinnya salah
-? Bagaimana Ani menghilangkan rasa gugupnya di panggung? | *Menceritakan kesalahan lucu di hari pertamanya | Minum air | Menatap Da Wen | Membaca naskah
-? Apa janji Ani kepada siswi itu? | *Mengajaknya ke Indonesia jika dia rajin belajar setahun | Memberinya buku | Mengajarinya setiap hari | Menulis surat kepadanya
+? Apa yang dikatakan Da Wen tentang latihan pidato Ani? | *Nadanya terlalu seperti membaca buku | Suaranya terlalu pelan dan kecil | Pidatonya terlalu panjang dan bertele-tele | Bahasa Mandarinnya banyak yang salah
+? Bagaimana Ani menghilangkan rasa gugupnya di panggung? | *Menceritakan kesalahan lucu di hari pertamanya | Minum air putih beberapa kali | Menatap Da Wen di barisan depan | Membaca naskah dari kertas tanpa melihat penonton
+? Apa janji Ani kepada siswi itu? | *Mengajaknya ke Indonesia jika dia rajin belajar setahun | Memberinya buku pelajaran bahasa Indonesia | Mengajarinya bahasa Indonesia setiap hari sepulang sekolah | Menulis surat kepadanya setiap bulan
 
 @ b5-32 | 老房子 | Rumah tua
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -2577,9 +2577,9 @@
 安妮看着这个充满故事的院子，觉得自己也是这个家的一部分了。 | Ani memandang halaman yang penuh cerita ini dan merasa dirinya juga sudah menjadi bagian dari keluarga ini.
 ! 壶 | hú | teko
 ! 一模一样 | yì mú yí yàng | persis sama
-? Apa dua pilihan bagi warga gang itu? | *Pindah ke gedung baru atau tetap tinggal dan ikut memperbaiki rumah | Menjual rumah atau menyewakannya | Membangun hotel atau taman | Pindah ke desa atau ke kota lain
-? Mengapa Kakek tidak mau pindah? | *Dia lahir, menikah, dan membesarkan anak di rumah itu | Gedung baru terlalu mahal | Dia takut lift | Nenek tidak mau
-? Apa yang ditemukan Da Wen di bawah bata? | *Kotak kayu berisi surat lama dan lukisan | Uang emas | Foto pernikahan | Buku harian
+? Apa dua pilihan bagi warga gang itu? | *Pindah ke gedung baru atau tetap tinggal dan ikut memperbaiki rumah | Menjual rumah kepada pemerintah atau menyewakannya kepada para turis asing | Membangun hotel atau taman di tempat gang itu | Pindah ke desa atau ke kota lain yang lebih murah
+? Mengapa Kakek tidak mau pindah? | *Dia lahir, menikah, dan membesarkan anak di rumah itu | Gedung baru itu terlalu mahal dan jauh dari rumah sakit | Dia takut naik lift sendirian | Uang ganti ruginya terlalu sedikit
+? Apa yang ditemukan Da Wen di bawah bata? | *Kotak kayu berisi surat lama dan lukisan | Sekantong uang emas peninggalan zaman kerajaan dulu | Foto pernikahan Kakek dan Nenek | Buku harian Kakek semasa muda
 
 @ b5-33 | 回到山里 | Kembali ke gunung
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -2587,7 +2587,7 @@
 ! 舅舅 | jiùjiu | paman (saudara laki-laki ibu)
 ! 云南 | Yúnnán | Yunnan (provinsi)
 ! 王总 | Wáng zǒng | Direktur Wang
-六月，大文的公司发起了一个志愿活动：去云南帮安妮舅舅的村子重{chóng}建咖啡园。 | Bulan Juni, perusahaan Da Wen memprakarsai kegiatan sukarela: pergi ke Yunnan membantu desa paman Ani membangun kembali kebun kopinya.
+六月，大文的公司发起了一个志愿活动：去云南帮大文舅舅的村子重{chóng}建咖啡园。 | Bulan Juni, perusahaan Da Wen memprakarsai kegiatan sukarela: pergi ke Yunnan membantu desa paman Da Wen membangun kembali kebun kopinya.
 王总说：“去年的山体滑坡导致很多咖啡树都倒{dǎo}了，到现在还{hái}没有完全恢复。我们公司也应该做一点儿贡献。” | Direktur Wang berkata, "Tanah longsor tahun lalu menyebabkan banyak pohon kopi tumbang, sampai sekarang belum sepenuhnya pulih. Perusahaan kita juga sebaiknya memberi sedikit sumbangsih."
 一共有二十个人登记参加，安妮也请了一个星期的假{jià}。 | Totalnya dua puluh orang mendaftar ikut; Ani juga mengambil cuti seminggu.
 ! 志愿 | zhìyuàn | sukarela
@@ -2687,9 +2687,9 @@
 回去的路上，大家在汽车上分享这几天的照片。 | Dalam perjalanan pulang, semua orang saling berbagi foto beberapa hari itu di bus.
 王总说：“明年，我们还{hái}要再来。” | Direktur Wang berkata, "Tahun depan, kita akan datang lagi."
 ! 北京 | Běijīng | Beijing
-? Apa tujuan kegiatan sukarela perusahaan Da Wen? | *Membantu desa paman Ani membangun kembali kebun kopi | Liburan ke Yunnan | Membuka kantor baru | Membeli kopi murah
-? Mengapa pohon-pohon ditanam berbaris di lereng lebih dulu? | *Untuk mencegah longsor lagi | Untuk dijual | Untuk menghias desa | Untuk tempat berteduh
-? Apa yang dilakukan Da Wen di sekolah? | *Memperbaiki komputer dan membuat jaringan kecil | Mengajar bahasa Inggris | Mengecat dinding | Membangun kelas baru
+? Apa tujuan kegiatan sukarela perusahaan Da Wen? | *Membantu desa paman Da Wen membangun kembali kebun kopi | Liburan bersama ke Yunnan untuk karyawan | Membuka kantor cabang baru di desa | Membeli kopi dalam jumlah besar dengan harga murah dari petani
+? Mengapa pohon-pohon ditanam berbaris di lereng lebih dulu? | *Untuk mencegah longsor lagi | Untuk dijual ke kota | Untuk menghias jalan desa | Untuk tempat berteduh para petani
+? Apa yang dilakukan Da Wen di sekolah? | *Memperbaiki komputer dan membuat jaringan kecil | Mengajar bahasa Inggris kepada murid-murid kelas enam | Mengecat dinding kelas yang kotor | Membangun ruang kelas yang baru
 
 @ b5-34 | 结婚一周年 | Setahun pernikahan
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -2817,9 +2817,9 @@
 ! 刻 | kè | mengukir
 ! 感情 | gǎnqíng | perasaan, kasih sayang
 ! 嘴 | zuǐ | mulut
-? Untuk apa Ani dan Da Wen pergi ke Qingdao? | *Merayakan setahun pernikahan | Urusan pekerjaan | Mengunjungi orang tua | Mengikuti seminar
-? Apa yang Da Wen lakukan saat perahu seorang anak terbalik? | *Mempercepat perahu dan menarik anak itu naik | Memanggil polisi | Berenang ke pantai | Memotret kejadian itu
-? Hadiah apa yang Ani berikan kepada Da Wen? | *Jam tangan bertuliskan "bersama" | Album foto | Lumba-lumba plastik | Sepeda baru
+? Untuk apa Ani dan Da Wen pergi ke Qingdao? | *Merayakan setahun pernikahan | Urusan pekerjaan Da Wen | Mengunjungi keluarga Da Wen | Mengikuti seminar linguistik di kampus
+? Apa yang Da Wen lakukan saat perahu seorang anak terbalik? | *Mempercepat perahu dan menarik anak itu naik | Memanggil polisi dan penjaga pantai lewat ponselnya | Berenang sendiri ke tepi pantai | Memotret kejadian itu dengan kameranya
+? Hadiah apa yang Ani berikan kepada Da Wen? | *Jam tangan bertuliskan "bersama" | Album foto perjalanan mereka | Boneka lumba-lumba dari plastik | Sepeda baru berwarna biru tua
 
 @ b5-35 | 咖啡月饼 | Kue bulan rasa kopi
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -2831,7 +2831,7 @@
 ! 月饼 | yuèbing | kue bulan
 ! 中秋节 | Zhōngqiūjié | Festival Pertengahan Musim Gugur
 中秋节快到了，安妮想为“山里的咖啡”设计一个特别的礼物：咖啡月饼。 | Festival Pertengahan Musim Gugur hampir tiba; Ani ingin merancang hadiah istimewa untuk "Kopi dari Gunung": kue bulan rasa kopi.
-她的想法是面向年轻人，月饼里放一点儿咖啡，再配一包舅舅的咖啡豆。 | Gagasannya ditujukan untuk anak muda: sedikit kopi dimasukkan ke dalam kue bulan, lalu dipasangkan dengan sebungkus biji kopi dari pamannya.
+她的想法是面向年轻人，月饼里放一点儿咖啡，再配一包舅舅的咖啡豆。 | Gagasannya ditujukan untuk anak muda: sedikit kopi dimasukkan ke dalam kue bulan, lalu dipasangkan dengan sebungkus biji kopi dari kebun Paman di Yunnan.
 可是安妮从来没有做过{guo}月饼，她非常缺乏经验。 | Tapi Ani belum pernah membuat kue bulan; dia sangat kurang pengalaman.
 她只{zhǐ}好去请姥姥帮忙。 | Dia terpaksa minta tolong kepada Nenek.
 ! 豆 | dòu | biji
@@ -2929,9 +2929,9 @@
 ! 圆 | yuán | bulat
 ! 梦想 | mèngxiǎng | impian
 ! 困难 | kùnnan | kesulitan
-? Mengapa percobaan pertama Ani gagal? | *Suhu oven terlalu tinggi sehingga kue gosong | Tepungnya habis | Nenek tidak ada | Ovennya rusak
-? Apa yang dilakukan Ani setelah tanggal di kotak tercetak salah? | *Menelepon pelanggan satu per satu dan mengembalikan uang | Menutup toko | Menyalahkan percetakan | Menurunkan harga
-? Menurut Da Wen, bagaimana toko kecil bisa bertahan? | *Dengan mengandalkan ciri khas dan ceritanya | Dengan menjual lebih murah | Dengan beriklan di televisi | Dengan membuka banyak cabang
+? Mengapa percobaan pertama Ani gagal? | *Suhu oven terlalu tinggi sehingga kue gosong | Tepungnya habis di tengah pembuatan | Nenek tidak ada di rumah untuk mengajarinya cara membuat | Ovennya rusak sejak pagi
+? Apa yang dilakukan Ani setelah tanggal di kotak tercetak salah? | *Menelepon pelanggan satu per satu dan mengembalikan uang | Menutup toko selama seminggu penuh | Menurunkan harga semua kue menjadi setengah tanpa memberi tahu siapa pun | Pura-pura tidak tahu dan tetap menjualnya
+? Menurut Da Wen, bagaimana toko kecil bisa bertahan? | *Dengan mengandalkan ciri khas dan ceritanya | Dengan menjual barang lebih murah dari toko besar | Dengan beriklan di televisi | Dengan membuka banyak cabang
 
 @ b5-36 | 新的挑战 | Tantangan baru
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -3055,9 +3055,9 @@
 ! 电动 | diàndòng | listrik (bertenaga listrik)
 ! 自行车 | zìxíngchē | sepeda
 ! 坏 | huài | rusak
-? Apa masukan Profesor Zhao tentang tesis Ani? | *Terlalu panjang dan harus dipersingkat | Judulnya harus diganti | Datanya terlalu sedikit | Bahasanya terlalu sulit
-? Mengapa banyak sopir menentang proyek Da Wen? | *Mereka merasa pembatasan kendaraan mengancam pekerjaan mereka | Mereka tidak suka teknologi | Jalannya ditutup | Mereka harus membayar pajak
-? Apa yang dilakukan perusahaan Da Wen agar orang mendukung proyek? | *Mencoba sistem di satu jalan lalu mempublikasikan hasilnya | Memberi uang kepada sopir | Mengganti nama proyek | Meminta bantuan polisi
+? Apa masukan Profesor Zhao tentang tesis Ani? | *Terlalu panjang dan harus dipersingkat | Judulnya harus diganti seluruhnya | Datanya terlalu sedikit untuk tesis | Bahasanya terlalu sulit dipahami pembaca
+? Mengapa banyak sopir menentang proyek Da Wen? | *Mereka merasa pembatasan kendaraan mengancam pekerjaan mereka | Mereka tidak suka teknologi baru | Jalan tempat mereka bekerja ditutup | Mereka harus membayar pajak kendaraan yang jauh lebih tinggi setiap bulan
+? Apa yang dilakukan perusahaan Da Wen agar orang mendukung proyek? | *Mencoba sistem di satu jalan lalu mempublikasikan hasilnya | Memberi uang kepada para sopir taksi | Mengganti nama proyek itu agar terdengar lebih ramah bagi warga | Meminta polisi berjaga di setiap jalan
 
 @ b5-37 | 寻找馒头 | Mencari Mantou
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -3179,9 +3179,9 @@
 ! 之间 | zhījiān | antara
 ! 感情 | gǎnqíng | ikatan perasaan
 ! 文化 | wénhuà | budaya
-? Mengapa Nenek begitu cemas? | *Kucingnya, Mantou, hilang | Orang tua Ani terlambat | Kakek sakit | Rumahnya rusak
-? Di mana Mantou akhirnya ditemukan? | *Di atap rumah tetangga | Di taman | Di bawah ranjang | Di bandara
-? Apa saran dokter untuk ayah Ani? | *Kurangi garam, perbanyak olahraga, dan minum obat tepat waktu | Berhenti bermain catur | Pulang ke Indonesia | Tidak boleh berjalan
+? Mengapa Nenek begitu cemas? | *Kucingnya, Mantou, hilang | Orang tua Ani terlambat datang | Kakek tiba-tiba sakit | Rumahnya rusak karena hujan
+? Di mana Mantou akhirnya ditemukan? | *Di atap rumah tetangga | Di taman dekat gang | Di bawah ranjang Nenek | Di dalam lemari pakaian Kakek
+? Apa saran dokter untuk ayah Ani? | *Kurangi garam, perbanyak olahraga, dan minum obat tepat waktu | Berhenti bermain catur sama sekali karena membuatnya terlalu tegang | Segera pulang ke Indonesia untuk berobat | Tidak boleh berjalan jauh selama sebulan
 
 @ b5-38 | 古镇一日 | Sehari di kota kuno
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -3291,7 +3291,7 @@
 ! 窗 | chuāng | jendela
 ! 亮 | liàng | terang
 ? Bagaimana mereka pergi ke kota kuno? | *Naik kereta cepat | Naik bus | Naik mobil Da Wen | Berjalan kaki
-? Apa reaksi Ayah setelah mencicipi tahu busuk? | *Terkejut karena rasanya sangat enak | Langsung memuntahkannya | Tidak mau makan lagi | Memberikannya kepada Da Wen
+? Apa reaksi Ayah setelah mencicipi tahu busuk? | *Terkejut karena rasanya sangat enak | Langsung memuntahkannya dan minum banyak air | Tidak mau mencicipinya lagi | Memberikan sisanya kepada Da Wen
 ? Mengapa Ibu sebenarnya menentang rencana Ani? | *Karena merindukan Ani | Karena biayanya mahal | Karena tidak suka Tiongkok | Karena Da Wen tidak setuju
 
 @ b5-39 | 神秘的老先生 | Bapak tua yang misterius
@@ -3400,9 +3400,9 @@
 ! 记忆 | jìyì | kenangan
 ! 研究者 | yánjiūzhě | peneliti
 ! 理解 | lǐjiě | memahami
-? Di mana Ani pertama kali bertemu bapak tua itu? | *Di pintu perpustakaan saat gerimis | Di ruang kelas | Di kedai kopi Ani | Di kereta bawah tanah
-? Siapa sebenarnya bapak tua itu? | *Profesor Qian, sarjana terkenal di bidang linguistik | Ayah Profesor Liu | Kakek Da Wen | Pemilik perpustakaan
-? Menurut Ani, apa yang paling langka dalam penelitian? | *Perasaan terhadap manusia | Data yang banyak | Uang penelitian | Waktu luang
+? Di mana Ani pertama kali bertemu bapak tua itu? | *Di pintu perpustakaan saat gerimis | Di ruang kelas Profesor Liu | Di kedai kopi milik Ani pada hari pembukaan | Di dalam kereta bawah tanah
+? Siapa sebenarnya bapak tua itu? | *Profesor Qian, sarjana terkenal di bidang linguistik | Ayah Profesor Liu yang sudah lama pensiun dari kampus | Kakek Da Wen dari pihak ibu | Pemilik perpustakaan swasta di gang itu
+? Menurut Ani, apa yang paling langka dalam penelitian? | *Perasaan terhadap manusia | Data yang banyak dan lengkap | Uang penelitian | Waktu luang
 
 @ b5-40 | 小店开张 | Toko kecil dibuka
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -3509,9 +3509,9 @@
 ! 相册 | xiàngcè | album foto
 ! 印度尼西亚 | Yìndùníxīyà | Indonesia
 ! 前途 | qiántú | masa depan
-? Mengapa Ani dan Da Wen memilih tempat di gang itu meski kondisinya buruk? | *Uang mereka terbatas dan di sekitarnya banyak mahasiswa | Pemiliknya teman mereka | Tempatnya sangat luas | Dekat rumah Nenek
-? Apa yang terjadi pada hari pertama toko dibuka? | *Seluruh gang mati listrik | Pintu toko rusak | Hujan lebat | Paman datang dari Yunnan
-? Mengapa Ani tidak memakai gelas sekali pakai? | *Agar bermanfaat bagi lingkungan | Karena harganya mahal | Karena pelanggan tidak suka | Karena tidak ada yang menjual
+? Mengapa Ani dan Da Wen memilih tempat di gang itu meski kondisinya buruk? | *Uang mereka terbatas dan di sekitarnya banyak mahasiswa | Pemilik tempat itu adalah teman lama Da Wen dari masa kuliah | Tempatnya sangat luas dan terang | Dekat sekali dengan rumah Nenek
+? Apa yang terjadi pada hari pertama toko dibuka? | *Seluruh gang mati listrik | Pintu toko rusak dan tak bisa dibuka | Hujan lebat sepanjang hari | Paman datang dari Yunnan
+? Mengapa Ani tidak memakai gelas sekali pakai? | *Agar bermanfaat bagi lingkungan | Karena harganya terlalu mahal | Karena pelanggan tidak menyukainya | Karena tidak ada yang menjualnya
 
 @ b5-41 | 论文答辩 | Sidang tesis
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -3606,9 +3606,9 @@
 安妮看着邮件，笑了。她知道，下一个故事，要在印度尼西亚开始了。 | Ani memandangi surel itu dan tersenyum. Dia tahu, kisah berikutnya akan dimulai di Indonesia.
 ! 邮件 | yóujiàn | surel
 ! 伴娘 | bànniáng | pendamping pengantin wanita
-? Apa yang ditekankan Profesor Zhao sebelum sidang? | *Dosen akan menanyakan hakikat dan nilai penelitian | Presentasi harus singkat | Jangan memakai gambar | Harus berbahasa Inggris
-? Apa kelemahan penelitian Ani menurut dirinya sendiri? | *Jumlah mahasiswa kurang banyak dan dari jenis kampus yang sama | Datanya hilang | Judulnya terlalu luas | Tidak ada kesimpulan
-? Kabar apa yang Ani terima dari Lisa? | *Lisa akan menikah dan meminta Ani menjadi pendamping pengantin | Lisa akan datang ke Beijing | Lisa lulus kuliah | Lisa membuka kedai kopi
+? Apa yang ditekankan Profesor Zhao sebelum sidang? | *Dosen akan menanyakan hakikat dan nilai penelitian | Presentasi harus sangat singkat | Jangan memakai gambar di slide | Seluruh presentasi dan tanya jawab harus berbahasa Inggris
+? Apa kelemahan penelitian Ani menurut dirinya sendiri? | *Jumlah mahasiswa kurang banyak dan dari jenis kampus yang sama | Sebagian besar datanya hilang ketika komputernya rusak tahun lalu | Judulnya terlalu luas untuk sebuah tesis | Tidak ada kesimpulan yang jelas di akhir tesis
+? Kabar apa yang Ani terima dari Lisa? | *Lisa akan menikah dan meminta Ani menjadi pendamping pengantin | Lisa akan pindah ke Beijing untuk belajar bahasa Mandarin setahun | Lisa baru saja lulus kuliah S2 | Lisa membuka kedai kopi di Jakarta
 
 @ b5-42 | 雅加达的婚礼 | Pernikahan di Jakarta
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -3710,9 +3710,9 @@
 ! 发展 | fāzhǎn | perkembangan
 ! 酒店 | jiǔdiàn | hotel
 ! 云南 | Yúnnán | Yunnan (provinsi)
-? Apa yang membuat Da Wen terkejut di Jakarta? | *Kondisi lalu lintas dengan banyak sepeda motor | Makanannya pedas | Bahasa Indonesianya | Gedung-gedung tinggi
-? Apa yang terjadi di tengah pernikahan? | *Hujan lebat lalu berhenti dan muncul pelangi | Listrik padam | Pengantin terlambat | Musik berhenti
-? Apa gagasan Da Wen setelah mengunjungi kebun kopi? | *Saling membawa kopi Indonesia ke Beijing dan kopi Yunnan ke Jakarta | Membuka hotel | Pindah ke Jakarta | Menanam kopi di Beijing
+? Apa yang membuat Da Wen terkejut di Jakarta? | *Kondisi lalu lintas dengan banyak sepeda motor | Makanannya yang sangat pedas | Bahasa Indonesia yang sulit dimengerti | Gedung-gedung yang tinggi dan megah di pusat kota
+? Apa yang terjadi di tengah pernikahan? | *Hujan lebat lalu berhenti dan muncul pelangi | Listrik padam selama satu jam | Pengantin pria datang terlambat karena jalanan macet | Musik tiba-tiba berhenti
+? Apa gagasan Da Wen setelah mengunjungi kebun kopi? | *Saling membawa kopi Indonesia ke Beijing dan kopi Yunnan ke Jakarta | Membuka sebuah hotel kecil di dekat kebun kopi untuk para wisatawan asing | Pindah ke Jakarta dan bekerja di sana | Menanam kopi di halaman rumah mereka di Beijing
 
 @ b5-43 | 大文的决定 | Keputusan Da Wen
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -3805,9 +3805,9 @@
 ! 出差 | chūchāi | dinas
 ! 学期 | xuéqī | semester
 ! 后悔 | hòuhuǐ | menyesal
-? Mengapa Da Wen ragu untuk keluar dari perusahaan? | *Karena itu risiko besar dan hidup mereka bisa terdampak | Karena Ani tidak setuju | Karena gajinya kecil | Karena dia akan dipromosikan
-? Bagaimana reaksi Direktur Wang? | *Dia mendukung dan menawarkan bantuan | Dia marah | Dia menaikkan gaji Da Wen | Dia memecat Da Wen
-? Bagaimana pembagian tugas Da Wen dan Ani? | *Da Wen mengurus situs web dan pelanggan, Ani mengurus kopi dan cerita | Keduanya mengurus kopi | Ani mengurus situs web | Da Wen mengurus toko sendirian
+? Mengapa Da Wen ragu untuk keluar dari perusahaan? | *Karena itu risiko besar dan hidup mereka bisa terdampak | Karena Ani sama sekali tidak setuju | Karena gaji di perusahaannya kecil | Karena dia akan segera dipromosikan menjadi direktur bulan depan
+? Bagaimana reaksi Direktur Wang? | *Dia mendukung dan menawarkan bantuan | Dia marah dan menolak surat pengunduran dirinya | Dia menaikkan gaji agar Da Wen tetap tinggal | Dia langsung memecat Da Wen hari itu
+? Bagaimana pembagian tugas Da Wen dan Ani? | *Da Wen mengurus situs web dan pelanggan, Ani mengurus kopi dan cerita | Ani mengurus situs web dan pelanggan, Da Wen mengurus kopi dan cerita | Keduanya sama-sama mengurus kopi dan cerita | Da Wen mengurus toko sendirian sementara Ani kuliah
 
 @ b5-44 | 好消息 | Kabar baik
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -3921,7 +3921,7 @@
 ! 情歌 | qínggē | lagu cinta
 ? Mengapa Ani merasa tidak enak saat mencium aroma kopi? | *Karena dia sedang hamil | Karena kopinya basi | Karena dia sedang flu | Karena kopinya terlalu pahit
 ? Apa isi poin kedua dari catatan dokter? | *Kurangi minum kopi | Banyak berolahraga | Jangan bekerja | Makan banyak daging
-? Bagaimana Da Wen dan Ani membagi tugas lebih lanjut? | *Ani mengurus studi dan anak, Da Wen mengurus perusahaan dan Ani | Da Wen mengurus anak | Ani berhenti kuliah | Nenek mengurus perusahaan
+? Bagaimana Da Wen dan Ani membagi tugas lebih lanjut? | *Ani mengurus studi dan anak, Da Wen mengurus perusahaan dan Ani | Da Wen mengurus anak dan studi, Ani mengurus perusahaan dan Da Wen | Ani berhenti kuliah dan mengurus anak di rumah | Nenek mengurus perusahaan selama Ani hamil
 
 @ b5-45 | 新的开始 | Awal yang baru
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -4036,5 +4036,5 @@
 ! 星星 | xīngxing | bintang
 ! 亮 | liàng | terang
 ? Berapa lama Ani berada di ruang bersalin? | *Sepuluh jam penuh | Dua jam | Satu hari | Lima belas menit
-? Mengapa bayi itu dinamai "Shanshan"? | *Karena gunung-gunung yang menghasilkan kopi mempertemukan keluarga mereka | Karena Kakek memilihnya | Karena lahir di gunung | Karena nama artis terkenal
-? Menurut Ani, apa rahasia keberhasilan? | *Ketekunan dan orang-orang di sekitarnya | Kepintaran | Uang | Keberuntungan
+? Mengapa bayi itu dinamai "Shanshan"? | *Karena gunung-gunung yang menghasilkan kopi mempertemukan keluarga mereka | Karena Kakek sudah lama memilih nama itu untuk cicit pertamanya di keluarga | Karena bayi itu lahir di sebuah desa di gunung | Karena meniru nama seorang artis terkenal
+? Menurut Ani, apa rahasia keberhasilan? | *Ketekunan dan orang-orang di sekitarnya | Kepintaran dan bakat yang dibawa sejak lahir | Uang yang banyak | Keberuntungan semata

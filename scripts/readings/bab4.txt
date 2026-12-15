@@ -44,8 +44,8 @@
 打完电话，她打开窗户，外边的雪还在下，整个城市都是白色的。 | Selesai menelepon, dia membuka jendela; salju masih turun, seluruh kota berwarna putih.
 她觉得，新的一年一定会很精彩。 | Dia merasa tahun baru ini pasti akan luar biasa.
 ! 印度尼西亚 | Yìndùníxīyà | Indonesia
-? Mengapa Ani diberi selamat oleh semua orang? | *Pekerjaannya tahun ini sangat bagus | Dia berulang tahun | Dia akan menikah | Dia lulus ujian S2
-? Apa yang dilakukan Ani setelah menumpahkan jus? | *Minta maaf dan mengambil tisu | Pulang ke rumah | Membeli baju baru | Tertawa saja
+? Mengapa Ani diberi selamat oleh semua orang? | *Pekerjaannya tahun ini sangat bagus | Hari itu dia berulang tahun | Dia akan segera menikah | Dia lulus ujian S2 tahun ini dengan nilai tertinggi
+? Apa yang dilakukan Ani setelah menumpahkan jus? | *Minta maaf dan mengambil tisu | Langsung pulang ke rumah | Membeli baju baru untuk rekannya | Tertawa saja tanpa berkata apa-apa
 ? Apa kesamaan Ani dan rekan barunya? | *Sama-sama suka berlari | Sama-sama dari Indonesia | Sama-sama suka menyanyi | Sama-sama pemalu
 
 @ b4-02 | 见大文的家人 | Bertemu keluarga Da Wen
@@ -87,8 +87,8 @@
 火车开了，安妮看着窗户外边，觉得自己好像多了一个家。 | Kereta berangkat; Ani memandang ke luar jendela dan merasa seolah dirinya punya satu keluarga lagi.
 ! 印度尼西亚 | Yìndùníxīyà | Indonesia
 ! 北京 | Běijīng | Beijing
-? Apa pekerjaan ayah Da Wen? | *Sopir taksi | Guru SD | Koki | Dokter
-? Mengapa anak-anak suka Imlek? | *Bisa menerima angpao | Tidak perlu sekolah | Bisa main sepak bola | Bisa tidur larut
+? Apa pekerjaan ayah Da Wen? | *Sopir taksi | Guru SD | Koki hotel | Dokter gigi
+? Mengapa anak-anak suka Imlek? | *Bisa menerima angpao | Tidak perlu ke sekolah | Bisa main sepak bola | Bisa tidur sampai larut
 ? Menurut ayah Da Wen, apa yang paling penting antarmanusia? | *Persahabatan | Uang | Pekerjaan | Kewarganegaraan
 
 @ b4-03 | 公司体检 | Pemeriksaan kesehatan kantor
@@ -131,9 +131,9 @@
 安妮发现，自己以前很多习惯都不好：常常不吃早饭，晚上十二点以后才睡。 | Ani menyadari banyak kebiasaannya dulu tidak baik: sering tidak sarapan, dan baru tidur lewat pukul dua belas malam.
 她决定改变这些习惯。 | Dia memutuskan untuk mengubah kebiasaan-kebiasaan itu.
 明年体检的时候，她要让大夫看到一个更健康的自己。 | Saat pemeriksaan tahun depan, dia ingin dokter melihat dirinya yang lebih sehat.
-? Mengapa Ani tidak sarapan pagi itu? | *Sebelum pemeriksaan tidak boleh makan | Dia terlambat | Dia sakit perut | Dia tidak lapar
-? Apa saran dokter untuk Ani? | *Lebih sering berolahraga dan jaga kebersihan | Disuntik | Minum obat | Berhenti bekerja
-? Mengapa pria paruh baya itu berhenti berolahraga? | *Dia pernah cedera | Dia terlalu sibuk | Dia tidak suka | Dokter melarangnya
+? Mengapa Ani tidak sarapan pagi itu? | *Sebelum pemeriksaan tidak boleh makan | Dia bangun terlambat dan terburu-buru | Dia sakit perut sejak malam | Dia sama sekali tidak merasa lapar
+? Apa saran dokter untuk Ani? | *Lebih sering berolahraga dan menjaga kebersihan | Disuntik dua kali dalam seminggu | Minum obat setiap pagi dan malam | Berhenti bekerja dan istirahat total di rumah sebulan
+? Mengapa pria paruh baya itu berhenti berolahraga? | *Dia pernah cedera | Dia terlalu sibuk bekerja | Dia memang tidak suka | Dokter melarangnya
 
 @ b4-04 | 在家聚餐 | Makan bersama di rumah
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -178,7 +178,7 @@
 他说：“太累了，而且我想做一点儿别的。现在我只给朋友做饭，这样做饭才是快乐的事。” | Dia berkata, "Terlalu lelah, lagi pula aku ingin melakukan hal lain. Sekarang aku hanya memasak untuk teman-teman; dengan begitu memasak baru terasa menyenangkan."
 ? Apa masalah sup buatan Ani? | *Terlalu asin | Terlalu pedas | Terlalu manis | Terlalu dingin
 ? Apa pekerjaan Xiao Li dulu? | *Koki | Sopir | Dokter | Guru
-? Dari mana tomat yang dibawa Xiao Li? | *Ditanam ibunya sendiri | Dibeli di supermarket | Dari restoran | Dari Ani
+? Dari mana tomat yang dibawa Xiao Li? | *Ditanam ibunya sendiri | Dibeli di supermarket | Diberi oleh restoran | Diberi oleh Ani
 
 @ b4-05 | 美子租房子 | Miko menyewa rumah
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -220,9 +220,9 @@
 房东说，这个院子是他和妻子一起种{zhòng}的，他的妻子已经不在了。 | Pemilik rumah bercerita, halaman ini dulu dia tanami bersama istrinya, dan istrinya sudah tiada.
 所以他不想卖这个房子，只想把它租给一个好人。 | Karena itu dia tidak mau menjual rumah ini, hanya ingin menyewakannya kepada orang yang baik.
 美子听了很感动，说：“我一定好好照顾这个房子。” | Miko terharu mendengarnya dan berkata, "Saya pasti akan merawat rumah ini baik-baik."
-? Apa yang membuat Miko tertawa? | *Kaus kaki Ani berbeda warna | Pemilik rumah lucu | Rumahnya kecil | Ani jatuh
+? Apa yang membuat Miko tertawa? | *Kaus kaki Ani berbeda warna | Pemilik rumah sangat lucu | Rumahnya kecil sekali | Ani terjatuh di tangga
 ? Apa yang tidak boleh dilakukan di dalam kamar? | *Merokok | Memasak | Menelepon | Membuka jendela
-? Apa yang diberikan pemilik rumah? | *Dua kunci dan buku petunjuk | Sebuah topi | Handuk baru | Kotak sampah
+? Apa yang diberikan pemilik rumah? | *Dua kunci dan buku petunjuk | Sebuah topi dan payung | Beberapa handuk baru | Kotak sampah dan sapu
 
 @ b4-06 | 一张时间表 | Sebuah jadwal
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -264,9 +264,9 @@
 大文说：“那我也做一张：每天晚上九点给你打电话，十_分钟，不多也不少。” | Da Wen berkata, "Kalau begitu aku juga buat satu: setiap malam pukul sembilan meneleponmu, sepuluh menit, tidak lebih dan tidak kurang."
 安妮笑了：“好，这一项我一定按时完成。” | Ani tertawa, "Baik, yang satu ini pasti kujalankan tepat waktu."
 ! 北京 | Běijīng | Beijing
-? Kapan ujian S2 Ani? | *Tanggal 20 Desember | Bulan Mei | Bulan depan | Libur musim panas
-? Apa nasihat Miko? | *Makan dan tidur tepat waktu | Berhenti bekerja | Belajar sampai larut | Pergi berlibur
-? Apa yang dikatakan Da Wen tentang ujian? | *Yang penting apa yang dipelajari, bukan nilai | Nilai paling penting | Ujian tidak penting | Ani pasti gagal
+? Kapan ujian S2 Ani? | *Tanggal 20 Desember | Awal bulan Mei | Bulan depan | Libur musim panas
+? Apa nasihat Miko? | *Makan dan tidur tepat waktu | Berhenti bekerja dulu | Belajar sampai larut malam | Pergi berlibur sebentar
+? Apa yang dikatakan Da Wen tentang ujian? | *Yang penting yang dipelajari, bukan nilai | Nilai adalah hal yang paling penting dalam setiap ujian | Ujian itu sama sekali tidak penting | Ani pasti gagal kalau terus begini
 
 @ b4-07 | 公司的长跑比赛 | Lomba lari kantor
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -306,8 +306,8 @@
 现在每个星期六早上，公园里都有十几个同事一起跑。 | Sekarang setiap Sabtu pagi, ada belasan rekan kerja yang berlari bersama di taman.
 经理说：“这比开会还有用，大家的关系更好了！” | Manajer berkata, "Ini lebih berguna daripada rapat; hubungan semua orang jadi makin baik!"
 ? Berapa kilometer yang dilari Ani dan Miko? | *Sepuluh kilometer | Lima kilometer | Dua puluh satu kilometer | Delapan kilometer
-? Berapa catatan waktu Ani? | *59 menit 30 detik | 60 menit | 50 menit | 1 jam 30 menit
-? Apa yang ada di majalah perusahaan? | *Artikel tentang lomba dan lukisan Ani berlari | Foto Miko | Jadwal lomba tahun depan | Resep sarapan
+? Berapa catatan waktu Ani? | *59 menit 30 detik | 60 menit 10 detik | 50 menit 30 detik | 1 jam 30 menit
+? Apa yang ada di majalah perusahaan? | *Artikel tentang lomba dan lukisan Ani berlari | Foto Miko di garis akhir lomba lari | Jadwal semua lomba lari tahun depan | Resep sarapan sehat untuk para pelari jarak jauh
 
 @ b4-08 | 介绍我的家乡 | Memperkenalkan kampung halamanku
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -346,9 +346,9 @@
 晚上，安妮在日记里写：“北京很大，我的村子很小，可是它们都在我心里。” | Malam harinya, Ani menulis di buku hariannya, "Beijing sangat besar, desaku sangat kecil, tetapi keduanya ada di hatiku."
 她决定，明年春天一定要回家看看。 | Dia memutuskan, musim semi tahun depan dia pasti pulang menjenguk.
 她要带一些北京的东西给家里人：给爸爸的茶叶，给妈妈的衣服，还有给村里孩子们的巧克力。 | Dia ingin membawa oleh-oleh dari Beijing untuk keluarganya: daun teh untuk ayah, baju untuk ibu, dan cokelat untuk anak-anak desa.
-? Di mana kampung halaman Ani? | *Di pedesaan sebuah provinsi di Indonesia | Di Jakarta | Di Beijing | Di Amerika
+? Di mana kampung halaman Ani? | *Di desa di sebuah provinsi di Indonesia | Di pusat kota Jakarta | Di pinggiran kota Beijing, dekat sebuah taman besar | Di sebuah kota di Amerika
 ? Di distrik mana perusahaan Ani? | *Chaoyang | Di pinggiran kota | Di bagian barat | Di pusat kota lama
-? Ke mana Ani pergi setelah pulang kerja? | *Mengantar dokumen ke alamat baru | Ke taman | Ke desa | Ke rumah Guru Wang
+? Ke mana Ani pergi setelah pulang kerja? | *Mengantar dokumen ke alamat baru | Berjalan-jalan sebentar ke taman | Pulang ke desa naik kereta | Ke rumah Guru Wang untuk makan
 
 @ b4-09 | 五一去度假 | Berlibur saat Hari Buruh
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -391,8 +391,8 @@
 每一张照片下面，她都写了几个字。 | Di bawah setiap foto, dia menulis beberapa kata.
 最后一页，她写的是：“下一次，去我的家乡。” | Di halaman terakhir dia menulis, "Lain kali, ke kampung halamanku."
 大文看到以后，给她发了一条短信：“好，我一定去！” | Setelah melihatnya, Da Wen mengirim SMS, "Baik, aku pasti ikut!"
-? Mengapa Da Wen butuh dua puluh menit di bandara? | *Mencari tempat parkir | Menunggu pesawat | Antre pemeriksaan keamanan | Mengisi bensin
-? Mengapa mereka harus berbelok ke kiri? | *Jalan di depan sedang diperbaiki | Jalan tol macet | Ada kecelakaan | Mereka tersesat
+? Mengapa Da Wen butuh dua puluh menit di bandara? | *Mencari tempat parkir | Menunggu pesawat mendarat | Antre pemeriksaan keamanan | Mengisi bensin di jalan
+? Mengapa mereka harus berbelok ke kiri? | *Jalan di depan sedang diperbaiki | Jalan tol di depan sangat macet | Ada kecelakaan di depan | Mereka tersesat di jalan
 ? Bagaimana Ani pulang ke Beijing? | *Naik kereta cepat | Naik pesawat | Naik bus besar | Naik mobil Da Wen
 
 @ b4-10 | 报名考研究生 | Mendaftar ujian S2
@@ -434,9 +434,9 @@
 考试前一个月，小张送给安妮一个本子，上面是他自己整理的语法和词语。 | Sebulan sebelum ujian, Xiao Zhang memberi Ani sebuah buku catatan berisi tata bahasa dan kosakata yang dia rangkum sendiri.
 安妮也送给他一本英语书。 | Ani juga memberinya sebuah buku bahasa Inggris.
 他们说好，不管谁考上了，都要请对方吃饭。 | Mereka sepakat, siapa pun yang lulus harus mentraktir yang lain makan.
-? Jurusan apa yang dipilih Ani? | *Pendidikan bahasa Mandarin | Sastra Inggris | Ekonomi | Hukum
-? Apa saran Profesor Liu? | *Banyak membaca dan menulis buku harian | Ikut les mahal | Berhenti bekerja | Pindah ke kampus
-? Kapan Ani akan mulai kuliah kalau lulus? | *September tahun depan | Bulan Desember | Bulan depan | Dua tahun lagi
+? Jurusan apa yang dipilih Ani? | *Pendidikan bahasa Mandarin | Sastra dan bahasa Inggris | Ekonomi dan bisnis | Hukum internasional
+? Apa saran Profesor Liu? | *Banyak membaca dan menulis buku harian | Ikut les yang mahal di luar kampus | Berhenti bekerja agar fokus belajar sepanjang hari | Pindah tinggal ke asrama kampus
+? Kapan Ani akan mulai kuliah kalau lulus? | *September tahun depan | Bulan Desember ini | Bulan depan | Dua tahun lagi
 
 @ b4-11 | 去工厂出差 | Dinas ke pabrik
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -479,8 +479,8 @@
 经理说：“安妮，你选对人了！” | Manajer berkata, "Ani, kamu memilih orang yang tepat!"
 ! 高 | Gāo | Gao (nama marga)
 ? Apa tugas Ani di pabrik? | *Melihat produk baru | Mewawancarai pekerja | Memperbaiki mesin | Menjual produk
-? Mengapa pekerja pabrik sering lembur? | *Persaingan antarpabrik makin ketat | Gajinya kecil | Pabriknya kecil | Ada liburan
-? Menurut Ani, apa yang paling penting dari karyawan baru? | *Bertanggung jawab terhadap pekerjaan | Pernah jadi pengacara | Pintar bicara | Masih muda
+? Mengapa pekerja pabrik sering lembur? | *Persaingan antarpabrik makin ketat | Gajinya kecil jadi butuh tambahan uang lembur | Pabriknya terlalu kecil | Akan ada liburan panjang
+? Menurut Ani, apa yang paling penting dari karyawan baru? | *Bertanggung jawab atas pekerjaan | Pernah bekerja sebagai pengacara | Pintar bicara di depan orang | Masih muda dan penuh tenaga
 
 @ b4-12 | 为学费存钱 | Menabung untuk uang kuliah
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -519,8 +519,8 @@
 安妮说：“那我们一起去，我给你当导游！” | Ani berkata, "Kalau begitu kita pergi bersama, aku jadi pemandumu!"
 两个_人约好，等安妮考完试，就一起去印度尼西亚。 | Keduanya berjanji, setelah Ani selesai ujian, mereka akan pergi ke Indonesia bersama.
 ! 印度尼西亚 | Yìndùníxīyà | Indonesia
-? Berapa yang bisa ditabung Ani setiap bulan? | *Lebih dari dua ribu yuan | Delapan ribu yuan | Tiga ribu yuan | Tiga ratus yuan
-? Mengapa Ani tidak membeli tas itu? | *Dia sudah punya tas | Harganya terlalu mahal | Warnanya jelek | Tasnya rusak
+? Berapa yang bisa ditabung Ani setiap bulan? | *Lebih dari dua ribu yuan | Lebih dari delapan ribu yuan | Sekitar tiga ribu yuan | Hanya tiga ratus yuan
+? Mengapa Ani tidak membeli tas itu? | *Dia sudah punya tas | Harganya terlalu mahal | Warnanya kurang bagus | Tasnya sedikit rusak
 ? Mengapa Ani tidak bisa menyewakan kamar? | *Rumah itu juga dia sewa | Kamarnya terlalu kecil | Tidak ada yang mau | Miko tidak setuju
 
 @ b4-13 | 去森林公园 | Ke taman hutan
@@ -560,9 +560,9 @@
 她每天早上给它们一点儿水，看着它们慢慢长{zhǎng}大。 | Setiap pagi dia memberi sedikit air dan melihatnya tumbuh perlahan.
 她说，这样每天都能看到一点儿大自然。 | Katanya, dengan begitu setiap hari dia bisa melihat sedikit alam.
 同事们还约好，秋天再去一次森林公园，看秋天的树林。 | Rekan-rekannya juga berjanji, musim gugur nanti pergi lagi ke taman hutan untuk melihat hutan di musim gugur.
-? Mengapa mereka pergi ke taman hutan? | *Beijing sangat panas | Untuk bekerja | Untuk melihat harimau | Untuk berenang
+? Mengapa mereka pergi ke taman hutan? | *Beijing sangat panas | Untuk urusan pekerjaan | Untuk melihat harimau | Untuk berenang di danau
 ? Apa yang tidak boleh dilakukan di hutan? | *Menyalakan api | Menanam pohon | Memotret | Melihat bintang
-? Bagaimana iklim di Indonesia menurut cerita? | *Hangat sepanjang tahun | Sangat dingin | Ada salju | Sama dengan Beijing
+? Bagaimana iklim di Indonesia menurut cerita? | *Hangat sepanjang tahun | Sangat dingin di musim hujan | Kadang-kadang ada salju | Sama dengan iklim Beijing
 
 @ b4-14 | 安妮的生日 | Ulang tahun Ani
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -602,8 +602,8 @@
 ! 胡同 | hútòng | hutong (gang tradisional Beijing)
 
 那天晚上，她在日记里写：“工作上的错误，不要害怕，重要的是从里面学到东西。” | Malam itu dia menulis di buku harian, "Jangan takut pada kesalahan dalam pekerjaan; yang penting adalah belajar darinya."
-? Mengapa Ani awalnya tidak puas? | *Da Wen bilang tidak bisa datang | Da Wen lupa membawa bunga | Restorannya mahal | Dia harus lembur
-? Apa yang dilakukan Da Wen di restoran? | *Menyanyikan sebuah lagu | Membuat kue | Menari | Membaca puisi
+? Mengapa Ani awalnya tidak puas? | *Da Wen bilang tidak bisa datang | Da Wen lupa membawa bunga | Restorannya terlalu mahal | Dia harus lembur malam itu
+? Apa yang dilakukan Da Wen di restoran? | *Menyanyikan sebuah lagu | Membuat kue ulang tahun | Menari di depan semua orang | Membaca puisi cinta
 ? Berapa lama Da Wen bisa tinggal di Beijing? | *Dua hari | Seminggu | Sebulan | Satu hari
 
 @ b4-15 | 压力太大了 | Tekanannya terlalu besar
@@ -642,9 +642,9 @@
 考试前一天，同事们送给她一张卡，上面写着：“安妮，你是最棒的！” | Sehari sebelum ujian, rekan-rekan memberinya sebuah kartu bertuliskan, "Ani, kamu yang terhebat!"
 那个被她批评过{guo}的同事也写了：“加油，我们都支持你！” | Rekan yang pernah dia marahi juga menulis, "Semangat, kami semua mendukungmu!"
 安妮把卡放在书包里，带去了考试的地方。 | Ani menaruh kartu itu di tasnya dan membawanya ke tempat ujian.
-? Mengapa Ani memarahi rekannya? | *Dia sangat tertekan menjelang ujian | Rekannya terlambat | Rekannya mengejeknya | Dia lapar
-? Apa yang dilakukan Miko untuk menghibur Ani? | *Mendengarkan dengan sabar dan bercerita lucu | Mengajaknya berlibur | Memberinya hadiah | Memarahinya
-? Apa yang diberikan Ani kepada rekannya? | *Secangkir kopi | Sebuah kue | Bunga | Buku
+? Mengapa Ani memarahi rekannya? | *Dia sangat tertekan menjelang ujian | Rekannya datang terlambat ke rapat | Rekannya mengejeknya di depan orang | Dia lapar karena belum makan siang
+? Apa yang dilakukan Miko untuk menghibur Ani? | *Mendengarkan dengan sabar dan bercerita lucu | Mengajaknya berlibur ke luar kota selama seminggu penuh | Memberinya hadiah yang mahal | Memarahinya agar dia sadar
+? Apa yang diberikan Ani kepada rekannya? | *Secangkir kopi | Sebuah kue | Seikat bunga | Sebuah buku
 
 @ b4-16 | 周末的生活 | Kehidupan akhir pekan
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -684,8 +684,8 @@
 她发现，自己的周末比上班的时候还忙！ | Dia sadar, akhir pekannya lebih sibuk daripada hari kerja!
 可是她很开心，因为这些都是她喜欢的事。 | Tetapi dia senang, karena semua itu hal yang dia sukai.
 ? Juara berapa yang diraih tim voli Ani? | *Juara ketiga | Juara pertama | Juara kedua | Tidak juara
-? Apa yang ditonton Ani dan Miko hari Minggu? | *Drama panggung | Film | Pertandingan voli | Opera Beijing
-? Mengapa Ani merasa opera Beijing sulit? | *Nyanyiannya sulit dipahami | Terlalu panjang | Tiketnya mahal | Teaternya jauh
+? Apa yang ditonton Ani dan Miko hari Minggu? | *Drama panggung | Film di bioskop | Pertandingan voli | Opera Beijing
+? Mengapa Ani merasa opera Beijing sulit? | *Nyanyiannya sulit dipahami | Pertunjukannya terlalu panjang | Tiketnya sangat mahal | Teaternya jauh dari rumah
 
 @ b4-17 | 妈妈学用手机 | Ibu belajar memakai ponsel
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -727,9 +727,9 @@
 ! 印度尼西亚 | Yìndùníxīyà | Indonesia
 ! 北京 | Běijīng | Beijing
 ! 长城 | Chángchéng | Tembok Besar
-? Apa isi pesan yang diteruskan ibu Ani? | *Minum sepuluh gelas air panas membuat awet muda | Cara memasak | Berita cuaca | Harga barang
-? Apa yang dilakukan ibu saat sinyal buruk? | *Mendengarkan radio atau mengobrol dengan tetangga | Pergi ke kota | Membeli ponsel baru | Tidur
-? Apa yang dikirim ibu kepada Ani? | *Camilan kampung halaman dan sepucuk surat | Ponsel baru | Baju | Uang
+? Apa isi pesan yang diteruskan ibu Ani? | *Minum sepuluh gelas air panas bikin awet muda | Cara memasak rendang yang enak dan cepat untuk keluarga | Berita cuaca untuk seminggu ke depan | Harga barang di pasar yang terus naik
+? Apa yang dilakukan ibu saat sinyal buruk? | *Mendengarkan radio atau mengobrol dengan tetangga | Pergi ke kota untuk mencari sinyal | Membeli ponsel baru yang lebih bagus agar sinyalnya kuat | Tidur lebih awal dari biasanya
+? Apa yang dikirim ibu kepada Ani? | *Camilan kampung halaman dan sepucuk surat | Ponsel baru dan kartu teleponnya untuk video call | Beberapa potong baju buatannya | Sejumlah uang untuk biaya hidup
 
 @ b4-18 | 钱包丢了 | Dompet hilang
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -770,8 +770,8 @@
 
 回家以后，她把新护照和别的证件都放在一个小袋子里，再也不放在钱包里了。 | Setelah pulang, dia menyimpan paspor baru dan dokumen lain di sebuah kantong kecil, tidak lagi di dompet.
 她还给护照拍了照片，存_在手机里。 | Dia juga memotret paspornya dan menyimpannya di ponsel.
-? Siapa yang menemukan dompet Ani? | *Seorang sopir bus | Polisi | Guru sekolah internasional | Petugas kedutaan
-? Mengapa paspor sangat penting bagi Ani? | *Orang asing tidak punya KTP Tiongkok | Untuk naik bus | Untuk membeli makanan | Untuk bekerja lembur
+? Siapa yang menemukan dompet Ani? | *Seorang sopir bus | Seorang polisi | Guru sekolah internasional | Petugas kedutaan
+? Mengapa paspor sangat penting bagi Ani? | *Orang asing tidak punya KTP Tiongkok | Untuk naik bus dan kereta bawah tanah | Untuk membeli makanan di supermarket | Untuk bisa bekerja lembur di kantor
 ? Berapa suku bangsa di Tiongkok menurut guru itu? | *Lima puluh enam | Lima puluh | Enam puluh | Tiga puluh enam
 
 @ b4-19 | 经理的建议 | Saran manajer
@@ -811,9 +811,9 @@
 安妮把自己知道的都告诉了他，还帮他准备了很多资料。 | Ani memberitahukan semua yang dia tahu kepadanya, juga membantu menyiapkan banyak bahan.
 那位同事说：“谢谢你！要是你也在上海就好了。” | Rekan itu berkata, "Terima kasih! Andai kamu juga di Shanghai."
 安妮笑着说：“我会在_线上帮你的。不过，我的路在北京。” | Ani berkata sambil tersenyum, "Aku akan membantumu secara daring. Tetapi jalanku ada di Beijing."
-? Apa yang ditawarkan manajer kepada Ani? | *Bertanggung jawab atas kantor baru di Shanghai | Kenaikan gaji | Libur panjang | Beasiswa S2
-? Apa impian Ani menurut Da Wen? | *Menjadi guru bahasa Mandarin | Menjadi manajer | Tinggal di Shanghai | Membuka perusahaan
-? Apa keputusan akhirnya? | *Ani tetap ujian, lalu membantu Shanghai secara daring | Ani pindah ke Shanghai | Ani berhenti bekerja | Ani tidak ikut ujian
+? Apa yang ditawarkan manajer kepada Ani? | *Memimpin kantor baru di Shanghai | Kenaikan gaji yang cukup besar mulai bulan depan | Libur panjang selama sebulan | Beasiswa S2 dari perusahaan
+? Apa impian Ani menurut Da Wen? | *Menjadi guru bahasa Mandarin | Menjadi manajer perusahaan | Tinggal di Shanghai | Membuka perusahaan sendiri
+? Apa keputusan akhirnya? | *Ani tetap ujian, lalu membantu Shanghai secara daring | Ani pindah ke Shanghai dan memimpin kantor baru di sana | Ani berhenti bekerja agar fokus belajar | Ani tidak ikut ujian tahun ini
 
 @ b4-20 | 考试那天 | Hari ujian
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -852,9 +852,9 @@
 
 后来，安妮常常想起那天遇到的那个四十岁的男人，不知道他考上了没有。 | Kemudian, Ani sering teringat pria empat puluh tahun yang dia temui hari itu, entah dia lulus atau tidak.
 她觉得，学习从来没有太晚的时候。 | Dia merasa belajar tidak pernah terlambat.
-? Apa tujuan pendidikan menurut tulisan Ani? | *Membuat siswa mampu menilai sendiri | Membuat siswa menghafal jawaban | Mendapat nilai tinggi | Mencari pekerjaan
-? Mengapa Da Wen tidak menelepon malam itu? | *Dia naik kereta ke Beijing dan baterainya habis | Dia lupa | Dia marah | Dia sakit
-? Apa kabar baik yang dibawa Da Wen? | *Dia boleh kembali bekerja di Beijing | Dia naik jabatan | Dia akan menikah | Dia membeli rumah
+? Apa tujuan pendidikan menurut tulisan Ani? | *Membuat siswa mampu menilai sendiri | Membuat siswa menghafal semua jawaban | Membantu siswa mendapat nilai tinggi | Membantu siswa mencari pekerjaan
+? Mengapa Da Wen tidak menelepon malam itu? | *Dia naik kereta ke Beijing dan baterainya habis | Dia lupa karena terlalu sibuk lembur di kantor sampai larut | Dia sedang marah kepada Ani | Dia sakit dan tidur lebih awal
+? Apa kabar baik yang dibawa Da Wen? | *Dia boleh kembali bekerja di Beijing | Dia naik jabatan menjadi manajer | Dia akan segera menikah | Dia baru saja membeli rumah
 
 @ b4-21 | 大文搬回北京 | Da Wen pindah kembali ke Beijing
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -894,7 +894,7 @@
 大文笑着说：“那以后，我每天晚上九点，就不用打那十_分钟的电话了。” | Da Wen berkata sambil tertawa, "Kalau begitu, mulai sekarang setiap pukul sembilan malam aku tidak perlu menelepon sepuluh menit itu lagi."
 安妮说：“不行，电话还是要打的，这是我们的习惯！” | Ani berkata, "Tidak bisa, teleponnya tetap harus, itu kebiasaan kita!"
 ! 美子 | Měizǐ | Miko (nama orang)
-? Bagaimana cuaca saat Da Wen tiba? | *Angin kencang dan sangat dingin | Hujan lebat | Panas | Bersalju
+? Bagaimana cuaca saat Da Wen tiba? | *Angin kencang dan sangat dingin | Hujan lebat sepanjang hari | Panas dan sangat lembap | Bersalju tebal di mana-mana sampai jalan ditutup
 ? Siapa yang mengurus kucing Da Wen selama ini? | *Ani | Miko | Ibu Da Wen | Tetangga
 ? Apa kata Ani tentang gerakan Da Wen? | *Seperti beruang | Sangat bagus | Seperti pelatih | Terlalu cepat
 
@@ -937,9 +937,9 @@
 早上醒来，她笑了，觉得这是一个好兆头。 | Saat bangun pagi, dia tersenyum; dia merasa itu pertanda baik.
 她穿上了最正式的衣服，吃了妈妈寄来的饼干，然后出发去面试了。 | Dia mengenakan pakaian paling resmi, makan biskuit kiriman ibunya, lalu berangkat ke wawancara.
 ! 兆头 | zhàotou | pertanda
-? Mengapa Ani meminta Miko membantunya? | *Bahasa lisannya kurang latihan | Dia tidak punya buku | Miko seorang dosen | Dia takut sendirian
-? Apa saran Miko untuk mengurangi gugup? | *Bicara lebih pelan | Minum kopi | Tidur lebih awal | Tidak usah datang
-? Apa kata Profesor Liu di akhir wawancara? | *Kalau lulus, selamat bergabung | Kamu tidak lulus | Datang lagi tahun depan | Bahasa Mandarinmu buruk
+? Mengapa Ani meminta Miko membantunya? | *Bahasa lisannya kurang latihan | Dia tidak punya buku untuk belajar | Miko seorang dosen di kampus itu | Dia takut pergi sendirian
+? Apa saran Miko untuk mengurangi gugup? | *Bicara lebih pelan | Minum kopi dulu | Tidur lebih awal | Tidak usah datang
+? Apa kata Profesor Liu di akhir wawancara? | *Kalau lulus, selamat bergabung | Maaf, kamu tidak lulus | Datang lagi tahun depan | Bahasa Mandarinmu kurang baik
 
 @ b4-23 | 楼里着火了 | Kebakaran di gedung
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -976,8 +976,8 @@
 从那以后，安妮每个周末都会去看看老奶奶，陪她聊聊天，帮她买东西。 | Sejak itu, setiap akhir pekan Ani menjenguk nenek itu, menemaninya mengobrol dan membantunya berbelanja.
 老奶奶教她包饺子，她教老奶奶用手机跟国外的孩子视频。 | Nenek itu mengajarinya membuat pangsit, dan Ani mengajari nenek memakai ponsel untuk video call dengan anak-anaknya di luar negeri.
 老奶奶第一次在手机上看到孙子的时候，高兴得哭了。 | Saat pertama kali melihat cucunya di ponsel, nenek itu menangis karena bahagia.
-? Apa penyebab kebakaran? | *Seorang pemuda lupa mematikan kompor | Rokok | Listrik rusak | Lilin
-? Apa yang dilakukan Ani untuk nenek itu? | *Menggotongnya keluar dan membantu merapikan kamarnya | Memasak untuknya | Mengantarnya ke rumah sakit | Menelepon anaknya
+? Apa penyebab kebakaran? | *Seorang pemuda lupa mematikan kompor | Puntung rokok yang dibuang sembarangan | Kabel listrik di dapur yang rusak | Lilin yang menyala saat mati listrik
+? Apa yang dilakukan Ani untuk nenek itu? | *Menggotongnya keluar dan membantu merapikan kamarnya | Memasakkan makan malam untuknya | Mengantarnya ke rumah sakit terdekat | Mengantarnya terbang menemui anak-anaknya di luar negeri
 ? Di mana anak-anak nenek itu sekarang? | *Di luar negeri | Di gedung yang sama | Di Beijing | Di desa
 
 @ b4-24 | 考上了！ | Lulus!
@@ -1022,9 +1022,9 @@
 ! 张 | Zhāng | Zhang (nama marga)
 
 那天晚上，她把考试的成绩打印出来，放进了一本书里，准备以后给自己的孩子看。 | Malam itu, dia memasukkan lembar nilainya ke dalam amplop, untuk ditunjukkan kepada anaknya kelak.
-? Bagaimana Ani tahu dia lulus? | *Pemberitahuan dari fakultas lewat ponsel | Dari Da Wen | Dari koran | Dari Guru Wang
-? Menurut Guru Wang, apa yang paling dasar dalam belajar bahasa? | *Banyak mendengar dan banyak berbicara | Banyak menulis | Menghafal kamus | Menonton film
-? Siapa yang mereka temui di taman? | *Guru Wang dan Xiao Yue | Miko | Profesor Liu | Manajer Ani
+? Bagaimana Ani tahu dia lulus? | *Pemberitahuan fakultas lewat ponsel | Da Wen meneleponnya pagi-pagi | Dia membacanya di koran | Guru Wang datang memberitahunya
+? Menurut Guru Wang, apa yang paling dasar dalam belajar bahasa? | *Banyak mendengar dan banyak berbicara | Banyak menulis karangan setiap hari di buku catatan | Menghafal seluruh isi kamus | Sering menonton film dan drama
+? Siapa yang mereka temui di taman? | *Guru Wang dan Xiao Yue | Miko dan temannya | Profesor Liu | Manajer Ani
 
 @ b4-25 | 离开公司 | Meninggalkan perusahaan
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1063,9 +1063,9 @@
 
 她打开电脑，开始看教授让她读的书，一共有二十本。 | Dia membuka komputer dan mulai membaca daftar buku dari Profesor Liu; semuanya ada dua puluh buku.
 她想：“好吧，看来这个假{jià}期不会太轻松了。” | Dia berpikir, "Baiklah, sepertinya liburan ini tidak akan terlalu santai."
-? Apa yang dilakukan Ani pada hari-hari terakhir di kantor? | *Merapikan data dan menuliskan pekerjaannya secara terperinci | Berlibur | Mencari pekerjaan baru | Lembur setiap malam
-? Apa kesalahan lucu Ani saat pertama kali rapat? | *Salah mengucapkan 'gaji' dan 'perusahaan' | Datang terlambat | Lupa namanya sendiri | Tertidur
-? Apa yang diberikan manajer kepada Ani? | *Buku karya penulis terkenal | Uang | Bunga | Jam tangan
+? Apa yang dilakukan Ani pada hari-hari terakhir di kantor? | *Merapikan data dan mencatat pekerjaannya dengan rinci | Mengambil cuti panjang dan berlibur ke luar kota bersama Da Wen | Mencari pekerjaan baru di perusahaan lain | Lembur setiap malam untuk proyek terakhir
+? Apa kesalahan lucu Ani saat pertama kali rapat? | *Salah mengucapkan 'gaji' dan 'perusahaan' | Datang terlambat setengah jam ke rapat pertamanya | Lupa menyebutkan namanya sendiri | Tertidur di tengah rapat yang panjang
+? Apa yang diberikan manajer kepada Ani? | *Buku karya penulis terkenal | Amplop berisi uang | Seikat bunga segar | Sebuah jam tangan
 
 @ b4-26 | 准备去印度尼西亚 | Bersiap ke Indonesia
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1108,7 +1108,7 @@
 她在心里说：“没关系，他是个好人，爸爸会看出来的。” | Dalam hati dia berkata, "Tidak apa-apa, dia orang baik; ayah pasti bisa melihatnya."
 ? Apa yang harus dilakukan Da Wen sebelum berangkat? | *Mengurus visa | Membeli rumah | Belajar memasak | Berhenti bekerja
 ? Apa kekurangan ibu Ani menurut Ani? | *Terlalu banyak bicara | Galak | Pemalu | Pelupa
-? Apa target Da Wen dalam perjalanan ini? | *Membuat keluarga Ani menyukainya | Belajar bahasa Indonesia sampai lancar | Melihat laut | Membeli oleh-oleh
+? Apa target Da Wen dalam perjalanan ini? | *Membuat keluarga Ani menyukainya | Belajar bahasa Indonesia sampai lancar | Melihat laut dan bermain di pantai | Membeli banyak oleh-oleh untuk kantor
 
 @ b4-27 | 到了安妮的家乡 | Tiba di kampung halaman Ani
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -1148,7 +1148,7 @@
 ! 句 | jù | kalimat (kata satuan)
 
 回到家，妈妈已经做好了一桌子菜，大家一边吃一边聊，一直到很晚。 | Sesampainya di rumah, ibu sudah memasak satu meja penuh hidangan; semua makan sambil mengobrol sampai larut malam.
-? Bagaimana mereka sampai ke desa Ani? | *Naik pesawat ke Jakarta lalu naik mobil sekitar empat jam | Naik kereta | Naik kapal | Naik pesawat langsung ke desa
+? Bagaimana mereka sampai ke desa Ani? | *Pesawat ke Jakarta, lalu mobil empat jam | Naik kereta dari Jakarta semalaman, lalu naik ojek | Naik kapal dari pelabuhan Jakarta | Naik pesawat langsung ke desa itu
 ? Menurut kebiasaan setempat, makan harus memakai apa? | *Tangan kanan | Sumpit | Tangan kiri | Sendok garpu
 ? Mengapa ayah Ani makin menyukai Da Wen? | *Da Wen memperbaiki televisi tua | Da Wen membawa banyak hadiah | Da Wen pandai memasak | Da Wen fasih berbahasa Indonesia
 
@@ -1194,8 +1194,8 @@
 车开出去很远了，安妮看了看车后面，妈妈还站在那里。 | Mobil sudah melaju jauh; Ani menoleh ke belakang, ibunya masih berdiri di sana.
 
 安妮对自己说：“我会常常回来的。” | Ani berkata kepada dirinya sendiri, "Aku akan sering pulang."
-? Apa yang dikeluarkan Da Wen dari tasnya? | *Sebuah kotak kecil | Sebuah surat | Jam tangan | Bunga
-? Mengapa Ani tertawa setelah menangis? | *Cara Da Wen bertanya sangat formal | Da Wen terjatuh | Anak-anak bercanda | Ombaknya besar
+? Apa yang dikeluarkan Da Wen dari tasnya? | *Sebuah kotak kecil | Sepucuk surat | Jam tangan | Seikat bunga
+? Mengapa Ani tertawa setelah menangis? | *Cara Da Wen bertanya sangat formal | Da Wen tiba-tiba terjatuh di pasir | Anak-anak di sekitar mereka bercanda | Ombak besar membasahi mereka berdua
 ? Apa pesan terpenting ayah Ani? | *Saling menghormati | Cepat menikah | Banyak menabung | Pulang setiap bulan
 
 @ b4-29 | 新的开始 | Awal yang baru
@@ -1238,6 +1238,6 @@
 写完以后，她看着窗外的月亮，觉得这不是结束，而是一个新的开始。 | Setelah selesai menulis, dia memandangi bulan di luar jendela, dan merasa ini bukan akhir, melainkan sebuah awal yang baru.
 ! 节 | jié | (kata satuan untuk jam pelajaran)
 ! 日记本 | rìjìběn | buku harian
-? Untuk apa Ani memakai beasiswanya? | *Membeli buku dan membayar uang kuliah | Berlibur | Membeli ponsel | Menabung untuk menikah
-? Menurut Profesor Liu, apa perbedaan terbesar kuliah S2? | *Harus meneliti masalah sendiri | Lebih banyak ujian | Tidak ada dosen | Kuliahnya lebih pendek
-? Apa yang ditulis Ani di buku hariannya tentang belajar bahasa? | *Belajar bahasa digunakan untuk mengenal dunia baru | Belajar bahasa sangat membosankan | Hanzi tidak penting | Dia ingin pulang
+? Untuk apa Ani memakai beasiswanya? | *Membeli buku dan membayar uang kuliah | Berlibur bersama Da Wen ke luar negeri | Membeli ponsel dan komputer baru | Menabung untuk biaya pernikahan
+? Menurut Profesor Liu, apa perbedaan terbesar kuliah S2? | *Harus meneliti masalah sendiri | Ujiannya jauh lebih banyak | Tidak ada dosen yang mengajar | Masa kuliahnya lebih pendek
+? Apa yang ditulis Ani di buku hariannya tentang belajar bahasa? | *Bahasa dipakai untuk mengenal dunia baru | Belajar bahasa sangat membosankan dan melelahkan baginya | Hanzi sebenarnya tidak penting | Dia ingin segera pulang ke rumah

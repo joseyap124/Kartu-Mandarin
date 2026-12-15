@@ -13,9 +13,9 @@
 他们一起把桌子、椅子和很多箱子搬上楼。 | Mereka bersama-sama mengangkat meja, kursi, dan banyak kardus ke lantai atas.
 搬完以后，小林请大家吃饭。 | Setelah selesai, Xiao Lin mentraktir semua orang makan.
 他说：“以后我每天都能多睡一个小时了！” | Ia berkata, "Mulai sekarang setiap hari saya bisa tidur satu jam lebih lama!"
-? Mengapa Xiao Lin pindah rumah? | *Kantor barunya jauh dan perjalanannya melelahkan | Rumah lamanya terlalu kecil | Ia ingin dekat dengan taman | Sewanya terlalu mahal
+? Mengapa Xiao Lin pindah rumah? | *Kantor barunya jauh dan perjalanannya melelahkan | Rumah lamanya terlalu kecil untuk seluruh keluarganya | Ia ingin tinggal dekat dengan taman kota | Sewa rumah lamanya naik terlalu mahal
 ? Berapa jauh rumah baru dari kantor? | *Sepuluh menit | Satu jam | Setengah jam | Lima menit
-? Apa yang dilakukan Xiao Lin setelah pindahan? | *Mentraktir teman-temannya makan | Langsung tidur | Pergi ke bank | Berbelanja di supermarket
+? Apa yang dilakukan Xiao Lin setelah pindahan? | *Mentraktir teman-temannya makan | Langsung tidur karena sangat lelah | Pergi ke bank untuk membayar sewa | Berbelanja di supermarket dekat rumah
 
 @ h3-02 | 周末去爬山 | Mendaki gunung di akhir pekan
 上个周末，天气特别好，我和同事们一起去爬山。 | Akhir pekan lalu cuacanya sangat bagus, saya dan rekan-rekan kerja pergi mendaki gunung bersama.
@@ -31,9 +31,9 @@
 我们在山上照了很多照片，还吃了自己带的面包和水果。 | Kami mengambil banyak foto di atas gunung dan makan roti serta buah yang kami bawa sendiri.
 虽然很累，但是这一天我过得很开心。 | Meskipun lelah, hari itu saya lalui dengan sangat gembira.
 ! 小王 | Xiǎo Wáng | Xiao Wang (nama orang)
-? Dengan siapa penulis mendaki gunung? | *Rekan-rekan kerja | Keluarga | Teman sekelas | Sendirian
-? Apa yang terjadi setelah satu jam mendaki? | *Kaki penulis mulai sakit | Hujan turun | Mereka tersesat | Mereka sampai di puncak
-? Apa yang bisa dilihat dari atas gunung? | *Kota mereka | Laut | Sekolah penulis | Rumah Xiao Wang
+? Dengan siapa penulis mendaki gunung? | *Rekan-rekan kerja | Keluarganya sendiri | Teman-teman sekelas | Sendirian saja
+? Apa yang terjadi setelah satu jam mendaki? | *Kaki penulis mulai sakit | Hujan deras tiba-tiba turun | Mereka tersesat di hutan | Mereka sudah sampai di puncak
+? Apa yang bisa dilihat dari atas gunung? | *Kota mereka | Laut yang biru | Sekolah penulis | Rumah Xiao Wang
 
 @ h3-03 | 第一天上班 | Hari pertama bekerja
 ! 张 | Zhāng | Zhang (marga)
@@ -49,9 +49,9 @@
 有不明白的地方，旁边的同事都很愿意帮助我。 | Jika ada yang tidak saya pahami, rekan kerja di sebelah saya selalu bersedia membantu.
 下午我自己完成了两个简单的工作。 | Sore harinya saya menyelesaikan dua pekerjaan sederhana sendiri.
 下班的时候，张经理对我说：“你今天做得很好，明天见！” | Saat pulang kerja, Manajer Zhang berkata kepada saya, "Hari ini kerjamu bagus, sampai jumpa besok!"
-? Bagaimana perasaan penulis pada hari pertama? | *Agak cemas, tetapi juga senang | Sedih | Bosan | Marah
-? Apa pekerjaan penulis? | *Membantu pelanggan menyelesaikan masalah | Mengajar bahasa Inggris | Memperbaiki komputer | Menjadi manajer
-? Siapa yang membantu jika ada yang tidak dipahami? | *Rekan kerja di sebelahnya | Pelanggan | Keluarganya | Tidak ada
+? Bagaimana perasaan penulis pada hari pertama? | *Agak cemas, tetapi juga senang | Sedih dan ingin pulang ke rumah | Bosan karena tidak ada pekerjaan | Marah kepada rekan kerjanya
+? Apa pekerjaan penulis? | *Membantu pelanggan menyelesaikan masalah | Mengajar bahasa Inggris kepada anak-anak | Memperbaiki komputer di kantor | Menjadi manajer di sebuah perusahaan
+? Siapa yang membantu jika ada yang tidak dipahami? | *Rekan kerja di sebelahnya | Pelanggan yang menelepon | Keluarganya di rumah | Tidak ada yang membantu
 
 @ h3-04 | 学做中国菜 | Belajar memasak masakan Tiongkok
 我很喜欢吃中国菜，特别是西红柿炒鸡蛋。 | Saya sangat suka masakan Tiongkok, terutama tumis tomat dan telur.
@@ -71,9 +71,9 @@
 ! 炒 | chǎo | menumis
 ! 盐 | yán | garam
 ! 切成 | qiēchéng | memotong menjadi
-? Apa yang dimasukkan terakhir? | *Telur dan sedikit gula | Garam | Tomat | Air
-? Mengapa masakan pertama penulis gagal? | *Terlalu banyak garam | Gosong | Kurang gula | Telurnya mentah
-? Siapa yang mengajari penulis? | *Teman orang Tiongkok | Ibunya | Seorang koki | Gurunya
+? Apa yang dimasukkan terakhir? | *Telur dan sedikit gula | Garam dan sedikit air | Tomat yang sudah dipotong | Air dan sedikit minyak
+? Mengapa masakan pertama penulis gagal? | *Terlalu banyak garam | Gosong karena apinya besar | Kurang gula dan terlalu asam | Telurnya masih mentah
+? Siapa yang mengajari penulis? | *Teman orang Tiongkok | Ibunya sendiri di rumah | Seorang koki di restoran | Guru bahasa Mandarinnya
 
 @ h3-05 | 手机让生活更方便 | Ponsel membuat hidup lebih praktis
 ! 付钱 | fù qián | membayar
@@ -88,6 +88,6 @@
 有的人吃饭的时候看手机，睡觉以前也看手机，很少和家人聊天。 | Ada orang yang melihat ponsel ketika makan, juga sebelum tidur, dan jarang mengobrol dengan keluarga.
 长时间看手机，对眼睛也不好。 | Melihat ponsel terlalu lama juga tidak baik untuk mata.
 所以我觉得，手机很有用，但是我们应该注意看手机的时间。 | Jadi menurut saya, ponsel sangat berguna, tetapi kita harus memperhatikan lama penggunaannya.
-? Menurut teks, apa yang bisa dilakukan dengan ponsel saat keluar rumah? | *Membayar | Memasak | Tidur | Mencuci baju
-? Apa salah satu masalah yang disebutkan? | *Jarang mengobrol dengan keluarga | Ponsel terlalu mahal | Sinyal lemah | Baterai cepat habis
-? Apa pendapat penulis? | *Ponsel berguna, tetapi waktu pemakaiannya perlu diperhatikan | Ponsel sebaiknya tidak dipakai | Ponsel hanya untuk menelepon | Ponsel tidak berguna
+? Menurut teks, apa yang bisa dilakukan dengan ponsel saat keluar rumah? | *Membayar | Memasak | Tidur | Mencuci
+? Apa salah satu masalah yang disebutkan? | *Jarang mengobrol dengan keluarga | Harga ponsel sekarang terlalu mahal | Sinyal ponsel sering lemah | Baterai ponsel cepat habis
+? Apa pendapat penulis? | *Ponsel berguna, tetapi waktu pakainya perlu dijaga | Ponsel sebaiknya tidak dipakai sama sekali oleh anak-anak | Ponsel hanya perlu dipakai untuk menelepon | Ponsel tidak berguna bagi orang tua

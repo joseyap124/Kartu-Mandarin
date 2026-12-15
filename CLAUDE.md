@@ -73,9 +73,12 @@ saja dalam satu bab. Draf boleh ditaruh di
 meminta setiap bab dalam satu tingkat punya cerita.
 Soal bacaan (`? pertanyaan | *jawaban | salah | salah | salah`): opsi salah harus **pasti salah menurut teks** dan
 masuk akal (bukan lelucon), dan panjang opsi tidak boleh membocorkan jawaban. Uji meminta jawaban menjadi satu-satunya
-opsi terpanjang di paling banyak 40% soal (sekarang dicek untuk HSK 6; HSK 1–5 masih memakai opsi lama yang
-jawabannya biasanya terpanjang, tambahkan tingkatnya ke uji setelah ditulis ulang). Cara yang dipakai: padatkan
-jawaban, dan perpanjang pengecoh dengan detail yang tetap mempertahankan inti yang salah.
+opsi terpanjang di paling banyak 40% soal (dicek untuk HSK 3–6; HSK 1–2 belum ditulis ulang, sekitar 40%,
+karena opsinya kata pendek). Cara yang dipakai: padatkan jawaban, dan perpanjang pengecoh dengan detail yang tetap
+mempertahankan inti yang salah. Jangan memakai kejadian lain dari bab yang sama sebagai pengecoh bila bisa dibaca
+sebagai jawaban yang benar juga.
+Kesinambungan cerita bab: kebun kopi paman Ani (叔叔) ada di kampung halamannya di Indonesia; kebun kopi di Yunnan
+milik paman Da Wen (舅舅, pihak ibu), dan bab HSK 6 berpegang pada itu.
 
 ## Tata bahasa
 

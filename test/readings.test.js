@@ -63,7 +63,7 @@ test('cerita bab: satu per bab HSK, memakai sebagian besar kosakata babnya', () 
 // have the old options, where the right one is usually much longer; add a level here once its
 // options are rewritten.
 test('reading questions: the answer is not usually the longest option', () => {
-  for (const lv of [6]) {
+  for (const lv of [3, 4, 5, 6]) {
     const qs = all.filter((p) => p.lv === lv).flatMap((p) => p.q);
     const longest = qs.filter((q) => q.o.every((o, k) => k === q.a || o.length < q.o[q.a].length)).length;
     assert.ok(longest / qs.length <= 0.4, `HSK ${lv}: answer longest in ${longest}/${qs.length}`);

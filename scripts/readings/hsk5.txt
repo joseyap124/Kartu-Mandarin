@@ -20,9 +20,9 @@
 他说，最让他感动的是一些客人的理解。 | Ia berkata, yang paling menyentuh hatinya adalah pengertian dari sebagian pelanggan.
 有一次下大雨，他晚到了二十_分钟，没想到开门的老奶奶不但没有生气，还递给他一杯热茶，对他说：“孩子，慢一点儿，安全最重要。” | Suatu kali saat hujan deras ia terlambat dua puluh menit; tak disangka, nenek yang membuka pintu bukan hanya tidak marah, tetapi juga memberinya secangkir teh panas dan berkata, "Nak, pelan-pelan saja, keselamatan yang paling penting."
 老周说，那杯茶让他暖和了一整天。 | Pak Zhou berkata, secangkir teh itu menghangatkannya sepanjang hari.
-? Kapan waktu tersibuk Pak Zhou? | *Siang dan malam hari | Pagi hari | Tengah malam | Akhir pekan saja
-? Apa akibat jika ia terlambat mengantar? | *Bisa mendapat ulasan buruk dan penghasilannya terpengaruh | Ia dipecat | Makanannya gratis | Tidak ada akibat
-? Apa yang dilakukan nenek saat hujan deras? | *Memberinya teh panas dan menasihatinya agar hati-hati | Memarahinya | Menolak pesanan | Memberinya uang tambahan
+? Kapan waktu tersibuk Pak Zhou? | *Siang dan malam hari | Pagi hari sebelum kantor buka | Tengah malam sampai subuh | Hanya pada akhir pekan
+? Apa akibat jika ia terlambat mengantar? | *Bisa mendapat ulasan buruk dan penghasilannya terpengaruh | Ia langsung dipecat oleh perusahaan pada hari itu juga | Pelanggan mendapat makanannya secara gratis | Tidak ada akibat apa pun karena keterlambatan sudah biasa
+? Apa yang dilakukan nenek saat hujan deras? | *Memberinya teh panas dan menasihatinya agar hati-hati | Memarahinya karena makanannya datang terlambat | Menolak pesanan itu dan meminta uangnya kembali | Memberinya uang tambahan dan menyuruhnya segera pulang
 
 @ h5-02 | 大熊猫 | Panda raksasa
 ! 能量 | néngliàng | energi
@@ -45,8 +45,8 @@
 经过几十年的保护，野外大熊猫的数量已经慢慢增加。 | Setelah perlindungan selama beberapa puluh tahun, jumlah panda raksasa di alam liar sudah perlahan bertambah.
 这说明，只要人类愿意采取行动，就能给野生动物留下生存的空间。 | Hal ini menunjukkan bahwa asalkan manusia mau bertindak, kita bisa menyisakan ruang hidup bagi satwa liar.
 ? Apa makanan utama panda raksasa? | *Bambu | Daging | Ikan | Buah-buahan
-? Mengapa panda banyak tidur? | *Untuk menghemat energi | Karena malas | Karena cuaca dingin | Karena sakit
-? Apa yang terjadi setelah puluhan tahun perlindungan? | *Jumlah panda liar perlahan bertambah | Panda punah | Hutan semakin rusak | Panda pindah ke kota
+? Mengapa panda banyak tidur? | *Untuk menghemat energi | Karena malas bergerak sepanjang hari | Karena cuaca di hutan selalu dingin | Karena sering sakit
+? Apa yang terjadi setelah puluhan tahun perlindungan? | *Jumlah panda liar perlahan bertambah | Panda liar justru punah di banyak tempat | Hutan bambu semakin rusak dan menyusut | Panda pindah ke kebun binatang di kota
 
 @ h5-03 | 在家办公 | Bekerja dari rumah
 ! 孤独 | gūdú | kesepian
@@ -64,9 +64,9 @@
 
 专家建议，在家办公的人最好给自己安排固定的工作时间和工作区域，按时休息，并且定期和同事开视频会议。 | Para ahli menyarankan agar orang yang bekerja dari rumah sebaiknya menetapkan jam kerja dan area kerja yang tetap, beristirahat tepat waktu, serta rutin mengadakan rapat video dengan rekan kerja.
 这样才_能既保证工作质量，又保持身心健康。 | Dengan begitu, kualitas kerja dapat terjaga sekaligus kesehatan jasmani dan rohani tetap terpelihara.
-? Apa keuntungan bekerja dari rumah menurut teks? | *Tidak perlu berdesakan di kereta dan menghemat waktu | Gaji lebih tinggi | Tidak perlu bekerja | Bisa pindah kota
-? Apa salah satu tantangannya? | *Batas antara pekerjaan dan kehidupan pribadi menjadi kabur | Komputer terlalu mahal | Tidak ada internet | Atasan selalu datang
-? Apa saran para ahli? | *Menetapkan jam dan area kerja yang tetap | Bekerja sampai larut malam | Tidak pernah rapat | Bekerja di kafe setiap hari
+? Apa keuntungan bekerja dari rumah menurut teks? | *Tidak perlu berdesakan di kereta dan menghemat waktu | Gaji yang diterima jauh lebih tinggi daripada di kantor | Tidak perlu bekerja sama sekali pada hari Senin | Tidak pernah perlu mengikuti rapat lagi
+? Apa salah satu tantangannya? | *Batas antara pekerjaan dan kehidupan pribadi menjadi kabur | Harga komputer untuk bekerja di rumah terlalu mahal | Di rumah sama sekali tidak ada koneksi internet | Atasan selalu datang ke rumah untuk memeriksa pekerjaan
+? Apa saran para ahli? | *Menetapkan jam dan area kerja yang tetap | Bekerja sampai larut malam agar cepat selesai | Tidak pernah ikut rapat daring dengan tim | Bekerja di kafe yang berbeda setiap hari
 
 @ h5-04 | 喝茶的学问 | Seluk-beluk minum teh
 ! 英语 | Yīngyǔ | bahasa Inggris
@@ -90,7 +90,7 @@
 在南方的一些地方，如果别人给你倒茶，你可以用手指轻轻敲两下桌子，表示感谢。 | Di beberapa daerah di selatan, jika orang lain menuangkan teh untukmu, kamu bisa mengetuk meja pelan dua kali dengan jari sebagai tanda terima kasih.
 ! 礼节 | lǐjié | tata krama
 ? Teh yang disebut "teh merah" di Tiongkok dalam bahasa Inggris disebut... | *Teh hitam | Teh hijau | Teh putih | Teh oolong
-? Mengapa teh hijau tidak diseduh dengan air yang terlalu panas? | *Daunnya bisa rusak | Rasanya terlalu manis | Warnanya menjadi merah | Airnya cepat dingin
+? Mengapa teh hijau tidak diseduh dengan air yang terlalu panas? | *Daunnya bisa rusak | Rasanya menjadi terlalu manis | Warnanya berubah menjadi merah | Airnya cepat sekali dingin
 ? Apa arti mengetuk meja dua kali saat dituangkan teh? | *Terima kasih | Minta tambah | Tehnya tidak enak | Ingin pulang
 
 @ h5-05 | 写给十年后的自己 | Untuk diriku sepuluh tahun lagi
@@ -109,6 +109,6 @@
 第三，失败并不可怕，可怕的是因为害怕失败而什么都不敢尝试。 | Ketiga, kegagalan tidaklah menakutkan; yang menakutkan adalah tidak berani mencoba apa pun karena takut gagal.
 
 希望十年后，你读到这封信的时候，能笑着对现在的我说：“谢谢你当年没有放弃。” | Semoga sepuluh tahun lagi, ketika kamu membaca surat ini, kamu bisa tersenyum dan berkata kepadaku yang sekarang, "Terima kasih karena dulu kamu tidak menyerah."
-? Apa keadaan penulis saat menulis surat? | *Baru lulus kuliah dan sedang mencari kerja | Sudah punya kedai kopi | Sedang kuliah | Sudah bekerja sepuluh tahun
-? Apa impian penulis? | *Membuka kedai kopi sendiri | Menjadi dokter | Pindah ke luar negeri | Menjadi guru
-? Menurut penulis, apa yang menakutkan? | *Tidak berani mencoba karena takut gagal | Kegagalan itu sendiri | Bekerja terlalu keras | Tidak punya uang
+? Apa keadaan penulis saat menulis surat? | *Baru lulus kuliah dan sedang mencari kerja | Sudah punya kedai kopi kecil di dekat kampus | Masih kuliah di tingkat akhir | Sudah bekerja sepuluh tahun di sebuah bank
+? Apa impian penulis? | *Membuka kedai kopi sendiri | Menjadi dokter di rumah sakit besar | Pindah dan bekerja di luar negeri | Menjadi guru di kampung halaman
+? Menurut penulis, apa yang menakutkan? | *Tidak berani mencoba karena takut gagal | Kegagalan itu sendiri, apa pun bentuknya | Bekerja terlalu keras sampai jatuh sakit | Tidak punya cukup uang untuk memulai

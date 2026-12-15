@@ -19,9 +19,9 @@
 ! 张 | Zhāng | Zhang (nama marga)
 ! 对 | duì | pasang (kata satuan)
 ! 王 | Wáng | Wang (nama marga)
-? Apa pekerjaan Paman Li? | *Bercerita di televisi | Dokter | Guru | Sopir
-? Siapa yang dirawat Bibi Zhang setiap hari? | *Ibu Paman Li | Xiao Yue | Ani | Tetangganya
-? Bagaimana Paman Li dan Bibi Zhang bertemu? | *Mereka teman kuliah | Mereka tetangga | Di rumah sakit | Di televisi
+? Apa pekerjaan Paman Li? | *Bercerita di televisi | Dokter di rumah sakit | Guru di sekolah dasar | Sopir taksi di kota
+? Siapa yang dirawat Bibi Zhang setiap hari? | *Ibu Paman Li | Xiao Yue, cucunya | Ani yang sedang sakit | Tetangga sebelahnya
+? Bagaimana Paman Li dan Bibi Zhang bertemu? | *Mereka teman kuliah | Mereka dulu bertetangga | Mereka bertemu di rumah sakit | Mereka bertemu di televisi
 
 @ b3-02 | 感冒了 | Masuk angin
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -37,8 +37,8 @@
 ! 味道 | wèidào | rasa
 ! 懒 | lǎn | malas
 ! 乱 | luàn | berantakan
-? Apa kata dokter? | *Tidak perlu dirawat inap, banyak istirahat | Harus dirawat inap | Harus minum banyak obat | Harus ke rumah sakit lagi besok
-? Apa keputusan Ani setelah sembuh? | *Berolahraga setiap hari | Tidak keluar rumah | Makan lebih banyak | Tidur lebih awal
+? Apa kata dokter? | *Tidak perlu dirawat inap, banyak istirahat | Harus dirawat inap di rumah sakit seminggu | Harus minum banyak obat setiap hari | Harus datang ke rumah sakit lagi besok
+? Apa keputusan Ani setelah sembuh? | *Berolahraga setiap hari | Tidak keluar rumah dulu | Makan lebih banyak sayur | Tidur lebih awal setiap malam
 
 @ b3-03 | 请客 | Mentraktir
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -53,9 +53,9 @@
 吃完饭，安妮还准备了蛋糕、冰激凌、西瓜和香蕉。 | Setelah makan, Ani juga menyiapkan kue, es krim, semangka, dan pisang.
 蛋糕里的糖有点儿多，太甜了。 | Gula di dalam kuenya agak banyak, terlalu manis.
 美子说：“我吃得太饱了！平时我只吃方便面或者叫外卖。” | Miko berkata, "Aku kenyang sekali! Biasanya aku hanya makan mi instan atau pesan antar."
-? Apa yang diberikan Ani kepada Da Wen pertama kali? | *Sebotol air mineral | Bir | Kue | Es krim
+? Apa yang diberikan Ani kepada Da Wen pertama kali? | *Sebotol air mineral | Sebotol bir dingin | Sepotong kue manis | Segelas es krim
 ? Siapa yang menulis menunya? | *Ani | Da Wen | Miko | Pelayan
-? Apa yang biasanya dimakan Miko? | *Mi instan atau pesan antar | Kue | Masakan rumah | Buah
+? Apa yang biasanya dimakan Miko? | *Mi instan atau pesan antar | Kue dan roti dari toko | Masakan rumah buatannya sendiri | Buah-buahan segar
 
 @ b3-04 | 搬新家 | Pindah ke rumah baru
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -70,7 +70,7 @@
 晚上，安妮洗澡以后看了看邮箱，觉得新生活开始了。 | Malam hari, setelah mandi Ani memeriksa kotak suratnya, dan merasa kehidupan baru dimulai.
 ! 卧室 | wòshì | kamar tidur
 ? Di lantai berapa rumah baru Ani? | *Lantai enam | Lantai satu | Lantai tiga | Lantai sepuluh
-? Apa hadiah dari Da Wen? | *Vas bunga dan sikat gigi | Payung | Sepatu | Sofa
+? Apa hadiah dari Da Wen? | *Vas bunga dan sikat gigi | Payung dan jas hujan | Sepasang sepatu olahraga | Sebuah sofa kecil
 
 @ b3-05 | 一年四季 | Empat musim dalam setahun
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -86,7 +86,7 @@
 最后，她等了半天，决定以后再想。 | Akhirnya, setelah berpikir lama, dia memutuskan untuk memikirkannya nanti saja.
 ! 北京 | Běijīng | Beijing
 ? Musim apa yang paling disukai Ani? | *Musim gugur | Musim semi | Musim panas | Musim dingin
-? Apa yang ditanyakan ibu Ani? | *Apakah ia pulang saat liburan | Apakah ia sehat | Apakah ia sudah makan | Kapan ujiannya
+? Apa yang ditanyakan ibu Ani? | *Apakah ia pulang saat liburan | Apakah ia sehat-sehat saja | Apakah ia sudah makan malam | Kapan ujian akhirnya dimulai
 
 @ b3-06 | 买东西的清单 | Daftar belanja
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -118,7 +118,7 @@
 他们约好了地点，下周在广州见面，再去西北的大园子看看。 | Mereka sepakat tempat pertemuan: minggu depan bertemu di Guangzhou, lalu melihat taman besar di barat laut.
 ! 美 | měi | indah
 ! 约 | yuē | berjanji, sepakat
-? Dari mana asal Da Wen? | *Harbin, di timur laut | Guangzhou | Beijing | Indonesia
+? Dari mana asal Da Wen? | *Harbin, di timur laut | Guangzhou, di selatan | Beijing, ibu kota | Indonesia, seperti Ani
 ? Apa yang ada di tengah kompleks? | *Perpustakaan | Taman | Gedung olahraga | Kebun bunga
 
 @ b3-08 | 坐高铁去旅游 | Berwisata naik kereta cepat
@@ -135,7 +135,7 @@
 ! 风景 | fēngjǐng | pemandangan
 ! 重 | zhòng | berat
 ? Berapa lama kereta cepatnya terlambat? | *Setengah jam | Satu jam | Sepuluh menit | Tidak terlambat
-? Apa yang mereka lakukan pada hari kedua? | *Bersepeda di pinggir jalan | Naik pesawat | Pulang | Tidur di hotel
+? Apa yang mereka lakukan pada hari kedua? | *Bersepeda di pinggir jalan | Naik pesawat ke kota lain | Pulang ke rumah lebih awal | Tidur seharian di hotel
 
 @ b3-09 | 新学期 | Semester baru
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -152,7 +152,7 @@
 ! 热闹 | rènao | ramai
 ! 期末 | qīmò | akhir semester
 ? Ani naik ke tahun berapa? | *Tahun kedua | Tahun pertama | Tahun ketiga | Tahun keempat
-? Apa yang dipakai Ani saat mengerjakan PR? | *Pensil dan kertas | Komputer | Buku elektronik | Ponsel
+? Apa yang dipakai Ani saat mengerjakan PR? | *Pensil dan kertas | Komputer di perpustakaan | Buku elektronik | Ponsel miliknya
 
 @ b3-10 | 在公司实习 | Magang di perusahaan
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -165,7 +165,7 @@
 开完会议，经理说：“你做得很好，下个月可以休假两天。” | Setelah rapat selesai, manajer berkata, "Kerjamu bagus, bulan depan kamu boleh cuti dua hari."
 ! 实习 | shíxí | magang
 ? Kapan rapat diadakan setiap hari? | *Pukul sembilan pagi | Pukul delapan pagi | Pukul dua siang | Pukul lima sore
-? Mengapa manajer merasa Ani berguna? | *Ia bisa tiga bahasa | Ia datang paling pagi | Ia pintar matematika | Ia teman Tuan Wang
+? Mengapa manajer merasa Ani berguna? | *Ia bisa tiga bahasa | Ia selalu datang paling pagi | Ia pintar dalam matematika | Ia teman baik Tuan Wang
 
 @ b3-11 | 银行卡丢了 | Kartu bank hilang
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -180,7 +180,7 @@
 ! 工资 | gōngzī | gaji
 ! 连 | lián | bahkan
 ! 找不到 | zhǎo bu dào | tidak bisa menemukan
-? Apa yang hilang? | *Kartu bank dan kartu kredit | Uang | Ponsel | Mantel
+? Apa yang hilang? | *Kartu bank dan kartu kredit | Uang tunai di dompetnya yang tertinggal | Ponsel barunya | Mantel musim dinginnya
 ? Di mana kartunya ditemukan? | *Di mantel | Di bank | Di tas | Di jalan
 
 @ b3-12 | 去动物园 | Pergi ke kebun binatang
@@ -196,7 +196,7 @@
 晚上回家的时候，月亮出来了，刮起了大风。 | Malam hari saat pulang, bulan sudah muncul, dan angin kencang mulai bertiup.
 小月说：“下次我们去看海吧！” | Xiao Yue berkata, "Lain kali kita pergi melihat laut ya!"
 ! 绿 | lǜ | hijau
-? Hewan apa yang menurut Xiao Yue lucu sekali? | *Panda raksasa | Kuda | Kambing | Ayam
+? Hewan apa yang menurut Xiao Yue lucu sekali? | *Panda raksasa | Kuda putih | Kambing kecil | Ayam jago
 ? Di mana panda raksasa harus tinggal menurut Ani? | *Di gunung | Di kebun binatang | Di rumah | Di laut
 
 @ b3-13 | 担心和放心 | Khawatir dan lega
@@ -212,8 +212,8 @@
 “可是你要小心，别急，也别难过。我很满意你现在的样子。” | "Tetapi kamu harus hati-hati, jangan terburu-buru, juga jangan sedih. Aku puas melihatmu yang sekarang."
 大文说：“有你在，我就放心了！”他笑起来真可爱。 | Da Wen berkata, "Ada kamu, aku jadi tenang!" Senyumnya sungguh menggemaskan.
 ! 样子 | yàngzi | penampilan, keadaan
-? Mengapa Da Wen pendiam akhir-akhir ini? | *Ia takut dengan pertandingan | Ia marah pada Ani | Ia sakit | Ia lelah bekerja
-? Apa saran Ani? | *Berlatih serius dan cukup istirahat | Tidak ikut pertandingan | Pergi berlibur | Tidur seharian
+? Mengapa Da Wen pendiam akhir-akhir ini? | *Ia takut dengan pertandingan | Ia sedang marah pada Ani | Ia sakit dan sering batuk pada malam hari | Ia lelah karena bekerja
+? Apa saran Ani? | *Berlatih serius dan cukup istirahat | Tidak usah ikut pertandingan itu | Pergi berlibur beberapa hari | Tidur seharian sebelum bertanding
 
 @ b3-14 | 运动会 | Pekan olahraga
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -241,7 +241,7 @@
 她决定每个星期关机一天。 | Dia memutuskan mematikan ponselnya satu hari setiap minggu.
 ! 戴 | dài | memakai (aksesori)
 ? Mengapa Ani mematikan ponselnya? | *Baterainya habis | Ponselnya rusak | Ia sedang ujian | Ia sedang tidur
-? Apa keputusan Ani? | *Mematikan ponsel satu hari setiap minggu | Membeli ponsel baru | Berhenti membaca berita | Membaca koran setiap hari
+? Apa keputusan Ani? | *Mematikan ponsel sehari setiap minggu | Membeli ponsel baru yang lebih bagus | Berhenti membaca berita di internet | Membaca koran setiap pagi
 
 @ b3-16 | 怎么选择 | Bagaimana memilih
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -261,8 +261,8 @@
 ! 毕业 | bìyè | lulus
 ! 留 | liú | tinggal, menetap
 ! 未来 | wèilái | masa depan
-? Apa yang harus dipilih Ani? | *Pulang atau tinggal bekerja di Tiongkok | Jurusan kuliah | Rumah baru | Pekerjaan paruh waktu
-? Apa saran Guru Wang? | *Menulis kedua pilihan lalu membandingkannya | Bertanya kepada ibunya | Langsung pulang | Bertanya kepada Da Wen
+? Apa yang harus dipilih Ani? | *Pulang atau tinggal bekerja di Tiongkok | Jurusan kuliah yang akan diambil tahun depan | Rumah baru yang dekat kampus | Pekerjaan paruh waktu di kafe
+? Apa saran Guru Wang? | *Menulis kedua pilihan lalu membandingkannya | Bertanya kepada ibunya lewat telepon malam itu | Langsung pulang ke Indonesia saja | Bertanya kepada Da Wen apa maunya
 ? Apa keputusan Ani? | *Tinggal di Tiongkok | Pulang ke Indonesia | Belum memutuskan | Pindah ke negara lain
 
 @ b3-17 | 第一份工作 | Pekerjaan pertama
@@ -286,8 +286,8 @@
 ! 表扬 | biǎoyáng | pujian
 ! 窗户 | chuānghu | jendela
 ! 幸福 | xìngfú | bahagia
-? Apa yang dirasakan Ani pada awalnya? | *Tidak terbiasa dan sangat lelah | Sangat senang | Bosan | Tidak ada pekerjaan
-? Apa yang terjadi tiga bulan kemudian? | *Ia menyelesaikan pekerjaan besar | Ia berhenti bekerja | Ia pulang ke Indonesia | Ia dipecat
+? Apa yang dirasakan Ani pada awalnya? | *Tidak terbiasa dan sangat lelah | Sangat senang dan bersemangat | Bosan karena pekerjaannya mudah | Kesal karena tidak ada pekerjaan
+? Apa yang terjadi tiga bulan kemudian? | *Ia menyelesaikan pekerjaan besar | Ia berhenti bekerja di sana karena lelah | Ia pulang ke Indonesia | Ia dipecat oleh manajernya
 
 @ b3-18 | 城市的变化 | Perubahan kota
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -306,7 +306,7 @@
 安妮觉得很奇怪，可是也很有用：了解过去，才_能明白现在。 | Ani merasa itu aneh, tetapi juga sangat berguna: memahami masa lalu, barulah bisa mengerti masa kini.
 有些东西变了，有些东西是常见的、常用的，比如朋友，一直不变，也不会变差。 | Ada hal yang berubah, ada hal yang biasa dan sering dipakai, misalnya teman, selalu tidak berubah, juga tidak akan menjadi buruk.
 ! 样子 | yàngzi | rupa, penampilan
-? Bagaimana keadaan tempat itu dua puluh tahun lalu? | *Jalan pendek dan kotor, rumah tua | Sudah terkenal | Banyak anak muda | Sangat bersih
+? Bagaimana keadaan tempat itu dua puluh tahun lalu? | *Jalannya pendek dan kotor, rumahnya tua | Sudah terkenal dan selalu ramai oleh turis | Banyak anak muda membuka toko | Sangat bersih dan rapi
 ? Menurut Guru Wang, apa yang paling penting? | *Manusianya | Rumahnya | Jalannya | Uangnya
 
 @ b3-19 | 其实很简单 | Sebenarnya sederhana
@@ -332,7 +332,7 @@
 ! 那就是 | nà jiù shì | yaitu
 ! 热闹 | rènao | ramai
 ! 留 | liú | tinggal, ditinggal
-? Mengapa Da Wen pindah ke Shanghai? | *Ia mendapat pekerjaan baru | Ia kuliah | Keluarganya di sana | Ia tidak suka Beijing
+? Mengapa Da Wen pindah ke Shanghai? | *Ia mendapat pekerjaan baru | Ia akan kuliah lagi di sana | Keluarganya tinggal di sana | Ia tidak suka tinggal di Beijing
 ? Berapa lama naik kereta cepat ke Shanghai menurut Miko? | *Lima jam | Dua jam | Sepuluh jam | Satu hari
 
 @ b3-20 | 只要努力 | Asalkan berusaha
@@ -355,8 +355,8 @@
 ! 未来 | wèilái | masa depan
 ! 一切 | yíqiè | segala sesuatu
 ! 日落 | rìluò | matahari terbenam
-? Berapa jam Ani belajar setiap hari? | *Lebih dari tiga jam | Satu jam | Dua jam | Lima jam
-? Apa isi surat Da Wen? | *Kamu sebaiknya datang melihat Shanghai | Aku akan pulang | Aku rindu Beijing | Aku sibuk sekali
+? Berapa jam Ani belajar setiap hari? | *Lebih dari tiga jam | Kurang dari satu jam | Tepat dua jam | Lebih dari lima jam
+? Apa isi surat Da Wen? | *Kamu sebaiknya datang melihat Shanghai | Aku akan segera pulang ke Beijing bulan depan | Aku sangat rindu pada Beijing | Aku sibuk sekali dengan pekerjaan
 ? Berapa total biaya yang dihabiskan Ani? | *Lima ratus yuan | Tiga ratus yuan | Seribu yuan | Lima puluh yuan
 
 @ b3-21 | 欢迎回来 | Selamat datang kembali
@@ -372,5 +372,5 @@
 安妮笑着说：“他说，只要有_机会，他就回北京。我觉得这样也行。” | Ani berkata sambil tersenyum, "Dia bilang, asalkan ada kesempatan, dia akan pulang ke Beijing. Menurutku begitu juga bisa."
 ! 上海 | Shànghǎi | Shanghai
 ! 北京 | Běijīng | Beijing
-? Apa yang dipegang Guru Wang? | *Daftar nama | Hadiah | Kue | Surat
-? Apa kata Xiao Yue tentang Ani? | *Bahasa Mandarinnya makin bagus | Ani tambah kurus | Ani sering terlambat | Ani pendiam
+? Apa yang dipegang Guru Wang? | *Daftar nama | Sebuah hadiah | Sepotong kue | Sepucuk surat
+? Apa kata Xiao Yue tentang Ani? | *Bahasa Mandarinnya makin bagus | Ani sekarang tambah kurus | Ani sering datang terlambat | Ani menjadi sangat pendiam
