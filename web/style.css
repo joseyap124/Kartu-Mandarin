@@ -829,3 +829,37 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .tfnote { font-size: 12.5px; margin: 8px 0 0; }
 
 .wlogo { display: block; width: 88px; height: 88px; border-radius: 22px; box-shadow: 0 6px 18px rgba(0, 0, 0, .18); margin-bottom: 18px; }
+/* Word page: tabs, example sentences from the readers */
+.seg button { flex: 1; border: 0; background: none; font: inherit; color: var(--mute); min-height: 40px; padding: 6px 8px; border-radius: 9px; font-size: 14px; font-weight: 700; cursor: pointer; transition: background .15s, color .15s; }
+.seg button[aria-selected=true] { background: var(--ink); color: var(--bg); }
+.seg button:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
+.wtabs { position: sticky; top: 0; z-index: 4; box-shadow: 0 0 0 8px var(--page, var(--bg)), 0 14px 12px -10px rgba(0, 0, 0, .3); }
+.senses { align-self: stretch; text-align: left; display: flex; flex-direction: column; gap: 4px; }
+.senses .wl { justify-content: flex-start; }
+.senses ol { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 4px; }
+.senses p { margin: 0; }
+.senses + .senses { border-top: 1px solid var(--line); padding-top: 10px; }
+.keep[aria-pressed=true] { color: var(--ok); }
+.wrow .wtag { font-size: 12px; padding: 1px 8px; vertical-align: 3px; margin-left: 4px; }
+.terms .keeprow { gap: 2px; flex-wrap: nowrap; }
+dialog.setpick { width: min(420px, calc(100vw - 24px)); }
+.picks { max-height: 52vh; overflow-y: auto; margin: 0 -4px; padding: 0 4px; }
+.picks h3 { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--mute); margin: 12px 0 2px; }
+.picks h3:first-child { margin-top: 0; }
+.picks ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.picks li { border-bottom: 1px solid var(--line); }
+.picks label { display: flex; align-items: center; gap: 12px; padding: 10px 2px; min-height: 48px; cursor: pointer; }
+.picks input { width: 22px; height: 22px; accent-color: var(--red); flex: none; }
+.picks span { display: flex; flex-direction: column; line-height: 1.3; }
+.picks small { color: var(--mute); font-size: 13px; }
+.newset { display: flex; gap: 8px; margin-top: 12px; }
+.newset input { flex: 1; min-width: 0; font: inherit; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--ink); }
+.wrow .m.clamp { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.plainlink { color: inherit; text-decoration: none; }
+.sents { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.sents .q { gap: 6px; padding: 14px 16px; }
+.sents .sentline { font-size: 20px; line-height: 1.5; }
+.sents .hit { color: var(--red, var(--ink)); font-weight: 700; }
+.sents .expy { font-size: 14px; color: var(--mute); }
+.sents .m { font-size: 15px; }
+.sents .row { align-items: center; gap: 8px; font-size: 14px; }

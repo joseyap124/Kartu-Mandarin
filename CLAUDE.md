@@ -191,6 +191,13 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 - Gambar Permesinan dibuat oleh `scripts/mesin-img.mjs` (lihat komentarnya). Setelah menambah `img`, naikkan `rev`.
 - Set Laboratorium dibuat oleh `scripts/lab-sets.mjs` (kata, arti, dan kalimat ada di file itu; jalankan ulang setelah mengubahnya, dan naikkan `REV`). Gambarnya dibuat oleh `scripts/lab-img.mjs`, dan `lab-sets.mjs` memberi `img` pada kata yang punya gambar. Setelah menambah kata dengan hanzi baru, jalankan `node scripts/hanzi-data.js`, `npm run dict`, dan `node scripts/trad.js <cedict.json>`. `trad.js` menyusun bentuk tradisional kata yang tidak ada di CC-CEDICT dari bagian-bagiannya (蒸发 + 皿), asalkan setiap bagian hanya punya satu bentuk.
 
+## Kamus (Cari Kata)
+
+- `web/cedict.txt` dibuat ulang dengan `node scripts/cedict.js <cedict.json> <jieba.dict.utf8>` (`npm pack cedict-json` dan `npm pack nodejieba`, file di `submodules/cppjieba/dict/`). Baris diurutkan dari kata paling umum; urutan ini dipakai untuk peringkat hasil. Baris pertama memuat lisensi CC BY-SA 4.0: jangan dihapus.
+- Pencarian ada di `web/lib/search.js` (`searchWords` dengan argumen `extra` untuk CC-CEDICT, `wordsContaining`, `sentencesWith`); penguraian di `web/lib/cedict.js`. Entri CC-CEDICT untuk kata HSK diganti kata HSK-nya (arti Indonesia), tidak tampil dua kali.
+- Halaman kata punya tab Arti, Hanzi, Kata, Contoh. Jangan meniru nama, teks, atau tampilan aplikasi kamus lain; label dan gaya mengikuti Xiaoka.
+- Tombol ＋ (`keepMenu`) menyimpan kata ke set milik pengguna, ke set “Kata dari kamus” (`deck.dict`), atau ke bab Laboratorium/Permesinan. Kartu tambahan di bab pustaka tidak ber-`src`, jadi tetap ada saat bab diperbarui (`mergeDeck`).
+
 ## Sinkronisasi Google
 
 - Aturan penggabungan ada di `web/lib/merge.js` (murni, dites di `test/merge.test.js`). Setiap kartu dan set

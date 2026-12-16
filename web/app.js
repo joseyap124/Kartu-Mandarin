@@ -7,7 +7,8 @@ import { makeCard, makeDeck, parseImport, exportText, readBackup, starterDecks }
 import { validateDeckFile, deckFromFile, mergeDeck, plan } from './lib/sync.js';
 import { toneTargets, gradeTones, listenChoices, writableChars } from './lib/drill.js';
 import { segment } from './lib/segment.js';
-import { searchWords, wordsWithChar, levelOf } from './lib/search.js';
+import { searchWords, wordsWithChar, wordsContaining, sentencesWith, levelOf } from './lib/search.js';
+import { parseCedict, indexCedict } from './lib/cedict.js';
 import { stamp, mergeState, toSyncFile, allLogs, deckKey } from './lib/merge.js';
 import { sentencesOf, tilesFor, orderOk, answersOf, spokenMatch, heardHan, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
 import { buildExam, grade, levelWords, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
@@ -113,7 +114,7 @@ function py(p) {
   return tonePieces(p, 'pinyin').map((x) => (x.tone ? `<span class="t${x.tone}">${esc(x.text)}</span>` : esc(x.text))).join('');
 }
 function hz(c) {
-  return tonePieces(zh(c.h, c.p), 'hanzi', c.p).map((x) => (x.tone ? `<span class="t${x.tone}">${esc(x.text)}</span>` : esc(x.text))).join('');
+  return tonePieces(c.ced ? (tradOn() && c.t) || c.h : zh(c.h, c.p), 'hanzi', c.p).map((x) => (x.tone ? `<span class="t${x.tone}">${esc(x.text)}</span>` : esc(x.text))).join('');
 }
 /* Traditional hanzi (Pengaturan → Bentuk hanzi), loaded only when needed. Words are stored and
    looked up simplified; only what is shown is converted. */
@@ -1042,7 +1043,7 @@ async function loadDict() {
   S.decks.forEach((d) => d.cards.forEach((c) => {
     const h = String(c.h).trim();
     add(h, c.p, c.m);
-    if (h) words.push({ h, p: c.p, m: c.m, ex: c.ex, deck: d.src || d.id, own: !d.src });
+    if (h) words.push({ h, p: c.p, m: c.m, ex: c.ex, deck: d.src || d.id, own: !d.src, dict: !!d.dict });
   }));
   WORDS = words;
   map.maxLen = Math.max(1, ...[...map.keys()].map((k) => [...k].length));
@@ -1853,8 +1854,135 @@ function libraryView(_, __, keep = false) {
 /** Every word the app knows: the HSK library (dict.json) plus the user's own sets. */
 let WORDS = [];
 const wordHref = (h) => `#word/${encodeURIComponent(h)}`;
-const wordRow = (w) => `<li><a class="wrow" href="${wordHref(w.h)}"><span class="h">${hz(w)}</span><span class="p">${py(w.p)}</span><div class="m">${esc(w.m)}</div></a>
-  <div class="row">${levelOf(w.deck) ? `<span class="tag">${levelOf(w.deck)}</span>` : w.own ? '<span class="tag">Set Anda</span>' : ''}${sayBtn(w.h, undefined, w.p)}</div></li>`;
+// The level (or EN) tag sits beside the pinyin, so on a narrow phone the meaning keeps its width.
+const wordTag = (w) => (levelOf(w.deck) ? levelOf(w.deck) : w.own && !w.dict ? 'Set Anda' : w.ced ? 'EN' : '');
+const wordRow = (w) => `<li><a class="wrow" href="${wordHref(w.h)}"><span class="h">${hz(w)}</span><span class="p">${py(w.p)}</span>${wordTag(w) ? ` <span class="tag wtag"${w.ced ? ' title="Arti bahasa Inggris dari CC-CEDICT"' : ''}>${wordTag(w)}</span>` : ''}<div class="m${w.ced ? ' clamp' : ''}">${esc(w.m)}</div></a>
+  <div class="row keeprow">${sayBtn(w.h, undefined, w.p)}${keepBtn(w)}</div></li>`;
+
+/* ＋ on a word (Cari Kata, word page) opens a menu of sets: the user's own sets and the topic
+   chapters (Laboratorium, Permesinan). Tick the sets the word should be a card in, or make a new
+   one. ✓ means it is in at least one of them. "Kata dari kamus" is made the first time it is
+   ticked; a topic chapter not added yet is added first. A card added to a library chapter is the
+   user's own and stays when the chapter is updated (mergeDeck keeps cards without src). HSK
+   chapters are not offered: they are the HSK word list. */
+const DICT_SET = 'Kata dari kamus';
+const TOPICS = ['Laboratorium', 'Permesinan'];
+const topicOf = (src) => TOPICS.find((t) => S.library.find((e) => e.id === src)?.group === t) || '';
+const ownSets = () => S.decks.filter((d) => !d.src || topicOf(d.src));
+const setsWith = (h) => ownSets().filter((d) => d.cards.some((c) => c.h === h));
+const isKept = (h) => setsWith(h).length > 0;
+const keepLabel = (h, on) => (on ? `${h} tersimpan sebagai kartu; ubah set` : `Simpan ${h} sebagai kartu`);
+const keepBtn = (w) => {
+  const on = isKept(w.h);
+  return `<button type="button" class="icon plain keep" data-keep="${esc(w.h)}" data-kp="${esc(w.p)}" data-km="${esc(w.m)}" aria-pressed="${on}" aria-haspopup="dialog" aria-label="${esc(keepLabel(w.h, on))}" title="${on ? 'Tersimpan sebagai kartu' : 'Simpan sebagai kartu'}">${icon(on ? 'check' : 'plus')}</button>`;
+};
+/** Puts the card for h into the set (true) or takes it out (false). */
+function keepIn(deck, h, p, m, on) {
+  const at = deck.cards.findIndex((c) => c.h === h);
+  if (on && at < 0) deck.cards.push(makeCard({ h, p, m }));
+  if (!on && at >= 0) deck.cards.splice(at, 1);
+}
+function keepMenu(h, p, m) {
+  document.getElementById('setpick')?.remove();
+  const d = document.createElement('dialog');
+  d.id = 'setpick';
+  d.className = 'keys setpick';
+  d.setAttribute('aria-labelledby', 'sp-t');
+  let changed = false;
+  const draw = () => {
+    const mine = S.decks.filter((x) => !x.src);
+    const rows = mine.some((x) => x.dict) ? mine : [{ id: '', title: DICT_SET, cards: [], dict: true, virtual: true }, ...mine];
+    const pick = (x) => `<li><label><input type="checkbox" data-set="${esc(x.id)}" ${x.lib ? `data-lib="${esc(x.lib)}"` : ''} ${x.cards.some((c) => c.h === h) ? 'checked' : ''}>
+        <span><b>${esc(x.title)}</b><small>${x.virtual ? 'Dibuat saat dicentang' : x.lib ? 'Bab ini ditambahkan saat dicentang' : `${x.cards.length} kartu`}</small></span></label></li>`;
+    // Each topic chapter: the added set, or the library entry (added when ticked).
+    const topic = (t) => S.library.filter((e) => e.group === t).map((e) => {
+      const have = S.decks.find((x) => x.src === e.id);
+      const title = e.title.replace(new RegExp(`^${t}\\s*·\\s*`), '');
+      return have ? { ...have, title } : { id: '', lib: e.id, title, cards: [] };
+    });
+    d.innerHTML = `<h2 id="sp-t">Simpan <span class="hz">${esc(zh(h, p))}</span> ke set</h2>
+      <p class="help" style="margin:0 0 10px">${py(p)} · ${esc(m.length > 70 ? `${m.slice(0, 70)}…` : m)}</p>
+      <div class="picks">
+        <h3>Set saya</h3><ul>${rows.map(pick).join('')}</ul>
+        ${TOPICS.map((t) => (topic(t).length ? `<h3>${t}</h3><ul>${topic(t).map(pick).join('')}</ul>` : '')).join('')}
+      </div>
+      <form class="newset" id="sp-new"><input id="sp-name" type="text" placeholder="Nama set baru" autocomplete="off" aria-label="Nama set baru"><button type="submit" class="btn">${icon('plus')} Buat</button></form>
+      <div class="row" style="justify-content:flex-end;margin-top:14px"><button type="button" class="btn primary" id="sp-done">Selesai</button></div>`;
+    d.querySelectorAll('[data-set]').forEach((cb) => cb.addEventListener('change', async () => {
+      let deck = S.decks.find((x) => x.id === cb.dataset.set);
+      if (!deck && cb.dataset.lib) {
+        const entry = S.library.find((e) => e.id === cb.dataset.lib);
+        cb.disabled = true;
+        try {
+          deck = S.decks.find((x) => x.src === entry.id) || deckFromFile(await fetchSet(entry));
+          if (!S.decks.includes(deck)) S.decks.push(deck);
+          S.removed = S.removed.filter((x) => x !== entry.id);
+        } catch (err) {
+          toast(`Bab ini gagal dimuat: ${err.message}`);
+          cb.checked = false; cb.disabled = false;
+          return;
+        }
+      }
+      if (!deck) {
+        deck = makeDeck(DICT_SET, [], { dict: true });
+        deck.desc = 'Kata yang disimpan dari Cari Kata.';
+        S.decks.push(deck);
+      }
+      keepIn(deck, h, p, m, cb.checked);
+      changed = true;
+      save();
+      toast(cb.checked ? `${h} disimpan di set “${deck.title}”.` : `${h} dihapus dari set “${deck.title}”.`);
+      draw();
+    }));
+    d.querySelector('#sp-new').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = d.querySelector('#sp-name').value.trim();
+      if (!name) { d.querySelector('#sp-name').focus(); return; }
+      const deck = makeDeck(name, []);
+      S.decks.push(deck);
+      keepIn(deck, h, p, m, true);
+      changed = true;
+      save();
+      toast(`Set “${name}” dibuat; ${h} disimpan di sana.`);
+      draw();
+    });
+    d.querySelector('#sp-done').addEventListener('click', () => d.close());
+  };
+  draw();
+  d.addEventListener('close', () => {
+    d.remove();
+    if (!changed) return;
+    const on = isKept(h);
+    $$('[data-keep]').filter((x) => x.dataset.keep === h && x.classList.contains('keep')).forEach((x) => {
+      x.setAttribute('aria-pressed', on);
+      x.innerHTML = icon(on ? 'check' : 'plus');
+      x.title = on ? 'Tersimpan sebagai kartu' : 'Simpan sebagai kartu';
+      x.setAttribute('aria-label', keepLabel(h, on));
+    });
+    dictReady = loadDict();
+    if (location.hash.startsWith('#word/')) dictReady.then(route);
+  });
+  // A tap on the dimmed backdrop closes the menu.
+  d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
+  document.body.append(d);
+  if (d.showModal) d.showModal(); else d.setAttribute('open', '');
+}
+app.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-keep]');
+  if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  keepMenu(b.dataset.keep, b.dataset.kp, b.dataset.km);
+});
+
+/* The full dictionary (CC-CEDICT, about 121,000 words, English meanings) for Cari and the word
+   page: web/cedict.txt, loaded the first time it is needed (about 3.7 MB compressed). */
+let CED = null; let CEDIX = null; let cedLoading = null;
+function loadCedict() {
+  cedLoading ||= fetch('cedict.txt').then((r) => (r.ok ? r.text() : Promise.reject(new Error(r.status))))
+    .then((t) => { CED = parseCedict(t); CEDIX = indexCedict(CED); })
+    .catch(() => { cedLoading = null; });
+  return cedLoading;
+}
 
 /* ---------- bacaan (graded readers) ---------- */
 
@@ -2210,8 +2338,8 @@ function gramQuizView(_, raw) {
 
 function searchView() {
   app.innerHTML = `${top('Cari Kata', { back: '#' })}<div class="page">
-    <div class="field"><label for="q">Hanzi, pinyin, atau arti</label><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Contoh: 学习, xuexi, xue2xi2, belajar" value="${esc(S.lastQuery || '')}"></div>
-    <p class="help">Pinyin boleh ditulis tanpa nada atau dengan angka nada. Hanzi tradisional juga bisa dipakai. Pencarian mencakup 5.400 kata HSK 1–6 dan kartu di set Anda.</p>
+    <div class="field"><label for="q">Hanzi, pinyin, atau arti (Indonesia/Inggris)</label><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Contoh: 学习, xuexi, xue2xi2, belajar" value="${esc(S.lastQuery || '')}"></div>
+    <p class="help">Pinyin boleh tanpa nada atau dengan angka nada; kalimat dipecah menjadi kata. Mencakup kata HSK, kartu Anda, dan ±120.000 kata CC-CEDICT. Kata bertanda <span class="tag">EN</span> berada di luar HSK dan artinya berbahasa Inggris.</p>
     <div id="res"></div></div>`;
   const input = $('#q');
   const run = () => {
@@ -2220,13 +2348,27 @@ function searchView() {
     S.lastQuery = q;
     if (!WORDS.length) { $('#res').innerHTML = '<p class="muted">Kamus sedang dimuat…</p>'; return; }
     if (!q.trim()) { $('#res').innerHTML = ''; return; }
-    const hits = searchWords(WORDS, simplified(q));
-    $('#res').innerHTML = hits.length ? `<h2 class="sub">${hits.length >= 60 ? '60 hasil teratas' : `${hits.length} hasil`}</h2><ul class="terms">${hits.map(wordRow).join('')}</ul>`
-      : `<div class="empty"><p>Tidak ada kata yang cocok dengan “${esc(q)}”.</p></div>`;
+    const sq = simplified(q).trim();
+    const same = (a, b) => a.h === b.h && a.p.normalize('NFC') === b.p.normalize('NFC');
+    const hits = searchWords(WORDS, sq, 60, CED).filter((w, i, all) => !w.own || !all.some((x, j) => j !== i && !x.own && same(x, w)));
+    // A sentence (or any hanzi that is not one word) is split into words.
+    const han = [...sq].filter(isHan).length;
+    const parts = han >= 2 && !DICT?.has(sq) && !CEDIX?.has(sq)
+      ? segment(sq, (w) => DICT?.has(w) || CEDIX?.has(w), 8).filter((x) => x.word || [...x.text].some(isHan)) : [];
+    const pieceRow = (x) => {
+      const own = WORDS.find((w) => w.h === x.text);
+      const e = own || CEDIX?.get(x.text)?.[0];
+      return e ? wordRow(e) : `<li><a class="wrow" href="${wordHref(x.text)}"><span class="h">${esc(zh(x.text))}</span><div class="m muted">Tidak ada di kamus</div></a></li>`;
+    };
+    const note = CED ? '' : '<p class="muted">Kamus lengkap (CC-CEDICT) sedang dimuat; hasil di luar HSK akan muncul sebentar lagi.</p>';
+    $('#res').innerHTML = (parts.length > 1 ? `<h2 class="sub">Kata dalam teks ini</h2><ul class="terms">${parts.map(pieceRow).join('')}</ul>` : '')
+      + (hits.length ? `<h2 class="sub">${hits.length >= 60 ? '60 hasil teratas' : `${hits.length} hasil`}</h2><ul class="terms">${hits.map(wordRow).join('')}</ul>`
+        : parts.length > 1 ? '' : `<div class="empty"><p>Tidak ada kata yang cocok dengan “${esc(q)}”.</p></div>`) + note;
   };
   let t = 0;
   input.addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 120); });
   dictReady.then(run);
+  loadCedict().then(run);
   loadTrad().then(() => { if ((tradOn() || /\p{Script=Han}/u.test(input.value))) run(); });
   run();
   if (!NATIVE || !input.value) input.focus();
@@ -3256,42 +3398,82 @@ async function loadInfo() {
 }
 // Ideographic description characters describe the layout, not a component.
 const IDC = /[⿰-⿿？]/u;
+/** A CC-CEDICT reading: pinyin, then its meanings as a numbered list (they are split by " / "). */
+const senses = (e, say) => {
+  const list = String(e.m).split(' / ').filter(Boolean);
+  return `<div class="senses"><div class="wl">${say ? sayBtn(e.h, 'icon plain', e.p) : ''}<b>${py(e.p)}</b></div>${list.length > 1 ? `<ol>${list.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>` : `<p>${esc(list[0] || '')}</p>`}</div>`;
+};
+// The word page has four tabs: meaning, hanzi, related words, example sentences from the readers.
+let wordTab = { h: '', tab: 'dict' };
 function wordView(_, raw) {
   const h = decodeURIComponent(raw || '');
+  if (wordTab.h !== h) wordTab = { h, tab: 'dict' };
+  const tab = wordTab.tab;
   const entries = WORDS.filter((w) => w.h === h);
   // Readings that differ only in tone marks (xuéshēng / xuésheng) are one line, as in the word popup.
-  const readings = (DICT?.get(h) || []).map(([p, m]) => ({ h, p, m }));
+  const ced = (CEDIX?.get(h) || []).filter((e) => e.h === h);
+  // Words outside the HSK list and the user's sets come from CC-CEDICT, with English meanings.
+  // A word only kept from the dictionary (set Kata dari kamus) still shows its CC-CEDICT entry.
+  const fromDict = DICT?.has(h) && !(entries.length && entries.every((w) => w.dict) && ced.length);
+  const readings = fromDict ? DICT.get(h).map(([p, m]) => ({ h, p, m })) : ced;
+  const english = fromDict ? ced : [];
+  const saved = isKept(h);
   const lib = entries.find((w) => w.deck && !w.own);
   const chapter = lib && S.library.find((e) => e.id === lib.deck);
   const owned = lib && S.decks.find((d) => d.src === lib.deck);
   const first = readings[0] || { h, p: '' };
   const chars = [...h].filter((ch) => /\p{Script=Han}/u.test(ch));
   const gloss = (ch) => {
-    const w = WORDS.find((x) => x.h === ch);
-    return w ? `<span class="p">${py(w.p)}</span> <span class="m">${esc(w.m)}</span>` : '';
+    const w = WORDS.find((x) => x.h === ch) || CEDIX?.get(ch)?.find((e) => e.h === ch);
+    return w ? `<span class="p">${py(w.p)}</span> <span class="m">${esc(w.m)}</span>${w.ced ? ' <span class="tag">EN</span>' : ''}` : '';
   };
   const charBlock = (ch) => {
     const [ids = '', radical = '', sem = '', pho = ''] = INFO?.[ch] || [];
     const parts = [...ids].filter((x) => !IDC.test(x) && x !== ch);
     const role = (x) => (x === sem ? 'makna' : x === pho ? 'bunyi' : x === radical ? 'radikal' : '');
     const rel = wordsWithChar(WORDS, ch, h, 12);
-    return `<div class="q charinfo"><div class="row" style="align-items:center;gap:14px"><span class="hz big1">${hz({ h: ch, p: WORDS.find((x) => x.h === ch)?.p || '' })}</span><div>${gloss(ch) || '<span class="muted">Belum ada di kamus sebagai kata tunggal.</span>'}
+    return `<div class="q charinfo"><div class="row" style="align-items:center;gap:14px"><a class="hz big1 plainlink" href="${wordHref(ch)}">${hz({ h: ch, p: WORDS.find((x) => x.h === ch)?.p || '' })}</a><div>${gloss(ch) || '<span class="muted">Belum ada di kamus sebagai kata tunggal.</span>'}
       ${radical ? `<div class="muted" style="font-size:14px">Radikal: <span class="hz">${esc(radical)}</span></div>` : ''}</div></div>
       ${parts.length ? `<div><h2>Komponen</h2><ul class="parts">${parts.map((x) => `<li><span class="pt"><span class="hz">${esc(x)}</span>${role(x) ? `<span class="tag">${role(x)}</span>` : ''}</span>${gloss(x) ? `<span>${gloss(x)}</span>` : ''}</li>`).join('')}</ul></div>` : ''}
       ${rel.length ? `<div><h2>Kata lain dengan <span class="hz">${esc(ch)}</span></h2><ul class="terms">${rel.map(wordRow).join('')}</ul></div>` : ''}</div>`;
   };
-  app.innerHTML = `${top(h, { kicker: 'Kata', back: '#search' })}<div class="page stack">
-    ${readings.length || !WORDS.length ? '' : '<p class="muted">Kata ini belum ada di kamus.</p>'}
+  const tabs = [['dict', 'Arti'], ['chars', 'Hanzi'], ['words', 'Kata'], ['sents', 'Contoh']];
+  const tabBar = `<div class="seg wtabs" role="tablist" aria-label="Bagian halaman kata">${tabs.map(([k, l]) => `<button type="button" role="tab" data-tab="${k}" aria-selected="${tab === k}">${l}</button>`).join('')}</div>`;
+  let pane = '';
+  if (tab === 'dict') {
+    pane = `${readings.length ? '' : !WORDS.length || !CED ? '<p class="muted">Kamus sedang dimuat…</p>' : '<p class="muted">Kata ini belum ada di kamus.</p>'}
     <div class="q worddet"><div class="hzbig hz">${hz(first)}</div>
-      ${readings.map((r) => `<div class="wl">${readings.length > 1 ? sayBtn(h, 'icon plain', r.p) : ''}<b>${py(r.p)}</b> ${esc(r.m)}</div>`).join('')}
+      ${readings.map((r) => (r.ced ? senses(r, readings.length > 1) : `<div class="wl">${readings.length > 1 ? sayBtn(h, 'icon plain', r.p) : ''}<b>${py(r.p)}</b> ${esc(r.m)}</div>`)).join('')}
       ${readings.length > 1 ? '<p class="help" style="text-align:center">Kata ini punya lebih dari satu bacaan. Ketuk ikon suara di samping bacaan yang ingin didengar.</p>' : ''}
       <div class="row" style="justify-content:center">${readings.length > 1 ? '' : sayBtn(h, 'btn', first.p)}${recBtns(h, readings.length === 1 ? first.p : '')}${lib ? `<span class="tag">${levelOf(lib.deck)}</span>` : ''}</div>
       ${chapter ? `<p class="help">Termasuk dalam <b>${esc(chapter.title)}</b>.</p>${owned ? `<a class="btn" href="#deck/${esc(owned.id)}">Buka bab ini</a>` : `<button type="button" class="btn primary" id="addch">Tambahkan bab ini</button>`}` : ''}
       ${entries.find((w) => w.ex) ? `<div class="ex">${exHtml(entries.find((w) => w.ex).ex)}</div>` : ''}
+      ${readings[0]?.ced ? '<p class="help">Kata di luar HSK. Arti bahasa Inggris dari CC-CEDICT.</p>' : ''}
+      ${readings.length ? `<button type="button" class="btn${saved ? '' : ' primary'}" data-keep="${esc(h)}" data-kp="${esc(first.p)}" data-km="${esc(readings.map((r) => r.m).join('; '))}" aria-haspopup="dialog">${icon(saved ? 'check' : 'plus')} ${saved ? 'Ubah set' : 'Simpan sebagai kartu'}</button>
+      ${saved ? `<p class="help">Tersimpan di ${setsWith(h).map((x) => `<a href="#deck/${esc(x.id)}"><b>${esc(x.title)}</b></a>`).join(', ')}.</p>` : ''}` : ''}
     </div>
-    ${chars.map(charBlock).join('')}
-    ${INFO ? '<p class="help">Data komponen: Make Me A Hanzi (LGPL). Peran “makna” dan “bunyi” hanya tersedia untuk sebagian hanzi.</p>' : ''}
-  </div>`;
+    ${english.length && !english.every((e) => readings.some((r) => r.m === e.m)) ? `<div class="q"><h2>Arti bahasa Inggris</h2>${english.map((e) => senses(e, false)).join('')}<p class="help">Sumber: CC-CEDICT (CC BY-SA 4.0).</p></div>` : ''}`;
+  } else if (tab === 'chars') {
+    pane = `${chars.map(charBlock).join('')}
+    ${INFO ? '<p class="help">Data komponen: Make Me A Hanzi (LGPL). Peran “makna” dan “bunyi” hanya tersedia untuk sebagian hanzi.</p>' : ''}`;
+  } else if (tab === 'words') {
+    const list = wordsContaining(WORDS, CED, h, 80);
+    pane = list.length ? `<h2 class="sub">Kata yang memuat <span class="hz">${esc(zh(h))}</span>: ${list.length}${list.length >= 80 ? '+' : ''}</h2><ul class="terms">${list.map(wordRow).join('')}</ul>${CED ? '' : '<p class="muted">Kamus lengkap sedang dimuat…</p>'}`
+      : `<div class="empty"><p>${CED ? 'Belum ada kata lain yang memuat kata ini.' : 'Kamus lengkap sedang dimuat…'}</p></div>`;
+  } else if (!READINGS) pane = '<p class="muted">Kalimat sedang dimuat…</p>';
+  else {
+    const list = sentencesWith(READINGS, h, 40);
+    const mark = (words) => words.map(([w]) => (w === h ? `<b class="hit">${esc(zh(w))}</b>` : esc(zh(w)))).join('');
+    const pin = (words) => words.map(([, p]) => p).join(' ').replace(/\s+([,.!?;:])/g, '$1');
+    pane = list.length ? `<h2 class="sub">${list.length >= 40 ? '40 kalimat pertama' : `${list.length} kalimat`} dari Bacaan</h2><ul class="sents">${list.map((x) => `<li class="q"><div class="hz sentline" lang="zh-CN">${mark(x.words)}</div><div class="expy">${esc(pin(x.words))}</div><div class="m">${esc(x.tr)}</div>
+      <div class="row">${sayBtn(x.zh, 'icon plain')}<a class="muted" href="#readp/${esc(x.id)}">${x.lv ? `HSK ${x.lv} · ` : ''}<span class="hz">${esc(zh(x.t))}</span></a></div></li>`).join('')}</ul>`
+      : '<div class="empty"><p>Kata ini belum muncul di bacaan bertingkat.</p></div>';
+  }
+  app.innerHTML = `${top(h, { kicker: 'Kata', back: '#search' })}<div class="page stack">${tabBar}${pane}</div>`;
+  $$('[data-tab]').forEach((b) => b.addEventListener('click', () => { wordTab.tab = b.dataset.tab; wordView(null, raw); window.scrollTo(0, 0); }));
+  // The tabs stay in view under the (sticky) header while a long list scrolls.
+  const bar = $('.wtabs'); const head = $('.top');
+  if (bar && head) bar.style.top = `${head.offsetHeight + 8}px`; // the 8px ring in the CSS hides what scrolls by
   $('#addch')?.addEventListener('click', async (e) => {
     e.currentTarget.disabled = true;
     try {
@@ -3306,6 +3488,8 @@ function wordView(_, raw) {
   // The dictionary and component data load in the background; draw again once they are here.
   if (!WORDS.length) dictReady.then(() => { if (location.hash === wordHref(h)) wordView(null, raw); });
   if (!INFO) loadInfo().then(() => { if (location.hash === wordHref(h)) wordView(null, raw); });
+  if (!CED) loadCedict().then(() => { if (CED && location.hash === wordHref(h)) wordView(null, raw); });
+  if (tab === 'sents' && !READINGS) loadReadings().then(() => { if (location.hash === wordHref(h)) wordView(null, raw); });
 }
 
 /* ---------- statistics ---------- */

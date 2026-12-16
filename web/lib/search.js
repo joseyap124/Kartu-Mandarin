@@ -11,9 +11,11 @@ const level = (w) => Number(/^hsk(\d)/.exec(w.deck || '')?.[1] || 9);
 
 /**
  * words: [{ h, p, m, deck }]. Returns the best matches first: exact before prefix before
- * "contains", lower HSK levels first among equals.
+ * "contains", lower HSK levels first among equals. extra: more entries (CC-CEDICT, see cedict.js),
+ * ranked after the HSK words among equals, most common first; a word already in words with the
+ * same reading is left out.
  */
-export function searchWords(words, query, limit = 60) {
+export function searchWords(words, query, limit = 60, extra = null) {
   const q = String(query || '').trim();
   if (!q) return [];
   const han = /\p{Script=Han}/u.test(q);
@@ -21,28 +23,52 @@ export function searchWords(words, query, limit = 60) {
   const qp = plainPy(q);
   const qt = hasTone(q) ? tonedPy(q) : '';
   const pyOk = /^[a-zü:\s'’0-5āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+$/i.test(q) && qp.length > 0;
+  const word = ql.length > 2 ? new RegExp(`\\b${ql.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`) : null;
+  const score = (w) => {
+    let sc = Infinity;
+    if (han) {
+      if (w.h === q || w.t === q) sc = 0;
+      else if (w.h.startsWith(q) || w.t?.startsWith(q)) sc = 1;
+      else if (w.h.includes(q) || w.t?.includes(q)) sc = 2;
+      return sc;
+    }
+    if (pyOk) {
+      const wp = w._pp ?? (w._pp = plainPy(w.p));
+      if (wp === qp || (wp.startsWith(qp) && wp.length > qp.length)) {
+        const wt = qt ? (w._tp ?? (w._tp = tonedPy(w.p))) : '';
+        if (!qt || wt.startsWith(qt)) sc = wp === qp ? (qt && wt === qt ? 0 : 0.5) : 2;
+      }
+    }
+    const m = w._ml ?? (w._ml = strip(String(w.m).toLowerCase()));
+    if (!m.includes(ql)) return sc;
+    // Words in brackets only qualify a meaning: "(computer) disk" is not "computer".
+    const parts = w._mp ?? (w._mp = m.replace(/\([^)]*\)/g, ' ').split(/\s*[,;/]\s*/).map((x) => x.trim().replace(/^to /, '')).filter(Boolean));
+    if (m === ql) sc = Math.min(sc, 0.25);
+    else if (parts.includes(ql)) sc = Math.min(sc, 0.5);
+    else if (parts.some((x) => x.startsWith(ql))) sc = Math.min(sc, 1.5);
+    else if (word && word.test(m)) sc = Math.min(sc, 3);
+    return sc;
+  };
   const hits = [];
   for (const w of words) {
-    let score = Infinity;
-    if (han) {
-      if (w.h === q) score = 0; else if (w.h.startsWith(q)) score = 1; else if (w.h.includes(q)) score = 2;
-    } else {
-      if (pyOk && (!qt || tonedPy(w.p).startsWith(qt))) {
-        const wp = plainPy(w.p);
-        if (wp === qp) score = qt && tonedPy(w.p) === qt ? 0 : 0.5;
-        else if (wp.startsWith(qp)) score = 2;
-      }
-      const m = strip(String(w.m).toLowerCase());
-      const parts = m.split(/\s*[,;()]\s*/).map((x) => x.trim()).filter(Boolean);
-      if (m === ql) score = Math.min(score, 0.25);
-      else if (parts.includes(ql)) score = Math.min(score, 0.5);
-      else if (parts.some((x) => x.startsWith(ql))) score = Math.min(score, 1.5);
-      else if (ql.length > 2 && new RegExp(`\\b${ql.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(m)) score = Math.min(score, 3);
+    const sc = score(w);
+    if (sc < Infinity) hits.push([sc, level(w), [...w.h].length, w]);
+  }
+  if (extra) {
+    // A CEDICT entry for a word the app already has stands for that word: an English search
+    // ("library") then finds 图书馆 with its Indonesian meaning.
+    const known = new Map(words.map((w) => [`${w.h}|${plainPy(w.p)}`, w]));
+    for (const w of extra) {
+      const sc = score(w);
+      if (sc === Infinity) continue;
+      const same = known.get(`${w.h}|${w._pp ?? (w._pp = plainPy(w.p))}`);
+      if (same) hits.push([sc, level(same), [...same.h].length, same]);
+      else hits.push([sc, 10, w.i, w]);
     }
-    if (score < Infinity) hits.push([score, level(w), [...w.h].length, w]);
   }
   hits.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]);
-  return hits.slice(0, limit).map((x) => x[3]);
+  const seen = new Set();
+  return hits.filter((x) => !seen.has(x[3]) && seen.add(x[3])).slice(0, limit).map((x) => x[3]);
 }
 
 /** Words (other than the word itself) that contain this hanzi, easiest level first. */
@@ -56,3 +82,43 @@ export function wordsWithChar(words, ch, self = '', limit = 24) {
 
 /** HSK level label from a set id like "hsk3-05", or ''. */
 export const levelOf = (deck) => (/^hsk(\d)/.exec(deck || '') ? `HSK ${/^hsk(\d)/.exec(deck)[1]}` : '');
+
+/**
+ * Words that contain the word h (not h itself): the app's words first, easiest level first, then
+ * CC-CEDICT entries (extra), most common first. One row per word.
+ */
+export function wordsContaining(words, extra, h, limit = 60) {
+  if (!h) return [];
+  const seen = new Set([h]);
+  const own = words.filter((w) => w.h.includes(h) && !seen.has(w.h) && seen.add(w.h))
+    .sort((a, b) => level(a) - level(b) || [...a.h].length - [...b.h].length);
+  const more = [];
+  for (const w of extra || []) {
+    if (own.length + more.length >= limit) break;
+    if (w.h.includes(h) && !seen.has(w.h) && seen.add(w.h)) more.push(w);
+  }
+  return [...own, ...more].slice(0, limit);
+}
+
+/**
+ * Example sentences that use the word h, from the graded readers (readings.json): a sentence
+ * counts when one of its words is h, or, for longer words, when its text contains h. Easiest
+ * level first. Returns [{ zh, words, tr, id, t, lv }].
+ */
+export function sentencesWith(readings, h, limit = 40) {
+  if (!h) return [];
+  const out = [];
+  const seen = new Set();
+  for (const r of [...(readings || [])].sort((a, b) => (a.lv || 9) - (b.lv || 9))) {
+    for (const para of r.ps || []) {
+      for (const [zh, words, tr] of para) {
+        if (seen.has(zh)) continue;
+        if (!(words || []).some(([w]) => w === h) && !([...h].length > 1 && zh.includes(h))) continue;
+        seen.add(zh);
+        out.push({ zh, words, tr, id: r.id, t: r.t, lv: r.lv });
+        if (out.length >= limit) return out;
+      }
+    }
+  }
+  return out;
+}

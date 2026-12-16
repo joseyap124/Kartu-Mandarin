@@ -165,9 +165,81 @@ test('search finds words by hanzi, toneless pinyin and meaning, then opens the w
   await page.locator('#res .wrow').first().click();
   await page.waitForSelector('.worddet');
   assert.match(await page.locator('.worddet').innerText(), /图书馆[\s\S]*túshūguǎn[\s\S]*HSK 3/);
+  await page.click('[data-tab=chars]');
   await page.waitForSelector('.parts');
   assert.match(await page.locator('.charinfo').first().innerText(), /Komponen[\s\S]*Kata lain dengan/);
   await shot(page, '15-word');
+  assert.deepEqual(errors, []);
+});
+
+test('the full dictionary: words outside HSK by pinyin and English, a sentence split into words, word tabs, save as card', async () => {
+  const { page, errors } = await open();
+  await page.goto(`${URL}#search`);
+  await page.fill('#q', 'tangping');
+  await page.waitForFunction(() => document.querySelector('#res')?.innerText.includes('躺平'), null, { timeout: 20000 });
+  assert.match(await page.locator('#res .terms li', { hasText: '躺平' }).innerText(), /tǎngpíng[\s\S]*EN[\s\S]*rat race/);
+  // English finds HSK words too, with their Indonesian meaning first.
+  await page.fill('#q', 'library');
+  await page.waitForFunction(() => document.querySelector('#res .terms li')?.innerText.includes('图书馆'));
+  assert.match(await page.locator('#res .terms li').first().innerText(), /HSK 3[\s\S]*perpustakaan/);
+  await page.fill('#q', '我今天想去图书馆看书');
+  await page.waitForFunction(() => /Kata dalam teks ini/.test(document.querySelector('#res')?.innerText || ''));
+  const parts = await page.locator('#res .terms').first().locator('.wrow .h').allInnerTexts();
+  assert.deepEqual(parts, ['我', '今天', '想', '去', '图书馆', '看书']);
+  await page.goto(`${URL}#word/${encodeURIComponent('内卷')}`);
+  await page.waitForSelector('.senses ol li');
+  assert.match(await page.locator('.worddet').innerText(), /nèijuǎn[\s\S]*rat race[\s\S]*Kata di luar HSK/);
+  // ＋ opens a menu of the user's own sets: tick one, or make a new set.
+  await page.locator('.worddet [data-keep]').click();
+  await page.waitForSelector('#setpick[open]');
+  const picks = await page.locator('#setpick .picks b').allInnerTexts();
+  assert.equal(picks[0], 'Kata dari kamus');
+  assert.ok(!picks.some((t) => /Bab \d/.test(t)), 'HSK chapter sets are not offered');
+  assert.deepEqual((await page.locator('#setpick .picks h3').allTextContents()), ['Set saya', 'Laboratorium', 'Permesinan']);
+  await page.locator('#setpick .picks label', { hasText: 'Kata dari kamus' }).click();
+  await page.locator('#setpick #sp-done').click();
+  await page.waitForFunction(() => /Tersimpan di Kata dari kamus/.test(document.querySelector('.worddet')?.innerText || ''));
+  const decks = () => page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.filter((d) => !d.src).map((d) => [d.title, d.cards.map((c) => c.h)]));
+  assert.deepEqual((await decks()).find(([t]) => t === 'Kata dari kamus'), ['Kata dari kamus', ['内卷']]);
+  // From the results: ＋ on 躺平, then a new set "Bahasa gaul".
+  await page.goto(`${URL}#search`);
+  await page.fill('#q', 'tangping');
+  await page.waitForFunction(() => document.querySelector('#res')?.innerText.includes('躺平'));
+  const tp = page.locator('#res li', { hasText: '躺平' }).first().locator('[data-keep]');
+  assert.equal(await tp.getAttribute('aria-pressed'), 'false');
+  await tp.click();
+  await page.waitForSelector('#setpick[open]');
+  await page.fill('#sp-name', 'Bahasa gaul');
+  await page.locator('#sp-new button').click();
+  await page.waitForFunction(() => document.querySelector('#setpick .picks')?.innerText.includes('Bahasa gaul'));
+  assert.ok(await page.locator('#setpick .picks label', { hasText: 'Bahasa gaul' }).locator('input').isChecked());
+  await page.keyboard.press('Escape');
+  await page.waitForFunction(() => !document.getElementById('setpick'));
+  assert.equal(await tp.getAttribute('aria-pressed'), 'true');
+  assert.deepEqual((await decks()).find(([t]) => t === 'Bahasa gaul'), ['Bahasa gaul', ['躺平']]);
+  // A topic chapter not added yet is added when ticked, with the word as the user's own card.
+  await tp.click();
+  await page.waitForSelector('#setpick[open]');
+  await page.locator('#setpick .picks label', { hasText: 'Keselamatan' }).first().click();
+  await page.waitForFunction(() => document.querySelector('#setpick .picks')?.innerText.match(/Keselamatan\s*\n?\s*\d+ kartu/));
+  await page.keyboard.press('Escape');
+  const lab = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.find((d) => d.src === 'lab-03'));
+  assert.ok(lab.cards.length > 5 && lab.cards.at(-1).h === '躺平' && !lab.cards.at(-1).src);
+  // The new set is an ordinary set: it opens in flashcards.
+  const gaul = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.find((d) => d.title === 'Bahasa gaul').id);
+  await page.goto(`${URL}#flash/${gaul}`);
+  await page.waitForSelector('#card');
+  assert.match(await page.locator('#card').innerText(), /躺平/);
+  // Tabs: related words and example sentences from the readers.
+  await page.goto(`${URL}#word/${encodeURIComponent('图书馆')}`);
+  await page.click('[data-tab=words]');
+  await page.waitForFunction(() => document.querySelector('.terms')?.innerText.includes('图书馆员'));
+  await page.click('[data-tab=sents]');
+  await page.waitForSelector('.sents li');
+  const first = await page.locator('.sents li').first();
+  assert.equal(await first.locator('.hit').first().innerText(), '图书馆');
+  assert.ok((await first.locator('.m').innerText()).length > 5, 'each sentence has its Indonesian translation');
+  await shot(page, '15b-word-sents');
   assert.deepEqual(errors, []);
 });
 
