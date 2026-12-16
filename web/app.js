@@ -1855,7 +1855,7 @@ function libraryView(_, __, keep = false) {
 let WORDS = [];
 const wordHref = (h) => `#word/${encodeURIComponent(h)}`;
 // The level (or EN) tag sits beside the pinyin, so on a narrow phone the meaning keeps its width.
-const wordTag = (w) => (levelOf(w.deck) ? levelOf(w.deck) : w.own && !w.dict ? 'Set Anda' : w.ced ? 'EN' : '');
+const wordTag = (w) => levelOf(w.deck) || (/^lab-/.test(w.deck) ? 'Lab' : /^mesin-/.test(w.deck) ? 'Mesin' : w.own && !w.dict ? 'Set Anda' : w.ced ? 'EN' : '');
 const wordRow = (w) => `<li><a class="wrow" href="${wordHref(w.h)}"><span class="h">${hz(w)}</span><span class="p">${py(w.p)}</span>${wordTag(w) ? ` <span class="tag wtag"${w.ced ? ' title="Arti bahasa Inggris dari CC-CEDICT"' : ''}>${wordTag(w)}</span>` : ''}<div class="m${w.ced ? ' clamp' : ''}">${esc(w.m)}</div></a>
   <div class="row keeprow">${sayBtn(w.h, undefined, w.p)}${keepBtn(w)}</div></li>`;
 
@@ -2349,8 +2349,7 @@ function searchView() {
     if (!WORDS.length) { $('#res').innerHTML = '<p class="muted">Kamus sedang dimuat…</p>'; return; }
     if (!q.trim()) { $('#res').innerHTML = ''; return; }
     const sq = simplified(q).trim();
-    const same = (a, b) => a.h === b.h && a.p.normalize('NFC') === b.p.normalize('NFC');
-    const hits = searchWords(WORDS, sq, 60, CED).filter((w, i, all) => !w.own || !all.some((x, j) => j !== i && !x.own && same(x, w)));
+    const hits = searchWords(WORDS, sq, 60, CED);
     // A sentence (or any hanzi that is not one word) is split into words.
     const han = [...sq].filter(isHan).length;
     const parts = han >= 2 && !DICT?.has(sq) && !CEDIX?.has(sq)

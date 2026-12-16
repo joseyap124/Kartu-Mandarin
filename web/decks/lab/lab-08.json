@@ -1,0 +1,148 @@
+{
+ "id": "lab-08",
+ "title": "Laboratorium · Analisis & mutu data",
+ "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "分析",
+   "p": "fēnxī",
+   "m": "analisis, menganalisis",
+   "ex": "我们要分析这个样品。 Wǒmen yào fēnxī zhège yàngpǐn. — Kita harus menganalisis sampel ini."
+  },
+  {
+   "id": "2",
+   "h": "成分",
+   "p": "chéngfèn",
+   "m": "komponen, kandungan",
+   "ex": "这种药的主要成分是什么？ Zhè zhǒng yào de zhǔyào chéngfèn shì shénme? — Apa kandungan utama obat ini?"
+  },
+  {
+   "id": "3",
+   "h": "定性",
+   "p": "dìngxìng",
+   "m": "kualitatif",
+   "ex": "定性分析只看有没有这种物质。 Dìngxìng fēnxī zhǐ kàn yǒu méiyǒu zhè zhǒng wùzhì. — Analisis kualitatif hanya melihat ada tidaknya zat ini."
+  },
+  {
+   "id": "4",
+   "h": "定量",
+   "p": "dìngliàng",
+   "m": "kuantitatif",
+   "ex": "定量分析要算出准确的含量。 Dìngliàng fēnxī yào suàn chū zhǔnquè de hánliàng. — Analisis kuantitatif harus menghitung kadar yang tepat."
+  },
+  {
+   "id": "5",
+   "h": "含量",
+   "p": "hánliàng",
+   "m": "kadar, kandungan",
+   "ex": "样品里铁的含量是百分之二。 Yàngpǐn li tiě de hánliàng shì bǎi fēn zhī èr. — Kadar besi dalam sampel adalah 2%."
+  },
+  {
+   "id": "6",
+   "h": "检测",
+   "p": "jiǎncè",
+   "m": "pengujian, mendeteksi",
+   "ex": "这台仪器可以检测很低的浓度。 Zhè tái yíqì kěyǐ jiǎncè hěn dī de nóngdù. — Alat ini dapat mendeteksi konsentrasi yang sangat rendah."
+  },
+  {
+   "id": "7",
+   "h": "色谱",
+   "p": "sèpǔ",
+   "m": "kromatografi",
+   "ex": "用色谱可以把混合物分开。 Yòng sèpǔ kěyǐ bǎ hùnhéwù fēnkāi. — Dengan kromatografi, campuran dapat dipisahkan."
+  },
+  {
+   "id": "8",
+   "h": "光谱",
+   "p": "guāngpǔ",
+   "m": "spektrum",
+   "ex": "每种元素都有自己的光谱。 Měi zhǒng yuánsù dōu yǒu zìjǐ de guāngpǔ. — Setiap unsur memiliki spektrumnya sendiri."
+  },
+  {
+   "id": "9",
+   "h": "分光光度计",
+   "p": "fēnguāng guāngdùjì",
+   "m": "spektrofotometer",
+   "ex": "用分光光度计测吸光度。 Yòng fēnguāng guāngdùjì cè xīguāngdù. — Ukur absorbansi dengan spektrofotometer."
+  },
+  {
+   "id": "10",
+   "h": "吸光度",
+   "p": "xīguāngdù",
+   "m": "absorbansi",
+   "ex": "浓度越高，吸光度越大。 Nóngdù yuè gāo, xīguāngdù yuè dà. — Semakin tinggi konsentrasi, semakin besar absorbansinya."
+  },
+  {
+   "id": "11",
+   "h": "标准曲线",
+   "p": "biāozhǔn qūxiàn",
+   "m": "kurva standar",
+   "ex": "先做标准曲线，再测样品。 Xiān zuò biāozhǔn qūxiàn, zài cè yàngpǐn. — Buat kurva standar dulu, lalu ukur sampelnya."
+  },
+  {
+   "id": "12",
+   "h": "标准溶液",
+   "p": "biāozhǔn róngyè",
+   "m": "larutan standar",
+   "ex": "标准溶液要放在冰箱里。 Biāozhǔn róngyè yào fàng zài bīngxiāng li. — Larutan standar harus disimpan di lemari es."
+  },
+  {
+   "id": "13",
+   "h": "空白试验",
+   "p": "kòngbái shìyàn",
+   "m": "uji blanko",
+   "ex": "空白试验每次都要做。 Kòngbái shìyàn měi cì dōu yào zuò. — Uji blanko harus dilakukan setiap kali."
+  },
+  {
+   "id": "14",
+   "h": "对照组",
+   "p": "duìzhàozǔ",
+   "m": "kelompok kontrol",
+   "ex": "对照组不加任何药。 Duìzhàozǔ bù jiā rènhé yào. — Kelompok kontrol tidak diberi obat apa pun."
+  },
+  {
+   "id": "15",
+   "h": "重复",
+   "p": "chóngfù",
+   "m": "mengulang, ulangan",
+   "ex": "这个实验要重复三次。 Zhège shíyàn yào chóngfù sān cì. — Percobaan ini harus diulang tiga kali."
+  },
+  {
+   "id": "16",
+   "h": "平均值",
+   "p": "píngjūnzhí",
+   "m": "nilai rata-rata",
+   "ex": "三次结果的平均值是五点二。 Sān cì jiéguǒ de píngjūnzhí shì wǔ diǎn èr. — Rata-rata dari tiga hasil adalah 5,2."
+  },
+  {
+   "id": "17",
+   "h": "标准偏差",
+   "p": "biāozhǔn piānchā",
+   "m": "simpangan baku",
+   "ex": "标准偏差越小，结果越稳定。 Biāozhǔn piānchā yuè xiǎo, jiéguǒ yuè wěndìng. — Semakin kecil simpangan baku, semakin stabil hasilnya."
+  },
+  {
+   "id": "18",
+   "h": "有效数字",
+   "p": "yǒuxiào shùzì",
+   "m": "angka penting",
+   "ex": "结果保留三位有效数字。 Jiéguǒ bǎoliú sān wèi yǒuxiào shùzì. — Hasilnya ditulis dengan tiga angka penting."
+  },
+  {
+   "id": "19",
+   "h": "灵敏度",
+   "p": "língmǐndù",
+   "m": "sensitivitas",
+   "ex": "这种方法的灵敏度很高。 Zhè zhǒng fāngfǎ de língmǐndù hěn gāo. — Sensitivitas metode ini sangat tinggi."
+  },
+  {
+   "id": "20",
+   "h": "峰",
+   "p": "fēng",
+   "m": "puncak (pada kromatogram)",
+   "ex": "图上有三个峰。 Tú shang yǒu sān ge fēng. — Ada tiga puncak pada grafik."
+  }
+ ]
+}

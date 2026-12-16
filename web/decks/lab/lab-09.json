@@ -1,0 +1,148 @@
+{
+ "id": "lab-09",
+ "title": "Laboratorium · Laporan & metode",
+ "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "实验报告",
+   "p": "shíyàn bàogào",
+   "m": "laporan praktikum",
+   "ex": "明天要交实验报告。 Míngtiān yào jiāo shíyàn bàogào. — Laporan praktikum harus dikumpulkan besok."
+  },
+  {
+   "id": "2",
+   "h": "目的",
+   "p": "mùdì",
+   "m": "tujuan",
+   "ex": "先写清楚实验的目的。 Xiān xiě qīngchu shíyàn de mùdì. — Tuliskan dulu tujuan percobaan dengan jelas."
+  },
+  {
+   "id": "3",
+   "h": "原理",
+   "p": "yuánlǐ",
+   "m": "prinsip (dasar teori)",
+   "ex": "做实验以前要懂它的原理。 Zuò shíyàn yǐqián yào dǒng tā de yuánlǐ. — Sebelum melakukan percobaan, pahami prinsipnya."
+  },
+  {
+   "id": "4",
+   "h": "步骤",
+   "p": "bùzhòu",
+   "m": "langkah, tahapan",
+   "ex": "请按照步骤一步一步做。 Qǐng ànzhào bùzhòu yí bù yí bù zuò. — Kerjakan langkah demi langkah sesuai prosedur."
+  },
+  {
+   "id": "5",
+   "h": "方法",
+   "p": "fāngfǎ",
+   "m": "metode, cara",
+   "ex": "这种方法又快又准。 Zhè zhǒng fāngfǎ yòu kuài yòu zhǔn. — Metode ini cepat dan akurat."
+  },
+  {
+   "id": "6",
+   "h": "假设",
+   "p": "jiǎshè",
+   "m": "hipotesis",
+   "ex": "实验结果证明了我们的假设。 Shíyàn jiéguǒ zhèngmíng le wǒmen de jiǎshè. — Hasil percobaan membuktikan hipotesis kami."
+  },
+  {
+   "id": "7",
+   "h": "变量",
+   "p": "biànliàng",
+   "m": "variabel",
+   "ex": "每次只改变一个变量。 Měi cì zhǐ gǎibiàn yí ge biànliàng. — Setiap kali, ubah satu variabel saja."
+  },
+  {
+   "id": "8",
+   "h": "现象",
+   "p": "xiànxiàng",
+   "m": "gejala yang teramati",
+   "ex": "请把看到的现象写下来。 Qǐng bǎ kàndào de xiànxiàng xiě xiàlai. — Tuliskan gejala yang kamu lihat."
+  },
+  {
+   "id": "9",
+   "h": "数据",
+   "p": "shùjù",
+   "m": "data",
+   "ex": "数据要记在表格里。 Shùjù yào jì zài biǎogé li. — Data harus dicatat di dalam tabel."
+  },
+  {
+   "id": "10",
+   "h": "表格",
+   "p": "biǎogé",
+   "m": "tabel",
+   "ex": "我做了一个表格来比较结果。 Wǒ zuò le yí ge biǎogé lái bǐjiào jiéguǒ. — Saya membuat tabel untuk membandingkan hasilnya."
+  },
+  {
+   "id": "11",
+   "h": "图表",
+   "p": "túbiǎo",
+   "m": "grafik, diagram",
+   "ex": "用图表更容易看出变化。 Yòng túbiǎo gèng róngyì kàn chū biànhuà. — Perubahan lebih mudah dilihat dengan grafik."
+  },
+  {
+   "id": "12",
+   "h": "计算",
+   "p": "jìsuàn",
+   "m": "menghitung",
+   "ex": "请计算溶液的浓度。 Qǐng jìsuàn róngyè de nóngdù. — Hitunglah konsentrasi larutan."
+  },
+  {
+   "id": "13",
+   "h": "公式",
+   "p": "gōngshì",
+   "m": "rumus",
+   "ex": "用这个公式可以算出密度。 Yòng zhège gōngshì kěyǐ suàn chū mìdù. — Dengan rumus ini, massa jenis dapat dihitung."
+  },
+  {
+   "id": "14",
+   "h": "单位",
+   "p": "dānwèi",
+   "m": "satuan",
+   "ex": "别忘了写单位。 Bié wàng le xiě dānwèi. — Jangan lupa menulis satuannya."
+  },
+  {
+   "id": "15",
+   "h": "结果",
+   "p": "jiéguǒ",
+   "m": "hasil",
+   "ex": "两个组的结果不一样。 Liǎng ge zǔ de jiéguǒ bù yíyàng. — Hasil kedua kelompok berbeda."
+  },
+  {
+   "id": "16",
+   "h": "准确",
+   "p": "zhǔnquè",
+   "m": "akurat, tepat",
+   "ex": "这次的数据很准确。 Zhè cì de shùjù hěn zhǔnquè. — Data kali ini sangat akurat."
+  },
+  {
+   "id": "17",
+   "h": "讨论",
+   "p": "tǎolùn",
+   "m": "pembahasan, berdiskusi",
+   "ex": "讨论部分要说明误差的原因。 Tǎolùn bùfen yào shuōmíng wùchā de yuányīn. — Bagian pembahasan harus menjelaskan penyebab galat."
+  },
+  {
+   "id": "18",
+   "h": "结论",
+   "p": "jiélùn",
+   "m": "kesimpulan",
+   "ex": "最后写出实验的结论。 Zuìhòu xiě chū shíyàn de jiélùn. — Terakhir, tuliskan kesimpulan percobaan."
+  },
+  {
+   "id": "19",
+   "h": "参考文献",
+   "p": "cānkǎo wénxiàn",
+   "m": "daftar pustaka",
+   "ex": "报告最后要列出参考文献。 Bàogào zuìhòu yào liè chū cānkǎo wénxiàn. — Di akhir laporan harus dicantumkan daftar pustaka."
+  },
+  {
+   "id": "20",
+   "h": "预习",
+   "p": "yùxí",
+   "m": "mempelajari materi sebelumnya",
+   "ex": "上实验课以前要先预习。 Shàng shíyàn kè yǐqián yào xiān yùxí. — Sebelum praktikum, pelajari materinya terlebih dahulu."
+  }
+ ]
+}

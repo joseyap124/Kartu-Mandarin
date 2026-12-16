@@ -1,0 +1,148 @@
+{
+ "id": "mesin-10",
+ "title": "Permesinan · Produksi & gudang",
+ "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "生产线",
+   "p": "shēngchǎnxiàn",
+   "m": "lini produksi",
+   "ex": "这条生产线一天能做五百件。 Zhè tiáo shēngchǎnxiàn yì tiān néng zuò wǔbǎi jiàn. — Lini produksi ini dapat membuat 500 buah per hari."
+  },
+  {
+   "id": "2",
+   "h": "工序",
+   "p": "gōngxù",
+   "m": "tahap proses",
+   "ex": "这个零件要经过五道工序。 Zhège língjiàn yào jīngguò wǔ dào gōngxù. — Komponen ini harus melalui lima tahap proses."
+  },
+  {
+   "id": "3",
+   "h": "工件",
+   "p": "gōngjiàn",
+   "m": "benda kerja",
+   "ex": "把工件夹紧再开机。 Bǎ gōngjiàn jiā jǐn zài kāijī. — Jepit benda kerja dengan kuat sebelum menyalakan mesin."
+  },
+  {
+   "id": "4",
+   "h": "产量",
+   "p": "chǎnliàng",
+   "m": "hasil produksi",
+   "ex": "这个月的产量比上个月高。 Zhège yuè de chǎnliàng bǐ shàng ge yuè gāo. — Hasil produksi bulan ini lebih tinggi daripada bulan lalu."
+  },
+  {
+   "id": "5",
+   "h": "质检",
+   "p": "zhìjiǎn",
+   "m": "pemeriksaan mutu (QC)",
+   "ex": "每个零件都要经过质检。 Měi ge língjiàn dōu yào jīngguò zhìjiǎn. — Setiap komponen harus melalui pemeriksaan mutu."
+  },
+  {
+   "id": "6",
+   "h": "合格",
+   "p": "hégé",
+   "m": "memenuhi syarat, lolos",
+   "ex": "这批产品全部合格。 Zhè pī chǎnpǐn quánbù hégé. — Seluruh produk batch ini lolos."
+  },
+  {
+   "id": "7",
+   "h": "不合格",
+   "p": "bù hégé",
+   "m": "tidak memenuhi syarat",
+   "ex": "不合格的零件放在红箱子里。 Bù hégé de língjiàn fàng zài hóng xiāngzi li. — Komponen yang tidak lolos ditaruh di kotak merah."
+  },
+  {
+   "id": "8",
+   "h": "返工",
+   "p": "fǎngōng",
+   "m": "pengerjaan ulang (rework)",
+   "ex": "尺寸不对，这些要返工。 Chǐcùn bú duì, zhèxiē yào fǎngōng. — Ukurannya salah, ini harus dikerjakan ulang."
+  },
+  {
+   "id": "9",
+   "h": "废品",
+   "p": "fèipǐn",
+   "m": "produk cacat (scrap)",
+   "ex": "今天的废品太多了。 Jīntiān de fèipǐn tài duō le. — Produk cacat hari ini terlalu banyak."
+  },
+  {
+   "id": "10",
+   "h": "订单",
+   "p": "dìngdān",
+   "m": "pesanan (order)",
+   "ex": "我们接到了一个大订单。 Wǒmen jiēdào le yí ge dà dìngdān. — Kami menerima pesanan besar."
+  },
+  {
+   "id": "11",
+   "h": "交货",
+   "p": "jiāohuò",
+   "m": "menyerahkan barang (pengiriman)",
+   "ex": "下星期五必须交货。 Xià xīngqīwǔ bìxū jiāohuò. — Barang harus diserahkan Jumat depan."
+  },
+  {
+   "id": "12",
+   "h": "仓库",
+   "p": "cāngkù",
+   "m": "gudang",
+   "ex": "把成品送到仓库。 Bǎ chéngpǐn sòng dào cāngkù. — Kirim produk jadi ke gudang."
+  },
+  {
+   "id": "13",
+   "h": "成品",
+   "p": "chéngpǐn",
+   "m": "produk jadi",
+   "ex": "成品要包装好再出厂。 Chéngpǐn yào bāozhuāng hǎo zài chūchǎng. — Produk jadi harus dikemas dengan baik sebelum keluar pabrik."
+  },
+  {
+   "id": "14",
+   "h": "原材料",
+   "p": "yuáncáiliào",
+   "m": "bahan baku",
+   "ex": "原材料不够了，要快点订。 Yuáncáiliào bú gòu le, yào kuài diǎn dìng. — Bahan baku kurang, harus segera dipesan."
+  },
+  {
+   "id": "15",
+   "h": "叉车",
+   "p": "chāchē",
+   "m": "forklift",
+   "ex": "用叉车把箱子搬到车上。 Yòng chāchē bǎ xiāngzi bān dào chē shang. — Pindahkan kotak ke truk dengan forklift."
+  },
+  {
+   "id": "16",
+   "h": "吊车",
+   "p": "diàochē",
+   "m": "derek (crane)",
+   "ex": "这台机器太重，要用吊车。 Zhè tái jīqì tài zhòng, yào yòng diàochē. — Mesin ini terlalu berat, harus memakai derek."
+  },
+  {
+   "id": "17",
+   "h": "托盘",
+   "p": "tuōpán",
+   "m": "palet",
+   "ex": "一个托盘放四十箱。 Yí ge tuōpán fàng sìshí xiāng. — Satu palet memuat empat puluh kotak."
+  },
+  {
+   "id": "18",
+   "h": "换班",
+   "p": "huànbān",
+   "m": "ganti sif",
+   "ex": "我们晚上八点换班。 Wǒmen wǎnshang bā diǎn huànbān. — Kami ganti sif pukul delapan malam."
+  },
+  {
+   "id": "19",
+   "h": "加班",
+   "p": "jiābān",
+   "m": "lembur",
+   "ex": "订单太多，这个星期要加班。 Dìngdān tài duō, zhège xīngqī yào jiābān. — Pesanan terlalu banyak, minggu ini harus lembur."
+  },
+  {
+   "id": "20",
+   "h": "班长",
+   "p": "bānzhǎng",
+   "m": "kepala regu",
+   "ex": "有问题先找班长。 Yǒu wèntí xiān zhǎo bānzhǎng. — Jika ada masalah, temui kepala regu dulu."
+  }
+ ]
+}

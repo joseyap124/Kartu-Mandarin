@@ -871,11 +871,11 @@ test('suara: a word is played from the recording of its own pinyin (只 zhī ≠
   await page.close();
 });
 
-test('laboratorium: six sets in their own group, glassware with pictures, traditional words composed', async () => {
+test('laboratorium: twelve sets in their own group, glassware with pictures, traditional words composed', async () => {
   const { page, errors } = await open();
   await page.goto(`${URL}#library`);
   const g = page.locator('details[data-group="Laboratorium"]');
-  assert.match(await g.locator('summary').innerText(), /6 set/);
+  assert.match(await g.locator('summary').innerText(), /12 set/);
   assert.equal(await g.locator('.fmark').innerText(), '验');
   await g.locator('summary').click();
   await g.locator('[data-add]').first().click();

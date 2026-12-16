@@ -2015,6 +2015,61 @@
    "mark": "修"
   },
   {
+   "id": "mesin-06",
+   "file": "mesin/mesin-06.json",
+   "title": "Permesinan · Listrik & kendali",
+   "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+   "count": 21,
+   "rev": 1,
+   "auto": false,
+   "group": "Permesinan",
+   "mark": "电"
+  },
+  {
+   "id": "mesin-07",
+   "file": "mesin/mesin-07.json",
+   "title": "Permesinan · Hidrolik & pneumatik",
+   "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Permesinan",
+   "mark": "压"
+  },
+  {
+   "id": "mesin-08",
+   "file": "mesin/mesin-08.json",
+   "title": "Permesinan · Material",
+   "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Permesinan",
+   "mark": "钢"
+  },
+  {
+   "id": "mesin-09",
+   "file": "mesin/mesin-09.json",
+   "title": "Permesinan · Gambar teknik & ukuran",
+   "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Permesinan",
+   "mark": "图"
+  },
+  {
+   "id": "mesin-10",
+   "file": "mesin/mesin-10.json",
+   "title": "Permesinan · Produksi & gudang",
+   "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Permesinan",
+   "mark": "产"
+  },
+  {
    "id": "lab-01",
    "file": "lab/lab-01.json",
    "title": "Laboratorium · Alat gelas & dasar",
@@ -2079,6 +2134,72 @@
    "auto": false,
    "group": "Laboratorium",
    "mark": "氧"
+  },
+  {
+   "id": "lab-07",
+   "file": "lab/lab-07.json",
+   "title": "Laboratorium · Biologi & mikrobiologi",
+   "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+   "count": 21,
+   "rev": 1,
+   "auto": false,
+   "group": "Laboratorium",
+   "mark": "菌"
+  },
+  {
+   "id": "lab-08",
+   "file": "lab/lab-08.json",
+   "title": "Laboratorium · Analisis & mutu data",
+   "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Laboratorium",
+   "mark": "谱"
+  },
+  {
+   "id": "lab-09",
+   "file": "lab/lab-09.json",
+   "title": "Laboratorium · Laporan & metode",
+   "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Laboratorium",
+   "mark": "报"
+  },
+  {
+   "id": "lab-10",
+   "file": "lab/lab-10.json",
+   "title": "Laboratorium · Kimia organik & bahan",
+   "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Laboratorium",
+   "mark": "醇"
+  },
+  {
+   "id": "lab-11",
+   "file": "lab/lab-11.json",
+   "title": "Laboratorium · Fisika",
+   "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Laboratorium",
+   "mark": "电"
+  },
+  {
+   "id": "lab-12",
+   "file": "lab/lab-12.json",
+   "title": "Laboratorium · Pengelolaan laboratorium",
+   "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Laboratorium",
+   "mark": "柜"
   }
  ]
 }

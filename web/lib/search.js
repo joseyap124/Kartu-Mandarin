@@ -7,7 +7,8 @@ const strip = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').normaliz
 export const plainPy = (s) => strip(String(s).toLowerCase().replace(/[ǖǘǚǜü]/g, 'v')).replace(/[\s'’\-·.,!?0-5]/g, '');
 const tonedPy = (s) => numToMark(String(s).toLowerCase()).normalize('NFC').replace(/[\s'’\-·.,!?]/g, '');
 const hasTone = (s) => /[0-5]|[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/i.test(s);
-const level = (w) => Number(/^hsk(\d)/.exec(w.deck || '')?.[1] || 9);
+// HSK levels first, then the topic sets (Laboratorium, Permesinan), then the user's own sets.
+const level = (w) => Number(/^hsk(\d)/.exec(w.deck || '')?.[1] || (/^(lab|mesin)-/.test(w.deck || '') ? 7 : 9));
 
 /**
  * words: [{ h, p, m, deck }]. Returns the best matches first: exact before prefix before
@@ -67,8 +68,11 @@ export function searchWords(words, query, limit = 60, extra = null) {
     }
   }
   hits.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]);
+  // One row per word and reading: the same word in an HSK chapter, a topic set and the user's own
+  // set (or in two sets) is shown once, from the source ranked first.
   const seen = new Set();
-  return hits.filter((x) => !seen.has(x[3]) && seen.add(x[3])).slice(0, limit).map((x) => x[3]);
+  const key = (w) => `${w.h}|${w._tp ?? (w._tp = tonedPy(w.p))}`;
+  return hits.filter((x) => !seen.has(key(x[3])) && seen.add(key(x[3]))).slice(0, limit).map((x) => x[3]);
 }
 
 /** Words (other than the word itself) that contain this hanzi, easiest level first. */

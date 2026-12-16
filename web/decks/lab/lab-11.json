@@ -1,0 +1,148 @@
+{
+ "id": "lab-11",
+ "title": "Laboratorium · Fisika",
+ "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "物理",
+   "p": "wùlǐ",
+   "m": "fisika",
+   "ex": "今天的物理实验是测电阻。 Jīntiān de wùlǐ shíyàn shì cè diànzǔ. — Praktikum fisika hari ini mengukur hambatan."
+  },
+  {
+   "id": "2",
+   "h": "电流",
+   "p": "diànliú",
+   "m": "arus listrik",
+   "ex": "电流的单位是安培。 Diànliú de dānwèi shì ānpéi. — Satuan arus listrik adalah ampere."
+  },
+  {
+   "id": "3",
+   "h": "电压",
+   "p": "diànyā",
+   "m": "tegangan",
+   "ex": "这节电池的电压是一点五伏。 Zhè jié diànchí de diànyā shì yī diǎn wǔ fú. — Tegangan baterai ini 1,5 volt."
+  },
+  {
+   "id": "4",
+   "h": "电阻",
+   "p": "diànzǔ",
+   "m": "hambatan, resistor",
+   "ex": "电阻越大，电流越小。 Diànzǔ yuè dà, diànliú yuè xiǎo. — Semakin besar hambatan, semakin kecil arusnya."
+  },
+  {
+   "id": "5",
+   "h": "电路",
+   "p": "diànlù",
+   "m": "rangkaian listrik",
+   "ex": "先检查电路有没有接好。 Xiān jiǎnchá diànlù yǒu méiyǒu jiē hǎo. — Periksa dulu apakah rangkaian sudah tersambung dengan benar."
+  },
+  {
+   "id": "6",
+   "h": "电池",
+   "p": "diànchí",
+   "m": "baterai",
+   "ex": "电池没电了，换一节新的。 Diànchí méi diàn le, huàn yì jié xīn de. — Baterainya habis, ganti dengan yang baru."
+  },
+  {
+   "id": "7",
+   "h": "导线",
+   "p": "dǎoxiàn",
+   "m": "kabel penghantar",
+   "ex": "用导线把灯泡和电池连起来。 Yòng dǎoxiàn bǎ dēngpào hé diànchí lián qǐlai. — Hubungkan bola lampu dan baterai dengan kabel."
+  },
+  {
+   "id": "8",
+   "h": "万用表",
+   "p": "wànyòngbiǎo",
+   "m": "multimeter",
+   "ex": "用万用表测一下电压。 Yòng wànyòngbiǎo cè yíxià diànyā. — Ukur tegangannya dengan multimeter."
+  },
+  {
+   "id": "9",
+   "h": "示波器",
+   "p": "shìbōqì",
+   "m": "osiloskop",
+   "ex": "示波器上可以看到波形。 Shìbōqì shang kěyǐ kàndào bōxíng. — Bentuk gelombang terlihat pada osiloskop."
+  },
+  {
+   "id": "10",
+   "h": "磁铁",
+   "p": "cítiě",
+   "m": "magnet",
+   "ex": "磁铁能吸住铁钉。 Cítiě néng xī zhù tiědīng. — Magnet bisa menarik paku besi."
+  },
+  {
+   "id": "11",
+   "h": "透镜",
+   "p": "tòujìng",
+   "m": "lensa",
+   "ex": "透镜可以把光聚在一点。 Tòujìng kěyǐ bǎ guāng jù zài yì diǎn. — Lensa dapat memusatkan cahaya pada satu titik."
+  },
+  {
+   "id": "12",
+   "h": "光源",
+   "p": "guāngyuán",
+   "m": "sumber cahaya",
+   "ex": "打开光源，再调透镜。 Dǎkāi guāngyuán, zài tiáo tòujìng. — Nyalakan sumber cahaya, lalu atur lensanya."
+  },
+  {
+   "id": "13",
+   "h": "频率",
+   "p": "pínlǜ",
+   "m": "frekuensi",
+   "ex": "这个声音的频率很高。 Zhège shēngyīn de pínlǜ hěn gāo. — Frekuensi suara ini sangat tinggi."
+  },
+  {
+   "id": "14",
+   "h": "压强",
+   "p": "yāqiáng",
+   "m": "tekanan (fisika)",
+   "ex": "水越深，压强越大。 Shuǐ yuè shēn, yāqiáng yuè dà. — Semakin dalam air, semakin besar tekanannya."
+  },
+  {
+   "id": "15",
+   "h": "重力",
+   "p": "zhònglì",
+   "m": "gaya berat, gravitasi",
+   "ex": "苹果因为重力掉到地上。 Píngguǒ yīnwèi zhònglì diào dào dì shang. — Apel jatuh ke tanah karena gravitasi."
+  },
+  {
+   "id": "16",
+   "h": "摩擦力",
+   "p": "mócālì",
+   "m": "gaya gesek",
+   "ex": "地面越粗糙，摩擦力越大。 Dìmiàn yuè cūcāo, mócālì yuè dà. — Semakin kasar permukaan, semakin besar gaya geseknya."
+  },
+  {
+   "id": "17",
+   "h": "速度",
+   "p": "sùdù",
+   "m": "kecepatan",
+   "ex": "小车的速度越来越快。 Xiǎochē de sùdù yuè lái yuè kuài. — Kecepatan troli makin lama makin cepat."
+  },
+  {
+   "id": "18",
+   "h": "能量",
+   "p": "néngliàng",
+   "m": "energi",
+   "ex": "能量不会消失，只会转化。 Néngliàng bú huì xiāoshī, zhǐ huì zhuǎnhuà. — Energi tidak hilang, hanya berubah bentuk."
+  },
+  {
+   "id": "19",
+   "h": "杠杆",
+   "p": "gànggǎn",
+   "m": "tuas, pengungkit",
+   "ex": "用杠杆可以轻松地抬起重物。 Yòng gànggǎn kěyǐ qīngsōng de tái qǐ zhòngwù. — Dengan tuas, benda berat dapat diangkat dengan mudah."
+  },
+  {
+   "id": "20",
+   "h": "弹簧秤",
+   "p": "tánhuángchèng",
+   "m": "neraca pegas",
+   "ex": "用弹簧秤测拉力。 Yòng tánhuángchèng cè lālì. — Ukur gaya tarik dengan neraca pegas."
+  }
+ ]
+}

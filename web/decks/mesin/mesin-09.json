@@ -1,0 +1,148 @@
+{
+ "id": "mesin-09",
+ "title": "Permesinan · Gambar teknik & ukuran",
+ "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "尺寸",
+   "p": "chǐcùn",
+   "m": "ukuran, dimensi",
+   "ex": "图纸上的尺寸都是毫米。 Túzhǐ shang de chǐcùn dōu shì háomǐ. — Semua ukuran pada gambar dalam milimeter."
+  },
+  {
+   "id": "2",
+   "h": "毫米",
+   "p": "háomǐ",
+   "m": "milimeter",
+   "ex": "孔的直径是十毫米。 Kǒng de zhíjìng shì shí háomǐ. — Diameter lubangnya sepuluh milimeter."
+  },
+  {
+   "id": "3",
+   "h": "直径",
+   "p": "zhíjìng",
+   "m": "diameter",
+   "ex": "量一下这根轴的直径。 Liáng yíxià zhè gēn zhóu de zhíjìng. — Ukur diameter poros ini."
+  },
+  {
+   "id": "4",
+   "h": "半径",
+   "p": "bànjìng",
+   "m": "jari-jari",
+   "ex": "这个圆的半径是二十毫米。 Zhège yuán de bànjìng shì èrshí háomǐ. — Jari-jari lingkaran ini 20 milimeter."
+  },
+  {
+   "id": "5",
+   "h": "厚度",
+   "p": "hòudù",
+   "m": "ketebalan",
+   "ex": "钢板的厚度不一样。 Gāngbǎn de hòudù bù yíyàng. — Ketebalan pelat bajanya tidak sama."
+  },
+  {
+   "id": "6",
+   "h": "长度",
+   "p": "chángdù",
+   "m": "panjang",
+   "ex": "这根管子的长度不够。 Zhè gēn guǎnzi de chángdù bú gòu. — Panjang pipa ini tidak cukup."
+  },
+  {
+   "id": "7",
+   "h": "角度",
+   "p": "jiǎodù",
+   "m": "sudut",
+   "ex": "把角度调到四十五度。 Bǎ jiǎodù tiáo dào sìshíwǔ dù. — Atur sudutnya ke 45 derajat."
+  },
+  {
+   "id": "8",
+   "h": "比例",
+   "p": "bǐlì",
+   "m": "skala, perbandingan",
+   "ex": "这张图的比例是一比二。 Zhè zhāng tú de bǐlì shì yī bǐ èr. — Skala gambar ini satu banding dua."
+  },
+  {
+   "id": "9",
+   "h": "视图",
+   "p": "shìtú",
+   "m": "tampak (proyeksi)",
+   "ex": "零件图一般有三个视图。 Língjiàntú yìbān yǒu sān ge shìtú. — Gambar komponen biasanya memiliki tiga tampak."
+  },
+  {
+   "id": "10",
+   "h": "剖视图",
+   "p": "pōushìtú",
+   "m": "gambar potongan",
+   "ex": "看剖视图才能看清里面的结构。 Kàn pōushìtú cái néng kàn qīng lǐmiàn de jiégòu. — Struktur bagian dalam baru terlihat jelas pada gambar potongan."
+  },
+  {
+   "id": "11",
+   "h": "结构",
+   "p": "jiégòu",
+   "m": "struktur, konstruksi",
+   "ex": "这台机器的结构很简单。 Zhè tái jīqì de jiégòu hěn jiǎndān. — Konstruksi mesin ini sangat sederhana."
+  },
+  {
+   "id": "12",
+   "h": "孔",
+   "p": "kǒng",
+   "m": "lubang",
+   "ex": "在钢板上钻四个孔。 Zài gāngbǎn shang zuàn sì ge kǒng. — Bor empat lubang di pelat baja."
+  },
+  {
+   "id": "13",
+   "h": "螺纹",
+   "p": "luówén",
+   "m": "ulir",
+   "ex": "螺纹坏了，螺母拧不进去。 Luówén huài le, luómǔ nǐng bu jìnqu. — Ulirnya rusak, mur tidak bisa masuk."
+  },
+  {
+   "id": "14",
+   "h": "圆角",
+   "p": "yuánjiǎo",
+   "m": "sudut bulat (fillet)",
+   "ex": "锋利的边要做成圆角。 Fēnglì de biān yào zuò chéng yuánjiǎo. — Tepi yang tajam harus dibuat membulat."
+  },
+  {
+   "id": "15",
+   "h": "表面粗糙度",
+   "p": "biǎomiàn cūcāodù",
+   "m": "kekasaran permukaan",
+   "ex": "这个面对表面粗糙度的要求很高。 Zhège miàn duì biǎomiàn cūcāodù de yāoqiú hěn gāo. — Persyaratan kekasaran permukaan bidang ini sangat tinggi."
+  },
+  {
+   "id": "16",
+   "h": "标注",
+   "p": "biāozhù",
+   "m": "mencantumkan (ukuran, keterangan)",
+   "ex": "图上没有标注这个尺寸。 Tú shang méiyǒu biāozhù zhège chǐcùn. — Ukuran ini tidak dicantumkan pada gambar."
+  },
+  {
+   "id": "17",
+   "h": "中心线",
+   "p": "zhōngxīnxiàn",
+   "m": "garis sumbu",
+   "ex": "先画中心线，再画圆。 Xiān huà zhōngxīnxiàn, zài huà yuán. — Gambar garis sumbu dulu, lalu gambar lingkaran."
+  },
+  {
+   "id": "18",
+   "h": "偏差",
+   "p": "piānchā",
+   "m": "penyimpangan, deviasi",
+   "ex": "实际尺寸和图纸有偏差。 Shíjì chǐcùn hé túzhǐ yǒu piānchā. — Ukuran aktual menyimpang dari gambar."
+  },
+  {
+   "id": "19",
+   "h": "配合",
+   "p": "pèihé",
+   "m": "suaian (fit)",
+   "ex": "轴和孔的配合太紧了。 Zhóu hé kǒng de pèihé tài jǐn le. — Suaian poros dan lubang terlalu sesak."
+  },
+  {
+   "id": "20",
+   "h": "画图",
+   "p": "huàtú",
+   "m": "menggambar (teknik)",
+   "ex": "他用电脑画图。 Tā yòng diànnǎo huàtú. — Dia menggambar dengan komputer."
+  }
+ ]
+}

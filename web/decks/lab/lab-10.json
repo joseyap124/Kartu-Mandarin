@@ -1,0 +1,148 @@
+{
+ "id": "lab-10",
+ "title": "Laboratorium · Kimia organik & bahan",
+ "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "有机物",
+   "p": "yǒujīwù",
+   "m": "senyawa organik",
+   "ex": "大部分有机物都含有碳。 Dà bùfen yǒujīwù dōu hányǒu tàn. — Sebagian besar senyawa organik mengandung karbon."
+  },
+  {
+   "id": "2",
+   "h": "无机物",
+   "p": "wújīwù",
+   "m": "senyawa anorganik",
+   "ex": "水和盐是两种无机物。 Shuǐ hé yán shì liǎng zhǒng wújīwù. — Air dan garam adalah dua senyawa anorganik."
+  },
+  {
+   "id": "3",
+   "h": "甲烷",
+   "p": "jiǎwán",
+   "m": "metana",
+   "ex": "天然气的主要成分是甲烷。 Tiānránqì de zhǔyào chéngfèn shì jiǎwán. — Komponen utama gas alam adalah metana."
+  },
+  {
+   "id": "4",
+   "h": "乙醇",
+   "p": "yǐchún",
+   "m": "etanol",
+   "ex": "乙醇就是我们常说的酒精。 Yǐchún jiù shì wǒmen cháng shuō de jiǔjīng. — Etanol adalah yang biasa kita sebut alkohol."
+  },
+  {
+   "id": "5",
+   "h": "乙酸",
+   "p": "yǐsuān",
+   "m": "asam asetat",
+   "ex": "醋里有乙酸。 Cù li yǒu yǐsuān. — Cuka mengandung asam asetat."
+  },
+  {
+   "id": "6",
+   "h": "丙酮",
+   "p": "bǐngtóng",
+   "m": "aseton",
+   "ex": "丙酮很容易挥发。 Bǐngtóng hěn róngyì huīfā. — Aseton sangat mudah menguap."
+  },
+  {
+   "id": "7",
+   "h": "苯",
+   "p": "běn",
+   "m": "benzena",
+   "ex": "苯有毒，不能直接闻。 Běn yǒu dú, bù néng zhíjiē wén. — Benzena beracun, jangan dihirup langsung."
+  },
+  {
+   "id": "8",
+   "h": "甲醛",
+   "p": "jiǎquán",
+   "m": "formaldehida",
+   "ex": "新家具可能会放出甲醛。 Xīn jiājù kěnéng huì fàng chū jiǎquán. — Perabot baru mungkin melepaskan formaldehida."
+  },
+  {
+   "id": "9",
+   "h": "葡萄糖",
+   "p": "pútaotáng",
+   "m": "glukosa",
+   "ex": "葡萄糖溶液是甜的。 Pútaotáng róngyè shì tián de. — Larutan glukosa rasanya manis."
+  },
+  {
+   "id": "10",
+   "h": "淀粉",
+   "p": "diànfěn",
+   "m": "pati, amilum",
+   "ex": "淀粉遇到碘会变蓝。 Diànfěn yùdào diǎn huì biàn lán. — Pati berubah biru bila terkena yodium."
+  },
+  {
+   "id": "11",
+   "h": "碘",
+   "p": "diǎn",
+   "m": "yodium",
+   "ex": "碘酒可以用来消毒。 Diǎnjiǔ kěyǐ yòng lái xiāodú. — Tingtur yodium dapat dipakai untuk disinfeksi."
+  },
+  {
+   "id": "12",
+   "h": "脂肪",
+   "p": "zhīfáng",
+   "m": "lemak",
+   "ex": "脂肪不溶于水。 Zhīfáng bù róng yú shuǐ. — Lemak tidak larut dalam air."
+  },
+  {
+   "id": "13",
+   "h": "聚合物",
+   "p": "jùhéwù",
+   "m": "polimer",
+   "ex": "塑料是一种聚合物。 Sùliào shì yì zhǒng jùhéwù. — Plastik adalah salah satu jenis polimer."
+  },
+  {
+   "id": "14",
+   "h": "塑料",
+   "p": "sùliào",
+   "m": "plastik",
+   "ex": "这个瓶子是塑料做的。 Zhège píngzi shì sùliào zuò de. — Botol ini terbuat dari plastik."
+  },
+  {
+   "id": "15",
+   "h": "挥发",
+   "p": "huīfā",
+   "m": "menguap (atsiri)",
+   "ex": "打开盖子以后，酒精很快就会挥发。 Dǎkāi gàizi yǐhòu, jiǔjīng hěn kuài jiù huì huīfā. — Setelah tutupnya dibuka, alkohol cepat menguap."
+  },
+  {
+   "id": "16",
+   "h": "熔点",
+   "p": "róngdiǎn",
+   "m": "titik leleh",
+   "ex": "冰的熔点是零度。 Bīng de róngdiǎn shì líng dù. — Titik leleh es adalah nol derajat."
+  },
+  {
+   "id": "17",
+   "h": "沸点",
+   "p": "fèidiǎn",
+   "m": "titik didih",
+   "ex": "水的沸点是一百度。 Shuǐ de fèidiǎn shì yìbǎi dù. — Titik didih air adalah seratus derajat."
+  },
+  {
+   "id": "18",
+   "h": "密度",
+   "p": "mìdù",
+   "m": "massa jenis",
+   "ex": "油的密度比水小。 Yóu de mìdù bǐ shuǐ xiǎo. — Massa jenis minyak lebih kecil daripada air."
+  },
+  {
+   "id": "19",
+   "h": "化学式",
+   "p": "huàxuéshì",
+   "m": "rumus kimia",
+   "ex": "请写出水的化学式。 Qǐng xiě chū shuǐ de huàxuéshì. — Tuliskan rumus kimia air."
+  },
+  {
+   "id": "20",
+   "h": "方程式",
+   "p": "fāngchéngshì",
+   "m": "persamaan (reaksi)",
+   "ex": "请写出这个反应的方程式。 Qǐng xiě chū zhège fǎnyìng de fāngchéngshì. — Tuliskan persamaan reaksi ini."
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "mesin-06",
+ "title": "Permesinan · Listrik & kendali",
+ "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "电机",
+   "p": "diànjī",
+   "m": "motor listrik",
+   "ex": "这台电机的功率是五千瓦。 Zhè tái diànjī de gōnglǜ shì wǔ qiānwǎ. — Daya motor ini 5 kilowatt."
+  },
+  {
+   "id": "2",
+   "h": "变频器",
+   "p": "biànpínqì",
+   "m": "inverter (pengatur frekuensi)",
+   "ex": "用变频器可以调电机的转速。 Yòng biànpínqì kěyǐ tiáo diànjī de zhuànsù. — Kecepatan putar motor dapat diatur dengan inverter."
+  },
+  {
+   "id": "3",
+   "h": "继电器",
+   "p": "jìdiànqì",
+   "m": "relai",
+   "ex": "继电器坏了，机器启动不了。 Jìdiànqì huài le, jīqì qǐdòng bu liǎo. — Relainya rusak, mesin tidak bisa dinyalakan."
+  },
+  {
+   "id": "4",
+   "h": "接触器",
+   "p": "jiēchùqì",
+   "m": "kontaktor",
+   "ex": "接触器有响声，要检查一下。 Jiēchùqì yǒu xiǎngshēng, yào jiǎnchá yíxià. — Kontaktor berbunyi, perlu diperiksa."
+  },
+  {
+   "id": "5",
+   "h": "断路器",
+   "p": "duànlùqì",
+   "m": "pemutus sirkuit (MCB)",
+   "ex": "电流太大，断路器跳了。 Diànliú tài dà, duànlùqì tiào le. — Arus terlalu besar, pemutus sirkuitnya turun."
+  },
+  {
+   "id": "6",
+   "h": "开关",
+   "p": "kāiguān",
+   "m": "sakelar",
+   "ex": "开关在机器的左边。 Kāiguān zài jīqì de zuǒbian. — Sakelarnya ada di sisi kiri mesin."
+  },
+  {
+   "id": "7",
+   "h": "按钮",
+   "p": "ànniǔ",
+   "m": "tombol",
+   "ex": "按绿色按钮启动机器。 Àn lǜsè ànniǔ qǐdòng jīqì. — Tekan tombol hijau untuk menyalakan mesin."
+  },
+  {
+   "id": "8",
+   "h": "急停按钮",
+   "p": "jítíng ànniǔ",
+   "m": "tombol berhenti darurat",
+   "ex": "有危险就按急停按钮。 Yǒu wēixiǎn jiù àn jítíng ànniǔ. — Jika ada bahaya, tekan tombol berhenti darurat."
+  },
+  {
+   "id": "9",
+   "h": "传感器",
+   "p": "chuángǎnqì",
+   "m": "sensor",
+   "ex": "温度传感器坏了，读数不对。 Wēndù chuángǎnqì huài le, dúshù bú duì. — Sensor suhunya rusak, pembacaannya salah."
+  },
+  {
+   "id": "10",
+   "h": "控制柜",
+   "p": "kòngzhìguì",
+   "m": "panel kontrol",
+   "ex": "控制柜的门要关好。 Kòngzhìguì de mén yào guān hǎo. — Pintu panel kontrol harus ditutup rapat."
+  },
+  {
+   "id": "11",
+   "h": "电缆",
+   "p": "diànlǎn",
+   "m": "kabel daya",
+   "ex": "电缆不能放在路上让车压。 Diànlǎn bù néng fàng zài lù shang ràng chē yā. — Kabel tidak boleh diletakkan di jalan sampai terlindas kendaraan."
+  },
+  {
+   "id": "12",
+   "h": "接地",
+   "p": "jiēdì",
+   "m": "pembumian (grounding)",
+   "ex": "机器外壳一定要接地。 Jīqì wàiké yídìng yào jiēdì. — Rangka luar mesin harus dibumikan."
+  },
+  {
+   "id": "13",
+   "h": "保险丝",
+   "p": "bǎoxiǎnsī",
+   "m": "sekring",
+   "ex": "保险丝烧了，要换一个。 Bǎoxiǎnsī shāo le, yào huàn yí ge. — Sekringnya putus, harus diganti."
+  },
+  {
+   "id": "14",
+   "h": "指示灯",
+   "p": "zhǐshìdēng",
+   "m": "lampu indikator",
+   "ex": "红色指示灯亮了，说明有故障。 Hóngsè zhǐshìdēng liàng le, shuōmíng yǒu gùzhàng. — Lampu indikator merah menyala, artinya ada gangguan."
+  },
+  {
+   "id": "15",
+   "h": "伺服电机",
+   "p": "sìfú diànjī",
+   "m": "motor servo",
+   "ex": "伺服电机的定位很准。 Sìfú diànjī de dìngwèi hěn zhǔn. — Pemosisian motor servo sangat presisi."
+  },
+  {
+   "id": "16",
+   "h": "限位开关",
+   "p": "xiànwèi kāiguān",
+   "m": "limit switch (sakelar batas)",
+   "ex": "限位开关让工作台停在正确的位置。 Xiànwèi kāiguān ràng gōngzuòtái tíng zài zhèngquè de wèizhi. — Limit switch membuat meja kerja berhenti di posisi yang tepat."
+  },
+  {
+   "id": "17",
+   "h": "电磁阀",
+   "p": "diàncífá",
+   "m": "katup solenoid",
+   "ex": "电磁阀通电以后就打开。 Diàncífá tōngdiàn yǐhòu jiù dǎkāi. — Katup solenoid terbuka setelah dialiri listrik."
+  },
+  {
+   "id": "18",
+   "h": "可编程控制器",
+   "p": "kěbiānchéng kòngzhìqì",
+   "m": "PLC (pengendali terprogram)",
+   "ex": "这条线用可编程控制器控制。 Zhè tiáo xiàn yòng kěbiānchéng kòngzhìqì kòngzhì. — Lini ini dikendalikan dengan PLC."
+  },
+  {
+   "id": "19",
+   "h": "程序",
+   "p": "chéngxù",
+   "m": "program",
+   "ex": "换产品以前要改程序。 Huàn chǎnpǐn yǐqián yào gǎi chéngxù. — Sebelum ganti produk, programnya harus diubah."
+  },
+  {
+   "id": "20",
+   "h": "断电",
+   "p": "duàndiàn",
+   "m": "memutus listrik, listrik padam",
+   "ex": "维修以前一定要先断电。 Wéixiū yǐqián yídìng yào xiān duàndiàn. — Sebelum perbaikan, listrik harus diputus terlebih dahulu."
+  },
+  {
+   "id": "21",
+   "h": "短路",
+   "p": "duǎnlù",
+   "m": "korsleting",
+   "ex": "电线破了，可能会短路。 Diànxiàn pò le, kěnéng huì duǎnlù. — Kabelnya terkelupas, bisa terjadi korsleting."
+  }
+ ]
+}

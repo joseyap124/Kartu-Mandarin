@@ -1,0 +1,148 @@
+{
+ "id": "mesin-08",
+ "title": "Permesinan · Material",
+ "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "材料",
+   "p": "cáiliào",
+   "m": "bahan, material",
+   "ex": "这个零件用什么材料做？ Zhège língjiàn yòng shénme cáiliào zuò? — Komponen ini dibuat dari bahan apa?"
+  },
+  {
+   "id": "2",
+   "h": "钢",
+   "p": "gāng",
+   "m": "baja",
+   "ex": "这根轴是用钢做的。 Zhè gēn zhóu shì yòng gāng zuò de. — Poros ini terbuat dari baja."
+  },
+  {
+   "id": "3",
+   "h": "不锈钢",
+   "p": "búxiùgāng",
+   "m": "baja tahan karat",
+   "ex": "不锈钢在水里也不生锈。 Búxiùgāng zài shuǐ li yě bù shēngxiù. — Baja tahan karat tidak berkarat walaupun di air."
+  },
+  {
+   "id": "4",
+   "h": "碳钢",
+   "p": "tàngāng",
+   "m": "baja karbon",
+   "ex": "碳钢便宜，但是容易生锈。 Tàngāng piányi, dànshì róngyì shēngxiù. — Baja karbon murah, tetapi mudah berkarat."
+  },
+  {
+   "id": "5",
+   "h": "铸铁",
+   "p": "zhùtiě",
+   "m": "besi cor",
+   "ex": "机床的床身是铸铁的。 Jīchuáng de chuángshēn shì zhùtiě de. — Badan mesin perkakas terbuat dari besi cor."
+  },
+  {
+   "id": "6",
+   "h": "铝合金",
+   "p": "lǚhéjīn",
+   "m": "paduan aluminium",
+   "ex": "铝合金又轻又结实。 Lǚhéjīn yòu qīng yòu jiēshi. — Paduan aluminium ringan dan kuat."
+  },
+  {
+   "id": "7",
+   "h": "黄铜",
+   "p": "huángtóng",
+   "m": "kuningan",
+   "ex": "这个阀门是黄铜做的。 Zhège fámén shì huángtóng zuò de. — Katup ini terbuat dari kuningan."
+  },
+  {
+   "id": "8",
+   "h": "橡胶",
+   "p": "xiàngjiāo",
+   "m": "karet",
+   "ex": "橡胶垫可以减少振动。 Xiàngjiāo diàn kěyǐ jiǎnshǎo zhèndòng. — Bantalan karet dapat mengurangi getaran."
+  },
+  {
+   "id": "9",
+   "h": "硬度",
+   "p": "yìngdù",
+   "m": "kekerasan",
+   "ex": "淬火以后，钢的硬度提高了。 Cuìhuǒ yǐhòu, gāng de yìngdù tígāo le. — Setelah dikeraskan, kekerasan baja meningkat."
+  },
+  {
+   "id": "10",
+   "h": "强度",
+   "p": "qiángdù",
+   "m": "kekuatan",
+   "ex": "这种钢的强度很高。 Zhè zhǒng gāng de qiángdù hěn gāo. — Kekuatan baja jenis ini sangat tinggi."
+  },
+  {
+   "id": "11",
+   "h": "韧性",
+   "p": "rènxìng",
+   "m": "ketangguhan",
+   "ex": "韧性好的材料不容易断。 Rènxìng hǎo de cáiliào bù róngyì duàn. — Bahan yang tangguh tidak mudah patah."
+  },
+  {
+   "id": "12",
+   "h": "回火",
+   "p": "huíhuǒ",
+   "m": "temper (penemperan)",
+   "ex": "淬火以后一般还要回火。 Cuìhuǒ yǐhòu yìbān hái yào huíhuǒ. — Setelah dikeraskan, biasanya masih perlu ditemper."
+  },
+  {
+   "id": "13",
+   "h": "退火",
+   "p": "tuìhuǒ",
+   "m": "anil (pelunakan)",
+   "ex": "退火可以让钢变软。 Tuìhuǒ kěyǐ ràng gāng biàn ruǎn. — Anil dapat membuat baja menjadi lunak."
+  },
+  {
+   "id": "14",
+   "h": "腐蚀",
+   "p": "fǔshí",
+   "m": "korosi",
+   "ex": "海水对钢的腐蚀很严重。 Hǎishuǐ duì gāng de fǔshí hěn yánzhòng. — Korosi air laut terhadap baja sangat parah."
+  },
+  {
+   "id": "15",
+   "h": "镀锌",
+   "p": "dùxīn",
+   "m": "galvanis (lapis seng)",
+   "ex": "镀锌的螺栓不容易生锈。 Dùxīn de luóshuān bù róngyì shēngxiù. — Baut galvanis tidak mudah berkarat."
+  },
+  {
+   "id": "16",
+   "h": "涂层",
+   "p": "túcéng",
+   "m": "lapisan (coating)",
+   "ex": "刀具表面有一层涂层。 Dāojù biǎomiàn yǒu yì céng túcéng. — Permukaan alat potong memiliki lapisan coating."
+  },
+  {
+   "id": "17",
+   "h": "钢板",
+   "p": "gāngbǎn",
+   "m": "pelat baja",
+   "ex": "这块钢板有五毫米厚。 Zhè kuài gāngbǎn yǒu wǔ háomǐ hòu. — Pelat baja ini tebalnya lima milimeter."
+  },
+  {
+   "id": "18",
+   "h": "钢管",
+   "p": "gāngguǎn",
+   "m": "pipa baja",
+   "ex": "这根钢管长六米。 Zhè gēn gāngguǎn cháng liù mǐ. — Pipa baja ini panjangnya enam meter."
+  },
+  {
+   "id": "19",
+   "h": "规格",
+   "p": "guīgé",
+   "m": "spesifikasi, ukuran standar",
+   "ex": "这批螺丝的规格不对。 Zhè pī luósī de guīgé bú duì. — Spesifikasi sekrup batch ini salah."
+  },
+  {
+   "id": "20",
+   "h": "型号",
+   "p": "xínghào",
+   "m": "tipe, model",
+   "ex": "请告诉我轴承的型号。 Qǐng gàosu wǒ zhóuchéng de xínghào. — Tolong beri tahu saya tipe bantalannya."
+  }
+ ]
+}

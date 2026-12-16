@@ -1,0 +1,148 @@
+{
+ "id": "lab-12",
+ "title": "Laboratorium · Pengelolaan laboratorium",
+ "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "试剂柜",
+   "p": "shìjìguì",
+   "m": "lemari reagen",
+   "ex": "用完的试剂放回试剂柜。 Yòng wán de shìjì fàng huí shìjìguì. — Kembalikan reagen yang sudah dipakai ke lemari reagen."
+  },
+  {
+   "id": "2",
+   "h": "库存",
+   "p": "kùcún",
+   "m": "stok, persediaan",
+   "ex": "盐酸的库存不多了。 Yánsuān de kùcún bù duō le. — Stok asam klorida tinggal sedikit."
+  },
+  {
+   "id": "3",
+   "h": "有效期",
+   "p": "yǒuxiàoqī",
+   "m": "masa berlaku, tanggal kedaluwarsa",
+   "ex": "用以前看看试剂的有效期。 Yòng yǐqián kànkan shìjì de yǒuxiàoqī. — Sebelum dipakai, periksa tanggal kedaluwarsa reagen."
+  },
+  {
+   "id": "4",
+   "h": "过期",
+   "p": "guòqī",
+   "m": "kedaluwarsa",
+   "ex": "过期的试剂不能再用。 Guòqī de shìjì bù néng zài yòng. — Reagen yang kedaluwarsa tidak boleh dipakai lagi."
+  },
+  {
+   "id": "5",
+   "h": "登记",
+   "p": "dēngjì",
+   "m": "mencatat, registrasi",
+   "ex": "借仪器要先登记。 Jiè yíqì yào xiān dēngjì. — Untuk meminjam alat, harus dicatat dulu."
+  },
+  {
+   "id": "6",
+   "h": "借用",
+   "p": "jièyòng",
+   "m": "meminjam (untuk dipakai)",
+   "ex": "我想借用一下你们的离心机。 Wǒ xiǎng jièyòng yíxià nǐmen de líxīnjī. — Saya ingin meminjam sentrifus kalian sebentar."
+  },
+  {
+   "id": "7",
+   "h": "归还",
+   "p": "guīhuán",
+   "m": "mengembalikan",
+   "ex": "用完以后请按时归还。 Yòng wán yǐhòu qǐng ànshí guīhuán. — Setelah selesai, harap dikembalikan tepat waktu."
+  },
+  {
+   "id": "8",
+   "h": "预约",
+   "p": "yùyuē",
+   "m": "reservasi, membuat janji",
+   "ex": "用这台仪器要提前预约。 Yòng zhè tái yíqì yào tíqián yùyuē. — Untuk memakai alat ini harus reservasi lebih dulu."
+  },
+  {
+   "id": "9",
+   "h": "值日",
+   "p": "zhírì",
+   "m": "piket",
+   "ex": "今天轮到我值日，要打扫实验室。 Jīntiān lún dào wǒ zhírì, yào dǎsǎo shíyànshì. — Hari ini giliran saya piket, saya harus membersihkan laboratorium."
+  },
+  {
+   "id": "10",
+   "h": "清洗",
+   "p": "qīngxǐ",
+   "m": "mencuci, membersihkan",
+   "ex": "玻璃仪器用完要马上清洗。 Bōli yíqì yòng wán yào mǎshàng qīngxǐ. — Peralatan kaca harus segera dicuci setelah dipakai."
+  },
+  {
+   "id": "11",
+   "h": "晾干",
+   "p": "liànggān",
+   "m": "mengeringkan (diangin-anginkan)",
+   "ex": "洗好的烧杯放在架子上晾干。 Xǐ hǎo de shāobēi fàng zài jiàzi shang liànggān. — Gelas kimia yang sudah dicuci dikeringkan di rak."
+  },
+  {
+   "id": "12",
+   "h": "回收",
+   "p": "huíshōu",
+   "m": "mengumpulkan kembali, mendaur ulang",
+   "ex": "有机溶剂要回收，不能倒进水池。 Yǒujī róngjì yào huíshōu, bù néng dào jìn shuǐchí. — Pelarut organik harus dikumpulkan, jangan dibuang ke bak cuci."
+  },
+  {
+   "id": "13",
+   "h": "垃圾桶",
+   "p": "lājītǒng",
+   "m": "tempat sampah",
+   "ex": "碎玻璃不能扔进普通垃圾桶。 Suì bōli bù néng rēng jìn pǔtōng lājītǒng. — Pecahan kaca tidak boleh dibuang ke tempat sampah biasa."
+  },
+  {
+   "id": "14",
+   "h": "说明书",
+   "p": "shuōmíngshū",
+   "m": "buku petunjuk",
+   "ex": "第一次用仪器，先看说明书。 Dì yī cì yòng yíqì, xiān kàn shuōmíngshū. — Pertama kali memakai alat, baca dulu buku petunjuknya."
+  },
+  {
+   "id": "15",
+   "h": "规定",
+   "p": "guīdìng",
+   "m": "peraturan, menetapkan",
+   "ex": "实验室规定不能吃东西。 Shíyànshì guīdìng bù néng chī dōngxi. — Peraturan laboratorium melarang makan."
+  },
+  {
+   "id": "16",
+   "h": "插座",
+   "p": "chāzuò",
+   "m": "stopkontak",
+   "ex": "插座旁边不要放水。 Chāzuò pángbiān bú yào fàng shuǐ. — Jangan menaruh air di dekat stopkontak."
+  },
+  {
+   "id": "17",
+   "h": "电源",
+   "p": "diànyuán",
+   "m": "sumber listrik, catu daya",
+   "ex": "离开以前要关掉电源。 Líkāi yǐqián yào guān diào diànyuán. — Sebelum pergi, matikan sumber listriknya."
+  },
+  {
+   "id": "18",
+   "h": "报修",
+   "p": "bàoxiū",
+   "m": "melaporkan kerusakan",
+   "ex": "仪器坏了要马上报修。 Yíqì huài le yào mǎshàng bàoxiū. — Jika alat rusak, segera laporkan untuk diperbaiki."
+  },
+  {
+   "id": "19",
+   "h": "助教",
+   "p": "zhùjiào",
+   "m": "asisten (praktikum)",
+   "ex": "有问题可以问助教。 Yǒu wèntí kěyǐ wèn zhùjiào. — Jika ada pertanyaan, tanyakan pada asisten."
+  },
+  {
+   "id": "20",
+   "h": "导师",
+   "p": "dǎoshī",
+   "m": "pembimbing",
+   "ex": "我的导师每周检查一次实验记录。 Wǒ de dǎoshī měi zhōu jiǎnchá yí cì shíyàn jìlù. — Pembimbing saya memeriksa catatan percobaan seminggu sekali."
+  }
+ ]
+}

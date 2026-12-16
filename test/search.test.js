@@ -41,3 +41,18 @@ test('wordsWithChar lists other words with the hanzi, easy levels first', () => 
   assert.equal(levelOf('hsk3-07'), 'HSK 3');
   assert.equal(levelOf('abc'), '');
 });
+
+test('one row per word and reading: HSK first, then topic sets, then own sets', () => {
+  const words = [
+    { h: '中国', p: 'Zhōngguó', m: 'Tiongkok (kartu saya)', deck: 'abc123', own: true },
+    { h: '冷却', p: 'lěngquè', m: 'mendinginkan', deck: 'mesin-04' },
+    { h: '冷却', p: 'lěngquè', m: 'pendinginan', deck: 'lab-05' },
+    { h: '中国', p: 'Zhōngguó', m: 'Tiongkok, China', deck: 'hsk1-01' },
+    { h: '只', p: 'zhī', m: 'ekor', deck: 'hsk2-01' },
+    { h: '只', p: 'zhǐ', m: 'hanya', deck: 'hsk1-05' },
+  ];
+  assert.deepEqual(searchWords(words, 'zhongguo').map((w) => w.deck), ['hsk1-01']);
+  assert.deepEqual(searchWords(words, '冷却').map((w) => w.m), ['mendinginkan']);
+  // Different tones are different words.
+  assert.deepEqual(searchWords(words, '只').map((w) => w.m).sort(), ['ekor', 'hanya']);
+});
