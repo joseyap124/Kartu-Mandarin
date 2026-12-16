@@ -3321,7 +3321,7 @@ function pushWidget() {
 // The sync file lives in the app's hidden folder in the person's own Google Drive (appDataFolder):
 // no server, and other apps cannot read it. The Web client ID comes from Google Cloud Console
 // (see README, "Sinkronisasi Google"); it is public by design, not a secret.
-const GOOGLE_CLIENT_ID = window.__KARTU_TEST_GOOGLE_ID || ''; // put the Web client ID in place of ''; __KARTU_TEST_GOOGLE_ID is set only by e2e tests
+const GOOGLE_CLIENT_ID = window.__KARTU_TEST_GOOGLE_ID || '500251344366-ol8od6dfr31o7jviv1rb827ofn23g4di.apps.googleusercontent.com'; // Web client ID (public, not a secret); __KARTU_TEST_GOOGLE_ID is set only by e2e tests
 const DRIVE_SCOPE = 'https://www.googleapis.com/auth/drive.appdata';
 const SYNC_NAME = 'kartu-mandarin-sync.json';
 

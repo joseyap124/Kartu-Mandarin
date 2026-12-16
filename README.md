@@ -167,7 +167,7 @@ Aplikasi ini tidak memakai server sendiri. Data disimpan di Google Drive pemilik
    - *Package name*: `com.joseyap.kartumandarin`
    - *SHA-1*: `38:D8:BE:9B:2E:97:7D:0C:6C:E5:99:80:6A:E7:99:8C:0B:41:0E:66` (dari `android/app/kartu-sideload.keystore`, yang dipakai semua APK di Releases).
    - Client Android tidak perlu disalin ke kode; Google mencocokkannya lewat nama paket dan SHA-1.
-6. Isi Client ID **Web** dari langkah 4 di `web/app.js`, pada baris `const GOOGLE_CLIENT_ID = ...` (ganti `''` di akhir baris dengan ID itu), lalu push ke `main`.
+6. Isi Client ID **Web** dari langkah 4 di `web/app.js`, pada baris `const GOOGLE_CLIENT_ID = ...`, lalu push ke `main`. Untuk repo ini sudah diisi (Desember 2026). Fork perlu Client ID sendiri, karena origin dan SHA-1-nya berbeda.
 
 Catatan:
 - Di peramban, izin dari Google berlaku sekitar satu jam. Selama itu, data disinkronkan otomatis, juga saat situs dibuka kembali. Setelahnya diperlukan satu ketukan *Sinkronkan sekarang*, karena tanpa server, peramban hanya boleh membuka jendela login Google setelah pengguna mengetuk sesuatu. Di aplikasi Android, sinkronisasi berjalan otomatis saat aplikasi dibuka, setelah belajar, dan saat aplikasi ditutup.
