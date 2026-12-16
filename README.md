@@ -186,6 +186,17 @@ npm start          # http://localhost:5174
 
 Versi web diterbitkan otomatis ke GitHub Pages oleh workflow `pages.yml`, di **https://joseyap124.github.io/Kartu-Mandarin/**. Workflow itu baru jalan setelah **Settings → Pages → Source: GitHub Actions** diaktifkan sekali. Di Chrome Android, buka alamat itu lalu pilih ⋮ → **Tambahkan ke layar utama** supaya bisa dipakai tanpa internet. `npm run build` juga menghasilkan folder `dist/` yang bisa diunggah ke hosting statis lain (Netlify, Cloudflare Pages).
 
+## Statistik kunjungan web (GoatCounter)
+
+Versi web bisa menghitung kunjungan dengan [GoatCounter](https://www.goatcounter.com/), gratis untuk pemakaian nonkomersial. Yang dikirim hanya satu hitungan setiap web dibuka: halaman `/`, situs asal (tanpa alamat lengkapnya), dan ukuran layar. Tidak ada cookie, akun, isi kartu, atau kata yang dicari. GoatCounter sendiri memperkirakan negara dan jenis peramban. Penghitungan tidak berjalan di aplikasi Android, saat pengguna mematikannya di Pengaturan → Tentang, atau saat peramban meminta untuk tidak dilacak (Do Not Track / Global Privacy Control).
+
+Cara mengaktifkan:
+
+1. Daftar di goatcounter.com dan pilih kode situs, misalnya `xiaoka` (dasbor di `xiaoka.goatcounter.com`).
+2. Isi kode itu di `GOATCOUNTER` pada `web/lib/stats.js`, lalu commit dan push.
+
+Selama `GOATCOUNTER` kosong, tidak ada yang dikirim.
+
 ## Pengembangan
 
 | Perintah | Fungsi |

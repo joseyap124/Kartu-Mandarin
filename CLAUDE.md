@@ -228,3 +228,4 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   dan pembaruan APK bergantung padanya. Repo juga tetap bernama Kartu-Mandarin.
 - Semua ikon (web, adaptif Android, ikon lama, splash) dibuat `node scripts/app-icon.mjs` dari satu gambar SVG di skrip itu.
   Ubah gambarnya di sana, jangan mengedit PNG satu per satu.
+- Statistik kunjungan web: `web/lib/stats.js` (GoatCounter, satu hitungan per kunjungan, hanya di web, bisa dimatikan di Pengaturan; DNT/GPC dihormati). Jangan menambah data lain (rute, kata yang dicari, id set) ke hitungan tanpa persetujuan pemilik. Kode situs `GOATCOUNTER` diisi pemilik; jangan menebaknya.
