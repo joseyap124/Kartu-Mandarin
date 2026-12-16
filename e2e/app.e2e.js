@@ -1448,3 +1448,47 @@ test('perkiraan nada: a recording on the word page gets each syllable\'s tone, w
   assert.deepEqual(errors, []);
   await b.close();
 });
+
+test('cari dengan menggambar: Tulis opens a pad; drawn strokes suggest hanzi; picking one searches it', async () => {
+  const { page, errors } = await open();
+  const { readFileSync } = await import('node:fs');
+  await page.goto(`${URL}#search`);
+  await page.locator('#hw-toggle').click();
+  assert.equal(await page.locator('#hw-toggle').getAttribute('aria-expanded'), 'true');
+  await page.waitForSelector('#hw-cands p:not(:has-text("Memuat"))', { timeout: 30000 });
+  assert.ok(await page.locator('#hw-undo').isDisabled());
+  const box = await page.locator('#hw-canvas').boundingBox();
+  const draw = async (ch) => {
+    for (const m of JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${ch}.json`, 'utf8')).medians) {
+      const pts = m.map(([x, y]) => [box.x + (x / 1024) * box.width, box.y + ((900 - y) / 1024) * box.height]);
+      await page.mouse.move(...pts[0]); await page.mouse.down();
+      for (const q of pts.slice(1)) await page.mouse.move(...q, { steps: 2 });
+      await page.mouse.up();
+    }
+  };
+  await draw('学');
+  assert.equal(await page.locator('.hw-c').first().innerText(), '学');
+  await noOverflow(page);
+  await shot(page, '66-cari-tulis');
+  // Batalkan takes back one stroke at a time; 7 of 8 strokes still suggest 学 (it matches the start).
+  await page.locator('#hw-undo').click();
+  assert.ok((await page.locator('.hw-c').allInnerTexts()).includes('学'));
+  for (let k = 0; k < 7; k++) await page.locator('#hw-undo').click();
+  assert.ok(await page.locator('#hw-undo').isDisabled());
+  assert.equal(await page.locator('.hw-c').count(), 0);
+  await draw('人');
+  await page.locator('#hw-clear').click();
+  assert.equal(await page.locator('.hw-c').count(), 0);
+  await draw('习');
+  await page.locator('.hw-c', { hasText: '习' }).first().click();
+  await draw('学');
+  await page.locator('.hw-c').first().click();
+  assert.equal(await page.inputValue('#q'), '习学');
+  assert.equal(await page.locator('.hw-c').count(), 0, 'the pad is cleared for the next hanzi');
+  await page.waitForSelector('#res .terms li');
+  // Closing the pad hides it.
+  await page.locator('#hw-toggle').click();
+  assert.ok(await page.locator('#hw').isHidden());
+  assert.deepEqual(errors, []);
+  await page.close();
+});

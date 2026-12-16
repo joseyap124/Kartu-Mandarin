@@ -24,6 +24,7 @@ import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PC
 import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
 import { buildLevelMix, afterLevel, levelStep, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
+import { parseTemplates, recognize } from './lib/hwr.js';
 
 const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
@@ -2490,8 +2491,9 @@ function gramQuizView(_, raw) {
 
 function searchView() {
   app.innerHTML = `${top('Cari Kata', { back: '#' })}<div class="page">
-    <div class="field"><label for="q">Hanzi, pinyin, atau arti</label><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Contoh: 学习, xuexi, xue2xi2, belajar" value="${esc(S.lastQuery || '')}"></div>
-    <p class="help">Pinyin boleh tanpa nada atau dengan angka nada; kalimat dipecah menjadi kata. Mencakup kata HSK, kartu Anda, dan ±122.000 kata kamus CC-CIDICT, semuanya berarti bahasa Indonesia.</p>
+    <div class="field"><label for="q">Hanzi, pinyin, atau arti</label><div class="qrow"><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Contoh: 学习, xuexi, xue2xi2, belajar" value="${esc(S.lastQuery || '')}"><button type="button" class="btn" id="hw-toggle" aria-expanded="${hwOpen}" aria-controls="hw">${icon('pen')}<span>Tulis</span></button></div></div>
+    <div id="hw" class="hw" ${hwOpen ? '' : 'hidden'}></div>
+    <p class="help">Pinyin boleh tanpa nada atau dengan angka nada; kalimat dipecah menjadi kata. Tidak tahu bacaannya? Tekan Tulis, lalu gambar hanzinya. Mencakup kata HSK, kartu Anda, dan ±122.000 kata kamus CC-CIDICT, semuanya berarti bahasa Indonesia.</p>
     <div id="res"></div></div>`;
   const input = $('#q');
   const run = () => {
@@ -2522,7 +2524,110 @@ function searchView() {
   loadCedict().then(run);
   loadTrad().then(() => { if ((tradOn() || /\p{Script=Han}/u.test(input.value))) run(); });
   run();
-  if (!NATIVE || !input.value) input.focus();
+  const hw = $('#hw');
+  const toggle = $('#hw-toggle');
+  const openHw = (on) => {
+    hwOpen = on;
+    hw.hidden = !on;
+    toggle.setAttribute('aria-expanded', String(on));
+    if (on) { input.blur(); handwriting(hw, (ch) => { input.value += ch; run(); }); } else hw.innerHTML = '';
+  };
+  toggle.addEventListener('click', () => openHw(!hwOpen));
+  if (hwOpen) openHw(true);
+  else if (!NATIVE || !input.value) input.focus();
+}
+
+/* ---------- search by drawing a hanzi ---------- */
+
+let hwOpen = false;
+let HWR = null; let hwrLoading = null;
+/** Stroke templates for handwriting (web/hwr.txt, about 1.5 MB), loaded the first time Tulis is opened. */
+function loadHwr() {
+  hwrLoading ||= fetch('hwr.txt').then((r) => (r.ok ? r.text() : Promise.reject(new Error(r.status))))
+    .then((t) => { HWR = parseTemplates(t); })
+    .catch(() => { hwrLoading = null; });
+  return hwrLoading;
+}
+
+/** A drawing pad in `box`: candidates update after every stroke; tapping one calls `pick(ch)` and clears the pad. */
+function handwriting(box, pick) {
+  box.innerHTML = `<div class="hw-cands" id="hw-cands" role="list" aria-label="Hanzi yang cocok" aria-live="polite"><p class="muted">Memuat data tulisan tangan…</p></div>
+    <div class="hw-pad"><canvas id="hw-canvas" aria-label="Kotak untuk menggambar satu hanzi dengan jari atau mouse"></canvas></div>
+    <div class="row hw-tools"><button type="button" class="btn" id="hw-undo" aria-label="Batalkan goresan terakhir" disabled>${icon('undo')}<span>Batalkan</span></button><button type="button" class="btn" id="hw-clear" disabled>${icon('x')}<span>Bersihkan</span></button></div>`;
+  const cv = $('#hw-canvas');
+  const cands = $('#hw-cands');
+  const strokes = [];
+  let cur = null;
+  const css = getComputedStyle(document.documentElement);
+  const size = () => {
+    const w = cv.clientWidth, dpr = window.devicePixelRatio || 1;
+    cv.width = Math.round(w * dpr); cv.height = Math.round(w * dpr);
+    draw();
+  };
+  const draw = () => {
+    const g = cv.getContext('2d');
+    const w = cv.width;
+    g.clearRect(0, 0, w, w);
+    // guide lines: the centre cross and diagonals, as on practice paper
+    g.strokeStyle = css.getPropertyValue('--grid').trim() || 'rgba(200,16,46,.28)';
+    g.lineWidth = Math.max(1, w / 300);
+    g.setLineDash([w / 60, w / 60]);
+    g.beginPath(); g.moveTo(w / 2, 0); g.lineTo(w / 2, w); g.moveTo(0, w / 2); g.lineTo(w, w / 2);
+    g.moveTo(0, 0); g.lineTo(w, w); g.moveTo(w, 0); g.lineTo(0, w); g.stroke();
+    g.setLineDash([]);
+    g.strokeStyle = css.getPropertyValue('--ink').trim() || '#1d1715';
+    g.lineWidth = w / 32; g.lineCap = 'round'; g.lineJoin = 'round';
+    for (const s of strokes.concat(cur ? [cur] : [])) {
+      g.beginPath();
+      s.forEach(([x, y], i) => (i ? g.lineTo(x * w, y * w) : g.moveTo(x * w, y * w)));
+      if (s.length === 1) g.lineTo(s[0][0] * w + 0.1, s[0][1] * w);
+      g.stroke();
+    }
+  };
+  const update = () => {
+    $('#hw-undo').disabled = $('#hw-clear').disabled = !strokes.length;
+    if (!HWR) return;
+    if (!strokes.length) { cands.innerHTML = '<p class="muted">Gambar satu hanzi di kotak. Urutan goresan tidak harus tepat; hanzi yang cocok muncul di sini setelah tiap goresan.</p>'; return; }
+    const got = recognize(HWR, strokes, 12);
+    cands.innerHTML = got.map((ch) => `<button type="button" class="hw-c hz" role="listitem" lang="zh-CN" data-ch="${esc(ch)}">${esc(ch)}</button>`).join('');
+  };
+  const at = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
+  cv.addEventListener('pointerdown', (e) => {
+    if (e.button > 0) return;
+    e.preventDefault();
+    cv.setPointerCapture(e.pointerId);
+    cur = [at(e)];
+    draw();
+  });
+  cv.addEventListener('pointermove', (e) => {
+    if (!cur) return;
+    for (const ev of e.getCoalescedEvents?.() || [e]) cur.push(at(ev));
+    draw();
+  });
+  const end = () => {
+    if (!cur) return;
+    strokes.push(cur); cur = null;
+    draw(); update();
+  };
+  cv.addEventListener('pointerup', end);
+  cv.addEventListener('pointercancel', end);
+  $('#hw-undo').addEventListener('click', () => { strokes.pop(); draw(); update(); });
+  const clear = () => { strokes.length = 0; draw(); update(); };
+  $('#hw-clear').addEventListener('click', clear);
+  cands.addEventListener('click', (e) => {
+    const b = e.target.closest('.hw-c');
+    if (!b) return;
+    pick(b.dataset.ch);
+    clear();
+  });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { if (cv.isConnected) draw(); });
+  new ResizeObserver(() => { if (cv.isConnected && cv.width !== Math.round(cv.clientWidth * (window.devicePixelRatio || 1))) size(); }).observe(cv);
+  size();
+  loadHwr().then(() => {
+    if (!cv.isConnected) return;
+    if (!HWR) { cands.innerHTML = '<p class="muted">Data tulisan tangan belum dapat dimuat. Periksa koneksi internet, lalu tutup dan buka lagi Tulis.</p>'; return; }
+    update();
+  });
 }
 
 /* ---------- latihan: susun kalimat, dikte, ujian HSK ---------- */

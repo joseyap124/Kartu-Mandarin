@@ -1,0 +1,64 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { parseTemplates, recognize, resample, POINTS } from '../web/lib/hwr.js';
+
+const templates = parseTemplates(readFileSync(new URL('../web/hwr.txt', import.meta.url), 'utf8'));
+const medians = (ch) => JSON.parse(readFileSync(new URL(`../node_modules/hanzi-writer-data/${ch}.json`, import.meta.url), 'utf8')).medians;
+
+/** A learner-like drawing of `ch` from the full-precision medians: skewed, shaky, a stroke now and then out of order or reversed. */
+function sloppy(ch, rng) {
+  const g = () => { let u = 0; for (let i = 0; i < 6; i++) u += rng(); return u - 3; };
+  const sx = 1 + g() * 0.15, sy = 1 + g() * 0.15, r = g() * 0.08;
+  let strokes = medians(ch).map((m) => {
+    const ox = g() * 30, oy = g() * 30;
+    return m.map(([x, y0]) => { const X = x - 512, Y = 900 - y0 - 512;
+      return [512 + sx * (X * Math.cos(r) - Y * Math.sin(r)) + ox + g() * 22, 512 + sy * (X * Math.sin(r) + Y * Math.cos(r)) + oy + g() * 22]; });
+  });
+  for (let i = 0; i + 1 < strokes.length; i++) if (rng() < 0.4 / strokes.length) [strokes[i], strokes[i + 1]] = [strokes[i + 1], strokes[i]];
+  strokes = strokes.map((s) => (rng() < 0.08 ? s.slice().reverse() : s));
+  return strokes;
+}
+
+test('hwr: resample spaces points evenly along a stroke', () => {
+  const pts = resample([[0, 0], [10, 0], [10, 10]]);
+  assert.equal(pts.length, POINTS);
+  assert.deepEqual(pts[0], [0, 0]);
+  assert.deepEqual(pts[POINTS - 1], [10, 10]);
+  assert.deepEqual(resample([[3, 4]]).length, POINTS);
+});
+
+test('hwr: templates cover the common hanzi, most common first', () => {
+  assert.ok(templates.length > 9000);
+  const chars = templates.map((t) => t.ch);
+  for (const ch of '我你他的是不了人学中国爱谢') assert.ok(chars.indexOf(ch) < 1500, ch);
+  assert.equal(templates.find((t) => t.ch === '学').n, 8);
+});
+
+test('hwr: sloppy drawings of common hanzi are found (top 5 in at least 95%)', () => {
+  let seed = 99;
+  const rng = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const pool = templates.slice(0, 2500);
+  let top1 = 0, top5 = 0;
+  const N = 150;
+  for (let k = 0; k < N; k++) {
+    const ch = pool[Math.floor(rng() * pool.length)].ch;
+    const got = recognize(templates, sloppy(ch, rng));
+    if (got[0] === ch) top1++;
+    if (got.slice(0, 5).includes(ch)) top5++;
+  }
+  assert.ok(top5 / N >= 0.95, `top 5: ${top5}/${N}`);
+  assert.ok(top1 / N >= 0.85, `top 1: ${top1}/${N}`);
+});
+
+test('hwr: a half-drawn hanzi already suggests the whole one; an empty pad suggests nothing', () => {
+  let seed = 5;
+  const rng = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  for (const ch of ['谢', '朋', '题', '说']) {
+    const strokes = sloppy(ch, rng);
+    const got = recognize(templates, strokes.slice(0, Math.ceil(strokes.length * 0.7)));
+    assert.ok(got.includes(ch), `${ch}: ${got.join('')}`);
+  }
+  assert.deepEqual(recognize(templates, []), []);
+  assert.deepEqual(recognize(templates, [[]]), []);
+});
