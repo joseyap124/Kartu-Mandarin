@@ -76,17 +76,28 @@ test('onboarding: the optional placement test suggests a level, and choosing one
   await page.waitForSelector('.pt-word .hz');
   assert.match(await page.locator('.pt-step').textContent(), /bagian 1 · soal 1 dari 5/);
   assert.equal(await page.locator('.opt').count(), 4);
-  // An answer is marked: the right meaning green.
-  await page.locator('.opt').first().click();
-  await page.waitForSelector('.opt.right');
-  await page.waitForSelector('.pt-step:has-text("soal 2 dari 5")');
-  // Pinyin is an optional help.
+  // Pinyin is an optional help on a word.
   assert.equal(await page.locator('.pt-py').count(), 0);
   await page.locator('#pt-py').click();
   await page.waitForSelector('.pt-py');
-  // Not knowing the next words makes 3 of 5 out of reach: the test stops at HSK 1.
+  // An answer is marked: the right meaning green.
+  await page.locator('.opt').first().click();
+  await page.waitForSelector('.opt.right');
+  // Then a sentence to hear, and one to put in order.
+  await page.waitForSelector('.pt-step:has-text("soal 2 dari 5")');
+  assert.equal(await page.locator('#pt-play').count(), 1, 'listening');
+  assert.equal(await page.locator('.pt-word').count(), 0, 'no hanzi while listening');
+  await page.locator('#pt-idk').click();
+  await page.waitForSelector('.pt-step:has-text("soal 3 dari 5")');
+  const tiles = await page.locator('.bank .wtile').count();
+  assert.ok(tiles >= 4 && tiles <= 8, `${tiles} tiles`);
+  assert.ok(await page.locator('#pt-check').isDisabled());
+  for (let k = 0; k < tiles; k++) await page.locator('.bank .wtile:not([disabled])').first().click();
+  await page.locator('#pt-check').click();
+  await page.waitForSelector('#build.ok, #build.bad');
+  // Not knowing the next ones makes 3 of 5 out of reach: the test stops at HSK 1.
   for (let k = 0; k < 4; k++) {
-    await page.waitForSelector('#pt-go, .opt:not([disabled])');
+    await page.waitForFunction(() => document.querySelector('#pt-go') || !document.querySelector('.opt[disabled], #pt-idk[disabled]'));
     if (await page.locator('#pt-go').count()) break;
     await page.locator('#pt-idk').click();
   }
@@ -94,6 +105,7 @@ test('onboarding: the optional placement test suggests a level, and choosing one
   assert.match(await page.locator('.welcome').textContent(), /bantuan pinyin/);
   assert.match(await page.locator('h1').textContent(), /HSK 1/);
   assert.match(await page.locator('.welcome').textContent(), /perkiraan/);
+  assert.match(await page.locator('.pt-sum').textContent(), /Arti kata.*Mendengar.*Susun kalimat/);
   await page.locator('#pt-own').click();
   await page.waitForSelector('[data-lv]');
   await page.locator('#ob-test').click();

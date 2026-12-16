@@ -761,6 +761,9 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .pt-word .hz { display: block; font-size: clamp(48px, 16vw, 72px); line-height: 1.2; }
 .pt-py { display: block; font-size: 20px; margin-top: 4px; }
 .pt-help { display: flex; justify-content: center; gap: 8px; }
+.pt-ask { font-weight: 600; margin: 4px 0 0; }
+.pt-sum { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.pt-sum li { display: flex; justify-content: space-between; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; }
 .wopt > svg { width: 20px; height: 20px; color: var(--mute); }
 .empty.card { background: var(--bg); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); }
 

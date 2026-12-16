@@ -23,7 +23,7 @@ import { buildQuiz, gapWords, QUIZ_SIZE } from './lib/grammar.js';
 import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
 import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
-import { buildLevelQuiz, afterLevel, levelStep, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
+import { buildLevelMix, afterLevel, levelStep, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
 
 const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
@@ -436,7 +436,7 @@ function welcomeView() {
     page(`<button type="button" class="icon" id="ob-back" aria-label="Kembali">${icon('back')}</button>
       <h1>Mulai dari tingkat berapa?</h1>
       <p class="muted">Semua kata tingkat itu ditambahkan sebagai set per bab.</p>
-      <button type="button" class="wopt wtest" id="ob-test"><span class="fmark">测</span><span><b>Belum tahu? Ikuti tes singkat</b><small>Tebak arti kata, sekitar 3 menit · boleh dilewati</small></span>${icon('right')}</button>
+      <button type="button" class="wopt wtest" id="ob-test"><span class="fmark">测</span><span><b>Belum tahu? Ikuti tes singkat</b><small>Arti kata, mendengar, dan susun kalimat · sekitar 5 menit · boleh dilewati</small></span>${icon('right')}</button>
       <div class="wopts">${LEVEL_WORDS.map((n, k) => `<button type="button" class="wopt" data-lv="${k + 1}"><span class="fmark">${LEVEL_MARK[k]}</span><span><b>HSK ${k + 1}</b><small>${LEVEL_HINT[k]} · ${n} kata baru</small></span>${icon('right')}</button>`).join('')}</div>
       <button type="button" class="btn ghost wide" id="ob-skip">Lewati, coba set contoh dulu</button>`);
     $$('[data-lv]').forEach((b) => b.addEventListener('click', () => { ob.lv = Number(b.dataset.lv); ob.step = 3; welcomeView(); }));
@@ -444,9 +444,9 @@ function welcomeView() {
     $('#ob-test').addEventListener('click', async () => {
       ob.busy = true;
       app.innerHTML = '<div class="welcome"><h1>Menyiapkan tes…</h1></div>';
-      await dictReady;
+      await Promise.all([dictReady, loadReadings()]);
       ob.busy = false;
-      ob.test = { level: 1, qs: buildLevelQuiz(WORDS, 1, EXTRA_LEVEL), i: 0, right: 0, total: 0, asked: 0, py: false, heard: false };
+      ob.test = { level: 1, qs: placementQs(1), i: 0, right: 0, total: 0, asked: 0, py: false, heard: false, by: { arti: { n: 0, ok: 0 }, dengar: { n: 0, ok: 0 }, susun: { n: 0, ok: 0 } } };
       ob.step = 'test'; welcomeView();
     });
     $('#ob-skip').addEventListener('click', () => { S.welcome = false; save(); route(); });
@@ -507,8 +507,9 @@ function goalHtml() {
 /* ---------- home and Set saya (my sets, Quizlet-style folders) ---------- */
 
 /**
- * Onboarding placement test from HSK 1 up (rules in lib/placement.js: 5 words, 3 more when unsure).
- * Pinyin and sound are optional helps for those who learned by ear; the result says when they were used.
+ * Onboarding placement test from HSK 1 up. Each level mixes reading a word, hearing a sentence and
+ * putting a sentence in order (rules in lib/placement.js: 5 questions, 3 more when unsure).
+ * Pinyin and sound are optional helps on a word; the result says when they were used.
  */
 function placementView(page) {
   const t = ob.test;
@@ -516,11 +517,13 @@ function placementView(page) {
   if (t.result) {
     const lv = t.result;
     const helps = [t.py && 'pinyin', t.heard && 'suara'].filter(Boolean).join(' dan ');
+    const kinds = { arti: 'Arti kata', dengar: 'Mendengar', susun: 'Susun kalimat' };
     page(`<button type="button" class="icon" id="ob-back" aria-label="Kembali">${icon('back')}</button>
       <h1>Saran: mulai dari HSK ${lv}</h1>
-      <p class="muted">${t.passedAll ? 'Kata-kata dari semua tingkat yang diuji, sampai HSK 6, sudah banyak dikenal.' : lv === 1 ? 'Kata-kata HSK 1 belum banyak dikenal, jadi mulai dari dasar.' : `Kata HSK ${lv - 1} sudah banyak dikenal, kata HSK ${lv} belum.`}
-        ${helps ? `Sebagian soal dijawab dengan bantuan ${helps}, jadi hanzinya mungkin belum semua dikenal.` : ''}</p>
-      <p class="muted">Benar ${t.total} dari ${t.asked} soal. Tes ini hanya mengukur arti kata, bukan mendengar kalimat atau tata bahasa, jadi anggap sebagai perkiraan.</p>
+      <p class="muted">${t.passedAll ? 'Soal dari semua tingkat yang diuji, sampai HSK 6, sebagian besar terjawab.' : lv === 1 ? 'Soal HSK 1 belum banyak terjawab, jadi mulai dari dasar.' : `Soal HSK ${lv - 1} sebagian besar terjawab, soal HSK ${lv} belum.`}
+        ${helps ? `Sebagian kata dijawab dengan bantuan ${helps}, jadi hanzinya mungkin belum semua dikenal.` : ''}</p>
+      <ul class="pt-sum">${Object.entries(kinds).filter(([k]) => t.by[k].n).map(([k, name]) => `<li><span>${name}</span><b>${t.by[k].ok} dari ${t.by[k].n}</b></li>`).join('')}</ul>
+      <p class="muted">Tes ini singkat dan tidak menguji berbicara atau menulis, jadi anggap sebagai perkiraan.</p>
       <button type="button" class="btn primary wide" id="pt-go">Mulai dari HSK ${lv}</button>
       <button type="button" class="btn ghost wide" id="pt-own">Pilih tingkat sendiri</button>`);
     $('#ob-back').addEventListener('click', toLevel);
@@ -530,45 +533,91 @@ function placementView(page) {
   }
   const q = t.qs[t.i];
   const of = t.i < PER_LEVEL ? PER_LEVEL : EXTRA_LEVEL;
-  page(`<button type="button" class="icon" id="ob-back" aria-label="Kembali">${icon('back')}</button>
-    <p class="muted pt-step">Tes penempatan · bagian ${t.level} · soal ${t.i + 1} dari ${of}${t.i >= PER_LEVEL ? ' (soal tambahan)' : ''}</p>
-    <div class="pt-word"><span class="hz" lang="${tradOn() ? 'zh-Hant' : 'zh-CN'}">${esc(zh(q.h, q.p))}</span>${t.py ? `<span class="pt-py">${py(q.p)}</span>` : ''}</div>
-    <div class="pt-help"><button type="button" class="chip" id="pt-py" aria-pressed="${t.py}">Pinyin</button>
-      <button type="button" class="chip" id="pt-say" data-say="${esc(q.h)}" data-py="${esc(q.p)}">${icon('sound')} Dengarkan</button></div>
-    <p class="muted">Apa arti kata ini?</p>
-    <div class="opts one">${q.opts.map((o, k) => `<button type="button" class="opt" data-k="${k}"><span>${esc(o)}</span></button>`).join('')}</div>
-    <button type="button" class="btn ghost wide" id="pt-idk">Tidak tahu</button>
-    <button type="button" class="btn ghost wide" id="pt-stop">Berhenti, pilih tingkat sendiri</button>`);
+  const lang = tradOn() ? 'zh-Hant' : 'zh-CN';
+  const head = `<button type="button" class="icon" id="ob-back" aria-label="Kembali">${icon('back')}</button>
+    <p class="muted pt-step">Tes penempatan · bagian ${t.level} · soal ${t.i + 1} dari ${of}${t.i >= PER_LEVEL ? ' (soal tambahan)' : ''}</p>`;
+  const foot = `<button type="button" class="btn ghost wide" id="pt-idk">Tidak tahu</button>
+    <button type="button" class="btn ghost wide" id="pt-stop">Berhenti, pilih tingkat sendiri</button>`;
+  const choices = `<div class="opts one">${(q.opts || []).map((o, k) => `<button type="button" class="opt" data-k="${k}"><span>${esc(o)}</span></button>`).join('')}</div>`;
+  if (q.type === 'dengar') {
+    page(`${head}
+      <p class="pt-ask">Dengarkan kalimatnya. Apa artinya?</p>
+      <div class="pt-help"><button type="button" class="btn primary" id="pt-play">${icon('sound')} Putar</button><button type="button" class="btn" id="pt-slow">Putar pelan</button></div>
+      ${choices}${foot}`);
+    $('#pt-play').addEventListener('click', () => saySentence(q.zh, q.words));
+    $('#pt-slow').addEventListener('click', () => saySentence(q.zh, q.words, 0.7));
+    if (t.played !== q) { t.played = q; saySentence(q.zh, q.words).catch(() => {}); }
+  } else if (q.type === 'susun') {
+    t.tiles ||= tilesFor(q.words);
+    t.picked ||= [];
+    const full = t.picked.length === t.tiles.length;
+    page(`${head}
+      <p class="pt-ask">Susun kata-kata ini menjadi kalimat yang berarti:</p>
+      <p class="trq">${esc(q.tr)}</p>
+      <div class="build" id="build" aria-label="Kalimat Anda">${t.picked.length ? t.picked.map((k, j) => `<button type="button" class="wtile hz" lang="${lang}" data-j="${j}">${esc(tileHz(t.tiles[k]))}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
+      <div class="bank">${t.tiles.map((x, k) => `<button type="button" class="wtile hz" lang="${lang}" data-k="${k}" ${t.picked.includes(k) ? 'disabled' : ''}>${esc(tileHz(x))}</button>`).join('')}</div>
+      <button type="button" class="btn primary wide" id="pt-check" ${full ? '' : 'disabled'}>Periksa</button>
+      ${foot}`);
+    $$('.bank .wtile').forEach((b) => b.addEventListener('click', () => { t.picked.push(Number(b.dataset.k)); welcomeView(); }));
+    $$('#build .wtile').forEach((b) => b.addEventListener('click', () => { t.picked.splice(Number(b.dataset.j), 1); welcomeView(); }));
+  } else {
+    page(`${head}
+      <div class="pt-word"><span class="hz" lang="${lang}">${esc(zh(q.h, q.p))}</span>${t.py ? `<span class="pt-py">${py(q.p)}</span>` : ''}</div>
+      <div class="pt-help"><button type="button" class="chip" id="pt-py" aria-pressed="${t.py}">Pinyin</button>
+        <button type="button" class="chip" id="pt-say" data-say="${esc(q.h)}" data-py="${esc(q.p)}">${icon('sound')} Dengarkan</button></div>
+      <p class="pt-ask">Apa arti kata ini?</p>
+      ${choices}${foot}`);
+    $('#pt-py').addEventListener('click', () => { t.py = !t.py; welcomeView(); });
+    $('#pt-say').addEventListener('click', () => { t.heard = true; });
+  }
   $('#ob-back').addEventListener('click', toLevel);
   $('#pt-stop').addEventListener('click', toLevel);
-  $('#pt-py').addEventListener('click', () => { t.py = !t.py; welcomeView(); });
-  $('#pt-say').addEventListener('click', () => { t.heard = true; });
+  const next = () => {
+    t.locked = false;
+    t.tiles = null; t.picked = null;
+    t.asked++;
+    t.i++;
+    const step = levelStep(t.right, t.i);
+    if (step !== 'more') {
+      const r = afterLevel(t.level, step === 'pass');
+      if (r.next) Object.assign(t, { level: r.next, qs: placementQs(r.next), i: 0, right: 0 });
+      else Object.assign(t, { result: r.result, passedAll: step === 'pass' });
+    }
+    if (ob.step === 'test') welcomeView();
+  };
+  const mark = (ok) => {
+    t.locked = true;
+    t.by[q.type].n++;
+    if (ok) { t.right++; t.total++; t.by[q.type].ok++; }
+  };
   const answer = (k) => {
     if (t.locked) return;
-    t.locked = true;
+    if (q.type === 'susun') {
+      const said = k === null ? null : t.picked.map((j) => t.tiles[j].w);
+      const ok = !!said && orderOk(said, q.words);
+      mark(ok);
+      const build = $('#build');
+      build.classList.add(ok ? 'ok' : 'bad');
+      if (!ok) build.insertAdjacentHTML('afterend', `<div class="feedback bad">Urutan yang benar: <span class="hz" lang="${lang}">${esc(zh(q.zh))}</span></div>`);
+      $$('.wtile, #pt-check, #pt-idk').forEach((b) => { b.disabled = true; });
+      setTimeout(next, ok ? 600 : 2200);
+      return;
+    }
     const ok = k !== null && q.opts[k] === q.answer;
-    if (ok) { t.right++; t.total++; }
+    mark(ok);
     $$('.opt').forEach((b) => {
       b.disabled = true;
       if (q.opts[Number(b.dataset.k)] === q.answer) b.classList.add('right');
       else if (Number(b.dataset.k) === k) b.classList.add('wrong');
     });
-    setTimeout(() => {
-      t.locked = false;
-      t.asked++;
-      t.i++;
-      const step = levelStep(t.right, t.i);
-      if (step !== 'more') {
-        const r = afterLevel(t.level, step === 'pass');
-        if (r.next) Object.assign(t, { level: r.next, qs: buildLevelQuiz(WORDS, r.next, EXTRA_LEVEL), i: 0, right: 0 });
-        else Object.assign(t, { result: r.result, passedAll: step === 'pass' });
-      }
-      if (ob.step === 'test') welcomeView();
-    }, ok ? 450 : 1100);
+    setTimeout(next, ok ? 450 : 1100);
   };
   $$('.opt').forEach((b) => b.addEventListener('click', () => answer(Number(b.dataset.k))));
+  $('#pt-check')?.addEventListener('click', () => answer(0));
   $('#pt-idk').addEventListener('click', () => answer(null));
 }
+/** One level's questions: sentences come from the graded readings when they could be loaded. */
+const placementQs = (lv) => buildLevelMix(WORDS, READINGS?.length ? sentencesOf(READINGS, lv) : [], lv);
 
 const LEVEL_MARK = ['一', '二', '三', '四', '五', '六'];
 /** Folder of a deck on "Set saya": its HSK level, its library group, Buatan sendiri, or Contoh. */
