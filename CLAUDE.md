@@ -1,4 +1,4 @@
-# Kartu Mandarin: catatan untuk Claude Code
+# Xiaoka (小卡, dulu Kartu Mandarin): catatan untuk Claude Code
 
 ## Menambah atau mengubah set kartu
 
@@ -213,3 +213,10 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 ## Desain: skill impeccable
 
 `.claude/skills/impeccable` (Apache 2.0, disalin dari github.com/pbakaus/impeccable versi 4.13.8; `npx impeccable install` gagal di sesi cloud karena impeccable.style diblokir). `.claude/settings.json` memasang hook detektornya (setelah Edit/Write dan saat Stop). Mesin detektor diunduh launcher dari GitHub Releases ke `~/.impeccable/`, tidak di-commit. Pemeriksaan penuh: jalankan `PORT=8123 node scripts/serve.js`, lalu `.claude/skills/impeccable/scripts/impeccable detect http://localhost:8123/ "http://localhost:8123/#settings"`. Untuk berkas .css/.js saja detektor hanya memakai regex (hasilnya kurang lengkap).
+
+## Nama dan ikon
+
+- Nama aplikasi Xiaoka 小卡 (dulu Kartu Mandarin); ID paket Android tetap `com.joseyap.kartumandarin` karena login Google
+  dan pembaruan APK bergantung padanya. Repo juga tetap bernama Kartu-Mandarin.
+- Semua ikon (web, adaptif Android, ikon lama, splash) dibuat `node scripts/app-icon.mjs` dari satu gambar SVG di skrip itu.
+  Ubah gambarnya di sana, jangan mengedit PNG satu per satu.

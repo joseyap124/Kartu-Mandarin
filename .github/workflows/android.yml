@@ -1,7 +1,7 @@
 name: Android APK
 
-# Builds the Kartu Mandarin APK. On pushes to main it is also published as a GitHub Release,
-# so it can be downloaded straight from the phone (Releases → KartuMandarin-<version>.apk).
+# Builds the Xiaoka APK. On pushes to main it is also published as a GitHub Release,
+# so it can be downloaded straight from the phone (Releases → Xiaoka-<version>.apk).
 on:
   push:
     branches: [main]
@@ -62,13 +62,13 @@ jobs:
       - name: Rename APK
         run: |
           mkdir -p out
-          cp android/app/build/outputs/apk/release/app-release.apk "out/KartuMandarin-1.0.${{ github.run_number }}.apk"
+          cp android/app/build/outputs/apk/release/app-release.apk "out/Xiaoka-1.0.${{ github.run_number }}.apk"
           ls -l out
       # A short-lived copy for testing a PR build; a full artifact quota must not fail the build.
       - uses: actions/upload-artifact@v4
         continue-on-error: true
         with:
-          name: KartuMandarin-1.0.${{ github.run_number }}
+          name: Xiaoka-1.0.${{ github.run_number }}
           path: out/*.apk
           if-no-files-found: error
           retention-days: 7
@@ -84,7 +84,7 @@ jobs:
             gh release upload "$tag" out/*.apk --clobber
           else
             gh release create "$tag" out/*.apk \
-              --title "Kartu Mandarin 1.0.${{ github.run_number }}" \
+              --title "Xiaoka 1.0.${{ github.run_number }}" \
               --notes-file notes.md \
               --target "${{ github.sha }}"
           fi

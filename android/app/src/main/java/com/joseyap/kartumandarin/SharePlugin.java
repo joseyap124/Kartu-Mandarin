@@ -7,7 +7,7 @@ import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
 
-// Teks yang dibagikan dari aplikasi lain ("Bagikan" → Kartu Mandarin). Capacitor meneruskan intent
+// Teks yang dibagikan dari aplikasi lain ("Bagikan" → Xiaoka). Capacitor meneruskan intent
 // pembuka dan setiap intent baru ke handleOnNewIntent; teks disimpan sampai aplikasi web
 // mengambilnya dengan Plugins.KartuShare.take(), lalu dibuang supaya tidak terbuka dua kali.
 @CapacitorPlugin(name = "KartuShare")

@@ -23,5 +23,5 @@ export function serve(p = port) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   serve();
-  console.log(`Kartu Mandarin: http://localhost:${port}`);
+  console.log(`Xiaoka: http://localhost:${port}`);
 }

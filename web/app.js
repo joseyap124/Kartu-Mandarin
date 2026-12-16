@@ -1,4 +1,4 @@
-// Kartu Mandarin: the app shell. Screens are routed on the URL hash so Android's back button
+// Xiaoka (小卡): the app shell. Screens are routed on the URL hash so Android's back button
 // and the browser's back button both step back one screen.
 import { numToMark, tonePieces, pinyinMatches, hanCount, syllables } from './lib/pinyin.js';
 import { schedule, nextInterval, reviewQueue, intervalLabel, isMastered, isNew, RATINGS } from './lib/srs.js';
@@ -416,8 +416,8 @@ function welcomeView() {
   if (ob.busy) return;
   const page = (body) => { app.innerHTML = `<div class="welcome">${body}</div>`; };
   if (ob.step === 1) {
-    page(`<div class="tzg wmark"><span>学</span></div>
-      <h1>Selamat datang di Kartu Mandarin</h1>
+    page(`<img class="wlogo" src="icons/icon-192.png" width="88" height="88" alt="">
+      <h1>Selamat datang di Xiaoka <span class="hz" lang="zh-CN">小卡</span></h1>
       <p class="muted">Hanzi mana yang ingin dipelajari? Pilihan ini bisa diubah kapan saja di Pengaturan.</p>
       <div class="wopts">${[['simp', '学习 汉字', 'Sederhana', 'Tiongkok daratan, Singapura, dan ujian HSK', 'zh-CN'], ['trad', '學習 漢字', 'Tradisional', 'Taiwan dan Hong Kong', 'zh-Hant']].map(([v, ex, t, sub, lang]) => `<button type="button" class="wopt" data-script="${v}" aria-pressed="${(S.set.script || 'simp') === v}"><span class="fmark wide hz${v === 'trad' ? ' tc' : ''}" lang="${lang}">${ex}</span><span><b>${t}</b><small>${sub}</small></span>${icon('right')}</button>`).join('')}</div>`);
     $$('[data-script]').forEach((b) => b.addEventListener('click', () => {
@@ -447,7 +447,7 @@ function welcomeView() {
     const [goal, newLimit] = goals[Number(b.dataset.goal)];
     Object.assign(S.set, { goal, newLimit });
     ob.busy = true;
-    app.innerHTML = `<div class="welcome"><div class="tzg wmark"><span>学</span></div><h1>Menyiapkan HSK ${ob.lv}…</h1><p class="muted" id="ob-n">Mengunduh daftar bab.</p></div>`;
+    app.innerHTML = `<div class="welcome"><img class="wlogo" src="icons/icon-192.png" width="88" height="88" alt=""><h1>Menyiapkan HSK ${ob.lv}…</h1><p class="muted" id="ob-n">Mengunduh daftar bab.</p></div>`;
     await syncDecks();
     const todo = S.library.filter((e) => e.group === `HSK ${ob.lv}` && !S.decks.some((d) => d.src === e.id));
     let done = 0;
@@ -575,7 +575,7 @@ function homeView() {
       <span><b>${esc(g)}</b><small>${ds.length} set · ${n} kartu</small>${dd ? `<span class="tag due">${dd} perlu diulas</span>` : ''}</span></a>`;
   }).join('');
   const explore = (href, ic, title, sub) => `<a class="xtile" href="${href}">${icon(ic)}<span><b>${title}</b><small>${sub}</small></span></a>`;
-  app.innerHTML = `${top('Kartu Mandarin', {
+  app.innerHTML = `${top('Xiaoka', {
     back: '', big: true,
     actions: `<a class="icon" href="#stats" aria-label="Statistik">${icon('chart')}</a><a class="icon" href="#settings" aria-label="Pengaturan">${icon('gear')}</a>`,
     extra: `<a class="searchbar" href="#search">${icon('search')}<span>Cari hanzi, pinyin, atau arti</span></a>`,
@@ -1891,7 +1891,7 @@ function readListView(_, raw) {
   if (tab === 'saya') {
     const list = myReads().map((o) => item({ ...o, n: hanCount(o.text), q: [] }));
     $('#rlist').innerHTML = `<p class="muted intro">Ketik atau tempelkan teks bahasa Mandarin sendiri, misalnya bacaan dari buku pelajaran Anda. Teks hanya disimpan di perangkat ini dan tidak dibagikan. Setiap kata dapat diketuk untuk melihat artinya.</p>
-      ${list.length ? `<div class="rlist">${list.join('')}</div>` : `<div class="empty"><p>Belum ada bacaan sendiri.</p>${NATIVE ? '<p class="muted">Teks Mandarin dari aplikasi lain juga bisa ditambahkan: pilih Bagikan, lalu Kartu Mandarin.</p>' : ''}<a class="btn primary" href="#readnew">${icon('plus')} Tambah bacaan</a></div>`}`;
+      ${list.length ? `<div class="rlist">${list.join('')}</div>` : `<div class="empty"><p>Belum ada bacaan sendiri.</p>${NATIVE ? '<p class="muted">Teks Mandarin dari aplikasi lain juga bisa ditambahkan: pilih Bagikan, lalu Xiaoka.</p>' : ''}<a class="btn primary" href="#readnew">${icon('plus')} Tambah bacaan</a></div>`}`;
     return;
   }
   loadReadings().then((all) => {
@@ -3152,7 +3152,7 @@ async function toggleRec(text, btn) {
   if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) { toast('Perangkat ini tidak mendukung perekaman suara.'); return; }
   let stream;
   try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) {
-    toast(NATIVE ? 'Izin mikrofon ditolak. Izinkan mikrofon untuk Kartu Mandarin di Setelan ponsel.' : 'Izin mikrofon ditolak. Izinkan mikrofon untuk situs ini di pengaturan peramban.');
+    toast(NATIVE ? 'Izin mikrofon ditolak. Izinkan mikrofon untuk Xiaoka di Setelan ponsel.' : 'Izin mikrofon ditolak. Izinkan mikrofon untuk situs ini di pengaturan peramban.');
     return;
   }
   const mr = new MediaRecorder(stream);
@@ -3619,7 +3619,7 @@ function settingsView() {
       <div class="row"><button type="button" class="btn" id="backup">Salin cadangan</button>${NATIVE ? '' : '<button type="button" class="btn" id="dl">Unduh file .json</button>'}
         <label class="btn" for="file">Pulihkan dari file</label><input type="file" id="file" accept=".json,application/json,text/plain" hidden></div></div>
       <details class="set-row"><summary>Pulihkan dari teks yang ditempel</summary><textarea id="paste" placeholder="Tempel isi cadangan di sini"></textarea><button type="button" class="btn" id="restore" style="margin-top:8px">Pulihkan</button></details>`)}
-    ${group('Tentang', `<div class="set-row"><span class="txt"><b>Kartu Mandarin</b><small>${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${S.streak.best || 0} hari</small></span></div>
+    ${group('Tentang', `<div class="set-row"><span class="txt"><b>Xiaoka <span class="hz" lang="zh-CN">小卡</span></b><small>${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${S.streak.best || 0} hari</small></span></div>
       <a class="set-row" href="https://github.com/joseyap124/Kartu-Mandarin" target="_blank" rel="noopener"><span class="txt"><b>Kode sumber</b><small>github.com/joseyap124/Kartu-Mandarin</small></span>${icon('right')}</a>`)}
   </div>`;
   document.querySelectorAll('[data-step]').forEach((b) => b.addEventListener('click', () => {
@@ -3640,7 +3640,7 @@ function settingsView() {
   $('#remind')?.addEventListener('change', async (e) => {
     if (e.target.checked) {
       const perm = await NOTIF()?.requestPermissions?.().catch(() => null);
-      if (perm && perm.display !== 'granted') { e.target.checked = false; toast('Izin notifikasi ditolak. Aktifkan melalui Setelan Android → Aplikasi → Kartu Mandarin → Notifikasi.'); return; }
+      if (perm && perm.display !== 'granted') { e.target.checked = false; toast('Izin notifikasi ditolak. Aktifkan melalui Setelan Android → Aplikasi → Xiaoka → Notifikasi.'); return; }
     }
     s.remind = e.target.checked; save(); scheduleReminders();
     toast(s.remind ? `Pengingat aktif setiap pukul ${s.remindAt || '19:00'}.` : 'Pengingat dinonaktifkan.');

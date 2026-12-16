@@ -40,7 +40,7 @@ Dipakai bersama buku pelajaran HSK dan kelas. Ritme harian: ulasan kartu yang ja
 
 ## Brand Commitments
 
-- Nama: Kartu Mandarin. Ikon dan warna merah yang sudah ada (`--red: #c8102e`).
+- Nama: Xiaoka 小卡 (dulu Kartu Mandarin). Ikon: kipas tiga kartu dengan 卡 di latar gelap, dibuat `scripts/app-icon.mjs`. Warna merah `--red: #c8102e`.
 - Bahasa: Indonesia baku, menyapa pengguna dengan "Anda", kalimat pendek dan jelas.
 - Warna nada (1 merah, 2 oranye, 3 hijau, 4 biru, netral abu-abu) adalah alat belajar, bukan hiasan; konsisten di semua layar.
 

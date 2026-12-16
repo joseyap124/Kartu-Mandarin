@@ -1,7 +1,7 @@
 {
   "name": "kartu-mandarin",
   "version": "1.0.0",
-  "description": "Kartu Mandarin: flashcard Mandarin ala Quizlet/Knowt untuk Android dan web.",
+  "description": "Xiaoka (小卡): flashcard Mandarin ala Quizlet/Knowt untuk Android dan web.",
   "type": "module",
   "private": true,
   "license": "MIT",

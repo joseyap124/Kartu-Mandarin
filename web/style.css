@@ -827,3 +827,5 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .tf.bad figcaption span { color: var(--bad); }
 .tf.warn figcaption span, .tf.na figcaption span { color: var(--mute); }
 .tfnote { font-size: 12.5px; margin: 8px 0 0; }
+
+.wlogo { display: block; width: 88px; height: 88px; border-radius: 22px; box-shadow: 0 6px 18px rgba(0, 0, 0, .18); margin-bottom: 18px; }
