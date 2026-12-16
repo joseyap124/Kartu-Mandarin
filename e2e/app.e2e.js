@@ -1494,3 +1494,26 @@ test('cari dengan menggambar: Tulis opens a pad; drawn strokes suggest hanzi; pi
   assert.deepEqual(errors, []);
   await page.close();
 });
+
+test('riwayat: Cari Kata with an empty box lists the words opened lately; clearing can be taken back', async () => {
+  const { page, errors } = await open();
+  await page.goto(`${URL}#search`);
+  assert.equal(await page.locator('.hist-head').count(), 0, 'no history yet');
+  for (const w of ['学习', '朋友', '学习']) { await page.goto(`${URL}#word/${encodeURIComponent(w)}`); await page.waitForSelector('.top h1'); }
+  await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); s.lastQuery = ''; localStorage.setItem('kartu-mandarin.v1', JSON.stringify(s)); });
+  await page.goto(`${URL}#search`);
+  await page.fill('#q', '');
+  await page.waitForSelector('.hist-head');
+  // newest first, each word once
+  assert.deepEqual(await page.locator('#res .wrow .h').allInnerTexts(), ['学习', '朋友']);
+  await noOverflow(page);
+  await page.locator('#hist-clear').click();
+  assert.equal(await page.locator('#res .wrow').count(), 0);
+  await page.locator('#hist-undo').click();
+  assert.equal(await page.locator('#res .wrow').count(), 2);
+  // typing replaces the history with results
+  await page.fill('#q', 'pengyou');
+  await page.waitForFunction(() => !document.querySelector('.hist-head') && document.querySelector('#res .wrow'));
+  assert.deepEqual(errors, []);
+  await page.close();
+});

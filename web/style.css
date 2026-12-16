@@ -901,3 +901,7 @@ html { scroll-padding-top: calc(80px + var(--top)); scroll-padding-bottom: calc(
 @media (prefers-reduced-motion: reduce) {
   *, ::before, ::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Cari Kata: recently viewed words */
+.hist-head { justify-content: space-between; margin: 4px 0 4px; }
+.hist-head h2.sub { margin: 0; }

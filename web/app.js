@@ -2489,6 +2489,14 @@ function gramQuizView(_, raw) {
   });
 }
 
+/* Words opened recently (word page), newest first. Kept on this device only and not synced:
+   shown on Cari Kata while the search box is empty. */
+const HIST_KEY = 'kartu-mandarin.riwayat';
+const HIST_MAX = 30;
+const histGet = () => { try { const l = JSON.parse(localStorage.getItem(HIST_KEY)); return Array.isArray(l) ? l : []; } catch (e) { return []; } };
+const histSet = (l) => { try { localStorage.setItem(HIST_KEY, JSON.stringify(l.slice(0, HIST_MAX))); } catch (e) { /* storage full: history is optional */ } };
+const histAdd = (h) => { if (h) histSet([h, ...histGet().filter((x) => x !== h)]); };
+
 function searchView() {
   app.innerHTML = `${top('Cari Kata', { back: '#' })}<div class="page">
     <div class="field"><label for="q">Hanzi, pinyin, atau arti</label><div class="qrow"><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Contoh: 学习, xuexi, xue2xi2, belajar" value="${esc(S.lastQuery || '')}"><button type="button" class="btn" id="hw-toggle" aria-expanded="${hwOpen}" aria-controls="hw">${icon('pen')}<span>Tulis</span></button></div></div>
@@ -2501,7 +2509,7 @@ function searchView() {
     const q = input.value;
     S.lastQuery = q;
     if (!WORDS.length) { $('#res').innerHTML = '<p class="muted">Kamus sedang dimuat…</p>'; return; }
-    if (!q.trim()) { $('#res').innerHTML = ''; return; }
+    if (!q.trim()) { showHist(); return; }
     const sq = simplified(q).trim();
     const hits = searchWords(WORDS, sq, 60, CED);
     // A sentence (or any hanzi that is not one word) is split into words.
@@ -2518,6 +2526,23 @@ function searchView() {
       + (hits.length ? `<h2 class="sub">${hits.length >= 60 ? '60 hasil teratas' : `${hits.length} hasil`}</h2><ul class="terms">${hits.map(wordRow).join('')}</ul>`
         : parts.length > 1 ? '' : `<div class="empty"><p>Tidak ada kata yang cocok dengan “${esc(q)}”.</p></div>`) + note;
   };
+  // The empty box lists the words opened recently, with a way to clear them (and take that back).
+  let cleared = null;
+  function showHist() {
+    const hist = histGet();
+    if (cleared && !hist.length) {
+      $('#res').innerHTML = '<div class="row hist-head"><p class="muted">Riwayat dihapus.</p><button type="button" class="btn ghost sm" id="hist-undo">Batalkan</button></div>';
+      $('#hist-undo').addEventListener('click', () => { histSet(cleared); cleared = null; showHist(); });
+      return;
+    }
+    if (!hist.length) { $('#res').innerHTML = ''; return; }
+    const row = (h) => {
+      const e = WORDS.find((w) => w.h === h) || CEDIX?.get(h)?.find((x) => x.h === h) || (DICT?.has(h) ? { h, p: DICT.get(h)[0][0], m: DICT.get(h)[0][1] } : null);
+      return e ? wordRow(e) : `<li><a class="wrow" href="${wordHref(h)}"><span class="h">${esc(zh(h))}</span></a></li>`;
+    };
+    $('#res').innerHTML = `<div class="row hist-head"><h2 class="sub">Terakhir dilihat</h2><button type="button" class="btn ghost sm" id="hist-clear">Hapus riwayat</button></div><ul class="terms">${hist.map(row).join('')}</ul>`;
+    $('#hist-clear').addEventListener('click', () => { cleared = hist; histSet([]); showHist(); });
+  }
   let t = 0;
   input.addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 120); });
   dictReady.then(run);
@@ -3695,6 +3720,7 @@ const senses = (e, say) => {
 let wordTab = { h: '', tab: 'dict' };
 function wordView(_, raw) {
   const h = decodeURIComponent(raw || '');
+  histAdd(h);
   if (wordTab.h !== h) wordTab = { h, tab: 'dict' };
   const tab = wordTab.tab;
   const entries = WORDS.filter((w) => w.h === h);
