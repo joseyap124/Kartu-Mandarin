@@ -56,3 +56,12 @@ test('one row per word and reading: HSK first, then topic sets, then own sets', 
   // Different tones are different words.
   assert.deepEqual(searchWords(words, '只').map((w) => w.m).sort(), ['ekor', 'hanya']);
 });
+
+test('a name the query spells out comes before a common word with that meaning', () => {
+  const W = [{ h: '形势', p: 'xíngshì', m: 'situasi / medan', deck: 'hsk5-01' }];
+  const X = [{ h: '棉兰', p: 'Miánlán', m: 'Medan, kota di Provinsi Sumatera Utara, Indonesia', ced: true, i: 0 },
+    { h: '巴黎', p: 'Bālí', m: 'Paris, ibu kota Prancis', ced: true, i: 1 },
+    { h: '巴厘', p: 'Bālí', m: 'Bali, provinsi di Indonesia', ced: true, i: 2 }];
+  assert.deepEqual(searchWords(W, 'medan', 5, X).map((w) => w.h), ['棉兰', '形势']);
+  assert.deepEqual(searchWords(W, 'bali', 5, X).map((w) => w.h), ['巴厘', '巴黎']);
+});

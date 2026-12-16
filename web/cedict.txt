@@ -9118,7 +9118,7 @@
 拴		shuan1	mengikat
 热门	熱門	re4 men2	populer; panas; sedang tren
 生物学	生物學	sheng1 wu4 xue2	biologi
-盾		dun4	perisai (KP:面[mian4]) / (mata uang) dong Vietnam / satuan mata uang beberapa negara (rupiah Indonesia, gulden Belanda, dll.)
+盾		dun4	satuan mata uang beberapa negara (rupiah Indonesia, gulden Belanda, dll.) / perisai (KP:面[mian4]) / (mata uang) dong Vietnam
 耕		geng1	membajak / mengolah tanah
 脂		zhi1	lemak / perona pipi (kosmetik) / resin
 见证	見證	jian4 zheng4	menyaksikan / saksi / bukti
@@ -28849,7 +28849,7 @@
 梧		wu2	Sterculia platanifolia
 权且	權且	quan2 qie3	sementara / saat ini
 权谋	權謀	quan2 mou2	tipu daya / taktik
-民主党	民主黨	Min2 zhu3 dang3	Partai Demokrat / Demokrat (Partai Demokrat), partai politik di Indonesia
+民主党	民主黨	Min2 zhu3 dang3	Demokrat (Partai Demokrat), partai politik di Indonesia / Partai Demokrat
 沉郁	沉鬱	chen2 yu4	melankolis; muram
 沿海地区	沿海地區	yan2 hai3 di4 qu1	wilayah pesisir
 洋务派	洋務派	yang2 wu4 pai4	faksi pembelajaran luar negeri atau Westernisasi pada akhir Dinasti Qing
@@ -51961,7 +51961,7 @@
 沙林		sha1 lin2	sarin (kata pinjaman)
 油泵		you2 beng4	pompa oli
 泅		qiu2	berenang (bentuk terikat)
-泗水		Si4 Shui3	Sungai Si di Shandong / Kabupaten Sishui di Jining 濟寧|济宁[Ji3 ning2], Shandong / Surabaya, ibu kota provinsi Jawa Timur Indonesia
+泗水		Si4 Shui3	Surabaya, ibu kota provinsi Jawa Timur Indonesia / Sungai Si di Shandong / Kabupaten Sishui di Jining 濟寧|济宁[Ji3 ning2], Shandong
 泡妞		pao4 niu1	menjemput gadis / bermain-main dengan gadis / mengejar gadis
 洗劫一空		xi3 jie2 yi1 kong1	mencuri segalanya
 流俗		liu2 su2	(negatif) adat istiadat yang berlaku; adat istiadat vulgar
@@ -63659,6 +63659,7 @@
 肖像权	肖像權	xiao4 xiang4 quan2	hak potret; hak atas citra diri
 讼棍	訟棍	song4 gun4	(negatif) orang yang menghasut gugatan atau memanfaatkan perkara hukum untuk keuntungan pribadi; pengacara licik
 坐山雕		zuo4 shan1 diao1	herring hitam (Aegypius monachus)
+梭罗		Suo1 luo2	Solo (Surakarta), kota di Provinsi Jawa Tengah, Indonesia
 丹佛		Dan1 fo2	Denver, Colorado
 仙后座		Xian1 hou4 zuo4	Cassiopeia (rasi bintang)
 仫佬		Mu4 lao3	kelompok etnis Mulao
@@ -87452,7 +87453,7 @@ B超		B chao1	ultrasonografi mode-B / pemindaian USG prenatal / singkatan dari B
 阿克塞哈萨克族自治县	阿克塞哈薩克族自治縣	A1 ke4 sai4 Ha1 sa4 ke4 zu2 Zi4 zhi4 xian4	Kabupaten Otonomi Kazakh Aksay, di Kota Jiuquan 酒泉市[Jiu3 quan2 Shi4], Gansu
 阿克陶		A1 ke4 tao2	lihat 阿克陶縣|阿克陶县[A1 ke4 tao2 Xian4]
 阿巴嘎旗		A1 ba1 ga1 qi2	Panji Abag atau Avga khoshuu di Liga Xilingol 錫林郭勒盟|锡林郭勒盟[Xi1 lin2 guo1 le4 Meng2], Mongolia Dalam
-阿拉塔斯		A1 la1 ta3 si1	marga Alatas / Ali Alatas (1932-2008), menteri luar negeri Indonesia (1988-1999)
+阿拉塔斯		A1 la1 ta3 si1	Ali Alatas (1932-2008), menteri luar negeri Indonesia (1988-1999) / marga Alatas
 阿拉巴马	阿拉巴馬	A1 la1 ba1 ma3	Alabama, negara bagian AS
 阿森		A1 sen1	Assen, kota di Belanda
 阿尔加维	阿爾加維	A1 er3 jia1 wei2	Algarve (wilayah selatan Portugal)
@@ -87552,6 +87553,16 @@ B超		B chao1	ultrasonografi mode-B / pemindaian USG prenatal / singkatan dari B
 措美县	措美縣	Cuo4 mei3 Xian4	Comai, sebuah kabupaten di Kota Shannan 山南市[Shan1 nan2 Shi4], Tibet
 芒康		Mang2 kang1	lihat 芒康縣|芒康县[Mang2 kang1 Xian4]
 佛州		Fo2 zhou1	Florida (kependekan dari 佛羅里達州|佛罗里达州[Fo2 luo2 li3 da2 Zhou1])
+三宝垄		San1 bao3 long3	Semarang, ibu kota Provinsi Jawa Tengah, Indonesia
+玛琅		Ma3 lang2	Malang, kota di Provinsi Jawa Timur, Indonesia
+帕卢		Pa4 lu2	Palu, ibu kota Provinsi Sulawesi Tengah, Indonesia
+万鸦老		Wan4 ya1 lao3	Manado, ibu kota Provinsi Sulawesi Utara, Indonesia
+巴淡岛		Ba1 dan4 Dao3	Batam, pulau dan kota di Provinsi Kepulauan Riau, Indonesia
+巴厘巴板		Ba1 li2 ba1 ban3	Balikpapan, kota di Provinsi Kalimantan Timur, Indonesia
+马都拉岛		Ma3 du1 la1 Dao3	Madura, pulau di Provinsi Jawa Timur, Indonesia
+科莫多岛		Ke1 mo4 duo1 Dao3	Komodo, pulau di Provinsi Nusa Tenggara Timur, Indonesia
+多巴湖		Duo1 ba1 Hu2	Toba, danau di Provinsi Sumatera Utara, Indonesia
+努山塔拉		Nu3 shan1 ta3 la1	Nusantara, ibu kota baru Indonesia di Kalimantan Timur (IKN)
 %		pa1	percent (Tw)	en
 110		yao1 yao1 ling2	nomor darurat untuk penegak hukum di Tiongkok Daratan dan Taiwan
 119		yao1 yao1 jiu3	nomor darurat untuk layanan pemadam kebakaran di Tiongkok Daratan
@@ -121519,7 +121530,7 @@ Z世代		Z shi4 dai4	Generasi Z; Zoomers
 专业集团党	專業集團黨	Zhuan1 ye4 ji2 tuan2 Dang3	Golkar (Partai Golongan Karya), partai politik di Indonesia
 大印尼行动党	大印尼行動黨	Da4 yin4 ni2 xing2 dong4 Dang3	Gerindra (Partai Gerakan Indonesia Raya), partai politik di Indonesia
 民族觉醒党	民族覺醒黨	Min2 zu2 jue2 xing3 Dang3	PKB (Partai Kebangkitan Bangsa), partai politik di Indonesia
-民族民主党	民族民主黨	Min2 zu2 min2 zhu3 Dang3	NasDem (Partai NasDem / Nasional Demokrat), partai politik di Indonesia
+民族民主党	民族民主黨	Min2 zu2 min2 zhu3 Dang3	Nasional Demokrat), partai politik di Indonesia / NasDem (Partai NasDem
 公正福利党	公正福利黨	Gong1 zheng4 fu2 li4 Dang3	PKS (Partai Keadilan Sejahtera), partai politik di Indonesia
 国民使命党	國民使命黨	Guo2 min2 shi3 ming4 Dang3	PAN (Partai Amanat Nasional), partai politik di Indonesia
 建设团结党	建設團結黨	Jian4 she4 tuan2 jie2 Dang3	PPP (Partai Persatuan Pembangunan), partai politik di Indonesia

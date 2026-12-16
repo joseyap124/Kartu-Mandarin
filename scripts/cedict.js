@@ -84,13 +84,29 @@ const OWN = {
   '安第斯山|An1 di4 si1 shan1': ['Pegunungan Andes'],
 };
 
+// Places in Indonesia that CC-CIDICT lacks as a short name (it has 三宝垄市, 玛琅县 …), so that a
+// search for the city finds its usual name. Only names in common use; checked by hand.
+const PLACES = [
+  ['三宝垄', 'San1 bao3 long3', 'Semarang, ibu kota Provinsi Jawa Tengah, Indonesia'],
+  ['玛琅', 'Ma3 lang2', 'Malang, kota di Provinsi Jawa Timur, Indonesia'],
+  ['梭罗', 'Suo1 luo2', 'Solo (Surakarta), kota di Provinsi Jawa Tengah, Indonesia'],
+  ['帕卢', 'Pa4 lu2', 'Palu, ibu kota Provinsi Sulawesi Tengah, Indonesia'],
+  ['万鸦老', 'Wan4 ya1 lao3', 'Manado, ibu kota Provinsi Sulawesi Utara, Indonesia'],
+  ['巴淡岛', 'Ba1 dan4 Dao3', 'Batam, pulau dan kota di Provinsi Kepulauan Riau, Indonesia'],
+  ['巴厘巴板', 'Ba1 li2 ba1 ban3', 'Balikpapan, kota di Provinsi Kalimantan Timur, Indonesia'],
+  ['马都拉岛', 'Ma3 du1 la1 Dao3', 'Madura, pulau di Provinsi Jawa Timur, Indonesia'],
+  ['科莫多岛', 'Ke1 mo4 duo1 Dao3', 'Komodo, pulau di Provinsi Nusa Tenggara Timur, Indonesia'],
+  ['多巴湖', 'Duo1 ba1 Hu2', 'Toba, danau di Provinsi Sumatera Utara, Indonesia'],
+  ['努山塔拉', 'Nu3 shan1 ta3 la1', 'Nusantara, ibu kota baru Indonesia di Kalimantan Timur (IKN)'],
+];
+
 // One line per word and reading: entries with the same simplified form and the same pinyin (a
 // name and a common word, or two traditional spellings such as 簽/籤) are merged, meanings joined.
 const words = new Map();
-const add = (s, t, p, defs, en) => {
+const add = (s, t, p, defs, en, least = 0) => {
   if (!defs.length || defs.every((d) => VARIANT.test(d))) return;
   // Proper nouns (capitalised pinyin) count less: 王 wáng "king" before 王 Wáng the surname.
-  const rank = (freq.get(s) || 0) / (/^[A-Z]/.test(p) ? 4 : 1);
+  const rank = Math.max(least, (freq.get(s) || 0) / (/^[A-Z]/.test(p) ? 4 : 1));
   const k = `${s}|${clean(p).toLowerCase().replace(/u:/g, 'v').replace(/\s+/g, ' ')}`;
   const w = words.get(k);
   const keep = defs.filter((d) => !VARIANT.test(d));
@@ -117,6 +133,13 @@ for (const e of JSON.parse(readFileSync(cedPath, 'utf8'))) {
 }
 // Words only CC-CIDICT has (it follows CC-CEDICT's newer edits).
 for (const [k, e] of cid) if (!seen.has(k)) add(e.s, e.t, e.p, e.defs, false);
+// Before the other rare names (rank 0): 玛琅 Malang the city before 玛琅县 the regency.
+for (const [h, p, m] of PLACES) add(h, h, p, [m], false, 0.5);
+// Meanings about Indonesia first: 泗水 is Surabaya before the Si River in Shandong.
+for (const w of words.values()) {
+  const id = w.defs.filter((d) => /Indonesia/.test(d));
+  if (id.length && id.length < w.defs.length) w.defs = [...id, ...w.defs.filter((d) => !id.includes(d))];
+}
 
 const lines = [...words.values()].filter((w) => w.defs.length).sort((a, b) => b.rank - a.rank || a.n - b.n)
   .map((w) => [w.s, w.t === w.s ? '' : w.t, w.p, w.defs.join(' / '), ...(w.en ? ['en'] : [])].join('\t'));

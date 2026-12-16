@@ -44,7 +44,11 @@ export function searchWords(words, query, limit = 60, extra = null) {
     if (!m.includes(ql)) return sc;
     // Words in brackets only qualify a meaning: "(computer) disk" is not "computer".
     const parts = w._mp ?? (w._mp = m.replace(/\([^)]*\)/g, ' ').split(/\s*[,;/]\s*/).map((x) => x.trim().replace(/^to /, '')).filter(Boolean));
+    // A name ("Medan, kota di …", "Bali, provinsi …") the query spells out comes before a common
+    // word with that meaning (medan "terrain") and before a pinyin match (巴黎 bālí).
+    const names = w._np ?? (w._np = String(w.m).replace(/\([^)]*\)/g, ' ').split(/\s*[,;/]\s*/).filter((x) => /^\p{Lu}/u.test(x.trim())).map((x) => strip(x.trim().toLowerCase())));
     if (m === ql) sc = Math.min(sc, 0.25);
+    else if (names.includes(ql)) sc = Math.min(sc, 0.4);
     else if (parts.includes(ql)) sc = Math.min(sc, 0.5);
     else if (parts.some((x) => x.startsWith(ql))) sc = Math.min(sc, 1.5);
     else if (word && word.test(m)) sc = Math.min(sc, 3);

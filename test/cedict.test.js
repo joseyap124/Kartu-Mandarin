@@ -84,6 +84,14 @@ test('web/cedict.txt: CC-CIDICT with its licence line, Indonesian, one line per 
   const seen = new Set();
   for (const e of all) { const k = `${e.h}|${e.p.toLowerCase()}`; assert.ok(!seen.has(k), k); seen.add(k); }
   assert.match(get('梅')[0].m, /^plum.*marga Mei/);
+  // Places in Indonesia: the city by its name, the meaning about Indonesia first.
+  const top = (q) => searchWords([], q, 3, all).map((w) => w.h);
+  assert.equal(top('surabaya')[0], '泗水');
+  assert.match(get('泗水')[0].m, /^Surabaya/);
+  assert.equal(top('semarang')[0], '三宝垄');
+  assert.equal(top('medan')[0], '棉兰');
+  assert.equal(top('bali')[0], '巴厘岛');
+  assert.equal(top('nusantara')[0], '努山塔拉');
   const rank = (h) => all.findIndex((e) => e.h === h);
   assert.ok(rank('是') < rank('躺平') && rank('躺平') > 0);
   const hits = searchWords([], 'shi', 5, all).map((w) => w.h);
