@@ -1,0 +1,148 @@
+{
+ "id": "cy-02",
+ "title": "Chengyu · Sikap & watak",
+ "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "实事求是",
+   "p": "shíshì-qiúshì",
+   "m": "objektif, berpegang pada fakta (harfiah: dari kenyataan mencari kebenaran)",
+   "ex": "写报告要实事求是。 Xiě bàogào yào shíshì-qiúshì. — Laporan harus ditulis sesuai fakta."
+  },
+  {
+   "id": "2",
+   "h": "小心翼翼",
+   "p": "xiǎoxīn-yìyì",
+   "m": "sangat berhati-hati (harfiah: hati kecil, penuh hormat)",
+   "ex": "她小心翼翼地把杯子放在桌子上。 Tā xiǎoxīn-yìyì de bǎ bēizi fàng zài zhuōzi shang. — Ia meletakkan gelas di meja dengan sangat hati-hati."
+  },
+  {
+   "id": "3",
+   "h": "自以为是",
+   "p": "zìyǐwéishì",
+   "m": "merasa diri paling benar (harfiah: menganggap diri sendiri benar)",
+   "ex": "他太自以为是了，从来不听别人的意见。 Tā tài zìyǐwéishì le, cónglái bù tīng biérén de yìjiàn. — Ia terlalu merasa benar sendiri, tidak pernah mendengar pendapat orang lain."
+  },
+  {
+   "id": "4",
+   "h": "大公无私",
+   "p": "dàgōng-wúsī",
+   "m": "adil tanpa kepentingan pribadi (harfiah: sangat untuk umum, tanpa pamrih)",
+   "ex": "法官应该大公无私。 Fǎguān yīnggāi dàgōng-wúsī. — Hakim harus adil tanpa kepentingan pribadi."
+  },
+  {
+   "id": "5",
+   "h": "心平气和",
+   "p": "xīnpíng-qìhé",
+   "m": "tenang dan sabar (harfiah: hati datar, napas teratur)",
+   "ex": "我们心平气和地谈一谈吧。 Wǒmen xīnpíng-qìhé de tán yi tán ba. — Mari kita bicarakan dengan tenang."
+  },
+  {
+   "id": "6",
+   "h": "斤斤计较",
+   "p": "jīnjīn-jìjiào",
+   "m": "perhitungan soal hal kecil (harfiah: menghitung setiap jin)",
+   "ex": "朋友之间不要斤斤计较。 Péngyou zhījiān búyào jīnjīn-jìjiào. — Antarteman jangan terlalu perhitungan."
+  },
+  {
+   "id": "7",
+   "h": "见义勇为",
+   "p": "jiànyì-yǒngwéi",
+   "m": "berani membela kebenaran (harfiah: melihat yang benar, berani bertindak)",
+   "ex": "他见义勇为，帮警察抓住了小偷。 Tā jiànyì-yǒngwéi, bāng jǐngchá zhuāzhù le xiǎotōu. — Ia berani bertindak dan membantu polisi menangkap pencuri."
+  },
+  {
+   "id": "8",
+   "h": "助人为乐",
+   "p": "zhùrén-wéilè",
+   "m": "senang menolong orang (harfiah: menolong orang sebagai kesenangan)",
+   "ex": "我的邻居助人为乐，大家都喜欢他。 Wǒ de línjū zhùrén-wéilè, dàjiā dōu xǐhuan tā. — Tetangga saya senang menolong orang; semua menyukainya."
+  },
+  {
+   "id": "9",
+   "h": "优柔寡断",
+   "p": "yōuróu-guǎduàn",
+   "m": "ragu-ragu, tidak tegas (harfiah: lembek dan jarang memutuskan)",
+   "ex": "做决定的时候不要优柔寡断。 Zuò juédìng de shíhou búyào yōuróu-guǎduàn. — Saat mengambil keputusan jangan ragu-ragu."
+  },
+  {
+   "id": "10",
+   "h": "胆小如鼠",
+   "p": "dǎnxiǎo-rúshǔ",
+   "m": "sangat penakut (harfiah: nyalinya sekecil tikus)",
+   "ex": "他胆小如鼠，晚上不敢一个人出门。 Tā dǎnxiǎo-rúshǔ, wǎnshang bù gǎn yí ge rén chūmén. — Ia penakut sekali; malam hari tidak berani keluar sendirian."
+  },
+  {
+   "id": "11",
+   "h": "一心一意",
+   "p": "yìxīn-yíyì",
+   "m": "sepenuh hati (harfiah: satu hati, satu niat)",
+   "ex": "他一心一意地照顾生病的妈妈。 Tā yìxīn-yíyì de zhàogù shēngbìng de māma. — Ia merawat ibunya yang sakit dengan sepenuh hati."
+  },
+  {
+   "id": "12",
+   "h": "心直口快",
+   "p": "xīnzhí-kǒukuài",
+   "m": "blak-blakan, terus terang (harfiah: hati lurus, mulut cepat)",
+   "ex": "她心直口快，有时候会得罪人。 Tā xīnzhí-kǒukuài, yǒu shíhou huì dézuì rén. — Ia blak-blakan, kadang menyinggung orang."
+  },
+  {
+   "id": "13",
+   "h": "骄傲自满",
+   "p": "jiāo’ào-zìmǎn",
+   "m": "sombong dan cepat puas diri (harfiah: angkuh dan puas pada diri sendiri)",
+   "ex": "取得了好成绩也不能骄傲自满。 Qǔdé le hǎo chéngjì yě bù néng jiāo’ào-zìmǎn. — Meski meraih nilai bagus, jangan sombong dan cepat puas."
+  },
+  {
+   "id": "14",
+   "h": "谦虚谨慎",
+   "p": "qiānxū-jǐnshèn",
+   "m": "rendah hati dan berhati-hati",
+   "ex": "他虽然很有名，但是一直谦虚谨慎。 Tā suīrán hěn yǒumíng, dànshì yìzhí qiānxū-jǐnshèn. — Meski terkenal, ia selalu rendah hati dan berhati-hati."
+  },
+  {
+   "id": "15",
+   "h": "光明磊落",
+   "p": "guāngmíng-lěiluò",
+   "m": "jujur dan terbuka (harfiah: terang dan lapang)",
+   "ex": "做人要光明磊落。 Zuòrén yào guāngmíng-lěiluò. — Jadilah orang yang jujur dan terbuka."
+  },
+  {
+   "id": "16",
+   "h": "喜新厌旧",
+   "p": "xǐxīn-yànjiù",
+   "m": "suka yang baru, bosan dengan yang lama",
+   "ex": "他喜新厌旧，手机才用了半年就想换。 Tā xǐxīn-yànjiù, shǒujī cái yòng le bàn nián jiù xiǎng huàn. — Ia mudah bosan; ponselnya baru dipakai setengah tahun sudah ingin diganti."
+  },
+  {
+   "id": "17",
+   "h": "粗心大意",
+   "p": "cūxīn-dàyì",
+   "m": "ceroboh, tidak teliti (harfiah: hati kasar, niat besar)",
+   "ex": "考试的时候千万不要粗心大意。 Kǎoshì de shíhou qiānwàn búyào cūxīn-dàyì. — Saat ujian jangan sampai ceroboh."
+  },
+  {
+   "id": "18",
+   "h": "目中无人",
+   "p": "mùzhōng-wúrén",
+   "m": "congkak, memandang rendah semua orang (harfiah: di matanya tidak ada orang)",
+   "ex": "他目中无人，同事都不喜欢他。 Tā mùzhōng-wúrén, tóngshì dōu bù xǐhuan tā. — Ia congkak; rekan kerjanya tidak menyukainya."
+  },
+  {
+   "id": "19",
+   "h": "宽宏大量",
+   "p": "kuānhóng-dàliàng",
+   "m": "berjiwa besar, pemaaf (harfiah: lapang dan berdaya tampung besar)",
+   "ex": "他宽宏大量，原谅了我的错误。 Tā kuānhóng-dàliàng, yuánliàng le wǒ de cuòwù. — Ia berjiwa besar dan memaafkan kesalahan saya."
+  },
+  {
+   "id": "20",
+   "h": "言而有信",
+   "p": "yán’ér-yǒuxìn",
+   "m": "menepati janji (harfiah: berkata dan dapat dipercaya)",
+   "ex": "做生意要言而有信。 Zuò shēngyi yào yán’ér-yǒuxìn. — Dalam berbisnis kita harus menepati janji."
+  }
+ ]
+}

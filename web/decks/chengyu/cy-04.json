@@ -1,0 +1,148 @@
+{
+ "id": "cy-04",
+ "title": "Chengyu · Keadaan & peristiwa",
+ "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "乱七八糟",
+   "p": "luànqībāzāo",
+   "m": "berantakan, kacau balau",
+   "ex": "他的房间乱七八糟的。 Tā de fángjiān luànqībāzāo de. — Kamarnya berantakan sekali."
+  },
+  {
+   "id": "2",
+   "h": "莫名其妙",
+   "p": "mòmíng-qímiào",
+   "m": "aneh, tanpa alasan yang jelas (harfiah: tak ada yang bisa menjelaskan keanehannya)",
+   "ex": "他莫名其妙地生气了。 Tā mòmíng-qímiào de shēngqì le. — Ia marah tanpa alasan yang jelas."
+  },
+  {
+   "id": "3",
+   "h": "津津有味",
+   "p": "jīnjīn-yǒuwèi",
+   "m": "dengan lahap; dengan penuh minat (harfiah: berliur dan ada rasanya)",
+   "ex": "孩子们津津有味地听爷爷讲故事。 Háizimen jīnjīn-yǒuwèi de tīng yéye jiǎng gùshi. — Anak-anak asyik mendengarkan kakek bercerita."
+  },
+  {
+   "id": "4",
+   "h": "迫不及待",
+   "p": "pòbùjídài",
+   "m": "tidak sabar lagi (harfiah: terdesak sampai tak bisa menunggu)",
+   "ex": "他迫不及待地打开了礼物。 Tā pòbùjídài de dǎkāi le lǐwù. — Ia tidak sabar membuka hadiahnya."
+  },
+  {
+   "id": "5",
+   "h": "不知不觉",
+   "p": "bùzhī-bùjué",
+   "m": "tanpa terasa (harfiah: tanpa tahu, tanpa sadar)",
+   "ex": "不知不觉，我在中国已经住了三年。 Bùzhī-bùjué, wǒ zài Zhōngguó yǐjīng zhù le sān nián. — Tanpa terasa, saya sudah tiga tahun tinggal di Tiongkok."
+  },
+  {
+   "id": "6",
+   "h": "千方百计",
+   "p": "qiānfāng-bǎijì",
+   "m": "dengan segala cara (harfiah: seribu cara, seratus siasat)",
+   "ex": "他千方百计地想办法帮助我们。 Tā qiānfāng-bǎijì de xiǎng bànfǎ bāngzhù wǒmen. — Ia berusaha dengan segala cara untuk membantu kami."
+  },
+  {
+   "id": "7",
+   "h": "层出不穷",
+   "p": "céngchū-bùqióng",
+   "m": "terus bermunculan (harfiah: muncul lapis demi lapis tanpa habis)",
+   "ex": "新的手机应用层出不穷。 Xīn de shǒujī yìngyòng céngchū-bùqióng. — Aplikasi ponsel baru terus bermunculan."
+  },
+  {
+   "id": "8",
+   "h": "日新月异",
+   "p": "rìxīn-yuèyì",
+   "m": "berubah pesat (harfiah: baru setiap hari, berbeda setiap bulan)",
+   "ex": "这座城市的变化日新月异。 Zhè zuò chéngshì de biànhuà rìxīn-yuèyì. — Kota ini berubah pesat dari hari ke hari."
+  },
+  {
+   "id": "9",
+   "h": "一干二净",
+   "p": "yìgān-èrjìng",
+   "m": "bersih tuntas; habis sama sekali",
+   "ex": "他把作业忘得一干二净。 Tā bǎ zuòyè wàng de yìgān-èrjìng. — Ia benar-benar lupa sama sekali soal PR-nya."
+  },
+  {
+   "id": "10",
+   "h": "手忙脚乱",
+   "p": "shǒumáng-jiǎoluàn",
+   "m": "kalang kabut (harfiah: tangan sibuk, kaki kacau)",
+   "ex": "客人突然来了，妈妈忙得手忙脚乱。 Kèrén tūrán lái le, māma máng de shǒumáng-jiǎoluàn. — Tamu datang mendadak; ibu jadi kalang kabut."
+  },
+  {
+   "id": "11",
+   "h": "恍然大悟",
+   "p": "huǎngrán-dàwù",
+   "m": "tiba-tiba tersadar dan paham",
+   "ex": "听了老师的解释，我恍然大悟。 Tīng le lǎoshī de jiěshì, wǒ huǎngrán-dàwù. — Setelah mendengar penjelasan guru, saya tiba-tiba paham."
+  },
+  {
+   "id": "12",
+   "h": "出人意料",
+   "p": "chūrén-yìliào",
+   "m": "di luar dugaan (harfiah: keluar dari perkiraan orang)",
+   "ex": "比赛的结果出人意料。 Bǐsài de jiéguǒ chūrén-yìliào. — Hasil pertandingannya di luar dugaan."
+  },
+  {
+   "id": "13",
+   "h": "不可思议",
+   "p": "bùkě-sīyì",
+   "m": "sulit dipercaya, luar biasa (harfiah: tak dapat dipikirkan)",
+   "ex": "他一个人搬动了这么重的箱子，真是不可思议。 Tā yí ge rén bāndòng le zhème zhòng de xiāngzi, zhēn shì bùkě-sīyì. — Ia sendirian memindahkan peti seberat ini; sungguh sulit dipercaya."
+  },
+  {
+   "id": "14",
+   "h": "理所当然",
+   "p": "lǐsuǒ-dāngrán",
+   "m": "sudah sewajarnya (harfiah: menurut nalar memang harus begitu)",
+   "ex": "父母照顾孩子是理所当然的事。 Fùmǔ zhàogù háizi shì lǐsuǒ-dāngrán de shì. — Orang tua merawat anak adalah hal yang sewajarnya."
+  },
+  {
+   "id": "15",
+   "h": "络绎不绝",
+   "p": "luòyì-bùjué",
+   "m": "tak putus-putus (orang, kendaraan)",
+   "ex": "来参观的游客络绎不绝。 Lái cānguān de yóukè luòyì-bùjué. — Wisatawan yang datang berkunjung tak putus-putus."
+  },
+  {
+   "id": "16",
+   "h": "一清二楚",
+   "p": "yìqīng-èrchǔ",
+   "m": "sangat jelas",
+   "ex": "这件事我记得一清二楚。 Zhè jiàn shì wǒ jì de yìqīng-èrchǔ. — Saya ingat kejadian ini dengan sangat jelas."
+  },
+  {
+   "id": "17",
+   "h": "雪上加霜",
+   "p": "xuěshàng-jiāshuāng",
+   "m": "sudah jatuh tertimpa tangga (harfiah: embun beku di atas salju)",
+   "ex": "他丢了工作，又生了病，真是雪上加霜。 Tā diū le gōngzuò, yòu shēng le bìng, zhēn shì xuěshàng-jiāshuāng. — Ia kehilangan pekerjaan lalu jatuh sakit; sudah jatuh tertimpa tangga."
+  },
+  {
+   "id": "18",
+   "h": "锦上添花",
+   "p": "jǐnshàng-tiānhuā",
+   "m": "menambah keindahan pada yang sudah indah (harfiah: menambahkan bunga pada brokat)",
+   "ex": "这首音乐让电影锦上添花。 Zhè shǒu yīnyuè ràng diànyǐng jǐnshàng-tiānhuā. — Musik ini membuat filmnya semakin indah."
+  },
+  {
+   "id": "19",
+   "h": "一举一动",
+   "p": "yìjǔ-yídòng",
+   "m": "setiap gerak-gerik",
+   "ex": "他的一举一动都被记者拍下来了。 Tā de yìjǔ-yídòng dōu bèi jìzhě pāi xialai le. — Setiap gerak-geriknya dipotret wartawan."
+  },
+  {
+   "id": "20",
+   "h": "半信半疑",
+   "p": "bànxìn-bànyí",
+   "m": "setengah percaya setengah ragu",
+   "ex": "听了他的话，我半信半疑。 Tīng le tā de huà, wǒ bànxìn-bànyí. — Mendengar perkataannya, saya setengah percaya setengah ragu."
+  }
+ ]
+}

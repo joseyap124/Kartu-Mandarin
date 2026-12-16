@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
 import { numToMark, syllables, toneOf, pinyinMatches, tonePieces } from '../web/lib/pinyin.js';
 import { schedule, nextInterval, reviewQueue, intervalLabel, isMastered } from '../web/lib/srs.js';
 import { meaningMatches, normalize } from '../web/lib/answer.js';
@@ -127,5 +128,19 @@ test('starter decks have pinyin whose syllables match the characters', () => {
       assert.ok(pieces.length > 1 || [...c.h].length === 1, `${c.h} ${c.p}`);
       assert.ok(pieces.every((p) => p.tone), `${c.h} ${c.p}`);
     }
+  }
+});
+
+test('Chengyu sets: 100 different four-hanzi idioms, pinyin lined up, each in its sentence', () => {
+  const dir = new URL('../web/decks/chengyu/', import.meta.url);
+  const all = readdirSync(dir).flatMap((f) => JSON.parse(readFileSync(new URL(f, dir), 'utf8')).cards);
+  assert.equal(all.length, 100);
+  assert.equal(new Set(all.map((c) => c.h)).size, 100);
+  for (const c of all) {
+    const pieces = tonePieces(c.h, 'hanzi', c.p);
+    assert.equal(pieces.length, 4, `${c.h} ${c.p}`);
+    assert.ok(pieces.every((p) => p.tone), `${c.h} ${c.p}`);
+    assert.ok(c.ex.startsWith(c.ex.split(' ')[0]) && c.ex.split(' ')[0].includes(c.h), `${c.h}: contoh memuat chengyu`);
+    assert.match(c.m, /\S/);
   }
 });

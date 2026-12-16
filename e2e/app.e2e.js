@@ -198,7 +198,7 @@ test('the full dictionary: words outside HSK by pinyin and Indonesian, a sentenc
   const picks = await page.locator('#setpick .picks b').allInnerTexts();
   assert.equal(picks[0], 'Kata dari kamus');
   assert.ok(!picks.some((t) => /Bab \d/.test(t)), 'HSK chapter sets are not offered');
-  assert.deepEqual((await page.locator('#setpick .picks h3').allTextContents()), ['Set saya', 'Laboratorium', 'Permesinan']);
+  assert.deepEqual((await page.locator('#setpick .picks h3').allTextContents()), ['Set saya', 'Laboratorium', 'Permesinan', 'Chengyu']);
   await page.locator('#setpick .picks label', { hasText: 'Kata dari kamus' }).click();
   await page.locator('#setpick #sp-done').click();
   await page.waitForFunction(() => /Tersimpan di Kata dari kamus/.test(document.querySelector('.worddet')?.innerText || ''));
@@ -391,7 +391,7 @@ test('the library adds one HSK chapter, then a whole level, and keeps them after
   await page.goto(`${URL}#library`);
   await page.waitForSelector('details[data-group]');
   assert.deepEqual(await page.locator('details[data-group]').evaluateAll((els) => els.map((e) => e.dataset.group)),
-    ['HSK 1', 'HSK 2', 'HSK 3', 'HSK 4', 'HSK 5', 'HSK 6', 'Permesinan', 'Laboratorium']);
+    ['HSK 1', 'HSK 2', 'HSK 3', 'HSK 4', 'HSK 5', 'HSK 6', 'Permesinan', 'Laboratorium', 'Chengyu']);
   const hsk1 = page.locator('details[data-group="HSK 1"]');
   await hsk1.locator('summary').click();
   await shot(page, '9-library');

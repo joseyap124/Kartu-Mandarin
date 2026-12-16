@@ -1,0 +1,148 @@
+{
+ "id": "cy-05",
+ "title": "Chengyu · Kisah klasik",
+ "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "守株待兔",
+   "p": "shǒuzhū-dàitù",
+   "m": "menunggu keberuntungan tanpa berusaha (harfiah: menjaga tunggul pohon menunggu kelinci)",
+   "ex": "找工作不能守株待兔，要主动去申请。 Zhǎo gōngzuò bù néng shǒuzhū-dàitù, yào zhǔdòng qù shēnqǐng. — Mencari kerja tidak bisa hanya menunggu keberuntungan; harus aktif melamar."
+  },
+  {
+   "id": "2",
+   "h": "画蛇添足",
+   "p": "huàshé-tiānzú",
+   "m": "berbuat berlebihan sehingga justru merusak (harfiah: menggambar ular lalu menambahkan kaki)",
+   "ex": "这篇文章已经很好了，再加这一段就是画蛇添足。 Zhè piān wénzhāng yǐjīng hěn hǎo le, zài jiā zhè yí duàn jiù shì huàshé-tiānzú. — Artikel ini sudah bagus; menambahkan paragraf ini justru berlebihan."
+  },
+  {
+   "id": "3",
+   "h": "亡羊补牢",
+   "p": "wángyáng-bǔláo",
+   "m": "memperbaiki setelah rugi, belum terlambat (harfiah: domba hilang, kandang diperbaiki)",
+   "ex": "这次考得不好，亡羊补牢，现在开始努力还来得及。 Zhè cì kǎo de bù hǎo, wángyáng-bǔláo, xiànzài kāishǐ nǔlì hái láidejí. — Ujian kali ini kurang baik, tetapi belum terlambat; mulai berusaha sekarang masih sempat."
+  },
+  {
+   "id": "4",
+   "h": "对牛弹琴",
+   "p": "duìniú-tánqín",
+   "m": "bicara kepada orang yang tidak mengerti (harfiah: memainkan kecapi untuk sapi)",
+   "ex": "跟他讲音乐理论，简直是对牛弹琴。 Gēn tā jiǎng yīnyuè lǐlùn, jiǎnzhí shì duìniú-tánqín. — Menjelaskan teori musik kepadanya sama saja dengan bicara kepada tembok."
+  },
+  {
+   "id": "5",
+   "h": "井底之蛙",
+   "p": "jǐngdǐ-zhīwā",
+   "m": "katak dalam tempurung (harfiah: katak di dasar sumur)",
+   "ex": "多出去看看世界，不要做井底之蛙。 Duō chūqu kànkan shìjiè, búyào zuò jǐngdǐ-zhīwā. — Seringlah melihat dunia luar, jangan jadi katak dalam tempurung."
+  },
+  {
+   "id": "6",
+   "h": "掩耳盗铃",
+   "p": "yǎn’ěr-dàolíng",
+   "m": "menipu diri sendiri (harfiah: menutup telinga sambil mencuri lonceng)",
+   "ex": "不复习就去考试，还说自己没问题，这是掩耳盗铃。 Bú fùxí jiù qù kǎoshì, hái shuō zìjǐ méi wèntí, zhè shì yǎn’ěr-dàolíng. — Ikut ujian tanpa belajar lalu bilang tidak ada masalah, itu menipu diri sendiri."
+  },
+  {
+   "id": "7",
+   "h": "刻舟求剑",
+   "p": "kèzhōu-qiújiàn",
+   "m": "berpikir kaku, tidak menyesuaikan dengan keadaan (harfiah: menandai perahu untuk mencari pedang yang jatuh)",
+   "ex": "情况已经变了，还用老办法就是刻舟求剑。 Qíngkuàng yǐjīng biàn le, hái yòng lǎo bànfǎ jiù shì kèzhōu-qiújiàn. — Keadaan sudah berubah; memakai cara lama sama saja dengan berpikir kaku."
+  },
+  {
+   "id": "8",
+   "h": "拔苗助长",
+   "p": "bámiáo-zhùzhǎng",
+   "m": "terlalu memaksa sehingga merusak (harfiah: menarik bibit agar cepat tumbuh)",
+   "ex": "让五岁的孩子每天学八个小时，这是拔苗助长。 Ràng wǔ suì de háizi měitiān xué bā ge xiǎoshí, zhè shì bámiáo-zhùzhǎng. — Menyuruh anak lima tahun belajar delapan jam sehari itu memaksa yang justru merusak."
+  },
+  {
+   "id": "9",
+   "h": "狐假虎威",
+   "p": "hújiǎ-hǔwēi",
+   "m": "berlagak berkuasa dengan meminjam pengaruh orang lain (harfiah: rubah meminjam wibawa harimau)",
+   "ex": "他仗着老板是他叔叔，在公司里狐假虎威。 Tā zhàngzhe lǎobǎn shì tā shūshu, zài gōngsī li hújiǎ-hǔwēi. — Karena bosnya adalah pamannya, ia berlagak berkuasa di kantor."
+  },
+  {
+   "id": "10",
+   "h": "杞人忧天",
+   "p": "qǐrén-yōutiān",
+   "m": "khawatir tanpa alasan (harfiah: orang negeri Qi takut langit runtuh)",
+   "ex": "别杞人忧天了，事情没那么严重。 Bié qǐrén-yōutiān le, shìqing méi nàme yánzhòng. — Jangan khawatir berlebihan; masalahnya tidak seserius itu."
+  },
+  {
+   "id": "11",
+   "h": "塞翁失马",
+   "p": "sàiwēng-shīmǎ",
+   "m": "musibah bisa membawa berkah (harfiah: kakek di perbatasan kehilangan kuda)",
+   "ex": "丢了那份工作以后，他找到了更好的，真是塞翁失马。 Diū le nà fèn gōngzuò yǐhòu, tā zhǎodào le gèng hǎo de, zhēn shì sàiwēng-shīmǎ. — Setelah kehilangan pekerjaan itu, ia mendapat yang lebih baik; musibah ternyata membawa berkah."
+  },
+  {
+   "id": "12",
+   "h": "自相矛盾",
+   "p": "zìxiāng-máodùn",
+   "m": "bertentangan dengan diri sendiri (harfiah: tombak dan perisainya sendiri saling bertentangan)",
+   "ex": "你刚才说的话和现在说的自相矛盾。 Nǐ gāngcái shuō de huà hé xiànzài shuō de zìxiāng-máodùn. — Perkataanmu tadi bertentangan dengan yang kamu katakan sekarang."
+  },
+  {
+   "id": "13",
+   "h": "滥竽充数",
+   "p": "lànyú-chōngshù",
+   "m": "orang yang tidak cakap ikut-ikutan mengisi jumlah (harfiah: meniup seruling yu asal-asalan agar jumlahnya cukup)",
+   "ex": "我唱歌唱得不好，在合唱团里只是滥竽充数。 Wǒ chàng gē chàng de bù hǎo, zài héchàngtuán li zhǐshì lànyú-chōngshù. — Nyanyian saya tidak bagus; di paduan suara saya hanya ikut mengisi jumlah."
+  },
+  {
+   "id": "14",
+   "h": "画龙点睛",
+   "p": "huàlóng-diǎnjīng",
+   "m": "sentuhan akhir yang menghidupkan (harfiah: melukis naga lalu menambahkan matanya)",
+   "ex": "最后一句话是整篇文章的画龙点睛之笔。 Zuìhòu yí jù huà shì zhěng piān wénzhāng de huàlóng-diǎnjīng zhī bǐ. — Kalimat terakhir adalah sentuhan yang menghidupkan seluruh artikel."
+  },
+  {
+   "id": "15",
+   "h": "卧薪尝胆",
+   "p": "wòxīn-chángdǎn",
+   "m": "menahan derita demi bangkit kembali (harfiah: tidur di atas kayu bakar dan mencicipi empedu)",
+   "ex": "输了比赛以后，他卧薪尝胆，第二年终于拿了冠军。 Shū le bǐsài yǐhòu, tā wòxīn-chángdǎn, dì èr nián zhōngyú ná le guànjūn. — Setelah kalah, ia berlatih keras menahan derita, dan tahun berikutnya akhirnya juara."
+  },
+  {
+   "id": "16",
+   "h": "破釜沉舟",
+   "p": "pòfǔ-chénzhōu",
+   "m": "bertekad bulat tanpa jalan mundur (harfiah: memecahkan periuk, menenggelamkan perahu)",
+   "ex": "他破釜沉舟，辞职去创业了。 Tā pòfǔ-chénzhōu, cízhí qù chuàngyè le. — Dengan tekad bulat, ia berhenti kerja untuk merintis usaha."
+  },
+  {
+   "id": "17",
+   "h": "纸上谈兵",
+   "p": "zhǐshàng-tánbīng",
+   "m": "hanya teori tanpa praktik (harfiah: membahas perang di atas kertas)",
+   "ex": "只看书不练习，就是纸上谈兵。 Zhǐ kàn shū bú liànxí, jiù shì zhǐshàng-tánbīng. — Hanya membaca tanpa berlatih adalah teori belaka."
+  },
+  {
+   "id": "18",
+   "h": "胸有成竹",
+   "p": "xiōngyǒu-chéngzhú",
+   "m": "sudah punya rencana matang, yakin (harfiah: di dada sudah ada gambar bambu yang jadi)",
+   "ex": "他准备得很好，对考试胸有成竹。 Tā zhǔnbèi de hěn hǎo, duì kǎoshì xiōngyǒu-chéngzhú. — Persiapannya matang; ia yakin menghadapi ujian."
+  },
+  {
+   "id": "19",
+   "h": "三人成虎",
+   "p": "sānrén-chénghǔ",
+   "m": "kabar bohong yang diulang banyak orang jadi dipercaya (harfiah: tiga orang bilang ada harimau, jadilah harimau)",
+   "ex": "网上的谣言传多了，三人成虎，很多人就信了。 Wǎngshàng de yáoyán chuán duō le, sānrén-chénghǔ, hěn duō rén jiù xìn le. — Hoaks di internet kalau sering disebar, lama-lama banyak orang percaya."
+  },
+  {
+   "id": "20",
+   "h": "叶公好龙",
+   "p": "Yègōng-hàolóng",
+   "m": "mengaku suka sesuatu tetapi takut saat menghadapinya (harfiah: Tuan Ye suka naga)",
+   "ex": "他说喜欢狗，可是看见狗就跑，真是叶公好龙。 Tā shuō xǐhuan gǒu, kěshì kànjiàn gǒu jiù pǎo, zhēn shì Yègōng-hàolóng. — Katanya suka anjing, tetapi lari saat melihat anjing; suka di mulut saja."
+  }
+ ]
+}

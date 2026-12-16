@@ -1,0 +1,148 @@
+{
+ "id": "cy-01",
+ "title": "Chengyu · Belajar & usaha",
+ "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "一举两得",
+   "p": "yìjǔ-liǎngdé",
+   "m": "sekali dayung dua pulau terlampaui (harfiah: satu tindakan, dua hasil)",
+   "ex": "骑自行车上班既省钱又锻炼身体，真是一举两得。 Qí zìxíngchē shàngbān jì shěng qián yòu duànliàn shēntǐ, zhēn shì yìjǔ-liǎngdé. — Bersepeda ke kantor menghemat uang sekaligus berolahraga; sekali dayung dua pulau terlampaui."
+  },
+  {
+   "id": "2",
+   "h": "半途而废",
+   "p": "bàntú-érfèi",
+   "m": "berhenti di tengah jalan (harfiah: setengah jalan lalu ditinggalkan)",
+   "ex": "学汉语不能半途而废。 Xué Hànyǔ bù néng bàntú-érfèi. — Belajar bahasa Mandarin jangan berhenti di tengah jalan."
+  },
+  {
+   "id": "3",
+   "h": "熟能生巧",
+   "p": "shúnéng-shēngqiǎo",
+   "m": "alah bisa karena biasa (harfiah: kebiasaan melahirkan kecakapan)",
+   "ex": "写汉字没有捷径，熟能生巧。 Xiě Hànzì méiyǒu jiéjìng, shúnéng-shēngqiǎo. — Menulis hanzi tidak ada jalan pintas; alah bisa karena biasa."
+  },
+  {
+   "id": "4",
+   "h": "温故知新",
+   "p": "wēngù-zhīxīn",
+   "m": "mengulang yang lama untuk memahami yang baru (harfiah: menghangatkan yang lama, mengetahui yang baru)",
+   "ex": "考试前要温故知新，把学过的课复习一遍。 Kǎoshì qián yào wēngù-zhīxīn, bǎ xuéguo de kè fùxí yí biàn. — Sebelum ujian, ulangi pelajaran yang sudah lewat agar paham yang baru."
+  },
+  {
+   "id": "5",
+   "h": "学以致用",
+   "p": "xuéyǐ-zhìyòng",
+   "m": "menerapkan apa yang dipelajari (harfiah: belajar untuk dipakai)",
+   "ex": "我们应该学以致用，把知识用到工作中。 Wǒmen yīnggāi xuéyǐ-zhìyòng, bǎ zhīshi yòng dào gōngzuò zhōng. — Kita harus menerapkan ilmu yang dipelajari dalam pekerjaan."
+  },
+  {
+   "id": "6",
+   "h": "废寝忘食",
+   "p": "fèiqǐn-wàngshí",
+   "m": "begitu tekun sampai lupa tidur dan makan (harfiah: meninggalkan tidur, melupakan makan)",
+   "ex": "为了准备比赛，他每天废寝忘食地练习。 Wèile zhǔnbèi bǐsài, tā měitiān fèiqǐn-wàngshí de liànxí. — Demi persiapan lomba, setiap hari ia berlatih sampai lupa makan dan tidur."
+  },
+  {
+   "id": "7",
+   "h": "持之以恒",
+   "p": "chízhī-yǐhéng",
+   "m": "tekun dan konsisten (harfiah: memegangnya dengan keteguhan)",
+   "ex": "锻炼身体贵在持之以恒。 Duànliàn shēntǐ guì zài chízhī-yǐhéng. — Kunci berolahraga adalah konsisten."
+  },
+  {
+   "id": "8",
+   "h": "精益求精",
+   "p": "jīngyì-qiújīng",
+   "m": "terus menyempurnakan yang sudah baik (harfiah: yang halus dibuat lebih halus)",
+   "ex": "这位师傅做事精益求精。 Zhè wèi shīfu zuò shì jīngyì-qiújīng. — Tukang ahli ini selalu menyempurnakan pekerjaannya."
+  },
+  {
+   "id": "9",
+   "h": "循序渐进",
+   "p": "xúnxù-jiànjìn",
+   "m": "bertahap, selangkah demi selangkah (harfiah: mengikuti urutan, maju sedikit demi sedikit)",
+   "ex": "学外语要循序渐进，不能着急。 Xué wàiyǔ yào xúnxù-jiànjìn, bù néng zháojí. — Belajar bahasa asing harus bertahap, tidak boleh terburu-buru."
+  },
+  {
+   "id": "10",
+   "h": "全力以赴",
+   "p": "quánlì-yǐfù",
+   "m": "mengerahkan segenap tenaga (harfiah: dengan seluruh tenaga menuju ke sana)",
+   "ex": "明天的考试，我会全力以赴。 Míngtiān de kǎoshì, wǒ huì quánlì-yǐfù. — Untuk ujian besok, saya akan berusaha sekuat tenaga."
+  },
+  {
+   "id": "11",
+   "h": "专心致志",
+   "p": "zhuānxīn-zhìzhì",
+   "m": "sepenuh perhatian, sangat fokus (harfiah: memusatkan hati, mencurahkan tekad)",
+   "ex": "他专心致志地看书，没听见有人叫他。 Tā zhuānxīn-zhìzhì de kàn shū, méi tīngjiàn yǒu rén jiào tā. — Ia membaca dengan sangat fokus sampai tidak mendengar ada yang memanggilnya."
+  },
+  {
+   "id": "12",
+   "h": "自强不息",
+   "p": "zìqiáng-bùxī",
+   "m": "terus berusaha memperbaiki diri tanpa henti (harfiah: menguatkan diri tanpa beristirahat)",
+   "ex": "他一直自强不息，终于成功了。 Tā yìzhí zìqiáng-bùxī, zhōngyú chénggōng le. — Ia terus berjuang tanpa henti dan akhirnya berhasil."
+  },
+  {
+   "id": "13",
+   "h": "不耻下问",
+   "p": "bùchǐ-xiàwèn",
+   "m": "tidak malu bertanya kepada siapa pun (harfiah: tidak malu bertanya kepada yang lebih rendah)",
+   "ex": "好学生应该不耻下问。 Hǎo xuésheng yīnggāi bùchǐ-xiàwèn. — Murid yang baik tidak malu bertanya kepada siapa pun."
+  },
+  {
+   "id": "14",
+   "h": "举一反三",
+   "p": "jǔyī-fǎnsān",
+   "m": "dari satu contoh memahami banyak hal (harfiah: diangkat satu, dibalas tiga)",
+   "ex": "学数学要会举一反三。 Xué shùxué yào huì jǔyī-fǎnsān. — Belajar matematika harus bisa memahami banyak soal dari satu contoh."
+  },
+  {
+   "id": "15",
+   "h": "事半功倍",
+   "p": "shìbàn-gōngbèi",
+   "m": "usaha sedikit, hasil berlipat (harfiah: kerja separuh, hasil dua kali)",
+   "ex": "方法对了，学习就能事半功倍。 Fāngfǎ duì le, xuéxí jiù néng shìbàn-gōngbèi. — Dengan cara yang tepat, belajar jadi hemat tenaga tetapi hasilnya berlipat."
+  },
+  {
+   "id": "16",
+   "h": "坚持不懈",
+   "p": "jiānchí-búxiè",
+   "m": "gigih tanpa kenal lelah (harfiah: bertahan tanpa mengendur)",
+   "ex": "只要坚持不懈，就一定能学好中文。 Zhǐyào jiānchí-búxiè, jiù yídìng néng xuéhǎo Zhōngwén. — Asal gigih, Anda pasti bisa menguasai bahasa Mandarin."
+  },
+  {
+   "id": "17",
+   "h": "脚踏实地",
+   "p": "jiǎotà-shídì",
+   "m": "bekerja sungguh-sungguh dan realistis (harfiah: kaki menginjak tanah yang kokoh)",
+   "ex": "做事要脚踏实地，不要只说不做。 Zuò shì yào jiǎotà-shídì, búyào zhǐ shuō bú zuò. — Bekerjalah dengan sungguh-sungguh, jangan hanya bicara tanpa bertindak."
+  },
+  {
+   "id": "18",
+   "h": "一丝不苟",
+   "p": "yìsī-bùgǒu",
+   "m": "sangat teliti, tidak ada yang terlewat (harfiah: sehelai benang pun tidak asal-asalan)",
+   "ex": "王老师批改作业一丝不苟。 Wáng lǎoshī pīgǎi zuòyè yìsī-bùgǒu. — Guru Wang memeriksa PR dengan sangat teliti."
+  },
+  {
+   "id": "19",
+   "h": "勤能补拙",
+   "p": "qínnéng-bǔzhuō",
+   "m": "ketekunan menutupi kekurangan bakat (harfiah: rajin dapat menambal kecanggungan)",
+   "ex": "我不太聪明，但是我相信勤能补拙。 Wǒ bú tài cōngming, dànshì wǒ xiāngxìn qínnéng-bǔzhuō. — Saya tidak terlalu pintar, tetapi saya percaya ketekunan bisa menutupi kekurangan."
+  },
+  {
+   "id": "20",
+   "h": "水滴石穿",
+   "p": "shuǐdī-shíchuān",
+   "m": "kegigihan kecil lama-lama berhasil (harfiah: tetesan air melubangi batu)",
+   "ex": "每天背十个生词，水滴石穿，一年就是三千多个。 Měitiān bèi shí ge shēngcí, shuǐdī-shíchuān, yì nián jiù shì sānqiān duō ge. — Menghafal sepuluh kata baru setiap hari, sedikit demi sedikit: setahun jadi lebih dari tiga ribu."
+  }
+ ]
+}

@@ -189,6 +189,7 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 - Kartu boleh punya `img`: path SVG di bawah `web/img/` (mis. `img/mesin/齿轮.svg`). Gambar tampil di sisi arti
   dan di daftar kata sebagai mask berwarna `--ink`, jadi ikut tema terang/gelap. Jangan tampilkan di sisi hanzi.
 - Gambar Permesinan dibuat oleh `scripts/mesin-img.mjs` (lihat komentarnya). Setelah menambah `img`, naikkan `rev`.
+- Set Chengyu dibuat oleh `scripts/chengyu-sets.mjs` (5 set × 20, grup `Chengyu`, id `cy-0N`, tag "Chengyu" di Cari). Pinyin mengikuti gaya kartu HSK (`yìjǔ-liǎngdé`, 一/不 dengan perubahan nadanya). Setelah mengubahnya, naikkan `REV`, lalu jalankan `scripts/check-pinyin.js`, `node scripts/hanzi-data.js`, `npm run dict`, dan `node scripts/trad.js <cedict.json>`.
 - Set Laboratorium dibuat oleh `scripts/lab-sets.mjs` (kata, arti, dan kalimat ada di file itu; jalankan ulang setelah mengubahnya, dan naikkan `REV`). Gambarnya dibuat oleh `scripts/lab-img.mjs`, dan `lab-sets.mjs` memberi `img` pada kata yang punya gambar. Setelah menambah kata dengan hanzi baru, jalankan `node scripts/hanzi-data.js`, `npm run dict`, dan `node scripts/trad.js <cedict.json>`. `trad.js` menyusun bentuk tradisional kata yang tidak ada di CC-CEDICT dari bagian-bagiannya (蒸发 + 皿), asalkan setiap bagian hanya punya satu bentuk.
 
 ## Kamus (Cari Kata)

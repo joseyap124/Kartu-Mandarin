@@ -515,7 +515,7 @@ function deckGroups() {
   const rank = (g) => (/^HSK \d$/.test(g) ? Number(g[4]) : g === 'Buatan sendiri' ? 60 : g === 'Contoh' ? 99 : 50);
   return [...map.entries()].sort((a, b) => rank(a[0]) - rank(b[0]) || a[0].localeCompare(b[0]));
 }
-const GROUP_MARK = { 'Buatan sendiri': '我', Contoh: '例', Permesinan: '机', Laboratorium: '验' };
+const GROUP_MARK = { 'Buatan sendiri': '我', Contoh: '例', Permesinan: '机', Laboratorium: '验', Chengyu: '成' };
 const folderMark = (g) => (/^HSK \d$/.test(g) ? LEVEL_MARK[Number(g[4]) - 1] : GROUP_MARK[g] || '书');
 
 /** One compact row for a deck (title, counts, progress). `strip` drops the "HSK n · " prefix inside a folder. */
@@ -1855,18 +1855,18 @@ function libraryView(_, __, keep = false) {
 let WORDS = [];
 const wordHref = (h) => `#word/${encodeURIComponent(h)}`;
 // The level (or EN) tag sits beside the pinyin, so on a narrow phone the meaning keeps its width.
-const wordTag = (w) => levelOf(w.deck) || (/^lab-/.test(w.deck) ? 'Lab' : /^mesin-/.test(w.deck) ? 'Mesin' : w.own && !w.dict ? 'Set Anda' : w.en ? 'EN' : '');
+const wordTag = (w) => levelOf(w.deck) || (/^lab-/.test(w.deck) ? 'Lab' : /^mesin-/.test(w.deck) ? 'Mesin' : /^cy-/.test(w.deck) ? 'Chengyu' : w.own && !w.dict ? 'Set Anda' : w.en ? 'EN' : '');
 const wordRow = (w) => `<li><a class="wrow" href="${wordHref(w.h)}"><span class="h">${hz(w)}</span><span class="p">${py(w.p)}</span>${wordTag(w) ? ` <span class="tag wtag"${w.en ? ' title="Belum ada terjemahan Indonesia; arti bahasa Inggris dari CC-CEDICT"' : ''}>${wordTag(w)}</span>` : ''}<div class="m${w.ced ? ' clamp' : ''}">${esc(w.m)}</div></a>
   <div class="row keeprow">${sayBtn(w.h, undefined, w.p)}${keepBtn(w)}</div></li>`;
 
 /* ＋ on a word (Cari Kata, word page) opens a menu of sets: the user's own sets and the topic
-   chapters (Laboratorium, Permesinan). Tick the sets the word should be a card in, or make a new
+   chapters (Laboratorium, Permesinan, Chengyu). Tick the sets the word should be a card in, or make a new
    one. ✓ means it is in at least one of them. "Kata dari kamus" is made the first time it is
    ticked; a topic chapter not added yet is added first. A card added to a library chapter is the
    user's own and stays when the chapter is updated (mergeDeck keeps cards without src). HSK
    chapters are not offered: they are the HSK word list. */
 const DICT_SET = 'Kata dari kamus';
-const TOPICS = ['Laboratorium', 'Permesinan'];
+const TOPICS = ['Laboratorium', 'Permesinan', 'Chengyu'];
 const topicOf = (src) => TOPICS.find((t) => S.library.find((e) => e.id === src)?.group === t) || '';
 const ownSets = () => S.decks.filter((d) => !d.src || topicOf(d.src));
 const setsWith = (h) => ownSets().filter((d) => d.cards.some((c) => c.h === h));

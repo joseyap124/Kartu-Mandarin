@@ -1,0 +1,148 @@
+{
+ "id": "cy-03",
+ "title": "Chengyu · Salam & pergaulan",
+ "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "万事如意",
+   "p": "wànshì-rúyì",
+   "m": "semoga semua urusan lancar sesuai harapan (ucapan; harfiah: sepuluh ribu hal sesuai keinginan)",
+   "ex": "祝您新年快乐，万事如意！ Zhù nín xīnnián kuàilè, wànshì-rúyì! — Selamat tahun baru, semoga semua urusan Anda lancar!"
+  },
+  {
+   "id": "2",
+   "h": "恭喜发财",
+   "p": "gōngxǐ-fācái",
+   "m": "selamat dan semoga makmur (ucapan Imlek, “Gong Xi Fa Cai”)",
+   "ex": "过春节的时候，人们见面常说恭喜发财。 Guò Chūnjié de shíhou, rénmen jiànmiàn cháng shuō gōngxǐ-fācái. — Saat Imlek, orang-orang biasa mengucapkan “Gong Xi Fa Cai” ketika bertemu."
+  },
+  {
+   "id": "3",
+   "h": "心想事成",
+   "p": "xīnxiǎng-shìchéng",
+   "m": "semoga semua keinginan terwujud (ucapan; harfiah: yang dipikirkan hati menjadi kenyataan)",
+   "ex": "祝你生日快乐，心想事成！ Zhù nǐ shēngrì kuàilè, xīnxiǎng-shìchéng! — Selamat ulang tahun, semoga semua keinginanmu terwujud!"
+  },
+  {
+   "id": "4",
+   "h": "一路平安",
+   "p": "yílù-píng’ān",
+   "m": "selamat jalan (harfiah: sepanjang jalan selamat)",
+   "ex": "祝你一路平安，到了给我打电话。 Zhù nǐ yílù-píng’ān, dào le gěi wǒ dǎ diànhuà. — Selamat jalan, telepon saya setelah sampai."
+  },
+  {
+   "id": "5",
+   "h": "宾至如归",
+   "p": "bīnzhì-rúguī",
+   "m": "tamu merasa seperti di rumah sendiri (harfiah: tamu datang seperti pulang)",
+   "ex": "这家酒店的服务让人宾至如归。 Zhè jiā jiǔdiàn de fúwù ràng rén bīnzhì-rúguī. — Layanan hotel ini membuat tamu merasa seperti di rumah sendiri."
+  },
+  {
+   "id": "6",
+   "h": "礼尚往来",
+   "p": "lǐshàng-wǎnglái",
+   "m": "kebaikan dibalas kebaikan (harfiah: sopan santun menghargai timbal balik)",
+   "ex": "他送了我礼物，礼尚往来，我也回送他一本书。 Tā sòng le wǒ lǐwù, lǐshàng-wǎnglái, wǒ yě huísòng tā yì běn shū. — Ia memberi saya hadiah; sebagai balasan, saya juga memberinya sebuah buku."
+  },
+  {
+   "id": "7",
+   "h": "久仰大名",
+   "p": "jiǔyǎng-dàmíng",
+   "m": "sudah lama mendengar nama Anda (salam sopan saat berkenalan)",
+   "ex": "王先生，久仰大名，今天终于见到您了。 Wáng xiānsheng, jiǔyǎng-dàmíng, jīntiān zhōngyú jiàndào nín le. — Pak Wang, sudah lama saya mendengar nama Anda; hari ini akhirnya kita bertemu."
+  },
+  {
+   "id": "8",
+   "h": "一见如故",
+   "p": "yíjiàn-rúgù",
+   "m": "langsung akrab pada pertemuan pertama (harfiah: sekali bertemu seperti kenalan lama)",
+   "ex": "我们一见如故，聊了整整一个晚上。 Wǒmen yíjiàn-rúgù, liáo le zhěngzhěng yí ge wǎnshang. — Kami langsung akrab dan mengobrol semalam suntuk."
+  },
+  {
+   "id": "9",
+   "h": "同甘共苦",
+   "p": "tónggān-gòngkǔ",
+   "m": "senasib sepenanggungan (harfiah: bersama merasakan manis dan pahit)",
+   "ex": "他们夫妻同甘共苦二十年。 Tāmen fūqī tónggān-gòngkǔ èrshí nián. — Suami istri itu sudah dua puluh tahun senasib sepenanggungan."
+  },
+  {
+   "id": "10",
+   "h": "情同手足",
+   "p": "qíngtóng-shǒuzú",
+   "m": "akrab seperti saudara kandung (harfiah: perasaannya seperti tangan dan kaki)",
+   "ex": "我和他从小一起长大，情同手足。 Wǒ hé tā cóngxiǎo yìqǐ zhǎngdà, qíngtóng-shǒuzú. — Saya dan dia tumbuh bersama sejak kecil, akrab seperti saudara."
+  },
+  {
+   "id": "11",
+   "h": "患难之交",
+   "p": "huànnàn-zhījiāo",
+   "m": "sahabat di masa susah",
+   "ex": "我们是患难之交，他帮过我很多次。 Wǒmen shì huànnàn-zhījiāo, tā bāngguo wǒ hěn duō cì. — Kami bersahabat sejak masa susah; ia sudah sering membantu saya."
+  },
+  {
+   "id": "12",
+   "h": "相敬如宾",
+   "p": "xiāngjìng-rúbīn",
+   "m": "(suami istri) saling menghormati (harfiah: saling menghormati seperti kepada tamu)",
+   "ex": "爷爷奶奶结婚五十年，一直相敬如宾。 Yéye nǎinai jiéhūn wǔshí nián, yìzhí xiāngjìng-rúbīn. — Kakek dan nenek sudah lima puluh tahun menikah dan selalu saling menghormati."
+  },
+  {
+   "id": "13",
+   "h": "百年好合",
+   "p": "bǎinián-hǎohé",
+   "m": "semoga langgeng sampai tua (ucapan pernikahan; harfiah: seratus tahun rukun)",
+   "ex": "祝你们新婚快乐，百年好合！ Zhù nǐmen xīnhūn kuàilè, bǎinián-hǎohé! — Selamat menempuh hidup baru, semoga langgeng sampai tua!"
+  },
+  {
+   "id": "14",
+   "h": "后会有期",
+   "p": "hòuhuì-yǒuqī",
+   "m": "sampai jumpa lagi lain waktu (harfiah: pertemuan berikutnya ada waktunya)",
+   "ex": "今天就聊到这儿吧，后会有期！ Jīntiān jiù liáo dào zhèr ba, hòuhuì-yǒuqī! — Cukup sampai di sini hari ini; sampai jumpa lagi!"
+  },
+  {
+   "id": "15",
+   "h": "不辞而别",
+   "p": "bùcí-érbié",
+   "m": "pergi tanpa pamit",
+   "ex": "他昨天不辞而别，大家都很担心。 Tā zuótiān bùcí-érbié, dàjiā dōu hěn dānxīn. — Kemarin ia pergi tanpa pamit; semua orang khawatir."
+  },
+  {
+   "id": "16",
+   "h": "有说有笑",
+   "p": "yǒushuō-yǒuxiào",
+   "m": "mengobrol sambil tertawa riang",
+   "ex": "同学们有说有笑地走进教室。 Tóngxuémen yǒushuō-yǒuxiào de zǒujìn jiàoshì. — Para murid masuk kelas sambil mengobrol dan tertawa."
+  },
+  {
+   "id": "17",
+   "h": "七嘴八舌",
+   "p": "qīzuǐ-bāshé",
+   "m": "semua orang bicara bersamaan (harfiah: tujuh mulut delapan lidah)",
+   "ex": "大家七嘴八舌地讨论周末去哪儿玩儿。 Dàjiā qīzuǐ-bāshé de tǎolùn zhōumò qù nǎr wánr. — Semua orang ramai bicara bersamaan membahas mau ke mana akhir pekan."
+  },
+  {
+   "id": "18",
+   "h": "热情好客",
+   "p": "rèqíng-hàokè",
+   "m": "ramah dan suka menjamu tamu",
+   "ex": "这里的人热情好客。 Zhèlǐ de rén rèqíng-hàokè. — Orang-orang di sini ramah dan suka menjamu tamu."
+  },
+  {
+   "id": "19",
+   "h": "推心置腹",
+   "p": "tuīxīn-zhìfù",
+   "m": "berbicara dari hati ke hati (harfiah: menyodorkan hati, menaruh perut)",
+   "ex": "我们推心置腹地谈了很久。 Wǒmen tuīxīn-zhìfù de tán le hěn jiǔ. — Kami lama berbicara dari hati ke hati."
+  },
+  {
+   "id": "20",
+   "h": "宾客盈门",
+   "p": "bīnkè-yíngmén",
+   "m": "tamu berdatangan memenuhi rumah",
+   "ex": "过年的时候，他家宾客盈门。 Guònián de shíhou, tā jiā bīnkè-yíngmén. — Saat tahun baru, rumahnya penuh tamu."
+  }
+ ]
+}

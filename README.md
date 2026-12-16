@@ -132,6 +132,10 @@ Sepuluh set kosakata teknik mesin (202 kata) ada di Pustaka, grup **Permesinan**
 
 52 kata benda yang bisa digambar (roda gigi, bantalan, baut, jangka sorong, mesin bubut, dan lainnya) punya gambar garis. Gambarnya tampil di sisi arti kartu, tidak di sisi hanzi, supaya tidak membocorkan jawaban, dan juga di daftar kata. Kata abstrak seperti 公差 (toleransi) atau 调试 (commissioning) sengaja tidak diberi gambar. Gambarnya dibuat sendiri, kecuali 8 ikon dari Tabler Icons (MIT).
 
+### Chengyu
+
+Lima set berisi 100 chengyu (ungkapan empat hanzi) ada di Pustaka, grup **Chengyu**: belajar dan usaha, sikap dan watak, salam dan pergaulan, keadaan dan peristiwa, serta kisah klasik (守株待兔, 画蛇添足, 塞翁失马 …). Setiap kartu memuat arti, makna harfiah, dan satu kalimat contoh. Chengyu yang sudah ada di daftar HSK (一路顺风, 人山人海 …) tidak diulang. Arti dan kalimatnya ditulis oleh Claude dan belum diperiksa penutur asli. Pinyin diperiksa dengan CC-CEDICT. Set dibuat oleh `scripts/chengyu-sets.mjs`; filenya ada di `web/decks/chengyu/`.
+
 ### Laboratorium
 
 Dua belas set kosakata laboratorium (242 kata) ada di Pustaka, grup **Laboratorium**: alat gelas dan alat dasar, alat ukur dan instrumen, keselamatan, kimia (zat dan larutan, reaksi dan proses, unsur dan senyawa umum, kimia organik dan bahan), biologi dan mikrobiologi, analisis dan mutu data, laporan dan metode, fisika, serta pengelolaan laboratorium. Setiap kata punya kalimat contoh, dan 47 alat punya gambar garis. Kata, kalimat, dan gambarnya dibuat oleh Claude, kecuali 13 ikon dari Tabler Icons. Pinyin kartu dan kalimat diperiksa dengan CC-CEDICT. Kata majemuk yang tidak ada di CC-CEDICT (misalnya 试管架, 容量瓶, 通风橱) diperiksa pinyinnya per hanzi. Arti teknisnya belum diperiksa ahli. Set dibuat oleh `scripts/lab-sets.mjs` dan gambar oleh `scripts/lab-img.mjs`. Filenya ada di `web/decks/lab/`.

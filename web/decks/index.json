@@ -2200,6 +2200,61 @@
    "auto": false,
    "group": "Laboratorium",
    "mark": "柜"
+  },
+  {
+   "id": "cy-01",
+   "file": "chengyu/cy-01.json",
+   "title": "Chengyu · Belajar & usaha",
+   "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Chengyu",
+   "mark": "学"
+  },
+  {
+   "id": "cy-02",
+   "file": "chengyu/cy-02.json",
+   "title": "Chengyu · Sikap & watak",
+   "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Chengyu",
+   "mark": "心"
+  },
+  {
+   "id": "cy-03",
+   "file": "chengyu/cy-03.json",
+   "title": "Chengyu · Salam & pergaulan",
+   "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Chengyu",
+   "mark": "礼"
+  },
+  {
+   "id": "cy-04",
+   "file": "chengyu/cy-04.json",
+   "title": "Chengyu · Keadaan & peristiwa",
+   "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Chengyu",
+   "mark": "事"
+  },
+  {
+   "id": "cy-05",
+   "file": "chengyu/cy-05.json",
+   "title": "Chengyu · Kisah klasik",
+   "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+   "count": 20,
+   "rev": 1,
+   "auto": false,
+   "group": "Chengyu",
+   "mark": "古"
   }
  ]
 }

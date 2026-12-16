@@ -43,8 +43,8 @@ export function idRoots(word) {
 }
 const sharesRoot = (a, b) => { for (const x of a) if (x.length >= 4 && b.has(x)) return true; return false; };
 const hasTone = (s) => /[0-5]|[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/i.test(s);
-// HSK levels first, then the topic sets (Laboratorium, Permesinan), then the user's own sets.
-const level = (w) => Number(/^hsk(\d)/.exec(w.deck || '')?.[1] || (/^(lab|mesin)-/.test(w.deck || '') ? 7 : 9));
+// HSK levels first, then the topic sets (Laboratorium, Permesinan, Chengyu), then the user's own sets.
+const level = (w) => Number(/^hsk(\d)/.exec(w.deck || '')?.[1] || (/^(lab|mesin|cy)-/.test(w.deck || '') ? 7 : 9));
 
 /**
  * words: [{ h, p, m, deck }]. Returns the best matches first: exact before prefix before
