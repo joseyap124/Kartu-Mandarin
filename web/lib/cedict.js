@@ -14,7 +14,7 @@ export function parseCedict(text) {
     if (!line || line[0] === '#') continue;
     const [h, t, p, m, en] = line.split('\t');
     if (!h || !m) continue;
-    out.push({ h, t: t || '', p: pinyinWord(p), m: plainDefs(m), ced: true, en: en === 'en', i: out.length });
+    out.push({ h, t: t || '', p: pinyinWord(p), m: plainDefs(m), ced: true, en: en === 'en', xk: en === 'xk', i: out.length });
   }
   return out;
 }

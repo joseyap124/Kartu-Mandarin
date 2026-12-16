@@ -36,8 +36,9 @@ const hs = (q) => searchWords(W, q, 60, CED).map((w) => `${w.h}${w.ced ? '*' : '
 
 test('parseCedict skips the header and keeps the order (most common first)', () => {
   assert.equal(CED.length, 7);
-  assert.deepEqual(CED[1], { h: '图书馆', t: '圖書館', p: 'túshūguǎn', m: 'library / kata penggolong: 家 jiā', ced: true, en: false, i: 1 });
+  assert.deepEqual(CED[1], { h: '图书馆', t: '圖書館', p: 'túshūguǎn', m: 'library / kata penggolong: 家 jiā', ced: true, en: false, xk: false, i: 1 });
   assert.equal(CED[6].en, true, 'a fifth column "en" marks English meanings');
+  assert.equal(parseCedict('明古鲁市\t明古魯市\tMing2 gu3 lu3 shi4\tBengkulu\txk\n')[0].xk, true, '"xk": translated for this app');
   assert.equal(indexCedict(CED).get('圖書館')[0].h, '图书馆');
 });
 
@@ -75,10 +76,13 @@ test('web/cedict.txt: CC-CIDICT with its licence line, Indonesian, one line per 
   assert.match(text.split('\n')[0], /^# CC-CIDICT .*CC-CEDICT.*CC BY-SA 4\.0/);
   const all = parseCedict(text);
   assert.ok(all.length > 100000);
-  // Nearly all meanings are Indonesian; the English ones are rare words only.
-  assert.ok(all.filter((e) => e.en).length < all.length / 50);
-  assert.ok(all.slice(0, 50000).filter((e) => e.en).length < 20);
+  // Every meaning is Indonesian: words CC-CIDICT lacks are translated in scripts/cedict-id.tsv.
+  assert.deepEqual(all.filter((e) => e.en).map((e) => e.h), []);
   const get = (h) => all.filter((e) => e.h === h);
+  assert.match(get('明古鲁市')[0].m, /^Bengkulu/);
+  assert.equal(get('明古鲁市')[0].xk, true);
+  assert.ok(!get('图书馆')[0].xk);
+  assert.match(get('摸石头过河')[0].m, /menyeberangi sungai/);
   assert.match(get('图书馆')[0].m, /perpustakaan/);
   // No word twice with the same reading: 梅 méi (plum, then the surname) is one line.
   const seen = new Set();

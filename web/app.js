@@ -2339,7 +2339,7 @@ function gramQuizView(_, raw) {
 function searchView() {
   app.innerHTML = `${top('Cari Kata', { back: '#' })}<div class="page">
     <div class="field"><label for="q">Hanzi, pinyin, atau arti</label><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Contoh: 学习, xuexi, xue2xi2, belajar" value="${esc(S.lastQuery || '')}"></div>
-    <p class="help">Pinyin boleh tanpa nada atau dengan angka nada; kalimat dipecah menjadi kata. Mencakup kata HSK, kartu Anda, dan ±122.000 kata kamus CC-CIDICT berarti bahasa Indonesia. Sebagian kecil kata yang jarang dipakai belum diterjemahkan dan bertanda <span class="tag">EN</span>.</p>
+    <p class="help">Pinyin boleh tanpa nada atau dengan angka nada; kalimat dipecah menjadi kata. Mencakup kata HSK, kartu Anda, dan ±122.000 kata kamus CC-CIDICT, semuanya berarti bahasa Indonesia.</p>
     <div id="res"></div></div>`;
   const input = $('#q');
   const run = () => {
@@ -3448,11 +3448,11 @@ function wordView(_, raw) {
       <div class="row" style="justify-content:center">${readings.length > 1 ? '' : sayBtn(h, 'btn', first.p)}${recBtns(h, readings.length === 1 ? first.p : '')}${lib ? `<span class="tag">${levelOf(lib.deck)}</span>` : ''}</div>
       ${chapter ? `<p class="help">Termasuk dalam <b>${esc(chapter.title)}</b>.</p>${owned ? `<a class="btn" href="#deck/${esc(owned.id)}">Buka bab ini</a>` : `<button type="button" class="btn primary" id="addch">Tambahkan bab ini</button>`}` : ''}
       ${entries.find((w) => w.ex) ? `<div class="ex">${exHtml(entries.find((w) => w.ex).ex)}</div>` : ''}
-      ${readings[0]?.ced ? `<p class="help">Kata di luar HSK. ${readings.some((r) => r.en) ? 'Arti bahasa Inggris dari CC-CEDICT; terjemahan Indonesianya belum ada.' : 'Arti dari kamus CC-CIDICT (terjemahan komunitas).'}</p>` : ''}
+      ${readings[0]?.ced ? `<p class="help">Kata di luar HSK. ${readings.some((r) => r.en) ? 'Arti bahasa Inggris dari CC-CEDICT; terjemahan Indonesianya belum ada.' : readings.some((r) => r.xk) ? 'Tidak ada di CC-CIDICT; arti diterjemahkan Xiaoka dari CC-CEDICT.' : 'Arti dari kamus CC-CIDICT (terjemahan komunitas).'}</p>` : ''}
       ${readings.length ? `<button type="button" class="btn${saved ? '' : ' primary'}" data-keep="${esc(h)}" data-kp="${esc(first.p)}" data-km="${esc(readings.map((r) => r.m).join('; '))}" aria-haspopup="dialog">${icon(saved ? 'check' : 'plus')} ${saved ? 'Ubah set' : 'Simpan sebagai kartu'}</button>
       ${saved ? `<p class="help">Tersimpan di ${setsWith(h).map((x) => `<a href="#deck/${esc(x.id)}"><b>${esc(x.title)}</b></a>`).join(', ')}.</p>` : ''}` : ''}
     </div>
-    ${more.length && !more.every((e) => readings.some((r) => r.m === e.m)) ? `<div class="q"><h2>Arti lain di kamus</h2>${more.map((e) => senses(e, false)).join('')}<p class="help">Sumber: ${more.some((e) => !e.en) ? 'CC-CIDICT (Harmony Mandarin dan komunitas), dari ' : ''}CC-CEDICT; CC BY-SA 4.0.</p></div>` : ''}`;
+    ${more.length && !more.every((e) => readings.some((r) => r.m === e.m)) ? `<div class="q"><h2>Arti lain di kamus</h2>${more.map((e) => senses(e, false)).join('')}<p class="help">Sumber: ${more.some((e) => !e.en && !e.xk) ? 'CC-CIDICT (Harmony Mandarin dan komunitas), dari ' : more.some((e) => e.xk) ? 'terjemahan Xiaoka dari ' : ''}CC-CEDICT; CC BY-SA 4.0.</p></div>` : ''}`;
   } else if (tab === 'chars') {
     pane = `${chars.map(charBlock).join('')}
     ${INFO ? '<p class="help">Data komponen: Make Me A Hanzi (LGPL). Peran “makna” dan “bunyi” hanya tersedia untuk sebagian hanzi.</p>' : ''}`;
