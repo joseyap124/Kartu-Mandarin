@@ -53032,7 +53032,7 @@
 人心所向		ren2 xin1 suo3 xiang4	sesuatu yang dirindukan oleh publik
 人梯		ren2 ti1	tangga manusia (dibentuk untuk membantu seseorang memanjat dinding dll); (kiasan) orang yang mengorbankan dirinya untuk kesuksesan orang lain
 仁人义士	仁人義士	ren2 ren2 yi4 shi4	mereka yang memiliki cita-cita luhur (idiom) / orang-orang yang visioner
-仙宫	仙宮	xian1 gong1	istana bawah tanah para makhluk gaib, mis. Asgard dalam mitologi Skandinavia	xk
+仙宫	仙宮	xian1 gong1	istana para dewa / kahyangan (mis. Asgard dalam mitologi Skandinavia)	xk
 以德报怨	以德報怨	yi3 de2 bao4 yuan4	membalas kejahatan dengan kebaikan (idiom) / membalas kejahatan dengan kebaikan
 以讹传讹	以訛傳訛	yi3 e2 chuan2 e2	menyebarkan kebohongan / semakin memutarbalikkan kebenaran / menumpuk kesalahan di atas kesalahan (idiom)
 任其自然		ren4 qi2 zi4 ran2	membiarkan sesuatu berjalan dengan sendirinya (idiom) / menyerahkannya pada alam / laissez-faire
@@ -96690,7 +96690,7 @@ word姐		w o r d jie3	kakak perempuan saya (versi bahasa gaul internet dari 我�
 封圣	封聖	feng1 sheng4	(Katolik) mengkanonisasi
 封装块	封裝塊	feng1 zhuang1 kuai4	kapsul / unit terbungkus (mis. papan sirkuit)	xk
 封裹		feng1 guo3	membungkus / mengemas
-封闭性开局	封閉性開局	Feng1 bi4 xing4 Kai1 ju2	Pembukaan Tertutup / Pembukaan Gambit Menteri (catur) / sama dengan 雙后前兵開局|双后前兵开局	xk
+封闭性开局	封閉性開局	Feng1 bi4 xing4 Kai1 ju2	Permainan Tertutup / Pembukaan Pion Menteri Ganda (catur) / sama dengan 雙后前兵開局|双后前兵开局	xk
 封顶仪式	封頂儀式	feng1 ding3 yi2 shi4	upacara pemasangan atap (untuk menandai penyelesaian proyek bangunan)
 封斋节	封齋節	feng1 zhai1 jie2	Prapaskah
 射影几何	射影幾何	she4 ying3 ji3 he2	geometri proyektif
@@ -107523,7 +107523,7 @@ word姐		w o r d jie3	kakak perempuan saya (versi bahasa gaul internet dari 我�
 痰液		tan2 ye4	air liur / dahak
 痰盂式		tan2 yu2 shi4	berbentuk tempolong (tempat ludah)	xk
 痲		ma2	digunakan dalam 痲痺|痲痹[ma2 bi4] / digunakan dalam 痲風|痲风[ma2 feng1] / digunakan dalam 痲疹[ma2 zhen3]
-痴人痴福		chi1 ren2 chi1 fu2	orang bodoh mendapat nasib konyol (idiom)	xk
+痴人痴福		chi1 ren2 chi1 fu2	orang bodoh punya untungnya sendiri (idiom)	xk
 痴汉	痴漢	chi1 han4	penggoda (pinjaman dari bahasa Jepang "chikan") / idiot / tolol
 痴长	痴長	chi1 zhang3	tidak lebih bijak meskipun lebih tua / (rendah hati) lebih tua dari (Anda)
 痴騃		chi1 ai2	bodoh / tolol

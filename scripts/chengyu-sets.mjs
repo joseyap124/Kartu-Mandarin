@@ -8,7 +8,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(fileURLToPath(import.meta.url), '..', '..');
-const REV = 1;
+const REV = 2;
 const DESC = 'Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh';
 
 // [hanzi, pinyin, meaning (literal meaning), sentence, pinyin of the sentence, translation]
@@ -27,7 +27,7 @@ const SETS = [
     ['专心致志', 'zhuānxīn-zhìzhì', 'sepenuh perhatian, sangat fokus (harfiah: memusatkan hati, mencurahkan tekad)', '他专心致志地看书，没听见有人叫他。', 'Tā zhuānxīn-zhìzhì de kàn shū, méi tīngjiàn yǒu rén jiào tā.', 'Ia membaca dengan sangat fokus sampai tidak mendengar ada yang memanggilnya.'],
     ['自强不息', 'zìqiáng-bùxī', 'terus berusaha memperbaiki diri tanpa henti (harfiah: menguatkan diri tanpa beristirahat)', '他一直自强不息，终于成功了。', 'Tā yìzhí zìqiáng-bùxī, zhōngyú chénggōng le.', 'Ia terus berjuang tanpa henti dan akhirnya berhasil.'],
     ['不耻下问', 'bùchǐ-xiàwèn', 'tidak malu bertanya kepada siapa pun (harfiah: tidak malu bertanya kepada yang lebih rendah)', '好学生应该不耻下问。', 'Hǎo xuésheng yīnggāi bùchǐ-xiàwèn.', 'Murid yang baik tidak malu bertanya kepada siapa pun.'],
-    ['举一反三', 'jǔyī-fǎnsān', 'dari satu contoh memahami banyak hal (harfiah: diangkat satu, dibalas tiga)', '学数学要会举一反三。', 'Xué shùxué yào huì jǔyī-fǎnsān.', 'Belajar matematika harus bisa memahami banyak soal dari satu contoh.'],
+    ['举一反三', 'jǔyī-fǎnsān', 'dari satu contoh memahami banyak hal (harfiah: ditunjukkan satu sudut, tiga sudut lain disimpulkan sendiri)', '学数学要会举一反三。', 'Xué shùxué yào huì jǔyī-fǎnsān.', 'Belajar matematika harus bisa memahami banyak soal dari satu contoh.'],
     ['事半功倍', 'shìbàn-gōngbèi', 'usaha sedikit, hasil berlipat (harfiah: kerja separuh, hasil dua kali)', '方法对了，学习就能事半功倍。', 'Fāngfǎ duì le, xuéxí jiù néng shìbàn-gōngbèi.', 'Dengan cara yang tepat, belajar jadi hemat tenaga tetapi hasilnya berlipat.'],
     ['坚持不懈', 'jiānchí-búxiè', 'gigih tanpa kenal lelah (harfiah: bertahan tanpa mengendur)', '只要坚持不懈，就一定能学好中文。', 'Zhǐyào jiānchí-búxiè, jiù yídìng néng xuéhǎo Zhōngwén.', 'Asal gigih, Anda pasti bisa menguasai bahasa Mandarin.'],
     ['脚踏实地', 'jiǎotà-shídì', 'bekerja sungguh-sungguh dan realistis (harfiah: kaki menginjak tanah yang kokoh)', '做事要脚踏实地，不要只说不做。', 'Zuò shì yào jiǎotà-shídì, búyào zhǐ shuō bú zuò.', 'Bekerjalah dengan sungguh-sungguh, jangan hanya bicara tanpa bertindak.'],

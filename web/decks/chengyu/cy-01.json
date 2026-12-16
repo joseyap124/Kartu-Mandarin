@@ -2,7 +2,7 @@
  "id": "cy-01",
  "title": "Chengyu · Belajar & usaha",
  "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
@@ -99,7 +99,7 @@
    "id": "14",
    "h": "举一反三",
    "p": "jǔyī-fǎnsān",
-   "m": "dari satu contoh memahami banyak hal (harfiah: diangkat satu, dibalas tiga)",
+   "m": "dari satu contoh memahami banyak hal (harfiah: ditunjukkan satu sudut, tiga sudut lain disimpulkan sendiri)",
    "ex": "学数学要会举一反三。 Xué shùxué yào huì jǔyī-fǎnsān. — Belajar matematika harus bisa memahami banyak soal dari satu contoh."
   },
   {
