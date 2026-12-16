@@ -4,7 +4,12 @@ import { readFileSync } from 'node:fs';
 import { parseTemplates, recognize, resample, POINTS } from '../web/lib/hwr.js';
 
 const templates = parseTemplates(readFileSync(new URL('../web/hwr.txt', import.meta.url), 'utf8'));
-const medians = (ch) => JSON.parse(readFileSync(new URL(`../node_modules/hanzi-writer-data/${ch}.json`, import.meta.url), 'utf8')).medians;
+// The templates' own points (64 x 64 grid, y down) scaled to 1024, in the medians' y-up layout:
+// the test needs no node_modules, so it also runs in the Pages workflow.
+const medians = (ch) => {
+  const t = templates.find((x) => x.ch === ch);
+  return Array.from({ length: t.n }, (_, k) => Array.from({ length: POINTS }, (__, i) => [t.raw[(k * POINTS + i) * 2] * 16, 900 - t.raw[(k * POINTS + i) * 2 + 1] * 16]));
+};
 
 /** A learner-like drawing of `ch` from the full-precision medians: skewed, shaky, a stroke now and then out of order or reversed. */
 function sloppy(ch, rng) {
