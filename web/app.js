@@ -742,7 +742,7 @@ function mineView(_, arg) {
   const tab = arg ? decodeURIComponent(arg) : '';
   const cur = groups.find(([g]) => g === tab);
   listBack = cur ? `#mine/${encodeURIComponent(tab)}` : '#mine';
-  const chip = (g, n) => `<a class="chip" href="#mine${g ? `/${encodeURIComponent(g)}` : ''}" aria-pressed="${(g || '') === (cur ? tab : '')}">${esc(g || 'Semua')} <span class="muted">${n}</span></a>`;
+  const chip = (g, n) => `<a class="chip" href="#mine${g ? `/${encodeURIComponent(g)}` : ''}" ${((g || '') === (cur ? tab : '')) ? 'aria-current="page"' : ''}>${esc(g || 'Semua')} <span class="muted">${n}</span></a>`;
   const section = ([g, ds]) => `<h2 class="sec">${esc(g)} <small class="muted">${ds.length} set</small></h2>
     <div class="decks rows">${ds.map((d) => deckRow(d, /^HSK \d$/.test(g))).join('')}</div>`;
   app.innerHTML = `${top('Set saya', { back: '' })}
@@ -1918,7 +1918,7 @@ function libraryView(_, __, keep = false) {
     const mark = e.mark || (e.title.match(/\p{Script=Han}/u) || ['字'])[0];
     return `<div class="tile row lib"><span class="mini">${esc(mark)}</span>
       <span class="rbody"><h3>${esc(e.title.replace(/^HSK \d · /, ''))}</h3><span class="meta">${e.count} kata${e.desc && !sameDesc ? ` · ${esc(e.desc)}` : ''}</span></span>
-      ${d ? `<a class="btn sm" href="#deck/${esc(d.id)}" aria-label="Buka ${esc(e.title)}">Buka</a>` : `<button type="button" class="btn primary sm" data-add="${esc(e.id)}" aria-label="Tambahkan ${esc(e.title)}">${icon('plus')} Tambah</button>`}</div>`;
+      ${d ? `<a class="btn sm" href="#deck/${esc(d.id)}" aria-label="Buka ${esc(e.title)}">Buka</a>` : `<button type="button" class="btn sm" data-add="${esc(e.id)}" aria-label="Tambahkan ${esc(e.title)}">${icon('plus')} Tambah</button>`}</div>`;
   };
   app.innerHTML = `${top('Pustaka', { actions: '<button type="button" class="btn" id="sync">Periksa pembaruan</button>' })}
   <div class="page" style="display:flex;flex-direction:column;gap:12px">
@@ -2137,7 +2137,7 @@ function ownPassage(o) {
 
 function readListView(_, raw) {
   const tab = raw === 'saya' ? raw : Number(raw) || Number(S.set.readLv) || 1;
-  const chips = [1, 2, 3, 4, 5, 6].map((l) => `<a class="chip" href="#read/${l}" aria-pressed="${tab === l}">HSK ${l}</a>`).join('') + `<a class="chip" href="#read/saya" aria-pressed="${tab === 'saya'}">Bacaan saya</a>`;
+  const chips = [1, 2, 3, 4, 5, 6].map((l) => `<a class="chip" href="#read/${l}" ${(tab === l) ? 'aria-current="page"' : ''}>HSK ${l}</a>`).join('') + `<a class="chip" href="#read/saya" ${(tab === 'saya') ? 'aria-current="page"' : ''}>Bacaan saya</a>`;
   app.innerHTML = `${top('Bacaan', { back: '', kicker: 'Teks bertingkat HSK 1–6' })}
   <div class="page"><div class="tools levels tabs" role="navigation" aria-label="Tingkat">${chips}</div><div id="rlist"><p class="muted">Memuat bacaan…</p></div></div>
   ${tab === 'saya' ? `<a class="fab" href="#readnew">${icon('plus')} Tambah bacaan</a>` : ''}`;
@@ -2634,7 +2634,7 @@ function handwriting(box, pick) {
 
 const PRACT_ROUND = 8;
 const practLv = (raw) => Math.min(6, Math.max(1, Number(raw) || S.set.practLv || 1));
-const levelChips = (lv, base) => [1, 2, 3, 4, 5, 6].map((l) => `<a class="chip" href="#${base}/${l}" aria-pressed="${lv === l}">HSK ${l}</a>`).join('');
+const levelChips = (lv, base) => [1, 2, 3, 4, 5, 6].map((l) => `<a class="chip" href="#${base}/${l}" ${(lv === l) ? 'aria-current="page"' : ''}>HSK ${l}</a>`).join('');
 /** A sentence with pinyin over each word (no tap-to-look-up: it is the answer). */
 const sentHtml = (words) => `<span class="sent hz" lang="zh-CN">${words.map(([w, p]) => (isWord([w]) ? `<ruby>${esc(zh(w, p))}<rt><span>${esc(p)}</span></rt></ruby>` : esc(w))).join('')}</span>`;
 /** The right answer under a drill question: sentence, translation, listen and record. */
@@ -2832,7 +2832,7 @@ function dikteView(_, raw) {
       const right = results.filter((r) => r.ok).length;
       $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
         <div class="prompt"><span class="label">Dengarkan kalimat, lalu tulis ${hzMode ? 'hanzinya' : 'pinyinnya'}</span>
-          <div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play">${icon('sound')} Putar</button><button type="button" class="btn" id="slow">Pelan</button><button type="button" class="btn ghost" id="hint">Petunjuk</button></div>
+          <div class="row" style="justify-content:center"><button type="button" class="btn big-say" id="play">${icon('sound')} Putar</button><button type="button" class="btn" id="slow">Pelan</button><button type="button" class="btn ghost" id="hint">Petunjuk</button></div>
           <p class="trq" id="hinttext" hidden>${esc(s.tr)}</p></div>
         <form id="f" class="field" autocomplete="off"><label for="ans">${hzMode ? 'Hanzi (tanda baca boleh diabaikan)' : `Pinyin ${S.set.strict ? 'dengan nada (angka atau tanda)' : '(nada boleh diabaikan)'}`}</label>
           <textarea id="ans" rows="2" ${hzMode ? 'lang="zh-CN" class="hz-in"' : 'autocapitalize="off" spellcheck="false"'} placeholder="${hzMode ? 'mis. 我是学生' : S.set.strict ? 'mis. wo3 shi4 xue2sheng' : 'mis. wo shi xuesheng'}"></textarea>
@@ -4059,7 +4059,7 @@ function settingsView() {
     ${group('Sinkronisasi akun Google', `<div class="set-row block" id="sync-box">${syncSettingsHtml()}</div>`)}
     ${group('Cadangan', `
       <div class="set-row block"><p class="help">${S.sync.on ? 'Cadangan berupa file yang Anda simpan sendiri, terpisah dari sinkronisasi Google.' : 'Data hanya tersimpan di perangkat ini. Simpan cadangan sebelum berganti ponsel atau menghapus data aplikasi.'}</p>
-      <div class="row">${NATIVE ? '<button type="button" class="btn primary" id="backup">Salin cadangan</button>' : '<button type="button" class="btn primary" id="dl">Simpan cadangan</button>'}
+      <div class="row">${NATIVE ? '<button type="button" class="btn" id="backup">Salin cadangan</button>' : '<button type="button" class="btn" id="dl">Simpan cadangan</button>'}
         <label class="btn" for="file">Pulihkan dari file</label><input type="file" id="file" accept=".json,application/json,text/plain" hidden></div></div>
       <details class="set-row"><summary>Cara lain: salin dan tempel teks</summary><p class="help">Untuk memindahkan data lewat aplikasi catatan atau chat.</p>${NATIVE ? '' : '<button type="button" class="btn" id="backup">Salin cadangan sebagai teks</button>'}<textarea id="paste" placeholder="Tempel isi cadangan di sini untuk memulihkan" style="margin-top:8px"></textarea><button type="button" class="btn" id="restore" style="margin-top:8px">Pulihkan dari teks</button></details>`)}
     ${group('Tentang', `<div class="set-row"><span class="txt"><b>Xiaoka <span class="hz" lang="zh-CN">小卡</span></b><small>${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${S.streak.best || 0} hari</small></span></div>

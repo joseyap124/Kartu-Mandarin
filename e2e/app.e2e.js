@@ -518,7 +518,7 @@ test('the library adds one HSK chapter, then a whole level, and keeps them after
   await noOverflow(page);
   // "Set saya" lists the level's chapters in order, without the "HSK 1 · " prefix.
   await page.locator('.folder[href="#mine/HSK%201"]').click();
-  await page.waitForSelector('.tools.tabs .chip[aria-pressed="true"]');
+  await page.waitForSelector('.tools.tabs .chip[aria-current="page"]');
   const rows = await page.locator('.tile.row h3').allInnerTexts();
   assert.equal(rows.length, n);
   assert.match(rows[0], /^Bab 1: /);

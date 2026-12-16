@@ -220,6 +220,10 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   memakai salinan lokal.
 - Setelah mengubah daftar file di `web/`, naikkan `CACHE` di `web/sw.js`.
 
+## Audit UI/UX (skill ui-ux-pro-max)
+
+`.claude/skills/ui-ux-pro-max` dipakai sebagai daftar periksa (`references/quick-reference.md`), bukan untuk mengganti gaya. Audit terakhir: axe-core (`npm i --no-save axe-core`, aturan wcag2a/aa, wcag21aa, wcag22aa, best-practice) di 35 layar, mode terang dan gelap: 0 pelanggaran. Aturan yang dijaga: target sentuh ≥44 px (kecuali kata yang bisa diketuk di dalam teks), satu `.btn.primary` per layar (tombol berulang per baris memakai `.btn sm`), tautan pemilih tingkat memakai `aria-current="page"` (bukan `aria-pressed`, yang hanya untuk `<button>`), `scroll-padding` agar fokus tidak tertutup header/bilah bawah, dan pengurangan gerak global.
+
 ## Desain: skill impeccable
 
 `.claude/skills/impeccable` (Apache 2.0, disalin dari github.com/pbakaus/impeccable versi 4.13.8; `npx impeccable install` gagal di sesi cloud karena impeccable.style diblokir). `.claude/settings.json` memasang hook detektornya (setelah Edit/Write dan saat Stop). Mesin detektor diunduh launcher dari GitHub Releases ke `~/.impeccable/`, tidak di-commit. Pemeriksaan penuh: jalankan `PORT=8123 node scripts/serve.js`, lalu `.claude/skills/impeccable/scripts/impeccable detect http://localhost:8123/ "http://localhost:8123/#settings"`. Untuk berkas .css/.js saja detektor hanya memakai regex (hasilnya kurang lengkap).
