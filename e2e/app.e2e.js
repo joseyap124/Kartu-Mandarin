@@ -64,6 +64,41 @@ const countIs = (page, re) => page.waitForFunction(([src, fl]) => new RegExp(src
   .catch(async () => assert.match(await page.locator('.count').innerText(), re));
 const card = (page, h) => page.evaluate((h) => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.flatMap((d) => d.cards).find((c) => c.h === h), h);
 
+test('onboarding: the optional placement test suggests a level, and choosing one yourself still works', async () => {
+  const page = await browser.newPage({ viewport: { width: 400, height: 860 } });
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.goto(URL);
+  await page.locator('[data-script="simp"]').click();
+  assert.equal(await page.locator('[data-lv]').count(), 6, 'own choice stays');
+  await page.locator('#ob-test').click();
+  await page.waitForSelector('.pt-word .hz');
+  assert.match(await page.locator('.pt-step').textContent(), /bagian 1 · soal 1 dari 5/);
+  assert.equal(await page.locator('.opt').count(), 4);
+  // An answer is marked: the right meaning green.
+  await page.locator('.opt').first().click();
+  await page.waitForSelector('.opt.right');
+  await page.waitForSelector('.pt-step:has-text("soal 2 dari 5")');
+  // Not knowing two more words makes 4 of 5 out of reach: the test stops at HSK 1.
+  for (let k = 0; k < 3 && !(await page.locator('#pt-go').count()); k++) {
+    await page.locator('#pt-idk').click();
+    await page.waitForFunction(() => !document.querySelector('.opt[disabled]'));
+  }
+  await page.waitForSelector('#pt-go');
+  assert.match(await page.locator('h1').textContent(), /HSK 1/);
+  assert.match(await page.locator('.welcome').textContent(), /perkiraan kasar/);
+  await page.locator('#pt-own').click();
+  await page.waitForSelector('[data-lv]');
+  await page.locator('#ob-test').click();
+  await page.waitForSelector('#pt-stop');
+  await page.locator('#pt-stop').click();
+  await page.locator('[data-lv="2"]').click();
+  await page.waitForSelector('[data-goal]');
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
 test('home lists the starter decks and a deck shows its cards', async () => {
   const { page, errors } = await open(360);
   assert.equal(await page.locator('.tile').count(), 2);

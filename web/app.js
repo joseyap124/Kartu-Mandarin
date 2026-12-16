@@ -23,6 +23,7 @@ import { buildQuiz, gapWords, QUIZ_SIZE } from './lib/grammar.js';
 import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
 import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
+import { buildLevelQuiz, afterLevel, PER_LEVEL, PASS as PLACE_PASS } from './lib/placement.js';
 
 const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
@@ -434,14 +435,24 @@ function welcomeView() {
   if (ob.step === 2) {
     page(`<button type="button" class="icon" id="ob-back" aria-label="Kembali">${icon('back')}</button>
       <h1>Mulai dari tingkat berapa?</h1>
-      <p class="muted">Semua kata tingkat itu ditambahkan sebagai set per bab. Semua kata tingkat itu ditambahkan sebagai set per bab.</p>
+      <p class="muted">Semua kata tingkat itu ditambahkan sebagai set per bab.</p>
+      <button type="button" class="wopt wtest" id="ob-test"><span class="fmark">测</span><span><b>Belum tahu? Ikuti tes singkat</b><small>Tebak arti kata, sekitar 3 menit · boleh dilewati</small></span>${icon('right')}</button>
       <div class="wopts">${LEVEL_WORDS.map((n, k) => `<button type="button" class="wopt" data-lv="${k + 1}"><span class="fmark">${LEVEL_MARK[k]}</span><span><b>HSK ${k + 1}</b><small>${LEVEL_HINT[k]} · ${n} kata baru</small></span>${icon('right')}</button>`).join('')}</div>
       <button type="button" class="btn ghost wide" id="ob-skip">Lewati, coba set contoh dulu</button>`);
     $$('[data-lv]').forEach((b) => b.addEventListener('click', () => { ob.lv = Number(b.dataset.lv); ob.step = 3; welcomeView(); }));
     $('#ob-back').addEventListener('click', () => { ob.step = 1; welcomeView(); });
+    $('#ob-test').addEventListener('click', async () => {
+      ob.busy = true;
+      app.innerHTML = '<div class="welcome"><h1>Menyiapkan tes…</h1></div>';
+      await dictReady;
+      ob.busy = false;
+      ob.test = { level: 1, qs: buildLevelQuiz(WORDS, 1), i: 0, right: 0, total: 0, wrong: [] };
+      ob.step = 'test'; welcomeView();
+    });
     $('#ob-skip').addEventListener('click', () => { S.welcome = false; save(); route(); });
     return;
   }
+  if (ob.step === 'test') { placementView(page); return; }
   const goals = [[10, 8, 'Santai', 'sekitar 5 menit sehari'], [20, 15, 'Normal', 'sekitar 10 menit sehari'], [40, 25, 'Serius', 'sekitar 20 menit sehari']];
   page(`<button type="button" class="icon" id="ob-back" aria-label="Kembali">${icon('back')}</button>
     <h1>Target harian</h1>
@@ -494,6 +505,62 @@ function goalHtml() {
 }
 
 /* ---------- home and Set saya (my sets, Quizlet-style folders) ---------- */
+
+/** Onboarding placement test: five words per HSK level from HSK 1 up, stopping below 4 of 5. */
+function placementView(page) {
+  const t = ob.test;
+  const toLevel = () => { ob.step = 2; ob.test = null; welcomeView(); };
+  if (t.result) {
+    const lv = t.result;
+    page(`<button type="button" class="icon" id="ob-back" aria-label="Kembali">${icon('back')}</button>
+      <h1>Saran: mulai dari HSK ${lv}</h1>
+      <p class="muted">${t.passedAll ? 'Kata-kata dari semua tingkat yang diuji, sampai HSK 6, sudah banyak dikenal.' : lv === 1 ? 'Kata-kata HSK 1 belum banyak dikenal, jadi mulai dari dasar.' : `Kata HSK ${lv - 1} sudah banyak dikenal, kata HSK ${lv} belum.`}
+        Tes ini hanya mengukur arti kata dari hanzi, bukan mendengar atau tata bahasa, jadi anggap sebagai perkiraan kasar.</p>
+      <p class="muted">Benar ${t.total} dari ${t.asked} soal.</p>
+      <button type="button" class="btn primary wide" id="pt-go">Mulai dari HSK ${lv}</button>
+      <button type="button" class="btn ghost wide" id="pt-own">Pilih tingkat sendiri</button>`);
+    $('#ob-back').addEventListener('click', toLevel);
+    $('#pt-own').addEventListener('click', toLevel);
+    $('#pt-go').addEventListener('click', () => { ob.lv = lv; ob.step = 3; ob.test = null; welcomeView(); });
+    return;
+  }
+  const q = t.qs[t.i];
+  page(`<button type="button" class="icon" id="ob-back" aria-label="Kembali">${icon('back')}</button>
+    <p class="muted pt-step">Tes penempatan · bagian ${t.level} · soal ${t.i + 1} dari ${t.qs.length}</p>
+    <div class="pt-word"><span class="hz" lang="${tradOn() ? 'zh-Hant' : 'zh-CN'}">${esc(zh(q.h, q.p))}</span></div>
+    <p class="muted">Apa arti kata ini?</p>
+    <div class="opts one">${q.opts.map((o, k) => `<button type="button" class="opt" data-k="${k}"><span>${esc(o)}</span></button>`).join('')}</div>
+    <button type="button" class="btn ghost wide" id="pt-idk">Tidak tahu</button>
+    <button type="button" class="btn ghost wide" id="pt-stop">Berhenti, pilih tingkat sendiri</button>`);
+  $('#ob-back').addEventListener('click', toLevel);
+  $('#pt-stop').addEventListener('click', toLevel);
+  const answer = (k) => {
+    if (t.locked) return;
+    t.locked = true;
+    const ok = k !== null && q.opts[k] === q.answer;
+    if (ok) { t.right++; t.total++; }
+    $$('.opt').forEach((b) => {
+      b.disabled = true;
+      if (q.opts[Number(b.dataset.k)] === q.answer) b.classList.add('right');
+      else if (Number(b.dataset.k) === k) b.classList.add('wrong');
+    });
+    setTimeout(() => {
+      t.locked = false;
+      t.asked = (t.asked || 0) + 1;
+      t.i++;
+      // A level is lost once it can no longer reach the pass mark: no need to ask the rest.
+      const lost = t.right + (t.qs.length - t.i) < PLACE_PASS;
+      if (t.i >= t.qs.length || lost) {
+        const r = afterLevel(t.level, lost ? 0 : t.right);
+        if (r.next) Object.assign(t, { level: r.next, qs: buildLevelQuiz(WORDS, r.next, PER_LEVEL), i: 0, right: 0 });
+        else Object.assign(t, { result: r.result, passedAll: !lost && t.right >= PLACE_PASS });
+      }
+      if (ob.step === 'test') welcomeView();
+    }, ok ? 450 : 1100);
+  };
+  $$('.opt').forEach((b) => b.addEventListener('click', () => answer(Number(b.dataset.k))));
+  $('#pt-idk').addEventListener('click', () => answer(null));
+}
 
 const LEVEL_MARK = ['一', '二', '三', '四', '五', '六'];
 /** Folder of a deck on "Set saya": its HSK level, its library group, Buatan sendiri, or Contoh. */

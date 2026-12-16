@@ -755,6 +755,10 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .wopt:hover { border-color: var(--red); }
 .wopt b { display: block; font-size: 16px; }
 .wopt small { display: block; font-size: 13px; color: var(--mute); }
+.wopt.wtest { border-color: var(--red); border-style: dashed; box-shadow: none; }
+.pt-step { font-size: 13px; }
+.pt-word { text-align: center; padding: 18px 0 6px; }
+.pt-word .hz { font-size: clamp(48px, 16vw, 72px); line-height: 1.2; }
 .wopt > svg { width: 20px; height: 20px; color: var(--mute); }
 .empty.card { background: var(--bg); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); }
 

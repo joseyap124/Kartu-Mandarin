@@ -170,7 +170,7 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 
 ## Navigasi dan gerak
 
-- Pembukaan pertama (`S.welcome`, hanya untuk data baru) menampilkan `welcomeView()`: pilih tingkat HSK lalu target harian;
+- Pembukaan pertama (`S.welcome`, hanya untuk data baru) menampilkan `welcomeView()`: pilih tingkat HSK (atau tes penempatan opsional `placementView()`, soal dari `web/lib/placement.js`: 5 kata per tingkat, naik bila benar ≥4) lalu target harian;
   semua bab tingkat itu ditambahkan dan set contoh yang belum disentuh dihapus. Tes e2e melewatinya lewat `skipWelcome()`.
 - Mode belajar (`STUDY` di `app.js`) memakai tombol ✕ Tutup, dan `#fb` tampil sebagai panel bawah (`body.study`).
 
