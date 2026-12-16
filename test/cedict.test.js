@@ -17,6 +17,8 @@ test('plainDefs: cross references and measure words read plainly', () => {
   assert.equal(plainDefs('computer / CL:臺|台[tai2]'), 'computer / kata penggolong: 台 tái');
   assert.equal(plainDefs('library / CL:家[jia1],個|个[ge4]'), 'library / kata penggolong: 家 jiā, 个 gè');
   assert.equal(plainDefs('1,000 people'), '1,000 people');
+  assert.equal(plainDefs('mentimun / KP:條|条[tiao2]'), 'mentimun / kata penggolong: 条 tiáo');
+  assert.equal(plainDefs('dan (Taiwan dibaca [han4])'), 'dan (Taiwan dibaca hàn)');
 });
 
 const TEXT = `# header line
@@ -26,14 +28,16 @@ const TEXT = `# header line
 烫平\t燙平\ttang4 ping2\tto press (clothes) / to iron out
 磁盘\t磁盤\tci2 pan2\t(computer) disk
 电脑\t電腦\tdian4 nao3\tcomputer
+躺椅\t\ttang3 yi3\tkursi malas\ten
 `;
 const CED = parseCedict(TEXT);
 const W = [{ h: '图书馆', p: 'túshūguǎn', m: 'perpustakaan', deck: 'hsk3-07' }, { h: '电脑', p: 'diànnǎo', m: 'komputer', deck: 'hsk1-05' }];
 const hs = (q) => searchWords(W, q, 60, CED).map((w) => `${w.h}${w.ced ? '*' : ''}`);
 
 test('parseCedict skips the header and keeps the order (most common first)', () => {
-  assert.equal(CED.length, 6);
-  assert.deepEqual(CED[1], { h: '图书馆', t: '圖書館', p: 'túshūguǎn', m: 'library / kata penggolong: 家 jiā', ced: true, i: 1 });
+  assert.equal(CED.length, 7);
+  assert.deepEqual(CED[1], { h: '图书馆', t: '圖書館', p: 'túshūguǎn', m: 'library / kata penggolong: 家 jiā', ced: true, en: false, i: 1 });
+  assert.equal(CED[6].en, true, 'a fifth column "en" marks English meanings');
   assert.equal(indexCedict(CED).get('圖書館')[0].h, '图书馆');
 });
 
@@ -66,11 +70,20 @@ test('sentencesWith: sentences from the readers that use the word, easiest level
   assert.deepEqual(sentencesWith(R, '书'), []);
 });
 
-test('web/cedict.txt: CC-CEDICT with its licence line, common words first', () => {
+test('web/cedict.txt: CC-CIDICT with its licence line, Indonesian, one line per word, common words first', () => {
   const text = readFileSync(new URL('../web/cedict.txt', import.meta.url), 'utf8');
-  assert.match(text.split('\n')[0], /^# CC-CEDICT .*CC BY-SA 4\.0/);
+  assert.match(text.split('\n')[0], /^# CC-CIDICT .*CC-CEDICT.*CC BY-SA 4\.0/);
   const all = parseCedict(text);
   assert.ok(all.length > 100000);
+  // Nearly all meanings are Indonesian; the English ones are rare words only.
+  assert.ok(all.filter((e) => e.en).length < all.length / 50);
+  assert.ok(all.slice(0, 50000).filter((e) => e.en).length < 20);
+  const get = (h) => all.filter((e) => e.h === h);
+  assert.match(get('图书馆')[0].m, /perpustakaan/);
+  // No word twice with the same reading: 梅 méi (plum, then the surname) is one line.
+  const seen = new Set();
+  for (const e of all) { const k = `${e.h}|${e.p.toLowerCase()}`; assert.ok(!seen.has(k), k); seen.add(k); }
+  assert.match(get('梅')[0].m, /^plum.*marga Mei/);
   const rank = (h) => all.findIndex((e) => e.h === h);
   assert.ok(rank('是') < rank('躺平') && rank('躺平') > 0);
   const hits = searchWords([], 'shi', 5, all).map((w) => w.h);

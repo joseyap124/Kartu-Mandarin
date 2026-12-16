@@ -1855,8 +1855,8 @@ function libraryView(_, __, keep = false) {
 let WORDS = [];
 const wordHref = (h) => `#word/${encodeURIComponent(h)}`;
 // The level (or EN) tag sits beside the pinyin, so on a narrow phone the meaning keeps its width.
-const wordTag = (w) => levelOf(w.deck) || (/^lab-/.test(w.deck) ? 'Lab' : /^mesin-/.test(w.deck) ? 'Mesin' : w.own && !w.dict ? 'Set Anda' : w.ced ? 'EN' : '');
-const wordRow = (w) => `<li><a class="wrow" href="${wordHref(w.h)}"><span class="h">${hz(w)}</span><span class="p">${py(w.p)}</span>${wordTag(w) ? ` <span class="tag wtag"${w.ced ? ' title="Arti bahasa Inggris dari CC-CEDICT"' : ''}>${wordTag(w)}</span>` : ''}<div class="m${w.ced ? ' clamp' : ''}">${esc(w.m)}</div></a>
+const wordTag = (w) => levelOf(w.deck) || (/^lab-/.test(w.deck) ? 'Lab' : /^mesin-/.test(w.deck) ? 'Mesin' : w.own && !w.dict ? 'Set Anda' : w.en ? 'EN' : '');
+const wordRow = (w) => `<li><a class="wrow" href="${wordHref(w.h)}"><span class="h">${hz(w)}</span><span class="p">${py(w.p)}</span>${wordTag(w) ? ` <span class="tag wtag"${w.en ? ' title="Belum ada terjemahan Indonesia; arti bahasa Inggris dari CC-CEDICT"' : ''}>${wordTag(w)}</span>` : ''}<div class="m${w.ced ? ' clamp' : ''}">${esc(w.m)}</div></a>
   <div class="row keeprow">${sayBtn(w.h, undefined, w.p)}${keepBtn(w)}</div></li>`;
 
 /* ＋ on a word (Cari Kata, word page) opens a menu of sets: the user's own sets and the topic
@@ -1974,8 +1974,8 @@ app.addEventListener('click', (e) => {
   keepMenu(b.dataset.keep, b.dataset.kp, b.dataset.km);
 });
 
-/* The full dictionary (CC-CEDICT, about 121,000 words, English meanings) for Cari and the word
-   page: web/cedict.txt, loaded the first time it is needed (about 3.7 MB compressed). */
+/* The full dictionary (CC-CIDICT, about 122,000 words, Indonesian meanings) for Cari and the word
+   page: web/cedict.txt, loaded the first time it is needed (about 4 MB compressed). */
 let CED = null; let CEDIX = null; let cedLoading = null;
 function loadCedict() {
   cedLoading ||= fetch('cedict.txt').then((r) => (r.ok ? r.text() : Promise.reject(new Error(r.status))))
@@ -2338,8 +2338,8 @@ function gramQuizView(_, raw) {
 
 function searchView() {
   app.innerHTML = `${top('Cari Kata', { back: '#' })}<div class="page">
-    <div class="field"><label for="q">Hanzi, pinyin, atau arti (Indonesia/Inggris)</label><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Contoh: 学习, xuexi, xue2xi2, belajar" value="${esc(S.lastQuery || '')}"></div>
-    <p class="help">Pinyin boleh tanpa nada atau dengan angka nada; kalimat dipecah menjadi kata. Mencakup kata HSK, kartu Anda, dan ±120.000 kata CC-CEDICT. Kata bertanda <span class="tag">EN</span> berada di luar HSK dan artinya berbahasa Inggris.</p>
+    <div class="field"><label for="q">Hanzi, pinyin, atau arti</label><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Contoh: 学习, xuexi, xue2xi2, belajar" value="${esc(S.lastQuery || '')}"></div>
+    <p class="help">Pinyin boleh tanpa nada atau dengan angka nada; kalimat dipecah menjadi kata. Mencakup kata HSK, kartu Anda, dan ±122.000 kata kamus CC-CIDICT berarti bahasa Indonesia. Sebagian kecil kata yang jarang dipakai belum diterjemahkan dan bertanda <span class="tag">EN</span>.</p>
     <div id="res"></div></div>`;
   const input = $('#q');
   const run = () => {
@@ -2359,7 +2359,7 @@ function searchView() {
       const e = own || CEDIX?.get(x.text)?.[0];
       return e ? wordRow(e) : `<li><a class="wrow" href="${wordHref(x.text)}"><span class="h">${esc(zh(x.text))}</span><div class="m muted">Tidak ada di kamus</div></a></li>`;
     };
-    const note = CED ? '' : '<p class="muted">Kamus lengkap (CC-CEDICT) sedang dimuat; hasil di luar HSK akan muncul sebentar lagi.</p>';
+    const note = CED ? '' : '<p class="muted">Kamus lengkap sedang dimuat; hasil di luar HSK akan muncul sebentar lagi.</p>';
     $('#res').innerHTML = (parts.length > 1 ? `<h2 class="sub">Kata dalam teks ini</h2><ul class="terms">${parts.map(pieceRow).join('')}</ul>` : '')
       + (hits.length ? `<h2 class="sub">${hits.length >= 60 ? '60 hasil teratas' : `${hits.length} hasil`}</h2><ul class="terms">${hits.map(wordRow).join('')}</ul>`
         : parts.length > 1 ? '' : `<div class="empty"><p>Tidak ada kata yang cocok dengan “${esc(q)}”.</p></div>`) + note;
@@ -3411,11 +3411,12 @@ function wordView(_, raw) {
   const entries = WORDS.filter((w) => w.h === h);
   // Readings that differ only in tone marks (xuéshēng / xuésheng) are one line, as in the word popup.
   const ced = (CEDIX?.get(h) || []).filter((e) => e.h === h);
-  // Words outside the HSK list and the user's sets come from CC-CEDICT, with English meanings.
-  // A word only kept from the dictionary (set Kata dari kamus) still shows its CC-CEDICT entry.
+  // Words outside the HSK list and the user's sets come from the full dictionary (CC-CIDICT).
+  // A word only kept from the dictionary (set Kata dari kamus) still shows its dictionary entry.
+  // For an HSK word, the dictionary's fuller list of meanings is shown below as "Arti lain".
   const fromDict = DICT?.has(h) && !(entries.length && entries.every((w) => w.dict) && ced.length);
   const readings = fromDict ? DICT.get(h).map(([p, m]) => ({ h, p, m })) : ced;
-  const english = fromDict ? ced : [];
+  const more = fromDict ? ced : [];
   const saved = isKept(h);
   const lib = entries.find((w) => w.deck && !w.own);
   const chapter = lib && S.library.find((e) => e.id === lib.deck);
@@ -3424,7 +3425,7 @@ function wordView(_, raw) {
   const chars = [...h].filter((ch) => /\p{Script=Han}/u.test(ch));
   const gloss = (ch) => {
     const w = WORDS.find((x) => x.h === ch) || CEDIX?.get(ch)?.find((e) => e.h === ch);
-    return w ? `<span class="p">${py(w.p)}</span> <span class="m">${esc(w.m)}</span>${w.ced ? ' <span class="tag">EN</span>' : ''}` : '';
+    return w ? `<span class="p">${py(w.p)}</span> <span class="m">${esc(w.m)}</span>${w.en ? ' <span class="tag">EN</span>' : ''}` : '';
   };
   const charBlock = (ch) => {
     const [ids = '', radical = '', sem = '', pho = ''] = INFO?.[ch] || [];
@@ -3447,11 +3448,11 @@ function wordView(_, raw) {
       <div class="row" style="justify-content:center">${readings.length > 1 ? '' : sayBtn(h, 'btn', first.p)}${recBtns(h, readings.length === 1 ? first.p : '')}${lib ? `<span class="tag">${levelOf(lib.deck)}</span>` : ''}</div>
       ${chapter ? `<p class="help">Termasuk dalam <b>${esc(chapter.title)}</b>.</p>${owned ? `<a class="btn" href="#deck/${esc(owned.id)}">Buka bab ini</a>` : `<button type="button" class="btn primary" id="addch">Tambahkan bab ini</button>`}` : ''}
       ${entries.find((w) => w.ex) ? `<div class="ex">${exHtml(entries.find((w) => w.ex).ex)}</div>` : ''}
-      ${readings[0]?.ced ? '<p class="help">Kata di luar HSK. Arti bahasa Inggris dari CC-CEDICT.</p>' : ''}
+      ${readings[0]?.ced ? `<p class="help">Kata di luar HSK. ${readings.some((r) => r.en) ? 'Arti bahasa Inggris dari CC-CEDICT; terjemahan Indonesianya belum ada.' : 'Arti dari kamus CC-CIDICT (terjemahan komunitas).'}</p>` : ''}
       ${readings.length ? `<button type="button" class="btn${saved ? '' : ' primary'}" data-keep="${esc(h)}" data-kp="${esc(first.p)}" data-km="${esc(readings.map((r) => r.m).join('; '))}" aria-haspopup="dialog">${icon(saved ? 'check' : 'plus')} ${saved ? 'Ubah set' : 'Simpan sebagai kartu'}</button>
       ${saved ? `<p class="help">Tersimpan di ${setsWith(h).map((x) => `<a href="#deck/${esc(x.id)}"><b>${esc(x.title)}</b></a>`).join(', ')}.</p>` : ''}` : ''}
     </div>
-    ${english.length && !english.every((e) => readings.some((r) => r.m === e.m)) ? `<div class="q"><h2>Arti bahasa Inggris</h2>${english.map((e) => senses(e, false)).join('')}<p class="help">Sumber: CC-CEDICT (CC BY-SA 4.0).</p></div>` : ''}`;
+    ${more.length && !more.every((e) => readings.some((r) => r.m === e.m)) ? `<div class="q"><h2>Arti lain di kamus</h2>${more.map((e) => senses(e, false)).join('')}<p class="help">Sumber: ${more.some((e) => !e.en) ? 'CC-CIDICT (Harmony Mandarin dan komunitas), dari ' : ''}CC-CEDICT; CC BY-SA 4.0.</p></div>` : ''}`;
   } else if (tab === 'chars') {
     pane = `${chars.map(charBlock).join('')}
     ${INFO ? '<p class="help">Data komponen: Make Me A Hanzi (LGPL). Peran “makna” dan “bunyi” hanya tersedia untuk sebagian hanzi.</p>' : ''}`;

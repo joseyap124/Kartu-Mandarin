@@ -1,18 +1,20 @@
-// CC-CEDICT for the Cari screen: web/cedict.txt (built by scripts/cedict.js) holds about 121,000
-// words with English meanings, most common first. Pure, tested in test/cedict.test.js.
+// The full dictionary for the Cari screen: web/cedict.txt (built by scripts/cedict.js) holds about
+// 122,000 words, most common first, with Indonesian meanings from CC-CIDICT (about 1% of rare words
+// still English, from CC-CEDICT, marked "en"). Pure, tested in test/cedict.test.js.
 import { numToMark } from './pinyin.js';
 
 /**
- * Parses cedict.txt into [{ h, t, p, m, ced, i }]: h simplified, t traditional ('' when the same),
- * p pinyin with tone marks as one word ("túshūguǎn"), m the meanings, i the line's rank (0 = most common).
+ * Parses cedict.txt into [{ h, t, p, m, ced, en, i }]: h simplified, t traditional ('' when the same),
+ * p pinyin with tone marks as one word ("túshūguǎn"), m the meanings, en true when they are English,
+ * i the line's rank (0 = most common).
  */
 export function parseCedict(text) {
   const out = [];
   for (const line of String(text).split('\n')) {
     if (!line || line[0] === '#') continue;
-    const [h, t, p, m] = line.split('\t');
+    const [h, t, p, m, en] = line.split('\t');
     if (!h || !m) continue;
-    out.push({ h, t: t || '', p: pinyinWord(p), m: plainDefs(m), ced: true, i: out.length });
+    out.push({ h, t: t || '', p: pinyinWord(p), m: plainDefs(m), ced: true, en: en === 'en', i: out.length });
   }
   return out;
 }
@@ -33,12 +35,14 @@ export function pinyinWord(num) {
   return out.replace(/\s+·\s+/g, ' · ');
 }
 
-/** CEDICT cross references read better without the brackets: "CL:臺|台[tai2]" → "kata penggolong: 台 tái". */
+/** Cross references read better without the brackets: "CL:臺|台[tai2]" or "KP:臺|台[tai2]" → "kata penggolong: 台 tái",
+ *  "Taiwan dibaca [han4]" → "Taiwan dibaca hàn". */
 export function plainDefs(m) {
   return String(m)
     .replace(/(\p{Script=Han}+)\|(\p{Script=Han}+)\[([^\]]+)\]/gu, (_, t, s, p) => `${s} ${pinyinWord(p)}`)
     .replace(/(\p{Script=Han}+)\[([^\]]+)\]/gu, (_, s, p) => `${s} ${pinyinWord(p)}`)
-    .replace(/\bCL:\s*/g, 'kata penggolong: ')
+    .replace(/\[((?:[a-zA-Z:]+[1-5] ?)+)\]/g, (_, p) => pinyinWord(p))
+    .replace(/\b(CL|KP):\s*/g, 'kata penggolong: ')
     .replace(/,(?=\p{Script=Han})/gu, ', ');
 }
 

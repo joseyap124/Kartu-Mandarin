@@ -193,7 +193,7 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 
 ## Kamus (Cari Kata)
 
-- `web/cedict.txt` dibuat ulang dengan `node scripts/cedict.js <cedict.json> <jieba.dict.utf8>` (`npm pack cedict-json` dan `npm pack nodejieba`, file di `submodules/cppjieba/dict/`). Baris diurutkan dari kata paling umum; urutan ini dipakai untuk peringkat hasil. Baris pertama memuat lisensi CC BY-SA 4.0: jangan dihapus.
+- `web/cedict.txt` dibuat ulang dengan `node scripts/cedict.js <cedict.json> <jieba.dict.utf8> <cidict_ts.u8>` (`npm pack cedict-json` dan `npm pack nodejieba`, file di `submodules/cppjieba/dict/`; `cidict_ts.u8` dari cidict.org atau `git clone https://github.com/cloned-doy/cc-cidict`). Arti diambil dari CC-CIDICT (Indonesia); kata yang tidak ada di sana memakai arti Inggris CC-CEDICT dan diberi kolom ke-5 `en` (tanda EN di aplikasi), kecuali yang diterjemahkan di `OWN`. Satu baris per hanzi + pinyin (arti kata umum dulu, lalu nama). Baris diurutkan dari kata paling umum; urutan ini dipakai untuk peringkat hasil. Dua baris pertama memuat atribusi dan lisensi CC BY-SA 4.0: jangan dihapus.
 - Pencarian ada di `web/lib/search.js` (`searchWords` dengan argumen `extra` untuk CC-CEDICT, `wordsContaining`, `sentencesWith`); penguraian di `web/lib/cedict.js`. Entri CC-CEDICT untuk kata HSK diganti kata HSK-nya (arti Indonesia), tidak tampil dua kali.
 - Halaman kata punya tab Arti, Hanzi, Kata, Contoh. Jangan meniru nama, teks, atau tampilan aplikasi kamus lain; label dan gaya mengikuti Xiaoka.
 - Tombol ＋ (`keepMenu`) menyimpan kata ke set milik pengguna, ke set “Kata dari kamus” (`deck.dict`), atau ke bab Laboratorium/Permesinan. Kartu tambahan di bab pustaka tidak ber-`src`, jadi tetap ada saat bab diperbarui (`mergeDeck`).

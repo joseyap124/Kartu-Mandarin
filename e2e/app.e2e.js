@@ -172,23 +172,26 @@ test('search finds words by hanzi, toneless pinyin and meaning, then opens the w
   assert.deepEqual(errors, []);
 });
 
-test('the full dictionary: words outside HSK by pinyin and English, a sentence split into words, word tabs, save as card', async () => {
+test('the full dictionary: words outside HSK by pinyin and Indonesian, a sentence split into words, word tabs, save as card', async () => {
   const { page, errors } = await open();
   await page.goto(`${URL}#search`);
   await page.fill('#q', 'tangping');
   await page.waitForFunction(() => document.querySelector('#res')?.innerText.includes('躺平'), null, { timeout: 20000 });
-  assert.match(await page.locator('#res .terms li', { hasText: '躺平' }).innerText(), /tǎngpíng[\s\S]*EN[\s\S]*rat race/);
-  // English finds HSK words too, with their Indonesian meaning first.
-  await page.fill('#q', 'library');
+  const tpRow = await page.locator('#res .terms li', { hasText: '躺平' }).innerText();
+  assert.match(tpRow, /tǎngpíng[\s\S]*berbaring terlentang/);
+  assert.doesNotMatch(tpRow, /\bEN\b/, 'Indonesian meaning, no English tag');
+  // An Indonesian meaning finds the HSK word first, not a second dictionary row for it.
+  await page.fill('#q', 'perpustakaan');
   await page.waitForFunction(() => document.querySelector('#res .terms li')?.innerText.includes('图书馆'));
   assert.match(await page.locator('#res .terms li').first().innerText(), /HSK 3[\s\S]*perpustakaan/);
+  assert.equal(await page.locator('#res .terms li .h', { hasText: /^图书馆$/ }).count(), 1);
   await page.fill('#q', '我今天想去图书馆看书');
   await page.waitForFunction(() => /Kata dalam teks ini/.test(document.querySelector('#res')?.innerText || ''));
   const parts = await page.locator('#res .terms').first().locator('.wrow .h').allInnerTexts();
   assert.deepEqual(parts, ['我', '今天', '想', '去', '图书馆', '看书']);
   await page.goto(`${URL}#word/${encodeURIComponent('内卷')}`);
   await page.waitForSelector('.senses ol li');
-  assert.match(await page.locator('.worddet').innerText(), /nèijuǎn[\s\S]*rat race[\s\S]*Kata di luar HSK/);
+  assert.match(await page.locator('.worddet').innerText(), /nèijuǎn[\s\S]*kompetitif[\s\S]*Kata di luar HSK[\s\S]*CC-CIDICT/);
   // ＋ opens a menu of the user's own sets: tick one, or make a new set.
   await page.locator('.worddet [data-keep]').click();
   await page.waitForSelector('#setpick[open]');
