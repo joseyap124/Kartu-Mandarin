@@ -77,8 +77,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          printf '**Cara pasang:** unduh file .apk di bawah dari HP, lalu buka untuk memasang (izinkan "Instal aplikasi tidak dikenal" kalau diminta). Bisa dipasang di atas versi lama; data tetap aman.\n' > notes.md
-          gh release create "v1.0.${{ github.run_number }}" out/*.apk \
-            --title "Kartu Mandarin 1.0.${{ github.run_number }}" \
-            --notes-file notes.md \
-            --target "${{ github.sha }}"
+          printf '**Cara pasang:** unduh file .apk di bawah dari HP, lalu buka untuk memasang (izinkan "Instal aplikasi tidak dikenal" kalau diminta). Bisa dipasang di atas versi 1.0.138 atau yang lebih baru; data tetap aman.\n\n**Dari versi 1.0.137 atau lebih lama:** kunci tanda tangan APK sudah diganti, jadi sinkronkan data dulu (Pengaturan > Sinkronisasi), hapus aplikasi lama, lalu pasang yang ini.\n' > notes.md
+          tag="v1.0.${{ github.run_number }}"
+          # A re-run keeps the run number: replace the APK of that release instead of failing.
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" out/*.apk --clobber
+          else
+            gh release create "$tag" out/*.apk \
+              --title "Kartu Mandarin 1.0.${{ github.run_number }}" \
+              --notes-file notes.md \
+              --target "${{ github.sha }}"
+          fi
