@@ -396,8 +396,11 @@ function drawTabs(name) {
   nav.hidden = false;
 }
 // The on-screen keyboard pushes fixed bars up; hide the tab bar while typing.
-document.addEventListener('focusin', (e) => { if (e.target.matches?.('input:not([type=checkbox]):not([type=radio]):not([type=range]), textarea')) document.body.classList.add('typing'); });
-document.addEventListener('focusout', () => document.body.classList.remove('typing'));
+// The bar comes back a moment after typing ends, so a tap on a button just above it (Pulihkan
+// under the paste box) lands on the button, not on the bar appearing under the finger.
+let typingOff = 0;
+document.addEventListener('focusin', (e) => { if (e.target.matches?.('input:not([type=checkbox]):not([type=radio]):not([type=range]), textarea')) { clearTimeout(typingOff); document.body.classList.add('typing'); } });
+document.addEventListener('focusout', () => { clearTimeout(typingOff); typingOff = setTimeout(() => document.body.classList.remove('typing'), 400); });
 app.addEventListener('animationend', (e) => { if (e.target.parentElement === app) app.classList.remove('enter'); });
 window.addEventListener('hashchange', route);
 
@@ -3776,34 +3779,36 @@ function settingsView() {
   const GROUP_ICON = { Belajar: 'cards', Suara: 'sound', Tampilan: 'palette', 'Pengingat harian': 'bell', 'Sinkronisasi akun Google': 'cloud', Cadangan: 'save', Tentang: 'info' };
   const group = (title, rows) => `<section class="set-sec"><h2 class="set-h">${GROUP_ICON[title] ? icon(GROUP_ICON[title]) : ''}${title}</h2><div class="set-group">${rows}</div></section>`;
   const frontHelp = (v) => (v === 'm' ? 'Lihat arti, ingat hanzinya.' : 'Lihat hanzi, ingat artinya.');
+  // The help under a choice explains the option that is picked, so it stays short.
+  const sentHelp = (v) => (v === 'rec' ? 'Untuk Dikte, Susun kalimat, dan Bacaan. Rekaman disambung per kata, jadi bisa terdengar terputus.' : 'Untuk Dikte, Susun kalimat, dan Bacaan.');
+  const scriptHelp = (v) => (v === 'trad' ? 'Tradisional (Taiwan, Hong Kong): <span class="hz" lang="zh-Hant">書 學習</span>. Latihan menulis dan Simulasi HSK tetap memakai hanzi sederhana.' : 'Sederhana (Tiongkok daratan, ujian HSK): <span class="hz">书 学习</span>. Tradisional dipakai di Taiwan dan Hong Kong.');
   app.innerHTML = `${top('Pengaturan')}<div class="page set-page">
     ${group('Belajar', `
       ${seg('front', s.front === 'm' ? 'm' : 'h', 'Sisi depan kartu', [['h', 'Hanzi'], ['m', 'Arti']], frontHelp(s.front))}
       ${tog('showPy', s.showPy, 'Pinyin di sisi depan', 'Tampilkan pinyin sebelum kartu dibalik.')}
       ${tog('autoSay', s.autoSay, 'Bacakan otomatis', 'Hanzi langsung dibacakan di mode Kartu.')}
-      ${tog('strict', s.strict, 'Nada harus benar', 'Saat menulis pinyin, nada yang salah dihitung salah. Nada boleh ditulis dengan angka (<code>ma3</code>) atau tanda (<code>mǎ</code>), dan perubahan nada <span class="hz">不</span> dan <span class="hz">一</span> diterima.')}
-      ${step('newLimit', s.newLimit, 'Kartu baru per sesi', 'Batas kartu baru di setiap sesi Ulasan.', 0, 200, 5)}
-      ${step('goal', s.goal ?? 20, 'Target harian', 'Jumlah jawaban per hari. 0 berarti nonaktif.', 0, 500, 5)}`)}
+      ${tog('strict', s.strict, 'Nada harus benar', 'Saat menulis pinyin, nada yang salah dihitung salah. Tulis <code>ma3</code> atau <code>mǎ</code>.')}
+      ${step('newLimit', s.newLimit, 'Kartu baru per sesi', 'Jumlah kata baru paling banyak di setiap sesi Ulasan.', 0, 200, 5)}
+      ${step('goal', s.goal ?? 20, 'Target harian', 'Jumlah jawaban per hari (0 = tanpa target).', 0, 500, 5)}`)}
     ${group('Suara', `
       ${seg('voice', s.voice === 'tts' ? 'tts' : 'rec', 'Suara kata', [['rec', 'Rekaman asli'], ['tts', 'Suara perangkat']], 'Rekaman penutur asli mengikuti pinyin kartu.')}
-      ${seg('sentVoice', s.sentVoice === 'rec' ? 'rec' : 'tts', 'Suara kalimat', [['tts', 'Suara perangkat'], ['rec', 'Rekaman per kata']], 'Untuk Dikte, Susun kalimat, dan Bacaan. Rekaman per kata masih percobaan: terdengar terputus, nada 3 berurutan dibaca nada 2, dan kalimat yang belum terekam tetap memakai suara perangkat.')}
+      ${seg('sentVoice', s.sentVoice === 'rec' ? 'rec' : 'tts', 'Suara kalimat', [['tts', 'Suara perangkat'], ['rec', 'Rekaman (percobaan)']], sentHelp(s.sentVoice))}
       ${seg('rate', String(s.rate), 'Kecepatan', [['0.6', 'Lambat'], ['0.8', 'Sedang'], ['1', 'Normal']])}
       <div class="set-row"><span class="txt"><b>Uji suara</b><small class="hz">你好 · nǐ hǎo</small></span><button type="button" class="btn" id="test-voice">${icon('sound')} Putar</button></div>`)}
     ${group('Tampilan', `
       ${seg('theme', s.theme || 'auto', 'Tema', [['auto', 'Ikuti sistem'], ['light', 'Terang'], ['dark', 'Gelap']])}
       ${tog('toneColor', s.toneColor, 'Warna nada', 'Warnai hanzi dan pinyin menurut nada.')}
       <div class="set-row tone-sample keep-tone" aria-label="Contoh warna nada 1 sampai netral"><span class="t1">mā</span><span class="t2">má</span><span class="t3">mǎ</span><span class="t4">mà</span><span class="t5">ma</span></div>
-      ${seg('script', tradOn() ? 'trad' : 'simp', 'Bentuk hanzi', [['simp', 'Sederhana'], ['trad', 'Tradisional']], 'Sederhana dipakai di Tiongkok daratan dan ujian HSK; tradisional di Taiwan dan Hong Kong, misalnya <span class="hz">书 学习</span> → <span class="hz" lang="zh-Hant">書 學習</span>. Bentuk tradisional mengikuti CC-CEDICT (umumnya standar Taiwan). Kata yang bentuknya bergantung pada arti, latihan menulis, komponen hanzi, dan Simulasi HSK tetap sederhana.')}`)}
-    ${group('Pengingat harian', NATIVE ? `
+      ${seg('script', tradOn() ? 'trad' : 'simp', 'Bentuk hanzi', [['simp', 'Sederhana'], ['trad', 'Tradisional']], scriptHelp(tradOn() ? 'trad' : 'simp'))}`)}
+    ${NATIVE ? group('Pengingat harian', `
       ${tog('remind', s.remind, 'Notifikasi harian', 'Menyebutkan jumlah kartu yang perlu diulas. Tidak dikirim jika tidak ada kartu.')}
-      <label class="set-row" for="remindAt"><span class="txt"><b>Jam pengingat</b></span><input type="time" id="remindAt" value="${esc(s.remindAt || '19:00')}"></label>`
-      : '<div class="set-row"><span class="txt"><small>Pengingat harian hanya tersedia di aplikasi Android. Di peramban, tambahkan aplikasi ini ke layar utama dan buka setiap hari.</small></span></div>')}
+      <label class="set-row" for="remindAt"><span class="txt"><b>Jam pengingat</b></span><input type="time" id="remindAt" value="${esc(s.remindAt || '19:00')}"></label>`) : ''}
     ${group('Sinkronisasi akun Google', `<div class="set-row block" id="sync-box">${syncSettingsHtml()}</div>`)}
     ${group('Cadangan', `
       <div class="set-row block"><p class="help">${S.sync.on ? 'Cadangan berupa file yang Anda simpan sendiri, terpisah dari sinkronisasi Google.' : 'Data hanya tersimpan di perangkat ini. Simpan cadangan sebelum berganti ponsel atau menghapus data aplikasi.'}</p>
-      <div class="row"><button type="button" class="btn" id="backup">Salin cadangan</button>${NATIVE ? '' : '<button type="button" class="btn" id="dl">Unduh file .json</button>'}
+      <div class="row">${NATIVE ? '<button type="button" class="btn primary" id="backup">Salin cadangan</button>' : '<button type="button" class="btn primary" id="dl">Simpan cadangan</button>'}
         <label class="btn" for="file">Pulihkan dari file</label><input type="file" id="file" accept=".json,application/json,text/plain" hidden></div></div>
-      <details class="set-row"><summary>Pulihkan dari teks yang ditempel</summary><textarea id="paste" placeholder="Tempel isi cadangan di sini"></textarea><button type="button" class="btn" id="restore" style="margin-top:8px">Pulihkan</button></details>`)}
+      <details class="set-row"><summary>Cara lain: salin dan tempel teks</summary><p class="help">Untuk memindahkan data lewat aplikasi catatan atau chat.</p>${NATIVE ? '' : '<button type="button" class="btn" id="backup">Salin cadangan sebagai teks</button>'}<textarea id="paste" placeholder="Tempel isi cadangan di sini untuk memulihkan" style="margin-top:8px"></textarea><button type="button" class="btn" id="restore" style="margin-top:8px">Pulihkan dari teks</button></details>`)}
     ${group('Tentang', `<div class="set-row"><span class="txt"><b>Xiaoka <span class="hz" lang="zh-CN">小卡</span></b><small>${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${S.streak.best || 0} hari</small></span></div>
       ${!NATIVE && GOATCOUNTER ? tog('stats', s.stats !== false, 'Hitung kunjungan (anonim)', 'Satu hitungan setiap web dibuka, lewat GoatCounter: tanpa cookie, tanpa akun, tanpa isi kartu atau kata yang dicari. Hanya jumlah, situs asal, negara, dan jenis perangkat.') : ''}
       <a class="set-row" href="https://github.com/joseyap124/Kartu-Mandarin" target="_blank" rel="noopener"><span class="txt"><b>Kode sumber</b><small>github.com/joseyap124/Kartu-Mandarin</small></span>${icon('right')}</a>`)}
@@ -3814,6 +3819,8 @@ function settingsView() {
     el.dispatchEvent(new Event('change', { bubbles: true }));
   }));
   $('#front').addEventListener('change', (e) => { $('#front').closest('.set-row').querySelector('small').textContent = frontHelp(e.target.value); });
+  $('#sentVoice').addEventListener('change', (e) => { $('#sentVoice').closest('.set-row').querySelector('small').textContent = sentHelp(e.target.value); });
+  $('#script').addEventListener('change', (e) => { $('#script').closest('.set-row').querySelector('small').innerHTML = scriptHelp(e.target.value); });
   bindSyncSettings(settingsView);
   const bind = (id, fn) => $(`#${id}`).addEventListener('change', (e) => { fn(e.target); save(); });
   bind('voice', (el) => { s.voice = el.value; });

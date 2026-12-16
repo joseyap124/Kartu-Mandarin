@@ -376,7 +376,7 @@ test('editor imports a pasted list and backup restores it', async () => {
   // Backup round trip through the paste box.
   const backup = await page.evaluate(() => JSON.stringify({ decks: JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.slice(0, 1) }));
   await page.goto(`${URL}#settings`);
-  await page.locator('summary', { hasText: 'Pulihkan dari teks' }).click();
+  await page.locator('summary', { hasText: 'Cara lain' }).click();
   await page.fill('#paste', backup);
   await page.locator('#restore').click();
   await page.locator('#dlg-yes').click();
