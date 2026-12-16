@@ -29,6 +29,7 @@ const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
 const REMOTE = 'https://raw.githubusercontent.com/joseyap124/Kartu-Mandarin/main/web/decks/';
 const NATIVE = Boolean(window.Capacitor?.isNativePlatform?.());
+window.__androidBack = () => androidBack(); // for tests: what the Android back button would do
 const Plugins = window.Capacitor?.Plugins ?? {};
 const app = document.getElementById('app');
 
@@ -449,7 +450,7 @@ function welcomeView() {
       ob.test = { level: 1, qs: placementQs(1), i: 0, right: 0, total: 0, asked: 0, py: false, heard: false, by: { arti: { n: 0, ok: 0 }, dengar: { n: 0, ok: 0 }, susun: { n: 0, ok: 0 } } };
       ob.step = 'test'; welcomeView();
     });
-    $('#ob-skip').addEventListener('click', () => { S.welcome = false; save(); route(); });
+    $('#ob-skip').addEventListener('click', () => { S.welcome = false; save(); window.scrollTo(0, 0); route(); });
     return;
   }
   if (ob.step === 'test') { placementView(page); return; }
@@ -487,6 +488,8 @@ function welcomeView() {
     S.welcome = false; ob.busy = false;
     save();
     toast(`HSK ${ob.lv} siap: ${S.decks.filter((d) => d.src?.startsWith(`hsk${ob.lv}-`)).length} bab.`);
+    // Home opens at its top, not where the welcome screen was scrolled to.
+    window.scrollTo(0, 0);
     route();
   }));
 }
@@ -1463,7 +1466,7 @@ function matchView(d) {
     let sel = null; let left = picks.length;
     penalty = 0;
     $('#stage').innerHTML = `<div class="row" style="justify-content:space-between"><span class="timer" id="clock">0.0</span><span class="muted">${d.best ? `Rekor ${(d.best / 1000).toFixed(1)} dtk` : 'Cocokkan hanzi dengan artinya'}</span></div>
-      <div class="board">${tiles.map((t, k) => `<button type="button" class="cell" data-k="${k}">${t.side === 'h' ? `<span class="hz">${hz(t.c)}</span>` : esc(t.c.m)}</button>`).join('')}</div>`;
+      <div class="board">${tiles.map((t, k) => `<button type="button" class="cell" data-k="${k}">${t.side === 'h' ? `<span class="hz${hanCount(t.c.h) >= 5 ? ' l5' : hanCount(t.c.h) >= 3 ? ' l3' : ''}">${hz(t.c)}</span>` : esc(t.c.m)}</button>`).join('')}</div>`;
     start = performance.now();
     clearInterval(timer);
     timer = setInterval(() => { const el = $('#clock'); if (el) el.textContent = ((performance.now() - start + penalty) / 1000).toFixed(1); }, 100);
@@ -2193,6 +2196,27 @@ function takeShared() {
   const take = () => P.take().then((r) => { if (r?.text) openShared(r.text, r.subject || ''); }).catch(() => {});
   P.addListener('shared', take);
   take();
+}
+
+/**
+ * Android's back button or gesture does what the screen's own back does: close an open menu or
+ * word popup, step back in the welcome screens, follow the header's ← or ✕, go home from a tab, and
+ * only on the home screen leave the app. Without this, Android closed the app on every back.
+ */
+function androidBack() {
+  const dlg = [...document.querySelectorAll('dialog[open]')].pop();
+  if (dlg) { dlg.close(); return 'dialog'; }
+  if (document.getElementById('wpop')) { closeWord(); return 'popup'; }
+  const own = app.querySelector('#ob-back') || app.querySelector('header.top .bar > a.icon:is([aria-label="Kembali"], [aria-label="Tutup"])');
+  if (own) { own.click(); return 'back'; }
+  if (S.welcome) return 'exit';
+  if (!/^#?\/?(home)?$/.test(location.hash)) { location.hash = '#'; return 'home'; }
+  return 'exit';
+}
+function listenBack() {
+  const A = Plugins.App;
+  if (!NATIVE || !A) return;
+  A.addListener('backButton', () => { if (androidBack() === 'exit') A.exitApp(); });
 }
 
 function readNewView() {
@@ -3574,7 +3598,7 @@ function wordView(_, raw) {
       ${readings.map((r) => (r.ced ? senses(r, readings.length > 1) : `<div class="wl">${readings.length > 1 ? sayBtn(h, 'icon plain', r.p) : ''}<b>${py(r.p)}</b> ${esc(r.m)}</div>`)).join('')}
       ${readings.length > 1 ? '<p class="help" style="text-align:center">Kata ini punya lebih dari satu bacaan. Ketuk ikon suara di samping bacaan yang ingin didengar.</p>' : ''}
       <div class="row" style="justify-content:center">${readings.length > 1 ? '' : sayBtn(h, 'btn', first.p)}${recBtns(h, readings.length === 1 ? first.p : '')}${lib ? `<span class="tag">${levelOf(lib.deck)}</span>` : ''}</div>
-      ${chapter ? `<p class="help">Termasuk dalam <b>${esc(chapter.title)}</b>.</p>${owned ? `<a class="btn" href="#deck/${esc(owned.id)}">Buka bab ini</a>` : `<button type="button" class="btn primary" id="addch">Tambahkan bab ini</button>`}` : ''}
+      ${chapter ? `<p class="help">Termasuk dalam <b>${esc(chapter.title)}</b>.</p>${owned ? `<a class="btn" href="#deck/${esc(owned.id)}">Buka bab ini</a>` : `<button type="button" class="btn" id="addch">Tambahkan bab ini</button>`}` : ''}
       ${entries.find((w) => w.ex) ? `<div class="ex">${exHtml(entries.find((w) => w.ex).ex)}</div>` : ''}
       ${readings[0]?.ced ? `<p class="help">Kata di luar HSK. ${readings.some((r) => r.en) ? 'Arti bahasa Inggris dari CC-CEDICT; terjemahan Indonesianya belum ada.' : readings.some((r) => r.xk) ? 'Tidak ada di CC-CIDICT; arti diterjemahkan Xiaoka dari CC-CEDICT.' : 'Arti dari kamus CC-CIDICT (terjemahan komunitas).'}</p>` : ''}
       ${readings.length ? `<button type="button" class="btn${saved ? '' : ' primary'}" data-keep="${esc(h)}" data-kp="${esc(first.p)}" data-km="${esc(readings.map((r) => r.m).join('; '))}" aria-haspopup="dialog">${icon(saved ? 'check' : 'plus')} ${saved ? 'Ubah set' : 'Simpan sebagai kartu'}</button>
@@ -4022,6 +4046,7 @@ if (tradOn()) loadTrad();
 dictReady.then(() => $$('[data-ex]').forEach((el) => { el.outerHTML = segment(el.dataset.ex, (w) => DICT.has(w), DICT.maxLen)
   .map((x) => (x.word ? `<button type="button" class="w" data-w="${esc(x.text)}">${esc(zh(x.text))}</button>` : esc(zh(x.text)))).join(''); }));
 route();
+try { listenBack(); } catch (e) { /* the app works without it */ }
 // One anonymous count per visit to the web version (see lib/stats.js); never in the Android app.
 try { countVisit({ native: NATIVE, enabled: S.set.stats !== false, dnt: navigator.doNotTrack === '1' || window.globalPrivacyControl === true }); } catch (e) { /* counting must never break the app */ }
 takeShared();

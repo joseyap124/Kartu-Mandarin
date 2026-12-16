@@ -117,6 +117,53 @@ test('onboarding: the optional placement test suggests a level, and choosing one
   await page.close();
 });
 
+test('android: the back button steps back through the app and leaves only from home; reminder time fits', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 412, height: 860 }, hasTouch: true, isMobile: true });
+  // The Android app as Capacitor shows it to the page: a native platform whose plugins answer.
+  await ctx.addInitScript(() => {
+    const stub = (name) => new Proxy({}, { get: (_, k) => (k === 'addListener' ? (ev, cb) => { (window.__on ||= {})[`${name}.${ev}`] = cb; return Promise.resolve({ remove() {} }); } : k === 'exitApp' ? () => { window.__exited = true; } : () => Promise.resolve({})) });
+    window.Capacitor = { isNativePlatform: () => true, getPlatform: () => 'android', Plugins: new Proxy({}, { get: (_, n) => stub(String(n)) }) };
+  });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  const back = async () => {
+    await page.evaluate(() => { window.__exited = false; window.__on['App.backButton'](); });
+    await page.waitForTimeout(300);
+    return page.evaluate(() => (window.__exited ? 'exit' : location.hash || '#'));
+  };
+  await page.goto(URL);
+  await page.locator('[data-script="simp"]').click();
+  await page.waitForSelector('[data-lv]');
+  assert.equal(await back(), '#');
+  assert.ok(await page.locator('[data-script]').count(), 'back to the first welcome step');
+  await page.locator('[data-script="simp"]').click();
+  await page.locator('#ob-skip').scrollIntoViewIfNeeded();
+  await page.locator('#ob-skip').click();
+  await page.waitForSelector('.tile');
+  assert.equal(await page.evaluate(() => scrollY), 0, 'home opens at the top');
+  const deck = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].id);
+  await page.goto(`${URL}#deck/${deck}`);
+  await page.goto(`${URL}#flash/${deck}`);
+  await page.waitForSelector('.card');
+  assert.equal(await back(), `#deck/${deck}`, 'a study mode closes to its set');
+  assert.equal(await back(), '#');
+  assert.equal(await back(), 'exit', 'only home leaves the app');
+  await page.goto(`${URL}#latihan/1`);
+  assert.equal(await back(), '#', 'a tab without ← goes home');
+  await page.goto(`${URL}#word/${encodeURIComponent('学习')}`);
+  await page.locator('[data-keep]').first().click();
+  await page.waitForSelector('dialog[open]');
+  await back();
+  assert.equal(await page.locator('dialog[open]').count(), 0, 'an open menu closes first');
+  await page.goto(`${URL}#settings`);
+  const label = await page.locator('label[for=remindAt] .txt').boundingBox();
+  assert.ok(label.width > 80, `reminder label has room: ${label.width}`);
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
 test('home lists the starter decks and a deck shows its cards', async () => {
   const { page, errors } = await open(360);
   assert.equal(await page.locator('.tile').count(), 2);

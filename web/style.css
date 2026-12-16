@@ -197,6 +197,8 @@ input.hz-in { font-family: var(--hz); font-size: 20px; }
 .board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .cell { min-height: 92px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--bg); padding: 8px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; text-align: center; transition: opacity .25s, transform .25s; }
 .cell .hz { font-size: 30px; }
+.cell .hz.l3 { font-size: 24px; }
+.cell .hz.l5 { font-size: 18px; }
 .cell.sel { border-color: var(--ink); background: var(--surface); }
 .cell.bad { border-color: var(--bad); background: var(--bad-bg); }
 .cell.gone { opacity: 0; transform: scale(.8); pointer-events: none; }
@@ -556,7 +558,7 @@ label.set-row:active, a.set-row:active { background: var(--surface-2); }
 .set-row .txt b { font-weight: 600; }
 .set-row .txt small { color: var(--mute); font-size: 14px; line-height: 1.4; }
 .set-row > svg { width: 22px; height: 22px; color: var(--mute); flex: none; }
-.set-row input[type=time] { min-height: 44px; padding: 6px 10px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg); font-weight: 700; font-variant-numeric: tabular-nums; }
+.set-row input[type=time] { width: auto; flex: 0 0 auto; min-width: 128px; min-height: 44px; padding: 6px 10px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg); font-weight: 700; font-variant-numeric: tabular-nums; }
 details.set-row { display: block; min-height: 0; padding: 4px 16px; border: 0; border-radius: 0; }
 details.set-row + *, * + details.set-row { border-top: 1px solid var(--line); }
 details.set-row[open] { padding-bottom: 16px; }

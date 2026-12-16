@@ -172,6 +172,7 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 
 - Pembukaan pertama (`S.welcome`, hanya untuk data baru) menampilkan `welcomeView()`: pilih tingkat HSK (atau tes penempatan opsional `placementView()`, aturan di `web/lib/placement.js`: per tingkat soal campuran `TYPES` arti/dengar/susun dari `dict.json` dan `readings.json`, 8 soal, ≥7 lulus, ≤4 gagal, 5–6 ditambah 4 soal dan lulus 9/12; pilihan salah dipilih yang panjangnya mirip) lalu target harian;
   semua bab tingkat itu ditambahkan dan set contoh yang belum disentuh dihapus. Tes e2e melewatinya lewat `skipWelcome()`.
+- Tombol/gestur Kembali Android ditangani `androidBack()` lewat plugin `@capacitor/app` (`backButton`): tutup dialog/sembulan, lalu ← atau ✕ di header, lalu Beranda; hanya di Beranda aplikasi ditutup. Tanpa plugin itu Android langsung menutup aplikasi.
 - Mode belajar (`STUDY` di `app.js`) memakai tombol ✕ Tutup, dan `#fb` tampil sebagai panel bawah (`body.study`).
 
 - Tata letak mengikuti Quizlet/Knowt: header terang sewarna halaman, kartu putih berbayang (`--shadow`), dan bilah tab bawah
