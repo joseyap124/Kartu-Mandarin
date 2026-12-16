@@ -23,7 +23,7 @@ import { buildQuiz, gapWords, QUIZ_SIZE } from './lib/grammar.js';
 import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
 import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
-import { buildLevelQuiz, afterLevel, PER_LEVEL, PASS as PLACE_PASS } from './lib/placement.js';
+import { buildLevelQuiz, afterLevel, levelStep, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
 
 const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
@@ -446,7 +446,7 @@ function welcomeView() {
       app.innerHTML = '<div class="welcome"><h1>Menyiapkan tes…</h1></div>';
       await dictReady;
       ob.busy = false;
-      ob.test = { level: 1, qs: buildLevelQuiz(WORDS, 1), i: 0, right: 0, total: 0, wrong: [] };
+      ob.test = { level: 1, qs: buildLevelQuiz(WORDS, 1, EXTRA_LEVEL), i: 0, right: 0, total: 0, asked: 0, py: false, heard: false };
       ob.step = 'test'; welcomeView();
     });
     $('#ob-skip').addEventListener('click', () => { S.welcome = false; save(); route(); });
@@ -506,17 +506,21 @@ function goalHtml() {
 
 /* ---------- home and Set saya (my sets, Quizlet-style folders) ---------- */
 
-/** Onboarding placement test: five words per HSK level from HSK 1 up, stopping below 4 of 5. */
+/**
+ * Onboarding placement test from HSK 1 up (rules in lib/placement.js: 5 words, 3 more when unsure).
+ * Pinyin and sound are optional helps for those who learned by ear; the result says when they were used.
+ */
 function placementView(page) {
   const t = ob.test;
   const toLevel = () => { ob.step = 2; ob.test = null; welcomeView(); };
   if (t.result) {
     const lv = t.result;
+    const helps = [t.py && 'pinyin', t.heard && 'suara'].filter(Boolean).join(' dan ');
     page(`<button type="button" class="icon" id="ob-back" aria-label="Kembali">${icon('back')}</button>
       <h1>Saran: mulai dari HSK ${lv}</h1>
       <p class="muted">${t.passedAll ? 'Kata-kata dari semua tingkat yang diuji, sampai HSK 6, sudah banyak dikenal.' : lv === 1 ? 'Kata-kata HSK 1 belum banyak dikenal, jadi mulai dari dasar.' : `Kata HSK ${lv - 1} sudah banyak dikenal, kata HSK ${lv} belum.`}
-        Tes ini hanya mengukur arti kata dari hanzi, bukan mendengar atau tata bahasa, jadi anggap sebagai perkiraan kasar.</p>
-      <p class="muted">Benar ${t.total} dari ${t.asked} soal.</p>
+        ${helps ? `Sebagian soal dijawab dengan bantuan ${helps}, jadi hanzinya mungkin belum semua dikenal.` : ''}</p>
+      <p class="muted">Benar ${t.total} dari ${t.asked} soal. Tes ini hanya mengukur arti kata, bukan mendengar kalimat atau tata bahasa, jadi anggap sebagai perkiraan.</p>
       <button type="button" class="btn primary wide" id="pt-go">Mulai dari HSK ${lv}</button>
       <button type="button" class="btn ghost wide" id="pt-own">Pilih tingkat sendiri</button>`);
     $('#ob-back').addEventListener('click', toLevel);
@@ -525,15 +529,20 @@ function placementView(page) {
     return;
   }
   const q = t.qs[t.i];
+  const of = t.i < PER_LEVEL ? PER_LEVEL : EXTRA_LEVEL;
   page(`<button type="button" class="icon" id="ob-back" aria-label="Kembali">${icon('back')}</button>
-    <p class="muted pt-step">Tes penempatan · bagian ${t.level} · soal ${t.i + 1} dari ${t.qs.length}</p>
-    <div class="pt-word"><span class="hz" lang="${tradOn() ? 'zh-Hant' : 'zh-CN'}">${esc(zh(q.h, q.p))}</span></div>
+    <p class="muted pt-step">Tes penempatan · bagian ${t.level} · soal ${t.i + 1} dari ${of}${t.i >= PER_LEVEL ? ' (soal tambahan)' : ''}</p>
+    <div class="pt-word"><span class="hz" lang="${tradOn() ? 'zh-Hant' : 'zh-CN'}">${esc(zh(q.h, q.p))}</span>${t.py ? `<span class="pt-py">${py(q.p)}</span>` : ''}</div>
+    <div class="pt-help"><button type="button" class="chip" id="pt-py" aria-pressed="${t.py}">Pinyin</button>
+      <button type="button" class="chip" id="pt-say" data-say="${esc(q.h)}" data-py="${esc(q.p)}">${icon('sound')} Dengarkan</button></div>
     <p class="muted">Apa arti kata ini?</p>
     <div class="opts one">${q.opts.map((o, k) => `<button type="button" class="opt" data-k="${k}"><span>${esc(o)}</span></button>`).join('')}</div>
     <button type="button" class="btn ghost wide" id="pt-idk">Tidak tahu</button>
     <button type="button" class="btn ghost wide" id="pt-stop">Berhenti, pilih tingkat sendiri</button>`);
   $('#ob-back').addEventListener('click', toLevel);
   $('#pt-stop').addEventListener('click', toLevel);
+  $('#pt-py').addEventListener('click', () => { t.py = !t.py; welcomeView(); });
+  $('#pt-say').addEventListener('click', () => { t.heard = true; });
   const answer = (k) => {
     if (t.locked) return;
     t.locked = true;
@@ -546,14 +555,13 @@ function placementView(page) {
     });
     setTimeout(() => {
       t.locked = false;
-      t.asked = (t.asked || 0) + 1;
+      t.asked++;
       t.i++;
-      // A level is lost once it can no longer reach the pass mark: no need to ask the rest.
-      const lost = t.right + (t.qs.length - t.i) < PLACE_PASS;
-      if (t.i >= t.qs.length || lost) {
-        const r = afterLevel(t.level, lost ? 0 : t.right);
-        if (r.next) Object.assign(t, { level: r.next, qs: buildLevelQuiz(WORDS, r.next, PER_LEVEL), i: 0, right: 0 });
-        else Object.assign(t, { result: r.result, passedAll: !lost && t.right >= PLACE_PASS });
+      const step = levelStep(t.right, t.i);
+      if (step !== 'more') {
+        const r = afterLevel(t.level, step === 'pass');
+        if (r.next) Object.assign(t, { level: r.next, qs: buildLevelQuiz(WORDS, r.next, EXTRA_LEVEL), i: 0, right: 0 });
+        else Object.assign(t, { result: r.result, passedAll: step === 'pass' });
       }
       if (ob.step === 'test') welcomeView();
     }, ok ? 450 : 1100);

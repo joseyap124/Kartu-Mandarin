@@ -1,20 +1,20 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { buildLevelQuiz, afterLevel, levelPool, PER_LEVEL } from '../web/lib/placement.js';
+import { buildLevelQuiz, afterLevel, levelStep, levelPool, EXTRA_LEVEL } from '../web/lib/placement.js';
 
 const dict = JSON.parse(readFileSync(new URL('../web/dict.json', import.meta.url), 'utf8'));
 const words = Object.entries(dict).flatMap(([h, list]) => list.map(([p, m, deck]) => ({ h, p, m, deck })));
 
-test('placement: every level gives five questions with four different meanings, one right', () => {
+test('placement: every level gives eight questions with four different meanings, one right', () => {
   let seed = 7;
   const rng = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
   for (let lv = 1; lv <= 6; lv++) {
     assert.ok(levelPool(words, lv).length >= 150, `HSK ${lv} pool`);
     for (let round = 0; round < 20; round++) {
-      const quiz = buildLevelQuiz(words, lv, PER_LEVEL, rng);
-      assert.equal(quiz.length, PER_LEVEL);
-      assert.equal(new Set(quiz.map((q) => q.h)).size, PER_LEVEL, 'no word twice');
+      const quiz = buildLevelQuiz(words, lv, EXTRA_LEVEL, rng);
+      assert.equal(quiz.length, EXTRA_LEVEL);
+      assert.equal(new Set(quiz.map((q) => q.h)).size, EXTRA_LEVEL, 'no word twice');
       for (const q of quiz) {
         assert.equal(q.opts.length, 4);
         assert.equal(new Set(q.opts).size, 4, `${q.h}: ${q.opts}`);
@@ -26,11 +26,33 @@ test('placement: every level gives five questions with four different meanings, 
   }
 });
 
-test('placement: go on at 4 of 5, suggest the first level not passed', () => {
-  assert.deepEqual(afterLevel(1, 5), { next: 2 });
-  assert.deepEqual(afterLevel(1, 4), { next: 2 });
-  assert.deepEqual(afterLevel(1, 3), { result: 1 });
-  assert.deepEqual(afterLevel(4, 2), { result: 4 });
-  assert.deepEqual(afterLevel(6, 5), { result: 6 });
-  assert.deepEqual(afterLevel(6, 1), { result: 6 });
+test('placement: no option stands out by its length', () => {
+  let odd = 0; let n = 0;
+  for (let lv = 1; lv <= 6; lv++) for (let r = 0; r < 30; r++) for (const q of buildLevelQuiz(words, lv)) {
+    n++;
+    const L = q.opts.map((o) => o.length);
+    if (L.some((x, k) => { const o = L.filter((_, j) => j !== k); return x > 1.5 * Math.max(...o) && x - Math.max(...o) > 6; })) odd++;
+  }
+  assert.ok(odd / n < 0.02, `${odd} of ${n}`);
+});
+
+test('placement: 5 of 5 passes, 2 or fewer fails, 3-4 asks three more and 6 of 8 passes', () => {
+  assert.equal(levelStep(1, 1), 'more');
+  assert.equal(levelStep(0, 3), 'fail', 'cannot reach 3 of 5');
+  assert.equal(levelStep(5, 5), 'pass');
+  assert.equal(levelStep(2, 5), 'fail');
+  assert.equal(levelStep(4, 5), 'more');
+  assert.equal(levelStep(3, 5), 'more');
+  assert.equal(levelStep(6, 7), 'pass', 'sure before the last');
+  assert.equal(levelStep(3, 6), 'fail', 'cannot reach 6 of 8');
+  assert.equal(levelStep(5, 7), 'more');
+  assert.equal(levelStep(5, 8), 'fail');
+  assert.equal(levelStep(6, 8), 'pass');
+});
+
+test('placement: the suggestion is the first level not passed', () => {
+  assert.deepEqual(afterLevel(1, true), { next: 2 });
+  assert.deepEqual(afterLevel(1, false), { result: 1 });
+  assert.deepEqual(afterLevel(4, false), { result: 4 });
+  assert.deepEqual(afterLevel(6, true), { result: 6 });
 });

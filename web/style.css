@@ -758,7 +758,9 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .wopt.wtest { border-color: var(--red); border-style: dashed; box-shadow: none; }
 .pt-step { font-size: 13px; }
 .pt-word { text-align: center; padding: 18px 0 6px; }
-.pt-word .hz { font-size: clamp(48px, 16vw, 72px); line-height: 1.2; }
+.pt-word .hz { display: block; font-size: clamp(48px, 16vw, 72px); line-height: 1.2; }
+.pt-py { display: block; font-size: 20px; margin-top: 4px; }
+.pt-help { display: flex; justify-content: center; gap: 8px; }
 .wopt > svg { width: 20px; height: 20px; color: var(--mute); }
 .empty.card { background: var(--bg); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); }
 

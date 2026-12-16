@@ -5,7 +5,9 @@
  */
 
 export const PER_LEVEL = 5;
-export const PASS = 4; // right answers out of PER_LEVEL to go on to the next level
+export const UNSURE = 3; // 3 or 4 of 5: three more questions decide
+export const EXTRA_LEVEL = 8;
+export const PASS_EXTRA = 6; // of 8
 export const LEVELS = 6;
 
 const parts = (m) => String(m).split(/\s*[,;]\s*/).map((x) => x.trim().toLowerCase()).filter(Boolean);
@@ -31,26 +33,39 @@ export function buildLevelQuiz(words, level, n = PER_LEVEL, rng = Math.random) {
   while (out.length < n && left.length) {
     const w = pick(left);
     const mine = new Set(parts(w.m));
-    const others = pool.filter((o) => o.h !== w.h && !parts(o.m).some((x) => mine.has(x)));
+    const answer = shortMeaning(w.m);
+    // Wrong options of about the same length, so no option stands out by its length alone:
+    // a random three from the twelve meanings closest in length.
+    const near = [...new Set(pool.filter((o) => o.h !== w.h && !parts(o.m).some((x) => mine.has(x))).map((o) => shortMeaning(o.m)))]
+      .filter((s) => s !== answer)
+      .sort((a, b) => Math.abs(a.length - answer.length) - Math.abs(b.length - answer.length))
+      .slice(0, 12);
     const opts = [];
-    const shown = new Set([shortMeaning(w.m)]);
-    while (opts.length < 3 && others.length) {
-      const o = pick(others);
-      const s = shortMeaning(o.m);
-      if (!shown.has(s)) { shown.add(s); opts.push(s); }
-    }
+    while (opts.length < 3 && near.length) opts.push(pick(near));
     if (opts.length < 3) continue;
-    opts.splice(Math.floor(rng() * 4), 0, shortMeaning(w.m));
-    out.push({ h: w.h, p: w.p, level, opts, answer: shortMeaning(w.m) });
+    opts.splice(Math.floor(rng() * 4), 0, answer);
+    out.push({ h: w.h, p: w.p, level, opts, answer });
   }
   return out;
 }
 
 /**
- * What comes after a level's answers: `{ next }` to go on, or `{ result }` with the suggested level.
- * The suggestion is the first level not passed (HSK 6 when all are passed).
+ * A level after `asked` questions with `right` answers: 'pass', 'fail' or 'more'.
+ * Five questions first: 5 of 5 passes, 2 or fewer fails. A score in between (3 or 4) is unsure,
+ * so three more questions follow and 6 of 8 passes. It stops as soon as the outcome is certain.
  */
-export function afterLevel(level, right) {
-  if (right >= PASS && level < LEVELS) return { next: level + 1 };
-  return { result: right >= PASS ? LEVELS : level };
+export function levelStep(right, asked) {
+  const n = asked <= PER_LEVEL ? PER_LEVEL : EXTRA_LEVEL;
+  const need = asked <= PER_LEVEL ? UNSURE : PASS_EXTRA;
+  if (asked <= PER_LEVEL && right === PER_LEVEL) return 'pass';
+  if (asked > PER_LEVEL && right >= PASS_EXTRA) return 'pass';
+  if (right + (n - asked) < need) return 'fail';
+  if (asked === EXTRA_LEVEL) return right >= PASS_EXTRA ? 'pass' : 'fail';
+  return 'more';
+}
+
+/** After a level is decided: `{ next }` to go on, or `{ result }` with the suggested level (the first not passed). */
+export function afterLevel(level, passed) {
+  if (passed && level < LEVELS) return { next: level + 1 };
+  return { result: passed ? LEVELS : level };
 }

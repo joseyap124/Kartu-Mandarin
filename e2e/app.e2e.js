@@ -80,14 +80,20 @@ test('onboarding: the optional placement test suggests a level, and choosing one
   await page.locator('.opt').first().click();
   await page.waitForSelector('.opt.right');
   await page.waitForSelector('.pt-step:has-text("soal 2 dari 5")');
-  // Not knowing two more words makes 4 of 5 out of reach: the test stops at HSK 1.
-  for (let k = 0; k < 3 && !(await page.locator('#pt-go').count()); k++) {
+  // Pinyin is an optional help.
+  assert.equal(await page.locator('.pt-py').count(), 0);
+  await page.locator('#pt-py').click();
+  await page.waitForSelector('.pt-py');
+  // Not knowing the next words makes 3 of 5 out of reach: the test stops at HSK 1.
+  for (let k = 0; k < 4; k++) {
+    await page.waitForSelector('#pt-go, .opt:not([disabled])');
+    if (await page.locator('#pt-go').count()) break;
     await page.locator('#pt-idk').click();
-    await page.waitForFunction(() => !document.querySelector('.opt[disabled]'));
   }
   await page.waitForSelector('#pt-go');
+  assert.match(await page.locator('.welcome').textContent(), /bantuan pinyin/);
   assert.match(await page.locator('h1').textContent(), /HSK 1/);
-  assert.match(await page.locator('.welcome').textContent(), /perkiraan kasar/);
+  assert.match(await page.locator('.welcome').textContent(), /perkiraan/);
   await page.locator('#pt-own').click();
   await page.waitForSelector('[data-lv]');
   await page.locator('#ob-test').click();
