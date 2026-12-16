@@ -6,6 +6,42 @@ const strip = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').normaliz
 /** Pinyin without tones, spaces or apostrophes: "Nǐ hǎo" -> "nihao"; ü counts as u or v. */
 export const plainPy = (s) => strip(String(s).toLowerCase().replace(/[ǖǘǚǜü]/g, 'v')).replace(/[\s'’\-·.,!?0-5]/g, '');
 const tonedPy = (s) => numToMark(String(s).toLowerCase()).normalize('NFC').replace(/[\s'’\-·.,!?]/g, '');
+/**
+ * The possible root words of an Indonesian word, the word itself included: "menunggu" gives
+ * tunggu, "pertemuan" gives temu, "makanan" gives makan. Prefixes with a nasal (meN-, peN-) are
+ * ambiguous ("mengirim" is kirim, "mengambil" is ambil), so every likely root is given; a search
+ * matches when the query and a word in the meaning share one of at least four letters.
+ */
+export function idRoots(word) {
+  const out = new Set([word]);
+  const add = (x) => { if (x.length >= 3) out.add(x); };
+  const unfix = (w) => {
+    const m = /^(me|pe)(ny|ng|m|n)?(.*)$/.exec(w);
+    if (m && w.length > 4) {
+      const [, , nas, r] = m;
+      const v = /^[aeiou]/.test(r);
+      if (nas === 'ny' && v) add(`s${r}`);
+      else if (nas === 'ng') { add(r); if (v) add(`k${r}`); }
+      else if (nas === 'm') { if (v) add(`p${r}`); else if (/^[bfp]/.test(r)) add(r); }
+      else if (nas === 'n') { if (v) add(`t${r}`); else if (/^[dcjtsz]/.test(r)) add(r); }
+      else if (!nas && w.startsWith('me') && /^[lrwy]/.test(r)) add(r);
+    }
+    // be-/pe- before r-less roots: bekerja, pekerja → kerja; belajar, pelajar → ajar.
+    if (/^(be|pe)la/.test(w)) add(w.slice(3));
+    else if (/^(be|pe)ker/.test(w)) add(w.slice(2));
+    for (const pre of ['ber', 'per', 'ter', 'di', 'ke', 'se']) if (w.startsWith(pre) && w.length - pre.length >= 4) add(w.slice(pre.length));
+  };
+  const base = word.replace(/(lah|kah|nya)$/, '');
+  if (base !== word && base.length >= 4) add(base);
+  // One suffix, the longest that fits: "dengarkan" loses -kan, not -an.
+  const unsuf = (w) => { const suf = ['kan', 'an', 'i'].find((x) => w.endsWith(x)); if (suf && w.length - suf.length >= 4) add(w.slice(0, -suf.length)); };
+  for (const w of [...out]) unsuf(w);
+  for (const w of [...out]) unfix(w);
+  // Prefix and suffix together: "pertemuan" → temuan → temu.
+  for (const w of [...out]) if (w !== word) unsuf(w);
+  return out;
+}
+const sharesRoot = (a, b) => { for (const x of a) if (x.length >= 4 && b.has(x)) return true; return false; };
 const hasTone = (s) => /[0-5]|[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/i.test(s);
 // HSK levels first, then the topic sets (Laboratorium, Permesinan), then the user's own sets.
 const level = (w) => Number(/^hsk(\d)/.exec(w.deck || '')?.[1] || (/^(lab|mesin)-/.test(w.deck || '') ? 7 : 9));
@@ -24,6 +60,12 @@ export function searchWords(words, query, limit = 60, extra = null) {
   const qp = plainPy(q);
   const qt = hasTone(q) ? tonedPy(q) : '';
   const pyOk = /^[a-zü:\s'’0-5āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+$/i.test(q) && qp.length > 0;
+  // One Indonesian word: also words with the same root (menunggu ↔ tunggu), after exact matches.
+  const roots = /^\p{L}{3,}$/u.test(ql) ? idRoots(ql) : null;
+  // A meaning holds the root itself, or with its first letter melted into meN-/peN- (tunggu → nunggu).
+  const NASAL = { k: 'ng', p: 'm', t: 'n', s: 'ny' };
+  const rootKeys = roots ? [...roots].filter((x) => x.length >= 4).flatMap((x) => (NASAL[x[0]] ? [x, NASAL[x[0]] + x.slice(1)] : [x])) : [];
+  const rootRe = rootKeys.length ? new RegExp(rootKeys.join('|')) : null;
   const word = ql.length > 2 ? new RegExp(`\\b${ql.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`) : null;
   const score = (w) => {
     let sc = Infinity;
@@ -41,7 +83,7 @@ export function searchWords(words, query, limit = 60, extra = null) {
       }
     }
     const m = w._ml ?? (w._ml = strip(String(w.m).toLowerCase()));
-    if (!m.includes(ql)) return sc;
+    if (!m.includes(ql)) return rootRe && rootRe.test(m) ? Math.min(sc, rootScore(w, m)) : sc;
     // Words in brackets only qualify a meaning: "(computer) disk" is not "computer".
     const parts = w._mp ?? (w._mp = m.replace(/\([^)]*\)/g, ' ').split(/\s*[,;/]\s*/).map((x) => x.trim().replace(/^to /, '')).filter(Boolean));
     // A name ("Medan, kota di …", "Bali, provinsi …") the query spells out comes before a common
@@ -54,6 +96,13 @@ export function searchWords(words, query, limit = 60, extra = null) {
     else if (parts.some((x) => x.startsWith(ql))) sc = Math.min(sc, 1.5);
     else if (word && word.test(m)) sc = Math.min(sc, 3);
     return sc;
+  };
+  // Same root: 1 when a whole meaning is that word ("menunggu" for tunggu), 3.5 when it is one word
+  // of a longer meaning.
+  const rootScore = (w, m) => {
+    const parts = w._mp ?? (w._mp = m.replace(/\([^)]*\)/g, ' ').split(/\s*[,;/]\s*/).map((x) => x.trim().replace(/^to /, '')).filter(Boolean));
+    if (parts.some((x) => /^\p{L}+$/u.test(x) && sharesRoot(roots, idRoots(x)))) return 1;
+    return (m.match(/\p{L}{4,}/gu) || []).some((x) => sharesRoot(roots, idRoots(x))) ? 3.5 : Infinity;
   };
   const hits = [];
   for (const w of words) {

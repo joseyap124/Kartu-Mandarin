@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { searchWords, wordsWithChar, plainPy, levelOf } from '../web/lib/search.js';
+import { searchWords, idRoots, wordsWithChar, plainPy, levelOf } from '../web/lib/search.js';
 
 const W = [
   { h: '学习', p: 'xuéxí', m: 'belajar', deck: 'hsk1-10' },
@@ -30,7 +30,7 @@ test('search by pinyin without tones, with tone numbers, and with tone marks', (
 });
 
 test('search by Indonesian meaning: whole meaning before a word inside it', () => {
-  assert.deepEqual(hs('belajar'), ['学习', '学']);
+  assert.deepEqual(hs('belajar'), ['学习', '学', '学生'], 'pelajar shares the root ajar, after the exact matches');
   assert.deepEqual(hs('perpus'), ['图书馆']);
   assert.deepEqual(hs('perempuan'), ['女儿']);
   assert.deepEqual(hs('  '), []);
@@ -64,4 +64,29 @@ test('a name the query spells out comes before a common word with that meaning',
     { h: '巴厘', p: 'Bālí', m: 'Bali, provinsi di Indonesia', ced: true, i: 2 }];
   assert.deepEqual(searchWords(W, 'medan', 5, X).map((w) => w.h), ['棉兰', '形势']);
   assert.deepEqual(searchWords(W, 'bali', 5, X).map((w) => w.h), ['巴厘', '巴黎']);
+});
+
+test('Indonesian root words: menunggu, tunggu and penantian-style forms find each other', () => {
+  const r = (w) => [...idRoots(w)];
+  assert.ok(r('menunggu').includes('tunggu'));
+  assert.ok(r('mengirim').includes('kirim'));
+  assert.ok(r('memukul').includes('pukul'));
+  assert.ok(r('menyapu').includes('sapu'));
+  assert.ok(r('pertemuan').includes('temu'));
+  assert.ok(r('mendengarkan').includes('dengar'));
+  assert.ok(r('makanan').includes('makan'));
+  assert.ok(r('belajar').includes('ajar') && r('pelajaran').includes('pelajar'));
+  assert.ok(!r('merah').some((x) => x.length >= 4 && x !== 'merah'), 'merah is a root, not me- + rah');
+  const W = [
+    { h: '等', p: 'děng', m: 'menunggu', deck: 'hsk2-01' },
+    { h: '等候', p: 'děnghòu', m: 'tunggu', deck: 'hsk5-01' },
+    { h: '寄', p: 'jì', m: 'mengirim (surat, paket)', deck: 'hsk3-01' },
+    { h: '红', p: 'hóng', m: 'merah', deck: 'hsk1-01' },
+  ];
+  const hs = (q) => searchWords(W, q).map((w) => w.h);
+  // The exact word first, then the same root.
+  assert.deepEqual(hs('tunggu'), ['等候', '等']);
+  assert.deepEqual(hs('menunggu'), ['等', '等候']);
+  assert.deepEqual(hs('kirim'), ['寄']);
+  assert.deepEqual(hs('rah'), []);
 });
