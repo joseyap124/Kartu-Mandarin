@@ -1460,7 +1460,9 @@ test('cari dengan menggambar: Tulis opens a pad; drawn strokes suggest hanzi; pi
   const box = await page.locator('#hw-canvas').boundingBox();
   const draw = async (ch) => {
     for (const m of JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${ch}.json`, 'utf8')).medians) {
-      const pts = m.map(([x, y]) => [box.x + (x / 1024) * box.width, box.y + ((900 - y) / 1024) * box.height]);
+      // the guide square sits in the middle of the pad, as tall as the pad
+      const ox = box.x + (box.width - box.height) / 2;
+      const pts = m.map(([x, y]) => [ox + (x / 1024) * box.height, box.y + ((900 - y) / 1024) * box.height]);
       await page.mouse.move(...pts[0]); await page.mouse.down();
       for (const q of pts.slice(1)) await page.mouse.move(...q, { steps: 2 });
       await page.mouse.up();
@@ -1488,8 +1490,21 @@ test('cari dengan menggambar: Tulis opens a pad; drawn strokes suggest hanzi; pi
   assert.equal(await page.inputValue('#q'), '习学');
   assert.equal(await page.locator('.hw-c').count(), 0, 'the pad is cleared for the next hanzi');
   await page.waitForSelector('#res .terms li');
-  // Closing the pad hides it.
+  // ⌫ deletes the last character of the query; the results keep room above the docked pad.
+  await page.locator('#hw-back').click();
+  assert.equal(await page.inputValue('#q'), '习');
+  const padTop = (await page.locator('#hw').boundingBox()).y;
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  const last = await page.locator('#res li').last().boundingBox();
+  assert.ok(last.y + last.height <= padTop + 1, 'the last result can be scrolled above the pad');
+  // Ketik swaps the pad for the keyboard; Tulis brings it back.
+  await page.locator('#hw-kbd').click();
+  assert.ok(await page.locator('#hw').isHidden());
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'q');
   await page.locator('#hw-toggle').click();
+  assert.ok(await page.locator('#hw').isVisible());
+  // Tapping the text box also hides the pad.
+  await page.locator('#q').click();
   assert.ok(await page.locator('#hw').isHidden());
   assert.deepEqual(errors, []);
   await page.close();
@@ -1514,6 +1529,43 @@ test('riwayat: Cari Kata with an empty box lists the words opened lately; cleari
   // typing replaces the history with results
   await page.fill('#q', 'pengyou');
   await page.waitForFunction(() => !document.querySelector('.hist-head') && document.querySelector('#res .wrow'));
+  // ← from a word opened from the results keeps the query; a fresh visit starts empty.
+  await page.fill('#q', 'makan');
+  await page.waitForFunction(() => /吃/.test(document.querySelector('#res .wrow')?.textContent || ''));
+  await page.locator('#res .wrow').first().click();
+  await page.waitForSelector('.top h1');
+  await page.locator('header.top a.icon[aria-label="Kembali"]').click();
+  await page.waitForSelector('#q');
+  assert.equal(await page.inputValue('#q'), 'makan');
+  await page.goto(`${URL}#`);
+  await page.waitForSelector('.tile');
+  await page.locator('a.searchbar').click();
+  await page.waitForSelector('#q');
+  assert.equal(await page.inputValue('#q'), '', 'opening Cari Kata again starts empty');
+  await page.waitForSelector('.hist-head');
   assert.deepEqual(errors, []);
   await page.close();
+});
+
+test('cari dengan menggambar di layar sentuh: the pad is open from the start, docked at the bottom, and the bar below is hidden', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
+  const page = await ctx.newPage();
+  const errors = []; page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.goto(URL);
+  await skipWelcome(page);
+  await page.goto(`${URL}#search`);
+  await page.waitForSelector('#hw-cands p:not(:has-text("Memuat"))', { timeout: 30000 });
+  const pad = await page.locator('#hw').boundingBox();
+  assert.ok(Math.abs(pad.y + pad.height - 844) < 2, 'docked at the bottom');
+  assert.ok(await page.locator('.tabbar').isHidden());
+  assert.notEqual(await page.evaluate(() => document.activeElement.id), 'q', 'no keyboard over the pad');
+  await noOverflow(page);
+  await shot(page, '67-cari-papan-tulis');
+  await page.goto(`${URL}#library`);
+  await page.waitForSelector('.tabbar');
+  assert.ok(await page.locator('.tabbar').isVisible(), 'the bar comes back on other pages');
+  assert.ok(await page.locator('#hw').count() === 0);
+  assert.deepEqual(errors, []);
+  await ctx.close();
 });

@@ -200,6 +200,7 @@ const ICONS = {
   search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
   home: '<path d="M3 11.5L12 4l9 7.5"/><path d="M5.5 10v10h13V10"/>',
   chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  erase: '<path d="M21 5H9l-6 7 6 7h12a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1z"/><path d="M16 10l-4 4M12 10l4 4"/>',
   keyboard: '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/>',
   undo: '<path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>',
   play: '<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>',
@@ -363,7 +364,9 @@ let cleanup = null;
 const scrollAt = new Map(); // history entry number → scrollY
 let entry = null; let nextEntry = Date.now();
 const KEEP_SCROLL = ['', 'mine', 'library', 'deck', 'search', 'read', 'stats', 'latihan', 'word', 'simak', 'tb', 'tbp'];
+let routeName = null; let searchTrail = false; let searchKeep = false; let pendingQuery = null;
 function route() {
+  document.body.classList.remove('hwdock');
   if (entry !== null) { scrollAt.set(entry, window.scrollY); if (scrollAt.size > 60) scrollAt.delete(scrollAt.keys().next().value); }
   const known = Number.isFinite(history.state?.k);
   if (!known) history.replaceState({ ...(history.state || {}), k: nextEntry++ }, '');
@@ -375,6 +378,10 @@ function route() {
   if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik', 'tb', 'tbp', 'tbq', 'pasnada', 'sandhi', 'liang'].includes(name)) { location.replace('#'); return; }
   window.scrollTo(0, 0);
   const views = { mine: mineView, library: libraryView, deck: (d) => (d.virtual ? hardView(d) : deckView(d)), edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView, pasnada: pasnadaView, sandhi: sandhiView, liang: liangView };
+  // Cari Kata keeps its query only when coming back to it (Back, or ← from a word opened from it).
+  searchKeep = name === 'search' && (known || (routeName === 'word' && searchTrail));
+  searchTrail = name === 'word' && (searchTrail || routeName === 'search');
+  routeName = name || '';
   studyNow = STUDY.includes(name);
   document.body.classList.toggle('study', studyNow);
   if (S.welcome && !name) { welcomeView(); drawTabs('welcome'); return; }
@@ -2180,7 +2187,7 @@ async function openShared(raw, subject) {
   if (kind === 'none') { toast('Teks yang dibagikan tidak berisi hanzi.'); return; }
   await Promise.all([dictReady, loadTrad()]);
   const go = (hash) => { if (location.hash === hash) route(); else location.hash = hash; };
-  if (kind === 'word') { S.lastQuery = simplified(sh.text); saveQuiet(); go('#search'); return; }
+  if (kind === 'word') { pendingQuery = simplified(sh.text); go('#search'); return; }
   SHARED = { text: sh.text, title: sh.title };
   go('#readnew');
 }
@@ -2208,6 +2215,7 @@ function androidBack() {
   const dlg = [...document.querySelectorAll('dialog[open]')].pop();
   if (dlg) { dlg.close(); return 'dialog'; }
   if (document.getElementById('wpop')) { closeWord(); return 'popup'; }
+  if (document.body.classList.contains('hwdock')) { document.getElementById('hw-toggle')?.click(); return 'pad'; }
   const own = app.querySelector('#ob-back') || app.querySelector('header.top .bar > a.icon:is([aria-label="Kembali"], [aria-label="Tutup"])');
   if (own) { own.click(); return 'back'; }
   if (S.welcome) return 'exit';
@@ -2498,11 +2506,13 @@ const histSet = (l) => { try { localStorage.setItem(HIST_KEY, JSON.stringify(l.s
 const histAdd = (h) => { if (h) histSet([h, ...histGet().filter((x) => x !== h)]); };
 
 function searchView() {
+  // A fresh visit starts empty (with the words seen lately); coming back keeps the last query.
+  const startQuery = pendingQuery ?? (searchKeep ? S.lastQuery || '' : '');
+  pendingQuery = null;
   app.innerHTML = `${top('Cari Kata', { back: '#' })}<div class="page">
-    <div class="field"><label for="q">Hanzi, pinyin, atau arti</label><div class="qrow"><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Contoh: 学习, xuexi, xue2xi2, belajar" value="${esc(S.lastQuery || '')}"><button type="button" class="btn" id="hw-toggle" aria-expanded="${hwOpen}" aria-controls="hw">${icon('pen')}<span>Tulis</span></button></div></div>
-    <div id="hw" class="hw" ${hwOpen ? '' : 'hidden'}></div>
-    <p class="help">Pinyin boleh tanpa nada atau dengan angka nada; kalimat dipecah menjadi kata. Tidak tahu bacaannya? Tekan Tulis, lalu gambar hanzinya. Mencakup kata HSK, kartu Anda, dan ±122.000 kata kamus CC-CIDICT, semuanya berarti bahasa Indonesia.</p>
-    <div id="res"></div></div>`;
+    <div class="field"><label for="q">Hanzi, pinyin, atau arti</label><div class="qrow"><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="学习 · xuexi · belajar" value="${esc(startQuery)}"><button type="button" class="btn" id="hw-toggle" aria-expanded="${hwOpen}" aria-controls="hw">${icon('pen')}<span>Tulis</span></button></div></div>
+    <div id="res"></div></div>
+    <div id="hw" class="hw dock" hidden></div>`;
   const input = $('#q');
   const run = () => {
     if (!input.isConnected) return; // a late timer or load after leaving the page
@@ -2544,27 +2554,42 @@ function searchView() {
     $('#hist-clear').addEventListener('click', () => { cleared = hist; histSet([]); showHist(); });
   }
   let t = 0;
-  input.addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 120); });
+  input.addEventListener('input', () => { S.lastQuery = input.value; clearTimeout(t); t = setTimeout(run, 120); });
   dictReady.then(run);
   loadCedict().then(run);
   loadTrad().then(() => { if ((tradOn() || /\p{Script=Han}/u.test(input.value))) run(); });
   run();
   const hw = $('#hw');
   const toggle = $('#hw-toggle');
+  // The pad sits at the bottom like a keyboard; tapping the text box swaps it for the keyboard.
   const openHw = (on) => {
     hwOpen = on;
     hw.hidden = !on;
+    document.body.classList.toggle('hwdock', on);
     toggle.setAttribute('aria-expanded', String(on));
-    if (on) { input.blur(); handwriting(hw, (ch) => { input.value += ch; run(); }); } else hw.innerHTML = '';
+    if (on) {
+      input.blur();
+      handwriting(hw, {
+        pick: (ch) => { input.value += ch; run(); },
+        back: () => { input.value = [...input.value].slice(0, -1).join(''); run(); },
+        keyboard: () => { openHw(false); input.focus(); },
+      });
+    } else hw.innerHTML = '';
+    padRoom();
   };
+  // Leave room under the results for the docked pad.
+  const padRoom = () => { const pg = app.querySelector('.page'); if (pg) pg.style.paddingBottom = hwOpen ? `${hw.offsetHeight + 24}px` : ''; };
+  new ResizeObserver(padRoom).observe(hw);
   toggle.addEventListener('click', () => openHw(!hwOpen));
+  input.addEventListener('focus', () => { if (hwOpen) openHw(false); });
+  if (hwOpen === null) hwOpen = matchMedia('(pointer: coarse)').matches;
   if (hwOpen) openHw(true);
   else if (!NATIVE || !input.value) input.focus();
 }
 
 /* ---------- search by drawing a hanzi ---------- */
 
-let hwOpen = false;
+let hwOpen = null; // null: open on touch screens, closed with a mouse
 /* Lookup runs in a worker (web/lib/hwr-worker.js); if workers are unavailable it runs here.
    The stroke templates (web/hwr.txt, about 1.5 MB) are loaded the first time Tulis is opened. */
 let hwrWorker = null; let hwrSeq = 0; const hwrWait = new Map();
@@ -2600,38 +2625,51 @@ async function hwrLookup(strokes) {
   return [];
 }
 
-/** A drawing pad in `box`: candidates update after every stroke; tapping one calls `pick(ch)` and clears the pad. */
-function handwriting(box, pick) {
+/**
+ * A drawing pad in `box`: a row of matching hanzi, the drawing area, and a column of keys.
+ * Candidates update after every stroke; tapping one calls `on.pick(ch)` and clears the pad.
+ * `on.back()` deletes the last character of the query, `on.keyboard()` switches to typing.
+ */
+function handwriting(box, on) {
   box.innerHTML = `<div class="hw-cands" id="hw-cands" role="list" aria-label="Hanzi yang cocok" aria-live="polite"><p class="muted">Memuat data tulisan tangan…</p></div>
-    <div class="hw-pad"><canvas id="hw-canvas" aria-label="Kotak untuk menggambar satu hanzi dengan jari atau mouse"></canvas></div>
-    <div class="row hw-tools"><button type="button" class="btn" id="hw-undo" aria-label="Batalkan goresan terakhir" disabled>${icon('undo')}<span>Batalkan</span></button><button type="button" class="btn" id="hw-clear" disabled>${icon('x')}<span>Bersihkan</span></button></div>`;
+    <div class="hw-body"><div class="hw-pad"><canvas id="hw-canvas" aria-label="Papan untuk menggambar satu hanzi dengan jari atau mouse"></canvas></div>
+    <div class="hw-keys">
+      <button type="button" class="hw-k" id="hw-undo" aria-label="Batalkan goresan terakhir" disabled>${icon('undo')}<span>Goresan</span></button>
+      <button type="button" class="hw-k" id="hw-clear" aria-label="Bersihkan papan" disabled>${icon('x')}<span>Bersihkan</span></button>
+      <button type="button" class="hw-k" id="hw-back" aria-label="Hapus huruf terakhir di kotak cari">${icon('erase')}<span>Hapus</span></button>
+      <button type="button" class="hw-k" id="hw-kbd" aria-label="Ketik dengan keyboard">${icon('keyboard')}<span>Ketik</span></button>
+    </div></div>`;
   const cv = $('#hw-canvas');
   const cands = $('#hw-cands');
   const strokes = [];
   let cur = null;
   const css = getComputedStyle(document.documentElement);
   const size = () => {
-    const w = cv.clientWidth, dpr = window.devicePixelRatio || 1;
-    cv.width = Math.round(w * dpr); cv.height = Math.round(w * dpr);
+    const dpr = window.devicePixelRatio || 1;
+    cv.width = Math.round(cv.clientWidth * dpr); cv.height = Math.round(cv.clientHeight * dpr);
     draw();
   };
+  // Points are kept in units of the pad's height, so a wide pad does not stretch the drawing.
   const draw = () => {
     const g = cv.getContext('2d');
-    const w = cv.width;
-    g.clearRect(0, 0, w, w);
-    // guide lines: the centre cross and diagonals, as on practice paper
+    const W = cv.width, H = cv.height, ox = (W - H) / 2;
+    g.clearRect(0, 0, W, H);
+    // guide: a square in the middle with its cross and diagonals, as on practice paper
     g.strokeStyle = css.getPropertyValue('--grid').trim() || 'rgba(200,16,46,.28)';
-    g.lineWidth = Math.max(1, w / 300);
-    g.setLineDash([w / 60, w / 60]);
-    g.beginPath(); g.moveTo(w / 2, 0); g.lineTo(w / 2, w); g.moveTo(0, w / 2); g.lineTo(w, w / 2);
-    g.moveTo(0, 0); g.lineTo(w, w); g.moveTo(w, 0); g.lineTo(0, w); g.stroke();
+    g.lineWidth = Math.max(1, H / 300);
+    g.setLineDash([H / 60, H / 60]);
+    g.beginPath();
+    g.moveTo(ox + H / 2, 0); g.lineTo(ox + H / 2, H); g.moveTo(ox, H / 2); g.lineTo(ox + H, H / 2);
+    g.moveTo(ox, 0); g.lineTo(ox + H, H); g.moveTo(ox + H, 0); g.lineTo(ox, H);
+    g.rect(ox, 0, H, H);
+    g.stroke();
     g.setLineDash([]);
     g.strokeStyle = css.getPropertyValue('--ink').trim() || '#1d1715';
-    g.lineWidth = w / 32; g.lineCap = 'round'; g.lineJoin = 'round';
-    for (const s of strokes.concat(cur ? [cur] : [])) {
+    g.lineWidth = H / 30; g.lineCap = 'round'; g.lineJoin = 'round';
+    for (const st of strokes.concat(cur ? [cur] : [])) {
       g.beginPath();
-      s.forEach(([x, y], i) => (i ? g.lineTo(x * w, y * w) : g.moveTo(x * w, y * w)));
-      if (s.length === 1) g.lineTo(s[0][0] * w + 0.1, s[0][1] * w);
+      st.forEach(([x, y], i) => (i ? g.lineTo(x * H, y * H) : g.moveTo(x * H, y * H)));
+      if (st.length === 1) g.lineTo(st[0][0] * H + 0.1, st[0][1] * H);
       g.stroke();
     }
   };
@@ -2640,14 +2678,14 @@ function handwriting(box, pick) {
     $('#hw-undo').disabled = $('#hw-clear').disabled = !strokes.length;
     if (!loaded) return;
     const ask = ++asked;
-    if (!strokes.length) { cands.setAttribute('aria-busy', 'false'); cands.innerHTML = '<p class="muted">Gambar satu hanzi di kotak. Urutan goresan tidak harus tepat; hanzi yang cocok muncul di sini setelah tiap goresan.</p>'; return; }
+    if (!strokes.length) { cands.setAttribute('aria-busy', 'false'); cands.innerHTML = '<p class="muted">Gambar satu hanzi di papan.</p>'; return; }
     cands.setAttribute('aria-busy', 'true');
     const got = await hwrLookup(strokes.map((s) => s.slice()));
     if (ask !== asked || !cv.isConnected) return; // a newer stroke is already being looked up
     cands.setAttribute('aria-busy', 'false');
     cands.innerHTML = got.map((ch) => `<button type="button" class="hw-c hz" role="listitem" lang="zh-CN" data-ch="${esc(ch)}">${esc(ch)}</button>`).join('');
   };
-  const at = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
+  const at = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.height, (e.clientY - r.top) / r.height]; };
   cv.addEventListener('pointerdown', (e) => {
     if (e.button > 0) return;
     e.preventDefault();
@@ -2670,14 +2708,16 @@ function handwriting(box, pick) {
   $('#hw-undo').addEventListener('click', () => { strokes.pop(); draw(); update(); });
   const clear = () => { strokes.length = 0; draw(); update(); };
   $('#hw-clear').addEventListener('click', clear);
+  $('#hw-back').addEventListener('click', () => on.back());
+  $('#hw-kbd').addEventListener('click', () => on.keyboard());
   cands.addEventListener('click', (e) => {
     const b = e.target.closest('.hw-c');
     if (!b) return;
-    pick(b.dataset.ch);
+    on.pick(b.dataset.ch);
     clear();
   });
   matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { if (cv.isConnected) draw(); });
-  new ResizeObserver(() => { if (cv.isConnected && cv.width !== Math.round(cv.clientWidth * (window.devicePixelRatio || 1))) size(); }).observe(cv);
+  new ResizeObserver(() => { const dpr = window.devicePixelRatio || 1; if (cv.isConnected && (cv.width !== Math.round(cv.clientWidth * dpr) || cv.height !== Math.round(cv.clientHeight * dpr))) size(); }).observe(cv);
   size();
   hwrLoad().then((ok) => {
     if (!cv.isConnected) return;
