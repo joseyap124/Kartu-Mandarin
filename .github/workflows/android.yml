@@ -44,6 +44,8 @@ jobs:
             echo "KARTU_KEYSTORE_FILE=$RUNNER_TEMP/kartu.keystore" >> "$GITHUB_ENV"
             echo "KARTU_KEYSTORE_PASSWORD=$KEYSTORE_PASSWORD" >> "$GITHUB_ENV"
             echo "Signing with the keystore from GitHub Secrets."
+            # The SHA-1 is public (Google Cloud asks for it); printing it shows which key signed this build.
+            keytool -list -v -keystore "$RUNNER_TEMP/kartu.keystore" -storepass "$KEYSTORE_PASSWORD" | grep -m1 "SHA1:" || echo "Keystore or password does not open."
           else
             echo "Signing with android/app/kartu-sideload.keystore (no KARTU_KEYSTORE_BASE64 secret)."
           fi

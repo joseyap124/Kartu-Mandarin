@@ -165,7 +165,7 @@ Aplikasi ini tidak memakai server sendiri. Data disimpan di Google Drive pemilik
    - Salin **Client ID** yang berakhiran `.apps.googleusercontent.com`.
 5. **Clients → Create client → Android**:
    - *Package name*: `com.joseyap.kartumandarin`
-   - *SHA-1*: `38:D8:BE:9B:2E:97:7D:0C:6C:E5:99:80:6A:E7:99:8C:0B:41:0E:66` (dari `android/app/kartu-sideload.keystore`, yang dipakai semua APK di Releases).
+   - *SHA-1*: SHA-1 kunci yang menandatangani APK. Sejak Desember 2026 APK di Releases repo ini ditandatangani kunci rahasia dari secret `KARTU_KEYSTORE_BASE64` (SHA-1 `FA:B8:BE:8B:9D:70:5F:CE:8D:D1:80:70:93:DA:AA:00:79:63:CC:58`, tercetak di log CI langkah *Use the signing key*). Fork tanpa secret memakai `android/app/kartu-sideload.keystore` (SHA-1 `38:D8:BE:9B:2E:97:7D:0C:6C:E5:99:80:6A:E7:99:8C:0B:41:0E:66`).
    - Client Android tidak perlu disalin ke kode; Google mencocokkannya lewat nama paket dan SHA-1.
 6. Isi Client ID **Web** dari langkah 4 di `web/app.js`, pada baris `const GOOGLE_CLIENT_ID = ...`, lalu push ke `main`. Untuk repo ini sudah diisi (Desember 2026). Fork perlu Client ID sendiri, karena origin dan SHA-1-nya berbeda.
 
@@ -198,7 +198,7 @@ Struktur:
 - `web/decks/`: set dari repo (`index.json` dan file set).
 - `android/`: proyek Capacitor 8 dengan plugin `@capacitor-community/text-to-speech` dan `@capacitor/local-notifications`.
 
-APK ditandatangani dengan `android/app/kartu-sideload.keystore` yang sengaja di-commit supaya setiap build bisa dipasang di atas versi sebelumnya. Kunci ini **tidak rahasia**. Untuk Play Store, buat kunci sendiri lalu isi secret `KARTU_KEYSTORE_BASE64` dan `KARTU_KEYSTORE_PASSWORD`.
+Bila secret `KARTU_KEYSTORE_BASE64` dan `KARTU_KEYSTORE_PASSWORD` diisi (alias kunci `kartu`), APK ditandatangani kunci rahasia itu; repo ini memakainya sejak Desember 2026. Tanpa secret, APK ditandatangani `android/app/kartu-sideload.keystore` yang sengaja di-commit dan **tidak rahasia**: cukup untuk pemakaian sendiri, tetapi siapa pun bisa membuat APK lain dengan kunci yang sama. APK dengan kunci berbeda tidak bisa dipasang di atas versi lama: hapus aplikasi lama dulu (sinkronkan datanya sebelum itu).
 
 Suara rekaman (`web/audio/`) berasal dari [audio-cmn](https://github.com/hugolpz/audio-cmn) dengan lisensi CC BY-SA: rekaman kata oleh Yue Tan (proyek Shtooka) dan rekaman suku kata oleh Chen Wang. Rekaman itu dipotong dan disamakan volumenya. Suku kata bernada netral yang tidak ada rekamannya dibuat dari rekaman nada 1 (perkiraan). Rincian ada di `web/audio/CREDITS.txt`. Gambar Permesinan dan Laboratorium dibuat sendiri, kecuali 8 dan 13 ikon dari [Tabler Icons](https://github.com/tabler/tabler-icons) (MIT, lihat `web/img/mesin/LICENSE-tabler.txt` dan `web/img/lab/LICENSE-tabler.txt`). Bacaan kata diperiksa dengan [CC-CEDICT](https://cc-cedict.org/) (CC BY-SA 4.0). Data kata penggolong (`web/measure.json`, dibuat oleh `scripts/measure.js`) dan hanzi tradisional (`web/trad.json`, dibuat oleh `scripts/trad.js`) berasal dari CC-CEDICT, jadi kedua file itu berlisensi CC BY-SA 4.0.
 
