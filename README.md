@@ -31,7 +31,7 @@ Aplikasi flashcard untuk belajar bahasa Mandarin, mirip **Quizlet** dan **Knowt*
 | **Kuis kosakata HSK** | 20 soal pilihan ganda per tingkat dalam 10 menit: arti, hanzi, pinyin, dan menyimak. Nilai terbaik disimpan, dan kata yang salah bisa dijadikan set kartu. |
 | **Suara rekaman** | Kata dibacakan dengan rekaman penutur asli, bukan suara mesin, dan bunyinya selalu mengikuti pinyin di kartu (只 zhī dan 只 zhǐ berbunyi berbeda). Rekaman satu kata utuh hanya dipakai bila CC-CEDICT memberi kata itu satu bacaan saja dan bacaan itu sama dengan pinyin kartu. Selain itu suara disusun dari rekaman per suku kata menurut pinyin kartu, dengan nada 3 yang dibaca nada 2 sebelum nada 3. Suara mesin (TTS) hanya dipakai bila tidak ada rekaman yang cocok, misalnya 10 kata berakhiran 儿 yang tidak ada di dataset. Kalimat (Dikte, Susun kalimat, Bacaan) dibacakan TTS secara bawaan karena lebih alami. Di Pengaturan → Suara kalimat ada pilihan percobaan untuk menyusun kalimat dari rekaman per kata menurut pinyin bacaan, dengan nada 3 berurutan dibaca nada 2 juga antarkata. Hasilnya terdengar terputus-putus, dan kalimat yang salah satu katanya belum ada rekamannya tetap memakai TTS. Saat ini sekitar 72% kalimat bacaan bisa disusun dari rekaman. Di versi web, rekaman yang pernah diputar tersimpan dan tetap bisa diputar tanpa internet. Pilihannya ada di Pengaturan → Sumber suara. |
 | **Rekam suara** | Di halaman detail kata dan di jawaban Latihan kalimat: rekam pelafalan Anda, putar kembali, atau *Bandingkan* (contoh lalu rekaman Anda). Rekaman tidak disimpan. |
-| **Perkiraan nada** | Di halaman detail kata, setelah merekam, aplikasi memperkirakan nada setiap suku kata dari tinggi-rendah suara Anda dan menggambar kurvanya di samping bentuk nada yang diharapkan. Perubahan nada ikut diperhitungkan (你好 diharapkan ní hǎo; 不 dan 一 juga). Nada ringan tidak dinilai. Semuanya dihitung di perangkat; rekaman tidak dikirim ke mana pun. Yang dinilai hanya nada, bukan bunyi huruf. Lihat *Ketepatan perkiraan nada* di bawah. |
+| **Perkiraan nada** | Di halaman detail kata, setelah merekam, aplikasi memperkirakan nada setiap suku kata dari tinggi-rendah suara Anda dan menggambar kurvanya di samping bentuk nada yang diharapkan. Perubahan nada ikut diperhitungkan (你好 diharapkan ní hǎo; 不 dan 一 juga). Nada ringan tidak dinilai. Bentuk nada yang berada di antara dua nada ditulis *kurang jelas*, bukan salah, dan rekaman yang terlalu bising diminta diulang. Semuanya dihitung di perangkat; rekaman tidak dikirim ke mana pun. Yang dinilai hanya nada, bukan bunyi huruf. Lihat *Ketepatan perkiraan nada* di bawah. |
 | **Target harian** | Jumlah jawaban per hari (bawaan 20, ubah atau matikan di Pengaturan), ditampilkan sebagai lingkaran di beranda. |
 | **Widget Android** | Widget *Kata hari ini* di layar utama: satu kata dari set Anda yang berganti setiap hari, dan jumlah kartu yang perlu diulas. Tahan layar utama → Widget → Kartu Mandarin. |
 | **Statistik** | Jumlah jawaban dan persentase benar per hari selama 30 hari, jadwal ulasan 7 hari ke depan, dan penguasaan per tingkat HSK. |
@@ -74,23 +74,67 @@ Daftar katanya berasal dari [`hsk3.1-syllabus`](https://www.npmjs.com/package/hs
 
 ### Ketepatan perkiraan nada
 
-Diukur dengan `node scripts/tone-eval.js` (perlu ffmpeg) pada rekaman penutur asli di aplikasi, dengan nada yang diharapkan sudah memperhitungkan perubahan nada:
+Semua angka di bawah diukur pada rekaman penutur asli yang ada di aplikasi. Nada yang diharapkan sudah memperhitungkan perubahan nada. Belum ada rekaman pelajar sungguhan, jadi angka untuk pelajar berasal dari simulasi dan bisa berbeda dari kenyataan.
 
-- Suku kata tunggal (penutur B, 832 rekaman): 90% nadanya terbaca benar.
-- Kata utuh yang diucapkan lancar (penutur A, 6.520 suku kata): hanya 70%. Nada 3 dan nada 4 paling sering tertukar, karena nada 3 sebelum suku kata lain diucapkan rendah lalu turun. Karena itu, di kata bersuku kata lebih dari satu, pasangan 3/4 yang tertukar ditulis *kurang jelas*, bukan salah.
-- Kata "tiruan" pelajar (suku kata penutur B disambung, dibandingkan dengan nada kata itu): 83% suku kata yang benar diterima, dan 94% suku kata yang sengaja diberi nada lain tertangkap.
+**Rekaman penutur asli** (`node scripts/tone-eval.js`, perlu ffmpeg):
 
-Ambang aturannya disetel pada data itu. Sebuah model yang belajar dari data juga dicoba; model itu lebih tepat untuk penutur yang dipakai melatihnya (76%), tetapi lebih buruk untuk penutur lain (71% pada suku kata tunggal), jadi tidak dipakai. Suara pelajar, mikrofon ponsel, dan tempat bising belum diukur, jadi angka sebenarnya bisa lebih rendah. Karena itu hasilnya ditampilkan sebagai perkiraan, bersama kurvanya.
+| | Ketepatan |
+|---|---|
+| Suku kata tunggal (penutur B, 832 rekaman) | 90% |
+| Suku kata dalam kata yang diucapkan lancar (penutur A, 6.520 suku kata) | 79% |
+| Kata yang semua nadanya terbaca benar (3.319 kata) | 63% |
+
+Sebelum perbaikan Desember 2026, angka kata lancar 70% dan kata utuh 51%. Ada dua perbaikan:
+
+- Pengukur tinggi suara tidak lagi melipat oktaf berdasarkan median seluruh rekaman. Cara lama itu juga memotong nada 4 yang turunnya lebar. Pembandingan dengan Praat menunjukkan selisih satu oktaf turun dari 4,6% menjadi 1,9% frame.
+- Bagian yang jauh lebih pelan dari suara utama (17 dB di bawahnya) tidak dihitung.
+
+Ambangnya dipilih dengan 500 kata. Pada 2.819 kata lain yang tidak dipakai untuk memilih, hasilnya sama (79%), jadi perbaikan ini tidak sekadar cocok dengan data penyetelan.
+
+**Kondisi rekaman** (`node scripts/tone-robust.mjs`, perlu ffmpeg dengan rubberband). Rekaman asli diubah seolah direkam dalam kondisi lain. Angka berikut adalah ketepatan suku kata dalam kata / suku kata tunggal:
+
+| Kondisi | Ketepatan |
+|---|---|
+| Bersih | 78% / 90% |
+| Mikrofon HP (300–3.400 Hz, kompresi opus 12 kbit/s) | 74% / 85% |
+| Bising kipas 10 dB di bawah suara | 77% / 83% |
+| HP + bising kipas 10 dB | 72% / 74% |
+| Gema ruangan | 64% / 71% |
+| Suara 6 semitone lebih tinggi / 5 semitone lebih rendah | 70–74% / 84–86% |
+| Bicara 25% lebih lambat / 35% lebih cepat | 77–78% / 90% |
+| Bising sangat keras (5 dB atau kurang) | 36–52% → ditolak |
+| Orang lain berbicara di latar (15 dB di bawah suara) | 40% / 54% |
+
+Rekaman yang bisingnya hampir sekeras suara (perbandingan suara dan bising di bawah 11 dB) tidak dinilai. Aplikasi meminta pengguna merekam ulang di tempat yang lebih tenang. Pada uji di atas, 99–100% rekaman bising berat ditolak, dan tidak ada rekaman bersih yang ikut ditolak. Suara orang lain di latar belakang **tidak** terdeteksi dan sangat merusak hasil, jadi pengguna diminta merekam tanpa orang lain berbicara di dekatnya.
+
+**Pelajar tiruan** (`python3 scripts/tone-learner.py <folder>` dengan praat-parselmouth, lalu `node scripts/tone-learner-eval.mjs <folder>`):
+- **Cara membuatnya:** rekaman suku kata asli diubah konturnya dengan Praat. Suaranya tetap suara manusia, tetapi nadanya diganti dengan bentuk nada yang benar, kurang tegas, atau sengaja salah. Tinggi suaranya diacak dari rendah sampai tinggi.
+- **Tiga jenis putusan:** *tepat*, *kurang jelas* (bentuk nadanya di antara dua nada), dan *salah* (terdengar sebagai nada lain).
+- **Kapan *kurang jelas* dipakai:** bila bentuk nada di dekat batas, dan nada yang diharapkan masih mungkin bila ambang aturannya dilonggarkan atau diperketat.
+
+| | Tepat | Kurang jelas | "Salah" |
+|---|---|---|---|
+| Nada benar, kata dua suku kata | 86% | 9% | 4% |
+| Nada benar, suku kata tunggal | 85% | 12% | 3% |
+| Nada benar tetapi kurang tegas (naik/turun separuh) | 57% | 26% | 18% |
+| Nada salah, kata dua suku kata | 4% | 19% | 77% |
+| Nada salah, suku kata tunggal | 8% | 8% | 84% |
+
+Pada rekaman penutur asli, ucapan yang benar ditandai "salah" pada 8% suku kata dalam kata dan 6,5% suku kata tunggal. Tanpa putusan *kurang jelas*, angkanya 11% dan 10%.
+
+Nada 3 yang turunnya dangkal (turun sekitar 1 semitone lalu naik) sering terbaca sebagai nada 2. Penutur asli biasanya turun minimal 2 semitone, jadi aturannya tidak diubah. Kasus seperti itu kini ditulis *kurang jelas*.
+
+Model yang belajar dari data juga pernah dicoba. Model itu lebih tepat untuk penutur yang dipakai melatihnya, tetapi lebih buruk untuk penutur lain, jadi tidak dipakai.
 
 ### Permesinan
 
 Lima set kosakata teknik mesin (101 kata) ada di Pustaka, grup **Permesinan**: komponen mesin, perkakas dan alat ukur, pemesinan dan proses, mesin penggerak dan tenaga, serta perawatan dan keselamatan. Setiap kata punya kalimat contoh. Kata dan kalimatnya ditulis oleh Claude. Pinyin semua kartu dan kalimat diperiksa dengan CC-CEDICT, tetapi arti teknisnya belum diperiksa ahli. Satu pengecualian disengaja: untuk 联轴器 CC-CEDICT memberi *liánzhòuqì*, padahal bacaan baku 轴 di sini *zhóu*, jadi kartunya memakai *liánzhóuqì*. Filenya ada di `web/decks/mesin/`.
 
+52 kata benda yang bisa digambar (roda gigi, bantalan, baut, jangka sorong, mesin bubut, dan lainnya) punya gambar garis. Gambarnya tampil di sisi arti kartu, tidak di sisi hanzi, supaya tidak membocorkan jawaban, dan juga di daftar kata. Kata abstrak seperti 公差 (toleransi) atau 调试 (commissioning) sengaja tidak diberi gambar. Gambarnya dibuat sendiri, kecuali 8 ikon dari Tabler Icons (MIT).
+
 ### Laboratorium
 
 Enam set kosakata laboratorium (121 kata) ada di Pustaka, grup **Laboratorium**. Ada tiga set laboratorium umum (alat gelas dan alat dasar, alat ukur dan instrumen, keselamatan) dan tiga set kimia (zat dan larutan, reaksi dan proses, unsur dan senyawa umum). Setiap kata punya kalimat contoh, dan 47 alat punya gambar garis. Kata, kalimat, dan gambarnya dibuat oleh Claude, kecuali 13 ikon dari Tabler Icons. Pinyin kartu dan kalimat diperiksa dengan CC-CEDICT. Dari 121 kata, 16 kata majemuk tidak ada di CC-CEDICT (misalnya 试管架, 容量瓶, 通风橱), jadi pinyinnya diperiksa per hanzi. Arti teknisnya belum diperiksa ahli. Set dibuat oleh `scripts/lab-sets.mjs` dan gambar oleh `scripts/lab-img.mjs`. Filenya ada di `web/decks/lab/`.
-
-52 kata benda yang bisa digambar (roda gigi, bantalan, baut, jangka sorong, mesin bubut, dan lainnya) punya gambar garis. Gambarnya tampil di sisi arti kartu, tidak di sisi hanzi, supaya tidak membocorkan jawaban, dan juga di daftar kata. Kata abstrak seperti 公差 (toleransi) atau 调试 (commissioning) sengaja tidak diberi gambar. Gambarnya dibuat sendiri, kecuali 8 ikon dari Tabler Icons (MIT).
 
 ### Set otomatis dari repo
 

@@ -55,19 +55,29 @@ export function pitchTrack(x, sr, { hop = 0.01, win = 0.03, fmin = 65, fmax = 50
     }
     out.push({ f0, rms });
   }
+  // Frames much quieter than the loudest part (17 dB below its 95th percentile) are not counted:
+  // there the pitch is unreliable (fading endings, breath, background).
+  const loud = out.map((q) => q.rms).sort((a, b) => a - b);
+  const lim = (loud[Math.floor(loud.length * 0.95)] || 0) * 10 ** (-17 / 20);
+  for (const q of out) if (q.rms < lim) q.f0 = 0;
   return cleanTrack(out);
 }
 
-/** Lone voiced frames dropped, octave jumps folded back, a 5-frame median. */
+/**
+ * Lone voiced frames dropped, octave jumps folded back, a 5-frame median. A frame is folded when it
+ * is an octave away from the voiced frames around it (±150 ms): a whole-recording median would
+ * also fold a real wide fall or rise (a 4th tone can span close to an octave).
+ */
 function cleanTrack(tr) {
   const f = tr.map((x) => x.f0);
   for (let i = 0; i < f.length; i++) if (f[i] && !f[i - 1] && !f[i + 1]) f[i] = 0;
-  const voiced = f.filter(Boolean).sort((a, b) => a - b);
-  const med = voiced.length ? voiced[voiced.length >> 1] : 0;
+  const orig = f.slice();
   for (let i = 0; i < f.length; i++) {
-    if (!f[i] || !med) continue;
-    if (f[i] > med * 1.7) f[i] /= 2;
-    else if (f[i] < med / 1.7) f[i] *= 2;
+    if (!orig[i]) continue;
+    const w = orig.slice(Math.max(0, i - 15), i + 16).filter(Boolean).sort((a, b) => a - b);
+    const m = w[w.length >> 1];
+    if (orig[i] > m * 1.9) f[i] = orig[i] / 2;
+    else if (orig[i] < m / 1.9) f[i] = orig[i] * 2;
   }
   const g = f.map((v, i) => {
     if (!v) return 0;
@@ -140,7 +150,7 @@ export function contours(track, spans) {
  * usually said before another syllable), 4 falling from high. The thresholds (semitones) were set
  * with scripts/tone-eval.js on two native speakers; see README for how often it is right.
  */
-export function classify(c) {
+export function classify(c, k = 1) {
   if (!c) return 0;
   const s = (c[0] + c[1]) / 2;
   const e = (c[6] + c[7]) / 2;
@@ -150,11 +160,38 @@ export function classify(c) {
   const hi = Math.max(...c);
   const mean = c.reduce((a, b) => a + b, 0) / c.length;
   const rise = e - s;
-  if (mi >= 2 && mi <= 5 && s - m > 1 && e - m > 1.5) return 3;
-  if (rise > 2.5) return mean < -3.5 && mi >= 2 ? 3 : 2;
-  if (rise < -1) return s > -2 || hi > 0 ? 4 : 3;
-  return mean > -0.5 ? 1 : 3;
+  if (mi >= 2 && mi <= 5 && s - m > 1 * k && e - m > 1.5 * k) return 3;
+  if (rise > 2.5 * k) return mean < -3.5 * k && mi >= 2 ? 3 : 2;
+  if (rise < -1 * k) return s > -2 || hi > 0 ? 4 : 3;
+  return mean > -0.5 * k ? 1 : 3;
 }
+
+/**
+ * The tones the shape could still be heard as when the thresholds are made 40% looser or 50%
+ * stricter: a shape near a boundary (a shallow dip, a small rise) gives more than one. The app
+ * calls such a syllable unclear rather than wrong when the expected tone is among them.
+ */
+export function alternatives(c) {
+  return [...new Set([0.6, 0.8, 1.25, 1.5].map((k) => classify(c, k)))];
+}
+
+/**
+ * How far the voice stands above the background, in dB: the loudest frames (95th percentile)
+ * against the quietest (10th). Below about 11 dB the tones are too often misheard.
+ */
+export function signalToNoise(x, sr) {
+  const n = Math.round(sr * 0.02);
+  const r = [];
+  for (let i = 0; i + n <= x.length; i += n) {
+    let e = 0;
+    for (let j = i; j < i + n; j++) e += x[j] * x[j];
+    r.push(Math.sqrt(e / n));
+  }
+  if (r.length < 5) return 0;
+  r.sort((a, b) => a - b);
+  return 20 * Math.log10(r[Math.floor(r.length * 0.95)] / Math.max(r[Math.floor(r.length * 0.1)], 1e-9));
+}
+export const MIN_SNR = 11;
 
 /**
  * The tones a word is said with, from its pinyin keys ("ni3 hao3" → [2, 3]): a 3rd tone before a
@@ -174,12 +211,12 @@ export function spokenTones(h, keys) {
 }
 
 /**
- * Tones heard in a recording of `n` syllables: [{ tone, contour }] (tone 0 when a syllable could
+ * Tones heard in a recording of `n` syllables: [{ tone, alt, contour }] (tone 0 when a syllable could
  * not be measured), or null when the recording could not be split into `n` voiced syllables.
  */
 export function hearTones(x, sr, n) {
   const track = pitchTrack(x, sr);
   const spans = syllableSpans(track, n);
   if (spans.length !== n) return null;
-  return contours(track, spans).map((c) => ({ tone: classify(c), contour: c }));
+  return contours(track, spans).map((c) => ({ tone: classify(c), alt: c ? alternatives(c) : [], contour: c }));
 }

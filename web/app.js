@@ -16,7 +16,7 @@ import { CL_INFO, measureItems, measureQuestion, yiWith } from './lib/measure.js
 import { tradOf, toSimplified } from './lib/trad.js';
 import { cleanShared, shareKind } from './lib/share.js';
 import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
-import { hearTones, spokenTones } from './lib/tone.js';
+import { hearTones, spokenTones, signalToNoise, MIN_SNR } from './lib/tone.js';
 import { storySentences, meaningChoices } from './lib/listen.js';
 import { buildQuiz, gapWords, QUIZ_SIZE } from './lib/grammar.js';
 import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
@@ -3103,7 +3103,7 @@ app.addEventListener('click', (e) => {
 
 /* ---------- tone feedback on a recording (lib/tone.js) ---------- */
 
-const recTone = new Map(); // text → { busy } | { keys, want, got } | { fail }
+const recTone = new Map(); // text → { busy } | { keys, want, got } | { fail } | { noisy }
 /** The recording at 16 kHz mono, then the tone of each syllable. Runs on the device only. */
 async function hearRec(text, p, blob) {
   const keys = sylKeys(p);
@@ -3118,6 +3118,7 @@ async function hearRec(text, p, blob) {
     const src = off.createBufferSource();
     src.buffer = buf; src.connect(off.destination); src.start();
     const x = (await off.startRendering()).getChannelData(0);
+    if (signalToNoise(x, 16000) < MIN_SNR) { done({ noisy: true }); return; }
     const got = hearTones(x, 16000, keys.length);
     done(got ? { keys, want: spokenTones(text, keys), got, p } : { fail: true });
   } catch (e) { done({ fail: true }); }
@@ -3132,6 +3133,7 @@ function toneFb(text) {
   const r = recTone.get(text);
   if (!r) return '';
   if (r.busy) return '<div class="tonefb"><p class="muted">Menilai nada…</p></div>';
+  if (r.noisy) return '<div class="tonefb"><p class="muted">Terlalu bising untuk menilai nada: suara latar hampir sekeras suara Anda. Rekam lagi di tempat yang lebih tenang, sedikit lebih dekat ke mikrofon.</p></div>';
   if (r.fail) return '<div class="tonefb"><p class="muted">Nada belum bisa dinilai: suara kurang jelas atau jumlah suku katanya tidak terbaca. Rekam lagi lebih dekat ke mikrofon, di tempat yang tenang.</p></div>';
   const n = r.keys.length;
   const syl = syllables(r.p).map((x) => x.text);
@@ -3143,14 +3145,16 @@ function toneFb(text) {
     if (w !== 5) {
       judged++;
       if (g.tone === w) { cls = 'ok'; note = 'tepat'; right++; }
-      else if (!g.tone || (n > 1 && [3, 4].includes(w) && [3, 4].includes(g.tone))) { cls = 'warn'; note = 'kurang jelas'; }
+      // Unclear, not wrong: no pitch, 3 and 4 inside a word (both low or falling there), or a shape
+      // near a boundary that could still be the expected tone (lib/tone.js alternatives).
+      else if (!g.tone || (n > 1 && [3, 4].includes(w) && [3, 4].includes(g.tone)) || g.alt?.includes(w)) { cls = 'warn'; note = 'kurang jelas'; }
       else { cls = 'bad'; note = `terdengar nada ${g.tone}`; }
     }
     return `<figure class="tf ${cls}"><svg viewBox="0 0 60 48" aria-hidden="true">${ideal ? `<path class="ideal" d="${tonePath(ideal)}"/>` : ''}${g.contour ? `<path class="you" d="${tonePath(g.contour)}"/>` : ''}</svg>
       <figcaption><b>${esc(syl[i] || r.keys[i])}</b> ${w === 5 ? '' : `nada ${w}`}<span>${note}</span></figcaption></figure>`;
   }).join('');
   return `<div class="tonefb" role="status"><p class="tfh"><b>Perkiraan nada: ${right} dari ${judged} tepat</b></p><div class="tfrow">${cells}</div>
-    <p class="muted tfnote">Garis putus-putus: bentuk nada yang diharapkan. Garis tebal: nada Anda. Ini perkiraan dari tinggi-rendah suara saja, bukan penilaian bunyi huruf, dan bisa keliru, terutama di tempat bising.</p></div>`;
+    <p class="muted tfnote">Garis putus-putus: bentuk nada yang diharapkan. Garis tebal: nada Anda. Ini perkiraan dari tinggi-rendah suara saja, bukan penilaian bunyi huruf. “Kurang jelas” berarti bentuk nadanya di antara dua nada. Hasilnya bisa keliru, terutama bila ada orang lain berbicara di dekat Anda.</p></div>`;
 }
 
 /* ---------- word detail: readings, components, related words ---------- */

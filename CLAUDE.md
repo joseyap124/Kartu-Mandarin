@@ -117,8 +117,11 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   (`toSimplified` + `keepChar`: hanzi yang ada di kamus tidak diubah).
 - Perkiraan nada: `web/lib/tone.js` (murni: YIN `pitchTrack`, `syllableSpans`, `contours`, `classify`,
   `spokenTones`; dites di `test/tone.test.js` dengan suara sintetis). Di aplikasi: `hearRec()`/`toneFb()` di `app.js`, hanya
-  bila tombol rekam punya `data-rec-py`. Ubah ambang di `classify` hanya setelah mengukur dengan
-  `node scripts/tone-eval.js` (perlu ffmpeg) dan perbarui angka di README. Tes e2e memakai mikrofon palsu Chromium.
+  bila tombol rekam punya `data-rec-py`. `alternatives()` memberi putusan *kurang jelas*, dan `signalToNoise()` di bawah
+  `MIN_SNR` membuat rekaman ditolak sebagai terlalu bising. Ubah ambang hanya setelah mengukur dengan
+  `node scripts/tone-eval.js` (rekaman asli), `node scripts/tone-robust.mjs` (kondisi rekaman, perlu ffmpeg dengan rubberband),
+  dan `scripts/tone-learner.py` + `scripts/tone-learner-eval.mjs` (pelajar tiruan, perlu praat-parselmouth). Bandingkan juga
+  kata yang tidak dipakai untuk menyetel, lalu perbarui angka di README. Tes e2e memakai mikrofon palsu Chromium.
 - Kata penggolong (`#liang/lv`): `web/lib/measure.js` (murni, dites di `test/measure.test.js`) dan
   `web/measure.json`. Bangun ulang dengan `node scripts/measure.js <cedict.json>` setelah `dict.json` berubah. Jawaban adalah
   penggolong pertama di CC-CEDICT. Pengecoh tidak boleh muncul bersama penggolong kata itu di entri CC-CEDICT mana pun

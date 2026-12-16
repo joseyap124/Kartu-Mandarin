@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { pitchTrack, hearTones, classify, spokenTones } from '../web/lib/tone.js';
+import { pitchTrack, hearTones, classify, spokenTones, alternatives, signalToNoise, MIN_SNR } from '../web/lib/tone.js';
 
 const SR = 16000;
 /** A voice-like sound (three harmonics) whose pitch follows f(t), t from 0 to 1. */
@@ -54,4 +54,29 @@ test('the tones a word is said with', () => {
   assert.deepEqual(spokenTones('一样', ['yi1', 'yang4']), [2, 4]);
   assert.deepEqual(spokenTones('统一', ['tong3', 'yi1']), [3, 1]);
   assert.deepEqual(spokenTones('谢谢', ['xie4', 'xie5']), [4, 5]);
+});
+
+test('a wide 4th-tone fall keeps its start: octave folding looks only at nearby frames', () => {
+  // 400 Hz down to 210 Hz is 11 semitones; folding by the whole-word median halved the start.
+  const tr = pitchTrack(cat(silence(0.1), voice(glide(400, 210), 0.45), silence(0.1)), SR).filter((x) => x.f0);
+  assert.ok(tr[2].f0 > 330, String(tr[2].f0));
+  assert.equal(hearTones(cat(silence(0.1), voice(glide(400, 210), 0.45), silence(0.1)), SR, 1)[0].tone, 4);
+});
+
+test('a shape near a boundary has the neighbouring tone among its alternatives', () => {
+  // A shallow dip, then a rise: heard as 2, but a 3rd tone said lazily looks like this.
+  const c = [-0.2, -0.8, -1.2, -1.4, -0.4, 0.4, 1.7, 3.1];
+  assert.equal(classify(c), 2);
+  assert.ok(alternatives(c).includes(3));
+  // A clear 4th tone has no other reading.
+  assert.deepEqual(alternatives([5, 4.5, 3.5, 2, 0.5, -1.5, -3, -4.5]), [4]);
+});
+
+test('a loud steady background is reported as too noisy', () => {
+  const word = cat(silence(0.3), voice(() => 220, 0.5), silence(0.3));
+  assert.ok(signalToNoise(word, SR) > 30);
+  let seed = 1;
+  const noise = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647 - 0.5; };
+  const noisy = word.map((v) => v + noise());
+  assert.ok(signalToNoise(noisy, SR) < MIN_SNR, String(signalToNoise(noisy, SR)));
 });
