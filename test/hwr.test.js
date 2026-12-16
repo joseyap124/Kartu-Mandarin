@@ -67,3 +67,24 @@ test('hwr: a half-drawn hanzi already suggests the whole one; an empty pad sugge
   assert.deepEqual(recognize(templates, []), []);
   assert.deepEqual(recognize(templates, [[]]), []);
 });
+
+test('hwr: strokes written without lifting the pen (joined) are still recognized', () => {
+  let seed = 31;
+  const rng = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const pool = templates.slice(0, 2000).filter((t) => t.n >= 4);
+  let top5 = 0;
+  const N = 80;
+  for (let k = 0; k < N; k++) {
+    const ch = pool[Math.floor(rng() * pool.length)].ch;
+    const s = sloppy(ch, rng);
+    // join the two pairs of strokes whose end and next start are closest, as fast writers do
+    for (let j = 0; j < 2; j++) {
+      let best = -1, bd = Infinity;
+      for (let i = 0; i + 1 < s.length; i++) { const a = s[i].at(-1), b = s[i + 1][0]; const d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (d < bd) { bd = d; best = i; } }
+      if (bd > 250) break;
+      s.splice(best, 2, s[best].concat(s[best + 1]));
+    }
+    if (recognize(templates, s).slice(0, 5).includes(ch)) top5++;
+  }
+  assert.ok(top5 / N >= 0.9, `top 5: ${top5}/${N}`);
+});

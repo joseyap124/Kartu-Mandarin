@@ -64,7 +64,19 @@ export function parseTemplates(text) {
       }
       frame[k * 3] = (x0 + x1) / 2; frame[k * 3 + 1] = (y0 + y1) / 2; frame[k * 3 + 2] = 1 / (Math.max(x1 - x0, y1 - y0) || 1);
     });
-    out.push({ ch, n: m, raw, frame });
+    // Strokes k and k+1 written in one go (the pen does not lift between them), for every pair
+    // whose end and start are close enough that people join them when writing fast.
+    const joined = new Float32Array(Math.max(0, m - 1) * POINTS * 2);
+    const joinable = new Uint8Array(Math.max(0, m - 1));
+    for (let k = 0; k + 1 < m; k++) {
+      const e = (k * POINTS + POINTS - 1) * 2, st = (k + 1) * POINTS * 2;
+      if (Math.hypot(raw[e] - raw[st], raw[e + 1] - raw[st + 1]) > JOIN_GAP) continue;
+      joinable[k] = 1;
+      const pts = [];
+      for (let i = 0; i < POINTS * 2; i++) pts.push([raw[(k * POINTS + i) * 2], raw[(k * POINTS + i) * 2 + 1]]);
+      resample(pts).forEach(([x, y], i) => { joined[(k * POINTS + i) * 2] = x; joined[(k * POINTS + i) * 2 + 1] = y; });
+    }
+    out.push({ ch, n: m, raw, frame, joined, joinable });
   }
   return out;
 }
@@ -74,52 +86,85 @@ const MISSING = 0.45; // cost of a stroke with no partner (drawn or template)
 const ORDER = 0.08; // weight of strokes drawn in a different order
 const COMMON = 0.03; // tie-break towards common characters
 const PREFIX = 0.07; // a drawing that only matches the first strokes of a character ranks a bit lower
+const JOIN = 0.02; // extra cost for one drawn stroke standing for two joined template strokes
+const JOIN_GAP = 32; // how far apart (on the 64 grid) a stroke's end and the next one's start may be to be joined
 
-/** Distance between drawn stroke `a` (normalized) and template stroke `j` seen in the box (cx, cy, iz). */
-function strokeCost(a, raw, j, cx, cy, iz) {
+/** Distance between drawn stroke `a` and stroke `j` of `b` (both normalized, POINTS points each). */
+function strokeCost(a, b, j) {
   let fwd = 0, rev = 0;
   const o = j * POINTS * 2;
   for (let i = 0; i < POINTS; i++) {
     const r = o + (POINTS - 1 - i) * 2;
-    const bx = (raw[o + i * 2] - cx) * iz, by = (raw[o + i * 2 + 1] - cy) * iz;
-    const rx = (raw[r] - cx) * iz, ry = (raw[r + 1] - cy) * iz;
-    let dx = a[i * 2] - bx, dy = a[i * 2 + 1] - by;
+    const ax = a[i * 2], ay = a[i * 2 + 1];
+    let dx = ax - b[o + i * 2], dy = ay - b[o + i * 2 + 1];
     fwd += Math.sqrt(dx * dx + dy * dy);
-    dx = a[i * 2] - rx; dy = a[i * 2 + 1] - ry;
+    dx = ax - b[r]; dy = ay - b[r + 1];
     rev += Math.sqrt(dx * dx + dy * dy);
   }
   return Math.min(fwd, rev + REVERSED * POINTS) / POINTS;
 }
 
+/** Copies `count` strokes of `src` into `dst`, seen in the box (cx, cy, iz). */
+function place(src, count, cx, cy, iz, dst) {
+  for (let i = 0; i < count * POINTS * 2; i += 2) { dst[i] = (src[i] - cx) * iz; dst[i + 1] = (src[i + 1] - cy) * iz; }
+}
+let TS = new Float64Array(64 * POINTS * 2);
+let TJ = new Float64Array(64 * POINTS * 2);
+
 let COST = new Float64Array(256);
-/** How unlike a template the drawing is (0 = identical). Strokes are paired greedily, cheapest first. */
+let JCOST = new Float64Array(256);
+/**
+ * How unlike a template the drawing is (0 = identical), using the template's first `m` strokes.
+ * Strokes are paired greedily, cheapest first. With fewer drawn strokes than template strokes, a
+ * drawn stroke may also stand for two template strokes written without lifting the pen.
+ */
 function charCost(drawn, tpl, m, bound) {
-  const n = drawn.length, big = Math.max(n, m), k = Math.min(n, m);
+  const n = drawn.length;
+  const join = n < m && m === tpl.n;
   if (COST.length < n * m) COST = new Float64Array(n * m * 2);
-  // A lower bound to skip hopeless templates: a drawn stroke costs at least its nearest template
-  // stroke, or MISSING if left unpaired; extra template strokes cost MISSING each.
-  let low = m > n ? MISSING * (m - n) : 0;
+  if (join && JCOST.length < n * m) JCOST = new Float64Array(n * m * 2);
+  // A lower bound to skip hopeless templates: a drawn stroke costs at least its cheapest partner,
+  // or MISSING if left unpaired; template strokes no drawn stroke can cover cost MISSING each.
+  let low = m > n ? MISSING * Math.max(0, m - (join ? 2 * n : n)) : 0;
   const f = tpl.frame, cx = f[(m - 1) * 3], cy = f[(m - 1) * 3 + 1], iz = f[(m - 1) * 3 + 2];
+  if (TS.length < m * POINTS * 2) { TS = new Float64Array(m * POINTS * 4); TJ = new Float64Array(m * POINTS * 4); }
+  place(tpl.raw, m, cx, cy, iz, TS);
+  if (join) place(tpl.joined, m - 1, cx, cy, iz, TJ);
   for (let i = 0; i < n; i++) {
     let best = Infinity;
-    for (let j = 0; j < m; j++) { const c = strokeCost(drawn[i], tpl.raw, j, cx, cy, iz); COST[i * m + j] = c; if (c < best) best = c; }
+    for (let j = 0; j < m; j++) { const c = strokeCost(drawn[i], TS, j); COST[i * m + j] = c; if (c < best) best = c; }
+    if (join) {
+      for (let j = 0; j + 1 < m; j++) {
+        const c = tpl.joinable[j] ? strokeCost(drawn[i], TJ, j) + JOIN : Infinity;
+        JCOST[i * m + j] = c; if (c < best) best = c;
+      }
+    }
     low += Math.min(best, MISSING);
+    if (low / Math.max(n, m) >= bound) return Infinity; // the rest can only add to it
   }
-  if (low / big >= bound) return Infinity;
   const pairI = [], pairJ = [];
-  let sum = 0;
+  let sum = 0, joins = 0;
   const usedI = new Uint8Array(n), usedJ = new Uint8Array(m);
-  for (let step = 0; step < k; step++) {
-    let bi = -1, bj = -1, bc = Infinity;
+  for (;;) {
+    let bi = -1, bj = -1, bc = Infinity, bjoin = false;
     for (let i = 0; i < n; i++) {
       if (usedI[i]) continue;
-      for (let j = 0; j < m; j++) if (!usedJ[j] && COST[i * m + j] < bc) { bc = COST[i * m + j]; bi = i; bj = j; }
+      for (let j = 0; j < m; j++) {
+        if (usedJ[j]) continue;
+        if (COST[i * m + j] < bc) { bc = COST[i * m + j]; bi = i; bj = j; bjoin = false; }
+        if (join && j + 1 < m && !usedJ[j + 1] && JCOST[i * m + j] < bc) { bc = JCOST[i * m + j]; bi = i; bj = j; bjoin = true; }
+      }
     }
+    if (bi < 0) break;
     usedI[bi] = usedJ[bj] = 1; sum += bc; pairI.push(bi); pairJ.push(bj);
+    if (bjoin) { usedJ[bj + 1] = 1; joins++; }
+    if (sum / Math.max(n, m) >= bound) return Infinity; // already worse than the candidates kept
   }
+  const k = pairI.length;
+  const units = Math.max(n, m - joins);
   let inv = 0;
   for (let a = 0; a < k; a++) for (let b = 0; b < k; b++) if (pairI[a] < pairI[b] && pairJ[a] > pairJ[b]) inv++;
-  return (sum + MISSING * (big - k)) / big + (k > 1 ? (ORDER * inv) / ((k * (k - 1)) / 2) : 0);
+  return (sum + MISSING * (units - k)) / units + (k > 1 ? (ORDER * inv) / ((k * (k - 1)) / 2) : 0);
 }
 
 /**
@@ -135,7 +180,13 @@ export function recognize(templates, strokes, limit = 12) {
   const n = norm.length;
   const best = [];
   const total = templates.length;
-  templates.forEach((tpl, rank) => {
+  // Characters with exactly as many strokes go first: they usually fill the list with good
+  // candidates, so the bound gets tight early and most other characters are skipped quickly.
+  const order = [];
+  templates.forEach((tpl, rank) => { if (tpl.n === n) order.push(rank); });
+  templates.forEach((tpl, rank) => { if (tpl.n !== n) order.push(rank); });
+  order.forEach((rank) => {
+    const tpl = templates[rank];
     if (tpl.n < n - 2) return;
     const tie = (COMMON * rank) / total;
     const bound = best.length === limit ? best[limit - 1][0] - tie : Infinity;

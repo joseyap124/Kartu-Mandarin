@@ -2540,13 +2540,39 @@ function searchView() {
 /* ---------- search by drawing a hanzi ---------- */
 
 let hwOpen = false;
-let HWR = null; let hwrLoading = null;
-/** Stroke templates for handwriting (web/hwr.txt, about 1.5 MB), loaded the first time Tulis is opened. */
-function loadHwr() {
-  hwrLoading ||= fetch('hwr.txt').then((r) => (r.ok ? r.text() : Promise.reject(new Error(r.status))))
-    .then((t) => { HWR = parseTemplates(t); })
-    .catch(() => { hwrLoading = null; });
-  return hwrLoading;
+/* Lookup runs in a worker (web/lib/hwr-worker.js); if workers are unavailable it runs here.
+   The stroke templates (web/hwr.txt, about 1.5 MB) are loaded the first time Tulis is opened. */
+let hwrWorker = null; let hwrSeq = 0; const hwrWait = new Map();
+let HWR = null; let hwrLocal = null;
+function hwrLocalLoad() {
+  hwrLocal ||= fetch('hwr.txt').then((r) => (r.ok ? r.text() : Promise.reject(new Error(r.status))))
+    .then((t) => { HWR = parseTemplates(t); return true; })
+    .catch(() => { hwrLocal = null; return false; });
+  return hwrLocal;
+}
+function hwrAsk(msg) {
+  if (hwrWorker === null) {
+    try {
+      hwrWorker = new Worker('lib/hwr-worker.js', { type: 'module' });
+      hwrWorker.onmessage = (e) => { const done = hwrWait.get(e.data.id); hwrWait.delete(e.data.id); done?.(e.data); };
+      hwrWorker.onerror = () => { hwrWorker.terminate(); hwrWorker = false; for (const [id, done] of hwrWait) { hwrWait.delete(id); done(null); } };
+    } catch (e) { hwrWorker = false; }
+  }
+  if (!hwrWorker) return Promise.resolve(null);
+  return new Promise((resolve) => { const id = ++hwrSeq; hwrWait.set(id, resolve); hwrWorker.postMessage({ ...msg, id }); });
+}
+/** Resolves true once handwriting lookup can run. */
+async function hwrLoad() {
+  const r = await hwrAsk({ load: true });
+  if (r) { if (r.ok) return true; hwrWorker?.terminate?.(); hwrWorker = false; }
+  return hwrLocalLoad();
+}
+/** The best-matching characters for a drawing, best first. */
+async function hwrLookup(strokes) {
+  const r = hwrWorker ? await hwrAsk({ strokes }) : null;
+  if (r?.chars) return r.chars;
+  if (await hwrLocalLoad()) return recognize(HWR, strokes, 12);
+  return [];
 }
 
 /** A drawing pad in `box`: candidates update after every stroke; tapping one calls `pick(ch)` and clears the pad. */
@@ -2584,11 +2610,16 @@ function handwriting(box, pick) {
       g.stroke();
     }
   };
-  const update = () => {
+  let loaded = false; let asked = 0;
+  const update = async () => {
     $('#hw-undo').disabled = $('#hw-clear').disabled = !strokes.length;
-    if (!HWR) return;
-    if (!strokes.length) { cands.innerHTML = '<p class="muted">Gambar satu hanzi di kotak. Urutan goresan tidak harus tepat; hanzi yang cocok muncul di sini setelah tiap goresan.</p>'; return; }
-    const got = recognize(HWR, strokes, 12);
+    if (!loaded) return;
+    const ask = ++asked;
+    if (!strokes.length) { cands.setAttribute('aria-busy', 'false'); cands.innerHTML = '<p class="muted">Gambar satu hanzi di kotak. Urutan goresan tidak harus tepat; hanzi yang cocok muncul di sini setelah tiap goresan.</p>'; return; }
+    cands.setAttribute('aria-busy', 'true');
+    const got = await hwrLookup(strokes.map((s) => s.slice()));
+    if (ask !== asked || !cv.isConnected) return; // a newer stroke is already being looked up
+    cands.setAttribute('aria-busy', 'false');
     cands.innerHTML = got.map((ch) => `<button type="button" class="hw-c hz" role="listitem" lang="zh-CN" data-ch="${esc(ch)}">${esc(ch)}</button>`).join('');
   };
   const at = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
@@ -2623,9 +2654,10 @@ function handwriting(box, pick) {
   matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { if (cv.isConnected) draw(); });
   new ResizeObserver(() => { if (cv.isConnected && cv.width !== Math.round(cv.clientWidth * (window.devicePixelRatio || 1))) size(); }).observe(cv);
   size();
-  loadHwr().then(() => {
+  hwrLoad().then((ok) => {
     if (!cv.isConnected) return;
-    if (!HWR) { cands.innerHTML = '<p class="muted">Data tulisan tangan belum dapat dimuat. Periksa koneksi internet, lalu tutup dan buka lagi Tulis.</p>'; return; }
+    loaded = ok;
+    if (!ok) { cands.innerHTML = '<p class="muted">Data tulisan tangan belum dapat dimuat. Periksa koneksi internet, lalu tutup dan buka lagi Tulis.</p>'; return; }
     update();
   });
 }

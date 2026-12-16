@@ -1465,13 +1465,15 @@ test('cari dengan menggambar: Tulis opens a pad; drawn strokes suggest hanzi; pi
       for (const q of pts.slice(1)) await page.mouse.move(...q, { steps: 2 });
       await page.mouse.up();
     }
+    await page.waitForSelector('#hw-cands[aria-busy="false"]');
   };
+  const settle = () => page.waitForSelector('#hw-cands[aria-busy="false"]');
   await draw('学');
   assert.equal(await page.locator('.hw-c').first().innerText(), '学');
   await noOverflow(page);
   await shot(page, '66-cari-tulis');
   // Batalkan takes back one stroke at a time; 7 of 8 strokes still suggest 学 (it matches the start).
-  await page.locator('#hw-undo').click();
+  await page.locator('#hw-undo').click(); await settle();
   assert.ok((await page.locator('.hw-c').allInnerTexts()).includes('学'));
   for (let k = 0; k < 7; k++) await page.locator('#hw-undo').click();
   assert.ok(await page.locator('#hw-undo').isDisabled());
