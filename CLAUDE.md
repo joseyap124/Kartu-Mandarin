@@ -129,6 +129,10 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   memakai 个. Penggolong baru harus ditambahkan ke `CL_INFO` beserta penjelasannya.
 - Susun kalimat dan Dikte memakai kalimat `readings.json` lewat `web/lib/sentence.js`; Ujian HSK memakai
   `dict.json` lewat `web/lib/exam.js`. Keduanya murni dan dites di `test/`.
+- Ubin Susun kalimat (juga soal urutan di Simulasi) dibuat `chunksOf()`: bilangan + kata penggolong, 第 + bilangan, 星期 + hari,
+  X + 们/子/里, reduplikasi, dan daftar `JOINED` (dicek dengan CC-CEDICT) digabung; partikel tidak pernah. `answersOf()` menerima
+  urutan lain hanya untuk dua pola: waktu ↔ subjek orang, dan A和B bertukar. Contoh hasilnya bisa dilihat dengan menjalankan
+  `answersOf` pada `sentencesOf(readings, lv)`; periksa yang baru sebelum menambah pola.
 - Simulasi HSK 3.0: `web/lib/mock.js` (`FORMAT` berisi jumlah soal per bagian dan waktu; ubah di sana bila format
   resmi berbeda). Teks Mendengar dibatasi `LISTEN_MAX` per tingkat (bab cerita terlalu panjang untuk didengar);
   pengecoh arti kalimat diambil dari cerita yang sama dengan panjang terdekat. Ujian yang sedang berjalan disimpan di `S.mockRun` (tidak ikut sinkron), riwayat nilai di `S.mocks`.

@@ -3,7 +3,7 @@
 // from the app's own word list (dict.json) and graded readings (readings.json), not from real
 // exam papers. Pure, tested in test/mock.test.js.
 
-import { isWord, sentencesOf, tilesFor, hanziOnly } from './sentence.js';
+import { isWord, sentencesOf, tilesFor, hanziOnly, orderOk } from './sentence.js';
 import { levelWords } from './exam.js';
 
 // Questions per section [listening, reading, writing] and minutes, by level. The counts follow
@@ -157,7 +157,7 @@ export function buildMock({ words, readings, lv, rand = Math.random }) {
 /** Is answer `a` right for question `q`? Choice: an index; wo: the picked words; wh: typed hanzi. */
 export function isRight(q, a) {
   if (a === undefined || a === null || a === '') return false;
-  if (q.type === 'wo') return Array.isArray(a) && a.join('') === q.s.words.filter(isWord).map((t) => t[0]).join('');
+  if (q.type === 'wo') return Array.isArray(a) && orderOk(a, q.s.words);
   if (q.type === 'wh') return hanziOnly(a) === q.answer;
   return a === q.answer;
 }

@@ -9,7 +9,7 @@ import { toneTargets, gradeTones, listenChoices, writableChars } from './lib/dri
 import { segment } from './lib/segment.js';
 import { searchWords, wordsWithChar, levelOf } from './lib/search.js';
 import { stamp, mergeState, toSyncFile, allLogs, deckKey } from './lib/merge.js';
-import { sentencesOf, tilesFor, orderOk, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
+import { sentencesOf, tilesFor, orderOk, answersOf, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
 import { buildExam, grade, levelWords, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
 import { pairItems, pairChoices, pairLabel, sandhiItems, sandhiRound, shuffled } from './lib/nada.js';
 import { CL_INFO, measureItems, measureQuestion, yiWith } from './lib/measure.js';
@@ -2288,6 +2288,9 @@ function withSentences(lv, raw, name, run) {
   });
 }
 
+/** A drill tile in the chosen script: each joined word converted on its own pinyin. */
+const tileHz = (t) => t.parts.map(([w, p]) => zh(w, p)).join('');
+
 function susunView(_, raw) {
   const lv = practLv(raw);
   app.innerHTML = `${top('Susun kalimat', { kicker: `HSK ${lv}`, back: `#latihan/${lv}` })}<div class="page study"><div id="stage"><p class="muted">Memuat kalimat…</p></div></div>`;
@@ -2298,6 +2301,8 @@ function susunView(_, raw) {
       if (i >= qs.length) { sentDone(results, start, `#latihan/${lv}`); return; }
       const s = qs[i];
       const tiles = tilesFor(s.words);
+      const answers = answersOf(s.words);
+      const others = answers.slice(1);
       const picked = [];
       let verdict = null; // null while answering, then { ok }
       const draw = () => {
@@ -2305,21 +2310,29 @@ function susunView(_, raw) {
         const full = picked.length === tiles.length;
         $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
           <div class="prompt"><span class="label">Susun kata-kata ini menjadi kalimat yang berarti:</span><p class="trq">${esc(s.tr)}</p></div>
-          <div class="build${verdict ? (verdict.ok ? ' ok' : ' bad') : ''}" id="build" aria-label="Kalimat Anda">${picked.length ? picked.map((k, j) => `<button type="button" class="wtile hz" data-j="${j}" ${verdict ? 'disabled' : ''}>${esc(zh(tiles[k].w, s.words[tiles[k].k]?.[1]))}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
-          ${verdict ? '' : `<div class="bank">${tiles.map((t, k) => `<button type="button" class="wtile hz" data-k="${k}" ${picked.includes(k) ? 'disabled' : ''}>${esc(zh(t.w, s.words[t.k]?.[1]))}</button>`).join('')}</div>
+          <div class="build${verdict ? (verdict.ok ? ' ok' : ' bad') : ''}" id="build" aria-label="Kalimat Anda">${picked.length ? picked.map((k, j) => `<button type="button" class="wtile hz" data-j="${j}" ${verdict ? 'disabled' : ''}>${esc(tileHz(tiles[k]))}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
+          ${verdict ? '' : `<div class="bank">${tiles.map((t, k) => `<button type="button" class="wtile hz" data-k="${k}" ${picked.includes(k) ? 'disabled' : ''}>${esc(tileHz(t))}</button>`).join('')}</div>
           <div class="row"><button type="button" class="btn primary grow" id="check" ${full ? '' : 'disabled'}>Periksa</button><button type="button" class="btn ghost" id="idk">Tidak tahu</button></div>`}
-          <div id="fb">${verdict ? `<div class="feedback ${verdict.ok ? 'ok' : 'bad'}">${verdict.ok ? 'Benar!' : 'Belum tepat. Urutan yang benar:'}</div>${sentAnswer(s)}
-            <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>` : ''}</div></div>`;
+          <div id="fb">${verdict ? `<div class="feedback ${verdict.ok ? 'ok' : 'bad'}">${verdict.own ? 'Dihitung benar atas penilaian Anda. Urutan di bacaan:' : verdict.ok ? (verdict.alt ? 'Benar! Urutan Anda juga tepat. Urutan di bacaan:' : 'Benar!') : 'Belum tepat. Urutan yang benar:'}</div>${sentAnswer(s)}
+            ${!verdict.ok && others.length ? `<p class="muted" style="margin:8px 0 0">Juga benar: <span class="hz" lang="zh-CN">${others.map((o) => esc(zh(o))).join(' · ')}</span></p>` : ''}
+            <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button>${!verdict.ok && verdict.tried ? '<button type="button" class="btn ghost" id="mine">Jawaban saya juga benar</button>' : ''}</div>` : ''}</div></div>`;
         $$('#stage .bank .wtile').forEach((b) => b.addEventListener('click', () => { picked.push(Number(b.dataset.k)); draw(); }));
         $$('#build .wtile').forEach((b) => b.addEventListener('click', () => { picked.splice(Number(b.dataset.j), 1); draw(); }));
-        const finish = (ok) => {
-          verdict = { ok };
+        const finish = (ok, said) => {
+          verdict = { ok, tried: !!said, alt: ok && said !== answers[0] };
           results.push({ s, ok });
           studied(ok ? 1 : 0, 1); save();
           draw();
         };
-        $('#check')?.addEventListener('click', () => finish(orderOk(picked.map((k) => tiles[k].w), s.words)));
+        $('#check')?.addEventListener('click', () => { const said = picked.map((k) => tiles[k].w); finish(orderOk(said, s.words), said.join('')); });
         $('#idk')?.addEventListener('click', () => finish(false));
+        // The app knows only the common other orders; a learner sure of another one can count it.
+        $('#mine')?.addEventListener('click', () => {
+          verdict = { ok: true, own: true };
+          results[results.length - 1].ok = true;
+          const row = S.log?.[localDay()]; if (row) row[1]++;
+          save(); draw();
+        });
         $('#cont')?.addEventListener('click', () => { i++; ask1(); });
         if (verdict) { $('#cont').focus(); if (verdict.ok) saySentence(s.zh, s.words); }
       };
