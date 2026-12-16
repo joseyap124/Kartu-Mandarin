@@ -74,7 +74,7 @@ test('onboarding: the optional placement test suggests a level, and choosing one
   assert.equal(await page.locator('[data-lv]').count(), 6, 'own choice stays');
   await page.locator('#ob-test').click();
   await page.waitForSelector('.pt-word .hz');
-  assert.match(await page.locator('.pt-step').textContent(), /bagian 1 · soal 1 dari 5/);
+  assert.match(await page.locator('.pt-step').textContent(), /bagian 1 · soal 1 dari 8/);
   assert.equal(await page.locator('.opt').count(), 4);
   // Pinyin is an optional help on a word.
   assert.equal(await page.locator('.pt-py').count(), 0);
@@ -84,19 +84,19 @@ test('onboarding: the optional placement test suggests a level, and choosing one
   await page.locator('.opt').first().click();
   await page.waitForSelector('.opt.right');
   // Then a sentence to hear, and one to put in order.
-  await page.waitForSelector('.pt-step:has-text("soal 2 dari 5")');
+  await page.waitForSelector('.pt-step:has-text("soal 2 dari 8")');
   assert.equal(await page.locator('#pt-play').count(), 1, 'listening');
   assert.equal(await page.locator('.pt-word').count(), 0, 'no hanzi while listening');
   await page.locator('#pt-idk').click();
-  await page.waitForSelector('.pt-step:has-text("soal 3 dari 5")');
+  await page.waitForSelector('.pt-step:has-text("soal 3 dari 8")');
   const tiles = await page.locator('.bank .wtile').count();
   assert.ok(tiles >= 4 && tiles <= 8, `${tiles} tiles`);
   assert.ok(await page.locator('#pt-check').isDisabled());
   for (let k = 0; k < tiles; k++) await page.locator('.bank .wtile:not([disabled])').first().click();
   await page.locator('#pt-check').click();
   await page.waitForSelector('#build.ok, #build.bad');
-  // Not knowing the next ones makes 3 of 5 out of reach: the test stops at HSK 1.
-  for (let k = 0; k < 4; k++) {
+  // Not knowing the next ones makes 5 of 8 out of reach: the test stops at HSK 1.
+  for (let k = 0; k < 8; k++) {
     await page.waitForFunction(() => document.querySelector('#pt-go') || !document.querySelector('.opt[disabled], #pt-idk[disabled]'));
     if (await page.locator('#pt-go').count()) break;
     await page.locator('#pt-idk').click();

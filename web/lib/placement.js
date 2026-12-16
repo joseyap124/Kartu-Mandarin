@@ -7,10 +7,13 @@
 import { chunksOf, isWord } from './sentence.js';
 import { meaningChoices } from './listen.js';
 
-export const PER_LEVEL = 5;
-export const UNSURE = 3; // 3 or 4 of 5: three more questions decide
-export const EXTRA_LEVEL = 8;
-export const PASS_EXTRA = 6; // of 8
+// Checked by simulation against shorter and longer rules (README): 8 (+4) sorts learners clearly
+// better than 5 (+3), while 10 (+5) is hardly better for its extra length.
+export const PER_LEVEL = 8;
+export const PASS_BASE = 7; // 7 or 8 of 8 passes
+export const UNSURE = 5; // 5 or 6 of 8: four more questions decide; 4 or fewer fails
+export const EXTRA_LEVEL = 12;
+export const PASS_EXTRA = 9; // of 12
 export const LEVELS = 6;
 
 const parts = (m) => String(m).split(/\s*[,;]\s*/).map((x) => x.trim().toLowerCase()).filter(Boolean);
@@ -54,16 +57,17 @@ export function buildLevelQuiz(words, level, n = PER_LEVEL, rng = Math.random) {
 
 /**
  * A level after `asked` questions with `right` answers: 'pass', 'fail' or 'more'.
- * Five questions first: 5 of 5 passes, 2 or fewer fails. A score in between (3 or 4) is unsure,
- * so three more questions follow and 6 of 8 passes. It stops as soon as the outcome is certain.
+ * Eight questions first: 7 or 8 right passes, 4 or fewer fails. A score in between (5 or 6) is
+ * unsure, so four more questions follow and 9 of 12 passes. It stops as soon as the outcome is certain.
  */
 export function levelStep(right, asked) {
-  const n = asked <= PER_LEVEL ? PER_LEVEL : EXTRA_LEVEL;
-  const need = asked <= PER_LEVEL ? UNSURE : PASS_EXTRA;
-  if (asked <= PER_LEVEL && right === PER_LEVEL) return 'pass';
-  if (asked > PER_LEVEL && right >= PASS_EXTRA) return 'pass';
-  if (right + (n - asked) < need) return 'fail';
-  if (asked === EXTRA_LEVEL) return right >= PASS_EXTRA ? 'pass' : 'fail';
+  if (asked <= PER_LEVEL) {
+    if (right >= PASS_BASE) return 'pass';
+    if (right + (PER_LEVEL - asked) < UNSURE) return 'fail';
+    return 'more';
+  }
+  if (right >= PASS_EXTRA) return 'pass';
+  if (right + (EXTRA_LEVEL - asked) < PASS_EXTRA) return 'fail';
   return 'more';
 }
 
@@ -74,18 +78,18 @@ export function afterLevel(level, passed) {
 }
 
 /**
- * Question types in a level, in order: the first five, then the three extra ones. Reading
+ * Question types in a level, in order: the first eight, then the four extra ones. Reading
  * (`arti`: a word in hanzi, pick its meaning), listening (`dengar`: hear a sentence, pick its
  * meaning) and word order (`susun`: put a sentence's words in order from its translation).
  */
-export const TYPES = ['arti', 'dengar', 'susun', 'arti', 'dengar', 'susun', 'arti', 'dengar'];
+export const TYPES = ['arti', 'dengar', 'susun', 'arti', 'dengar', 'susun', 'arti', 'dengar', 'susun', 'arti', 'dengar', 'susun'];
 
 /** Sentences fit for a test: listening up to 12 words, word order 4 to 8 tiles. */
 const fitsDengar = (s) => s.words.filter(isWord).length <= 12;
 const fitsSusun = (s) => { const n = chunksOf(s.words).length; return n >= 4 && n <= 8; };
 
 /**
- * The eight questions of one level, mixed as in TYPES. `sentences` are that level's sentences
+ * The twelve questions of one level (eight, then four extra), mixed as in TYPES. `sentences` are that level's sentences
  * ({ zh, words, tr } as sentencesOf gives them); without them every question is `arti`.
  */
 export function buildLevelMix(words, sentences, level, rng = Math.random) {
