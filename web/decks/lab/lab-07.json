@@ -2,28 +2,31 @@
  "id": "lab-07",
  "title": "Laboratorium · Biologi & mikrobiologi",
  "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
    "h": "细胞",
    "p": "xìbāo",
    "m": "sel",
-   "ex": "显微镜下可以看到细胞。 Xiǎnwēijìng xià kěyǐ kàndào xìbāo. — Sel bisa dilihat di bawah mikroskop."
+   "ex": "显微镜下可以看到细胞。 Xiǎnwēijìng xià kěyǐ kàndào xìbāo. — Sel bisa dilihat di bawah mikroskop.",
+   "img": "img/lab/细胞.svg"
   },
   {
    "id": "2",
    "h": "细菌",
    "p": "xìjūn",
    "m": "bakteri",
-   "ex": "手上有很多细菌，要常洗手。 Shǒu shang yǒu hěn duō xìjūn, yào cháng xǐ shǒu. — Di tangan ada banyak bakteri, sering-seringlah mencuci tangan."
+   "ex": "手上有很多细菌，要常洗手。 Shǒu shang yǒu hěn duō xìjūn, yào cháng xǐ shǒu. — Di tangan ada banyak bakteri, sering-seringlah mencuci tangan.",
+   "img": "img/lab/细菌.svg"
   },
   {
    "id": "3",
    "h": "病毒",
    "p": "bìngdú",
    "m": "virus",
-   "ex": "病毒比细菌小得多。 Bìngdú bǐ xìjūn xiǎo de duō. — Virus jauh lebih kecil daripada bakteri."
+   "ex": "病毒比细菌小得多。 Bìngdú bǐ xìjūn xiǎo de duō. — Virus jauh lebih kecil daripada bakteri.",
+   "img": "img/lab/病毒.svg"
   },
   {
    "id": "4",
@@ -44,7 +47,8 @@
    "h": "培养基",
    "p": "péiyǎngjī",
    "m": "media biakan",
-   "ex": "培养基要先灭菌。 Péiyǎngjī yào xiān mièjūn. — Media biakan harus disterilkan dulu."
+   "ex": "培养基要先灭菌。 Péiyǎngjī yào xiān mièjūn. — Media biakan harus disterilkan dulu.",
+   "img": "img/lab/培养基.svg"
   },
   {
    "id": "7",
@@ -65,7 +69,8 @@
    "h": "高压灭菌锅",
    "p": "gāoyā mièjūnguō",
    "m": "autoklaf",
-   "ex": "高压灭菌锅的温度可以到一百二十一度。 Gāoyā mièjūnguō de wēndù kěyǐ dào yìbǎi èrshíyī dù. — Suhu autoklaf bisa mencapai 121 derajat."
+   "ex": "高压灭菌锅的温度可以到一百二十一度。 Gāoyā mièjūnguō de wēndù kěyǐ dào yìbǎi èrshíyī dù. — Suhu autoklaf bisa mencapai 121 derajat.",
+   "img": "img/lab/高压灭菌锅.svg"
   },
   {
    "id": "10",
@@ -79,21 +84,24 @@
    "h": "菌落",
    "p": "jūnluò",
    "m": "koloni (bakteri)",
-   "ex": "两天以后，培养皿上长出了菌落。 Liǎng tiān yǐhòu, péiyǎngmǐn shang zhǎng chū le jūnluò. — Dua hari kemudian, koloni tumbuh di cawan petri."
+   "ex": "两天以后，培养皿上长出了菌落。 Liǎng tiān yǐhòu, péiyǎngmǐn shang zhǎng chū le jūnluò. — Dua hari kemudian, koloni tumbuh di cawan petri.",
+   "img": "img/lab/菌落.svg"
   },
   {
    "id": "12",
    "h": "载玻片",
    "p": "zàibōpiàn",
    "m": "kaca objek (preparat)",
-   "ex": "把样品放在载玻片上。 Bǎ yàngpǐn fàng zài zàibōpiàn shang. — Letakkan sampel di atas kaca objek."
+   "ex": "把样品放在载玻片上。 Bǎ yàngpǐn fàng zài zàibōpiàn shang. — Letakkan sampel di atas kaca objek.",
+   "img": "img/lab/载玻片.svg"
   },
   {
    "id": "13",
    "h": "盖玻片",
    "p": "gàibōpiàn",
    "m": "kaca penutup",
-   "ex": "盖玻片很薄，容易碎。 Gàibōpiàn hěn báo, róngyì suì. — Kaca penutup sangat tipis dan mudah pecah."
+   "ex": "盖玻片很薄，容易碎。 Gàibōpiàn hěn báo, róngyì suì. — Kaca penutup sangat tipis dan mudah pecah.",
+   "img": "img/lab/盖玻片.svg"
   },
   {
    "id": "14",
@@ -121,21 +129,24 @@
    "h": "生物安全柜",
    "p": "shēngwù ānquánguì",
    "m": "kabinet biosafety",
-   "ex": "处理细菌要在生物安全柜里进行。 Chǔlǐ xìjūn yào zài shēngwù ānquánguì li jìnxíng. — Penanganan bakteri harus dilakukan di dalam kabinet biosafety."
+   "ex": "处理细菌要在生物安全柜里进行。 Chǔlǐ xìjūn yào zài shēngwù ānquánguì li jìnxíng. — Penanganan bakteri harus dilakukan di dalam kabinet biosafety.",
+   "img": "img/lab/生物安全柜.svg"
   },
   {
    "id": "18",
    "h": "移液器",
    "p": "yíyèqì",
    "m": "mikropipet",
-   "ex": "移液器每次只吸十微升。 Yíyèqì měi cì zhǐ xī shí wēishēng. — Mikropipet hanya menyedot 10 mikroliter setiap kali."
+   "ex": "移液器每次只吸十微升。 Yíyèqì měi cì zhǐ xī shí wēishēng. — Mikropipet hanya menyedot 10 mikroliter setiap kali.",
+   "img": "img/lab/移液器.svg"
   },
   {
    "id": "19",
    "h": "离心管",
    "p": "líxīnguǎn",
    "m": "tabung sentrifus",
-   "ex": "把离心管放进离心机里。 Bǎ líxīnguǎn fàng jìn líxīnjī li. — Masukkan tabung sentrifus ke dalam sentrifus."
+   "ex": "把离心管放进离心机里。 Bǎ líxīnguǎn fàng jìn líxīnjī li. — Masukkan tabung sentrifus ke dalam sentrifus.",
+   "img": "img/lab/离心管.svg"
   },
   {
    "id": "20",

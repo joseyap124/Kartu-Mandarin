@@ -2,7 +2,7 @@
  "id": "lab-09",
  "title": "Laboratorium · Laporan & metode",
  "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
@@ -72,14 +72,16 @@
    "h": "表格",
    "p": "biǎogé",
    "m": "tabel",
-   "ex": "我做了一个表格来比较结果。 Wǒ zuò le yí ge biǎogé lái bǐjiào jiéguǒ. — Saya membuat tabel untuk membandingkan hasilnya."
+   "ex": "我做了一个表格来比较结果。 Wǒ zuò le yí ge biǎogé lái bǐjiào jiéguǒ. — Saya membuat tabel untuk membandingkan hasilnya.",
+   "img": "img/lab/表格.svg"
   },
   {
    "id": "11",
    "h": "图表",
    "p": "túbiǎo",
    "m": "grafik, diagram",
-   "ex": "用图表更容易看出变化。 Yòng túbiǎo gèng róngyì kàn chū biànhuà. — Perubahan lebih mudah dilihat dengan grafik."
+   "ex": "用图表更容易看出变化。 Yòng túbiǎo gèng róngyì kàn chū biànhuà. — Perubahan lebih mudah dilihat dengan grafik.",
+   "img": "img/lab/图表.svg"
   },
   {
    "id": "12",

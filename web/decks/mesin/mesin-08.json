@@ -2,7 +2,7 @@
  "id": "mesin-08",
  "title": "Permesinan · Material",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
@@ -121,14 +121,16 @@
    "h": "钢板",
    "p": "gāngbǎn",
    "m": "pelat baja",
-   "ex": "这块钢板有五毫米厚。 Zhè kuài gāngbǎn yǒu wǔ háomǐ hòu. — Pelat baja ini tebalnya lima milimeter."
+   "ex": "这块钢板有五毫米厚。 Zhè kuài gāngbǎn yǒu wǔ háomǐ hòu. — Pelat baja ini tebalnya lima milimeter.",
+   "img": "img/mesin/钢板.svg"
   },
   {
    "id": "18",
    "h": "钢管",
    "p": "gāngguǎn",
    "m": "pipa baja",
-   "ex": "这根钢管长六米。 Zhè gēn gāngguǎn cháng liù mǐ. — Pipa baja ini panjangnya enam meter."
+   "ex": "这根钢管长六米。 Zhè gēn gāngguǎn cháng liù mǐ. — Pipa baja ini panjangnya enam meter.",
+   "img": "img/mesin/钢管.svg"
   },
   {
    "id": "19",

@@ -2,7 +2,7 @@
  "id": "lab-10",
  "title": "Laboratorium · Kimia organik & bahan",
  "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
@@ -51,7 +51,8 @@
    "h": "苯",
    "p": "běn",
    "m": "benzena",
-   "ex": "苯有毒，不能直接闻。 Běn yǒu dú, bù néng zhíjiē wén. — Benzena beracun, jangan dihirup langsung."
+   "ex": "苯有毒，不能直接闻。 Běn yǒu dú, bù néng zhíjiē wén. — Benzena beracun, jangan dihirup langsung.",
+   "img": "img/lab/苯.svg"
   },
   {
    "id": "8",

@@ -2,7 +2,7 @@
  "id": "mesin-09",
  "title": "Permesinan · Gambar teknik & ukuran",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
@@ -23,14 +23,16 @@
    "h": "直径",
    "p": "zhíjìng",
    "m": "diameter",
-   "ex": "量一下这根轴的直径。 Liáng yíxià zhè gēn zhóu de zhíjìng. — Ukur diameter poros ini."
+   "ex": "量一下这根轴的直径。 Liáng yíxià zhè gēn zhóu de zhíjìng. — Ukur diameter poros ini.",
+   "img": "img/mesin/直径.svg"
   },
   {
    "id": "4",
    "h": "半径",
    "p": "bànjìng",
    "m": "jari-jari",
-   "ex": "这个圆的半径是二十毫米。 Zhège yuán de bànjìng shì èrshí háomǐ. — Jari-jari lingkaran ini 20 milimeter."
+   "ex": "这个圆的半径是二十毫米。 Zhège yuán de bànjìng shì èrshí háomǐ. — Jari-jari lingkaran ini 20 milimeter.",
+   "img": "img/mesin/半径.svg"
   },
   {
    "id": "5",
@@ -51,7 +53,8 @@
    "h": "角度",
    "p": "jiǎodù",
    "m": "sudut",
-   "ex": "把角度调到四十五度。 Bǎ jiǎodù tiáo dào sìshíwǔ dù. — Atur sudutnya ke 45 derajat."
+   "ex": "把角度调到四十五度。 Bǎ jiǎodù tiáo dào sìshíwǔ dù. — Atur sudutnya ke 45 derajat.",
+   "img": "img/mesin/角度.svg"
   },
   {
    "id": "8",
@@ -86,14 +89,16 @@
    "h": "孔",
    "p": "kǒng",
    "m": "lubang",
-   "ex": "在钢板上钻四个孔。 Zài gāngbǎn shang zuàn sì ge kǒng. — Bor empat lubang di pelat baja."
+   "ex": "在钢板上钻四个孔。 Zài gāngbǎn shang zuàn sì ge kǒng. — Bor empat lubang di pelat baja.",
+   "img": "img/mesin/孔.svg"
   },
   {
    "id": "13",
    "h": "螺纹",
    "p": "luówén",
    "m": "ulir",
-   "ex": "螺纹坏了，螺母拧不进去。 Luówén huài le, luómǔ nǐng bu jìnqu. — Ulirnya rusak, mur tidak bisa masuk."
+   "ex": "螺纹坏了，螺母拧不进去。 Luówén huài le, luómǔ nǐng bu jìnqu. — Ulirnya rusak, mur tidak bisa masuk.",
+   "img": "img/mesin/螺纹.svg"
   },
   {
    "id": "14",
@@ -121,7 +126,8 @@
    "h": "中心线",
    "p": "zhōngxīnxiàn",
    "m": "garis sumbu",
-   "ex": "先画中心线，再画圆。 Xiān huà zhōngxīnxiàn, zài huà yuán. — Gambar garis sumbu dulu, lalu gambar lingkaran."
+   "ex": "先画中心线，再画圆。 Xiān huà zhōngxīnxiàn, zài huà yuán. — Gambar garis sumbu dulu, lalu gambar lingkaran.",
+   "img": "img/mesin/中心线.svg"
   },
   {
    "id": "18",

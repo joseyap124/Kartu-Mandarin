@@ -9,7 +9,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(fileURLToPath(import.meta.url), '..', '..');
-const REV = 1;
+const REV = 2;
 const DESC = 'Kosakata teknik mesin dan bengkel, dengan kalimat contoh';
 
 // [hanzi, pinyin, meaning, sentence, pinyin of the sentence, translation]

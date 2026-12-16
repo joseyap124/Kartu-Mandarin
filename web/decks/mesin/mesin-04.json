@@ -2,7 +2,7 @@
  "id": "mesin-04",
  "title": "Permesinan · Mesin penggerak & tenaga",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 2,
+ "rev": 3,
  "cards": [
   {
    "id": "1",
@@ -33,7 +33,8 @@
    "h": "柴油机",
    "p": "cháiyóujī",
    "m": "mesin diesel",
-   "ex": "这条船用的是柴油机。 Zhè tiáo chuán yòng de shì cháiyóujī. — Kapal ini memakai mesin diesel."
+   "ex": "这条船用的是柴油机。 Zhè tiáo chuán yòng de shì cháiyóujī. — Kapal ini memakai mesin diesel.",
+   "img": "img/mesin/柴油机.svg"
   },
   {
    "id": "5",
@@ -92,7 +93,8 @@
    "h": "压缩机",
    "p": "yāsuōjī",
    "m": "kompresor",
-   "ex": "空调的压缩机坏了。 Kōngtiáo de yāsuōjī huài le. — Kompresor AC-nya rusak."
+   "ex": "空调的压缩机坏了。 Kōngtiáo de yāsuōjī huài le. — Kompresor AC-nya rusak.",
+   "img": "img/mesin/压缩机.svg"
   },
   {
    "id": "13",

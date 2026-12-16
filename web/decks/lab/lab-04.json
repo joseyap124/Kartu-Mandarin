@@ -2,7 +2,7 @@
  "id": "lab-04",
  "title": "Laboratorium · Kimia: zat & larutan",
  "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
@@ -136,7 +136,8 @@
    "h": "晶体",
    "p": "jīngtǐ",
    "m": "kristal",
-   "ex": "溶液冷却以后出现了白色的晶体。 Róngyè lěngquè yǐhòu chūxiàn le báisè de jīngtǐ. — Setelah larutan didinginkan, muncul kristal putih."
+   "ex": "溶液冷却以后出现了白色的晶体。 Róngyè lěngquè yǐhòu chūxiàn le báisè de jīngtǐ. — Setelah larutan didinginkan, muncul kristal putih.",
+   "img": "img/lab/晶体.svg"
   },
   {
    "id": "20",

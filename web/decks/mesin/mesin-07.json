@@ -2,7 +2,7 @@
  "id": "mesin-07",
  "title": "Permesinan · Hidrolik & pneumatik",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
@@ -23,21 +23,24 @@
    "h": "油缸",
    "p": "yóugāng",
    "m": "silinder hidrolik",
-   "ex": "油缸推动工作台前进。 Yóugāng tuīdòng gōngzuòtái qiánjìn. — Silinder hidrolik mendorong meja kerja maju."
+   "ex": "油缸推动工作台前进。 Yóugāng tuīdòng gōngzuòtái qiánjìn. — Silinder hidrolik mendorong meja kerja maju.",
+   "img": "img/mesin/油缸.svg"
   },
   {
    "id": "4",
    "h": "油箱",
    "p": "yóuxiāng",
    "m": "tangki oli",
-   "ex": "检查一下油箱里的油位。 Jiǎnchá yíxià yóuxiāng li de yóuwèi. — Periksa ketinggian oli di dalam tangki."
+   "ex": "检查一下油箱里的油位。 Jiǎnchá yíxià yóuxiāng li de yóuwèi. — Periksa ketinggian oli di dalam tangki.",
+   "img": "img/mesin/油箱.svg"
   },
   {
    "id": "5",
    "h": "油管",
    "p": "yóuguǎn",
    "m": "selang oli",
-   "ex": "这根油管漏油了。 Zhè gēn yóuguǎn lòu yóu le. — Selang oli ini bocor."
+   "ex": "这根油管漏油了。 Zhè gēn yóuguǎn lòu yóu le. — Selang oli ini bocor.",
+   "img": "img/mesin/油管.svg"
   },
   {
    "id": "6",
@@ -51,7 +54,8 @@
    "h": "压力表",
    "p": "yālìbiǎo",
    "m": "pengukur tekanan (manometer)",
-   "ex": "压力表显示八兆帕。 Yālìbiǎo xiǎnshì bā zhàopà. — Manometer menunjukkan 8 megapascal."
+   "ex": "压力表显示八兆帕。 Yālìbiǎo xiǎnshì bā zhàopà. — Manometer menunjukkan 8 megapascal.",
+   "img": "img/mesin/压力表.svg"
   },
   {
    "id": "8",
@@ -79,35 +83,40 @@
    "h": "过滤器",
    "p": "guòlǜqì",
    "m": "filter, saringan",
-   "ex": "过滤器堵了，油流不过去。 Guòlǜqì dǔ le, yóu liú bu guòqu. — Filternya tersumbat, oli tidak bisa mengalir."
+   "ex": "过滤器堵了，油流不过去。 Guòlǜqì dǔ le, yóu liú bu guòqu. — Filternya tersumbat, oli tidak bisa mengalir.",
+   "img": "img/mesin/过滤器.svg"
   },
   {
    "id": "12",
    "h": "空压机",
    "p": "kōngyājī",
    "m": "kompresor udara",
-   "ex": "空压机每天要放一次水。 Kōngyājī měi tiān yào fàng yí cì shuǐ. — Air di kompresor udara harus dibuang sekali sehari."
+   "ex": "空压机每天要放一次水。 Kōngyājī měi tiān yào fàng yí cì shuǐ. — Air di kompresor udara harus dibuang sekali sehari.",
+   "img": "img/mesin/空压机.svg"
   },
   {
    "id": "13",
    "h": "储气罐",
    "p": "chǔqìguàn",
    "m": "tangki udara",
-   "ex": "储气罐的压力不能超过规定。 Chǔqìguàn de yālì bù néng chāoguò guīdìng. — Tekanan tangki udara tidak boleh melebihi batas."
+   "ex": "储气罐的压力不能超过规定。 Chǔqìguàn de yālì bù néng chāoguò guīdìng. — Tekanan tangki udara tidak boleh melebihi batas.",
+   "img": "img/mesin/储气罐.svg"
   },
   {
    "id": "14",
    "h": "气管",
    "p": "qìguǎn",
    "m": "selang udara",
-   "ex": "气管的接头漏气了。 Qìguǎn de jiētóu lòu qì le. — Sambungan selang udaranya bocor."
+   "ex": "气管的接头漏气了。 Qìguǎn de jiētóu lòu qì le. — Sambungan selang udaranya bocor.",
+   "img": "img/mesin/气管.svg"
   },
   {
    "id": "15",
    "h": "接头",
    "p": "jiētóu",
    "m": "sambungan, fitting",
-   "ex": "把接头拧紧，就不会漏了。 Bǎ jiētóu nǐng jǐn, jiù bú huì lòu le. — Kencangkan sambungannya, maka tidak akan bocor."
+   "ex": "把接头拧紧，就不会漏了。 Bǎ jiētóu nǐng jǐn, jiù bú huì lòu le. — Kencangkan sambungannya, maka tidak akan bocor.",
+   "img": "img/mesin/接头.svg"
   },
   {
    "id": "16",

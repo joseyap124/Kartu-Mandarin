@@ -75,14 +75,39 @@ const own = {
   // ---- mesin-05: perawatan dan K3
   漏油: '<path d="M3 14h14M3 24h14M31 14h14M31 24h14"/><rect x="17" y="10" width="14" height="18" rx="2"/>' + drop(24, 31) + drop(24, 40),
   安全帽: '<path d="M7 33a17 17 0 0 1 34 0"/><path d="M3 33h42v4h-42z"/><path d="M20 33v-15a4 4 0 0 1 8 0v15"/>',
+  // ---- added for concrete words of mesin-03 … mesin-10
+  按钮: '<rect x="5" y="5" width="38" height="38" rx="4"/>' + circ(24, 24, 12) + circ(24, 24, 8),
+  急停按钮: '<path d="M8 22a16 12 0 0 1 32 0z"/><path d="M19 22v8h10v-8"/><path d="M8 30h32v9h-32z"/><path d="M14 34.5h20"/>',
+  开关: '<rect x="11" y="4" width="26" height="40" rx="3"/><rect x="18" y="12" width="12" height="24" rx="2"/><path d="M18 24h12"/><path d="M21 16h6"/>',
+  控制柜: '<rect x="8" y="3" width="32" height="40" rx="2"/><rect x="13" y="8" width="22" height="10" rx="1"/>' + circ(16, 25, 2.2) + circ(24, 25, 2.2) + circ(32, 25, 2.2) + circ(16, 33, 2.2) + circ(24, 33, 2.2) + '<path d="M34 31v5M12 43v3M36 43v3"/>',
+  电缆: circ(24, 24, 19) + circ(24, 16, 5) + circ(17, 28, 5) + circ(31, 28, 5),
+  保险丝: '<rect x="12" y="17" width="24" height="14" rx="2"/><path d="M6 17h6v14h-6zM36 17h6v14h-6z"/><path d="M12 24q6 -5 12 0t12 0"/><path d="M2 24h4M42 24h4"/>',
+  指示灯: '<path d="M14 24a10 10 0 0 1 20 0v6h-20z"/><path d="M24 4v4M11 9l3 3M37 9l-3 3"/><rect x="11" y="30" width="26" height="6" rx="1"/><path d="M16 36v6M32 36v6"/>',
+  油缸: '<rect x="4" y="16" width="26" height="16" rx="2"/><path d="M30 21h10M30 27h10"/>' + circ(42.5, 24, 3) + '<path d="M9 16v-5M25 16v-5M6 11h6M22 11h6"/>',
+  油箱: '<rect x="5" y="14" width="38" height="28" rx="3"/><path d="M11 14v-5h8v5"/><path d="M9 9h12"/><rect x="34" y="19" width="5" height="18" rx="2.5"/><path d="M34 29h5"/><path d="M10 42v3M38 42v3"/>',
+  油管: '<path d="M6 12q0 27 18 27t18 -27"/><path d="M11 12q0 21 13 21t13 -21"/><rect x="4" y="6" width="9" height="6" rx="1"/><rect x="35" y="6" width="9" height="6" rx="1"/>',
+  气管: circ(22, 24, 17) + circ(22, 24, 11) + circ(22, 24, 5) + '<path d="M39 24h6"/>',
+  接头: '<path d="M3 20h9v8h-9M45 20h-9v8h9"/><rect x="12" y="14" width="24" height="20" rx="1"/><path d="M12 20h24M12 28h24"/>',
+  储气罐: '<path d="M14 10a10 6 0 0 1 20 0v28a10 6 0 0 1 -20 0z"/><path d="M34 20h3"/>' + circ(40.5, 20, 3.5) + '<path d="M16 42l-3 4M32 42l3 4"/>',
+  空压机: '<path d="M10 28h28a6 6 0 0 1 0 12h-28a6 6 0 0 1 0 -12z"/>' + circ(12, 43.5, 2.5) + circ(36, 43.5, 2.5) + '<rect x="9" y="12" width="15" height="11" rx="2"/><path d="M28 23v-9h7v9"/><path d="M26 14h11"/><path d="M14 23v5M33 23v5"/>',
+  钢板: '<path d="M4 26l14 -10h26l-14 10z"/><path d="M4 26v6h26v-6M30 32l14 -10v-6"/>',
+  钢管: circ(15, 31, 9) + circ(15, 31, 5.5) + circ(33, 31, 9) + circ(33, 31, 5.5) + circ(24, 15.5, 9) + circ(24, 15.5, 5.5),
+  直径: circ(24, 24, 18) + '<path d="M8 24h32"/><path d="M12 20.5l-4 3.5l4 3.5M36 20.5l4 3.5l-4 3.5"/>',
+  半径: circ(24, 24, 18) + circ(24, 24, 1.2) + '<path d="M24 24l13 -12.5"/><path d="M32 11.5l5 0l-0.5 5"/>',
+  孔: '<rect x="4" y="10" width="40" height="28" rx="2"/>' + circ(15, 24, 5) + circ(33, 24, 5) + '<path d="M15 15v18M7 24h16M33 15v18M25 24h16" stroke-width="1.2" stroke-dasharray="4 2 1 2"/>',
+  螺纹: '<path d="M4 16h40M4 32h40"/><path d="M8 16l4 16M15 16l4 16M22 16l4 16M29 16l4 16M36 16l4 16"/>',
+  中心线: circ(24, 24, 14) + '<path d="M4 24h40M24 4v40" stroke-width="1.5" stroke-dasharray="8 3 2 3"/>',
+  托盘: '<rect x="4" y="15" width="40" height="6" rx="1"/><rect x="5" y="21" width="7" height="8"/><rect x="20.5" y="21" width="7" height="8"/><rect x="36" y="21" width="7" height="8"/><rect x="4" y="29" width="40" height="5" rx="1"/>',
+  生产线: '<path d="M8 30h32a4 4 0 0 1 0 8h-32a4 4 0 0 1 0 -8z"/>' + circ(8, 34, 1.8) + circ(24, 34, 1.8) + circ(40, 34, 1.8) + '<rect x="10" y="20" width="9" height="10"/><rect x="28" y="20" width="9" height="10"/><path d="M12 38v7M36 38v7"/><path d="M17 11h14M28 8l3 3l-3 3"/>',
 };
 
 const fromTabler = {
   工具: 'tools', 扳手: 'tool', 锤子: 'hammer', 电钻: 'hammer-drill',
   发动机: 'engine', 变速箱: 'manual-gearbox', 燃油: 'gas-station', 车间: 'building-factory-2',
+  压力表: 'gauge', 过滤器: 'filter', 叉车: 'forklift', 吊车: 'crane', 仓库: 'building-warehouse', 角度: 'angle',
 };
 // Synonyms that share a picture.
-const same = { 马达: '电动机' };
+const same = { 马达: '电动机', 电机: '电动机', 柴油机: '发动机', 压缩机: '空压机' };
 
 const COLOR = '#000';
 const svg48 = (body) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="${COLOR}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">${body}</svg>\n`;

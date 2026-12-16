@@ -2,14 +2,15 @@
  "id": "mesin-10",
  "title": "Permesinan · Produksi & gudang",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
    "h": "生产线",
    "p": "shēngchǎnxiàn",
    "m": "lini produksi",
-   "ex": "这条生产线一天能做五百件。 Zhè tiáo shēngchǎnxiàn yì tiān néng zuò wǔbǎi jiàn. — Lini produksi ini dapat membuat 500 buah per hari."
+   "ex": "这条生产线一天能做五百件。 Zhè tiáo shēngchǎnxiàn yì tiān néng zuò wǔbǎi jiàn. — Lini produksi ini dapat membuat 500 buah per hari.",
+   "img": "img/mesin/生产线.svg"
   },
   {
    "id": "2",
@@ -86,7 +87,8 @@
    "h": "仓库",
    "p": "cāngkù",
    "m": "gudang",
-   "ex": "把成品送到仓库。 Bǎ chéngpǐn sòng dào cāngkù. — Kirim produk jadi ke gudang."
+   "ex": "把成品送到仓库。 Bǎ chéngpǐn sòng dào cāngkù. — Kirim produk jadi ke gudang.",
+   "img": "img/mesin/仓库.svg"
   },
   {
    "id": "13",
@@ -107,21 +109,24 @@
    "h": "叉车",
    "p": "chāchē",
    "m": "forklift",
-   "ex": "用叉车把箱子搬到车上。 Yòng chāchē bǎ xiāngzi bān dào chē shang. — Pindahkan kotak ke truk dengan forklift."
+   "ex": "用叉车把箱子搬到车上。 Yòng chāchē bǎ xiāngzi bān dào chē shang. — Pindahkan kotak ke truk dengan forklift.",
+   "img": "img/mesin/叉车.svg"
   },
   {
    "id": "16",
    "h": "吊车",
    "p": "diàochē",
    "m": "derek (crane)",
-   "ex": "这台机器太重，要用吊车。 Zhè tái jīqì tài zhòng, yào yòng diàochē. — Mesin ini terlalu berat, harus memakai derek."
+   "ex": "这台机器太重，要用吊车。 Zhè tái jīqì tài zhòng, yào yòng diàochē. — Mesin ini terlalu berat, harus memakai derek.",
+   "img": "img/mesin/吊车.svg"
   },
   {
    "id": "17",
    "h": "托盘",
    "p": "tuōpán",
    "m": "palet",
-   "ex": "一个托盘放四十箱。 Yí ge tuōpán fàng sìshí xiāng. — Satu palet memuat empat puluh kotak."
+   "ex": "一个托盘放四十箱。 Yí ge tuōpán fàng sìshí xiāng. — Satu palet memuat empat puluh kotak.",
+   "img": "img/mesin/托盘.svg"
   },
   {
    "id": "18",

@@ -2,7 +2,7 @@
  "id": "lab-08",
  "title": "Laboratorium · Analisis & mutu data",
  "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
@@ -51,7 +51,8 @@
    "h": "色谱",
    "p": "sèpǔ",
    "m": "kromatografi",
-   "ex": "用色谱可以把混合物分开。 Yòng sèpǔ kěyǐ bǎ hùnhéwù fēnkāi. — Dengan kromatografi, campuran dapat dipisahkan."
+   "ex": "用色谱可以把混合物分开。 Yòng sèpǔ kěyǐ bǎ hùnhéwù fēnkāi. — Dengan kromatografi, campuran dapat dipisahkan.",
+   "img": "img/lab/色谱.svg"
   },
   {
    "id": "8",
@@ -65,7 +66,8 @@
    "h": "分光光度计",
    "p": "fēnguāng guāngdùjì",
    "m": "spektrofotometer",
-   "ex": "用分光光度计测吸光度。 Yòng fēnguāng guāngdùjì cè xīguāngdù. — Ukur absorbansi dengan spektrofotometer."
+   "ex": "用分光光度计测吸光度。 Yòng fēnguāng guāngdùjì cè xīguāngdù. — Ukur absorbansi dengan spektrofotometer.",
+   "img": "img/lab/分光光度计.svg"
   },
   {
    "id": "10",
@@ -79,7 +81,8 @@
    "h": "标准曲线",
    "p": "biāozhǔn qūxiàn",
    "m": "kurva standar",
-   "ex": "先做标准曲线，再测样品。 Xiān zuò biāozhǔn qūxiàn, zài cè yàngpǐn. — Buat kurva standar dulu, lalu ukur sampelnya."
+   "ex": "先做标准曲线，再测样品。 Xiān zuò biāozhǔn qūxiàn, zài cè yàngpǐn. — Buat kurva standar dulu, lalu ukur sampelnya.",
+   "img": "img/lab/标准曲线.svg"
   },
   {
    "id": "12",
@@ -142,7 +145,8 @@
    "h": "峰",
    "p": "fēng",
    "m": "puncak (pada kromatogram)",
-   "ex": "图上有三个峰。 Tú shang yǒu sān ge fēng. — Ada tiga puncak pada grafik."
+   "ex": "图上有三个峰。 Tú shang yǒu sān ge fēng. — Ada tiga puncak pada grafik.",
+   "img": "img/lab/峰.svg"
   }
  ]
 }

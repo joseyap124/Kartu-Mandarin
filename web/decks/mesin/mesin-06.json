@@ -2,14 +2,15 @@
  "id": "mesin-06",
  "title": "Permesinan · Listrik & kendali",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
    "h": "电机",
    "p": "diànjī",
    "m": "motor listrik",
-   "ex": "这台电机的功率是五千瓦。 Zhè tái diànjī de gōnglǜ shì wǔ qiānwǎ. — Daya motor ini 5 kilowatt."
+   "ex": "这台电机的功率是五千瓦。 Zhè tái diànjī de gōnglǜ shì wǔ qiānwǎ. — Daya motor ini 5 kilowatt.",
+   "img": "img/mesin/电机.svg"
   },
   {
    "id": "2",
@@ -44,21 +45,24 @@
    "h": "开关",
    "p": "kāiguān",
    "m": "sakelar",
-   "ex": "开关在机器的左边。 Kāiguān zài jīqì de zuǒbian. — Sakelarnya ada di sisi kiri mesin."
+   "ex": "开关在机器的左边。 Kāiguān zài jīqì de zuǒbian. — Sakelarnya ada di sisi kiri mesin.",
+   "img": "img/mesin/开关.svg"
   },
   {
    "id": "7",
    "h": "按钮",
    "p": "ànniǔ",
    "m": "tombol",
-   "ex": "按绿色按钮启动机器。 Àn lǜsè ànniǔ qǐdòng jīqì. — Tekan tombol hijau untuk menyalakan mesin."
+   "ex": "按绿色按钮启动机器。 Àn lǜsè ànniǔ qǐdòng jīqì. — Tekan tombol hijau untuk menyalakan mesin.",
+   "img": "img/mesin/按钮.svg"
   },
   {
    "id": "8",
    "h": "急停按钮",
    "p": "jítíng ànniǔ",
    "m": "tombol berhenti darurat",
-   "ex": "有危险就按急停按钮。 Yǒu wēixiǎn jiù àn jítíng ànniǔ. — Jika ada bahaya, tekan tombol berhenti darurat."
+   "ex": "有危险就按急停按钮。 Yǒu wēixiǎn jiù àn jítíng ànniǔ. — Jika ada bahaya, tekan tombol berhenti darurat.",
+   "img": "img/mesin/急停按钮.svg"
   },
   {
    "id": "9",
@@ -72,14 +76,16 @@
    "h": "控制柜",
    "p": "kòngzhìguì",
    "m": "panel kontrol",
-   "ex": "控制柜的门要关好。 Kòngzhìguì de mén yào guān hǎo. — Pintu panel kontrol harus ditutup rapat."
+   "ex": "控制柜的门要关好。 Kòngzhìguì de mén yào guān hǎo. — Pintu panel kontrol harus ditutup rapat.",
+   "img": "img/mesin/控制柜.svg"
   },
   {
    "id": "11",
    "h": "电缆",
    "p": "diànlǎn",
    "m": "kabel daya",
-   "ex": "电缆不能放在路上让车压。 Diànlǎn bù néng fàng zài lù shang ràng chē yā. — Kabel tidak boleh diletakkan di jalan sampai terlindas kendaraan."
+   "ex": "电缆不能放在路上让车压。 Diànlǎn bù néng fàng zài lù shang ràng chē yā. — Kabel tidak boleh diletakkan di jalan sampai terlindas kendaraan.",
+   "img": "img/mesin/电缆.svg"
   },
   {
    "id": "12",
@@ -93,14 +99,16 @@
    "h": "保险丝",
    "p": "bǎoxiǎnsī",
    "m": "sekring",
-   "ex": "保险丝烧了，要换一个。 Bǎoxiǎnsī shāo le, yào huàn yí ge. — Sekringnya putus, harus diganti."
+   "ex": "保险丝烧了，要换一个。 Bǎoxiǎnsī shāo le, yào huàn yí ge. — Sekringnya putus, harus diganti.",
+   "img": "img/mesin/保险丝.svg"
   },
   {
    "id": "14",
    "h": "指示灯",
    "p": "zhǐshìdēng",
    "m": "lampu indikator",
-   "ex": "红色指示灯亮了，说明有故障。 Hóngsè zhǐshìdēng liàng le, shuōmíng yǒu gùzhàng. — Lampu indikator merah menyala, artinya ada gangguan."
+   "ex": "红色指示灯亮了，说明有故障。 Hóngsè zhǐshìdēng liàng le, shuōmíng yǒu gùzhàng. — Lampu indikator merah menyala, artinya ada gangguan.",
+   "img": "img/mesin/指示灯.svg"
   },
   {
    "id": "15",

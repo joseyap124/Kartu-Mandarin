@@ -2,14 +2,15 @@
  "id": "lab-12",
  "title": "Laboratorium · Pengelolaan laboratorium",
  "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
- "rev": 1,
+ "rev": 2,
  "cards": [
   {
    "id": "1",
    "h": "试剂柜",
    "p": "shìjìguì",
    "m": "lemari reagen",
-   "ex": "用完的试剂放回试剂柜。 Yòng wán de shìjì fàng huí shìjìguì. — Kembalikan reagen yang sudah dipakai ke lemari reagen."
+   "ex": "用完的试剂放回试剂柜。 Yòng wán de shìjì fàng huí shìjìguì. — Kembalikan reagen yang sudah dipakai ke lemari reagen.",
+   "img": "img/lab/试剂柜.svg"
   },
   {
    "id": "2",
@@ -93,14 +94,16 @@
    "h": "垃圾桶",
    "p": "lājītǒng",
    "m": "tempat sampah",
-   "ex": "碎玻璃不能扔进普通垃圾桶。 Suì bōli bù néng rēng jìn pǔtōng lājītǒng. — Pecahan kaca tidak boleh dibuang ke tempat sampah biasa."
+   "ex": "碎玻璃不能扔进普通垃圾桶。 Suì bōli bù néng rēng jìn pǔtōng lājītǒng. — Pecahan kaca tidak boleh dibuang ke tempat sampah biasa.",
+   "img": "img/lab/垃圾桶.svg"
   },
   {
    "id": "14",
    "h": "说明书",
    "p": "shuōmíngshū",
    "m": "buku petunjuk",
-   "ex": "第一次用仪器，先看说明书。 Dì yī cì yòng yíqì, xiān kàn shuōmíngshū. — Pertama kali memakai alat, baca dulu buku petunjuknya."
+   "ex": "第一次用仪器，先看说明书。 Dì yī cì yòng yíqì, xiān kàn shuōmíngshū. — Pertama kali memakai alat, baca dulu buku petunjuknya.",
+   "img": "img/lab/说明书.svg"
   },
   {
    "id": "15",
@@ -114,7 +117,8 @@
    "h": "插座",
    "p": "chāzuò",
    "m": "stopkontak",
-   "ex": "插座旁边不要放水。 Chāzuò pángbiān bú yào fàng shuǐ. — Jangan menaruh air di dekat stopkontak."
+   "ex": "插座旁边不要放水。 Chāzuò pángbiān bú yào fàng shuǐ. — Jangan menaruh air di dekat stopkontak.",
+   "img": "img/lab/插座.svg"
   },
   {
    "id": "17",

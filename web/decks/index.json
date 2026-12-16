@@ -1998,7 +1998,7 @@
    "title": "Permesinan · Mesin penggerak & tenaga",
    "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
    "count": 20,
-   "rev": 2,
+   "rev": 3,
    "auto": false,
    "group": "Permesinan",
    "mark": "动"
@@ -2020,7 +2020,7 @@
    "title": "Permesinan · Listrik & kendali",
    "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
    "count": 21,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Permesinan",
    "mark": "电"
@@ -2031,7 +2031,7 @@
    "title": "Permesinan · Hidrolik & pneumatik",
    "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
    "count": 20,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Permesinan",
    "mark": "压"
@@ -2042,7 +2042,7 @@
    "title": "Permesinan · Material",
    "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
    "count": 20,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Permesinan",
    "mark": "钢"
@@ -2053,7 +2053,7 @@
    "title": "Permesinan · Gambar teknik & ukuran",
    "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
    "count": 20,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Permesinan",
    "mark": "图"
@@ -2064,7 +2064,7 @@
    "title": "Permesinan · Produksi & gudang",
    "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
    "count": 20,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Permesinan",
    "mark": "产"
@@ -2075,7 +2075,7 @@
    "title": "Laboratorium · Alat gelas & dasar",
    "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
    "count": 21,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Laboratorium",
    "mark": "杯"
@@ -2086,7 +2086,7 @@
    "title": "Laboratorium · Alat ukur & instrumen",
    "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
    "count": 20,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Laboratorium",
    "mark": "仪"
@@ -2097,7 +2097,7 @@
    "title": "Laboratorium · Keselamatan",
    "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
    "count": 18,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Laboratorium",
    "mark": "安"
@@ -2108,7 +2108,7 @@
    "title": "Laboratorium · Kimia: zat & larutan",
    "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
    "count": 21,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Laboratorium",
    "mark": "液"
@@ -2119,7 +2119,7 @@
    "title": "Laboratorium · Kimia: reaksi & proses",
    "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
    "count": 21,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Laboratorium",
    "mark": "反"
@@ -2130,7 +2130,7 @@
    "title": "Laboratorium · Kimia: unsur & senyawa umum",
    "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
    "count": 20,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Laboratorium",
    "mark": "氧"
@@ -2141,7 +2141,7 @@
    "title": "Laboratorium · Biologi & mikrobiologi",
    "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
    "count": 21,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Laboratorium",
    "mark": "菌"
@@ -2152,7 +2152,7 @@
    "title": "Laboratorium · Analisis & mutu data",
    "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
    "count": 20,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Laboratorium",
    "mark": "谱"
@@ -2163,7 +2163,7 @@
    "title": "Laboratorium · Laporan & metode",
    "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
    "count": 20,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Laboratorium",
    "mark": "报"
@@ -2174,7 +2174,7 @@
    "title": "Laboratorium · Kimia organik & bahan",
    "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
    "count": 20,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Laboratorium",
    "mark": "醇"
@@ -2185,7 +2185,7 @@
    "title": "Laboratorium · Fisika",
    "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
    "count": 20,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Laboratorium",
    "mark": "电"
@@ -2196,7 +2196,7 @@
    "title": "Laboratorium · Pengelolaan laboratorium",
    "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
    "count": 20,
-   "rev": 1,
+   "rev": 2,
    "auto": false,
    "group": "Laboratorium",
    "mark": "柜"
