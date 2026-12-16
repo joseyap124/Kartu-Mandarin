@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { sentencesOf, tilesFor, chunksOf, answersOf, orderOk, sentencePinyin, dictationScore, pinyinSentenceOk } from '../web/lib/sentence.js';
+import { sentencesOf, tilesFor, chunksOf, answersOf, numberHan, spokenMatch, orderOk, sentencePinyin, dictationScore, pinyinSentenceOk } from '../web/lib/sentence.js';
 
 const READ = JSON.parse(readFileSync(new URL('../web/readings.json', import.meta.url)));
 const words = [['我', 'Wǒ'], ['叫', 'jiào'], ['小明', 'Xiǎo Míng'], ['，', ','], ['我', 'wǒ'], ['是', 'shì'], ['中学生', 'zhōngxuéshēng'], ['。', '.']];
@@ -62,4 +62,19 @@ test('the common other orders are right too, and nothing else', () => {
   assert.equal(answersOf(W('我 星期一 到 星期五 上课')).length, 1, 'a range of days is not a time phrase to move');
   assert.equal(answersOf(W('下午 姥姥 姥爷 一起 来')).length, 1, 'no move inside a longer subject');
   assert.equal(answersOf(W('我 今天 的 作业 很 多')).length, 1, 'a time word before 的 describes a noun');
+});
+
+test('numbers a recognizer writes in digits become numerals', () => {
+  assert.deepEqual([0, 6, 10, 12, 20, 42, 100, 105, 110, 2026].map(numberHan), ['零', '六', '十', '十二', '二十', '四十二', '一百', '一百零五', '一百一十', '二千零二十六']);
+});
+
+test('a spoken answer matches any right order, homophones and digits included', () => {
+  const words = W('我 每 天 早上 六 点 起床');
+  const py = { 我: ['wǒ'], 窝: ['wō'], 在: ['zài'], 再: ['zài'] };
+  const readings = (ch) => py[ch] || [];
+  assert.equal(spokenMatch('我每天早上6点起床。', words, readings), '我每天早上六点起床');
+  assert.equal(spokenMatch('每天早上6点，我起床', words, readings), '每天早上六点我起床');
+  assert.equal(spokenMatch('我每天早上七点起床', words, readings), '');
+  assert.equal(spokenMatch('窝每天早上六点起床', words, readings), '', 'a different tone is a different reading');
+  assert.equal(spokenMatch('我再家', W('我 在 家'), readings), '我在家', 'same reading, other character');
 });

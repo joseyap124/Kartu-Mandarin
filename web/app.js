@@ -9,7 +9,7 @@ import { toneTargets, gradeTones, listenChoices, writableChars } from './lib/dri
 import { segment } from './lib/segment.js';
 import { searchWords, wordsWithChar, levelOf } from './lib/search.js';
 import { stamp, mergeState, toSyncFile, allLogs, deckKey } from './lib/merge.js';
-import { sentencesOf, tilesFor, orderOk, answersOf, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
+import { sentencesOf, tilesFor, orderOk, answersOf, spokenMatch, heardHan, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
 import { buildExam, grade, levelWords, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
 import { pairItems, pairChoices, pairLabel, sandhiItems, sandhiRound, shuffled } from './lib/nada.js';
 import { CL_INFO, measureItems, measureQuestion, yiWith } from './lib/measure.js';
@@ -2025,7 +2025,8 @@ function renderRead(p, all) {
     <div class="page read">
       <div class="tools"><button type="button" class="chip" id="rpy" aria-pressed="${S.set.readPy !== false}">Pinyin</button>
         <button type="button" class="chip" id="rtrb" aria-pressed="${tr}">Terjemahan</button>
-        <a class="chip" id="rplay" href="#dengarp/${esc(p.id)}">${icon('ear')} Dengarkan per kalimat</a></div>
+        <a class="chip" id="rplay" href="#dengarp/${esc(p.id)}">${icon('ear')} Dengarkan per kalimat</a>
+        ${p.own ? '' : `<a class="chip" href="#susun/${esc(p.id)}">${icon('swap')} Susun kalimat bab ini</a>`}</div>
       <article class="rtext hz" lang="zh-CN">${text}</article>
       ${v.length ? `<div class="sec"><h2>Kosakata</h2><ul class="terms">${v.map(([h, [pin, m, g]]) => `<li><a class="wrow" href="${wordHref(h)}"><span class="h">${hz({ h, p: pin })}</span><span class="p">${py(pin)}</span><div class="m">${esc(m)}${g ? ' <span class="tag">glosarium</span>' : ''}</div></a><div class="row">${sayBtn(h, undefined, pin)}</div></li>`).join('')}</ul>
         <button type="button" class="btn wide" id="rdeck" style="margin-top:12px">${icon('cards')} Buat set kartu dari kosakata ini</button></div>` : ''}
@@ -2278,41 +2279,101 @@ function sentDone(results, again, back) {
 }
 
 /** Loads the sentences of a level, then runs `run(list)` if the page is still open. */
-function withSentences(lv, raw, name, run) {
+function withSentences(lv, raw, name, run, chapter = '') {
   loadReadings().then((all) => {
     const [now, nowRaw] = location.hash.replace(/^#\/?/, '').split('/');
     if (now !== name || nowRaw !== raw) return;
-    const list = sentencesOf(all, lv);
+    const list = sentencesOf(all, lv, chapter);
     if (!list.length) { $('#stage').innerHTML = '<p class="muted">Kalimat belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'; return; }
     run(list);
   });
 }
 
+/* ---------- answering aloud: speech to text ---------- */
+
+/** A speech recognizer: the Android plugin in the app, the Web Speech API in a browser that has one. */
+const webSR = () => window.SpeechRecognition || window.webkitSpeechRecognition;
+const canHear = () => (NATIVE ? !!Plugins.SpeechRecognition : !!webSR());
+let hearStop = null;
+/** Listens for one Mandarin utterance; resolves with the recognizer's guesses, best first. */
+async function hearZh() {
+  if (NATIVE) {
+    const P = Plugins.SpeechRecognition;
+    const { available } = await P.available();
+    if (!available) throw new Error('unavailable');
+    let perm = await P.checkPermissions();
+    if (perm.speechRecognition !== 'granted') perm = await P.requestPermissions();
+    if (perm.speechRecognition !== 'granted') throw new Error('denied');
+    hearStop = () => P.stop().catch(() => {});
+    const r = await P.start({ language: 'zh-CN', maxResults: 5, partialResults: false, popup: false });
+    return r.matches || [];
+  }
+  return new Promise((resolve, reject) => {
+    const rec = new (webSR())();
+    rec.lang = 'zh-CN'; rec.maxAlternatives = 5; rec.interimResults = false; rec.continuous = false;
+    let got = [];
+    rec.onresult = (e) => { got = [...e.results[0]].map((a) => a.transcript); };
+    rec.onerror = (e) => reject(new Error(e.error === 'not-allowed' ? 'denied' : e.error || 'error'));
+    rec.onend = () => resolve(got);
+    hearStop = () => rec.stop();
+    rec.start();
+  });
+}
+let CHAR_PY = null;
+/** The readings of one character, from the dictionary's words (知 → zhi1), for homophones. */
+function charReadings(ch) {
+  if (!DICT) return [];
+  if (!CHAR_PY) {
+    CHAR_PY = new Map();
+    for (const [h, rows] of DICT) {
+      const cs = [...h];
+      for (const r of rows) if (r[2]?.length === cs.length) cs.forEach((c, i) => { const l = CHAR_PY.get(c) || new Set(); l.add(r[2][i]); CHAR_PY.set(c, l); });
+    }
+  }
+  return [...(CHAR_PY.get(ch) || [])];
+}
+const hearErr = (e) => (e?.message === 'denied' ? 'Izin mikrofon ditolak. Izinkan di pengaturan perangkat untuk menjawab dengan suara.'
+  : e?.message === 'unavailable' ? 'Pengenal suara tidak tersedia di perangkat ini. Susun dengan ubin saja.'
+    : e?.message === 'no-speech' ? 'Tidak ada suara yang terdengar. Coba lagi.'
+      : e?.message === 'network' ? 'Pengenal suara butuh koneksi internet.' : 'Suara belum bisa dikenali. Coba lagi, atau susun dengan ubin.');
+
 /** A drill tile in the chosen script: each joined word converted on its own pinyin. */
 const tileHz = (t) => t.parts.map(([w, p]) => zh(w, p)).join('');
 
+/** A built reading chapter by id (b3-01, h1-02), if `raw` names one. */
+const chapterOf = (raw) => (/^[a-z]\d-\d+$/.test(raw || '') ? (READINGS || []).find((p) => p.id === raw) || { id: raw, lv: Number(raw[1]) } : null);
+
 function susunView(_, raw) {
-  const lv = practLv(raw);
-  app.innerHTML = `${top('Susun kalimat', { kicker: `HSK ${lv}`, back: `#latihan/${lv}` })}<div class="page study"><div id="stage"><p class="muted">Memuat kalimat…</p></div></div>`;
+  // #susun/3 drills HSK 3; #susun/b3-01 drills only the sentences of that reading chapter.
+  const ch = chapterOf(raw);
+  const lv = ch ? Math.min(6, Math.max(1, ch.lv || 1)) : practLv(raw);
+  const back = ch ? `#readp/${raw}` : `#latihan/${lv}`;
+  app.innerHTML = `${top('Susun kalimat', { kicker: ch?.t ? `HSK ${lv} · ${zh(ch.t)}` : `HSK ${lv}`, back })}<div class="page study"><div id="stage"><p class="muted">Memuat kalimat…</p></div></div>`;
+  // Homophones are checked against the dictionary: load it now, not when the learner speaks.
+  const dictLoad = DICT || !canHear() ? null : loadDict();
   withSentences(lv, raw, 'susun', (list) => {
+    const t = ch && READINGS.find((p) => p.id === raw)?.t;
+    if (t) $('header.top h1').innerHTML = `<small>${esc(`HSK ${lv} · ${zh(t)}`)}</small>Susun kalimat`;
     let qs = []; let i = 0; let results = [];
     const start = (only) => { qs = shuffle(only || list).slice(0, PRACT_ROUND); i = 0; results = []; ask1(); };
     const ask1 = () => {
-      if (i >= qs.length) { sentDone(results, start, `#latihan/${lv}`); return; }
+      if (i >= qs.length) { sentDone(results, start, back); return; }
       const s = qs[i];
       const tiles = tilesFor(s.words);
       const answers = answersOf(s.words);
       const others = answers.slice(1);
       const picked = [];
       let verdict = null; // null while answering, then { ok }
+      let listening = false; let heard = ''; // answering aloud: listening now, and the last miss
       const draw = () => {
         const right = results.filter((r) => r.ok).length;
         const full = picked.length === tiles.length;
         $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
           <div class="prompt"><span class="label">Susun kata-kata ini menjadi kalimat yang berarti:</span><p class="trq">${esc(s.tr)}</p></div>
-          <div class="build${verdict ? (verdict.ok ? ' ok' : ' bad') : ''}" id="build" aria-label="Kalimat Anda">${picked.length ? picked.map((k, j) => `<button type="button" class="wtile hz" data-j="${j}" ${verdict ? 'disabled' : ''}>${esc(tileHz(tiles[k]))}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
+          <div class="build${verdict ? (verdict.ok ? ' ok' : ' bad') : ''}" id="build" aria-label="Kalimat Anda">${verdict?.said ? `<span class="hz" lang="zh-CN" style="font-size:22px">${esc(zh(verdict.said))}</span>` : picked.length ? picked.map((k, j) => `<button type="button" class="wtile hz" data-j="${j}" ${verdict ? 'disabled' : ''}>${esc(tileHz(tiles[k]))}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
           ${verdict ? '' : `<div class="bank">${tiles.map((t, k) => `<button type="button" class="wtile hz" data-k="${k}" ${picked.includes(k) ? 'disabled' : ''}>${esc(tileHz(t))}</button>`).join('')}</div>
-          <div class="row"><button type="button" class="btn primary grow" id="check" ${full ? '' : 'disabled'}>Periksa</button><button type="button" class="btn ghost" id="idk">Tidak tahu</button></div>`}
+          <div class="row"><button type="button" class="btn primary grow" id="check" ${full ? '' : 'disabled'}>Periksa</button>${canHear() ? `<button type="button" class="btn${listening ? ' recording' : ''}" id="speak" aria-pressed="${listening}" aria-label="${listening ? 'Berhenti mendengarkan' : 'Jawab dengan suara'}">${icon('mic')}</button>` : ''}<button type="button" class="btn ghost" id="idk">Tidak tahu</button></div>
+          ${listening ? '<p class="muted" style="margin:8px 0 0">Mendengarkan… ucapkan kalimatnya dalam bahasa Mandarin.</p>' : heard ? `<p class="muted" style="margin:8px 0 0">Terdengar: <span class="hz" lang="zh-CN">${esc(heard)}</span>. Belum cocok. Coba ucapkan lagi, atau susun dengan ubin.</p>` : ''}`}
           <div id="fb">${verdict ? `<div class="feedback ${verdict.ok ? 'ok' : 'bad'}">${verdict.own ? 'Dihitung benar atas penilaian Anda. Urutan di bacaan:' : verdict.ok ? (verdict.alt ? 'Benar! Urutan Anda juga tepat. Urutan di bacaan:' : 'Benar!') : 'Belum tepat. Urutan yang benar:'}</div>${sentAnswer(s)}
             ${!verdict.ok && others.length ? `<p class="muted" style="margin:8px 0 0">Juga benar: <span class="hz" lang="zh-CN">${others.map((o) => esc(zh(o))).join(' · ')}</span></p>` : ''}
             <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button>${!verdict.ok && verdict.tried ? '<button type="button" class="btn ghost" id="mine">Jawaban saya juga benar</button>' : ''}</div>` : ''}</div></div>`;
@@ -2326,6 +2387,21 @@ function susunView(_, raw) {
         };
         $('#check')?.addEventListener('click', () => { const said = picked.map((k) => tiles[k].w); finish(orderOk(said, s.words), said.join('')); });
         $('#idk')?.addEventListener('click', () => finish(false));
+        $('#speak')?.addEventListener('click', async () => {
+          if (listening) { hearStop?.(); return; }
+          listening = true; heard = ''; draw();
+          try {
+            const guesses = await hearZh();
+            await dictLoad;
+            if (verdict || qs[i] !== s) return;
+            const said = guesses.map((g) => spokenMatch(g, s.words, charReadings)).find(Boolean);
+            listening = false;
+            if (said) { finish(true, said); verdict.said = said; draw(); return; }
+            heard = heardHan(guesses[0] || '');
+            if (!heard) toast(hearErr({ message: 'no-speech' }));
+          } catch (e) { listening = false; toast(hearErr(e)); }
+          if (!verdict && qs[i] === s) draw();
+        });
         // The app knows only the common other orders; a learner sure of another one can count it.
         $('#mine')?.addEventListener('click', () => {
           verdict = { ok: true, own: true };
@@ -2333,13 +2409,13 @@ function susunView(_, raw) {
           const row = S.log?.[localDay()]; if (row) row[1]++;
           save(); draw();
         });
-        $('#cont')?.addEventListener('click', () => { i++; ask1(); });
+        $('#cont')?.addEventListener('click', () => { hearStop?.(); i++; ask1(); });
         if (verdict) { $('#cont').focus(); if (verdict.ok) saySentence(s.zh, s.words); }
       };
       draw();
     };
     start();
-  });
+  }, ch ? raw : '');
 }
 
 function dikteView(_, raw) {

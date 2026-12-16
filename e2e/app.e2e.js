@@ -580,6 +580,53 @@ test('sync: two devices merge through Google Drive (Google and Drive are simulat
   await A.close(); await B.close();
 });
 
+/** The tiles of the sentence a Susun kalimat page asks about, in the reading's order. */
+const rightTiles = (page) => page.evaluate(async () => {
+  const m = await import('./lib/sentence.js');
+  const tr = document.querySelector('.trq').textContent;
+  const all = await (await fetch('readings.json')).json();
+  for (const p of all) for (const para of p.ps) for (const s of para) if (s[2] === tr) return m.chunksOf(s[1]).map((t) => t.w);
+  return null;
+});
+
+test('susun kalimat per chapter, and answering aloud', async () => {
+  const { page, errors } = await open();
+  // A stand-in recognizer that "hears" whatever window.__say holds.
+  await page.evaluate(() => {
+    const F = class { start() { setTimeout(() => { this.onresult?.({ results: [window.__say.map((t) => ({ transcript: t }))] }); this.onend?.(); }, 50); } stop() {} };
+    Object.defineProperty(window, 'webkitSpeechRecognition', { value: F, configurable: true, writable: true });
+    Object.defineProperty(window, 'SpeechRecognition', { value: F, configurable: true, writable: true });
+  });
+  await page.goto(`${URL}#readp/h1-02`);
+  await page.locator('a[href="#susun/h1-02"]').click();
+  await page.waitForSelector('.bank .wtile');
+  await textIs(page, 'header.top h1 small', /HSK 1 · 星期天/);
+  const chapter = await page.evaluate(async () => (await (await fetch('readings.json')).json()).find((p) => p.id === 'h1-02').ps.flat().map((s) => s[2]));
+  assert.ok(chapter.includes(await page.locator('.trq').innerText()), 'the sentence comes from that chapter');
+  const right = await rightTiles(page);
+  await page.evaluate(() => { window.__say = ['你好吗']; });
+  await page.locator('#speak').click();
+  await textIs(page, '#stage', /Terdengar: 你好吗/);
+  // Digits and punctuation from the recognizer are fine.
+  await page.evaluate((t) => { window.__say = ['嗯', `${t.replace(/八/g, '8')}。`]; }, right.join(''));
+  await page.locator('#speak').click();
+  await textIs(page, '#fb .feedback', /Benar/);
+  assert.equal(await page.locator('#build').innerText(), right.join(''));
+  await page.locator('#cont').click();
+  await page.locator('#idk').click();
+  await page.locator('#cont').click();
+  // A wrong tile order can be counted right by the learner.
+  const tiles = await page.locator('.bank .wtile').count();
+  for (let k = 0; k < tiles; k++) await page.locator('.bank .wtile:not([disabled])').first().click();
+  await page.locator('#check').click();
+  if (/Belum tepat/.test(await page.locator('#fb .feedback').innerText())) {
+    await page.locator('#mine').click();
+    assert.match(await page.locator('#fb .feedback').innerText(), /atas penilaian Anda/);
+  }
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
 test('latihan: susun kalimat checks the order, dikte checks pinyin, both log answers', async () => {
   const { page, errors } = await open();
   assert.match(await page.locator('.goal').innerText(), /Target harian: 0 dari 20/);
@@ -589,12 +636,7 @@ test('latihan: susun kalimat checks the order, dikte checks pinyin, both log ans
   await page.waitForSelector('.bank .wtile');
   await shot(page, '21-susun');
   // Build the right order from the sentence the page is asking about.
-  const right = await page.evaluate(async () => {
-    const tr = document.querySelector('.trq').textContent;
-    const all = await (await fetch('readings.json')).json();
-    for (const p of all) for (const para of p.ps) for (const s of para) if (s[2] === tr) return s[1].filter((t) => /\p{Script=Han}/u.test(t[0])).map((t) => t[0]);
-    return null;
-  });
+  const right = await rightTiles(page);
   assert.ok(right, 'sentence found');
   for (const w of right) await page.locator('.bank .wtile:not([disabled])', { hasText: new RegExp(`^${w}$`) }).first().click();
   await page.locator('#check').click();

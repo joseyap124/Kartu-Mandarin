@@ -133,6 +133,10 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   X + 们/子/里, reduplikasi, dan daftar `JOINED` (dicek dengan CC-CEDICT) digabung; partikel tidak pernah. `answersOf()` menerima
   urutan lain hanya untuk dua pola: waktu ↔ subjek orang, dan A和B bertukar. Contoh hasilnya bisa dilihat dengan menjalankan
   `answersOf` pada `sentencesOf(readings, lv)`; periksa yang baru sebelum menambah pola.
+- `#susun/<id bab>` (mis. `#susun/b3-01`) memakai kalimat satu bab (`sentencesOf(r, lv, id)`, batas 24 kata). Jawab lewat suara:
+  `hearZh()` memakai plugin `@capacitor-community/speech-recognition` (v8, cocok dengan Capacitor 8) di APK dan Web Speech API
+  di browser. `spokenMatch()` menyamakan homofon lewat `charReadings()` dari dict, angka lewat `numberHan()`. Uji e2e memakai
+  pengenal tiruan (`window.__say`).
 - Simulasi HSK 3.0: `web/lib/mock.js` (`FORMAT` berisi jumlah soal per bagian dan waktu; ubah di sana bila format
   resmi berbeda). Teks Mendengar dibatasi `LISTEN_MAX` per tingkat (bab cerita terlalu panjang untuk didengar);
   pengecoh arti kalimat diambil dari cerita yang sama dengan panjang terdekat. Ujian yang sedang berjalan disimpan di `S.mockRun` (tidak ikut sinkron), riwayat nilai di `S.mocks`.

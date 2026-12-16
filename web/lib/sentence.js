@@ -7,12 +7,13 @@ const HAN = /\p{Script=Han}/u;
 /** A token that is a word, not punctuation. */
 export const isWord = (t) => HAN.test(t[0]);
 
-/** Sentences of one HSK level that are a good length for a drill (3 to 12 words, 16 from HSK 3). */
-export function sentencesOf(readings, lv) {
+/** Sentences of one HSK level (or of chapter `id`) that are a good length for a drill (3 to 12 words, 16 from HSK 3). */
+export function sentencesOf(readings, lv, id = '') {
   const out = [];
-  const max = lv <= 2 ? 12 : 16;
+  // One chapter has few sentences, so its longer ones are kept too.
+  const max = id ? 24 : lv <= 2 ? 12 : 16;
   for (const p of readings) {
-    if (p.lv !== lv) continue;
+    if (id ? p.id !== id : p.lv !== lv) continue;
     p.ps.forEach((para) => para.forEach(([zh, words, tr], k) => {
       const n = words.filter(isWord).length;
       // A sentence cut from the middle of a longer quotation has an unpaired quote mark: skip it.
@@ -167,3 +168,40 @@ export function dictationScore(typed, zh) {
 /** Typed pinyin of a whole sentence; punctuation and capitals do not matter. */
 export const pinyinSentenceOk = (typed, words, strictTones) =>
   pinyinMatches(String(typed ?? '').replace(/[,.!?;:，。！？；：、"“”'‘’()（）-]/g, ' ').toLowerCase(), sentencePinyin(words).toLowerCase(), { strictTones });
+
+// Answering a drill aloud. A speech recognizer returns text, so the check is on characters, not on
+// sound: a recognizer may write a word that sounds the same (他/她, 在/再), and that is not the
+// learner's mistake, so two characters count as equal when they share a reading.
+const DIG = '零一二三四五六七八九';
+/** 0–9999 in Chinese numerals: 6 → 六, 12 → 十二, 105 → 一百零五. */
+export function numberHan(n) {
+  n = Number(n);
+  if (!Number.isInteger(n) || n < 0 || n > 9999) return String(n);
+  if (n < 10) return DIG[n];
+  if (n < 20) return `十${n % 10 ? DIG[n % 10] : ''}`;
+  const units = [[1000, '千'], [100, '百'], [10, '十']];
+  let out = ''; let zero = false; let rest = n;
+  for (const [u, name] of units) {
+    const d = Math.floor(rest / u); rest %= u;
+    if (d) { if (zero) out += '零'; out += DIG[d] + name; zero = false; } else if (out) zero = true;
+  }
+  if (rest) out += (zero ? '零' : '') + DIG[rest];
+  return out;
+}
+/** What a recognizer wrote, as bare hanzi: digits to numerals, punctuation and spaces out. */
+export const heardHan = (text) => hanziOnly(String(text ?? '').replace(/\d+/g, (d) => numberHan(d)));
+
+/**
+ * The right answer that the heard text matches, or ''. `readings(ch)` gives a character's
+ * readings (toned pinyin, lowercase); characters equal when they are the same or share one.
+ */
+export function spokenMatch(heard, words, readings = () => []) {
+  const h = [...heardHan(heard)];
+  const same = (a, b) => a === b || (a === '二' && b === '两') || (a === '两' && b === '二')
+    || readings(a).some((r) => readings(b).includes(r));
+  for (const ans of answersOf(words)) {
+    const a = [...hanziOnly(ans)];
+    if (a.length === h.length && a.every((ch, k) => same(ch, h[k]))) return ans;
+  }
+  return '';
+}
