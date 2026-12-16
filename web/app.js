@@ -903,7 +903,7 @@ function editView(d) {
     <div class="field"><label for="title">Judul</label><input type="text" id="title" value="${esc(d?.title || '')}" placeholder="mis. HSK 2: kata kerja"></div>
     <div class="field"><label for="desc">Keterangan</label><input type="text" id="desc" value="${esc(d?.desc || '')}" placeholder="opsional"></div>
     <details ${isNewDeck ? 'open' : ''}><summary>Impor dari teks (Quizlet, Knowt, Excel)</summary>
-      <p class="help">Tulis satu kartu per baris: <code>hanzi⇥pinyin⇥arti</code>, dengan kolom dipisahkan Tab atau <code>|</code>. Nada boleh ditulis dengan angka: <code>ni3 hao3</code> menjadi <span class="t3">nǐ hǎo</span>. Baris dengan dua kolom dibaca sebagai hanzi dan arti.</p>
+      <p class="help">Satu kartu per baris: <code>hanzi | pinyin | arti</code> (Tab juga boleh). Nada boleh angka: <code>ni3 hao3</code>.</p>
       <textarea id="bulk" placeholder="你好 | ni3 hao3 | halo&#10;谢谢 | xie4xie | terima kasih" lang="zh"></textarea>
       <button type="button" class="btn" id="add-bulk" style="margin-top:8px">Tambahkan ke daftar</button>
     </details>
@@ -1929,7 +1929,7 @@ function libraryView(_, __, keep = false) {
   };
   app.innerHTML = `${top('Pustaka', { actions: '<button type="button" class="btn" id="sync">Periksa pembaruan</button>' })}
   <div class="page" style="display:flex;flex-direction:column;gap:12px">
-    <p class="help">Set di sini disimpan di repositori GitHub dan diperbarui otomatis. Kosakata HSK dibagi per bab (paling banyak 50 kata). Set yang Anda tambahkan masuk ke <a href="#mine">Set saya</a>, dikelompokkan per tingkat HSK. Kemajuan belajar tetap tersimpan saat set diperbarui.</p>
+    <p class="help">Set yang ditambahkan masuk ke <a href="#mine">Set saya</a> dan diperbarui otomatis; kemajuan Anda tetap tersimpan.</p>
     ${groups.length ? groups.map((g) => {
       const added = g.items.filter((e) => have.has(e.id)).length;
       const words = g.items.reduce((n, e) => n + (e.count || 0), 0);
@@ -2234,7 +2234,7 @@ function readNewView() {
     <div class="field"><label for="rt">Judul</label><input type="text" id="rt" maxlength="80" placeholder="mis. Pelajaran 3: 我的一天"></div>
     <div class="field"><label for="rx">Teks bahasa Mandarin</label><textarea id="rx" class="hz-in" rows="8" placeholder="Satu paragraf per baris."></textarea></div>
     <div class="field"><label for="rr">Terjemahan (opsional)</label><textarea id="rr" rows="5" placeholder="Terjemahan bahasa Indonesia, jika ada."></textarea></div>
-    <p class="muted" style="font-size:14px">Pinyin diambil dari kamus aplikasi. Untuk karakter yang memiliki lebih dari satu bacaan (misalnya 得, 长, 行), pinyin yang ditampilkan mungkin kurang tepat.</p>
+    <p class="muted" style="font-size:14px">Pinyin otomatis dari kamus; hanzi berbacaan ganda (得, 长, 行) bisa keliru.</p>
     <button type="button" class="btn primary wide" id="rsave">Simpan bacaan</button>
   </div>`;
   if (SHARED) {
@@ -2756,7 +2756,7 @@ function practiceView(_, raw) {
       ${mode(`#tbq/${lv}`, 'pen', 'Tata bahasa', `Mengisi bagian kalimat yang kosong (HSK ${lv})`)}
       ${mode(`#ujian/${lv}`, 'learn', `Kuis kosakata HSK ${lv}`, ex ? `Nilai terbaik ${ex.best}` : '20 soal dalam 10 menit')}
     </div>
-    <p class="muted intro" style="margin-top:14px">Kalimat diambil dari bacaan bertingkat HSK ${lv}. Simulasi memakai jumlah soal per bagian seperti HSK 3.0, dengan soal yang dibuat dari kosakata dan bacaan aplikasi ini.</p>
+    <p class="muted intro" style="margin-top:14px">Kalimat diambil dari bacaan HSK ${lv}.</p>
   </div>`;
 }
 
@@ -2993,7 +2993,7 @@ function simakView(_, raw) {
       return `<a class="rcard${num ? ' num' : ''}${log ? ' done' : ''}" href="#dengarp/${esc(p.id)}">${num ? `<span class="rno" aria-hidden="true">${log ? icon('check') : num}</span>` : ''}<span class="rbody"><span class="rt hz">${esc(zh(p.t))}</span><span class="ri">${mixHz(p.ti)}</span>
         <span class="meta">${storySentences(p).length} kalimat${p.q.length ? ` · ${p.q.length} soal` : ''}${log ? ` <span class="tag ok">${log.n ? `${log.score}/${log.n} benar` : 'Sudah didengar'}</span>` : ''}</span></span></a>`;
     };
-    $('#slist').innerHTML = `<p class="muted intro">Dengarkan cerita kalimat demi kalimat tanpa melihat teks, lalu jawab soal pemahaman. Hanzi, pinyin, dan terjemahan bisa dibuka kapan saja.</p>
+    $('#slist').innerHTML = `<p class="muted intro">Dengarkan per kalimat tanpa teks, lalu jawab soalnya. Teks bisa dibuka kapan saja.</p>
       ${babs.length ? `<h2 class="sec">Cerita per bab <small class="muted">${babs.length}</small></h2><div class="rlist">${babs.map((p) => item(p, Number(p.id.split('-')[1]))).join('')}</div>` : ''}
       ${extra.length ? `<h2 class="sec"${babs.length ? ' style="margin-top:24px"' : ''}>Bacaan tambahan</h2><div class="rlist">${extra.map((p) => item(p)).join('')}</div>` : ''}
       ${babs.length + extra.length ? '' : '<p class="muted">Cerita belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'}`;
@@ -3351,7 +3351,7 @@ function ujianView(_, raw) {
     const intro = () => {
       clearInterval(timer);
       $('#stage').innerHTML = `<div class="q"><h2>Kuis kosakata HSK ${lv}</h2>
-        <p>${EXAM_SIZE} soal pilihan ganda tentang kosakata HSK ${lv}: arti, hanzi, pinyin, dan menyimak. Waktu ${EXAM_SECONDS / 60} menit. Jawaban tidak dapat diubah setelah dipilih. Nilai lulus ${PASS}.</p>
+        <p>${EXAM_SIZE} soal kosakata HSK ${lv} · ${EXAM_SECONDS / 60} menit · jawaban tidak bisa diubah · lulus ${PASS}.</p>
         ${best ? `<p class="muted">Nilai terbaik ${best.best}, terakhir ${best.last}.</p>` : ''}
         <button type="button" class="btn primary wide" id="go">Mulai ujian</button></div>`;
       $('#go').addEventListener('click', run);
@@ -3470,8 +3470,8 @@ function mockView(_, raw) {
     const row = (k) => (f[k] ? `<tr><td>${secName(k)}</td><td>${f[k]} soal</td></tr>` : '');
     $('#stage').innerHTML = `<div class="q"><h2>Simulasi ujian HSK ${lv} (HSK 3.0)</h2>
       <table class="fmt"><tbody>${row('L')}${row('R')}${row('W')}<tr><td><b>Jumlah</b></td><td><b>${f.L + f.R + f.W} soal · ${f.min} menit</b></td></tr></tbody></table>
-      <p>Jawaban dapat diubah selama waktu masih ada, lalu dinilai setelah Anda menekan <b>Kumpulkan</b>. Setiap bagian bernilai 100. Rekaman di bagian Mendengar dapat diputar paling banyak ${MOCK_PLAYS} kali.</p>
-      <p class="muted" style="font-size:14px">Jumlah soal per bagian mengikuti format HSK 3.0 yang dilaporkan situs persiapan HSK. Waktu, bobot nilai, dan batas lulus ${MOCK_PASS}% adalah perkiraan karena belum dapat diperiksa dari sumber resmi. Soalnya dibuat dari daftar kata dan bacaan aplikasi ini, bukan dari soal ujian asli.${lv >= 5 ? ' Bagian Menulis HSK 5–6 yang asli berupa karangan; di sini diganti dengan menyusun kalimat panjang karena karangan tidak dapat dinilai otomatis.' : ''}</p>
+      <p>Jawaban bisa diubah sampai Anda menekan <b>Kumpulkan</b>. Rekaman diputar paling banyak ${MOCK_PLAYS} kali.</p>
+      <p class="muted" style="font-size:14px">Format soal mengikuti HSK 3.0; waktu dan batas lulus ${MOCK_PASS}% perkiraan. Soal dibuat dari kosakata aplikasi ini, bukan soal ujian asli.${lv >= 5 ? ' Karangan HSK 5–6 diganti menyusun kalimat panjang, karena karangan tidak bisa dinilai otomatis.' : ''}</p>
       <button type="button" class="btn primary wide" id="go">Mulai simulasi</button>
       ${S.mockLast?.mock.lv === lv ? '<button type="button" class="btn wide" id="lastrev" style="margin-top:8px">Lihat pembahasan simulasi terakhir</button>' : ''}</div>
       ${hist.length ? `<div class="sec"><h2>Riwayat</h2><ul class="terms">${hist.map((h) => `<li><div><b>${h.total}/${h.max}</b> ${h.pass ? '<span class="tag ok">Lulus</span>' : '<span class="tag">Belum lulus</span>'}<div class="m">${new Date(h.at).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })} · ${Object.entries(h.secs).map(([k, s]) => `${secName(k)} ${s}`).join(' · ')}</div></div></li>`).join('')}</ul></div>` : ''}`;
@@ -4090,7 +4090,7 @@ function showSync() {
 function syncSettingsHtml() {
   if (!GOOGLE_CLIENT_ID) return '<p class="help">Sinkronisasi dengan akun Google belum diatur di versi aplikasi ini. Sementara itu, pindahkan data dengan Cadangan di bawah.</p>';
   if (!S.sync.on) {
-    return `<p class="help">Simpan set kartu, progres, statistik, dan bacaan di Google Drive Anda, lalu lanjutkan belajar di ponsel maupun peramban. Data disimpan di folder khusus aplikasi yang tidak tampil di Drive dan tidak dapat dibuka aplikasi lain.</p>
+    return `<p class="help">Sinkronkan data belajar lewat Google Drive Anda, di folder khusus aplikasi yang tidak terlihat di Drive.</p>
       <button type="button" class="btn primary" id="sync-in">${icon('google')} Masuk dengan Google</button>`;
   }
   return `<p>Tersambung${S.sync.email ? ` sebagai <b>${esc(S.sync.email)}</b>` : ''}.</p>
