@@ -916,7 +916,8 @@ html { scroll-padding-top: calc(80px + var(--top)); scroll-padding-bottom: calc(
 .hist-head h2.sub { margin: 0; }
 
 /* Search results: rows below the screen are laid out only when scrolled to (60 rows at once took
-   about 70 ms on a slow phone). */
-#res .terms > li { content-visibility: auto; contain-intrinsic-size: auto 84px; }
+   about 70 ms on a slow phone). The stand-in height is above a real row's (75–100 px), so a jump
+   to the end never leaves the last row under the docked pad: the page only gets shorter. */
+#res .terms > li { content-visibility: auto; contain-intrinsic-size: auto 128px; }
 /* The hanzi that stands in the search box while it is drawn */
 .hw-c.cur { background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--accent); }

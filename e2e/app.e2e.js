@@ -1504,6 +1504,7 @@ test('cari dengan menggambar: Tulis opens a pad; drawn strokes suggest hanzi; pi
   // ⌫ deletes the last character of the query; the results keep room above the docked pad.
   await page.locator('#hw-back').click();
   assert.equal(await page.inputValue('#q'), '习');
+  await page.waitForFunction(() => document.querySelector('#res .terms li .h')?.textContent === '习');
   const padTop = (await page.locator('#hw').boundingBox()).y;
   await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
   const last = await page.locator('#res li').last().boundingBox();
