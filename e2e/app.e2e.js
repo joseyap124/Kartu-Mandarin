@@ -682,6 +682,8 @@ test('write, mode Bebas: the whole hanzi is drawn, then read by the recogniser',
   await draw('你');
   await noOverflow(page);
   await shot(page, '68-tulis-bebas');
+  for (const w of [320, 360]) { await page.setViewportSize({ width: w, height: 800 }); const ys = await page.locator('#wkeys .btn').evaluateAll((b) => b.map((x) => Math.round(x.getBoundingClientRect().top))); assert.equal(new Set(ys).size, 1, `keys on one row at ${w}px`); await noOverflow(page); }
+  await page.setViewportSize({ width: 400, height: 860 });
   await page.locator('#wcheck').click();
   await page.waitForSelector('#wdone .good >> text=你');
   // A wrong hanzi is read as what it looks like; the pad keeps it until it is cleared.

@@ -66,6 +66,54 @@ function byChar(list) {
   charIndex.set(list, m);
   return m;
 }
+// For a pinyin or meaning query, the large list (CC-CEDICT) is searched as one long text: every
+// entry's plain pinyin, and every entry's lower-case meaning, joined with a separator. Finding the
+// query in that text (native indexOf) gives the few entries worth scoring, instead of scoring all
+// 120,000 one by one. Built by prepareSearch; until then a search reads the whole list.
+const SEP = '\u0001';
+const textIndex = new WeakMap();
+function buildText(list) {
+  const pp = []; const ml = [];
+  const ppOff = new Int32Array(list.length); const mlOff = new Int32Array(list.length);
+  let a = 0; let b = 0;
+  list.forEach((w, i) => {
+    ppOff[i] = a + 1; mlOff[i] = b + 1;
+    a += w._pp.length + 1; b += w._ml.length + 1;
+    pp.push(w._pp); ml.push(w._ml);
+  });
+  // Characters past Latin-1 (a few meanings quote hanzi) become a stand-in of the same length, so
+  // the text is stored one byte per character and searched about twice as fast; a query with such
+  // a character reads the whole list instead.
+  const narrow = (t) => t.replace(/[^\u0000-\u00ff]/g, '\u0002');
+  textIndex.set(list, { pp: narrow(SEP + pp.join(SEP)), ppOff, ml: narrow(SEP + ml.join(SEP)), mlOff });
+}
+/** The entry whose text starts at or before position i. */
+const entryAt = (off, i) => {
+  let lo = 0; let hi = off.length - 1;
+  while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (off[mid] <= i) lo = mid; else hi = mid - 1; }
+  return lo;
+};
+/** Marks the entries whose text holds `needle` (or a match of the global regex `re`). */
+function mark(text, off, needle, seen) {
+  if (typeof needle === 'string') {
+    // A needle that starts with the separator (a pinyin prefix) is found just before its entry.
+    const lead = needle[0] === SEP ? 1 : 0;
+    for (let i = text.indexOf(needle); i !== -1;) {
+      const k = entryAt(off, i + lead);
+      seen[k] = 1;
+      i = k + 1 < off.length ? text.indexOf(needle, off[k + 1] - lead) : -1;
+    }
+    return;
+  }
+  needle.lastIndex = 0;
+  for (let m = needle.exec(text); m;) {
+    const k = entryAt(off, m.index);
+    seen[k] = 1;
+    if (k + 1 >= off.length) break;
+    needle.lastIndex = off[k + 1];
+    m = needle.exec(text);
+  }
+}
 const knownIndex = new WeakMap();
 const knownOf = (words) => {
   let m = knownIndex.get(words);
@@ -91,6 +139,7 @@ export function* prepareSearch(words, extra) {
       if (i % 1000 === 999) yield;
     }
     if (!charIndex.has(list)) charIndex.set(list, m);
+    if (list === extra && !textIndex.has(list)) { yield; buildText(list); }
   }
 }
 
@@ -154,7 +203,18 @@ export function searchWords(words, query, limit = 60, extra = null) {
   };
   const hits = [];
   const first = han ? [...q][0] : '';
-  const pool = (list) => (han ? byChar(list).get(first) || [] : list);
+  const pool = (list) => {
+    if (han) return byChar(list).get(first) || [];
+    const ix = textIndex.get(list);
+    if (!ix || ql.length < 2 || /[^\u0000-\u00ff]/.test(ql + qp)) return list;
+    const seen = new Uint8Array(list.length);
+    mark(ix.ml, ix.mlOff, ql, seen);
+    for (const key of rootKeys) mark(ix.ml, ix.mlOff, key, seen); // what rootRe matches, one word at a time
+    if (pyOk) mark(ix.pp, ix.ppOff, SEP + qp, seen);
+    const out = [];
+    for (let i = 0; i < list.length; i++) if (seen[i]) out.push(list[i]);
+    return out;
+  };
   for (const w of pool(words)) {
     const sc = score(w);
     if (sc < Infinity) hits.push([sc, level(w), [...w.h].length, w]);

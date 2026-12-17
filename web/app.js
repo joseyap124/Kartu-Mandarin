@@ -1742,7 +1742,7 @@ function writeView(d) {
         <div class="pyb" style="font-size:22px;font-weight:700">${py(c.p)}</div><div class="muted" style="font-weight:600">${esc(c.m)}</div>${sayBtn(c.h, undefined, c.p)}</div>
       <div class="write-done" id="wdone">${chars.map((ch, n) => `<span class="tzg sm" data-n="${n}"><span></span></span>`).join('')}</div>
       <div class="tzg writer" id="pad"></div>
-      <div class="row wkeys" id="wkeys" hidden><button type="button" class="btn" id="wundo" disabled>${icon('undo')}<span>Goresan</span></button><button type="button" class="btn" id="wclear" disabled>${icon('x')}<span>Bersihkan</span></button><button type="button" class="btn primary" id="wcheck" disabled>Periksa</button></div>
+      <div class="row wkeys" id="wkeys" hidden><button type="button" class="btn" id="wundo" aria-label="Batalkan goresan terakhir" disabled>${icon('undo')}<span>Goresan</span></button><button type="button" class="btn" id="wclear" aria-label="Bersihkan papan" disabled>${icon('x')}<span>Bersihkan</span></button><button type="button" class="btn primary" id="wcheck" disabled>Periksa</button></div>
       <div class="wnote" id="wnote" role="status" aria-live="polite"></div>
       <div class="row" style="justify-content:center"><button type="button" class="btn" id="demo">Lihat contoh</button><button type="button" class="btn" id="hint">Bayangan</button><button type="button" class="btn ghost" id="skip">Lewati</button></div>
       <div id="fb"></div></div>`;

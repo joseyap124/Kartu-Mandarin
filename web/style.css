@@ -924,6 +924,10 @@ html { scroll-padding-top: calc(80px + var(--top)); scroll-padding-bottom: calc(
 /* Tulis: per goresan / bebas, and the free-writing pad with its keys */
 .seg.wmode { max-width: 320px; margin: 0 auto 10px; }
 .tzg.writer .fpad { position: relative; display: block; width: 100%; height: 100%; touch-action: none; cursor: crosshair; }
-.wkeys { justify-content: center; margin-bottom: 4px; }
+.row.wkeys { display: grid; grid-template-columns: auto auto 1fr; align-items: stretch; gap: 8px; width: min(340px, 100%); margin: 0 auto 4px; }
+.wkeys .btn { min-width: 0; padding-inline: 8px; }
+/* On a narrow phone the two small keys keep only their icons, so all three stay on one row. */
+@media (max-width: 380px) { .wkeys .btn[aria-label] span { display: none; } }
+.row.wkeys[hidden] { display: none; }
 .wkeys .btn svg { width: 18px; height: 18px; }
 .wnote { min-height: 22px; text-align: center; font-weight: 600; color: var(--mute); margin-bottom: 6px; }
