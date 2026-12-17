@@ -1506,9 +1506,17 @@ test('cari dengan menggambar: Tulis opens a pad; drawn strokes suggest hanzi; pi
   assert.equal(await page.inputValue('#q'), '习');
   await page.waitForFunction(() => document.querySelector('#res .terms li .h')?.textContent === '习');
   const padTop = (await page.locator('#hw').boundingBox()).y;
-  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  // Scroll to the end until it stays there: results drawn again once the full dictionary or the
+  // traditional table has loaded start with stand-in row heights (content-visibility).
+  for (let k = 0, y = -1; k < 10; k++) {
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+    await page.waitForTimeout(150);
+    const now = await page.evaluate(() => scrollY);
+    if (now === y) break;
+    y = now;
+  }
   const last = await page.locator('#res li').last().boundingBox();
-  assert.ok(last.y + last.height <= padTop + 1, 'the last result can be scrolled above the pad');
+  assert.ok(last.y + last.height <= padTop + 1, `the last result can be scrolled above the pad: ${JSON.stringify({ last, padTop, page: await page.evaluate(() => [scrollY, innerHeight, document.documentElement.scrollHeight, document.querySelector('.page').style.paddingBottom, document.querySelectorAll('#res li').length]) })}`);
   // Ketik swaps the pad for the keyboard; Tulis brings it back.
   await page.locator('#hw-kbd').click();
   assert.ok(await page.locator('#hw').isHidden());

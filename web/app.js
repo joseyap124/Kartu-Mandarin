@@ -2518,8 +2518,8 @@ function searchView() {
     if (!input.isConnected) return; // a late timer or load after leaving the page
     const q = input.value;
     S.lastQuery = q;
-    if (!WORDS.length) { $('#res').innerHTML = '<p class="muted">Kamus sedang dimuat…</p>'; return; }
-    if (!q.trim()) { showHist(); return; }
+    if (!WORDS.length) { shown = null; $('#res').innerHTML = '<p class="muted">Kamus sedang dimuat…</p>'; return; }
+    if (!q.trim()) { shown = null; showHist(); return; }
     const sq = simplified(q).trim();
     const hits = searchWords(WORDS, sq, 60, CED);
     // A sentence (or any hanzi that is not one word) is split into words.
@@ -2532,10 +2532,14 @@ function searchView() {
       return e ? wordRow(e) : `<li><a class="wrow" href="${wordHref(x.text)}"><span class="h">${esc(zh(x.text))}</span><div class="m muted">Tidak ada di kamus</div></a></li>`;
     };
     const note = CED ? '' : '<p class="muted">Kamus lengkap sedang dimuat; hasil di luar HSK akan muncul sebentar lagi.</p>';
-    $('#res').innerHTML = (parts.length > 1 ? `<h2 class="sub">Kata dalam teks ini</h2><ul class="terms">${parts.map(pieceRow).join('')}</ul>` : '')
+    const html = (parts.length > 1 ? `<h2 class="sub">Kata dalam teks ini</h2><ul class="terms">${parts.map(pieceRow).join('')}</ul>` : '')
       + (hits.length ? `<h2 class="sub">${hits.length >= 60 ? '60 hasil teratas' : `${hits.length} hasil`}</h2><ul class="terms">${hits.map(wordRow).join('')}</ul>`
         : parts.length > 1 ? '' : `<div class="empty"><p>Tidak ada kata yang cocok dengan “${esc(q)}”.</p></div>`) + note;
+    // The same list again (a dictionary that finished loading added nothing) is left as it is, so
+    // the page does not jump while it is scrolled.
+    if (html !== shown) { $('#res').innerHTML = html; shown = html; }
   };
+  let shown = null;
   // The empty box lists the words opened recently, with a way to clear them (and take that back).
   let cleared = null;
   function showHist() {
