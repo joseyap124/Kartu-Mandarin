@@ -653,6 +653,56 @@ test('write: drawing each stroke along its path completes the hanzi', async () =
   assert.deepEqual(errors, []);
 });
 
+test('write, mode Bebas: the whole hanzi is drawn, then read by the recogniser', async () => {
+  const { page, errors } = await open();
+  await stubSpeech(page);
+  const id = await deckId(page);
+  await page.evaluate((id) => {
+    const s = JSON.parse(localStorage.getItem('kartu-mandarin.v1'));
+    const d = s.decks.find((x) => x.id === id);
+    d.cards = d.cards.filter((c) => c.h === '你好');
+    localStorage.setItem('kartu-mandarin.v1', JSON.stringify(s));
+  }, id);
+  await page.goto(URL);
+  await page.goto(`${URL}#write/${id}`);
+  await page.locator('.wmode label', { hasText: 'Bebas' }).click();
+  // Medians of a hanzi (1024 box, y up), drawn over the pad.
+  const draw = async (ch) => {
+    await page.waitForSelector('#pad canvas.fpad:not([data-used])'); // the next hanzi's fresh pad
+    const box = await page.locator('#pad canvas').boundingBox();
+    const data = await page.evaluate((ch) => fetch(`hanzi/${ch.codePointAt(0).toString(16)}.json`).then((r) => r.json()), ch);
+    for (const m of data.medians) {
+      const pts = m.map(([x, y]) => [box.x + (x / 1024) * box.width, box.y + ((900 - y) / 1024) * box.width]);
+      await page.mouse.move(...pts[0]); await page.mouse.down();
+      for (const p of pts.slice(1)) await page.mouse.move(...p, { steps: 2 });
+      await page.mouse.up();
+    }
+  };
+  assert.ok(await page.locator('#wcheck').isDisabled(), 'nothing to check on an empty pad');
+  await draw('你');
+  await noOverflow(page);
+  await shot(page, '68-tulis-bebas');
+  await page.locator('#wcheck').click();
+  await page.waitForSelector('#wdone .good >> text=你');
+  // A wrong hanzi is read as what it looks like; the pad keeps it until it is cleared.
+  await page.evaluate(() => { document.querySelector('#pad canvas').dataset.used = '1'; });
+  await page.waitForSelector('#pad canvas.fpad:not([data-used])');
+  await draw('人');
+  await page.locator('#wcheck').click();
+  await textIs(page, '#wnote', /Terbaca sebagai 人\. Coba lagi\./);
+  await page.locator('#wundo').click();
+  await page.locator('#wclear').click();
+  assert.ok(await page.locator('#wcheck').isDisabled());
+  await page.evaluate(() => { delete document.querySelector('#pad canvas').dataset.used; });
+  await draw('好');
+  await page.locator('#wcheck').click();
+  await page.waitForSelector('#wdone .good >> text=好');
+  await page.waitForSelector('.feedback.ok');
+  assert.match(await page.locator('.feedback').innerText(), /Bagus! 1 kali belum terbaca/);
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).set.writeFree), true, 'the choice is kept');
+  assert.deepEqual(errors, []);
+});
+
 test('reading: graded text with pinyin, tap a word, translation, questions and a deck', async () => {
   const { page, errors } = await open(360);
   await page.locator('a[href="#read"]').click();

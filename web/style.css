@@ -921,3 +921,9 @@ html { scroll-padding-top: calc(80px + var(--top)); scroll-padding-bottom: calc(
 #res .terms > li { content-visibility: auto; contain-intrinsic-size: auto 128px; }
 /* The hanzi that stands in the search box while it is drawn */
 .hw-c.cur { background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--accent); }
+/* Tulis: per goresan / bebas, and the free-writing pad with its keys */
+.seg.wmode { max-width: 320px; margin: 0 auto 10px; }
+.tzg.writer .fpad { position: relative; display: block; width: 100%; height: 100%; touch-action: none; cursor: crosshair; }
+.wkeys { justify-content: center; margin-bottom: 4px; }
+.wkeys .btn svg { width: 18px; height: 18px; }
+.wnote { min-height: 22px; text-align: center; font-weight: 600; color: var(--mute); margin-bottom: 6px; }

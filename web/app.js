@@ -776,7 +776,7 @@ function hardView(d) {
       ${mode(`#test/${HARD_ID}`, 'test', 'Tes', 'Soal campuran dengan nilai')}
       ${mode(`#listen/${HARD_ID}`, 'ear', 'Dengar', 'Menyimak, lalu memilih kata')}
       ${mode(`#flash/${HARD_ID}`, 'cards', 'Kartu', 'Membalik kartu')}
-      ${mode(`#write/${HARD_ID}`, 'pen', 'Tulis', 'Urutan goresan hanzi')}
+      ${mode(`#write/${HARD_ID}`, 'pen', 'Tulis', 'Menulis hanzi, per goresan atau bebas')}
     </div>
     <div class="sec"><h2>Daftar kata (${n})</h2><ul class="terms">${d.cards.map((c) => `<li>
       <a class="wrow" href="${wordHref(String(c.h).trim())}"><span class="h">${hz(c)}</span><span class="p">${py(c.p)}</span><div class="m">${esc(c.m)}</div>
@@ -828,7 +828,7 @@ function deckView(d) {
       ${mode(`#match/${d.id}`, 'match', 'Cocokkan', d.best ? `Rekor ${(d.best / 1000).toFixed(1)} detik` : 'Adu kecepatan')}
       ${mode(`#listen/${d.id}`, 'ear', 'Dengar', 'Menyimak, lalu memilih kata')}
       ${mode(`#tones/${d.id}`, 'tone', 'Nada', 'Menentukan nada 1–4')}
-      ${mode(`#write/${d.id}`, 'pen', 'Tulis', 'Urutan goresan hanzi')}
+      ${mode(`#write/${d.id}`, 'pen', 'Tulis', 'Menulis hanzi, per goresan atau bebas')}
     </div>
     <div id="babstory"></div>
     ${stars ? `<label class="switch" style="margin-top:8px"><input type="checkbox" id="only-star" ${d.onlyStar ? 'checked' : ''}> Pelajari kartu berbintang saja (${stars})</label>` : ''}
@@ -1731,24 +1731,47 @@ function writeView(d) {
     const c = qs[i];
     const chars = writableChars(c.h);
     const tones = tonePieces(c.h, 'hanzi', c.p).filter((x) => /\p{Script=Han}/u.test(x.text)).map((x) => x.tone);
-    let k = 0; let mistakes = 0; let skipped = 0;
+    // Per goresan: each stroke is checked in order (hanzi-writer). Bebas: the whole hanzi is drawn
+    // in any order, then read by the handwriting recogniser (web/lib/hwr.js), as in Cari Kata.
+    const free = Boolean(S.set.writeFree);
+    let k = 0; let mistakes = 0; let skipped = 0; let missed = 0;
     const right = results.filter((r) => r.ok).length;
     $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
-      <div class="prompt"><span class="label">Tulis hanzi ini goresan demi goresan</span>
+      <div class="seg wmode" role="radiogroup" aria-label="Cara menulis">${[['', 'Per goresan'], ['1', 'Bebas']].map(([v, t]) => `<label><input type="radio" name="wmode" value="${v}" ${free === Boolean(v) ? 'checked' : ''}><span>${t}</span></label>`).join('')}</div>
+      <div class="prompt"><span class="label">${free ? 'Tulis hanzi ini, lalu tekan Periksa' : 'Tulis hanzi ini goresan demi goresan'}</span>
         <div class="pyb" style="font-size:22px;font-weight:700">${py(c.p)}</div><div class="muted" style="font-weight:600">${esc(c.m)}</div>${sayBtn(c.h, undefined, c.p)}</div>
       <div class="write-done" id="wdone">${chars.map((ch, n) => `<span class="tzg sm" data-n="${n}"><span></span></span>`).join('')}</div>
       <div class="tzg writer" id="pad"></div>
+      <div class="row wkeys" id="wkeys" hidden><button type="button" class="btn" id="wundo" disabled>${icon('undo')}<span>Goresan</span></button><button type="button" class="btn" id="wclear" disabled>${icon('x')}<span>Bersihkan</span></button><button type="button" class="btn primary" id="wcheck" disabled>Periksa</button></div>
+      <div class="wnote" id="wnote" role="status" aria-live="polite"></div>
       <div class="row" style="justify-content:center"><button type="button" class="btn" id="demo">Lihat contoh</button><button type="button" class="btn" id="hint">Bayangan</button><button type="button" class="btn ghost" id="skip">Lewati</button></div>
       <div id="fb"></div></div>`;
     $('#hint').setAttribute('aria-pressed', String(Boolean(S.set.writeOutline)));
-    let HW;
-    try { HW = await loadWriter(); } catch (e) { $('#pad').innerHTML = `<p class="muted" style="padding:12px">${esc(e.message)}</p>`; return; }
-    const size = Math.min(300, $('#pad').clientWidth || 280);
-    const nextChar = () => {
-      if (k >= chars.length) { wordDone(); return; }
+    document.querySelectorAll('input[name="wmode"]').forEach((r) => r.addEventListener('change', () => {
+      S.set.writeFree = Boolean(r.value); save();
+      writer?.cancelQuiz?.(); writer = null; ask1();
+    }));
+    let HW = null; let pad = null; let tries = 0; let shown = false;
+    const sizeOf = () => Math.min(300, $('#pad').clientWidth || 280);
+    const note = (t) => { const el = $('#wnote'); if (el) el.textContent = t; };
+    const markChar = (n, good) => {
+      const el = $(`#wdone [data-n="${n}"]`);
+      if (!el) return;
+      el.firstElementChild.textContent = chars[n];
+      el.firstElementChild.className = `t${tones[n] || 5}`;
+      el.classList.add(good ? 'good' : 'meh');
+      if (!good) missed++;
+    };
+    const after = (good) => { markChar(k, good); k++; setTimeout(nextChar, 550); };
+    const strokeChar = async () => {
+      pad = null; $('#wkeys').hidden = true;
+      if (!HW) {
+        try { HW = await loadWriter(); } catch (e) { $('#pad').innerHTML = `<p class="muted" style="padding:12px">${esc(e.message)}</p>`; return; }
+      }
+      if (!$('#pad')) return;
       $('#pad').innerHTML = '';
       writer = HW.create($('#pad'), chars[k], {
-        width: size, height: size, padding: 12,
+        width: sizeOf(), height: sizeOf(), padding: 12,
         showOutline: Boolean(S.set.writeOutline), showCharacter: false,
         strokeColor: toneColor(tones[k]), drawingColor: toneColor(tones[k]), highlightColor: '#f2b53c', outlineColor: 'rgba(120,112,106,.28)',
         drawingWidth: 26, showHintAfterMisses: 3, highlightOnComplete: true, strokeAnimationSpeed: 1.4, delayBetweenStrokes: 180,
@@ -1760,40 +1783,76 @@ function writeView(d) {
       });
       writer.quiz({
         onMistake: () => { mistakes++; },
-        onComplete: (sum) => { markChar(k, sum.totalMistakes <= 2); k++; setTimeout(nextChar, 550); },
+        onComplete: (sum) => after(sum.totalMistakes <= 2),
       });
     };
-    const markChar = (n, good) => {
-      const el = $(`#wdone [data-n="${n}"]`);
-      if (!el) return;
-      el.firstElementChild.textContent = chars[n];
-      el.firstElementChild.className = `t${tones[n] || 5}`;
-      el.classList.add(good ? 'good' : 'meh');
+    const freeChar = async () => {
+      writer = null; tries = 0; shown = false;
+      $('#pad').innerHTML = '<p class="muted" style="padding:12px">Memuat…</p>';
+      const ch = chars[k]; const at = k;
+      // A hanzi the recogniser does not know is written stroke by stroke instead.
+      const known = (await hwrLoad()) && (await hwrHas(ch));
+      if (!$('#pad') || at !== k) return;
+      if (!known) { note(`${ch} ditulis per goresan.`); strokeChar(); return; }
+      $('#wkeys').hidden = false;
+      pad = freePad($('#pad'), toneColor(tones[k]), (n) => { $('#wundo').disabled = $('#wclear').disabled = $('#wcheck').disabled = !n; });
+      pad.ghost(S.set.writeOutline ? ch : '');
+    };
+    const nextChar = () => {
+      if (!$('#pad')) return;
+      if (k >= chars.length) { wordDone(); return; }
+      if (free) freeChar(); else strokeChar();
     };
     const wordDone = () => {
-      const ok = skipped < chars.length && mistakes <= chars.length * 2;
-      results.push({ c, ok, note: ok ? '' : `${mistakes} goresan salah.` });
+      const ok = skipped < chars.length && (free ? missed === 0 && mistakes <= chars.length : mistakes <= chars.length * 2);
+      const slips = free ? `${mistakes} kali belum terbaca` : `${mistakes} goresan salah`;
+      results.push({ c, ok, note: ok ? '' : `${slips}.` });
       drillMark(c, ok);
       $('#demo').disabled = true; $('#hint').disabled = true; $('#skip').disabled = true;
+      $('#wkeys').hidden = true;
       say(c.h, c.p);
-      $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? (mistakes ? `Bagus! ${mistakes} goresan salah.` : 'Sempurna!') : `${mistakes} goresan salah. Silakan coba lagi nanti.`}
+      $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? (mistakes ? `Bagus! ${slips}.` : 'Sempurna!') : `${slips}. Silakan coba lagi nanti.`}
         <span class="ans"><span class="hz" style="font-size:22px">${hz(c)}</span> ${py(c.p)}: ${esc(c.m)}</span></div>
         <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>`;
       $('#cont').addEventListener('click', () => { i++; ask1(); });
       $('#cont').focus();
     };
+    $('#wundo').addEventListener('click', () => pad?.undo());
+    $('#wclear').addEventListener('click', () => pad?.clear());
+    $('#wcheck').addEventListener('click', async () => {
+      if (!pad?.strokes.length) return;
+      const ch = chars[k]; const at = k;
+      $('#wcheck').disabled = true;
+      const got = await hwrLookup(pad.strokes.map((st) => st.slice()));
+      if (at !== k || !$('#pad')) return;
+      $('#wcheck').disabled = false;
+      const rank = got.indexOf(ch);
+      // The best guess, or one of the next two (a near tie between look-alikes such as 己 and 已).
+      if (rank >= 0 && rank < 3) {
+        note(rank ? `Benar. (Mirip juga dengan ${got[0]}.)` : 'Benar.');
+        $('#wcheck').disabled = true; pad = null;
+        after(!shown && tries <= 1);
+        return;
+      }
+      tries++; mistakes++;
+      if (tries >= 3 && !shown) { shown = true; pad.ghost(ch); note(`Terbaca sebagai ${got[0] || '?'}. Ikuti bayangannya, lalu periksa lagi.`); }
+      else note(`Terbaca sebagai ${got[0] || '?'}. Coba lagi.`);
+    });
     $('#demo').addEventListener('click', () => {
+      if (pad) { if (!shown) { shown = true; mistakes++; } pad.ghost(chars[k]); return; }
       if (!writer) return;
       mistakes += 1; // watching the answer counts as one slip
       writer.cancelQuiz();
-      writer.animateCharacter({ onComplete: () => { writer.hideCharacter(); writer.quiz({ onMistake: () => { mistakes++; }, onComplete: (sum) => { markChar(k, false); k++; setTimeout(nextChar, 550); } }); } });
+      writer.animateCharacter({ onComplete: () => { writer.hideCharacter(); writer.quiz({ onMistake: () => { mistakes++; }, onComplete: () => after(false) }); } });
     });
     $('#hint').addEventListener('click', () => {
       S.set.writeOutline = !S.set.writeOutline; save();
       $('#hint').setAttribute('aria-pressed', String(S.set.writeOutline));
-      if (S.set.writeOutline) writer?.showOutline(); else writer?.hideOutline();
+      if (pad) pad.ghost(S.set.writeOutline || shown ? chars[k] : '');
+      else if (S.set.writeOutline) writer?.showOutline(); else writer?.hideOutline();
     });
-    $('#skip').addEventListener('click', () => { writer?.cancelQuiz(); mistakes += 3; markChar(k, false); k++; nextChar(); });
+    $('#skip').addEventListener('click', () => { writer?.cancelQuiz(); writer = null; pad = null; mistakes += 3; skipped += free ? 1 : 0; markChar(k, false); k++; nextChar(); });
+    note('');
     nextChar();
   };
   app.innerHTML = `${top(d.title, { kicker: 'Tulis', back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
@@ -2653,12 +2712,89 @@ async function hwrLoad() {
   if (r) { if (r.ok) return true; hwrWorker?.terminate?.(); hwrWorker = false; }
   return hwrLocalLoad();
 }
+/** Whether a character can be recognised (has a stroke template). */
+async function hwrHas(ch) {
+  const r = hwrWorker ? await hwrAsk({ has: ch }) : null;
+  if (r) return Boolean(r.ok);
+  return (await hwrLocalLoad()) && HWR.some((t) => t.ch === ch);
+}
 /** The best-matching characters for a drawing, best first. */
 async function hwrLookup(strokes) {
   const r = hwrWorker ? await hwrAsk({ strokes }) : null;
   if (r?.chars) return r.chars;
   if (await hwrLocalLoad()) return recognize(HWR, strokes, 12);
   return [];
+}
+
+/**
+ * A square pad for writing one hanzi freely (Tulis, mode Bebas), on top of the practice-square
+ * grid of `box`. `onChange(n)` gets the number of strokes after each change. Returns the strokes
+ * (points in units of the pad's side) and undo / clear / ghost(ch): ghost draws the answer faintly
+ * under the ink, '' hides it.
+ */
+function freePad(box, color, onChange) {
+  box.innerHTML = '<canvas class="fpad" aria-label="Papan untuk menulis hanzi dengan jari atau mouse"></canvas>';
+  const cv = box.firstElementChild;
+  const strokes = [];
+  let cur = null; let shade = ''; let painted = 0; let frame = 0;
+  const css = getComputedStyle(document.documentElement);
+  const font = css.getPropertyValue('--hz').trim() || 'serif';
+  const line = (g, st, from) => {
+    const W = cv.width;
+    g.strokeStyle = color || css.getPropertyValue('--ink').trim() || '#1d1715';
+    g.lineWidth = W / 22; g.lineCap = 'round'; g.lineJoin = 'round';
+    g.beginPath();
+    g.moveTo(st[from][0] * W, st[from][1] * W);
+    for (let j = from + 1; j < st.length; j++) g.lineTo(st[j][0] * W, st[j][1] * W);
+    if (st.length === 1) g.lineTo(st[0][0] * W + 0.1, st[0][1] * W);
+    g.stroke();
+  };
+  const draw = () => {
+    const g = cv.getContext('2d'); const W = cv.width;
+    g.clearRect(0, 0, W, W);
+    if (shade) {
+      g.fillStyle = 'rgba(120,112,106,.28)';
+      g.font = `${Math.round(W * 0.8)}px ${font}`;
+      g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillText(shade, W / 2, W * 0.53);
+    }
+    for (const st of cur ? [...strokes, cur] : strokes) line(g, st, 0);
+    painted = cur ? cur.length : 0;
+  };
+  const size = () => {
+    const w = Math.round(cv.clientWidth * (window.devicePixelRatio || 1));
+    if (w && w !== cv.width) { cv.width = cv.height = w; draw(); }
+  };
+  const changed = () => { draw(); onChange?.(strokes.length); };
+  const at = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.width]; };
+  cv.addEventListener('pointerdown', (e) => {
+    if (e.button > 0) return;
+    e.preventDefault();
+    cv.setPointerCapture(e.pointerId);
+    cur = [at(e)];
+    draw();
+  });
+  cv.addEventListener('pointermove', (e) => {
+    if (!cur) return;
+    for (const ev of e.getCoalescedEvents?.() || [e]) cur.push(at(ev));
+    frame ||= requestAnimationFrame(() => {
+      frame = 0;
+      if (!cur || cur.length <= painted) return;
+      line(cv.getContext('2d'), cur, Math.max(0, painted - 1));
+      painted = cur.length;
+    });
+  });
+  const end = () => { if (!cur) return; strokes.push(cur); cur = null; changed(); };
+  cv.addEventListener('pointerup', end);
+  cv.addEventListener('pointercancel', end);
+  new ResizeObserver(() => { if (cv.isConnected) size(); }).observe(cv);
+  size();
+  return {
+    strokes,
+    undo: () => { strokes.pop(); changed(); },
+    clear: () => { strokes.length = 0; changed(); },
+    ghost: (ch) => { shade = ch || ''; draw(); },
+  };
 }
 
 /**
