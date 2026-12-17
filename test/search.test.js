@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { searchWords, idRoots, wordsWithChar, plainPy, levelOf } from '../web/lib/search.js';
+import { searchWords, prepareSearch, idRoots, wordsWithChar, plainPy, levelOf } from '../web/lib/search.js';
 
 const W = [
   { h: '学习', p: 'xuéxí', m: 'belajar', deck: 'hsk1-10' },
@@ -89,4 +89,25 @@ test('Indonesian root words: menunggu, tunggu and penantian-style forms find eac
   assert.deepEqual(hs('menunggu'), ['等', '等候']);
   assert.deepEqual(hs('kirim'), ['寄']);
   assert.deepEqual(hs('rah'), []);
+});
+
+test('hanzi search through the character index finds what a full scan finds', () => {
+  const words = [
+    { h: '学习', p: 'xuéxí', m: 'belajar', deck: 'hsk1-01' },
+    { h: '谢谢', p: 'xièxie', m: 'terima kasih', deck: 'hsk1-01' },
+  ];
+  const extra = [
+    { h: '学', p: 'xué', m: 'to study', i: 0 },
+    { h: '学习', p: 'xué xí', m: 'to learn', i: 1 },
+    { h: '大学', t: '大學', p: 'dà xué', m: 'university', i: 2 },
+    { h: '谢', t: '謝', p: 'xiè', m: 'to thank', i: 3 },
+    { h: '书', t: '書', p: 'shū', m: 'book', i: 4 },
+  ];
+  const before = ['学', '学习', '谢', '學', 'xue', 'book'].map((q) => searchWords(words, q, 60, extra).map((w) => w.h));
+  for (const _ of prepareSearch(words, extra)); // eslint-disable-line no-unused-vars
+  const after = ['学', '学习', '谢', '學', 'xue', 'book'].map((q) => searchWords(words, q, 60, extra).map((w) => w.h));
+  assert.deepEqual(after, before);
+  assert.deepEqual(after[0], ['学', '学习', '大学']);
+  assert.deepEqual(after[2], ['谢', '谢谢'], 'a word with the hanzi twice is listed once');
+  assert.deepEqual(after[3], ['大学'], 'traditional hanzi are indexed too');
 });

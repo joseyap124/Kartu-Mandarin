@@ -7,7 +7,7 @@ import { makeCard, makeDeck, parseImport, exportText, readBackup, starterDecks }
 import { validateDeckFile, deckFromFile, mergeDeck, plan } from './lib/sync.js';
 import { toneTargets, gradeTones, listenChoices, writableChars } from './lib/drill.js';
 import { segment } from './lib/segment.js';
-import { searchWords, wordsWithChar, wordsContaining, sentencesWith, levelOf } from './lib/search.js';
+import { searchWords, prepareSearch, wordsWithChar, wordsContaining, sentencesWith, levelOf } from './lib/search.js';
 import { parseCedict, indexCedict } from './lib/cedict.js';
 import { stamp, mergeState, toSyncFile, allLogs, deckKey } from './lib/merge.js';
 import { sentencesOf, tilesFor, orderOk, answersOf, spokenMatch, heardHan, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
@@ -2559,19 +2559,31 @@ function searchView() {
   loadCedict().then(run);
   loadTrad().then(() => { if ((tradOn() || /\p{Script=Han}/u.test(input.value))) run(); });
   run();
+  Promise.all([dictReady, loadCedict(), loadTrad()]).then(() => idleRun(warmSearch()));
   const hw = $('#hw');
   const toggle = $('#hw-toggle');
   // The pad sits at the bottom like a keyboard; tapping the text box swaps it for the keyboard.
+  // As on a phone keyboard for hanzi, the best guess for the hanzi being drawn stands in the box
+  // (and its results show) after every stroke; tapping a hanzi in the row keeps it, or swaps it.
+  let base = ''; let guess = null;
+  const soon = () => { clearTimeout(t); t = setTimeout(run, 0); }; // after the pad has painted
   const openHw = (on) => {
     hwOpen = on;
+    guess = null;
     hw.hidden = !on;
     document.body.classList.toggle('hwdock', on);
     toggle.setAttribute('aria-expanded', String(on));
     if (on) {
       input.blur();
       handwriting(hw, {
-        pick: (ch) => { input.value += ch; run(); },
-        back: () => { input.value = [...input.value].slice(0, -1).join(''); run(); },
+        preview: (ch) => {
+          if (guess === null) { if (!ch) return; base = input.value; }
+          guess = ch || null;
+          input.value = base + ch;
+          soon();
+        },
+        pick: (ch) => { input.value = (guess === null ? input.value : base) + ch; guess = null; soon(); },
+        back: () => { input.value = [...input.value].slice(0, -1).join(''); soon(); },
         keyboard: () => { openHw(false); input.focus(); },
       });
     } else hw.innerHTML = '';
@@ -2585,6 +2597,26 @@ function searchView() {
   if (hwOpen === null) hwOpen = matchMedia('(pointer: coarse)').matches;
   if (hwOpen) openHw(true);
   else if (!NATIVE || !input.value) input.focus();
+}
+
+/** Runs a generator a step at a time while the page is idle, so long set-up work never delays a tap. */
+function idleRun(gen) {
+  const later = (f) => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 3000 }) : setTimeout(f, 30));
+  const step = (dl) => {
+    const until = performance.now() + 6;
+    let r;
+    do r = gen.next(); while (!r.done && (dl && !dl.didTimeout ? dl.timeRemaining() > 2 : performance.now() < until));
+    if (!r.done) later(step);
+  };
+  later(step);
+}
+/** First-search work done ahead of time: the dictionary indexes, and the traditional-hanzi table. */
+let searchWarm = null;
+function* warmSearch() {
+  if (searchWarm === WORDS) return;
+  yield* prepareSearch(WORDS, CED);
+  if (TRAD) simplified('學');
+  searchWarm = WORDS;
 }
 
 /* ---------- search by drawing a hanzi ---------- */
@@ -2643,7 +2675,13 @@ function handwriting(box, on) {
   const cands = $('#hw-cands');
   const strokes = [];
   let cur = null;
-  const css = getComputedStyle(document.documentElement);
+  // Colours are read once (reading CSS while results are drawn would hold up the page).
+  let pal = null;
+  const colors = () => {
+    if (pal) return pal;
+    const css = getComputedStyle(document.documentElement);
+    return (pal = { grid: css.getPropertyValue('--grid').trim() || 'rgba(200,16,46,.28)', ink: css.getPropertyValue('--ink').trim() || '#1d1715' });
+  };
   const size = () => {
     const dpr = window.devicePixelRatio || 1;
     cv.width = Math.round(cv.clientWidth * dpr); cv.height = Math.round(cv.clientHeight * dpr);
@@ -2655,7 +2693,7 @@ function handwriting(box, on) {
     const W = cv.width, H = cv.height, ox = (W - H) / 2;
     g.clearRect(0, 0, W, H);
     // guide: a square in the middle with its cross and diagonals, as on practice paper
-    g.strokeStyle = css.getPropertyValue('--grid').trim() || 'rgba(200,16,46,.28)';
+    g.strokeStyle = colors().grid;
     g.lineWidth = Math.max(1, H / 300);
     g.setLineDash([H / 60, H / 60]);
     g.beginPath();
@@ -2664,26 +2702,42 @@ function handwriting(box, on) {
     g.rect(ox, 0, H, H);
     g.stroke();
     g.setLineDash([]);
-    g.strokeStyle = css.getPropertyValue('--ink').trim() || '#1d1715';
+    for (const st of strokes.concat(cur ? [cur] : [])) line(g, st, 0);
+    painted = cur ? cur.length : 0;
+  };
+  const line = (g, st, from) => {
+    const H = cv.height;
+    g.strokeStyle = colors().ink;
     g.lineWidth = H / 30; g.lineCap = 'round'; g.lineJoin = 'round';
-    for (const st of strokes.concat(cur ? [cur] : [])) {
-      g.beginPath();
-      st.forEach(([x, y], i) => (i ? g.lineTo(x * H, y * H) : g.moveTo(x * H, y * H)));
-      if (st.length === 1) g.lineTo(st[0][0] * H + 0.1, st[0][1] * H);
-      g.stroke();
-    }
+    g.beginPath();
+    g.moveTo(st[from][0] * H, st[from][1] * H);
+    for (let i = from + 1; i < st.length; i++) g.lineTo(st[i][0] * H, st[i][1] * H);
+    if (st.length === 1) g.lineTo(st[0][0] * H + 0.1, st[0][1] * H);
+    g.stroke();
+  };
+  // While a stroke is drawn, only its new part is painted, once per frame.
+  let painted = 0; let frame = 0;
+  const paintTail = () => {
+    frame = 0;
+    if (!cur || cur.length <= painted) return;
+    line(cv.getContext('2d'), cur, Math.max(0, painted - 1));
+    painted = cur.length;
   };
   let loaded = false; let asked = 0;
   const update = async () => {
     $('#hw-undo').disabled = $('#hw-clear').disabled = !strokes.length;
     if (!loaded) return;
     const ask = ++asked;
-    if (!strokes.length) { cands.setAttribute('aria-busy', 'false'); cands.innerHTML = '<p class="muted">Gambar satu hanzi di papan.</p>'; return; }
+    if (!strokes.length) { cands.setAttribute('aria-busy', 'false'); cands.innerHTML = '<p class="muted">Gambar satu hanzi di papan.</p>'; on.preview?.(''); return; }
     cands.setAttribute('aria-busy', 'true');
     const got = await hwrLookup(strokes.map((s) => s.slice()));
     if (ask !== asked || !cv.isConnected) return; // a newer stroke is already being looked up
     cands.setAttribute('aria-busy', 'false');
-    cands.innerHTML = got.map((ch) => `<button type="button" class="hw-c hz" role="listitem" lang="zh-CN" data-ch="${esc(ch)}">${esc(ch)}</button>`).join('');
+    // With on.preview the best guess already stands in the search box (marked here); tapping a
+    // hanzi keeps it there and clears the pad for the next one.
+    const mark = on.preview ? 0 : -1;
+    cands.innerHTML = got.map((ch, i) => `<button type="button" class="hw-c hz${i === mark ? ' cur' : ''}" role="listitem" lang="zh-CN" data-ch="${esc(ch)}"${i === mark ? ' aria-current="true"' : ''}>${esc(ch)}</button>`).join('');
+    on.preview?.(got[0] || '');
   };
   const at = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.height, (e.clientY - r.top) / r.height]; };
   cv.addEventListener('pointerdown', (e) => {
@@ -2696,7 +2750,7 @@ function handwriting(box, on) {
   cv.addEventListener('pointermove', (e) => {
     if (!cur) return;
     for (const ev of e.getCoalescedEvents?.() || [e]) cur.push(at(ev));
-    draw();
+    frame ||= requestAnimationFrame(paintTail);
   });
   const end = () => {
     if (!cur) return;
@@ -2708,7 +2762,8 @@ function handwriting(box, on) {
   $('#hw-undo').addEventListener('click', () => { strokes.pop(); draw(); update(); });
   const clear = () => { strokes.length = 0; draw(); update(); };
   $('#hw-clear').addEventListener('click', clear);
-  $('#hw-back').addEventListener('click', () => on.back());
+  // Hapus takes away the hanzi being drawn, or else the last one in the box.
+  $('#hw-back').addEventListener('click', () => (strokes.length && on.preview ? clear() : on.back()));
   $('#hw-kbd').addEventListener('click', () => on.keyboard());
   cands.addEventListener('click', (e) => {
     const b = e.target.closest('.hw-c');
@@ -2716,7 +2771,7 @@ function handwriting(box, on) {
     on.pick(b.dataset.ch);
     clear();
   });
-  matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { if (cv.isConnected) draw(); });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { pal = null; if (cv.isConnected) draw(); });
   new ResizeObserver(() => { const dpr = window.devicePixelRatio || 1; if (cv.isConnected && (cv.width !== Math.round(cv.clientWidth * dpr) || cv.height !== Math.round(cv.clientHeight * dpr))) size(); }).observe(cv);
   size();
   hwrLoad().then((ok) => {

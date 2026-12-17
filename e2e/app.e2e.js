@@ -1204,7 +1204,10 @@ test('tata bahasa: list per level, a point with examples, a fill-the-gap quiz th
   await page.waitForSelector('.gpat');
   assert.ok(await page.locator('.gex li').count() >= 2);
   assert.ok(await page.locator('.gex mark.gk').count() >= 2, 'key words are marked');
-  // Tapping a word shows its meaning.
+  // Tapping a word shows its meaning. (Scroll first: the popup closes on scroll, and a scroll made
+  // by the click itself would arrive after the tap.)
+  await page.locator('.gex .w').first().scrollIntoViewIfNeeded();
+  await page.waitForTimeout(150);
   await page.locator('.gex .w').first().click();
   await page.waitForSelector('#wpop');
   await noOverflow(page);
@@ -1472,6 +1475,10 @@ test('cari dengan menggambar: Tulis opens a pad; drawn strokes suggest hanzi; pi
   const settle = () => page.waitForSelector('#hw-cands[aria-busy="false"]');
   await draw('学');
   assert.equal(await page.locator('.hw-c').first().innerText(), '学');
+  // The best guess already stands in the box, with its results, before any hanzi is tapped.
+  assert.equal(await page.inputValue('#q'), '学');
+  await page.waitForFunction(() => document.querySelector('#res .terms li .h')?.textContent === '学');
+  assert.equal(await page.locator('.hw-c.cur').innerText(), '学');
   await noOverflow(page);
   await shot(page, '66-cari-tulis');
   // Batalkan takes back one stroke at a time; 7 of 8 strokes still suggest 学 (it matches the start).
@@ -1480,12 +1487,16 @@ test('cari dengan menggambar: Tulis opens a pad; drawn strokes suggest hanzi; pi
   for (let k = 0; k < 7; k++) await page.locator('#hw-undo').click();
   assert.ok(await page.locator('#hw-undo').isDisabled());
   assert.equal(await page.locator('.hw-c').count(), 0);
+  assert.equal(await page.inputValue('#q'), '', 'no strokes, no guess in the box');
   await draw('人');
+  assert.equal(await page.inputValue('#q'), '人');
   await page.locator('#hw-clear').click();
   assert.equal(await page.locator('.hw-c').count(), 0);
+  assert.equal(await page.inputValue('#q'), '');
   await draw('习');
   await page.locator('.hw-c', { hasText: '习' }).first().click();
   await draw('学');
+  assert.equal(await page.inputValue('#q'), '习学', 'a tapped hanzi stays; the next guess follows it');
   await page.locator('.hw-c').first().click();
   assert.equal(await page.inputValue('#q'), '习学');
   assert.equal(await page.locator('.hw-c').count(), 0, 'the pad is cleared for the next hanzi');

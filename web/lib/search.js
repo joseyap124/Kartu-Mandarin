@@ -46,6 +46,54 @@ const hasTone = (s) => /[0-5]|[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]
 // HSK levels first, then the topic sets (Laboratorium, Permesinan, Chengyu), then the user's own sets.
 const level = (w) => Number(/^hsk(\d)/.exec(w.deck || '')?.[1] || (/^(lab|mesin|cy)-/.test(w.deck || '') ? 7 : 9));
 
+// A hanzi query only matches entries that hold its first character, so each list is indexed by
+// character once (simplified and traditional forms): a search then reads a few hundred entries
+// instead of all 120,000. Lists are never changed in place (the app makes a new one), so the
+// index is kept per list.
+const charIndex = new WeakMap();
+const addChars = (m, w) => {
+  for (const ch of w.t ? w.h + w.t : w.h) {
+    const a = m.get(ch);
+    if (!a) m.set(ch, [w]);
+    else if (a[a.length - 1] !== w) a.push(w); // a word with the same hanzi twice (谢谢) once
+  }
+};
+function byChar(list) {
+  let m = charIndex.get(list);
+  if (m) return m;
+  m = new Map();
+  for (const w of list) addChars(m, w);
+  charIndex.set(list, m);
+  return m;
+}
+const knownIndex = new WeakMap();
+const knownOf = (words) => {
+  let m = knownIndex.get(words);
+  if (!m) knownIndex.set(words, m = new Map(words.map((w) => [`${w.h}|${w._pp ?? (w._pp = plainPy(w.p))}`, w])));
+  return m;
+};
+/**
+ * Prepares the lists for searching ahead of time: the hanzi index, and each entry's plain pinyin
+ * and lower-case meaning, which a search would otherwise work out on its first run (about 0.2 s
+ * for 120,000 entries). A generator that yields every few thousand entries, so the app can do it
+ * in idle moments without holding up a tap.
+ */
+export function* prepareSearch(words, extra) {
+  knownOf(words);
+  for (const list of [words, extra]) {
+    if (!list || charIndex.has(list)) continue;
+    const m = new Map();
+    for (let i = 0; i < list.length; i++) {
+      const w = list[i];
+      addChars(m, w);
+      w._pp ??= plainPy(w.p);
+      w._ml ??= strip(String(w.m).toLowerCase());
+      if (i % 1000 === 999) yield;
+    }
+    if (!charIndex.has(list)) charIndex.set(list, m);
+  }
+}
+
 /**
  * words: [{ h, p, m, deck }]. Returns the best matches first: exact before prefix before
  * "contains", lower HSK levels first among equals. extra: more entries (CC-CEDICT, see cedict.js),
@@ -105,15 +153,17 @@ export function searchWords(words, query, limit = 60, extra = null) {
     return (m.match(/\p{L}{4,}/gu) || []).some((x) => sharesRoot(roots, idRoots(x))) ? 3.5 : Infinity;
   };
   const hits = [];
-  for (const w of words) {
+  const first = han ? [...q][0] : '';
+  const pool = (list) => (han ? byChar(list).get(first) || [] : list);
+  for (const w of pool(words)) {
     const sc = score(w);
     if (sc < Infinity) hits.push([sc, level(w), [...w.h].length, w]);
   }
   if (extra) {
     // A CEDICT entry for a word the app already has stands for that word: an English search
     // ("library") then finds 图书馆 with its Indonesian meaning.
-    const known = new Map(words.map((w) => [`${w.h}|${plainPy(w.p)}`, w]));
-    for (const w of extra) {
+    const known = knownOf(words);
+    for (const w of pool(extra)) {
       const sc = score(w);
       if (sc === Infinity) continue;
       const same = known.get(`${w.h}|${w._pp ?? (w._pp = plainPy(w.p))}`);
