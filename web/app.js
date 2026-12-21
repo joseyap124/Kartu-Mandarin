@@ -985,9 +985,10 @@ function flashView(d) {
     const star = `<button type="button" class="icon plain star cstar" data-cstar aria-pressed="${Boolean(c.star)}" aria-label="Bintangi kartu (S)">${icon('star', c.star)}</button>`;
     $('#stage').innerHTML = `<div class="count"><span>${st.i + 1} / ${n}</span>${tracking() ? `<span class="row"><span class="tally no" id="c-no">${st.still.size} masih dipelajari</span> · <span class="tally yes" id="c-yes">${st.known.size} sudah tahu</span></span>` : ''}</div>
       <div class="progress"><i style="width:${(st.i / n) * 100}%"></i></div>
-      <div class="card-wrap" id="wrap"><div class="card ${st.flip ? 'flip' : ''}" id="card" role="button" tabindex="0" aria-label="Balik kartu">
-        <div class="face front">${star}${sayBtn(c.h, 'icon plain say', c.p)}${front}<span class="hint">Ketuk untuk membalik kartu</span></div>
-        <div class="face back">${star}${sayBtn(c.h, 'icon plain say', c.p)}${back}</div></div></div>
+      <button type="button" class="vh-focus" id="flipb">Balik kartu (Spasi)</button>
+      <div class="card-wrap" id="wrap"><div class="card ${st.flip ? 'flip' : ''}" id="card">
+        <div class="face front"${st.flip ? ' inert' : ''}>${star}${sayBtn(c.h, 'icon plain say', c.p)}${front}<span class="hint">Ketuk untuk membalik kartu</span></div>
+        <div class="face back"${st.flip ? '' : ' inert'}>${star}${sayBtn(c.h, 'icon plain say', c.p)}${back}</div></div></div>
       ${tracking() ? `<div class="sort"><button type="button" class="btn no" id="no">Masih dipelajari</button>
         <div class="nav"><button type="button" class="icon plain" id="undo" aria-label="Batalkan (Ctrl+Z)" ${st.undo.length ? '' : 'disabled'}>${icon('undo')}</button></div>
         <button type="button" class="btn yes" id="yes">Sudah tahu</button></div>`
@@ -997,6 +998,7 @@ function flashView(d) {
     const nx = st.order[st.i + 1];
     if (nx) preloadSay(nx.h, nx.p);
     $('#card').addEventListener('click', flip);
+    $('#flipb').addEventListener('click', flip);
     $$('[data-cstar]').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); toggleStar(); }));
     $('#no')?.addEventListener('click', () => mark(false));
     $('#yes')?.addEventListener('click', () => mark(true));
@@ -1010,6 +1012,7 @@ function flashView(d) {
   const flip = () => {
     st.flip = !st.flip;
     $('#card').classList.toggle('flip', st.flip);
+    $('#card .front').inert = st.flip; $('#card .back').inert = !st.flip;
     if (S.set.autoSay && st.flip && !frontIsHanzi()) say(st.order[st.i].h, st.order[st.i].p);
   };
   const go = (step) => {
@@ -1107,6 +1110,7 @@ function flashView(d) {
     if ((e.ctrlKey || e.metaKey) && k.toLowerCase() === 'z') { e.preventDefault(); undo(); return; }
     if (e.ctrlKey || e.metaKey) return;
     const live = st.i < st.order.length;
+    if ((k === ' ' || k === 'Enter') && e.target.closest?.('button, a') && e.target.matches(':focus-visible')) return;
     if (k === ' ' || k === 'Enter' || k === 'ArrowUp' || k === 'ArrowDown') { e.preventDefault(); if (live) flip(); }
     else if (k === 'ArrowRight') { e.preventDefault(); if (tracking()) { if (live) mark(true); } else go(1); }
     else if (k === 'ArrowLeft') { e.preventDefault(); if (tracking()) { if (live) mark(false); } else go(-1); }
@@ -1739,7 +1743,7 @@ function writeView(d) {
     $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
       <div class="seg wmode" role="radiogroup" aria-label="Cara menulis">${[['', 'Per goresan'], ['1', 'Bebas']].map(([v, t]) => `<label><input type="radio" name="wmode" value="${v}" ${free === Boolean(v) ? 'checked' : ''}><span>${t}</span></label>`).join('')}</div>
       <div class="prompt"><span class="label">${free ? 'Tulis hanzi ini, lalu tekan Periksa' : 'Tulis hanzi ini goresan demi goresan'}</span>
-        <div class="pyb" style="font-size:22px;font-weight:700">${py(c.p)}</div><div class="muted" style="font-weight:600">${esc(c.m)}</div>${sayBtn(c.h, undefined, c.p)}</div>
+        <div class="row wpy"><span class="pyb" style="font-size:22px;font-weight:700">${py(c.p)}</span>${sayBtn(c.h, undefined, c.p)}</div><div class="muted" style="font-weight:600">${esc(c.m)}</div></div>
       <div class="write-done" id="wdone">${chars.map((ch, n) => `<span class="tzg sm" data-n="${n}"><span></span></span>`).join('')}</div>
       <div class="tzg writer" id="pad"></div>
       <div class="row wkeys" id="wkeys" hidden><button type="button" class="btn" id="wundo" aria-label="Batalkan goresan terakhir" disabled>${icon('undo')}<span>Goresan</span></button><button type="button" class="btn" id="wclear" aria-label="Bersihkan papan" disabled>${icon('x')}<span>Bersihkan</span></button><button type="button" class="btn primary" id="wcheck" disabled>Periksa</button></div>
@@ -2616,8 +2620,11 @@ function searchView() {
     $('#res').innerHTML = `<div class="row hist-head"><h2 class="sub">Terakhir dilihat</h2><button type="button" class="btn ghost sm" id="hist-clear">Hapus riwayat</button></div><ul class="terms">${hist.map(row).join('')}</ul>`;
     $('#hist-clear').addEventListener('click', () => { cleared = hist; histSet([]); showHist(); });
   }
-  let t = 0;
-  input.addEventListener('input', () => { S.lastQuery = input.value; clearTimeout(t); t = setTimeout(run, 120); });
+  let t = 0; let runMs = 60;
+  const timed = () => { const a = performance.now(); run(); runMs = runMs * 0.5 + (performance.now() - a) * 0.5; };
+  // The pause after a keystroke follows how long a search takes here: short on a fast phone (results
+  // as you type), longer on a slow one (no search for every letter while typing).
+  input.addEventListener('input', () => { S.lastQuery = input.value; clearTimeout(t); t = setTimeout(timed, Math.min(150, Math.max(40, runMs * 2))); });
   dictReady.then(run);
   loadCedict().then(run);
   loadTrad().then(() => { if ((tradOn() || /\p{Script=Han}/u.test(input.value))) run(); });
@@ -2803,7 +2810,7 @@ function freePad(box, color, onChange) {
  * `on.back()` deletes the last character of the query, `on.keyboard()` switches to typing.
  */
 function handwriting(box, on) {
-  box.innerHTML = `<div class="hw-cands" id="hw-cands" role="list" aria-label="Hanzi yang cocok" aria-live="polite"><p class="muted">Memuat data tulisan tangan…</p></div>
+  box.innerHTML = `<div class="hw-cands" id="hw-cands" role="group" aria-label="Hanzi yang cocok" aria-live="polite"><p class="muted">Memuat data tulisan tangan…</p></div>
     <div class="hw-body"><div class="hw-pad"><canvas id="hw-canvas" aria-label="Papan untuk menggambar satu hanzi dengan jari atau mouse"></canvas></div>
     <div class="hw-keys">
       <button type="button" class="hw-k" id="hw-undo" aria-label="Batalkan goresan terakhir" disabled>${icon('undo')}<span>Goresan</span></button>
@@ -2876,7 +2883,7 @@ function handwriting(box, on) {
     // With on.preview the best guess already stands in the search box (marked here); tapping a
     // hanzi keeps it there and clears the pad for the next one.
     const mark = on.preview ? 0 : -1;
-    cands.innerHTML = got.map((ch, i) => `<button type="button" class="hw-c hz${i === mark ? ' cur' : ''}" role="listitem" lang="zh-CN" data-ch="${esc(ch)}"${i === mark ? ' aria-current="true"' : ''}>${esc(ch)}</button>`).join('');
+    cands.innerHTML = got.map((ch, i) => `<button type="button" class="hw-c hz${i === mark ? ' cur' : ''}" lang="zh-CN" data-ch="${esc(ch)}"${i === mark ? ' aria-current="true"' : ''}>${esc(ch)}</button>`).join('');
     on.preview?.(got[0] || '');
   };
   const at = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.height, (e.clientY - r.top) / r.height]; };

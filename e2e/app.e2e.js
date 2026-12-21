@@ -250,6 +250,23 @@ test('flashcard keyboard shortcuts work like Quizlet', async () => {
   assert.match(await page.locator('.count').innerText(), /^4 \/ 30$/);
   await page.keyboard.press('ArrowLeft');
   assert.match(await page.locator('.count').innerText(), /^3 \/ 30$/);
+  // With Tab: a flip button shows on focus, and Enter on a focused button presses that button.
+  for (let k = 0; k < 15 && (await page.evaluate(() => document.activeElement.id)) !== 'flipb'; k++) await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'flipb', 'Tab reaches the flip button before the card');
+  assert.ok(await page.locator('#flipb').isVisible(), 'the flip button shows when focused');
+  await page.keyboard.press('Enter');
+  assert.ok(await page.locator('#card.flip').count(), 'Enter on Balik kartu flips');
+  assert.ok(await page.evaluate(() => document.querySelector('#card .front').inert), 'the face turned away cannot be tabbed into');
+  // The next Tab goes into the face shown; Enter there presses that button, not the card.
+  await page.keyboard.press('Tab');
+  assert.ok(await page.evaluate(() => Boolean(document.activeElement.closest('#card .back'))), 'Tab moves into the back face');
+  const starred = await page.locator('.back [data-cstar]').getAttribute('aria-pressed');
+  await page.keyboard.press('Enter');
+  assert.notEqual(await page.locator('.back [data-cstar]').getAttribute('aria-pressed'), starred, 'Enter pressed the focused star');
+  assert.ok(await page.locator('#card.flip').count(), 'and did not flip the card');
+  await page.keyboard.press('Shift+Tab');
+  await page.keyboard.press('Enter');
+  assert.equal(await page.locator('#card.flip').count(), 0, 'Balik kartu flips back');
   assert.deepEqual(errors, []);
 });
 

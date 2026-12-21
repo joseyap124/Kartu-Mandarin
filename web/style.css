@@ -931,3 +931,9 @@ html { scroll-padding-top: calc(80px + var(--top)); scroll-padding-bottom: calc(
 .row.wkeys[hidden] { display: none; }
 .wkeys .btn svg { width: 18px; height: 18px; }
 .wnote { min-height: 22px; text-align: center; font-weight: 600; color: var(--mute); margin-bottom: 6px; }
+
+/* A control for keyboards and screen readers that appears only when focused with the keyboard
+   (the flashcard's flip button: touch and mouse flip by tapping the card). */
+.vh-focus { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.vh-focus:focus-visible { position: static; width: auto; height: auto; clip-path: none; display: block; margin: 0 auto 8px; min-height: 44px; padding: 8px 16px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg); font-weight: 700; }
+.q .prompt .wpy { justify-content: center; gap: 4px; }
