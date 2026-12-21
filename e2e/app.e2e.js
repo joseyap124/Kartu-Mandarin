@@ -168,6 +168,17 @@ test('android: the back button steps back through the app and leaves only from h
 
 test('home lists the starter decks and a deck shows its cards', async () => {
   const { page, errors } = await open(360);
+  // A study mode of a set without cards shows the set's empty state instead of an empty round.
+  await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); s.decks.push({ id: 'kosong', title: 'Kosong', desc: '', cards: [], created: Date.now(), best: 0 }); localStorage.setItem('kartu-mandarin.v1', JSON.stringify(s)); });
+  await page.reload();
+  for (const m of ['flash', 'learn', 'test']) {
+    await page.goto(`${URL}#${m}/kosong`);
+    await page.waitForFunction(() => location.hash === '#deck/kosong');
+    await page.waitForSelector('text=Set ini masih kosong.');
+  }
+  await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); s.decks = s.decks.filter((d) => d.id !== 'kosong'); localStorage.setItem('kartu-mandarin.v1', JSON.stringify(s)); });
+  await page.goto(URL);
+  await page.reload();
   assert.equal(await page.locator('.tile').count(), 2);
   await noOverflow(page);
   await shot(page, '1-home');
@@ -1122,9 +1133,18 @@ test('suara: a recording heard once plays again without the network', async () =
     if (!cached) await page.waitForTimeout(100);
   }
   assert.ok(cached, 'the recording is in the audio cache');
+  // Big data fetched on demand goes to the data cache, which an app update keeps.
+  await page.evaluate(() => fetch('hwr.txt').then((r) => r.text()));
+  let kept = false;
+  for (let i = 0; i < 50 && !kept; i++) {
+    kept = await page.evaluate(async () => Boolean(await (await caches.open('kartu-mandarin-data-v1')).match('hwr.txt')));
+    if (!kept) await page.waitForTimeout(100);
+  }
+  assert.ok(kept, 'hwr.txt is in the data cache');
   await new Promise((ok) => { own.close(ok); own.closeAllConnections?.(); });
   const size = await page.evaluate(async (u) => { const r = await fetch(u); return r.ok ? (await r.blob()).size : 0; }, u);
   assert.ok(size > 1000, 'served from the cache with the server gone');
+  assert.ok(await page.evaluate(async () => (await (await fetch('hwr.txt')).text()).length > 1e6), 'handwriting data offline');
   assert.deepEqual(errors, []);
   await ctx.close();
 });
@@ -1610,7 +1630,7 @@ test('dikte dan simulasi: hanzi answers can be written on the same pad as Cari',
   const { readFileSync } = await import('node:fs');
   // Draw a hanzi from its medians on the pad (the guide square is as tall as the pad, centred).
   const draw = async (ch) => {
-    await page.waitForSelector('#hw-cands p:not(:has-text("Memuat"))', { timeout: 30000 });
+    await page.locator('#hw-cands p:not(:has-text("Memuat"))').first().waitFor({ state: 'attached', timeout: 30000 });
     const box = await page.locator('#hw-canvas').boundingBox();
     const ox = box.x + (box.width - box.height) / 2;
     for (const m of JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${ch}.json`, 'utf8')).medians) {
@@ -1619,19 +1639,19 @@ test('dikte dan simulasi: hanzi answers can be written on the same pad as Cari',
       for (const q of pts.slice(1)) await page.mouse.move(...q, { steps: 2 });
       await page.mouse.up();
     }
-    await page.waitForSelector('#hw-cands[aria-busy="false"]');
+    await page.locator('#hw-cands[aria-busy="false"]').first().waitFor({ state: 'attached' });
   };
   // Every hanzi but the last is tapped in the row; the last is left as the live guess.
   const write = async (chars) => {
     for (const [j, ch] of chars.entries()) {
       await draw(ch);
-      if (j < chars.length - 1) { await page.locator(`.hw-c[data-ch="${ch}"]`).click(); await page.waitForSelector('#hw-undo:disabled'); }
+      if (j < chars.length - 1) { await page.locator(`.hw-c[data-ch="${ch}"]`).click(); await page.locator('#hw-undo:disabled').first().waitFor({ state: 'attached' }); }
     }
   };
   await page.goto(`${URL}#dikte/1`);
-  await page.waitForSelector('#ans');
+  await page.locator('#ans').first().waitFor({ state: 'attached' });
   await page.locator('#dmode').click(); // Jawab: tulis hanzi
-  await page.waitForSelector('#dmode[aria-pressed="true"]');
+  await page.locator('#dmode[aria-pressed="true"]').first().waitFor({ state: 'attached' });
   assert.equal(await page.locator('#hw-toggle').getAttribute('aria-expanded'), 'false', 'with a mouse the keyboard comes first');
   const han = await page.evaluate(async () => {
     const all = await (await fetch('readings.json')).json();
@@ -1655,9 +1675,27 @@ test('dikte dan simulasi: hanzi answers can be written on the same pad as Cari',
   assert.match(await page.locator('#fb .feedback').innerText(), /Benar/);
   assert.ok(await page.locator('#hw').isHidden(), 'the pad goes away with the answer');
   assert.ok(!(await page.evaluate(() => document.body.classList.contains('hwdock'))));
+  // Old pads are let go: a pad for every sentence must not keep the ones before alive (a canvas is
+  // several MB on a sharp phone screen). Counted with the DevTools protocol after a garbage collection.
+  const cdp = await page.context().newCDPSession(page);
+  const canvases = async () => {
+    await cdp.send('HeapProfiler.collectGarbage');
+    const { result: proto } = await cdp.send('Runtime.evaluate', { expression: 'HTMLCanvasElement.prototype', objectGroup: 'leak' });
+    const { objects } = await cdp.send('Runtime.queryObjects', { prototypeObjectId: proto.objectId, objectGroup: 'leak' });
+    const { result } = await cdp.send('Runtime.callFunctionOn', { objectId: objects.objectId, functionDeclaration: 'function () { return this.length; }', returnByValue: true, objectGroup: 'leak' });
+    await cdp.send('Runtime.releaseObjectGroup', { objectGroup: 'leak' });
+    return result.value;
+  };
+  for (let n = 0; n < 4; n++) {
+    await page.locator('#cont').click();
+    await page.locator('#hw-canvas').waitFor();
+    await page.locator('#idk').click();
+  }
+  assert.ok(await canvases() <= 2, `old pads are not kept: ${await canvases()} canvases`);
+  await cdp.detach();
   // The next sentence opens with the pad again; tapping the box brings the keyboard back.
   await page.locator('#cont').click();
-  await page.waitForSelector('#hw-canvas');
+  await page.locator('#hw-canvas').first().waitFor({ state: 'attached' });
   await page.locator('#ans').click();
   assert.ok(await page.locator('#hw').isHidden());
   assert.equal(await page.locator('#hw-toggle').getAttribute('aria-expanded'), 'false');
@@ -1666,10 +1704,10 @@ test('dikte dan simulasi: hanzi answers can be written on the same pad as Cari',
   await page.goto(`${URL}#latihan/2`);
   await page.locator('.mockcta').click();
   await page.locator('#go').click();
-  await page.waitForSelector('.mockbar');
+  await page.locator('.mockbar').first().waitFor({ state: 'attached' });
   await page.locator('#grid').click();
   await page.locator('.qgrid').nth(2).locator('.qn').nth(5).click();
-  await page.waitForSelector('#wh');
+  await page.locator('#wh').first().waitFor({ state: 'attached' });
   const q = await page.evaluate(() => { const r = JSON.parse(localStorage.getItem('kartu-mandarin.v1')).mockRun; return { k: r.k, answer: r.mock.qs[r.k].answer }; });
   await page.locator('#hw-toggle').click();
   await write([...q.answer]);
@@ -1681,7 +1719,7 @@ test('dikte dan simulasi: hanzi answers can be written on the same pad as Cari',
   assert.ok(nav.y + nav.height <= (await page.locator('#hw').boundingBox()).y + 1, 'Berikutnya above the pad');
   await shot(page, '70-simulasi-tulis');
   await page.locator('#next').click();
-  await page.waitForSelector('#wh');
+  await page.locator('#wh').first().waitFor({ state: 'attached' });
   assert.equal(await page.inputValue('#wh'), '');
   assert.ok(await page.locator('#hw-canvas').isVisible(), 'the pad stays the way of writing');
   await page.locator('#prev').click();
@@ -1689,7 +1727,7 @@ test('dikte dan simulasi: hanzi answers can be written on the same pad as Cari',
   // A question without a hanzi box has no pad.
   await page.locator('#grid').click();
   await page.locator('.qgrid').nth(2).locator('.qn').first().click();
-  await page.waitForSelector('#build');
+  await page.locator('#build').first().waitFor({ state: 'attached' });
   assert.equal(await page.locator('#hw').count(), 0);
   assert.ok(!(await page.evaluate(() => document.body.classList.contains('hwdock'))));
   assert.equal(await page.evaluate(() => document.querySelector('.page').style.paddingBottom), '');

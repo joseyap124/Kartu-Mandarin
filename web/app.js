@@ -375,9 +375,12 @@ function route() {
   entry = history.state.k;
   if (cleanup) { cleanup(); cleanup = null; }
   if (recNow) recNow.stop();
+  hwRepaint = null;
   const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
   const deck = id && id !== 'all' ? deckById(id) : null;
   if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik', 'tb', 'tbp', 'tbq', 'pasnada', 'sandhi', 'liang'].includes(name)) { location.replace('#'); return; }
+  // A study mode of a set without cards (all deleted, or an old link) shows the set and its empty state.
+  if (deck && !deck.cards.length && ['flash', 'learn', 'test', 'match', 'listen', 'tones', 'write'].includes(name)) { location.replace(`#deck/${deck.id}`); return; }
   window.scrollTo(0, 0);
   const views = { mine: mineView, library: libraryView, deck: (d) => (d.virtual ? hardView(d) : deckView(d)), edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView, pasnada: pasnadaView, sandhi: sandhiView, liang: liangView };
   // Cari Kata keeps its query only when coming back to it (Back, or ← from a word opened from it).
@@ -2847,6 +2850,11 @@ function freePad(box, color, onChange) {
  * Candidates update after every stroke; tapping one calls `on.pick(ch)` and clears the pad.
  * `on.back()` deletes the last character of the query, `on.keyboard()` switches to typing.
  */
+// One colour-scheme listener for every pad, pointing at the newest: a listener per pad would keep
+// each old pad, its canvas (several MB on a sharp phone screen) and its page alive, as measured:
+// Dikte makes a pad for every question.
+let hwRepaint = null;
+matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => hwRepaint?.());
 function handwriting(box, on) {
   box.innerHTML = `<div class="hw-cands" id="hw-cands" role="group" aria-label="Hanzi yang cocok" aria-live="polite"><p class="muted">Memuat data tulisan tangan…</p></div>
     <div class="hw-body"><div class="hw-pad"><canvas id="hw-canvas" aria-label="Papan untuk menggambar satu hanzi dengan jari atau mouse"></canvas></div>
@@ -2956,7 +2964,7 @@ function handwriting(box, on) {
     on.pick(b.dataset.ch);
     clear();
   });
-  matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { pal = null; if (cv.isConnected) draw(); });
+  hwRepaint = () => { pal = null; if (cv.isConnected) draw(); };
   new ResizeObserver(() => { const dpr = window.devicePixelRatio || 1; if (cv.isConnected && (cv.width !== Math.round(cv.clientWidth * dpr) || cv.height !== Math.round(cv.clientHeight * dpr))) size(); }).observe(cv);
   size();
   hwrLoad().then((ok) => {
