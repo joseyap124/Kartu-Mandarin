@@ -118,7 +118,7 @@ let JCOST = new Float64Array(256);
  * Strokes are paired greedily, cheapest first. With fewer drawn strokes than template strokes, a
  * drawn stroke may also stand for two template strokes written without lifting the pen.
  */
-function charCost(drawn, tpl, m, bound) {
+function charCost(drawn, tpl, m, bound, out = null) {
   const n = drawn.length;
   const join = n < m && m === tpl.n;
   if (COST.length < n * m) COST = new Float64Array(n * m * 2);
@@ -157,6 +157,7 @@ function charCost(drawn, tpl, m, bound) {
     }
     if (bi < 0) break;
     usedI[bi] = usedJ[bj] = 1; sum += bc; pairI.push(bi); pairJ.push(bj);
+    if (out) out.push([bi, bj, bjoin ? TJ : TS]);
     if (bjoin) { usedJ[bj + 1] = 1; joins++; }
     if (sum / Math.max(n, m) >= bound) return Infinity; // already worse than the candidates kept
   }
@@ -165,6 +166,58 @@ function charCost(drawn, tpl, m, bound) {
   let inv = 0;
   for (let a = 0; a < k; a++) for (let b = 0; b < k; b++) if (pairI[a] < pairI[b] && pairJ[a] > pairJ[b]) inv++;
   return (sum + MISSING * (units - k)) / units + (k > 1 ? (ORDER * inv) / ((k * (k - 1)) / 2) : 0);
+}
+
+/** Whether drawn stroke `a` runs the other way round from stroke `j` of `b`. */
+function backwards(a, b, j) {
+  const o = j * POINTS * 2, e = o + (POINTS - 1) * 2;
+  const d = (x, y, k) => Math.hypot(x - b[k], y - b[k + 1]);
+  const l = (POINTS - 1) * 2;
+  return d(a[0], a[1], e) + d(a[l], a[l + 1], o) < d(a[0], a[1], o) + d(a[l], a[l + 1], e);
+}
+/** Length of stroke `j` of `b`, from its first point to its last (1 = the character's size). */
+const span = (b, j) => { const o = j * POINTS * 2, e = o + (POINTS - 1) * 2; return Math.hypot(b[e] - b[o], b[e + 1] - b[o + 1]); };
+// Strokes shorter than this (dots, short ticks) have no clear direction to check.
+const LONG = 0.25;
+// Swapping two pairs that costs less than this is a tie, not a stroke written out of order.
+const SAME = 0.03; // measured: no false alarms on neat or average synthetic drawings, 0.3% on sloppy ones
+const byChar = new WeakMap();
+
+/**
+ * How a drawing of `ch` was written: `order` counts drawn strokes that come after a stroke which
+ * belongs later in the character, `reversed` counts long strokes drawn the wrong way round.
+ * Strokes are paired as recognize() pairs them. null when `ch` has no template.
+ */
+export function strokeCheck(templates, strokes, ch) {
+  let map = byChar.get(templates);
+  if (!map) byChar.set(templates, (map = new Map(templates.map((t) => [t.ch, t]))));
+  const tpl = map.get(ch);
+  const drawn = strokes.filter((st) => st.length).map((st) => resample(st));
+  if (!tpl || !drawn.length) return null;
+  const norm = normalize(drawn);
+  const pairs = [];
+  if (charCost(norm, tpl, tpl.n, Infinity, pairs) === Infinity) return null;
+  pairs.sort((x, y) => x[0] - y[0]);
+  // Two strokes that fit each other's place about as well (two parallel lines close together) are
+  // paired the way that keeps the drawn order: neither pairing is clearly right, so no complaint.
+  const m = tpl.n;
+  const cost = (i, j, b) => (b === TS ? COST[i * m + j] : Infinity);
+  for (let changed = true; changed;) {
+    changed = false;
+    for (let a = 0; a + 1 < pairs.length; a++) {
+      for (let c = a + 1; c < pairs.length; c++) {
+        const [ia, ja, ba] = pairs[a], [ic, jc, bc] = pairs[c];
+        if (ja < jc || ba !== TS || bc !== TS) continue;
+        if (cost(ia, jc, ba) + cost(ic, ja, bc) - cost(ia, ja, ba) - cost(ic, jc, bc) < SAME) { pairs[a][1] = jc; pairs[c][1] = ja; changed = true; }
+      }
+    }
+  }
+  let order = 0, last = -1, reversed = 0;
+  for (const [i, j, b] of pairs) {
+    if (j < last) order++; else last = j;
+    if (span(b, j) > LONG && backwards(norm[i], b, j)) reversed++;
+  }
+  return { order, reversed };
 }
 
 /**

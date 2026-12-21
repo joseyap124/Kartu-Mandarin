@@ -24,7 +24,7 @@ import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PC
 import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
 import { buildLevelMix, afterLevel, levelStep, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
-import { parseTemplates, recognize } from './lib/hwr.js';
+import { parseTemplates, recognize, strokeCheck } from './lib/hwr.js';
 
 const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
@@ -32,6 +32,8 @@ const REMOTE = 'https://raw.githubusercontent.com/joseyap124/Kartu-Mandarin/main
 const NATIVE = Boolean(window.Capacitor?.isNativePlatform?.());
 window.__androidBack = () => androidBack(); // for tests: what the Android back button would do
 const Plugins = window.Capacitor?.Plugins ?? {};
+// Which build this is: scripts/build.js writes { commit, date } here. null when served straight from web/.
+const BUILD = null;
 const app = document.getElementById('app');
 
 /* ---------- state ---------- */
@@ -1827,13 +1829,16 @@ function writeView(d) {
       if (!pad?.strokes.length) return;
       const ch = chars[k]; const at = k;
       $('#wcheck').disabled = true;
-      const got = await hwrLookup(pad.strokes.map((st) => st.slice()));
+      const { chars: got, check } = await hwrCheck(pad.strokes.map((st) => st.slice()), ch);
       if (at !== k || !$('#pad')) return;
       $('#wcheck').disabled = false;
       const rank = got.indexOf(ch);
       // The best guess, or one of the next two (a near tie between look-alikes such as 己 and 已).
       if (rank >= 0 && rank < 3) {
-        note(rank ? `Benar. (Mirip juga dengan ${got[0]}.)` : 'Benar.');
+        // Order and direction are only remarked on: the hanzi itself is right.
+        const how = check?.order && check?.reversed ? ` Urutan dan arah goresan ${ch} belum tepat.`
+          : check?.order ? ` Urutan goresan ${ch} belum tepat.` : check?.reversed ? ` Ada goresan ${ch} yang arahnya terbalik.` : '';
+        note(`Benar.${rank ? ` (Mirip juga dengan ${got[0]}.)` : ''}${how}`);
         $('#wcheck').disabled = true; pad = null;
         after(!shown && tries <= 1);
         return;
@@ -2718,6 +2723,13 @@ async function hwrLoad() {
   const r = await hwrAsk({ load: true });
   if (r) { if (r.ok) return true; hwrWorker?.terminate?.(); hwrWorker = false; }
   return hwrLocalLoad();
+}
+/** The best matches for a drawing of `ch`, and how it was written: { chars, check: { order, reversed } }. */
+async function hwrCheck(strokes, ch) {
+  const r = hwrWorker ? await hwrAsk({ strokes, check: ch }) : null;
+  if (r?.chars) return { chars: r.chars, check: r.check || null };
+  if (await hwrLocalLoad()) return { chars: recognize(HWR, strokes, 12), check: strokeCheck(HWR, strokes, ch) };
+  return { chars: [], check: null };
 }
 /** Whether a character can be recognised (has a stroke template). */
 async function hwrHas(ch) {
@@ -4320,6 +4332,13 @@ function bindSyncSettings(rerender) {
   });
 }
 
+// "1.0.171 · 21 Des 2026 · dd99539" in the app, "Web · 21 Des 2026 · dd99539" on the web.
+function verText(apk = '') {
+  const when = BUILD?.date ? new Date(`${BUILD.date}T12:00`).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+  const parts = [apk || (NATIVE ? '' : BUILD ? 'Web' : ''), when, BUILD?.commit || ''].filter(Boolean);
+  return parts.length ? parts.join(' · ') : 'Versi pengembangan';
+}
+
 function settingsView() {
   const s = S.set;
   // Android-style list: a section title, then one surface of rows (text on the left, control on the right).
@@ -4364,8 +4383,10 @@ function settingsView() {
       <details class="set-row"><summary>Cara lain: salin dan tempel teks</summary><p class="help">Untuk memindahkan data lewat aplikasi catatan atau chat.</p>${NATIVE ? '' : '<button type="button" class="btn" id="backup">Salin cadangan sebagai teks</button>'}<textarea id="paste" placeholder="Tempel isi cadangan di sini untuk memulihkan" style="margin-top:8px"></textarea><button type="button" class="btn" id="restore" style="margin-top:8px">Pulihkan dari teks</button></details>`)}
     ${group('Tentang', `<div class="set-row"><span class="txt"><b>Xiaoka <span class="hz" lang="zh-CN">小卡</span></b><small>${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${S.streak.best || 0} hari</small></span></div>
       ${!NATIVE && GOATCOUNTER ? tog('stats', s.stats !== false, 'Hitung kunjungan (anonim)', 'Satu hitungan setiap web dibuka, lewat GoatCounter: tanpa cookie, tanpa akun, tanpa isi kartu atau kata yang dicari. Hanya jumlah, situs asal, negara, dan jenis perangkat.') : ''}
-      <a class="set-row" href="https://github.com/joseyap124/Kartu-Mandarin" target="_blank" rel="noopener"><span class="txt"><b>Kode sumber</b><small>github.com/joseyap124/Kartu-Mandarin</small></span>${icon('right')}</a>`)}
+      <a class="set-row" href="https://github.com/joseyap124/Kartu-Mandarin" target="_blank" rel="noopener"><span class="txt"><b>Kode sumber</b><small>github.com/joseyap124/Kartu-Mandarin</small></span>${icon('right')}</a>
+      <div class="set-row"><span class="txt"><b>Versi</b><small id="ver">${verText()}</small></span></div>`)}
   </div>`;
+  if (NATIVE) Plugins.App?.getInfo?.().then((i) => { const el = $('#ver'); if (el && i?.version) el.textContent = verText(i.version); }).catch(() => {});
   document.querySelectorAll('[data-step]').forEach((b) => b.addEventListener('click', () => {
     const el = $(`#${b.dataset.step}`);
     el.value = Math.max(Number(el.min), Math.min(Number(el.max), (Number(el.value) || 0) + Number(b.dataset.by)));

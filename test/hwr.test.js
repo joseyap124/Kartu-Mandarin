@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { parseTemplates, recognize, resample, POINTS } from '../web/lib/hwr.js';
+import { parseTemplates, recognize, resample, strokeCheck, POINTS } from '../web/lib/hwr.js';
 
 const templates = parseTemplates(readFileSync(new URL('../web/hwr.txt', import.meta.url), 'utf8'));
 // The templates' own points (64 x 64 grid, y down) scaled to 1024, in the medians' y-up layout:
@@ -87,4 +87,26 @@ test('hwr: strokes written without lifting the pen (joined) are still recognized
     if (recognize(templates, s).slice(0, 5).includes(ch)) top5++;
   }
   assert.ok(top5 / N >= 0.9, `top 5: ${top5}/${N}`);
+});
+
+test('hwr: strokeCheck notices strokes out of order or backwards, not tidy or merely shaky writing', () => {
+  // y down, as drawn on screen
+  const asDrawn = (ch) => medians(ch).map((m) => m.map(([x, y]) => [x, 900 - y]));
+  let seed = 4; const rng = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const shaky = (ch) => asDrawn(ch).map((m) => m.map(([x, y]) => [x + (rng() - 0.5) * 30, y + (rng() - 0.5) * 30]));
+  for (const ch of '我你学国谢三川日') {
+    assert.deepEqual(strokeCheck(templates, asDrawn(ch), ch), { order: 0, reversed: 0 }, ch);
+    assert.deepEqual(strokeCheck(templates, shaky(ch), ch), { order: 0, reversed: 0 }, `${ch} shaky`);
+  }
+  // 十 drawn vertical first; 人 with its right stroke first.
+  const shi = asDrawn('十');
+  assert.equal(strokeCheck(templates, [shi[1], shi[0]], '十').order, 1);
+  const ren = asDrawn('人');
+  assert.equal(strokeCheck(templates, [ren[1], ren[0]], '人').order, 1);
+  // 一 drawn right to left.
+  assert.deepEqual(strokeCheck(templates, [asDrawn('一')[0].slice().reverse()], '一'), { order: 0, reversed: 1 });
+  // 三's three lines are told apart by place, so drawing the bottom one first is noticed.
+  const san = asDrawn('三');
+  assert.equal(strokeCheck(templates, [san[2], san[0], san[1]], '三').order > 0, true);
+  assert.equal(strokeCheck(templates, asDrawn('我'), '没有这个字'), null);
 });

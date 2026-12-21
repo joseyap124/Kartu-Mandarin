@@ -121,7 +121,7 @@ test('android: the back button steps back through the app and leaves only from h
   const ctx = await browser.newContext({ viewport: { width: 412, height: 860 }, hasTouch: true, isMobile: true });
   // The Android app as Capacitor shows it to the page: a native platform whose plugins answer.
   await ctx.addInitScript(() => {
-    const stub = (name) => new Proxy({}, { get: (_, k) => (k === 'addListener' ? (ev, cb) => { (window.__on ||= {})[`${name}.${ev}`] = cb; return Promise.resolve({ remove() {} }); } : k === 'exitApp' ? () => { window.__exited = true; } : () => Promise.resolve({})) });
+    const stub = (name) => new Proxy({}, { get: (_, k) => (k === 'addListener' ? (ev, cb) => { (window.__on ||= {})[`${name}.${ev}`] = cb; return Promise.resolve({ remove() {} }); } : k === 'exitApp' ? () => { window.__exited = true; } : k === 'getInfo' ? () => Promise.resolve({ version: '1.0.171' }) : () => Promise.resolve({})) });
     window.Capacitor = { isNativePlatform: () => true, getPlatform: () => 'android', Plugins: new Proxy({}, { get: (_, n) => stub(String(n)) }) };
   });
   const page = await ctx.newPage();
@@ -160,6 +160,8 @@ test('android: the back button steps back through the app and leaves only from h
   await page.goto(`${URL}#settings`);
   const label = await page.locator('label[for=remindAt] .txt').boundingBox();
   assert.ok(label.width > 80, `reminder label has room: ${label.width}`);
+  // The APK's version (versionName) under Tentang; the commit is stamped only by scripts/build.js.
+  await page.waitForFunction(() => document.querySelector('#ver')?.textContent === '1.0.171');
   assert.deepEqual(errors, []);
   await ctx.close();
 });
@@ -493,6 +495,7 @@ test('editor imports a pasted list and backup restores it', async () => {
   // Backup round trip through the paste box.
   const backup = await page.evaluate(() => JSON.stringify({ decks: JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.slice(0, 1) }));
   await page.goto(`${URL}#settings`);
+  assert.equal(await page.textContent('#ver'), 'Versi pengembangan', 'served straight from web/, no build stamp');
   await page.locator('summary', { hasText: 'Cara lain' }).click();
   await page.fill('#paste', backup);
   await page.locator('#restore').click();
@@ -684,11 +687,11 @@ test('write, mode Bebas: the whole hanzi is drawn, then read by the recogniser',
   await page.goto(`${URL}#write/${id}`);
   await page.locator('.wmode label', { hasText: 'Bebas' }).click();
   // Medians of a hanzi (1024 box, y up), drawn over the pad.
-  const draw = async (ch) => {
+  const draw = async (ch, order = null) => {
     await page.waitForSelector('#pad canvas.fpad:not([data-used])'); // the next hanzi's fresh pad
     const box = await page.locator('#pad canvas').boundingBox();
     const data = await page.evaluate((ch) => fetch(`hanzi/${ch.codePointAt(0).toString(16)}.json`).then((r) => r.json()), ch);
-    for (const m of data.medians) {
+    for (const m of order ? order.map((i) => data.medians[i]) : data.medians) {
       const pts = m.map(([x, y]) => [box.x + (x / 1024) * box.width, box.y + ((900 - y) / 1024) * box.width]);
       await page.mouse.move(...pts[0]); await page.mouse.down();
       for (const p of pts.slice(1)) await page.mouse.move(...p, { steps: 2 });
@@ -703,6 +706,7 @@ test('write, mode Bebas: the whole hanzi is drawn, then read by the recogniser',
   await page.setViewportSize({ width: 400, height: 860 });
   await page.locator('#wcheck').click();
   await page.waitForSelector('#wdone .good >> text=你');
+  assert.doesNotMatch(await page.locator('#wnote').innerText(), /Urutan|arah/, 'strokes in their order: no remark');
   // A wrong hanzi is read as what it looks like; the pad keeps it until it is cleared.
   await page.evaluate(() => { document.querySelector('#pad canvas').dataset.used = '1'; });
   await page.waitForSelector('#pad canvas.fpad:not([data-used])');
@@ -713,9 +717,10 @@ test('write, mode Bebas: the whole hanzi is drawn, then read by the recogniser',
   await page.locator('#wclear').click();
   assert.ok(await page.locator('#wcheck').isDisabled());
   await page.evaluate(() => { delete document.querySelector('#pad canvas').dataset.used; });
-  await draw('好');
+  await draw('好', [3, 4, 5, 0, 1, 2]); // 子 before 女: still 好, with a remark on the order
   await page.locator('#wcheck').click();
   await page.waitForSelector('#wdone .good >> text=好');
+  await textIs(page, '#wnote', /^Benar\..*Urutan goresan 好 belum tepat\.$/);
   await page.waitForSelector('.feedback.ok');
   assert.match(await page.locator('.feedback').innerText(), /Bagus! 1 kali belum terbaca/);
   assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).set.writeFree), true, 'the choice is kept');
