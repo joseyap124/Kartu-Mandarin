@@ -1,6 +1,6 @@
 // Offline support for the web version: the app shell is cached and served cache-first,
 // then refreshed in the background so the next visit gets the newest files.
-const CACHE = 'kartu-mandarin-v78';
+const CACHE = 'kartu-mandarin-v79';
 // Recordings live in their own cache, kept across app versions (they change only with scripts/audio.js).
 const AUDIO = 'kartu-mandarin-audio-v1';
 // Big data fetched when first needed (the full dictionary, handwriting templates, stroke data) has its

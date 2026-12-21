@@ -89,6 +89,47 @@ test('hwr: strokes written without lifting the pen (joined) are still recognized
   assert.ok(top5 / N >= 0.9, `top 5: ${top5}/${N}`);
 });
 
+test('hwr: parts drawn out of proportion (a wide radical, a squeezed right side) are still recognized', () => {
+  let seed = 77;
+  const rng = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const pool = templates.slice(0, 2500);
+  // Bend each axis smoothly: u -> u + c u (1 - u) moves the middle of the character by c/4.
+  const bendAxis = (v, c) => 1024 * (v / 1024 + c * (v / 1024) * (1 - v / 1024));
+  let top1 = 0;
+  const N = 120;
+  for (let k = 0; k < N; k++) {
+    const ch = pool[Math.floor(rng() * pool.length)].ch;
+    const cx = (rng() < 0.5 ? -1 : 1) * (0.4 + rng() * 0.3), cy = (rng() - 0.5) * 0.6;
+    const s = sloppy(ch, rng).map((st) => st.map(([x, y]) => [bendAxis(x, cx), bendAxis(y, cy)]));
+    if (recognize(templates, s)[0] === ch) top1++;
+  }
+  // measured: 116/120 with the bent comparison, 101/120 without
+  assert.ok(top1 / N >= 0.92, `top 1: ${top1}/${N}`);
+});
+
+test('hwr: a real drawing of 锐 (wide 钅, 口 partly written in one go) comes first', () => {
+  // Traced from a phone screenshot of a user's drawing (pad pixels, y down). The user wrote a very
+  // wide 钅 with a long second stroke, which left 兑 squeezed into the right third of the pad.
+  const strokes = [
+    [[240, 145], [222, 175], [200, 210], [170, 260], [135, 322]],
+    [[155, 275], [200, 245], [250, 225], [300, 212], [350, 200], [400, 190], [450, 182], [500, 176], [550, 172], [590, 173], [605, 185]],
+    [[225, 362], [260, 358], [300, 350], [350, 340], [400, 328], [450, 312], [495, 296]],
+    [[225, 478], [260, 473], [300, 462], [350, 445], [400, 425], [450, 400], [490, 383]],
+    [[362, 352], [355, 400], [347, 450], [335, 500], [322, 550], [312, 600], [315, 640], [335, 660], [370, 662], [395, 650], [430, 610], [470, 568], [510, 527]],
+    [[570, 235], [610, 255], [650, 275], [700, 298]],
+    [[790, 158], [765, 190], [735, 240], [705, 295]],
+    [[578, 370], [574, 410], [576, 450], [580, 470]],
+    [[565, 355], [590, 325], [630, 305], [680, 305], [730, 325], [780, 355], [805, 385], [808, 415], [790, 432], [765, 437]],
+    [[580, 490], [620, 482], [670, 468], [718, 452]],
+    [[712, 455], [655, 462], [620, 490], [580, 525], [530, 570], [480, 620], [432, 672]],
+    [[655, 480], [658, 530], [660, 580], [663, 630], [680, 658], [720, 660], [770, 648], [805, 620], [830, 585], [840, 540], [840, 515]],
+  ];
+  assert.equal(recognize(templates, strokes)[0], '锐', 'twelve strokes');
+  // The screenshot's candidates were all 11-stroke characters: 口's first two strokes in one go.
+  const joined = [...strokes.slice(0, 7), [...strokes[7], [575, 400], [566, 360], ...strokes[8]], ...strokes.slice(9)];
+  assert.equal(recognize(templates, joined)[0], '锐', 'eleven strokes');
+});
+
 test('hwr: strokeCheck notices strokes out of order or backwards, not tidy or merely shaky writing', () => {
   // y down, as drawn on screen
   const asDrawn = (ch) => medians(ch).map((m) => m.map(([x, y]) => [x, 900 - y]));

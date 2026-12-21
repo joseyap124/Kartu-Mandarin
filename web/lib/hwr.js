@@ -88,6 +88,15 @@ const COMMON = 0.03; // tie-break towards common characters
 const PREFIX = 0.07; // a drawing that only matches the first strokes of a character ranks a bit lower
 const JOIN = 0.02; // extra cost for one drawn stroke standing for two joined template strokes
 const JOIN_GAP = 32; // how far apart (on the 64 grid) a stroke's end and the next one's start may be to be joined
+// People often get the proportions of a character's parts wrong: a wide 钅 leaves 兑 squeezed into
+// the right third. So the best SHORTLIST candidates are compared again with the drawing bent at a
+// knot (the part left of / above it stretched or squeezed, the rest the other way), costing BEND
+// per unit of shift. Measured on synthetic drawings with uneven parts: top-1 86% -> 95% (average
+// drawings), 67% -> 81% (sloppy); about the same on evenly proportioned ones.
+const SHORTLIST = 40;
+const BEND = 0.15;
+const KNOTS = [0.4, 0.5, 0.6]; // where the bend is, as a fraction of the drawing's width or height
+const SHIFTS = [-0.2, -0.1, 0.1, 0.2]; // how far the knot moves, same units
 
 /** Distance between drawn stroke `a` and stroke `j` of `b` (both normalized, POINTS points each). */
 function strokeCost(a, b, j) {
@@ -220,6 +229,20 @@ export function strokeCheck(templates, strokes, ch) {
   return { order, reversed };
 }
 
+/** The drawing with one axis (0 = x, 1 = y) bent: the part before fraction p of its extent is scaled to end at q. */
+function bend(norm, axis, p, q) {
+  let a = Infinity, b = -Infinity;
+  for (const s of norm) for (let i = axis; i < s.length; i += 2) { a = Math.min(a, s[i]); b = Math.max(b, s[i]); }
+  const w = b - a;
+  if (w < 1e-6) return null;
+  const k = a + p * w, k2 = a + q * w, lo = q / p, hi = (1 - q) / (1 - p);
+  return norm.map((s) => {
+    const f = Float32Array.from(s);
+    for (let i = axis; i < f.length; i += 2) f[i] = f[i] < k ? a + (f[i] - a) * lo : k2 + (f[i] - k) * hi;
+    return f;
+  });
+}
+
 /**
  * The characters that best match a drawing: `strokes` is a list of strokes, each a list of
  * [x, y] points in any units with y pointing down. Returns up to `limit` characters, best first:
@@ -233,6 +256,13 @@ export function recognize(templates, strokes, limit = 12) {
   const n = norm.length;
   const best = [];
   const total = templates.length;
+  const keep = Math.max(limit, SHORTLIST);
+  // The drawing against a whole template (similar stroke count) or the start of a longer one.
+  const score = (d, tpl, bound) => {
+    let cost = tpl.n <= n + 3 ? charCost(d, tpl, tpl.n, bound) : Infinity;
+    if (tpl.n > n) cost = Math.min(cost, charCost(d, tpl, n, Math.min(cost, bound) - PREFIX) + PREFIX);
+    return cost;
+  };
   // Characters with exactly as many strokes go first: they usually fill the list with good
   // candidates, so the bound gets tight early and most other characters are skipped quickly.
   const order = [];
@@ -242,14 +272,30 @@ export function recognize(templates, strokes, limit = 12) {
     const tpl = templates[rank];
     if (tpl.n < n - 2) return;
     const tie = (COMMON * rank) / total;
-    const bound = best.length === limit ? best[limit - 1][0] - tie : Infinity;
-    let cost = tpl.n <= n + 3 ? charCost(norm, tpl, tpl.n, bound) : Infinity;
-    if (tpl.n > n) cost = Math.min(cost, charCost(norm, tpl, n, Math.min(cost, bound) - PREFIX) + PREFIX);
-    cost += tie;
+    const bound = best.length === keep ? best[keep - 1][0] - tie : Infinity;
+    const cost = score(norm, tpl, bound) + tie;
     if (cost >= bound + tie) return;
-    best.push([cost, tpl.ch]);
+    best.push([cost, tpl.ch, rank]);
     best.sort((a, b) => a[0] - b[0]);
-    if (best.length > limit) best.pop();
+    if (best.length > keep) best.pop();
   });
-  return best.map(([, ch]) => ch);
+  if (n >= 2) {
+    const bent = [];
+    for (const axis of [0, 1]) for (const p of KNOTS) for (const d of SHIFTS) { const b = bend(norm, axis, p, p + d); if (b) bent.push([b, BEND * Math.abs(d)]); }
+    // Bending only lowers a cost, so a candidate that cannot beat the limit-th cost seen so far
+    // (best first) can never make the list: its comparisons stop early.
+    const seen = [];
+    for (const e of best) {
+      const tpl = templates[e[2]], tie = (COMMON * e[2]) / total;
+      for (const [b, pen] of bent) {
+        const bound = (seen.length >= limit ? Math.min(e[0], seen[limit - 1]) : e[0]) - tie - pen;
+        if (bound <= 0) continue;
+        const cost = score(b, tpl, bound) + pen + tie;
+        if (cost < e[0]) e[0] = cost;
+      }
+      seen.push(e[0]); seen.sort((a, b) => a - b);
+    }
+    best.sort((a, b) => a[0] - b[0]);
+  }
+  return best.slice(0, limit).map(([, ch]) => ch);
 }
