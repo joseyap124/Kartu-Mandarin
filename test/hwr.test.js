@@ -89,6 +89,39 @@ test('hwr: strokes written without lifting the pen (joined) are still recognized
   assert.ok(top5 / N >= 0.9, `top 5: ${top5}/${N}`);
 });
 
+test('hwr: a box drawn with its left side and top in one go (down, back up, across) is recognized', () => {
+  let seed = 8;
+  const g = () => { let u = 0; for (let i = 0; i < 6; i++) u += (seed = (seed * 16807) % 2147483647) / 2147483647; return u - 3; };
+  for (const ch of ['日', '目', '用', '同']) {
+    const s = medians(ch).map((m) => m.map(([x, y]) => [x + g() * 12, 900 - y + g() * 12]));
+    s.splice(0, 2, s[0].concat(s[1]));
+    assert.equal(recognize(templates, s)[0], ch, ch);
+  }
+});
+
+test('hwr: a stroke with a sharp turn written as two strokes (横折 as 一 then 丨) is recognized', () => {
+  let seed = 12;
+  const g = () => { let u = 0; for (let i = 0; i < 6; i++) u += (seed = (seed * 16807) % 2147483647) / 2147483647; return u - 3; };
+  const turn = (st) => { // the sharpest inner corner, if over 60 degrees
+    let at = -1, most = Math.PI / 3;
+    for (let i = 1; i + 1 < st.length; i++) {
+      const a = Math.atan2(st[i][1] - st[i - 1][1], st[i][0] - st[i - 1][0]), b = Math.atan2(st[i + 1][1] - st[i][1], st[i + 1][0] - st[i][0]);
+      const d = Math.min(Math.abs(a - b), 2 * Math.PI - Math.abs(a - b));
+      if (d > most) { most = d; at = i; }
+    }
+    return at;
+  };
+  for (const ch of ['口', '马', '门', '五', '吗', '国']) {
+    let s = medians(ch).map((m) => m.map(([x, y]) => [x, 900 - y]));
+    // split the first stroke that turns sharply
+    const k = s.findIndex((st) => turn(st) >= 0), c = turn(s[k]);
+    s.splice(k, 1, s[k].slice(0, c + 1), s[k].slice(c));
+    s = s.map((st) => st.map(([x, y]) => [x + g() * 10, y + g() * 10]));
+    assert.ok(s.length > templates.find((t) => t.ch === ch).n, `${ch} has a stroke to split`);
+    assert.equal(recognize(templates, s)[0], ch, ch);
+  }
+});
+
 test('hwr: parts drawn out of proportion (a wide radical, a squeezed right side) are still recognized', () => {
   let seed = 77;
   const rng = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);

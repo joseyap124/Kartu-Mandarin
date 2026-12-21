@@ -103,7 +103,13 @@ const ORDER = 0.08; // weight of strokes drawn in a different order
 const COMMON = 0.03; // tie-break towards common characters
 const PREFIX = 0.07; // a drawing that only matches the first strokes of a character ranks a bit lower
 const JOIN = 0.02; // extra cost for one drawn stroke standing for two joined template strokes
-const JOIN_GAP = 32; // how far apart (on the 64 grid) a stroke's end and the next one's start may be to be joined
+// How far apart (on the 64 grid) a stroke's end and the next one's start may be to be joined. Wide
+// enough for a box's left side and its top written in one go (down, back up, across: 日, 目, 用).
+const JOIN_GAP = 48;
+// Two drawn strokes standing for one template stroke (a 横折 written as 一 then 丨), when the second
+// starts within SPLIT_GAP (1 = the drawing's size) of where the first ended.
+const SPLIT = 0.02;
+const SPLIT_GAP = 0.12;
 // People often get the proportions of a character's parts wrong: a wide 钅 leaves 兑 squeezed into
 // the right third. So the best SHORTLIST candidates are compared again with the drawing bent at a
 // knot (the part left of / above it stretched or squeezed, the rest the other way), costing BEND
@@ -149,18 +155,39 @@ let TJ = new Float64Array(64 * P2), TJM = new Float64Array(64 * 2);
 
 let COST = new Float64Array(256);
 let JCOST = new Float64Array(256);
+let SCOST = new Float64Array(256);
+
+/** For each drawn stroke i whose next stroke starts about where it ends: the two as one stroke (else null). */
+function splitPairs(norm) {
+  const out = [];
+  for (let i = 0; i + 1 < norm.length; i++) {
+    const a = norm[i], b = norm[i + 1];
+    if (Math.hypot(b[0] - a[P2 - 2], b[1] - a[P2 - 1]) > SPLIT_GAP) { out.push(null); continue; }
+    const pts = [];
+    for (const st of [a, b]) for (let k = 0; k < P2; k += 2) pts.push([st[k], st[k + 1]]);
+    const f = new Float32Array(P2 + 2);
+    resample(pts).forEach(([x, y], k) => { f[k * 2] = x; f[k * 2 + 1] = y; });
+    out.push(centre(f));
+  }
+  return out;
+}
 /**
  * How unlike a template the drawing is (0 = identical), using the template's first `m` strokes.
  * Strokes are paired greedily, cheapest first. With fewer drawn strokes than template strokes, a
- * drawn stroke may also stand for two template strokes written without lifting the pen.
+ * drawn stroke may also stand for two template strokes written without lifting the pen; with more,
+ * two drawn strokes (from `drawn.split`, see splitPairs) may stand for one template stroke.
  */
 function charCost(drawn, tpl, m, bound, out = null) {
   const n = drawn.length;
   const join = n < m && m === tpl.n;
+  const split = !out && n > m && m === tpl.n ? drawn.split : null;
   if (COST.length < n * m) COST = new Float64Array(n * m * 2);
   if (join && JCOST.length < n * m) JCOST = new Float64Array(n * m * 2);
-  // A lower bound to skip hopeless templates: a drawn stroke costs at least its cheapest partner,
-  // or MISSING if left unpaired; template strokes no drawn stroke can cover cost MISSING each.
+  if (split && SCOST.length < n * m) SCOST = new Float64Array(n * m * 2);
+  let prevSplit = Infinity;
+  // A lower bound to skip hopeless templates: a drawn stroke costs at least its cheapest partner
+  // (half of a split pair's cost), or MISSING if left unpaired; template strokes no drawn stroke
+  // can cover cost MISSING each.
   let low = m > n ? MISSING * Math.max(0, m - (join ? 2 * n : n)) : 0;
   const f = tpl.frame, cx = f[(m - 1) * 3], cy = f[(m - 1) * 3 + 1], iz = f[(m - 1) * 3 + 2];
   if (TS.length < m * P2) { TS = new Float64Array(m * P2 * 2); TJ = new Float64Array(m * P2 * 2); TSM = new Float64Array(m * 4); TJM = new Float64Array(m * 4); }
@@ -175,31 +202,39 @@ function charCost(drawn, tpl, m, bound, out = null) {
         JCOST[i * m + j] = c; if (c < best) best = c;
       }
     }
+    if (split) {
+      let bs = Infinity;
+      for (let j = 0; j < m; j++) { const c = split[i] ? strokeCost(split[i], TS, j, TSM) + SPLIT : Infinity; SCOST[i * m + j] = c; if (c < bs) bs = c; }
+      best = Math.min(best, bs / 2, prevSplit / 2); prevSplit = bs;
+    }
     low += Math.min(best, MISSING);
     if (low / Math.max(n, m) >= bound) return Infinity; // the rest can only add to it
   }
   const pairI = [], pairJ = [], pairC = [];
-  let sum = 0, joins = 0;
+  let sum = 0, joins = 0, splits = 0;
   const usedI = new Uint8Array(n), usedJ = new Uint8Array(m);
   for (;;) {
-    let bi = -1, bj = -1, bc = Infinity, bjoin = false;
+    let bi = -1, bj = -1, bc = Infinity, bjoin = false, bsplit = false;
     for (let i = 0; i < n; i++) {
       if (usedI[i]) continue;
+      const sp = split && split[i] && !usedI[i + 1];
       for (let j = 0; j < m; j++) {
         if (usedJ[j]) continue;
-        if (COST[i * m + j] < bc) { bc = COST[i * m + j]; bi = i; bj = j; bjoin = false; }
-        if (join && j + 1 < m && !usedJ[j + 1] && JCOST[i * m + j] < bc) { bc = JCOST[i * m + j]; bi = i; bj = j; bjoin = true; }
+        if (COST[i * m + j] < bc) { bc = COST[i * m + j]; bi = i; bj = j; bjoin = bsplit = false; }
+        if (join && j + 1 < m && !usedJ[j + 1] && JCOST[i * m + j] < bc) { bc = JCOST[i * m + j]; bi = i; bj = j; bjoin = true; bsplit = false; }
+        if (sp && SCOST[i * m + j] < bc) { bc = SCOST[i * m + j]; bi = i; bj = j; bjoin = false; bsplit = true; }
       }
     }
     if (bi < 0) break;
-    usedI[bi] = usedJ[bj] = 1; sum += bc; pairI.push(bi); pairJ.push(bj); pairC.push(bjoin ? -1 : bc);
+    usedI[bi] = usedJ[bj] = 1; sum += bc; pairI.push(bi); pairJ.push(bj); pairC.push(bjoin || bsplit ? -1 : bc);
     if (out) out.push([bi, bj, bjoin ? TJ : TS]);
     if (bjoin) { usedJ[bj + 1] = 1; joins++; }
+    if (bsplit) { usedI[bi + 1] = 1; splits++; }
     if (sum / Math.max(n, m) >= bound) return Infinity; // already worse than the candidates kept
   }
   // Taking the cheapest pair first can leave a stroke with a poor partner because an earlier pair
   // took its own: swap two partners, or move a stroke to a template stroke left free, while that
-  // is cheaper. (Not for strokeCheck, which reads the greedy pairing.) Joined pairs stay as they are.
+  // is cheaper. (Not for strokeCheck, which reads the greedy pairing.) Joined and split pairs stay.
   if (!out) {
     for (let changed = true, round = 0; changed && round < 20; round++) {
       changed = false;
@@ -224,7 +259,7 @@ function charCost(drawn, tpl, m, bound, out = null) {
     }
   }
   const k = pairI.length;
-  const units = Math.max(n, m - joins);
+  const units = Math.max(n - splits, m - joins);
   let inv = 0;
   for (let a = 0; a < k; a++) for (let b = 0; b < k; b++) if (pairI[a] < pairI[b] && pairJ[a] > pairJ[b]) inv++;
   return (sum + MISSING * (units - k)) / units + (k > 1 ? (ORDER * inv) / ((k * (k - 1)) / 2) : 0);
@@ -306,6 +341,7 @@ export function recognize(templates, strokes, limit = 12) {
   const drawn = strokes.filter((s) => s.length).map((s) => resample(s));
   if (!drawn.length) return [];
   const norm = normalize(drawn);
+  norm.split = splitPairs(norm);
   const n = norm.length;
   const best = [];
   const total = templates.length;
@@ -334,7 +370,7 @@ export function recognize(templates, strokes, limit = 12) {
   });
   if (n >= 2) {
     const bent = [];
-    for (const axis of [0, 1]) for (const p of KNOTS) for (const d of SHIFTS) { const b = bend(norm, axis, p, p + d); if (b) bent.push([b, BEND * Math.abs(d)]); }
+    for (const axis of [0, 1]) for (const p of KNOTS) for (const d of SHIFTS) { const b = bend(norm, axis, p, p + d); if (b) { b.split = splitPairs(b); bent.push([b, BEND * Math.abs(d)]); } }
     // Bending only lowers a cost, so a candidate that cannot beat the limit-th cost seen so far
     // (best first) can never make the list: its comparisons stop early.
     const seen = [];
