@@ -27,16 +27,28 @@ export function resample(pts, n = POINTS) {
   return out;
 }
 
-/** Scales a set of strokes (arrays of POINTS points) so the whole drawing's longer side is 1, centred on 0. */
+const P2 = POINTS * 2;
+/** Stores the mean of a stroke's points after them (each stroke array has room for it). */
+function centre(f) {
+  let x = 0, y = 0;
+  for (let i = 0; i < P2; i += 2) { x += f[i]; y += f[i + 1]; }
+  f[P2] = x / POINTS; f[P2 + 1] = y / POINTS;
+  return f;
+}
+
+/**
+ * Scales a set of strokes (arrays of POINTS points) so the whole drawing's longer side is 1, centred
+ * on 0. Each stroke comes back as POINTS x, y pairs followed by the mean point.
+ */
 function normalize(strokes) {
   let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
   for (const s of strokes) for (const [x, y] of s) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
   const size = Math.max(x1 - x0, y1 - y0) || 1;
   const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
   return strokes.map((s) => {
-    const f = new Float32Array(POINTS * 2);
+    const f = new Float32Array(P2 + 2);
     s.forEach(([x, y], i) => { f[i * 2] = (x - cx) / size; f[i * 2 + 1] = (y - cy) / size; });
-    return f;
+    return centre(f);
   });
 }
 
@@ -82,7 +94,11 @@ export function parseTemplates(text) {
 }
 
 const REVERSED = 0.12; // extra cost for a stroke drawn the wrong way round
-const MISSING = 0.45; // cost of a stroke with no partner (drawn or template)
+const MISSING = 0.35; // cost of a stroke with no partner (drawn or template)
+// A stroke's shape and its place are compared apart: the shape point by point once both strokes
+// are moved onto the same mean point, the place as the distance between the mean points, weighted
+// PLACE. People draw a stroke's shape more faithfully than where it goes.
+const PLACE = 0.7;
 const ORDER = 0.08; // weight of strokes drawn in a different order
 const COMMON = 0.03; // tie-break towards common characters
 const PREFIX = 0.07; // a drawing that only matches the first strokes of a character ranks a bit lower
@@ -98,27 +114,38 @@ const BEND = 0.15;
 const KNOTS = [0.4, 0.5, 0.6]; // where the bend is, as a fraction of the drawing's width or height
 const SHIFTS = [-0.2, -0.1, 0.1, 0.2]; // how far the knot moves, same units
 
-/** Distance between drawn stroke `a` and stroke `j` of `b` (both normalized, POINTS points each). */
-function strokeCost(a, b, j) {
+/**
+ * Distance between drawn stroke `a` (normalized, with its mean point) and stroke `j` of `b` (POINTS
+ * points each, mean points in `mid`).
+ */
+function strokeCost(a, b, j, mid) {
+  const mx = a[P2] - mid[j * 2], my = a[P2 + 1] - mid[j * 2 + 1];
   let fwd = 0, rev = 0;
-  const o = j * POINTS * 2;
+  const o = j * P2;
   for (let i = 0; i < POINTS; i++) {
     const r = o + (POINTS - 1 - i) * 2;
-    const ax = a[i * 2], ay = a[i * 2 + 1];
+    const ax = a[i * 2] - mx, ay = a[i * 2 + 1] - my;
     let dx = ax - b[o + i * 2], dy = ay - b[o + i * 2 + 1];
     fwd += Math.sqrt(dx * dx + dy * dy);
     dx = ax - b[r]; dy = ay - b[r + 1];
     rev += Math.sqrt(dx * dx + dy * dy);
   }
-  return Math.min(fwd, rev + REVERSED * POINTS) / POINTS;
+  return Math.min(fwd, rev + REVERSED * POINTS) / POINTS + PLACE * Math.sqrt(mx * mx + my * my);
 }
 
-/** Copies `count` strokes of `src` into `dst`, seen in the box (cx, cy, iz). */
-function place(src, count, cx, cy, iz, dst) {
-  for (let i = 0; i < count * POINTS * 2; i += 2) { dst[i] = (src[i] - cx) * iz; dst[i + 1] = (src[i + 1] - cy) * iz; }
+/** Copies `count` strokes of `src` into `dst`, seen in the box (cx, cy, iz), and their mean points into `mid`. */
+function place(src, count, cx, cy, iz, dst, mid) {
+  for (let k = 0; k < count; k++) {
+    let sx = 0, sy = 0;
+    for (let i = k * P2; i < (k + 1) * P2; i += 2) {
+      const x = (src[i] - cx) * iz, y = (src[i + 1] - cy) * iz;
+      dst[i] = x; dst[i + 1] = y; sx += x; sy += y;
+    }
+    mid[k * 2] = sx / POINTS; mid[k * 2 + 1] = sy / POINTS;
+  }
 }
-let TS = new Float64Array(64 * POINTS * 2);
-let TJ = new Float64Array(64 * POINTS * 2);
+let TS = new Float64Array(64 * P2), TSM = new Float64Array(64 * 2);
+let TJ = new Float64Array(64 * P2), TJM = new Float64Array(64 * 2);
 
 let COST = new Float64Array(256);
 let JCOST = new Float64Array(256);
@@ -136,22 +163,22 @@ function charCost(drawn, tpl, m, bound, out = null) {
   // or MISSING if left unpaired; template strokes no drawn stroke can cover cost MISSING each.
   let low = m > n ? MISSING * Math.max(0, m - (join ? 2 * n : n)) : 0;
   const f = tpl.frame, cx = f[(m - 1) * 3], cy = f[(m - 1) * 3 + 1], iz = f[(m - 1) * 3 + 2];
-  if (TS.length < m * POINTS * 2) { TS = new Float64Array(m * POINTS * 4); TJ = new Float64Array(m * POINTS * 4); }
-  place(tpl.raw, m, cx, cy, iz, TS);
-  if (join) place(tpl.joined, m - 1, cx, cy, iz, TJ);
+  if (TS.length < m * P2) { TS = new Float64Array(m * P2 * 2); TJ = new Float64Array(m * P2 * 2); TSM = new Float64Array(m * 4); TJM = new Float64Array(m * 4); }
+  place(tpl.raw, m, cx, cy, iz, TS, TSM);
+  if (join) place(tpl.joined, m - 1, cx, cy, iz, TJ, TJM);
   for (let i = 0; i < n; i++) {
     let best = Infinity;
-    for (let j = 0; j < m; j++) { const c = strokeCost(drawn[i], TS, j); COST[i * m + j] = c; if (c < best) best = c; }
+    for (let j = 0; j < m; j++) { const c = strokeCost(drawn[i], TS, j, TSM); COST[i * m + j] = c; if (c < best) best = c; }
     if (join) {
       for (let j = 0; j + 1 < m; j++) {
-        const c = tpl.joinable[j] ? strokeCost(drawn[i], TJ, j) + JOIN : Infinity;
+        const c = tpl.joinable[j] ? strokeCost(drawn[i], TJ, j, TJM) + JOIN : Infinity;
         JCOST[i * m + j] = c; if (c < best) best = c;
       }
     }
     low += Math.min(best, MISSING);
     if (low / Math.max(n, m) >= bound) return Infinity; // the rest can only add to it
   }
-  const pairI = [], pairJ = [];
+  const pairI = [], pairJ = [], pairC = [];
   let sum = 0, joins = 0;
   const usedI = new Uint8Array(n), usedJ = new Uint8Array(m);
   for (;;) {
@@ -165,10 +192,36 @@ function charCost(drawn, tpl, m, bound, out = null) {
       }
     }
     if (bi < 0) break;
-    usedI[bi] = usedJ[bj] = 1; sum += bc; pairI.push(bi); pairJ.push(bj);
+    usedI[bi] = usedJ[bj] = 1; sum += bc; pairI.push(bi); pairJ.push(bj); pairC.push(bjoin ? -1 : bc);
     if (out) out.push([bi, bj, bjoin ? TJ : TS]);
     if (bjoin) { usedJ[bj + 1] = 1; joins++; }
     if (sum / Math.max(n, m) >= bound) return Infinity; // already worse than the candidates kept
+  }
+  // Taking the cheapest pair first can leave a stroke with a poor partner because an earlier pair
+  // took its own: swap two partners, or move a stroke to a template stroke left free, while that
+  // is cheaper. (Not for strokeCheck, which reads the greedy pairing.) Joined pairs stay as they are.
+  if (!out) {
+    for (let changed = true, round = 0; changed && round < 20; round++) {
+      changed = false;
+      for (let a = 0; a < pairI.length; a++) {
+        if (pairC[a] < 0) continue;
+        const ia = pairI[a];
+        for (let b = a + 1; b < pairI.length; b++) {
+          if (pairC[b] < 0) continue;
+          const ca = COST[ia * m + pairJ[b]], cb = COST[pairI[b] * m + pairJ[a]];
+          if (ca + cb >= pairC[a] + pairC[b] - 1e-9) continue;
+          sum += ca + cb - pairC[a] - pairC[b];
+          const j = pairJ[a]; pairJ[a] = pairJ[b]; pairJ[b] = j; pairC[a] = ca; pairC[b] = cb;
+          changed = true;
+        }
+        for (let j = 0; j < m; j++) {
+          const c = COST[ia * m + j];
+          if (usedJ[j] || c >= pairC[a] - 1e-9) continue;
+          usedJ[pairJ[a]] = 0; usedJ[j] = 1; sum += c - pairC[a]; pairJ[a] = j; pairC[a] = c;
+          changed = true;
+        }
+      }
+    }
   }
   const k = pairI.length;
   const units = Math.max(n, m - joins);
@@ -232,14 +285,14 @@ export function strokeCheck(templates, strokes, ch) {
 /** The drawing with one axis (0 = x, 1 = y) bent: the part before fraction p of its extent is scaled to end at q. */
 function bend(norm, axis, p, q) {
   let a = Infinity, b = -Infinity;
-  for (const s of norm) for (let i = axis; i < s.length; i += 2) { a = Math.min(a, s[i]); b = Math.max(b, s[i]); }
+  for (const s of norm) for (let i = axis; i < P2; i += 2) { a = Math.min(a, s[i]); b = Math.max(b, s[i]); }
   const w = b - a;
   if (w < 1e-6) return null;
   const k = a + p * w, k2 = a + q * w, lo = q / p, hi = (1 - q) / (1 - p);
   return norm.map((s) => {
     const f = Float32Array.from(s);
-    for (let i = axis; i < f.length; i += 2) f[i] = f[i] < k ? a + (f[i] - a) * lo : k2 + (f[i] - k) * hi;
-    return f;
+    for (let i = axis; i < P2; i += 2) f[i] = f[i] < k ? a + (f[i] - a) * lo : k2 + (f[i] - k) * hi;
+    return centre(f);
   });
 }
 

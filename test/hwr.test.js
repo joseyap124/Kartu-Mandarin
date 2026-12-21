@@ -103,7 +103,7 @@ test('hwr: parts drawn out of proportion (a wide radical, a squeezed right side)
     const s = sloppy(ch, rng).map((st) => st.map(([x, y]) => [bendAxis(x, cx), bendAxis(y, cy)]));
     if (recognize(templates, s)[0] === ch) top1++;
   }
-  // measured: 116/120 with the bent comparison, 101/120 without
+  // measured: 119/120 now, 116/120 before shape and place were weighed apart, 101/120 without bending
   assert.ok(top1 / N >= 0.92, `top 1: ${top1}/${N}`);
 });
 
