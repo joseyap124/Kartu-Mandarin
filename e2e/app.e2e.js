@@ -128,6 +128,7 @@ test('android: the back button steps back through the app and leaves only from h
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
   await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.route('https://api.github.com/**', (r) => r.abort()); // the look-up for a newer APK
   const back = async () => {
     await page.evaluate(() => { window.__exited = false; window.__on['App.backButton'](); });
     await page.waitForTimeout(300);
@@ -162,6 +163,82 @@ test('android: the back button steps back through the app and leaves only from h
   assert.ok(label.width > 80, `reminder label has room: ${label.width}`);
   // The APK's version (versionName) under Tentang; the commit is stamped only by scripts/build.js.
   await page.waitForFunction(() => document.querySelector('#ver')?.textContent === '1.0.171');
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
+test('android: a newer APK on GitHub shows a notice on Beranda and in Pengaturan', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 360, height: 800 }, hasTouch: true, isMobile: true });
+  // The installed APK's version comes from App.getInfo(); 'test.ver' stands in for installing another one.
+  await ctx.addInitScript(() => {
+    const stub = (name) => new Proxy({}, { get: (_, k) => (k === 'addListener' ? (ev, cb) => { (window.__on ||= {})[`${name}.${ev}`] = cb; return Promise.resolve({ remove() {} }); } : k === 'getInfo' ? () => Promise.resolve({ version: localStorage.getItem('test.ver') || '1.0.171' }) : () => Promise.resolve({})) });
+    window.Capacitor = { isNativePlatform: () => true, getPlatform: () => 'android', Plugins: new Proxy({}, { get: (_, n) => stub(String(n)) }) };
+  });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  const apk = 'https://github.com/joseyap124/Kartu-Mandarin/releases/download/v1.0.999/Xiaoka-1.0.999.apk';
+  let latest = '1.0.999'; let calls = 0;
+  await page.route('https://api.github.com/**', (r) => {
+    calls++;
+    return r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({
+      tag_name: `v${latest}`, draft: false, prerelease: false, html_url: `https://github.com/joseyap124/Kartu-Mandarin/releases/tag/v${latest}`,
+      assets: [{ name: `Xiaoka-${latest}.apk`, state: 'uploaded', size: 34372041, browser_download_url: `https://github.com/joseyap124/Kartu-Mandarin/releases/download/v${latest}/Xiaoka-${latest}.apk` }] }) });
+  });
+  await page.goto(URL);
+  await skipWelcome(page);
+  await page.waitForSelector('#upd');
+  assert.match(await page.locator('#upd').innerText(), /Versi baru tersedia\s+1\.0\.999 · 34 MB/);
+  assert.equal(await page.locator('#upd a').getAttribute('href'), apk, 'one tap downloads the APK');
+  assert.equal(calls, 1);
+  await noOverflow(page);
+  // Looked up again only after some hours, also when the app comes back to the front.
+  await page.reload();
+  await page.waitForSelector('#upd');
+  await page.evaluate(() => window.__on['App.resume']());
+  await page.waitForTimeout(200);
+  assert.equal(calls, 1, 'no look-up within the hour');
+  await page.evaluate(() => { const u = JSON.parse(localStorage.getItem('kartu-mandarin.update')); u.at -= 7 * 3600_000; localStorage.setItem('kartu-mandarin.update', JSON.stringify(u)); });
+  await page.evaluate(() => window.__on['App.resume']());
+  await page.waitForFunction(() => JSON.parse(localStorage.getItem('kartu-mandarin.update')).at > Date.now() - 60_000);
+  assert.equal(calls, 2);
+  // Closed: gone for this version, also after a restart; Pengaturan still offers it.
+  await page.locator('#upd-x').click();
+  assert.equal(await page.locator('#upd').count(), 0);
+  await page.reload();
+  await page.waitForSelector('.daycard');
+  await page.waitForTimeout(300);
+  assert.equal(await page.locator('#upd').count(), 0, 'closed stays closed');
+  await page.goto(`${URL}#settings`);
+  await page.waitForSelector('#upd-act a');
+  assert.equal(await page.locator('#upd-act a').getAttribute('href'), apk);
+  assert.equal(await page.locator('#upd-state').textContent(), 'Versi 1.0.999 tersedia');
+  // A version after that one brings the notice back.
+  latest = '1.0.1000';
+  await page.evaluate(() => { const u = JSON.parse(localStorage.getItem('kartu-mandarin.update')); u.at = 0; localStorage.setItem('kartu-mandarin.update', JSON.stringify(u)); });
+  await page.goto(URL);
+  await page.reload();
+  await page.waitForSelector('#upd');
+  assert.match(await page.locator('#upd').innerText(), /1\.0\.1000/);
+  // Once it is installed: no notice, and Periksa says so.
+  await page.evaluate(() => localStorage.setItem('test.ver', '1.0.1000'));
+  await page.reload();
+  await page.waitForSelector('.daycard');
+  await page.waitForTimeout(300);
+  assert.equal(await page.locator('#upd').count(), 0, 'nothing newer than the installed APK');
+  await page.goto(`${URL}#settings`);
+  await page.locator('#upd-check').click();
+  await page.waitForFunction(() => document.querySelector('#upd-state')?.textContent === 'Sudah versi terbaru');
+  await page.unroute('https://api.github.com/**');
+  await page.route('https://api.github.com/**', (r) => r.fulfill({ status: 403, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"message":"API rate limit exceeded"}' }));
+  await page.locator('#upd-check').click();
+  await page.waitForFunction(() => /Coba lagi nanti/.test(document.querySelector('#upd-state')?.textContent));
+  await page.unroute('https://api.github.com/**');
+  await page.route('https://api.github.com/**', (r) => r.abort());
+  await page.locator('#upd-check').click();
+  await page.waitForFunction(() => /koneksi internet/.test(document.querySelector('#upd-state')?.textContent));
+  await noOverflow(page);
   assert.deepEqual(errors, []);
   await ctx.close();
 });

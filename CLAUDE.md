@@ -176,6 +176,12 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 - Tulis (`writeView`): `S.set.writeFree` memilih mode Bebas: `freePad()` (kanvas di `.tzg.writer`) + `hwrLookup`, benar bila target di 3 teratas; `hwrHas(ch)` (pesan `has` ke worker) mengalihkan hanzi tanpa template ke per goresan. e2e: tunggu `canvas.fpad:not([data-used])` sebelum menggambar hanzi berikutnya.
   Catatan urutan/arah: `hwrCheck(strokes, ch)` (pesan `check` ke worker) → `strokeCheck()` di `lib/hwr.js`: pasangan goresan dari `charCost` (greedy) diurutkan per goresan yang digambar, lalu dua pasangan ditukar bila selisih biayanya < `SAME` (0.03), supaya goresan yang mirip (三, 川) tidak dianggap terbalik. `order` = goresan yang mendahului goresan template sebelumnya; `reversed` = goresan > `LONG` (0.25) yang ujungnya terbalik. Diukur dengan gambar sintetis (bukan tulisan orang): alarm palsu 0% pada gambar rapi/sedang, 0,3% pada gambar berantakan; tukar urutan terdeteksi 98,5–100%, arah terbalik 100%. Hanya catatan, tidak pernah membuat jawaban salah.
 - Versi: `const BUILD = null;` di `web/app.js` diganti `scripts/build.js` dengan `{ commit, date }` (dari `git log -1`, cadangan `GITHUB_SHA`); build gagal bila baris itu hilang. Pengaturan → Tentang → `#ver`: di Android `Plugins.App.getInfo().version` (versionName `1.0.<run>`) + tanggal + commit; di web "Web · tanggal · commit"; dari `web/` "Versi pengembangan".
+- APK baru (Android): `checkUpdate()` di `web/app.js` + `web/lib/update.js` membaca `releases/latest` dari API GitHub
+  (tanpa token: 60 permintaan/jam per IP), otomatis paling sering tiap 6 jam (saat dibuka dan `App` `resume`), atau
+  sekarang lewat tombol Periksa di baris Versi. Hasilnya di localStorage `kartu-mandarin.update` (tidak ikut sinkron/cadangan).
+  Kartu di Beranda (di bawah `.daycard`) bisa ditutup per versi; Pengaturan tetap menawarkannya. Build lokal (`1.0.0`) tidak
+  memeriksa. Tautan hanya dipakai bila mengarah ke `github.com/joseyap124/Kartu-Mandarin/`; kalau repo atau nama APK di
+  `android.yml` berubah, ubah `RELEASES`/`OWN` di `lib/update.js`.
 - Service worker: `CACHE` (versi, dihapus saat versi naik) untuk berkas aplikasi; `AUDIO` dan `DATA` (`cedict.txt`, `hwr.txt`, `hanzi/*.json`) tetap antarversi supaya tetap ada saat luring setelah pembaruan. Install memakai `cache: 'no-cache'` agar versi baru tidak menyimpan berkas lama dari cache HTTP.
 - Kebocoran memori: jangan daftarkan pendengar global (`matchMedia`, `window`, `document`) per papan/soal tanpa melepasnya; itu menahan kanvas lama (Dikte bocor 1 kanvas per soal sampai v1.0.172, cek dengan e2e `dikte dan simulasi`). Mengukur dengan Playwright: `page.waitForSelector` dan `queryObjects` menahan elemen (handle DevTools), jadi pakai `locator().waitFor()` / `waitForFunction(() => Boolean(...))` dan `Runtime.releaseObjectGroup`, kalau tidak, ukuran terlihat bocor padahal tidak.
 - Mode belajar untuk set tanpa kartu dialihkan ke halaman set (`route()`).
@@ -224,7 +230,8 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 
 - `npm test`: tes unit (node:test).
 - `npm run test:e2e`: Playwright di Chromium. Tes ini memblokir raw.githubusercontent.com supaya
-  memakai salinan lokal.
+  memakai salinan lokal. Tes dengan Capacitor tiruan (`isNativePlatform: true`) juga harus memblokir atau menjawab
+  api.github.com, karena aplikasi Android mencari APK baru di sana.
 - Setelah mengubah daftar file di `web/`, naikkan `CACHE` di `web/sw.js`.
 
 ## Audit UI/UX (skill ui-ux-pro-max)

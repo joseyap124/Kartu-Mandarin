@@ -775,6 +775,15 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .hardrow small { display: block; font-size: 13px; color: var(--mute); }
 .hardrow > svg { width: 20px; height: 20px; color: var(--mute); }
 .hardrow .fmark { background: var(--bad); }
+/* Android: a newer APK is out (Beranda, under today's card). */
+.updcard { display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 8px 4px 8px 16px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); }
+.updcard .txt { flex: 1; display: flex; flex-direction: column; }
+.updcard b { font-size: 15px; font-weight: 700; }
+.updcard small { font-size: 13px; color: var(--mute); font-variant-numeric: tabular-nums; }
+.updcard .icon { color: var(--mute); }
+.updcard .icon:hover { background: var(--surface-2); }
+.updcard .icon svg { width: 20px; height: 20px; }
+#upd-act:empty { display: none; }
 .hardmeta { font-size: 13px !important; margin-top: 2px; }
 
 /* Home fixes: the tall home header scrolls away (only the plain headers stay on top), and sideways

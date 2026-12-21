@@ -25,6 +25,7 @@ import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
 import { buildLevelMix, afterLevel, levelStep, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
 import { parseTemplates, recognize, strokeCheck } from './lib/hwr.js';
+import { RELEASES, newer, fromRelease, checkDue, isRelease } from './lib/update.js';
 
 const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
@@ -746,6 +747,7 @@ function homeView() {
       ${explore('#stats', 'chart', 'Statistik', 'Kemajuan dan jadwal ulasan')}
     </div>
   </div>`;
+  showUpdCard();
 }
 
 /** "Set saya": every set, one tab per folder (HSK 1, HSK 2, …, Buatan sendiri), like Quizlet's library. */
@@ -4373,6 +4375,72 @@ function bindSyncSettings(rerender) {
   });
 }
 
+/* ---------- newer APK (Android) ---------- */
+
+// What GitHub last said, for this install only: { at, version, url, size, seen }. Kept apart from S,
+// so it is neither synced nor backed up. The web version needs none of this: it updates itself.
+const UPD_KEY = 'kartu-mandarin.update';
+let appVersion = null; // versionName of the installed APK (App.getInfo)
+let updBusy = null;
+function updGet() { try { return JSON.parse(localStorage.getItem(UPD_KEY) || 'null') || {}; } catch (e) { return {}; } }
+function updPut(u) { try { localStorage.setItem(UPD_KEY, JSON.stringify(u)); } catch (e) { /* asked again next time */ } }
+/** The newer release this install can update to, or null. */
+function updateReady() {
+  const u = updGet();
+  return u.url && newer(u.version, appVersion) ? u : null;
+}
+/**
+ * Asks GitHub for the newest release: at most every few hours (lib/update.js), or now with `force`
+ * (the Periksa button). Resolves to the newer release or null; rejects when GitHub cannot be reached.
+ */
+async function checkUpdate(force = false) {
+  if (!NATIVE) return null;
+  appVersion ||= (await Promise.resolve(Plugins.App?.getInfo?.()).catch(() => null))?.version || null;
+  if (!isRelease(appVersion)) return null;
+  if (!force && !checkDue(appVersion, updGet().at)) return updateReady();
+  updBusy ||= (async () => {
+    const stop = new AbortController();
+    const timer = setTimeout(() => stop.abort(), 10_000);
+    try {
+      const res = await fetch(RELEASES, { signal: stop.signal, cache: 'no-store' });
+      const got = res.ok ? fromRelease(await res.json()) : null;
+      updPut({ ...updGet(), ...got, at: Date.now() });
+      if (!res.ok) throw Object.assign(new Error(`GitHub ${res.status}`), { http: res.status }); // e.g. its hourly limit
+      return updateReady();
+    } finally { clearTimeout(timer); }
+  })().finally(() => { updBusy = null; });
+  return updBusy;
+}
+/** Beranda: a notice under today's card while a newer APK waits, until it is closed for that version. */
+function showUpdCard() {
+  const u = updateReady();
+  const day = $('.daycard');
+  if (!u || u.seen === u.version || !day || $('#upd')) return;
+  const mb = u.size ? ` · ${Math.max(1, Math.round(u.size / 1e6))} MB` : '';
+  day.insertAdjacentHTML('afterend', `<div class="updcard" id="upd"><span class="txt"><b>Versi baru tersedia</b><small>${esc(u.version)}${mb}</small></span>
+    <a class="btn sm" href="${esc(u.url)}" target="_blank" rel="noopener">Perbarui</a>
+    <button type="button" class="icon plain" id="upd-x" aria-label="Tutup pemberitahuan">${icon('x')}</button></div>`);
+  $('#upd-x').addEventListener('click', () => { updPut({ ...updGet(), seen: u.version }); $('#upd')?.remove(); });
+}
+/** Pengaturan → Tentang → Versi: the newer APK to install, or a button to look for one. */
+function drawUpdRow(note = '') {
+  const act = $('#upd-act');
+  const state = $('#upd-state');
+  if (!act || !state || !isRelease(appVersion)) return;
+  const u = updateReady();
+  state.textContent = u ? `Versi ${u.version} tersedia` : note;
+  state.hidden = !state.textContent;
+  act.innerHTML = u ? `<a class="btn sm" href="${esc(u.url)}" target="_blank" rel="noopener">Perbarui</a>` : '<button type="button" class="btn sm" id="upd-check">Periksa</button>';
+  const b = $('#upd-check');
+  b?.addEventListener('click', async () => {
+    b.disabled = true;
+    b.textContent = 'Memeriksa…';
+    let msg = '';
+    try { if (!(await checkUpdate(true))) msg = 'Sudah versi terbaru'; } catch (e) { msg = e?.http ? 'Tidak bisa memeriksa sekarang. Coba lagi nanti.' : 'Tidak bisa memeriksa. Periksa koneksi internet.'; }
+    drawUpdRow(msg);
+  });
+}
+
 // "1.0.171 · 21 Des 2026 · dd99539" in the app, "Web · 21 Des 2026 · dd99539" on the web.
 function verText(apk = '') {
   const when = BUILD?.date ? new Date(`${BUILD.date}T12:00`).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
@@ -4425,9 +4493,9 @@ function settingsView() {
     ${group('Tentang', `<div class="set-row"><span class="txt"><b>Xiaoka <span class="hz" lang="zh-CN">小卡</span></b><small>${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${S.streak.best || 0} hari</small></span></div>
       ${!NATIVE && GOATCOUNTER ? tog('stats', s.stats !== false, 'Hitung kunjungan (anonim)', 'Satu hitungan setiap web dibuka, lewat GoatCounter: tanpa cookie, tanpa akun, tanpa isi kartu atau kata yang dicari. Hanya jumlah, situs asal, negara, dan jenis perangkat.') : ''}
       <a class="set-row" href="https://github.com/joseyap124/Kartu-Mandarin" target="_blank" rel="noopener"><span class="txt"><b>Kode sumber</b><small>github.com/joseyap124/Kartu-Mandarin</small></span>${icon('right')}</a>
-      <div class="set-row"><span class="txt"><b>Versi</b><small id="ver">${verText()}</small></span></div>`)}
+      <div class="set-row"><span class="txt"><b>Versi</b><small id="ver">${verText()}</small><small id="upd-state" aria-live="polite" hidden></small></span><span id="upd-act"></span></div>`)}
   </div>`;
-  if (NATIVE) Plugins.App?.getInfo?.().then((i) => { const el = $('#ver'); if (el && i?.version) el.textContent = verText(i.version); }).catch(() => {});
+  if (NATIVE) Plugins.App?.getInfo?.().then((i) => { const el = $('#ver'); if (el && i?.version) { appVersion = i.version; el.textContent = verText(i.version); drawUpdRow(); } }).catch(() => {});
   document.querySelectorAll('[data-step]').forEach((b) => b.addEventListener('click', () => {
     const el = $(`#${b.dataset.step}`);
     el.value = Math.max(Number(el.min), Math.min(Number(el.max), (Number(el.value) || 0) + Number(b.dataset.by)));
@@ -4514,6 +4582,12 @@ dictReady.then(() => $$('[data-ex]').forEach((el) => { el.outerHTML = segment(el
   .map((x) => (x.word ? `<button type="button" class="w" data-w="${esc(x.text)}">${esc(zh(x.text))}</button>` : esc(zh(x.text)))).join(''); }));
 route();
 try { listenBack(); } catch (e) { /* the app works without it */ }
+// Android: a newer APK on GitHub shows a notice on Beranda (see checkUpdate).
+if (NATIVE) {
+  const lookUp = () => checkUpdate().then(showUpdCard).catch(() => {});
+  lookUp();
+  try { Promise.resolve(Plugins.App?.addListener?.('resume', lookUp)).catch(() => {}); } catch (e) { /* looked up again at the next start */ }
+}
 // One anonymous count per visit to the web version (see lib/stats.js); never in the Android app.
 try { countVisit({ native: NATIVE, enabled: S.set.stats !== false, dnt: navigator.doNotTrack === '1' || window.globalPrivacyControl === true }); } catch (e) { /* counting must never break the app */ }
 takeShared();

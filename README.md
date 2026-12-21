@@ -154,6 +154,8 @@ Set di `web/decks/` muncul sendiri di aplikasi. Saat dibuka dengan internet, apl
 
 Setiap kali `main` diperbarui, GitHub Actions otomatis membangun APK baru. APK itu bisa dipasang di atas versi lama tanpa kehilangan data. Aplikasi ini terpisah dari Grow, dengan ID `com.joseyap.kartumandarin`.
 
+Aplikasi memberi tahu sendiri bila ada versi baru. Paling sering sekali tiap 6 jam, aplikasi melihat Releases. Pemeriksaan juga bisa dijalankan sekarang lewat tombol **Periksa** di **Pengaturan → Tentang → Versi**. Kalau ada APK yang lebih baru, Beranda menampilkan **Versi baru tersedia** dengan tombol **Perbarui**. Tombol itu mengunduh APK lewat browser, lalu pemasangannya tetap perlu disetujui di layar Android. Aplikasi di luar Play Store memang tidak bisa memperbarui dirinya diam-diam. Versi web tidak perlu ini: ia memperbarui dirinya di latar belakang, dan versi barunya terpakai saat web dibuka berikutnya.
+
 > Data tersimpan di HP itu sendiri. Untuk pindah HP, pakai **Sinkronisasi akun Google** atau buat cadangan di **Pengaturan → Cadangan**.
 
 ## Sinkronisasi Google (penyiapan sekali)
