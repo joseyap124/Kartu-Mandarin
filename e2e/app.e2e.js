@@ -1604,6 +1604,98 @@ test('cari dengan menggambar: Tulis opens a pad; drawn strokes suggest hanzi; pi
   await page.close();
 });
 
+test('dikte dan simulasi: hanzi answers can be written on the same pad as Cari', async () => {
+  const { page, errors } = await open();
+  await stubSpeech(page);
+  const { readFileSync } = await import('node:fs');
+  // Draw a hanzi from its medians on the pad (the guide square is as tall as the pad, centred).
+  const draw = async (ch) => {
+    await page.waitForSelector('#hw-cands p:not(:has-text("Memuat"))', { timeout: 30000 });
+    const box = await page.locator('#hw-canvas').boundingBox();
+    const ox = box.x + (box.width - box.height) / 2;
+    for (const m of JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${ch}.json`, 'utf8')).medians) {
+      const pts = m.map(([x, y]) => [ox + (x / 1024) * box.height, box.y + ((900 - y) / 1024) * box.height]);
+      await page.mouse.move(...pts[0]); await page.mouse.down();
+      for (const q of pts.slice(1)) await page.mouse.move(...q, { steps: 2 });
+      await page.mouse.up();
+    }
+    await page.waitForSelector('#hw-cands[aria-busy="false"]');
+  };
+  // Every hanzi but the last is tapped in the row; the last is left as the live guess.
+  const write = async (chars) => {
+    for (const [j, ch] of chars.entries()) {
+      await draw(ch);
+      if (j < chars.length - 1) { await page.locator(`.hw-c[data-ch="${ch}"]`).click(); await page.waitForSelector('#hw-undo:disabled'); }
+    }
+  };
+  await page.goto(`${URL}#dikte/1`);
+  await page.waitForSelector('#ans');
+  await page.locator('#dmode').click(); // Jawab: tulis hanzi
+  await page.waitForSelector('#dmode[aria-pressed="true"]');
+  assert.equal(await page.locator('#hw-toggle').getAttribute('aria-expanded'), 'false', 'with a mouse the keyboard comes first');
+  const han = await page.evaluate(async () => {
+    const all = await (await fetch('readings.json')).json();
+    const hint = document.querySelector('#hinttext').textContent;
+    for (const p of all) for (const para of p.ps) for (const s of para) if (s[2] === hint) return [...s[1].map((t) => t[0]).join('')].filter((c) => /\p{Script=Han}/u.test(c));
+    return null;
+  });
+  // Type the start, write the last two hanzi by hand.
+  await page.fill('#ans', han.slice(0, -2).join(''));
+  await page.locator('#hw-toggle').click();
+  assert.equal(await page.locator('#hw-toggle').getAttribute('aria-expanded'), 'true');
+  assert.ok(await page.evaluate(() => document.body.classList.contains('hwdock')));
+  await write(han.slice(-2));
+  assert.equal(await page.inputValue('#ans'), han.join(''), 'the guess for the last hanzi already stands in the box');
+  await noOverflow(page);
+  await shot(page, '69-dikte-tulis');
+  // Periksa is scrolled up above the docked pad.
+  const chk = await page.locator('#f button.primary').boundingBox();
+  assert.ok(chk.y + chk.height <= (await page.locator('#hw').boundingBox()).y + 1, 'Periksa above the pad');
+  await page.locator('#f button.primary').click();
+  assert.match(await page.locator('#fb .feedback').innerText(), /Benar/);
+  assert.ok(await page.locator('#hw').isHidden(), 'the pad goes away with the answer');
+  assert.ok(!(await page.evaluate(() => document.body.classList.contains('hwdock'))));
+  // The next sentence opens with the pad again; tapping the box brings the keyboard back.
+  await page.locator('#cont').click();
+  await page.waitForSelector('#hw-canvas');
+  await page.locator('#ans').click();
+  assert.ok(await page.locator('#hw').isHidden());
+  assert.equal(await page.locator('#hw-toggle').getAttribute('aria-expanded'), 'false');
+
+  // Simulasi: the hanzi for a pinyin word.
+  await page.goto(`${URL}#latihan/2`);
+  await page.locator('.mockcta').click();
+  await page.locator('#go').click();
+  await page.waitForSelector('.mockbar');
+  await page.locator('#grid').click();
+  await page.locator('.qgrid').nth(2).locator('.qn').nth(5).click();
+  await page.waitForSelector('#wh');
+  const q = await page.evaluate(() => { const r = JSON.parse(localStorage.getItem('kartu-mandarin.v1')).mockRun; return { k: r.k, answer: r.mock.qs[r.k].answer }; });
+  await page.locator('#hw-toggle').click();
+  await write([...q.answer]);
+  assert.equal(await page.inputValue('#wh'), q.answer);
+  const saved = await page.evaluate((k) => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).mockRun.answers[k], q.k);
+  assert.equal(saved, q.answer, 'a written answer is kept like a typed one');
+  await noOverflow(page);
+  const nav = await page.locator('.mocknav').boundingBox();
+  assert.ok(nav.y + nav.height <= (await page.locator('#hw').boundingBox()).y + 1, 'Berikutnya above the pad');
+  await shot(page, '70-simulasi-tulis');
+  await page.locator('#next').click();
+  await page.waitForSelector('#wh');
+  assert.equal(await page.inputValue('#wh'), '');
+  assert.ok(await page.locator('#hw-canvas').isVisible(), 'the pad stays the way of writing');
+  await page.locator('#prev').click();
+  assert.equal(await page.inputValue('#wh'), q.answer);
+  // A question without a hanzi box has no pad.
+  await page.locator('#grid').click();
+  await page.locator('.qgrid').nth(2).locator('.qn').first().click();
+  await page.waitForSelector('#build');
+  assert.equal(await page.locator('#hw').count(), 0);
+  assert.ok(!(await page.evaluate(() => document.body.classList.contains('hwdock'))));
+  assert.equal(await page.evaluate(() => document.querySelector('.page').style.paddingBottom), '');
+  assert.deepEqual(errors, []);
+});
+
 test('riwayat: Cari Kata with an empty box lists the words opened lately; clearing can be taken back', async () => {
   const { page, errors } = await open();
   await page.goto(`${URL}#search`);

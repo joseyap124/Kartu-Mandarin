@@ -877,7 +877,8 @@ dialog.setpick { width: min(420px, calc(100vw - 24px)); }
 
 /* Search by drawing a hanzi */
 .qrow { display: flex; gap: 8px; }
-.qrow input { flex: 1; }
+.qrow input, .qrow textarea { flex: 1; min-width: 0; }
+.qrow.tall { align-items: flex-start; }
 .qrow .btn { flex: none; min-height: 46px; }
 .qrow .btn[aria-expanded=true] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .hw[hidden], .hw.dock[hidden] { display: none; }

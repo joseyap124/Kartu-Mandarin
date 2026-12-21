@@ -2635,43 +2635,69 @@ function searchView() {
   loadTrad().then(() => { if ((tradOn() || /\p{Script=Han}/u.test(input.value))) run(); });
   run();
   Promise.all([dictReady, loadCedict(), loadTrad()]).then(() => idleRun(warmSearch()));
+  // Each guess from the pad shows its results at once (after the pad has painted), not after the typing pause.
+  const pad = hwField(input, { change: () => { clearTimeout(t); t = setTimeout(run, 0); }, backLabel: 'Hapus huruf terakhir di kotak cari' });
+  if (!pad.open() && (!NATIVE || !input.value)) input.focus();
+}
+
+/** No docked pad on the page (before a page part that had one is drawn again). */
+function hwOff() {
+  document.body.classList.remove('hwdock');
+  const pg = app.querySelector('.page');
+  if (pg) pg.style.paddingBottom = '';
+}
+/**
+ * A box for hanzi that can also be written in by hand, as in Cari Kata: the pen button (#hw-toggle)
+ * docks the pad (#hw) at the bottom like a keyboard, and tapping the box brings the keyboard back.
+ * As on a phone keyboard for hanzi, the best guess for the hanzi being drawn stands in the box after
+ * every stroke; tapping a hanzi in the row keeps it (or swaps it) and clears the pad for the next.
+ * Whether the pad or the keyboard is used is kept for the session (hwOpen), across these boxes.
+ */
+function hwField(input, { change = () => input.dispatchEvent(new Event('input', { bubbles: true })), backLabel = 'Hapus hanzi terakhir', keep = null } = {}) {
   const hw = $('#hw');
   const toggle = $('#hw-toggle');
-  // The pad sits at the bottom like a keyboard; tapping the text box swaps it for the keyboard.
-  // As on a phone keyboard for hanzi, the best guess for the hanzi being drawn stands in the box
-  // (and its results show) after every stroke; tapping a hanzi in the row keeps it, or swaps it.
-  let base = ''; let guess = null;
-  const soon = () => { clearTimeout(t); t = setTimeout(run, 0); }; // after the pad has painted
-  const openHw = (on) => {
-    hwOpen = on;
-    guess = null;
+  let base = ''; let guess = null; let shown = false;
+  // Leave room under the page for the docked pad.
+  const padRoom = () => { const pg = app.querySelector('.page'); if (pg) pg.style.paddingBottom = shown && hw.isConnected ? `${hw.offsetHeight + 24}px` : ''; };
+  // `keep` (the row with the answer's buttons) is scrolled up above the pad when it opens.
+  const reveal = () => {
+    if (!keep?.isConnected || !shown) return;
+    const below = keep.getBoundingClientRect().bottom - (hw.getBoundingClientRect().top - 12);
+    if (below > 0) window.scrollBy(0, below);
+  };
+  const show = (on) => {
+    shown = on; guess = null;
     hw.hidden = !on;
     document.body.classList.toggle('hwdock', on);
     toggle.setAttribute('aria-expanded', String(on));
     if (on) {
       input.blur();
       handwriting(hw, {
+        backLabel,
         preview: (ch) => {
-          if (guess === null) { if (!ch) return; base = input.value; }
+          // The box was changed some other way since the last guess: guess after what it holds now.
+          if (guess === null || input.value !== base + guess) { guess = null; if (!ch) return; base = input.value; }
           guess = ch || null;
           input.value = base + ch;
-          soon();
+          change();
         },
-        pick: (ch) => { input.value = (guess === null ? input.value : base) + ch; guess = null; soon(); },
-        back: () => { input.value = [...input.value].slice(0, -1).join(''); soon(); },
-        keyboard: () => { openHw(false); input.focus(); },
+        pick: (ch) => { input.value = (guess !== null && input.value === base + guess ? base : input.value) + ch; guess = null; change(); },
+        back: () => { input.value = [...input.value].slice(0, -1).join(''); guess = null; change(); },
+        keyboard: () => { hwOpen = false; show(false); input.focus(); },
       });
     } else hw.innerHTML = '';
     padRoom();
+    reveal();
   };
-  // Leave room under the results for the docked pad.
-  const padRoom = () => { const pg = app.querySelector('.page'); if (pg) pg.style.paddingBottom = hwOpen ? `${hw.offsetHeight + 24}px` : ''; };
-  new ResizeObserver(padRoom).observe(hw);
-  toggle.addEventListener('click', () => openHw(!hwOpen));
-  input.addEventListener('focus', () => { if (hwOpen) openHw(false); });
+  // Stops once this pad has left the page: the next question's pad sets the room from then on.
+  const ro = new ResizeObserver(() => { if (hw.isConnected) padRoom(); else ro.disconnect(); });
+  ro.observe(hw);
+  toggle.addEventListener('click', () => { hwOpen = !shown; show(hwOpen); });
+  input.addEventListener('focus', () => { if (shown) { hwOpen = false; show(false); } });
   if (hwOpen === null) hwOpen = matchMedia('(pointer: coarse)').matches;
-  if (hwOpen) openHw(true);
-  else if (!NATIVE || !input.value) input.focus();
+  if (hwOpen) show(true);
+  // hide(): the box is done with (an answer was checked); the choice of pad or keyboard stays.
+  return { open: () => shown, hide: () => { if (shown) show(false); } };
 }
 
 /** Runs a generator a step at a time while the page is idle, so long set-up work never delays a tap. */
@@ -2827,7 +2853,7 @@ function handwriting(box, on) {
     <div class="hw-keys">
       <button type="button" class="hw-k" id="hw-undo" aria-label="Batalkan goresan terakhir" disabled>${icon('undo')}<span>Goresan</span></button>
       <button type="button" class="hw-k" id="hw-clear" aria-label="Bersihkan papan" disabled>${icon('x')}<span>Bersihkan</span></button>
-      <button type="button" class="hw-k" id="hw-back" aria-label="Hapus huruf terakhir di kotak cari">${icon('erase')}<span>Hapus</span></button>
+      <button type="button" class="hw-k" id="hw-back" aria-label="${esc(on.backLabel || 'Hapus huruf terakhir')}">${icon('erase')}<span>Hapus</span></button>
       <button type="button" class="hw-k" id="hw-kbd" aria-label="Ketik dengan keyboard">${icon('keyboard')}<span>Ketik</span></button>
     </div></div>`;
   const cv = $('#hw-canvas');
@@ -3141,22 +3167,25 @@ function dikteView(_, raw) {
       if (i >= qs.length) { sentDone(results, start, `#latihan/${lv}`); return; }
       const s = qs[i];
       const right = results.filter((r) => r.ok).length;
+      hwOff();
       $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
         <div class="prompt"><span class="label">Dengarkan kalimat, lalu tulis ${hzMode ? 'hanzinya' : 'pinyinnya'}</span>
           <div class="row" style="justify-content:center"><button type="button" class="btn big-say" id="play">${icon('sound')} Putar</button><button type="button" class="btn" id="slow">Pelan</button><button type="button" class="btn ghost" id="hint">Petunjuk</button></div>
           <p class="trq" id="hinttext" hidden>${esc(s.tr)}</p></div>
         <form id="f" class="field" autocomplete="off"><label for="ans">${hzMode ? 'Hanzi (tanda baca boleh diabaikan)' : `Pinyin ${S.set.strict ? 'dengan nada (angka atau tanda)' : '(nada boleh diabaikan)'}`}</label>
-          <textarea id="ans" rows="2" ${hzMode ? 'lang="zh-CN" class="hz-in"' : 'autocapitalize="off" spellcheck="false"'} placeholder="${hzMode ? 'mis. 我是学生' : S.set.strict ? 'mis. wo3 shi4 xue2sheng' : 'mis. wo shi xuesheng'}"></textarea>
+          ${hzMode ? '<div class="qrow tall">' : ''}<textarea id="ans" rows="2" ${hzMode ? 'lang="zh-CN" class="hz-in"' : 'autocapitalize="off" spellcheck="false"'} placeholder="${hzMode ? 'mis. 我是学生' : S.set.strict ? 'mis. wo3 shi4 xue2sheng' : 'mis. wo shi xuesheng'}"></textarea>${hzMode ? `<button type="button" class="btn" id="hw-toggle" aria-expanded="false" aria-controls="hw">${icon('pen')}<span>Tulis</span></button></div>` : ''}
           <div class="row"><button class="btn primary grow">Periksa</button><button type="button" class="btn ghost" id="idk">Tidak tahu</button></div></form>
-        <div id="fb"></div></div>`;
+        <div id="fb"></div></div>${hzMode ? '<div id="hw" class="hw dock" hidden></div>' : ''}`;
       $('#play').addEventListener('click', () => saySentence(s.zh, s.words));
       $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5));
       $('#hint').addEventListener('click', () => { $('#hinttext').hidden = false; $('#hint').disabled = true; });
       saySentence(s.zh, s.words);
       const input = $('#ans');
-      input.focus();
+      const pad = hzMode ? hwField(input, { backLabel: 'Hapus hanzi terakhir di kotak jawaban', keep: $('#f .row') }) : null;
+      if (!pad?.open()) input.focus();
       const finish = (ok, note) => {
         $('#f').hidden = true;
+        pad?.hide();
         results.push({ s, ok });
         studied(ok ? 1 : 0, 1); save();
         $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? 'Benar!' : 'Belum tepat.'}${note ? `<span class="ans">${esc(note)}</span>` : ''}</div>${sentAnswer(s)}
@@ -3745,16 +3774,18 @@ function mockView(_, raw) {
           <div class="bank">${left.map((t) => `<button type="button" class="wtile hz" data-w="${esc(t.w)}">${esc(t.w)}</button>`).join('')}</div>`;
       } else if (q.type === 'wh') {
         body = `<p class="sent hz" lang="zh-CN">${q.s.words.map(([w], j) => (j === q.gap ? `<span class="gap">${esc(q.pinyin)}</span>` : esc(w))).join('')}</p>
-          <div class="field"><label for="wh">Hanzi untuk <b>${esc(q.pinyin)}</b></label><input type="text" id="wh" lang="zh-CN" class="hz-in" autocomplete="off" value="${esc(a || '')}"></div>`;
+          <div class="field"><label for="wh">Hanzi untuk <b>${esc(q.pinyin)}</b></label><div class="qrow"><input type="text" id="wh" lang="zh-CN" class="hz-in" autocomplete="off" value="${esc(a || '')}"><button type="button" class="btn" id="hw-toggle" aria-expanded="false" aria-controls="hw">${icon('pen')}<span>Tulis</span></button></div></div>
+          <div id="hw" class="hw dock" hidden></div>`;
       }
       const done = qs.filter((_, j) => answered(j)).length;
+      hwOff();
       $('#stage').innerHTML = `<div class="mockbar"><span><b>${secName(q.sec)}</b> · Soal ${n} dari ${inSec.length}</span><span>${icon('chart')} ${done}/${qs.length} dijawab</span><span class="clock">Sisa <b id="clock">${clock()}</b></span></div>
         <div class="progress"><i style="width:${(done / qs.length) * 100}%"></i></div>
         <div class="q"><div class="prompt"><span class="label">${typeLabel[q.type]}</span>${audio}</div>${body}</div>
         <div class="row mocknav"><button type="button" class="btn" id="prev" ${k ? '' : 'disabled'}>${icon('left')} Sebelumnya</button><button type="button" class="btn ghost" id="grid">Daftar soal</button>${k < qs.length - 1 ? `<button type="button" class="btn primary" id="next">Berikutnya ${icon('right')}</button>` : '<button type="button" class="btn primary" id="hand">Kumpulkan</button>'}</div>
         <div id="gridbox" hidden>${['L', 'R', 'W'].filter((s) => qs.some((x) => x.sec === s)).map((s) => `<h3 class="gridh">${secName(s)}</h3><div class="qgrid">${qs.map((x, j) => (x.sec === s ? `<button type="button" class="qn${answered(j) ? ' done' : ''}${j === k ? ' now' : ''}" data-go="${j}">${qs.filter((y, i) => y.sec === s && i <= j).length}</button>` : '')).join('')}</div>`).join('')}
           <button type="button" class="btn primary wide" id="hand2" style="margin-top:12px">Kumpulkan dan nilai</button></div>`;
-      const go = (j) => { r.k = Math.max(0, Math.min(qs.length - 1, j)); keep(); draw(); window.scrollTo(0, 0); };
+      const go = (j) => { r.k = Math.max(0, Math.min(qs.length - 1, j)); keep(); window.scrollTo(0, 0); draw(); }; // draw() may scroll the buttons above the pad
       $('#prev').addEventListener('click', () => go(k - 1));
       $('#next')?.addEventListener('click', () => go(k + 1));
       $('#grid').addEventListener('click', () => { $('#gridbox').hidden = !$('#gridbox').hidden; });
@@ -3778,11 +3809,13 @@ function mockView(_, raw) {
       $$('#stage .bank .wtile').forEach((b) => b.addEventListener('click', () => { r.answers[k] = [...(Array.isArray(a) ? a : []), b.dataset.w]; keep(); draw(); }));
       $$('#build .wtile').forEach((b) => b.addEventListener('click', () => { const list = [...a]; list.splice(Number(b.dataset.j), 1); r.answers[k] = list; keep(); draw(); }));
       $('#wh')?.addEventListener('input', (e) => { r.answers[k] = e.target.value; keep(); });
+      if ($('#wh')) hwField($('#wh'), { backLabel: 'Hapus hanzi terakhir di kotak jawaban', keep: $('#stage .mocknav') });
     };
     draw();
   }
 
   function result(mock, answers, used, fresh) {
+    hwOff();
     const g = gradeMock(mock, answers);
     if (fresh) {
       const right = Object.values(g.secs).reduce((x, s) => x + s.right, 0);
