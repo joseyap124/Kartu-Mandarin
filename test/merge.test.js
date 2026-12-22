@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { stamp, mergeState, mergeDecks, toSyncFile, allLogs } from '../web/lib/merge.js';
+import { stamp, accept, adopt, bury, joinStreaks, mergeState, mergeDecks, toSyncFile, allLogs } from '../web/lib/merge.js';
+import { mergeDeck, deckFromFile } from '../web/lib/sync.js';
 
 const card = (id, extra = {}) => ({ id, h: id, p: '', m: '', reps: 0, ...extra });
 const deck = (id, cards, extra = {}) => ({ id, title: id, cards, ...extra });
@@ -44,10 +45,136 @@ test('set yang dihapus tetap terhapus, set baru dari perangkat lain masuk', () =
   assert.deepEqual(m.decks.map((d) => d.id), ['keep', 'new']);
 });
 
-test('kartu yang dihapus di perangkat yang lebih baru tidak muncul lagi', () => {
-  const a = [deck('d', [card('1', { mt: 1 })], { mt: 50 })];
-  const b = [deck('d', [card('1', { mt: 1 }), card('2', { mt: 10 }), card('3', { mt: 80 })], { mt: 20 })];
-  assert.deepEqual(mergeDecks(a, b)[0].cards.map((c) => c.id), ['1', '3']);
+// Two devices that start from the same synced decks; edit() changes one of them and saves.
+function twoDevices(decks) {
+  const make = () => { const d = clone(decks); return { decks: d, sigs: stamp(d) }; };
+  const edit = (dev, now, fn) => { fn(dev.decks); dev.sigs = stamp(dev.decks, dev.sigs, now); };
+  const sync = (dev, other) => { dev.decks = adopt(dev.decks, mergeDecks(dev.decks, clone(other.decks))); dev.sigs = stamp(dev.decks); };
+  return { phone: make(), laptop: make(), edit, sync };
+}
+const hanzi = (dev, k = 0) => dev.decks[k].cards.map((c) => c.h).join('');
+
+test('kartu yang ditambahkan di dua perangkat sebelum sinkron tidak hilang', () => {
+  const { phone, laptop, edit, sync } = twoDevices([deck('d', [card('水')])]);
+  edit(phone, 100, ([d]) => d.cards.push(card('狗')));
+  edit(laptop, 200, ([d]) => d.cards.push(card('鸟')));
+  sync(laptop, phone); sync(phone, laptop); sync(laptop, phone);
+  assert.deepEqual([...hanzi(phone)].sort(), [...'水狗鸟'].sort());
+  assert.deepEqual([...hanzi(laptop)].sort(), [...'水狗鸟'].sort());
+});
+
+test('kartu yang dihapus tidak muncul lagi, walau diulas di perangkat lain sesudahnya', () => {
+  const { phone, laptop, edit, sync } = twoDevices([deck('d', [card('水'), card('茶')])]);
+  edit(phone, 100, ([d]) => { d.cards = d.cards.filter((c) => c.h !== '茶'); });
+  edit(laptop, 200, ([d]) => { d.cards[1].reps = 1; d.cards.push(card('米')); });
+  sync(laptop, phone); sync(phone, laptop);
+  assert.equal(hanzi(phone), '水米');
+  assert.equal(hanzi(laptop), '水米');
+  // Added again on purpose: it stays.
+  edit(phone, 300, ([d]) => d.cards.push(card('茶2', { h: '茶' })));
+  sync(laptop, phone);
+  assert.equal(hanzi(laptop), '水米茶');
+});
+
+test('perbaikan teks dan ulasan di perangkat berbeda sama-sama tersimpan', () => {
+  const { phone, laptop, edit, sync } = twoDevices([deck('d', [card('银行', { m: 'bnak' })])]);
+  edit(phone, 100, ([d]) => { d.cards[0].m = 'bank'; });
+  edit(laptop, 200, ([d]) => { d.cards[0].reps = 3; });
+  sync(laptop, phone); sync(phone, laptop);
+  for (const dev of [phone, laptop]) assert.deepEqual([dev.decks[0].cards[0].m, dev.decks[0].cards[0].reps], ['bank', 3]);
+  // The other way round: a review before an edit made later elsewhere.
+  edit(phone, 300, ([d]) => { d.cards[0].reps = 4; });
+  edit(laptop, 400, ([d]) => { d.cards[0].m = 'bank (tempat)'; });
+  sync(laptop, phone); sync(phone, laptop);
+  for (const dev of [phone, laptop]) assert.deepEqual([dev.decks[0].cards[0].m, dev.decks[0].cards[0].reps], ['bank (tempat)', 4]);
+});
+
+test('judul baru tidak hilang karena kartu ditambahkan di perangkat lain', () => {
+  const { phone, laptop, edit, sync } = twoDevices([deck('d', [card('水')])]);
+  edit(phone, 100, ([d]) => { d.title = 'Minuman'; });
+  edit(laptop, 200, ([d]) => d.cards.push(card('茶')));
+  sync(laptop, phone); sync(phone, laptop);
+  for (const dev of [phone, laptop]) assert.deepEqual([dev.decks[0].title, hanzi(dev)], ['Minuman', '水茶']);
+});
+
+test('"Kata dari kamus" yang dibuat di dua perangkat menjadi satu set tanpa kata ganda', () => {
+  const kd = (id, ...words) => deck(id, words.map(([cid, h, reps = 0]) => card(cid, { h, p: 'x', reps })), { title: 'Kata dari kamus', dict: true });
+  const a = [kd('A', ['a1', '锐'], ['a2', '铳'])];
+  const b = [kd('B', ['b1', '铳', 5], ['b2', '学'])];
+  const [one, ...rest] = mergeDecks(a, b);
+  assert.equal(rest.length, 0);
+  assert.equal(one.id, 'A');
+  assert.deepEqual(one.cards.map((c) => [c.h, c.reps]), [['锐', 0], ['铳', 5], ['学', 0]]);
+  // A file that already holds both (from before) is folded into one as well.
+  assert.equal(mergeDecks(a, [...clone(a), ...b]).length, 1);
+  // Deleting a word there works across devices although the ids differ.
+  const sigs = stamp(a); a[0].cards.splice(1, 1); stamp(a, sigs, 50);
+  assert.deepEqual(mergeDecks(a, b)[0].cards.map((c) => c.h), ['锐', '学']);
+  // A deleted dictionary set stays deleted, also when only its id was noted (older app versions).
+  const tomb = {}; bury(tomb, one, 900);
+  assert.deepEqual(Object.keys(tomb), ['dict', 'id:A']);
+  assert.equal(mergeDecks([], [kd('A', ['a1', '锐'])], { 'id:A': 900 }).length, 0);
+});
+
+test('hari beruntun dihitung dari hari belajar di semua perangkat', () => {
+  const now = Date.parse('2026-12-22T05:00:00Z');
+  const s = (last, n, best = n) => ({ last, n, best });
+  assert.deepEqual(joinStreaks(s('2026-12-20', 5), s('2026-12-21', 1), [], now), s('2026-12-21', 6));
+  assert.deepEqual(joinStreaks(s('2026-12-10', 3, 9), s('2026-12-21', 2), [], now), s('2026-12-21', 2, 9));
+  assert.deepEqual(joinStreaks(s('2026-12-21', 1), s('2026-12-19', 1), ['2026-12-20'], now), s('2026-12-21', 3));
+  assert.deepEqual(joinStreaks(s('', 0), undefined, [], now), s('', 0));
+  // A day far ahead (a wrong clock) must not freeze the streak.
+  assert.deepEqual(joinStreaks(s('2026-12-21', 4), s('2031-01-01', 1), ['2031-01-01'], now), s('2026-12-21', 4));
+});
+
+test('adopt: data gabungan masuk ke objek yang sedang dipakai layar belajar', () => {
+  const decks = [deck('d', [card('1', { extra: 1 }), card('2')])];
+  const live = decks[0].cards[0];
+  const out = adopt(decks, mergeDecks(decks, [deck('d', [card('1', { reps: 9, mt: 5 }), card('3')], { mt: 9 }), deck('e', [card('4')])]));
+  assert.equal(out[0], decks[0]);
+  assert.equal(out[0].cards.find((c) => c.id === '1'), live);
+  assert.equal(live.reps, 9);
+  assert.equal('extra' in live, false);
+  assert.deepEqual(out.map((d) => d.cards.length), [3, 1]);
+});
+
+const setFile = (rev, cards) => ({ id: 'hsk1-01', title: 'Bab 1', rev, cards });
+test('suntingan pada set Pustaka bertahan saat setnya diperbarui', () => {
+  const f = setFile(1, [{ id: '1', h: '不客气', p: 'bú kèqi', m: 'sama-sama' }, { id: '2', h: '喂', p: 'wéi', m: 'halo' }, { id: '3', h: '您', p: 'nín', m: 'Anda' }]);
+  const decks = [deckFromFile(f)];
+  let sigs = stamp(decks);
+  const [d] = decks;
+  d.cards[0].m = 'kembali'; d.cards[0].tt = 10; // the editor marks what the person changed
+  d.title = 'Bab saya'; d.tt = 10;
+  d.cards.splice(1, 1);
+  d.cards[1].reps = 2;
+  sigs = stamp(decks, sigs, 10);
+  const next = mergeDeck(d, setFile(2, [...f.cards.map((c) => ({ ...c, m: `${c.m}!` })), { id: '4', h: '早', p: 'zǎo', m: 'pagi' }]));
+  assert.equal(next.title, 'Bab saya');
+  assert.deepEqual(next.cards.map((c) => [c.h, c.m]), [['不客气', 'kembali'], ['您', 'Anda!'], ['早', 'pagi']]);
+  assert.deepEqual([next.cards[1].reps, next.cards[1].mt], [2, 10], 'waktu kemajuan ikut tersimpan');
+});
+
+test('kartu yang dibuang dari berkas set tidak dianggap dihapus oleh pengguna', () => {
+  const decks = [deckFromFile(setFile(1, [{ id: '1', h: '我', m: 'saya' }, { id: '2', h: '你', m: 'kamu' }]))];
+  const sigs = stamp(decks);
+  decks[0] = mergeDeck(decks[0], setFile(2, [{ id: '1', h: '我', m: 'saya' }]));
+  accept(sigs, decks);
+  stamp(decks, sigs, 20);
+  assert.equal(decks[0].gone, undefined);
+  // Nor does the update count as a change: the set, deleted on another device before it, stays deleted.
+  assert.equal(decks[0].mt, undefined);
+  assert.equal(mergeDeck(decks[0], setFile(3, [{ id: '1', h: '我', m: 'saya' }, { id: '2', h: '你', m: 'kamu' }])).cards.length, 2);
+});
+
+test('dua perangkat dengan edisi set yang berbeda: teks dan daftar kartu dari edisi baru, kemajuan terbaru', () => {
+  const v1 = deckFromFile(setFile(1, [{ id: '1', h: '我', m: 'aku' }, { id: '2', h: '你', m: 'kamu' }]));
+  const v2 = deckFromFile(setFile(2, [{ id: '1', h: '我', m: 'saya, aku' }, { id: '3', h: '他', m: 'dia' }]));
+  Object.assign(v1.cards[0], { reps: 7, mt: 90 }); v1.mt = 90; // reviewed on the device with the older edition
+  for (const m of [mergeDecks([v1], [v2])[0], mergeDecks([v2], [v1])[0]]) {
+    assert.deepEqual(m.cards.map((c) => [c.h, c.m, c.reps]), [['我', 'saya, aku', 7], ['他', 'dia', 0]]);
+    assert.equal(m.rev, 2);
+  }
 });
 
 test('set contoh yang belum disentuh tidak menjadi ganda', () => {

@@ -1,40 +1,77 @@
-// Offline support for the web version: the app shell is cached and served cache-first,
-// then refreshed in the background so the next visit gets the newest files.
-const CACHE = 'kartu-mandarin-v82';
+// Offline support for the web version. One version of the app is one cache: all its files are stored
+// together when that version is installed and never change afterwards, so a page can never get files of
+// two versions. scripts/build.js writes a digest of every file below (HASHES). A file that does not fit
+// its digest (a deployment still spreading over GitHub's servers) fails the installation: the version
+// before keeps working, and the browser tries again at the next visit.
+const VERSION = 'dev'; // a digest of all files; written by scripts/build.js
+const HASHES = {}; // { file: SHA-256 in base64 }; empty when served straight from web/
+const CACHE = `kartu-mandarin-app-${VERSION}`;
 // Recordings live in their own cache, kept across app versions (they change only with scripts/audio.js).
 const AUDIO = 'kartu-mandarin-audio-v1';
-// Big data fetched when first needed (the full dictionary, handwriting templates, stroke data) has its
-// own cache too, kept across app versions: an update would otherwise throw it away, and it would be
-// missing offline until fetched again. Like the app files, it is refreshed in the background.
+// Everything else, fetched when first needed: the full dictionary, handwriting templates, stroke data,
+// pictures, set files. Kept across app versions too, so an update does not throw it away.
 const DATA = 'kartu-mandarin-data-v1';
-const isData = (path) => /\/(cedict\.txt|hwr\.txt|hanzi\/[0-9a-f]+\.json)$/.test(path);
-const FILES = ['./', 'index.html', 'style.css', 'app.js', 'lib/pinyin.js', 'lib/srs.js', 'lib/answer.js', 'lib/decks.js', 'lib/sync.js', 'lib/merge.js', 'lib/sentence.js', 'lib/exam.js', 'lib/mock.js', 'lib/listen.js', 'lib/audio.js', 'audio/index.json', 'lib/drill.js', 'lib/segment.js', 'lib/search.js', 'lib/cedict.js', 'lib/grammar.js', 'lib/hard.js', 'lib/stats.js', 'lib/placement.js', 'lib/hwr.js', 'lib/hwr-worker.js', 'lib/update.js', 'lib/nada.js', 'lib/measure.js', 'measure.json', 'lib/trad.js', 'trad.json', 'lib/share.js', 'lib/tone.js', 'grammar.json', 'dict.json', 'hanzi-info.json', 'readings.json', 'vendor/hanzi-writer.min.js',
+const FILES = ['./', 'index.html', 'theme.js', 'style.css', 'app.js', 'lib/pinyin.js', 'lib/srs.js', 'lib/answer.js', 'lib/decks.js', 'lib/backup.js', 'lib/sync.js', 'lib/merge.js', 'lib/sentence.js', 'lib/exam.js', 'lib/mock.js', 'lib/listen.js', 'lib/audio.js', 'audio/index.json', 'lib/drill.js', 'lib/segment.js', 'lib/search.js', 'lib/cedict.js', 'lib/grammar.js', 'lib/hard.js', 'lib/stats.js', 'lib/placement.js', 'lib/hwr.js', 'lib/hwr-worker.js', 'lib/update.js', 'lib/nada.js', 'lib/measure.js', 'measure.json', 'lib/trad.js', 'trad.json', 'lib/share.js', 'lib/tone.js', 'grammar.json', 'dict.json', 'hanzi-info.json', 'readings.json', 'vendor/hanzi-writer.min.js',
   'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'fonts/noto-sans-latin-wght-normal.woff2', 'fonts/noto-sans-latin-ext-wght-normal.woff2', 'fonts/noto-sans-sc-subset.woff2'];
+const ROOT = new URL('./', location.href).pathname;
+const APP = new Set(FILES.map((f) => new URL(f, location.href).pathname));
 
-// no-cache: a new version checks each file with the server instead of taking it from the browser's
-// own HTTP cache, which may still hold the previous version's files for a while.
-self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'no-cache' })))).then(() => self.skipWaiting())); });
-self.addEventListener('activate', (e) => {
-  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== AUDIO && k !== DATA).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+const digest = async (res) => btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.digest('SHA-256', await res.arrayBuffer()))));
+async function store(cache, file) {
+  const hash = HASHES[file];
+  // The same as in the version before: copied instead of downloaded again.
+  const old = hash && await caches.match(file);
+  if (old && await digest(old.clone()) === hash) { await cache.put(file, old); return; }
+  // no-cache: checked with the server instead of taken from the browser's own HTTP cache, which may
+  // still hold the previous version's file for a while.
+  const res = await fetch(new Request(file, { cache: 'no-cache', ...(hash ? { integrity: `sha256-${hash}` } : {}) }));
+  if (!res.ok) throw new Error(`${file}: ${res.status}`);
+  await cache.put(file, res);
+}
+self.addEventListener('install', (e) => {
+  e.waitUntil(caches.open(CACHE).then((cache) => Promise.all(FILES.map((f) => store(cache, f)))).then(() => self.skipWaiting()));
 });
+self.addEventListener('activate', (e) => {
+  // Only this app's caches: other sites of the same github.io address share the storage.
+  const stale = (k) => k.startsWith('kartu-mandarin') && ![CACHE, AUDIO, DATA].includes(k);
+  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter(stale).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+});
+
+/** Recordings: the app fetches whole files and plays them from memory; a stored one is never asked for again. */
+async function recording(e) {
+  const cache = await caches.open(AUDIO);
+  const hit = await cache.match(e.request);
+  if (hit) return hit;
+  const res = await fetch(e.request);
+  if (res.ok) e.waitUntil(cache.put(e.request, res.clone()));
+  return res;
+}
+/**
+ * Data: the stored copy at once, and a newer one is fetched for the next time. A file with a digest (the
+ * two big ones) is stored with it, so nothing is fetched while it is still the current one.
+ */
+async function data(e, url) {
+  const cache = await caches.open(DATA);
+  const hash = HASHES[url.pathname.slice(ROOT.length)];
+  const key = hash ? `${url.pathname}?v=${encodeURIComponent(hash)}` : url.pathname;
+  const same = hash && await cache.match(key);
+  if (same) return same;
+  const old = await cache.match(url.pathname, { ignoreSearch: true });
+  const fresh = fetch(new Request(url.pathname, { cache: 'no-cache' })).then(async (res) => {
+    if (res.ok) {
+      const kept = res.clone();
+      try { await cache.delete(url.pathname, { ignoreSearch: true }); await cache.put(key, kept); } catch (x) { /* storage full: used once, not kept */ }
+    }
+    return res;
+  });
+  if (!old) return fresh;
+  e.waitUntil(fresh.catch(() => {}));
+  return old;
+}
 self.addEventListener('fetch', (e) => {
-  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
-  // Recordings: the app fetches whole files (no Range) and plays them from memory, so they can be
-  // cached first and work offline. Range requests (a plain <audio src>) go to the network.
-  if (/\/audio\/(w|s)\//.test(new URL(e.request.url).pathname)) {
-    if (e.request.headers.has('range')) return;
-    e.respondWith(caches.open(AUDIO).then(async (cache) => {
-      const hit = await cache.match(e.request);
-      if (hit) return hit;
-      const res = await fetch(e.request);
-      if (res.ok) e.waitUntil(cache.put(e.request, res.clone()));
-      return res;
-    }));
-    return;
-  }
-  e.respondWith(caches.open(isData(new URL(e.request.url).pathname) ? DATA : CACHE).then(async (cache) => {
-    const hit = await cache.match(e.request, { ignoreSearch: true });
-    const fresh = fetch(e.request).then((res) => { if (res.ok) cache.put(e.request, res.clone()); return res; }).catch(() => hit);
-    return hit || fresh;
-  }));
+  const url = new URL(e.request.url);
+  if (e.request.method !== 'GET' || url.origin !== location.origin || !url.pathname.startsWith(ROOT)) return;
+  if (APP.has(url.pathname)) e.respondWith(caches.open(CACHE).then((cache) => cache.match(url.pathname)).then((hit) => hit || fetch(e.request)));
+  // Range requests (a plain <audio src>) go to the network.
+  else if (/\/audio\/(w|s)\//.test(url.pathname)) { if (!e.request.headers.has('range')) e.respondWith(recording(e)); } else e.respondWith(data(e, url));
 });

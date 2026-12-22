@@ -43,22 +43,25 @@ export function deckFromFile(file, meta = {}) {
 
 /**
  * Brings a local deck in line with a newer set file. Text (hanzi, pinyin, arti, contoh) comes
- * from the file; progress stays. Cards the file no longer has are removed, except cards the
- * person added in the app themselves.
+ * from the file; progress stays. What the person did in the editor stays too: cards they added, text
+ * they changed (`tt`), and cards they deleted (`gone`). Other cards the file no longer has are removed.
  */
 export function mergeDeck(local, file) {
   const byId = new Map(local.cards.map((c) => [c.id, c]));
-  const fromFile = file.cards.map((c) => {
+  const listed = new Set(file.cards.map((c) => `${file.id}:${c.id}`));
+  const fromFile = [];
+  for (const c of file.cards) {
     const id = `${file.id}:${c.id}`;
     const old = byId.get(id);
-    const fresh = fileCard(c, id);
-    if (!old) return fresh;
-    const keep = {};
-    for (const k of PROGRESS) if (k in old) keep[k] = old[k];
-    return { ...fresh, ...keep };
-  });
-  const own = local.cards.filter((c) => !c.src);
-  return { ...local, title: file.title, desc: file.desc || local.desc, rev: file.rev || 1, cards: [...fromFile, ...own] };
+    if (!old && local.gone?.[id]) continue;
+    if (old?.tt) { fromFile.push(old); continue; }
+    const card = fileCard(c, id);
+    for (const k of [...PROGRESS, 'mt']) if (old && k in old) card[k] = old[k];
+    fromFile.push(card);
+  }
+  const own = local.cards.filter((c) => !c.src || (c.tt && !listed.has(c.id)));
+  const named = local.tt ? {} : { title: file.title, desc: file.desc || local.desc };
+  return { ...local, ...named, rev: file.rev || 1, cards: [...fromFile, ...own] };
 }
 
 /**

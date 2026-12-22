@@ -1,24 +1,42 @@
 // Builds dist/: the web app as it is served (static host or the Android wrapper). No bundler.
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const dist = path.join(root, 'dist');
-fs.rmSync(dist, { recursive: true, force: true });
-fs.cpSync(path.join(root, 'web'), dist, { recursive: true });
-fs.writeFileSync(path.join(dist, '.nojekyll'), '');
 
-// Stamp the build (commit and its date) into app.js, for Settings → Tentang → Versi.
-let commit = (process.env.GITHUB_SHA || '').slice(0, 7);
-let date = '';
-try {
-  [commit, date] = execFileSync('git', ['log', '-1', '--format=%h|%cs'], { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim().split('|');
-} catch { /* not a git checkout: keep GITHUB_SHA, if any */ }
-const appJs = path.join(dist, 'app.js');
-const src = fs.readFileSync(appJs, 'utf8');
-const mark = 'const BUILD = null;';
-if (!src.includes(mark)) throw new Error(`build: "${mark}" not found in app.js`);
-fs.writeFileSync(appJs, src.replace(mark, `const BUILD = ${JSON.stringify(commit ? { commit, date } : null)};`));
-console.log(`built dist/${commit ? ` (${commit} ${date})` : ''}`);
+/** Replaces `mark` in a file of the build; throws when it is not there, so a renamed line is noticed. */
+function stamp(file, mark, text) {
+  const src = fs.readFileSync(file, 'utf8');
+  if (!src.includes(mark)) throw new Error(`build: "${mark}" not found in ${path.basename(file)}`);
+  fs.writeFileSync(file, src.replace(mark, () => text));
+}
+
+/** Writes the digest of every app file into sw.js (see there), and one of them all as the version. */
+export function stampSw(dir) {
+  const sw = path.join(dir, 'sw.js');
+  const files = [...fs.readFileSync(sw, 'utf8').match(/const FILES = \[([^\]]*)\]/)[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
+  const hash = (f) => createHash('sha256').update(fs.readFileSync(path.join(dir, f === './' ? 'index.html' : f))).digest('base64');
+  const hashes = Object.fromEntries([...files, 'cedict.txt', 'hwr.txt'].map((f) => [f, hash(f)]));
+  stamp(sw, 'const HASHES = {};', `const HASHES = ${JSON.stringify(hashes)};`);
+  stamp(sw, "const VERSION = 'dev';", `const VERSION = '${createHash('sha256').update(JSON.stringify(hashes)).digest('hex').slice(0, 12)}';`);
+}
+
+export function build(dist) {
+  fs.rmSync(dist, { recursive: true, force: true });
+  fs.cpSync(path.join(root, 'web'), dist, { recursive: true });
+  fs.writeFileSync(path.join(dist, '.nojekyll'), '');
+  // The build (commit and its date) goes into app.js, for Settings → Tentang → Versi.
+  let commit = (process.env.GITHUB_SHA || '').slice(0, 7);
+  let date = '';
+  try {
+    [commit, date] = execFileSync('git', ['log', '-1', '--format=%h|%cs'], { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim().split('|');
+  } catch { /* not a git checkout: keep GITHUB_SHA, if any */ }
+  stamp(path.join(dist, 'app.js'), 'const BUILD = null;', `const BUILD = ${JSON.stringify(commit ? { commit, date } : null)};`);
+  stampSw(dist);
+  return commit ? ` (${commit} ${date})` : '';
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) console.log(`built dist/${build(path.join(root, 'dist'))}`);

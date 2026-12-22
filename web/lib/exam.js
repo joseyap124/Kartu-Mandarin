@@ -1,6 +1,8 @@
 // Ujian HSK: a timed multiple-choice test of one HSK level, drawn from the dictionary words of
 // that level (dict.json). Pure, tested in test/exam.test.js.
 
+import { alike } from './answer.js';
+
 export const EXAM_SIZE = 20;
 export const EXAM_SECONDS = 600;
 export const PASS = 60; // percent, as in the HSK
@@ -28,7 +30,8 @@ export function levelWords(words, lv) {
 
 /**
  * Builds the questions: { type, w, opts: [4 words], answer: index }. Choices differ in what is
- * shown (no two with the same meaning, hanzi, or toneless pinyin), so every question has one answer.
+ * shown (no two with the same meaning, hanzi, or toneless pinyin), and none shares a meaning with the
+ * word asked, so every question has one answer.
  */
 export function buildExam(words, lv, rand = Math.random, size = EXAM_SIZE) {
   const pool = levelWords(words, lv);
@@ -43,7 +46,7 @@ export function buildExam(words, lv, rand = Math.random, size = EXAM_SIZE) {
     const wrong = [];
     for (const x of pickN(pool, pool.length, rand)) {
       if (wrong.length === 3) break;
-      if (used.has(key(x)) || (type === 'lh' && sounds.has(sound(x)))) continue;
+      if (used.has(key(x)) || (type === 'lh' && sounds.has(sound(x))) || alike(x, w)) continue;
       used.add(key(x)); sounds.add(sound(x)); wrong.push(x);
     }
     const opts = pickN([w, ...wrong], wrong.length + 1, rand);

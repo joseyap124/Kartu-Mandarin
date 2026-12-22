@@ -6,6 +6,7 @@
 
 import { chunksOf, isWord } from './sentence.js';
 import { meaningChoices } from './listen.js';
+import { alike, splitMeaning } from './answer.js';
 
 // Checked by simulation against shorter and longer rules (README): 8 (+4) sorts learners clearly
 // better than 5 (+3), while 10 (+5) is hardly better for its extra length.
@@ -16,9 +17,8 @@ export const EXTRA_LEVEL = 12;
 export const PASS_EXTRA = 9; // of 12
 export const LEVELS = 6;
 
-const parts = (m) => String(m).split(/\s*[,;]\s*/).map((x) => x.trim().toLowerCase()).filter(Boolean);
 /** A meaning short enough for a button: its first two parts. */
-export const shortMeaning = (m) => String(m).split(/\s*[,;]\s*/).filter(Boolean).slice(0, 2).join(', ');
+export const shortMeaning = (m) => splitMeaning(m).slice(0, 2).join(', ');
 
 /** Words of one HSK level ({h, p, m, deck} as in dict.json), one per hanzi. */
 export function levelPool(words, level) {
@@ -38,11 +38,10 @@ export function buildLevelQuiz(words, level, n = PER_LEVEL, rng = Math.random) {
   const out = [];
   while (out.length < n && left.length) {
     const w = pick(left);
-    const mine = new Set(parts(w.m));
     const answer = shortMeaning(w.m);
     // Wrong options of about the same length, so no option stands out by its length alone:
     // a random three from the twelve meanings closest in length.
-    const near = [...new Set(pool.filter((o) => o.h !== w.h && !parts(o.m).some((x) => mine.has(x))).map((o) => shortMeaning(o.m)))]
+    const near = [...new Set(pool.filter((o) => !alike(o, w)).map((o) => shortMeaning(o.m)))]
       .filter((s) => s !== answer)
       .sort((a, b) => Math.abs(a.length - answer.length) - Math.abs(b.length - answer.length))
       .slice(0, 12);

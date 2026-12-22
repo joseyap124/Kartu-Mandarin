@@ -2,6 +2,9 @@
 <html lang="id">
 <head>
   <meta charset="utf-8">
+  <!-- Scripts only from the app itself, Google sign-in and the visit counter: text from a backup or a
+       shared file can then never run as code. -->
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self' https://accounts.google.com/gsi/ https://gc.zgo.at; object-src 'none'; base-uri 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
   <meta name="theme-color" content="#f7f5f3">
   <meta name="description" content="Flashcard Mandarin: hanzi, pinyin berwarna nada, suara, mode Belajar, Tes, Cocokkan, dan ulasan berjarak.">
@@ -13,12 +16,7 @@
   <title>Xiaoka 小卡 · Flashcard Mandarin</title>
   <link rel="preload" href="fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <script>
-    try {
-      const t = JSON.parse(localStorage.getItem('kartu-mandarin.v1') || '{}').set?.theme;
-      if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
-    } catch (e) { /* storage unavailable */ }
-  </script>
+  <script src="theme.js"></script>
 </head>
 <body>
   <main id="app" aria-live="polite"><p class="loading">Memuat…</p></main>

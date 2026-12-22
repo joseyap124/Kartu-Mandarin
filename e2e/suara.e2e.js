@@ -1,0 +1,245 @@
+// Browser tests: everything that is heard or spoken. Recordings, device voice, tones, the microphone.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { syllables, baseOf, toneOf } from '../web/lib/pinyin.js';
+import { toneTargets } from '../web/lib/drill.js';
+import { chromium } from 'playwright';
+import { serve } from '../scripts/serve.js';
+import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, exactOpt, card, lastSaid, toneWav } from './helpers.js';
+
+test('listen: hear a word and pick it, then type its pinyin', async () => {
+  const { page, errors } = await open();
+  await stubSpeech(page);
+  const id = await deckId(page);
+  await page.goto(`${URL}#listen/${id}`);
+  await page.waitForSelector('.opt');
+  await shot(page, '10-listen');
+  for (let k = 0; k < 10; k++) {
+    const h = await lastSaid(page);
+    // Choices show plain hanzi with no tone colours or pinyin, so only the ear can tell.
+    assert.equal(await page.locator('.opt .t1, .opt .t2, .opt .t3, .opt .t4, .opt .pyb').count(), 0);
+    await (await exactOpt(page, h)).click();
+    assert.ok(await page.locator('.feedback.ok').count(), `picked ${h}`);
+    await page.locator('#cont').click();
+  }
+  assert.match(await page.locator('.score').innerText(), /100%/);
+  await page.locator('#lmode').click();
+  await page.waitForSelector('#ans');
+  const h = await lastSaid(page);
+  const c = await card(page, h);
+  await page.fill('#ans', syllables(c.p).map((x) => baseOf(x.text) + toneOf(x.text)).join(' '));
+  await page.keyboard.press('Enter');
+  assert.ok(await page.locator('.feedback.ok').count(), `typed ${c.p}`);
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).set.listenMode), 'py');
+  await noOverflow(page);
+  assert.deepEqual(errors, []);
+});
+
+test('tones: mark each syllable, wrong tones are shown', async () => {
+  const { page, errors } = await open(360);
+  await stubSpeech(page);
+  const id = await deckId(page);
+  await page.goto(`${URL}#tones/${id}`);
+  await page.waitForSelector('.tone-col');
+  for (let k = 0; k < 10; k++) {
+    const c = await card(page, await lastSaid(page));
+    const tones = syllables(c.p.split('/')[0]).map((x) => toneOf(x.text));
+    assert.equal(await page.locator('.tone-col').count(), tones.length, c.p);
+    assert.ok(await page.locator('#check').isDisabled());
+    if (k === 0) {
+      // Get the first one wrong on purpose: every syllable one tone off.
+      for (const [n, t] of toneTargets(c.p, c.h).entries()) await page.locator(`.tone-col[data-k="${n}"] [data-t="${[1, 2, 3, 4, 5].find((x) => !t.accept.includes(x))}"]`).click();
+      await shot(page, '11-tones');
+      await page.locator('#check').click();
+      assert.ok(await page.locator('.feedback.bad').count());
+      assert.ok(await page.locator('.tone-col.wrong').count());
+    } else {
+      for (const t of tones) await page.keyboard.press(String(t));
+      await page.locator('#check').click();
+      assert.ok(await page.locator('.feedback.ok').count(), c.p);
+    }
+    await page.locator('#cont').click();
+  }
+  assert.match(await page.locator('.score').innerText(), /90%/);
+  await noOverflow(page);
+  assert.deepEqual(errors, []);
+});
+
+test('rekam suara: records with the microphone, then offers play and compare', async () => {
+  const b = await chromium.launch({ ...(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {}), args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'] });
+  const ctx = await b.newContext({ permissions: ['microphone'] });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.goto(`${URL}#word/${encodeURIComponent('你好')}`);
+  await page.locator('[data-rec]').click();
+  await page.waitForSelector('[data-rec].recording');
+  await page.waitForTimeout(600);
+  await page.locator('[data-rec].recording').click();
+  await page.waitForSelector('[data-recplay]');
+  assert.match(await page.locator('[data-rec]').innerText(), /Rekam ulang/);
+  assert.equal(await page.locator('[data-reccmp]').count(), 1);
+  await shot(page, '27-rekam');
+  assert.deepEqual(errors, []);
+  await b.close();
+});
+
+test('suara: a word is played from the recording of its own pinyin (只 zhī ≠ 只 zhǐ)', async () => {
+  const { page, errors } = await open();
+  const heard = [];
+  page.on('request', (r) => { const m = /\/audio\/(w|s)\/(.+)\.mp3$/.exec(decodeURIComponent(r.url())); if (m) heard.push(`${m[1]}/${m[2]}`); });
+  await page.goto(`${URL}#word/${encodeURIComponent('只')}`);
+  await page.waitForSelector('.worddet .wl [data-py]');
+  assert.equal(await page.locator('.worddet .wl [data-py]').count(), 2, 'one sound button per reading');
+  await page.locator('.worddet .wl [data-py="zhǐ"]').click();
+  await page.waitForFunction(() => true);
+  await page.waitForTimeout(400);
+  assert.ok(heard.includes('s/zhi3'), `heard ${heard}`);
+  assert.ok(!heard.includes('s/zhi1'));
+  heard.length = 0;
+  await page.locator('.worddet .wl [data-py="zhī"]').click();
+  await page.waitForTimeout(400);
+  assert.ok(heard.includes('s/zhi1'), `heard ${heard}`);
+  await shot(page, '33-suara-zhi');
+  // A checked whole-word recording.
+  heard.length = 0;
+  await page.goto(`${URL}#word/${encodeURIComponent('学习')}`);
+  await page.locator('.worddet [data-py]').first().click();
+  await page.waitForTimeout(400);
+  assert.deepEqual(heard, ['w/学习']);
+  // The setting switches back to the device voice.
+  await page.evaluate(() => { const S = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); S.set.voice = 'tts'; localStorage.setItem('kartu-mandarin.v1', JSON.stringify(S)); });
+  await page.reload();
+  heard.length = 0;
+  await page.locator('.worddet [data-py]').first().click();
+  await page.waitForTimeout(400);
+  assert.deepEqual(heard, []);
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('suara: a recording heard once plays again without the network', async () => {
+  // Its own server, stopped halfway, and its own context: page.route (used by open()) keeps
+  // requests away from the service worker.
+  const own = serve(0);
+  const base = `http://localhost:${own.address().port}/`;
+  const ctx = await browser.newContext();
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.goto(base);
+  // The app registers its service worker on https only; localhost registers it here.
+  await page.evaluate(async () => { await navigator.serviceWorker.register('sw.js'); await navigator.serviceWorker.ready; });
+  await page.reload();
+  await page.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 10000 });
+  await page.goto(`${base}#word/${encodeURIComponent('学习')}`);
+  await page.locator('.worddet [data-py]').first().click();
+  const u = `audio/w/${encodeURIComponent('学习')}.mp3`;
+  // (waitForFunction does not await an async predicate, so poll by hand.)
+  let cached = false;
+  for (let i = 0; i < 50 && !cached; i++) {
+    cached = await page.evaluate(async (u) => Boolean(await (await caches.open('kartu-mandarin-audio-v1')).match(u)), u);
+    if (!cached) await page.waitForTimeout(100);
+  }
+  assert.ok(cached, 'the recording is in the audio cache');
+  // Big data fetched on demand goes to the data cache, which an app update keeps.
+  await page.evaluate(() => fetch('hwr.txt').then((r) => r.text()));
+  let kept = false;
+  for (let i = 0; i < 50 && !kept; i++) {
+    kept = await page.evaluate(async () => Boolean(await (await caches.open('kartu-mandarin-data-v1')).match('hwr.txt')));
+    if (!kept) await page.waitForTimeout(100);
+  }
+  assert.ok(kept, 'hwr.txt is in the data cache');
+  await new Promise((ok) => { own.close(ok); own.closeAllConnections?.(); });
+  const size = await page.evaluate(async (u) => { const r = await fetch(u); return r.ok ? (await r.blob()).size : 0; }, u);
+  assert.ok(size > 1000, 'served from the cache with the server gone');
+  assert.ok(await page.evaluate(async () => (await (await fetch('hwr.txt')).text()).length > 1e6), 'handwriting data offline');
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
+test('suara kalimat: optional sentence audio from word recordings, device voice by default', async () => {
+  const { page, errors } = await open();
+  const heard = [];
+  page.on('request', (r) => { const m = /\/audio\/(w|s)\/(.+)\.mp3$/.exec(decodeURIComponent(r.url())); if (m) heard.push(`${m[1]}/${m[2]}`); });
+  const words = [['我', 'Wǒ'], ['叫', 'jiào'], ['小明', 'Xiǎo Míng'], ['，', ','], ['你', 'nǐ'], ['也', 'yě'], ['是', 'shì'], ['学生', 'xuésheng'], ['。', '.']];
+  const press = () => page.evaluate((w) => {
+    const b = document.createElement('button');
+    b.dataset.say = w.map((x) => x[0]).join(''); b.dataset.sw = JSON.stringify(w);
+    document.getElementById('app').append(b); b.click(); b.remove();
+  }, words);
+  await stubSpeech(page);
+  await press();
+  await page.waitForTimeout(400);
+  assert.deepEqual(heard, [], 'the device voice by default');
+  assert.ok((await page.evaluate(() => window.__said)).includes('我叫小明，你也是学生。'));
+  await page.goto(`${URL}#settings`);
+  await page.locator('#sentVoice input[value=rec]').check();
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).set.sentVoice), 'rec');
+  await stubSpeech(page);
+  await press();
+  await page.waitForTimeout(800);
+  // 你也 nǐ yě is said ní yě; each word from its own pinyin.
+  assert.deepEqual(heard, ['s/wo3', 's/jiao4', 's/xiao3', 's/ming2', 's/ni2', 's/ye3', 's/shi4', 's/xue2', 's/sheng5']);
+  assert.ok(!(await page.evaluate(() => window.speechSynthesis.speaking)));
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('nada: tone pairs are heard and picked, missed pairs are counted; sandhi asks how 不, 一 and 3 + 3 are said', async () => {
+  const { page, errors } = await open();
+  await stubSpeech(page);
+  await page.locator('a[href="#latihan"]').click();
+  await page.locator('a[href="#pasnada/1"]').click();
+  await page.waitForSelector('.opt');
+  assert.equal(await page.locator('.opt').count(), 4);
+  assert.equal(await page.locator('.prompt .hz').count(), 0, 'the word is hidden until answered');
+  await page.waitForFunction(() => window.__said.length > 0);
+  // Ten answers, right or wrong: each is counted under its tone pair.
+  for (let k = 0; k < 10; k++) {
+    await page.waitForSelector('.opt:not([disabled])');
+    await page.locator('.opt').nth(k % 2 ? 0 : 1).click();
+    await page.waitForSelector('#cont');
+    if (k === 0) { await noOverflow(page); await shot(page, '60-pasangan-nada'); }
+    await page.locator('#cont').click();
+  }
+  await page.waitForSelector('.score');
+  const pairs = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).tonePairs);
+  assert.equal(Object.values(pairs).reduce((n, [, t]) => n + t, 0), 10);
+  await page.goto(`${URL}#sandhi/1`);
+  await page.waitForSelector('.pyopt');
+  const label = await page.locator('.prompt .label').innerText();
+  assert.match(label, /不|一|Ditulis/);
+  await page.locator('.opt').first().click();
+  await page.waitForSelector('.feedback .why');
+  assert.match(await page.locator('.feedback .why').innerText(), /nada|ringan|akhir/);
+  await noOverflow(page);
+  await shot(page, '61-perubahan-nada');
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('perkiraan nada: a recording on the word page gets each syllable\'s tone, with the expected shape beside it', async () => {
+  // Chromium's fake microphone plays the file in a loop; recording for the length of one loop.
+  const b = await chromium.launch({ ...(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {}), args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', `--use-file-for-fake-audio-capture=${toneWav()}`] });
+  const page = await b.newPage({ viewport: { width: 400, height: 860 } });
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.goto(URL);
+  await skipWelcome(page);
+  await page.goto(`${URL}#word/${encodeURIComponent('医院')}`);
+  await page.click('[data-rec]');
+  await page.waitForTimeout(1600);
+  await page.click('[data-rec]');
+  await page.waitForSelector('.tonefb .tf', { timeout: 15000 });
+  assert.equal(await page.locator('.tonefb .tf').count(), 2);
+  assert.match(await page.locator('.tonefb .tfh').innerText(), /dari 2 tepat/);
+  assert.equal(await page.locator('.tonefb .tf .ideal').count(), 2);
+  assert.ok(await page.locator('.tonefb .tf .you').count() >= 1);
+  await noOverflow(page);
+  await shot(page, '65-perkiraan-nada');
+  assert.deepEqual(errors, []);
+  await b.close();
+});

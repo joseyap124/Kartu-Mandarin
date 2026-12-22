@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { numToMark, syllables, toneOf, pinyinMatches, tonePieces } from '../web/lib/pinyin.js';
 import { schedule, nextInterval, reviewQueue, intervalLabel, isMastered } from '../web/lib/srs.js';
 import { meaningMatches, normalize } from '../web/lib/answer.js';
-import { parseImport, exportText, readBackup, starterDecks, makeCard } from '../web/lib/decks.js';
+import { parseImport, exportText, starterDecks, makeCard } from '../web/lib/decks.js';
 
 test('tone numbers become tone marks on the right vowel', () => {
   assert.equal(numToMark('ni3 hao3'), 'nǐ hǎo');
@@ -111,14 +111,6 @@ test('pasted lists import with tabs or bars and export back', () => {
   assert.equal(cards[2].p, '');
   assert.deepEqual(skipped, ['rusak']);
   assert.equal(exportText({ cards: cards.slice(0, 1) }), '你好\tnǐ hǎo\thalo');
-});
-
-test('backups are checked before they replace anything', () => {
-  assert.throws(() => readBackup('nope'), /JSON/);
-  assert.throws(() => readBackup('{"x":1}'), /set/);
-  const decks = readBackup(JSON.stringify({ decks: [{ id: 'd1', title: 'A', cards: [{ h: '我', p: 'wǒ', m: 'saya' }, { p: 'x' }] }] }));
-  assert.equal(decks[0].cards.length, 1);
-  assert.equal(decks[0].cards[0].ease, 2.5);
 });
 
 test('starter decks have pinyin whose syllables match the characters', () => {

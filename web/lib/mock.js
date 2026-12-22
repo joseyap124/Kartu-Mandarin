@@ -5,6 +5,7 @@
 
 import { isWord, sentencesOf, tilesFor, hanziOnly, orderOk } from './sentence.js';
 import { levelWords } from './exam.js';
+import { alike } from './answer.js';
 
 // Questions per section [listening, reading, writing] and minutes, by level. The counts follow
 // what HSK preparation sites report for HSK 3.0 (40/60/70/70/72/82 questions). The minutes are
@@ -112,7 +113,7 @@ export function buildMock({ words, readings, lv, rand = Math.random }) {
   const rvoc = lv <= 2 ? 5 : 0;
   const rblank = Math.round((f.R - rpq.length - rvoc) / 2);
   const rsm = f.R - rpq.length - rvoc - rblank;
-  for (const w of vocab.splice(0, rvoc)) qs.push({ sec: 'R', type: 'rvoc', w, ...choices(w.m, mix(levelWords(words, lv)).map((x) => x.m), 4, (x) => String(x).toLowerCase(), mix) });
+  for (const w of vocab.splice(0, rvoc)) qs.push({ sec: 'R', type: 'rvoc', w, ...choices(w.m, mix(levelWords(words, lv)).filter((x) => !alike(x, w)).map((x) => x.m), 4, (x) => String(x).toLowerCase(), mix) });
   // A gap needs a word of the word list (not a name) with others of the same length to choose from.
   // The gap goes on a word of this level if there is one, and on a word of two or more hanzi
   // rather than one (one-hanzi words such as 又/老 often fit a gap equally well).

@@ -45,20 +45,6 @@ export function exportText(deck) {
   return deck.cards.map((c) => [c.h, c.p, c.m, c.ex].join('\t').replace(/\t+$/, '')).join('\n');
 }
 
-/** Checks a backup file and returns its decks, or throws with a readable message. */
-export function readBackup(json) {
-  let data;
-  try { data = JSON.parse(json); } catch { throw new Error('File cadangan bukan JSON yang valid.'); }
-  const decks = Array.isArray(data) ? data : data?.decks;
-  if (!Array.isArray(decks)) throw new Error('Tidak ada set kartu di file ini.');
-  return decks.filter((d) => d && Array.isArray(d.cards)).map((d) => ({
-    ...makeDeck(String(d.title ?? '')),
-    ...d,
-    id: typeof d.id === 'string' ? d.id : uid(),
-    cards: d.cards.filter((c) => c && c.h).map((c) => ({ ...makeCard(c), ...c, id: typeof c.id === 'string' ? c.id : uid() })),
-  }));
-}
-
 const HSK1 = [
   ['你好', 'nǐ hǎo', 'halo', '你好，我是学生。 Nǐ hǎo, wǒ shì xuésheng. Halo, saya pelajar.'],
   ['谢谢', 'xièxie', 'terima kasih'],

@@ -2,14 +2,15 @@
 // and the browser's back button both step back one screen.
 import { numToMark, tonePieces, pinyinMatches, hanCount, syllables } from './lib/pinyin.js';
 import { schedule, nextInterval, reviewQueue, intervalLabel, isMastered, isNew, RATINGS } from './lib/srs.js';
-import { meaningMatches } from './lib/answer.js';
-import { makeCard, makeDeck, parseImport, exportText, readBackup, starterDecks } from './lib/decks.js';
+import { meaningMatches, meaningWords, splitMeaning, alike, cardChoices, apart } from './lib/answer.js';
+import { makeCard, makeDeck, parseImport, exportText, starterDecks } from './lib/decks.js';
+import { makeBackup, readBackup, restored, clean } from './lib/backup.js';
 import { validateDeckFile, deckFromFile, mergeDeck, plan } from './lib/sync.js';
 import { toneTargets, gradeTones, listenChoices, writableChars } from './lib/drill.js';
 import { segment } from './lib/segment.js';
 import { searchWords, prepareSearch, wordsWithChar, wordsContaining, sentencesWith, levelOf } from './lib/search.js';
 import { parseCedict, indexCedict } from './lib/cedict.js';
-import { stamp, mergeState, toSyncFile, allLogs, deckKey } from './lib/merge.js';
+import { stamp, accept, adopt, bury, mergeState, toSyncFile, allLogs } from './lib/merge.js';
 import { sentencesOf, tilesFor, orderOk, answersOf, spokenMatch, heardHan, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
 import { buildExam, grade, levelWords, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
 import { pairItems, pairChoices, pairLabel, sandhiItems, sandhiRound, shuffled } from './lib/nada.js';
@@ -67,7 +68,7 @@ for (const d of S.decks) if (!d.src && !d.seed && ['HSK 1: kata dasar', 'Angka d
 // Every save marks changed decks and cards with the time (mt), so a sync knows which copy is newer.
 let SIGS = stamp(S.decks);
 function saveQuiet() {
-  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Penyimpanan penuh atau tidak tersedia. Simpan cadangan melalui menu Pengaturan.'); }
+  try { localStorage.setItem(KEY, JSON.stringify(S)); return true; } catch (e) { toast('Penyimpanan penuh atau tidak tersedia. Simpan cadangan melalui menu Pengaturan.'); return false; }
 }
 function save() {
   SIGS = stamp(S.decks, SIGS);
@@ -95,11 +96,12 @@ function studied(right = 0, total = 0) {
     const row = log[today] || (log[today] = [0, 0]);
     const goal = S.set.goal || 0;
     const before = row[0];
-    row[0] += total; row[1] += right;
+    row[0] = Math.max(0, row[0] + total); row[1] = Math.max(0, row[1] + right);
     if (goal && before < goal && row[0] >= goal) setTimeout(() => toast(`Target harian tercapai: ${goal} jawaban hari ini. Kerja bagus!`), 700);
   }
+  if (total < 0) return; // an answer taken back
   const st = S.streak;
-  if (st.last === today) return;
+  if (st.last >= today) return; // ">": synced from a device in a time zone where it is already tomorrow
   const y = new Date(); y.setDate(y.getDate() - 1);
   st.n = st.last === localDay(y) ? st.n + 1 : 1;
   st.best = Math.max(st.best || 0, st.n);
@@ -107,7 +109,7 @@ function studied(right = 0, total = 0) {
 }
 function streakNow() {
   const y = new Date(); y.setDate(y.getDate() - 1);
-  return S.streak.last === localDay() || S.streak.last === localDay(y) ? S.streak.n : 0;
+  return S.streak.last >= localDay(y) ? S.streak.n : 0;
 }
 
 /* ---------- small helpers ---------- */
@@ -233,16 +235,18 @@ function toast(msg) {
   toastTimer = setTimeout(() => { t.hidden = true; }, 3200);
 }
 
+const dlg = document.getElementById('dlg');
+let answerDlg = null; // answers the question on screen
+dlg.addEventListener('close', () => { if (!dlg.open) { answerDlg?.(dlg.returnValue === 'yes'); answerDlg = null; } });
 function ask(msg, yes = 'Hapus') {
-  const d = document.getElementById('dlg');
+  if (!dlg.showModal) return Promise.resolve(true);
+  // A question still on screen (the browser's back button was used) counts as Batal.
+  if (dlg.open) { answerDlg?.(false); dlg.close(); }
   document.getElementById('dlg-msg').textContent = msg;
   document.getElementById('dlg-yes').textContent = yes;
-  return new Promise((resolve) => {
-    if (!d.showModal) { resolve(true); return; }
-    d.returnValue = '';
-    d.addEventListener('close', () => resolve(d.returnValue === 'yes'), { once: true });
-    d.showModal();
-  });
+  dlg.returnValue = '';
+  dlg.showModal();
+  return new Promise((resolve) => { answerDlg = resolve; });
 }
 
 /* ---------- speech ---------- */
@@ -368,14 +372,61 @@ const scrollAt = new Map(); // history entry number → scrollY
 let entry = null; let nextEntry = Date.now();
 const KEEP_SCROLL = ['', 'mine', 'library', 'deck', 'search', 'read', 'stats', 'latihan', 'word', 'simak', 'tb', 'tbp'];
 let routeName = null; let searchTrail = false; let searchKeep = false; let pendingQuery = null;
+// A screen with unsaved typing or answers not marked yet asks before it is left, whichever way out is
+// taken (←, Android's back button, the browser's): { msg, dirty(), keep(), drop() }.
+let guard = null;
+let shown = ''; // the address of the screen that is drawn
+let leaving = false; // the question of the guard is open
+async function leave() {
+  if (leaving) return; // the address is looked at again once the question is answered
+  if (guard?.dirty()) {
+    leaving = true;
+    const yes = await ask(guard.msg, 'Keluar');
+    leaving = false;
+    if (!yes) { if (location.hash !== shown) history.pushState({ k: entry }, '', shown || '#'); return; }
+    guard?.drop?.();
+  }
+  // A question or menu of the screen being left goes with it (the browser's back button).
+  document.querySelectorAll('dialog[open]').forEach((d) => d.close());
+  route();
+}
+// What is typed in a form is also kept when Android closes the app in the background, and is there
+// again the next time that form is opened: { address of the form: what it held }.
+const DRAFT_KEY = 'kartu-mandarin.draft';
+const drafts = () => { try { return JSON.parse(localStorage.getItem(DRAFT_KEY) || 'null') || {}; } catch (e) { return {}; } };
+function putDraft(hash, data) {
+  const all = drafts();
+  if (data) all[hash] = data; else delete all[hash];
+  try { if (Object.keys(all).length) localStorage.setItem(DRAFT_KEY, JSON.stringify(all)); else localStorage.removeItem(DRAFT_KEY); } catch (e) { /* storage full */ }
+}
+/** Guards the form on this screen: read() returns what it holds. Returns the draft kept for it, if any. */
+function guardForm(read) {
+  const hash = location.hash;
+  const clean = JSON.stringify(read());
+  const dirty = () => JSON.stringify(read()) !== clean;
+  guard = {
+    dirty, msg: 'Keluar tanpa menyimpan? Yang sudah Anda ketik akan hilang.',
+    keep: () => putDraft(hash, dirty() ? read() : null), drop: () => putDraft(hash, null),
+  };
+  return drafts()[hash] || null;
+}
+/** After saving: the form may be left without a question. */
+const formSaved = () => { guard?.drop?.(); guard = null; };
+
+// Web: a new version was installed while this page still runs the one before (see sw.js). The next screen
+// starts the app anew, so it never loads data files of another version.
+let outdated = false;
 function route() {
+  if (outdated && !SHARED && pendingQuery === null) { location.reload(); return; }
+  guard = null;
+  shown = location.hash;
   document.body.classList.remove('hwdock');
   if (entry !== null) { scrollAt.set(entry, window.scrollY); if (scrollAt.size > 60) scrollAt.delete(scrollAt.keys().next().value); }
   const known = Number.isFinite(history.state?.k);
   if (!known) history.replaceState({ ...(history.state || {}), k: nextEntry++ }, '');
   entry = history.state.k;
   if (cleanup) { cleanup(); cleanup = null; }
-  if (recNow) recNow.stop();
+  if (recNow) { recNow.dropped = true; recNow.stop(); }
   hwRepaint = null;
   const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
   const deck = id && id !== 'all' ? deckById(id) : null;
@@ -418,7 +469,7 @@ let typingOff = 0;
 document.addEventListener('focusin', (e) => { if (e.target.matches?.('input:not([type=checkbox]):not([type=radio]):not([type=range]), textarea')) { clearTimeout(typingOff); document.body.classList.add('typing'); } });
 document.addEventListener('focusout', () => { clearTimeout(typingOff); typingOff = setTimeout(() => document.body.classList.remove('typing'), 400); });
 app.addEventListener('animationend', (e) => { if (e.target.parentElement === app) app.classList.remove('enter'); });
-window.addEventListener('hashchange', route);
+window.addEventListener('hashchange', leave);
 
 app.addEventListener('click', (e) => {
   const s = e.target.closest('[data-say]');
@@ -495,7 +546,7 @@ function welcomeView() {
     if (S.decks.some((d) => d.src)) {
       S.decks = S.decks.filter((d) => {
         const drop = d.starter && !d.cards.some((c) => c.reps || c.lv);
-        if (drop) S.tomb[deckKey(d)] = Date.now();
+        if (drop) bury(S.tomb, d);
         return !drop;
       });
     }
@@ -748,6 +799,7 @@ function homeView() {
     </div>
   </div>`;
   showUpdCard();
+  showIosCard();
 }
 
 /** "Set saya": every set, one tab per folder (HSK 1, HSK 2, …, Buatan sendiri), like Quizlet's library. */
@@ -869,7 +921,7 @@ function deckView(d) {
   $('#copy')?.addEventListener('click', () => copy(exportText(d), 'Teks berhasil disalin. Tempelkan ke set lain, Quizlet, atau Knowt.'));
   $('#reset')?.addEventListener('click', async () => {
     if (!(await ask(`Atur ulang seluruh kemajuan pada set "${d.title}"? Kartu di dalamnya tidak akan dihapus.`, 'Atur ulang'))) return;
-    d.cards.forEach((c) => Object.assign(c, { lv: 0, reps: 0, ivl: 0, ease: 2.5, due: 0, lapses: 0 }));
+    d.cards.forEach((c) => Object.assign(c, { lv: 0, reps: 0, ivl: 0, ease: 2.5, due: 0, lapses: 0 }, c.miss || c.okrun ? { miss: 0, okrun: 0 } : {}));
     d.best = 0;
     save();
     deckView(d);
@@ -877,9 +929,10 @@ function deckView(d) {
   $('#del')?.addEventListener('click', async () => {
     if (!(await ask(`Hapus set "${d.title}" beserta ${n} kartu di dalamnya?`))) return;
     S.decks = S.decks.filter((x) => x !== d);
-    S.tomb[deckKey(d)] = Date.now();
+    bury(S.tomb, d);
     if (d.src && !S.removed.includes(d.src)) S.removed.push(d.src);
     save();
+    wordsChanged();
     location.replace('#');
   });
 }
@@ -897,7 +950,11 @@ async function copy(text, done) {
 
 function editView(d) {
   const isNewDeck = !d;
+  const TEXT = ['h', 'p', 'm', 'ex'];
+  const textOf = (c) => Object.fromEntries(TEXT.map((f) => [f, c[f] || '']));
   const rows = d ? d.cards.map((c) => ({ ...c })) : [makeCard(), makeCard(), makeCard()];
+  // What the form opened with. A sync may change the set meanwhile, and only what is changed here is saved.
+  let was = { title: d?.title || '', desc: d?.desc || '', cards: Object.fromEntries(rows.map((r) => [r.id, textOf(r)])) };
   const row = (c, i) => `<div class="erow" data-id="${esc(c.id)}">
     <input type="text" class="hz-in" aria-label="Hanzi kartu ${i + 1}" placeholder="汉字" value="${esc(c.h)}" data-f="h" lang="zh">
     <input type="text" aria-label="Pinyin kartu ${i + 1}" placeholder="pinyin (ni3 hao3)" value="${esc(c.p)}" data-f="p" autocapitalize="off" spellcheck="false">
@@ -923,6 +980,17 @@ function editView(d) {
     box.innerHTML = rows.map(row).join('');
     $('#cnt').textContent = `${rows.filter((r) => r.h.trim()).length} kartu`;
   };
+  const draft = guardForm(() => ({
+    title: $('#title').value, desc: $('#desc').value, bulk: $('#bulk').value,
+    rows: rows.filter((r) => TEXT.some((f) => r[f])).map((r) => ({ id: r.id, ...textOf(r) })), was,
+  }));
+  if (draft) {
+    was = draft.was;
+    for (const f of ['title', 'desc', 'bulk']) $(`#${f}`).value = draft[f];
+    const old = new Map(rows.map((r) => [r.id, r]));
+    rows.splice(0, rows.length, ...draft.rows.map((r) => ({ ...(old.get(r.id) || makeCard()), ...r })));
+    toast('Draf yang belum disimpan dibuka kembali.');
+  }
   draw();
   box.addEventListener('input', (e) => {
     const f = e.target.dataset.f;
@@ -958,11 +1026,28 @@ function editView(d) {
     if (!title) { toast('Isi judul set terlebih dahulu.'); $('#title').focus(); return; }
     if (!keep.length) { toast('Tambahkan minimal satu kartu yang berisi hanzi.'); return; }
     if (missing) { toast(`${missing} kartu belum memiliki arti.`); return; }
-    const cards = keep.map((r) => ({ ...r, h: r.h.trim(), p: numToMark(r.p.trim()), m: r.m.trim(), ex: (r.ex || '').trim() }));
+    const desc = $('#desc').value.trim();
+    const now = Date.now();
+    // Only the text comes from the form. A sync may have brought progress, texts or cards while it was open.
+    const live = new Map((d?.cards || []).map((c) => [c.id, c]));
+    const cards = keep.map((r) => {
+      const text = { h: r.h.trim(), p: numToMark(r.p.trim()), m: r.m.trim(), ex: (r.ex || '').trim() };
+      const c = live.get(r.id) || r;
+      if (c !== r && was.cards[r.id]) for (const f of TEXT) if (text[f] === was.cards[r.id][f]) text[f] = c[f] || '';
+      // A library card changed by hand keeps that text when its set file is updated.
+      if (c.src && TEXT.some((f) => text[f] !== (c[f] || ''))) c.tt = now;
+      return Object.assign(c, text);
+    });
     let target = d;
-    if (target) Object.assign(target, { title, desc: $('#desc').value.trim(), cards, starter: false });
-    else { target = makeDeck(title, cards, { desc: $('#desc').value.trim() }); S.decks.unshift(target); }
+    if (target) {
+      const head = { title: title === was.title ? target.title : title, desc: desc === was.desc ? target.desc || '' : desc };
+      if (target.src && (head.title !== target.title || head.desc !== (target.desc || ''))) target.tt = now;
+      Object.assign(target, head, { cards: [...cards, ...target.cards.filter((c) => !was.cards[c.id])], starter: false });
+    } else target = makeDeck(title, cards, { desc });
+    if (!S.decks.includes(target)) S.decks.unshift(target); // new, or deleted on another device meanwhile
     save();
+    formSaved();
+    wordsChanged();
     toast('Tersimpan.');
     location.replace(`#deck/${target.id}`);
   });
@@ -1042,7 +1127,7 @@ function flashView(d) {
     settle();
     const c = st.order[st.i];
     if (!c) return;
-    st.undo.push({ i: st.i, id: c.id, was: st.known.has(c.id) ? 'k' : st.still.has(c.id) ? 's' : '' });
+    st.undo.push({ i: st.i, id: c.id, ok, was: st.known.has(c.id) ? 'k' : st.still.has(c.id) ? 's' : '' });
     (ok ? st.known : st.still).add(c.id);
     (ok ? st.still : st.known).delete(c.id);
     studied(ok ? 1 : 0, 1); save();
@@ -1066,6 +1151,7 @@ function flashView(d) {
     if (!u) return;
     st.known.delete(u.id); st.still.delete(u.id);
     if (u.was === 'k') st.known.add(u.id); else if (u.was === 's') st.still.add(u.id);
+    studied(u.ok ? -1 : 0, -1); save(); // not an answer of today after all
     st.i = u.i; st.flip = false; draw();
   };
   const done = () => {
@@ -1168,6 +1254,9 @@ function exHtml(ex) {
 
 let DICT = null;
 let dictReady = Promise.resolve();
+let dictFile = null; // dict.json, read once
+/** After words were added, changed or removed in the sets: Cari and the word pages know them at once. */
+const wordsChanged = () => { dictReady = loadDict(); };
 async function loadDict() {
   const map = new Map();
   const words = [];
@@ -1181,14 +1270,13 @@ async function loadDict() {
     const row = list.find((x) => sameReading(x[2], key));
     if (!row) list.push([p, m, key]);
     else {
-      const parts = (t) => String(t).split(/\s*[,;]\s*/).filter(Boolean);
-      row[1] = [...new Set([...parts(row[1]), ...parts(m)])].join(', ');
+      row[1] = [...new Set([...splitMeaning(row[1]), ...splitMeaning(m)])].join(', ');
     }
     map.set(h, list);
   };
   try {
-    const r = await fetch('dict.json');
-    if (r.ok) Object.entries(await r.json()).forEach(([h, list]) => list.forEach(([p, m, deck]) => { add(h, p, m); words.push({ h, p, m, deck }); }));
+    if (!dictFile) { const r = await fetch('dict.json'); if (r.ok) dictFile = Object.entries(await r.json()); }
+    (dictFile || []).forEach(([h, list]) => list.forEach(([p, m, deck]) => { add(h, p, m); words.push({ h, p, m, deck }); }));
   } catch (e) { /* offline without cache: own sets still work */ }
   S.decks.forEach((d) => d.cards.forEach((c) => {
     const h = String(c.h).trim();
@@ -1200,6 +1288,7 @@ async function loadDict() {
   DICT = map;
 }
 
+let popAt = 0; // where the page stood when the box opened
 function closeWord() { document.getElementById('wpop')?.remove(); $$('.w.on').forEach((b) => b.classList.remove('on')); }
 function showWord(btn) {
   const same = btn.classList.contains('on');
@@ -1216,6 +1305,7 @@ function showWord(btn) {
   const known = btn.dataset.p || (list.length === 1 ? list[0][0] : '');
   pop.innerHTML = `<div class="wh hz">${hz({ h: w, p: known || list[0]?.[0] || '' })}</div>${list.map(([p, m]) => `<div class="wl">${sayBtn(w, 'icon plain', p)}<b>${py(p)}</b> ${esc(m)}</div>`).join('')}<a class="wmore" href="${wordHref(w)}">Lihat detail kata</a>`;
   document.body.append(pop);
+  popAt = scrollY;
   const r = btn.getBoundingClientRect();
   const pw = pop.offsetWidth; const ph = pop.offsetHeight;
   const left = Math.max(8, Math.min(innerWidth - pw - 8, r.left + r.width / 2 - pw / 2));
@@ -1232,7 +1322,8 @@ document.addEventListener('click', (e) => {
   if (!e.target.closest?.('#wpop')) closeWord();
 }, true);
 addEventListener('hashchange', closeWord);
-addEventListener('scroll', closeWord, { passive: true });
+// Only when the page really moved: the event of a scroll that ended before the tap can come after it.
+addEventListener('scroll', () => { if (Math.abs(scrollY - popAt) > 8) closeWord(); }, { passive: true });
 addEventListener('resize', closeWord);
 
 /** Swipe right = know, left = still learning; a short tap is left to the click handler. */
@@ -1260,14 +1351,6 @@ function swipe(el, onSwipe) {
 }
 
 /* ---------- learn (multiple choice, then write) ---------- */
-
-function options(c, cards, field) {
-  const others = shuffle(cards.filter((x) => x.id !== c.id && x[field] !== c[field]));
-  const seen = new Set([c[field]]);
-  const picks = [];
-  for (const o of others) { if (!seen.has(o[field])) { seen.add(o[field]); picks.push(o); } if (picks.length === 3) break; }
-  return shuffle([c, ...picks]);
-}
 
 function pinyinPad() {
   return `<div class="pinyin-keys" aria-label="Huruf bernada">${['1', '2', '3', '4', 'ü'].map((k) => `<button type="button" data-key="${k}">${k === 'ü' ? 'ü' : `${k}<sup>${['ˉ', 'ˊ', 'ˇ', 'ˋ'][k - 1]}</sup>`}</button>`).join('')}</div>`;
@@ -1316,7 +1399,8 @@ function learnView(d) {
   };
   const mc = (c) => {
     const byMeaning = S.set.front === 'm';
-    const opts = options(c, d.cards, byMeaning ? 'h' : 'm');
+    const opts = cardChoices(c, d.cards, byMeaning ? 'h' : 'm');
+    if (opts.length < 2) { written(c); return; } // every other card means the same
     $('#stage').innerHTML = `${head()}<div class="q">
       <div class="prompt"><span class="label">${byMeaning ? 'Pilih hanzinya' : 'Pilih artinya'}</span>${byMeaning ? `<div class="bigm">${esc(c.m)}</div>` : `${grid(c)}${S.set.showPy ? `<div class="pyb" style="font-size:20px;font-weight:700">${py(c.p)}</div>` : ''}${sayBtn(c.h, undefined, c.p)}`}</div>
       <div class="opts">${opts.map((o, k) => `<button type="button" class="opt" data-id="${esc(o.id)}"><kbd>${k + 1}</kbd>${byMeaning ? `<span class="hz">${hz(o)}</span>` : esc(o.m)}</button>`).join('')}</div>
@@ -1391,6 +1475,12 @@ function learnView(d) {
 
 /* ---------- test ---------- */
 
+/** Whether a word is used in some meaning, so typing it is an answer of its own and not a slip. */
+let slipWords = null; let slipFrom = null;
+function isMeaningWord(w) {
+  if (slipFrom !== WORDS) { slipFrom = WORDS; slipWords = meaningWords(WORDS || []); }
+  return slipWords.has(w);
+}
 function testView(d) {
   const cards = pool(d);
   const setup = () => {
@@ -1416,11 +1506,14 @@ function testView(d) {
     if (cards.length < 2 && type !== 'py' && type !== 'wm') type = 'py';
     if (type === 'tf') {
       const truth = Math.random() < 0.5;
-      const other = shuffle(cards.filter((x) => x.m !== c.m))[0];
+      const other = shuffle(cards.filter((x) => !alike(x, c)))[0];
       return { c, type, truth: truth || !other, shown: truth || !other ? c : other };
     }
-    if (type === 'mc') return { c, type, opts: options(c, d.cards, 'm') };
-    if (type === 'mcr') return { c, type, opts: options(c, d.cards, 'h') };
+    if (type === 'mc' || type === 'mcr') {
+      const opts = cardChoices(c, d.cards, type === 'mc' ? 'm' : 'h');
+      if (opts.length > 1) return { c, type, opts };
+      type = 'py'; // every other card means the same
+    }
     return { c, type };
   };
   const run = (qs) => {
@@ -1441,6 +1534,7 @@ function testView(d) {
           <input type="text" name="q${k}" aria-label="Jawaban soal ${k + 1}" autocapitalize="off" spellcheck="false" placeholder="${q.type === 'py' ? 'pinyin, mis. ni3 hao3' : 'arti dalam bahasa Indonesia'}"></div>`;
       }).join('')}
       <button class="btn primary wide">Kirim jawaban</button></form>`;
+    guard = { msg: 'Keluar dari tes ini? Jawaban Anda belum dinilai dan akan hilang.', dirty: () => [...new FormData($('#test')).values()].some((v) => v.trim()) };
     $('#test').addEventListener('submit', (e) => {
       e.preventDefault();
       const form = e.currentTarget;
@@ -1450,6 +1544,7 @@ function testView(d) {
     });
   };
   const grade = (qs, form) => {
+    guard = null;
     let right = 0;
     const res = qs.map((q, k) => {
       const v = (form.elements[`q${k}`]?.value ?? '').trim();
@@ -1457,7 +1552,7 @@ function testView(d) {
       if (q.type === 'mc' || q.type === 'mcr') ok = v === q.c.id;
       else if (q.type === 'tf') ok = v !== '' && (v === '1') === q.truth;
       else if (q.type === 'py') ok = pinyinMatches(v, q.c.p, { strictTones: S.set.strict });
-      else ok = meaningMatches(v, q.c.m);
+      else ok = meaningMatches(v, q.c.m, isMeaningWord);
       if (ok) right++;
       if (!ok && q.c.lv >= 2) q.c.lv = 1;
       noteAnswer(q.c, ok);
@@ -1468,7 +1563,7 @@ function testView(d) {
     const wrong = res.filter((r) => !r.ok);
     app.innerHTML = `${top(d.title, { kicker: 'Tes', back: `#deck/${d.id}` })}<div class="page study">
       <div class="score"><b>${pct}%</b><div><h2>${right} dari ${qs.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 80 ? 'Bagus, tinggal sedikit lagi.' : 'Ulangi kartu yang salah di mode Belajar.'}</p></div></div>
-      ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="terms">${wrong.map((r) => `<li><div><span class="h">${hz(r.q.c)}</span><span class="p">${py(r.q.c.p)}</span><div class="m">${esc(r.q.c.m)}</div>${r.v && !['mc', 'mcr', 'tf'].includes(r.q.type) ? `<div class="m" style="color:var(--bad)">Jawabanmu: ${esc(r.v)}</div>` : ''}</div>${sayBtn(r.q.c.h, undefined, r.q.c.p)}</li>`).join('')}</ul></div>` : ''}
+      ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="terms">${wrong.map((r) => `<li><div><span class="h">${hz(r.q.c)}</span><span class="p">${py(r.q.c.p)}</span><div class="m">${esc(r.q.c.m)}</div>${r.v && !['mc', 'mcr', 'tf'].includes(r.q.type) ? `<div class="m" style="color:var(--bad)">Jawaban Anda: ${esc(r.v)}</div>` : ''}</div>${sayBtn(r.q.c.h, undefined, r.q.c.p)}</li>`).join('')}</ul></div>` : ''}
       <div class="row"><button type="button" class="btn primary" id="again">Tes baru</button><a class="btn" href="#learn/${esc(d.id)}">Lanjutkan ke mode Belajar</a></div></div>`;
     $('#again').addEventListener('click', setup);
   };
@@ -1480,7 +1575,7 @@ function testView(d) {
 function matchView(d) {
   let timer = 0; let start = 0; let penalty = 0;
   const play = () => {
-    const picks = shuffle(pool(d)).slice(0, 6);
+    const picks = apart(pool(d), 6);
     const tiles = shuffle(picks.flatMap((c) => [{ id: c.id, side: 'h', c }, { id: c.id, side: 'm', c }]));
     let sel = null; let left = picks.length;
     penalty = 0;
@@ -1517,7 +1612,7 @@ function matchView(d) {
     $('#again').addEventListener('click', play);
   };
   app.innerHTML = `${top(d.title, { kicker: 'Cocokkan', back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
-  if (pool(d).length < 2) { $('#stage').innerHTML = '<p class="muted">Butuh minimal 2 kartu.</p>'; return; }
+  if (apart(pool(d), 2).length < 2) { $('#stage').innerHTML = '<p class="muted">Butuh minimal 2 kartu yang artinya berbeda.</p>'; return; }
   cleanup = () => clearInterval(timer);
   play();
 }
@@ -1604,7 +1699,7 @@ function listenView(d) {
         if (!input.value.trim()) return;
         $('#f').hidden = true;
         const ok = pinyinMatches(input.value, c.p, { strictTones: S.set.strict });
-        finish(ok, ok ? '' : `Jawabanmu: ${input.value.trim()}`);
+        finish(ok, ok ? '' : `Jawaban Anda: ${input.value.trim()}`);
       });
       $('#idk').addEventListener('click', () => { $('#f').hidden = true; finish(false); });
     } else {
@@ -1674,7 +1769,7 @@ function tonesView(d) {
       const ok = marks.every(Boolean);
       marks.forEach((m, k) => $(`.tone-col[data-k="${k}"]`).classList.add(m ? 'right' : 'wrong'));
       $$('.tone-btn').forEach((b) => { b.disabled = true; });
-      results.push({ c, ok, note: ok ? '' : `Nadamu: ${picks.map((x) => (x === 5 ? 'netral' : x)).join(' ')}` });
+      results.push({ c, ok, note: ok ? '' : `Nada Anda: ${picks.map((x) => (x === 5 ? 'netral' : x)).join(' ')}` });
       drillMark(c, ok);
       $('#check').hidden = true;
       $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? 'Benar!' : 'Ada nada yang belum tepat.'}
@@ -1960,17 +2055,22 @@ function syncDecks({ quiet = true } = {}) {
     const { add, update } = plan(index, S.decks, S.removed);
     let changed = 0;
     for (const e of add) {
-      try { S.decks.push(deckFromFile(await fetchSet(e))); changed++; } catch (err) { if (!quiet) toast(err.message); }
+      try {
+        const deck = deckFromFile(await fetchSet(e));
+        if (!S.decks.some((d) => d.src === e.id)) { S.decks.push(deck); changed++; } // may have come in by a sync meanwhile
+      } catch (err) { if (!quiet) toast(err.message); }
     }
     for (const e of update) {
       try {
         const file = await fetchSet(e);
-        const i = S.decks.findIndex((d) => d.src === e.id);
-        if (i >= 0) { S.decks[i] = mergeDeck(S.decks[i], file); changed++; }
+        const deck = S.decks.find((d) => d.src === e.id);
+        // In place, so a study screen open on this set keeps saving into it.
+        if (deck) { adopt([deck], [mergeDeck(deck, file)]); accept(SIGS, [deck]); changed++; }
       } catch (err) { if (!quiet) toast(err.message); }
     }
     S.lastSync = Date.now();
     save();
+    if (changed) wordsChanged();
     if (changed) toast(`${changed} set diperbarui dari repositori.`);
     else if (!quiet) toast('Semua set sudah dalam versi terbaru.');
     const name = location.hash.replace(/^#\/?/, '').split('/')[0];
@@ -2037,6 +2137,7 @@ function libraryView(_, __, keep = false) {
     try {
       const n = await addOne(e);
       save();
+      wordsChanged();
       toast(`${e.title} berhasil ditambahkan (${n} kartu).`);
       libraryView(null, null, true);
     } catch (err) { toast(`Gagal menambahkan: ${err.message}`); b.disabled = false; b.textContent = 'Tambahkan'; }
@@ -2055,6 +2156,7 @@ function libraryView(_, __, keep = false) {
     };
     await Promise.all(Array.from({ length: 4 }, worker));
     save();
+    wordsChanged();
     toast(failed ? `${todo.length - failed} bab berhasil ditambahkan, ${failed} gagal. Silakan coba lagi nanti.` : `${todo.length} bab berhasil ditambahkan (${cards} kartu).`);
     libraryView(null, null, true);
   }));
@@ -2171,7 +2273,7 @@ function keepMenu(h, p, m) {
       x.title = on ? 'Tersimpan sebagai kartu' : 'Simpan sebagai kartu';
       x.setAttribute('aria-label', keepLabel(h, on));
     });
-    dictReady = loadDict();
+    wordsChanged();
     if (location.hash.startsWith('#word/')) dictReady.then(route);
   });
   // A tap on the dimmed backdrop closes the menu.
@@ -2224,13 +2326,13 @@ function readListView(_, raw) {
   if (tab !== 'saya') { S.set.readLv = tab; save(); }
   const item = (p, num) => {
     const log = readLog()[p.id];
-    const status = log ? `<span class="tag ok">${p.q.length ? `Selesai · ${log.score}/${log.n} benar` : 'Sudah dibaca'}</span>` : '';
+    const status = log ? `<span class="tag ok">${p.q.length ? `Selesai · ${esc(log.score)}/${esc(log.n)} benar` : 'Sudah dibaca'}</span>` : '';
     return `<a class="rcard${num ? ' num' : ''}${log ? ' done' : ''}" href="#readp/${esc(p.id)}">${num ? `<span class="rno" aria-hidden="true">${log ? icon('check') : num}</span>` : ''}<span class="rbody"><span class="rt hz">${esc(zh(p.t))}</span>${p.ti ? `<span class="ri">${mixHz(p.ti)}</span>` : ''}
       <span class="meta">${p.n} hanzi${p.q.length ? ` · ${p.q.length} soal` : ''} ${status}</span></span></a>`;
   };
   if (tab === 'saya') {
     const list = myReads().map((o) => item({ ...o, n: hanCount(o.text), q: [] }));
-    $('#rlist').innerHTML = `<p class="muted intro">Ketik atau tempelkan teks bahasa Mandarin sendiri, misalnya bacaan dari buku pelajaran Anda. Teks hanya disimpan di perangkat ini dan tidak dibagikan. Setiap kata dapat diketuk untuk melihat artinya.</p>
+    $('#rlist').innerHTML = `<p class="muted intro">Ketik atau tempelkan teks Mandarin, misalnya bacaan dari buku pelajaran, lalu ketuk setiap kata untuk melihat artinya. Hanya Anda yang dapat melihat teks ini.</p>
       ${list.length ? `<div class="rlist">${list.join('')}</div>` : `<div class="empty"><p>Belum ada bacaan sendiri.</p>${NATIVE ? '<p class="muted">Teks Mandarin dari aplikasi lain juga bisa ditambahkan: pilih Bagikan, lalu Xiaoka.</p>' : ''}<a class="btn primary" href="#readnew">${icon('plus')} Tambah bacaan</a></div>`}`;
     return;
   }
@@ -2285,8 +2387,8 @@ function takeShared() {
  * only on the home screen leave the app. Without this, Android closed the app on every back.
  */
 function androidBack() {
-  const dlg = [...document.querySelectorAll('dialog[open]')].pop();
-  if (dlg) { dlg.close(); return 'dialog'; }
+  const d = [...document.querySelectorAll('dialog[open]')].pop();
+  if (d) { d.close(); return 'dialog'; }
   if (document.getElementById('wpop')) { closeWord(); return 'popup'; }
   if (document.body.classList.contains('hwdock')) { document.getElementById('hw-toggle')?.click(); return 'pad'; }
   const own = app.querySelector('#ob-back') || app.querySelector('header.top .bar > a.icon:is([aria-label="Kembali"], [aria-label="Tutup"])');
@@ -2310,12 +2412,15 @@ function readNewView() {
     <p class="muted" style="font-size:14px">Pinyin otomatis dari kamus; hanzi berbacaan ganda (得, 长, 行) bisa keliru.</p>
     <button type="button" class="btn primary wide" id="rsave">Simpan bacaan</button>
   </div>`;
+  const fields = ['rt', 'rx', 'rr'];
+  const draft = guardForm(() => fields.map((f) => $(`#${f}`)?.value));
   if (SHARED) {
+    if (draft) guard.keep = guard.drop = () => {}; // an older text not saved yet stays for the next time
     $('#rt').value = SHARED.title;
     $('#rx').value = SHARED.text;
     $('#rx').insertAdjacentHTML('afterend', '<p class="help" id="rshared">Teks dari aplikasi lain. Periksa dan rapikan dulu bila perlu, lalu simpan.</p>');
     SHARED = null;
-  }
+  } else if (draft) { fields.forEach((f, k) => { $(`#${f}`).value = draft[k]; }); toast('Draf yang belum disimpan dibuka kembali.'); }
   loadTrad(); // traditional text is read with the simplified dictionary
   $('#rsave').addEventListener('click', async () => {
     await Promise.all([dictReady, loadTrad()]);
@@ -2324,6 +2429,7 @@ function readNewView() {
     const id = `u-${Date.now().toString(36)}`;
     myReads().unshift({ id, t: simplified($('#rt').value.trim()) || [...text].slice(0, 12).join(''), text, tr: $('#rr').value.trim(), at: Date.now() });
     save();
+    formSaved();
     location.replace(`#readp/${id}`);
   });
 }
@@ -2394,7 +2500,7 @@ function renderRead(p, all) {
         <button type="button" class="btn wide" id="rdeck" style="margin-top:12px">${icon('cards')} Buat set kartu dari kosakata ini</button></div>` : ''}
       ${qs.length ? `<div class="sec"><h2>Pertanyaan pemahaman</h2>${qs.map((q, k) => `<fieldset class="rq" data-k="${k}"><legend>${k + 1}. ${esc(q.q)}</legend>
         <div class="opts">${q.order.map((o) => `<button type="button" class="opt" data-o="${o}">${esc(q.o[o])}</button>`).join('')}</div></fieldset>`).join('')}
-        <div id="rres" class="rres" aria-live="polite">${log ? `<p class="muted">Hasil terakhir: ${log.score} dari ${log.n} benar.</p>` : ''}</div></div>`
+        <div id="rres" class="rres" aria-live="polite">${log ? `<p class="muted">Hasil terakhir: ${esc(log.score)} dari ${esc(log.n)} benar.</p>` : ''}</div></div>`
         : `<div class="sec"><button type="button" class="btn ${log ? '' : 'primary'} wide" id="rdone">${log ? 'Sudah ditandai selesai dibaca' : 'Tandai selesai dibaca'}</button></div>`}
       ${next ? `<a class="btn wide" href="#readp/${esc(next.id)}" style="margin-top:14px"><span>Berikutnya: <span class="hz">${esc(zh(next.t))}</span></span> ${icon('right')}</a>` : ''}
       ${p.own ? `<div class="sec"><button type="button" class="btn danger wide" id="rdel">Hapus bacaan ini</button></div>` : ''}
@@ -2409,7 +2515,7 @@ function renderRead(p, all) {
     $('#rdeck')?.addEventListener('click', () => {
       const cards = v.map(([h, [pin, m]]) => makeCard({ h, p: pin, m }));
       const deck = makeDeck(`Bacaan: ${p.t}`, cards, { desc: p.own ? 'Kosakata dari bacaan sendiri.' : `Kosakata bacaan HSK ${p.lv}: ${p.ti}.` });
-      S.decks.unshift(deck); save(); loadDict();
+      S.decks.unshift(deck); save(); wordsChanged();
       toast(`Set "${deck.title}" dibuat dengan ${cards.length} kartu.`);
       location.hash = `#deck/${deck.id}`;
     });
@@ -2472,7 +2578,7 @@ function gramListView(_, raw) {
     const q = log[`q${lv}`];
     const syl = g.syl[lv] || [];
     const owner = (i) => pts.find((p) => p.ref.includes(i));
-    $('#glist').innerHTML = `<a class="mockcta" href="#tbq/${lv}">${icon('test')}<span><b>Latihan tata bahasa HSK ${lv}</b><small>Isi bagian kalimat yang kosong · ${QUIZ_SIZE} soal${q ? ` · nilai terbaik ${q.best}/${q.n}` : ''}</small></span>${icon('right')}</a>
+    $('#glist').innerHTML = `<a class="mockcta" href="#tbq/${lv}">${icon('test')}<span><b>Latihan tata bahasa HSK ${lv}</b><small>Isi bagian kalimat yang kosong · ${QUIZ_SIZE} soal${q ? ` · nilai terbaik ${esc(q.best)}/${esc(q.n)}` : ''}</small></span>${icon('right')}</a>
       <div class="rprog"><div class="bar-p"><i style="width:${Math.round((seen / pts.length) * 100)}%"></i></div><span class="muted">${seen} dari ${pts.length} pola sudah dibuka</span></div>
       <div class="rlist">${pts.map((p, k) => `<a class="rcard num${log[p.id] ? ' done' : ''}" href="#tbp/${esc(p.id)}"><span class="rno" aria-hidden="true">${log[p.id] ? icon('check') : k + 1}</span><span class="rbody"><span class="rt hz">${esc(zh(p.t))}</span><span class="ri">${mixHz(p.ti)}</span></span></a>`).join('')}</div>
       <details class="rhelp gsyl"><summary>Daftar resmi tata bahasa HSK ${lv} (${syl.length} butir)</summary>
@@ -3004,7 +3110,7 @@ function practiceView(_, raw) {
       ${mode(`#sandhi/${lv}`, 'tone', 'Perubahan nada', 'Nada 3 + 3, serta bù dan yī yang berubah nada')}
       ${mode(`#liang/${lv}`, 'cards', 'Kata penggolong', 'Memilih kata penggolong yang tepat untuk kata benda')}
       ${mode(`#tbq/${lv}`, 'pen', 'Tata bahasa', `Mengisi bagian kalimat yang kosong (HSK ${lv})`)}
-      ${mode(`#ujian/${lv}`, 'learn', `Kuis kosakata HSK ${lv}`, ex ? `Nilai terbaik ${ex.best}` : '20 soal dalam 10 menit')}
+      ${mode(`#ujian/${lv}`, 'learn', `Kuis kosakata HSK ${lv}`, ex ? `Nilai terbaik ${esc(ex.best)}` : '20 soal dalam 10 menit')}
     </div>
     <p class="muted intro" style="margin-top:14px">Kalimat diambil dari bacaan HSK ${lv}.</p>
   </div>`;
@@ -3244,7 +3350,7 @@ function simakView(_, raw) {
     const item = (p, num) => {
       const log = logs[p.id];
       return `<a class="rcard${num ? ' num' : ''}${log ? ' done' : ''}" href="#dengarp/${esc(p.id)}">${num ? `<span class="rno" aria-hidden="true">${log ? icon('check') : num}</span>` : ''}<span class="rbody"><span class="rt hz">${esc(zh(p.t))}</span><span class="ri">${mixHz(p.ti)}</span>
-        <span class="meta">${storySentences(p).length} kalimat${p.q.length ? ` · ${p.q.length} soal` : ''}${log ? ` <span class="tag ok">${log.n ? `${log.score}/${log.n} benar` : 'Sudah didengar'}</span>` : ''}</span></span></a>`;
+        <span class="meta">${storySentences(p).length} kalimat${p.q.length ? ` · ${p.q.length} soal` : ''}${log ? ` <span class="tag ok">${log.n ? `${esc(log.score)}/${esc(log.n)} benar` : 'Sudah didengar'}</span>` : ''}</span></span></a>`;
     };
     $('#slist').innerHTML = `<p class="muted intro">Dengarkan per kalimat tanpa teks, lalu jawab soalnya. Teks bisa dibuka kapan saja.</p>
       ${babs.length ? `<h2 class="sec">Cerita per bab <small class="muted">${babs.length}</small></h2><div class="rlist">${babs.map((p) => item(p, Number(p.id.split('-')[1]))).join('')}</div>` : ''}
@@ -3350,7 +3456,7 @@ function renderListen(p, all) {
     <ol class="ltrans" id="ltrans"></ol>
     ${qs.length ? `<div class="sec"><h2>Pertanyaan pemahaman</h2><p class="muted" style="margin-bottom:10px">Coba jawab sebelum membuka teks.</p>${qs.map((q, k) => `<fieldset class="rq" data-k="${k}"><legend>${k + 1}. ${esc(q.q)}</legend>
       <div class="opts">${q.order.map((o) => `<button type="button" class="opt" data-o="${o}">${esc(q.o[o])}</button>`).join('')}</div></fieldset>`).join('')}
-      <div id="lres" class="rres" aria-live="polite">${log?.n ? `<p class="muted">Hasil terakhir: ${log.score} dari ${log.n} benar.</p>` : ''}</div></div>` : ''}
+      <div id="lres" class="rres" aria-live="polite">${log?.n ? `<p class="muted">Hasil terakhir: ${esc(log.score)} dari ${esc(log.n)} benar.</p>` : ''}</div></div>` : ''}
     <div class="row" style="margin-top:14px">${p.own ? '' : `<a class="btn" href="#readp/${esc(p.id)}">${icon('read')} Buka di Bacaan</a>`}
       ${next ? `<a class="btn grow" href="#dengarp/${esc(next.id)}"><span>Berikutnya: <span class="hz">${esc(zh(next.t))}</span></span> ${icon('right')}</a>` : ''}</div>
   </div>`;
@@ -3605,7 +3711,7 @@ function ujianView(_, raw) {
       clearInterval(timer);
       $('#stage').innerHTML = `<div class="q"><h2>Kuis kosakata HSK ${lv}</h2>
         <p>${EXAM_SIZE} soal kosakata HSK ${lv} · ${EXAM_SECONDS / 60} menit · jawaban tidak bisa diubah · lulus ${PASS}.</p>
-        ${best ? `<p class="muted">Nilai terbaik ${best.best}, terakhir ${best.last}.</p>` : ''}
+        ${best ? `<p class="muted">Nilai terbaik ${esc(best.best)}, terakhir ${esc(best.last)}.</p>` : ''}
         <button type="button" class="btn primary wide" id="go">Mulai ujian</button></div>`;
       $('#go').addEventListener('click', run);
       $('#go').focus();
@@ -3642,6 +3748,7 @@ function ujianView(_, raw) {
         $$('.opt').forEach((b) => b.addEventListener('click', () => { picks[k] = Number(b.dataset.j); k++; show(); }));
       };
       let ended = false;
+      guard = { msg: 'Keluar dari kuis ini? Jawaban Anda belum dinilai dan akan hilang.', dirty: () => picks.length > 0 && !ended };
       const finish = () => {
         if (ended) return;
         ended = true;
@@ -3660,7 +3767,7 @@ function ujianView(_, raw) {
         $('#again').addEventListener('click', run);
         $('#xdeck')?.addEventListener('click', () => {
           const deck = makeDeck(`Kuis HSK ${lv}: kata yang salah`, wrong.map((q) => makeCard({ h: q.w.h, p: q.w.p, m: q.w.m })), { desc: `Kata yang salah dijawab pada kuis kosakata HSK ${lv}.` });
-          S.decks.unshift(deck); save();
+          S.decks.unshift(deck); save(); wordsChanged();
           location.hash = `#deck/${deck.id}`;
         });
       };
@@ -3727,7 +3834,7 @@ function mockView(_, raw) {
       <p class="muted" style="font-size:14px">Format soal mengikuti HSK 3.0; waktu dan batas lulus ${MOCK_PASS}% perkiraan. Soal dibuat dari kosakata aplikasi ini, bukan soal ujian asli.${lv >= 5 ? ' Karangan HSK 5–6 diganti menyusun kalimat panjang, karena karangan tidak bisa dinilai otomatis.' : ''}</p>
       <button type="button" class="btn primary wide" id="go">Mulai simulasi</button>
       ${S.mockLast?.mock.lv === lv ? '<button type="button" class="btn wide" id="lastrev" style="margin-top:8px">Lihat pembahasan simulasi terakhir</button>' : ''}</div>
-      ${hist.length ? `<div class="sec"><h2>Riwayat</h2><ul class="terms">${hist.map((h) => `<li><div><b>${h.total}/${h.max}</b> ${h.pass ? '<span class="tag ok">Lulus</span>' : '<span class="tag">Belum lulus</span>'}<div class="m">${new Date(h.at).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })} · ${Object.entries(h.secs).map(([k, s]) => `${secName(k)} ${s}`).join(' · ')}</div></div></li>`).join('')}</ul></div>` : ''}`;
+      ${hist.length ? `<div class="sec"><h2>Riwayat</h2><ul class="terms">${hist.map((h) => `<li><div><b>${esc(h.total)}/${esc(h.max)}</b> ${h.pass ? '<span class="tag ok">Lulus</span>' : '<span class="tag">Belum lulus</span>'}<div class="m">${new Date(h.at).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })} · ${Object.entries(h.secs).map(([k, s]) => `${secName(k)} ${esc(s)}`).join(' · ')}</div></div></li>`).join('')}</ul></div>` : ''}`;
     $('#go').addEventListener('click', () => {
       const mock = buildMock({ words: WORDS, readings: all, lv });
       S.mockRun = { mock, answers: [], plays: [], k: 0, t0: Date.now() };
@@ -3792,7 +3899,7 @@ function mockView(_, raw) {
       $('#stage').innerHTML = `<div class="mockbar"><span><b>${secName(q.sec)}</b> · Soal ${n} dari ${inSec.length}</span><span>${icon('chart')} ${done}/${qs.length} dijawab</span><span class="clock">Sisa <b id="clock">${clock()}</b></span></div>
         <div class="progress"><i style="width:${(done / qs.length) * 100}%"></i></div>
         <div class="q"><div class="prompt"><span class="label">${typeLabel[q.type]}</span>${audio}</div>${body}</div>
-        <div class="row mocknav"><button type="button" class="btn" id="prev" ${k ? '' : 'disabled'}>${icon('left')} Sebelumnya</button><button type="button" class="btn ghost" id="grid">Daftar soal</button>${k < qs.length - 1 ? `<button type="button" class="btn primary" id="next">Berikutnya ${icon('right')}</button>` : '<button type="button" class="btn primary" id="hand">Kumpulkan</button>'}</div>
+        <div class="row mocknav"><button type="button" class="btn" id="prev" aria-label="Soal sebelumnya" ${k ? '' : 'disabled'}>${icon('left')}</button><button type="button" class="btn ghost" id="grid">Daftar soal</button>${k < qs.length - 1 ? `<button type="button" class="btn primary" id="next">Berikutnya</button>` : '<button type="button" class="btn primary" id="hand">Kumpulkan</button>'}</div>
         <div id="gridbox" hidden>${['L', 'R', 'W'].filter((s) => qs.some((x) => x.sec === s)).map((s) => `<h3 class="gridh">${secName(s)}</h3><div class="qgrid">${qs.map((x, j) => (x.sec === s ? `<button type="button" class="qn${answered(j) ? ' done' : ''}${j === k ? ' now' : ''}" data-go="${j}">${qs.filter((y, i) => y.sec === s && i <= j).length}</button>` : '')).join('')}</div>`).join('')}
           <button type="button" class="btn primary wide" id="hand2" style="margin-top:12px">Kumpulkan dan nilai</button></div>`;
       const go = (j) => { r.k = Math.max(0, Math.min(qs.length - 1, j)); keep(); window.scrollTo(0, 0); draw(); }; // draw() may scroll the buttons above the pad
@@ -3882,6 +3989,7 @@ function mockView(_, raw) {
 
 const recs = new Map(); // text → object URL of the last recording (this visit only)
 let recNow = null;
+let recAsked = false; // the microphone is being opened: a second tap must not start another recording
 function recInner(text) {
   const has = recs.has(text);
   return `${toneFb(text)}<button type="button" class="btn" data-rec="${esc(text)}">${icon('mic')} ${has ? 'Rekam ulang' : 'Rekam suara saya'}</button>${has ? `<button type="button" class="btn" data-recplay="${esc(text)}">${icon('sound')} Rekaman saya</button><button type="button" class="btn" data-reccmp="${esc(text)}">Bandingkan</button>` : ''}`;
@@ -3901,12 +4009,15 @@ function playRec(text) {
 }
 async function toggleRec(text, btn) {
   if (recNow) { recNow.stop(); return; }
+  if (recAsked) return;
   if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) { toast('Perangkat ini tidak mendukung perekaman suara.'); return; }
   let stream;
+  recAsked = true;
   try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) {
     toast(NATIVE ? 'Izin mikrofon ditolak. Izinkan mikrofon untuk Xiaoka di Setelan ponsel.' : 'Izin mikrofon ditolak. Izinkan mikrofon untuk situs ini di pengaturan peramban.');
     return;
-  }
+  } finally { recAsked = false; }
+  if (!btn.isConnected) { stream.getTracks().forEach((t) => t.stop()); return; } // left the screen meanwhile
   const mr = new MediaRecorder(stream);
   const chunks = [];
   mr.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data); };
@@ -3915,6 +4026,7 @@ async function toggleRec(text, btn) {
     clearTimeout(limit);
     stream.getTracks().forEach((t) => t.stop());
     recNow = null;
+    if (mr.dropped) return;
     if (chunks.length) {
       if (recs.has(text)) URL.revokeObjectURL(recs.get(text));
       const blob = new Blob(chunks, { type: mr.mimeType || 'audio/webm' });
@@ -4093,6 +4205,7 @@ function wordView(_, raw) {
       if (!S.decks.some((d) => d.src === chapter.id)) S.decks.push(deck);
       S.removed = S.removed.filter((x) => x !== chapter.id);
       save();
+      wordsChanged();
       toast(`${chapter.title} berhasil ditambahkan.`);
       wordView(null, raw);
     } catch (err) { toast(`Gagal menambahkan: ${err.message}`); e.currentTarget.disabled = false; }
@@ -4116,8 +4229,10 @@ function statsView() {
   const active = rows.filter((r) => r.n).length;
   const max = Math.max(10, ...rows.map((r) => r.n));
   const fmt = (d) => new Date(`${d}T12:00`).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' });
-  const bars = `<div class="chart" role="img" aria-label="Jumlah jawaban per hari selama 30 hari terakhir">
-    <div class="bars">${rows.map((r) => `<div class="bcol" title="${fmt(r.d)}: ${r.n} jawaban${r.n ? `, ${Math.round((r.ok / r.n) * 100)}% benar` : ''}"><i style="height:${(r.n / max) * 100}%"></i></div>`).join('')}</div>
+  const dayOf = (k) => (k === 29 ? 'Hari ini' : fmt(days[k]));
+  const told = ({ n, ok }) => (n ? `${n} jawaban, ${Math.round((ok / n) * 100)}% benar` : 'tidak ada jawaban');
+  const bars = `<p class="dayline" id="dayline"></p><div class="chart">
+    <div class="bars" id="bars" tabindex="0" role="slider" aria-label="Jawaban per hari, 30 hari terakhir" aria-valuemin="0" aria-valuemax="29">${rows.map((r) => `<div class="bcol"><i style="height:${(r.n / max) * 100}%"></i></div>`).join('')}</div>
     <div class="axis"><span>${fmt(days[0])}</span><span>Hari ini</span></div></div>`;
   // Forecast: cards due on each of the next 7 days (overdue cards count for today).
   const cards = allCards();
@@ -4140,11 +4255,11 @@ function statsView() {
       <div><b>${streakNow()}</b><span>hari beruntun</span></div>
       <div><b>${total}</b><span>jawaban, 30 hari</span></div>
       <div><b>${total ? `${Math.round((right / total) * 100)}%` : '–'}</b><span>jawaban benar</span></div></div>
-    ${S.streak.best ? `<p class="help" style="margin:-6px 0 0">Rekor beruntun terpanjang Anda: ${S.streak.best} hari.</p>` : ''}
+    ${S.streak.best ? `<p class="help" style="margin:-6px 0 0">Rekor beruntun terpanjang Anda: ${esc(S.streak.best)} hari.</p>` : ''}
     ${!total && !seen.length ? `<div class="empty card"><div class="tzg"><span>始</span></div><p><b>Belum ada catatan belajar.</b><br>Jawab beberapa kartu, lalu grafik aktivitas dan jadwal ulasan Anda akan muncul di sini.</p><a class="btn primary" href="#review/all">Mulai belajar</a></div>` : `
     <div class="q"><h2 class="sub" style="margin:0">Aktivitas 30 hari terakhir</h2>
       ${total ? bars : '<p class="muted">Belum ada catatan. Statistik mulai tercatat setelah Anda menjawab kartu di mode mana pun.</p>'}
-      ${total ? `<p class="help">Anda belajar pada ${active} dari 30 hari terakhir. Arahkan kursor atau sentuh lama sebuah batang untuk melihat rinciannya.</p>` : ''}</div>
+      ${total ? `<p class="help">Anda belajar pada ${active} dari 30 hari terakhir. Sentuh grafik untuk melihat hari lain.</p>` : ''}</div>
     <div class="q"><h2 class="sub" style="margin:0">Jadwal ulasan 7 hari ke depan</h2>
       <div class="fc">${fc.map((n, k) => `<div><span class="muted">${wd(k)}</span><div class="bar-p" aria-hidden="true"><i style="width:${(n / fmax) * 100}%"></i></div><b>${n}</b></div>`).join('')}</div></div>`}
     <div class="q"><h2 class="sub" style="margin:0">Penguasaan per tingkat HSK</h2>
@@ -4153,6 +4268,26 @@ function statsView() {
       ${own.length ? meter('Set buatan Anda', own.filter(isMastered).length, own.length, own.length) : ''}
       <p class="help">Sebuah kartu dianggap dikuasai setelah dijawab benar dalam mode Belajar atau berselang ulasan minimal 21 hari.</p></div>
   </div>`;
+  const chart = $('#bars');
+  if (!chart) return;
+  let on = -1;
+  const pick = (k) => {
+    k = Math.max(0, Math.min(29, k));
+    if (k === on) return;
+    on = k;
+    $$('.bcol').forEach((b, j) => b.classList.toggle('on', j === k));
+    $('#dayline').innerHTML = `<b>${dayOf(k)}</b>: ${told(rows[k])}`;
+    chart.setAttribute('aria-valuenow', k);
+    chart.setAttribute('aria-valuetext', `${dayOf(k)}: ${told(rows[k])}`);
+  };
+  const under = (e) => { const r = chart.getBoundingClientRect(); pick(Math.floor(((e.clientX - r.left) / r.width) * 30)); };
+  chart.addEventListener('pointerdown', under);
+  chart.addEventListener('pointermove', under);
+  chart.addEventListener('keydown', (e) => {
+    const to = { ArrowLeft: on - 1, ArrowDown: on - 1, ArrowRight: on + 1, ArrowUp: on + 1, Home: 0, End: 29 }[e.key];
+    if (to !== undefined) { e.preventDefault(); pick(to); }
+  });
+  pick(29);
 }
 
 /* ---------- daily reminder (Android) ---------- */
@@ -4263,9 +4398,52 @@ async function drive(path, token, { method = 'GET', body, type, upload = false }
   return r;
 }
 
-// Screens where nothing is being studied or edited, so the data can be swapped underneath.
+// Screens that may be drawn again when data from another device arrives. Any other screen stays as it
+// is: the merged data goes into the objects it already uses (adopt), so nothing answered there is lost.
 const QUIET_VIEWS = ['', 'library', 'settings', 'stats', 'search', 'read', 'word'];
 const quietView = () => QUIET_VIEWS.includes(location.hash.replace(/^#\/?/, '').split('/')[0]);
+
+/**
+ * The sync files in Drive, oldest first: [{ id, data }]. Usually one; two devices that signed in at the
+ * same moment may each have made one. `data` is null for an empty file, left by a first upload that was
+ * cut off. Throws when a file cannot be read: uploading then would put this device's copy in its place.
+ */
+async function syncFiles(token) {
+  const refused = (r) => new Error(`Google Drive menolak permintaan (${r.status}).`);
+  const q = encodeURIComponent(`name='${SYNC_NAME}'`);
+  const found = await drive(`files?spaces=appDataFolder&q=${q}&orderBy=createdTime&fields=files(id,size)`, token);
+  if (!found.ok) throw refused(found);
+  const out = [];
+  for (const { id, size } of (await found.json()).files || []) {
+    const r = await drive(`files/${id}?alt=media`, token);
+    if (!r.ok) throw refused(r);
+    const text = (await r.text()).trim();
+    if (!text && Number(size) > 0) throw new Error('Google Drive tidak mengirim isi berkasnya. Coba lagi nanti.');
+    let data = null;
+    try { data = text && clean(JSON.parse(text)); } catch (e) { /* not JSON */ }
+    if (!text || (data?.app === 'kartu-mandarin' && data.decks)) out.push({ id, data: data || null });
+    else {
+      // Damaged: put aside under another name, so syncing goes on with a new file.
+      const aside = await drive(`files/${id}`, token, { method: 'PATCH', type: 'application/json', body: JSON.stringify({ name: `rusak-${SYNC_NAME}` }) });
+      if (!aside.ok) throw refused(aside);
+    }
+  }
+  return out;
+}
+/** Merges the sync files into S. Returns whether that brought anything new. */
+function takeRemote(files) {
+  const shot = () => JSON.stringify([S.decks, S.reads, S.listens, S.myReads, S.exams, S.mocks, S.grams, S.logsOther]);
+  const before = shot();
+  SIGS = stamp(S.decks, SIGS);
+  for (const f of files) {
+    if (!f.data) continue;
+    const next = mergeState(S, f.data, S.dev);
+    next.decks = adopt(S.decks, next.decks);
+    S = next;
+  }
+  SIGS = stamp(S.decks);
+  return shot() !== before;
+}
 
 async function syncNow({ interactive = false } = {}) {
   if (syncBusy || !S.sync.on) return false;
@@ -4274,28 +4452,10 @@ async function syncNow({ interactive = false } = {}) {
   try {
     const token = await googleToken(interactive);
     if (!token) return false;
-    let id = S.sync.fileId;
-    let remote = null;
-    if (id) {
-      const r = await drive(`files/${id}?alt=media`, token);
-      if (r.status === 404) id = null; else if (r.ok) remote = await r.json(); else throw new Error(`Google Drive menolak permintaan (${r.status}).`);
-    }
-    if (!id) {
-      const q = encodeURIComponent(`name='${SYNC_NAME}'`);
-      const r = await drive(`files?spaces=appDataFolder&q=${q}&fields=files(id)`, token);
-      if (!r.ok) throw new Error(`Google Drive menolak permintaan (${r.status}).`);
-      id = (await r.json()).files?.[0]?.id || null;
-      if (id) { const f = await drive(`files/${id}?alt=media`, token); if (f.ok) remote = await f.json(); }
-    }
-    let changed = false;
-    if (remote) {
-      const before = JSON.stringify([S.decks, S.reads, S.listens, S.myReads, S.logsOther]);
-      const merged = mergeState(S, remote, S.dev);
-      S = merged;
-      SIGS = stamp(S.decks);
-      changed = JSON.stringify([S.decks, S.reads, S.listens, S.myReads, S.logsOther]) !== before;
-    }
+    const files = await syncFiles(token);
+    const changed = takeRemote(files);
     const body = JSON.stringify(toSyncFile(S, S.dev));
+    let id = files[0]?.id;
     if (!id) {
       const r = await drive('files?fields=id', token, { method: 'POST', type: 'application/json', body: JSON.stringify({ name: SYNC_NAME, parents: ['appDataFolder'] }) });
       if (!r.ok) throw new Error(`Google Drive menolak permintaan (${r.status}).`);
@@ -4303,17 +4463,20 @@ async function syncNow({ interactive = false } = {}) {
     }
     const up = await drive(`files/${id}?uploadType=media`, token, { method: 'PATCH', upload: true, type: 'application/json', body });
     if (!up.ok) throw new Error(`Gagal mengunggah ke Google Drive (${up.status}).`);
+    // What the other files held is in this one now.
+    for (const f of files.slice(1)) await drive(`files/${f.id}`, token, { method: 'DELETE' }).catch(() => {});
     if (!S.sync.email) {
       const me = await drive('about?fields=user(emailAddress)', token).then((r) => (r.ok ? r.json() : null)).catch(() => null);
       if (me?.user?.emailAddress) S.sync.email = me.user.emailAddress;
     }
-    Object.assign(S.sync, { fileId: id, last: Date.now(), err: '' });
+    Object.assign(S.sync, { last: Date.now(), err: '' });
     saveQuiet();
-    if (changed) { dictReady = loadDict(); if (quietView()) route(); }
+    if (changed) { wordsChanged(); if (quietView()) route(); }
     if (interactive) toast(changed ? 'Sinkronisasi selesai. Data dari perangkat lain sudah digabungkan.' : 'Sinkronisasi selesai.');
     return true;
   } catch (e) {
-    S.sync.err = e.message || 'Sinkronisasi gagal.';
+    // The browser's own words for a lost connection ("Failed to fetch") are in English.
+    S.sync.err = e instanceof TypeError ? 'Tidak dapat menghubungi Google Drive. Periksa koneksi internet.' : e.message || 'Sinkronisasi gagal.';
     saveQuiet();
     if (interactive) toast(S.sync.err);
     return false;
@@ -4422,6 +4585,20 @@ function showUpdCard() {
     <button type="button" class="icon plain" id="upd-x" aria-label="Tutup pemberitahuan">${icon('x')}</button></div>`);
   $('#upd-x').addEventListener('click', () => { updPut({ ...updGet(), seen: u.version }); $('#upd')?.remove(); });
 }
+/* ---------- the web version in Safari (iPhone, iPad) ---------- */
+
+// Safari deletes the data of a site after seven days of use without a visit to it, but not that of a site on
+// the Home Screen. Installed there the app starts empty, so whoever has studied already saves a backup first.
+const IOS_KEY = 'kartu-mandarin.ios'; // set once the notice was closed; for this device only
+const iosTab = () => !NATIVE && (/iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1))
+  && !navigator.standalone && !matchMedia('(display-mode: standalone)').matches;
+function showIosCard() {
+  const day = $('.daycard');
+  if (!day || !iosTab() || localStorage.getItem(IOS_KEY)) return;
+  day.insertAdjacentHTML('afterend', `<div class="updcard" id="ios"><span class="txt"><b>Pasang di Layar Utama</b><small>Safari dapat menghapus data situs yang 7 hari tidak dibuka. Buka menu Bagikan, lalu pilih Tambah ke Layar Utama.${Object.keys(S.log || {}).length ? ' Kemajuan di sini tidak ikut pindah: <a href="#settings">simpan cadangan</a> dulu, lalu pulihkan di sana.' : ''}</small></span>
+    <button type="button" class="icon plain" id="ios-x" aria-label="Tutup pemberitahuan">${icon('x')}</button></div>`);
+  $('#ios-x').addEventListener('click', () => { try { localStorage.setItem(IOS_KEY, '1'); } catch (e) { /* shown again next time */ } $('#ios')?.remove(); });
+}
 /** Pengaturan → Tentang → Versi: the newer APK to install, or a button to look for one. */
 function drawUpdRow(note = '') {
   const act = $('#upd-act');
@@ -4487,10 +4664,10 @@ function settingsView() {
     ${group('Sinkronisasi akun Google', `<div class="set-row block" id="sync-box">${syncSettingsHtml()}</div>`)}
     ${group('Cadangan', `
       <div class="set-row block"><p class="help">${S.sync.on ? 'Cadangan berupa file yang Anda simpan sendiri, terpisah dari sinkronisasi Google.' : 'Data hanya tersimpan di perangkat ini. Simpan cadangan sebelum berganti ponsel atau menghapus data aplikasi.'}</p>
-      <div class="row">${NATIVE ? '<button type="button" class="btn" id="backup">Salin cadangan</button>' : '<button type="button" class="btn" id="dl">Simpan cadangan</button>'}
-        <label class="btn" for="file">Pulihkan dari file</label><input type="file" id="file" accept=".json,application/json,text/plain" hidden></div></div>
-      <details class="set-row"><summary>Cara lain: salin dan tempel teks</summary><p class="help">Untuk memindahkan data lewat aplikasi catatan atau chat.</p>${NATIVE ? '' : '<button type="button" class="btn" id="backup">Salin cadangan sebagai teks</button>'}<textarea id="paste" placeholder="Tempel isi cadangan di sini untuk memulihkan" style="margin-top:8px"></textarea><button type="button" class="btn" id="restore" style="margin-top:8px">Pulihkan dari teks</button></details>`)}
-    ${group('Tentang', `<div class="set-row"><span class="txt"><b>Xiaoka <span class="hz" lang="zh-CN">小卡</span></b><small>${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${S.streak.best || 0} hari</small></span></div>
+      <div class="row"><button type="button" class="btn" id="dl">Simpan cadangan</button>
+        <label class="btn" for="file">Pulihkan dari file</label><input type="file" id="file" ${NATIVE ? '' : 'accept=".json,application/json,text/plain"'} hidden></div></div>
+      <details class="set-row"><summary>Cara lain: salin dan tempel teks</summary><p class="help">Untuk memindahkan data lewat aplikasi catatan atau chat.</p><button type="button" class="btn" id="backup">Salin cadangan sebagai teks</button><textarea id="paste" placeholder="Tempel isi cadangan di sini untuk memulihkan" style="margin-top:8px"></textarea><button type="button" class="btn" id="restore" style="margin-top:8px">Pulihkan dari teks</button></details>`)}
+    ${group('Tentang', `<div class="set-row"><span class="txt"><b>Xiaoka <span class="hz" lang="zh-CN">小卡</span></b><small>${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${esc(S.streak.best || 0)} hari</small></span></div>
       ${!NATIVE && GOATCOUNTER ? tog('stats', s.stats !== false, 'Hitung kunjungan (anonim)', 'Satu hitungan setiap web dibuka, lewat GoatCounter: tanpa cookie, tanpa akun, tanpa isi kartu atau kata yang dicari. Hanya jumlah, situs asal, negara, dan jenis perangkat.') : ''}
       <a class="set-row" href="https://github.com/joseyap124/Kartu-Mandarin" target="_blank" rel="noopener"><span class="txt"><b>Kode sumber</b><small>github.com/joseyap124/Kartu-Mandarin</small></span>${icon('right')}</a>
       <div class="set-row"><span class="txt"><b>Versi</b><small id="ver">${verText()}</small><small id="upd-state" aria-live="polite" hidden></small></span><span id="upd-act"></span></div>`)}
@@ -4530,31 +4707,43 @@ function settingsView() {
   bind('theme', (el) => { s.theme = el.value; applyTheme(); });
   bind('script', (el) => { s.script = el.value; applyScript(); if (tradOn()) loadTrad(); });
   $('#test-voice').addEventListener('click', () => say('你好', 'nǐ hǎo'));
-  const backup = () => JSON.stringify({ app: 'kartu-mandarin', version: 1, saved: new Date().toISOString(), decks: S.decks, streak: S.streak, reads: S.reads || {}, listens: S.listens || {}, myReads: S.myReads || [], exams: S.exams || {} }, null, 1);
-  $('#backup').addEventListener('click', () => copy(backup(), 'Cadangan berhasil disalin. Simpan di aplikasi catatan atau kirimkan ke surel Anda sendiri.'));
-  $('#dl')?.addEventListener('click', () => {
+  $('#backup').addEventListener('click', () => {
+    const text = makeBackup(S);
+    // Android drops a clipboard text of about a megabyte (two bytes per letter) without telling the page.
+    if (NATIVE && text.length > 400_000) { toast('Data terlalu besar untuk disalin. Pakai tombol Simpan cadangan.'); return; }
+    copy(text, 'Cadangan berhasil disalin. Simpan di aplikasi catatan atau kirimkan ke surel Anda sendiri.');
+  });
+  $('#dl').addEventListener('click', async () => {
+    const name = `xiaoka-cadangan-${localDay()}.json`;
+    const text = makeBackup(S);
+    if (NATIVE) {
+      // The KartuFile plugin lets the person choose where the file goes (Unduhan, Drive, …).
+      try { if ((await Plugins.KartuFile.save({ name, text })).saved) toast('Cadangan tersimpan.'); } catch (e) { toast('Cadangan gagal disimpan. Coba pilih tempat lain.'); }
+      return;
+    }
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([backup()], { type: 'application/json' }));
-    a.download = `kartu-mandarin-${localDay()}.json`;
+    a.href = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+    a.download = name;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   });
   const restore = async (text) => {
-    let decks;
-    try { decks = readBackup(text); } catch (e) { toast(e.message); return; }
-    if (!decks.length) { toast('Cadangan ini tidak berisi set.'); return; }
-    if (!(await ask(`Ganti seluruh data dengan ${decks.length} set dari cadangan? Data yang ada sekarang akan hilang.`, 'Pulihkan'))) return;
-    S.decks = decks;
-    try {
-      const data = JSON.parse(text);
-      if (data.streak && typeof data.streak.n === 'number') S.streak = data.streak;
-      if (data.reads && typeof data.reads === 'object') S.reads = data.reads;
-      if (data.listens && typeof data.listens === 'object') S.listens = data.listens;
-      if (Array.isArray(data.myReads)) S.myReads = data.myReads.filter((o) => o && o.id && o.text);
-      if (data.exams && typeof data.exams === 'object') S.exams = data.exams;
-    } catch (e) { /* streak and readings are optional */ }
-    save();
-    toast(`${decks.length} set berhasil dipulihkan.`);
+    let b;
+    try { b = readBackup(text); } catch (e) { toast(e.message); return; }
+    if (!b.decks.length) { toast('Cadangan ini tidak berisi set.'); return; }
+    const at = new Date(b.saved);
+    const when = Number.isNaN(at.getTime()) ? '' : ` tanggal ${at.toLocaleDateString('id-ID', { dateStyle: 'long' })}`;
+    if (!(await ask(`Ganti semua data dengan cadangan${when} (${b.decks.length} set)? Data yang ada sekarang akan hilang.`, 'Pulihkan'))) return;
+    const before = S;
+    S = restored(S, b, { win: S.sync.on });
+    if (!saveQuiet()) { S = before; return; }
+    SIGS = stamp(S.decks);
+    syncSoon();
+    applyTheme(); applyScript();
+    if (tradOn()) loadTrad();
+    wordsChanged();
+    scheduleReminders();
+    toast(`${b.decks.length} set berhasil dipulihkan.`);
     location.replace('#');
   };
   $('#file').addEventListener('change', async (e) => { const f = e.target.files[0]; if (f) restore(await f.text()); e.target.value = ''; });
@@ -4595,9 +4784,20 @@ syncDecks();
 scheduleReminders();
 pushWidget();
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) { scheduleReminders(); pushWidget(); if (quietView()) syncNow(); } else if (S.sync.on && (NATIVE || gToken) && Date.now() - (S.sync.last || 0) > 5 * 60_000 && quietView()) syncNow();
+  // Leaving the app from a study screen is common, so what was answered goes up from any screen, as
+  // long as Google's permission is still valid: signing in again needs the app on screen.
+  if (document.hidden) { guard?.keep?.(); scheduleReminders(); pushWidget(); if (gToken?.exp > Date.now() + 60_000) syncNow(); } else if (S.sync.on && (NATIVE || gToken) && Date.now() - (S.sync.last || 0) > 5 * 60_000 && quietView()) syncNow();
 });
 // On opening: the app signs in quietly; the browser syncs only while its token from the last tap is valid.
 if (S.sync.on && (NATIVE || gToken)) setTimeout(() => { if (quietView()) syncNow(); }, 1500);
 if (window.speechSynthesis) window.speechSynthesis.getVoices();
-if (!NATIVE && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+// Web, once something was studied: asks the browser not to clear the data by itself when space runs low.
+// Not in Firefox, which would show a question for it.
+if (!NATIVE && Object.keys(S.log || {}).length && !/Firefox/.test(navigator.userAgent)) {
+  try { navigator.storage?.persist?.().catch(() => {}); } catch (e) { /* as before */ }
+}
+if (!NATIVE && 'serviceWorker' in navigator && (location.protocol === 'https:' || window.__KARTU_TEST_SW)) {
+  const sw = navigator.serviceWorker;
+  if (sw.controller) sw.addEventListener('controllerchange', () => { outdated = true; });
+  sw.register('sw.js').catch(() => {});
+}
