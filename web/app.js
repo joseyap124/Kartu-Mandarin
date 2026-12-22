@@ -256,29 +256,49 @@ function ask(msg, yes = 'Hapus') {
 const VOICE_KEY = 'kartu-mandarin.suara';
 const chosenVoice = () => { try { return localStorage.getItem(VOICE_KEY) || ''; } catch (e) { return ''; } };
 let phoneVoices = null; // asked again when the app comes back, as a voice may have been installed
+const pause = (ms) => new Promise((ok) => setTimeout(ok, ms));
+/** The phone's voices. It answers once it is connected to its speech engine: a moment after the start, or after another engine was chosen. */
+async function askPhone() {
+  try { await Plugins.KartuVoice?.reconnect?.(); } catch (e) { /* stays with the engine it has */ }
+  for (let i = 0; i < 16; i++) {
+    try { const r = await Plugins.TextToSpeech.getSupportedVoices(); if (r?.voices) return mandarinVoices(r.voices, true); } catch (e) { /* not connected yet */ }
+    await pause(250);
+  }
+  phoneVoices = null;
+  return [];
+}
 /** The voices of this device that speak Mandarin, the most natural first (lib/voice.js). */
 const webVoices = () => mandarinVoices(window.speechSynthesis?.getVoices());
 async function deviceVoices() {
   if (!NATIVE) return webVoices();
-  phoneVoices ||= Promise.resolve(Plugins.TextToSpeech?.getSupportedVoices?.()).then((r) => mandarinVoices(r?.voices, true)).catch(() => { phoneVoices = null; return []; });
+  phoneVoices ||= askPhone();
   return phoneVoices;
 }
 
 let warnedVoice = false;
 const noVoice = (msg) => { if (!warnedVoice) toast(msg); warnedVoice = true; };
+let turn = 0;
 async function speak(text, slow = 0) {
   if (!text) return;
   stopFiles();
+  const mine = ++turn;
   const rate = slow || S.set.rate || 0.8;
   const id = chosenVoice();
   if (NATIVE && Plugins.TextToSpeech) {
     const tts = Plugins.TextToSpeech;
     const how = { text, lang: 'zh-CN', rate, pitch: 1, volume: 1, category: 'playback' };
     const voice = id && (await deviceVoices()).find((v) => v.id === id);
+    // Waits for the speech engine when it is not connected yet, unless something else is to be said by then.
+    const read = async (o) => {
+      for (let i = 0; mine === turn; i++) {
+        try { await tts.speak(o); return; } catch (e) { if (e?.code !== 'UNAVAILABLE' || i >= 12) throw e; }
+        await pause(250);
+      }
+    };
     try {
       await tts.stop().catch(() => {});
-      if (voice) { try { await tts.speak({ ...how, voice: voice.at }); return; } catch (e) { /* no internet, or removed: the phone's own voice */ } }
-      await tts.speak(how);
+      if (voice) { try { await read({ ...how, voice: voice.at }); return; } catch (e) { /* no internet, or removed: the phone's own voice */ } }
+      await read(how);
     } catch (e) { noVoice('Suara bahasa Mandarin belum terpasang. Buka Setelan ponsel → Text-to-speech, lalu unduh bahasa Mandarin.'); }
     return;
   }
@@ -1851,27 +1871,41 @@ function toneColor(tone) {
 function writeView(d) {
   const all = pool(d).filter((c) => writableChars(c.h).length);
   let qs = []; let i = 0; let results = [];
-  let writer = null;
+  let writer = null; let side = 0; // side: the width of the square that the writer draws in
+  let asked = 0; // which drawing of the screen is the present one: what an older one still waits for must not reach this one
+  // The writing square gets all the room that is left with the word above it and the buttons under it still
+  // on the screen. Measured, because a meaning takes one line or three; never too small for a finger. It keeps
+  // 24px from the sides of the screen, where Android takes a stroke to the right for its Back gesture.
+  const fit = () => {
+    const box = $('#pad'); if (!box) return;
+    const r = box.getBoundingClientRect(); const end = $('#wtools').getBoundingClientRect();
+    const under = end.top >= r.bottom ? end.bottom - r.bottom : 0; // in landscape the buttons stand beside it
+    box.style.width = `min(${box.parentElement.clientWidth}px, 100vw - 48px, 560px, max(220px, ${Math.round(innerHeight - r.top - scrollY - under - 12)}px - var(--bottom)))`;
+    if (writer && box.clientWidth !== side) { side = box.clientWidth; writer.updateDimensions({ width: side, height: side }); }
+  };
   const start = (only) => { qs = shuffle(only || all).slice(0, ROUND); i = 0; results = []; ask1(); };
   const ask1 = async () => {
     if (i >= qs.length) { drillDone(d, results, start); return; }
     const c = qs[i];
+    const mine = ++asked; const live = () => mine === asked && Boolean($('#pad'));
     const chars = writableChars(c.h);
     const tones = tonePieces(c.h, 'hanzi', c.p).filter((x) => /\p{Script=Han}/u.test(x.text)).map((x) => x.tone);
     // Per goresan: each stroke is checked in order (hanzi-writer). Bebas: the whole hanzi is drawn
     // in any order, then read by the handwriting recogniser (web/lib/hwr.js), as in Cari Kata.
     const free = Boolean(S.set.writeFree);
     let k = 0; let mistakes = 0; let skipped = 0; let missed = 0;
+    let passed = 0; let lost = 0; // hanzi left out: with Lewati (each also counts as 3 mistakes), or without stroke data
     const right = results.filter((r) => r.ok).length;
-    $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
-      <div class="seg wmode" role="radiogroup" aria-label="Cara menulis">${[['', 'Per goresan'], ['1', 'Bebas']].map(([v, t]) => `<label><input type="radio" name="wmode" value="${v}" ${free === Boolean(v) ? 'checked' : ''}><span>${t}</span></label>`).join('')}</div>
-      <div class="prompt"><span class="label">${free ? 'Tulis hanzi ini, lalu tekan Periksa' : 'Tulis hanzi ini goresan demi goresan'}</span>
-        <div class="row wpy"><span class="pyb" style="font-size:22px;font-weight:700">${py(c.p)}</span>${sayBtn(c.h, undefined, c.p)}</div><div class="muted" style="font-weight:600">${esc(c.m)}</div></div>
-      <div class="write-done" id="wdone">${chars.map((ch, n) => `<span class="tzg sm" data-n="${n}"><span></span></span>`).join('')}</div>
-      <div class="tzg writer" id="pad"></div>
-      <div class="row wkeys" id="wkeys" hidden><button type="button" class="btn" id="wundo" aria-label="Batalkan goresan terakhir" disabled>${icon('undo')}<span>Goresan</span></button><button type="button" class="btn" id="wclear" aria-label="Bersihkan papan" disabled>${icon('x')}<span>Bersihkan</span></button><button type="button" class="btn primary" id="wcheck" disabled>Periksa</button></div>
-      <div class="wnote" id="wnote" role="status" aria-live="polite"></div>
-      <div class="row" style="justify-content:center"><button type="button" class="btn" id="demo">Lihat contoh</button><button type="button" class="btn" id="hint">Bayangan</button><button type="button" class="btn ghost" id="skip">Lewati</button></div>
+    $('#stage').classList.add('wpage');
+    $('#stage').innerHTML = `<div class="q wq"><div class="whead">${drillHead(i, qs.length, right)}
+      <div class="seg wmode" role="radiogroup" aria-label="Cara menulis">${[['', 'Per goresan'], ['1', 'Bebas']].map(([v, t]) => `<label><input type="radio" name="wmode" value="${v}" ${free === Boolean(v) ? 'checked' : ''}><span>${t}</span></label>`).join('')}</div></div>
+      <div class="prompt">
+        <div class="row wpy"><div class="write-done" id="wdone" ${chars.length > 1 ? '' : 'hidden'}>${chars.map((ch, n) => `<span class="tzg sm" data-n="${n}"><span></span></span>`).join('')}</div>
+          <div class="wsay"><span class="pyb">${py(c.p)}</span>${sayBtn(c.h, undefined, c.p)}</div></div><div class="muted" style="font-weight:600">${esc(c.m)}</div></div>
+      <div class="tzg writer" id="pad" role="group" aria-label="Kotak untuk menulis hanzi"></div>
+      <div class="row wkeys" id="wkeys" ${free ? '' : 'hidden'}><button type="button" class="btn" id="wundo" aria-label="Batalkan goresan terakhir" disabled>${icon('undo')}<span>Goresan</span></button><button type="button" class="btn" id="wclear" aria-label="Bersihkan papan" disabled>${icon('x')}<span>Bersihkan</span></button><button type="button" class="btn primary" id="wcheck" disabled>Periksa</button></div>
+      <div class="wnote" id="wnote" role="status" aria-live="polite" ${free ? '' : 'hidden'}></div>
+      <div class="row wtools" id="wtools"><button type="button" class="btn" id="demo">Lihat contoh</button><button type="button" class="btn" id="hint">Bayangan</button><button type="button" class="btn ghost" id="skip">Lewati</button></div>
       <div id="fb"></div></div>`;
     $('#hint').setAttribute('aria-pressed', String(Boolean(S.set.writeOutline)));
     document.querySelectorAll('input[name="wmode"]').forEach((r) => r.addEventListener('change', () => {
@@ -1879,7 +1913,7 @@ function writeView(d) {
       writer?.cancelQuiz?.(); writer = null; ask1();
     }));
     let HW = null; let pad = null; let tries = 0; let shown = false;
-    const sizeOf = () => Math.min(300, $('#pad').clientWidth || 280);
+    fit();
     const note = (t) => { const el = $('#wnote'); if (el) el.textContent = t; };
     const markChar = (n, good) => {
       const el = $(`#wdone [data-n="${n}"]`);
@@ -1893,23 +1927,25 @@ function writeView(d) {
     const strokeChar = async () => {
       pad = null; $('#wkeys').hidden = true;
       if (!HW) {
-        try { HW = await loadWriter(); } catch (e) { $('#pad').innerHTML = `<p class="muted" style="padding:12px">${esc(e.message)}</p>`; return; }
+        try { HW = await loadWriter(); } catch (e) { if (live()) $('#pad').innerHTML = `<p class="muted" style="padding:12px">${esc(e.message)}</p>`; return; }
       }
-      if (!$('#pad')) return;
+      if (!live()) return;
       $('#pad').innerHTML = '';
+      side = $('#pad').clientWidth || 280;
       writer = HW.create($('#pad'), chars[k], {
-        width: sizeOf(), height: sizeOf(), padding: 12,
+        width: side, height: side, padding: 14,
         showOutline: Boolean(S.set.writeOutline), showCharacter: false,
         strokeColor: toneColor(tones[k]), drawingColor: toneColor(tones[k]), highlightColor: '#f2b53c', outlineColor: 'rgba(120,112,106,.28)',
         drawingWidth: 26, showHintAfterMisses: 3, highlightOnComplete: true, strokeAnimationSpeed: 1.4, delayBetweenStrokes: 180,
         charDataLoader: (ch, onLoad, onError) => { strokeData(ch).then(onLoad, onError); },
         onLoadCharDataError: () => {
+          if (!live()) return;
           toast(`Data goresan ${chars[k]} tidak tersedia${navigator.onLine ? '' : ' tanpa koneksi internet'}. Hanzi ini dilewati.`);
-          skipped++; markChar(k, false); k++; nextChar();
+          skipped++; lost++; markChar(k, false); k++; nextChar();
         },
       });
       writer.quiz({
-        onMistake: () => { mistakes++; },
+        onMistake: () => { if (!strokeCut) mistakes++; },
         onComplete: (sum) => after(sum.totalMistakes <= 2),
       });
     };
@@ -1919,26 +1955,27 @@ function writeView(d) {
       const ch = chars[k]; const at = k;
       // A hanzi the recogniser does not know is written stroke by stroke instead.
       const known = (await hwrLoad()) && (await hwrHas(ch));
-      if (!$('#pad') || at !== k) return;
+      if (!live() || at !== k) return;
       if (!known) { note(`${ch} ditulis per goresan.`); strokeChar(); return; }
       $('#wkeys').hidden = false;
       pad = freePad($('#pad'), toneColor(tones[k]), (n) => { $('#wundo').disabled = $('#wclear').disabled = $('#wcheck').disabled = !n; });
       pad.ghost(S.set.writeOutline ? ch : '');
     };
     const nextChar = () => {
-      if (!$('#pad')) return;
+      if (!live()) return;
       if (k >= chars.length) { wordDone(); return; }
       if (free) freeChar(); else strokeChar();
     };
     const wordDone = () => {
-      const ok = skipped < chars.length && (free ? missed === 0 && mistakes <= chars.length : mistakes <= chars.length * 2);
-      const slips = free ? `${mistakes} kali belum terbaca` : `${mistakes} goresan salah`;
+      const ok = !passed && skipped < chars.length && (free ? missed === 0 && mistakes <= chars.length : mistakes <= chars.length * 2);
+      const wrong = mistakes - 3 * passed;
+      const slips = [passed + lost && `${passed + lost} hanzi dilewati`, wrong && `${wrong} ${free ? 'kali belum terbaca' : 'goresan salah'}`].filter(Boolean).join(', ');
       results.push({ c, ok, note: ok ? '' : `${slips}.` });
       drillMark(c, ok);
-      $('#demo').disabled = true; $('#hint').disabled = true; $('#skip').disabled = true;
-      $('#wkeys').hidden = true;
+      $('#wtools').hidden = $('#wkeys').hidden = true;
+      $('#stage').classList.remove('wpage'); // room to scroll the square above the answer
       say(c.h, c.p);
-      $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? (mistakes ? `Bagus! ${slips}.` : 'Sempurna!') : `${slips}. Silakan coba lagi nanti.`}
+      $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? (slips ? `Bagus! ${slips}.` : 'Sempurna!') : `${slips}. Silakan coba lagi nanti.`}
         <span class="ans"><span class="hz" style="font-size:22px">${hz(c)}</span> ${py(c.p)}: ${esc(c.m)}</span></div>
         <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>`;
       $('#cont').addEventListener('click', () => { i++; ask1(); });
@@ -1951,7 +1988,7 @@ function writeView(d) {
       const ch = chars[k]; const at = k;
       $('#wcheck').disabled = true;
       const { chars: got, check } = await hwrCheck(pad.strokes.map((st) => st.slice()), ch);
-      if (at !== k || !$('#pad')) return;
+      if (at !== k || !live()) return;
       $('#wcheck').disabled = false;
       const rank = got.indexOf(ch);
       // The best guess, or one of the next two (a near tie between look-alikes such as 己 and 已).
@@ -1981,13 +2018,16 @@ function writeView(d) {
       if (pad) pad.ghost(S.set.writeOutline || shown ? chars[k] : '');
       else if (S.set.writeOutline) writer?.showOutline(); else writer?.hideOutline();
     });
-    $('#skip').addEventListener('click', () => { writer?.cancelQuiz(); writer = null; pad = null; mistakes += 3; skipped += free ? 1 : 0; markChar(k, false); k++; nextChar(); });
+    $('#skip').addEventListener('click', () => { writer?.cancelQuiz(); writer = null; pad = null; mistakes += 3; passed++; skipped += free ? 1 : 0; markChar(k, false); k++; nextChar(); });
     note('');
     nextChar();
   };
   app.innerHTML = `${top(d.title, { kicker: 'Tulis', back: `#deck/${d.id}` })}<div class="page study" id="stage"></div>`;
-  cleanup = () => { writer?.cancelQuiz?.(); writer = null; };
+  let wide = 0; // measured again when the phone is turned, not when a note under the square takes two lines
+  const turned = new ResizeObserver(([e]) => { if (e.contentRect.width !== wide) { wide = e.contentRect.width; fit(); } });
+  cleanup = () => { asked++; turned.disconnect(); writer?.cancelQuiz?.(); writer = null; };
   if (!all.length) { $('#stage').innerHTML = '<p class="muted">Set ini belum punya kartu berhanzi.</p>'; return; }
+  turned.observe($('#stage'));
   start();
 }
 
@@ -2402,12 +2442,25 @@ function takeShared() {
   take();
 }
 
+// A stroke that starts near the side of the screen can be taken by the phone for its Back gesture. The page
+// then sees the touch broken off, and a Back when the finger is lifted. Such a piece of a stroke does not
+// count, and that Back is not meant: androidBack() leaves the pad open.
+let strokeCut = 0;
+addEventListener('pointerdown', () => { strokeCut = 0; }, true);
+addEventListener('pointercancel', (e) => {
+  if (!e.target.closest?.('.tzg.writer, .hw-pad')) return;
+  strokeCut = Date.now();
+  document.dispatchEvent(new Event('touchend')); // Per goresan: hanzi-writer would go on with the broken stroke at the next touch
+}, true);
+
 /**
  * Android's back button or gesture does what the screen's own back does: close an open menu or
  * word popup, step back in the welcome screens, follow the header's ← or ✕, go home from a tab, and
  * only on the home screen leave the app. Without this, Android closed the app on every back.
  */
 function androidBack() {
+  const cut = Date.now() - strokeCut < 3000; strokeCut = 0;
+  if (cut) return 'stroke';
   const d = [...document.querySelectorAll('dialog[open]')].pop();
   if (d) { d.close(); return 'dialog'; }
   if (document.getElementById('wpop')) { closeWord(); return 'popup'; }
@@ -2913,7 +2966,7 @@ function freePad(box, color, onChange) {
   box.innerHTML = '<canvas class="fpad" aria-label="Papan untuk menulis hanzi dengan jari atau mouse"></canvas>';
   const cv = box.firstElementChild;
   const strokes = [];
-  let cur = null; let shade = ''; let painted = 0; let frame = 0;
+  let cur = null; let finger = null; let shade = ''; let painted = 0; let frame = 0;
   const css = getComputedStyle(document.documentElement);
   const font = css.getPropertyValue('--hz').trim() || 'serif';
   const line = (g, st, from) => {
@@ -2948,11 +3001,12 @@ function freePad(box, color, onChange) {
     if (e.button > 0) return;
     e.preventDefault();
     cv.setPointerCapture(e.pointerId);
+    finger = e.pointerId; // the newest one writes; a thumb that rests on the pad does not
     cur = [at(e)];
     draw();
   });
   cv.addEventListener('pointermove', (e) => {
-    if (!cur) return;
+    if (!cur || e.pointerId !== finger) return;
     for (const ev of e.getCoalescedEvents?.() || [e]) cur.push(at(ev));
     frame ||= requestAnimationFrame(() => {
       frame = 0;
@@ -2961,9 +3015,8 @@ function freePad(box, color, onChange) {
       painted = cur.length;
     });
   });
-  const end = () => { if (!cur) return; strokes.push(cur); cur = null; changed(); };
-  cv.addEventListener('pointerup', end);
-  cv.addEventListener('pointercancel', end);
+  cv.addEventListener('pointerup', (e) => { if (!cur || e.pointerId !== finger) return; strokes.push(cur); cur = null; changed(); });
+  cv.addEventListener('pointercancel', (e) => { if (e.pointerId === finger) { cur = null; draw(); } }); // see strokeCut
   new ResizeObserver(() => { if (cv.isConnected) size(); }).observe(cv);
   size();
   return {
@@ -2996,7 +3049,7 @@ function handwriting(box, on) {
   const cv = $('#hw-canvas');
   const cands = $('#hw-cands');
   const strokes = [];
-  let cur = null;
+  let cur = null; let finger = null;
   // Colours are read once (reading CSS while results are drawn would hold up the page).
   let pal = null;
   const colors = () => {
@@ -3066,21 +3119,21 @@ function handwriting(box, on) {
     if (e.button > 0) return;
     e.preventDefault();
     cv.setPointerCapture(e.pointerId);
+    finger = e.pointerId; // the newest one writes; a thumb that rests on the pad does not
     cur = [at(e)];
     draw();
   });
   cv.addEventListener('pointermove', (e) => {
-    if (!cur) return;
+    if (!cur || e.pointerId !== finger) return;
     for (const ev of e.getCoalescedEvents?.() || [e]) cur.push(at(ev));
     frame ||= requestAnimationFrame(paintTail);
   });
-  const end = () => {
-    if (!cur) return;
+  cv.addEventListener('pointerup', (e) => {
+    if (!cur || e.pointerId !== finger) return;
     strokes.push(cur); cur = null;
     draw(); update();
-  };
-  cv.addEventListener('pointerup', end);
-  cv.addEventListener('pointercancel', end);
+  });
+  cv.addEventListener('pointercancel', (e) => { if (e.pointerId === finger) { cur = null; draw(); } }); // see strokeCut
   $('#hw-undo').addEventListener('click', () => { strokes.pop(); draw(); update(); });
   const clear = () => { strokes.length = 0; draw(); update(); };
   $('#hw-clear').addEventListener('click', clear);
@@ -4651,11 +4704,16 @@ async function drawVoices() {
   const list = await deviceVoices();
   const box = $('#dev-voice');
   if (!box) return;
-  box.hidden = !NATIVE && list.length < 2; // nothing to choose from
-  const now = list.find((v) => v.id === chosenVoice());
+  // With one voice there is nothing to choose: it is the phone's own choice too.
+  const few = list.length < 2;
+  box.hidden = few && !NATIVE;
+  box.querySelector('.picks').hidden = few;
+  box.querySelector('p').hidden = !few;
+  box.querySelector('p').textContent = list.length ? 'Ponsel ini hanya punya satu suara Mandarin. Untuk menambah, pilih mesin suara Google di setelan suara ponsel.' : 'Ponsel ini belum punya suara Mandarin. Pilih mesin suara Google di setelan suara ponsel.';
+  const now = !few && list.find((v) => v.id === chosenVoice());
   const own = NATIVE ? { id: '', name: 'Bawaan ponsel' } : { id: '', name: 'Otomatis', note: list[0]?.name };
   box.querySelector('summary small').textContent = (now || own).name;
-  const html = [own, ...list].map((v) => `<li><label><input type="radio" name="devVoice" value="${esc(v.id)}"><span>${esc(v.name)}${v.net || v.note ? `<small>${v.net ? 'Perlu internet' : esc(v.note)}</small>` : ''}</span></label></li>`).join('');
+  const html = (few ? [] : [own, ...list]).map((v) => `<li><label><input type="radio" name="devVoice" value="${esc(v.id)}"><span>${esc(v.name)}${v.net || v.note ? `<small>${v.net ? 'Perlu internet' : esc(v.note)}</small>` : ''}</span></label></li>`).join('');
   const ul = box.querySelector('ul');
   if (ul.dataset.html !== html) { ul.dataset.html = html; ul.innerHTML = html; } // kept as it is while nothing changed: the keyboard is in it
   ul.querySelectorAll('input').forEach((el) => { el.checked = el.value === (now?.id || ''); });
@@ -4688,7 +4746,7 @@ function settingsView() {
       ${seg('voice', s.voice === 'tts' ? 'tts' : 'rec', 'Suara kata', [['rec', 'Rekaman asli'], ['tts', 'Suara perangkat']], 'Rekaman penutur asli mengikuti pinyin kartu.')}
       ${seg('sentVoice', s.sentVoice === 'rec' ? 'rec' : 'tts', 'Suara kalimat', [['tts', 'Suara perangkat'], ['rec', 'Rekaman (percobaan)']], sentHelp(s.sentVoice))}
       <details class="set-row" id="dev-voice" ${NATIVE ? '' : 'hidden'}><summary><span class="txt"><b>Suara perangkat</b><small></small></span></summary>
-        <div class="picks" role="radiogroup" aria-label="Suara perangkat"><ul></ul></div>${NATIVE ? '<button type="button" class="btn" id="tts-set">Setelan suara ponsel</button>' : ''}</details>
+        <p class="muted" hidden></p><div class="picks" role="radiogroup" aria-label="Suara perangkat"><ul></ul></div>${NATIVE ? '<button type="button" class="btn" id="tts-set">Setelan suara ponsel</button>' : ''}</details>
       ${seg('rate', String(s.rate), 'Kecepatan', [['0.6', 'Lambat'], ['0.8', 'Sedang'], ['1', 'Normal']])}
       <div class="set-row"><span class="txt"><b>Uji suara</b><small class="hz">你好 · nǐ hǎo</small></span><button type="button" class="btn" id="test-voice">${icon('sound')} Putar</button></div>`)}
     ${group('Tampilan', `

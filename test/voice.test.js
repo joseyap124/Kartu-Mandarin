@@ -40,5 +40,12 @@ test('Android: numbered by speaker, with the place in the whole list the plugin 
   const a = (id, lang, net) => ({ voiceURI: id, name: 'Tionghoa Tiongkok', lang, localService: !net });
   const list = [a('cmn-cn-x-ccc-local', 'zh-CN'), a('cmn-cn-x-ccc-network', 'zh-CN', true), a('cmn-cn-x-ssa-local', 'zh-CN'), a('cmn-tw-x-ctc-local', 'zh-TW'), a('en-us-x-iob-local', 'en-US'),
     a('yue-hk-x-yud-local', 'yue-HK'), a('zh-CN-language', 'zh-CN')];
-  assert.deepEqual(mandarinVoices(list, true).map((x) => [x.name, x.net, x.at]), [['Suara 1', false, 0], ['Suara 1', true, 1], ['Suara 2', false, 2]]);
+  assert.deepEqual(mandarinVoices(list, true).map((x) => [x.name, x.net, x.at, x.note]), [['Suara 1', false, 0, 'Tanpa internet'], ['Suara 1', true, 1, ''], ['Suara 2', false, 2, '']]);
+});
+
+test('one voice listed twice under one name is one voice (it could not be told apart, nor picked)', () => {
+  const a = (id, lang) => ({ voiceURI: id, name: 'Tionghoa', lang, localService: true });
+  const list = [a('en-US', 'en-US'), a('zh-CN', 'zh-CN'), a('zh-CN', 'zh-Hans-CN')];
+  assert.deepEqual(mandarinVoices(list, true).map((x) => [x.id, x.name, x.at, x.note]), [['zh-CN', 'Suara 1', 1, '']]);
+  assert.deepEqual(mandarinVoices([v('Tingting', 'zh-CN'), v('Tingting', 'zh-Hans-CN'), v('Lili', 'zh-CN')]).map((x) => [x.name, x.at]), [['Tingting', 0], ['Lili', 2]]);
 });

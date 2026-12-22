@@ -1,7 +1,7 @@
 // Browser tests: practice. Writing, sentences, exams, grammar, measure words, sets with pictures.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { URL, open, stubSpeech, shot, noOverflow, deckId, textIs, card, rightTiles } from './helpers.js';
+import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, card, rightTiles } from './helpers.js';
 
 test('write: drawing each stroke along its path completes the hanzi', async () => {
   const { page, errors } = await open();
@@ -95,6 +95,143 @@ test('write, mode Bebas: the whole hanzi is drawn, then read by the recogniser',
   assert.match(await page.locator('.feedback').innerText(), /Bagus! 1 kali belum terbaca/);
   assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).set.writeFree), true, 'the choice is kept');
   assert.deepEqual(errors, []);
+});
+
+test('write: the square fills the room on the screen, with every button in sight; it follows a turned phone', async () => {
+  const { page, errors } = await open();
+  await stubSpeech(page);
+  const id = await deckId(page);
+  await page.evaluate((id) => {
+    const s = JSON.parse(localStorage.getItem('kartu-mandarin.v1'));
+    const d = s.decks.find((x) => x.id === id);
+    d.cards = d.cards.filter((c) => c.h === '你好');
+    localStorage.setItem('kartu-mandarin.v1', JSON.stringify(s));
+  }, id);
+  const pad = () => page.evaluate(() => {
+    const p = document.querySelector('#pad').getBoundingClientRect();
+    return { side: Math.round(p.width), height: Math.round(p.height), left: Math.round(p.left), seen: Math.max(p.bottom, document.querySelector('#skip').getBoundingClientRect().bottom) <= innerHeight, scroll: document.documentElement.scrollHeight - innerHeight };
+  });
+  for (const [w, h, least] of [[420, 933, 370], [360, 800, 310], [393, 780, 340], [360, 640, 240], [1280, 800, 400]]) {
+    await page.setViewportSize({ width: w, height: h });
+    await page.goto(URL); await page.goto(`${URL}#write/${id}`);
+    for (const free of [false, true]) {
+      await page.locator('.wmode label').nth(free ? 1 : 0).click();
+      await page.waitForSelector(free ? '#pad canvas' : '#pad svg');
+      const got = await pad(); const at = `${w}×${h} ${free ? 'Bebas' : 'Per goresan'}: ${JSON.stringify(got)}`;
+      assert.ok(got.side >= least && got.side === got.height, at);
+      assert.ok(got.left >= 24, `clear of the edge, where Android takes a stroke for its Back gesture: ${at}`);
+      assert.ok(got.seen && got.scroll <= 0, `everything on the screen: ${at}`);
+    }
+  }
+  // The other way of writing is picked while Bebas still loads its data: its pad must not turn up afterwards.
+  await page.setViewportSize({ width: 420, height: 933 });
+  let loaded = false;
+  await page.route('**/hwr.txt', async (r) => { await new Promise((ok) => setTimeout(ok, 700)); await r.continue(); loaded = true; });
+  await page.goto(URL); await page.goto(`${URL}#write/${id}`);
+  await page.locator('.wmode label').first().click();
+  await page.waitForFunction(() => document.querySelector('#pad svg > g path'));
+  for (let n = 0; n < 40 && !loaded; n++) await page.waitForTimeout(50);
+  assert.ok(loaded, 'the data came after the choice');
+  await page.waitForTimeout(400);
+  assert.equal(await page.locator('#pad canvas').count(), 0);
+  // Turned while 你 is being written: the square and its strokes take the new size, and writing goes on.
+  const data = await page.evaluate(() => fetch('hanzi/4f60.json').then((r) => r.json()));
+  const write = async (medians) => {
+    for (const median of medians) {
+      const pts = await page.evaluate((median) => {
+        const ctm = document.querySelector('#pad svg > g path').getScreenCTM();
+        return median.map(([x, y]) => { const p = new DOMPoint(x, y).matrixTransform(ctm); return [p.x, p.y]; });
+      }, median);
+      await page.mouse.move(...pts[0]); await page.mouse.down();
+      for (const p of pts.slice(1)) await page.mouse.move(...p, { steps: 4 });
+      await page.mouse.up();
+      await page.waitForTimeout(120);
+    }
+  };
+  await write(data.medians.slice(0, 3));
+  await page.setViewportSize({ width: 860, height: 400 });
+  await page.waitForFunction(() => { const p = document.querySelector('#pad'); const s = p.querySelector('svg'); return p.clientWidth < 320 && Number(s.getAttribute('width')) === p.clientWidth; });
+  const side = await page.evaluate(() => ({ pad: document.querySelector('#pad').getBoundingClientRect().toJSON(), skip: document.querySelector('#skip').getBoundingClientRect().toJSON(), h: innerHeight }));
+  assert.ok(side.pad.left > side.skip.right && side.pad.bottom <= side.h && side.skip.bottom <= side.h, 'in landscape the square stands beside the word and the buttons');
+  await write(data.medians.slice(3));
+  await page.waitForSelector('#wdone .good >> text=你');
+  // A hanzi that is left out is called that, not a wrong stroke.
+  await page.locator('#skip').click();
+  await textIs(page, '#fb .feedback', /^1 hanzi dilewati\. Silakan coba lagi nanti\./);
+  await noOverflow(page);
+  assert.deepEqual(errors, []);
+});
+
+test('write: a stroke that the phone takes for its Back gesture is let go and the pad stays; a resting thumb does not write', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 420, height: 933 }, hasTouch: true, isMobile: true });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.goto(URL);
+  await skipWelcome(page);
+  const id = await deckId(page);
+  await page.evaluate((id) => { // one hanzi of two strokes
+    const s = JSON.parse(localStorage.getItem('kartu-mandarin.v1'));
+    const d = s.decks.find((x) => x.id === id);
+    d.cards = [{ ...d.cards[0], h: '人', p: 'rén', m: 'orang' }];
+    localStorage.setItem('kartu-mandarin.v1', JSON.stringify(s));
+  }, id);
+  const medians = JSON.parse(await (await page.request.get(`${URL}hanzi/4eba.json`)).text()).medians;
+  // Real touches, as Android sends them: `cut` breaks the stroke off after a few points, `thumb` is another finger that stays down.
+  const cdp = await ctx.newCDPSession(page);
+  const send = (type, pts) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: pts.map(([x, y, id]) => ({ x, y, id })) });
+  const stroke = async (pts, { cut = false, thumb = null } = {}) => {
+    const rest = (k) => (thumb ? [[thumb[0] + (k % 2), thumb[1], 9]] : []);
+    if (thumb) await send('touchStart', rest(0));
+    await send('touchStart', [...rest(0), [...pts[0], 1]]);
+    for (const [k, p] of pts.slice(1, cut ? 3 : undefined).entries()) await send('touchMove', [...rest(k), [...p, 1]]);
+    if (cut) { await send('touchCancel', []); return; }
+    if (thumb) await send('touchMove', rest(1)); // the writing finger is lifted first
+    await send('touchEnd', []);
+  };
+  const backed = () => page.evaluate(() => window.__androidBack());
+
+  // Per goresan
+  await page.goto(URL); await page.goto(`${URL}#write/${id}`);
+  await page.waitForFunction(() => document.querySelector('#pad svg > g path'));
+  const onSvg = (m) => page.evaluate((m) => { const ctm = document.querySelector('#pad svg > g path').getScreenCTM(); return m.map(([x, y]) => { const p = new DOMPoint(x, y).matrixTransform(ctm); return [p.x, p.y]; }); }, m);
+  await stroke(await onSvg(medians[0]));
+  await stroke(await onSvg(medians[1]), { cut: true });
+  assert.equal(await backed(), 'stroke');
+  assert.ok(await page.locator('#pad svg').isVisible(), 'still writing');
+  await stroke(await onSvg(medians[1]));
+  await textIs(page, '#fb .feedback', /^Sempurna!/);
+  assert.equal(await backed(), 'back', 'a Back that is meant goes back');
+
+  // Bebas, with the thumb of the hand that holds the phone on the edge of the pad
+  await page.goto(`${URL}#write/${id}`);
+  await page.locator('.wmode label', { hasText: 'Bebas' }).click();
+  await page.waitForSelector('#pad canvas');
+  const onCanvas = async (sel, m, square) => { const b = await page.locator(sel).boundingBox(); const side = square ? b.width : b.height; const ox = b.x + (b.width - side) / 2; return m.map(([x, y]) => [ox + (x / 1024) * side, b.y + ((900 - y) / 1024) * side]); };
+  const box = await page.locator('#pad canvas').boundingBox();
+  const thumb = [box.x + 3, box.y + box.height * 0.7];
+  await stroke(await onCanvas('#pad canvas', medians[0], true), { thumb });
+  await stroke(await onCanvas('#pad canvas', medians[1], true), { cut: true });
+  assert.equal(await backed(), 'stroke');
+  await stroke(await onCanvas('#pad canvas', medians[1], true), { thumb });
+  await shot(page, '71-tulis-jempol');
+  await page.locator('#wcheck').click();
+  await textIs(page, '#fb .feedback', /^Sempurna!/);
+
+  // Cari Kata: Back closes the pad, but not when it comes from a stroke.
+  await page.goto(`${URL}#search`);
+  await page.waitForSelector('#hw-cands p:not(:has-text("Memuat"))', { timeout: 30000 });
+  await stroke(await onCanvas('#hw-canvas', medians[0]));
+  await stroke(await onCanvas('#hw-canvas', medians[1]), { cut: true });
+  assert.equal(await backed(), 'stroke');
+  assert.ok(await page.locator('#hw-canvas').isVisible());
+  await page.locator('#hw-undo').click();
+  assert.ok(await page.locator('#hw-undo').isDisabled(), 'the broken stroke was not kept');
+  assert.equal(await backed(), 'pad');
+  assert.ok(await page.locator('#hw').isHidden());
+  assert.deepEqual(errors, []);
+  await ctx.close();
 });
 
 test('susun kalimat per chapter, and answering aloud', async () => {

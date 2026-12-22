@@ -259,11 +259,12 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
 .tone-btn.t3[aria-pressed=true] { background: var(--t3); border-color: var(--t3); color: #fff; }
 .tone-btn.t4[aria-pressed=true] { background: var(--t4); border-color: var(--t4); color: #fff; }
 .tone-btn.t5[aria-pressed=true] { background: var(--t5); border-color: var(--t5); color: #fff; }
-.tzg.writer { width: min(300px, 82vw); margin: 4px auto 12px; touch-action: none; }
+.tzg.writer { width: min(100%, 560px); margin: 0 auto; touch-action: none; } /* the width that fits the screen: fit() in writeView */
 .tzg.writer svg { position: relative; display: block; }
-.write-done { display: flex; gap: 6px; justify-content: center; margin-bottom: 8px; }
-.tzg.sm { width: 46px; border-width: 1.5px; }
-.tzg.sm span { font-size: 30px; }
+.write-done { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.write-done[hidden] { display: none; }
+.tzg.sm { width: 40px; border-width: 1.5px; }
+.tzg.sm span { font-size: 26px; }
 .tzg.sm.good { border-color: var(--ok); } .tzg.sm.meh { border-color: var(--gold); }
 .btn[aria-pressed=true] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .tone-btn.t5 small { font-size: 12px; }
@@ -569,6 +570,7 @@ details.set-row + *, * + details.set-row { border-top: 1px solid var(--line); }
 details.set-row[open] { padding-bottom: 16px; }
 details.set-row summary { min-height: 56px; font-weight: 600; }
 .set-row .picks { max-height: none; margin: 0 0 14px; padding: 0; }
+details.set-row > p { margin: 0 0 14px; font-size: 14px; }
 .tone-sample { justify-content: space-around; font-size: 22px; font-weight: 700; min-height: 56px; }
 
 /* Material-style switch */
@@ -914,6 +916,15 @@ body.hwdock .tabbar { display: none; }
 .hw-k svg { width: 20px; height: 20px; }
 .hw-k:disabled { opacity: .45; cursor: default; }
 .hw-k:active:not(:disabled) { background: var(--surface-2); }
+/* On a tall screen the pad is as wide as the screen, with its keys in a row under it. About 300px stay free
+   between the header and the pad: the first results, or a question with all of its buttons. */
+@media (orientation: portrait) and (min-height: 820px) {
+  .hw-body { flex-direction: column; }
+  .hw-pad { flex: none; }
+  .hw-pad canvas { height: min(100vh - 500px - var(--top) - var(--bottom), 100vw - 19px, 440px); height: min(100svh - 500px - var(--top) - var(--bottom), 100vw - 19px, 440px); }
+  .hw-keys { width: auto; grid-template: auto / repeat(4, 1fr); }
+  .hw-k { min-height: 48px; }
+}
 
 
 /* Official grammar list: each item is a full-width tap target */
@@ -938,18 +949,36 @@ html { scroll-padding-top: calc(80px + var(--top)); scroll-padding-bottom: calc(
 /* The hanzi that stands in the search box while it is drawn */
 .hw-c.cur { background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--accent); }
 /* Tulis: per goresan / bebas, and the free-writing pad with its keys */
-.seg.wmode { max-width: 320px; margin: 0 auto 10px; }
+.whead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; }
+.whead .progress { flex: 0 0 100%; }
+.seg.wmode { grid-auto-columns: auto; margin-left: auto; }
+.wmode span { white-space: nowrap; }
+body.study .page.wpage { padding-bottom: calc(12px + var(--bottom)); }
+.q.wq { gap: 10px; padding-block: 0; }
+.wtools { justify-content: center; }
+.wtools[hidden], .wnote[hidden], .wq > #fb:empty { display: none; }
+@media (max-width: 380px) { .wtools { flex-wrap: nowrap; } .wtools .btn { padding-inline: 8px; } }
+.wq .prompt { padding: 0; gap: 2px; }
+.wsay { display: flex; align-items: center; gap: 4px; }
+.wsay .pyb { font-size: 22px; font-weight: 700; }
+@media (max-width: 340px) { .wmode span { padding-inline: 5px; font-size: 13px; } }
+@media (orientation: landscape) and (max-height: 500px) {
+  .q.wq { display: grid; grid-template-columns: 1fr auto; column-gap: 20px; align-content: start; }
+  .wq > * { grid-column: 1; }
+  .wq > .writer { grid-column: 2; grid-row: 1 / span 6; align-self: start; width: 240px; }
+}
 .tzg.writer .fpad { position: relative; display: block; width: 100%; height: 100%; touch-action: none; cursor: crosshair; }
-.row.wkeys { display: grid; grid-template-columns: auto auto 1fr; align-items: stretch; gap: 8px; width: min(340px, 100%); margin: 0 auto 4px; }
+.row.wkeys { display: grid; grid-template-columns: auto auto 1fr; align-items: stretch; gap: 8px; width: min(560px, 100%); margin: 0 auto; }
 .wkeys .btn { min-width: 0; padding-inline: 8px; }
 /* On a narrow phone the two small keys keep only their icons, so all three stay on one row. */
 @media (max-width: 380px) { .wkeys .btn[aria-label] span { display: none; } }
 .row.wkeys[hidden] { display: none; }
 .wkeys .btn svg { width: 18px; height: 18px; }
-.wnote { min-height: 22px; text-align: center; font-weight: 600; color: var(--mute); margin-bottom: 6px; }
+.wnote { min-height: 22px; text-align: center; font-weight: 600; color: var(--mute); }
+@media (max-height: 700px) { .wnote { min-height: 0; } }
 
 /* A control for keyboards and screen readers that appears only when focused with the keyboard
    (the flashcard's flip button: touch and mouse flip by tapping the card). */
 .vh-focus { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .vh-focus:focus-visible { position: static; width: auto; height: auto; clip-path: none; display: block; margin: 0 auto 8px; min-height: 44px; padding: 8px 16px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg); font-weight: 700; }
-.q .prompt .wpy { justify-content: center; gap: 4px; }
+.q .prompt .wpy { justify-content: center; gap: 4px 10px; }

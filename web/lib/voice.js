@@ -26,20 +26,21 @@ const short = (name) => name.replace(/^Microsoft\s+/i, '').replace(/\s+Online\b/
  * The voices that speak Mandarin, best first, from the list a browser or the Android plugin gives:
  * [{ id, name, net, at, raw }]. `net`: needs the internet; `at`: place in `list`, which the Android
  * plugin asks for. Android gives no names, only codes, so its voices are numbered; the same speaker
- * on the phone and over the internet (cmn-cn-x-ccc-local and -network) has one number.
+ * on the phone and over the internet (cmn-cn-x-ccc-local and -network) has one number and a note.
+ * A speech engine without named voices gives each language it knows a voice named after the language, so
+ * its one Mandarin voice can stand in the list twice (as zh-CN and as zh-Hans-CN) under the same name.
+ * The phone is asked for a voice by its name, so that is one voice.
  */
 export function mandarinVoices(list, native = false) {
   const all = [...(list || [])].map((v, at) => ({ id: String(v?.voiceURI || v?.name || ''), name: String(v?.name || ''), lang: v?.lang, net: v?.localService === false, at, raw: v })).filter((v) => v.id);
   const main = all.filter((v) => isMandarin(v.lang));
-  const out = main.length ? main : all.filter((v) => isTaiwan(v.lang));
+  const out = (main.length ? main : all.filter((v) => isTaiwan(v.lang))).filter((v, i, a) => a.findIndex((x) => x.id === v.id) === i);
   if (native) {
-    const speakers = [];
     // "zh-CN-language" is Google's name for the phone's own choice, which the app offers by itself.
-    return out.filter((v) => !/-language$/i.test(v.id)).map((v) => {
-      const who = v.id.replace(/[-_](local|network)$/i, '');
-      if (!speakers.includes(who)) speakers.push(who);
-      return { ...v, name: `Suara ${speakers.indexOf(who) + 1}` };
-    });
+    const own = out.filter((v) => !/-language$/i.test(v.id));
+    const who = (v) => v.id.replace(/[-_](local|network)$/i, '');
+    const speakers = [...new Set(own.map(who))];
+    return own.map((v) => ({ ...v, name: `Suara ${speakers.indexOf(who(v)) + 1}`, note: !v.net && own.some((x) => x.net && who(x) === who(v)) ? 'Tanpa internet' : '' }));
   }
   const sorted = out.map((v) => ({ ...v, rank: rank(v.name), name: short(v.name) })).sort((a, b) => b.rank - a.rank || a.at - b.at);
   return sorted.map(({ rank: _, ...v }) => v);

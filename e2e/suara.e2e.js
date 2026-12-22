@@ -5,7 +5,7 @@ import { syllables, baseOf, toneOf } from '../web/lib/pinyin.js';
 import { toneTargets } from '../web/lib/drill.js';
 import { chromium } from 'playwright';
 import { serve } from '../scripts/serve.js';
-import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, exactOpt, card, lastSaid, toneWav } from './helpers.js';
+import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, exactOpt, card, lastSaid, toneWav } from './helpers.js';
 
 test('listen: hear a word and pick it, then type its pinyin', async () => {
   const { page, errors } = await open();
@@ -262,7 +262,7 @@ test('suara perangkat (Android): the plugin is asked for the voice by its place 
   const box = page.locator('#dev-voice');
   assert.match(await box.locator('summary').innerText(), /Suara perangkat\s+Bawaan ponsel/);
   await box.locator('summary').click();
-  assert.deepEqual(await box.locator('label').allInnerTexts(), ['Bawaan ponsel', 'Suara 1', 'Suara 1\nPerlu internet', 'Suara 2']);
+  assert.deepEqual(await box.locator('label').allInnerTexts(), ['Bawaan ponsel', 'Suara 1\nTanpa internet', 'Suara 1\nPerlu internet', 'Suara 2']);
   await shot(page, '61-suara-ponsel');
   await box.locator('label').nth(3).click();
   await page.waitForFunction(() => window.__read.length === 1);
@@ -273,6 +273,63 @@ test('suara perangkat (Android): the plugin is asked for the voice by its place 
   assert.deepEqual(await page.evaluate(() => window.__read), [1, 'bawaan']);
   await page.locator('#tts-set').click();
   assert.equal(await page.evaluate(() => window.__opened), true);
+  await noOverflow(page);
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
+test('suara perangkat (Android): one voice listed twice is no choice; another speech engine is followed without a restart', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 420, height: 933 }, hasTouch: true, isMobile: true });
+  await ctx.addInitScript(() => {
+    const v = (voiceURI, lang) => ({ voiceURI, name: 'Tionghoa', lang, localService: true, default: false });
+    const notYet = () => Promise.reject(Object.assign(new Error('Not yet initialized or not available on this device.'), { code: 'UNAVAILABLE' }));
+    const engines = { ponsel: [v('en-US', 'en-US'), v('zh-CN', 'zh-CN'), v('zh-CN', 'zh-Hans-CN')], lain: [v('cmn-cn-x-ccc-local', 'zh-CN'), v('cmn-cn-x-ssa-local', 'zh-CN')] };
+    window.__chosen = 'ponsel'; window.__read = [];
+    let engine = 'ponsel'; let wait = 2; // answers "not yet" twice after each connection, as the plugin does
+    const own = {
+      App: { addListener: (what, fn) => { if (what === 'resume') window.__resume = fn; return Promise.resolve({ remove() {} }); }, getInfo: () => Promise.resolve({ version: '1.0.180' }) },
+      TextToSpeech: {
+        getSupportedVoices: () => (wait-- > 0 ? notYet() : Promise.resolve({ voices: engines[engine] })),
+        stop: () => (wait > 0 ? notYet() : Promise.resolve()),
+        speak: (o) => { if (wait-- > 0) return notYet(); window.__read.push(engines[engine][o.voice]?.voiceURI ?? 'bawaan'); return Promise.resolve(); },
+      },
+      KartuVoice: { settings: () => Promise.resolve(), reconnect: () => { if (engine !== window.__chosen) { engine = window.__chosen; wait = 2; } return Promise.resolve(); } },
+    };
+    window.__notYet = () => { wait = 2; };
+    const stub = (name) => own[name] || new Proxy({}, { get: (_, k) => (k === 'addListener' ? () => Promise.resolve({ remove() {} }) : () => Promise.resolve({})) });
+    window.Capacitor = { isNativePlatform: () => true, getPlatform: () => 'android', Plugins: new Proxy({}, { get: (_, n) => stub(String(n)) }) };
+  });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.route('https://api.github.com/**', (r) => r.abort());
+  await page.goto(URL);
+  await skipWelcome(page);
+  await page.goto(`${URL}#settings`);
+  const box = page.locator('#dev-voice');
+  await box.locator('summary').click();
+  await textIs(page, '#dev-voice p', /hanya punya satu suara Mandarin/);
+  assert.equal(await box.locator('label').count(), 0, 'nothing to pick');
+  const note = await box.locator('p').boundingBox(); const btn = await page.locator('#tts-set').boundingBox();
+  assert.ok(btn.y - note.y - note.height >= 8, 'the note stands clear of the button');
+  await shot(page, '62-suara-satu');
+  // Another engine is chosen in the phone's settings; back in the app its voices are there, each to be picked.
+  await page.evaluate(() => { window.__chosen = 'lain'; window.__resume(); });
+  await page.waitForFunction(() => document.querySelectorAll('#dev-voice label').length === 3);
+  assert.deepEqual(await box.locator('label').allInnerTexts(), ['Bawaan ponsel', 'Suara 1', 'Suara 2']);
+  assert.ok(await box.locator('p').isHidden());
+  for (const [n, id] of [[1, 'cmn-cn-x-ccc-local'], [2, 'cmn-cn-x-ssa-local'], [0, 'bawaan']]) {
+    await box.locator('label').nth(n).click();
+    await page.waitForFunction((id) => window.__read.at(-1) === id, id);
+    assert.deepEqual(await box.locator('input').evaluateAll((els) => els.map((e) => e.checked)), [0, 1, 2].map((k) => k === n), 'the row that was tapped is the one picked');
+  }
+  // Speaking before the engine is connected waits for it, without a message that there is no voice.
+  await page.evaluate(() => { window.__read.length = 0; window.__notYet(); });
+  await box.locator('label').nth(2).click();
+  await page.waitForFunction(() => window.__read.length === 1);
+  assert.deepEqual(await page.evaluate(() => window.__read), ['cmn-cn-x-ssa-local']);
+  assert.doesNotMatch(await page.evaluate(() => document.body.innerText), /belum terpasang/);
   await noOverflow(page);
   assert.deepEqual(errors, []);
   await ctx.close();
