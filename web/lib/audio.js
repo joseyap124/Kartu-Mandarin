@@ -1,7 +1,8 @@
 // Recorded pronunciation, chosen from the card's pinyin so a word is never read with the wrong
 // reading (只 zhī and 只 zhǐ sound different). Order of trust:
-//   1. a recording of the whole word, kept by scripts/audio.js only when CC-CEDICT gives the
-//      word exactly one reading and it is the card's pinyin (index.w[h] holds that pinyin);
+//   1. a file for the whole word: a recording of it, or one that scripts/audio.js put together from
+//      the same speaker's other words. index.w holds the pinyin it says; a second reading of the same
+//      hanzi is named with a 2: { 地方: "di4 fang5", 地方2: "di4 fang1" };
 //   2. one recording per syllable of the card's pinyin, with the 3rd-tone sandhi applied;
 //   3. otherwise nothing: the caller falls back to the device voice.
 // Pure, tested in test/audio.test.js.
@@ -30,15 +31,19 @@ export function sandhi3(keys) {
 }
 
 /**
- * How to say hanzi `h` with pinyin `p`: { word: h } for a whole-word recording, { syl: [keys] }
- * for syllable recordings in order, or null when no recording fits.
+ * How to say hanzi `h` with pinyin `p`: { word: name } for a whole-word file, { syl: [keys] }
+ * for syllable recordings in order, or null when no recording fits. A card with two readings
+ * (谁 shéi/shuí) is said with the first one that has a recording.
  */
 export function audioPlan(h, p, index) {
   if (!index || !h || !p) return null;
+  const [first, ...more] = String(p).split('/');
+  if (more.length) return audioPlan(h, first, index) || audioPlan(h, more.join('/'), index);
   const word = String(h).trim();
   const keys = sylKeys(p);
   if (!keys.length) return null;
-  if (index.w?.[word] && index.w[word] === keys.join(' ')) return { word };
+  const name = [word, `${word}2`].find((n) => index.w?.[n] === keys.join(' '));
+  if (name) return { word: name };
   // Every hanzi needs its own syllable (erhua 一点儿 yìdiǎnr has fewer syllables than hanzi),
   // and nothing but hanzi may be in the word.
   const han = word.match(HAN) || [];

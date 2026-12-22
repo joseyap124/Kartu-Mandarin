@@ -157,27 +157,46 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 
 ## Suara
 
-- `web/lib/audio.js` (murni, dites di `test/audio.test.js`): `audioPlan(hanzi, pinyin, index)` memilih rekaman
-  kata utuh (`web/audio/w/`), rangkaian suku kata (`web/audio/s/`, sandhi 3-3 diterapkan), atau `null` (TTS).
+- `web/lib/audio.js` (murni, dites di `test/audio.test.js`): `audioPlan(hanzi, pinyin, index)` memilih berkas kata
+  (`web/audio/w/`), rangkaian suku kata (`web/audio/s/`, sandhi 3-3 diterapkan), atau `null` (TTS). Bacaan kedua dari hanzi
+  yang sama bernama dengan angka 2 (`地方2`). Kartu dengan dua bacaan (谁 shéi/shuí) memakai bacaan pertama yang ada.
 - Di `app.js` semua bunyi kata lewat `say(h, p)`, jangan `speak(h)`: `speak` hanya untuk kalimat. Tombol
   `sayBtn(text, cls, p)` butuh pinyin supaya kata berbacaan ganda tidak dibaca salah.
-- Bunyi harus sesuai pinyin kartu. Rekaman kata utuh hanya dipakai bila CC-CEDICT memberi tepat satu bacaan dan
-  bacaan itu sama dengan pinyin kartu (不/一 dan 儿 disamakan dulu).
+- Bunyi harus sesuai pinyin kartu. Berkas di `w/` ada tiga macam: rekaman utuh yang pasti (CC-CEDICT memberi tepat satu
+  bacaan dan sama dengan kartu; 不/一 dan 儿 disamakan dulu), rekaman utuh yang bunyinya sudah diperiksa (`whole`), dan kata
+  yang disusun dari potongan rekaman kata lain (`made`). `cut` adalah batas kata di rekaman yang punya derau di sampingnya.
+  Keempatnya, termasuk rekaman yang salah ucap (`skip`), ditentukan `scripts/audio-pieces.py` dan disimpan di
+  `scripts/audio-pieces.json`. Jangan mengubah berkas JSON itu dengan tangan; rekaman yang ternyata salah ucap ditambahkan
+  ke `SKIP` di skripnya, lalu skrip dijalankan ulang.
 - `sentencePlan(words, index)` menyusun kalimat dari `[[hanzi, pinyin], ...]` bacaan: jeda di tanda baca, sandhi
-  3-3 juga antarkata (kata yang berubah dibaca per suku kata karena rekaman kata utuh tidak bisa diubah), dan
+  3-3 juga antarkata (kata yang berubah dibaca per suku kata karena berkas kata utuh tidak bisa diubah), dan
   `null` bila satu kata saja tidak punya rekaman. Tidak boleh mencampur rekaman dan TTS dalam satu kalimat.
   Dipakai `saySentence()` di app.js hanya bila `S.set.sentVoice === 'rec'` (bawaan TTS). Tombol kalimat:
-  `sentBtn(s)` dengan `data-sw`. Banyak suku kata nada 2 tidak ada rekamannya (wo2, hen2, …), jadi kalimat
-  dengan sandhi itu jatuh ke TTS; jangan mengganti dengan nada aslinya karena bunyinya salah.
-- Setelah menambah kata ke set, jalankan ulang `node scripts/audio.js <checkout audio-cmn> <cedict.json>`.
-  Checkout audio-cmn cukup sparse: `24k-abr/hsk` dan `24k-abr/syllabs`. `cedict.json` diambil dari paket npm
-  `cedict-json`. Butuh `ffmpeg`.
+  `sentBtn(s)` dengan `data-sw`. `scripts/audio.js` ikut menyimpan suku kata yang dibutuhkan kalimat `readings.json`
+  (98% kalimat bisa disusun). Suku kata yang tidak ada rekamannya jangan diganti nada lain karena bunyinya salah.
+- Setelah menambah kata ke set (`$C` = checkout audio-cmn, `$D` = `cedict.json` dari paket npm `cedict-json`, `$W` = folder
+  kerja kosong di luar repo; butuh `ffmpeg` dan `pip install numpy scipy numba praat-parselmouth`):
+  1. `python3 scripts/audio-pieces.py $C $D $W` (±10 menit, berikutnya ±1 menit karena `$W` menyimpan hasil hitungan);
+  2. `node scripts/audio.js $C $D` (±10 menit, menulis ulang seluruh `web/audio/`; `--lanjut` mempertahankan berkas yang
+     sudah ada, cukup bila hanya ada kata atau kalimat baru);
+  3. `python3 scripts/audio-pieces.py $C $D $W --check` menilai setiap berkas yang jadi. Setelah mengubah cara memilih
+     potongan, bandingkan juga `--measure 1` dan `--measure 2` (kata acak yang disusun tanpa rekamannya sendiri), lalu
+     perbarui angkanya di README dan di awal skrip.
+- Checkout audio-cmn cukup sparse: `96k/hsk` dan `64k/syllabs`. Jangan memakai `24k-abr`: hampir semua bunyi di atas 4 kHz
+  hilang di sana, sehingga s, sh, x, dan c terdengar teredam. Hasilnya MP3 mono 24 kHz (`-q:a 7`, ±40 kbps selagi berbunyi).
+  Volume disamakan dengan satu penguatan per berkas; `loudnorm` menaikturunkan volume di dalam kata sependek ini.
 - Pemutar mengambil file rekaman utuh dengan `fetch` lalu memutarnya dari blob (`fileUrl` di `app.js`).
   Karena itu `web/sw.js` bisa menyimpannya di cache tersendiri, `kartu-mandarin-audio-vN`, yang tetap ada
   saat aplikasi diperbarui. Permintaan range (dari `<audio src>` biasa) tetap langsung ke jaringan.
   Kalau `scripts/audio.js` dijalankan ulang dan isi rekaman berubah, naikkan juga `AUDIO` di `web/sw.js`.
-- Encode 32 kbps MP3 mono 22,05 kHz. Sumber audio-cmn `24k-abr` sendiri ±24 kbps. Opus tidak lebih kecil untuk
-  file sependek ini, dan versi sumber 64k hanya sedikit lebih baik.
+- Suara perangkat: `web/lib/voice.js` (murni, dites di `test/voice.test.js`). `mandarinVoices(list, native)` membuang suara
+  Kanton, dialek, dan suara mainan Apple, dan mengurutkan suara web dari yang paling alami; suara Taiwan hanya bila tidak ada
+  suara daratan. `pickVoice()` memilih suara yang bisa jalan tanpa internet bila perangkat luring. Pilihan pengguna disimpan di
+  `localStorage['kartu-mandarin.suara']`, tidak ikut sinkron. Di Android, `speak({ voice })` meminta nomor urut di seluruh
+  daftar `getSupportedVoices()` (`at`), bukan di daftar yang sudah disaring. `VoicePlugin.java` (plugin `KartuVoice`,
+  `settings()`) membuka setelan text-to-speech ponsel.
+- AI tidak dipakai untuk suara kata: MeloTTS dan Kokoro v1.0 (Desember 2026) mengucapkan nada kata terlalu lemah untuk
+  pelajar (nada terukur benar 18–52% kata, rekaman asli 77%).
 
 ## Navigasi dan gerak
 

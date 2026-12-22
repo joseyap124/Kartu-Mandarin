@@ -1,15 +1,16 @@
-// How web/lib/tone.js copes with poor recordings: the app's native recordings (500 words drawn at
+// How web/lib/tone.js copes with poor recordings: the app's native recordings (500 whole words drawn at
 // random, and the syllable recordings) under simulated conditions: background noise, a phone
 // microphone and codec, a room echo, a higher or lower voice, faster or slower speech.
 // Needs ffmpeg with the rubberband filter.
 //   node scripts/tone-robust.mjs [nWords] [condition name prefixes...]
 import { execFileSync } from 'node:child_process';
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { tmpdir } from 'node:os';
+import { availableParallelism, tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
+import { Worker, isMainThread, parentPort, workerData } from 'node:worker_threads';
 const ROOT = join(fileURLToPath(import.meta.url), '..', '..');
-const { hearTones, spokenTones } = await import(join(ROOT, 'web/lib/tone.js'));
+const { hearTones, spokenTones, signalToNoise, MIN_SNR } = await import(join(ROOT, 'web/lib/tone.js'));
 const SR = 16000;
 const CACHE = join(tmpdir(), 'kartu-tone-pcm');
 mkdirSync(CACHE, { recursive: true });
@@ -23,7 +24,7 @@ const rnd = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed
 const gauss = () => { let u = 0; let v = 0; while (!u) u = rnd(); while (!v) v = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
 
 function pcm(file) {
-  const key = join(CACHE, `${Buffer.from(file).toString('base64url').slice(-60)}.f32`);
+  const key = join(CACHE, `${Buffer.from(`${file} ${statSync(file).mtimeMs}`).toString('base64url').slice(-80)}.f32`);
   let buf;
   if (existsSync(key)) buf = readFileSync(key);
   else { buf = execFileSync('ffmpeg', ['-v', 'quiet', '-i', file, '-ac', '1', '-ar', String(SR), '-f', 'f32le', '-'], { maxBuffer: 1 << 26 }); writeFileSync(key, buf); }
@@ -64,7 +65,8 @@ function pink(len) {
 }
 
 const items = [];
-const wordsAll = Object.entries(index.w);
+const { made } = JSON.parse(readFileSync(join(ROOT, 'scripts/audio-pieces.json'), 'utf8')); // words put together from pieces are left out
+const wordsAll = Object.entries(index.w).filter(([h, py]) => !h.endsWith('2') && !made[`${h} ${py}`]);
 const pickW = wordsAll.map((w) => [rnd(), w]).sort((a, b) => a[0] - b[0]).slice(0, nWords).map((x) => x[1]);
 for (const [h, py] of pickW) items.push({ file: join(ROOT, 'web/audio/w', `${h}.mp3`), h, want: spokenTones(h, py.split(' ')), kind: 'w' });
 for (const k of index.s || []) if (!k.endsWith('5')) items.push({ file: join(ROOT, 'web/audio/s', `${k}.mp3`), h: k, want: [Number(k.slice(-1))], kind: 's' });
@@ -104,12 +106,12 @@ const C = {
 };
 
 
-for (const [name, fn] of Object.entries(C)) {
-  if (only.length && !only.some((o) => name.startsWith(o))) continue;
+function measure(name) {
   seed = 99;
-  const t = { w: [0, 0], s: [0, 0], unsplit: 0, words: [0, 0], fa: 0 };
+  const t = { w: [0, 0], s: [0, 0], unsplit: 0, words: [0, 0], noisy: 0 };
   for (const it of live) {
-    const x = fn(pcm(it.file));
+    const x = C[name](pcm(it.file));
+    if (signalToNoise(x, SR) < MIN_SNR) t.noisy++;
     const got = hearTones(x, SR, it.want.length);
     if (!got) { t.unsplit++; continue; }
     let all = true;
@@ -117,5 +119,20 @@ for (const [name, fn] of Object.entries(C)) {
     if (it.kind === 'w') { t.words[1]++; if (all) t.words[0]++; }
   }
   const p = ([a, b]) => (b ? (100 * a / b).toFixed(1) : '-');
-  console.log(`${name.padEnd(28)} suku kata dalam kata ${p(t.w).padStart(5)}%  tunggal ${p(t.s).padStart(5)}%  kata utuh ${p(t.words).padStart(5)}%  gagal potong ${t.unsplit}`);
+  return `${name.padEnd(28)} suku kata dalam kata ${p(t.w).padStart(5)}%  tunggal ${p(t.s).padStart(5)}%  kata utuh ${p(t.words).padStart(5)}%  gagal potong ${t.unsplit}  ditolak karena bising ${p([t.noisy, live.length])}%`;
+}
+
+if (!isMainThread) parentPort.postMessage(measure(workerData));
+else {
+  for (const it of live) pcm(it.file); // decoded once, for all
+  const names = Object.keys(C).filter((name) => !only.length || only.some((o) => name.startsWith(o)));
+  const done = [];
+  let at = 0;
+  await Promise.all(Array.from({ length: availableParallelism() }, async () => {
+    while (at < names.length) {
+      const i = at++;
+      done[i] = await new Promise((ok, bad) => { const w = new Worker(fileURLToPath(import.meta.url), { argv: args, workerData: names[i] }); w.on('message', ok); w.on('error', bad); });
+    }
+  }));
+  done.forEach((line) => console.log(line));
 }

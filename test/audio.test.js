@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { sylKeys, sandhi3, audioPlan, sentencePlan } from '../web/lib/audio.js';
 
 const index = JSON.parse(readFileSync(new URL('../web/audio/index.json', import.meta.url)));
@@ -28,15 +28,45 @@ test('a whole-word recording is used only for the reading it was checked against
   assert.ok(!other || !other.word);
 });
 
+test('two readings of the same hanzi each have their own file; a card with two readings is said with the first that has one', () => {
+  const index = { w: { 地方: 'di4 fang5', 地方2: 'di4 fang1' }, s: ['shui2', 'shu2'] };
+  assert.deepEqual(audioPlan('地方', 'dìfang', index), { word: '地方' });
+  assert.deepEqual(audioPlan('地方', 'dìfāng', index), { word: '地方2' });
+  assert.equal(audioPlan('地方', 'dìfáng', index), null);
+  assert.deepEqual(audioPlan('谁', 'shéi/shuí', index), { syl: ['shui2'] });
+  assert.deepEqual(audioPlan('熟', 'shú/shóu', index), { syl: ['shu2'] });
+  assert.equal(audioPlan('谁', 'shéi/shuǐ', index), null);
+});
+
 test('no guessing: erhua with fewer syllables than hanzi, unknown syllables, or no pinyin give null', () => {
   assert.equal(audioPlan('哪儿', 'nǎr', index), null);
   assert.equal(audioPlan('你好', '', index), null);
   assert.equal(audioPlan('你好', 'nǐ', index), null);
 });
 
+test('words come as scripts/audio-pieces.json says: checked recordings and words put together from pieces, none of the wrong ones', () => {
+  const { skip, whole, made } = JSON.parse(readFileSync(new URL('../scripts/audio-pieces.json', import.meta.url)));
+  const said = (h, r) => [h, `${h}2`].some((n) => index.w[n] === r);
+  for (const [h, r] of Object.entries(whole)) assert.ok(said(h, r), `${h} ${r}`);
+  for (const [k, parts] of Object.entries(made)) {
+    const [h, ...r] = k.split(' ');
+    assert.ok(said(h, r.join(' ')), k);
+    // Each part: [word it is cut from, from, to, gain, overlap with the part before, voice goes on?]
+    for (const [i, [, from, to, gain, overlap]] of parts.entries()) assert.ok(from >= 0 && to - from > overlap && gain > 0 && (i ? overlap >= 0 : overlap === 0), k);
+  }
+  for (const h of Object.keys(skip)) assert.ok(!whole[h] && (!index.w[h] || made[`${h} ${index.w[h]}`]), `${h}: its recording says something else`);
+  assert.deepEqual(audioPlan('你好', 'nǐ hǎo', index), { word: '你好' });
+});
+
 test('every file the index names exists, and every HSK card has a recording or a clear fallback', () => {
   for (const h of Object.keys(index.w)) assert.ok(existsSync(new URL(`../web/audio/w/${h}.mp3`, import.meta.url)), h);
   for (const k of index.s) assert.ok(existsSync(new URL(`../web/audio/s/${k}.mp3`, import.meta.url)), k);
+  assert.equal(readdirSync(new URL('../web/audio/w/', import.meta.url)).length, Object.keys(index.w).length, 'no file is left over');
+  assert.equal(readdirSync(new URL('../web/audio/s/', import.meta.url)).length, index.s.length, 'no file is left over');
+  const cards = readdirSync(new URL('../web/decks/', import.meta.url), { recursive: true }).filter((f) => f.endsWith('.json') && !f.endsWith('index.json'))
+    .flatMap((f) => JSON.parse(readFileSync(new URL(`../web/decks/${f}`, import.meta.url))).cards || []);
+  const none = new Set(cards.filter((c) => !audioPlan(c.h, c.p, index)).map((c) => c.h));
+  assert.ok(none.size <= 10, `left to the device voice: ${[...none].join(' ')}`);
 });
 
 test('readings that differ only by a neutral tone are one reading; other tones are not', async () => {
@@ -57,6 +87,12 @@ test('sentencePlan: words in order, pauses at punctuation, 3rd tone changed acro
   // no change across punctuation
   assert.deepEqual(sentencePlan([['你好', 'nǐ hǎo'], ['，', ','], ['我', 'wǒ'], ['是', 'shì']], index),
     [{ word: '你好' }, { pause: 250 }, { syl: ['wo3'] }, { syl: ['shi4'] }]);
+});
+
+test('nearly every sentence of the readings can be said from recordings', () => {
+  const all = JSON.parse(readFileSync(new URL('../web/readings.json', import.meta.url))).flatMap((r) => r.ps.flat()).map((s) => s[1]);
+  const share = all.filter((s) => sentencePlan(s, index)).length / all.length;
+  assert.ok(share > 0.97, `${(100 * share).toFixed(1)}%`);
 });
 
 test('sentencePlan: null when any word has no recording, or for digits and Latin letters', () => {

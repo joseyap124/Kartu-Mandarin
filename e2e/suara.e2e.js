@@ -139,7 +139,7 @@ test('suara: a recording heard once plays again without the network', async () =
   // (waitForFunction does not await an async predicate, so poll by hand.)
   let cached = false;
   for (let i = 0; i < 50 && !cached; i++) {
-    cached = await page.evaluate(async (u) => Boolean(await (await caches.open('kartu-mandarin-audio-v1')).match(u)), u);
+    cached = await page.evaluate(async (u) => Boolean(await (await caches.open('kartu-mandarin-audio-v2')).match(u)), u);
     if (!cached) await page.waitForTimeout(100);
   }
   assert.ok(cached, 'the recording is in the audio cache');
@@ -185,6 +185,97 @@ test('suara kalimat: optional sentence audio from word recordings, device voice 
   assert.ok(!(await page.evaluate(() => window.speechSynthesis.speaking)));
   assert.deepEqual(errors, []);
   await page.close();
+});
+
+test('suara perangkat (web): the most natural voice by itself, another one by choice, a working one when the internet fails', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 360, height: 800 } });
+  await ctx.addInitScript(() => {
+    // As in Edge: the old voice is listed first. A voice whose name is in __broken fails like one without internet.
+    const v = (name, lang, localService) => ({ name, lang, localService, voiceURI: name, default: false });
+    const list = [v('Microsoft Huihui - Chinese (Simplified, PRC)', 'zh-CN', true), v('Microsoft HiuGaai Online (Natural) - Chinese (Cantonese Traditional)', 'zh-HK', false),
+      v('Microsoft Xiaoxiao Online (Natural) - Chinese (Mainland)', 'zh-CN', false), v('Microsoft David - English (United States)', 'en-US', true)];
+    window.__read = []; window.__broken = '';
+    window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
+    Object.defineProperty(window, 'speechSynthesis', { value: {
+      getVoices: () => (window.__late ? [] : list), cancel() {}, addEventListener: (_, f) => { window.__voices = f; },
+      speak: (u) => { window.__read.push([u.voice?.name.split(' ')[1], u.text]); if (window.__broken && u.voice?.name.includes(window.__broken)) u.onerror({ error: 'network' }); else u.onend(); },
+    } });
+  });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.goto(URL);
+  await skipWelcome(page);
+  const sentence = () => page.evaluate(async () => {
+    window.__read.length = 0;
+    const b = document.createElement('button'); b.dataset.say = '你好吗？'; document.getElementById('app').append(b); b.click(); b.remove();
+    await new Promise((ok) => setTimeout(ok, 100));
+    return window.__read.map((x) => x[0]);
+  });
+  assert.deepEqual(await sentence(), ['Xiaoxiao']);
+  await page.evaluate(() => { window.__broken = 'Online'; });
+  assert.deepEqual(await sentence(), ['Xiaoxiao', 'Huihui'], 'the online voice failed: read again by the device itself');
+  await page.evaluate(() => { window.__broken = ''; });
+  await page.goto(`${URL}#settings`);
+  const box = page.locator('#dev-voice');
+  await page.waitForFunction(() => document.querySelectorAll('#dev-voice input').length === 3);
+  assert.match(await box.locator('summary').innerText(), /Suara perangkat\s+Otomatis/);
+  await box.locator('summary').click();
+  assert.deepEqual(await box.locator('label').allInnerTexts(), ['Otomatis\nXiaoxiao (Natural)', 'Xiaoxiao (Natural)\nPerlu internet', 'Huihui']);
+  assert.ok((await box.locator('label').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().height))).every((h) => h >= 44), 'room for a finger');
+  await shot(page, '60-suara-perangkat');
+  await page.evaluate(() => { window.__read.length = 0; });
+  await box.locator('label', { hasText: 'Huihui' }).click();
+  await page.waitForFunction(() => window.__read.length === 1);
+  assert.deepEqual(await page.evaluate(() => window.__read[0]), ['Huihui', '你好，很高兴认识你。'], 'a picked voice is heard at once');
+  assert.match(await box.locator('summary').innerText(), /Huihui/);
+  assert.equal(await page.evaluate(() => localStorage.getItem('kartu-mandarin.v1').includes('Huihui')), false, 'for this device only: not in the synced data');
+  await page.reload();
+  assert.deepEqual(await sentence(), ['Huihui']);
+  await noOverflow(page);
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
+test('suara perangkat (Android): the plugin is asked for the voice by its place in the whole list; the phone\'s own voice when it fails', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 360, height: 800 }, hasTouch: true, isMobile: true });
+  await ctx.addInitScript(() => {
+    const v = (voiceURI, lang, localService) => ({ voiceURI, name: 'Tionghoa Tiongkok', lang, localService, default: false });
+    const voices = [v('cmn-cn-x-ccc-local', 'zh-CN', true), v('cmn-cn-x-ccc-network', 'zh-CN', false), v('cmn-tw-x-ctc-local', 'zh-TW', true), v('en-us-x-iob-local', 'en-US', true), v('zh-CN-x-abc-local', 'zh-CN', true)];
+    window.__read = []; window.__broken = null;
+    const own = {
+      TextToSpeech: { getSupportedVoices: () => Promise.resolve({ voices }), stop: () => Promise.resolve(), speak: (o) => { window.__read.push(o.voice ?? 'bawaan'); return o.voice !== undefined && o.voice === window.__broken ? Promise.reject(new Error('Failed to read text.')) : Promise.resolve(); } },
+      KartuVoice: { settings: () => { window.__opened = true; return Promise.resolve(); } },
+    };
+    const stub = (name) => own[name] || new Proxy({}, { get: (_, k) => (k === 'addListener' ? () => Promise.resolve({ remove() {} }) : k === 'getInfo' ? () => Promise.resolve({ version: '1.0.171' }) : () => Promise.resolve({})) });
+    window.Capacitor = { isNativePlatform: () => true, getPlatform: () => 'android', Plugins: new Proxy({}, { get: (_, n) => stub(String(n)) }) };
+  });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.route('https://api.github.com/**', (r) => r.abort());
+  await page.goto(URL);
+  await skipWelcome(page);
+  await page.goto(`${URL}#settings`);
+  const box = page.locator('#dev-voice');
+  assert.match(await box.locator('summary').innerText(), /Suara perangkat\s+Bawaan ponsel/);
+  await box.locator('summary').click();
+  assert.deepEqual(await box.locator('label').allInnerTexts(), ['Bawaan ponsel', 'Suara 1', 'Suara 1\nPerlu internet', 'Suara 2']);
+  await shot(page, '61-suara-ponsel');
+  await box.locator('label').nth(3).click();
+  await page.waitForFunction(() => window.__read.length === 1);
+  assert.deepEqual(await page.evaluate(() => window.__read), [4]);
+  await page.evaluate(() => { window.__broken = 1; window.__read.length = 0; });
+  await box.locator('label').nth(2).click();
+  await page.waitForFunction(() => window.__read.length === 2);
+  assert.deepEqual(await page.evaluate(() => window.__read), [1, 'bawaan']);
+  await page.locator('#tts-set').click();
+  assert.equal(await page.evaluate(() => window.__opened), true);
+  await noOverflow(page);
+  assert.deepEqual(errors, []);
+  await ctx.close();
 });
 
 test('nada: tone pairs are heard and picked, missed pairs are counted; sandhi asks how 不, 一 and 3 + 3 are said', async () => {

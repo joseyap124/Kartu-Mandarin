@@ -1,0 +1,44 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { isMandarin, mandarinVoices, pickVoice } from '../web/lib/voice.js';
+
+const v = (name, lang, localService = true, voiceURI = name) => ({ name, lang, localService, voiceURI });
+
+test('mainland Mandarin in every spelling, never Cantonese, Taiwan or a dialect', () => {
+  for (const l of ['zh-CN', 'zh_CN', 'cmn-CN', 'cmn-Hans-CN', 'zh-Hans-CN', 'zh_CN_#Hans', 'zh', 'zho']) assert.ok(isMandarin(l), l);
+  for (const l of ['zh-TW', 'zh_TW_#Hant', 'zh-HK', 'zh_HK_#Hant', 'yue-HK', 'yue', 'zh-CN-liaoning', 'zh-CN-shaanxi', 'zh-CN-sichuan', 'zhe', 'en-US', '', undefined]) assert.ok(!isMandarin(l), String(l));
+});
+
+test('Edge: the natural online voice before the old one that is listed first', () => {
+  const list = [v('Microsoft David - English (United States)', 'en-US'), v('Microsoft Huihui - Chinese (Simplified, PRC)', 'zh-CN'),
+    v('Microsoft Xiaoxiao Online (Natural) - Chinese (Mainland)', 'zh-CN', false), v('Microsoft Xiaobei Online (Natural) - Chinese (Northeastern Mandarin)', 'zh-CN-liaoning', false),
+    v('Microsoft HiuGaai Online (Natural) - Chinese (Cantonese Traditional)', 'zh-HK', false)];
+  const got = mandarinVoices(list);
+  assert.deepEqual(got.map((x) => [x.name, x.net]), [['Xiaoxiao (Natural)', true], ['Huihui', false]]);
+  assert.equal(got[0].raw, list[2]);
+  // No internet: the voice that works, whatever was chosen.
+  assert.equal(pickVoice(got, got[0].id, false).name, 'Huihui');
+  assert.equal(pickVoice(got, got[1].id).name, 'Huihui');
+  assert.equal(pickVoice(got, 'dihapus').name, 'Xiaoxiao (Natural)');
+});
+
+test("Mac and iPhone: Apple's toy voices come after the real one, though they are listed before it", () => {
+  const list = [v('Eddy (Chinese (China mainland))', 'zh-CN'), v('Flo (Chinese (China mainland))', 'zh-CN'), v('Grandma (Chinese (China mainland))', 'zh-CN'), v('Meijia', 'zh-TW'), v('Sinji', 'zh-HK'),
+    v('Tingting', 'zh-CN'), v('Google 普通话（中国大陆）', 'zh-CN', false)];
+  assert.deepEqual(mandarinVoices(list).map((x) => x.name), ['Google 普通话', 'Tingting', 'Eddy', 'Flo', 'Grandma']);
+});
+
+test('Linux: eSpeak last; Taiwan only when there is nothing else; Cantonese never', () => {
+  assert.deepEqual(mandarinVoices([v('eSpeak Chinese (Mandarin)', 'zh-CN'), v('Lain', 'zh-CN')]).map((x) => x.name), ['Lain', 'eSpeak Chinese']);
+  assert.deepEqual(mandarinVoices([v('Sinji', 'zh-HK'), v('Meijia', 'zh-TW')]).map((x) => x.name), ['Meijia']);
+  assert.deepEqual(mandarinVoices([v('Sinji', 'zh-HK')]), []);
+  assert.equal(pickVoice([], 'x'), null);
+  assert.deepEqual(mandarinVoices(undefined), []);
+});
+
+test('Android: numbered by speaker, with the place in the whole list the plugin asks for', () => {
+  const a = (id, lang, net) => ({ voiceURI: id, name: 'Tionghoa Tiongkok', lang, localService: !net });
+  const list = [a('cmn-cn-x-ccc-local', 'zh-CN'), a('cmn-cn-x-ccc-network', 'zh-CN', true), a('cmn-cn-x-ssa-local', 'zh-CN'), a('cmn-tw-x-ctc-local', 'zh-TW'), a('en-us-x-iob-local', 'en-US'),
+    a('yue-hk-x-yud-local', 'yue-HK'), a('zh-CN-language', 'zh-CN')];
+  assert.deepEqual(mandarinVoices(list, true).map((x) => [x.name, x.net, x.at]), [['Suara 1', false, 0], ['Suara 1', true, 1], ['Suara 2', false, 2]]);
+});

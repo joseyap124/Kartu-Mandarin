@@ -31,7 +31,8 @@
 | **Tes penempatan** | Saat aplikasi pertama dibuka, di layar pilih tingkat HSK ada tes singkat yang boleh dilewati. Tes dimulai dari HSK 1, dan setiap tingkat berisi tiga jenis soal bergantian. *Arti kata*: sebuah kata dalam hanzi, pilih artinya. *Mendengar*: dengarkan kalimat (bisa diputar ulang atau pelan) tanpa teks, pilih artinya. *Susun kalimat*: urutkan 4–8 ubin kata sesuai terjemahannya. Kalimatnya diambil dari bacaan bertingkat tingkat itu dan harus memuat paling sedikit satu kata tingkat itu. Setiap soal pilihan punya empat pilihan yang panjangnya mirip, dan selalu ada tombol *Tidak tahu*. Setiap tingkat dimulai dengan 8 soal: benar 7–8 berarti lulus, benar 4 atau kurang berarti berhenti, dan benar 5–6 (ragu) diberi 4 soal tambahan dengan batas lulus 9 dari 12. Tes berhenti lebih awal begitu hasilnya pasti. Aturan ini dipilih lewat simulasi: dibanding 5 (+3) soal, orang yang menguasai separuh kata lebih jarang lulus (30% vs 38%) dan yang menguasai 90% hampir selalu lulus (99%); 10 (+5) soal hampir tidak lebih baik. Orang yang terus menjawab benar mengerjakan lebih banyak soal karena naik terus sampai HSK 6 (paling banyak sekitar 50 soal). Tes naik tingkat selama lulus, lalu menyarankan tingkat pertama yang belum lulus, beserta skor per jenis soal. Pada soal arti kata ada tombol *Pinyin* dan *Dengarkan* bagi yang belajar lewat lisan; bila dipakai, hasilnya menyebutkannya. Sarannya bisa diterima atau diabaikan dengan memilih tingkat sendiri. Berbicara dan menulis tidak diuji, jadi hasilnya perkiraan. |
 | **Bagikan teks ke aplikasi** | Dari aplikasi lain (peramban, chat, catatan), pilih Bagikan → Xiaoka. Satu kata atau frasa pendek (paling banyak 8 hanzi, tanpa spasi atau tanda baca) langsung dicari di Cari Kata. Teks yang lebih panjang membuka Tambah bacaan dengan teks sudah terisi: setelah disimpan, setiap kata bisa diketuk untuk melihat pinyin dan artinya. Tautan dibuang. Teks tradisional disimpan dalam bentuk sederhana agar cocok dengan kamus, tetapi hanzi yang sah di kedua bentuk tetap dibiarkan (著名 tidak menjadi 着名). Tersedia di aplikasi Android dan di versi web yang dipasang ke layar utama (Chrome Android, lewat Web Share Target). |
 | **Kuis kosakata HSK** | 20 soal pilihan ganda per tingkat dalam 10 menit: arti, hanzi, pinyin, dan menyimak. Nilai terbaik disimpan, dan kata yang salah bisa dijadikan set kartu. |
-| **Suara rekaman** | Kata dibacakan dengan rekaman penutur asli, bukan suara mesin, dan bunyinya selalu mengikuti pinyin di kartu (只 zhī dan 只 zhǐ berbunyi berbeda). Rekaman satu kata utuh hanya dipakai bila CC-CEDICT memberi kata itu satu bacaan saja dan bacaan itu sama dengan pinyin kartu. Selain itu suara disusun dari rekaman per suku kata menurut pinyin kartu, dengan nada 3 yang dibaca nada 2 sebelum nada 3. Suara mesin (TTS) hanya dipakai bila tidak ada rekaman yang cocok, misalnya 10 kata berakhiran 儿 yang tidak ada di dataset. Kalimat (Dikte, Susun kalimat, Bacaan) dibacakan TTS secara bawaan karena lebih alami. Di Pengaturan → Suara kalimat ada pilihan percobaan untuk menyusun kalimat dari rekaman per kata menurut pinyin bacaan, dengan nada 3 berurutan dibaca nada 2 juga antarkata. Hasilnya terdengar terputus-putus, dan kalimat yang salah satu katanya belum ada rekamannya tetap memakai TTS. Saat ini sekitar 72% kalimat bacaan bisa disusun dari rekaman. Di versi web, rekaman yang pernah diputar tersimpan dan tetap bisa diputar tanpa internet. Pilihannya ada di Pengaturan → Sumber suara. |
+| **Suara rekaman** | Kata dibacakan dengan rekaman penutur asli, bukan suara mesin, dan bunyinya selalu mengikuti pinyin di kartu (只 zhī dan 只 zhǐ berbunyi berbeda). 3.423 kata memakai rekaman kata utuh yang bacaannya cocok dengan kartu. 1.275 kata tanpa rekaman seperti itu, misalnya 你好, disusun dari potongan rekaman kata lain oleh penutur yang sama (lihat *Kata yang disusun dari potongan* di bawah). Satu hanzi dan 30 kata sisanya memakai rekaman per suku kata, dengan nada 3 yang dibaca nada 2 sebelum nada 3. Suara mesin (TTS) hanya dipakai untuk 10 kata tanpa rekaman, 9 di antaranya berakhiran 儿 (哪儿). Kalimat (Dikte, Susun kalimat, Bacaan) dibacakan TTS secara bawaan karena lebih alami. Di Pengaturan → Suara kalimat ada pilihan percobaan untuk menyusun kalimat dari rekaman per kata menurut pinyin bacaan, dengan nada 3 berurutan dibaca nada 2 juga antarkata. Hasilnya terdengar terputus-putus, dan kalimat yang salah satu katanya belum ada rekamannya tetap memakai TTS. 98% kalimat bacaan bisa disusun dari rekaman. Di versi web, rekaman yang pernah diputar tersimpan dan tetap bisa diputar tanpa internet. Pilihannya ada di Pengaturan → Suara. |
+| **Suara perangkat** | Di Pengaturan → Suara → Suara perangkat, pilih salah satu suara Mandarin yang ada di perangkat Anda; suara yang dipilih langsung terdengar. Di web, suara yang paling alami dipilih otomatis, misalnya suara *Natural* di Edge. Di Android, bawaannya mengikuti setelan ponsel, dan tombol *Setelan suara ponsel* membuka setelan text-to-speech Android untuk mengunduh suara lain. Suara yang butuh internet diganti suara bawaan bila internet putus. Pilihan ini hanya berlaku di perangkat itu, karena setiap perangkat punya suara yang berbeda. |
 | **Rekam suara** | Di halaman detail kata dan di jawaban Latihan kalimat: rekam pelafalan Anda, putar kembali, atau *Bandingkan* (contoh lalu rekaman Anda). Rekaman tidak disimpan. |
 | **Perkiraan nada** | Di halaman detail kata, setelah merekam, aplikasi memperkirakan nada setiap suku kata dari tinggi-rendah suara Anda dan menggambar kurvanya di samping bentuk nada yang diharapkan. Perubahan nada ikut diperhitungkan (你好 diharapkan ní hǎo; 不 dan 一 juga). Nada ringan tidak dinilai. Bentuk nada yang berada di antara dua nada ditulis *kurang jelas*, bukan salah, dan rekaman yang terlalu bising diminta diulang. Semuanya dihitung di perangkat; rekaman tidak dikirim ke mana pun. Yang dinilai hanya nada, bukan bunyi huruf. Lihat *Ketepatan perkiraan nada* di bawah. |
 | **Target harian** | Jumlah jawaban per hari (bawaan 20, ubah atau matikan di Pengaturan), ditampilkan sebagai lingkaran di beranda. |
@@ -60,7 +61,7 @@ Khusus Mandarin:
 - **Warna nada**: nada 1 magenta, 2 oranye, 3 hijau, 4 biru, netral abu-abu, baik pada pinyin maupun hanzi.
 - **Pinyin dengan angka**: `ni3 hao3` otomatis menjadi `nǐ hǎo`, dan `lv4` atau `nu:3` menjadi `lǜ` atau `nǚ`.
 - **Jawaban pinyin fleksibel**: bisa ditulis dengan tanda nada atau angka, dengan atau tanpa spasi. Angka nada netral boleh dihilangkan. Perubahan nada 不 dan 一 (mis. `bù`/`bú`) diterima dua-duanya. Ada juga opsi untuk mengabaikan nada.
-- **Suara**: lafal zh-CN lewat text-to-speech HP, dengan tombol 🔊 di setiap kartu. Opsi **Suara otomatis** (chip di mode Kartu, atau Pengaturan) membacakan hanzi setiap kali kartu muncul atau dibalik. Di Android, kalau suara Mandarin belum ada, buka Setelan → Text-to-speech dan unduh bahasa Mandarin.
+- **Suara**: tombol suara di setiap kartu memutar rekaman penutur asli untuk kata dan suara Mandarin perangkat untuk kalimat. Opsi **Suara otomatis** (chip di mode Kartu, atau Pengaturan) membacakan hanzi setiap kali kartu muncul atau dibalik. Di Android, kalau suara Mandarin belum ada, buka Setelan → Text-to-speech dan unduh bahasa Mandarin.
 - **Impor dari Quizlet/Knowt/Excel**: tempel satu kartu per baris dengan kolom dipisah Tab atau `|`, urutannya `hanzi | pinyin | arti | contoh`.
 - Bintangi kartu untuk dipelajari terpisah, hitung hari beruntun, dan gunakan mode gelap.
 - **Cadangan**: satu file `.json` berisi set, progres, bacaan sendiri, nilai, statistik, dan pengaturan (Pengaturan → Cadangan). Di Android, tempat menyimpannya dipilih sendiri (Unduhan, Drive, kartu SD). Isinya juga bisa disalin sebagai teks.
@@ -76,17 +77,31 @@ Set yang sudah ditambahkan masuk ke **Set saya**, dengan satu tab per folder: HS
 
 Daftar katanya berasal dari [`hsk3.1-syllabus`](https://www.npmjs.com/package/hsk3.1-syllabus) (MIT). **Arti dalam bahasa Indonesia diterjemahkan oleh Claude**, jadi mungkin ada yang keliru. Laporkan atau perbaiki di `web/decks/hsk/`.
 
+### Kata yang disusun dari potongan
+
+1.275 kata di set, misalnya 你好 dan 打电话, tidak punya rekaman utuh yang cocok. Kata itu disusun dari potongan rekaman kata lain oleh penutur yang sama (`scripts/audio-pieces.py`). Potongan dipilih menurut letaknya di kata, nada dan bunyi di sebelahnya, dan kehalusan sambungannya. Hasilnya lalu diperiksa: bila ada suku kata atau nada yang tidak dikenali seperti tertulis, potongan lain dicoba.
+
+Cara ini diuji pada 476 kata acak yang sebenarnya punya rekaman, disusun tanpa memakai rekaman kata itu sendiri:
+
+| Dibanding rekaman aslinya | Suku kata diputar satu per satu (cara lama) | Disusun dari potongan |
+|---|---|---|
+| Garis nada meleset | 3,0 semitone | 1,5 semitone |
+| Panjang kata | 1,4 kali | 1,03 kali |
+| Panjang setiap suku kata meleset | 38% | 11% |
+
+Pengenal yang sama mengenali 90,5% suku kata dan 93,6% nada pada kata susunan, dibanding 90,0% dan 92,8% pada rekaman asli. Angka ini penilaian komputer; belum semua kata didengarkan orang.
+
 ### Ketepatan perkiraan nada
 
-Semua angka di bawah diukur pada rekaman penutur asli yang ada di aplikasi. Nada yang diharapkan sudah memperhitungkan perubahan nada. Belum ada rekaman pelajar sungguhan, jadi angka untuk pelajar berasal dari simulasi dan bisa berbeda dari kenyataan.
+Semua angka di bawah diukur pada rekaman penutur asli yang ada di aplikasi (kata yang disusun dari potongan tidak ikut dihitung). Nada yang diharapkan sudah memperhitungkan perubahan nada. Belum ada rekaman pelajar sungguhan, jadi angka untuk pelajar berasal dari simulasi dan bisa berbeda dari kenyataan.
 
 **Rekaman penutur asli** (`node scripts/tone-eval.js`, perlu ffmpeg):
 
 | | Ketepatan |
 |---|---|
-| Suku kata tunggal (penutur B, 832 rekaman) | 90% |
-| Suku kata dalam kata yang diucapkan lancar (penutur A, 6.520 suku kata) | 79% |
-| Kata yang semua nadanya terbaca benar (3.319 kata) | 63% |
+| Suku kata tunggal (penutur B, 993 rekaman) | 90% |
+| Suku kata dalam kata yang diucapkan lancar (penutur A, 6.755 suku kata) | 79% |
+| Kata yang semua nadanya terbaca benar (3.423 kata) | 63% |
 
 Sebelum perbaikan Desember 2026, angka kata lancar 70% dan kata utuh 51%. Ada dua perbaikan:
 
@@ -99,15 +114,15 @@ Ambangnya dipilih dengan 500 kata. Pada 2.819 kata lain yang tidak dipakai untuk
 
 | Kondisi | Ketepatan |
 |---|---|
-| Bersih | 78% / 90% |
-| Mikrofon HP (300–3.400 Hz, kompresi opus 12 kbit/s) | 74% / 85% |
+| Bersih | 79% / 90% |
+| Mikrofon HP (300–3.400 Hz, kompresi opus 12 kbit/s) | 75% / 85% |
 | Bising kipas 10 dB di bawah suara | 77% / 83% |
 | HP + bising kipas 10 dB | 72% / 74% |
-| Gema ruangan | 64% / 71% |
-| Suara 6 semitone lebih tinggi / 5 semitone lebih rendah | 70–74% / 84–86% |
-| Bicara 25% lebih lambat / 35% lebih cepat | 77–78% / 90% |
-| Bising sangat keras (5 dB atau kurang) | 36–52% → ditolak |
-| Orang lain berbicara di latar (15 dB di bawah suara) | 40% / 54% |
+| Gema ruangan | 61% / 71% |
+| Suara 6 semitone lebih tinggi / 5 semitone lebih rendah | 68–75% / 83–84% |
+| Bicara 25% lebih lambat / 35% lebih cepat | 79% / 89–90% |
+| Bising sangat keras (5 dB atau kurang) | 39–52% → ditolak |
+| Orang lain berbicara di latar (15 dB di bawah suara) | 42% / 58% |
 
 Rekaman yang bisingnya hampir sekeras suara (perbandingan suara dan bising di bawah 11 dB) tidak dinilai. Aplikasi meminta pengguna merekam ulang di tempat yang lebih tenang. Pada uji di atas, 99–100% rekaman bising berat ditolak, dan tidak ada rekaman bersih yang ikut ditolak. Suara orang lain di latar belakang **tidak** terdeteksi dan sangat merusak hasil, jadi pengguna diminta merekam tanpa orang lain berbicara di dekatnya.
 
@@ -118,13 +133,13 @@ Rekaman yang bisingnya hampir sekeras suara (perbandingan suara dan bising di ba
 
 | | Tepat | Kurang jelas | "Salah" |
 |---|---|---|---|
-| Nada benar, kata dua suku kata | 86% | 9% | 4% |
-| Nada benar, suku kata tunggal | 85% | 12% | 3% |
-| Nada benar tetapi kurang tegas (naik/turun separuh) | 57% | 26% | 18% |
-| Nada salah, kata dua suku kata | 4% | 19% | 77% |
-| Nada salah, suku kata tunggal | 8% | 8% | 84% |
+| Nada benar, kata dua suku kata | 85% | 10% | 5% |
+| Nada benar, suku kata tunggal | 88% | 10% | 3% |
+| Nada benar tetapi kurang tegas (naik/turun separuh) | 54% | 29% | 17% |
+| Nada salah, kata dua suku kata | 3% | 20% | 77% |
+| Nada salah, suku kata tunggal | 6% | 8% | 86% |
 
-Pada rekaman penutur asli, ucapan yang benar ditandai "salah" pada 8% suku kata dalam kata dan 6,5% suku kata tunggal. Tanpa putusan *kurang jelas*, angkanya 11% dan 10%.
+Pada rekaman penutur asli, ucapan yang benar ditandai "salah" pada 8% suku kata dalam kata dan 7% suku kata tunggal. Tanpa putusan *kurang jelas*, angkanya 11% dan 10%.
 
 Nada 3 yang turunnya dangkal (turun sekitar 1 semitone lalu naik) sering terbaca sebagai nada 2. Penutur asli biasanya turun minimal 2 semitone, jadi aturannya tidak diubah. Kasus seperti itu kini ditulis *kurang jelas*.
 
@@ -224,7 +239,7 @@ Struktur:
 
 Bila secret `KARTU_KEYSTORE_BASE64` dan `KARTU_KEYSTORE_PASSWORD` diisi (alias kunci `kartu`), APK ditandatangani kunci rahasia itu; repo ini memakainya sejak Desember 2026. Tanpa secret, APK ditandatangani `android/app/kartu-sideload.keystore` yang sengaja di-commit dan **tidak rahasia**: cukup untuk pemakaian sendiri, tetapi siapa pun bisa membuat APK lain dengan kunci yang sama. APK dengan kunci berbeda tidak bisa dipasang di atas versi lama: hapus aplikasi lama dulu (sinkronkan datanya sebelum itu).
 
-Suara rekaman (`web/audio/`) berasal dari [audio-cmn](https://github.com/hugolpz/audio-cmn) dengan lisensi CC BY-SA: rekaman kata oleh Yue Tan (proyek Shtooka) dan rekaman suku kata oleh Chen Wang. Rekaman itu dipotong dan disamakan volumenya. Suku kata bernada netral yang tidak ada rekamannya dibuat dari rekaman nada 1 (perkiraan). Rincian ada di `web/audio/CREDITS.txt`. Gambar Permesinan dan Laboratorium dibuat sendiri, kecuali 8 dan 13 ikon dari [Tabler Icons](https://github.com/tabler/tabler-icons) (MIT, lihat `web/img/mesin/LICENSE-tabler.txt` dan `web/img/lab/LICENSE-tabler.txt`). Bacaan kata diperiksa dengan [CC-CEDICT](https://cc-cedict.org/) (CC BY-SA 4.0). Data kata penggolong (`web/measure.json`, dibuat oleh `scripts/measure.js`), hanzi tradisional (`web/trad.json`, dibuat oleh `scripts/trad.js`), dan kamus lengkap (`web/cedict.txt`, dibuat oleh `scripts/cedict.js`) berasal dari CC-CEDICT (paket npm `cedict-json`) dan [CC-CIDICT](https://cidict.org/) (terjemahan Indonesia oleh Harmony Mandarin dan komunitas), jadi ketiga file itu berlisensi CC BY-SA 4.0. Di `cedict.txt` entri yang sama hanzi dan pinyinnya digabung menjadi satu baris, entri varian dibuang, dan kata yang belum ada di CC-CIDICT diterjemahkan sendiri (±30 kata umum di `scripts/cedict.js`, ±1.260 kata jarang di `scripts/cedict-id.tsv`). Arti di ±690 kata CC-CIDICT diperbaiki (`scripts/cedict-fix.tsv`), dan singkatan serta label Inggris yang berulang diterjemahkan. Urutan baris `cedict.txt` (kata umum dulu) memakai frekuensi kata dari kamus jieba (MIT, paket npm `nodejieba`); data frekuensinya sendiri tidak ikut dikirim.
+Suara rekaman (`web/audio/`) berasal dari [audio-cmn](https://github.com/hugolpz/audio-cmn) dengan lisensi CC BY-SA: rekaman kata oleh Yue Tan (proyek Shtooka) dan rekaman suku kata oleh Chen Wang. Rekaman itu dipotong dan disamakan volumenya. Kata yang disusun dari potongan rekaman Yue Tan tercatat di `scripts/audio-pieces.json` (`made`). Suku kata bernada netral yang tidak ada rekamannya dibuat dari rekaman nada 1 (perkiraan). Rincian ada di `web/audio/CREDITS.txt`. Gambar Permesinan dan Laboratorium dibuat sendiri, kecuali 8 dan 13 ikon dari [Tabler Icons](https://github.com/tabler/tabler-icons) (MIT, lihat `web/img/mesin/LICENSE-tabler.txt` dan `web/img/lab/LICENSE-tabler.txt`). Bacaan kata diperiksa dengan [CC-CEDICT](https://cc-cedict.org/) (CC BY-SA 4.0). Data kata penggolong (`web/measure.json`, dibuat oleh `scripts/measure.js`), hanzi tradisional (`web/trad.json`, dibuat oleh `scripts/trad.js`), dan kamus lengkap (`web/cedict.txt`, dibuat oleh `scripts/cedict.js`) berasal dari CC-CEDICT (paket npm `cedict-json`) dan [CC-CIDICT](https://cidict.org/) (terjemahan Indonesia oleh Harmony Mandarin dan komunitas), jadi ketiga file itu berlisensi CC BY-SA 4.0. Di `cedict.txt` entri yang sama hanzi dan pinyinnya digabung menjadi satu baris, entri varian dibuang, dan kata yang belum ada di CC-CIDICT diterjemahkan sendiri (±30 kata umum di `scripts/cedict.js`, ±1.260 kata jarang di `scripts/cedict-id.tsv`). Arti di ±690 kata CC-CIDICT diperbaiki (`scripts/cedict-fix.tsv`), dan singkatan serta label Inggris yang berulang diterjemahkan. Urutan baris `cedict.txt` (kata umum dulu) memakai frekuensi kata dari kamus jieba (MIT, paket npm `nodejieba`); data frekuensinya sendiri tidak ikut dikirim.
 
 Urutan goresan memakai [Hanzi Writer](https://github.com/chanind/hanzi-writer) (MIT, `web/vendor/`). Data goresan untuk semua hanzi di `web/decks` (1940 hanzi) disertakan di `web/hanzi/` supaya bisa dipakai tanpa internet. Data itu berasal dari [Make Me A Hanzi](https://github.com/skishore/makemeahanzi) dengan lisensi Arphic Public License (`web/hanzi/ARPHICPL.TXT`); begitu juga garis tengah goresan untuk cari dengan menggambar (`web/hwr.txt`). Hanzi lain diambil dari jsDelivr saat dibutuhkan.
 

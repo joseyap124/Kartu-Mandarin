@@ -8,11 +8,11 @@ const VERSION = 'dev'; // a digest of all files; written by scripts/build.js
 const HASHES = {}; // { file: SHA-256 in base64 }; empty when served straight from web/
 const CACHE = `kartu-mandarin-app-${VERSION}`;
 // Recordings live in their own cache, kept across app versions (they change only with scripts/audio.js).
-const AUDIO = 'kartu-mandarin-audio-v1';
+const AUDIO = 'kartu-mandarin-audio-v2';
 // Everything else, fetched when first needed: the full dictionary, handwriting templates, stroke data,
 // pictures, set files. Kept across app versions too, so an update does not throw it away.
 const DATA = 'kartu-mandarin-data-v1';
-const FILES = ['./', 'index.html', 'theme.js', 'style.css', 'app.js', 'lib/pinyin.js', 'lib/srs.js', 'lib/answer.js', 'lib/decks.js', 'lib/backup.js', 'lib/sync.js', 'lib/merge.js', 'lib/sentence.js', 'lib/exam.js', 'lib/mock.js', 'lib/listen.js', 'lib/audio.js', 'audio/index.json', 'lib/drill.js', 'lib/segment.js', 'lib/search.js', 'lib/cedict.js', 'lib/grammar.js', 'lib/hard.js', 'lib/stats.js', 'lib/placement.js', 'lib/hwr.js', 'lib/hwr-worker.js', 'lib/update.js', 'lib/nada.js', 'lib/measure.js', 'measure.json', 'lib/trad.js', 'trad.json', 'lib/share.js', 'lib/tone.js', 'grammar.json', 'dict.json', 'hanzi-info.json', 'readings.json', 'vendor/hanzi-writer.min.js',
+const FILES = ['./', 'index.html', 'theme.js', 'style.css', 'app.js', 'lib/pinyin.js', 'lib/srs.js', 'lib/answer.js', 'lib/decks.js', 'lib/backup.js', 'lib/sync.js', 'lib/merge.js', 'lib/sentence.js', 'lib/exam.js', 'lib/mock.js', 'lib/listen.js', 'lib/audio.js', 'lib/voice.js', 'audio/index.json', 'lib/drill.js', 'lib/segment.js', 'lib/search.js', 'lib/cedict.js', 'lib/grammar.js', 'lib/hard.js', 'lib/stats.js', 'lib/placement.js', 'lib/hwr.js', 'lib/hwr-worker.js', 'lib/update.js', 'lib/nada.js', 'lib/measure.js', 'measure.json', 'lib/trad.js', 'trad.json', 'lib/share.js', 'lib/tone.js', 'grammar.json', 'dict.json', 'hanzi-info.json', 'readings.json', 'vendor/hanzi-writer.min.js',
   'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'fonts/noto-sans-latin-wght-normal.woff2', 'fonts/noto-sans-latin-ext-wght-normal.woff2', 'fonts/noto-sans-sc-subset.woff2'];
 const ROOT = new URL('./', location.href).pathname;
 const APP = new Set(FILES.map((f) => new URL(f, location.href).pathname));

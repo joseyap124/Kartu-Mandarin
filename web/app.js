@@ -18,6 +18,7 @@ import { CL_INFO, measureItems, measureQuestion, yiWith } from './lib/measure.js
 import { tradOf, toSimplified } from './lib/trad.js';
 import { cleanShared, shareKind } from './lib/share.js';
 import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
+import { mandarinVoices, pickVoice } from './lib/voice.js';
 import { hearTones, spokenTones, signalToNoise, MIN_SNR } from './lib/tone.js';
 import { storySentences, meaningChoices } from './lib/listen.js';
 import { buildQuiz, gapWords, QUIZ_SIZE } from './lib/grammar.js';
@@ -251,33 +252,54 @@ function ask(msg, yes = 'Hapus') {
 
 /* ---------- speech ---------- */
 
+// The device voice chosen in Pengaturan, by its id. Every device has other voices, so this is not synced.
+const VOICE_KEY = 'kartu-mandarin.suara';
+const chosenVoice = () => { try { return localStorage.getItem(VOICE_KEY) || ''; } catch (e) { return ''; } };
+let phoneVoices = null; // asked again when the app comes back, as a voice may have been installed
+/** The voices of this device that speak Mandarin, the most natural first (lib/voice.js). */
+const webVoices = () => mandarinVoices(window.speechSynthesis?.getVoices());
+async function deviceVoices() {
+  if (!NATIVE) return webVoices();
+  phoneVoices ||= Promise.resolve(Plugins.TextToSpeech?.getSupportedVoices?.()).then((r) => mandarinVoices(r?.voices, true)).catch(() => { phoneVoices = null; return []; });
+  return phoneVoices;
+}
+
 let warnedVoice = false;
+const noVoice = (msg) => { if (!warnedVoice) toast(msg); warnedVoice = true; };
 async function speak(text, slow = 0) {
   if (!text) return;
   stopFiles();
   const rate = slow || S.set.rate || 0.8;
+  const id = chosenVoice();
   if (NATIVE && Plugins.TextToSpeech) {
+    const tts = Plugins.TextToSpeech;
+    const how = { text, lang: 'zh-CN', rate, pitch: 1, volume: 1, category: 'playback' };
+    const voice = id && (await deviceVoices()).find((v) => v.id === id);
     try {
-      await Plugins.TextToSpeech.stop().catch(() => {});
-      await Plugins.TextToSpeech.speak({ text, lang: 'zh-CN', rate, pitch: 1, volume: 1, category: 'playback' });
-    } catch (e) {
-      if (!warnedVoice) toast('Suara bahasa Mandarin belum terpasang. Buka Setelan ponsel → Text-to-speech, lalu unduh bahasa Mandarin.');
-      warnedVoice = true;
-    }
+      await tts.stop().catch(() => {});
+      if (voice) { try { await tts.speak({ ...how, voice: voice.at }); return; } catch (e) { /* no internet, or removed: the phone's own voice */ } }
+      await tts.speak(how);
+    } catch (e) { noVoice('Suara bahasa Mandarin belum terpasang. Buka Setelan ponsel → Text-to-speech, lalu unduh bahasa Mandarin.'); }
     return;
   }
   const synth = window.speechSynthesis;
   if (!synth) { toast('Peramban ini tidak dapat membacakan teks.'); return; }
   synth.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = 'zh-CN';
-  u.rate = rate;
-  const voices = synth.getVoices();
-  const v = voices.find((x) => /^zh[-_]CN/i.test(x.lang)) || voices.find((x) => /^zh/i.test(x.lang));
-  if (v) u.voice = v;
-  else if (voices.length && !warnedVoice) { toast('Perangkat ini belum memiliki suara bahasa Mandarin sehingga pelafalan mungkin kurang tepat.'); warnedVoice = true; }
-  // Resolves when the voice has finished, so a recording can be played right after it.
-  await new Promise((resolve) => { u.onend = resolve; u.onerror = resolve; synth.speak(u); setTimeout(resolve, 1500 + text.length * 600); });
+  const voices = webVoices(); // no await before the first speak(): an iPhone allows it only right after a tap
+  // Resolves when the voice has finished, so a recording can be played right after it; false when it failed.
+  const read = (v) => new Promise((resolve) => {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'zh-CN';
+    u.rate = rate;
+    if (v) u.voice = v.raw;
+    u.onend = () => resolve(true);
+    u.onerror = (e) => resolve(e?.error === 'interrupted' || e?.error === 'canceled');
+    synth.speak(u);
+    setTimeout(() => resolve(true), 1500 + text.length * 600);
+  });
+  const voice = pickVoice(voices, id, navigator.onLine !== false);
+  if (!voice && synth.getVoices().length) noVoice('Perangkat ini belum memiliki suara bahasa Mandarin sehingga pelafalan mungkin kurang tepat.');
+  if (!(await read(voice)) && voice?.net) await read(pickVoice(voices, '', false)); // the internet failed: a voice of the device itself
 }
 /** A listen button. With the pinyin `p`, a word is played from recordings of exactly that reading. */
 const sayBtn = (text, cls = 'icon plain', p = '') => `<button type="button" class="${cls}" data-say="${esc(text)}"${p ? ` data-py="${esc(p)}"` : ''} aria-label="Dengarkan ${esc(text)}${p ? ` (${esc(p)})` : ''}">${icon('sound')}</button>`;
@@ -4624,6 +4646,21 @@ function verText(apk = '') {
   return parts.length ? parts.join(' · ') : 'Versi pengembangan';
 }
 
+/** Pengaturan → Suara perangkat: the Mandarin voices of this device; picking one plays it. */
+async function drawVoices() {
+  const list = await deviceVoices();
+  const box = $('#dev-voice');
+  if (!box) return;
+  box.hidden = !NATIVE && list.length < 2; // nothing to choose from
+  const now = list.find((v) => v.id === chosenVoice());
+  const own = NATIVE ? { id: '', name: 'Bawaan ponsel' } : { id: '', name: 'Otomatis', note: list[0]?.name };
+  box.querySelector('summary small').textContent = (now || own).name;
+  const html = [own, ...list].map((v) => `<li><label><input type="radio" name="devVoice" value="${esc(v.id)}"><span>${esc(v.name)}${v.net || v.note ? `<small>${v.net ? 'Perlu internet' : esc(v.note)}</small>` : ''}</span></label></li>`).join('');
+  const ul = box.querySelector('ul');
+  if (ul.dataset.html !== html) { ul.dataset.html = html; ul.innerHTML = html; } // kept as it is while nothing changed: the keyboard is in it
+  ul.querySelectorAll('input').forEach((el) => { el.checked = el.value === (now?.id || ''); });
+}
+
 function settingsView() {
   const s = S.set;
   // Android-style list: a section title, then one surface of rows (text on the left, control on the right).
@@ -4650,6 +4687,8 @@ function settingsView() {
     ${group('Suara', `
       ${seg('voice', s.voice === 'tts' ? 'tts' : 'rec', 'Suara kata', [['rec', 'Rekaman asli'], ['tts', 'Suara perangkat']], 'Rekaman penutur asli mengikuti pinyin kartu.')}
       ${seg('sentVoice', s.sentVoice === 'rec' ? 'rec' : 'tts', 'Suara kalimat', [['tts', 'Suara perangkat'], ['rec', 'Rekaman (percobaan)']], sentHelp(s.sentVoice))}
+      <details class="set-row" id="dev-voice" ${NATIVE ? '' : 'hidden'}><summary><span class="txt"><b>Suara perangkat</b><small></small></span></summary>
+        <div class="picks" role="radiogroup" aria-label="Suara perangkat"><ul></ul></div>${NATIVE ? '<button type="button" class="btn" id="tts-set">Setelan suara ponsel</button>' : ''}</details>
       ${seg('rate', String(s.rate), 'Kecepatan', [['0.6', 'Lambat'], ['0.8', 'Sedang'], ['1', 'Normal']])}
       <div class="set-row"><span class="txt"><b>Uji suara</b><small class="hz">你好 · nǐ hǎo</small></span><button type="button" class="btn" id="test-voice">${icon('sound')} Putar</button></div>`)}
     ${group('Tampilan', `
@@ -4706,6 +4745,13 @@ function settingsView() {
   bind('theme', (el) => { s.theme = el.value; applyTheme(); });
   bind('script', (el) => { s.script = el.value; applyScript(); if (tradOn()) loadTrad(); });
   $('#test-voice').addEventListener('click', () => say('你好', 'nǐ hǎo'));
+  drawVoices();
+  $('#dev-voice ul').addEventListener('change', (e) => {
+    try { if (e.target.value) localStorage.setItem(VOICE_KEY, e.target.value); else localStorage.removeItem(VOICE_KEY); } catch (x) { /* storage full: stays as it was */ }
+    drawVoices();
+    speak('你好，很高兴认识你。');
+  });
+  $('#tts-set')?.addEventListener('click', () => Promise.resolve(Plugins.KartuVoice?.settings()).catch(() => toast('Buka Setelan ponsel, lalu cari “Text-to-speech”.')));
   $('#backup').addEventListener('click', () => {
     const text = makeBackup(S);
     // Android drops a clipboard text of about a megabyte (two bytes per letter) without telling the page.
@@ -4774,7 +4820,7 @@ try { listenBack(); } catch (e) { /* the app works without it */ }
 if (NATIVE) {
   const lookUp = () => checkUpdate().then(showUpdCard).catch(() => {});
   lookUp();
-  try { Promise.resolve(Plugins.App?.addListener?.('resume', lookUp)).catch(() => {}); } catch (e) { /* looked up again at the next start */ }
+  try { Promise.resolve(Plugins.App?.addListener?.('resume', () => { lookUp(); phoneVoices = null; drawVoices(); })).catch(() => {}); } catch (e) { /* looked up again at the next start */ }
 }
 // One anonymous count per visit to the web version (see lib/stats.js); never in the Android app.
 try { countVisit({ native: NATIVE, enabled: S.set.stats !== false, dnt: navigator.doNotTrack === '1' || window.globalPrivacyControl === true }); } catch (e) { /* counting must never break the app */ }
@@ -4789,7 +4835,8 @@ document.addEventListener('visibilitychange', () => {
 });
 // On opening: the app signs in quietly; the browser syncs only while its token from the last tap is valid.
 if (S.sync.on && (NATIVE || gToken)) setTimeout(() => { if (quietView()) syncNow(); }, 1500);
-if (window.speechSynthesis) window.speechSynthesis.getVoices();
+// Browsers load their voices when first asked, and say when they are there.
+if (window.speechSynthesis) { window.speechSynthesis.getVoices(); window.speechSynthesis.addEventListener?.('voiceschanged', drawVoices); }
 // Web, once something was studied: asks the browser not to clear the data by itself when space runs low.
 // Not in Firefox, which would show a question for it.
 if (!NATIVE && Object.keys(S.log || {}).length && !/Firefox/.test(navigator.userAgent)) {
