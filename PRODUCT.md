@@ -33,16 +33,16 @@ Dipakai bersama buku pelajaran HSK dan kelas. Ritme harian: ulasan kartu yang ja
 ## Capabilities and Constraints
 
 - Fitur lengkap ada di README.md (Kartu, Belajar, Tes, Cocokkan, Dengar, Nada, Tulis, Bacaan, Tata bahasa, Latihan kalimat, Simulasi HSK, Statistik, Sinkronisasi).
-- Data di localStorage; sinkronisasi Google Drive menunggu Client ID.
+- Data di localStorage; sinkronisasi lewat Google Drive milik pengguna (pilihan); cadangan berupa satu file.
 - APK dipasang manual (sideload), belum di Play Store.
 - Teks buku pelajaran dan soal ujian asli tidak boleh disalin; cerita dan soal ditulis sendiri.
-- Belum diputuskan: video dengan subtitle, hanzi tradisional.
+- Belum diputuskan: video dengan subtitle.
 
 ## Brand Commitments
 
 - Nama: Xiaoka 小卡 (dulu Kartu Mandarin). Ikon: kipas tiga kartu dengan 卡 di latar gelap, dibuat `scripts/app-icon.mjs`. Warna merah `--red: #c8102e`.
 - Bahasa: Indonesia baku, menyapa pengguna dengan "Anda", kalimat pendek dan jelas.
-- Warna nada (1 merah, 2 oranye, 3 hijau, 4 biru, netral abu-abu) adalah alat belajar, bukan hiasan; konsisten di semua layar.
+- Warna nada (1 magenta, 2 oranye, 3 hijau, 4 biru, netral abu-abu) adalah alat belajar, bukan hiasan; konsisten di semua layar.
 
 ## Evidence on Hand
 

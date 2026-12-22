@@ -31,7 +31,10 @@ ikut di dalam build.
    Pemeriksa ini tidak bisa menangkap hanzi berbacaan ganda yang berdiri sendiri (只 zhī/zhǐ, 还 hái/huán) bila
    kedua bacaan ada di kamus, jadi kalimat dengan hanzi seperti itu tetap perlu dibaca.
 5. Jalankan `npm test`. Tes memeriksa setiap file di `web/decks` dan kecocokannya dengan index.
-   Commit, lalu push ke `main`.
+   Commit, lalu push ke `main`. APK baru tidak terbit (lihat *Rilis*); aplikasi mengambil set itu sendiri.
+
+Teks kartu yang diubah pengguna di aplikasi (`tt`) dan kartu yang dihapusnya (`gone`) tetap begitu saat set
+diperbarui (`mergeDeck` di `web/lib/sync.js`).
 
 Cara ini hanya bekerja selama repo publik, karena raw.githubusercontent.com tidak bisa membaca repo privat
 tanpa token.
@@ -92,6 +95,14 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 
 ## Latihan, ujian, widget
 
+- Soal dan jawaban: `web/lib/answer.js` (murni, dites di `test/answer.test.js`). `alike(a, b)` berarti sebuah soal tidak
+  bisa membedakan dua kata: hanzinya sama, atau ada arti yang sama (juga lewat kata dasar: *menunggu* dan *tunggu*).
+  Soal arti kata memilih pengecoh lewat `cardChoices()` atau `alike()`, dan Cocokkan lewat `apart()`, supaya tidak ada
+  soal dengan dua jawaban benar. `meaningMatches()` memaafkan satu salah ketik, kecuali bila hasilnya kata lain yang dipakai
+  di kamus (*benar* bukan *besar*). Pecah arti dengan `splitMeaning()`, bukan `split(',')`: koma di dalam kurung tidak
+  memisahkan arti.
+- Setelah kata di set bertambah, berubah, atau terhapus, panggil `wordsChanged()`, supaya Cari dan halaman kata langsung
+  mengenalnya.
 - Kata sering salah: `web/lib/hard.js` (murni, dites di `test/hard.test.js`). Jawaban yang dinilai (Belajar, Tes, Dengar,
   Nada, Tulis, "Lagi"/"Baik"/"Mudah" di Ulasan) lewat `noteAnswer()` mengisi `miss` dan `okrun` kartu (ikut `PROGRESS`, jadi
   ikut sinkron dan bertahan saat set diperbarui). Mode Kartu tidak dihitung. Set maya `#deck/sulit` (`hardDeck()`) memakai
@@ -162,8 +173,8 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   Checkout audio-cmn cukup sparse: `24k-abr/hsk` dan `24k-abr/syllabs`. `cedict.json` diambil dari paket npm
   `cedict-json`. Butuh `ffmpeg`.
 - Pemutar mengambil file rekaman utuh dengan `fetch` lalu memutarnya dari blob (`fileUrl` di `app.js`).
-  Karena itu `web/sw.js` bisa menyimpannya di cache tersendiri, `kartu-mandarin-audio-vN`, yang tidak ikut
-  terhapus saat `CACHE` naik versi. Permintaan range (dari `<audio src>` biasa) tetap langsung ke jaringan.
+  Karena itu `web/sw.js` bisa menyimpannya di cache tersendiri, `kartu-mandarin-audio-vN`, yang tetap ada
+  saat aplikasi diperbarui. Permintaan range (dari `<audio src>` biasa) tetap langsung ke jaringan.
   Kalau `scripts/audio.js` dijalankan ulang dan isi rekaman berubah, naikkan juga `AUDIO` di `web/sw.js`.
 - Encode 32 kbps MP3 mono 22,05 kHz. Sumber audio-cmn `24k-abr` sendiri ±24 kbps. Opus tidak lebih kecil untuk
   file sependek ini, dan versi sumber 64k hanya sedikit lebih baik.
@@ -182,7 +193,13 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   Kartu di Beranda (di bawah `.daycard`) bisa ditutup per versi; Pengaturan tetap menawarkannya. Build lokal (`1.0.0`) tidak
   memeriksa. Tautan hanya dipakai bila mengarah ke `github.com/joseyap124/Kartu-Mandarin/`; kalau repo atau nama APK di
   `android.yml` berubah, ubah `RELEASES`/`OWN` di `lib/update.js`.
-- Service worker: `CACHE` (versi, dihapus saat versi naik) untuk berkas aplikasi; `AUDIO` dan `DATA` (`cedict.txt`, `hwr.txt`, `hanzi/*.json`) tetap antarversi supaya tetap ada saat luring setelah pembaruan. Install memakai `cache: 'no-cache'` agar versi baru tidak menyimpan berkas lama dari cache HTTP.
+- Service worker (`web/sw.js`): satu versi aplikasi = satu cache, dipasang utuh dan tidak berubah sesudahnya, jadi halaman
+  tidak pernah mendapat berkas dari dua versi. `scripts/build.js` menulis sidik jari setiap berkas (`HASHES`) dan `VERSION`;
+  **tidak ada nomor versi yang dinaikkan dengan tangan**. Berkas yang tidak cocok dengan sidik jarinya menggagalkan
+  pemasangan, dan versi lama tetap dipakai. Berkas baru yang dimuat aplikasi harus ditulis di `FILES`
+  (`test/update.test.js` memeriksa modul `lib/`). `AUDIO` dan `DATA` (`cedict.txt`, `hwr.txt`, `hanzi/*.json`, gambar, set)
+  tetap ada antarversi; `cedict.txt` dan `hwr.txt` diunduh lagi hanya bila isinya berubah. Bila versi baru selesai dipasang
+  selagi halaman terbuka, `outdated` membuat `route()` memuat ulang aplikasi pada perpindahan layar berikutnya.
 - Kebocoran memori: jangan daftarkan pendengar global (`matchMedia`, `window`, `document`) per papan/soal tanpa melepasnya; itu menahan kanvas lama (Dikte bocor 1 kanvas per soal sampai v1.0.172, cek dengan e2e `dikte dan simulasi`). Mengukur dengan Playwright: `page.waitForSelector` dan `queryObjects` menahan elemen (handle DevTools), jadi pakai `locator().waitFor()` / `waitForFunction(() => Boolean(...))` dan `Runtime.releaseObjectGroup`, kalau tidak, ukuran terlihat bocor padahal tidak.
 - Mode belajar untuk set tanpa kartu dialihkan ke halaman set (`route()`).
 - Cari Kata: papan tulis menempel di bawah (`.hw.dock`, `body.hwdock` menyembunyikan tabbar), terbuka sendiri bila `pointer: coarse`. Kotak cari dibuka kosong kecuali kembali ke sana (`searchKeep`: entri riwayat yang sama, atau ← dari kata yang dibuka dari hasil); teks yang dibagikan lewat `pendingQuery`. Tebakan teratas papan langsung masuk ke kotak cari (`on.preview` di `handwriting()`; `base`/`guess` di `hwField()`), mengetuk kandidat memakainya. `hwField(input, { change, backLabel, keep })` dipakai Cari, Dikte (hanzi) dan Simulasi (`wh`): butuh `#hw-toggle` dan `#hw` di halaman; `keep` digulir ke atas papan saat papan terbuka; `hide()` setelah jawaban diperiksa; `hwOff()` sebelum bagian halaman yang punya papan digambar ulang. ResizeObserver papan lama berhenti sendiri (kalau tidak, ia menghapus padding halaman baru dan guliran terpotong). Pilihan papan/keyboard (`hwOpen`) berlaku untuk satu sesi di semua kotak itu. Jangan beri kelas `.top` pada elemen selain header (gaya header sticky). Kecepatan: `prepareSearch()` (generator, dijalankan `idleRun()` saat menganggur) membuat indeks per hanzi untuk WORDS dan CEDICT serta cache `_pp`/`_ml`, lalu teks gabungan pinyin/arti CEDICT (`textIndex`: kueri latin dicari dengan indexOf, lalu hanya entri yang cocok dinilai; hasil harus identik dengan sapuan penuh, cek dengan membandingkan sebelum/sesudah `prepareSearch` pada banyak kueri); daftar tidak boleh diubah di tempat (indeks disimpan per array di WeakMap). Baris hasil memakai `content-visibility: auto`. Jeda ketik Cari mengikuti lama pencarian terakhir (`runMs`, 40–150 ms). Ukur dengan Playwright + `Emulation.setCPUThrottlingRate` 4× sebelum dan sesudah mengubah pencarian.
@@ -194,6 +211,11 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   mode belajar. Halaman akar tab (Set saya, Bacaan, Latihan) tidak punya tombol kembali. Tombol + di tengah memakai kelas
   `.fab`; jangan menambah `a[href="#read"]` atau `a[href="#latihan"]` lain di beranda (tes e2e mengkliknya).
 
+- Keluar dari layar: semua jalan (←, Kembali Android, Kembali peramban) lewat `leave()`, yang memanggil `route()`. Layar dengan
+  ketikan atau jawaban yang belum dinilai memasang `guard = { msg, dirty(), keep(), drop() }`; `leave()` lalu bertanya dulu.
+  Formulir memakai `guardForm(read)` dan memanggil `formSaved()` setelah menyimpan. Isinya juga disimpan di localStorage
+  `kartu-mandarin.draft` saat aplikasi disembunyikan, karena Android bisa menutup aplikasi di latar belakang.
+- `ask(msg, yes)` memakai satu dialog; pertanyaan yang tertinggal terbuka dihitung Batal.
 - `route()` memberi setiap entri riwayat nomor di `history.state.k`. Kembali/maju memulihkan posisi gulir
   halaman daftar (`KEEP_SCROLL`); kunjungan baru mulai dari atas.
 - Halaman baru memudar masuk (`#app.enter > .page`). Penggambaran ulang dalam halaman yang sama tidak
@@ -209,30 +231,63 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 
 ## Kamus (Cari Kata)
 
-- `web/cedict.txt` dibuat ulang dengan `node scripts/cedict.js <cedict.json> <jieba.dict.utf8> <cidict_ts.u8>` (`npm pack cedict-json` dan `npm pack nodejieba`, file di `submodules/cppjieba/dict/`; `cidict_ts.u8` dari cidict.org atau `git clone https://github.com/cloned-doy/cc-cidict`). Arti diambil dari CC-CIDICT (Indonesia); kata yang tidak ada di sana diterjemahkan di `OWN` (kata umum) atau `scripts/cedict-id.tsv` (±1.260 kata jarang, kunci `hanzi|pinyin` persis seperti di `web/cedict.txt`). Kata yang masih belum diterjemahkan memakai arti Inggris CC-CEDICT dengan kolom ke-5 `en` (tanda EN di aplikasi); sekarang jumlahnya 0 dan tes menjaganya tetap 0. Jika CC-CEDICT/CC-CIDICT diperbarui dan muncul kata `en` baru, terjemahkan dan tambahkan ke `cedict-id.tsv`. Satu baris per hanzi + pinyin (arti kata umum dulu, lalu nama). Nama tempat Indonesia yang belum ada di CC-CIDICT ditambahkan di `PLACES` (hanya nama yang lazim dan sudah dicek), dan arti yang menyebut Indonesia didahulukan (泗水: Surabaya dulu). Pencarian arti mengenali kata dasar Indonesia (`idRoots` di `web/lib/search.js`: meN-/peN- dengan peluluhan, ber-/per-/ter-/di-/ke-/se-, -kan/-an/-i, -lah/-kah/-nya); kecocokan kata dasar dinilai 1 (seluruh arti) atau 3,5 (satu kata di arti), di bawah kecocokan persis. Di pencarian, nama diri di arti yang sama persis dengan kata yang dicari ("Medan, kota di …") didahulukan dari kata umum dan dari kecocokan pinyin. Baris diurutkan dari kata paling umum; urutan ini dipakai untuk peringkat hasil. Dua baris pertama memuat atribusi dan lisensi CC BY-SA 4.0: jangan dihapus.
+- `web/cedict.txt` dibuat ulang dengan `node scripts/cedict.js <cedict.json> <jieba.dict.utf8> <cidict_ts.u8>` (`npm pack cedict-json` dan `npm pack nodejieba`, file di `submodules/cppjieba/dict/`; `cidict_ts.u8` dari cidict.org atau `git clone https://github.com/cloned-doy/cc-cidict`). Arti diambil dari CC-CIDICT (Indonesia); kata yang tidak ada di sana diterjemahkan di `OWN` (kata umum) atau `scripts/cedict-id.tsv` (±1.260 kata jarang, kunci `hanzi|pinyin` persis seperti di `web/cedict.txt`). Kata yang masih belum diterjemahkan memakai arti Inggris CC-CEDICT dengan kolom ke-5 `en` (tanda EN di aplikasi); sekarang jumlahnya 0 dan tes menjaganya tetap 0. Jika CC-CEDICT/CC-CIDICT diperbarui dan muncul kata `en` baru, terjemahkan dan tambahkan ke `cedict-id.tsv`. Sisa bahasa Inggris dan terjemahan keliru di dalam CC-CIDICT diperbaiki di `scripts/cedict-fix.tsv` (±700 baris `hanzi[|pinyin]`, teks lama, teks baru; teks lama `*` = seluruh arti, teks baru kosong = arti itu dibuang). Skrip berhenti bila teks lama tidak cocok tepat satu kali, jadi perbaikan tidak hilang diam-diam saat CC-CIDICT berubah. Singkatan dan label yang berulang (`(Tw)`, `sb`/`sth`, `see 汉字`, `bound form`, `(computing)`) diganti aturan `LABEL` dan `RULES` di `scripts/cedict.js`. Kata serapan yang lazim (hard disk, jet lag), judul, dan nama dibiarkan. Nama burung mengikuti daftar burung Indonesia bila ada. Satu baris per hanzi + pinyin (arti kata umum dulu, lalu nama). Nama tempat Indonesia yang belum ada di CC-CIDICT ditambahkan di `PLACES` (hanya nama yang lazim dan sudah dicek), dan arti yang menyebut Indonesia didahulukan (泗水: Surabaya dulu). Pencarian arti mengenali kata dasar Indonesia (`idRoots` di `web/lib/search.js`: meN-/peN- dengan peluluhan, ber-/per-/ter-/di-/ke-/se-, -kan/-an/-i, -lah/-kah/-nya); kecocokan kata dasar dinilai 1 (seluruh arti) atau 3,5 (satu kata di arti), di bawah kecocokan persis. Kata HSK dan kata dari set yang artinya persis sama dengan kueri selalu di atas entri kamus (*besar* → 大, bukan 硕). Di pencarian, nama diri di arti yang sama persis dengan kata yang dicari ("Medan, kota di …") didahulukan dari kata umum dan dari kecocokan pinyin. Baris diurutkan dari kata paling umum; urutan ini dipakai untuk peringkat hasil. Dua baris pertama memuat atribusi dan lisensi CC BY-SA 4.0: jangan dihapus.
 - Pencarian ada di `web/lib/search.js` (`searchWords` dengan argumen `extra` untuk CC-CEDICT, `wordsContaining`, `sentencesWith`); penguraian di `web/lib/cedict.js`. Entri CC-CEDICT untuk kata HSK diganti kata HSK-nya (arti Indonesia), tidak tampil dua kali.
 - Halaman kata punya tab Arti, Hanzi, Kata, Contoh. Jangan meniru nama, teks, atau tampilan aplikasi kamus lain; label dan gaya mengikuti Xiaoka.
 - Tombol ＋ (`keepMenu`) menyimpan kata ke set milik pengguna, ke set “Kata dari kamus” (`deck.dict`), atau ke bab Laboratorium/Permesinan. Kartu tambahan di bab pustaka tidak ber-`src`, jadi tetap ada saat bab diperbarui (`mergeDeck`).
 
 ## Sinkronisasi Google
 
-- Aturan penggabungan ada di `web/lib/merge.js` (murni, dites di `test/merge.test.js`). Setiap kartu dan set
-  punya `mt`, yang diisi `stamp()` di `save()`. Kartu dari pustaka hanya dianggap berubah bila progresnya berubah.
-- Set dicocokkan dengan `deckKey()`: `src` untuk set pustaka, `seed` untuk set bawaan (kartunya dicocokkan lewat
-  hanzi + pinyin karena ID-nya acak di tiap perangkat), selain itu `id`. Set yang dihapus meninggalkan `S.tomb`.
-- Data baru di `S` yang perlu ikut sinkron harus ditambahkan ke `toSyncFile()` dan `mergeState()`.
+- Aturan penggabungan ada di `web/lib/merge.js` (murni, dites di `test/merge.test.js`) dan ditulis di bagian atas berkas itu.
+  Teks kartu dan progresnya dipisah: `tt` = kapan teksnya terakhir berubah, `mt` = kapan progresnya. `stamp()` di `save()`
+  mengisi keduanya, dan yang terbaru menang sendiri-sendiri. Kartu yang dihapus dicatat di `gone` milik setnya. Set yang
+  dihapus dicatat di `S.tomb` lewat `bury()`, bukan dengan mengisi `S.tomb` langsung.
+- Set dicocokkan dengan `deckKey()`: `src` untuk set pustaka, `seed` untuk set bawaan, `dict` untuk *Kata dari kamus* (kartu
+  dua yang terakhir dicocokkan lewat hanzi + pinyin karena ID-nya acak di tiap perangkat), selain itu `id`.
+- Hasil gabungan dimasukkan ke objek set dan kartu yang sudah ada dengan `adopt()`, karena layar belajar yang sedang terbuka
+  memegang objek itu. Set yang diperbarui dari pustaka dicatat dengan `accept()`, supaya tidak terbaca sebagai perubahan
+  oleh pengguna.
+- `syncFiles()` melempar galat bila berkas di Drive gagal diunduh atau datang kosong. Jangan mengunggah setelah itu: salinan di
+  Drive akan tertimpa. Berkas yang terunduh tetapi rusak diganti namanya (`rusak-…`), tidak dihapus, lalu berkas baru dibuat.
+- Data baru di `S` yang perlu ikut sinkron ditambahkan ke `toSyncFile()` dan `mergeState()`, serta ke `FIELDS` dan
+  `restored()` di `web/lib/backup.js`.
 - File sinkron: `kartu-mandarin-sync.json` di `appDataFolder` Drive. Web memakai Google Identity Services;
   Android memakai `@capgo/capacitor-social-login`, yang butuh `MainActivity` khusus (jangan dikembalikan ke versi bawaan).
 - `GOOGLE_CLIENT_ID` di `web/app.js` adalah Client ID **Web** (bukan rahasia). Tes e2e memalsukan Google dan Drive
   lewat `window.__KARTU_TEST_GOOGLE_ID` dan `page.route`.
 
+## Cadangan dan data dari luar
+
+- `web/lib/backup.js` (murni, dites di `test/backup.test.js`): `makeBackup(S)` menulis isi berkas sinkron ditambah pengaturan
+  dan catatan pasangan nada; `readBackup()` juga membaca bentuk lama; `restored()` menggantikan data.
+- `clean()` membetulkan jenis setiap bidang dari cadangan dan dari Drive, karena berkasnya bisa rusak atau dibuat orang lain.
+  Apa pun dari `S` tetap ditampilkan lewat `esc()`, juga angka.
+- `Content-Security-Policy` di `index.html` hanya mengizinkan skrip dari aplikasi sendiri, login Google, dan GoatCounter.
+  Karena itu tidak boleh ada `<script>` berisi kode atau atribut `onclick` di HTML (`theme.js` berkas sendiri karena ini).
+- Android: `FilePlugin.java` (plugin `KartuFile`, `save({ name, text })` → `{ saved }`) menyimpan cadangan lewat pemilih berkas.
+  Teksnya ditulis dulu ke cache dan dibuang dari `PluginCall`, karena keadaan aplikasi yang disimpan Android selagi pemilih
+  terbuka dibatasi sekitar 1 MB.
+
 ## Tes
 
 - `npm test`: tes unit (node:test).
-- `npm run test:e2e`: Playwright di Chromium. Tes ini memblokir raw.githubusercontent.com supaya
-  memakai salinan lokal. Tes dengan Capacitor tiruan (`isNativePlatform: true`) juga harus memblokir atau menjawab
-  api.github.com, karena aplikasi Android mencari APK baru di sana.
-- Setelah mengubah daftar file di `web/`, naikkan `CACHE` di `web/sw.js`.
+- `npm run test:e2e`: Playwright di Chromium. Berkas di `e2e/` berjalan bersamaan, masing-masing dengan server sendiri; alat
+  bersamanya di `e2e/helpers.js` (`device`, `seed`, `sync`, `fakeDrive`, `makeSet`, …). Tes ini memblokir
+  raw.githubusercontent.com supaya memakai salinan lokal. Tes dengan Capacitor tiruan (`isNativePlatform: true`) juga harus
+  memblokir atau menjawab api.github.com, karena aplikasi Android mencari APK baru di sana.
+- `e2e/tampilan.e2e.js` membuka 40+ layar dan mengukur kontras semua teks, terang dan gelap (WCAG AA: 4,5:1, teks besar 3:1),
+  serta memeriksa bahwa tidak ada yang keluar dari layar selebar 320 px. Layar baru ditambahkan di `tour()`.
+- Warna teks: `--t1`…`--t5` untuk nada, `--gold-ink` untuk teks emas (`--gold` terlalu pucat untuk teks di tema terang).
+
+## Rilis
+
+- Push ke `main` hanya menjalankan `android.yml`: uji (memanggil `ci.yml`), lalu web (memanggil `pages.yml`) dan APK. Bila ada
+  uji yang gagal, tidak ada yang terbit. Pull request menjalankan `ci.yml` dan membangun APK tanpa menerbitkannya.
+- APK hanya dibuat bila isinya berbeda dari rilis terakhir (job `changes`: `web/` tanpa `web/decks/`, `android/`, paket npm,
+  konfigurasi Capacitor, `scripts/build.js`), karena setiap rilis meminta semua pengguna memperbarui aplikasi. **Run workflow**
+  pada `main` menerbitkan APK tanpa syarat itu.
+- Nomor versi APK = nomor jalan `android.yml`. Jangan mengganti nama berkas workflow itu: nomornya mulai lagi dari 1, dan
+  Android menolak versi yang lebih rendah.
 
 ## Audit UI/UX (skill ui-ux-pro-max)
 

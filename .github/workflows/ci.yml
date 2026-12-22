@@ -1,16 +1,17 @@
 name: CI
 
+# The tests: on every pull request, and called by android.yml before anything is published.
 on:
-  push:
-    branches: [main]
   pull_request:
+  workflow_call:
 
 permissions:
   contents: read
 
 jobs:
-  test:
+  unit:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -20,7 +21,18 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
       - name: Install Chromium for the browser tests
         run: npx playwright install --with-deps chromium
-      - name: Browser tests (every study mode in Chromium)
+      - name: Browser tests (every screen and study mode in Chromium)
         run: npm run test:e2e

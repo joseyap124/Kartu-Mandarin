@@ -3,9 +3,9 @@ name: Web (GitHub Pages)
 # Publishes the web/PWA version. GitHub Pages needs a public repository (or GitHub Pro
 # for private ones) and Settings → Pages → Source: "GitHub Actions". Until then this job
 # is skipped; set the repository variable PAGES_ENABLED=true to force it.
+# Called by android.yml on every push to main, after the tests; "Run workflow" publishes it by hand.
 on:
-  push:
-    branches: [main]
+  workflow_call:
   workflow_dispatch:
 
 permissions:
@@ -29,7 +29,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm test
+      # Called after the tests, or started by hand without them.
+      - if: github.event_name == 'workflow_dispatch'
+        run: npm test
       - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
