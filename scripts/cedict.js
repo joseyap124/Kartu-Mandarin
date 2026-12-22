@@ -1,6 +1,7 @@
 // Builds web/cedict.txt: the full dictionary for the Cari screen, so words outside the HSK list can
-// be found too. Meanings in Indonesian from CC-CIDICT; a word CC-CIDICT lacks gets the translation in
-// scripts/cedict-id.tsv, or else keeps its English meaning from CC-CEDICT and is marked "en".
+// be found too. Meanings in Indonesian from CC-CIDICT, corrected by scripts/cedict-fix.tsv; a word
+// CC-CIDICT lacks gets the translation in scripts/cedict-id.tsv, or else keeps its English meaning
+// from CC-CEDICT and is marked "en".
 //   node scripts/cedict.js <cedict.json> <jieba.dict.utf8> <cidict_ts.u8>
 // cedict.json comes from the npm package cedict-json; jieba.dict.utf8 (word frequencies, MIT) from
 // the npm package nodejieba (submodules/cppjieba/dict); cidict_ts.u8 from https://cidict.org/ (an
@@ -146,6 +147,43 @@ for (const w of words.values()) {
   const defs = w.en && ownId.get(`${w.s}|${w.p}`);
   if (defs) { w.defs = defs; w.en = false; w.xk = true; }
 }
+// English or a wrong translation left in CC-CIDICT: scripts/cedict-fix.tsv, one line per correction.
+// The old text must be there exactly once, so a newer CC-CIDICT cannot make a line useless unnoticed.
+const byHanzi = new Map();
+for (const w of words.values()) (byHanzi.get(w.s) || byHanzi.set(w.s, []).get(w.s)).push(w);
+let stale = 0;
+for (const line of readFileSync(join(root, 'scripts', 'cedict-fix.tsv'), 'utf8').split('\n')) {
+  if (!line || line.startsWith('#')) continue;
+  const [k, old, now] = line.split('\t');
+  const [h, p] = k.split('|');
+  let done = 0;
+  for (const w of (byHanzi.get(h) || []).filter((x) => !p || x.p === p)) {
+    const m = w.defs.join(' / ');
+    let next = m;
+    if (old === '*') next = now;
+    else if (now) { if (m.split(old).length === 2) next = m.replace(old, () => now); }
+    // Dropped: one meaning, or one part of a meaning ("mesin cuci; washer").
+    else next = m.split(' / ').map((x) => x.split('; ').filter((y) => y !== old).join('; ')).filter(Boolean).join(' / ');
+    if (next !== m && next) { w.defs = [...new Set(next.split(' / '))]; done++; }
+  }
+  if (done !== 1) { stale++; console.error(`cedict-fix.tsv: ${k} "${old}" cocok ${done} kali`); }
+}
+if (stale) process.exit(1);
+// Labels and abbreviations that many entries still have in English.
+const LABEL = { computing: 'komputasi', gaming: 'gim', baseball: 'bisbol', military: 'militer', medicine: 'kedokteran', chemistry: 'kimia', physics: 'fisika', 'particle physics': 'fisika partikel', pharmacology: 'farmakologi', optics: 'optik', botany: 'botani', literary: 'sastra', loanword: 'kata serapan', honorific: 'sebutan hormat', 'fig.': 'kiasan', 'lit.': 'harfiah', saying: 'peribahasa', 'onom.': 'tiruan bunyi', historical: 'sejarah', cinema: 'film', astronomy: 'astronomi', economics: 'ekonomi', geometry: 'geometri', palmistry: 'ramal tangan', psychology: 'psikologi', med: 'kedokteran', metonym: 'metonimia' };
+const RULES = [
+  [/\bTw\b/g, 'Taiwan'], [/\bHK\b(?!\$)/g, 'Hong Kong'], [/\bSg\b/g, 'Singapura'], [/\bPRC\b/g, 'RRT'],
+  [/\(([a-z. ]+)\)/g, (m, x) => (LABEL[x] ? `(${LABEL[x]})` : m)],
+  [/\(baseball dll\)/g, '(bisbol dll)'], [/\bbound form\b/g, 'bentuk terikat'],
+  [/(?<![\w.])sb(?![\w.])/g, 'seseorang'], [/(?<![\w.])sth(?![\w.])/g, 'sesuatu'],
+  [/^see (?=\p{Script=Han})/u, 'lihat '],
+  [/\b(\p{Lu}[\p{L}'’]+) City (?=\p{Script=Han})/gu, 'Kota $1 '],
+  // Counties in Tiongkok are kabupaten; the English ones stay.
+  [/\bkota tingkat county\b/g, 'kota setingkat kabupaten'], [/\bcounty(?= Inggris)/g, 'county di'],
+  [/\bCounty ([A-Z][\p{L}'’-]*)/gu, 'Kabupaten $1'], [/([A-Z][\p{L}'’-]*) County\b/gu, 'Kabupaten $1'],
+  [/\bcounty(?! di (Inggris|Irlandia|AS|Amerika))/g, 'kabupaten'],
+];
+for (const w of words.values()) w.defs = [...new Set(w.defs.map((d) => RULES.reduce((x, [re, to]) => x.replace(re, to), d)))];
 // Meanings about Indonesia first: 泗水 is Surabaya before the Si River in Shandong.
 for (const w of words.values()) {
   const id = w.defs.filter((d) => /Indonesia/.test(d));
@@ -157,7 +195,7 @@ const lines = [...words.values()].filter((w) => w.defs.length).sort((a, b) => b.
 const english = lines.filter((l) => l.endsWith('\ten')).length;
 const head = [
   '# CC-CIDICT (https://cidict.org/): terjemahan Indonesia oleh Harmony Mandarin dan komunitas, dari CC-CEDICT (https://cc-cedict.org/). CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).',
-  '# Kata yang belum ada di CC-CIDICT diterjemahkan untuk aplikasi ini dari CC-CEDICT (kolom ke-5 "xk"; daftarnya di scripts/cedict-id.tsv); yang belum diterjemahkan berarti bahasa Inggris (kolom ke-5 "en"). Disusun ulang dan diurutkan menurut kekerapan oleh scripts/cedict.js; entri varian dibuang.',
+  '# Kata yang belum ada di CC-CIDICT diterjemahkan untuk aplikasi ini dari CC-CEDICT (kolom ke-5 "xk"; daftarnya di scripts/cedict-id.tsv); yang belum diterjemahkan berarti bahasa Inggris (kolom ke-5 "en"). Sisa bahasa Inggris dan terjemahan keliru dalam CC-CIDICT diperbaiki (scripts/cedict-fix.tsv). Disusun ulang dan diurutkan menurut kekerapan oleh scripts/cedict.js; entri varian dibuang.',
 ];
 writeFileSync(join(root, 'web', 'cedict.txt'), `${head.join('\n')}\n${lines.join('\n')}\n`);
 console.log(`web/cedict.txt: ${lines.length} entri, ${english} masih berbahasa Inggris`);

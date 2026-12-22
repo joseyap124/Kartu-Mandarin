@@ -111,3 +111,11 @@ test('hanzi and text indexes find exactly what a full scan finds', () => {
   assert.deepEqual(after[2], ['谢', '谢谢'], 'a word with the hanzi twice is listed once');
   assert.deepEqual(after[3], ['大学'], 'traditional hanzi are indexed too');
 });
+
+test('searchWords: a meaning spelled out exactly by a rare dictionary word does not come before the HSK word', () => {
+  const words = [{ h: '大', p: 'dà', m: 'besar, agung', deck: 'hsk1-04' }, { h: '我', p: 'wǒ', m: 'saya, aku', deck: 'hsk1-02' }];
+  const extra = [{ h: '硕', p: 'shuò', m: 'besar', i: 0 }, { h: '哀家', p: 'āijiā', m: 'Saya (sebutan diri seorang janda)', i: 1 }, { h: '棉兰', p: 'Miánlán', m: 'Medan, kota di Indonesia', i: 2 }, { h: '地形', p: 'dìxíng', m: 'medan', i: 3 }];
+  assert.deepEqual(searchWords(words, 'besar', 9, extra).map((w) => w.h), ['大', '硕']);
+  assert.deepEqual(searchWords(words, 'saya', 9, extra).map((w) => w.h), ['我', '哀家']);
+  assert.deepEqual(searchWords(words, 'medan', 9, extra).map((w) => w.h), ['棉兰', '地形'], 'a place still comes first');
+});

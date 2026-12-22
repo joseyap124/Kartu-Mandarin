@@ -84,6 +84,12 @@ test('web/cedict.txt: CC-CIDICT with its licence line, Indonesian, one line per 
   assert.ok(!get('图书馆')[0].xk);
   assert.match(get('摸石头过河')[0].m, /menyeberangi sungai/);
   assert.match(get('图书馆')[0].m, /perpustakaan/);
+  // English left in CC-CIDICT is corrected (scripts/cedict-fix.tsv and the rules in scripts/cedict.js).
+  assert.equal(get('从而')[0].m, 'dengan demikian; sehingga');
+  assert.equal(get('电影')[0].m, 'film / kata penggolong: 部 bù');
+  assert.equal(get('县')[0].m, 'kabupaten / (Jepang) prefektur');
+  const abbr = /(?<![\p{L}\p{N}.'’$-])(Tw|sb|sth|bound form|esp|abbr|PRC|see(?= \p{Script=Han})|county(?! di Inggris)|the following)(?![\p{L}\p{N}'’-])/u;
+  assert.deepEqual(all.filter((e) => abbr.test(e.m)).map((e) => `${e.h}: ${e.m.slice(0, 80)}`), []);
   // No word twice with the same reading: 梅 méi (plum, then the surname) is one line.
   const seen = new Set();
   for (const e of all) { const k = `${e.h}|${e.p.toLowerCase()}`; assert.ok(!seen.has(k), k); seen.add(k); }

@@ -1,6 +1,7 @@
 // The full dictionary for the Cari screen: web/cedict.txt (built by scripts/cedict.js) holds about
-// 122,000 words, most common first, with Indonesian meanings from CC-CIDICT (about 1% of rare words
-// still English, from CC-CEDICT, marked "en"). Pure, tested in test/cedict.test.js.
+// 122,000 words, most common first, with Indonesian meanings: from CC-CIDICT, or translated for this
+// app ("xk"). A new word still in English would be marked "en"; the test keeps those at none. Pure,
+// tested in test/cedict.test.js.
 import { numToMark } from './pinyin.js';
 
 /**

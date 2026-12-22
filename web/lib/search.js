@@ -41,7 +41,7 @@ export function idRoots(word) {
   for (const w of [...out]) if (w !== word) unsuf(w);
   return out;
 }
-const sharesRoot = (a, b) => { for (const x of a) if (x.length >= 4 && b.has(x)) return true; return false; };
+export const sharesRoot = (a, b) => { for (const x of a) if (x.length >= 4 && b.has(x)) return true; return false; };
 const hasTone = (s) => /[0-5]|[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/i.test(s);
 // HSK levels first, then the topic sets (Laboratorium, Permesinan, Chengyu), then the user's own sets.
 const level = (w) => Number(/^hsk(\d)/.exec(w.deck || '')?.[1] || (/^(lab|mesin|cy)-/.test(w.deck || '') ? 7 : 9));
@@ -164,7 +164,7 @@ export function searchWords(words, query, limit = 60, extra = null) {
   const rootKeys = roots ? [...roots].filter((x) => x.length >= 4).flatMap((x) => (NASAL[x[0]] ? [x, NASAL[x[0]] + x.slice(1)] : [x])) : [];
   const rootRe = rootKeys.length ? new RegExp(rootKeys.join('|')) : null;
   const word = ql.length > 2 ? new RegExp(`\\b${ql.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`) : null;
-  const score = (w) => {
+  const score = (w, own) => {
     let sc = Infinity;
     if (han) {
       if (w.h === q || w.t === q) sc = 0;
@@ -184,9 +184,12 @@ export function searchWords(words, query, limit = 60, extra = null) {
     // Words in brackets only qualify a meaning: "(computer) disk" is not "computer".
     const parts = w._mp ?? (w._mp = m.replace(/\([^)]*\)/g, ' ').split(/\s*[,;/]\s*/).map((x) => x.trim().replace(/^to /, '')).filter(Boolean));
     // A name ("Medan, kota di …", "Bali, provinsi …") the query spells out comes before a common
-    // word with that meaning (medan "terrain") and before a pinyin match (巴黎 bālí).
-    const names = w._np ?? (w._np = String(w.m).replace(/\([^)]*\)/g, ' ').split(/\s*[,;/]\s*/).filter((x) => /^\p{Lu}/u.test(x.trim())).map((x) => strip(x.trim().toLowerCase())));
-    if (m === ql) sc = Math.min(sc, 0.25);
+    // word with that meaning (medan "terrain") and before a pinyin match (巴黎 bālí). Only words with
+    // capital pinyin are names: "Saya (sebutan diri seorang janda)" is not one.
+    const names = w._np ?? (w._np = !/^\p{Lu}/u.test(w.p) ? [] : String(w.m).replace(/\([^)]*\)/g, ' ').split(/\s*[,;/]\s*/).filter((x) => /^\p{Lu}/u.test(x.trim())).map((x) => strip(x.trim().toLowerCase())));
+    // The word's only meaning, but not for a dictionary entry: a rare word that means just "besar"
+    // would come before 大 "besar; agung".
+    if (own && m === ql) sc = Math.min(sc, 0.25);
     // A place in Indonesia before a namesake elsewhere: Bali the island before Bali (Pali) in Taiwan.
     else if (names.includes(ql)) sc = Math.min(sc, /Indonesia/.test(w.m) ? 0.35 : 0.4);
     else if (parts.includes(ql)) sc = Math.min(sc, 0.5);
@@ -216,7 +219,7 @@ export function searchWords(words, query, limit = 60, extra = null) {
     return out;
   };
   for (const w of pool(words)) {
-    const sc = score(w);
+    const sc = score(w, true);
     if (sc < Infinity) hits.push([sc, level(w), [...w.h].length, w]);
   }
   if (extra) {
@@ -224,7 +227,7 @@ export function searchWords(words, query, limit = 60, extra = null) {
     // ("library") then finds 图书馆 with its Indonesian meaning.
     const known = knownOf(words);
     for (const w of pool(extra)) {
-      const sc = score(w);
+      const sc = score(w, false);
       if (sc === Infinity) continue;
       const same = known.get(`${w.h}|${w._pp ?? (w._pp = plainPy(w.p))}`);
       if (same) hits.push([sc, level(same), [...same.h].length, same]);
