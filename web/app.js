@@ -413,11 +413,10 @@ function guardForm(read) {
 /** After saving: the form may be left without a question. */
 const formSaved = () => { guard?.drop?.(); guard = null; };
 
-// Web: a new version was installed while this page still runs the one before (see sw.js). The next screen
-// starts the app anew, so it never loads data files of another version.
-let outdated = false;
 function route() {
-  if (outdated && !SHARED && pendingQuery === null) { location.reload(); return; }
+  // Web: a new version took over while this page still runs the one before (theme.js). The app starts anew,
+  // so it does not go on with data files of another version.
+  if (window.newerVersion && !SHARED && pendingQuery === null) { location.reload(); return; }
   guard = null;
   shown = location.hash;
   document.body.classList.remove('hwdock');
@@ -4796,8 +4795,4 @@ if (window.speechSynthesis) window.speechSynthesis.getVoices();
 if (!NATIVE && Object.keys(S.log || {}).length && !/Firefox/.test(navigator.userAgent)) {
   try { navigator.storage?.persist?.().catch(() => {}); } catch (e) { /* as before */ }
 }
-if (!NATIVE && 'serviceWorker' in navigator && (location.protocol === 'https:' || window.__KARTU_TEST_SW)) {
-  const sw = navigator.serviceWorker;
-  if (sw.controller) sw.addEventListener('controllerchange', () => { outdated = true; });
-  sw.register('sw.js').catch(() => {});
-}
+if (!NATIVE && 'serviceWorker' in navigator && (location.protocol === 'https:' || window.__KARTU_TEST_SW)) navigator.serviceWorker.register('sw.js').catch(() => {});

@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { syllables, baseOf, toneOf } from '../web/lib/pinyin.js';
-import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, countIsN, exactOpt, countIs, card, device, seed, state, makeSet } from './helpers.js';
+import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, countIsN, exactOpt, countIs, card, device, seed, state, makeSet, KEY } from './helpers.js';
 
 test('onboarding: the optional placement test suggests a level, and choosing one yourself still works', async () => {
   const page = await browser.newPage({ viewport: { width: 400, height: 860 } });
@@ -590,6 +590,8 @@ test('tes: another word is not a slip of the pen; Atur ulang kemajuan also empti
   await page.goto(`${URL}#deck/${id}`);
   await page.locator('#reset').click();
   await page.locator('#dlg-yes').click();
+  // The answer reaches the app a moment after the click; opening the next page at once would come before it.
+  await page.waitForFunction(([k, set]) => JSON.parse(localStorage.getItem(k)).decks.find((d) => d.id === set).cards.every((c) => !c.miss), [KEY, id]);
   await page.goto(URL);
   await page.waitForSelector('.tile');
   assert.equal(await page.locator('.hardrow').count(), 0);

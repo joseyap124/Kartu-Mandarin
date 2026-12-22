@@ -194,12 +194,13 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   memeriksa. Tautan hanya dipakai bila mengarah ke `github.com/joseyap124/Kartu-Mandarin/`; kalau repo atau nama APK di
   `android.yml` berubah, ubah `RELEASES`/`OWN` di `lib/update.js`.
 - Service worker (`web/sw.js`): satu versi aplikasi = satu cache, dipasang utuh dan tidak berubah sesudahnya, jadi halaman
-  tidak pernah mendapat berkas dari dua versi. `scripts/build.js` menulis sidik jari setiap berkas (`HASHES`) dan `VERSION`;
+  tidak mendapat berkas dari dua versi. `scripts/build.js` menulis sidik jari setiap berkas (`HASHES`) dan `VERSION`;
   **tidak ada nomor versi yang dinaikkan dengan tangan**. Berkas yang tidak cocok dengan sidik jarinya menggagalkan
   pemasangan, dan versi lama tetap dipakai. Berkas baru yang dimuat aplikasi harus ditulis di `FILES`
   (`test/update.test.js` memeriksa modul `lib/`). `AUDIO` dan `DATA` (`cedict.txt`, `hwr.txt`, `hanzi/*.json`, gambar, set)
-  tetap ada antarversi; `cedict.txt` dan `hwr.txt` diunduh lagi hanya bila isinya berubah. Bila versi baru selesai dipasang
-  selagi halaman terbuka, `outdated` membuat `route()` memuat ulang aplikasi pada perpindahan layar berikutnya.
+  tetap ada antarversi; `cedict.txt` dan `hwr.txt` diunduh lagi hanya bila isinya berubah. Bila versi baru
+  mengambil alih selagi halaman terbuka atau sedang dimuat, `theme.js` mencatatnya di `window.newerVersion`, dan `route()`
+  memuat ulang halaman pada layar berikutnya.
 - Kebocoran memori: jangan daftarkan pendengar global (`matchMedia`, `window`, `document`) per papan/soal tanpa melepasnya; itu menahan kanvas lama (Dikte bocor 1 kanvas per soal sampai v1.0.172, cek dengan e2e `dikte dan simulasi`). Mengukur dengan Playwright: `page.waitForSelector` dan `queryObjects` menahan elemen (handle DevTools), jadi pakai `locator().waitFor()` / `waitForFunction(() => Boolean(...))` dan `Runtime.releaseObjectGroup`, kalau tidak, ukuran terlihat bocor padahal tidak.
 - Mode belajar untuk set tanpa kartu dialihkan ke halaman set (`route()`).
 - Cari Kata: papan tulis menempel di bawah (`.hw.dock`, `body.hwdock` menyembunyikan tabbar), terbuka sendiri bila `pointer: coarse`. Kotak cari dibuka kosong kecuali kembali ke sana (`searchKeep`: entri riwayat yang sama, atau ← dari kata yang dibuka dari hasil); teks yang dibagikan lewat `pendingQuery`. Tebakan teratas papan langsung masuk ke kotak cari (`on.preview` di `handwriting()`; `base`/`guess` di `hwField()`), mengetuk kandidat memakainya. `hwField(input, { change, backLabel, keep })` dipakai Cari, Dikte (hanzi) dan Simulasi (`wh`): butuh `#hw-toggle` dan `#hw` di halaman; `keep` digulir ke atas papan saat papan terbuka; `hide()` setelah jawaban diperiksa; `hwOff()` sebelum bagian halaman yang punya papan digambar ulang. ResizeObserver papan lama berhenti sendiri (kalau tidak, ia menghapus padding halaman baru dan guliran terpotong). Pilihan papan/keyboard (`hwOpen`) berlaku untuk satu sesi di semua kotak itu. Jangan beri kelas `.top` pada elemen selain header (gaya header sticky). Kecepatan: `prepareSearch()` (generator, dijalankan `idleRun()` saat menganggur) membuat indeks per hanzi untuk WORDS dan CEDICT serta cache `_pp`/`_ml`, lalu teks gabungan pinyin/arti CEDICT (`textIndex`: kueri latin dicari dengan indexOf, lalu hanya entri yang cocok dinilai; hasil harus identik dengan sapuan penuh, cek dengan membandingkan sebelum/sesudah `prepareSearch` pada banyak kueri); daftar tidak boleh diubah di tempat (indeks disimpan per array di WeakMap). Baris hasil memakai `content-visibility: auto`. Jeda ketik Cari mengikuti lama pencarian terakhir (`runMs`, 40–150 ms). Ukur dengan Playwright + `Emulation.setCPUThrottlingRate` 4× sebelum dan sesudah mengubah pencarian.
@@ -275,6 +276,10 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
   bersamanya di `e2e/helpers.js` (`device`, `seed`, `sync`, `fakeDrive`, `makeSet`, …). Tes ini memblokir
   raw.githubusercontent.com supaya memakai salinan lokal. Tes dengan Capacitor tiruan (`isNativePlatform: true`) juga harus
   memblokir atau menjawab api.github.com, karena aplikasi Android mencari APK baru di sana.
+- Jawaban dialog (`#dlg-yes`) sampai ke aplikasi sesaat setelah klik. Tunggu akibatnya sebelum membuka halaman lain.
+- `page.reload()` yang menggantung tepat setelah service worker berganti berasal dari Playwright, bukan dari `sw.js`: itu
+  terjadi bila sesi DevTools sedang menempel pada worker lama saat worker itu berhenti. Di peramban tanpa DevTools,
+  64 pergantian versi (dari 1.0.177 dan antarversi baru) tidak pernah menggantung.
 - `e2e/tampilan.e2e.js` membuka 40+ layar dan mengukur kontras semua teks, terang dan gelap (WCAG AA: 4,5:1, teks besar 3:1),
   serta memeriksa bahwa tidak ada yang keluar dari layar selebar 320 px. Layar baru ditambahkan di `tour()`.
 - Warna teks: `--t1`…`--t5` untuk nada, `--gold-ink` untuk teks emas (`--gold` terlalu pucat untuk teks di tema terang).

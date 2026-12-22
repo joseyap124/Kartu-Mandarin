@@ -1,8 +1,9 @@
 // Offline support for the web version. One version of the app is one cache: all its files are stored
-// together when that version is installed and never change afterwards, so a page can never get files of
-// two versions. scripts/build.js writes a digest of every file below (HASHES). A file that does not fit
-// its digest (a deployment still spreading over GitHub's servers) fails the installation: the version
-// before keeps working, and the browser tries again at the next visit.
+// together when that version is installed and never change afterwards, so a page does not get files of
+// two versions. (A page that is open, or loading, when the next version takes over starts anew: theme.js.)
+// scripts/build.js writes a digest of every file below (HASHES). A file that does not fit its digest (a
+// deployment still spreading over GitHub's servers) fails the installation: the version before keeps
+// working, and the browser tries again at the next visit.
 const VERSION = 'dev'; // a digest of all files; written by scripts/build.js
 const HASHES = {}; // { file: SHA-256 in base64 }; empty when served straight from web/
 const CACHE = `kartu-mandarin-app-${VERSION}`;

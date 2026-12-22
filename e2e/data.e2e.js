@@ -447,6 +447,8 @@ test('web: an update arrives whole or not at all, and only changed files are fet
   const caches = (page) => page.evaluate(() => window.caches.keys().then((l) => l.filter((k) => k.includes('-app-')).length));
   /** Waits until the browser has looked at sw.js again and is done with what it found there. */
   const settled = (page) => page.evaluate(async () => { const reg = await navigator.serviceWorker.ready; const w = reg.installing || reg.waiting; if (w) await new Promise((ok) => { w.onstatechange = () => { if (['activated', 'redundant'].includes(w.state)) ok(); }; }); });
+  /** Looks for a new version and waits until that attempt is over, so that none is left for the next step. */
+  const check = async (page) => { await page.evaluate(() => navigator.serviceWorker.getRegistration().then((r) => r.update()).catch(() => {})); await settled(page); };
   let page = await visit();
   await settled(page);
   await skipOnboarding(page);
@@ -456,19 +458,15 @@ test('web: an update arrives whole or not at all, and only changed files are fet
   pick = (rel) => (rel === '/lib/search.js' ? v1 : v2);
   page = await visit();
   assert.equal(await version(page), 1);
-  await page.evaluate(() => navigator.serviceWorker.getRegistration().then((r) => r.update()).catch(() => {}));
-  await settled(page);
+  await check(page);
   await page.close();
   page = await visit();
   assert.equal(await version(page), 1, 'the version before keeps working');
-  await page.close();
+  await check(page);
 
   // Now it is complete: the open page goes over to it at the next screen, and nothing unchanged is fetched.
   pick = () => v2; asked = [];
-  page = await visit();
-  await page.evaluate(() => navigator.serviceWorker.getRegistration().then((r) => r.update()).catch(() => {}));
-  await page.waitForFunction(() => window.caches.keys().then((l) => l.filter((k) => k.includes('-app-')).length === 1));
-  await settled(page);
+  await check(page);
   assert.equal(await version(page), 1, 'what is on screen stays');
   await page.evaluate(() => { location.hash = '#mine'; });
   await page.waitForFunction(() => window.__version === 2);
@@ -486,6 +484,33 @@ test('web: an update arrives whole or not at all, and only changed files are fet
   assert.deepEqual(errors, []);
   await ctx.close(); srv.close(); srv.closeAllConnections?.();
   fs.rmSync(root, { recursive: true, force: true });
+});
+
+test('web: a version that changes while a page is loading does not leave it with files of two versions', async () => {
+  const page = await device(null);
+  // In place of the browser's service worker: it changes once, when the page has come and the app not yet.
+  await page.addInitScript(() => {
+    const sw = Object.assign(new EventTarget(), { controller: {}, register: async () => {} });
+    Object.defineProperty(navigator, 'serviceWorker', { value: sw });
+    sessionStorage.loads = Number(sessionStorage.loads || 0) + 1;
+    if (sessionStorage.loads === '1') document.addEventListener('readystatechange', () => { if (document.readyState === 'interactive') sw.dispatchEvent(new Event('controllerchange')); });
+  });
+  const loads = () => page.evaluate(() => Number(sessionStorage.loads));
+  // The files fit together: the page is loaded again before the app draws its first screen, and only once.
+  await go(page, '#mine'); await page.reload();
+  await page.waitForFunction(() => sessionStorage.loads === '2' && document.querySelector('.tabbar a[aria-current=page]'), null, { timeout: 8000 });
+  await go(page, '#stats'); await page.waitForSelector('main h1');
+  await go(page, ''); await page.waitForSelector('.tile');
+  assert.equal(await loads(), 2);
+  assert.deepEqual(page.errors, []);
+  // They do not: the app cannot start, and the page is loaded again all the same.
+  let old = true;
+  await page.route('**/lib/search.js', (r) => { if (!old) return r.fallback(); old = false; return r.fulfill({ contentType: 'text/javascript', body: 'export const before = 1;' }); });
+  await page.evaluate(() => sessionStorage.clear());
+  await page.reload(); await page.waitForSelector('.tile');
+  assert.equal(await loads(), 2);
+  assert.ok(page.errors.length === 1 && /search\.js/.test(page.errors[0]), page.errors.join());
+  await page.context().close();
 });
 async function skipOnboarding(page) {
   await page.locator('[data-script="simp"]').click();
