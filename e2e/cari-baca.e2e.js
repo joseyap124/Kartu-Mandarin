@@ -259,6 +259,17 @@ test('bentuk hanzi: simplified by default; Tradisional shows traditional hanzi i
   assert.match(terms, /你好/); // written the same in both
   await noOverflow(page);
   await shot(page, '63-tradisional');
+  // The big hanzi on the front of a flashcard too, not only the list
+  await page.goto(`${URL}#flash/${id}`);
+  await page.waitForSelector('.card .tzg');
+  let front = '';
+  for (let k = 0; k < 60 && !/們/.test(front); k++) {
+    front = (await page.locator('.card .front .tzg, .card .face .tzg').allInnerTexts()).join('');
+    assert.doesNotMatch(front, /们/);
+    await page.keyboard.press('ArrowRight');
+    await page.waitForTimeout(60);
+  }
+  assert.match(front, /們/);
   await page.goto(`${URL}#search`);
   for (const q of ['學習', '学习']) {
     await page.fill('#q', q);

@@ -277,3 +277,13 @@ test('tata bahasa: catatan terbaru menang, nilai terbaik disimpan', () => {
   assert.deepEqual(m.grams, { 'g1-01': { at: 10 }, 'g1-02': { at: 5 }, q1: { at: 50, best: 9, last: 6 } });
   assert.deepEqual(toSyncFile(m, 'dev1').grams, m.grams);
 });
+
+test('belajar per bab: what was finished on either device stays finished, in both directions', () => {
+  const here = { decks: [], path: { 'hsk1-01': { w: 2, c: 1, t: 90, d: 50, at: 50 }, 'hsk1-02': { w: 1, at: 60 } } };
+  const there = { decks: [], path: { 'hsk1-01': { w: 1, g: 1, t: 70, at: 40 }, 'hsk1-03': { c: 1, at: 70 } } };
+  const both = { 'hsk1-01': { w: 2, c: 1, g: 1, t: 90, d: 50, at: 50 }, 'hsk1-02': { w: 1, at: 60 }, 'hsk1-03': { c: 1, at: 70 } };
+  assert.deepEqual(mergeState(here, toSyncFile(there, 'b'), 'a').path, both);
+  assert.deepEqual(mergeState(there, toSyncFile(here, 'a'), 'b').path, both);
+  assert.deepEqual(mergeState({ decks: [] }, { app: 'kartu-mandarin', decks: [] }, 'a').path, {}); // files from before this mode
+  assert.deepEqual(here.path['hsk1-01'], { w: 2, c: 1, t: 90, d: 50, at: 50 }, 'the own state is not changed');
+});

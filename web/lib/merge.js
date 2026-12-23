@@ -221,7 +221,7 @@ export function toSyncFile(S, device, now = Date.now()) {
     app: 'kartu-mandarin', v: 1, saved: now,
     decks: S.decks, tomb: S.tomb || {}, removed: S.removed || [],
     streak: S.streak, logs: { ...(S.logsOther || {}), [device]: S.log || {} },
-    reads: S.reads || {}, listens: S.listens || {}, myReads: S.myReads || [], exams: S.exams || {}, mocks: S.mocks || {}, grams: S.grams || {},
+    reads: S.reads || {}, listens: S.listens || {}, myReads: S.myReads || [], exams: S.exams || {}, mocks: S.mocks || {}, grams: S.grams || {}, path: S.path || {},
   };
 }
 
@@ -265,7 +265,10 @@ export function mergeState(S, remote, device, now = Date.now()) {
     const o = grams[k];
     grams[k] = !o ? g : { ...((g.at || 0) >= (o.at || 0) ? g : o), ...(g.best !== undefined || o.best !== undefined ? { best: Math.max(g.best || 0, o.best || 0) } : {}) };
   }
-  return { ...S, decks, tomb, removed, streak, logsOther, reads, listens, myReads, exams, mocks, grams };
+  // Belajar per bab: only numbers that grow (steps finished, best score, times), so the larger one wins.
+  const path = {};
+  for (const id of new Set([...Object.keys(S.path || {}), ...Object.keys(remote.path || {})])) path[id] = maxMap(S.path?.[id], remote.path?.[id]);
+  return { ...S, decks, tomb, removed, streak, logsOther, reads, listens, myReads, exams, mocks, grams, path };
 }
 
 /** Answers per day from every device: { day: [total, right] }. */

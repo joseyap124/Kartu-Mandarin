@@ -1,7 +1,7 @@
 // Browser tests: practice. Writing, sentences, exams, grammar, measure words, sets with pictures.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, card, rightTiles } from './helpers.js';
+import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, card, rightTiles, fakeEar } from './helpers.js';
 
 test('write: drawing each stroke along its path completes the hanzi', async () => {
   const { page, errors } = await open();
@@ -236,12 +236,7 @@ test('write: a stroke that the phone takes for its Back gesture is let go and th
 
 test('susun kalimat per chapter, and answering aloud', async () => {
   const { page, errors } = await open();
-  // A stand-in recognizer that "hears" whatever window.__say holds.
-  await page.evaluate(() => {
-    const F = class { start() { setTimeout(() => { this.onresult?.({ results: [window.__say.map((t) => ({ transcript: t }))] }); this.onend?.(); }, 50); } stop() {} };
-    Object.defineProperty(window, 'webkitSpeechRecognition', { value: F, configurable: true, writable: true });
-    Object.defineProperty(window, 'SpeechRecognition', { value: F, configurable: true, writable: true });
-  });
+  await fakeEar(page);
   await page.goto(`${URL}#readp/h1-02`);
   await page.locator('a[href="#susun/h1-02"]').click();
   await page.waitForSelector('.bank .wtile');

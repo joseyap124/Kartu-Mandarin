@@ -11,7 +11,7 @@ import { segment } from './lib/segment.js';
 import { searchWords, prepareSearch, wordsWithChar, wordsContaining, sentencesWith, levelOf } from './lib/search.js';
 import { parseCedict, indexCedict } from './lib/cedict.js';
 import { stamp, accept, adopt, bury, mergeState, toSyncFile, allLogs } from './lib/merge.js';
-import { sentencesOf, tilesFor, orderOk, answersOf, spokenMatch, heardHan, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
+import { sentencesOf, tilesFor, orderOk, answersOf, spokenMatch, heardHan, heardWords, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
 import { buildExam, grade, levelWords, EXAM_SIZE, EXAM_SECONDS, PASS } from './lib/exam.js';
 import { pairItems, pairChoices, pairLabel, sandhiItems, sandhiRound, shuffled } from './lib/nada.js';
 import { CL_INFO, measureItems, measureQuestion, yiWith } from './lib/measure.js';
@@ -21,11 +21,12 @@ import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
 import { mandarinVoices, pickVoice } from './lib/voice.js';
 import { hearTones, spokenTones, signalToNoise, MIN_SNR } from './lib/tone.js';
 import { storySentences, meaningChoices } from './lib/listen.js';
-import { buildQuiz, gapWords, QUIZ_SIZE } from './lib/grammar.js';
+import { buildQuiz, gapWords, optionsFor, QUIZ_SIZE } from './lib/grammar.js';
 import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
 import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
-import { buildLevelMix, afterLevel, levelStep, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
+import { buildLevelMix, afterLevel, levelStep, shortMeaning, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
+import { STEPS, PASS as LESSON_PASS, currentChapter, known, linesOf, nextPart, noteStep, partCount, partsOf, piecesOf, sentencePlan as sentenceStep, stepsDone, storyOrder, testPlan, wordChoices, wordPlan } from './lib/lesson.js';
 import { parseTemplates, recognize, strokeCheck } from './lib/hwr.js';
 import { RELEASES, newer, fromRelease, checkDue, isRelease } from './lib/update.js';
 
@@ -169,7 +170,7 @@ function loadTrad() {
 }
 /** The hanzi of a card in 田字格 practice squares, coloured by tone. */
 function grid(c) {
-  const pieces = tonePieces(c.h, 'hanzi', c.p);
+  const pieces = tonePieces(zh(c.h, c.p), 'hanzi', c.p);
   const chars = pieces.length === 1 && [...pieces[0].text].length > 1 ? [...pieces[0].text].map((t) => ({ text: t, tone: 0 })) : pieces;
   const n = chars.length;
   if (n > 6 || hanCount(c.h) === 0) return `<div class="hz bigm">${hz(c)}</div>`;
@@ -204,6 +205,7 @@ const ICONS = {
   google: '<path d="M21 12.2c0-.7-.1-1.3-.2-1.9H12v3.6h5.1a4.4 4.4 0 0 1-1.9 2.9v2.4h3c1.8-1.6 2.8-4.1 2.8-7z"/><path d="M12 21c2.5 0 4.6-.8 6.2-2.3l-3-2.4c-.8.6-1.9.9-3.2.9-2.5 0-4.6-1.7-5.3-3.9H3.6v2.4A9.4 9.4 0 0 0 12 21z"/><path d="M6.7 13.3a5.6 5.6 0 0 1 0-3.6V7.3H3.6a9.4 9.4 0 0 0 0 8.4z"/><path d="M12 6.4c1.4 0 2.6.5 3.6 1.4l2.7-2.7A9.4 9.4 0 0 0 3.6 7.3l3.1 2.4C7.4 7.9 9.5 6.4 12 6.4z"/>',
   read: '<path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/>',
   search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+  path: '<circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H16a3.5 3.5 0 0 0 0-7H8a3.5 3.5 0 0 1 0-7h7.5"/>',
   home: '<path d="M3 11.5L12 4l9 7.5"/><path d="M5.5 10v10h13V10"/>',
   chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
   erase: '<path d="M21 5H9l-6 7 6 7h12a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1z"/><path d="M16 10l-4 4M12 10l4 4"/>',
@@ -221,7 +223,9 @@ const icon = (n, fill = false) => `<svg viewBox="0 0 24 24" fill="${fill ? 'curr
 
 // Inside a study mode the way out is a close button (✕), as in Quizlet; route() sets this.
 let studyNow = false;
+let fromChapter = ''; // the chapter page a mode of its set was opened from: that is where ✕ leads
 function top(title, { back = '#', actions = '', big = false, extra = '', kicker = '' } = {}) {
+  back = fromChapter || back;
   return `<header class="top ${big ? 'big' : ''}"><div class="bar">
     ${back ? (studyNow ? `<a class="icon" href="${back}" aria-label="Tutup">${icon('x')}</a>` : `<a class="icon" href="${back}" aria-label="Kembali">${icon('back')}</a>`) : ''}
     <h1>${kicker ? `<small>${esc(kicker)}</small>` : ''}${esc(title)}</h1>${actions}</div>${extra}</header>`;
@@ -412,7 +416,7 @@ let cleanup = null;
 // state; a new page has none yet, so only back and forward restore a position.
 const scrollAt = new Map(); // history entry number → scrollY
 let entry = null; let nextEntry = Date.now();
-const KEEP_SCROLL = ['', 'mine', 'library', 'deck', 'search', 'read', 'stats', 'latihan', 'word', 'simak', 'tb', 'tbp'];
+const KEEP_SCROLL = ['', 'mine', 'library', 'deck', 'search', 'read', 'stats', 'latihan', 'word', 'simak', 'tb', 'tbp', 'bab'];
 let routeName = null; let searchTrail = false; let searchKeep = false; let pendingQuery = null;
 // A screen with unsaved typing or answers not marked yet asks before it is left, whichever way out is
 // taken (←, Android's back button, the browser's): { msg, dirty(), keep(), drop() }.
@@ -460,6 +464,7 @@ function route() {
   // so it does not go on with data files of another version.
   if (window.newerVersion && !SHARED && pendingQuery === null) { location.reload(); return; }
   guard = null;
+  const from = shown;
   shown = location.hash;
   document.body.classList.remove('hwdock');
   if (entry !== null) { scrollAt.set(entry, window.scrollY); if (scrollAt.size > 60) scrollAt.delete(scrollAt.keys().next().value); }
@@ -467,20 +472,21 @@ function route() {
   if (!known) history.replaceState({ ...(history.state || {}), k: nextEntry++ }, '');
   entry = history.state.k;
   if (cleanup) { cleanup(); cleanup = null; }
-  if (recNow) { recNow.dropped = true; recNow.stop(); }
+  dropRec();
   hwRepaint = null;
   const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
   const deck = id && id !== 'all' ? deckById(id) : null;
-  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik', 'tb', 'tbp', 'tbq', 'pasnada', 'sandhi', 'liang'].includes(name)) { location.replace('#'); return; }
+  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik', 'tb', 'tbp', 'tbq', 'pasnada', 'sandhi', 'liang', 'bab', 'langkah'].includes(name)) { location.replace('#'); return; }
   // A study mode of a set without cards (all deleted, or an old link) shows the set and its empty state.
   if (deck && !deck.cards.length && ['flash', 'learn', 'test', 'match', 'listen', 'tones', 'write'].includes(name)) { location.replace(`#deck/${deck.id}`); return; }
   window.scrollTo(0, 0);
-  const views = { mine: mineView, library: libraryView, deck: (d) => (d.virtual ? hardView(d) : deckView(d)), edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView, pasnada: pasnadaView, sandhi: sandhiView, liang: liangView };
+  const views = { mine: mineView, library: libraryView, deck: (d) => (d.virtual ? hardView(d) : deckView(d)), edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView, pasnada: pasnadaView, sandhi: sandhiView, liang: liangView, bab: babView, langkah: langkahView };
   // Cari Kata keeps its query only when coming back to it (Back, or ← from a word opened from it).
   searchKeep = name === 'search' && (known || (routeName === 'word' && searchTrail));
   searchTrail = name === 'word' && (searchTrail || routeName === 'search');
   routeName = name || '';
   studyNow = STUDY.includes(name);
+  if (!studyNow || !deck) fromChapter = ''; else if (/^#bab\/hsk/.test(from)) fromChapter = from;
   document.body.classList.toggle('study', studyNow);
   if (S.welcome && !name) { welcomeView(); drawTabs('welcome'); return; }
   (views[name] || homeView)(deck, id);
@@ -491,8 +497,8 @@ function route() {
   app.classList.remove('enter'); void app.offsetWidth; app.classList.add('enter');
 }
 /* Bottom navigation (as in the Quizlet and Knowt apps): only on the top-level pages, never inside a study mode. */
-const STUDY = ['flash', 'learn', 'test', 'match', 'listen', 'tones', 'write', 'review', 'susun', 'dikte', 'artik', 'dengarp', 'ujian', 'simulasi', 'tbq', 'pasnada', 'sandhi', 'liang'];
-const TAB_OF = { '': 'home', search: 'home', stats: 'home', settings: 'home', mine: 'mine', library: 'mine', read: 'read', latihan: 'latihan', tb: 'latihan' };
+const STUDY = ['flash', 'learn', 'test', 'match', 'listen', 'tones', 'write', 'review', 'susun', 'dikte', 'artik', 'dengarp', 'ujian', 'simulasi', 'tbq', 'pasnada', 'sandhi', 'liang', 'langkah'];
+const TAB_OF = { '': 'home', search: 'home', stats: 'home', settings: 'home', bab: 'home', mine: 'mine', library: 'mine', read: 'read', latihan: 'latihan', tb: 'latihan' };
 function drawTabs(name) {
   const nav = document.getElementById('tabbar');
   const cur = TAB_OF[name];
@@ -764,7 +770,7 @@ function deckRow(d, strip = false) {
   const first = d.cards[0];
   const title = strip ? d.title.replace(/^HSK \d · /, '') : d.title;
   return `<a class="tile row" href="#deck/${esc(d.id)}">
-    <span class="mini ${first ? `t${tonePieces(first.h, 'hanzi', first.p)[0]?.tone || 0}` : ''}">${esc(first ? [...first.h][0] : '字')}</span>
+    <span class="mini ${first ? `t${tonePieces(first.h, 'hanzi', first.p)[0]?.tone || 0}` : ''}">${esc(first ? [...zh(first.h, first.p)][0] : '字')}</span>
     <span class="rbody"><h3>${esc(title)}${d.starter ? '<span class="tag">contoh</span>' : ''}${dd ? `<span class="tag due">${dd} perlu diulas</span>` : ''}</h3>
     <span class="meta">${n} kartu · ${m} dikuasai</span>
     <span class="bar-p" aria-hidden="true"><i style="width:${n ? (m / n) * 100 : 0}%"></i><i style="width:${n ? (learning / n) * 100 : 0}%"></i></span></span></a>`;
@@ -786,7 +792,7 @@ function deckCard(d) {
   const dd = reviewQueue(d.cards, { newLimit: 0 }).length;
   const first = d.cards[0];
   return `<a class="tile dcard" href="#deck/${esc(d.id)}">
-    <span class="mini ${first ? `t${tonePieces(first.h, 'hanzi', first.p)[0]?.tone || 0}` : ''}">${esc(first ? [...first.h][0] : '字')}</span>
+    <span class="mini ${first ? `t${tonePieces(first.h, 'hanzi', first.p)[0]?.tone || 0}` : ''}">${esc(first ? [...zh(first.h, first.p)][0] : '字')}</span>
     <h3>${esc(d.title)}</h3>
     <span class="meta">${n} kartu${d.starter ? ' · contoh' : ''}</span>
     <span class="bar-p" aria-hidden="true"><i style="width:${n ? (m / n) * 100 : 0}%"></i><i style="width:${n ? (learning / n) * 100 : 0}%"></i></span>
@@ -812,7 +818,7 @@ function homeView() {
     return `<a class="folder" href="#mine/${encodeURIComponent(g)}"><span class="fmark">${folderMark(g)}</span>
       <span><b>${esc(g)}</b><small>${ds.length} set · ${n} kartu</small>${dd ? `<span class="tag due">${dd} perlu diulas</span>` : ''}</span></a>`;
   }).join('');
-  const explore = (href, ic, title, sub) => `<a class="xtile" href="${href}">${icon(ic)}<span><b>${title}</b><small>${sub}</small></span></a>`;
+  const explore = (href, ic, title, sub, cls = '') => `<a class="xtile${cls}" href="${href}">${icon(ic)}<span><b>${title}</b><small>${sub}</small></span></a>`;
   app.innerHTML = `${top('Xiaoka', {
     back: '', big: true,
     actions: `<a class="icon" href="#stats" aria-label="Statistik">${icon('chart')}</a><a class="icon" href="#settings" aria-label="Pengaturan">${icon('gear')}</a>`,
@@ -828,11 +834,13 @@ function homeView() {
       ${(() => { const n = hardDeck().cards.length; return n ? `<a class="hardrow" href="#deck/${HARD_ID}"><span class="fmark">错</span><span><b>${n} kata sering salah</b><small>Latih sampai ${HARD_CLEAR} kali benar berturut-turut</small></span>${icon('right')}</a>` : ''; })()}
       ${due + fresh ? `<a class="btn primary wide review-cta" href="#review/all">${due ? `Ulas ${due} kartu${fresh ? ` + ${fresh} kata baru` : ''}` : `Pelajari ${fresh} kata baru`}</a>` : ''}
     </section>
+    ${onPath() ? pathRow() : ''}
     ${!S.decks.length ? `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Tambahkan set HSK dari Pustaka, buat set sendiri, atau tempelkan daftar kata dari Quizlet atau Knowt.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>`
       : `<h2 class="sec">${few ? 'Set saya' : 'Lanjutkan belajar'}</h2><div class="hscroll">${(few ? S.decks : pick).map(deckCard).join('')}</div>
         ${few ? '' : `<h2 class="sec">Folder <a href="#mine">Lihat semua (${S.decks.length})</a></h2><div class="folders">${folders}</div>`}`}
     <h2 class="sec">Jelajahi</h2>
     <div class="xgrid">
+      ${onPath() ? '' : explore('#bab/1', 'path', 'Belajar per bab', 'HSK 1: kata, cerita, tata bahasa, dan tes', ' wide')}
       ${explore('#library', 'book', 'Pustaka', 'Set HSK 1–6 dan lainnya')}
       ${explore('#tb', 'learn', 'Tata bahasa', 'Pola kalimat per tingkat')}
       ${explore('#search', 'search', 'Kamus', 'Cari kata di semua set')}
@@ -841,6 +849,8 @@ function homeView() {
   </div>`;
   showUpdCard();
   showIosCard();
+  // Which chapter comes next is known once lessons.json is there.
+  if (onPath() && !LESSONS) loadLessons().then((all) => { if (all.length && $('#pathrow')) { if (onPath()) $('#pathrow').outerHTML = pathRow(); else homeView(); } });
 }
 
 /** "Set saya": every set, one tab per folder (HSK 1, HSK 2, …, Buatan sendiri), like Quizlet's library. */
@@ -930,6 +940,7 @@ function deckView(d) {
       ${mode(`#tones/${d.id}`, 'tone', 'Nada', 'Menentukan nada 1–4')}
       ${mode(`#write/${d.id}`, 'pen', 'Tulis', 'Menulis hanzi, per goresan atau bebas')}
     </div>
+    ${inPath(d.src) ? `<a class="folder pathrow" href="#bab/${esc(d.src)}"><span class="fmark">${icon('path')}</span><span><b>Belajar per bab</b><small>Kata, cerita, tata bahasa, kalimat, dan tes bab ini</small></span>${icon('right')}</a>` : ''}
     <div id="babstory"></div>
     ${stars ? `<label class="switch" style="margin-top:8px"><input type="checkbox" id="only-star" ${d.onlyStar ? 'checked' : ''}> Pelajari kartu berbintang saja (${stars})</label>` : ''}
     <div class="sec"><div class="stats3">
@@ -1281,9 +1292,10 @@ function showKeys() {
   dlg.showModal();
 }
 
+const EX_HANZI = /^([\p{Script=Han}\p{P}\s]+?)\s+(.*)$/u;
 function exHtml(ex) {
   // "汉字。 Pinyin. Arti." – the hanzi part is set in the CJK face.
-  const m = String(ex).match(/^([\p{Script=Han}\p{P}\s]+?)\s+(.*)$/u);
+  const m = String(ex).match(EX_HANZI);
   if (!m || !/\p{Script=Han}/u.test(m[1])) return esc(ex);
   const [pin, ...rest] = m[2].split(/\s+[—–]\s+/);
   const words = DICT ? segment(m[1], (w) => DICT.has(w), DICT.maxLen).map((x) => (x.word
@@ -1443,7 +1455,7 @@ function learnView(d) {
     const opts = cardChoices(c, d.cards, byMeaning ? 'h' : 'm');
     if (opts.length < 2) { written(c); return; } // every other card means the same
     $('#stage').innerHTML = `${head()}<div class="q">
-      <div class="prompt"><span class="label">${byMeaning ? 'Pilih hanzinya' : 'Pilih artinya'}</span>${byMeaning ? `<div class="bigm">${esc(c.m)}</div>` : `${grid(c)}${S.set.showPy ? `<div class="pyb" style="font-size:20px;font-weight:700">${py(c.p)}</div>` : ''}${sayBtn(c.h, undefined, c.p)}`}</div>
+      <div class="prompt"><span class="label">${byMeaning ? 'Pilih hanzinya' : 'Pilih artinya'}</span>${byMeaning ? `<div class="bigm">${esc(c.m)}</div>` : `${grid(c)}${S.set.showPy ? `<div class="pyb">${py(c.p)}</div>` : ''}${sayBtn(c.h, undefined, c.p)}`}</div>
       <div class="opts">${opts.map((o, k) => `<button type="button" class="opt" data-id="${esc(o.id)}"><kbd>${k + 1}</kbd>${byMeaning ? `<span class="hz">${hz(o)}</span>` : esc(o.m)}</button>`).join('')}</div>
       <div id="fb"></div></div>`;
     $$('.opt').forEach((b) => b.addEventListener('click', () => {
@@ -1684,7 +1696,7 @@ function drillDone(d, results, again) {
   const wrong = results.filter((r) => !r.ok);
   $('#stage').innerHTML = `<div class="score"><b>${pct}%</b><div><h2>${right} dari ${results.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 80 ? 'Bagus, sedikit lagi sempurna.' : 'Ulangi ronde ini, atau pelajari terlebih dahulu di mode Kartu.'}</p></div></div>
     ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="terms">${wrong.map((r) => `<li><div><span class="h">${hz(r.c)}</span><span class="p">${py(r.c.p)}</span><div class="m">${esc(r.c.m)}</div>${r.note ? `<div class="m" style="color:var(--bad)">${esc(r.note)}</div>` : ''}</div>${sayBtn(r.c.h, undefined, r.c.p)}</li>`).join('')}</ul></div>` : ''}
-    <div class="row"><button type="button" class="btn primary" id="again">Mulai ronde baru</button>${wrong.length ? '<button type="button" class="btn" id="redo">Ulangi soal yang salah</button>' : ''}<a class="btn ghost" href="#deck/${esc(d.id)}">Selesai</a></div>`;
+    <div class="row"><button type="button" class="btn primary" id="again">Mulai ronde baru</button>${wrong.length ? '<button type="button" class="btn" id="redo">Ulangi soal yang salah</button>' : ''}<a class="btn ghost" href="${fromChapter || `#deck/${esc(d.id)}`}">Selesai</a></div>`;
   $('#again').addEventListener('click', () => again());
   $('#redo')?.addEventListener('click', () => again(wrong.map((r) => r.c)));
   $('#again').focus();
@@ -2067,7 +2079,7 @@ function reviewView(d) {
     const tomorrow = source.filter((c) => !isNew(c) && c.due < Date.now() + 2 * 86400000 && c.due > Date.now()).length;
     $('#stage').innerHTML = `<div class="empty"><div class="tzg"><span class="t3">好</span></div><h2>${doneCount ? `${doneCount} kartu selesai diulas` : 'Tidak ada yang perlu diulas'}</h2>
       <p class="muted">${tomorrow ? `${tomorrow} kartu dijadwalkan dalam 1–2 hari ke depan.` : 'Tambahkan kartu baru atau ubah batas kartu baru per sesi di Pengaturan.'}</p>
-      <a class="btn primary" href="${d ? `#deck/${esc(d.id)}` : '#'}">Selesai</a></div>`;
+      <a class="btn primary" href="${fromChapter || (d ? `#deck/${esc(d.id)}` : '#')}">Selesai</a></div>`;
   };
   app.innerHTML = `${top(d ? d.title : 'Semua set', { kicker: 'Ulasan', back: d ? `#deck/${d.id}` : '#' })}<div class="page study" id="stage"></div>`;
   const keys = (e) => {
@@ -2141,6 +2153,15 @@ function syncDecks({ quiet = true } = {}) {
   return syncing;
 }
 
+/** Puts a set of the library in the app; how many cards came with it, 0 when it was there already. */
+async function addSet(e) {
+  const deck = deckFromFile(await fetchSet(e));
+  if (S.decks.some((d) => d.src === e.id)) return 0;
+  S.decks.push(deck);
+  S.removed = S.removed.filter((x) => x !== e.id);
+  return deck.cards.length;
+}
+
 let libOpenNow = new Set();
 /** Pustaka: one collapsible group per level, compact rows like Quizlet. Groups start closed on every visit;
  * `keep` (a redraw after adding a set) keeps the open group open. */
@@ -2185,18 +2206,11 @@ function libraryView(_, __, keep = false) {
       $$('details[data-group][open]').forEach((o) => { if (o !== el) o.open = false; });
     } else libOpenNow.delete(el.dataset.group);
   }));
-  const addOne = async (e) => {
-    const deck = deckFromFile(await fetchSet(e));
-    if (S.decks.some((d) => d.src === e.id)) return 0;
-    S.decks.push(deck);
-    S.removed = S.removed.filter((x) => x !== e.id);
-    return deck.cards.length;
-  };
   $$('[data-add]').forEach((b) => b.addEventListener('click', async () => {
     const e = S.library.find((x) => x.id === b.dataset.add);
     b.disabled = true; b.textContent = 'Mengunduh…';
     try {
-      const n = await addOne(e);
+      const n = await addSet(e);
       save();
       wordsChanged();
       toast(`${e.title} berhasil ditambahkan (${n} kartu).`);
@@ -2210,7 +2224,7 @@ function libraryView(_, __, keep = false) {
     const queue = [...todo];
     const worker = async () => {
       for (let e = queue.shift(); e; e = queue.shift()) {
-        try { cards += await addOne(e); } catch (err) { failed++; }
+        try { cards += await addSet(e); } catch (err) { failed++; }
         done++;
         b.textContent = `Mengunduh ${done}/${todo.length}…`;
       }
@@ -2522,31 +2536,34 @@ function readView(_, rawId) {
   });
 }
 
+/**
+ * The words of a text to read and tap, with pinyin above them. Punctuation sticks to its word, so a line
+ * never starts with "，" or ends with "“". `keys` are the numbers of the words to mark; `tint` colours the pinyin too.
+ */
+function readWords(toks, { showPy = S.set.readPy !== false, keys = [], tint = false } = {}) {
+  const out = []; let lead = '';
+  toks.forEach(([w, pin], k) => {
+    if (pin && isHan(w)) {
+      const inner = hz({ h: w, p: pin });
+      const b = `<button type="button" class="w" data-w="${esc(w)}" data-p="${esc(pin)}">${showPy ? `<ruby>${inner}<rt><span>${tint ? py(pin) : esc(pin)}</span></rt></ruby>` : inner}</button>`;
+      out.push(lead + (keys.includes(k) ? `<mark class="gk">${b}</mark>` : b)); lead = '';
+      return;
+    }
+    const close = w.match(/^[，。！？：；、”’）》…—.,!?:;)\s]+/u)?.[0] || '';
+    if (close && out.length) out[out.length - 1] += esc(close);
+    const rest = w.slice(close.length);
+    if (rest) lead += esc(rest);
+  });
+  if (lead) out.push(lead);
+  return out.map((g) => `<span class="wg">${g}</span>`).join('');
+}
+
 function renderRead(p, all) {
   const lvAll = all.filter((x) => x.lv === p.lv);
   const order = [...lvAll.filter((x) => x.bab).sort((a, b) => a.id.localeCompare(b.id)), ...lvAll.filter((x) => !x.bab)];
   const next = p.own ? null : order[order.findIndex((x) => x.id === p.id) + 1] || all.find((x) => x.lv === p.lv + 1 && x.bab) || all.find((x) => x.lv === p.lv + 1);
   const qs = p.q.map((q) => ({ ...q, order: shuffle(q.o.map((_, k) => k)) }));
   const answers = [];
-  const word = ([w, pin]) => {
-    if (!pin || !/\p{Script=Han}/u.test(w)) return esc(w);
-    const inner = hz({ h: w, p: pin });
-    return `<button type="button" class="w" data-w="${esc(w)}" data-p="${esc(pin)}">${S.set.readPy !== false ? `<ruby>${inner}<rt><span>${esc(pin)}</span></rt></ruby>` : inner}</button>`;
-  };
-  // Punctuation sticks to its word so a line never starts with "，" or ends with "“".
-  const groups = (toks) => {
-    const out = []; let lead = '';
-    toks.forEach((t) => {
-      const isWord = t[1] && /\p{Script=Han}/u.test(t[0]);
-      if (isWord) { out.push(lead + word(t)); lead = ''; return; }
-      const close = t[0].match(/^[，。！？：；、”’）》…—.,!?:;)\s]+/u)?.[0] || '';
-      if (close && out.length) out[out.length - 1] += esc(close);
-      const rest = t[0].slice(close.length);
-      if (rest) lead += esc(rest);
-    });
-    if (lead) out.push(lead);
-    return out.map((g) => `<span class="wg">${g}</span>`).join('');
-  };
   // Words of this passage's own level, plus its glossary: the "new words" of the text.
   const vocab = () => {
     const seen = new Map();
@@ -2560,7 +2577,7 @@ function renderRead(p, all) {
   };
   const draw = () => {
     const tr = S.set.readTr === true;
-    const text = p.ps.map((para) => `<p class="rp">${para.map((s) => `<span class="rs">${groups(s[1])}</span>`).join('')}${sayBtn(para.map((s) => s[0]).join(''), 'icon plain rsay')}</p>${tr && para.some((s) => s[2]) ? `<p class="rtr">${esc(para.map((s) => s[2]).filter(Boolean).join(' '))}</p>` : ''}`).join('');
+    const text = p.ps.map((para) => `<p class="rp">${para.map((s) => `<span class="rs">${readWords(s[1])}</span>`).join('')}${sayBtn(para.map((s) => s[0]).join(''), 'icon plain rsay')}</p>${tr && para.some((s) => s[2]) ? `<p class="rtr">${esc(para.map((s) => s[2]).filter(Boolean).join(' '))}</p>` : ''}`).join('');
     const v = vocab();
     const log = readLog()[p.id];
     app.innerHTML = `${top(p.t, { back: p.own ? '#read/saya' : `#read/${p.lv}`, kicker: p.own ? 'Bacaan saya' : p.bab ? `HSK ${p.lv} · ${p.bt.replace(/:.*/, '')} · ${p.ti}` : `HSK ${p.lv} · ${p.ti}` })}
@@ -2624,7 +2641,7 @@ async function loadGrammar() {
 const gramLog = () => S.grams || (S.grams = {});
 const gramLv = (raw) => Math.min(6, Math.max(1, Number(raw) || S.set.gramLv || 1));
 /** Text with hanzi runs set in the hanzi font (explanations mix Indonesian and hanzi). */
-const mixHz = (t) => esc(t).replace(/[\p{Script=Han}…＋]+/gu, (m) => `<span class="hz" lang="zh-CN">${zh(m)}</span>`);
+const mixHz = (t) => esc(t).replace(/…*[\p{Script=Han}＋][\p{Script=Han}…＋]*/gu, (m) => `<span class="hz" lang="zh-CN">${zh(m)}</span>`);
 /** An example: tappable words with pinyin, the key words marked. */
 function gramEx(ex) {
   const [, words, , keys] = ex;
@@ -2692,6 +2709,14 @@ function gramPointView(_, rawId) {
   });
 }
 
+/** An example with a gap for each run of its key words; `filled`: with the answer in them (太…了 fills two). */
+function gapHtml(ex, filled = false) {
+  const parts = ex[4].split('…');
+  let n = 0;
+  return gapWords(ex).map((w) => (w.gap ? `<span class="gap">${filled ? esc(zh(parts[n++] || '')) : '＿＿'}</span>`
+    : isWord([w[0]]) ? `<ruby>${esc(zh(w[0], w[1]))}<rt><span>${esc(w[1])}</span></rt></ruby>` : esc(w[0]))).join('');
+}
+
 function gramQuizView(_, raw) {
   const lv = gramLv(raw);
   app.innerHTML = `${top('Latihan tata bahasa', { kicker: `HSK ${lv}`, back: `#tb/${lv}` })}<div class="page study"><div id="stage"><p class="muted">Memuat soal…</p></div></div>`;
@@ -2716,10 +2741,9 @@ function gramQuizView(_, raw) {
       let picked = null;
       const draw = () => {
         const right = results.filter((r) => r.ok).length;
-        const sent = gapWords(q.ex).map((w) => (w.gap ? `<span class="gap">${picked === null ? '＿＿' : esc(q.ex[4])}</span>` : isWord([w[0]]) ? `<ruby>${esc(zh(w[0], w[1]))}<rt><span>${esc(w[1])}</span></rt></ruby>` : esc(w[0]))).join('');
         $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
           <div class="prompt"><span class="label">Pilih kata yang tepat untuk mengisi bagian yang kosong:</span>
-            <p class="sent hz gq" lang="zh-CN">${sent}</p><p class="trq">${esc(q.ex[2])}</p></div>
+            <p class="sent hz gq" lang="zh-CN">${gapHtml(q.ex, picked !== null)}</p><p class="trq">${esc(q.ex[2])}</p></div>
           <div class="opts">${q.opts.map((o, k) => `<button type="button" class="opt${picked !== null && o === q.ex[4] ? ' right' : ''}${picked === k && o !== q.ex[4] ? ' wrong' : ''}" data-k="${k}" ${picked !== null ? 'disabled' : ''}><kbd>${k + 1}</kbd><span class="hz">${esc(zh(o))}</span></button>`).join('')}</div>
           <div id="fb">${picked !== null ? `<div class="feedback ${q.opts[picked] === q.ex[4] ? 'ok' : 'bad'}">${q.opts[picked] === q.ex[4] ? 'Benar!' : `Belum tepat. Jawabannya <span class="hz">${esc(zh(q.ex[4]))}</span>.`}</div>${sentAnswer(s)}
             <p class="gfrom">Pola: <a href="#tbp/${esc(q.p.id)}"><span class="hz">${esc(zh(q.p.t))}</span> · ${mixHz(q.p.ti)}</a></p>
@@ -3257,10 +3281,11 @@ function charReadings(ch) {
   }
   return [...(CHAR_PY.get(ch) || [])];
 }
-const hearErr = (e) => (e?.message === 'denied' ? 'Izin mikrofon ditolak. Izinkan di pengaturan perangkat untuk menjawab dengan suara.'
-  : e?.message === 'unavailable' ? 'Pengenal suara tidak tersedia di perangkat ini. Susun dengan ubin saja.'
+/** What went wrong while listening; `other` is what the learner can do instead on this screen. */
+const hearErr = (e, other = 'susun dengan ubin') => (e?.message === 'denied' ? 'Izin mikrofon ditolak. Izinkan di pengaturan perangkat untuk menjawab dengan suara.'
+  : e?.message === 'unavailable' ? `Pengenal suara tidak tersedia di perangkat ini. Silakan ${other}.`
     : e?.message === 'no-speech' ? 'Tidak ada suara yang terdengar. Coba lagi.'
-      : e?.message === 'network' ? 'Pengenal suara butuh koneksi internet.' : 'Suara belum bisa dikenali. Coba lagi, atau susun dengan ubin.');
+      : e?.message === 'network' ? 'Pengenal suara butuh koneksi internet.' : `Suara belum bisa dikenali. Coba lagi, atau ${other}.`);
 
 /** A drill tile in the chosen script: each joined word converted on its own pinyin. */
 const tileHz = (t) => t.parts.map(([w, p]) => zh(w, p)).join('');
@@ -3268,14 +3293,77 @@ const tileHz = (t) => t.parts.map(([w, p]) => zh(w, p)).join('');
 /** A built reading chapter by id (b3-01, h1-02), if `raw` names one. */
 const chapterOf = (raw) => (/^[a-z]\d-\d+$/.test(raw || '') ? (READINGS || []).find((p) => p.id === raw) || { id: raw, lv: Number(raw[1]) } : null);
 
+/**
+ * One sentence to put in order, with tiles or aloud, drawn in #stage. `head()` is the progress above it;
+ * `mark(ok)` is called once it is answered (and again with true when the learner counts an order of their
+ * own as right), `next()` after Lanjut.
+ */
+function askOrder(s, { head, mark, next }) {
+  const stage = $('#stage');
+  const tiles = tilesFor(s.words);
+  const answers = answersOf(s.words);
+  const others = answers.slice(1);
+  const picked = [];
+  let verdict = null; // null while answering, then { ok }
+  let listening = false; let heard = ''; // answering aloud: listening now, and the last miss
+  let over = false; // Lanjut was pressed
+  const draw = () => {
+    const full = picked.length === tiles.length;
+    stage.innerHTML = `${head()}<div class="q">
+      <div class="prompt"><span class="label">Susun kata-kata ini menjadi kalimat yang berarti:</span><p class="trq">${esc(s.tr)}</p></div>
+      <div class="build${verdict ? (verdict.ok ? ' ok' : ' bad') : ''}" id="build" aria-label="Kalimat Anda">${verdict?.said ? `<span class="hz" lang="zh-CN" style="font-size:22px">${esc(zh(verdict.said))}</span>` : picked.length ? picked.map((k, j) => `<button type="button" class="wtile hz" data-j="${j}" ${verdict ? 'disabled' : ''}>${esc(tileHz(tiles[k]))}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
+      ${verdict ? '' : `<div class="bank">${tiles.map((t, k) => `<button type="button" class="wtile hz" data-k="${k}" ${picked.includes(k) ? 'disabled' : ''}>${esc(tileHz(t))}</button>`).join('')}</div>
+      <div class="row"><button type="button" class="btn primary grow" id="check" ${full ? '' : 'disabled'}>Periksa</button>${canHear() ? `<button type="button" class="btn${listening ? ' recording' : ''}" id="speak" aria-pressed="${listening}" aria-label="${listening ? 'Berhenti mendengarkan' : 'Jawab dengan suara'}">${icon('mic')}</button>` : ''}<button type="button" class="btn ghost" id="idk">Tidak tahu</button></div>
+      ${listening ? '<p class="muted" style="margin:8px 0 0">Mendengarkan… ucapkan kalimatnya dalam bahasa Mandarin.</p>' : heard ? `<p class="muted" style="margin:8px 0 0">Terdengar: <span class="hz" lang="zh-CN">${esc(heard)}</span>. Belum cocok. Coba ucapkan lagi, atau susun dengan ubin.</p>` : ''}`}
+      <div id="fb">${verdict ? `<div class="feedback ${verdict.ok ? 'ok' : 'bad'}">${verdict.own ? 'Dihitung benar atas penilaian Anda. Urutan di bacaan:' : verdict.ok ? (verdict.alt ? 'Benar! Urutan Anda juga tepat. Urutan di bacaan:' : 'Benar!') : 'Belum tepat. Urutan yang benar:'}</div>${sentAnswer(s)}
+        ${!verdict.ok && others.length ? `<p class="muted" style="margin:8px 0 0">Juga benar: <span class="hz" lang="zh-CN">${others.map((o) => esc(zh(o))).join(' · ')}</span></p>` : ''}
+        <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button>${!verdict.ok && verdict.tried ? '<button type="button" class="btn ghost" id="mine">Jawaban saya juga benar</button>' : ''}</div>` : ''}</div></div>`;
+    $$('#stage .bank .wtile').forEach((b) => b.addEventListener('click', () => { picked.push(Number(b.dataset.k)); draw(); }));
+    $$('#build .wtile').forEach((b) => b.addEventListener('click', () => { picked.splice(Number(b.dataset.j), 1); draw(); }));
+    const finish = (ok, said) => {
+      verdict = { ok, tried: !!said, alt: ok && said !== answers[0] };
+      mark(ok);
+      studied(ok ? 1 : 0, 1); save();
+      draw();
+    };
+    $('#check')?.addEventListener('click', () => { const said = picked.map((k) => tiles[k].w); finish(orderOk(said, s.words), said.join('')); });
+    $('#idk')?.addEventListener('click', () => finish(false));
+    $('#speak')?.addEventListener('click', async () => {
+      if (listening) { hearStop?.(); return; }
+      listening = true; heard = ''; draw();
+      const waits = () => !verdict && !over && stage.isConnected; // still this question, on this screen
+      try {
+        const guesses = await hearZh();
+        await dictReady; // homophones are checked against the dictionary
+        listening = false;
+        if (!waits()) return;
+        const said = guesses.map((g) => spokenMatch(g, s.words, charReadings)).find(Boolean);
+        if (said) { finish(true, said); verdict.said = said; draw(); return; }
+        heard = heardHan(guesses[0] || '');
+        if (!heard) toast(hearErr({ message: 'no-speech' }));
+      } catch (e) { listening = false; if (waits()) toast(hearErr(e)); }
+      if (waits()) draw();
+    });
+    // The app knows only the common other orders; a learner sure of another one can count it.
+    $('#mine')?.addEventListener('click', () => {
+      verdict = { ok: true, own: true };
+      mark(true);
+      const row = S.log?.[localDay()]; if (row) row[1]++;
+      save(); draw();
+    });
+    $('#cont')?.addEventListener('click', () => { over = true; hearStop?.(); next(); });
+    if (verdict) { $('#cont').focus(); if (verdict.ok) saySentence(s.zh, s.words); }
+  };
+  draw();
+}
+
 function susunView(_, raw) {
   // #susun/3 drills HSK 3; #susun/b3-01 drills only the sentences of that reading chapter.
   const ch = chapterOf(raw);
   const lv = ch ? Math.min(6, Math.max(1, ch.lv || 1)) : practLv(raw);
   const back = ch ? `#readp/${raw}` : `#latihan/${lv}`;
   app.innerHTML = `${top('Susun kalimat', { kicker: ch?.t ? `HSK ${lv} · ${zh(ch.t)}` : `HSK ${lv}`, back })}<div class="page study"><div id="stage"><p class="muted">Memuat kalimat…</p></div></div>`;
-  // Homophones are checked against the dictionary: load it now, not when the learner speaks.
-  const dictLoad = DICT || !canHear() ? null : loadDict();
+  cleanup = () => hearStop?.();
   withSentences(lv, raw, 'susun', (list) => {
     const t = ch && READINGS.find((p) => p.id === raw)?.t;
     if (t) $('header.top h1').innerHTML = `<small>${esc(`HSK ${lv} · ${zh(t)}`)}</small>Susun kalimat`;
@@ -3284,60 +3372,11 @@ function susunView(_, raw) {
     const ask1 = () => {
       if (i >= qs.length) { sentDone(results, start, back); return; }
       const s = qs[i];
-      const tiles = tilesFor(s.words);
-      const answers = answersOf(s.words);
-      const others = answers.slice(1);
-      const picked = [];
-      let verdict = null; // null while answering, then { ok }
-      let listening = false; let heard = ''; // answering aloud: listening now, and the last miss
-      const draw = () => {
-        const right = results.filter((r) => r.ok).length;
-        const full = picked.length === tiles.length;
-        $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
-          <div class="prompt"><span class="label">Susun kata-kata ini menjadi kalimat yang berarti:</span><p class="trq">${esc(s.tr)}</p></div>
-          <div class="build${verdict ? (verdict.ok ? ' ok' : ' bad') : ''}" id="build" aria-label="Kalimat Anda">${verdict?.said ? `<span class="hz" lang="zh-CN" style="font-size:22px">${esc(zh(verdict.said))}</span>` : picked.length ? picked.map((k, j) => `<button type="button" class="wtile hz" data-j="${j}" ${verdict ? 'disabled' : ''}>${esc(tileHz(tiles[k]))}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
-          ${verdict ? '' : `<div class="bank">${tiles.map((t, k) => `<button type="button" class="wtile hz" data-k="${k}" ${picked.includes(k) ? 'disabled' : ''}>${esc(tileHz(t))}</button>`).join('')}</div>
-          <div class="row"><button type="button" class="btn primary grow" id="check" ${full ? '' : 'disabled'}>Periksa</button>${canHear() ? `<button type="button" class="btn${listening ? ' recording' : ''}" id="speak" aria-pressed="${listening}" aria-label="${listening ? 'Berhenti mendengarkan' : 'Jawab dengan suara'}">${icon('mic')}</button>` : ''}<button type="button" class="btn ghost" id="idk">Tidak tahu</button></div>
-          ${listening ? '<p class="muted" style="margin:8px 0 0">Mendengarkan… ucapkan kalimatnya dalam bahasa Mandarin.</p>' : heard ? `<p class="muted" style="margin:8px 0 0">Terdengar: <span class="hz" lang="zh-CN">${esc(heard)}</span>. Belum cocok. Coba ucapkan lagi, atau susun dengan ubin.</p>` : ''}`}
-          <div id="fb">${verdict ? `<div class="feedback ${verdict.ok ? 'ok' : 'bad'}">${verdict.own ? 'Dihitung benar atas penilaian Anda. Urutan di bacaan:' : verdict.ok ? (verdict.alt ? 'Benar! Urutan Anda juga tepat. Urutan di bacaan:' : 'Benar!') : 'Belum tepat. Urutan yang benar:'}</div>${sentAnswer(s)}
-            ${!verdict.ok && others.length ? `<p class="muted" style="margin:8px 0 0">Juga benar: <span class="hz" lang="zh-CN">${others.map((o) => esc(zh(o))).join(' · ')}</span></p>` : ''}
-            <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button>${!verdict.ok && verdict.tried ? '<button type="button" class="btn ghost" id="mine">Jawaban saya juga benar</button>' : ''}</div>` : ''}</div></div>`;
-        $$('#stage .bank .wtile').forEach((b) => b.addEventListener('click', () => { picked.push(Number(b.dataset.k)); draw(); }));
-        $$('#build .wtile').forEach((b) => b.addEventListener('click', () => { picked.splice(Number(b.dataset.j), 1); draw(); }));
-        const finish = (ok, said) => {
-          verdict = { ok, tried: !!said, alt: ok && said !== answers[0] };
-          results.push({ s, ok });
-          studied(ok ? 1 : 0, 1); save();
-          draw();
-        };
-        $('#check')?.addEventListener('click', () => { const said = picked.map((k) => tiles[k].w); finish(orderOk(said, s.words), said.join('')); });
-        $('#idk')?.addEventListener('click', () => finish(false));
-        $('#speak')?.addEventListener('click', async () => {
-          if (listening) { hearStop?.(); return; }
-          listening = true; heard = ''; draw();
-          try {
-            const guesses = await hearZh();
-            await dictLoad;
-            if (verdict || qs[i] !== s) return;
-            const said = guesses.map((g) => spokenMatch(g, s.words, charReadings)).find(Boolean);
-            listening = false;
-            if (said) { finish(true, said); verdict.said = said; draw(); return; }
-            heard = heardHan(guesses[0] || '');
-            if (!heard) toast(hearErr({ message: 'no-speech' }));
-          } catch (e) { listening = false; toast(hearErr(e)); }
-          if (!verdict && qs[i] === s) draw();
-        });
-        // The app knows only the common other orders; a learner sure of another one can count it.
-        $('#mine')?.addEventListener('click', () => {
-          verdict = { ok: true, own: true };
-          results[results.length - 1].ok = true;
-          const row = S.log?.[localDay()]; if (row) row[1]++;
-          save(); draw();
-        });
-        $('#cont')?.addEventListener('click', () => { hearStop?.(); i++; ask1(); });
-        if (verdict) { $('#cont').focus(); if (verdict.ok) saySentence(s.zh, s.words); }
-      };
-      draw();
+      askOrder(s, {
+        head: () => drillHead(i, qs.length, results.filter((r) => r.ok).length),
+        mark: (ok) => { results[i] = { s, ok }; },
+        next: () => { i++; ask1(); },
+      });
     };
     start();
   }, ch ? raw : '');
@@ -4059,10 +4098,483 @@ function mockView(_, raw) {
   }
 }
 
+/* ---------- belajar per bab: a chapter in five steps (lib/lesson.js) ---------- */
+
+// web/lessons.json is built by scripts/bab.py: for each chapter the situation of its story, who speaks in
+// it, and the grammar it brings, with a short explanation and questions. The story is in readings.json, the
+// words are the cards of the chapter's set, and what is finished is kept in S.path.
+let LESSONS = null;
+async function loadLessons() {
+  if (!LESSONS) { try { const r = await fetch('lessons.json'); if (r.ok) LESSONS = await r.json(); } catch (e) { /* offline: tried again the next time */ } }
+  return LESSONS || [];
+}
+const STEP = { kata: ['Kata baru', 'cards'], cerita: ['Cerita', 'read'], tata: ['Tata bahasa', 'learn'], kalimat: ['Kalimat', 'mic'], tes: ['Tes bab', 'test'] };
+const LESSON_FAIL = '<p class="muted">Bab ini belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>';
+const pathLog = () => S.path || (S.path = {});
+const lessonSet = (ch) => S.decks.find((d) => d.src === ch.id);
+/** The cards a chapter teaches: those that came with its set, not the ones the learner added to it. */
+const lessonCards = (ch) => { const all = lessonSet(ch)?.cards || []; const own = all.filter((c) => c.src); return own.length ? own : all; };
+const lessonSteps = (ch) => stepsDone(ch, pathLog()[ch.id], lessonCards(ch), Boolean(readLog()[ch.r]));
+const lessonPassed = (ch) => Boolean(pathLog()[ch.id]?.d);
+/** Is this set of the library one of the chapters? So far those of HSK 1. */
+const inPath = (src) => /^hsk1-\d\d$/.test(src || '');
+
+/** Whether the home page shows the chapter to go on with: for someone who learns HSK 1, until every chapter is finished. */
+const onPath = () => (Object.keys(pathLog()).length > 0 || S.decks.some((d) => inPath(d.src)))
+  && !(LESSONS && !currentChapter(LESSONS, pathLog()));
+function pathRow() {
+  const ch = LESSONS && currentChapter(LESSONS, pathLog());
+  const step = ch && STEPS[lessonSteps(ch).indexOf(false)];
+  return `<a class="folder pathrow" id="pathrow" href="#bab/1"><span class="cno now" aria-hidden="true">${ch ? ch.n : icon('path')}</span>
+    <span><b>Belajar per bab</b><small>${ch ? `Bab ${ch.n}: ${esc(ch.t)}${step ? ` · ${STEP[step][0]}` : ''}` : 'HSK 1: kata, cerita, tata bahasa, dan tes'}</small></span>${icon('right')}</a>`;
+}
+
+/** #bab/1 lists the chapters of HSK 1, #bab/hsk1-03 is the page of one chapter. */
+function babView(_, raw = '') {
+  const here = location.hash;
+  const one = /^hsk\d-\d\d$/.test(raw);
+  const draw = (all) => {
+    const ch = one && all.find((c) => c.id === raw);
+    if (ch) chapterView(ch, all); else if (one) location.replace('#bab/1'); else pathView(all);
+  };
+  if (LESSONS) { draw(LESSONS); return; }
+  app.innerHTML = `${top('Belajar per bab', { kicker: 'HSK 1', back: one ? '#bab/1' : '#' })}<div class="page"><p class="muted">Memuat bab…</p></div>`;
+  loadLessons().then((all) => {
+    if (location.hash !== here) return;
+    if (all.length) draw(all); else $('.page').innerHTML = LESSON_FAIL;
+  });
+}
+
+function pathView(all) {
+  const now = currentChapter(all, pathLog());
+  const passed = all.filter(lessonPassed).length;
+  const learned = all.flatMap(lessonCards).filter(known).length;
+  const item = (ch) => {
+    const steps = lessonSteps(ch).map((x) => x || lessonPassed(ch));
+    const cur = ch === now;
+    const next = STEPS[steps.indexOf(false)];
+    const n = steps.filter(Boolean).length;
+    return `<li class="${lessonPassed(ch) ? 'done' : cur ? 'cur' : ''}"><span class="cno${cur ? ' now' : ''}" aria-hidden="true">${lessonPassed(ch) ? icon('check') : ch.n}</span>
+      <div class="chap"><a href="#bab/${ch.id}"${cur ? ' aria-current="step"' : ''}><b><span class="vh">Bab ${ch.n}: </span>${esc(ch.t)}</b><span class="hz" lang="zh-CN">${esc(zh(ch.rt))}</span><small> · ${ch.w} kata</small></a>
+        ${n || cur ? `<div class="dots" role="img" aria-label="${n} dari ${STEPS.length} langkah selesai">${steps.map((x, k) => `<i class="${x ? 'ok' : cur && STEPS[k] === next ? 'now' : ''}"></i>`).join('')}</div>` : ''}
+        ${cur ? `<a class="btn primary wide" href="#langkah/${ch.id}-${next}">${n ? 'Lanjutkan' : 'Mulai'}: ${STEP[next][0]}</a>` : ''}</div></li>`;
+  };
+  app.innerHTML = `${top('Belajar per bab', { kicker: 'HSK 1' })}<div class="page">
+    <p class="psum"><span><b>${passed} dari ${all.length} bab</b> selesai</span><span>${learned} kata dipelajari</span></p>
+    <div class="progress"><i style="width:${(passed / all.length) * 100}%"></i></div>
+    <ol class="path">${all.map(item).join('')}</ol></div>`;
+  // A first look at the list shows the chapter to go on with; coming back restores where it was scrolled.
+  const cur = $('.path .cur');
+  if (cur && !scrollAt.has(entry) && cur.getBoundingClientRect().bottom > innerHeight - 16) cur.scrollIntoView({ block: 'center' });
+}
+
+const andList = (a) => (a.length < 3 ? a.join(' dan ') : `${a.slice(0, -1).join(', ')}, dan ${a[a.length - 1]}`);
+
+function chapterView(ch, all) {
+  const p = pathLog()[ch.id] || {};
+  const d = lessonSet(ch);
+  const words = lessonCards(ch).length || ch.w; const parts = partCount(words);
+  const steps = lessonSteps(ch);
+  const now = lessonPassed(ch) ? '' : STEPS[steps.indexOf(false)];
+  const after = all[all.indexOf(ch) + 1];
+  const about = {
+    kata: `${words} kata${parts > 1 && !steps[0] ? ` · ${p.w ? `bagian ${Math.min(p.w + 1, parts)} dari ${parts}` : `${parts} bagian`}` : ''}`,
+    cerita: 'Dengar, baca, lalu jawab soal',
+    tata: `${andList(ch.g.map((g) => g.w))} dari cerita ini`,
+    kalimat: 'Susun, lalu ucapkan',
+    tes: p.t ? `Nilai terbaik ${p.t}%` : 'Kata, cerita, dan tata bahasa',
+  };
+  const go = now ? [`#langkah/${ch.id}-${now}`, `${steps.some(Boolean) ? 'Lanjutkan' : 'Mulai'}: ${STEP[now][0]}`] : after && [`#bab/${after.id}`, `Bab berikutnya: ${after.t}`];
+  const chip = ([mode, ic, label]) => `<a class="chip" href="#${mode}/${esc(d.id)}">${icon(ic)} ${label}</a>`;
+  app.innerHTML = `${top(ch.t, { kicker: `HSK ${ch.lv} · Bab ${ch.n}`, back: '#bab/1' })}<div class="page">
+    <section class="scene"><span class="hz" lang="zh-CN">${esc(zh(ch.rt))}</span><b>${esc(ch.ri)}</b><p>${esc(ch.sit)}</p></section>
+    <ol class="psteps">${STEPS.map((k, i) => `<li><a class="${k === now ? 'cur' : ''}" href="#langkah/${ch.id}-${k}"${k === now ? ' aria-current="step"' : ''}><span class="ic">${icon(STEP[k][1])}</span>
+      <span><b>${STEP[k][0]}</b><small>${mixHz(about[k])}</small></span><span class="st">${steps[i] ? `${icon('check')}<span class="vh">Selesai</span>` : k === now ? 'Sekarang' : ''}</span></a></li>`).join('')}</ol>
+    ${go ? `<a class="btn primary wide" href="${go[0]}">${esc(go[1])}</a>` : ''}
+    ${d?.cards.length ? `<h2 class="sub">Latihan lain</h2><div class="tools more">${[['flash', 'cards', 'Kartu'], ['listen', 'ear', 'Dengar'], ['tones', 'tone', 'Nada'], ['write', 'pen', 'Tulis'], ['match', 'match', 'Cocokkan'], ['review', 'review', 'Ulasan']].map(chip).join('')}</div>` : ''}</div>`;
+}
+
+/**
+ * What a step works with: the chapter, its story in lines and in sentences, and the cards of its set. With
+ * `words` the set is added when it is not in the app yet, as the words are learned as its cards.
+ */
+async function openLesson(id, words) {
+  const [all, reads] = await Promise.all([loadLessons(), loadReadings()]);
+  const ch = all.find((c) => c.id === id);
+  const story = ch && reads.find((p) => p.id === ch.r);
+  if (!story) return null;
+  if (words && !lessonSet(ch)) {
+    const e = [...S.library, ...(S.library.length ? [] : (await getJSON('index.json')).decks)].find((x) => x.id === id);
+    const n = await addSet(e);
+    if (n) { save(); wordsChanged(); toast(`${e.title} berhasil ditambahkan (${n} kartu).`); }
+  }
+  await dictReady;
+  if (tradOn()) await loadTrad();
+  gramGlossary([story]);
+  if (lessonSet(ch)) markRecent(lessonSet(ch));
+  const lines = linesOf(story, ch.who);
+  const cards = lessonCards(ch);
+  // A short chapter takes wrong options from the chapters before it too.
+  const pool = cards.length >= 8 ? cards : [...cards, ...WORDS.filter((w) => inPath(w.deck) && w.deck < id)];
+  return { ch, all, story, lines, pieces: piecesOf(lines), cards, pool };
+}
+
+/** #langkah/hsk1-03-kata: one step of a chapter, played screen by screen. */
+function langkahView(_, raw = '') {
+  const here = location.hash;
+  const [, id, step] = /^(hsk\d-\d\d)-(\w+)$/.exec(raw) || [];
+  if (!STEP[step]) { location.replace('#bab/1'); return; }
+  app.innerHTML = `${top(STEP[step][0], { back: `#bab/${id}` })}<div class="page study"><div id="stage"><p class="muted">Memuat…</p></div></div>`;
+  openLesson(id, step === 'kata' || step === 'tes').catch(() => null).then((x) => {
+    if (location.hash !== here || !$('#stage')) return;
+    if (!x) { $('#stage').innerHTML = LESSON_FAIL; return; }
+    $('header.top h1').innerHTML = `<small>${esc(`Bab ${x.ch.n} · ${x.ch.t}`)}</small>${STEP[step][0]}`;
+    $('#stage').classList.toggle('nopy', S.set.readPy === false && ['cerita', 'tata'].includes(step));
+    $('#stage').classList.toggle('notr', S.set.babTr === false);
+    RUN[step](x);
+  });
+}
+
+/** Progress of a step: a piece for each screen, or a bar when there are many. */
+function stepHead(k, n) {
+  const bar = `role="progressbar" aria-label="Kemajuan langkah ini" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${k}"`;
+  return n <= 13 ? `<div class="psegs" ${bar}>${Array.from({ length: n }, (_, i) => `<i${i < k ? ' class="ok"' : ''}></i>`).join('')}</div>`
+    : `<div class="progress" ${bar}><i style="width:${(k / n) * 100}%"></i></div>`;
+}
+
+/**
+ * Plays the screens `qs` of a step. SCREEN[q.t](q, x) draws one; it calls x.mark(ok) when it was answered and
+ * x.next() to go on. A wrong answer comes back a few screens later when `again(q)` holds. `done(results)`
+ * draws what follows; a result is { q, ok }, and q.tries counts how often that question came back.
+ */
+function playStep(lesson, qs, { again = () => false, done }) {
+  const total = qs.reduce((n, q) => n + (q.n || 1), 0);
+  const queue = [...qs]; const results = [];
+  let passed = 0; let cur = null;
+  const next = () => {
+    if (cur) {
+      const { q, ok } = cur;
+      results.push(cur);
+      if (ok === false && again(q)) {
+        const speaking = queue.findIndex((o) => o.t === 'ucap'); // saying the sentences stays last
+        queue.splice(Math.min(4, speaking < 0 ? queue.length : speaking), 0, { ...q, tries: (q.tries || 0) + 1 });
+      } else passed += q.n || 1;
+    }
+    stopSpeech();
+    dropRec();
+    window.scrollTo(0, 0);
+    requestAnimationFrame(() => window.scrollTo(0, 0)); // again: a page that was still gliding to a new line keeps a few pixels of it
+    if (!queue.length) { cur = null; guard = null; done(results); return; }
+    cur = { q: queue.shift() };
+    SCREEN[cur.q.t](cur.q, x);
+  };
+  const x = {
+    ...lesson, next,
+    mark: (ok) => { cur.ok = ok; },
+    head: (extra = 0) => stepHead(passed + extra, total),
+    drop: (test) => { for (let k = queue.length - 1; k >= 0; k--) if (test(queue[k])) { queue.splice(k, 1); passed++; } },
+  };
+  const keys = (e) => {
+    if (e.target.closest?.('input, textarea')) return;
+    if (/^[1-4]$/.test(e.key)) $$('#stage .opt')[Number(e.key) - 1]?.click();
+    if (e.key === ' ' && $('#play') && !e.target.closest?.('button, a, summary')) { e.preventDefault(); $('#play').click(); }
+  };
+  cleanup?.(); // the part played before this one
+  document.addEventListener('keydown', keys);
+  cleanup = () => { stopSpeech(); hearStop?.(); document.removeEventListener('keydown', keys); };
+  guard = { msg: 'Keluar dari langkah ini? Langkah ini belum selesai dan nanti dimulai dari awal.', dirty: () => [...results, cur].some((r) => r && r.ok !== undefined) };
+  next();
+}
+
+/** The last screen of a step: what was reached, one way on ([label, address or function]), the way back to the chapter, and `below` them the rest. */
+function endStep(x, html, [label, to], below = '') {
+  const page = `#bab/${x.ch.id}`;
+  $('#stage').innerHTML = `${html}<div class="pend">${typeof to === 'string' ? `<a class="btn primary wide" id="go" href="${to}">${esc(label)}</a>` : `<button type="button" class="btn primary wide" id="go">${esc(label)}</button>`}
+    ${to === page ? '' : `<a class="btn ghost wide" href="${page}">Ke halaman bab</a>`}</div>${below}`;
+  // What comes next takes the place of this step, so the browser's back button does not start this one again.
+  $('#go').addEventListener('click', (e) => { if (typeof to === 'string') { e.preventDefault(); location.replace(to); } else to(); });
+  $('#go').focus({ preventScroll: true });
+}
+const stepScore = (title, text, mark = `<span class="fin">${icon('check')}</span>`) => `<div class="score">${mark}<div><h2>${esc(title)}</h2><p class="muted">${esc(text)}</p></div></div>`;
+/** After `step`: the next one that is not finished yet, or the page of the chapter. */
+function onward(ch, step) {
+  const open = STEPS.filter((_, k) => !lessonSteps(ch)[k]);
+  const next = open.find((k) => STEPS.indexOf(k) > STEPS.indexOf(step)) || open[0];
+  return next ? [`Lanjut: ${STEP[next][0]}`, `#langkah/${ch.id}-${next}`] : ['Ke halaman bab', `#bab/${ch.id}`];
+}
+/** "8 dari 9 soal langsung benar.": answers of the first try, before a question came back. */
+function firstTry(results) {
+  const asked = results.filter((r) => r.ok !== undefined && !r.q.tries);
+  return `${asked.filter((r) => r.ok).length} dari ${asked.length} soal langsung benar.`;
+}
+
+const RUN = {
+  kata(x) {
+    const { ch } = x;
+    if (!x.cards.length) { $('#stage').innerHTML = '<p class="muted">Set kata bab ini kosong. Tambahkan lagi set bab ini dari Pustaka.</p>'; return; }
+    const parts = partsOf(storyOrder(x.cards, x.story));
+    const over = lessonSteps(ch)[0]; // learned before: all parts once more, with questions only
+    const start = (k) => {
+      const cards = parts[k];
+      const sure = new Set(); // "Sudah tahu"
+      cards.forEach((c) => preloadSay(c.h, c.p));
+      playStep({ ...x, sure }, wordPlan(cards), { again: () => true, done: (results) => {
+        // From here on the words come back in Ulasan: tomorrow, or later when they were known and nothing was missed.
+        const missed = new Set(results.filter((r) => r.ok === false).map((r) => r.q.c));
+        cards.filter((c) => !c.reps).forEach((c) => Object.assign(c, schedule(c, sure.has(c) && !missed.has(c) ? 3 : 2)));
+        noteStep(pathLog(), ch.id, { w: over ? parts.length : k + 1 }); save();
+        const next = over ? (k + 1 < parts.length ? k + 1 : -1) : nextPart(parts, k + 1);
+        endStep(x, stepScore(next < 0 ? 'Kata baru selesai' : `Bagian ${k + 1} dari ${parts.length} selesai`, `${firstTry(results)} ${cards.length} kata ini akan muncul lagi di Ulasan.`),
+          next < 0 ? onward(ch, 'kata') : [`Lanjut: bagian ${next + 1}`, () => start(next)]);
+      } });
+    };
+    start(over ? 0 : Math.max(0, nextPart(parts, pathLog()[ch.id]?.w)));
+  },
+  cerita(x) {
+    const seen = lessonSteps(x.ch)[1]; // read before: every line at once
+    playStep(x, [{ t: 'baca', n: x.lines.length, seen }, ...x.story.q.map((q) => ({ t: 'paham', ...q }))], { done: (results) => {
+      const asked = results.filter((r) => r.ok !== undefined);
+      const score = asked.filter((r) => r.ok).length;
+      readLog()[x.story.id] = { at: Date.now(), score, n: asked.length };
+      noteStep(pathLog(), x.ch.id, { c: 1 }); save();
+      endStep(x, stepScore('Cerita selesai', score === asked.length ? 'Semua soal tentang cerita ini benar.' : `${score} dari ${asked.length} soal benar. Baca lagi kapan saja.`), onward(x.ch, 'cerita'));
+    } });
+  },
+  tata(x) {
+    const qs = x.ch.g.flatMap((g) => [{ t: 'tata', g }, ...g.x.map((ex) => ({ t: 'isi', ex }))]);
+    playStep(x, qs, { again: (q) => q.t === 'isi' && !q.tries, done: (results) => {
+      x.ch.g.forEach((g) => { gramLog()[g.p] ||= { at: Date.now() }; });
+      noteStep(pathLog(), x.ch.id, { g: 1 }); save();
+      endStep(x, stepScore('Tata bahasa selesai', firstTry(results)), onward(x.ch, 'tata'));
+    } });
+  },
+  kalimat(x) {
+    const { build, say: aloud } = sentenceStep(x.pieces);
+    playStep(x, [...build.map((s) => ({ t: 'susun', s })), ...aloud.map((s) => ({ t: 'ucap', s }))], { again: (q) => !q.tries, done: (results) => {
+      noteStep(pathLog(), x.ch.id, { k: 1 }); save();
+      endStep(x, stepScore('Kalimat selesai', firstTry(results)), onward(x.ch, 'kalimat'));
+    } });
+  },
+  tes(x) {
+    const { ch, all } = x;
+    playStep(x, testPlan(ch, x), { done: (results) => {
+      const right = results.filter((r) => r.ok).length;
+      const pct = Math.round((right / results.length) * 100);
+      const ok = pct >= LESSON_PASS;
+      noteStep(pathLog(), ch.id, ok ? { t: pct, d: Date.now() } : { t: pct }); save();
+      const after = all[all.indexOf(ch) + 1];
+      const wrong = results.filter((r) => !r.ok).map(({ q }) => {
+        if (q.c) return `<li><div><span class="hz" style="font-size:22px">${hz(q.c)}</span> ${py(q.c.p)}</div><div class="m">${esc(q.c.m)}</div>${sayBtn(q.c.h, 'icon plain', q.c.p)}</li>`;
+        const s = q.s || { zh: q.ex[0], words: q.ex[1], tr: q.ex[2] };
+        return `<li>${sentHtml(s.words)}<div class="m">${esc(s.tr)}</div>${sentBtn(s)}</li>`;
+      });
+      const text = `${right} dari ${results.length} soal benar.${ok ? all.every(lessonPassed) ? ` Semua ${all.length} bab HSK ${ch.lv} sudah Anda selesaikan.` : '' : ` Bab ini selesai dengan nilai ${LESSON_PASS}%.`}`;
+      endStep(x, stepScore(ok ? `Bab ${ch.n} selesai!` : 'Belum lulus', text, `<b>${pct}%</b>`),
+        !ok ? ['Coba lagi', () => RUN.tes(x)] : after ? [`Bab berikutnya: ${after.t}`, `#bab/${after.id}`] : ['Ke daftar bab', '#bab/1'],
+        wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="slist">${wrong.join('')}</ul></div>` : '');
+    } });
+  },
+};
+
+/** One line of a story: a speech bubble with who says it, or told text. */
+function lineHtml(l) {
+  const text = (s) => `<p class="rtext hz" lang="zh-CN">${readWords(s.words, { showPy: true, tint: true })}</p><p class="rtr">${esc(s.tr)}</p>`;
+  if (!l.who) return `<div class="line told"><div>${text(l)}</div>${sentBtn(l)}</div>`;
+  const { name, hz: h } = l.who;
+  const face = [...h][/^[小大老]/.test(h) ? 1 : 0]; // 小月 → 月, 王老师 → 王
+  return `${l.lead ? `<div class="line told"><div>${text(l.lead)}</div></div>` : ''}<div class="line said${h === '安妮' ? ' me' : ''}"><span class="ava hz" aria-hidden="true">${esc(zh(face))}</span>
+    <div class="bub"><b>${esc(name.charAt(0).toUpperCase() + name.slice(1))}</b>${text(l)}</div>${sentBtn(l)}</div>`;
+}
+/** A chip that shows or hides something on the screens of a step, as the setting `key` says. */
+const lessonChip = (key, label) => `<button type="button" class="chip" data-lesson="${key}" aria-pressed="${S.set[key] !== false}">${label}</button>`;
+function bindLessonChips() {
+  $$('[data-lesson]').forEach((b) => b.addEventListener('click', () => {
+    const key = b.dataset.lesson;
+    S.set[key] = S.set[key] === false; save();
+    b.setAttribute('aria-pressed', S.set[key]);
+    $('#stage').classList.toggle(key === 'readPy' ? 'nopy' : 'notr', !S.set[key]);
+  }));
+}
+
+/**
+ * A question with options: v = { body (what stands above them), opts (html), a (the number of the right one),
+ * one (a single column), bind(), mark(ok), after(ok) → [in the verdict, under it] }.
+ */
+function askOptions(x, v) {
+  $('#stage').innerHTML = `${x.head()}<div class="q">${v.body}
+    <div class="opts${v.one ? ' one' : ''}">${v.opts.map((o, k) => `<button type="button" class="opt" data-k="${k}"><kbd>${k + 1}</kbd><span>${o}</span></button>`).join('')}</div>
+    <div id="fb" aria-live="polite"></div></div>`;
+  bindLessonChips();
+  v.bind?.();
+  let done = false;
+  $$('#stage .opt').forEach((b) => b.addEventListener('click', () => {
+    if (done) return;
+    done = true;
+    const k = Number(b.dataset.k); const ok = k === v.a;
+    $$('#stage .opt').forEach((o, n) => { o.disabled = true; if (n === v.a) o.classList.add('right'); else if (n === k) o.classList.add('wrong'); });
+    x.mark(ok);
+    if (v.mark) v.mark(ok); else { studied(ok ? 1 : 0, 1); save(); }
+    const [inside = '', below = ''] = v.after(ok);
+    $('#fb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'bad'}">${ok ? 'Benar!' : 'Belum tepat.'}${inside}</div>${below}
+      <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>`;
+    $('#cont').addEventListener('click', x.next);
+    $('#cont').focus({ preventScroll: true });
+  }));
+}
+/** A word asked by its meaning ('arti'), its sound ('suara') or from its meaning ('hanzi'). */
+function askWord({ t, c, opts = null }, x) {
+  const list = opts || wordChoices(t, c, x.pool);
+  askOptions(x, {
+    body: `<div class="prompt">${t === 'arti' ? `<span class="label">Pilih artinya</span>${grid(c)}${S.set.showPy ? `<div class="pyb">${py(c.p)}</div>` : ''}${sayBtn(c.h, undefined, c.p)}`
+      : t === 'suara' ? `<span class="label">Dengarkan, lalu pilih kata yang Anda dengar</span>${playBtns(c)}`
+        : `<span class="label">Pilih hanzinya</span>${cardImg(c)}<span class="mean">${esc(c.m)}</span>`}</div>`,
+    opts: list.map((o) => (t === 'arti' ? esc(shortMeaning(o.m)) : `<span class="hz">${t === 'suara' ? esc(zh(o.h, o.p)) : hz(o)}</span>`)),
+    a: list.indexOf(c),
+    bind: () => { if (t === 'suara') { bindPlay(c); say(c.h, c.p); } },
+    mark: (ok) => { if (ok && !c.lv) c.lv = 1; drillMark(c, ok); },
+    after: () => { say(c.h, c.p); return [`<span class="ans"><span class="hz" style="font-size:22px">${hz(c)}</span> ${py(c.p)}: ${esc(c.m)}</span>`]; },
+  });
+}
+
+const SCREEN = {
+  baru({ c }, x) {
+    const ex = String(c.ex || '').match(EX_HANZI)?.[1];
+    $('#stage').innerHTML = `${x.head()}<div class="q"><div class="prompt"><span class="label">Kata baru</span>${grid(c)}<div class="pyb">${py(c.p)}</div>${sayBtn(c.h, undefined, c.p)}${cardImg(c)}<span class="mean">${esc(c.m)}</span></div>
+      ${ex ? `<section class="from"><div class="k"><span>Contoh</span>${sayBtn(ex)}</div><div class="ex">${exHtml(c.ex)}</div></section>` : ''}</div>
+      <div id="fb" class="still"><div class="row"><button type="button" class="btn primary grow" id="cont">Lanjut</button><button type="button" class="btn ghost" id="sure">Sudah tahu</button></div></div>`;
+    say(c.h, c.p);
+    $('#cont').addEventListener('click', x.next);
+    // Known already: only asked at the end, with the others.
+    $('#sure').addEventListener('click', () => { x.sure.add(c); x.drop((q) => q.c === c && q.t !== 'hanzi'); x.next(); });
+    $('#cont').focus({ preventScroll: true });
+  },
+  arti: askWord, suara: askWord, hanzi: askWord,
+  /** The story, line by line with its sound; all at once when it was read before. */
+  baca({ seen }, x) {
+    const { lines } = x;
+    let n = seen ? lines.length : 1;
+    const label = () => (n < lines.length ? 'Lanjut' : 'Lanjut ke soal');
+    const speak1 = (l) => (l.lead ? saySentence(l.lead.zh + l.zh, [...l.lead.words, ...l.words]) : saySentence(l.zh, l.words));
+    $('#stage').innerHTML = `${x.head(n - 1)}<div class="tools">${lessonChip('readPy', 'Pinyin')}${lessonChip('babTr', 'Terjemahan')}</div>
+      <div class="tale" id="tale">${lines.slice(0, n).map(lineHtml).join('')}</div>
+      <div id="fb" class="still"><div class="row"><button type="button" class="btn primary grow" id="cont">${label()}</button></div></div>`;
+    bindLessonChips();
+    if (!seen) { $('#tale').lastElementChild.scrollIntoView({ block: 'nearest' }); speak1(lines[0]); }
+    $('#cont').addEventListener('click', () => {
+      if (n >= lines.length) { x.next(); return; }
+      const l = lines[n++];
+      $('#tale').insertAdjacentHTML('beforeend', lineHtml(l));
+      $('#stage .psegs, #stage .progress').outerHTML = x.head(n - 1);
+      $('#cont').textContent = label();
+      $('#tale').lastElementChild.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      speak1(l);
+    });
+    $('#cont').focus({ preventScroll: true });
+  },
+  /** A question about the story, which can be looked at again. */
+  paham({ q, o, a }, x) {
+    const order = shuffle(o.map((_, k) => k));
+    askOptions(x, {
+      one: true, opts: order.map((k) => esc(o[k])), a: order.indexOf(a),
+      body: `<details class="rhelp"><summary>Lihat cerita lagi</summary><div class="tale">${x.lines.map(lineHtml).join('')}</div></details><p class="ask">${esc(q)}</p>`,
+      after: (ok) => [ok ? '' : `<span class="ans">Jawabannya: ${esc(o[a])}</span>`],
+    });
+  },
+  /** A grammar point: its sentence in the story, a short explanation, and one question. */
+  tata({ g }, x) {
+    const [text, words, tr, keys] = g.ex;
+    const who = x.ch.who[g.s]?.[0];
+    const order = shuffle([0, 1, 2]);
+    const [zh1, words1] = g.q[1][0];
+    askOptions(x, {
+      one: true, opts: order.map((k) => sentHtml(g.q[1][k][1])), a: order.indexOf(0),
+      body: `<section class="from"><div class="k"><span>Dari cerita${who ? `: kata ${esc(who)}` : ''}</span>${lessonChip('readPy', 'Pinyin')}${sentBtn({ zh: text, words })}</div>
+          <p class="rtext hz" lang="zh-CN">${readWords(words, { showPy: true, keys, tint: true })}</p><p class="m">${esc(tr)}</p></section>
+        <div class="gexp"><h2 class="gti">${mixHz(g.w)}: ${mixHz(g.t)}</h2>${g.n.map((t) => `<p>${mixHz(t)}</p>`).join('')}<div class="gpat"><div>${mixHz(g.pat)}</div></div>
+          <details class="rhelp" id="full"><summary>Penjelasan lengkap</summary><div></div></details></div>
+        <p class="ask">${mixHz(g.q[0])}</p>`,
+      bind: () => $('#full').addEventListener('toggle', async () => {
+        const at = $('#full > div');
+        const p = (await loadGrammar())?.pts.find((k) => k.id === g.p);
+        if (!at || at.querySelector('.gex')) return; // tried again when it could not be loaded
+        if (p) gramGlossary([p]);
+        at.innerHTML = p ? `${p.note.map((t) => `<p>${mixHz(t)}</p>`).join('')}<ul class="gex">${p.ex.map((ex) => `<li><div class="rtext hz" lang="zh-CN">${gramEx(ex)}</div><div class="m">${esc(ex[2])}</div>${sentBtn({ zh: ex[0], words: ex[1] })}</li>`).join('')}</ul>` : LESSON_FAIL;
+      }),
+      after: (ok) => { if (ok) { saySentence(zh1, words1); return []; } return [`<span class="ans">Jawabannya: <span class="hz" lang="zh-CN">${esc(zh(zh1))}</span></span>`]; },
+    });
+  },
+  /** A sentence with a gap where the grammar word belongs. */
+  isi({ ex, opts = null }, x) {
+    const list = opts || optionsFor(ex, { x: [] });
+    const s = { zh: ex[0], words: ex[1], tr: ex[2] };
+    askOptions(x, {
+      body: `<div class="prompt"><span class="label">Pilih kata yang tepat untuk mengisi bagian yang kosong:</span><p class="sent hz gq" lang="zh-CN">${gapHtml(ex)}</p><p class="trq">${esc(s.tr)}</p></div>`,
+      opts: list.map((o) => `<span class="hz">${esc(zh(o))}</span>`), a: list.indexOf(ex[4]),
+      after: (ok) => { $('#stage .gq').innerHTML = gapHtml(ex, true); if (ok) saySentence(s.zh, s.words); return ['', sentAnswer(s)]; },
+    });
+  },
+  /** A sentence to understand by ear. */
+  simak({ s, opts, a }, x) {
+    askOptions(x, {
+      one: true, opts: opts.map(esc), a,
+      body: `<div class="prompt"><span class="label">Dengarkan kalimat, lalu pilih artinya</span>
+        <div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play">${icon('sound')} Putar</button><button type="button" class="btn" id="slow">Pelan</button></div></div>`,
+      bind: () => {
+        $('#play').addEventListener('click', () => saySentence(s.zh, s.words));
+        $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5));
+        saySentence(s.zh, s.words);
+      },
+      after: () => ['', sentAnswer(s)],
+    });
+  },
+  susun: ({ s }, x) => askOrder(s, x),
+  /** A sentence to say. The recognizer shows which words it heard; without one it is recorded and compared. */
+  ucap({ s }, x) {
+    let listening = false; let over = false;
+    const stage = $('#stage');
+    const record = `<div class="row" style="justify-content:center">${recBtns(s.zh)}</div>`;
+    const words = (heard) => s.words.map(([w, p], k) => (isWord([w]) ? `<ruby${heard ? ` class="${heard[k] ? 'heard' : 'unheard'}"` : ''}>${esc(zh(w, p))}<rt><span>${esc(p)}</span></rt></ruby>` : esc(w))).join('');
+    stage.innerHTML = `${x.head()}<div class="q"><div class="prompt"><span class="label">Dengarkan, lalu ucapkan kalimat ini</span>
+        <p class="sent hz gq" lang="zh-CN" id="line">${words()}</p><p class="trq">${esc(s.tr)}</p>
+        <div class="row" style="justify-content:center"><button type="button" class="btn" id="play">${icon('sound')} Putar</button><button type="button" class="btn" id="slow">Pelan</button></div></div>
+      <div id="aloud">${canHear() ? `<button type="button" class="btn primary wide big-say" id="speak">${icon('mic')} <span>Ucapkan</span></button>` : record}</div>
+      <p id="heard" class="heardas" aria-live="polite"></p></div>
+      <div id="fb" class="still"><div class="row"><button type="button" class="btn grow" id="cont">${canHear() ? 'Lewati' : 'Lanjut'}</button></div></div>`;
+    $('#play').addEventListener('click', () => saySentence(s.zh, s.words));
+    $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5));
+    $('#cont').addEventListener('click', () => { over = true; hearStop?.(); x.next(); });
+    if (!canHear()) $('#cont').classList.add('primary');
+    saySentence(s.zh, s.words);
+    const button = (on, label) => { listening = on; $('#speak').classList.toggle('recording', on); $('#speak span').textContent = label; };
+    $('#speak')?.addEventListener('click', async () => {
+      if (listening) { hearStop?.(); return; }
+      stopSpeech();
+      button(true, 'Mendengarkan…');
+      const waits = () => !over && stage.isConnected;
+      let guesses = []; let fail = null;
+      try { guesses = await hearZh(); } catch (e) { fail = e; }
+      if (!waits()) return;
+      if (fail?.message === 'unavailable') { $('#aloud').innerHTML = record; $('#cont').textContent = 'Lanjut'; $('#cont').classList.add('primary'); toast(hearErr(fail, 'rekam dan bandingkan')); return; }
+      button(false, 'Ucapkan lagi');
+      const best = guesses.map((g) => heardWords(g, s.words, charReadings)).sort((a, b) => b.filter(Boolean).length - a.filter(Boolean).length)[0];
+      if (fail || !guesses.some((g) => heardHan(g))) { toast(hearErr(fail || { message: 'no-speech' }, 'lewati dulu')); return; }
+      const missed = s.words.filter((w, k) => isWord(w) && !best[k]).map(([w, p]) => zh(w, p));
+      $('#line').innerHTML = words(best);
+      $('#heard').innerHTML = missed.length ? `Belum terdengar: <span class="hz" lang="zh-CN">${esc([...new Set(missed)].join('、'))}</span>` : `${icon('check')} Semua kata terdengar.`;
+      $('#heard').classList.toggle('ok', !missed.length);
+      if (!missed.length) { studied(1, 1); save(); }
+      $('#speak').classList.remove('primary');
+      $('#cont').textContent = 'Lanjut'; $('#cont').classList.add('primary');
+    });
+  },
+};
+
 /* ---------- record and compare pronunciation ---------- */
 
 const recs = new Map(); // text → object URL of the last recording (this visit only)
 let recNow = null;
+/** The screen is left while recording: the recording is not kept. */
+function dropRec() { if (recNow) { recNow.dropped = true; recNow.stop(); } }
 let recAsked = false; // the microphone is being opened: a second tap must not start another recording
 function recInner(text) {
   const has = recs.has(text);

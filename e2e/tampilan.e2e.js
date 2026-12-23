@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { deckFromFile } from '../web/lib/sync.js';
 import { schedule } from '../web/lib/srs.js';
-import { URL, KEY, device, seed, state } from './helpers.js';
+import { URL, KEY, device, fakeEar, seed, state } from './helpers.js';
 
 const web = new globalThis.URL('../web/', import.meta.url);
 const index = JSON.parse(fs.readFileSync(new globalThis.URL('decks/index.json', web), 'utf8'));
@@ -27,7 +27,31 @@ function studied(S) {
   S.log = Object.fromEntries(Array.from({ length: 25 }, (_, i) => [day(i), i === 5 ? [0, 0] : [20 + i, 10 + (i % 9)]]));
   S.streak = { last: day(0), n: 25, best: 40 };
   S.reads = { 'h1-01': { at: 1, score: 2, n: 3 } };
+  S.path = { 'hsk1-01': { w: 1, c: 1, g: 1, k: 1, t: 90, d: Date.now() - 3 * DAY, at: Date.now() - 3 * DAY }, 'hsk1-03': { w: 1, c: 1, at: Date.now() - DAY } };
   S.myReads = [{ id: 'u-1', t: '我的一天', text: '我每天早上六点起床。\n我喜欢喝茶。', tr: '', at: 1 }];
+}
+/** The screens of Belajar per bab, answered without looking until each kind has been seen. */
+async function chapters(page, at, look) {
+  await fakeEar(page);
+  await page.evaluate(() => { window.__say = ['你']; });
+  const next = () => page.locator('#cont').click();
+  const opt = () => page.locator('#stage .opt').last().click();
+  /** The step that is open has been answered, so it asks before it is left. */
+  const leave = async (h) => { await page.evaluate((x) => { location.hash = x; }, h); await page.locator('#dlg-yes').click(); };
+  await at('#bab/1', 'daftar bab', '.path .done'); await at('#bab/hsk1-03', 'bab', '.psteps');
+  await at('#langkah/hsk1-03-kata', 'kata baru', '#sure');
+  while (await page.locator('#sure').count()) await next();
+  await look('kata, soal'); await opt(); await look('kata, jawaban');
+  await leave('#langkah/hsk1-03-cerita'); await at('#langkah/hsk1-03-cerita', 'cerita bab', '#tale .me'); await next(); await look('cerita bab, soal'); await opt(); await next(); await opt(); await next();
+  await page.waitForSelector('.pend'); await look('cerita bab, selesai');
+  await at('#langkah/hsk1-03-tata', 'pola', '.gexp'); await page.locator('#full summary').click(); await page.waitForSelector('#full .gex li'); await look('pola, penjelasan lengkap');
+  await opt(); await look('pola, jawaban'); await next(); await look('isian'); await opt(); await look('isian, jawaban');
+  await leave('#langkah/hsk1-03-kalimat'); await at('#langkah/hsk1-03-kalimat', 'kalimat bab', '.bank');
+  while (await page.locator('.bank').count()) { await page.locator('#idk').click(); await next(); }
+  await look('ucapkan'); await page.locator('#speak').click(); await page.waitForSelector('#line .unheard'); await look('ucapkan, terdengar');
+  await leave('#langkah/hsk1-03-tes'); await at('#langkah/hsk1-03-tes', 'tes bab', '#stage [role=progressbar]');
+  while (!(await page.locator('.pend').count())) { if (await page.locator('#idk').count()) await page.locator('#idk').click(); else await opt(); await next(); }
+  await look('tes bab, nilai');
 }
 /** Opens every screen in turn; `look(name)` is called on each, also halfway through an exercise. */
 async function tour(page, look) {
@@ -60,6 +84,7 @@ async function tour(page, look) {
   await at(`#match/${id}`, 'cocokkan', '#stage'); await at(`#listen/${id}`, 'dengar', '#stage'); await at(`#tones/${id}`, 'nada', '#stage'); await at(`#write/${id}`, 'tulis', '#stage');
   for (const [h, n] of [['#susun/3', 'susun'], ['#dikte/3', 'dikte'], ['#artik/3', 'arti kalimat'], ['#pasnada/3', 'pasangan nada'], ['#sandhi/3', 'perubahan nada'], ['#liang/3', 'penggolong'], ['#tbq/3', 'kuis tata bahasa'], ['#dengarp/h1-01', 'cerita'], ['#ujian/3', 'kuis'], ['#simulasi/3', 'simulasi']]) await at(h, n);
   await page.locator('#go').click(); await page.waitForSelector('.mocknav'); await look('simulasi, soal');
+  await chapters(page, at, look);
   await at('#search', 'cari', '#q'); await page.fill('#q', 'belajar'); await page.waitForSelector('#res .terms li'); await page.waitForTimeout(300); await look('cari, hasil');
   await at(`#word/${encodeURIComponent('学习')}`, 'kata', '[data-keep]'); await page.locator('[data-keep]').first().click(); await page.waitForSelector('dialog[open]'); await look('menu simpan');
 }
@@ -114,7 +139,7 @@ test('contrast: every screen can be read, light and dark', async () => {
     const found = []; let n = 0;
     await tour(page, async (name) => { n++; found.push(...(await page.evaluate(faint)).map((x) => `${name}: ${x}`)); });
     assert.deepEqual(found, [], `${colorScheme}, ${n} screens`);
-    assert.ok(n > 40, `screens seen: ${n}`);
+    assert.ok(n > 60, `screens seen: ${n}`);
     assert.deepEqual(page.errors, []);
     await page.context().close();
   };

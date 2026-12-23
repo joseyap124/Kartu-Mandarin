@@ -8,6 +8,7 @@
 
 | Mode | Isi |
 |---|---|
+| **Belajar per bab** | Jalur belajar HSK 1: 19 bab, masing-masing satu cerita pendek dan lima langkah. *Kata baru*: kata diperkenalkan ±4 sekaligus lalu ditanyakan (arti, bunyi, hanzi), dan yang salah muncul lagi sampai benar; bab yang panjang dibagi menjadi beberapa bagian. *Cerita*: percakapan dibaca dan didengar baris demi baris, lalu soal pemahaman. *Tata bahasa*: pola yang muncul di cerita itu, dijelaskan singkat, lalu soal isian. *Kalimat*: menyusun kalimat dari ceritanya, lalu mengucapkannya; pengenal suara menunjukkan kata yang belum terdengar (bila tidak tersedia, ucapan direkam dan dibandingkan). *Tes bab*: 10–13 soal campuran, selesai mulai nilai 80%. Kata yang dipelajari masuk ke Ulasan, dan kemajuan setiap bab ikut sinkronisasi dan cadangan. Langkah boleh dibuka tidak berurutan. HSK 2–6 belum ada. |
 | **Kartu** | Kartu bolak-balik. Dengan *Lacak kemajuan* aktif, geser ke kanan untuk *Sudah tahu* dan ke kiri untuk *Masih dipelajari*, lalu ulangi kartu yang belum dikuasai. Tanpa *Lacak kemajuan*, kartu hanya dijelajahi maju-mundur. Kartu bisa diacak dan diberi bintang, dan sisi depannya bisa hanzi atau arti. Pintasan papan ketik mengikuti Quizlet (lihat di bawah). |
 | **Belajar** | Ronde berisi 7 kartu. Kartu baru muncul sebagai pilihan ganda. Setelah benar, kartu yang sama ditanyakan lagi dengan menulis pinyin. Ada tombol *Jawaban saya benar* untuk menimpa penilaian. |
 | **Tes** | Soal campuran: pilihan ganda (hanzi → arti dan arti → hanzi), benar/salah, tulis pinyin, dan tulis arti. Pilihan yang salah tidak pernah searti dengan jawabannya. Satu salah ketik pada arti dimaafkan, kecuali bila hasilnya kata lain (*benar* bukan *besar*). Hasilnya berupa nilai dan daftar kartu yang salah. |
@@ -258,8 +259,8 @@ Selama `GOATCOUNTER` kosong, tidak ada yang dikirim.
 
 | Perintah | Fungsi |
 |---|---|
-| `npm test` | Tes logika: pinyin, pengulangan berjarak, pemeriksa jawaban, impor, sinkronisasi, cadangan, pencarian, kamus, latihan nada/dengar, validasi semua file HSK, bacaan, tata bahasa, dan data goresan |
-| `npm run test:e2e` | Tes di Chromium untuk semua mode belajar, editor, cadangan, sinkronisasi dua perangkat (Google Drive tiruan), pembaruan web, Pustaka, suara, dan Tulis (menggambar goresan sungguhan); juga kontras teks di 40+ layar, terang dan gelap, dan tampilan di layar selebar 320 px |
+| `npm test` | Tes logika: pinyin, pengulangan berjarak, pemeriksa jawaban, impor, sinkronisasi, cadangan, pencarian, kamus, latihan nada/dengar, validasi semua file HSK, bacaan, tata bahasa, bab, dan data goresan |
+| `npm run test:e2e` | Tes di Chromium untuk semua mode belajar, editor, cadangan, sinkronisasi dua perangkat (Google Drive tiruan), pembaruan web, Pustaka, suara, dan Tulis (menggambar goresan sungguhan); juga kontras teks di 60+ layar, terang dan gelap, dan tampilan di layar selebar 320 px |
 | `npm run android:sync` | Build web lalu salin ke proyek Android |
 | `npm run android:apk` | APK debug (butuh Android SDK) |
 
@@ -279,6 +280,6 @@ Urutan goresan memakai [Hanzi Writer](https://github.com/chanind/hanzi-writer) (
 
 Komponen dan radikal hanzi (`web/hanzi-info.json`, dibuat oleh `scripts/hanzi-info.js`) berasal dari `dictionary.txt` milik Make Me A Hanzi dengan lisensi LGPL-3.0 (`web/hanzi/LGPL-dictionary.txt`).
 
-Daftar butir tata bahasa (`scripts/grammar/syllabus.json`) adalah daftar resmi dari 新版HSK考试大纲 (2025), diambil dari transkripsi JSON di [krmanik/HSK-3.0](https://github.com/krmanik/HSK-3.0). Penjelasan, contoh, dan soal tata bahasa ditulis sendiri (`scripts/grammar/hsk{1-6}.txt`, dibangun oleh `scripts/grammar.py` menjadi `web/grammar.json`).
+Daftar butir tata bahasa (`scripts/grammar/syllabus.json`) adalah daftar resmi dari 新版HSK考试大纲 (2025), diambil dari transkripsi JSON di [krmanik/HSK-3.0](https://github.com/krmanik/HSK-3.0). Penjelasan, contoh, dan soal tata bahasa ditulis sendiri (`scripts/grammar/hsk{1-6}.txt`, dibangun oleh `scripts/grammar.py` menjadi `web/grammar.json`). Begitu juga isi *Belajar per bab* (`scripts/bab/hsk1.txt`, dibangun oleh `scripts/bab.py` menjadi `web/lessons.json`).
 
 Font: **Noto Sans** untuk teks dan pinyin, dan **Noto Sans SC** untuk hanzi. Keduanya berlisensi SIL Open Font License (`web/fonts/OFL-noto.txt`, `web/fonts/OFL-noto-sans-sc.txt`). Noto Sans SC dipotong menjadi hanya hanzi yang dipakai aplikasi (`scripts/hanzi-font.py`), sekitar 370 KB, supaya bentuk hanzi sama di semua perangkat dan tetap tersedia tanpa internet. Hanzi di luar potongan itu memakai font bawaan perangkat.

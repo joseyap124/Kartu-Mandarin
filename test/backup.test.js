@@ -16,7 +16,7 @@ function used(dev = 'hp') {
     decks: [own, lib], set: { theme: 'dark', goal: 40, script: 'trad', remind: true }, streak: { last: '2026-12-21', n: 7, best: 9 },
     log: { '2026-12-21': [30, 25] }, logsOther: { laptop: { '2026-12-20': [10, 9] } },
     reads: { 'h1-01': { at: 5, score: 3, n: 4 } }, listens: { 'h1-02': { at: 6, score: 0, n: 0 } }, exams: { 1: { best: 90, last: 80, at: 7 } },
-    grams: { q1: { at: 8, last: 9, n: 10, best: 10 }, 'g1-01': { at: 9 } }, mocks: { 2: [{ at: 10, total: 150, max: 200, pass: true, secs: { L: 80, R: 70 } }] },
+    grams: { q1: { at: 8, last: 9, n: 10, best: 10 }, 'g1-01': { at: 9 } }, path: { 'hsk1-01': { w: 2, c: 1, t: 90, d: 11, at: 11 } }, mocks: { 2: [{ at: 10, total: 150, max: 200, pass: true, secs: { L: 80, R: 70 } }] },
     tonePairs: { 33: [2, 5] }, myReads: [{ id: 'u-1', t: 'Judul', text: '我是学生。', tr: '', at: 11 }], removed: ['lab-01'],
   });
 }
@@ -24,7 +24,7 @@ function used(dev = 'hp') {
 test('cadangan memuat semua kemajuan, dan ponsel baru mendapatkannya kembali', () => {
   const S = used();
   const N = restored(base('hp-baru'), readBackup(makeBackup(S)), { now: NOW });
-  for (const k of ['decks', 'streak', 'reads', 'listens', 'exams', 'grams', 'mocks', 'tonePairs', 'myReads', 'removed']) assert.deepEqual(N[k], S[k], k);
+  for (const k of ['decks', 'streak', 'reads', 'listens', 'exams', 'grams', 'path', 'mocks', 'tonePairs', 'myReads', 'removed']) assert.deepEqual(N[k], S[k], k);
   assert.deepEqual([N.set.theme, N.set.goal, N.set.script, N.set.remind], ['dark', 40, 'trad', false], 'izin pengingat milik ponsel itu sendiri');
   assert.deepEqual([N.dev, N.library.length], ['hp-baru', 1]);
   // The old phone's answers stay under its own name: once it syncs too, no day counts twice.
@@ -53,7 +53,7 @@ test('cadangan buatan orang lain tidak dapat membawa kode ke layar mana pun', ()
       { id: x, h: '我', p: x, m: { toString: x }, ease: x, due: x, lv: x, miss: x, img: x, star: x, src: x }, { id: 'a', h: '你' }, { id: 'a', h: '他' }, null, { h: '' }] },
     { id: 'a', cards: [] }, { id: 'a', cards: [] }, 5, { title: 'tanpa kartu' }],
     streak: { last: x, n: x, best: x }, reads: { [x]: {}, 'h1-01': { score: x, n: [1], at: x } }, listens: { 'h1-01': x }, exams: { 1: { best: x, last: x } },
-    grams: { q1: { best: x, n: x } }, mocks: { 1: [{ at: x, total: x, max: x, secs: { L: x, [x]: 1 } }], [x]: [] }, logs: { [x]: {}, hp: { [x]: [1, 1], '2026-01-01': [x, x] } },
+    grams: { q1: { best: x, n: x } }, path: { 'hsk1-01': { w: x, [x]: 1 }, [x]: { w: 1 }, 'hsk1-02': x }, mocks: { 1: [{ at: x, total: x, max: x, secs: { L: x, [x]: 1 } }], [x]: [] }, logs: { [x]: {}, hp: { [x]: [1, 1], '2026-01-01': [x, x] } },
     tonePairs: { [x]: [1, 1], 33: [x, x] }, myReads: [{ id: x, t: 'T', text: '我', at: x }, { id: 'u' }], removed: [x, 'hsk1-01', 7], tomb: { a: x }, set: { theme: x, rate: 0.8, [x]: 1 },
   });
   // Free text (title, meaning, reading) is escaped wherever it is shown. Nothing else may hold markup.

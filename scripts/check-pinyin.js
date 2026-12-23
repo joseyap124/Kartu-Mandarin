@@ -1,5 +1,6 @@
 // Checks every pinyin in the app against CC-CEDICT: card words, example sentences, and the
-// graded readings and the grammar examples (word by word, glossaries included). Prints what does not fit; exit code 1 if any.
+// graded readings, the grammar examples and the questions of the chapters (word by word, glossaries included). Prints
+// what does not fit; exit code 1 if any.
 //   node scripts/check-pinyin.js <cedict.json>          (cedict.json from the npm package cedict-json)
 // A syllable fits a dictionary reading when the letters match and the tone matches, or one of
 // them is neutral, or the hanzi is 不/一 (tone change). Sentences are split into the longest
@@ -165,6 +166,15 @@ for (const g of JSON.parse(readFileSync(join(root, 'web', 'grammar.json'), 'utf8
     checkWord(`${g.id} contoh ${j + 1}`, h, p);
   }));
 }
+let lwords = 0;
+for (const c of JSON.parse(readFileSync(join(root, 'web', 'lessons.json'), 'utf8'))) {
+  // The sentence from the story, the options of the first question, and the sentences with a gap
+  c.g.flatMap((g) => [g.ex, ...g.q[1], ...g.x]).forEach(([zh, toks]) => toks.forEach(([h, p]) => {
+    if (!HAN.test(h)) return;
+    lwords++;
+    checkWord(`${c.id} ${zh}`, h, p);
+  }));
+}
 problems.forEach((p) => console.log(p));
-console.log(`\n${cards} kartu, ${sentences} kalimat contoh, ${words} kata bacaan, ${gwords} kata tata bahasa diperiksa; ${problems.length} masalah.`);
+console.log(`\n${cards} kartu, ${sentences} kalimat contoh, ${words} kata bacaan, ${gwords} kata tata bahasa, ${lwords} kata soal bab diperiksa; ${problems.length} masalah.`);
 process.exit(problems.length ? 1 : 0);

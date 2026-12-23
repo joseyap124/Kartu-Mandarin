@@ -37,13 +37,19 @@ const DET = new Set('每 这 那 哪 几 半 整 好几 另'.split(' '));
 const PARTICLE = new Set('的 地 得 了 着 过 吗 呢 吧 啊 呀 嘛 啦 哦 嗯'.split(' '));
 /** Words outside the HSK list that readings split, checked one by one against CC-CEDICT. */
 const JOINED = new Set(`回家 吃饭 聊天 唱歌 吃药 下雪 看书 回国 喝茶 上楼 下楼 爬山 开门 关门 洗碗 有空 钱包 坐下 笑声 做菜 咖啡店
-  北京人 中国人 外国人 西方人 年轻人 小孩子 老奶奶 明天见 上车 下车 坐车 写字 存钱 打字 骑车 洗手 出汗 扫地 开灯 问路 吸烟 脱鞋
+  北京人 中国人 印尼人 哪国 哪国人 外国人 西方人 年轻人 小孩子 老奶奶 明天见 上车 下车 坐车 写字 存钱 打字 骑车 洗手 出汗 扫地 开灯 问路 吸烟 脱鞋
   过生日 生日快乐 新年快乐 好久不见 等一下 包饺子 交朋友 天气预报 世界地图 地铁站 电视节目 高速公路 工作人员 面条 鸡汤 日本
   旅游团 炒鸡蛋 中国菜 咖啡豆 放鞭炮 世界各地 由此可见 小声 大声 头疼 那时候 有时候 什么时候 看起来 站起来 停下来 接下来 怎么了
-  想起 上个月 下个月 上个星期 下个星期 上次 下次 下周 上周`.split(/\s+/).filter(Boolean));
+  前边 后边 上边 下边 里边 左边 右边 想起 上个月 下个月 上个星期 下个星期 上次 下次 下周 上周`.split(/\s+/).filter(Boolean));
 
-/** The word tokens of a sentence in drill tiles: [{ k, w, parts }], k the first token's index. */
-export function chunksOf(words) {
+/** Names in the readings: words written with a capital in pinyin away from the start of a sentence. */
+const NAMES = new Set();
+const isSurname = (w) => w.length === 1 && NAMES.has(w);
+/** Titles after a surname: 王先生 is one tile and one person. */
+const TITLE = new Set('教授 老师 先生 女士 小姐 阿姨 叔叔 经理 总 医生 大夫 师傅 同学'.split(' '));
+
+/** The words of a sentence with their pieces joined: [{ k, w, parts }], k the first token's index. */
+function joined(words) {
   const out = [];
   const last = () => out[out.length - 1];
   const join = (k) => { const c = last(); c.w += words[k][0]; c.parts.push(words[k]); };
@@ -53,6 +59,7 @@ export function chunksOf(words) {
     const c = k && last();
     const prev = c ? c.w : '';
     const prevTok = c ? c.parts[c.parts.length - 1][0] : '';
+    const [w1, w2, w3] = [k - 1, k - 2, k + 1].map((j) => (words[j] || [''])[0]);
     const numHead = NUM.test(prev) || /^第[零一二三四五六七八九十百千万两]+$/u.test(prev);
     const glue = c && !PARTICLE.has(prevTok) && (
       (NUM.test(prev) && NUM.test(w)) // 二 十 → 二十
@@ -66,12 +73,21 @@ export function chunksOf(words) {
       || w === '们' || (w === '子' && t[1] === 'zi') // 孩子 们, 村 子, 一下 子
       || (w === '里' && !PRON.has(prevTok) && !DET.has(prevTok)) // 班 里, 家 里: 里 after a place word
       || (w.length === 1 && w === prevTok && !PARTICLE.has(w) && c.parts.length === 1) // 慢 慢
+      || (/^[不一]$/u.test(w) && w1 === w3 && w2 !== '一') // 是 不 是, 看 一 看, but not 一个 一个
+      || (/^[不一]$/u.test(w1) && w === w2 && (words[k - 3] || [''])[0] !== '一')
+      || (w[0] === '不' && w.slice(1) === prevTok) // 要 不要
+      || (isSurname(prev) && TITLE.has(w)) // 王 先生
       || JOINED.has(prev + w));
     if (glue) join(k);
     else out.push({ k, w, parts: [t] });
   });
-  const tiles = out.filter(Boolean);
-  // A drill needs at least three tiles; keep the plain words for a sentence that would lose that.
+  return out.filter(Boolean);
+}
+/** How many tiles a sentence really has: 你怎么了 has two. */
+export const tileCount = (words) => joined(words).length;
+/** The drill tiles of a sentence. A drill needs at least three: a shorter one keeps its plain words. */
+export function chunksOf(words) {
+  const tiles = joined(words);
   return tiles.length >= 3 ? tiles : words.map((t, k) => ({ k, w: t[0], parts: [t] })).filter((x, k) => isWord(words[k]));
 }
 
@@ -88,8 +104,8 @@ export function tilesFor(words, rand = Math.random) {
 }
 
 // Other orders that are also right. Chinese word order is mostly fixed, but two moves are common and
-// safe: a time phrase may stand before or after the subject (我每天六点起床 = 每天六点我起床), and
-// people joined by 和 may swap (我和爸爸 = 爸爸和我). Anything else must match the reading.
+// safe: time phrases may stand before or after the subject (我每天六点起床 = 每天我六点起床 =
+// 每天六点我起床), and people joined by 和 may swap (我和爸爸 = 爸爸和我). Anything else must match the reading.
 const PRON = new Set('我 你 您 他 她 它 我们 你们 他们 她们 咱们 大家'.split(' '));
 const KIN = new Set('爸爸 妈妈 哥哥 姐姐 弟弟 妹妹 爷爷 奶奶 姥姥 姥爷 丈夫 妻子 朋友 同学 同事 老师 儿子 女儿'.split(' '));
 const TIME = new Set(`今天 明天 昨天 后天 前天 今年 明年 去年 现在 早上 上午 中午 下午 晚上 傍晚 夜里 每天 每年 每周 那天 这天
@@ -97,45 +113,36 @@ const TIME = new Set(`今天 明天 昨天 后天 前天 今年 明年 去年 �
 const isTime = (w) => TIME.has(w)
   || /^[零一二三四五六七八九十两半]+点(半|钟)?$/u.test(w) || /^星期[一二三四五六日天]$/u.test(w)
   || /^[零一二三四五六七八九十]+[月号]$/u.test(w) || /^[上下]个(月|星期)$/u.test(w) || /^第.+天$/u.test(w);
-/** Names in the readings: words written with a capital in pinyin away from the start of a sentence. */
-const NAMES = new Set();
-const isPerson = (w) => PRON.has(w) || KIN.has(w) || NAMES.has(w);
-/** Words that keep a name inside a longer subject (刘教授, 大文公司的…): no move there. */
-const TITLE = new Set('教授 老师 先生 女士 小姐 阿姨 叔叔 经理 总 医生 大夫 师傅 同学 家 公司 一家 们'.split(' '));
+/** Names known from elsewhere (the glossary of a story), so that 安妮今天… may also be 今天安妮…. */
+export const knowNames = (list) => list.forEach((w) => NAMES.add(w));
+export const isPerson = (w = '') => PRON.has(w) || KIN.has(w) || NAMES.has(w) || (w.length > 1 && isSurname(w[0]) && TITLE.has(w.slice(1)));
+/** Words that keep a name inside a longer subject (大文公司的…): no move there. */
+const MORE = new Set('家 公司 一家 们'.split(' '));
 /** Does the predicate start at chunk i, so the subject before it is whole? */
-const predAt = (c, i) => i < c.length && !isPerson(c[i]) && !['的', '和', '跟着', '到', '至'].includes(c[i]) && !TITLE.has(c[i])
+const predAt = (c, i) => i < c.length && !isPerson(c[i]) && !['的', '和', '跟着', '到', '至'].includes(c[i]) && !TITLE.has(c[i]) && !MORE.has(c[i])
   && c[i + 1] !== '的' && c[i + 2] !== '的';
 
 /** Every right answer for a sentence, as text: the reading's own order first. */
 export function answersOf(words) {
   const c = chunksOf(words).map((t) => t.w);
-  const own = c.join('');
-  const out = new Set([own]);
-  // The subject at the front: one person, or people joined by 和 (我和爸爸).
-  let n = 0;
-  if (isPerson(c[0])) { n = 1; while (c[n] === '和' && isPerson(c[n + 1])) n += 2; }
-  const subj = c.slice(0, n);
-  const subjOrders = [subj];
-  if (n === 3) subjOrders.push([subj[2], '和', subj[0]]);
-  let t = n;
-  while (t < c.length && isTime(c[t])) t++;
-  const time = c.slice(n, t);
-  const rest = c.slice(t);
-  if (n && time.length && predAt(c, t)) {
-    for (const so of subjOrders) { out.add([...so, ...time, ...rest].join('')); out.add([...time, ...so, ...rest].join('')); }
-  } else if (n) {
-    for (const so of subjOrders) out.add([...so, ...c.slice(n)].join(''));
-  } else {
-    // A time phrase first, then the subject: the subject may come first instead.
-    let m = 0;
-    while (m < c.length && isTime(c[m])) m++;
-    let e = m;
-    if (m && isPerson(c[e])) { e++; while (c[e] === '和' && isPerson(c[e + 1])) e += 2; }
-    if (e > m && predAt(c, e)) {
-      const sj = c.slice(m, e);
-      const sos = e - m === 3 ? [sj, [sj[2], '和', sj[0]]] : [sj];
-      for (const so of sos) { out.add([...c.slice(0, m), ...so, ...c.slice(e)].join('')); out.add([...so, ...c.slice(0, m), ...c.slice(e)].join('')); }
-    }
+  const out = new Set([c.join('')]);
+  // The front: the subject (one person, or people joined by 和: 我和爸爸) with time phrases around it.
+  let a = 0;
+  while (a < c.length && isTime(c[a])) a++;
+  let b = a;
+  if (isPerson(c[b])) { b++; while (c[b] === '和' && isPerson(c[b + 1])) b += 2; }
+  if (b === a) return [...out];
+  let e = b;
+  while (e < c.length && isTime(c[e])) e++;
+  const subj = c.slice(a, b);
+  // 我和爸爸 = 爸爸和我, but 我和爸爸的朋友 is not 爸爸和我的朋友.
+  const swaps = b - a === 3 && b < c.length && c[b] !== '的' && !TITLE.has(c[b]) && !MORE.has(c[b]);
+  const time = [...c.slice(0, a), ...c.slice(b, e)];
+  const free = time.length && predAt(c, e);
+  for (const so of swaps ? [subj, [subj[2], '和', subj[0]]] : [subj]) {
+    if (!free) { out.add([...c.slice(0, a), ...so, ...c.slice(b)].join('')); continue; }
+    // The subject may stand anywhere among them: 今天安妮早上…, 今天早上安妮…, 安妮今天早上….
+    for (let i = 0; i <= time.length; i++) out.add([...time.slice(0, i), ...so, ...time.slice(i), ...c.slice(e)].join(''));
   }
   return [...out];
 }
@@ -191,14 +198,39 @@ export function numberHan(n) {
 /** What a recognizer wrote, as bare hanzi: digits to numerals, punctuation and spaces out. */
 export const heardHan = (text) => hanziOnly(String(text ?? '').replace(/\d+/g, (d) => numberHan(d)));
 
+const soundsAlike = (readings) => (a, b) => a === b || (a === '二' && b === '两') || (a === '两' && b === '二')
+  || readings(a).some((r) => readings(b).includes(r));
+
+/**
+ * Which words of a sentence a recognizer heard: one boolean per word token (true for punctuation).
+ * A word counts when all its characters were heard, in the order of the sentence; `readings` as below.
+ */
+export function heardWords(heard, words, readings = () => []) {
+  const h = [...heardHan(heard)];
+  const a = words.flatMap((t, k) => (isWord(t) ? [...hanziOnly(t[0])].map((ch) => [ch, k]) : []));
+  const same = soundsAlike(readings);
+  // Longest common subsequence, then back from its end to see which characters it used.
+  const n = Array.from({ length: a.length + 1 }, () => new Array(h.length + 1).fill(0));
+  for (let i = a.length - 1; i >= 0; i--) {
+    for (let j = h.length - 1; j >= 0; j--) n[i][j] = same(a[i][0], h[j]) ? n[i + 1][j + 1] + 1 : Math.max(n[i + 1][j], n[i][j + 1]);
+  }
+  const missed = new Set();
+  let j = 0;
+  a.forEach(([ch, k], i) => {
+    while (j < h.length && n[i][j] === n[i][j + 1]) j++; // skip what was heard but belongs to no word
+    if (j < h.length && same(ch, h[j]) && n[i][j] === n[i + 1][j + 1] + 1) j++;
+    else missed.add(k);
+  });
+  return words.map((t, k) => !missed.has(k));
+}
+
 /**
  * The right answer that the heard text matches, or ''. `readings(ch)` gives a character's
  * readings (toned pinyin, lowercase); characters equal when they are the same or share one.
  */
 export function spokenMatch(heard, words, readings = () => []) {
   const h = [...heardHan(heard)];
-  const same = (a, b) => a === b || (a === '二' && b === '两') || (a === '两' && b === '二')
-    || readings(a).some((r) => readings(b).includes(r));
+  const same = soundsAlike(readings);
   for (const ans of answersOf(words)) {
     const a = [...hanziOnly(ans)];
     if (a.length === h.length && a.every((ch, k) => same(ch, h[k]))) return ans;

@@ -26,7 +26,7 @@ ikut di dalam build.
    Untuk hanzi baru, jalankan juga `node scripts/hanzi-info.js dictionary.txt` (komponen/radikal, `dictionary.txt` dari repo makemeahanzi)
    dan `python3 scripts/hanzi-font.py NotoSansSC-Medium.otf` (potongan font hanzi, font dari repo notofonts/noto-cjk). Tanpa dua langkah ini
    hanzi baru tetap tampil, hanya tanpa data komponen dan memakai font bawaan perangkat.
-4. Periksa pinyin dengan `node scripts/check-pinyin.js <cedict.json>` (kartu, kalimat contoh, dan bacaan dibandingkan
+4. Periksa pinyin dengan `node scripts/check-pinyin.js <cedict.json>` (kartu, kalimat contoh, bacaan, dan soal dibandingkan
    dengan CC-CEDICT). Temuan yang setelah diperiksa ternyata benar dicatat di `ALLOW` beserta alasannya.
    Pemeriksa ini tidak bisa menangkap hanzi berbacaan ganda yang berdiri sendiri (只 zhī/zhǐ, 还 hái/huán) bila
    kedua bacaan ada di kamus, jadi kalimat dengan hanzi seperti itu tetap perlu dibaca.
@@ -71,7 +71,8 @@ atau tanda baca; pembangun melaporkannya. Begitu pula 得 sesudah kata ganti, ka
 klausa: tandai `得{děi}` (harus: 我们得走了), `得{dé}` (mendapat: 得出结论), atau `得{de}`.
 了 sesudah 不 otomatis dibaca liǎo (吃不了); 得了 sesudah kata kerja perlu `得{de}_了{liǎo}`. Pemotongan 有时+间,
 十分+钟, dan 不同+意 diperbaiki otomatis (`SPLIT_BEFORE` di `readings.py`). Satu kata hanya punya satu entri glosarium per bab, jadi hanzi berbacaan ganda (倒 dào/dǎo) dipakai satu bacaan
-saja dalam satu bab. Draf boleh ditaruh di
+saja dalam satu bab. 不 dan 一 di antara kata yang diulang dibaca ringan (去不去 qù bu qù, 看一看 kàn yi kàn), begitu juga 要不要.
+Draf boleh ditaruh di
 `scripts/readings/draft/` (tidak ikut dibangun) lalu dipindah bila semua bab sudah lengkap, karena uji
 meminta setiap bab dalam satu tingkat punya cerita.
 Soal bacaan (`? pertanyaan | *jawaban | salah | salah | salah`): opsi salah harus **pasti salah menurut teks** dan
@@ -92,6 +93,33 @@ minimal satu pola. Contoh memakai kosakata sampai tingkat itu (jebakan pemotonga
 ditulis dalam kurung siku `[...]`, dan setiap contoh membawa tiga pilihan salah yang **pasti salah**: bukan kalimat
 lain yang tetap gramatikal (mis. 很喜欢 untuk 都喜欢, 还去 untuk 再去, 是 + kata sifat yang bisa dibaca sebagai
 penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memeriksanya. Setelah mengubah, jalankan `python3 scripts/grammar.py`, `npm test`, dan `check-pinyin.js`.
+
+## Belajar per bab
+
+Lima langkah per bab (Kata baru, Cerita, Tata bahasa, Kalimat, Tes bab), sejauh ini untuk 19 bab HSK 1. Kata diambil
+dari set bab itu dan ceritanya dari `readings.json`; yang ditulis khusus hanya situasi, pembicara, dan tata bahasa
+yang muncul di cerita: `scripts/bab/hsk1.txt` (format di awal `scripts/bab.py`) → `web/lessons.json`.
+
+- Urutan membangun ulang: `python3 scripts/readings.py`, `python3 scripts/grammar.py`, `python3 scripts/bab.py`, lalu
+  `npm test` dan `check-pinyin.js`. Ketiganya harus melaporkan 0 masalah. Setelah mengubah cerita, pola, atau set satu
+  tingkat, `bab.py` selalu dijalankan lagi: ia dan `test/lesson.test.js` memeriksa bahwa contoh pola memang ada di cerita.
+- Pilihan salah harus pasti salah. Jebakan yang pernah muncul: 是 + kata sifat (penegasan, jadi benar), 我去北京坐火车
+  (beruntun, juga benar), 的 yang membentuk frasa benda, “书在桌子上” di samping “桌子上有书” untuk arti yang sama.
+- Logika murni di `web/lib/lesson.js` (`test/lesson.test.js`): pembagian kata (±8 per bagian), baris cerita, kalimat yang
+  layak disusun atau diucapkan, dan soal tes. `S.path['hsk1-03']` hanya berisi angka yang bertambah (`w` bagian kata,
+  `c` `g` `k` langkah selesai, `t` nilai terbaik, `d` kapan lulus, `at` terakhir dikerjakan), jadi `mergeState()` cukup
+  mengambil yang terbesar. Langkah juga dianggap selesai bila katanya sudah dikenal dari mode lain atau soal ceritanya
+  sudah dijawab di Bacaan (`stepsDone()`).
+- Layar di `app.js`: `#bab/1` (daftar), `#bab/hsk1-03` (halaman bab), `#langkah/hsk1-03-kata`. `playStep()` memutar satu
+  langkah layar demi layar; `SCREEN[jenis]` menggambar satu layar dan memanggil `x.mark(ok)` lalu `x.next()`; `RUN[langkah]`
+  menyusun layarnya dan mencatat hasilnya. Soal kata yang salah kembali sampai benar, isian dan susun sekali lagi, soal
+  cerita dan tes tidak. Jawaban kata masuk ke `drillMark()`, dan setelah satu bagian kartunya dijadwalkan (`schedule()`).
+- Dipakai bersama layar lain: `askOrder()` (Susun kalimat), `gapHtml()` (Latihan tata bahasa; jawaban seperti 太…了 mengisi
+  dua celah), `readWords()` (Bacaan), `addSet()` (Pustaka). `fromChapter` mengingat bab tempat sebuah mode dibuka, supaya ✕
+  kembali ke sana.
+- Tingkat lain: tambah `scripts/bab/hsk<n>.txt`, lalu perluas `inPath()`, `pathView()`, dan rute `#bab/<n>` (sekarang
+  semuanya HSK 1). Cerita HSK 2–3 hampir sependek HSK 1 (85–250 hanzi), tetapi bab HSK 4–6 punya ±35 kata dan cerita
+  600–1800 hanzi, jadi pembagian langkahnya perlu ditinjau dulu.
 
 ## Latihan, ujian, widget
 
@@ -141,9 +169,11 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 - Susun kalimat dan Dikte memakai kalimat `readings.json` lewat `web/lib/sentence.js`; Ujian HSK memakai
   `dict.json` lewat `web/lib/exam.js`. Keduanya murni dan dites di `test/`.
 - Ubin Susun kalimat (juga soal urutan di Simulasi) dibuat `chunksOf()`: bilangan + kata penggolong, 第 + bilangan, 星期 + hari,
-  X + 们/子/里, reduplikasi, dan daftar `JOINED` (dicek dengan CC-CEDICT) digabung; partikel tidak pernah. `answersOf()` menerima
-  urutan lain hanya untuk dua pola: waktu ↔ subjek orang, dan A和B bertukar. Contoh hasilnya bisa dilihat dengan menjalankan
-  `answersOf` pada `sentencesOf(readings, lv)`; periksa yang baru sebelum menambah pola.
+  X + 们/子/里, reduplikasi, A不A, marga + sebutan (王先生), dan daftar `JOINED` (dicek dengan CC-CEDICT) digabung; partikel tidak
+  pernah. `answersOf()` menerima urutan lain hanya untuk dua pola: subjek orang di mana saja di antara keterangan waktu, dan A和B
+  bertukar (tidak bila sesudahnya 的, sebutan, atau 家/公司/一家/们: 我和爸爸的朋友 bukan 爸爸和我的朋友). Nama tokoh dikenali
+  dari glosarium lewat `knowNames()`. Contoh hasilnya bisa dilihat dengan menjalankan `answersOf` pada
+  `sentencesOf(readings, lv)`; periksa yang baru sebelum menambah pola.
 - `#susun/<id bab>` (mis. `#susun/b3-01`) memakai kalimat satu bab (`sentencesOf(r, lv, id)`, batas 24 kata). Jawab lewat suara:
   `hearZh()` memakai plugin `@capacitor-community/speech-recognition` (v8, cocok dengan Capacitor 8) di APK dan Web Speech API
   di browser. `spokenMatch()` menyamakan homofon lewat `charReadings()` dari dict, angka lewat `numberHan()`. Uji e2e memakai
@@ -306,14 +336,14 @@ penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memer
 
 - `npm test`: tes unit (node:test).
 - `npm run test:e2e`: Playwright di Chromium. Berkas di `e2e/` berjalan bersamaan, masing-masing dengan server sendiri; alat
-  bersamanya di `e2e/helpers.js` (`device`, `seed`, `sync`, `fakeDrive`, `makeSet`, …). Tes ini memblokir
+  bersamanya di `e2e/helpers.js` (`device`, `seed`, `sync`, `fakeDrive`, `fakeEar`, `makeSet`, …). Tes ini memblokir
   raw.githubusercontent.com supaya memakai salinan lokal. Tes dengan Capacitor tiruan (`isNativePlatform: true`) juga harus
   memblokir atau menjawab api.github.com, karena aplikasi Android mencari APK baru di sana.
 - Jawaban dialog (`#dlg-yes`) sampai ke aplikasi sesaat setelah klik. Tunggu akibatnya sebelum membuka halaman lain.
 - `page.reload()` yang menggantung tepat setelah service worker berganti berasal dari Playwright, bukan dari `sw.js`: itu
   terjadi bila sesi DevTools sedang menempel pada worker lama saat worker itu berhenti. Di peramban tanpa DevTools,
   64 pergantian versi (dari 1.0.177 dan antarversi baru) tidak pernah menggantung.
-- `e2e/tampilan.e2e.js` membuka 40+ layar dan mengukur kontras semua teks, terang dan gelap (WCAG AA: 4,5:1, teks besar 3:1),
+- `e2e/tampilan.e2e.js` membuka 60+ layar dan mengukur kontras semua teks, terang dan gelap (WCAG AA: 4,5:1, teks besar 3:1),
   serta memeriksa bahwa tidak ada yang keluar dari layar selebar 320 px. Layar baru ditambahkan di `tour()`.
 - Warna teks: `--t1`…`--t5` untuk nada, `--gold-ink` untuk teks emas (`--gold` terlalu pucat untuk teks di tema terang).
 

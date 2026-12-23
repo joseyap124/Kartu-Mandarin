@@ -153,6 +153,9 @@ def tokens(zh, gl, report):
         prev = out[k - 1][0] if k else '。'
         if not HAN.match(prev[0]) or prev in DE_BEFORE:
             report.setdefault('dei', []).append(''.join(t[0] for t in out[max(0, k - 3):k + 3]))
+    # 要不要 comes apart as 要 + 不要: the same question as 去不去 below, with the same toneless bu.
+    for k, (w, p) in enumerate(out):
+        if k and w[0] == '不' and w[1:] == out[k - 1][0]: out[k][1] = 'bu' + p[2:]
     # 不 and 一 change tone before a 4th tone (bú qù, yí gè), as textbooks print them.
     for k, (w, p) in enumerate(out):
         if w not in ('不', '一') or k + 1 >= len(out) or k in fixed: continue
@@ -160,6 +163,9 @@ def tokens(zh, gl, report):
         if not nxt or not HAN.match(out[k + 1][0][0]): continue
         t = [first_tone(nxt)]
         prev = out[k - 1][0] if k else ''
+        # Between a repeated word both lose their tone (去不去, 看一看), but not in 一个一个 or 一动不动.
+        if prev and prev == out[k + 1][0] and (k < 2 or out[k - 2][0] != '一'):
+            out[k][1] = 'bu' if w == '不' else 'yi'; continue
         if w == '不' and t == [4]: out[k][1] = 'bú'
         if w == '一' and not re.search(r'[第十零期]$', prev) and out[k + 1][0][0] not in '月号日年点十':
             out[k][1] = 'yí' if t == [4] or nxt == 'ge' else 'yì' if t and t[0] in (1, 2, 3) else 'yī'

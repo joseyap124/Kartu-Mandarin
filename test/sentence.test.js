@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { sentencesOf, tilesFor, chunksOf, answersOf, numberHan, spokenMatch, orderOk, sentencePinyin, dictationScore, pinyinSentenceOk } from '../web/lib/sentence.js';
+import { sentencesOf, tilesFor, chunksOf, tileCount, answersOf, knowNames, numberHan, heardWords, spokenMatch, orderOk, sentencePinyin, dictationScore, pinyinSentenceOk } from '../web/lib/sentence.js';
 
 const READ = JSON.parse(readFileSync(new URL('../web/readings.json', import.meta.url)));
 const words = [['我', 'Wǒ'], ['叫', 'jiào'], ['小明', 'Xiǎo Míng'], ['，', ','], ['我', 'wǒ'], ['是', 'shì'], ['中学生', 'zhōngxuéshēng'], ['。', '.']];
@@ -40,7 +40,7 @@ const W = (s) => s.split(' ').map((w) => [w, w === '子' ? 'zi' : 'x']);
 
 test('tiles join pieces of one word that the readings split', () => {
   const tiles = (s) => chunksOf(W(s)).map((t) => t.w);
-  assert.deepEqual(tiles('张 阿姨 每 天 照顾 老人'), ['张', '阿姨', '每天', '照顾', '老人']);
+  assert.deepEqual(tiles('她 每 天 照顾 老人'), ['她', '每天', '照顾', '老人']);
   assert.deepEqual(tiles('第 二 天 我 六 点 半 起床'), ['第二天', '我', '六点半', '起床']);
   assert.deepEqual(tiles('已经 十 一点 了 孩子 们 回 家'), ['已经', '十一点', '了', '孩子们', '回家']);
   assert.deepEqual(tiles('今天 班 里 来 了 新 同学'), ['今天', '班里', '来', '了', '新', '同学']);
@@ -55,7 +55,8 @@ test('the common other orders are right too, and nothing else', () => {
   const words = W('我 每 天 早上 六 点 起床');
   assert.ok(orderOk(['我', '每天', '早上', '六点', '起床'], words));
   assert.ok(orderOk(['每天', '早上', '六点', '我', '起床'], words), 'time phrase before the subject');
-  assert.ok(!orderOk(['每天', '我', '早上', '六点', '起床'], words), 'the time phrase stays whole');
+  assert.ok(orderOk(['每天', '我', '早上', '六点', '起床'], words), 'the subject between two time phrases');
+  assert.ok(!orderOk(['六点', '我', '每天', '早上', '起床'], words), 'the larger time comes first');
   assert.ok(!orderOk(['我', '起床', '每天', '早上', '六点'], words));
   const two = W('星期五 晚上 我 和 爸爸 去 饭店');
   for (const a of ['我和爸爸星期五晚上去饭店', '爸爸和我星期五晚上去饭店', '星期五晚上爸爸和我去饭店']) assert.ok(answersOf(two).includes(a), a);
@@ -77,4 +78,34 @@ test('a spoken answer matches any right order, homophones and digits included', 
   assert.equal(spokenMatch('我每天早上七点起床', words, readings), '');
   assert.equal(spokenMatch('窝每天早上六点起床', words, readings), '', 'a different tone is a different reading');
   assert.equal(spokenMatch('我再家', W('我 在 家'), readings), '我在家', 'same reading, other character');
+});
+
+test('A不A, 看一看, 后边 and a surname with its title are one tile', () => {
+  const tiles = (s) => chunksOf(W(s)).map((c) => c.w).join('|');
+  knowNames(['王', '安妮']);
+  assert.equal(tiles('是 不 是 太 大 了'), '是不是|太|大|了');
+  assert.equal(tiles('你 要 不要 喝 茶'), '你|要不要|喝茶');
+  assert.equal(tiles('你 来 看 一 看 吧'), '你|来|看一看|吧');
+  assert.equal(tiles('他 一 个 一 个 地 写'), '他|一个|一个|地|写');
+  assert.equal(tiles('书店 在 商店 后 边'), '书店|在|商店|后边');
+  assert.equal(tiles('晚上 王 先生 不 做饭'), '晚上|王先生|不|做饭');
+  assert.equal(tileCount(W('王 先生 做饭')), 2);
+});
+
+test('the subject may stand anywhere among the time phrases', () => {
+  knowNames(['王', '安妮']);
+  assert.deepEqual(answersOf(W('星期天 安妮 七点 起床')).sort(), ['安妮星期天七点起床', '星期天七点安妮起床', '星期天安妮七点起床'].sort());
+  assert.ok(answersOf(W('晚上 王 先生 做饭')).includes('王先生晚上做饭'));
+  assert.ok(answersOf(W('我 和 爸爸 去 医院')).includes('爸爸和我去医院'));
+  assert.deepEqual(answersOf(W('我 和 爸爸 的 朋友 去 医院')), ['我和爸爸的朋友去医院']);
+});
+
+test('which words a recognizer heard', () => {
+  const s = [['你', 'nǐ'], ['生病', 'shēngbìng'], ['了', 'le'], ['，', ','], ['我们', 'wǒmen'], ['去', 'qù'], ['医院', 'yīyuàn'], ['吧', 'ba'], ['。', '.']];
+  const read = (ch) => ({ 他: ['tā'], 她: ['tā'], 八: ['bā'], 吧: ['ba'] }[ch] || []);
+  assert.ok(heardWords('你生病了我们去医院吧', s, read).every(Boolean));
+  assert.deepEqual(heardWords('你病了我去医院', s, read), [true, false, true, true, false, true, true, false, true]);
+  assert.deepEqual(heardWords('', [['她', 'tā'], ['好', 'hǎo']], read), [false, false]);
+  assert.deepEqual(heardWords('他好', [['她', 'tā'], ['好', 'hǎo']], read), [true, true]);
+  assert.deepEqual(heardWords('你去去', [['去', 'qù'], ['吧', 'ba']], read), [true, false]);
 });

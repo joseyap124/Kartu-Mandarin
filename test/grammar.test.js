@@ -72,3 +72,19 @@ test('celah: kata kunci berurutan menjadi satu celah', () => {
   const o = optionsFor([...ex, ['a', 'b', 'c', '去不去']], { x: [] }, () => 0.5);
   assert.equal(o.length, 4); assert.ok(o.includes('去不去'));
 });
+
+test('celah: sebanyak bagian jawabannya (太…了 mengisi dua), juga di soal per bab', () => {
+  const lessons = JSON.parse(readFileSync(new URL('../web/lessons.json', import.meta.url), 'utf8'));
+  const all = [...g.pts.flatMap((p) => p.ex), ...lessons.flatMap((c) => c.g.flatMap((x) => x.x))];
+  let two = 0;
+  for (const ex of all) {
+    const parts = ex[4].split('…');
+    const gaps = gapWords(ex).filter((w) => w.gap).length;
+    assert.equal(gaps, parts.length, `${ex[0]}: ${ex[4]}`);
+    // Filled in, the gaps spell the sentence again.
+    let n = 0;
+    assert.equal(gapWords(ex).map((w) => (w.gap ? parts[n++] : w[0])).join(''), ex[0]);
+    if (gaps > 1) two++;
+  }
+  assert.ok(two > 100, `examples with more than one gap: ${two}`);
+});

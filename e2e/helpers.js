@@ -45,6 +45,20 @@ export const stubSpeech = (page) => page.evaluate(() => {
   window.speechSynthesis.speak = (u) => { if (!window.__inSay) window.__said.push(u.text); u.onend?.(); };
   HTMLMediaElement.prototype.play = function play() { setTimeout(() => this.dispatchEvent(new Event('ended')), 0); return Promise.resolve(); };
 });
+/** A stand-in recognizer that "hears" the guesses in window.__say; window.__deaf is the error it gives instead. */
+export const fakeEar = (page) => page.evaluate(() => {
+  const F = class {
+    start() {
+      setTimeout(() => {
+        if (window.__deaf) this.onerror?.({ error: window.__deaf });
+        else if (window.__say?.length) this.onresult?.({ results: [window.__say.map((t) => ({ transcript: t }))] });
+        this.onend?.();
+      }, 30);
+    }
+    stop() {}
+  };
+  for (const k of ['webkitSpeechRecognition', 'SpeechRecognition']) Object.defineProperty(window, k, { value: F, configurable: true, writable: true });
+});
 export const shot = async (page, name) => { if (shots) await page.screenshot({ path: `${shots}/${name}.png` }); };
 export const noOverflow = async (page) => assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'page scrolls sideways');
 export const deckId = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].id);

@@ -58,6 +58,7 @@ const FIELDS = {
   listens: (v) => mapOf(v, ID, cleanResult),
   exams: (v) => mapOf(v, ID, cleanResult),
   grams: (v) => mapOf(v, ID, cleanResult),
+  path: (v) => mapOf(v, ID, (p) => (isObj(p) ? mapOf(p, /^[a-z]{1,8}$/, (x) => num(x, FAR)) : undefined)),
   mocks: (v) => mapOf(v, /^[1-6]$/, (l) => (Array.isArray(l) ? l.filter(isObj).map(cleanMock).slice(0, 10) : undefined)),
   myReads: (v) => (Array.isArray(v) ? ownIds(v.filter((o) => isObj(o) && str(o.text).trim()).map(cleanRead)) : []),
   logs: (v) => mapOf(v, ID, cleanLog),
@@ -109,7 +110,7 @@ export function restored(S, b, { win = false, now = Date.now() } = {}) {
   const { [S.dev]: log = S.log || {}, ...logsOther } = b.logs || {};
   const out = { ...S, decks, tomb, myReads, removed: (b.removed || S.removed || []).filter((id) => !decks.some((d) => d.src === id)) };
   if (b.logs) Object.assign(out, { log, logsOther });
-  for (const k of ['streak', 'reads', 'listens', 'exams', 'mocks', 'grams', 'tonePairs']) if (b[k]) out[k] = copy(b[k]);
+  for (const k of ['streak', 'reads', 'listens', 'exams', 'mocks', 'grams', 'path', 'tonePairs']) if (b[k]) out[k] = copy(b[k]);
   // The reminder needs this phone's own permission, so that switch stays as it is.
   if (b.set) out.set = { ...S.set, ...b.set, remind: S.set.remind };
   return out;
