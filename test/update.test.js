@@ -9,7 +9,7 @@ test('update: versions compare by number, not as text', () => {
   for (const bad of [null, undefined, '', '1.0', 'v1.0.x', '1.0.176-beta', 'latest']) assert.equal(parseVersion(bad), null, String(bad));
   assert.equal(newer('v1.0.177', '1.0.176'), true);
   assert.equal(newer('1.0.10', '1.0.9'), true, '10 is newer than 9');
-  assert.equal(newer('2.0.0', '1.0.999'), true);
+  assert.equal(newer('v2.0.0', '1.0.185'), true, 'a new series starts at 0');
   assert.equal(newer('1.0.176', '1.0.176'), false);
   assert.equal(newer('1.0.175', '1.0.176'), false);
   assert.equal(newer('1.0.177', 'web'), false);
@@ -44,11 +44,12 @@ test('update: an automatic check runs at most every few hours, never for a local
   assert.equal(checkDue('1.0.176', now - 60_000, now), false, 'just checked');
   assert.equal(checkDue('1.0.176', now - CHECK_EVERY - 1, now), true);
   assert.equal(checkDue('1.0.176', now + 86_400_000, now), true, 'a check "in the future" (clock changed) does not block');
-  assert.equal(checkDue('1.0.0', undefined, now), false, 'local build without a run number');
+  assert.equal(checkDue('2.0.0', undefined, now), true, 'the first of a series');
+  assert.equal(checkDue('0.0.0', undefined, now), false, 'local build');
   assert.equal(checkDue(null, undefined, now), false);
   assert.equal(isRelease('1.0.176'), true);
-  assert.equal(isRelease('2.0.200'), true);
-  for (const v of ['1.0.0', '2.0.0', '', null, 'web']) assert.equal(isRelease(v), false, String(v));
+  assert.equal(isRelease('2.0.0'), true);
+  for (const v of ['0.0.0', '', null, 'web']) assert.equal(isRelease(v), false, String(v));
 });
 
 test('update: the web version keeps every module offline (sw.js lists what app.js imports)', () => {

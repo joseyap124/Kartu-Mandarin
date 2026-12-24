@@ -40,7 +40,7 @@ const REMOTE = 'https://raw.githubusercontent.com/joseyap124/Kartu-Mandarin/main
 const NATIVE = Boolean(window.Capacitor?.isNativePlatform?.());
 window.__androidBack = () => androidBack(); // for tests: what the Android back button would do
 const Plugins = window.Capacitor?.Plugins ?? {};
-// Which build this is: scripts/build.js writes { commit, date } here. null when served straight from web/.
+// Which build this is: scripts/build.js writes { series, commit, date } here. null when served straight from web/.
 const BUILD = null;
 const app = document.getElementById('app');
 
@@ -5439,10 +5439,10 @@ function drawUpdRow(note = '') {
   });
 }
 
-// "1.0.171 · 21 Des 2026 · dd99539" in the app, "Web · 21 Des 2026 · dd99539" on the web.
+// "2.0.1 · 21 Des 2026 · dd99539" in the app, "2.0 (web) · 21 Des 2026 · dd99539" on the web.
 function verText(apk = '') {
   const when = BUILD?.date ? new Date(`${BUILD.date}T12:00`).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
-  const parts = [apk || (NATIVE ? '' : BUILD ? 'Web' : ''), when, BUILD?.commit || ''].filter(Boolean);
+  const parts = [apk || (NATIVE || !BUILD ? '' : `${BUILD.series} (web)`), when, BUILD?.commit || ''].filter(Boolean);
   return parts.length ? parts.join(' · ') : 'Versi pengembangan';
 }
 

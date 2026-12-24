@@ -4,8 +4,10 @@ name: Android APK
 # GitHub Release, to download straight from the phone (Releases → Xiaoka-<version>.apk). Nothing is
 # published when a test fails. "Run workflow" on main publishes an APK even when nothing changed.
 #
-# The version is this workflow's run number. Keep this file's name: a new file starts at 1 again, and
-# Android does not install a lower version over a higher one.
+# The version people see is the series in package.json (2.0) and a number that each release raises by one:
+# 2.0.0, 2.0.1, ... For a new series, change "version" in package.json. Android itself compares versionCode,
+# which is this workflow's run number. Keep this file's name: a new file starts at 1 again, and Android does
+# not install a lower versionCode over a higher one.
 on:
   push:
     branches: [main]
@@ -41,6 +43,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       app: ${{ steps.diff.outputs.app }}
+      version: ${{ steps.diff.outputs.version }}
     steps:
       - uses: actions/checkout@v4
       - id: diff
@@ -48,9 +51,16 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           app=true
-          last=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name) || last=
-          if [ -n "$last" ] && [ "$GITHUB_RUN_NUMBER" -lt "${last##*.}" ]; then
-            echo "::error::Nomor versi turun: $last sudah terbit, workflow ini baru di $GITHUB_RUN_NUMBER."
+          # Only "404" means that there is no release yet. Any other failure stops here: without the last
+          # number, an old one would be given out again.
+          if ! last=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name 2>"$RUNNER_TEMP/gh.txt"); then
+            cat "$RUNNER_TEMP/gh.txt"
+            grep -q 'HTTP 404' "$RUNNER_TEMP/gh.txt"
+            last=
+          fi
+          # v1.0.185 was run 185.
+          if [ "$GITHUB_REPOSITORY" = joseyap124/Kartu-Mandarin ] && [ "$GITHUB_RUN_NUMBER" -le 185 ]; then
+            echo "::error::versionCode turun: v1.0.185 sudah terbit, workflow ini baru di jalan ke-$GITHUB_RUN_NUMBER."
             exit 1
           fi
           if [ "$GITHUB_EVENT_NAME" = push ] && [ -n "$last" ] &&
@@ -58,8 +68,16 @@ jobs:
             git diff --quiet "$last" HEAD -- web ':(exclude)web/decks' android package.json package-lock.json capacitor.config.json scripts/build.js; then
             app=false
           fi
-          echo "Rilis terakhir: ${last:-belum ada}. APK baru: $app"
+          series=$(node -p "require('./package.json').version.split('.').slice(0, 2).join('.')")
+          version="$series.0"
+          if [ "${last%.*}" = "v$series" ]; then version="$series.$((${last##*.} + 1))"; fi
+          if [ -n "$last" ] && [ "$(printf '%s\n' "${last#v}" "$version" | sort -V | tail -n 1)" != "$version" ]; then
+            echo "::error::Nomor versi turun: $last sudah terbit, dan package.json masih di seri $series."
+            exit 1
+          fi
+          echo "Rilis terakhir: ${last:-belum ada}. APK baru: $app (versi $version)"
           echo "app=$app" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
 
   apk:
     needs: [changes, test]
@@ -68,6 +86,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    env:
+      VERSION: ${{ needs.changes.outputs.version }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -103,7 +123,7 @@ jobs:
         # Maven Central sometimes answers 429 (too many requests); wait and try again before failing.
         run: |
           for i in 1 2 3; do
-            ./gradlew --no-daemon assembleRelease -PversionCode=${{ github.run_number }} && exit 0
+            ./gradlew --no-daemon assembleRelease -PversionCode=${{ github.run_number }} -PversionName="$VERSION" && exit 0
             echo "Build gagal (percobaan $i dari 3), coba lagi dalam 60 detik."
             sleep 60
           done
@@ -111,13 +131,13 @@ jobs:
       - name: Rename APK
         run: |
           mkdir -p out
-          cp android/app/build/outputs/apk/release/app-release.apk "out/Xiaoka-1.0.${{ github.run_number }}.apk"
+          cp android/app/build/outputs/apk/release/app-release.apk "out/Xiaoka-$VERSION.apk"
           ls -l out
       # A short-lived copy for testing a PR build; a full artifact quota must not fail the build.
       - uses: actions/upload-artifact@v4
         continue-on-error: true
         with:
-          name: Xiaoka-1.0.${{ github.run_number }}
+          name: Xiaoka-${{ env.VERSION }}
           path: out/*.apk
           if-no-files-found: error
           retention-days: 7
@@ -127,13 +147,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           printf '**Cara pasang:** unduh file .apk di bawah dari HP, lalu buka untuk memasang (izinkan "Instal aplikasi tidak dikenal" kalau diminta). Bisa dipasang di atas versi 1.0.138 atau yang lebih baru; data tetap aman.\n\n**Dari versi 1.0.137 atau lebih lama:** kunci tanda tangan APK sudah diganti, jadi sinkronkan data dulu (Pengaturan > Sinkronisasi), hapus aplikasi lama, lalu pasang yang ini.\n' > notes.md
-          tag="v1.0.${{ github.run_number }}"
-          # A re-run keeps the run number: replace the APK of that release instead of failing.
+          tag="v$VERSION"
+          # "Re-run failed jobs" keeps the version: replace the APK of that release instead of failing.
           if gh release view "$tag" >/dev/null 2>&1; then
             gh release upload "$tag" out/*.apk --clobber
           else
             gh release create "$tag" out/*.apk \
-              --title "Xiaoka 1.0.${{ github.run_number }}" \
+              --title "Xiaoka $VERSION" \
               --notes-file notes.md \
               --target "${{ github.sha }}"
           fi

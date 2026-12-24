@@ -265,11 +265,11 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   Kotaknya sebesar ruang yang tersisa (`fit()`): kata di atasnya dan semua tombol di bawahnya harus tetap terlihat, 220–560 px, dan paling dekat 24 px dari tepi layar, karena geseran dari tepi adalah gerakan Kembali Android. Dihitung ulang hanya bila lebar halaman berubah (ponsel diputar), lalu `writer.updateDimensions()`. Layar lanskap yang pendek memakai dua kolom. Setiap `ask1()` menaikkan `asked`; kode yang menunggu data (`await`, `setTimeout`) wajib memeriksa `live()` dulu, supaya papan dari cara menulis sebelumnya tidak menimpa kotak yang baru.
 - Semua papan tulis: goresan yang dimulai dekat tepi layar bisa diambil ponsel sebagai gerakan Kembali. Halaman melihatnya sebagai `pointercancel`, lalu Kembali saat jari diangkat. `strokeCut` mencatatnya: potongan goresan itu dibuang (hanzi-writer diberi `touchend` buatan, kalau tidak goresan berikutnya hilang) dan `androidBack()` mengabaikan satu Kembali itu. Kanvas hanya mengikuti jari yang terakhir menyentuh (`finger`), jadi jempol yang menempel tidak ikut menggambar. e2e memakai sentuhan sungguhan lewat `Input.dispatchTouchEvent`.
   Catatan urutan/arah: `hwrCheck(strokes, ch)` (pesan `check` ke worker) → `strokeCheck()` di `lib/hwr.js`: pasangan goresannya dari `compare()`, jadi urutan lain hanya dianggap salah bila menjelaskan gambar itu jelas lebih baik daripada urutan yang benar (`SWAP` per goresan); goresan yang mirip (三, 川) tidak dituduh terbalik. `order` = goresan yang datang setelah goresan yang seharusnya belakangan, ditambah sisi kotak yang digambar tidak berurutan (`mixed`); `reversed` = goresan > `LONG` (0.25) yang ujungnya terbalik. Diukur dengan gambar tiruan (bukan tulisan orang), termasuk yang bagiannya tidak seimbang: salah tuduh 0%, dua goresan tertukar terdeteksi 99–100%, arah terbalik 100%. Hanya catatan, tidak pernah membuat jawaban salah.
-- Versi: `const BUILD = null;` di `web/app.js` diganti `scripts/build.js` dengan `{ commit, date }` (dari `git log -1`, cadangan `GITHUB_SHA`); build gagal bila baris itu hilang. Pengaturan → Tentang → `#ver`: di Android `Plugins.App.getInfo().version` (versionName `1.0.<run>`) + tanggal + commit; di web "Web · tanggal · commit"; dari `web/` "Versi pengembangan".
+- Versi: `const BUILD = null;` di `web/app.js` diganti `scripts/build.js` dengan `{ series, commit, date }` (seri dari `package.json`, sisanya dari `git log -1`, cadangan `GITHUB_SHA`); build gagal bila baris itu hilang. Pengaturan → Tentang → `#ver`: di Android `Plugins.App.getInfo().version` (versionName) + tanggal + commit; di web "2.0 (web) · tanggal · commit"; dari `web/` "Versi pengembangan".
 - APK baru (Android): `checkUpdate()` di `web/app.js` + `web/lib/update.js` membaca `releases/latest` dari API GitHub
   (tanpa token: 60 permintaan/jam per IP), otomatis paling sering tiap 6 jam (saat dibuka dan `App` `resume`), atau
   sekarang lewat tombol Periksa di baris Versi. Hasilnya di localStorage `kartu-mandarin.update` (tidak ikut sinkron/cadangan).
-  Kartu di Beranda (di bawah `.daycard`) bisa ditutup per versi; Pengaturan tetap menawarkannya. Build lokal (`1.0.0`) tidak
+  Kartu di Beranda (di bawah `.daycard`) bisa ditutup per versi; Pengaturan tetap menawarkannya. Build lokal (`0.0.0`) tidak
   memeriksa. Tautan hanya dipakai bila mengarah ke `github.com/joseyap124/Kartu-Mandarin/`; kalau repo atau nama APK di
   `android.yml` berubah, ubah `RELEASES`/`OWN` di `lib/update.js`.
 - Service worker (`web/sw.js`): satu versi aplikasi = satu cache, dipasang utuh dan tidak berubah sesudahnya, jadi halaman
@@ -418,8 +418,11 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
 - APK hanya dibuat bila isinya berbeda dari rilis terakhir (job `changes`: `web/` tanpa `web/decks/`, `android/`, paket npm,
   konfigurasi Capacitor, `scripts/build.js`), karena setiap rilis meminta semua pengguna memperbarui aplikasi. **Run workflow**
   pada `main` menerbitkan APK tanpa syarat itu.
-- Nomor versi APK = nomor jalan `android.yml`. Jangan mengganti nama berkas workflow itu: nomornya mulai lagi dari 1, dan
-  Android menolak versi yang lebih rendah.
+- Nomor versi: seri dari `version` di `package.json` (2.0), lalu angka yang naik satu setiap rilis: 2.0.0, 2.0.1, dan seterusnya
+  (dihitung job `changes` dari rilis terakhir; jangan dinaikkan dengan tangan). Seri baru, misalnya 2.1, dibuat dengan mengganti
+  `version` di `package.json` (dan `package-lock.json`), hanya bila pemilik memintanya. `versionCode` = nomor jalan
+  `android.yml`. Jangan mengganti nama berkas workflow itu: nomornya mulai lagi dari 1, dan Android menolak `versionCode` yang
+  lebih rendah.
 
 ## Audit UI/UX (skill ui-ux-pro-max)
 

@@ -35,10 +35,10 @@ export function fromRelease(r) {
   return ours(r.html_url) ? { version: v.join('.'), url: r.html_url, size: 0 } : null;
 }
 
-/** Whether this APK came from a release (1.0.<run>); a local build is 1.0.0 and is never offered one. */
+/** Whether this APK came from a release (2.0.x); a local build is 0.0.0 and is never offered one. */
 export function isRelease(version) {
   const v = parseVersion(version);
-  return Boolean(v && v[2] > 0);
+  return Boolean(v && v.some((n) => n > 0));
 }
 
 /** Whether an automatic check is due: never for a local build, else every CHECK_EVERY. */

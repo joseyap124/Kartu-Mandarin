@@ -203,7 +203,7 @@ Set di `web/decks/` muncul sendiri di aplikasi. Saat dibuka dengan internet, apl
 ## Pasang di Android (APK)
 
 1. Buka halaman **[Releases](https://github.com/joseyap124/Kartu-Mandarin/releases)** dari HP.
-2. Unduh file **`Xiaoka-1.0.x.apk`** yang paling atas.
+2. Unduh file **`Xiaoka-2.0.x.apk`** yang paling atas.
 3. Buka file tersebut. Kalau Android bertanya, izinkan **"Instal aplikasi tidak dikenal"**.
 
 Setiap kali isi aplikasi di `main` berubah dan semua uji lulus, GitHub Actions menerbitkan APK baru. Perubahan yang hanya menyangkut dokumentasi, uji, atau set di `web/decks/` tidak menerbitkan APK. APK baru bisa dipasang di atas versi lama tanpa kehilangan data. Aplikasi ini terpisah dari Grow, dengan ID `com.joseyap.kartumandarin`.
@@ -242,7 +242,7 @@ npm install
 npm start          # http://localhost:5174
 ```
 
-Versi yang sedang dipakai tertera di **Pengaturan → Tentang → Versi**: nomor APK (`1.0.<nomor build>`) di Android atau "Web" di peramban, lalu tanggal dan kode commit yang dicap `npm run build`. Saat dijalankan langsung dari `web/` (pengembangan) tertulis "Versi pengembangan".
+Versi yang sedang dipakai tertera di **Pengaturan → Tentang → Versi**: nomor APK (mis. `2.0.1`) di Android atau `2.0 (web)` di peramban, lalu tanggal dan kode commit yang dicap `npm run build`. Saat dijalankan langsung dari `web/` (pengembangan) tertulis "Versi pengembangan".
 
 Versi web diterbitkan otomatis ke GitHub Pages setelah semua uji lulus (workflow `pages.yml`, dipanggil `android.yml`), di **https://joseyap124.github.io/Kartu-Mandarin/**. Penerbitan itu baru jalan setelah **Settings → Pages → Source: GitHub Actions** diaktifkan sekali. Di Chrome Android, buka alamat itu lalu pilih ⋮ → **Tambahkan ke layar utama** supaya bisa dipakai tanpa internet. Di iPhone dan iPad, pasang juga lewat Safari (**Bagikan → Tambah ke Layar Utama**): Safari menghapus data situs yang tidak dibuka selama tujuh hari pemakaian, kecuali situs yang dipasang di Layar Utama. `npm run build` juga menghasilkan folder `dist/` yang bisa diunggah ke hosting statis lain (Netlify, Cloudflare Pages).
 

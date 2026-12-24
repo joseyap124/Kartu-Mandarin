@@ -28,13 +28,14 @@ export function build(dist) {
   fs.rmSync(dist, { recursive: true, force: true });
   fs.cpSync(path.join(root, 'web'), dist, { recursive: true });
   fs.writeFileSync(path.join(dist, '.nojekyll'), '');
-  // The build (commit and its date) goes into app.js, for Settings → Tentang → Versi.
+  // The build (its series, 2.0, its commit and the date) goes into app.js, for Settings → Tentang → Versi.
+  const series = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8')).version.split('.').slice(0, 2).join('.');
   let commit = (process.env.GITHUB_SHA || '').slice(0, 7);
   let date = '';
   try {
     [commit, date] = execFileSync('git', ['log', '-1', '--format=%h|%cs'], { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim().split('|');
   } catch { /* not a git checkout: keep GITHUB_SHA, if any */ }
-  stamp(path.join(dist, 'app.js'), 'const BUILD = null;', `const BUILD = ${JSON.stringify(commit ? { commit, date } : null)};`);
+  stamp(path.join(dist, 'app.js'), 'const BUILD = null;', `const BUILD = ${JSON.stringify({ series, commit, date })};`);
   stampSw(dist);
   return commit ? ` (${commit} ${date})` : '';
 }
