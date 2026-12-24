@@ -76,6 +76,11 @@ dan 下不下雨, dan paruh kedua kata kerja yang diulang (看看 kàn kan; daft
 nada penuh, lihat `sentencePlan()`). 场 untuk hujan, salju, sakit, dan kebakaran ditandai `场{cháng}`, untuk pertandingan dan pertunjukan chǎng.
 个人 sesudah angka, 每, 几, 多, 两, dan 半 dipisah menjadi 个 + 人 otomatis. 不 yang berarti "tidak bisa" juga ringan (听不懂 tīng bu dǒng) bila kata kerja dan hasilnya ada di `CANNOT`.
 过 sesudah kata yang tidak ada di `GUO_AFTER`/`GUO4_AFTER` wajib ditandai `过{guo}` (pernah) atau `过{guò}` (lewat).
+Hanzi tunggal berbacaan dua (`MARKED`: 长 只 种 干 假 数 倒 转 落 划 吐 量 调 空 当 结 称 露 为 …) selalu ditandai, mis. `长{zhǎng}`; begitu pula 着
+sesudah kata di `ZHAO_AFTER` (睡着{zháo}). Tanpa tanda, pembangun melaporkannya dan tidak menebak.
+Pembangun memotong kata terpanjang dari kiri, jadi kata bisa menelan huruf kata berikutnya: 认真地点头 → 地点|头. Tulis `_` di batas yang benar
+(`认真地{de}_点头`, `从_中国`, `第一天_上班`, `说的_话`). `test/segment.test.js` membandingkan potongan semua bacaan, tata bahasa, dan bab dengan
+pemotong aplikasi dan menyebut kalimat yang batasnya bersilang.
 Draf boleh ditaruh di
 `scripts/readings/draft/` (tidak ikut dibangun) lalu dipindah bila semua bab sudah lengkap, karena uji
 meminta setiap bab dalam satu tingkat punya cerita.
@@ -87,6 +92,14 @@ mempertahankan inti yang salah. Jangan memakai kejadian lain dari bab yang sama 
 sebagai jawaban yang benar juga.
 Kesinambungan cerita bab: kebun kopi paman Ani (叔叔) ada di kampung halamannya di Indonesia; kebun kopi di Yunnan
 milik paman Da Wen (舅舅, pihak ibu), dan bab HSK 6 berpegang pada itu.
+
+### Kata yang bisa diketuk di kalimat contoh dan "Bacaan saya"
+
+Kalimat yang tidak dipotong oleh pembangun dipotong saat ditampilkan oleh `web/lib/segment.js`: kata terpanjang dari kiri, kecuali bila huruf
+terakhirnya lebih cocok untuk kata berikutnya (从|中国, 有|时间, 留|下来). `CUT` dan `KEEP` berisi perkecualian satu per satu. Batasnya diukur
+terhadap pinyin 5.931 kalimat contoh kartu (salah gabung 64 → 3); setelah mengubah aturannya, ukur lagi dan tambahkan kasusnya di
+`test/segment.test.js`. Nama dan kata sehari-hari yang dipakai kalimat contoh tetapi tidak ada di set mana pun (北京, 乐队) ada di
+`web/lib/extra-words.js`, hanya untuk ketukan; halaman kata dan Cari memakai kamus lengkap.
 
 ## Tata bahasa
 

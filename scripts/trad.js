@@ -3,7 +3,7 @@
 // A simplified hanzi can stand for several traditional ones (发 is 發 "send" or 髮 "hair";
 // 干 is 乾, 幹 or 干), so words are looked up whole, by reading where it matters:
 //   w:   word → traditional, or { "gan1": "乾", "gan4": "幹" } when the readings differ;
-//        only words of dict.json whose traditional form differs from the simplified one
+//        only words of dict.json and web/lib/extra-words.js whose traditional form differs from the simplified one
 //   c:   hanzi → traditional, for hanzi with exactly one traditional form that differs
 //        (used for words not in w, such as the user's own cards)
 //   amb: hanzi with more than one traditional form; a word not in w that has one is not converted
@@ -14,13 +14,14 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { sylKeys, sameReading } from '../web/lib/audio.js';
 import { numToMark } from '../web/lib/pinyin.js';
+import { EXTRA } from '../web/lib/extra-words.js';
 import { tw } from './tw.js';
 
 const root = join(fileURLToPath(import.meta.url), '..', '..');
 const cedPath = process.argv[2];
 if (!cedPath) { console.error('Pemakaian: node scripts/trad.js <cedict.json>'); process.exit(2); }
 const ced = JSON.parse(readFileSync(cedPath, 'utf8'));
-const dict = JSON.parse(readFileSync(join(root, 'web', 'dict.json'), 'utf8'));
+const dict = { ...JSON.parse(readFileSync(join(root, 'web', 'dict.json'), 'utf8')), ...Object.fromEntries(EXTRA) };
 
 // Variant spellings would only add noise. Proper nouns (capitalised pinyin) are kept apart: they
 // count only for a word with no common entry (中国 Zhōngguó is one; 干 Gān the surname is not).

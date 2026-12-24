@@ -2,6 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { segment } from '../web/lib/segment.js';
+import { EXTRA } from '../web/lib/extra-words.js';
+import { syllables } from '../web/lib/pinyin.js';
 import { dictText, buildDict } from '../scripts/dict.js';
 
 const words = new Set(['我们', '我', '们', '学习', '中文', '学', '中国', '国人']);
@@ -71,6 +73,52 @@ test('the words of the stories, the grammar and the chapters are cut where the a
   };
   for (const f of ['readings', 'grammar', ...[1, 2, 3, 4, 5, 6].map((n) => `lessons-${n}`)]) walk(JSON.parse(fs.readFileSync(new URL(`../web/${f}.json`, import.meta.url), 'utf8')), null);
   assert.deepEqual(bad.slice(0, 40), []);
+});
+
+/** The cards' examples: the hanzi and the borders their pinyin shows, for those whose syllables can be counted. */
+function examples() {
+  const out = [];
+  const dir = new URL('../web/decks/', import.meta.url);
+  for (const f of fs.readdirSync(dir, { recursive: true })) {
+    if (!f.endsWith('.json') || f.endsWith('index.json')) continue;
+    for (const c of JSON.parse(fs.readFileSync(new URL(f, dir), 'utf8')).cards || []) {
+      const m = String(c.ex || '').match(/^([\p{Script=Han}\p{P}\s]+?)\s+(.*)$/u);
+      if (!m) continue;
+      const chars = han(m[1]); const cuts = new Set([0]); const read = []; let i = 0;
+      for (const w of m[2].split(/\s+[—–]\s+/)[0].split(/[\s-]+/)) {
+        const p = w.replace(/^[^\p{L}]+|[^\p{L}]+$/gu, '');
+        if (!p) continue;
+        const n = syllables(p).length + (/r$/.test(p) && chars[i + syllables(p).length] === '儿' ? 1 : 0);
+        read.push([chars.slice(i, i + n).join(''), p]);
+        cuts.add(i += n);
+      }
+      if (i === chars.length) out.push({ zh: m[1], cuts, read });
+    }
+  }
+  return out;
+}
+const canTap = (w) => dictWords(w) || EXTRA.has(w);
+
+test('the words that can be tapped in the examples end where their pinyin says a word ends', () => {
+  const list = examples();
+  assert.ok(list.length > 5500, `only ${list.length} examples`);
+  const bad = list.flatMap(({ zh, cuts }) => {
+    const wrong = crossing(segment(zh, canTap, 8).map((x) => x.text).filter((w) => han(w).length), cuts);
+    return wrong.length ? [`${wrong.join(' ')}: ${zh}`] : [];
+  });
+  assert.ok(bad.length <= 4, bad.join('\n')); // 通|通风 and 大|海边, where both cuts can be read, and room for two more
+});
+
+test('names and everyday words outside the sets: none is in a set, each is read as in the examples', () => {
+  const flat = (p) => p.toLowerCase().replace(/[^\p{L}]/gu, '');
+  const list = examples();
+  for (const [h, [[p, m]]] of EXTRA) {
+    assert.ok(!dictWords(h), `${h} is in a set`);
+    assert.equal(syllables(p).length, [...h].length, `${h} ${p}`);
+    assert.ok(m && !/\p{Script=Han}/u.test(m), h);
+    const uses = list.filter((e) => e.zh.includes(h));
+    assert.ok(!uses.length || uses.some((e) => flat(e.read.map((r) => r[1]).join('')).includes(flat(p))), `${h} ${p}`);
+  }
 });
 
 test('dict.json is up to date with web/decks (run npm run dict)', () => {

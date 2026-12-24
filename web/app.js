@@ -8,6 +8,7 @@ import { makeBackup, readBackup, restored, clean } from './lib/backup.js';
 import { validateDeckFile, deckFromFile, mergeDeck, plan } from './lib/sync.js';
 import { toneTargets, gradeTones, listenChoices, writableChars } from './lib/drill.js';
 import { segment } from './lib/segment.js';
+import { EXTRA } from './lib/extra-words.js';
 import { searchWords, searchNear, parseLead, prepareSearch, wordsWithChar, wordsContaining, sentencesWith, levelOf } from './lib/search.js';
 import { parseCedict, indexCedict } from './lib/cedict.js';
 import { stamp, accept, adopt, bury, mergeState, toSyncFile, allLogs } from './lib/merge.js';
@@ -1415,8 +1416,7 @@ function exHtml(ex) {
   const m = String(ex).match(EX_HANZI);
   if (!m || !/\p{Script=Han}/u.test(m[1])) return esc(ex);
   const [pin, ...rest] = m[2].split(/\s+[—–]\s+/);
-  const words = DICT ? segment(m[1], (w) => DICT.has(w), DICT.maxLen).map((x) => (x.word
-    ? `<button type="button" class="w" data-w="${esc(x.text)}">${esc(zh(x.text))}</button>` : esc(zh(x.text)))).join('') : `<span data-ex="${esc(m[1])}">${esc(zh(m[1]))}</span>`;
+  const words = DICT ? tapWords(m[1]) : `<span data-ex="${esc(m[1])}">${esc(zh(m[1]))}</span>`;
   return `<span class="hz">${words}</span><span class="expy">${esc(pin)}</span>${rest.length ? `<span class="exm">${esc(rest.join(' — '))}</span>` : ''}`;
 }
 
@@ -1425,6 +1425,14 @@ function exHtml(ex) {
 let DICT = null;
 let dictReady = Promise.resolve();
 let dictFile = null; // dict.json, read once
+/** The readings of a word that can be tapped, [[pinyin, meaning]]: from the sets, else a name or an everyday word outside them. */
+const rowsOf = (w) => DICT?.get(w) || EXTRA.get(w) || [];
+const cutWords = (text) => segment(text, (w) => Boolean(DICT?.has(w)) || EXTRA.has(w), DICT?.maxLen || 6);
+/** A sentence of which every known word can be tapped. */
+const tapWords = (text) => cutWords(text).map((x) => {
+  const shown = esc(DICT?.has(x.text) || !x.word ? zh(x.text) : zh(x.text, rowsOf(x.text)[0][0]));
+  return x.word ? `<button type="button" class="w" data-w="${esc(x.text)}">${shown}</button>` : shown;
+}).join('');
 /** After words were added, changed or removed in the sets: Cari and the word pages know them at once. */
 const wordsChanged = () => { dictReady = loadDict(); };
 async function loadDict() {
@@ -1465,7 +1473,7 @@ function showWord(btn) {
   closeWord();
   if (same) return;
   const w = btn.dataset.w;
-  const list = DICT?.get(w) || [];
+  const list = rowsOf(w);
   btn.classList.add('on');
   const pop = document.createElement('div');
   pop.id = 'wpop';
@@ -2537,7 +2545,7 @@ const myReads = () => S.myReads || (S.myReads = []);
 const readLog = () => S.reads || (S.reads = {});
 /** An own text gets the same shape as a built one; pinyin comes from the dictionary (first reading). */
 function ownPassage(o) {
-  const words = (zh) => segment(zh, (w) => DICT?.has(w), DICT?.maxLen || 6).map((x) => [x.text, x.word ? DICT.get(x.text)[0][0].split('/')[0] : '']);
+  const words = (zh) => cutWords(zh).map((x) => [x.text, x.word ? rowsOf(x.text)[0][0].split('/')[0] : '']);
   const tr = String(o.tr || '').split(/\n\s*\n|\n/).map((x) => x.trim()).filter(Boolean);
   const ps = String(o.text).split(/\n+/).map((x) => x.trim()).filter(Boolean).map((p, k) => [[p, words(p), k === 0 ? tr.join('\n') : '']]);
   return { id: o.id, own: true, t: o.t, ti: '', lv: 0, gl: {}, ps, q: [], n: hanCount(o.text) };
@@ -5619,8 +5627,7 @@ applyTheme();
 dictReady = loadDict();
 applyScript();
 if (tradOn()) loadTrad();
-dictReady.then(() => $$('[data-ex]').forEach((el) => { el.outerHTML = segment(el.dataset.ex, (w) => DICT.has(w), DICT.maxLen)
-  .map((x) => (x.word ? `<button type="button" class="w" data-w="${esc(x.text)}">${esc(zh(x.text))}</button>` : esc(zh(x.text)))).join(''); }));
+dictReady.then(() => $$('[data-ex]').forEach((el) => { el.outerHTML = tapWords(el.dataset.ex); }));
 watchSound(app);
 watchStage(app, { route: () => routeName, wanted: mascotOn, praised: (run) => { const p = praise(run); return p ? `<b class="hz" lang="zh-CN">${esc(zh(p.zh, p.py))}</b><small>${esc(p.py)} · ${run} benar beruntun</small>` : ''; } });
 route();

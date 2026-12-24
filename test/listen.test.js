@@ -41,3 +41,11 @@ test('a tiny pool gives fewer options rather than repeats', () => {
   const { opts } = meaningChoices(pool[0], pool);
   assert.deepEqual(opts.sort(), ['Dua.', 'Satu.']);
 });
+
+test('two meanings that differ only in saya/aku or dia/ia are never offered together', () => {
+  const pool = [{ zh: '甲', tr: 'Halo, namaku David.' }, { zh: '乙', tr: 'Maaf, saya terlambat.' }, { zh: '丙', tr: 'Maaf, aku terlambat.' }, { zh: '丁', tr: 'Dia guru.' }, { zh: '戊', tr: 'Ia guru.' }];
+  for (let k = 0; k < 20; k++) {
+    assert.equal(meaningChoices(pool[0], pool).opts.length, 3);
+    assert.equal(meaningChoices(pool[1], pool).opts.length, 3, 'nor beside the right answer');
+  }
+});

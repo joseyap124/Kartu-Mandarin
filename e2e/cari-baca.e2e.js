@@ -171,10 +171,16 @@ test('reading: an own text is saved on the device and split into words', async (
   const { page, errors } = await open();
   await page.goto(`${URL}#readnew`);
   await page.fill('#rt', 'Pelajaran 1');
-  await page.fill('#rx', '我是学生。\n我喜欢猫。');
+  await page.fill('#rx', '我是学生。\n我喜欢猫。\n北京的乐队来了。');
   await page.locator('#rsave').click();
   await page.waitForSelector('.rtext .w');
-  assert.deepEqual(await page.locator('.rtext .w').evaluateAll((els) => els.map((e) => e.dataset.w)), ['我', '是', '学生', '我', '喜欢', '猫']);
+  assert.deepEqual(await page.locator('.rtext .w').evaluateAll((els) => els.map((e) => e.dataset.w)), ['我', '是', '学生', '我', '喜欢', '猫', '北京', '的', '乐队', '来', '了']);
+  // Names and everyday words that are in no set are whole words too, not 北 "utara" and 乐 "gembira".
+  for (const [w, re] of [['北京', /Běijīng[\s\S]*Beijing/], ['乐队', /yuèduì[\s\S]*band/]]) {
+    await page.locator(`.rtext .w[data-w="${w}"]`).click();
+    await textIs(page, '#wpop', re);
+    await page.locator(`.rtext .w[data-w="${w}"]`).click();
+  }
   await page.locator('#rdone').click();
   await page.goto(`${URL}#read/saya`);
   assert.match(await page.locator('.rcard').innerText(), /Pelajaran 1[\s\S]*Sudah dibaca/);

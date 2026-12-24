@@ -7,7 +7,9 @@ export function storySentences(p) {
   return out;
 }
 
-const norm = (t) => String(t || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+// 我 is "saya" in one translation and "aku" in another, 他 "dia" or "ia": two choices that differ only there are the same.
+const ONE = { aku: 'saya', anda: 'kamu', ia: 'dia', beliau: 'dia' };
+const norm = (t) => String(t || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim().split(' ').map((w) => ONE[w] || w).join(' ');
 
 /**
  * Four meanings for sentence `s`: its own translation and three from `pool` (sentences of the
