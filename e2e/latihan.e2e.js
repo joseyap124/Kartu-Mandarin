@@ -266,6 +266,7 @@ test('write: a stroke that the phone takes for its Back gesture is let go and th
   // Cari Kata: Back closes the pad, but not when it comes from a stroke.
   await page.goto(`${URL}#search`);
   await page.waitForSelector('#hw-cands p:not(:has-text("Memuat"))', { timeout: 30000 });
+  await landed(page);
   await stroke(await onCanvas('#hw-canvas', medians[0]));
   await stroke(await onCanvas('#hw-canvas', medians[1]), { cut: true });
   assert.equal(await backed(), 'stroke');

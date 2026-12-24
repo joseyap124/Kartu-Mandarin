@@ -573,7 +573,7 @@
 安妮拍了很多美景，发给了家里人。 | Ani memotret banyak pemandangan indah dan mengirimkannya kepada keluarganya.
 印度尼西亚的气候和北京很不一样，一年四季都很暖和，没有零下的低温，也没有寒冷的冬天。 | Iklim Indonesia sangat berbeda dengan Beijing; sepanjang tahun hangat, tidak ada suhu rendah di bawah nol, juga tidak ada musim dingin yang membekukan.
 在她的国家，到处都能看到海洋。 | Di negaranya, laut bisa terlihat di mana-mana.
-回去的路上，下了一场大雨，天气降温了。 | Dalam perjalanan pulang turun hujan lebat, dan suhu pun turun.
+回去的路上，下了一场{cháng}大雨，天气降温了。 | Dalam perjalanan pulang turun hujan lebat, dan suhu pun turun.
 同事说：“我们要保护地球，多做环保的事。” | Seorang rekan berkata, "Kita harus melindungi bumi, lebih banyak melakukan hal yang ramah lingkungan."
 安妮说：“对，人是大自然的一部分，我们离不开自然。” | Ani berkata, "Betul, manusia adalah bagian dari alam, kita tidak bisa lepas dari alam."
 
@@ -979,7 +979,7 @@
 她抬头一看，窗户外边都是烟——楼下的一个厨房着火了！ | Dia mengangkat kepala dan melihat, di luar jendela penuh asap—sebuah dapur di lantai bawah terbakar!
 她马上停止看书，跑出去喊邻居们。 | Dia segera berhenti membaca dan berlari keluar memanggil para tetangga.
 楼里的人都跑了出来。有一位老奶奶走不动，安妮和邻居们一起把她抬了出去。 | Semua penghuni gedung berlari keluar. Ada seorang nenek yang tidak kuat berjalan; Ani dan para tetangga bersama-sama menggotongnya keluar.
-原来，一个年轻人做饭的时候忘了关火，引起了这场火。 | Ternyata, seorang pemuda lupa mematikan kompor saat memasak, sehingga menyebabkan kebakaran ini.
+原来，一个年轻人做饭的时候忘了关火，引起了这场{cháng}火。 | Ternyata, seorang pemuda lupa mematikan kompor saat memasak, sehingga menyebabkan kebakaran ini.
 还好火不大，很快就没有了，也没有人受伤。 | Untung apinya tidak besar dan cepat padam, juga tidak ada yang terluka.
 那个年轻人很后悔，说：“我差点儿使大家失去了家。” | Pemuda itu sangat menyesal dan berkata, "Aku hampir membuat semua orang kehilangan rumah."
 第二天，楼里停了电，电梯也暂停使用了。 | Keesokan harinya, listrik di gedung padam, lift juga untuk sementara tidak bisa dipakai.

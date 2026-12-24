@@ -364,7 +364,7 @@
 她在网上找到了一个社区开的课，专门教父母儿童急救和传染病防治。 | Dia menemukan di internet sebuah kelas yang diadakan komunitas, khusus mengajari orang tua pertolongan pertama untuk anak serta pencegahan dan pengobatan penyakit menular.
 老师是一位退休的医生，以前在医院工作了三十年。 | Gurunya seorang dokter pensiunan yang dulu bekerja di rumah sakit selama tiga puluh tahun.
 上课的人里，有一位坐轮椅的妈妈，她的腿是小时候生病留下的残疾。 | Di antara peserta kelas ada seorang ibu yang duduk di kursi roda; kakinya cacat akibat penyakit yang dideritanya waktu kecil.
-她说：“我小时候患了一场病，那时候医疗条件不好，父母也不懂，耽误了。 | Dia berkata, "Waktu kecil aku menderita suatu penyakit; waktu itu fasilitas kesehatan kurang baik, orang tuaku juga tidak paham, jadi terlambat ditangani.
+她说：“我小时候患了一场{cháng}病，那时候医疗条件不好，父母也不懂，耽误了。 | Dia berkata, "Waktu kecil aku menderita suatu penyakit; waktu itu fasilitas kesehatan kurang baik, orang tuaku juga tidak paham, jadi terlambat ditangani.
 所以我现在要多学一点儿，不能让我的孩子再吃这样的苦。” | Karena itu sekarang aku mau belajar lebih banyak; aku tidak boleh membiarkan anakku mengalami penderitaan seperti ini lagi."
 安妮听了，心里很感动，也很不是滋味。 | Mendengarnya, Ani sangat terharu sekaligus merasa getir.
 她马上报名，决定每个星期六都去上课。 | Dia mendaftar dan memutuskan untuk ikut kelas setiap hari Sabtu.
@@ -1070,7 +1070,7 @@
 睡觉以前，安妮靠在暖气旁边，对大文说：“我妈妈常说，人生就是衣食住行四个字。 | Sebelum tidur, Ani bersandar di dekat pemanas dan berkata kepada Da Wen, "Ibuku sering bilang, hidup itu hanyalah sandang, pangan, papan, dan transportasi.
 以前我觉得这四个字很简单，现在才{cái}知道，每一个字都不容易。” | Dulu aku kira keempatnya sangat sederhana; sekarang baru tahu, setiap satunya tidak mudah."
 大文说：“可是有了你们，每一个字都值得。” | Da Wen berkata, "Tapi karena ada kalian, setiap satunya sepadan."
-窗外开始下今年的第一场雪，屋子里暖暖的，安静极了。 | Di luar jendela mulai turun salju pertama tahun ini; di dalam rumah hangat dan sangat tenang.
+窗外开始下今年的第一场{cháng}雪，屋子里暖暖的，安静极了。 | Di luar jendela mulai turun salju pertama tahun ini; di dalam rumah hangat dan sangat tenang.
 ! 值得 | zhídé | sepadan, layak
 
 第二天早上，安妮第一个起床，想用热水洗澡。 | Keesokan paginya, Ani bangun paling awal dan ingin mandi air hangat.
@@ -1124,7 +1124,7 @@
 ! 中旬 | zhōngxún | pertengahan bulan
 
 问题出在云南。 | Masalahnya ada di Yunnan.
-今年的寒冬来得特别早，山里下了几场大雪，路不好走，运货的卡车走走停停。 | Musim dingin yang keras tahun ini datang sangat awal; di pegunungan turun beberapa kali salju lebat, jalannya sulit dilalui, dan truk pengangkut barang jalan-berhenti.
+今年的寒冬来得特别早，山里下了几场{cháng}大雪，路不好走，运货的卡车走走停停。 | Musim dingin yang keras tahun ini datang sangat awal; di pegunungan turun beberapa kali salju lebat, jalannya sulit dilalui, dan truk pengangkut barang jalan-berhenti.
 往年这个时候，咖啡豆早就运到北京了，今年却一直在路上。 | Pada tahun-tahun sebelumnya, saat seperti ini biji kopi sudah lama tiba di Beijing, tapi tahun ini terus tertahan di jalan.
 大文每天给云南打好几个电话，可是司机也没有办法：“老板，雪这么大，我总不能飞过去吧？” | Setiap hari Da Wen menelepon ke Yunnan beberapa kali, tapi sopirnya juga tidak berdaya, "Bos, saljunya selebat ini, masa aku terbang ke sana?"
 ! 运货 | yùnhuò | mengangkut barang
@@ -1392,7 +1392,7 @@
 ! 咖啡园 | kāfēiyuán | kebun kopi
 四月，大文和安妮带着山山去了一趟云南。 | Bulan April, Da Wen dan Ani membawa Shanshan pergi ke Yunnan.
 这是山山第一次坐飞机，也是安妮第一次以“老板娘”的身份去看舅舅村子里的咖啡园。 | Ini pertama kalinya Shanshan naik pesawat, dan juga pertama kalinya Ani mengunjungi kebun kopi di desa Paman dengan status sebagai "istri bos".
-两年前，一场山体滑坡毁了村里一大半的咖啡树，大文的公司帮村子重{chóng}建了咖啡园。 | Dua tahun lalu, sebuah tanah longsor menghancurkan lebih dari separuh pohon kopi di desa, dan perusahaan Da Wen membantu desa itu membangun kembali kebun kopinya.
+两年前，一场{cháng}山体滑坡毁了村里一大半的咖啡树，大文的公司帮村子重{chóng}建了咖啡园。 | Dua tahun lalu, sebuah tanah longsor menghancurkan lebih dari separuh pohon kopi di desa, dan perusahaan Da Wen membantu desa itu membangun kembali kebun kopinya.
 现在，新种的树已经开始结果了，舅舅特别邀请他们来看看。 | Sekarang pohon yang baru ditanam sudah mulai berbuah, dan Paman secara khusus mengundang mereka datang melihat.
 ! 趟 | tàng | kali (perjalanan)
 ! 老板娘 | lǎobǎnniáng | istri bos
@@ -3111,7 +3111,7 @@
 
 @ b6-23 | 台风来了 | Topan Datang
 七月的北京非常炎热，白天常常有三十七八度。 | Beijing pada bulan Juli sangat panas terik; siang hari sering mencapai tiga puluh tujuh, tiga puluh delapan derajat.
-有_时候下午会下一场阵雨，可是雨停了以后，空气更热、更闷了。 | Kadang-kadang sore hari turun hujan sebentar, tetapi setelah hujan berhenti, udara malah makin panas dan pengap.
+有_时候下午会下一场{cháng}阵雨，可是雨停了以后，空气更热、更闷了。 | Kadang-kadang sore hari turun hujan sebentar, tetapi setelah hujan berhenti, udara malah makin panas dan pengap.
 幼儿园放暑假了，安妮和大文白天都要上班，就把山山送到了爷爷奶奶家。 | TK sudah libur musim panas; Ani dan Da Wen harus bekerja di siang hari, jadi Shanshan dititipkan di rumah Kakek dan Nenek.
 ! 北京 | Běijīng | Beijing
 ! 度 | dù | derajat

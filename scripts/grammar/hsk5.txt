@@ -32,7 +32,7 @@
 > 有着 berarti memiliki dan dipakai dalam bahasa tulis dengan objek abstrak: 中国有着悠久的历史 (Tiongkok memiliki sejarah panjang).
 > Kata kerja + 有 menyatakan sesuatu tertempel atau tertulis di tempat itu: 盒子上写有名字 (di kotak tertulis nama), 墙上挂有一幅画.
 中国[有着]悠久的历史。 | Tiongkok memiliki sejarah yang panjang. | 属于 | 拿着 | 成为
-盒子上写[有]他的名字。 | Di kotak itu tertulis namanya. | 是有 | 在 | 着有
+盒子上写[有]他的名字。 | Di kotak itu tertulis namanya. | 得 | 给 | 去
 ! 悠久 | yōujiǔ | lama, panjang (sejarah)
 ! 盒子 | hézi | kotak
 
@@ -45,8 +45,8 @@
 > Sesudah 得 tidak hanya kata sifat. Bisa juga tindakan yang menjadi akibatnya: 他高兴得跳了起来 (dia begitu senang sampai melompat), atau kalimat pendek: 累得我腿都疼了 (capeknya sampai kaki saya sakit).
 > Ungkapan tetap juga sering dipakai: 忙得团团转 (sibuk sampai kalang kabut), 笑得合不上嘴 (tertawa sampai tidak bisa menutup mulut).
 > 得不得了 berarti "luar biasa, bukan main": 他高兴得不得了.
-他高兴[得]跳了起来。 | Dia begitu senang sampai melompat. | 吗 | 过 | 把
-今天走了一天，累[得]我腿都疼了。 | Hari ini berjalan seharian, capeknya sampai kaki saya sakit. | 地 | 过 | 吗
+他高兴[得]跳了起来。 | Dia begitu senang sampai melompat. | 过 | 着 | 了
+今天走了一天，累[得]我腿都疼了。 | Hari ini berjalan seharian, capeknya sampai kaki saya sakit. | 过 | 着 | 给
 听到这个消息，她高兴得[不得了]。 | Mendengar kabar ini, dia senang bukan main. | 不得不 | 来不及 | 说不定
 ! 团团转 | tuántuánzhuàn | kalang kabut
 ! 合 | hé | menutup, merapatkan
@@ -56,8 +56,8 @@
 = Kata kerja + 得 / 不得 (boleh / tidak boleh, bisa / tidak bisa)
 > Kata kerja + 不得 menyatakan sesuatu tidak boleh atau tidak pantas dilakukan karena berbahaya atau tidak baik: 这种蘑菇吃不得 (jamur jenis ini tidak boleh dimakan), 这个人得罪不得 (orang ini jangan sampai disinggung).
 > 不得了 adalah ungkapan tetap. Sebagai seruan artinya "gawat!": 不得了了，着火了！ Sesudah 得 artinya "bukan main" (高兴得不得了).
-这种蘑菇吃[不得]。 | Jamur jenis ini tidak boleh dimakan. | 不完 | 不到 | 得起
-他的腰受伤了，动[不得]。 | Pinggangnya cedera, tidak boleh digerakkan. | 不到 | 得了 | 不着
+这种蘑菇[吃不得]。 | Jamur jenis ini tidak boleh dimakan. | 吃不完 | 吃不到 | 吃得{de}起
+他的腰受伤了，[动不得]。 | Pinggangnya cedera, tidak boleh digerakkan. | 动得{de}_了{liǎo} | 动不动 | 动起来
 [不得了]了，着火了！ | Gawat, ada kebakaran! | 不得不 | 了不起 | 来得及
 ! 蘑菇 | mógu | jamur
 ! 腰 | yāo | pinggang
@@ -84,8 +84,8 @@
 = A + kata sifat + B + selisih
 > Dalam percakapan, 比 bisa dihilangkan dan B langsung diletakkan sesudah kata sifat, diikuti selisihnya: 他大我三岁 (dia tiga tahun lebih tua dari saya), 我高他五厘米.
 > Pola ini terutama dipakai dengan kata sifat seperti 大, 小, 高, 矮, 早, dan 晚.
-他[大我]三岁。 | Dia tiga tahun lebih tua dari saya. | 我大 | 大比我 | 比大我
-我[早他]十分钟到。 | Saya tiba sepuluh menit lebih awal darinya. | 他早 | 早比他 | 比早他
+他[大我]三岁。 | Dia tiga tahun lebih tua dari saya. | 他大比我三岁。 | 他比大我三岁。 | 我大他三岁。
+我[早他]十分钟到。 | Saya tiba sepuluh menit lebih awal darinya. | 我早比他十_分钟到。 | 我十_分钟早他到。 | 他早我十_分钟到。
 ! 厘米 | límǐ | sentimeter
 
 @ g5-08 | 有病没来 | Dua kata kerja berurutan: sebab, pertentangan, syarat
@@ -93,8 +93,8 @@
 = Kata kerja 1 + kata kerja 2 (sebab-akibat, pertentangan, syarat)
 > Dua frasa kata kerja yang berurutan tanpa kata sambung bisa menyatakan sebab-akibat (他有病没来上课 = dia sakit, jadi tidak masuk), pertentangan (他借书不还 = dia meminjam buku tetapi tidak mengembalikan), atau syarat (有事给我打电话 = kalau ada apa-apa, telepon saya).
 > Hubungannya dipahami dari arti, tidak dari kata sambung.
-他有病[没]来上课。 | Dia sakit sehingga tidak masuk kelas. | 不了 | 着 | 没有了
-他经常借书[不]还。 | Dia sering meminjam buku tetapi tidak mengembalikannya. | 没了 | 着 | 没有了
+他有病[没]来上课。 | Dia sakit sehingga tidak masuk kelas. | 就 | 也 | 才
+他经常借书[不]还。 | Dia sering meminjam buku tetapi tidak mengembalikannya. | 就 | 再 | 才
 ! 没 | méi | tidak, belum
 
 @ g5-09 | 一旦……就……、便 | Sekali..., maka...
@@ -103,8 +103,8 @@
 = A，便 + B (lalu, maka; bahasa tulis)
 > 一旦 (yídàn) berarti "sekali (terjadi)…, maka…", untuk keadaan yang belum terjadi dan akibatnya besar: 一旦出了问题，就很难解决.
 > 便 (biàn) sama dengan 就, tetapi lebih formal: 他吃完饭便出去了.
-[一旦]出了问题，[就]很难解决。 | Sekali muncul masalah, akan sulit diselesaikan. | 一旦…才 | 虽然…却 | 除非…就
-他吃完饭[便]出去了。 | Selesai makan dia lalu keluar. | 便是 | 方便 | 便了
+[一旦]出了问题，[就]很难解决。 | Sekali muncul masalah, akan sulit diselesaikan. | 虽然…却 | 只有…才 | 不但…还
+他吃完饭[便]出去了。 | Selesai makan dia lalu keluar. | 却 | 更 | 都
 ! 方便 | fāngbiàn | praktis, mudah
 
 @ g5-10 | 假如、万一、要不然 | Andaikan, kalau-kalau, kalau tidak
@@ -115,7 +115,7 @@
 > 假如 (jiǎrú) sama dengan 如果, sedikit formal: 假如我是你，我就不去了.
 > 万一 (wànyī) berarti "kalau-kalau, seandainya (terjadi hal buruk)": 带上伞吧，万一下雨呢.
 > 要不然 dan 不然 (bùrán) berarti "kalau tidak": 快走吧，要不然就迟到了.
-[假如]我是你，我[就]不去了。 | Andaikan saya jadi kamu, saya tidak akan pergi. | 虽然…就 | 因为…却 | 除非…就
+[假如]我是你，我[就]不去了。 | Andaikan saya jadi kamu, saya tidak akan pergi. | 虽然…却 | 只有…才 | 不但…还
 带上伞吧，[万一]下雨呢。 | Bawalah payung, kalau-kalau hujan. | 果然 | 难怪 | 反正
 快走吧，[要不然]就迟到了。 | Ayo cepat pergi, kalau tidak kita akan terlambat. | 然后 | 既然 | 虽然
 ! 伞 | sǎn | payung
@@ -142,8 +142,8 @@
 = 再 + kata sifat / kata kerja + 也 + …
 > 哪怕 (nǎpà) berarti "biarpun, sekalipun", untuk keadaan yang paling sulit atau ekstrem: 哪怕再难，我也要坚持.
 > 再…也… berarti "se-… apa pun, tetap…": 再忙也要吃饭 (sesibuk apa pun tetap harus makan).
-[哪怕]再难，我[也]要坚持下去。 | Biarpun sesulit apa pun, saya tetap akan bertahan. | 哪怕…就 | 因为…才 | 只要…就
-你[再]忙[也]要吃饭。 | Sesibuk apa pun, kamu tetap harus makan. | 越…越 | 再…就 | 又…又
+[哪怕]再难，我[也]要坚持下去。 | Biarpun sesulit apa pun, saya tetap akan bertahan. | 只要…就 | 只有…才 | 不但…还
+你[再]忙[也]要吃饭。 | Sesibuk apa pun, kamu tetap harus makan. | 越…越 | 又…又 | 一…就
 
 @ g5-13 | 不但不……反而…… | Bukannya..., malah...
 & 10 64 65
@@ -166,7 +166,7 @@
 > 不A不B dalam kalimat ringkas berarti "kalau tidak A, tidak akan B": 不见不散 (tidak akan pergi sebelum bertemu), 不去不行 (tidak pergi pun tidak bisa).
 他每天早起，[为的是]能多学一点儿。 | Dia bangun pagi setiap hari, tujuannya agar bisa belajar lebih banyak. | 怪的是 | 可惜的是 | 说的是
 [没有]你们的帮助，[就没有]我的今天。 | Tanpa bantuan kalian, tidak akan ada saya yang sekarang. | 有…就没有 | 没有…就有 | 除了…还有
-我们明天八点见，[不]见[不]散。 | Kita bertemu besok jam delapan, tidak akan pergi sebelum bertemu. | 没…不 | 不…没 | 别…别
+我们明天八点见，[不见不散]。 | Kita bertemu besok jam delapan, tidak akan pergi sebelum bertemu. | 有说有笑 | 一模一样 | 无忧无虑
 ! 散 | sàn | bubar, berpisah
 
 @ g5-15 | 以及、同、或是 | Dan, bersama, atau
@@ -177,7 +177,7 @@
 > 以及 (yǐjí) berarti "serta, dan" untuk menyambung kata benda atau frasa di akhir daftar: 老师、学生以及家长都来了.
 > 同 (tóng) berarti dengan atau dan, sama dengan 跟 dan 和, dalam bahasa tulis: 我同他一起去.
 > 或是…或是… berarti "entah…, entah…": 周末他或是在家休息，或是去爬山.
-老师、学生[以及]家长都参加了。 | Guru, murid, serta orang tua semuanya ikut. | 以便 | 以来 | 以外
+老师、学生[以及]家长都参加了。 | Guru, murid, serta orang tua semuanya ikut. | 以后 | 以来 | 以外
 我[同]他一起去。 | Saya pergi bersama dia. | 被 | 把 | 比
 周末他[或是]在家休息，[或是]去爬山。 | Pada akhir pekan dia entah beristirahat di rumah, entah mendaki gunung. | 一边…一边 | 不是…而是 | 因为…所以
 ! 家长 | jiāzhǎng | orang tua murid
@@ -193,8 +193,8 @@
 > 以来 (yǐlái) berarti "sejak… sampai sekarang": 今年以来, 自开学以来.
 > 从…来看 berarti "dilihat dari…": 从这一点来看. 由…组成 berarti terdiri dari: 我们班由二十个学生组成.
 [自从]来了中国，他的汉语进步很快。 | Sejak datang ke Tiongkok, bahasa Mandarinnya maju pesat. | 为了 | 直到 | 关于
-[自]开学[以来]，他一直很努力。 | Sejak awal semester, dia selalu rajin. | 在…以前 | 从…以外 | 到…以来
-我们班[由]二十个_人[组成]。 | Kelas kami terdiri dari dua puluh orang. | 被…组成 | 由…属于 | 从…成为
+[自]开学[以来]，他一直很努力。 | Sejak awal semester, dia selalu rajin. | 在…以前 | 除了…以外 | 在…之间
+我们班[由]二十个_人[组成]。 | Kelas kami terdiri dari dua puluh orang. | 把…变成 | 被…发现 | 向…学习
 ! 开学 | kāixué | awal semester
 
 @ g5-17 | 朝、沿着、替、凭 | Ke arah, menyusuri, menggantikan, berdasarkan
@@ -209,8 +209,8 @@
 > 较 (jiào) dalam bahasa tulis berarti "dibanding": 今年的收入较去年有所提高.
 他[朝]我笑了笑。 | Dia tersenyum ke arah saya. | 被 | 把 | 比
 我们[沿着]河边走一走吧。 | Mari kita berjalan-jalan menyusuri tepi sungai. | 随着 | 朝着 | 当着
-你今天休息吧，我[替]你去。 | Istirahatlah hari ini, saya pergi menggantikanmu. | 被 | 把 | 比
-[据]说他下个月要结婚了。 | Kabarnya bulan depan dia akan menikah. | 剧 | 居 | 局
+你今天休息吧，我[替]你去。 | Istirahatlah hari ini, saya pergi menggantikanmu. | 让 | 把 | 比
+[据说]他下个月要结婚了。 | Kabarnya bulan depan dia akan menikah. | 小说 | 说法 | 说服
 ! 河边 | hébiān | tepi sungai
 
 @ g5-18 | 似乎、仿佛、似的 | Seolah-olah
@@ -247,8 +247,8 @@
 > 白 (bái) di depan kata kerja berarti sia-sia: 我白跑了一趟 (saya datang percuma).
 > 刚好 (gānghǎo) berarti tepat atau kebetulan: 我到车站的时候，车刚好开走了.
 > 可 (kě) menegaskan perasaan: 这孩子可聪明了 (anak ini sungguh pintar), 你可别忘了.
-商店关门了，我[白]跑了一趟。 | Tokonya tutup, saya datang dengan sia-sia. | 白白了 | 百 | 自
-这孩子[可]聪明了！ | Anak ini sungguh pintar! | 可以 | 可是 | 可爱
+商店关门了，我[白]跑了一趟。 | Tokonya tutup, saya datang dengan sia-sia. | 刚 | 只 | 正
+这孩子[可]聪明了！ | Anak ini sungguh pintar! | 只 | 正 | 便
 我到车站的时候，车[刚好]开走了。 | Ketika saya sampai di halte, busnya tepat baru saja berangkat. | 只好 | 正在 | 从来
 
 @ g5-21 | 曾经、立刻、渐渐 | Keterangan waktu HSK 5
@@ -301,7 +301,7 @@
 > Akhiran 头 (tou) membentuk kata benda: 木头 (kayu), 石头 (batu), 甜头 (keuntungan, rasa manis).
 我们是老朋友了，[彼此]都很了解。 | Kami sudah teman lama, saling memahami. | 如此 | 其余 | 任何
 原来[如此]！ | Oh, ternyata begitu! | 彼此 | 这么 | 这些
-这张桌子是[木头]做的。 | Meja ini terbuat dari kayu. | 石头 | 里头 | 骨头
+这张桌子是[木头]做的。 | Meja ini terbuat dari kayu. | 石头 | 里头 | 馒头
 
 @ g5-25 | 朵、颗、群、眼 | Kata satuan HSK 5
 & 2 3
@@ -329,9 +329,9 @@
 > A着A着 berarti sambil terus melakukan A, tiba-tiba terjadi sesuatu: 他说着说着就哭了.
 > 没A没B berarti tanpa aturan atau tanpa batas: 没大没小 (tidak sopan kepada yang lebih tua). 说A就A berarti langsung terjadi tanpa menunggu: 说走就走.
 他在房间里[走来走去]。 | Dia mondar-mandir di dalam kamar. | 走着走着 | 说来说去 | 跑上跑下
-她说[着]说[着]就哭了。 | Sambil terus bercerita, dia tiba-tiba menangis. | 了…了 | 过…过 | 得…得
+她[说着说着]就哭了。 | Sambil terus bercerita, dia tiba-tiba menangis. | 走着走着 | 边说边笑 | 说走就走
 我们[说走就走]吧！ | Ayo kita langsung berangkat saja! | 走来走去 | 边走边说 | 越走越远
-你想[来]想[去]，到底想好了没有？ | Kamu berpikir bolak-balik, sebenarnya sudah memutuskan belum? | 上…下 | 大…小 | 过…过
+你[想来想去]，到底想好了没有？ | Kamu berpikir bolak-balik, sebenarnya sudah memutuskan belum? | 说来说去 | 走来走去 | 跑上跑下
 ! 没 | méi | tidak, belum
 
 @ g5-27 | 用不着、不管怎样说 | Tidak perlu; bagaimanapun juga
@@ -342,9 +342,9 @@
 > 用不着 (yòngbuzháo) berarti tidak perlu: 这点儿小事，用不着麻烦你.
 > 不管怎样说 berarti "bagaimanapun juga, apa pun alasannya": 不管怎样说，你都不应该骗人.
 > 真有你的 adalah seruan kagum (kadang setengah menyindir): "hebat juga kamu!"
-这么一点儿小事，[用不着]麻烦你。 | Hal sekecil ini, tidak perlu merepotkanmu. | 来不及 | 忍不住 | 怪不得
+这么一点儿小事，[用不着]麻烦你。 | Hal sekecil ini, tidak perlu merepotkanmu. | 来不及 | 忍不住 | 受不了
 [不管]怎样说，你都不应该骗人。 | Bagaimanapun juga, kamu tidak boleh membohongi orang. | 尽管 | 不过 | 虽然
-这么难的题都做出来了，真有[你的]！ | Soal sesulit ini pun bisa kamu kerjakan, hebat juga kamu! | 我的 | 自己 | 他
+这么难的题都做出来了，真有[你的]！ | Soal sesulit ini pun bisa kamu kerjakan, hebat juga kamu! | 我的 | 他的 | 自己
 ! 骗 | piàn | menipu, membohongi
 
 @ g5-28 | 走也不是，留也不是 | Serba salah
@@ -357,7 +357,7 @@
 > X也X不得，Y也Y不得 artinya sama, dengan nada lebih kuat: 哭也哭不得，笑也笑不得.
 > X是它，Y也是它 berarti hal yang sama punya dua sisi: 成功是它，失败也是它 (yang membuat berhasil itu, yang membuat gagal juga itu).
 > X着也是X着 berarti "toh sedang X juga, jadi sekalian…": 闲着也是闲着，我帮你吧.
-他站在门口，走[也]不是，留也不是。 | Dia berdiri di depan pintu, mau pergi salah, mau tinggal pun salah. | 吗 | 被 | 把
+他站在门口，走[也]不是，留也不是。 | Dia berdiri di depan pintu, mau pergi salah, mau tinggal pun salah. | 就 | 才 | 更
 闲着[也是]闲着，我来帮你吧。 | Toh saya juga sedang menganggur, saya bantu kamu saja. | 不是 | 还要 | 就要
 ! 留 | liú | tinggal, tetap
 ! 闲 | xián | senggang, menganggur
@@ -372,10 +372,10 @@
 > 什么X不X的 mengabaikan perbedaan yang dianggap tidak penting: 什么贵不贵的，喜欢就买.
 > 不X白不X berarti "sayang kalau tidak X": 免费的，不吃白不吃.
 > 有什么就吃什么 berarti makan apa saja yang ada.
-[哭]什么哭！没什么大不了的。 | Buat apa menangis! Bukan masalah besar. | 哭哭 | 什么什么 | 哭了
+[哭]什么哭！没什么大不了的。 | Buat apa menangis! Bukan masalah besar. | 笑 | 看 | 吵
 [什么]贵不贵的，喜欢就买吧。 | Tidak usah peduli mahal atau tidak, kalau suka beli saja. | 怎么 | 多么 | 为什么
-这是免费的，不吃[白]不吃。 | Ini gratis, sayang kalau tidak dimakan. | 百 | 自 | 白白
-家里有什么就吃[什么]吧。 | Makan saja apa yang ada di rumah. | 怎么 | 哪 | 谁什么
+这是免费的，不吃[白]不吃。 | Ini gratis, sayang kalau tidak dimakan. | 才 | 都 | 也
+家里有什么就吃[什么]吧。 | Makan saja apa yang ada di rumah. | 怎么 | 哪儿 | 多少
 ! 大不了 | dàbuliǎo | serius, gawat
 ! 免费 | miǎnfèi | gratis
 ! 没 | méi | tidak, belum
@@ -386,6 +386,6 @@
 = waktu + tempat + cara + kata kerja (urutan beberapa keterangan)
 > A的A，B的B menggambarkan sekelompok orang yang melakukan berbagai hal: 大家唱的唱，跳的跳，非常热闹 (ada yang bernyanyi, ada yang menari).
 > Kalau ada beberapa keterangan di depan kata kerja, urutan yang umum: waktu → tempat atau tujuan → cara: 他昨天在图书馆认真地看了一下午书.
-晚会上，大家唱[的]唱，跳的跳，非常热闹。 | Di pesta malam, ada yang bernyanyi, ada yang menari, sangat meriah. | 地 | 得 | 着
-他[昨天在图书馆]认真地{de}看了一_下午书。 | Kemarin di perpustakaan dia membaca buku dengan tekun sepanjang sore. | 在图书馆昨天 | 图书馆昨天在 | 昨天图书馆在
+晚会上，大家唱[的]唱，跳的跳，非常热闹。 | Di pesta malam, ada yang bernyanyi, ada yang menari, sangat meriah. | 地{de} | 得{de} | 着
+他[昨天在图书馆]认真地{de}看了一_下午书。 | Kemarin di perpustakaan dia membaca buku dengan tekun sepanjang sore. | 他在图书馆昨天认真地{de}看了一_下午书。 | 他认真地{de}看了一_下午书昨天在图书馆。 | 昨天他认真地{de}看了一_下午书在图书馆。
 ! 晚会 | wǎnhuì | pesta malam

@@ -4,11 +4,16 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { buildQuiz, gapWords, optionsFor } from '../web/lib/grammar.js';
+import { buildQuiz, gapWords, isOrder, isShort, optionsFor } from '../web/lib/grammar.js';
 
 const g = JSON.parse(readFileSync(new URL('../web/grammar.json', import.meta.url), 'utf8'));
 const han = /\p{Script=Han}/u;
 const levels = [...new Set(g.pts.map((p) => p.lv))];
+const spell = (words) => words.map((w) => w[0]).join('');
+// Every question of the grammar pages and of the chapters: [where, example].
+const web = new URL('../web/', import.meta.url);
+const lessons = readdirSync(web).filter((f) => /^lessons-\d\.json$/.test(f)).flatMap((f) => JSON.parse(readFileSync(new URL(f, web), 'utf8')));
+const all = [...g.pts.flatMap((p) => p.ex.map((ex) => [p.id, ex])), ...lessons.flatMap((c) => c.g.flatMap((x) => x.x.map((ex) => [c.id, ex])))];
 
 test('id unik, judul, pola, penjelasan, dan minimal dua contoh', () => {
   assert.ok(g.pts.length > 0);
@@ -23,30 +28,48 @@ test('id unik, judul, pola, penjelasan, dan minimal dua contoh', () => {
 test('contoh: kata membentuk kalimat, kata kunci ada, jawaban = kata kunci', () => {
   for (const p of g.pts) {
     for (const ex of p.ex) {
-      const [zh, words, tr, keys, ans, wrong] = ex;
-      assert.equal(words.map((w) => w[0]).join(''), zh, `${p.id}: ${zh}`);
+      const [zh, words, tr, keys, ans] = ex;
+      assert.equal(spell(words), zh, `${p.id}: ${zh}`);
       words.forEach(([w, py]) => { if (han.test(w)) assert.ok(py, `${p.id}: ${w} tanpa pinyin`); });
       assert.ok(tr && !han.test(tr), `${p.id}: terjemahan ${zh}`);
       assert.ok(keys.length && keys.every((k) => k >= 0 && k < words.length), `${p.id}: kunci ${zh}`);
-      const runs = gapWords(ex).filter((w) => w.gap).length;
-      const parts = ans.split('…');
-      assert.equal(parts.length, runs, `${p.id}: ${zh}`);
-      const opts = wrong || p.x;
-      assert.ok(opts.length >= 3, `${p.id}: pilihan salah ${zh}`);
-      assert.equal(new Set(opts).size, opts.length, `${p.id}: pilihan ganda ${zh}`);
-      assert.ok(!opts.includes(ans), `${p.id}: jawaban di antara pilihan salah ${zh}`);
-      opts.forEach((o) => assert.equal(o.split('…').length, runs, `${p.id}: bentuk pilihan ${o} untuk ${zh}`));
-      opts.forEach((o) => assert.ok(!/[{}_\[\]]/.test(o), `${p.id}: tanda sumber di pilihan ${o}`));
+      assert.equal(ans.split('…').length, gapWords(ex).filter((w) => w.gap).length, `${p.id}: ${zh}`);
+    }
+  }
+});
+
+test('pilihan: empat yang berbeda, yang pertama jawabannya, semuanya dengan pinyin dan sebentuk dengan celahnya', () => {
+  for (const [id, ex] of all) {
+    const [zh, , , , ans, opts] = ex;
+    const at = `${id}: ${zh}`;
+    assert.equal(opts.length, 4, at);
+    assert.equal(new Set(opts.map(spell)).size, 4, `${at}: pilihan ganda`);
+    assert.ok([ans, zh].includes(spell(opts[0])), `${at}: pilihan pertama ${spell(opts[0])}`);
+    for (const o of opts) {
+      o.forEach(([w, py]) => { if (han.test(w)) assert.ok(py && !han.test(py), `${at}: ${w} tanpa pinyin`); });
+      assert.ok(!/[{}_[\]|]/.test(spell(o)), `${at}: tanda sumber di pilihan ${spell(o)}`);
+      if (isOrder(ex)) assert.match(spell(o), /[。？！]$/, at);
+      else assert.equal(spell(o).split('…').length, ans.split('…').length, `${at}: bentuk pilihan ${spell(o)}`);
     }
   }
 });
 
 test('pilihan salah: kata sungguhan, bukan hanzi jawabannya yang diacak (kecuali soal urutan kata)', () => {
-  for (const p of g.pts) for (const ex of p.ex) {
-    if (ex[3].some((k) => ex[3].includes(k + 1))) continue; // several words in one gap: their order is the question
-    const same = (ex[5] || p.x).filter((o) => [...o].every((ch) => ex[4].includes(ch)));
-    assert.ok(same.length <= 1, `${p.id}: ${ex[0]} ${same.join(' / ')}`);
+  const same = (a, b) => [...a].sort().join('') === [...b].sort().join('');
+  let order = 0;
+  for (const [id, ex] of all) {
+    if (isOrder(ex)) { order++; continue; }
+    for (const o of ex[5].slice(1)) assert.ok(!same(spell(o), ex[4]) || /[二三四五六七八九十]/.test(spell(o)), `${id}: ${ex[0]} ${spell(o)}`); // 三四十, 三十四: both numbers
   }
+  assert.ok(order > 5 && order < 40, `soal urutan kata: ${order}`);
+});
+
+test('pilihan: panjangnya tidak membocorkan jawaban, dan yang pendek muat berdampingan', () => {
+  const size = (o) => [...spell(o)].length;
+  const alone = (test) => all.filter(([, ex]) => ex[5].slice(1).every((o) => test(size(ex[5][0]), size(o)))).length / all.length;
+  assert.ok(alone((a, b) => a > b) < .4 && alone((a, b) => a < b) < .4);
+  assert.equal(isShort([[['因为', 'yīnwèi'], ['…', ''], ['所以', 'suǒyǐ']]]), true);
+  assert.equal(isShort([[['了', 'le']], [['一个', 'yí gè'], ['人', 'rén'], ['也', 'yě'], ['没有', 'méiyǒu']]]), false);
 });
 
 test('setiap butir resmi tingkat yang sudah ada dibahas', () => {
@@ -66,34 +89,32 @@ test('kuis: 10 soal dari pola berbeda, empat pilihan, ulang memakai soal yang sa
   assert.equal(new Set(q.map((x) => x.p.id)).size, 10);
   for (const x of q) {
     assert.equal(x.opts.length, 4);
-    assert.equal(new Set(x.opts).size, 4);
-    assert.ok(x.opts.includes(x.ex[4]));
+    assert.deepEqual(new Set(x.opts), new Set(x.ex[5]));
+    assert.equal(x.opts[x.a], x.ex[5][0]);
   }
   const again = buildQuiz(g.pts, 1, 10, rnd, q.slice(0, 3));
   assert.deepEqual(again.map((x) => x.ex), q.slice(0, 3).map((x) => x.ex));
+  again.forEach((x) => assert.equal(x.opts[x.a], x.ex[5][0]));
   assert.deepEqual(buildQuiz(g.pts, 9, 10, rnd), []);
 });
 
 test('celah: kata kunci berurutan menjadi satu celah', () => {
-  const ex = ['你去不去？', [['你', 'nǐ'], ['去', 'qù'], ['不', 'bu'], ['去', 'qù'], ['？', '?']], 'x', [1, 2, 3], '去不去'];
-  assert.deepEqual(gapWords(ex), [['你', 'nǐ'], { gap: true }, ['？', '?']]);
-  const o = optionsFor([...ex, ['a', 'b', 'c', '去不去']], { x: [] }, () => 0.5);
-  assert.equal(o.length, 4); assert.ok(o.includes('去不去'));
+  const ex = ['你去不去？', [['你', 'nǐ'], ['去', 'qù'], ['不', 'bu'], ['去', 'qù'], ['？', '?']], 'x', [1, 2, 3], '去不去', [[['去不去', 'qù bu qù']], [['会', 'huì']], [['想', 'xiǎng']], [['是', 'shì']]]];
+  assert.deepEqual(gapWords(ex), [['你', 'nǐ'], { gap: [['去', 'qù'], ['不', 'bu'], ['去', 'qù']] }, ['？', '?']]);
+  const q = optionsFor(ex, () => 0.5);
+  assert.equal(q.opts.length, 4); assert.equal(spell(q.opts[q.a]), '去不去');
+  assert.equal(isOrder(ex), false);
 });
 
 test('celah: sebanyak bagian jawabannya (太…了 mengisi dua), juga di soal per bab', () => {
-  const web = new URL('../web/', import.meta.url);
-  const lessons = readdirSync(web).filter((f) => /^lessons-\d\.json$/.test(f)).flatMap((f) => JSON.parse(readFileSync(new URL(f, web), 'utf8')));
-  const all = [...g.pts.flatMap((p) => p.ex), ...lessons.flatMap((c) => c.g.flatMap((x) => x.x))];
   let two = 0;
-  for (const ex of all) {
-    const parts = ex[4].split('…');
-    const gaps = gapWords(ex).filter((w) => w.gap).length;
-    assert.equal(gaps, parts.length, `${ex[0]}: ${ex[4]}`);
+  for (const [id, ex] of all) {
+    const words = gapWords(ex);
+    const gaps = words.filter((w) => w.gap);
+    assert.equal(gaps.map((w) => spell(w.gap)).join('…'), ex[4], `${id}: ${ex[0]}`);
     // Filled in, the gaps spell the sentence again.
-    let n = 0;
-    assert.equal(gapWords(ex).map((w) => (w.gap ? parts[n++] : w[0])).join(''), ex[0]);
-    if (gaps > 1) two++;
+    assert.equal(words.map((w) => (w.gap ? spell(w.gap) : w[0])).join(''), ex[0]);
+    if (gaps.length > 1) two++;
   }
   assert.ok(two > 100, `examples with more than one gap: ${two}`);
 });

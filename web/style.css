@@ -474,6 +474,8 @@ a.chip { text-decoration: none; color: var(--ink); }
 .mockbar .clock b { font-variant-numeric: tabular-nums; }
 .stmt { font-weight: 600; font-size: 17px; margin: 10px 0 0; }
 .gap { display: inline-block; min-width: 3em; border-bottom: 2px solid var(--accent); text-align: center; color: var(--accent); font: 600 18px "Noto Sans", sans-serif; padding: 0 4px; }
+.gap.full { display: inline; min-width: 0; font: inherit; font-weight: 600; }
+.gap.full rt { color: inherit; }
 .mtext { text-align: left; background: var(--bg); border-radius: 12px; padding: 12px 14px; margin: 10px 0 0; font-size: 20px; line-height: 2; max-height: 50vh; overflow: auto; }
 .mtext h3 { margin: 0 0 4px; font-size: 18px; }
 .mtext p { margin: 0 0 8px; }
@@ -654,6 +656,10 @@ details.set-row > p { margin: 0 0 14px; font-size: 14px; }
 .hidden-text .lrow.now .lhide { color: var(--ink); }
 .opts.one { grid-template-columns: minmax(0, 1fr); }
 .opts.one .opt { min-height: 52px; }
+.opts.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.opts.two .opt { justify-content: center; text-align: center; padding: 10px 8px; }
+.opt .sent.hz { font-size: 24px; line-height: 1.75; font-weight: 500; }
+.opts.one .opt .sent.hz { font-size: 21px; }
 @media (prefers-reduced-motion: reduce) { .lrow { transition: none; } }
 
 /* tata bahasa */
@@ -676,6 +682,7 @@ mark.gk { background: var(--gold-bg); color: inherit; border-radius: 6px; box-sh
 .gnav { justify-content: space-between; margin-top: 18px; flex-wrap: wrap; gap: 8px; }
 .gq { font-size: 26px; line-height: 2; }
 .trq { color: var(--mute); margin: 4px 0 0; font-size: 15px; }
+.trq.big { color: var(--ink); font-size: 20px; line-height: 1.4; margin: 0; text-wrap: balance; }
 .gfrom { font-size: 14px; color: var(--mute); margin: 8px 0 0; }
 .sec h2 .chip { margin-left: 8px; vertical-align: middle; font-size: 13px; }
 

@@ -63,6 +63,7 @@ export function audioPlan(h, p, index) {
  */
 export function sentencePlan(words, index) {
   if (!index || !Array.isArray(words) || !words.length) return null;
+  const have = index.sset || (index.sset = new Set(index.s || []));
   const toks = [];
   for (const w of words) {
     const h = String(w?.[0] ?? '').trim();
@@ -75,11 +76,13 @@ export function sentencePlan(words, index) {
     }
     const keys = sylKeys(w[1]);
     if (!keys.length) return null;
-    toks.push({ h, p: w[1], keys });
+    // The second half of a repeated verb is toneless (看看 kàn kan). Hardly any such syllable is recorded, so it is said in full.
+    const last = toks[toks.length - 1];
+    if (last?.h === h && keys.length === 1 && keys[0].endsWith('5') && !have.has(keys[0])) toks.push({ ...last });
+    else toks.push({ h, p: w[1], keys });
   }
   while (toks.length && toks[toks.length - 1].pause) toks.pop();
   if (!toks.length) return null;
-  const have = index.sset || (index.sset = new Set(index.s || []));
   const out = [];
   for (let i = 0; i < toks.length; i++) {
     const t = toks[i];

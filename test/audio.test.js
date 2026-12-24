@@ -87,6 +87,9 @@ test('sentencePlan: words in order, pauses at punctuation, 3rd tone changed acro
   // no change across punctuation
   assert.deepEqual(sentencePlan([['你好', 'nǐ hǎo'], ['，', ','], ['我', 'wǒ'], ['是', 'shì']], index),
     [{ word: '你好' }, { pause: 250 }, { syl: ['wo3'] }, { syl: ['shi4'] }]);
+  // the toneless half of a repeated verb is said in full when it has no recording of its own
+  assert.deepEqual(sentencePlan([['买', 'mǎi'], ['买', 'mai']], index), [{ syl: ['mai2'] }, { syl: ['mai3'] }]);
+  assert.deepEqual(sentencePlan([['买', 'mǎi'], ['买', 'mai']], { w: {}, s: [...index.s, 'mai5'] }), [{ syl: ['mai3'] }, { syl: ['mai5'] }]);
 });
 
 test('nearly every sentence of the readings can be said from recordings', () => {

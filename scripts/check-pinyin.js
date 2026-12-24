@@ -160,7 +160,7 @@ for (const r of JSON.parse(readFileSync(join(root, 'web', 'readings.json'), 'utf
 let gwords = 0;
 for (const g of JSON.parse(readFileSync(join(root, 'web', 'grammar.json'), 'utf8')).pts) {
   for (const [h, [p]] of Object.entries(g.gl || {})) { gwords++; checkWord(`${g.id} glosarium`, h, p); }
-  g.ex.forEach(([, toks], j) => toks.forEach(([h, p]) => {
+  g.ex.forEach(([, toks, , , , opts], j) => [toks, ...opts].flat().forEach(([h, p]) => {
     if (!HAN.test(h)) return;
     gwords++;
     checkWord(`${g.id} contoh ${j + 1}`, h, p);
@@ -168,8 +168,8 @@ for (const g of JSON.parse(readFileSync(join(root, 'web', 'grammar.json'), 'utf8
 }
 let lwords = 0;
 for (const c of readdirSync(join(root, 'web')).filter((f) => /^lessons-\d\.json$/.test(f)).flatMap((f) => JSON.parse(readFileSync(join(root, 'web', f), 'utf8')))) {
-  // The sentence from the story, the options of the first question, and the sentences with a gap
-  c.g.flatMap((g) => [g.ex, ...g.q[1], ...g.x]).forEach(([zh, toks]) => toks.forEach(([h, p]) => {
+  // The sentence from the story, the options of the first question, and the sentences with a gap and their options
+  c.g.flatMap((g) => [g.ex, ...g.q[1], ...g.x]).forEach(([zh, toks, , , , opts = []]) => [toks, ...opts].flat().forEach(([h, p]) => {
     if (!HAN.test(h)) return;
     lwords++;
     checkWord(`${c.id} ${zh}`, h, p);

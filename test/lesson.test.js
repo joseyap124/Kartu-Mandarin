@@ -78,13 +78,11 @@ test('soal tata bahasa: pilihan berbeda-beda, tanpa tanda dari sumbernya, dan sa
     for (const [zh, words] of opts) { assert.equal(text(words), zh); assert.doesNotMatch(zh, /[{}[\]_]/); }
     assert.ok(g.x.length >= 1, `${c.id} ${g.w}`);
     for (const ex of g.x) {
-      const [zh, words, tr, keys, ans, wrong] = ex;
+      const [zh, words, tr, keys] = ex;
       assert.equal(text(words), zh);
       assert.ok(tr && keys.length, zh);
-      assert.equal(new Set([ans, ...wrong]).size, 4, `${zh}: ${ans} / ${wrong}`);
-      const p = POINT.get(g.p);
-      const same = p.ex.find((e) => e[0] === zh);
-      if (same) assert.deepEqual(ex, [...same.slice(0, 5), same[5] || p.x], `${zh}: jalankan scripts/bab.py`);
+      const same = POINT.get(g.p).ex.find((e) => e[0] === zh);
+      if (same) assert.deepEqual(ex, same, `${zh}: jalankan scripts/bab.py`);
     }
   }
 });
@@ -211,7 +209,7 @@ test('tes bab: 10 sampai 15 soal, empat pilihan dengan jawabannya, tidak ada kal
       assert.equal(new Set(used).size, 4, c.id);
       for (const q of t) {
         if (q.c) assert.ok(q.opts.length >= 3 && q.opts.includes(q.c), `${c.id} ${q.t} ${q.c.h}`);
-        if (q.t === 'isi') assert.ok(q.opts.length === 4 && q.opts.includes(q.ex[4]), q.ex[0]);
+        if (q.t === 'isi') assert.ok(q.opts.length === 4 && q.opts[q.a] === q.ex[5][0], q.ex[0]);
         if (q.t === 'simak') assert.ok(q.opts.length === 4 && q.opts[q.a] === q.s.tr && new Set(q.opts).size === 4, q.s.zh);
       }
       assert.deepEqual([...new Set(t.map((q) => q.t))].filter((x) => ['isi', 'simak', 'susun'].includes(x)), ['isi', 'simak', 'susun']);

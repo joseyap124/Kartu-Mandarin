@@ -27,7 +27,8 @@ Source format (one chapter per "@" block):
   ? Mana yang berarti “…”? | 我们回家吧。 | 我们回家了。 | 我们回家吗？
                                  first question: the right answer first, the others certainly wrong
   % 0 1                          examples of the point (counted from 0) asked as fill-in-the-gap questions
-  你在家休息[吧]。 | Sebaiknya … | 和 | 也 | 很      or questions of its own, as in scripts/grammar
+  你在家休息[吧]。 | Sebaiknya … | 吗 | 呢 | 了      or questions of its own, as in scripts/grammar (see grammar.py for
+                                 what a wrong option may be)
 A point may come back in a later chapter, also in one of a higher level, with another sentence and other questions;
 without "-" and "=" lines it takes the explanation and the pattern of its first block. Every point of a level is
 used in one of its chapters. Words above the level need to be in the glossary of the grammar point or of the story
@@ -38,7 +39,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from readings import tokens, LEVEL, HAN  # noqa: E402
-from grammar import build_example  # noqa: E402
+from grammar import above_level, answers_of, build_example, build_question, leaks  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SAYS = '(?:说|问)'
@@ -162,6 +163,7 @@ def main():
     sets = {d['id']: d for d in load('decks/index.json')['decks']}
     problems, stats = 0, dict.fromkeys(('n', 'long', 'short', 'qn', 'qlong', 'qshort'), 0)
     first, files = {}, {}  # the first block of each point, the chapters of each level
+    answers, gaps = answers_of('grammar', 'bab'), []
     for f in sorted((ROOT / 'scripts/bab').glob('hsk*.txt')):
         lv = int(f.stem[3:])
         out = files[lv] = []
@@ -171,6 +173,7 @@ def main():
             print(f'{f.name}: bab tidak lengkap atau tidak berurutan'); problems += 1
         # Names and the few words above the level: the glossaries of all stories of this level, for the short ones.
         every = {h: v for i in want if i in stories for h, v in stories[i]['gl'].items() if len(h) > 1 or h not in LEVEL}
+        taught = {h for p in points.values() if p['lv'] <= lv for h in p['gl']}
         used = set()
         for c in chapters:
             errs, above, report = [], {}, {'poly': [], 'unknown': set()}
@@ -213,13 +216,12 @@ def main():
                 x = []
                 for i in g['idx']:
                     if i >= len(p['ex']): errs.append(f'{at}: contoh {i} tidak ada'); continue
-                    x.append([*p['ex'][i][:5], p['ex'][i][5] if len(p['ex'][i]) > 5 else p['x']])
+                    x.append(p['ex'][i])
                 for e in g['own']:
-                    z, t, ks, sp = build_example(e, gl, report)
-                    ans = '…'.join(z[a:b] for a, b in sp)
-                    if not ks: errs.append(f"baris {e['ln']}: [ ] tidak tepat pada batas kata")
-                    if len(set(e['wrong']) - {ans}) != 3: errs.append(f"baris {e['ln']}: perlu tiga pilihan salah yang berbeda")
-                    x.append([z, words_of(t), e['tr'], ks, ans, e['wrong']])
+                    one, bad = build_question(e, gl, report, answers)
+                    errs += bad
+                    if one: above.update(above_level(one, gl, taught, lv)); x.append(one)
+                gaps += x
                 if not x: errs.append(f'{at}: tanpa soal isian')
                 gs.append({'p': g['p'], 'w': g['w'], 't': g['t'], 'n': g['n'], 'pat': g['pat'], 's': k,
                            'ex': [zh, words_of(toks), g['line']['tr'], keys],
@@ -230,7 +232,7 @@ def main():
             if above: errs.append('DI ATAS LEVEL: ' + ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items()))
             if report['unknown']: errs.append('TIDAK DI KAMUS: ' + ' '.join(sorted(report['unknown'])))
             for key in ('di', 'dei', 'guo'):
-                if report.get(key): errs.append('地, 得 atau 过 belum ditandai: ' + ' | '.join(report[key]))
+                if report.get(key): errs.append('地, 得 atau 过 belum ditandai: ' + ' | '.join(dict.fromkeys(report[key])))
             seen = [(g['p'], g['w']) for g in gs]
             if len(set(seen)) < len(seen): errs.append('pola yang sama dua kali dalam satu bab')
             for e in errs: print('   ', e); problems += 1
@@ -246,6 +248,9 @@ def main():
             share = stats[q + key] / max(1, stats[q + 'n'])
             print(f"soal {what}: jawaban benar satu-satunya yang ter{'panjang' if key == 'long' else 'pendek'} {share:.0%}")
             if share > .4: problems += 1
+    for share, what in zip(leaks(gaps), ('panjang', 'pendek')):
+        print(f'soal isian: jawaban benar satu-satunya yang ter{what} {share:.0%}')
+        if share > .4: problems += 1
     if check: sys.exit(1 if problems else 0)
     for lv, out in files.items():
         path = ROOT / f'web/lessons-{lv}.json'

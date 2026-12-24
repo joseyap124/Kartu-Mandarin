@@ -25,7 +25,7 @@
 = 每 + kata satuan + benda + 都
 ? Mana yang berarti “Setiap orang punya nama”? | 每个_人都有_名字。 | 每个名字都有人。 | 有的人没有名字。
 % 3
-王老师[每]天六点起床。 | Guru Wang bangun pukul enam setiap hari. | 都 | 个 | 很
+王老师[每天]六点起床。 | Guru Wang bangun pukul enam setiap hari. | 今天 | 昨天 | 明天
 + g2-32 | 的: keterangan di depan benda
 他小时候是一个很好玩儿[的]小孩儿。 | Waktu kecil dia anak yang sangat lucu.
 - Keterangan berdiri di depan bendanya, lalu disambung dengan 的. Urutannya kebalikan dari bahasa Indonesia.
@@ -33,7 +33,7 @@
 = Keterangan + 的 + benda
 ? Mana yang berarti “buku yang dibeli Ayah”? | 爸爸买的书 | 爸爸的买书 | 买书的爸爸
 % 1
-这是一个很有意思[的]电影。 | Ini film yang sangat menarik. | 地 | 得 | 了
+这是一个很有意思[的]电影。 | Ini film yang sangat menarik. | 地{de} | 得 | 了
 
 @ hsk2-02
 > Pagi ini Ani terlihat tidak sehat. Da Wen bertanya ada apa.
@@ -45,7 +45,7 @@
 = Orang + bagian tubuh / hal + keadaan
 ? Mana yang berarti “Mata Nenek terasa tidak nyaman”? | 奶奶眼睛不舒服。 | 奶奶不舒服眼睛。 | 不舒服奶奶眼睛。
 % 0
-大文的爸爸[个子]不高。 | Ayah Da Wen badannya tidak tinggi. | 很个子 | 个子得 | 个子着
+大文的爸爸[个子]不高。 | Ayah Da Wen badannya tidak tinggi. | 名字 | 眼睛 | 时间
 + g2-20 | 别: jangan
 [别]一直看手机。 | Jangan terus-menerus melihat ponsel.
 - 别 di depan kata kerja berarti “jangan” dan lebih santai daripada 不要.
@@ -62,14 +62,14 @@
 = A、B、C + 什么的
 ? Mana yang berarti “Dia membeli apel, buku, dan lain-lain”? | 他买了苹果、书什么的。 | 他买了什么苹果、书。 | 他买了苹果和书吗？
 % 0
-这个饭馆有鱼、肉、米饭[什么的]。 | Rumah makan ini ada ikan, daging, nasi, dan lain-lain. | 什么 | 多少的 | 哪儿的
+这个饭馆有鱼、肉、米饭[什么的]。 | Rumah makan ini ada ikan, daging, nasi, dan lain-lain. | 怎么样 | 为什么 | 什么时候
 + g2-30 | 最: paling
 大文[最]喜欢喝咖啡。 | Da Wen paling suka minum kopi.
 - 最 berarti “paling” dan berdiri di depan kata sifat atau 喜欢.
 = 最 + kata sifat / 喜欢
 ? Mana yang berarti “Teh ini paling enak”? | 这个茶最_好喝。 | 这个茶很好喝。 | 这个茶不好喝。
 % 0
-他们三个_人，大文[最]高。 | Di antara mereka bertiga, Da Wen paling tinggi. | 比 | 都 | 有
+他们三个_人，大文[最]高。 | Di antara mereka bertiga, Da Wen paling tinggi. | 也 | 不 | 都
 
 @ hsk2-04
 > Malam ini ada barang Ani yang hilang. Xiao Yue ikut membantu mencari.
@@ -115,7 +115,7 @@
 = Kalimat + 啊！ / 吧？
 ? Mana yang berarti “Cepat datang, dong!”? | 你快来啊！ | 你快来吗？ | 你快来了。
 % 1
-这个菜真好吃[啊]！ | Masakan ini enak sekali! | 过 | 着 | 得
+这个菜真好吃[啊]！ | Masakan ini enak sekali! | 吗 | 过 | 着
 
 @ hsk2-06
 > Ani belum pernah melihat Tembok Besar. Hari ini dia pergi ke sana bersama Da Wen.
@@ -210,7 +210,7 @@
 = 有时候 / 经常 + kata kerja
 ? Mana yang berarti “Kami sering berlari bersama”? | 我们经常一起跑步。 | 我们有时候一起跑步。 | 我们一起跑步吧。
 % 2
-大文[经常]打篮球。 | Da Wen sering bermain basket. | 一下 | 一起 | 有点儿
+大文[经常]打篮球。 | Da Wen sering bermain basket. | 已经 | 没有 | 不会
 
 @ hsk2-11
 > Ada teman baru di kelas Ani. Keduanya mulai mengobrol.
@@ -262,7 +262,7 @@
 = A + 还是 + B？
 ? Mana yang berarti “Kamu minum teh atau kopi?” | 你喝茶还是咖啡？ | 你喝茶和咖啡吗？ | 你喝茶、咖啡还是？
 % 1
-我们坐地铁[还是]打车？ | Kita naik kereta bawah tanah atau taksi? | 和 | 都 | 吗
+我们坐地铁[还是]打车？ | Kita naik kereta bawah tanah atau taksi? | 但是 | 所以 | 因为
 + g2-12 | 比: lebih … daripada
 白色的[比]红色的便宜一点儿。 | Yang putih sedikit lebih murah daripada yang merah.
 - A 比 B + kata sifat berarti A lebih … daripada B. Jangan tambahkan 很 atau 非常.
@@ -294,7 +294,7 @@
 = 已经 + kata kerja + 了
 ? Mana yang berarti “Dia sudah pulang”? | 他已经回家了。 | 他还没回家。 | 他快要回家了。
 % 2
-电影[已经]开始[了]。 | Filmnya sudah dimulai. | 没…了 | 已经…过 | 别…了
+电影[已经]开始[了]。 | Filmnya sudah dimulai. | 快要…了 | 正在…呢 | 不…了
 
 @ hsk2-15
 > Musim dingin sudah lewat. Ani dan Xiao Yue ingin keluar rumah.

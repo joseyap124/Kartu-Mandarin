@@ -59,6 +59,7 @@ def first_tone(p):
 
 
 SPLIT_BEFORE = {('有时', '间'), ('十分', '钟'), ('不同', '意')}
+COUNTS = '一二三四五六七八九十百千两几多每半'  # after one of these 个人 is 个 + 人 (每个人, 十几个人), not 个人 "personal"
 
 
 def segment(text, gl):
@@ -78,6 +79,10 @@ def segment(text, gl):
         # Longest match is wrong here: 有时+间 → 有 时间, 十分+钟 → 十 分钟, 不同+意 → 不 同意.
         if (text[i:i + n], text[i + n:i + n + 1]) in SPLIT_BEFORE: n = 1
         if text[i:i + n] == '不见' and out and out[-1] in ('看', '听'): n = 1  # 看不见 (cannot see), not 不见 (gone)
+        if text[i:i + n] == '个人' and out and out[-1][-1] in COUNTS:
+            out.append('个'); i += 1
+            if text[i:i + 2] not in ('人选', '人物', '人生', '人员'): out.append('人'); i += 1  # 一个人才 = 一 个 人 才
+            continue
         out.append(text[i:i + n]); i += n
     return out
 
@@ -113,7 +118,16 @@ def parse(path):
     return passages
 
 
-def tokens(zh, gl, report):
+TWICE = set('看听说问想试走坐聊拍摸摇挠尝帮等讲学开转谈读写玩找猜查')  # not 画画, 数数: verb and object
+
+
+def toneless(p):
+    """The syllable without its tone mark (ü keeps its dots)."""
+    return unicodedata.normalize('NFC', re.sub('[\u0300\u0301\u0304\u030c]', '', unicodedata.normalize('NFD', p)))
+
+
+def tokens(zh, gl, report, cap=True):
+    """[[word, pinyin], …] of a sentence, its first word with a capital letter unless `cap` is false."""
     forced = {}
     def keep(m):  # key: index (in the text without braces) of the word's last character
         forced[len(re.sub(r'\{[^}]*\}', '', zh[:m.start()]).replace('_', '')) - 1] = m.group(1); return ''
@@ -144,6 +158,10 @@ def tokens(zh, gl, report):
         else:
             report['unknown'].add(w); p = ''.join(ctx[start:pos])
         out.append([w, p])
+    # A repeated verb loses the tone of its second half (看看 kàn kan), but not in 走走停停.
+    twice = lambda k: 0 < k < len(out) and out[k][0] == out[k - 1][0]
+    for k, (w, p) in enumerate(out):
+        if w in TWICE and twice(k) and k not in fixed and not twice(k - 2) and not twice(k + 2): out[k][1] = toneless(p)
     # 地 alone is the particle de (慢慢地走) or the noun dì (地上, 一地); only 地上/下/里/面 or a
     # following punctuation mark is taken as dì without a mark. Everything else needs 地{de} or 地{dì}.
     for k, (w, p) in enumerate(out):
@@ -186,7 +204,7 @@ def tokens(zh, gl, report):
         if w == '不' and t == [4]: out[k][1] = 'bú'
         if w == '一' and not re.search(r'[第十零期]$', prev) and out[k + 1][0][0] not in '月号日年点十':
             out[k][1] = 'yí' if t == [4] or nxt == 'ge' else 'yì' if t and t[0] in (1, 2, 3) else 'yī'
-    for t in out:  # capital letter at the start of the sentence
+    for t in out if cap else ():  # capital letter at the start of the sentence
         if t[1] and HAN.match(t[0][0]):
             t[1] = t[1][0].upper() + t[1][1:]; break
     return out

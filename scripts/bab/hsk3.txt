@@ -63,8 +63,8 @@
 + g2-24 | 尝了尝: mencicipi sebentar
 大家[尝了尝]，都说好吃。 | Semua orang mencicipi dan bilang enak.
 ? Mana yang berarti “Coba saya cicipi sebentar”? | 我尝尝。 | 我不尝。 | 我尝了。
-这个菜很新鲜，你[尝尝]吧。 | Masakan ini segar sekali, coba cicipi. | 尝得 | 尝着 | 尝地
-他[想了想]，没有回答。 | Dia berpikir sebentar, lalu tidak menjawab. | 想着想 | 想得想 | 了想想
+这个菜很新鲜，你[尝尝]吧。 | Masakan ini segar sekali, coba cicipi. | 看看 | 听听 | 问问
+他[想了想]，没有回答。 | Dia berpikir sebentar, lalu tidak menjawab. | 看了看 | 听了听 | 笑了笑
 
 @ hsk3-04
 > Ani ingin hidup mandiri. Hari ini Da Wen membantunya pindah.
@@ -254,7 +254,7 @@
 = Kata kerja + objek + kata kerja yang sama + keterangan
 ? Mana yang berarti “Dia menonton televisi selama tiga jam”? | 他看电视看了三个小时。 | 他看电视了三个小时。 | 他三个小时看了电视。
 % 1 2
-她唱歌[唱]得{de}很好。 | Dia menyanyi dengan bagus. | 说 | 很 | 了
+她唱歌[唱]得{de}很好。 | Dia menyanyi dengan bagus. | 说 | 写 | 跑
 + g3-27 | 大概、三四百: kira-kira
 球场上[大概]有[三四]百个_人。 | Di lapangan ada kira-kira tiga sampai empat ratus orang.
 - 大概 dan 差不多 berarti “kira-kira”. Dua angka berurutan juga berarti perkiraan.
@@ -388,4 +388,4 @@
 [只要]有_机会，他[就]回北京。 | Asalkan ada kesempatan, dia akan pulang ke Beijing.
 ? Mana yang berarti “Hanya kalau kamu pergi, saya mau pergi”? | 只有你去，我才去。 | 只要你去，我就去。 | 只有我去，你才去。
 % 2
-[只要]你喜欢，我[就]买。 | Asalkan kamu suka, saya beli. | 虽然…就 | 只有…但是 | 不但…就
+[只要]你喜欢，我[就]买。 | Asalkan kamu suka, saya beli. | 只有…才 | 虽然…但是 | 除了…还

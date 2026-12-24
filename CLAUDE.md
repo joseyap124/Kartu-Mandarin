@@ -72,7 +72,9 @@ klausa: tandai `得{děi}` (harus: 我们得走了), `得{dé}` (mendapat: 得�
 了 sesudah 不 otomatis dibaca liǎo (吃不了); 得了 sesudah kata kerja perlu `得{de}_了{liǎo}`. Pemotongan 有时+间,
 十分+钟, dan 不同+意 diperbaiki otomatis (`SPLIT_BEFORE` di `readings.py`). Satu kata hanya punya satu entri glosarium per bab, jadi hanzi berbacaan ganda (倒 dào/dǎo) dipakai satu bacaan
 saja dalam satu bab. 不 dan 一 di antara kata yang diulang dibaca ringan (去不去 qù bu qù, 看一看 kàn yi kàn), begitu juga 要不要
-dan 下不下雨. 不 yang berarti "tidak bisa" juga ringan (听不懂 tīng bu dǒng) bila kata kerja dan hasilnya ada di `CANNOT`.
+dan 下不下雨, dan paruh kedua kata kerja yang diulang (看看 kàn kan; daftar `TWICE`, bukan 画画/数数/走走停停; rekamannya memakai
+nada penuh, lihat `sentencePlan()`). 场 untuk hujan, salju, sakit, dan kebakaran ditandai `场{cháng}`, untuk pertandingan dan pertunjukan chǎng.
+个人 sesudah angka, 每, 几, 多, 两, dan 半 dipisah menjadi 个 + 人 otomatis. 不 yang berarti "tidak bisa" juga ringan (听不懂 tīng bu dǒng) bila kata kerja dan hasilnya ada di `CANNOT`.
 过 sesudah kata yang tidak ada di `GUO_AFTER`/`GUO4_AFTER` wajib ditandai `过{guo}` (pernah) atau `过{guò}` (lewat).
 Draf boleh ditaruh di
 `scripts/readings/draft/` (tidak ikut dibangun) lalu dipindah bila semua bab sudah lengkap, karena uji
@@ -92,14 +94,17 @@ Sumbernya `scripts/grammar/hsk{1-6}.txt`; formatnya dijelaskan di bagian atas `s
 menulis `web/grammar.json`. Daftar butir resmi (新版HSK考试大纲 2025, dari repo krmanik/HSK-3.0) ada di
 `scripts/grammar/syllabus.json`; setiap butir resmi tingkat yang sudah punya sumber harus dirujuk (`& nomor`) oleh
 minimal satu pola. Contoh memakai kosakata sampai tingkat itu (jebakan pemotongan sama dengan Bacaan). Kata kunci
-ditulis dalam kurung siku `[...]`, dan setiap contoh membawa tiga pilihan salah yang **pasti salah**: bukan kalimat
+ditulis dalam kurung siku `[...]` (seluruh kalimat bila yang ditanyakan urutan katanya), dan setiap contoh membawa tiga pilihan salahnya sendiri yang **pasti salah**: bukan kalimat
 lain yang tetap gramatikal (mis. 很喜欢 untuk 都喜欢, 还去 untuk 再去, 是 + kata sifat yang bisa dibaca sebagai
 penegasan). Isinya kata sungguhan yang ditolak oleh arti atau tata bahasanya, bukan hanzi jawaban yang diacak (来从 untuk 从来
-bisa dijawab tanpa mengerti apa-apa), kecuali urutan kata yang memang ditanyakan. Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memeriksanya. Setelah mengubah, jalankan `python3 scripts/grammar.py`, `npm test`, dan `check-pinyin.js`.
+bisa dijawab tanpa mengerti apa-apa), kecuali urutan kata yang memang ditanyakan. Pembangun (`build_question()`) membaca setiap pilihan
+seperti kalimatnya: katanya harus ada di kamus dan setingkat, bentuknya sama dengan celahnya (太…了 berdampingan dengan 已经…了), dan
+pinyinnya ikut disimpan, karena aplikasi menampilkannya di atas hanzi. Pola dua bagian dan frasa yang tidak ada di kamus didaftarkan
+di `scripts/grammar/ungkapan.txt` setelah dibaca satu per satu. Jawaban paling panjang/pendek sendiri di paling banyak 40% soal. Setelah mengubah, jalankan `python3 scripts/grammar.py`, `npm test`, dan `check-pinyin.js`.
 
 ## Belajar per bab
 
-Lima langkah per bab (Kata baru, Cerita, Tata bahasa, Kalimat, Tes bab), sejauh ini untuk 84 bab HSK 1–4. Kata diambil
+Lima langkah per bab (Kata baru, Cerita, Tata bahasa, Kalimat, Tes bab), sejauh ini untuk 129 bab HSK 1–5. Kata diambil
 dari set bab itu dan ceritanya dari `readings.json`; yang ditulis khusus hanya situasi, pembicara, dan tata bahasa
 yang muncul di cerita: `scripts/bab/hsk<n>.txt` (format di awal `scripts/bab.py`) → `web/lessons-<n>.json`, satu berkas per
 tingkat yang baru diambil saat tingkat itu dibuka.
@@ -123,8 +128,8 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   langkah layar demi layar; `SCREEN[jenis]` menggambar satu layar dan memanggil `x.mark(ok)` lalu `x.next()`; `RUN[langkah]`
   menyusun layarnya dan mencatat hasilnya. Soal kata yang salah kembali sampai benar, isian dan susun sekali lagi, soal
   cerita dan tes tidak. Jawaban kata masuk ke `drillMark()`, dan setelah satu bagian kartunya dijadwalkan (`schedule()`).
-- Dipakai bersama layar lain: `askOrder()` (Susun kalimat), `gapHtml()` (Latihan tata bahasa; jawaban seperti 太…了 mengisi
-  dua celah), `readWords()` (Bacaan), `addSet()` (Pustaka). `fromChapter` mengingat bab tempat sebuah mode dibuka, supaya ✕
+- Dipakai bersama layar lain: `askOrder()` (Susun kalimat), `gapPrompt()` (Latihan tata bahasa; jawaban seperti 太…了 mengisi
+  dua celah, dan soal urutan kata menampilkan artinya saja), `readWords()` (Bacaan), `addSet()` (Pustaka). `fromChapter` mengingat bab tempat sebuah mode dibuka, supaya ✕
   kembali ke sana.
 - Kalimat isian yang sudah menjadi contoh polanya ditulis sebagai nomor contohnya (`% 0 2`), tidak disalin.
 - Tingkat berikutnya: tambah `scripts/bab/hsk<n>.txt`, naikkan `PATH_TOP` di `app.js`, dan daftarkan `lessons-<n>.json` di

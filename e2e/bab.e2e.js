@@ -28,7 +28,7 @@ const screen = (page) => page.evaluate(() => {
   const plain = (e) => { if (!e) return ''; const c = e.cloneNode(true); c.querySelectorAll('rt, kbd').forEach((x) => x.remove()); return c.textContent.trim(); };
   const text = (s) => plain(document.querySelector(`#stage ${s}`));
   const kind = has('.pend') ? 'akhir' : has('#tale') ? 'baca' : has('#sure') ? 'baru' : has('.bank') ? 'susun' : has('#aloud') ? 'ucap' : has('.gexp') ? 'tata'
-    : has('.gq') ? 'isi' : has('.ask') ? 'paham' : has('#slow') ? (has('.opts.one') ? 'simak' : 'suara') : has('.mean') ? 'hanzi' : 'arti';
+    : has('.gramq') ? 'isi' : has('.ask') ? 'paham' : has('#slow') ? (has('.opts.one') ? 'simak' : 'suara') : has('.mean') ? 'hanzi' : 'arti';
   return {
     kind, opts: [...document.querySelectorAll('#stage .opt')].map(plain), said: window.__said?.at(-1),
     word: text('.prompt .tzgs, .prompt .bigm'), mean: text('.mean'), ask: text('.ask'), tr: text('.trq'), line: text('#line'),
@@ -41,7 +41,10 @@ function rightOption(s, { ch, story, cards, sentences }) {
   if (s.kind === 'suara') return s.said;
   if (s.kind === 'paham') { const q = [...story.q, ...(ch.cq || []).flat().map((x) => x[0])].find((x) => x.q === s.ask); return q.o[q.a]; }
   if (s.kind === 'tata') return ch.g.find((g) => g.q[0] === s.ask).q[1][0][0];
-  if (s.kind === 'isi') return ch.g.flatMap((g) => g.x).find((ex) => ex[2] === s.tr && s.opts.includes(ex[4]))[4];
+  if (s.kind === 'isi') {
+    const right = (ex) => ex[5][0].map((w) => w[0]).join('');
+    return right(ch.g.flatMap((g) => g.x).find((ex) => ex[2] === s.tr && s.opts.includes(right(ex))));
+  }
   return sentences.find((x) => x.zh === s.said && s.opts.includes(x.tr))?.tr; // simak; the story and a card may translate a sentence differently
 }
 /** Answers the screen that is open, right or wrong, and goes on; says what it was. */

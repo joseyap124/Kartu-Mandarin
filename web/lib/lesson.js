@@ -265,7 +265,7 @@ export function testPlan(ch, { cards, pool = cards, pieces, examples = [] }, ran
     .map((c, k) => { const t = kinds[k % 3]; return { t, c, opts: wordChoices(t, c, pool, rand) }; });
   const gaps = mixed(ch.g, rand).slice(0, 3).map((g) => {
     const ex = g.x[Math.floor(rand() * g.x.length)];
-    return { t: 'isi', p: g.p, ex, opts: optionsFor(ex, { x: [] }, rand) };
+    return { t: 'isi', p: g.p, ex, ...optionsFor(ex, rand) };
   });
   const used = new Set();
   const two = (fit) => {

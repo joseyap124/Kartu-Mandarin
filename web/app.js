@@ -21,7 +21,7 @@ import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
 import { mandarinVoices, pickVoice } from './lib/voice.js';
 import { hearTones, spokenTones, signalToNoise, MIN_SNR } from './lib/tone.js';
 import { storySentences, meaningChoices } from './lib/listen.js';
-import { buildQuiz, gapWords, optionsFor, QUIZ_SIZE } from './lib/grammar.js';
+import { buildQuiz, gapWords, isOrder, isShort, optionsFor, QUIZ_SIZE } from './lib/grammar.js';
 import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PCT as MOCK_PASS } from './lib/mock.js';
 import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
@@ -2820,13 +2820,15 @@ function gramPointView(_, rawId) {
   });
 }
 
+/** Words as hanzi with the pinyin above them. */
+const rubyOf = (words) => words.map(([w, p]) => (isWord([w]) ? `<ruby>${esc(zh(w, p))}<rt><span>${esc(p)}</span></rt></ruby>` : esc(w))).join('');
 /** An example with a gap for each run of its key words; `filled`: with the answer in them (太…了 fills two). */
-function gapHtml(ex, filled = false) {
-  const parts = ex[4].split('…');
-  let n = 0;
-  return gapWords(ex).map((w) => (w.gap ? `<span class="gap">${filled ? esc(zh(parts[n++] || '')) : '＿＿'}</span>`
-    : isWord([w[0]]) ? `<ruby>${esc(zh(w[0], w[1]))}<rt><span>${esc(w[1])}</span></rt></ruby>` : esc(w[0]))).join('');
-}
+const gapHtml = (ex, filled = false) => gapWords(ex).map((w) => (w.gap ? `<span class="gap${filled ? ' full' : ''}">${filled ? rubyOf(w.gap) : '＿＿'}</span>` : rubyOf([w]))).join('');
+/** The question of an example: its sentence with the gap, or only the meaning when the order of the words is asked. */
+const gapPrompt = (ex, filled = false) => `<div class="prompt gramq">${isOrder(ex) ? `<span class="label">Mana kalimat yang benar?</span><p class="trq big">${esc(ex[2])}</p>`
+  : `<span class="label">Isi bagian yang kosong</span><p class="sent hz gq" lang="zh-CN">${gapHtml(ex, filled)}</p><p class="trq">${esc(ex[2])}</p>`}</div>`;
+/** Class of the options: whole sentences and long patterns below each other, short ones two by two. */
+const optsClass = (opts) => (isShort(opts) ? 'two' : 'one');
 
 function gramQuizView(_, raw) {
   const lv = gramLv(raw);
@@ -2852,11 +2854,9 @@ function gramQuizView(_, raw) {
       let picked = null;
       const draw = () => {
         const right = results.filter((r) => r.ok).length;
-        $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">
-          <div class="prompt"><span class="label">Pilih kata yang tepat untuk mengisi bagian yang kosong:</span>
-            <p class="sent hz gq" lang="zh-CN">${gapHtml(q.ex, picked !== null)}</p><p class="trq">${esc(q.ex[2])}</p></div>
-          <div class="opts">${q.opts.map((o, k) => `<button type="button" class="opt${picked !== null && o === q.ex[4] ? ' right' : ''}${picked === k && o !== q.ex[4] ? ' wrong' : ''}" data-k="${k}" ${picked !== null ? 'disabled' : ''}><kbd>${k + 1}</kbd><span class="hz">${esc(zh(o))}</span></button>`).join('')}</div>
-          <div id="fb">${picked !== null ? `<div class="feedback ${q.opts[picked] === q.ex[4] ? 'ok' : 'bad'}">${q.opts[picked] === q.ex[4] ? 'Benar!' : `Belum tepat. Jawabannya <span class="hz">${esc(zh(q.ex[4]))}</span>.`}</div>${sentAnswer(s)}
+        $('#stage').innerHTML = `${drillHead(i, qs.length, right)}<div class="q">${gapPrompt(q.ex, picked !== null)}
+          <div class="opts ${optsClass(q.opts)}">${q.opts.map((o, k) => `<button type="button" class="opt${picked !== null && k === q.a ? ' right' : ''}${picked === k && k !== q.a ? ' wrong' : ''}" data-k="${k}" ${picked !== null ? 'disabled' : ''}><kbd>${k + 1}</kbd>${sentHtml(o)}</button>`).join('')}</div>
+          <div id="fb">${picked !== null ? `<div class="feedback ${picked === q.a ? 'ok' : 'bad'}">${picked === q.a ? 'Benar!' : 'Belum tepat.'}</div>${sentAnswer(s)}
             <p class="gfrom">Pola: <a href="#tbp/${esc(q.p.id)}"><span class="hz">${esc(zh(q.p.t))}</span> · ${mixHz(q.p.ti)}</a></p>
             <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button></div>` : ''}</div></div>`;
         $$('#stage .opt').forEach((b) => b.addEventListener('click', () => choose(Number(b.dataset.k))));
@@ -2866,7 +2866,7 @@ function gramQuizView(_, raw) {
       const choose = (k) => {
         if (picked !== null || !q.opts[k]) return;
         picked = k;
-        const ok = q.opts[k] === q.ex[4];
+        const ok = k === q.a;
         results.push({ s, ok });
         studied(ok ? 1 : 0, 1); save();
         draw();
@@ -3298,7 +3298,7 @@ const PRACT_ROUND = 8;
 const practLv = (raw) => Math.min(6, Math.max(1, Number(raw) || S.set.practLv || 1));
 const levelChips = (lv, base, last = 6) => [1, 2, 3, 4, 5, 6].slice(0, last).map((l) => `<a class="chip" href="#${base}/${l}" ${(lv === l) ? 'aria-current="page"' : ''}>HSK ${l}</a>`).join('');
 /** A sentence with pinyin over each word (no tap-to-look-up: it is the answer). */
-const sentHtml = (words) => `<span class="sent hz" lang="zh-CN">${words.map(([w, p]) => (isWord([w]) ? `<ruby>${esc(zh(w, p))}<rt><span>${esc(p)}</span></rt></ruby>` : esc(w))).join('')}</span>`;
+const sentHtml = (words) => `<span class="sent hz" lang="zh-CN">${rubyOf(words)}</span>`;
 /** The right answer under a drill question: sentence, translation, listen and record. */
 const sentAnswer = (s) => `<div class="sentans">${sentHtml(s.words)}<div class="m">${esc(s.tr)}</div><div class="row">${sayBtn(s.zh, 'btn')}${recBtns(s.zh)}</div></div>`;
 
@@ -4229,7 +4229,7 @@ function mockView(_, raw) {
 // web/lessons-1.json … are built by scripts/bab.py: for each chapter of a level the situation of its story, who
 // speaks in it, and the grammar it brings, with a short explanation and questions. The story is in readings.json,
 // the words are the cards of the chapter's set, and what is finished is kept in S.path.
-const PATH_TOP = 4; // the levels that have chapters: HSK 1 to this one
+const PATH_TOP = 5; // the levels that have chapters: HSK 1 to this one
 const LESSONS = {}; // level → its chapters, once they were loaded
 async function loadLessons(lv) {
   if (!LESSONS[lv]) { try { const r = await fetch(`lessons-${lv}.json`); if (r.ok) LESSONS[lv] = await r.json(); } catch (e) { /* offline: tried again the next time */ } }
@@ -4580,11 +4580,11 @@ function bindLessonChips() {
 
 /**
  * A question with options: v = { body (what stands above them), opts (html), a (the number of the right one),
- * one (a single column), bind(), mark(ok), after(ok) → [in the verdict, under it] }.
+ * one (a single column) or cls ('one', 'two'), bind(), mark(ok), after(ok) → [in the verdict, under it] }.
  */
 function askOptions(x, v) {
   $('#stage').innerHTML = `${x.head()}<div class="q">${v.body}
-    <div class="opts${v.one ? ' one' : ''}">${v.opts.map((o, k) => `<button type="button" class="opt" data-k="${k}"><kbd>${k + 1}</kbd><span>${o}</span></button>`).join('')}</div>
+    <div class="opts ${v.cls || (v.one ? 'one' : '')}">${v.opts.map((o, k) => `<button type="button" class="opt" data-k="${k}"><kbd>${k + 1}</kbd><span>${o}</span></button>`).join('')}</div>
     <div id="fb" aria-live="polite"></div></div>`;
   bindLessonChips();
   v.bind?.();
@@ -4685,14 +4685,13 @@ const SCREEN = {
       after: (ok) => { if (ok) { saySentence(zh1, words1); return []; } return [`<span class="ans">Jawabannya: <span class="hz" lang="zh-CN">${esc(zh(zh1))}</span></span>`]; },
     });
   },
-  /** A sentence with a gap where the grammar word belongs. */
-  isi({ ex, opts = null }, x) {
-    const list = opts || optionsFor(ex, { x: [] });
+  /** A sentence with a gap where the grammar word belongs, or four orders of its words. */
+  isi({ ex, ...q }, x) {
+    const { opts, a } = q.opts ? q : optionsFor(ex);
     const s = { zh: ex[0], words: ex[1], tr: ex[2] };
     askOptions(x, {
-      body: `<div class="prompt"><span class="label">Pilih kata yang tepat untuk mengisi bagian yang kosong:</span><p class="sent hz gq" lang="zh-CN">${gapHtml(ex)}</p><p class="trq">${esc(s.tr)}</p></div>`,
-      opts: list.map((o) => `<span class="hz">${esc(zh(o))}</span>`), a: list.indexOf(ex[4]),
-      after: (ok) => { $('#stage .gq').innerHTML = gapHtml(ex, true); if (ok) saySentence(s.zh, s.words); return ['', sentAnswer(s)]; },
+      body: gapPrompt(ex), cls: optsClass(opts), opts: opts.map(sentHtml), a,
+      after: (ok) => { if ($('#stage .gq')) $('#stage .gq').innerHTML = gapHtml(ex, true); if (ok) saySentence(s.zh, s.words); return ['', sentAnswer(s)]; },
     });
   },
   /** A sentence to understand by ear. */

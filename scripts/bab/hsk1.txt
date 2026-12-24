@@ -52,7 +52,7 @@
 = Kalimat + 吧
 ? Mana yang berarti “Ayo kita pulang”? | 我们回家吧。 | 我们回家了。 | 我们回家吗？
 % 0
-你在家休息[吧]。 | Sebaiknya kamu beristirahat di rumah. | 和 | 也 | 很
+你在家休息[吧]。 | Sebaiknya kamu beristirahat di rumah. | 吗 | 呢 | 了
 + g1-10 | 了: keadaan yang baru
 我病[了]。 | Aku sakit.
 - 了 di akhir kalimat menandakan perubahan: tadi belum, sekarang sudah.
@@ -67,8 +67,8 @@
 - 了 tepat di belakang kata kerja berarti tindakannya sudah terjadi.
 = Kata kerja + 了 + benda
 ? Mana yang berarti “Dia sudah makan sebuah apel”? | 她吃了一个苹果。 | 她想吃一个苹果。 | 她不吃苹果。
-他喝[了]很多水。 | Dia sudah minum banyak air. | 吗 | 是 | 都
-我买[了]一个苹果。 | Saya sudah membeli sebuah apel. | 吗 | 是 | 很
+他喝[了]很多水。 | Dia sudah minum banyak air. | 吗 | 呢 | 吧
+我买[了]一个苹果。 | Saya sudah membeli sebuah apel. | 吗 | 呢 | 吧
 + g1-20 | 和: menyambung dua benda
 他做了饺子[和]面条儿。 | Dia membuat jiaozi dan mi.
 - 和 berarti “dan”, tetapi hanya di antara dua benda atau orang. Dua kalimat cukup disambung dengan koma.
@@ -84,19 +84,19 @@
 - Kata letak ditaruh di belakang bendanya: 桌子上 (di atas meja), 房间里 (di dalam kamar).
 = Benda + 上 / 里
 ? Mana yang berarti “di dalam kamar”? | 房间里 | 里房间 | 房间上
-书在桌子[上]。 | Buku ada di atas meja. | 里 | 的 | 有
+书在桌子[上]。 | Buku ada di atas meja. | 里 | 下 | 前
 + g1-12 | 有: di … ada …
 房间里[有]一张桌子。 | Di dalam kamar ada sebuah meja.
 - Sebut tempatnya dulu, lalu 有, lalu bendanya. Di depan tempatnya tidak perlu kata “di”.
 = Tempat + 有 + benda
 ? Mana yang berarti “Di atas meja ada buku”? | 桌子上有书。 | 桌子有上书。 | 上桌子有书。
-房间里[有]很多衣服。 | Di dalam kamar ada banyak baju. | 在 | 很 | 和
+房间里[有]很多衣服。 | Di dalam kamar ada banyak baju. | 在 | 会 | 叫
 + g1-02 | 很: di depan kata sifat
 今天[很]冷。 | Hari ini dingin.
 - Kata sifat langsung mengikuti orang atau bendanya, tanpa 是. Biasanya diberi 很 di depannya.
 = Subjek + 很 + kata sifat
 ? Mana yang berarti “Kamar ini besar”? | 这个房间很大。 | 这个房间不大。 | 这个房间大吗？
-这里的东西[很]好。 | Barang-barang di sini bagus. | 有 | 在 | 的
+这里的东西[很]好。 | Barang-barang di sini bagus. | 不 | 也 | 没
 
 @ hsk1-06
 > Hari Senin Ani padat dari pagi sampai malam. Ikuti jadwalnya.
@@ -112,8 +112,8 @@
 - “Kapan” disebut sebelum kata kerja. “Berapa lama” disebut sesudahnya: 学习两个小时.
 = Kapan + kata kerja + berapa lama
 ? Mana yang berarti “Saya tidur pukul sepuluh”? | 我十点睡觉。 | 我睡觉十点。 | 我睡十个小时。
-安妮[早上七点]吃早饭。 | Ani sarapan pukul tujuh pagi. | 七点早上 | 早上七个 | 早上七小时
-下午她学习[两个小时]。 | Sore hari dia belajar dua jam. | 两点 | 二小时 | 小时两个
+安妮[早上七点]吃早饭。 | Ani sarapan pukul tujuh pagi. | 安妮七点早上吃早饭。 | 安妮吃早饭早上七点。 | 早上七点吃早饭安妮。
+下午她学习[两个小时]。 | Sore hari dia belajar dua jam. | 两点 | 两分钟 | 两个星期
 + g1-03 | 九月一号: bulan dulu, baru tanggal
 今天是[九月一号]。 | Hari ini tanggal 1 September.
 - Urutannya dari yang besar ke yang kecil: bulan (月), tanggal (号), lalu hari (星期).
@@ -131,7 +131,7 @@
 = Orang + angka + 岁
 ? Mana yang berarti “Adik perempuan saya berumur lima tahun”? | 我妹妹五岁。 | 我妹妹五年。 | 我妹妹五个。
 % 0
-她的女儿今年十[岁]。 | Tahun ini putrinya berumur sepuluh tahun. | 年 | 个 | 天
+她的女儿今年十[岁]。 | Tahun ini putrinya berumur sepuluh tahun. | 年 | 号 | 天
 + g1-15 | 只、本、个: kata satuan
 小月有两[只{zhī}]猫，三[本]书。 | Xiao Yue punya dua ekor kucing dan tiga buku.
 - Di antara angka dan benda harus ada kata satuan: 只 untuk hewan, 本 untuk buku, 个 untuk benda umum.
@@ -173,7 +173,7 @@
 = Subjek + 都 + kata kerja / kata sifat
 ? Mana yang berarti “Kami semua pergi”? | 我们都去。 | 都我们去。 | 我们去都。
 % 1
-他们[都]是大学生。 | Mereka semua mahasiswa. | 和 | 了 | 很
+他们[都]是大学生。 | Mereka semua mahasiswa. | 也 | 不 | 还
 
 @ hsk1-10
 > Ani kuliah bahasa Mandarin di Beijing. Seperti apa hari belajarnya?
@@ -189,8 +189,8 @@
 - 上课 berarti mulai kelas, 下课 berarti selesai kelas. 课 sudah menjadi objeknya, jadi tidak perlu objek lain.
 = Waktu + 上课 / 下课
 ? Mana yang berarti “Kelas kami selesai pukul sepuluh”? | 我们十点下课。 | 我们十点上课。 | 我们下课十点。
-你们几点[上课]？ | Kelas kalian mulai pukul berapa? | 下课 | 上班 | 课上
-我们中午十二点[下课]。 | Kelas kami selesai pukul dua belas siang. | 上课 | 下班 | 课下
+你们几点[上课]？ | Kelas kalian mulai pukul berapa? | 下课 | 上班 | 起床
+我们中午十二点[下课]。 | Kelas kami selesai pukul dua belas siang. | 上课 | 下班 | 睡觉
 
 @ hsk1-11
 > Minggu pagi Ani dan Xiao Yue berbelanja. Xiao Yue menemukan barang yang dia suka.
@@ -216,7 +216,7 @@
 = 下雨 / 下雪 + 了
 ? Mana yang berarti “Sudah tidak hujan lagi”? | 不下雨了。 | 下雨了。 | 会下雨吗？
 % 2
-天气冷[了]，我们回家吧。 | Cuacanya menjadi dingin, ayo kita pulang. | 的 | 是 | 吗
+天气冷[了]，我们回家吧。 | Cuacanya menjadi dingin, ayo kita pulang. | 吗 | 吧 | 的
 + g1-09 | 没有: tidak terjadi
 安妮在印尼[没有]看见雪。 | Di Indonesia Ani tidak pernah melihat salju.
 - 不 untuk kebiasaan dan kemauan. 没有 (atau 没) untuk hal yang tidak atau belum terjadi.
@@ -244,7 +244,7 @@
 - 不要 di depan kata kerja berarti “jangan”.
 = 不要 + kata kerja
 ? Mana yang berarti “Jangan bicara!” | 不要说话！ | 我不说话。 | 请说话！
-天气很冷，[不要]去外边。 | Cuacanya dingin, jangan pergi ke luar. | 不有 | 没是 | 不很
+天气很冷，[不要]去外边。 | Cuacanya dingin, jangan pergi ke luar. | 不会 | 没有 | 不是
 
 @ hsk1-14
 > Ada teman sekelas baru, dan Ani ingin berkenalan dengannya.
@@ -263,7 +263,7 @@
 = 可以 + kata kerja
 ? Mana yang berarti “Bolehkah saya melihat bukumu?” | 我可以看你的书吗？ | 你看我的书了吗？ | 我看了你的书。
 % 2
-我[可以]喝水吗？ | Bolehkah saya minum air? | 很 | 的 | 和
+我[可以]喝水吗？ | Bolehkah saya minum air? | 喜欢 | 正在 | 不要
 
 @ hsk1-15
 > Da Wen mengajak Ani jalan-jalan seharian. Ke mana saja mereka?
@@ -281,7 +281,7 @@
 = 请 + kata kerja
 ? Mana yang berarti “Silakan minum teh”? | 请喝茶。 | 我喝茶。 | 不要喝茶。
 % 2
-大文[请]安妮吃包子。 | Da Wen mentraktir Ani bakpao. | 很 | 了 | 吧
+大文[请]安妮吃包子。 | Da Wen mentraktir Ani bakpao. | 和 | 对 | 在
 
 @ hsk1-16
 > Ani membeli baju baru dan meminta pendapat Xiao Yue.
@@ -322,7 +322,7 @@
 - 谁的 menanyakan pemiliknya, dan 什么 menanyakan “apa”. Keduanya tetap di tempat jawabannya.
 = 谁的 + benda？ / kata kerja + 什么？
 ? Mana yang berarti “Ini buku siapa?” | 这是谁的书？ | 这是什么书？ | 谁是这的书？
-你想吃[什么]？ | Kamu ingin makan apa? | 怎么 | 几 | 很
+你想吃[什么]？ | Kamu ingin makan apa? | 怎么 | 谁 | 多少
 + g1-07 | 正在: sedang
 一位女士[正在]找她的猫。 | Seorang wanita sedang mencari kucingnya.
 - 正在, atau 在 saja, di depan kata kerja berarti “sedang”.
@@ -352,7 +352,7 @@
 = Subjek + 也 + kata kerja
 ? Mana yang berarti “Dia juga suka bernyanyi”? | 她也喜欢唱歌。 | 她喜欢唱歌也。 | 也她喜欢唱歌。
 % 0
-我爱北京，我[也]爱中国。 | Saya cinta Beijing, saya juga cinta Tiongkok. | 和 | 了 | 的
+我爱北京，我[也]爱中国。 | Saya cinta Beijing, saya juga cinta Tiongkok. | 和 | 都 | 不
 + g1-24 | 上班、下班: masuk dan pulang kerja
 他每天八点[上班]，六点[下班]。 | Setiap hari dia masuk kerja pukul delapan dan pulang kerja pukul enam.
 - Mirip 上课 dan 下课: 上 berarti mulai, 下 berarti selesai.
