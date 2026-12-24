@@ -436,6 +436,8 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
   `version` di `package.json` (dan `package-lock.json`), hanya bila pemilik memintanya. `versionCode` = nomor jalan
   `android.yml`. Jangan mengganti nama berkas workflow itu: nomornya mulai lagi dari 1, dan Android menolak `versionCode` yang
   lebih rendah.
+- Halaman rilis selalu memuat cara pasang. Untuk rilis yang membawa hal baru bagi pengguna, tulis juga `rilis/<versi>.md` (mis.
+  `rilis/2.0.0.md`) sebelum push: isinya tampil di atasnya.
 
 ## Audit UI/UX (skill ui-ux-pro-max)
 

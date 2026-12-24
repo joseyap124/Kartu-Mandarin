@@ -161,6 +161,25 @@ test('size: nothing sticks out on a phone 320 px wide', async () => {
   await page.context().close();
 });
 
+test('level tabs: six fit beside each other on a common phone, and the picked one is always in sight', async () => {
+  for (const width of [320, 360]) {
+    const page = await device(null, { viewport: { width, height: 700 }, hasTouch: true, isMobile: true });
+    await seed(page, studied);
+    for (const hash of ['bab/6', 'tb/6', 'latihan/6', 'simak/6', 'read/6', 'read/saya', 'bab/1']) {
+      await visit(page, hash);
+      await page.waitForSelector('.tools.levels [aria-current=page]');
+      if (hash.startsWith('bab')) await page.waitForSelector('.path li');
+      const row = await page.evaluate(() => {
+        const el = document.querySelector('.tools.levels'); const [a, b] = [el, el.querySelector('[aria-current=page]')].map((x) => x.getBoundingClientRect());
+        return { more: el.scrollWidth - el.clientWidth, seen: b.left >= a.left && b.right <= a.right + 0.5 };
+      });
+      assert.ok(row.seen, `#${hash} at ${width} px`);
+      if (width === 360 && !hash.startsWith('read')) assert.equal(row.more, 0, `#${hash} does not scroll sideways`);
+    }
+    await page.context().close();
+  }
+});
+
 test('statistik: touching the chart, or the arrow keys, shows the numbers of a day', async () => {
   const page = await device(null, { hasTouch: true });
   await seed(page, studied);

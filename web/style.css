@@ -785,6 +785,10 @@ body.tabs .fab:not(.tabfab) { bottom: calc(84px + var(--bottom)); }
 .tools.levels { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 0 -16px 14px; padding: 2px 16px; }
 .tools.levels::-webkit-scrollbar { display: none; }
 .tools.levels .chip { flex: none; }
+/* HSK 1 to 6 side by side on every phone; only with very large text the row scrolls */
+.tools.levels.six { gap: 6px; }
+.tools.levels.six .chip { flex: 1 0 auto; max-width: 88px; padding-left: 4px; padding-right: 4px; justify-content: center; }
+@media (max-width: 379px) { .tools.levels.six { gap: 4px; } }
 
 /* Keyboard hints only where there is a keyboard */
 @media (hover: none) { .opt kbd { display: none; } }

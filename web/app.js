@@ -570,6 +570,7 @@ function route(sliding = false) {
   document.body.classList.toggle('study', studyNow);
   if (S.welcome && !name) { welcomeView(); drawTabs('welcome'); return; }
   (views[name] || homeView)(deck, id);
+  showPicked();
   drawTabs(name || '');
   const y = known && KEEP_SCROLL.includes(name || '') ? scrollAt.get(entry) : 0;
   if (y) requestAnimationFrame(() => window.scrollTo(0, y));
@@ -577,6 +578,15 @@ function route(sliding = false) {
   // Later redraws of the same page do not move.
   app.classList.remove('enter');
   if (!sliding) { void app.offsetWidth; app.classList.add('enter'); }
+}
+/** A row of tabs wider than the screen starts at the tab that is picked. */
+function showPicked() {
+  $$('.tools.levels').forEach((row) => {
+    const tab = row.querySelector('[aria-current=page]');
+    if (!tab || row.scrollWidth <= row.clientWidth) return;
+    const [a, b] = [row, tab].map((el) => el.getBoundingClientRect());
+    if (b.right > a.right - 16 || b.left < a.left + 16) row.scrollLeft += b.left + b.width / 2 - a.left - a.width / 2;
+  });
 }
 /* Bottom navigation (as in the Quizlet and Knowt apps): only on the top-level pages, never inside a study mode. */
 const STUDY = ['flash', 'learn', 'test', 'match', 'listen', 'tones', 'write', 'review', 'susun', 'dikte', 'artik', 'dengarp', 'ujian', 'simulasi', 'tbq', 'pasnada', 'sandhi', 'liang', 'langkah'];
@@ -2818,7 +2828,7 @@ function gramListView(_, raw) {
   const lv = gramLv(raw);
   if (S.set.gramLv !== lv) { S.set.gramLv = lv; saveQuiet(); }
   app.innerHTML = `${top('Tata bahasa', { kicker: 'Pola kalimat per tingkat HSK' })}
-  <div class="page"><div class="tools levels tabs" role="navigation" aria-label="Tingkat">${levelChips(lv, 'tb')}</div><div id="glist"><p class="muted">Memuat tata bahasa…</p></div></div>`;
+  <div class="page"><div class="tools levels tabs six" role="navigation" aria-label="Tingkat">${levelChips(lv, 'tb')}</div><div id="glist"><p class="muted">Memuat tata bahasa…</p></div></div>`;
   loadGrammar().then((g) => {
     if (!$('#glist')) return;
     const pts = g ? g.pts.filter((p) => p.lv === lv) : [];
@@ -3367,7 +3377,7 @@ function practiceView(_, raw) {
   const ex = (S.exams || {})[lv];
   const mode = (href, ic, title, sub) => `<a class="mode" href="${href}">${icon(ic)}<span>${title}</span><small>${sub}</small></a>`;
   app.innerHTML = `${top('Latihan', { back: '', kicker: 'Kalimat dan ujian per tingkat HSK' })}
-  <div class="page"><div class="tools levels">${levelChips(lv, 'latihan')}</div>
+  <div class="page"><div class="tools levels six">${levelChips(lv, 'latihan')}</div>
     <a class="mockcta" href="#simulasi/${lv}">${icon('test')}<span><b>Simulasi ujian HSK ${lv} (HSK 3.0)</b><small>${MOCK_FORMAT[lv].L + MOCK_FORMAT[lv].R + MOCK_FORMAT[lv].W} soal: ${MOCK_FORMAT[lv].W ? 'mendengar, membaca, dan menulis' : 'mendengar dan membaca'} · ${MOCK_FORMAT[lv].min} menit · dinilai setelah dikumpulkan${S.mockRun?.mock.lv === lv ? ' · <b>sedang berlangsung</b>' : ''}</small></span>${icon('right')}</a>
     <div class="modes">
       ${mode(`#susun/${lv}`, 'swap', 'Susun kalimat', `Mengurutkan kata menjadi kalimat HSK ${lv}`)}
@@ -3638,7 +3648,7 @@ function simakView(_, raw) {
   const lv = practLv(raw);
   if (S.set.practLv !== lv) { S.set.practLv = lv; saveQuiet(); }
   app.innerHTML = `${top('Simak cerita', { kicker: `HSK ${lv}`, back: `#latihan/${lv}` })}
-  <div class="page"><div class="tools levels tabs" role="navigation" aria-label="Tingkat">${levelChips(lv, 'simak')}</div><div id="slist"><p class="muted">Memuat cerita…</p></div></div>`;
+  <div class="page"><div class="tools levels tabs six" role="navigation" aria-label="Tingkat">${levelChips(lv, 'simak')}</div><div id="slist"><p class="muted">Memuat cerita…</p></div></div>`;
   loadReadings().then((all) => {
     if (!$('#slist') || location.hash.replace(/^#\/?/, '').split('/')[0] !== 'simak') return;
     const babs = all.filter((p) => p.lv === lv && p.bab).sort((a, b) => a.id.localeCompare(b.id));
@@ -4354,7 +4364,7 @@ function babView(_, raw = '') {
   });
 }
 const pathTop = (lv) => `${top('Belajar per bab', { kicker: 'Kata, cerita, dan tata bahasa per bab' })}<div class="page">
-    <div class="tools levels tabs" role="navigation" aria-label="Tingkat">${levelChips(lv, 'bab', PATH_TOP)}</div>`;
+    <div class="tools levels tabs six" role="navigation" aria-label="Tingkat">${levelChips(lv, 'bab', PATH_TOP)}</div>`;
 
 function pathView(all, lv) {
   const now = currentChapter(all, pathLog());
@@ -4375,6 +4385,7 @@ function pathView(all, lv) {
     <div class="progress"><i style="width:${(passed / all.length) * 100}%"></i></div>
     <ol class="path">${all.map(item).join('')}</ol></div>`;
   listed = Date.now();
+  showPicked();
   // A first look at the list shows the chapter to go on with; coming back restores where it was scrolled.
   const cur = $('.path .cur');
   if (cur && !scrollAt.has(entry) && cur.getBoundingClientRect().bottom > innerHeight - 16) cur.scrollIntoView({ block: 'center' });
