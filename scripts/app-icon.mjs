@@ -37,6 +37,14 @@ ${bg ? '<rect width="108" height="108" fill="url(#bg)"/>' : ''}
 </g></svg>`;
 }
 
+/** The head of Hong Hong in one colour, for the status bar: Android looks only at what is transparent. */
+const headSvg = () => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 14 144 144"><mask id="face">
+ <g fill="#fff"><path d="M42 96C40 62 68 46 100 46C132 46 160 62 158 96C156 126 130 138 100 138C70 138 44 126 42 96Z"/><path d="M52 86C33 54 42 34 56 36C70 38 80 50 84 64Z"/><path d="M148 86C167 54 158 34 144 36C130 38 120 50 116 64Z"/></g>
+ <path d="M53 68C47 54 50 46 57 47C65 48 70 54 72 58Z"/><path d="M147 68C153 54 150 46 143 47C135 48 130 54 128 58Z"/>
+ <ellipse cx="75" cy="94" rx="10.5" ry="12.5"/><ellipse cx="125" cy="94" rx="10.5" ry="12.5"/><path d="M88 106Q100 100 112 106Q111 117 100 118Q89 117 88 106Z"/>
+ <path d="M87 121Q93.5 130 100 122Q106.5 130 113 121" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></mask>
+ <rect width="200" height="200" fill="#fff" mask="url(#face)"/></svg>`;
+
 /** The icon cut to a view box (x y w h of the 108 canvas), optionally rounded or round. */
 const view = (svg, box, { radius = 0 } = {}) => svg.replace('viewBox="0 0 108 108"', `viewBox="${box}"`)
   .replace('<defs>', `<defs><clipPath id="shape"><rect x="${box.split(' ')[0]}" y="${box.split(' ')[1]}" width="${box.split(' ')[2]}" height="${box.split(' ')[3]}" rx="${radius}"/></clipPath>`)
@@ -56,6 +64,7 @@ out('web/icons/favicon-32.png', 32, view(logoSvg({ scale: 1.12 }), VISIBLE, { ra
 const dens = { ldpi: 0.75, mdpi: 1, hdpi: 1.5, xhdpi: 2, xxhdpi: 3, xxxhdpi: 4 };
 for (const [d, f] of Object.entries(dens)) {
   if (d !== 'ldpi') {
+    out(`android/app/src/main/res/drawable-${d}/ic_stat_xiaoka.png`, 24 * f, headSvg()); // named in capacitor.config.json
     out(`android/app/src/main/res/mipmap-${d}/ic_launcher_foreground.png`, 108 * f, logoSvg({ bg: false }));
     out(`android/app/src/main/res/mipmap-${d}/ic_launcher_background.png`, 108 * f, full.replace(/<g transform="translate\(54[\s\S]*<\/g>\s*<\/svg>/, '</svg>'));
   }
