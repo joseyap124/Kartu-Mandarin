@@ -70,3 +70,34 @@ test('reading questions: option length does not give the answer away', () => {
     assert.ok(shortest / qs.length <= 0.4, `HSK ${lv}: answer shortest in ${shortest}/${qs.length}`);
   }
 });
+
+// One character with two common readings, alone between other words: no dictionary can tell which one is meant, so the
+// sources mark each of them (scripts/readings.py, MARKED). These are the places where the neighbour settles it.
+test('hanzi berbacaan dua dibaca benar di tempat yang pasti', () => {
+  const rules = [
+    // [the word before, the character, the word after, its only right reading there]
+    ['不', '着', null, 'zháo'], // 睡不着
+    [null, '长', /^[大高出得满]$/, 'zhǎng'], // 长大
+    [/^[很多]$/, '长', /^[的了。，]?$/, 'cháng'],
+    [/^[一两三四五六七八九十几这那每半]$/, '只', null, 'zhī'], // 两只猫
+    [/^[这那几各两哪]$/, '种', null, 'zhǒng'], // 这种
+    [/^(?:都|也|就|想|要|会|能|别)$/, '干', /^[什活]/, 'gàn'],
+    [/^(?:很|不|太|更)$/, '干', /^[，。了]?$/, 'gān'],
+    ['睡', '着', '了', 'zháo'],
+  ];
+  const fits = (rule, w) => rule === null || (rule instanceof RegExp ? rule.test(w || '') : rule === w);
+  const wrong = []; let seen = 0;
+  for (const p of all) {
+    for (const [, words] of p.ps.flat()) {
+      words.forEach(([w, pin], i) => {
+        for (const [before, ch, after, want] of rules) {
+          if (w !== ch || !fits(before, words[i - 1]?.[0]) || !fits(after, words[i + 1]?.[0])) continue;
+          seen++;
+          if (pin.toLowerCase() !== want) wrong.push(`${p.id}: ${words.slice(Math.max(0, i - 2), i + 3).map((x) => x[0]).join('')} ${pin} ≠ ${want}`);
+        }
+      });
+    }
+  }
+  assert.ok(seen > 100, `hanya ${seen} tempat`);
+  assert.deepEqual(wrong, []);
+});

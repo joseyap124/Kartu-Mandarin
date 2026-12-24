@@ -94,7 +94,7 @@
 > 不禁 berarti tanpa sadar atau tak bisa menahan diri: 她不禁笑了. 赶忙 berarti segera, buru-buru. 特地 dan 特意 berarti "khusus untuk itu"; 特意 lebih menekankan niat. 偷偷 berarti diam-diam agar tidak diketahui.
 听到这个好消息，她[不禁]笑了。 | Mendengar kabar baik itu, dia tak kuasa menahan senyum. | 特意 | 未必 | 一向
 看到老师来了，他[赶忙]站了起来。 | Melihat guru datang, dia buru-buru berdiri. | 未必 | 一向 | 偷偷
-这是我[特地]为你做的。 | Ini saya buat khusus untukmu. | 不禁 | 偷偷 | 赶忙
+这是我[特地]为{wèi}你做的。 | Ini saya buat khusus untukmu. | 不禁 | 偷偷 | 赶忙
 她[特意]来机场接我。 | Dia sengaja datang ke bandara menjemput saya. | 不禁 | 偷偷 | 一时
 孩子[偷偷]地{de}吃了一块糖。 | Anak itu diam-diam makan sebutir permen. | 公开 | 特意 | 不禁
 
@@ -136,7 +136,7 @@
 & 13
 = …，至于 + topik baru，…
 > 至于 memperkenalkan topik yang berkaitan setelah topik pertama selesai dibahas: "adapun …, mengenai …".
-我只负责这一部分，[至于]其他的，你去问经理吧。 | Saya hanya bertanggung jawab atas bagian ini; adapun yang lain, tanyakan ke manajer. | 为了 | 以便 | 由于
+我只{zhǐ}负责这一部分，[至于]其他的，你去问经理吧。 | Saya hanya bertanggung jawab atas bagian ini; adapun yang lain, tanyakan ke manajer. | 为了 | 以便 | 由于
 他想出国留学，[至于]去哪个国家，还没决定。 | Dia ingin kuliah di luar negeri; mengenai negara mana, belum diputuskan. | 为了 | 以便 | 由于
 ! 没 | méi | belum, tidak
 
@@ -272,7 +272,7 @@
 & 34
 = 放着 + pilihan yang baik + 不 + kata kerja，(偏 / 非要) …
 > Pola ini mengkritik orang yang mengabaikan pilihan yang jelas lebih baik dan malah memilih yang lain.
-他[放着]好好的工作[不]做，非要去当演员。 | Pekerjaan bagus dia tinggalkan, malah ngotot jadi aktor. | 为了…而 | 连…都 | 只有…才
+他[放着]好好的工作[不]做，非要去当{dāng}演员。 | Pekerjaan bagus dia tinggalkan, malah ngotot jadi aktor. | 为了…而 | 连…都 | 只有…才
 你[放着]电梯[不]坐，干吗走楼梯？ | Ada lift tidak kamu pakai, kenapa naik tangga? | 为了…而 | 连…都 | 只有…才
 ! 好好 | hǎohǎo | baik-baik
 ! 非要 | fēiyào | ngotot harus
@@ -324,7 +324,7 @@
 = 一时 + A，一时 + B
 > 一时……一时…… menyatakan dua keadaan yang bergantian dengan cepat. Artinya mirip 一会儿……一会儿…… tetapi lebih tulis.
 天气[一时]冷[一时]热，容易感冒。 | Cuacanya sebentar dingin sebentar panas, mudah masuk angin. | 一边…一边 | 越…越 | 不…不
-他[一时]哭[一时]笑，谁也不知道他怎么了。 | Dia sebentar menangis sebentar tertawa, tidak ada yang tahu ada apa dengannya. | 越…越 | 不…不 | 只…不
+他[一时]哭[一时]笑，谁也不知道他怎么了。 | Dia sebentar menangis sebentar tertawa, tidak ada yang tahu ada apa dengannya. | 越…越 | 不…不 | 只{zhǐ}…不
 
 @ g6-35 | 要么……要么…… | Entah …, atau …
 & 43

@@ -9,7 +9,7 @@
 妈妈是老师，她在小学工作。 | Ibu adalah guru, dia bekerja di sekolah dasar.
 姐姐是大学生，她在北京学习。 | Kakak perempuan adalah mahasiswi, dia belajar di Beijing.
 
-我们家还有一只猫。 | Keluarga kami juga punya seekor kucing.
+我们家还有一只{zhī}猫。 | Keluarga kami juga punya seekor kucing.
 它很小，也很漂亮。 | Kucing itu kecil dan juga cantik.
 我很爱我的家。 | Saya sangat menyayangi keluarga saya.
 ? Apa pekerjaan ayah Xiao Ming? | *Dokter | Guru | Sopir | Pegawai kantor
@@ -40,7 +40,7 @@
 她很喜欢唱歌，她唱歌非常好听。 | Dia sangat suka menyanyi, nyanyiannya sangat merdu.
 
 王丽住在学校里。 | Wang Li tinggal di dalam lingkungan kampus.
-她有一只小狗，名字叫多多。 | Dia punya seekor anak anjing, namanya Duoduo.
+她有一只{zhī}小狗，名字叫多多。 | Dia punya seekor anak anjing, namanya Duoduo.
 星期六我去她那儿玩。 | Hari Sabtu saya pergi bermain ke tempatnya.
 我们看电影，吃水果，说汉语。 | Kami menonton film, makan buah, dan berbicara bahasa Mandarin.
 ? Wang Li suka apa? | *Menyanyi | Menari | Berenang | Memasak

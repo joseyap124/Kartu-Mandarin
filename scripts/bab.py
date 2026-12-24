@@ -233,6 +233,7 @@ def main():
             if report['unknown']: errs.append('TIDAK DI KAMUS: ' + ' '.join(sorted(report['unknown'])))
             for key in ('di', 'dei', 'guo'):
                 if report.get(key): errs.append('地, 得 atau 过 belum ditandai: ' + ' | '.join(dict.fromkeys(report[key])))
+            if report.get('dua'): errs.append('dua bacaan, tandai mis. 长{cháng} atau 长{zhǎng}: ' + ' | '.join(dict.fromkeys(report['dua'])))
             seen = [(g['p'], g['w']) for g in gs]
             if len(set(seen)) < len(seen): errs.append('pola yang sama dua kali dalam satu bab')
             for e in errs: print('   ', e); problems += 1

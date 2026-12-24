@@ -324,6 +324,8 @@ test('learn: multiple choice, then writing pinyin with tone numbers', async () =
       await page.fill('#ans', numbered);
       await page.keyboard.press('Enter');
       assert.ok(await page.locator('.feedback.ok').count(), `pinyin ${numbered} for ${c.p}`);
+      assert.equal(await page.locator('#ans').isVisible(), false); // the answer takes the place of the field
+      await shot(page, '6-learn-written');
       assert.equal((await card(page, h)).lv, 2);
       wrote = true;
     } else if (await page.locator('#go').count()) {
@@ -334,7 +336,7 @@ test('learn: multiple choice, then writing pinyin with tone numbers', async () =
       await (await exactOpt(page, c.m)).click();
       await page.locator('#cont').click();
     }
-    await page.waitForSelector('#ans, .opt, #go');
+    if (!wrote) await page.waitForSelector('#ans, .opt, #go');
   }
   assert.ok(wrote, 'reached a written question');
   assert.deepEqual(errors, []);

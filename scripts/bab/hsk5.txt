@@ -240,7 +240,7 @@
 他[始终]不_同意我的意见。 | Dari awal sampai akhir dia tidak menyetujui pendapatku. | 尽快 | 即将 | 立刻
 % 0
 + g5-01 | 把话告诉他: menyampaikan sesuatu kepada orang
-安妮[把]刘教授的话告诉了他。 | Ani menyampaikan kata-kata Profesor Liu kepadanya.
+安妮[把]刘教授的_话告诉了他。 | Ani menyampaikan kata-kata Profesor Liu kepadanya.
 ? Mana yang berarti “Dia memberikan kuncinya kepadaku”? | 他把钥匙给了我。 | 我把钥匙给了他。 | 他想要我的钥匙。
 他[把]信往桌子上一放，就走了。 | Dia meletakkan suratnya di meja, lalu pergi. | 被 | 让 | 对
 % 2
@@ -263,7 +263,7 @@
 可是写汉字的水平[反而]比以前的学生低。 | Tetapi kemampuan menulis hanzinya justru lebih rendah daripada mahasiswa dulu.
 - 反而 berarti “justru, malah”: kenyataannya kebalikan dari yang diharapkan.
 = subjek + 反而 + …
-? Mana yang berarti “Barang ini lebih mahal, tetapi mutunya justru lebih buruk”? | 这种东西更贵，质量反而更差。 | 这种东西更贵，质量当然更好。 | 这种东西不贵，质量也不错。
+? Mana yang berarti “Barang ini lebih mahal, tetapi mutunya justru lebih buruk”? | 这种{zhǒng}东西更贵，质量反而更差。 | 这种{zhǒng}东西更贵，质量当然更好。 | 这种{zhǒng}东西不贵，质量也不错。
 春天到了，天气[反而]更冷了。 | Musim semi sudah tiba, cuacanya justru makin dingin. | 从而 | 万一 | 果然
 坐出租车[反而]比走路慢。 | Naik taksi justru lebih lambat daripada berjalan kaki. | 从而 | 万一 | 总之
 
@@ -353,7 +353,7 @@
 大家笑[得]肚子都疼了。 | Semua tertawa sampai sakit perut. | 过 | 着 | 给
 % 1
 + g3-10 | 不但…还…: tidak hanya …, tetapi juga …
-她[不但]能写论文，[还{hái}]能用汉语在婚礼上说这么感人的话。 | Dia bukan hanya bisa menulis tesis, tetapi juga bisa berbicara begitu menyentuh dalam bahasa Mandarin di pernikahan.
+她[不但]能写论文，[还{hái}]能用汉语在婚礼上说这么感人的_话。 | Dia bukan hanya bisa menulis tesis, tetapi juga bisa berbicara begitu menyentuh dalam bahasa Mandarin di pernikahan.
 ? Mana yang berarti “Dia tidak hanya bisa menyanyi, tetapi juga menari”? | 她不但会唱歌，还{hái}会跳舞。 | 她会唱歌，但是不会跳舞。 | 她一边唱歌，一边跳舞。
 这里[不但]便宜，[还{hái}]很安静。 | Di sini tidak hanya murah, tetapi juga tenang. | 虽然…但 | 因为…才 | 不是…就是
 
@@ -365,12 +365,12 @@
 * 28 Apa yang sedang disiapkan Miko? | Konferensi akademik | Pesta ulang tahun | Perjalanan pulang ke Jepang | Ujian masuk kampus
 * 35 Apa yang harus diselesaikan Ani sebelum merayakan? | Memeriksa dua puluh catatan harian | Menulis tesisnya | Mencuci piring | Menelepon Profesor Liu
 + g5-14 | 为的是: tujuannya supaya …
-安妮让他们每天写一篇小日记，[为的是]让大家多练习写汉字。 | Ani menyuruh mereka menulis buku harian pendek setiap hari, tujuannya supaya semua lebih banyak berlatih menulis hanzi.
+安妮让他们每天写一篇小日记，[为{wèi}的是]让大家多练习写汉字。 | Ani menyuruh mereka menulis buku harian pendek setiap hari, tujuannya supaya semua lebih banyak berlatih menulis hanzi.
 - 为的是 berarti “tujuannya adalah” dan selalu berdiri di bagian kedua kalimat, sesudah tindakannya.
 - 没有 A，就没有 B berarti A syarat mutlak bagi B: tanpa A, tidak akan ada B.
 = A，为的是 + tujuan; 没有 + A，就没有 + B
-? Mana yang berarti “Dia menabung supaya bisa kuliah di luar negeri”? | 他存钱，为的是能出国留学。 | 他出国留学花了很多钱。 | 他没有钱，不能出国留学。
-他少喝咖啡，[为的是]晚上睡得好一点儿。 | Dia mengurangi minum kopi, tujuannya supaya tidurnya malam hari lebih nyenyak. | 怪的是 | 可惜的是 | 说的是
+? Mana yang berarti “Dia menabung supaya bisa kuliah di luar negeri”? | 他存钱，为{wèi}的是能出国留学。 | 他出国留学花了很多钱。 | 他没有钱，不能出国留学。
+他少喝咖啡，[为{wèi}的是]晚上睡得好一点儿。 | Dia mengurangi minum kopi, tujuannya supaya tidurnya malam hari lebih nyenyak. | 怪的是 | 可惜的是 | 说的是
 % 0
 + g3-18 | 一边…一边…: sambil …
 [一边]唱[一边]跳，孩子们都很喜欢。 | Bernyanyi sambil menari; anak-anak sangat menyukainya.
@@ -663,7 +663,7 @@
 * 20 Mengapa Da Wen tidak mengangkat telepon? | Sedang berpidato di rapat | Ponselnya hilang | Sedang menyetir | Sedang tidur
 * 30 Kapan suara mahasiswa yang nadanya buruk itu direkam? | Saat ujian | Saat makan siang | Setelah liburan | Malam hari
 + g5-17 | 据说: katanya, kabarnya
-[据说]这种骗人的手段，已经骗了很多老人。 | Katanya cara menipu seperti ini sudah menipu banyak orang tua.
+[据说]这种{zhǒng}骗人的手段，已经骗了很多老人。 | Katanya cara menipu seperti ini sudah menipu banyak orang tua.
 - 据说 berarti “katanya, kabarnya” dan berdiri di awal kalimat. Sumbernya tidak disebutkan.
 - 凭 berarti “berdasarkan, dengan bermodal”: 凭票进门 (masuk dengan tiket).
 = 据说，+ kabar; 凭 + dasar + kata kerja
@@ -714,7 +714,7 @@
 - Di awal kalimat, 说来说去 bisa berarti “ujung-ujungnya”: 说来说去，还是钱不够.
 = kata kerja + 来 + kata kerja yang sama + 去
 ? Mana yang berarti “Dia memilih bolak-balik, tetapi tidak membeli apa pun”? | 她选来选去，什么也没有买。 | 她选好以后，马上就买了。 | 她什么都想买，可是没有钱。
-大家[看_来_看_去]，都觉得第一张照片最好看。 | Semua melihat berkali-kali, dan merasa foto pertama yang paling bagus. | 说走就走 | 有说有笑 | 无忧无虑
+大家[看_来_看_去]，都觉得第一张照片最_好看。 | Semua melihat berkali-kali, dan merasa foto pertama yang paling bagus. | 说走就走 | 有说有笑 | 无忧无虑
 % 3
 + g4-19 | 承受不了: tidak sanggup menanggung
 让我住到楼上去，我承受[不了]。 | Kalau aku disuruh tinggal di gedung bertingkat, aku tidak sanggup menanggungnya.
@@ -733,13 +733,13 @@
 * 23 Hadiah apa yang diberikan gadis kecil itu? | Sebutir telur | Seikat bunga | Sekantong kopi | Selembar gambar
 * 32 Apa yang dijanjikan pemerintah kabupaten? | Memperbaiki jalan bulan depan | Membangun sekolah yang lebih besar | Membeli semua kopi | Mengirim guru baru
 + g5-14 | 为的是防止…: tujuannya mencegah …
-他们先在山坡上种{zhòng}一排一排的树，[为的是]防止再次发生山体滑坡。 | Mereka lebih dulu menanam barisan-barisan pohon di lereng, tujuannya supaya longsor tidak terjadi lagi.
+他们先在山坡上种{zhòng}一排一排的树，[为{wèi}的是]防止再次发生山体滑坡。 | Mereka lebih dulu menanam barisan-barisan pohon di lereng, tujuannya supaya longsor tidak terjadi lagi.
 - Sesudah 为的是 juga bisa disebut hal yang ingin dicegah, dengan 防止 atau 不让.
 - 为的是 menjawab “untuk apa”, sedangkan 因为 menjawab “mengapa”.
 = tindakan，为的是 + 防止 / 不让 + hal yang tidak diinginkan
-? Mana yang berarti “Dia mencatat nomornya, tujuannya supaya tidak lupa”? | 他写下号码，为的是不忘记。 | 他忘了写下号码。 | 他写下号码以后就忘了。
-我们早一个小时出发，[为的是]路上不着{zháo}急。 | Kami berangkat satu jam lebih awal, tujuannya supaya tidak terburu-buru di jalan. | 可惜的是 | 奇怪的是 | 麻烦的是
-妈妈把药放在高的地方，[为的是]不让孩子拿到。 | Ibu menaruh obat di tempat tinggi, tujuannya supaya tidak terjangkau anak. | 可惜的是 | 奇怪的是 | 有意思的是
+? Mana yang berarti “Dia mencatat nomornya, tujuannya supaya tidak lupa”? | 他写下号码，为{wèi}的是不忘记。 | 他忘了写下号码。 | 他写下号码以后就忘了。
+我们早一个小时出发，[为{wèi}的是]路上不着{zháo}急。 | Kami berangkat satu jam lebih awal, tujuannya supaya tidak terburu-buru di jalan. | 可惜的是 | 奇怪的是 | 麻烦的是
+妈妈把药放在高的地方，[为{wèi}的是]不让孩子拿到。 | Ibu menaruh obat di tempat tinggi, tujuannya supaya tidak terjangkau anak. | 可惜的是 | 奇怪的是 | 有意思的是
 + g3-22 | 一句也没有: satu kata pun tidak
 可是他[一句也]没有抱怨。 | Tetapi dia tidak mengeluh sepatah kata pun.
 - 一 + kata satuan + 也 + 没有 berarti “satu pun tidak”. Pilih satuan yang cocok: 一句, 一口, 一眼, 一次.
@@ -794,7 +794,7 @@
 - Di depannya ada sebabnya, di belakangnya orang atau hal yang berubah.
 = sebab + 使得 + orang / hal + akibat
 ? Mana yang berarti “Hujan deras membuat kami semua terlambat”? | 大雨使得我们都迟到了。 | 我们迟到了，可是没有下雨。 | 雨停了，我们才出发。
-长时间的练习[使得]他的发音越来越准。 | Latihan yang lama membuat pelafalannya makin tepat. | 觉得 | 记得 | 舍不得
+长{cháng}时间的练习[使得]他的发音越来越准。 | Latihan yang lama membuat pelafalannya makin tepat. | 觉得 | 记得 | 舍不得
 % 1
 + g2-18 | 一上线，就被抢光了: begitu …, langsung …
 咖啡月饼在网上[一]上线，[就]被抢光了。 | Begitu kue bulan kopi diluncurkan di internet, langsung habis diserbu.

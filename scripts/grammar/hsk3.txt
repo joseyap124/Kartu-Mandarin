@@ -141,7 +141,7 @@
 > 只 (zhǐ) di depan kata kerja berarti hanya: 我只有十块钱.
 [只有]多练习，[才]能说好汉语。 | Hanya dengan banyak berlatih, kamu bisa berbahasa Mandarin dengan baik. | 只要…就 | 虽然…但是 | 除了…还
 [只要]你努力，[就]一定能学好。 | Asalkan kamu berusaha, kamu pasti bisa belajar dengan baik. | 只有…才 | 虽然…但是 | 除了…还
-我[只]有十块钱。 | Saya hanya punya sepuluh yuan. | 还 | 也 | 没
+我[只{zhǐ}]有十块钱。 | Saya hanya punya sepuluh yuan. | 还 | 也 | 没
 ! 练习 | liànxí | berlatih
 
 @ g3-13 | 为了、为 | Untuk, demi
@@ -151,7 +151,7 @@
 > 为了 (wèile) menyatakan tujuan dan biasanya diletakkan di awal kalimat: 为了学好汉语，他每天都看中文电影.
 > 为 (wèi) berarti untuk atau demi seseorang: 我为你高兴 (saya ikut senang untukmu), 妈妈为我们做了很多事.
 [为了]学好汉语，他每天都看_中文电影。 | Untuk belajar bahasa Mandarin dengan baik, setiap hari dia menonton film berbahasa Mandarin. | 因为 | 除了 | 关于
-听说你考上了大学，我真[为]你高兴！ | Saya dengar kamu diterima di universitas, saya sungguh ikut senang untukmu! | 对 | 比 | 向
+听说你考上了大学，我真[为{wèi}]你高兴！ | Saya dengar kamu diterima di universitas, saya sungguh ikut senang untukmu! | 对 | 比 | 向
 ! 中文 | Zhōngwén | bahasa Mandarin
 
 @ g3-14 | 向、关于、根据 | Ke arah, tentang, berdasarkan
@@ -162,7 +162,7 @@
 > 向 (xiàng) berarti ke arah atau kepada: 向前走 (berjalan ke depan), 向老师学习 (belajar dari guru), 向他问好 (menyampaikan salam kepadanya).
 > 关于 (guānyú) berarti tentang dan biasanya membuka kalimat atau menerangkan kata benda: 关于这个问题，我们明天再说 / 一本关于中国历史的书.
 > 根据 (gēnjù) berarti berdasarkan: 根据天气预报，明天有雨.
-我们要[向]他学习。 | Kita harus belajar darinya. | 对 | 从 | 为
+我们要[向]他学习。 | Kita harus belajar darinya. | 对 | 从 | 为{wèi}
 这是一本[关于]中国历史的书。 | Ini buku tentang sejarah Tiongkok. | 为了 | 除了 | 根据
 [根据]老师说的，明天要考试。 | Menurut yang dikatakan guru, besok ada ujian. | 关于 | 为了 | 除了
 
@@ -263,7 +263,7 @@
 > Negatifnya diletakkan sesudah 也/都, bukan sebelum 一.
 这个菜[一点儿也不]辣。 | Masakan ini sama sekali tidak pedas. | 有点儿 | 越来越 | 不太
 教室里[一个_人也没有]。 | Di dalam kelas tidak ada satu orang pun. | 有很多人 | 只有一个人 | 没有很多人
-他今天[一口水都没喝]。 | Hari ini dia sama sekali tidak minum air seteguk pun. | 只喝了一口水 | 喝了很多水 | 没喝多少水
+他今天[一口水都没喝]。 | Hari ini dia sama sekali tidak minum air seteguk pun. | 只{zhǐ}喝了一口水 | 喝了很多水 | 没喝多少水
 ! 辣 | là | pedas
 ! 没 | méi | tidak, belum
 
@@ -429,7 +429,7 @@
 > 离开 (líkāi), 完成, dan 分开 berpola kata kerja + hasil. Objeknya bisa langsung di belakang (离开北京), dan 得/不 bisa masuk di tengah: 离不开.
 我明天[跟]他见面。 | Besok saya bertemu dengannya. | 对 | 被 | 把
 她[跟]一个中国人结婚了。 | Dia menikah dengan seorang warga Tiongkok. | 对 | 被 | 把
-我们放了三天[假]。 | Kami libur tiga hari. | 课 | 学 | 班
+我们放了三天[假{jià}]。 | Kami libur tiga hari. | 课 | 学 | 班
 ! 假 | jià | libur
 他[离开]北京已经两年了。 | Sudah dua tahun dia meninggalkan Beijing. | 来到 | 回到 | 走开
 ! 北京 | Běijīng | Beijing

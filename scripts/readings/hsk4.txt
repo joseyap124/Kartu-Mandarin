@@ -18,9 +18,10 @@
 ? Apa saran penulis? | *Membaca ulasan dengan teliti sebelum membeli | Jangan pernah belanja daring lagi, apa pun alasannya | Selalu membeli barang yang paling murah | Membeli di toko saja agar bisa mencoba
 
 @ h4-02 | 留学生活 | Kehidupan sebagai mahasiswa asing
+! 话 | huà | perkataan, ucapan
 ! 安娜 | Ānnà | Anna (nama orang)
 安娜来中国留学已经一年了。 | Anna sudah setahun kuliah di Tiongkok.
-刚来的时候，她几乎听不懂老师说的话，去超市买东西也很困难，所以常常觉得很孤单。 | Ketika baru datang, dia hampir tidak bisa memahami ucapan guru, berbelanja di supermarket pun sulit, sehingga dia sering merasa kesepian.
+刚来的时候，她几乎听不懂老师说的_话，去超市买东西也很困难，所以常常觉得很孤单。 | Ketika baru datang, dia hampir tidak bisa memahami ucapan guru, berbelanja di supermarket pun sulit, sehingga dia sering merasa kesepian.
 ! 孤单 | gūdān | kesepian
 ! 书法 | shūfǎ | kaligrafi
 ! 进步 | jìnbù | kemajuan, maju
@@ -77,7 +78,7 @@
 
 @ h4-05 | 保护环境从小事做起 | Menjaga lingkungan dimulai dari hal kecil
 很多人认为，保护环境是政府的事，跟普通人没有多大关系。 | Banyak orang menganggap menjaga lingkungan adalah urusan pemerintah dan tidak banyak hubungannya dengan orang biasa.
-其实，我们每个_人都可以为环境做一些事情，而且这些事情并不难。 | Sebenarnya, setiap orang bisa berbuat sesuatu untuk lingkungan, dan hal-hal itu sama sekali tidak sulit.
+其实，我们每个_人都可以为{wèi}环境做一些事情，而且这些事情并不难。 | Sebenarnya, setiap orang bisa berbuat sesuatu untuk lingkungan, dan hal-hal itu sama sekali tidak sulit.
 
 比如，去超市的时候自己带购物袋，就可以少用塑料袋。 | Misalnya, membawa tas belanja sendiri ke supermarket bisa mengurangi pemakaian kantong plastik.
 离开房间的时候关灯，可以节约用电。 | Mematikan lampu ketika keluar kamar bisa menghemat listrik.
@@ -116,7 +117,7 @@
 学校图书馆从下个月开始有几条新规定。 | Mulai bulan depan, perpustakaan kampus punya beberapa aturan baru.
 第一，周末开门的时间变了，从早上九点到晚上十点。 | Pertama, jam buka akhir pekan berubah, dari pukul sembilan pagi sampai pukul sepuluh malam.
 第二，每个学生一次最多可以借十本书，时间是一个月。 | Kedua, setiap mahasiswa sekali pinjam paling banyak sepuluh buku, untuk waktu satu bulan.
-如果需要更长的时间，可以在网上再借一次。 | Kalau butuh waktu lebih lama, bisa memperpanjang sekali lagi secara daring.
+如果需要更长{cháng}的时间，可以在网上再借一次。 | Kalau butuh waktu lebih lama, bisa memperpanjang sekali lagi secara daring.
 第三，三楼的阅览室只能安静地{de}学习，不能打电话，也不能吃东西。 | Ketiga, ruang baca di lantai tiga hanya untuk belajar dengan tenang; tidak boleh menelepon dan tidak boleh makan.
 
 图书馆的老师说，这些规定是根据同学们的意见做的。 | Petugas perpustakaan mengatakan aturan-aturan ini dibuat berdasarkan masukan para mahasiswa.
@@ -131,6 +132,7 @@
 ! 锅 | guō | wajan
 ! 黑 | hēi | hitam
 ! 淡 | dàn | hambar
+! 一下子 | yíxiàzi | dalam sekejap, tiba-tiba
 妈妈出差一个星期，爸爸工作很忙，我决定自己做晚饭。 | Ibu dinas ke luar kota seminggu dan ayah sangat sibuk bekerja, jadi saya memutuskan memasak makan malam sendiri.
 我在网上找了一个简单的菜：西红柿炒鸡蛋。 | Saya mencari sebuah masakan sederhana di internet: tumis tomat dan telur.
 看起来很容易，可是做起来就不一样了。 | Kelihatannya mudah, tetapi saat dikerjakan ternyata lain.

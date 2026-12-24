@@ -164,7 +164,7 @@ def main():
             print(f"{p['id']} {p['t']}: {len(exs)} contoh")
             if above: print('   DI ATAS LEVEL:', ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items())); problems += 1
             if report['unknown']: print('   TIDAK DI KAMUS:', ' '.join(sorted(report['unknown']))); problems += 1
-            for key, ask in (('di', '地 de/dì? tandai 地{de} atau 地{dì}'), ('dei', '得 děi/dé? tandai 得{děi}, 得{dé} atau 得{de}'), ('guo', '过 guo/guò? tandai 过{guo} atau 过{guò}')):
+            for key, ask in (('di', '地 de/dì? tandai 地{de} atau 地{dì}'), ('dei', '得 děi/dé? tandai 得{děi}, 得{dé} atau 得{de}'), ('guo', '过 guo/guò? tandai 过{guo} atau 过{guò}'), ('dua', 'dua bacaan, tandai mis. 长{cháng} atau 长{zhǎng}')):
                 if report.get(key): print(f'   {ask}:', ' | '.join(dict.fromkeys(report[key]))); problems += 1
             for e in errs: print('   ', e); problems += 1
             if '-v' in sys.argv:

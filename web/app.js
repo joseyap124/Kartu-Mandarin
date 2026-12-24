@@ -4280,7 +4280,7 @@ function mockView(_, raw) {
 // web/lessons-1.json … are built by scripts/bab.py: for each chapter of a level the situation of its story, who
 // speaks in it, and the grammar it brings, with a short explanation and questions. The story is in readings.json,
 // the words are the cards of the chapter's set, and what is finished is kept in S.path.
-const PATH_TOP = 5; // the levels that have chapters: HSK 1 to this one
+const PATH_TOP = 6; // the levels that have chapters: HSK 1 to this one
 const LESSONS = {}; // level → its chapters, once they were loaded
 async function loadLessons(lv) {
   if (!LESSONS[lv]) { try { const r = await fetch(`lessons-${lv}.json`); if (r.ok) LESSONS[lv] = await r.json(); } catch (e) { /* offline: tried again the next time */ } }

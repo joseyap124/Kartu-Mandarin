@@ -50,7 +50,7 @@
 它不知疲倦，二十四小时随时可以回答问题；它还能根据每个学生的水平，提供个性化的练习。 | Ia tidak kenal lelah dan siap menjawab pertanyaan kapan saja selama dua puluh empat jam; ia juga bisa memberikan latihan yang disesuaikan dengan tingkat kemampuan tiap siswa.
 ! 个性化 | gèxìnghuà | disesuaikan dengan individu, personal
 
-然而，教育并不仅仅是传授知识。 | Akan tetapi, pendidikan bukan semata-mata menyampaikan pengetahuan.
+然而，教育并不_仅仅是传授知识。 | Akan tetapi, pendidikan bukan semata-mata menyampaikan pengetahuan.
 一位好老师能够察觉学生情绪的变化，在学生失去信心的时候给予鼓励，用自己的言行影响学生的品格。 | Seorang guru yang baik bisa menangkap perubahan suasana hati siswa, memberi dorongan ketika siswa kehilangan kepercayaan diri, dan memengaruhi watak siswa lewat ucapan serta tindakannya.
 ! 察觉 | chájué | menyadari, menangkap
 ! 给予 | jǐyǔ | memberikan
@@ -71,11 +71,11 @@
 ! 坦然 | tǎnrán | dengan tenang, lapang dada
 ! 之 | zhī | (partikel klasik) dari, milik
 
-在很多人眼里，失败意味着能力不足，甚至是一种耻辱。 | Di mata banyak orang, kegagalan berarti kemampuan yang kurang, bahkan semacam aib.
+在很多人眼里，失败意味着能力不足，甚至是一种{zhǒng}耻辱。 | Di mata banyak orang, kegagalan berarti kemampuan yang kurang, bahkan semacam aib.
 ! 耻辱 | chǐrǔ | aib, rasa malu
 因此，不少人宁可选择不去尝试，也不愿承担失败的风险。 | Karena itu, tidak sedikit orang lebih memilih tidak mencoba daripada menanggung risiko gagal.
 然而，回顾历史，几乎每一项重大的发明背后，都有无数次的失败。 | Namun, jika kita menengok sejarah, hampir di balik setiap penemuan besar ada kegagalan yang tak terhitung jumlahnya.
-据说，爱迪生在改进灯泡的过程中，试验了上千种材料。 | Konon, dalam proses menyempurnakan bola lampu, Edison menguji lebih dari seribu macam bahan.
+据说，爱迪生在改进灯泡的过程中，试验了上千种{zhǒng}材料。 | Konon, dalam proses menyempurnakan bola lampu, Edison menguji lebih dari seribu macam bahan.
 有人问他是否感到沮丧，他回答说，自己并没有失败，只是发现了许多行不通的方法。 | Ketika ada yang bertanya apakah ia merasa putus asa, ia menjawab bahwa dirinya tidak gagal, hanya menemukan banyak cara yang tidak berhasil.
 ! 沮丧 | jǔsàng | putus asa, kecewa
 
@@ -106,7 +106,7 @@
 每到春节，人们挤上拥挤的火车回到故乡，却发现自己既不完全属于城市，也很难再回到从前的乡村生活。 | Setiap kali Imlek tiba, orang berdesakan naik kereta yang penuh sesak untuk pulang ke kampung halaman, tetapi mendapati bahwa dirinya tidak sepenuhnya milik kota, namun juga sulit kembali ke kehidupan desa seperti dulu.
 ! 春节 | Chūnjié | Tahun Baru Imlek
 
-这种情感，就是人们常说的“乡愁”。 | Perasaan semacam inilah yang sering disebut orang sebagai "xiangchou", rindu kampung halaman.
+这种{zhǒng}情感，就是人们常说的“乡愁”。 | Perasaan semacam inilah yang sering disebut orang sebagai "xiangchou", rindu kampung halaman.
 近年来，一些地方开始重视保护传统村落，在发展经济的同时，尽量保留乡村原有的风貌。 | Beberapa tahun terakhir, sejumlah daerah mulai memperhatikan pelestarian desa tradisional; sambil membangun ekonomi, mereka berusaha sebisa mungkin mempertahankan wajah asli pedesaan.
 ! 村落 | cūnluò | desa, perkampungan
 ! 风貌 | fēngmào | wajah, ciri khas
@@ -118,7 +118,7 @@
 @ h6-05 | 慢下来的勇气 | Keberanian untuk melambat
 ! 懒惰 | lǎnduò | malas
 ! 刷 | shuā | menggulir (layar ponsel)
-在这个讲究效率的时代，“快”似乎成了一种美德。 | Di zaman yang mengutamakan efisiensi ini, "cepat" seakan-akan menjadi sebuah kebajikan.
+在这个讲究效率的时代，“快”似乎成了一种{zhǒng}美德。 | Di zaman yang mengutamakan efisiensi ini, "cepat" seakan-akan menjadi sebuah kebajikan.
 ! 美德 | měidé | kebajikan
 我们吃快餐、看短视频、用两倍速听课，恨不得把一天当成两天来用。 | Kita makan makanan cepat saji, menonton video pendek, mendengarkan kuliah dengan kecepatan dua kali lipat, dan ingin sekali memakai satu hari seperti dua hari.
 ! 快餐 | kuàicān | makanan cepat saji
@@ -127,7 +127,7 @@
 ! 恨不得 | hènbude | ingin sekali, sangat ingin
 可奇怪的是，节省下来的时间并没有让我们更轻松，反而让人越来越焦虑。 | Anehnya, waktu yang berhasil dihemat tidak membuat kita lebih santai, justru membuat orang semakin cemas.
 
-心理学家发现，长时间处于高速运转的状态，大脑容易疲劳，注意力也会下降。 | Para psikolog menemukan bahwa berada lama dalam keadaan bekerja berkecepatan tinggi membuat otak mudah letih dan konsentrasi pun menurun.
+心理学家发现，长{cháng}时间处于高速运转的状态，大脑容易疲劳，注意力也会下降。 | Para psikolog menemukan bahwa berada lama dalam keadaan bekerja berkecepatan tinggi membuat otak mudah letih dan konsentrasi pun menurun.
 ! 心理学家 | xīnlǐxuéjiā | psikolog
 ! 运转 | yùnzhuǎn | berputar, bekerja (mesin)
 我们看似做了很多事，其实很少有_时间停下来，认真思考自己真正想要的是什么。 | Kita tampaknya mengerjakan banyak hal, padahal jarang punya waktu untuk berhenti dan memikirkan dengan sungguh-sungguh apa yang sebenarnya kita inginkan.
@@ -146,17 +146,17 @@
 ! 方言 | fāngyán | dialek, bahasa daerah
 ! 浙江 | Zhèjiāng | Zhejiang (provinsi)
 我的老家在浙江的一个小镇，那里的方言和普通话差别很大，外地人几乎一句也听不懂。 | Kampung halaman saya di sebuah kota kecil di Zhejiang; dialek di sana sangat berbeda dari bahasa Mandarin baku, orang luar hampir tidak paham satu kalimat pun.
-小时候，我在家跟父母说方言，在学校跟老师说普通话，两种语言切换得非常自然。 | Waktu kecil, di rumah saya berbicara dialek dengan orang tua dan di sekolah berbahasa Mandarin baku dengan guru; beralih di antara keduanya terasa sangat wajar.
+小时候，我在家跟父母说方言，在学校跟老师说普通话，两种{zhǒng}语言切换得非常自然。 | Waktu kecil, di rumah saya berbicara dialek dengan orang tua dan di sekolah berbahasa Mandarin baku dengan guru; beralih di antara keduanya terasa sangat wajar.
 ! 切换 | qiēhuàn | beralih
 
 可是到了我侄子这一代，情况完全变了。 | Namun pada generasi keponakan saya, keadaannya benar-benar berubah.
-他们从幼儿园起就只说普通话，回到家里，父母为了让他们将来不吃亏，也很少跟他们说方言。 | Sejak TK mereka hanya berbahasa Mandarin baku; di rumah pun, agar kelak anak-anak tidak dirugikan, orang tua jarang berbicara dialek dengan mereka.
+他们从幼儿园起就只{zhǐ}说普通话，回到家里，父母为了让他们将来不吃亏，也很少跟他们说方言。 | Sejak TK mereka hanya berbahasa Mandarin baku; di rumah pun, agar kelak anak-anak tidak dirugikan, orang tua jarang berbicara dialek dengan mereka.
 结果，孩子们能听懂一点儿，却已经说不出来了。 | Akibatnya, anak-anak masih bisa sedikit memahami, tetapi sudah tidak bisa mengucapkannya.
 ! 侄子 | zhízi | keponakan laki-laki
 ! 吃亏 | chīkuī | dirugikan
 
 有人认为，这是社会发展的必然结果，统一的语言有利于交流，没有必要为此担忧。 | Ada yang berpendapat ini akibat yang tak terhindarkan dari perkembangan masyarakat; bahasa yang seragam memudahkan komunikasi, jadi tidak perlu dikhawatirkan.
-但也有人指出，方言里保存着一个地方的历史、习俗和幽默，一种方言消失了，这些东西也会跟着消失。 | Namun ada juga yang menunjukkan bahwa dialek menyimpan sejarah, adat, dan humor suatu daerah; jika sebuah dialek hilang, semua itu ikut hilang.
+但也有人指出，方言里保存着一个地方的历史、习俗和幽默，一种{zhǒng}方言消失了，这些东西也会跟着消失。 | Namun ada juga yang menunjukkan bahwa dialek menyimpan sejarah, adat, dan humor suatu daerah; jika sebuah dialek hilang, semua itu ikut hilang.
 ! 习俗 | xísú | adat kebiasaan
 ! 幽默 | yōumò | humor
 近年来，一些地方开始把方言歌曲和故事录下来放到网上，还有学校开设了方言兴趣课。 | Beberapa tahun terakhir, sejumlah daerah mulai merekam lagu dan cerita berbahasa daerah lalu mengunggahnya ke internet, dan ada sekolah yang membuka kelas minat bahasa daerah.
@@ -213,7 +213,7 @@
 ! 馆方 | guǎnfāng | pihak museum
 ! 展厅 | zhǎntīng | ruang pamer
 ! 饮食 | yǐnshí | makan dan minum
-一位馆长说：“文物不应该只躺在玻璃柜里，让更多人愿意走近它们，本身就是一种保护。” | Seorang kepala museum berkata, "Benda bersejarah tidak semestinya hanya terbaring di lemari kaca; membuat lebih banyak orang mau mendekatinya, itu sendiri adalah sebentuk perlindungan."
+一位馆长说：“文物不应该只{zhǐ}躺在玻璃柜里，让更多人愿意走近它们，本身就是一种{zhǒng}保护。” | Seorang kepala museum berkata, "Benda bersejarah tidak semestinya hanya terbaring di lemari kaca; membuat lebih banyak orang mau mendekatinya, itu sendiri adalah sebentuk perlindungan."
 ! 馆长 | guǎnzhǎng | kepala museum
 ! 柜 | guì | lemari
 ? Apa yang berbeda dari cara pemandu di sesi malam? | *Bercerita, bukan membaca naskah | Berbicara dalam beberapa bahasa asing | Hanya memandu kelompok anak sekolah | Memakai pakaian tokoh sejarah
@@ -222,9 +222,9 @@
 
 @ h6-09 | 慢递 | Surat lambat
 ! 慢递 | màndì | layanan surat lambat
-在一切都追求“快”的今天，有一种邮局服务却反其道而行之，名叫“慢递”。 | Di masa kini ketika segalanya mengejar "cepat", ada satu layanan pos yang justru melawan arus, namanya "surat lambat".
+在一切都追求“快”的今天，有一种{zhǒng}邮局服务却反其道而行之，名叫“慢递”。 | Di masa kini ketika segalanya mengejar "cepat", ada satu layanan pos yang justru melawan arus, namanya "surat lambat".
 ! 反其道而行之 | fǎn qí dào ér xíng zhī | melakukan yang sebaliknya, melawan arus
-顾客写好一封信，自己选定一个将来的日期，邮局会把信保存起来，到了那一天再寄出去，最长可以等十年。 | Pelanggan menulis sepucuk surat dan memilih sendiri sebuah tanggal di masa depan; kantor pos akan menyimpan surat itu dan baru mengirimkannya pada hari tersebut, paling lama bisa menunggu sepuluh tahun.
+顾客写好一封信，自己选定一个将来的日期，邮局会把信保存起来，到了那一天再寄出去，最长{cháng}可以等十年。 | Pelanggan menulis sepucuk surat dan memilih sendiri sebuah tanggal di masa depan; kantor pos akan menyimpan surat itu dan baru mengirimkannya pada hari tersebut, paling lama bisa menunggu sepuluh tahun.
 
 写慢递的人各有各的理由。 | Orang yang menulis surat lambat punya alasan masing-masing.
 有的是毕业生写给五年后的自己，记录下此刻的迷茫和期待；有的是新婚夫妻写给结婚十周年的对方；还有父母在孩子出生那天写下一封信，打算在孩子十八岁生日时寄到。 | Ada lulusan yang menulis untuk dirinya lima tahun lagi, mencatat kebingungan dan harapan saat ini; ada pasangan pengantin baru yang menulis untuk pasangannya pada ulang tahun pernikahan kesepuluh; ada juga orang tua yang menulis surat pada hari anaknya lahir, untuk dikirim tepat pada ulang tahun ke-18 sang anak.
@@ -253,7 +253,7 @@
 可是用了几次以后，我就离不开它了：中午排队买饭的时间本来就紧，在这里买一瓶水只要十几秒。 | Namun setelah beberapa kali, saya jadi bergantung padanya: waktu istirahat siang untuk antre beli makan memang sudah sempit, sedangkan di sini membeli sebotol air hanya butuh belasan detik.
 ! 瓶 | píng | botol (kata penggolong)
 
-然而，并不是所有人都喜欢这种方式。 | Akan tetapi, tidak semua orang menyukai cara ini.
+然而，并不是所有人都喜欢这种{zhǒng}方式。 | Akan tetapi, tidak semua orang menyukai cara ini.
 楼里的保洁阿姨就说，她不会用手机付款，只好去远一点儿的小卖部。 | Bibi petugas kebersihan di gedung itu bilang ia tidak bisa membayar dengan ponsel, jadi terpaksa pergi ke warung yang sedikit lebih jauh.
 ! 保洁 | bǎojié | (petugas) kebersihan
 ! 小卖部 | xiǎomàibù | warung kecil
@@ -262,7 +262,7 @@
 ! 无时无刻 | wúshí-wúkè | setiap saat
 ! 一举一动 | yìjǔ-yídòng | setiap gerak-gerik
 ! 隐私 | yǐnsī | privasi
-技术让生活更方便了，但它也提醒我们：方便的同时，不能把一部分人落在后面。 | Teknologi membuat hidup lebih praktis, tetapi juga mengingatkan kita: sambil memudahkan, jangan sampai sebagian orang tertinggal.
+技术让生活更方便了，但它也提醒我们：方便的同时，不能把一部分人落{luò}在后面。 | Teknologi membuat hidup lebih praktis, tetapi juga mengingatkan kita: sambil memudahkan, jangan sampai sebagian orang tertinggal.
 ? Bagaimana cara membayar di supermarket itu? | *Sistem mengenali barang dan tagihan masuk ke ponsel | Membayar tunai ke mesin di pintu keluar | Memindai sendiri setiap barang di kasir | Membayar ke satpam di pintu keluar
 ? Mengapa penulis akhirnya sering ke sana? | *Waktu istirahat siang sempit dan belanja di sana cepat | Harganya jauh lebih murah dari warung | Ada diskon khusus untuk karyawan | Toko itu buka dua puluh empat jam
 ? Mengapa bibi petugas kebersihan tidak belanja di sana? | *Ia tidak bisa membayar dengan ponsel | Ia khawatir direkam kamera | Barang yang ia perlukan tidak dijual | Ia tidak boleh masuk saat jam kerja

@@ -5,7 +5,7 @@
 小林最近换了工作，新公司离他住的地方很远。 | Xiao Lin baru saja berganti pekerjaan, kantor barunya jauh dari tempat tinggalnya.
 每天_上班要坐一个多小时的地铁，他觉得太累了，所以决定搬家。 | Setiap hari ia harus naik kereta bawah tanah lebih dari satu jam untuk berangkat kerja. Ia merasa terlalu lelah, jadi ia memutuskan untuk pindah rumah.
 
-他在网上找了很长时间，终于找到了一个合适的房子。 | Ia mencari di internet cukup lama, dan akhirnya menemukan rumah yang cocok.
+他在网上找了很长{cháng}时间，终于找到了一个合适的房子。 | Ia mencari di internet cukup lama, dan akhirnya menemukan rumah yang cocok.
 房子不大，但是很干净，离公司只有十_分钟。 | Rumahnya tidak besar, tetapi sangat bersih dan hanya sepuluh menit dari kantor.
 附近有超市、银行和公园，生活很方便。 | Di sekitarnya ada supermarket, bank, dan taman, jadi kehidupan sehari-hari sangat praktis.
 
@@ -86,7 +86,7 @@
 
 但是，手机也带来了一些问题。 | Namun, ponsel juga membawa beberapa masalah.
 有的人吃饭的时候看手机，睡觉以前也看手机，很少和家人聊天。 | Ada orang yang melihat ponsel ketika makan, juga sebelum tidur, dan jarang mengobrol dengan keluarga.
-长时间看手机，对眼睛也不好。 | Melihat ponsel terlalu lama juga tidak baik untuk mata.
+长{cháng}时间看手机，对眼睛也不好。 | Melihat ponsel terlalu lama juga tidak baik untuk mata.
 所以我觉得，手机很有用，但是我们应该注意看手机的时间。 | Jadi menurut saya, ponsel sangat berguna, tetapi kita harus memperhatikan lama penggunaannya.
 ? Menurut teks, apa yang bisa dilakukan dengan ponsel saat keluar rumah? | *Membayar | Memasak | Tidur | Mencuci
 ? Apa salah satu masalah yang disebutkan? | *Jarang mengobrol dengan keluarga | Harga ponsel sekarang terlalu mahal | Sinyal ponsel sering lemah | Baterai ponsel cepat habis

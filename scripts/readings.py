@@ -44,6 +44,12 @@ GUO4_AFTER = set('走 跑 冲 挤 翻 划 接 转 抢 我 你 他 她 我们 你
 CANNOT = (set('听 看 吃 找 说 买 卖 睡 想 站 走 跑 坐 起 进 出 上 下 回 过 拿 做 写 学 记 忘 离 分 放 跟 用 停 合 忍 止 张 打 开 关 比 摆 到 动 去 来 差 错 结 抓 收 折 弹 骑 逃 叫 显 闲 联系 承受 控制 说明 说服 支撑 负担'.split()),
           set('上 下 了 住 出 到 动 开 掉 完 懂 见 清 清楚 起 着 来 去 好 出来 起来 下来 进来 回来 过来 出去 上去 下去 进去 回去 过去'.split()))
 PREFER = {'得': 'de', '长': 'cháng', '地方': 'dìfang', '地': 'dì', '谁': 'shéi'}
+# One character with two common readings and no word around it to decide: 长 (cháng long, zhǎng to grow), 只 (zhǐ only,
+# zhī a measure word), 种 (zhǒng kind, zhòng to plant) … pypinyin's guess was wrong here in 150 sentences, and both
+# readings are in the dictionary, so no later check can see it. Each of them must be marked in the source: 长{zhǎng}.
+MARKED = set('长只种干假数倒转落划炸吐晕量调空当结称露为')
+# 着 is zháo as a result (睡着, 吓着) and zhe while something goes on; after 不 it is always zháo (睡不着).
+ZHAO_AFTER = set('睡 吓 累 冻 饿 烫 猜 找 够 点'.split())
 
 
 def bare(p):
@@ -172,6 +178,12 @@ def tokens(zh, gl, report, cap=True):
     # 了 right after 不 is the complement liǎo (吃不了, 忘不了), not the particle le.
     for k, (w, p) in enumerate(out):
         if w == '了' and k and out[k - 1][0] == '不' and k not in fixed: out[k][1] = 'liǎo'
+    for k, (w, p) in enumerate(out):
+        if k in fixed or w not in MARKED and w != '着': continue
+        prev = out[k - 1][0] if k else ''
+        if w == '着' and prev == '不': out[k][1] = 'zháo'
+        elif w in MARKED or prev in ZHAO_AFTER:
+            report.setdefault('dua', []).append(''.join(t[0] for t in out[max(0, k - 2):k]) + f'[{w}]' + ''.join(t[0] for t in out[k + 1:k + 3]))
     # 得 is de after a verb or adjective (跑得快), but děi (must) or dé (get) after a pronoun, an
     # adverb or at the start of a clause (我们得走了, 还得去, 得出结论): those need a mark.
     for k, (w, p) in enumerate(out):
@@ -242,6 +254,7 @@ def main():
             if report.get('di'): print('   地 de/dì? tandai 地{de} atau 地{dì}:', ' | '.join(report['di'])); problems += 1
             if report.get('dei'): print('   得 děi/dé? tandai 得{děi}, 得{dé} atau 得{de}:', ' | '.join(report['dei'])); problems += 1
             if report.get('guo'): print('   过 guo/guò? tandai 过{guo} atau 过{guò}:', ' | '.join(report['guo'])); problems += 1
+            if report.get('dua'): print('   dua bacaan, tandai mis. 长{cháng} atau 长{zhǎng}:', ' | '.join(report['dua'])); problems += 1
             if '-v' in sys.argv:
                 for x in report['poly']: print('   ', x)
             if len(ps['q']) < 2: print('   KURANG SOAL'); problems += 1

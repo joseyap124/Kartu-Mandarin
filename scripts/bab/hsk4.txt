@@ -11,7 +11,7 @@
 - 任何 berarti “apa pun, siapa pun”: 任何人都可以来.
 = 各 + kata satuan / benda; 任何 + benda + 都 …
 ? Mana yang berarti “Teman-teman sekalian, silakan masuk”? | 各位朋友，请进。 | 哪位朋友要进来？ | 有位朋友进来了。
-公园里有[各]种颜色的花。 | Di taman ada bunga berbagai warna. | 这 | 那 | 哪
+公园里有[各]种{zhǒng}颜色的花。 | Di taman ada bunga berbagai warna. | 这 | 那 | 哪
 有[任何]问题，都可以问我。 | Ada masalah apa pun, kamu boleh bertanya kepadaku. | 别的 | 有的 | 各位
 + g4-28 | 等…就…: setelah …, baru …
 [等]我考完研究生，[就]回去看你们。 | Setelah ujian S2 selesai, aku pulang menjenguk kalian.
@@ -238,7 +238,7 @@
 - Orang di tengah adalah objek kata kerja pertama dan subjek bagian berikutnya: 大家选他当经理.
 - 表扬, 批评, 使, dan 让 memakai pola yang sama: 这件事使我很高兴.
 = subjek + 叫 / 选 / 表扬 + orang + (当 / 做) + …
-? Mana yang berarti “Kami memilih Da Wen menjadi manajer”? | 我们选大文当经理。 | 大文选我们当经理。 | 我们跟大文一起选经理。
+? Mana yang berarti “Kami memilih Da Wen menjadi manajer”? | 我们选大文当{dāng}经理。 | 大文选我们当{dāng}经理。 | 我们跟大文一起选经理。
 % 0 1
 
 @ hsk4-12
@@ -312,7 +312,7 @@
 - 甚至 menambahkan hal yang paling ekstrem: “bahkan, sampai-sampai”.
 - 不仅 … 还 … sama dengan 不但 … 而且 …. 并且 berarti “dan juga”.
 = A，甚至 + B; 不仅 + A，还 / 而且 + B; A，并且 + B
-? Mana yang berarti “Dia bahkan tidak punya waktu untuk makan”? | 他甚至没时间吃饭。 | 他吃饭的时间很长。 | 他吃饭以后没时间。
+? Mana yang berarti “Dia bahkan tidak punya waktu untuk makan”? | 他甚至没时间吃饭。 | 他吃饭的时间很长{cháng}。 | 他吃饭以后没时间。
 他[不仅]会说汉语，还会写汉字。 | Dia tidak hanya bisa berbahasa Mandarin, tetapi juga bisa menulis hanzi. | 虽然 | 只要 | 如果
 % 2
 + g4-19 | 说明不了: tidak bisa …
@@ -394,15 +394,15 @@
 * 10 Apa yang akan sia-sia kalau Ani pindah? | Usahanya setahun ini | Uang tabungannya | Hubungannya dengan Miko | Pekerjaannya di kantor
 * 25 Siapa yang akhirnya dikirim ke Shanghai? | Seorang rekan lain | Manajernya sendiri | Miko | Ani
 + g4-28 | 当…的时候: ketika …
-安妮觉得，[当]_面对选择[的_时候]，最重要的是知道自己要什么。 | Ani merasa, ketika menghadapi pilihan, yang paling penting adalah tahu apa yang diinginkan.
+安妮觉得，[当{dāng}]_面对选择[的_时候]，最重要的是知道自己要什么。 | Ani merasa, ketika menghadapi pilihan, yang paling penting adalah tahu apa yang diinginkan.
 - 当 … 的时候 atau 当 … 时 berarti “ketika …”. Subjeknya boleh berdiri sesudah 当.
 - 随着 berarti “seiring dengan”, dan 等 berarti “nanti setelah”.
 = 当 + (subjek) + kejadian + 的时候 / 时，…
-? Mana yang berarti “Ketika aku sampai, dia sedang memasak”? | 当我到的时候，他正在做饭。 | 当他到的时候，我正在做饭。 | 我到了以后，他才做饭。
-当我难过[的_时候]，他总是陪着我。 | Ketika aku sedih, dia selalu menemaniku. | 的地方 | 的时间 | 的原因
-[当]你遇到困难的时候，可以给我打电话。 | Ketika menghadapi kesulitan, kamu bisa meneleponku. | 从 | 离 | 把
+? Mana yang berarti “Ketika aku sampai, dia sedang memasak”? | 当{dāng}我到的时候，他正在做饭。 | 当{dāng}他到的时候，我正在做饭。 | 我到了以后，他才做饭。
+当{dāng}我难过[的_时候]，他总是陪着我。 | Ketika aku sedih, dia selalu menemaniku. | 的地方 | 的时间 | 的原因
+[当{dāng}]你遇到困难的时候，可以给我打电话。 | Ketika menghadapi kesulitan, kamu bisa meneleponku. | 从 | 离 | 把
 + g4-15 | 既然…就…: karena sudah …, maka …
-好吧，[既然]你已经决定了，我们[就]换一种方式：你考完以后，在_线上帮上海的同事，有问题就联系我。 | Baiklah, karena kamu sudah memutuskan, kita ganti caranya: setelah selesai ujian, bantu rekan-rekan di Shanghai secara daring; kalau ada masalah, hubungi aku.
+好吧，[既然]你已经决定了，我们[就]换一种{zhǒng}方式：你考完以后，在_线上帮上海的同事，有问题就联系我。 | Baiklah, karena kamu sudah memutuskan, kita ganti caranya: setelah selesai ujian, bantu rekan-rekan di Shanghai secara daring; kalau ada masalah, hubungi aku.
 - 既然 menyebut hal yang sudah jelas, lalu bagian kedua memberi saran atau kesimpulan.
 - 由于 (karena) dan 因此 (oleh karena itu) lebih formal daripada 因为 dan 所以.
 = 既然 + kenyataan，(subjek) + 就 + kesimpulan; 由于 + sebab，… 因此 + akibat
@@ -421,7 +421,7 @@
 周末他[不是]打球，[就是]睡觉。 | Akhir pekan dia kalau tidak bermain bola, ya tidur. | 不是…而是 | 虽然…但是 | 因为…所以
 + g4-11 | 连…都…: bahkan … pun
 今天这么重要，他怎么[连]一条短信[都]不发？ | Hari ini begitu penting, kenapa dia bahkan tidak mengirim satu SMS pun?
-? Mana yang berarti “Dia bahkan lupa namanya sendiri”? | 他连自己的名字都忘了。 | 他只记得自己的名字。 | 他忘了告诉我他的名字。
+? Mana yang berarti “Dia bahkan lupa namanya sendiri”? | 他连自己的名字都忘了。 | 他只{zhǐ}记得自己的名字。 | 他忘了告诉我他的名字。
 他忙得[连]喝水的时间都没有。 | Dia begitu sibuk sampai tidak punya waktu untuk minum pun. | 把 | 被 | 从
 这个字很简单，连小学生[都]会写。 | Hanzi ini mudah, bahkan murid SD pun bisa menulisnya. | 就 | 才 | 再
 
@@ -452,7 +452,7 @@
 * 10 Apa saran Da Wen agar Ani tidak gugup? | Membayangkan dia yang bertanya | Memikirkan kampung halamannya | Berbicara lebih cepat | Tidak menatap siapa pun
 * 25 Apa yang dimimpikan Ani? | Mengajar di depan kelas | Gagal dalam ujian | Pulang ke Indonesia | Berjalan bersama Da Wen
 + g4-32 | 故意: sengaja
-美子当老师，[故意]问很难的问题，有时安妮来不及想，就说不出来。 | Miko berperan sebagai guru dan sengaja mengajukan pertanyaan sulit; kadang Ani tidak sempat berpikir sehingga tidak bisa menjawab.
+美子当{dāng}老师，[故意]问很难的问题，有时安妮来不及想，就说不出来。 | Miko berperan sebagai guru dan sengaja mengajukan pertanyaan sulit; kadang Ani tidak sempat berpikir sehingga tidak bisa menjawab.
 - 故意 berarti “sengaja”. Kebalikannya 不小心 (tidak sengaja).
 - 重新 (mengulang dari awal), 偶尔 (sesekali), dan 往往 (biasanya) juga berdiri di depan kata kerja.
 = subjek + 故意 / 重新 / 偶尔 + kata kerja
@@ -498,7 +498,7 @@
 * 12 Mengapa ada buku Ani yang rusak? | Terlalu sering dibaca | Basah terkena hujan | Digigit kucing | Sudah puluhan tahun
 * 26 Apa kabar Xiao Zhang? | Dia juga lulus | Dia tidak lulus | Dia sedang sakit | Dia pindah kota
 + g4-35 | 不敢: tidak berani
-她[不敢]相信：“这是真的还是假的？” | Dia tidak berani percaya, "Ini sungguhan atau palsu?"
+她[不敢]相信：“这是真的还是假{jiǎ}的？” | Dia tidak berani percaya, "Ini sungguhan atau palsu?"
 - 敢 berarti “berani” dan selalu diikuti kata kerja: 不敢说, 敢不敢去？
 - 任何 berarti “apa pun, siapa pun”: 任何人都可以参加.
 = 敢 / 不敢 + kata kerja; 任何 + benda + 都 …
@@ -547,7 +547,7 @@
 - 在 … 方面 menyebut bidangnya: 在学习方面 (dalam hal belajar), 在工作方面.
 - 拿 … 来说 berarti “ambil contoh …”. 够 … 的 berarti “cukup …, benar-benar …”: 今天够冷的.
 = 在 + bidang + 方面，…; 拿 + contoh + 来说，…; 够 + kata sifat + 的
-? Mana yang berarti “Dalam hal bahasa, dia sangat hebat”? | 在语言方面，他很厉害。 | 他在学一种新的语言。 | 他对语言没有兴趣。
+? Mana yang berarti “Dalam hal bahasa, dia sangat hebat”? | 在语言方面，他很厉害。 | 他在学一种{zhǒng}新的语言。 | 他对语言没有兴趣。
 % 0 1
 + g3-29 | 一遍: sekali dari awal sampai akhir
 大文又检查了一[遍]行李：护照、签证、礼物，一样也没有少。 | Da Wen memeriksa barang bawaannya sekali lagi: paspor, visa, hadiah, tidak ada yang kurang.
@@ -556,7 +556,7 @@
 = kata kerja + 了 + angka + 遍 (+ benda)
 ? Mana yang berarti “Tolong ucapkan sekali lagi”? | 请再说一遍。 | 请先说一下。 | 请别再说了。
 这本书我看了两[遍]。 | Buku ini sudah kubaca dua kali sampai selesai. | 张 | 条 | 位
-老师让我们把这些字写三[遍]。 | Guru menyuruh kami menulis hanzi-hanzi ini tiga kali. | 只 | 件 | 双
+老师让我们把这些字写三[遍]。 | Guru menyuruh kami menulis hanzi-hanzi ini tiga kali. | 只{zhī} | 件 | 双
 
 @ hsk4-27
 > Untuk pertama kalinya Da Wen datang ke desa Ani. Keluarga Ani sudah menunggu.

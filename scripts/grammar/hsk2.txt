@@ -294,7 +294,7 @@
 > Kata sifat yang diulang terdengar lebih hidup dan lebih kuat: 高高的 (tinggi sekali), 慢慢地走 (berjalan pelan-pelan).
 > Kata sifat dua suku kata diulang per suku kata (AABB): 漂亮 → 漂漂亮亮, 高兴 → 高高兴兴.
 > Kata sifat yang sudah diulang tidak memakai 很 lagi. Jangan 很高高的.
-她有一双[大_大的]眼睛。 | Dia punya sepasang mata yang besar. | 小小的 | 高高的 | 长长的
+她有一双[大_大的]眼睛。 | Dia punya sepasang mata yang besar. | 小小的 | 高高的 | 长{cháng}长{cháng}的
 她每天都穿得[漂漂亮亮]的。 | Setiap hari dia berpakaian rapi dan cantik. | 她每天都穿得漂亮漂亮的。 | 她每天都穿得很漂漂亮亮。 | 她每天都漂漂亮亮穿得。
 孩子们[高高兴兴]地{de}去上学了。 | Anak-anak berangkat sekolah dengan gembira. | 孩子们高兴高兴地{de}去上学了。 | 孩子们很高高兴兴地{de}去上学了。 | 孩子们去上学高高兴兴了。
 ! 双 | shuāng | pasang (satuan)
@@ -351,8 +351,8 @@
 = kata kerja + bilangan + 次 (berapa kali)
 > 条 (tiáo) untuk benda panjang: 一条路, 一条鱼, 一条裤子. 位 (wèi) untuk orang, dengan sopan: 一位老师. 名 (míng) untuk orang dalam jabatan: 一名医生. 间 (jiān) untuk ruangan: 一间教室. 包 (bāo) untuk bungkus: 一包茶.
 > 次 (cì) menghitung berapa kali sebuah tindakan terjadi. Letaknya sesudah kata kerja: 我去过两次 (saya pernah ke sana dua kali).
-这[条]路很长。 | Jalan ini panjang. | 本 | 只 | 位
-那[位]老师是我们的汉语老师。 | Guru itu adalah guru bahasa Mandarin kami. | 条 | 本 | 只
+这[条]路很长{cháng}。 | Jalan ini panjang. | 本 | 只{zhī} | 位
+那[位]老师是我们的汉语老师。 | Guru itu adalah guru bahasa Mandarin kami. | 条 | 本 | 只{zhī}
 我去过北京三[次]。 | Saya pernah ke Beijing tiga kali. | 个 | 本 | 条
 ! 北京 | Běijīng | Beijing
 我们家有三[间]房间。 | Rumah kami punya tiga kamar. | 本 | 条 | 位

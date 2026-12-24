@@ -38,7 +38,7 @@
 > Pola ini mirip kalimat 请/让: orang di tengah adalah objek kata kerja pertama dan subjek bagian kedua.
 > Kata kerja menilai: 老师表扬他作业写得认真 (guru memujinya karena mengerjakan PR dengan teliti). Kata kerja memilih atau menyebut: 大家选他当班长 (semua memilihnya menjadi ketua kelas).
 > 使 (shǐ) berarti membuat atau menyebabkan, lebih formal daripada 让: 这个消息使我很高兴.
-大家[选]他当班长。 | Semua orang memilihnya menjadi ketua kelas. | 问 | 听 | 等
+大家[选]他当{dāng}班长。 | Semua orang memilihnya menjadi ketua kelas. | 问 | 听 | 等
 这个消息[使]我们很高兴。 | Kabar ini membuat kami sangat senang. | 被 | 把 | 比
 老师[表扬]他作业写得认真。 | Guru memujinya karena mengerjakan PR dengan teliti. | 批评 | 建议 | 要求
 ! 班长 | bānzhǎng | ketua kelas
@@ -334,7 +334,7 @@
 > 当…的时候 atau 当…时 berarti "ketika…": 当我到家的时候，他已经睡了.
 > 随着 (suízhe) berarti "seiring dengan", untuk perubahan yang menyebabkan perubahan lain: 随着经济的发展，人们的生活越来越好.
 > 自 (zì) dan 由 (yóu) berarti dari, lebih formal daripada 从: 本次列车由北京开往上海. 等 menyatakan "menunggu sampai": 等你回来再说.
-[当]我到家的_时候，他已经睡了。 | Ketika saya sampai di rumah, dia sudah tidur. | 离 | 往 | 被
+[当{dāng}]我到家的_时候，他已经睡了。 | Ketika saya sampai di rumah, dia sudah tidur. | 离 | 往 | 被
 [随着]经济的发展，人们的生活越来越好。 | Seiring dengan perkembangan ekonomi, kehidupan orang-orang makin baik. | 按照 | 作为 | 对于
 [等]你回来，我们再吃饭。 | Tunggu sampai kamu pulang, baru kita makan. | 从 | 离 | 跟
 ! 经济 | jīngjì | ekonomi

@@ -94,6 +94,7 @@
 @ b1-07 | 小月几岁？ | Berapa umur Xiao Yue?
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
+! 后边 | hòubian | belakang
 小月今年六岁，她会说一、二、三、四、五、六、七、八、九、十。 | Tahun ini Xiao Yue berumur enam tahun, dia bisa mengucapkan satu sampai sepuluh.
 安妮问她：“一百后边是什么？” | Ani bertanya kepadanya, "Setelah seratus itu apa?"
 小月说：“一百零一！” | Xiao Yue berkata, "Seratus satu!"
@@ -116,6 +117,10 @@
 桌子上边是汉语书，下边是英文书。 | Di atas meja ada buku bahasa Mandarin, di bawah ada buku bahasa Inggris.
 那边还有一个小店，可以喝茶。 | Di sebelah sana juga ada sebuah toko kecil, bisa minum teh.
 ! 英文 | Yīngwén | bahasa Inggris
+! 后边 | hòubian | belakang
+! 前边 | qiánbian | depan
+! 上边 | shàngbian | atas
+! 下边 | xiàbian | bawah
 ? Di mana letak toko buku? | *Di belakang pertokoan, di depan bioskop | Di depan pertokoan | Di dalam bioskop | Di sebelah sekolah, dekat supermarket
 ? Buku apa yang ada di bawah meja? | *Buku bahasa Inggris | Buku bahasa Mandarin | Buku Tiongkok | Tidak ada buku
 
@@ -226,6 +231,7 @@
 她说：“明天见，大文！” | Dia berkata, "Sampai jumpa besok, Da Wen!"
 ! 地方 | dìfang | tempat
 ! 就 | jiù | (penegas) sudah, langsung
+! 前边 | qiánbian | depan
 ? Di mana Ani menemui Da Wen? | *Di depan sekolah | Di restoran dekat sekolah | Di rumah Guru Wang | Di toko buku
 ? Pukul berapa Ani pulang? | *Pukul lima sore | Pukul tujuh pagi | Pukul dua belas | Pukul sepuluh malam
 
@@ -261,7 +267,7 @@
 ! 大文 | Dà Wén | Da Wen (nama orang)
 ! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
 ! 王 | Wáng | Wang (nama marga)
-回家的时候，他们在这儿看见一只小猫。 | Saat pulang, mereka melihat seekor kucing kecil di sini.
+回家的时候，他们在这儿看见一只{zhī}小猫。 | Saat pulang, mereka melihat seekor kucing kecil di sini.
 小月问：“这是谁的猫？它在这里做什么？” | Xiao Yue bertanya, "Ini kucing siapa? Ia sedang apa di sini?"
 安妮说：“我不知道。它有点儿冷，我们看一下吧。” | Ani berkata, "Aku tidak tahu. Ia agak kedinginan, ayo kita lihat sebentar."
 一位女士正在找她的猫，她说：“对不起，那是我的猫！” | Seorang wanita sedang mencari kucingnya, dia berkata, "Maaf, itu kucing saya!"

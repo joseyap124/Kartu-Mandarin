@@ -185,8 +185,8 @@
 > Uang: 块 (kuài) dalam percakapan, 元 (yuán) dalam tulisan: 十块钱.
 > Urutan memakai 第 (dì): 第一, 第二天. 半 berarti setengah: 一个半小时.
 我买了[两]件衣服。 | Saya membeli dua potong baju. | 二 | 两个 | 第二
-她家有一[只]猫。 | Di rumahnya ada seekor kucing. | 本 | 口 | 件
-我要一[杯]茶。 | Saya mau secangkir teh. | 本 | 件 | 只
+她家有一[只{zhī}]猫。 | Di rumahnya ada seekor kucing. | 本 | 口 | 件
+我要一[杯]茶。 | Saya mau secangkir teh. | 本 | 件 | 只{zhī}
 这个面包[五块]钱。 | Roti ini harganya lima yuan. | 五个 | 五件 | 五点
 今天是我们上课的[第一]天。 | Hari ini hari pertama kami belajar. | 第二 | 一个 | 一些
 ! 杯 | bēi | kata satuan untuk gelas atau cangkir

@@ -46,7 +46,7 @@
 > Ungkapan tetap juga sering dipakai: 忙得团团转 (sibuk sampai kalang kabut), 笑得合不上嘴 (tertawa sampai tidak bisa menutup mulut).
 > 得不得了 berarti "luar biasa, bukan main": 他高兴得不得了.
 他高兴[得]跳了起来。 | Dia begitu senang sampai melompat. | 过 | 着 | 了
-今天走了一天，累[得]我腿都疼了。 | Hari ini berjalan seharian, capeknya sampai kaki saya sakit. | 过 | 着 | 给
+今天走了一天，累[得]我腿都疼了。 | Hari ini berjalan seharian, capeknya sampai kaki saya sakit. | 过 | 着{zhe} | 给
 听到这个消息，她高兴得[不得了]。 | Mendengar kabar ini, dia senang bukan main. | 不得不 | 来不及 | 说不定
 ! 团团转 | tuántuánzhuàn | kalang kabut
 ! 合 | hé | menutup, merapatkan
@@ -56,7 +56,7 @@
 = Kata kerja + 得 / 不得 (boleh / tidak boleh, bisa / tidak bisa)
 > Kata kerja + 不得 menyatakan sesuatu tidak boleh atau tidak pantas dilakukan karena berbahaya atau tidak baik: 这种蘑菇吃不得 (jamur jenis ini tidak boleh dimakan), 这个人得罪不得 (orang ini jangan sampai disinggung).
 > 不得了 adalah ungkapan tetap. Sebagai seruan artinya "gawat!": 不得了了，着火了！ Sesudah 得 artinya "bukan main" (高兴得不得了).
-这种蘑菇[吃不得]。 | Jamur jenis ini tidak boleh dimakan. | 吃不完 | 吃不到 | 吃得{de}起
+这种{zhǒng}蘑菇[吃不得]。 | Jamur jenis ini tidak boleh dimakan. | 吃不完 | 吃不到 | 吃得{de}起
 他的腰受伤了，[动不得]。 | Pinggangnya cedera, tidak boleh digerakkan. | 动得{de}_了{liǎo} | 动不动 | 动起来
 [不得了]了，着火了！ | Gawat, ada kebakaran! | 不得不 | 了不起 | 来得及
 ! 蘑菇 | mógu | jamur
@@ -164,7 +164,7 @@
 > 为的是 berarti "tujuannya adalah", diletakkan di bagian kedua: 他每天早起，为的是能多学一点儿.
 > 没有A就没有B menyatakan A adalah syarat mutlak bagi B: 没有你们的帮助，就没有我的今天.
 > 不A不B dalam kalimat ringkas berarti "kalau tidak A, tidak akan B": 不见不散 (tidak akan pergi sebelum bertemu), 不去不行 (tidak pergi pun tidak bisa).
-他每天早起，[为的是]能多学一点儿。 | Dia bangun pagi setiap hari, tujuannya agar bisa belajar lebih banyak. | 怪的是 | 可惜的是 | 说的是
+他每天早起，[为{wèi}的是]能多学一点儿。 | Dia bangun pagi setiap hari, tujuannya agar bisa belajar lebih banyak. | 怪的是 | 可惜的是 | 说的是
 [没有]你们的帮助，[就没有]我的今天。 | Tanpa bantuan kalian, tidak akan ada saya yang sekarang. | 有…就没有 | 没有…就有 | 除了…还有
 我们明天八点见，[不见不散]。 | Kita bertemu besok jam delapan, tidak akan pergi sebelum bertemu. | 有说有笑 | 一模一样 | 无忧无虑
 ! 散 | sàn | bubar, berpisah
@@ -208,7 +208,7 @@
 > 凭 (píng) berarti berdasarkan atau mengandalkan: 凭票入场 (masuk dengan tiket). 据 (jù) berarti menurut: 据说 (kabarnya), 据报道. 依据 (yījù) berarti berdasarkan, formal.
 > 较 (jiào) dalam bahasa tulis berarti "dibanding": 今年的收入较去年有所提高.
 他[朝]我笑了笑。 | Dia tersenyum ke arah saya. | 被 | 把 | 比
-我们[沿着]河边走一走吧。 | Mari kita berjalan-jalan menyusuri tepi sungai. | 随着 | 朝着 | 当着
+我们[沿着]河边走一走吧。 | Mari kita berjalan-jalan menyusuri tepi sungai. | 随着 | 朝着 | 当{dāng}着
 你今天休息吧，我[替]你去。 | Istirahatlah hari ini, saya pergi menggantikanmu. | 让 | 把 | 比
 [据说]他下个月要结婚了。 | Kabarnya bulan depan dia akan menikah. | 小说 | 说法 | 说服
 ! 河边 | hébiān | tepi sungai
@@ -247,8 +247,8 @@
 > 白 (bái) di depan kata kerja berarti sia-sia: 我白跑了一趟 (saya datang percuma).
 > 刚好 (gānghǎo) berarti tepat atau kebetulan: 我到车站的时候，车刚好开走了.
 > 可 (kě) menegaskan perasaan: 这孩子可聪明了 (anak ini sungguh pintar), 你可别忘了.
-商店关门了，我[白]跑了一趟。 | Tokonya tutup, saya datang dengan sia-sia. | 刚 | 只 | 正
-这孩子[可]聪明了！ | Anak ini sungguh pintar! | 只 | 正 | 便
+商店关门了，我[白]跑了一趟。 | Tokonya tutup, saya datang dengan sia-sia. | 刚 | 只{zhǐ} | 正
+这孩子[可]聪明了！ | Anak ini sungguh pintar! | 只{zhǐ} | 正 | 便
 我到车站的时候，车[刚好]开走了。 | Ketika saya sampai di halte, busnya tepat baru saja berangkat. | 只好 | 正在 | 从来
 
 @ g5-21 | 曾经、立刻、渐渐 | Keterangan waktu HSK 5

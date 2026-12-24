@@ -55,7 +55,7 @@
 @ hsk3-03
 > Ani mengundang Da Wen dan Miko makan di rumahnya. Keduanya datang dengan perut lapar.
 + g3-19 | 或者: atau
-平时我只吃方便面[或者]叫外卖。 | Biasanya aku hanya makan mi instan atau pesan antar.
+平时我只{zhǐ}吃方便面[或者]叫外卖。 | Biasanya aku hanya makan mi instan atau pesan antar.
 - 或者 berarti “atau” dalam kalimat berita. Dalam pertanyaan, pakai 还是.
 = A + 或者 + B
 ? Mana yang berarti “Kamu boleh datang hari Sabtu atau Minggu”? | 你可以星期六或者星期天来。 | 你星期六和星期天都可以来吗？ | 你可以星期六来，星期天走。

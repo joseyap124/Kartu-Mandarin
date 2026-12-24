@@ -32,7 +32,7 @@
 医院里病人很多，有一个老人刚出院，他说：“身体健康最重要！” | Di rumah sakit banyak pasien; seorang lansia yang baru keluar dari rumah sakit berkata, "Kesehatan badan paling penting!"
 病好了以后，安妮决定每天锻炼身体。 | Setelah sembuh, Ani memutuskan untuk berolahraga setiap hari.
 大文说：“我身高一米八，你比我矮，可是你跑得比我快！” | Da Wen berkata, "Tinggiku satu meter delapan puluh, kamu lebih pendek dariku, tapi larimu lebih cepat dariku!"
-安妮说：“你的腿虽然长，但是你的脚太懒了！” | Ani berkata, "Kakimu memang panjang, tapi telapak kakimu terlalu malas!"
+安妮说：“你的腿虽然长{cháng}，但是你的脚太懒了！” | Ani berkata, "Kakimu memang panjang, tapi telapak kakimu terlalu malas!"
 大文笑了，他的头发都被风刮乱了。 | Da Wen tertawa, rambutnya diacak-acak angin.
 ! 味道 | wèidào | rasa
 ! 懒 | lǎn | malas
@@ -52,7 +52,7 @@
 菜很新鲜，大家尝了尝，都说好吃。 | Masakannya segar sekali; semua mencicipi dan bilang enak.
 吃完饭，安妮还准备了蛋糕、冰激凌、西瓜和香蕉。 | Setelah makan, Ani juga menyiapkan kue, es krim, semangka, dan pisang.
 蛋糕里的糖有点儿多，太甜了。 | Gula di dalam kuenya agak banyak, terlalu manis.
-美子说：“我吃得太饱了！平时我只吃方便面或者叫外卖。” | Miko berkata, "Aku kenyang sekali! Biasanya aku hanya makan mi instan atau pesan antar."
+美子说：“我吃得太饱了！平时我只{zhǐ}吃方便面或者叫外卖。” | Miko berkata, "Aku kenyang sekali! Biasanya aku hanya makan mi instan atau pesan antar."
 ? Apa yang diberikan Ani kepada Da Wen pertama kali? | *Sebotol air mineral | Sebotol bir dingin | Sepotong kue manis | Segelas es krim
 ? Siapa yang menulis menunya? | *Ani | Da Wen | Miko | Pelayan
 ? Apa yang biasanya dimakan Miko? | *Mi instan atau pesan antar | Kue dan roti dari toko | Masakan rumah buatannya sendiri | Buah-buahan segar
@@ -93,10 +93,10 @@
 ! 安妮 | Ānnī | Ani (nama orang)
 安妮在一张纸上写了要买的东西。 | Ani menulis barang yang mau dibeli di selembar kertas.
 她要买两斤苹果、一公斤米、一双鞋和一把伞。 | Dia mau membeli satu kilo apel, satu kilogram beras, sepasang sepatu, dan sebuah payung.
-超市在三层，她把这几种东西都买了。 | Supermarket ada di lantai tiga, dia membeli semua jenis barang itu.
+超市在三层，她把这几种{zhǒng}东西都买了。 | Supermarket ada di lantai tiga, dia membeli semua jenis barang itu.
 大小合适的鞋不好找，她试了好多双。 | Sepatu yang ukurannya pas susah dicari, dia mencoba banyak pasang.
 回家的路上，她看见十几辆车。到家以后，她收到一封信。 | Dalam perjalanan pulang, dia melihat belasan mobil. Setelah sampai di rumah, dia menerima sepucuk surat.
-信有三页，是妈妈写的，每一段都很长，安妮看了两遍。 | Suratnya tiga halaman, ditulis ibunya, setiap paragrafnya panjang; Ani membacanya dua kali.
+信有三页，是妈妈写的，每一段都很长{cháng}，安妮看了两遍。 | Suratnya tiga halaman, ditulis ibunya, setiap paragrafnya panjang; Ani membacanya dua kali.
 最后一句是：“这是我的新号码，有时间给我打电话。” | Kalimat terakhirnya: "Ini nomor baruku, kalau ada waktu telepon aku."
 下午还有两节课，可是安妮一点儿也不累——妈妈的信加_上新鞋，今天真好！ | Sore nanti masih ada dua jam pelajaran, tetapi Ani sama sekali tidak lelah—surat ibu ditambah sepatu baru, hari ini sungguh menyenangkan!
 ! 清单 | qīngdān | daftar
@@ -120,6 +120,8 @@
 大文说：“明年放假，我们再去西北看看！” | Da Wen berkata, "Liburan tahun depan, ayo kita ke barat laut!"
 ! 美 | měi | indah
 ! 约 | yuē | berjanji, sepakat
+! 东边 | dōngbian | sebelah timur
+! 西边 | xībian | sebelah barat
 ? Dari mana asal Da Wen? | *Harbin, di timur laut | Guangzhou, di selatan | Beijing, ibu kota | Indonesia, seperti Ani
 ? Apa yang ada di tengah kompleks? | *Perpustakaan | Taman | Gedung olahraga | Kebun bunga
 
@@ -163,7 +165,7 @@
 第一天，安妮谁都不认识。 | Pada hari pertama, Ani tidak kenal siapa pun.
 经理先带她去办公室，然后告诉她怎么服务客人。 | Manajer membawanya ke kantor dulu, kemudian memberi tahu cara melayani klien.
 每天_上午九点开会，大家在会上说自己的工作。 | Setiap hari pukul sembilan pagi ada rapat; semua orang membicarakan pekerjaan masing-masing dalam rapat itu.
-安妮会说三种语言，经理觉得她很有用。 | Ani bisa berbicara tiga bahasa, manajer merasa dia sangat berguna.
+安妮会说三种{zhǒng}语言，经理觉得她很有用。 | Ani bisa berbicara tiga bahasa, manajer merasa dia sangat berguna.
 有一天，一个同事请假了，安妮帮他办了很多事。 | Suatu hari, seorang rekan kerja izin tidak masuk, Ani membantu mengurus banyak urusannya.
 会议结束以后，经理说：“你做得很好，下个月可以休假两天。” | Setelah rapat selesai, manajer berkata, "Kerjamu bagus, bulan depan kamu boleh cuti dua hari."
 ! 实习 | shíxí | magang
@@ -194,7 +196,7 @@
 动物园里有很多动物：大熊猫、马、牛、羊，还有鸡。 | Di kebun binatang ada banyak hewan: panda raksasa, kuda, sapi, kambing, juga ayam.
 大熊猫在草地上吃东西，小月觉得它可爱极了。 | Panda raksasa sedang makan di atas rumput, Xiao Yue merasa panda itu lucu sekali.
 树上开花了，地上的草很绿，河里的冰也没有了。 | Pohon-pohon berbunga, rumput di tanah sangat hijau, es di sungai pun sudah tidak ada.
-小月说：“我想养一只大熊猫！” | Xiao Yue berkata, "Aku mau memelihara seekor panda raksasa!"
+小月说：“我想养一只{zhī}大熊猫！” | Xiao Yue berkata, "Aku mau memelihara seekor panda raksasa!"
 安妮说：“大熊猫是不能在家里养的，它要住在山里，那里的环境好。” | Ani berkata, "Panda raksasa memang tidak boleh dipelihara di rumah, dia harus tinggal di gunung, lingkungan di sana bagus."
 晚上回家的时候，月亮出来了，刮起了大风。 | Malam hari saat pulang, bulan sudah muncul, dan angin kencang mulai bertiup.
 小月说：“下次我们去看海吧！” | Xiao Yue berkata, "Lain kali kita pergi melihat laut ya!"
@@ -248,6 +250,7 @@
 ? Apa keputusan Ani? | *Mematikan ponsel sehari setiap minggu | Membeli ponsel baru yang lebih bagus | Berhenti membaca berita di internet | Membaca koran setiap pagi
 
 @ b3-16 | 怎么选择 | Bagaimana memilih
+! 话 | huà | perkataan, ucapan
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 大文 | Dà Wén | Da Wen (nama orang)
 ! 王 | Wáng | Wang (nama marga)
@@ -257,7 +260,7 @@
 王老师说：“我以为你早就决定了！” | Guru Wang berkata, "Kukira kamu sudah lama memutuskan!"
 安妮说：“我还没有想好。我听说在中国工作的机会很多。” | Ani berkata, "Aku belum memikirkannya matang-matang. Kudengar kesempatan kerja di Tiongkok banyak."
 王老师说：“我给你一个方法：把两个选择写下来，比较一下。” | Guru Wang berkata, "Aku beri kamu satu cara: tulis kedua pilihan itu, lalu bandingkan."
-安妮记下了老师的话，回家以后认真地{de}写。 | Ani mencatat kata-kata guru, setelah pulang dia menulisnya dengan serius.
+安妮记下了老师的_话，回家以后认真地{de}写。 | Ani mencatat kata-kata guru, setelah pulang dia menulisnya dengan serius.
 她发现自己愿意留_下来，因为她相信这里有她的未来。 | Dia menyadari dirinya mau tinggal, karena dia percaya masa depannya ada di sini.
 她给妈妈写了一封信，妈妈回答：“我同意，你懂得自己要什么。” | Dia menulis surat kepada ibunya; ibu menjawab, "Ibu setuju, kamu mengerti apa yang kamu mau."
 大文说：“太好了！这个问题终于解决了，你也明白了自己心里想要什么。” | Da Wen berkata, "Bagus sekali! Masalah ini akhirnya terpecahkan, kamu juga mengerti apa yang kamu inginkan."
@@ -315,11 +318,12 @@
 ? Menurut Guru Wang, apa yang paling penting? | *Manusianya | Rumahnya | Jalannya | Uangnya
 
 @ b3-19 | 其实很简单 | Sebenarnya sederhana
+! 话 | huà | perkataan, ucapan
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 大文 | Dà Wén | Da Wen (nama orang)
 ! 美子 | Měizǐ | Miko (nama orang)
 大文刚刚找到工作，他必须马上搬到上海。 | Da Wen baru saja mendapat pekerjaan, dia harus segera pindah ke Shanghai.
-安妮听说以后，好像有点儿难过，其他的话都说不出来。 | Setelah mendengarnya, Ani tampak agak sedih, tidak bisa mengucapkan kata-kata lain.
+安妮听说以后，好像有点儿难过，其他的_话都说不出来。 | Setelah mendengarnya, Ani tampak agak sedih, tidak bisa mengucapkan kata-kata lain.
 大文说：“我不但会给你打电话，而且每个月都回来看你。” | Da Wen berkata, "Aku tidak hanya akan meneleponmu, tetapi juga setiap bulan pulang menemuimu."
 美子说：“其实很简单，你们可以周末见面，或者一起去别的城市玩。” | Miko berkata, "Sebenarnya sederhana, kalian bisa bertemu di akhir pekan, atau pergi bermain ke kota lain bersama."
 “根据我的经验，坐高铁到上海才五个小时，大概不贵。” | "Menurut pengalamanku, naik kereta cepat ke Shanghai hanya lima jam, mungkin tidak mahal."

@@ -38,7 +38,7 @@
 
 很多人不知道，大熊猫虽然属于食肉目动物，可是它们每天吃的东西几乎都是竹子。 | Banyak orang tidak tahu bahwa meskipun panda raksasa termasuk ordo karnivora, makanan mereka sehari-hari hampir seluruhnya bambu.
 ! 食肉目 | shíròumù | ordo karnivora
-因为竹子的营养很少，所以一只成年大熊猫一天要花十几个小时吃东西，吃下去的竹子可以达到十几公斤。 | Karena gizi bambu sangat sedikit, seekor panda dewasa menghabiskan belasan jam sehari untuk makan, dan bambu yang dimakannya bisa mencapai belasan kilogram.
+因为竹子的营养很少，所以一只{zhī}成年大熊猫一天要花十几个小时吃东西，吃下去的竹子可以达到十几公斤。 | Karena gizi bambu sangat sedikit, seekor panda dewasa menghabiskan belasan jam sehari untuk makan, dan bambu yang dimakannya bisa mencapai belasan kilogram.
 剩下的时间，它们大多在睡觉，这样可以节省能量。 | Sisa waktunya kebanyakan dipakai untuk tidur, dengan begitu mereka bisa menghemat energi.
 
 过去，由于森林被破坏，大熊猫的数量曾经很少。 | Dahulu, karena hutan dirusak, jumlah panda raksasa pernah sangat sedikit.
@@ -85,9 +85,9 @@
 ! 泡 | pào | menyeduh
 比如绿茶比较嫩，水温太高会把茶叶烫坏，一般用八十度左右的水就可以了；乌龙茶需要用刚烧开的水，香味才_能完全出来。 | Misalnya teh hijau agak lembut; jika suhu airnya terlalu tinggi, daunnya bisa rusak, jadi biasanya cukup memakai air sekitar delapan puluh derajat; sedangkan teh oolong perlu memakai air yang baru mendidih agar aromanya keluar sepenuhnya.
 
-在中国，茶不仅是一种饮料，还是一种礼节。 | Di Tiongkok, teh bukan hanya minuman, tetapi juga bagian dari tata krama.
-有客人来的时候，主人会先给客人倒一杯茶，表示欢迎。 | Ketika ada tamu datang, tuan rumah akan menuangkan secangkir teh terlebih dulu untuk tamunya sebagai tanda selamat datang.
-在南方的一些地方，如果别人给你倒茶，你可以用手指轻轻敲两下桌子，表示感谢。 | Di beberapa daerah di selatan, jika orang lain menuangkan teh untukmu, kamu bisa mengetuk meja pelan dua kali dengan jari sebagai tanda terima kasih.
+在中国，茶不仅是一种{zhǒng}饮料，还是一种{zhǒng}礼节。 | Di Tiongkok, teh bukan hanya minuman, tetapi juga bagian dari tata krama.
+有客人来的时候，主人会先给客人倒{dào}一杯茶，表示欢迎。 | Ketika ada tamu datang, tuan rumah akan menuangkan secangkir teh terlebih dulu untuk tamunya sebagai tanda selamat datang.
+在南方的一些地方，如果别人给你倒{dào}茶，你可以用手指轻轻敲两下桌子，表示感谢。 | Di beberapa daerah di selatan, jika orang lain menuangkan teh untukmu, kamu bisa mengetuk meja pelan dua kali dengan jari sebagai tanda terima kasih.
 ! 礼节 | lǐjié | tata krama
 ? Teh yang disebut "teh merah" di Tiongkok dalam bahasa Inggris disebut... | *Teh hitam | Teh hijau | Teh putih | Teh oolong
 ? Mengapa teh hijau tidak diseduh dengan air yang terlalu panas? | *Daunnya bisa rusak | Rasanya menjadi terlalu manis | Warnanya berubah menjadi merah | Airnya cepat sekali dingin
@@ -95,8 +95,8 @@
 
 @ h5-05 | 写给十年后的自己 | Untuk diriku sepuluh tahun lagi
 亲爱的自己： | Diriku yang tersayang,
-你好！写这封信的时候，我刚刚大学毕业，正在为找工作而烦恼。 | Halo! Ketika menulis surat ini, aku baru saja lulus kuliah dan sedang pusing mencari pekerjaan.
-我投了几十份简历，只收到了三次面试通知，有时真怀疑自己是不是不够优秀。 | Aku sudah mengirim puluhan lamaran, tetapi hanya menerima tiga panggilan wawancara; kadang aku benar-benar ragu apakah aku kurang hebat.
+你好！写这封信的时候，我刚刚大学毕业，正在为{wèi}找工作而烦恼。 | Halo! Ketika menulis surat ini, aku baru saja lulus kuliah dan sedang pusing mencari pekerjaan.
+我投了几十份简历，只{zhǐ}收到了三次面试通知，有时真怀疑自己是不是不够优秀。 | Aku sudah mengirim puluhan lamaran, tetapi hanya menerima tiga panggilan wawancara; kadang aku benar-benar ragu apakah aku kurang hebat.
 ! 简历 | jiǎnlì | daftar riwayat hidup, CV
 
 不知道十年后的你，现在在做什么工作？ | Entah sepuluh tahun lagi kamu sedang bekerja sebagai apa?
@@ -128,7 +128,7 @@
 有的人骑完以后把车随便放在路中间，挡住了行人；有的车被弄坏了，却没有人修理。 | Ada orang yang setelah selesai menaruh sepeda sembarangan di tengah jalan sehingga menghalangi pejalan kaki; ada sepeda yang dirusak, tetapi tidak ada yang memperbaikinya.
 ! 挡 | dǎng | menghalangi
 为了解决这些问题，很多城市在路边画出了专门的停车区，车必须停在区里才_能锁上。 | Untuk mengatasi masalah ini, banyak kota menggambar area parkir khusus di pinggir jalan; sepeda harus diparkir di dalam area itu baru bisa dikunci.
-看来，一件新东西是不是真的方便，不只看技术，也要看大家是不是遵守规则。 | Tampaknya, benar-benar praktis atau tidaknya sebuah hal baru bukan hanya bergantung pada teknologinya, tetapi juga pada apakah semua orang menaati aturan.
+看来，一件新东西是不是真的方便，不只{zhǐ}看技术，也要看大家是不是遵守规则。 | Tampaknya, benar-benar praktis atau tidaknya sebuah hal baru bukan hanya bergantung pada teknologinya, tetapi juga pada apakah semua orang menaati aturan.
 ? Bagaimana cara membayar sepeda sewa ini? | *Sesuai lama sepeda dipakai | Sesuai jarak yang ditempuh | Biaya tetap setiap kali naik | Gratis untuk setengah jam pertama
 ? Masalah apa yang disebut dalam teks? | *Sepeda diparkir sembarangan dan dirusak | Tarifnya naik terlalu cepat | Aplikasinya sering tidak bisa dibuka | Jumlah sepedanya kurang banyak
 ? Apa solusi yang dibuat banyak kota? | *Area parkir khusus di pinggir jalan | Denda besar bagi setiap pengguna | Larangan bersepeda di jalan besar | Petugas yang menjaga setiap sepeda
@@ -136,8 +136,8 @@
 @ h5-07 | 失眠 | Susah tidur
 ! 小林 | Xiǎo Lín | Xiao Lin (nama orang)
 ! 失眠 | shīmián | susah tidur, insomnia
-小林最近总是失眠，每天晚上躺在床上一两个小时都睡不着。 | Akhir-akhir ini Xiao Lin selalu susah tidur; setiap malam ia berbaring di ranjang satu-dua jam tetapi tetap tidak bisa tidur.
-第二天上班的时候，他头疼得厉害，工作也老出错。 | Keesokan harinya saat bekerja, kepalanya sakit sekali dan pekerjaannya pun sering salah.
+小林最近总是失眠，每天晚上躺在床上一两个小时都睡不着{zháo}。 | Akhir-akhir ini Xiao Lin selalu susah tidur; setiap malam ia berbaring di ranjang satu-dua jam tetapi tetap tidak bisa tidur.
+第二天_上班的时候，他头疼得厉害，工作也老出错。 | Keesokan harinya saat bekerja, kepalanya sakit sekali dan pekerjaannya pun sering salah.
 
 他去看了医生。 | Ia pergi ke dokter.
 医生问了他几个问题，发现他每天睡觉前都要玩一个多小时手机，有时还会在晚上喝咖啡。 | Dokter menanyakan beberapa hal dan mendapati bahwa setiap hari sebelum tidur ia bermain ponsel lebih dari satu jam, kadang juga minum kopi di malam hari.
@@ -145,7 +145,7 @@
 ! 大脑 | dànǎo | otak
 
 医生没有给他开药，而是给了他三个建议：睡前一个小时不看手机；下午三点以后不喝咖啡；每天固定时间睡觉和起床。 | Dokter tidak memberinya obat, melainkan tiga saran: satu jam sebelum tidur tidak melihat ponsel; setelah pukul tiga sore tidak minum kopi; setiap hari tidur dan bangun pada jam yang tetap.
-一开始，小林觉得很难做到，可是坚持了两个星期以后，他发现自己躺下不久就能睡着了。 | Awalnya Xiao Lin merasa sulit melakukannya, tetapi setelah bertahan dua minggu, ia mendapati dirinya bisa tertidur tak lama setelah berbaring.
+一开始，小林觉得很难做到，可是坚持了两个星期以后，他发现自己躺下不久就能睡着{zháo}了。 | Awalnya Xiao Lin merasa sulit melakukannya, tetapi setelah bertahan dua minggu, ia mendapati dirinya bisa tertidur tak lama setelah berbaring.
 ? Apa akibat susah tidur bagi Xiao Lin? | *Sakit kepala dan sering salah saat bekerja | Ia sering terlambat datang ke kantor | Ia jadi tidak mau makan sama sekali | Ia tertidur di tengah rapat
 ? Apa yang diberikan dokter? | *Tiga saran, tanpa obat | Obat tidur untuk dua minggu | Surat izin istirahat dari kantor | Teh khusus untuk diminum malam hari
 ? Mana yang TIDAK termasuk saran dokter? | *Berolahraga sebelum tidur | Tidak melihat ponsel sejam sebelum tidur | Tidak minum kopi setelah pukul tiga | Tidur dan bangun pada jam yang tetap
@@ -153,7 +153,7 @@
 @ h5-08 | 马拉松志愿者 | Relawan maraton
 ! 马拉松 | mǎlāsōng | maraton
 ! 志愿者 | zhìyuànzhě | relawan
-上个周末，我们城市举行了一场马拉松比赛，我第一次报名当了志愿者。 | Akhir pekan lalu, kota kami mengadakan lomba maraton, dan untuk pertama kalinya saya mendaftar menjadi relawan.
+上个周末，我们城市举行了一场马拉松比赛，我第一次报名当{dāng}了志愿者。 | Akhir pekan lalu, kota kami mengadakan lomba maraton, dan untuk pertama kalinya saya mendaftar menjadi relawan.
 我的任务是在二十公里的地方给运动员送水。 | Tugas saya adalah membagikan air kepada para atlet di titik dua puluh kilometer.
 ! 公里 | gōnglǐ | kilometer
 ! 瓶 | píng | botol (kata penggolong)
@@ -167,7 +167,7 @@
 最让我感动的是一位七十多岁的爷爷，他跑得很慢，可是每接过一瓶水，都会笑着对我们说“谢谢”。 | Yang paling membuat saya terharu adalah seorang kakek berusia tujuh puluhan; ia berlari sangat pelan, tetapi setiap kali menerima sebotol air, ia selalu berkata "terima kasih" sambil tersenyum.
 
 比赛结束的时候，我的腿和胳膊都很酸，可是心里特别高兴。 | Ketika lomba selesai, kaki dan lengan saya pegal semua, tetapi hati saya sangat gembira.
-我决定明年不当志愿者了，我要自己去跑。 | Saya memutuskan tahun depan tidak menjadi relawan lagi; saya mau ikut berlari sendiri.
+我决定明年不当{dāng}志愿者了，我要自己去跑。 | Saya memutuskan tahun depan tidak menjadi relawan lagi; saya mau ikut berlari sendiri.
 ! 胳膊 | gēbo | lengan
 ! 酸 | suān | pegal
 ? Apa tugas penulis dalam lomba itu? | *Membagikan air di titik 20 kilometer | Mencatat waktu para pelari di garis akhir | Mengatur jalan untuk mobil di sekitar lomba | Memberi pertolongan pada pelari yang jatuh
@@ -193,7 +193,7 @@
 ! 去世 | qùshì | meninggal dunia
 ! 舍不得 | shěbude | tidak rela, sayang melepas
 我问她为什么现在要卖，她说：“放在家里没有人听，还不如让喜欢它的人带走。” | Saya bertanya mengapa sekarang ia mau menjualnya, ia berkata, "Disimpan di rumah tidak ada yang mendengarkan, lebih baik dibawa pulang oleh orang yang menyukainya."
-最后，我只花了二十块钱就把它买了回来，现在每天早上都用它听新闻。 | Akhirnya, saya membelinya hanya dengan dua puluh yuan, dan sekarang setiap pagi saya mendengarkan berita dengannya.
+最后，我只{zhǐ}花了二十块钱就把它买了回来，现在每天早上都用它听新闻。 | Akhirnya, saya membelinya hanya dengan dua puluh yuan, dan sekarang setiap pagi saya mendengarkan berita dengannya.
 ? Mengapa kebanyakan penjual datang ke pasar itu? | *Sayang kalau barangnya dibuang | Mereka butuh uang untuk hidup | Mereka akan pindah ke kota lain | Pasar itu tidak memungut biaya lapak
 ? Siapa yang dulu membeli radio itu? | *Suami nenek penjual | Nenek itu sendiri saat masih muda | Anak laki-laki nenek itu | Ayah si penulis
 ? Untuk apa penulis memakai radio itu sekarang? | *Mendengarkan berita setiap pagi | Mendengarkan musik sebelum tidur | Hanya dipajang di ruang tamu | Dijual lagi dengan harga lebih mahal
