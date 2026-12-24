@@ -1112,7 +1112,7 @@
 “三年前，安妮被我们学校录取的时候，她的汉语还是初级水平，连‘论文’两个字都写不好。” | "Tiga tahun lalu, saat Ani diterima di kampus kami, bahasa Mandarinnya masih tingkat dasar; menulis dua huruf 'tesis' saja belum bisa dengan baik."
 “我还记得，她的第一本教材，第一个单元学的就是‘你好’。” | "Aku masih ingat, buku pelajaran pertamanya, unit pertama yang dipelajari adalah 'nihao'."
 “现在，她不但能写论文，还能用汉语在婚礼上说这么感人的话。” | "Sekarang dia bukan hanya bisa menulis tesis, tetapi juga bisa berbicara begitu menyentuh dalam bahasa Mandarin di pernikahan."
-“语言不只是词汇和语法，也是爱和理解。这是课本上学不到的常识，要在生活里实践。” | "Bahasa bukan hanya kosakata dan tata bahasa, tetapi juga cinta dan pengertian. Ini pengetahuan umum yang tidak bisa dipelajari di buku pelajaran, harus dipraktikkan dalam kehidupan."
+“语言不只是词汇和语法，也是爱和理解。这是课本上_学不到的常识，要在生活里实践。” | "Bahasa bukan hanya kosakata dan tata bahasa, tetapi juga cinta dan pengertian. Ini pengetahuan umum yang tidak bisa dipelajari di buku pelajaran, harus dipraktikkan dalam kehidupan."
 “祝你们这场人生的考试，永远及格，而且永远是一百分！” | "Semoga ujian kehidupan kalian ini selalu lulus, dan selalu mendapat nilai seratus!"
 大家都热烈地{de}鼓掌。 | Semua orang bertepuk tangan meriah.
 ! 语法 | yǔfǎ | tata bahasa

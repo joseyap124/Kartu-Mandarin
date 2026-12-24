@@ -1217,7 +1217,7 @@
 哈山先生的回信比大文想的快。 | Balasan Pak Hasan datang lebih cepat daripada yang Da Wen bayangkan.
 他说，做生意总会遇到意外，最重要的是诚实。 | Dia berkata, dalam berbisnis pasti akan menghadapi kejadian tak terduga; yang paling penting adalah kejujuran.
 海南的豆子可以先用，价钱便宜一点儿就行，期限也可以延长到一月底。 | Biji kopi Hainan boleh dipakai dulu, cukup harganya sedikit lebih murah, dan batas waktunya juga bisa diperpanjang sampai akhir Januari.
-“我看过你们公司历年的记录，从来没有晚过一次。偶尔晚一次，没关系。” | "Saya sudah melihat catatan perusahaan kalian dari tahun ke tahun; tidak pernah terlambat sekali pun. Sesekali terlambat, tidak apa-apa."
+“我看过你们公司历年的记录，从来没有晚过{guo}一次。偶尔晚一次，没关系。” | "Saya sudah melihat catatan perusahaan kalian dari tahun ke tahun; tidak pernah terlambat sekali pun. Sesekali terlambat, tidak apa-apa."
 大文读完邮件，长长地{de}出了一口气，好像几个星期以来压在身上的石头一下子没有了。 | Setelah membaca surel itu, Da Wen menghembuskan napas panjang, seolah batu yang menindih tubuhnya selama beberapa minggu tiba-tiba lenyap.
 ! 回信 | huíxìn | balasan
 ! 诚实 | chéngshí | kejujuran
@@ -1948,7 +1948,7 @@
 六十多个孩子站在学校门口，手里拿着自己画的小旗子，一起大声喊：“老师好！” | Lebih dari enam puluh anak berdiri di depan gerbang sekolah, memegang bendera kecil yang mereka gambar sendiri, dan berseru bersama, "Selamat siang, Bapak Ibu Guru!"
 那个曾经问安妮外国有没有咖啡的女孩儿跑过来，用印度尼西亚语说：“谢谢！” | Gadis kecil yang dulu pernah bertanya kepada Ani apakah di luar negeri ada kopi berlari menghampiri dan berkata dalam bahasa Indonesia, "Terima kasih!"
 安妮一下子愣住了，三天的累，好像都不见了。 | Ani langsung tertegun; kelelahan tiga hari seolah lenyap seketika.
-晚上她给大文打电话，说：“路上很辛苦，可是这是我走过最美的一段旅程。” | Malam itu dia menelepon Da Wen dan berkata, "Perjalanannya sangat melelahkan, tapi ini perjalanan terindah yang pernah kulalui."
+晚上她给大文打电话，说：“路上很辛苦，可是这是我走过{guo}最美的一段旅程。” | Malam itu dia menelepon Da Wen dan berkata, "Perjalanannya sangat melelahkan, tapi ini perjalanan terindah yang pernah kulalui."
 大文说：“那就好。山山让我告诉你，你的那株咖啡苗今天又长了一片叶子。” | Da Wen berkata, "Syukurlah. Shanshan menyuruhku memberitahumu, bibit kopimu hari ini tumbuh satu daun lagi."
 ! 到达 | dàodá | tiba
 ! 旗子 | qízi | bendera
@@ -2609,7 +2609,7 @@
 高会计看了看数字，说：“今年应该能多赚一些。我建议给员工加一点儿福利。” | Akuntan Gao melihat angka-angka itu dan berkata, "Tahun ini seharusnya bisa untung lebih. Saya sarankan menambah sedikit tunjangan untuk karyawan."
 大文说：“好。还{hái}有，春节值班的同事，要给他们补偿。” | Da Wen berkata, "Baik. Selain itu, rekan yang piket waktu Imlek harus diberi kompensasi."
 于是，每个值班的人都多拿了三天的工资，还{hái}多放了两天假。 | Maka setiap orang yang piket mendapat tambahan gaji tiga hari, dan libur dua hari ekstra.
-有个同事开玩笑说：“我买了十年彩票，从来没有中过，没有想到在这儿中奖了。” | Seorang rekan bercanda, "Sepuluh tahun aku beli lotre tidak pernah menang, tak kusangka menang di sini."
+有个同事开玩笑说：“我买了十年彩票，从来没有中过{guo}，没有想到在这儿中奖了。” | Seorang rekan bercanda, "Sepuluh tahun aku beli lotre tidak pernah menang, tak kusangka menang di sini."
 ! 员工 | yuángōng | karyawan
 ! 值班 | zhíbān | piket
 ! 放假 | fàngjià | libur
@@ -3934,7 +3934,7 @@
 
 舅舅家的乐乐，这个冬天也很忙。 | Lele dari keluarga Paman juga sangat sibuk musim dingin ini.
 学校开运动会，他参加了田径，跑八百米拿了银牌，跳远拿了铜牌。 | Sekolahnya mengadakan pekan olahraga; dia ikut atletik, meraih medali perak di lari delapan ratus meter dan medali perunggu di lompat jauh.
-他的偶像是一个跳水运动员，那个运动员在奥运会上拿过两块金牌。 | Idolanya seorang atlet loncat indah yang pernah meraih dua medali emas di Olimpiade.
+他的偶像是一个跳水运动员，那个运动员在奥运会上拿过{guo}两块金牌。 | Idolanya seorang atlet loncat indah yang pernah meraih dua medali emas di Olimpiade.
 别的同学喜欢唱歌的艺人，乐乐却只关心体育赛事，跳水、体操，什么比赛都看。 | Teman-temannya menyukai artis penyanyi, tetapi Lele hanya peduli pada pertandingan olahraga; loncat indah, senam, pertandingan apa pun dia tonton.
 他已经跟爸爸说好了，明年暑假要去参加一个跳水夏令营。 | Dia sudah sepakat dengan ayahnya bahwa libur musim panas tahun depan dia akan ikut perkemahan musim panas loncat indah.
 舅舅说：“去吧。不过先说好，拿不到亚军就别回来。” | Paman berkata, "Pergilah. Tapi janji dulu, kalau tidak dapat juara kedua, jangan pulang."
@@ -4679,7 +4679,7 @@
 外婆家在雅加达的老城区，街上很热闹，卖什么的都有。 | Rumah Nenek ada di kawasan kota tua Jakarta; jalannya ramai, semua jenis barang dijual.
 隔壁住着一户华人，祖上是一百多年前从福建来的移民，到现在家里的老人还{hái}会说几句闽南话。 | Di sebelah rumah tinggal sebuah keluarga Tionghoa; leluhur mereka adalah imigran dari Fujian lebih dari seratus tahun lalu, dan sampai sekarang orang tua di keluarga itu masih bisa beberapa kalimat bahasa Hokkien.
 大文用普通话跟他们打招呼，老人听懂了一半，高兴得拉着他聊了一个下午。 | Da Wen menyapa mereka dalam bahasa Mandarin; orang tua itu mengerti separuh, dan dengan gembira menariknya mengobrol sepanjang sore.
-老人告诉大文，他小时候，有很长一段时间，印尼的政策不允许华人公开过春节，学校也不能教中文。 | Orang tua itu bercerita kepada Da Wen bahwa waktu dia kecil, untuk waktu yang cukup lama kebijakan Indonesia tidak mengizinkan orang Tionghoa merayakan Imlek secara terbuka, dan sekolah juga tidak boleh mengajarkan bahasa Mandarin.
+老人告诉大文，他小时候，有很长一段时间，印尼的政策不允许华人公开过{guò}春节，学校也不能教中文。 | Orang tua itu bercerita kepada Da Wen bahwa waktu dia kecil, untuk waktu yang cukup lama kebijakan Indonesia tidak mengizinkan orang Tionghoa merayakan Imlek secara terbuka, dan sekolah juga tidak boleh mengajarkan bahasa Mandarin.
 后来政策变了，现在春节已经是全国的假日，到了过年的时候，街上到处都挂着红灯笼。 | Kemudian kebijakannya berubah; sekarang Imlek sudah menjadi hari libur nasional, dan saat tahun baru, di jalan-jalan bergantungan lampion merah di mana-mana.
 他的孙子在大学里学中文，说以后想去北京留学。 | Cucunya belajar bahasa Mandarin di universitas, dan bilang ingin kuliah di Beijing nanti.
 老人说：“我爷爷那一代人回不去，我这一代人不敢说，到了孙子这一代，终于可以大大方方地{de}去了。” | Orang tua itu berkata, "Generasi kakekku tidak bisa kembali, generasiku tidak berani bicara, dan sampai generasi cucuku, akhirnya bisa pergi dengan leluasa."
@@ -5244,7 +5244,7 @@
 ! 产地 | chǎndì | daerah asal
 
 公司里的人对怎么处理这件事，意见不一样。 | Orang-orang di perusahaan berbeda pendapat tentang cara menangani hal ini.
-阿强主张先不说话，等过几天，大家就忘了。 | A Qiang berpendapat sebaiknya diam dulu; beberapa hari lagi orang-orang akan lupa.
+阿强主张先不说话，等过{guò}几天，大家就忘了。 | A Qiang berpendapat sebaiknya diam dulu; beberapa hari lagi orang-orang akan lupa.
 高会计却不赞同：“这样做，顾客会觉得我们心里有鬼。” | Tetapi Akuntan Gao tidak setuju, "Kalau begitu, pelanggan akan mengira kita menyembunyikan sesuatu."
 小周的思路是，把两个村子的照片、海拔、土的情况都放到网上，让大家自己去比较。 | Pemikiran Xiao Zhou adalah memasang foto kedua desa, ketinggian, dan kondisi tanahnya di internet, agar orang-orang bisa membandingkan sendiri.
 大文听取了每个人的意见，最后决定：不躲，也不只是解释，而是把所有的事情都透露出来。 | Da Wen mendengarkan pendapat setiap orang, lalu akhirnya memutuskan: tidak bersembunyi, juga tidak sekadar menjelaskan, melainkan mengungkapkan semua hal.

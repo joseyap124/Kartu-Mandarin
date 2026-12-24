@@ -2,21 +2,22 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { clausesOf, linesOf, piecesOf } from '../web/lib/lesson.js';
+import { examplesOf, linesOf, piecesOf } from '../web/lib/lesson.js';
 import { shortMeaning } from '../web/lib/placement.js';
 import { chunksOf } from '../web/lib/sentence.js';
 import { URL, device, fakeDrive, fakeEar, noOverflow, open, question, seed, shot, state, stubSpeech, sync, textIs } from './helpers.js';
 
 const read = (f) => JSON.parse(readFileSync(new globalThis.URL(`../web/${f}`, import.meta.url), 'utf8'));
-const LESSONS = read('lessons.json');
+const HSK1 = read('lessons-1.json');
+const LESSONS = [...HSK1, ...read('lessons-2.json'), ...read('lessons-3.json')];
 const STORIES = read('readings.json');
-/** What the screens of a chapter ask about: its cards, its story, and every sentence of it. */
+/** What the screens of a chapter ask about: its cards, its story, and the sentences of the story and of the cards. */
 function chapter(id) {
   const ch = LESSONS.find((c) => c.id === id);
   const story = STORIES.find((p) => p.id === ch.r);
   const lines = linesOf(story, ch.who);
-  const pieces = piecesOf(lines);
-  return { ch, story, lines, cards: read(`decks/hsk/${id}.json`).cards, sentences: [...pieces, ...clausesOf(pieces)] };
+  const { cards } = read(`decks/hsk/${id}.json`);
+  return { ch, story, lines, cards, sentences: [...piecesOf(lines, ch.lv), ...examplesOf(cards)] };
 }
 const go = (page, hash) => page.evaluate((h) => { location.hash = h; }, hash);
 const primary = (page) => page.locator('#app .btn.primary');
@@ -87,7 +88,7 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     assert.equal(await page.locator('#pathrow').count(), 0);
     await page.locator('a.xtile[href="#bab/1"]').click();
     await page.waitForSelector('.path');
-    assert.equal(await page.locator('.path > li').count(), LESSONS.length);
+    assert.equal(await page.locator('.path > li').count(), HSK1.length);
     assert.match(await page.locator('.psum').innerText(), /0 dari 19 bab selesai/);
     assert.equal(await primary(page).count(), 1);
     assert.match(await page.locator('.path .cur').innerText(), /Salam & Ungkapan[^]*Mulai: Kata baru/);
@@ -319,6 +320,34 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     await page.close();
   });
 
+  test('each level has its own list of chapters, and the one looked at last opens again', async () => {
+    const { page, errors } = await open();
+    await stubSpeech(page);
+    await go(page, '#bab/1');
+    await page.waitForSelector('.path');
+    const chips = page.locator('.levels .chip');
+    assert.deepEqual(await chips.allInnerTexts(), ['HSK 1', 'HSK 2', 'HSK 3']);
+    await chips.nth(1).click();
+    await textIs(page, '.psum', /0 dari 15 bab selesai/);
+    assert.equal(await page.locator('.levels [aria-current="page"]').innerText(), 'HSK 2');
+    assert.equal(await primary(page).count(), 1);
+    await noOverflow(page);
+    await page.locator('.path > li').nth(4).locator('.chap').click();
+    await page.waitForSelector('.psteps');
+    assert.match(await page.locator('header.top h1').innerText(), /^HSK 2 · Bab 5/i);
+    assert.equal(await page.locator('header.top a.icon').first().getAttribute('href'), '#bab/2');
+    await go(page, '#');
+    await page.locator('a.xtile[href="#bab/2"]').click();
+    await textIs(page, '.psum', /15 bab/);
+    // A chapter begun in a level makes that level the one to go on with.
+    await go(page, '#langkah/hsk3-02-kata');
+    await page.waitForSelector('#sure');
+    await go(page, '#');
+    await textIs(page, '#pathrow', /HSK 3/);
+    assert.deepEqual(errors, []);
+    await page.close();
+  });
+
   test('the chapter to go on with: on the home page, on another device after syncing, and gone after the last one', async () => {
     const drive = fakeDrive();
     const [a, b] = await Promise.all([device(drive), device(drive)]);
@@ -333,12 +362,19 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     assert.deepEqual((await state(b)).path, { 'hsk1-07': { w: 3, c: 1, at: old } });
     await go(b, '#');
     await textIs(b, '#pathrow', /Bab 7/);
-    await seed(b, (S) => { for (const c of LESSONS) S.path[c.id] = { t: 90, d: old, at: old }; });
-    await b.waitForFunction(() => !document.querySelector('#pathrow'));
-    await b.locator('a.xtile[href="#bab/1"]').click();
-    await b.waitForSelector('.path');
-    assert.match(await b.locator('.psum').innerText(), /19 dari 19 bab selesai/);
+    // All of HSK 1 is finished: HSK 2 is next. After the last level there is nothing to go on with.
+    const finish = (list) => seed(b, (S) => { for (const c of list) S.path[c.id] = { t: 90, d: old, at: old }; });
+    await finish(HSK1);
+    await textIs(b, '#pathrow', /HSK 2\s+Bab 1: [^]*Kata baru/);
+    await go(b, '#bab/1');
+    await textIs(b, '.psum', /19 dari 19 bab selesai/);
     assert.equal(await primary(b).count(), 0);
+    await b.locator('.path > li').last().locator('.chap').click();
+    await b.waitForSelector('.psteps');
+    assert.equal(await primary(b).innerText(), 'Lanjut ke HSK 2');
+    await finish(LESSONS);
+    await b.waitForFunction(() => !document.querySelector('#pathrow'));
+    assert.equal(await b.locator('a.xtile[href^="#bab/"]').count(), 1);
     assert.deepEqual([...a.errors, ...b.errors], []);
     await Promise.all([a.context().close(), b.context().close()]);
   });

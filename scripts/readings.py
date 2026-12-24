@@ -36,6 +36,13 @@ PUNCT = {'。': '.', '，': ',', '？': '?', '！': '!', '：': ':', '；': ';',
 # pypinyin often guesses these wrong (游得很快 → dé, 很长时间 → zhǎng); use the common reading and
 # mark the exceptions in the source with braces, e.g. 吃惊地{de}, 长{zhǎng}大.
 DE_BEFORE = set('我 你 他 她 它 我们 你们 他们 她们 咱们 大家 都 还 就 也 又 可 只 总 才 先 那 那么 所以 而且 最后 没有 没 不 一定 必须 恐怕 今天 明天 现在 马上 还是 是 总是'.split())
+# 过 is the particle guo after these words (去过, 吃过饭了) and the verb guò after those, where it means past, over or
+# to spend (接过钥匙, 都过不去, 怎么过生日), as it is at the start of a clause. After any other word it needs a mark.
+GUO_AFTER = set('去 来 看 听 说 学 吃 喝 见 读 问 做 写 想 用 坐 住 停 赢 唱 拍 买 教 当 找 试 穿 打 玩 下 讲 修 败 杀 骗 握 有 怪 煎 疼 答应 离开 发生 检测 工作 寂寞 到 进 出 变 烧 泡 戴 起来 回来'.split())
+GUO4_AFTER = set('走 跑 冲 挤 翻 划 接 转 抢 我 你 他 她 我们 你们 他们 也 都 再 先 要 能 会 刚 怎么 一起 好好 安心 现在 以后 可是 因为 上 里 月 日子 北京 雅加达 山山 迪拉 位 只 车 客车'.split())
+# 不 between one of these verbs and one of these results is "cannot" and has no tone: 听不懂 tīng bu dǒng, 上不去 shàng bu qù.
+CANNOT = (set('听 看 吃 找 说 买 卖 睡 想 站 走 跑 坐 起 进 出 上 下 回 过 拿 做 写 学 记 忘 离 分 放 跟 用 停 合 忍 止 张 打 开 关 比 摆 到 动 去 来 差 错 结 抓 收 折 弹 骑 逃 叫 显 闲 联系 承受 控制 说明 说服 支撑 负担'.split()),
+          set('上 下 了 住 出 到 动 开 掉 完 懂 见 清 清楚 起 着 来 去 好 出来 起来 下来 进来 回来 过来 出去 上去 下去 进去 回去 过去'.split()))
 PREFER = {'得': 'de', '长': 'cháng', '地方': 'dìfang', '地': 'dì', '谁': 'shéi'}
 
 
@@ -70,6 +77,7 @@ def segment(text, gl):
         while n > 1 and not (all(HAN.match(c) for c in text[i:i + n]) and has(text[i:i + n])): n -= 1
         # Longest match is wrong here: 有时+间 → 有 时间, 十分+钟 → 十 分钟, 不同+意 → 不 同意.
         if (text[i:i + n], text[i + n:i + n + 1]) in SPLIT_BEFORE: n = 1
+        if text[i:i + n] == '不见' and out and out[-1] in ('看', '听'): n = 1  # 看不见 (cannot see), not 不见 (gone)
         out.append(text[i:i + n]); i += n
     return out
 
@@ -153,6 +161,12 @@ def tokens(zh, gl, report):
         prev = out[k - 1][0] if k else '。'
         if not HAN.match(prev[0]) or prev in DE_BEFORE:
             report.setdefault('dei', []).append(''.join(t[0] for t in out[max(0, k - 3):k + 3]))
+    for k, (w, p) in enumerate(out):
+        if w != '过' or k in fixed: continue
+        prev = out[k - 1][0] if k else '。'
+        out[k][1] = 'guo' if prev in GUO_AFTER else 'guò'
+        if HAN.match(prev[0]) and prev not in GUO_AFTER | GUO4_AFTER:
+            report.setdefault('guo', []).append(''.join(t[0] for t in out[max(0, k - 3):k + 3]))
     # 要不要 comes apart as 要 + 不要: the same question as 去不去 below, with the same toneless bu.
     for k, (w, p) in enumerate(out):
         if k and w[0] == '不' and w[1:] == out[k - 1][0]: out[k][1] = 'bu' + p[2:]
@@ -166,6 +180,9 @@ def tokens(zh, gl, report):
         # Between a repeated word both lose their tone (去不去, 看一看), but not in 一个一个 or 一动不动.
         if prev and prev == out[k + 1][0] and (k < 2 or out[k - 2][0] != '一'):
             out[k][1] = 'bu' if w == '不' else 'yi'; continue
+        # The same question with a longer word (下不下雨), and "cannot": 听不懂, 看不见.
+        if w == '不' and prev and (prev != out[k + 1][0] and out[k + 1][0].startswith(prev) or prev != out[k + 1][0] and prev in CANNOT[0] and out[k + 1][0] in CANNOT[1]):
+            out[k][1] = 'bu'; continue
         if w == '不' and t == [4]: out[k][1] = 'bú'
         if w == '一' and not re.search(r'[第十零期]$', prev) and out[k + 1][0][0] not in '月号日年点十':
             out[k][1] = 'yí' if t == [4] or nxt == 'ge' else 'yì' if t and t[0] in (1, 2, 3) else 'yī'
@@ -206,6 +223,7 @@ def main():
             if report['unknown']: print('   TIDAK DI KAMUS:', ' '.join(sorted(report['unknown']))); problems += 1
             if report.get('di'): print('   地 de/dì? tandai 地{de} atau 地{dì}:', ' | '.join(report['di'])); problems += 1
             if report.get('dei'): print('   得 děi/dé? tandai 得{děi}, 得{dé} atau 得{de}:', ' | '.join(report['dei'])); problems += 1
+            if report.get('guo'): print('   过 guo/guò? tandai 过{guo} atau 过{guò}:', ' | '.join(report['guo'])); problems += 1
             if '-v' in sys.argv:
                 for x in report['poly']: print('   ', x)
             if len(ps['q']) < 2: print('   KURANG SOAL'); problems += 1

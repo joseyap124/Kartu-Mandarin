@@ -1,15 +1,17 @@
 // Learning a chapter ("Belajar per bab"): its five steps, how far someone is, and what each step
 // asks. Pure functions, tested in test/lesson.test.js; the screens are in app.js. The content comes
-// from lessons.json (scripts/bab.py), the story from readings.json and the words from the chapter's set.
+// from lessons-1.json … (scripts/bab.py), the story from readings.json, and the words, each with an
+// example sentence, from the chapter's set.
 //
 // Saved per chapter in S.path['hsk1-03'], numbers only, so that two devices merge by the larger one:
-//   w      parts of the words finished       c, g, k   story, grammar, sentences finished (1)
-//   t      best score of the test, percent   d         when the test was passed
-//   at     last time a step was finished
+//   w, c    parts of the words, of the story finished     g, k   grammar, sentences finished (1)
+//   cr, cn  a story in parts: answers right, asked        t      best score of the test, percent
+//   d       when the test was passed                      at     last time a step was finished
 import { cardChoices } from './answer.js';
 import { listenChoices } from './drill.js';
 import { optionsFor } from './grammar.js';
 import { meaningChoices } from './listen.js';
+import { syllables } from './pinyin.js';
 import { shortMeaning } from './placement.js';
 import { hanziOnly, isPerson, isWord, knowNames, tileCount } from './sentence.js';
 
@@ -46,13 +48,16 @@ export function nextPart(parts, w = 0) {
   return from(w) >= 0 ? from(w) : from(0);
 }
 
+/** In how many parts the story of a chapter is read. */
+export const storyParts = (ch) => (ch.c ? ch.c.length : 1);
+
 /**
  * For each of STEPS whether it is finished. `cards`: the words in the learner's set (none when it was
  * deleted), `read`: the story's questions were answered. Words known from another mode count too.
  */
 export function stepsDone(ch, p = {}, cards = [], read = false) {
   const words = (p.w || 0) >= partCount(cards.length || ch.w) || (cards.length > 0 && cards.every(known));
-  return [words, Boolean(p.c || read), Boolean(p.g), Boolean(p.k), Boolean(p.d)];
+  return [words, read || (p.c || 0) >= storyParts(ch), Boolean(p.g), Boolean(p.k), Boolean(p.d)];
 }
 
 /** The chapter to go on with: the one last worked on, or the first unfinished one after it (then any). */
@@ -109,65 +114,99 @@ export function wordChoices(t, c, pool, rand = Math.random) {
 
 const cap = (words) => words.map((w, k) => (k ? w : [w[0], w[1].charAt(0).toUpperCase() + w[1].slice(1)]));
 
+/** What is said in a line with one quote at its end, 妈妈说：“好。”, without the marks; null when it is written in another way. */
+function quoted(zh, words, tr) {
+  const q = words.findIndex((w) => w[0].includes('“'));
+  const [before, mean, more] = tr.split(/"(?=.)/);
+  const say = words.slice(q + 1).map((w) => [w[0].replace('”', ''), w[1].replace('”', '')]).filter((w) => w[0]);
+  const text = say.map((w) => w[0]).join('');
+  if (q < 0 || !mean || more !== undefined || !zh.endsWith(`“${text}”`)) return null;
+  return { zh: text, words: cap(say), tr: mean.replace('"', '').trim(), before: before.trim() };
+}
+
 /**
- * The story line by line: { zh, words, tr }. In a quote these are the words spoken, `who` is
- * { name, hz }, and `lead` holds what stands before the quote when it says more than "she says".
+ * The story line by line: { zh, words, tr }. With a speaker in `who`, { name, hz }, these are only the words
+ * spoken, and `lead` holds what stands before the quote when it says more than "she says". Without one the line
+ * stays whole and `said` is what is spoken in it. `para` marks the start of a new paragraph.
  */
 export function linesOf(story, who = {}) {
   knowNames(Object.entries(story.gl || {}).filter(([, v]) => /^\p{Lu}/u.test(v[0])).map(([h]) => h));
+  const starts = new Set();
+  story.ps.reduce((k, para) => { starts.add(k); return k + para.length; }, 0);
   return story.ps.flat().map(([zh, words, tr], k) => {
-    const q = words.findIndex((w) => w[0].includes('“'));
-    const m = String(tr).match(/^([^"]*)"(.+)"$/);
-    if (!who[k] || q < 0 || !m) return { zh, words, tr };
-    const end = (w) => [w[0].replace('”', ''), w[1].replace('”', '')];
-    const say = words.slice(q + 1);
+    const para = k > 0 && starts.has(k);
+    const said = zh.includes('“') ? quoted(zh, words, tr) : null;
+    if (!who[k] || !said) return { zh, words, tr, para, said };
     const [name, hz, lead] = who[k];
     const before = zh.split('“')[0];
+    const { before: meaning, ...line } = said;
     return {
-      zh: zh.slice(before.length + 1).replace('”', ''),
-      words: cap([...say.slice(0, -1), end(say[say.length - 1])].filter((w) => w[0])),
-      tr: m[2],
-      who: { name, hz },
-      ...(lead ? { lead: { zh: before, words: [...words.slice(0, q), ['：', ':']], tr: m[1].trim().replace(/,$/, ':') } } : {}),
+      ...line, para, who: { name, hz },
+      ...(lead ? { lead: { zh: before, words: [...words.slice(0, words.findIndex((w) => w[0].includes('“'))), ['：', ':']], tr: meaning.replace(/,$/, ':') } } : {}),
     };
   });
 }
 
-/** Every sentence on its own: [{ zh, words, tr, quote, n }]. A line whose translation is cut differently stays whole. */
-export function piecesOf(lines) {
+/** Part `k` of the story: its lines, and the questions asked after it; `at` is the line that answers one (in a story in parts). */
+export function storyPart(ch, story, lines, k) {
+  if (!ch.c) return { lines, qs: story.q };
+  const from = ch.c.slice(0, k).reduce((sum, n) => sum + n, 0);
+  return { lines: lines.slice(from, from + ch.c[k]), qs: ch.cq[k].map(([q, at]) => ({ ...(typeof q === 'number' ? story.q[q] : q), at: lines[at] })) };
+}
+
+/**
+ * The sentences of a story on their own: [{ zh, words, tr, quote, n }]. A line of several sentences is cut when its
+ * translation is cut in the same way; in the long stories (HSK 4–6), translated more freely, only lines of one sentence count.
+ */
+export function piecesOf(lines, lv = 1) {
   const out = [];
   const seen = new Set();
   for (const l of lines) {
+    const s = l.said || l;
+    if (/[“”]/.test(s.zh) || /"/.test(s.tr)) continue; // a quote that goes on, or words after it
     const cut = [[]];
-    for (const w of l.words) {
+    for (const w of s.words) {
       cut[cut.length - 1].push(w);
       if (/[。！？]/.test(w[0])) cut.push([]);
     }
     const zh = cut.filter((c) => c.length);
-    const tr = (l.tr.match(/[^.!?]+[.!?]+/g) || [l.tr]).map((x) => x.trim());
-    const list = zh.length === tr.length ? zh.map((words, k) => [words, tr[k]]) : [[l.words, l.tr]];
+    const tr = (s.tr.match(/[^.!?]+[.!?]+/g) || [s.tr]).map((x) => x.trim());
+    const list = zh.length === tr.length && (lv < 4 || zh.length === 1) ? zh.map((words, k) => [words, tr[k]]) : lv < 4 ? [[s.words, s.tr]] : [];
     for (const [words, t] of list) {
       const text = words.map((w) => w[0]).join('');
-      if (!seen.has(text)) out.push({ zh: text, words: cap(words), tr: t, quote: Boolean(l.who), n: out.length });
+      if (!seen.has(text)) out.push({ zh: text, words: cap(words), tr: t, quote: Boolean(l.who || l.said), n: out.length });
       seen.add(text);
     }
   }
   return out;
 }
 
-/** The clauses that can stand alone (今天很冷，… → 今天很冷。), for stories whose sentences are too long. `n` is their sentence. */
-export function clausesOf(pieces) {
-  return pieces.flatMap((s) => {
-    const cut = [[]];
-    for (const w of s.words) { if (w[0] === '，') cut.push([]); else cut[cut.length - 1].push(w); }
-    const tr = s.tr.replace(/[.!?]+$/, '').split(/,\s+/);
-    if (cut.length < 2 || cut.length !== tr.length) return [];
-    return cut.map((words, k) => {
-      const whole = k < cut.length - 1 ? [...words, ['。', '.']] : words;
-      const mark = whole[whole.length - 1][1];
-      return { zh: whole.map((w) => w[0]).join(''), words: cap(whole), tr: tr[k].charAt(0).toUpperCase() + tr[k].slice(1) + mark, quote: s.quote, n: s.n };
-    }).filter((c) => count(c) >= 4 && isPerson(c.words[0][0]) && !/时候。$/.test(c.zh));
-  });
+const HAN = /\p{Script=Han}/u;
+/**
+ * The example sentences of cards ("汉字。 Pinyin. — Arti.") in the shape of piecesOf(), cut into words as their
+ * pinyin is written. An example in another shape, one the learner wrote, is left out.
+ */
+export function examplesOf(cards) {
+  const out = [];
+  for (const c of cards) {
+    const [, zh, py, tr] = String(c.ex || '').match(/^(\S+) ([^—]+) — (.+)$/u) || [];
+    if (!zh || out.some((s) => s.zh === zh)) continue;
+    const chars = [...zh]; const words = [];
+    let i = 0;
+    const marks = () => { while (i < chars.length && !HAN.test(chars[i])) words.push([chars[i++], '']); };
+    for (const t of py.split(/\s+/)) {
+      const p = t.replace(/^[^\p{L}]+|[^\p{L}]+$/gu, '');
+      if (!p) continue;
+      marks();
+      let n = syllables(p).length;
+      if (p.endsWith('r') && chars[i + n] === '儿') n++;
+      words.push([chars.slice(i, i + n).join(''), p]);
+      i += n;
+    }
+    marks();
+    if (i === chars.length && words.every(([w, p]) => !p || [...w].every((x) => HAN.test(x)))) out.push({ zh, words, tr, quote: false, n: `x${out.length}` });
+  }
+  return out;
 }
 
 // ---------- sentences and the test ----------
@@ -181,47 +220,60 @@ const calls = ({ words }) => {
 };
 /** Sentences to build from tiles: 3 to 9 tiles, at most one comma, and an order that is not a guess. */
 export const buildable = (pieces) => pieces.filter((s) => size(s) >= 3 && size(s) <= 9 && s.zh.split('，').length <= 2
-  && !/[、：；]/.test(s.zh) && !calls(s));
+  && !/[、：；…]/.test(s.zh) && !calls(s));
 
-/** Up to `n` of `list`, no two from the same sentence of the story and none from those in `used` as long as that is possible. */
-function pick(list, n, used) {
+/** Takes up to `n` sentences from the lists, the first list first; none that was taken before (`used`). */
+function take(lists, n, used) {
   const out = [];
-  for (const strict of [true, false]) {
-    for (const s of list) {
-      if (out.length === n) return out;
-      if (out.includes(s) || out.some((o) => o.n === s.n) || (strict && used.has(s.n))) continue;
-      out.push(s);
-    }
+  for (const s of lists.flat()) {
+    if (out.length === n) break;
+    if (used.has(s.zh)) continue;
+    used.add(s.zh);
+    out.push(s);
   }
   return out;
 }
 
-/** The sentence step: up to five sentences to build, short ones first, and three short ones to say. */
-export function sentencePlan(pieces, rand = Math.random) {
-  const parts = clausesOf(pieces);
+/**
+ * The sentence step: five sentences to build, short ones first, and three to say. They come from the story
+ * (`pieces`) and from the examples of the chapter's words.
+ */
+export function sentencePlan(ch, { pieces, examples = [] }, rand = Math.random) {
   const used = new Set();
-  const build = pick([...mixed(buildable(pieces), rand), ...mixed(buildable(parts), rand)], 5, used).sort((a, b) => size(a) - size(b));
-  for (const s of build) used.add(s.n);
-  const short = (list) => mixed(list.filter((s) => count(s) >= 2 && count(s) <= 10), rand).sort((a, b) => b.quote - a.quote);
-  const say = pick([...short(pieces), ...short(parts)], 3, used).sort((a, b) => count(a) - count(b));
-  return { build, say };
+  const [story, words] = [pieces, examples].map((list) => mixed(buildable(list), rand));
+  const build = [...take([story], 3, used), ...take([words, story], 2, used)];
+  build.push(...take([story, words], 5 - build.length, used));
+  const short = (list) => mixed(list.filter((s) => count(s) >= 2 && count(s) <= (ch.lv > 3 ? 14 : 10)), rand).sort((a, b) => b.quote - a.quote);
+  const say = take([short(pieces), short(examples)], 3, used);
+  return { build: build.sort((a, b) => size(a) - size(b)), say: say.sort((a, b) => count(a) - count(b)) };
 }
 
+/** A question about what `s` means, by ear. The wrong meanings are those of other sentences of the chapter. */
+export const hearing = (s, pool, rand = Math.random) => ({ t: 'simak', s, ...meaningChoices(s, pool, 4, rand) });
+/** Sentences good to understand by ear: neither a single word nor a whole paragraph. */
+export const hearable = (pieces) => pieces.filter((s) => count(s) >= 4 && count(s) <= 24);
+
 /**
- * The questions of the test: words (4 to 6, by how many the chapter has), a gap for up to three
- * grammar points, two sentences to understand by ear and two to build. Nothing is asked twice.
+ * The questions of the test: words (4 to 8, by how many the chapter has), a gap for up to three grammar
+ * points, two sentences to understand by ear and two to build, one of each from the story and one from the
+ * examples of the words. Nothing is asked twice.
  */
-export function testPlan(ch, { cards, pool = cards, pieces }, rand = Math.random) {
+export function testPlan(ch, { cards, pool = cards, pieces, examples = [] }, rand = Math.random) {
   const kinds = mixed(['arti', 'hanzi', 'suara'], rand);
-  const words = mixed(cards, rand).slice(0, cards.length > 20 ? 6 : cards.length > 9 ? 5 : 4)
+  const n = cards.length;
+  const words = mixed(cards, rand).slice(0, n > 30 ? 8 : n > 20 ? 6 : n > 9 ? 5 : 4)
     .map((c, k) => { const t = kinds[k % 3]; return { t, c, opts: wordChoices(t, c, pool, rand) }; });
   const gaps = mixed(ch.g, rand).slice(0, 3).map((g) => {
     const ex = g.x[Math.floor(rand() * g.x.length)];
     return { t: 'isi', p: g.p, ex, opts: optionsFor(ex, { x: [] }, rand) };
   });
-  const parts = clausesOf(pieces);
-  const build = pick([...mixed(buildable(pieces).filter((s) => size(s) >= 4), rand), ...mixed(buildable(parts), rand)], 2, new Set());
-  const hear = pick(mixed(pieces.filter((s) => count(s) >= 4), rand), 2, new Set(build.map((s) => s.n)))
-    .map((s) => ({ t: 'simak', s, ...meaningChoices(s, pieces, 4, rand) }));
+  const used = new Set();
+  const two = (fit) => {
+    const [story, more] = [pieces, examples].map((list) => mixed(fit(list), rand));
+    const got = [...take([story], 1, used), ...take([more], 1, used)];
+    return [...got, ...take([story, more], 2 - got.length, used)];
+  };
+  const build = two((list) => buildable(list).filter((s) => size(s) >= 4));
+  const hear = two(hearable).map((s) => hearing(s, [...pieces, ...examples], rand));
   return [...words, ...gaps, ...hear, ...build.map((s) => ({ t: 'susun', s }))];
 }

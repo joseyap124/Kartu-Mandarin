@@ -3,7 +3,7 @@
 // options are distinct, and every official item of a level that has points is covered.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { buildQuiz, gapWords, optionsFor } from '../web/lib/grammar.js';
 
 const g = JSON.parse(readFileSync(new URL('../web/grammar.json', import.meta.url), 'utf8'));
@@ -74,7 +74,8 @@ test('celah: kata kunci berurutan menjadi satu celah', () => {
 });
 
 test('celah: sebanyak bagian jawabannya (太…了 mengisi dua), juga di soal per bab', () => {
-  const lessons = JSON.parse(readFileSync(new URL('../web/lessons.json', import.meta.url), 'utf8'));
+  const web = new URL('../web/', import.meta.url);
+  const lessons = readdirSync(web).filter((f) => /^lessons-\d\.json$/.test(f)).flatMap((f) => JSON.parse(readFileSync(new URL(f, web), 'utf8')));
   const all = [...g.pts.flatMap((p) => p.ex), ...lessons.flatMap((c) => c.g.flatMap((x) => x.x))];
   let two = 0;
   for (const ex of all) {

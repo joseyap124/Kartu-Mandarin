@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds web/lessons.json ("Belajar per bab") from scripts/bab/hsk*.txt.
+"""Builds web/lessons-1.json … lessons-6.json ("Belajar per bab") from scripts/bab/hsk*.txt.
 
   python3 scripts/bab.py          # build + report problems (-v: also every choice between two readings)
   python3 scripts/bab.py --check  # same report, exit 1 on any problem, write nothing
@@ -14,7 +14,12 @@ Source format (one chapter per "@" block):
   > Pagi ini Ani …               the situation: one or two short sentences that do not give away the answers
                                  to the questions of the story
   : 2 安妮                        who says the quote in sentence 2 of the story, when it is not "安妮说：“…”"
-  : 6 先生 = penjual              the same, with another name for this chapter
+  : 6 先生 = penjual              the same, with another name for this chapter (HSK 1–3, whose stories are
+                                 shown as speech bubbles; the longer stories of HSK 4–6 stay plain text)
+  * 4 11 25                      long stories: the sentences that answer the questions of the reading, in their order
+  * 18 Mengapa …? | ya | bukan | bukan | bukan
+                                 a question of its own, answered in sentence 18, right answer first. A long story
+                                 is read in parts of about eleven sentences, and each part needs a question
   + g1-08 | 吧: mengajak          a grammar point (id in grammar.json) | key words: short title
   我们去医院看病[吧]。 | Ayo kita …  the words of the story that show it ([ ] marks them) and what they mean
   - Taruh 吧 di akhir kalimat …    explanation, one or two lines
@@ -23,8 +28,10 @@ Source format (one chapter per "@" block):
                                  first question: the right answer first, the others certainly wrong
   % 0 1                          examples of the point (counted from 0) asked as fill-in-the-gap questions
   你在家休息[吧]。 | Sebaiknya … | 和 | 也 | 很      or questions of its own, as in scripts/grammar
-Words above the level need to be in the glossary of one of the level's stories; '_' forces a word break and
-字{dú} sets a reading, as in scripts/readings.
+A point may come back in a later chapter, also in one of a higher level, with another sentence and other questions;
+without "-" and "=" lines it takes the explanation and the pattern of its first block. Every point of a level is
+used in one of its chapters. Words above the level need to be in the glossary of the grammar point or of the story
+(HSK 1–3: of any story of the level); '_' forces a word break and 字{dú} sets a reading, as in scripts/readings.
 """
 import json, re, sys
 from pathlib import Path
@@ -35,6 +42,7 @@ from grammar import build_example  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SAYS = '(?:说|问)'
+PART = 11  # sentences of a story read in one go
 
 
 def load(name):
@@ -56,7 +64,7 @@ def parse(path):
             hz, name = [x.strip() for x in rest.split('=')]
             names[hz] = name
         elif mark == '@':
-            cur = {'id': rest, 'sit': '', 'who': {}, 'g': [], 'ln': ln}
+            cur = {'id': rest, 'sit': '', 'who': {}, 'at': [], 'ask': [], 'g': [], 'ln': ln}
             chapters.append(cur); g = None
         elif cur is None:
             raise SystemExit(f'{path.name}:{ln}: baris sebelum @')
@@ -65,6 +73,12 @@ def parse(path):
         elif mark == ':':
             k, who = rest.split(' ', 1)
             cur['who'][int(k)] = [x.strip() for x in who.split('=')]
+        elif mark == '*' and '|' not in rest:
+            cur['at'] = [int(x) for x in rest.split()]
+        elif mark == '*':
+            k, q = rest.split(' ', 1)
+            q, *opts = [x.strip() for x in q.split('|')]
+            cur['ask'].append({'at': int(k), 'q': q, 'o': opts, 'ln': ln})
         elif mark == '+':
             pid, title = [x.strip() for x in rest.split('|')]
             w, t = [x.strip() for x in title.split(':', 1)]
@@ -107,26 +121,65 @@ def speakers(story, names, own, errs):
     return who
 
 
+def in_parts(sizes):
+    """Paragraphs of these sizes grouped into parts of about PART sentences, as even as possible: the size of each part."""
+    n = max(1, round(sum(sizes) / PART))
+    if n == 1 or len(sizes) <= n: return sizes if n > 1 else [sum(sizes)]
+    mean = sum(sizes) / n
+    best = {(0, 0): (0, [])}  # (paragraphs used, parts made) → cost, sizes
+    for k in range(1, n + 1):
+        for j in range(k, len(sizes) + 1):
+            tries = [(best[i, k - 1][0] + (sum(sizes[i:j]) - mean) ** 2, best[i, k - 1][1] + [sum(sizes[i:j])]) for i in range(k - 1, j) if (i, k - 1) in best]
+            if tries: best[j, k] = min(tries)
+    return best[len(sizes), n][1]
+
+
+def story_parts(c, story, errs, stats):
+    """The parts of a long story and what is asked after each: ([sentences], [[[question, sentence], …], …])."""
+    parts = in_parts([len(p) for p in story['ps']])
+    if len(parts) == 1 and not c['at'] and not c['ask']: return None
+    total = sum(parts)
+    if len(c['at']) != len(story['q']): errs.append(f"* menyebut {len(c['at'])} kalimat untuk {len(story['q'])} soal bacaan")
+    asked = [[k, at] for k, at in enumerate(c['at'])]
+    for q in c['ask']:
+        if len(q['o']) != 4 or len(set(q['o'])) != 4: errs.append(f"baris {q['ln']}: soal cerita perlu empat pilihan yang berbeda")
+        size = [len(o) for o in q['o']]
+        stats['qn'] += 1; stats['qlong'] += size[0] > max(size[1:]); stats['qshort'] += size[0] < min(size[1:])
+        asked.append([{'q': q['q'], 'o': q['o'], 'a': 0}, q['at']])
+    if any(not 1 <= at <= total for _, at in asked): errs.append('* menyebut kalimat yang tidak ada')
+    out, end = [], 0
+    for n in parts:
+        out.append([[q, at - 1] for q, at in sorted(asked, key=lambda x: x[1]) if end < at <= end + n])
+        if not out[-1]: errs.append(f'bagian {len(out)} (kalimat {end + 1}–{end + n}) belum punya soal')
+        end += n
+    return parts, out
+
+
 def main():
     check = '--check' in sys.argv
     stories = {s['bab']: s for s in load('readings.json') if s.get('bab')}
     points = {p['id']: p for p in load('grammar.json')['pts']}
     sets = {d['id']: d for d in load('decks/index.json')['decks']}
-    problems, out, stats = 0, [], {'n': 0, 'long': 0, 'short': 0}
+    problems, stats = 0, dict.fromkeys(('n', 'long', 'short', 'qn', 'qlong', 'qshort'), 0)
+    first, files = {}, {}  # the first block of each point, the chapters of each level
     for f in sorted((ROOT / 'scripts/bab').glob('hsk*.txt')):
         lv = int(f.stem[3:])
+        out = files[lv] = []
         names, chapters = parse(f)
         want = sorted(i for i in sets if i.startswith(f'hsk{lv}-'))
         if [c['id'] for c in chapters] != want:
             print(f'{f.name}: bab tidak lengkap atau tidak berurutan'); problems += 1
-        # Names and the few words above the level: the glossaries of all stories of this level.
-        gl = {h: v for i in want if i in stories for h, v in stories[i]['gl'].items()}
+        # Names and the few words above the level: the glossaries of all stories of this level, for the short ones.
+        every = {h: v for i in want if i in stories for h, v in stories[i]['gl'].items() if len(h) > 1 or h not in LEVEL}
         used = set()
         for c in chapters:
             errs, above, report = [], {}, {'poly': [], 'unknown': set()}
             story, deck = stories.get(c['id']), sets.get(c['id'])
             if not story or not deck: raise SystemExit(f"{f.name}:{c['ln']}: {c['id']} tidak punya cerita atau set")
             lines = [s for para in story['ps'] for s in para]
+            names_gl = {h: v for h, v in every.items() if v[0][0].isupper()}
+            gl = {h: v for g in c['g'] for h, v in points.get(g['p'], {'gl': {}})['gl'].items()}
+            gl.update({**(every if lv < 4 else names_gl), **story['gl']})
             if not c['sit'] or len(c['sit']) > 110 or len(re.findall(r'[.?!]', c['sit'])) > 2:
                 errs.append('situasi: satu atau dua kalimat, paling banyak 110 huruf')
 
@@ -138,8 +191,11 @@ def main():
             gs = []
             for g in c['g']:
                 at, p = f"baris {g['ln']}", points.get(g['p'])
-                if not p or p['lv'] != lv: errs.append(f"{at}: {g['p']} bukan pola HSK {lv}"); continue
+                if not p or p['lv'] > lv: errs.append(f"{at}: {g['p']} bukan pola HSK {lv} atau di bawahnya"); continue
                 used.add(g['p'])
+                old = first.setdefault(g['p'], g)
+                if old is not g and not g['n']: g['n'] = old['n']
+                if old is not g and not g['pat']: g['pat'] = old['pat']
                 if not g['line'] or not g['q'] or not g['pat'] or not 1 <= len(g['n']) <= 2: errs.append(f'{at}: belum lengkap'); continue
                 # The words of the story: they must be there, cut into the same words.
                 zh, toks, keys, spans = build_example(g['line'], gl, report)
@@ -151,6 +207,7 @@ def main():
                 if not any(have[i:i + len(cut)] == cut for i in range(len(have))): errs.append(f"{at}: kata atau pinyin berbeda dari cerita: {' '.join('/'.join(x) for x in cut)}")
                 q, opts = g['q']
                 if len(opts) != 3 or len(set(opts)) != 3: errs.append(f'{at}: soal perlu tiga pilihan yang berbeda')
+                if any(re.search(r'[_{}\[\]]', s) for s in (g['w'], g['t'], g['pat'], q, *g['n'], g['line']['tr'], *(e['tr'] for e in g['own']))): errs.append(f'{at}: tanda _ [ ] {{ }} di teks biasa')
                 size = [len(re.findall(HAN, bare(o))) for o in opts]
                 stats['n'] += 1; stats['long'] += size[0] > max(size[1:]); stats['short'] += size[0] < min(size[1:])
                 x = []
@@ -167,28 +224,34 @@ def main():
                 gs.append({'p': g['p'], 'w': g['w'], 't': g['t'], 'n': g['n'], 'pat': g['pat'], 's': k,
                            'ex': [zh, words_of(toks), g['line']['tr'], keys],
                            'q': [q, [[bare(o), words_of(tokens(o, gl, report))] for o in opts]], 'x': x})
-            who = speakers(story, names, c['who'], errs)
+            who = speakers(story, names, c['who'], errs) if lv < 4 else {}
+            parts = story_parts(c, story, errs, stats)
             print(f"{c['id']} {story['t']}: {' · '.join(g['w'] for g in gs)} ({len(gs) + sum(len(g['x']) for g in gs)} soal)")
             if above: errs.append('DI ATAS LEVEL: ' + ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items()))
             if report['unknown']: errs.append('TIDAK DI KAMUS: ' + ' '.join(sorted(report['unknown'])))
-            for key in ('di', 'dei'):
-                if report.get(key): errs.append('地 atau 得 belum ditandai: ' + ' | '.join(report[key]))
+            for key in ('di', 'dei', 'guo'):
+                if report.get(key): errs.append('地, 得 atau 过 belum ditandai: ' + ' | '.join(report[key]))
+            seen = [(g['p'], g['w']) for g in gs]
+            if len(set(seen)) < len(seen): errs.append('pola yang sama dua kali dalam satu bab')
             for e in errs: print('   ', e); problems += 1
             if '-v' in sys.argv:
                 for r in report['poly']: print('   ', r)
             out.append({'id': c['id'], 'lv': lv, 'n': int(c['id'].split('-')[1]), 't': re.sub(r'^.*?: ', '', deck['title']), 'w': deck['count'],
-                        'r': story['id'], 'rt': story['t'], 'ri': story['ti'], 'sit': c['sit'], 'who': who, 'g': gs})
+                        'r': story['id'], 'rt': story['t'], 'ri': story['ti'], 'sit': c['sit'], 'who': who, **({'c': parts[0], 'cq': parts[1]} if parts else {}), 'g': gs})
         miss = [i for i, p in points.items() if p['lv'] == lv and i not in used]
         if miss: print(f'HSK {lv}: pola yang belum dipakai:', ' '.join(miss)); problems += 1
     # The right answer must not stand out by its length.
-    for key in ('long', 'short'):
-        share = stats[key] / max(1, stats['n'])
-        print(f"jawaban benar satu-satunya yang ter{'panjang' if key == 'long' else 'pendek'}: {share:.0%}")
-        if share > .4: problems += 1
+    for q, what in (('', 'tata bahasa'), ('q', 'cerita')):
+        for key in ('long', 'short'):
+            share = stats[q + key] / max(1, stats[q + 'n'])
+            print(f"soal {what}: jawaban benar satu-satunya yang ter{'panjang' if key == 'long' else 'pendek'} {share:.0%}")
+            if share > .4: problems += 1
     if check: sys.exit(1 if problems else 0)
-    path = ROOT / 'web/lessons.json'
-    path.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
-    print(f'{len(out)} bab → {path.relative_to(ROOT)} ({path.stat().st_size // 1024} KB), {problems} masalah')
+    for lv, out in files.items():
+        path = ROOT / f'web/lessons-{lv}.json'
+        path.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
+        print(f'{len(out)} bab → {path.relative_to(ROOT)} ({path.stat().st_size // 1024} KB)')
+    print(f'{problems} masalah')
 
 
 if __name__ == '__main__':

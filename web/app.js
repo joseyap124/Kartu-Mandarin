@@ -26,7 +26,7 @@ import { buildMock, gradeMock, isRight, FORMAT as MOCK_FORMAT, SECTIONS, PASS_PC
 import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
 import { buildLevelMix, afterLevel, levelStep, shortMeaning, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
-import { STEPS, PASS as LESSON_PASS, currentChapter, known, linesOf, nextPart, noteStep, partCount, partsOf, piecesOf, sentencePlan as sentenceStep, stepsDone, storyOrder, testPlan, wordChoices, wordPlan } from './lib/lesson.js';
+import { STEPS, PASS as LESSON_PASS, currentChapter, examplesOf, hearable, hearing, known, linesOf, nextPart, noteStep, partCount, partsOf, piecesOf, sentencePlan as sentenceStep, stepsDone, storyOrder, storyPart, storyParts, testPlan, wordChoices, wordPlan } from './lib/lesson.js';
 import { parseTemplates, recognize, strokeCheck } from './lib/hwr.js';
 import { RELEASES, newer, fromRelease, checkDue, isRelease } from './lib/update.js';
 
@@ -834,13 +834,13 @@ function homeView() {
       ${(() => { const n = hardDeck().cards.length; return n ? `<a class="hardrow" href="#deck/${HARD_ID}"><span class="fmark">错</span><span><b>${n} kata sering salah</b><small>Latih sampai ${HARD_CLEAR} kali benar berturut-turut</small></span>${icon('right')}</a>` : ''; })()}
       ${due + fresh ? `<a class="btn primary wide review-cta" href="#review/all">${due ? `Ulas ${due} kartu${fresh ? ` + ${fresh} kata baru` : ''}` : `Pelajari ${fresh} kata baru`}</a>` : ''}
     </section>
-    ${onPath() ? pathRow() : ''}
+    ${pathRow()}
     ${!S.decks.length ? `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Tambahkan set HSK dari Pustaka, buat set sendiri, atau tempelkan daftar kata dari Quizlet atau Knowt.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>`
       : `<h2 class="sec">${few ? 'Set saya' : 'Lanjutkan belajar'}</h2><div class="hscroll">${(few ? S.decks : pick).map(deckCard).join('')}</div>
         ${few ? '' : `<h2 class="sec">Folder <a href="#mine">Lihat semua (${S.decks.length})</a></h2><div class="folders">${folders}</div>`}`}
     <h2 class="sec">Jelajahi</h2>
     <div class="xgrid">
-      ${onPath() ? '' : explore('#bab/1', 'path', 'Belajar per bab', 'HSK 1: kata, cerita, tata bahasa, dan tes', ' wide')}
+      ${pathLevel() ? '' : explore(`#bab/${babLv()}`, 'path', 'Belajar per bab', `HSK 1–${PATH_TOP}: kata, cerita, tata bahasa, dan tes`, ' wide')}
       ${explore('#library', 'book', 'Pustaka', 'Set HSK 1–6 dan lainnya')}
       ${explore('#tb', 'learn', 'Tata bahasa', 'Pola kalimat per tingkat')}
       ${explore('#search', 'search', 'Kamus', 'Cari kata di semua set')}
@@ -849,8 +849,7 @@ function homeView() {
   </div>`;
   showUpdCard();
   showIosCard();
-  // Which chapter comes next is known once lessons.json is there.
-  if (onPath() && !LESSONS) loadLessons().then((all) => { if (all.length && $('#pathrow')) { if (onPath()) $('#pathrow').outerHTML = pathRow(); else homeView(); } });
+  fillPathRow();
 }
 
 /** "Set saya": every set, one tab per folder (HSK 1, HSK 2, …, Buatan sendiri), like Quizlet's library. */
@@ -940,7 +939,7 @@ function deckView(d) {
       ${mode(`#tones/${d.id}`, 'tone', 'Nada', 'Menentukan nada 1–4')}
       ${mode(`#write/${d.id}`, 'pen', 'Tulis', 'Menulis hanzi, per goresan atau bebas')}
     </div>
-    ${inPath(d.src) ? `<a class="folder pathrow" href="#bab/${esc(d.src)}"><span class="fmark">${icon('path')}</span><span><b>Belajar per bab</b><small>Kata, cerita, tata bahasa, kalimat, dan tes bab ini</small></span>${icon('right')}</a>` : ''}
+    ${levelIn(d.src) ? `<a class="folder pathrow" href="#bab/${esc(d.src)}"><span class="fmark">${icon('path')}</span><span><b>Belajar per bab</b><small>Kata, cerita, tata bahasa, kalimat, dan tes bab ini</small></span>${icon('right')}</a>` : ''}
     <div id="babstory"></div>
     ${stars ? `<label class="switch" style="margin-top:8px"><input type="checkbox" id="only-star" ${d.onlyStar ? 'checked' : ''}> Pelajari kartu berbintang saja (${stars})</label>` : ''}
     <div class="sec"><div class="stats3">
@@ -3185,7 +3184,7 @@ function handwriting(box, on) {
 
 const PRACT_ROUND = 8;
 const practLv = (raw) => Math.min(6, Math.max(1, Number(raw) || S.set.practLv || 1));
-const levelChips = (lv, base) => [1, 2, 3, 4, 5, 6].map((l) => `<a class="chip" href="#${base}/${l}" ${(lv === l) ? 'aria-current="page"' : ''}>HSK ${l}</a>`).join('');
+const levelChips = (lv, base, last = 6) => [1, 2, 3, 4, 5, 6].slice(0, last).map((l) => `<a class="chip" href="#${base}/${l}" ${(lv === l) ? 'aria-current="page"' : ''}>HSK ${l}</a>`).join('');
 /** A sentence with pinyin over each word (no tap-to-look-up: it is the answer). */
 const sentHtml = (words) => `<span class="sent hz" lang="zh-CN">${words.map(([w, p]) => (isWord([w]) ? `<ruby>${esc(zh(w, p))}<rt><span>${esc(p)}</span></rt></ruby>` : esc(w))).join('')}</span>`;
 /** The right answer under a drill question: sentence, translation, listen and record. */
@@ -3315,7 +3314,7 @@ function askOrder(s, { head, mark, next }) {
       ${verdict ? '' : `<div class="bank">${tiles.map((t, k) => `<button type="button" class="wtile hz" data-k="${k}" ${picked.includes(k) ? 'disabled' : ''}>${esc(tileHz(t))}</button>`).join('')}</div>
       <div class="row"><button type="button" class="btn primary grow" id="check" ${full ? '' : 'disabled'}>Periksa</button>${canHear() ? `<button type="button" class="btn${listening ? ' recording' : ''}" id="speak" aria-pressed="${listening}" aria-label="${listening ? 'Berhenti mendengarkan' : 'Jawab dengan suara'}">${icon('mic')}</button>` : ''}<button type="button" class="btn ghost" id="idk">Tidak tahu</button></div>
       ${listening ? '<p class="muted" style="margin:8px 0 0">Mendengarkan… ucapkan kalimatnya dalam bahasa Mandarin.</p>' : heard ? `<p class="muted" style="margin:8px 0 0">Terdengar: <span class="hz" lang="zh-CN">${esc(heard)}</span>. Belum cocok. Coba ucapkan lagi, atau susun dengan ubin.</p>` : ''}`}
-      <div id="fb">${verdict ? `<div class="feedback ${verdict.ok ? 'ok' : 'bad'}">${verdict.own ? 'Dihitung benar atas penilaian Anda. Urutan di bacaan:' : verdict.ok ? (verdict.alt ? 'Benar! Urutan Anda juga tepat. Urutan di bacaan:' : 'Benar!') : 'Belum tepat. Urutan yang benar:'}</div>${sentAnswer(s)}
+      <div id="fb">${verdict ? `<div class="feedback ${verdict.ok ? 'ok' : 'bad'}">${verdict.own ? 'Dihitung benar atas penilaian Anda. Urutan aslinya:' : verdict.ok ? (verdict.alt ? 'Benar! Urutan Anda juga tepat. Urutan aslinya:' : 'Benar!') : 'Belum tepat. Urutan yang benar:'}</div>${sentAnswer(s)}
         ${!verdict.ok && others.length ? `<p class="muted" style="margin:8px 0 0">Juga benar: <span class="hz" lang="zh-CN">${others.map((o) => esc(zh(o))).join(' · ')}</span></p>` : ''}
         <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button>${!verdict.ok && verdict.tried ? '<button type="button" class="btn ghost" id="mine">Jawaban saya juga benar</button>' : ''}</div>` : ''}</div></div>`;
     $$('#stage .bank .wtile').forEach((b) => b.addEventListener('click', () => { picked.push(Number(b.dataset.k)); draw(); }));
@@ -4100,13 +4099,14 @@ function mockView(_, raw) {
 
 /* ---------- belajar per bab: a chapter in five steps (lib/lesson.js) ---------- */
 
-// web/lessons.json is built by scripts/bab.py: for each chapter the situation of its story, who speaks in
-// it, and the grammar it brings, with a short explanation and questions. The story is in readings.json, the
-// words are the cards of the chapter's set, and what is finished is kept in S.path.
-let LESSONS = null;
-async function loadLessons() {
-  if (!LESSONS) { try { const r = await fetch('lessons.json'); if (r.ok) LESSONS = await r.json(); } catch (e) { /* offline: tried again the next time */ } }
-  return LESSONS || [];
+// web/lessons-1.json … are built by scripts/bab.py: for each chapter of a level the situation of its story, who
+// speaks in it, and the grammar it brings, with a short explanation and questions. The story is in readings.json,
+// the words are the cards of the chapter's set, and what is finished is kept in S.path.
+const PATH_TOP = 3; // the levels that have chapters: HSK 1 to this one
+const LESSONS = {}; // level → its chapters, once they were loaded
+async function loadLessons(lv) {
+  if (!LESSONS[lv]) { try { const r = await fetch(`lessons-${lv}.json`); if (r.ok) LESSONS[lv] = await r.json(); } catch (e) { /* offline: tried again the next time */ } }
+  return LESSONS[lv] || [];
 }
 const STEP = { kata: ['Kata baru', 'cards'], cerita: ['Cerita', 'read'], tata: ['Tata bahasa', 'learn'], kalimat: ['Kalimat', 'mic'], tes: ['Tes bab', 'test'] };
 const LESSON_FAIL = '<p class="muted">Bab ini belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>';
@@ -4116,36 +4116,61 @@ const lessonSet = (ch) => S.decks.find((d) => d.src === ch.id);
 const lessonCards = (ch) => { const all = lessonSet(ch)?.cards || []; const own = all.filter((c) => c.src); return own.length ? own : all; };
 const lessonSteps = (ch) => stepsDone(ch, pathLog()[ch.id], lessonCards(ch), Boolean(readLog()[ch.r]));
 const lessonPassed = (ch) => Boolean(pathLog()[ch.id]?.d);
-/** Is this set of the library one of the chapters? So far those of HSK 1. */
-const inPath = (src) => /^hsk1-\d\d$/.test(src || '');
+/** The level of a chapter ("hsk3-05" → 3), or 0 when this is not one: a set of the library that has no chapter page, or of the learner. */
+const levelIn = (id) => { const lv = Number(/^hsk(\d)-\d\d$/.exec(id || '')?.[1]); return lv >= 1 && lv <= PATH_TOP ? lv : 0; };
+const babLv = (raw) => Math.min(PATH_TOP, Math.max(1, Number(raw) || S.set.babLv || 1));
 
-/** Whether the home page shows the chapter to go on with: for someone who learns HSK 1, until every chapter is finished. */
-const onPath = () => (Object.keys(pathLog()).length > 0 || S.decks.some((d) => inPath(d.src)))
-  && !(LESSONS && !currentChapter(LESSONS, pathLog()));
+/**
+ * The level someone learns chapter by chapter: that of the chapter last worked on, else of the set last used. The
+ * next one when all its chapters are finished; 0 when there is none, and the home page shows no chapter to go on with.
+ */
+function pathLevel() {
+  const log = pathLog();
+  const last = Object.keys(log).filter(levelIn).sort((a, b) => (log[b].at || 0) - (log[a].at || 0))[0]
+    || [...(S.recent || []).map(deckById), ...S.decks].find((d) => levelIn(d?.src))?.src;
+  let lv = levelIn(last);
+  while (lv && LESSONS[lv] && !currentChapter(LESSONS[lv], log)) lv = lv < PATH_TOP ? lv + 1 : 0;
+  return lv;
+}
 function pathRow() {
-  const ch = LESSONS && currentChapter(LESSONS, pathLog());
+  const lv = pathLevel();
+  if (!lv) return '';
+  const ch = LESSONS[lv] && currentChapter(LESSONS[lv], pathLog());
   const step = ch && STEPS[lessonSteps(ch).indexOf(false)];
-  return `<a class="folder pathrow" id="pathrow" href="#bab/1"><span class="cno now" aria-hidden="true">${ch ? ch.n : icon('path')}</span>
-    <span><b>Belajar per bab</b><small>${ch ? `Bab ${ch.n}: ${esc(ch.t)}${step ? ` · ${STEP[step][0]}` : ''}` : 'HSK 1: kata, cerita, tata bahasa, dan tes'}</small></span>${icon('right')}</a>`;
+  return `<a class="folder pathrow" id="pathrow" href="#bab/${lv}"><span class="cno now" aria-hidden="true">${ch ? ch.n : icon('path')}</span>
+    <span><b>Belajar per bab · HSK ${lv}</b><small>${ch ? `Bab ${ch.n}: ${esc(ch.t)}${step ? ` · ${STEP[step][0]}` : ''}` : 'Kata, cerita, tata bahasa, dan tes'}</small></span>${icon('right')}</a>`;
+}
+/** Which chapter comes next is known once the lessons of its level are there (of the next level too, when one is finished). */
+async function fillPathRow() {
+  const lv = pathLevel();
+  if (!lv || LESSONS[lv] || !(await loadLessons(lv)).length || !$('#pathrow')) return;
+  if (!pathLevel()) { homeView(); return; }
+  $('#pathrow').outerHTML = pathRow();
+  fillPathRow();
 }
 
-/** #bab/1 lists the chapters of HSK 1, #bab/hsk1-03 is the page of one chapter. */
+/** #bab/2 lists the chapters of HSK 2, #bab/hsk2-03 is the page of one chapter. */
 function babView(_, raw = '') {
   const here = location.hash;
-  const one = /^hsk\d-\d\d$/.test(raw);
+  const one = levelIn(raw);
+  const lv = one || babLv(raw);
+  if (S.set.babLv !== lv) { S.set.babLv = lv; saveQuiet(); }
   const draw = (all) => {
     const ch = one && all.find((c) => c.id === raw);
-    if (ch) chapterView(ch, all); else if (one) location.replace('#bab/1'); else pathView(all);
+    if (ch) chapterView(ch, all); else if (one) location.replace(`#bab/${lv}`); else pathView(all, lv);
   };
-  if (LESSONS) { draw(LESSONS); return; }
-  app.innerHTML = `${top('Belajar per bab', { kicker: 'HSK 1', back: one ? '#bab/1' : '#' })}<div class="page"><p class="muted">Memuat bab…</p></div>`;
-  loadLessons().then((all) => {
+  if (LESSONS[lv]) { draw(LESSONS[lv]); return; }
+  app.innerHTML = one ? `${top('Belajar per bab', { kicker: `HSK ${lv}`, back: `#bab/${lv}` })}<div class="page"><p class="muted">Memuat bab…</p></div>`
+    : `${pathTop(lv)}<p class="muted">Memuat bab…</p></div>`;
+  loadLessons(lv).then((all) => {
     if (location.hash !== here) return;
-    if (all.length) draw(all); else $('.page').innerHTML = LESSON_FAIL;
+    if (all.length) draw(all); else $('.page > .muted').outerHTML = LESSON_FAIL;
   });
 }
+const pathTop = (lv) => `${top('Belajar per bab', { kicker: 'Kata, cerita, dan tata bahasa per bab' })}<div class="page">
+    <div class="tools levels tabs" role="navigation" aria-label="Tingkat">${levelChips(lv, 'bab', PATH_TOP)}</div>`;
 
-function pathView(all) {
+function pathView(all, lv) {
   const now = currentChapter(all, pathLog());
   const passed = all.filter(lessonPassed).length;
   const learned = all.flatMap(lessonCards).filter(known).length;
@@ -4159,7 +4184,7 @@ function pathView(all) {
         ${n || cur ? `<div class="dots" role="img" aria-label="${n} dari ${STEPS.length} langkah selesai">${steps.map((x, k) => `<i class="${x ? 'ok' : cur && STEPS[k] === next ? 'now' : ''}"></i>`).join('')}</div>` : ''}
         ${cur ? `<a class="btn primary wide" href="#langkah/${ch.id}-${next}">${n ? 'Lanjutkan' : 'Mulai'}: ${STEP[next][0]}</a>` : ''}</div></li>`;
   };
-  app.innerHTML = `${top('Belajar per bab', { kicker: 'HSK 1' })}<div class="page">
+  app.innerHTML = `${pathTop(lv)}
     <p class="psum"><span><b>${passed} dari ${all.length} bab</b> selesai</span><span>${learned} kata dipelajari</span></p>
     <div class="progress"><i style="width:${(passed / all.length) * 100}%"></i></div>
     <ol class="path">${all.map(item).join('')}</ol></div>`;
@@ -4170,23 +4195,30 @@ function pathView(all) {
 
 const andList = (a) => (a.length < 3 ? a.join(' dan ') : `${a.slice(0, -1).join(', ')}, dan ${a[a.length - 1]}`);
 
+/** Where to go after a finished chapter: [address, label] of the next one, after the last of one that was left out, then of the next level. */
+function afterChapter(ch, all) {
+  const after = all[all.indexOf(ch) + 1] || all.find((c) => c !== ch && !lessonPassed(c));
+  return after ? [`#bab/${after.id}`, `Bab berikutnya: ${after.t}`] : ch.lv < PATH_TOP && [`#bab/${ch.lv + 1}`, `Lanjut ke HSK ${ch.lv + 1}`];
+}
+
 function chapterView(ch, all) {
   const p = pathLog()[ch.id] || {};
   const d = lessonSet(ch);
-  const words = lessonCards(ch).length || ch.w; const parts = partCount(words);
+  const words = lessonCards(ch).length || ch.w;
   const steps = lessonSteps(ch);
   const now = lessonPassed(ch) ? '' : STEPS[steps.indexOf(false)];
-  const after = all[all.indexOf(ch) + 1];
+  /** " · bagian 2 dari 4" while a step in parts is not finished. */
+  const inParts = (n, ready, done) => (n > 1 && !done ? ` · ${ready ? `bagian ${Math.min(ready + 1, n)} dari ${n}` : `${n} bagian`}` : '');
   const about = {
-    kata: `${words} kata${parts > 1 && !steps[0] ? ` · ${p.w ? `bagian ${Math.min(p.w + 1, parts)} dari ${parts}` : `${parts} bagian`}` : ''}`,
-    cerita: 'Dengar, baca, lalu jawab soal',
+    kata: `${words} kata${inParts(partCount(words), p.w, steps[0])}`,
+    cerita: `${storyParts(ch) > 1 ? 'Dengar dan baca' : 'Dengar, baca, lalu jawab soal'}${inParts(storyParts(ch), p.c, steps[1])}`,
     tata: `${andList(ch.g.map((g) => g.w))} dari cerita ini`,
     kalimat: 'Susun, lalu ucapkan',
     tes: p.t ? `Nilai terbaik ${p.t}%` : 'Kata, cerita, dan tata bahasa',
   };
-  const go = now ? [`#langkah/${ch.id}-${now}`, `${steps.some(Boolean) ? 'Lanjutkan' : 'Mulai'}: ${STEP[now][0]}`] : after && [`#bab/${after.id}`, `Bab berikutnya: ${after.t}`];
+  const go = now ? [`#langkah/${ch.id}-${now}`, `${steps.some(Boolean) ? 'Lanjutkan' : 'Mulai'}: ${STEP[now][0]}`] : afterChapter(ch, all);
   const chip = ([mode, ic, label]) => `<a class="chip" href="#${mode}/${esc(d.id)}">${icon(ic)} ${label}</a>`;
-  app.innerHTML = `${top(ch.t, { kicker: `HSK ${ch.lv} · Bab ${ch.n}`, back: '#bab/1' })}<div class="page">
+  app.innerHTML = `${top(ch.t, { kicker: `HSK ${ch.lv} · Bab ${ch.n}`, back: `#bab/${ch.lv}` })}<div class="page">
     <section class="scene"><span class="hz" lang="zh-CN">${esc(zh(ch.rt))}</span><b>${esc(ch.ri)}</b><p>${esc(ch.sit)}</p></section>
     <ol class="psteps">${STEPS.map((k, i) => `<li><a class="${k === now ? 'cur' : ''}" href="#langkah/${ch.id}-${k}"${k === now ? ' aria-current="step"' : ''}><span class="ic">${icon(STEP[k][1])}</span>
       <span><b>${STEP[k][0]}</b><small>${mixHz(about[k])}</small></span><span class="st">${steps[i] ? `${icon('check')}<span class="vh">Selesai</span>` : k === now ? 'Sekarang' : ''}</span></a></li>`).join('')}</ol>
@@ -4195,16 +4227,17 @@ function chapterView(ch, all) {
 }
 
 /**
- * What a step works with: the chapter, its story in lines and in sentences, and the cards of its set. With
- * `words` the set is added when it is not in the app yet, as the words are learned as its cards.
+ * What a step works with: the chapter, its story in lines and in sentences, the cards of its set and their
+ * examples. For the words and the test the set is added when it is not in the app yet, as its cards are learned.
  */
-async function openLesson(id, words) {
-  const [all, reads] = await Promise.all([loadLessons(), loadReadings()]);
+async function openLesson(id, step) {
+  const [all, reads] = await Promise.all([loadLessons(levelIn(id)), loadReadings()]);
   const ch = all.find((c) => c.id === id);
   const story = ch && reads.find((p) => p.id === ch.r);
   if (!story) return null;
-  if (words && !lessonSet(ch)) {
-    const e = [...S.library, ...(S.library.length ? [] : (await getJSON('index.json')).decks)].find((x) => x.id === id);
+  const entry = async () => [...S.library, ...(S.library.length ? [] : (await getJSON('index.json')).decks)].find((x) => x.id === id);
+  if ((step === 'kata' || step === 'tes') && !lessonSet(ch)) {
+    const e = await entry();
     const n = await addSet(e);
     if (n) { save(); wordsChanged(); toast(`${e.title} berhasil ditambahkan (${n} kartu).`); }
   }
@@ -4214,27 +4247,33 @@ async function openLesson(id, words) {
   if (lessonSet(ch)) markRecent(lessonSet(ch));
   const lines = linesOf(story, ch.who);
   const cards = lessonCards(ch);
+  // Sentences with the chapter's words are made without its set too.
+  const examples = examplesOf(cards.length || step !== 'kalimat' ? cards : (await fetchSet(await entry())).cards);
   // A short chapter takes wrong options from the chapters before it too.
-  const pool = cards.length >= 8 ? cards : [...cards, ...WORDS.filter((w) => inPath(w.deck) && w.deck < id)];
-  return { ch, all, story, lines, pieces: piecesOf(lines), cards, pool };
+  const pool = cards.length >= 8 ? cards : [...cards, ...WORDS.filter((w) => levelIn(w.deck) && w.deck < id)];
+  return { ch, all, story, lines, pieces: piecesOf(lines, ch.lv), examples, cards, pool };
 }
 
 /** #langkah/hsk1-03-kata: one step of a chapter, played screen by screen. */
 function langkahView(_, raw = '') {
   const here = location.hash;
   const [, id, step] = /^(hsk\d-\d\d)-(\w+)$/.exec(raw) || [];
-  if (!STEP[step]) { location.replace('#bab/1'); return; }
+  if (!STEP[step] || !levelIn(id)) { location.replace(`#bab/${babLv()}`); return; }
   app.innerHTML = `${top(STEP[step][0], { back: `#bab/${id}` })}<div class="page study"><div id="stage"><p class="muted">Memuat…</p></div></div>`;
-  openLesson(id, step === 'kata' || step === 'tes').catch(() => null).then((x) => {
+  openLesson(id, step).catch(() => null).then((x) => {
     if (location.hash !== here || !$('#stage')) return;
     if (!x) { $('#stage').innerHTML = LESSON_FAIL; return; }
-    $('header.top h1').innerHTML = `<small>${esc(`Bab ${x.ch.n} · ${x.ch.t}`)}</small>${STEP[step][0]}`;
+    stepTitle(x.ch, step);
     $('#stage').classList.toggle('nopy', S.set.readPy === false && ['cerita', 'tata'].includes(step));
     $('#stage').classList.toggle('notr', S.set.babTr === false);
     RUN[step](x);
   });
 }
 
+/** The header of a step: the chapter, the step, and which part of it. */
+function stepTitle(ch, step, k = 0, n = 1) {
+  $('header.top h1').innerHTML = `<small>${esc(`Bab ${ch.n} · ${ch.t}`)}</small>${STEP[step][0]}${n > 1 ? ` · bagian ${k + 1} dari ${n}` : ''}`;
+}
 /** Progress of a step: a piece for each screen, or a bar when there are many. */
 function stepHead(k, n) {
   const bar = `role="progressbar" aria-label="Kemajuan langkah ini" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${k}"`;
@@ -4317,6 +4356,7 @@ const RUN = {
     const start = (k) => {
       const cards = parts[k];
       const sure = new Set(); // "Sudah tahu"
+      stepTitle(ch, 'kata', k, parts.length);
       cards.forEach((c) => preloadSay(c.h, c.p));
       playStep({ ...x, sure }, wordPlan(cards), { again: () => true, done: (results) => {
         // From here on the words come back in Ulasan: tomorrow, or later when they were known and nothing was missed.
@@ -4330,15 +4370,30 @@ const RUN = {
     };
     start(over ? 0 : Math.max(0, nextPart(parts, pathLog()[ch.id]?.w)));
   },
+  /** The story; a long one in parts, each with its questions and one sentence to understand by ear. */
   cerita(x) {
-    const seen = lessonSteps(x.ch)[1]; // read before: every line at once
-    playStep(x, [{ t: 'baca', n: x.lines.length, seen }, ...x.story.q.map((q) => ({ t: 'paham', ...q }))], { done: (results) => {
-      const asked = results.filter((r) => r.ok !== undefined);
-      const score = asked.filter((r) => r.ok).length;
-      readLog()[x.story.id] = { at: Date.now(), score, n: asked.length };
-      noteStep(pathLog(), x.ch.id, { c: 1 }); save();
-      endStep(x, stepScore('Cerita selesai', score === asked.length ? 'Semua soal tentang cerita ini benar.' : `${score} dari ${asked.length} soal benar. Baca lagi kapan saja.`), onward(x.ch, 'cerita'));
-    } });
+    const { ch, story } = x;
+    const parts = storyParts(ch);
+    const seen = lessonSteps(ch)[1]; // read before: every line at once
+    const start = (k, right, asked) => {
+      const { lines, qs } = storyPart(ch, story, x.lines, k);
+      const heard = parts > 1 && shuffle(hearable(piecesOf(lines, ch.lv)))[0];
+      stepTitle(ch, 'cerita', k, parts);
+      playStep({ ...x, lines }, [{ t: 'baca', n: lines.length, seen }, ...qs.map((q) => ({ t: 'paham', ...q })), ...(heard ? [hearing(heard, x.pieces)] : [])], { done: (results) => {
+        const answers = results.filter((r) => r.ok !== undefined);
+        const good = answers.filter((r) => r.ok).length;
+        right += good; asked += answers.length;
+        const last = k + 1 === parts;
+        if (last) readLog()[story.id] = { at: Date.now(), score: right, n: asked };
+        if (last || !seen) noteStep(pathLog(), ch.id, parts > 1 ? { c: k + 1, cr: right, cn: asked } : { c: 1 });
+        save();
+        endStep(x, last ? stepScore('Cerita selesai', right === asked ? 'Semua soal tentang cerita ini benar.' : `${right} dari ${asked} soal benar. Baca lagi kapan saja.`)
+          : stepScore(`Bagian ${k + 1} dari ${parts} selesai`, `${good} dari ${answers.length} soal benar.`),
+        last ? onward(ch, 'cerita') : [`Lanjut: bagian ${k + 2}`, () => start(k + 1, right, asked)]);
+      } });
+    };
+    const p = pathLog()[ch.id] || {};
+    if (seen || !p.c) start(0, 0, 0); else start(p.c, p.cr || 0, p.cn || 0);
   },
   tata(x) {
     const qs = x.ch.g.flatMap((g) => [{ t: 'tata', g }, ...g.x.map((ex) => ({ t: 'isi', ex }))]);
@@ -4349,7 +4404,7 @@ const RUN = {
     } });
   },
   kalimat(x) {
-    const { build, say: aloud } = sentenceStep(x.pieces);
+    const { build, say: aloud } = sentenceStep(x.ch, x);
     playStep(x, [...build.map((s) => ({ t: 'susun', s })), ...aloud.map((s) => ({ t: 'ucap', s }))], { again: (q) => !q.tries, done: (results) => {
       noteStep(pathLog(), x.ch.id, { k: 1 }); save();
       endStep(x, stepScore('Kalimat selesai', firstTry(results)), onward(x.ch, 'kalimat'));
@@ -4362,7 +4417,7 @@ const RUN = {
       const pct = Math.round((right / results.length) * 100);
       const ok = pct >= LESSON_PASS;
       noteStep(pathLog(), ch.id, ok ? { t: pct, d: Date.now() } : { t: pct }); save();
-      const after = all[all.indexOf(ch) + 1];
+      const after = afterChapter(ch, all);
       const wrong = results.filter((r) => !r.ok).map(({ q }) => {
         if (q.c) return `<li><div><span class="hz" style="font-size:22px">${hz(q.c)}</span> ${py(q.c.p)}</div><div class="m">${esc(q.c.m)}</div>${sayBtn(q.c.h, 'icon plain', q.c.p)}</li>`;
         const s = q.s || { zh: q.ex[0], words: q.ex[1], tr: q.ex[2] };
@@ -4370,7 +4425,7 @@ const RUN = {
       });
       const text = `${right} dari ${results.length} soal benar.${ok ? all.every(lessonPassed) ? ` Semua ${all.length} bab HSK ${ch.lv} sudah Anda selesaikan.` : '' : ` Bab ini selesai dengan nilai ${LESSON_PASS}%.`}`;
       endStep(x, stepScore(ok ? `Bab ${ch.n} selesai!` : 'Belum lulus', text, `<b>${pct}%</b>`),
-        !ok ? ['Coba lagi', () => RUN.tes(x)] : after ? [`Bab berikutnya: ${after.t}`, `#bab/${after.id}`] : ['Ke daftar bab', '#bab/1'],
+        !ok ? ['Coba lagi', () => RUN.tes(x)] : after ? [after[1], after[0]] : ['Ke daftar bab', `#bab/${ch.lv}`],
         wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="slist">${wrong.join('')}</ul></div>` : '');
     } });
   },
@@ -4379,7 +4434,7 @@ const RUN = {
 /** One line of a story: a speech bubble with who says it, or told text. */
 function lineHtml(l) {
   const text = (s) => `<p class="rtext hz" lang="zh-CN">${readWords(s.words, { showPy: true, tint: true })}</p><p class="rtr">${esc(s.tr)}</p>`;
-  if (!l.who) return `<div class="line told"><div>${text(l)}</div>${sentBtn(l)}</div>`;
+  if (!l.who) return `<div class="line told${l.para ? ' para' : ''}${l.zh.includes('“') ? ' talk' : ''}"><div>${text(l)}</div>${sentBtn(l)}</div>`;
   const { name, hz: h } = l.who;
   const face = [...h][/^[小大老]/.test(h) ? 1 : 0]; // 小月 → 月, 王老师 → 王
   return `${l.lead ? `<div class="line told"><div>${text(l.lead)}</div></div>` : ''}<div class="line said${h === '安妮' ? ' me' : ''}"><span class="ava hz" aria-hidden="true">${esc(zh(face))}</span>
@@ -4471,13 +4526,13 @@ const SCREEN = {
     });
     $('#cont').focus({ preventScroll: true });
   },
-  /** A question about the story, which can be looked at again. */
-  paham({ q, o, a }, x) {
+  /** A question about the story, which can be looked at again. `at` is the line that answers it. */
+  paham({ q, o, a, at }, x) {
     const order = shuffle(o.map((_, k) => k));
     askOptions(x, {
       one: true, opts: order.map((k) => esc(o[k])), a: order.indexOf(a),
       body: `<details class="rhelp"><summary>Lihat cerita lagi</summary><div class="tale">${x.lines.map(lineHtml).join('')}</div></details><p class="ask">${esc(q)}</p>`,
-      after: (ok) => [ok ? '' : `<span class="ans">Jawabannya: ${esc(o[a])}</span>`],
+      after: (ok) => (ok ? [] : [`<span class="ans">Jawabannya: ${esc(o[a])}</span>`, at ? `<div class="tale">${lineHtml(at)}</div>` : '']),
     });
   },
   /** A grammar point: its sentence in the story, a short explanation, and one question. */

@@ -39,8 +39,8 @@
 中午，大文和安妮去一个小饭馆吃饭。 | Siang hari, Da Wen dan Ani pergi makan di sebuah rumah makan kecil.
 服务员问：“你们想点什么？” | Pelayan bertanya, "Kalian mau pesan apa?"
 大文点了一个鱼，安妮点了一个肉。 | Da Wen memesan ikan, Ani memesan daging.
-服务员问：“喝什么？我们有红茶、绿茶、奶茶，还有咖啡。” | Pelayan bertanya, "Minum apa? Kami ada teh hitam, teh hijau, teh susu, juga kopi."
-大文喜欢喝咖啡，安妮想喝奶茶。 | Da Wen suka minum kopi, Ani mau minum teh susu.
+服务员问：“喝什么？我们有红茶、绿茶、奶茶什么的，还有咖啡。” | Pelayan bertanya, "Minum apa? Kami ada teh hitam, teh hijau, teh susu, dan lain-lain, juga kopi."
+大文最喜欢喝咖啡，安妮想喝奶茶。 | Da Wen paling suka minum kopi, Ani mau minum teh susu.
 鱼和肉都很好吃，奶茶也很好喝。 | Ikan dan dagingnya enak, teh susunya juga enak.
 安妮说：“下次我们再来这个饭馆吧！” | Ani berkata, "Lain kali kita datang lagi ke rumah makan ini ya!"
 ! 服务员 | fúwùyuán | pelayan
@@ -56,7 +56,7 @@
 床上没有，桌子上也没有。 | Di atas tempat tidur tidak ada, di atas meja juga tidak ada.
 小月说：“你今天洗手的时候，是不是放在洗手间了？” | Xiao Yue berkata, "Waktu kamu cuci tangan tadi, apakah kamu menaruhnya di kamar mandi?"
 安妮去洗手间看了看，门后面也没有。 | Ani pergi melihat ke kamar mandi, di belakang pintu juga tidak ada.
-这时候，小月笑了：“你看，在你的裤子里！” | Saat itu Xiao Yue tertawa: "Lihat, ada di celanamu!"
+这时候，小月笑着说：“你看，在你的裤子里！” | Saat itu Xiao Yue berkata sambil tertawa, "Lihat, ada di celanamu!"
 安妮也笑了：“太好了，谢谢你！” | Ani juga tertawa: "Bagus sekali, terima kasih!"
 ! 找不到 | zhǎo bu dào | tidak bisa menemukan
 ! 放 | fàng | menaruh
@@ -71,7 +71,7 @@
 小月说：“我现在也是小孩儿啊！” | Xiao Yue berkata, "Sekarang aku juga masih anak kecil!"
 大家都笑了。 | Semua orang tertawa.
 生日那天，晚上七时，家人都回来了。 | Pada hari ulang tahunnya, pukul tujuh malam, seluruh keluarga pulang.
-大家等了一会儿，小月进来了，大家说：“生日快乐！” | Semua orang menunggu sebentar, Xiao Yue masuk, dan semua berkata, "Selamat ulang tahun!"
+大家等了一会儿，小月一进来，大家就说：“生日快乐！” | Semua orang menunggu sebentar, dan begitu Xiao Yue masuk, semua langsung berkata, "Selamat ulang tahun!"
 奶奶说：“过了生日，很快就要过年了。” | Nenek berkata, "Setelah ulang tahun, sebentar lagi Tahun Baru."
 安妮想：在中国过年一定很有意思。 | Ani berpikir: merayakan Tahun Baru di Tiongkok pasti sangat menarik.
 ! 周三 | zhōusān | hari Rabu
@@ -120,14 +120,14 @@
 ! 大文 | Dà Wén | Da Wen (nama orang)
 ! 上海 | Shànghǎi | Shanghai
 放假了，安妮和大文要去上海旅游。 | Liburan tiba, Ani dan Da Wen mau berwisata ke Shanghai.
-早上，他们出门很早，坐地铁，再坐公交车去机场。 | Pagi hari, mereka berangkat sangat pagi, naik kereta bawah tanah, lalu bus ke bandara.
-路上车很多，他们怕晚了。 | Di jalan banyak mobil, mereka takut terlambat.
+早上，他们出门很早，先坐地铁，再坐公交车去机场。 | Pagi hari, mereka berangkat sangat pagi, naik kereta bawah tanah dulu, baru naik bus ke bandara.
+路上车很多，大文说：“我们可能要晚了！” | Di jalan banyak mobil, Da Wen berkata, "Kita mungkin akan terlambat!"
 到了机场，他们拿了机票，飞机九点飞。 | Sampai di bandara, mereka mengambil tiket pesawat; pesawatnya terbang pukul sembilan.
 这是安妮第二次出国……不对，是在中国坐飞机！ | Ini kedua kalinya Ani ke luar negeri... bukan, ini naik pesawat di dalam Tiongkok!
 到了上海，他们打车去酒店。 | Sampai di Shanghai, mereka naik taksi ke hotel.
 第二天，他们买了门票去看博物馆，还坐车到每一个站看看。 | Hari kedua, mereka membeli tiket masuk untuk melihat museum, lalu naik kendaraan melihat-lihat di setiap halte.
 ! 放假 | fàngjià | libur
-! 怕 | pà | takut
+! 先 | xiān | dulu, lebih dahulu
 ! 博物馆 | bówùguǎn | museum
 ? Bagaimana mereka pergi ke bandara? | *Kereta bawah tanah lalu bus | Naik taksi dari rumah | Diantar mobil Tuan Wang | Bus lalu kereta bawah tanah
 ? Pukul berapa pesawatnya terbang? | *Pukul sembilan | Pukul delapan | Pukul sepuluh pagi | Pukul tujuh
@@ -155,11 +155,12 @@
 考试完了，大家都想运动运动。 | Ujian selesai, semua orang ingin berolahraga.
 大文的爱好是打篮球，他也喜欢踢足球。 | Hobi Da Wen adalah bermain basket, dia juga suka bermain sepak bola.
 安妮的爱好是游泳和跑步。 | Hobi Ani adalah berenang dan berlari.
-她每天早上跑半个小时，星期天去游泳。 | Setiap pagi dia berlari setengah jam, hari Minggu pergi berenang.
+她每天早上跑半个小时，星期天有时候去游泳。 | Setiap pagi dia berlari setengah jam, hari Minggu kadang-kadang pergi berenang.
 她游得很快，跑得也快，大文跑得没有她快。 | Dia berenang dengan cepat, berlarinya juga cepat; Da Wen tidak secepat dia berlari.
 小月不喜欢球，她喜欢画画儿和跳舞。 | Xiao Yue tidak suka bola, dia suka menggambar dan menari.
 她画了一张画，画的是安妮在跑步。 | Dia membuat sebuah gambar, yang digambar adalah Ani sedang berlari.
 ! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
+! 有时候 | yǒushíhou | kadang-kadang
 ! 画儿 | huàr | gambar, lukisan
 ! 张 | zhāng | lembar (kata satuan)
 ? Apa hobi Da Wen? | *Basket dan sepak bola | Berenang dan berlari | Menari dan menggambar | Bermain tenis dan menyanyi
@@ -205,8 +206,8 @@
 ! 美子 | Měizǐ | Miko (nama orang)
 安妮想买一个新手机，她和美子去商场看。 | Ani mau membeli ponsel baru, dia dan Miko pergi melihat-lihat ke mal.
 手机有很多颜色：白色、黑色、红色、绿色。 | Ponselnya ada banyak warna: putih, hitam, merah, hijau.
-美子说：“红色的不错，很漂亮。” | Miko berkata, "Yang merah bagus, cantik sekali."
-安妮说：“红色的太贵了，白色的便宜一点儿。” | Ani berkata, "Yang merah terlalu mahal, yang putih sedikit lebih murah."
+美子问：“你要红色的还是白色的？红色的不错，很漂亮。” | Miko bertanya, "Kamu mau yang merah atau yang putih? Yang merah bagus, cantik sekali."
+安妮说：“红色的太贵了，白色的比红色的便宜一点儿。” | Ani berkata, "Yang merah terlalu mahal, yang putih sedikit lebih murah daripada yang merah."
 安妮的旧手机坏了，很慢，打电话也常常错。 | Ponsel lama Ani rusak, sangat lambat, menelepon pun sering salah sambung.
 新手机很快，但是商场离学校很远。 | Ponsel baru cepat, tetapi mal jauh dari sekolah.
 美子说：“网上买也可以，学校近，送得很快。” | Miko berkata, "Beli di internet juga bisa, dekat ke sekolah, pengirimannya cepat."
@@ -235,10 +236,11 @@
 @ b2-15 | 春天来了 | Musim semi tiba
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
+! 高高兴兴 | gāogāoxìngxìng | dengan gembira
 ! 春天 | chūntiān | musim semi
 春天来了，今天天晴了，不阴了。 | Musim semi tiba, hari ini cerah, tidak mendung lagi.
 外面的花开了，树上有很多鸟。 | Bunga di luar sudah mekar, di pohon banyak burung.
-安妮和小月去公园看花。 | Ani dan Xiao Yue pergi ke taman melihat bunga.
+安妮和小月高高兴兴地{de}去公园看花。 | Ani dan Xiao Yue dengan gembira pergi ke taman melihat bunga.
 小月说：“在家上网没意思，看花真有意思！” | Xiao Yue berkata, "Main internet di rumah tidak seru, melihat bunga sangat seru!"
 安妮拍了很多花，在网上给妈妈看。 | Ani memotret banyak bunga dan memperlihatkannya kepada ibunya lewat internet.
 妈妈说：“你在北京很快乐，我也很高兴。” | Ibu berkata, "Kamu bahagia di Beijing, Ibu juga senang."

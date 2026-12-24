@@ -60,7 +60,7 @@
 > Bentuk negatif 经常 biasanya 不常: 我不常喝咖啡.
 十点了，他[还]在睡觉。 | Sudah jam sepuluh, dia masih tidur. | 再 | 和 | 对
 他[还没]来呢。 | Dia belum datang. | 不还 | 再没 | 没还
-我[有_时候]坐出租车，有_时候走路。 | Kadang-kadang saya naik bus, kadang-kadang berjalan kaki. | 有点儿 | 一点儿 | 一下
+我[有_时候]坐出租车，有_时候走路。 | Kadang-kadang saya naik taksi, kadang-kadang berjalan kaki. | 有点儿 | 一点儿 | 一下
 我们[经常]一起去跑步。 | Kami sering pergi lari bersama. | 有点儿 | 一下 | 最近一点儿
 ! 没 | méi | tidak, belum
 

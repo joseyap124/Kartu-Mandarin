@@ -1,0 +1,391 @@
+# Belajar per bab, HSK 3: situasi cerita dan tata bahasa tiap bab. Format: lihat scripts/bab.py.
+# Penjelasan, contoh, dan soal ditulis sendiri untuk aplikasi ini.
+
+& 安妮 = Ani
+& 大文 = Da Wen
+& 小月 = Xiao Yue
+& 美子 = Miko
+& 王老师 = Guru Wang
+& 李叔叔 = Paman Li
+& 张阿姨 = Bibi Zhang
+& 妈妈 = ibu Ani
+& 医生 = dokter
+& 老人 = pria tua itu
+& 经理 = manajer
+& 同事 = rekan kerja
+& 银行的人 = petugas bank
+
+@ hsk3-01
+> Ani dan Xiao Yue diundang ke rumah pasangan muda yang tinggal di dekat Guru Wang.
+: 8 张阿姨
++ g3-35 | 结婚: kata kerja yang sudah berisi bendanya
+他们刚[结婚]不久。 | Mereka baru saja menikah.
+- 结婚, 见面, 洗澡, dan 放假 sudah berisi bendanya. Orangnya tidak boleh langsung di belakang, jadi pakai 跟: 跟他见面.
+- Jumlah dan lama waktu masuk di tengah: 洗了个澡, 放三天假.
+= 跟 + orang + 见面 / 结婚
+? Mana yang berarti “Besok saya bertemu Da Wen”? | 明天我跟大文见面。 | 明天我见面大文。 | 明天我见大文面。
+% 1 2
++ g3-36 | 别人: orang lain
+也很关心[别人]。 | Juga sangat peduli pada orang lain.
+- 别人 berarti “orang lain”. Untuk “yang lain”, pakai 别的 atau 其他: 别的东西.
+- 咱们 berarti “kita”, termasuk orang yang diajak bicara.
+= 别人; 别的 / 其他 + benda; 咱们
+? Mana yang berarti “Kita pergi bersama, yuk”? | 咱们一起去吧。 | 他们一起去吧。 | 别人一起去吧。
+% 0 1
+
+@ hsk3-02
+> Musim dingin tiba dan Ani jatuh sakit. Da Wen mengantarnya berobat.
+: 3 医生
+: 4 老人
++ g3-02 | 被: di-, terkena
+他的头发都[被]风刮乱了。 | Rambutnya diacak-acak angin.
+- 被 membuat kalimat pasif. Yang terkena disebut dulu, pelakunya berdiri sesudah 被.
+- Di belakang kata kerjanya selalu ada hasil atau 了.
+= Yang terkena + 被 + (pelaku) + kata kerja + hasil / 了
+? Mana yang berarti “Apel saya dimakan adik”? | 我的苹果被弟弟吃了。 | 弟弟被我的苹果吃了。 | 我的苹果把弟弟吃了。
+% 1 2
++ g3-26 | 不用: tidak perlu
+[不用]住院，回家多休息。 | Tidak perlu dirawat inap, pulang dan banyak istirahat.
+- 不用 berarti “tidak perlu”. Lawannya 应该, 需要, atau 得, yang di sini dibaca děi.
+- 该…了 berarti “sudah waktunya”: 该走了.
+= 不用 / 应该 / 得 + kata kerja
+? Mana yang berarti “Kamu tidak perlu menunggu saya”? | 你不用等我。 | 你没有等我。 | 你不会等我。
+% 1 2
+
+@ hsk3-03
+> Ani mengundang Da Wen dan Miko makan di rumahnya. Keduanya datang dengan perut lapar.
++ g3-19 | 或者: atau
+平时我只吃方便面[或者]叫外卖。 | Biasanya aku hanya makan mi instan atau pesan antar.
+- 或者 berarti “atau” dalam kalimat berita. Dalam pertanyaan, pakai 还是.
+= A + 或者 + B
+? Mana yang berarti “Kamu boleh datang hari Sabtu atau Minggu”? | 你可以星期六或者星期天来。 | 你星期六和星期天都可以来吗？ | 你可以星期六来，星期天走。
+% 0 1
++ g2-24 | 尝了尝: mencicipi sebentar
+大家[尝了尝]，都说好吃。 | Semua orang mencicipi dan bilang enak.
+? Mana yang berarti “Coba saya cicipi sebentar”? | 我尝尝。 | 我不尝。 | 我尝了。
+这个菜很新鲜，你[尝尝]吧。 | Masakan ini segar sekali, coba cicipi. | 尝得 | 尝着 | 尝地
+他[想了想]，没有回答。 | Dia berpikir sebentar, lalu tidak menjawab. | 想着想 | 想得想 | 了想想
+
+@ hsk3-04
+> Ani ingin hidup mandiri. Hari ini Da Wen membantunya pindah.
++ g3-33 | 以后、以前: sesudah dan sebelum
+安妮洗澡[以后]看了看邮箱。 | Setelah mandi, Ani memeriksa kotak suratnya.
+- 以后 dan 以前 berdiri di belakang waktu atau kejadiannya, kebalikan dari bahasa Indonesia: 睡觉以前.
+- “Mulai dari” memakai 从…起: 从今天起.
+= Waktu / kejadian + 以后 / 以前
+? Mana yang berarti “Setelah pulang kerja, saya pergi berbelanja”? | 下班以后，我去买东西。 | 以后下班，我去买东西。 | 下班以前，我去买东西。
+% 0 1
++ g3-32 | 看起来: kelihatannya
+屋子现在[看起来]真舒服！ | Rumahnya sekarang kelihatan nyaman sekali!
+- 看起来 berarti “kelihatannya” dan berdiri di depan keadaannya.
+- 对…来说 berarti “bagi …”: 对她来说，这很容易.
+= Subjek + 看起来 + keadaan
+? Mana yang berarti “Kamu kelihatan senang sekali”? | 你看起来很高兴。 | 你看见很高兴。 | 你很高兴看起来。
+% 0 1
+
+@ hsk3-05
+> Di Beijing ada empat musim. Ani memikirkan tahun yang sudah lewat dan yang akan datang.
+: 6 妈妈
++ g3-40 | 不冷不热: pas di tengah
+安妮最喜欢秋天，[不冷不热]。 | Ani paling suka musim gugur, tidak dingin tidak panas.
+- 不 A 不 B dengan dua kata sifat yang berlawanan berarti pas di tengah: 不胖不瘦.
+- 不怎么样 berarti “biasa saja, kurang bagus”.
+= 不 + A + 不 + B
+? Mana yang berarti “Makanannya pas, tidak banyak tidak sedikit”? | 菜不多不少。 | 菜又多又少。 | 菜多_多_少_少。
+% 0 1
++ g3-15 | 就: lebih awal dari dugaan
+最近她平时早上七点一刻[就]出门了。 | Akhir-akhir ini dia biasanya sudah berangkat pukul tujuh lewat seperempat pagi.
+- 就 di belakang waktu berarti lebih awal dari dugaan, 才 berarti lebih lambat: 他十点才来.
+- Kalimat dengan 才 tidak memakai 了.
+= Waktu + 就 + kata kerja + 了; waktu + 才 + kata kerja
+? Mana yang berarti “Dia baru bangun pukul sebelas”? | 他十一点才起床。 | 他十一点就起床了。 | 他十一点已经起床了。
+% 0 1
+
+@ hsk3-06
+> Ani membuat daftar belanja, lalu berangkat ke supermarket.
+: 7 妈妈
++ g3-29 | 双、把: kata satuan untuk benda
+她要买两斤苹果、一公斤米、一[双]鞋和一[把]伞。 | Dia mau membeli satu kilo apel, satu kilogram beras, sepasang sepatu, dan sebuah payung.
+- 双 untuk barang berpasangan, 把 untuk barang bergagang, 张 untuk barang datar, 辆 untuk kendaraan.
+- 遍 menghitung berapa kali sesuatu dilakukan dari awal sampai akhir: 看两遍.
+= Bilangan + kata satuan + benda
+? Mana yang berarti “dua mobil”? | 两辆汽车 | 两张汽车 | 两双汽车
+% 1 2
++ g3-22 | 一点儿也不: sama sekali tidak
+安妮[一点儿也不]累。 | Ani sama sekali tidak lelah.
+- Kata negatifnya berdiri di belakang 也 atau 都.
+- Dengan kata satuan berarti “satu pun tidak”: 一本书也没有.
+= 一点儿 + 也 / 都 + 不 / 没 + …
+? Mana yang berarti “Hari ini sama sekali tidak dingin”? | 今天一点儿也不冷。 | 今天有一点儿冷。 | 今天不一点儿冷。
+% 0 1
+
+@ hsk3-07
+> Da Wen dan Ani berasal dari tempat yang berjauhan. Sekarang mereka merencanakan perjalanan.
++ g3-34 | 东边、中间: arah dan letak
+图书馆在[中间]，公园在[东边]，体育馆在[西边]。 | Perpustakaan di tengah, taman di sebelah timur, gedung olahraga di sebelah barat.
+- Arah diberi akhiran 边 atau 方: 东边, 南方. Pada arah gabungan, 东 dan 西 disebut dulu: 西北.
+- 家 dan 员 di akhir kata menandai pekerjaan orang: 画家, 运动员.
+= 东 / 南 / 西 / 北 + 边 / 方
+? Mana yang berarti “barat daya”? | 西南 | 南西 | 东南
+% 2
+中国在印尼的[北边]。 | Tiongkok ada di sebelah utara Indonesia. | 南边 | 里边 | 中间
++ g3-30 | 特别: sangat
+那里冬天[特别]冷。 | Di sana musim dinginnya sangat dingin.
+- 特别 lebih kuat daripada 很. 比较 berarti “agak, cukup”.
+- 挺…的 berarti “lumayan”: 挺好的.
+= 特别 / 比较 / 挺 + kata sifat
+? Mana yang berarti “Baju ini lumayan murah”? | 这件衣服挺便宜的。 | 这件衣服太便宜了。 | 这件衣服最便宜了。
+% 1 2
+
+@ hsk3-08
+> Liburan dimulai. Ani dan Da Wen naik kereta cepat untuk berwisata.
+: 8 大文
++ g3-38 | 开过来一辆车: sesuatu muncul
+前面[开过来]一辆汽车。 | Dari depan datang sebuah mobil.
+- Kalau sesuatu baru muncul, tempatnya disebut dulu dan yang muncul berdiri di belakang kata kerja.
+- Yang muncul belum dikenal, jadi memakai bilangan: 来了一个人.
+= Tempat + kata kerja + (了) + bilangan + kata satuan + benda
+? Mana yang berarti “Dari belakang datang seorang anak”? | 后面走过来一个孩子。 | 孩子后面一个走过来。 | 后面一个走孩子过来。
+% 0 1
++ g3-31 | 到处: di mana-mana
+街上[到处]都是游客。 | Di jalan, di mana-mana ada turis.
+- 到处 biasanya diikuti 都: 到处都有花.
+- 一共 berarti “semuanya” untuk jumlah, 只是 berarti “hanya, cuma”.
+= Tempat + 到处 + 都 + …
+? Mana yang berarti “Jumlahnya lima orang”? | 一共五个_人。 | 到处五个_人。 | 一起五个_人。
+% 1 0
+
+@ hsk3-09
+> Kuliah dimulai lagi. Tahun ini pelajaran Ani makin banyak.
+: 8 王老师
++ g3-05 | 想起: teringat
+她[想起]_初中的时候自己不爱学习。 | Dia teringat waktu SMP dia tidak suka belajar.
+- 起 atau 起来 di belakang kata kerja bisa berarti sesuatu muncul atau mulai: 想起来 (teringat), 哭起来 (mulai menangis).
+- 下去 berarti diteruskan: 学下去.
+= Kata kerja + 起 / 起来 / 下去 / 下来
+? Mana yang berarti “Semua orang mulai bernyanyi”? | 大家唱起来了。 | 大家唱下去了。 | 大家唱出去了。
+% 0 2
++ g3-16 | 一直: terus-menerus
+有时[一直]学到很晚。 | Kadang belajar terus sampai larut.
+- 一直 berarti berlangsung tanpa berhenti. Untuk arah, artinya “lurus”: 一直往前走.
+- 刚 berarti “baru saja”, 马上 berarti “segera”.
+= 一直 / 刚 / 马上 + kata kerja
+? Mana yang berarti “Saya baru saja pulang”? | 我刚回来。 | 我马上回来。 | 我不回来。
+% 2 1
+
+@ hsk3-10
+> Saat liburan Ani magang di sebuah perusahaan. Bagaimana hari-harinya?
++ g3-21 | 先…然后…: … dulu, kemudian …
+经理[先]带她去办公室，[然后]告诉她怎么服务客人。 | Manajer membawanya ke kantor dulu, kemudian memberi tahu cara melayani klien.
+- 先 menandai tindakan pertama, 然后 tindakan berikutnya.
+- 然后 juga dipakai untuk hal yang sudah terjadi. 再 hanya untuk rencana.
+= 先 + A，然后 + B
+? Mana yang berarti “Saya mandi dulu, kemudian sarapan”? | 我先洗澡，然后吃早饭。 | 我先吃早饭，然后洗澡。 | 我然后洗澡，先吃早饭。
+% 0 1
++ g3-23 | 谁都: siapa pun
+安妮[谁都]不认识。 | Ani tidak kenal siapa pun.
+- Kata tanya + 都 atau 也 tidak lagi bertanya: 谁都 (siapa pun), 什么都 (apa pun), 哪儿都 (di mana pun).
+= Kata tanya + 都 / 也 + (不 / 没) + kata kerja
+? Mana yang berarti “Hari ini saya tidak pergi ke mana pun”? | 今天我哪儿都不去。 | 今天我不去哪儿？ | 今天我都不去哪儿。
+% 0 1
+
+@ hsk3-11
+> Ani baru menerima gaji dan pergi ke bank. Ternyata ada yang tidak beres.
+: 3 安妮
++ g3-04 | 找不到: tidak bisa ketemu
+[找不到]她的银行卡和信用卡。 | Dia tidak bisa menemukan kartu bank dan kartu kreditnya.
+- 不 di antara kata kerja dan hasilnya berarti “tidak bisa”: 听不懂 (tidak bisa mengerti), 看不见 (tidak kelihatan).
+- Bentuk positifnya memakai 得: 听得懂.
+= Kata kerja + 不 / 得 + hasil
+? Mana yang berarti “Tulisannya terlalu kecil, saya tidak bisa melihatnya”? | 字太小，我看不见。 | 字太小，我不看见。 | 字太小，我不想看。
+% 0 1
++ g3-24 | 不是…吗: bukankah …?
+你[不是]说卡丢了[吗]？ | Bukankah kamu bilang kartunya hilang?
+- 不是…吗 tidak sungguh bertanya, tetapi mengingatkan hal yang sudah jelas.
+- Kata kerja + 什么 dengan nada seru berarti “buat apa”: 哭什么！
+= 不是 + … + 吗？
+? Mana yang berarti “Bukankah dia guru kita?” | 他不是我们的老师吗？ | 他是不是我们的老师？ | 他也是我们的老师吗？
+% 0 1
+
+@ hsk3-12
+> Akhir pekan ini cerah. Ani mengajak Xiao Yue melihat hewan.
++ g3-06 | 极了: … sekali
+小月觉得它可爱[极了]。 | Xiao Yue merasa panda itu lucu sekali.
+- 极了 dan 坏了 di belakang kata sifat berarti “sekali”. 坏了 biasanya untuk perasaan atau badan: 饿坏了.
+- Jangan tambahkan 很 di depannya.
+= Kata sifat + 极了 / 坏了 / 得很
+? Mana yang berarti “Hari ini panas sekali”? | 今天热极了。 | 今天极了热。 | 今天很热极。
+% 0 1
++ g3-25 | 是…的: menegaskan pendapat
+大熊猫[是]不能在家里养[的]。 | Panda raksasa memang tidak boleh dipelihara di rumah.
+- 是…的 di sini memberi nada yakin pada pendapat, bukan menekankan waktu atau tempat.
+- Di antaranya biasanya ada 会, 能, atau 可以.
+= 是 + 会 / 能 / 可以 + … + 的
+? Mana yang menegaskan bahwa dia pasti datang? | 他是会来的。 | 他会来吗？ | 他是不会来的。
+% 0 1
+
+@ hsk3-13
+> Da Wen tidak seceria biasanya. Ani mencoba mencari tahu sebabnya.
+: 2 安妮
+: 5 安妮
+: 6 大文
+: 8 安妮
++ g3-17 | 又: lagi
+我对_比赛[又]感兴趣了！ | Aku jadi tertarik lagi pada pertandingan!
+- 又 berarti “lagi” untuk hal yang sudah terjadi, 再 untuk yang belum: 明天再来.
+- 又 A 又 B berarti keduanya sekaligus: 又高又瘦.
+= 又 + kata kerja + 了; 又 + A + 又 + B
+? Mana yang berarti “Adik menangis lagi”? | 弟弟又哭了。 | 弟弟再哭了。 | 弟弟别哭了。
+% 0 2
++ g3-12 | 只要…就…: asalkan …, pasti …
+你[只要]认真练习，注意休息，[就]没有问题。 | Asalkan kamu berlatih dengan serius dan memperhatikan istirahat, pasti tidak masalah.
+- 只要…就…: syarat itu sudah cukup.
+- 只有…才…: tanpa syarat itu, hasilnya tidak ada.
+= 只要 + syarat，就 + hasil; 只有 + syarat，才 + hasil
+? Mana yang berarti “Asalkan besok tidak hujan, kami pergi”? | 只要明天不下雨，我们就去。 | 只有明天下雨，我们才去。 | 明天下不下雨，我们都去。
+% 1 0
+
+@ hsk3-14
+> Sebelum libur, sekolah mengadakan pekan olahraga.
++ g3-37 | 玩游戏玩到很晚: kata kerjanya diulang
+大家一起玩游戏[玩]到很晚。 | Semua bermain permainan bersama sampai larut.
+- Kalau ada objek dan juga keterangan cara atau lama waktu, kata kerjanya diulang sesudah objek.
+- Lama waktu di akhir juga bisa berarti “sudah … sejak”: 他来中国两年了.
+= Kata kerja + objek + kata kerja yang sama + keterangan
+? Mana yang berarti “Dia menonton televisi selama tiga jam”? | 他看电视看了三个小时。 | 他看电视了三个小时。 | 他三个小时看了电视。
+% 1 2
+她唱歌[唱]得{de}很好。 | Dia menyanyi dengan bagus. | 说 | 很 | 了
++ g3-27 | 大概、三四百: kira-kira
+球场上[大概]有[三四]百个_人。 | Di lapangan ada kira-kira tiga sampai empat ratus orang.
+- 大概 dan 差不多 berarti “kira-kira”. Dua angka berurutan juga berarti perkiraan.
+- 好像 berarti “sepertinya”, 几乎 berarti “hampir”.
+= 大概 + bilangan; dua angka berurutan + kata satuan
+? Mana yang berarti “lima atau enam hari”? | 五六天 | 五十六天 | 五和六天
+% 0 1
+
+@ hsk3-15
+> Ani hampir tidak pernah lepas dari ponselnya. Suatu hari, hal itu tiba-tiba berubah.
++ g3-09 | 除了…还…: selain …, juga …
+安妮每天[除了]看新闻、上_网站，[还]收邮件。 | Setiap hari, selain membaca berita dan membuka situs, Ani juga menerima surel.
+- 除了…还…: yang pertama ikut dihitung. 除了…都…: yang pertama dikecualikan.
+= 除了 + A (以外)，还 / 也 / 都 + B
+? Mana yang berarti “Selain teh, dia juga minum kopi”? | 除了茶，他还喝咖啡。 | 除了茶，他不喝咖啡。 | 他不喝茶，喝咖啡。
+% 0 1
++ g3-18 | 一边…一边…: sambil
+她拿起一张报纸，[一边]看[一边]喝茶。 | Dia mengambil selembar koran, membacanya sambil minum teh.
+- 一边 diulang di depan setiap tindakan yang dilakukan bersamaan.
+- 一会儿…一会儿… berarti “sebentar …, sebentar …”.
+= 一边 + A + 一边 + B
+? Mana yang berarti “Dia bernyanyi sambil berjalan”? | 他一边走一边唱歌。 | 他一起走一起唱歌。 | 他走了以后才唱歌。
+% 0 2
+
+@ hsk3-16
+> Sebentar lagi Ani lulus, dan ada keputusan besar yang harus diambil.
+: 9 妈妈
++ g3-01 | 把: apa yang dilakukan pada sesuatu
+[把]两个选择写下来。 | Tulis kedua pilihan itu.
+- Benda yang sudah jelas dipindah ke depan kata kerja dengan 把.
+- Di belakang kata kerjanya harus ada tempat, penerima, atau hasil.
+= Subjek + 把 + benda + kata kerja + tempat / penerima / hasil
+? Mana yang berarti “Tolong tutup pintunya”? | 请把门关上。 | 请门把关上。 | 请把关上_门。
+% 0 2
++ g3-28 | 终于: akhirnya
+这个问题[终于]解决了。 | Masalah ini akhirnya terpecahkan.
+- 终于 berarti “akhirnya”, sesudah lama menunggu atau berusaha.
+- 其实 berarti “sebenarnya”, 当然 berarti “tentu saja”.
+= 终于 / 其实 / 当然 + kata kerja
+? Mana yang berarti “Sebenarnya saya tidak suka”? | 其实我不喜欢。 | 当然我不喜欢。 | 现在我不喜欢。
+% 1 0
+
+@ hsk3-17
+> Ani mencari pekerjaan pertamanya. Bagaimana beberapa bulan pertamanya di sana?
++ g3-03 | 收到: kata kerja dan hasilnya
+她[收到]了好消息。 | Dia menerima kabar baik.
+- 到 di belakang kata kerja berarti berhasil: 找到, 买到. 住 berarti tetap: 记住.
+- 走 berarti pergi dari tempatnya: 拿走. 上 berarti tertutup atau terpasang: 穿上.
+= Kata kerja + 到 / 住 / 走 / 上
+? Mana yang berarti “Saya sudah menemukan kartu saya”? | 我找到卡了。 | 我在找卡。 | 我找不到卡。
+% 1 2
++ g3-20 | 可是: tetapi
+[可是]她坚持下来了。 | Tetapi dia bertahan.
+- 可是 sama dengan 但是 dan sering dipakai dalam percakapan.
+- Boleh dipasangkan dengan 虽然: 虽然累，可是很开心.
+= …，可是 …
+? Mana yang berarti “Saya ingin beli, tetapi tidak punya uang”? | 我想买，可是没有钱。 | 我想买，因为没有钱。 | 我想买，所以没有钱。
+% 0 1
+
+@ hsk3-18
+> Guru Wang bercerita tentang kota ini dua puluh tahun yang lalu.
+: 8 王老师
+: 10 王老师
+: 11 王老师
+: 12 王老师
++ g3-08 | 和…不一样: berbeda dengan
+这里[和]现在很[不一样]。 | Tempat ini sangat berbeda dengan sekarang.
+- A 和 B 一样 berarti A sama dengan B. 和 boleh diganti 跟, dan kata sifat boleh menyusul: 一样高.
+- 更 dalam kalimat 比 berarti “lebih … lagi”.
+= A + 和 / 跟 + B + (不) 一样
+? Mana yang berarti “Baju saya sama dengan bajumu”? | 我的衣服跟你的一样。 | 我的衣服比你的一样。 | 我的衣服跟你的不同。
+% 1 0
++ g3-39 | 坐车很方便: kegiatan sebagai pokok kalimat
+[坐车]很方便，[买]东西也很容易。 | Naik kendaraan praktis, belanja juga mudah.
+- Kegiatan bisa langsung menjadi pokok kalimat, tanpa kata tambahan.
+- 自己 sesudah orangnya berarti “sendiri”: 他自己做.
+= Kegiatan + 很 / 不 + kata sifat
+? Mana yang berarti “Memasak itu tidak sulit”? | 做饭不难。 | 不难做饭。 | 难不做饭。
+% 0 2
+
+@ hsk3-19
+> Da Wen akan pindah ke kota lain. Ani dan Miko membicarakannya bersama dia.
+: 5 美子
+: 7 安妮
+: 9 大文
++ g3-10 | 不但…而且…: tidak hanya …, tetapi juga …
+我[不但]会给你打电话，[而且]每个月都回来看你。 | Aku tidak hanya akan meneleponmu, tetapi juga setiap bulan pulang menemuimu.
+- Kalau subjeknya sama, subjek berdiri di depan 不但.
+- Kalau subjeknya berbeda, subjek berdiri sesudah 不但 dan sesudah 而且.
+= Subjek + 不但 + A，而且 + B
+? Mana yang berarti “Dia tidak hanya pintar, tetapi juga rajin”? | 他不但聪明，而且很努力。 | 他虽然聪明，但是不努力。 | 他不太聪明，可是很努力。
+% 0 1
++ g3-11 | 如果…就…: kalau …, maka …
+[如果]你忘了我的话，我[就]去上海找你！ | Kalau kamu lupa padaku, aku akan ke Shanghai mencarimu!
+- 如果 dan 的话 sama-sama berarti “kalau” dan boleh dipakai bersama.
+- 就 berdiri sesudah subjek bagian kedua: 我就去, bukan 就我去.
+= 如果 + syarat (+ 的话)，subjek + 就 + akibat
+? Mana yang berarti “Kalau kamu sibuk, saya pergi sendiri”? | 如果你忙，我就自己去。 | 虽然你忙，我也自己去。 | 因为你忙，我自己去了。
+% 0 1
+
+@ hsk3-20
+> Da Wen sudah pergi. Ani tinggal di Beijing dengan kesibukannya.
+: 7 大文
++ g3-13 | 为了: demi, untuk
+她终于决定[为了]自己的未来，先认真学习。 | Akhirnya dia memutuskan, demi masa depannya, belajar dengan serius dulu.
+- 为了 menyebut tujuan dan biasanya berdiri di awal kalimat.
+- 为 + orang berarti “untuk, demi”: 我为你高兴.
+= 为了 + tujuan，+ tindakan
+? Mana yang berarti “Demi kesehatan, dia lari setiap hari”? | 为了健康，他每天跑步。 | 因为健康，他每天跑步。 | 除了健康，他每天跑步。
+% 0 1
++ g3-14 | 向: kepada, ke arah
+安妮[向]经理请假。 | Ani meminta izin kepada manajer.
+- 向 berarti “ke arah” atau “kepada”: 向前看, 向他学习.
+- 关于 berarti “tentang”, 根据 berarti “berdasarkan”.
+= 向 + arah / orang + kata kerja
+? Mana yang berarti “cerita tentang Tiongkok”? | 关于中国的故事 | 根据中国的故事 | 向中国的故事
+% 0 2
+
+@ hsk3-21
+> Ani pulang ke Beijing dan disambut keluarga Guru Wang.
+: 1 王老师 = keluarga Guru Wang
+: 6 安妮
++ g3-07 | 越来越: makin lama makin
+安妮的汉语水平[越来越]高了。 | Tingkat bahasa Mandarin Ani makin lama makin tinggi.
+- 越来越 langsung diikuti kata sifat, tanpa 很.
+- 越 A 越 B berarti “makin A, makin B”: 越学越有意思.
+= Subjek + 越来越 + kata sifat + 了
+? Mana yang berarti “Dia makin tinggi”? | 他越来越高了。 | 他越来越很高。 | 他高越来越了。
+% 0 2
++ g3-12 | 只要…就…: asalkan …, pasti …
+[只要]有_机会，他[就]回北京。 | Asalkan ada kesempatan, dia akan pulang ke Beijing.
+? Mana yang berarti “Hanya kalau kamu pergi, saya mau pergi”? | 只有你去，我才去。 | 只要你去，我就去。 | 只有我去，你才去。
+% 2
+[只要]你喜欢，我[就]买。 | Asalkan kamu suka, saya beli. | 虽然…就 | 只有…但是 | 不但…就

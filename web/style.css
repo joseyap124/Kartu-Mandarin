@@ -1072,6 +1072,9 @@ body.study #fb.still { animation: none; border-top-color: transparent; border-ra
 .bub b { display: block; font-size: 13px; color: var(--mute); }
 .line.me { flex-direction: row-reverse; }
 .line.me .bub { border-radius: 16px 4px 16px 16px; }
+/* A long story: speech stands on a light ground, a new paragraph a little lower. */
+.line.talk > div { padding: 10px 14px 12px; border: 1px solid var(--line); border-radius: 4px 16px 16px 16px; background: var(--bg); }
+.line.para { margin-top: 14px; }
 
 /* Saying a sentence: the words that were heard, and those that were not */
 .heard { color: var(--ok); }
