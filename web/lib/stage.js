@@ -2,14 +2,15 @@
 // lets it come from how it was a moment ago: the progress, a new question, the answer sheet. Hong Hong stands
 // beside the question and jumps onto the edge of the sheet when there is an answer. Nothing here keeps a tap
 // waiting, and without it the screens do the same.
-import { hong, setMood } from './hong.js';
-import { calm, comeIn, confetti, countUp, move, pop, shake, SPRING } from './motion.js';
+import { glance, hong, setMood } from './hong.js';
+import { calm, comeIn, confetti, countUp, hop, move, pop, shake, SPRING, stamp, unfold } from './motion.js';
 
 // Where questions come one by one, without a clock. (Kartu draws its own; a quiz against time and a mock exam stay plain.)
 const ON = ['learn', 'listen', 'tones', 'review', 'susun', 'dikte', 'artik', 'tbq', 'pasnada', 'sandhi', 'liang', 'langkah'];
 
-let app; let route; let wanted;
+let app; let route; let wanted; let praised;
 let was = null; // what the screen showed at the last look
+let run = 0; let ended = 0; // right answers one after the other on this screen, and how many there were before the last wrong one
 
 /* ---------- the question and its answer ---------- */
 
@@ -29,7 +30,7 @@ function partOf(stage) {
 function progress(stage, from, to) {
   if (from === to) return;
   const bar = stage.querySelector('.progress > i');
-  if (bar) { if (to) move(bar, [{ transform: `scaleX(${from / to})` }, { transform: 'none' }], 320); return; }
+  if (bar) { if (to) move(bar, [{ transform: `scaleX(${from / to})` }, { transform: 'none' }], 320, { easing: SPRING }); return; }
   stage.querySelectorAll('.psegs .ok').forEach((seg, k) => { if (k >= from) move(seg, [{ transform: 'scaleX(0)' }, { transform: 'none' }], 260); });
 }
 /** A new question comes in from the right, its answers one after the other. */
@@ -39,7 +40,8 @@ function arrive(stage) {
   if (parts.length) comeIn(parts, { dx: 30, step: Math.min(24, 96 / parts.length) });
 }
 function answered(stage, fb) {
-  stage.querySelectorAll('.opt.right, .build.ok, .tone-col.right').forEach((el) => pop(el, 40));
+  stage.querySelectorAll('.opt.right, .tone-col.right').forEach((el) => pop(el, 40));
+  stage.querySelectorAll('.build.ok > *').forEach((el, k) => hop(el, 40 + k * 30));
   stage.querySelectorAll('.opt.wrong, .build.bad, .tone-col.wrong').forEach(shake);
   move(fb, [{ transform: 'translateY(70%)' }, { transform: 'none' }], 280, { easing: SPRING });
 }
@@ -51,11 +53,26 @@ function sheetOut(height) {
   document.body.append(el);
   move(el, [{ transform: 'none' }, { transform: 'translateY(105%)' }], 170, { easing: 'cubic-bezier(.4, 0, 1, 1)', fill: 'both' }).then(() => el.remove());
 }
-/** A result has come on the screen (scoreHtml in app.js): its number counts up, and a good one gets confetti. */
+/** The next line of a story: the bubble opens from the side of who speaks, told text rises. */
+function told(line, k) {
+  const wait = k * 90; const bub = line.querySelector('.bub');
+  if (!bub) { comeIn([line], { dy: 16, wait }); return; }
+  unfold(line.querySelector('.ava'), wait); unfold(bub, wait + 40);
+  comeIn(line.querySelectorAll(':scope > button'), { wait: wait + 140 });
+}
+/** A result has come on the screen (scoreHtml in app.js), one part after the other: its number counts up, a passed test gets its seal, and a good one confetti. */
 function cheer(el) {
   const party = el.dataset.cheer; delete el.dataset.cheer;
-  if (el.matches('.score')) countUp(el.querySelector('b'), 0);
   const { left, width, top, bottom } = (el.querySelector('.figure') || el).getBoundingClientRect();
+  if (el.matches('.score')) {
+    const seal = el.querySelector('.seal'); const below = [];
+    for (let next = el.nextElementSibling; next; next = next.nextElementSibling) below.push(next);
+    countUp(el.querySelector('b'), 0);
+    comeIn([...[...el.children].filter((x) => !x.matches('.figure, .seal, b')), ...below], { dy: 14, step: 50, ms: 220, wait: 60 });
+    if (seal) stamp(seal, el, 380);
+    const day = el.parentElement.querySelector('.week [data-from]');
+    if (day) { countUp(el.parentElement.querySelector('.week b'), Number(day.dataset.from), 700); pop(day, 520, 1.35); }
+  }
   if (party && top < innerHeight && bottom > 0) confetti(left + width / 2, Math.max(80, (top + bottom) / 2));
 }
 
@@ -69,6 +86,15 @@ function mood(name, ms = 0) {
   clearTimeout(later);
   setMood(mate.firstElementChild, name);
   if (ms) later = setTimeout(() => mood('diam'), ms);
+}
+/** Says `words` (html) in a bubble beside it, or nothing more. */
+function says(words) {
+  mate.querySelectorAll('.bubble').forEach((el) => el.remove());
+  if (!words) return;
+  const bubble = document.createElement('span');
+  bubble.className = 'bubble'; bubble.innerHTML = words;
+  mate.append(bubble);
+  unfold(bubble, 180);
 }
 /** Where there is room for it: on the edge of the sheet or of the bar with Lanjut, else on the ground under the question. */
 function place(stage, now) {
@@ -107,7 +133,7 @@ function look() {
   app.querySelectorAll('[data-cheer]').forEach(cheer);
   const stage = ON.includes(route()) ? app.querySelector('#stage') : null;
   mate.hidden = !stage;
-  if (!stage) { was = null; at = null; mate.style.transform = ''; clearTimeout(later); return; }
+  if (!stage) { was = null; at = null; mate.style.transform = ''; clearTimeout(later); says(''); return; }
   const fb = stage.querySelector('#fb');
   const bar = Boolean(fb && fb.firstChild); // something stands at the bottom of the screen: the answer, or only buttons
   const sheet = !bar || fb.classList.contains('still') ? '' : fb.querySelector('.feedback.bad') ? 'salah' : 'senang';
@@ -115,25 +141,34 @@ function look() {
   const old = was && was.here === now.here ? was : null; // null: the first look at this screen, which comes in as a whole
   was = now;
   const fresh = !old || now.key !== old.key;
+  const verdict = sheet && sheet !== (old && old.sheet); // an answer was judged just now
+  if (!old) { run = 0; ended = 0; }
+  // "Jawaban saya benar" takes a wrong mark back, and the run goes on where it was.
+  if (verdict && sheet === 'senang') run = (old && old.sheet === 'salah' ? ended : run) + 1; else if (verdict) { ended = run; run = 0; }
   if (old) {
     progress(stage, old.part, now.part);
     if (sheet && !old.sheet) answered(stage, fb);
     if (!sheet && old.sheet) sheetOut(old.height);
     if (!sheet && fresh) arrive(stage);
-    if (old.lines && now.lines > old.lines) comeIn([stage.querySelector('#tale').lastElementChild], { dy: 16 });
+    if (old.lines && now.lines > old.lines) [...stage.querySelectorAll('#tale > .line')].slice(old.lines).forEach(told);
     if (!fresh && now.open && !old.open) comeIn(stage.querySelectorAll('.face .mb, .face .ex, .rate > button'), { dy: 10, step: 16 });
   }
   const hidden = at === null;
   stand(place(stage, now));
-  if (at === null) return;
-  if (sheet) { if (hidden || !old || sheet !== old.sheet) mood(sheet); return; }
+  if (at === null) { says(''); return; }
+  if (sheet) {
+    if (hidden || verdict) mood(sheet);
+    if (verdict) says(sheet === 'senang' ? praised(run) : '');
+    return;
+  }
+  says('');
   if (!hidden && !fresh && !(old && old.sheet)) return;
   if (talking) mood('bicara'); else if (old && now.part > old.part && route() === 'review') mood('senang', 1200); else mood('pikir', 1300);
 }
 
-/** Starts watching. `route()` names the screen, `wanted()` says whether Hong Hong is switched on. */
+/** Starts watching. `route()` names the screen, `wanted()` says whether Hong Hong is switched on, `praised(run)` what it says (html) to that many right answers in a row. */
 export function watchStage(root, options) {
-  app = root; ({ route, wanted } = options);
+  app = root; ({ route, wanted, praised } = options);
   mate = document.createElement('div');
   mate.id = 'hong'; mate.hidden = true; mate.setAttribute('aria-hidden', 'true');
   mate.innerHTML = hong();
@@ -145,6 +180,15 @@ export function watchStage(root, options) {
   document.addEventListener('kartu:said', heard);
   // The end of a sound is not always heard of: Hong Hong stops talking when its hand has waved for six seconds.
   document.addEventListener('animationend', (e) => { if (e.animationName === 'hh-wave') setMood(e.target.closest('.hong'), 'diam'); });
+  // It looks where the finger comes down. When nothing is touched for a while it falls asleep beside the question, and wakes at a touch.
+  let bed = 0;
+  const awake = (e) => {
+    clearTimeout(bed);
+    bed = setTimeout(() => { if (at !== null && was && !was.sheet && !talking && !document.hidden) mood('tidur'); }, 40000);
+    if (at !== null && mate.firstElementChild.dataset.s === 'tidur') mood('pikir', 1300);
+    if (e.clientX && !calm()) document.querySelectorAll('.hong[data-s=diam], .hong[data-s=pikir]').forEach((el) => glance(el, e.clientX, e.clientY));
+  };
+  addEventListener('pointerdown', awake, { passive: true }); addEventListener('keydown', awake);
   // Now and then a sign of life from every Hong Hong on the screen that stands still.
   const live = () => {
     setTimeout(live, 3200 + Math.random() * 2600);

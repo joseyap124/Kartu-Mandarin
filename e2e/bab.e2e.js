@@ -167,6 +167,7 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     seen = await play(page, x);
     assert.ok(seen.length >= 10 && new Set(seen.map((s) => s.kind)).size >= 6, seen.map((s) => s.kind).join());
     await textIs(page, '.score', /100%\s+Bab 3 selesai!/);
+    assert.equal(await page.locator('.score .seal').textContent(), '合格');
     await shot(page, 'bab-selesai');
     S = await state(page);
     assert.ok(S.path['hsk1-03'].t === 100 && S.path['hsk1-03'].d > 0);
@@ -176,11 +177,14 @@ describe('belajar per bab', { concurrency: 3 }, () => {
 
     await go(page, '#bab/1');
     await page.waitForSelector('.path .done');
+    assert.equal(await page.locator('.path .done.new').count(), 1, 'passed since the list was last seen: its tick comes in');
     assert.match(await page.locator('.psum').innerText(), /1 dari 19 bab selesai\s+6 kata dipelajari/);
     assert.match(await page.locator('.path .cur').innerText(), /Makanan & Minuman/);
     await go(page, '#');
     await textIs(page, '#pathrow', /Bab 4: Makanan & Minuman · Kata baru/);
     assert.equal(await page.locator('.xtile[href="#bab/1"]').count(), 0, 'one way in, not two');
+    await go(page, '#bab/1'); await page.waitForSelector('.path .done');
+    assert.equal(await page.locator('.path .done.new').count(), 0, 'only once');
     assert.deepEqual(errors, []);
     await page.close();
   });
@@ -205,6 +209,7 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     assert.deepEqual((await screen(page)).opts, before.opts, 'still the same question');
     const seen = await play(page, x, () => true);
     await textIs(page, '.score', /^0%\s+Belum lulus/);
+    assert.equal(await page.locator('.seal').count(), 0);
     assert.match(await page.locator('.sec h2').innerText(), new RegExp(`Perlu diulang \\(${seen.length + 1}\\)`));
     let S = await state(page);
     assert.ok(!S.path['hsk1-01'].d);

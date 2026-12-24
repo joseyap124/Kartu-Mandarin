@@ -67,5 +67,23 @@ export function greeting(hour, { goal = 0, done = 0 } = {}) {
   return { zh: '晚上好！', py: 'wǎnshang hǎo', id: 'selamat malam!' };
 }
 
+/** What Hong Hong says to `run` right answers one after the other: at three, five, ten, and at every five after that. { zh, py } */
+export function praise(run) {
+  if (run === 3) return { zh: '很好！', py: 'hěn hǎo' };
+  if (run === 5) return { zh: '真棒！', py: 'zhēn bàng' };
+  if (run < 10 || run % 5) return null;
+  return run % 10 ? { zh: '太棒了！', py: 'tài bàng le' } : { zh: '太厉害了！', py: 'tài lìhai le' };
+}
+
+/** Its face turns to the point (x, y) of the screen for a moment. */
+export function glance(svg, x, y) {
+  const { left, top, width, height } = svg.getBoundingClientRect();
+  if (!width || top > innerHeight) return;
+  const dx = x - left - width / 2; const dy = y - top - height / 2; const far = Math.hypot(dx, dy) || 1;
+  const face = svg.querySelector('.face');
+  face.style.transform = `translate(${((dx / far) * 6).toFixed(1)}px, ${((dy / far) * 6).toFixed(1)}px)`;
+  setTimeout(() => { face.style.transform = ''; }, 700);
+}
+
 /** The mood that goes with a result in percent. */
 export const moodOf = (pct) => (pct >= 80 ? 'selesai' : pct >= 50 ? 'senang' : 'bicara');

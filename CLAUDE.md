@@ -298,7 +298,9 @@ tingkat yang baru diambil saat tingkat itu dibuka.
 - `ask(msg, yes)` memakai satu dialog; pertanyaan yang tertinggal terbuka dihitung Batal.
 - `route()` memberi setiap entri riwayat nomor di `history.state.k`. Kembali/maju memulihkan posisi gulir
   halaman daftar (`KEEP_SCROLL`); kunjungan baru mulai dari atas.
-- Halaman baru bergeser masuk searah (lihat *Hong Hong dan gerak*). Tombol mengecil sedikit saat ditekan.
+- Halaman baru bergeser masuk searah (lihat *Hong Hong dan gerak*). Tombol mengecil sedikit saat ditekan. Tombol utama, dan di
+  mode belajar semua yang dipakai menjawab (pilihan, ubin, penilaian, kotak Cocokkan), adalah tuts dengan tepi bawah (`--edge`)
+  yang tenggelam di bawah jari. Tombol jawaban jenis baru masuk ke daftar yang sama di `style.css`.
 
 ## Hong Hong dan gerak
 
@@ -316,9 +318,20 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
   satu cukup ditambahkan ke `ON`. Hong Hong di samping soal (`#hong`) berada di luar `#app`; `place()` menyembunyikannya bila
   tidak ada ruang kosong. Ia tidak boleh menutupi teks atau tombol, dan tidak muncul bila ada waktu berjalan, di Tes, Kuis,
   Simulasi, Cocokkan, dan Tulis.
+- `web/lib/follow.js` menunjukkan apa yang sedang diucapkan: tombol suaranya bergelombang (`.sounding`) dan kata demi kata
+  kalimatnya menyala (`.lit`). Ia hanya mendengar tiga peristiwa dari `app.js`: `kartu:say` (`h`, `sentence`, `from`),
+  `kartu:word` (`at`, `to`: huruf ke berapa di `h`), dan `kartu:said`. Sumber posisinya: awal setiap rekaman, `onboundary` di web,
+  dan `onRangeStart` dari plugin suara Android; suara yang tidak memberi tahu posisinya tidak menyalakan apa pun (jangan ditebak
+  dengan waktu). Kalimat dicari di antara `.w`, `ruby`, dan `.u`, jadi kalimat yang digambar cara lain perlu salah satunya; dalam
+  hanzi tradisional elemennya membawa bentuk sederhananya di `data-w` atau `data-z`. Pilihan yang masih bisa dipilih tidak pernah
+  menyala, karena itu membocorkan jawaban.
+- Benar beruntun dihitung `stage.js` selama satu layar latihan; pada 3, 5, 10, dan setiap 5 berikutnya Hong Hong memuji
+  (`praise()` di `hong.js`) dalam balon di sampingnya, hanya bila ada ruang untuk Hong Hong. Ia tertidur setelah 40 detik tanpa
+  sentuhan dan bangun saat disentuh.
 - Di `app.js`: hasil latihan memakai `scoreHtml()` (angka naik, konfeti mulai 80%) dan dilihat dari atas (`fromTop()`), layar
   kosong memakai `emptyArt()`, tempat lain `hongOr(mood, kelas, pengganti)`. Hong Hong `aria-hidden`; yang penting selalu
-  tertulis di sampingnya. Paling banyak satu per layar.
+  tertulis di sampingnya. Paling banyak satu per layar. Cap merah 合格 (`seal`) hanya untuk tes yang lulus, dan deretan hari
+  (`weekHtml()`) hanya di hasil pertama setiap hari.
 - Kecepatan nomor satu: paling lama ±0,3 detik, dan ketukan berikutnya tidak pernah menunggu. Selama layar bergeser, halaman
   hanyalah gambar yang tidak mendengar ketukan, jadi sentuhan mengakhiri geseran dan ketukannya diteruskan (`touched`/`tapped`).
   Baca `getBoundingClientRect()`/`innerWidth` **sebelum** mengubah DOM; sesudahnya peramban menghitung tata letak sekali lagi.

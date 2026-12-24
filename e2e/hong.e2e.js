@@ -200,3 +200,177 @@ test('a good result: the number counts up but reads right from the start, with c
   await page.waitForFunction(() => !document.querySelector('[data-count], .bits'), null, { timeout: 4000 });
   assert.deepEqual(errors, []);
 });
+
+/** Every group of words that lit up from now on, in order, and whether the button showed that it plays. */
+const watchLit = (page) => page.evaluate(() => {
+  window.__lit = []; window.__waves = new Set();
+  const look = () => {
+    const now = [...document.querySelectorAll('.lit')].map((el) => { const c = el.cloneNode(true); c.querySelectorAll('rt').forEach((r) => r.remove()); return c.textContent.trim(); }).join('+');
+    if (now && now !== window.__lit.at(-1)) window.__lit.push(now);
+    document.querySelectorAll('.sounding').forEach((el) => window.__waves.add(el.id || el.getAttribute('aria-label')));
+  };
+  new MutationObserver(look).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] });
+});
+const quiet = (page) => page.waitForFunction(() => !document.querySelector('.lit, .sounding'), null, { timeout: 4000 });
+
+test('the words of a sentence light up as they are said, and the button that was pressed shows that it plays', async () => {
+  const { page, errors } = await open(420);
+  // The voice of the browser tells where it is, word by word; recordings last a moment.
+  await page.evaluate(() => {
+    window.speechSynthesis.cancel = () => {};
+    window.speechSynthesis.speak = (u) => {
+      window.__voice = u.text;
+      const words = [...new Intl.Segmenter('zh', { granularity: 'word' }).segment(u.text)].filter((w) => w.isWordLike);
+      words.forEach((w, k) => setTimeout(() => u.onboundary?.({ name: 'word', charIndex: w.index, charLength: w.segment.length }), 30 + k * 40));
+      setTimeout(() => u.onend?.(), 60 + words.length * 40);
+    };
+    HTMLMediaElement.prototype.play = function play() { setTimeout(() => this.dispatchEvent(new Event('ended')), 30); return Promise.resolve(); };
+  });
+  await watchLit(page);
+  const bare = (t) => t.replace(/[^\p{Script=Han}]/gu, '');
+  const lineOf = (n) => page.evaluate((k) => { const c = document.querySelectorAll('#tale .rtext')[k].cloneNode(true); c.querySelectorAll('rt').forEach((r) => r.remove()); return c.textContent; }, n);
+  const play = async (n) => {
+    await quiet(page);
+    await page.evaluate(() => { window.__lit.length = 0; window.__waves.clear(); });
+    await page.locator('.line [data-say]').nth(n).click();
+    await page.waitForFunction(() => window.__lit.length > 3); await quiet(page);
+    return page.evaluate(() => ({ lit: window.__lit, waves: [...window.__waves] }));
+  };
+  for (const voice of ['tts', 'rec']) {
+    if (voice === 'rec') { await goTo(page, '#settings', '#sentVoice'); await page.locator('#sentVoice input[value=rec]').check(); }
+    await goTo(page, '#langkah/hsk1-04-cerita', '#tale .line');
+    // A new line is said by itself.
+    await page.waitForFunction(() => window.__lit.length > 3); await quiet(page);
+    await page.evaluate(() => { window.__lit.length = 0; });
+    await page.locator('#cont').click(); await page.waitForFunction(() => window.__lit.length > 3);
+    for (const n of [1, 0]) {
+      const { lit, waves } = await play(n);
+      assert.equal(lit.join('').replace(/\+/g, ''), bare(await lineOf(n)), `${voice}: every word of the line that was pressed, in its order`);
+      assert.deepEqual(waves, ['Dengarkan kalimat']);
+    }
+  }
+  // In traditional hanzi the voice still reads the simplified sentence.
+  await page.evaluate(() => { const k = 'kartu-mandarin.v1'; const s = JSON.parse(localStorage.getItem(k)); s.set.script = 'trad'; localStorage.setItem(k, JSON.stringify(s)); });
+  await page.goto(`${URL}?trad#langkah/hsk1-04-cerita`); await page.waitForSelector('#tale .line');
+  await page.evaluate(() => { HTMLMediaElement.prototype.play = function play() { setTimeout(() => this.dispatchEvent(new Event('ended')), 30); return Promise.resolve(); }; });
+  await watchLit(page); await landed(page); await page.waitForTimeout(200);
+  const { lit } = await play(0);
+  assert.equal(lit.join(''), bare(await lineOf(0))); assert.match(lit.join(''), /東西/);
+  assert.deepEqual(errors, []);
+});
+
+test('Android: the phone\'s voice says which word it is at, and the word lights up', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 420, height: 933 }, hasTouch: true, isMobile: true });
+  await ctx.addInitScript(() => {
+    const heard = [];
+    const own = { TextToSpeech: {
+      addListener: (what, fn) => { heard.push([what, fn]); return Promise.resolve({ remove() {} }); }, stop: () => Promise.resolve(), getSupportedVoices: () => Promise.resolve({ voices: [] }),
+      speak: async ({ text }) => {
+        window.__listeners = heard.length;
+        for (let k = 0; k < text.length; k++) { await new Promise((ok) => setTimeout(ok, 25)); heard.forEach(([what, fn]) => { if (what === 'onRangeStart') fn({ start: k, end: k + 1, spokenWord: text[k] }); }); }
+      } } };
+    const stub = (name) => own[name] || new Proxy({}, { get: (_, k) => (k === 'addListener' ? () => Promise.resolve({ remove() {} }) : k === 'getInfo' ? () => Promise.resolve({ version: '1.0.185' }) : () => Promise.resolve({})) });
+    window.Capacitor = { isNativePlatform: () => true, getPlatform: () => 'android', Plugins: new Proxy({}, { get: (_, n) => stub(String(n)) }) };
+  });
+  const page = await ctx.newPage();
+  const errors = []; page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort()); await page.route('https://api.github.com/**', (r) => r.abort());
+  await page.goto(URL); await skipWelcome(page); await watchLit(page);
+  await goTo(page, '#langkah/hsk1-04-cerita', '#tale .line');
+  await page.waitForFunction(() => window.__lit.length > 3); await quiet(page);
+  assert.deepEqual(await page.evaluate(() => window.__lit), ['安妮', '的', '病', '好', '了', '她', '很', '想', '吃', '东西'], 'a word once, however many characters it has');
+  await page.locator('#cont').click(); await page.waitForFunction(() => window.__lit.length > 12);
+  assert.equal(await page.evaluate(() => window.__listeners), 1, 'asked once');
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
+test('nothing lights up in the answers while there is still something to choose', async () => {
+  const { page, errors } = await open(420);
+  await stubSpeech(page);
+  await goTo(page, '#tbq/1', '.opt ruby');
+  const says = () => page.evaluate(() => {
+    const el = [...document.querySelectorAll('.opt')].find((o) => o.querySelector('ruby')).cloneNode(true); el.querySelectorAll('rt, kbd').forEach((r) => r.remove());
+    const h = el.textContent.trim();
+    document.dispatchEvent(new CustomEvent('kartu:say', { detail: { h, sentence: true } }));
+    document.dispatchEvent(new CustomEvent('kartu:word', { detail: { at: 0, to: 1 } }));
+    const n = document.querySelectorAll('.lit').length;
+    document.dispatchEvent(new CustomEvent('kartu:said'));
+    return [n, document.querySelectorAll('.lit').length];
+  });
+  assert.deepEqual(await says(), [0, 0]);
+  await page.locator('.opt').first().click(); await page.waitForSelector('#fb .feedback');
+  assert.deepEqual(await says(), [1, 0], 'after the answer the words may');
+  assert.deepEqual(errors, []);
+});
+
+test('three right answers in a row: Hong Hong says so in a bubble that covers nothing, and a wrong one starts anew', async () => {
+  const { page, errors } = await open(420);
+  await stubSpeech(page);
+  await goTo(page, `#listen/${await deckId(page)}`, '.opt');
+  const bubble = page.locator('#hong .bubble');
+  const answer = async (right) => {
+    const said = await lastSaid(page);
+    if (right) await (await exactOpt(page, said)).click();
+    else await page.locator('.opt').nth(await page.locator('.opt').evaluateAll((els, t) => els.findIndex((e) => e.textContent.replace(/^\s*\d/, '').trim() !== t), said)).click();
+    await page.waitForSelector('#cont');
+  };
+  const on = async () => { await page.locator('#cont').click(); await page.waitForSelector('.opt:not(:disabled)'); };
+  for (let k = 0; k < 2; k++) { await answer(true); assert.equal(await bubble.count(), 0); await on(); }
+  await answer(true);
+  assert.match(await bubble.innerText(), /^很好！\s+hěn hǎo · 3 benar beruntun$/);
+  await waitSeen(page, 'senang');
+  const over = await page.evaluate(() => { const r = document.querySelector('#hong .bubble').getBoundingClientRect(); return [r.left >= 0, [...document.querySelectorAll('#stage .opt, #fb .feedback, #stage .lvl')].filter((o) => { const b = o.getBoundingClientRect(); return b.left < r.right && b.right > r.left && b.top < r.bottom && b.bottom > r.top; }).length]; });
+  assert.deepEqual(over, [true, 0]);
+  await shot(page, '63-hong-beruntun');
+  await on(); assert.equal(await bubble.count(), 0, 'gone with the next question');
+  await answer(false); assert.equal(await bubble.count(), 0); await on();
+  await answer(true); await on(); await answer(true); assert.equal(await bubble.count(), 0, 'two after a wrong one'); await on();
+  await answer(true); assert.match(await bubble.innerText(), /3 benar beruntun/);
+  assert.deepEqual(errors, []);
+});
+
+test('the first result of a day shows the days in a row, once', async () => {
+  const { page, errors } = await open(420);
+  await page.evaluate(() => {
+    const k = 'kartu-mandarin.v1'; const s = JSON.parse(localStorage.getItem(k));
+    const day = (n) => { const t = new Date(); t.setDate(t.getDate() - n); return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`; };
+    s.streak = { last: day(1), n: 3, best: 9 }; s.log = { [day(1)]: [12, 10], [day(2)]: [4, 4], [day(3)]: [9, 9], [day(6)]: [2, 1] };
+    localStorage.setItem(k, JSON.stringify(s));
+  });
+  await page.reload(); await page.waitForSelector('.daycard');
+  await stubSpeech(page);
+  const round = async () => {
+    await goTo(page, `#listen/${await deckId(page)}`, '.opt');
+    for (let k = 0; k < 10; k++) { await (await exactOpt(page, await lastSaid(page))).evaluate((el) => el.click()); await page.evaluate(() => document.querySelector('#cont').click()); }
+    await page.waitForSelector('.score');
+  };
+  await round();
+  assert.match(await page.locator('.week p').innerText(), /^4\s+hari beruntun$/);
+  assert.deepEqual(await page.locator('.week li').evaluateAll((els) => els.map((e) => e.classList.contains('ok'))), [true, false, false, true, true, true, true], 'the days that were learned on');
+  await noOverflow(page); await shot(page, '64-hari-beruntun');
+  await goTo(page, '#', '.daycard'); await round();
+  assert.equal(await page.locator('.week').count(), 0, 'not again today');
+  assert.deepEqual(errors, []);
+});
+
+test('Hong Hong falls asleep when nothing is touched for a while, and wakes at a touch', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 420, height: 933 }, hasTouch: true, isMobile: true });
+  const page = await ctx.newPage();
+  const errors = []; page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.goto(URL);
+  await skipWelcome(page); await stubSpeech(page);
+  await goTo(page, `#listen/${await deckId(page)}`, '.opt');
+  await waitSeen(page, 'diam', 'pikir');
+  await page.clock.install();
+  await page.touchscreen.tap(30, 700); // the clock of the wait starts at a touch
+  await page.clock.runFor(39000); assert.notEqual(await page.locator('#hong .hong').getAttribute('data-s'), 'tidur');
+  await page.clock.runFor(2000); assert.equal(await page.locator('#hong .hong').getAttribute('data-s'), 'tidur');
+  await page.touchscreen.tap(30, 700); assert.equal(await page.locator('#hong .hong').getAttribute('data-s'), 'pikir');
+  assert.match(await page.locator('#hong .face').getAttribute('style'), /translate\(-\d/, 'it looks at the finger');
+  await page.clock.runFor(3000); assert.equal(await page.locator('#hong .hong').getAttribute('data-s'), 'diam');
+  assert.equal(await page.locator('#hong .face').getAttribute('style'), '');
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});

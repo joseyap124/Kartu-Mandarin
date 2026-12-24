@@ -14,7 +14,7 @@
   color-scheme: light;
   --red: #c8102e; --red-2: #a00d25; --accent: #c8102e; --on-red: #fff;
   --bg: #ffffff; --surface: #f6f3f1; --surface-2: #ece7e3; --ink: #1d1715; --mute: #675e59; --line: #e2dcd8;
-  --gold: #b97800; --gold-ink: #8a5a00; --gold-bg: #fff1cc; --ok: #11743f; --ok-bg: #e3f5ea; --bad: #c8102e; --bad-bg: #fde6e9;
+  --gold: #b97800; --gold-ink: #8a5a00; --gold-bg: #fff1cc; --lit: #ffe08f; --ok: #11743f; --ok-bg: #e3f5ea; --bad: #c8102e; --bad-bg: #fde6e9;
   --t1: #b5179e; --t2: #9f5300; --t3: #107536; --t4: #1a56c4; --t5: #6e6560;
   --grid: rgba(200, 16, 46, .28);
   --hz: "Kartu Hanzi", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", "WenQuanYi Zen Hei", sans-serif;
@@ -22,11 +22,12 @@
   --bottom: max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px));
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme=light]) { color-scheme: dark; --red: #b80f2a; --red-2: #8e0b20; --accent: #ff5c72; --bg: #15110f; --surface: #211b18; --surface-2: #2d2522; --ink: #f4ede8; --mute: #b5aaa3; --line: #3b322e; --gold: #f2b53c; --gold-ink: #f2b53c; --gold-bg: #3a2c0c; --ok: #5bd08b; --ok-bg: #12301f; --bad: #ff7b8a; --bad-bg: #3a1419; --t1: #e879d9; --t2: #ffa94d; --t3: #5fd385; --t4: #78a9ff; --t5: #a69c96; --grid: rgba(255, 120, 135, .22); }
+  :root:not([data-theme=light]) { color-scheme: dark; --red: #b80f2a; --red-2: #8e0b20; --accent: #ff5c72; --bg: #15110f; --surface: #211b18; --surface-2: #2d2522; --ink: #f4ede8; --mute: #b5aaa3; --line: #3b322e; --gold: #f2b53c; --gold-ink: #f2b53c; --gold-bg: #3a2c0c; --lit: #5b430d; --ok: #5bd08b; --ok-bg: #12301f; --bad: #ff7b8a; --bad-bg: #3a1419; --t1: #e879d9; --t2: #ffa94d; --t3: #5fd385; --t4: #78a9ff; --t5: #a69c96; --grid: rgba(255, 120, 135, .22); }
 }
-:root[data-theme=dark] { color-scheme: dark; --red: #b80f2a; --red-2: #8e0b20; --accent: #ff5c72; --bg: #15110f; --surface: #211b18; --surface-2: #2d2522; --ink: #f4ede8; --mute: #b5aaa3; --line: #3b322e; --gold: #f2b53c; --gold-ink: #f2b53c; --gold-bg: #3a2c0c; --ok: #5bd08b; --ok-bg: #12301f; --bad: #ff7b8a; --bad-bg: #3a1419; --t1: #e879d9; --t2: #ffa94d; --t3: #5fd385; --t4: #78a9ff; --t5: #a69c96; --grid: rgba(255, 120, 135, .22); }
+:root[data-theme=dark] { color-scheme: dark; --red: #b80f2a; --red-2: #8e0b20; --accent: #ff5c72; --bg: #15110f; --surface: #211b18; --surface-2: #2d2522; --ink: #f4ede8; --mute: #b5aaa3; --line: #3b322e; --gold: #f2b53c; --gold-ink: #f2b53c; --gold-bg: #3a2c0c; --lit: #5b430d; --ok: #5bd08b; --ok-bg: #12301f; --bad: #ff7b8a; --bad-bg: #3a1419; --t1: #e879d9; --t2: #ffa94d; --t3: #5fd385; --t4: #78a9ff; --t5: #a69c96; --grid: rgba(255, 120, 135, .22); }
 
 * { box-sizing: border-box; min-width: 0; }
+[hidden] { display: none !important; } /* also what has a display of its own, such as a button */
 html, body { margin: 0; background: var(--bg); color: var(--ink); }
 body { font: 16px/1.5 "Noto Sans", system-ui, sans-serif; overflow-x: clip; -webkit-tap-highlight-color: transparent; }
 #app { overflow-x: clip; } /* what moves in or out at the side must not widen the page: a phone would zoom out for it */
@@ -51,7 +52,7 @@ h1, h2, h3, p { margin: 0; }
 .icon svg { width: 24px; height: 24px; }
 .page { max-width: 720px; margin: 0 auto; padding: 16px 16px calc(96px + var(--bottom)); }
 
-.btn { min-height: 44px; padding: 10px 16px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg); font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; }
+.btn { min-height: 44px; padding: 10px 16px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg); font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-align: center; text-decoration: none; }
 .btn.primary { background: var(--red); border-color: var(--red); color: var(--on-red); }
 .btn.primary:hover { background: var(--red-2); }
 .btn.ghost { background: transparent; }
@@ -197,13 +198,14 @@ input.hz-in { font-family: var(--hz); font-size: 20px; }
 
 /* Match */
 .board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-.cell { min-height: 92px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--bg); padding: 8px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; text-align: center; transition: opacity .25s, transform .25s; }
+.cell { min-height: 92px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--bg); padding: 8px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; text-align: center; }
 .cell .hz { font-size: 30px; }
 .cell .hz.l3 { font-size: 24px; }
 .cell .hz.l5 { font-size: 18px; }
 .cell.sel { border-color: var(--ink); background: var(--surface); }
 .cell.bad { border-color: var(--bad); background: var(--bad-bg); }
-.cell.gone { opacity: 0; transform: scale(.8); pointer-events: none; }
+.cell.gone { opacity: 0; pointer-events: none; animation: cell-gone .36s ease-in-out; }
+@keyframes cell-gone { 0% { opacity: 1; } 30% { opacity: 1; transform: scale(1.08); border-color: var(--ok); background: var(--ok-bg); } 100% { opacity: 0; transform: scale(.5); } }
 .timer { font-size: 28px; font-weight: 800; font-variant-numeric: tabular-nums; }
 
 /* Review */
@@ -241,7 +243,7 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
   .cell { min-height: 80px; font-size: 14px; }
   .rate button { font-size: 14px; }
 }
-@media (prefers-reduced-motion: reduce) { .card, .cell { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .card, .cell { transition: none; } .cell.gone { animation: none; } }
 .fab svg, .btn svg, .chip svg { width: 20px; height: 20px; flex: none; }
 
 /* listening, tone and writing drills */
@@ -263,7 +265,6 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
 .tzg.writer { width: min(100%, 560px); margin: 0 auto; touch-action: none; } /* the width that fits the screen: fit() in writeView */
 .tzg.writer svg { position: relative; display: block; }
 .write-done { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
-.write-done[hidden] { display: none; }
 .tzg.sm { width: 40px; border-width: 1.5px; }
 .tzg.sm span { font-size: 26px; }
 .tzg.sm.good { border-color: var(--ok); } .tzg.sm.meh { border-color: var(--gold); }
@@ -540,11 +541,28 @@ body.study #app.enter > .page { animation-name: scr-fade; }
 .btn, .opt, .tile, .mode, .chip, .mockcta, .icon { touch-action: manipulation; transition: transform .12s ease, background-color .15s, border-color .15s, color .15s; }
 .btn:active:not(:disabled), .opt:active:not(:disabled), .tile:active, .mode:active, .chip:active, .mockcta:active { transform: scale(.97); }
 .icon:active { transform: scale(.92); }
+/* The main button, and in a study mode everything to answer with, is a key with an edge: it sinks under the finger. */
+.btn.primary, body.study .opt, body.study .wtile, body.study .rate button, .cell { --edge: var(--key); box-shadow: 0 3px 0 var(--edge); transition: transform .08s ease-out, box-shadow .08s ease-out, background-color .15s, border-color .15s, color .15s; }
+.btn.primary { --edge: var(--red-2); }
+.btn.primary:active:not(:disabled), body.study .opt:active:not(:disabled), body.study .wtile:active:not(:disabled), body.study .rate button:active, .cell:active { transform: translateY(3px); box-shadow: 0 0 0 var(--edge); }
+body.study .opt.right { --edge: var(--ok); }
+body.study .opt.wrong, .cell.bad { --edge: var(--bad); }
+/* After an answer the others step back, so that the right one stands out. */
+body.study .opts:not(.few) > .opt:disabled:not(.right):not(.wrong) { opacity: .62; box-shadow: none; animation: step-back .2s ease-out; }
+@keyframes step-back { from { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
-  #app.enter > .page { animation: none; }
+  #app.enter > .page, .sounding .wave, body.study .opts > .opt { animation: none !important; }
+  .rtext .w, .sent ruby, .u { transition: none; }
   .btn, .opt, .tile, .mode, .chip, .mockcta, .icon { transition: none; }
   .btn:active:not(:disabled), .opt:active:not(:disabled), .tile:active, .mode:active, .chip:active, .mockcta:active, .icon:active { transform: none; }
 }
+/* What is being said (lib/follow.js): the waves of the button run outward, and the word lies on a mark. */
+.sounding:not(.primary) > svg { color: var(--accent); }
+.sounding .wave { animation: wave .9s ease-in-out 12; }
+.sounding .wave.b { animation-delay: .18s; }
+@keyframes wave { 0%, 100% { opacity: 1; } 35% { opacity: .15; } }
+.rtext .w, .sent ruby, .u { border-radius: 7px; transition: background-color .16s, box-shadow .16s; }
+.w.lit, ruby.lit, .u.lit { background: var(--lit); box-shadow: 0 0 0 2px var(--lit); transition-duration: .06s; }
 /* Pinyin above hanzi: one unbreakable box. Chromium spreads ruby text that is narrower than its
    hanzi and then pulls apart a capital toned vowel (Ā → "A ¯"), which a box prevents. */
 rt > span { display: inline-block; }
@@ -689,9 +707,9 @@ mark.gk { background: var(--gold-bg); color: inherit; border-radius: 6px; box-sh
 /* ---------- Layout after Quizlet and Knowt (2026-12) ----------
    A light header the colour of the page, white cards with a soft shadow, a bottom tab bar on the
    top-level pages, sideways rows of sets, and a swipeable card preview on a set. Red stays the accent. */
-:root { --page: #f7f5f3; --shadow: 0 1px 2px rgba(40, 20, 15, .06), 0 2px 10px rgba(40, 20, 15, .06); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) { --page: #100c0b; --shadow: 0 1px 2px rgba(0, 0, 0, .4); } }
-:root[data-theme=dark] { --page: #100c0b; --shadow: 0 1px 2px rgba(0, 0, 0, .4); }
+:root { --key: #d6cec9; --page: #f7f5f3; --shadow: 0 1px 2px rgba(40, 20, 15, .06), 0 2px 10px rgba(40, 20, 15, .06); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) { --key: #2e2623; --page: #100c0b; --shadow: 0 1px 2px rgba(0, 0, 0, .4); } }
+:root[data-theme=dark] { --key: #2e2623; --page: #100c0b; --shadow: 0 1px 2px rgba(0, 0, 0, .4); }
 html, body { background: var(--page); }
 
 .top { background: var(--page); color: var(--ink); border-bottom: 1px solid transparent; }
@@ -732,7 +750,7 @@ h2.sec a { font-size: 14px; font-weight: 700; color: var(--accent); text-decorat
 
 /* Bottom tab bar */
 .tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 7; display: grid; grid-template-columns: repeat(5, 1fr); align-items: end; padding: 6px max(8px, calc((100vw - 720px) / 2)) calc(6px + var(--bottom)); background: var(--bg); border-top: 1px solid var(--line); }
-.tabbar[hidden], body.typing .tabbar { display: none; }
+body.typing .tabbar { display: none; }
 .tabbar a { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 48px; justify-content: center; color: var(--mute); text-decoration: none; font-size: 12px; font-weight: 700; border-radius: 12px; }
 .tabbar a svg { width: 24px; height: 24px; }
 .tabbar a[aria-current=page] { color: var(--accent); }
@@ -950,7 +968,6 @@ dialog.setpick { width: min(420px, calc(100vw - 24px)); }
 .qrow.tall { align-items: flex-start; }
 .qrow .btn { flex: none; min-height: 46px; }
 .qrow .btn[aria-expanded=true] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
-.hw[hidden], .hw.dock[hidden] { display: none; }
 /* Docked at the bottom like a keyboard: candidates, then the pad with its keys beside it */
 .hw.dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; background: var(--surface); border-top: 1px solid var(--line); padding: 8px max(8px, calc((100vw - 720px) / 2)) calc(8px + var(--bottom)); display: flex; flex-direction: column; gap: 8px; box-shadow: 0 -6px 16px rgba(0, 0, 0, .06); }
 body.hwdock .tabbar { display: none; }
@@ -1015,7 +1032,7 @@ html { scroll-padding-top: calc(80px + var(--top)); scroll-padding-bottom: calc(
 body.study .page.wpage { padding-bottom: calc(12px + var(--bottom)); }
 .q.wq { gap: 10px; padding-block: 0; }
 .wtools { justify-content: center; }
-.wtools[hidden], .wnote[hidden], .wq > #fb:empty { display: none; }
+.wq > #fb:empty { display: none; }
 @media (max-width: 380px) { .wtools { flex-wrap: nowrap; } .wtools .btn { padding-inline: 8px; } }
 .wq .prompt { padding: 0; gap: 2px; }
 .wsay { display: flex; align-items: center; gap: 4px; }
@@ -1031,7 +1048,6 @@ body.study .page.wpage { padding-bottom: calc(12px + var(--bottom)); }
 .wkeys .btn { min-width: 0; padding-inline: 8px; }
 /* On a narrow phone the two small keys keep only their icons, so all three stay on one row. */
 @media (max-width: 380px) { .wkeys .btn[aria-label] span { display: none; } }
-.row.wkeys[hidden] { display: none; }
 .wkeys .btn svg { width: 18px; height: 18px; }
 .wnote { min-height: 22px; text-align: center; font-weight: 600; color: var(--mute); }
 @media (max-height: 700px) { .wnote { min-height: 0; } }
@@ -1066,6 +1082,15 @@ body.study .page.wpage { padding-bottom: calc(12px + var(--bottom)); }
 .path > li:last-child::before { display: none; }
 .path > .done::before { background: var(--ok); }
 .path .done .cno { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
+/* The one to go on with sends out two rings; a chapter just passed gets its tick, and the path runs on to the next. */
+.path .cno.now { position: relative; }
+.path .cno.now::after { content: ""; position: absolute; top: -2px; right: -2px; bottom: -2px; left: -2px; border: 2px solid var(--accent); border-radius: 50%; opacity: 0; animation: ring 1.1s ease-out .5s 2; }
+@keyframes ring { from { transform: none; opacity: .9; } to { transform: scale(1.7); opacity: 0; } }
+.path .new .cno { animation: tick .34s cubic-bezier(.34, 1.45, .5, 1) .15s backwards; }
+.path .new::before { transform-origin: 50% 0; animation: run-on .35s ease-in-out .4s backwards; }
+@keyframes tick { from { transform: scale(.4); opacity: 0; } }
+@keyframes run-on { from { transform: scaleY(0); } }
+@media (prefers-reduced-motion: reduce) { .path .cno.now::after, .path .new .cno, .path .new::before { animation: none; } }
 .chap { position: relative; padding: 12px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); box-shadow: var(--shadow); }
 .path .cur .chap { border: 1.5px solid var(--accent); }
 .chap > a:first-child { color: inherit; text-decoration: none; }
@@ -1127,6 +1152,8 @@ body.study #fb.still { border-top-color: transparent; border-radius: 0; box-shad
 .line .rtr { margin: 2px 0 0; font-size: 14px; color: var(--mute); }
 .ava { width: 36px; height: 36px; flex: none; display: grid; place-items: center; border-radius: 50%; background: var(--surface-2); color: var(--ink); font-size: 18px; font-weight: 700; }
 .bub { padding: 10px 14px 12px; border: 1px solid var(--line); border-radius: 4px 16px 16px 16px; background: var(--bg); box-shadow: var(--shadow); }
+.bub { transform-origin: 0 0; }
+.line.me .bub { transform-origin: 100% 0; }
 .bub b { display: block; font-size: 13px; color: var(--mute); }
 .line.me { flex-direction: row-reverse; }
 .line.me .bub { border-radius: 16px 4px 16px 16px; }
@@ -1145,6 +1172,19 @@ body.study #fb.still { border-top-color: transparent; border-radius: 0; box-shad
 .fin { width: 64px; height: 64px; display: grid; place-items: center; border-radius: 50%; background: var(--ok-bg); color: var(--ok); }
 .fin svg { width: 34px; height: 34px; }
 .pend { display: grid; gap: 8px; margin-top: 14px; }
+/* A passed test: the seal 合格, "lulus", as it is put on Chinese certificates */
+.score { position: relative; }
+.seal { position: absolute; top: 16px; right: 16px; width: 58px; height: 58px; display: grid; place-items: center; border-radius: 9px; background: #c8102e; color: #fff6ea; box-shadow: inset 0 0 0 3px #c8102e, inset 0 0 0 4.5px #fff6ea; font-size: 21px; font-weight: 700; line-height: 1; letter-spacing: 1px; writing-mode: vertical-rl; transform: rotate(-9deg); }
+/* The first result of a day: the streak, and the last seven days */
+.week { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 14px; margin: 0 0 14px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg); box-shadow: var(--shadow); }
+.week p { font-size: 13px; line-height: 1.2; color: var(--mute); text-align: center; }
+.week b { display: block; font-size: 30px; line-height: 1.1; color: var(--gold-ink); font-variant-numeric: tabular-nums; }
+.week ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; }
+.week li { display: grid; justify-items: center; gap: 4px; font-size: 12px; color: var(--mute); }
+.week i { width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%; background: var(--surface-2); }
+.week .ok i { background: var(--gold); color: var(--bg); }
+.week [data-from] { color: var(--ink); font-weight: 700; }
+.week svg { width: 14px; height: 14px; }
 
 /* ---------- Hong Hong, the red panda (lib/hong.js) ----------
    The mood is data-s on the drawing. Every movement comes to an end by itself, so that nothing is painted
@@ -1242,3 +1282,6 @@ body.study #fb.still { border-top-color: transparent; border-radius: 0; box-shad
 .bubble::before { content: ""; position: absolute; left: -6px; top: 50%; width: 10px; height: 10px; margin-top: -5px; border: solid var(--line); border-width: 0 0 1px 1px; background: var(--bg); transform: rotate(45deg); }
 .bubble b { display: block; font-size: 20px; line-height: 1.3; }
 .bubble small { display: block; font-size: 14px; color: var(--mute); }
+#hong .bubble { position: absolute; right: calc(100% + 4px); bottom: calc(var(--bottom) + 14px); width: max-content; max-width: calc(100vw - 128px); padding: 6px 14px 7px; transform-origin: 100% 60%; }
+#hong .bubble::before { left: auto; right: -6px; border-width: 1px 1px 0 0; }
+@media (max-height: 699px) { #hong .bubble { bottom: calc(var(--bottom) + 8px); padding: 3px 12px 4px; } #hong .bubble b { font-size: 17px; } #hong .bubble small { font-size: 13px; } }

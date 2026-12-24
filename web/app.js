@@ -29,8 +29,9 @@ import { buildLevelMix, afterLevel, levelStep, shortMeaning, PER_LEVEL, EXTRA_LE
 import { STEPS, PASS as LESSON_PASS, currentChapter, examplesOf, hearable, hearing, known, linesOf, nextPart, noteStep, partCount, partsOf, piecesOf, sentencePlan as sentenceStep, stepsDone, storyOrder, storyPart, storyParts, testPlan, wordChoices, wordPlan } from './lib/lesson.js';
 import { parseTemplates, recognize, strokeCheck } from './lib/hwr.js';
 import { RELEASES, newer, fromRelease, checkDue, isRelease } from './lib/update.js';
-import { hong, setMood, greeting, moodOf } from './lib/hong.js';
-import { calm, move, glide, countUp, turnTo, SPRING } from './lib/motion.js';
+import { greeting, hong, moodOf, praise, setMood } from './lib/hong.js';
+import { calm, countUp, glide, move, pop, shake, SPRING, turnTo } from './lib/motion.js';
+import { watchSound } from './lib/follow.js';
 import { watchStage } from './lib/stage.js';
 
 const KEY = 'kartu-mandarin.v1';
@@ -107,11 +108,13 @@ function studied(right = 0, total = 0) {
   if (total < 0) return; // an answer taken back
   const st = S.streak;
   if (st.last >= today) return; // ">": synced from a device in a time zone where it is already tomorrow
+  grown = true;
   const y = new Date(); y.setDate(y.getDate() - 1);
   st.n = st.last === localDay(y) ? st.n + 1 : 1;
   st.best = Math.max(st.best || 0, st.n);
   st.last = today;
 }
+let grown = false; // today was added to the streak; the next result shows it (weekHtml)
 function streakNow() {
   const y = new Date(); y.setDate(y.getDate() - 1);
   return S.streak.last >= localDay(y) ? S.streak.n : 0;
@@ -189,7 +192,7 @@ const ICONS = {
   save: '<path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M4 20h16"/>',
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
   edit: '<path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/>',
-  sound: '<path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
+  sound: '<path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="wave" d="M16.5 8.5a5 5 0 0 1 0 7"/><path class="wave b" d="M19 6a8.5 8.5 0 0 1 0 12"/>',
   star: '<path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
   x: '<path d="M6 6l12 12M18 6L6 18"/>',
@@ -266,9 +269,18 @@ const hongOr = (mood, cls = '', other = '') => (mascotOn() ? `<div class="figure
 const emptyArt = (mood, char, cls = '') => hongOr(mood, '', `<div class="tzg"><span${cls && ` class="${cls}"`}>${char}</span></div>`);
 /**
  * A result: Hong Hong, the number, and what it means (html). `pct` says how good it is, and with that the mood;
- * from 80 on there is confetti (`party`). lib/stage.js plays it when the result comes on the screen.
+ * from 80 on there is confetti (`party`). A passed test bears a seal, 合格. lib/stage.js plays it when the result
+ * comes on the screen.
  */
-const scoreHtml = (num, title, text, pct, { cls = '', mark = '', party = pct >= 80 } = {}) => `<div class="score${cls && ` ${cls}`}" data-cheer="${party ? 1 : ''}">${hongOr(moodOf(pct), 'cheer', mark)}${num === '' ? '' : `<b>${num}</b>`}<div><h2>${title}</h2><p class="muted">${text}</p></div></div>`;
+const scoreHtml = (num, title, text, pct, { cls = '', mark = '', party = pct >= 80, seal = false } = {}) => `<div class="score${cls && ` ${cls}`}" data-cheer="${party ? 1 : ''}">${hongOr(moodOf(pct), 'cheer', mark)}${num === '' ? '' : `<b>${num}</b>`}<div><h2>${title}</h2><p class="muted">${text}</p></div>${seal ? '<span class="seal hz" lang="zh-CN" aria-hidden="true">合格</span>' : ''}</div>${weekHtml()}`;
+/** The first result of a day that made the streak longer: the days in a row, and the last seven of them. */
+function weekHtml() {
+  const n = streakNow();
+  if (!grown || n < 2) return '';
+  grown = false;
+  const days = Array.from({ length: 7 }, (_, k) => { const t = new Date(); t.setDate(t.getDate() - 6 + k); return t; });
+  return `<section class="week"><p><b>${n}</b> hari beruntun</p><ol aria-hidden="true">${days.map((t, k) => { const ok = k > 6 - n || S.log?.[localDay(t)]?.[0]; return `<li class="${ok ? 'ok' : ''}"${k === 6 ? ` data-from="${n - 1}"` : ''}><i>${ok ? icon('check') : ''}</i>${['Mg', 'Sn', 'Sl', 'Rb', 'Km', 'Jm', 'Sb'][t.getDay()]}</li>`; }).join('')}</ol></section>`;
+}
 /** A result with a list under it is seen from its top, with the focus on its main button for Enter. */
 const fromTop = () => { $('#again').focus({ preventScroll: true }); window.scrollTo(0, 0); };
 let greeted = false;
@@ -309,6 +321,9 @@ async function deviceVoices() {
 let warnedVoice = false;
 const noVoice = (msg) => { if (!warnedVoice) toast(msg); warnedVoice = true; };
 let turn = 0;
+/** The voice is at characters `at` to `to` of what is being said (lib/follow.js lights them up). */
+const sayingWord = (at, to) => document.dispatchEvent(new CustomEvent('kartu:word', { detail: { at, to } }));
+let ranged = false; // the phone's voice has been asked to tell where it is
 async function speak(text, slow = 0) {
   if (!text) return;
   stopFiles();
@@ -326,6 +341,10 @@ async function speak(text, slow = 0) {
         await pause(250);
       }
     };
+    if (!ranged) {
+      ranged = true;
+      try { Promise.resolve(tts.addListener('onRangeStart', (r) => sayingWord(r.start, r.end))).catch(() => {}); } catch (e) { /* no words light up */ }
+    }
     try {
       await tts.stop().catch(() => {});
       if (voice) { try { await read({ ...how, voice: voice.at }); return; } catch (e) { /* no internet, or removed: the phone's own voice */ } }
@@ -343,6 +362,7 @@ async function speak(text, slow = 0) {
     u.lang = 'zh-CN';
     u.rate = rate;
     if (v) u.voice = v.raw;
+    u.onboundary = (e) => { if (mine === turn && e.name !== 'sentence') sayingWord(e.charIndex, e.charIndex + (e.charLength || 1)); };
     u.onend = () => resolve(true);
     u.onerror = (e) => resolve(e?.error === 'interrupted' || e?.error === 'canceled');
     synth.speak(u);
@@ -383,7 +403,7 @@ async function preloadSay(h, p) {
 }
 let playingFiles = null;
 function stopFiles() { if (playingFiles) playingFiles.forEach((a) => a.pause()); playingFiles = null; }
-async function playFiles(urls, rate = 1) {
+async function playFiles(urls, rate = 1, begin = null) {
   stopFiles();
   window.speechSynthesis?.cancel();
   const token = {};
@@ -397,18 +417,21 @@ async function playFiles(urls, rate = 1) {
   const mine = playingFiles;
   // Load every piece first, so the syllables of a word follow each other without gaps.
   await Promise.all(mine.map((a) => (a.readyState >= 3 ? null : new Promise((ok, bad) => { a.oncanplaythrough = ok; a.onerror = () => bad(new Error('audio')); setTimeout(ok, 2500); }))));
-  for (const a of els) {
+  for (const [k, a] of els.entries()) {
     if (playingFiles !== mine) return;
     if (typeof a === 'number') { await new Promise((ok) => setTimeout(ok, a / rate)); continue; }
+    begin?.(k);
     await new Promise((ok, bad) => { a.onended = ok; a.onerror = () => bad(new Error('audio')); a.play().catch(bad); });
   }
 }
 let sounds = 0;
+let pressed = null; // the listen button that asked for the sound
 const silent = () => document.dispatchEvent(new Event('kartu:said'));
 /** Plays something. `kartu:say` tells what (Hong Hong talks along, and tests see it), `kartu:said` that the last sound is over. */
 async function sounding(detail, play) {
   const mine = ++sounds;
-  document.dispatchEvent(new CustomEvent('kartu:say', { detail }));
+  document.dispatchEvent(new CustomEvent('kartu:say', { detail: { ...detail, from: pressed } }));
+  pressed = null;
   try { await play(); } finally { if (mine === sounds) silent(); }
 }
 /**
@@ -433,8 +456,12 @@ const saySentence = (zh, words, slow = 0) => sounding({ h: zh, sentence: true },
   if (S.set.sentVoice === 'rec' && words?.length) {
     const plan = sentencePlan(words, await audioIndex());
     if (plan) {
-      const urls = plan.flatMap((x) => (x.pause ? [x.pause] : planUrls(x)));
-      try { await playFiles(urls, slow && slow < 1 ? 0.7 : 1); return; } catch (e) { /* missing or blocked: use the device voice */ }
+      // Which word of the sentence begins with each recording.
+      const at = []; let n = 0;
+      for (const [w] of words) { if (/\p{Script=Han}/u.test(w)) at.push([n, n + w.length]); n += w.length; }
+      const urls = []; const word = [];
+      for (const x of plan) { if (!x.pause) word[urls.length] = at.shift(); urls.push(...(x.pause ? [x.pause] : planUrls(x))); }
+      try { await playFiles(urls, slow && slow < 1 ? 0.7 : 1, (k) => { if (word[k]) sayingWord(...word[k]); }); return; } catch (e) { /* missing or blocked: use the device voice */ }
     }
   }
   await speak(zh, slow);
@@ -558,11 +585,14 @@ function drawTabs(name) {
   const cur = TAB_OF[name];
   document.body.classList.toggle('tabs', Boolean(cur));
   if (!nav) return;
-  if (!cur) { nav.hidden = true; nav.innerHTML = ''; return; }
+  if (!cur) { nav.hidden = true; nav.innerHTML = ''; tabWas = ''; return; }
   const t = (k, href, ic, label) => `<a href="${href}"${k === cur ? ' aria-current="page"' : ''}>${icon(ic)}<span>${label}</span></a>`;
   nav.innerHTML = `${t('home', '#', 'home', 'Beranda')}${t('mine', '#mine', 'cards', 'Set saya')}<a class="fab tabfab" href="#new" aria-label="Buat set baru">${icon('plus')}<span>Buat</span></a>${t('read', '#read', 'read', 'Bacaan')}${t('latihan', '#latihan', 'test', 'Latihan')}`;
   nav.hidden = false;
+  if (tabWas && tabWas !== cur) pop(nav.querySelector('[aria-current=page] svg'), 0, 1.2);
+  tabWas = cur;
 }
+let tabWas = '';
 // The on-screen keyboard pushes fixed bars up; hide the tab bar while typing.
 // The bar comes back a moment after typing ends, so a tap on a button just above it (Pulihkan
 // under the paste box) lands on the button, not on the bar appearing under the finger.
@@ -576,7 +606,8 @@ app.addEventListener('click', (e) => {
   const s = e.target.closest('[data-say]');
   if (s) {
     e.preventDefault(); e.stopPropagation();
-    if (s.dataset.sw) { let w = null; try { w = JSON.parse(s.dataset.sw); } catch (x) { /* plain text */ } saySentence(s.dataset.say, w); } else if (s.dataset.py) say(s.dataset.say, s.dataset.py); else speak(s.dataset.say);
+    pressed = s;
+    if (s.dataset.sw) { let w = null; try { w = JSON.parse(s.dataset.sw); } catch (x) { /* plain text */ } saySentence(s.dataset.say, w); } else if (s.dataset.py) say(s.dataset.say, s.dataset.py); else saySentence(s.dataset.say);
   }
 });
 
@@ -1750,7 +1781,7 @@ function matchView(d) {
         if (!left) finish();
       } else {
         penalty += 1000;
-        const a = sel; a.classList.add('bad'); b.classList.add('bad');
+        const a = sel; [a, b].forEach((x) => { x.classList.add('bad'); shake(x); });
         setTimeout(() => { a.classList.remove('bad', 'sel'); b.classList.remove('bad'); }, 450);
         sel = null;
       }
@@ -2830,7 +2861,7 @@ function gramPointView(_, rawId) {
 }
 
 /** Words as hanzi with the pinyin above them. */
-const rubyOf = (words) => words.map(([w, p]) => (isWord([w]) ? `<ruby>${esc(zh(w, p))}<rt><span>${esc(p)}</span></rt></ruby>` : esc(w))).join('');
+const rubyOf = (words) => words.map(([w, p]) => (isWord([w]) ? `<ruby${zh(w, p) === w ? '' : ` data-z="${esc(w)}"`}>${esc(zh(w, p))}<rt><span>${esc(p)}</span></rt></ruby>` : esc(w))).join('');
 /** An example with a gap for each run of its key words; `filled`: with the answer in them (太…了 fills two). */
 const gapHtml = (ex, filled = false) => gapWords(ex).map((w) => (w.gap ? `<span class="gap${filled ? ' full' : ''}">${filled ? rubyOf(w.gap) : '＿＿'}</span>` : rubyOf([w]))).join('');
 /** The question of an example: its sentence with the gap, or only the meaning when the order of the words is asked. */
@@ -3646,7 +3677,7 @@ function renderListen(p, all) {
   const line = (s, i) => {
     const m = show();
     const body = m === 'none' ? `<span class="lhide">Kalimat ${i + 1}</span>`
-      : m === 'hz' ? `<span class="sent hz" lang="zh-CN">${esc(zh(s.zh))}</span>`
+      : m === 'hz' ? `<span class="sent hz" lang="zh-CN">${s.words.map(([w, p]) => (isWord([w]) ? `<span class="u" data-z="${esc(w)}">${esc(zh(w, p))}</span>` : esc(w))).join('')}</span>`
         : `${sentHtml(s.words)}${m === 'tr' && s.tr ? `<span class="m">${esc(s.tr)}</span>` : ''}`;
     return `<li class="${i && s.para !== ss[i - 1].para ? 'pnew' : ''}"><button type="button" class="lrow${i === at && started ? ' now' : ''}" data-i="${i}" aria-label="Putar kalimat ${i + 1}">${body}</button></li>`;
   };
@@ -4326,7 +4357,7 @@ function pathView(all, lv) {
     const cur = ch === now;
     const next = STEPS[steps.indexOf(false)];
     const n = steps.filter(Boolean).length;
-    return `<li class="${lessonPassed(ch) ? 'done' : cur ? 'cur' : ''}"><span class="cno${cur ? ' now' : ''}" aria-hidden="true">${lessonPassed(ch) ? icon('check') : ch.n}</span>
+    return `<li class="${lessonPassed(ch) ? `done${pathLog()[ch.id]?.d > listed ? ' new' : ''}` : cur ? 'cur' : ''}"><span class="cno${cur ? ' now' : ''}" aria-hidden="true">${lessonPassed(ch) ? icon('check') : ch.n}</span>
       <div class="chap"><a href="#bab/${ch.id}"${cur ? ' aria-current="step"' : ''}><b><span class="vh">Bab ${ch.n}: </span>${esc(ch.t)}</b><span class="hz" lang="zh-CN">${esc(zh(ch.rt))}</span><small> · ${ch.w} kata</small></a>
         ${n || cur ? `<div class="dots" role="img" aria-label="${n} dari ${STEPS.length} langkah selesai">${steps.map((x, k) => `<i class="${x ? 'ok' : cur && STEPS[k] === next ? 'now' : ''}"></i>`).join('')}</div>` : ''}
         ${cur ? `<a class="btn primary wide" href="#langkah/${ch.id}-${next}">${n ? 'Lanjutkan' : 'Mulai'}: ${STEP[next][0]}</a>` : ''}</div></li>`;
@@ -4335,10 +4366,13 @@ function pathView(all, lv) {
     <p class="psum"><span><b>${passed} dari ${all.length} bab</b> selesai</span><span>${learned} kata dipelajari</span></p>
     <div class="progress"><i style="width:${(passed / all.length) * 100}%"></i></div>
     <ol class="path">${all.map(item).join('')}</ol></div>`;
+  listed = Date.now();
   // A first look at the list shows the chapter to go on with; coming back restores where it was scrolled.
   const cur = $('.path .cur');
   if (cur && !scrollAt.has(entry) && cur.getBoundingClientRect().bottom > innerHeight - 16) cur.scrollIntoView({ block: 'center' });
 }
+
+let listed = Date.now(); // when the list of chapters was last on the screen: what was passed after that comes in with a movement
 
 const andList = (a) => (a.length < 3 ? a.join(' dan ') : `${a.slice(0, -1).join(', ')}, dan ${a[a.length - 1]}`);
 
@@ -4481,7 +4515,7 @@ function endStep(x, html, [label, to], below = '') {
   $('#go').addEventListener('click', (e) => { if (typeof to === 'string') { e.preventDefault(); location.replace(to); } else to(); });
   $('#go').focus({ preventScroll: true });
 }
-const stepScore = (title, text, num = '', pct = 70) => scoreHtml(num, esc(title), esc(text), pct, { mark: num === '' ? `<span class="fin">${icon('check')}</span>` : '' });
+const stepScore = (title, text, num = '', pct = 70, seal = false) => scoreHtml(num, esc(title), esc(text), pct, { mark: num === '' ? `<span class="fin">${icon('check')}</span>` : '', seal });
 /** After `step`: the next one that is not finished yet, or the page of the chapter. */
 function onward(ch, step) {
   const open = STEPS.filter((_, k) => !lessonSteps(ch)[k]);
@@ -4571,7 +4605,7 @@ const RUN = {
         return `<li>${sentHtml(s.words)}<div class="m">${esc(s.tr)}</div>${sentBtn(s)}</li>`;
       });
       const text = `${right} dari ${results.length} soal benar.${ok ? all.every(lessonPassed) ? ` Semua ${all.length} bab HSK ${ch.lv} sudah Anda selesaikan.` : '' : ` Bab ini selesai dengan nilai ${LESSON_PASS}%.`}`;
-      endStep(x, stepScore(ok ? `Bab ${ch.n} selesai!` : 'Belum lulus', text, `${pct}%`, ok ? 100 : Math.min(pct, 70)),
+      endStep(x, stepScore(ok ? `Bab ${ch.n} selesai!` : 'Belum lulus', text, `${pct}%`, ok ? 100 : Math.min(pct, 70), ok),
         !ok ? ['Coba lagi', () => RUN.tes(x)] : after ? [after[1], after[0]] : ['Ke daftar bab', `#bab/${ch.lv}`],
         wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="slist">${wrong.join('')}</ul></div>` : '');
     } });
@@ -5587,7 +5621,8 @@ applyScript();
 if (tradOn()) loadTrad();
 dictReady.then(() => $$('[data-ex]').forEach((el) => { el.outerHTML = segment(el.dataset.ex, (w) => DICT.has(w), DICT.maxLen)
   .map((x) => (x.word ? `<button type="button" class="w" data-w="${esc(x.text)}">${esc(zh(x.text))}</button>` : esc(zh(x.text)))).join(''); }));
-watchStage(app, { route: () => routeName, wanted: mascotOn });
+watchSound(app);
+watchStage(app, { route: () => routeName, wanted: mascotOn, praised: (run) => { const p = praise(run); return p ? `<b class="hz" lang="zh-CN">${esc(zh(p.zh, p.py))}</b><small>${esc(p.py)} · ${run} benar beruntun</small>` : ''; } });
 route();
 try { listenBack(); } catch (e) { /* the app works without it */ }
 // Android: a newer APK on GitHub shows a notice on Beranda (see checkUpdate).

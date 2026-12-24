@@ -15,14 +15,25 @@ export function move(el, frames, ms, options = {}) {
   return new Promise((done) => { a.onfinish = done; a.oncancel = done; });
 }
 
-/** The right one gives a little jump. */
-export const pop = (el, delay = 0) => move(el, [{ transform: 'none' }, { transform: 'scale(1.035)' }, { transform: 'none' }], 260, { delay, easing: 'ease-in-out' });
+/** The right one gives a little jump: it grows for a moment, `by` as much. */
+export const pop = (el, delay = 0, by = 1.035) => move(el, [{ transform: 'none' }, { transform: `scale(${by})` }, { transform: 'none' }], 260, { delay, easing: 'ease-in-out' });
+/** A small jump on the spot: the words of a right sentence, one after the other. */
+export const hop = (el, delay = 0) => move(el, [{ transform: 'none' }, { transform: 'translateY(-8px)' }, { transform: 'none' }], 240, { delay, easing: 'ease-in-out' });
 /** The wrong one shakes its head. */
 export const shake = (el) => move(el, [0, -7, 6, -4, 2, 0].map((x) => ({ transform: `translateX(${x}px)` })), 280, { easing: 'linear' });
 
-/** Things that come in one after the other, from the side (dx) or from below (dy). */
-export function comeIn(els, { dx = 0, dy = 0, step = 24, ms = 200 } = {}) {
-  [...els].slice(0, 12).forEach((el, k) => move(el, [{ transform: `translate(${dx}px, ${dy}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], ms, { delay: k * step }));
+/** Things that come in one after the other, from the side (dx) or from below (dy), the first after `wait` ms. */
+export function comeIn(els, { dx = 0, dy = 0, step = 24, ms = 200, wait = 0 } = {}) {
+  [...els].slice(0, 12).forEach((el, k) => move(el, [{ transform: `translate(${dx}px, ${dy}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], ms, { delay: wait + k * step }));
+}
+/** Opens from its corner or edge (its transform-origin), like a bubble from a mouth. */
+export const unfold = (el, delay = 0) => move(el, [{ transform: 'scale(.6)', opacity: 0 }, { opacity: 1, offset: 0.4 }, { transform: 'none', opacity: 1 }], 240, { delay, easing: SPRING });
+/** A seal comes down on the paper, and the paper gives way a little. */
+export function stamp(seal, paper, delay = 0) {
+  const at = 'rotate(-9deg)';
+  move(seal, [{ transform: 'rotate(-24deg) scale(2.6)', opacity: 0 }, { opacity: 1, offset: 0.5 }, { transform: at, opacity: 1 }], 200, { delay, easing: 'cubic-bezier(.6, 0, 1, .6)' });
+  move(seal, [{ transform: `${at} scale(.93)` }, { transform: at }], 160, { delay: delay + 200, fill: 'none' });
+  move(paper, [{ transform: 'translateY(4px)' }, { transform: 'none' }], 200, { delay: delay + 200, fill: 'none', easing: SPRING });
 }
 
 /** Lets an element come from the rectangle `was` to the place it has now: in an arc from afar, straight from nearby. */
