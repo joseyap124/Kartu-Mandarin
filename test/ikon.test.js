@@ -22,7 +22,12 @@ test('icons: the launcher icon and the icon of a reminder are there in every den
   const res = 'android/app/src/main/res';
   for (const [d, f] of Object.entries(DENSITY)) {
     assert.deepEqual(size(`${res}/drawable-${d}/${smallIcon}.png`), [24 * f, 24 * f], `reminder ${d}`);
-    for (const layer of ['background', 'foreground']) assert.deepEqual(size(`${res}/mipmap-${d}/ic_launcher_${layer}.png`), [108 * f, 108 * f], `${layer} ${d}`);
+    for (const layer of ['background', 'foreground', 'monochrome']) assert.deepEqual(size(`${res}/mipmap-${d}/ic_launcher_${layer}.png`), [108 * f, 108 * f], `${layer} ${d}`);
     for (const shape of ['', '_round']) assert.deepEqual(size(`${res}/mipmap-${d}/ic_launcher${shape}.png`), [48 * f, 48 * f], `launcher${shape} ${d}`);
+  }
+  for (const shape of ['', '_round']) {
+    const layers = [...readFileSync(at(`${res}/mipmap-anydpi-v26/ic_launcher${shape}.xml`), 'utf8').matchAll(/<(\w+) android:drawable="@mipmap\/ic_launcher_(\w+)"/g)];
+    assert.deepEqual(layers.map((m) => m[1]), ['background', 'foreground', 'monochrome']);
+    for (const [, tag, name] of layers) assert.equal(tag, name);
   }
 });

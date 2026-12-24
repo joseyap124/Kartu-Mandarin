@@ -436,8 +436,9 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
 
 - Nama aplikasi Xiaoka 小卡 (dulu Kartu Mandarin); ID paket Android tetap `com.joseyap.kartumandarin` karena login Google
   dan pembaruan APK bergantung padanya. Repo juga tetap bernama Kartu-Mandarin.
-- Semua ikon (web, adaptif Android, ikon lama, splash) dibuat `node scripts/app-icon.mjs` dari satu gambar SVG di skrip itu.
-  Ubah gambarnya di sana, jangan mengedit PNG satu per satu. Ikon notifikasi pengingat (`ic_stat_xiaoka`, satu warna: Android
+- Logo dipilih pemilik: Hong Hong mengintip dari balik kartu merah bertulisan 清, di latar emas. Jangan menggantinya tanpa diminta.
+- Semua ikon (web, adaptif Android, ikon bertema satu warna, ikon lama, splash) dibuat `node scripts/app-icon.mjs` dari satu gambar
+  SVG di skrip itu. Ubah gambarnya di sana, jangan mengedit PNG satu per satu. Ikon notifikasi pengingat (`ic_stat_xiaoka`, satu warna: Android
   hanya melihat bagian yang transparan) disebut di `capacitor.config.json`. `test/ikon.test.js` memeriksa semua ukurannya ada.
 - Statistik kunjungan web: `web/lib/stats.js` (GoatCounter, satu hitungan per kunjungan, hanya di web, bisa dimatikan di Pengaturan; DNT/GPC dihormati). Jangan menambah data lain (rute, kata yang dicari, id set) ke hitungan tanpa persetujuan pemilik. Kode situs `GOATCOUNTER` diisi pemilik; jangan menebaknya.
 - Flashcard: `#card` bukan tombol (agar tombol bintang/suara/kata di dalamnya tidak bersarang); membalik lewat ketuk kartu, Spasi, atau `#flipb` (`.vh-focus`, tampil saat fokus keyboard). Sisi yang membelakangi diberi `inert`. Spasi/Enter pada tombol yang difokus dengan Tab (`:focus-visible`) menekan tombol itu, bukan membalik kartu.

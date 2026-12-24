@@ -614,6 +614,7 @@ label.set-row:active, a.set-row:active { background: var(--surface-2); }
 .set-row .txt b { font-weight: 600; }
 .set-row .txt small { color: var(--mute); font-size: 14px; line-height: 1.4; }
 .set-row > svg { width: 22px; height: 22px; color: var(--mute); flex: none; }
+.set-row > img { flex: none; }
 .set-row input[type=time] { width: auto; flex: 0 0 auto; min-width: 128px; min-height: 44px; padding: 6px 10px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg); font-weight: 700; font-variant-numeric: tabular-nums; }
 details.set-row { display: block; min-height: 0; padding: 4px 16px; border: 0; border-radius: 0; }
 details.set-row + *, * + details.set-row { border-top: 1px solid var(--line); }
