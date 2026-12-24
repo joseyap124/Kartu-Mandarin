@@ -447,6 +447,14 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
 
 `.claude/skills/impeccable` (Apache 2.0, disalin dari github.com/pbakaus/impeccable versi 4.13.8; `npx impeccable install` gagal di sesi cloud karena impeccable.style diblokir). `.claude/settings.json` memasang hook detektornya (setelah Edit/Write dan saat Stop). Mesin detektor diunduh launcher dari GitHub Releases ke `~/.impeccable/`, tidak di-commit. Pemeriksaan penuh: jalankan `PORT=8123 node scripts/serve.js`, lalu `.claude/skills/impeccable/scripts/impeccable detect http://localhost:8123/ "http://localhost:8123/#settings"`. Untuk berkas .css/.js saja detektor hanya memakai regex (hasilnya kurang lengkap).
 
+## Desain: skill dari MengTo/Skills
+
+Empat skill teks dari github.com/MengTo/Skills (MIT, commit e822e1e, disalin tanpa diubah): `no-ai-design-slop` (dipakai saat
+mengubah tampilan), `audit-ai-design-slop` (menilai tanpa mengubah), `animation-systems` (gerak), dan `optimize-web-animations`
+(gerak yang terus berjalan di luar layar, kebocoran memori). Koleksi lengkapnya 218 MB dan kebanyakan untuk situs promosi, 3D,
+dan video, jadi tidak disalin. Bila berbeda, aturan di berkas ini yang berlaku: gerak paling lama ±0,3 detik dan tidak pernah
+menahan ketukan (skill menulis 400–800 ms untuk bagian halaman), dan alat ukurnya Playwright, bukan "Codex Browser".
+
 ## Nama dan ikon
 
 - Nama aplikasi Xiaoka 小卡 (dulu Kartu Mandarin); ID paket Android tetap `com.joseyap.kartumandarin` karena login Google
