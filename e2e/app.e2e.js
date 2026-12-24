@@ -223,10 +223,10 @@ test('flashcards flip, sort, and finish a round', async () => {
   await shot(page, '4-flash-back');
   await page.keyboard.press('2');
   // The choice is animated: the card flies right with a stamp, the button lights up.
-  assert.ok(await page.locator('#wrap.out-r .stamp.yes').count(), 'known card flies right with a stamp');
+  assert.ok(await page.locator('.card-wrap.out-r .stamp.yes').count(), 'known card flies right with a stamp');
   assert.ok(await page.locator('#yes.hit').count());
   await page.keyboard.press('1');
-  assert.ok(await page.locator('#wrap.out-l .stamp.no').count(), 'still-learning card flies left');
+  assert.ok(await page.locator('.card-wrap.out-l .stamp.no').count(), 'still-learning card flies left');
   await countIs(page, /3 \/ 30[\s\S]*1 masih dipelajari[\s\S]*1 sudah tahu/);
   assert.ok(await page.locator('#c-no.bump').count(), 'the tally pulses');
   for (let i = 0; i < 28; i++) await page.locator('#yes').click();
@@ -251,7 +251,7 @@ test('flashcard keyboard shortcuts work like Quizlet', async () => {
   await page.keyboard.press('Control+z');
   await countIs(page, /2 \/ 30[\s\S]*0 masih dipelajari[\s\S]*1 sudah tahu/);
   await page.keyboard.press('s');
-  assert.equal(await page.locator('.front [data-cstar]').getAttribute('aria-pressed'), 'true');
+  assert.equal(await page.locator('#card .front [data-cstar]').getAttribute('aria-pressed'), 'true');
   await page.keyboard.press('?');
   assert.match(await page.locator('dialog.keys').innerText(), /Pintasan papan ketik[\s\S]*Ctrl \+ Z/);
   await page.keyboard.press('Escape');
@@ -272,9 +272,9 @@ test('flashcard keyboard shortcuts work like Quizlet', async () => {
   // The next Tab goes into the face shown; Enter there presses that button, not the card.
   await page.keyboard.press('Tab');
   assert.ok(await page.evaluate(() => Boolean(document.activeElement.closest('#card .back'))), 'Tab moves into the back face');
-  const starred = await page.locator('.back [data-cstar]').getAttribute('aria-pressed');
+  const starred = await page.locator('#card .back [data-cstar]').getAttribute('aria-pressed');
   await page.keyboard.press('Enter');
-  assert.notEqual(await page.locator('.back [data-cstar]').getAttribute('aria-pressed'), starred, 'Enter pressed the focused star');
+  assert.notEqual(await page.locator('#card .back [data-cstar]').getAttribute('aria-pressed'), starred, 'Enter pressed the focused star');
   assert.ok(await page.locator('#card.flip').count(), 'and did not flip the card');
   await page.keyboard.press('Shift+Tab');
   await page.keyboard.press('Enter');

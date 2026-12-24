@@ -292,8 +292,40 @@ tingkat yang baru diambil saat tingkat itu dibuka.
 - `ask(msg, yes)` memakai satu dialog; pertanyaan yang tertinggal terbuka dihitung Batal.
 - `route()` memberi setiap entri riwayat nomor di `history.state.k`. Kembali/maju memulihkan posisi gulir
   halaman daftar (`KEEP_SCROLL`); kunjungan baru mulai dari atas.
-- Halaman baru memudar masuk (`#app.enter > .page`). Penggambaran ulang dalam halaman yang sama tidak
-  dianimasikan. Tombol mengecil sedikit saat ditekan. Semua gerak mati bila `prefers-reduced-motion`.
+- Halaman baru bergeser masuk searah (lihat *Hong Hong dan gerak*). Tombol mengecil sedikit saat ditekan.
+
+## Hong Hong dan gerak
+
+Maskotnya panda merah Hong Hong (红红), dipilih pemilik dari tiga contoh. Gambarnya buatan sendiri; jangan meniru maskot
+aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya aktif.
+
+- `web/lib/hong.js` (murni, `test/hong.test.js`): gambar SVG `hong(mood)`, suasana `MOODS`, sapaan Beranda `greeting()`, dan
+  `moodOf(persen)`. Geraknya di `style.css`, bagian "Hong Hong" (`hh-*`), dan selalu berakhir: tidak ada yang `infinite`, dan
+  "tanda hidup" (`data-k`) hanya sesekali. Hanzi sapaan ikut dihitung `scripts/hanzi-font.py`.
+- `web/lib/motion.js`: alat gerak (Web Animations API). `move()` memainkan gerak pada elemen yang **sudah** di tempat akhirnya,
+  jadi tanpa gerak pun layar benar. `turnTo(way, draw)` menggeser antarlayar dengan view transitions (Chromium 111+; di
+  WebView lama halaman hanya memudar masuk). Arahnya dari `depth()` di `app.js`: `maju`, `mundur`, atau `ganti` (antartab).
+- `web/lib/stage.js` mengamati `#app` dan membandingkan layar dengan sebelumnya: bilah kemajuan, soal baru, lembar jawaban,
+  baris cerita. Layar di `app.js` tetap digambar utuh dan tidak perlu tahu soal gerak. Layar baru yang soalnya muncul satu per
+  satu cukup ditambahkan ke `ON`. Hong Hong di samping soal (`#hong`) berada di luar `#app`; `place()` menyembunyikannya bila
+  tidak ada ruang kosong. Ia tidak boleh menutupi teks atau tombol, dan tidak muncul bila ada waktu berjalan, di Tes, Kuis,
+  Simulasi, Cocokkan, dan Tulis.
+- Di `app.js`: hasil latihan memakai `scoreHtml()` (angka naik, konfeti mulai 80%) dan dilihat dari atas (`fromTop()`), layar
+  kosong memakai `emptyArt()`, tempat lain `hongOr(mood, kelas, pengganti)`. Hong Hong `aria-hidden`; yang penting selalu
+  tertulis di sampingnya. Paling banyak satu per layar.
+- Kecepatan nomor satu: paling lama ±0,3 detik, dan ketukan berikutnya tidak pernah menunggu. Selama layar bergeser, halaman
+  hanyalah gambar yang tidak mendengar ketukan, jadi sentuhan mengakhiri geseran dan ketukannya diteruskan (`touched`/`tapped`).
+  Baca `getBoundingClientRect()`/`innerWidth` **sebelum** mengubah DOM; sesudahnya peramban menghitung tata letak sekali lagi.
+- Yang boleh bergerak hanya `transform` dan `opacity`. `transform` pada `.page` atau `#app` ikut memindahkan anak yang
+  `position: fixed` (`#fb`), jadi mode belajar hanya memudar masuk.
+- Geser dengan jari: elemen yang bisa menggulir sendiri (`overflow: auto`, mis. `.face`) butuh `touch-action` **sendiri**; milik
+  induknya tidak berlaku, dan peramban lalu mengambil alih geseran (`pointercancel`). Yang terbang ke luar sisi kanan
+  melebarkan halaman di ponsel, kecuali ditahan `#app { overflow-x: clip }`. Uji dengan sentuhan asli lewat CDP
+  (`Input.dispatchTouchEvent`, lihat `e2e/hong.e2e.js`), bukan dengan tetikus.
+- Pemberitahuan (`toast`) di mode belajar muncul dari atas, supaya lembar jawaban tidak tertutup, dan tidak menahan ketukan.
+- Tes: layar baru digambar sesaat **setelah** alamatnya berganti. Buka layar dengan `visit(page, hash)`, atau tunggu sesuatu yang
+  hanya ada di layar baru (`.top h1` ada di layar mana pun). Tes yang menggambar garis dengan `page.mouse` atau sentuhan mentah
+  menunggu `landed(page)` dulu: `data-way` ada di `<html>` sampai geseran selesai.
 
 ## Gambar kartu
 

@@ -1,7 +1,7 @@
 // Browser tests: Cari Kata, the word page, handwriting, readings and stories.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, countIsN } from './helpers.js';
+import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, countIsN, visit } from './helpers.js';
 
 test('tapping a word in the example sentence shows its meaning without flipping the card', async () => {
   const { page, errors } = await open(360);
@@ -499,9 +499,9 @@ test('riwayat: Cari Kata with an empty box lists the words opened lately; cleari
   const { page, errors } = await open();
   await page.goto(`${URL}#search`);
   assert.equal(await page.locator('.hist-head').count(), 0, 'no history yet');
-  for (const w of ['学习', '朋友', '学习']) { await page.goto(`${URL}#word/${encodeURIComponent(w)}`); await page.waitForSelector('.top h1'); }
+  for (const w of ['学习', '朋友', '学习']) { await visit(page, `#word/${encodeURIComponent(w)}`); await page.waitForSelector('.top h1'); }
   await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); s.lastQuery = ''; localStorage.setItem('kartu-mandarin.v1', JSON.stringify(s)); });
-  await page.goto(`${URL}#search`);
+  await visit(page, '#search');
   await page.fill('#q', '');
   await page.waitForSelector('.hist-head');
   // newest first, each word once

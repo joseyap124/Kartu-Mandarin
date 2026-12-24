@@ -64,6 +64,18 @@ export const noOverflow = async (page) => assert.ok(await page.evaluate(() => do
 export const deckId = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].id);
 /** Waits until the text of the first element matching `sel` matches `re` (text can fill in after data loads). */
 export const textIs = (page, sel, re) => page.waitForFunction(([s, src, fl]) => new RegExp(src, fl).test(document.querySelector(s)?.innerText || ''), [sel, re.source, re.flags], { timeout: 5000 });
+/** Waits until the slide to a new screen is over. Before that a tap reaches the screen, but the start of a drawn line does not. */
+export const landed = (page) => page.waitForFunction(() => !document.documentElement.dataset.way, null, { timeout: 3000 });
+/** Opens a screen by its address and waits until it is drawn and stands still. (Setting the address alone draws it a moment later.) */
+export const visit = async (page, hash) => {
+  await page.evaluate((h) => new Promise((ok) => {
+    const was = location.hash;
+    addEventListener('hashchange', () => ok(), { once: true });
+    location.hash = h;
+    if (location.hash === was) ok(); // there already
+  }), hash);
+  await landed(page);
+};
 /** Waits until `sel` matches exactly `n` elements. */
 export const countIsN = (page, sel, n) => page.waitForFunction(([s, k]) => document.querySelectorAll(s).length === k, [sel, n], { timeout: 5000 });
 /** The answer button whose text (without its 1–4 key hint) is exactly `text`. */

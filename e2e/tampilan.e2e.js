@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { deckFromFile } from '../web/lib/sync.js';
 import { schedule } from '../web/lib/srs.js';
-import { URL, KEY, device, fakeEar, seed, state } from './helpers.js';
+import { URL, KEY, device, fakeEar, landed, seed, state, visit } from './helpers.js';
 
 const web = new globalThis.URL('../web/', import.meta.url);
 const index = JSON.parse(fs.readFileSync(new globalThis.URL('decks/index.json', web), 'utf8'));
@@ -64,7 +64,7 @@ async function tour(page, look) {
   const ids = (await state(page)).decks.map((d) => d.id);
   const id = ids[1];
   const go = async (h, ready) => {
-    await page.evaluate((x) => { location.hash = x; }, h);
+    await visit(page, h);
     if (ready) await page.waitForSelector(ready);
     await page.waitForTimeout(120); // data files and the redraw after them
   };
@@ -166,6 +166,7 @@ test('statistik: touching the chart, or the arrow keys, shows the numbers of a d
   await seed(page, studied);
   await page.goto(`${URL}#stats`);
   assert.match(await page.locator('#dayline').innerText(), /^Hari ini: 20 jawaban, 50% benar$/);
+  await landed(page);
   const box = await page.locator('#bars').boundingBox();
   const tap = (k) => page.touchscreen.tap(box.x + ((k + 0.5) / 30) * box.width, box.y + 40);
   await tap(24);

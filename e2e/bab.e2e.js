@@ -5,7 +5,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { examplesOf, linesOf, piecesOf } from '../web/lib/lesson.js';
 import { shortMeaning } from '../web/lib/placement.js';
 import { chunksOf } from '../web/lib/sentence.js';
-import { URL, device, fakeDrive, fakeEar, noOverflow, open, question, seed, shot, state, stubSpeech, sync, textIs } from './helpers.js';
+import { URL, device, fakeDrive, fakeEar, noOverflow, open, question, seed, shot, state, stubSpeech, sync, textIs, visit as go } from './helpers.js';
 
 const file = (f) => new globalThis.URL(`../web/${f}`, import.meta.url);
 const read = (f) => JSON.parse(readFileSync(file(f), 'utf8'));
@@ -21,7 +21,6 @@ function chapter(id) {
   const { cards } = read(`decks/hsk/${id}.json`);
   return { ch, story, lines, cards, sentences: [...piecesOf(lines, ch.lv), ...examplesOf(cards)] };
 }
-const go = (page, hash) => page.evaluate((h) => { location.hash = h; }, hash);
 const primary = (page) => page.locator('#app .btn.primary');
 /** What is on the screen of a step: its kind, and the texts an answer is worked out from (without pinyin and key hints). */
 const screen = (page) => page.evaluate(() => {

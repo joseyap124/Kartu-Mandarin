@@ -29,6 +29,7 @@
 * { box-sizing: border-box; min-width: 0; }
 html, body { margin: 0; background: var(--bg); color: var(--ink); }
 body { font: 16px/1.5 "Noto Sans", system-ui, sans-serif; overflow-x: clip; -webkit-tap-highlight-color: transparent; }
+#app { overflow-x: clip; } /* what moves in or out at the side must not widen the page: a phone would zoom out for it */
 button, input, select, textarea { font: inherit; color: inherit; }
 h1, h2, h3, p { margin: 0; }
 .loading { padding: 40px 20px; color: var(--mute); }
@@ -38,6 +39,7 @@ h1, h2, h3, p { margin: 0; }
 .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .row.end { justify-content: flex-end; }
 .grow { flex: 1; }
+.btn.grow { flex: 1 0 auto; max-width: 100%; } /* never narrower than its words: with large text it takes a line of its own */
 
 /* Red band at the top of every screen */
 .top { background: var(--red); color: var(--on-red); padding: calc(10px + var(--top)) max(12px, calc((100vw - 720px) / 2 + 12px)) 12px; position: sticky; top: 0; z-index: 5; }
@@ -120,11 +122,12 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .count > span:first-child { flex: none; }
 .count > .row { justify-content: flex-end; column-gap: 8px; row-gap: 0; }
 .progress { height: 6px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
-.progress i { display: block; height: 100%; background: var(--red); transition: width .2s; }
-.card-wrap { perspective: 1400px; touch-action: pan-y; user-select: none; }
+.progress i { display: block; height: 100%; background: var(--red); transform-origin: 0 50%; }
+.card-wrap { perspective: 1400px; user-select: none; }
+.card-wrap, .card-wrap .face { touch-action: pan-y pinch-zoom; } /* .face too: it scrolls by itself, and then only its own rule counts */
 .card { position: relative; min-height: min(56vh, 440px); transition: transform .25s cubic-bezier(.2, .8, .2, 1); transform-style: preserve-3d; cursor: pointer; }
 .card.flip { transform: rotateY(180deg); }
-.face { position: absolute; inset: 0; border-radius: 20px; border: 1.5px solid var(--line); background: var(--bg); box-shadow: 0 10px 0 -4px var(--surface-2), 0 2px 10px rgba(0, 0, 0, .06); backface-visibility: hidden; -webkit-backface-visibility: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 22px 18px; text-align: center; overflow: auto; }
+.face { position: absolute; top: 0; right: 0; bottom: 0; left: 0; border-radius: 20px; border: 1.5px solid var(--line); background: var(--bg); box-shadow: 0 10px 0 -4px var(--surface-2), 0 2px 10px rgba(0, 0, 0, .06); backface-visibility: hidden; -webkit-backface-visibility: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 22px 18px; text-align: center; overflow: auto; }
 .face.back { transform: rotateY(180deg); }
 .face .pyb { font-size: clamp(22px, 6vw, 30px); font-weight: 700; }
 .face .mb { font-size: clamp(22px, 6.5vw, 32px); font-weight: 800; line-height: 1.2; }
@@ -136,24 +139,20 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .card-wrap { position: relative; }
 .card-wrap.sw-r .face { border-color: var(--ok); background: var(--ok-bg); transition: background .15s; }
 .card-wrap.sw-l .face { border-color: var(--bad); background: var(--bad-bg); transition: background .15s; }
-.card-wrap.out-r { animation: card-out-r .22s cubic-bezier(.5, 0, .75, 0) .05s forwards; }
-.card-wrap.out-l { animation: card-out-l .22s cubic-bezier(.5, 0, .75, 0) .05s forwards; }
-@keyframes card-out-r { to { transform: translateX(115%) rotate(10deg); opacity: 0; } }
-@keyframes card-out-l { to { transform: translateX(-115%) rotate(-10deg); opacity: 0; } }
-.card-wrap.enter { animation: card-in .14s ease-out; }
-@keyframes card-in { from { transform: translateY(10px) scale(.96); opacity: 0; } }
-.stamp { position: absolute; top: 26px; z-index: 3; padding: 8px 14px; border: 3px solid currentColor; border-radius: 12px; font-weight: 800; font-size: 20px; letter-spacing: .02em; background: var(--bg); pointer-events: none; animation: stamp .14s cubic-bezier(.16, 1, .3, 1) both; }
+/* A card that was thrown: out of the page, over everything, while the next one lies there already */
+.card-wrap.gone { position: fixed; z-index: 6; pointer-events: none; }
+.card-wrap.gone .card { height: 100%; min-height: 0; transition: none; }
+.stamp { position: absolute; top: 26px; z-index: 3; padding: 8px 14px; border: 3px solid currentColor; border-radius: 12px; font-weight: 800; font-size: 20px; letter-spacing: .02em; background: var(--bg); pointer-events: none; white-space: nowrap; }
 .stamp.yes { color: var(--ok); left: 18px; transform: rotate(-10deg); }
 .stamp.no { color: var(--bad); right: 18px; transform: rotate(10deg); }
-@keyframes stamp { from { scale: 1.8; opacity: 0; } }
-.sort .btn.hit { animation: hit .32s ease-out; }
-.sort .btn.yes.hit { background: var(--ok); color: #fff; }
-.sort .btn.no.hit { background: var(--bad); color: #fff; }
-@keyframes hit { 40% { scale: .92; } }
+.sort .btn.hit { animation: hit .32s ease-out, lit .42s ease-out; }
+.sort .btn.yes { --lit: var(--ok); } .sort .btn.no { --lit: var(--bad); }
+@keyframes lit { 0%, 45% { background: var(--lit); color: #fff; } }
+@keyframes hit { 40% { transform: scale(.92); } }
 .tally.no { color: var(--bad); } .tally.yes { color: var(--ok); }
 .tally { display: inline-block; }
 .tally.bump { animation: bump .45s ease-out; }
-@keyframes bump { 30% { scale: 1.25; } }
+@keyframes bump { 30% { transform: scale(1.25); } }
 .sort { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; }
 .sort .btn { padding: 8px 4px; font-size: 15px; line-height: 1.2; }
 .sort .btn.no { color: var(--bad); border-color: var(--bad); }
@@ -227,7 +226,8 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
 .empty { text-align: center; padding: 30px 10px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .empty .tzg { width: 110px; } .empty .tzg span { font-size: 76px; }
 
-.toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(88px + var(--bottom)); z-index: 30; width: min(92vw, 520px); background: #2a2220; color: #fbf3ee; border-radius: 12px; padding: 12px 16px; box-shadow: 0 6px 24px rgba(0, 0, 0, .25); font-size: 15px; }
+.toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(88px + var(--bottom)); z-index: 30; width: min(92vw, 520px); background: #2a2220; color: #fbf3ee; border-radius: 12px; padding: 12px 16px; box-shadow: 0 6px 24px rgba(0, 0, 0, .25); font-size: 15px; pointer-events: none; animation: toast-in .24s cubic-bezier(.2, .8, .2, 1); }
+@keyframes toast-in { from { opacity: 0; transform: translate(-50%, var(--from, 14px)); } }
 .dlg { border: 0; border-radius: 18px; padding: 20px; width: min(92vw, 420px); background: var(--bg); color: var(--ink); }
 .dlg::backdrop { background: rgba(0, 0, 0, .45); }
 .dlg p { margin-bottom: 16px; }
@@ -241,7 +241,7 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
   .cell { min-height: 80px; font-size: 14px; }
   .rate button { font-size: 14px; }
 }
-@media (prefers-reduced-motion: reduce) { .card, .cell, .progress i { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .card, .cell { transition: none; } }
 .fab svg, .btn svg, .chip svg { width: 20px; height: 20px; flex: none; }
 
 /* listening, tone and writing drills */
@@ -503,9 +503,38 @@ a.chip { text-decoration: none; color: var(--ink); }
 .cimg.sm { display: inline-block; width: 28px; height: 28px; margin: 0 8px 0 0; vertical-align: middle; }
 .wrow .cimg.sm { float: right; margin: 2px 0 0 10px; }
 
-/* Smoother feel: a new page fades in, and anything pressed gives way a little under the finger. */
+/* ---------- Between two screens (turnTo in lib/motion.js) ----------
+   data-way on <html>: maju (deeper in), mundur (back), ganti (beside each other). Both screens are pictures that
+   slide; touching them ends it. On a wide window they move a little and fade instead. */
+html { background: var(--page); }
+.tabbar.stay { view-transition-name: tabbar; } /* both screens have it: it does not move with them */
+::view-transition { pointer-events: none; }
+::view-transition-old(root), ::view-transition-new(root) { animation: none .24s cubic-bezier(.2, .8, .2, 1) both; mix-blend-mode: normal; }
+::view-transition-group(tabbar), ::view-transition-old(tabbar), ::view-transition-new(tabbar) { animation-duration: .16s; }
+[data-way=maju]::view-transition-new(root) { animation-name: scr-right; }
+[data-way=maju]::view-transition-old(root) { animation-name: scr-left; }
+[data-way=mundur]::view-transition-old(root) { animation-name: scr-right; z-index: 1; }
+[data-way=mundur]::view-transition-new(root) { animation-name: scr-left; }
+[data-way=mundur]::view-transition-old(root), [data-way=mundur]::view-transition-new(root) { animation-direction: reverse; animation-timing-function: cubic-bezier(.8, 0, .8, .2); }
+[data-way=ganti]::view-transition-old(root) { animation: scr-fade .06s linear reverse both; }
+[data-way=ganti]::view-transition-new(root) { animation: scr-fade .16s ease-out both; }
+@keyframes scr-right { from { transform: translateX(100%); } }
+@keyframes scr-left { to { transform: translateX(-26%); opacity: .5; } }
+@keyframes scr-fade { from { opacity: 0; } }
+@media (min-width: 760px) {
+  [data-way=maju]::view-transition-new(root), [data-way=mundur]::view-transition-old(root) { animation-name: scr-near; }
+  [data-way=maju]::view-transition-old(root), [data-way=mundur]::view-transition-new(root) { animation-name: scr-off; }
+  @keyframes scr-near { from { transform: translateX(48px); opacity: 0; } }
+  @keyframes scr-off { to { opacity: 0; } }
+}
+/* Without that the new screen comes in by itself (its bar at the bottom stays where it is). */
 #app.enter > .page { animation: page-in .18s ease-out; }
-@keyframes page-in { from { opacity: 0; transform: translateY(6px); } }
+body.study #app.enter > .page { animation-name: scr-fade; }
+@keyframes page-in { from { opacity: 0; transform: translateX(24px); } }
+[data-way=mundur] #app.enter > .page { animation-name: page-back; }
+@keyframes page-back { from { opacity: 0; transform: translateX(-24px); } }
+
+/* Anything pressed gives way a little under the finger. */
 .btn, .opt, .tile, .mode, .chip, .mockcta, .icon { touch-action: manipulation; transition: transform .12s ease, background-color .15s, border-color .15s, color .15s; }
 .btn:active:not(:disabled), .opt:active:not(:disabled), .tile:active, .mode:active, .chip:active, .mockcta:active { transform: scale(.97); }
 .icon:active { transform: scale(.92); }
@@ -737,23 +766,34 @@ body.tabs .fab:not(.tabfab) { bottom: calc(84px + var(--bottom)); }
 .mode svg { grid-row: span 2; margin-top: 1px; }
 .mode small { padding-left: 0; flex-basis: auto; }
 .top:not(.big) .bar > h1:first-child { padding-left: 4px; }
-/* The flashcard fills the screen, with its buttons close to the thumb (as in Quizlet). */
-.card { min-height: max(320px, calc(100dvh - 300px - var(--top) - var(--bottom))); }
+/* The flashcard fills the screen, with its buttons close to the thumb (as in Quizlet). The next card lies under it,
+   and Hong Hong looks over its edge where the screen is high enough. */
+body.study .page.cards { display: flex; flex-direction: column; min-height: calc(100vh - 66px - var(--top)); min-height: calc(100dvh - 66px - var(--top)); padding-bottom: calc(4px + var(--bottom)); }
+.page.cards > #stage { flex: 1; }
+.deck { flex: 1; position: relative; z-index: 0; display: flex; margin-bottom: 9px; }
+.deck > .card-wrap { flex: 1; position: relative; z-index: 2; display: flex; }
+.deck .card { flex: 1; min-height: 300px; }
+.deck .face, .gone .face { box-shadow: 0 2px 10px rgba(0, 0, 0, .06); }
+.under { position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: 1; transform: translateY(9px) scale(.955); pointer-events: none; }
+.deck > .card-wrap, .under { transform-origin: 50% 100%; }
+.peep { position: absolute; z-index: 0; right: 22px; top: -51px; width: 78px; }
+@media (min-height: 700px) { .deck.with { margin-top: 30px; } }
+@media (max-height: 699px) { .peep { display: none; } }
 
 /* ---------- Study modes (Quizlet-style) ----------
    ✕ to close, the answer feedback as a sheet at the bottom of the screen, the sorting and rating
    buttons kept within thumb reach, and a result card that stands out. */
 body.study .top h1 { text-align: center; padding-right: 44px; }
+body.study .toast { bottom: auto; top: calc(74px + var(--top)); --from: -14px; } /* from above: the answer and the buttons are at the bottom */
 body.study .top h1 small { text-align: center; }
 body.study .page { padding-bottom: calc(220px + var(--bottom)); }
-body.study #fb:not(:empty) { position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; max-height: 62vh; overflow: auto; padding: 14px max(16px, calc((100vw - 720px) / 2 + 16px)) calc(14px + var(--bottom)); background: var(--bg); border-top: 1px solid var(--line); border-radius: 20px 20px 0 0; box-shadow: 0 -6px 24px rgba(0, 0, 0, .12); animation: sheet-in .18s ease-out; }
+body.study #fb:not(:empty) { position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; max-height: 62vh; overflow: auto; padding: 14px max(16px, calc((100vw - 720px) / 2 + 16px)) calc(14px + var(--bottom)); background: var(--bg); border-top: 1px solid var(--line); border-radius: 20px 20px 0 0; box-shadow: 0 40px 0 var(--bg), 0 -6px 24px rgba(0, 0, 0, .12); }
 body.study #fb .feedback { font-size: 17px; }
 body.study #fb .btn.primary { min-height: 52px; font-size: 17px; }
-@keyframes sheet-in { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+.sheetout { position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; background: var(--bg); border-top: 1px solid var(--line); border-radius: 20px 20px 0 0; pointer-events: none; }
 body.study .sort, body.study .rate { position: sticky; bottom: calc(10px + var(--bottom)); z-index: 4; background: var(--page); padding-top: 8px; }
 .score { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 8px; padding: 24px 18px; background: var(--bg); border: 1px solid var(--line); box-shadow: var(--shadow); margin-bottom: 14px; }
 .score h2 { font-size: 20px; }
-@media (prefers-reduced-motion: reduce) { body.study #fb:not(:empty) { animation: none; } }
 body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 
 /* First run */
@@ -776,7 +816,7 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .pt-sum { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
 .pt-sum li { display: flex; justify-content: space-between; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; }
 .wopt > svg { width: 20px; height: 20px; color: var(--mute); }
-.empty.card { background: var(--bg); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); }
+.empty.card { min-height: 0; background: var(--bg); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); }
 
 /* Kata sering salah */
 .hardrow { display: grid; grid-template-columns: 40px minmax(0, 1fr) 20px; gap: 12px; align-items: center; margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: var(--bad-bg); color: inherit; text-decoration: none; }
@@ -932,11 +972,17 @@ body.hwdock .tabbar { display: none; }
 .gsyl li a { display: block; padding: 10px 0; min-height: 44px; color: inherit; text-decoration: none; }
 .gsyl li a .hz { color: var(--accent); }
 
+/* A number that is counting (countUp in lib/motion.js): painted over the text, which already says the end */
+[data-count] { position: relative; -webkit-text-fill-color: transparent; }
+[data-count]::after { content: attr(data-count); position: absolute; top: 0; left: 0; right: 0; -webkit-text-fill-color: currentColor; }
+.bits { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 29; overflow: hidden; pointer-events: none; }
+.bits i { position: absolute; top: 0; left: 0; }
+
 /* Keyboard focus must not hide under the sticky header or the bottom bar (WCAG 2.2 focus not obscured) */
 html { scroll-padding-top: calc(80px + var(--top)); scroll-padding-bottom: calc(96px + var(--bottom)); }
 /* Reduced motion everywhere, not only on the cards */
 @media (prefers-reduced-motion: reduce) {
-  *, ::before, ::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  *, ::before, ::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
 
 /* Cari Kata: recently viewed words */
@@ -1041,10 +1087,10 @@ h2.sub:not(:first-child) { margin-top: 20px; }
 
 /* A step, screen by screen: a piece of the bar for each */
 .psegs { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; margin: 2px 0 14px; }
-.psegs i { height: 5px; border-radius: 9px; background: var(--surface-2); }
+.psegs i { transform-origin: 0 50%; height: 5px; border-radius: 9px; background: var(--surface-2); }
 .psegs .ok { background: var(--accent); }
 /* Screens without a question: Lanjut stands where the answer sheet comes, without covering anything new */
-body.study #fb.still { animation: none; border-top-color: transparent; border-radius: 0; box-shadow: none; background: var(--page); }
+body.study #fb.still { border-top-color: transparent; border-radius: 0; box-shadow: none; background: var(--page); }
 .from { padding: 12px 16px 14px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg); box-shadow: var(--shadow); }
 .from .k { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: var(--mute); }
 .from .k > :first-child { flex: 1; min-width: 0; }
@@ -1087,3 +1133,100 @@ body.study #fb.still { animation: none; border-top-color: transparent; border-ra
 .fin { width: 64px; height: 64px; display: grid; place-items: center; border-radius: 50%; background: var(--ok-bg); color: var(--ok); }
 .fin svg { width: 34px; height: 34px; }
 .pend { display: grid; gap: 8px; margin-top: 14px; }
+
+/* ---------- Hong Hong, the red panda (lib/hong.js) ----------
+   The mood is data-s on the drawing. Every movement comes to an end by itself, so that nothing is painted
+   over and over while someone reads; data-k is the short sign of life in between (liveHong in app.js). */
+.hong { display: block; width: 100%; height: auto; overflow: visible; color: var(--mute); pointer-events: none; }
+.hong .shade { fill: #000; opacity: .16; transform-box: fill-box; transform-origin: 50% 50%; }
+.hong .hop, .hong .sq, .hong .tail, .hong .arm, .hong .ear, .hong .face { transform-box: view-box; }
+.hong .sq { transform-origin: 100px 182px; }
+.hong .tail { transform-origin: 146px 166px; }
+.hong .arm.l { transform-origin: 70px 146px; }
+.hong .arm.r { transform-origin: 130px 146px; }
+.hong .ear.l { transform-origin: 70px 78px; }
+.hong .ear.r { transform-origin: 130px 78px; }
+.hong .eye { transform-box: fill-box; transform-origin: 50% 60%; }
+.hong .m-open, .hong .m-o { transform-box: fill-box; transform-origin: 50% 30%; }
+.hong .face { transition: transform .18s ease-out; }
+.hong .e-joy, .hong .e-shut, .hong .e-brow, .hong .m-open, .hong .m-sad, .hong .m-o, .hong .zz { opacity: 0; }
+
+/* Standing still: now and then a breath, a blink and a flick of the tail */
+.hong[data-s=diam][data-k] .sq { animation: hh-breath 1s ease-in-out; }
+.hong[data-s=diam][data-k] .eye { animation: hh-blink .24s ease-in-out .3s; }
+.hong[data-s=diam][data-k] .tail { animation: hh-tail 1s ease-in-out; }
+@keyframes hh-breath { 50% { transform: scale(1.016, .98); } }
+@keyframes hh-blink { 50% { transform: scaleY(.08); } }
+@keyframes hh-tail { 30% { transform: rotate(8deg); } 60% { transform: rotate(-2deg); } }
+
+/* Senang (right) and selesai (done): the arms go up; one hop, or a dance of a few seconds */
+.hong[data-s=senang] .e-open, .hong[data-s=senang] .m-smile, .hong[data-s=selesai] .e-open, .hong[data-s=selesai] .m-smile { opacity: 0; }
+.hong[data-s=senang] .e-joy, .hong[data-s=senang] .m-open, .hong[data-s=selesai] .e-joy, .hong[data-s=selesai] .m-open { opacity: 1; }
+.hong[data-s=senang] .arm.l, .hong[data-s=selesai] .arm.l { animation: hh-up-l .4s cubic-bezier(.2, 1.6, .4, 1) .06s both; }
+.hong[data-s=senang] .arm.r, .hong[data-s=selesai] .arm.r { animation: hh-up-r .4s cubic-bezier(.2, 1.6, .4, 1) .06s both; }
+.hong[data-s=senang] .tail { animation: hh-wag .3s ease-in-out 4 alternate; }
+.hong[data-s=senang] .hop { animation: hh-hop .62s cubic-bezier(.3, 0, .3, 1); }
+.hong[data-s=senang] .sq { animation: hh-squash .62s ease-out; }
+.hong[data-s=senang] .shade { animation: hh-shade .62s cubic-bezier(.3, 0, .3, 1); }
+.hong[data-s=selesai] .tail { animation: hh-wag .3s ease-in-out 14 alternate; }
+.hong[data-s=selesai] .hop { animation: hh-dance .5s cubic-bezier(.4, 0, .4, 1) 8 alternate; }
+.hong[data-s=selesai] .sq { animation: hh-sway 1s ease-in-out 4; }
+.hong[data-s=selesai] .shade { animation: hh-shade2 .5s cubic-bezier(.4, 0, .4, 1) 8 alternate; }
+@keyframes hh-up-l { from { transform: none; } to { transform: translate(-4px, -2px) rotate(128deg); } }
+@keyframes hh-up-r { from { transform: none; } to { transform: translate(4px, -2px) rotate(-128deg); } }
+@keyframes hh-wag { from { transform: none; } to { transform: rotate(10deg); } }
+@keyframes hh-hop { 0%, 14% { transform: none; } 46% { transform: translateY(-34px); } 74% { transform: none; } 86% { transform: translateY(-6px); } 100% { transform: none; } }
+@keyframes hh-squash { 0% { transform: none; } 14% { transform: scale(1.1, .86); } 32% { transform: scale(.93, 1.1); } 52% { transform: none; } 76% { transform: scale(1.08, .91); } 100% { transform: none; } }
+@keyframes hh-shade { 0%, 14%, 74%, 100% { transform: none; opacity: .16; } 46% { transform: scale(.66); opacity: .08; } }
+@keyframes hh-dance { from { transform: none; } to { transform: translateY(-15px); } }
+@keyframes hh-shade2 { from { transform: none; } to { transform: scale(.8); opacity: .1; } }
+@keyframes hh-sway { 0%, 100% { transform: none; } 25% { transform: rotate(-5deg); } 75% { transform: rotate(5deg); } }
+
+/* Salah (wrong): droops, ears down; it does not cry */
+.hong[data-s=salah] .m-smile { opacity: 0; }
+.hong[data-s=salah] .m-sad, .hong[data-s=salah] .e-brow { opacity: 1; }
+.hong[data-s=salah] .sq { animation: hh-droop .5s cubic-bezier(.3, 1.3, .5, 1) forwards; }
+.hong[data-s=salah] .ear.l { animation: hh-ear-l .3s ease-out forwards; }
+.hong[data-s=salah] .ear.r { animation: hh-ear-r .3s ease-out forwards; }
+.hong[data-s=salah] .tail { animation: hh-tail-down .4s ease-out forwards; }
+@keyframes hh-droop { 30% { transform: rotate(-3deg) scale(1.02, .97); } 60% { transform: rotate(3deg) scale(1.03, .955); } to { transform: scale(1.035, .95); } }
+@keyframes hh-ear-l { to { transform: rotate(-20deg) translateY(4px); } }
+@keyframes hh-ear-r { to { transform: rotate(20deg) translateY(4px); } }
+@keyframes hh-tail-down { to { transform: rotate(24deg); } }
+
+/* Bicara (says something): the mouth moves and one hand waves for as long as the sound plays, at most 6 seconds */
+.hong[data-s=bicara] .m-smile { opacity: 0; }
+.hong[data-s=bicara] .m-open { opacity: 1; animation: hh-talk .26s ease-in-out 23 alternate; }
+.hong[data-s=bicara] .arm.r { animation: hh-wave .36s ease-in-out 16 alternate; }
+@keyframes hh-talk { from { transform: scale(.72, .3); } to { transform: none; } }
+@keyframes hh-wave { from { transform: translate(8px, -6px) rotate(-84deg) scale(1.1); } to { transform: translate(8px, -6px) rotate(-118deg) scale(1.1); } }
+
+/* Pikir (thinks with the learner): looks up at the question */
+.hong[data-s=pikir] .face { transform: translate(-4px, -4px); }
+.hong[data-s=pikir] .m-smile { opacity: 0; }
+.hong[data-s=pikir] .m-o { opacity: 1; transform: scale(.8); }
+
+/* Tidur (nothing to do): a few breaths, then asleep */
+.hong[data-s=tidur] .e-open, .hong[data-s=tidur] .m-smile { opacity: 0; }
+.hong[data-s=tidur] .e-shut, .hong[data-s=tidur] .m-o, .hong[data-s=tidur] .zz { opacity: 1; }
+.hong[data-s=tidur] .m-o { transform: scale(.7); animation: hh-snore 2.8s ease-in-out 3; }
+.hong[data-s=tidur] .sq { transform: scale(1.02, .96); animation: hh-sleep 2.8s ease-in-out 3; }
+.hong[data-s=tidur] .zz path { animation: hh-zz 2.8s ease-in-out 3; }
+.hong[data-s=tidur] .zz path + path { animation-delay: .4s; }
+@keyframes hh-snore { 50% { transform: scale(1); } }
+@keyframes hh-sleep { 50% { transform: scale(1.01, .985); } }
+@keyframes hh-zz { 0%, 100% { opacity: 1; transform: none; } 12% { opacity: 0; transform: translate(-4px, 8px); } 50% { opacity: 1; transform: none; } }
+
+/* Where it stands: beside a question (lib/stage.js), with a result, at the first start, on an empty screen, on Beranda */
+#hong { position: fixed; right: max(10px, calc((100vw - 720px) / 2 + 10px)); bottom: 0; z-index: 7; width: 92px; padding-bottom: var(--bottom); pointer-events: none; transform: translateY(105%); }
+@media (max-height: 699px) { #hong { width: 72px; } }
+.figure { width: 120px; }
+.figure.cheer { width: 132px; margin: 6px 0 2px; }
+.score.small .cheer { width: 88px; }
+.welcome .figure.big { width: 148px; margin: 0 0 -4px -14px; }
+.hello { display: flex; align-items: center; gap: 4px; width: 100%; margin: -4px 0 -7px; padding: 0 0 0 6px; border: 0; background: none; color: inherit; text-align: left; cursor: pointer; }
+.hello .figure { flex: none; width: 92px; }
+.bubble { position: relative; max-width: 100%; padding: 8px 14px 9px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); box-shadow: var(--shadow); }
+.bubble::before { content: ""; position: absolute; left: -6px; top: 50%; width: 10px; height: 10px; margin-top: -5px; border: solid var(--line); border-width: 0 0 1px 1px; background: var(--bg); transform: rotate(45deg); }
+.bubble b { display: block; font-size: 20px; line-height: 1.3; }
+.bubble small { display: block; font-size: 14px; color: var(--mute); }

@@ -1,0 +1,202 @@
+// Browser tests: Hong Hong, the red panda, and the movement of screens, cards and answers.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, countIs, exactOpt, lastSaid, landed, visit } from './helpers.js';
+
+/** Every Hong Hong that can be seen now: its mood and where it is. */
+const seen = (page) => page.evaluate(() => [...document.querySelectorAll('.hong')].map((el) => {
+  const r = el.getBoundingClientRect();
+  const over = (sel) => [...document.querySelectorAll(sel)].filter((o) => { const b = o.getBoundingClientRect(); return b.width && b.left < r.right && b.right > r.left && b.top < r.bottom - 14 && b.bottom > r.top + 8; }).length;
+  return { mood: el.dataset.s, top: r.top, bottom: r.bottom, covers: over('#stage .opt, #stage .btn, #stage .prompt, #stage .bigm, #stage .icon'), hears: document.elementFromPoint((r.left + r.right) / 2, Math.min(innerHeight - 1, (r.top + r.bottom) / 2))?.closest('.hong') !== null, shown: r.width > 0 && r.top < innerHeight - 8 && r.bottom > 0 && !el.closest('[hidden]') };
+}).filter((x) => x.shown));
+/** Waits until one Hong Hong is in sight, in one of these moods and standing still, and returns it. */
+const waitSeen = async (page, ...moods) => {
+  let last = null;
+  for (let k = 0; k < 60; k++) {
+    const [now] = await seen(page);
+    if (now && last && now.top === last.top && moods.includes(now.mood)) return now;
+    last = now; await page.waitForTimeout(50);
+  }
+  return assert.fail(`no Hong Hong in the mood ${moods.join('/')}: ${JSON.stringify(await seen(page))}`);
+};
+const goTo = async (page, hash, ready) => { await visit(page, hash); await page.waitForSelector(ready); };
+
+test('Hong Hong greets on Beranda, stands beside a question, jumps onto the edge of the answer; one switch turns it off', async () => {
+  const { page, errors } = await open(420);
+  await stubSpeech(page);
+  const id = await deckId(page);
+  const [home] = await seen(page);
+  assert.ok(home, 'on Beranda');
+  const words = await page.locator('.hello .bubble b').innerText();
+  await page.locator('.hello').click();
+  assert.equal(`${await lastSaid(page)}！`, words, 'a tap says the greeting');
+
+  await goTo(page, `#listen/${id}`, '.opt');
+  const ground = await waitSeen(page, 'diam', 'pikir', 'bicara');
+  assert.equal(ground.covers, 0, 'it covers nothing'); assert.equal(ground.hears, false, 'and takes no taps');
+  assert.equal(await page.locator('#hong').getAttribute('aria-hidden'), 'true');
+  await (await exactOpt(page, await lastSaid(page))).click();
+  const edge = () => page.evaluate(() => document.querySelector('#fb').getBoundingClientRect().top);
+  const glad = await waitSeen(page, 'senang');
+  assert.ok(Math.abs(glad.bottom - await edge()) < 22, 'on the edge of the sheet');
+  assert.equal(glad.covers, 0);
+  await shot(page, '60-hong-benar');
+  await page.locator('#cont').click();
+  await page.waitForSelector('.opt:not(.right)');
+  const said = await lastSaid(page);
+  const wrong = await page.locator('.opt').evaluateAll((els, t) => els.findIndex((e) => e.textContent.replace(/^\s*\d/, '').trim() !== t), said);
+  await page.locator('.opt').nth(wrong).click();
+  const sad = await waitSeen(page, 'salah');
+  assert.ok(Math.abs(sad.bottom - await edge()) < 22);
+  await shot(page, '61-hong-salah');
+
+  await goTo(page, `#flash/${id}`, '#card');
+  assert.equal((await seen(page)).length, 1, 'behind the card');
+  await goTo(page, '#deck/sulit', '.empty');
+  assert.equal((await seen(page)).length, 1, 'where there is nothing to do');
+
+  await goTo(page, '#settings', '#maskot');
+  await page.locator('label', { has: page.locator('#maskot') }).click();
+  for (const [hash, ready] of [['#', '.daycard'], [`#listen/${id}`, '.opt'], [`#flash/${id}`, '#card'], ['#deck/sulit', '.empty']]) {
+    await goTo(page, hash, ready); await page.waitForTimeout(350);
+    assert.deepEqual(await seen(page), [], `switched off: ${hash}`);
+  }
+  assert.ok(await page.locator('.empty .tzg').count(), 'a hanzi in its place');
+  await page.reload(); await page.waitForSelector('.empty');
+  assert.deepEqual(await seen(page), [], 'also after a restart');
+  assert.deepEqual(errors, []);
+});
+
+test('no Hong Hong beside a test, a game against the clock, or the writing square', async () => {
+  const { page, errors } = await open(420);
+  await stubSpeech(page);
+  const id = await deckId(page);
+  for (const [hash, ready] of [[`#test/${id}`, '.page'], [`#match/${id}`, '.cell'], [`#write/${id}`, '#pad svg'], ['#ujian/1', '.page'], ['#simulasi/1', '.page']]) {
+    await goTo(page, hash, ready);
+    if (await page.locator('#start, #go').count()) await page.locator('#start, #go').first().click();
+    await page.waitForTimeout(450);
+    assert.deepEqual(await seen(page), [], hash);
+    if (await page.locator('dialog[open] #dlg-yes').count()) await page.locator('#dlg-yes').click();
+    await page.evaluate(() => { location.hash = '#'; });
+    await page.waitForTimeout(80);
+    if (await page.locator('dialog[open] #dlg-yes').count()) await page.locator('#dlg-yes').click();
+    await page.waitForSelector('.daycard'); await landed(page);
+  }
+  assert.deepEqual(errors, []);
+});
+
+test('a finger moves the card: let go near it springs back, far or fast it is sorted; the page stays as wide as it is', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 420, height: 933 }, hasTouch: true, isMobile: true });
+  const page = await ctx.newPage();
+  const errors = []; page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.goto(URL);
+  await skipWelcome(page);
+  await goTo(page, `#flash/${await deckId(page)}`, '#card');
+  const cdp = await ctx.newCDPSession(page);
+  // Real touches, as Android sends them. The browser must not take the move for its own (it did, on a card that can scroll).
+  // Each touch says when it was, so a fast finger is fast on a slow machine too.
+  let clock = Date.now() / 1000;
+  const touch = (type, x, ms = 8) => { clock += ms / 1000; return cdp.send('Input.dispatchTouchEvent', { type, timestamp: clock, touchPoints: x === undefined ? [] : [{ x, y: 500 }] }); };
+  const drag = async (dx, { steps = 8, hold = 0, end = 'touchEnd' } = {}) => {
+    clock = Math.max(clock, Date.now() / 1000);
+    await touch('touchStart', 210);
+    for (let k = 1; k <= steps; k++) { await touch('touchMove', 210 + (dx * k) / steps); await page.waitForTimeout(8); }
+    if (hold) await page.waitForTimeout(hold);
+    const mid = await page.evaluate(() => ({ x: new DOMMatrix(getComputedStyle(document.querySelector('#wrap')).transform).m41, stamp: document.querySelector('#wrap .stamp')?.textContent || '', wide: [innerWidth, document.documentElement.scrollWidth] }));
+    await touch(end, undefined, 8 + hold);
+    return mid;
+  };
+  const near = await drag(60, { hold: 200 });
+  assert.ok(near.x > 40 && near.x <= 60, `the card is where the finger is: ${near.x}`); assert.match(near.stamp, /Sudah tahu/);
+  assert.deepEqual(near.wide, [420, 420]);
+  await page.waitForTimeout(400);
+  assert.equal(await page.evaluate(() => document.querySelector('#wrap').style.transform), '', 'back in its place');
+  await countIs(page, /1 \/ 30/);
+  await drag(150, { hold: 200 });
+  await countIs(page, /2 \/ 30[\s\S]*0 masih dipelajari[\s\S]*1 sudah tahu/);
+  await drag(-56, { steps: 3 }); // short, but fast
+  await countIs(page, /3 \/ 30[\s\S]*1 masih dipelajari[\s\S]*1 sudah tahu/);
+  await drag(150, { end: 'touchCancel' }); // the phone took the finger for something else
+  await page.waitForTimeout(100);
+  await countIs(page, /3 \/ 30/);
+  await page.touchscreen.tap(210, 500);
+  await page.waitForSelector('#card.flip', { timeout: 2000 });
+  await drag(-150, { hold: 200 }); // with its back up
+  await countIs(page, /4 \/ 30[\s\S]*2 masih dipelajari/);
+  for (let k = 0; k < 5; k++) await drag(150, { steps: 3 }); // one after the other, quicker than they fly
+  await countIs(page, /9 \/ 30[\s\S]*2 masih dipelajari[\s\S]*6 sudah tahu/);
+  await page.waitForFunction(() => !document.querySelector('.card-wrap.gone'), null, { timeout: 2000 });
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
+test('screens slide by direction, and a tap that is quicker than the slide is not lost', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 420, height: 933 }, hasTouch: true, isMobile: true });
+  const page = await ctx.newPage();
+  const errors = []; page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.goto(URL);
+  await skipWelcome(page);
+  const id = await deckId(page);
+  const wayOf = (hash) => page.evaluate((h) => new Promise((ok) => {
+    addEventListener('hashchange', () => ok(document.documentElement.dataset.way), { once: true });
+    if (h === 'back') history.back(); else location.hash = h;
+  }), hash);
+  const steps = [[`#deck/${id}`, 'maju'], [`#learn/${id}`, 'maju'], ['back', 'mundur'], ['back', 'mundur'], ['#latihan', 'ganti'], ['#read', 'ganti'], ['#settings', 'maju'], ['#', 'mundur']];
+  for (const [to, way] of steps) { assert.equal(await wayOf(to), way, to); await landed(page); }
+  await goTo(page, `#deck/${id}`, 'a.mode, .mode');
+  const box = await page.locator(`a[href="#learn/${id}"]`).first().boundingBox();
+  await goTo(page, '#', '.daycard');
+  await page.evaluate((h) => { location.hash = h; }, `#deck/${id}`);
+  await page.waitForFunction(() => document.querySelector('a[href^="#learn/"]') && document.documentElement.dataset.way);
+  await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2);
+  await page.waitForFunction((h) => location.hash === h, `#learn/${id}`, { timeout: 3000 });
+  await page.waitForSelector('#stage .opt, #stage #ans');
+  await noOverflow(page);
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
+test('with "Hapus animasi" on the phone nothing moves, and everything is there at once', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 420, height: 900 }, reducedMotion: 'reduce' });
+  const page = await ctx.newPage();
+  const errors = []; page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
+  await page.goto(URL);
+  await skipWelcome(page);
+  await stubSpeech(page);
+  const id = await deckId(page);
+  // A movement that is over at once (the rule in style.css) counts as none.
+  const moving = () => page.evaluate(() => document.getAnimations().filter((a) => a.effect.getComputedTiming().endTime > 1).map((a) => a.animationName || a.transitionProperty || 'move'));
+  const still = async (what) => assert.deepEqual(await moving(), [], what);
+  await still('Beranda');
+  await page.evaluate((h) => { location.hash = h; }, `#listen/${id}`); await page.waitForSelector('.opt'); await still('a new screen');
+  await waitSeen(page, 'diam', 'pikir'); // Hong Hong is there, only still
+  for (let k = 0; k < 10; k++) {
+    await (await exactOpt(page, await lastSaid(page))).click();
+    if (!k) await still('an answer');
+    await page.locator('#cont').click();
+  }
+  assert.match(await page.locator('.score').innerText(), /^100%/); await still('a result');
+  assert.equal(await page.locator('.bits, .score [data-count]').count(), 0);
+  await page.evaluate((h) => { location.hash = h; }, `#flash/${id}`); await page.waitForSelector('#card');
+  await page.locator('#yes').click();
+  assert.equal(await page.locator('.card-wrap.gone').count(), 0); await countIs(page, /2 \/ 30/);
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
+test('a good result: the number counts up but reads right from the start, with confetti that goes away', async () => {
+  const { page, errors } = await open(420);
+  await stubSpeech(page);
+  await goTo(page, `#listen/${await deckId(page)}`, '.opt');
+  for (let k = 0; k < 10; k++) {
+    await (await exactOpt(page, await lastSaid(page))).click();
+    if (k < 9) await page.locator('#cont').click();
+  }
+  const first = await page.evaluate(() => { document.querySelector('#cont').click(); return new Promise((ok) => { requestAnimationFrame(() => requestAnimationFrame(() => ok({ text: document.querySelector('.score b').textContent, count: document.querySelector('.score b').dataset.count, bits: document.querySelectorAll('.bits i').length, top: scrollY, mood: document.querySelector('.score .hong').dataset.s }))); }); });
+  assert.equal(first.text, '100%'); assert.match(first.count, /^\d{1,2}%$/); assert.ok(first.bits > 20); assert.equal(first.top, 0); assert.equal(first.mood, 'selesai');
+  await page.waitForFunction(() => !document.querySelector('[data-count], .bits'), null, { timeout: 4000 });
+  assert.deepEqual(errors, []);
+});

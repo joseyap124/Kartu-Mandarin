@@ -29,6 +29,9 @@ import { buildLevelMix, afterLevel, levelStep, shortMeaning, PER_LEVEL, EXTRA_LE
 import { STEPS, PASS as LESSON_PASS, currentChapter, examplesOf, hearable, hearing, known, linesOf, nextPart, noteStep, partCount, partsOf, piecesOf, sentencePlan as sentenceStep, stepsDone, storyOrder, storyPart, storyParts, testPlan, wordChoices, wordPlan } from './lib/lesson.js';
 import { parseTemplates, recognize, strokeCheck } from './lib/hwr.js';
 import { RELEASES, newer, fromRelease, checkDue, isRelease } from './lib/update.js';
+import { hong, setMood, greeting, moodOf } from './lib/hong.js';
+import { calm, move, glide, countUp, turnTo, SPRING } from './lib/motion.js';
+import { watchStage } from './lib/stage.js';
 
 const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
@@ -42,7 +45,7 @@ const app = document.getElementById('app');
 
 /* ---------- state ---------- */
 
-const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8, autoSay: false, listenMode: 'mc', writeOutline: false, toneColor: true, goal: 20, script: 'simp', stats: true };
+const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8, autoSay: false, listenMode: 'mc', writeOutline: false, toneColor: true, goal: 20, script: 'simp', stats: true, maskot: true };
 let S = load();
 // Google access token { token, exp }. In the browser it is also kept in localStorage until it
 // expires (about an hour), so reopening the site within that hour syncs without a tap. It can
@@ -99,7 +102,7 @@ function studied(right = 0, total = 0) {
     const goal = S.set.goal || 0;
     const before = row[0];
     row[0] = Math.max(0, row[0] + total); row[1] = Math.max(0, row[1] + right);
-    if (goal && before < goal && row[0] >= goal) setTimeout(() => toast(`Target harian tercapai: ${goal} jawaban hari ini. Kerja bagus!`), 700);
+    if (goal && before < goal && row[0] >= goal) setTimeout(() => toast(`Target harian tercapai: ${goal} jawaban!`), 700);
   }
   if (total < 0) return; // an answer taken back
   const st = S.streak;
@@ -254,6 +257,30 @@ function ask(msg, yes = 'Hapus') {
   return new Promise((resolve) => { answerDlg = resolve; });
 }
 
+/* ---------- Hong Hong, the red panda (lib/hong.js; beside the questions: lib/stage.js) ---------- */
+
+const mascotOn = () => S.set.maskot !== false;
+/** Hong Hong in a mood, or `other` when it is switched off in Pengaturan. */
+const hongOr = (mood, cls = '', other = '') => (mascotOn() ? `<div class="figure${cls ? ` ${cls}` : ''}">${hong(mood)}</div>` : other);
+/** The picture on a screen where there is nothing to show; without Hong Hong a hanzi in its practice grid. */
+const emptyArt = (mood, char, cls = '') => hongOr(mood, '', `<div class="tzg"><span${cls && ` class="${cls}"`}>${char}</span></div>`);
+/**
+ * A result: Hong Hong, the number, and what it means (html). `pct` says how good it is, and with that the mood;
+ * from 80 on there is confetti (`party`). lib/stage.js plays it when the result comes on the screen.
+ */
+const scoreHtml = (num, title, text, pct, { cls = '', mark = '', party = pct >= 80 } = {}) => `<div class="score${cls && ` ${cls}`}" data-cheer="${party ? 1 : ''}">${hongOr(moodOf(pct), 'cheer', mark)}${num === '' ? '' : `<b>${num}</b>`}<div><h2>${title}</h2><p class="muted">${text}</p></div></div>`;
+/** A result with a list under it is seen from its top, with the focus on its main button for Enter. */
+const fromTop = () => { $('#again').focus({ preventScroll: true }); window.scrollTo(0, 0); };
+let greeted = false;
+/** On Beranda it stands on today's card and says hello; a tap says it aloud. */
+function helloHtml() {
+  if (!mascotOn()) return '';
+  const g = greeting(new Date().getHours(), { goal: S.set.goal, done: S.log?.[localDay()]?.[0] || 0 });
+  const mood = greeted ? 'diam' : 'bicara';
+  greeted = true;
+  return `<button type="button" class="hello" data-say="${esc(g.zh.replace('！', ''))}" data-py="${esc(g.py)}">${hongOr(mood)}<span class="bubble"><b class="hz" lang="zh-CN">${esc(zh(g.zh, g.py))}</b><small>${esc(g.py)} · ${esc(g.id)}</small></span></button>`;
+}
+
 /* ---------- speech ---------- */
 
 // The device voice chosen in Pengaturan, by its id. Every device has other voices, so this is not synced.
@@ -376,12 +403,19 @@ async function playFiles(urls, rate = 1) {
     await new Promise((ok, bad) => { a.onended = ok; a.onerror = () => bad(new Error('audio')); a.play().catch(bad); });
   }
 }
+let sounds = 0;
+const silent = () => document.dispatchEvent(new Event('kartu:said'));
+/** Plays something. `kartu:say` tells what (Hong Hong talks along, and tests see it), `kartu:said` that the last sound is over. */
+async function sounding(detail, play) {
+  const mine = ++sounds;
+  document.dispatchEvent(new CustomEvent('kartu:say', { detail }));
+  try { await play(); } finally { if (mine === sounds) silent(); }
+}
 /**
  * Says word `h` read as `p`: a recording of the whole word or of each syllable of `p` when
  * there is one (Pengaturan → Sumber suara), otherwise the device voice. Sentences go to speak().
  */
-async function say(h, p, slow = 0) {
-  document.dispatchEvent(new CustomEvent('kartu:say', { detail: { h, p } })); // lets tests see what is said
+const say = (h, p, slow = 0) => sounding({ h, p }, async () => {
   if (S.set.voice !== 'tts' && p) {
     const plan = audioPlan(h, p, await audioIndex());
     if (plan) {
@@ -389,14 +423,13 @@ async function say(h, p, slow = 0) {
     }
   }
   await speak(h, slow);
-}
+});
 /**
  * Says a sentence. Its words `words` ([[hanzi, pinyin], ...], from the graded readings) are put
  * together from recordings when Pengaturan → Suara kalimat asks for it and every word has one;
  * otherwise, and by default, the device voice reads `zh`, which sounds more natural.
  */
-async function saySentence(zh, words, slow = 0) {
-  document.dispatchEvent(new CustomEvent('kartu:say', { detail: { h: zh, sentence: true } }));
+const saySentence = (zh, words, slow = 0) => sounding({ h: zh, sentence: true }, async () => {
   if (S.set.sentVoice === 'rec' && words?.length) {
     const plan = sentencePlan(words, await audioIndex());
     if (plan) {
@@ -405,7 +438,7 @@ async function saySentence(zh, words, slow = 0) {
     }
   }
   await speak(zh, slow);
-}
+});
 /** A listen button for a sentence with its words, so it can be said from recordings. */
 const sentBtn = (s, cls = 'icon plain') => `<button type="button" class="${cls}" data-say="${esc(s.zh)}" data-sw="${esc(JSON.stringify(s.words || []))}" aria-label="Dengarkan kalimat">${icon('sound')}</button>`;
 
@@ -434,7 +467,26 @@ async function leave() {
   }
   // A question or menu of the screen being left goes with it (the browser's back button).
   document.querySelectorAll('dialog[open]').forEach((d) => d.close());
-  route();
+  if (turned) return;
+  turned = true;
+  const bar = (hash) => TAB_OF[depth(hash)[0]];
+  document.getElementById('tabbar').classList.toggle('stay', Boolean(bar(shown) && bar(location.hash)));
+  turnTo(wayTo(), (sliding) => { turned = false; route(sliding); });
+}
+let turned = false; // the next screen is on its way; it is drawn from the address as it is then
+// How deep a page lies: the tabs, what they open, what that opens, and so on down to the study modes.
+const DEPTH = { '': 0, mine: 0, read: 0, latihan: 0, deck: 2, readp: 2, tbp: 2, word: 3, edit: 3, new: 3, readnew: 3 };
+function depth(hash) {
+  const [name, id = ''] = hash.replace(/^#\/?/, '').split('/');
+  return [name, STUDY.includes(name) ? 4 : name === 'bab' && id.includes('-') ? 2 : DEPTH[name] ?? 1];
+}
+/** Which way the next screen lies: back in the history or up, deeper in, or beside this one (another tab, another level). */
+function wayTo() {
+  const [from, a] = depth(shown); const [to, b] = depth(location.hash);
+  if (a + b === 0 || (from === to && a === b && a < 2)) return 'ganti';
+  const k = history.state?.k;
+  if (Number.isFinite(k) && k !== entry) return k < entry ? 'mundur' : 'maju';
+  return b < a ? 'mundur' : 'maju';
 }
 // What is typed in a form is also kept when Android closes the app in the background, and is there
 // again the next time that form is opened: { address of the form: what it held }.
@@ -459,7 +511,7 @@ function guardForm(read) {
 /** After saving: the form may be left without a question. */
 const formSaved = () => { guard?.drop?.(); guard = null; };
 
-function route() {
+function route(sliding = false) {
   // Web: a new version took over while this page still runs the one before (theme.js). The app starts anew,
   // so it does not go on with data files of another version.
   if (window.newerVersion && !SHARED && pendingQuery === null) { location.reload(); return; }
@@ -493,8 +545,10 @@ function route() {
   drawTabs(name || '');
   const y = known && KEEP_SCROLL.includes(name || '') ? scrollAt.get(entry) : 0;
   if (y) requestAnimationFrame(() => window.scrollTo(0, y));
-  // A short fade-in for a new page; later redraws of the same page do not animate.
-  app.classList.remove('enter'); void app.offsetWidth; app.classList.add('enter');
+  // Where the browser cannot slide two screens past each other (turnTo), the new one comes in by itself.
+  // Later redraws of the same page do not move.
+  app.classList.remove('enter');
+  if (!sliding) { void app.offsetWidth; app.classList.add('enter'); }
 }
 /* Bottom navigation (as in the Quizlet and Knowt apps): only on the top-level pages, never inside a study mode. */
 const STUDY = ['flash', 'learn', 'test', 'match', 'listen', 'tones', 'write', 'review', 'susun', 'dikte', 'artik', 'dengarp', 'ujian', 'simulasi', 'tbq', 'pasnada', 'sandhi', 'liang', 'langkah'];
@@ -535,7 +589,7 @@ function welcomeView() {
   if (ob.busy) return;
   const page = (body) => { app.innerHTML = `<div class="welcome">${body}</div>`; };
   if (ob.step === 1) {
-    page(`<img class="wlogo" src="icons/icon-192.png" width="88" height="88" alt="">
+    page(`${hongOr('bicara', 'big', '<img class="wlogo" src="icons/icon-192.png" width="88" height="88" alt="">')}
       <h1>Selamat datang di Xiaoka <span class="hz" lang="zh-CN">小卡</span></h1>
       <p class="muted">Hanzi mana yang ingin dipelajari? Pilihan ini bisa diubah kapan saja di Pengaturan.</p>
       <div class="wopts">${[['simp', '学习 汉字', 'Sederhana', 'Tiongkok daratan, Singapura, dan ujian HSK', 'zh-CN'], ['trad', '學習 漢字', 'Tradisional', 'Taiwan dan Hong Kong', 'zh-Hant']].map(([v, ex, t, sub, lang]) => `<button type="button" class="wopt" data-script="${v}" aria-pressed="${(S.set.script || 'simp') === v}"><span class="fmark wide hz${v === 'trad' ? ' tc' : ''}" lang="${lang}">${ex}</span><span><b>${t}</b><small>${sub}</small></span>${icon('right')}</button>`).join('')}</div>`);
@@ -576,7 +630,7 @@ function welcomeView() {
     const [goal, newLimit] = goals[Number(b.dataset.goal)];
     Object.assign(S.set, { goal, newLimit });
     ob.busy = true;
-    app.innerHTML = `<div class="welcome"><img class="wlogo" src="icons/icon-192.png" width="88" height="88" alt=""><h1>Menyiapkan HSK ${ob.lv}…</h1><p class="muted" id="ob-n">Mengunduh daftar bab.</p></div>`;
+    app.innerHTML = `<div class="welcome">${hongOr('selesai', 'big', '<img class="wlogo" src="icons/icon-192.png" width="88" height="88" alt="">')}<h1>Menyiapkan HSK ${ob.lv}…</h1><p class="muted" id="ob-n">Mengunduh daftar bab.</p></div>`;
     await syncDecks();
     const todo = S.library.filter((e) => e.group === `HSK ${ob.lv}` && !S.decks.some((d) => d.src === e.id));
     let done = 0;
@@ -602,7 +656,7 @@ function welcomeView() {
     toast(`HSK ${ob.lv} siap: ${S.decks.filter((d) => d.src?.startsWith(`hsk${ob.lv}-`)).length} bab.`);
     // Home opens at its top, not where the welcome screen was scrolled to.
     window.scrollTo(0, 0);
-    route();
+    turnTo('maju', route);
   }));
 }
 
@@ -666,13 +720,15 @@ function placementView(page) {
     t.tiles ||= tilesFor(q.words);
     t.picked ||= [];
     const full = t.picked.length === t.tiles.length;
+    const fly = tileFlight();
     page(`${head}
       <p class="pt-ask">Susun kata-kata ini menjadi kalimat yang berarti:</p>
       <p class="trq">${esc(q.tr)}</p>
-      <div class="build" id="build" aria-label="Kalimat Anda">${t.picked.length ? t.picked.map((k, j) => `<button type="button" class="wtile hz" lang="${lang}" data-j="${j}">${esc(tileHz(t.tiles[k]))}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
+      <div class="build" id="build" aria-label="Kalimat Anda">${t.picked.length ? t.picked.map((k, j) => `<button type="button" class="wtile hz" lang="${lang}" data-j="${j}" data-t="${k}">${esc(tileHz(t.tiles[k]))}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
       <div class="bank">${t.tiles.map((x, k) => `<button type="button" class="wtile hz" lang="${lang}" data-k="${k}" ${t.picked.includes(k) ? 'disabled' : ''}>${esc(tileHz(x))}</button>`).join('')}</div>
       <button type="button" class="btn primary wide" id="pt-check" ${full ? '' : 'disabled'}>Periksa</button>
       ${foot}`);
+    fly();
     $$('.bank .wtile').forEach((b) => b.addEventListener('click', () => { t.picked.push(Number(b.dataset.k)); welcomeView(); }));
     $$('#build .wtile').forEach((b) => b.addEventListener('click', () => { t.picked.splice(Number(b.dataset.j), 1); welcomeView(); }));
   } else {
@@ -825,17 +881,18 @@ function homeView() {
     extra: `<a class="searchbar" href="#search">${icon('search')}<span>Cari hanzi, pinyin, atau arti</span></a>`,
   })}
   <div class="page">
+    ${helloHtml()}
     <section class="daycard">
       <div class="today">
         <div><b>${streakNow()}</b><span>hari beruntun</span></div>
         <div><b>${due}</b><span>perlu diulas</span></div>
-        <div><b>${mastered}<small>/${cards.length}</small></b><span>dikuasai</span></div></div>
+        <div><b><data>${mastered}</data><small>/${cards.length}</small></b><span>dikuasai</span></div></div>
       ${goalHtml()}
       ${(() => { const n = hardDeck().cards.length; return n ? `<a class="hardrow" href="#deck/${HARD_ID}"><span class="fmark">错</span><span><b>${n} kata sering salah</b><small>Latih sampai ${HARD_CLEAR} kali benar berturut-turut</small></span>${icon('right')}</a>` : ''; })()}
       ${due + fresh ? `<a class="btn primary wide review-cta" href="#review/all">${due ? `Ulas ${due} kartu${fresh ? ` + ${fresh} kata baru` : ''}` : `Pelajari ${fresh} kata baru`}</a>` : ''}
     </section>
     ${pathRow()}
-    ${!S.decks.length ? `<div class="empty"><div class="tzg"><span>学</span></div><p>Belum ada set kartu. Tambahkan set HSK dari Pustaka, buat set sendiri, atau tempelkan daftar kata dari Quizlet atau Knowt.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>`
+    ${!S.decks.length ? `<div class="empty"><p>Belum ada set kartu. Tambahkan set HSK dari Pustaka, buat set sendiri, atau tempelkan daftar kata dari Quizlet atau Knowt.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>`
       : `<h2 class="sec">${few ? 'Set saya' : 'Lanjutkan belajar'}</h2><div class="hscroll">${(few ? S.decks : pick).map(deckCard).join('')}</div>
         ${few ? '' : `<h2 class="sec">Folder <a href="#mine">Lihat semua (${S.decks.length})</a></h2><div class="folders">${folders}</div>`}`}
     <h2 class="sec">Jelajahi</h2>
@@ -850,7 +907,13 @@ function homeView() {
   showUpdCard();
   showIosCard();
   fillPathRow();
+  const now = [streakNow(), due, mastered];
+  [...$$('.today div:not(:last-child) > b'), $('.today data')].forEach((b, k) => { if (homeWas) countUp(b, homeWas[k]); });
+  const ring = $('.goal .fill'); const to = ring?.getAttribute('stroke-dasharray') || '';
+  if (ring && to !== ringWas) move(ring, [{ strokeDasharray: ringWas }, { strokeDasharray: to }], 700);
+  homeWas = now; ringWas = to || ringWas;
 }
+let homeWas = null; let ringWas = '0 100.5'; // what Beranda showed last
 
 /** "Set saya": every set, one tab per folder (HSK 1, HSK 2, …, Buatan sendiri), like Quizlet's library. */
 function mineView(_, arg) {
@@ -891,7 +954,7 @@ function hardView(d) {
       <a class="wrow" href="${wordHref(String(c.h).trim())}"><span class="h">${hz(c)}</span><span class="p">${py(c.p)}</span><div class="m">${esc(c.m)}</div>
       <div class="m hardmeta">Salah ${c.miss}× · benar berturut-turut ${c.okrun || 0} dari ${HARD_CLEAR}${from(c) ? ` · ${esc(from(c).title)}` : ''}</div></a>
       <div class="row">${sayBtn(c.h, undefined, c.p)}</div></li>`).join('')}</ul></div>`
-    : `<div class="empty card"><div class="tzg"><span>好</span></div><p><b>Belum ada kata sering salah.</b><br>Kata yang dua kali salah dijawab akan dikumpulkan di sini supaya bisa dilatih khusus.</p><a class="btn primary" href="#">Kembali ke beranda</a></div>`}
+    : `<div class="empty card">${emptyArt('senang', '好')}<p><b>Belum ada kata sering salah.</b><br>Kata yang dua kali salah dijawab akan dikumpulkan di sini supaya bisa dilatih khusus.</p><a class="btn primary" href="#">Kembali ke beranda</a></div>`}
   </div>`;
 }
 
@@ -953,7 +1016,7 @@ function deckView(d) {
       <button type="button" class="btn" id="copy">Salin sebagai teks</button>
       <button type="button" class="btn" id="reset">Atur ulang kemajuan</button>
       <button type="button" class="btn ghost" id="del" style="color:var(--bad)">Hapus set</button>
-    </div>` : `<div class="empty"><div class="tzg"><span>空</span></div><p>Set ini masih kosong.</p><a class="btn primary" href="#edit/${esc(d.id)}">Tambahkan kartu</a></div>`}
+    </div>` : `<div class="empty">${emptyArt('tidur', '空')}<p>Set ini masih kosong.</p><a class="btn primary" href="#edit/${esc(d.id)}">Tambahkan kartu</a></div>`}
   </div>`;
   $('#preview')?.addEventListener('click', (e) => {
     const b = e.target.closest('.pcard');
@@ -1116,12 +1179,12 @@ function flashView(d) {
   const frontIsHanzi = () => S.set.front === 'h';
   // "Lacak kemajuan" (as in Quizlet): on = sort each card into Tahu / Masih belajar; off = just browse.
   const tracking = () => S.set.track !== false;
-  const draw = () => {
+  const front = (c) => (frontIsHanzi() ? `${grid(c)}${S.set.showPy ? `<div class="pyb">${py(c.p)}</div>` : ''}` : `${cardImg(c)}<div class="bigm">${esc(c.m)}</div>`);
+  /** Draws the card on top, the next one under it, and Hong Hong looking over the edge in `mood`. */
+  const draw = (mood = 'diam') => {
     const n = st.order.length;
     if (st.i >= n) return done();
-    const c = st.order[st.i];
-    const hanziSide = `${grid(c)}${S.set.showPy || !frontIsHanzi() ? `<div class="pyb">${py(c.p)}</div>` : ''}`;
-    const front = frontIsHanzi() ? hanziSide : `${cardImg(c)}<div class="bigm">${esc(c.m)}</div>`;
+    const c = st.order[st.i]; const nx = st.order[st.i + 1];
     const back = frontIsHanzi()
       ? `${cardImg(c)}<div class="hzs">${hz(c)}</div><div class="pyb">${py(c.p)}</div><div class="mb">${esc(c.m)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`
       : `${grid(c)}<div class="pyb">${py(c.p)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`;
@@ -1129,16 +1192,17 @@ function flashView(d) {
     $('#stage').innerHTML = `<div class="count"><span>${st.i + 1} / ${n}</span>${tracking() ? `<span class="row"><span class="tally no" id="c-no">${st.still.size} masih dipelajari</span> · <span class="tally yes" id="c-yes">${st.known.size} sudah tahu</span></span>` : ''}</div>
       <div class="progress"><i style="width:${(st.i / n) * 100}%"></i></div>
       <button type="button" class="vh-focus" id="flipb">Balik kartu (Spasi)</button>
+      <div class="deck${mascotOn() ? ' with' : ''}">${hongOr(mood, 'peep')}
       <div class="card-wrap" id="wrap"><div class="card ${st.flip ? 'flip' : ''}" id="card">
-        <div class="face front"${st.flip ? ' inert' : ''}>${star}${sayBtn(c.h, 'icon plain say', c.p)}${front}<span class="hint">Ketuk untuk membalik kartu</span></div>
+        <div class="face front"${st.flip ? ' inert' : ''}>${star}${sayBtn(c.h, 'icon plain say', c.p)}${front(c)}<span class="hint">Ketuk untuk membalik kartu</span></div>
         <div class="face back"${st.flip ? '' : ' inert'}>${star}${sayBtn(c.h, 'icon plain say', c.p)}${back}</div></div></div>
+      ${nx ? `<div class="under" aria-hidden="true"><div class="face"><span class="icon plain star cstar">${icon('star', nx.star)}</span><span class="icon plain say">${icon('sound')}</span>${front(nx)}</div></div>` : ''}</div>
       ${tracking() ? `<div class="sort"><button type="button" class="btn no" id="no">Masih dipelajari</button>
         <div class="nav"><button type="button" class="icon plain" id="undo" aria-label="Batalkan (Ctrl+Z)" ${st.undo.length ? '' : 'disabled'}>${icon('undo')}</button></div>
         <button type="button" class="btn yes" id="yes">Sudah tahu</button></div>`
       : `<div class="sort browse"><button type="button" class="btn" id="prev" aria-label="Kartu sebelumnya" ${st.i ? '' : 'disabled'}>${icon('left')} Sebelumnya</button>
         <button type="button" class="btn" id="next" aria-label="Kartu berikutnya">Berikutnya ${icon('right')}</button></div>`}`;
     preloadSay(c.h, c.p);
-    const nx = st.order[st.i + 1];
     if (nx) preloadSay(nx.h, nx.p);
     $('#card').addEventListener('click', flip);
     $('#flipb').addEventListener('click', flip);
@@ -1148,20 +1212,53 @@ function flashView(d) {
     $('#undo')?.addEventListener('click', undo);
     $('#prev')?.addEventListener('click', () => go(-1));
     $('#next')?.addEventListener('click', () => go(1));
-    swipe($('#wrap'), (dir) => (tracking() ? mark(dir > 0) : go(dir > 0 ? -1 : 1)));
+    swipe($('#wrap'), {
+      drag: (dx) => { if (tracking()) stamp($('#wrap'), dx > 0, Math.min(1, Math.max(0, Math.abs(dx) - 20) / 64)); },
+      go: (right, ms) => (tracking() ? mark(right, ms) : go(right ? -1 : 1, ms, $('#wrap').style.transform)),
+    });
+    clearTimeout(calmDown);
+    if (mood !== 'diam') calmDown = setTimeout(() => setMood($('.peep .hong'), 'diam'), 1100);
     // Suara otomatis: read the hanzi as soon as it is on screen.
     if (S.set.autoSay && frontIsHanzi() && !st.flip) say(c.h, c.p);
   };
+  let calmDown = 0;
+  /** "Sudah tahu" or "Masih dipelajari" across the card, as clear as `much` (0–1). */
+  const stamp = (wrap, ok, much) => {
+    let s = wrap.querySelector('.stamp');
+    if (!s) { wrap.insertAdjacentHTML('beforeend', '<div class="stamp" aria-hidden="true"></div>'); s = wrap.lastElementChild; }
+    s.className = `stamp ${ok ? 'yes' : 'no'}`;
+    s.textContent = ok ? '✓ Sudah tahu' : '↺ Masih dipelajari';
+    s.style.opacity = much;
+  };
+  /** The card on top flies off to the side while the next one is drawn already: it is taken out of the page for that. */
+  const throwOff = (right, ms = 240) => {
+    const wrap = $('#wrap');
+    if (!wrap || calm()) return;
+    const from = wrap.style.transform || 'none'; const at = wrap.parentElement.getBoundingClientRect(); const wide = innerWidth; // measured first: after a change it costs a layout
+    wrap.removeAttribute('id'); $$('[id]', wrap).forEach((el) => el.removeAttribute('id'));
+    if (tracking()) { stamp(wrap, right, 1); wrap.classList.add(right ? 'sw-r' : 'sw-l'); }
+    wrap.classList.add('gone', right ? 'out-r' : 'out-l'); wrap.setAttribute('aria-hidden', 'true'); wrap.inert = true;
+    wrap.style.cssText = `left:${at.left}px;top:${at.top}px;width:${at.width}px;height:${at.height}px`;
+    document.body.append(wrap);
+    move(wrap, [{ transform: from }, { transform: pose((right ? 1 : -1) * (wide / 2 + at.width * 0.62)) }], ms, { easing: 'cubic-bezier(.35, .1, .75, .75)', fill: 'both' }).then(() => wrap.remove());
+  };
+  const LOW = 'translateY(9px) scale(.955)'; // how the next card lies under the one on top (.under in style.css)
+  const rise = () => move($('#wrap'), [{ transform: LOW }, { transform: 'none' }], 240, { easing: SPRING });
+  const comeBack = (right) => move($('#wrap'), [{ transform: pose((right ? 1 : -1) * innerWidth) }, { transform: 'none' }], 260);
   const flip = () => {
     st.flip = !st.flip;
     $('#card').classList.toggle('flip', st.flip);
     $('#card .front').inert = st.flip; $('#card .back').inert = !st.flip;
     if (S.set.autoSay && st.flip && !frontIsHanzi()) say(st.order[st.i].h, st.order[st.i].p);
   };
-  const go = (step) => {
+  /** Only looking: the next card, or the one before. False when there is none. `ms`: thrown that fast; `from`: let go there. */
+  const go = (step, ms, from = LOW) => {
     const to = st.i + step;
-    if (to < 0) return;
-    st.i = Math.min(to, st.order.length); st.flip = false; draw();
+    if (to < 0 || to > st.order.length) return false;
+    if (step > 0) throwOff(false, ms);
+    st.i = to; st.flip = false; draw();
+    if (step > 0) rise(); else { comeBack(false); move($('.under'), [{ transform: from }, { transform: LOW }], 220); }
+    return true;
   };
   const toggleStar = () => {
     const c = st.order[st.i];
@@ -1170,54 +1267,44 @@ function flashView(d) {
     $$('[data-cstar]').forEach((b) => { b.setAttribute('aria-pressed', c.star); b.innerHTML = icon('star', c.star); });
     toast(c.star ? 'Kartu diberi bintang.' : 'Bintang dihapus.');
   };
-  // A marked card flies off to its side with a stamp, then the tally it went to pulses, so the
-  // choice is visible (also for keyboard and button presses, not only swipes).
-  let pending = null; // the redraw of a card still flying off; a quick second press finishes it first
-  const settle = () => { if (pending) { clearTimeout(pending.t); pending.run(); } };
-  const mark = (ok) => {
-    settle();
+  // A marked card flies off to its side with a stamp and the tally it went to pulses, so the choice is
+  // visible (also for keyboard and button presses, not only swipes). The next card can be marked at once.
+  const mark = (ok, ms) => {
     const c = st.order[st.i];
-    if (!c) return;
+    if (!c) return false;
     st.undo.push({ i: st.i, id: c.id, ok, was: st.known.has(c.id) ? 'k' : st.still.has(c.id) ? 's' : '' });
     (ok ? st.known : st.still).add(c.id);
     (ok ? st.still : st.known).delete(c.id);
     studied(ok ? 1 : 0, 1); save();
-    const wrap = $('#wrap');
-    const next = () => {
-      pending = null;
-      if (wrap && !wrap.isConnected) return; // left the screen meanwhile
-      st.i++; st.flip = false; draw();
-      $(ok ? '#c-yes' : '#c-no')?.classList.add('bump');
-      $('#wrap')?.classList.add('enter');
-    };
-    if (!wrap || matchMedia('(prefers-reduced-motion: reduce)').matches) { next(); return; }
-    wrap.classList.add(ok ? 'sw-r' : 'sw-l', ok ? 'out-r' : 'out-l');
-    wrap.insertAdjacentHTML('beforeend', `<div class="stamp ${ok ? 'yes' : 'no'}" aria-hidden="true">${ok ? '✓ Sudah tahu' : '↺ Masih dipelajari'}</div>`);
+    throwOff(ok, ms);
+    st.i++; st.flip = false; draw(ok ? 'senang' : 'salah');
+    rise();
+    $(ok ? '#c-yes' : '#c-no')?.classList.add('bump');
     $(ok ? '#yes' : '#no')?.classList.add('hit');
-    pending = { run: next, t: setTimeout(next, 280) };
+    return true;
   };
   const undo = () => {
-    settle();
     const u = st.undo.pop();
     if (!u) return;
     st.known.delete(u.id); st.still.delete(u.id);
     if (u.was === 'k') st.known.add(u.id); else if (u.was === 's') st.still.add(u.id);
     studied(u.ok ? -1 : 0, -1); save(); // not an answer of today after all
     st.i = u.i; st.flip = false; draw();
+    comeBack(u.ok);
   };
   const done = () => {
     const still = st.order.filter((c) => st.still.has(c.id));
-    $('#stage').innerHTML = tracking() ? `<div class="score"><b>${st.known.size}</b><div><h2>Putaran selesai</h2><p class="muted">${st.known.size} kartu sudah Anda ketahui, ${still.length} kartu masih perlu dipelajari.</p></div></div>
+    $('#stage').innerHTML = tracking() ? `${scoreHtml(st.known.size, 'Putaran selesai', `${st.known.size} kartu sudah Anda ketahui, ${still.length} kartu masih perlu dipelajari.`, (st.known.size / (st.order.length || 1)) * 100)}
       <div class="row">${still.length ? '<button type="button" class="btn primary" id="again-still">Ulangi kartu yang belum dikuasai</button>' : ''}
       <button type="button" class="btn" id="again-all">Mulai dari awal</button>${st.undo.length ? `<button type="button" class="btn ghost" id="undo2">${icon('undo')} Batalkan</button>` : ''}<a class="btn" href="#learn/${esc(d.id)}">Lanjutkan ke mode Belajar</a></div>`
-      : `<div class="score"><b>${st.order.length}</b><div><h2>Semua kartu sudah dilihat</h2><p class="muted">Aktifkan “Lacak kemajuan” untuk memilah kartu yang sudah dan belum Anda ketahui.</p></div></div>
+      : `${scoreHtml(st.order.length, 'Semua kartu sudah dilihat', 'Aktifkan “Lacak kemajuan” untuk memilah kartu yang sudah dan belum Anda ketahui.', 60)}
       <div class="row"><button type="button" class="btn primary" id="again-all">Mulai dari awal</button><button type="button" class="btn" id="back1">${icon('left')} Kartu terakhir</button></div>`;
     $('#again-still')?.addEventListener('click', () => { Object.assign(st, { order: shuffle(still), i: 0, flip: false, known: new Set(), still: new Set(), undo: [] }); draw(); });
     $('#again-all').addEventListener('click', () => { Object.assign(st, { order: st.shuffled ? shuffle(pool(d)) : pool(d), i: 0, flip: false, known: new Set(), still: new Set(), undo: [] }); draw(); });
     $('#undo2')?.addEventListener('click', undo);
     $('#back1')?.addEventListener('click', () => go(-1));
   };
-  app.innerHTML = `${top(d.title, { back: `#deck/${d.id}`, actions: `<button type="button" class="icon kbd-only" id="keys" aria-label="Pintasan papan ketik">${icon('keyboard')}</button>` })}<div class="page study">
+  app.innerHTML = `${top(d.title, { back: `#deck/${d.id}`, actions: `<button type="button" class="icon kbd-only" id="keys" aria-label="Pintasan papan ketik">${icon('keyboard')}</button>` })}<div class="page study cards">
     <div class="tools"><button type="button" class="chip" id="track" aria-pressed="${tracking()}">Lacak kemajuan</button>
       <button type="button" class="chip" id="shuf" aria-pressed="false">${icon('shuffle')} Acak</button>
       <button type="button" class="chip" id="front">${icon('swap')}<span>Sisi depan: ${frontIsHanzi() ? 'hanzi' : 'arti'}</span></button>
@@ -1266,7 +1353,7 @@ function flashView(d) {
     else if (k === '?') showKeys();
   };
   document.addEventListener('keydown', keys);
-  cleanup = () => document.removeEventListener('keydown', keys);
+  cleanup = () => { document.removeEventListener('keydown', keys); clearTimeout(calmDown); document.querySelectorAll('.card-wrap.gone').forEach((el) => el.remove()); };
   draw();
 }
 
@@ -1378,28 +1465,43 @@ addEventListener('hashchange', closeWord);
 addEventListener('scroll', () => { if (Math.abs(scrollY - popAt) > 8) closeWord(); }, { passive: true });
 addEventListener('resize', closeWord);
 
-/** Swipe right = know, left = still learning; a short tap is left to the click handler. */
-function swipe(el, onSwipe) {
-  let x0 = null; let dx = 0;
-  el.addEventListener('pointerdown', (e) => { x0 = e.clientX; dx = 0; });
+/** A card `x` px to the side, leaning that way. */
+const pose = (x) => `translateX(${x}px) rotate(${Math.max(-14, Math.min(14, x / 26))}deg)`;
+/**
+ * The card `el` follows the finger; `drag(x)` hears how far it is. Let go far enough out or fast enough it is thrown:
+ * `go(right, ms)`, which says false when there is nowhere to go. Then, and otherwise, it springs back. A short tap is
+ * left to the click handler.
+ */
+function swipe(el, { drag, go }) {
+  let x0 = null; let x = 0; let held = false; let far = 0; let trail = [];
+  el.addEventListener('pointerdown', (e) => { if (!e.isPrimary || e.button) return; x0 = e.clientX; x = 0; held = false; far = 0; trail = [[e.timeStamp, x0]]; });
   el.addEventListener('pointermove', (e) => {
-    if (x0 === null) return;
-    dx = e.clientX - x0;
-    if (Math.abs(dx) > 12) {
-      el.firstElementChild.style.transform = `translateX(${dx}px) rotate(${dx / 30}deg)${el.firstElementChild.classList.contains('flip') ? ' rotateY(180deg)' : ''}`;
-      el.classList.toggle('sw-r', dx > 70); el.classList.toggle('sw-l', dx < -70);
+    if (x0 === null || !e.isPrimary) return;
+    const d = e.clientX - x0;
+    if (!held) {
+      if (Math.abs(d) < 5) return;
+      held = true; x0 += Math.sign(d) * Math.min(16, Math.abs(d)); // starts from where it lies, without a jump
+      if (el.getAnimations) el.getAnimations().forEach((a) => a.cancel());
+      try { el.setPointerCapture(e.pointerId); } catch (err) { /* the pointer is gone already */ }
     }
+    trail.push([e.timeStamp, e.clientX]); while (trail.length > 2 && e.timeStamp - trail[0][0] > 90) trail.shift();
+    x = e.clientX - x0; far = Math.max(far, Math.abs(x));
+    el.style.transform = pose(x); drag(x);
   });
-  const end = () => {
-    if (x0 === null) return;
-    const moved = dx; x0 = null;
-    el.firstElementChild.style.transform = '';
-    el.classList.remove('sw-r', 'sw-l');
-    if (Math.abs(moved) > 90) onSwipe(moved);
+  const end = (e) => {
+    if (x0 === null || !e.isPrimary) return;
+    x0 = null;
+    if (!held) return;
+    const speed = (e.clientX - trail[0][1]) / Math.max(1, e.timeStamp - trail[0][0]); // px per ms
+    const out = Math.abs(x) > 76 || (Math.abs(x) > 16 && Math.abs(speed) > 0.45 && Math.sign(speed) === Math.sign(x));
+    if (e.type === 'pointerup' && out && go(x > 0, Math.max(150, Math.min(240, 340 / Math.max(1, Math.abs(speed)))))) return;
+    const at = el.style.transform;
+    el.style.transform = ''; drag(0);
+    move(el, [{ transform: at }, { transform: 'none' }], 320, { easing: SPRING });
   };
   el.addEventListener('pointerup', end);
   el.addEventListener('pointercancel', end);
-  el.addEventListener('click', (e) => { if (Math.abs(dx) > 12) { e.stopPropagation(); dx = 0; } }, true);
+  el.addEventListener('click', (e) => { if (far > 6) { e.stopPropagation(); far = 0; } }, true);
 }
 
 /* ---------- learn (multiple choice, then write) ---------- */
@@ -1510,7 +1612,7 @@ function learnView(d) {
     $('#cont').focus();
   };
   const finished = () => {
-    $('#stage').innerHTML = `${head()}<div class="score"><b>${cards.length}</b><div><h2>Semua kartu dikuasai</h2><p class="muted">Pertahankan hafalan Anda dengan Ulasan berjarak: kartu akan muncul kembali tepat sebelum terlupa.</p></div></div>
+    $('#stage').innerHTML = `${head()}${scoreHtml(cards.length, 'Semua kartu dikuasai', 'Pertahankan hafalan Anda dengan Ulasan berjarak: kartu akan muncul kembali tepat sebelum terlupa.', 100)}
       <div class="row"><a class="btn primary" href="#review/${esc(d.id)}">Mulai Ulasan</a><button type="button" class="btn" id="restart">Ulangi dari awal</button></div>`;
     $('#restart').addEventListener('click', () => { cards.forEach((c) => { c.lv = 0; }); save(); round = []; newRound(true); });
   };
@@ -1614,10 +1716,11 @@ function testView(d) {
     const pct = Math.round((right / qs.length) * 100);
     const wrong = res.filter((r) => !r.ok);
     app.innerHTML = `${top(d.title, { kicker: 'Tes', back: `#deck/${d.id}` })}<div class="page study">
-      <div class="score"><b>${pct}%</b><div><h2>${right} dari ${qs.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 80 ? 'Bagus, tinggal sedikit lagi.' : 'Ulangi kartu yang salah di mode Belajar.'}</p></div></div>
+      ${scoreHtml(`${pct}%`, `${right} dari ${qs.length} benar`, pct === 100 ? 'Sempurna.' : pct >= 80 ? 'Bagus, tinggal sedikit lagi.' : 'Ulangi kartu yang salah di mode Belajar.', pct)}
       ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="terms">${wrong.map((r) => `<li><div><span class="h">${hz(r.q.c)}</span><span class="p">${py(r.q.c.p)}</span><div class="m">${esc(r.q.c.m)}</div>${r.v && !['mc', 'mcr', 'tf'].includes(r.q.type) ? `<div class="m" style="color:var(--bad)">Jawaban Anda: ${esc(r.v)}</div>` : ''}</div>${sayBtn(r.q.c.h, undefined, r.q.c.p)}</li>`).join('')}</ul></div>` : ''}
       <div class="row"><button type="button" class="btn primary" id="again">Tes baru</button><a class="btn" href="#learn/${esc(d.id)}">Lanjutkan ke mode Belajar</a></div></div>`;
     $('#again').addEventListener('click', setup);
+    window.scrollTo(0, 0);
   };
   setup();
 }
@@ -1659,7 +1762,7 @@ function matchView(d) {
     const record = !d.best || ms < d.best;
     if (record) { d.best = ms; d.starter = false; }
     studied(); save();
-    $('#stage').innerHTML = `<div class="score"><b>${(ms / 1000).toFixed(1)}</b><div><h2>${record ? 'Rekor baru!' : 'Selesai'}</h2><p class="muted">detik${penalty ? `, termasuk ${penalty / 1000} dtk hukuman salah pasang` : ''}. Rekor: ${(d.best / 1000).toFixed(1)} dtk.</p></div></div>
+    $('#stage').innerHTML = `${scoreHtml((ms / 1000).toFixed(1), record ? 'Rekor baru!' : 'Selesai', `detik${penalty ? `, termasuk ${penalty / 1000} dtk hukuman salah pasang` : ''}. Rekor: ${(d.best / 1000).toFixed(1)} dtk.`, record ? 100 : 60)}
       <button type="button" class="btn primary" id="again">Ulangi permainan</button>`;
     $('#again').addEventListener('click', play);
   };
@@ -1693,12 +1796,12 @@ function drillDone(d, results, again) {
   const right = results.filter((r) => r.ok).length;
   const pct = Math.round((right / results.length) * 100);
   const wrong = results.filter((r) => !r.ok);
-  $('#stage').innerHTML = `<div class="score"><b>${pct}%</b><div><h2>${right} dari ${results.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 80 ? 'Bagus, sedikit lagi sempurna.' : 'Ulangi ronde ini, atau pelajari terlebih dahulu di mode Kartu.'}</p></div></div>
+  $('#stage').innerHTML = `${scoreHtml(`${pct}%`, `${right} dari ${results.length} benar`, pct === 100 ? 'Sempurna.' : pct >= 80 ? 'Bagus, sedikit lagi sempurna.' : 'Ulangi ronde ini, atau pelajari terlebih dahulu di mode Kartu.', pct)}
     ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="terms">${wrong.map((r) => `<li><div><span class="h">${hz(r.c)}</span><span class="p">${py(r.c.p)}</span><div class="m">${esc(r.c.m)}</div>${r.note ? `<div class="m" style="color:var(--bad)">${esc(r.note)}</div>` : ''}</div>${sayBtn(r.c.h, undefined, r.c.p)}</li>`).join('')}</ul></div>` : ''}
     <div class="row"><button type="button" class="btn primary" id="again">Mulai ronde baru</button>${wrong.length ? '<button type="button" class="btn" id="redo">Ulangi soal yang salah</button>' : ''}<a class="btn ghost" href="${fromChapter || `#deck/${esc(d.id)}`}">Selesai</a></div>`;
   $('#again').addEventListener('click', () => again());
   $('#redo')?.addEventListener('click', () => again(wrong.map((r) => r.c)));
-  $('#again').focus();
+  fromTop();
 }
 const plainHz = (c) => `<span class="hz">${esc(zh(c.h, c.p))}</span>`;
 const playBtns = (c) => `<div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play">${icon('sound')} Putar</button><button type="button" class="btn" id="slow">Pelan</button></div>`;
@@ -1934,7 +2037,8 @@ function writeView(d) {
       el.classList.add(good ? 'good' : 'meh');
       if (!good) missed++;
     };
-    const after = (good) => { markChar(k, good); k++; setTimeout(nextChar, 550); };
+    let due = 0; // a hanzi is finished and the next one about to come
+    const after = (good) => { markChar(k, good); k++; due = setTimeout(nextChar, 550); };
     const strokeChar = async () => {
       pad = null; $('#wkeys').hidden = true;
       if (!HW) {
@@ -1973,6 +2077,7 @@ function writeView(d) {
       pad.ghost(S.set.writeOutline ? ch : '');
     };
     const nextChar = () => {
+      clearTimeout(due); due = 0;
       if (!live()) return;
       if (k >= chars.length) { wordDone(); return; }
       if (free) freeChar(); else strokeChar();
@@ -2018,10 +2123,14 @@ function writeView(d) {
     });
     $('#demo').addEventListener('click', () => {
       if (pad) { if (!shown) { shown = true; mistakes++; } pad.ghost(chars[k]); return; }
-      if (!writer) return;
+      if (!writer || due) return;
       mistakes += 1; // watching the answer counts as one slip
-      writer.cancelQuiz();
-      writer.animateCharacter({ onComplete: () => { writer.hideCharacter(); writer.quiz({ onMistake: () => { mistakes++; }, onComplete: () => after(false) }); } });
+      const w = writer;
+      w.cancelQuiz();
+      w.animateCharacter({ onComplete: (end) => {
+        if (w !== writer || end?.canceled) return; // on to another hanzi meanwhile, or the example started once more
+        w.hideCharacter(); w.quiz({ onMistake: () => { mistakes++; }, onComplete: () => after(false) });
+      } });
     });
     $('#hint').addEventListener('click', () => {
       S.set.writeOutline = !S.set.writeOutline; save();
@@ -2029,7 +2138,10 @@ function writeView(d) {
       if (pad) pad.ghost(S.set.writeOutline || shown ? chars[k] : '');
       else if (S.set.writeOutline) writer?.showOutline(); else writer?.hideOutline();
     });
-    $('#skip').addEventListener('click', () => { writer?.cancelQuiz(); writer = null; pad = null; mistakes += 3; passed++; skipped += free ? 1 : 0; markChar(k, false); k++; nextChar(); });
+    $('#skip').addEventListener('click', () => {
+      if (due) { nextChar(); return; } // it is written: only on to the next one sooner
+      writer?.cancelQuiz(); writer = null; pad = null; mistakes += 3; passed++; skipped += free ? 1 : 0; markChar(k, false); k++; nextChar();
+    });
     note('');
     nextChar();
   };
@@ -2076,7 +2188,7 @@ function reviewView(d) {
   };
   const finished = () => {
     const tomorrow = source.filter((c) => !isNew(c) && c.due < Date.now() + 2 * 86400000 && c.due > Date.now()).length;
-    $('#stage').innerHTML = `<div class="empty"><div class="tzg"><span class="t3">好</span></div><h2>${doneCount ? `${doneCount} kartu selesai diulas` : 'Tidak ada yang perlu diulas'}</h2>
+    $('#stage').innerHTML = `<div class="empty" data-cheer="${doneCount ? 1 : ''}">${emptyArt(doneCount ? 'selesai' : 'tidur', '好', 't3')}<h2>${doneCount ? `${doneCount} kartu selesai diulas` : 'Tidak ada yang perlu diulas'}</h2>
       <p class="muted">${tomorrow ? `${tomorrow} kartu dijadwalkan dalam 1–2 hari ke depan.` : 'Tambahkan kartu baru atau ubah batas kartu baru per sesi di Pengaturan.'}</p>
       <a class="btn primary" href="${fromChapter || (d ? `#deck/${esc(d.id)}` : '#')}">Selesai</a></div>`;
   };
@@ -2348,7 +2460,7 @@ function keepMenu(h, p, m) {
       x.setAttribute('aria-label', keepLabel(h, on));
     });
     wordsChanged();
-    if (location.hash.startsWith('#word/')) dictReady.then(route);
+    if (location.hash.startsWith('#word/')) dictReady.then(() => route());
   });
   // A tap on the dimmed backdrop closes the menu.
   d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
@@ -2620,7 +2732,7 @@ function renderRead(p, all) {
         const score = answers.filter(Boolean).length;
         readLog()[p.id] = { at: Date.now(), score, n: qs.length };
         studied(score, qs.length); save();
-        $('#rres').innerHTML = `<div class="score small"><b>${score}/${qs.length}</b><div><h2>${score === qs.length ? 'Semua jawaban benar!' : 'Bacaan selesai'}</h2><p class="muted">${score === qs.length ? 'Pemahaman Anda sangat baik.' : 'Baca kembali bagian yang terlewat, lalu coba lagi kapan saja.'}</p></div></div>`;
+        $('#rres').innerHTML = scoreHtml(`${score}/${qs.length}`, score === qs.length ? 'Semua jawaban benar!' : 'Bacaan selesai', score === qs.length ? 'Pemahaman Anda sangat baik.' : 'Baca kembali bagian yang terlewat, lalu coba lagi kapan saja.', (score / qs.length) * 100, { cls: 'small' });
       }
     })));
   };
@@ -3218,12 +3330,12 @@ function sentDone(results, again, back) {
   const right = results.filter((r) => r.ok).length;
   const pct = Math.round((right / results.length) * 100);
   const wrong = results.filter((r) => !r.ok);
-  $('#stage').innerHTML = `<div class="score"><b>${pct}%</b><div><h2>${right} dari ${results.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 75 ? 'Bagus, sedikit lagi sempurna.' : 'Ulangi kalimat yang salah, atau baca dulu bacaannya.'}</p></div></div>
+  $('#stage').innerHTML = `${scoreHtml(`${pct}%`, `${right} dari ${results.length} benar`, pct === 100 ? 'Sempurna.' : pct >= 75 ? 'Bagus, sedikit lagi sempurna.' : 'Ulangi kalimat yang salah, atau baca dulu bacaannya.', pct)}
     ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="slist">${wrong.map((r) => `<li>${sentHtml(r.s.words)}<div class="m">${esc(r.s.tr)}</div>${sentBtn(r.s)}</li>`).join('')}</ul></div>` : ''}
     <div class="row"><button type="button" class="btn primary" id="again">Ronde baru</button>${wrong.length ? '<button type="button" class="btn" id="redo">Ulangi yang salah</button>' : ''}<a class="btn ghost" href="${back}">Selesai</a></div>`;
   $('#again').addEventListener('click', () => again());
   $('#redo')?.addEventListener('click', () => again(wrong.map((r) => r.s)));
-  $('#again').focus();
+  fromTop();
 }
 
 /** Loads the sentences of a level, then runs `run(list)` if the page is still open. */
@@ -3286,6 +3398,17 @@ const hearErr = (e, other = 'susun dengan ubin') => (e?.message === 'denied' ? '
     : e?.message === 'no-speech' ? 'Tidak ada suara yang terdengar. Coba lagi.'
       : e?.message === 'network' ? 'Pengenal suara butuh koneksi internet.' : `Suara belum bisa dikenali. Coba lagi, atau ${other}.`);
 
+/** Tiles fly between the bank and the sentence: call this before they are drawn again, and what it returns afterwards. */
+function tileFlight() {
+  const from = new Map();
+  const free = () => $$('.bank .wtile:not([disabled])');
+  free().forEach((b) => from.set(b.dataset.k, b.getBoundingClientRect()));
+  $$('.build .wtile').forEach((b) => from.set(b.dataset.t, b.getBoundingClientRect()));
+  return () => {
+    $$('.build .wtile').forEach((b) => glide(b, from.get(b.dataset.t)));
+    free().forEach((b) => glide(b, from.get(b.dataset.k)));
+  };
+}
 /** A drill tile in the chosen script: each joined word converted on its own pinyin. */
 const tileHz = (t) => t.parts.map(([w, p]) => zh(w, p)).join('');
 
@@ -3308,15 +3431,17 @@ function askOrder(s, { head, mark, next }) {
   let over = false; // Lanjut was pressed
   const draw = () => {
     const full = picked.length === tiles.length;
+    const fly = tileFlight();
     stage.innerHTML = `${head()}<div class="q">
       <div class="prompt"><span class="label">Susun kata-kata ini menjadi kalimat yang berarti:</span><p class="trq">${esc(s.tr)}</p></div>
-      <div class="build${verdict ? (verdict.ok ? ' ok' : ' bad') : ''}" id="build" aria-label="Kalimat Anda">${verdict?.said ? `<span class="hz" lang="zh-CN" style="font-size:22px">${esc(zh(verdict.said))}</span>` : picked.length ? picked.map((k, j) => `<button type="button" class="wtile hz" data-j="${j}" ${verdict ? 'disabled' : ''}>${esc(tileHz(tiles[k]))}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
+      <div class="build${verdict ? (verdict.ok ? ' ok' : ' bad') : ''}" id="build" aria-label="Kalimat Anda">${verdict?.said ? `<span class="hz" lang="zh-CN" style="font-size:22px">${esc(zh(verdict.said))}</span>` : picked.length ? picked.map((k, j) => `<button type="button" class="wtile hz" data-j="${j}" data-t="${k}" ${verdict ? 'disabled' : ''}>${esc(tileHz(tiles[k]))}</button>`).join('') : '<span class="muted">Ketuk kata di bawah sesuai urutan.</span>'}</div>
       ${verdict ? '' : `<div class="bank">${tiles.map((t, k) => `<button type="button" class="wtile hz" data-k="${k}" ${picked.includes(k) ? 'disabled' : ''}>${esc(tileHz(t))}</button>`).join('')}</div>
       <div class="row"><button type="button" class="btn primary grow" id="check" ${full ? '' : 'disabled'}>Periksa</button>${canHear() ? `<button type="button" class="btn${listening ? ' recording' : ''}" id="speak" aria-pressed="${listening}" aria-label="${listening ? 'Berhenti mendengarkan' : 'Jawab dengan suara'}">${icon('mic')}</button>` : ''}<button type="button" class="btn ghost" id="idk">Tidak tahu</button></div>
       ${listening ? '<p class="muted" style="margin:8px 0 0">Mendengarkan… ucapkan kalimatnya dalam bahasa Mandarin.</p>' : heard ? `<p class="muted" style="margin:8px 0 0">Terdengar: <span class="hz" lang="zh-CN">${esc(heard)}</span>. Belum cocok. Coba ucapkan lagi, atau susun dengan ubin.</p>` : ''}`}
       <div id="fb">${verdict ? `<div class="feedback ${verdict.ok ? 'ok' : 'bad'}">${verdict.own ? 'Dihitung benar atas penilaian Anda. Urutan aslinya:' : verdict.ok ? (verdict.alt ? 'Benar! Urutan Anda juga tepat. Urutan aslinya:' : 'Benar!') : 'Belum tepat. Urutan yang benar:'}</div>${sentAnswer(s)}
         ${!verdict.ok && others.length ? `<p class="muted" style="margin:8px 0 0">Juga benar: <span class="hz" lang="zh-CN">${others.map((o) => esc(zh(o))).join(' · ')}</span></p>` : ''}
         <div class="row" style="margin-top:10px"><button type="button" class="btn primary grow" id="cont">Lanjut</button>${!verdict.ok && verdict.tried ? '<button type="button" class="btn ghost" id="mine">Jawaban saya juga benar</button>' : ''}</div>` : ''}</div></div>`;
+    fly();
     $$('#stage .bank .wtile').forEach((b) => b.addEventListener('click', () => { picked.push(Number(b.dataset.k)); draw(); }));
     $$('#build .wtile').forEach((b) => b.addEventListener('click', () => { picked.splice(Number(b.dataset.j), 1); draw(); }));
     const finish = (ok, said) => {
@@ -3444,6 +3569,7 @@ function dikteView(_, raw) {
 
 const listenLog = () => S.listens || (S.listens = {});
 function stopSpeech() {
+  sounds++; silent();
   stopFiles();
   window.speechSynthesis?.cancel();
   if (NATIVE) Plugins.TextToSpeech?.stop().catch(() => {});
@@ -3595,7 +3721,7 @@ function renderListen(p, all) {
       const score = answers.filter(Boolean).length;
       listenLog()[p.id] = { at: Date.now(), score, n: qs.length };
       studied(score, qs.length); save();
-      $('#lres').innerHTML = `<div class="score small"><b>${score}/${qs.length}</b><div><h2>${score === qs.length ? 'Semua jawaban benar!' : 'Cerita selesai'}</h2><p class="muted">${score === qs.length ? 'Pendengaran Anda sudah menangkap isi cerita.' : 'Buka teksnya dan dengarkan lagi bagian yang terlewat.'}</p></div></div>`;
+      $('#lres').innerHTML = scoreHtml(`${score}/${qs.length}`, score === qs.length ? 'Semua jawaban benar!' : 'Cerita selesai', score === qs.length ? 'Pendengaran Anda sudah menangkap isi cerita.' : 'Buka teksnya dan dengarkan lagi bagian yang terlewat.', (score / qs.length) * 100, { cls: 'small' });
     }
   })));
 }
@@ -3663,13 +3789,13 @@ function wordDone(results, again, back, extra = '') {
   const right = results.filter((r) => r.ok).length;
   const pct = Math.round((right / results.length) * 100);
   const wrong = results.filter((r) => !r.ok);
-  $('#stage').innerHTML = `<div class="score"><b>${pct}%</b><div><h2>${right} dari ${results.length} benar</h2><p class="muted">${pct === 100 ? 'Sempurna.' : pct >= 75 ? 'Bagus, sedikit lagi sempurna.' : 'Dengarkan lagi kata yang salah, lalu coba ronde baru.'}</p></div></div>
+  $('#stage').innerHTML = `${scoreHtml(`${pct}%`, `${right} dari ${results.length} benar`, pct === 100 ? 'Sempurna.' : pct >= 75 ? 'Bagus, sedikit lagi sempurna.' : 'Dengarkan lagi kata yang salah, lalu coba ronde baru.', pct)}
     ${extra}
     ${wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="slist">${wrong.map((r) => `<li><div><span class="hz" style="font-size:22px">${esc(zh(r.w.h, r.w.p))}</span> ${py(r.w.p)}</div><div class="m">${esc(r.w.m)}${r.note ? ` · ${esc(r.note)}` : ''}</div>${sayBtn(r.w.h, 'icon plain', r.w.p)}</li>`).join('')}</ul></div>` : ''}
     <div class="row"><button type="button" class="btn primary" id="again">Ronde baru</button>${wrong.length ? '<button type="button" class="btn" id="redo">Ulangi yang salah</button>' : ''}<a class="btn ghost" href="${back}">Selesai</a></div>`;
   $('#again').addEventListener('click', () => again());
   $('#redo')?.addEventListener('click', () => again(wrong.map((r) => r.q)));
-  $('#again').focus();
+  fromTop();
 }
 
 /**
@@ -3871,12 +3997,13 @@ function ujianView(_, raw) {
         ex[lv] = { best: Math.max(ex[lv]?.best || 0, g.pct), last: g.pct, at: Date.now() };
         studied(g.right, g.total); save();
         const wrong = qs.filter((q, j) => picks[j] !== q.answer);
-        $('#stage').innerHTML = `<div class="score"><b>${g.pct}</b><div><h2>${g.pass ? 'Lulus' : 'Belum lulus'}: ${g.right} dari ${g.total} benar</h2>
-          <p class="muted">Waktu ${clock(used)}${picks.length < qs.length ? `, ${qs.length - picks.filter((x) => x !== undefined).length} soal tidak terjawab` : ''}. ${g.pass ? 'Kosakata tingkat ini sudah cukup Anda kuasai.' : `Nilai lulus ${PASS}. Pelajari kata di bawah, lalu coba lagi.`}</p></div></div>
+        $('#stage').innerHTML = `${scoreHtml(g.pct, `${g.pass ? 'Lulus' : 'Belum lulus'}: ${g.right} dari ${g.total} benar`,
+          `Waktu ${clock(used)}${picks.length < qs.length ? `, ${qs.length - picks.filter((x) => x !== undefined).length} soal tidak terjawab` : ''}. ${g.pass ? 'Kosakata tingkat ini sudah cukup Anda kuasai.' : `Nilai lulus ${PASS}. Pelajari kata di bawah, lalu coba lagi.`}`, g.pass ? 100 : 40)}
           ${wrong.length ? `<div class="sec"><h2>Jawaban yang salah (${wrong.length})</h2><ul class="terms">${wrong.map((q) => `<li><a class="wrow" href="${wordHref(q.w.h)}"><span class="h">${hz(q.w)}</span><span class="p">${py(q.w.p)}</span><div class="m">${esc(q.w.m)}</div></a>${sayBtn(q.w.h, undefined, q.w.p)}</li>`).join('')}</ul>
             <button type="button" class="btn wide" id="xdeck" style="margin-top:12px">${icon('cards')} Buat set kartu dari kata yang salah</button></div>` : ''}
           <div class="row"><button type="button" class="btn primary" id="again">Ujian baru</button><a class="btn ghost" href="#latihan/${lv}">Selesai</a></div>`;
         $('#again').addEventListener('click', run);
+        window.scrollTo(0, 0);
         $('#xdeck')?.addEventListener('click', () => {
           const deck = makeDeck(`Kuis HSK ${lv}: kata yang salah`, wrong.map((q) => makeCard({ h: q.w.h, p: q.w.p, m: q.w.m })), { desc: `Kata yang salah dijawab pada kuis kosakata HSK ${lv}.` });
           S.decks.unshift(deck); save(); wordsChanged();
@@ -4083,7 +4210,7 @@ function mockView(_, raw) {
         <div>${what(q)}</div><div class="m">Jawaban Anda: ${shown(q, answers[j])}${ok ? '' : ` · Jawaban benar: ${correct(q)}`}</div></li>`;
     }).join('');
     const mins = `${Math.floor(used / 60)} menit ${used % 60} detik`;
-    $('#stage').innerHTML = `<div class="score"><b>${g.total}</b><div><h2>${g.pass ? 'Lulus' : 'Belum lulus'} · dari ${g.max}</h2><p class="muted">Batas lulus ${Math.round((g.max * MOCK_PASS) / 100)} (perkiraan). Waktu ${mins}.</p></div></div>
+    $('#stage').innerHTML = `${scoreHtml(g.total, `${g.pass ? 'Lulus' : 'Belum lulus'} · dari ${g.max}`, `Batas lulus ${Math.round((g.max * MOCK_PASS) / 100)} (perkiraan). Waktu ${mins}.`, g.pass ? 100 : 40)}
       <div class="secscores">${Object.entries(g.secs).map(([k, s]) => `<div><span>${secName(k)}</span><b>${s.score}</b><small>${s.right} dari ${s.total} benar</small><div class="bar-p"><i style="width:${s.score}%"></i></div></div>`).join('')}</div>
       <div class="sec"><div class="row" style="justify-content:space-between"><h2>Pembahasan</h2><button type="button" class="chip" id="onlywrong" aria-pressed="true">Hanya yang salah</button></div><ul class="review" id="review">${review(true)}</ul></div>
       <div class="row"><button type="button" class="btn primary" id="again">Simulasi baru</button><a class="btn ghost" href="#latihan/${lv}">Selesai</a></div>`;
@@ -4239,7 +4366,7 @@ async function openLesson(id, step) {
   if ((step === 'kata' || step === 'tes') && !lessonSet(ch)) {
     const e = await entry();
     const n = await addSet(e);
-    if (n) { save(); wordsChanged(); toast(`${e.title} berhasil ditambahkan (${n} kartu).`); }
+    if (n) { save(); wordsChanged(); toast(`${n} kata bab ini masuk ke Set saya.`); }
   }
   await dictReady;
   if (tradOn()) await loadTrad();
@@ -4334,7 +4461,7 @@ function endStep(x, html, [label, to], below = '') {
   $('#go').addEventListener('click', (e) => { if (typeof to === 'string') { e.preventDefault(); location.replace(to); } else to(); });
   $('#go').focus({ preventScroll: true });
 }
-const stepScore = (title, text, mark = `<span class="fin">${icon('check')}</span>`) => `<div class="score">${mark}<div><h2>${esc(title)}</h2><p class="muted">${esc(text)}</p></div></div>`;
+const stepScore = (title, text, num = '', pct = 70) => scoreHtml(num, esc(title), esc(text), pct, { mark: num === '' ? `<span class="fin">${icon('check')}</span>` : '' });
 /** After `step`: the next one that is not finished yet, or the page of the chapter. */
 function onward(ch, step) {
   const open = STEPS.filter((_, k) => !lessonSteps(ch)[k]);
@@ -4424,7 +4551,7 @@ const RUN = {
         return `<li>${sentHtml(s.words)}<div class="m">${esc(s.tr)}</div>${sentBtn(s)}</li>`;
       });
       const text = `${right} dari ${results.length} soal benar.${ok ? all.every(lessonPassed) ? ` Semua ${all.length} bab HSK ${ch.lv} sudah Anda selesaikan.` : '' : ` Bab ini selesai dengan nilai ${LESSON_PASS}%.`}`;
-      endStep(x, stepScore(ok ? `Bab ${ch.n} selesai!` : 'Belum lulus', text, `<b>${pct}%</b>`),
+      endStep(x, stepScore(ok ? `Bab ${ch.n} selesai!` : 'Belum lulus', text, `${pct}%`, ok ? 100 : Math.min(pct, 70)),
         !ok ? ['Coba lagi', () => RUN.tes(x)] : after ? [after[1], after[0]] : ['Ke daftar bab', `#bab/${ch.lv}`],
         wrong.length ? `<div class="sec"><h2>Perlu diulang (${wrong.length})</h2><ul class="slist">${wrong.join('')}</ul></div>` : '');
     } });
@@ -4897,7 +5024,7 @@ function statsView() {
       <div><b>${total}</b><span>jawaban, 30 hari</span></div>
       <div><b>${total ? `${Math.round((right / total) * 100)}%` : '–'}</b><span>jawaban benar</span></div></div>
     ${S.streak.best ? `<p class="help" style="margin:-6px 0 0">Rekor beruntun terpanjang Anda: ${esc(S.streak.best)} hari.</p>` : ''}
-    ${!total && !seen.length ? `<div class="empty card"><div class="tzg"><span>始</span></div><p><b>Belum ada catatan belajar.</b><br>Jawab beberapa kartu, lalu grafik aktivitas dan jadwal ulasan Anda akan muncul di sini.</p><a class="btn primary" href="#review/all">Mulai belajar</a></div>` : `
+    ${!total && !seen.length ? `<div class="empty card">${emptyArt('tidur', '始')}<p><b>Belum ada catatan belajar.</b><br>Jawab beberapa kartu, lalu grafik aktivitas dan jadwal ulasan Anda akan muncul di sini.</p><a class="btn primary" href="#review/all">Mulai belajar</a></div>` : `
     <div class="q"><h2 class="sub" style="margin:0">Aktivitas 30 hari terakhir</h2>
       ${total ? bars : '<p class="muted">Belum ada catatan. Statistik mulai tercatat setelah Anda menjawab kartu di mode mana pun.</p>'}
       ${total ? `<p class="help">Anda belajar pada ${active} dari 30 hari terakhir. Sentuh grafik untuk melihat hari lain.</p>` : ''}</div>
@@ -5318,6 +5445,7 @@ function settingsView() {
       <div class="set-row"><span class="txt"><b>Uji suara</b><small class="hz">你好 · nǐ hǎo</small></span><button type="button" class="btn" id="test-voice">${icon('sound')} Putar</button></div>`)}
     ${group('Tampilan', `
       ${seg('theme', s.theme || 'auto', 'Tema', [['auto', 'Ikuti sistem'], ['light', 'Terang'], ['dark', 'Gelap']])}
+      ${tog('maskot', s.maskot !== false, 'Maskot Hong Hong', 'Panda merah yang menemani belajar.')}
       ${tog('toneColor', s.toneColor, 'Warna nada', 'Warnai hanzi dan pinyin menurut nada.')}
       <div class="set-row tone-sample keep-tone" aria-label="Contoh warna nada 1 sampai netral"><span class="t1">mā</span><span class="t2">má</span><span class="t3">mǎ</span><span class="t4">mà</span><span class="t5">ma</span></div>
       ${seg('script', tradOn() ? 'trad' : 'simp', 'Bentuk hanzi', [['simp', 'Sederhana'], ['trad', 'Tradisional']], scriptHelp(tradOn() ? 'trad' : 'simp'))}`)}
@@ -5351,6 +5479,7 @@ function settingsView() {
   bind('strict', (el) => { s.strict = el.checked; });
   bind('showPy', (el) => { s.showPy = el.checked; });
   bind('autoSay', (el) => { s.autoSay = el.checked; });
+  bind('maskot', (el) => { s.maskot = el.checked; });
   bind('toneColor', (el) => { s.toneColor = el.checked; applyTheme(); });
   if ($('#stats')) bind('stats', (el) => { s.stats = el.checked; });
 
@@ -5439,6 +5568,7 @@ applyScript();
 if (tradOn()) loadTrad();
 dictReady.then(() => $$('[data-ex]').forEach((el) => { el.outerHTML = segment(el.dataset.ex, (w) => DICT.has(w), DICT.maxLen)
   .map((x) => (x.word ? `<button type="button" class="w" data-w="${esc(x.text)}">${esc(zh(x.text))}</button>` : esc(zh(x.text)))).join(''); }));
+watchStage(app, { route: () => routeName, wanted: mascotOn });
 route();
 try { listenBack(); } catch (e) { /* the app works without it */ }
 // Android: a newer APK on GitHub shows a notice on Beranda (see checkUpdate).

@@ -6,7 +6,7 @@ import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
 import { build } from '../scripts/build.js';
-import { URL, browser, shot, KEY, state, seed, question, fakeDrive, device, sync, makeSet } from './helpers.js';
+import { URL, browser, shot, KEY, state, seed, question, fakeDrive, device, sync, makeSet, visit as go } from './helpers.js';
 
 const titles = async (page) => (await state(page)).decks.map((d) => d.title);
 const cardsOf = async (page, title) => (await state(page)).decks.find((d) => d.title === title).cards;
@@ -14,7 +14,6 @@ const words = async (page, title) => (await cardsOf(page, title)).map((c) => c.h
 /** Android puts the app in the background. */
 const hide = (page) => page.evaluate(() => { Object.defineProperty(document, 'hidden', { get: () => true, configurable: true }); document.dispatchEvent(new Event('visibilitychange')); });
 const back = (page) => page.evaluate(() => window.__androidBack());
-const go = async (page, hash) => { await page.evaluate((h) => { location.hash = h; }, hash); await page.waitForFunction((h) => location.hash === h, hash); };
 
 test('sync: two devices merge through Google Drive (Google and Drive are simulated)', async () => {
   const drive = fakeDrive();

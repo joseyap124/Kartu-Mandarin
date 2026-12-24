@@ -1,7 +1,31 @@
 // Browser tests: practice. Writing, sentences, exams, grammar, measure words, sets with pictures.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, card, rightTiles, fakeEar } from './helpers.js';
+import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, card, rightTiles, fakeEar, landed } from './helpers.js';
+
+/** Waits for the empty writing square of the next hanzi. */
+const freshPad = async (page) => {
+  // The next hanzi gets a fresh drawing board shortly after the previous one is finished.
+  await page.waitForFunction(() => { const s = document.querySelector('#pad svg'); return s && !s.dataset.used && s.querySelector(':scope > g path'); });
+  await landed(page);
+  await page.evaluate(() => { document.querySelector('#pad svg').dataset.used = '1'; });
+};
+/** Draws the strokes `from` to `to` of a hanzi along their paths. */
+const drawAlong = async (page, ch, from = 0, to = 99) => {
+  const data = await page.evaluate((ch) => fetch(`hanzi/${ch.codePointAt(0).toString(16)}.json`).then((r) => r.json()), ch);
+  for (const median of data.medians.slice(from, to)) {
+    const pts = await page.evaluate((median) => {
+      const svg = document.querySelector('#pad svg');
+      const ctm = svg.querySelector(':scope > g path').getScreenCTM();
+      return median.map(([x, y]) => { const p = new DOMPoint(x, y).matrixTransform(ctm); return [p.x, p.y]; });
+    }, median);
+    await page.mouse.move(...pts[0]);
+    await page.mouse.down();
+    for (const p of pts.slice(1)) await page.mouse.move(...p, { steps: 4 });
+    await page.mouse.up();
+    await page.waitForTimeout(120);
+  }
+};
 
 test('write: drawing each stroke along its path completes the hanzi', async () => {
   const { page, errors } = await open();
@@ -16,23 +40,9 @@ test('write: drawing each stroke along its path completes the hanzi', async () =
   await page.goto(URL);
   await page.goto(`${URL}#write/${id}`);
   for (const ch of ['你', '好']) {
-    // The next hanzi gets a fresh drawing board shortly after the previous one is finished.
-    await page.waitForFunction(() => { const s = document.querySelector('#pad svg'); return s && !s.dataset.used && s.querySelector(':scope > g path'); });
-    await page.evaluate(() => { document.querySelector('#pad svg').dataset.used = '1'; });
-    const data = await page.evaluate((ch) => fetch(`hanzi/${ch.codePointAt(0).toString(16)}.json`).then((r) => r.json()), ch);
+    await freshPad(page);
     if (ch === '你') await shot(page, '12-write');
-    for (const median of data.medians) {
-      const pts = await page.evaluate((median) => {
-        const svg = document.querySelector('#pad svg');
-        const ctm = svg.querySelector(':scope > g path').getScreenCTM();
-        return median.map(([x, y]) => { const p = new DOMPoint(x, y).matrixTransform(ctm); return [p.x, p.y]; });
-      }, median);
-      await page.mouse.move(...pts[0]);
-      await page.mouse.down();
-      for (const p of pts.slice(1)) await page.mouse.move(...p, { steps: 4 });
-      await page.mouse.up();
-      await page.waitForTimeout(120);
-    }
+    await drawAlong(page, ch);
     await page.waitForSelector(`#wdone .good >> text=${ch}`);
   }
   await page.waitForSelector('.feedback.ok');
@@ -40,6 +50,36 @@ test('write: drawing each stroke along its path completes the hanzi', async () =
   await shot(page, '13-write-done');
   await page.locator('#cont').click();
   assert.match(await page.locator('.score').innerText(), /100%/);
+  assert.deepEqual(errors, []);
+});
+
+test('write: Lewati is quicker than the example, or than the next hanzi, and neither gets in the way later', async () => {
+  const { page, errors } = await open();
+  await stubSpeech(page);
+  const id = await deckId(page);
+  await page.evaluate((id) => {
+    const s = JSON.parse(localStorage.getItem('kartu-mandarin.v1'));
+    const d = s.decks.find((x) => x.id === id);
+    d.cards = d.cards.filter((c) => c.h === '你好');
+    localStorage.setItem('kartu-mandarin.v1', JSON.stringify(s));
+  }, id);
+  await page.goto(URL);
+  await page.goto(`${URL}#write/${id}`);
+  await freshPad(page);
+  await page.locator('#demo').click();
+  await page.waitForTimeout(300);
+  await page.locator('#skip').click(); // the example of 你 goes on, out of sight
+  await freshPad(page);
+  await drawAlong(page, '好', 0, 2);
+  await page.waitForTimeout(3600); // by now it is over, and must not begin 好 anew
+  await drawAlong(page, '好', 2);
+  await page.waitForSelector('#wdone .good >> text=好');
+  await page.locator('#skip').click(); // finished: only on to the answer sooner
+  await page.waitForSelector('.feedback.bad', { timeout: 300 });
+  assert.match(await page.locator('.feedback').innerText(), /^1 hanzi dilewati/);
+  await page.waitForTimeout(700);
+  await page.locator('#cont').click();
+  assert.match(await page.locator('.score').innerText(), /^0%[\s\S]*0 dari 1/);
   assert.deepEqual(errors, []);
 });
 
@@ -153,9 +193,11 @@ test('write: the square fills the room on the screen, with every button in sight
   await page.waitForFunction(() => { const p = document.querySelector('#pad'); const s = p.querySelector('svg'); return p.clientWidth < 320 && Number(s.getAttribute('width')) === p.clientWidth; });
   const side = await page.evaluate(() => ({ pad: document.querySelector('#pad').getBoundingClientRect().toJSON(), skip: document.querySelector('#skip').getBoundingClientRect().toJSON(), h: innerHeight }));
   assert.ok(side.pad.left > side.skip.right && side.pad.bottom <= side.h && side.skip.bottom <= side.h, 'in landscape the square stands beside the word and the buttons');
+  await page.evaluate(() => { document.querySelector('#pad svg').dataset.used = '1'; });
   await write(data.medians.slice(3));
   await page.waitForSelector('#wdone .good >> text=你');
   // A hanzi that is left out is called that, not a wrong stroke.
+  await freshPad(page);
   await page.locator('#skip').click();
   await textIs(page, '#fb .feedback', /^1 hanzi dilewati\. Silakan coba lagi nanti\./);
   await noOverflow(page);
@@ -195,6 +237,7 @@ test('write: a stroke that the phone takes for its Back gesture is let go and th
   // Per goresan
   await page.goto(URL); await page.goto(`${URL}#write/${id}`);
   await page.waitForFunction(() => document.querySelector('#pad svg > g path'));
+  await landed(page);
   const onSvg = (m) => page.evaluate((m) => { const ctm = document.querySelector('#pad svg > g path').getScreenCTM(); return m.map(([x, y]) => { const p = new DOMPoint(x, y).matrixTransform(ctm); return [p.x, p.y]; }); }, m);
   await stroke(await onSvg(medians[0]));
   await stroke(await onSvg(medians[1]), { cut: true });
@@ -208,6 +251,7 @@ test('write: a stroke that the phone takes for its Back gesture is let go and th
   await page.goto(`${URL}#write/${id}`);
   await page.locator('.wmode label', { hasText: 'Bebas' }).click();
   await page.waitForSelector('#pad canvas');
+  await landed(page);
   const onCanvas = async (sel, m, square) => { const b = await page.locator(sel).boundingBox(); const side = square ? b.width : b.height; const ox = b.x + (b.width - side) / 2; return m.map(([x, y]) => [ox + (x / 1024) * side, b.y + ((900 - y) / 1024) * side]); };
   const box = await page.locator('#pad canvas').boundingBox();
   const thumb = [box.x + 3, box.y + box.height * 0.7];
