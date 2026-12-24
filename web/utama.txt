@@ -1,0 +1,1549 @@
+# Padanan utama kata Indonesia untuk Cari Kata: kata <tab> hanzi (yang utama dahulu; hanzi|pinyin bila bacaannya lebih dari satu),
+# atau ejaan lain <tab> = kata yang dicari. Hanya kata yang padanannya tidak keluar paling atas dari arti di kamus.
+# Kata tugas
+yang	的
+dari	从 自
+untuk	为了 给|gěi 为|wèi
+tidak	不 没 没有
+akan	会 要 将|jiāng
+pada	在
+kita	我们 咱们
+seorang	一个
+tetapi	但是 可是 不过 但
+menjadi	成为 变成 当|dāng
+telah	已经
+bukan	不是 不
+saja	只|zhǐ 就 而已
+pernah	过|guo 曾经
+lain	别的 其他 另外
+kalau, jika, bila, apabila	如果 要是 的话
+beberapa	几|jǐ 一些
+sendiri	自己 亲自 独自
+ketika	当|dāng 时候 时
+secara	地|de
+para	们
+diri, dirinya	自己 自身
+pertama	第一 首先
+kedua	第二
+ketiga	第三
+keempat	第四
+kelima	第五
+selama	期间
+kepada	给|gěi 对 向
+tetap	仍然 还是 固定
+masa	时期 时代
+kan	嘛 吧
+merupakan	是
+pun	也 连
+terus	一直 继续 然后
+maka	那么 于是 就
+antara, di antara	之间 中间
+melalui, dilalui, lalui	通过 经过
+langsung	直接 马上 立刻
+tentu, tentunya	当然 一定
+berbagai, aneka	各种 各种各样
+cuma, doang	只|zhǐ 只是 仅仅
+sekadar	只是 仅仅
+pula	也 又
+sedangkan	而 至于
+maupun	还是 也 以及
+kini	现在 如今
+walaupun, walau, meski, meskipun	虽然 尽管 即使
+demikian	这样 如此
+sih	呢 嘛
+kok	怎么 呢
+dong	嘛 吧
+deh	吧
+nih	这
+mah	嘛
+toh	反正 毕竟
+saking	太
+seolah, seolah-olah, seakan, seakan-akan	好像 仿佛 似乎
+sebagaimana	正如 如同 像
+layaknya	像 如同
+bagaimanapun	无论如何 不管怎样 毕竟
+selaku	作为
+perihal	关于
+seputar	关于 有关 周围
+lantas	于是 然后 那么
+hampir	几乎 差不多 差点儿
+nyaris	差点儿 险些 几乎
+minimal	至少 最少
+terbanyak	最多
+sekian	这么多
+sebagainya, dan sebagainya, dan lain-lain, dll, dsb	等等
+soalnya	因为
+pokoknya	反正 总之
+sayangnya	可惜 遗憾
+untungnya, untunglah	幸好 好在
+untung	利润 赚钱 幸运
+diantaranya, antaranya, di antaranya	其中
+bersamaan	同时
+tiada	没有 无
+mustahil	不可能
+persis	正好 一模一样 恰好
+barangkali	也许 或许 可能
+sudahlah	算了
+entah, entahlah	不知道 谁知道
+rupanya	原来 看来 好像
+kayaknya	好像 似乎 看起来
+makanya	所以 怪不得 难怪
+katanya, kabarnya	听说 据说
+semoga, mudah-mudahan, moga-moga	希望 但愿 祝
+sekali	非常 很 一次
+banget	很 非常 太
+seharian	整天
+tidak usah	不用 不必 别
+mesti	必须 得|děi 应该
+semestinya, mestinya	应该 理应
+hendak	要 想要 打算
+bakal, bakalan	会 将要
+# Kata tanya
+mana	哪 哪里 哪儿 哪个
+di mana, ke mana, dari mana	哪里 哪儿
+yang mana	哪个 哪
+kenapa, mengapa	为什么 怎么
+kapan	什么时候 何时
+berapa	多少 几|jǐ
+berapa lama	多久 多长时间
+berapa kali	几次 多少次
+ngapain	干吗 干什么
+untuk apa	干什么 为什么
+sama siapa, dengan siapa, bersama siapa	跟谁 和谁
+# Tempat dan arah
+di sini	这里 这儿
+di sana, sana	那里 那儿 那边
+di situ	那里 那儿
+ke sini	过来 这里
+ke sana	过去 那里
+di atas	上面 上边
+di bawah	下面 下边
+di dalam	里面 里边 内
+di luar	外面 外边
+di depan	前面 前边
+di belakang	后面 后边
+di samping, di sebelah	旁边
+di tengah	中间 中央
+di rumah	在家 家里
+dekat sini, sekitar sini	附近
+hadapan	面前
+letak, letaknya	位置
+lurus terus	一直走
+belok kiri	左转 向左拐
+belok kanan	右转 向右拐
+putar balik	掉头
+gang	小巷 胡同 巷子
+# Waktu
+nanti	等一下 一会儿 以后
+awal	开始 初 开头
+awalnya	起初 本来 最初
+berikut	以下 下面 如下
+berikutnya	下一个 下面 其次
+selanjutnya	接下来 然后 以后
+seterusnya	以后 下去
+biasanya	通常 平时 一般
+pagi	早上 早晨 上午
+siang	中午 白天 下午
+sore	下午 傍晚
+malam	晚上 夜晚 夜
+nanti malam, malam ini	今晚 今天晚上
+subuh	凌晨 黎明 清晨
+semalam	昨晚 昨夜
+barusan	刚才 刚刚 刚
+dahulu	从前 以前 过去
+baru-baru ini, akhir-akhir ini, belakangan ini	最近 近来
+lama-kelamaan, lama-lama	渐渐 慢慢 逐渐
+kala	时候 当|dāng
+kurun	期间 时期
+menjelang	临近 将近
+mendatang	将来 未来 下次
+hari libur	节假日 假日 假期
+tanggal merah	节假日
+hari raya	节日
+mei	五月
+abadi	永远 永恒 永久
+permanen	永久 永久性
+momen	时刻 瞬间
+jangka	期限 期 圆规
+jangka panjang	长期
+jangka pendek	短期
+kerap, kerap kali, seringkali, sering kali	经常 常常
+berkali-kali	多次 一再 屡次
+terus-menerus	不断 持续
+# Angka dan warna
+seratus	一百 百
+seribu	一千 千
+sepuluh ribu	一万 万
+sejuta	一百万 百万
+miliar	十亿
+triliun	万亿 兆
+persen	百分之
+hijau	绿色 绿|lǜ
+oranye	橙色 橘黄色
+abu-abu	灰色 灰
+pink, merah muda	粉色 粉红色 粉红
+biru tua	深蓝色 深蓝 藏青色
+biru muda	浅蓝色 淡蓝色 天蓝色
+hijau tua	深绿色 深绿
+hijau muda	浅绿色 嫩绿
+warna-warni	五颜六色 彩色 五彩缤纷
+persegi	正方形 平方
+# Orang dan keluarga
+kakak	哥哥 姐姐
+abang, bang	哥哥 大哥
+mas	先生 大哥
+mbak	小姐 姐姐 大姐
+mbah	奶奶 爷爷
+bunda	妈妈 母亲
+orang tua	父母 家长 老人
+bibi	阿姨 姑姑 姨妈
+keponakan	侄子 侄女 外甥 外甥女
+tunangan	未婚妻 未婚夫 订婚
+menantu	女婿 儿媳妇 儿媳
+cucu	孙子 孙女 外孙
+kembar	双胞胎 孪生
+lelaki	男人 男
+cewek	女孩 女生 姑娘
+cowok	男孩 男生 小伙子
+sahabat	好朋友 知心朋友 朋友
+beliau	他 她
+hamba	仆人 奴隶
+makhluk	生物 生灵
+umat	信徒 人类
+kaum	族 人群 群体
+masyarakat	社会 群众 人民
+tionghoa, orang tionghoa	华人
+cina, tiongkok, china	中国 中华
+orang indonesia	印尼人 印度尼西亚人
+orang cina, orang china, orang tiongkok	中国人
+korea	韩国 朝鲜
+korea selatan, korsel	韩国
+korea utara, korut	朝鲜
+amerika, amerika serikat	美国 美洲
+sulawesi	苏拉威西
+papua	巴布亚省 巴布亚
+# Tubuh dan kesehatan
+kesehatan	健康 身体 卫生
+fisik	身体 体力 物质
+raga	身体
+dada	胸 胸口
+pantat	屁股 臀部
+paha	大腿
+lutut, dengkul	膝盖
+kuku	指甲 爪子 蹄
+penis	阴茎
+uban	白发 白头发
+langsing	苗条
+gendut	胖 胖子
+imut	可爱
+maag, sakit maag	胃病 胃痛
+pegal linu	酸痛
+kesemutan	发麻 麻木 麻
+kram	抽筋
+plester	创可贴 胶布
+infus	点滴 输液 打点滴
+rawat inap	住院
+benjol	肿块 包
+lecet	擦伤
+jerawat	青春痘 粉刺 痘痘
+sakit gigi	牙疼 牙痛
+kanker	癌症 癌 巨蟹座
+haid, menstruasi, datang bulan	月经 例假
+pembalut	卫生巾
+resep	食谱 菜谱 处方 药方
+obat-obatan	药品 药物
+terapi	治疗 疗法
+pemulihan	恢复 康复
+depresi	抑郁症 抑郁 沮丧
+stres	压力 焦虑
+mental	精神 心理
+kedokteran	医学
+puskesmas	社区卫生中心 卫生所
+ampuh	有效 灵验 管用
+rabun jauh, minus	近视
+gen	基因
+# Perasaan dan sifat
+sayang	亲爱的 宝贝 心疼 可惜
+yakin	相信 肯定 确信
+meyakini	相信 坚信
+kepercayaan	信任 信心 信仰
+terpercaya, tepercaya	可靠
+bingung	糊涂 困惑
+bangga	骄傲 自豪 得意
+bosan	无聊 厌烦 腻
+bete	郁闷 无聊
+ketakutan	恐惧 害怕
+lega	放心 轻松 宽敞
+kagum	佩服 钦佩 赞叹
+asyik	好玩儿 有趣 着迷
+betah	习惯
+ikhlas	心甘情愿 真诚 甘心
+dendam	仇恨 报仇 仇|chóu
+asa	希望
+putus asa	绝望 灰心
+minder, rendah diri	自卑
+cuek	冷淡 不在乎
+judes	凶 刻薄
+galak	凶
+dermawan	慷慨 大方
+cerewet, bawel	唠叨 啰唆 爱唠叨
+pendiam	文静 内向 沉默寡言
+manja	撒娇 娇气
+keras kepala	固执 顽固 倔强
+kekanak-kanakan	幼稚 孩子气
+disiplin	纪律 自律
+bijak, bijaksana	明智 智慧 聪明
+pandai	聪明 会 擅长
+jago	高手 擅长 公鸡
+kreatif	有创意 创意 创造性
+curang	作弊 欺骗
+memalukan	丢脸 丢人 可耻
+mengerikan	可怕 恐怖
+menawan	迷人
+karakter	性格 角色 字符 汉字
+niat, berniat	打算 意图 心意
+pikiran	想法 思想 心思
+misteri	谜|mí 神秘 谜团
+# Pekerjaan
+dosen	教授 讲师 老师
+montir	修理工 修车师傅
+masinis	火车司机
+pelayan	服务员 仆人
+kasir	收银员
+kurir	快递员
+pemadam kebakaran	消防员 消防队 消防
+pengusaha	企业家 商人
+pembantu	保姆 助手
+pembantu rumah tangga, asisten rumah tangga	保姆
+pengangguran	失业 失业者 无业
+nelayan	渔民
+sarjana	学士 本科 大学毕业生
+pemeran	演员
+kru	剧组 工作人员
+kiper	守门员
+duta	大使 使者
+menteri	部长 大臣
+perdana menteri	总理 首相
+bupati	县长
+lurah	村长
+calon	候选人 未来
+korban	受害者 受害人 灾民
+alumni, alumnus	校友
+pendamping	伴侣 陪同
+jasa	服务 功劳
+# Rumah
+sutil	锅铲
+cobek	石臼 研钵
+ulekan	杵
+centong	饭勺 勺子
+nampan	托盘
+kasur	床垫 褥子
+guling	抱枕
+gorden	窗帘
+tirai	窗帘 帘子 幕
+gayung	水瓢
+saklar	开关
+colokan	插头 插座
+setrika	熨斗 熨|yùn
+jemuran	晾衣架
+teras	露台 阳台
+wastafel	洗手池
+keran	水龙头 龙头
+shower	淋浴 花洒
+bak mandi	浴缸
+bak	盆 桶 水池
+toilet, wc	洗手间 厕所 卫生间
+sabun	肥皂 香皂
+sabun cuci piring	洗洁精
+microwave	微波炉
+ac	空调
+tong	桶
+tabung	管子 罐 试管
+pipa	管子 管道 管
+papan	板 木板 牌子
+tiang	柱子 杆子
+bangku	凳子 长椅
+batang	根 茎 棍子
+kandang	圈|juàn 笼子 棚
+bata, batu bata	砖 砖头
+cat	油漆 漆 颜料
+gua	山洞 洞
+# Ponsel dan internet
+hp, handphone, telepon genggam	手机
+charger	充电器
+mengecas, ngecas, cas	充电
+headset	耳机 耳麦
+power bank	充电宝 移动电源
+kuota	流量 名额 配额
+sandi	密码
+flashdisk, flash disk	U盘 优盘
+selfie, swafoto	自拍
+masuk akun, login, log in	登录
+keluar akun, logout, log out	退出 登出
+notifikasi	通知
+chat, chatting	聊天
+grup	群 组
+status	状态 身份 地位
+bagikan, membagikan	分享 分|fēn
+link	链接
+spam	垃圾邮件
+blokir, memblokir	拉黑 屏蔽 封锁
+email, surel	电子邮件 邮件 邮箱
+akun	账号 账户
+wifi	无线网络 无线网
+aplikasi	应用 软件 应用程序
+situs	网站 网址 遗址
+klik	点击 单击
+tampilan	界面 外观 显示
+pengaturan	设置 安排
+memori	记忆 内存
+radio	收音机 广播 电台
+# Pakaian dan belanja
+kaus	T恤 背心
+kaus kaki	袜子
+celana dalam	内裤
+bh, bra	胸罩 文胸
+gaun	连衣裙 礼服 裙子
+piyama, baju tidur	睡衣
+ikat pinggang, sabuk	腰带 皮带
+seragam	制服 校服 统一
+jilbab, hijab, kerudung	头巾 面纱
+longgar	松 宽松 松动
+dompet	钱包 皮夹
+struk	小票 收据
+kuitansi, nota	收据 单据 发票
+kembalian, uang kembalian	找零 零钱
+retur	退货
+beli satu gratis satu	买一送一
+harga pas	一口价 不二价
+potongan	块 折扣 片
+tawar-menawar, menawar	讨价还价
+tawar	淡 讨价还价
+warung	小店 小吃店 摊子
+penjualan	销售 销量
+utang	债 欠 债务
+laku	畅销
+item	项目 物品
+lembar	张 页
+# Kendaraan dan jalan
+kereta, kereta api	火车 列车 车厢
+bus	公共汽车 公交车 巴士
+mobil	汽车 车
+motor	摩托车 马达
+sepeda motor	摩托车
+pesawat	飞机 机
+angkot	小巴
+bajaj	嘟嘟车
+angkutan	交通工具 运输
+otomotif	汽车
+ban	轮胎 车胎
+oli	机油 润滑油
+solar	柴油
+bengkel	修车厂 修理厂 车间
+perempatan	十字路口
+pertigaan	丁字路口
+terminal	汽车站 终点站 航站楼
+maskapai, maskapai penerbangan	航空公司
+destinasi	目的地 景点
+oleh-oleh	特产 伴手礼 礼物
+kamar hotel	客房 房间
+kantor polisi	警察局 派出所
+kedutaan, kedutaan besar	大使馆 使馆
+panti	养老院 孤儿院
+panti asuhan	孤儿院
+panti jompo	养老院
+alun-alun	广场
+kampung	村子 乡村 村庄
+# Makanan dan minuman
+nasi goreng	炒饭
+mi, bakmi	面条 面
+bakso	肉丸 丸子
+sate	沙爹 肉串 烤肉串
+rendang	仁当
+gado-gado	加多加多
+kerupuk	虾片
+sambal	辣椒酱 辣酱
+kecap	酱油
+lada	胡椒
+micin, vetsin	味精
+bawang	葱 洋葱 大蒜
+bawang putih	大蒜 蒜
+bawang merah	红葱头 葱
+bawang bombai	洋葱
+lengkuas	南姜
+kemiri	石栗
+kayu manis	肉桂 桂皮
+jeruk nipis	青柠
+santan	椰浆 椰奶
+mentega	黄油
+krim	奶油 霜 护肤霜
+cokelat	巧克力 棕色 褐色
+tepung, tepung terigu	面粉 粉
+telur, telur ayam	鸡蛋 蛋
+susu	牛奶 奶
+keju	奶酪
+madu	蜂蜜 蜜
+rempah, rempah-rempah	香料 调料
+kerang	贝类 蛤蜊
+es teh	冰茶
+jus	果汁
+air putih	白开水
+gorengan	油炸食品
+bekal	便当 干粮
+makan di tempat	堂食
+pangan	粮食 食品
+kacang	花生 豆子 坚果
+salak	蛇皮果
+leci	荔枝
+kelengkeng	龙眼 桂圆
+kiwi	猕猴桃
+kangkung	空心菜
+kol	卷心菜 圆白菜
+sawi putih	白菜 大白菜
+kacang panjang	长豆角 豇豆
+buncis	四季豆
+labu	南瓜
+tauge	豆芽
+ubi, ubi jalar	红薯 地瓜
+gurih	鲜美 鲜|xiān 香喷喷
+basi	变质 馊
+gosong	烧焦 糊|hú 焦
+sedap	好吃 美味 可口
+bolong	破洞 穿孔
+# Hewan, tumbuhan, alam
+katak	青蛙 蛙
+kodok	蟾蜍 青蛙
+kura-kura, kura	乌龟 龟
+nyamuk	蚊子
+lalat	苍蝇
+laba-laba	蜘蛛
+cacing	蚯蚓 虫子
+ulat	毛毛虫 毛虫
+jangkrik	蟋蟀 蛐蛐儿
+hiu	鲨鱼
+paus	鲸鱼 教皇
+buaya	鳄鱼
+burung hantu	猫头鹰
+elang	鹰 老鹰
+landak	刺猬 豪猪
+macan	老虎 豹
+seekor	只|zhī
+jamur	蘑菇 真菌 霉
+kembang	花
+biji	种子 颗
+jati	柚木
+karang	礁石 珊瑚
+darat, daratan	陆地 大陆
+surya	太阳
+purnama, bulan purnama	满月 圆月
+mars	火星 进行曲
+musim gugur	秋天 秋季
+ramalan cuaca	天气预报
+pupuk	肥料 化肥 肥
+# Kata kerja
+melihat, lihat	看 看见 见
+minta, meminta	要 要求 请求
+bilang, dibilang	说 告诉
+menyampaikan	转告 传达 表达
+ikut	跟 参加 一起
+turut	参与 跟
+naik	上 坐 骑 上升
+naik bus	坐公交车
+naik mobil	坐车
+naik taksi	打车 坐出租车
+naik kereta	坐火车
+naik pesawat	坐飞机
+naik motor	骑摩托车
+naik sepeda, bersepeda	骑自行车 骑车
+jalan kaki	走路 步行
+pulang	回家 回
+balik	回 翻 回来
+mampir	串门 路过
+bangun	起床 醒 起来
+terbangun	醒 醒来
+ketiduran	睡着 睡过头
+mendengkur	打呼噜 打鼾
+bercermin	照镜子
+ganti baju	换衣服
+melepas baju, buka baju	脱衣服
+mengenakan	穿 戴
+mengunci	锁 锁上
+menempatkan	放 安置
+tarik, ditarik	拉 拽|zhuài
+buru	追 打猎 赶
+buru-buru, terburu-buru	匆忙 急忙 赶紧
+pelan-pelan	慢慢 慢慢来
+terjun	跳下 跳
+melarikan diri	逃跑
+memancing	钓鱼 垂钓
+mendaki gunung, naik gunung	爬山 登山
+menonton tv	看电视
+renang, berenang	游泳
+berlayar	航行 出海
+merokok	抽烟 吸烟
+kawin	结婚 嫁 娶
+perkawinan	婚姻 结婚 交配
+membesarkan, dibesarkan	抚养 养大
+mengajak, ajak, diajak	邀请 约 带
+undangan	请帖 请柬 邀请
+pesan	消息 信息 留言 订
+memesan	订 预订 点
+pura-pura, berpura-pura	假装 装
+bertaruh	打赌 赌
+marah-marah	发脾气 发火
+berpaling	转身 回头
+simak, menyimak	倾听 听
+menyimpulkan	总结
+sangka, menyangka	以为 料想
+usahakan, mengusahakan	尽量 努力
+usaha	努力 生意 事业
+upaya	努力 措施
+berupaya	努力 尽力 争取
+uji, menguji	测试 考试 检验
+membagi	分|fēn 除|chú
+tergantung, bergantung	取决于 依靠 看
+terdapat	有 存在
+tersedia	有 现成
+terdiri	由 组成 包括
+meliputi	包括 涵盖
+berasal	来自 出身
+asal	来自 来源 只要
+sesuai	合适 符合 适合 按照
+tergolong	属于 算是
+bertujuan	目的 旨在
+berlangsung	进行 持续 举行
+digelar, menggelar	举行 举办
+menjalani	经历 过|guò 进行
+menempuh, ditempuh	走 经历
+berlalu	过去 流逝
+sempat	来得及 有空
+habis	完 用完 光
+kehabisan	用完 用光
+usai	结束 完
+tamat	结束 完 剧终
+beres	搞定 完成 整齐
+stop	停 停止
+start	起跑 开始
+meninggal, meninggal dunia	去世 死 逝世
+tewas	死 遇难 丧生 死亡
+gugur	落|luò 凋落 牺牲
+kena	受到 挨|ái 碰
+ketahuan	暴露
+terikat	束缚 约束
+bersatu	团结 联合 统一
+kolaborasi, berkolaborasi	合作 协作
+menetap	定居
+mengacu	参考 参照
+bersangkutan	有关 相关
+las, mengelas	焊接 焊
+sepak	踢
+sepak bola	足球
+syuting	拍摄 拍戏 开拍
+demo	示威 游行 演示
+mudik	回乡
+sia-sia	白白 徒劳
+bertahap	逐步
+absen	缺席 点名
+naik kelas	升级
+ampun	求饶 饶 饶命
+tidak mau	不要 不想 不愿意
+tidak tahu	不知道
+tidak mengerti	不懂 听不懂 看不懂
+tidak suka	不喜欢 嫌
+tidak setuju	不同意 反对
+tidak enak	难吃 不好吃 不舒服
+# Benda dan hal lain
+sesuatu	东西 某事 某物
+bentuk	形状 形式 样子
+kejadian	事件 事情 事
+problem	问题
+hambatan	障碍 阻碍 困难
+manajemen	管理
+pemerintahan	政府 统治
+kementerian	部 部门
+kampanye	竞选活动 宣传
+undang-undang	法律 法
+pasal	条款 条
+ayat	经文 款 节
+ketentuan	规定 条款
+pelanggaran	违规 犯规 违反
+penyelidikan	调查
+investigasi	调查 侦查
+sidang	开庭 会议 审判
+kesepakatan	协议 共识 约定
+komitmen	承诺 决心
+sertifikasi, akreditasi	认证
+kecamatan	区 乡 镇
+kelurahan	街道 乡
+area	地区 区域 区
+kompleks	复杂 综合 小区
+perangkat	设备 装置
+aksi, beraksi	行动 动作 表演
+dukungan	支持 后盾
+khas	特色 独特 特有
+spesial	特别 特殊
+kampus	校园 大学 校区
+kuliah	上大学 大学课程 讲课 课
+ulangan	测验 考试
+kapur	粉笔 石灰
+pulpen, bolpoin	圆珠笔 钢笔 笔
+buku tulis	本子 练习本 笔记本
+bacaan	读物 课文 阅读
+referensi	参考 参考资料
+panduan	指南 手册 指导
+riset	研究 调研
+kajian	研究 讲座
+ajaran	教义 学说 教导
+masukan	意见 建议 输入
+riwayat	经历 历史 履历
+riwayat hidup	简历 履历
+sosial	社会 社交
+damai	和平 平静 安宁
+gampang	容易 简单
+laga	比赛
+kontes	比赛 竞赛
+ajang	赛场 活动
+klasemen	积分榜 排名
+kubu	阵营
+skuat	阵容
+imbang, seimbang	平衡 平局
+angkatan	届 代
+level	水平 级 等级
+jenjang	级别 等级 阶段
+pertunjukan	表演 演出
+performa	表现 性能
+lirik	歌词
+nada	声调 音调 调|diào
+gong	锣
+dampak, berdampak	影响 冲击
+kontrol	控制 管制
+plus	加
+formal	正式
+massal	大规模 大量 集体
+koperasi	合作社
+markas	总部 基地 司令部
+benteng	堡垒 要塞 城堡
+konsumsi	消费 食用
+kenaikan	上涨 涨幅 提高
+perbaikan	修理 维修 改进
+perpanjangan	延长
+pemakaian	使用 用法 用量
+gunanya	用处 用途
+keperluan	需要 用品
+pertolongan	帮助 救援 急救
+kuasa	权力 力量
+berwenang	有权 当局
+peninggalan	遗物 遗迹 遗产
+ala	式
+geng	帮派 团伙
+porno	色情
+ramalan	预言 预报 算命
+omong kosong	胡说 废话
+musibah	灾难 不幸 灾祸
+maut	死亡 死神 致命
+sial	倒霉
+jodoh	缘分 姻缘 对象
+rezeki	福气 财运 运气
+haram	禁忌 违禁
+pesat	迅速 飞快
+tajam	锋利 尖 锐利
+kencang	紧 快 猛
+mantap	棒 稳定 坚定
+kaku	僵硬 硬 死板
+keliru	错 弄错 错误
+ternama	有名 著名 知名
+sendirian	独自 一个人 单独
+mati lampu, mati listrik	停电
+# Agama dan hari raya
+iman, beriman	信仰 相信
+ulama	阿訇
+pendeta	牧师 教士
+nabi	先知
+masjid	清真寺
+kuil, kelenteng	寺庙 庙
+wihara	佛寺 寺庙 寺院
+pura	神庙 庙
+candi	佛塔 神庙 寺庙
+kitab	经 书 经典
+alkitab	圣经
+hindu	印度教
+dewi	女神 仙女
+hantu	鬼 鬼魂 幽灵
+setan	魔鬼 鬼
+sakti	神通 灵验
+wahyu	启示
+hijrah	迁徙
+akhirat	来世
+pahala	功德 善报
+insyaallah, insya allah	但愿
+puasa, berpuasa	斋戒 禁食 封斋
+salat	礼拜 祈祷
+umrah	副朝
+lebaran, idulfitri, idul fitri	开斋节
+iduladha, idul adha	宰牲节 古尔邦节
+imlek, tahun baru imlek	春节 农历新年 过年
+waisak	卫塞节
+nyepi	静居日
+ketupat	马来粽
+garuda	迦楼罗 印尼鹰航
+pancasila	潘查希拉
+silat, pencak silat	马来武术
+# Ungkapan
+ya, iya	是 对 好的 嗯
+ayo, yuk	走吧 来吧 加油
+mari	来 让我们 来吧
+astaga	天哪 哎呀
+wahai	啊 喂
+salam	问候 你好 打招呼
+selamat	恭喜 祝 平安
+selamat pagi	早上好 早安 早
+selamat siang	中午好 下午好 午安
+selamat sore	下午好
+selamat malam	晚上好 晚安
+selamat tidur	晚安
+sampai jumpa, sampai ketemu, sampai jumpa lagi	再见 回头见
+sampai besok, sampai jumpa besok	明天见
+apa kabar	你好吗 你好 最近怎么样
+kabar baik	好消息
+terima kasih	谢谢 多谢 感谢
+semoga cepat sembuh, cepat sembuh	早日康复
+selamat tahun baru	新年快乐 新年好
+siapa namamu, nama kamu siapa	你叫什么名字
+senang berkenalan, senang bertemu denganmu	很高兴认识你
+berapa harganya, harganya berapa	多少钱
+tanggal berapa	几号
+berapa umurmu, umurmu berapa	你多大 几岁
+toilet di mana, di mana toilet	洗手间在哪儿
+saya tidak tahu	我不知道
+saya tidak mengerti	我不懂 听不懂
+aku cinta kamu, aku sayang kamu, i love you	我爱你
+saya lapar, aku lapar	我饿了
+saya haus, aku haus	我渴了
+saya sakit, aku sakit	我生病了
+tunggu sebentar	等一下 稍等 等一等
+ayo pergi, yuk pergi	走吧
+tolong aku, tolong saya	救命
+# Ejaan sehari-hari dan ejaan lama
+nggak, ngga, gak, ga, gk, enggak, kagak, kaga, ndak, tdk, tak, engga	= tidak
+tapi	= tetapi
+gede	= besar
+bikin	= membuat
+duit	= uang
+gimana, gmn, bgmn	= bagaimana
+udah, dah, udh, sdh	= sudah
+belom, blm	= belum
+aja, aj	= saja
+bgt	= banget
+kayak, kyk	= seperti
+kalo, klo	= kalau
+tau	= tahu
+gue, gw, gwe	= saya
+lu, lo, loe, elu, kau	= kamu
+bokap	= ayah
+nyokap	= ibu
+ortu	= orang tua
+temen	= teman
+bener	= benar
+emang	= memang
+ntar	= nanti
+sampe	= sampai
+dapet	= dapat
+cuman	= cuma
+ngomong	= berbicara
+ngobrol	= mengobrol
+nonton	= menonton
+makasih, trims, terimakasih, thanks	= terima kasih
+liat, ngeliat	= lihat
+denger	= dengar
+dateng	= datang
+seneng	= senang
+pinter	= pintar
+males	= malas
+laper	= lapar
+aer	= air
+pake	= pakai
+nyari	= mencari
+telat	= terlambat
+bareng	= bersama
+kian	= makin
+senantiasa	= selalu
+semenjak	= sejak
+ketimbang	= daripada
+esok	= besok
+ialah	= adalah
+yakni	= yaitu
+silahkan	= silakan
+resiko	= risiko
+praktek	= praktik
+jaman	= zaman
+puteri	= putri
+putera	= putra
+perduli	= peduli
+merubah	= mengubah
+telpon, telp, tlp, tilpun	= telepon
+ijin	= izin
+nafas	= napas
+bernafas	= bernapas
+hutang	= utang
+apotik	= apotek
+coklat	= cokelat
+atlit	= atlet
+karir	= karier
+nasehat	= nasihat
+antri	= antre
+cabe	= cabai
+telor	= telur
+kaos	= kaus
+kaos kaki	= kaus kaki
+duren	= durian
+tehnik	= teknik
+detil	= detail
+rejeki	= rezeki
+ijasah	= ijazah
+sholat, solat, shalat	= salat
+umroh	= umrah
+lobang	= lubang
+isteri	= istri
+bis	= bus
+supir	= sopir
+sendal	= sandal
+mesjid	= masjid
+mie	= mi
+mie goreng	= mi goreng
+mangkok	= mangkuk
+sprei, seprei	= seprai
+korden, hordeng	= gorden
+kran	= keran
+odol	= pasta gigi
+casan	= charger
+powerbank	= power bank
+password	= kata sandi
+download, donlot	= unduh
+upload	= unggah
+beha	= bh
+resleting, risleting, retsleting	= ritsleting
+ongkir	= ongkos kirim
+ojol	= ojek
+kwitansi	= kuitansi
+lembab	= lembap
+ngantuk	= mengantuk
+kangen	= rindu
+grogi	= gugup
+ngorok, mengorok	= mendengkur
+mens	= menstruasi
+cemilan	= camilan
+timun, ketimun	= mentimun
+toge	= tauge
+krupuk	= kerupuk
+badminton	= bulu tangkis
+pingpong, ping pong	= tenis meja
+vihara	= wihara
+klenteng	= kelenteng
+maling	= pencuri
+ultah	= ulang tahun
+met ultah, hbd	= selamat ulang tahun
+disini	= di sini
+disana	= di sana
+disitu	= di situ
+dimana	= di mana
+kemana	= ke mana
+darimana	= dari mana
+kesini	= ke sini
+kesana	= ke sana
+diatas	= di atas
+dibawah	= di bawah
+didalam	= di dalam
+diluar	= di luar
+didepan	= di depan
+dibelakang	= di belakang
+dirumah	= di rumah
+kerumah	= ke rumah
+diantara	= di antara
+kedalam	= ke dalam
+keluar negeri	= ke luar negeri
+disamping	= di samping
+disebelah	= di sebelah
+ikutan	= ikut
+kerana	= karena
+sekedar	= sekadar
+lab	= laboratorium
+berikan	= memberikan
+bawang bombay	= bawang bombai
+gausah, ga usah, gak usah, nggak usah	= tidak usah
+gapapa, gpp, ga papa, nggak apa-apa, gak apa-apa, ga apa-apa	= tidak apa-apa
+pengen, pingin, kepengen	= ingin
+nyoba	= mencoba
+nunggu	= menunggu
+ngerti	= mengerti
+nanya	= bertanya
+nangis	= menangis
+ngajar	= mengajar
+nulis	= menulis
+nyuci	= mencuci
+masakin	= memasak
+beliin	= membeli
+bantuin	= membantu
+cape	= capek
+mempesona	= memesona
+terlantar	= telantar
+pengrajin	= perajin
+mempengaruhi	= memengaruhi
+elit	= elite
+sutera	= sutra
+ekstrim	= ekstrem
+respon	= respons
+perangko	= prangko
+seksama	= saksama
+satay	= sate
+walikota	= wali kota
+teoritis	= teoretis
+kadaluarsa, kadaluwarsa	= kedaluwarsa
+goncangan	= guncangan
+kmu	= kamu
+yg	= yang
+dgn, dg	= dengan
+utk	= untuk
+sy	= saya
+krn, karna	= karena
+jgn	= jangan
+skrg, skrng	= sekarang
+bs	= bisa
+org	= orang
+hrs	= harus
+knp	= kenapa
+kpn	= kapan
+brp	= berapa
+dmn	= di mana
+lg	= lagi
+jg, jga	= juga
+bkn	= bukan
+trs	= terus
+tlg	= tolong
+mksh, mksih	= terima kasih
+smua	= semua
+bnyk	= banyak
+msh	= masih
+pke	= pakai
+dpt	= dapat
+tp, tpi	= tetapi
+sya	= saya
+mlm	= malam
+dlu	= dulu
+emg	= memang
+bpk	= bapak
+tmn	= teman
+tmpt, tmpat	= tempat
+krja	= kerja
+blg	= bilang
+gitu, gtu, gt	= begitu
+gini, gni	= begini
+# Kata umum lain
+anti	反对 反
+semata, semata-mata	纯粹 只是 单纯
+bukankah	难道
+versus, vs	对
+sekarat	临死
+rada	= agak
+kendati	= meskipun
+jelang	= menjelang
+manakah	= mana
+dimanakah	= di mana
+dimanapun, kemanapun, di mana pun, ke mana pun, di mana-mana, ke mana-mana, dimana-mana, kemana-mana	到处 处处
+manapun, mana pun	任何
+sukar	= sulit
+kudu	= harus
+sentiasa	= selalu
+rampung, kelar	= selesai
+abis	= habis
+bentar	= sebentar
+berantem	= berkelahi
+menelpon, nelpon, nelfon	= menelepon
+telefon	= telepon
+menasehati	= menasihati
+penasehat	= penasihat
+propinsi	= provinsi
+senen	= senin
+jum'at, jumaat	= jumat
+ahad	= minggu
+obyek	= objek
+subyek	= subjek
+antrian	= antrean
+mengantri, ngantri	= mengantre
+rangking, ranking	= peringkat
+anyar	= baru
+areal	= area
+jikalau, bilamana	= jika
+tatkala, manakala	= ketika
+adakalanya	= kadang-kadang
+penghujung	= akhir
+kades	= kepala desa
+dubes	= duta besar
+insting	= naluri
+simpel, simple	= sederhana
+edan, sinting	= gila
+goblok, bego, tolol	= bodoh
+adem	= sejuk
+rental	= sewa
+warta	= berita
+jua	= juga
+kasian	= kasihan
+bersihin	= membersihkan
+kristiani	= kristen
+taubat, bertaubat, bertobat	= tobat
+taun	= tahun
+petang	= sore
+temperatur	= suhu
+elevator	= lift
+kecoak	= kecoa
+kening	= dahi
+pundak	= bahu
+janggut	= jenggot
+arloji	= jam tangan
+itik	= bebek
+tambun	= gemuk
+pemirsa	= penonton
+mempelai	= pengantin
+edukasi	= pendidikan
+kultur, kultural	= budaya
+camping, kemping	= berkemah
+bergurau, becanda	= bercanda
+omong	= berbicara
+mampus	= mati
+lawas	= kuno
+perhelatan	盛会 活动
+rehat	休息
+silam	过去 以往
+mumpung	趁 趁着
+gerangan	究竟 到底
+alhasil	结果
+waduh, aduh, duh, alamak	哎呀 哎哟
+alangkah	多么 多
+bahwasanya	= bahwa
+segelintir	少数 一小撮
+keesokan, keesokan hari, keesokan harinya, esok harinya	第二天 次日
+purba, purbakala	远古 古代
+nihil	零 没有
+terlanjur, telanjur	已经 来不及
+semena-mena, sewenang-wenang	任意 蛮横
+bolak-balik	来回 往返 反复
+haluan	方向 船头
+# Orang, keluarga, sifat
+bule	老外 外国人 白人
+bungsu, anak bungsu	老幺
+sulung, anak sulung	老大 长子 长女
+eyang	爷爷 奶奶
+nenek moyang	祖先 祖宗
+sanak saudara	亲戚 亲属
+juragan	老板
+insan	人 人类
+suster	护士 修女
+satria, kesatria, ksatria	武士 骑士 勇士
+pendekar	侠客 大侠 武士
+opsir	军官
+serdadu, prajurit	士兵 战士
+vokalis	主唱 歌手
+kontestan	选手 参赛者
+suporter	球迷 支持者
+striker, bomber	前锋 射手
+rival	对手 情敌
+kompetitor	竞争者 竞争对手 对手
+perancang, desainer	设计师
+koruptor	贪官
+perompak	海盗
+psikopat	精神变态者
+narasumber	嘉宾 主讲人
+nasabah	客户 储户
+aparat	官员 机关
+camat	镇长 区长
+panitia	委员会 筹委会
+hadirin	各位 来宾
+umum	普通 一般 公共
+khalayak, khalayak ramai	公众 大众
+jemaah, jamaah	会众 信徒
+ustaz, ustad, ustadz, kiai	阿訇
+fakir, fakir miskin	穷人 贫民
+bangsat, bajingan	混蛋
+kece, cakep	漂亮 好看 帅
+lihai	厉害 精明
+usil, iseng	恶作剧 捣蛋 调皮
+kocak	滑稽 搞笑
+alim	虔诚
+belia	年轻
+labil	不稳定
+loyal, loyalitas	忠诚 忠实
+kolot	保守 守旧 古板
+mesra	亲密 亲热 恩爱
+rukun	和睦 融洽
+tega	忍心 狠心
+keji	残忍 恶劣 卑鄙
+cengeng	爱哭鬼
+gondrong	长发
+waras	清醒 正常
+skeptis	怀疑
+pasrah	认命 听天由命
+kidal	左撇子
+akhlak	品德 道德 品行
+etis	道德 伦理
+logat	口音 腔调
+kodrat	天性 本性
+idaman	理想 梦寐以求
+angan-angan, angan	幻想 梦想
+rohani	精神 心灵
+jasmani	身体 体育
+psikis, psikologis	心理 精神
+salut	佩服 敬佩
+miris	心酸 痛心
+sentosa	平安 安宁
+sejawat	同事 同行
+amanat, amanah	嘱托 委托 诚信
+# Kerja, sekolah, urusan
+sd, sekolah dasar	小学
+smp, sekolah menengah pertama	初中
+sma, sekolah menengah atas	高中
+smk, sekolah kejuruan	职业高中 职校
+tk, taman kanak-kanak	幼儿园
+paud	幼儿园
+kursus	培训班 补习班 课程
+praktikum	实验课 实验 实习
+rapat	会议 开会
+dinas	公务 机关
+tugas	任务 作业
+frasa, frase	短语 词组
+abjad	字母 字母表
+alinea	段落
+redaksi	编辑部
+jurnalistik	新闻
+resensi	书评 评论
+notes	笔记本 便条
+biodata	简历 履历
+akad, akad nikah	婚约 契约
+resi	收据
+bon	账单 收据
+deposito	定期存款
+omzet, omset	营业额 销售额
+devisa	外汇
+nafkah	生活费 生计
+suplai	供应 供给
+bruto	毛重
+unjuk rasa	示威 游行 抗议
+razia	搜查 突击检查
+kasasi	上诉
+golput	弃权
+gotong royong	互相帮助 互助 齐心协力
+arisan	标会
+swadaya	自助 自力更生
+sayembara	比赛 竞赛
+hajatan	喜宴 宴会
+silaturahmi	走亲访友 联络感情
+transmigrasi	移民 迁移
+prasarana	基础设施
+wewenang, kewenangan	权力 权限
+mahkamah	法院 法庭
+legislatif	立法
+direktorat	司 局
+kaidah	规则 规范 准则
+patokan	标准 基准
+asas	原则 基础
+dalil	论据 证据
+orde	秩序
+bilangan	数 数字
+falsafah	哲学
+informatika	信息技术 计算机科学
+layer	层
+tagar	话题标签 标签
+bot	机器人
+laman	网页 网站
+sinkronisasi, sinkron	同步
+simulator	模拟器
+preview	预览
+skip	跳过
+rekapitulasi	汇总
+estimasi	估计 估算
+anomali	异常 反常
+nonstop	不停 连续
+jumbo	特大 超大
+dobel, double	双 双倍
+titel	头衔 学位
+komplain	投诉 抱怨
+humas	公关 公共关系
+tenggat, tenggat waktu, deadline	截止日期 期限
+# Kata kerja
+mengidap, idap	患
+tengok, menengok	看望 看 探望
+kemari	过来
+ujar, ujarnya	说
+berlaga	比赛 较量
+mengaji	念经 诵经
+merantau, rantau	背井离乡 闯荡
+menewaskan	杀死
+tertera	注明
+luput	逃脱 错过
+mending, mendingan	宁可 不如
+pencalonan, mencalonkan	提名 竞选
+mengkaji, dikaji, kaji	研究 探讨
+perancangan	设计 规划
+terjangkit	感染 染上
+vaksinasi	接种疫苗 接种 打疫苗
+copot, mencopot	脱落 拆 掉
+perusakan	破坏
+usap, mengusap	擦 抹 抚摸
+diundur, undur	推迟 延期
+mengundurkan diri	辞职 退出
+gantian, bergantian	轮流
+membasuh, basuh	洗 冲洗
+pencet, memencet	按
+mengincar, incar, diincar, incaran	盯上 瞄准 目标
+berkisar, kisaran	范围 左右
+beranjak	离开 动身
+melantik, dilantik, pelantikan	就职 任命
+berhembus, hembus, menghembus, embus	吹
+sirna	消失
+hengkang	撤出 离开
+tergiur	动心
+menggiurkan	诱人
+menyalip	超车
+manggung	登台 演出
+mengesahkan, disahkan	批准 通过
+membenahi, pembenahan, berbenah	整顿 整理 收拾
+dilansir	报道 报导
+melayat	吊丧 吊唁
+kesurupan	中邪
+berkecimpung	从事
+menuai	收获 收割
+ngemil	吃零食
+doyan	爱吃 喜欢吃
+rontok	脱落 掉
+sembahyang	祈祷 拜神 礼拜
+buka puasa, berbuka puasa	开斋
+geger	轰动 骚动
+ikhtiar	努力
+sumbangsih, andil	贡献
+kasi	= kasih
+# Benda dan alam
+intan	钻石 金刚石
+metal	金属
+tangki	油箱 水箱 罐
+furnitur, mebel, perabot	家具
+pelita	油灯 灯
+golok, parang	砍刀
+bumerang	回旋镖 回力镖
+dadu	骰子
+teka-teki	谜语 谜 猜谜
+teka-teki silang	填字游戏
+wayang	哇扬戏 皮影戏 木偶戏
+wayang kulit	皮影戏
+gamelan	甘美兰
+angklung	昂格隆
+pantun	班顿
+keris	克里斯短剑
+kebaya	卡峇雅
+tembang	歌曲 歌
+alunan	旋律
+baliho	广告牌
+pusaka	传家宝 遗产
+kreasi	创作 创意
+bodi	车身 身体
+lapak	摊位 摊子
+ruko	店屋 商铺
+sawah	田 水田 稻田
+telaga	湖 池塘
+rembulan	月亮
+antariksa	太空 宇宙
+dirgantara	航空航天 航天
+jagat, buana	世界 宇宙
+satwa	动物 野生动物
+walet, burung walet	金丝燕 燕子
+sarang walet, sarang burung walet	燕窝
+dahan	树枝 枝
+pucuk	顶端 芽
+rindang	茂密
+tambak	鱼塘
+bandeng	遮目鱼 虱目鱼
+urine, urin, air seni, air kencing	尿 小便
+cacar	天花 水痘
+jasad	尸体 遗体
+nadi	脉搏 动脉
+yoghurt, yogurt	酸奶
+telur dadar	煎蛋
+bolu, kue bolu	海绵蛋糕 蛋糕
+terasi	虾酱
+gulai	咖喱
+rujak	罗惹
+martabak manis, terang bulan	曼煎粿
+togel	彩票
+zodiak	星座 生肖
+hoki	福气 运气 冰球
+lombok	龙目岛
+romawi, roma	罗马
+mancanegara	外国 国外 国际
+penjuru	各地 角落
+pelosok	角落 穷乡僻壤
+nabati	植物
+asri, permai	优美 幽静
+# Agama
+pesantren	伊斯兰寄宿学校
+madrasah	伊斯兰学校
+sahur	封斋饭
+maulid, maulid nabi	圣纪节
+azan, adzan	宣礼
+hadis	圣训
+sajadah	礼拜毯
+taurat	妥拉
+syariat	伊斯兰教法
+hijriah	回历 伊斯兰历
+religi	宗教
+keramat	神圣
+berhala	偶像
+kuntilanak	女鬼
+angker	闹鬼
+karunia, dikaruniai	恩赐 恩典
+alhamdulillah	感谢真主 谢天谢地
+bismillah	奉真主之名
+assalamualaikum	祝你平安
+# Sisa dari daftar kata terbanyak
+lantaran	= karena
+jahanam	= neraka
+genius	= jenius
+barel	桶
+imbas	= dampak
+alibi	不在场证明
+retail	= ritel
+ritel	零售
+puspa	= bunga
+pungli	乱收费 勒索
+jibril	加百列
+kedubes	= kedutaan besar
+tumbal	牺牲品 祭品
+ketimpangan	不平衡 差距 不平等
+restu	祝福 同意
+merestui	祝福 同意
+etnik	= etnis
+seraya	= sambil
+hektare	= hektar
+gencar	猛烈 密集
+kancah	舞台 领域
+tauhid	一神论
+bersabda, berfirman	= berkata
+hakiki	= sejati
+orasi	= pidato
+berjilbab, berhijab	头巾
+rebana	手鼓 铃鼓
+euforia	狂喜
+lajur	= jalur
+dibarengi	伴随
+fitrah	天性 本性
+laskar	军队 民兵
+bahari	= maritim
+maritim	海洋 海事
+mukmin	信徒 穆斯林
+matematis	数学
+developer	开发商 开发者
+silih	互相
+berkutat	忙于
+sukma	= jiwa
+dikau	= kamu
+dibikin	= dibuat
+membikin, bikinin	= membuat
+optimistis	= optimis
+mempan	有效 见效
+ayahanda	= ayah
+ibunda	= ibu
+mencanangkan, dicanangkan	宣布 发起
+gembong	头目
+muktamar	= kongres
+persilakan, persilahkan, mempersilakan	请
+terpampang	张贴 显示
+trayek	= rute
+baginda	陛下
+alquran, al-quran, al quran, quran, qur'an, al-qur'an, kitab suci alquran	古兰经 可兰经
+aparatur	= aparat
+dukuh	= dusun
+pagelaran, pergelaran	演出 表演
+jawara	= juara
+batalyon	= batalion
+batalion	营
+paguyuban	= perkumpulan
+sikit	= sedikit
+legiun	军团
+mumpuni	胜任 合格
+gamis	长袍
+dibanderol	定价
+kriminalitas	犯罪 罪行
+adinda	= adik
+akidah	信仰
+syuhada	烈士
+hiatus	停刊 暂停
+momongan	= anak
+petaka	= bencana
+maharaja	大王 皇帝
+merebak	蔓延
+diketemukan	= ditemukan
+kalong	狐蝠 蝙蝠
+pelataran	= halaman
+respek	尊重 尊敬
+kaitan	关系 联系
+sugesti	暗示
+eksistensi	存在
+pembaharuan, pembaruan	更新 革新
+pengkajian	研究
+reklamasi	填海
+profit	利润 盈利
+esa	唯一
+sop, sup	汤
+apik	整洁 精致
+oma	奶奶 外婆
+opa	爷爷 外公
+mami	= mama
+papi	= papa
+jitu	准确 精准
+bertandang	拜访 做客
+gap	差距
+hero	英雄
+honor	报酬 酬金
+sale	打折 促销
+etnis	民族 族
+di	在
+ke	到 往 去
+bor	钻 钻头 电钻
+mengebor	钻 钻孔
+pengeboran	钻孔 钻井
+bubut, mesin bubut	车床 车削
+membubut	车削
+pembubutan	车削
+gerinda	砂轮机 砂轮 磨床
+menggerinda	磨 打磨
+penggerindaan	磨削
+frais	铣床 铣削
+pengefraisan	铣削
+pengelasan	焊接
+pipet	移液管 滴管 移液器
+gelas ukur	量筒
+gelas beker, gelas kimia	烧杯
+labu ukur	容量瓶
+tabung reaksi	试管
+corong	漏斗
+kaca pembesar	放大镜
+timbangan	秤 天平
+neraca analitik	分析天平
+jangka sorong	游标卡尺
+mikrometer	千分尺 微米
+bantalan	轴承 垫子
+roda gigi	齿轮
+poros	轴
+pegas, per	弹簧
+sekrup	螺丝 螺钉
+kunci inggris	活动扳手 扳手
+kunci pas	扳手
+gergaji	锯 锯子
+kikir	锉刀
+baja	钢 钢铁
+besi	铁
+aluminium	铝
+tembaga	铜
+kuningan	黄铜
+perunggu	青铜
+karat	锈 生锈
+pelumas	润滑油 润滑剂
+suhu	温度 气温
+tekanan	压力 压强
+buah, buah-buahan	水果 果实

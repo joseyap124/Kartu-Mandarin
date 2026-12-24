@@ -931,6 +931,10 @@ dialog.setpick { width: min(420px, calc(100vw - 24px)); }
 .newset { display: flex; gap: 8px; margin-top: 12px; }
 .newset input { flex: 1; min-width: 0; font: inherit; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--ink); }
 .wrow .m.clamp { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+/* The meaning a word was found by, when its row does not show it. */
+.wrow .also { font-size: 14px; color: var(--mute); }
+.near { gap: 8px; margin: 0 0 12px; }
+.near + h2.sub:not(:first-child) { margin-top: 0; }
 .plainlink { color: inherit; text-decoration: none; }
 .sents { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .sents .q { gap: 6px; padding: 14px 16px; }
@@ -999,6 +1003,7 @@ html { scroll-padding-top: calc(80px + var(--top)); scroll-padding-bottom: calc(
 /* Search results: rows below the screen are laid out only when scrolled to (60 rows at once took
    about 70 ms on a slow phone). The stand-in height is above a real row's (75–100 px), so a jump
    to the end never leaves the last row under the docked pad: the page only gets shorter. */
+#res { margin-top: 14px; }
 #res .terms > li { content-visibility: auto; contain-intrinsic-size: auto 128px; }
 /* The hanzi that stands in the search box while it is drawn */
 .hw-c.cur { background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--accent); }

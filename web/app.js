@@ -8,7 +8,7 @@ import { makeBackup, readBackup, restored, clean } from './lib/backup.js';
 import { validateDeckFile, deckFromFile, mergeDeck, plan } from './lib/sync.js';
 import { toneTargets, gradeTones, listenChoices, writableChars } from './lib/drill.js';
 import { segment } from './lib/segment.js';
-import { searchWords, prepareSearch, wordsWithChar, wordsContaining, sentencesWith, levelOf } from './lib/search.js';
+import { searchWords, searchNear, parseLead, prepareSearch, wordsWithChar, wordsContaining, sentencesWith, levelOf } from './lib/search.js';
 import { parseCedict, indexCedict } from './lib/cedict.js';
 import { stamp, accept, adopt, bury, mergeState, toSyncFile, allLogs } from './lib/merge.js';
 import { sentencesOf, tilesFor, orderOk, answersOf, spokenMatch, heardHan, heardWords, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
@@ -2356,7 +2356,7 @@ let WORDS = [];
 const wordHref = (h) => `#word/${encodeURIComponent(h)}`;
 // The level (or EN) tag sits beside the pinyin, so on a narrow phone the meaning keeps its width.
 const wordTag = (w) => levelOf(w.deck) || (/^lab-/.test(w.deck) ? 'Lab' : /^mesin-/.test(w.deck) ? 'Mesin' : /^cy-/.test(w.deck) ? 'Chengyu' : w.own && !w.dict ? 'Set Anda' : w.en ? 'EN' : '');
-const wordRow = (w) => `<li><a class="wrow" href="${wordHref(w.h)}"><span class="h">${hz(w)}</span><span class="p">${py(w.p)}</span>${wordTag(w) ? ` <span class="tag wtag"${w.en ? ' title="Belum ada terjemahan Indonesia; arti bahasa Inggris dari CC-CEDICT"' : ''}>${wordTag(w)}</span>` : ''}<div class="m${w.ced ? ' clamp' : ''}">${esc(w.m)}</div></a>
+const wordRow = (w) => `<li><a class="wrow" href="${wordHref(w.h)}"><span class="h">${hz(w)}</span><span class="p">${py(w.p)}</span>${wordTag(w) ? ` <span class="tag wtag"${w.en ? ' title="Belum ada terjemahan Indonesia; arti bahasa Inggris dari CC-CEDICT"' : ''}>${wordTag(w)}</span>` : ''}<div class="m${w.ced ? ' clamp' : ''}">${esc(w.m)}</div>${w.also ? `<div class="also">juga: ${esc(w.also)}</div>` : ''}</a>
   <div class="row keeprow">${sayBtn(w.h, undefined, w.p)}${keepBtn(w)}</div></li>`;
 
 /* ＋ on a word (Cari Kata, word page) opens a menu of sets: the user's own sets and the topic
@@ -2477,6 +2477,15 @@ app.addEventListener('click', (e) => {
 /* The full dictionary (CC-CIDICT, about 122,000 words, Indonesian meanings) for Cari and the word
    page: web/cedict.txt, loaded the first time it is needed (about 4 MB compressed). */
 let CED = null; let CEDIX = null; let cedLoading = null;
+// The main Mandarin words for common Indonesian ones, and everyday spellings (nggak: tidak): a small file, so
+// the search has it before the dictionary.
+let LEAD = null; let leadLoading = null;
+function loadLead() {
+  leadLoading ||= fetch('utama.txt').then((r) => (r.ok ? r.text() : Promise.reject(new Error(r.status))))
+    .then((t) => { LEAD = parseLead(t); })
+    .catch(() => { leadLoading = null; });
+  return leadLoading;
+}
 function loadCedict() {
   cedLoading ||= fetch('cedict.txt').then((r) => (r.ok ? r.text() : Promise.reject(new Error(r.status))))
     .then((t) => { CED = parseCedict(t); CEDIX = indexCedict(CED); })
@@ -2909,23 +2918,33 @@ function searchView() {
     if (!WORDS.length) { shown = null; $('#res').innerHTML = '<p class="muted">Kamus sedang dimuat…</p>'; return; }
     if (!q.trim()) { shown = null; showHist(); return; }
     const sq = simplified(q).trim();
-    const hits = searchWords(WORDS, sq, 60, CED);
-    // A sentence (or any hanzi that is not one word) is split into words.
+    const hits = searchWords(WORDS, sq, 60, CED, LEAD);
+    // A sentence (or any hanzi that is not one word) is split into words; a phrase of the dictionary (几点了) comes before its words.
     const han = [...sq].filter(isHan).length;
-    const parts = han >= 2 && !DICT?.has(sq) && !CEDIX?.has(sq)
-      ? segment(sq, (w) => DICT?.has(w) || CEDIX?.has(w), 8).filter((x) => x.word || [...x.text].some(isHan)) : [];
+    const isWord = (w) => DICT?.has(w) || CEDIX?.get(w)?.some((e) => !e.phrase);
+    const parts = han >= 2 && !isWord(sq) ? segment(sq, isWord, 8).filter((x) => x.word || [...x.text].some(isHan)) : [];
     const pieceRow = (x) => {
       const own = WORDS.find((w) => w.h === x.text);
       const e = own || CEDIX?.get(x.text)?.[0];
       return e ? wordRow(e) : `<li><a class="wrow" href="${wordHref(x.text)}"><span class="h">${esc(zh(x.text))}</span><div class="m muted">Tidak ada di kamus</div></a></li>`;
     };
     const note = CED ? '' : '<p class="muted">Kamus lengkap sedang dimuat; hasil di luar HSK akan muncul sebentar lagi.</p>';
-    const html = (parts.length > 1 ? `<h2 class="sub">Kata dalam teks ini</h2><ul class="terms">${parts.map(pieceRow).join('')}</ul>` : '')
-      + (hits.length ? `<h2 class="sub">${hits.length >= 60 ? '60 hasil teratas' : `${hits.length} hasil`}</h2><ul class="terms">${hits.map(wordRow).join('')}</ul>`
-        : parts.length > 1 ? '' : `<div class="empty"><p>Tidak ada kata yang cocok dengan “${esc(q)}”.</p></div>`) + note;
+    const list = (title, rows) => `<h2 class="sub">${title}</h2><ul class="terms">${rows.join('')}</ul>`;
+    const found = hits.length ? list(hits.length >= 60 ? '60 hasil teratas' : `${hits.length} hasil`, hits.map(wordRow)) : '';
+    const split = parts.length > 1 ? list('Kata dalam teks ini', parts.map(pieceRow)) : '';
+    // Nothing found: a slip of typing put right, or the words one by one.
+    const near = () => {
+      const n = CED && !han ? searchNear(WORDS, sq, 60, CED, LEAD) : {};
+      if (n.hits?.length) return `${n.others.length ? `<div class="row near"><span class="muted">Atau</span>${n.others.map((x) => `<button type="button" class="btn sm" data-near="${esc(x)}">${esc(x)}</button>`).join('')}</div>` : ''}${list(`Hasil untuk “${esc(n.query)}”`, n.hits.map(wordRow))}`;
+      if (n.each) return list('Kata per kata', n.each.map(wordRow));
+      return `<div class="empty"><p>Tidak ada kata yang cocok dengan “${esc(q)}”.</p></div>`;
+    };
+    const html = (CEDIX?.get(sq)?.some((e) => e.phrase) ? found + split : split + found) + (found || split ? '' : near()) + note;
     // The same list again (a dictionary that finished loading added nothing) is left as it is, so
     // the page does not jump while it is scrolled.
-    if (html !== shown) { $('#res').innerHTML = html; shown = html; }
+    if (html === shown) return;
+    $('#res').innerHTML = html; shown = html;
+    $$('#res [data-near]').forEach((b) => b.addEventListener('click', () => { input.value = b.dataset.near; run(); }));
   };
   let shown = null;
   // The empty box lists the words opened recently, with a way to clear them (and take that back).
@@ -2951,6 +2970,7 @@ function searchView() {
   // as you type), longer on a slow one (no search for every letter while typing).
   input.addEventListener('input', () => { S.lastQuery = input.value; clearTimeout(t); t = setTimeout(timed, Math.min(150, Math.max(40, runMs * 2))); });
   dictReady.then(run);
+  loadLead().then(run);
   loadCedict().then(run);
   loadTrad().then(() => { if ((tradOn() || /\p{Script=Han}/u.test(input.value))) run(); });
   run();
@@ -4939,7 +4959,7 @@ function wordView(_, raw) {
       <div class="row" style="justify-content:center">${readings.length > 1 ? '' : sayBtn(h, 'btn', first.p)}${recBtns(h, readings.length === 1 ? first.p : '')}${lib ? `<span class="tag">${levelOf(lib.deck)}</span>` : ''}</div>
       ${chapter ? `<p class="help">Termasuk dalam <b>${esc(chapter.title)}</b>.</p>${owned ? `<a class="btn" href="#deck/${esc(owned.id)}">Buka bab ini</a>` : `<button type="button" class="btn" id="addch">Tambahkan bab ini</button>`}` : ''}
       ${entries.find((w) => w.ex) ? `<div class="ex">${exHtml(entries.find((w) => w.ex).ex)}</div>` : ''}
-      ${readings[0]?.ced ? `<p class="help">Kata di luar HSK. ${readings.some((r) => r.en) ? 'Arti bahasa Inggris dari CC-CEDICT; terjemahan Indonesianya belum ada.' : readings.some((r) => r.xk) ? 'Tidak ada di CC-CIDICT; arti diterjemahkan Xiaoka dari CC-CEDICT.' : 'Arti dari kamus CC-CIDICT (terjemahan komunitas).'}</p>` : ''}
+      ${readings[0]?.ced ? `<p class="help">Kata di luar HSK. ${readings.some((r) => r.en) ? 'Arti bahasa Inggris dari CC-CEDICT; terjemahan Indonesianya belum ada.' : readings.some((r) => r.xk) ? 'Tidak ada di CC-CIDICT; arti diterjemahkan Xiaoka dari CC-CEDICT.' : readings.every((r) => r.added) ? 'Ditambahkan oleh Xiaoka.' : 'Arti dari kamus CC-CIDICT (terjemahan komunitas).'}</p>` : ''}
       ${readings.length ? `<button type="button" class="btn${saved ? '' : ' primary'}" data-keep="${esc(h)}" data-kp="${esc(first.p)}" data-km="${esc(readings.map((r) => r.m).join('; '))}" aria-haspopup="dialog">${icon(saved ? 'check' : 'plus')} ${saved ? 'Ubah set' : 'Simpan sebagai kartu'}</button>
       ${saved ? `<p class="help">Tersimpan di ${setsWith(h).map((x) => `<a href="#deck/${esc(x.id)}"><b>${esc(x.title)}</b></a>`).join(', ')}.</p>` : ''}` : ''}
     </div>

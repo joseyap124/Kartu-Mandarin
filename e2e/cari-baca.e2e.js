@@ -114,6 +114,31 @@ test('the full dictionary: words outside HSK by pinyin and Indonesian, a sentenc
   assert.deepEqual(errors, []);
 });
 
+test('cari kata Indonesia: the main word first, a slip of typing put right, a sentence word by word, a phrase before its words', async () => {
+  const { page, errors } = await open();
+  await page.goto(`${URL}#search`);
+  const look = async (q, head, first) => {
+    await page.fill('#q', q);
+    await page.waitForFunction(([a, b]) => document.querySelector('#res h2')?.textContent.startsWith(a) && document.querySelector('#res .terms .h')?.innerText.replace(/\s/g, '') === b, [head, first], { timeout: 20000 });
+  };
+  await look('longgar', '60 hasil', '松');
+  await look('nggak', '60 hasil', '不');
+  await look('longar', 'Hasil untuk “longgar”', '松');
+  await look('saya mau makan nasi', 'Kata per kata', '我');
+  assert.deepEqual(await page.locator('#res .wrow .h').allInnerTexts(), ['我', '要', '吃', '米饭']);
+  await look('几点了', '1 hasil', '几点了');
+  assert.doesNotMatch(await page.locator('#res .terms li').first().innerText(), /Set Anda/, 'a phrase of the dictionary is not the user’s own card');
+  assert.equal(await page.locator('#res h2', { hasText: 'Kata dalam teks ini' }).count(), 1);
+  // A meaning that the row of an HSK word does not show is written under it.
+  await page.fill('#q', 'biasanya');
+  await page.waitForSelector('#res .also');
+  assert.match(await page.locator('#res .also').first().innerText(), /^juga: biasanya/);
+  await page.fill('#q', 'qwertyuiop');
+  await page.waitForFunction(() => /Tidak ada kata yang cocok/.test(document.querySelector('#res')?.innerText || ''));
+  await noOverflow(page);
+  assert.deepEqual(errors, []);
+});
+
 test('reading: graded text with pinyin, tap a word, translation, questions and a deck', async () => {
   const { page, errors } = await open(360);
   await page.locator('a[href="#read"]').click();

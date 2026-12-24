@@ -1,0 +1,1506 @@
+# Kata dan ungkapan yang tidak ada di CC-CIDICT, ditulis untuk aplikasi ini: ungkapan sehari-hari, istilah permesinan, istilah laboratorium. CC BY-SA 4.0, seperti kamusnya. Dibaca oleh scripts/cedict.js.
+# Satu baris per kata: hanzi \t pinyin dengan angka nada, "|" = spasi antarkata (一 dan 不 dengan nada aslinya) \t arti / arti. Hanzi tradisional disusun sendiri oleh skrip dari kata yang sudah ada; bila keliru, tulis di kolom ke-4.
+# Kata yang sudah ada di kamus atau di set aplikasi tidak ditulis lagi di sini.
+# Sehari-hari: angka dan urutan
+一百	yi1 bai3	seratus; 100
+两百	liang3 bai3	dua ratus; 200
+一千	yi1 qian1	seribu; 1.000
+两千	liang3 qian1	dua ribu; 2.000
+一万	yi1 wan4	sepuluh ribu; 10.000
+两万	liang3 wan4	dua puluh ribu; 20.000
+一百万	yi1 bai3 wan4	sejuta; satu juta; 1.000.000
+一千万	yi1 qian1 wan4	sepuluh juta; 10.000.000
+一亿	yi1 yi4	seratus juta; 100.000.000
+第三	di4 san1	ketiga
+第四	di4 si4	keempat
+第六	di4 liu4	keenam
+第七	di4 qi1	ketujuh
+第八	di4 ba1	kedelapan
+第九	di4 jiu3	kesembilan
+第十	di4 shi2	kesepuluh
+最后一次	zui4 hou4 | yi1 ci4	terakhir kali
+两次	liang3 | ci4	dua kali
+三分之二	san1 fen1 zhi1 er4	dua pertiga
+两个	liang3 ge5	dua (buah, orang)
+这么多	zhe4 me5 | duo1	sebanyak ini; sekian banyak
+那么多	na4 me5 | duo1	sebanyak itu
+# Sehari-hari: waktu
+今天早上	jin1 tian1 | zao3 shang5	pagi ini; tadi pagi
+今天上午	jin1 tian1 | shang4 wu3	pagi ini (menjelang siang)
+今天下午	jin1 tian1 | xia4 wu3	siang ini; sore ini
+今天晚上	jin1 tian1 | wan3 shang5	malam ini; nanti malam
+明天早上	ming2 tian1 | zao3 shang5	besok pagi
+明天下午	ming2 tian1 | xia4 wu3	besok siang; besok sore
+明天晚上	ming2 tian1 | wan3 shang5	besok malam
+昨天早上	zuo2 tian1 | zao3 shang5	kemarin pagi
+昨天下午	zuo2 tian1 | xia4 wu3	kemarin siang; kemarin sore
+昨天晚上	zuo2 tian1 | wan3 shang5	tadi malam; kemarin malam
+每天早上	mei3 tian1 | zao3 shang5	setiap pagi
+每天晚上	mei3 tian1 | wan3 shang5	setiap malam
+这个星期	zhe4 ge5 | xing1 qi1	minggu ini
+这个周末	zhe4 ge5 | zhou1 mo4	akhir pekan ini
+上个周末	shang4 ge5 | zhou1 mo4	akhir pekan lalu
+下个周末	xia4 ge5 | zhou1 mo4	akhir pekan depan
+这个月	zhe4 ge5 | yue4	bulan ini
+几天前	ji3 | tian1 | qian2	beberapa hari yang lalu
+不久以前	bu4 jiu3 | yi3 qian2	belum lama ini
+很久以前	hen3 jiu3 | yi3 qian2	dahulu kala; sudah lama sekali
+一个小时	yi1 ge5 | xiao3 shi2	satu jam (lamanya)
+半个小时	ban4 ge5 | xiao3 shi2	setengah jam
+一个半小时	yi1 ge5 | ban4 | xiao3 shi2	satu setengah jam
+两个小时	liang3 ge5 | xiao3 shi2	dua jam (lamanya)
+一个星期	yi1 ge5 | xing1 qi1	seminggu; satu minggu
+两个星期	liang3 ge5 | xing1 qi1	dua minggu
+一个月	yi1 ge5 | yue4	sebulan; satu bulan
+从现在开始	cong2 | xian4 zai4 | kai1 shi3	mulai sekarang
+几点了	ji3 dian3 | le5	jam berapa sekarang?
+现在几点	xian4 zai4 | ji3 dian3	jam berapa sekarang?
+今天几号	jin1 tian1 | ji3 hao4	tanggal berapa hari ini?
+今天星期几	jin1 tian1 | xing1 qi1 ji3	hari apa sekarang?
+多长时间	duo1 chang2 | shi2 jian1	berapa lama?
+多少次	duo1 shao5 | ci4	berapa kali?
+# Sehari-hari: bertanya
+跟谁	gen1 | shei2	dengan siapa?
+和谁	he2 | shei2	dengan siapa?
+谁的	shei2 | de5	punya siapa?; milik siapa?
+在哪儿	zai4 | na3 r5	di mana?
+在哪里	zai4 | na3 li3	di mana?
+去哪儿	qu4 | na3 r5	ke mana?; pergi ke mana?
+去哪里	qu4 | na3 li3	ke mana?; pergi ke mana?
+从哪儿来	cong2 | na3 r5 | lai2	dari mana?; datang dari mana?
+哪里人	na3 li3 ren2	orang mana?; asal mana?
+为什么不	wei4 shen2 me5 | bu4	kenapa tidak?
+怎么走	zen3 me5 | zou3	lewat mana?; bagaimana jalannya?
+怎么去	zen3 me5 | qu4	ke sana naik apa?; bagaimana ke sana?
+怎么说	zen3 me5 | shuo1	bagaimana mengatakannya?
+怎么写	zen3 me5 | xie3	bagaimana menulisnya?
+怎么读	zen3 me5 | du2	bagaimana membacanya?
+怎么用	zen3 me5 | yong4	bagaimana cara memakainya?
+怎么卖	zen3 me5 | mai4	berapa harganya? (barang yang dijual per kilo, per buah)
+什么意思	shen2 me5 | yi4 si5	apa artinya?; apa maksudnya?
+这是什么	zhe4 | shi4 | shen2 me5	ini apa?
+那是什么	na4 | shi4 | shen2 me5	itu apa?
+这是谁	zhe4 | shi4 | shei2	ini siapa?
+你是谁	ni3 | shi4 | shei2	kamu siapa?
+你在干什么	ni3 | zai4 | gan4 shen2 me5	kamu sedang apa?
+你在做什么	ni3 | zai4 | zuo4 | shen2 me5	kamu sedang apa?
+干吗	gan4 ma2	mau apa?; ngapain?; kenapa?
+能不能	neng2 | bu5 | neng2	bisa tidak?
+可不可以	ke3 | bu5 | ke3 yi3	boleh tidak?
+要不要	yao4 | bu5 | yao4	mau tidak?
+行不行	xing2 | bu5 | xing2	boleh tidak?; bisa tidak?
+真的吗	zhen1 de5 | ma5	benarkah?; yang benar?
+是吗	shi4 | ma5	oh, ya?; begitukah?
+可以吗	ke3 yi3 | ma5	boleh?; bolehkah?
+你怎么了	ni3 | zen3 me5 le5	kamu kenapa?
+出什么事了	chu1 | shen2 me5 | shi4 | le5	ada kejadian apa?; ada apa?
+还有吗	hai2 | you3 | ma5	masih ada?
+还有别的吗	hai2 | you3 | bie2 de5 | ma5	ada yang lain?
+# Sehari-hari: menjawab
+不知道	bu4 | zhi1 dao4	tidak tahu
+我不知道	wo3 | bu4 | zhi1 dao4	saya tidak tahu
+不懂	bu4 | dong3	tidak mengerti; tidak paham
+我不懂	wo3 | bu4 | dong3	saya tidak mengerti
+我听不懂	wo3 | ting1 | bu4 | dong3	saya tidak mengerti (apa yang didengar)
+我懂了	wo3 | dong3 | le5	saya mengerti
+我明白了	wo3 | ming2 bai5 | le5	saya mengerti; saya paham
+好的	hao3 de5	baik; oke; ya
+当然可以	dang1 ran2 | ke3 yi3	tentu boleh
+不喜欢	bu4 | xi3 huan5	tidak suka
+不愿意	bu4 | yuan4 yi4	tidak mau; tidak bersedia
+不同意	bu4 | tong2 yi4	tidak setuju
+不用了	bu4 | yong4 | le5	tidak usah, terima kasih
+不贵	bu4 | gui4	tidak mahal
+不远	bu4 | yuan3	tidak jauh
+不好吃	bu4 | hao3 chi1	tidak enak (makanan)
+不好喝	bu4 | hao3 he1	tidak enak (minuman)
+不好看	bu4 | hao3 kan4	tidak bagus; jelek
+没时间	mei2 | shi2 jian1	tidak ada waktu; tidak sempat
+没钱	mei2 | qian2	tidak punya uang
+没有了	mei2 | you3 | le5	sudah habis; tidak ada lagi
+卖完了	mai4 | wan2 | le5	habis terjual
+没听懂	mei2 | ting1 | dong3	tidak menangkap maksudnya; tidak mengerti
+# Sehari-hari: salam
+中午好	zhong1 wu3 | hao3	selamat siang
+你好吗	ni3 | hao3 | ma5	apa kabar?
+最近怎么样	zui4 jin4 | zen3 me5 yang4	bagaimana kabarmu akhir-akhir ini?
+我很好	wo3 | hen3 | hao3	saya baik-baik saja; kabar baik
+还可以	hai2 | ke3 yi3	lumayan; cukup baik
+新年好	xin1 nian2 | hao3	selamat tahun baru
+节日快乐	jie2 ri4 | kuai4 le4	selamat hari raya
+恭喜恭喜	gong1 xi3 | gong1 xi3	selamat, selamat!
+祝你好运	zhu4 | ni3 | hao3 yun4	semoga beruntung
+祝你成功	zhu4 | ni3 | cheng2 gong1	semoga berhasil
+祝你平安	zhu4 | ni3 | ping2 an1	semoga selamat; semoga damai menyertaimu
+一切顺利	yi1 qie4 | shun4 li4	semoga semuanya lancar
+路上小心	lu4 shang5 | xiao3 xin1	hati-hati di jalan
+注意身体	zhu4 yi4 | shen1 ti3	jaga kesehatan
+一会儿见	yi1 hui4 r5 | jian4	sampai nanti
+打扰一下	da3 rao3 | yi1 xia4	permisi; maaf mengganggu
+麻烦你了	ma2 fan5 | ni3 | le5	maaf merepotkan; terima kasih sudah membantu
+谢谢你	xie4 xie5 | ni3	terima kasih (kepadamu)
+真不好意思	zhen1 | bu4 hao3 yi4 si5	maaf sekali; sungguh tidak enak hati
+请喝茶	qing3 | he1 cha2	silakan minum teh
+请再说一遍	qing3 | zai4 | shuo1 | yi1 bian4	tolong ulangi sekali lagi
+请说慢一点儿	qing3 | shuo1 | man4 | yi1 dian3 r5	tolong bicara lebih pelan
+你叫什么名字	ni3 | jiao4 | shen2 me5 | ming2 zi5	siapa namamu?
+很高兴认识你	hen3 | gao1 xing4 | ren4 shi5 | ni3	senang berkenalan denganmu
+你是哪里人	ni3 | shi4 | na3 li3 ren2	kamu orang mana?
+我是印尼人	wo3 | shi4 | Yin4 ni2 ren2	saya orang Indonesia
+你多大	ni3 | duo1 da4	berapa umurmu?
+你几岁	ni3 | ji3 | sui4	berapa umurmu? (kepada anak kecil)
+欢迎再来	huan1 ying2 | zai4 | lai2	silakan datang lagi
+# Sehari-hari: ajakan dan seruan
+走吧	zou3 | ba5	ayo pergi; ayo jalan
+来吧	lai2 | ba5	ayo; ayo sini
+我们走吧	wo3 men5 | zou3 ba5	ayo kita pergi
+让我们	rang4 | wo3 men5	mari kita
+快点儿	kuai4 | dian3 r5	cepat sedikit; ayo cepat
+慢点儿	man4 | dian3 r5	pelan-pelan; lebih pelan
+小心点儿	xiao3 xin1 | dian3 r5	hati-hati
+等等我	deng3 deng3 | wo3	tunggu aku
+请稍等	qing3 | shao1 deng3	mohon tunggu sebentar
+安静点儿	an1 jing4 | dian3 r5	tolong jangan berisik
+别担心	bie2 | dan1 xin1	jangan khawatir
+别着急	bie2 | zhao2 ji2	jangan panik; santai saja
+别生气	bie2 | sheng1 qi4	jangan marah
+别哭	bie2 | ku1	jangan menangis
+别忘了	bie2 | wang4 le5	jangan lupa
+别动	bie2 | dong4	jangan bergerak
+别开玩笑	bie2 | kai1 wan2 xiao4	jangan bercanda
+太棒了	tai4 | bang4 | le5	hebat sekali!
+我爱你	wo3 | ai4 | ni3	aku cinta kamu; aku sayang kamu
+我想你	wo3 | xiang3 | ni3	aku kangen kamu; aku rindu kamu
+我喜欢你	wo3 | xi3 huan5 | ni3	aku suka kamu
+# Sehari-hari: keadaan diri
+我饿了	wo3 | e4 | le5	saya lapar
+我渴了	wo3 | ke3 | le5	saya haus
+我累了	wo3 | lei4 | le5	saya capek; saya lelah
+我困了	wo3 | kun4 | le5	saya mengantuk
+我生病了	wo3 | sheng1 bing4 | le5	saya sakit
+我迷路了	wo3 | mi2 lu4 | le5	saya tersesat
+我吃饱了	wo3 | chi1 | bao3 | le5	saya sudah kenyang
+心情好	xin1 qing2 | hao3	sedang senang; suasana hati baik
+心情不好	xin1 qing2 | bu4 | hao3	sedang sedih atau kesal; suasana hati buruk
+肚子疼	du4 zi5 | teng2	sakit perut
+牙疼	ya2 teng2	sakit gigi
+嗓子疼	sang3 zi5 | teng2	sakit tenggorokan
+腰疼	yao1 teng2	sakit pinggang
+眼睛疼	yan3 jing5 | teng2	sakit mata
+咳嗽药	ke2 sou5 yao4	obat batuk
+胃药	wei4 yao4	obat maag
+# Sehari-hari: kegiatan sehari-hari
+洗衣服	xi3 | yi1 fu5	mencuci baju
+穿衣服	chuan1 | yi1 fu5	memakai baju; berpakaian
+换衣服	huan4 | yi1 fu5	ganti baju
+叠衣服	die2 | yi1 fu5	melipat baju
+晾衣服	liang4 | yi1 fu5	menjemur baju
+吃早饭	chi1 | zao3 fan4	sarapan; makan pagi
+吃午饭	chi1 | wu3 fan4	makan siang
+吃晚饭	chi1 | wan3 fan4	makan malam
+吃零食	chi1 | ling2 shi2	ngemil; makan camilan
+喝水	he1 | shui3	minum air
+喝咖啡	he1 | ka1 fei1	minum kopi
+做作业	zuo4 | zuo4 ye4	mengerjakan PR
+写作业	xie3 | zuo4 ye4	mengerjakan PR
+看电视	kan4 | dian4 shi4	menonton TV
+看电影	kan4 | dian4 ying3	menonton film
+看手机	kan4 | shou3 ji1	melihat HP
+玩手机	wan2 | shou3 ji1	main HP
+玩游戏	wan2 | you2 xi4	main game; bermain
+听音乐	ting1 | yin1 yue4	mendengarkan musik
+接电话	jie1 | dian4 hua4	mengangkat telepon; menerima telepon
+发邮件	fa1 | you2 jian4	mengirim email
+打篮球	da3 | lan2 qiu2	main basket
+踢足球	ti1 | zu2 qiu2	main sepak bola
+打羽毛球	da3 | yu3 mao2 qiu2	main bulu tangkis
+打乒乓球	da3 | ping1 pang1 qiu2	main tenis meja; main pingpong
+打网球	da3 | wang3 qiu2	main tenis
+倒垃圾	dao4 | la1 ji1	membuang sampah
+打扫房间	da3 sao3 | fang2 jian1	membersihkan kamar
+收拾房间	shou1 shi5 | fang2 jian1	membereskan kamar
+关灯	guan1 deng1	mematikan lampu
+开窗户	kai1 | chuang1 hu5	membuka jendela
+关窗户	guan1 | chuang1 hu5	menutup jendela
+开空调	kai1 | kong1 tiao2	menyalakan AC
+关空调	guan1 | kong1 tiao2	mematikan AC
+找工作	zhao3 | gong1 zuo4	mencari kerja
+上大学	shang4 | da4 xue2	kuliah; masuk universitas
+交作业	jiao1 | zuo4 ye4	mengumpulkan tugas
+背单词	bei4 | dan1 ci2	menghafal kosakata
+睡不着	shui4 | bu5 | zhao2	tidak bisa tidur
+起不来	qi3 | bu5 | lai2	tidak bisa bangun
+忘带	wang4 | dai4	lupa membawa
+# Sehari-hari: naik kendaraan, di jalan
+坐公交车	zuo4 | gong1 jiao1 che1	naik bus
+坐出租车	zuo4 | chu1 zu1 che1	naik taksi
+坐火车	zuo4 | huo3 che1	naik kereta api
+坐地铁	zuo4 | di4 tie3	naik kereta bawah tanah; naik MRT
+坐飞机	zuo4 | fei1 ji1	naik pesawat
+坐船	zuo4 | chuan2	naik kapal
+骑自行车	qi2 | zi4 xing2 che1	naik sepeda
+骑摩托车	qi2 | mo2 tuo1 che1	naik motor
+一直走	yi1 zhi2 | zou3	jalan lurus terus
+订房间	ding4 | fang2 jian1	memesan kamar
+订酒店	ding4 | jiu3 dian4	memesan hotel
+公交车站	gong1 jiao1 che1 zhan4	halte bus
+丁字路口	ding1 zi4 | lu4 kou3	pertigaan
+修车厂	xiu1 che1 chang3	bengkel mobil; bengkel motor
+出租车司机	chu1 zu1 che1 | si1 ji1	sopir taksi
+公交车司机	gong1 jiao1 che1 | si1 ji1	sopir bus
+火车司机	huo3 che1 | si1 ji1	masinis
+# Sehari-hari: belanja dan makan di luar
+多少钱	duo1 shao5 | qian2	berapa harganya?
+太贵了	tai4 | gui4 | le5	terlalu mahal
+便宜一点儿	pian2 yi5 | yi1 dian3 r5	lebih murah sedikit
+能便宜点儿吗	neng2 | pian2 yi5 | dian3 r5 | ma5	bisa lebih murah?
+打几折	da3 | ji3 | zhe2	diskon berapa persen?
+送货上门	song4 huo4 | shang4 men2	diantar sampai rumah
+大一点儿	da4 | yi1 dian3 r5	lebih besar sedikit
+小一点儿	xiao3 | yi1 dian3 r5	lebih kecil sedikit
+试一下	shi4 | yi1 xia4	dicoba dulu; coba sebentar
+付现金	fu4 | xian4 jin1	bayar tunai
+没有零钱	mei2 you3 | ling2 qian2	tidak ada uang kecil
+不要辣	bu4 | yao4 | la4	jangan pedas
+少放辣椒	shao3 | fang4 | la4 jiao1	cabainya sedikit saja
+不要香菜	bu4 | yao4 | xiang1 cai4	jangan pakai daun ketumbar
+太辣了	tai4 | la4 | le5	terlalu pedas
+真好吃	zhen1 | hao3 chi1	enak sekali
+很好吃	hen3 | hao3 chi1	enak sekali
+在这儿吃	zai4 | zhe4 r5 | chi1	makan di sini
+打包带走	da3 bao1 | dai4 zou3	dibungkus; dibawa pulang
+我吃素	wo3 | chi1 | su4	saya vegetarian
+清真餐厅	qing1 zhen1 | can1 ting1	restoran halal
+清真食品	qing1 zhen1 | shi2 pin3	makanan halal
+洗手间在哪儿	xi3 shou3 jian1 | zai4 | na3 r5	di mana toilet?; kamar kecil di mana?
+# Sehari-hari: HP dan internet
+没信号	mei2 | xin4 hao4	tidak ada sinyal
+没电了	mei2 | dian4 | le5	baterainya habis
+手机膜	shou3 ji1 mo2	antigores HP; pelindung layar
+充电线	chong1 dian4 xian4	kabel pengisi daya; kabel charger
+无线网	wu2 xian4 wang3	Wi-Fi; jaringan nirkabel
+蓝牙耳机	Lan2 ya2 | er3 ji1	earphone Bluetooth
+扫二维码	sao3 | er4 wei2 ma3	memindai kode QR
+注册账号	zhu4 ce4 | zhang4 hao4	membuat akun; mendaftar akun
+忘记密码	wang4 ji4 | mi4 ma3	lupa kata sandi
+修改密码	xiu1 gai3 | mi4 ma3	mengganti kata sandi
+话题标签	hua4 ti2 | biao1 qian1	tagar; hashtag
+加好友	jia1 | hao3 you3	menambahkan teman (di aplikasi)
+发照片	fa1 | zhao4 pian4	mengirim foto
+打不开	da3 | bu5 | kai1	tidak bisa dibuka
+# Sehari-hari: orang dan pekerjaan
+印尼人	Yin4 ni2 ren2	orang Indonesia
+印度尼西亚人	Yin4 du4 ni2 xi1 ya4 ren2	orang Indonesia
+知心朋友	zhi1 xin1 | peng2 you5	sahabat karib; teman dekat
+修理工	xiu1 li3 gong1	montir; tukang reparasi
+修车师傅	xiu1 che1 | shi1 fu5	montir; tukang bengkel
+大学毕业生	da4 xue2 | bi4 ye4 sheng1	sarjana; lulusan universitas
+大学课程	da4 xue2 | ke4 cheng2	mata kuliah
+实验课	shi2 yan4 ke4	praktikum; pelajaran praktik di laboratorium
+主讲人	zhu3 jiang3 ren2	narasumber; pembicara utama
+编辑部	bian1 ji2 bu4	redaksi; kantor redaksi
+白头发	bai2 | tou2 fa5	uban; rambut putih
+亲爱的	qin1 ai4 de5	sayang (sapaan); yang terkasih
+有创意	you3 | chuang4 yi4	kreatif; penuh ide
+爱唠叨	ai4 | lao2 dao5	cerewet; suka mengomel
+爱吃	ai4 | chi1	doyan; suka makan
+喜欢吃	xi3 huan5 | chi1	suka makan (sesuatu); doyan
+不稳定	bu4 | wen3 ding4	tidak stabil; labil
+# Sehari-hari: benda di rumah
+石臼	shi2 jiu4	lesung batu; cobek
+水瓢	shui3 piao2	gayung
+垃圾袋	la1 ji1 dai4	kantong sampah
+护肤霜	hu4 fu1 shuang1	krim perawatan kulit
+深蓝色	shen1 lan2 se4	biru tua
+浅蓝色	qian3 lan2 se4	biru muda
+深绿色	shen1 lu:4 se4	hijau tua
+浅绿色	qian3 lu:4 se4	hijau muda
+截止日期	jie2 zhi3 | ri4 qi1	tenggat waktu; batas akhir
+接种疫苗	jie1 zhong4 | yi4 miao2	vaksinasi; divaksin
+打疫苗	da3 | yi4 miao2	divaksin; suntik vaksin
+社区卫生中心	she4 qu1 | wei4 sheng1 | zhong1 xin1	puskesmas
+卫生所	wei4 sheng1 suo3	pos kesehatan; klinik kecil
+互相帮助	hu4 xiang1 | bang1 zhu4	saling membantu; gotong royong
+联络感情	lian2 luo4 | gan3 qing2	mempererat hubungan; bersilaturahmi
+航空航天	hang2 kong1 | hang2 tian1	penerbangan dan antariksa; dirgantara
+超大	chao1 da4	sangat besar; jumbo
+店屋	dian4 wu1	ruko; rumah toko (istilah di Malaysia dan Singapura)
+# Sehari-hari: tambahan sehari-hari
+祈祷室	qi2 dao3 shi4	musala; ruang salat
+往返票	wang3 fan3 piao4	tiket pulang-pergi
+换货	huan4 huo4	menukar barang yang sudah dibeli
+请病假	qing3 | bing4 jia4	izin sakit; minta izin sakit
+没网	mei2 | wang3	tidak ada internet
+背疼	bei4 teng2	sakit punggung
+做手术	zuo4 | shou3 shu4	menjalani operasi; mengoperasi
+钢化膜	gang1 hua4 mo2	pelindung layar kaca (tempered glass)
+不在场证明	bu4 | zai4 chang3 | zheng4 ming2	alibi
+乱收费	luan4 | shou1 fei4	pungutan liar; menarik biaya tanpa aturan
+手鼓	shou3 gu3	rebana; gendang tangan
+# Sehari-hari: makanan
+虾片	xia1 pian4	kerupuk udang
+辣酱	la4 jiang4	sambal; saus cabai
+红葱头	hong2 cong1 tou2	bawang merah
+南姜	nan2 jiang1	lengkuas
+石栗	shi2 li4	kemiri
+冰茶	bing1 cha2	es teh
+油炸食品	you2 zha2 | shi2 pin3	gorengan; makanan yang digoreng
+长豆角	chang2 | dou4 jiao3	kacang panjang
+肉串	rou4 chuan4	sate; daging tusuk
+烤肉串	kao3 | rou4 chuan4	sate bakar
+煮鸡蛋	zhu3 | ji1 dan4	telur rebus
+炸香蕉	zha2 | xiang1 jiao1	pisang goreng
+炸豆腐	zha2 | dou4 fu5	tahu goreng
+椰浆饭	ye1 jiang1 fan4	nasi lemak; nasi uduk
+黄姜饭	huang2 jiang1 fan4	nasi kuning
+印尼炒饭	Yin4 ni2 | chao3 fan4	nasi goreng Indonesia
+印尼炒面	Yin4 ni2 | chao3 mian4	mi goreng Indonesia
+仁当	ren2 dang1	rendang
+巴东牛肉	Ba1 dong1 | niu2 rou4	rendang sapi (masakan Padang)
+加多加多	jia1 duo1 jia1 duo1	gado-gado
+罗惹	luo2 re3	rujak (Malaysia, Singapura)
+曼煎粿	man4 jian1 guo3	martabak manis; terang bulan (Malaysia)
+甜酱油	tian2 | jiang4 you2	kecap manis
+椰糖	ye1 tang2	gula merah; gula kelapa
+椰子水	ye1 zi5 | shui3	air kelapa
+西瓜汁	xi1 gua1 zhi1	jus semangka
+木薯片	mu4 shu3 pian4	keripik singkong
+斑斓叶	ban1 lan2 ye4	daun pandan
+牛肉汤	niu2 rou4 tang1	sup daging sapi
+刺果番荔枝	ci4 guo3 | fan1 li4 zhi1	sirsak
+# Sehari-hari: agama dan budaya
+伊斯兰寄宿学校	Yi1 si1 lan2 | ji4 su4 | xue2 xiao4	pesantren
+伊斯兰学校	Yi1 si1 lan2 | xue2 xiao4	madrasah; sekolah Islam
+伊斯兰教法	Yi1 si1 lan2 | jiao4 fa3	syariat Islam
+伊斯兰历	Yi1 si1 lan2 li4	kalender Hijriah
+回历	hui2 li4	kalender Hijriah
+圣纪节	Sheng4 ji4 Jie2	Maulid Nabi
+封斋饭	feng1 zhai1 fan4	sahur; makan sebelum fajar saat berpuasa
+开斋饭	kai1 zhai1 fan4	hidangan buka puasa
+宣礼	xuan1 li3	azan; mengumandangkan azan
+礼拜毯	li3 bai4 tan3	sajadah
+副朝	fu4 chao2	umrah
+感谢真主	gan3 xie4 | Zhen1 zhu3	alhamdulillah; puji syukur kepada Allah
+奉真主之名	feng4 | Zhen1 zhu3 | zhi1 | ming2	bismillah; dengan nama Allah
+妥拉	Tuo3 la1	Taurat
+卫塞节	Wei4 sai1 Jie2	Waisak
+静居日	Jing4 ju1 ri4	Nyepi (hari raya umat Hindu di Bali)
+马来粽	Ma3 lai2 zong4	ketupat
+迦楼罗	Jia1 lou2 luo2	Garuda (burung dalam mitologi Hindu-Buddha; lambang negara Indonesia)
+拜神	bai4 shen2	sembahyang; bersembahyang kepada dewa
+财运	cai2 yun4	rezeki; peruntungan dalam uang
+善报	shan4 bao4	pahala; balasan baik
+潘查希拉	Pan1 cha2 xi1 la1	Pancasila, dasar negara Indonesia
+马来武术	Ma3 lai2 | wu3 shu4	pencak silat; silat (seni bela diri Melayu dan Indonesia)
+甘美兰	gan1 mei3 lan2	gamelan
+昂格隆	ang2 ge2 long2	angklung
+班顿	ban1 dun4	pantun
+克里斯短剑	ke4 li3 si1 | duan3 jian4	keris	克里斯短劍
+卡峇雅	ka3 ba1 ya3	kebaya
+哇扬戏	wa1 yang2 xi4	wayang
+印尼鹰航	Yin4 ni2 Ying1 hang2	Garuda Indonesia (maskapai penerbangan)
+巴布亚	Ba1 bu4 ya4	Papua, pulau dan nama provinsi di Indonesia
+龙目岛	Long2 mu4 Dao3	Lombok, pulau di Provinsi Nusa Tenggara Barat, Indonesia
+回乡	hui2 xiang1	mudik; pulang kampung
+精神变态者	jing1 shen2 | bian4 tai4 zhe3	psikopat
+趁着	chen4 zhe5	mumpung; selagi
+盯上	ding1 shang4	mengincar; menjadikan sasaran
+登台	deng1 tai2	tampil di panggung; manggung
+跳下	tiao4 | xia4	terjun; melompat turun
+好消息	hao3 | xiao1 xi5	kabar baik; berita baik
+坏消息	huai4 | xiao1 xi5	kabar buruk
+蛐蛐儿	qu1 qu5 r5	jangkrik
+# Permesinan: mesin perkakas
+普通车床	pu3 tong1 | che1 chuang2	mesin bubut biasa (konvensional)
+数控车床	shu4 kong4 | che1 chuang2	mesin bubut CNC
+立式车床	li4 shi4 | che1 chuang2	mesin bubut vertikal
+卧式车床	wo4 shi4 | che1 chuang2	mesin bubut horizontal
+自动车床	zi4 dong4 | che1 chuang2	mesin bubut otomatis
+转塔车床	zhuan4 ta3 | che1 chuang2	mesin bubut revolver (turret)
+仪表车床	yi2 biao3 | che1 chuang2	mesin bubut kecil untuk suku cadang alat ukur
+立式铣床	li4 shi4 | xi3 chuang2	mesin frais tegak (vertikal)
+卧式铣床	wo4 shi4 | xi3 chuang2	mesin frais mendatar (horizontal)
+万能铣床	wan4 neng2 | xi3 chuang2	mesin frais universal
+龙门铣床	long2 men2 | xi3 chuang2	mesin frais portal; mesin frais gantry
+数控铣床	shu4 kong4 | xi3 chuang2	mesin frais CNC
+工具铣床	gong1 ju4 | xi3 chuang2	mesin frais perkakas
+炮塔铣床	pao4 ta3 | xi3 chuang2	mesin frais turret
+台钻	tai2 zuan4	mesin bor meja
+台式钻床	tai2 shi4 | zuan4 chuang2	mesin bor meja
+立式钻床	li4 shi4 | zuan4 chuang2	mesin bor tegak
+摇臂钻床	yao2 bi4 | zuan4 chuang2	mesin bor radial
+深孔钻床	shen1 kong3 | zuan4 chuang2	mesin bor lubang dalam
+数控钻床	shu4 kong4 | zuan4 chuang2	mesin bor CNC
+镗	tang2	memperbesar atau menghaluskan lubang dengan mesin koter (boring)
+镗床	tang2 chuang2	mesin koter; mesin pembesar lubang (boring)
+卧式镗床	wo4 shi4 | tang2 chuang2	mesin koter mendatar
+坐标镗床	zuo4 biao1 | tang2 chuang2	mesin koter koordinat (jig boring)
+平面磨床	ping2 mian4 | mo2 chuang2	mesin gerinda datar; mesin gerinda permukaan
+外圆磨床	wai4 yuan2 | mo2 chuang2	mesin gerinda silinder luar
+内圆磨床	nei4 yuan2 | mo2 chuang2	mesin gerinda silinder dalam
+无心磨床	wu2 xin1 | mo2 chuang2	mesin gerinda tanpa senter (centerless)
+工具磨床	gong1 ju4 | mo2 chuang2	mesin gerinda alat potong
+万能磨床	wan4 neng2 | mo2 chuang2	mesin gerinda universal
+牛头刨床	niu2 tou2 | bao4 chuang2	mesin sekrap
+龙门刨床	long2 men2 | bao4 chuang2	mesin ketam meja (planer)
+插床	cha1 chuang2	mesin sekrap tegak (slotting)
+拉床	la1 chuang2	mesin tarik lubang (broaching)
+锯床	ju4 chuang2	mesin gergaji
+带锯床	dai4 ju4 chuang2	mesin gergaji pita
+圆锯机	yuan2 ju4 ji1	mesin gergaji lingkaran
+滚齿机	gun3 chi3 ji1	mesin pembuat roda gigi (hobbing)
+插齿机	cha1 chi3 ji1	mesin sekrap roda gigi (gear shaping)
+磨齿机	mo2 chi3 ji1	mesin gerinda roda gigi
+加工中心	jia1 gong1 | zhong1 xin1	pusat pemesinan (machining center); mesin CNC multiproses
+立式加工中心	li4 shi4 | jia1 gong1 | zhong1 xin1	pusat pemesinan vertikal (VMC)
+卧式加工中心	wo4 shi4 | jia1 gong1 | zhong1 xin1	pusat pemesinan horizontal (HMC)
+五轴加工中心	wu3 zhou2 | jia1 gong1 | zhong1 xin1	pusat pemesinan lima sumbu
+龙门加工中心	long2 men2 | jia1 gong1 | zhong1 xin1	pusat pemesinan portal (gantry)
+五轴联动	wu3 zhou2 | lian2 dong4	gerak serentak lima sumbu
+车铣复合	che1 xi3 | fu4 he2	mesin gabungan bubut dan frais (turn-mill)	車銑複合
+电火花机	dian4 huo3 hua1 ji1	mesin erosi listrik (EDM)
+电火花加工	dian4 huo3 hua1 | jia1 gong1	pengerjaan erosi listrik (EDM)
+线切割	xian4 qie1 ge1	pemotongan kawat (wire cut)
+线切割机	xian4 qie1 ge1 ji1	mesin potong kawat (wire cut EDM)
+激光切割机	ji1 guang1 | qie1 ge1 ji1	mesin potong laser
+激光打标机	ji1 guang1 | da3 biao1 ji1	mesin penanda laser
+激光雕刻机	ji1 guang1 | diao1 ke4 ji1	mesin grafir laser
+等离子切割机	deng3 li2 zi3 | qie1 ge1 ji1	mesin potong plasma
+水刀切割机	shui3 dao1 | qie1 ge1 ji1	mesin potong pancar air (waterjet)
+雕刻机	diao1 ke4 ji1	mesin grafir; mesin ukir CNC (router)
+液压机	ye4 ya1 ji1	mesin pres hidrolik
+折弯机	zhe2 wan1 ji1	mesin tekuk pelat (bending)
+剪板机	jian3 ban3 ji1	mesin potong pelat (gunting pelat)
+卷板机	juan3 ban3 ji1	mesin rol pelat
+压铸机	ya1 zhu4 ji1	mesin cor tekan (die casting)
+注塑机	zhu4 su4 ji1	mesin cetak injeksi plastik
+挤出机	ji3 chu1 ji1	mesin ekstrusi
+组合机床	zu3 he2 | ji1 chuang2	mesin perkakas gabungan
+专用机床	zhuan1 yong4 | ji1 chuang2	mesin perkakas khusus
+数控系统	shu4 kong4 | xi4 tong3	sistem kontrol CNC
+操作面板	cao1 zuo4 | mian4 ban3	panel operasi
+# Permesinan: bagian mesin
+床身	chuang2 shen1	badan alas mesin (bed)
+床头箱	chuang2 tou2 xiang1	kepala tetap (headstock)
+主轴箱	zhu3 zhou2 xiang1	kepala tetap; rumah spindel
+尾座	wei3 zuo4	kepala lepas (tailstock)
+尾架	wei3 jia4	kepala lepas (tailstock)
+主轴转速	zhu3 zhou2 | zhuan4 su4	putaran spindel
+溜板	liu1 ban3	eretan
+溜板箱	liu1 ban3 xiang1	kotak eretan (apron)
+床鞍	chuang2 an1	eretan alas (saddle)
+中滑板	zhong1 hua2 ban3	eretan lintang
+小滑板	xiao3 hua2 ban3	eretan atas
+刀架	dao1 jia4	rumah pahat; dudukan pahat
+方刀架	fang1 dao1 jia4	rumah pahat segi empat
+自动换刀	zi4 dong4 | huan4 dao1	ganti alat potong otomatis (ATC)
+进给箱	jin4 ji3 xiang1	kotak roda gigi pemakanan
+丝杠	si1 gang4	poros ulir (leadscrew)
+滚珠丝杠	gun3 zhu1 | si1 gang4	poros ulir bola (ballscrew)
+光杠	guang1 gang4	poros pembawa eretan (feed rod)
+直线导轨	zhi2 xian4 | dao3 gui3	rel penuntun lurus (linear guide)
+手轮	shou3 lun2	roda tangan (handwheel)
+皮带轮	pi2 dai4 lun2	puli
+三爪卡盘	san1 zhua3 | qia3 pan2	cekam rahang tiga
+四爪卡盘	si4 zhua3 | qia3 pan2	cekam rahang empat
+液压卡盘	ye4 ya1 | qia3 pan2	cekam hidrolik
+花盘	hua1 pan2	pelat cekam datar (faceplate)
+弹簧夹头	tan2 huang2 | jia1 tou2	kolet (collet)
+活顶尖	huo2 | ding3 jian1	senter putar
+死顶尖	si3 | ding3 jian1	senter mati
+回转顶尖	hui2 zhuan3 | ding3 jian1	senter putar
+中心架	zhong1 xin1 jia4	penyangga tetap (steady rest)
+跟刀架	gen1 dao1 jia4	penyangga jalan (follow rest)
+鸡心夹头	ji1 xin1 | jia1 tou2	pembawa (lathe dog)
+回转工作台	hui2 zhuan3 | gong1 zuo4 tai2	meja putar
+分度头	fen1 du4 tou2	kepala pembagi (dividing head)
+平口钳	ping2 kou3 qian2	ragum mesin
+T形槽	T xing2 cao2	alur T
+垫铁	dian4 tie3	balok ganjal; balok paralel
+V形块	V xing2 kuai4	blok V
+治具	zhi4 ju4	jig; alat bantu produksi
+定位销	ding4 wei4 xiao1	pin penepat
+刀柄	dao1 bing3	pemegang pahat; tangkai alat potong
+刀杆	dao1 gan3	batang pemegang pahat; arbor
+切削液	qie1 xiao1 ye4	cairan pendingin pemotongan (coolant)
+冷却液	leng3 que4 ye4	cairan pendingin
+切屑	qie1 xie4	tatal; geram; serpihan hasil pemotongan
+铁屑	tie3 xie4	geram besi; tatal besi
+排屑机	pai2 xie4 ji1	konveyor geram
+防护罩	fang2 hu4 zhao4	tutup pelindung mesin
+床脚	chuang2 jiao3	kaki mesin
+链传动	lian4 | chuan2 dong4	transmisi rantai
+主轴电机	zhu3 zhou2 | dian4 ji1	motor spindel
+主轴轴承	zhu3 zhou2 | zhou2 cheng2	bantalan spindel
+# Permesinan: alat potong
+车刀	che1 dao1	pahat bubut
+外圆车刀	wai4 yuan2 | che1 dao1	pahat bubut rata luar
+内孔车刀	nei4 kong3 | che1 dao1	pahat bubut dalam
+端面车刀	duan1 mian4 | che1 dao1	pahat bubut muka
+切断刀	qie1 duan4 dao1	pahat potong (parting)
+切槽刀	qie1 cao2 dao1	pahat alur
+螺纹车刀	luo2 wen2 | che1 dao1	pahat ulir
+镗刀	tang2 dao1	pahat koter (boring); pahat pembesar lubang
+成形刀	cheng2 xing2 dao1	pahat bentuk
+可转位刀片	ke3 zhuan3 wei4 | dao1 pian4	sisipan pahat yang dapat diputar (insert)
+高速钢	gao1 su4 gang1	baja kecepatan tinggi (HSS)
+硬质合金	ying4 zhi4 | he2 jin1	karbida semen; widia
+立方氮化硼	li4 fang1 | dan4 hua4 peng2	boron nitrida kubik (CBN)
+涂层刀具	tu2 ceng2 | dao1 ju4	alat potong berlapis
+铣刀	xi3 dao1	pisau frais
+立铣刀	li4 xi3 dao1	pisau frais jari (endmill)
+面铣刀	mian4 xi3 dao1	pisau frais muka (face mill)
+球头铣刀	qiu2 tou2 | xi3 dao1	pisau frais ujung bola (ball nose)
+键槽铣刀	jian4 cao2 | xi3 dao1	pisau frais alur pasak
+三面刃铣刀	san1 mian4 ren4 | xi3 dao1	pisau frais sisi dan muka
+圆柱铣刀	yuan2 zhu4 | xi3 dao1	pisau frais mantel
+角度铣刀	jiao3 du4 | xi3 dao1	pisau frais sudut
+燕尾槽铣刀	yan4 wei3 cao2 | xi3 dao1	pisau frais ekor burung
+锯片铣刀	ju4 pian4 | xi3 dao1	pisau frais gergaji
+麻花钻	ma2 hua1 zuan4	mata bor spiral
+中心钻	zhong1 xin1 zuan4	bor senter
+扩孔钻	kuo4 kong3 zuan4	bor pembesar lubang
+锪钻	huo1 zuan4	bor benam (countersink)
+丝锥	si1 zhui1	tap; pembuat ulir dalam
+丝锥扳手	si1 zhui1 | ban1 shou3	tangkai tap
+板牙架	ban3 ya2 jia4	tangkai snei
+拉刀	la1 dao1	pahat tarik (broach)
+砂轮机	sha1 lun2 ji1	mesin gerinda bangku
+金刚石砂轮	jin1 gang1 shi2 | sha1 lun2	batu gerinda intan
+砂带	sha1 dai4	sabuk amplas
+油石	you2 shi2	batu asah
+平锉	ping2 cuo4	kikir rata
+圆锉	yuan2 cuo4	kikir bulat
+半圆锉	ban4 yuan2 cuo4	kikir setengah bulat
+三角锉	san1 jiao3 cuo4	kikir segitiga
+方锉	fang1 cuo4	kikir persegi
+切削刃	qie1 xiao1 ren4	mata potong; sisi potong
+刀尖	dao1 jian1	ujung pahat
+刀尖半径	dao1 jian1 | ban4 jing4	radius ujung pahat
+前角	qian2 jiao3	sudut buang (rake angle)
+后角	hou4 jiao3	sudut bebas (clearance angle)
+主偏角	zhu3 pian1 jiao3	sudut potong utama (sudut masuk)
+刃磨	ren4 mo2	mengasah alat potong
+刀具寿命	dao1 ju4 | shou4 ming4	umur pahat
+刀具磨损	dao1 ju4 | mo2 sun3	keausan pahat
+积屑瘤	ji1 xie4 liu2	tatal menempel di mata potong (built-up edge)
+断屑槽	duan4 xie4 cao2	alur pemutus tatal (chip breaker)
+# Permesinan: proses pengerjaan
+切削加工	qie1 xiao1 | jia1 gong1	pemesinan; pengerjaan dengan penyayatan
+机械加工	ji1 xie4 | jia1 gong1	pengerjaan mesin; pemesinan
+车削	che1 xiao1	pembubutan
+铣削	xi3 xiao1	pengefraisan
+钻削	zuan1 xiao1	pengeboran
+磨削	mo2 xiao1	penggerindaan
+刨削	bao4 xiao1	penyekrapan
+镗孔	tang2 kong3	mengoter; memperbesar lubang dengan pahat
+铰孔	jiao3 kong3	merimer; menghaluskan lubang
+攻丝	gong1 si1	mengetap; membuat ulir dalam
+攻螺纹	gong1 | luo2 wen2	mengetap; membuat ulir dalam
+套螺纹	tao4 | luo2 wen2	menyenai; membuat ulir luar
+车外圆	che1 | wai4 yuan2	membubut rata luar
+车端面	che1 | duan1 mian4	membubut muka
+车锥度	che1 | zhui1 du4	membubut tirus
+车螺纹	che1 | luo2 wen2	membubut ulir
+切槽	qie1 cao2	membuat alur
+倒圆	dao3 yuan2	membulatkan sudut (fillet)
+滚花	gun3 hua1	kartel; mengartel (knurling)
+去毛刺	qu4 mao2 ci4	membuang gerinjal (deburring)
+珩磨	heng2 mo2	menghoning (honing)
+粗加工	cu1 | jia1 gong1	pengerjaan kasar
+半精加工	ban4 jing1 | jia1 gong1	pengerjaan setengah halus
+精加工	jing1 | jia1 gong1	pengerjaan halus; penyelesaian akhir
+顺铣	shun4 xi3	frais searah
+逆铣	ni4 xi3	frais berlawanan arah
+切削速度	qie1 xiao1 | su4 du4	kecepatan potong
+切削深度	qie1 xiao1 | shen1 du4	kedalaman potong
+切削用量	qie1 xiao1 | yong4 liang4	besaran pemotongan (kecepatan, pemakanan, kedalaman)
+进给	jin4 ji3	pemakanan; gerak makan (feed)
+进给量	jin4 ji3 liang4	besar pemakanan
+进给速度	jin4 ji3 | su4 du4	kecepatan pemakanan
+加工余量	jia1 gong1 | yu2 liang4	kelebihan bahan untuk dikerjakan
+切削力	qie1 xiao1 li4	gaya potong
+装夹	zhuang1 jia1	mencekam benda kerja
+冷加工	leng3 | jia1 gong1	pengerjaan dingin
+热加工	re4 | jia1 gong1	pengerjaan panas
+工艺流程	gong1 yi4 | liu2 cheng2	alur proses
+工艺卡	gong1 yi4 ka3	kartu proses kerja
+# Permesinan: CNC
+数控编程	shu4 kong4 | bian1 cheng2	pemrograman CNC
+G代码	G dai4 ma3	kode G
+M代码	M dai4 ma3	kode M
+坐标轴	zuo4 biao1 zhou2	sumbu koordinat
+工件坐标系	gong1 jian4 | zuo4 biao1 xi4	sistem koordinat benda kerja
+机床坐标系	ji1 chuang2 | zuo4 biao1 xi4	sistem koordinat mesin
+工件原点	gong1 jian4 | yuan2 dian3	titik nol benda kerja
+机床原点	ji1 chuang2 | yuan2 dian3	titik nol mesin
+对刀	dui4 dao1	menyetel titik nol pahat
+对刀仪	dui4 dao1 yi2	alat penyetel pahat (tool setter)
+刀具补偿	dao1 ju4 | bu3 chang2	kompensasi pahat
+刀补	dao1 bu3	kompensasi pahat
+刀具半径补偿	dao1 ju4 | ban4 jing4 | bu3 chang2	kompensasi radius pahat
+刀具长度补偿	dao1 ju4 | chang2 du4 | bu3 chang2	kompensasi panjang pahat
+刀路	dao1 lu4	lintasan pahat (toolpath)
+刀具路径	dao1 ju4 | lu4 jing4	lintasan pahat (toolpath)
+循环启动	xun2 huan2 | qi3 dong4	mulai siklus (cycle start)
+固定循环	gu4 ding4 | xun2 huan2	siklus tetap (canned cycle)
+主程序	zhu3 cheng2 xu4	program utama
+单段运行	dan1 duan4 | yun4 xing2	jalan blok tunggal (single block)
+空运行	kong1 | yun4 xing2	uji jalan tanpa memotong (dry run)
+试切	shi4 qie1	pemotongan percobaan
+首件	shou3 jian4	benda pertama hasil produksi
+回零	hui2 ling2	kembali ke titik nol (homing)
+圆弧插补	yuan2 hu2 | cha1 bu3	interpolasi lingkaran
+直线插补	zhi2 xian4 | cha1 bu3	interpolasi lurus
+快速定位	kuai4 su4 | ding4 wei4	penempatan cepat (G00)
+撞刀	zhuang4 dao1	pahat menabrak
+程序号	cheng2 xu4 hao4	nomor program
+伺服系统	si4 fu2 | xi4 tong3	sistem servo
+步进电机	bu4 jin4 | dian4 ji1	motor stepper
+计算机辅助制造	ji4 suan4 ji1 | fu3 zhu4 | zhi4 zao4	manufaktur berbantuan komputer (CAM)
+后处理	hou4 chu3 li3	pascaproses; pengolahan akhir (post-processing)
+# Permesinan: pengukuran
+数显卡尺	shu4 xian3 | ka3 chi3	jangka sorong digital
+外径千分尺	wai4 jing4 | qian1 fen1 chi3	mikrometer luar
+内径千分尺	nei4 jing4 | qian1 fen1 chi3	mikrometer dalam
+深度千分尺	shen1 du4 | qian1 fen1 chi3	mikrometer kedalaman
+高度尺	gao1 du4 chi3	pengukur ketinggian (height gauge)
+百分表	bai3 fen1 biao3	jam ukur 0,01 mm (dial indicator)
+千分表	qian1 fen1 biao3	jam ukur 0,001 mm
+杠杆百分表	gang4 gan3 | bai3 fen1 biao3	jam ukur tuas
+内径百分表	nei4 jing4 | bai3 fen1 biao3	jam ukur lubang (bore gauge)
+磁性表座	ci2 xing4 | biao3 zuo4	dudukan magnet jam ukur
+量块	liang2 kuai4	blok ukur
+塞规	sai1 gui1	kaliber poros; kaliber sumbat (plug gauge)
+环规	huan2 gui1	kaliber cincin (ring gauge)
+通止规	tong1 zhi3 gui1	kaliber go dan no-go
+螺纹塞规	luo2 wen2 | sai1 gui1	kaliber ulir dalam
+螺距规	luo2 ju4 gui1	mal ulir
+半径规	ban4 jing4 gui1	mal radius
+万能角度尺	wan4 neng2 | jiao3 du4 chi3	busur derajat bilah; pengukur sudut universal
+正弦规	zheng4 xian2 gui1	batang sinus (sine bar)
+三坐标测量机	san1 zuo4 biao1 | ce4 liang2 ji1	mesin ukur koordinat (CMM)
+粗糙度仪	cu1 cao1 du4 yi2	alat ukur kekasaran permukaan
+硬度计	ying4 du4 ji4	alat uji kekerasan
+分度值	fen1 du4 zhi2	nilai skala terkecil
+测量误差	ce4 liang2 | wu4 cha1	kesalahan pengukuran
+划针	hua4 zhen1	penggores
+样冲	yang4 chong4	penitik
+检具	jian3 ju4	alat periksa ukuran
+# Permesinan: toleransi dan gambar teknik
+公差带	gong1 cha1 dai4	daerah toleransi
+尺寸公差	chi3 cun5 | gong1 cha1	toleransi ukuran
+形位公差	xing2 wei4 | gong1 cha1	toleransi bentuk dan posisi
+几何公差	ji3 he2 | gong1 cha1	toleransi geometrik
+上偏差	shang4 pian1 cha1	penyimpangan atas
+下偏差	xia4 pian1 cha1	penyimpangan bawah
+基本尺寸	ji1 ben3 | chi3 cun5	ukuran dasar; ukuran nominal
+极限尺寸	ji2 xian4 | chi3 cun5	ukuran batas
+间隙配合	jian4 xi4 | pei4 he2	suaian longgar
+过盈配合	guo4 ying2 | pei4 he2	suaian sesak
+过渡配合	guo4 du4 | pei4 he2	suaian pas (transisi)
+基孔制	ji1 kong3 zhi4	sistem basis lubang
+基轴制	ji1 zhou2 zhi4	sistem basis poros
+基准面	ji1 zhun3 mian4	bidang acuan
+平行度	ping2 xing2 du4	kesejajaran
+垂直度	chui2 zhi2 du4	ketegaklurusan
+同轴度	tong2 zhou2 du4	kesesumbuan
+同心度	tong2 xin1 du4	konsentrisitas
+圆度	yuan2 du4	kebulatan
+圆柱度	yuan2 zhu4 du4	kesilindrisan
+平面度	ping2 mian4 du4	kerataan
+直线度	zhi2 xian4 du4	kelurusan
+对称度	dui4 chen4 du4	kesimetrisan
+圆跳动	yuan2 | tiao4 dong4	simpangan putar (run-out)
+全跳动	quan2 | tiao4 dong4	simpangan putar total
+光洁度	guang1 jie2 du4	kehalusan permukaan
+零件图	ling2 jian4 tu2	gambar bagian; gambar komponen
+装配图	zhuang1 pei4 tu2	gambar susunan; gambar rakitan
+三视图	san1 shi4 tu2	gambar tiga pandangan
+主视图	zhu3 shi4 tu2	pandangan depan
+俯视图	fu3 shi4 tu2	pandangan atas
+左视图	zuo3 shi4 tu2	pandangan kiri
+剖面线	pou1 mian4 xian4	garis arsir
+尺寸线	chi3 cun5 xian4	garis ukuran
+技术要求	ji4 shu4 | yao1 qiu2	persyaratan teknis
+壁厚	bi4 hou4	tebal dinding
+# Permesinan: elemen mesin
+紧固件	jin3 gu4 jian4	elemen pengikat
+六角螺栓	liu4 jiao3 | luo2 shuan1	baut segi enam
+内六角螺钉	nei4 liu4 jiao3 | luo2 ding1	baut kepala L (kunci L)
+沉头螺钉	chen2 tou2 | luo2 ding1	sekrup kepala benam
+自攻螺钉	zi4 gong1 | luo2 ding1	sekrup ulir sendiri
+双头螺柱	shuang1 tou2 | luo2 zhu4	baut tanam (stud)
+地脚螺栓	di4 jiao3 | luo2 shuan1	baut angkur
+蝶形螺母	die2 xing2 | luo2 mu3	mur kupu-kupu
+锁紧螺母	suo3 jin3 | luo2 mu3	mur pengunci
+防松螺母	fang2 song1 | luo2 mu3	mur antikendur
+六角螺母	liu4 jiao3 | luo2 mu3	mur segi enam
+平垫圈	ping2 | dian4 quan1	ring pelat
+开口销	kai1 kou3 xiao1	pin belah (split pin)
+圆柱销	yuan2 zhu4 xiao1	pin silinder
+圆锥销	yuan2 zhui1 xiao1	pin tirus
+平键	ping2 jian4	pasak datar
+半圆键	ban4 yuan2 jian4	pasak setengah bulat
+花键	hua1 jian4	poros bergigi (spline)
+卡簧	qia3 huang2	cincin pengunci (snap ring)
+挡圈	dang3 quan1	cincin penahan
+外螺纹	wai4 | luo2 wen2	ulir luar
+内螺纹	nei4 | luo2 wen2	ulir dalam
+左旋螺纹	zuo3 xuan2 | luo2 wen2	ulir kiri
+右旋螺纹	you4 xuan2 | luo2 wen2	ulir kanan
+公制螺纹	gong1 zhi4 | luo2 wen2	ulir metrik
+英制螺纹	ying1 zhi4 | luo2 wen2	ulir inci
+管螺纹	guan3 | luo2 wen2	ulir pipa
+梯形螺纹	ti1 xing2 | luo2 wen2	ulir trapesium
+滚动轴承	gun3 dong4 | zhou2 cheng2	bantalan gelinding
+滑动轴承	hua2 dong4 | zhou2 cheng2	bantalan luncur
+深沟球轴承	shen1 gou1 qiu2 | zhou2 cheng2	bantalan bola alur dalam
+圆锥滚子轴承	yuan2 zhui1 | gun3 zi5 | zhou2 cheng2	bantalan rol tirus
+滚针轴承	gun3 zhen1 | zhou2 cheng2	bantalan jarum
+推力轴承	tui1 li4 | zhou2 cheng2	bantalan aksial
+角接触轴承	jiao3 jie1 chu4 | zhou2 cheng2	bantalan bola kontak sudut
+轴承座	zhou2 cheng2 zuo4	rumah bantalan
+直齿轮	zhi2 chi3 lun2	roda gigi lurus
+斜齿轮	xie2 chi3 lun2	roda gigi miring
+伞齿轮	san3 chi3 lun2	roda gigi payung
+人字齿轮	ren2 zi4 | chi3 lun2	roda gigi panah
+内齿轮	nei4 chi3 lun2	roda gigi dalam
+行星齿轮	xing2 xing1 | chi3 lun2	roda gigi planet
+蜗轮	wo1 lun2	roda cacing
+齿数	chi3 shu4	jumlah gigi
+齿距	chi3 ju4	jarak bagi gigi
+压力角	ya1 li4 jiao3	sudut tekan
+分度圆	fen1 du4 yuan2	lingkaran jarak bagi
+同步带	tong2 bu4 dai4	sabuk bergigi (timing belt)
+同步轮	tong2 bu4 lun2	puli sabuk bergigi
+万向节	wan4 xiang4 jie2	sambungan universal
+连杆	lian2 gan3	batang penghubung
+减速机	jian3 su4 ji1	pereduksi putaran (reducer)
+压缩弹簧	ya1 suo1 | tan2 huang2	pegas tekan
+拉伸弹簧	la1 shen1 | tan2 huang2	pegas tarik
+扭转弹簧	niu3 zhuan3 | tan2 huang2	pegas puntir
+板簧	ban3 huang2	pegas daun
+碟形弹簧	die2 xing2 | tan2 huang2	pegas cakram
+油封	you2 feng1	sil oli
+O形圈	O xing2 quan1	cincin O; ring O
+密封垫	mi4 feng1 dian4	gasket; paking
+轴套	zhou2 tao4	selongsong poros; bus (bushing)
+衬套	chen4 tao4	bus; bantalan selongsong (bushing)
+阶梯轴	jie1 ti1 zhou2	poros bertingkat
+轴肩	zhou2 jian1	bahu poros
+# Permesinan: bahan dan sifatnya
+碳素钢	tan4 su4 gang1	baja karbon
+低碳钢	di1 tan4 gang1	baja karbon rendah
+中碳钢	zhong1 tan4 gang1	baja karbon sedang
+高碳钢	gao1 tan4 gang1	baja karbon tinggi
+合金钢	he2 jin1 gang1	baja paduan
+工具钢	gong1 ju4 gang1	baja perkakas
+模具钢	mu2 ju4 gang1	baja cetakan (mold steel)
+轴承钢	zhou2 cheng2 gang1	baja bantalan
+弹簧钢	tan2 huang2 gang1	baja pegas
+耐热钢	nai4 re4 gang1	baja tahan panas
+镀锌钢	du4 xin1 gang1	baja galvanis
+灰铸铁	hui1 zhu4 tie3	besi cor kelabu
+球墨铸铁	qiu2 mo4 | zhu4 tie3	besi cor nodular
+铸钢	zhu4 gang1	baja cor
+镁合金	mei3 he2 jin1	paduan magnesium
+铜合金	tong2 he2 jin1	paduan tembaga
+铍铜	pi2 tong2	tembaga berilium
+工程塑料	gong1 cheng2 | su4 liao4	plastik teknik
+圆钢	yuan2 gang1	baja batang bulat
+方钢	fang1 gang1	baja batang persegi
+扁钢	bian3 gang1	besi pelat strip
+无缝钢管	wu2 feng4 | gang1 guan3	pipa baja tanpa sambungan (seamless)
+棒料	bang4 liao4	bahan batang
+板料	ban3 liao4	bahan pelat
+线材	xian4 cai2	bahan kawat
+抗拉强度	kang4 la1 | qiang2 du4	kekuatan tarik
+屈服强度	qu1 fu2 | qiang2 du4	kekuatan luluh
+抗压强度	kang4 ya1 | qiang2 du4	kekuatan tekan
+疲劳强度	pi2 lao2 | qiang2 du4	kekuatan lelah
+洛氏硬度	Luo4 shi4 | ying4 du4	kekerasan Rockwell
+布氏硬度	Bu4 shi4 | ying4 du4	kekerasan Brinell
+维氏硬度	Wei2 shi4 | ying4 du4	kekerasan Vickers
+脆性	cui4 xing4	kegetasan
+耐磨性	nai4 mo2 xing4	ketahanan aus
+耐腐蚀性	nai4 fu3 shi2 xing4	ketahanan korosi
+切削性	qie1 xiao1 xing4	kemudahan dipotong (machinability)
+弹性变形	tan2 xing4 | bian4 xing2	deformasi elastis
+塑性变形	su4 xing4 | bian4 xing2	deformasi plastis
+# Permesinan: perlakuan panas dan permukaan
+正火	zheng4 huo3	normalisasi (baja)
+调质	tiao2 zhi4	pengerasan lalu pemudaan baja (quench and temper)
+渗氮	shen4 dan4	nitridasi
+氮化	dan4 hua4	nitridasi
+表面淬火	biao3 mian4 | cui4 huo3	pengerasan permukaan
+高频淬火	gao1 pin2 | cui4 huo3	pengerasan induksi frekuensi tinggi
+时效处理	shi2 xiao4 | chu3 li3	perlakuan penuaan (aging)
+表面处理	biao3 mian4 | chu3 li3	perlakuan permukaan
+镀铬	du4 ge4	pelapisan krom
+镀镍	du4 nie4	pelapisan nikel
+热镀锌	re4 du4 xin1	galvanis celup panas
+阳极氧化	yang2 ji2 | yang3 hua4	anodisasi
+发黑	fa1 hei1	penghitaman baja (black oxide)
+发蓝	fa1 lan2	pembiruan baja
+喷丸	pen1 wan2	tembak bola baja (shot peening)
+喷塑	pen1 su4	cat bubuk (powder coating)
+酸洗	suan1 xi3	pembersihan dengan asam (pickling)
+除锈	chu2 xiu4	menghilangkan karat
+防锈油	fang2 xiu4 you2	oli antikarat
+# Permesinan: pengelasan
+电焊机	dian4 han4 ji1	mesin las listrik
+二氧化碳保护焊	er4 yang3 hua4 tan4 | bao3 hu4 han4	las CO2 (MIG/MAG)
+埋弧焊	mai2 hu2 han4	las busur rendam (SAW)
+激光焊	ji1 guang1 han4	las laser
+钎焊	qian1 han4	patri; brazing
+锡焊	xi1 han4	solder timah
+焊条	han4 tiao2	elektroda las
+焊剂	han4 ji4	fluks las
+焊缝	han4 feng4	kampuh las
+焊渣	han4 zha1	terak las
+焊接接头	han4 jie1 | jie1 tou2	sambungan las
+对接焊缝	dui4 jie1 | han4 feng4	kampuh las tumpul
+角焊缝	jiao3 | han4 feng4	kampuh las sudut
+焊透	han4 tou4	tembus las (penetrasi penuh)
+夹渣	jia1 zha1	terak terperangkap (cacat las)
+咬边	yao3 bian1	takik las (undercut)
+电焊工	dian4 han4 gong1	tukang las listrik
+电焊面罩	dian4 han4 | mian4 zhao4	topeng las
+焊接手套	han4 jie1 | shou3 tao4	sarung tangan las
+氧气瓶	yang3 qi4 ping2	tabung oksigen
+乙炔瓶	yi3 que1 ping2	tabung asetilena
+割炬	ge1 ju4	obor potong (blander)
+气割	qi4 ge1	potong gas (las potong)
+# Permesinan: pengecoran, tempa, dan pelat
+砂型铸造	sha1 xing2 | zhu4 zao4	cor pasir
+压铸	ya1 zhu4	cor tekan (die casting)
+精密铸造	jing1 mi4 | zhu4 zao4	cor presisi
+熔模铸造	rong2 mu2 | zhu4 zao4	cor lilin hilang (investment casting)
+砂型	sha1 xing2	cetakan pasir
+型芯	xing2 xin1	inti cetakan
+浇口	jiao1 kou3	saluran masuk (gate)
+冒口	mao4 kou3	penambah (riser)
+缩孔	suo1 kong3	rongga susut (cacat cor)
+砂眼	sha1 yan3	lubang pasir (cacat cor)
+自由锻	zi4 you2 duan4	tempa bebas
+模锻	mu2 duan4	tempa cetak (die forging)
+锻件	duan4 jian4	benda tempa
+锻锤	duan4 chui2	palu tempa mesin
+冲裁	chong4 cai2	pemotongan pelat dengan pres (blanking, punching)
+拉深	la1 shen1	tarik dalam (deep drawing)
+折弯	zhe2 wan1	menekuk pelat (bending)
+拉拔	la1 ba2	penarikan kawat atau batang (drawing)
+粉末冶金	fen3 mo4 | ye3 jin1	metalurgi serbuk
+增材制造	zeng1 cai2 | zhi4 zao4	manufaktur aditif (pencetakan 3D)
+# Permesinan: cetakan dan plastik
+注塑模具	zhu4 su4 | mu2 ju4	cetakan injeksi plastik
+冲压模具	chong4 ya1 | mu2 ju4	cetakan pres (stamping die)
+压铸模具	ya1 zhu4 | mu2 ju4	cetakan cor tekan
+吹塑	chui1 su4	cetak tiup plastik
+吸塑	xi1 su4	cetak vakum plastik
+型腔	xing2 qiang1	rongga cetakan (cavity)
+凸模	tu1 mu2	pons; punch
+凹模	ao1 mu2	matris; die
+上模	shang4 mu2	cetakan atas
+下模	xia4 mu2	cetakan bawah
+模架	mu2 jia4	rangka cetakan (mold base)
+导柱	dao3 zhu4	pilar penuntun
+导套	dao3 tao4	bus penuntun
+顶出	ding3 chu1	mengeluarkan benda dari cetakan (ejection)
+分型面	fen1 xing2 mian4	garis belah cetakan (parting line)
+合模	he2 mu2	menutup cetakan
+开模	kai1 mu2	membuka cetakan; membuat cetakan
+脱模	tuo1 mu2	melepaskan dari cetakan
+脱模剂	tuo1 mu2 ji4	pelumas cetakan (mold release)
+飞边	fei1 bian1	sirip sisa cetakan (flash)
+试模	shi4 mu2	uji coba cetakan
+浇注系统	jiao1 zhu4 | xi4 tong3	sistem saluran cor
+热流道	re4 liu2 dao4	saluran panas (hot runner)
+# Permesinan: hidrolik dan pneumatik
+液压系统	ye4 ya1 | xi4 tong3	sistem hidrolik
+气动系统	qi4 dong4 | xi4 tong3	sistem pneumatik
+液压缸	ye4 ya1 gang1	silinder hidrolik
+液压马达	ye4 ya1 | ma3 da2	motor hidrolik
+液压阀	ye4 ya1 fa2	katup hidrolik
+齿轮泵	chi3 lun2 beng4	pompa roda gigi
+叶片泵	ye4 pian4 beng4	pompa sudu
+柱塞泵	zhu4 sai1 beng4	pompa plunyer
+离心泵	li2 xin1 beng4	pompa sentrifugal
+活塞杆	huo2 sai1 gan3	batang piston
+活塞环	huo2 sai1 huan2	cincin piston; ring piston
+单向阀	dan1 xiang4 fa2	katup searah
+减压阀	jian3 ya1 fa2	katup pengurang tekanan
+蝶阀	die2 fa2	katup kupu-kupu
+截止阀	jie2 zhi3 fa2	katup globe; katup penutup
+压缩空气	ya1 suo1 | kong1 qi4	udara bertekanan
+气源	qi4 yuan2	sumber udara bertekanan
+快速接头	kuai4 su4 | jie1 tou2	sambungan cepat
+管接头	guan3 jie1 tou2	sambungan pipa
+弯头	wan1 tou2	siku pipa (elbow)
+油压	you2 ya1	tekanan oli
+蓄能器	xu4 neng2 qi4	akumulator hidrolik
+# Permesinan: listrik dan otomasi
+三相电机	san1 xiang4 | dian4 ji1	motor tiga fase
+异步电机	yi4 bu4 | dian4 ji1	motor asinkron; motor induksi
+配电箱	pei4 dian4 xiang1	panel listrik; kotak pembagi listrik
+热继电器	re4 ji4 dian4 qi4	relai beban lebih
+熔断器	rong2 duan4 qi4	sekering
+行程开关	xing2 cheng2 | kai1 guan1	sakelar batas (limit switch)
+接近开关	jie1 jin4 | kai1 guan1	sakelar jarak dekat (proximity)
+光电开关	guang1 dian4 | kai1 guan1	sakelar fotolistrik
+温度传感器	wen1 du4 | chuan2 gan3 qi4	sensor suhu
+压力传感器	ya1 li4 | chuan2 gan3 qi4	sensor tekanan
+位移传感器	wei4 yi2 | chuan2 gan3 qi4	sensor perpindahan
+光栅尺	guang1 shan1 chi3	skala linear optik
+接线图	jie1 xian4 tu2	diagram pengawatan
+电路图	dian4 lu4 tu2	diagram rangkaian listrik
+额定电压	e2 ding4 | dian4 ya1	tegangan nominal
+额定功率	e2 ding4 | gong1 lu:4	daya nominal
+额定电流	e2 ding4 | dian4 liu2	arus nominal
+三相电	san1 xiang4 dian4	listrik tiga fase
+兆欧表	zhao4 ou1 biao3	megger; pengukur tahanan isolasi
+钳形表	qian2 xing2 biao3	tang ampere
+自动化生产线	zi4 dong4 hua4 | sheng1 chan3 xian4	lini produksi otomatis
+工业机器人	gong1 ye4 | ji1 qi4 ren2	robot industri
+机械手	ji1 xie4 shou3	lengan robot; tangan mekanis
+输送机	shu1 song4 ji1	konveyor
+无人搬运车	wu2 ren2 | ban1 yun4 che1	kendaraan pengangkut otomatis (AGV)
+三维打印	san1 wei2 | da3 yin4	pencetakan 3D
+三维打印机	san1 wei2 | da3 yin4 ji1	printer 3D
+# Permesinan: alat tangan dan bengkel
+开口扳手	kai1 kou3 | ban1 shou3	kunci pas
+梅花扳手	mei2 hua1 | ban1 shou3	kunci ring
+棘轮扳手	ji2 lun2 | ban1 shou3	kunci ratchet
+扭力扳手	niu3 li4 | ban1 shou3	kunci momen; kunci torsi
+气动扳手	qi4 dong4 | ban1 shou3	kunci angin (impact wrench)
+一字螺丝刀	yi1 zi4 | luo2 si1 dao1	obeng minus
+电动螺丝刀	dian4 dong4 | luo2 si1 dao1	obeng listrik
+尖嘴钳	jian1 zui3 qian2	tang lancip
+斜口钳	xie2 kou3 qian2	tang potong
+剥线钳	bo1 xian4 qian2	tang kupas kabel
+橡胶锤	xiang4 jiao1 chui2	palu karet
+手电钻	shou3 dian4 zuan4	bor tangan listrik
+切割机	qie1 ge1 ji1	mesin potong
+吹风枪	chui1 feng1 qiang1	pistol angin
+黄油枪	huang2 you2 qiang1	pompa gemuk (grease gun)
+润滑脂	run4 hua2 zhi1	gemuk pelumas
+切削油	qie1 xiao1 you2	oli potong
+液压搬运车	ye4 ya1 | ban1 yun4 che1	dongkrak palet (hand pallet)
+工作灯	gong1 zuo4 deng1	lampu kerja
+工业吸尘器	gong1 ye4 | xi1 chen2 qi4	penyedot debu industri
+# Permesinan: produksi, mutu, perawatan, keselamatan
+机加工车间	ji1 jia1 gong1 | che1 jian1	bengkel pemesinan
+机修车间	ji1 xiu1 | che1 jian1	bengkel perbaikan mesin
+装配车间	zhuang1 pei4 | che1 jian1	ruang perakitan
+仓库管理	cang1 ku4 | guan3 li3	pengelolaan gudang
+标准件	biao1 zhun3 jian4	komponen standar
+易损件	yi4 sun3 jian4	suku cadang yang cepat aus
+小批量	xiao3 pi1 liang4	jumlah produksi kecil
+打样	da3 yang4	membuat contoh (sampel)
+良品率	liang2 pin3 lu:4	persentase barang baik (yield)
+不良品	bu4 liang2 pin3	barang cacat
+合格品	he2 ge2 pin3	barang lulus pemeriksaan
+质量控制	zhi4 liang4 | kong4 zhi4	pengendalian mutu (QC)
+质量检验	zhi4 liang4 | jian3 yan4	pemeriksaan mutu
+质检员	zhi4 jian3 yuan2	petugas pemeriksa mutu (QC)
+首检	shou3 jian3	pemeriksaan barang pertama
+全检	quan2 jian3	pemeriksaan menyeluruh
+重复定位精度	chong2 fu4 | ding4 wei4 | jing1 du4	ketelitian pengulangan posisi
+作业指导书	zuo4 ye4 | zhi3 dao3 shu1	instruksi kerja (IK)
+标准作业程序	biao1 zhun3 | zuo4 ye4 | cheng2 xu4	prosedur operasi standar (SOP)
+日常保养	ri4 chang2 | bao3 yang3	perawatan harian
+定期保养	ding4 qi1 | bao3 yang3	perawatan berkala
+预防性维护	yu4 fang2 xing4 | wei2 hu4	perawatan pencegahan
+故障排除	gu4 zhang4 | pai2 chu2	mengatasi gangguan (troubleshooting)
+震刀	zhen4 dao1	pahat bergetar (chatter)
+换油	huan4 you2	ganti oli
+拆装	chai1 zhuang1	membongkar dan memasang
+安全鞋	an1 quan2 xie2	sepatu keselamatan
+防护手套	fang2 hu4 | shou3 tao4	sarung tangan pelindung
+防尘口罩	fang2 chen2 | kou3 zhao4	masker debu
+安全生产	an1 quan2 | sheng1 chan3	keselamatan kerja dalam produksi
+安全操作	an1 quan2 | cao1 zuo4	pengoperasian yang aman
+个人防护用品	ge4 ren2 | fang2 hu4 | yong4 pin3	alat pelindung diri (APD)
+操作工	cao1 zuo4 gong1	operator mesin
+磨工	mo2 gong1	operator gerinda
+数控操作工	shu4 kong4 | cao1 zuo4 gong1	operator CNC
+机修工	ji1 xiu1 gong1	mekanik; tukang servis mesin
+模具工	mu2 ju4 gong1	pembuat cetakan
+机械工程师	ji1 xie4 | gong1 cheng2 shi1	insinyur mesin
+工艺工程师	gong1 yi4 | gong1 cheng2 shi1	insinyur proses
+质量工程师	zhi4 liang4 | gong1 cheng2 shi1	insinyur mutu
+车间主任	che1 jian1 | zhu3 ren4	kepala bengkel; kepala produksi
+班组长	ban1 zu3 zhang3	kepala regu
+学徒工	xue2 tu2 gong1	pekerja magang
+# Permesinan: ilmu mesin
+机械设计	ji1 xie4 | she4 ji4	perancangan mesin
+机械制图	ji1 xie4 | zhi4 tu2	gambar teknik mesin
+机械制造	ji1 xie4 | zhi4 zao4	pembuatan mesin; manufaktur
+材料力学	cai2 liao4 | li4 xue2	mekanika bahan; kekuatan bahan
+金属材料	jin1 shu3 | cai2 liao4	bahan logam
+弯矩	wan1 ju3	momen lentur
+摩擦系数	mo2 ca1 | xi4 shu4	koefisien gesek
+动载荷	dong4 zai4 he4	beban dinamis
+静载荷	jing4 zai4 he4	beban statis
+机械效率	ji1 xie4 | xiao4 lu:4	efisiensi mekanis
+有限元分析	you3 xian4 yuan2 | fen1 xi1	analisis elemen hingga (FEA)
+涡轮机	wo1 lun2 ji1	turbin
+水轮机	shui3 lun2 ji1	turbin air
+柴油发电机	chai2 you2 | fa1 dian4 ji1	genset diesel
+热交换器	re4 jiao1 huan4 qi4	penukar panas
+刹车片	sha1 che1 pian4	kampas rem
+缸体	gang1 ti3	blok silinder
+缸盖	gang1 gai4	kepala silinder
+涡轮增压器	wo1 lun2 | zeng1 ya1 qi4	turbocharger
+# Permesinan: bentuk benda kerja dan cacat
+通孔	tong1 kong3	lubang tembus
+沉孔	chen2 kong3	lubang benam (counterbore)
+螺纹孔	luo2 wen2 kong3	lubang berulir
+底孔	di3 kong3	lubang awal sebelum ditap
+孔距	kong3 ju4	jarak antarlubang
+中心距	zhong1 xin1 ju4	jarak antarsumbu
+凸台	tu1 tai2	tonjolan datar (boss)
+锥度	zhui1 du4	ketirusan
+外圆	wai4 yuan2	permukaan silinder luar
+内孔	nei4 kong3	lubang dalam
+表面质量	biao3 mian4 | zhi4 liang4	mutu permukaan
+精度等级	jing1 du4 | deng3 ji2	kelas ketelitian
+公差等级	gong1 cha1 | deng3 ji2	kelas toleransi
+刀痕	dao1 hen2	bekas pahat
+振纹	zhen4 wen2	bekas getaran pahat (chatter mark)
+崩刃	beng1 ren4	mata potong gompal
+粘刀	zhan1 dao1	tatal lengket di pahat
+断刀	duan4 dao1	pahat patah
+让刀	rang4 dao1	pahat melentur menjauh dari benda kerja
+切削热	qie1 xiao1 re4	panas pemotongan
+夹紧力	jia1 jin3 li4	gaya jepit
+拧松	ning3 song1	melonggarkan (baut)
+找正	zhao3 zheng4	menyetel posisi benda kerja agar lurus
+对中	dui4 zhong1	menyetel agar sepusat; meluruskan sumbu
+余料	yu2 liao4	sisa bahan
+# Permesinan: kerja harian di pabrik
+上料	shang4 liao4	memasukkan bahan ke mesin
+下料	xia4 liao4	memotong bahan sesuai ukuran; mengeluarkan bahan
+送料	song4 liao4	menyuplai bahan ke mesin
+送料机	song4 liao4 ji1	mesin penyuplai bahan (feeder)
+卸料	xie4 liao4	mengeluarkan bahan
+换模	huan4 mu2	mengganti cetakan
+首件检验	shou3 jian4 | jian3 yan4	pemeriksaan benda pertama
+巡检	xun2 jian3	pemeriksaan keliling
+点检表	dian3 jian3 biao3	daftar periksa alat
+上班打卡	shang4 ban1 | da3 ka3	absen masuk kerja
+工牌	gong1 pai2	kartu tanda pengenal karyawan
+工资条	gong1 zi1 tiao2	slip gaji
+上夜班	shang4 ye4 ban1	masuk giliran malam
+生产计划	sheng1 chan3 | ji4 hua4	rencana produksi
+生产任务	sheng1 chan3 | ren4 wu5	target kerja produksi
+生产效率	sheng1 chan3 | xiao4 lu:4	efisiensi produksi
+入库	ru4 ku4	memasukkan barang ke gudang
+出库	chu1 ku4	mengeluarkan barang dari gudang
+图号	tu2 hao4	nomor gambar
+看图纸	kan4 | tu2 zhi3	membaca gambar teknik
+现场管理	xian4 chang3 | guan3 li3	pengelolaan tempat kerja
+精益生产	jing1 yi4 | sheng1 chan3	produksi ramping (lean)
+持续改进	chi2 xu4 | gai3 jin4	perbaikan berkelanjutan (kaizen)
+安全培训	an1 quan2 | pei2 xun4	pelatihan keselamatan
+安全通道	an1 quan2 | tong1 dao4	jalur aman; jalur evakuasi
+严禁烟火	yan2 jin4 | yan1 huo3	dilarang merokok dan menyalakan api
+高压危险	gao1 ya1 | wei1 xian3	awas tegangan tinggi
+当心触电	dang1 xin1 | chu4 dian4	awas sengatan listrik
+当心机械伤人	dang1 xin1 | ji1 xie4 | shang1 ren2	awas cedera karena mesin
+必须戴安全帽	bi4 xu1 | dai4 | an1 quan2 mao4	wajib memakai helm
+禁止触摸	jin4 zhi3 | chu4 mo1	dilarang menyentuh
+# Permesinan: elektronik dan robot
+电路板	dian4 lu4 ban3	papan sirkuit (PCB)
+贴片机	tie1 pian4 ji1	mesin pemasang komponen (SMT)
+回流焊	hui2 liu2 han4	solder reflow
+波峰焊	bo1 feng1 han4	solder gelombang
+稳压器	wen3 ya1 qi4	penstabil tegangan (stabilizer)
+示教器	shi4 jiao1 qi4	pengendali genggam robot (teach pendant)
+示教编程	shi4 jiao1 | bian1 cheng2	pemrograman robot dengan peragaan
+六轴机器人	liu4 zhou2 | ji1 qi4 ren2	robot enam sumbu
+协作机器人	xie2 zuo4 | ji1 qi4 ren2	robot kolaboratif (cobot)
+焊接机器人	han4 jie1 | ji1 qi4 ren2	robot las
+视觉检测	shi4 jue2 | jian3 ce4	pemeriksaan dengan kamera
+# Laboratorium: ruang dan perabot
+化学实验室	hua4 xue2 | shi2 yan4 shi4	laboratorium kimia
+生物实验室	sheng1 wu4 | shi2 yan4 shi4	laboratorium biologi
+微生物实验室	wei1 sheng1 wu4 | shi2 yan4 shi4	laboratorium mikrobiologi
+物理实验室	wu4 li3 | shi2 yan4 shi4	laboratorium fisika
+无菌室	wu2 jun1 shi4	ruang steril
+洁净室	jie2 jing4 shi4	ruang bersih (cleanroom)
+实验台	shi2 yan4 tai2	meja laboratorium
+通风柜	tong1 feng1 gui4	lemari asam
+超净工作台	chao1 jing4 | gong1 zuo4 tai2	meja kerja steril (laminar air flow)
+药品柜	yao4 pin3 gui4	lemari bahan kimia; lemari obat
+紧急喷淋	jin3 ji2 | pen1 lin2	pancuran darurat
+废液桶	fei4 ye4 tong3	jeriken limbah cair
+一次性手套	yi1 ci4 xing4 | shou3 tao4	sarung tangan sekali pakai
+乳胶手套	ru3 jiao1 | shou3 tao4	sarung tangan lateks
+# Laboratorium: alat gelas dan alat kecil
+玻璃仪器	bo1 li5 | yi2 qi4	alat gelas laboratorium
+玻璃器皿	bo1 li5 | qi4 min3	peralatan gelas
+圆底烧瓶	yuan2 di3 | shao1 ping2	labu alas bulat
+平底烧瓶	ping2 di3 | shao1 ping2	labu alas datar
+三口烧瓶	san1 kou3 | shao1 ping2	labu leher tiga
+蒸馏烧瓶	zheng1 liu2 | shao1 ping2	labu distilasi
+碘量瓶	dian3 liang4 ping2	labu iod (Erlenmeyer bertutup)
+酸式滴定管	suan1 shi4 | di1 ding4 guan3	buret asam
+碱式滴定管	jian3 shi4 | di1 ding4 guan3	buret basa
+滴定管夹	di1 ding4 guan3 | jia1	klem buret
+刻度移液管	ke4 du4 | yi2 ye4 guan3	pipet ukur
+移液枪	yi2 ye4 qiang1	mikropipet
+枪头	qiang1 tou2	tip mikropipet; ujung pipet
+胶头滴管	jiao1 tou2 | di1 guan3	pipet tetes karet
+洗耳球	xi3 er3 qiu2	bola isap (untuk pipet)
+分液漏斗	fen1 ye4 | lou4 dou3	corong pisah
+布氏漏斗	Bu4 shi4 | lou4 dou3	corong Buchner
+滴液漏斗	di1 ye4 | lou4 dou3	corong tetes
+抽滤瓶	chou1 lu:4 ping2	labu isap; labu Buchner
+冷凝管	leng3 ning2 guan3	kondensor (pendingin kaca)
+干燥器	gan1 zao4 qi4	desikator
+称量瓶	cheng1 liang2 ping2	botol timbang
+称量纸	cheng1 liang2 zhi3	kertas timbang
+表面皿	biao3 mian4 min3	kaca arloji
+坩埚钳	gan1 guo1 qian2	penjepit krus
+研杵	yan2 chu3	alu; penumbuk
+搅拌棒	jiao3 ban4 bang4	batang pengaduk
+磁力搅拌子	ci2 li4 | jiao3 ban4 zi3	batang pengaduk magnet (stir bar)
+药匙	yao4 chi2	sendok bahan kimia; spatula
+试剂瓶	shi4 ji4 ping2	botol reagen
+棕色瓶	zong1 se4 ping2	botol gelap (cokelat)
+广口瓶	guang3 kou3 ping2	botol bermulut lebar
+细口瓶	xi4 kou3 ping2	botol bermulut sempit
+橡胶塞	xiang4 jiao1 sai1	sumbat karet
+玻璃塞	bo1 li5 sai1	sumbat kaca
+橡胶管	xiang4 jiao1 guan3	selang karet
+毛细管	mao2 xi4 guan3	pipa kapiler
+比色管	bi3 se4 guan3	tabung Nessler; tabung pembanding warna
+比色皿	bi3 se4 min3	kuvet
+冻存管	dong4 cun2 guan3	tabung simpan beku (cryotube)
+采血管	cai3 xue4 guan3	tabung pengambil darah
+样品瓶	yang4 pin3 ping2	vial sampel
+接种环	jie1 zhong4 huan2	ose; jarum ose
+铁圈	tie3 quan1	ring penyangga statif
+石棉网	shi2 mian2 wang3	kasa asbes
+定量滤纸	ding4 liang4 | lu:4 zhi3	kertas saring kuantitatif
+滤膜	lu:4 mo2	membran saring
+微孔滤膜	wei1 kong3 | lu:4 mo2	membran saring berpori mikro
+试管刷	shi4 guan3 shua1	sikat tabung reaksi
+一次性注射器	yi1 ci4 xing4 | zhu4 she4 qi4	alat suntik sekali pakai
+# Laboratorium: alat dan mesin
+实验仪器	shi2 yan4 | yi2 qi4	alat laboratorium
+分析天平	fen1 xi1 | tian1 ping2	neraca analitik
+托盘天平	tuo1 pan2 | tian1 ping2	neraca dua piringan
+干燥箱	gan1 zao4 xiang1	oven pengering
+马弗炉	ma3 fu2 lu2	tanur (muffle furnace)
+油浴	you2 yu4	penangas minyak
+恒温水浴	heng2 wen1 | shui3 yu4	penangas air suhu tetap
+加热板	jia1 re4 ban3	pelat pemanas (hot plate)
+加热套	jia1 re4 tao4	mantel pemanas
+磁力搅拌器	ci2 li4 | jiao3 ban4 qi4	pengaduk magnetik
+涡旋混合器	wo1 xuan2 | hun4 he2 qi4	pengaduk vorteks
+超声波清洗机	chao1 sheng1 bo1 | qing1 xi3 ji1	pembersih ultrasonik
+旋转蒸发仪	xuan2 zhuan3 | zheng1 fa1 yi2	penguap putar (rotary evaporator)
+真空干燥箱	zhen1 kong1 | gan1 zao4 xiang1	oven vakum
+灭菌器	mie4 jun1 qi4	alat sterilisasi
+培养箱	pei2 yang3 xiang1	inkubator (biakan)
+恒温培养箱	heng2 wen1 | pei2 yang3 xiang1	inkubator suhu tetap
+摇床	yao2 chuang2	inkubator goyang; pengocok
+扫描电镜	sao3 miao2 | dian4 jing4	mikroskop elektron payar (SEM)
+透射电镜	tou4 she4 | dian4 jing4	mikroskop elektron transmisi (TEM)
+载物台	zai4 wu4 tai2	meja preparat
+电导率仪	dian4 dao3 lu:4 yi2	alat ukur daya hantar listrik (konduktometer)
+紫外可见分光光度计	zi3 wai4 | ke3 jian4 | fen1 guang1 | guang1 du4 ji4	spektrofotometer UV-Vis
+原子吸收光谱仪	yuan2 zi3 | xi1 shou1 | guang1 pu3 yi2	spektrometer serapan atom (AAS)
+红外光谱仪	hong2 wai4 | guang1 pu3 yi2	spektrometer inframerah (FTIR)
+核磁共振仪	he2 ci2 | gong4 zhen4 yi2	spektrometer NMR
+气相色谱仪	qi4 xiang4 | se4 pu3 yi2	kromatograf gas (GC)
+液相色谱仪	ye4 xiang4 | se4 pu3 yi2	kromatograf cair (LC)
+高效液相色谱	gao1 xiao4 | ye4 xiang4 | se4 pu3	kromatografi cair kinerja tinggi (HPLC)
+色谱柱	se4 pu3 zhu4	kolom kromatografi
+进样器	jin4 yang4 qi4	injektor sampel; autosampler
+自动滴定仪	zi4 dong4 | di1 ding4 yi2	titrator otomatis
+折光仪	zhe2 guang1 yi2	refraktometer
+旋光仪	xuan2 guang1 yi2	polarimeter
+浊度计	zhuo2 du4 ji4	turbidimeter; pengukur kekeruhan
+黏度计	nian2 du4 ji4	viskometer
+比重计	bi3 zhong4 ji4	hidrometer; pengukur berat jenis
+熔点仪	rong2 dian3 yi2	alat ukur titik leleh
+水分测定仪	shui3 fen4 | ce4 ding4 yi2	alat ukur kadar air
+热重分析仪	re4 zhong4 | fen1 xi1 yi2	alat analisis termogravimetri (TGA)
+纯水机	chun2 shui3 ji1	mesin air murni
+蒸馏水器	zheng1 liu2 shui3 qi4	alat pembuat akuades
+超低温冰箱	chao1 di1 wen1 | bing1 xiang1	lemari beku suhu sangat rendah (-80 °C)
+液氮罐	ye4 dan4 guan4	tangki nitrogen cair
+减压器	jian3 ya1 qi4	regulator gas
+温湿度计	wen1 shi1 du4 ji4	termohigrometer
+酶标仪	mei2 biao1 yi2	pembaca pelat mikro (ELISA reader)
+聚合酶链式反应仪	ju4 he2 mei2 lian4 shi4 | fan3 ying4 yi2	mesin PCR
+电泳仪	dian4 yong3 yi2	alat elektroforesis
+血球计数器	xue4 qiu2 | ji4 shu4 qi4	penghitung sel darah
+菌落计数器	jun1 luo4 | ji4 shu4 qi4	penghitung koloni
+# Laboratorium: teknik dan pengerjaan
+量取	liang2 qu3	mengambil dengan takaran tertentu
+移液	yi2 ye4	memindahkan cairan dengan pipet
+抽滤	chou1 lu:4	penyaringan vakum
+离心分离	li2 xin1 | fen1 li2	pemisahan dengan sentrifus
+分液	fen1 ye4	memisahkan dua cairan yang tidak bercampur
+减压蒸馏	jian3 ya1 | zheng1 liu2	distilasi tekanan rendah; distilasi vakum
+灰化	hui1 hua4	pengabuan
+酸碱滴定	suan1 jian3 | di1 ding4	titrasi asam basa
+氧化还原滴定	yang3 hua4 | huan2 yuan2 | di1 ding4	titrasi redoks
+络合滴定	luo4 he2 | di1 ding4	titrasi kompleksometri
+沉淀滴定	chen2 dian4 | di1 ding4	titrasi pengendapan
+滴定终点	di1 ding4 | zhong1 dian3	titik akhir titrasi
+定容	ding4 rong2	menepatkan volume sampai tanda batas
+润洗	run4 xi3	membilas dengan larutan yang akan dipakai
+制样	zhi4 yang4	menyiapkan sampel	製樣
+前处理	qian2 chu3 li3	perlakuan awal sampel
+平行试验	ping2 xing2 | shi4 yan4	uji ulangan; uji duplo
+革兰氏染色	Ge2 lan2 shi4 | ran3 se4	pewarnaan Gram
+色谱法	se4 pu3 fa3	kromatografi
+薄层色谱	bao2 ceng2 | se4 pu3	kromatografi lapis tipis (KLT)
+柱色谱	zhu4 | se4 pu3	kromatografi kolom
+气相色谱	qi4 xiang4 | se4 pu3	kromatografi gas
+液相色谱	ye4 xiang4 | se4 pu3	kromatografi cair
+仪器分析	yi2 qi4 | fen1 xi1	analisis instrumental
+重量分析	zhong4 liang4 | fen1 xi1	gravimetri; analisis berat
+比色法	bi3 se4 fa3	kolorimetri
+# Laboratorium: larutan dan besaran
+水溶液	shui3 rong2 ye4	larutan dalam air
+饱和溶液	bao3 he2 | rong2 ye4	larutan jenuh
+缓冲液	huan3 chong1 ye4	larutan penyangga; bufer
+缓冲溶液	huan3 chong1 | rong2 ye4	larutan penyangga; bufer
+母液	mu3 ye4	larutan induk
+滤渣	lu:4 zha1	residu saringan
+上清液	shang4 qing1 ye4	supernatan
+悬浊液	xuan2 zhuo2 ye4	suspensi
+乳浊液	ru3 zhuo2 ye4	emulsi
+纯净物	chun2 jing4 wu4	zat murni
+摩尔浓度	mo2 er3 | nong2 du4	molaritas; konsentrasi molar
+质量分数	zhi4 liang4 | fen1 shu4	fraksi massa; persen massa
+体积分数	ti3 ji1 | fen1 shu4	fraksi volume; persen volume
+摩尔质量	mo2 er3 | zhi4 liang4	massa molar
+相对分子质量	xiang1 dui4 | fen1 zi3 | zhi4 liang4	massa molekul relatif
+相对原子质量	xiang1 dui4 | yuan2 zi3 | zhi4 liang4	massa atom relatif
+酸碱度	suan1 jian3 du4	derajat keasaman (pH)
+酸度	suan1 du4	keasaman
+粘度	nian2 du4	kekentalan; viskositas
+含水量	han2 shui3 liang4	kadar air
+绝对误差	jue2 dui4 | wu4 cha1	galat mutlak
+相对误差	xiang1 dui4 | wu4 cha1	galat relatif
+系统误差	xi4 tong3 | wu4 cha1	galat sistematis
+偶然误差	ou3 ran2 | wu4 cha1	galat acak
+准确度	zhun3 que4 du4	ketepatan; akurasi
+精密度	jing1 mi4 du4	ketelitian; presisi
+检出限	jian3 chu1 xian4	batas deteksi
+相对标准偏差	xiang1 dui4 | biao1 zhun3 | pian1 cha1	simpangan baku relatif (RSD)
+回收率	hui2 shou1 lu:4	persen perolehan kembali; tingkat daur ulang
+# Laboratorium: kimia dasar
+反应物	fan3 ying4 wu4	pereaksi; zat yang bereaksi
+生成物	sheng1 cheng2 wu4	hasil reaksi
+甲基橙	jia3 ji1 cheng2	metil jingga
+甲基红	jia3 ji1 hong2	metil merah
+溴百里酚蓝	xiu4 bai3 li3 fen1 lan2	bromtimol biru
+淀粉溶液	dian4 fen3 | rong2 ye4	larutan kanji
+氧化反应	yang3 hua4 | fan3 ying4	reaksi oksidasi
+还原反应	huan2 yuan2 | fan3 ying4	reaksi reduksi
+氧化还原反应	yang3 hua4 | huan2 yuan2 | fan3 ying4	reaksi redoks
+中和反应	zhong1 he2 | fan3 ying4	reaksi netralisasi
+置换反应	zhi4 huan4 | fan3 ying4	reaksi pendesakan (penggantian tunggal)
+分解反应	fen1 jie3 | fan3 ying4	reaksi penguraian
+化合反应	hua4 he2 | fan3 ying4	reaksi penggabungan
+可逆反应	ke3 ni4 | fan3 ying4	reaksi bolak-balik; reaksi reversibel
+吸热反应	xi1 re4 | fan3 ying4	reaksi endoterm
+酯化反应	zhi3 hua4 | fan3 ying4	esterifikasi
+化学平衡	hua4 xue2 | ping2 heng2	kesetimbangan kimia
+反应速率	fan3 ying4 | su4 lu:4	laju reaksi
+# Laboratorium: bahan kimia
+化学试剂	hua4 xue2 | shi4 ji4	reagen kimia; pereaksi kimia
+分析纯	fen1 xi1 chun2	mutu pro analisis (p.a.)
+化学纯	hua4 xue2 chun2	mutu kimia murni
+超纯水	chao1 chun2 shui3	air ultramurni
+浓硫酸	nong2 liu2 suan1	asam sulfat pekat
+稀硫酸	xi1 liu2 suan1	asam sulfat encer
+高氯酸	gao1 lu:4 suan1	asam perklorat
+氯化铁	lu:4 hua4 tie3	besi(III) klorida
+氯化钡	lu:4 hua4 bei4	barium klorida
+硫酸亚铁	liu2 suan1 ya4 tie3	besi(II) sulfat
+重铬酸钾	chong2 ge4 suan1 jia3	kalium dikromat
+次氯酸钠	ci4 lu:4 suan1 na4	natrium hipoklorit; pemutih
+醋酸钠	cu4 suan1 na4	natrium asetat
+磷酸氢二钠	lin2 suan1 qing1 er4 na4	dinatrium hidrogen fosfat
+磷酸二氢钾	lin2 suan1 er4 qing1 jia3	kalium dihidrogen fosfat
+邻苯二甲酸氢钾	lin2 ben3 er4 jia3 suan1 qing1 jia3	kalium hidrogen ftalat (KHP)
+乙二胺四乙酸	yi3 er4 an4 si4 yi3 suan1	asam etilendiamintetraasetat (EDTA)
+氧化铁	yang3 hua4 tie3	besi(III) oksida
+无水乙醇	wu2 shui3 | yi3 chun2	etanol absolut
+正丁醇	zheng4 ding1 chun2	n-butanol
+乙酸乙酯	yi3 suan1 yi3 zhi3	etil asetat
+正己烷	zheng4 ji3 wan2	n-heksana
+环己烷	huan2 ji3 wan2	sikloheksana
+乙腈	yi3 jing1	asetonitril
+二甲基亚砜	er4 jia3 ji1 ya4 feng1	dimetil sulfoksida (DMSO)
+氩气	ya4 qi4	gas argon
+# Laboratorium: biologi dan medis
+金黄色葡萄球菌	jin1 huang2 se4 | pu2 tao5 | qiu2 jun1	Staphylococcus aureus
+血样	xue4 yang4	sampel darah
+血糖仪	xue4 tang2 yi2	alat ukur gula darah
+化验单	hua4 yan4 dan1	lembar hasil laboratorium
+化验员	hua4 yan4 yuan2	petugas laboratorium; analis
+检测报告	jian3 ce4 | bao4 gao4	laporan pengujian
+核酸检测	he2 suan1 | jian3 ce4	tes PCR; tes asam nukleat
+# Laboratorium: catatan, mutu, keselamatan
+实验记录	shi2 yan4 | ji4 lu4	catatan percobaan
+实验数据	shi2 yan4 | shu4 ju4	data percobaan
+实验步骤	shi2 yan4 | bu4 zhou4	langkah percobaan
+实验方法	shi2 yan4 | fang1 fa3	metode percobaan
+实验结果	shi2 yan4 | jie2 guo3	hasil percobaan
+实验目的	shi2 yan4 | mu4 di4	tujuan percobaan
+实验原理	shi2 yan4 | yuan2 li3	prinsip percobaan
+实验员	shi2 yan4 yuan2	laboran; petugas percobaan
+实验室安全	shi2 yan4 shi4 | an1 quan2	keselamatan laboratorium
+安全数据表	an1 quan2 | shu4 ju4 biao3	lembar data keselamatan (SDS)
+化学灼伤	hua4 xue2 | zhuo2 shang1	luka bakar kimia
+危险化学品	wei1 xian3 | hua4 xue2 pin3	bahan kimia berbahaya
+废弃物	fei4 qi4 wu4	limbah
+生产日期	sheng1 chan3 | ri4 qi1	tanggal produksi
+质量标准	zhi4 liang4 | biao1 zhun3	standar mutu
+实验室认可	shi2 yan4 shi4 | ren4 ke3	akreditasi laboratorium
+# Laboratorium: menyiapkan dan mengamati
+配制溶液	pei4 zhi4 | rong2 ye4	membuat larutan
+储备液	chu3 bei4 ye4	larutan stok
+工作液	gong1 zuo4 ye4	larutan kerja
+稀释倍数	xi1 shi4 | bei4 shu4	faktor pengenceran
+百分浓度	bai3 fen1 | nong2 du4	konsentrasi persen
+当量浓度	dang1 liang4 | nong2 du4	normalitas
+混匀	hun4 yun2	mencampur sampai rata
+静置	jing4 zhi4	mendiamkan (larutan)
+絮凝	xu4 ning2	flokulasi; penggumpalan halus
+絮凝剂	xu4 ning2 ji4	flokulan
+结块	jie2 kuai4	menggumpal; mengeras jadi bongkahan
+避光	bi4 guang1	terlindung dari cahaya
+避光保存	bi4 guang1 | bao3 cun2	simpan terlindung dari cahaya
+密封保存	mi4 feng1 | bao3 cun2	simpan tertutup rapat
+低温保存	di1 wen1 | bao3 cun2	simpan pada suhu rendah
+常温保存	chang2 wen1 | bao3 cun2	simpan pada suhu ruang
+冻干机	dong4 gan1 ji1	pengering beku (freeze dryer)
+研碎	yan2 sui4	menumbuk sampai halus
+筛网	shai1 wang3	kain ayakan; kasa saring
+粒度	li4 du4	ukuran butiran
+凹液面	ao1 ye4 mian4	meniskus cekung
+刻度线	ke4 du4 xian4	garis tanda ukur; tanda batas
+恒重	heng2 zhong4	bobot tetap
+称样	cheng1 yang4	menimbang sampel
+取样量	qu3 yang4 liang4	banyaknya sampel yang diambil
+# Laboratorium: contoh uji dan pengendalian mutu
+水样	shui3 yang4	contoh air
+土样	tu3 yang4	contoh tanah
+待测样品	dai4 ce4 | yang4 pin3	sampel yang akan diuji
+样品编号	yang4 pin3 | bian1 hao4	nomor sampel
+平行样	ping2 xing2 yang4	sampel duplo
+空白样	kong4 bai2 yang4	sampel blanko
+质控样	zhi4 kong4 yang4	sampel kontrol mutu
+标准品	biao1 zhun3 pin3	bahan standar; standar pembanding
+标准物质	biao1 zhun3 | wu4 zhi4	bahan acuan bersertifikat
+对照品	dui4 zhao4 pin3	bahan pembanding
+内标	nei4 biao1	standar internal
+外标法	wai4 biao1 fa3	metode standar eksternal
+加标回收	jia1 biao1 | hui2 shou1	uji perolehan kembali dengan penambahan standar (spike)
+定量限	ding4 liang4 xian4	batas kuantitasi
+线性范围	xian4 xing4 | fan4 wei2	rentang linear
+相关系数	xiang1 guan1 | xi4 shu4	koefisien korelasi
+再现性	zai4 xian4 xing4	ketertiruan (reproducibility)
+不确定度	bu4 que4 ding4 du4	ketidakpastian pengukuran
+校准证书	jiao4 zhun3 | zheng4 shu1	sertifikat kalibrasi
+仪器校准	yi2 qi4 | jiao4 zhun3	kalibrasi alat
+原始记录	yuan2 shi3 | ji4 lu4	catatan asli; data mentah
+检验报告	jian3 yan4 | bao4 gao4	laporan hasil pemeriksaan
+检验员	jian3 yan4 yuan2	petugas pemeriksa
+复检	fu4 jian3	memeriksa ulang; uji ulang	複檢
+合格率	he2 ge2 lu:4	persentase lulus
+国家标准	guo2 jia1 | biao1 zhun3	standar nasional (Tiongkok: GB)
+国际标准	guo2 ji4 | biao1 zhun3	standar internasional
+行业标准	hang2 ye4 | biao1 zhun3	standar industri
+操作步骤	cao1 zuo4 | bu4 zhou4	langkah kerja
+注意事项	zhu4 yi4 | shi4 xiang4	hal yang perlu diperhatikan
+# Laboratorium: kromatografi dan instrumen
+色谱图	se4 pu3 tu2	kromatogram
+峰面积	feng1 | mian4 ji1	luas puncak
+峰高	feng1 gao1	tinggi puncak
+保留时间	bao3 liu2 | shi2 jian1	waktu retensi
+流动相	liu2 dong4 xiang4	fase gerak
+固定相	gu4 ding4 xiang4	fase diam
+进样	jin4 yang4	menyuntikkan sampel ke alat
+进样量	jin4 yang4 liang4	volume injeksi
+柱温	zhu4 wen1	suhu kolom
+载气	zai4 qi4	gas pembawa
+气质联用仪	qi4 zhi4 | lian2 yong4 yi2	GC-MS (kromatografi gas dan spektrometer massa)
+液质联用仪	ye4 zhi4 | lian2 yong4 yi2	LC-MS (kromatografi cair dan spektrometer massa)
+离子色谱仪	li2 zi3 | se4 pu3 yi2	kromatograf ion
+元素分析仪	yuan2 su4 | fen1 xi1 yi2	alat analisis unsur
+火焰光度计	huo3 yan4 | guang1 du4 ji4	fotometer nyala
+石墨炉	shi2 mo4 lu2	tungku grafit
+电感耦合等离子体	dian4 gan3 | ou3 he2 | deng3 li2 zi3 ti3	plasma gandeng induktif (ICP)
+X射线衍射仪	X she4 xian4 | yan3 she4 yi2	difraktometer sinar-X (XRD)
+X射线荧光光谱仪	X she4 xian4 | ying2 guang1 | guang1 pu3 yi2	spektrometer fluoresensi sinar-X (XRF)
+差示扫描量热仪	cha1 shi4 | sao3 miao2 | liang2 re4 yi2	kalorimeter pemindai diferensial (DSC)
+激光粒度仪	ji1 guang1 | li4 du4 yi2	alat ukur ukuran partikel dengan laser
+凯氏定氮仪	Kai3 shi4 | ding4 dan4 yi2	alat Kjeldahl (penentu nitrogen)
+索氏提取器	Suo3 shi4 | ti2 qu3 qi4	alat Soxhlet
+卡尔费休水分仪	Ka3 er3 | Fei4 xiu1 | shui3 fen4 yi2	alat ukur kadar air Karl Fischer
+微波消解仪	wei1 bo1 | xiao1 jie3 yi2	alat destruksi gelombang mikro
+电热板	dian4 re4 ban3	pelat pemanas listrik
+酒精喷灯	jiu3 jing1 | pen1 deng1	pembakar spiritus semprot
+恒温箱	heng2 wen1 xiang1	kotak suhu tetap; inkubator
+生化培养箱	sheng1 hua4 | pei2 yang3 xiang1	inkubator biokimia
+二氧化碳培养箱	er4 yang3 hua4 tan4 | pei2 yang3 xiang1	inkubator CO2
+高速离心机	gao1 su4 | li2 xin1 ji1	sentrifus kecepatan tinggi
+冷冻离心机	leng3 dong4 | li2 xin1 ji1	sentrifus berpendingin
+均质器	jun1 zhi4 qi4	homogenizer; penyeragam
+蠕动泵	ru2 dong4 beng4	pompa peristaltik
+信号发生器	xin4 hao4 | fa1 sheng1 qi4	pembangkit sinyal
+直流电源	zhi2 liu2 | dian4 yuan2	catu daya DC
+稳压电源	wen3 ya1 | dian4 yuan2	catu daya stabil
+欧姆表	ou1 mu3 biao3	ohmmeter
+# Laboratorium: mutu air, pangan, lingkungan
+水质分析	shui3 zhi4 | fen1 xi1	analisis mutu air
+溶解氧	rong2 jie3 yang3	oksigen terlarut (DO)
+总溶解固体	zong3 | rong2 jie3 | gu4 ti3	padatan terlarut total (TDS)
+氨氮	an1 dan4	nitrogen amonia
+总氮	zong3 dan4	nitrogen total
+总磷	zong3 lin2	fosfor total
+余氯	yu2 lu:4	sisa klorin
+水硬度	shui3 | ying4 du4	kesadahan air
+菌落总数	jun1 luo4 | zong3 shu4	angka lempeng total (jumlah koloni)
+大肠菌群	da4 chang2 | jun1 qun2	bakteri koliform
+灰分	hui1 fen4	kadar abu
+粗蛋白	cu1 | dan4 bai2	protein kasar
+粗脂肪	cu1 | zhi1 fang2	lemak kasar
+粗纤维	cu1 | xian1 wei2	serat kasar
+酸价	suan1 jia4	bilangan asam
+过氧化值	guo4 yang3 hua4 zhi2	bilangan peroksida
+皂化值	zao4 hua4 zhi2	bilangan penyabunan
+碘值	dian3 zhi2	bilangan iod
+食品添加剂	shi2 pin3 | tian1 jia1 ji4	bahan tambahan pangan
+农药残留	nong2 yao4 | can2 liu2	residu pestisida
+挥发性有机物	hui1 fa1 xing4 | you3 ji1 wu4	senyawa organik mudah menguap (VOC)
+废水处理	fei4 shui3 | chu3 li3	pengolahan air limbah
+# Laboratorium: medis
+肌酐	ji1 gan1	kreatinin
+肝功能	gan1 gong1 neng2	fungsi hati
+尿常规	niao4 | chang2 gui1	pemeriksaan urine rutin
+大便常规	da4 bian4 | chang2 gui1	pemeriksaan feses rutin
+采血	cai3 xue4	mengambil darah
+采血针	cai3 xue4 zhen1	jarum pengambil darah; lanset
+止血带	zhi3 xue4 dai4	turniket; tali pembendung darah
+酒精棉	jiu3 jing1 mian2	kapas alkohol
+药敏试验	yao4 min3 | shi4 yan4	uji kepekaan antibiotik
+痰培养	tan2 | pei2 yang3	kultur dahak
+咽拭子	yan1 shi4 zi5	usap tenggorok (swab)
+鼻拭子	bi2 shi4 zi5	usap hidung (swab)
+试剂盒	shi4 ji4 he2	kit reagen; alat tes cepat
+抗原检测	kang4 yuan2 | jian3 ce4	tes antigen
+检验科	jian3 yan4 ke1	bagian laboratorium rumah sakit

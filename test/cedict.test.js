@@ -11,6 +11,11 @@ test('pinyinWord: tone marks, one word, apostrophes, erhua, names', () => {
   assert.equal(pinyinWord('nu:3 er2'), "nǚ'ér");
   assert.equal(pinyinWord('Zhong1 guo2 Gong4 chan3 dang3'), 'Zhōngguó Gòngchǎndǎng');
   assert.equal(pinyinWord('ma5'), 'ma');
+  assert.equal(pinyinWord('ji3 dian3 | le5'), 'jǐdiǎn le', '"|" is a space between the words of a phrase');
+  assert.equal(pinyinWord('wo3 | ai4 | ni3'), 'wǒ ài nǐ', 'and needs no apostrophe');
+  assert.equal(pinyinWord('T xing2 cao2'), 'T xíngcáo');
+  assert.equal(pinyinWord('ka3 la1 O K'), 'kǎlā OK');
+  assert.equal(pinyinWord('san1 D da3 yin4'), 'sān D dǎyìn');
 });
 
 test('plainDefs: cross references and measure words read plainly', () => {

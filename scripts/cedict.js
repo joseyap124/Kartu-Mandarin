@@ -1,19 +1,21 @@
 // Builds web/cedict.txt: the full dictionary for the Cari screen, so words outside the HSK list can
 // be found too. Meanings in Indonesian from CC-CIDICT, corrected by scripts/cedict-fix.tsv; a word
 // CC-CIDICT lacks gets the translation in scripts/cedict-id.tsv, or else keeps its English meaning
-// from CC-CEDICT and is marked "en".
+// from CC-CEDICT and is marked "en". scripts/cedict-tambah.tsv holds what neither has: everyday
+// phrases, machining and laboratory terms.
 //   node scripts/cedict.js <cedict.json> <jieba.dict.utf8> <cidict_ts.u8>
 // cedict.json comes from the npm package cedict-json; jieba.dict.utf8 (word frequencies, MIT) from
 // the npm package nodejieba (submodules/cppjieba/dict); cidict_ts.u8 from https://cidict.org/ (an
 // archive copy is at github.com/cloned-doy/cc-cidict). The frequencies only set the order of the
 // lines, most common word first, which the app uses to rank results; they are not shipped.
 // One entry per line: simplified \t traditional (empty when the same) \t pinyin with tone numbers
-// \t meanings joined by " / " [\t "en" when the meanings are English, "xk" when translated for this app]. Entries that are only a
-// variant spelling of another are left out.
+// \t meanings joined by " / " [\t "en" when the meanings are English, "xk" when translated for this app,
+// "xt" for a term and "xf" for a phrase written for it]. Entries that are only a variant spelling of another are left out.
 // Output is CC BY-SA 4.0, like CC-CEDICT and CC-CIDICT (the first lines of the file say so).
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { tw } from './tw.js';
 
 const root = join(fileURLToPath(import.meta.url), '..', '..');
 const [cedPath, freqPath, cidPath] = process.argv.slice(2);
@@ -27,6 +29,8 @@ for (const line of readFileSync(freqPath, 'utf8').split('\n')) {
   if (w && n) freq.set(w, Math.max(freq.get(w) || 0, Number(n)));
 }
 const VARIANT = /^(variant|old variant|archaic variant|Japanese variant|erhua variant) of |^(varian( lama| kuno| erhua| Taiwan| yang kurang umum| tidak resmi)?|bentuk erhua|variasi) dari /;
+// A traditional form that CC-CEDICT gives first of all as another spelling (毬 beside 球) or a sound word (噹 beside 當).
+const MINOR = /^\(?(old |archaic |erhua |Japanese )?variant of |^\(onom\.\)/;
 const clean = (s) => String(s).replace(/[\t\n\r]/g, ' ').trim();
 const key = (t, s, p) => `${t}|${s}|${clean(p).replace(/u:/g, 'v').replace(/\s+/g, ' ')}`;
 
@@ -104,15 +108,18 @@ const PLACES = [
 // One line per word and reading: entries with the same simplified form and the same pinyin (a
 // name and a common word, or two traditional spellings such as 簽/籤) are merged, meanings joined.
 const words = new Map();
-const add = (s, t, p, defs, en, least = 0, xk = false) => {
+const add = (s, trad, p, defs, en, least = 0, xk = false, minor = false) => {
+  const t = tw(trad);
   if (!defs.length || defs.every((d) => VARIANT.test(d))) return;
   // Proper nouns (capitalised pinyin) count less: 王 wáng "king" before 王 Wáng the surname.
   const rank = Math.max(least, (freq.get(s) || 0) / (/^[A-Z]/.test(p) ? 4 : 1));
-  const k = `${s}|${clean(p).toLowerCase().replace(/u:/g, 'v').replace(/\s+/g, ' ')}`;
+  const k = `${s}|${clean(p).replace(/\b([A-Z]) (?=[A-Z]\b)/g, '$1').toLowerCase().replace(/u:/g, 'v').replace(/\s+/g, ' ')}`; // "N G" is "NG"
   const w = words.get(k);
   const keep = defs.filter((d) => !VARIANT.test(d));
   const name = /^[A-Z]/.test(clean(p));
-  if (!w) { words.set(k, { s, t, p: clean(p), defs: keep, en, rank, n: words.size, name, xk }); return; }
+  const form = { t, name, minor };
+  if (!w) { words.set(k, { s, t, p: clean(p), defs: keep, en, rank, n: words.size, name, xk, forms: [form] }); return; }
+  w.forms.push(form);
   if (xk) w.xk = true;
   // An Indonesian meaning wins over an English one.
   if (w.en && !en) { w.defs = []; w.en = false; }
@@ -120,7 +127,7 @@ const add = (s, t, p, defs, en, least = 0, xk = false) => {
   w.rank = Math.max(w.rank, rank);
   const add = keep.filter((d) => !w.defs.includes(d));
   // The common word comes first (梅 méi "plum", then the surname Méi), with its pinyin.
-  if (w.name && !name) { w.defs = [...add, ...w.defs]; w.p = clean(p); w.t = t; w.name = false; } else w.defs.push(...add);
+  if (w.name && !name) { w.defs = [...add, ...w.defs]; w.p = clean(p); w.name = false; } else w.defs.push(...add);
 };
 const seen = new Set();
 for (const e of JSON.parse(readFileSync(cedPath, 'utf8'))) {
@@ -128,15 +135,64 @@ for (const e of JSON.parse(readFileSync(cedPath, 'utf8'))) {
   const id = cid.get(k) || looseMatch(e.simplified, e.pinyin);
   seen.add(k);
   if (id) seen.add(key(id.t, id.s, id.p));
-  if (id) { add(clean(e.simplified), clean(e.traditional), e.pinyin, id.defs, false); continue; }
+  const minor = MINOR.test(e.english[0]);
+  if (id) { add(clean(e.simplified), clean(e.traditional), e.pinyin, id.defs, false, 0, false, minor); continue; }
   const own = OWN[`${clean(e.simplified)}|${clean(e.pinyin)}`];
-  if (own) { add(clean(e.simplified), clean(e.traditional), e.pinyin, own, false, 0, true); continue; }
-  add(clean(e.simplified), clean(e.traditional), e.pinyin, e.english.map(clean).filter(Boolean), true);
+  if (own) { add(clean(e.simplified), clean(e.traditional), e.pinyin, own, false, 0, true, minor); continue; }
+  add(clean(e.simplified), clean(e.traditional), e.pinyin, e.english.map(clean).filter(Boolean), true, 0, false, minor);
 }
 // Words only CC-CIDICT has (it follows CC-CEDICT's newer edits).
 for (const [k, e] of cid) if (!seen.has(k)) add(e.s, e.t, e.p, e.defs, false);
 // Before the other rare names (rank 0): 玛琅 Malang the city before 玛琅县 the regency.
 for (const [h, p, m] of PLACES) add(h, h, p, [m], false, 0.5);
+// The traditional form to show when an entry has several: a common word's before a name's, not a mere
+// variant spelling, and for a single hanzi the one most used in words with that reading (後 before 后).
+const used = new Map();
+for (const w of words.values()) {
+  const s = [...w.s]; const t = [...w.t]; const p = w.p.toLowerCase().replace(/u:/g, 'v').split(' ');
+  if (s.length < 2 || s.length !== t.length || p.length !== s.length) continue;
+  s.forEach((c, i) => { const k = `${c}|${p[i]}|${t[i]}`; used.set(k, (used.get(k) || 0) + w.rank); });
+}
+const FORM = { '干|gan1': '乾', '岳|yue4': '岳', '复合|fu4 he2': '複合' }; // by meaning: "dry", the family word, "composite"
+for (const [k, w] of words) {
+  let f = w.forms;
+  for (const ok of [(x) => !x.name, (x) => !x.minor]) if (f.some(ok)) f = f.filter(ok);
+  const count = (t) => ([...w.s].length === 1 ? used.get(`${k}|${t}`) || 0 : 0);
+  w.t = FORM[k] || f.map((x) => x.t).reduce((a, b) => (count(b) > count(a) ? b : a));
+}
+// The app's own additions (scripts/cedict-tambah.tsv). The traditional form is put together from the
+// longest known words with the same reading, so 面 in 印尼炒面 becomes 麵 and in 表面质量 stays 面.
+const at = (s, p) => words.get(`${s}|${p.toLowerCase().replace(/u:/g, 'v')}`);
+const tradOf = (h, p) => {
+  const hs = [...h].filter((c) => !/[，·]/.test(c)); const syl = p.split(' ').filter((x) => !/^[|,·]$/.test(x));
+  if (hs.length !== syl.length) throw new Error(`cedict-tambah.tsv: ${h} punya ${hs.length} hanzi, pinyinnya ${syl.length} suku kata`);
+  let out = '';
+  for (let i = 0; i < hs.length;) {
+    let n = Math.min(8, hs.length - i); let w = null;
+    for (; n > 0; n--) {
+      const part = hs.slice(i, i + n).join(''); const py = syl.slice(i, i + n).join(' ');
+      w = at(part, py) || (n === 1 ? [...words.values()].filter((x) => x.s === part).sort((a, b) => b.rank - a.rank)[0] : null);
+      if (w) break;
+    }
+    out += w ? w.t : hs[i];
+    i += Math.max(1, n);
+  }
+  return out;
+};
+const extra = []; let twice = 0; let phrase = false;
+for (const line of readFileSync(join(root, 'scripts', 'cedict-tambah.tsv'), 'utf8').split('\n')) {
+  if (line.startsWith('#')) { phrase = line.startsWith('# Sehari-hari'); continue; }
+  const [h, p, m, t] = line.split('\t');
+  if (!h) continue;
+  if (at(h, p.replace(/ \|/g, '')) || extra.some((x) => x.h === h && x.p === p)) { twice++; console.error(`cedict-tambah.tsv: ${h} sudah ada di kamus`); continue; }
+  extra.push({ h, p, t: t || tradOf(h, p), defs: m.split(' / ').map(clean), phrase });
+}
+if (twice) process.exit(1);
+for (const x of extra) {
+  add(x.h, x.t, x.p, x.defs, false, x.phrase ? 300 : 3);
+  at(x.h, x.p).mark = x.phrase && x.p.includes('|') ? 'xf' : 'xt';
+}
+if (process.env.LIHAT) for (const x of extra) if (x.t !== x.h) console.log(x.h, x.t);
 // Words that are still English get the app's own translation (scripts/cedict-id.tsv).
 const ownId = new Map();
 for (const line of readFileSync(join(root, 'scripts', 'cedict-id.tsv'), 'utf8').split('\n')) {
@@ -183,6 +239,14 @@ const RULES = [
   [/\bCounty ([A-Z][\p{L}'’-]*)/gu, 'Kabupaten $1'], [/([A-Z][\p{L}'’-]*) County\b/gu, 'Kabupaten $1'],
   [/\bcounty(?! di (Inggris|Irlandia|AS|Amerika))/g, 'kabupaten'],
 ];
+// Spellings that are not standard (KBBI), so that a search for the usual word finds the entry too.
+const BAKU = {
+  coklat: 'cokelat', hutang: 'utang', mempesona: 'memesona', terlantar: 'telantar', karir: 'karier', pengrajin: 'perajin', mempengaruhi: 'memengaruhi',
+  elit: 'elite', nafas: 'napas', sutera: 'sutra', kwitansi: 'kuitansi', ekstrim: 'ekstrem', respon: 'respons', perangko: 'prangko', kaos: 'kaus',
+  seksama: 'saksama', satay: 'sate', mengkomunikasikan: 'mengomunikasikan', walikota: 'wali kota', teoritis: 'teoretis', sendal: 'sandal',
+  rejeki: 'rezeki', kadaluarsa: 'kedaluwarsa', goncangan: 'guncangan',
+};
+RULES.push([new RegExp(`(?<![\\p{L}-])(${Object.keys(BAKU).join('|')})(?![\\p{L}-])`, 'gu'), (m) => BAKU[m]]);
 for (const w of words.values()) w.defs = [...new Set(w.defs.map((d) => RULES.reduce((x, [re, to]) => x.replace(re, to), d)))];
 // Meanings about Indonesia first: 泗水 is Surabaya before the Si River in Shandong.
 for (const w of words.values()) {
@@ -191,11 +255,11 @@ for (const w of words.values()) {
 }
 
 const lines = [...words.values()].filter((w) => w.defs.length).sort((a, b) => b.rank - a.rank || a.n - b.n)
-  .map((w) => [w.s, w.t === w.s ? '' : w.t, w.p, w.defs.join(' / '), ...(w.en ? ['en'] : w.xk ? ['xk'] : [])].join('\t'));
+  .map((w) => [w.s, w.t === w.s ? '' : w.t, w.p, w.defs.join(' / '), ...(w.en ? ['en'] : w.mark ? [w.mark] : w.xk ? ['xk'] : [])].join('\t'));
 const english = lines.filter((l) => l.endsWith('\ten')).length;
 const head = [
   '# CC-CIDICT (https://cidict.org/): terjemahan Indonesia oleh Harmony Mandarin dan komunitas, dari CC-CEDICT (https://cc-cedict.org/). CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).',
-  '# Kata yang belum ada di CC-CIDICT diterjemahkan untuk aplikasi ini dari CC-CEDICT (kolom ke-5 "xk"; daftarnya di scripts/cedict-id.tsv); yang belum diterjemahkan berarti bahasa Inggris (kolom ke-5 "en"). Sisa bahasa Inggris dan terjemahan keliru dalam CC-CIDICT diperbaiki (scripts/cedict-fix.tsv). Disusun ulang dan diurutkan menurut kekerapan oleh scripts/cedict.js; entri varian dibuang.',
+  '# Kata yang belum ada di CC-CIDICT diterjemahkan untuk aplikasi ini dari CC-CEDICT (kolom ke-5 "xk"; daftarnya di scripts/cedict-id.tsv) atau ditulis untuknya (scripts/cedict-tambah.tsv; "xt", ungkapan "xf"); yang belum diterjemahkan berarti bahasa Inggris (kolom ke-5 "en"). Sisa bahasa Inggris dan terjemahan keliru dalam CC-CIDICT diperbaiki (scripts/cedict-fix.tsv). Disusun ulang dan diurutkan menurut kekerapan oleh scripts/cedict.js; entri varian dibuang.',
 ];
 writeFileSync(join(root, 'web', 'cedict.txt'), `${head.join('\n')}\n${lines.join('\n')}\n`);
 console.log(`web/cedict.txt: ${lines.length} entri, ${english} masih berbahasa Inggris`);

@@ -25,12 +25,20 @@ test('changed tones, erhua, two readings, proper nouns and Taiwan forms are matc
   assert.equal(tradOf(DATA, '中国', 'Zhōngguó', true), '中國', 'a proper noun with no common entry');
 });
 
-test('nothing is shown when the form is the same or depends on the meaning', () => {
-  assert.equal(tradOf(DATA, '你好', 'nǐ hǎo', true), '');
+test('a reading with several forms takes the one of the meaning on its card', () => {
   assert.equal(tradOf(DATA, '干', 'gàn', true), '幹');
-  assert.equal(tradOf(DATA, '干', 'gān', true), '', '乾 "dry" or 干 "concern"');
-  assert.equal(tradOf(DATA, '后', 'hòu', true), '', '後 "after" or 后 "empress"');
-  assert.equal(tradOf(DATA, '里', 'lǐ', true), '');
+  assert.equal(tradOf(DATA, '干', 'gān', true), '乾', '"kering", not 干 "concern"');
+  assert.equal(tradOf(DATA, '后', 'hòu', true), '後', '"belakang", not 后 "empress"');
+  assert.equal(tradOf(DATA, '里', 'lǐ', true), '裡');
+  assert.equal(tradOf(DATA, '药', 'yào', true), '藥');
+  assert.equal(tradOf(DATA, '只', 'zhī', true), '隻');
+  assert.equal(tradOf(DATA, '只', 'zhǐ', true), '');
+});
+
+test('nothing is shown when the form is the same or the card has both meanings', () => {
+  assert.equal(tradOf(DATA, '你好', 'nǐ hǎo', true), '');
+  assert.equal(tradOf(DATA, '面', 'miàn', true), '', '面 "muka" or 麵 "mi"');
+  assert.equal(tradOf(DATA, '松', 'sōng', true), '', '松 "pinus" or 鬆 "longgar"');
 });
 
 test('own words are converted hanzi by hanzi only when every hanzi is certain', () => {

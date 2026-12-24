@@ -111,7 +111,10 @@ export function tonePieces(text, kind, pinyin = '') {
     return out;
   }
   const chars = [...s];
-  const syls = syllables(String(pinyin ?? '').split('/')[0]).map((x) => {
+  // Letters in the text (T形槽 "T xíngcáo") are not syllables.
+  let py = String(pinyin ?? '').split('/')[0];
+  for (const run of s.match(/[A-Za-z]+/g) || []) py = py.replace(new RegExp(`(^|\\s)${run}(?=\\s|$)`), '$1');
+  const syls = syllables(py).map((x) => {
     const base = baseOf(x.text);
     return { tone: toneOf(x.text), rhotic: base.length > 2 && base.endsWith('r') };
   });

@@ -14,6 +14,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { sylKeys, sameReading } from '../web/lib/audio.js';
 import { numToMark } from '../web/lib/pinyin.js';
+import { tw } from './tw.js';
 
 const root = join(fileURLToPath(import.meta.url), '..', '..');
 const cedPath = process.argv[2];
@@ -24,9 +25,6 @@ const dict = JSON.parse(readFileSync(join(root, 'web', 'dict.json'), 'utf8'));
 // Variant spellings would only add noise. Proper nouns (capitalised pinyin) are kept apart: they
 // count only for a word with no common entry (中国 Zhōngguó is one; 干 Gān the surname is not).
 const VARIANT = /^(variant|old variant|archaic variant|Japanese variant) of /;
-// Taiwan forms where CC-CEDICT lists two (那裏 and 那裡).
-const TW = { 裏: '裡', 爲: '為', 羣: '群', 綫: '線', 衆: '眾', 啓: '啟', 峯: '峰', 牀: '床', 敎: '教' };
-const tw = (t) => [...t].map((ch) => TW[ch] || ch).join('');
 const entries = new Map(); // simplified → [{ keys, trad }]
 const names = new Map(); // the same, for proper nouns
 const perChar = new Map(); // simplified hanzi → Set of traditional
@@ -86,21 +84,33 @@ function composed(h, p) {
   return out;
 }
 
+// Readings with several traditional forms, decided by the meaning on the app's card (后 "belakang" is 後, not 后
+// "empress"). Not here: words whose two meanings are written differently (面 "muka; mi", 松 "pinus; longgar").
+const MEANT = {
+  丑: '醜', 于: '於', 云: '雲', 伙: '夥', 伞: '傘', 准: '準', 刮: '颳', 制: '製', 占: '佔', 后: '後', 周: '週',
+  咸: '鹹', 团: '團', 困: '睏', 夸: '誇', 尝: '嘗', 并: '並', 录: '錄', 愿: '願', 摆: '擺', 汇: '匯', 烟: '煙', 签: '簽', 药: '藥',
+  证: '證', 里: '裡', 闲: '閒', 鲜: '鮮', 仿佛: '彷彿', 刚才: '剛才', 历年: '歷年', 台风: '颱風', 汇报: '匯報', 机制: '機制', 纪录: '紀錄',
+  不锈钢: '不鏽鋼', 压力表: '壓力表', 铁架台: '鐵架台',
+};
+const MEANT_BY = { 干: { gan1: '乾' }, 只: { zhi1: '隻' }, 卷: { juan3: '捲' }, 冲: { chong1: '衝' } };
+
 const w = {};
 for (const [h, readings] of Object.entries(dict)) {
+  if (MEANT[h] && readings.length === 1) { w[h] = MEANT[h]; continue; }
   const list = entries.get(h) || names.get(h);
   if (!list) {
     const t = readings.length === 1 ? composed(h, readings[0][0]) : null;
     if (t && t !== h) w[h] = t;
     continue;
   }
-  // A reading with two traditional forms (干 gān: 乾 "dry" or 干 "concern") depends on the
-  // meaning: it gets no entry, and the app shows nothing for it.
+  // A reading with two traditional forms (面 miàn: 面 "face" or 麵 "noodles") depends on the
+  // meaning: unless MEANT says which, it gets no entry, and the app shows the simplified form.
   const byReading = {};
   let unsure = false;
   for (const [p] of readings) {
     const keys = sylKeys(p);
-    const trads = formsFor(list, p);
+    const meant = MEANT_BY[h]?.[keys.join(' ')];
+    const trads = meant ? [meant] : formsFor(list, p);
     if (trads.length === 1) byReading[keys.join(' ')] = trads[0];
     else unsure = true;
   }

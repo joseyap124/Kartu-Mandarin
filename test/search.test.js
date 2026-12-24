@@ -84,8 +84,8 @@ test('Indonesian root words: menunggu, tunggu and penantian-style forms find eac
     { h: '红', p: 'hóng', m: 'merah', deck: 'hsk1-01' },
   ];
   const hs = (q) => searchWords(W, q).map((w) => w.h);
-  // The exact word first, then the same root.
-  assert.deepEqual(hs('tunggu'), ['等候', '等']);
+  // The same verb counts as the word typed, so the easier one comes first.
+  assert.deepEqual(hs('tunggu'), ['等', '等候']);
   assert.deepEqual(hs('menunggu'), ['等', '等候']);
   assert.deepEqual(hs('kirim'), ['寄']);
   assert.deepEqual(hs('rah'), []);

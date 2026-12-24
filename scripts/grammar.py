@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SYL = json.loads((ROOT / 'scripts/grammar/syllabus.json').read_text())
 # What an option may be besides an answer: a word of a dictionary, or a phrase or pattern of the list read by eye.
 PHRASE = {k.strip(): p.strip() for k, _, p in (ln.partition('|') for ln in (ROOT / 'scripts/grammar/ungkapan.txt').read_text().splitlines()) if k.strip() and k[0] != '#'}
-WORD = set(DICT) | set(PHRASE) | {ln.split('\t', 1)[0] for ln in (ROOT / 'web/cedict.txt').read_text().splitlines()}
+WORD = set(DICT) | set(PHRASE) | {ln.split('\t', 1)[0] for ln in (ROOT / 'web/cedict.txt').read_text().splitlines() if not ln.endswith('\txf')}  # without the phrases
 SAY = {k: [p, ''] for k, p in PHRASE.items() if p}  # pinyin of the single words among them
 PARTICLE = {'地': '地{de}', '得': '得{de}', '过': '过{guo}'}  # alone in a gap they are the particles, unless marked otherwise
 plain = lambda s: re.sub(r'\{[^}]*\}|[_\[\]]', '', s)
