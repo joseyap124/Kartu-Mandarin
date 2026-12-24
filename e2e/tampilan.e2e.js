@@ -52,6 +52,12 @@ async function chapters(page, at, look) {
   await leave('#langkah/hsk1-03-tes'); await at('#langkah/hsk1-03-tes', 'tes bab', '#stage [role=progressbar]');
   while (!(await page.locator('.pend').count())) { if (await page.locator('#idk').count()) await page.locator('#idk').click(); else await opt(); await next(); }
   await look('tes bab, nilai');
+  await at('#bab/4', 'daftar bab, HSK 4', '.path'); await at('#bab/hsk4-14', 'bab, cerita dalam bagian', '.psteps');
+  await at('#langkah/hsk4-14-cerita', 'cerita panjang', '#tale .line');
+  while (await page.locator('#tale').count()) { if (await page.locator('#tale .talk').count() === 1) await look('cerita panjang, ucapan'); await next(); }
+  await opt(); await look('cerita panjang, jawaban');
+  while (!(await page.locator('.pend').count())) { await next(); if (await page.locator('#stage .opt').count()) await opt(); }
+  await look('cerita panjang, bagian selesai');
 }
 /** Opens every screen in turn; `look(name)` is called on each, also halfway through an exercise. */
 async function tour(page, look) {

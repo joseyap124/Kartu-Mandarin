@@ -146,6 +146,7 @@ test('kutipan: hanya bila satu, di akhir baris; yang lain tidak dijadikan kalima
   assert.deepEqual(got(['“我去。”他说。', '"Aku pergi," katanya.']), [], 'words after the quote');
   assert.deepEqual(got(['他说：“我去。', 'Dia berkata, "Aku pergi.'], ['你来。”', 'Kamu datang."']), [], 'a quote over two lines');
   assert.deepEqual(got(['他叫“小王”。', 'Dia dipanggil "Xiao Wang".']), [], 'a word in quotes');
+  assert.deepEqual(got(['他吃了一口，说：', 'Dia makan sesuap, lalu berkata:']), [], 'a line that only leads to the next one');
   assert.deepEqual(got(['我去。你来。', 'Aku pergi. Kamu datang.']), [], 'long stories: only one sentence is sure to fit its translation');
   assert.deepEqual(piecesOf(linesOf(story(['我去。你来。', 'Aku pergi. Kamu datang.'])), 1).map((s) => s.zh), ['我去。', '你来。']);
 });

@@ -12,7 +12,7 @@
 我[把]书放在桌子上了。 | Saya menaruh buku itu di atas meja. | 被 | 对 | 比
 请你[把]这本书还给他。 | Tolong kembalikan buku ini kepadanya. | 被 | 比 | 往
 我已经[把]作业做完了。 | PR sudah saya selesaikan. | 比 | 往 | 被了
-他[没把]门关上。 | Dia tidak menutup pintunya. | 把没 | 把不 | 没被把
+他[没把]门关上。 | Dia tidak menutup pintunya. | 把没 | 没被 | 没对
 ! 没 | méi | tidak, belum
 
 @ g3-02 | 被 | Kalimat pasif dengan 被
@@ -23,7 +23,7 @@
 > Kata negatif diletakkan di depan 被: 我的自行车没被拿走.
 我的蛋糕[被]弟弟吃了。 | Kue saya dimakan adik. | 把 | 比 | 往
 他的自行车[被]人骑走了。 | Sepedanya dibawa pergi orang. | 把 | 对 | 往
-我的手机[没被]拿走。 | Ponsel saya tidak dibawa pergi. | 被没 | 被不 | 不把被
+我的手机[没被]拿走。 | Ponsel saya tidak dibawa pergi. | 被没 | 没把 | 没对
 ! 没 | méi | tidak, belum
 
 @ g3-03 | 找到、记住 | Pelengkap hasil: 到, 住, 走, 上
@@ -45,9 +45,9 @@
 > 得 atau 不 di antara kata kerja dan pelengkapnya menyatakan apakah hasil itu mungkin tercapai: 听得懂 (bisa mengerti), 听不懂 (tidak bisa mengerti), 看不见 (tidak kelihatan), 吃不完 (tidak bisa habis dimakan).
 > Bentuk negatifnya lebih sering dipakai. Pertanyaannya: 你听得懂听不懂？ atau 你听得懂吗？
 > Bedakan: 我没听懂 (tadi saya tidak mengerti, hasil yang sudah terjadi) dan 我听不懂 (saya tidak mampu mengerti).
-老师说得太快了，我听[不懂]。 | Guru berbicara terlalu cepat, saya tidak bisa mengerti. | 没懂 | 懂不 | 不得懂
-菜太多了，我们吃[不完]。 | Makanannya terlalu banyak, kami tidak bisa menghabiskannya. | 完不 | 没完 | 得不完
-你站在那儿，看[得见]黑板吗？ | Berdiri di sana, apakah kamu bisa melihat papan tulis? | 见得 | 得不见 | 不得见
+老师说得太快了，我听[不懂]。 | Guru berbicara terlalu cepat, saya tidak bisa mengerti. | 得懂 | 不完 | 懂了
+菜太多了，我们吃[不完]。 | Makanannya terlalu banyak, kami tidak bisa menghabiskannya. | 得完 | 不到 | 完了
+你站在那儿，看[得见]黑板吗？ | Berdiri di sana, apakah kamu bisa melihat papan tulis? | 得懂 | 得完 | 见得
 ! 黑板 | hēibǎn | papan tulis
 
 @ g3-05 | 想起来、说下去 | Arti kiasan pelengkap arah
@@ -58,9 +58,9 @@
 > Pelengkap arah juga punya arti kiasan. 出 berarti sesuatu menjadi tampak atau dikenali: 看出 (bisa melihat/menebak), 听出 (mengenali dari suara). 起 dan 想起 berarti teringat. 下 berarti sesuatu tertampung atau tertinggal: 写下 (mencatat), 坐得下 (muat duduk).
 > 起来 dan 上 menyatakan awal tindakan atau keadaan: 他笑起来了 (dia mulai tertawa), 我爱上了这个城市 (saya jatuh cinta pada kota ini).
 > 下去 berarti terus berlanjut ke depan: 说下去 (teruskan bicara). 下来 berarti bertahan dari dulu sampai sekarang atau berhenti: 停下来 (berhenti), 这个习惯是从爷爷那儿留下来的.
-我想[起来]了，他叫小王。 | Saya ingat sekarang, namanya Xiao Wang. | 起去 | 来起 | 起着
-大家听了，都笑[起来]了。 | Mendengarnya, semua orang mulai tertawa. | 起去 | 来起 | 起着
-你说得很好，请说[下去]。 | Bicaramu bagus, silakan teruskan. | 下着 | 去下 | 下起
+我想[起来]了，他叫小王。 | Saya ingat sekarang, namanya Xiao Wang. | 出来 | 下去 | 过来
+大家听了，都笑[起来]了。 | Mendengarnya, semua orang mulai tertawa. | 下来 | 过来 | 回来
+你说得很好，请说[下去]。 | Bicaramu bagus, silakan teruskan. | 起来 | 出来 | 过来
 我一听就听[出]是你了。 | Begitu mendengar, saya langsung mengenali bahwa itu kamu. | 出着 | 着出 | 出过着
 ! 小王 | Xiǎo Wáng | Xiao Wang (nama)
 
@@ -71,9 +71,9 @@
 > 得很 sesudah kata sifat berarti "sangat": 好得很 (bagus sekali).
 > 极了 (jí le) berarti "luar biasa, sekali": 好吃极了 (enak sekali). 坏了 (huài le) sesudah kata sifat atau kata kerja perasaan menyatakan derajat yang tinggi, biasanya tentang perasaan atau badan: 累坏了 (capek sekali), 高兴坏了 (senang bukan main).
 > Kalimat dengan pelengkap derajat tidak memakai 很 di depan kata sifat. Jangan 很好极了.
-这个菜好吃[极了]。 | Masakan ini enak sekali. | 极 | 了极 | 很极
-走了一天，我累[坏了]。 | Seharian berjalan, saya capek sekali. | 坏 | 了坏 | 很坏
-他身体好[得很]。 | Badannya sehat sekali. | 很得 | 得 | 地很
+这个菜好吃[极了]。 | Masakan ini enak sekali. | 多了 | 一点儿 | 非常
+走了一天，我累[坏了]。 | Seharian berjalan, saya capek sekali. | 很 | 非常 | 一点儿
+他身体好[得很]。 | Badannya sehat sekali. | 很 | 非常 | 一点儿
 
 @ g3-07 | 越来越、越……越…… | Makin lama makin...
 & 15 38 48
@@ -81,8 +81,8 @@
 = 越 + A，越 + B
 > 越来越 (yuè lái yuè) berarti makin lama makin: 天气越来越冷了 (cuaca makin dingin). Jangan menambahkan 很 sesudahnya.
 > 越 A 越 B berarti makin A, makin B: 雨越下越大 (hujannya makin deras), 他越说越高兴 (makin bicara makin gembira).
-天气[越来越]冷了。 | Cuaca makin dingin. | 越越来 | 来越来 | 越来越很
-你的汉语说得[越来越]好了。 | Bahasa Mandarinmu makin bagus. | 越很 | 越来 | 越来越很
+天气[越来越]冷了。 | Cuaca makin dingin. | 最 | 比较 | 越
+你的汉语说得[越来越]好了。 | Bahasa Mandarinmu makin bagus. | 最 | 比较 | 越
 雨[越]下[越]大。 | Hujannya makin deras. | 越…很 | 很…越 | 又…很
 
 @ g3-08 | 更、一样、不比 | Perbandingan lanjutan
@@ -98,7 +98,7 @@
 今天比昨天[更]冷。 | Hari ini lebih dingin lagi daripada kemarin. | 很 | 非常 | 太
 我[跟]你[一样]高。 | Saya sama tinggi denganmu. | 比…一样 | 跟…一下 | 比…一下
 他比我[早]来了十_分钟。 | Dia datang sepuluh menit lebih awal daripada saya. | 很早 | 早很 | 太早
-我[不比]你矮。 | Saya tidak lebih pendek darimu. | 比不 | 没比 | 不是比
+我[不比]你矮。 | Saya tidak lebih pendek darimu. | 比不 | 比 | 一样
 ! 矮 | ǎi | pendek
 
 @ g3-09 | 除了……以外 | Selain...
@@ -107,9 +107,9 @@
 = 除了 + A + (以外)，(主语) + 都 + B (mengecualikan)
 > 除了…(以外) berarti "selain". Kalau bagian kedua memakai 还 atau 也, A ikut dihitung: 除了汉语以外，我还学英语 (selain bahasa Mandarin, saya juga belajar bahasa Inggris).
 > Kalau bagian kedua memakai 都, A dikecualikan: 除了他以外，大家都来了 (selain dia, semua sudah datang).
-[除了]汉语以外，我[还]学英语。 | Selain bahasa Mandarin, saya juga belajar bahasa Inggris. | 除了…才 | 只有…还 | 除…了还
+[除了]汉语以外，我[还]学英语。 | Selain bahasa Mandarin, saya juga belajar bahasa Inggris. | 除了…都 | 因为…才 | 不但…就
 ! 英语 | Yīngyǔ | bahasa Inggris
-[除了]小王，大家[都]来了。 | Selain Xiao Wang, semua orang sudah datang. | 除了…才 | 只有…都 | 除…了都
+[除了]小王，大家[都]来了。 | Selain Xiao Wang, semua orang sudah datang. | 除了…还 | 因为…才 | 不但…就
 ! 小王 | Xiǎo Wáng | Xiao Wang (nama)
 
 @ g3-10 | 不但……而且…… | Tidak hanya..., tetapi juga...
@@ -117,8 +117,8 @@
 = 不但 + A，而且 + (还 / 也) + B
 > 不但 (búdàn) … 而且 (érqiě) … berarti "tidak hanya…, tetapi juga…". Bagian kedua selalu lebih kuat atau menambah informasi.
 > Kalau subjeknya sama, subjek diletakkan di depan 不但: 他不但会说汉语，而且说得很好. Kalau subjeknya berbeda, subjek diletakkan sesudah 不但 dan 而且: 不但我去，而且他也去.
-他[不但]会说汉语，[而且]说得很好。 | Dia tidak hanya bisa berbahasa Mandarin, tetapi juga berbicara dengan baik. | 不但…但是 | 虽然…而且 | 而且…不但
-这家饭馆的菜[不但]便宜，[而且]很好吃。 | Masakan restoran ini tidak hanya murah, tetapi juga enak. | 不但…虽然 | 因为…而且 | 而且…不但
+他[不但]会说汉语，[而且]说得很好。 | Dia tidak hanya bisa berbahasa Mandarin, tetapi juga berbicara dengan baik. | 虽然…但是 | 不但…但是 | 因为…所以
+这家饭馆的菜[不但]便宜，[而且]很好吃。 | Masakan restoran ini tidak hanya murah, tetapi juga enak. | 虽然…但是 | 不但…但是 | 因为…所以
 
 @ g3-11 | 如果……就…… | Kalau..., maka...
 & 29 30 88 89
@@ -127,8 +127,8 @@
 > 如果 (rúguǒ) berarti jika atau kalau. Bagian kedua sering memakai 就: 如果明天下雨，我们就不去了.
 > 的话 (dehuà) di akhir bagian syarat juga berarti "kalau", dan boleh dipakai bersama 如果: (如果)你有时间的话，就来我家玩儿吧.
 > 就 selalu diletakkan sesudah subjek bagian kedua, bukan sebelumnya: 我们就不去了, bukan 就我们不去了.
-[如果]明天下雨，我们[就]不去了。 | Kalau besok hujan, kami tidak jadi pergi. | 虽然…就 | 如果…才 | 就…如果
-你有_时间[的话]，就来我家玩吧。 | Kalau kamu ada waktu, datanglah bermain ke rumah saya. | 的时候话 | 话的 | 地话
+[如果]明天下雨，我们[就]不去了。 | Kalau besok hujan, kami tidak jadi pergi. | 虽然…就 | 如果…才 | 因为…但是
+你有_时间[的话]，就来我家玩吧。 | Kalau kamu ada waktu, datanglah bermain ke rumah saya. | 以前 | 的事 | 的地方
 如果你不舒服，[就]在家休息吧。 | Kalau kamu tidak enak badan, istirahatlah di rumah. | 才 | 又 | 再就
 
 @ g3-12 | 只有……才……、只要……就…… | Syarat: hanya jika, asalkan
@@ -150,7 +150,7 @@
 = 为 + orang / hal + kata kerja / kata sifat
 > 为了 (wèile) menyatakan tujuan dan biasanya diletakkan di awal kalimat: 为了学好汉语，他每天都看中文电影.
 > 为 (wèi) berarti untuk atau demi seseorang: 我为你高兴 (saya ikut senang untukmu), 妈妈为我们做了很多事.
-[为了]学好汉语，他每天都看_中文电影。 | Untuk belajar bahasa Mandarin dengan baik, setiap hari dia menonton film berbahasa Mandarin. | 因为了 | 为了是 | 了为
+[为了]学好汉语，他每天都看_中文电影。 | Untuk belajar bahasa Mandarin dengan baik, setiap hari dia menonton film berbahasa Mandarin. | 因为 | 除了 | 关于
 听说你考上了大学，我真[为]你高兴！ | Saya dengar kamu diterima di universitas, saya sungguh ikut senang untukmu! | 被 | 把 | 比
 ! 中文 | Zhōngwén | bahasa Mandarin
 
@@ -163,8 +163,8 @@
 > 关于 (guānyú) berarti tentang dan biasanya membuka kalimat atau menerangkan kata benda: 关于这个问题，我们明天再说 / 一本关于中国历史的书.
 > 根据 (gēnjù) berarti berdasarkan: 根据天气预报，明天有雨.
 我们要[向]他学习。 | Kita harus belajar darinya. | 被 | 把 | 比
-这是一本[关于]中国历史的书。 | Ini buku tentang sejarah Tiongkok. | 对于是 | 关 | 于关
-[根据]老师说的，明天要考试。 | Menurut yang dikatakan guru, besok ada ujian. | 跟据 | 根 | 据根
+这是一本[关于]中国历史的书。 | Ini buku tentang sejarah Tiongkok. | 对 | 除了 | 根据
+[根据]老师说的，明天要考试。 | Menurut yang dikatakan guru, besok ada ujian. | 关于 | 为了 | 除了
 
 @ g3-15 | 才、就 | Baru (terlambat), hanya, justru
 & 16 17 21
@@ -192,9 +192,9 @@
 > 一直 (yìzhí) berarti terus-menerus dari dulu sampai sekarang: 他一直住在这儿. 一直 juga berarti lurus: 一直往前走.
 > 一会儿 berarti sebentar: 等一会儿. 不一会儿 berarti tak lama kemudian: 不一会儿，雨就停了.
 我[刚]到家，你就来电话了。 | Saya baru saja sampai di rumah, kamu sudah menelepon. | 刚着 | 着刚 | 刚得
-你等一下，我[马上]就来。 | Tunggu sebentar, saya segera datang. | 马就上 | 上马 | 马上了就
+你等一下，我[马上]就来。 | Tunggu sebentar, saya segera datang. | 刚才 | 已经 | 一直
 这几年他[一直]住在北京。 | Beberapa tahun ini dia terus tinggal di Beijing. | 一下 | 一会儿 | 一边
-[不一会儿]，雨就停了。 | Tak lama kemudian, hujan berhenti. | 一不会儿 | 会儿不一 | 不会一儿
+[不一会儿]，雨就停了。 | Tak lama kemudian, hujan berhenti. | 一直 | 刚才 | 以前
 ! 停 | tíng | berhenti
 ! 北京 | Běijīng | Beijing
 
@@ -207,7 +207,7 @@
 > 总 dan 总是 (zǒngshì) berarti selalu: 他总是迟到. 常常 berarti sering.
 > 又 A 又 B berarti sekaligus A dan B: 这个苹果又大又红.
 他昨天迟到了，今天[又]迟到了。 | Kemarin dia terlambat, hari ini terlambat lagi. | 再 | 再是 | 在
-他上课[总是]迟到。 | Dia selalu terlambat masuk kelas. | 总不是 | 是总 | 总了
+他上课[总是]迟到。 | Dia selalu terlambat masuk kelas. | 刚才 | 从来 | 马上
 这个苹果[又]大[又]甜。 | Apel ini besar dan manis. | 又…再 | 再…又 | 也…再
 ! 迟到 | chídào | terlambat
 
@@ -219,9 +219,9 @@
 > 一边…一边… berarti melakukan dua tindakan pada saat yang sama: 他一边吃饭，一边看电视.
 > Kata kerja 1 + 着 + kata kerja 2 juga menyatakan tindakan yang menyertai, dengan kata kerja pertama sebagai cara: 他笑着说, 她听着音乐做作业.
 > 一会儿 A，一会儿 B berarti keadaan yang berganti-ganti: 天气一会儿冷，一会儿热.
-他[一边]吃饭，[一边]看电视。 | Dia makan sambil menonton televisi. | 一下…一下 | 一边…又边 | 边一…边一
+他[一边]吃饭，[一边]看电视。 | Dia makan sambil menonton televisi. | 一会儿…一会儿 | 先…然后 | 或者…或者
 她听[着]音乐做作业。 | Dia mengerjakan PR sambil mendengarkan musik. | 过 | 得 | 地
-今天天气[一会儿]冷，[一会儿]热。 | Cuaca hari ini sebentar dingin, sebentar panas. | 一些…一些 | 一点儿…一点儿 | 会儿一…会儿一
+今天天气[一会儿]冷，[一会儿]热。 | Cuaca hari ini sebentar dingin, sebentar panas. | 一边…一边 | 越…越 | 先…然后
 ! 作业 | zuòyè | pekerjaan rumah
 
 @ g3-19 | 或者 | Atau (dalam kalimat berita)
@@ -242,8 +242,8 @@
 > 可是 (kěshì) berarti tetapi, sama dengan 但是, dan sering dipakai dalam percakapan: 我想去，可是没有时间.
 > 虽然…可是… sama dengan 虽然…但是… (meskipun…, tetapi…).
 > 可 (kě) sendiri juga berarti tetapi, atau menegaskan: 你可来了！ (akhirnya kamu datang juga!).
-[虽然]这件衣服很好看，[可是]太贵了。 | Meskipun baju ini bagus, tetapi terlalu mahal. | 因为…可是 | 虽然…所以 | 可是…虽然
-我很想去，[可是]我没有时间。 | Saya sangat ingin pergi, tetapi saya tidak punya waktu. | 所以是 | 是可 | 可以是
+[虽然]这件衣服很好看，[可是]太贵了。 | Meskipun baju ini bagus, tetapi terlalu mahal. | 因为…所以 | 虽然…所以 | 不但…而且
+我很想去，[可是]我没有时间。 | Saya sangat ingin pergi, tetapi saya tidak punya waktu. | 所以 | 而且 | 因为
 ! 没 | méi | tidak, belum
 
 @ g3-21 | 先……然后…… | Dulu..., kemudian...
@@ -251,7 +251,7 @@
 = 先 + A，然后 / 再 + B
 > 先…然后… menyatakan urutan dua tindakan: 我们先吃饭，然后去看电影. 然后 (ránhòu) bisa dipakai untuk kejadian yang sudah atau belum terjadi.
 > 再 juga bisa dipakai, tetapi hanya untuk rencana: 先做作业，再玩.
-他每天[先]跑步，[然后]吃早饭。 | Setiap hari dia lari dulu, kemudian sarapan. | 然后…先 | 先…才是 | 后…然先
+他每天[先]跑步，[然后]吃早饭。 | Setiap hari dia lari dulu, kemudian sarapan. | 一边…一边 | 因为…所以 | 又…又
 你[先]洗手，[再]吃饭。 | Cuci tangan dulu, baru makan. | 先…才是 | 先…在 | 在…先
 
 @ g3-22 | 一点儿也不 | Sama sekali tidak
@@ -261,9 +261,9 @@
 > 一点儿也不 berarti sama sekali tidak: 这个菜一点儿也不辣 (masakan ini sama sekali tidak pedas).
 > Pola 一 + satuan + 也/都 + 没/不 berarti "satu pun tidak": 我一个人也不认识 (saya tidak kenal satu orang pun), 他一口饭都没吃.
 > Negatifnya diletakkan sesudah 也/都, bukan sebelum 一.
-这个菜[一点儿也不]辣。 | Masakan ini sama sekali tidak pedas. | 不一点儿也 | 一点儿不也 | 有点儿也不
-教室里[一个_人也没]有。 | Di dalam kelas tidak ada satu orang pun. | 没一个人也 | 一个人没也 | 一个没人也
-他今天[一口水都没]喝。 | Hari ini dia sama sekali tidak minum air seteguk pun. | 没一口水都 | 一口水没都 | 都一口水没
+这个菜[一点儿也不]辣。 | Masakan ini sama sekali tidak pedas. | 有点儿 | 越来越 | 不太
+教室里[一个_人也没]有。 | Di dalam kelas tidak ada satu orang pun. | 每个人都 | 只有一个人 | 有的人没
+他今天[一口水都没]喝。 | Hari ini dia sama sekali tidak minum air seteguk pun. | 一口水才 | 每口水都 | 几口水就
 ! 辣 | là | pedas
 ! 没 | méi | tidak, belum
 
@@ -275,8 +275,8 @@
 > Kata tanya dengan 都 atau 也 tidak lagi bertanya, tetapi berarti "semua, siapa pun": 谁都知道 (semua orang tahu), 我什么都不想吃 (saya tidak ingin makan apa pun).
 > Kata tanya yang sama di dua bagian kalimat berarti "apa saja yang…": 你想吃什么就吃什么 (makanlah apa saja yang kamu mau).
 > Kata tanya juga bisa berarti "sesuatu" atau "suatu tempat" yang tidak disebutkan: 你想吃点儿什么吗？ (kamu ingin makan sesuatu?), 我们周末去哪儿玩玩吧.
-这件事[谁都]知道。 | Semua orang tahu tentang hal ini. | 都谁 | 谁也都 | 什么都谁
-我今天不舒服，[什么都]不想吃。 | Hari ini saya tidak enak badan, tidak ingin makan apa pun. | 都什么 | 什么也都 | 谁什么
+这件事[谁都]知道。 | Semua orang tahu tentang hal ini. | 什么都 | 哪儿都 | 几个都
+我今天不舒服，[什么都]不想吃。 | Hari ini saya tidak enak badan, tidak ingin makan apa pun. | 谁都 | 哪儿都 | 几个都
 你想吃[什么]就吃[什么]。 | Makanlah apa saja yang kamu mau. | 什么…哪 | 这个…什么 | 谁…什么
 ! 件 | jiàn | (satuan urusan)
 
@@ -286,8 +286,8 @@
 = Kata kerja / sifat + 什么(啊)！ (buat apa…!)
 > 不是…吗？ tidak sungguh bertanya, tetapi menegaskan sesuatu yang dianggap sudah jelas: 你不是去过北京吗？ (bukankah kamu sudah pernah ke Beijing?).
 > Kata kerja atau sifat + 什么 dengan nada seru berarti tidak setuju: 急什么！ (buat apa terburu-buru!), 哭什么啊！ (kenapa menangis!).
-你[不是]去过北京[吗]？怎么不知道？ | Bukankah kamu sudah pernah ke Beijing? Kenapa tidak tahu? | 不是…呢 | 没是…吗 | 是不…吗
-还有十_分钟呢，你急[什么]！ | Masih ada sepuluh menit, buat apa terburu-buru! | 什么呢吗 | 么什 | 怎么样了
+你[不是]去过北京[吗]？怎么不知道？ | Bukankah kamu sudah pernah ke Beijing? Kenapa tidak tahu? | 不是…呢 | 是不是…吗 | 不要…吗
+还有十_分钟呢，你急[什么]！ | Masih ada sepuluh menit, buat apa terburu-buru! | 怎么 | 哪儿 | 谁
 ! 北京 | Běijīng | Beijing
 
 @ g3-25 | 是……的 (sikap) | Menegaskan pendapat
@@ -310,9 +310,9 @@
 > 愿意 (yuànyì) berarti bersedia: 你愿意跟我一起去吗？
 > 该…了 berarti sudah waktunya: 十一点了，该睡觉了.
 已经十点了，我[得{děi}]走了。 | Sudah jam sepuluh, saya harus pergi. | 得地 | 地 | 的得
-明天是星期天，你[不用]来了。 | Besok hari Minggu, kamu tidak perlu datang. | 不得 | 没用 | 用不
+明天是星期天，你[不用]来了。 | Besok hari Minggu, kamu tidak perlu datang. | 不敢 | 不会 | 不能
 十一点了，[该]睡觉[了]。 | Sudah jam sebelas, sudah waktunya tidur. | 该…着 | 应…过 | 得…着
-你[愿意]跟我一起去吗？ | Apakah kamu bersedia pergi bersama saya? | 意愿 | 愿 | 意愿意
+你[愿意]跟我一起去吗？ | Apakah kamu bersedia pergi bersama saya? | 应该 | 必须 | 需要
 
 @ g3-27 | 大概、差不多、三四个 | Kira-kira
 & 20 94 95
@@ -322,10 +322,10 @@
 > 大概 (dàgài) dan 差不多 (chàbuduō) berarti kira-kira: 大概二十个人. 差不多 juga berarti hampir sama.
 > Dua angka berurutan menyatakan perkiraan: 三四个人 (tiga atau empat orang), 五六天. Jangan memakai 和 di antaranya.
 > 一定 berarti pasti, 必须 (bìxū) harus, 好像 (hǎoxiàng) sepertinya, dan 几乎 (jīhū) hampir.
-今天[大概]有二十个_人来。 | Hari ini kira-kira dua puluh orang datang. | 大大概 | 概大 | 大概是了
+今天[大概]有二十个_人来。 | Hari ini kira-kira dua puluh orang datang. | 左右 | 特别 | 正在
 我等了他[三四]十_分钟。 | Saya menunggunya tiga puluhan sampai empat puluh menit. | 三和四 | 四三 | 三个四
-他[好像]不太高兴。 | Sepertinya dia tidak terlalu senang. | 像好 | 好象像 | 像好像
-明天的考试你[一定]要来。 | Ujian besok kamu harus datang. | 定一 | 一个定 | 一定定
+他[好像]不太高兴。 | Sepertinya dia tidak terlalu senang. | 特别 | 从来 | 已经
+明天的考试你[一定]要来。 | Ujian besok kamu harus datang. | 一共 | 一样 | 一直
 ! 好象 | hǎoxiàng | (ejaan lain 好像)
 
 @ g3-28 | 当然、其实、终于 | Tentu, sebenarnya, akhirnya
@@ -334,9 +334,9 @@
 > 当然 (dāngrán) berarti tentu saja: 你来吗？—当然来！
 > 其实 (qíshí) berarti sebenarnya, untuk menyampaikan hal yang berbeda dari dugaan: 他看起来很年轻，其实已经五十岁了.
 > 终于 (zhōngyú) berarti akhirnya, setelah menunggu atau berusaha lama: 我终于找到工作了.
-他看起来很年轻，[其实]已经五十岁了。 | Dia kelihatan muda, sebenarnya sudah lima puluh tahun. | 实其 | 其 | 其是实
-我找了很久，[终于]找到了。 | Saya mencari lama sekali, akhirnya menemukannya. | 终 | 于终 | 终是于
-你来不来？——[当然]来！ | Kamu datang atau tidak? — Tentu saja datang! | 然当 | 当 | 当是然
+他看起来很年轻，[其实]已经五十岁了。 | Dia kelihatan muda, sebenarnya sudah lima puluh tahun. | 当然 | 终于 | 所以
+我找了很久，[终于]找到了。 | Saya mencari lama sekali, akhirnya menemukannya. | 其实 | 一直 | 当然
+你来不来？——[当然]来！ | Kamu datang atau tidak? — Tentu saja datang! | 终于 | 其实 | 刚才
 
 @ g3-29 | 把、张、遍 | Kata satuan HSK 3
 & 11 12 13 14 33
@@ -350,7 +350,7 @@
 房间里有两[把]椅子。 | Di kamar ada dua kursi. | 本 | 双 | 辆
 请你再读一[遍]。 | Tolong baca sekali lagi dari awal. | 张 | 把 | 本
 今天我们有四[节]课。 | Hari ini kami punya empat jam pelajaran. | 把 | 双 | 张
-同学们[个个]都很高兴。 | Murid-murid semuanya senang. | 个 | 个们 | 们个
+同学们[个个]都很高兴。 | Murid-murid semuanya senang. | 个 | 各 | 一个
 ! 鞋 | xié | sepatu
 ! 椅子 | yǐzi | kursi
 
@@ -360,8 +360,8 @@
 > 特别 (tèbié) berarti sangat atau khusus. 挺 (tǐng) berarti cukup atau lumayan, dan sering diikuti 的 di akhir: 挺好的. 比较 (bǐjiào) berarti relatif, agak. 有些 berarti agak, mirip 有点儿.
 > 极 (jí) berarti sangat sekali dan dipakai dalam 极了 atau di depan kata sifat dalam tulisan.
 这个电影[挺]好看的。 | Film ini lumayan bagus. | 挺很 | 很挺 | 挺得
-今天[比较]冷，多穿一点儿衣服。 | Hari ini agak dingin, pakai baju lebih banyak. | 比 | 较比 | 比得
-他[特别]喜欢吃饺子。 | Dia sangat suka makan pangsit. | 别特 | 特 | 特别得
+今天[比较]冷，多穿一点儿衣服。 | Hari ini agak dingin, pakai baju lebih banyak. | 比 | 极了 | 一点儿
+他[特别]喜欢吃饺子。 | Dia sangat suka makan pangsit. | 一点儿 | 极了 | 比
 
 @ g3-31 | 一共、只是、到处 | Jumlah dan cakupan
 & 16
@@ -370,9 +370,9 @@
 > 一共 (yígòng) berarti semuanya, total: 一共三十块钱.
 > 一块儿 sama dengan 一起 (bersama), lebih sering dalam percakapan. 到处 (dàochù) berarti di mana-mana: 到处都是人.
 > 只是 berarti hanya atau cuma, sering untuk mengecilkan sesuatu: 我只是问一下.
-这些东西[一共]多少钱？ | Barang-barang ini semuanya berapa? | 共一 | 一同共 | 共同一
-周末公园里[到处]都是人。 | Pada akhir pekan, di mana-mana di taman ada orang. | 处到 | 到 | 到处处
-别担心，我[只是]问一下。 | Jangan khawatir, saya cuma bertanya. | 是只 | 只是是 | 是只是
+这些东西[一共]多少钱？ | Barang-barang ini semuanya berapa? | 一样 | 一直 | 一定
+周末公园里[到处]都是人。 | Pada akhir pekan, di mana-mana di taman ada orang. | 从来 | 最后 | 比较
+别担心，我[只是]问一下。 | Jangan khawatir, saya cuma bertanya. | 总是 | 不是 | 或者
 ! 周末 | zhōumò | akhir pekan
 ! 担心 | dānxīn | khawatir
 
@@ -386,10 +386,10 @@
 > 看起来 dan 看上去 berarti "kelihatannya" berdasarkan apa yang terlihat: 他看起来很累.
 > 看来 berarti "rupanya, tampaknya" sebagai kesimpulan: 看来今天他不会来了. 在我看来 berarti "menurut saya".
 > 对…来说 berarti "bagi…": 对我来说，汉字比较难. 一般来说 berarti pada umumnya.
-你今天[看起来]很累。 | Hari ini kamu kelihatan lelah. | 看来起 | 起来看 | 看起去
+你今天[看起来]很累。 | Hari ini kamu kelihatan lelah. | 听起来 | 想起来 | 看见
 [对]我[来说]，汉字比较难。 | Bagi saya, hanzi cukup sulit. | 对…看说 | 跟…说来 | 对…说去
 [在]我[看来]，这个办法不错。 | Menurut saya, cara ini cukup bagus. | 在…看起 | 对…看来说 | 在…看去
-[一般来说]，南方比北方热。 | Pada umumnya, wilayah selatan lebih panas daripada utara. | 一般说来说 | 一来说般 | 般一来说
+[一般来说]，南方比北方热。 | Pada umumnya, wilayah selatan lebih panas daripada utara. | 对我来说 | 比如说 | 也就是说
 
 @ g3-33 | 从……起、以前、在……上 | Waktu dan bidang
 & 44 49 52
@@ -399,9 +399,9 @@
 > 从…起 berarti "mulai dari": 从明天起，我每天跑步.
 > 以前 (yǐqián) dan 以后 (yǐhòu), atau singkatnya 前 dan 后, diletakkan sesudah waktu atau kejadian: 吃饭以前, 下课以后, 三年前. Jangan meletakkannya di depan seperti bahasa Indonesia.
 > 在…上 berarti "dalam hal": 在学习上 (dalam hal belajar). 在…下 berarti "di bawah (bantuan)": 在老师的帮助下. 在…中 berarti "dalam": 在生活中.
-[从]明天[起]，我每天都去跑步。 | Mulai besok, saya akan lari setiap hari. | 从…来 | 起…从 | 在…起来
-吃饭[以前]要洗手。 | Sebelum makan harus mencuci tangan. | 前以 | 以前了 | 先以前
-[在]老师的帮助[下]，我的汉语进步了很多。 | Dengan bantuan guru, bahasa Mandarin saya banyak kemajuan. | 在…中下 | 下…在 | 从…下来
+[从]明天[起]，我每天都去跑步。 | Mulai besok, saya akan lari setiap hari. | 从…来 | 在…下 | 离…起
+吃饭[以前]要洗手。 | Sebelum makan harus mencuci tangan. | 以后 | 的时候 | 以外
+[在]老师的帮助[下]，我的汉语进步了很多。 | Dengan bantuan guru, bahasa Mandarin saya banyak kemajuan. | 在…上 | 从…下 | 在…里
 ! 进步 | jìnbù | kemajuan
 
 @ g3-34 | 老、家、员 | Awalan dan akhiran
@@ -412,9 +412,9 @@
 > 老 di depan nama keluarga dipakai untuk menyapa orang yang lebih tua atau kenalan akrab: 老王. Di depan angka, 老 menunjukkan urutan anak: 老大 (anak sulung).
 > Akhiran 家 berarti ahli: 画家 (pelukis), 作家 (penulis). Akhiran 员 berarti anggota atau petugas: 服务员 (pelayan), 运动员 (atlet). Akhiran 子 membentuk kata benda: 桌子, 椅子, 孩子.
 > Arah: 东 (timur), 南 (selatan), 西 (barat), 北 (utara), dengan 边 atau 方: 东边, 北方. Urutan bahasa Mandarin: 东南 (tenggara), 西北 (barat laut). 中间 berarti di tengah.
-他是一位有名的[画家]。 | Dia seorang pelukis terkenal. | 家画 | 画员 | 画子
-这家饭馆的[服务员]都很热情。 | Pelayan di restoran ini semua ramah. | 员服务 | 服务家 | 服务子
-银行在学校和医院[中间]。 | Bank ada di antara sekolah dan rumah sakit. | 间中 | 中边 | 间边
+他是一位有名的[画家]。 | Dia seorang pelukis terkenal. | 画儿 | 画员 | 作家
+这家饭馆的[服务员]都很热情。 | Pelayan di restoran ini semua ramah. | 服务 | 售货员 | 服务家
+银行在学校和医院[中间]。 | Bank ada di antara sekolah dan rumah sakit. | 旁边 | 外边 | 上边
 ! 画家 | huàjiā | pelukis
 ! 热情 | rèqíng | ramah, hangat
 ! 银行 | yínháng | bank
@@ -431,7 +431,7 @@
 她[跟]一个中国人结婚了。 | Dia menikah dengan seorang warga Tiongkok. | 被 | 把 | 比
 我们放了三天[假]。 | Kami libur tiga hari. | 放 | 假放 | 放假了
 ! 假 | jià | libur
-他[离开]北京已经两年了。 | Sudah dua tahun dia meninggalkan Beijing. | 开离 | 离开了开 | 开了离
+他[离开]北京已经两年了。 | Sudah dua tahun dia meninggalkan Beijing. | 走开 | 离 | 来到
 ! 北京 | Běijīng | Beijing
 
 @ g3-36 | 别人、咱们、其他、怎样 | Kata ganti baru
@@ -442,10 +442,10 @@
 > 别人 (biérén) berarti orang lain. 咱们 (zánmen) berarti kita dan selalu termasuk orang yang diajak bicara, sedangkan 我们 bisa tidak termasuk dia.
 > 别的 dan 其他 (qítā) berarti "yang lain": 别的东西, 其他同学.
 > 怎样 sama dengan 怎么 atau 怎么样, lebih sering dalam tulisan: 怎样学好汉语？
-[别人]的东西不要随便拿。 | Barang milik orang lain jangan diambil sembarangan. | 别别人 | 人别 | 另人
-你还要[别的]吗？ | Apakah kamu mau yang lain lagi? | 别个的 | 的别 | 别别
-[咱们]一起去吃饭吧。 | Ayo kita makan bersama. | 们咱 | 咱们们 | 咱咱
-我们应该[怎样]学好汉语？ | Bagaimana kita sebaiknya belajar bahasa Mandarin dengan baik? | 样怎 | 怎么样么 | 什么样怎
+[别人]的东西不要随便拿。 | Barang milik orang lain jangan diambil sembarangan. | 自己 | 每人 | 有人
+你还要[别的]吗？ | Apakah kamu mau yang lain lagi? | 别人 | 其中 | 别
+[咱们]一起去吃饭吧。 | Ayo kita makan bersama. | 他们 | 别人 | 你们
+我们应该[怎样]学好汉语？ | Bagaimana kita sebaiknya belajar bahasa Mandarin dengan baik? | 什么 | 哪儿 | 多少
 ! 随便 | suíbiàn | sembarangan
 
 @ g3-37 | 看书看了两个小时 | Mengulang kata kerja; lama sejak kejadian
@@ -454,9 +454,9 @@
 = Subjek + kata kerja (+ objek) + lama waktu + 了 (sudah … sejak)
 > Kalau ada objek dan pelengkap (lama waktu, derajat), kata kerjanya diulang: 他看书看了两个小时, 她唱歌唱得很好.
 > Untuk tindakan yang tidak berlangsung terus (datang, lulus, menikah), lama waktu sesudahnya berarti waktu yang sudah lewat sejak tindakan itu: 他来中国两年了 (sudah dua tahun sejak dia datang ke Tiongkok), 他们结婚十年了.
-他看书[看了]两个小时。 | Dia membaca buku selama dua jam. | 了看 | 看着 | 着看
-我来中国[两年]了。 | Sudah dua tahun saya datang ke Tiongkok. | 二年 | 两个年 | 年两
-他们结婚[十年]了。 | Mereka sudah menikah sepuluh tahun. | 年十 | 十个年 | 十年个
+他看书[看了]两个小时。 | Dia membaca buku selama dua jam. | 看着 | 在看 | 看得
+我来中国[两年]了。 | Sudah dua tahun saya datang ke Tiongkok. | 二年 | 两个年 | 两岁
+他们结婚[十年]了。 | Mereka sudah menikah sepuluh tahun. | 十个年 | 十岁 | 十号
 
 @ g3-38 | 前面走过来一个人 | Muncul dan hilang
 & 77 78
@@ -464,7 +464,7 @@
 = Tempat + kata kerja + pelengkap + 了 + jumlah + orang / benda (hilang)
 > Untuk menyatakan sesuatu muncul atau hilang di suatu tempat, tempatnya diletakkan di depan dan yang muncul atau hilang di belakang: 前面走过来一个人 (dari depan datang seseorang), 我们班走了两个学生 (dua murid pergi dari kelas kami).
 > Orang atau benda yang muncul biasanya belum dikenal, jadi memakai bilangan + satuan, bukan 这/那.
-前面走[过来]一个_人。 | Dari depan datang seseorang. | 来过 | 过去来 | 着过来
+前面走[过来]一个_人。 | Dari depan datang seseorang. | 过去 | 下去 | 起来
 我们班新来[了]两个学生。 | Kelas kami kedatangan dua murid baru. | 着了 | 过着 | 地
 楼上搬走[了]一家人。 | Satu keluarga di lantai atas sudah pindah. | 着了 | 过着 | 地
 ! 搬 | bān | pindah, mengangkut
@@ -478,8 +478,8 @@
 > Kalau kata benda punya beberapa keterangan, urutannya: pemilik → 这/那 → bilangan + satuan → sifat + 的 → benda. Contoh: 我妈妈的那件红色的大衣.
 > Dua kata yang menunjuk hal yang sama bisa diletakkan berdampingan: 我们大家, 他自己, 我的朋友小王.
 [学汉语]很有意思。 | Belajar bahasa Mandarin itu menarik. | 学汉语的是 | 是学汉语地 | 学得汉语
-这是[我妈妈的那件]红色的大衣。 | Ini mantel merah milik ibu saya itu. | 那件我妈妈的 | 我妈妈那的件 | 件那我妈妈的
-这件事你[自己]决定吧。 | Urusan ini putuskan sendiri saja. | 己自 | 自 | 自己们
+这是[我妈妈的那件]红色的大衣。 | Ini mantel merah milik ibu saya itu. | 我爸爸的那件 | 我妈妈的那条 | 我妈妈的那双
+这件事你[自己]决定吧。 | Urusan ini putuskan sendiri saja. | 别人 | 大家 | 一样
 ! 大衣 | dàyī | mantel
 ! 决定 | juédìng | memutuskan
 ! 件 | jiàn | (satuan baju, urusan)
@@ -492,8 +492,8 @@
 > 不 A 不 B dengan dua kata sifat berlawanan berarti pas: 不大不小 (tidak besar tidak kecil), 不冷不热 (tidak dingin tidak panas).
 > 不怎么样 berarti biasa saja, kurang bagus: 这个电影不怎么样.
 > A 了 (就) B berarti B dilakukan setelah A selesai: 你吃了饭就去吧, 下了课我们去打球.
-这双鞋[不大不小]，正合适。 | Sepasang sepatu ini tidak besar tidak kecil, pas sekali. | 不大小不 | 大不小不 | 不大没小
-那家饭馆的菜[不怎么样]。 | Masakan di restoran itu biasa saja. | 怎么样不 | 不怎样么 | 没怎么样不
+这双鞋[不大不小]，正合适。 | Sepasang sepatu ini tidak besar tidak kecil, pas sekali. | 又大又小 | 大大小小 | 有大有小
+那家饭馆的菜[不怎么样]。 | Masakan di restoran itu biasa saja. | 怎么样 | 不一样 | 没问题
 你吃[了]饭就去吧。 | Setelah makan, pergilah. | 得 | 过着 | 地
 ! 鞋 | xié | sepatu
 ! 合适 | héshì | pas, cocok

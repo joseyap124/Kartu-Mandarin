@@ -31,7 +31,7 @@
 = Tempat + kata kerja + 有 + benda (tertera, terpasang)
 > 有着 berarti memiliki dan dipakai dalam bahasa tulis dengan objek abstrak: 中国有着悠久的历史 (Tiongkok memiliki sejarah panjang).
 > Kata kerja + 有 menyatakan sesuatu tertempel atau tertulis di tempat itu: 盒子上写有名字 (di kotak tertulis nama), 墙上挂有一幅画.
-中国[有着]悠久的历史。 | Tiongkok memiliki sejarah yang panjang. | 着有 | 有过着 | 有得
+中国[有着]悠久的历史。 | Tiongkok memiliki sejarah yang panjang. | 属于 | 拿着 | 成为
 盒子上写[有]他的名字。 | Di kotak itu tertulis namanya. | 是有 | 在 | 着有
 ! 悠久 | yōujiǔ | lama, panjang (sejarah)
 ! 盒子 | hézi | kotak
@@ -47,7 +47,7 @@
 > 得不得了 berarti "luar biasa, bukan main": 他高兴得不得了.
 他高兴[得]跳了起来。 | Dia begitu senang sampai melompat. | 吗 | 过 | 把
 今天走了一天，累[得]我腿都疼了。 | Hari ini berjalan seharian, capeknya sampai kaki saya sakit. | 地 | 过 | 吗
-听到这个消息，她高兴得[不得了]。 | Mendengar kabar ini, dia senang bukan main. | 不了得 | 得不了 | 了不得了
+听到这个消息，她高兴得[不得了]。 | Mendengar kabar ini, dia senang bukan main. | 不得不 | 来不及 | 说不定
 ! 团团转 | tuántuánzhuàn | kalang kabut
 ! 合 | hé | menutup, merapatkan
 
@@ -56,9 +56,9 @@
 = Kata kerja + 得 / 不得 (boleh / tidak boleh, bisa / tidak bisa)
 > Kata kerja + 不得 menyatakan sesuatu tidak boleh atau tidak pantas dilakukan karena berbahaya atau tidak baik: 这种蘑菇吃不得 (jamur jenis ini tidak boleh dimakan), 这个人得罪不得 (orang ini jangan sampai disinggung).
 > 不得了 adalah ungkapan tetap. Sebagai seruan artinya "gawat!": 不得了了，着火了！ Sesudah 得 artinya "bukan main" (高兴得不得了).
-这种蘑菇吃[不得]。 | Jamur jenis ini tidak boleh dimakan. | 得不 | 没得 | 不了得
-他的腰受伤了，动[不得]。 | Pinggangnya cedera, tidak boleh digerakkan. | 得不 | 没得 | 不了得
-[不得了]了，着火了！ | Gawat, ada kebakaran! | 得不了 | 不了得 | 了不得了
+这种蘑菇吃[不得]。 | Jamur jenis ini tidak boleh dimakan. | 不完 | 不到 | 得起
+他的腰受伤了，动[不得]。 | Pinggangnya cedera, tidak boleh digerakkan. | 不到 | 得了 | 不着
+[不得了]了，着火了！ | Gawat, ada kebakaran! | 不得不 | 了不起 | 来得及
 ! 蘑菇 | mógu | jamur
 ! 腰 | yāo | pinggang
 ! 着火 | zháohuǒ | terbakar, kebakaran
@@ -73,9 +73,9 @@
 > 下来 menyatakan perubahan dari kuat ke lemah atau dari gerak ke diam: 教室里安静下来了, 天黑下来了.
 > 起来 menyatakan keadaan mulai muncul dan meningkat: 天气热起来了, 街上热闹起来了.
 > 下去 menyatakan keadaan terus berlanjut: 他再瘦下去就不健康了. 过来 berarti kembali sadar atau normal (醒过来), 过去 berarti kehilangan kesadaran (昏过去).
-老师一进来，教室里就安静[下来]了。 | Begitu guru masuk, kelas langsung menjadi tenang. | 上去 | 来下 | 下着
-春节快到了，街上热闹[起来]了。 | Tahun Baru Imlek hampir tiba, jalanan mulai ramai. | 起去 | 来起 | 起着
-他睡了一天，终于醒[过来]了。 | Dia tidur seharian, akhirnya siuman juga. | 过去来 | 来过 | 过着
+老师一进来，教室里就安静[下来]了。 | Begitu guru masuk, kelas langsung menjadi tenang. | 上去 | 过来 | 出去
+春节快到了，街上热闹[起来]了。 | Tahun Baru Imlek hampir tiba, jalanan mulai ramai. | 下去 | 过来 | 出去
+他睡了一天，终于醒[过来]了。 | Dia tidur seharian, akhirnya siuman juga. | 下去 | 上去 | 出去
 ! 醒 | xǐng | bangun, sadar
 ! 春节 | Chūnjié | Tahun Baru Imlek
 
@@ -103,7 +103,7 @@
 = A，便 + B (lalu, maka; bahasa tulis)
 > 一旦 (yídàn) berarti "sekali (terjadi)…, maka…", untuk keadaan yang belum terjadi dan akibatnya besar: 一旦出了问题，就很难解决.
 > 便 (biàn) sama dengan 就, tetapi lebih formal: 他吃完饭便出去了.
-[一旦]出了问题，[就]很难解决。 | Sekali muncul masalah, akan sulit diselesaikan. | 一旦…才 | 一下…就 | 就…一旦
+[一旦]出了问题，[就]很难解决。 | Sekali muncul masalah, akan sulit diselesaikan. | 一旦…才 | 虽然…却 | 除非…就
 他吃完饭[便]出去了。 | Selesai makan dia lalu keluar. | 便是 | 方便 | 便了
 ! 方便 | fāngbiàn | praktis, mudah
 
@@ -115,9 +115,9 @@
 > 假如 (jiǎrú) sama dengan 如果, sedikit formal: 假如我是你，我就不去了.
 > 万一 (wànyī) berarti "kalau-kalau, seandainya (terjadi hal buruk)": 带上伞吧，万一下雨呢.
 > 要不然 dan 不然 (bùrán) berarti "kalau tidak": 快走吧，要不然就迟到了.
-[假如]我是你，我[就]不去了。 | Andaikan saya jadi kamu, saya tidak akan pergi. | 假如…才 | 虽然…就 | 就…假如
-带上伞吧，[万一]下雨呢。 | Bawalah payung, kalau-kalau hujan. | 一万 | 万 | 万万一
-快走吧，[要不然]就迟到了。 | Ayo cepat pergi, kalau tidak kita akan terlambat. | 不要然 | 要然不 | 然要不
+[假如]我是你，我[就]不去了。 | Andaikan saya jadi kamu, saya tidak akan pergi. | 虽然…就 | 因为…却 | 除非…就
+带上伞吧，[万一]下雨呢。 | Bawalah payung, kalau-kalau hujan. | 果然 | 难怪 | 反正
+快走吧，[要不然]就迟到了。 | Ayo cepat pergi, kalau tidak kita akan terlambat. | 然后 | 既然 | 虽然
 ! 伞 | sǎn | payung
 ! 迟到 | chídào | terlambat
 ! 要不然 | yàobùrán | kalau tidak
@@ -130,9 +130,9 @@
 = 总之，… (singkatnya)
 > 因而 (yīn'ér) berarti oleh karena itu, dalam bahasa tulis. 可见 (kějiàn) menarik kesimpulan dari bukti sebelumnya: 他每天都来，可见他很喜欢这里.
 > 从而 (cóng'ér) berarti "sehingga, dengan demikian", untuk hasil dari sebuah tindakan: 他改进了方法，从而提高了效率. 总之 (zǒngzhī) berarti singkatnya, untuk menyimpulkan.
-他每天都来，[可见]他很喜欢这里。 | Dia datang setiap hari, jelaslah dia sangat menyukai tempat ini. | 见可 | 可是见 | 看见可
-他们改进了方法，[从而]提高了效率。 | Mereka memperbaiki metode, sehingga meningkatkan efisiensi. | 而从 | 从是 | 从而且
-[总之]，这次旅行非常愉快。 | Singkatnya, perjalanan kali ini sangat menyenangkan. | 之总 | 总的之 | 总是之
+他每天都来，[可见]他很喜欢这里。 | Dia datang setiap hari, jelaslah dia sangat menyukai tempat ini. | 从而 | 否则 | 尽管
+他们改进了方法，[从而]提高了效率。 | Mereka memperbaiki metode, sehingga meningkatkan efisiensi. | 否则 | 尽管 | 万一
+[总之]，这次旅行非常愉快。 | Singkatnya, perjalanan kali ini sangat menyenangkan. | 从而 | 否则 | 于是
 ! 改进 | gǎijìn | memperbaiki
 ! 效率 | xiàolǜ | efisiensi
 
@@ -142,8 +142,8 @@
 = 再 + kata sifat / kata kerja + 也 + …
 > 哪怕 (nǎpà) berarti "biarpun, sekalipun", untuk keadaan yang paling sulit atau ekstrem: 哪怕再难，我也要坚持.
 > 再…也… berarti "se-… apa pun, tetap…": 再忙也要吃饭 (sesibuk apa pun tetap harus makan).
-[哪怕]再难，我[也]要坚持下去。 | Biarpun sesulit apa pun, saya tetap akan bertahan. | 哪怕…就 | 也…哪怕 | 怕哪…也
-你[再]忙[也]要吃饭。 | Sesibuk apa pun, kamu tetap harus makan. | 再…就 | 也…再 | 才…也
+[哪怕]再难，我[也]要坚持下去。 | Biarpun sesulit apa pun, saya tetap akan bertahan. | 哪怕…就 | 因为…才 | 只要…就
+你[再]忙[也]要吃饭。 | Sesibuk apa pun, kamu tetap harus makan. | 越…越 | 再…就 | 又…又
 
 @ g5-13 | 不但不……反而…… | Bukannya..., malah...
 & 10 64 65
@@ -152,8 +152,8 @@
 > 不但不…反而… berarti "bukannya…, malah…", untuk hasil yang berlawanan dengan harapan: 吃了药，病不但没好，反而更重了.
 > 反而 (fǎn'ér) sendiri berarti justru, malah.
 > 不是…，还… dalam pertanyaan retoris berarti "bukankah… masih…?": 你不是说不去吗？还去干什么？
-吃了药，病[不但没]好，[反而]更重了。 | Setelah minum obat, penyakitnya bukannya sembuh, malah makin parah. | 不但没…所以 | 不但…反而没 | 没不但…反而
-雨[不但不]停，[反而]越下越大了。 | Hujannya bukannya berhenti, malah makin deras. | 不但不…所以 | 不不但…反而 | 不但…不反而
+吃了药，病[不但没]好，[反而]更重了。 | Setelah minum obat, penyakitnya bukannya sembuh, malah makin parah. | 不但…而且 | 虽然…但是 | 因为…所以
+雨[不但不]停，[反而]越下越大了。 | Hujannya bukannya berhenti, malah makin deras. | 不但…而且 | 虽然…但是 | 因为…所以
 ! 没 | méi | tidak, belum
 
 @ g5-14 | 为的是、没有……就没有…… | Tujuannya; tanpa..., tidak ada...
@@ -164,8 +164,8 @@
 > 为的是 berarti "tujuannya adalah", diletakkan di bagian kedua: 他每天早起，为的是能多学一点儿.
 > 没有A就没有B menyatakan A adalah syarat mutlak bagi B: 没有你们的帮助，就没有我的今天.
 > 不A不B dalam kalimat ringkas berarti "kalau tidak A, tidak akan B": 不见不散 (tidak akan pergi sebelum bertemu), 不去不行 (tidak pergi pun tidak bisa).
-他每天早起，[为的是]能多学一点儿。 | Dia bangun pagi setiap hari, tujuannya agar bisa belajar lebih banyak. | 为是的 | 的为是 | 是为的
-[没有]你们的帮助，[就没有]我的今天。 | Tanpa bantuan kalian, tidak akan ada saya yang sekarang. | 没有…才没有 | 有没…就有 | 没有…就有没
+他每天早起，[为的是]能多学一点儿。 | Dia bangun pagi setiap hari, tujuannya agar bisa belajar lebih banyak. | 怪的是 | 可惜的是 | 说的是
+[没有]你们的帮助，[就没有]我的今天。 | Tanpa bantuan kalian, tidak akan ada saya yang sekarang. | 有…就没有 | 没有…就有 | 除了…还有
 我们明天八点见，[不]见[不]散。 | Kita bertemu besok jam delapan, tidak akan pergi sebelum bertemu. | 没…不 | 不…没 | 别…别
 ! 散 | sàn | bubar, berpisah
 
@@ -177,9 +177,9 @@
 > 以及 (yǐjí) berarti "serta, dan" untuk menyambung kata benda atau frasa di akhir daftar: 老师、学生以及家长都来了.
 > 同 (tóng) berarti dengan atau dan, sama dengan 跟 dan 和, dalam bahasa tulis: 我同他一起去.
 > 或是…或是… berarti "entah…, entah…": 周末他或是在家休息，或是去爬山.
-老师、学生[以及]家长都参加了。 | Guru, murid, serta orang tua semuanya ikut. | 及以 | 以和 | 以是
+老师、学生[以及]家长都参加了。 | Guru, murid, serta orang tua semuanya ikut. | 以便 | 以来 | 以外
 我[同]他一起去。 | Saya pergi bersama dia. | 被 | 把 | 比
-周末他[或是]在家休息，[或是]去爬山。 | Pada akhir pekan dia entah beristirahat di rumah, entah mendaki gunung. | 还是…或是吗 | 是或…是或 | 和…和
+周末他[或是]在家休息，[或是]去爬山。 | Pada akhir pekan dia entah beristirahat di rumah, entah mendaki gunung. | 一边…一边 | 不是…而是 | 因为…所以
 ! 家长 | jiāzhǎng | orang tua murid
 ! 周末 | zhōumò | akhir pekan
 
@@ -192,9 +192,9 @@
 > 自从 (zìcóng) berarti sejak, untuk waktu di masa lalu: 自从来了中国，他的汉语进步很快.
 > 以来 (yǐlái) berarti "sejak… sampai sekarang": 今年以来, 自开学以来.
 > 从…来看 berarti "dilihat dari…": 从这一点来看. 由…组成 berarti terdiri dari: 我们班由二十个学生组成.
-[自从]来了中国，他的汉语进步很快。 | Sejak datang ke Tiongkok, bahasa Mandarinnya maju pesat. | 从自 | 自是 | 从来
-[自]开学[以来]，他一直很努力。 | Sejak awal semester, dia selalu rajin. | 自…来以 | 从…以来了 | 以来…自
-我们班[由]二十个_人[组成]。 | Kelas kami terdiri dari dua puluh orang. | 由…成组 | 被…组成 | 由…组成了着
+[自从]来了中国，他的汉语进步很快。 | Sejak datang ke Tiongkok, bahasa Mandarinnya maju pesat. | 为了 | 直到 | 关于
+[自]开学[以来]，他一直很努力。 | Sejak awal semester, dia selalu rajin. | 在…以前 | 从…以外 | 到…以来
+我们班[由]二十个_人[组成]。 | Kelas kami terdiri dari dua puluh orang. | 被…组成 | 由…属于 | 从…成为
 ! 开学 | kāixué | awal semester
 
 @ g5-17 | 朝、沿着、替、凭 | Ke arah, menyusuri, menggantikan, berdasarkan
@@ -208,7 +208,7 @@
 > 凭 (píng) berarti berdasarkan atau mengandalkan: 凭票入场 (masuk dengan tiket). 据 (jù) berarti menurut: 据说 (kabarnya), 据报道. 依据 (yījù) berarti berdasarkan, formal.
 > 较 (jiào) dalam bahasa tulis berarti "dibanding": 今年的收入较去年有所提高.
 他[朝]我笑了笑。 | Dia tersenyum ke arah saya. | 被 | 把 | 比
-我们[沿着]河边走一走吧。 | Mari kita berjalan-jalan menyusuri tepi sungai. | 着沿 | 沿了 | 沿过
+我们[沿着]河边走一走吧。 | Mari kita berjalan-jalan menyusuri tepi sungai. | 随着 | 朝着 | 当着
 你今天休息吧，我[替]你去。 | Istirahatlah hari ini, saya pergi menggantikanmu. | 被 | 把 | 比
 [据]说他下个月要结婚了。 | Kabarnya bulan depan dia akan menikah. | 剧 | 居 | 局
 ! 河边 | hébiān | tepi sungai
@@ -220,9 +220,9 @@
 > 似乎 (sìhū) berarti "sepertinya", lebih formal daripada 好像: 他似乎不太高兴.
 > 仿佛 (fǎngfú) berarti "seolah-olah", sering dalam tulisan sastra: 他仿佛又回到了小时候.
 > 似的 (shìde) di akhir perbandingan berarti "seperti…": 她高兴得像个孩子似的.
-他今天[似乎]不太高兴。 | Hari ini dia sepertinya kurang senang. | 乎似 | 以 | 似是乎
-她高兴得像个孩子[似的]。 | Dia senang seperti anak kecil. | 的似 | 是的 | 似了
-看着这些照片，我[仿佛]又回到了小时候。 | Melihat foto-foto ini, saya seolah-olah kembali ke masa kecil. | 佛仿 | 仿 | 仿佛佛
+他今天[似乎]不太高兴。 | Hari ini dia sepertinya kurang senang. | 几乎 | 似的 | 果然
+她高兴得像个孩子[似的]。 | Dia senang seperti anak kecil. | 似乎 | 仿佛 | 相似
+看着这些照片，我[仿佛]又回到了小时候。 | Melihat foto-foto ini, saya seolah-olah kembali ke masa kecil. | 似的 | 根本 | 反正
 
 @ g5-19 | 毕竟、居然、反正、简直 | Keterangan sikap pembicara
 & 10
@@ -232,10 +232,10 @@
 > 毕竟 (bìjìng) menyebut alasan yang tidak bisa diabaikan: 他毕竟还是个孩子.
 > 居然 (jūrán) berarti ternyata, untuk hal yang mengejutkan. 果然 (guǒrán) berarti benar saja, sesuai dugaan.
 > 反正 (fǎnzhèng) berarti "toh, bagaimanapun hasilnya sama": 反正没事，我陪你去吧. 根本 (gēnběn) + 不/没 berarti sama sekali tidak. 简直 (jiǎnzhí) berarti benar-benar, hampir seperti.
-别怪他了，他[毕竟]还是个孩子。 | Jangan salahkan dia, bagaimanapun dia masih anak-anak. | 竟毕 | 毕 | 毕是竟
-我[根本]不认识他。 | Saya sama sekali tidak mengenalnya. | 本根 | 根 | 根本本
-天气预报说今天有雨，[果然]下雨了。 | Prakiraan cuaca bilang hari ini hujan, benar saja turun hujan. | 然果 | 果 | 果是然
-[反正]我也没事，我陪你去吧。 | Toh saya juga tidak ada urusan, saya temani kamu. | 正反 | 反 | 反正正
+别怪他了，他[毕竟]还是个孩子。 | Jangan salahkan dia, bagaimanapun dia masih anak-anak. | 竟然 | 根本 | 万一
+我[根本]不认识他。 | Saya sama sekali tidak mengenalnya. | 果然 | 万一 | 难怪
+天气预报说今天有雨，[果然]下雨了。 | Prakiraan cuaca bilang hari ini hujan, benar saja turun hujan. | 根本 | 反正 | 万一
+[反正]我也没事，我陪你去吧。 | Toh saya juga tidak ada urusan, saya temani kamu. | 果然 | 根本 | 万一
 ! 怪 | guài | menyalahkan
 ! 陪 | péi | menemani
 
@@ -249,7 +249,7 @@
 > 可 (kě) menegaskan perasaan: 这孩子可聪明了 (anak ini sungguh pintar), 你可别忘了.
 商店关门了，我[白]跑了一趟。 | Tokonya tutup, saya datang dengan sia-sia. | 白白了 | 百 | 自
 这孩子[可]聪明了！ | Anak ini sungguh pintar! | 可以 | 可是 | 可爱
-我到车站的时候，车[刚好]开走了。 | Ketika saya sampai di halte, busnya tepat baru saja berangkat. | 好刚 | 刚刚好好 | 好好刚
+我到车站的时候，车[刚好]开走了。 | Ketika saya sampai di halte, busnya tepat baru saja berangkat. | 只好 | 正在 | 从来
 
 @ g5-21 | 曾经、立刻、渐渐 | Keterangan waktu HSK 5
 & 5
@@ -259,10 +259,10 @@
 > 曾经 (céngjīng) berarti pernah, biasanya bersama 过: 我曾经在北京住过两年.
 > 立刻 (lìkè) berarti seketika. 连忙 (liánmáng) dan 急忙 (jímáng) berarti buru-buru, untuk kejadian yang sudah terjadi. 尽快 (jǐnkuài) berarti secepat mungkin.
 > 渐渐 (jiànjiàn) berarti lambat laun. 始终 (shǐzhōng) berarti dari awal sampai akhir. 早已 berarti sudah lama. 即将 (jíjiāng) berarti akan segera. 时刻 berarti setiap saat. 早晚 berarti cepat atau lambat.
-我[曾经]在北京住过两年。 | Saya pernah tinggal di Beijing selama dua tahun. | 经曾 | 经 | 已经曾
-听到电话响，他[连忙]跑过去接。 | Mendengar telepon berdering, dia buru-buru berlari mengangkatnya. | 忙连 | 连 | 连忙忙
-天气[渐渐]暖和起来了。 | Cuaca lambat laun mulai hangat. | 新新 | 渐渐渐 | 斩斩
-请你[尽快]回复我。 | Tolong balas saya secepat mungkin. | 快尽 | 尽 | 尽快快
+我[曾经]在北京住过两年。 | Saya pernah tinggal di Beijing selama dua tahun. | 从来 | 将要 | 正在
+听到电话响，他[连忙]跑过去接。 | Mendengar telepon berdering, dia buru-buru berlari mengangkatnya. | 曾经 | 渐渐 | 从来
+天气[渐渐]暖和起来了。 | Cuaca lambat laun mulai hangat. | 连忙 | 曾经 | 从来
+请你[尽快]回复我。 | Tolong balas saya secepat mungkin. | 曾经 | 渐渐 | 偶尔
 ! 北京 | Běijīng | Beijing
 ! 回复 | huífù | membalas
 
@@ -274,10 +274,10 @@
 > 老是 (lǎoshi) berarti selalu, sering dengan nada mengeluh: 他老是迟到. 通常 (tōngcháng) berarti biasanya. 时常 berarti sering.
 > 尽量 (jǐnliàng) berarti sebisa mungkin: 我会尽量早点儿来.
 > 亲自 (qīnzì) berarti melakukan sendiri secara langsung, untuk menunjukkan kesungguhan: 经理亲自去机场接他.
-他上班[老是]迟到。 | Dia selalu terlambat masuk kerja. | 是老 | 是 | 老是是
-我[通常]七点起床。 | Biasanya saya bangun jam tujuh. | 常通 | 通 | 通常常
-我会[尽量]早一点儿来。 | Saya akan berusaha datang lebih awal sebisa mungkin. | 量尽 | 量 | 尽量量
-经理[亲自]去机场接他。 | Manajer sendiri yang pergi ke bandara menjemputnya. | 自亲 | 自 | 亲自自
+他上班[老是]迟到。 | Dia selalu terlambat masuk kerja. | 尽量 | 亲自 | 从不
+我[通常]七点起床。 | Biasanya saya bangun jam tujuh. | 亲自 | 从来 | 忽然
+我会[尽量]早一点儿来。 | Saya akan berusaha datang lebih awal sebisa mungkin. | 老是 | 从来 | 互相
+经理[亲自]去机场接他。 | Manajer sendiri yang pergi ke bandara menjemputnya. | 尽量 | 互相 | 彼此
 ! 迟到 | chídào | terlambat
 
 @ g5-23 | 相当、格外、极其 | Derajat HSK 5
@@ -286,9 +286,9 @@
 > 相当 (xiāngdāng) berarti cukup, lumayan, bahkan sangat: 这个问题相当复杂.
 > 格外 (géwài) berarti terutama, lebih dari biasanya: 今天的月亮格外圆.
 > 极其 (jíqí) berarti sangat sekali, formal. 过于 (guòyú) berarti terlalu, dengan nada kurang setuju: 你过于担心了. 较 berarti relatif, dalam tulisan.
-这个问题[相当]复杂。 | Masalah ini cukup rumit. | 当相 | 相 | 相当当
-中秋节的月亮[格外]圆。 | Bulan saat Festival Pertengahan Musim Gugur terutama bulat. | 外格 | 格 | 格外外
-你[过于]担心了，没事的。 | Kamu terlalu khawatir, tidak apa-apa. | 于过 | 过 | 过于于
+这个问题[相当]复杂。 | Masalah ini cukup rumit. | 稍微 | 多么 | 一点儿
+中秋节的月亮[格外]圆。 | Bulan saat Festival Pertengahan Musim Gugur terutama bulat. | 稍微 | 多么 | 一点儿
+你[过于]担心了，没事的。 | Kamu terlalu khawatir, tidak apa-apa. | 格外 | 相当 | 稍微
 ! 中秋节 | Zhōngqiū Jié | Festival Pertengahan Musim Gugur
 
 @ g5-24 | 彼此、如此、木头 | Kata ganti dan akhiran HSK 5
@@ -299,9 +299,9 @@
 > 如此 (rúcǐ) berarti begitu atau demikian, dalam bahasa tulis: 原来如此 (oh, ternyata begitu).
 > 本 (běn) berarti "ini, kami (pihak sendiri)" dalam bahasa resmi: 本人, 本校, 本店.
 > Akhiran 头 (tou) membentuk kata benda: 木头 (kayu), 石头 (batu), 甜头 (keuntungan, rasa manis).
-我们是老朋友了，[彼此]都很了解。 | Kami sudah teman lama, saling memahami. | 此彼 | 彼 | 彼此此
-原来[如此]！ | Oh, ternyata begitu! | 此如 | 如 | 如此此
-这张桌子是[木头]做的。 | Meja ini terbuat dari kayu. | 头木 | 林 | 木木头
+我们是老朋友了，[彼此]都很了解。 | Kami sudah teman lama, saling memahami. | 如此 | 其余 | 任何
+原来[如此]！ | Oh, ternyata begitu! | 彼此 | 这么 | 这些
+这张桌子是[木头]做的。 | Meja ini terbuat dari kayu. | 石头 | 里头 | 骨头
 
 @ g5-25 | 朵、颗、群、眼 | Kata satuan HSK 5
 & 2 3
@@ -328,10 +328,10 @@
 > A来A去 berarti melakukan A berulang-ulang: 想来想去 (berpikir bolak-balik), 走来走去 (mondar-mandir). Dengan 都是/就是 artinya hasilnya tetap sama: 说来说去，就是不想去 (berputar-putar bicara, intinya tidak mau pergi).
 > A着A着 berarti sambil terus melakukan A, tiba-tiba terjadi sesuatu: 他说着说着就哭了.
 > 没A没B berarti tanpa aturan atau tanpa batas: 没大没小 (tidak sopan kepada yang lebih tua). 说A就A berarti langsung terjadi tanpa menunggu: 说走就走.
-他在房间里[走来走去]。 | Dia mondar-mandir di dalam kamar. | 走去走来 | 来走去走 | 走走来去
+他在房间里[走来走去]。 | Dia mondar-mandir di dalam kamar. | 走着走着 | 说来说去 | 跑上跑下
 她说[着]说[着]就哭了。 | Sambil terus bercerita, dia tiba-tiba menangis. | 了…了 | 过…过 | 得…得
-我们[说走就走]吧！ | Ayo kita langsung berangkat saja! | 走说就走 | 说就走走 | 就说走走
-你想[来]想[去]，到底想好了没有？ | Kamu berpikir bolak-balik, sebenarnya sudah memutuskan belum? | 来…来 | 过…过 | 着…去
+我们[说走就走]吧！ | Ayo kita langsung berangkat saja! | 走来走去 | 边走边说 | 越走越远
+你想[来]想[去]，到底想好了没有？ | Kamu berpikir bolak-balik, sebenarnya sudah memutuskan belum? | 上…下 | 大…小 | 过…过
 ! 没 | méi | tidak, belum
 
 @ g5-27 | 用不着、不管怎样说 | Tidak perlu; bagaimanapun juga
@@ -342,9 +342,9 @@
 > 用不着 (yòngbuzháo) berarti tidak perlu: 这点儿小事，用不着麻烦你.
 > 不管怎样说 berarti "bagaimanapun juga, apa pun alasannya": 不管怎样说，你都不应该骗人.
 > 真有你的 adalah seruan kagum (kadang setengah menyindir): "hebat juga kamu!"
-这么一点儿小事，[用不着]麻烦你。 | Hal sekecil ini, tidak perlu merepotkanmu. | 用着不 | 不用着 | 用不了着
+这么一点儿小事，[用不着]麻烦你。 | Hal sekecil ini, tidak perlu merepotkanmu. | 来不及 | 忍不住 | 怪不得
 [不管]怎样说，你都不应该骗人。 | Bagaimanapun juga, kamu tidak boleh membohongi orang. | 尽管 | 不过 | 虽然
-这么难的题都做出来了，真有[你的]！ | Soal sesulit ini pun bisa kamu kerjakan, hebat juga kamu! | 的你 | 你们 | 你了
+这么难的题都做出来了，真有[你的]！ | Soal sesulit ini pun bisa kamu kerjakan, hebat juga kamu! | 我的 | 自己 | 他
 ! 骗 | piàn | menipu, membohongi
 
 @ g5-28 | 走也不是，留也不是 | Serba salah
@@ -358,7 +358,7 @@
 > X是它，Y也是它 berarti hal yang sama punya dua sisi: 成功是它，失败也是它 (yang membuat berhasil itu, yang membuat gagal juga itu).
 > X着也是X着 berarti "toh sedang X juga, jadi sekalian…": 闲着也是闲着，我帮你吧.
 他站在门口，走[也]不是，留也不是。 | Dia berdiri di depan pintu, mau pergi salah, mau tinggal pun salah. | 吗 | 被 | 把
-闲着[也是]闲着，我来帮你吧。 | Toh saya juga sedang menganggur, saya bantu kamu saja. | 是也 | 还是是 | 都是了
+闲着[也是]闲着，我来帮你吧。 | Toh saya juga sedang menganggur, saya bantu kamu saja. | 不是 | 还要 | 就要
 ! 留 | liú | tinggal, tetap
 ! 闲 | xián | senggang, menganggur
 

@@ -94,11 +94,12 @@ menulis `web/grammar.json`. Daftar butir resmi (新版HSK考试大纲 2025, dari
 minimal satu pola. Contoh memakai kosakata sampai tingkat itu (jebakan pemotongan sama dengan Bacaan). Kata kunci
 ditulis dalam kurung siku `[...]`, dan setiap contoh membawa tiga pilihan salah yang **pasti salah**: bukan kalimat
 lain yang tetap gramatikal (mis. 很喜欢 untuk 都喜欢, 还去 untuk 再去, 是 + kata sifat yang bisa dibaca sebagai
-penegasan). Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memeriksanya. Setelah mengubah, jalankan `python3 scripts/grammar.py`, `npm test`, dan `check-pinyin.js`.
+penegasan). Isinya kata sungguhan yang ditolak oleh arti atau tata bahasanya, bukan hanzi jawaban yang diacak (来从 untuk 从来
+bisa dijawab tanpa mengerti apa-apa), kecuali urutan kata yang memang ditanyakan. Pilihan tidak boleh memuat tanda sumber (`{}`, `_`, `[]`); tes memeriksanya. Setelah mengubah, jalankan `python3 scripts/grammar.py`, `npm test`, dan `check-pinyin.js`.
 
 ## Belajar per bab
 
-Lima langkah per bab (Kata baru, Cerita, Tata bahasa, Kalimat, Tes bab), sejauh ini untuk 55 bab HSK 1–3. Kata diambil
+Lima langkah per bab (Kata baru, Cerita, Tata bahasa, Kalimat, Tes bab), sejauh ini untuk 84 bab HSK 1–4. Kata diambil
 dari set bab itu dan ceritanya dari `readings.json`; yang ditulis khusus hanya situasi, pembicara, dan tata bahasa
 yang muncul di cerita: `scripts/bab/hsk<n>.txt` (format di awal `scripts/bab.py`) → `web/lessons-<n>.json`, satu berkas per
 tingkat yang baru diambil saat tingkat itu dibuka.
@@ -125,6 +126,7 @@ tingkat yang baru diambil saat tingkat itu dibuka.
 - Dipakai bersama layar lain: `askOrder()` (Susun kalimat), `gapHtml()` (Latihan tata bahasa; jawaban seperti 太…了 mengisi
   dua celah), `readWords()` (Bacaan), `addSet()` (Pustaka). `fromChapter` mengingat bab tempat sebuah mode dibuka, supaya ✕
   kembali ke sana.
+- Kalimat isian yang sudah menjadi contoh polanya ditulis sebagai nomor contohnya (`% 0 2`), tidak disalin.
 - Tingkat berikutnya: tambah `scripts/bab/hsk<n>.txt`, naikkan `PATH_TOP` di `app.js`, dan daftarkan `lessons-<n>.json` di
   `FILES` `web/sw.js` (diperiksa `test/lesson.test.js`). `pathLevel()` menentukan tingkat yang ditawarkan di Beranda: tingkat bab
   yang terakhir dikerjakan, atau tingkat set yang terakhir dipakai, lalu tingkat berikutnya setelah semua babnya selesai.

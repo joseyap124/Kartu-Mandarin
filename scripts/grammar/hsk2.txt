@@ -59,7 +59,7 @@
 > 有时候 (yǒushíhou) atau 有时 berarti kadang-kadang. 常, 常常, dan 经常 (jīngcháng) berarti sering. Keterangan ini diletakkan sesudah subjek dan sebelum kata kerja.
 > Bentuk negatif 经常 biasanya 不常: 我不常喝咖啡.
 十点了，他[还]在睡觉。 | Sudah jam sepuluh, dia masih tidur. | 再 | 和 | 对
-他[还没]来呢。 | Dia belum datang. | 不还 | 再没 | 没还
+他[还没]来呢。 | Dia belum datang. | 已经 | 还是 | 再没
 我[有_时候]坐出租车，有_时候走路。 | Kadang-kadang saya naik taksi, kadang-kadang berjalan kaki. | 有点儿 | 一点儿 | 一下
 我们[经常]一起去跑步。 | Kami sering pergi lari bersama. | 有点儿 | 一下 | 最近一点儿
 ! 没 | méi | tidak, belum
@@ -117,10 +117,10 @@
 > 上, 下, 进, 出, 回, dan 过 bisa digabung dengan 来 atau 去 untuk menunjukkan arah yang lebih lengkap: 走出来 (berjalan keluar ke arah sini), 跑回去 (berlari kembali ke sana), 站起来 (berdiri), 坐下来 (duduk).
 > Kalau objeknya tempat, letakkan di depan 来/去: 走进教室来, 跑回家去.
 > 起来 menunjukkan gerak ke atas dari posisi duduk atau berbaring: 他站起来了.
-他从房间里走[出来]了。 | Dia berjalan keluar dari kamar. | 出着 | 来出 | 着出
-请大家站[起来]。 | Silakan semua berdiri. | 起着 | 来起 | 过起
-你坐[下来]，休息一下。 | Duduklah, istirahat sebentar. | 下着 | 来下 | 过下
-我的手机还在家里，我要跑[回去]拿。 | Ponsel saya masih di rumah, saya harus lari kembali mengambilnya. | 回着 | 去回 | 着回
+他从房间里走[出来]了。 | Dia berjalan keluar dari kamar. | 进来 | 上去 | 起来
+请大家站[起来]。 | Silakan semua berdiri. | 下来 | 回来 | 进去
+你坐[下来]，休息一下。 | Duduklah, istirahat sebentar. | 出去 | 出来 | 回来
+我的手机还在家里，我要跑[回去]拿。 | Ponsel saya masih di rumah, saya harus lari kembali mengambilnya. | 回来 | 出来 | 起来
 
 @ g2-11 | 两个小时 | Lama waktu dan selisih jumlah
 & 52 53
@@ -129,9 +129,9 @@
 > Lama waktu diletakkan sesudah kata kerja: 我睡了八个小时 (saya tidur delapan jam). Jangan di depan kata kerja.
 > Kalau ada objek, polanya kata kerja + lama waktu + (的) + objek (我学了两年汉语), atau kata kerja diulang (我学汉语学了两年).
 > Bilangan sesudah kata sifat menyatakan selisih: 他大我两岁 atau 他比我大两岁 (dia dua tahun lebih tua dari saya). Kata kerja + 一下 juga menyatakan waktu yang singkat.
-我每天睡[八个小时]。 | Saya tidur delapan jam setiap hari. | 八点小时 | 八个点 | 八小时个
+我每天睡[八个小时]。 | Saya tidur delapan jam setiap hari. | 八点 | 八个点 | 八点钟
 我学了[两年]汉语。 | Saya sudah belajar bahasa Mandarin selama dua tahun. | 二年 | 两个年 | 两年个
-我们等了他[半个小时]。 | Kami menunggunya setengah jam. | 半小时个 | 小时半个 | 半个点
+我们等了他[半个小时]。 | Kami menunggunya setengah jam. | 两点半 | 半点 | 一半小时
 他比我大[两岁]。 | Dia dua tahun lebih tua dari saya. | 二岁 | 两个岁 | 两年岁
 
 @ g2-12 | 比 | Membandingkan: A 比 B
@@ -189,7 +189,7 @@
 > 因为 (yīnwèi) berarti karena dan 所以 (suǒyǐ) berarti jadi atau maka. Keduanya boleh dipakai bersama, tidak seperti bahasa Indonesia yang biasanya memakai salah satu saja.
 > Salah satunya boleh dihilangkan: 因为下雨，我没去 atau 下雨了，所以我没去.
 > Pertanyaannya memakai 为什么: 你为什么没来？ — 因为我生病了.
-[因为]下雨，[所以]我们没出去玩。 | Karena hujan, kami tidak keluar bermain. | 所以…因为 | 但是…虽然 | 因为…但是
+[因为]下雨，[所以]我们没出去玩。 | Karena hujan, kami tidak keluar bermain. | 虽然…但是 | 因为…但是 | 所以…因为
 他今天没来，[因为]他生病了。 | Hari ini dia tidak datang karena sakit. | 对 | 给 | 比
 我很累，[所以]想早一点儿睡觉。 | Saya sangat lelah, jadi ingin tidur lebih awal. | 对 | 给 | 比
 ! 没 | méi | tidak, belum
@@ -199,8 +199,8 @@
 = 虽然 + A，但是 / 但 + B
 > 虽然 (suīrán) berarti meskipun, dan bagian keduanya diawali 但是 atau 但 (tetapi). Dalam bahasa Mandarin keduanya biasa dipakai bersama.
 > 但是 dan 但 juga bisa berdiri sendiri: 这件衣服很好看，但是太贵了.
-[虽然]今天很冷，[但是]他没穿大衣。 | Meskipun hari ini dingin, dia tidak memakai mantel. | 所以…因为 | 但是…虽然 | 因为…虽然
-这个饭馆[虽然]不大，[但]菜很好吃。 | Meskipun restoran ini tidak besar, masakannya enak. | 所以…因为 | 但…虽然 | 因为…但
+[虽然]今天很冷，[但是]他没穿大衣。 | Meskipun hari ini dingin, dia tidak memakai mantel. | 因为…所以 | 虽然…所以 | 但是…虽然
+这个饭馆[虽然]不大，[但]菜很好吃。 | Meskipun restoran ini tidak besar, masakannya enak. | 因为…所以 | 虽然…所以 | 但…虽然
 我想去，[但是]我没有时间。 | Saya ingin pergi, tetapi saya tidak punya waktu. | 对 | 给 | 比
 ! 大衣 | dàyī | mantel
 ! 没 | méi | tidak, belum
@@ -282,8 +282,8 @@
 > Kata kerja dua suku kata diulang utuh (ABAB): 学习学习, bukan 学学习习.
 > Beberapa kata kerja bisa "dipisah" (离合词), misalnya 帮忙, 游泳, 跳舞, dan 跑步. Objek atau keterangan masuk di tengah: 帮我的忙, 游了一个小时泳, 跑跑步. Jadi jangan 帮忙我; katakan 帮我 atau 帮我的忙.
 这件衣服很漂亮，我可以[看看{kan}]吗？ | Baju ini cantik, bolehkah saya melihatnya? | 看过看 | 看看过 | 着看
-你太累了，[休息休息]吧。 | Kamu terlalu lelah, istirahatlah sebentar. | 休休息息 | 休息休 | 息休息休
-他[看了看]手机，没说话。 | Dia melihat ponselnya sebentar, tidak berkata apa-apa. | 看看了 | 了看看 | 看着看
+你太累了，[休息休息]吧。 | Kamu terlalu lelah, istirahatlah sebentar. | 休休息息 | 休息休 | 休息过
+他[看了看]手机，没说话。 | Dia melihat ponselnya sebentar, tidak berkata apa-apa. | 看看了 | 看不看 | 看一看了
 你能[帮我]一下吗？ | Bisakah kamu membantu saya sebentar? | 帮忙我 | 我帮忙 | 忙帮我
 ! 没 | méi | tidak, belum
 
@@ -294,9 +294,9 @@
 > Kata sifat yang diulang terdengar lebih hidup dan lebih kuat: 高高的 (tinggi sekali), 慢慢地走 (berjalan pelan-pelan).
 > Kata sifat dua suku kata diulang per suku kata (AABB): 漂亮 → 漂漂亮亮, 高兴 → 高高兴兴.
 > Kata sifat yang sudah diulang tidak memakai 很 lagi. Jangan 很高高的.
-她有一双[大_大的]眼睛。 | Dia punya sepasang mata yang besar. | 很大大 | 大大很 | 大的大
-她每天都穿得[漂漂亮亮]的。 | Setiap hari dia berpakaian rapi dan cantik. | 漂亮漂亮 | 很漂漂亮亮 | 漂漂亮
-孩子们[高高兴兴]地{de}去上学了。 | Anak-anak berangkat sekolah dengan gembira. | 高兴高兴 | 很高高兴兴 | 高高兴
+她有一双[大_大的]眼睛。 | Dia punya sepasang mata yang besar. | 很大大的 | 大大地 | 大得很
+她每天都穿得[漂漂亮亮]的。 | Setiap hari dia berpakaian rapi dan cantik. | 漂亮漂亮 | 很漂漂亮亮 | 漂亮极了
+孩子们[高高兴兴]地{de}去上学了。 | Anak-anak berangkat sekolah dengan gembira. | 高兴高兴 | 很高高兴兴 | 高兴极了
 ! 双 | shuāng | pasang (satuan)
 ! 漂漂亮亮 | piàopiàoliàngliàng | cantik sekali, rapi
 ! 高高兴兴 | gāogāoxìngxìng | dengan gembira
@@ -308,8 +308,8 @@
 > 可能 (kěnéng) berarti mungkin. Letaknya di depan kata kerja atau di awal kalimat: 他可能不来了, 可能他不来了.
 > 不可能 berarti tidak mungkin: 这不可能！
 外面[可能]要下雨了。 | Di luar mungkin akan hujan. | 可以 | 会能 | 能够要
-他今天[可能]不来了。 | Hari ini dia mungkin tidak datang. | 能会 | 能可 | 可不
-这[不可能]！ | Ini tidak mungkin! | 不能可 | 不可以能 | 可能不没
+他今天[可能]不来了。 | Hari ini dia mungkin tidak datang. | 可以 | 一定 | 已经
+这[不可能]！ | Ini tidak mungkin! | 不可以 | 不应该 | 不愿意
 
 @ g2-27 | 为什么、自己、这么 | Mengapa, sendiri, begini, setiap
 & 5 6 7
@@ -340,9 +340,9 @@
 > Bilangan + satuan juga bisa menyatakan urutan: 三楼 (lantai tiga), 五号 (nomor lima).
 这个手机[五千]块钱。 | Ponsel ini harganya lima ribu yuan. | 五十百 | 五千个 | 五个千
 我们班有[二十多]个学生。 | Kelas kami punya dua puluhan murid. | 二十个多 | 多二十 | 二多十
-我等了[一个多]小时。 | Saya menunggu lebih dari satu jam. | 一多个 | 个一多 | 一个个
-他家有[一{yí}万]本书。 | Di rumahnya ada sepuluh ribu buku. | 十千 | 一千十 | 万一
-桌子上有[好多]书。 | Di atas meja ada banyak sekali buku. | 好几多 | 很多么 | 多好
+我等了[一个多]小时。 | Saya menunggu lebih dari satu jam. | 一多个 | 多一个 | 一个几
+他家有[一{yí}万]本书。 | Di rumahnya ada sepuluh ribu buku. | 十千 | 一千 | 十万
+桌子上有[好多]书。 | Di atas meja ada banyak sekali buku. | 好几 | 多么 | 多少
 ! 好多 | hǎoduō | banyak sekali
 
 @ g2-29 | 条、位、间、包、次 | Kata satuan baru
@@ -394,7 +394,7 @@
 = …的 (kata benda dihilangkan)
 > Seperti kata sifat, kata kerja atau kalimat pendek bisa menerangkan kata benda lewat 的. Bagian keterangan selalu di depan: 我买的书 (buku yang saya beli), 来中国的人 (orang yang datang ke Tiongkok).
 > Kalau kata bendanya sudah jelas, kata benda itu boleh dihilangkan: 这本书是我的 (buku ini punya saya), 我要红的 (saya mau yang merah), 他是开车的 (dia sopir).
-这是我昨天[买的]书。 | Ini buku yang saya beli kemarin. | 的买 | 买了 | 买着
+这是我昨天[买的]书。 | Ini buku yang saya beli kemarin. | 买了 | 买着 | 买过
 那个穿红色衣服[的]人是我姐姐。 | Orang yang memakai baju merah itu kakak perempuan saya. | 地 | 得 | 了
 这个包不是我[的]。 | Tas ini bukan milik saya. | 地 | 得 | 着
 我不要这个，我要白色[的]。 | Saya tidak mau yang ini, saya mau yang putih. | 地 | 得 | 着
@@ -420,7 +420,7 @@
 = kata kerja 1 + (objek) + kata kerja 2 (berurutan)
 > 什么的 di akhir daftar berarti "dan lain-lain": 我买了苹果、西瓜什么的.
 > Dua kata kerja bisa berurutan tanpa kata sambung untuk menyatakan tujuan atau cara: 去商店买东西 (pergi ke toko untuk membeli barang), 坐车去学校 (naik kendaraan ke sekolah), 有时间看书 (punya waktu untuk membaca).
-我喜欢打篮球、踢足球[什么的]。 | Saya suka main basket, sepak bola, dan lain-lain. | 什么 | 怎么的 | 等什么
+我喜欢打篮球、踢足球[什么的]。 | Saya suka main basket, sepak bola, dan lain-lain. | 什么 | 是什么 | 怎么样
 周末我经常[去]商店买东西。 | Pada akhir pekan saya sering pergi ke toko untuk berbelanja. | 往去 | 在去 | 去在
 我今天没有时间[看]电影。 | Hari ini saya tidak punya waktu untuk menonton film. | 看了 | 看得 | 看地
 ! 篮球 | lánqiú | bola basket

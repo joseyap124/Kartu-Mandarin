@@ -1,15 +1,17 @@
 // Browser tests: Belajar per bab. The list of chapters, a chapter, and its five steps from the first word to the test.
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { examplesOf, linesOf, piecesOf } from '../web/lib/lesson.js';
 import { shortMeaning } from '../web/lib/placement.js';
 import { chunksOf } from '../web/lib/sentence.js';
 import { URL, device, fakeDrive, fakeEar, noOverflow, open, question, seed, shot, state, stubSpeech, sync, textIs } from './helpers.js';
 
-const read = (f) => JSON.parse(readFileSync(new globalThis.URL(`../web/${f}`, import.meta.url), 'utf8'));
+const file = (f) => new globalThis.URL(`../web/${f}`, import.meta.url);
+const read = (f) => JSON.parse(readFileSync(file(f), 'utf8'));
+const LEVELS = [1, 2, 3, 4, 5, 6].filter((lv) => existsSync(file(`lessons-${lv}.json`)));
 const HSK1 = read('lessons-1.json');
-const LESSONS = [...HSK1, ...read('lessons-2.json'), ...read('lessons-3.json')];
+const LESSONS = LEVELS.flatMap((lv) => read(`lessons-${lv}.json`));
 const STORIES = read('readings.json');
 /** What the screens of a chapter ask about: its cards, its story, and the sentences of the story and of the cards. */
 function chapter(id) {
@@ -38,10 +40,10 @@ function rightOption(s, { ch, story, cards, sentences }) {
   if (s.kind === 'arti') return shortMeaning(cards.find((c) => c.h === s.word).m);
   if (s.kind === 'hanzi') return cards.find((c) => c.m === s.mean && s.opts.includes(c.h)).h; // 星期天 and 星期日 mean the same
   if (s.kind === 'suara') return s.said;
-  if (s.kind === 'paham') { const q = story.q.find((x) => x.q === s.ask); return q.o[q.a]; }
+  if (s.kind === 'paham') { const q = [...story.q, ...(ch.cq || []).flat().map((x) => x[0])].find((x) => x.q === s.ask); return q.o[q.a]; }
   if (s.kind === 'tata') return ch.g.find((g) => g.q[0] === s.ask).q[1][0][0];
   if (s.kind === 'isi') return ch.g.flatMap((g) => g.x).find((ex) => ex[2] === s.tr && s.opts.includes(ex[4]))[4];
-  return sentences.find((x) => x.zh === s.said).tr; // simak
+  return sentences.find((x) => x.zh === s.said && s.opts.includes(x.tr))?.tr; // simak; the story and a card may translate a sentence differently
 }
 /** Answers the screen that is open, right or wrong, and goes on; says what it was. */
 async function answer(page, x, ok = true) {
@@ -249,6 +251,43 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     await page.close();
   });
 
+  test('a long story comes in parts: each has its questions and a sentence to understand by ear, and is kept', async () => {
+    const x = chapter('hsk4-01');
+    const { page, errors } = await open();
+    await stubSpeech(page);
+    await go(page, '#bab/hsk4-01');
+    await textIs(page, '.psteps', /Dengar dan baca · 3 bagian/);
+    const asks = x.ch.cq.map((l) => l.length + 1); // and the sentence to understand by ear
+    const kept = async () => { const { c, cr, cn } = (await state(page)).path['hsk4-01']; return [c, cr, cn]; };
+    await go(page, '#langkah/hsk4-01-cerita');
+    await textIs(page, 'header.top h1', /Cerita · bagian 1 dari 3/);
+    let missed = '';
+    let seen = await play(page, x, (s) => s.kind === 'paham' && !missed && (missed = s.ask));
+    assert.deepEqual([of(seen, 'baca').length, of(seen, 'paham').length, of(seen, 'simak').length], [x.ch.c[0], asks[0] - 1, 1]);
+    await textIs(page, '.score', new RegExp(`Bagian 1 dari 3 selesai\\s+${asks[0] - 1} dari ${asks[0]} soal benar`));
+    assert.deepEqual(await kept(), [1, asks[0] - 1, asks[0]]);
+    // Closed here, the story goes on with part 2.
+    await page.locator('header.top a.icon').click();
+    await textIs(page, '.psteps', /Dengar dan baca · bagian 2 dari 3/);
+    await primary(page).click(); // Mulai: Kata baru stays the first step
+    await page.waitForSelector('#sure');
+    await go(page, '#langkah/hsk4-01-cerita');
+    await textIs(page, 'header.top h1', /Cerita · bagian 2 dari 3/);
+    assert.equal(await page.locator('#tale .line').count(), 1);
+    assert.equal(await page.evaluate(() => window.__said.at(-1)), x.lines[x.ch.c[0]].zh, 'the first line of part 2 is played');
+    await play(page, x);
+    await page.locator('#go').click(); // Lanjut: bagian 3
+    await textIs(page, 'header.top h1', /Cerita · bagian 3 dari 3/);
+    seen = await play(page, x);
+    assert.equal(of(seen, 'baca').length, x.ch.c[2]);
+    const sum = asks.reduce((a, b) => a + b);
+    await textIs(page, '.score', new RegExp(`Cerita selesai\\s+${sum - 1} dari ${sum} soal benar`));
+    const S = await state(page);
+    assert.deepEqual([S.path['hsk4-01'].c, S.reads[x.story.id].score, S.reads[x.story.id].n], [3, sum - 1, sum]);
+    assert.deepEqual(errors, []);
+    await page.close();
+  });
+
   test('saying a sentence: the words not heard are named; without a recognizer it is recorded instead', async () => {
     const x = chapter('hsk1-08');
     const { page, errors } = await open();
@@ -326,7 +365,7 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     await go(page, '#bab/1');
     await page.waitForSelector('.path');
     const chips = page.locator('.levels .chip');
-    assert.deepEqual(await chips.allInnerTexts(), ['HSK 1', 'HSK 2', 'HSK 3']);
+    assert.deepEqual(await chips.allInnerTexts(), LEVELS.map((lv) => `HSK ${lv}`));
     await chips.nth(1).click();
     await textIs(page, '.psum', /0 dari 15 bab selesai/);
     assert.equal(await page.locator('.levels [aria-current="page"]').innerText(), 'HSK 2');

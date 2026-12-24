@@ -163,7 +163,7 @@ export function piecesOf(lines, lv = 1) {
   const seen = new Set();
   for (const l of lines) {
     const s = l.said || l;
-    if (/[“”]/.test(s.zh) || /"/.test(s.tr)) continue; // a quote that goes on, or words after it
+    if (/[“”]/.test(s.zh) || /"/.test(s.tr) || !/[。！？]$/.test(s.zh)) continue; // a quote that goes on, words after it, or a line that only leads to the next one
     const cut = [[]];
     for (const w of s.words) {
       cut[cut.length - 1].push(w);

@@ -41,6 +41,14 @@ test('contoh: kata membentuk kalimat, kata kunci ada, jawaban = kata kunci', () 
   }
 });
 
+test('pilihan salah: kata sungguhan, bukan hanzi jawabannya yang diacak (kecuali soal urutan kata)', () => {
+  for (const p of g.pts) for (const ex of p.ex) {
+    if (ex[3].some((k) => ex[3].includes(k + 1))) continue; // several words in one gap: their order is the question
+    const same = (ex[5] || p.x).filter((o) => [...o].every((ch) => ex[4].includes(ch)));
+    assert.ok(same.length <= 1, `${p.id}: ${ex[0]} ${same.join(' / ')}`);
+  }
+});
+
 test('setiap butir resmi tingkat yang sudah ada dibahas', () => {
   for (const lv of levels) {
     const syl = g.syl[lv];

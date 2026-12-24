@@ -36,9 +36,9 @@
 > Bentuk negatifnya memakai 不是: 今天不是星期一.
 > Urutan tanggal dari satuan besar ke kecil: 年 (tahun), 月 (bulan), 日 atau 号 (tanggal), lalu 星期 (hari). Angka tahun dibaca satu per satu: 2026年 dibaca èr líng èr liù nián.
 > Hari: 星期一 (Senin) sampai 星期六 (Sabtu), lalu 星期日 atau 星期天 (Minggu). Umur memakai 岁 (suì).
-我女儿今年[六岁]。 | Putri saya tahun ini berumur enam tahun. | 六年 | 岁六 | 六个
+我女儿今年[六岁]。 | Putri saya tahun ini berumur enam tahun. | 六年 | 六个 | 六号
 明天[不是]星期天。 | Besok bukan hari Minggu. | 没有 | 不 | 没
-今天[几月几号]？ | Hari ini tanggal berapa? | 几号几月 | 什么日 | 几日月
+今天[几月几号]？ | Hari ini tanggal berapa? | 几点几分 | 星期几 | 几个月
 
 @ g1-04 | 吗 | Pertanyaan ya/tidak dengan 吗
 & 25 46
@@ -224,7 +224,7 @@
 > Untuk "tidak ingin" dipakai 不想. 不要 berarti jangan.
 我[想]去中国学习汉语。 | Saya ingin pergi ke Tiongkok untuk belajar bahasa Mandarin. | 了 | 很 | 的
 明天[要]下雨。 | Besok akan hujan. | 想 | 了 | 很
-我[不想]去，我想在家休息。 | Saya tidak ingin pergi, saya ingin beristirahat di rumah. | 想不 | 不了 | 没是
+我[不想]去，我想在家休息。 | Saya tidak ingin pergi, saya ingin beristirahat di rumah. | 很想 | 也想 | 不能
 ! 杯 | bēi | kata satuan untuk gelas atau cangkir
 
 @ g1-19 | 都、也、还 | 都, 也, dan 还
@@ -271,7 +271,7 @@
 我[去]超市买东西。 | Saya pergi ke supermarket untuk membeli barang. | 是 | 有 | 很
 我们坐出租车[去医院]。 | Kami pergi ke rumah sakit naik taksi. | 医院去 | 去在医院 | 在医院去
 明天我来你家[看]你。 | Besok saya datang ke rumahmu untuk menjengukmu. | 很 | 是 | 在
-他[开车]去公司。 | Dia pergi ke kantor dengan menyetir mobil. | 车开 | 坐开 | 开坐
+他[开车]去公司。 | Dia pergi ke kantor dengan menyetir mobil. | 坐车 | 走路 | 坐火车
 ! 北京 | Běijīng | Beijing
 
 @ g1-23 | 给 | Kata kerja dengan dua objek
@@ -291,9 +291,9 @@
 > Kata seperti 睡觉 (tidur), 说话 (berbicara), 上课 (masuk kelas), 下课 (selesai kelas), 上班 (masuk kerja), 下班 (pulang kerja), 看病 (berobat), dan 生病 (jatuh sakit) sebenarnya sudah terdiri dari kata kerja dan objek.
 > Karena itu kata-kata ini tidak bisa diberi objek lagi. Katakan 和朋友说话 (berbicara dengan teman), bukan 说话朋友.
 > Unsur lain bisa masuk ke tengahnya: 上了两个小时的课 (mengikuti pelajaran selama dua jam).
-他早上八点[上班]。 | Dia masuk kerja pukul delapan pagi. | 班上 | 上工作 | 去班
+他早上八点[上班]。 | Dia masuk kerja pukul delapan pagi. | 下班 | 上课 | 起床
 今天上午我上[了]两个小时的课。 | Tadi pagi saya mengikuti pelajaran selama dua jam. | 的 | 是 | 在
-医生说：“你[生病]了，要多休息。” | Dokter berkata, "Kamu sakit, harus banyak istirahat." | 病生 | 生生 | 病病
+医生说：“你[生病]了，要多休息。” | Dokter berkata, "Kamu sakit, harus banyak istirahat." | 上课 | 睡觉 | 起床
 
 @ g1-25 | 一下 | Kata kerja + 一下
 & 40
@@ -327,4 +327,4 @@
 > Sebuah kalimat lengkap (subjek dan predikat) bisa menjadi bagian dari kalimat lain: 我知道他是医生 (saya tahu dia dokter).
 [喂]，你好！请问你是谁？ | Halo! Maaf, Anda siapa? | 吗 | 吧 | 呢
 我知道[他是]医生。 | Saya tahu dia dokter. | 是他 | 他在 | 在他
-[下雨]了，我们不去了。 | Hujan turun, kami tidak jadi pergi. | 天下 | 下天 | 下下
+[下雨]了，我们不去了。 | Hujan turun, kami tidak jadi pergi. | 下课 | 下班 | 下车
