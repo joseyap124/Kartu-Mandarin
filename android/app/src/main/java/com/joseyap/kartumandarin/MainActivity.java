@@ -16,11 +16,12 @@ public class MainActivity extends BridgeActivity implements ModifiedMainActivity
     @Override
     public void onCreate(Bundle savedInstanceState) {
         // Plugin milik aplikasi ini sendiri (widget "Kata hari ini", teks yang dibagikan, berkas cadangan,
-        // setelan suara); harus didaftarkan sebelum super.onCreate.
+        // setelan suara, layar pembuka); harus didaftarkan sebelum super.onCreate.
         registerPlugin(WidgetPlugin.class);
         registerPlugin(SharePlugin.class);
         registerPlugin(FilePlugin.class);
         registerPlugin(VoicePlugin.class);
+        registerPlugin(ScreenPlugin.class);
         super.onCreate(savedInstanceState);
     }
 

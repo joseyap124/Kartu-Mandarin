@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Android 12 ke atas menggambar layar pembuka sendiri: ikon aplikasi di atas warna halaman. Tema Theme.SplashScreen
+         menggantinya dengan ikon robot bawaan Android. -->
+    <style name="AppTheme.NoActionBarLaunch" parent="AppTheme.NoActionBar">
+        <item name="android:windowSplashScreenBackground">@color/page</item>
+    </style>
+</resources>

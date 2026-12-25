@@ -94,7 +94,7 @@
 ? Mana yang berarti “Makanannya pas, tidak banyak tidak sedikit”? | 菜不多不少。 | 菜又多又少。 | 菜多_多_少_少。
 % 0 1
 + g3-15 | 就: lebih awal dari dugaan
-最近她平时早上七点一刻[就]出门了。 | Akhir-akhir ini dia biasanya sudah berangkat pukul tujuh lewat seperempat pagi.
+最近她早上七点一刻[就]出门了。 | Akhir-akhir ini dia sudah berangkat pukul tujuh lewat seperempat pagi.
 - 就 di belakang waktu berarti lebih awal dari dugaan, 才 berarti lebih lambat: 他十点才来.
 - Kalimat dengan 才 tidak memakai 了.
 = Waktu + 就 + kata kerja + 了; waktu + 才 + kata kerja
@@ -266,7 +266,7 @@
 @ hsk3-15
 > Ani hampir tidak pernah lepas dari ponselnya. Suatu hari, hal itu tiba-tiba berubah.
 + g3-09 | 除了…还…: selain …, juga …
-安妮每天[除了]看新闻、上_网站，[还]收邮件。 | Setiap hari, selain membaca berita dan membuka situs, Ani juga menerima surel.
+安妮每天[除了]在网站上看新闻，[还]收邮件。 | Setiap hari, selain membaca berita di situs web, Ani juga menerima surel.
 - 除了…还…: yang pertama ikut dihitung. 除了…都…: yang pertama dikecualikan.
 = 除了 + A (以外)，还 / 也 / 都 + B
 ? Mana yang berarti “Selain teh, dia juga minum kopi”? | 除了茶，他还喝咖啡。 | 除了茶，他不喝咖啡。 | 他不喝茶，喝咖啡。
@@ -359,7 +359,7 @@
 > Da Wen sudah pergi. Ani tinggal di Beijing dengan kesibukannya.
 : 7 大文
 + g3-13 | 为了: demi, untuk
-她终于决定[为了]自己的未来，先认真学习。 | Akhirnya dia memutuskan, demi masa depannya, belajar dengan serius dulu.
+她终于决定，[为了]自己的未来，先认真学习。 | Akhirnya dia memutuskan, demi masa depannya, belajar dengan serius dulu.
 - 为了 menyebut tujuan dan biasanya berdiri di awal kalimat.
 - 为 + orang berarti “untuk, demi”: 我为你高兴.
 = 为了 + tujuan，+ tindakan

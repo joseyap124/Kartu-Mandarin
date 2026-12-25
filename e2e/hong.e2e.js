@@ -35,7 +35,7 @@ test('Hong Hong greets on Beranda, stands beside a question, jumps onto the edge
   await page.evaluate(() => document.dispatchEvent(new CustomEvent('kartu:say', { detail: { h: '' } }))); await mood('bicara');
   await page.evaluate(() => document.dispatchEvent(new CustomEvent('kartu:said'))); await mood('sapa');
 
-  await goTo(page, `#listen/${id}`, '.opt');
+  await goTo(page, `#listen/${id}`, '#app .opt');
   const ground = await waitSeen(page, 'diam', 'pikir', 'bicara');
   assert.equal(ground.covers, 0, 'it covers nothing'); assert.equal(ground.hears, false, 'and takes no taps');
   assert.equal(await page.locator('#hong').getAttribute('aria-hidden'), 'true');
@@ -46,10 +46,10 @@ test('Hong Hong greets on Beranda, stands beside a question, jumps onto the edge
   assert.equal(glad.covers, 0);
   await shot(page, '60-hong-benar');
   await page.locator('#cont').click();
-  await page.waitForSelector('.opt:not(.right)');
+  await page.waitForSelector('#app .opt:not(.right)');
   const said = await lastSaid(page);
-  const wrong = await page.locator('.opt').evaluateAll((els, t) => els.findIndex((e) => e.textContent.replace(/^\s*\d/, '').trim() !== t), said);
-  await page.locator('.opt').nth(wrong).click();
+  const wrong = await page.locator('#app .opt').evaluateAll((els, t) => els.findIndex((e) => e.textContent.replace(/^\s*\d/, '').trim() !== t), said);
+  await page.locator('#app .opt').nth(wrong).click();
   const sad = await waitSeen(page, 'salah');
   assert.ok(Math.abs(sad.bottom - await edge()) < 22);
   await shot(page, '61-hong-salah');
@@ -61,7 +61,7 @@ test('Hong Hong greets on Beranda, stands beside a question, jumps onto the edge
 
   await goTo(page, '#settings', '#maskot');
   await page.locator('label', { has: page.locator('#maskot') }).click();
-  for (const [hash, ready] of [['#', '.daycard'], [`#listen/${id}`, '.opt'], [`#flash/${id}`, '#card'], ['#deck/sulit', '.empty']]) {
+  for (const [hash, ready] of [['#', '.daycard'], [`#listen/${id}`, '#app .opt'], [`#flash/${id}`, '#card'], ['#deck/sulit', '.empty']]) {
     await goTo(page, hash, ready); await page.waitForTimeout(350);
     assert.deepEqual(await seen(page), [], `switched off: ${hash}`);
   }
@@ -175,7 +175,7 @@ test('with "Hapus animasi" on the phone nothing moves, and everything is there a
   const moving = () => page.evaluate(() => document.getAnimations().filter((a) => a.effect.getComputedTiming().endTime > 1).map((a) => a.animationName || a.transitionProperty || 'move'));
   const still = async (what) => assert.deepEqual(await moving(), [], what);
   await still('Beranda');
-  await page.evaluate((h) => { location.hash = h; }, `#listen/${id}`); await page.waitForSelector('.opt'); await still('a new screen');
+  await page.evaluate((h) => { location.hash = h; }, `#listen/${id}`); await page.waitForSelector('#app .opt'); await still('a new screen');
   await waitSeen(page, 'diam', 'pikir'); // Hong Hong is there, only still
   for (let k = 0; k < 10; k++) {
     await (await exactOpt(page, await lastSaid(page))).click();
@@ -194,13 +194,14 @@ test('with "Hapus animasi" on the phone nothing moves, and everything is there a
 test('a good result: the number counts up but reads right from the start, with confetti that goes away', async () => {
   const { page, errors } = await open(420);
   await stubSpeech(page);
-  await goTo(page, `#listen/${await deckId(page)}`, '.opt');
+  await goTo(page, `#listen/${await deckId(page)}`, '#app .opt');
   for (let k = 0; k < 10; k++) {
     await (await exactOpt(page, await lastSaid(page))).click();
     if (k < 9) await page.locator('#cont').click();
   }
-  const first = await page.evaluate(() => { document.querySelector('#cont').click(); return new Promise((ok) => { requestAnimationFrame(() => requestAnimationFrame(() => ok({ text: document.querySelector('.score b').textContent, count: document.querySelector('.score b').dataset.count, bits: document.querySelectorAll('.bits i').length, top: scrollY, mood: document.querySelector('.score .hong').dataset.s }))); }); });
-  assert.equal(first.text, '100%'); assert.match(first.count, /^\d{1,2}%$/); assert.ok(first.bits > 20); assert.equal(first.top, 0); assert.equal(first.mood, 'selesai');
+  const first = await page.evaluate(() => { document.querySelector('#cont').click(); return new Promise((ok) => { requestAnimationFrame(() => requestAnimationFrame(() => ok({ text: document.querySelector('.score b').textContent, count: document.querySelector('.score b').dataset.count, top: scrollY, mood: document.querySelector('.score .hong').dataset.s }))); }); });
+  assert.equal(first.text, '100%'); assert.match(first.count, /^\d{1,2}%$/); assert.equal(first.top, 0); assert.equal(first.mood, 'selesai');
+  await page.waitForFunction(() => document.querySelectorAll('.bits i').length > 20, null, { timeout: 2000 }); // once the result has slid in
   await page.waitForFunction(() => !document.querySelector('[data-count], .bits'), null, { timeout: 4000 });
   assert.deepEqual(errors, []);
 });
@@ -292,9 +293,9 @@ test('Android: the phone\'s voice says which word it is at, and the word lights 
 test('nothing lights up in the answers while there is still something to choose', async () => {
   const { page, errors } = await open(420);
   await stubSpeech(page);
-  await goTo(page, '#tbq/1', '.opt ruby');
+  await goTo(page, '#tbq/1', '#app .opt ruby');
   const says = () => page.evaluate(() => {
-    const el = [...document.querySelectorAll('.opt')].find((o) => o.querySelector('ruby')).cloneNode(true); el.querySelectorAll('rt, kbd').forEach((r) => r.remove());
+    const el = [...document.querySelectorAll('#app .opt')].find((o) => o.querySelector('ruby')).cloneNode(true); el.querySelectorAll('rt, kbd').forEach((r) => r.remove());
     const h = el.textContent.trim();
     document.dispatchEvent(new CustomEvent('kartu:say', { detail: { h, sentence: true } }));
     document.dispatchEvent(new CustomEvent('kartu:word', { detail: { at: 0, to: 1 } }));
@@ -303,7 +304,7 @@ test('nothing lights up in the answers while there is still something to choose'
     return [n, document.querySelectorAll('.lit').length];
   });
   assert.deepEqual(await says(), [0, 0]);
-  await page.locator('.opt').first().click(); await page.waitForSelector('#fb .feedback');
+  await page.locator('#app .opt').first().click(); await page.waitForSelector('#fb .feedback');
   assert.deepEqual(await says(), [1, 0], 'after the answer the words may');
   assert.deepEqual(errors, []);
 });
@@ -311,15 +312,15 @@ test('nothing lights up in the answers while there is still something to choose'
 test('three right answers in a row: Hong Hong says so in a bubble that covers nothing, and a wrong one starts anew', async () => {
   const { page, errors } = await open(420);
   await stubSpeech(page);
-  await goTo(page, `#listen/${await deckId(page)}`, '.opt');
+  await goTo(page, `#listen/${await deckId(page)}`, '#app .opt');
   const bubble = page.locator('#hong .bubble');
   const answer = async (right) => {
     const said = await lastSaid(page);
     if (right) await (await exactOpt(page, said)).click();
-    else await page.locator('.opt').nth(await page.locator('.opt').evaluateAll((els, t) => els.findIndex((e) => e.textContent.replace(/^\s*\d/, '').trim() !== t), said)).click();
+    else await page.locator('#app .opt').nth(await page.locator('#app .opt').evaluateAll((els, t) => els.findIndex((e) => e.textContent.replace(/^\s*\d/, '').trim() !== t), said)).click();
     await page.waitForSelector('#cont');
   };
-  const on = async () => { await page.locator('#cont').click(); await page.waitForSelector('.opt:not(:disabled)'); };
+  const on = async () => { await page.locator('#cont').click(); await page.waitForSelector('#app .opt:not(:disabled)'); };
   for (let k = 0; k < 2; k++) { await answer(true); assert.equal(await bubble.count(), 0); await on(); }
   await answer(true);
   assert.match(await bubble.innerText(), /^很好！\s+hěn hǎo · 3 benar beruntun$/);
@@ -345,7 +346,7 @@ test('the first result of a day shows the days in a row, once', async () => {
   await page.reload(); await page.waitForSelector('.daycard');
   await stubSpeech(page);
   const round = async () => {
-    await goTo(page, `#listen/${await deckId(page)}`, '.opt');
+    await goTo(page, `#listen/${await deckId(page)}`, '#app .opt');
     for (let k = 0; k < 10; k++) { await (await exactOpt(page, await lastSaid(page))).evaluate((el) => el.click()); await page.evaluate(() => document.querySelector('#cont').click()); }
     await page.waitForSelector('.score');
   };
@@ -365,7 +366,7 @@ test('Hong Hong falls asleep when nothing is touched for a while, and wakes at a
   await page.route('https://raw.githubusercontent.com/**', (r) => r.abort());
   await page.goto(URL);
   await skipWelcome(page); await stubSpeech(page);
-  await goTo(page, `#listen/${await deckId(page)}`, '.opt');
+  await goTo(page, `#listen/${await deckId(page)}`, '#app .opt');
   await waitSeen(page, 'diam', 'pikir');
   await page.clock.install();
   await page.touchscreen.tap(30, 700); // the clock of the wait starts at a touch

@@ -218,7 +218,7 @@
 % 2
 天气冷[了]，我们回家吧。 | Cuacanya menjadi dingin, ayo kita pulang. | 吗 | 吧 | 的
 + g1-09 | 没有: tidak terjadi
-安妮在印尼[没有]看见雪。 | Di Indonesia Ani tidak pernah melihat salju.
+安妮在印尼[没有]见过雪。 | Di Indonesia Ani tidak pernah melihat salju.
 - 不 untuk kebiasaan dan kemauan. 没有 (atau 没) untuk hal yang tidak atau belum terjadi.
 = 没(有) + kata kerja
 ? Mana yang berarti “Kemarin saya tidak pergi”? | 我昨天没有去。 | 我昨天去了。 | 我明天不去。
@@ -240,7 +240,7 @@
 ? Telepon Anda berbunyi. Apa kata pertama Anda? | 喂，你好！ | 不客气！ | 再见！
 % 0
 + g1-08 | 不要: jangan
-你多穿衣服，[不要]生病。 | Pakailah banyak baju, jangan sampai sakit.
+你要多穿衣服，[不要]生病。 | Pakailah banyak baju, jangan sampai sakit.
 - 不要 di depan kata kerja berarti “jangan”.
 = 不要 + kata kerja
 ? Mana yang berarti “Jangan bicara!” | 不要说话！ | 我不说话。 | 请说话！
@@ -276,7 +276,7 @@
 ? Mana yang berarti “Dia pergi ke toko untuk membeli baju”? | 她去商店买衣服。 | 她在商店买衣服。 | 她去商店看衣服。
 % 0 2
 + g1-08 | 请: silakan
-[请]你来这边！ | Silakan ke sini!
+[请]来这边！ | Silakan ke sini!
 - 请 di depan kata kerja membuat permintaan menjadi sopan. 请 + orang + 吃 berarti “mentraktir”.
 = 请 + kata kerja
 ? Mana yang berarti “Silakan minum teh”? | 请喝茶。 | 我喝茶。 | 不要喝茶。
@@ -336,7 +336,7 @@
 ? Mana yang berarti “Saya ingin istirahat sebentar”? | 我想休息一下。 | 我想一下休息。 | 我不想休息。
 % 0
 + g1-21 | 再: lagi
-我们要回家，[再见]！ | Kami harus pulang, sampai jumpa!
+我们要回家了，[再见]！ | Kami harus pulang, sampai jumpa!
 - 再 di depan kata kerja berarti “lagi”, untuk yang akan datang. 再见 artinya “bertemu lagi”.
 = 再 + kata kerja
 ? Mana yang berarti “Tolong katakan sekali lagi”? | 请再_说一下。 | 请不要说。 | 请你说。

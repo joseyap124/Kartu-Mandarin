@@ -67,7 +67,7 @@
 他问旁边的一个女孩儿：“请问，地铁站离这儿远吗？” | Dia bertanya kepada seorang gadis di dekatnya, "Permisi, apakah stasiun kereta bawah tanah jauh dari sini?"
 
 女孩儿说：“不远，很近。 | Gadis itu menjawab, "Tidak jauh, dekat sekali.
-你往前走，看见一个大饭馆，往左走。 | Jalanlah lurus, kalau sudah melihat sebuah restoran besar, belok kiri.
+你往前走，看见一个大饭馆就往左走。 | Jalanlah lurus, kalau sudah melihat sebuah restoran besar, belok kiri.
 地铁站就在饭馆的后面，走路五分钟就到了。” | Stasiunnya tepat di belakang restoran itu, jalan kaki lima menit sudah sampai."
 大明说：“谢谢你！” | Daming berkata, "Terima kasih!"
 女孩儿笑着说：“不客气！” | Gadis itu berkata sambil tersenyum, "Sama-sama!"

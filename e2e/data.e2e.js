@@ -134,11 +134,11 @@ test('sync: answers given while a sync comes in are kept', async () => {
   Object.assign(deck, { mt: Date.now() + 1000, cards: [...deck.cards, { ...deck.cards[0], id: 'baru', h: '牛', p: 'niú', m: 'sapi', tt: Date.now() }] });
   drive.files.get('f1').text = JSON.stringify(theirs);
   await go(phone, `#learn/${id}`);
-  await phone.waitForSelector('.opt');
+  await phone.waitForSelector('#app .opt');
   const answer = async () => {
-    const h = (await phone.locator('.prompt .tzgs').innerText()).trim();
+    const h = (await phone.locator('#app .prompt .tzgs').innerText()).trim();
     const m = { 猫: 'kucing', 狗: 'anjing', 鸟: 'burung', 鱼: 'ikan', 马: 'kuda' }[h];
-    await phone.locator('.opt', { hasText: m }).click();
+    await phone.locator('#app .opt', { hasText: m }).click();
     await phone.locator('#cont').click();
     return h;
   };
@@ -285,7 +285,7 @@ test('leaving: Tes and Kuis kosakata ask when answers would be lost, and only th
   await page.waitForFunction((h) => location.hash === h, `#deck/${id}`); // marked: no question
   await go(page, '#ujian/1');
   await page.locator('#go').click();
-  await page.locator('.opt').first().click();
+  await page.locator('#app .opt').first().click();
   await back(page);
   assert.match(await question(page), /belum dinilai/);
   await page.locator('#dlg-yes').click();

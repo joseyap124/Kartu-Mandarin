@@ -147,12 +147,12 @@ test('kutipan: hanya bila satu, di akhir baris; yang lain tidak dijadikan kalima
   assert.deepEqual(got(['他吃了一口，说：', 'Dia makan sesuap, lalu berkata:']), [], 'a line that only leads to the next one');
   assert.deepEqual(got(['我去。你来。', 'Aku pergi. Kamu datang.']), [], 'long stories: only one sentence is sure to fit its translation');
   assert.deepEqual(piecesOf(linesOf(story(['我去。你来。', 'Aku pergi. Kamu datang.'])), 1).map((s) => s.zh), ['我去。', '你来。']);
+  assert.deepEqual(piecesOf(linesOf(story(['我去。你来。好吗？', 'Aku pergi. Bagaimana kalau kamu datang?'])), 1).map((s) => s.zh), ['我去。你来。好吗？'], 'three sentences, two in the translation');
 });
 
 test('potongan kalimat: dipisah hanya bila terjemahannya terpisah sama', () => {
   const p = piecesFor(LESSONS[13]);
   assert.deepEqual(p.filter((s) => /你呢|我是中国人/.test(s.zh)).map((s) => [s.zh, s.tr, s.quote]), [['我是中国人。', 'Saya orang Tiongkok.', true], ['你呢？', 'Kamu?', true]]);
-  assert.ok(piecesFor(LESSONS[17]).some((s) => s.zh.startsWith('谢谢你们！你们怎么样？'))); // three sentences, two in the translation
   for (const c of LESSONS) {
     for (const s of piecesFor(c)) {
       assert.equal(text(s.words), s.zh);

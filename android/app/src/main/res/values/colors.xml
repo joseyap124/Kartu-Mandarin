@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Warna halaman, sama dengan variabel "page" di web/style.css: layar pembuka dan yang terlihat sebelum halamannya tergambar. -->
+<resources>
+    <color name="page_light">#f7f5f3</color>
+    <color name="page_dark">#100c0b</color>
+    <color name="page">@color/page_light</color>
+</resources>

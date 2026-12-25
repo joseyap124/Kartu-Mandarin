@@ -360,7 +360,7 @@ test('simak cerita: plays sentence by sentence, pauses, shows text, saves the qu
   const k = await page.locator('#stage .opt span').evaluateAll((els, t) => els.findIndex((e) => e.textContent === t), tr);
   assert.ok(k >= 0);
   await page.keyboard.press(String(k + 1));
-  await page.waitForSelector('.feedback.ok');
+  await page.waitForSelector('#app .feedback.ok');
   assert.match(await page.locator('.count, .drill-head, #stage').first().innerText(), /1/);
   assert.deepEqual(errors, []);
   await page.close();

@@ -164,7 +164,7 @@ function loadTrad() {
   tradLoading ||= fetch('trad.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => {
     TRAD = d;
     if (!d) tradLoading = null;
-    else if (tradOn() && !studyNow && !['settings', 'edit', 'new', 'search'].includes(location.hash.replace(/^#\/?/, '').split('/')[0])) route();
+    else if (routeName !== null && tradOn() && !studyNow && !['settings', 'edit', 'new', 'search'].includes(location.hash.replace(/^#\/?/, '').split('/')[0])) redraw();
     return d;
   });
   return tradLoading;
@@ -480,6 +480,13 @@ let cleanup = null;
 // state; a new page has none yet, so only back and forward restore a position.
 const scrollAt = new Map(); // history entry number → scrollY
 let entry = null; let nextEntry = Date.now();
+// By hand (route): the browser would do it a moment too early, on the page that is just being left.
+history.scrollRestoration = 'manual';
+// Loaded again (a newer version, or by hand) the page comes back where it was.
+if (Number.isFinite(history.state?.k) && history.state.y) scrollAt.set(history.state.k, history.state.y);
+const keepPlace = () => { if (entry !== null && history.state?.k === entry) history.replaceState({ ...history.state, y: Math.round(window.scrollY) }, ''); };
+addEventListener('beforeunload', keepPlace); // at `pagehide` it is too late: the next page has its state already
+document.addEventListener('visibilitychange', () => { if (document.hidden) keepPlace(); }); // the browser may drop a page nobody looks at
 const KEEP_SCROLL = ['', 'mine', 'library', 'deck', 'search', 'read', 'readp', 'stats', 'latihan', 'word', 'simak', 'tb', 'tbp', 'bab'];
 let routeName = null; let searchTrail = false; let searchKeep = false; let pendingQuery = null;
 // A screen with unsaved typing or answers not marked yet asks before it is left, whichever way out is
@@ -489,6 +496,8 @@ let shown = ''; // the address of the screen that is drawn
 let leaving = false; // the question of the guard is open
 async function leave() {
   if (leaving) return; // the address is looked at again once the question is answered
+  // A shared text may change the address before the first screen is drawn: the start draws it, and it is there already when this event comes in after that.
+  if (!started || (routeName !== null && location.hash === shown && history.state?.k === entry)) return;
   if (guard?.dirty()) {
     leaving = true;
     const yes = await ask(guard.msg, 'Keluar');
@@ -502,14 +511,29 @@ async function leave() {
   turned = true;
   const bar = (hash) => TAB_OF[depth(hash)[0]];
   document.getElementById('tabbar').classList.toggle('stay', Boolean(bar(shown) && bar(location.hash)));
-  turnTo(wayTo(), (sliding) => { turned = false; route(sliding); });
+  const way = wayTo(); const before = picked();
+  turnTo(way, (sliding) => {
+    turned = false;
+    const ready = route(sliding);
+    if (way === 'ganti') settle(before);
+    return ready;
+  });
 }
 let turned = false; // the next screen is on its way; it is drawn from the address as it is then
+let started = false; // the first screen is drawn, or on its way to another address (firstScreen)
+/** Which tab of the app and which level (or folder) is picked, counted from the left; -1: none. */
+const picked = () => [['', 'mine', 'read', 'latihan'].indexOf(routeName), $$('.tools.levels a').findIndex((a) => a.hasAttribute('aria-current'))];
+/** Between two tabs or levels nothing slides or fades: what belongs to the new one is there at once and only settles in, from the side it lies on. */
+function settle([tab, level]) {
+  const [t, l] = picked();
+  const dx = 16 * Math.sign(t - tab || l - level);
+  if (dx) $$(t === tab ? '.page > :not(.levels)' : '.page').slice(0, 12).forEach((el) => move(el, [{ transform: `translateX(${dx}px)` }, { transform: 'none' }], 180));
+}
 // How deep a page lies: the tabs, what they open, what that opens, and so on down to the study modes.
 const DEPTH = { '': 0, mine: 0, read: 0, latihan: 0, deck: 2, readp: 2, tbp: 2, word: 3, edit: 3, new: 3, readnew: 3 };
 function depth(hash) {
   const [name, id = ''] = hash.replace(/^#\/?/, '').split('/');
-  return [name, STUDY.includes(name) ? 4 : name === 'bab' && id.includes('-') ? 2 : DEPTH[name] ?? 1];
+  return [name, STUDY.includes(name) ? 4 : name === 'bab' && id.includes('-') ? 2 : name === 'read' && id === 'saya' ? 1 : DEPTH[name] ?? 1];
 }
 /** Which way the next screen lies: back in the history or up, deeper in, or beside this one (another tab, another level). */
 function wayTo() {
@@ -542,10 +566,18 @@ function guardForm(read) {
 /** After saving: the form may be left without a question. */
 const formSaved = () => { guard?.drop?.(); guard = null; };
 
-function route(sliding = false) {
+/**
+ * Draws the screen of the address, and scrolls it to where it was when it is gone back to. `sliding`: it does not come
+ * in by itself. `stay`: it is the same one again (redraw). Returns a promise when the screen has to wait for its data.
+ */
+function route(sliding = false, stay = false) {
   // Web: a new version took over while this page still runs the one before (theme.js). The app starts anew,
   // so it does not go on with data files of another version.
-  if (window.newerVersion && !SHARED && pendingQuery === null) { location.reload(); return; }
+  if (window.newerVersion && !SHARED && pendingQuery === null) {
+    const y = scrollAt.get(history.state?.k);
+    if (y && history.state.k !== entry) history.replaceState({ ...history.state, y }, '');
+    location.reload(); return undefined;
+  }
   guard = null;
   const from = shown;
   shown = location.hash;
@@ -559,9 +591,10 @@ function route(sliding = false) {
   hwRepaint = null;
   const [name, id] = location.hash.replace(/^#\/?/, '').split('/');
   const deck = id && id !== 'all' ? deckById(id) : null;
-  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik', 'tb', 'tbp', 'tbq', 'pasnada', 'sandhi', 'liang', 'bab', 'langkah'].includes(name)) { location.replace('#'); return; }
+  if (id && id !== 'all' && !deck && !['new', 'word', 'read', 'readp', 'latihan', 'susun', 'dikte', 'ujian', 'simulasi', 'mine', 'simak', 'dengarp', 'artik', 'tb', 'tbp', 'tbq', 'pasnada', 'sandhi', 'liang', 'bab', 'langkah'].includes(name)) { location.replace('#'); return undefined; }
   // A study mode of a set without cards (all deleted, or an old link) shows the set and its empty state.
-  if (deck && !deck.cards.length && ['flash', 'learn', 'test', 'match', 'listen', 'tones', 'write'].includes(name)) { location.replace(`#deck/${deck.id}`); return; }
+  if (deck && !deck.cards.length && ['flash', 'learn', 'test', 'match', 'listen', 'tones', 'write'].includes(name)) { location.replace(`#deck/${deck.id}`); return undefined; }
+  const y = stay ? window.scrollY : known && KEEP_SCROLL.includes(name || '') ? scrollAt.get(entry) || 0 : 0;
   window.scrollTo(0, 0);
   const views = { mine: mineView, library: libraryView, deck: (d) => (d.virtual ? hardView(d) : deckView(d)), edit: editView, new: editView, flash: flashView, learn: learnView, test: testView, match: matchView, listen: listenView, tones: tonesView, write: writeView, review: reviewView, settings: settingsView, search: searchView, word: wordView, stats: statsView, read: readListView, readp: readView, readnew: readNewView, latihan: practiceView, susun: susunView, dikte: dikteView, ujian: ujianView, simulasi: mockView, simak: simakView, dengarp: dengarView, artik: artikView, tb: gramListView, tbp: gramPointView, tbq: gramQuizView, pasnada: pasnadaView, sandhi: sandhiView, liang: liangView, bab: babView, langkah: langkahView };
   // Cari Kata keeps its query only when coming back to it (Back, or ← from a word opened from it).
@@ -571,17 +604,28 @@ function route(sliding = false) {
   studyNow = STUDY.includes(name);
   if (!studyNow || !deck) fromChapter = ''; else if (/^#bab\/hsk/.test(from)) fromChapter = from;
   document.body.classList.toggle('study', studyNow);
-  if (S.welcome && !name) { welcomeView(); drawTabs('welcome'); return; }
-  (views[name] || homeView)(deck, id);
+  if (S.welcome && !name) { welcomeView(); drawTabs('welcome'); return undefined; }
+  const ready = (views[name] || homeView)(deck, id);
   showPicked();
   drawTabs(name || '');
-  const y = known && KEEP_SCROLL.includes(name || '') ? scrollAt.get(entry) : 0;
-  if (y) requestAnimationFrame(() => window.scrollTo(0, y));
   // Where the browser cannot slide two screens past each other (turnTo), the new one comes in by itself.
-  // Later redraws of the same page do not move.
   app.classList.remove('enter');
   if (!sliding) { void app.offsetWidth; app.classList.add('enter'); }
+  const place = () => { if (y) window.scrollTo(0, y); return window.scrollY; };
+  const at = place();
+  if (!ready?.then) return undefined;
+  // It says "Memuat…" until its data is there (`.wait`). What comes after that was seen fades in, in its place.
+  const now = entry; const hold = $('.wait')?.parentElement;
+  let seen = false;
+  requestAnimationFrame(() => requestAnimationFrame(() => { seen = true; }));
+  return ready.then(() => {
+    if (entry !== now) return;
+    if (window.scrollY === at) place();
+    if (seen && hold) move(hold.isConnected ? hold : $('.page'), [{ opacity: 0 }, { opacity: 1 }], 160, { easing: 'linear' });
+  });
 }
+/** The same screen once more, because what it shows has changed: nothing moves, and it stays where it is scrolled to. */
+const redraw = () => route(true, true);
 /** A row of tabs wider than the screen starts at the tab that is picked. */
 function showPicked() {
   $$('.tools.levels').forEach((row) => {
@@ -974,26 +1018,26 @@ function hardView(d) {
 
 /* ---------- deck ---------- */
 
-/** On an HSK chapter set, a link to that chapter's story (cerita bab). */
-function showChapterStory(d) {
-  if (!/^hsk\d-\d\d$/.test(d.src || '')) return;
-  loadReadings().then((all) => {
-    const p = all.find((x) => x.bab === d.src);
-    const at = $('#babstory');
-    if (!p || !at) return;
-    const done = readLog()[p.id];
-    at.innerHTML = `<a class="mockcta" href="#readp/${esc(p.id)}" style="margin-top:12px">${icon('read')}<span><b>Cerita bab ini: <span class="hz">${esc(zh(p.t))}</span></b><small>${esc(p.ti)} · ${p.n} hanzi · memakai kosakata bab ini${done ? ' · sudah dibaca' : ''}</small></span>${icon('right')}</a>`;
-  });
+/** On an HSK chapter set, a link to that chapter's story (cerita bab); it comes later when the stories are not loaded yet. */
+function chapterStory(d) {
+  const p = READINGS?.find((x) => x.bab === d.src);
+  if (!p) return '';
+  const done = readLog()[p.id];
+  return `<a class="mockcta" href="#readp/${esc(p.id)}" style="margin-top:12px">${icon('read')}<span><b>Cerita bab ini: <span class="hz">${esc(zh(p.t))}</span></b><small>${esc(p.ti)} · ${p.n} hanzi · memakai kosakata bab ini${done ? ' · sudah dibaca' : ''}</small></span>${icon('right')}</a>`;
 }
 
 function deckView(d) {
-  queueMicrotask(() => showChapterStory(d));
+  const here = location.hash;
+  if (!READINGS && levelIn(d.src)) loadReadings().then(() => { if (location.hash === here && $('#babstory')) $('#babstory').innerHTML = chapterStory(d); });
   if ((S.recent || [])[0] !== d.id) markRecent(d);
   const n = d.cards.length;
   const m = d.cards.filter(isMastered).length;
   const learning = d.cards.filter((c) => !isMastered(c) && (c.lv > 0 || c.reps > 0)).length;
   const due = reviewQueue(d.cards, { newLimit: S.set.newLimit }).length;
-  const stars = d.cards.filter((c) => c.star).length;
+  const starred = () => {
+    const stars = d.cards.filter((c) => c.star).length;
+    return stars ? `<label class="switch" style="margin-top:8px"><input type="checkbox" id="only-star" ${d.onlyStar ? 'checked' : ''}> Pelajari kartu berbintang saja (${stars})</label>` : '';
+  };
   const mode = (href, ic, title, sub) => `<a class="mode" href="${href}">${icon(ic)}<span>${title}</span><small>${sub}</small></a>`;
   app.innerHTML = `${setTop(d, '', { back: listBack, actions: `<a class="icon" href="#edit/${esc(d.id)}" aria-label="Ubah set">${icon('edit')}</a>` })}
   <div class="page">
@@ -1017,8 +1061,8 @@ function deckView(d) {
       ${mode(`#write/${d.id}`, 'pen', 'Tulis', 'Menulis hanzi, per goresan atau bebas')}
     </div>
     ${levelIn(d.src) ? `<a class="folder pathrow" href="#bab/${esc(d.src)}"><span class="fmark">${icon('path')}</span><span><b>Belajar per bab</b><small>Kata, cerita, tata bahasa, kalimat, dan tes bab ini</small></span>${icon('right')}</a>` : ''}
-    <div id="babstory"></div>
-    ${stars ? `<label class="switch" style="margin-top:8px"><input type="checkbox" id="only-star" ${d.onlyStar ? 'checked' : ''}> Pelajari kartu berbintang saja (${stars})</label>` : ''}
+    <div id="babstory">${chapterStory(d)}</div>
+    <div id="starred">${starred()}</div>
     <div class="sec"><div class="stats3">
       <div><b>${m}</b><span>dikuasai</span></div><div><b>${learning}</b><span>sedang dipelajari</span></div><div><b>${n - m - learning}</b><span>belum dipelajari</span></div>
     </div></div>
@@ -1038,13 +1082,14 @@ function deckView(d) {
     b.classList.toggle('flip');
     if (!b.classList.contains('flip')) { const c = d.cards.find((x) => x.id === b.dataset.pid); if (c) say(c.h, c.p); }
   });
-  $('#only-star')?.addEventListener('change', (e) => { d.onlyStar = e.target.checked; save(); });
+  $('#starred')?.addEventListener('change', (e) => { d.onlyStar = e.target.checked; save(); });
   $$('[data-star]').forEach((b) => b.addEventListener('click', () => {
     const c = d.cards.find((x) => x.id === b.closest('li').dataset.id);
     c.star = !c.star;
     d.starter = false;
     save();
-    deckView(d);
+    b.setAttribute('aria-pressed', c.star); b.innerHTML = icon('star', c.star); pop(b.firstElementChild, 0, 1.25);
+    $('#starred').innerHTML = starred();
   }));
   $('#copy')?.addEventListener('click', () => copy(exportText(d), 'Teks berhasil disalin. Tempelkan ke set lain, Quizlet, atau Knowt.'));
   $('#reset')?.addEventListener('click', async () => {
@@ -2246,8 +2291,10 @@ async function getJSON(name, { remote = true } = {}) {
   return res.json();
 }
 
+/** A set of the library: the copy inside the app, so that nobody waits for the network, unless the library lists a newer edition. */
 async function fetchSet(entry) {
-  const file = await getJSON(entry.file);
+  let file = await getJSON(entry.file, { remote: false }).catch(() => null);
+  if (!file || (file.rev || 1) < (entry.rev || 1)) file = await getJSON(entry.file);
   const errs = validateDeckFile(file);
   if (errs.length) throw new Error(`${entry.file}: ${errs[0]}`);
   return file;
@@ -2260,6 +2307,7 @@ function syncDecks({ quiet = true } = {}) {
   syncing = (async () => {
     let index;
     try { index = await getJSON('index.json'); } catch (e) { if (!quiet) toast('Pustaka tidak dapat dibuka.'); return 0; }
+    const listed = JSON.stringify(S.library);
     S.library = (index.decks || []).map((e) => ({ id: e.id, file: e.file, title: e.title, desc: e.desc || '', count: e.count || 0, group: e.group || '', mark: e.mark || '', auto: Boolean(e.auto), rev: e.rev || 1 }));
     const { add, update } = plan(index, S.decks, S.removed);
     let changed = 0;
@@ -2274,7 +2322,7 @@ function syncDecks({ quiet = true } = {}) {
         const file = await fetchSet(e);
         const deck = S.decks.find((d) => d.src === e.id);
         // In place, so a study screen open on this set keeps saving into it.
-        if (deck) { adopt([deck], [mergeDeck(deck, file)]); accept(SIGS, [deck]); changed++; }
+        if (deck && (deck.rev || 1) !== (file.rev || 1)) { adopt([deck], [mergeDeck(deck, file)]); accept(SIGS, [deck]); changed++; }
       } catch (err) { if (!quiet) toast(err.message); }
     }
     S.lastSync = Date.now();
@@ -2282,8 +2330,9 @@ function syncDecks({ quiet = true } = {}) {
     if (changed) wordsChanged();
     if (changed) toast(`${changed} set diperbarui dari repositori.`);
     else if (!quiet) toast('Semua set sudah dalam versi terbaru.');
-    const name = location.hash.replace(/^#\/?/, '').split('/')[0];
-    if (name === 'library') libraryView(null, null, true); else if (name === '') route();
+    // This happens a moment after every start, mostly without any news: then the screen is left alone.
+    const news = changed || JSON.stringify(S.library) !== listed;
+    if (routeName === 'library' && (news || !quiet)) libraryView(null, null, true); else if (routeName === '' && changed) redraw();
     return changed;
   })().finally(() => { syncing = null; });
   return syncing;
@@ -2489,7 +2538,7 @@ function keepMenu(h, p, m) {
       x.setAttribute('aria-label', keepLabel(h, on));
     });
     wordsChanged();
-    if (location.hash.startsWith('#word/')) dictReady.then(() => route());
+    if (location.hash.startsWith('#word/')) dictReady.then(() => redraw());
   });
   // A tap on the dimmed backdrop closes the menu.
   d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
@@ -2529,10 +2578,12 @@ const cedNote = (wait) => (cedFail ? 'Kamus lengkap belum bisa dimuat. Periksa k
 
 // web/readings.json is built by scripts/readings.py: each sentence carries its words with pinyin.
 let READINGS = null;
+const loads = {}; // file → its data on the way, so that what is loaded ahead of time and then asked for is loaded once
+const loadOnce = (file) => loads[file] ||= fetch(file).then((r) => (r.ok ? r.json() : null)).catch(() => null).finally(() => { delete loads[file]; });
+/** The stories, or none when they cannot be loaded (tried again the next time). */
 async function loadReadings() {
-  if (READINGS) return READINGS;
-  try { const r = await fetch('readings.json'); READINGS = r.ok ? await r.json() : []; } catch (e) { READINGS = []; }
-  return READINGS;
+  READINGS ||= await loadOnce('readings.json');
+  return READINGS || [];
 }
 const myReads = () => S.myReads || (S.myReads = []);
 const readLog = () => S.reads || (S.reads = {});
@@ -2548,7 +2599,7 @@ function readListView(_, raw) {
   const tab = raw === 'saya' ? raw : Number(raw) || Number(S.set.readLv) || 1;
   const own = tab === 'saya';
   app.innerHTML = `${own ? top('Bacaan saya', { back: `#read/${Number(S.set.readLv) || 1}` }) : top('Bacaan', { back: '', kicker: 'Teks bertingkat HSK 1–6', actions: '<a class="btn" href="#read/saya">Bacaan saya</a>' })}
-  <div class="page">${own ? '' : `<div class="tools levels tabs six" role="navigation" aria-label="Tingkat">${levelChips(tab, 'read')}</div>`}<div id="rlist"><p class="muted">Memuat bacaan…</p></div></div>
+  <div class="page">${own ? '' : `<div class="tools levels tabs six" role="navigation" aria-label="Tingkat">${levelChips(tab, 'read')}</div>`}<div id="rlist"><p class="muted wait">Memuat bacaan…</p></div></div>
   ${own && myReads().length ? `<a class="fab" href="#readnew">${icon('plus')} Tambah bacaan</a>` : ''}`;
   if (tab !== 'saya') { S.set.readLv = tab; save(); }
   const item = (p, num) => {
@@ -2561,9 +2612,9 @@ function readListView(_, raw) {
     const list = myReads().map((o) => item({ ...o, n: hanCount(o.text), q: [] }));
     $('#rlist').innerHTML = `<p class="muted intro">Ketik atau tempelkan teks Mandarin, misalnya bacaan dari buku pelajaran, lalu ketuk setiap kata untuk melihat artinya. Hanya Anda yang dapat melihat teks ini.</p>
       ${list.length ? `<div class="rlist">${list.join('')}</div>` : `<div class="empty"><p>Belum ada bacaan sendiri.</p>${NATIVE ? '<p class="muted">Teks Mandarin dari aplikasi lain juga bisa ditambahkan: pilih Bagikan, lalu Xiaoka.</p>' : ''}<a class="btn primary" href="#readnew">${icon('plus')} Tambah bacaan</a></div>`}`;
-    return;
+    return undefined;
   }
-  loadReadings().then((all) => {
+  return loadReadings().then((all) => {
     if (!$('#rlist')) return;
     const list = all.filter((p) => p.lv === tab && !p.bab);
     const babs = all.filter((p) => p.lv === tab && p.bab).sort((a, b) => a.id.localeCompare(b.id));
@@ -2676,8 +2727,8 @@ function readNewView() {
 
 function readView(_, rawId) {
   const id = decodeURIComponent(rawId || '');
-  app.innerHTML = `${top('Bacaan', { back: '#read' })}<div class="page"><p class="muted">Memuat bacaan…</p></div>`;
-  Promise.all([loadReadings(), dictReady]).then(([all]) => {
+  app.innerHTML = `${top('Bacaan', { back: '#read' })}<div class="page"><p class="muted wait">Memuat bacaan…</p></div>`;
+  return Promise.all([loadReadings(), dictReady]).then(([all]) => {
     if (location.hash !== `#readp/${rawId}`) return;
     const own = myReads().find((o) => o.id === id);
     const p = own ? ownPassage(own) : all.find((x) => x.id === id);
@@ -2807,8 +2858,7 @@ function renderRead(p, all) {
 // explanation, and examples whose key words the quiz blanks out; plus the official list of items.
 let GRAMMAR = null;
 async function loadGrammar() {
-  if (GRAMMAR) return GRAMMAR;
-  try { const r = await fetch('grammar.json'); GRAMMAR = r.ok ? await r.json() : null; } catch (e) { GRAMMAR = null; }
+  GRAMMAR ||= await loadOnce('grammar.json');
   return GRAMMAR;
 }
 const gramLog = () => S.grams || (S.grams = {});
@@ -2832,8 +2882,8 @@ function gramListView(_, raw) {
   const lv = gramLv(raw);
   if (S.set.gramLv !== lv) { S.set.gramLv = lv; saveQuiet(); }
   app.innerHTML = `${top('Tata bahasa', { kicker: 'Pola kalimat per tingkat HSK' })}
-  <div class="page"><div class="tools levels tabs six" role="navigation" aria-label="Tingkat">${levelChips(lv, 'tb')}</div><div id="glist"><p class="muted">Memuat tata bahasa…</p></div></div>`;
-  loadGrammar().then((g) => {
+  <div class="page"><div class="tools levels tabs six" role="navigation" aria-label="Tingkat">${levelChips(lv, 'tb')}</div><div id="glist"><p class="muted wait">Memuat tata bahasa…</p></div></div>`;
+  return loadGrammar().then((g) => {
     if (!$('#glist')) return;
     const pts = g ? g.pts.filter((p) => p.lv === lv) : [];
     if (!pts.length) { $('#glist').innerHTML = `<p class="muted">${g ? `Tata bahasa HSK ${lv} sedang disiapkan.` : 'Tata bahasa belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.'}</p>`; return; }
@@ -2853,8 +2903,8 @@ function gramListView(_, raw) {
 
 function gramPointView(_, rawId) {
   const id = decodeURIComponent(rawId || '');
-  app.innerHTML = `${top('Tata bahasa', { back: '#tb' })}<div class="page"><p class="muted">Memuat…</p></div>`;
-  Promise.all([loadGrammar(), dictReady]).then(([g]) => {
+  app.innerHTML = `${top('Tata bahasa', { back: '#tb' })}<div class="page"><p class="muted wait">Memuat…</p></div>`;
+  return Promise.all([loadGrammar(), dictReady]).then(([g]) => {
     if (location.hash !== `#tbp/${rawId}`) return;
     const p = g?.pts.find((x) => x.id === id);
     if (!p) { location.replace('#tb'); return; }
@@ -2894,8 +2944,8 @@ const optsClass = (opts) => (isShort(opts) ? 'two' : 'one');
 
 function gramQuizView(_, raw) {
   const lv = gramLv(raw);
-  app.innerHTML = `${top('Latihan tata bahasa', { kicker: `HSK ${lv}`, back: `#tb/${lv}` })}<div class="page study"><div id="stage"><p class="muted">Memuat soal…</p></div></div>`;
-  Promise.all([loadGrammar(), dictReady]).then(([g]) => {
+  app.innerHTML = `${top('Latihan tata bahasa', { kicker: `HSK ${lv}`, back: `#tb/${lv}` })}<div class="page study"><div id="stage"><p class="muted wait">Memuat soal…</p></div></div>`;
+  return Promise.all([loadGrammar(), dictReady]).then(([g]) => {
     if (location.hash !== `#tbq/${raw}`) return;
     const pts = g ? g.pts.filter((p) => p.lv === lv) : [];
     if (!pts.length) { $('#stage').innerHTML = `<p class="muted">${g ? `Tata bahasa HSK ${lv} sedang disiapkan.` : 'Soal belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.'}</p>`; return; }
@@ -3098,13 +3148,14 @@ function hwField(input, { change = () => input.dispatchEvent(new Event('input', 
 }
 
 /**
- * Runs a generator a step at a time while the page is idle, so long set-up work never delays a tap; resolves to what
- * it returns. `wait`: how long a step may wait for an idle moment, short for work that someone is waiting for.
+ * Runs a generator a step at a time while the page is idle, so long set-up work never delays a tap or a slide; resolves
+ * to what it returns. `wait`: how long a step may wait for an idle moment, short for work that someone is waiting for.
  */
 function idleRun(gen, wait = 3000) {
   const later = (f) => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: wait }) : setTimeout(f, Math.min(30, wait / 10)));
   return new Promise((ok, fail) => {
     const step = (dl) => {
+      if (document.documentElement.dataset.way) { setTimeout(later, 60, step); return; } // a screen is sliding in (turnTo)
       const until = performance.now() + 8;
       try {
         let r;
@@ -3425,7 +3476,7 @@ function sentDone(results, again, back) {
 
 /** Loads the sentences of a level, then runs `run(list)` if the page is still open. */
 function withSentences(lv, raw, name, run, chapter = '') {
-  loadReadings().then((all) => {
+  return loadReadings().then((all) => {
     const [now, nowRaw] = location.hash.replace(/^#\/?/, '').split('/');
     if (now !== name || nowRaw !== raw) return;
     const list = sentencesOf(all, lv, chapter);
@@ -3571,9 +3622,9 @@ function susunView(_, raw) {
   const ch = chapterOf(raw);
   const lv = ch ? Math.min(6, Math.max(1, ch.lv || 1)) : practLv(raw);
   const back = ch ? `#readp/${raw}` : `#latihan/${lv}`;
-  app.innerHTML = `${top('Susun kalimat', { kicker: ch?.t ? `HSK ${lv} · ${zh(ch.t)}` : `HSK ${lv}`, back })}<div class="page study"><div id="stage"><p class="muted">Memuat kalimat…</p></div></div>`;
+  app.innerHTML = `${top('Susun kalimat', { kicker: ch?.t ? `HSK ${lv} · ${zh(ch.t)}` : `HSK ${lv}`, back })}<div class="page study"><div id="stage"><p class="muted wait">Memuat kalimat…</p></div></div>`;
   cleanup = () => hearStop?.();
-  withSentences(lv, raw, 'susun', (list) => {
+  return withSentences(lv, raw, 'susun', (list) => {
     const t = ch && READINGS.find((p) => p.id === raw)?.t;
     if (t) $('header.top h1').innerHTML = headHtml('Susun kalimat', `HSK ${lv} · ${zh(t)}`);
     let qs = []; let i = 0; let results = [];
@@ -3595,9 +3646,9 @@ function dikteView(_, raw) {
   const lv = practLv(raw);
   const hzMode = S.set.dictMode === 'hz';
   app.innerHTML = `${top('Dikte', { kicker: `HSK ${lv}`, back: `#latihan/${lv}` })}<div class="page study">
-    <div id="stage"><p class="muted">Memuat kalimat…</p></div></div>`;
+    <div id="stage"><p class="muted wait">Memuat kalimat…</p></div></div>`;
   $('#stage').addEventListener('click', (e) => { if (e.target.closest('#dmode')) { S.set.dictMode = hzMode ? 'py' : 'hz'; save(); dikteView(_, raw); } });
-  withSentences(lv, raw, 'dikte', (list) => {
+  return withSentences(lv, raw, 'dikte', (list) => {
     let qs = []; let i = 0; let results = [];
     const start = (only) => { qs = shuffle(only || list).slice(0, PRACT_ROUND); i = 0; results = []; ask1(); };
     const ask1 = () => {
@@ -3663,8 +3714,8 @@ function simakView(_, raw) {
   const lv = practLv(raw);
   if (S.set.practLv !== lv) { S.set.practLv = lv; saveQuiet(); }
   app.innerHTML = `${top('Simak cerita', { kicker: `HSK ${lv}`, back: `#latihan/${lv}` })}
-  <div class="page"><div class="tools levels tabs six" role="navigation" aria-label="Tingkat">${levelChips(lv, 'simak')}</div><div id="slist"><p class="muted">Memuat cerita…</p></div></div>`;
-  loadReadings().then((all) => {
+  <div class="page"><div class="tools levels tabs six" role="navigation" aria-label="Tingkat">${levelChips(lv, 'simak')}</div><div id="slist"><p class="muted wait">Memuat cerita…</p></div></div>`;
+  return loadReadings().then((all) => {
     if (!$('#slist') || location.hash.replace(/^#\/?/, '').split('/')[0] !== 'simak') return;
     const babs = all.filter((p) => p.lv === lv && p.bab).sort((a, b) => a.id.localeCompare(b.id));
     const extra = all.filter((p) => p.lv === lv && !p.bab);
@@ -3683,8 +3734,8 @@ function simakView(_, raw) {
 
 function dengarView(_, rawId) {
   const id = decodeURIComponent(rawId || '');
-  app.innerHTML = `${top('Simak cerita', { back: '#simak' })}<div class="page"><p class="muted">Memuat cerita…</p></div>`;
-  Promise.all([loadReadings(), dictReady]).then(([all]) => {
+  app.innerHTML = `${top('Simak cerita', { back: '#simak' })}<div class="page"><p class="muted wait">Memuat cerita…</p></div>`;
+  return Promise.all([loadReadings(), dictReady]).then(([all]) => {
     if (location.hash !== `#dengarp/${rawId}`) return;
     const own = myReads().find((o) => o.id === id);
     const p = own ? ownPassage(own) : all.find((x) => x.id === id);
@@ -3813,8 +3864,8 @@ function renderListen(p, all) {
 
 function artikView(_, raw) {
   const lv = practLv(raw);
-  app.innerHTML = `${top('Arti kalimat', { kicker: `HSK ${lv}`, back: `#latihan/${lv}` })}<div class="page study"><div id="stage"><p class="muted">Memuat kalimat…</p></div></div>`;
-  withSentences(lv, raw, 'artik', (list) => {
+  app.innerHTML = `${top('Arti kalimat', { kicker: `HSK ${lv}`, back: `#latihan/${lv}` })}<div class="page study"><div id="stage"><p class="muted wait">Memuat kalimat…</p></div></div>`;
+  return withSentences(lv, raw, 'artik', (list) => {
     let qs = []; let i = 0; let results = []; let pick = null;
     const keys = (e) => { if (/^[1-4]$/.test(e.key) && pick) pick(Number(e.key) - 1); };
     document.addEventListener('keydown', keys);
@@ -3862,7 +3913,7 @@ const upTo = (lv) => (lv === 1 ? 'HSK 1' : `HSK 1–${lv}`);
 
 /** Runs `run()` once the word list is loaded and the page is still `name/raw`. */
 function withWords(name, raw, run) {
-  dictReady.then(() => {
+  return dictReady.then(() => {
     const [now, nowRaw] = location.hash.replace(/^#\/?/, '').split('/');
     if (now !== name || nowRaw !== raw) return;
     run();
@@ -3932,8 +3983,8 @@ function choiceRound(all, show, done) {
 function pasnadaView(_, raw) {
   const lv = practLv(raw);
   const back = `#latihan/${lv}`;
-  app.innerHTML = `${top('Pasangan nada', { kicker: upTo(lv), back })}<div class="page study"><div id="stage"><p class="muted">Memuat kamus…</p></div></div>`;
-  withWords('pasnada', raw, () => {
+  app.innerHTML = `${top('Pasangan nada', { kicker: upTo(lv), back })}<div class="page study"><div id="stage"><p class="muted wait">Memuat kamus…</p></div></div>`;
+  return withWords('pasnada', raw, () => {
     const items = pairItems(wordsUpTo(lv));
     if (items.length < 4) { $('#stage').innerHTML = '<p class="muted">Kamus belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'; return; }
     const stats = (S.tonePairs ||= {});
@@ -3971,8 +4022,8 @@ const SANDHI_ASK = {
 function sandhiView(_, raw) {
   const lv = practLv(raw);
   const back = `#latihan/${lv}`;
-  app.innerHTML = `${top('Perubahan nada', { kicker: upTo(lv), back })}<div class="page study"><div id="stage"><p class="muted">Memuat kamus…</p></div></div>`;
-  withWords('sandhi', raw, () => {
+  app.innerHTML = `${top('Perubahan nada', { kicker: upTo(lv), back })}<div class="page study"><div id="stage"><p class="muted wait">Memuat kamus…</p></div></div>`;
+  return withWords('sandhi', raw, () => {
     const items = sandhiItems(wordsUpTo(lv));
     if (items.length < 3) { $('#stage').innerHTML = '<p class="muted">Kamus belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'; return; }
     choiceRound(() => sandhiRound(items, NADA_ROUND), (q) => {
@@ -3999,8 +4050,8 @@ const meaningOf = (h, p) => { const list = DICT?.get(h) || []; return (list.find
 function liangView(_, raw) {
   const lv = practLv(raw);
   const back = `#latihan/${lv}`;
-  app.innerHTML = `${top('Kata penggolong', { kicker: upTo(lv), back })}<div class="page study"><div id="stage"><p class="muted">Memuat data…</p></div></div>`;
-  Promise.all([loadMeasure(), dictReady]).then(([data]) => {
+  app.innerHTML = `${top('Kata penggolong', { kicker: upTo(lv), back })}<div class="page study"><div id="stage"><p class="muted wait">Memuat data…</p></div></div>`;
+  return Promise.all([loadMeasure(), dictReady]).then(([data]) => {
     const [now, nowRaw] = location.hash.replace(/^#\/?/, '').split('/');
     if (now !== 'liang' || nowRaw !== raw) return;
     const items = measureItems(data, lv);
@@ -4024,9 +4075,9 @@ function liangView(_, raw) {
 
 function ujianView(_, raw) {
   const lv = practLv(raw);
-  app.innerHTML = `${top(`Kuis kosakata HSK ${lv}`, { kicker: 'Latihan', back: `#latihan/${lv}` })}<div class="page study"><div id="stage"><p class="muted">Memuat kamus…</p></div></div>`;
+  app.innerHTML = `${top(`Kuis kosakata HSK ${lv}`, { kicker: 'Latihan', back: `#latihan/${lv}` })}<div class="page study"><div id="stage"><p class="muted wait">Memuat kamus…</p></div></div>`;
   let timer = null;
-  dictReady.then(() => {
+  return dictReady.then(() => {
     const [now, nowRaw] = location.hash.replace(/^#\/?/, '').split('/');
     if (now !== 'ujian' || nowRaw !== raw) return;
     const best = (S.exams || {})[lv];
@@ -4133,7 +4184,7 @@ const typeLabel = {
 function mockView(_, raw) {
   const lv = practLv(raw);
   const run = S.mockRun && S.mockRun.mock.lv === lv ? S.mockRun : null;
-  app.innerHTML = `${top(`Simulasi HSK ${lv}`, { kicker: 'HSK 3.0', back: `#latihan/${lv}` })}<div class="page study"><div id="stage"><p class="muted">Memuat soal…</p></div></div>`;
+  app.innerHTML = `${top(`Simulasi HSK ${lv}`, { kicker: 'HSK 3.0', back: `#latihan/${lv}` })}<div class="page study"><div id="stage"><p class="muted wait">Memuat soal…</p></div></div>`;
   let timer = null;
   const keys = (e) => {
     if (e.target.matches('input, textarea')) return;
@@ -4144,7 +4195,7 @@ function mockView(_, raw) {
   };
   document.addEventListener('keydown', keys);
   cleanup = () => { clearInterval(timer); document.removeEventListener('keydown', keys); };
-  Promise.all([dictReady, loadReadings()]).then(([, all]) => {
+  return Promise.all([dictReady, loadReadings()]).then(([, all]) => {
     const [now, nowRaw] = location.hash.replace(/^#\/?/, '').split('/');
     if (now !== 'simulasi' || nowRaw !== raw) return;
     if (run) exam(run); else intro(all);
@@ -4319,8 +4370,9 @@ function mockView(_, raw) {
 const PATH_TOP = 6; // the levels that have chapters: HSK 1 to this one
 const LESSONS = {}; // level → its chapters, once they were loaded
 async function loadLessons(lv) {
-  if (!LESSONS[lv]) { try { const r = await fetch(`lessons-${lv}.json`); if (r.ok) LESSONS[lv] = await r.json(); } catch (e) { /* offline: tried again the next time */ } }
-  return LESSONS[lv] || [];
+  const all = LESSONS[lv] || await loadOnce(`lessons-${lv}.json`);
+  if (all) LESSONS[lv] = all;
+  return all || [];
 }
 const STEP = { kata: ['Kata baru', 'cards', 'Kata'], cerita: ['Cerita', 'read', 'Cerita'], tata: ['Tata bahasa', 'learn', 'Tata bahasa'], kalimat: ['Kalimat', 'mic', 'Kalimat'], tes: ['Tes bab', 'test', 'Tes'] }; // name, icon, short name
 const LESSON_FAIL = '<p class="muted">Bab ini belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>';
@@ -4394,10 +4446,10 @@ function babView(_, raw = '') {
     const ch = one && all.find((c) => c.id === raw);
     if (ch) chapterView(ch, all); else if (one) location.replace(`#bab/${lv}`); else pathView(all, lv);
   };
-  if (LESSONS[lv]) { draw(LESSONS[lv]); return; }
-  app.innerHTML = one ? `${top('Belajar per bab', { kicker: `HSK ${lv}`, back: `#bab/${lv}` })}<div class="page"><p class="muted">Memuat bab…</p></div>`
-    : `${pathTop(lv)}<p class="muted">Memuat bab…</p></div>`;
-  loadLessons(lv).then((all) => {
+  if (LESSONS[lv]) { draw(LESSONS[lv]); return undefined; }
+  app.innerHTML = one ? `${top('Belajar per bab', { kicker: `HSK ${lv}`, back: `#bab/${lv}` })}<div class="page"><p class="muted wait">Memuat bab…</p></div>`
+    : `${pathTop(lv)}<p class="muted wait">Memuat bab…</p></div>`;
+  return loadLessons(lv).then((all) => {
     if (location.hash !== here) return;
     if (all.length) draw(all); else $('.page > .muted').outerHTML = LESSON_FAIL;
   });
@@ -4474,7 +4526,7 @@ async function openLesson(id, step) {
   const ch = all.find((c) => c.id === id);
   const story = ch && reads.find((p) => p.id === ch.r);
   if (!story) return null;
-  const entry = async () => [...S.library, ...(S.library.length ? [] : (await getJSON('index.json')).decks)].find((x) => x.id === id);
+  const entry = async () => (S.library.length ? S.library : (await getJSON('index.json', { remote: false })).decks).find((x) => x.id === id);
   if ((step === 'kata' || step === 'tes') && !lessonSet(ch)) {
     const e = await entry();
     const n = await addSet(e);
@@ -4497,9 +4549,9 @@ async function openLesson(id, step) {
 function langkahView(_, raw = '') {
   const here = location.hash;
   const [, id, step] = /^(hsk\d-\d\d)-(\w+)$/.exec(raw) || [];
-  if (!STEP[step] || !levelIn(id)) { location.replace(`#bab/${babLv()}`); return; }
-  app.innerHTML = `${top(STEP[step][0], { back: `#bab/${id}` })}<div class="page study"><div id="stage"><p class="muted">Memuat…</p></div></div>`;
-  openLesson(id, step).catch(() => null).then((x) => {
+  if (!STEP[step] || !levelIn(id)) { location.replace(`#bab/${babLv()}`); return undefined; }
+  app.innerHTML = `${top(STEP[step][0], { back: `#bab/${id}` })}<div class="page study"><div id="stage"><p class="muted wait">Memuat…</p></div></div>`;
+  return openLesson(id, step).catch(() => null).then((x) => {
     if (location.hash !== here || !$('#stage')) return;
     if (!x) { $('#stage').innerHTML = LESSON_FAIL; return; }
     stepTitle(x.ch, step);
@@ -5009,9 +5061,30 @@ const senses = (e, say) => {
   const list = String(e.m).split(' / ').filter(Boolean);
   return `<div class="senses"><div class="wl">${say ? sayBtn(e.h, 'icon plain', e.p) : ''}<b>${py(e.p)}</b></div>${list.length > 1 ? `<ol>${list.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>` : `<p>${esc(list[0] || '')}</p>`}</div>`;
 };
+const parsed = (html) => { const t = document.createElement('template'); t.innerHTML = html; return t.content; };
+/** An element without what is in it, as text; '' when words stand in it directly, beside its elements. */
+const shell = (el) => ([...el.childNodes].some((n) => n.nodeType === 3 && n.data.trim()) ? '' : el.cloneNode(false).outerHTML);
+/**
+ * Brings `el`, drawn from `old`, to what `now` says, and touches only what differs between the two: what goes on in the
+ * rest, such as a recording, is not cut off. What is new fades in.
+ */
+function refill(el, old, now) {
+  const a = [...old.children]; const b = [...now.children]; const live = [...el.children];
+  let head = 0; while (head < a.length && head < b.length && a[head].isEqualNode(b[head])) head++;
+  let tail = 0; while (tail < Math.min(a.length, b.length) - head && a[a.length - 1 - tail].isEqualNode(b[b.length - 1 - tail])) tail++;
+  const next = live[a.length - tail] || null;
+  for (let k = head; k < Math.max(a.length, b.length) - tail; k++) {
+    const was = k < a.length - tail ? live[k] : null; const is = k < b.length - tail ? b[k] : null;
+    if (was && is && is.children.length && shell(is) && shell(is) === shell(a[k])) refill(was, a[k], is);
+    else {
+      if (is) { el.insertBefore(is, was || next); move(is, [{ opacity: 0 }, { opacity: 1 }], 160); }
+      if (was) was.remove();
+    }
+  }
+}
 // The word page has four tabs: meaning, hanzi, related words, example sentences from the readers.
 let wordTab = { h: '', tab: 'dict' };
-function wordView(_, raw) {
+function wordView(_, raw, again = false) {
   const h = decodeURIComponent(raw || '');
   histAdd(h);
   if (wordTab.h !== h) wordTab = { h, tab: 'dict' };
@@ -5031,6 +5104,7 @@ function wordView(_, raw) {
   const owned = lib && S.decks.find((d) => d.src === lib.deck);
   const first = readings[0] || { h, p: '' };
   const chars = [...h].filter((ch) => /\p{Script=Han}/u.test(ch));
+  const known = readings.length > 0 || cedFail || Boolean(WORDS.length && CED); // else its readings are still on the way, and its buttons come with them
   const gloss = (ch) => {
     const w = WORDS.find((x) => x.h === ch) || CEDIX?.get(ch)?.find((e) => e.h === ch);
     return w ? `<span class="p">${py(w.p)}</span> <span class="m">${esc(w.m)}</span>${w.en ? ' <span class="tag">EN</span>' : ''}` : '';
@@ -5053,7 +5127,7 @@ function wordView(_, raw) {
     <div class="q worddet"><div class="hzbig hz">${hz(first)}</div>
       ${readings.map((r) => (r.ced ? senses(r, readings.length > 1) : `<div class="wl">${readings.length > 1 ? sayBtn(h, 'icon plain', r.p) : ''}<b>${py(r.p)}</b> ${esc(r.m)}</div>`)).join('')}
       ${readings.length > 1 ? '<p class="help" style="text-align:center">Kata ini punya lebih dari satu bacaan. Ketuk ikon suara di samping bacaan yang ingin didengar.</p>' : ''}
-      <div class="row" style="justify-content:center">${readings.length > 1 ? '' : sayBtn(h, 'btn', first.p)}${recBtns(h, readings.length === 1 ? first.p : '')}${lib ? `<span class="tag">${levelOf(lib.deck)}</span>` : ''}</div>
+      ${known ? `<div class="row" style="justify-content:center">${readings.length > 1 ? '' : sayBtn(h, 'btn', first.p)}${recBtns(h, readings.length === 1 ? first.p : '')}${lib ? `<span class="tag">${levelOf(lib.deck)}</span>` : ''}</div>` : ''}
       ${chapter ? `<p class="help">Termasuk dalam <b>${esc(chapter.title)}</b>.</p>${owned ? `<a class="btn" href="#deck/${esc(owned.id)}">Buka bab ini</a>` : `<button type="button" class="btn" id="addch">Tambahkan bab ini</button>`}` : ''}
       ${entries.find((w) => w.ex) ? `<div class="ex">${exHtml(entries.find((w) => w.ex).ex)}</div>` : ''}
       ${readings[0]?.ced ? `<p class="help">Kata di luar HSK. ${readings.some((r) => r.en) ? 'Arti bahasa Inggris dari CC-CEDICT; terjemahan Indonesianya belum ada.' : readings.some((r) => r.xk) ? 'Tidak ada di CC-CIDICT; arti diterjemahkan Xiaoka dari CC-CEDICT.' : readings.every((r) => r.added) ? 'Ditambahkan oleh Xiaoka.' : 'Arti dari kamus CC-CIDICT (terjemahan komunitas).'}</p>` : ''}
@@ -5068,7 +5142,7 @@ function wordView(_, raw) {
     const list = wordsContaining(WORDS, CED, h, 80);
     pane = list.length ? `<h2 class="sub">Kata yang memuat <span class="hz">${esc(zh(h))}</span>: ${list.length}${list.length >= 80 ? '+' : ''}</h2><ul class="terms">${list.map((w) => wordRow(w)).join('')}</ul>${CED ? '' : `<p class="muted">${cedNote('Kamus lengkap sedang dimuat…')}</p>`}`
       : `<div class="empty"><p>${CED ? 'Belum ada kata lain yang memuat kata ini.' : cedNote('Kamus lengkap sedang dimuat…')}</p></div>`;
-  } else if (!READINGS) pane = '<p class="muted">Kalimat sedang dimuat…</p>';
+  } else if (!READINGS) pane = `<p class="muted">${again && !loads['readings.json'] ? 'Kalimat belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.' : 'Kalimat sedang dimuat…'}</p>`;
   else {
     const list = sentencesWith(READINGS, h, 40);
     const mark = (words) => words.map(([w]) => (w === h ? `<b class="hit">${esc(zh(w))}</b>` : esc(zh(w)))).join('');
@@ -5077,12 +5151,18 @@ function wordView(_, raw) {
       <div class="row">${sayBtn(x.zh, 'icon plain')}<a class="muted" href="#readp/${esc(x.id)}">${x.lv ? `HSK ${x.lv} · ` : ''}<span class="hz">${esc(zh(x.t))}</span></a></div></li>`).join('')}</ul>`
       : '<div class="empty"><p>Kata ini belum muncul di bacaan bertingkat.</p></div>';
   }
-  app.innerHTML = `${top(h, { kicker: 'Kata', back: '#search' })}<div class="page stack">${tabBar}${pane}</div>`;
-  $$('[data-tab]').forEach((b) => b.addEventListener('click', () => { wordTab.tab = b.dataset.tab; wordView(null, raw); window.scrollTo(0, 0); }));
-  // The tabs stay in view under the (sticky) header while a long list scrolls.
-  underHead($('.wtabs'));
-  $('#addch')?.addEventListener('click', async (e) => {
-    e.currentTarget.disabled = true;
+  if (again && pane === wordTab.pane) return undefined;
+  if (again) refill($('.page'), parsed(tabBar + wordTab.pane), parsed(tabBar + pane));
+  else {
+    app.innerHTML = `${top(h, { kicker: 'Kata', back: '#search' })}<div class="page stack">${tabBar}${pane}</div>`;
+    $$('[data-tab]').forEach((b) => b.addEventListener('click', () => { wordTab.tab = b.dataset.tab; wordView(null, raw); window.scrollTo(0, 0); }));
+    // The tabs stay in view under the (sticky) header while a long list scrolls.
+    underHead($('.wtabs'));
+  }
+  wordTab.pane = pane;
+  const add = $('#addch');
+  if (add) add.onclick = async () => {
+    add.disabled = true;
     try {
       const deck = deckFromFile(await fetchSet(chapter));
       if (!S.decks.some((d) => d.src === chapter.id)) S.decks.push(deck);
@@ -5091,14 +5171,13 @@ function wordView(_, raw) {
       wordsChanged();
       toast(`${chapter.title} berhasil ditambahkan.`);
       wordView(null, raw);
-    } catch (err) { toast(`Gagal menambahkan: ${err.message}`); e.currentTarget.disabled = false; }
-  });
-  // The dictionary and component data load in the background; draw again once they are here.
-  if (!WORDS.length) dictReady.then(() => { if (location.hash === wordHref(h)) wordView(null, raw); });
-  if (!INFO) loadInfo().then(() => { if (location.hash === wordHref(h)) wordView(null, raw); });
-  const failed = cedFail; // drawn again only when that changed: offline it would go round for ever
-  if (!CED) loadCedict().then(() => { if ((CED || cedFail !== failed) && location.hash === wordHref(h)) wordView(null, raw); });
-  if (tab === 'sents' && !READINGS) loadReadings().then(() => { if (location.hash === wordHref(h)) wordView(null, raw); });
+    } catch (err) { toast(`Gagal menambahkan: ${err.message}`); add.disabled = false; }
+  };
+  // What is not loaded yet comes in the background and is filled in once it is here (offline the page stays as it is).
+  const fill = (loaded) => loaded.then(() => { if (location.hash === wordHref(h)) wordView(null, raw, true); });
+  if (!CED) fill(loadCedict());
+  const need = [!WORDS.length && dictReady, tab === 'chars' && !INFO && loadInfo(), tab === 'sents' && !READINGS && loadReadings()].filter(Boolean);
+  return need.length ? fill(Promise.all(need)) : undefined;
 }
 
 /* ---------- statistics ---------- */
@@ -5355,7 +5434,7 @@ async function syncNow({ interactive = false } = {}) {
     }
     Object.assign(S.sync, { last: Date.now(), err: '' });
     saveQuiet();
-    if (changed) { wordsChanged(); if (quietView()) route(); }
+    if (changed) { wordsChanged(); if (quietView()) redraw(); }
     if (interactive) toast(changed ? 'Sinkronisasi selesai. Data dari perangkat lain sudah digabungkan.' : 'Sinkronisasi selesai.');
     return true;
   } catch (e) {
@@ -5671,9 +5750,12 @@ function applyTheme() {
   document.documentElement.classList.toggle('no-tone', S.set.toneColor === false);
   const dark = t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
   document.querySelector('meta[name=theme-color]').content = dark ? '#100c0b' : '#f7f5f3';
-  // Android: dark status-bar icons on the light header, light icons on the dark one.
-  if (NATIVE) Plugins.SystemBars?.setStyle?.({ style: dark ? 'DARK' : 'LIGHT' }).catch?.(() => {});
+  if (!NATIVE) return;
+  // Android: dark status-bar icons on the light header, light icons on the dark one; and the colour behind the page, which is seen while the app opens.
+  Plugins.SystemBars?.setStyle?.({ style: dark ? 'DARK' : 'LIGHT' }).catch?.(() => {});
+  Plugins.KartuScreen?.theme?.({ theme: t || 'auto' }).catch?.(() => {});
 }
+matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', applyTheme);
 
 /* ---------- start ---------- */
 
@@ -5685,7 +5767,22 @@ if (tradOn()) loadTrad();
 dictReady.then(() => $$('[data-ex]').forEach((el) => { el.outerHTML = tapWords(el.dataset.ex); }));
 watchSound(app);
 watchStage(app, { route: () => routeName, wanted: mascotOn, praised: (run) => { const p = praise(run); return p ? `<b class="hz" lang="zh-CN">${esc(zh(p.zh, p.py))}</b><small>${esc(p.py)} · ${run} benar beruntun</small>` : ''; } });
-route();
+// The first screen is drawn once and whole: it waits a moment for the lessons of the card on Beranda, the readings of a word, and the traditional hanzi.
+const firstNeeds = [tradOn() && loadTrad(), !S.welcome && location.hash.length < 2 && cardLevel() && loadLessons(cardLevel()), location.hash.startsWith('#word/') && dictReady].filter(Boolean);
+const firstScreen = () => {
+  started = true;
+  if (routeName === null) route(true);
+  // Android shows its start screen, with the icon, until this one stands: nothing empty comes in between.
+  if (!NATIVE || !Plugins.KartuScreen?.ready) return;
+  void app.offsetWidth; // asks for the fonts of what was drawn
+  Promise.race([document.fonts.ready, new Promise((ok) => setTimeout(ok, 300))]).then(() => Plugins.KartuScreen.ready()).catch(() => {});
+};
+if (firstNeeds.length) Promise.race([Promise.all(firstNeeds), new Promise((ok) => setTimeout(ok, 250))]).then(firstScreen); else firstScreen();
+// What the next taps need is loaded while nothing else goes on, so that no screen comes in empty.
+if (!navigator.connection?.saveData) {
+  const idle = (f) => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 3000 }) : setTimeout(f, 200));
+  setTimeout(() => idle(() => loadReadings().then(() => idle(() => { loadGrammar(); if (cardLevel()) loadLessons(cardLevel()); }))), 700);
+}
 try { listenBack(); } catch (e) { /* the app works without it */ }
 // Android: a newer APK on GitHub shows a notice on Beranda (see checkUpdate).
 if (NATIVE) {

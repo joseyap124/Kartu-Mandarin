@@ -220,6 +220,12 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   pengecoh arti kalimat diambil dari cerita yang sama dengan panjang terdekat. Ujian yang sedang berjalan disimpan di `S.mockRun` (tidak ikut sinkron), riwayat nilai di `S.mocks`.
 - Widget Android: `WordWidget.java` (tampilan) dan `WidgetPlugin.java` (plugin lokal `KartuWidget`, didaftarkan di
   `MainActivity.onCreate`). Aplikasi mengirim 30 kata dan waktu jatuh tempo kartu lewat `pushWidget()`.
+- Saat aplikasi Android dibuka: `ScreenPlugin.java` (plugin `KartuScreen`) menahan layar pembuka sampai `ready()` dipanggil, yaitu
+  setelah layar pertama tergambar (paling lama 1,5 detik), dan mewarnai yang ada di belakang halaman menurut tema di Pengaturan
+  (`theme()`). Android 12+ memakai ikon aplikasi di atas warna halaman (`values-v31/styles.xml`); jangan memakai induk
+  `Theme.SplashScreen` di sana, karena itu menampilkan ikon robot bawaan Android. Warnanya di `res/values/colors.xml` harus sama
+  dengan `--page`. `initialViewportFitValueHint: "cover"` di `capacitor.config.json` membuat halaman sejak awal setinggi layar;
+  tanpa itu seluruh halaman melompat sekali setiap kali dibuka. Dijaga `test/android.test.js` dan `e2e/gerak.e2e.js`.
 - Rekam suara memakai `MediaRecorder`; izin `RECORD_AUDIO` ada di `AndroidManifest.xml`.
 
 ## Suara
@@ -327,7 +333,9 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   `kartu-mandarin.draft` saat aplikasi disembunyikan, karena Android bisa menutup aplikasi di latar belakang.
 - `ask(msg, yes)` memakai satu dialog; pertanyaan yang tertinggal terbuka dihitung Batal.
 - `route()` memberi setiap entri riwayat nomor di `history.state.k`. Kembali/maju memulihkan posisi gulir
-  halaman daftar dan cerita (`KEEP_SCROLL`); kunjungan baru mulai dari atas.
+  halaman daftar dan cerita (`KEEP_SCROLL`) di bingkai pertamanya; kunjungan baru mulai dari atas. Peramban sendiri tidak
+  memulihkannya (`scrollRestoration = 'manual'`): ia melakukannya sesaat terlalu awal, di halaman yang sedang ditinggalkan.
+  Untuk halaman yang dimuat ulang tempatnya disimpan di `history.state.y`.
 - Daftar dan cerita yang sangat panjang (Bacaan, Cari) memakai `content-visibility: auto`: bagian di luar layar belum disusun.
   Tinggi sementaranya harus mendekati yang asli, kalau tidak, Kembali mendarat di tempat lain: cerita menghitungnya di
   `paraHeight()` dan memakai tinggi sebenarnya dari kunjungan sebelumnya (`lastRead`), dan baris kosakatanya di `rowHeight()`
@@ -349,12 +357,26 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
   "tanda hidup" (`data-k`) hanya sesekali. Hanzi sapaan ikut dihitung `scripts/hanzi-font.py`.
 - `web/lib/motion.js`: alat gerak (Web Animations API). `move()` memainkan gerak pada elemen yang **sudah** di tempat akhirnya,
   jadi tanpa gerak pun layar benar. `turnTo(way, draw)` menggeser antarlayar dengan view transitions (Chromium 111+; di
-  WebView lama halaman hanya memudar masuk). Arahnya dari `depth()` di `app.js`: `maju`, `mundur`, atau `ganti` (antartab).
+  WebView lama halaman baru langsung ada dan hanya bergeser sedikit ke tempatnya). Arahnya dari `depth()` di `app.js`: `maju`,
+  `mundur`, atau `ganti` (antartab dan antartingkat). `ganti` tidak memakai view transition: dua gambar yang saling memudar
+  membuat seluruh layar meredup sesaat. Isinya langsung ada dan hanya bergeser 16 px (`settle()`).
 - `web/lib/stage.js` mengamati `#app` dan membandingkan layar dengan sebelumnya: bilah kemajuan, soal baru, lembar jawaban,
   baris cerita. Layar di `app.js` tetap digambar utuh dan tidak perlu tahu soal gerak. Layar baru yang soalnya muncul satu per
-  satu cukup ditambahkan ke `ON`. Hong Hong di samping soal (`#hong`) berada di luar `#app`; `place()` menyembunyikannya bila
+  satu cukup ditambahkan ke `ON`. Soal berikutnya mendorong soal lama keluar dalam satu gerak (`push()`): yang lama hanya gambar
+  di lapisan `.pushout` di luar `#app`, yang baru adalah yang asli dan langsung bisa dijawab; jawaban di tengah geseran
+  mengakhirinya (`land()`). Kemajuan dan bagian awal yang sama tetap di tempatnya. Hong Hong di samping soal (`#hong`) berada di luar `#app`; `place()` menyembunyikannya bila
   tidak ada ruang kosong. Ia tidak boleh menutupi teks atau tombol, dan tidak muncul bila ada waktu berjalan, di Tes, Kuis,
   Simulasi, Cocokkan, dan Tulis.
+- **Layar tidak pernah kosong, berkedip, melompat, atau digambar ulang tanpa sebab.** Pemilik pernah merasakannya sebagai "macet"
+  dan "reload"; `e2e/gerak.e2e.js` menjaganya, bingkai demi bingkai.
+  - Layar yang butuh data mengembalikan promise dari fungsi layarnya. `turnTo()` menunggunya paling lama 250 ms sebelum menggeser,
+    jadi layar masuk bersama isinya. "Memuat…" memakai kelas `wait` dan baru terlihat bila datanya memang lama.
+  - Data yang dibutuhkan ketukan berikutnya dimuat lebih dulu saat aplikasi menganggur (akhir `app.js`), lewat `loadOnce()`. Set
+    dari pustaka diambil dari salinan di dalam aplikasi, kecuali pustaka mencatat edisi yang lebih baru (`fetchSet()`).
+  - Menggambar layar yang sama sekali lagi memakai `redraw()`, bukan `route()`: tidak ada yang bergerak dan gulirannya tetap.
+    Lebih baik lagi ubah bagiannya saja: bintang di halaman set, atau `refill()` di halaman kata, yang hanya menyentuh bagian yang
+    berbeda (rekaman suara yang sedang berjalan tidak terputus). `syncDecks()` menggambar ulang hanya bila ada yang baru.
+  - Layar pertama digambar sekali dan utuh: `firstScreen()` menunggu `firstNeeds` paling lama 250 ms.
 - `web/lib/follow.js` menunjukkan apa yang sedang diucapkan: tombol suaranya bergelombang (`.sounding`) dan kata demi kata
   kalimatnya menyala (`.lit`). Ia hanya mendengar tiga peristiwa dari `app.js`: `kartu:say` (`h`, `sentence`, `from`),
   `kartu:word` (`at`, `to`: huruf ke berapa di `h`), dan `kartu:said`. Sumber posisinya: awal setiap rekaman, `onboundary` di web,
@@ -375,7 +397,10 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
 - Bila HP meminta gerakan dikurangi, animasi berakhir seketika (`.01ms`, karena ada kode yang menunggu akhirnya) dan transisi
   mati (`none`): transisi sesingkat apa pun membuat tulisan di dalam tombol berganti warna satu bingkai setelah tombolnya.
 - Yang boleh bergerak hanya `transform` dan `opacity`. `transform` pada `.page` atau `#app` ikut memindahkan anak yang
-  `position: fixed` (`#fb`), jadi mode belajar hanya memudar masuk.
+  `position: fixed` (`#fb`), jadi tanpa view transitions mode belajar tidak bergerak saat masuk.
+- Yang menggantikan sesuatu tidak boleh mulai dari transparan (`solid` di `comeIn()`): sesaat layarnya kosong. Memudar hanya untuk
+  yang muncul di tempat yang tadinya memang kosong. Yang melintasi seluruh layar memakai kurva `SLIDE`; kurva yang lebih cepat di
+  awal sudah melompat jauh di bingkai pertama dan terasa tersendat.
 - Geser dengan jari: elemen yang bisa menggulir sendiri (`overflow: auto`, mis. `.face`) butuh `touch-action` **sendiri**; milik
   induknya tidak berlaku, dan peramban lalu mengambil alih geseran (`pointercancel`). Yang terbang ke luar sisi kanan
   melebarkan halaman di ponsel, kecuali ditahan `#app { overflow-x: clip }`. Uji dengan sentuhan asli lewat CDP
@@ -384,7 +409,9 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
   jawaban. Paling panjang dua baris di layar 360 px (diperiksa `e2e/tampilan.e2e.js`), dan tidak menahan ketukan.
 - Tes: layar baru digambar sesaat **setelah** alamatnya berganti. Buka layar dengan `visit(page, hash)`, atau tunggu sesuatu yang
   hanya ada di layar baru (`.top h1` ada di layar mana pun). Tes yang menggambar garis dengan `page.mouse` atau sentuhan mentah
-  menunggu `landed(page)` dulu: `data-way` ada di `<html>` sampai geseran selesai.
+  menunggu `landed(page)` dulu: `data-way` ada di `<html>` sampai geseran selesai. Beranda pun datang sesaat setelah halamannya
+  dimuat: tunggu `.tile`. Soal lama masih ada 260 ms di luar `#app`, jadi pemilih untuk soal diawali `#app ` (`#app .opt`),
+  kecuali kartu yang sedang terbang (`.card-wrap.gone`, `.out-r`, `.out-l`), yang memang berada di luar.
 
 ## Gambar kartu
 

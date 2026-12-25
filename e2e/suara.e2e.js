@@ -12,14 +12,14 @@ test('listen: hear a word and pick it, then type its pinyin', async () => {
   await stubSpeech(page);
   const id = await deckId(page);
   await page.goto(`${URL}#listen/${id}`);
-  await page.waitForSelector('.opt');
+  await page.waitForSelector('#app .opt');
   await shot(page, '10-listen');
   for (let k = 0; k < 10; k++) {
     const h = await lastSaid(page);
     // Choices show plain hanzi with no tone colours or pinyin, so only the ear can tell.
-    assert.equal(await page.locator('.opt .t1, .opt .t2, .opt .t3, .opt .t4, .opt .pyb').count(), 0);
+    assert.equal(await page.locator('#app .opt .t1, #app .opt .t2, #app .opt .t3, #app .opt .t4, #app .opt .pyb').count(), 0);
     await (await exactOpt(page, h)).click();
-    assert.ok(await page.locator('.feedback.ok').count(), `picked ${h}`);
+    assert.ok(await page.locator('#app .feedback.ok').count(), `picked ${h}`);
     await page.locator('#cont').click();
   }
   assert.match(await page.locator('.score').innerText(), /100%/);
@@ -30,7 +30,7 @@ test('listen: hear a word and pick it, then type its pinyin', async () => {
   const c = await card(page, h);
   await page.fill('#ans', syllables(c.p).map((x) => baseOf(x.text) + toneOf(x.text)).join(' '));
   await page.keyboard.press('Enter');
-  assert.ok(await page.locator('.feedback.ok').count(), `typed ${c.p}`);
+  assert.ok(await page.locator('#app .feedback.ok').count(), `typed ${c.p}`);
   assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).set.listenMode), 'py');
   await noOverflow(page);
   assert.deepEqual(errors, []);
@@ -41,23 +41,23 @@ test('tones: mark each syllable, wrong tones are shown', async () => {
   await stubSpeech(page);
   const id = await deckId(page);
   await page.goto(`${URL}#tones/${id}`);
-  await page.waitForSelector('.tone-col');
+  await page.waitForSelector('#app .tone-col');
   for (let k = 0; k < 10; k++) {
     const c = await card(page, await lastSaid(page));
     const tones = syllables(c.p.split('/')[0]).map((x) => toneOf(x.text));
-    assert.equal(await page.locator('.tone-col').count(), tones.length, c.p);
+    assert.equal(await page.locator('#app .tone-col').count(), tones.length, c.p);
     assert.ok(await page.locator('#check').isDisabled());
     if (k === 0) {
       // Get the first one wrong on purpose: every syllable one tone off.
       for (const [n, t] of toneTargets(c.p, c.h).entries()) await page.locator(`.tone-col[data-k="${n}"] [data-t="${[1, 2, 3, 4, 5].find((x) => !t.accept.includes(x))}"]`).click();
       await shot(page, '11-tones');
       await page.locator('#check').click();
-      assert.ok(await page.locator('.feedback.bad').count());
-      assert.ok(await page.locator('.tone-col.wrong').count());
+      assert.ok(await page.locator('#app .feedback.bad').count());
+      assert.ok(await page.locator('#app .tone-col.wrong').count());
     } else {
       for (const t of tones) await page.keyboard.press(String(t));
       await page.locator('#check').click();
-      assert.ok(await page.locator('.feedback.ok').count(), c.p);
+      assert.ok(await page.locator('#app .feedback.ok').count(), c.p);
     }
     await page.locator('#cont').click();
   }
@@ -341,14 +341,14 @@ test('nada: tone pairs are heard and picked, missed pairs are counted; sandhi as
   await stubSpeech(page);
   await page.locator('a[href="#latihan"]').click();
   await page.locator('a[href="#pasnada/1"]').click();
-  await page.waitForSelector('.opt');
-  assert.equal(await page.locator('.opt').count(), 4);
-  assert.equal(await page.locator('.prompt .hz').count(), 0, 'the word is hidden until answered');
+  await page.waitForSelector('#app .opt');
+  assert.equal(await page.locator('#app .opt').count(), 4);
+  assert.equal(await page.locator('#app .prompt .hz').count(), 0, 'the word is hidden until answered');
   await page.waitForFunction(() => window.__said.length > 0);
   // Ten answers, right or wrong: each is counted under its tone pair.
   for (let k = 0; k < 10; k++) {
-    await page.waitForSelector('.opt:not([disabled])');
-    await page.locator('.opt').nth(k % 2 ? 0 : 1).click();
+    await page.waitForSelector('#app .opt:not([disabled])');
+    await page.locator('#app .opt').nth(k % 2 ? 0 : 1).click();
     await page.waitForSelector('#cont');
     if (k === 0) { await noOverflow(page); await shot(page, '60-pasangan-nada'); }
     await page.locator('#cont').click();
@@ -358,11 +358,11 @@ test('nada: tone pairs are heard and picked, missed pairs are counted; sandhi as
   assert.equal(Object.values(pairs).reduce((n, [, t]) => n + t, 0), 10);
   await page.goto(`${URL}#sandhi/1`);
   await page.waitForSelector('.pyopt');
-  const label = await page.locator('.prompt .label').innerText();
+  const label = await page.locator('#app .prompt .label').innerText();
   assert.match(label, /不|一|Ditulis/);
-  await page.locator('.opt').first().click();
-  await page.waitForSelector('.feedback .why');
-  assert.match(await page.locator('.feedback .why').innerText(), /nada|ringan|akhir/);
+  await page.locator('#app .opt').first().click();
+  await page.waitForSelector('#app .feedback .why');
+  assert.match(await page.locator('#app .feedback .why').innerText(), /nada|ringan|akhir/);
   await noOverflow(page);
   await shot(page, '61-perubahan-nada');
   assert.deepEqual(errors, []);

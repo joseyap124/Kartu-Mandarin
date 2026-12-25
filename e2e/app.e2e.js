@@ -15,29 +15,29 @@ test('onboarding: the optional placement test suggests a level, and choosing one
   await page.locator('#ob-test').click();
   await page.waitForSelector('.pt-word .hz');
   assert.match(await page.locator('.pt-step').textContent(), /bagian 1 · soal 1 dari 8/);
-  assert.equal(await page.locator('.opt').count(), 4);
+  assert.equal(await page.locator('#app .opt').count(), 4);
   // Pinyin is an optional help on a word.
   assert.equal(await page.locator('.pt-py').count(), 0);
   await page.locator('#pt-py').click();
   await page.waitForSelector('.pt-py');
   // An answer is marked: the right meaning green.
-  await page.locator('.opt').first().click();
-  await page.waitForSelector('.opt.right');
+  await page.locator('#app .opt').first().click();
+  await page.waitForSelector('#app .opt.right');
   // Then a sentence to hear, and one to put in order.
   await page.waitForSelector('.pt-step:has-text("soal 2 dari 8")');
   assert.equal(await page.locator('#pt-play').count(), 1, 'listening');
   assert.equal(await page.locator('.pt-word').count(), 0, 'no hanzi while listening');
   await page.locator('#pt-idk').click();
   await page.waitForSelector('.pt-step:has-text("soal 3 dari 8")');
-  const tiles = await page.locator('.bank .wtile').count();
+  const tiles = await page.locator('#app .bank .wtile').count();
   assert.ok(tiles >= 4 && tiles <= 8, `${tiles} tiles`);
   assert.ok(await page.locator('#pt-check').isDisabled());
-  for (let k = 0; k < tiles; k++) await page.locator('.bank .wtile:not([disabled])').first().click();
+  for (let k = 0; k < tiles; k++) await page.locator('#app .bank .wtile:not([disabled])').first().click();
   await page.locator('#pt-check').click();
   await page.waitForSelector('#build.ok, #build.bad');
   // Not knowing the next ones makes 5 of 8 out of reach: the test stops at HSK 1.
   for (let k = 0; k < 8; k++) {
-    await page.waitForFunction(() => document.querySelector('#pt-go') || !document.querySelector('.opt[disabled], #pt-idk[disabled]'));
+    await page.waitForFunction(() => document.querySelector('#pt-go') || !document.querySelector('#app .opt[disabled], #pt-idk[disabled]'));
     if (await page.locator('#pt-go').count()) break;
     await page.locator('#pt-idk').click();
   }
@@ -196,7 +196,7 @@ test('home lists the starter decks and a deck shows its cards', async () => {
   await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); s.decks = s.decks.filter((d) => d.id !== 'kosong'); localStorage.setItem('kartu-mandarin.v1', JSON.stringify(s)); });
   await page.goto(URL);
   await page.reload();
-  assert.equal(await page.locator('.tile').count(), 2);
+  await countIsN(page, '.tile', 2);
   await noOverflow(page);
   await shot(page, '1-home');
   await page.locator('.tile').first().click();
@@ -301,15 +301,15 @@ test('learn: multiple choice, then writing pinyin with tone numbers', async () =
   const { page, errors } = await open();
   const id = await deckId(page);
   await page.goto(`${URL}#learn/${id}`);
-  await page.waitForSelector('.opt');
+  await page.waitForSelector('#app .opt');
   await shot(page, '5-learn-mc');
   // Answer every multiple-choice question in the round correctly.
   for (let k = 0; k < 7; k++) {
-    const h = await page.locator('.prompt .tzgs').innerText().catch(() => null);
+    const h = await page.locator('#app .prompt .tzgs').innerText().catch(() => null);
     if (!h) break;
     const c = await card(page, h.replace(/\s/g, ''));
     await (await exactOpt(page, c.m)).click();
-    assert.ok(await page.locator('.feedback.ok').count());
+    assert.ok(await page.locator('#app .feedback.ok').count());
     await page.locator('#cont').click();
   }
   // Round summary, then the next round starts with written questions for those cards.
@@ -317,13 +317,13 @@ test('learn: multiple choice, then writing pinyin with tone numbers', async () =
   let wrote = false;
   for (let k = 0; k < 30 && !wrote; k++) {
     if (await page.locator('#ans').count()) {
-      const h = (await page.locator('.prompt .tzgs').innerText()).replace(/\s/g, '');
+      const h = (await page.locator('#app .prompt .tzgs').innerText()).replace(/\s/g, '');
       const c = await card(page, h);
       const numbered = syllables(c.p).map((x) => baseOf(x.text) + toneOf(x.text)).join(''); // e.g. dui4bu5qi3
       await shot(page, '6-learn-write');
       await page.fill('#ans', numbered);
       await page.keyboard.press('Enter');
-      assert.ok(await page.locator('.feedback.ok').count(), `pinyin ${numbered} for ${c.p}`);
+      assert.ok(await page.locator('#app .feedback.ok').count(), `pinyin ${numbered} for ${c.p}`);
       assert.equal(await page.locator('#ans').isVisible(), false); // the answer takes the place of the field
       await shot(page, '6-learn-written');
       assert.equal((await card(page, h)).lv, 2);
@@ -332,11 +332,11 @@ test('learn: multiple choice, then writing pinyin with tone numbers', async () =
       await page.locator('#go').click(); // another round summary: the order is random
     } else {
       // Answer correctly, so every card moves on to its written question (a wrong answer sends it back).
-      const c = await card(page, (await page.locator('.prompt .tzgs').innerText()).replace(/\s/g, ''));
+      const c = await card(page, (await page.locator('#app .prompt .tzgs').innerText()).replace(/\s/g, ''));
       await (await exactOpt(page, c.m)).click();
       await page.locator('#cont').click();
     }
-    if (!wrote) await page.waitForSelector('#ans, .opt, #go');
+    if (!wrote) await page.waitForSelector('#ans, #app .opt, #go');
   }
   assert.ok(wrote, 'reached a written question');
   assert.deepEqual(errors, []);
@@ -389,7 +389,7 @@ test('review schedules cards with spaced repetition', async () => {
   await shot(page, '9-review');
   assert.equal(await page.locator('[data-r]').count(), 4);
   assert.match(await page.locator('[data-r="2"]').innerText(), /1 hr/);
-  const h = (await page.locator('.face .tzgs').first().innerText()).replace(/\s/g, '');
+  const h = (await page.locator('#app .face .tzgs').first().innerText()).replace(/\s/g, '');
   await page.locator('[data-r="2"]').click();
   const c = await card(page, h);
   assert.equal(c.ivl, 1);
@@ -553,8 +553,8 @@ test('kata sering salah: a wrong answer is counted, two put the word on the list
   const id = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].id);
   await page.goto(`${URL}#learn/${id}`);
   for (let k = 0; k < 10; k++) {
-    await page.locator('.opt').first().click();
-    if (await page.locator('.opt.wrong').count()) break;
+    await page.locator('#app .opt').first().click();
+    if (await page.locator('#app .opt.wrong').count()) break;
     await page.locator('#cont').click();
   }
   const missed = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].cards.filter((c) => c.miss === 1).length);
@@ -570,7 +570,7 @@ test('kata sering salah: a wrong answer is counted, two put the word on the list
   await noOverflow(page);
   await shot(page, '30-sulit');
   await page.locator('a.start').click();
-  await page.waitForSelector('.prompt');
+  await page.waitForSelector('#app .prompt');
   assert.deepEqual(errors, []);
 });
 

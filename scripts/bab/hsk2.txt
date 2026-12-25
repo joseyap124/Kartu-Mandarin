@@ -109,7 +109,7 @@
 ? Mana yang berarti “Begitu sampai di rumah, saya langsung tidur”? | 我一到家就睡觉。 | 我就到家一睡觉。 | 我到家就一睡觉。
 % 0 1
 + g2-31 | 啊、吧: nada di akhir kalimat
-我现在也是小孩儿[啊]！ | Sekarang aku juga masih anak kecil!
+我现在还是小孩儿[啊]！ | Sekarang aku masih anak kecil!
 - 啊 membuat ucapan terdengar lebih hangat atau bersemangat. Artinya tidak berubah.
 - 吧 di akhir pertanyaan berarti “…, kan?”: 你是王老师吧？
 = Kalimat + 啊！ / 吧？
@@ -241,7 +241,7 @@
 ? Anda menunggu di luar. Mana yang berarti “Dia berlari keluar ke arah Anda”? | 他跑出来了。 | 他跑出去了。 | 他跑进去了。
 % 1 2
 + g2-08 | 做完: kata kerja dan hasilnya
-做[完]以后，美子笑着{zhe}说。 | Setelah selesai, Miko berkata sambil tersenyum.
+搬[完]以后，美子笑着{zhe}说。 | Setelah selesai pindahan, Miko berkata sambil tersenyum.
 - Kata kedua menyatakan hasilnya: 做完 (selesai), 听懂 (mengerti), 写错 (salah tulis).
 - Kalau hasilnya belum tercapai, pakai 没: 没听懂.
 = Kata kerja + 完 / 懂 / 错 / 好

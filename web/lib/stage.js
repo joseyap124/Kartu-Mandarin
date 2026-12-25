@@ -3,13 +3,14 @@
 // beside the question and jumps onto the edge of the sheet when there is an answer. Nothing here keeps a tap
 // waiting, and without it the screens do the same.
 import { glance, hong, setMood } from './hong.js';
-import { calm, comeIn, confetti, countUp, hop, move, pop, shake, SPRING, stamp, unfold } from './motion.js';
+import { calm, comeIn, confetti, countUp, hop, move, pop, shake, SLIDE, SPRING, stamp, unfold } from './motion.js';
 
 // Where questions come one by one, without a clock. (Kartu draws its own; a quiz against time and a mock exam stay plain.)
 const ON = ['learn', 'listen', 'tones', 'review', 'susun', 'dikte', 'artik', 'tbq', 'pasnada', 'sandhi', 'liang', 'langkah'];
 
 let app; let route; let wanted; let praised;
 let was = null; // what the screen showed at the last look
+let seenY = 0; // how far the page was scrolled when it was last painted: a new question scrolls it to the top first
 let run = 0; let ended = 0; // right answers one after the other on this screen, and how many there were before the last wrong one
 
 /* ---------- the question and its answer ---------- */
@@ -19,7 +20,8 @@ const text = (el) => (el ? el.textContent : '');
 function keyOf(stage) {
   if (stage.querySelector('#tale')) return 'tale';
   const bar = stage.querySelector('[aria-valuenow]');
-  return [bar ? bar.getAttribute('aria-valuenow') : '', text(stage.querySelector('.lvl b')), text(stage.querySelector('.face .bigm, .face .tzg')),
+  const card = stage.querySelector('.face .bigm') ? '.face .bigm' : '.face .tzg';
+  return [bar ? bar.getAttribute('aria-valuenow') : '', text(stage.querySelector('.lvl b')), ...[...stage.querySelectorAll(card)].slice(0, card === '.face .bigm' ? 1 : 6).map(text),
     ...[...stage.querySelectorAll('.prompt, .ask, .gti, .opts')].map(text)].join('|');
 }
 /** How far the round is: the width of its bar in percent, or the number of its pieces. */
@@ -31,13 +33,66 @@ function progress(stage, from, to) {
   if (from === to) return;
   const bar = stage.querySelector('.progress > i');
   if (bar) { if (to) move(bar, [{ transform: `scaleX(${from / to})` }, { transform: 'none' }], 320, { easing: SPRING }); return; }
-  stage.querySelectorAll('.psegs .ok').forEach((seg, k) => { if (k >= from) move(seg, [{ transform: 'scaleX(0)' }, { transform: 'none' }], 260); });
+  stage.querySelectorAll('.psegs .ok').forEach((seg, k) => { if (k >= from) move(seg, [{ transform: 'scaleX(0)' }, { transform: 'none' }], 260, { pseudoElement: '::before' }); });
 }
-/** A new question comes in from the right, its answers one after the other. */
-function arrive(stage) {
-  const q = stage.querySelector('.q');
-  const parts = q ? [...q.children].flatMap((el) => (el.id === 'fb' ? [] : el.matches('.opts, .bank, .tone-grid') ? [...el.children] : [el])) : [...stage.querySelectorAll('.card-wrap')];
-  if (parts.length) comeIn(parts, { dx: 30, step: Math.min(24, 96 / parts.length) });
+const isHead = (el) => el.matches('.progress, .psegs, .count, .lvl'); // how far the round is: it stays while the questions change
+const partsOf = (nodes, all = false) => [...nodes].filter((el) => el.nodeType === 1 && el.id !== 'fb' && (all || !isHead(el)));
+/** The nodes of the question before, when the whole of it was taken out of the stage just now. */
+const takenOut = (records, stage) => { const first = records.find((r) => r.target === stage && r.removedNodes.length); return first ? [...first.removedNodes].filter((el) => el.nodeType === 1) : []; };
+/** A copy of an element without what is in it: the same box, for something else. */
+function boxOf(el) { const box = el.cloneNode(false); box.removeAttribute('id'); return box; }
+/** Something that was taken out of the page is shown once more on its way out: nothing hears, reads or finds it there. */
+function ghost(el) {
+  el.setAttribute('aria-hidden', 'true'); el.inert = true;
+  el.querySelectorAll('[id]').forEach((x) => x.removeAttribute('id'));
+  document.body.append(el);
+}
+let pushed = null; // what is sliding: { layer, parts }
+/** Ends the slide: everything new stands in its place. */
+function land() {
+  if (!pushed) return;
+  const { layer, parts } = pushed;
+  pushed = null;
+  layer.remove();
+  parts.forEach((el) => el.getAnimations().forEach((a) => a.finish()));
+}
+const PUSH_MS = 260;
+/**
+ * The next question comes in from the right and pushes the one before (`gone`) out, both in one piece, so that the
+ * screen is never empty. The old one slides in a layer of its own; the new one is the real thing and can be answered
+ * at once. The bar with the progress stays, unless only one of the two has it (the result at the end), and so does
+ * what both begin with ("Lihat cerita lagi").
+ */
+function push(stage, gone, old, now) {
+  const all = !(old.head && now.head);
+  let parts = partsOf(stage.children, all); const leaving = partsOf(gone, all);
+  if (!parts.length || !leaving.length) return;
+  let same = 0;
+  while (leaving[same] && parts[same] && leaving[same].isEqualNode(parts[same])) same++;
+  if (same < parts.length) { parts = parts.slice(same); leaving.slice(0, same).forEach((el) => { el.style.visibility = 'hidden'; }); }
+  const layer = document.createElement('div');
+  layer.className = 'pushout';
+  let box = boxOf(stage);
+  box.append(...leaving);
+  for (let up = stage.parentElement; up && up !== app; up = up.parentElement) { const outer = boxOf(up); outer.append(box); box = outer; }
+  layer.append(box);
+  const head = app.querySelector('header.top');
+  const top = all ? (head ? head.getBoundingClientRect().bottom : 0) : now.tops[1] - scrollY;
+  layer.style.top = `${top}px`;
+  ghost(layer);
+  box.style.marginTop = `${(all ? old.tops[0] : old.tops[1]) - seenY - leaving[0].getBoundingClientRect().top}px`;
+  // Across the whole screen on a phone; on a wide window a few steps, while one fades into the other.
+  const far = innerWidth < 760 && CSS.supports('overflow', 'clip') ? innerWidth : 0;
+  const slide = { easing: SLIDE }; const fade = { easing: 'linear' };
+  const out = far ? move(box, [{ transform: 'none' }, { transform: `translateX(${-far}px)` }], PUSH_MS, { ...slide, fill: 'both' })
+    : move(box, [{ transform: 'none', opacity: 1 }, { transform: 'translateX(-20px)', opacity: 0 }], 150, { ...fade, fill: 'both' });
+  parts.forEach((el) => {
+    if (far) { move(el, [{ transform: `translateX(${far}px)` }, { transform: 'none' }], PUSH_MS, slide); return; }
+    move(el, [{ opacity: 0 }, { opacity: 1 }], 150, fade); move(el, [{ transform: 'translateX(28px)' }, { transform: 'none' }], 240);
+  });
+  const mine = { layer, parts };
+  pushed = mine;
+  out.then(() => { layer.remove(); if (pushed === mine) pushed = null; });
 }
 function answered(stage, fb) {
   stage.querySelectorAll('.opt.right, .tone-col.right').forEach((el) => pop(el, 40));
@@ -45,13 +100,11 @@ function answered(stage, fb) {
   stage.querySelectorAll('.opt.wrong, .build.bad, .tone-col.wrong').forEach(shake);
   move(fb, [{ transform: 'translateY(70%)' }, { transform: 'none' }], 280, { easing: SPRING });
 }
-/** The sheet is gone with its question; an empty one slides out of the screen in its place. */
-function sheetOut(height) {
-  if (calm()) return;
-  const el = document.createElement('div');
-  el.className = 'sheetout'; el.setAttribute('aria-hidden', 'true'); el.style.height = `${height}px`;
-  document.body.append(el);
-  move(el, [{ transform: 'none' }, { transform: 'translateY(105%)' }], 170, { easing: 'cubic-bezier(.4, 0, 1, 1)', fill: 'both' }).then(() => el.remove());
+/** What stood at the bottom of the screen goes down with its question. */
+function sheetOut(el) {
+  el.removeAttribute('id'); el.classList.add('sheetout');
+  ghost(el);
+  move(el, [{ transform: 'none' }, { transform: 'translateY(105%)' }], 190, { easing: 'cubic-bezier(.4, 0, 1, 1)', fill: 'both' }).then(() => el.remove());
 }
 /** The next line of a story: the bubble opens from the side of who speaks, told text rises. */
 function told(line, k) {
@@ -60,20 +113,23 @@ function told(line, k) {
   unfold(line.querySelector('.ava'), wait); unfold(bub, wait + 40);
   comeIn(line.querySelectorAll(':scope > button'), { wait: wait + 140 });
 }
-/** A result has come on the screen (scoreHtml in app.js), one part after the other: its number counts up, a passed test gets its seal, and a good one confetti. */
-function cheer(el) {
+/**
+ * A result has come on the screen (scoreHtml in app.js): its number counts up, a passed test gets its seal, and a good
+ * one confetti. Its parts rise one after the other, unless it slides in as a whole (`slides`) in place of a question.
+ */
+function cheer(el, slides) {
   const party = el.dataset.cheer; delete el.dataset.cheer;
   const { left, width, top, bottom } = (el.querySelector('.figure') || el).getBoundingClientRect();
   if (el.matches('.score')) {
     const seal = el.querySelector('.seal'); const below = [];
     for (let next = el.nextElementSibling; next; next = next.nextElementSibling) below.push(next);
     countUp(el.querySelector('b'), 0);
-    comeIn([...[...el.children].filter((x) => !x.matches('.figure, .seal, b')), ...below], { dy: 14, step: 50, ms: 220, wait: 60 });
+    if (!slides) comeIn([...[...el.children].filter((x) => !x.matches('.figure, .seal, b')), ...below], { dy: 14, step: 50, ms: 220, wait: 60 });
     if (seal) stamp(seal, el, 380);
     const week = el.parentElement.querySelector('.week');
     if (week) { countUp(week.querySelector('b'), Number(week.dataset.from), 700); pop(week.querySelector('.now'), 520, 1.35); }
   }
-  if (party && top < innerHeight && bottom > 0) confetti(left + width / 2, Math.max(80, (top + bottom) / 2));
+  if (party && top < innerHeight && bottom > 0) setTimeout(() => { if (el.isConnected) confetti(left + width / 2, Math.max(80, (top + bottom) / 2)); }, slides ? PUSH_MS - 60 : 0);
 }
 
 /* ---------- Hong Hong ---------- */
@@ -131,18 +187,25 @@ function heard({ type }) {
 
 /* ---------- at every change of the screen ---------- */
 
-function look() {
-  app.querySelectorAll('[data-cheer]').forEach(cheer);
-  const stage = ON.includes(route()) ? app.querySelector('#stage') : null;
+function look(records = []) {
+  const page = ON.includes(route()) ? app.querySelector('#stage') : null;
+  const stage = page && !page.querySelector('.wait') ? page : null; // not while it says "Memuat…"
   mate.hidden = !stage;
-  if (!stage) { was = null; at = null; mate.style.transform = ''; clearTimeout(later); says(''); return; }
+  if (!stage) {
+    app.querySelectorAll('[data-cheer]').forEach((el) => cheer(el));
+    land(); was = null; at = null; mate.style.transform = ''; clearTimeout(later); says(''); return;
+  }
   const fb = stage.querySelector('#fb');
   const bar = Boolean(fb && fb.firstChild); // something stands at the bottom of the screen: the answer, or only buttons
+  if (pushed && bar && pushed.parts.some((el) => el.contains(fb))) land(); // answered while it was coming in: the sheet does not move with it
   const sheet = !bar || fb.classList.contains('still') ? '' : fb.querySelector('.feedback.bad') ? 'salah' : 'senang';
-  const now = { here: location.hash, key: keyOf(stage), part: partOf(stage), lines: stage.querySelectorAll('#tale > .line').length, open: Boolean(stage.querySelector('.rate')), bar, sheet, height: bar ? fb.offsetHeight : 0 };
+  const first = [partsOf(stage.children, true)[0], partsOf(stage.children)[0]];
+  const now = { here: location.hash, key: keyOf(stage), part: partOf(stage), lines: stage.querySelectorAll('#tale > .line').length, open: Boolean(stage.querySelector('.rate')), bar, sheet, height: bar ? fb.offsetHeight : 0,
+    head: Boolean(first[0] && isHead(first[0])), tops: first.map((el) => (el ? el.getBoundingClientRect().top + scrollY : 0)) };
   const old = was && was.here === now.here ? was : null; // null: the first look at this screen, which comes in as a whole
   was = now;
-  const fresh = !old || now.key !== old.key;
+  const fresh = !old || now.key !== old.key || (old.open && !now.open);
+  const gone = old && fresh && !sheet && !calm() && !document.hidden ? takenOut(records, stage) : [];
   const verdict = sheet && sheet !== (old && old.sheet); // an answer was judged just now
   if (!old) { run = 0; ended = 0; }
   // "Jawaban saya benar" takes a wrong mark back, and the run goes on where it was.
@@ -150,11 +213,16 @@ function look() {
   if (old) {
     progress(stage, old.part, now.part);
     if (sheet && !old.sheet) answered(stage, fb);
-    if (!sheet && old.sheet) sheetOut(old.height);
-    if (!sheet && fresh) arrive(stage);
+    if (gone.length) {
+      land();
+      const under = gone.map((el) => (el.id === 'fb' ? el : el.querySelector('#fb'))).find((el) => el && el.firstChild);
+      if (under && (old.sheet || !bar)) sheetOut(under);
+    }
     if (old.lines && now.lines > old.lines) [...stage.querySelectorAll('#tale > .line')].slice(old.lines).forEach(told);
-    if (!fresh && now.open && !old.open) comeIn(stage.querySelectorAll('.face .mb, .face .ex, .rate > button'), { dy: 10, step: 16 });
+    if (!fresh && now.open && !old.open) { comeIn(stage.querySelectorAll('.face .mb, .face .ex'), { dy: 10 }); comeIn(stage.querySelectorAll('.rate > button'), { dy: 12, step: 16, solid: true }); }
   }
+  app.querySelectorAll('[data-cheer]').forEach((el) => cheer(el, gone.length > 0));
+  if (gone.length) push(stage, gone, old, now);
   const hidden = at === null;
   stand(place(stage, now));
   if (at === null) { says(''); return; }
@@ -176,6 +244,7 @@ export function watchStage(root, options) {
   mate.innerHTML = hong();
   document.body.append(mate);
   new MutationObserver(look).observe(app, { childList: true, subtree: true });
+  addEventListener('scroll', () => { seenY = scrollY; }, { passive: true });
   let due = 0;
   addEventListener('resize', () => { cancelAnimationFrame(due); due = requestAnimationFrame(() => { if (was) look(); }); });
   document.addEventListener('kartu:say', heard);

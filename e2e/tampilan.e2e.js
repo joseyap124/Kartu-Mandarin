@@ -22,8 +22,8 @@ async function chapters(page, at, look) {
   await page.waitForSelector('.pend'); await look('cerita bab, selesai');
   await at('#langkah/hsk1-03-tata', 'pola', '.gexp'); await page.locator('#full summary').click(); await page.waitForSelector('#full .gex li'); await look('pola, penjelasan lengkap');
   await opt(); await look('pola, jawaban'); await next(); await look('isian'); await opt(); await look('isian, jawaban');
-  await leave('#langkah/hsk1-03-kalimat'); await at('#langkah/hsk1-03-kalimat', 'kalimat bab', '.bank');
-  while (await page.locator('.bank').count()) { await page.locator('#idk').click(); await next(); }
+  await leave('#langkah/hsk1-03-kalimat'); await at('#langkah/hsk1-03-kalimat', 'kalimat bab', '#app .bank');
+  while (await page.locator('#app .bank').count()) { await page.locator('#idk').click(); await next(); }
   await look('ucapkan'); await page.locator('#speak').click(); await page.waitForSelector('#line .unheard'); await look('ucapkan, terdengar');
   await leave('#langkah/hsk1-03-tes'); await at('#langkah/hsk1-03-tes', 'tes bab', '#stage [role=progressbar]');
   while (!(await page.locator('.pend').count())) { if (await page.locator('#idk').count()) await page.locator('#idk').click(); else await opt(); await next(); }
@@ -59,7 +59,7 @@ async function tour(page, look) {
   await at(`#deck/${id}`, 'set', '.terms li'); await at('#deck/sulit', 'sering salah', '.terms li'); await at(`#edit/${id}`, 'ubah set', '.erow');
   await at(`#flash/${id}`, 'kartu', '.card'); await at(`#flash/${ids[0]}`, 'kartu, set pertama', '.card');
   await at(`#learn/${id}`, 'belajar', '#stage .opt, #stage #ans');
-  if (await page.locator('.opt').count()) { await page.locator('.opt').first().click(); await look('belajar, jawaban'); }
+  if (await page.locator('#app .opt').count()) { await page.locator('#app .opt').first().click(); await look('belajar, jawaban'); }
   await at(`#review/${id}`, 'ulasan', '#show'); await page.locator('#show').click(); await look('ulasan, jawaban');
   await at(`#test/${id}`, 'tes, pengaturan', '#cfg'); await page.locator('#cfg button.primary').click(); await look('tes');
   await page.locator('#test .btn.primary').click(); await page.locator('#dlg-yes').click(); await page.waitForSelector('.score'); await look('tes, nilai');
@@ -104,7 +104,7 @@ const faint = () => {
 const outside = () => {
   const bad = document.documentElement.scrollWidth > innerWidth + 1 ? [`the page scrolls sideways: ${document.documentElement.scrollWidth} px`] : [];
   const strip = (e) => { for (let p = e.parentElement; p; p = p.parentElement) if (/auto|scroll/.test(getComputedStyle(p).overflowX) && p.scrollWidth > p.clientWidth) return true; return false; };
-  for (const e of document.querySelectorAll('button, a, input, textarea, .q, .card, h1, h2')) {
+  for (const e of document.querySelectorAll('button, a, input, textarea, #app .q, .card, h1, h2')) {
     const box = e.getBoundingClientRect();
     if (box.width < 2 || box.height < 2 || e.closest('dialog:not([open])') || getComputedStyle(e).visibility === 'hidden') continue;
     const name = `<${e.tagName.toLowerCase()} class="${e.className}"> ${(e.innerText || '').trim().slice(0, 30)}`;
@@ -190,7 +190,7 @@ test('a notice in a study mode covers neither ✕ nor the progress nor the quest
     const t = document.querySelector('#toast'); const box = t.getBoundingClientRect(); const hit = [];
     for (const el of document.querySelectorAll('header.top .icon, .page.study *, .page.cards *')) {
       const r = el.getBoundingClientRect();
-      if (r.width && r.height && !el.matches('#stage, .q, .card-wrap, .deck') && r.left < box.right - 1 && r.right > box.left + 1 && r.top < box.bottom - 1 && r.bottom > box.top + 1) hit.push(`${el.tagName} ${el.className} ${(el.innerText || '').slice(0, 30)}`);
+      if (r.width && r.height && !el.matches('#stage, #app .q, #app .card-wrap, .deck') && r.left < box.right - 1 && r.right > box.left + 1 && r.top < box.bottom - 1 && r.bottom > box.top + 1) hit.push(`${el.tagName} ${el.className} ${(el.innerText || '').slice(0, 30)}`);
     }
     return { shown: !t.hidden, text: t.textContent, right: box.right <= innerWidth, hit };
   });
@@ -207,7 +207,7 @@ test('a notice in a study mode covers neither ✕ nor the progress nor the quest
   // The longest ones there are, in a mode with a bar of progress.
   const said = fs.readFileSync(new globalThis.URL('../web/app.js', import.meta.url), 'utf8').match(/(?:toast|noVoice)\((?:[^']{0,60})'[^']+'/g).map((x) => x.match(/'([^']+)'$/)[1]);
   const long = said.filter((x) => /suara|mikrofon/i.test(x)).sort((x, y) => y.length - x.length)[0];
-  await visit(page, `#listen/${id}`); await page.waitForSelector('.opt');
+  await visit(page, `#listen/${id}`); await page.waitForSelector('#app .opt');
   await page.evaluate((x) => { const t = document.querySelector('#toast'); t.textContent = x; t.hidden = false; }, long); await seen(/./);
   assert.deepEqual(page.errors, []);
   await page.context().close();

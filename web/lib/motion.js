@@ -3,6 +3,8 @@
 
 export const SPRING = 'cubic-bezier(.34, 1.45, .5, 1)'; // a little too far, then back
 export const OUT = 'cubic-bezier(.2, .8, .2, 1)'; // quick at first, soft at the end
+/** For what crosses the whole screen: the eye can follow its start. As in "Between two screens" in style.css. */
+export const SLIDE = 'cubic-bezier(.25, .1, .1, 1)';
 
 const less = typeof matchMedia === 'function' ? matchMedia('(prefers-reduced-motion: reduce)') : { matches: true };
 /** Whether the device asks for less motion (Android: "Hapus animasi" in its accessibility settings). */
@@ -22,9 +24,12 @@ export const hop = (el, delay = 0) => move(el, [{ transform: 'none' }, { transfo
 /** The wrong one shakes its head. */
 export const shake = (el) => move(el, [0, -7, 6, -4, 2, 0].map((x) => ({ transform: `translateX(${x}px)` })), 280, { easing: 'linear' });
 
-/** Things that come in one after the other, from the side (dx) or from below (dy), the first after `wait` ms. */
-export function comeIn(els, { dx = 0, dy = 0, step = 24, ms = 200, wait = 0 } = {}) {
-  [...els].slice(0, 12).forEach((el, k) => move(el, [{ transform: `translate(${dx}px, ${dy}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], ms, { delay: wait + k * step }));
+/**
+ * New things come in one after the other, from the side (dx) or from below (dy), the first after `wait` ms. `solid`:
+ * they can be seen from the start and only move, for what takes the place of something else: the screen is never empty.
+ */
+export function comeIn(els, { dx = 0, dy = 0, step = 24, ms = 200, wait = 0, solid = false } = {}) {
+  [...els].slice(0, 12).forEach((el, k) => move(el, [{ transform: `translate(${dx}px, ${dy}px)`, opacity: solid ? 1 : 0 }, { transform: 'none', opacity: 1 }], ms, { delay: wait + k * step }));
 }
 /** Opens from its corner or edge (its transform-origin), like a bubble from a mouth. */
 export const unfold = (el, delay = 0) => move(el, [{ transform: 'scale(.6)', opacity: 0 }, { opacity: 1, offset: 0.4 }, { transform: 'none', opacity: 1 }], 240, { delay, easing: SPRING });
@@ -91,25 +96,29 @@ export function confetti(x, y, n = 34) {
 let turning = null; // the slide that is under way
 let caught = false; // a finger was quicker than it
 let still = 0;
+const PATIENCE = 250; // ms a slide waits for the data of the next screen; after that it brings "Memuat…"
 /**
  * Draws another screen with `draw(sliding)` and lets the two slide past each other where the browser can (view
  * transitions, from Chromium 111 on; the styles are under "Between two screens"). `way`: 'maju' (deeper in),
- * 'mundur' (back) or 'ganti' (beside each other, such as two tabs); it stands on <html> until the slide is over.
+ * 'mundur' (back) or 'ganti' (beside each other, such as two tabs: there nothing slides); it stands on <html> until
+ * the slide is over. `draw` returns a promise when its screen needs data first, so that it does not come in empty.
  */
 export function turnTo(way, draw) {
   const root = document.documentElement;
   root.dataset.way = way;
   clearTimeout(still);
-  if (calm() || document.hidden || !document.startViewTransition) {
-    draw();
-    still = setTimeout(() => { if (!turning) delete root.dataset.way; }, 300);
+  const aside = way === 'ganti';
+  if (aside || calm() || document.hidden || !document.startViewTransition) {
+    if (turning) turning.skipTransition();
+    draw(aside);
+    still = setTimeout(() => { if (!turning) delete root.dataset.way; }, aside ? 200 : 300);
     return;
   }
   if (!turning) {
     // The slide is a picture and hears no taps: touching the screen ends it, and the tap goes to what lies there.
     addEventListener('pointerdown', touched, true); addEventListener('click', tapped, true);
   }
-  const t = document.startViewTransition(() => { draw(true); });
+  const t = document.startViewTransition(() => Promise.race([draw(true), new Promise((ok) => setTimeout(ok, PATIENCE))]));
   turning = t;
   // A slide cut short by the next one is no error; a screen that cannot be drawn is.
   t.updateCallbackDone.catch((e) => { setTimeout(() => { throw e; }); });

@@ -6,6 +6,9 @@
     "backgroundColor": "#f7f5f3"
   },
   "plugins": {
+    "SystemBars": {
+      "initialViewportFitValueHint": "cover"
+    },
     "LocalNotifications": {
       "smallIcon": "ic_stat_xiaoka",
       "iconColor": "#c8102e"

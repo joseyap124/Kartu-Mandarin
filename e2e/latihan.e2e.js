@@ -45,8 +45,8 @@ test('write: drawing each stroke along its path completes the hanzi', async () =
     await drawAlong(page, ch);
     await page.waitForSelector(`#wdone .good >> text=${ch}`);
   }
-  await page.waitForSelector('.feedback.ok');
-  assert.match(await page.locator('.feedback').innerText(), /Sempurna/);
+  await page.waitForSelector('#app .feedback.ok');
+  assert.match(await page.locator('#app .feedback').innerText(), /Sempurna/);
   await shot(page, '13-write-done');
   await page.locator('#cont').click();
   assert.match(await page.locator('.score').innerText(), /100%/);
@@ -75,8 +75,8 @@ test('write: Lewati is quicker than the example, or than the next hanzi, and nei
   await drawAlong(page, '好', 2);
   await page.waitForSelector('#wdone .good >> text=好');
   await page.locator('#skip').click(); // finished: only on to the answer sooner
-  await page.waitForSelector('.feedback.bad', { timeout: 300 });
-  assert.match(await page.locator('.feedback').innerText(), /^1 hanzi dilewati/);
+  await page.waitForSelector('#app .feedback.bad', { timeout: 300 });
+  assert.match(await page.locator('#app .feedback').innerText(), /^1 hanzi dilewati/);
   await page.waitForTimeout(700);
   await page.locator('#cont').click();
   assert.match(await page.locator('.score').innerText(), /^0%[\s\S]*0 dari 1/);
@@ -131,8 +131,8 @@ test('write, mode Bebas: the whole hanzi is drawn, then read by the recogniser',
   await page.locator('#wcheck').click();
   await page.waitForSelector('#wdone .good >> text=好');
   await textIs(page, '#wnote', /^Benar\..*Urutan goresan 好 belum tepat\.$/);
-  await page.waitForSelector('.feedback.ok');
-  assert.match(await page.locator('.feedback').innerText(), /Bagus! 1 kali belum terbaca/);
+  await page.waitForSelector('#app .feedback.ok');
+  assert.match(await page.locator('#app .feedback').innerText(), /Bagus! 1 kali belum terbaca/);
   assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).set.writeFree), true, 'the choice is kept');
   assert.deepEqual(errors, []);
 });
@@ -284,7 +284,7 @@ test('susun kalimat per chapter, and answering aloud', async () => {
   await fakeEar(page);
   await page.goto(`${URL}#readp/h1-02`);
   await page.locator('a[href="#susun/h1-02"]').click();
-  await page.waitForSelector('.bank .wtile');
+  await page.waitForSelector('#app .bank .wtile');
   await textIs(page, 'header.top h1 small', /HSK 1 · 星期天/);
   const chapter = await page.evaluate(async () => (await (await fetch('readings.json')).json()).find((p) => p.id === 'h1-02').ps.flat().map((s) => s[2]));
   assert.ok(chapter.includes(await page.locator('.trq').innerText()), 'the sentence comes from that chapter');
@@ -301,8 +301,8 @@ test('susun kalimat per chapter, and answering aloud', async () => {
   await page.locator('#idk').click();
   await page.locator('#cont').click();
   // A wrong tile order can be counted right by the learner.
-  const tiles = await page.locator('.bank .wtile').count();
-  for (let k = 0; k < tiles; k++) await page.locator('.bank .wtile:not([disabled])').first().click();
+  const tiles = await page.locator('#app .bank .wtile').count();
+  for (let k = 0; k < tiles; k++) await page.locator('#app .bank .wtile:not([disabled])').first().click();
   await page.locator('#check').click();
   if (/Belum tepat/.test(await page.locator('#fb .feedback').innerText())) {
     await page.locator('#mine').click();
@@ -318,12 +318,12 @@ test('latihan: susun kalimat checks the order, dikte checks pinyin, both log ans
   await page.locator('a[href="#latihan"]').click();
   await page.locator('a[href="#latihan/2"]').click();
   await page.locator('a[href="#susun/2"]').click();
-  await page.waitForSelector('.bank .wtile');
+  await page.waitForSelector('#app .bank .wtile');
   await shot(page, '21-susun');
   // Build the right order from the sentence the page is asking about.
   const right = await rightTiles(page);
   assert.ok(right, 'sentence found');
-  for (const w of right) await page.locator('.bank .wtile:not([disabled])', { hasText: new RegExp(`^${w}$`) }).first().click();
+  for (const w of right) await page.locator('#app .bank .wtile:not([disabled])', { hasText: new RegExp(`^${w}$`) }).first().click();
   await page.locator('#check').click();
   assert.match(await page.locator('#fb .feedback').innerText(), /Benar/);
   await page.waitForSelector('.sentans ruby');
@@ -361,7 +361,7 @@ test('ujian HSK: 20 timed questions, a score, and a set from the wrong answers',
   await shot(page, '25-ujian');
   for (let k = 0; k < 20; k++) {
     assert.match(await page.locator('.lvl').innerText(), new RegExp(`Soal ${k + 1} dari 20`));
-    await page.locator('.opt').first().click();
+    await page.locator('#app .opt').first().click();
   }
   await page.waitForSelector('.score');
   const head = await page.locator('.score h2').innerText();
@@ -392,10 +392,10 @@ test('simulasi HSK 3.0: three sections, answers can change, survives a reload, g
   await page.locator('#play').click();
   await page.locator('#play').click();
   assert.equal(await page.locator('#play').isDisabled(), true, 'plays at most twice');
-  await page.locator('.opt').nth(1).click();
-  assert.equal(await page.locator('.opt.picked').count(), 1);
-  await page.locator('.opt').nth(0).click(); // change the answer
-  assert.equal(await page.locator('.opt').nth(0).getAttribute('aria-pressed'), 'true');
+  await page.locator('#app .opt').nth(1).click();
+  assert.equal(await page.locator('#app .opt.picked').count(), 1);
+  await page.locator('#app .opt').nth(0).click(); // change the answer
+  assert.equal(await page.locator('#app .opt').nth(0).getAttribute('aria-pressed'), 'true');
   await shot(page, '29-simulasi-soal');
   await page.locator('#next').click();
   assert.match(await page.locator('.mockbar').innerText(), /Soal 2 dari 25/);
@@ -407,12 +407,12 @@ test('simulasi HSK 3.0: three sections, answers can change, survives a reload, g
   await page.locator('#grid').click();
   await page.locator('.qgrid').nth(2).locator('.qn').first().click();
   assert.match(await page.locator('.mockbar').innerText(), /Menulis · Soal 1 dari 10/);
-  await page.locator('.bank .wtile').first().click();
+  await page.locator('#app .bank .wtile').first().click();
   assert.equal(await page.locator('#build .wtile').count(), 1);
   await shot(page, '30-simulasi-menulis');
   await page.locator('#grid').click();
   await page.locator('.qgrid').nth(1).locator('.qn').nth(5).click();
-  await page.waitForSelector('.prompt .label');
+  await page.waitForSelector('#app .prompt .label');
   await shot(page, '31-simulasi-membaca');
   // Hand in with unanswered questions.
   await page.locator('#grid').click();
@@ -462,17 +462,17 @@ test('permesinan: a card with a picture shows it with the meaning, in the theme 
   await shot(page, '34-mesin-deck');
   await page.goto(`${URL}${href.replace('#deck/', '#flash/')}`);
   // Cards come in order; find 齿轮 (gear), which has a picture, and flip it.
-  for (let i = 0; i < 25 && !(await page.locator('.face.back .hzs', { hasText: '齿轮' }).count()); i++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(700); }
+  for (let i = 0; i < 25 && !(await page.locator('#app .face.back .hzs', { hasText: '齿轮' }).count()); i++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(700); }
   await page.locator('#card').click();
   await page.waitForSelector('#card.flip');
-  const img = page.locator('.face.back .cimg');
+  const img = page.locator('#app .face.back .cimg');
   assert.equal(await img.count(), 1);
   // offsetWidth: on screen the picture is a few pixels wide while the card is still turning.
   const st = await img.evaluate((e) => ({ mask: getComputedStyle(e).maskImage || getComputedStyle(e).webkitMaskImage, w: e.offsetWidth }));
   assert.match(st.mask, /img\/mesin\/.+\.svg/);
   assert.ok(st.w > 40);
   // The front shows only the hanzi: the picture would give the meaning away.
-  assert.equal(await page.locator('.face.front .cimg').count(), 0);
+  assert.equal(await page.locator('#app .face.front .cimg').count(), 0);
   const ok = await page.evaluate(async () => (await fetch('img/mesin/齿轮.svg')).ok);
   assert.ok(ok);
   await page.waitForTimeout(800);
@@ -509,8 +509,8 @@ test('tata bahasa: list per level, a point with examples, a fill-the-gap quiz th
   await page.goto(`${URL}#tbq/1`);
   await page.waitForSelector('.gq .gap');
   for (let k = 0; k < 10; k++) {
-    await page.waitForSelector('.opt:not([disabled])');
-    await page.locator('.opt').first().click();
+    await page.waitForSelector('#app .opt:not([disabled])');
+    await page.locator('#app .opt').first().click();
     await page.waitForSelector('#cont');
     if (k === 0) { assert.equal(await page.locator('.gfrom a').count(), 1); await shot(page, '52-kuis-tata-bahasa'); }
     await page.locator('#cont').click();
@@ -529,15 +529,15 @@ test('kata penggolong: 一 ＿ noun, four choices, the phrase and the rule after
   await page.locator('a[href="#latihan"]').click();
   await page.locator('a[href="#liang/1"]').click();
   await page.waitForSelector('.liangq');
-  assert.equal(await page.locator('.opt').count(), 4);
+  assert.equal(await page.locator('#app .opt').count(), 4);
   assert.match(await page.locator('.liangq').innerText(), /^一/);
   for (let k = 0; k < 10; k++) {
-    await page.waitForSelector('.opt:not([disabled])');
-    await page.locator('.opt').nth(k % 4).click();
+    await page.waitForSelector('#app .opt:not([disabled])');
+    await page.locator('#app .opt').nth(k % 4).click();
     await page.waitForSelector('#cont');
     // The answer shown is the whole phrase, said aloud, with what the measure word counts.
-    assert.match(await page.locator('.feedback .ans').innerText(), /^一\p{Script=Han}{2,}/u);
-    assert.ok((await page.locator('.feedback .why').innerText()).length > 10);
+    assert.match(await page.locator('#app .feedback .ans').innerText(), /^一\p{Script=Han}{2,}/u);
+    assert.ok((await page.locator('#app .feedback .why').innerText()).length > 10);
     if (k === 0) { await noOverflow(page); await shot(page, '62-kata-penggolong'); }
     await page.locator('#cont').click();
   }

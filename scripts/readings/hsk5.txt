@@ -115,7 +115,7 @@
 
 @ h5-06 | 共享单车 | Sepeda sewa bersama
 这几年，城市的街道两边出现了越来越多五颜六色的共享单车。 | Beberapa tahun ini, di kedua sisi jalan kota muncul semakin banyak sepeda sewa bersama yang berwarna-warni.
-只要用手机扫一下车上的二维码，就可以把车骑走，到了目的地再把车锁上，按骑的时间付钱。 | Cukup memindai kode QR di sepeda dengan ponsel, sepeda bisa langsung dipakai; setelah sampai tujuan, sepeda dikunci lagi dan dibayar sesuai lama pemakaian.
+只要用手机扫一下车上的二维码，就可以把车骑走，到了目的地再把车锁上，按骑车的时间付钱。 | Cukup memindai kode QR di sepeda dengan ponsel, sepeda bisa langsung dipakai; setelah sampai tujuan, sepeda dikunci lagi dan dibayar sesuai lama pemakaian.
 ! 共享单车 | gòngxiǎng dānchē | sepeda sewa bersama
 ! 扫 | sǎo | memindai
 ! 二维码 | èrwéimǎ | kode QR
@@ -212,7 +212,7 @@
 ! 视频 | shìpín | video
 
 三个月以后，奶奶的腰好了，可是爷爷却不愿意离开厨房了。 | Tiga bulan kemudian, pinggang nenek sudah sembuh, tetapi kakek malah tidak mau meninggalkan dapur.
-他说，做了这么多年的饭，现在该让奶奶休息了。 | Katanya, nenek sudah memasak bertahun-tahun, sekarang giliran nenek beristirahat.
+他说，奶奶做了这么多年的饭，现在该让她休息了。 | Katanya, nenek sudah memasak bertahun-tahun, sekarang giliran nenek beristirahat.
 今年_春节，全家人第一次吃到了爷爷做的年夜饭，他最拿手的是红烧鱼，大家都说比饭店的还好吃。 | Imlek tahun ini, seluruh keluarga untuk pertama kalinya menyantap makan malam Imlek buatan kakek; masakan andalannya ikan masak kecap, dan semua orang bilang lebih enak daripada di restoran.
 ! 春节 | Chūnjié | Tahun Baru Imlek
 ! 年夜饭 | niányèfàn | makan malam malam Tahun Baru Imlek

@@ -56,7 +56,7 @@ async function answer(page, x, ok = true) {
     await textIs(page, '#heard', ok ? /Semua kata terdengar/ : /Belum terdengar/);
   } else if (s.kind === 'susun') {
     const words = sentenceBy(x, s.tr).words;
-    if (ok) for (const t of chunksOf(words)) await page.locator('.bank .wtile:not([disabled])').getByText(t.w, { exact: true }).first().click();
+    if (ok) for (const t of chunksOf(words)) await page.locator('#app .bank .wtile:not([disabled])').getByText(t.w, { exact: true }).first().click();
     await page.locator(ok ? '#check' : '#idk').click();
   } else if (s.opts.length) {
     const right = rightOption(s, x);
@@ -166,7 +166,7 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     await textIs(page, '#pathcard', /Lanjut: Kalimat/);
     assert.equal(await page.locator('.steps .new').count(), 0, 'only once');
     await primary(page).click();
-    await page.waitForSelector('.bank');
+    await page.waitForSelector('#app .bank');
     let hard = null;
     seen = await play(page, x, (s) => s.kind === 'susun' && !hard && (hard = s.tr));
     assert.equal(of(seen, 'susun').filter((s) => s.tr === hard).length, 2);
@@ -328,7 +328,7 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     await stubSpeech(page); await fakeEar(page);
     const toSpeaking = async () => { while ((await screen(page)).kind === 'susun') await answer(page, x); };
     await go(page, '#langkah/hsk1-08-kalimat');
-    await page.waitForSelector('.bank');
+    await page.waitForSelector('#app .bank');
     await toSpeaking();
     const { line, said } = await screen(page);
     assert.equal(said, line, 'the sentence is played first');
@@ -356,7 +356,7 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     await page.evaluate(() => { for (const k of ['webkitSpeechRecognition', 'SpeechRecognition']) Object.defineProperty(window, k, { value: undefined, configurable: true, writable: true }); });
     await go(page, '#bab/hsk1-08'); await page.waitForSelector('.psteps');
     await go(page, '#langkah/hsk1-08-kalimat');
-    await page.waitForSelector('.bank');
+    await page.waitForSelector('#app .bank');
     await toSpeaking();
     assert.equal(await page.locator('#speak').count(), 0);
     assert.equal(await page.locator('#aloud [data-rec]').count(), 1);

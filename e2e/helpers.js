@@ -83,9 +83,9 @@ export const visit = async (page, hash) => {
 export const countIsN = (page, sel, n) => page.waitForFunction(([s, k]) => document.querySelectorAll(s).length === k, [sel, n], { timeout: 5000 });
 /** The answer button whose text (without its 1–4 key hint) is exactly `text`. */
 export const exactOpt = async (page, text) => {
-  const k = await page.locator('.opt').evaluateAll((els, t) => els.findIndex((e) => e.textContent.replace(/^\s*\d/, '').trim() === t), text);
+  const k = await page.locator('#app .opt').evaluateAll((els, t) => els.findIndex((e) => e.textContent.replace(/^\s*\d/, '').trim() === t), text);
   assert.ok(k >= 0, `no choice reads exactly ${text}`);
-  return page.locator('.opt').nth(k);
+  return page.locator('#app .opt').nth(k);
 };
 /** Waits until the flashcard counter matches: a marked card first flies off (about half a second). */
 export const countIs = (page, re) => page.waitForFunction(([src, fl]) => new RegExp(src, fl).test(document.querySelector('.count')?.innerText || ''), [re.source, re.flags], { timeout: 3000 })
