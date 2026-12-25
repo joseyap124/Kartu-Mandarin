@@ -70,8 +70,8 @@ function cheer(el) {
     countUp(el.querySelector('b'), 0);
     comeIn([...[...el.children].filter((x) => !x.matches('.figure, .seal, b')), ...below], { dy: 14, step: 50, ms: 220, wait: 60 });
     if (seal) stamp(seal, el, 380);
-    const day = el.parentElement.querySelector('.week [data-from]');
-    if (day) { countUp(el.parentElement.querySelector('.week b'), Number(day.dataset.from), 700); pop(day, 520, 1.35); }
+    const week = el.parentElement.querySelector('.week');
+    if (week) { countUp(week.querySelector('b'), Number(week.dataset.from), 700); pop(week.querySelector('.now'), 520, 1.35); }
   }
   if (party && top < innerHeight && bottom > 0) confetti(left + width / 2, Math.max(80, (top + bottom) / 2));
 }
@@ -118,13 +118,15 @@ function stand(to) {
   else if (from === null) move(mate, [{ transform: y(from) }, { transform: y(to) }], 300, { easing: SPRING });
   else move(mate, [{ transform: y(from), easing: 'cubic-bezier(.2, .7, .4, 1)' }, { transform: y(Math.max(from, to) + 26), offset: 0.45, easing: 'cubic-bezier(.6, 0, .8, .4)' }, { transform: y(to) }], 320);
 }
+/** How a figure stands when it has nothing to do: the one on Beranda with a hand up. */
+const rest = (figure) => (figure.closest('.hello') ? 'sapa' : 'diam');
 /** A word or sentence is being said (`kartu:say`), or the last one is over (`kartu:said`): Hong Hong talks along, also on Beranda. */
 function heard({ type }) {
   talking = type === 'kartu:say';
   const figure = at === null ? app.querySelector('.hello .hong') : mate.firstElementChild;
   if (!figure) return;
   if (at !== null) clearTimeout(later);
-  if (talking) setMood(figure, 'bicara'); else if (figure.dataset.s === 'bicara') setMood(figure, 'diam');
+  if (talking) setMood(figure, 'bicara'); else if (figure.dataset.s === 'bicara') setMood(figure, rest(figure));
 }
 
 /* ---------- at every change of the screen ---------- */
@@ -179,23 +181,23 @@ export function watchStage(root, options) {
   document.addEventListener('kartu:say', heard);
   document.addEventListener('kartu:said', heard);
   // The end of a sound is not always heard of: Hong Hong stops talking when its hand has waved for six seconds.
-  document.addEventListener('animationend', (e) => { if (e.animationName === 'hh-wave') setMood(e.target.closest('.hong'), 'diam'); });
+  document.addEventListener('animationend', (e) => { if (/^hh-wave/.test(e.animationName)) { const figure = e.target.closest('.hong'); setMood(figure, rest(figure)); } });
   // It looks where the finger comes down. When nothing is touched for a while it falls asleep beside the question, and wakes at a touch.
   let bed = 0;
   const awake = (e) => {
     clearTimeout(bed);
     bed = setTimeout(() => { if (at !== null && was && !was.sheet && !talking && !document.hidden) mood('tidur'); }, 40000);
     if (at !== null && mate.firstElementChild.dataset.s === 'tidur') mood('pikir', 1300);
-    if (e.clientX && !calm()) document.querySelectorAll('.hong[data-s=diam], .hong[data-s=pikir]').forEach((el) => glance(el, e.clientX, e.clientY));
+    if (e.clientX && !calm()) document.querySelectorAll('.hong[data-s=diam], .hong[data-s=sapa], .hong[data-s=pikir]').forEach((el) => glance(el, e.clientX, e.clientY));
   };
   addEventListener('pointerdown', awake, { passive: true }); addEventListener('keydown', awake);
   // Now and then a sign of life from every Hong Hong on the screen that stands still.
   const live = () => {
     setTimeout(live, 3200 + Math.random() * 2600);
     if (document.hidden || calm()) return;
-    const still = document.querySelectorAll('.hong[data-s=diam]');
-    still.forEach((el) => { el.dataset.k = ''; });
-    setTimeout(() => still.forEach((el) => delete el.dataset.k), 1050);
+    const still = document.querySelectorAll('.hong[data-s=diam], .hong[data-s=sapa]');
+    still.forEach((el) => { if (!('k' in el.dataset)) el.dataset.k = el.dataset.s === 'sapa' && Math.random() < 0.4 ? 'hai' : ''; });
+    setTimeout(() => still.forEach((el) => delete el.dataset.k), 1350);
   };
   setTimeout(live, 1600);
 }

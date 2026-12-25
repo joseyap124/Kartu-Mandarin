@@ -4,7 +4,10 @@ import { before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import { serve } from '../scripts/serve.js';
-import { writeFileSync, mkdtempSync } from 'node:fs';
+import { dayOf } from '../web/lib/days.js';
+import { schedule } from '../web/lib/srs.js';
+import { deckFromFile } from '../web/lib/sync.js';
+import { writeFileSync, mkdtempSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -134,6 +137,28 @@ export async function seed(page, fn) {
   await page.goto(URL);
   await page.waitForFunction(() => !document.querySelector('.loading'));
 }
+/** Someone who has studied for a while: sets of several kinds, reviews due, words often missed, own texts. */
+export function studied(S) {
+  const web = new globalThis.URL('../web/', import.meta.url);
+  const index = JSON.parse(readFileSync(new globalThis.URL('decks/index.json', web), 'utf8'));
+  const DAY = 864e5;
+  const pick = ['hsk1-01', 'hsk1-02', 'hsk2-01', 'hsk4-01', 'lab-01', 'mesin-01', 'cy-01'];
+  const decks = index.decks.filter((e) => pick.includes(e.id)).map((e) => deckFromFile(JSON.parse(readFileSync(new globalThis.URL(`decks/${e.file}`, web), 'utf8'))));
+  assert.ok(decks.length >= 4, `sets of the library: ${decks.map((d) => d.src)}`);
+  decks.forEach((d, i) => d.cards.forEach((c, j) => {
+    if (j % 3 < 2) Object.assign(c, schedule(c, 2, Date.now() - (i + 2) * DAY));
+    if (j % 5 === 0) c.miss = 3;
+    if (j === 2) c.star = true;
+    if (j % 4 === 0) c.lv = 2;
+  }));
+  S.decks = [...decks, ...S.decks];
+  const day = (n) => dayOf(new Date(Date.now() - n * DAY));
+  S.log = Object.fromEntries(Array.from({ length: 25 }, (_, i) => [day(i), i === 5 ? [0, 0] : [20 + i, 10 + (i % 9)]]));
+  S.streak = { last: day(0), n: 25, best: 40 };
+  S.reads = { 'h1-01': { at: 1, score: 2, n: 3 } };
+  S.path = { 'hsk1-01': { w: 1, c: 1, g: 1, k: 1, t: 90, d: Date.now() - 3 * DAY, at: Date.now() - 3 * DAY }, 'hsk1-03': { w: 1, c: 1, at: Date.now() - DAY } };
+  S.myReads = [{ id: 'u-1', t: '我的一天', text: '我每天早上六点起床。\n我喜欢喝茶。', tr: '', at: 1 }];
+}
 /** The question on screen, or null. */
 export const question = (page) => page.evaluate(() => { const d = document.getElementById('dlg'); return d.open ? d.querySelector('#dlg-msg').textContent : null; });
 
@@ -215,5 +240,6 @@ export async function makeSet(page, title, lines) {
   await page.locator('#add-bulk').click();
   await page.locator('#save').click();
   await page.waitForFunction(() => location.hash.startsWith('#deck/'));
+  await page.waitForSelector('.terms'); // drawn: the address changes a moment earlier, and what is opened next would be drawn twice
   return page.evaluate(() => location.hash.split('/')[1]);
 }

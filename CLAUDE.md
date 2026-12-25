@@ -146,13 +146,21 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   kembali ke sana.
 - Kalimat isian yang sudah menjadi contoh polanya ditulis sebagai nomor contohnya (`% 0 2`), tidak disalin.
 - Tingkat berikutnya: tambah `scripts/bab/hsk<n>.txt`, naikkan `PATH_TOP` di `app.js`, dan daftarkan `lessons-<n>.json` di
-  `FILES` `web/sw.js` (diperiksa `test/lesson.test.js`). `pathLevel()` menentukan tingkat yang ditawarkan di Beranda: tingkat bab
-  yang terakhir dikerjakan, atau tingkat set yang terakhir dipakai, lalu tingkat berikutnya setelah semua babnya selesai.
+  `FILES` `web/sw.js` (diperiksa `test/lesson.test.js`). `cardLevel()` menentukan tingkat yang ditawarkan kartu bab di Beranda
+  (`pathLevel()`: tingkat bab yang terakhir dikerjakan, atau tingkat set yang terakhir dipakai, lalu tingkat berikutnya setelah
+  semua babnya selesai). Jawaban pertama di sebuah bab sudah mencatat bab itu, jadi Beranda menawarkan bab yang baru dimulai.
+- Akhir langkah memakai `stepScore(judul, teks, { share: [benar, semua] })`; `firstTry()` memberi kartu hasil yang utuh. Raut
+  Hong Hong mengikuti bagian yang benar (`moodOf`), jadi ia tidak bersorak setelah 0 dari 2. Bersorak dan konfeti hanya untuk
+  tes bab yang lulus.
 
 ## Latihan, ujian, widget
 
 - Soal dan jawaban: `web/lib/answer.js` (murni, dites di `test/answer.test.js`). `alike(a, b)` berarti sebuah soal tidak
-  bisa membedakan dua kata: hanzinya sama, atau ada arti yang sama (juga lewat kata dasar: *menunggu* dan *tunggu*).
+  bisa membedakan dua kata: hanzinya sama, ada arti yang sama (juga lewat kata dasar, *menunggu* dan *tunggu*, kata ulang,
+  *anak* dan *anak-anak*, dan kata tambahan di `LIGHT` yang tidak mengubah arti, *sakit* dan *jatuh sakit*), atau arti di
+  kartu yang satu menurut kamus juga arti kata yang lain (却 dan 然而). Yang terakhir ada di `web/lib/also.js`, ditulis
+  `npm run dict` dari `web/kamus.txt`: jalankan juga setelah kamus berubah. Pengecoh yang bagus tetap boleh: *suhu udara*
+  untuk 空气 *udara*, *naik (ke sini)* untuk 上去 *naik (ke sana)*.
   Soal arti kata memilih pengecoh lewat `cardChoices()` atau `alike()`, dan Cocokkan lewat `apart()`, supaya tidak ada
   soal dengan dua jawaban benar. `meaningMatches()` memaafkan satu salah ketik, kecuali bila hasilnya kata lain yang dipakai
   di kamus (*benar* bukan *besar*). Pecah arti dengan `splitMeaning()`, bukan `split(',')`: koma di dalam kurung tidak
@@ -282,15 +290,15 @@ tingkat yang baru diambil saat tingkat itu dibuka.
 - APK baru (Android): `checkUpdate()` di `web/app.js` + `web/lib/update.js` membaca `releases/latest` dari API GitHub
   (tanpa token: 60 permintaan/jam per IP), otomatis paling sering tiap 6 jam (saat dibuka dan `App` `resume`), atau
   sekarang lewat tombol Periksa di baris Versi. Hasilnya di localStorage `kartu-mandarin.update` (tidak ikut sinkron/cadangan).
-  Kartu di Beranda (di bawah `.daycard`) bisa ditutup per versi; Pengaturan tetap menawarkannya. Build lokal (`0.0.0`) tidak
+  Kartu di Beranda (di bawah `#pathcard`) bisa ditutup per versi; Pengaturan tetap menawarkannya. Build lokal (`0.0.0`) tidak
   memeriksa. Tautan hanya dipakai bila mengarah ke `github.com/joseyap124/Kartu-Mandarin/`; kalau repo atau nama APK di
   `android.yml` berubah, ubah `RELEASES`/`OWN` di `lib/update.js`.
 - Service worker (`web/sw.js`): satu versi aplikasi = satu cache, dipasang utuh dan tidak berubah sesudahnya, jadi halaman
   tidak mendapat berkas dari dua versi. `scripts/build.js` menulis sidik jari setiap berkas (`HASHES`) dan `VERSION`;
   **tidak ada nomor versi yang dinaikkan dengan tangan**. Berkas yang tidak cocok dengan sidik jarinya menggagalkan
   pemasangan, dan versi lama tetap dipakai. Berkas baru yang dimuat aplikasi harus ditulis di `FILES`
-  (`test/update.test.js` memeriksa modul `lib/`). `AUDIO` dan `DATA` (`cedict.txt`, `hwr.txt`, `hanzi/*.json`, gambar, set)
-  tetap ada antarversi; `cedict.txt` dan `hwr.txt` diunduh lagi hanya bila isinya berubah. Bila versi baru
+  (`test/update.test.js` memeriksa modul `lib/`). `AUDIO` dan `DATA` (`kamus.txt`, `hwr.txt`, `hanzi/*.json`, gambar, set)
+  tetap ada antarversi; `kamus.txt` dan `hwr.txt` diunduh lagi hanya bila isinya berubah. Bila versi baru
   mengambil alih selagi halaman terbuka atau sedang dimuat, `theme.js` mencatatnya di `window.newerVersion`, dan `route()`
   memuat ulang halaman pada layar berikutnya.
 - Kebocoran memori: jangan daftarkan pendengar global (`matchMedia`, `window`, `document`) per papan/soal tanpa melepasnya; itu menahan kanvas lama (Dikte bocor 1 kanvas per soal sampai v1.0.172, cek dengan e2e `dikte dan simulasi`). Mengukur dengan Playwright: `page.waitForSelector` dan `queryObjects` menahan elemen (handle DevTools), jadi pakai `locator().waitFor()` / `waitForFunction(() => Boolean(...))` dan `Runtime.releaseObjectGroup`, kalau tidak, ukuran terlihat bocor padahal tidak.
@@ -303,6 +311,15 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   (`#tabbar` di `index.html`, diisi `drawTabs()`). Bilah tab hanya tampil di halaman yang ada di `TAB_OF`, tidak di dalam
   mode belajar. Halaman akar tab (Set saya, Bacaan, Latihan) tidak punya tombol kembali. Tombol + di tengah memakai kelas
   `.fab`; jangan menambah `a[href="#read"]` atau `a[href="#latihan"]` lain di beranda (tes e2e mengkliknya).
+- Beranda (`homeView`, dipilih pemilik dari tiga mockup): Hong Hong dan sapaannya (tanpa nama aplikasi), kotak cari, kartu bab
+  dengan lima langkahnya (`pathCard()`), dua angka yang bisa diketuk (perlu diulas, sering salah), hari beruntun dengan minggu
+  ini dan target harian (`dayCard()`), tiga set terakhir, lalu Pustaka dan Tata bahasa. Yang ditambahkan harus menjawab "apa yang
+  saya kerjakan sekarang"; yang lain tempatnya di tab lain. Hitungan hari ada di `web/lib/days.js` (murni, `test/days.test.js`).
+  Tesnya `e2e/beranda.e2e.js`; `skipWelcome()` dan banyak tes menunggu `.tile` di baris setnya.
+- Kepala layar: `top(judul, { kicker, back, actions })`; untuk set `setTop(d, mode, opsi)`, yang menulis jenis latihan, tingkat, dan
+  bab di baris kecil di atas judul, sehingga judulnya tidak terpotong. Yang menempel di bawah kepala memakai `var(--head)`
+  (tinggi kepala, diisi `underHead()`).
+- `<p>` dan `<small>` di dalam `.page` mewarnai tautannya seperti teks biasa. Tautan yang harus berwarna ditaruh di `div`.
 
 - Keluar dari layar: semua jalan (←, Kembali Android, Kembali peramban) lewat `leave()`, yang memanggil `route()`. Layar dengan
   ketikan atau jawaban yang belum dinilai memasang `guard = { msg, dirty(), keep(), drop() }`; `leave()` lalu bertanya dulu.
@@ -310,7 +327,13 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   `kartu-mandarin.draft` saat aplikasi disembunyikan, karena Android bisa menutup aplikasi di latar belakang.
 - `ask(msg, yes)` memakai satu dialog; pertanyaan yang tertinggal terbuka dihitung Batal.
 - `route()` memberi setiap entri riwayat nomor di `history.state.k`. Kembali/maju memulihkan posisi gulir
-  halaman daftar (`KEEP_SCROLL`); kunjungan baru mulai dari atas.
+  halaman daftar dan cerita (`KEEP_SCROLL`); kunjungan baru mulai dari atas.
+- Daftar dan cerita yang sangat panjang (Bacaan, Cari) memakai `content-visibility: auto`: bagian di luar layar belum disusun.
+  Tinggi sementaranya harus mendekati yang asli, kalau tidak, Kembali mendarat di tempat lain: cerita menghitungnya di
+  `paraHeight()` dan memakai tinggi sebenarnya dari kunjungan sebelumnya (`lastRead`), dan baris kosakatanya di `rowHeight()`
+  (tadinya soal di bawahnya bergeser 90 px sesaat setelah halaman melompat ke sana). Mencari kata di `WORDS` untuk
+  setiap kata cerita harus lewat `Map`, bukan `find` (dulu 0,5 detik per cerita). Di tes, `innerText` baris di luar layar
+  kosong; pakai `textContent`.
 - Halaman baru bergeser masuk searah (lihat *Hong Hong dan gerak*). Tombol mengecil sedikit saat ditekan. Tombol utama, dan di
   mode belajar semua yang dipakai menjawab (pilihan, ubin, penilaian, kotak Cocokkan), adalah tuts dengan tepi bawah (`--edge`)
   yang tenggelam di bawah jari. Tombol jawaban jenis baru masuk ke daftar yang sama di `style.css`.
@@ -321,7 +344,8 @@ Maskotnya panda merah Hong Hong (红红), dipilih pemilik dari tiga contoh. Gamb
 aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya aktif.
 
 - `web/lib/hong.js` (murni, `test/hong.test.js`): gambar SVG `hong(mood)`, suasana `MOODS`, sapaan Beranda `greeting()`, dan
-  `moodOf(persen)`. Geraknya di `style.css`, bagian "Hong Hong" (`hh-*`), dan selalu berakhir: tidak ada yang `infinite`, dan
+  `moodOf(persen)` (mulai 80 bersorak, 50 senang, 20 menyemangati, di bawahnya ikut sedih). Di Beranda ia `sapa` (lengan
+  terangkat, melambai saat diketuk). Geraknya di `style.css`, bagian "Hong Hong" (`hh-*`), dan selalu berakhir: tidak ada yang `infinite`, dan
   "tanda hidup" (`data-k`) hanya sesekali. Hanzi sapaan ikut dihitung `scripts/hanzi-font.py`.
 - `web/lib/motion.js`: alat gerak (Web Animations API). `move()` memainkan gerak pada elemen yang **sudah** di tempat akhirnya,
   jadi tanpa gerak pun layar benar. `turnTo(way, draw)` menggeser antarlayar dengan view transitions (Chromium 111+; di
@@ -348,13 +372,16 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
 - Kecepatan nomor satu: paling lama ±0,3 detik, dan ketukan berikutnya tidak pernah menunggu. Selama layar bergeser, halaman
   hanyalah gambar yang tidak mendengar ketukan, jadi sentuhan mengakhiri geseran dan ketukannya diteruskan (`touched`/`tapped`).
   Baca `getBoundingClientRect()`/`innerWidth` **sebelum** mengubah DOM; sesudahnya peramban menghitung tata letak sekali lagi.
+- Bila HP meminta gerakan dikurangi, animasi berakhir seketika (`.01ms`, karena ada kode yang menunggu akhirnya) dan transisi
+  mati (`none`): transisi sesingkat apa pun membuat tulisan di dalam tombol berganti warna satu bingkai setelah tombolnya.
 - Yang boleh bergerak hanya `transform` dan `opacity`. `transform` pada `.page` atau `#app` ikut memindahkan anak yang
   `position: fixed` (`#fb`), jadi mode belajar hanya memudar masuk.
 - Geser dengan jari: elemen yang bisa menggulir sendiri (`overflow: auto`, mis. `.face`) butuh `touch-action` **sendiri**; milik
   induknya tidak berlaku, dan peramban lalu mengambil alih geseran (`pointercancel`). Yang terbang ke luar sisi kanan
   melebarkan halaman di ponsel, kecuali ditahan `#app { overflow-x: clip }`. Uji dengan sentuhan asli lewat CDP
   (`Input.dispatchTouchEvent`, lihat `e2e/hong.e2e.js`), bukan dengan tetikus.
-- Pemberitahuan (`toast`) di mode belajar muncul dari atas, supaya lembar jawaban tidak tertutup, dan tidak menahan ketukan.
+- Pemberitahuan (`toast`) di mode belajar menutupi judul di kepala layar saja: bukan ✕, bukan kemajuan, bukan soal, bukan lembar
+  jawaban. Paling panjang dua baris di layar 360 px (diperiksa `e2e/tampilan.e2e.js`), dan tidak menahan ketukan.
 - Tes: layar baru digambar sesaat **setelah** alamatnya berganti. Buka layar dengan `visit(page, hash)`, atau tunggu sesuatu yang
   hanya ada di layar baru (`.top h1` ada di layar mana pun). Tes yang menggambar garis dengan `page.mouse` atau sentuhan mentah
   menunggu `landed(page)` dulu: `data-way` ada di `<html>` sampai geseran selesai.
@@ -369,11 +396,18 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
 
 ## Kamus (Cari Kata)
 
-- `web/cedict.txt` dibuat ulang dengan `node scripts/cedict.js <cedict.json> <jieba.dict.utf8> <cidict_ts.u8>` (`npm pack cedict-json` dan `npm pack nodejieba`, file di `submodules/cppjieba/dict/`; `cidict_ts.u8` dari cidict.org atau `git clone https://github.com/cloned-doy/cc-cidict`). Arti diambil dari CC-CIDICT (Indonesia); kata yang tidak ada di sana diterjemahkan di `OWN` (kata umum) atau `scripts/cedict-id.tsv` (±1.260 kata jarang, kunci `hanzi|pinyin` persis seperti di `web/cedict.txt`). Kata yang masih belum diterjemahkan memakai arti Inggris CC-CEDICT dengan kolom ke-5 `en` (tanda EN di aplikasi); sekarang jumlahnya 0 dan tes menjaganya tetap 0. Jika CC-CEDICT/CC-CIDICT diperbarui dan muncul kata `en` baru, terjemahkan dan tambahkan ke `cedict-id.tsv`. Sisa bahasa Inggris dan terjemahan keliru di dalam CC-CIDICT diperbaiki di `scripts/cedict-fix.tsv` (±800 baris `hanzi[|pinyin]`, teks lama, teks baru; teks lama `*` = seluruh arti, teks baru kosong = arti itu dibuang). Skrip berhenti bila teks lama tidak cocok tepat satu kali, jadi perbaikan tidak hilang diam-diam saat CC-CIDICT berubah. Singkatan dan label yang berulang (`(Tw)`, `sb`/`sth`, `see 汉字`, `bound form`, `(computing)`) diganti aturan `LABEL` dan `RULES` di `scripts/cedict.js`. Kata serapan yang lazim (hard disk, jet lag), judul, dan nama dibiarkan. Nama burung mengikuti daftar burung Indonesia bila ada. Satu baris per hanzi + pinyin (arti kata umum dulu, lalu nama). Nama tempat Indonesia yang belum ada di CC-CIDICT ditambahkan di `PLACES` (hanya nama yang lazim dan sudah dicek), dan arti yang menyebut Indonesia didahulukan (泗水: Surabaya dulu). Pencarian arti mengenali kata dasar Indonesia (`idRoots` di `web/lib/search.js`: meN-/peN- dengan peluluhan, ber-/per-/ter-/di-/ke-/se-, -kan/-an/-i, -lah/-kah/-nya); kecocokan kata dasar dinilai 1 (seluruh arti) atau 3,5 (satu kata di arti), di bawah kecocokan persis. Kata HSK dan kata dari set yang artinya persis sama dengan kueri selalu di atas entri kamus (*besar* → 大, bukan 硕). Di pencarian, nama diri di arti yang sama persis dengan kata yang dicari ("Medan, kota di …") didahulukan dari kata umum dan dari kecocokan pinyin. Baris diurutkan dari kata paling umum; urutan ini dipakai untuk peringkat hasil. Dua baris pertama memuat atribusi dan lisensi CC BY-SA 4.0: jangan dihapus.
-- Kata buatan Xiaoka ada di `scripts/cedict-tambah.tsv` (±1.450 baris: sehari-hari, permesinan, laboratorium): `hanzi`, pinyin bernada angka dengan ` | ` di antara kata, arti Indonesia, dan (bila perlu) bentuk tradisional. Skrip berhenti bila katanya sudah ada di kamus. Di `cedict.txt` kolom ke-5-nya `xt` (istilah) atau `xf` (frasa, lebih dari satu kata: 几点了). `parseCedict` memberinya `added` dan `phrase`; frasa tidak dihitung sebagai satu kata saat teks dipecah.
-- Bentuk tradisional di `cedict.txt` dipilih dari bentuk yang paling banyak dipakai (`forms`, `FORM`, dan `scripts/tw.js` untuk ejaan Taiwan: 裡, 為), bukan dari entri "varian dari …". Ejaan Indonesia dibakukan oleh `BAKU` (cokelat, utang, ekstrem).
+- `web/kamus.txt` dibuat ulang dengan `node scripts/cedict.js <cedict.json> <jieba.dict.utf8> <cidict_ts.u8>` (`npm pack cedict-json` dan `npm pack nodejieba`, file di `submodules/cppjieba/dict/`; `cidict_ts.u8` dari cidict.org atau `git clone https://github.com/cloned-doy/cc-cidict`). Arti diambil dari CC-CIDICT (Indonesia); kata yang tidak ada di sana diterjemahkan di `OWN` (kata umum) atau `scripts/cedict-id.tsv` (±1.260 kata jarang, kunci `hanzi|pinyin` dengan pinyin bernada angka; skrip mencetak kunci kata yang belum diterjemahkan). Kata yang masih belum diterjemahkan memakai arti Inggris CC-CEDICT dengan kolom ke-5 `en` (tanda EN di aplikasi); sekarang jumlahnya 0 dan tes menjaganya tetap 0. Jika CC-CEDICT/CC-CIDICT diperbarui dan muncul kata `en` baru, terjemahkan dan tambahkan ke `cedict-id.tsv`. Sisa bahasa Inggris dan terjemahan keliru di dalam CC-CIDICT diperbaiki di `scripts/cedict-fix.tsv` (±800 baris `hanzi[|pinyin]`, teks lama, teks baru; teks lama `*` = seluruh arti, teks baru kosong = arti itu dibuang). Skrip berhenti bila teks lama tidak cocok tepat satu kali, jadi perbaikan tidak hilang diam-diam saat CC-CIDICT berubah. Singkatan dan label yang berulang (`(Tw)`, `sb`/`sth`, `see 汉字`, `bound form`, `(computing)`) diganti aturan `LABEL` dan `RULES` di `scripts/cedict.js`. Kata serapan yang lazim (hard disk, jet lag), judul, dan nama dibiarkan. Nama burung mengikuti daftar burung Indonesia bila ada. Satu baris per hanzi + pinyin (arti kata umum dulu, lalu nama). Nama tempat Indonesia yang belum ada di CC-CIDICT ditambahkan di `PLACES` (hanya nama yang lazim dan sudah dicek), dan arti yang menyebut Indonesia didahulukan (泗水: Surabaya dulu). Pencarian arti mengenali kata dasar Indonesia (`idRoots` di `web/lib/search.js`: meN-/peN- dengan peluluhan, ber-/per-/ter-/di-/ke-/se-, -kan/-an/-i, -lah/-kah/-nya); kecocokan kata dasar dinilai 1 (seluruh arti) atau 3,5 (satu kata di arti), di bawah kecocokan persis. Kata HSK dan kata dari set yang artinya persis sama dengan kueri selalu di atas entri kamus (*besar* → 大, bukan 硕). Di pencarian, nama diri di arti yang sama persis dengan kata yang dicari ("Medan, kota di …") didahulukan dari kata umum dan dari kecocokan pinyin. Baris diurutkan dari kata paling umum; urutan ini dipakai untuk peringkat hasil. Dua baris pertama memuat atribusi dan lisensi CC BY-SA 4.0: jangan dihapus.
+- Kata buatan Xiaoka ada di `scripts/cedict-tambah.tsv` (±1.450 baris: sehari-hari, permesinan, laboratorium): `hanzi`, pinyin bernada angka dengan ` | ` di antara kata, arti Indonesia, dan (bila perlu) bentuk tradisional. Skrip berhenti bila katanya sudah ada di kamus. Di `kamus.txt` kolom ke-5-nya `xt` (istilah) atau `xf` (frasa, lebih dari satu kata: 几点了). `parseCedict` memberinya `added` dan `phrase`; frasa tidak dihitung sebagai satu kata saat teks dipecah.
+- Bentuk tradisional di `kamus.txt` dipilih dari bentuk yang paling banyak dipakai (`forms`, `FORM`, dan `scripts/tw.js` untuk ejaan Taiwan: 裡, 為), bukan dari entri "varian dari …". Ejaan Indonesia dibakukan oleh `BAKU` (cokelat, utang, ekstrem).
+- Pinyin bernada, arti tanpa kurung siku, dan hanzi sederhana saja sudah ditulis di `kamus.txt` oleh `scripts/cedict-text.js`
+  (`pinyinWord`, `plainDefs`), jadi HP tidak mengubah 123.600 baris lagi. **Bila susunan berkas ini berubah, beri nama baru**
+  (dulu `cedict.txt`): service worker memberi salinan lama satu kali kepada kode yang baru.
+- Memuat kamus tidak boleh menahan ketukan: `readCedict` dan `prepareSearch` adalah generator, dijalankan `idleRun(gen, wait)`
+  sedikit demi sedikit. Kata dari set langsung dicari; kamus baru ikut bila `isPrepared(CED)` (`warmSearch()` lalu `run`).
+  Di prosesor empat kali lebih lambat: hasil pertama ±0,7 detik, lengkap ±2,3 detik (tadinya 7 detik dan layar membeku).
 - `web/utama.txt` menentukan padanan utama kata Indonesia (`longgar` → 松 宽松 松动) dan ejaan sehari-hari (`nggak` → `= tidak`). Isi hanya kata yang padanan utamanya tidak muncul paling atas dengan sendirinya; hanzi yang bacaannya lebih dari satu ditulis `给|gěi`. Setelah mengubahnya jalankan `SEMUA=1 node --test test/utama.test.js` (setiap baris diperiksa, ±35 detik; tanpa `SEMUA` hanya sebagian).
 - Pencarian ada di `web/lib/search.js` (`searchWords(kata, kueri, batas, CED, LEAD)`, `wordsContaining`, `sentencesWith`); penguraian di `web/lib/cedict.js`. Hasil yang artinya tidak terlihat di barisnya membawa `also` ("juga: longgar"). Bila tidak ada hasil, `searchNear` mencari lagi dengan salah ketik yang dibetulkan (`slips`: satu huruf salah, kurang, lebih, atau tertukar), atau memberi padanan kata demi kata untuk kalimat. Entri CC-CEDICT untuk kata HSK diganti kata HSK-nya (arti Indonesia), tidak tampil dua kali.
+- Urutan hasil: padanan utama, lalu arti yang disebut lebih dulu di entrinya. Arti ketiga dan seterusnya di kamus turun lebih jauh, karena biasanya jarang dipakai. `finder(kueri, LEAD)` menebalkan bagian arti yang cocok (`wordRow(w, find)`), kecuali di baris yang ketemu lewat pinyinnya. Bila kamus lengkap gagal dimuat, `cedNote()` mengatakannya, dengan tombol Coba lagi.
 - Halaman kata punya tab Arti, Hanzi, Kata, Contoh. Jangan meniru nama, teks, atau tampilan aplikasi kamus lain; label dan gaya mengikuti Xiaoka.
 - Tombol ＋ (`keepMenu`) menyimpan kata ke set milik pengguna, ke set “Kata dari kamus” (`deck.dict`), atau ke bab Laboratorium/Permesinan. Kartu tambahan di bab pustaka tidak ber-`src`, jadi tetap ada saat bab diperbarui (`mergeDeck`).
 
@@ -413,10 +447,13 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
 
 - `npm test`: tes unit (node:test).
 - `npm run test:e2e`: Playwright di Chromium. Berkas di `e2e/` berjalan bersamaan, masing-masing dengan server sendiri; alat
-  bersamanya di `e2e/helpers.js` (`device`, `seed`, `sync`, `fakeDrive`, `fakeEar`, `makeSet`, …). Tes ini memblokir
+  bersamanya di `e2e/helpers.js` (`device`, `seed`, `studied`, `sync`, `fakeDrive`, `fakeEar`, `makeSet`, …). Tes ini memblokir
   raw.githubusercontent.com supaya memakai salinan lokal. Tes dengan Capacitor tiruan (`isNativePlatform: true`) juga harus
   memblokir atau menjawab api.github.com, karena aplikasi Android mencari APK baru di sana.
 - Jawaban dialog (`#dlg-yes`) sampai ke aplikasi sesaat setelah klik. Tunggu akibatnya sebelum membuka halaman lain.
+- Perangkat yang sudah masuk ke Drive menyinkronkan sendiri 1,5 detik setelah dibuka. Tunggu itu (`sync.last`) sebelum
+  perangkat lain menyinkronkan. Kalau dua sinkronisasi bersilangan, data tetap utuh tetapi baru sampai di sinkronisasi
+  berikutnya, dan tesnya gagal hanya saat mesin sibuk.
 - `page.reload()` yang menggantung tepat setelah service worker berganti berasal dari Playwright, bukan dari `sw.js`: itu
   terjadi bila sesi DevTools sedang menempel pada worker lama saat worker itu berhenti. Di peramban tanpa DevTools,
   64 pergantian versi (dari 1.0.177 dan antarversi baru) tidak pernah menggantung.

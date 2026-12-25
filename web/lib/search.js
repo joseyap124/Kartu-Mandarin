@@ -3,6 +3,9 @@
 import { numToMark } from './pinyin.js';
 
 const strip = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC');
+const lower = (s) => strip(String(s).toLowerCase());
+/** The meaning of an entry in lower case and without accents. */
+const mlOf = (w) => w._ml ?? (w._ml = lower(w.m));
 /** Pinyin without tones, spaces or apostrophes: "Nǐ hǎo" -> "nihao"; ü counts as u or v. */
 export const plainPy = (s) => strip(String(s).toLowerCase().replace(/[ǖǘǚǜü]/g, 'v')).replace(/[\s'’\-·.,!?0-5]/g, '');
 const tonedPy = (s) => numToMark(String(s).toLowerCase()).normalize('NFC').replace(/[\s'’\-·.,!?]/g, '');
@@ -47,6 +50,7 @@ export function idRoots(word) {
   };
   const base = word.replace(/(lah|kah|nya|pun)$/, '');
   if (base !== word && base.length >= 4) add(base);
+  if (/^(mem|di)?pelajari$/.test(base)) add('ajar'); // to study something: belajar, two prefixes deep
   // -kan or -an: dengarkan is dengar, gerakan is gerak, so both are tried.
   const unsuf = (w) => { for (const suf of w.endsWith('kan') ? ['kan', 'an'] : w.endsWith('an') ? ['an'] : w.endsWith('i') ? ['i'] : []) if (w.length - suf.length >= 4) add(w.slice(0, -suf.length)); };
   for (const w of [...out]) unsuf(w);
@@ -80,27 +84,36 @@ function byChar(list) {
   charIndex.set(list, m);
   return m;
 }
-// For a pinyin or meaning query, the large list (CC-CEDICT) is searched as one long text: every
-// entry's plain pinyin, and every entry's lower-case meaning, joined with a separator. Finding the
-// query in that text (native indexOf) gives the few entries worth scoring, instead of scoring all
-// 120,000 one by one. Built by prepareSearch; until then a search reads the whole list.
+// The large list (CC-CEDICT) is searched as three long texts: every entry's hanzi, its plain pinyin and its
+// lower-case meaning, joined with a separator. Finding the query in such a text (native indexOf) gives the
+// few entries worth scoring, instead of scoring all 120,000 one by one. Built by prepareSearch; until then a
+// search reads the whole list.
 const SEP = '\u0001';
+const STEP = 1000; // so many entries at a time
 const textIndex = new WeakMap();
-function buildText(list) {
-  const pp = []; const ml = [];
-  const ppOff = new Int32Array(list.length); const mlOff = new Int32Array(list.length);
-  let a = 0; let b = 0;
-  list.forEach((w, i) => {
-    ppOff[i] = a + 1; mlOff[i] = b + 1;
-    a += w._pp.length + 1; b += w._ml.length + 1;
-    pp.push(w._pp); ml.push(w._ml);
-  });
+function* buildText(list) {
   // Characters past Latin-1 (a few meanings quote hanzi) become a stand-in of the same length, so
   // the text is stored one byte per character and searched about twice as fast; a query with such
   // a character reads the whole list instead.
   const narrow = (t) => t.replace(/[^\u0000-\u00ff]/g, '\u0002');
-  textIndex.set(list, { pp: narrow(SEP + pp.join(SEP)), ppOff, ml: narrow(SEP + ml.join(SEP)), mlOff });
+  const text = (of, plain) => ({ of, plain, parts: [''], off: new Int32Array(list.length), at: 1 });
+  const hz = text((w) => (w.t ? `${w.h}\u0002${w.t}` : w.h), (t) => t);
+  const pp = text((w) => w.p, (t) => narrow(plainPy(t)));
+  const ml = text((w) => w.m, (t) => narrow(lower(t)));
+  for (let i = 0; i < list.length; i += STEP) {
+    const some = list.slice(i, i + STEP);
+    // A thousand entries at once as one text: far quicker than one by one.
+    for (const x of [hz, pp, ml]) {
+      const t = x.plain(some.map(x.of).join(SEP));
+      for (let k = 0, from = 0; k < some.length; k++) { x.off[i + k] = x.at + from; from = t.indexOf(SEP, from) + 1; }
+      x.parts.push(t); x.at += t.length + 1;
+    }
+    yield;
+  }
+  textIndex.set(list, { hz: hz.parts.join(SEP), hzOff: hz.off, pp: pp.parts.join(SEP), ppOff: pp.off, ml: ml.parts.join(SEP), mlOff: ml.off });
 }
+/** Whether the large list can be searched at once; before prepareSearch a search in it takes seconds on a slow phone. */
+export const isPrepared = (list) => textIndex.has(list);
 const LETTER = /\p{L}/u;
 /** Marks the entries whose text holds `needle`; from = only at the start of a word, to = only at its end. */
 function mark(text, off, needle, seen, from = false, to = false) {
@@ -124,26 +137,16 @@ const knownOf = (words) => {
   return m;
 };
 /**
- * Prepares the lists for searching ahead of time: the hanzi index, and each entry's plain pinyin
- * and lower-case meaning, which a search would otherwise work out on its first run (about 0.2 s
- * for 120,000 entries). A generator that yields every few thousand entries, so the app can do it
- * in idle moments without holding up a tap.
+ * Prepares the lists for searching ahead of time: the hanzi index, plain pinyin and lower-case
+ * meanings, which a search would otherwise work out on its first run. A generator that yields every
+ * thousand entries, so the app can do it in idle moments without holding up a tap.
  */
 export function* prepareSearch(words, extra) {
   knownOf(words);
-  for (const list of [words, extra]) {
-    if (!list || charIndex.has(list)) continue;
-    const m = new Map();
-    for (let i = 0; i < list.length; i++) {
-      const w = list[i];
-      addChars(m, w);
-      w._pp ??= plainPy(w.p);
-      w._ml ??= strip(String(w.m).toLowerCase());
-      if (i % 1000 === 999) yield;
-    }
-    if (!charIndex.has(list)) charIndex.set(list, m);
-    if (list === extra && !textIndex.has(list)) { yield; buildText(list); }
-  }
+  for (const w of words) { w._pp ??= plainPy(w.p); mlOf(w); }
+  byChar(words);
+  yield;
+  if (extra && !textIndex.has(extra)) yield* buildText(extra);
 }
 
 /**
@@ -192,7 +195,7 @@ const ENDING = 0.6; // a word typed with -nya, -lah, -kah, -pun: after what mean
 const UNSEEN = 0.5; // an HSK word found by a meaning that only the large dictionary has
 // Words in brackets only qualify a meaning: "(computer) disk" is not "computer".
 const splitSenses = (m) => m.replace(/\([^)]*\)/g, ' ').split(/\s*[,;/]\s*/).map((x) => x.trim()).filter(Boolean);
-const sensesOf = (w) => w._mp ?? (w._mp = splitSenses(w._ml).map((x) => x.replace(/^to /, '')));
+const sensesOf = (w) => w._mp ?? (w._mp = splitSenses(mlOf(w)).map((x) => x.replace(/^to /, '')));
 /** The form of a word made from `root`: "root" itself, "me" (menunggu, ditunggu, tunggukan), "ber", or "noun" (penunggu). */
 const formOf = (x, root) => {
   const w = x.replace(/(lah|nya|pun)$/, '');
@@ -261,11 +264,13 @@ function reader(q) {
     },
     /** [cost, number of the sense] of a word's meaning, or null. */
     meaning: (w) => {
-      const m = w._ml ?? (w._ml = strip(String(w.m).toLowerCase()));
+      const m = mlOf(w);
       if (!m.includes(ql) && !rootRe?.test(m)) return null;
       const senses = sensesOf(w);
       let best = Infinity; let at = -1;
-      senses.forEach((x, k) => { const d = near(x) + Math.min(0.2, 0.07 * k); if (d < best) { best = d; at = k; } });
+      // From the third on, a sense of the large dictionary is a rare one: 攻 "menyerang / menuduh / belajar" is not what "belajar" asks for.
+      const place = (k) => (w.ced ? Math.min(0.4, 0.07 * k + (k > 1 ? 0.1 : 0)) : Math.min(0.2, 0.07 * k));
+      senses.forEach((x, k) => { const d = near(x) + place(k); if (d < best) { best = d; at = k; } });
       if (best === Infinity) return begin?.test(m) ? [3, -1] : null; // only in the brackets
       return [best + Math.min(0.1, 0.012 * (senses.length - 1)), at];
     },
@@ -284,11 +289,21 @@ const behind = (w, k) => {
   const x = k < 0 || w.m.length < 90 ? '' : splitSenses(w.m)[k] || '';
   return x && !w.m.slice(0, 90).includes(x.slice(0, 30)) ? x : '';
 };
+/** The entries that may hold these hanzi, simplified or traditional. */
+function holding(list, h) {
+  const ix = textIndex.get(list);
+  if (!ix) return byChar(list).get([...h][0]) || [];
+  const seen = new Uint8Array(list.length);
+  mark(ix.hz, ix.hzOff, h, seen);
+  const out = [];
+  for (let i = seen.indexOf(1); i >= 0; i = seen.indexOf(1, i + 1)) out.push(list[i]);
+  return out;
+}
 /** The entry for "松" or "得|děi" in these lists: the app's own word first, else the most common one. */
 function entryOf(id, words, extra) {
   const [h, p] = id.split('|');
   const fits = (w) => w.h === h && (!p || (w._tp ?? (w._tp = tonedPy(w.p))) === tonedPy(p));
-  const of = (list) => (byChar(list).get([...h][0]) || []).filter(fits);
+  const of = (list) => holding(list, h).filter(fits);
   return of(words).sort((a, b) => level(a) - level(b))[0] || (extra && of(extra)[0]) || null;
 }
 
@@ -315,7 +330,7 @@ export function searchWords(words, query, limit = 60, extra = null, lead = null)
       if (w) add(k * 0.01 + less - (less < ENDING ? 1 : 0), w, [r.ql, q.toLowerCase(), ...main.keys].some((y) => says(w, y)) ? '' : r.ql);
     }
     const pool = (list) => {
-      if (han) return byChar(list).get([...q][0]) || [];
+      if (han) return holding(list, q);
       const ix = textIndex.get(list);
       if (!ix || r.ql.length < 2 || /[^\u0000-\u00ff]/.test(r.ql + r.qp)) return list;
       const seen = new Uint8Array(list.length);
@@ -324,7 +339,7 @@ export function searchWords(words, query, limit = 60, extra = null, lead = null)
       if (r.pyOk) mark(ix.pp, ix.ppOff, SEP + r.qp, seen);
       const out = [];
       // "orang" is in thousands of meanings: of the rarer words only those that mean just that count.
-      for (let i = 0; i < list.length; i++) if (seen[i] && (out.length < 2500 || r.only.test(list[i]._ml))) out.push(list[i]);
+      for (let i = 0; i < list.length; i++) if (seen[i] && (out.length < 2500 || r.only.test(mlOf(list[i])))) out.push(list[i]);
       return out;
     };
     for (const w of pool(words)) add(han ? r.han(w) : Math.min(r.pinyin(w), r.meaning(w)?.[0] ?? Infinity) + levelCost(w) + less, w);
@@ -354,6 +369,47 @@ export function searchWords(words, query, limit = 60, extra = null, lead = null)
     if (out.push(also ? { ...w, also } : w) >= limit) break;
   }
   return out;
+}
+
+/**
+ * What in a result answers the query, so that a row can show why it is there: gives a function that cuts a text into
+ * [[piece, found], …]. Found are the words asked for (belajar); where the text has none of them, what begins with
+ * the query (while typing), and else words of the same root (mempelajari). Nothing for a query in hanzi.
+ */
+export function finder(query, lead = null) {
+  const q = String(query || '').trim().toLowerCase().replace(/\s+/g, ' ');
+  const plain = (text) => [[text, false]];
+  if (!q || /\p{Script=Han}/u.test(q)) return plain;
+  const asked = spellings(q, lead).map(([x]) => strip(x));
+  const one = asked.filter((x) => /^\p{L}+$/u.test(x)); const more = asked.filter((x) => /\p{L}/u.test(x) && /\P{L}/u.test(x));
+  const roots = one.filter((x) => x.length > 2).map(idRoots);
+  const fit = (y) => (one.includes(y) ? 1 : one.some((x) => x.length > 2 && y.startsWith(x)) ? 2 : y.length > 3 && roots.some((r) => sharesRoot(r, idRoots(y))) ? 3 : 0);
+  return (text) => {
+    const t = strip(text.toLowerCase());
+    if (t.length !== text.length) return plain(text);
+    const spots = [];
+    // Several words ("terima kasih"), with what they are part of ("berterima kasih").
+    for (const x of more) {
+      for (let i = t.indexOf(x); i >= 0; i = t.indexOf(x, i + 1)) {
+        let [a, b] = [i, i + x.length];
+        while (a && LETTER.test(t[a - 1])) a--;
+        while (b < t.length && LETTER.test(t[b])) b++;
+        spots.push([a, b, b - a === x.length ? 1 : 2]);
+      }
+    }
+    for (const m of t.matchAll(/\p{L}+/gu)) { const f = fit(m[0]); if (f) spots.push([m.index, m.index + m[0].length, f]); }
+    const best = Math.min(...spots.map((x) => x[2]));
+    const out = []; let at = 0;
+    for (const [a, b] of spots.filter((x) => x[2] === best).sort((x, y) => x[0] - y[0] || y[1] - x[1])) {
+      if (a < at) continue;
+      const gap = text.slice(at, a);
+      if (gap === '-' && out.length) out[out.length - 1][0] += gap + text.slice(a, b); // jalan-jalan
+      else { if (gap) out.push([gap, false]); out.push([text.slice(a, b), true]); }
+      at = b;
+    }
+    if (at < text.length) out.push([text.slice(at), false]);
+    return out;
+  };
 }
 
 // The words of the meanings that a query may be a slip of, each with how often it is used in them.

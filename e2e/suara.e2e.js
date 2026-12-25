@@ -23,6 +23,7 @@ test('listen: hear a word and pick it, then type its pinyin', async () => {
     await page.locator('#cont').click();
   }
   assert.match(await page.locator('.score').innerText(), /100%/);
+  await page.locator('#again').click();
   await page.locator('#lmode').click();
   await page.waitForSelector('#ans');
   const h = await lastSaid(page);

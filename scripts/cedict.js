@@ -1,4 +1,4 @@
-// Builds web/cedict.txt: the full dictionary for the Cari screen, so words outside the HSK list can
+// Builds web/kamus.txt: the full dictionary for the Cari screen, so words outside the HSK list can
 // be found too. Meanings in Indonesian from CC-CIDICT, corrected by scripts/cedict-fix.tsv; a word
 // CC-CIDICT lacks gets the translation in scripts/cedict-id.tsv, or else keeps its English meaning
 // from CC-CEDICT and is marked "en". scripts/cedict-tambah.tsv holds what neither has: everyday
@@ -8,7 +8,7 @@
 // the npm package nodejieba (submodules/cppjieba/dict); cidict_ts.u8 from https://cidict.org/ (an
 // archive copy is at github.com/cloned-doy/cc-cidict). The frequencies only set the order of the
 // lines, most common word first, which the app uses to rank results; they are not shipped.
-// One entry per line: simplified \t traditional (empty when the same) \t pinyin with tone numbers
+// One entry per line: simplified \t traditional (empty when the same) \t pinyin with tone marks
 // \t meanings joined by " / " [\t "en" when the meanings are English, "xk" when translated for this app,
 // "xt" for a term and "xf" for a phrase written for it]. Entries that are only a variant spelling of another are left out.
 // Output is CC BY-SA 4.0, like CC-CEDICT and CC-CIDICT (the first lines of the file say so).
@@ -16,6 +16,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { tw } from './tw.js';
+import { pinyinWord, plainDefs } from './cedict-text.js';
 
 const root = join(fileURLToPath(import.meta.url), '..', '..');
 const [cedPath, freqPath, cidPath] = process.argv.slice(2);
@@ -39,7 +40,7 @@ const cid = new Map();
 const byLoose = new Map();
 const loose = (s, p, tones) => `${s}|${clean(p).replace(/u:/g, 'v').replace(tones ? /5/g : /\d/g, '').replace(/\s+/g, '')}`;
 for (const line of readFileSync(cidPath, 'utf8').split('\n')) {
-  const m = /^(\S+) (\S+) \[([^\]]*)\] \/(.*)\/\s*$/.exec(line);
+  const m = /^(\S+) \|?(\S+) \[([^\]]*)\] \/(.*)\/\s*$/.exec(line); // one line has a stray "|"
   if (!m) continue;
   const e = { t: m[1], s: m[2], p: m[3], defs: m[4].split('/').map(clean).filter(Boolean) };
   cid.set(key(m[1], m[2], m[3]), e);
@@ -254,12 +255,20 @@ for (const w of words.values()) {
   if (id.length && id.length < w.defs.length) w.defs = [...id, ...w.defs.filter((d) => !id.includes(d))];
 }
 
+// "Juga ditulis 元勳|元勋" at 元勋 says nothing once only the simplified form is shown.
+const others = (w) => {
+  const p = pinyinWord(w.p); const m = plainDefs(w.defs.join(' / '));
+  const self = new RegExp(`^(juga ditulis|varian( lama)? dari) ${w.s}( ${p})?$`);
+  return [p, m.split(' / ').filter((d) => !self.test(d)).join(' / ') || m];
+};
 const lines = [...words.values()].filter((w) => w.defs.length).sort((a, b) => b.rank - a.rank || a.n - b.n)
-  .map((w) => [w.s, w.t === w.s ? '' : w.t, w.p, w.defs.join(' / '), ...(w.en ? ['en'] : w.mark ? [w.mark] : w.xk ? ['xk'] : [])].join('\t'));
+  .map((w) => [w.s, w.t === w.s ? '' : w.t, ...others(w), ...(w.en ? ['en'] : w.mark ? [w.mark] : w.xk ? ['xk'] : [])].join('\t'));
 const english = lines.filter((l) => l.endsWith('\ten')).length;
+// Their keys for scripts/cedict-id.tsv.
+for (const w of words.values()) if (w.en && w.defs.length) console.log(`${w.s}|${w.p}\t${w.defs.join(' / ')}`);
 const head = [
   '# CC-CIDICT (https://cidict.org/): terjemahan Indonesia oleh Harmony Mandarin dan komunitas, dari CC-CEDICT (https://cc-cedict.org/). CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).',
   '# Kata yang belum ada di CC-CIDICT diterjemahkan untuk aplikasi ini dari CC-CEDICT (kolom ke-5 "xk"; daftarnya di scripts/cedict-id.tsv) atau ditulis untuknya (scripts/cedict-tambah.tsv; "xt", ungkapan "xf"); yang belum diterjemahkan berarti bahasa Inggris (kolom ke-5 "en"). Sisa bahasa Inggris dan terjemahan keliru dalam CC-CIDICT diperbaiki (scripts/cedict-fix.tsv). Disusun ulang dan diurutkan menurut kekerapan oleh scripts/cedict.js; entri varian dibuang.',
 ];
-writeFileSync(join(root, 'web', 'cedict.txt'), `${head.join('\n')}\n${lines.join('\n')}\n`);
-console.log(`web/cedict.txt: ${lines.length} entri, ${english} masih berbahasa Inggris`);
+writeFileSync(join(root, 'web', 'kamus.txt'), `${head.join('\n')}\n${lines.join('\n')}\n`);
+console.log(`web/kamus.txt: ${lines.length} entri, ${english} masih berbahasa Inggris`);

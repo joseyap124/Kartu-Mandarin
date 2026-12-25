@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { searchWords, prepareSearch, idRoots, wordsWithChar, plainPy, levelOf } from '../web/lib/search.js';
+import { searchWords, prepareSearch, isPrepared, idRoots, wordsWithChar, plainPy, levelOf, finder, parseLead } from '../web/lib/search.js';
 
 const W = [
   { h: '学习', p: 'xuéxí', m: 'belajar', deck: 'hsk1-10' },
@@ -55,6 +55,19 @@ test('one row per word and reading: HSK first, then topic sets, then own sets', 
   assert.deepEqual(searchWords(words, '冷却').map((w) => w.m), ['mendinginkan']);
   // Different tones are different words.
   assert.deepEqual(searchWords(words, '只').map((w) => w.m).sort(), ['ekor', 'hanya']);
+});
+
+test('the large list: the same results before and after it is prepared; only the second is quick', () => {
+  const X = [['图书管理员', '圖書管理員', 'túshūguǎnlǐyuán', 'pustakawan'], ['学期', '學期', 'xuéqī', 'semester / masa belajar'], ['大学', '大學', 'dàxué', 'universitas / perguruan tinggi 高校'], ['书', '書', 'shū', 'buku / surat']]
+    .map(([h, t, p, m], i) => ({ h, t, p, m, ced: true, i }));
+  const all = () => ['belajar', 'buku', 'xue', 'dàxué', '学', '學', '管理', '圖書', '高校', 'surat'].map((q) => [q, ...searchWords(W, q, 60, X).map((w) => `${w.h} ${w.p}`)].join(' | '));
+  assert.equal(isPrepared(X), false);
+  const before = all();
+  assert.ok(before[5].includes('学期') && before[6].includes('图书管理员'), 'traditional hanzi and hanzi in the middle are found');
+  let steps = 0;
+  for (const x of prepareSearch(W, X)) steps += x === undefined ? 1 : 0;
+  assert.ok(steps > 1 && isPrepared(X), 'made step by step');
+  assert.deepEqual(all(), before);
 });
 
 test('a name the query spells out comes before a common word with that meaning', () => {
@@ -118,4 +131,33 @@ test('searchWords: a meaning spelled out exactly by a rare dictionary word does 
   assert.deepEqual(searchWords(words, 'besar', 9, extra).map((w) => w.h), ['大', '硕']);
   assert.deepEqual(searchWords(words, 'saya', 9, extra).map((w) => w.h), ['我', '哀家']);
   assert.deepEqual(searchWords(words, 'medan', 9, extra).map((w) => w.h), ['棉兰', '地形'], 'a place still comes first');
+});
+
+test('a rare sense far back in a dictionary entry comes after words that mostly mean it', () => {
+  const extra = [
+    { h: '攻', p: 'gōng', m: 'menyerang / menuduh / belajar', i: 0, ced: true },
+    { h: '修读', p: 'xiūdú', m: 'belajar (dalam program akademik); mengejar (gelar)', i: 1, ced: true },
+    { h: '看书', p: 'kànshū', m: 'membaca / belajar', i: 6000, ced: true }, // much rarer than 攻
+    { h: '研读', p: 'yándú', m: 'mempelajari dengan saksama', i: 3, ced: true },
+  ];
+  assert.deepEqual(searchWords(W, 'belajar', 9, extra).map((w) => w.h), ['学习', '学', '修读', '看书', '攻', '学生', '研读']);
+});
+
+test('finder: what was typed is found in the meaning, or else what begins with it, or a word of the same root', () => {
+  const lead = parseLead('nggak, gak\t= tidak\nemang\t= memang\n');
+  const found = (q, text) => finder(q, lead)(text).map(([x, on]) => (on ? `[${x}]` : x)).join('');
+  assert.equal(found('belajar', 'menyerang / menuduh / belajar'), 'menyerang / menuduh / [belajar]');
+  assert.equal(found('Jalan', 'jalan, jalanan; perjalanan'), '[jalan], jalanan; perjalanan', 'the word itself only');
+  assert.equal(found('jalan', 'jalan-jalan (ke toko)'), '[jalan-jalan] (ke toko)');
+  assert.equal(found('belajar', 'pelajaran, kelas'), '[pelajaran], kelas');
+  assert.equal(found('belajar', 'mempelajari lebih dahulu'), '[mempelajari] lebih dahulu');
+  assert.equal(found('bela', 'belajar; label'), '[belajar]; label', 'while typing');
+  assert.equal(found('be', 'belajar'), 'belajar', 'two letters are too few');
+  assert.equal(found('terima kasih', 'berterima kasih'), '[berterima kasih]');
+  assert.equal(found('hati hati', 'berhati-hati'), '[berhati-hati]');
+  assert.equal(found('nggak', 'tidak, bukan'), '[tidak], bukan', 'an everyday spelling');
+  assert.equal(found('emangnya', 'memang; memangnya'), '[memang]; memangnya');
+  assert.equal(found('学', 'belajar 学'), 'belajar 学', 'nothing for hanzi');
+  assert.equal(found('(', 'jalan (kecil)'), 'jalan (kecil)');
+  for (const q of ['belajar', 'terima kasih', '', '  ', 'a(b', '\\']) for (const text of ['', 'belajar', 'İstanbul, terima kasih', 'élite / café']) assert.equal(finder(q)(text).map((x) => x[0]).join(''), text, 'no letter is lost');
 });

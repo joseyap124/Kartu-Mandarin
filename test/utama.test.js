@@ -8,7 +8,7 @@ import { parseCedict } from '../web/lib/cedict.js';
 
 const read = (p) => readFileSync(new URL(`../web/${p}`, import.meta.url), 'utf8');
 const words = JSON.parse(read('decks/index.json')).decks.flatMap((d) => JSON.parse(read(`decks/${d.file}`)).cards.map((c) => ({ ...c, deck: d.id })));
-const all = parseCedict(read('cedict.txt'));
+const all = parseCedict(read('kamus.txt'));
 const lead = parseLead(read('utama.txt'));
 for (const _ of prepareSearch(words, all)); // eslint-disable-line no-unused-vars
 const find = (q, n = 3) => searchWords(words, q, n, all, lead);

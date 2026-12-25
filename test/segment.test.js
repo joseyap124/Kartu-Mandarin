@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import { segment } from '../web/lib/segment.js';
 import { EXTRA } from '../web/lib/extra-words.js';
 import { syllables } from '../web/lib/pinyin.js';
-import { dictText, buildDict } from '../scripts/dict.js';
+import { dictText, alsoText, buildDict } from '../scripts/dict.js';
 
 const words = new Set(['我们', '我', '们', '学习', '中文', '学', '中国', '国人']);
 const has = (w) => words.has(w);
@@ -123,6 +123,7 @@ test('names and everyday words outside the sets: none is in a set, each is read 
 
 test('dict.json is up to date with web/decks (run npm run dict)', () => {
   assert.equal(fs.readFileSync(new URL('../web/dict.json', import.meta.url), 'utf8'), dictText());
+  assert.equal(fs.readFileSync(new URL('../web/lib/also.js', import.meta.url), 'utf8'), alsoText());
 });
 
 test('every example sentence splits mostly into dictionary words', () => {

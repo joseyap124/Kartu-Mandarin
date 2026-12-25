@@ -382,7 +382,8 @@ test('match: pairing every tile finishes with a time', async () => {
 
 test('review schedules cards with spaced repetition', async () => {
   const { page, errors } = await open();
-  await page.locator('.review-cta').click();
+  assert.match(await page.locator('.fact').first().innerText(), /^15\s+kata baru$/, 'nothing learned yet');
+  await page.locator('a[href="#review/all"]').click();
   await page.waitForSelector('#show');
   await page.locator('#show').click();
   await shot(page, '9-review');
@@ -450,14 +451,14 @@ test('the library adds one HSK chapter, then a whole level, and keeps them after
   await page.goto(URL);
   await page.reload();
   await page.waitForSelector('.tile');
-  // With many sets the home page stays short: four recent sets and one folder per level.
-  assert.equal(await page.locator('.tile').count(), 4);
-  assert.match(await page.locator('.folder[href="#mine/HSK%201"]').innerText(), new RegExp(`${n} set`));
+  // With many sets the home page stays short: three of them, and the way to all.
+  assert.equal(await page.locator('.tile').count(), 3);
   await shot(page, '10-home-with-hsk');
   await noOverflow(page);
   // "Set saya" lists the level's chapters in order, without the "HSK 1 · " prefix.
-  await page.locator('.folder[href="#mine/HSK%201"]').click();
-  await page.waitForSelector('.tools.tabs .chip[aria-current="page"]');
+  await page.locator('a', { hasText: `Semua (${n + 2})` }).click();
+  await page.locator('.tools.tabs .chip', { hasText: `HSK 1 ${n}` }).click();
+  await page.waitForSelector('.tools.tabs .chip[href="#mine/HSK%201"][aria-current="page"]');
   const rows = await page.locator('.tile.row h3').allInnerTexts();
   assert.equal(rows.length, n);
   assert.match(rows[0], /^Bab 1: /);
@@ -533,7 +534,8 @@ test('first run: pick a level and a daily goal, the level is added and the examp
   await noOverflow(page);
   await page.locator('[data-lv="2"]').click();
   await page.locator('[data-goal="2"]').click();
-  await page.waitForSelector('.folder[href="#mine/HSK%202"]', { timeout: 20000 });
+  await page.waitForSelector('.tile', { timeout: 20000 });
+  assert.match(await page.locator('h2.sec').first().innerText(), /^Set terakhir\s+Semua \(\d+\)$/);
   const st = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')));
   assert.equal(st.welcome, false);
   assert.deepEqual([st.set.goal, st.set.newLimit, st.set.script], [40, 25, 'trad']);
@@ -558,12 +560,12 @@ test('kata sering salah: a wrong answer is counted, two put the word on the list
   const missed = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].cards.filter((c) => c.miss === 1).length);
   assert.equal(missed, 1);
   await page.goto(URL);
-  assert.equal(await page.locator('.hardrow').count(), 0, 'one miss is not enough');
+  await page.waitForSelector('.duo');
+  assert.equal(await page.locator('a[href="#deck/sulit"]').count(), 0, 'one miss is not enough');
   await page.evaluate(() => { const S = JSON.parse(localStorage.getItem('kartu-mandarin.v1')); S.decks[0].cards.find((c) => c.miss === 1).miss = 2; localStorage.setItem('kartu-mandarin.v1', JSON.stringify(S)); });
   await page.reload();
-  await page.waitForSelector('.hardrow');
-  assert.match(await page.locator('.hardrow').innerText(), /1 kata sering salah/);
-  await page.locator('.hardrow').click();
+  assert.match(await page.locator('a[href="#deck/sulit"]').innerText(), /^1\s+sering salah$/);
+  await page.locator('a[href="#deck/sulit"]').click();
   await countIsN(page, '.terms li', 1);
   await noOverflow(page);
   await shot(page, '30-sulit');
@@ -588,7 +590,7 @@ test('tes: another word is not a slip of the pen; Atur ulang kemajuan also empti
   assert.match(await page.locator('#app').innerText(), /Jawaban Anda: benar/);
   // The two missed words get onto the list, then the set is reset.
   await seed(page, (S) => { S.decks.find((d) => d.id === id).cards.forEach((c) => { if (c.miss) c.miss = 2; c.star = true; }); });
-  assert.match(await page.locator('.hardrow').innerText(), /2 kata sering salah/);
+  assert.match(await page.locator('a[href="#deck/sulit"]').innerText(), /^2\s+sering salah$/);
   await page.goto(`${URL}#deck/${id}`);
   await page.locator('#reset').click();
   await page.locator('#dlg-yes').click();
@@ -596,7 +598,7 @@ test('tes: another word is not a slip of the pen; Atur ulang kemajuan also empti
   await page.waitForFunction(([k, set]) => JSON.parse(localStorage.getItem(k)).decks.find((d) => d.id === set).cards.every((c) => !c.miss), [KEY, id]);
   await page.goto(URL);
   await page.waitForSelector('.tile');
-  assert.equal(await page.locator('.hardrow').count(), 0);
+  assert.equal(await page.locator('a[href="#deck/sulit"]').count(), 0);
   const { cards } = (await state(page)).decks.find((d) => d.id === id);
   assert.ok(cards.every((c) => !c.miss && !c.reps && c.star), 'stars stay');
   assert.deepEqual(page.errors, []);

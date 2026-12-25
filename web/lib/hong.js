@@ -3,7 +3,7 @@
 // figure), .sq (squash and stretch), .tail, .ear, .arm, .face, and every pair of eyes and mouth it has;
 // the mood, data-s on the <svg>, says which of them show and how they move.
 
-export const MOODS = ['diam', 'pikir', 'bicara', 'senang', 'salah', 'selesai', 'tidur'];
+export const MOODS = ['diam', 'sapa', 'pikir', 'bicara', 'senang', 'salah', 'selesai', 'tidur'];
 
 const INK = '#2a1108';
 const LINE = `fill="none" stroke="${INK}" stroke-linecap="round"`;
@@ -24,7 +24,8 @@ let count = 0; // several can be on one page, and the gradient and the mask of e
 /** The drawing in mood `mood`. It says nothing to a screen reader: what matters is always written beside it. */
 export function hong(mood = 'diam', cls = '') {
   const id = `hh${++count}`;
-  return `<svg class="hong${cls ? ` ${cls}` : ''}" data-s="${MOODS.includes(mood) ? mood : 'diam'}" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+  // data-k is a short sign of life (lib/stage.js): who greets waves as soon as it is on the screen.
+  return `<svg class="hong${cls ? ` ${cls}` : ''}" data-s="${MOODS.includes(mood) ? mood : 'diam'}"${mood === 'sapa' ? ' data-k="hai"' : ''} viewBox="0 0 200 200" aria-hidden="true" focusable="false">
   <defs><linearGradient id="${id}h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8793a"/><stop offset="1" stop-color="#cc5a22"/></linearGradient><clipPath id="${id}c"><path d="${HEAD}"/></clipPath></defs>
   <ellipse class="shade" cx="100" cy="183" rx="50" ry="6"/>
   <g class="hop"><g class="sq">
@@ -59,12 +60,12 @@ export function setMood(svg, mood) {
  * a cheer; and praise when the goal is reached. { zh, py, id }
  */
 export function greeting(hour, { goal = 0, done = 0 } = {}) {
-  if (goal && done >= goal) return { zh: '太棒了！', py: 'tài bàng le', id: 'hebat sekali!' };
-  if (goal && done) return { zh: '加油！', py: 'jiāyóu', id: 'semangat!' };
-  if (hour >= 4 && hour < 11) return { zh: '早上好！', py: 'zǎoshang hǎo', id: 'selamat pagi!' };
-  if (hour >= 11 && hour < 13) return { zh: '中午好！', py: 'zhōngwǔ hǎo', id: 'selamat siang!' };
-  if (hour >= 13 && hour < 18) return { zh: '下午好！', py: 'xiàwǔ hǎo', id: hour < 15 ? 'selamat siang!' : 'selamat sore!' };
-  return { zh: '晚上好！', py: 'wǎnshang hǎo', id: 'selamat malam!' };
+  if (goal && done >= goal) return { zh: '太棒了！', py: 'tài bàng le', id: 'Hebat sekali!' };
+  if (goal && done) return { zh: '加油！', py: 'jiāyóu', id: 'Semangat!' };
+  if (hour >= 4 && hour < 11) return { zh: '早上好！', py: 'zǎoshang hǎo', id: 'Selamat pagi!' };
+  if (hour >= 11 && hour < 13) return { zh: '中午好！', py: 'zhōngwǔ hǎo', id: 'Selamat siang!' };
+  if (hour >= 13 && hour < 18) return { zh: '下午好！', py: 'xiàwǔ hǎo', id: hour < 15 ? 'Selamat siang!' : 'Selamat sore!' };
+  return { zh: '晚上好！', py: 'wǎnshang hǎo', id: 'Selamat malam!' };
 }
 
 /** What Hong Hong says to `run` right answers one after the other: at three, five, ten, and at every five after that. { zh, py } */
@@ -86,4 +87,4 @@ export function glance(svg, x, y) {
 }
 
 /** The mood that goes with a result in percent. */
-export const moodOf = (pct) => (pct >= 80 ? 'selesai' : pct >= 50 ? 'senang' : 'bicara');
+export const moodOf = (pct) => (pct >= 80 ? 'selesai' : pct >= 50 ? 'senang' : pct >= 20 ? 'bicara' : 'salah');

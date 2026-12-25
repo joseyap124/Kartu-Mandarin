@@ -30,6 +30,10 @@ test('Hong Hong greets on Beranda, stands beside a question, jumps onto the edge
   const words = await page.locator('.hello .bubble b').innerText();
   await page.locator('.hello').click();
   assert.equal(`${await lastSaid(page)}！`, words, 'a tap says the greeting');
+  const mood = (s) => page.waitForFunction((x) => document.querySelector('.hello .hong').dataset.s === x, s, { timeout: 3000 });
+  await mood('sapa');
+  await page.evaluate(() => document.dispatchEvent(new CustomEvent('kartu:say', { detail: { h: '' } }))); await mood('bicara');
+  await page.evaluate(() => document.dispatchEvent(new CustomEvent('kartu:said'))); await mood('sapa');
 
   await goTo(page, `#listen/${id}`, '.opt');
   const ground = await waitSeen(page, 'diam', 'pikir', 'bicara');

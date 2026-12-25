@@ -45,8 +45,11 @@ h1, h2, h3, p { margin: 0; }
 /* Red band at the top of every screen */
 .top { background: var(--red); color: var(--on-red); padding: calc(10px + var(--top)) max(12px, calc((100vw - 720px) / 2 + 12px)) 12px; position: sticky; top: 0; z-index: 5; }
 .top .bar { display: flex; align-items: center; gap: 6px; min-height: 44px; }
-.top h1 { font-size: 20px; font-weight: 800; letter-spacing: -.01em; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding-left: 4px; }
-.top.big h1 { font-size: 30px; line-height: 1.05; white-space: normal; }
+.top h1 { font-size: 20px; font-weight: 800; letter-spacing: -.01em; flex: 1; min-width: 0; padding-left: 4px; }
+/* Two lines at most, and smaller letters for a long title, so that it is read whole on a narrow screen. */
+.top h1 > span, .top h1 > small { overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow-wrap: anywhere; text-wrap: balance; }
+.top h1 > span { line-height: 1.2; }
+.top h1 > .long { font-size: 17px; }
 .icon { width: 44px; height: 44px; border: 0; border-radius: 12px; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; flex: none; }
 .icon:hover { background: rgba(255, 255, 255, .14); }
 .icon svg { width: 24px; height: 24px; }
@@ -63,12 +66,7 @@ h1, h2, h3, p { margin: 0; }
 button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, .tile:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 .fab { position: fixed; right: max(16px, calc((100vw - 720px) / 2 + 16px)); bottom: calc(18px + var(--bottom)); z-index: 6; min-height: 56px; padding: 0 22px; border-radius: 16px; border: 0; background: var(--red); color: #fff; font-weight: 800; box-shadow: 0 6px 18px rgba(0, 0, 0, .22); display: flex; align-items: center; gap: 8px; cursor: pointer; text-decoration: none; white-space: nowrap; }
 
-/* Home */
-.today { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
-.today div { background: rgba(255, 255, 255, .13); border-radius: 12px; padding: 8px 10px; }
-.today b { display: block; font-size: 24px; line-height: 1.1; font-variant-numeric: tabular-nums; }
-.today span { font-size: 13px; }
-.review-cta { margin-top: 12px; background: #fff; color: var(--accent); border-color: #fff; width: 100%; }
+/* Sets */
 .decks { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; }
 .tile { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 14px; align-items: center; padding: 14px; border: 1.5px solid var(--line); border-radius: 16px; background: var(--bg); color: inherit; text-decoration: none; cursor: pointer; }
 .tile:hover { border-color: var(--red); }
@@ -186,7 +184,8 @@ input.hz-in { font-family: var(--hz); font-size: 20px; }
 .feedback.ok { background: var(--ok-bg); color: var(--ok); }
 .feedback.bad { background: var(--bad-bg); color: var(--bad); }
 .feedback .ans { color: var(--ink); display: block; margin-top: 4px; font-weight: 500; }
-.lvl { display: flex; gap: 6px; font-size: 13px; color: var(--mute); }
+.lvl { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--mute); }
+.lvl .chip { margin: 4px 0 0 auto; color: var(--ink); }
 .lvl b { color: var(--ink); }
 .pinyin-keys { display: flex; gap: 6px; flex-wrap: wrap; }
 .pinyin-keys button { min-width: 44px; min-height: 40px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--bg); font-weight: 700; cursor: pointer; }
@@ -239,7 +238,6 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
   .erow { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 44px; }
   .erow .m-in { grid-column: 1 / 3; }
   .erow .ex-in { grid-column: 1 / 3; }
-  .top.big h1 { font-size: 26px; }
   .cell { min-height: 80px; font-size: 14px; }
   .rate button { font-size: 14px; }
 }
@@ -273,7 +271,7 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
 .study > .tools { margin-bottom: 12px; }
 
 /* ---------- polish ---------- */
-.top h1 small { display: block; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; line-height: 1.2; }
+.top h1 small { font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; line-height: 1.2; }
 .no-tone :is(.t1, .t2, .t3, .t4, .t5):not(.tone-btn):not(.keep-tone *) { color: inherit; }
 .no-tone .legend { display: none; }
 .face .hzs { font-size: 26px; font-family: var(--hz); color: var(--ink); line-height: 1.2; }
@@ -296,7 +294,7 @@ details[open] > summary::after { transform: rotate(-135deg); }
 .ex .w:hover, .ex .w.on { background: var(--gold-bg); border-bottom-color: var(--gold); }
 .wpop { position: fixed; z-index: 50; max-width: min(320px, calc(100vw - 16px)); background: var(--surface); color: var(--ink); border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 14px; box-shadow: 0 8px 28px rgba(0,0,0,.18); text-align: left; }
 .wpop .wh { font-size: 26px; line-height: 1.2; }
-.wpop .wl { font-size: 15px; margin-top: 4px; }
+.wpop .wl { display: flex; align-items: center; gap: 2px; margin: 4px 0 0 -10px; font-size: 15px; line-height: 1.35; }
 
 /* Hanzi stand on their own: no 田字格 box except where you write (Tulis) */
 .tzg:not(.writer):not(.sm) { border: 0; background: none; aspect-ratio: auto; }
@@ -355,10 +353,9 @@ kbd { font: 600 13px/1 "Noto Sans", system-ui, sans-serif; background: var(--sur
 .meter .mh span { color: var(--mute); font-variant-numeric: tabular-nums; }
 .meter .bar-p { height: 10px; }
 .meter small { font-size: 13px; }
-a.btn:not(.primary):not(.danger):not(.review-cta) { color: var(--ink); }
+a.btn:not(.primary):not(.danger) { color: var(--ink); }
 
 /* ---------- polish pass 2 ---------- */
-.top.big h1 { font-size: clamp(22px, 6.4vw, 30px); white-space: nowrap; }
 input[type=search], input[type=time] { width: 100%; font-size: 16px; padding: 11px 12px; min-height: 46px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg); }
 input[type=search]:focus-visible, input[type=time]:focus-visible { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); }
 .page > .help { margin: 8px 0 14px; }
@@ -380,10 +377,6 @@ input[type=search]:focus-visible, input[type=time]:focus-visible { outline: 2px 
 .legend2 { display: flex; gap: 14px; font-size: 13px; color: var(--mute); flex-wrap: wrap; }
 .legend2 i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; background: var(--ok); }
 .legend2 i.add { background: color-mix(in srgb, var(--ok) 30%, var(--surface-2)); }
-/* Home: the icons sit on the first line, the title gets the full width below them. */
-.top.big .bar { flex-wrap: wrap; row-gap: 0; }
-.top.big .bar > .icon:first-of-type { margin-left: auto; }
-.top.big h1 { order: 2; flex-basis: 100%; white-space: normal; font-size: clamp(26px, 7.5vw, 32px); padding-left: 0; }
 
 /* Bacaan */
 .homelinks { display: grid; gap: 10px; margin-top: 14px; }
@@ -409,9 +402,15 @@ a.chip { text-decoration: none; color: var(--ink); }
 .rhelp summary { font-weight: 700; font-size: 15px; color: var(--mute); padding: 4px 0; }
 .rhelp p { margin: 6px 0 0; font-size: 14px; }
 .tag.ok { background: var(--ok-bg); color: var(--ok); }
-.read > .tools { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+.read > .tools { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+.read > .tools .chip { justify-content: center; }
+.read > .tools .chip:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (min-width: 620px) { .read > .tools { display: flex; } }
 .rtext { font-size: 24px; line-height: 1.9; }
-.rtext .rp { margin: 0 0 20px; }
+/* Paragraphs below the screen are laid out only when scrolled near (a long HSK 6 text took over a second on a slow
+   phone); app.js gives each its stand-in height. The padding keeps the mark and focus ring of a word at the edge whole. */
+.rtext .rp { margin: -6px -6px 14px; padding: 6px; content-visibility: auto; }
+.read .terms > li { content-visibility: auto; contain-intrinsic-size: 52.5px; contain-intrinsic-size: auto 52.5px; }
 .rtext .wg { white-space: nowrap; }
 .rtext .rp + .rtr { margin-top: 0; }
 .rtext .w { font: inherit; background: none; border: 0; padding: 0 1px; margin: 0; border-radius: 6px; cursor: pointer; color: inherit; line-height: inherit; }
@@ -454,14 +453,6 @@ a.chip { text-decoration: none; color: var(--ink); }
 .btn.recording { border-color: var(--bad); color: var(--bad); animation: rec-pulse 1.2s ease-in-out infinite; }
 @keyframes rec-pulse { 50% { background: var(--bad-bg); } }
 @media (prefers-reduced-motion: reduce) { .btn.recording { animation: none; background: var(--bad-bg); } }
-
-/* target harian */
-.goal { display: flex; align-items: center; gap: 12px; margin-top: 10px; padding: 8px 12px; border-radius: 12px; background: rgba(255, 255, 255, .13); color: inherit; text-decoration: none; }
-.goal svg { width: 40px; height: 40px; flex: none; transform: rotate(-90deg); }
-.goal circle { fill: none; stroke: rgba(255, 255, 255, .3); stroke-width: 5; }
-.goal circle.fill { stroke: #fff; stroke-linecap: round; }
-.goal b { display: block; font-size: 15px; }
-.goal small { font-size: 13px; }
 
 /* simulasi ujian HSK 3.0 */
 .mockcta { display: flex; align-items: center; gap: 12px; padding: 16px; margin-bottom: 10px; border-radius: 16px; background: var(--red); color: #fff; text-decoration: none; }
@@ -583,18 +574,16 @@ h2.sec a { margin-left: auto; font-size: 14px; font-weight: 700; color: var(--ac
 .tile.row.lib:hover { border-color: var(--line); }
 .btn.sm { min-height: 44px; padding: 6px 12px; font-size: 14px; }
 .btn.sm svg { width: 18px; height: 18px; }
-.folders { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); gap: 10px; }
 .folder { display: flex; gap: 10px; align-items: center; padding: 12px; border: 1.5px solid var(--line); border-radius: 14px; color: inherit; text-decoration: none; background: var(--bg); }
 .folder:hover { border-color: var(--red); }
 .folder b, .libgroup summary b, .libgroup summary h2 { display: block; font-size: 16px; font-weight: 700; }
 .folder small, .libgroup summary small { display: block; font-size: 13px; color: var(--mute); font-weight: 500; }
-.folder .tag { margin: 4px 0 0; }
 .fmark { width: 40px; height: 40px; flex: none; border-radius: 10px; background: var(--red); color: #fff; display: grid; place-items: center; font-family: var(--hz); font-size: 22px; font-weight: 700; }
 .libgroup summary { gap: 12px; padding: 6px 0; }
 .libgroup .help { margin: 4px 0 10px; }
-.folder, .tile.row { touch-action: manipulation; transition: transform .12s ease, border-color .15s; }
-.folder:active { transform: scale(.97); }
-@media (prefers-reduced-motion: reduce) { .folder, .tile.row { transition: none; } .folder:active { transform: none; } }
+.folder, .tile.row, .fact, .daycard, .xtile, .steps a, .steps i { touch-action: manipulation; transition: transform .12s ease, border-color .15s; }
+.folder:active, .fact:active, .daycard:active, .xtile:active, .steps a:active i { transform: scale(.97); }
+@media (prefers-reduced-motion: reduce) { .folder, .tile.row, .fact, .daycard, .xtile, .steps i { transition: none; } .folder:active, .fact:active, .daycard:active, .xtile:active, .steps a:active i { transform: none; } }
 .tools.levels.tabs { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 0 -16px 14px; padding: 0 16px 2px; }
 .tools.levels.tabs::-webkit-scrollbar { display: none; }
 .tools.levels.tabs .chip { flex: none; }
@@ -649,7 +638,7 @@ details.set-row > p { margin: 0 0 14px; font-size: 14px; }
 
 /* Listening: story player and "Arti kalimat" */
 .listen { display: flex; flex-direction: column; gap: 14px; }
-.lplayer { position: sticky; top: calc(66px + var(--top)); z-index: 3; background: var(--surface); border-radius: 18px; padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 6px 16px -10px rgba(0, 0, 0, .25); }
+.lplayer { position: sticky; top: var(--head, calc(66px + var(--top))); z-index: 3; background: var(--surface); border-radius: 18px; padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 6px 16px -10px rgba(0, 0, 0, .25); }
 .lmeta { display: flex; justify-content: space-between; gap: 8px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .lmeta .muted { font-size: 13px; font-weight: 500; }
 @media (pointer: coarse) { .lmeta .muted { display: none; } }
@@ -713,41 +702,87 @@ mark.gk { background: var(--gold-bg); color: inherit; border-radius: 6px; box-sh
 :root[data-theme=dark] { --key: #2e2623; --page: #100c0b; --shadow: 0 1px 2px rgba(0, 0, 0, .4); }
 html, body { background: var(--page); }
 
-.top { background: var(--page); color: var(--ink); border-bottom: 1px solid transparent; }
-.top.scrolled, .top:not(.big) { border-bottom-color: var(--line); }
+.top { background: var(--page); color: var(--ink); border-bottom: 1px solid var(--line); }
 .top h1 small { color: var(--mute); }
 .icon:hover { background: var(--surface-2); }
 .top .icon { color: var(--ink); }
-.top.big .bar > .icon:first-of-type { margin-left: auto; }
-.top.big h1 { color: var(--ink); }
 
-/* Home */
+/* Beranda: Hong Hong greets beside the two tools, then the search, the chapter to go on with, two numbers, the
+   week, and the sets used last. Its header scrolls away. */
+.top.home { position: relative; padding: calc(14px + var(--top)) max(16px, calc((100vw - 720px) / 2 + 16px)) 0; border-bottom: 0; }
+.home .bar { align-items: flex-end; gap: 0; }
+.home .icon { align-self: flex-start; }
+.home .icon:last-child { margin-right: -8px; }
 .searchbar { display: flex; align-items: center; gap: 10px; margin-top: 10px; min-height: 48px; padding: 0 16px; border-radius: 99px; background: var(--bg); box-shadow: var(--shadow); border: 1px solid var(--line); color: var(--mute); text-decoration: none; font-weight: 500; }
 .searchbar svg { width: 20px; height: 20px; flex: none; }
-.daycard { background: var(--bg); border-radius: 18px; padding: 14px; box-shadow: var(--shadow); border: 1px solid var(--line); }
-.today { margin-top: 0; }
-.today div { background: var(--surface); }
-.today b small { font-size: 14px; color: var(--mute); }
-.today span { color: var(--mute); }
-.goal { background: var(--surface); color: inherit; }
-.goal circle { stroke: var(--surface-2); }
-.goal circle.fill { stroke: var(--red); }
-.review-cta { background: var(--red); color: #fff; border-color: var(--red); margin-top: 12px; }
+.pathcard, .fact, .daycard, .week, .setbox { border: 1px solid var(--line); border-radius: 18px; background: var(--bg); box-shadow: var(--shadow); }
+.kick { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font-size: 14px; font-weight: 600; color: var(--mute); }
+.kick a, h2.sec a { flex: none; margin: -12px 0; padding: 12px 0; font-size: 14px; font-weight: 700; color: var(--accent); text-decoration: none; }
+
+/* The chapter to go on with. While its lessons are being loaded it keeps its place, empty. */
+.pathcard { padding: 16px; border-radius: 20px; }
+.pathcard[aria-busy=true] > * { visibility: hidden; }
+.pathcard h2 { font-size: 24px; line-height: 1.25; font-weight: 800; text-wrap: balance; }
+.pathcard .btn { min-height: 54px; border-radius: 14px; font-size: 17px; }
+.pathcard h2 + .btn { margin-top: 14px; }
+.steps { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 18px -6px; padding: 0; }
+.steps li { position: relative; }
+.steps li > * { display: grid; justify-items: center; gap: 7px; font-size: 13px; line-height: 1.25; text-align: center; text-decoration: none; color: var(--mute); }
+.steps i { position: relative; width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: var(--surface-2); }
+.steps svg { width: 22px; height: 22px; }
+.steps .ok i { border: 2px solid var(--ok); background: var(--ok-bg); color: var(--ok); }
+.steps .ok svg { stroke-width: 2.8; }
+.steps .now a { color: var(--ink); font-weight: 700; }
+.steps .now i { background: var(--red); color: #fff; box-shadow: 0 0 0 4px var(--bad-bg); }
+.steps li + li::before { content: ""; position: absolute; top: 22px; right: calc(50% + 28px); left: calc(-50% + 28px); height: 4px; border-radius: 2px; background: var(--surface-2); }
+.steps .ok + li::before { background: var(--ok); }
+@media (max-width: 379px) { .steps i { width: 44px; height: 44px; } .steps li + li::before { top: 20px; right: calc(50% + 25px); left: calc(-50% + 25px); } }
+/* The step to go on with sends out two rings; one finished since the last look gets its tick, and the line runs on to the next. */
+.steps .now i::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; border: 2px solid var(--accent); border-radius: 50%; opacity: 0; animation: ring 1.1s ease-out .5s 2; }
+.steps .new i, .days .new i { animation: tick .34s cubic-bezier(.34, 1.45, .5, 1) .25s backwards; }
+.steps .new + li::before { transform-origin: 0 50%; animation: run-x .3s ease-in-out .5s backwards; }
+@keyframes run-x { from { transform: scaleX(0); } }
+
+/* Two numbers that lead to what they count */
+.duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+.fact { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 12px 13px 16px; color: inherit; text-decoration: none; }
+.fact b { display: inline-block; font-size: 28px; line-height: 1.2; font-weight: 800; font-variant-numeric: tabular-nums; }
+.fact i { font-size: 14px; font-style: normal; font-weight: 600; color: var(--mute); white-space: nowrap; }
+.fact small { display: block; font-size: 14px; line-height: 1.4; color: var(--mute); }
+.fact svg { width: 20px; height: 20px; flex: none; color: var(--mute); }
+.fact.salah b { color: var(--accent); }
+
+/* The days in a row, with this week (Beranda) or the last seven days (the first result of a day) */
+.daycard, .week { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 14px; padding: 12px 12px 12px 16px; color: inherit; text-decoration: none; }
+.daycard { margin-top: 12px; }
+.week { margin: 0 0 14px; }
+.daycard p, .week p { font-size: 13px; line-height: 1.25; color: var(--mute); text-align: center; }
+.daycard b, .week b { display: block; font-size: 28px; line-height: 1.15; font-weight: 800; color: var(--gold-ink); font-variant-numeric: tabular-nums; }
+.days { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.days li { display: grid; justify-items: center; gap: 5px; font-size: 12px; line-height: 1.4; color: var(--mute); }
+.days i { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: var(--surface-2); }
+.days svg { width: 14px; height: 14px; stroke-width: 3; }
+.days .ok i { background: var(--gold); color: var(--bg); }
+.days .now { color: var(--ink); font-weight: 700; }
+.days .now:not(.ok) i { background: none; }
+.days .now:not(.ok) svg { width: 26px; height: 26px; transform: rotate(-90deg); }
+.days circle { fill: none; stroke: var(--surface-2); stroke-width: 3.5; }
+.days .fill { stroke: var(--gold); stroke-linecap: round; }
+.goal { display: block; margin-top: 6px; font-size: 13px; line-height: 1.4; color: var(--mute); text-align: center; }
+
+/* The sets used last, as rows in one box */
 h2.sec { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-size: 18px; font-weight: 800; margin: 24px 0 10px; }
-h2.sec a { font-size: 14px; font-weight: 700; color: var(--accent); text-decoration: none; }
-.hscroll { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -16px; padding: 2px 16px 10px; scrollbar-width: none; }
-.hscroll::-webkit-scrollbar { display: none; }
-.tile.dcard { flex: none; width: min(72vw, 260px); scroll-snap-align: start; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 14px; border: 1px solid var(--line); box-shadow: var(--shadow); }
-.tile.dcard .mini { width: 40px; height: 40px; border-radius: 10px; background: var(--surface); display: grid; place-items: center; font-family: var(--hz); font-weight: 500; font-size: 24px; line-height: 1; margin-bottom: 6px; }
-.tile.dcard h3 { font-size: 16px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.6em; }
-.tile.dcard .bar-p { width: 100%; height: 5px; margin: 6px 0 2px; }
-.tile.dcard .due { color: var(--accent); }
-.folders .folder, .tile.row, .rcard, .mode, .opt, .xtile { border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--bg); }
-.xgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-.xtile { display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 16px; color: inherit; text-decoration: none; }
-.xtile svg { width: 24px; height: 24px; color: var(--accent); }
-.xtile b { display: block; font-size: 15px; }
-.xtile small { display: block; font-size: 13px; color: var(--mute); line-height: 1.35; }
+.tile.row, .rcard, .mode, .opt, .xtile { border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--bg); }
+.tile.row > .due { min-width: 34px; height: 28px; padding: 0 8px; display: grid; place-items: center; border-radius: 14px; background: var(--bad-bg); color: var(--accent); font-size: 14px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.setbox { overflow: hidden; }
+.setbox .tile.row { gap: 14px; min-height: 76px; padding: 10px 16px; border: 0; border-radius: 0; box-shadow: none; }
+.setbox .tile.row + .tile.row { border-top: 1px solid var(--line); }
+.setbox .tile.row:active { transform: none; background: var(--surface); }
+.setbox .tile.row:focus-visible { outline-offset: -3px; }
+.setbox .bar-p { height: 5px; margin-top: 7px; }
+.xgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.xtile { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 8px 16px; border-radius: 16px; color: inherit; text-decoration: none; font-weight: 700; }
+.xtile svg { width: 24px; height: 24px; flex: none; color: var(--accent); }
 
 /* Bottom tab bar */
 .tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 7; display: grid; grid-template-columns: repeat(5, 1fr); align-items: end; padding: 6px max(8px, calc((100vw - 720px) / 2)) calc(6px + var(--bottom)); background: var(--bg); border-top: 1px solid var(--line); }
@@ -795,10 +830,9 @@ body.tabs .fab:not(.tabfab) { bottom: calc(84px + var(--bottom)); }
 .mode { display: grid; grid-template-columns: 22px minmax(0, 1fr); align-items: start; align-content: start; column-gap: 10px; row-gap: 2px; }
 .mode svg { grid-row: span 2; margin-top: 1px; }
 .mode small { padding-left: 0; flex-basis: auto; }
-.top:not(.big) .bar > h1:first-child { padding-left: 4px; }
 /* The flashcard fills the screen, with its buttons close to the thumb (as in Quizlet). The next card lies under it,
    and Hong Hong looks over its edge where the screen is high enough. */
-body.study .page.cards { display: flex; flex-direction: column; min-height: calc(100vh - 66px - var(--top)); min-height: calc(100dvh - 66px - var(--top)); padding-bottom: calc(4px + var(--bottom)); }
+body.study .page.cards { display: flex; flex-direction: column; min-height: calc(100vh - var(--head, 66px)); min-height: calc(100dvh - var(--head, 66px)); padding-bottom: calc(4px + var(--bottom)); }
 .page.cards > #stage { flex: 1; }
 .deck { flex: 1; position: relative; z-index: 0; display: flex; margin-bottom: 9px; }
 .deck > .card-wrap { flex: 1; position: relative; z-index: 2; display: flex; }
@@ -814,7 +848,8 @@ body.study .page.cards { display: flex; flex-direction: column; min-height: calc
    ✕ to close, the answer feedback as a sheet at the bottom of the screen, the sorting and rating
    buttons kept within thumb reach, and a result card that stands out. */
 body.study .top h1 { text-align: center; padding-right: 44px; }
-body.study .toast { bottom: auto; top: calc(74px + var(--top)); --from: -14px; } /* from above: the answer and the buttons are at the bottom */
+/* A notice lies over the title for a moment: ✕, the progress and the question stay in sight, and the buttons at the bottom too. */
+body.study .toast { top: calc(5px + var(--top)); bottom: auto; left: calc(50% + 26px); width: min(calc(100vw - 68px), 520px); min-height: 50px; padding: 5px 14px; display: grid; align-items: center; font-size: 14px; line-height: 1.35; --from: -14px; }
 body.study .top h1 small { text-align: center; }
 body.study .page { padding-bottom: calc(220px + var(--bottom)); }
 body.study #fb:not(:empty) { position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; max-height: 62vh; overflow: auto; padding: 14px max(16px, calc((100vw - 720px) / 2 + 16px)) calc(14px + var(--bottom)); background: var(--bg); border-top: 1px solid var(--line); border-radius: 20px 20px 0 0; box-shadow: 0 40px 0 var(--bg), 0 -6px 24px rgba(0, 0, 0, .12); }
@@ -848,13 +883,7 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .wopt > svg { width: 20px; height: 20px; color: var(--mute); }
 .empty.card { min-height: 0; background: var(--bg); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); }
 
-/* Kata sering salah */
-.hardrow { display: grid; grid-template-columns: 40px minmax(0, 1fr) 20px; gap: 12px; align-items: center; margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: var(--bad-bg); color: inherit; text-decoration: none; }
-.hardrow b { display: block; font-size: 15px; }
-.hardrow small { display: block; font-size: 13px; color: var(--mute); }
-.hardrow > svg { width: 20px; height: 20px; color: var(--mute); }
-.hardrow .fmark { background: var(--bad); }
-/* Android: a newer APK is out (Beranda, under today's card). */
+/* Android: a newer APK is out (Beranda, under the chapter). */
 .updcard { display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 8px 4px 8px 16px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); }
 .updcard .txt { flex: 1; display: flex; flex-direction: column; }
 .updcard b { font-size: 15px; font-weight: 700; }
@@ -865,10 +894,8 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 #upd-act:empty { display: none; }
 .hardmeta { font-size: 13px !important; margin-top: 2px; }
 
-/* Home fixes: the tall home header scrolls away (only the plain headers stay on top), and sideways
-   rows snap with the page margin kept, so the first card does not touch the screen edge. */
-.top.big { position: relative; }
-.hscroll, .preview { scroll-padding-inline: 16px; }
+/* Sideways rows snap with the page margin kept, so the first card does not touch the screen edge. */
+.preview { scroll-padding-inline: 16px; }
 
 /* Colour harmony: red is kept for the one primary button on a screen and the
    active tab. Banners and folder marks are neutral with a red icon, and dark
@@ -878,7 +905,6 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .mockcta > svg:last-child { width: 20px; height: 20px; color: var(--mute); }
 .mockcta small { color: var(--mute); }
 .fmark { background: var(--surface-2); color: var(--ink); }
-.hardrow .fmark { color: var(--bg); }
 .tag.due { background: var(--bad-bg); color: var(--accent); }
 .tabbar .fab.tabfab { background: var(--ink); color: var(--bg); box-shadow: 0 4px 12px rgba(0, 0, 0, .18); }
 :root { --on-tone: #fff; }
@@ -932,7 +958,7 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .seg button { flex: 1; border: 0; background: none; font: inherit; color: var(--mute); min-height: 44px; padding: 6px 8px; border-radius: 9px; font-size: 14px; font-weight: 700; cursor: pointer; transition: background .15s, color .15s; }
 .seg button[aria-selected=true] { background: var(--ink); color: var(--bg); }
 .seg button:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
-.wtabs { position: sticky; top: 0; z-index: 4; box-shadow: 0 0 0 8px var(--page, var(--bg)), 0 14px 12px -10px rgba(0, 0, 0, .3); }
+.wtabs { position: sticky; top: calc(var(--head, 66px) + 8px); /* the ring of 8px hides what scrolls by */ z-index: 4; box-shadow: 0 0 0 8px var(--page, var(--bg)), 0 14px 12px -10px rgba(0, 0, 0, .3); }
 .senses { align-self: stretch; text-align: left; display: flex; flex-direction: column; gap: 4px; }
 .senses .wl { justify-content: flex-start; }
 .senses ol { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 4px; }
@@ -956,6 +982,10 @@ dialog.setpick { width: min(420px, calc(100vw - 24px)); }
 .wrow .m.clamp { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 /* The meaning a word was found by, when its row does not show it. */
 .wrow .also { font-size: 14px; color: var(--mute); }
+/* What was typed, in the meaning. */
+.wrow .m b, .wrow .also b { color: var(--ink); font-weight: 700; }
+.cednote { align-items: center; justify-content: space-between; gap: 8px 12px; margin-top: 12px; }
+.cednote p { margin: 0; flex: 1 1 200px; }
 .near { gap: 8px; margin: 0 0 12px; }
 .near + h2.sub:not(:first-child) { margin-top: 0; }
 .plainlink { color: inherit; text-decoration: none; }
@@ -1013,9 +1043,10 @@ body.hwdock .tabbar { display: none; }
 
 /* Keyboard focus must not hide under the sticky header or the bottom bar (WCAG 2.2 focus not obscured) */
 html { scroll-padding-top: calc(80px + var(--top)); scroll-padding-bottom: calc(96px + var(--bottom)); }
-/* Reduced motion everywhere, not only on the cards */
+/* Reduced motion everywhere, not only on the cards. Animations still end (code waits for that); transitions are
+   off: a very short one makes the words in a button take their new colour a frame after the button. */
 @media (prefers-reduced-motion: reduce) {
-  *, ::before, ::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  *, ::before, ::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition: none !important; scroll-behavior: auto !important; }
 }
 
 /* Cari Kata: recently viewed words */
@@ -1026,7 +1057,7 @@ html { scroll-padding-top: calc(80px + var(--top)); scroll-padding-bottom: calc(
    about 70 ms on a slow phone). The stand-in height is above a real row's (75–100 px), so a jump
    to the end never leaves the last row under the docked pad: the page only gets shorter. */
 #res { margin-top: 14px; }
-#res .terms > li { content-visibility: auto; contain-intrinsic-size: auto 128px; }
+#res .terms > li { content-visibility: auto; contain-intrinsic-size: 128px; contain-intrinsic-size: auto 128px; }
 /* The hanzi that stands in the search box while it is drawn */
 .hw-c.cur { background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--accent); }
 /* Tulis: per goresan / bebas, and the free-writing pad with its keys */
@@ -1070,13 +1101,11 @@ body.study .page.wpage { padding-bottom: calc(12px + var(--bottom)); }
 .cno { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; border: 2px solid var(--line); background: var(--page); color: var(--mute); font-weight: 800; }
 .cno svg { width: 20px; height: 20px; }
 .cno.now { background: var(--red); border-color: var(--red); color: #fff; }
-/* The way in on the home page and on the page of a chapter's set */
+/* The way in on the page of a chapter's set */
 .pathrow { border: 1px solid var(--line); box-shadow: var(--shadow); margin: 12px 0; }
 .pathrow > span:nth-child(2) { flex: 1; min-width: 0; }
 .pathrow > svg { width: 20px; height: 20px; flex: none; color: var(--mute); }
 .pathrow .fmark svg { width: 22px; height: 22px; }
-.xtile.wide { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 12px; }
-.xtile.wide svg { flex: none; }
 
 /* The list of chapters: a path with a circle for each */
 .psum { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 6px; font-size: 14px; color: var(--mute); }
@@ -1180,20 +1209,10 @@ body.study #fb.still { border-top-color: transparent; border-radius: 0; box-shad
 /* A passed test: the seal 合格, "lulus", as it is put on Chinese certificates */
 .score { position: relative; }
 .seal { position: absolute; top: 16px; right: 16px; width: 58px; height: 58px; display: grid; place-items: center; border-radius: 9px; background: #c8102e; color: #fff6ea; box-shadow: inset 0 0 0 3px #c8102e, inset 0 0 0 4.5px #fff6ea; font-size: 21px; font-weight: 700; line-height: 1; letter-spacing: 1px; writing-mode: vertical-rl; transform: rotate(-9deg); }
-/* The first result of a day: the streak, and the last seven days */
-.week { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 14px; margin: 0 0 14px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg); box-shadow: var(--shadow); }
-.week p { font-size: 13px; line-height: 1.2; color: var(--mute); text-align: center; }
-.week b { display: block; font-size: 30px; line-height: 1.1; color: var(--gold-ink); font-variant-numeric: tabular-nums; }
-.week ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; }
-.week li { display: grid; justify-items: center; gap: 4px; font-size: 12px; color: var(--mute); }
-.week i { width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%; background: var(--surface-2); }
-.week .ok i { background: var(--gold); color: var(--bg); }
-.week [data-from] { color: var(--ink); font-weight: 700; }
-.week svg { width: 14px; height: 14px; }
 
 /* ---------- Hong Hong, the red panda (lib/hong.js) ----------
    The mood is data-s on the drawing. Every movement comes to an end by itself, so that nothing is painted
-   over and over while someone reads; data-k is the short sign of life in between (liveHong in app.js). */
+   over and over while someone reads; data-k is the short sign of life in between (lib/stage.js). */
 .hong { display: block; width: 100%; height: auto; overflow: visible; color: var(--mute); pointer-events: none; }
 .hong .shade { fill: #000; opacity: .16; transform-box: fill-box; transform-origin: 50% 50%; }
 .hong .hop, .hong .sq, .hong .tail, .hong .arm, .hong .ear, .hong .face { transform-box: view-box; }
@@ -1215,6 +1234,15 @@ body.study #fb.still { border-top-color: transparent; border-radius: 0; box-shad
 @keyframes hh-breath { 50% { transform: scale(1.016, .98); } }
 @keyframes hh-blink { 50% { transform: scaleY(.08); } }
 @keyframes hh-tail { 30% { transform: rotate(8deg); } 60% { transform: rotate(-2deg); } }
+
+/* Sapa (greets on Beranda): one hand is up. It waves when the screen opens, and now and then after that. */
+.hong[data-s=sapa] .m-smile { opacity: 0; }
+.hong[data-s=sapa] .m-open { opacity: 1; }
+.hong[data-s=sapa] .arm.l { transform: translate(-7px, -4px) rotate(96deg) scale(1.1); }
+.hong[data-s=sapa][data-k=hai] .arm.l { animation: hh-hai 1.3s ease-in-out; }
+.hong[data-s=sapa][data-k] .eye { animation: hh-blink .24s ease-in-out .3s; }
+.hong[data-s=sapa][data-k] .tail { animation: hh-tail 1s ease-in-out; }
+@keyframes hh-hai { 0%, 100% { transform: translate(-7px, -4px) rotate(96deg) scale(1.1); } 20%, 58% { transform: translate(-7px, -4px) rotate(72deg) scale(1.1); } 39%, 78% { transform: translate(-7px, -4px) rotate(106deg) scale(1.1); } }
 
 /* Senang (right) and selesai (done): the arms go up; one hop, or a dance of a few seconds */
 .hong[data-s=senang] .e-open, .hong[data-s=senang] .m-smile, .hong[data-s=selesai] .e-open, .hong[data-s=selesai] .m-smile { opacity: 0; }
@@ -1255,6 +1283,10 @@ body.study #fb.still { border-top-color: transparent; border-radius: 0; box-shad
 .hong[data-s=bicara] .m-smile { opacity: 0; }
 .hong[data-s=bicara] .m-open { opacity: 1; animation: hh-talk .26s ease-in-out 23 alternate; }
 .hong[data-s=bicara] .arm.r { animation: hh-wave .36s ease-in-out 16 alternate; }
+/* On Beranda it is the hand that was up already. */
+.hello .hong[data-s=bicara] .arm.r { animation: none; }
+.hello .hong[data-s=bicara] .arm.l { animation: hh-wave-l .36s ease-in-out 16 alternate; }
+@keyframes hh-wave-l { from { transform: translate(-7px, -4px) rotate(72deg) scale(1.1); } to { transform: translate(-7px, -4px) rotate(106deg) scale(1.1); } }
 @keyframes hh-talk { from { transform: scale(.72, .3); } to { transform: none; } }
 @keyframes hh-wave { from { transform: translate(8px, -6px) rotate(-84deg) scale(1.1); } to { transform: translate(8px, -6px) rotate(-118deg) scale(1.1); } }
 
@@ -1281,8 +1313,12 @@ body.study #fb.still { border-top-color: transparent; border-radius: 0; box-shad
 .figure.cheer { width: 132px; margin: 6px 0 2px; }
 .score.small .cheer { width: 88px; }
 .welcome .figure.big { width: 148px; margin: 0 0 -4px -14px; }
-.hello { display: flex; align-items: center; gap: 4px; width: 100%; margin: -4px 0 -7px; padding: 0 0 0 6px; border: 0; background: none; color: inherit; text-align: left; cursor: pointer; }
-.hello .figure { flex: none; width: 92px; }
+.hello { display: flex; align-items: flex-end; gap: 8px; min-width: 0; margin: 0 auto 0 0; padding: 0; border: 0; background: none; color: inherit; text-align: left; cursor: pointer; }
+.hello .figure { flex: none; width: 100px; margin: 0 0 -5px -12px; }
+.hello .bubble { margin-bottom: 12px; padding: 8px 16px 9px; }
+.hello b { display: block; font-size: 23px; line-height: 1.3; font-weight: 500; }
+.hello small { display: block; font-size: 14px; line-height: 1.35; color: var(--mute); }
+.hello small:first-child { font-size: 13px; line-height: 1.25; }
 .bubble { position: relative; max-width: 100%; padding: 8px 14px 9px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); box-shadow: var(--shadow); }
 .bubble::before { content: ""; position: absolute; left: -6px; top: 50%; width: 10px; height: 10px; margin-top: -5px; border: solid var(--line); border-width: 0 0 1px 1px; background: var(--bg); transform: rotate(45deg); }
 .bubble b { display: block; font-size: 20px; line-height: 1.3; }

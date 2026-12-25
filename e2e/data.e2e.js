@@ -213,7 +213,10 @@ test('leaving: a draft saved later, or an open editor, does not undo what anothe
   await go(phone, `#edit/${id}`);
   await phone.locator('.erow').nth(1).locator('[data-f=m]').fill('anjing kecil');
   await hide(phone);
-  await phone.goto(URL); await phone.reload(); await phone.waitForSelector('.tile');
+  // Opened again it syncs by itself a moment later. The laptop's part comes after that, not in the middle of it.
+  await phone.goto(`${URL}manifest.webmanifest`); const closed = Date.now();
+  await phone.goto(URL); await phone.waitForSelector('.tile');
+  await phone.waitForFunction(([k, t]) => JSON.parse(localStorage.getItem(k)).sync.last > t, [KEY, closed]);
   // Laptop meanwhile: another name, the other word put right, a new card.
   await go(laptop, `#edit/${id}`);
   await laptop.fill('#title', 'Hewan rumah');

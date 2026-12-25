@@ -88,9 +88,10 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     const x = chapter('hsk1-03');
     const { page, errors } = await open();
     await stubSpeech(page); await fakeEar(page);
-    // Without a set of HSK 1 the way in is under Jelajahi.
-    assert.equal(await page.locator('#pathrow').count(), 0);
-    await page.locator('a.xtile[href="#bab/1"]').click();
+    // Whoever has not begun is shown the first chapter.
+    await textIs(page, '#pathcard', /HSK 1 · Bab 1 dari 19\s+Semua bab\s+Salam & Ungkapan[^]*Mulai: Kata baru/);
+    assert.equal(await primary(page).count(), 1);
+    await page.locator('#pathcard a[href="#bab/1"]').click();
     await page.waitForSelector('.path');
     assert.equal(await page.locator('.path > li').count(), HSK1.length);
     assert.match(await page.locator('.psum').innerText(), /0 dari 19 bab selesai/);
@@ -125,6 +126,9 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     await page.waitForSelector('.psteps');
     assert.match(await page.locator('.psteps li').first().innerText(), /Kata baru[^]*Selesai/);
     assert.match(await primary(page).innerText(), /Lanjutkan: Cerita/);
+    await go(page, '#');
+    await textIs(page, '#pathcard', /Bab 3 dari 19[^]*Lanjut: Cerita/);
+    assert.equal(await page.locator('.steps .new').count(), 0, 'the first look at this chapter');
     await primary(page).click();
     await page.waitForSelector('#tale');
     assert.equal(await page.locator('#tale .line').count(), 1, 'line by line');
@@ -154,7 +158,14 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     assert.equal(S.path['hsk1-03'].g, 1);
     assert.ok(x.ch.g.every((g) => S.grams[g.p].at), 'the patterns count as opened in Tata bahasa');
 
-    await page.locator('#go').click();
+    // By way of Beranda: what was finished since gets its tick there, once, and the button leads on.
+    await go(page, '#');
+    await textIs(page, '#pathcard', /Lanjut: Kalimat/);
+    assert.deepEqual(await page.locator('.steps .new a').evaluateAll((els) => els.map((e) => e.getAttribute('href'))), ['#langkah/hsk1-03-cerita', '#langkah/hsk1-03-tata']);
+    await go(page, '#bab/1'); await page.waitForSelector('.path'); await go(page, '#');
+    await textIs(page, '#pathcard', /Lanjut: Kalimat/);
+    assert.equal(await page.locator('.steps .new').count(), 0, 'only once');
+    await primary(page).click();
     await page.waitForSelector('.bank');
     let hard = null;
     seen = await play(page, x, (s) => s.kind === 'susun' && !hard && (hard = s.tr));
@@ -181,10 +192,26 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     assert.match(await page.locator('.psum').innerText(), /1 dari 19 bab selesai\s+6 kata dipelajari/);
     assert.match(await page.locator('.path .cur').innerText(), /Makanan & Minuman/);
     await go(page, '#');
-    await textIs(page, '#pathrow', /Bab 4: Makanan & Minuman · Kata baru/);
-    assert.equal(await page.locator('.xtile[href="#bab/1"]').count(), 0, 'one way in, not two');
+    await textIs(page, '#pathcard', /Bab 4 dari 19[^]*Makanan & Minuman[^]*Mulai: Kata baru/);
     await go(page, '#bab/1'); await page.waitForSelector('.path .done');
     assert.equal(await page.locator('.path .done.new').count(), 0, 'only once');
+    assert.deepEqual(errors, []);
+    await page.close();
+  });
+
+  test('the end of a step: Hong Hong is as glad as the answers were good', async () => {
+    const x = chapter('hsk1-01');
+    const { page, errors } = await open();
+    await stubSpeech(page);
+    const end = async (wrong, text, mood) => {
+      await go(page, '#langkah/hsk1-01-cerita');
+      await play(page, x, wrong);
+      await textIs(page, '.score', text);
+      assert.equal(await page.locator('.score .hong').getAttribute('data-s'), mood);
+      await go(page, '#bab/hsk1-01');
+    };
+    await end((s) => s.kind === 'paham', /Cerita selesai\s+0 dari 3 soal benar/, 'salah');
+    await end(() => false, /Cerita selesai\s+Semua soal tentang cerita ini benar/, 'senang');
     assert.deepEqual(errors, []);
     await page.close();
   });
@@ -383,13 +410,21 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     assert.match(await page.locator('header.top h1').innerText(), /^HSK 2 · Bab 5/i);
     assert.equal(await page.locator('header.top a.icon').first().getAttribute('href'), '#bab/2');
     await go(page, '#');
-    await page.locator('a.xtile[href="#bab/2"]').click();
+    await textIs(page, '#pathcard', /HSK 2 · Bab 1 dari 15/);
+    await page.locator('#pathcard a[href="#bab/2"]').click();
     await textIs(page, '.psum', /15 bab/);
     // A chapter begun in a level makes that level the one to go on with.
     await go(page, '#langkah/hsk3-02-kata');
     await page.waitForSelector('#sure');
     await go(page, '#');
-    await textIs(page, '#pathrow', /HSK 3/);
+    await textIs(page, '#pathcard', /HSK 3 · Bab 1 dari 21/);
+    // One answer is enough to be asked to go on with the chapter it was given in.
+    await go(page, '#langkah/hsk3-02-kata');
+    await page.waitForSelector('#sure');
+    while (await page.locator('#sure').count()) await page.locator('#cont').click();
+    await page.locator('#stage .opt').first().click();
+    await go(page, '#'); await page.locator('#dlg-yes').click();
+    await textIs(page, '#pathcard', /HSK 3 · Bab 2 dari 21[^]*Mulai: Kata baru/);
     assert.deepEqual(errors, []);
     await page.close();
   });
@@ -399,19 +434,23 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     const [a, b] = await Promise.all([device(drive), device(drive)]);
     const old = Date.now() - 5000;
     await seed(a, (S) => { S.path = { 'hsk1-07': { w: 3, c: 1, at: old } }; });
-    await textIs(a, '#pathrow', /Bab 7: Angka, Ukuran & Kata Satuan · Tata bahasa/);
-    await a.locator('#pathrow').click();
+    await textIs(a, '#pathcard', /Bab 7 dari 19[^]*Angka, Ukuran & Kata Satuan[^]*Lanjut: Tata bahasa/);
+    assert.deepEqual(await a.locator('.steps li').evaluateAll((els) => els.map((e) => `${e.className} ${e.innerText.replace(/\s+/g, ' ').trim()}`.trim())),
+      ['ok Kata selesai', 'ok Cerita selesai', 'now Tata bahasa', 'Kalimat', 'Tes']);
+    assert.equal(await a.locator('.steps [aria-current="step"]').getAttribute('href'), '#langkah/hsk1-07-tata');
+    assert.equal(await primary(a).getAttribute('href'), '#langkah/hsk1-07-tata');
+    await a.locator('#pathcard a[href="#bab/1"]').click();
     await a.waitForSelector('.path .cur');
     assert.ok(await a.locator('.path .cur .btn').evaluate((e) => { const r = e.getBoundingClientRect(); return r.top > 0 && r.bottom < innerHeight; }), 'the list opens at that chapter');
     assert.equal(await sync(a), 'ok');
     assert.equal(await sync(b), 'ok');
     assert.deepEqual((await state(b)).path, { 'hsk1-07': { w: 3, c: 1, at: old } });
     await go(b, '#');
-    await textIs(b, '#pathrow', /Bab 7/);
+    await textIs(b, '#pathcard', /Bab 7/);
     // All of HSK 1 is finished: HSK 2 is next. After the last level there is nothing to go on with.
     const finish = (list) => seed(b, (S) => { for (const c of list) S.path[c.id] = { t: 90, d: old, at: old }; });
     await finish(HSK1);
-    await textIs(b, '#pathrow', /HSK 2\s+Bab 1: [^]*Kata baru/);
+    await textIs(b, '#pathcard', /HSK 2 · Bab 1 dari 15[^]*Mulai: Kata baru/);
     await go(b, '#bab/1');
     await textIs(b, '.psum', /19 dari 19 bab selesai/);
     assert.equal(await primary(b).count(), 0);
@@ -419,8 +458,8 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     await b.waitForSelector('.psteps');
     assert.equal(await primary(b).innerText(), 'Lanjut ke HSK 2');
     await finish(LESSONS);
-    await b.waitForFunction(() => !document.querySelector('#pathrow'));
-    assert.equal(await b.locator('a.xtile[href^="#bab/"]').count(), 1);
+    await textIs(b, '#pathcard', /^Belajar per bab\s+HSK 6 selesai\s+Semua bab$/);
+    assert.equal(await primary(b).count(), 0);
     assert.deepEqual([...a.errors, ...b.errors], []);
     await Promise.all([a.context().close(), b.context().close()]);
   });

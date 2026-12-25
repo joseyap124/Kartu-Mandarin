@@ -57,5 +57,10 @@ test('update: the web version keeps every module offline (sw.js lists what app.j
   const sw = readFileSync(new URL('../web/sw.js', import.meta.url), 'utf8');
   const imported = [...app.matchAll(/from '\.\/(lib\/[\w-]+\.js)'/g)].map((m) => m[1]);
   assert.ok(imported.includes('lib/update.js'));
-  for (const f of imported) assert.ok(sw.includes(`'${f}'`), `${f} missing from FILES in sw.js`);
+  // And what those modules import themselves.
+  for (const f of imported) {
+    assert.ok(sw.includes(`'${f}'`), `${f} missing from FILES in sw.js`);
+    for (const [, name] of readFileSync(new URL(`../web/${f}`, import.meta.url), 'utf8').matchAll(/from '\.\/([\w-]+\.js)'/g)) if (!imported.includes(`lib/${name}`)) imported.push(`lib/${name}`);
+  }
+  assert.ok(imported.includes('lib/also.js'));
 });

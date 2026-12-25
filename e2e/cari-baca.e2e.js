@@ -1,7 +1,7 @@
 // Browser tests: Cari Kata, the word page, handwriting, readings and stories.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, countIsN, visit } from './helpers.js';
+import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, countIsN, visit, landed } from './helpers.js';
 
 test('tapping a word in the example sentence shows its meaning without flipping the card', async () => {
   const { page, errors } = await open(360);
@@ -13,7 +13,7 @@ test('tapping a word in the example sentence shows its meaning without flipping 
   assert.deepEqual(await page.locator('.back .ex .w').allInnerTexts(), ['你好', '我', '是', '学生']);
   await page.locator('.back .ex .w', { hasText: '学生' }).click();
   await page.waitForSelector('#wpop');
-  assert.match(await page.locator('#wpop').innerText(), /^学生\nxuésh\S+ [^\n]*pelajar\nLihat detail kata$/);
+  assert.match(await page.locator('#wpop').innerText(), /^学生\nxuésh\S+\n[^\n]*pelajar\nLihat detail kata$/);
   assert.ok(await page.locator('#card.flip').count(), 'the card stayed on its back');
   await shot(page, '4b-word');
   await page.locator('.count').click();
@@ -139,6 +139,96 @@ test('cari kata Indonesia: the main word first, a slip of typing put right, a se
   assert.deepEqual(errors, []);
 });
 
+test('cari: the words of the sets are found while the big dictionary is still on its way; its words join in later', async () => {
+  const { page, errors } = await open();
+  let send;
+  const held = new Promise((ok) => { send = ok; });
+  await page.route('**/kamus.txt', async (r) => { await held; await r.continue(); });
+  await visit(page, '#search');
+  await page.fill('#q', 'belajar');
+  const first = () => textIs(page, '#res .terms li', /^学\s*xué/);
+  await first();
+  assert.match(await page.locator('#res').innerText(), /Kamus lengkap sedang dimuat/);
+  const before = await page.locator('#res .terms li').count();
+  // A word of the dictionary only: not there yet, and the box stays usable.
+  await page.fill('#q', '图书管理员');
+  await page.waitForFunction(() => !document.querySelector('#res .terms .h')?.innerText.startsWith('图书管理员'));
+  await page.fill('#q', 'belajar');
+  send();
+  await page.waitForFunction((n) => !/sedang dimuat/.test(document.querySelector('#res').innerText) && document.querySelectorAll('#res .terms li').length > n, before, { timeout: 20000 });
+  await first(); // the first result stays the first
+  await page.fill('#q', '图书管理员');
+  await page.waitForFunction(() => document.querySelector('#res .terms .h')?.innerText.startsWith('图书管理员'), null, { timeout: 5000 });
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+test('cari: what was typed stands out in the meaning; a dictionary that cannot be loaded says so and can be tried again', async () => {
+  const { page, errors } = await open(360);
+  let there = false;
+  await page.route('**/kamus.txt', (r) => (there ? r.continue() : r.abort()));
+  await visit(page, '#search');
+  await page.fill('#q', 'belajar');
+  await page.waitForSelector('#ced-again');
+  assert.match(await page.locator('.cednote').innerText(), /^Kamus lengkap belum bisa dimuat\. Periksa koneksi internet\./);
+  const row = (h) => page.locator('#res .terms li', { hasText: h }).first();
+  assert.deepEqual(await row('读').locator('.m b').allTextContents(), ['belajar'], '读: membaca (bersuara), belajar');
+  await noOverflow(page);
+  // The word page says the same, and does not go round for ever.
+  await visit(page, `#word/${encodeURIComponent('图书管理员')}`);
+  await page.waitForFunction(() => /Kamus lengkap belum bisa dimuat/.test(document.querySelector('.page')?.innerText || ''));
+  await visit(page, '#search');
+  await page.fill('#q', 'belajar');
+  await page.waitForSelector('#ced-again');
+  there = true;
+  await page.locator('#ced-again').click();
+  await row('修习').waitFor({ state: 'attached', timeout: 20000 }); // a row off the screen has no innerText
+  assert.equal(await page.locator('.cednote').count(), 0);
+  assert.deepEqual(await row('修习').locator('.m b').allTextContents(), ['belajar']);
+  // Found by its pinyin or hanzi: nothing to point at.
+  for (const q of ['xuexi', '学习']) {
+    await page.fill('#q', q);
+    await textIs(page, '#res .terms li', /^学习/);
+    assert.equal(await page.locator('#res .terms li').first().locator('.m b').count(), 0, q);
+  }
+  assert.deepEqual(errors.filter((e) => !/ERR_FAILED|Failed to load/.test(e)), []);
+  await page.close();
+});
+
+test('bacaan: back from a word page, a long story stands at the same word', async () => {
+  const { page, errors } = await open(420);
+  await visit(page, '#readp/b6-24');
+  await page.waitForSelector('.rtext .w');
+  const all = await page.locator('.rtext .w').count();
+  assert.ok(all > 900, 'a long story');
+  // The word in the middle of the screen, and where it stands.
+  const middle = () => page.evaluate(() => {
+    const words = [...document.querySelectorAll('.rtext .w')];
+    const k = words.findIndex((el) => { const r = el.getBoundingClientRect(); return r.top > 300 && r.bottom < 600; });
+    return { k, top: Math.round(words[k].getBoundingClientRect().top) };
+  });
+  const still = () => page.waitForFunction(() => { // two looks in a row show the same place
+    const now = `${Math.round(scrollY)} ${document.documentElement.scrollHeight}`;
+    const same = window.__was === now; window.__was = now; return same;
+  }, null, { polling: 120 });
+  await page.evaluate(() => { const r = document.querySelector('.rtext').getBoundingClientRect(); scrollTo(0, scrollY + r.top + r.height / 2 - 400); });
+  await still();
+  const was = await middle();
+  assert.ok(was.k > all / 4, 'well into the story');
+  await page.locator('.rtext .w').nth(was.k).click();
+  await page.locator('#wpop .wmore').click();
+  await page.waitForSelector('.worddet');
+  await landed(page);
+  await page.goBack();
+  await page.waitForSelector('.rtext .w');
+  await landed(page);
+  await still();
+  const now = await page.locator('.rtext .w').nth(was.k).evaluate((el) => Math.round(el.getBoundingClientRect().top));
+  assert.ok(Math.abs(now - was.top) <= 4, `word ${was.k} stood at ${was.top}, now at ${now}`);
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
 test('reading: graded text with pinyin, tap a word, translation, questions and a deck', async () => {
   const { page, errors } = await open(360);
   await page.locator('a[href="#read"]').click();
@@ -157,12 +247,19 @@ test('reading: graded text with pinyin, tap a word, translation, questions and a
   await textIs(page, '.rtr', /Nama saya Xiao Ming/);
   await page.locator('#rpy').click();
   await countIsN(page, '.rtext ruby', 0); // pinyin can be hidden
+  // Going down to the questions lays out the words above them. The answers must not move under the finger then.
+  const moved = await page.evaluate(() => new Promise((ok) => {
+    const el = document.querySelector('.rq .opt'); el.scrollIntoView({ block: 'center' });
+    const at = el.getBoundingClientRect().top;
+    setTimeout(() => ok(Math.round(el.getBoundingClientRect().top - at)), 250);
+  }));
+  assert.ok(Math.abs(moved) <= 12, `the answers moved by ${moved} px`);
   const answers = ['Dokter', 'Di Beijing', 'Empat'];
   for (const [k, a] of answers.entries()) await page.locator(`.rq[data-k="${k}"] .opt`, { hasText: a }).first().click();
   await textIs(page, '#rres', /3\/3/);
   assert.deepEqual(await page.evaluate(() => { const r = JSON.parse(localStorage.getItem('kartu-mandarin.v1')).reads['h1-01']; return [r.score, r.n]; }), [3, 3]);
   await page.locator('#rdeck').click();
-  await page.waitForFunction(() => /Bacaan: 我的家/.test(document.querySelector('h1')?.innerText), null, { timeout: 3000 });
+  await page.waitForFunction(() => /^Bacaan\s+我的家$/i.test(document.querySelector('h1')?.innerText), null, { timeout: 3000 });
   assert.ok(await page.locator('.terms li').count() > 5);
   assert.deepEqual(errors, []);
 });
@@ -442,8 +539,8 @@ test('dikte dan simulasi: hanzi answers can be written on the same pad as Cari',
   };
   await page.goto(`${URL}#dikte/1`);
   await page.locator('#ans').first().waitFor({ state: 'attached' });
-  await page.locator('#dmode').click(); // Jawab: tulis hanzi
-  await page.locator('#dmode[aria-pressed="true"]').first().waitFor({ state: 'attached' });
+  await page.locator('#dmode').click();
+  await textIs(page, '#dmode', /Jawab: tulis hanzi/);
   assert.equal(await page.locator('#hw-toggle').getAttribute('aria-expanded'), 'false', 'with a mouse the keyboard comes first');
   const han = await page.evaluate(async () => {
     const all = await (await fetch('readings.json')).json();

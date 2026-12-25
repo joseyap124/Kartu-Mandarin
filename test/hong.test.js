@@ -21,6 +21,7 @@ test('Hong Hong: a drawing of its own for each place, silent for a screen reader
   assert.equal(ids(a).filter((x) => ids(b).includes(x)).length, 0, 'two on one page do not share a gradient');
   assert.match(a, /data-s="diam"/); assert.match(b, /class="hong x" data-s="senang"/);
   assert.match(hong('marah'), /data-s="diam"/, 'an unknown mood stands still');
+  assert.match(hong('sapa'), /data-s="sapa" data-k="hai"/, 'who greets waves at once'); assert.doesNotMatch(a, /data-k/);
 });
 
 test('Hong Hong: every mood has a face, and every movement comes to an end', () => {
@@ -35,13 +36,13 @@ test('Hong Hong: every mood has a face, and every movement comes to an end', () 
 test('Hong Hong greets by the time of day and by what was learned today', () => {
   const at = (h, g) => greeting(h, g).zh;
   assert.deepEqual([3, 4, 10, 11, 12, 13, 17, 18, 23].map((h) => at(h)), ['晚上好！', '早上好！', '早上好！', '中午好！', '中午好！', '下午好！', '下午好！', '晚上好！', '晚上好！']);
-  assert.equal(greeting(14).id, 'selamat siang!'); assert.equal(greeting(15).id, 'selamat sore!');
+  assert.equal(greeting(14).id, 'Selamat siang!'); assert.equal(greeting(15).id, 'Selamat sore!');
   assert.equal(at(8, { goal: 20, done: 0 }), '早上好！');
   assert.equal(at(8, { goal: 20, done: 5 }), '加油！');
   assert.equal(at(8, { goal: 20, done: 20 }), '太棒了！');
   assert.equal(at(8, { goal: 0, done: 50 }), '早上好！', 'without a goal there is nothing to reach');
   for (let h = 0; h < 24; h++) for (const g of [{}, { goal: 5, done: 1 }, { goal: 5, done: 5 }]) assert.match(greeting(h, g).py, /^[a-zāáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜ ]+$/);
-  assert.deepEqual([0, 49, 50, 79, 80, 100].map(moodOf), ['bicara', 'bicara', 'senang', 'senang', 'selesai', 'selesai']);
+  assert.deepEqual([0, 19, 20, 49, 50, 79, 80, 100].map(moodOf), ['salah', 'salah', 'bicara', 'bicara', 'senang', 'senang', 'selesai', 'selesai']);
 });
 
 test('a counting number starts and ends where it should and never goes past', () => {

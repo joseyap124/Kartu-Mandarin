@@ -3,33 +3,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { deckFromFile } from '../web/lib/sync.js';
-import { schedule } from '../web/lib/srs.js';
-import { URL, KEY, device, fakeEar, landed, seed, state, visit } from './helpers.js';
+import { URL, KEY, device, fakeEar, landed, seed, state, studied, visit } from './helpers.js';
 
-const web = new globalThis.URL('../web/', import.meta.url);
-const index = JSON.parse(fs.readFileSync(new globalThis.URL('decks/index.json', web), 'utf8'));
-const DAY = 864e5;
 const localDay = (t = new Date()) => `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
-/** Someone who has studied for a while: sets of several kinds, reviews due, words often missed, own texts. */
-function studied(S) {
-  const pick = ['hsk1-01', 'hsk1-02', 'hsk2-01', 'hsk4-01', 'lab-01', 'mesin-01', 'cy-01'];
-  const decks = index.decks.filter((e) => pick.includes(e.id)).map((e) => deckFromFile(JSON.parse(fs.readFileSync(new globalThis.URL(`decks/${e.file}`, web), 'utf8'))));
-  assert.ok(decks.length >= 4, `sets of the library: ${decks.map((d) => d.src)}`);
-  decks.forEach((d, i) => d.cards.forEach((c, j) => {
-    if (j % 3 < 2) Object.assign(c, schedule(c, 2, Date.now() - (i + 2) * DAY));
-    if (j % 5 === 0) c.miss = 3;
-    if (j === 2) c.star = true;
-    if (j % 4 === 0) c.lv = 2;
-  }));
-  S.decks = [...decks, ...S.decks];
-  const day = (n) => localDay(new Date(Date.now() - n * DAY));
-  S.log = Object.fromEntries(Array.from({ length: 25 }, (_, i) => [day(i), i === 5 ? [0, 0] : [20 + i, 10 + (i % 9)]]));
-  S.streak = { last: day(0), n: 25, best: 40 };
-  S.reads = { 'h1-01': { at: 1, score: 2, n: 3 } };
-  S.path = { 'hsk1-01': { w: 1, c: 1, g: 1, k: 1, t: 90, d: Date.now() - 3 * DAY, at: Date.now() - 3 * DAY }, 'hsk1-03': { w: 1, c: 1, at: Date.now() - DAY } };
-  S.myReads = [{ id: 'u-1', t: '我的一天', text: '我每天早上六点起床。\n我喜欢喝茶。', tr: '', at: 1 }];
-}
 /** The screens of Belajar per bab, answered without looking until each kind has been seen. */
 async function chapters(page, at, look) {
   await fakeEar(page);
@@ -165,7 +141,7 @@ test('level tabs: six fit beside each other on a common phone, and the picked on
   for (const width of [320, 360]) {
     const page = await device(null, { viewport: { width, height: 700 }, hasTouch: true, isMobile: true });
     await seed(page, studied);
-    for (const hash of ['bab/6', 'tb/6', 'latihan/6', 'simak/6', 'read/6', 'read/saya', 'bab/1']) {
+    for (const hash of ['bab/6', 'tb/6', 'latihan/6', 'simak/6', 'read/6', 'bab/1']) {
       await visit(page, hash);
       await page.waitForSelector('.tools.levels [aria-current=page]');
       if (hash.startsWith('bab')) await page.waitForSelector('.path li');
@@ -174,10 +150,67 @@ test('level tabs: six fit beside each other on a common phone, and the picked on
         return { more: el.scrollWidth - el.clientWidth, seen: b.left >= a.left && b.right <= a.right + 0.5 };
       });
       assert.ok(row.seen, `#${hash} at ${width} px`);
-      if (width === 360 && !hash.startsWith('read')) assert.equal(row.more, 0, `#${hash} does not scroll sideways`);
+      if (width === 360) assert.equal(row.more, 0, `#${hash} does not scroll sideways`);
     }
     await page.context().close();
   }
+});
+
+test('the title of a set stands whole in the header, also the longest ones on a narrow phone', async () => {
+  const page = await device(null, { viewport: { width: 360, height: 780 }, hasTouch: true, isMobile: true });
+  const all = await page.evaluate(async () => (await (await fetch('decks/index.json')).json()).decks.map((d) => d.title));
+  const titles = [...new Set(all)].sort((x, y) => y.length - x.length).slice(0, 5);
+  await seed(page, (S) => { studied(S); titles.forEach((t, k) => { S.decks[k].title = t; }); });
+  const ids = (await state(page)).decks.map((d) => d.id); const a = ids[0];
+  const modes = ['deck', 'flash', 'learn', 'test', 'match', 'listen', 'tones', 'write', 'review'];
+  for (const [k, title] of titles.entries()) for (const mode of k ? modes.slice(0, 2) : modes) {
+    await visit(page, `#${mode}/${ids[k]}`);
+    await page.waitForSelector('.top h1 > span');
+    const h = await page.evaluate(() => { const el = document.querySelector('.top h1 > span'); return { text: el.textContent, cut: el.scrollHeight - el.clientHeight, wide: el.scrollWidth - el.clientWidth }; });
+    assert.ok(title.endsWith(h.text) && h.text.length > 10, `${title}: ${h.text}`);
+    assert.deepEqual([h.cut, h.wide], [0, 0], `#${mode}: ${title}`);
+  }
+  // What stands under the header takes its height into account: Kartu fits the screen, the player sticks right below.
+  await visit(page, `#flash/${a}`); await page.waitForSelector('.card');
+  assert.match(await page.locator('.top h1').innerText(), /^Kartu · HSK \d · Bab \d+\s/i);
+  assert.ok(await page.evaluate(() => document.documentElement.scrollHeight <= innerHeight + 1), 'Kartu does not scroll');
+  await visit(page, '#dengarp/b1-07'); await page.waitForSelector('.lplayer');
+  await page.evaluate(() => scrollTo(0, 400));
+  const gap = await page.evaluate(() => document.querySelector('.lplayer').getBoundingClientRect().top - document.querySelector('.top').getBoundingClientRect().bottom);
+  assert.ok(Math.abs(gap) < 2, `the player is ${gap} px away from the header`);
+  assert.deepEqual(page.errors, []);
+  await page.context().close();
+});
+
+test('a notice in a study mode covers neither ✕ nor the progress nor the question', async () => {
+  const page = await device(null, { viewport: { width: 360, height: 780 }, hasTouch: true, isMobile: true });
+  await seed(page, studied);
+  const id = (await state(page)).decks[1].id;
+  const covered = () => page.evaluate(() => {
+    const t = document.querySelector('#toast'); const box = t.getBoundingClientRect(); const hit = [];
+    for (const el of document.querySelectorAll('header.top .icon, .page.study *, .page.cards *')) {
+      const r = el.getBoundingClientRect();
+      if (r.width && r.height && !el.matches('#stage, .q, .card-wrap, .deck') && r.left < box.right - 1 && r.right > box.left + 1 && r.top < box.bottom - 1 && r.bottom > box.top + 1) hit.push(`${el.tagName} ${el.className} ${(el.innerText || '').slice(0, 30)}`);
+    }
+    return { shown: !t.hidden, text: t.textContent, right: box.right <= innerWidth, hit };
+  });
+  const seen = async (re) => {
+    await page.waitForFunction((src) => { const t = document.querySelector('#toast'); return !t.hidden && new RegExp(src).test(t.textContent); }, re.source);
+    await landed(page); await page.waitForTimeout(300); // it has come in
+    const now = await covered();
+    assert.deepEqual([now.shown, now.right, now.hit], [true, true, []], now.text);
+  };
+  await visit(page, '#langkah/hsk1-03-kata'); await page.waitForSelector('#stage [role=progressbar]'); await seen(/6 kata bab ini masuk ke Set saya/);
+  await visit(page, `#flash/${id}`); await page.waitForSelector('.card');
+  await page.locator('#track').click(); await seen(/Lacak kemajuan/);
+  await page.locator('#autosay').click(); await seen(/dibacakan|Suara otomatis/); await page.locator('#autosay').click(); await seen(/dibacakan|Suara otomatis/);
+  // The longest ones there are, in a mode with a bar of progress.
+  const said = fs.readFileSync(new globalThis.URL('../web/app.js', import.meta.url), 'utf8').match(/(?:toast|noVoice)\((?:[^']{0,60})'[^']+'/g).map((x) => x.match(/'([^']+)'$/)[1]);
+  const long = said.filter((x) => /suara|mikrofon/i.test(x)).sort((x, y) => y.length - x.length)[0];
+  await visit(page, `#listen/${id}`); await page.waitForSelector('.opt');
+  await page.evaluate((x) => { const t = document.querySelector('#toast'); t.textContent = x; t.hidden = false; }, long); await seen(/./);
+  assert.deepEqual(page.errors, []);
+  await page.context().close();
 });
 
 test('statistik: touching the chart, or the arrow keys, shows the numbers of a day', async () => {

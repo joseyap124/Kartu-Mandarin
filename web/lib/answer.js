@@ -1,7 +1,8 @@
 // Meanings: checking a typed one, and telling whether two words mean the same, so that a question never
 // has two right answers. Case, punctuation and notes in parentheses are ignored in a typed answer, any one
 // of the meanings separated by , ; or / is enough, and one typo is forgiven in longer words.
-import { idRoots, sharesRoot } from './search.js';
+import { ALSO } from './also.js';
+import { idRoots } from './search.js';
 
 const NOTE = /\([^)]*\)/g;
 export function normalize(s) {
@@ -60,6 +61,17 @@ export function meaningWords(words) {
 
 /** A meaning as shown, in its parts; a comma inside a note does not end one: "memperhatikan", "mengikuti (berita, akun)". */
 export const splitMeaning = (m) => String(m ?? '').split(/\s*[,;]\s*(?![^(]*\))/).map((x) => x.trim()).filter(Boolean);
+/** The same, and at a slash too, as the dictionary parts them. */
+export const partsOf = (m) => splitMeaning(m).flatMap((x) => x.split(/\/(?![^(]*\))/));
+
+/** Words that leave a meaning as it is: "jatuh sakit" is sakit, "pagi hari" is pagi, "daerah utara" is utara. */
+const LIGHT = new Set(`di ke dari pada dalam dengan untuk oleh yang akan sebagai secara si para kaum orang seseorang sesuatu suatu sebuah seorang
+sangat amat sekali saja juga pun semua banyak kali telah sudah sedang saling dapat menjadi jatuh memberi melakukan merasa tampak berada digunakan
+hal hari daerah sebelah bagian tingkat tahap kondisi jumlah permukaan warna rasa benda kaki`.split(/\s/));
+/** The words of a meaning, each with its roots; "anak-anak" counts as anak. */
+const wordsOf = (text) => [...new Set(text.replace(/(\p{L}+)-\1(?!\p{L})/gu, '$1').split(/[ -]/).filter(Boolean))]
+  .map((w) => ({ light: LIGHT.has(w), roots: new Set([w, ...(w.length >= 4 ? [...idRoots(w)].filter((r) => r.length >= 4) : [])]) }));
+const meet = (a, b) => { for (const k of a) if (b.has(k)) return true; return false; };
 
 /** The parts of a meaning with their notes, for comparing. Kept, because quizzes ask again and again. */
 const kept = new Map();
@@ -67,22 +79,42 @@ function senses(m) {
   const key = String(m ?? '');
   let list = kept.get(key);
   if (!list) {
-    list = splitMeaning(key).flatMap((x) => x.split(/\/(?![^(]*\))/)).map((x) => {
+    list = partsOf(key).map((x) => {
       const note = normalize((x.match(NOTE) || []).join(' ').replace(/[()]/g, ' '));
       const text = normalize(x);
-      return text ? { text, note, roots: /^\p{L}{4,}$/u.test(text) ? idRoots(text) : null } : { text: note, note: '', roots: null };
+      const words = wordsOf(text);
+      return { text: text || note, note: text ? note : '', words, roots: new Set(words.flatMap((w) => [...w.roots])) };
     }).filter((x) => x.text);
     kept.set(key, list);
   }
   return list;
 }
-const sameSense = (x, y) => (x.text === y.text ? !x.note || !y.note || x.note === y.note : Boolean(x.roots && y.roots && sharesRoot(x.roots, y.roots)));
+/** Whether two parts say the same: a word in common, and what only one of them has is light. */
+function sameSense(x, y) {
+  const told = x.note && y.note && x.note !== y.note; // apart by their notes: naik (ke sana), naik (ke sini)
+  if (x.text === y.text) return !told;
+  if (!meet(x.roots, y.roots)) return false;
+  if (x.words.length === 1 && y.words.length === 1) return true;
+  const covered = (a, b) => a.words.every((w) => w.light || meet(w.roots, b.roots));
+  return !told && covered(x, y) && covered(y, x);
+}
+/** The meanings on the cards: whether two words share one (看 and 见 "melihat", 病 "sakit" and 生病 "jatuh sakit"). */
+export const shareMeaning = (a, b) => senses(a.m).some((x) => senses(b.m).some((y) => sameSense(x, y)));
+
+/** What else a word can mean according to the dictionary, as far as a card of another word says so (also.js). */
+let more = null;
+function alsoMeans(h, m) {
+  if (!more) more = new Map(ALSO.split('\n').map((l) => { const at = l.indexOf(' '); return [l.slice(0, at), new Set(l.slice(at + 1).split('/'))]; }));
+  const list = more.get(h);
+  return Boolean(list) && senses(m).some((x) => list.has(x.text));
+}
 /**
- * Whether a question cannot tell two words apart: the same hanzi, or a meaning in common (看 and 见
- * "melihat", 等 "menunggu" and "tunggu"). 他 "dia (laki-laki)" and 她 "dia (perempuan)" can be told apart.
+ * Whether a question cannot tell two words apart: the same hanzi, a meaning in common, or one that also
+ * fits the other word (却 "tetapi, malah" and 然而 "namun"). 他 "dia (laki-laki)" and 她 "dia (perempuan)"
+ * can be told apart, and so can 空气 "udara" and 气温 "suhu udara".
  */
 export function alike(a, b) {
-  return a.h === b.h || senses(a.m).some((x) => senses(b.m).some((y) => sameSense(x, y)));
+  return a.h === b.h || alsoMeans(a.h, b.m) || alsoMeans(b.h, a.m) || shareMeaning(a, b);
 }
 
 const mixed = (list, rand) => list.map((x) => [rand(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);

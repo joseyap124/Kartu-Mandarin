@@ -19,7 +19,7 @@ export function stampSw(dir) {
   const sw = path.join(dir, 'sw.js');
   const files = [...fs.readFileSync(sw, 'utf8').match(/const FILES = \[([^\]]*)\]/)[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
   const hash = (f) => createHash('sha256').update(fs.readFileSync(path.join(dir, f === './' ? 'index.html' : f))).digest('base64');
-  const hashes = Object.fromEntries([...files, 'cedict.txt', 'hwr.txt'].map((f) => [f, hash(f)]));
+  const hashes = Object.fromEntries([...files, 'kamus.txt', 'hwr.txt'].map((f) => [f, hash(f)]));
   stamp(sw, 'const HASHES = {};', `const HASHES = ${JSON.stringify(hashes)};`);
   stamp(sw, "const VERSION = 'dev';", `const VERSION = '${createHash('sha256').update(JSON.stringify(hashes)).digest('hex').slice(0, 12)}';`);
 }
