@@ -11,7 +11,7 @@
 爷爷觉得很有意思：“在中国，每个_人都有姓。我姓王，叫王大山。” | Kakek merasa itu menarik: "Di Tiongkok, setiap orang punya marga. Marga saya Wang, nama lengkap saya Wang Dashan."
 奶奶是爷爷的妻子，爷爷是奶奶的丈夫。 | Nenek adalah istri kakek, kakek adalah suami nenek.
 他们有两个孩子：一个男孩儿，一个女孩儿。 | Mereka punya dua anak: seorang anak laki-laki dan seorang anak perempuan.
-那个男孩儿是小月的爸爸。 | Anak laki-laki itu adalah ayah Xiao Yue.
+那个男孩儿现在是小月的爸爸了。 | Anak laki-laki itu sekarang sudah menjadi ayah Xiao Yue.
 奶奶说：“他小时候是一个很好玩儿的小孩儿。” | Nenek berkata, "Waktu kecil dia anak yang sangat lucu."
 ! 北京 | Běijīng | Beijing
 ! 大山 | Dàshān | Dashan (nama orang)
@@ -24,7 +24,7 @@
 ! 大文 | Dà Wén | Da Wen (nama orang)
 这几天，安妮每天学习到很晚，她很累。 | Beberapa hari ini Ani belajar setiap hari sampai larut, dia sangat lelah.
 今天早上，她头疼，眼睛也不舒服。 | Pagi ini kepalanya sakit, matanya juga tidak nyaman.
-大文个子很高，安妮很快就看见了他。他问：“你身体不舒服吗？” | Da Wen tinggi badannya, jadi Ani segera melihatnya. Dia bertanya, "Kamu tidak enak badan?"
+大文个子很高，安妮一到学校就看见了他。他问：“你身体不舒服吗？” | Da Wen tinggi badannya, jadi begitu sampai di sekolah Ani langsung melihatnya. Dia bertanya, "Kamu tidak enak badan?"
 安妮说：“我头疼，手也有点儿疼。” | Ani berkata, "Kepalaku sakit, tanganku juga agak sakit."
 大文说：“学校旁边有一个药店，我们去买药吧。” | Da Wen berkata, "Di sebelah sekolah ada apotek, ayo kita beli obat."
 药店的医生说：“你要多休息，眼睛也要休息，别一直看手机。” | Dokter di apotek berkata, "Kamu harus banyak istirahat, matamu juga harus istirahat, jangan terus-menerus melihat ponsel."
@@ -56,17 +56,18 @@
 床上没有，桌子上也没有。 | Di atas tempat tidur tidak ada, di atas meja juga tidak ada.
 小月说：“你今天洗手的时候，是不是放在洗手间了？” | Xiao Yue berkata, "Waktu kamu cuci tangan tadi, apakah kamu menaruhnya di kamar mandi?"
 安妮去洗手间看了看，门后面也没有。 | Ani pergi melihat ke kamar mandi, di belakang pintu juga tidak ada.
-这时候，小月笑着说：“你看，在你的裤子里！” | Saat itu Xiao Yue berkata sambil tertawa, "Lihat, ada di celanamu!"
+这时候，小月笑着说：“你看，在你的裤子口袋里！” | Saat itu Xiao Yue berkata sambil tertawa, "Lihat, ada di saku celanamu!"
 安妮也笑了：“太好了，谢谢你！” | Ani juga tertawa: "Bagus sekali, terima kasih!"
 ! 找不到 | zhǎo bu dào | tidak bisa menemukan
 ! 放 | fàng | menaruh
+! 口袋 | kǒudài | saku
 ? Apa yang dicari Ani? | *Jam tangan | Tas sekolah | Ponsel lama | Celana
-? Di mana jam tangan itu ternyata? | *Di celana Ani | Di kamar mandi | Di atas tempat tidur | Di dalam tas
+? Di mana jam tangan itu ternyata? | *Di saku celana Ani | Di kamar mandi | Di atas tempat tidur | Di dalam tas
 
 @ b2-05 | 生日快乐 | Selamat ulang tahun
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
-下周三是小月的生日，她七岁了。 | Rabu depan adalah ulang tahun Xiao Yue, dia berumur tujuh tahun.
+下周三是小月的生日，她就要七岁了。 | Rabu depan ulang tahun Xiao Yue; sebentar lagi dia berumur tujuh tahun.
 安妮问：“你小时候怎么过生日？” | Ani bertanya, "Waktu kecil kamu merayakan ulang tahun bagaimana?"
 小月说：“我现在还是小孩儿啊！” | Xiao Yue berkata, "Sekarang aku masih anak kecil!"
 大家都笑了。 | Semua orang tertawa.
@@ -76,7 +77,7 @@
 安妮想：在中国过年一定很有意思。 | Ani berpikir: merayakan Tahun Baru di Tiongkok pasti sangat menarik.
 ! 周三 | zhōusān | hari Rabu
 ! 一定 | yídìng | pasti
-? Berapa umur Xiao Yue sekarang? | *Tujuh tahun | Enam tahun | Delapan tahun | Lima tahun
+? Berapa umur Xiao Yue pada ulang tahunnya ini? | *Tujuh tahun | Enam tahun | Delapan tahun | Lima tahun
 ? Pukul berapa keluarga pulang pada hari ulang tahunnya? | *Pukul tujuh malam | Pukul enam sore | Pukul delapan malam | Pukul tujuh pagi
 
 @ b2-06 | 第一次去长城 | Pertama kali ke Tembok Besar
@@ -84,7 +85,7 @@
 ! 大文 | Dà Wén | Da Wen (nama orang)
 ! 长城 | Chángchéng | Tembok Besar
 安妮来北京以后，还没有去过{guo}长城。 | Sejak datang ke Beijing, Ani belum pernah pergi ke Tembok Besar.
-这是她第一次去，大文已经去过{guo}三次了。 | Ini pertama kalinya dia pergi, Da Wen sudah pernah ke sana tiga kali.
+今天是她第一次去，大文已经去过{guo}三次了。 | Hari ini pertama kalinya dia ke sana, Da Wen sudah pernah ke sana tiga kali.
 一位老师告诉他们，每天有两万多人来长城。 | Seorang guru memberi tahu mereka bahwa setiap hari ada lebih dari dua puluh ribu orang datang ke Tembok Besar.
 长城很长{cháng}，像一条大龙。 | Tembok Besar sangat panjang, seperti seekor naga besar.
 中午，他们在一间小房子里休息，喝了一杯热茶。 | Siang hari, mereka beristirahat di sebuah rumah kecil dan minum secangkir teh hangat.
@@ -100,11 +101,11 @@
 
 @ b2-07 | 商场在哪儿？ | Di mana mal?
 ! 安妮 | Ānnī | Ani (nama orang)
-安妮想去商场买一件外国衣服。 | Ani mau pergi ke mal untuk membeli pakaian dari luar negeri.
+安妮想去商场买一件衣服。 | Ani mau pergi ke mal untuk membeli baju.
 她问路：“请问，商场离这儿远吗？” | Dia bertanya jalan, "Permisi, apakah mal jauh dari sini?"
-一位先生说：“不远。你往前走，到了路口往右，再往左。” | Seorang bapak berkata, "Tidak jauh. Kamu jalan lurus ke depan, sampai di persimpangan belok kanan, lalu belok kiri."
+一位先生说：“不远。你往前走，到了路口往右走，再往左走。” | Seorang bapak berkata, "Tidak jauh. Kamu jalan lurus ke depan, sampai di persimpangan belok kanan, lalu belok kiri."
 “商场就在银行旁边，前面有一个大门。” | "Malnya ada di sebelah bank, di depannya ada pintu besar."
-安妮到了商场门口，外面人很多，里面人更多。 | Ani sampai di depan pintu mal; di luar banyak orang, di dalam lebih banyak lagi.
+安妮到了商场门口，外面人很多，里面人更多，还有很多外国人。 | Ani sampai di depan pintu mal; di luar banyak orang, di dalam lebih banyak lagi, dan banyak juga orang asing.
 衣服店在楼上，书店在楼下。 | Toko baju ada di lantai atas, toko buku di lantai bawah.
 她在上面买了衣服，又在下面买了一本书。 | Dia membeli baju di atas, lalu membeli sebuah buku di bawah.
 左边、右边、后面都是店，安妮看了很长{cháng}时间。 | Di kiri, kanan, dan belakang semuanya toko, Ani melihat-lihat lama sekali.
@@ -140,7 +141,7 @@
 开学两个月了，下周就要考试了。 | Sudah dua bulan sejak awal semester, minggu depan ujian.
 王老师在教室里教大家新词。 | Guru Wang mengajarkan kata-kata baru kepada semua orang di ruang kelas.
 安妮的班有二十个学生，有的高中一毕业就来了。 | Kelas Ani ada dua puluh murid, ada yang langsung datang begitu lulus SMA.
-安妮把笔和本子放在书包里，每天都复习。 | Ani menaruh pena dan bukunya di dalam tas sekolah, setiap hari dia mengulang pelajaran.
+安妮把笔和本子放在书包里，每天都去学校复习。 | Ani memasukkan pena dan buku tulis ke dalam tas, dan setiap hari pergi ke sekolah untuk mengulang pelajaran.
 考试那天，题不难，安妮都会做。 | Pada hari ujian, soal-soalnya tidak sulit, Ani bisa mengerjakan semuanya.
 她考得很好，王老师说：“你考了一百分！” | Nilainya sangat bagus, Guru Wang berkata, "Kamu mendapat seratus!"
 ! 毕业 | bìyè | lulus
@@ -175,12 +176,11 @@
 上课的时候，王老师介绍了一个新同学，她是从日本来的。 | Saat pelajaran, Guru Wang memperkenalkan seorang teman sekelas baru, dia datang dari Jepang.
 新同学问安妮：“这个词是什么意思？我不懂。” | Teman baru itu bertanya kepada Ani, "Apa arti kata ini? Aku tidak mengerti."
 安妮告诉她这个词的意思。 | Ani memberi tahu arti kata itu.
-新同学说：“谢谢你！我记得你，你是那个印尼同学！” | Teman baru itu berkata, "Terima kasih! Aku ingat kamu, kamu teman sekelas dari Indonesia itu!"
+新同学说：“谢谢你，安妮！我记得你的名字。” | Teman baru itu berkata, "Terima kasih, Ani! Aku ingat namamu."
 安妮笑了，但是她忘了新同学的名字。 | Ani tertawa, tetapi dia lupa nama teman barunya.
 她不好意思地{de}问：“对不起，你叫什么名字？” | Dengan malu dia bertanya, "Maaf, siapa namamu?"
 新同学说：“我叫美子。希望我们能做好朋友！” | Teman baru itu berkata, "Namaku Miko. Semoga kita bisa jadi teman baik!"
 ! 日本 | Rìběn | Jepang
-! 印尼 | Yìnní | Indonesia
 ! 美子 | Měizǐ | Miko (nama orang)
 ! 不好意思 | bù hǎoyìsi | malu, sungkan
 ? Dari mana teman sekelas yang baru? | *Jepang | Indonesia | Tiongkok | Korea
@@ -192,11 +192,11 @@
 ! 美子 | Měizǐ | Miko (nama orang)
 美子要搬家，安妮和大文去帮忙。 | Miko mau pindah rumah, Ani dan Da Wen pergi membantu.
 他们准备好了，开始搬东西，大文先拿了一个大包。 | Setelah siap, mereka mulai memindahkan barang, dan Da Wen mengambil sebuah tas besar dulu.
-美子说：“请等一下，我先打开门。” | Miko berkata, "Tunggu sebentar, aku buka pintunya dulu."
+美子说：“等一下，我先打开门。” | Miko berkata, "Tunggu sebentar, aku buka pintunya dulu."
 大文走进去，走出来，说：“东西太多了！” | Da Wen masuk, lalu keluar lagi dan berkata, "Barangnya banyak sekali!"
 他们把东西拿下来，送到新家，再拿上去。 | Mereka menurunkan barang-barang, mengantarnya ke rumah baru, lalu membawanya naik.
 走路走了很长{cháng}时间，大家都累得不想动了。 | Mereka berjalan lama sekali, semuanya lelah sampai tidak mau bergerak.
-搬完以后，美子笑着说：“你们进来休息吧，我请你们吃饭！” | Setelah selesai pindahan, Miko berkata sambil tersenyum, "Masuklah dan istirahat, aku traktir kalian makan!"
+搬完以后，美子笑着说：“快进来休息吧，我请你们吃饭！” | Setelah selesai pindahan, Miko berkata sambil tersenyum, "Masuklah dan istirahat, aku traktir kalian makan!"
 ! 搬家 | bānjiā | pindah rumah
 ! 把 | bǎ | (kata penanda objek)
 ! 以后 | yǐhòu | setelah
@@ -212,7 +212,7 @@
 手机有很多颜色：白色、黑色、红色、绿色。 | Ponselnya ada banyak warna: putih, hitam, merah, hijau.
 美子问：“你要红色的还是白色的？红色的不错，很漂亮。” | Miko bertanya, "Kamu mau yang merah atau yang putih? Yang merah bagus, cantik sekali."
 安妮说：“红色的太贵了，白色的比红色的便宜一点儿。” | Ani berkata, "Yang merah terlalu mahal, yang putih sedikit lebih murah daripada yang merah."
-安妮的旧手机坏了，很慢，还经常打错电话。 | Ponsel lama Ani rusak, sangat lambat, dan sering salah sambung.
+安妮的旧手机快坏了，很慢，还经常打错电话。 | Ponsel lama Ani hampir rusak, sangat lambat, dan sering salah sambung.
 商场里的新手机很快，也很好看，但是都不_便宜。 | Ponsel baru di mal cepat dan juga bagus, tetapi semuanya tidak murah.
 美子说：“在网上买也可以，比商场便宜，送得也很快。” | Miko berkata, "Beli di internet juga bisa, lebih murah daripada di mal, pengirimannya juga cepat."
 最后，安妮买了一个白色的，不大也不小，很好看。 | Akhirnya, Ani membeli yang putih, tidak besar dan tidak kecil, sangat bagus.
@@ -231,8 +231,9 @@
 大文说：“我已经在路上了！” | Da Wen berkata, "Aku sudah di jalan!"
 大文来了，他说：“你这么喜欢看书，可能比我看得多。” | Da Wen datang, dia berkata, "Kamu suka sekali membaca, mungkin kamu lebih banyak membaca daripada aku."
 安妮说：“有时我也自己看电影，那样也很快乐。” | Ani berkata, "Kadang aku juga menonton film sendiri, seperti itu juga menyenangkan."
-他们经常这样一起学习。快要到晚上了，雨还在下。 | Mereka sering belajar bersama seperti ini. Sebentar lagi malam, hujan masih turun.
+他们经常这样一起学习。天快要黑了，雨还在下。 | Mereka sering belajar bersama seperti ini. Hari mulai gelap, hujan masih turun.
 ! 难过 | nánguò | sedih
+! 黑 | hēi | gelap
 ? Mengapa Ani tidak keluar? | *Karena hujan | Karena sakit | Karena ujian | Karena lelah
 ? Di mana Da Wen ketika Ani menyuruhnya datang? | *Sudah di jalan | Masih di rumah | Di sekolah | Di mal bersama Miko
 
@@ -246,8 +247,8 @@
 安妮和小月高高兴兴地{de}去公园看花。 | Ani dan Xiao Yue dengan gembira pergi ke taman melihat bunga.
 小月说：“在家上网没意思，看花真有意思！” | Xiao Yue berkata, "Main internet di rumah tidak seru, melihat bunga sangat seru!"
 安妮拍了很多花，在网上给妈妈看。 | Ani memotret banyak bunga dan memperlihatkannya kepada ibunya lewat internet.
-妈妈说：“你在北京很快乐，我也很高兴。” | Ibu berkata, "Kamu bahagia di Beijing, Ibu juga senang."
-安妮想：来中国是一件很好的事情。 | Ani berpikir: datang ke Tiongkok adalah hal yang sangat baik.
+妈妈说：“看到你在北京这么快乐，我也很高兴。” | Ibu berkata, "Melihat kamu sebahagia ini di Beijing, Ibu juga senang."
+安妮想：来中国真是一件好_事情！ | Ani berpikir: datang ke Tiongkok benar-benar hal yang baik!
 ! 树 | shù | pohon
 ! 公园 | gōngyuán | taman
 ! 拍 | pāi | memotret

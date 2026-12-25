@@ -55,7 +55,7 @@
 
 饭店的菜很好吃，也不贵。 | Masakan di restoran itu enak dan tidak mahal.
 吃饭的时候，外边下雨了。 | Ketika kami sedang makan, di luar turun hujan.
-我们没有开车，我们坐出租车回家。 | Kami tidak membawa mobil, kami pulang naik taksi.
+我们没有开车，坐出租车回家。 | Kami tidak membawa mobil, kami pulang naik taksi.
 ? Apa yang dimakan ayah? | *Mi | Nasi | Telur | Jiaozi
 ? Bagaimana mereka pulang? | *Naik taksi | Naik kereta | Menyetir mobil | Berjalan kaki
 ? Bagaimana masakan di restoran itu? | *Enak dan tidak mahal | Enak tetapi mahal | Tidak enak dan mahal | Murah tetapi tidak enak
@@ -69,9 +69,9 @@
 我们的老师是李老师，她是北京人。 | Guru kami adalah Bu Li, dia orang Beijing.
 李老师很好，我们都很喜欢她。 | Bu Li sangat baik, kami semua menyukainya.
 
-汉字有点儿多，我很喜欢写汉字。 | Hanzinya agak banyak, tetapi saya sangat suka menulis hanzi.
+汉字很多，也很好看，我很喜欢写汉字。 | Aksara Han banyak dan juga indah; saya suka sekali menulisnya.
 我认识很多中国朋友，我和他们说汉语。 | Saya mengenal banyak teman orang Tiongkok, dan saya berbicara bahasa Mandarin dengan mereka.
 明年我想去北京的大学读书。 | Tahun depan saya ingin kuliah di sebuah universitas di Beijing.
 ? Dari mana penulis berasal? | *Indonesia | Tiongkok | Beijing | Tidak disebutkan
 ? Kapan penulis beristirahat? | *Sabtu dan Minggu | Senin sampai Jumat | Setiap sore | Tidak pernah
-? Menurut penulis, hanzi itu... | *Agak banyak, tetapi ia suka menulisnya | Sangat sedikit, jadi mudah dihafal | Terlalu banyak, jadi ia tidak suka | Tidak penting untuk dipelajari
+? Menurut penulis, hanzi itu... | *Banyak dan indah, dan ia suka menulisnya | Sangat sedikit, jadi mudah dihafal | Terlalu banyak, jadi ia tidak suka | Tidak penting untuk dipelajari

@@ -3,10 +3,9 @@
 @ h5-01 | 外卖骑手的一天 | Sehari bersama pengantar makanan
 ! 没想到 | méi xiǎngdào | tak disangka
 ! 杯 | bēi | cangkir, gelas (kata penggolong)
-! 老周 | Lǎo Zhōu | Pak Zhou (panggilan akrab)
 ! 外卖 | wàimài | antar makanan, pesan-antar
 ! 骑手 | qíshǒu | pengendara (kurir)
-老周今年四十二岁，是一名外卖骑手。 | Pak Zhou tahun ini berusia empat puluh dua tahun dan bekerja sebagai kurir pengantar makanan.
+老陈今年四十二岁，是一名外卖骑手。 | Pak Chen tahun ini berusia empat puluh dua tahun dan bekerja sebagai kurir pengantar makanan.
 每天_上午十点，他准时打开手机软件，开始接订单。 | Setiap hari pukul sepuluh pagi, ia tepat waktu membuka aplikasi di ponselnya dan mulai menerima pesanan.
 中午和晚上是最忙的时候，他常常一次送十几单，连喝水的时间都没有。 | Siang dan malam adalah waktu tersibuk; ia sering mengantar belasan pesanan tanpa henti, sampai-sampai tidak sempat minum.
 ! 订单 | dìngdān | pesanan
@@ -15,12 +14,13 @@
 如果送晚了，客人可能会给差评，收入也会受到影响。 | Jika terlambat mengantar, pelanggan mungkin memberi ulasan buruk, dan penghasilannya pun ikut terpengaruh.
 遇到下雨下雪的天气，路滑难走，他只能更加小心。 | Saat hujan atau salju, jalanan licin dan sulit dilalui, ia hanya bisa lebih berhati-hati.
 ! 差评 | chàpíng | ulasan buruk
+! 老陈 | Lǎo Chén | Pak Chen (panggilan akrab)
 
-尽管辛苦，老周却很少抱怨。 | Meskipun berat, Pak Zhou jarang mengeluh.
+尽管辛苦，老陈却很少抱怨。 | Meskipun berat, Pak Chen jarang mengeluh.
 他说，最让他感动的是一些客人的理解。 | Ia berkata, yang paling menyentuh hatinya adalah pengertian dari sebagian pelanggan.
 有一次下大雨，他晚到了二十_分钟，没想到开门的老奶奶不但没有生气，还递给他一杯热茶，对他说：“孩子，慢一点儿，安全最重要。” | Suatu kali saat hujan deras ia terlambat dua puluh menit; tak disangka, nenek yang membuka pintu bukan hanya tidak marah, tetapi juga memberinya secangkir teh panas dan berkata, "Nak, pelan-pelan saja, keselamatan yang paling penting."
-老周说，那杯茶让他暖和了一整天。 | Pak Zhou berkata, secangkir teh itu menghangatkannya sepanjang hari.
-? Kapan waktu tersibuk Pak Zhou? | *Siang dan malam hari | Pagi hari sebelum kantor buka | Tengah malam sampai subuh | Hanya pada akhir pekan
+老陈说，那杯茶让他暖和了一整天。 | Pak Chen berkata, secangkir teh itu menghangatkannya sepanjang hari.
+? Kapan waktu tersibuk Pak Chen? | *Siang dan malam hari | Pagi hari sebelum kantor buka | Tengah malam sampai subuh | Hanya pada akhir pekan
 ? Apa akibat jika ia terlambat mengantar? | *Bisa mendapat ulasan buruk dan penghasilannya terpengaruh | Ia langsung dipecat oleh perusahaan pada hari itu juga | Pelanggan mendapat makanannya secara gratis | Tidak ada akibat apa pun karena keterlambatan sudah biasa
 ? Apa yang dilakukan nenek saat hujan deras? | *Memberinya teh panas dan menasihatinya agar hati-hati | Memarahinya karena makanannya datang terlambat | Menolak pesanan itu dan meminta uangnya kembali | Memberinya uang tambahan dan menyuruhnya segera pulang
 

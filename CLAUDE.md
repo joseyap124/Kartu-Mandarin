@@ -98,6 +98,11 @@ bukan keluarga Da Wen. 叔叔 di HSK 6 = adik ayah Da Wen, ayah 乐乐 (Lele). D
 di rumah halaman kakek-neneknya di Beijing. 小李 perempuan; 阿强 = teman kuliah Da Wen, pekerja pabrik di `b4-11` = 阿伟.
 Waktu: Ani mulai S2 September tahun ke-0 (`b4-29`), menikah Oktober tahun ke-1, 山山 lahir Oktober tahun ke-5, HSK 6 dari Imlek
 tahun ke-6 sampai Agustus tahun ke-11.
+Da Wen mulai bekerja dua tahun sebelum tahun ke-0 (`b3-19`, musim gugur), jadi tiga tahun di `b5-17` dan enam tahun di `b5-43`. Kucing 馒头 milik Da Wen (`b3-19`, `b4-21`),
+lalu tinggal di rumah 姥姥 (`b5-30`, `b5-37`) dan diambil lagi di `b6-08`. Kelenteng di Semarang ditulis 三保洞 (Sam Poo Kong), kotanya 三宝垄.
+Gaya kalimat: sesudah menulis, baca ceritanya **hanya dari teks Mandarin** (terjemahan ditutup) dan ganti yang terasa seperti terjemahan. Yang
+pernah harus diganti: 咖啡后面的故事 → 背后; 一句也说不出来 → 一句话也说不出来; 认识了八年 → 认识八年了; 取血 → 抽血; 一份咖啡 → 一杯咖啡;
+竞争很厉害 → 很大/很激烈; 桌子上一下子安静了 → 大家一下子都安静了; 拿着机器的年轻人 → 拿着摄像机的年轻人; pokok kalimat yang diulang di setiap anak kalimat (她…，她… → 她…，…).
 
 ### Kata yang bisa diketuk di kalimat contoh dan "Bacaan saya"
 

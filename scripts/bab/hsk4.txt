@@ -248,7 +248,7 @@
 * 24 Menurut Miko, berhemat itu artinya apa? | Tetap membeli yang perlu | Tidak membeli apa pun | Selalu mencari diskon | Menyimpan semua gaji
 * 29 Untuk apa Miko mulai menabung? | Berwisata ke Indonesia | Kuliah S2 bersama Ani | Membeli tas bermerek | Membayar sewa rumah
 + g3-23 | 什么都不: tidak … apa pun
-节约不是[什么都]不买，应该花的钱也要花。 | Berhemat bukan berarti tidak membeli apa pun; uang yang memang perlu dibelanjakan tetap harus dibelanjakan.
+节约不是[什么都]不买，该花的钱还是要花。 | Berhemat bukan berarti tidak membeli apa pun; uang yang memang perlu dibelanjakan tetap harus dibelanjakan.
 ? Mana yang berarti “Aku tidak mau makan apa pun”? | 我什么都不想吃。 | 我什么都想吃。 | 你想吃什么？
 他[什么都]不想说。 | Dia tidak ingin mengatakan apa pun. | 谁都 | 哪儿都 | 每天都
 [谁都]想去北京看看。 | Siapa pun ingin melihat Beijing. | 什么都 | 哪儿都 | 一点儿都

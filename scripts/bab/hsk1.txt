@@ -108,14 +108,14 @@
 ? Mana yang berarti “pukul setengah delapan”? | 七点半 | 八点半 | 半八点
 % 1 2
 + g1-16 | 十点睡觉: kapan, lalu apa
-晚上[十点]她睡觉。 | Pukul sepuluh malam dia tidur.
+晚上[十点]睡觉。 | Pukul sepuluh malam dia tidur.
 - “Kapan” disebut sebelum kata kerja. “Berapa lama” disebut sesudahnya: 学习两个小时.
 = Kapan + kata kerja + berapa lama
 ? Mana yang berarti “Saya tidur pukul sepuluh”? | 我十点睡觉。 | 我睡觉十点。 | 我睡十个小时。
 安妮[早上七点]吃早饭。 | Ani sarapan pukul tujuh pagi. | 安妮七点早上吃早饭。 | 安妮吃早饭早上七点。 | 早上七点吃早饭安妮。
 下午她学习[两个小时]。 | Sore hari dia belajar dua jam. | 两点 | 两分钟 | 两个星期
-+ g1-03 | 九月一号: bulan dulu, baru tanggal
-今天是[九月一号]。 | Hari ini tanggal 1 September.
++ g1-03 | 十二月一号: bulan dulu, baru tanggal
+今天是[十二月一号]。 | Hari ini tanggal 1 Desember.
 - Urutannya dari yang besar ke yang kecil: bulan (月), tanggal (号), lalu hari (星期).
 = … 月 … 号，星期 …
 ? Mana yang berarti “5 Oktober”? | 十月五号 | 五月十号 | 五号十月
@@ -268,7 +268,7 @@
 @ hsk1-15
 > Da Wen mengajak Ani jalan-jalan seharian. Ke mana saja mereka?
 : 3 大文
-: 8 安妮
+: 7 安妮
 + g1-22 | 去…找…: pergi untuk apa
 她[去]学校前边[找]大文。 | Dia pergi ke depan sekolah untuk menemui Da Wen.
 - Kata kerja kedua adalah tujuannya. Kata “untuk” tidak perlu diterjemahkan.
@@ -276,7 +276,7 @@
 ? Mana yang berarti “Dia pergi ke toko untuk membeli baju”? | 她去商店买衣服。 | 她在商店买衣服。 | 她去商店看衣服。
 % 0 2
 + g1-08 | 请: silakan
-[请]来这边！ | Silakan ke sini!
+[请]上车！ | Silakan naik!
 - 请 di depan kata kerja membuat permintaan menjadi sopan. 请 + orang + 吃 berarti “mentraktir”.
 = 请 + kata kerja
 ? Mana yang berarti “Silakan minum teh”? | 请喝茶。 | 我喝茶。 | 不要喝茶。

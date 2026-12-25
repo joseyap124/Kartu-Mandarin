@@ -6,8 +6,9 @@
 ! 北京 | Běijīng | Beijing
 ! 王 | Wáng | Wang (nama marga)
 ! 印尼 | Yìnní | Indonesia
+! 位 | wèi | kata satuan sopan untuk orang
 安妮是印尼人，她今天到北京。 | Ani orang Indonesia, hari ini dia tiba di Beijing.
-她看见一个女士，说：“你好！请问，你是王老师吗？” | Dia melihat seorang wanita dan berkata, "Halo! Permisi, apakah Anda Guru Wang?"
+她看见一位女士，说：“你好！请问，你是王老师吗？” | Dia melihat seorang wanita dan berkata, "Halo! Permisi, apakah Anda Guru Wang?"
 女士说：“对不起，我不是。” | Wanita itu berkata, "Maaf, saya bukan."
 安妮说：“没关系，谢谢！” | Ani berkata, "Tidak apa-apa, terima kasih!"
 女士说：“不客气。再见！” | Wanita itu berkata, "Sama-sama. Sampai jumpa!"
@@ -54,7 +55,7 @@
 ! 王 | Wáng | Wang (nama marga)
 安妮的病好了，她很想吃东西。 | Ani sudah sembuh, dia sangat ingin makan.
 早饭，她吃了一个包子和一个鸡蛋，还吃了面包，喝了牛奶。 | Untuk sarapan, dia makan sebuah bakpao dan sebutir telur, lalu makan roti juga dan minum susu.
-午饭，她在饭店吃米饭和菜，还喝了茶。 | Untuk makan siang, dia makan nasi dan lauk di restoran, dan juga minum teh.
+午饭，她在饭店吃了米饭和菜，还喝了茶。 | Untuk makan siang, dia makan nasi dan lauk di restoran, dan juga minum teh.
 晚上，王先生做饭。 | Malam hari, Tuan Wang memasak.
 他做了饺子和面条儿。 | Dia membuat jiaozi dan mi.
 吃了晚饭，大家还吃了水果，安妮吃了两个苹果。 | Setelah makan malam, semua orang makan buah juga; Ani makan dua buah apel.
@@ -76,11 +77,11 @@
 
 @ b1-06 | 安妮的一天 | Sehari bersama Ani
 ! 安妮 | Ānnī | Ani (nama orang)
-今天是九月一号，星期一。 | Hari ini tanggal satu September, hari Senin.
+今天是十二月一号，星期一。 | Hari ini tanggal satu Desember, hari Senin.
 安妮早上六点半起床，七点吃早饭。 | Ani bangun pukul setengah tujuh pagi dan sarapan pukul tujuh.
-上午八点她去学校，中午十二点回家。 | Pukul delapan pagi dia pergi ke sekolah, pukul dua belas siang pulang.
+上午八点去学校，中午十二点回家。 | Pukul delapan pagi dia pergi ke sekolah, pukul dua belas siang pulang.
 下午她学习两个小时。 | Sore hari dia belajar dua jam.
-晚上十点她睡觉。 | Pukul sepuluh malam dia tidur.
+晚上十点睡觉。 | Pukul sepuluh malam dia tidur.
 安妮说：“我现在白天很忙，时间很少。” | Ani berkata, "Sekarang siang hari aku sibuk sekali, waktuku sedikit."
 “星期天的时候，我可以晚一点儿起床。” | "Pada hari Minggu, aku bisa bangun agak siang."
 去年她在印尼，今年她在北京，明年呢？ | Tahun lalu dia di Indonesia, tahun ini dia di Beijing, tahun depan?
@@ -110,7 +111,7 @@
 @ b1-08 | 书店在哪儿？ | Di mana toko buku?
 ! 安妮 | Ānnī | Ani (nama orang)
 安妮想去书店买书。 | Ani mau pergi ke toko buku untuk membeli buku.
-她问一个先生：“请问，书店在哪儿？” | Dia bertanya kepada seorang pria, "Permisi, di mana toko buku?"
+她问一位先生：“请问，书店在哪儿？” | Dia bertanya kepada seorang pria, "Permisi, di mana toko buku?"
 先生说：“书店在商店后边，电影院前边。” | Pria itu berkata, "Toko buku ada di belakang pertokoan, di depan bioskop."
 安妮到了，书店里人很多，外边人也很多。 | Ani sampai; di dalam toko buku banyak orang, di luar juga banyak orang.
 书店里有很多中国书。 | Di toko buku ada banyak buku Tiongkok.
@@ -121,6 +122,7 @@
 ! 前边 | qiánbian | depan
 ! 上边 | shàngbian | atas
 ! 下边 | xiàbian | bawah
+! 位 | wèi | kata satuan sopan untuk orang
 ? Di mana letak toko buku? | *Di belakang pertokoan, di depan bioskop | Di depan pertokoan | Di dalam bioskop | Di sebelah sekolah, dekat supermarket
 ? Buku apa yang ada di bawah meja? | *Buku bahasa Inggris | Buku bahasa Mandarin | Buku Tiongkok | Tidak ada buku
 
@@ -128,7 +130,7 @@
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 王 | Wáng | Wang (nama marga)
 星期六，王先生一家和安妮去外边玩。 | Hari Sabtu, keluarga Tuan Wang dan Ani pergi jalan-jalan.
-王先生不开车，他们坐出租车去火车站。 | Tuan Wang tidak menyetir; mereka naik taksi ke stasiun kereta.
+王先生没有开车，他们坐出租车去火车站。 | Tuan Wang tidak menyetir; mereka naik taksi ke stasiun kereta.
 在火车上，小月看外边，她说：“火车真好玩儿！” | Di kereta, Xiao Yue melihat ke luar dan berkata, "Naik kereta seru sekali!"
 安妮说：“我来中国的时候，坐了七个小时飞机。” | Ani berkata, "Waktu aku datang ke Tiongkok, aku naik pesawat tujuh jam."
 小月说：“我也想坐飞机！” | Xiao Yue berkata, "Aku juga mau naik pesawat!"
@@ -162,7 +164,7 @@
 苹果五块钱，牛奶八块钱，面包十元。 | Apel lima yuan, susu delapan yuan, roti sepuluh yuan.
 小月想买一个大杯子，那个杯子一百块。 | Xiao Yue mau membeli sebuah gelas besar, gelas itu seratus yuan.
 安妮说：“太贵了，我们买那个小的吧，二十块。” | Ani berkata, "Terlalu mahal, kita beli yang kecil itu saja, dua puluh yuan."
-卖东西的先生说：“这个杯子很好，也很便宜。” | Bapak penjual berkata, "Gelas ini bagus, juga murah."
+卖东西的人说：“这个杯子很好，也很便宜。” | Penjualnya berkata, "Gelas ini bagus, juga murah."
 她们买了很多东西，钱不多了。 | Mereka membeli banyak barang, uangnya tinggal sedikit.
 ? Berapa harga susu? | *Delapan yuan | Lima yuan | Sepuluh yuan | Dua puluh yuan
 ? Gelas mana yang mereka pilih? | *Yang kecil, dua puluh yuan | Yang besar, seratus yuan | Tidak membeli gelas | Yang besar, dua puluh yuan
@@ -192,7 +194,7 @@
 妈妈在印尼，她说：“喂，安妮，你好吗？” | Ibu ada di Indonesia, dia berkata, "Halo, Ani, apa kabar?"
 安妮说：“我很好！北京下雪了。” | Ani berkata, "Aku baik! Di Beijing turun salju."
 妈妈说：“你要多穿衣服，不要生病。” | Ibu berkata, "Pakailah banyak baju, jangan sampai sakit."
-能和妈妈说话，安妮很高兴。现在，她用电脑看电影。 | Ani senang bisa berbicara dengan ibunya. Sekarang, dia menonton film di komputer.
+能和妈妈说话，安妮很高兴。现在，她在用电脑看电影。 | Ani senang bisa berbicara dengan ibunya. Sekarang, dia menonton film di komputer.
 王先生和小月在看电视。 | Tuan Wang dan Xiao Yue sedang menonton televisi.
 ! 用 | yòng | memakai, dengan
 ! 王 | Wáng | Wang (nama marga)
@@ -223,12 +225,12 @@
 ! 大文 | Dà Wén | Da Wen (nama orang)
 星期天早上，安妮七点起床。 | Minggu pagi, Ani bangun pukul tujuh.
 她去学校前边找大文。 | Dia pergi ke depan sekolah untuk menemui Da Wen.
-她看见大文了，大文说：“安妮，请来这边！” | Dia melihat Da Wen; Da Wen berkata, "Ani, silakan ke sini!"
+她看见大文了，大文说：“安妮，请上车！” | Dia melihat Da Wen, dan Da Wen berkata, "Ani, silakan naik!"
 他们去了很多地方，看了很多东西，也听了很多好听的歌。 | Mereka pergi ke banyak tempat, melihat banyak hal, dan juga mendengarkan banyak lagu yang merdu.
 中午，他们在饭店休息，大文请安妮吃了好吃的包子。 | Siang hari, mereka beristirahat di restoran, Da Wen mentraktir Ani bakpao yang enak.
-下午五点，安妮回家了。 | Pukul lima sore, Ani pulang.
+下午五点，安妮要回家了。 | Pukul lima sore, Ani harus pulang.
+她说：“明天见，大文！” | Dia berkata, "Sampai besok, Da Wen!"
 晚上，她很早就睡觉了。 | Malam hari, dia tidur lebih awal.
-她说：“明天见，大文！” | Dia berkata, "Sampai jumpa besok, Da Wen!"
 ! 地方 | dìfang | tempat
 ! 就 | jiù | (penegas) sudah, langsung
 ! 前边 | qiánbian | depan
@@ -238,12 +240,12 @@
 @ b1-16 | 新衣服 | Baju baru
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
-安妮买了一件新衣服，很大，也很漂亮。 | Ani membeli sepotong baju baru, besar dan juga sangat cantik.
+安妮买了一件新衣服，很漂亮，有点儿大。 | Ani membeli baju baru; bagus sekali, tetapi agak besar.
 小月说：“你穿新衣服真好看！” | Xiao Yue berkata, "Kamu pakai baju baru cantik sekali!"
-安妮问：“我穿这件好看吗？是不是太大了？” | Ani bertanya, "Apakah aku bagus memakai yang ini? Apakah terlalu besar?"
+安妮问：“我穿这件是不是太大了？” | Ani bertanya, "Yang ini kebesaran tidak kalau kupakai?"
 小月说：“不大也不小，很好！” | Xiao Yue berkata, "Tidak besar dan tidak kecil, pas!"
 现在安妮很忙，要学的东西很多，玩的时间很少。 | Sekarang Ani sangat sibuk; yang harus dipelajari banyak, waktu bermain sedikit.
-她觉得北京很好玩儿，她很高兴。 | Dia merasa Beijing sangat menyenangkan, dia senang.
+她觉得北京很好玩儿，也很高兴能在这里学习。 | Menurutnya Beijing seru, dan dia senang bisa belajar di sini.
 ! 北京 | Běijīng | Beijing
 ? Menurut Xiao Yue, bagaimana ukuran bajunya? | *Pas, tidak besar dan tidak kecil | Terlalu besar | Agak kecil, tetapi cantik | Tidak cocok dengan warnanya
 ? Bagaimana perasaan Ani di Beijing? | *Senang | Sedih | Bosan | Kesepian
@@ -255,7 +257,7 @@
 小月问：“安妮，你和大文去哪儿？” | Xiao Yue bertanya, "Ani, kamu dan Da Wen mau ke mana?"
 安妮说：“我们去那边的书店，你去吗？” | Ani berkata, "Kami mau ke toko buku di sebelah sana, kamu ikut?"
 小月说：“我能去吗？我不会读那些书。” | Xiao Yue berkata, "Bolehkah aku ikut? Aku tidak bisa membaca buku-buku itu."
-大文说：“没有问题，那里有小朋友的书。” | Da Wen berkata, "Tidak masalah, di sana ada buku anak-anak."
+大文说：“没有问题，那里也有小朋友的书。” | Da Wen berkata, "Tidak masalah, di sana juga ada buku anak-anak."
 在书店里，小月非常高兴，她问：“哪本好看？这本书多少钱？” | Di toko buku, Xiao Yue sangat senang, dia bertanya, "Mana yang bagus? Buku ini berapa harganya?"
 安妮说：“都很好看。你还想要哪些书？” | Ani berkata, "Semuanya bagus. Kamu masih mau buku yang mana lagi?"
 小月说：“不要了，我们回家吧！” | Xiao Yue berkata, "Sudah cukup, ayo kita pulang!"

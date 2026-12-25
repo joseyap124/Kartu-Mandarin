@@ -46,8 +46,8 @@
 ! 美子 | Měizǐ | Miko (nama orang)
 ! 瓶 | píng | botol (kata satuan)
 今天安妮请客，请大文和美子来家里吃饭。 | Hari ini Ani mentraktir, mengundang Da Wen dan Miko makan di rumah.
-大文说：“我很饿，也很渴！” | Da Wen berkata, "Aku lapar sekali, juga haus sekali!"
-安妮给他一瓶矿泉水，又拿出来很多饮料，还有啤酒。 | Ani memberinya sebotol air mineral, lalu mengeluarkan banyak minuman, juga bir.
+大文说：“我又饿又渴！” | Da Wen berkata, "Aku lapar sekali, juga haus sekali!"
+安妮给了他一瓶矿泉水，又拿出来很多饮料，还有啤酒。 | Ani memberinya sebotol air mineral, lalu mengeluarkan banyak minuman, juga bir.
 桌子上有碗、盘子、筷子和勺子，菜单是安妮自己写的。 | Di atas meja ada mangkuk, piring, sumpit, dan sendok; menunya ditulis Ani sendiri.
 菜很新鲜，大家尝了尝，都说好吃。 | Masakannya segar sekali; semua mencicipi dan bilang enak.
 吃完饭，安妮还准备了蛋糕、冰激凌、西瓜和香蕉。 | Setelah makan, Ani juga menyiapkan kue, es krim, semangka, dan pisang.
@@ -80,12 +80,12 @@
 在印尼没有四季，可是北京的季节很清楚：春天、夏天、秋天、冬天。 | Di Indonesia tidak ada empat musim, tetapi musim di Beijing sangat jelas: semi, panas, gugur, dan dingin.
 安妮最喜欢秋天，不冷不热。 | Ani paling suka musim gugur, tidak dingin tidak panas.
 以前她常常迟到，最近她早上七点一刻就出门了。 | Dulu dia sering terlambat, akhir-akhir ini dia sudah berangkat pukul tujuh lewat seperempat pagi.
-平时她学习，周末她去玩。 | Hari-hari biasa dia belajar, akhir pekan dia pergi bermain.
+平时她学习，周末去玩。 | Hari-hari biasa dia belajar, akhir pekan dia pergi bermain.
 前天学校开了新年晚会，过节的时候大家都很开心。 | Kemarin lusa sekolah mengadakan pesta malam tahun baru; saat merayakan hari raya, semua orang sangat gembira.
 刚才妈妈打电话说：“好久不见了，假期你回来吗？” | Barusan ibu menelepon dan berkata, "Lama tidak bertemu, liburan nanti kamu pulang?"
 安妮说：“过去的一年我很忙，现在习惯了。不久以后我就回去！” | Ani berkata, "Setahun terakhir aku sibuk sekali, sekarang sudah terbiasa. Tak lama lagi aku pulang!"
 她想，前年她还在印尼，后年她会在哪儿呢？ | Dia berpikir, dua tahun lalu dia masih di Indonesia; dua tahun lagi dia akan di mana?
-最后，她想了半天，决定以后再想。 | Akhirnya, setelah berpikir lama, dia memutuskan untuk memikirkannya nanti saja.
+她想了半天，最后决定以后再想。 | Setelah berpikir lama, akhirnya dia memutuskan untuk memikirkannya nanti saja.
 ! 北京 | Běijīng | Beijing
 ? Musim apa yang paling disukai Ani? | *Musim gugur | Musim semi | Musim panas | Musim dingin
 ? Apa yang ditanyakan ibu Ani? | *Apakah ia pulang saat liburan | Apakah ia sehat-sehat saja | Apakah ia sudah makan malam | Kapan ujian akhirnya dimulai
@@ -131,7 +131,7 @@
 放假了，安妮和大文要坐高铁出发。 | Liburan tiba, Ani dan Da Wen akan berangkat naik kereta cepat.
 安妮带了护照，大文带了很多行李，箱子很重。 | Ani membawa paspor, Da Wen membawa banyak barang bawaan, kopernya berat.
 在车站检票的时候，他们听说高铁晚点了半个小时。 | Saat pemeriksaan tiket di stasiun, mereka mendengar kereta cepatnya terlambat setengah jam.
-到了以后，前面开过来一辆汽车，他们坐车去宾馆，司机开得很慢。 | Setelah tiba, dari depan datang sebuah mobil; mereka naik mobil itu ke hotel, dan sopirnya menyetir pelan sekali.
+到了以后，前面开过来一辆汽车，是宾馆来接他们的，司机开得很慢。 | Setelah tiba, dari depan datang sebuah mobil: jemputan dari hotel, dan sopirnya menyetir pelan sekali.
 街上到处都是游客，路口的红绿灯也很多。 | Di jalan, di mana-mana ada turis; lampu lalu lintas di persimpangan juga banyak.
 第二天，他们在马路边骑自行车，看风景。 | Hari kedua, mereka bersepeda di pinggir jalan raya sambil melihat pemandangan.
 下午他们坐船，看见飞机从机场起飞。 | Sore hari mereka naik perahu, dan melihat pesawat lepas landas dari bandara.
@@ -163,7 +163,7 @@
 ! 王 | Wáng | Wang (nama marga)
 假期，安妮在王先生的公司实习。 | Saat liburan, Ani magang di perusahaan Tuan Wang.
 第一天，安妮谁都不认识。 | Pada hari pertama, Ani tidak kenal siapa pun.
-经理先带她去办公室，然后告诉她怎么服务客人。 | Manajer membawanya ke kantor dulu, kemudian memberi tahu cara melayani klien.
+经理先带她去办公室，然后告诉她怎么为{wèi}客人服务。 | Manajer membawanya ke kantor dulu, kemudian memberi tahu cara melayani klien.
 每天_上午九点开会，大家在会上说自己的工作。 | Setiap hari pukul sembilan pagi ada rapat; semua orang membicarakan pekerjaan masing-masing dalam rapat itu.
 安妮会说三种{zhǒng}语言，经理觉得她很有用。 | Ani bisa berbicara tiga bahasa, manajer merasa dia sangat berguna.
 有一天，一个同事请假了，安妮帮他办了很多事。 | Suatu hari, seorang rekan kerja izin tidak masuk, Ani membantu mengurus banyak urusannya.
@@ -179,13 +179,14 @@
 可是她找了半天，还是找不到她的银行卡和信用卡。 | Tetapi setelah lama mencari, dia tetap tidak bisa menemukan kartu bank dan kartu kreditnya.
 她很着急，问银行的人：“卡丢了，怎么办？” | Dia sangat cemas, bertanya kepada petugas bank, "Kartu saya hilang, bagaimana?"
 银行的人说：“别担心，我们可以给你办一张新卡。” | Petugas bank berkata, "Jangan khawatir, kami bisa membuatkan kartu baru untukmu."
-回家的路上，她只有几块几毛钱，连水都不想买。 | Dalam perjalanan pulang, dia hanya punya beberapa yuan dan beberapa mao, air minum pun tidak mau dia beli.
+回家的路上，她身上只有几毛钱，连水都买不了。 | Dalam perjalanan pulang, dia hanya membawa beberapa mao; air minum pun tidak terbeli.
 到家以后，她在大衣里找到了卡！ | Setelah sampai di rumah, dia menemukan kartunya di mantel!
 大文说：“你不是说卡丢了吗？以后要小心一点儿。” | Da Wen berkata, "Bukankah kamu bilang kartunya hilang? Lain kali harus lebih hati-hati."
 ! 工资 | gōngzī | gaji
 ! 连 | lián | bahkan
 ! 找不到 | zhǎo bu dào | tidak bisa menemukan
 ! 取 | qǔ | mengambil
+! 身上 | shēnshang | di badan, yang dibawa
 ? Apa yang hilang? | *Kartu bank dan kartu kredit | Uang tunai di dompetnya yang tertinggal | Ponsel barunya | Mantel musim dinginnya
 ? Di mana kartunya ditemukan? | *Di mantel | Di bank | Di tas | Di jalan
 
@@ -210,7 +211,7 @@
 ! 大文 | Dà Wén | Da Wen (nama orang)
 最近大文很安静，安妮有点儿担心。 | Akhir-akhir ini Da Wen sangat pendiam, Ani agak khawatir.
 她关心地{de}问：“你怎么了？是不是生气了？” | Dia bertanya dengan penuh perhatian, "Kamu kenapa? Apa kamu marah?"
-大文说：“我没有生气，我很害怕下个月的比赛。” | Da Wen berkata, "Aku tidak marah, aku takut dengan pertandingan bulan depan."
+大文说：“我没有生气，我是害怕下个月的比赛。” | Da Wen berkata, "Aku tidak marah, aku cuma takut dengan pertandingan bulan depan."
 安妮说：“你那么聪明，又那么努力，别着急。” | Ani berkata, "Kamu begitu pintar, juga begitu rajin, jangan cemas."
 “你只要认真练习，注意休息，就没有问题。” | "Asalkan kamu berlatih dengan serius dan memperhatikan istirahat, pasti tidak masalah."
 大文心里舒服多了，说：“谢谢你这么关心我，我对_比赛又感兴趣了！” | Hati Da Wen jauh lebih lega, dia berkata, "Terima kasih sudah begitu memperhatikanku, aku jadi tertarik lagi pada pertandingan!"
@@ -231,7 +232,7 @@
 大文是网球运动员，安妮参加了羽毛球比赛。 | Da Wen atlet tenis, Ani mengikuti pertandingan bulu tangkis.
 球场上大概有三四百个_人，很多人都在拍照。 | Di lapangan ada kira-kira tiga sampai empat ratus orang, banyak yang sedang memotret.
 美子带了一个新相机，给大家照了很多照片。 | Miko membawa kamera baru dan memotret banyak foto untuk semua orang.
-大文得分很多，最后他赢了！ | Da Wen mencetak banyak poin, akhirnya dia menang!
+大文打得特别好，一直在得分，最后赢了！ | Da Wen bermain bagus sekali dan terus mencetak poin, akhirnya dia menang!
 晚上还有表演，有人唱歌，有人跳舞，还有音乐。 | Malam hari masih ada pertunjukan; ada yang bernyanyi, ada yang menari, juga ada musik.
 一位画家给大家讲了一个有意思的故事。 | Seorang pelukis menceritakan sebuah kisah menarik kepada semua orang.
 最后大家一起玩游戏玩到很晚。 | Terakhir semua bermain permainan bersama sampai larut.
@@ -325,7 +326,7 @@
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 大文 | Dà Wén | Da Wen (nama orang)
 ! 美子 | Měizǐ | Miko (nama orang)
-大文刚刚找到工作，他必须马上搬到上海。 | Da Wen baru saja mendapat pekerjaan, dia harus segera pindah ke Shanghai.
+大文刚刚找到工作，必须马上搬到上海。 | Da Wen baru saja mendapat pekerjaan, dia harus segera pindah ke Shanghai.
 安妮听说以后，好像有点儿难过，什么话都说不出来。 | Setelah mendengarnya, Ani tampak agak sedih, tidak bisa berkata apa-apa.
 大文说：“我不但会给你打电话，而且每个月都回来看你。” | Da Wen berkata, "Aku tidak hanya akan meneleponmu, tetapi juga setiap bulan pulang menemuimu."
 美子说：“其实很简单，你们可以周末见面，或者一起去别的城市玩。” | Miko berkata, "Sebenarnya sederhana, kalian bisa bertemu di akhir pekan, atau pergi bermain ke kota lain bersama."

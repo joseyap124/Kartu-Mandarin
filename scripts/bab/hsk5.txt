@@ -109,7 +109,7 @@
 ? Mana yang berarti “Kamu tidak perlu datang sepagi ini”? | 你用不着来这么早。 | 你怎么来得这么早？ | 你来得还{hái}不够早。
 % 0 1
 + g5-19 | 果然: benar saja
-[果然]，针扎进去的时候只{zhǐ}是有一点儿麻，一点儿也不疼。 | Benar saja, saat jarum ditusukkan hanya terasa sedikit kesemutan, sama sekali tidak sakit.
+[果然]，针扎进去的时候只{zhǐ}是有点儿麻，一点儿也不疼。 | Benar saja, saat jarum ditusukkan hanya terasa sedikit kesemutan, sama sekali tidak sakit.
 - 果然 berarti “benar saja”: kenyataannya sesuai dengan yang dikatakan atau diduga.
 - 毕竟 berarti “bagaimanapun juga”, 反正 berarti “toh”, dan 居然 berarti “tak disangka”.
 = 果然 + hal yang sudah diduga
@@ -143,7 +143,7 @@
 你喜欢[哪个]就买[哪个]。 | Beli saja yang mana pun yang kamu suka. | 几个…几个 | 谁…谁 | 哪儿…哪儿
 % 1 2
 + g4-33 | 差点儿: hampir saja
-安妮吃到了那个有硬币的饺子，[差点儿]把牙齿咬坏。 | Ani mendapatkan pangsit yang berisi koin itu, dan hampir saja giginya patah.
+安妮吃到了那个有硬币的饺子，[差点儿]把牙咬坏了。 | Ani mendapatkan pangsit yang berisi koin itu, dan hampir saja giginya patah.
 ? Mana yang berarti “Aku hampir saja jatuh”? | 我差点儿摔倒{dǎo}。 | 我又摔倒{dǎo}了。 | 我最怕摔倒{dǎo}。
 % 2
 
@@ -225,7 +225,7 @@
 * 23 Berapa lama bapak tua itu menjadi guru? | Empat puluh tahun | Tiga puluh tahun | Sembilan puluh tahun | Lima tahun
 * 43 Apa nasihat Da Wen kepada Ani? | Memikirkan apa yang dia sendiri mau | Menolak tawaran itu | Menunda pernikahan mereka | Bertanya kepada orang tuanya
 + g5-16 | 以来: sejak … sampai sekarang
-一百年[以来]，学校换过{guo}很多地方，也经历过{guo}很多困难。 | Selama seratus tahun ini, kampus itu berpindah ke banyak tempat dan mengalami banyak kesulitan.
+建校一百年[以来]，学校换过{guo}很多地方，也经历过{guo}很多困难。 | Selama seratus tahun ini, kampus itu berpindah ke banyak tempat dan mengalami banyak kesulitan.
 - … 以来 berarti “sejak … sampai sekarang” dan berdiri sesudah waktu atau kejadian: 一百年以来, 开学以来.
 - 自从 berarti “sejak” dan berdiri di depan kejadian di masa lalu: 自从来了中国.
 = (自 / 自从) + waktu / kejadian + 以来，…
@@ -589,7 +589,7 @@
 请你[尽快]把表填好。 | Tolong isi formulirnya secepat mungkin. | 曾经 | 渐渐 | 已经
 % 2
 + g3-12 | 只要…就…: cukup …, langsung …
-机器人[只{zhǐ}要]按一个键，三分钟[就]能做好咖啡。 | Robot itu cukup ditekan satu tombol, dalam tiga menit kopinya sudah jadi.
+[只{zhǐ}要]按一个键，机器人三分钟[就]能做好咖啡。 | Cukup tekan satu tombol, dalam tiga menit robot itu sudah membuat kopi.
 ? Mana yang berarti “Asalkan kamu mau, aku akan membantumu”? | 只{zhǐ}要你愿意，我就帮你。 | 只{zhǐ}有你愿意帮我。 | 你不愿意，我也要帮你。
 [只{zhǐ}要]天气好，我们[就]去爬山。 | Asalkan cuacanya bagus, kami pergi mendaki gunung. | 只有…才 | 虽然…但是 | 不但…还
 
@@ -601,7 +601,7 @@
 * 28 Apa yang terjadi setelah komputer diperbarui? | Layarnya menjadi hitam | Suaranya hilang | Kata sandinya berubah | Internetnya menjadi cepat
 * 41 Apa yang dikirim kakek kepada Ani? | Sepucuk surat | Ponsel baru | Foto kucingnya | Uang untuk mencetak tesis
 + g5-18 | 像…似的: seperti …
-姥爷拿着新手机，像拿着一个外国的东西[似的]。 | Kakek memegang ponsel barunya seolah-olah memegang barang asing.
+姥爷拿着新手机，像拿着一本外文书[似的]。 | Kakek memegang ponsel barunya seolah-olah memegang buku berbahasa asing.
 - 似的 berdiri di akhir perbandingan, sering bersama 像 atau 好像.
 - 仿佛 dan 似乎 justru berdiri di depan: 他仿佛什么都知道.
 = 像 / 好像 + … + 似的

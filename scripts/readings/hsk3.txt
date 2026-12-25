@@ -38,12 +38,13 @@
 @ h3-03 | 第一天上班 | Hari pertama bekerja
 ! 张 | Zhāng | Zhang (marga)
 ! 英语 | Yīngyǔ | bahasa Inggris
-今天是我第一天_上班，我有点儿担心，也很高兴。 | Hari ini hari pertama saya bekerja, saya agak cemas, tetapi juga senang.
+! 紧张 | jǐnzhāng | gugup
+今天是我第一天_上班，我有点儿紧张，也很高兴。 | Hari ini hari pertama saya bekerja, saya agak gugup, tetapi juga senang.
 为了不迟到，我六点就起床了，七点半就到了公司。 | Supaya tidak terlambat, saya sudah bangun pukul enam dan tiba di kantor pukul setengah delapan.
 
 经理姓张，她很年轻，也很热情。 | Manajernya bermarga Zhang, dia masih muda dan sangat ramah.
 她先带我认识了同事们，然后给我介绍了公司。 | Pertama-tama dia mengenalkan saya kepada rekan-rekan kerja, lalu memperkenalkan perusahaan kepada saya.
-我的工作是帮客人解决问题，有时要用英语和他们打电话。 | Pekerjaan saya adalah membantu pelanggan menyelesaikan masalah, kadang-kadang saya harus menelepon mereka dalam bahasa Inggris.
+我的工作是帮客人解决问题，有时要用英语给他们打电话。 | Pekerjaan saya adalah membantu pelanggan menyelesaikan masalah, kadang-kadang saya harus menelepon mereka dalam bahasa Inggris.
 
 上午我一直在学习怎么用公司的电脑。 | Sepanjang pagi saya terus belajar cara menggunakan komputer perusahaan.
 有不明白的地方，旁边的同事都很愿意帮助我。 | Jika ada yang tidak saya pahami, rekan kerja di sebelah saya selalu bersedia membantu.
@@ -60,7 +61,7 @@
 怎么做呢？其实很简单。 | Bagaimana cara membuatnya? Sebenarnya sangat sederhana.
 先把西红柿洗干净，切成小块。 | Pertama, cuci tomat sampai bersih, lalu potong kecil-kecil.
 再把鸡蛋打在碗里，放一点儿盐。 | Kemudian pecahkan telur ke dalam mangkuk dan beri sedikit garam.
-先炒鸡蛋，鸡蛋好了就拿出来。 | Tumis telurnya dulu; begitu matang, angkat.
+先炒鸡蛋，炒好了就拿出来。 | Tumis telurnya dulu; begitu matang, angkat.
 然后炒西红柿，最后把鸡蛋放回去，再加一点儿糖。 | Lalu tumis tomatnya, terakhir masukkan kembali telurnya dan tambahkan sedikit gula.
 
 第一次做的时候，我放了太多盐，菜一点儿也不好吃。 | Pertama kali saya memasaknya, saya memasukkan terlalu banyak garam sehingga masakannya sama sekali tidak enak.

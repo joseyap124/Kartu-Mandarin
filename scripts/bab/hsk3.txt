@@ -176,7 +176,7 @@
 @ hsk3-10
 > Saat liburan Ani magang di sebuah perusahaan. Bagaimana hari-harinya?
 + g3-21 | 先…然后…: … dulu, kemudian …
-经理[先]带她去办公室，[然后]告诉她怎么服务客人。 | Manajer membawanya ke kantor dulu, kemudian memberi tahu cara melayani klien.
+经理[先]带她去办公室，[然后]告诉她怎么为{wèi}客人服务。 | Manajer membawanya ke kantor dulu, kemudian memberi tahu cara melayani klien.
 - 先 menandai tindakan pertama, 然后 tindakan berikutnya.
 - 然后 juga dipakai untuk hal yang sudah terjadi. 再 hanya untuk rencana.
 = 先 + A，然后 + B
