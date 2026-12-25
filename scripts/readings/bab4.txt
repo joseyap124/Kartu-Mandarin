@@ -12,7 +12,7 @@
 安妮说：“嗯，我想读硕士，不过工作也很忙，不知道来不来得及准备。” | Ani berkata, "Hmm, aku ingin kuliah S2, tapi pekerjaan juga sibuk, entah sempat bersiap atau tidak."
 吃饭的时候，她不小心把果汁弄到了旁边同事的衣服上。 | Saat makan, dia tidak sengaja menumpahkan jus ke baju rekan di sebelahnya.
 她马上说：“真抱歉！麻烦你等一下，我去拿纸巾。” | Dia segera berkata, "Maaf sekali! Tolong tunggu sebentar, aku ambil tisu."
-同事笑着说：“没关系，这件衣服本来就要洗了。” | Rekan itu berkata sambil tertawa, "Tidak apa-apa, baju ini memang sudah mau dicuci."
+同事笑着说：“没关系，这件衣服本来就该洗了。” | Rekan itu berkata sambil tertawa, "Tidak apa-apa, baju ini memang sudah waktunya dicuci."
 晚会开到一半，安妮拿出了手机。 | Di tengah pesta, Ani mengeluarkan ponselnya.
 她给大文发了一条短信：“祝你新年快乐！” | Dia mengirim SMS kepada Da Wen, "Selamat tahun baru!"
 大文马上回复：“也祝你新年快乐！啊，真想早一点儿见到你！” | Da Wen segera membalas, "Selamat tahun baru juga! Ah, ingin rasanya cepat bertemu denganmu!"
@@ -52,7 +52,7 @@
 ! 春节 | Chūn Jié | Imlek, Tahun Baru Imlek
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 大文 | Dà Wén | Da Wen (nama orang)
-春节前，大文带安妮回老家，去见他的父母。 | Menjelang Imlek, Da Wen mengajak Ani ke kampung halamannya untuk bertemu orang tuanya.
+春节前，大文带安妮去见他的父母，他们去年刚从哈尔滨搬回北京。 | Menjelang Imlek, Da Wen mengajak Ani bertemu orang tuanya, yang tahun lalu baru pindah kembali dari Harbin ke Beijing.
 这不是一次普通的约会，安妮非常紧张。 | Ini bukan kencan biasa, Ani sangat gugup.
 大文说：“第一次见对方的父母，谁都会紧张，别担心。” | Da Wen berkata, "Pertama kali bertemu orang tua pasangan, siapa pun pasti gugup, jangan khawatir."
 大文家是一个大_家庭，春节的时候，亲戚们都来了。 | Keluarga Da Wen keluarga besar; saat Imlek, semua kerabat datang.
@@ -60,7 +60,7 @@
 ! 一模一样 | yì mú yí yàng | persis sama
 父子两个_人长{zhǎng}得{de}_一模一样，都是高个子。 | Ayah dan anak itu persis sama, sama-sama bertubuh tinggi.
 大文的母亲很热情，拉着安妮的手问这问那，好像母女一样。 | Ibu Da Wen sangat ramah, memegang tangan Ani dan bertanya macam-macam, seperti ibu dan anak perempuannya.
-大文还有一个兄弟，是个二十岁的小伙子，在大学当{dāng}足球队员。 | Da Wen juga punya seorang saudara laki-laki, pemuda berumur dua puluh tahun yang menjadi anggota tim sepak bola di kampusnya.
+大文的几个兄弟也来了，其中一个是二十岁的小伙子，在大学足球队当{dāng}队员。 | Saudara-saudara sepupu Da Wen juga datang; salah satunya pemuda berumur dua puluh tahun, anggota tim sepak bola di kampusnya.
 他小声对大文说：“哥哥，你找到了一个这么好的姑娘！” | Dia berbisik kepada Da Wen, "Kak, kamu menemukan gadis sebaik ini!"
 
 大文的爷爷奶奶有四个孙子、两个孙女，最小的才五岁。 | Kakek-nenek Da Wen punya empat cucu laki-laki dan dua cucu perempuan; yang paling kecil baru lima tahun.
@@ -86,12 +86,14 @@
 晚上，全家人一起包饺子，安妮包得很难看，大家都笑了。 | Malam harinya, seluruh keluarga membuat pangsit bersama; pangsit buatan Ani jelek sekali, semua tertawa.
 大文的母亲说：“没关系，第一次都是这样，下次来我再教你。” | Ibu Da Wen berkata, "Tidak apa-apa, pertama kali memang begitu; lain kali datang, ibu ajari lagi."
 
-三天以后，他们要回北京了。 | Tiga hari kemudian, mereka harus kembali ke Beijing.
+三天以后，大文要回上海上班了。 | Tiga hari kemudian, Da Wen harus kembali bekerja ke Shanghai.
 大文的母亲送他们到火车站，拉着安妮的手说：“有空{kòng}就常回来。” | Ibu Da Wen mengantar mereka ke stasiun, memegang tangan Ani dan berkata, "Kalau ada waktu, sering-seringlah pulang."
-火车开了，安妮看着窗户外边，觉得自己好像多了一个家。 | Kereta berangkat; Ani memandang ke luar jendela dan merasa seolah dirinya punya satu keluarga lagi.
+坐在回家的公共汽车上，安妮看着窗户外边，觉得自己好像多了一个家。 | Di bus dalam perjalanan pulang, Ani memandang ke luar jendela dan merasa seolah dirinya punya satu keluarga lagi.
 ! 印度尼西亚 | Yìndùníxīyà | Indonesia
 ! 北京 | Běijīng | Beijing
 ! 时代 | shídài | masa, zaman
+! 哈尔滨 | Hā'ěrbīn | Harbin (kota di timur laut)
+! 上海 | Shànghǎi | Shanghai
 ? Apa pekerjaan ayah Da Wen? | *Sopir taksi | Guru SD | Koki hotel | Dokter gigi
 ? Mengapa anak-anak suka Imlek? | *Bisa menerima angpao | Tidak perlu ke sekolah | Bisa main sepak bola | Bisa tidur sampai larut
 ? Menurut ayah Da Wen, apa yang paling penting antarmanusia? | *Persahabatan | Uang | Pekerjaan | Kewarganegaraan
@@ -163,7 +165,7 @@
 小李还带了一瓶葡萄酒和一瓶白酒，不喝酒的人就喝果汁和汽水。 | Xiao Li juga membawa sebotol anggur dan sebotol baijiu; yang tidak minum alkohol minum jus dan soda.
 大家一起干杯：“为了美食，干杯！” | Semua bersulang bersama, "Demi kuliner lezat, bersulang!"
 小李说：“这些西红柿是我妈妈自己种{zhòng}的，比超市里的新鲜多了。” | Xiao Li berkata, "Tomat-tomat ini ditanam ibuku sendiri, jauh lebih segar daripada yang di supermarket."
-有人吃了一个葡萄，说：“哎呀，太酸了！” | Seseorang memakan sebutir anggur dan berkata, "Aduh, asam sekali!"
+有人尝了尝葡萄，说：“哎呀，太酸了！” | Seseorang mencicipi anggurnya dan berkata, "Aduh, asam sekali!"
 吃完饭，大家一边吃零食，一边喝茶。茶叶是同事从南方带来的，非常香。 | Selesai makan, semua makan camilan sambil minum teh. Daun tehnya dibawa rekan kerja dari selatan, harum sekali.
 小李说：“下次我请大家去一家小餐厅，那里的菜有妈妈做的味道。” | Xiao Li berkata, "Lain kali aku traktir kalian di sebuah restoran kecil; masakan di sana terasa seperti masakan ibu."
 ! 瓶 | píng | botol (kata satuan)
@@ -424,8 +426,8 @@
 ! 美子 | Měizǐ | Miko (nama orang)
 ! 刘 | Liú | Liu (nama marga)
 ! 北京 | Běijīng | Beijing
-十月，研究生考试开始报名了，安妮在网上报了名。 | Pada bulan Oktober, pendaftaran ujian S2 dibuka, dan Ani mendaftar secara daring.
-她报考的是北京一所大学的语言学院，专业是汉语教育。 | Yang dia daftar adalah fakultas bahasa di sebuah universitas di Beijing, jurusan pendidikan bahasa Mandarin.
+研究生考试十月才{cái}开始报名，可是安妮早就选好了学校。 | Pendaftaran ujian S2 baru dibuka bulan Oktober, tetapi Ani sudah lama menentukan kampusnya.
+她要报考的是北京一所大学的语言学院，专业是汉语教育。 | Yang akan dia lamar adalah fakultas bahasa di sebuah universitas di Beijing, jurusan pendidikan bahasa Mandarin.
 本科的时候，她学的就是汉语，所以这个专业很适合她。 | Saat S1, dia memang belajar bahasa Mandarin, jadi jurusan ini sangat cocok baginya.
 考试分为笔试和面试，笔试要考四门课程。 | Ujiannya terbagi menjadi ujian tertulis dan wawancara; ujian tertulisnya mencakup empat mata kuliah.
 
@@ -459,7 +461,7 @@
 ! 所 | suǒ | kata satuan untuk sekolah, universitas
 ! 报 | bào | mendaftar (报名)
 
-考试前一个月，小张送给安妮一个本子，上面是他自己整理的语法和词语。 | Sebulan sebelum ujian, Xiao Zhang memberi Ani sebuah buku catatan berisi tata bahasa dan kosakata yang dia rangkum sendiri.
+十月，他们一起在网上报了名；考试前一个月，小张送给安妮一个本子，上面是他自己整理的语法和词语。 | Bulan Oktober mereka mendaftar bersama secara daring; sebulan sebelum ujian, Xiao Zhang memberi Ani sebuah buku catatan berisi tata bahasa dan kosakata yang dia rangkum sendiri.
 安妮也送给他一本英语书。 | Ani juga memberinya sebuah buku bahasa Inggris.
 他们说好，不管谁考上了，都要请对方吃饭。 | Mereka sepakat, siapa pun yang lulus harus mentraktir yang lain makan.
 ? Jurusan apa yang dipilih Ani? | *Pendidikan bahasa Mandarin | Sastra dan bahasa Inggris | Ekonomi dan bisnis | Hukum internasional
@@ -603,7 +605,7 @@
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 大文 | Dà Wén | Da Wen (nama orang)
 ! 北京 | Běijīng | Beijing
-安妮的生日在四月，可是大文说他工作太忙，不能来北京。 | Ulang tahun Ani di bulan April, tetapi Da Wen bilang dia terlalu sibuk bekerja dan tidak bisa datang ke Beijing.
+今年四月，安妮快过{guò}生日了，可是大文说他工作太忙，不能来北京。 | April tahun ini, ulang tahun Ani sudah dekat, tetapi Da Wen bilang dia terlalu sibuk bekerja dan tidak bisa datang ke Beijing.
 安妮心里有点儿不满，可是她没有说。 | Ani sedikit tidak puas di dalam hati, tetapi dia tidak mengatakannya.
 两个_人在两个城市，一个月才_能见一次面，她觉得爱情也有很多烦恼。 | Dua orang di dua kota, sebulan hanya bisa bertemu sekali; dia merasa cinta pun banyak risaunya.
 生日那天，她下班回家，看到门口站着一个_人，手里拿着鲜花——是大文！ | Pada hari ulang tahunnya, dia pulang kerja dan melihat seseorang berdiri di depan pintu memegang bunga—itu Da Wen!
@@ -640,7 +642,7 @@
 ! 胡同 | hútòng | hutong (gang tradisional Beijing)
 ! 犯 | fàn | berbuat (salah)
 
-那天晚上，她在日记里写：“他忘过{guo}我的生日，我也对他生过{guo}气。谁都会犯错误，改了就好。” | Malam itu dia menulis di buku harian, "Dia pernah lupa ulang tahunku, aku pun pernah marah kepadanya. Siapa pun bisa salah, asal mau berubah."
+那天晚上，她在日记里写：“他忘过{guo}我的生日，我也生过{guo}他的气。谁都会犯错误，改了就好。” | Malam itu dia menulis di buku harian, "Dia pernah lupa ulang tahunku, aku pun pernah marah kepadanya. Siapa pun bisa salah, asal mau berubah."
 ? Mengapa Ani awalnya tidak puas? | *Da Wen bilang tidak bisa datang | Da Wen lupa membawa bunga | Restorannya terlalu mahal | Dia harus lembur malam itu
 ? Apa yang dilakukan Da Wen di restoran? | *Menyanyikan sebuah lagu | Membuat kue ulang tahun | Menari di depan semua orang | Membaca puisi cinta
 ? Berapa lama Da Wen bisa tinggal di Beijing? | *Dua hari | Seminggu | Sebulan | Satu hari
@@ -672,15 +674,16 @@
 周末，她和同事们一起去吃饭，大家聊得很愉快。 | Akhir pekan, dia makan bersama rekan-rekannya, dan mereka mengobrol dengan sangat menyenangkan.
 同事说：“你今天怎么这么兴奋？” 安妮说：“因为我终于休息了一天！” | Seorang rekan berkata, "Kenapa hari ini kamu bersemangat sekali?" Ani berkata, "Karena akhirnya aku beristirahat sehari!"
 ! 杯 | bēi | cangkir, gelas (kata satuan)
+! 卡片 | kǎpiàn | kartu
 
 从那天起，安妮每天晚上都出去散步二十_分钟，不带手机。 | Sejak hari itu, setiap malam Ani keluar berjalan-jalan dua puluh menit tanpa membawa ponsel.
 她发现，走路的时候，很多问题好像就不那么难了。 | Dia menyadari, saat berjalan kaki, banyak masalah sepertinya tidak sesulit itu lagi.
 有_时候她会给自己买一杯热牛奶，一边走一边喝。 | Kadang dia membeli segelas susu hangat untuk dirinya, diminum sambil berjalan.
 三个月过得很快，考试的日子越来越近了，可是这一次，她不那么害怕了。 | Tiga bulan berlalu dengan cepat, hari ujian makin dekat, tetapi kali ini dia tidak begitu takut lagi.
 
-考试前一天，同事们送给她一张卡，上面写着：“安妮，你是最棒的！” | Sehari sebelum ujian, rekan-rekan memberinya sebuah kartu bertuliskan, "Ani, kamu yang terhebat!"
+考试前一天，同事们送给她一张卡片，上面写着：“安妮，你是最棒的！” | Sehari sebelum ujian, rekan-rekan memberinya sebuah kartu bertuliskan, "Ani, kamu yang terhebat!"
 那个被她批评过{guo}的同事也写了：“加油，我们都支持你！” | Rekan yang pernah dia marahi juga menulis, "Semangat, kami semua mendukungmu!"
-安妮把卡放在书包里，带去了考试的地方。 | Ani menaruh kartu itu di tasnya dan membawanya ke tempat ujian.
+安妮把卡片放在书包里，带去了考试的地方。 | Ani menaruh kartu itu di tasnya dan membawanya ke tempat ujian.
 ? Mengapa Ani memarahi rekannya? | *Dia sangat tertekan menjelang ujian | Rekannya datang terlambat ke rapat | Rekannya mengejeknya di depan orang | Dia lapar karena belum makan siang
 ? Apa yang dilakukan Miko untuk menghibur Ani? | *Mendengarkan dengan sabar dan bercerita lucu | Mengajaknya berlibur ke luar kota selama seminggu penuh | Memberinya hadiah yang mahal | Memarahinya agar dia sadar
 ? Apa yang diberikan Ani kepada rekannya? | *Secangkir kopi | Sebuah kue | Seikat bunga | Sebuah buku
@@ -870,7 +873,7 @@
 
 考试的教室在学院的三楼，门口已经站满了考生。 | Ruang ujiannya di lantai tiga fakultas; di depan pintu sudah penuh peserta ujian.
 有的人在看书，有的人在吃面包，还有的人一直不说话。 | Ada yang membaca buku, ada yang makan roti, ada juga yang diam saja.
-安妮找到了自己的座位，前面是一个比她大很多的男人。 | Ani menemukan tempat duduknya; di depannya seorang pria yang jauh lebih tua darinya.
+安妮找到了自己的座位，前面坐着一个比她大很多的男人。 | Ani menemukan tempat duduknya; di depannya duduk seorang pria yang jauh lebih tua darinya.
 他告诉安妮，他已经考了三次了，今年是最后一次。 | Dia memberi tahu Ani bahwa dia sudah tiga kali ikut ujian, tahun ini yang terakhir.
 “我四十岁了，可是我还想试一试。” | "Saya sudah empat puluh tahun, tetapi saya masih ingin mencoba."
 安妮听了很感动，说：“祝你成功！” | Ani terharu mendengarnya dan berkata, "Semoga berhasil!"
@@ -1000,7 +1003,7 @@
 楼里的人都跑了出来。有一位老奶奶走不动，安妮和邻居们一起把她抬了出去。 | Semua penghuni gedung berlari keluar. Ada seorang nenek yang tidak kuat berjalan; Ani dan para tetangga bersama-sama menggotongnya keluar.
 原来，一个年轻人做饭的时候忘了关火，引起了这场{cháng}火。 | Ternyata, seorang pemuda lupa mematikan kompor saat memasak, sehingga menyebabkan kebakaran ini.
 还好火不大，邻居们很快就用水把火灭了，也没有人受伤。 | Untung apinya tidak besar; para tetangga cepat memadamkannya dengan air, juga tidak ada yang terluka.
-那个年轻人很后悔，说：“我差点儿使大家失去了家。” | Pemuda itu sangat menyesal dan berkata, "Aku hampir membuat semua orang kehilangan rumah."
+那个年轻人很后悔，他的粗心差点儿使大家失去了家。 | Pemuda itu sangat menyesal; kecerobohannya hampir membuat semua orang kehilangan rumah.
 第二天，楼里停了电，电梯也暂停使用了。 | Keesokan harinya, listrik di gedung padam, lift juga untuk sementara tidak bisa dipakai.
 工人们来修理厨房，说要修三天。 | Para pekerja datang memperbaiki dapur itu, katanya butuh tiga hari.
 管理人员给大家提供了热水和吃的，还{hái}请每家填写一张表：电话是多少，需要什么。 | Pengelola gedung menyediakan air panas dan makanan, juga meminta setiap rumah mengisi formulir: nomor teleponnya dan apa yang dibutuhkan.
@@ -1172,7 +1175,7 @@
 ! 雅加达 | Yǎjiādá | Jakarta
 ! 北京 | Běijīng | Beijing
 ! 印度尼西亚语 | Yìndùníxīyàyǔ | bahasa Indonesia
-八月，他们坐飞机到了雅加达，又坐了大约四个小时的车，才到安妮的村子。 | Pada bulan Agustus, mereka naik pesawat ke Jakarta, lalu naik mobil sekitar empat jam lagi, baru tiba di desa Ani.
+八月，他们坐飞机到了雅加达，又坐了大约三个小时的车，才到安妮的村子。 | Pada bulan Agustus, mereka naik pesawat ke Jakarta, lalu naik mobil sekitar tiga jam lagi, baru tiba di desa Ani.
 大文从来没有来过{guo}这么远的地方。 | Da Wen belum pernah datang ke tempat sejauh ini.
 本来他很紧张，可是安妮的家人对他非常热情。 | Awalnya dia sangat gugup, tetapi keluarga Ani sangat ramah kepadanya.
 安妮的妈妈不仅做了一桌子菜，并且请了全村的人来吃饭。 | Ibu Ani tidak hanya memasak hidangan satu meja penuh, tetapi juga mengundang seluruh desa untuk makan.
@@ -1206,7 +1209,7 @@
 ! 村子 | cūnzi | desa
 
 那天晚上，大家一边吃一边聊，一直到很晚。 | Malam itu, semua makan sambil mengobrol sampai larut.
-? Bagaimana mereka sampai ke desa Ani? | *Pesawat ke Jakarta, lalu mobil empat jam | Naik kereta dari Jakarta semalaman, lalu naik ojek | Naik kapal dari pelabuhan Jakarta | Naik pesawat langsung ke desa itu
+? Bagaimana mereka sampai ke desa Ani? | *Pesawat ke Jakarta, lalu mobil tiga jam | Naik kereta dari Jakarta semalaman, lalu naik ojek | Naik kapal dari pelabuhan Jakarta | Naik pesawat langsung ke desa itu
 ? Menurut kebiasaan setempat, makan harus memakai apa? | *Tangan kanan | Sumpit | Tangan kiri | Sendok garpu
 ? Mengapa ayah Ani makin menyukai Da Wen? | *Da Wen memperbaiki televisi tua | Da Wen membawa banyak hadiah | Da Wen pandai memasak | Da Wen fasih berbahasa Indonesia
 

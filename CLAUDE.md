@@ -54,7 +54,7 @@ Setelah mengubah sumber, jalankan `pip install pypinyin`, lalu `python3 scripts/
 menulis `web/readings.json` dan melaporkan kata di atas level (`DI ATAS LEVEL`) atau kata yang tidak ada di kamus.
 Kata seperti itu diperbaiki dengan mengganti katanya, menambahkannya ke glosarium (`! 词 | cí | arti`), atau memberi
 pemisah `_` bila pemotongan katanya keliru (`每个_人`). Untuk pinyin yang salah pilih, tambahkan `{bacaan}`
-sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/hanzi-font.py`.
+sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/hanzi-font.py` (`test/font.test.js` gagal kalau terlupa).
 Cerita per bab ada di `scripts/readings/bab<level>.txt` dengan id `b<level>-<bab>` (mis. `b1-04` untuk set
 `hsk1-04`). Pembangun menambahkan `bab` dan `bt` (judul bab) dan melaporkan `kata bab: x/y`. Uji meminta setiap
 cerita memakai minimal 60% kata babnya. Cerita satu tingkat bersambung (tokoh yang sama), dan kosakatanya
@@ -77,6 +77,7 @@ dan 下不下雨, dan paruh kedua kata kerja yang diulang (看看 kàn kan; daft
 nada penuh, lihat `sentencePlan()`). 场 untuk hujan, salju, sakit, dan kebakaran ditandai `场{cháng}`, untuk pertandingan dan pertunjukan chǎng.
 个人 sesudah angka, 每, 几, 多, 两, dan 半 dipisah menjadi 个 + 人 otomatis. 不 yang berarti "tidak bisa" juga ringan (听不懂 tīng bu dǒng) bila kata kerja dan hasilnya ada di `CANNOT`.
 过 sesudah kata yang tidak ada di `GUO_AFTER`/`GUO4_AFTER` wajib ditandai `过{guo}` (pernah) atau `过{guò}` (lewat).
+Marga di glosarium yang juga kata biasa (高, 张, 钱) dibaca sebagai nama hanya di samping 小/老/姓 atau sebutan (`TITLES`); selain itu ditandai, mis. `工资不高{gāo}`.
 Hanzi tunggal berbacaan dua (`MARKED`: 长 只 种 干 假 数 倒 转 落 划 吐 量 调 空 当 结 称 露 为 …) selalu ditandai, mis. `长{zhǎng}`; begitu pula 着
 sesudah kata di `ZHAO_AFTER` (睡着{zháo}). Tanpa tanda, pembangun melaporkannya dan tidak menebak.
 Tanda di tengah kata yang lebih panjang tidak dipakai: `地{de}点头` terpotong 地点|头. Pembangun melaporkannya bila bacaannya bertentangan dengan katanya; beri `_`.
@@ -94,12 +95,20 @@ mempertahankan inti yang salah. Jangan memakai kejadian lain dari bab yang sama 
 sebagai jawaban yang benar juga.
 Kesinambungan cerita bab: kebun kopi paman Ani (叔叔) ada di kampung halamannya di Indonesia. Kebun kopi di Yunnan ada di
 kampung 老周 (rekan kerja Da Wen, HSK 5); di HSK 6 dikelola tetangganya, yang dipanggil 舅舅 oleh seluruh desa (mulai `b6-11`),
-bukan keluarga Da Wen. 叔叔 di HSK 6 = adik ayah Da Wen, ayah 乐乐 (Lele). Da Wen lahir di Harbin, liburan musim panas masa kecilnya
-di rumah halaman kakek-neneknya di Beijing. 小李 perempuan; 阿强 = teman kuliah Da Wen, pekerja pabrik di `b4-11` = 阿伟.
+bukan keluarga Da Wen (dari Kunming enam jam naik mobil; desa itu punya internet sejak `b5-33`). 叔叔 di HSK 6 = adik ayah Da Wen, ayah 乐乐 (Lele).
+Kedua orang tua Da Wen berasal dari Beijing: mereka bekerja di Harbin sewaktu dia kecil dan pindah kembali setahun sebelum `b4-02`; musim panas masa
+kecilnya di rumah halaman kakek-neneknya di Beijing. Ayahnya dulu bekerja di pembangkit listrik, lalu sopir taksi (`b4-02`); ibunya guru SD.
+Ani besar di desa pegunungan, tiga jam naik mobil dari Jakarta lewat jalan baru (`b4-08`, `b4-27`); orang tuanya pindah ke Jakarta setahun sebelum `b6-01`.
+Ani tiba di Beijing empat tahun sebelum tahun ke-0 dan baru kenal 刘教授 di `b4-10`. 小李 perempuan dan sudah menikah (`b5-03`), jadi pengiring
+pengantin Ani 美子 (`b5-15`); 阿强 = teman kuliah Da Wen, pekerja pabrik di `b4-11` = 阿伟.
 Waktu: Ani mulai S2 September tahun ke-0 (`b4-29`), menikah Oktober tahun ke-1, 山山 lahir Oktober tahun ke-5, HSK 6 dari Imlek
 tahun ke-6 sampai Agustus tahun ke-11.
 Da Wen mulai bekerja dua tahun sebelum tahun ke-0 (`b3-19`, musim gugur), jadi tiga tahun di `b5-17` dan enam tahun di `b5-43`. Kucing 馒头 milik Da Wen (`b3-19`, `b4-21`),
 lalu tinggal di rumah 姥姥 (`b5-30`, `b5-37`) dan diambil lagi di `b6-08`. Kelenteng di Semarang ditulis 三保洞 (Sam Poo Kong), kotanya 三宝垄.
+Perusahaan 山里的咖啡 berdiri Januari tahun ke-5 (`b5-43`), usaha 阿强 sendiri sejak `b5-17`. Mesin sangrai kecil yang dipatenkan ada di desa sejak
+`b6-29`; mesin tua yang dibeli bekas ada di sekolah kopi (`b6-40`, `b6-43`, lalu di museum `b6-49`). Ulang tahun Ani 15 April (`b4-14`, `b5-08`);
+orang tuanya sudah enam puluhan di `b4-17` dan `b5-01`. Bab yang mundur dalam waktu diberi tanda di kalimat pertama (今年四月…).
+Sebelum menulis 第一次 atau 从来没有, cari dulu di bab sebelumnya apakah hal itu memang belum pernah terjadi.
 Gaya kalimat: sesudah menulis, baca ceritanya **hanya dari teks Mandarin** (terjemahan ditutup) dan ganti yang terasa seperti terjemahan. Yang
 pernah harus diganti: 咖啡后面的故事 → 背后; 一句也说不出来 → 一句话也说不出来; 认识了八年 → 认识八年了; 取血 → 抽血; 一份咖啡 → 一杯咖啡;
 竞争很厉害 → 很大/很激烈; 桌子上一下子安静了 → 大家一下子都安静了; 拿着机器的年轻人 → 拿着摄像机的年轻人; pokok kalimat yang diulang di setiap anak kalimat (她…，她… → 她…，…).

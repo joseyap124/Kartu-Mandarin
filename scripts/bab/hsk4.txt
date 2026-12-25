@@ -201,7 +201,7 @@
 要是有时间[就好了]。 | Andai saja ada waktu. | 才行 | 极了 | 就是了
 
 @ hsk4-10
-> Pendaftaran ujian S2 sudah dibuka. Ani mendatangi kampus yang dia pilih.
+> Ani sudah menentukan kampus untuk S2, lalu pergi melihatnya.
 * 2 11 9
 * 16 Apa yang paling ditakuti Ani di sekolah dulu? | Menjawab di depan kelas | Berlari di lapangan | Ujian akhir semester | Guru yang mengabsen
 * 23 Apa yang diajarkan Ani kepada Xiao Zhang? | Bahasa Inggris lisan | Tata bahasa Mandarin | Sejarah Tiongkok | Cara mengarang
@@ -475,7 +475,7 @@
 * 26 Bagaimana kabar hasil wawancara Ani? | Ditunda seminggu | Ani tidak lulus | Ani lulus | Suratnya hilang
 * 28 Apa yang diajarkan Ani kepada nenek itu? | Memakai ponsel | Membuat pangsit | Memotret | Berbahasa Inggris
 + g4-03 | 使: membuat, menyebabkan
-我差点儿[使]大家失去了家。 | Aku hampir membuat semua orang kehilangan rumah.
+他的粗心差点儿[使]大家失去了家。 | Kecerobohannya hampir membuat semua orang kehilangan rumah.
 - 使 berarti “membuat, menyebabkan” dan lebih formal daripada 让.
 - Sesudah 使 ada orangnya, lalu perasaan atau akibatnya: 使人难过.
 = sebab + 使 / 让 + orang + perasaan / akibat

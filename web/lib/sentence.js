@@ -10,6 +10,7 @@ export const isWord = (t) => HAN.test(t[0]);
 /** Sentences of one HSK level (or of chapter `id`) that are a good length for a drill (3 to 12 words, 16 from HSK 3). */
 export function sentencesOf(readings, lv, id = '') {
   const out = [];
+  const seen = new Set(); // a short sentence (大家都笑了。) can be in several stories: once is enough
   // One chapter has few sentences, so its longer ones are kept too.
   const max = id ? 24 : lv <= 2 ? 12 : 16;
   for (const p of readings) {
@@ -19,7 +20,9 @@ export function sentencesOf(readings, lv, id = '') {
       // A sentence cut from the middle of a longer quotation has an unpaired quote mark: skip it.
       const paired = (zh.match(/“/g) || []).length === (zh.match(/”/g) || []).length;
       words.forEach(([w, py], j) => { if (j && /^[A-ZĀÁǍÀĒÉĚÈŌÓǑÒ]/u.test(py) && !words[j - 1][0].endsWith('“') && !/[节的]$/u.test(w)) NAMES.add(w); });
-      if (n >= 3 && n <= max && paired) out.push({ id: `${p.id}:${out.length}:${k}`, zh, words, tr });
+      if (n < 3 || n > max || !paired || seen.has(zh)) return;
+      seen.add(zh);
+      out.push({ id: `${p.id}:${out.length}:${k}`, zh, words, tr });
     }));
   }
   return out;
@@ -44,7 +47,9 @@ const JOINED = new Set(`回家 吃饭 聊天 唱歌 吃药 下雪 看书 回国 
 
 /** Names in the readings: words written with a capital in pinyin away from the start of a sentence. */
 const NAMES = new Set();
-const isSurname = (w) => w.length === 1 && NAMES.has(w);
+/** Family names known without a story's glossary, so that 王老师 is one tile whatever was opened before. */
+const SURNAMES = new Set('王李张刘陈杨赵黄周吴林钱孙徐郭');
+const isSurname = (w) => w.length === 1 && (SURNAMES.has(w) || NAMES.has(w));
 /** Titles after a surname: 王先生 is one tile and one person. */
 const TITLE = new Set('教授 老师 先生 女士 小姐 阿姨 叔叔 经理 总 医生 大夫 师傅 同学'.split(' '));
 

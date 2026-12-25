@@ -128,6 +128,11 @@ def parse(path):
 TWICE = set('看听说问想试走坐聊拍摸摇挠尝帮等讲学开转谈读写玩找猜查')  # not 画画, 数数: verb and object
 
 
+# What stands next to a family name: 小张, 他姓高, 高会计, 钱教授.
+NAME_AFTER = {'小', '老', '姓'}
+TITLES = set('会计 经理 教授 老师 医生 大夫 律师 师傅 大爷 阿姨 先生 女士 老板 主任 总'.split())
+
+
 def toneless(p):
     """The syllable without its tone mark (ü keeps its dots)."""
     return unicodedata.normalize('NFC', re.sub('[\u0300\u0301\u0304\u030c]', '', unicodedata.normalize('NFD', p)))
@@ -173,6 +178,11 @@ def tokens(zh, gl, report, cap=True):
     twice = lambda k: 0 < k < len(out) and out[k][0] == out[k - 1][0]
     for k, (w, p) in enumerate(out):
         if w in TWICE and twice(k) and k not in fixed and not twice(k - 2) and not twice(k + 2): out[k][1] = toneless(p)
+    # A family name that is also a word (高, 钱, 张) is the name only next to 小/老/姓 or a title: 工资不高 needs 高{gāo}.
+    for k, (w, p) in enumerate(out):
+        if k in fixed or len(w) > 1 or w not in gl or w not in READ or not p[:1].isupper(): continue
+        if (out[k - 1][0] if k else '') not in NAME_AFTER and (out[k + 1][0] if k + 1 < len(out) else '') not in TITLES:
+            report.setdefault('nama', []).append(''.join(t[0] for t in out[max(0, k - 3):k + 3]))
     # 地 alone is the particle de (慢慢地走) or the noun dì (地上, 一地); only 地上/下/里/面 or a
     # following punctuation mark is taken as dì without a mark. Everything else needs 地{de} or 地{dì}.
     for k, (w, p) in enumerate(out):
@@ -258,6 +268,7 @@ def main():
             if report['unknown']: print('   TIDAK DI KAMUS:', ' '.join(sorted(report['unknown']))); problems += 1
             if report.get('di'): print('   地 de/dì? tandai 地{de} atau 地{dì}:', ' | '.join(report['di'])); problems += 1
             if report.get('dei'): print('   得 děi/dé? tandai 得{děi}, 得{dé} atau 得{de}:', ' | '.join(report['dei'])); problems += 1
+            if report.get('nama'): print('   nama marga atau kata biasa? tandai mis. 高{gāo}:', ' | '.join(report['nama'])); problems += 1
             if report.get('guo'): print('   过 guo/guò? tandai 过{guo} atau 过{guò}:', ' | '.join(report['guo'])); problems += 1
             if report.get('dua'): print('   dua bacaan, tandai mis. 长{cháng} atau 长{zhǎng}:', ' | '.join(report['dua'])); problems += 1
             if report.get('tanda'): print('   tanda bacaan bertentangan dengan katanya, beri _ sesudahnya:', ' | '.join(report['tanda'])); problems += 1

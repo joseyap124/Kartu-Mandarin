@@ -62,7 +62,10 @@ export function buildMock({ words, readings, lv, rand = Math.random }) {
   for (let l = 1; l <= lv; l++) for (const w of levelWords(words, l)) if (!below.has(w.h)) { below.set(w.h, w); levelOfWord.set(w.h, l); }
   // Sentences of this level first, then of the levels below, never one twice.
   let sents = [];
-  for (let l = lv; l >= 1 && sents.length < 140; l--) sents.push(...mix(sentencesOf(readings, l)));
+  const seen = new Set();
+  for (let l = lv; l >= 1 && sents.length < 140; l--) {
+    for (const s of mix(sentencesOf(readings, l))) if (!seen.has(s.zh)) { seen.add(s.zh); sents.push(s); }
+  }
   const take = (n, ok = () => true) => {
     const got = [];
     sents = sents.filter((s) => { if (got.length < n && ok(s)) { got.push(s); return false; } return true; });

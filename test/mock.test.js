@@ -40,6 +40,15 @@ for (let lv = 1; lv <= 6; lv++) {
   });
 }
 
+test('a sentence that stands in two stories, also of two levels, comes up once', () => {
+  // The texts of HSK 2 once more, as texts of HSK 1 and as other texts of HSK 2.
+  const twin = readings.filter((p) => p.lv === 2).flatMap((p) => [p, { ...p, id: `${p.id}x` }, { ...p, id: `${p.id}y`, lv: 1 }]);
+  for (let run = 0; run < 5; run++) {
+    const zh = buildMock({ words, readings: twin, lv: 2, rand }).qs.filter((q) => q.s).map((q) => q.s.zh);
+    assert.equal(new Set(zh).size, zh.length);
+  }
+});
+
 test('grading: each section is worth 100, and 60% of the total passes', () => {
   const m = buildMock({ words, readings, lv: 2, rand });
   const all = m.qs.map((q) => (q.type === 'wo' ? q.s.words.filter(isWord).map((t) => t[0]) : q.type === 'wh' ? q.answer : q.answer));

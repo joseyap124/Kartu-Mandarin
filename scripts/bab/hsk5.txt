@@ -343,7 +343,7 @@
 @ hsk5-15
 > Hari pernikahan Ani dan Da Wen tiba. Keluarga dan teman-teman berkumpul di taman.
 * 2 19 31
-* 12 Apa tugas Xiao Li hari ini? | Menjadi pengiring pengantin | Membacakan puisi | Memimpin upacara | Memasak untuk tamu
+* 12 Apa tugas Miko hari ini? | Menjadi pengiring pengantin | Membacakan puisi | Memimpin upacara | Memasak untuk tamu
 * 24 Bagaimana bahasa Mandarin Ani lima tahun lalu? | Masih tingkat dasar | Sudah sangat lancar | Hanya bisa menulis | Sama bagusnya dengan sekarang
 * 34 Mengapa wajah Ani merah? | Malu mendengar puisi itu | Terlalu banyak minum | Terbakar matahari | Habis menangis
 * 39 Mengapa Ani tidak takut lagi? | Mulai sekarang dia tidak sendirian | Bahasa Mandarinnya sudah lancar | Ujiannya sudah selesai | Dia akan pulang ke Indonesia
@@ -941,7 +941,7 @@
 请帮我看一[眼]，这个字写得{de}对不对？ | Tolong lihat sebentar, benarkah hanzi ini ditulis begini? | 口 | 朵 | 批
 
 @ hsk5-42
-> Ani dan Da Wen terbang ke Jakarta untuk pernikahan Lisa. Da Wen belum pernah ke kota itu.
+> Ani dan Da Wen terbang ke Jakarta untuk pernikahan Lisa. Dulu Da Wen hanya singgah di kota itu.
 * 6 20 32
 * 4 Berapa suhu di Jakarta waktu itu? | Tiga puluh derajat | Lima derajat | Dua puluh derajat | Minus lima derajat
 * 13 Berapa lama membuat sehelai kain itu dengan tangan? | Sebulan | Sehari | Setahun | Sejam

@@ -80,6 +80,13 @@ test('a spoken answer matches any right order, homophones and digits included', 
   assert.equal(spokenMatch('我再家', W('我 在 家'), readings), '我在家', 'same reading, other character');
 });
 
+test('a family name and a title are one tile before any story made the name known', () => {
+  const tiles = (s) => chunksOf(s.split(' ').map((w) => [w, ''])).map((t) => t.w).join('|');
+  assert.equal(tiles('下面 请 李 老师 发言'), '下面|请|李老师|发言');
+  assert.equal(tiles('我 想 向 老师 请假'), '我|想|向|老师|请假');
+  assert.equal(tiles('墙上 有 一 张 老师 的 照片'), '墙上|有|一张|老师|的|照片');
+});
+
 test('A不A, 看一看, 后边 and a surname with its title are one tile', () => {
   const tiles = (s) => chunksOf(W(s)).map((c) => c.w).join('|');
   knowNames(['王', '安妮']);
