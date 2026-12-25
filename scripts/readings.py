@@ -64,7 +64,7 @@ def first_tone(p):
     return 5
 
 
-SPLIT_BEFORE = {('有时', '间'), ('十分', '钟'), ('不同', '意')}
+SPLIT_BEFORE = {('有时', '间'), ('十分', '钟'), ('不同', '意'), ('好多', '了'), ('好不', '好'), ('学会', '了')}
 COUNTS = '一二三四五六七八九十百千两几多每半'  # after one of these 个人 is 个 + 人 (每个人, 十几个人), not 个人 "personal"
 
 
@@ -82,7 +82,8 @@ def segment(text, gl):
             out.append(text[i:j]); i = j; continue
         n = min(maxlen, len(text) - i)
         while n > 1 and not (all(HAN.match(c) for c in text[i:i + n]) and has(text[i:i + n])): n -= 1
-        # Longest match is wrong here: 有时+间 → 有 时间, 十分+钟 → 十 分钟, 不同+意 → 不 同意.
+        # Longest match is wrong here: 有时+间 → 有 时间, 十分+钟 → 十 分钟, 不同+意 → 不 同意,
+        # 好多+了 → 好 多 了 (much better, not "many"), 好不+好 → 好 不 好, 学会+了 → 学 会 了 (not the learned society).
         if (text[i:i + n], text[i + n:i + n + 1]) in SPLIT_BEFORE: n = 1
         if text[i:i + n] == '不见' and out and out[-1] in ('看', '听'): n = 1  # 看不见 (cannot see), not 不见 (gone)
         if text[i:i + n] == '个人' and out and out[-1][-1] in COUNTS:
@@ -163,6 +164,10 @@ def tokens(zh, gl, report, cap=True):
                 report['poly'].append(f'{w}: {"/".join(rs)} → {p}   ({plain})')
         else:
             report['unknown'].add(w); p = ''.join(ctx[start:pos])
+        # A mark inside a longer word is not used: right in 长{zhǎng}大, but 地{de}点头 was cut as 地点|头 and needs a _.
+        for i in range(start, end):
+            if i in forced and forced[i] not in p.lower():
+                report.setdefault('tanda', []).append(f'{plain[max(0, start - 3):start]}[{w} {p}]{plain[pos:pos + 3]} ({plain[i]}{{{forced[i]}}})')
         out.append([w, p])
     # A repeated verb loses the tone of its second half (看看 kàn kan), but not in 走走停停.
     twice = lambda k: 0 < k < len(out) and out[k][0] == out[k - 1][0]
@@ -255,6 +260,7 @@ def main():
             if report.get('dei'): print('   得 děi/dé? tandai 得{děi}, 得{dé} atau 得{de}:', ' | '.join(report['dei'])); problems += 1
             if report.get('guo'): print('   过 guo/guò? tandai 过{guo} atau 过{guò}:', ' | '.join(report['guo'])); problems += 1
             if report.get('dua'): print('   dua bacaan, tandai mis. 长{cháng} atau 长{zhǎng}:', ' | '.join(report['dua'])); problems += 1
+            if report.get('tanda'): print('   tanda bacaan bertentangan dengan katanya, beri _ sesudahnya:', ' | '.join(report['tanda'])); problems += 1
             if '-v' in sys.argv:
                 for x in report['poly']: print('   ', x)
             if len(ps['q']) < 2: print('   KURANG SOAL'); problems += 1

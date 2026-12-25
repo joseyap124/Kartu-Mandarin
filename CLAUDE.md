@@ -63,14 +63,15 @@ boleh dari seluruh tingkat itu karena bab HSK disusun per topik, bukan berurutan
 Uji juga meminta panjang minimal cerita bab HSK 4/5/6: 580/900/1350 hanzi (target ±700/1000/1500, setara teks
 buku pelajaran). Jebakan pemotongan yang sering muncul: `有_时候`, `那天_下午` (天下 = HSK 6), `X十_分钟`,
 `才_能`, 没 → 没有, 杯/瓶/袋/箱/盒/桌 tidak ada di kamus sebagai satuan (ganti kalimat atau pakai glosarium),
-`成` tunggal dianggap HSK 6 (说成/换成 → ubah kalimat), `学会` = HSK 6.
+`成` tunggal dianggap HSK 6 (说成/换成 → ubah kalimat), `学会` = HSK 6 (perhimpunan ilmiah; "belajar sampai bisa" = `学_会`),
+`一_样` (satu macam) dan `一_道彩虹` (kata satuan), bukan 一样 "sama" dan 一道 "bersama".
 Jebakan lain: 话 tunggal (一句话, 说不出话) dan 的话 yang rakus (第四天的话剧) → ubah kalimat; 点儿 tanpa 一;
 kata pisah seperti 报了名/道了歉/费了劲 → 报名了/向…道歉; 妈/爸 → 妈妈/爸爸; X色 selain kata kamus → hindari.
 地 tunggal wajib ditandai `地{de}` (partikel: 慢慢地走) atau `地{dì}` (tanah, tempat), kecuali sebelum 上/下/里/面
 atau tanda baca; pembangun melaporkannya. Begitu pula 得 sesudah kata ganti, kata keterangan, atau di awal
 klausa: tandai `得{děi}` (harus: 我们得走了), `得{dé}` (mendapat: 得出结论), atau `得{de}`.
 了 sesudah 不 otomatis dibaca liǎo (吃不了); 得了 sesudah kata kerja perlu `得{de}_了{liǎo}`. Pemotongan 有时+间,
-十分+钟, dan 不同+意 diperbaiki otomatis (`SPLIT_BEFORE` di `readings.py`). Satu kata hanya punya satu entri glosarium per bab, jadi hanzi berbacaan ganda (倒 dào/dǎo) dipakai satu bacaan
+十分+钟, 不同+意, 好多+了, 好不+好, dan 学会+了 diperbaiki otomatis (`SPLIT_BEFORE` di `readings.py`). Satu kata hanya punya satu entri glosarium per bab, jadi hanzi berbacaan ganda (倒 dào/dǎo) dipakai satu bacaan
 saja dalam satu bab. 不 dan 一 di antara kata yang diulang dibaca ringan (去不去 qù bu qù, 看一看 kàn yi kàn), begitu juga 要不要
 dan 下不下雨, dan paruh kedua kata kerja yang diulang (看看 kàn kan; daftar `TWICE`, bukan 画画/数数/走走停停; rekamannya memakai
 nada penuh, lihat `sentencePlan()`). 场 untuk hujan, salju, sakit, dan kebakaran ditandai `场{cháng}`, untuk pertandingan dan pertunjukan chǎng.
@@ -78,6 +79,7 @@ nada penuh, lihat `sentencePlan()`). 场 untuk hujan, salju, sakit, dan kebakara
 过 sesudah kata yang tidak ada di `GUO_AFTER`/`GUO4_AFTER` wajib ditandai `过{guo}` (pernah) atau `过{guò}` (lewat).
 Hanzi tunggal berbacaan dua (`MARKED`: 长 只 种 干 假 数 倒 转 落 划 吐 量 调 空 当 结 称 露 为 …) selalu ditandai, mis. `长{zhǎng}`; begitu pula 着
 sesudah kata di `ZHAO_AFTER` (睡着{zháo}). Tanpa tanda, pembangun melaporkannya dan tidak menebak.
+Tanda di tengah kata yang lebih panjang tidak dipakai: `地{de}点头` terpotong 地点|头. Pembangun melaporkannya bila bacaannya bertentangan dengan katanya; beri `_`.
 Pembangun memotong kata terpanjang dari kiri, jadi kata bisa menelan huruf kata berikutnya: 认真地点头 → 地点|头. Tulis `_` di batas yang benar
 (`认真地{de}_点头`, `从_中国`, `第一天_上班`, `说的_话`). `test/segment.test.js` membandingkan potongan semua bacaan, tata bahasa, dan bab dengan
 pemotong aplikasi dan menyebut kalimat yang batasnya bersilang.
@@ -90,8 +92,12 @@ opsi terpanjang, dan juga satu-satunya opsi terpendek, masing-masing di paling b
 peluang acak 25%, jadi jangan juga membuat jawaban tidak pernah terpanjang). Cara yang dipakai: padatkan jawaban, dan perpanjang pengecoh dengan detail yang tetap
 mempertahankan inti yang salah. Jangan memakai kejadian lain dari bab yang sama sebagai pengecoh bila bisa dibaca
 sebagai jawaban yang benar juga.
-Kesinambungan cerita bab: kebun kopi paman Ani (叔叔) ada di kampung halamannya di Indonesia; kebun kopi di Yunnan
-milik paman Da Wen (舅舅, pihak ibu), dan bab HSK 6 berpegang pada itu.
+Kesinambungan cerita bab: kebun kopi paman Ani (叔叔) ada di kampung halamannya di Indonesia. Kebun kopi di Yunnan ada di
+kampung 老周 (rekan kerja Da Wen, HSK 5); di HSK 6 dikelola tetangganya, yang dipanggil 舅舅 oleh seluruh desa (mulai `b6-11`),
+bukan keluarga Da Wen. 叔叔 di HSK 6 = adik ayah Da Wen, ayah 乐乐 (Lele). Da Wen lahir di Harbin, liburan musim panas masa kecilnya
+di rumah halaman kakek-neneknya di Beijing. 小李 perempuan; 阿强 = teman kuliah Da Wen, pekerja pabrik di `b4-11` = 阿伟.
+Waktu: Ani mulai S2 September tahun ke-0 (`b4-29`), menikah Oktober tahun ke-1, 山山 lahir Oktober tahun ke-5, HSK 6 dari Imlek
+tahun ke-6 sampai Agustus tahun ke-11.
 
 ### Kata yang bisa diketuk di kalimat contoh dan "Bacaan saya"
 

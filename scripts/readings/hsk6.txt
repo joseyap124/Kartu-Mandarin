@@ -183,7 +183,7 @@
 ! 指法 | zhǐfǎ | penjarian (teknik jari)
 ! 流畅 | liúchàng | lancar, mengalir
 后来，我们商量好，她每天晚上九点半以前练完。 | Kemudian kami sepakat bahwa ia selesai berlatih setiap malam sebelum pukul setengah sepuluh.
-一个月后，楼上传来的曲子终于完整流畅了，她还特地下楼来告诉我：考级通过了。 | Sebulan kemudian, lagu dari lantai atas akhirnya mengalir utuh dan lancar, dan ia bahkan sengaja turun untuk memberi tahu saya: ujiannya lulus.
+一个月后，楼上_传来的曲子终于完整流畅了，她还特地下楼来告诉我：考级通过了。 | Sebulan kemudian, lagu dari lantai atas akhirnya mengalir utuh dan lancar, dan ia bahkan sengaja turun untuk memberi tahu saya: ujiannya lulus.
 ? Apa yang awalnya membuat penulis terganggu? | *Lagu yang sama dimainkan dua jam setiap malam | Piano dimainkan lewat tengah malam | Tetangga bertengkar setiap malam | Anak tetangga sering berlari di lantai atas
 ? Mengapa penulis batal mengeluh? | *Ia tahu anak itu sedang tertekan menjelang ujian | Ibunya langsung meminta maaf berkali-kali | Ternyata suara itu dari rumah lain | Ia takut bertengkar dengan tetangga baru
 ? Apa kesepakatan mereka? | *Latihan selesai sebelum pukul setengah sepuluh | Latihan hanya pada akhir pekan | Piano dipindah ke kamar lain | Penulis memberi les setiap malam

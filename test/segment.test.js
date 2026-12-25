@@ -34,6 +34,8 @@ test('segment: where a character can belong to either side, the usual word wins'
     '留|下来|吃|饭', '车|开|不|过去', '你|先|进去', '一起|去|吧', '不过|去年|很|冷', '通过|去年|的|努力', '晚上|来|我|家', '马上|去',
     // 最好 is "most good" before 吃的, and "had better" before 吃药
     '最|好吃|的|菜', '你|最好|吃|药', '他|最|好看',
+    // 好多 is "many", but 好|多|了 "much better"; 学会 is also a learned society; 上传 is "to upload", but 上|传|来 a sound from above
+    '身体|好|多|了', '买|了|好多|书', '好|不|好', '她|学|会|了', '山|上|传|来|歌声',
     // numbers
     '八|点|十|分', '这|点|十分|重要', '三|天|下雨', '他|的|个人|生活', '三|个|人|生活|在|一起',
     // and the first cut where it was right

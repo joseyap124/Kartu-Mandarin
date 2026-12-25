@@ -205,7 +205,7 @@
 [从]价格[来看]，这套房子比较合适。 | Dilihat dari harganya, rumah ini cukup cocok. | 对…来说 | 跟…相比 | 从…开始
 % 2
 + g5-21 | 即将: akan segera
-婚礼[即将]到来，要准备的事情还{hái}很多。 | Pernikahan akan segera tiba; masih banyak hal yang harus disiapkan.
+暑假[即将]到来，准备婚礼的时间不多了。 | Libur musim panas akan segera tiba; waktu untuk menyiapkan pernikahan tidak banyak lagi.
 - 即将 berarti “akan segera” dan dipakai dalam bahasa tulis. Dalam percakapan orang memakai 快要 … 了.
 - 早晚 berarti “cepat atau lambat”, dan 早已 berarti “sudah lama”.
 = 即将 + kata kerja
@@ -275,7 +275,7 @@
 * 38 Apa bagian tugas Ani? | Mengundang tamu dan menyiapkan pakaian | Mengurus restoran dan foto | Membeli bunga dan kue | Mencari hotel untuk orang tuanya
 * 43 Apa kata penjahit tentang jas itu? | Selisih satu sentimeter pun tidak boleh | Baru selesai tahun depan | Harganya sudah naik | Warnanya harus hitam
 + g5-12 | 再大也…: se-… apa pun
-婚礼的难度[再]大，[也]不可怕了。 | Sesulit apa pun persiapan pernikahan, itu tidak menakutkan lagi.
+准备婚礼的难度[再]大，[也]不可怕了。 | Sesulit apa pun persiapan pernikahan, itu tidak menakutkan lagi.
 - 再 + kata sifat + 也 … berarti “se-… apa pun, tetap …”.
 - 哪怕 … 也 … berarti “biarpun …, tetap …”, untuk keadaan yang paling sulit.
 = 再 + kata sifat / kata kerja + 也 + …; 哪怕 + A，也 + B
@@ -344,7 +344,7 @@
 > Hari pernikahan Ani dan Da Wen tiba. Keluarga dan teman-teman berkumpul di taman.
 * 2 19 31
 * 12 Apa tugas Xiao Li hari ini? | Menjadi pengiring pengantin | Membacakan puisi | Memimpin upacara | Memasak untuk tamu
-* 24 Bagaimana bahasa Mandarin Ani tiga tahun lalu? | Masih tingkat dasar | Sudah sangat lancar | Hanya bisa menulis | Sama bagusnya dengan sekarang
+* 24 Bagaimana bahasa Mandarin Ani lima tahun lalu? | Masih tingkat dasar | Sudah sangat lancar | Hanya bisa menulis | Sama bagusnya dengan sekarang
 * 34 Mengapa wajah Ani merah? | Malu mendengar puisi itu | Terlalu banyak minum | Terbakar matahari | Habis menangis
 * 39 Mengapa Ani tidak takut lagi? | Mulai sekarang dia tidak sendirian | Bahasa Mandarinnya sudah lancar | Ujiannya sudah selesai | Dia akan pulang ke Indonesia
 + g5-04 | 紧张得一直在擦汗: saking gugupnya …
@@ -387,7 +387,7 @@
 * 26 Apa keinginan pabrik itu? | Menjalankan otomatisasi | Pindah ke Beijing | Mengurangi produksi | Membuat mobil sendiri
 * 41 Apa yang lebih sulit daripada komputer menurut Da Wen? | Manusia | Pabrik | Laporan | Bahasa Jerman
 + g5-10 | 万一: kalau sampai …
-创业很辛苦，也很危险，[万一]失败了怎么办？ | Merintis usaha itu berat, juga berisiko. Bagaimana kalau sampai gagal?
+创业很辛苦，风险也很大，[万一]失败了怎么办？ | Merintis usaha itu berat, risikonya juga besar. Bagaimana kalau sampai gagal?
 - 万一 berarti “kalau-kalau, kalau sampai …” dan dipakai untuk hal buruk yang kecil kemungkinannya.
 - 要不然 dan 不然 berarti “kalau tidak, …” dan menyebut akibat yang ingin dihindari.
 = 万一 + hal yang tidak diharapkan，…; A，要不然 + B
@@ -717,7 +717,7 @@
 大家[看_来_看_去]，都觉得第一张照片最_好看。 | Semua melihat berkali-kali, dan merasa foto pertama yang paling bagus. | 说走就走 | 有说有笑 | 无忧无虑
 % 3
 + g4-19 | 承受不了: tidak sanggup menanggung
-让我住到楼上去，我承受[不了]。 | Kalau aku disuruh tinggal di gedung bertingkat, aku tidak sanggup menanggungnya.
+让我住到楼上_去，我承受[不了]。 | Kalau aku disuruh tinggal di gedung bertingkat, aku tidak sanggup menanggungnya.
 - Kata kerja dua hanzi juga bisa diikuti 不了 atau 得了: 承受不了, 解决不了, 适应不了.
 - 受不了 berarti “tidak tahan” dan sering dipakai dalam percakapan: 热得受不了.
 = kata kerja + 得了 / 不了
@@ -754,7 +754,7 @@
 * 1 25 37
 * 9 Apa yang terkenal dari Qingdao menurut pemandu? | Birnya | Kopinya | Kain sutranya | Keretanya
 * 16 Terbuat dari apa hadiah lumba-lumba itu? | Plastik daur ulang | Kayu dari hutan setempat | Kaca | Kain
-* 19 Mengapa Ani takut air? | Waktu kecil hampir celaka di sungai | Dia tidak suka basah | Dia pernah melihat hiu di dekat pantai | Ibunya melarangnya berenang
+* 19 Mengapa Ani takut? | Belum pernah naik perahu di laut | Tidak bisa berenang | Pernah melihat hiu di dekat pantai | Perahu itu terlalu kecil untuk dua orang
 * 34 Berapa kali lumba-lumba tampil setiap hari? | Dua kali | Sekali | Lima kali | Sepuluh kali
 + g5-17 | 沿着: menyusuri
 每_个_人领了一个袋子和一副手套，[沿着]海边捡垃圾。 | Setiap orang mengambil sebuah kantong dan sepasang sarung tangan, lalu memungut sampah di sepanjang pantai.

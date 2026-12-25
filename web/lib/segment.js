@@ -13,7 +13,7 @@ const ALONE = new Map([...('的了说个在是很她不有我都人里也他多�
 const lone = (c) => ALONE.get(c) ?? 999;
 
 // Where that rule goes wrong: the first word of these is one character shorter (看|病人), or stays as it is (从中|学到).
-const CUT = new Set('看病人 片面包 手指了 当作家 不适用 上升起 线下个 要不要 要好好 请客人 你好好 说明天下 一下雨 一下午 一下班 一下课 一下车 就算了 多样本 全家人 双手套 日语文 甲方案 乙方案 再说一 通通风 播种子 正面临'.split(' '));
+const CUT = new Set('看病人 片面包 手指了 当作家 不适用 上升起 线下个 要不要 要好好 请客人 你好好 说明天下 一下雨 一下午 一下班 一下课 一下车 就算了 多样本 全家人 双手套 日语文 甲方案 乙方案 再说一 通通风 播种子 正面临 好多了 好不好 学会了 上传来'.split(' '));
 const KEEP = new Set('从中学 多少年 天空中 打造成 起源于 忍受不 承受不 排球队 篮球队 足球队 考试题 飞机票 家乡下 不用来 好好吃 上面试 老人才 别人才 男人才 女人才'.split(' '));
 const COUNTS = '一二三四五六七八九十百千两几多每半';
 

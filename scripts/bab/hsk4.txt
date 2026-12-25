@@ -35,7 +35,7 @@
 他们[有说有笑]地{de}走进了饭馆。 | Mereka masuk ke restoran sambil mengobrol dan tertawa. | 一模一样 | 无忧无虑 | 不大不小
 % 0
 + g4-14 | 不管…都…: entah … tetap …
-[不管]是哪国人，[不管]是什么性别，人和人之间最重要的[都]是友谊。 | Entah orang dari negara mana, entah apa jenis kelaminnya, yang paling penting antarmanusia tetap persahabatan.
+[不管]是哪国人，[不管]年龄多大，人和人之间最重要的[都]是友谊。 | Entah orang dari negara mana, entah berapa usianya, yang paling penting antarmanusia tetap persahabatan.
 - 不管 berarti “tidak peduli, entah”. Sesudahnya ada beberapa kemungkinan: kata tanya (谁, 什么, 哪), A 还是 B, atau A 不 A.
 - Bagian kedua memakai 都 atau 也. 无论 artinya sama, tetapi lebih formal.
 = 不管 / 无论 + kata tanya，… 都 / 也 …
@@ -78,7 +78,7 @@
 % 0
 这个手机好是好，[不过]太贵了。 | Ponsel ini memang bagus, tetapi terlalu mahal. | 所以 | 因为 | 而且
 + g2-12 | 比…多了: jauh lebih …
-这些西红柿是我妈妈自己种{zhòng}的，[比]超市的食品新鲜[多了]。 | Tomat-tomat ini ditanam ibuku sendiri, jauh lebih segar daripada makanan di supermarket.
+这些西红柿是我妈妈自己种{zhòng}的，[比]超市里的新鲜[多了]。 | Tomat-tomat ini ditanam ibuku sendiri, jauh lebih segar daripada yang di supermarket.
 - 多了 atau 得多 sesudah kata sifat berarti “jauh lebih”, dan 一点儿 berarti “sedikit lebih”.
 - 很 dan 非常 tidak dipakai dalam kalimat 比.
 = A + 比 + B + kata sifat + 多了 / 得多 / 一点儿
@@ -172,7 +172,7 @@
 ? Mana yang berarti “Rumahnya kecil, tetapi sangat nyaman”? | 房子很小，不过很舒服。 | 房子很小，所以不舒服。 | 房子不小，也很舒服。
 % 0 1
 + g4-30 | 全: seluruh
-大家之中谁家有事，[全]村的人都来帮忙。 | Kalau ada keluarga yang punya urusan, seluruh desa datang membantu.
+谁家有事，[全]村的人都来帮忙。 | Kalau ada keluarga yang punya urusan, seluruh desa datang membantu.
 - 全 di depan benda berarti “seluruh”: 全村, 全家, 全班. Biasanya diikuti 都.
 - 至少 berarti “paling sedikit”. 仅, 仅仅, dan 光 berarti “hanya”.
 = 全 + benda + 都 …; 至少 + jumlah; 光 / 仅仅 + …
@@ -207,7 +207,7 @@
 * 23 Apa yang diajarkan Ani kepada Xiao Zhang? | Bahasa Inggris lisan | Tata bahasa Mandarin | Sejarah Tiongkok | Cara mengarang
 * 28 Apa yang diberikan Xiao Zhang kepada Ani? | Buku catatan | Buku bahasa Inggris | Kamus bahasa Mandarin | Buku sejarah
 + g4-39 | 读者: orang yang …
-[读者]都说她翻译的文字很流利。 | Para pembaca bilang tulisan terjemahannya sangat lancar.
+[读者]都说她翻译的文字很好懂。 | Para pembaca bilang tulisan terjemahannya mudah dipahami.
 - 者 membentuk kata untuk orang: 读者 (pembaca), 作者 (pengarang), 记者 (wartawan).
 - 等 di akhir daftar berarti “dan lain-lain”, dan 之一 berarti “salah satu”: 最大的城市之一.
 = kata kerja + 者; A、B + 等; … 的 + benda + 之一
@@ -224,7 +224,7 @@
 @ hsk4-11
 > Ani dinas ke sebuah pabrik di selatan. Di sana dia berkenalan dengan seorang pekerja muda.
 * 1 6 26
-* 13 Untuk apa Aqiang mengirim uang ke rumah? | Biaya kuliah adiknya | Biaya berobat ibunya | Membeli rumah baru | Membuka pabrik kecil
+* 13 Untuk apa Awei mengirim uang ke rumah? | Biaya kuliah adiknya | Biaya berobat ibunya | Membeli rumah baru | Membuka pabrik kecil
 * 29 Mengapa ada yang kurang menyukai Pengacara Gao? | Bicaranya terlalu blak-blakan | Dia sering datang terlambat | Pekerjaannya tidak rapi | Dia tidak pernah menyapa orang
 + g4-17 | 为了…而…: demi
 她发现，每_个_人都在[为了]自己的将来[而]努力。 | Dia menyadari bahwa setiap orang sedang berjuang demi masa depannya sendiri.
@@ -294,7 +294,7 @@
 这么好吃的蛋糕，[谁]不想吃？ | Kue seenak ini, siapa yang tidak mau? | 哪儿 | 多少 | 什么
 % 0
 + g4-33 | 差点儿: hampir saja
-我很紧张，[差点儿]不敢来，怕你生气。 | Aku sangat gugup, hampir tidak berani datang, takut kamu marah.
+其实我[差点儿]不敢来，我很紧张，怕你真的生气了。 | Sebenarnya aku hampir tidak berani datang, aku gugup sekali, takut kamu benar-benar marah.
 - 差点儿 berarti “hampir saja”, untuk hal yang akhirnya tidak terjadi.
 - 只好 berarti “terpaksa”, 正好 “kebetulan pas”, dan 恐怕 “khawatirnya”.
 = 差点儿 + kata kerja; 只好 + kata kerja; 恐怕 + …
@@ -460,7 +460,7 @@
 写错了没关系，[重新]写吧。 | Salah tulis tidak apa-apa, tulis ulang saja. | 互相 | 偶尔 | 往往
 % 3
 + g4-19 | 还来得及: masih sempat
-别急，还[来得及]。说话慢一点儿，可以降低紧张。 | Jangan buru-buru, masih sempat. Bicara lebih pelan bisa mengurangi rasa gugup.
+别急，还[来得及]。把说话的速度降低一点儿，就不会那么紧张了。 | Jangan buru-buru, masih sempat. Perlambat sedikit bicaramu, nanti tidak segugup itu.
 - 来得及 berarti “masih sempat”, dan 来不及 “tidak sempat”. Sesudahnya boleh ada kata kerja.
 - Banyak kata kerja memakai 不 di tengah untuk “tidak bisa”: 说不出来, 做不了.
 = 来得及 / 来不及 + (kata kerja)
@@ -543,14 +543,14 @@
 * 21 Mengapa Ani tertawa lama sekali? | Da Wen salah ucap | Da Wen jatuh dari kursi | Kopernya terlalu penuh | Foto paspornya lucu
 * 25 Mengapa Ani ikut gugup? | Belum tahu pendapat ayahnya nanti | Belum membeli tiket pesawatnya | Takut naik pesawat yang lama | Lupa mengurus visanya sendiri
 + g4-26 | 在…方面: dalam hal …
-[在]大部分[方面]，你都比我当年学得快。 | Dalam sebagian besar hal, kamu belajar lebih cepat daripada aku dulu.
+[在]口语[方面]，你比我当年学得快多了。 | Dalam hal berbicara, kamu belajar jauh lebih cepat daripada aku dulu.
 - 在 … 方面 menyebut bidangnya: 在学习方面 (dalam hal belajar), 在工作方面.
 - 拿 … 来说 berarti “ambil contoh …”. 够 … 的 berarti “cukup …, benar-benar …”: 今天够冷的.
 = 在 + bidang + 方面，…; 拿 + contoh + 来说，…; 够 + kata sifat + 的
 ? Mana yang berarti “Dalam hal bahasa, dia sangat hebat”? | 在语言方面，他很厉害。 | 他在学一种{zhǒng}新的语言。 | 他对语言没有兴趣。
 % 0 1
 + g3-29 | 一遍: sekali dari awal sampai akhir
-大文又检查了一[遍]行李：护照、签证、礼物，一样也没有少。 | Da Wen memeriksa barang bawaannya sekali lagi: paspor, visa, hadiah, tidak ada yang kurang.
+大文又检查了一[遍]行李：护照、签证、礼物，一_样也没有少。 | Da Wen memeriksa barang bawaannya sekali lagi: paspor, visa, hadiah, tidak ada yang kurang.
 - 遍 menghitung tindakan yang dilakukan dari awal sampai akhir: 看了两遍, 再说一遍.
 - 次 hanya menghitung berapa kali sesuatu terjadi: 去过两次.
 = kata kerja + 了 + angka + 遍 (+ benda)

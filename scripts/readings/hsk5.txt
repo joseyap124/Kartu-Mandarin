@@ -60,6 +60,7 @@
 其次，工作和生活的界限变得模糊，有的人晚上十一点还在回复邮件，反而比以前更累。 | Kedua, batas antara pekerjaan dan kehidupan pribadi menjadi kabur; ada orang yang pukul sebelas malam masih membalas surel, justru lebih lelah daripada sebelumnya.
 ! 界限 | jièxiàn | batas
 ! 模糊 | móhu | kabur, tidak jelas
+! 面对面 | miànduìmiàn | tatap muka
 此外，长期一个_人_工作，缺少和同事面对面的交流，也容易感到孤独。 | Selain itu, bekerja sendirian dalam waktu lama tanpa interaksi tatap muka dengan rekan kerja juga mudah membuat orang merasa kesepian.
 
 专家建议，在家办公的人最好给自己安排固定的工作时间和工作区域，按时休息，并且定期和同事开视频会议。 | Para ahli menyarankan agar orang yang bekerja dari rumah sebaiknya menetapkan jam kerja dan area kerja yang tetap, beristirahat tepat waktu, serta rutin mengadakan rapat video dengan rekan kerja.

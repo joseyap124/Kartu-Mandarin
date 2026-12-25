@@ -148,7 +148,7 @@ jobs:
         run: |
           printf '**Cara pasang:** unduh file .apk di bawah dari HP, lalu buka untuk memasang (izinkan "Instal aplikasi tidak dikenal" kalau diminta). Bisa dipasang di atas versi 1.0.138 atau yang lebih baru; data tetap aman.\n\n**Dari versi 1.0.137 atau lebih lama:** kunci tanda tangan APK sudah diganti, jadi sinkronkan data dulu (Pengaturan > Sinkronisasi), hapus aplikasi lama, lalu pasang yang ini.\n' > notes.md
           # What is new, written by hand for some versions, comes first.
-          if [ -f "rilis/$VERSION.md" ]; then cat "rilis/$VERSION.md" notes.md > all.md; mv all.md notes.md; fi
+          if [ -f "rilis/$VERSION.md" ]; then { cat "rilis/$VERSION.md"; echo; cat notes.md; } > all.md; mv all.md notes.md; fi
           tag="v$VERSION"
           # "Re-run failed jobs" keeps the version: replace the APK of that release instead of failing.
           if gh release view "$tag" >/dev/null 2>&1; then
