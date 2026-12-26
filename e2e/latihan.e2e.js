@@ -495,6 +495,8 @@ test('tata bahasa: list per level, a point with examples, a fill-the-gap quiz th
   await page.waitForSelector('.gpat');
   assert.ok(await page.locator('.gex li').count() >= 2);
   assert.ok(await page.locator('.gex mark.gk').count() >= 2, 'key words are marked');
+  assert.equal(await page.locator('.gex .rtext').evaluateAll((els) => els.flatMap((e) => [...e.childNodes]).filter((n) => !n.classList?.contains('wg')).length), 0,
+    'punctuation sticks to its word, so no line starts with it');
   // Tapping a word shows its meaning. (Scroll first: the popup closes on scroll, and a scroll made
   // by the click itself would arrive after the tap.)
   await page.locator('.gex .w').first().scrollIntoViewIfNeeded();

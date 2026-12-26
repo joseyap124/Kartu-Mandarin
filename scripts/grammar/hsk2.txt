@@ -119,7 +119,7 @@
 > 起来 menunjukkan gerak ke atas dari posisi duduk atau berbaring: 他站起来了.
 他从房间里走[出来]了。 | Dia berjalan keluar dari kamar. | 进来 | 上去 | 起来
 请大家站[起来]。 | Silakan semua berdiri. | 下来 | 回来 | 进去
-你坐[下来]，休息一下。 | Duduklah, istirahat sebentar. | 出去 | 出来 | 回来
+你坐[下来]休息一下吧。 | Duduklah dan istirahat sebentar. | 出去 | 出来 | 回来
 我的手机还在家里，我要跑[回去]拿。 | Ponsel saya masih di rumah, saya harus lari kembali mengambilnya. | 回来 | 出来 | 起来
 
 @ g2-11 | 两个小时 | Lama waktu dan selisih jumlah
@@ -270,7 +270,7 @@
 我[从]八点[到]十二点上课。 | Saya belajar dari jam delapan sampai jam dua belas. | 先…再 | 一…就 | 跟…一起
 你[往]前走，就能看到医院。 | Jalanlah lurus ke depan, kamu akan melihat rumah sakit. | 从 | 在 | 跟
 我[跟]朋友[一起]去看电影。 | Saya pergi menonton film bersama teman. | 从…到 | 先…再 | 比…早
-他[从]北京来。 | Dia datang dari Beijing. | 到 | 在 | 跟
+他明天[从]北京回来。 | Besok dia pulang dari Beijing. | 到 | 在 | 跟
 ! 北京 | Běijīng | Beijing
 
 @ g2-24 | 看看、休息休息 | Mengulang kata kerja
@@ -352,10 +352,10 @@
 > 条 (tiáo) untuk benda panjang: 一条路, 一条鱼, 一条裤子. 位 (wèi) untuk orang, dengan sopan: 一位老师. 名 (míng) untuk orang dalam jabatan: 一名医生. 间 (jiān) untuk ruangan: 一间教室. 包 (bāo) untuk bungkus: 一包茶.
 > 次 (cì) menghitung berapa kali sebuah tindakan terjadi. Letaknya sesudah kata kerja: 我去过两次 (saya pernah ke sana dua kali).
 这[条]路很长{cháng}。 | Jalan ini panjang. | 本 | 只{zhī} | 位
-那[位]老师是我们的汉语老师。 | Guru itu adalah guru bahasa Mandarin kami. | 条 | 本 | 只{zhī}
+那[位]老师教我们汉语。 | Guru itu mengajari kami bahasa Mandarin. | 条 | 本 | 只{zhī}
 我去过北京三[次]。 | Saya pernah ke Beijing tiga kali. | 个 | 本 | 条
 ! 北京 | Běijīng | Beijing
-我们家有三[间]房间。 | Rumah kami punya tiga kamar. | 本 | 条 | 位
+这[间]教室很大。 | Ruang kelas ini besar. | 本 | 条 | 位
 
 @ g2-30 | 最、好、多 | Paling, sangat, betapa
 & 13 32
@@ -378,7 +378,7 @@
 = …会…的 (pasti)
 = …啊！ (seru)
 > 呢 di kalimat berita menegaskan bahwa keadaan masih berlangsung: 他还没起床呢 (dia masih belum bangun).
-> 吧 di akhir pertanyaan menunjukkan dugaan, dan pembicara meminta persetujuan: 你是王老师吧？ (Anda Pak Wang, kan?).
+> 吧 di akhir pertanyaan menunjukkan dugaan, dan pembicara meminta persetujuan: 你是王老师吧？ (Anda Guru Wang, kan?).
 > 的 di akhir kalimat meyakinkan pendengar: 他会来的 (dia pasti datang).
 > 啊 (a) membuat seruan atau ajakan terdengar lebih hidup: 快来啊！
 他还没起床[呢]。 | Dia masih belum bangun. | 了 | 的 | 吗

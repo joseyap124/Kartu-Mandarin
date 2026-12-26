@@ -5,7 +5,7 @@
 & 0 1
 = 超 / 多 / 反 / 无 / 亚 / 准 + kata
 = kata + 化 / 式 / 型 / 性
-> Beberapa morfem bekerja seperti awalan: 超 (super, melampaui: 超市, 超大), 多 (multi: 多功能), 反 (anti, balik: 反作用), 无 (tanpa: 无线), 亚 (sub, peringkat kedua: 亚洲 asalnya, 亚军 juara kedua), 准 (calon, hampir: 准妈妈 calon ibu).
+> Beberapa morfem bekerja seperti awalan: 超 (super, melampaui: 超市, 超大), 多 (multi: 多功能), 反 (anti, balik: 反作用), 无 (tanpa: 无线), 亚 (sub, di bawah yang pertama: 亚热带 subtropis, 亚军 juara kedua), 准 (calon, hampir: 准妈妈 calon ibu).
 > Akhiran 化 membentuk kata kerja "menjadi …" (城市化 urbanisasi, 现代化 modernisasi); 式 berarti gaya/cara (中式 gaya Tiongkok); 型 berarti tipe/ukuran (大型 berukuran besar); 性 membentuk kata benda sifat (代表性 sifat mewakili, 重要性 pentingnya).
 现在很多家庭都用[无]线网络。 | Sekarang banyak keluarga memakai jaringan nirkabel. | 反 | 准 | 亚
 她是一位[准]妈妈。 | Dia seorang calon ibu. | 亚 | 反 | 无
@@ -60,7 +60,7 @@
 = 一同 + kata kerja (bersama-sama)
 = 大都 + predikat (sebagian besar)
 > 净 dalam percakapan berarti "melulu, cuma" dan sering bernada mengeluh: 你别净说别人. 一同 sama dengan 一起 tetapi lebih resmi. 大都 (dàdōu) berarti "sebagian besar".
-你别[净]说别人。 | Jangan melulu membicarakan orang lain. | 太 | 更 | 最
+你别[净]说别人，也想想你自己。 | Jangan melulu membicarakan orang lain, pikirkan juga dirimu sendiri. | 太 | 更 | 最
 我们[一同]去吧。 | Mari kita pergi bersama. | 大都{dàdōu} | 一向 | 至于
 来参加的[大都{dàdōu}]是年轻人。 | Yang datang sebagian besar anak muda. | 一同 | 未必 | 一再
 
@@ -91,8 +91,8 @@
 = 赶忙 + kata kerja (buru-buru)
 = 特地 / 特意 + kata kerja (sengaja, khusus)
 = 偷偷(地) + kata kerja (diam-diam)
-> 不禁 berarti tanpa sadar atau tak bisa menahan diri: 她不禁笑了. 赶忙 berarti segera, buru-buru. 特地 dan 特意 berarti "khusus untuk itu"; 特意 lebih menekankan niat. 偷偷 berarti diam-diam agar tidak diketahui.
-听到这个好消息，她[不禁]笑了。 | Mendengar kabar baik itu, dia tak kuasa menahan senyum. | 特意 | 未必 | 一向
+> 不禁 berarti tanpa sadar atau tak bisa menahan diri: 她不禁笑了起来. 赶忙 berarti segera, buru-buru. 特地 dan 特意 berarti "khusus untuk itu"; 特意 lebih menekankan niat. 偷偷 berarti diam-diam agar tidak diketahui.
+听到这个好消息，她[不禁]笑了起来。 | Mendengar kabar baik itu, dia tak kuasa menahan senyum. | 特意 | 未必 | 一向
 看到老师来了，他[赶忙]站了起来。 | Melihat guru datang, dia buru-buru berdiri. | 未必 | 一向 | 偷偷
 这是我[特地]为{wèi}你做的。 | Ini saya buat khusus untukmu. | 不禁 | 偷偷 | 赶忙
 她[特意]来机场接我。 | Dia sengaja datang ke bandara menjemput saya. | 不禁 | 偷偷 | 一时
@@ -114,7 +114,7 @@
 = 总算 (akhirnya, setelah lama)
 > 恰好 menyatakan kebetulan yang pas sekali. 倒是 mengakui satu hal sebelum menyampaikan keberatan. 干脆 mengusulkan jalan yang tegas dan langsung.
 > 明明 menegaskan fakta yang bertentangan dengan tindakan sesudahnya, biasanya diikuti 却 atau 还. 总算 menyatakan sesuatu akhirnya terjadi setelah ditunggu lama.
-我到的时候，他[恰好]出门了。 | Waktu saya tiba, kebetulan dia baru keluar. | 干脆 | 总算 | 明明
+我到的时候，他[恰好]在家。 | Waktu saya tiba, kebetulan dia ada di rumah. | 干脆 | 一再 | 不禁
 东西[倒是]不错，就是太贵了。 | Barangnya sih bagus, hanya terlalu mahal. | 总算 | 干脆 | 恰好
 既然这么麻烦，[干脆]别去了。 | Kalau serepot ini, sekalian saja tidak usah pergi. | 恰好 | 总算 | 明明
 他[明明]知道，却说不知道。 | Jelas-jelas dia tahu, tetapi bilang tidak tahu. | 恰好 | 总算 | 干脆
@@ -125,10 +125,10 @@
 = 于 + waktu / tempat (pada, di)
 = 因 + sebab (karena)
 = 除 + … + (以外/之外) (kecuali)
-> Dalam bahasa tulis, 于 menggantikan 在 untuk waktu dan tempat: 会议于明天举行. 因 menggantikan 因为 sebelum kata benda: 比赛因雨推迟. 除 adalah bentuk ringkas dari 除了.
+> Dalam bahasa tulis, 于 menggantikan 在 untuk waktu dan tempat: 会议将于明天举行. 因 menggantikan 因为 sebelum kata benda: 比赛因雨推迟. 除 adalah bentuk ringkas dari 除了.
 他[于]去年_来到北京。 | Dia datang ke Beijing tahun lalu. | 因 | 除 | 向
 ! 北京 | Běijīng | Beijing
-本次会议[于]明天上午举行。 | Rapat kali ini diadakan besok pagi. | 因 | 除 | 向
+本次会议将[于]明天上午举行。 | Rapat kali ini akan diadakan besok pagi. | 因 | 除 | 向
 比赛[因]雨推迟了。 | Pertandingan ditunda karena hujan. | 于 | 除 | 向
 [除]他以外，大家都同意了。 | Selain dia, semua orang setuju. | 于 | 因 | 对
 
@@ -195,7 +195,7 @@
 = 好不容易 / 好容易 + (才) + kata kerja
 > 好不容易 dan 好容易 sama artinya: "dengan susah payah". Meskipun bentuknya berlawanan, keduanya menyatakan bahwa sesuatu sulit dicapai, biasanya diikuti 才.
 我[好不容易]才买到这张票。 | Dengan susah payah saya baru mendapatkan tiket ini. | 很容易 | 太容易 | 好不热闹
-他[好容易]才找到工作。 | Dengan susah payah dia akhirnya mendapat pekerjaan. | 很容易 | 太容易 | 多容易
+他[好容易]才找到一份工作。 | Dengan susah payah dia akhirnya mendapat pekerjaan. | 很容易 | 太容易 | 多容易
 
 @ g6-20 | 那倒是、算了、得了 | Ungkapan tanggapan
 & 23 24 25
@@ -220,7 +220,7 @@
 @ g6-22 | 到……为止 | Sampai …
 & 28
 = 到 + waktu / titik + 为止
-> 到……为止 menandai batas akhir waktu atau kegiatan: 到今天为止 (sampai hari ini). Jangan memakai 从 di depannya.
+> 到……为止 menandai batas akhir waktu atau kegiatan: 到今天为止 (sampai hari ini).
 [到]今天[为止]，已经有一百多人报名了。 | Sampai hari ini sudah lebih dari seratus orang mendaftar. | 从…开始 | 在…以后 | 除了…以外
 今天就学[到]这里[为止]吧。 | Hari ini kita belajar sampai di sini saja. | 从…开始 | 在…以后 | 除了…以外
 
@@ -244,7 +244,8 @@
 = 好你个 + nama / sebutan，…
 > 好你个X diucapkan dengan nada pura-pura marah atau terkejut kepada orang yang dekat, biasanya karena dia melakukan sesuatu yang nakal: 好你个小王，原来是你!
 [好你个]小王，原来是你拿了我的书！ | Wah kamu ini, Xiao Wang, ternyata kamu yang mengambil buku saya! | 有的是 | 说不定 | 对不起
-[好你个]坏孩子，又偷吃糖了！ | Dasar anak nakal, mencuri makan permen lagi! | 有的是 | 说不定 | 对不起
+[好你个]小坏蛋，又偷吃糖了！ | Dasar anak nakal, diam-diam makan permen lagi! | 有的是 | 说不定 | 对不起
+! 坏蛋 | huàidàn | anak nakal (akrab); orang jahat
 ! 小王 | Xiǎo Wáng | Xiao Wang (nama)
 ! 偷吃 | tōuchī | makan diam-diam
 

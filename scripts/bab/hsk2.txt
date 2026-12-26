@@ -79,7 +79,7 @@
 = 最 + kata sifat / 喜欢
 ? Mana yang berarti “Teh ini paling enak”? | 这个茶最_好喝。 | 这个茶很好喝。 | 这个茶不好喝。
 % 0
-他们三个_人，大文[最]高。 | Di antara mereka bertiga, Da Wen paling tinggi. | 也 | 不 | 都
+他们三个_人里，大文[最]高。 | Di antara mereka bertiga, Da Wen paling tinggi. | 也 | 不 | 都
 
 @ hsk2-04 | Mencari barang
 ~ 物品信息: 名称、所在

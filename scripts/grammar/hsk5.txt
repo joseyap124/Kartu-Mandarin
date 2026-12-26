@@ -88,12 +88,12 @@
 我[早他]十分钟到。 | Saya tiba sepuluh menit lebih awal darinya. | 我早比他十_分钟到。 | 我十_分钟早他到。 | 他早我十_分钟到。
 ! 厘米 | límǐ | sentimeter
 
-@ g5-08 | 有病没来 | Dua kata kerja berurutan: sebab, pertentangan, syarat
+@ g5-08 | 有事没来 | Dua kata kerja berurutan: sebab, pertentangan, syarat
 & 52
 = Kata kerja 1 + kata kerja 2 (sebab-akibat, pertentangan, syarat)
-> Dua frasa kata kerja yang berurutan tanpa kata sambung bisa menyatakan sebab-akibat (他有病没来上课 = dia sakit, jadi tidak masuk), pertentangan (他借书不还 = dia meminjam buku tetapi tidak mengembalikan), atau syarat (有事给我打电话 = kalau ada apa-apa, telepon saya).
+> Dua frasa kata kerja yang berurutan tanpa kata sambung bisa menyatakan sebab-akibat (他有事没来上课 = dia ada urusan, jadi tidak masuk), pertentangan (他借书不还 = dia meminjam buku tetapi tidak mengembalikan), atau syarat (有事给我打电话 = kalau ada apa-apa, telepon saya).
 > Hubungannya dipahami dari arti, tidak dari kata sambung.
-他有病[没]来上课。 | Dia sakit sehingga tidak masuk kelas. | 就 | 也 | 才
+他有事[没]来上课。 | Dia ada urusan, jadi tidak masuk kelas. | 就 | 也 | 才
 他经常借书[不]还。 | Dia sering meminjam buku tetapi tidak mengembalikannya. | 就 | 再 | 才
 ! 没 | méi | tidak, belum
 
@@ -163,7 +163,7 @@
 = 不 + A + 不 + B (kalau tidak A, tidak B)
 > 为的是 berarti "tujuannya adalah", diletakkan di bagian kedua: 他每天早起，为的是能多学一点儿.
 > 没有A就没有B menyatakan A adalah syarat mutlak bagi B: 没有你们的帮助，就没有我的今天.
-> 不A不B dalam kalimat ringkas berarti "kalau tidak A, tidak akan B": 不见不散 (tidak akan pergi sebelum bertemu), 不去不行 (tidak pergi pun tidak bisa).
+> 不A不B dalam kalimat ringkas berarti "kalau tidak A, tidak akan B": 不见不散 (tidak akan pergi sebelum bertemu), 不去不行 (tidak bisa kalau tidak pergi).
 他每天早起，[为{wèi}的是]能多学一点儿。 | Dia bangun pagi setiap hari, tujuannya agar bisa belajar lebih banyak. | 怪的是 | 可惜的是 | 说的是
 [没有]你们的帮助，[就没有]我的今天。 | Tanpa bantuan kalian, tidak akan ada saya yang sekarang. | 有…就没有 | 没有…就有 | 除了…还有
 我们明天八点见，[不见不散]。 | Kita bertemu besok jam delapan, tidak akan pergi sebelum bertemu. | 有说有笑 | 一模一样 | 无忧无虑
@@ -177,7 +177,7 @@
 > 以及 (yǐjí) berarti "serta, dan" untuk menyambung kata benda atau frasa di akhir daftar: 老师、学生以及家长都来了.
 > 同 (tóng) berarti dengan atau dan, sama dengan 跟 dan 和, dalam bahasa tulis: 我同他一起去.
 > 或是…或是… berarti "entah…, entah…": 周末他或是在家休息，或是去爬山.
-老师、学生[以及]家长都参加了。 | Guru, murid, serta orang tua semuanya ikut. | 以后 | 以来 | 以外
+老师、学生[以及]家长都参加了这次活动。 | Guru, murid, serta orang tua semuanya ikut kegiatan ini. | 以后 | 以来 | 以外
 我[同]他一起去。 | Saya pergi bersama dia. | 被 | 把 | 比
 周末他[或是]在家休息，[或是]去爬山。 | Pada akhir pekan dia entah beristirahat di rumah, entah mendaki gunung. | 一边…一边 | 不是…而是 | 因为…所以
 ! 家长 | jiāzhǎng | orang tua murid
@@ -189,12 +189,12 @@
 = (自) + waktu + 以来 (sejak… sampai sekarang)
 = 从 + sudut + 来看 (dilihat dari)
 = 由 + bagian + 组成 (terdiri dari)
-> 自从 (zìcóng) berarti sejak, untuk waktu di masa lalu: 自从来了中国，他的汉语进步很快.
+> 自从 (zìcóng) berarti sejak, untuk waktu di masa lalu: 自从来到中国，他的汉语进步很快.
 > 以来 (yǐlái) berarti "sejak… sampai sekarang": 今年以来, 自开学以来.
-> 从…来看 berarti "dilihat dari…": 从这一点来看. 由…组成 berarti terdiri dari: 我们班由二十个学生组成.
-[自从]来了中国，他的汉语进步很快。 | Sejak datang ke Tiongkok, bahasa Mandarinnya maju pesat. | 为了 | 直到 | 关于
+> 从…来看 berarti "dilihat dari…": 从这一点来看. 由…组成 berarti terdiri dari: 这个小组由五个学生组成.
+[自从]来到中国，他的汉语进步很快。 | Sejak datang ke Tiongkok, bahasa Mandarinnya maju pesat. | 为了 | 直到 | 关于
 [自]开学[以来]，他一直很努力。 | Sejak awal semester, dia selalu rajin. | 在…以前 | 除了…以外 | 在…之间
-我们班[由]二十个_人[组成]。 | Kelas kami terdiri dari dua puluh orang. | 把…变成 | 被…发现 | 向…学习
+这个小组[由]五个学生[组成]。 | Kelompok ini terdiri dari lima murid. | 把…变成 | 被…发现 | 向…学习
 ! 开学 | kāixué | awal semester
 
 @ g5-17 | 朝、沿着、替、凭 | Ke arah, menyusuri, menggantikan, berdasarkan
@@ -245,11 +245,11 @@
 = 刚好 (tepat, kebetulan)
 = 可 + kata sifat / kata kerja (sungguh, penegasan)
 > 白 (bái) di depan kata kerja berarti sia-sia: 我白跑了一趟 (saya datang percuma).
-> 刚好 (gānghǎo) berarti tepat atau kebetulan: 我到车站的时候，车刚好开走了.
+> 刚好 (gānghǎo) berarti tepat atau kebetulan: 我刚好也要去车站，我们一起走吧.
 > 可 (kě) menegaskan perasaan: 这孩子可聪明了 (anak ini sungguh pintar), 你可别忘了.
 商店关门了，我[白]跑了一趟。 | Tokonya tutup, saya datang dengan sia-sia. | 刚 | 只{zhǐ} | 正
 这孩子[可]聪明了！ | Anak ini sungguh pintar! | 只{zhǐ} | 正 | 便
-我到车站的时候，车[刚好]开走了。 | Ketika saya sampai di halte, busnya tepat baru saja berangkat. | 只好 | 正在 | 从来
+我[刚好]也要去车站，我们一起走吧。 | Kebetulan saya juga mau ke stasiun, ayo kita pergi bersama. | 只好 | 正在 | 从来
 
 @ g5-21 | 曾经、立刻、渐渐 | Keterangan waktu HSK 5
 & 5
@@ -285,17 +285,17 @@
 = 相当 / 格外 / 极其 / 过于 / 较 + kata sifat
 > 相当 (xiāngdāng) berarti cukup, lumayan, bahkan sangat: 这个问题相当复杂.
 > 格外 (géwài) berarti terutama, lebih dari biasanya: 今天的月亮格外圆.
-> 极其 (jíqí) berarti sangat sekali, formal. 过于 (guòyú) berarti terlalu, dengan nada kurang setuju: 你过于担心了. 较 berarti relatif, dalam tulisan.
+> 极其 (jíqí) berarti sangat sekali, formal. 过于 (guòyú) berarti terlalu, dengan nada kurang setuju: 他对自己的要求过于严格. 较 berarti relatif, dalam tulisan.
 这个问题[相当]复杂。 | Masalah ini cukup rumit. | 稍微 | 多么 | 一点儿
 中秋节的月亮[格外]圆。 | Bulan saat Festival Pertengahan Musim Gugur terutama bulat. | 稍微 | 多么 | 一点儿
-你[过于]担心了，没事的。 | Kamu terlalu khawatir, tidak apa-apa. | 格外 | 相当 | 稍微
+他对自己的要求[过于]严格。 | Tuntutannya terhadap diri sendiri terlalu ketat. | 稍微 | 多么 | 一点儿
 ! 中秋节 | Zhōngqiū Jié | Festival Pertengahan Musim Gugur
 
 @ g5-24 | 彼此、如此、木头 | Kata ganti dan akhiran HSK 5
 & 0 1
 = 彼此 (satu sama lain), 如此 (begitu, demikian), 本 + … (ini, kami)
 = kata + 头 (木头, 石头, 甜头)
-> 彼此 (bǐcǐ) berarti satu sama lain: 我们彼此帮助.
+> 彼此 (bǐcǐ) berarti satu sama lain: 我们彼此都很了解.
 > 如此 (rúcǐ) berarti begitu atau demikian, dalam bahasa tulis: 原来如此 (oh, ternyata begitu).
 > 本 (běn) berarti "ini, kami (pihak sendiri)" dalam bahasa resmi: 本人, 本校, 本店.
 > Akhiran 头 (tou) membentuk kata benda: 木头 (kayu), 石头 (batu), 甜头 (keuntungan, rasa manis).

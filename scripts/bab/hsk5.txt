@@ -257,7 +257,7 @@
 + g5-16 | 以来: sejak … sampai sekarang
 建校一百年[以来]，学校换过{guo}很多地方，也经历过{guo}很多困难。 | Selama seratus tahun ini, kampus itu berpindah ke banyak tempat dan mengalami banyak kesulitan.
 - … 以来 berarti “sejak … sampai sekarang” dan berdiri sesudah waktu atau kejadian: 一百年以来, 开学以来.
-- 自从 berarti “sejak” dan berdiri di depan kejadian di masa lalu: 自从来了中国.
+- 自从 berarti “sejak” dan berdiri di depan kejadian di masa lalu: 自从来到中国.
 = (自 / 自从) + waktu / kejadian + 以来，…
 ? Mana yang berarti “Sejak awal tahun ini, dia terus sibuk”? | 今年以来，他一直很忙。 | 今年以前，他一直很忙。 | 今年年底，他会很忙。
 % 1 0
@@ -421,7 +421,7 @@
 - 没有 A，就没有 B berarti A syarat mutlak bagi B: tanpa A, tidak akan ada B.
 = A，为的是 + tujuan; 没有 + A，就没有 + B
 ? Mana yang berarti “Dia menabung supaya bisa kuliah di luar negeri”? | 他存钱，为{wèi}的是能出国留学。 | 他出国留学花了很多钱。 | 他没有钱，不能出国留学。
-他少喝咖啡，[为{wèi}的是]晚上睡得好一点儿。 | Dia mengurangi minum kopi, tujuannya supaya tidurnya malam hari lebih nyenyak. | 怪的是 | 可惜的是 | 说的是
+他下午不喝咖啡，[为{wèi}的是]晚上能睡得好一点儿。 | Dia tidak minum kopi pada sore hari, tujuannya supaya malamnya bisa tidur lebih nyenyak. | 怪的是 | 可惜的是 | 说的是
 % 0
 + g3-18 | 一边…一边…: sambil …
 [一边]唱[一边]跳，孩子们都很喜欢。 | Bernyanyi sambil menari; anak-anak sangat menyukainya.
@@ -846,9 +846,9 @@
 - Sesudah 为的是 juga bisa disebut hal yang ingin dicegah, dengan 防止 atau 不让.
 - 为的是 menjawab “untuk apa”, sedangkan 因为 menjawab “mengapa”.
 = tindakan，为的是 + 防止 / 不让 + hal yang tidak diinginkan
-? Mana yang berarti “Dia mencatat nomornya, tujuannya supaya tidak lupa”? | 他写下号码，为{wèi}的是不忘记。 | 他忘了写下号码。 | 他写下号码以后就忘了。
-我们早一个小时出发，[为{wèi}的是]路上不着{zháo}急。 | Kami berangkat satu jam lebih awal, tujuannya supaya tidak terburu-buru di jalan. | 可惜的是 | 奇怪的是 | 麻烦的是
-妈妈把药放在高的地方，[为{wèi}的是]不让孩子拿到。 | Ibu menaruh obat di tempat tinggi, tujuannya supaya tidak terjangkau anak. | 可惜的是 | 奇怪的是 | 有意思的是
+? Mana yang berarti “Dia mencatat nomornya, tujuannya supaya tidak lupa”? | 他把号码写了下来，为{wèi}的是不忘记。 | 他忘了写下号码。 | 他写下号码以后就忘了。
+我们提前一个小时出发，[为{wèi}的是]路上不用着{zháo}急。 | Kami berangkat satu jam lebih awal, tujuannya supaya tidak terburu-buru di jalan. | 可惜的是 | 奇怪的是 | 麻烦的是
+妈妈把药放在很高的地方，[为{wèi}的是]不让孩子拿到。 | Ibu menaruh obat di tempat tinggi, tujuannya supaya tidak terjangkau anak. | 可惜的是 | 奇怪的是 | 有意思的是
 + g3-22 | 一句也没有: satu kata pun tidak
 可是他[一句也]没有抱怨。 | Tetapi dia tidak mengeluh sepatah kata pun.
 - 一 + kata satuan + 也 + 没有 berarti “satu pun tidak”. Pilih satuan yang cocok: 一句, 一口, 一眼, 一次.
@@ -1134,7 +1134,7 @@
 - 彼此 juga bisa menjadi objek, sedangkan 互相 tidak bisa: 他们很了解彼此.
 = A 和 B + 彼此 + kata kerja; kata kerja + 彼此
 ? Mana yang berarti “Mereka saling percaya”? | 他们彼此信任。 | 他们都不信任我。 | 他们只{zhǐ}相信自己。
-虽然住得{de}很远，他们还{hái}是[彼此]关心。 | Walaupun tinggal berjauhan, mereka tetap saling peduli. | 一共 | 刚好 | 曾经
+虽然住得{de}很远，他们一直[彼此]关心。 | Walaupun tinggal berjauhan, mereka selalu saling peduli. | 一共 | 刚好 | 曾经
 % 1
 
 @ hsk5-44 | Kabar baik

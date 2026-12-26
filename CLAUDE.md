@@ -148,7 +148,8 @@ penegasan). Isinya kata sungguhan yang ditolak oleh arti atau tata bahasanya, bu
 bisa dijawab tanpa mengerti apa-apa), kecuali urutan kata yang memang ditanyakan. Pembangun (`build_question()`) membaca setiap pilihan
 seperti kalimatnya: katanya harus ada di kamus dan setingkat, bentuknya sama dengan celahnya (太…了 berdampingan dengan 已经…了), dan
 pinyinnya ikut disimpan, karena aplikasi menampilkannya di atas hanzi. Pola dua bagian dan frasa yang tidak ada di kamus didaftarkan
-di `scripts/grammar/ungkapan.txt` setelah dibaca satu per satu. Jawaban paling panjang/pendek sendiri di paling banyak 40% soal. Setelah mengubah, jalankan `python3 scripts/grammar.py`, `npm test`, dan `check-pinyin.js`.
+di `scripts/grammar/ungkapan.txt` setelah dibaca satu per satu. Kalimat contoh dan soal di bab mengikuti aturan yang sama dengan kalimat kartu:
+tulis hanya yang wajar diucapkan atau ditulis penutur asli, bukan sekadar yang benar menurut pola (请再说一遍, bukan 请再说一下). Jawaban paling panjang/pendek sendiri di paling banyak 40% soal. Setelah mengubah, jalankan `python3 scripts/grammar.py`, `npm test`, dan `check-pinyin.js`.
 
 ## Belajar per bab
 

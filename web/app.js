@@ -2912,16 +2912,7 @@ const gramLv = (raw) => Math.min(6, Math.max(1, Number(raw) || S.set.gramLv || 1
 /** Text with hanzi runs set in the hanzi font (explanations mix Indonesian and hanzi). */
 const mixHz = (t) => esc(t).replace(/…*[\p{Script=Han}＋][\p{Script=Han}…＋]*/gu, (m) => `<span class="hz" lang="zh-CN">${zh(m)}</span>`);
 /** An example: tappable words with pinyin, the key words marked. */
-function gramEx(ex) {
-  const [, words, , keys] = ex;
-  const showPy = S.set.readPy !== false;
-  return words.map(([w, p], k) => {
-    if (!p || !/\p{Script=Han}/u.test(w)) return esc(w);
-    const inner = hz({ h: w, p });
-    const b = `<button type="button" class="w" data-w="${esc(w)}" data-p="${esc(p)}">${showPy ? `<ruby>${inner}<rt><span>${esc(p)}</span></rt></ruby>` : inner}</button>`;
-    return keys.includes(k) ? `<mark class="gk">${b}</mark>` : b;
-  }).join('');
-}
+const gramEx = ([, words, , keys]) => readWords(words, { keys });
 const gramGlossary = (pts) => pts.forEach((p) => Object.entries(p.gl || {}).forEach(([h, [p0, m]]) => { if (DICT && !DICT.has(h)) DICT.set(h, [[p0, m, '']]); }));
 
 function gramListView(_, raw) {

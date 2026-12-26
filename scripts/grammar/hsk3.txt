@@ -61,7 +61,7 @@
 我想[起来]了，他叫小王。 | Saya ingat sekarang, namanya Xiao Wang. | 下去 | 过来 | 进去
 大家听了，都笑[起来]了。 | Mendengarnya, semua orang mulai tertawa. | 下来 | 过来 | 回来
 你说得很好，请说[下去]。 | Bicaramu bagus, silakan teruskan. | 起来 | 上去 | 过来
-我一听就听[出]是你了。 | Begitu mendengar, saya langsung mengenali bahwa itu kamu. | 完 | 进 | 饱
+我马上就听[出]了你的声音。 | Saya langsung mengenali suaramu. | 完 | 进 | 饱
 ! 小王 | Xiǎo Wáng | Xiao Wang (nama)
 
 @ g3-06 | 好极了、累坏了 | Pelengkap derajat
@@ -164,7 +164,8 @@
 > 根据 (gēnjù) berarti berdasarkan: 根据天气预报，明天有雨.
 我们要[向]他学习。 | Kita harus belajar darinya. | 对 | 从 | 为{wèi}
 这是一本[关于]中国历史的书。 | Ini buku tentang sejarah Tiongkok. | 为了 | 除了 | 根据
-[根据]老师说的，明天要考试。 | Menurut yang dikatakan guru, besok ada ujian. | 关于 | 为了 | 除了
+[根据]天气预报，明天会下雨。 | Menurut prakiraan cuaca, besok akan hujan. | 关于 | 为了 | 除了
+! 天气预报 | tiānqì yùbào | prakiraan cuaca
 
 @ g3-15 | 才、就 | Baru (terlambat), hanya, justru
 & 16 17 21
@@ -231,7 +232,7 @@
 > 或者 (huòzhě) dan 或 berarti atau dalam kalimat berita: 你可以坐地铁或者坐公共汽车去.
 > Dalam pertanyaan pilihan, "atau" adalah 还是: 你坐地铁还是坐公共汽车？
 > 或者…，或者… berarti "entah…, entah…": 周末我或者在家看书，或者去打球.
-星期六[或者]星期天，我们去看你。 | Hari Sabtu atau Minggu, kami akan menjengukmu. | 还是 | 但是 | 所以
+我们星期六[或者]星期天去看你。 | Kami akan menjengukmu hari Sabtu atau Minggu. | 还是 | 但是 | 所以
 周末我[或者]在家看书，[或者]去打球。 | Pada akhir pekan saya entah membaca di rumah, entah pergi bermain bola. | 虽然…但是 | 因为…所以 | 一边…一边
 ! 周末 | zhōumò | akhir pekan
 
@@ -286,7 +287,9 @@
 = Kata kerja / sifat + 什么(啊)！ (buat apa…!)
 > 不是…吗？ tidak sungguh bertanya, tetapi menegaskan sesuatu yang dianggap sudah jelas: 你不是去过北京吗？ (bukankah kamu sudah pernah ke Beijing?).
 > Kata kerja atau sifat + 什么 dengan nada seru berarti tidak setuju: 急什么！ (buat apa terburu-buru!), 哭什么啊！ (kenapa menangis!).
-你[不是]去过北京[吗]？怎么不知道？ | Bukankah kamu sudah pernah ke Beijing? Kenapa tidak tahu? | 不想…吗 | 不用…吗 | 还要…吗
+你[不是]去过北京[吗]？怎么没去长城？ | Bukankah kamu sudah pernah ke Beijing? Kenapa tidak ke Tembok Besar? | 不想…吗 | 不用…吗 | 还要…吗
+! 长城 | Chángchéng | Tembok Besar
+! 没 | méi | tidak, belum
 还有十_分钟呢，你急[什么]！ | Masih ada sepuluh menit, buat apa terburu-buru! | 怎么 | 哪儿 | 谁
 ! 北京 | Běijīng | Beijing
 
@@ -441,11 +444,11 @@
 = 怎样 + kata kerja？ (bagaimana caranya)
 > 别人 (biérén) berarti orang lain. 咱们 (zánmen) berarti kita dan selalu termasuk orang yang diajak bicara, sedangkan 我们 bisa tidak termasuk dia.
 > 别的 dan 其他 (qítā) berarti "yang lain": 别的东西, 其他同学.
-> 怎样 sama dengan 怎么 atau 怎么样, lebih sering dalam tulisan: 怎样学好汉语？
+> 怎样 sama dengan 怎么 atau 怎么样, lebih sering dalam tulisan: 怎样才能学好汉语？
 [别人]的东西不要随便拿。 | Barang milik orang lain jangan diambil sembarangan. | 自己 | 大家 | 有人
 你还要[别的]吗？ | Apakah kamu mau yang lain lagi? | 别人 | 有的 | 自己
 [咱们]一起去吃饭吧。 | Ayo kita makan bersama. | 他们 | 别人 | 你们
-我们应该[怎样]学好汉语？ | Bagaimana kita sebaiknya belajar bahasa Mandarin dengan baik? | 什么 | 哪儿 | 多少
+我们[怎样]才_能学好汉语？ | Bagaimana caranya supaya kita bisa menguasai bahasa Mandarin? | 什么 | 哪儿 | 多少
 ! 随便 | suíbiàn | sembarangan
 
 @ g3-37 | 看书看了两个小时 | Mengulang kata kerja; lama sejak kejadian
@@ -475,10 +478,10 @@
 = Kepemilikan + 这/那 + satuan + sifat + 的 + benda (urutan keterangan)
 = Kata ganti + 自己 / 大家 (frasa sejajar)
 > Kegiatan bisa menjadi subjek tanpa kata tambahan: 学汉语很有意思 (belajar bahasa Mandarin menarik), 他来不来没关系 (dia datang atau tidak, tidak masalah).
-> Kalau kata benda punya beberapa keterangan, urutannya: pemilik → 这/那 → bilangan + satuan → sifat + 的 → benda. Contoh: 我妈妈的那件红色的大衣.
+> Kalau kata benda punya beberapa keterangan, urutannya: pemilik → 这/那 → bilangan + satuan → sifat + 的 → benda. Contoh: 我妈妈那件红色的大衣.
 > Dua kata yang menunjuk hal yang sama bisa diletakkan berdampingan: 我们大家, 他自己, 我的朋友小王.
 [学汉语]很有意思。 | Belajar bahasa Mandarin itu menarik. | 学汉语有很意思。 | 学汉语很意思。 | 很有意思学汉语。
-这是[我妈妈的那件]红色的大衣。 | Ini mantel merah milik ibu saya itu. | 我爸爸的那件 | 我妈妈的那条 | 我妈妈的那双
+[我妈妈那件]红色的大衣很漂亮。 | Mantel merah ibu saya itu cantik. | 我爸爸那件 | 我妈妈那条 | 我妈妈那双
 这件事你[自己]决定吧。 | Urusan ini putuskan sendiri saja. | 别人 | 大家 | 他们
 ! 大衣 | dàyī | mantel
 ! 决定 | juédìng | memutuskan
@@ -491,9 +494,9 @@
 = A + 了 + (就) + B (begitu selesai A, lakukan B)
 > 不 A 不 B dengan dua kata sifat berlawanan berarti pas: 不大不小 (tidak besar tidak kecil), 不冷不热 (tidak dingin tidak panas).
 > 不怎么样 berarti biasa saja, kurang bagus: 这个电影不怎么样.
-> A 了 (就) B berarti B dilakukan setelah A selesai: 你吃了饭就去吧, 下了课我们去打球.
+> A 了 (就) B berarti B dilakukan setelah A selesai: 我们吃了饭就走吧, 下了课我们去打球.
 这双鞋[不大不小]，正合适。 | Sepasang sepatu ini tidak besar tidak kecil, pas sekali. | 又大又小 | 大大小小 | 有大有小
 那家饭馆的菜[不怎么样]。 | Masakan di restoran itu biasa saja. | 没关系 | 不一样 | 没问题
-你吃[了]饭就去吧。 | Setelah makan, pergilah. | 的 | 得 | 地{de}
+我们吃[了]饭就走吧。 | Setelah makan, kita langsung berangkat, ya. | 的 | 得 | 地{de}
 ! 鞋 | xié | sepatu
 ! 合适 | héshì | pas, cocok

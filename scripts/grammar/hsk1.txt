@@ -47,7 +47,7 @@
 > Jawabannya biasanya mengulang kata kerja atau kata sifat dari pertanyaan: 你忙吗？ dijawab 很忙 atau 不忙. Bahasa Mandarin tidak punya satu kata "ya" yang dipakai untuk semua pertanyaan.
 你是中国人[吗]？ | Apakah kamu orang Tiongkok? | 呢 | 了 | 的
 你喜欢喝茶[吗]？ | Apakah kamu suka minum teh? | 呢 | 了 | 的
-你今天忙吗？我今天[不]忙。 | Apakah hari ini kamu sibuk? Hari ini saya tidak sibuk. | 很 | 也 | 还
+“你今天忙吗？”“我[不]忙。” | "Kamu sibuk hari ini?" "Tidak, saya tidak sibuk." | 很 | 也 | 还
 
 @ g1-05 | 什么、谁、哪儿 | Kata tanya
 & 7 47
@@ -61,7 +61,7 @@
 你家有[几]口人？ | Ada berapa orang di keluargamu? | 多 | 什么 | 哪
 这个字[怎么]读？ | Huruf ini dibaca bagaimana? | 什么 | 哪儿 | 多少
 你今年[多]大？ | Berapa umurmu tahun ini? | 几 | 什么 | 怎么
-那个苹果[多少]钱？ | Apel itu berapa harganya? | 几 | 什么 | 怎么
+这件衣服[多少]钱？ | Baju ini berapa harganya? | 几 | 什么 | 怎么
 
 @ g1-06 | 是不是 | Pertanyaan bentuk positif-negatif
 & 48
@@ -212,7 +212,7 @@
 > 可以 (kěyǐ) berarti boleh atau diizinkan: 这儿可以坐吗？ Untuk menolak izin biasanya dipakai 不能.
 > Negasinya 不会 dan 不能.
 我[会]说一点儿汉语。 | Saya bisa berbicara sedikit bahasa Mandarin. | 想 | 要 | 在
-我今天生病了，不[能]去上班。 | Hari ini saya sakit, jadi tidak bisa pergi bekerja. | 想 | 要 | 是
+我生病了，今天不[能]去上班。 | Hari ini saya sakit, jadi tidak bisa pergi bekerja. | 想 | 要 | 是
 这儿[可以]坐吗？ | Bolehkah duduk di sini? | 喜欢 | 正在 | 不是
 
 @ g1-18 | 想、要 | Ingin, mau, dan akan
@@ -255,9 +255,10 @@
 @ g1-21 | 再 | 再: lagi (yang akan datang)
 & 17
 = 再 + kata kerja
-> 再 (zài) berarti lagi, untuk tindakan yang akan diulang atau dilakukan nanti: 请再说一下. 再见 secara harfiah berarti "melihat lagi" atau sampai jumpa.
+> 再 (zài) berarti lagi, untuk tindakan yang akan diulang atau dilakukan nanti: 请再说一遍. 再见 secara harfiah berarti "melihat lagi" atau sampai jumpa.
 > Bedakan dengan 还 (masih) dan dengan 在 (di, sedang) yang bunyinya sama dengan 再.
-请[再]说一下。 | Tolong katakan sekali lagi. | 在 | 还 | 也
+请[再]说一遍。 | Tolong katakan sekali lagi. | 在 | 还 | 也
+! 遍 | biàn | kali (dari awal sampai akhir)
 这个面包很好吃，我想[再]吃一个。 | Roti ini enak, saya ingin makan satu lagi. | 在 | 还 | 也
 我们明天[再]去吧。 | Kita pergi besok saja. | 在 | 也 | 不
 
@@ -278,9 +279,9 @@
 & 57
 = Subjek + kata kerja + orang + benda
 = Subjek + 给 + orang + kata kerja
-> Beberapa kata kerja bisa punya dua objek: orangnya dulu, lalu bendanya. 妈妈给我一个苹果 (ibu memberiku sebuah apel). 老师问我一个问题 (guru menanyaiku sebuah pertanyaan).
+> Beberapa kata kerja bisa punya dua objek: orangnya dulu, lalu bendanya. 妈妈给了我一个苹果 (ibu memberiku sebuah apel). 老师问了我一个问题 (guru menanyaiku sebuah pertanyaan).
 > 给 juga dipakai sebagai kata depan "kepada" atau "untuk" sebelum kata kerja: 我给妈妈打电话 (saya menelepon ibu).
-妈妈[给]我一个苹果。 | Ibu memberiku sebuah apel. | 对 | 和 | 问
+妈妈[给]了我一个苹果。 | Ibu memberiku sebuah apel. | 对 | 和 | 问
 我想[问]你一个问题。 | Saya ingin menanyakan sebuah pertanyaan kepadamu. | 说 | 叫 | 听
 我晚上[给]妈妈打电话。 | Malam ini saya menelepon ibu. | 对 | 在 | 去
 
@@ -325,6 +326,6 @@
 > 喂 (wèi) dipakai saat mengangkat atau memulai telepon: 喂，你好！ Di telepon, 喂 sering diucapkan dengan nada 2 (wéi). Dengan nada 4, 喂 juga dipakai untuk memanggil orang: Hei!
 > Beberapa kalimat tidak punya subjek, misalnya tentang cuaca atau pemberitahuan: 下雨了. 上课了！
 > Sebuah kalimat lengkap (subjek dan predikat) bisa menjadi bagian dari kalimat lain: 我知道他是医生 (saya tahu dia dokter).
-[喂]，你好！请问你是谁？ | Halo! Maaf, Anda siapa? | 请 | 谢谢 | 再见
+[喂]，你好！请问你找谁？ | Halo! Maaf, mau bicara dengan siapa? | 请 | 谢谢 | 再见
 我知道[他是]医生。 | Saya tahu dia dokter. | 他会 | 他去 | 他在
 [下雨]了，我们不去了。 | Hujan turun, kami tidak jadi pergi. | 下课 | 下班 | 下车

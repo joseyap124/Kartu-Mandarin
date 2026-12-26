@@ -397,7 +397,7 @@
 [再]读一下！ | Baca sekali lagi!
 - 再 di depan kata kerja berarti “lagi”, untuk yang akan datang. 再见 artinya “bertemu lagi”.
 = 再 + kata kerja
-? Mana yang berarti “Tolong katakan sekali lagi”? | 请再_说一下。 | 请不要说。 | 请你说。
+? Mana yang berarti “Tolong lihat sekali lagi”? | 请再_看一下。 | 请不要看。 | 请你看。
 % 1
 + g1-26 | 们: banyak orang
 同学[们] | Teman-teman sekelas

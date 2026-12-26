@@ -238,7 +238,7 @@
 - Waktu + 以来 berarti “sejak … sampai sekarang”. Bisa berupa lamanya (几个星期以来) atau titik awalnya (开学以来).
 - Dengan titik awal boleh ditambah 自 atau 自从 di depan.
 = lama waktu + 以来; (自 / 自从) + titik awal + 以来
-? Mana yang berarti “Selama tiga tahun ini dia terus belajar bahasa Mandarin”? | 三年以来，他一直在学汉语。 | 三年以后，他要去学汉语。 | 三年以前，他学过{guo}汉语。
+? Mana yang berarti “Selama tiga tahun ini dia terus belajar bahasa Mandarin”? | 这三年以来，他一直在学汉语。 | 三年以后，他要去学汉语。 | 三年以前，他学过{guo}汉语。
 % 1
 今年[以来]，来北京旅行的人越来越多。 | Sejak awal tahun ini, orang yang berwisata ke Beijing makin banyak. | 以外 | 以上 | 以便
 
@@ -683,7 +683,7 @@
 - 甚至 menyebut hal yang paling jauh dalam sebuah urutan: “bahkan sampai …”.
 - Letaknya di depan kata kerja atau di depan orang yang disebut: 甚至孩子都知道.
 = A，甚至 + B
-? Mana yang berarti “Dia begitu sibuk, bahkan tidak pulang ke rumah”? | 他忙得很，甚至不回家。 | 他虽然很忙，但每天都回家。 | 他不忙的时候就回家。
+? Mana yang berarti “Dia sangat sibuk, kadang bahkan tidak pulang ke rumah”? | 他很忙，有_时候甚至不回家。 | 他虽然很忙，但每天都回家。 | 他不忙的时候就回家。
 % 1
 他太忙了，有_时候[甚至]忘了吃饭。 | Dia terlalu sibuk, kadang bahkan lupa makan. | 不仅 | 而且 | 到底
 
@@ -772,7 +772,7 @@
 - 你一句我一句 berarti berbicara bergantian tanpa henti. Satuannya bisa diganti: 你一口我一口.
 - Bedakan dengan 东一句西一句, bicara melompat-lompat tanpa arah.
 = 你 + 一 + satuan + 我 + 一 + satuan
-? Mana yang berarti “Mereka bernyanyi bergantian, satu lagu kamu, satu lagu aku”? | 他们你一首我一首地{de}唱歌。 | 他们每个人都会唱一首歌。 | 他们都不想在这里唱歌。
+? Mana yang berarti “Mereka mulai bernyanyi bergantian, satu lagu kamu, satu lagu aku”? | 他们你一首我一首地{de}唱了起来。 | 他们每个人都会唱一首歌。 | 他们都不想在这里唱歌。
 % 0 2
 + g4-18 | 拿不到就别回来: kalau tidak dapat, jangan pulang
 拿不到亚军[就]别回来 | Kalau tidak dapat juara dua, jangan pulang
@@ -1337,7 +1337,7 @@
 - 当 … 的时候 mengapit kejadian yang menjadi waktunya; lebih resmi daripada … 的时候 saja.
 - 随着 berarti “seiring dengan” dan diikuti perubahan: 随着经济的发展.
 = 当 + kejadian + 的时候 / 时，…
-? Mana yang berarti “Ketika dia sedih, aku selalu menemaninya”? | 当{dāng}他难过的_时候，我都陪着他。 | 他难过，因为我没有陪他。 | 他不想让我陪他。
+? Mana yang berarti “Ketika dia sedih, aku selalu menemaninya”? | 当{dāng}他难过的_时候，我总是陪着他。 | 他难过，因为我没有陪他。 | 他不想让我陪他。
 % 0 1
 + g6-05 | 特认真: serius sekali
 她看直播的时候[特]认真 | Shanshan menonton siaran langsung dengan sangat serius

@@ -26,7 +26,7 @@
 > 将 (jiāng) dalam bahasa tulis sama dengan 把: 请将表格交给老师.
 我的蛋糕[叫]弟弟吃了。 | Kue saya dimakan adik. | 把 | 比 | 往
 这件事[由]我负责。 | Urusan ini menjadi tanggung jawab saya. | 把 | 被 | 从
-请[将]表格交给王老师。 | Harap serahkan formulir kepada Pak Wang. | 被 | 由 | 比
+请[将]表格交给王老师。 | Harap serahkan formulir kepada Guru Wang. | 被 | 由 | 比
 ! 王 | Wáng | Wang (nama keluarga)
 ! 表格 | biǎogé | formulir
 
@@ -86,7 +86,7 @@
 = A + 而 + B (tetapi, sedangkan; menyambung)
 > 不是 A，而是 B membantah A dan memberi yang benar: 他不是不想来，而是没有时间.
 > 不是 A，就是 B menyatakan hanya ada dua kemungkinan: 他周末不是在家看书，就是去打球.
-> 而 (ér) menyambung dua hal yang berlawanan (而2: 南方热，而北方冷) atau dua sifat sejajar (而1: 简单而有效).
+> 而 (ér) menyambung dua hal yang berlawanan (南方热，而北方冷) atau dua sifat sejajar (简单而有效).
 他[不是]不想来，[而是]没有时间。 | Bukan dia tidak mau datang, melainkan tidak punya waktu. | 不但…而且 | 虽然…但是 | 因为…所以
 他周末[不是]在家看书，[就是]去打球。 | Pada akhir pekan dia kalau tidak membaca di rumah, ya bermain bola. | 不是…而是 | 虽然…但是 | 因为…所以
 这个办法简单[而]有效。 | Cara ini sederhana dan efektif. | 但 | 却 | 或
@@ -118,11 +118,11 @@
 = A，并且 + B
 = A，甚至 + B (bahkan)
 > 不仅 (bùjǐn) dan 不光 (bùguāng) sama dengan 不但: 他不仅会说汉语，还会说日语.
-> 并且 (bìngqiě) berarti dan juga, untuk menambah tindakan: 他同意了，并且马上开始准备.
+> 并且 (bìngqiě) berarti dan juga, untuk menambah tindakan: 他同意了这个计划，并且让我们马上开始准备.
 > 甚至 (shènzhì) berarti bahkan, untuk hal yang paling ekstrem: 他忙得甚至没时间吃饭.
 他[不仅]会说汉语，[还]会说日语。 | Dia tidak hanya bisa berbahasa Mandarin, tetapi juga bahasa Jepang. | 虽然…但是 | 如果…就 | 因为…所以
 他最近忙得[甚至]没时间吃饭。 | Akhir-akhir ini dia begitu sibuk sampai-sampai tidak punya waktu untuk makan. | 否则 | 并且 | 于是
-经理同意了，[并且]马上开始准备。 | Manajer setuju, dan langsung mulai bersiap. | 否则 | 或者 | 由于
+经理同意了这个计划，[并且]让我们马上开始准备。 | Manajer menyetujui rencana ini, dan menyuruh kami langsung mulai bersiap. | 否则 | 或者 | 由于
 ! 日语 | Rìyǔ | bahasa Jepang
 ! 经理 | jīnglǐ | manajer
 ! 没 | méi | tidak, belum
@@ -163,7 +163,7 @@
 > 不管 (bùguǎn) dan 无论 (wúlùn) berarti "tidak peduli…, bagaimanapun…". Bagian sesudahnya harus mengandung kemungkinan yang beragam: kata tanya (谁, 什么, 怎么), 还是, atau bentuk A不A.
 > Bagian kedua memakai 都 atau 也: 不管天气怎么样，他都去跑步. Jangan 不管天气很好.
 [不管]天气怎么样，他[都]去跑步。 | Bagaimanapun cuacanya, dia tetap pergi lari. | 虽然…却 | 如果…就 | 因为…所以
-[无论]遇到什么困难，我们[也]不会放弃。 | Kesulitan apa pun yang dihadapi, kami tidak akan menyerah. | 虽然…却 | 只有…才 | 不但…而且
+[无论]遇到什么困难，我们[都]不会放弃。 | Kesulitan apa pun yang dihadapi, kami tidak akan menyerah. | 虽然…却 | 只有…才 | 不但…而且
 ! 遇到 | yùdào | menghadapi, bertemu
 ! 放弃 | fàngqì | menyerah
 
@@ -172,9 +172,9 @@
 = 既然 + kenyataan，(subjek) + 就 + kesimpulan
 = (由于) + sebab，因此 + akibat
 > 既然 (jìrán) berarti "karena (sudah jelas bahwa)": 既然你不舒服，就在家休息吧. Bagian kedua biasanya saran atau kesimpulan.
-> 由于 (yóuyú) berarti karena, lebih formal daripada 因为. 因此 (yīncǐ) berarti oleh karena itu: 由于天气不好，比赛因此推迟了.
+> 由于 (yóuyú) berarti karena, lebih formal daripada 因为. 因此 (yīncǐ) berarti oleh karena itu: 由于天气不好，因此比赛推迟了.
 [既然]你不舒服，[就]在家休息吧。 | Karena kamu tidak enak badan, istirahatlah di rumah. | 虽然…却 | 只有…才 | 不但…而且
-[由于]天气不好，比赛[因此]推迟了。 | Karena cuaca buruk, pertandingannya diundur. | 尽管…还是 | 只要…就 | 除了…还
+[由于]天气不好，[因此]比赛推迟了。 | Karena cuaca buruk, pertandingannya diundur. | 尽管…还是 | 只要…就 | 除了…还
 ! 推迟 | tuīchí | menunda
 
 @ g4-16 | 即使……也…… | Sekalipun..., tetap...
@@ -201,7 +201,7 @@
 = 不 + A + 也 + B (tanpa A pun, B)
 = A + B (tanpa kata sambung)
 > Dalam percakapan, kata sambung sering tidak diucapkan. 你不说我也知道 berarti "walaupun kamu tidak bilang, saya tetap tahu". 不…也… berarti "tanpa… pun, tetap…".
-> Tanpa kata sambung sama sekali, hubungan dua bagian dipahami dari artinya: 有问题问我 (kalau ada masalah, tanya saya), 不懂就问 (kalau tidak mengerti, tanyakan).
+> Tanpa kata sambung sama sekali, hubungan dua bagian dipahami dari artinya: 有事给我打电话 (kalau ada urusan, telepon saya), 不懂就问 (kalau tidak mengerti, tanyakan).
 你[不]说我[也]知道。 | Kamu tidak bilang pun saya tahu. | 一…就 | 只有…才 | 越…越
 不懂[就]问，别不好意思。 | Kalau tidak mengerti, tanyakan saja, jangan malu. | 却 | 更 | 又
 
@@ -243,7 +243,7 @@
 = X 是 X，Y 是 Y (harus dibedakan)
 > X是X，就是… mengakui sesuatu, lalu menyebut kekurangannya: 这件衣服好看是好看，就是太贵了 (baju ini memang bagus, hanya saja terlalu mahal).
 > X是X，Y是Y berarti dua hal itu berbeda dan jangan dicampur: 工作是工作，生活是生活.
-> X是X saja menegaskan bahwa sesuatu memang begitu: 不懂是不懂，别说懂了.
+> X是X saja menegaskan bahwa sesuatu memang begitu: 不懂就是不懂，别说自己懂.
 这件衣服好看是好看，[就是]太贵了。 | Baju ini memang bagus, hanya saja terlalu mahal. | 所以 | 而且 | 或者
 工作是工作，生活[是]生活。 | Pekerjaan ya pekerjaan, kehidupan ya kehidupan. | 有 | 在 | 和
 
@@ -304,10 +304,10 @@
 = 拿 + contoh + 来说 (ambil contoh…)
 = 够 + kata sifat + 的 (cukup…)
 > 在…方面 (fāngmiàn) berarti dalam hal: 在学习方面，他一直很认真.
-> 拿…来说 berarti "ambil contoh…", untuk memberi contoh setelah pernyataan umum: 这几年变化很大，拿我们学校来说，多了两座新楼.
+> 拿…来说 berarti "ambil contoh…", untuk memberi contoh setelah pernyataan umum: 这几年变化很大，拿我们学校来说，就多了两座新楼.
 > 够…的 berarti "cukup…, benar-benar…" dengan nada menilai: 今天够冷的 (hari ini benar-benar dingin).
 [在]学习[方面]，他一直很认真。 | Dalam hal belajar, dia selalu tekun. | 对…来说 | 从…开始 | 在…中间
-[拿]我们学校[来说]，多了两座新楼。 | Ambil contoh sekolah kami, bertambah dua gedung baru. | 在…方面 | 从…开始 | 跟…相比
+这几年变化很大，[拿]我们学校[来说]，就多了两座新楼。 | Beberapa tahun ini banyak yang berubah; sekolah kami, misalnya, bertambah dua gedung baru. | 在…方面 | 从…开始 | 跟…相比
 今天[够]冷[的]。 | Hari ini benar-benar dingin. | 不…了 | 没…过 | 快…了
 ! 认真 | rènzhēn | tekun, serius
 
@@ -346,9 +346,9 @@
 = 尤其(是) + bagian khusus
 = 多么 + kata sifat + 啊
 > 十分 (shífēn) berarti sangat, sedikit formal. 更加 (gèngjiā) berarti makin, lebih lagi.
-> 稍微 (shāowēi) berarti sedikit, biasanya diikuti 一点儿 atau 一些: 请你说得稍微慢一点儿.
+> 稍微 (shāowēi) berarti sedikit, biasanya diikuti 一点儿 atau 一些: 请稍微说慢一点儿.
 > 尤其 (yóuqí) berarti terutama: 我喜欢运动，尤其是游泳. 多么…啊 berarti betapa.
-请你说得[稍微]慢一点儿。 | Tolong bicara sedikit lebih pelan. | 尤其 | 多么 | 十分
+你能[稍微]说慢一点儿吗？ | Bisakah kamu bicara sedikit lebih pelan? | 尤其 | 多么 | 十分
 我喜欢运动，[尤其]是游泳。 | Saya suka olahraga, terutama berenang. | 稍微 | 多么 | 更加
 这里的风景[多么]美啊！ | Betapa indahnya pemandangan di sini! | 稍微 | 比较 | 极了
 ! 风景 | fēngjǐng | pemandangan
@@ -371,10 +371,10 @@
 = 本来 (semula), 忽然 (tiba-tiba), 赶紧 / 赶快 (segera), 按时 (tepat waktu)
 = 将 / 将要 + kata kerja (akan, formal)
 > 从来 (cónglái) hampir selalu dipakai dengan kalimat negatif: 我从来没去过那儿 (saya belum pernah sama sekali ke sana).
-> 本来 (běnlái) berarti semula atau seharusnya: 我本来想去，后来没时间了. 忽然 (hūrán) berarti tiba-tiba.
+> 本来 (běnlái) berarti semula atau seharusnya: 我本来想去，后来没时间，就没去. 忽然 (hūrán) berarti tiba-tiba.
 > 赶紧 (gǎnjǐn) dan 赶快 berarti cepat-cepat, segera. 按时 berarti tepat waktu. 将 dan 将要 berarti akan, dalam bahasa tulis: 会议将在明天举行.
 我[从来]没去过那儿。 | Saya belum pernah sama sekali ke sana. | 忽然 | 按时 | 赶快
-我[本来]想去，后来没时间了。 | Semula saya ingin pergi, kemudian tidak sempat. | 从来 | 按时 | 忽然
+我[本来]想去，后来没时间，就没去。 | Semula saya ingin pergi, tetapi kemudian tidak sempat, jadi tidak pergi. | 从来 | 按时 | 忽然
 天[忽然]下起雨来了。 | Tiba-tiba turun hujan. | 按时 | 从来 | 也许
 你要[按时]吃药。 | Kamu harus minum obat tepat waktu. | 忽然 | 从来 | 本来
 ! 后来 | hòulái | kemudian
@@ -419,7 +419,7 @@
 > 千万 (qiānwàn) memberi nasihat yang sangat kuat: 千万别忘了 (jangan sampai lupa).
 > 并 (bìng) di depan 不/没 membantah dugaan orang: 我并不累 (saya sama sekali tidak lelah, berbeda dengan yang kamu kira).
 你[到底]去不去？ | Kamu sebenarnya pergi atau tidak? | 竟然 | 千万 | 终于
-他平时不学习，这次[竟然]考了第一名。 | Biasanya dia tidak belajar, kali ini ternyata mendapat juara satu. | 千万 | 到底 | 恐怕
+他平时不怎么学习，这次[竟然]考了第一名。 | Biasanya dia jarang belajar, kali ini ternyata mendapat juara satu. | 千万 | 到底 | 恐怕
 明天考试，你[千万]别忘了带笔。 | Besok ujian, jangan sampai lupa membawa pena. | 到底 | 竟然 | 究竟
 我[并不]累，你别担心。 | Saya sama sekali tidak lelah, jangan khawatir. | 恐怕 | 差点儿 | 有点儿
 ! 平时 | píngshí | biasanya
@@ -434,7 +434,7 @@
 > 各 (gè) berarti setiap atau masing-masing: 各位 (bapak-ibu sekalian), 各种 (berbagai macam).
 > 任何 (rènhé) berarti apa pun atau siapa pun, biasanya bersama 都 atau 也: 任何人都可以参加. 此 (cǐ) berarti ini, dalam bahasa tulis: 从此 (sejak itu).
 我不[敢]一个_人走夜路。 | Saya tidak berani berjalan sendirian di malam hari. | 想 | 用 | 会
-[各位]朋友，欢迎你们来参加今天的晚会。 | Teman-teman sekalian, selamat datang di pesta malam ini. | 任何 | 有的 | 别的
+[各位]朋友，欢迎参加今天的晚会。 | Teman-teman sekalian, selamat datang di pesta malam ini. | 任何 | 有的 | 别的
 [任何]_人都可以参加这次比赛。 | Siapa pun boleh mengikuti pertandingan ini. | 各位 | 有的 | 别的
 ! 夜路 | yèlù | jalan di malam hari
 ! 晚会 | wǎnhuì | pesta malam
@@ -475,7 +475,7 @@
 = 小数 (三点五), 分数 (三分之一), 百分数 (百分之五十), 倍 (两倍)
 > 来 sesudah angka bulat berarti sekitar: 十来个人 (sekitar sepuluh orang). 大约 (dàyuē) di depan, 左右 (zuǒyòu) atau 前后 (qiánhòu, untuk waktu) di belakang juga berarti kira-kira: 大约三十岁, 三十岁左右, 春节前后.
 > Desimal memakai 点: 三点五 (3,5). Pecahan: 三分之一 (1/3), dibaca penyebutnya dulu. Persen: 百分之五十 (50%). 倍 (bèi) berarti kali lipat: 这个比那个贵两倍.
-我们班[十来]个学生。 | Kelas kami sekitar sepuluh murid. | 二十 | 几十 | 一百多
+我们班有[十来]个学生。 | Di kelas kami ada sekitar sepuluh murid. | 二十 | 几十 | 一百多
 他看起来三十岁[左右]。 | Dia kelihatannya sekitar tiga puluh tahun. | 以上 | 以下 | 以后
 全班[百分之八十]的同学都去过中国。 | Delapan puluh persen murid di kelas sudah pernah ke Tiongkok. | 百分之十八 | 百分之八 | 八十_分_之一
 
