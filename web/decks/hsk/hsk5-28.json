@@ -2,7 +2,7 @@
  "id": "hsk5-28",
  "title": "HSK 5 · Masyarakat & Pemerintah",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2033",
@@ -44,7 +44,7 @@
    "h": "罚",
    "p": "fá",
    "m": "menghukum, mendenda",
-   "ex": "迟到的人要被罚。 Chídào de rén yào bèi fá. — Orang yang terlambat akan dihukum."
+   "ex": "迟到的人要罚唱一首歌。 Chídào de rén yào fá chàng yì shǒu gē. — Yang terlambat dihukum menyanyikan satu lagu."
   },
   {
    "id": "2325",
@@ -163,7 +163,7 @@
    "h": "批准",
    "p": "pīzhǔn",
    "m": "menyetujui, mengesahkan",
-   "ex": "经理批准了我的请假。 Jīnglǐ pīzhǔnle wǒ de qǐngjià. — Manajer menyetujui permohonan cutiku."
+   "ex": "经理批准了我的请假申请。 Jīnglǐ pīzhǔnle wǒ de qǐngjià shēnqǐng. — Manajer menyetujui permohonan izinku."
   },
   {
    "id": "2898",
@@ -212,14 +212,14 @@
    "h": "事故",
    "p": "shìgù",
    "m": "kecelakaan",
-   "ex": "昨天这里发生了一起交通事故。 Zuótiān zhèli fāshēngle yì qǐ jiāotōng shìgù. — Kemarin terjadi kecelakaan lalu lintas di sini."
+   "ex": "大雾天容易发生交通事故。 Dà wù tiān róngyì fāshēng jiāotōng shìgù. — Saat kabut tebal, kecelakaan lalu lintas mudah terjadi."
   },
   {
    "id": "3032",
    "h": "事件",
    "p": "shìjiàn",
    "m": "peristiwa, kejadian",
-   "ex": "这个事件引起了大家的关注。 Zhège shìjiàn yǐnqǐle dàjiā de guānzhù. — Peristiwa ini menarik perhatian semua orang."
+   "ex": "这是一个重要的历史事件。 Zhè shì yí ge zhòngyào de lìshǐ shìjiàn. — Ini peristiwa sejarah yang penting."
   },
   {
    "id": "3034",

@@ -2,14 +2,14 @@
  "id": "hsk3-09",
  "title": "HSK 3 · Sekolah & Bahasa",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "508",
    "h": "班级",
    "p": "bānjí",
    "m": "kelas (rombongan belajar)",
-   "ex": "我们班级有很多外国学生。 Wǒmen bānjí yǒu hěn duō wàiguó xuéshēng. — Kelas kami punya banyak murid asing."
+   "ex": "这个班级有三十个学生。 Zhège bānjí yǒu sānshí ge xuéshēng. — Kelas ini punya tiga puluh murid."
   },
   {
    "id": "520",

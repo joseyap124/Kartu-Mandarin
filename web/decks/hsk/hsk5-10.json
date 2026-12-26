@@ -2,7 +2,7 @@
  "id": "hsk5-10",
  "title": "HSK 5 · Waktu (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2619",
@@ -51,7 +51,7 @@
    "h": "前途",
    "p": "qiántú",
    "m": "masa depan, prospek",
-   "ex": "这个工作很有前途。 Zhège gōngzuò hěn yǒu qiántú. — Pekerjaan ini sangat menjanjikan."
+   "ex": "这份工作很有前途。 Zhè fèn gōngzuò hěn yǒu qiántú. — Pekerjaan ini punya masa depan cerah."
   },
   {
    "id": "2930",
@@ -72,7 +72,7 @@
    "h": "时代",
    "p": "shídài",
    "m": "zaman, era",
-   "ex": "我们生活在一个信息时代。 Wǒmen shēnghuó zài yí ge xìnxī shídài. — Kita hidup di zaman informasi."
+   "ex": "我们生活在信息时代。 Wǒmen shēnghuó zài xìnxī shídài. — Kita hidup di era informasi."
   },
   {
    "id": "3014",
@@ -86,7 +86,7 @@
    "h": "时期",
    "p": "shíqī",
    "m": "masa, periode",
-   "ex": "大学时期是我最难忘的日子。 Dàxué shíqī shì wǒ zuì nánwàng de rìzi. — Masa kuliah adalah hari-hari yang paling tak terlupakan bagiku."
+   "ex": "大学时期，我认识了很多朋友。 Dàxué shíqī, wǒ rènshile hěn duō péngyou. — Semasa kuliah, aku mendapat banyak teman."
   },
   {
    "id": "3027",
@@ -107,7 +107,7 @@
    "h": "首次",
    "p": "shǒucì",
    "m": "pertama kali",
-   "ex": "这是我首次来中国。 Zhè shì wǒ shǒucì lái Zhōngguó. — Ini pertama kalinya aku datang ke Tiongkok."
+   "ex": "这是他首次参加国际比赛。 Zhè shì tā shǒucì cānjiā guójì bǐsài. — Ini pertama kalinya dia ikut pertandingan internasional."
   },
   {
    "id": "3196",
@@ -142,7 +142,7 @@
    "h": "以来",
    "p": "yǐlái",
    "m": "sejak, selama ini",
-   "ex": "来中国以来，我认识了很多朋友。 Lái Zhōngguó yǐlái, wǒ rènshile hěn duō péngyou. — Sejak datang ke Tiongkok, aku mengenal banyak teman."
+   "ex": "开学以来，他每天都去图书馆。 Kāixué yǐlái, tā měitiān dōu qù túshūguǎn. — Sejak semester dimulai, dia pergi ke perpustakaan setiap hari."
   },
   {
    "id": "3397",
@@ -177,7 +177,7 @@
    "h": "中期",
    "p": "zhōngqī",
    "m": "tahap tengah",
-   "ex": "下周有期中考试，中期报告也要交。 Xià zhōu yǒu qīzhōng kǎoshì, zhōngqī bàogào yě yào jiāo. — Minggu depan ada ujian tengah semester, laporan tahap tengah juga harus diserahkan."
+   "ex": "这座楼是上个世纪中期建的。 Zhè zuò lóu shì shàng ge shìjì zhōngqī jiàn de. — Gedung ini dibangun pada pertengahan abad lalu."
   },
   {
    "id": "3535",

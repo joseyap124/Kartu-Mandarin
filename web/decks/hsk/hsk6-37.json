@@ -2,7 +2,7 @@
  "id": "hsk6-37",
  "title": "HSK 6 · Kata Kerja & Tindakan (2/6)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3898",
@@ -93,7 +93,7 @@
    "h": "躲避",
    "p": "duǒbì",
    "m": "menghindar, bersembunyi",
-   "ex": "小猫躲避在桌子下面。 Xiǎo māo duǒbì zài zhuōzi xiàmiàn. — Anak kucing bersembunyi di bawah meja."
+   "ex": "大家跑进商店躲避大雨。 Dàjiā pǎojìn shāngdiàn duǒbì dàyǔ. — Orang-orang berlari masuk ke toko untuk menghindari hujan lebat."
   },
   {
    "id": "3954",
@@ -212,7 +212,7 @@
    "h": "公开",
    "p": "gōngkāi",
    "m": "terbuka; membuka untuk umum",
-   "ex": "考试成绩会公开。 Kǎoshì chéngjì huì gōngkāi. — Nilai ujian akan diumumkan secara terbuka."
+   "ex": "这件事还没有公开，请先保密。 Zhè jiàn shì hái méiyǒu gōngkāi, qǐng xiān bǎomì. — Hal ini belum diumumkan, tolong rahasiakan dulu."
   },
   {
    "id": "4064",

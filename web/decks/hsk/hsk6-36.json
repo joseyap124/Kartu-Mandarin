@@ -2,7 +2,7 @@
  "id": "hsk6-36",
  "title": "HSK 6 · Kata Kerja & Tindakan (1/6)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 4,
+ "rev": 5,
  "cards": [
   {
    "id": "3608",
@@ -86,7 +86,7 @@
    "h": "备用",
    "p": "bèiyòng",
    "m": "cadangan",
-   "ex": "出门最好带一个备用电池。 Chūmén zuìhǎo dài yí ge bèiyòng diànchí. — Saat bepergian sebaiknya bawa baterai cadangan."
+   "ex": "出门最好带一块备用电池。 Chūmén zuìhǎo dài yí kuài bèiyòng diànchí. — Kalau keluar rumah, sebaiknya bawa baterai cadangan."
   },
   {
    "id": "3644",
@@ -121,7 +121,7 @@
    "h": "补",
    "p": "bǔ",
    "m": "menambal; melengkapi",
-   "ex": "妈妈在补我的裤子。 Māma zài bǔ wǒ de kùzi. — Ibu sedang menambal celanaku."
+   "ex": "妈妈在给我补裤子。 Māma zài gěi wǒ bǔ kùzi. — Ibu sedang menambal celanaku."
   },
   {
    "id": "3701",
@@ -170,7 +170,7 @@
    "h": "超越",
    "p": "chāoyuè",
    "m": "melampaui",
-   "ex": "他超越了自己的纪录。 Tā chāoyuèle zìjǐ de jìlù. — Dia melampaui rekornya sendiri."
+   "ex": "运动员要不断超越自己。 Yùndòngyuán yào búduàn chāoyuè zìjǐ. — Atlet harus terus melampaui dirinya sendiri."
   },
   {
    "id": "3748",
@@ -184,7 +184,7 @@
    "h": "撤销",
    "p": "chèxiāo",
    "m": "membatalkan",
-   "ex": "这个订单已经撤销了。 Zhège dìngdān yǐjīng chèxiāo le. — Pesanan ini sudah dibatalkan."
+   "ex": "公司后来撤销了这个决定。 Gōngsī hòulái chèxiāole zhège juédìng. — Perusahaan kemudian mencabut keputusan itu."
   },
   {
    "id": "3752",
@@ -324,7 +324,7 @@
    "h": "打造",
    "p": "dǎzào",
    "m": "membangun, menciptakan",
-   "ex": "这个城市想打造成旅游中心。 Zhège chéngshì xiǎng dǎzào chéng lǚyóu zhōngxīn. — Kota ini ingin dibangun menjadi pusat pariwisata."
+   "ex": "当地政府想把这里打造成旅游中心。 Dāngdì zhèngfǔ xiǎng bǎ zhèlǐ dǎzào chéng lǚyóu zhōngxīn. — Pemerintah setempat ingin menjadikan tempat ini pusat wisata."
   },
   {
    "id": "3856",

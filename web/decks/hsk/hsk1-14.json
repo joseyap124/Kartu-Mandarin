@@ -2,7 +2,7 @@
  "id": "hsk1-14",
  "title": "HSK 1 · Berpikir & Berbicara",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "91",
@@ -30,7 +30,7 @@
    "h": "说",
    "p": "shuō",
    "m": "berkata, berbicara",
-   "ex": "老师说什么？ Lǎoshī shuō shénme? — Guru bilang apa?"
+   "ex": "老师在说什么？ Lǎoshī zài shuō shénme? — Guru sedang bicara apa?"
   },
   {
    "id": "197",

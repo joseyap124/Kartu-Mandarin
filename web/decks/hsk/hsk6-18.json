@@ -2,7 +2,7 @@
  "id": "hsk6-18",
  "title": "HSK 6 · Pekerjaan & Bisnis (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "4403",
@@ -93,7 +93,7 @@
    "h": "团体",
    "p": "tuántǐ",
    "m": "kelompok, organisasi",
-   "ex": "我们是一个旅游团体。 Wǒmen shì yí ge lǚyóu tuántǐ. — Kami adalah satu rombongan wisata."
+   "ex": "买团体票可以打八折。 Mǎi tuántǐ piào kěyǐ dǎ bā zhé. — Beli tiket rombongan dapat diskon 20%."
   },
   {
    "id": "4940",
@@ -128,7 +128,7 @@
    "h": "运营",
    "p": "yùnyíng",
    "m": "mengoperasikan (bisnis, layanan)",
-   "ex": "这家公司负责运营机场。 Zhè jiā gōngsī fùzé yùnyíng jīchǎng. — Perusahaan ini bertanggung jawab mengoperasikan bandara."
+   "ex": "这条地铁线明年开始运营。 Zhè tiáo dìtiěxiàn míngnián kāishǐ yùnyíng. — Jalur MRT ini mulai beroperasi tahun depan."
   },
   {
    "id": "5300",
@@ -149,7 +149,7 @@
    "h": "职务",
    "p": "zhíwù",
    "m": "jabatan, tugas",
-   "ex": "他担任了公司的重要职务。 Tā dānrènle gōngsī de zhòngyào zhíwù. — Dia memegang jabatan penting di perusahaan."
+   "ex": "他在公司担任重要职务。 Tā zài gōngsī dānrèn zhòngyào zhíwù. — Dia memegang jabatan penting di perusahaan."
   },
   {
    "id": "5303",
@@ -163,7 +163,7 @@
    "h": "职责",
    "p": "zhízé",
    "m": "tanggung jawab jabatan",
-   "ex": "保护病人是医生的职责。 Bǎohù bìngrén shì yīshēng de zhízé. — Melindungi pasien adalah tanggung jawab dokter."
+   "ex": "治病救人是医生的职责。 Zhì bìng jiù rén shì yīshēng de zhízé. — Mengobati dan menyelamatkan orang adalah tugas dokter."
   },
   {
    "id": "5315",

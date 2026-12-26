@@ -2,7 +2,7 @@
  "id": "hsk6-15",
  "title": "HSK 6 · Sekolah & Bahasa (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3602",
@@ -121,7 +121,7 @@
    "h": "稿子",
    "p": "gǎozi",
    "m": "naskah, draf",
-   "ex": "我的演讲稿子还没写完。 Wǒ de yǎnjiǎng gǎozi hái méi xiěwán. — Naskah pidatoku belum selesai ditulis."
+   "ex": "这篇稿子明天必须交。 Zhè piān gǎozi míngtiān bìxū jiāo. — Naskah ini harus diserahkan besok."
   },
   {
    "id": "4136",
@@ -205,14 +205,14 @@
    "h": "科目",
    "p": "kēmù",
    "m": "mata pelajaran, mata ujian",
-   "ex": "这学期我有六个考试科目。 Zhè xuéqī wǒ yǒu liù ge kǎoshì kēmù. — Semester ini aku punya enam mata ujian."
+   "ex": "这次考试一共有六个科目。 Zhè cì kǎoshì yígòng yǒu liù ge kēmù. — Ujian kali ini seluruhnya ada enam mata pelajaran."
   },
   {
    "id": "4382",
    "h": "科普",
    "p": "kēpǔ",
    "m": "memasyarakatkan ilmu pengetahuan",
-   "ex": "这本书是一本科普读物。 Zhè běn shū shì yì běn kēpǔ dúwù. — Buku ini adalah bacaan sains populer."
+   "ex": "这是一本科普读物。 Zhè shì yì běn kēpǔ dúwù. — Ini bacaan ilmu populer."
   },
   {
    "id": "4388",

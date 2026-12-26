@@ -2,7 +2,7 @@
  "id": "hsk1-02",
  "title": "HSK 1 · Orang & Keluarga",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3",
@@ -44,7 +44,7 @@
    "h": "孩子",
    "p": "háizi",
    "m": "anak",
-   "ex": "孩子们在外边玩。 Háizimen zài wàibian wán. — Anak-anak bermain di luar."
+   "ex": "孩子们在学校上课。 Háizimen zài xuéxiào shàngkè. — Anak-anak sedang belajar di sekolah."
   },
   {
    "id": "86",
@@ -128,7 +128,7 @@
    "h": "女士",
    "p": "nǚshì",
    "m": "nyonya, ibu (sapaan hormat)",
-   "ex": "女士们，先生们，你们好！ Nǚshìmen, xiānshengmen, nǐmen hǎo! — Bapak-bapak dan ibu-ibu, selamat datang!"
+   "ex": "女士们、先生们，大家好！ Nǚshìmen, xiānshengmen, dàjiā hǎo! — Ibu-ibu dan bapak-bapak, halo semuanya!"
   },
   {
    "id": "156",

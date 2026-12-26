@@ -2,7 +2,7 @@
  "id": "mesin-06",
  "title": "Permesinan · Listrik & kendali",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 2,
+ "rev": 3,
  "cards": [
   {
    "id": "1",
@@ -84,7 +84,7 @@
    "h": "电缆",
    "p": "diànlǎn",
    "m": "kabel daya",
-   "ex": "电缆不能放在路上让车压。 Diànlǎn bù néng fàng zài lù shang ràng chē yā. — Kabel tidak boleh diletakkan di jalan sampai terlindas kendaraan.",
+   "ex": "别把电缆放在路上，会被车压坏。 Bié bǎ diànlǎn fàng zài lù shang, huì bèi chē yāhuài. — Jangan taruh kabel di jalan, nanti rusak dilindas kendaraan.",
    "img": "img/mesin/电缆.svg"
   },
   {

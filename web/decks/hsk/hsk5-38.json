@@ -2,7 +2,7 @@
  "id": "hsk5-38",
  "title": "HSK 5 · Kata Sifat & Keadaan (1/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2005",
@@ -23,7 +23,7 @@
    "h": "白",
    "p": "bái",
    "m": "putih; sia-sia, percuma",
-   "ex": "我白跑了一趟，他不在家。 Wǒ bái pǎole yí tàng, tā bú zài jiā. — Aku datang sia-sia, dia tidak di rumah."
+   "ex": "他不在家，我白跑了一趟。 Tā bú zài jiā, wǒ bái pǎole yí tàng. — Dia tidak ada di rumah, aku pergi sia-sia."
   },
   {
    "id": "2019",
@@ -37,7 +37,7 @@
    "h": "宝贵",
    "p": "bǎoguì",
    "m": "berharga",
-   "ex": "谢谢你宝贵的意见。 Xièxie nǐ bǎoguì de yìjiàn. — Terima kasih atas masukanmu yang berharga."
+   "ex": "感谢您提出的宝贵意见。 Gǎnxiè nín tíchū de bǎoguì yìjiàn. — Terima kasih atas masukan Anda yang berharga."
   },
   {
    "id": "2058",
@@ -51,7 +51,7 @@
    "h": "不利",
    "p": "búlì",
    "m": "merugikan, tidak menguntungkan",
-   "ex": "天气不好对比赛很不利。 Tiānqì bù hǎo duì bǐsài hěn búlì. — Cuaca buruk sangat merugikan pertandingan."
+   "ex": "这样的天气对比赛很不利。 Zhèyàng de tiānqì duì bǐsài hěn búlì. — Cuaca seperti ini sangat merugikan pertandingan."
   },
   {
    "id": "2077",
@@ -65,7 +65,7 @@
    "h": "不良",
    "p": "bùliáng",
    "m": "buruk, tidak baik",
-   "ex": "我们要改掉不良的习惯。 Wǒmen yào gǎi diào bùliáng de xíguàn. — Kita harus menghilangkan kebiasaan buruk."
+   "ex": "他终于改掉了不良习惯。 Tā zhōngyú gǎidiàole bùliáng xíguàn. — Dia akhirnya berhasil menghilangkan kebiasaan buruknya."
   },
   {
    "id": "2119",
@@ -149,7 +149,7 @@
    "h": "单一",
    "p": "dānyī",
    "m": "tunggal, monoton",
-   "ex": "每天的生活太单一了。 Měi tiān de shēnghuó tài dānyī le. — Kehidupan sehari-hari terlalu monoton."
+   "ex": "食堂的菜太单一了。 Shítáng de cài tài dānyī le. — Menu kantinnya kurang bervariasi."
   },
   {
    "id": "2244",
@@ -233,7 +233,7 @@
    "h": "光明",
    "p": "guāngmíng",
    "m": "terang; cerah (masa depan)",
-   "ex": "孩子们的未来很光明。 Háizimen de wèilái hěn guāngmíng. — Masa depan anak-anak sangat cerah."
+   "ex": "他很努力，前途一片光明。 Tā hěn nǔlì, qiántú yí piàn guāngmíng. — Dia rajin, masa depannya cerah."
   },
   {
    "id": "2439",
@@ -254,7 +254,7 @@
    "h": "广泛",
    "p": "guǎngfàn",
    "m": "luas, ekstensif",
-   "ex": "这个问题引起了广泛关注。 Zhège wèntí yǐnqǐle guǎngfàn guānzhù. — Masalah ini menarik perhatian luas."
+   "ex": "他的兴趣很广泛。 Tā de xìngqù hěn guǎngfàn. — Minatnya luas."
   },
   {
    "id": "2454",
@@ -296,7 +296,7 @@
    "h": "缓慢",
    "p": "huǎnmàn",
    "m": "lambat, pelan",
-   "ex": "车流缓慢地前进。 Chēliú huǎnmàn de qiánjìn. — Arus kendaraan bergerak maju perlahan."
+   "ex": "老人缓慢地走上楼梯。 Lǎorén huǎnmàn de zǒushàng lóutī. — Kakek itu menaiki tangga dengan perlahan."
   },
   {
    "id": "2507",

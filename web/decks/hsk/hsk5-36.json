@@ -2,7 +2,7 @@
  "id": "hsk5-36",
  "title": "HSK 5 · Kata Kerja & Tindakan (5/6)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3096",
@@ -65,7 +65,7 @@
    "h": "挑",
    "p": "tiāo",
    "m": "memilih; memikul",
-   "ex": "你挑一个你喜欢的吧。 Nǐ tiāo yí ge nǐ xǐhuan de ba. — Pilihlah satu yang kamu suka."
+   "ex": "你挑一个喜欢的吧。 Nǐ tiāo yí ge xǐhuan de ba. — Pilihlah satu yang kamu suka."
   },
   {
    "id": "3129",
@@ -135,7 +135,7 @@
    "h": "退",
    "p": "tuì",
    "m": "mundur; mengembalikan",
-   "ex": "这件衣服太小了，我想退了。 Zhè jiàn yīfu tài xiǎo le, wǒ xiǎng tuì le. — Baju ini terlalu kecil, aku ingin mengembalikannya."
+   "ex": "这件衣服太小了，能退吗？ Zhè jiàn yīfu tài xiǎo le, néng tuì ma? — Baju ini kekecilan, bisa dikembalikan?"
   },
   {
    "id": "3163",
@@ -156,7 +156,7 @@
    "h": "危害",
    "p": "wēihài",
    "m": "membahayakan",
-   "ex": "抽烟危害健康。 Chōuyān wēihài jiànkāng. — Merokok membahayakan kesehatan."
+   "ex": "吸烟危害健康。 Xīyān wēihài jiànkāng. — Merokok membahayakan kesehatan."
   },
   {
    "id": "3181",
@@ -226,14 +226,14 @@
    "h": "无奈",
    "p": "wúnài",
    "m": "terpaksa; apa boleh buat",
-   "ex": "下大雨了，我们只好无奈地回家。 Xià dàyǔ le, wǒmen zhǐhǎo wúnài de huí jiā. — Hujan deras, apa boleh buat kami terpaksa pulang."
+   "ex": "他无奈地摇了摇头。 Tā wúnài de yáole yáo tóu. — Dia menggelengkan kepala dengan pasrah."
   },
   {
    "id": "3210",
    "h": "无效",
    "p": "wúxiào",
    "m": "tidak berlaku",
-   "ex": "这张票已经无效了。 Zhè zhāng piào yǐjīng wúxiào le. — Tiket ini sudah tidak berlaku."
+   "ex": "没有签字的合同是无效的。 Méiyǒu qiānzì de hétóng shì wúxiào de. — Kontrak yang tidak ditandatangani tidak berlaku."
   },
   {
    "id": "3223",
@@ -296,28 +296,28 @@
    "h": "消失",
    "p": "xiāoshī",
    "m": "menghilang",
-   "ex": "太阳出来后，雾消失了。 Tàiyáng chūlai hòu, wù xiāoshī le. — Setelah matahari terbit, kabutnya menghilang."
+   "ex": "太阳出来后，雾慢慢消失了。 Tàiyáng chūlai hòu, wù mànmàn xiāoshī le. — Setelah matahari terbit, kabut perlahan menghilang."
   },
   {
    "id": "3287",
    "h": "形成",
    "p": "xíngchéng",
    "m": "membentuk, terbentuk",
-   "ex": "好习惯是慢慢形成的。 Hǎo xíguàn shì mànmàn xíngchéng de. — Kebiasaan baik terbentuk perlahan-lahan."
+   "ex": "你知道雨是怎么形成的吗？ Nǐ zhīdào yǔ shì zěnme xíngchéng de ma? — Tahukah kamu bagaimana hujan terbentuk?"
   },
   {
    "id": "3288",
    "h": "行动",
    "p": "xíngdòng",
    "m": "bertindak; tindakan",
-   "ex": "别光说，快行动吧！ Bié guāng shuō, kuài xíngdòng ba! — Jangan cuma bicara, cepat bertindak!"
+   "ex": "他腿受了伤，行动不方便。 Tā tuǐ shòule shāng, xíngdòng bù fāngbiàn. — Kakinya terluka, jadi dia sulit bergerak."
   },
   {
    "id": "3300",
    "h": "修改",
    "p": "xiūgǎi",
    "m": "mengubah, merevisi",
-   "ex": "我修改了一下这篇文章。 Wǒ xiūgǎile yíxià zhè piān wénzhāng. — Aku merevisi artikel ini sedikit."
+   "ex": "我把这篇文章又修改了一遍。 Wǒ bǎ zhè piān wénzhāng yòu xiūgǎile yí biàn. — Aku memperbaiki tulisan ini sekali lagi."
   },
   {
    "id": "3301",

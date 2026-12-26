@@ -2,7 +2,7 @@
  "id": "hsk1-08",
  "title": "HSK 1 · Tempat & Arah",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "11",
@@ -44,7 +44,7 @@
    "h": "里",
    "p": "lǐ",
    "m": "dalam, di dalam",
-   "ex": "书在桌子里。 Shū zài zhuōzi lǐ. — Bukunya ada di dalam meja."
+   "ex": "他在房间里看书。 Tā zài fángjiān li kàn shū. — Dia membaca buku di dalam kamar."
   },
   {
    "id": "163",
@@ -93,7 +93,7 @@
    "h": "下",
    "p": "xià",
    "m": "bawah; turun; (kata satuan untuk kali)",
-   "ex": "书在桌子下。 Shū zài zhuōzi xià. — Bukunya di bawah meja."
+   "ex": "我的狗在桌子下睡觉。 Wǒ de gǒu zài zhuōzi xià shuìjiào. — Anjingku tidur di bawah meja."
   },
   {
    "id": "289",

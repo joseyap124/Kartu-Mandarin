@@ -2,7 +2,7 @@
  "id": "hsk2-14",
  "title": "HSK 2 · Kata Tugas",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "301",
@@ -65,7 +65,7 @@
    "h": "地",
    "p": "de",
    "m": "(partikel keterangan cara, sebelum kata kerja)",
-   "ex": "孩子们高兴地唱歌。 Háizimen gāoxìng de chàng gē. — Anak-anak bernyanyi dengan gembira."
+   "ex": "孩子们高兴地唱着歌。 Háizimen gāoxìng de chàngzhe gē. — Anak-anak bernyanyi dengan gembira."
   },
   {
    "id": "345",
@@ -135,7 +135,7 @@
    "h": "那么",
    "p": "nàme",
    "m": "begitu; kalau begitu",
-   "ex": "今天怎么那么热？ Jīntiān zěnme nàme rè? — Kenapa hari ini panas begitu?"
+   "ex": "汉语没有那么难。 Hànyǔ méiyǒu nàme nán. — Bahasa Mandarin tidak sesulit itu."
   },
   {
    "id": "407",
@@ -177,7 +177,7 @@
    "h": "已经",
    "p": "yǐjīng",
    "m": "sudah",
-   "ex": "我已经吃饭了。 Wǒ yǐjīng chī fàn le. — Aku sudah makan."
+   "ex": "我已经吃过饭了。 Wǒ yǐjīng chīguo fàn le. — Aku sudah makan."
   },
   {
    "id": "473",

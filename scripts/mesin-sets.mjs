@@ -9,7 +9,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(fileURLToPath(import.meta.url), '..', '..');
-const REV = 2;
+const REV = 3;
 const DESC = 'Kosakata teknik mesin dan bengkel, dengan kalimat contoh';
 
 // [hanzi, pinyin, meaning, sentence, pinyin of the sentence, translation]
@@ -25,7 +25,7 @@ const SETS = [
     ['急停按钮', 'jítíng ànniǔ', 'tombol berhenti darurat', '有危险就按急停按钮。', 'Yǒu wēixiǎn jiù àn jítíng ànniǔ.', 'Jika ada bahaya, tekan tombol berhenti darurat.'],
     ['传感器', 'chuángǎnqì', 'sensor', '温度传感器坏了，读数不对。', 'Wēndù chuángǎnqì huài le, dúshù bú duì.', 'Sensor suhunya rusak, pembacaannya salah.'],
     ['控制柜', 'kòngzhìguì', 'panel kontrol', '控制柜的门要关好。', 'Kòngzhìguì de mén yào guān hǎo.', 'Pintu panel kontrol harus ditutup rapat.'],
-    ['电缆', 'diànlǎn', 'kabel daya', '电缆不能放在路上让车压。', 'Diànlǎn bù néng fàng zài lù shang ràng chē yā.', 'Kabel tidak boleh diletakkan di jalan sampai terlindas kendaraan.'],
+    ['电缆', 'diànlǎn', 'kabel daya', '别把电缆放在路上，会被车压坏。', 'Bié bǎ diànlǎn fàng zài lù shang, huì bèi chē yāhuài.', 'Jangan taruh kabel di jalan, nanti rusak dilindas kendaraan.'],
     ['接地', 'jiēdì', 'pembumian (grounding)', '机器外壳一定要接地。', 'Jīqì wàiké yídìng yào jiēdì.', 'Rangka luar mesin harus dibumikan.'],
     ['保险丝', 'bǎoxiǎnsī', 'sekring', '保险丝烧了，要换一个。', 'Bǎoxiǎnsī shāo le, yào huàn yí ge.', 'Sekringnya putus, harus diganti.'],
     ['指示灯', 'zhǐshìdēng', 'lampu indikator', '红色指示灯亮了，说明有故障。', 'Hóngsè zhǐshìdēng liàng le, shuōmíng yǒu gùzhàng.', 'Lampu indikator merah menyala, artinya ada gangguan.'],
@@ -96,7 +96,7 @@ const SETS = [
     ['孔', 'kǒng', 'lubang', '在钢板上钻四个孔。', 'Zài gāngbǎn shang zuàn sì ge kǒng.', 'Bor empat lubang di pelat baja.'],
     ['螺纹', 'luówén', 'ulir', '螺纹坏了，螺母拧不进去。', 'Luówén huài le, luómǔ nǐng bu jìnqu.', 'Ulirnya rusak, mur tidak bisa masuk.'],
     ['圆角', 'yuánjiǎo', 'sudut bulat (fillet)', '锋利的边要做成圆角。', 'Fēnglì de biān yào zuò chéng yuánjiǎo.', 'Tepi yang tajam harus dibuat membulat.'],
-    ['表面粗糙度', 'biǎomiàn cūcāodù', 'kekasaran permukaan', '这个面对表面粗糙度的要求很高。', 'Zhège miàn duì biǎomiàn cūcāodù de yāoqiú hěn gāo.', 'Persyaratan kekasaran permukaan bidang ini sangat tinggi.'],
+    ['表面粗糙度', 'biǎomiàn cūcāodù', 'kekasaran permukaan', '这个零件对表面粗糙度的要求很高。', 'Zhège língjiàn duì biǎomiàn cūcāodù de yāoqiú hěn gāo.', 'Komponen ini menuntut kekasaran permukaan yang ketat.'],
     ['标注', 'biāozhù', 'mencantumkan (ukuran, keterangan)', '图上没有标注这个尺寸。', 'Tú shang méiyǒu biāozhù zhège chǐcùn.', 'Ukuran ini tidak dicantumkan pada gambar.'],
     ['中心线', 'zhōngxīnxiàn', 'garis sumbu', '先画中心线，再画圆。', 'Xiān huà zhōngxīnxiàn, zài huà yuán.', 'Gambar garis sumbu dulu, lalu gambar lingkaran.'],
     ['偏差', 'piānchā', 'penyimpangan, deviasi', '实际尺寸和图纸有偏差。', 'Shíjì chǐcùn hé túzhǐ yǒu piānchā.', 'Ukuran aktual menyimpang dari gambar.'],

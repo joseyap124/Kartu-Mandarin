@@ -2,7 +2,7 @@
  "id": "hsk1-06",
  "title": "HSK 1 · Waktu",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "5",
@@ -177,7 +177,7 @@
    "h": "月",
    "p": "yuè",
    "m": "bulan",
-   "ex": "我的生日是十月。 Wǒ de shēngrì shì shí yuè. — Ulang tahunku di bulan Oktober."
+   "ex": "我的生日在十月。 Wǒ de shēngrì zài shí yuè. — Ulang tahunku di bulan Oktober."
   },
   {
    "id": "273",

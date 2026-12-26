@@ -2,7 +2,7 @@
  "id": "hsk5-18",
  "title": "HSK 5 · Pekerjaan & Bisnis (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2774",
@@ -86,7 +86,7 @@
    "h": "签名",
    "p": "qiānmíng",
    "m": "menandatangani; tanda tangan",
-   "ex": "我请那位作家签名。 Wǒ qǐng nà wèi zuòjiā qiānmíng. — Aku meminta tanda tangan penulis itu."
+   "ex": "很多人排队等那位作家签名。 Hěn duō rén páiduì děng nà wèi zuòjiā qiānmíng. — Banyak orang mengantre untuk mendapat tanda tangan penulis itu."
   },
   {
    "id": "2862",
@@ -114,7 +114,7 @@
    "h": "商务",
    "p": "shāngwù",
    "m": "urusan bisnis",
-   "ex": "他这次来中国是为了商务。 Tā zhè cì lái Zhōngguó shì wèile shāngwù. — Kedatangannya ke Tiongkok kali ini untuk urusan bisnis."
+   "ex": "他这次来中国是为了参加商务活动。 Tā zhè cì lái Zhōngguó shì wèile cānjiā shāngwù huódòng. — Kali ini dia datang ke Tiongkok untuk urusan bisnis."
   },
   {
    "id": "2974",
@@ -170,7 +170,7 @@
    "h": "团队",
    "p": "tuánduì",
    "m": "tim",
-   "ex": "我们是一个很好的团队。 Wǒmen shì yí ge hěn hǎo de tuánduì. — Kita adalah tim yang sangat baik."
+   "ex": "我们这个团队非常团结。 Wǒmen zhège tuánduì fēicháng tuánjié. — Tim kami ini sangat kompak."
   },
   {
    "id": "3165",
@@ -184,7 +184,7 @@
    "h": "项目",
    "p": "xiàngmù",
    "m": "proyek, cabang (olahraga)",
-   "ex": "这个项目明年完成。 Zhège xiàngmù míngnián wánchéng. — Proyek ini selesai tahun depan."
+   "ex": "这个项目由他负责。 Zhège xiàngmù yóu tā fùzé. — Proyek ini menjadi tanggung jawabnya."
   },
   {
    "id": "3274",
@@ -233,7 +233,7 @@
    "h": "召开",
    "p": "zhàokāi",
    "m": "menyelenggarakan (rapat)",
-   "ex": "公司明天召开大会。 Gōngsī míngtiān zhàokāi dàhuì. — Perusahaan menyelenggarakan rapat besar besok."
+   "ex": "会议将于下周在北京召开。 Huìyì jiāng yú xià zhōu zài Běijīng zhàokāi. — Rapat akan diadakan di Beijing minggu depan."
   },
   {
    "id": "3503",
@@ -247,7 +247,7 @@
    "h": "职工",
    "p": "zhígōng",
    "m": "karyawan, staf",
-   "ex": "工厂有五百名职工。 Gōngchǎng yǒu wǔbǎi míng zhígōng. — Pabrik punya lima ratus karyawan."
+   "ex": "这家工厂的职工大多是本地人。 Zhè jiā gōngchǎng de zhígōng dàduō shì běndì rén. — Sebagian besar pekerja pabrik ini orang setempat."
   },
   {
    "id": "3505",

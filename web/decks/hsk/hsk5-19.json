@@ -2,7 +2,7 @@
  "id": "hsk5-19",
  "title": "HSK 5 · Uang & Belanja (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2028",
@@ -23,7 +23,7 @@
    "h": "充值",
    "p": "chōngzhí",
    "m": "mengisi saldo, top up",
-   "ex": "我的手机要充值了。 Wǒ de shǒujī yào chōngzhí le. — Pulsa HP-ku harus diisi."
+   "ex": "我的手机该充值了。 Wǒ de shǒujī gāi chōngzhí le. — Pulsa ponselku sudah waktunya diisi."
   },
   {
    "id": "2175",
@@ -44,7 +44,7 @@
    "h": "存款",
    "p": "cúnkuǎn",
    "m": "menabung; tabungan",
-   "ex": "我每个月都会存一点儿存款。 Wǒ měi ge yuè dōu huì cún yìdiǎnr cúnkuǎn. — Setiap bulan aku menabung sedikit."
+   "ex": "他在银行有一笔存款。 Tā zài yínháng yǒu yì bǐ cúnkuǎn. — Dia punya simpanan uang di bank."
   },
   {
    "id": "2281",
@@ -72,14 +72,14 @@
    "h": "富",
    "p": "fù",
    "m": "kaya",
-   "ex": "他家很富。 Tā jiā hěn fù. — Keluarganya sangat kaya."
+   "ex": "这几年，这个村子富起来了。 Zhè jǐ nián, zhège cūnzi fù qǐlai le. — Beberapa tahun ini desa ini menjadi makmur."
   },
   {
    "id": "2374",
    "h": "富有",
    "p": "fùyǒu",
    "m": "kaya; penuh dengan",
-   "ex": "这片土地很富有。 Zhè piàn tǔdì hěn fùyǒu. — Tanah ini sangat kaya."
+   "ex": "他很富有，但是并不快乐。 Tā hěn fùyǒu, dànshì bìng bú kuàilè. — Dia kaya, tetapi sama sekali tidak bahagia."
   },
   {
    "id": "2387",
@@ -100,7 +100,7 @@
    "h": "话费",
    "p": "huàfèi",
    "m": "biaya telepon, pulsa",
-   "ex": "这个月的话费太多了。 Zhège yuè de huàfèi tài duō le. — Biaya telepon bulan ini terlalu banyak."
+   "ex": "这个月的话费太高了。 Zhège yuè de huàfèi tài gāo le. — Tagihan telepon bulan ini terlalu besar."
   },
   {
    "id": "2512",
@@ -114,7 +114,7 @@
    "h": "货物",
    "p": "huòwù",
    "m": "barang, muatan",
-   "ex": "这艘船运了很多货物。 Zhè sōu chuán yùnle hěn duō huòwù. — Kapal ini mengangkut banyak barang."
+   "ex": "船上装满了货物。 Chuán shang zhuāngmǎnle huòwù. — Kapalnya penuh dengan barang."
   },
   {
    "id": "2590",
@@ -170,7 +170,7 @@
    "h": "赔",
    "p": "péi",
    "m": "mengganti rugi",
-   "ex": "你弄坏了我的手机，要赔我。 Nǐ nònghuàile wǒ de shǒujī, yào péi wǒ. — Kamu merusak ponselku, harus mengganti rugi."
+   "ex": "你把我的手机弄坏了，你得赔我一个新的。 Nǐ bǎ wǒ de shǒujī nònghuài le, nǐ děi péi wǒ yí ge xīn de. — Kamu merusak ponselku, kamu harus menggantinya dengan yang baru."
   },
   {
    "id": "2821",
@@ -205,7 +205,7 @@
    "h": "商家",
    "p": "shāngjiā",
    "m": "penjual, pedagang",
-   "ex": "节日的时候商家都在打折。 Jiérì de shíhou shāngjiā dōu zài dǎzhé. — Saat hari raya para penjual memberi diskon."
+   "ex": "过节的时候，很多商家都打折。 Guòjié de shíhou, hěn duō shāngjiā dōu dǎzhé. — Saat hari raya, banyak toko memberi diskon."
   }
  ]
 }

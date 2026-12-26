@@ -2,7 +2,7 @@
  "id": "hsk6-16",
  "title": "HSK 6 · Sekolah & Bahasa (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "4543",
@@ -30,7 +30,7 @@
    "h": "入门",
    "p": "rùmén",
    "m": "mulai menguasai dasar; pengantar dasar",
-   "ex": "这本书适合入门的学生。 Zhè běn shū shìhé rùmén de xuésheng. — Buku ini cocok untuk pelajar tingkat pemula."
+   "ex": "这本书很适合入门。 Zhè běn shū hěn shìhé rùmén. — Buku ini cocok untuk pemula."
   },
   {
    "id": "4727",
@@ -72,7 +72,7 @@
    "h": "诗歌",
    "p": "shīgē",
    "m": "puisi",
-   "ex": "她喜欢写诗歌。 Tā xǐhuan xiě shīgē. — Dia suka menulis puisi."
+   "ex": "她很喜欢中国古代诗歌。 Tā hěn xǐhuan Zhōngguó gǔdài shīgē. — Dia sangat menyukai puisi Tiongkok kuno."
   },
   {
    "id": "4798",
@@ -198,7 +198,7 @@
    "h": "音节",
    "p": "yīnjié",
    "m": "suku kata",
-   "ex": "汉语一个字就是一个音节。 Hànyǔ yí ge zì jiù shì yí ge yīnjié. — Dalam bahasa Mandarin satu aksara adalah satu suku kata."
+   "ex": "在汉语里，一个汉字通常是一个音节。 Zài Hànyǔ li, yí ge Hànzì tōngcháng shì yí ge yīnjié. — Dalam bahasa Mandarin, satu hanzi biasanya satu suku kata."
   },
   {
    "id": "5194",

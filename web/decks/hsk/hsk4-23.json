@@ -2,7 +2,7 @@
  "id": "hsk4-23",
  "title": "HSK 4 · Kata Kerja & Tindakan (3/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1646",
@@ -114,7 +114,7 @@
    "h": "停止",
    "p": "tíngzhǐ",
    "m": "berhenti, menghentikan",
-   "ex": "比赛因为下雨停止了。 Bǐsài yīnwèi xià yǔ tíngzhǐ le. — Pertandingan dihentikan karena hujan."
+   "ex": "这家店已经停止营业了。 Zhè jiā diàn yǐjīng tíngzhǐ yíngyè le. — Toko ini sudah berhenti beroperasi."
   },
   {
    "id": "1744",
@@ -128,7 +128,7 @@
    "h": "推",
    "p": "tuī",
    "m": "mendorong",
-   "ex": "请推门。 Qǐng tuī mén. — Silakan dorong pintunya."
+   "ex": "请推门进来。 Qǐng tuī mén jìnlai. — Silakan dorong pintunya dan masuk."
   },
   {
    "id": "1756",
@@ -177,7 +177,7 @@
    "h": "压",
    "p": "yā",
    "m": "menekan",
-   "ex": "别压着书。 Bié yāzhe shū. — Jangan tindih bukunya."
+   "ex": "小心，别压到我的眼镜。 Xiǎoxīn, bié yā dào wǒ de yǎnjìng. — Hati-hati, jangan sampai menindih kacamataku."
   },
   {
    "id": "1856",

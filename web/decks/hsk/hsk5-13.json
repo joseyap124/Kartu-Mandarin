@@ -2,7 +2,7 @@
  "id": "hsk5-13",
  "title": "HSK 5 · Tempat & Arah",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2037",
@@ -58,14 +58,14 @@
    "h": "处",
    "p": "chù",
    "m": "tempat, bagian",
-   "ex": "这个城市到处都是高楼。 Zhège chéngshì dàochù dōu shì gāolóu. — Kota ini dipenuhi gedung tinggi di mana-mana."
+   "ex": "请问，售票处在哪儿？ Qǐngwèn, shòupiàochù zài nǎr? — Permisi, loket tiketnya di mana?"
   },
   {
    "id": "2226",
    "h": "大厦",
    "p": "dàshà",
    "m": "gedung besar",
-   "ex": "这座大厦有五十层高。 Zhè zuò dàshà yǒu wǔshí céng gāo. — Gedung ini tingginya lima puluh lantai."
+   "ex": "这座大厦有五十层。 Zhè zuò dàshà yǒu wǔshí céng. — Gedung ini punya lima puluh lantai."
   },
   {
    "id": "2245",
@@ -128,7 +128,7 @@
    "h": "广场",
    "p": "guǎngchǎng",
    "m": "alun-alun, plaza",
-   "ex": "晚上很多人在广场跳舞。 Wǎnshang hěn duō rén zài guǎngchǎng tiàowǔ. — Malam hari banyak orang menari di alun-alun."
+   "ex": "晚上很多人在广场上跳舞。 Wǎnshang hěn duō rén zài guǎngchǎng shang tiàowǔ. — Malam hari banyak orang menari di alun-alun."
   },
   {
    "id": "2461",
@@ -156,7 +156,7 @@
    "h": "建筑",
    "p": "jiànzhù",
    "m": "membangun; bangunan, arsitektur",
-   "ex": "这座建筑很有特色。 Zhè zuò jiànzhù hěn yǒu tèsè. — Bangunan ini sangat khas."
+   "ex": "这座建筑有五百多年的历史。 Zhè zuò jiànzhù yǒu wǔbǎi duō nián de lìshǐ. — Bangunan ini berusia lebih dari lima ratus tahun."
   },
   {
    "id": "2627",
@@ -177,7 +177,7 @@
    "h": "陆地",
    "p": "lùdì",
    "m": "daratan",
-   "ex": "地球上陆地比海洋少。 Dìqiú shang lùdì bǐ hǎiyáng shǎo. — Daratan di bumi lebih sedikit dari lautan."
+   "ex": "地球上，陆地的面积比海洋小得多。 Dìqiú shang, lùdì de miànjī bǐ hǎiyáng xiǎo de duō. — Di bumi, luas daratan jauh lebih kecil daripada lautan."
   },
   {
    "id": "2795",
@@ -219,7 +219,7 @@
    "h": "省份",
    "p": "shěngfèn",
    "m": "provinsi",
-   "ex": "中国有很多省份。 Zhōngguó yǒu hěn duō shěngfèn. — Tiongkok punya banyak provinsi."
+   "ex": "你去过中国的哪些省份？ Nǐ qùguo Zhōngguó de nǎxiē shěngfèn? — Provinsi mana saja di Tiongkok yang pernah kamu kunjungi?"
   },
   {
    "id": "3000",
@@ -247,7 +247,7 @@
    "h": "外部",
    "p": "wàibù",
    "m": "bagian luar, eksternal",
-   "ex": "外部环境对公司影响很大。 Wàibù huánjìng duì gōngsī yǐngxiǎng hěn dà. — Lingkungan eksternal sangat memengaruhi perusahaan."
+   "ex": "外部环境对公司的影响很大。 Wàibù huánjìng duì gōngsī de yǐngxiǎng hěn dà. — Lingkungan luar sangat berpengaruh pada perusahaan."
   },
   {
    "id": "3198",
@@ -268,14 +268,14 @@
    "h": "现场",
    "p": "xiànchǎng",
    "m": "lokasi kejadian, tempat langsung",
-   "ex": "警察很快到了现场。 Jǐngchá hěn kuài dàole xiànchǎng. — Polisi segera tiba di lokasi kejadian."
+   "ex": "警察很快赶到了现场。 Jǐngchá hěn kuài gǎndàole xiànchǎng. — Polisi segera tiba di lokasi kejadian."
   },
   {
    "id": "3246",
    "h": "乡",
    "p": "xiāng",
    "m": "desa, kampung",
-   "ex": "他每年都回乡看父母。 Tā měi nián dōu huí xiāng kàn fùmǔ. — Setiap tahun dia pulang kampung menjenguk orang tuanya."
+   "ex": "他每年都回乡看望父母。 Tā měi nián dōu huí xiāng kànwàng fùmǔ. — Setiap tahun dia pulang kampung menjenguk orang tuanya."
   },
   {
    "id": "3248",
@@ -289,7 +289,7 @@
    "h": "向上",
    "p": "xiàngshàng",
    "m": "ke atas, maju",
-   "ex": "我们要好好学习，天天向上。 Wǒmen yào hǎohǎo xuéxí, tiāntiān xiàngshàng. — Kita harus belajar dengan baik dan maju setiap hari."
+   "ex": "好好学习，天天向上！ Hǎohǎo xuéxí, tiāntiān xiàngshàng! — Belajarlah dengan giat dan jadilah lebih baik setiap hari!"
   },
   {
    "id": "3404",

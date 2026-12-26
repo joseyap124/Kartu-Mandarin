@@ -2,7 +2,7 @@
  "id": "hsk5-34",
  "title": "HSK 5 · Kata Kerja & Tindakan (3/6)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2465",
@@ -170,7 +170,7 @@
    "h": "接收",
    "p": "jiēshōu",
    "m": "menerima",
-   "ex": "我没有接收到你的邮件。 Wǒ méiyǒu jiēshōu dào nǐ de yóujiàn. — Aku tidak menerima emailmu."
+   "ex": "这里太偏了，手机接收不到信号。 Zhèlǐ tài piān le, shǒujī jiēshōu bu dào xìnhào. — Tempat ini terlalu terpencil, ponsel tidak bisa menangkap sinyal."
   },
   {
    "id": "2600",
@@ -261,7 +261,7 @@
    "h": "克服",
    "p": "kèfú",
    "m": "mengatasi",
-   "ex": "我们一起克服困难。 Wǒmen yìqǐ kèfú kùnnan. — Mari kita atasi kesulitan bersama."
+   "ex": "我们要一起克服困难。 Wǒmen yào yìqǐ kèfú kùnnan. — Kita harus bersama-sama mengatasi kesulitan."
   },
   {
    "id": "2673",
@@ -303,7 +303,7 @@
    "h": "连接",
    "p": "liánjiē",
    "m": "menghubungkan",
-   "ex": "这座桥连接了两个城市。 Zhè zuò qiáo liánjiēle liǎng ge chéngshì. — Jembatan ini menghubungkan dua kota."
+   "ex": "这座桥连接着河的两岸。 Zhè zuò qiáo liánjiēzhe hé de liǎng àn. — Jembatan ini menghubungkan kedua tepi sungai."
   },
   {
    "id": "2714",
@@ -317,7 +317,7 @@
    "h": "领",
    "p": "lǐng",
    "m": "kerah; memimpin, menerima",
-   "ex": "我去前台领钥匙。 Wǒ qù qiántái lǐng yàoshi. — Aku mengambil kunci di resepsionis."
+   "ex": "新生可以去三楼领教材。 Xīnshēng kěyǐ qù sān lóu lǐng jiàocái. — Siswa baru bisa mengambil buku pelajaran di lantai tiga."
   },
   {
    "id": "2728",

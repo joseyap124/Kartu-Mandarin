@@ -2,7 +2,7 @@
  "id": "hsk6-11",
  "title": "HSK 6 · Angka, Ukuran & Kata Satuan (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3610",
@@ -16,7 +16,7 @@
    "h": "倍增",
    "p": "bèizēng",
    "m": "berlipat ganda",
-   "ex": "公司的收入倍增了。 Gōngsī de shōurù bèizēng le. — Pendapatan perusahaan berlipat ganda."
+   "ex": "得到老师的鼓励后，他信心倍增。 Dédào lǎoshī de gǔlì hòu, tā xìnxīn bèizēng. — Setelah mendapat dorongan dari guru, rasa percaya dirinya berlipat ganda."
   },
   {
    "id": "3650",
@@ -72,7 +72,7 @@
    "h": "次数",
    "p": "cìshù",
    "m": "jumlah kali, frekuensi",
-   "ex": "你一周运动的次数是多少？ Nǐ yì zhōu yùndòng de cìshù shì duōshao? — Berapa kali kamu berolahraga dalam seminggu?"
+   "ex": "你每周锻炼的次数太少了。 Nǐ měi zhōu duànliàn de cìshù tài shǎo le. — Kamu terlalu jarang berolahraga dalam seminggu."
   },
   {
    "id": "3831",
@@ -86,14 +86,14 @@
    "h": "等级",
    "p": "děngjí",
    "m": "tingkatan, kelas",
-   "ex": "酒店按等级分为五个星级。 Jiǔdiàn àn děngjí fēnwéi wǔ ge xīngjí. — Hotel dibagi menjadi lima bintang menurut tingkatan."
+   "ex": "这个考试一共分为六个等级。 Zhège kǎoshì yígòng fēnwéi liù ge děngjí. — Ujian ini seluruhnya dibagi menjadi enam tingkat."
   },
   {
    "id": "3887",
    "h": "滴",
    "p": "dī",
    "m": "menetes; (kata satuan: tetes)",
-   "ex": "她的眼睛里滴下了一滴眼泪。 Tā de yǎnjing li dīxiàle yì dī yǎnlèi. — Setetes air mata jatuh dari matanya."
+   "ex": "杯子里一滴水也没有了。 Bēizi li yì dī shuǐ yě méiyǒu le. — Di gelas tidak tersisa setetes air pun."
   },
   {
    "id": "3908",
@@ -135,7 +135,7 @@
    "h": "概率",
    "p": "gàilǜ",
    "m": "probabilitas, peluang",
-   "ex": "下雨的概率很大。 Xià yǔ de gàilǜ hěn dà. — Peluang turun hujan sangat besar."
+   "ex": "明天下雨的概率很大。 Míngtiān xià yǔ de gàilǜ hěn dà. — Kemungkinan hujan besok besar."
   },
   {
    "id": "4070",

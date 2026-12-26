@@ -2,7 +2,7 @@
  "id": "hsk2-12",
  "title": "HSK 2 · Kata Kerja & Tindakan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "305",
@@ -16,14 +16,14 @@
    "h": "帮忙",
    "p": "bāngmáng",
    "m": "membantu, menolong",
-   "ex": "谢谢你帮忙！ Xièxie nǐ bāngmáng! — Terima kasih atas bantuanmu!"
+   "ex": "要我帮忙吗？ Yào wǒ bāngmáng ma? — Perlu kubantu?"
   },
   {
    "id": "316",
    "h": "出",
    "p": "chū",
    "m": "keluar",
-   "ex": "他出门了。 Tā chūmén le. — Dia sudah keluar rumah."
+   "ex": "老师走出了教室。 Lǎoshī zǒuchūle jiàoshì. — Guru berjalan keluar dari kelas."
   },
   {
    "id": "318",

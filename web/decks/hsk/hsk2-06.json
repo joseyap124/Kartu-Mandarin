@@ -2,7 +2,7 @@
  "id": "hsk2-06",
  "title": "HSK 2 · Angka, Ukuran & Kata Satuan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "323",
@@ -16,7 +16,7 @@
    "h": "间",
    "p": "jiān",
    "m": "(kata satuan untuk ruangan, kamar)",
-   "ex": "我家有三间房间。 Wǒ jiā yǒu sān jiān fángjiān. — Rumahku punya tiga kamar."
+   "ex": "这间教室很大。 Zhè jiān jiàoshì hěn dà. — Ruang kelas ini besar."
   },
   {
    "id": "443",

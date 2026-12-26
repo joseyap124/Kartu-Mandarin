@@ -2,7 +2,7 @@
  "id": "hsk4-02",
  "title": "HSK 4 · Orang & Keluarga",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1174",
@@ -86,7 +86,7 @@
    "h": "母女",
    "p": "mǔnǚ",
    "m": "ibu dan anak perempuan",
-   "ex": "这对母女一起去逛街。 Zhè duì mǔnǚ yìqǐ qù guàng jiē. — Ibu dan anak perempuan itu jalan-jalan bersama."
+   "ex": "这对母女经常一起去逛街。 Zhè duì mǔnǚ jīngcháng yìqǐ qù guàng jiē. — Ibu dan anak perempuannya itu sering pergi berbelanja bersama."
   },
   {
    "id": "1515",
@@ -107,14 +107,14 @@
    "h": "男士",
    "p": "nánshì",
    "m": "pria, tuan",
-   "ex": "男士们，女士们，晚上好！ Nánshìmen, nǚshìmen, wǎnshang hǎo! — Bapak-bapak, ibu-ibu, selamat malam!"
+   "ex": "请问，男士衬衫在几楼？ Qǐngwèn, nánshì chènshān zài jǐ lóu? — Permisi, kemeja pria ada di lantai berapa?"
   },
   {
    "id": "1527",
    "h": "男性",
    "p": "nánxìng",
    "m": "laki-laki (jenis kelamin)",
-   "ex": "这份工作男性女性都可以做。 Zhè fèn gōngzuò nánxìng nǚxìng dōu kěyǐ zuò. — Pekerjaan ini bisa dilakukan laki-laki maupun perempuan."
+   "ex": "这份工作男性和女性都可以做。 Zhè fèn gōngzuò nánxìng hé nǚxìng dōu kěyǐ zuò. — Pekerjaan ini bisa dilakukan laki-laki maupun perempuan."
   },
   {
    "id": "1539",
@@ -198,7 +198,7 @@
    "h": "友谊",
    "p": "yǒuyì",
    "m": "persahabatan",
-   "ex": "祝我们的友谊长存！ Zhù wǒmen de yǒuyì chángcún! — Semoga persahabatan kita abadi!"
+   "ex": "友谊第一，比赛第二。 Yǒuyì dì yī, bǐsài dì èr. — Persahabatan nomor satu, pertandingan nomor dua."
   },
   {
    "id": "1907",

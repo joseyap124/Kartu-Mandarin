@@ -2,7 +2,7 @@
  "id": "hsk5-05",
  "title": "HSK 5 · Tubuh & Kesehatan (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2926",
@@ -16,7 +16,7 @@
    "h": "伤",
    "p": "shāng",
    "m": "luka; melukai",
-   "ex": "他的腿受伤了。 Tā de tuǐ shòu shāng le. — Kakinya terluka."
+   "ex": "他腿上的伤还没好。 Tā tuǐ shang de shāng hái méi hǎo. — Luka di kakinya belum sembuh."
   },
   {
    "id": "2957",
@@ -93,7 +93,7 @@
    "h": "牙齿",
    "p": "yáchǐ",
    "m": "gigi",
-   "ex": "每天要刷两次牙齿。 Měi tiān yào shuā liǎng cì yáchǐ. — Setiap hari harus menyikat gigi dua kali."
+   "ex": "吃太多糖对牙齿不好。 Chī tài duō táng duì yáchǐ bù hǎo. — Terlalu banyak makan gula tidak baik untuk gigi."
   },
   {
    "id": "3330",
@@ -142,7 +142,7 @@
    "h": "医学",
    "p": "yīxué",
    "m": "ilmu kedokteran",
-   "ex": "她在大学学医学。 Tā zài dàxué xué yīxué. — Dia belajar ilmu kedokteran di universitas."
+   "ex": "她在大学学习医学。 Tā zài dàxué xuéxí yīxué. — Dia belajar kedokteran di universitas."
   },
   {
    "id": "3380",
@@ -163,7 +163,7 @@
    "h": "诊断",
    "p": "zhěnduàn",
    "m": "mendiagnosis",
-   "ex": "医生诊断他得了感冒。 Yīshēng zhěnduàn tā déle gǎnmào. — Dokter mendiagnosisnya terkena flu."
+   "ex": "医生诊断他得了流感。 Yīshēng zhěnduàn tā déle liúgǎn. — Dokter mendiagnosis dia terkena influenza."
   },
   {
    "id": "3509",
@@ -205,7 +205,7 @@
    "h": "嘴巴",
    "p": "zuǐba",
    "m": "mulut",
-   "ex": "把嘴巴张开，说“啊”。 Bǎ zuǐba zhāngkāi, shuō “ā”. — Buka mulutmu, katakan \"a\"."
+   "ex": "他惊讶得张大了嘴巴。 Tā jīngyà de zhāngdàle zuǐba. — Saking kagetnya, dia sampai ternganga."
   }
  ]
 }

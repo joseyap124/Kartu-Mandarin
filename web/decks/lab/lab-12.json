@@ -2,7 +2,7 @@
  "id": "lab-12",
  "title": "Laboratorium · Pengelolaan laboratorium",
  "desc": "Kosakata laboratorium umum dan kimia, dengan kalimat contoh",
- "rev": 2,
+ "rev": 3,
  "cards": [
   {
    "id": "1",
@@ -24,7 +24,7 @@
    "h": "有效期",
    "p": "yǒuxiàoqī",
    "m": "masa berlaku, tanggal kedaluwarsa",
-   "ex": "用以前看看试剂的有效期。 Yòng yǐqián kànkan shìjì de yǒuxiàoqī. — Sebelum dipakai, periksa tanggal kedaluwarsa reagen."
+   "ex": "使用以前先看看试剂的有效期。 Shǐyòng yǐqián xiān kànkan shìjì de yǒuxiàoqī. — Sebelum dipakai, lihat dulu masa berlaku reagennya."
   },
   {
    "id": "4",

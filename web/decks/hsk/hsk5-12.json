@@ -2,7 +2,7 @@
  "id": "hsk5-12",
  "title": "HSK 5 · Angka, Ukuran & Kata Satuan (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2677",
@@ -114,7 +114,7 @@
    "h": "统计",
    "p": "tǒngjì",
    "m": "menghitung statistik",
-   "ex": "请统计一下参加的人数。 Qǐng tǒngjì yíxià cānjiā de rénshù. — Tolong hitung jumlah peserta."
+   "ex": "请统计一下参加活动的人数。 Qǐng tǒngjì yíxià cānjiā huódòng de rénshù. — Tolong hitung jumlah peserta kegiatan ini."
   },
   {
    "id": "3156",
@@ -149,7 +149,7 @@
    "h": "增",
    "p": "zēng",
    "m": "menambah",
-   "ex": "今年公司的员工增了一倍。 Jīnnián gōngsī de yuángōng zēngle yí bèi. — Tahun ini karyawan perusahaan bertambah dua kali lipat."
+   "ex": "节日期间，游客人数大增。 Jiérì qījiān, yóukè rénshù dà zēng. — Selama hari libur, jumlah wisatawan melonjak."
   },
   {
    "id": "3487",
@@ -177,7 +177,7 @@
    "h": "总数",
    "p": "zǒngshù",
    "m": "jumlah total",
-   "ex": "参加活动的总数是两百人。 Cānjiā huódòng de zǒngshù shì liǎngbǎi rén. — Jumlah total peserta kegiatan dua ratus orang."
+   "ex": "我们学校的学生总数超过两千人。 Wǒmen xuéxiào de xuéshēng zǒngshù chāoguò liǎngqiān rén. — Jumlah seluruh siswa sekolah kami lebih dari dua ribu orang."
   }
  ]
 }

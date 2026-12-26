@@ -2,7 +2,7 @@
  "id": "hsk6-05",
  "title": "HSK 6 · Tubuh & Kesehatan (3/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "4841",
@@ -163,14 +163,14 @@
    "h": "遗传",
    "p": "yíchuán",
    "m": "menurun (genetik); keturunan",
-   "ex": "他的高个子是遗传他爸爸的。 Tā de gāo gèzi shì yíchuán tā bàba de. — Tubuh tingginya menurun dari ayahnya."
+   "ex": "这种病会遗传给孩子。 Zhè zhǒng bìng huì yíchuán gěi háizi. — Penyakit ini bisa menurun kepada anak."
   },
   {
    "id": "5169",
    "h": "一身",
    "p": "yìshēn",
    "m": "seluruh badan; satu setel (pakaian)",
-   "ex": "下雨了，他淋了一身水。 Xià yǔ le, tā línle yìshēn shuǐ. — Hujan turun, seluruh badannya basah kuyup."
+   "ex": "他没带伞，淋了一身雨。 Tā méi dài sǎn, línle yìshēn yǔ. — Dia tidak membawa payung, sekujur badannya basah kehujanan."
   },
   {
    "id": "5186",
@@ -198,14 +198,14 @@
    "h": "睁",
    "p": "zhēng",
    "m": "membuka (mata)",
-   "ex": "他累得睁不开眼睛。 Tā lèi de zhēng bu kāi yǎnjing. — Dia sangat lelah sampai tidak bisa membuka mata."
+   "ex": "他困得睁不开眼睛。 Tā kùn de zhēng bu kāi yǎnjing. — Dia mengantuk sampai tidak bisa membuka mata."
   },
   {
    "id": "5293",
    "h": "症状",
    "p": "zhèngzhuàng",
    "m": "gejala",
-   "ex": "感冒的症状有发烧和咳嗽。 Gǎnmào de zhèngzhuàng yǒu fāshāo hé késou. — Gejala flu antara lain demam dan batuk."
+   "ex": "感冒的常见症状有发烧、咳嗽等。 Gǎnmào de chángjiàn zhèngzhuàng yǒu fāshāo, késou děng. — Gejala umum flu antara lain demam dan batuk."
   },
   {
    "id": "5314",

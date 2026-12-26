@@ -2,14 +2,14 @@
  "id": "hsk5-39",
  "title": "HSK 5 · Kata Sifat & Keadaan (2/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2608",
    "h": "紧急",
    "p": "jǐnjí",
    "m": "darurat, mendesak",
-   "ex": "遇到紧急情况请打电话。 Yùdào jǐnjí qíngkuàng qǐng dǎ diànhuà. — Jika menghadapi keadaan darurat, silakan telepon."
+   "ex": "遇到紧急情况，请打这个电话。 Yùdào jǐnjí qíngkuàng, qǐng dǎ zhège diànhuà. — Dalam keadaan darurat, hubungi nomor ini."
   },
   {
    "id": "2611",
@@ -72,7 +72,7 @@
    "h": "密切",
    "p": "mìqiè",
    "m": "erat; mempererat",
-   "ex": "我们和他们保持密切联系。 Wǒmen hé tāmen bǎochí mìqiè liánxì. — Kami menjaga hubungan erat dengan mereka."
+   "ex": "我们一直和他们保持着密切联系。 Wǒmen yìzhí hé tāmen bǎochízhe mìqiè liánxì. — Kami selalu menjaga hubungan erat dengan mereka."
   },
   {
    "id": "2776",
@@ -121,7 +121,7 @@
    "h": "偶然",
    "p": "ǒurán",
    "m": "kebetulan",
-   "ex": "我们是在一次偶然的机会认识的。 Wǒmen shì zài yí cì ǒurán de jīhuì rènshi de. — Kami berkenalan secara kebetulan."
+   "ex": "一次偶然的机会，我认识了他。 Yí cì ǒurán de jīhuì, wǒ rènshile tā. — Aku mengenalnya karena suatu kebetulan."
   },
   {
    "id": "2837",
@@ -163,7 +163,7 @@
    "h": "强烈",
    "p": "qiángliè",
    "m": "kuat, hebat",
-   "ex": "他有强烈的愿望要成功。 Tā yǒu qiángliè de yuànwàng yào chénggōng. — Dia punya keinginan kuat untuk sukses."
+   "ex": "中午的阳光太强烈了。 Zhōngwǔ de yángguāng tài qiángliè le. — Sinar matahari siang terlalu terik."
   },
   {
    "id": "2886",
@@ -205,7 +205,7 @@
    "h": "弱",
    "p": "ruò",
    "m": "lemah",
-   "ex": "病后他的身体很弱。 Bìng hòu tā de shēntǐ hěn ruò. — Setelah sakit tubuhnya sangat lemah."
+   "ex": "他病刚好，身体还很弱。 Tā bìng gānghǎo, shēntǐ hái hěn ruò. — Dia baru saja sembuh, badannya masih lemah."
   },
   {
    "id": "2952",

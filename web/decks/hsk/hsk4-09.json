@@ -2,7 +2,7 @@
  "id": "hsk4-09",
  "title": "HSK 4 · Transportasi & Perjalanan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1004",
@@ -51,7 +51,7 @@
    "h": "乘坐",
    "p": "chéngzuò",
    "m": "menumpang, naik (kendaraan)",
-   "ex": "请乘坐三号线地铁。 Qǐng chéngzuò sān hào xiàn dìtiě. — Silakan naik MRT jalur tiga."
+   "ex": "请乘坐地铁三号线。 Qǐng chéngzuò dìtiě sān hào xiàn. — Silakan naik MRT jalur tiga."
   },
   {
    "id": "1091",
@@ -191,7 +191,7 @@
    "h": "景点",
    "p": "jǐngdiǎn",
    "m": "tempat wisata",
-   "ex": "这个景点每年有很多游客。 Zhège jǐngdiǎn měi nián yǒu hěn duō yóukè. — Tempat wisata ini didatangi banyak turis setiap tahun."
+   "ex": "这个景点每年都有很多游客。 Zhège jǐngdiǎn měi nián dōu yǒu hěn duō yóukè. — Tempat wisata ini didatangi banyak turis setiap tahun."
   },
   {
    "id": "1402",

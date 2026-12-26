@@ -2,7 +2,7 @@
  "id": "cy-04",
  "title": "Chengyu · Keadaan & peristiwa",
  "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
- "rev": 2,
+ "rev": 3,
  "cards": [
   {
    "id": "1",
@@ -44,7 +44,7 @@
    "h": "千方百计",
    "p": "qiānfāng-bǎijì",
    "m": "dengan segala cara (harfiah: seribu cara, seratus siasat)",
-   "ex": "他千方百计地想办法帮助我们。 Tā qiānfāng-bǎijì de xiǎng bànfǎ bāngzhù wǒmen. — Ia berusaha dengan segala cara untuk membantu kami."
+   "ex": "他千方百计地帮助我们。 Tā qiānfāng-bǎijì de bāngzhù wǒmen. — Dia berusaha dengan segala cara untuk membantu kami."
   },
   {
    "id": "7",
@@ -72,7 +72,7 @@
    "h": "手忙脚乱",
    "p": "shǒumáng-jiǎoluàn",
    "m": "kalang kabut (harfiah: tangan sibuk, kaki kacau)",
-   "ex": "客人突然来了，妈妈忙得手忙脚乱。 Kèrén tūrán lái le, māma máng de shǒumáng-jiǎoluàn. — Tamu datang mendadak; ibu jadi kalang kabut."
+   "ex": "客人突然来了，妈妈一时手忙脚乱。 Kèrén tūrán lái le, māma yìshí shǒumáng-jiǎoluàn. — Tamu tiba-tiba datang, ibu pun sempat kalang kabut."
   },
   {
    "id": "11",
@@ -128,7 +128,7 @@
    "h": "锦上添花",
    "p": "jǐnshàng-tiānhuā",
    "m": "menambah keindahan pada yang sudah indah (harfiah: menambahkan bunga pada brokat)",
-   "ex": "这首音乐让电影锦上添花。 Zhè shǒu yīnyuè ràng diànyǐng jǐnshàng-tiānhuā. — Musik ini membuat filmnya semakin indah."
+   "ex": "动听的音乐为这部电影锦上添花。 Dòngtīng de yīnyuè wèi zhè bù diànyǐng jǐnshàng-tiānhuā. — Musik yang indah membuat film ini semakin sempurna."
   },
   {
    "id": "19",

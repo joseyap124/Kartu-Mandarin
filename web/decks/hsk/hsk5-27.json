@@ -2,7 +2,7 @@
  "id": "hsk5-27",
  "title": "HSK 5 · Teknologi & Media (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2846",
@@ -135,14 +135,14 @@
    "h": "显示",
    "p": "xiǎnshì",
    "m": "menampilkan, menunjukkan",
-   "ex": "屏幕上显示了今天的天气。 Píngmù shang xiǎnshìle jīntiān de tiānqì. — Layar menampilkan cuaca hari ini."
+   "ex": "屏幕上显示着今天的日期。 Píngmù shang xiǎnshìzhe jīntiān de rìqī. — Di layar tertera tanggal hari ini."
   },
   {
    "id": "3376",
    "h": "印刷",
    "p": "yìnshuā",
    "m": "mencetak",
-   "ex": "这本书印刷得很清楚。 Zhè běn shū yìnshuā de hěn qīngchu. — Buku ini dicetak dengan sangat jelas."
+   "ex": "这本书的印刷质量很好。 Zhè běn shū de yìnshuā zhìliàng hěn hǎo. — Mutu cetakan buku ini bagus."
   },
   {
    "id": "3386",
@@ -156,7 +156,7 @@
    "h": "应用",
    "p": "yìngyòng",
    "m": "menerapkan; terapan",
-   "ex": "新技术已经应用到生活中了。 Xīn jìshù yǐjīng yìngyòng dào shēnghuó zhōng le. — Teknologi baru sudah diterapkan dalam kehidupan."
+   "ex": "这项技术已经广泛应用于医疗领域。 Zhè xiàng jìshù yǐjīng guǎngfàn yìngyòng yú yīliáo lǐngyù. — Teknologi ini sudah banyak diterapkan di bidang medis."
   },
   {
    "id": "3406",

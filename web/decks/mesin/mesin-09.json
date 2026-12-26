@@ -2,7 +2,7 @@
  "id": "mesin-09",
  "title": "Permesinan · Gambar teknik & ukuran",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 2,
+ "rev": 3,
  "cards": [
   {
    "id": "1",
@@ -112,7 +112,7 @@
    "h": "表面粗糙度",
    "p": "biǎomiàn cūcāodù",
    "m": "kekasaran permukaan",
-   "ex": "这个面对表面粗糙度的要求很高。 Zhège miàn duì biǎomiàn cūcāodù de yāoqiú hěn gāo. — Persyaratan kekasaran permukaan bidang ini sangat tinggi."
+   "ex": "这个零件对表面粗糙度的要求很高。 Zhège língjiàn duì biǎomiàn cūcāodù de yāoqiú hěn gāo. — Komponen ini menuntut kekasaran permukaan yang ketat."
   },
   {
    "id": "16",

@@ -2,7 +2,7 @@
  "id": "hsk4-08",
  "title": "HSK 4 · Tempat & Arah",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1022",
@@ -37,7 +37,7 @@
    "h": "底",
    "p": "dǐ",
    "m": "dasar, bagian bawah",
-   "ex": "杯子底有一点儿茶。 Bēizi dǐ yǒu yìdiǎnr chá. — Di dasar gelas ada sedikit teh."
+   "ex": "杯底还有一点儿茶。 Bēi dǐ hái yǒu yìdiǎnr chá. — Di dasar gelas masih ada sedikit teh."
   },
   {
    "id": "1154",
@@ -72,7 +72,7 @@
    "h": "各地",
    "p": "gèdì",
    "m": "berbagai tempat",
-   "ex": "全国各地都下雪了。 Quánguó gèdì dōu xià xuě le. — Salju turun di berbagai tempat di seluruh negeri."
+   "ex": "这里的学生来自全国各地。 Zhèlǐ de xuéshēng láizì quánguó gèdì. — Murid-murid di sini berasal dari berbagai daerah di seluruh negeri."
   },
   {
    "id": "1341",
@@ -121,7 +121,7 @@
    "h": "农村",
    "p": "nóngcūn",
    "m": "pedesaan",
-   "ex": "我小时候在农村长大。 Wǒ xiǎoshíhou zài nóngcūn zhǎngdà. — Waktu kecil aku dibesarkan di pedesaan."
+   "ex": "我是在农村长大的。 Wǒ shì zài nóngcūn zhǎngdà de. — Aku dibesarkan di pedesaan."
   },
   {
    "id": "1577",
@@ -191,7 +191,7 @@
    "h": "眼前",
    "p": "yǎnqián",
    "m": "di depan mata",
-   "ex": "机会就在你的眼前。 Jīhuì jiù zài nǐ de yǎnqián. — Kesempatan ada di depan matamu."
+   "ex": "机会就在你眼前。 Jīhuì jiù zài nǐ yǎnqián. — Kesempatan ada tepat di depan matamu."
   },
   {
    "id": "1867",
@@ -205,7 +205,7 @@
    "h": "之间",
    "p": "zhījiān",
    "m": "di antara",
-   "ex": "我和他之间没有问题。 Wǒ hé tā zhījiān méiyǒu wèntí. — Antara aku dan dia tidak ada masalah."
+   "ex": "这两个城市之间有高铁。 Zhè liǎng ge chéngshì zhījiān yǒu gāotiě. — Di antara kedua kota ini ada kereta cepat."
   },
   {
    "id": "1945",

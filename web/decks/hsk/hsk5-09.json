@@ -2,14 +2,14 @@
  "id": "hsk5-09",
  "title": "HSK 5 · Waktu (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2013",
    "h": "半夜",
    "p": "bànyè",
    "m": "tengah malam",
-   "ex": "半夜电话响了。 Bànyè diànhuà xiǎng le. — Tengah malam telepon berdering."
+   "ex": "半夜电话突然响了。 Bànyè diànhuà tūrán xiǎng le. — Tengah malam telepon tiba-tiba berdering."
   },
   {
    "id": "2014",
@@ -135,7 +135,7 @@
    "h": "古代",
    "p": "gǔdài",
    "m": "zaman kuno",
-   "ex": "古代的人怎么生活？ Gǔdài de rén zěnme shēnghuó? — Bagaimana orang zaman kuno hidup?"
+   "ex": "古代的人是怎么生活的？ Gǔdài de rén shì zěnme shēnghuó de? — Bagaimana cara hidup orang zaman kuno?"
   },
   {
    "id": "2451",
@@ -156,7 +156,7 @@
    "h": "季度",
    "p": "jìdù",
    "m": "kuartal",
-   "ex": "这个季度的销售额提高了。 Zhège jìdù de xiāoshòu’é tígāo le. — Penjualan kuartal ini meningkat."
+   "ex": "这个季度的销售额增长了不少。 Zhège jìdù de xiāoshòu’é zēngzhǎngle bù shǎo. — Penjualan kuartal ini naik cukup banyak."
   },
   {
    "id": "2546",
@@ -177,7 +177,7 @@
    "h": "今日",
    "p": "jīnrì",
    "m": "hari ini (formal)",
-   "ex": "今日新闻很重要。 Jīnrì xīnwén hěn zhòngyào. — Berita hari ini sangat penting."
+   "ex": "本店今日休息。 Běn diàn jīnrì xiūxi. — Hari ini toko kami tutup."
   },
   {
    "id": "2614",

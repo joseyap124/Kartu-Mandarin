@@ -2,7 +2,7 @@
  "id": "hsk6-24",
  "title": "HSK 6 · Perasaan & Sifat (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3634",
@@ -16,7 +16,7 @@
    "h": "悲伤",
    "p": "bēishāng",
    "m": "sedih, berduka",
-   "ex": "听到这个消息，她非常悲伤。 Tīngdào zhège xiāoxi, tā fēicháng bēishāng. — Mendengar kabar ini, dia sangat sedih."
+   "ex": "她的小狗死了，她非常悲伤。 Tā de xiǎo gǒu sǐ le, tā fēicháng bēishāng. — Anjingnya mati, dia sangat sedih."
   },
   {
    "id": "3645",
@@ -135,7 +135,7 @@
    "h": "愤怒",
    "p": "fènnù",
    "m": "marah besar",
-   "ex": "听到这个消息，大家都很愤怒。 Tīngdào zhège xiāoxi, dàjiā dōu hěn fènnù. — Mendengar kabar ini, semua orang sangat marah."
+   "ex": "他的行为让大家非常愤怒。 Tā de xíngwéi ràng dàjiā fēicháng fènnù. — Perbuatannya membuat semua orang sangat marah."
   },
   {
    "id": "3995",
@@ -324,7 +324,7 @@
    "h": "惊讶",
    "p": "jīngyà",
    "m": "heran, kaget",
-   "ex": "听到这个消息，大家都很惊讶。 Tīngdào zhège xiāoxi, dàjiā dōu hěn jīngyà. — Mendengar kabar ini, semua orang heran."
+   "ex": "看到我突然出现，他很惊讶。 Kàndào wǒ tūrán chūxiàn, tā hěn jīngyà. — Dia terkejut melihatku tiba-tiba muncul."
   },
   {
    "id": "4356",

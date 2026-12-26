@@ -2,7 +2,7 @@
  "id": "hsk6-28",
  "title": "HSK 6 · Teknologi & Media (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3616",
@@ -51,7 +51,7 @@
    "h": "存储",
    "p": "cúnchǔ",
    "m": "menyimpan (data)",
-   "ex": "这些数据存储在云上。 Zhèxiē shùjù cúnchǔ zài yún shang. — Data ini disimpan di cloud."
+   "ex": "这些数据都存储在云端。 Zhèxiē shùjù dōu cúnchǔ zài yúnduān. — Semua data ini disimpan di cloud."
   },
   {
    "id": "3896",
@@ -100,7 +100,7 @@
    "h": "访谈",
    "p": "fǎngtán",
    "m": "mewawancarai; wawancara",
-   "ex": "记者对他进行了访谈。 Jìzhě duì tā jìnxíngle fǎngtán. — Wartawan mewawancarainya."
+   "ex": "昨晚我看了一个很有意思的访谈节目。 Zuówǎn wǒ kànle yí ge hěn yǒu yìsi de fǎngtán jiémù. — Tadi malam aku menonton acara wawancara yang sangat menarik."
   },
   {
    "id": "3976",
@@ -177,7 +177,7 @@
    "h": "论坛",
    "p": "lùntán",
    "m": "forum",
-   "ex": "他经常在网上论坛发帖子。 Tā jīngcháng zài wǎng shang lùntán fā tiězi. — Dia sering membuat postingan di forum online."
+   "ex": "他经常在论坛上发帖子。 Tā jīngcháng zài lùntán shang fā tiězi. — Dia sering membuat postingan di forum."
   },
   {
    "id": "4489",

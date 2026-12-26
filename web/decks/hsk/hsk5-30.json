@@ -2,7 +2,7 @@
  "id": "hsk5-30",
  "title": "HSK 5 · Berpikir & Berbicara (2/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2535",
@@ -16,7 +16,7 @@
    "h": "记忆",
    "p": "jìyì",
    "m": "mengingat; ingatan",
-   "ex": "这段记忆让我很难忘。 Zhè duàn jìyì ràng wǒ hěn nánwàng. — Kenangan ini sulit kulupakan."
+   "ex": "那是我童年最美好的记忆。 Nà shì wǒ tóngnián zuì měihǎo de jìyì. — Itu kenangan terindah masa kecilku."
   },
   {
    "id": "2581",
@@ -191,7 +191,7 @@
    "h": "视为",
    "p": "shìwéi",
    "m": "dianggap sebagai",
-   "ex": "熊猫被视为中国的国宝。 Xióngmāo bèi shìwéi Zhōngguó de guóbǎo. — Panda dianggap sebagai harta nasional Tiongkok."
+   "ex": "在中国，红色被视为吉祥的颜色。 Zài Zhōngguó, hóngsè bèi shìwéi jíxiáng de yánsè. — Di Tiongkok, merah dianggap warna pembawa keberuntungan."
   },
   {
    "id": "3048",

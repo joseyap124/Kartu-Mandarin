@@ -2,7 +2,7 @@
  "id": "hsk6-22",
  "title": "HSK 6 · Alam, Cuaca & Hewan (2/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "4420",
@@ -44,7 +44,7 @@
    "h": "绿化",
    "p": "lǜhuà",
    "m": "menghijaukan",
-   "ex": "城市绿化做得很好。 Chéngshì lǜhuà zuò de hěn hǎo. — Penghijauan kota dilakukan dengan sangat baik."
+   "ex": "这个城市的绿化做得很好。 Zhège chéngshì de lǜhuà zuò de hěn hǎo. — Penghijauan kota ini bagus."
   },
   {
    "id": "4485",
@@ -93,7 +93,7 @@
    "h": "能量",
    "p": "néngliàng",
    "m": "energi",
-   "ex": "早餐给我们一天的能量。 Zǎocān gěi wǒmen yì tiān de néngliàng. — Sarapan memberi kita energi untuk seharian."
+   "ex": "早餐能给我们提供能量。 Zǎocān néng gěi wǒmen tígōng néngliàng. — Sarapan memberi kita tenaga."
   },
   {
    "id": "4554",

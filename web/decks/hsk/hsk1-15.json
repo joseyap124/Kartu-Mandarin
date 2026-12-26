@@ -2,7 +2,7 @@
  "id": "hsk1-15",
  "title": "HSK 1 · Kata Kerja & Tindakan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "29",
@@ -16,7 +16,7 @@
    "h": "给",
    "p": "gěi",
    "m": "memberi, untuk",
-   "ex": "妈妈给我一个苹果。 Māma gěi wǒ yí ge píngguǒ. — Ibu memberiku sebuah apel."
+   "ex": "妈妈给了我一个苹果。 Māma gěile wǒ yí ge píngguǒ. — Ibu memberiku sebuah apel."
   },
   {
    "id": "81",
@@ -100,7 +100,7 @@
    "h": "听",
    "p": "tīng",
    "m": "mendengar, mendengarkan",
-   "ex": "我喜欢听中国歌。 Wǒ xǐhuan tīng Zhōngguó gē. — Aku suka mendengarkan lagu Tiongkok."
+   "ex": "我喜欢听中文歌。 Wǒ xǐhuan tīng Zhōngwén gē. — Aku suka mendengarkan lagu Mandarin."
   },
   {
    "id": "210",

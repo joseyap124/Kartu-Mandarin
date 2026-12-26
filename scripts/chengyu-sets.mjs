@@ -8,7 +8,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(fileURLToPath(import.meta.url), '..', '..');
-const REV = 2;
+const REV = 3;
 const DESC = 'Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh';
 
 // [hanzi, pinyin, meaning (literal meaning), sentence, pinyin of the sentence, translation]
@@ -26,7 +26,7 @@ const SETS = [
     ['全力以赴', 'quánlì-yǐfù', 'mengerahkan segenap tenaga (harfiah: dengan seluruh tenaga menuju ke sana)', '明天的考试，我会全力以赴。', 'Míngtiān de kǎoshì, wǒ huì quánlì-yǐfù.', 'Untuk ujian besok, saya akan berusaha sekuat tenaga.'],
     ['专心致志', 'zhuānxīn-zhìzhì', 'sepenuh perhatian, sangat fokus (harfiah: memusatkan hati, mencurahkan tekad)', '他专心致志地看书，没听见有人叫他。', 'Tā zhuānxīn-zhìzhì de kàn shū, méi tīngjiàn yǒu rén jiào tā.', 'Ia membaca dengan sangat fokus sampai tidak mendengar ada yang memanggilnya.'],
     ['自强不息', 'zìqiáng-bùxī', 'terus berusaha memperbaiki diri tanpa henti (harfiah: menguatkan diri tanpa beristirahat)', '他一直自强不息，终于成功了。', 'Tā yìzhí zìqiáng-bùxī, zhōngyú chénggōng le.', 'Ia terus berjuang tanpa henti dan akhirnya berhasil.'],
-    ['不耻下问', 'bùchǐ-xiàwèn', 'tidak malu bertanya kepada siapa pun (harfiah: tidak malu bertanya kepada yang lebih rendah)', '好学生应该不耻下问。', 'Hǎo xuésheng yīnggāi bùchǐ-xiàwèn.', 'Murid yang baik tidak malu bertanya kepada siapa pun.'],
+    ['不耻下问', 'bùchǐ-xiàwèn', 'tidak malu bertanya kepada siapa pun (harfiah: tidak malu bertanya kepada yang lebih rendah)', '老师也应该不耻下问，向学生学习。', 'Lǎoshī yě yīnggāi bùchǐ-xiàwèn, xiàng xuéshēng xuéxí.', 'Guru pun sebaiknya tidak malu bertanya kepada yang lebih muda dan belajar dari murid.'],
     ['举一反三', 'jǔyī-fǎnsān', 'dari satu contoh memahami banyak hal (harfiah: ditunjukkan satu sudut, tiga sudut lain disimpulkan sendiri)', '学数学要会举一反三。', 'Xué shùxué yào huì jǔyī-fǎnsān.', 'Belajar matematika harus bisa memahami banyak soal dari satu contoh.'],
     ['事半功倍', 'shìbàn-gōngbèi', 'usaha sedikit, hasil berlipat (harfiah: kerja separuh, hasil dua kali)', '方法对了，学习就能事半功倍。', 'Fāngfǎ duì le, xuéxí jiù néng shìbàn-gōngbèi.', 'Dengan cara yang tepat, belajar jadi hemat tenaga tetapi hasilnya berlipat.'],
     ['坚持不懈', 'jiānchí-búxiè', 'gigih tanpa kenal lelah (harfiah: bertahan tanpa mengendur)', '只要坚持不懈，就一定能学好中文。', 'Zhǐyào jiānchí-búxiè, jiù yídìng néng xuéhǎo Zhōngwén.', 'Asal gigih, Anda pasti bisa menguasai bahasa Mandarin.'],
@@ -66,7 +66,7 @@ const SETS = [
     ['礼尚往来', 'lǐshàng-wǎnglái', 'kebaikan dibalas kebaikan (harfiah: sopan santun menghargai timbal balik)', '他送了我礼物，礼尚往来，我也回送他一本书。', 'Tā sòng le wǒ lǐwù, lǐshàng-wǎnglái, wǒ yě huísòng tā yì běn shū.', 'Ia memberi saya hadiah; sebagai balasan, saya juga memberinya sebuah buku.'],
     ['久仰大名', 'jiǔyǎng-dàmíng', 'sudah lama mendengar nama Anda (salam sopan saat berkenalan)', '王先生，久仰大名，今天终于见到您了。', 'Wáng xiānsheng, jiǔyǎng-dàmíng, jīntiān zhōngyú jiàndào nín le.', 'Pak Wang, sudah lama saya mendengar nama Anda; hari ini akhirnya kita bertemu.'],
     ['一见如故', 'yíjiàn-rúgù', 'langsung akrab pada pertemuan pertama (harfiah: sekali bertemu seperti kenalan lama)', '我们一见如故，聊了整整一个晚上。', 'Wǒmen yíjiàn-rúgù, liáo le zhěngzhěng yí ge wǎnshang.', 'Kami langsung akrab dan mengobrol semalam suntuk.'],
-    ['同甘共苦', 'tónggān-gòngkǔ', 'senasib sepenanggungan (harfiah: bersama merasakan manis dan pahit)', '他们夫妻同甘共苦二十年。', 'Tāmen fūqī tónggān-gòngkǔ èrshí nián.', 'Suami istri itu sudah dua puluh tahun senasib sepenanggungan.'],
+    ['同甘共苦', 'tónggān-gòngkǔ', 'senasib sepenanggungan (harfiah: bersama merasakan manis dan pahit)', '他们夫妻同甘共苦，一起走过了二十年。', 'Tāmen fūqī tónggān-gòngkǔ, yìqǐ zǒuguòle èrshí nián.', 'Pasangan suami istri itu telah melalui dua puluh tahun bersama dalam suka dan duka.'],
     ['情同手足', 'qíngtóng-shǒuzú', 'akrab seperti saudara kandung (harfiah: perasaannya seperti tangan dan kaki)', '我和他从小一起长大，情同手足。', 'Wǒ hé tā cóngxiǎo yìqǐ zhǎngdà, qíngtóng-shǒuzú.', 'Saya dan dia tumbuh bersama sejak kecil, akrab seperti saudara.'],
     ['患难之交', 'huànnàn-zhījiāo', 'sahabat di masa susah', '我们是患难之交，他帮过我很多次。', 'Wǒmen shì huànnàn-zhījiāo, tā bāngguo wǒ hěn duō cì.', 'Kami bersahabat sejak masa susah; ia sudah sering membantu saya.'],
     ['相敬如宾', 'xiāngjìng-rúbīn', '(suami istri) saling menghormati (harfiah: saling menghormati seperti kepada tamu)', '爷爷奶奶结婚五十年，一直相敬如宾。', 'Yéye nǎinai jiéhūn wǔshí nián, yìzhí xiāngjìng-rúbīn.', 'Kakek dan nenek sudah lima puluh tahun menikah dan selalu saling menghormati.'],
@@ -85,11 +85,11 @@ const SETS = [
     ['津津有味', 'jīnjīn-yǒuwèi', 'dengan lahap; dengan penuh minat (harfiah: berliur dan ada rasanya)', '孩子们津津有味地听爷爷讲故事。', 'Háizimen jīnjīn-yǒuwèi de tīng yéye jiǎng gùshi.', 'Anak-anak asyik mendengarkan kakek bercerita.'],
     ['迫不及待', 'pòbùjídài', 'tidak sabar lagi (harfiah: terdesak sampai tak bisa menunggu)', '他迫不及待地打开了礼物。', 'Tā pòbùjídài de dǎkāi le lǐwù.', 'Ia tidak sabar membuka hadiahnya.'],
     ['不知不觉', 'bùzhī-bùjué', 'tanpa terasa (harfiah: tanpa tahu, tanpa sadar)', '不知不觉，我在中国已经住了三年。', 'Bùzhī-bùjué, wǒ zài Zhōngguó yǐjīng zhù le sān nián.', 'Tanpa terasa, saya sudah tiga tahun tinggal di Tiongkok.'],
-    ['千方百计', 'qiānfāng-bǎijì', 'dengan segala cara (harfiah: seribu cara, seratus siasat)', '他千方百计地想办法帮助我们。', 'Tā qiānfāng-bǎijì de xiǎng bànfǎ bāngzhù wǒmen.', 'Ia berusaha dengan segala cara untuk membantu kami.'],
+    ['千方百计', 'qiānfāng-bǎijì', 'dengan segala cara (harfiah: seribu cara, seratus siasat)', '他千方百计地帮助我们。', 'Tā qiānfāng-bǎijì de bāngzhù wǒmen.', 'Dia berusaha dengan segala cara untuk membantu kami.'],
     ['层出不穷', 'céngchū-bùqióng', 'terus bermunculan (harfiah: muncul lapis demi lapis tanpa habis)', '新的手机应用层出不穷。', 'Xīn de shǒujī yìngyòng céngchū-bùqióng.', 'Aplikasi ponsel baru terus bermunculan.'],
     ['日新月异', 'rìxīn-yuèyì', 'berubah pesat (harfiah: baru setiap hari, berbeda setiap bulan)', '这座城市的变化日新月异。', 'Zhè zuò chéngshì de biànhuà rìxīn-yuèyì.', 'Kota ini berubah pesat dari hari ke hari.'],
     ['一干二净', 'yìgān-èrjìng', 'bersih tuntas; habis sama sekali', '他把作业忘得一干二净。', 'Tā bǎ zuòyè wàng de yìgān-èrjìng.', 'Ia benar-benar lupa sama sekali soal PR-nya.'],
-    ['手忙脚乱', 'shǒumáng-jiǎoluàn', 'kalang kabut (harfiah: tangan sibuk, kaki kacau)', '客人突然来了，妈妈忙得手忙脚乱。', 'Kèrén tūrán lái le, māma máng de shǒumáng-jiǎoluàn.', 'Tamu datang mendadak; ibu jadi kalang kabut.'],
+    ['手忙脚乱', 'shǒumáng-jiǎoluàn', 'kalang kabut (harfiah: tangan sibuk, kaki kacau)', '客人突然来了，妈妈一时手忙脚乱。', 'Kèrén tūrán lái le, māma yìshí shǒumáng-jiǎoluàn.', 'Tamu tiba-tiba datang, ibu pun sempat kalang kabut.'],
     ['恍然大悟', 'huǎngrán-dàwù', 'tiba-tiba tersadar dan paham', '听了老师的解释，我恍然大悟。', 'Tīng le lǎoshī de jiěshì, wǒ huǎngrán-dàwù.', 'Setelah mendengar penjelasan guru, saya tiba-tiba paham.'],
     ['出人意料', 'chūrén-yìliào', 'di luar dugaan (harfiah: keluar dari perkiraan orang)', '比赛的结果出人意料。', 'Bǐsài de jiéguǒ chūrén-yìliào.', 'Hasil pertandingannya di luar dugaan.'],
     ['不可思议', 'bùkě-sīyì', 'sulit dipercaya, luar biasa (harfiah: tak dapat dipikirkan)', '他一个人搬动了这么重的箱子，真是不可思议。', 'Tā yí ge rén bāndòng le zhème zhòng de xiāngzi, zhēn shì bùkě-sīyì.', 'Ia sendirian memindahkan peti seberat ini; sungguh sulit dipercaya.'],
@@ -97,7 +97,7 @@ const SETS = [
     ['络绎不绝', 'luòyì-bùjué', 'tak putus-putus (orang, kendaraan)', '来参观的游客络绎不绝。', 'Lái cānguān de yóukè luòyì-bùjué.', 'Wisatawan yang datang berkunjung tak putus-putus.'],
     ['一清二楚', 'yìqīng-èrchǔ', 'sangat jelas', '这件事我记得一清二楚。', 'Zhè jiàn shì wǒ jì de yìqīng-èrchǔ.', 'Saya ingat kejadian ini dengan sangat jelas.'],
     ['雪上加霜', 'xuěshàng-jiāshuāng', 'sudah jatuh tertimpa tangga (harfiah: embun beku di atas salju)', '他丢了工作，又生了病，真是雪上加霜。', 'Tā diū le gōngzuò, yòu shēng le bìng, zhēn shì xuěshàng-jiāshuāng.', 'Ia kehilangan pekerjaan lalu jatuh sakit; sudah jatuh tertimpa tangga.'],
-    ['锦上添花', 'jǐnshàng-tiānhuā', 'menambah keindahan pada yang sudah indah (harfiah: menambahkan bunga pada brokat)', '这首音乐让电影锦上添花。', 'Zhè shǒu yīnyuè ràng diànyǐng jǐnshàng-tiānhuā.', 'Musik ini membuat filmnya semakin indah.'],
+    ['锦上添花', 'jǐnshàng-tiānhuā', 'menambah keindahan pada yang sudah indah (harfiah: menambahkan bunga pada brokat)', '动听的音乐为这部电影锦上添花。', 'Dòngtīng de yīnyuè wèi zhè bù diànyǐng jǐnshàng-tiānhuā.', 'Musik yang indah membuat film ini semakin sempurna.'],
     ['一举一动', 'yìjǔ-yídòng', 'setiap gerak-gerik', '他的一举一动都被记者拍下来了。', 'Tā de yìjǔ-yídòng dōu bèi jìzhě pāi xialai le.', 'Setiap gerak-geriknya dipotret wartawan.'],
     ['半信半疑', 'bànxìn-bànyí', 'setengah percaya setengah ragu', '听了他的话，我半信半疑。', 'Tīng le tā de huà, wǒ bànxìn-bànyí.', 'Mendengar perkataannya, saya setengah percaya setengah ragu.'],
   ]],

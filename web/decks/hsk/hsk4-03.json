@@ -2,7 +2,7 @@
  "id": "hsk4-03",
  "title": "HSK 4 · Tubuh & Kesehatan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 4,
+ "rev": 5,
  "cards": [
   {
    "id": "1027",
@@ -114,7 +114,7 @@
    "h": "年龄",
    "p": "niánlíng",
    "m": "usia, umur",
-   "ex": "请问您的年龄？ Qǐngwèn nín de niánlíng? — Boleh tahu usia Anda?"
+   "ex": "他们俩的年龄差不多。 Tāmen liǎ de niánlíng chàbuduō. — Umur mereka berdua hampir sama."
   },
   {
    "id": "1551",
@@ -156,14 +156,14 @@
    "h": "死",
    "p": "sǐ",
    "m": "mati; mati-matian",
-   "ex": "我的花死了。 Wǒ de huā sǐ le. — Bungaku mati."
+   "ex": "我养的花死了。 Wǒ yǎng de huā sǐ le. — Bunga yang kurawat mati."
   },
   {
    "id": "1732",
    "h": "体检",
    "p": "tǐjiǎn",
    "m": "pemeriksaan kesehatan",
-   "ex": "公司每年给员工做体检。 Gōngsī měi nián gěi yuángōng zuò tǐjiǎn. — Perusahaan mengadakan pemeriksaan kesehatan karyawan setiap tahun."
+   "ex": "公司每年都给员工安排体检。 Gōngsī měi nián dōu gěi yuángōng ānpái tǐjiǎn. — Setiap tahun perusahaan mengatur pemeriksaan kesehatan untuk karyawan."
   },
   {
    "id": "1733",
@@ -212,7 +212,7 @@
    "h": "心",
    "p": "xīn",
    "m": "hati, jantung",
-   "ex": "谢谢你的好心。 Xièxie nǐ de hǎoxīn. — Terima kasih atas kebaikan hatimu."
+   "ex": "她心很好，常常帮助别人。 Tā xīn hěn hǎo, chángcháng bāngzhù biérén. — Hatinya baik, dia sering membantu orang lain."
   },
   {
    "id": "1827",

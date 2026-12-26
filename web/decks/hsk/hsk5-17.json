@@ -2,7 +2,7 @@
  "id": "hsk5-17",
  "title": "HSK 5 · Pekerjaan & Bisnis (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2022",
@@ -30,7 +30,7 @@
    "h": "本领",
    "p": "běnlǐng",
    "m": "kecakapan, keahlian",
-   "ex": "他有很多本领。 Tā yǒu hěn duō běnlǐng. — Dia punya banyak keahlian."
+   "ex": "他本领真大，什么都会修。 Tā běnlǐng zhēn dà, shénme dōu huì xiū. — Dia hebat sekali, apa saja bisa diperbaikinya."
   },
   {
    "id": "2083",
@@ -44,7 +44,7 @@
    "h": "操作",
    "p": "cāozuò",
    "m": "mengoperasikan",
-   "ex": "这台机器操作很简单。 Zhè tái jīqì cāozuò hěn jiǎndān. — Mesin ini mudah dioperasikan."
+   "ex": "这台机器操作起来很简单。 Zhè tái jīqì cāozuò qǐlai hěn jiǎndān. — Mesin ini mudah dioperasikan."
   },
   {
    "id": "2105",
@@ -114,7 +114,7 @@
    "h": "担任",
    "p": "dānrèn",
    "m": "menjabat",
-   "ex": "她担任我们的班长。 Tā dānrèn wǒmen de bānzhǎng. — Dia menjabat sebagai ketua kelas kami."
+   "ex": "她担任我们班的班长。 Tā dānrèn wǒmen bān de bānzhǎng. — Dia menjabat sebagai ketua kelas kami."
   },
   {
    "id": "2284",
@@ -170,7 +170,7 @@
    "h": "行业",
    "p": "hángyè",
    "m": "industri, bidang usaha",
-   "ex": "他在旅游行业工作。 Tā zài lǚyóu hángyè gōngzuò. — Dia bekerja di industri pariwisata."
+   "ex": "这个行业的竞争很激烈。 Zhège hángyè de jìngzhēng hěn jīliè. — Persaingan di bidang usaha ini ketat."
   },
   {
    "id": "2479",
@@ -296,7 +296,7 @@
    "h": "离职",
    "p": "lízhí",
    "m": "berhenti bekerja",
-   "ex": "她上个月离职了。 Tā shàng ge yuè lízhí le. — Dia berhenti bekerja bulan lalu."
+   "ex": "他正在办离职手续。 Tā zhèngzài bàn lízhí shǒuxù. — Dia sedang mengurus surat-surat pengunduran dirinya."
   },
   {
    "id": "2727",

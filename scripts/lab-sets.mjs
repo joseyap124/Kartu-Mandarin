@@ -8,7 +8,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(fileURLToPath(import.meta.url), '..', '..');
-const REV = 2;
+const REV = 3;
 const DESC = 'Kosakata laboratorium umum dan kimia, dengan kalimat contoh';
 
 // [hanzi, pinyin, meaning, sentence, pinyin of the sentence, translation]
@@ -260,7 +260,7 @@ const SETS = [
   ['lab-12', 'Pengelolaan laboratorium', '柜', [
     ['试剂柜', 'shìjìguì', 'lemari reagen', '用完的试剂放回试剂柜。', 'Yòng wán de shìjì fàng huí shìjìguì.', 'Kembalikan reagen yang sudah dipakai ke lemari reagen.'],
     ['库存', 'kùcún', 'stok, persediaan', '盐酸的库存不多了。', 'Yánsuān de kùcún bù duō le.', 'Stok asam klorida tinggal sedikit.'],
-    ['有效期', 'yǒuxiàoqī', 'masa berlaku, tanggal kedaluwarsa', '用以前看看试剂的有效期。', 'Yòng yǐqián kànkan shìjì de yǒuxiàoqī.', 'Sebelum dipakai, periksa tanggal kedaluwarsa reagen.'],
+    ['有效期', 'yǒuxiàoqī', 'masa berlaku, tanggal kedaluwarsa', '使用以前先看看试剂的有效期。', 'Shǐyòng yǐqián xiān kànkan shìjì de yǒuxiàoqī.', 'Sebelum dipakai, lihat dulu masa berlaku reagennya.'],
     ['过期', 'guòqī', 'kedaluwarsa', '过期的试剂不能再用。', 'Guòqī de shìjì bù néng zài yòng.', 'Reagen yang kedaluwarsa tidak boleh dipakai lagi.'],
     ['登记', 'dēngjì', 'mencatat, registrasi', '借仪器要先登记。', 'Jiè yíqì yào xiān dēngjì.', 'Untuk meminjam alat, harus dicatat dulu.'],
     ['借用', 'jièyòng', 'meminjam (untuk dipakai)', '我想借用一下你们的离心机。', 'Wǒ xiǎng jièyòng yíxià nǐmen de líxīnjī.', 'Saya ingin meminjam sentrifus kalian sebentar.'],

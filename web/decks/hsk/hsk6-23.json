@@ -2,7 +2,7 @@
  "id": "hsk6-23",
  "title": "HSK 6 · Alam, Cuaca & Hewan (3/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 4,
+ "rev": 5,
  "cards": [
   {
    "id": "4834",
@@ -107,7 +107,7 @@
    "h": "小麦",
    "p": "xiǎomài",
    "m": "gandum",
-   "ex": "北方人主要种小麦。 Běifāng rén zhǔyào zhòng xiǎomài. — Orang utara terutama menanam gandum."
+   "ex": "北方主要种小麦，南方主要种水稻。 Běifāng zhǔyào zhòng xiǎomài, nánfāng zhǔyào zhòng shuǐdào. — Di utara terutama ditanam gandum, di selatan padi."
   },
   {
    "id": "5066",
@@ -142,7 +142,7 @@
    "h": "严寒",
    "p": "yánhán",
    "m": "sangat dingin",
-   "ex": "北方的冬天非常严寒。 Běifāng de dōngtiān fēicháng yánhán. — Musim dingin di utara sangat dingin menusuk."
+   "ex": "动物们终于度过了严寒的冬天。 Dòngwùmen zhōngyú dùguòle yánhán de dōngtiān. — Hewan-hewan itu akhirnya melewati musim dingin yang membeku."
   },
   {
    "id": "5109",

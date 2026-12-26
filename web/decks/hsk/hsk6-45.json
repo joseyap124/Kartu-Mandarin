@@ -2,7 +2,7 @@
  "id": "hsk6-45",
  "title": "HSK 6 · Benda & Konsep Umum (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3692",
@@ -142,7 +142,7 @@
    "h": "方方面面",
    "p": "fāngfāngmiànmiàn",
    "m": "segala aspek",
-   "ex": "这个计划要考虑到方方面面。 Zhège jìhuà yào kǎolǜ dào fāngfāngmiànmiàn. — Rencana ini harus mempertimbangkan segala aspek."
+   "ex": "做计划要考虑到方方面面。 Zuò jìhuà yào kǎolǜ dào fāngfāngmiànmiàn. — Membuat rencana harus mempertimbangkan segala segi."
   },
   {
    "id": "3988",
@@ -233,7 +233,7 @@
    "h": "技艺",
    "p": "jìyì",
    "m": "keterampilan, keahlian",
-   "ex": "这位师傅的技艺很高。 Zhè wèi shīfu de jìyì hěn gāo. — Keahlian tukang ini sangat tinggi."
+   "ex": "这位老师傅技艺高超。 Zhè wèi lǎo shīfu jìyì gāochāo. — Keahlian ahli tua ini luar biasa."
   },
   {
    "id": "4271",
@@ -254,7 +254,7 @@
    "h": "街头",
    "p": "jiētóu",
    "m": "jalanan",
-   "ex": "街头有很多人在唱歌。 Jiētóu yǒu hěn duō rén zài chàng gē. — Di jalanan banyak orang bernyanyi."
+   "ex": "周末，街头常常有人唱歌。 Zhōumò, jiētóu chángcháng yǒu rén chàng gē. — Pada akhir pekan, sering ada orang bernyanyi di jalan."
   },
   {
    "id": "4308",
@@ -310,7 +310,7 @@
    "h": "类别",
    "p": "lèibié",
    "m": "kategori",
-   "ex": "这些书按类别放好。 Zhèxiē shū àn lèibié fànghǎo. — Taruh buku-buku ini sesuai kategorinya."
+   "ex": "请把这些书按类别放好。 Qǐng bǎ zhèxiē shū àn lèibié fànghǎo. — Tolong susun buku-buku ini menurut kategorinya."
   },
   {
    "id": "4450",

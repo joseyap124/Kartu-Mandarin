@@ -2,7 +2,7 @@
  "id": "hsk3-19",
  "title": "HSK 3 · Kata Tugas (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "519",
@@ -114,7 +114,7 @@
    "h": "而且",
    "p": "érqiě",
    "m": "lagi pula, dan juga",
-   "ex": "这家饭馆很便宜，而且很好吃。 Zhè jiā fànguǎn hěn piányi, érqiě hěn hǎochī. — Rumah makan ini murah, lagi pula enak."
+   "ex": "这家饭馆的菜很便宜，而且很好吃。 Zhè jiā fànguǎn de cài hěn piányi, érqiě hěn hǎochī. — Masakan di rumah makan ini murah, lagi pula enak."
   },
   {
    "id": "635",

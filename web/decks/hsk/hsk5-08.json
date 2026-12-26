@@ -2,14 +2,14 @@
  "id": "hsk5-08",
  "title": "HSK 5 · Rumah & Barang Sehari-hari (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2822",
    "h": "盆",
    "p": "pén",
    "m": "baskom, pot",
-   "ex": "窗台上有几盆花。 Chuāngtái shang yǒu jǐ pén huā. — Di ambang jendela ada beberapa pot bunga."
+   "ex": "朋友送了我一盆花。 Péngyou sòngle wǒ yì pén huā. — Teman memberiku satu pot bunga."
   },
   {
    "id": "2857",
@@ -177,7 +177,7 @@
    "h": "住房",
    "p": "zhùfáng",
    "m": "perumahan",
-   "ex": "大城市的住房很贵。 Dà chéngshì de zhùfáng hěn guì. — Perumahan di kota besar sangat mahal."
+   "ex": "大城市的住房比较紧张。 Dà chéngshì de zhùfáng bǐjiào jǐnzhāng. — Rumah di kota besar cukup sulit didapat."
   },
   {
    "id": "3560",

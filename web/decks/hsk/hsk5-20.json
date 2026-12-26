@@ -2,14 +2,14 @@
  "id": "hsk5-20",
  "title": "HSK 5 · Uang & Belanja (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2961",
    "h": "商业",
    "p": "shāngyè",
    "m": "perdagangan, bisnis",
-   "ex": "这条街是商业中心。 Zhè tiáo jiē shì shāngyè zhōngxīn. — Jalan ini adalah pusat perdagangan."
+   "ex": "这里是城市的商业中心。 Zhèlǐ shì chéngshì de shāngyè zhōngxīn. — Di sini pusat perdagangan kota."
   },
   {
    "id": "2966",
@@ -79,7 +79,7 @@
    "h": "消费者",
    "p": "xiāofèizhě",
    "m": "konsumen",
-   "ex": "商家应该保护消费者的权利。 Shāngjiā yīnggāi bǎohù xiāofèizhě de quánlì. — Penjual seharusnya melindungi hak konsumen."
+   "ex": "消费者可以在七天内退货。 Xiāofèizhě kěyǐ zài qī tiān nèi tuì huò. — Konsumen boleh mengembalikan barang dalam tujuh hari."
   },
   {
    "id": "3266",
@@ -170,7 +170,7 @@
    "h": "折扣",
    "p": "zhékòu",
    "m": "diskon, potongan harga",
-   "ex": "会员可以享受八折折扣。 Huìyuán kěyǐ xiǎngshòu bā zhé zhékòu. — Anggota bisa menikmati diskon dua puluh persen."
+   "ex": "这家店的衣服折扣很大。 Zhè jiā diàn de yīfu zhékòu hěn dà. — Diskon baju di toko ini besar."
   },
   {
    "id": "3493",
@@ -198,7 +198,7 @@
    "h": "租金",
    "p": "zūjīn",
    "m": "uang sewa",
-   "ex": "这套房子的租金很贵。 Zhè tào fángzi de zūjīn hěn guì. — Uang sewa rumah ini sangat mahal."
+   "ex": "这套房子的租金很高。 Zhè tào fángzi de zūjīn hěn gāo. — Harga sewa rumah ini tinggi."
   }
  ]
 }

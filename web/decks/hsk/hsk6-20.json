@@ -2,7 +2,7 @@
  "id": "hsk6-20",
  "title": "HSK 6 · Uang & Belanja (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "4351",
@@ -58,7 +58,7 @@
    "h": "贸易",
    "p": "màoyì",
    "m": "perdagangan",
-   "ex": "两国之间的贸易越来越多。 Liǎng guó zhījiān de màoyì yuè lái yuè duō. — Perdagangan antara kedua negara semakin banyak."
+   "ex": "两国之间的贸易发展得很快。 Liǎng guó zhījiān de màoyì fāzhǎn de hěn kuài. — Perdagangan antara kedua negara berkembang pesat."
   },
   {
    "id": "4509",
@@ -149,7 +149,7 @@
    "h": "投资",
    "p": "tóuzī",
    "m": "berinvestasi; investasi",
-   "ex": "他把钱投资在房地产上。 Tā bǎ qián tóuzī zài fángdìchǎn shang. — Dia menginvestasikan uangnya di properti."
+   "ex": "他投资房地产赚了不少钱。 Tā tóuzī fángdìchǎn zhuànle bù shǎo qián. — Dia untung cukup banyak dari investasi properti."
   },
   {
    "id": "4942",
@@ -212,7 +212,7 @@
    "h": "账单",
    "p": "zhàngdān",
    "m": "tagihan",
-   "ex": "这个月的电话账单很高。 Zhège yuè de diànhuà zhàngdān hěn gāo. — Tagihan telepon bulan ini sangat tinggi."
+   "ex": "我收到了这个月的信用卡账单。 Wǒ shōudàole zhège yuè de xìnyòngkǎ zhàngdān. — Aku sudah menerima tagihan kartu kredit bulan ini."
   },
   {
    "id": "5297",

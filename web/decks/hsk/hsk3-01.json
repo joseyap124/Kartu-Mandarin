@@ -2,7 +2,7 @@
  "id": "hsk3-01",
  "title": "HSK 3 · Orang & Keluarga",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "501",
@@ -114,7 +114,7 @@
    "h": "女人",
    "p": "nǚrén",
    "m": "perempuan, wanita",
-   "ex": "那个女人是我的老师。 Nàge nǚrén shì wǒ de lǎoshī. — Perempuan itu guruku."
+   "ex": "门口站着一个女人。 Ménkǒu zhànzhe yí ge nǚrén. — Ada seorang perempuan berdiri di depan pintu."
   },
   {
    "id": "788",
@@ -128,7 +128,7 @@
    "h": "叔叔",
    "p": "shūshu",
    "m": "paman (adik ayah), om",
-   "ex": "叔叔给了我一个礼物。 Shūshu gěile wǒ yí ge lǐwù. — Paman memberiku sebuah hadiah."
+   "ex": "叔叔送了我一个礼物。 Shūshu sòngle wǒ yí ge lǐwù. — Paman memberiku sebuah hadiah."
   },
   {
    "id": "859",

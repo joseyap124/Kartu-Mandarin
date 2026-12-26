@@ -2,7 +2,7 @@
  "id": "hsk3-02",
  "title": "HSK 3 · Tubuh & Kesehatan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "502",
@@ -16,7 +16,7 @@
    "h": "病人",
    "p": "bìngrén",
    "m": "pasien, orang sakit",
-   "ex": "医生正在看病人。 Yīshēng zhèngzài kàn bìngrén. — Dokter sedang memeriksa pasien."
+   "ex": "医生正在给病人看病。 Yīshēng zhèngzài gěi bìngrén kànbìng. — Dokter sedang memeriksa pasien."
   },
   {
    "id": "564",
@@ -93,7 +93,7 @@
    "h": "腿",
    "p": "tuǐ",
    "m": "kaki (tungkai)",
-   "ex": "我走了一天，腿很累。 Wǒ zǒule yì tiān, tuǐ hěn lèi. — Seharian jalan, kakiku pegal."
+   "ex": "我走了一天路，腿有点儿疼。 Wǒ zǒule yì tiān lù, tuǐ yǒudiǎnr téng. — Seharian aku berjalan, kakiku agak sakit."
   },
   {
    "id": "916",

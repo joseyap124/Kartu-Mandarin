@@ -2,7 +2,7 @@
  "id": "hsk6-35",
  "title": "HSK 6 · Berpikir & Berbicara (3/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "4806",
@@ -93,7 +93,7 @@
    "h": "向往",
    "p": "xiàngwǎng",
    "m": "mendambakan",
-   "ex": "我很向往大海边的生活。 Wǒ hěn xiàngwǎng dàhǎi biān de shēnghuó. — Aku sangat mendambakan kehidupan di tepi laut."
+   "ex": "我很向往海边的生活。 Wǒ hěn xiàngwǎng hǎibiān de shēnghuó. — Aku sangat mendambakan kehidupan di tepi pantai."
   },
   {
    "id": "5071",
@@ -247,7 +247,7 @@
    "h": "主张",
    "p": "zhǔzhāng",
    "m": "berpendapat, menganjurkan; pendapat",
-   "ex": "我主张大家一起讨论再决定。 Wǒ zhǔzhāng dàjiā yìqǐ tǎolùn zài juédìng. — Aku berpendapat kita diskusikan bersama dulu baru memutuskan."
+   "ex": "我主张大家讨论以后再决定。 Wǒ zhǔzhāng dàjiā tǎolùn yǐhòu zài juédìng. — Menurutku kita sebaiknya memutuskan setelah semua berdiskusi."
   },
   {
    "id": "5383",

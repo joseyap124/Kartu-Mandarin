@@ -2,7 +2,7 @@
  "id": "hsk5-29",
  "title": "HSK 5 · Berpikir & Berbicara (1/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2011",
@@ -30,14 +30,14 @@
    "h": "必要",
    "p": "bìyào",
    "m": "perlu, penting",
-   "ex": "没有必要担心。 Méiyǒu bìyào dānxīn. — Tidak perlu khawatir."
+   "ex": "没有必要为这点儿小事生气。 Méiyǒu bìyào wèi zhè diǎnr xiǎo shì shēngqì. — Tidak perlu marah karena masalah sekecil ini."
   },
   {
    "id": "2062",
    "h": "表达",
    "p": "biǎodá",
    "m": "mengungkapkan, menyatakan",
-   "ex": "我不知道怎么表达我的感谢。 Wǒ bù zhīdào zěnme biǎodá wǒ de gǎnxiè. — Aku tidak tahu bagaimana mengungkapkan terima kasihku."
+   "ex": "他不太会表达自己的感情。 Tā bú tài huì biǎodá zìjǐ de gǎnqíng. — Dia kurang pandai mengungkapkan perasaannya."
   },
   {
    "id": "2064",
@@ -58,7 +58,7 @@
    "h": "称",
    "p": "chēng",
    "m": "menyebut, menamai",
-   "ex": "大家都称他为“老王”。 Dàjiā dōu chēng tā wéi “Lǎo Wáng”. — Semua orang memanggilnya \"Lao Wang\"."
+   "ex": "中国人称黄河为“母亲河”。 Zhōngguórén chēng Huánghé wéi “Mǔqīn Hé”. — Orang Tiongkok menyebut Sungai Kuning \"Sungai Ibu\"."
   },
   {
    "id": "2134",
@@ -86,7 +86,7 @@
    "h": "传递",
    "p": "chuándì",
    "m": "menyampaikan, meneruskan",
-   "ex": "请把这个文件传递给经理。 Qǐng bǎ zhège wénjiàn chuándì gěi jīnglǐ. — Tolong teruskan dokumen ini kepada manajer."
+   "ex": "网络可以快速传递信息。 Wǎngluò kěyǐ kuàisù chuándì xìnxī. — Internet bisa menyampaikan informasi dengan cepat."
   },
   {
    "id": "2186",
@@ -142,7 +142,7 @@
    "h": "对比",
    "p": "duìbǐ",
    "m": "membandingkan; perbandingan",
-   "ex": "对比一下这两张照片。 Duìbǐ yíxià zhè liǎng zhāng zhàopiàn. — Bandingkan kedua foto ini."
+   "ex": "对比一下这两张照片，你就明白了。 Duìbǐ yíxià zhè liǎng zhāng zhàopiàn, nǐ jiù míngbai le. — Bandingkan kedua foto ini, kamu akan mengerti."
   },
   {
    "id": "2306",

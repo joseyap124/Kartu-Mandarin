@@ -2,7 +2,7 @@
  "id": "hsk6-06",
  "title": "HSK 6 · Makanan & Minuman",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 4,
+ "rev": 5,
  "cards": [
   {
    "id": "3659",
@@ -79,7 +79,7 @@
    "h": "酱",
    "p": "jiàng",
    "m": "saus, pasta; mengasinkan dengan kecap",
-   "ex": "吃饺子的时候要蘸点儿酱。 Chī jiǎozi de shíhou yào zhàn diǎnr jiàng. — Saat makan pangsit dicocol sedikit saus."
+   "ex": "吃北京烤鸭的时候要蘸点儿酱。 Chī Běijīng kǎoyā de shíhou yào zhàn diǎnr jiàng. — Bebek panggang Beijing dimakan dengan dicelup sedikit saus."
   },
   {
    "id": "4269",
@@ -100,7 +100,7 @@
    "h": "酒水",
    "p": "jiǔshuǐ",
    "m": "minuman (beralkohol dan lainnya)",
-   "ex": "饭钱不包括酒水。 Fànqián bù bāokuò jiǔshuǐ. — Harga makanan tidak termasuk minuman."
+   "ex": "这个价格不包括酒水。 Zhège jiàgé bù bāokuò jiǔshuǐ. — Harga ini belum termasuk minuman."
   },
   {
    "id": "4383",
@@ -128,7 +128,7 @@
    "h": "面粉",
    "p": "miànfěn",
    "m": "tepung terigu",
-   "ex": "做饺子要用面粉。 Zuò jiǎozi yào yòng miànfěn. — Membuat pangsit memakai tepung terigu."
+   "ex": "包饺子要用面粉。 Bāo jiǎozi yào yòng miànfěn. — Membuat pangsit perlu tepung terigu."
   },
   {
    "id": "4542",

@@ -2,7 +2,7 @@
  "id": "hsk5-31",
  "title": "HSK 5 · Berpikir & Berbicara (3/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3113",
@@ -30,7 +30,7 @@
    "h": "体会",
    "p": "tǐhuì",
    "m": "memahami lewat pengalaman; kesan",
-   "ex": "当了父母才能体会父母的辛苦。 Dāngle fùmǔ cái néng tǐhuì fùmǔ de xīnkǔ. — Setelah jadi orang tua baru bisa memahami jerih payah orang tua."
+   "ex": "自己当了父母，才能体会父母的辛苦。 Zìjǐ dāngle fùmǔ, cáinéng tǐhuì fùmǔ de xīnkǔ. — Setelah menjadi orang tua sendiri, barulah kita merasakan jerih payah orang tua."
   },
   {
    "id": "3160",
@@ -65,7 +65,7 @@
    "h": "需",
    "p": "xū",
    "m": "membutuhkan",
-   "ex": "这个工作需三个人完成。 Zhège gōngzuò xū sān ge rén wánchéng. — Pekerjaan ini membutuhkan tiga orang untuk diselesaikan."
+   "ex": "参观需提前一天预约。 Cānguān xū tíqián yì tiān yùyuē. — Kunjungan perlu dipesan satu hari sebelumnya."
   },
   {
    "id": "3304",

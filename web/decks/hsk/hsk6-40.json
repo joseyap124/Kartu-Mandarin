@@ -2,7 +2,7 @@
  "id": "hsk6-40",
  "title": "HSK 6 · Kata Kerja & Tindakan (5/6)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "4782",
@@ -261,14 +261,14 @@
    "h": "消除",
    "p": "xiāochú",
    "m": "menghilangkan",
-   "ex": "我们要消除误会。 Wǒmen yào xiāochú wùhuì. — Kita harus menghilangkan kesalahpahaman."
+   "ex": "我们应该好好谈谈，消除误会。 Wǒmen yīnggāi hǎohǎo tántan, xiāochú wùhuì. — Kita sebaiknya bicara baik-baik untuk menghilangkan kesalahpahaman."
   },
   {
    "id": "5049",
    "h": "消灭",
    "p": "xiāomiè",
    "m": "memusnahkan",
-   "ex": "我们要消灭蚊子。 Wǒmen yào xiāomiè wénzi. — Kita harus membasmi nyamuk."
+   "ex": "这种药可以消灭害虫。 Zhè zhǒng yào kěyǐ xiāomiè hàichóng. — Obat ini bisa membasmi hama."
   },
   {
    "id": "5055",

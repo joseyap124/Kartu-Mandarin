@@ -2,7 +2,7 @@
  "id": "hsk5-16",
  "title": "HSK 5 · Sekolah & Bahasa (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3058",
@@ -170,7 +170,7 @@
    "h": "中级",
    "p": "zhōngjí",
    "m": "tingkat menengah",
-   "ex": "我在上中级汉语课。 Wǒ zài shàng zhōngjí Hànyǔ kè. — Aku sedang ikut kelas bahasa Mandarin tingkat menengah."
+   "ex": "他的汉语已经达到了中级水平。 Tā de Hànyǔ yǐjīng dádàole zhōngjí shuǐpíng. — Bahasa Mandarinnya sudah mencapai tingkat menengah."
   },
   {
    "id": "3549",

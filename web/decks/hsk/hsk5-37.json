@@ -2,14 +2,14 @@
  "id": "hsk5-37",
  "title": "HSK 5 · Kata Kerja & Tindakan (6/6)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3317",
    "h": "寻找",
    "p": "xúnzhǎo",
    "m": "mencari",
-   "ex": "我们在寻找失踪的小狗。 Wǒmen zài xúnzhǎo shīzōng de xiǎo gǒu. — Kami sedang mencari anjing kecil yang hilang."
+   "ex": "警察正在寻找失踪的孩子。 Jǐngchá zhèngzài xúnzhǎo shīzōng de háizi. — Polisi sedang mencari anak yang hilang."
   },
   {
    "id": "3325",
@@ -135,7 +135,7 @@
    "h": "增进",
    "p": "zēngjìn",
    "m": "meningkatkan (hubungan, pemahaman)",
-   "ex": "这次活动增进了大家的了解。 Zhè cì huódòng zēngjìnle dàjiā de liǎojiě. — Kegiatan ini meningkatkan saling pengertian semua orang."
+   "ex": "这次活动增进了我们之间的了解。 Zhè cì huódòng zēngjìnle wǒmen zhījiān de liǎojiě. — Kegiatan ini membuat kami lebih saling memahami."
   },
   {
    "id": "3457",
@@ -156,7 +156,7 @@
    "h": "赠送",
    "p": "zèngsòng",
    "m": "memberi hadiah",
-   "ex": "买一送一，赠送一瓶饮料。 Mǎi yī sòng yī, zèngsòng yì píng yǐnliào. — Beli satu gratis satu, diberi hadiah sebotol minuman."
+   "ex": "现在买蛋糕，赠送一瓶饮料。 Xiànzài mǎi dàngāo, zèngsòng yì píng yǐnliào. — Beli kue sekarang, gratis sebotol minuman."
   },
   {
    "id": "3461",
@@ -184,7 +184,7 @@
    "h": "展现",
    "p": "zhǎnxiàn",
    "m": "menampakkan",
-   "ex": "这部电影展现了农村的美丽。 Zhè bù diànyǐng zhǎnxiànle nóngcūn de měilì. — Film ini menampakkan keindahan desa."
+   "ex": "这部电影展现了乡村的美丽风景。 Zhè bù diànyǐng zhǎnxiànle xiāngcūn de měilì fēngjǐng. — Film ini menampilkan pemandangan pedesaan yang indah."
   },
   {
    "id": "3468",
@@ -205,7 +205,7 @@
    "h": "针对",
    "p": "zhēnduì",
    "m": "ditujukan pada, menyasar",
-   "ex": "这本书是针对初学者写的。 Zhè běn shū shì zhēnduì chūxuézhě xiě de. — Buku ini ditulis untuk pemula."
+   "ex": "他的话不是针对你的。 Tā de huà bú shì zhēnduì nǐ de. — Kata-katanya bukan ditujukan kepadamu."
   },
   {
    "id": "3485",

@@ -2,7 +2,7 @@
  "id": "hsk6-29",
  "title": "HSK 6 · Teknologi & Media (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "4688",
@@ -142,14 +142,14 @@
    "h": "印",
    "p": "yìn",
    "m": "cap, bekas; mencetak",
-   "ex": "他在书上印了自己的名字。 Tā zài shū shang yìnle zìjǐ de míngzi. — Dia mencetak namanya sendiri di buku itu."
+   "ex": "书的封面上印着作者的名字。 Shū de fēngmiàn shang yìnzhe zuòzhě de míngzi. — Nama penulisnya tercetak di sampul buku."
   },
   {
    "id": "5236",
    "h": "运行",
    "p": "yùnxíng",
    "m": "beroperasi, berjalan (sistem); bergerak (orbit)",
-   "ex": "新地铁线下个月开始运行。 Xīn dìtiěxiàn xià ge yuè kāishǐ yùnxíng. — Jalur kereta bawah tanah baru mulai beroperasi bulan depan."
+   "ex": "这台机器已经运行了十年。 Zhè tái jīqì yǐjīng yùnxíngle shí nián. — Mesin ini sudah beroperasi selama sepuluh tahun."
   },
   {
    "id": "5257",

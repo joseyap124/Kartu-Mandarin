@@ -2,7 +2,7 @@
  "id": "hsk5-26",
  "title": "HSK 5 · Teknologi & Media (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2008",
@@ -44,7 +44,7 @@
    "h": "充电",
    "p": "chōngdiàn",
    "m": "mengisi daya, menge-charge",
-   "ex": "我的手机需要充电了。 Wǒ de shǒujī xūyào chōngdiàn le. — HP-ku perlu di-charge."
+   "ex": "我的手机该充电了。 Wǒ de shǒujī gāi chōngdiàn le. — Ponselku sudah waktunya diisi daya."
   },
   {
    "id": "2171",
@@ -219,7 +219,7 @@
    "h": "媒体",
    "p": "méitǐ",
    "m": "media",
-   "ex": "很多媒体报道了这件事。 Hěn duō méitǐ bàodàole zhè jiàn shì. — Banyak media memberitakan peristiwa ini."
+   "ex": "这件事引起了媒体的关注。 Zhè jiàn shì yǐnqǐle méitǐ de guānzhù. — Kejadian ini menarik perhatian media."
   }
  ]
 }

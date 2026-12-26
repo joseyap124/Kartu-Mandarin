@@ -2,7 +2,7 @@
  "id": "hsk5-07",
  "title": "HSK 5 · Rumah & Barang Sehari-hari (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2015",
@@ -51,7 +51,7 @@
    "h": "尺子",
    "p": "chǐzi",
    "m": "penggaris",
-   "ex": "借我用一下你的尺子。 Jiè wǒ yòng yíxià nǐ de chǐzi. — Pinjam penggarismu sebentar."
+   "ex": "你的尺子借我用一下。 Nǐ de chǐzi jiè wǒ yòng yíxià. — Pinjam penggarismu sebentar, ya."
   },
   {
    "id": "2188",
@@ -86,7 +86,7 @@
    "h": "电池",
    "p": "diànchí",
    "m": "baterai",
-   "ex": "手机电池没电了。 Shǒujī diànchí méi diàn le. — Baterai ponselnya habis."
+   "ex": "这块电池没电了，换一块吧。 Zhè kuài diànchí méi diàn le, huàn yí kuài ba. — Baterai ini sudah habis, ganti saja."
   },
   {
    "id": "2280",
@@ -107,14 +107,14 @@
    "h": "盖",
    "p": "gài",
    "m": "tutup; menutup; membangun",
-   "ex": "这里要盖一座新学校。 Zhèli yào gài yí zuò xīn xuéxiào. — Di sini akan dibangun sekolah baru."
+   "ex": "这里要盖一所新学校。 Zhèlǐ yào gài yì suǒ xīn xuéxiào. — Di sini akan dibangun sebuah sekolah baru."
   },
   {
    "id": "2410",
    "h": "工具",
    "p": "gōngjù",
    "m": "alat, perkakas",
-   "ex": "手机是很重要的工具。 Shǒujī shì hěn zhòngyào de gōngjù. — Ponsel adalah alat yang sangat penting."
+   "ex": "词典是学习外语的重要工具。 Cídiǎn shì xuéxí wàiyǔ de zhòngyào gōngjù. — Kamus adalah alat penting untuk belajar bahasa asing."
   },
   {
    "id": "2417",

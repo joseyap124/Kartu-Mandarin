@@ -2,7 +2,7 @@
  "id": "hsk6-02",
  "title": "HSK 6 · Orang & Keluarga",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3850",
@@ -121,7 +121,7 @@
    "h": "军人",
    "p": "jūnrén",
    "m": "tentara, anggota militer",
-   "ex": "他的爸爸是一名军人。 Tā de bàba shì yì míng jūnrén. — Ayahnya adalah seorang tentara."
+   "ex": "他爸爸是一名军人。 Tā bàba shì yì míng jūnrén. — Ayahnya seorang tentara."
   },
   {
    "id": "4414",
@@ -149,7 +149,7 @@
    "h": "亲密",
    "p": "qīnmì",
    "m": "akrab, intim",
-   "ex": "她们是亲密的朋友。 Tāmen shì qīnmì de péngyou. — Mereka adalah sahabat akrab."
+   "ex": "她们俩的关系很亲密。 Tāmen liǎ de guānxì hěn qīnmì. — Hubungan mereka berdua sangat akrab."
   },
   {
    "id": "4650",
@@ -163,7 +163,7 @@
    "h": "求婚",
    "p": "qiúhūn",
    "m": "melamar (menikah)",
-   "ex": "他在海边向女朋友求婚。 Tā zài hǎibiān xiàng nǚpéngyou qiúhūn. — Dia melamar pacarnya di tepi pantai."
+   "ex": "他在海边向女朋友求婚了。 Tā zài hǎibiān xiàng nǚpéngyou qiúhūn le. — Dia melamar pacarnya di tepi pantai."
   },
   {
    "id": "4676",
@@ -233,7 +233,7 @@
    "h": "未成年人",
    "p": "wèichéngniánrén",
    "m": "anak di bawah umur",
-   "ex": "商店不能卖酒给未成年人。 Shāngdiàn bù néng mài jiǔ gěi wèichéngniánrén. — Toko tidak boleh menjual minuman keras kepada anak di bawah umur."
+   "ex": "商店不能向未成年人卖酒。 Shāngdiàn bù néng xiàng wèichéngniánrén mài jiǔ. — Toko tidak boleh menjual minuman keras kepada anak di bawah umur."
   },
   {
    "id": "5003",
@@ -296,7 +296,7 @@
    "h": "自我",
    "p": "zìwǒ",
    "m": "diri sendiri",
-   "ex": "他是一个很会自我批评的人。 Tā shì yí ge hěn huì zìwǒ pīpíng de rén. — Dia orang yang pandai mengkritik diri sendiri."
+   "ex": "请先做一下自我介绍。 Qǐng xiān zuò yíxià zìwǒ jièshào. — Silakan perkenalkan diri dulu."
   },
   {
    "id": "5398",

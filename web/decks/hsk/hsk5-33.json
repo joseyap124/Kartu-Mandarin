@@ -2,7 +2,7 @@
  "id": "hsk5-33",
  "title": "HSK 5 · Kata Kerja & Tindakan (2/6)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2249",
@@ -65,7 +65,7 @@
    "h": "丢失",
    "p": "diūshī",
    "m": "hilang, kehilangan",
-   "ex": "我的钱包丢失了。 Wǒ de qiánbāo diūshī le. — Dompetku hilang."
+   "ex": "行李丢失后，请马上联系航空公司。 Xíngli diūshī hòu, qǐng mǎshàng liánxì hángkōng gōngsī. — Kalau bagasi hilang, segera hubungi maskapai."
   },
   {
    "id": "2291",
@@ -149,7 +149,7 @@
    "h": "防",
    "p": "fáng",
    "m": "mencegah, menjaga dari",
-   "ex": "多喝水可以防感冒。 Duō hē shuǐ kěyǐ fáng gǎnmào. — Banyak minum air bisa mencegah flu."
+   "ex": "出门戴帽子可以防晒。 Chūmén dài màozi kěyǐ fángshài. — Memakai topi saat keluar bisa melindungi dari sinar matahari."
   },
   {
    "id": "2342",
@@ -205,7 +205,7 @@
    "h": "分享",
    "p": "fēnxiǎng",
    "m": "berbagi",
-   "ex": "谢谢你和我们分享你的经验。 Xièxie nǐ hé wǒmen fēnxiǎng nǐ de jīngyàn. — Terima kasih sudah berbagi pengalamanmu dengan kami."
+   "ex": "谢谢你跟我们分享经验。 Xièxie nǐ gēn wǒmen fēnxiǎng jīngyàn. — Terima kasih sudah berbagi pengalaman dengan kami."
   },
   {
    "id": "2366",
@@ -268,7 +268,7 @@
    "h": "更换",
    "p": "gēnghuàn",
    "m": "mengganti",
-   "ex": "我想更换一个房间。 Wǒ xiǎng gēnghuàn yí ge fángjiān. — Aku ingin mengganti kamar."
+   "ex": "机器太旧了，需要更换零件。 Jīqì tài jiù le, xūyào gēnghuàn língjiàn. — Mesinnya sudah terlalu tua, suku cadangnya perlu diganti."
   },
   {
    "id": "2418",
@@ -310,7 +310,7 @@
    "h": "关闭",
    "p": "guānbì",
    "m": "menutup",
-   "ex": "商店晚上十点关闭。 Shāngdiàn wǎnshang shí diǎn guānbì. — Toko tutup jam sepuluh malam."
+   "ex": "因为大雾，机场暂时关闭了。 Yīnwèi dà wù, jīchǎng zànshí guānbì le. — Karena kabut tebal, bandara ditutup sementara."
   },
   {
    "id": "2448",
@@ -331,7 +331,7 @@
    "h": "含",
    "p": "hán",
    "m": "mengandung; mengulum",
-   "ex": "这种水果含很多维生素。 Zhè zhǒng shuǐguǒ hán hěn duō wéishēngsù. — Buah ini mengandung banyak vitamin."
+   "ex": "这种饮料不含糖。 Zhè zhǒng yǐnliào bù hán táng. — Minuman ini tidak mengandung gula."
   }
  ]
 }

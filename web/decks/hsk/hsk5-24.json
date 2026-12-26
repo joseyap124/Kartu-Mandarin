@@ -2,7 +2,7 @@
  "id": "hsk5-24",
  "title": "HSK 5 · Hobi, Olahraga & Seni (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2046",
@@ -72,14 +72,14 @@
    "h": "歌曲",
    "p": "gēqǔ",
    "m": "lagu",
-   "ex": "这是一首很老的歌曲。 Zhè shì yì shǒu hěn lǎo de gēqǔ. — Ini adalah lagu yang sangat lama."
+   "ex": "这首歌曲在年轻人中很流行。 Zhè shǒu gēqǔ zài niánqīngrén zhōng hěn liúxíng. — Lagu ini populer di kalangan anak muda."
   },
   {
    "id": "2423",
    "h": "鼓",
    "p": "gǔ",
    "m": "gendang; menabuh; menggembung",
-   "ex": "老师鼓励我继续努力。 Lǎoshī gǔlì wǒ jìxù nǔlì. — Guru menyemangatiku untuk terus berusaha."
+   "ex": "他从小就会打鼓。 Tā cóngxiǎo jiù huì dǎ gǔ. — Dia sudah bisa menabuh gendang sejak kecil."
   },
   {
    "id": "2435",
@@ -100,7 +100,7 @@
    "h": "合影",
    "p": "héyǐng",
    "m": "berfoto bersama; foto bersama",
-   "ex": "毕业那天我们一起合影。 Bìyè nà tiān wǒmen yìqǐ héyǐng. — Pada hari kelulusan kami berfoto bersama."
+   "ex": "这是我们毕业时的合影。 Zhè shì wǒmen bìyè shí de héyǐng. — Ini foto bersama kami saat lulus."
   },
   {
    "id": "2499",

@@ -2,7 +2,7 @@
  "id": "hsk5-45",
  "title": "HSK 5 · Kata Tugas (3/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 4,
+ "rev": 5,
  "cards": [
   {
    "id": "3082",
@@ -93,7 +93,7 @@
    "h": "要不",
    "p": "yàobù",
    "m": "kalau tidak; bagaimana kalau",
-   "ex": "快走吧，要不就迟到了。 Kuài zǒu ba, yàobù jiù chídào le. — Cepat jalan, kalau tidak nanti terlambat."
+   "ex": "咱们打车去吧，要不就来不及了。 Zánmen dǎchē qù ba, yàobù jiù láibují le. — Ayo kita naik taksi, kalau tidak nanti tidak keburu."
   },
   {
    "id": "3339",
@@ -163,7 +163,7 @@
    "h": "由此",
    "p": "yóu cǐ",
    "m": "dari sini, dengan demikian",
-   "ex": "他天天迟到，由此可见他不重视工作。 Tā tiāntiān chídào, yóucǐ kějiàn tā bú zhòngshì gōngzuò. — Dia setiap hari terlambat, dari sini terlihat dia tidak menghargai pekerjaan."
+   "ex": "票很快就卖完了，由此可见这部电影很受欢迎。 Piào hěn kuài jiù màiwán le, yóucǐ kějiàn zhè bù diànyǐng hěn shòu huānyíng. — Tiketnya cepat habis, dari sini terlihat film ini sangat digemari."
   },
   {
    "id": "3444",
@@ -205,7 +205,7 @@
    "h": "至",
    "p": "zhì",
    "m": "sampai, hingga",
-   "ex": "展览从五月一日至十日。 Zhǎnlǎn cóng wǔ yuè yī rì zhì shí rì. — Pameran berlangsung dari tanggal satu sampai sepuluh Mei."
+   "ex": "展览时间为五月一日至十日。 Zhǎnlǎn shíjiān wéi wǔ yuè yī rì zhì shí rì. — Pameran berlangsung dari tanggal 1 sampai 10 Mei."
   },
   {
    "id": "3514",
@@ -240,14 +240,14 @@
    "h": "总共",
    "p": "zǒnggòng",
    "m": "seluruhnya",
-   "ex": "我们班总共有三十个学生。 Wǒmen bān zǒnggòng yǒu sānshí ge xuésheng. — Kelas kami seluruhnya ada tiga puluh siswa."
+   "ex": "这次旅行总共花了三千块。 Zhè cì lǚxíng zǒnggòng huāle sānqiān kuài. — Perjalanan ini seluruhnya menghabiskan tiga ribu yuan."
   },
   {
    "id": "3586",
    "h": "总之",
    "p": "zǒngzhī",
    "m": "pendek kata, singkatnya",
-   "ex": "总之，我们要努力学习。 Zǒngzhī, wǒmen yào nǔlì xuéxí. — Pendek kata, kita harus belajar dengan giat."
+   "ex": "总之，安全最重要。 Zǒngzhī, ānquán zuì zhòngyào. — Singkatnya, keselamatan yang paling penting."
   },
   {
    "id": "3588",

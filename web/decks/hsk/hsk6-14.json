@@ -2,7 +2,7 @@
  "id": "hsk6-14",
  "title": "HSK 6 · Transportasi & Perjalanan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 4,
+ "rev": 5,
  "cards": [
   {
    "id": "3738",
@@ -44,7 +44,7 @@
    "h": "穿过",
    "p": "chuānguò",
    "m": "melewati, menembus",
-   "ex": "我们穿过一片树林。 Wǒmen chuānguò yí piàn shùlín. — Kami melewati sebuah hutan."
+   "ex": "我们穿过一片树林，来到了河边。 Wǒmen chuānguò yí piàn shùlín, láidàole hébiān. — Kami melewati sebuah hutan dan tiba di tepi sungai."
   },
   {
    "id": "3808",
@@ -135,7 +135,7 @@
    "h": "后退",
    "p": "hòutuì",
    "m": "mundur",
-   "ex": "请大家往后退一步。 Qǐng dàjiā wǎng hòu tuì yí bù. — Mohon semua mundur selangkah."
+   "ex": "请大家后退一步。 Qǐng dàjiā hòutuì yí bù. — Semuanya tolong mundur selangkah."
   },
   {
    "id": "4202",
@@ -219,7 +219,7 @@
    "h": "民宿",
    "p": "mínsù",
    "m": "homestay, penginapan rumahan",
-   "ex": "我们在村里住了一家民宿。 Wǒmen zài cūn li zhùle yì jiā mínsù. — Kami menginap di sebuah homestay di desa."
+   "ex": "我们住在村里的一家民宿。 Wǒmen zhù zài cūn li de yì jiā mínsù. — Kami menginap di sebuah homestay di desa."
   },
   {
    "id": "4528",
@@ -296,7 +296,7 @@
    "h": "逃跑",
    "p": "táopǎo",
    "m": "kabur, melarikan diri",
-   "ex": "看到警察，他转身逃跑了。 Kàndào jǐngchá, tā zhuǎnshēn táopǎo le. — Melihat polisi, dia berbalik dan kabur."
+   "ex": "看到警察，他立刻逃跑了。 Kàndào jǐngchá, tā lìkè táopǎo le. — Begitu melihat polisi, dia langsung kabur."
   },
   {
    "id": "4903",

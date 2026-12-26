@@ -2,7 +2,7 @@
  "id": "hsk4-25",
  "title": "HSK 4 · Kata Sifat & Keadaan (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1598",
@@ -65,14 +65,14 @@
    "h": "顺利",
    "p": "shùnlì",
    "m": "lancar",
-   "ex": "祝你一路顺利！ Zhù nǐ yílù shùnlì! — Semoga perjalananmu lancar!"
+   "ex": "祝你一切顺利！ Zhù nǐ yíqiè shùnlì! — Semoga semuanya lancar!"
   },
   {
    "id": "1709",
    "h": "随便",
    "p": "suíbiàn",
    "m": "terserah; santai, sembarangan",
-   "ex": "你想吃什么？随便。 Nǐ xiǎng chī shénme? Suíbiàn. — Kamu mau makan apa? Terserah."
+   "ex": "“你想吃什么？”“随便。” “Nǐ xiǎng chī shénme?” “Suíbiàn.” — \"Kamu mau makan apa?\" \"Terserah.\""
   },
   {
    "id": "1713",

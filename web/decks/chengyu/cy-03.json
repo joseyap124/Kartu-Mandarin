@@ -2,7 +2,7 @@
  "id": "cy-03",
  "title": "Chengyu · Salam & pergaulan",
  "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
- "rev": 2,
+ "rev": 3,
  "cards": [
   {
    "id": "1",
@@ -65,7 +65,7 @@
    "h": "同甘共苦",
    "p": "tónggān-gòngkǔ",
    "m": "senasib sepenanggungan (harfiah: bersama merasakan manis dan pahit)",
-   "ex": "他们夫妻同甘共苦二十年。 Tāmen fūqī tónggān-gòngkǔ èrshí nián. — Suami istri itu sudah dua puluh tahun senasib sepenanggungan."
+   "ex": "他们夫妻同甘共苦，一起走过了二十年。 Tāmen fūqī tónggān-gòngkǔ, yìqǐ zǒuguòle èrshí nián. — Pasangan suami istri itu telah melalui dua puluh tahun bersama dalam suka dan duka."
   },
   {
    "id": "10",

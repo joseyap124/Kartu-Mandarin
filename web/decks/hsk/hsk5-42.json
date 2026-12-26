@@ -2,7 +2,7 @@
  "id": "hsk5-42",
  "title": "HSK 5 · Benda & Konsep Umum (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2783",
@@ -44,7 +44,7 @@
    "h": "情景",
    "p": "qíngjǐng",
    "m": "situasi, pemandangan",
-   "ex": "我还记得第一次见面的情景。 Wǒ hái jìde dì yī cì jiànmiàn de qíngjǐng. — Aku masih ingat suasana saat pertama kali bertemu."
+   "ex": "我还记得我们第一次见面的情景。 Wǒ hái jìde wǒmen dì yī cì jiànmiàn de qíngjǐng. — Aku masih ingat suasana saat kita pertama kali bertemu."
   },
   {
    "id": "2895",
@@ -58,7 +58,7 @@
    "h": "人力",
    "p": "rénlì",
    "m": "tenaga manusia",
-   "ex": "机器代替了很多人力。 Jīqì dàitìle hěn duō rénlì. — Mesin menggantikan banyak tenaga manusia."
+   "ex": "这项工作需要大量的人力。 Zhè xiàng gōngzuò xūyào dàliàng de rénlì. — Pekerjaan ini butuh banyak tenaga kerja."
   },
   {
    "id": "2943",
@@ -100,7 +100,7 @@
    "h": "特色",
    "p": "tèsè",
    "m": "ciri khas",
-   "ex": "这个城市很有特色。 Zhège chéngshì hěn yǒu tèsè. — Kota ini sangat khas."
+   "ex": "这家饭馆的菜很有特色。 Zhè jiā fànguǎn de cài hěn yǒu tèsè. — Masakan rumah makan ini punya ciri khas."
   },
   {
    "id": "3111",
@@ -149,7 +149,7 @@
    "h": "响声",
    "p": "xiǎngshēng",
    "m": "suara, bunyi",
-   "ex": "外面传来一声很大的响声。 Wàimiàn chuánlái yì shēng hěn dà de xiǎngshēng. — Dari luar terdengar bunyi yang sangat keras."
+   "ex": "外面传来了很大的响声。 Wàimiàn chuánláile hěn dà de xiǎngshēng. — Dari luar terdengar bunyi yang keras."
   },
   {
    "id": "3291",
@@ -219,7 +219,7 @@
    "h": "有害",
    "p": "yǒu hài",
    "m": "berbahaya, merugikan",
-   "ex": "抽烟对身体有害。 Chōuyān duì shēntǐ yǒu hài. — Merokok berbahaya bagi tubuh."
+   "ex": "旧电池是有害垃圾，不能乱扔。 Jiù diànchí shì yǒuhài lājī, bù néng luàn rēng. — Baterai bekas adalah sampah berbahaya, tidak boleh dibuang sembarangan."
   },
   {
    "id": "3430",

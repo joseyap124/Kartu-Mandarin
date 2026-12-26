@@ -2,7 +2,7 @@
  "id": "hsk4-24",
  "title": "HSK 4 · Kata Sifat & Keadaan (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1013",
@@ -58,7 +58,7 @@
    "h": "大量",
    "p": "dàliàng",
    "m": "sejumlah besar, banyak",
-   "ex": "这里有大量的水果。 Zhèlǐ yǒu dàliàng de shuǐguǒ. — Di sini ada banyak sekali buah."
+   "ex": "网上有大量的学习资料。 Wǎngshang yǒu dàliàng de xuéxí zīliào. — Di internet ada banyak sekali materi belajar."
   },
   {
    "id": "1149",
@@ -72,7 +72,7 @@
    "h": "多样",
    "p": "duōyàng",
    "m": "beragam",
-   "ex": "中国的饮食文化很多样。 Zhōngguó de yǐnshí wénhuà hěn duōyàng. — Budaya kuliner Tiongkok sangat beragam."
+   "ex": "中国的饮食文化丰富多样。 Zhōngguó de yǐnshí wénhuà fēngfù duōyàng. — Budaya kuliner Tiongkok kaya dan beragam."
   },
   {
    "id": "1204",
@@ -135,7 +135,7 @@
    "h": "空",
    "p": "kōng",
    "m": "kosong",
-   "ex": "瓶子是空的。 Píngzi shì kōng de. — Botolnya kosong."
+   "ex": "箱子是空的，里面什么都没有。 Xiāngzi shì kōng de, lǐmiàn shénme dōu méiyǒu. — Kopernya kosong, tidak ada apa-apa di dalamnya."
   },
   {
    "id": "1441",
@@ -149,7 +149,7 @@
    "h": "快速",
    "p": "kuàisù",
    "m": "cepat",
-   "ex": "这座城市快速发展。 Zhè zuò chéngshì kuàisù fāzhǎn. — Kota ini berkembang dengan cepat."
+   "ex": "这座城市正在快速发展。 Zhè zuò chéngshì zhèngzài kuàisù fāzhǎn. — Kota ini sedang berkembang dengan cepat."
   },
   {
    "id": "1446",
@@ -247,7 +247,7 @@
    "h": "强",
    "p": "qiáng",
    "m": "kuat",
-   "ex": "他的身体很强。 Tā de shēntǐ hěn qiáng. — Badannya kuat."
+   "ex": "这个队很强，我们不一定能赢。 Zhège duì hěn qiáng, wǒmen bù yídìng néng yíng. — Tim ini kuat, kita belum tentu bisa menang."
   },
   {
    "id": "1582",

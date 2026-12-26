@@ -2,7 +2,7 @@
  "id": "hsk3-04",
  "title": "HSK 3 · Rumah & Barang Sehari-hari",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "509",
@@ -58,7 +58,7 @@
    "h": "短裤",
    "p": "duǎnkù",
    "m": "celana pendek",
-   "ex": "天太热了，我穿短裤。 Tiān tài rè le, wǒ chuān duǎnkù. — Cuacanya panas sekali, aku pakai celana pendek."
+   "ex": "天太热了，我想穿短裤。 Tiān tài rè le, wǒ xiǎng chuān duǎnkù. — Cuacanya panas sekali, aku mau pakai celana pendek."
   },
   {
    "id": "623",

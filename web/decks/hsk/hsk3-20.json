@@ -2,7 +2,7 @@
  "id": "hsk3-20",
  "title": "HSK 3 · Kata Tugas (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "819",
@@ -114,7 +114,7 @@
    "h": "一直",
    "p": "yìzhí",
    "m": "terus-menerus, selalu",
-   "ex": "雨一直下了一天。 Yǔ yìzhí xiàle yì tiān. — Hujan turun terus seharian."
+   "ex": "昨天一直在下雨。 Zuótiān yìzhí zài xià yǔ. — Kemarin hujan turun terus."
   },
   {
    "id": "939",
@@ -226,7 +226,7 @@
    "h": "总",
    "p": "zǒng",
    "m": "selalu",
-   "ex": "他总迟到。 Tā zǒng chídào. — Dia selalu terlambat."
+   "ex": "他上班总迟到。 Tā shàngbān zǒng chídào. — Dia selalu terlambat masuk kerja."
   },
   {
    "id": "994",

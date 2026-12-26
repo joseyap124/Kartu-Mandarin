@@ -2,7 +2,7 @@
  "id": "hsk4-10",
  "title": "HSK 4 · Sekolah & Bahasa",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1017",
@@ -93,7 +93,7 @@
    "h": "分数",
    "p": "fēnshù",
    "m": "nilai, skor",
-   "ex": "这次考试的分数很高。 Zhè cì kǎoshì de fēnshù hěn gāo. — Nilai ujian kali ini tinggi."
+   "ex": "他这次考试的分数很高。 Tā zhè cì kǎoshì de fēnshù hěn gāo. — Nilai ujiannya kali ini tinggi."
   },
   {
    "id": "1237",
@@ -317,7 +317,7 @@
    "h": "知识",
    "p": "zhīshi",
    "m": "pengetahuan",
-   "ex": "读书可以增加知识。 Dú shū kěyǐ zēngjiā zhīshi. — Membaca bisa menambah pengetahuan."
+   "ex": "读书可以增长知识。 Dúshū kěyǐ zēngzhǎng zhīshi. — Membaca bisa menambah pengetahuan."
   },
   {
    "id": "1969",

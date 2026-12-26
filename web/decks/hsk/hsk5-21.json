@@ -2,7 +2,7 @@
  "id": "hsk5-21",
  "title": "HSK 5 · Alam, Cuaca & Hewan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2034",
@@ -79,7 +79,7 @@
    "h": "河流",
    "p": "héliú",
    "m": "sungai",
-   "ex": "这条河流很长。 Zhè tiáo héliú hěn cháng. — Sungai ini sangat panjang."
+   "ex": "这个地区有很多河流。 Zhège dìqū yǒu hěn duō héliú. — Di daerah ini ada banyak sungai."
   },
   {
    "id": "2484",
@@ -205,7 +205,7 @@
    "h": "升温",
    "p": "shēngwēn",
    "m": "suhu naik",
-   "ex": "明天开始升温了。 Míngtiān kāishǐ shēngwēn le. — Mulai besok suhu naik."
+   "ex": "这几天升温很快，不用穿大衣了。 Zhè jǐ tiān shēngwēn hěn kuài, búyòng chuān dàyī le. — Beberapa hari ini suhu naik cepat, tidak perlu pakai mantel lagi."
   },
   {
    "id": "2997",
@@ -268,7 +268,7 @@
    "h": "尾巴",
    "p": "wěiba",
    "m": "ekor",
-   "ex": "小狗高兴地摇尾巴。 Xiǎo gǒu gāoxìng de yáo wěiba. — Anjing kecil itu mengibaskan ekornya dengan gembira."
+   "ex": "小狗高兴地摇着尾巴。 Xiǎo gǒu gāoxìng de yáozhe wěiba. — Anjing kecil itu mengibaskan ekornya dengan gembira."
   },
   {
    "id": "3199",
@@ -303,7 +303,7 @@
    "h": "种子",
    "p": "zhǒngzi",
    "m": "benih, biji",
-   "ex": "春天农民们开始播种子。 Chūntiān nóngmínmen kāishǐ bō zhǒngzi. — Di musim semi para petani mulai menabur benih."
+   "ex": "我在花盆里种下了几颗种子。 Wǒ zài huāpén li zhòngxiàle jǐ kē zhǒngzi. — Aku menanam beberapa butir biji di pot bunga."
   },
   {
    "id": "3534",

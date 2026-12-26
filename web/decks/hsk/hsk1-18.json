@@ -2,7 +2,7 @@
  "id": "hsk1-18",
  "title": "HSK 1 · Kata Tugas (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "150",
@@ -72,7 +72,7 @@
    "h": "她们",
    "p": "tāmen",
    "m": "mereka (perempuan)",
-   "ex": "她们是我的女同学。 Tāmen shì wǒ de nǚ tóngxué. — Mereka teman sekelasku yang perempuan."
+   "ex": "她们都是大学生。 Tāmen dōu shì dàxuéshēng. — Mereka semua mahasiswi."
   },
   {
    "id": "206",

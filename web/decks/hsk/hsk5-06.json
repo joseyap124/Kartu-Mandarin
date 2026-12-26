@@ -2,7 +2,7 @@
  "id": "hsk5-06",
  "title": "HSK 5 · Makanan & Minuman",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2029",
@@ -51,7 +51,7 @@
    "h": "大米",
    "p": "dàmǐ",
    "m": "beras",
-   "ex": "南方人喜欢吃大米。 Nánfāng rén xǐhuan chī dàmǐ. — Orang selatan suka makan nasi."
+   "ex": "南方人平时主要吃大米。 Nánfāng rén píngshí zhǔyào chī dàmǐ. — Makanan pokok orang selatan sehari-hari adalah beras."
   },
   {
    "id": "2276",
@@ -65,7 +65,7 @@
    "h": "豆腐",
    "p": "dòufu",
    "m": "tahu (makanan)",
-   "ex": "我很喜欢吃豆腐。 Wǒ hěn xǐhuan chī dòufu. — Aku sangat suka makan tahu."
+   "ex": "妈妈做的豆腐汤很好喝。 Māma zuò de dòufu tāng hěn hǎohē. — Sup tahu buatan Ibu enak sekali."
   },
   {
    "id": "2294",
@@ -79,7 +79,7 @@
    "h": "番茄",
    "p": "fānqié",
    "m": "tomat",
-   "ex": "我会做番茄炒鸡蛋。 Wǒ huì zuò fānqié chǎo jīdàn. — Aku bisa membuat tumis tomat telur."
+   "ex": "我会做番茄炒蛋。 Wǒ huì zuò fānqié chǎo dàn. — Aku bisa membuat tumis telur tomat."
   },
   {
    "id": "2462",
@@ -93,7 +93,7 @@
    "h": "含量",
    "p": "hánliàng",
    "m": "kadar",
-   "ex": "这种饮料的糖含量很高。 Zhè zhǒng yǐnliào de táng hánliàng hěn gāo. — Kadar gula minuman ini sangat tinggi."
+   "ex": "这种水果的维生素含量很高。 Zhè zhǒng shuǐguǒ de wéishēngsù hánliàng hěn gāo. — Kandungan vitamin buah ini tinggi."
   },
   {
    "id": "2476",
@@ -163,7 +163,7 @@
    "h": "美味",
    "p": "měiwèi",
    "m": "makanan lezat",
-   "ex": "桌上摆满了美味。 Zhuō shang bǎimǎnle měiwèi. — Meja penuh dengan makanan lezat."
+   "ex": "桌上摆满了各种美味。 Zhuō shang bǎimǎnle gèzhǒng měiwèi. — Meja penuh dengan berbagai hidangan lezat."
   },
   {
    "id": "2800",
@@ -212,7 +212,7 @@
    "h": "桃",
    "p": "táo",
    "m": "persik",
-   "ex": "这些桃又大又甜。 Zhèxiē táo yòu dà yòu tián. — Buah persik ini besar dan manis."
+   "ex": "我买了几个桃，你尝尝。 Wǒ mǎile jǐ ge táo, nǐ chángchang. — Aku beli beberapa buah persik, coba cicipi."
   },
   {
    "id": "3127",
@@ -268,7 +268,7 @@
    "h": "油条",
    "p": "yóutiáo",
    "m": "cakwe",
-   "ex": "早饭我吃了油条和豆浆。 Zǎofàn wǒ chīle yóutiáo hé dòujiāng. — Sarapanku cakwe dan susu kedelai."
+   "ex": "早上我吃了两根油条，喝了一碗豆浆。 Zǎoshang wǒ chīle liǎng gēn yóutiáo, hēle yì wǎn dòujiāng. — Tadi pagi aku makan dua batang cakwe dan minum semangkuk susu kedelai."
   },
   {
    "id": "3426",
@@ -282,7 +282,7 @@
    "h": "炸",
    "p": "zhá",
    "m": "menggoreng",
-   "ex": "妈妈在厨房炸鸡。 Māma zài chúfáng zhá jī. — Ibu sedang menggoreng ayam di dapur."
+   "ex": "妈妈在厨房炸鸡腿。 Māma zài chúfáng zhá jītuǐ. — Ibu sedang menggoreng paha ayam di dapur."
   },
   {
    "id": "3540",

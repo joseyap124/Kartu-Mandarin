@@ -2,7 +2,7 @@
  "id": "hsk6-30",
  "title": "HSK 6 · Masyarakat & Pemerintah (1/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3626",
@@ -44,7 +44,7 @@
    "h": "部队",
    "p": "bùduì",
    "m": "pasukan, tentara",
-   "ex": "部队来帮助灾区的人们。 Bùduì lái bāngzhù zāiqū de rénmen. — Pasukan datang membantu orang-orang di daerah bencana."
+   "ex": "地震发生后，部队很快赶到了灾区。 Dìzhèn fāshēng hòu, bùduì hěn kuài gǎndàole zāiqū. — Setelah gempa terjadi, pasukan segera tiba di daerah bencana."
   },
   {
    "id": "3742",
@@ -72,7 +72,7 @@
    "h": "打仗",
    "p": "dǎzhàng",
    "m": "berperang",
-   "ex": "爷爷年轻时去前线打仗。 Yéye niánqīng shí qù qiánxiàn dǎzhàng. — Waktu muda kakek pergi berperang di garis depan."
+   "ex": "爷爷年轻的时候在前线打仗，受过重伤。 Yéye niánqīng de shíhou zài qiánxiàn dǎzhàng, shòuguo zhòngshāng. — Waktu muda, kakek berperang di garis depan dan pernah terluka parah."
   },
   {
    "id": "3844",

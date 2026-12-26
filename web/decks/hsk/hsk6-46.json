@@ -2,7 +2,7 @@
  "id": "hsk6-46",
  "title": "HSK 6 · Benda & Konsep Umum (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "4623",
@@ -58,7 +58,7 @@
    "h": "渠道",
    "p": "qúdào",
    "m": "saluran, jalur",
-   "ex": "我们通过正规渠道买的票。 Wǒmen tōngguò zhèngguī qúdào mǎi de piào. — Kami membeli tiket melalui jalur resmi."
+   "ex": "我们的票是通过正规渠道买的。 Wǒmen de piào shì tōngguò zhèngguī qúdào mǎi de. — Tiket kami dibeli lewat saluran resmi."
   },
   {
    "id": "4683",
@@ -135,7 +135,7 @@
    "h": "物体",
    "p": "wùtǐ",
    "m": "benda, objek",
-   "ex": "这个物体从高处掉了下来。 Zhège wùtǐ cóng gāochù diàole xiàlai. — Benda ini jatuh dari tempat tinggi."
+   "ex": "一个奇怪的物体从天上掉了下来。 Yí ge qíguài de wùtǐ cóng tiān shang diàole xiàlai. — Sebuah benda aneh jatuh dari langit."
   },
   {
    "id": "5010",
@@ -184,7 +184,7 @@
    "h": "要素",
    "p": "yàosù",
    "m": "unsur, elemen",
-   "ex": "时间是成功的要素之一。 Shíjiān shì chénggōng de yàosù zhī yī. — Waktu adalah salah satu unsur keberhasilan."
+   "ex": "坚持是成功的要素之一。 Jiānchí shì chénggōng de yàosù zhī yī. — Kegigihan adalah salah satu unsur kesuksesan."
   },
   {
    "id": "5135",

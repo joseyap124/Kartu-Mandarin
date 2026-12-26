@@ -2,7 +2,7 @@
  "id": "hsk6-19",
  "title": "HSK 6 · Uang & Belanja (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3605",
@@ -212,7 +212,7 @@
    "h": "基金",
    "p": "jījīn",
    "m": "dana (yayasan), reksa dana",
-   "ex": "他把钱投在了基金里。 Tā bǎ qián tóu zàile jījīn li. — Dia menanamkan uangnya di reksa dana."
+   "ex": "他每个月都买一点儿基金。 Tā měi ge yuè dōu mǎi yìdiǎnr jījīn. — Setiap bulan dia membeli sedikit reksa dana."
   },
   {
    "id": "4300",

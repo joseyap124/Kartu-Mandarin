@@ -2,7 +2,7 @@
  "id": "hsk1-16",
  "title": "HSK 1 · Kata Sifat & Keadaan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "25",
@@ -65,7 +65,7 @@
    "h": "漂亮",
    "p": "piàoliang",
    "m": "cantik, indah",
-   "ex": "你的女儿真漂亮！ Nǐ de nǚ’ér zhēn piàoliang! — Putrimu cantik sekali!"
+   "ex": "你女儿真漂亮！ Nǐ nǚ’ér zhēn piàoliang! — Putrimu cantik sekali!"
   },
   {
    "id": "180",

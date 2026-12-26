@@ -2,7 +2,7 @@
  "id": "hsk1-07",
  "title": "HSK 1 · Angka, Ukuran & Kata Satuan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2",
@@ -121,7 +121,7 @@
    "h": "岁",
    "p": "suì",
    "m": "tahun (umur)",
-   "ex": "你今年多大？我二十岁。 Nǐ jīnnián duō dà? Wǒ èrshí suì. — Umurmu berapa tahun ini? Dua puluh tahun."
+   "ex": "“你今年多大？”“我二十岁。” “Nǐ jīnnián duō dà?” “Wǒ èrshí suì.” — \"Umurmu berapa tahun ini?\" \"Dua puluh tahun.\""
   },
   {
    "id": "223",

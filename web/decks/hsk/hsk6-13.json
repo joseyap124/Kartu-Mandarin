@@ -2,7 +2,7 @@
  "id": "hsk6-13",
  "title": "HSK 6 · Tempat & Arah",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3637",
@@ -163,7 +163,7 @@
    "h": "建筑物",
    "p": "jiànzhùwù",
    "m": "bangunan",
-   "ex": "这是城市里最高的建筑物。 Zhè shì chéngshì li zuì gāo de jiànzhùwù. — Ini adalah bangunan tertinggi di kota."
+   "ex": "这是全市最高的建筑物。 Zhè shì quán shì zuì gāo de jiànzhùwù. — Ini bangunan tertinggi di seluruh kota."
   },
   {
    "id": "4276",
@@ -261,7 +261,7 @@
    "h": "镇",
    "p": "zhèn",
    "m": "menekan, menenangkan; kota kecil",
-   "ex": "把西瓜放在冰箱里镇一下。 Bǎ xīguā fàng zài bīngxiāng li zhèn yíxià. — Taruh semangka di kulkas supaya dingin."
+   "ex": "我的家乡是一个小镇。 Wǒ de jiāxiāng shì yí ge xiǎozhèn. — Kampung halaman saya sebuah kota kecil."
   },
   {
    "id": "5326",

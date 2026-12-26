@@ -2,7 +2,7 @@
  "id": "hsk6-47",
  "title": "HSK 6 · Kata Tugas (1/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3606",
@@ -177,7 +177,7 @@
    "h": "顿时",
    "p": "dùnshí",
    "m": "seketika",
-   "ex": "听到这个消息，她顿时哭了。 Tīngdào zhège xiāoxi, tā dùnshí kū le. — Mendengar kabar ini, dia seketika menangis."
+   "ex": "听到这个消息，大家顿时安静了下来。 Tīngdào zhège xiāoxi, dàjiā dùnshí ānjìngle xiàlai. — Mendengar kabar itu, semua orang seketika terdiam."
   },
   {
    "id": "3937",
@@ -198,7 +198,7 @@
    "h": "飞速",
    "p": "fēisù",
    "m": "sangat cepat",
-   "ex": "中国经济飞速发展。 Zhōngguó jīngjì fēisù fāzhǎn. — Ekonomi Tiongkok berkembang sangat cepat."
+   "ex": "这些年，中国经济飞速发展。 Zhèxiē nián, Zhōngguó jīngjì fēisù fāzhǎn. — Beberapa tahun ini ekonomi Tiongkok berkembang pesat."
   },
   {
    "id": "4013",

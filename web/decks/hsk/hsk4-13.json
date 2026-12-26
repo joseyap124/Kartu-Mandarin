@@ -2,7 +2,7 @@
  "id": "hsk4-13",
  "title": "HSK 4 · Alam, Cuaca & Hewan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1130",
@@ -44,7 +44,7 @@
    "h": "海洋",
    "p": "hǎiyáng",
    "m": "laut, samudra",
-   "ex": "海洋里有很多动物。 Hǎiyáng li yǒu hěn duō dòngwù. — Di laut ada banyak binatang."
+   "ex": "海洋里生活着很多动物。 Hǎiyáng li shēnghuózhe hěn duō dòngwù. — Banyak hewan hidup di lautan."
   },
   {
    "id": "1286",
@@ -177,7 +177,7 @@
    "h": "土",
    "p": "tǔ",
    "m": "tanah",
-   "ex": "下雨以后，地上都是土。 Xià yǔ yǐhòu, dì shang dōu shì tǔ. — Setelah hujan, tanah di mana-mana."
+   "ex": "他在外面玩了一天，衣服上都是土。 Tā zài wàimiàn wánle yì tiān, yīfu shang dōu shì tǔ. — Dia bermain seharian di luar, bajunya penuh tanah."
   },
   {
    "id": "1775",
@@ -226,7 +226,7 @@
    "h": "叶子",
    "p": "yèzi",
    "m": "daun",
-   "ex": "秋天叶子变黄了。 Qiūtiān yèzi biàn huáng le. — Musim gugur daun menjadi kuning."
+   "ex": "秋天到了，叶子变黄了。 Qiūtiān dàole, yèzi biàn huáng le. — Musim gugur tiba, daun-daun menguning."
   },
   {
    "id": "1911",

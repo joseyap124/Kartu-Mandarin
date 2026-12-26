@@ -2,14 +2,14 @@
  "id": "hsk3-05",
  "title": "HSK 3 · Waktu",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "513",
    "h": "半天",
    "p": "bàntiān",
    "m": "setengah hari, lama sekali",
-   "ex": "我等了你半天了。 Wǒ děngle nǐ bàntiān le. — Aku sudah lama sekali menunggumu."
+   "ex": "我等你半天了。 Wǒ děng nǐ bàntiān le. — Aku sudah lama sekali menunggumu."
   },
   {
    "id": "542",

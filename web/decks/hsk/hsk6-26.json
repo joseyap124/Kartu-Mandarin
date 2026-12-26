@@ -2,7 +2,7 @@
  "id": "hsk6-26",
  "title": "HSK 6 · Hobi, Olahraga & Seni (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "3619",
@@ -100,7 +100,7 @@
    "h": "放飞",
    "p": "fàngfēi",
    "m": "menerbangkan, melepas (layang-layang, burung)",
-   "ex": "孩子们在公园里放飞风筝。 Háizimen zài gōngyuán li fàngfēi fēngzheng. — Anak-anak menerbangkan layang-layang di taman."
+   "ex": "周末去海边放飞一下心情吧。 Zhōumò qù hǎibiān fàngfēi yíxià xīnqíng ba. — Akhir pekan ayo ke pantai untuk melepas penat."
   },
   {
    "id": "4014",
@@ -198,7 +198,7 @@
    "h": "镜头",
    "p": "jìngtóu",
    "m": "lensa kamera; adegan, shot",
-   "ex": "这部电影有很多美丽的镜头。 Zhè bù diànyǐng yǒu hěn duō měilì de jìngtóu. — Film ini punya banyak adegan yang indah."
+   "ex": "电影里有一个镜头让我很感动。 Diànyǐng li yǒu yí ge jìngtóu ràng wǒ hěn gǎndòng. — Ada satu adegan dalam film itu yang membuatku terharu."
   },
   {
    "id": "4347",

@@ -2,7 +2,7 @@
  "id": "hsk3-07",
  "title": "HSK 3 · Tempat & Arah",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "517",
@@ -128,7 +128,7 @@
    "h": "南",
    "p": "nán",
    "m": "selatan",
-   "ex": "这个城市在中国的南边。 Zhège chéngshì zài Zhōngguó de nánbian. — Kota ini ada di sebelah selatan Tiongkok."
+   "ex": "超市在学校的南边。 Chāoshì zài xuéxiào de nánbian. — Supermarketnya ada di sebelah selatan sekolah."
   },
   {
    "id": "776",
@@ -184,7 +184,7 @@
    "h": "西",
    "p": "xī",
    "m": "barat",
-   "ex": "太阳从西边下去了。 Tàiyáng cóng xībian xiàqu le. — Matahari terbenam di barat."
+   "ex": "太阳从西边下山了。 Tàiyáng cóng xībian xià shān le. — Matahari terbenam di barat."
   },
   {
    "id": "881",
@@ -226,7 +226,7 @@
    "h": "中",
    "p": "zhōng",
    "m": "tengah, dalam",
-   "ex": "在学习中我认识了很多朋友。 Zài xuéxí zhōng wǒ rènshile hěn duō péngyou. — Selama belajar aku mengenal banyak teman."
+   "ex": "他在工作中学到了很多东西。 Tā zài gōngzuò zhōng xuédàole hěn duō dōngxi. — Dia belajar banyak hal dalam pekerjaannya."
   },
   {
    "id": "982",

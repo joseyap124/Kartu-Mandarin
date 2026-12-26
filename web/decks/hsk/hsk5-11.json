@@ -2,7 +2,7 @@
  "id": "hsk5-11",
  "title": "HSK 5 · Angka, Ukuran & Kata Satuan (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2047",
@@ -65,7 +65,7 @@
    "h": "程度",
    "p": "chéngdù",
    "m": "tingkat, taraf",
-   "ex": "他的汉语已经达到了很高的程度。 Tā de Hànyǔ yǐjīng dádàole hěn gāo de chéngdù. — Bahasa Mandarinnya sudah mencapai tingkat yang tinggi."
+   "ex": "他文化程度不高，但是很有经验。 Tā wénhuà chéngdù bù gāo, dànshì hěn yǒu jīngyàn. — Pendidikannya tidak tinggi, tetapi dia sangat berpengalaman."
   },
   {
    "id": "2225",
@@ -114,7 +114,7 @@
    "h": "根",
    "p": "gēn",
    "m": "akar; (kata satuan untuk benda panjang tipis: batang)",
-   "ex": "请给我一根筷子。 Qǐng gěi wǒ yì gēn kuàizi. — Tolong beri aku sebatang sumpit."
+   "ex": "早上我只吃了一根香蕉。 Zǎoshang wǒ zhǐ chīle yì gēn xiāngjiāo. — Tadi pagi aku hanya makan sebuah pisang."
   },
   {
    "id": "2444",
@@ -149,7 +149,7 @@
    "h": "级",
    "p": "jí",
    "m": "tingkat; (kata satuan untuk anak tangga)",
-   "ex": "你今年上几年级？ Nǐ jīnnián shàng jǐ niánjí? — Tahun ini kamu kelas berapa?"
+   "ex": "他去年通过了汉语四级考试。 Tā qùnián tōngguòle Hànyǔ sì jí kǎoshì. — Tahun lalu dia lulus ujian bahasa Mandarin tingkat empat."
   },
   {
    "id": "2527",
@@ -163,14 +163,14 @@
    "h": "计算",
    "p": "jìsuàn",
    "m": "menghitung",
-   "ex": "请计算一下一共多少钱。 Qǐng jìsuàn yíxià yígòng duōshao qián. — Tolong hitung totalnya berapa."
+   "ex": "电脑的计算速度非常快。 Diànnǎo de jìsuàn sùdù fēicháng kuài. — Kecepatan hitung komputer sangat tinggi."
   },
   {
    "id": "2560",
    "h": "架",
    "p": "jià",
    "m": "rak, kerangka; menopang; (kata satuan untuk pesawat, piano)",
-   "ex": "书架上放满了书。 Shūjià shang fàngmǎnle shū. — Rak buku penuh dengan buku."
+   "ex": "一架飞机从头上飞过。 Yí jià fēijī cóng tóu shang fēiguò. — Sebuah pesawat terbang melintas di atas kepala."
   },
   {
    "id": "2605",

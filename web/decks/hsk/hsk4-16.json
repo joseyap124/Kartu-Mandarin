@@ -2,14 +2,14 @@
  "id": "hsk4-16",
  "title": "HSK 4 · Hobi, Olahraga & Seni",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1063",
    "h": "参赛",
    "p": "cānsài",
    "m": "ikut pertandingan",
-   "ex": "这次比赛有一百人参赛。 Zhè cì bǐsài yǒu yìbǎi rén cānsài. — Lomba kali ini diikuti seratus orang."
+   "ex": "这次有一百多名运动员参赛。 Zhè cì yǒu yìbǎi duō míng yùndòngyuán cānsài. — Kali ini lebih dari seratus atlet ikut bertanding."
   },
   {
    "id": "1127",

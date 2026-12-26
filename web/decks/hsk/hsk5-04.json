@@ -2,7 +2,7 @@
  "id": "hsk5-04",
  "title": "HSK 5 · Tubuh & Kesehatan (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2010",
@@ -23,7 +23,7 @@
    "h": "表情",
    "p": "biǎoqíng",
    "m": "ekspresi wajah",
-   "ex": "看他的表情，他好像不太高兴。 Kàn tā de biǎoqíng, tā hǎoxiàng bú tài gāoxìng. — Dilihat dari ekspresinya, sepertinya dia kurang senang."
+   "ex": "看他的表情，好像不太高兴。 Kàn tā de biǎoqíng, hǎoxiàng bú tài gāoxìng. — Dilihat dari raut wajahnya, sepertinya dia kurang senang."
   },
   {
    "id": "2068",
@@ -44,14 +44,14 @@
    "h": "大脑",
    "p": "dànǎo",
    "m": "otak",
-   "ex": "多用大脑，少玩手机。 Duō yòng dànǎo, shǎo wán shǒujī. — Lebih banyak gunakan otak, kurangi main ponsel."
+   "ex": "睡觉的时候，大脑也在工作。 Shuìjiào de shíhou, dànǎo yě zài gōngzuò. — Saat kita tidur pun otak tetap bekerja."
   },
   {
    "id": "2266",
    "h": "低头",
    "p": "dītóu",
    "m": "menundukkan kepala",
-   "ex": "他不好意思地低头了。 Tā bù hǎoyìsi de dītóu le. — Dia menundukkan kepala karena malu."
+   "ex": "他正低头看手机，没看见我。 Tā zhèng dītóu kàn shǒujī, méi kànjiàn wǒ. — Dia sedang menunduk melihat ponselnya, jadi tidak melihatku."
   },
   {
    "id": "2429",
@@ -72,7 +72,7 @@
    "h": "汗水",
    "p": "hànshuǐ",
    "m": "keringat",
-   "ex": "成功需要汗水。 Chénggōng xūyào hànshuǐ. — Kesuksesan butuh keringat."
+   "ex": "他刚跑完步，满脸都是汗水。 Tā gāng pǎo wán bù, mǎn liǎn dōu shì hànshuǐ. — Dia baru selesai lari, wajahnya penuh keringat."
   },
   {
    "id": "2471",
@@ -107,7 +107,7 @@
    "h": "肌肉",
    "p": "jīròu",
    "m": "otot",
-   "ex": "他每天锻炼肌肉。 Tā měi tiān duànliàn jīròu. — Dia melatih ototnya setiap hari."
+   "ex": "他经常健身，身上都是肌肉。 Tā jīngcháng jiànshēn, shēn shang dōu shì jīròu. — Dia sering berolahraga di gym, badannya penuh otot."
   },
   {
    "id": "2528",
@@ -156,7 +156,7 @@
    "h": "泪",
    "p": "lèi",
    "m": "air mata",
-   "ex": "她流下了眼泪。 Tā liúxiàle yǎnlèi. — Dia meneteskan air mata."
+   "ex": "说着说着，她的泪就流下来了。 Shuōzhe shuōzhe, tā de lèi jiù liú xiàlai le. — Sambil bercerita, air matanya pun menetes."
   },
   {
    "id": "2694",

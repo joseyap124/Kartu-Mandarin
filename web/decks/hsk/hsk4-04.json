@@ -2,7 +2,7 @@
  "id": "hsk4-04",
  "title": "HSK 4 · Makanan & Minuman",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1009",
@@ -16,7 +16,7 @@
    "h": "饼干",
    "p": "bǐnggān",
    "m": "biskuit",
-   "ex": "我饿了，吃块饼干吧。 Wǒ è le, chī kuài bǐnggān ba. — Aku lapar, makan biskuit saja."
+   "ex": "饿了就先吃块饼干吧。 È le jiù xiān chī kuài bǐnggān ba. — Kalau lapar, makan biskuit dulu saja."
   },
   {
    "id": "1064",
@@ -30,7 +30,7 @@
    "h": "茶叶",
    "p": "cháyè",
    "m": "daun teh",
-   "ex": "这是今年的新茶叶。 Zhè shì jīnnián de xīn cháyè. — Ini daun teh baru tahun ini."
+   "ex": "我给爸爸买了一盒茶叶。 Wǒ gěi bàba mǎile yì hé cháyè. — Aku membelikan Ayah sekotak daun teh."
   },
   {
    "id": "1093",
@@ -72,7 +72,7 @@
    "h": "烤",
    "p": "kǎo",
    "m": "memanggang",
-   "ex": "我们晚上烤肉吧。 Wǒmen wǎnshang kǎo ròu ba. — Malam ini ayo kita bakar daging."
+   "ex": "晚上我们烤肉吃吧。 Wǎnshang wǒmen kǎo ròu chī ba. — Nanti malam kita makan daging panggang, yuk."
   },
   {
    "id": "1442",
@@ -86,7 +86,7 @@
    "h": "辣",
    "p": "là",
    "m": "pedas",
-   "ex": "你能吃辣的吗？ Nǐ néng chī là de ma? — Kamu bisa makan pedas?"
+   "ex": "你能吃辣吗？ Nǐ néng chī là ma? — Kamu bisa makan pedas?"
   },
   {
    "id": "1479",
@@ -233,7 +233,7 @@
    "h": "鲜",
    "p": "xiān",
    "m": "segar",
-   "ex": "这里的海鲜很鲜。 Zhèlǐ de hǎixiān hěn xiān. — Makanan laut di sini sangat segar."
+   "ex": "这碗鱼汤真鲜！ Zhè wǎn yú tāng zhēn xiān! — Sup ikan ini gurih sekali!"
   },
   {
    "id": "1796",

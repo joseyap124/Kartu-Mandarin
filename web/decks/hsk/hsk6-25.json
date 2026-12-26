@@ -2,14 +2,14 @@
  "id": "hsk6-25",
  "title": "HSK 6 · Perasaan & Sifat (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "4369",
    "h": "看得起",
    "p": "kàndeqǐ",
    "m": "menghargai, memandang tinggi",
-   "ex": "你看得起我，我很高兴。 Nǐ kàndeqǐ wǒ, wǒ hěn gāoxìng. — Aku senang kamu menghargaiku."
+   "ex": "谢谢你看得起我。 Xièxie nǐ kàndeqǐ wǒ. — Terima kasih sudah menghargaiku."
   },
   {
    "id": "4384",
@@ -23,7 +23,7 @@
    "h": "恐惧",
    "p": "kǒngjù",
    "m": "takut, ngeri",
-   "ex": "他对黑暗有一种恐惧。 Tā duì hēi’àn yǒu yì zhǒng kǒngjù. — Dia punya rasa takut terhadap kegelapan."
+   "ex": "他对黑暗充满了恐惧。 Tā duì hēi’àn chōngmǎnle kǒngjù. — Dia sangat takut pada kegelapan."
   },
   {
    "id": "4424",

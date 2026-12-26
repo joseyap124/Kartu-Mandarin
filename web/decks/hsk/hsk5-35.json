@@ -2,7 +2,7 @@
  "id": "hsk5-35",
  "title": "HSK 5 · Kata Kerja & Tindakan (4/6)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2737",
@@ -233,7 +233,7 @@
    "h": "生存",
    "p": "shēngcún",
    "m": "bertahan hidup",
-   "ex": "动物要学会在自然中生存。 Dòngwù yào xuéhuì zài zìrán zhōng shēngcún. — Hewan harus belajar bertahan hidup di alam."
+   "ex": "没有水，人类就无法生存。 Méiyǒu shuǐ, rénlèi jiù wúfǎ shēngcún. — Tanpa air, manusia tidak bisa bertahan hidup."
   },
   {
    "id": "2992",
@@ -296,7 +296,7 @@
    "h": "属于",
    "p": "shǔyú",
    "m": "termasuk, milik",
-   "ex": "这本书属于图书馆。 Zhè běn shū shǔyú túshūguǎn. — Buku ini milik perpustakaan."
+   "ex": "他属于那种不爱说话的人。 Tā shǔyú nà zhǒng bú ài shuōhuà de rén. — Dia termasuk orang yang tidak suka banyak bicara."
   },
   {
    "id": "3069",
@@ -331,7 +331,7 @@
    "h": "损害",
    "p": "sǔnhài",
    "m": "merusak, merugikan",
-   "ex": "抽烟会损害健康。 Chōuyān huì sǔnhài jiànkāng. — Merokok bisa merusak kesehatan."
+   "ex": "长时间看手机会损害视力。 Cháng shíjiān kàn shǒujī huì sǔnhài shìlì. — Terlalu lama melihat ponsel bisa merusak penglihatan."
   }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "hsk4-05",
  "title": "HSK 4 · Rumah & Barang Sehari-hari",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1021",
@@ -79,7 +79,7 @@
    "h": "镜子",
    "p": "jìngzi",
    "m": "cermin",
-   "ex": "她在镜子前看了很久。 Tā zài jìngzi qián kànle hěn jiǔ. — Dia lama sekali bercermin."
+   "ex": "她在镜子前站了很久。 Tā zài jìngzi qián zhànle hěn jiǔ. — Dia berdiri lama di depan cermin."
   },
   {
    "id": "1434",

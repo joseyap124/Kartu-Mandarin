@@ -2,7 +2,7 @@
  "id": "hsk5-03",
  "title": "HSK 5 · Orang & Keluarga (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2816",
@@ -51,7 +51,7 @@
    "h": "全体",
    "p": "quántǐ",
    "m": "seluruh (anggota)",
-   "ex": "全体同学都参加了。 Quántǐ tóngxué dōu cānjiā le. — Seluruh siswa ikut serta."
+   "ex": "全体同学都参加了这次活动。 Quántǐ tóngxué dōu cānjiāle zhè cì huódòng. — Seluruh siswa ikut dalam kegiatan ini."
   },
   {
    "id": "2910",
@@ -79,7 +79,7 @@
    "h": "人群",
    "p": "rénqún",
    "m": "kerumunan orang",
-   "ex": "他消失在人群中。 Tā xiāoshī zài rénqún zhōng. — Dia menghilang di tengah kerumunan."
+   "ex": "他很快消失在人群中。 Tā hěn kuài xiāoshī zài rénqún zhōng. — Dia segera menghilang di tengah kerumunan."
   },
   {
    "id": "2927",
@@ -93,21 +93,21 @@
    "h": "熟人",
    "p": "shúrén",
    "m": "kenalan",
-   "ex": "在这里我没有一个熟人。 Zài zhèli wǒ méiyǒu yí ge shúrén. — Di sini aku tidak punya seorang kenalan pun."
+   "ex": "我在这里一个熟人也没有。 Wǒ zài zhèlǐ yí ge shúrén yě méiyǒu. — Di sini aku tidak punya kenalan seorang pun."
   },
   {
    "id": "3070",
    "h": "双方",
    "p": "shuāngfāng",
    "m": "kedua belah pihak",
-   "ex": "双方都很满意这个结果。 Shuāngfāng dōu hěn mǎnyì zhège jiéguǒ. — Kedua belah pihak puas dengan hasil ini."
+   "ex": "双方对这个结果都很满意。 Shuāngfāng duì zhège jiéguǒ dōu hěn mǎnyì. — Kedua pihak puas dengan hasil ini."
   },
   {
    "id": "3078",
    "h": "私人",
    "p": "sīrén",
    "m": "pribadi, swasta",
-   "ex": "这是我的私人问题。 Zhè shì wǒ de sīrén wèntí. — Ini masalah pribadiku."
+   "ex": "这是我的私人问题，我不想回答。 Zhè shì wǒ de sīrén wèntí, wǒ bù xiǎng huídá. — Ini urusan pribadiku, aku tidak mau menjawabnya."
   },
   {
    "id": "3100",
@@ -170,7 +170,7 @@
    "h": "新人",
    "p": "xīnrén",
    "m": "orang baru, pendatang baru",
-   "ex": "他是公司的新人，还不太熟悉。 Tā shì gōngsī de xīnrén, hái bú tài shúxī. — Dia orang baru di perusahaan, belum terlalu terbiasa."
+   "ex": "他是公司的新人，对工作还不太熟悉。 Tā shì gōngsī de xīnrén, duì gōngzuò hái bú tài shúxi. — Dia orang baru di perusahaan, belum begitu paham pekerjaannya."
   },
   {
    "id": "3353",
@@ -184,7 +184,7 @@
    "h": "拥抱",
    "p": "yōngbào",
    "m": "berpelukan, memeluk",
-   "ex": "见到妈妈，她高兴地拥抱了她。 Jiàndào māma, tā gāoxìng de yōngbàole tā. — Melihat ibunya, dia memeluknya dengan gembira."
+   "ex": "一见面，她们就高兴地拥抱在一起。 Yí jiànmiàn, tāmen jiù gāoxìng de yōngbào zài yìqǐ. — Begitu bertemu, mereka langsung berpelukan dengan gembira."
   },
   {
    "id": "3544",
@@ -205,7 +205,7 @@
    "h": "自身",
    "p": "zìshēn",
    "m": "diri sendiri",
-   "ex": "要先找自身的原因。 Yào xiān zhǎo zìshēn de yuányīn. — Harus mencari penyebab dari diri sendiri dulu."
+   "ex": "出了问题，要先找自身的原因。 Chūle wèntí, yào xiān zhǎo zìshēn de yuányīn. — Kalau ada masalah, cari dulu penyebabnya pada diri sendiri."
   }
  ]
 }

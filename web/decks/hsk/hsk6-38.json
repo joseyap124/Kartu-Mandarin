@@ -2,7 +2,7 @@
  "id": "hsk6-38",
  "title": "HSK 6 · Kata Kerja & Tindakan (3/6)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 4,
+ "rev": 5,
  "cards": [
   {
    "id": "4203",
@@ -93,7 +93,7 @@
    "h": "减弱",
    "p": "jiǎnruò",
    "m": "melemah",
-   "ex": "台风的力量正在减弱。 Táifēng de lìliàng zhèngzài jiǎnruò. — Kekuatan topan sedang melemah."
+   "ex": "台风正在逐渐减弱。 Táifēng zhèngzài zhújiàn jiǎnruò. — Topan itu berangsur-angsur melemah."
   },
   {
    "id": "4256",
@@ -296,7 +296,7 @@
    "h": "轮",
    "p": "lún",
    "m": "roda; bergiliran; putaran (ronde)",
-   "ex": "下一个轮到你了。 Xià yí ge lúndào nǐ le. — Berikutnya giliranmu."
+   "ex": "下一个就轮到你了。 Xià yí ge jiù lúndào nǐ le. — Berikutnya giliranmu."
   },
   {
    "id": "4477",
@@ -338,7 +338,7 @@
    "h": "弥补",
    "p": "míbǔ",
    "m": "menutupi (kekurangan), menebus",
-   "ex": "我想弥补我的错误。 Wǒ xiǎng míbǔ wǒ de cuòwù. — Aku ingin menebus kesalahanku."
+   "ex": "他想弥补自己犯下的错误。 Tā xiǎng míbǔ zìjǐ fànxià de cuòwù. — Dia ingin menebus kesalahan yang diperbuatnya."
   },
   {
    "id": "4507",

@@ -2,7 +2,7 @@
  "id": "hsk1-05",
  "title": "HSK 1 · Rumah & Barang Sehari-hari",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "9",
@@ -23,7 +23,7 @@
    "h": "东西",
    "p": "dōngxi",
    "m": "barang, benda",
-   "ex": "你买什么东西？ Nǐ mǎi shénme dōngxi? — Kamu beli barang apa?"
+   "ex": "你想买什么东西？ Nǐ xiǎng mǎi shénme dōngxi? — Kamu mau beli barang apa?"
   },
   {
    "id": "52",

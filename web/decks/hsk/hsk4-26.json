@@ -2,7 +2,7 @@
  "id": "hsk4-26",
  "title": "HSK 4 · Benda & Konsep Umum",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1033",
@@ -149,7 +149,7 @@
    "h": "特点",
    "p": "tèdiǎn",
    "m": "ciri khas",
-   "ex": "这种水果的特点是很甜。 Zhè zhǒng shuǐguǒ de tèdiǎn shì hěn tián. — Ciri khas buah ini adalah rasanya manis."
+   "ex": "这种水果的特点是又大又甜。 Zhè zhǒng shuǐguǒ de tèdiǎn shì yòu dà yòu tián. — Ciri khas buah ini adalah besar dan manis."
   },
   {
    "id": "1736",
@@ -177,7 +177,7 @@
    "h": "样子",
    "p": "yàngzi",
    "m": "rupa, penampilan",
-   "ex": "你看他高兴的样子。 Nǐ kàn tā gāoxìng de yàngzi. — Lihatlah betapa senangnya dia."
+   "ex": "你看他那高兴的样子！ Nǐ kàn tā nà gāoxìng de yàngzi! — Lihat betapa senangnya dia!"
   },
   {
    "id": "1873",
@@ -212,7 +212,7 @@
    "h": "作用",
    "p": "zuòyòng",
    "m": "fungsi, peran",
-   "ex": "运动对身体有很大的作用。 Yùndòng duì shēntǐ yǒu hěn dà de zuòyòng. — Olahraga sangat berperan bagi tubuh."
+   "ex": "这种药对感冒没什么作用。 Zhè zhǒng yào duì gǎnmào méi shénme zuòyòng. — Obat ini tidak banyak gunanya untuk flu."
   }
  ]
 }

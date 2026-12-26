@@ -2,14 +2,14 @@
  "id": "hsk3-11",
  "title": "HSK 3 · Uang & Belanja",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "704",
    "h": "角",
    "p": "jiǎo",
    "m": "jiao (sepersepuluh yuan)",
-   "ex": "一块等于十角。 Yí kuài děngyú shí jiǎo. — Satu yuan sama dengan sepuluh jiao."
+   "ex": "一元等于十角。 Yì yuán děngyú shí jiǎo. — Satu yuan sama dengan sepuluh jiao."
   },
   {
    "id": "725",

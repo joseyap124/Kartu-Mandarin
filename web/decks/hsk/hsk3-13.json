@@ -2,7 +2,7 @@
  "id": "hsk3-13",
  "title": "HSK 3 · Perasaan & Sifat",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "504",
@@ -51,7 +51,7 @@
    "h": "害怕",
    "p": "hàipà",
    "m": "takut",
-   "ex": "你害怕狗吗？ Nǐ hàipà gǒu ma? — Kamu takut anjing?"
+   "ex": "晚上一个人在家，我有点儿害怕。 Wǎnshang yí ge rén zài jiā, wǒ yǒudiǎnr hàipà. — Malam-malam sendirian di rumah, aku agak takut."
   },
   {
    "id": "691",

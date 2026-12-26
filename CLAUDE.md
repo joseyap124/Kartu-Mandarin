@@ -48,6 +48,19 @@ Saat memperbaiki arti, naikkan `rev` set tersebut (di berkasnya dan di `index.js
 Set ini bukan bab: judulnya tanpa nomor (`HSK 1 · Orang & Keluarga`), dan id serta isi setnya tidak pernah diubah, sebab
 progres kartu dan versi aplikasi yang lama bergantung padanya. Bab di Belajar per bab mengambil katanya dari beberapa set.
 
+### Kalimat contoh kartu
+
+Bentuk `ex` selalu `汉字句子。 Pinyin. — Arti.`; `examplesOf()` memotongnya menjadi kata menurut spasi pinyinnya, jadi satu
+kata pinyin = satu ubin di latihan. Kalimatnya harus kalimat yang benar-benar akan ditulis penutur asli, bukan terjemahan
+dari bahasa Indonesia, dan memuat kata kartunya. Baca dulu hanya Mandarinnya, baru cocokkan pinyin dan artinya.
+Ejaan pinyinnya:
+
+- Perubahan nada ditulis (`bú shì`, `yí ge`, `yìqǐ`), nada netral tanpa tanda, dan apostrof sebelum suku kata a/e/o
+  (`xiāoshòu’é`, `cóng’ér`).
+- 了, 着, 过 menempel pada kata kerja (`mǎile yì hé`, `zhànzhe`, `chīguo`); 了 di akhir bagian kalimat terpisah (`dào le`).
+- 得/地/的 terpisah (`de`); kata tempat terpisah dan netral (`zhuōzi shang`, `jiā li`); `měi tiān`, `dì yī`, `hěn duō` dua kata.
+- Dua kalimat berkutip dipisah spasi: `“Xièxie nǐ!” “Bú kèqi.”`
+
 ## Bacaan
 
 Sumbernya ada di `scripts/readings/hsk{1-6}.txt`; formatnya dijelaskan di bagian atas `scripts/readings.py`.

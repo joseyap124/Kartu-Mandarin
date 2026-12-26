@@ -2,7 +2,7 @@
  "id": "hsk5-41",
  "title": "HSK 5 · Benda & Konsep Umum (1/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2020",
@@ -58,7 +58,7 @@
    "h": "长处",
    "p": "chángchù",
    "m": "kelebihan, kekuatan",
-   "ex": "每个人都有自己的长处。 Měi ge rén dōu yǒu zìjǐ de chángchù. — Setiap orang punya kelebihan masing-masing."
+   "ex": "我们要多学习别人的长处。 Wǒmen yào duō xuéxí biérén de chángchù. — Kita perlu banyak belajar dari kelebihan orang lain."
   },
   {
    "id": "2139",
@@ -100,7 +100,7 @@
    "h": "范围",
    "p": "fànwéi",
    "m": "ruang lingkup, cakupan",
-   "ex": "考试范围是第一到第五课。 Kǎoshì fànwéi shì dì yī dào dì wǔ kè. — Cakupan ujiannya pelajaran satu sampai lima."
+   "ex": "考试范围是第一课到第五课。 Kǎoshì fànwéi shì dì yī kè dào dì wǔ kè. — Bahan ujiannya dari pelajaran satu sampai lima."
   },
   {
    "id": "2358",
@@ -177,7 +177,7 @@
    "h": "婚礼",
    "p": "hūnlǐ",
    "m": "upacara pernikahan",
-   "ex": "他们的婚礼在下个月。 Tāmen de hūnlǐ zài xià ge yuè. — Pernikahan mereka bulan depan."
+   "ex": "昨天我参加了朋友的婚礼。 Zuótiān wǒ cānjiāle péngyou de hūnlǐ. — Kemarin aku menghadiri pernikahan teman."
   },
   {
    "id": "2563",
@@ -191,7 +191,7 @@
    "h": "角度",
    "p": "jiǎodù",
    "m": "sudut pandang, sudut",
-   "ex": "换个角度想一想。 Huàn ge jiǎodù xiǎng yi xiǎng. — Cobalah berpikir dari sudut pandang lain."
+   "ex": "换个角度想，这也是件好事。 Huàn ge jiǎodù xiǎng, zhè yě shì jiàn hǎo shì. — Kalau dilihat dari sudut lain, ini juga hal baik."
   },
   {
    "id": "2601",
@@ -212,14 +212,14 @@
    "h": "角色",
    "p": "juésè",
    "m": "peran",
-   "ex": "她在电影里演一个老师的角色。 Tā zài diànyǐng li yǎn yí ge lǎoshī de juésè. — Di film itu dia memerankan seorang guru."
+   "ex": "她在这部电影里演一个重要角色。 Tā zài zhè bù diànyǐng li yǎn yí ge zhòngyào juésè. — Dia memainkan peran penting dalam film ini."
   },
   {
    "id": "2671",
    "h": "空间",
    "p": "kōngjiān",
    "m": "ruang",
-   "ex": "这个房间的空间很大。 Zhège fángjiān de kōngjiān hěn dà. — Ruangan kamar ini sangat luas."
+   "ex": "这辆车的空间很大。 Zhè liàng chē de kōngjiān hěn dà. — Ruang di dalam mobil ini luas."
   },
   {
    "id": "2676",

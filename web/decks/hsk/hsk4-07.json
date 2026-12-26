@@ -2,7 +2,7 @@
  "id": "hsk4-07",
  "title": "HSK 4 · Angka, Ukuran & Kata Satuan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1023",
@@ -16,7 +16,7 @@
    "h": "不够",
    "p": "búgòu",
    "m": "tidak cukup, kurang",
-   "ex": "钱不够，我不能买。 Qián búgòu, wǒ bù néng mǎi. — Uangnya tidak cukup, aku tidak bisa beli."
+   "ex": "我带的钱不够。 Wǒ dài de qián búgòu. — Uang yang kubawa tidak cukup."
   },
   {
    "id": "1050",
@@ -170,21 +170,21 @@
    "h": "人数",
    "p": "rénshù",
    "m": "jumlah orang",
-   "ex": "参加活动的人数很多。 Cānjiā huódòng de rénshù hěn duō. — Jumlah peserta kegiatan banyak."
+   "ex": "参加活动的人数超过了一百。 Cānjiā huódòng de rénshù chāoguòle yìbǎi. — Jumlah peserta kegiatan itu lebih dari seratus."
   },
   {
    "id": "1636",
    "h": "少量",
    "p": "shǎoliàng",
    "m": "sedikit, dalam jumlah kecil",
-   "ex": "做菜时放少量的盐。 Zuò cài shí fàng shǎoliàng de yán. — Waktu memasak beri sedikit garam."
+   "ex": "做菜时放少量盐就可以了。 Zuò cài shí fàng shǎoliàng yán jiù kěyǐ le. — Saat memasak, cukup tambahkan sedikit garam."
   },
   {
    "id": "1637",
    "h": "少数",
    "p": "shǎoshù",
    "m": "minoritas, sebagian kecil",
-   "ex": "少数人反对这个计划。 Shǎoshù rén fǎnduì zhège jìhuà. — Sebagian kecil orang menentang rencana ini."
+   "ex": "只有少数人反对这个计划。 Zhǐyǒu shǎoshù rén fǎnduì zhège jìhuà. — Hanya sebagian kecil orang yang menentang rencana ini."
   },
   {
    "id": "1640",
@@ -205,7 +205,7 @@
    "h": "数",
    "p": "shù",
    "m": "angka, jumlah",
-   "ex": "请说出这个数。 Qǐng shuō chū zhège shù. — Tolong sebutkan angka ini."
+   "ex": "请把这两个数加起来。 Qǐng bǎ zhè liǎng ge shù jiā qǐlai. — Tolong jumlahkan kedua angka ini."
   },
   {
    "id": "1692",

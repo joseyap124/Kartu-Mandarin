@@ -2,7 +2,7 @@
  "id": "hsk5-14",
  "title": "HSK 5 · Transportasi & Perjalanan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2006",
@@ -114,7 +114,7 @@
    "h": "驾驶",
    "p": "jiàshǐ",
    "m": "mengemudi",
-   "ex": "开车的时候不要打电话，安全驾驶。 Kāichē de shíhou búyào dǎ diànhuà, ānquán jiàshǐ. — Jangan menelepon saat menyetir, mengemudilah dengan aman."
+   "ex": "他有二十年的驾驶经验。 Tā yǒu èrshí nián de jiàshǐ jīngyàn. — Dia punya pengalaman mengemudi dua puluh tahun."
   },
   {
    "id": "2562",
@@ -163,7 +163,7 @@
    "h": "前进",
    "p": "qiánjìn",
    "m": "maju",
-   "ex": "我们要不断前进。 Wǒmen yào búduàn qiánjìn. — Kita harus terus maju."
+   "ex": "雪太大了，车队前进得很慢。 Xuě tài dà le, chēduì qiánjìn de hěn màn. — Saljunya terlalu lebat, iring-iringan mobil maju sangat lambat."
   },
   {
    "id": "2866",
@@ -184,7 +184,7 @@
    "h": "铁路",
    "p": "tiělù",
    "m": "jalur kereta api",
-   "ex": "这条铁路连接南北两个城市。 Zhè tiáo tiělù liánjiē nán běi liǎng ge chéngshì. — Jalur kereta ini menghubungkan dua kota di utara dan selatan."
+   "ex": "那里不通铁路，只能坐汽车去。 Nàlǐ bù tōng tiělù, zhǐ néng zuò qìchē qù. — Di sana tidak ada jalur kereta, jadi hanya bisa naik mobil."
   },
   {
    "id": "3138",
@@ -198,7 +198,7 @@
    "h": "往返",
    "p": "wǎngfǎn",
    "m": "pulang pergi",
-   "ex": "往返的机票多少钱？ Wǎngfǎn de jīpiào duōshao qián? — Berapa harga tiket pesawat pulang pergi?"
+   "ex": "往返机票多少钱？ Wǎngfǎn jīpiào duōshao qián? — Berapa harga tiket pesawat pulang pergi?"
   },
   {
    "id": "3241",
@@ -275,7 +275,7 @@
    "h": "站台",
    "p": "zhàntái",
    "m": "peron",
-   "ex": "火车已经到站台了。 Huǒchē yǐjīng dào zhàntái le. — Kereta sudah tiba di peron."
+   "ex": "很多人在站台上等火车。 Hěn duō rén zài zhàntái shang děng huǒchē. — Banyak orang menunggu kereta di peron."
   },
   {
    "id": "3551",

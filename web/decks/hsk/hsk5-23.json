@@ -2,7 +2,7 @@
  "id": "hsk5-23",
  "title": "HSK 5 · Perasaan & Sifat (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "2889",
@@ -30,7 +30,7 @@
    "h": "热烈",
    "p": "rèliè",
    "m": "meriah, hangat",
-   "ex": "观众热烈欢迎他们。 Guānzhòng rèliè huānyíng tāmen. — Penonton menyambut mereka dengan meriah."
+   "ex": "观众用热烈的掌声欢迎他们。 Guānzhòng yòng rèliè de zhǎngshēng huānyíng tāmen. — Penonton menyambut mereka dengan tepuk tangan meriah."
   },
   {
    "id": "2916",
@@ -121,7 +121,7 @@
    "h": "欣赏",
    "p": "xīnshǎng",
    "m": "menikmati, mengagumi",
-   "ex": "我们一起欣赏这幅画吧。 Wǒmen yìqǐ xīnshǎng zhè fú huà ba. — Mari kita nikmati lukisan ini bersama."
+   "ex": "他们坐在湖边欣赏风景。 Tāmen zuò zài hú biān xīnshǎng fēngjǐng. — Mereka duduk di tepi danau menikmati pemandangan."
   },
   {
    "id": "3281",
@@ -191,7 +191,7 @@
    "h": "真诚",
    "p": "zhēnchéng",
    "m": "tulus",
-   "ex": "谢谢你真诚的帮助。 Xièxie nǐ zhēnchéng de bāngzhù. — Terima kasih atas bantuanmu yang tulus."
+   "ex": "他的态度很真诚。 Tā de tàidù hěn zhēnchéng. — Sikapnya tulus."
   },
   {
    "id": "3542",

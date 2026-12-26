@@ -2,7 +2,7 @@
  "id": "hsk6-08",
  "title": "HSK 6 · Rumah & Barang Sehari-hari (2/2)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "4479",
@@ -93,7 +93,7 @@
    "h": "线",
    "p": "xiàn",
    "m": "benang, garis, kabel; (kata satuan)",
-   "ex": "你能帮我把针穿上线吗？ Nǐ néng bāng wǒ bǎ zhēn chuānshang xiàn ma? — Bisakah kamu bantu memasukkan benang ke jarum?"
+   "ex": "这根线太短了，不够用。 Zhè gēn xiàn tài duǎn le, búgòu yòng. — Benang ini terlalu pendek, tidak cukup."
   },
   {
    "id": "5039",
@@ -114,7 +114,7 @@
    "h": "携带",
    "p": "xiédài",
    "m": "membawa",
-   "ex": "飞机上不能携带打火机。 Fēijī shang bù néng xiédài dǎhuǒjī. — Tidak boleh membawa pemantik ke dalam pesawat."
+   "ex": "坐飞机不能携带打火机。 Zuò fēijī bù néng xiédài dǎhuǒjī. — Naik pesawat tidak boleh membawa korek api."
   },
   {
    "id": "5083",

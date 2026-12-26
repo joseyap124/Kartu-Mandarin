@@ -2,7 +2,7 @@
  "id": "hsk4-11",
  "title": "HSK 4 · Pekerjaan & Bisnis",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1005",
@@ -51,7 +51,7 @@
    "h": "出差",
    "p": "chūchāi",
    "m": "dinas ke luar kota",
-   "ex": "爸爸下周要去出差。 Bàba xià zhōu yào qù chūchāi. — Ayah minggu depan dinas ke luar kota."
+   "ex": "爸爸下周要出差。 Bàba xià zhōu yào chūchāi. — Ayah minggu depan dinas ke luar kota."
   },
   {
    "id": "1089",
@@ -205,7 +205,7 @@
    "h": "应聘",
    "p": "yìngpìn",
    "m": "melamar pekerjaan",
-   "ex": "我去这家公司应聘。 Wǒ qù zhè jiā gōngsī yìngpìn. — Aku melamar kerja di perusahaan ini."
+   "ex": "我明天去一家公司应聘。 Wǒ míngtiān qù yì jiā gōngsī yìngpìn. — Besok aku pergi melamar kerja di sebuah perusahaan."
   },
   {
    "id": "1904",

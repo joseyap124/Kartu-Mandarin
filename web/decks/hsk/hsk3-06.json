@@ -2,7 +2,7 @@
  "id": "hsk3-06",
  "title": "HSK 3 · Angka, Ukuran & Kata Satuan",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "506",
@@ -128,7 +128,7 @@
    "h": "张",
    "p": "zhāng",
    "m": "membuka (mulut, tangan); (kata satuan untuk benda pipih: lembar)",
-   "ex": "请张开嘴。 Qǐng zhāngkāi zuǐ. — Tolong buka mulutnya."
+   "ex": "孩子张开双手跑向妈妈。 Háizi zhāngkāi shuāngshǒu pǎo xiàng māma. — Anak itu berlari ke arah ibunya dengan tangan terbuka."
   },
   {
    "id": "984",

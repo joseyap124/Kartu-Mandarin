@@ -2,7 +2,7 @@
  "id": "hsk4-29",
  "title": "HSK 4 · Kata Tugas (3/3)",
  "desc": "HSK 3.0 (silabus 2025)",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1634",
@@ -58,7 +58,7 @@
    "h": "随着",
    "p": "suízhe",
    "m": "seiring dengan",
-   "ex": "随着时间的变化，城市越来越漂亮了。 Suízhe shíjiān de biànhuà, chéngshì yuè lái yuè piàoliang le. — Seiring berjalannya waktu, kota ini makin indah."
+   "ex": "随着经济的发展，城市越来越漂亮了。 Suízhe jīngjì de fāzhǎn, chéngshì yuè lái yuè piàoliang le. — Seiring berkembangnya ekonomi, kota ini makin indah."
   },
   {
    "id": "1747",
@@ -163,7 +163,7 @@
    "h": "用来",
    "p": "yònglái",
    "m": "digunakan untuk",
-   "ex": "这个房间用来开会。 Zhège fángjiān yònglái kāihuì. — Ruangan ini digunakan untuk rapat."
+   "ex": "这个房间是用来开会的。 Zhège fángjiān shì yònglái kāihuì de. — Ruangan ini digunakan untuk rapat."
   },
   {
    "id": "1880",
@@ -261,7 +261,7 @@
    "h": "自",
    "p": "zì",
    "m": "dari, sejak",
-   "ex": "本店营业时间自早上九点开始。 Běn diàn yíngyè shíjiān zì zǎoshang jiǔ diǎn kāishǐ. — Jam buka toko kami mulai pukul sembilan pagi."
+   "ex": "本店自早上九点开始营业。 Běn diàn zì zǎoshang jiǔ diǎn kāishǐ yíngyè. — Toko kami buka mulai pukul sembilan pagi."
   },
   {
    "id": "1990",
@@ -275,7 +275,7 @@
    "h": "作为",
    "p": "zuòwéi",
    "m": "sebagai",
-   "ex": "作为学生，学习最重要。 Zuòwéi xuésheng, xuéxí zuì zhòngyào. — Sebagai pelajar, belajar adalah yang terpenting."
+   "ex": "作为学生，我们应该努力学习。 Zuòwéi xuéshēng, wǒmen yīnggāi nǔlì xuéxí. — Sebagai pelajar, kita harus rajin belajar."
   }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "cy-01",
  "title": "Chengyu · Belajar & usaha",
  "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
- "rev": 2,
+ "rev": 3,
  "cards": [
   {
    "id": "1",
@@ -93,7 +93,7 @@
    "h": "不耻下问",
    "p": "bùchǐ-xiàwèn",
    "m": "tidak malu bertanya kepada siapa pun (harfiah: tidak malu bertanya kepada yang lebih rendah)",
-   "ex": "好学生应该不耻下问。 Hǎo xuésheng yīnggāi bùchǐ-xiàwèn. — Murid yang baik tidak malu bertanya kepada siapa pun."
+   "ex": "老师也应该不耻下问，向学生学习。 Lǎoshī yě yīnggāi bùchǐ-xiàwèn, xiàng xuéshēng xuéxí. — Guru pun sebaiknya tidak malu bertanya kepada yang lebih muda dan belajar dari murid."
   },
   {
    "id": "14",
