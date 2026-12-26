@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { URL, KEY, browser, open, skipWelcome, stubSpeech, deckId, exactOpt, lastSaid, landed, visit, shot } from './helpers.js';
+import { URL, KEY, asAndroid, browser, open, skipWelcome, stubSpeech, deckId, exactOpt, lastSaid, landed, visit, shot } from './helpers.js';
 
 const goTo = async (page, hash, ready) => { await visit(page, hash); await page.waitForSelector(ready); };
 const late = (ms) => new Promise((ok) => { setTimeout(ok, ms); });
@@ -108,7 +108,8 @@ test('from tab to tab nothing fades', async () => {
   const seen = await page.evaluate(() => new Promise((ok) => {
     const all = []; let n = 0;
     const step = () => {
-      const faded = document.getAnimations().filter((a) => a.playState === 'running' && a.effect.getKeyframes().some((k) => 'opacity' in k)).map((a) => a.effect.target.className || a.effect.target.tagName);
+      // Parts of a drawing, the back of a card and the bubble of the greeting may come and go; what is read and tapped does not.
+      const faded = document.getAnimations().filter((a) => a.playState === 'running' && !a.effect.pseudoElement && !a.effect.target.closest('svg, .bubble') && a.effect.getKeyframes().some((k) => 'opacity' in k)).map((a) => a.effect.target.className || a.effect.target.tagName);
       all.push(...faded, ...(Number(getComputedStyle(document.querySelector('.page')).opacity) < 1 ? ['.page'] : []));
       if (++n < 20) requestAnimationFrame(step); else ok([...new Set(all)]);
     };
@@ -144,23 +145,21 @@ test('what changes on a screen changes in its place: a star, and the word page w
 
 test('Android: the start screen stays until the first screen stands, and the colour behind the page follows the theme', async () => {
   const ctx = await browser.newContext({ viewport: { width: 420, height: 933 }, hasTouch: true, isMobile: true, colorScheme: 'light' });
-  await ctx.addInitScript(() => {
+  await asAndroid(ctx, () => {
     window.__told = [];
-    const own = {
+    return {
       KartuScreen: {
-        ready: () => { window.__told.push(['ready', Boolean(document.querySelector('#app [data-script], #app .tile')), document.fonts.status]); return Promise.resolve(); },
+        ready: ({ plays }) => { window.__told.push(['ready', Boolean(document.querySelector('#app [data-script], #app .tile')), document.fonts.status, plays]); return Promise.resolve(); },
         theme: ({ theme }) => { window.__told.push(['theme', theme]); return Promise.resolve(); },
       },
       SystemBars: { setStyle: ({ style }) => { window.__told.push(['bars', style]); return Promise.resolve(); } },
     };
-    const stub = (name) => own[name] || new Proxy({}, { get: (_, k) => (k === 'addListener' ? () => Promise.resolve({ remove() {} }) : k === 'getInfo' ? () => Promise.resolve({ version: '2.0.1' }) : () => Promise.resolve({})) });
-    window.Capacitor = { isNativePlatform: () => true, getPlatform: () => 'android', Plugins: new Proxy({}, { get: (_, n) => stub(String(n)) }) };
   });
   const page = await ctx.newPage(); const errors = []; page.on('pageerror', (e) => errors.push(e.message));
   await page.route('https://raw.githubusercontent.com/**', (r) => r.abort()); await page.route('https://api.github.com/**', (r) => r.abort());
   const told = () => page.evaluate(() => window.__told.splice(0));
   await page.goto(URL); await skipWelcome(page); await page.waitForFunction(() => window.__told.some(([k]) => k === 'ready'));
-  assert.deepEqual(await told(), [['bars', 'LIGHT'], ['theme', 'auto'], ['ready', true, 'loaded']], 'once, when the first screen and its letters are there');
+  assert.deepEqual(await told(), [['bars', 'LIGHT'], ['theme', 'auto'], ['ready', true, 'loaded', false]], 'once, when the first screen and its letters are there');
   await page.emulateMedia({ colorScheme: 'dark' }); await page.waitForFunction(() => window.__told.length > 1);
   assert.deepEqual(await told(), [['bars', 'DARK'], ['theme', 'auto']], 'the phone turned dark while the app was open');
   await goTo(page, '#settings', '#theme, [name=theme]');

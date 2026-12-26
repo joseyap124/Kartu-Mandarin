@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <!-- Android 12 ke atas menggambar layar pembuka sendiri: ikon aplikasi di atas warna halaman. Tema Theme.SplashScreen
-         menggantinya dengan ikon robot bawaan Android. -->
-    <style name="AppTheme.NoActionBarLaunch" parent="AppTheme.NoActionBar">
+    <!-- Android 12 ke atas menggambar layar pembuka sendiri: ikon yang bergerak di atas warna halaman. Halaman meneruskan
+         geraknya (ScreenPlugin.java, web/lib/opening.js). Lamanya sama dengan HAND di opening.js. Jangan memakai induk
+         Theme.SplashScreen di sini: tema itu memakai ikon robot bawaan Android. -->
+    <style name="AppTheme.Start" parent="AppTheme.NoActionBar">
         <item name="android:windowSplashScreenBackground">@color/page</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/open_hong</item>
+        <item name="android:windowSplashScreenAnimationDuration">600</item>
     </style>
 </resources>

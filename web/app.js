@@ -33,6 +33,9 @@ import { parseTemplates, recognize, strokeCheck } from './lib/hwr.js';
 import { RELEASES, newer, fromRelease, checkDue, isRelease } from './lib/update.js';
 import { greeting, hong, moodOf, praise, setMood } from './lib/hong.js';
 import { calm, countUp, glide, move, pop, shake, SPRING, turnTo } from './lib/motion.js';
+import { figure, perform, release } from './lib/scene.js';
+import { arrive, MENUS, MOVING, playIcon } from './lib/arrive.js';
+import { opening, opens, shut } from './lib/opening.js';
 import { watchSound } from './lib/follow.js';
 import { watchStage } from './lib/stage.js';
 
@@ -178,6 +181,7 @@ function grid(c) {
   return `<div class="tzgs ${n >= 4 ? 'many' : n === 3 ? 'n3' : ''}">${chars.map((x) => `<div class="tzg"><span class="${x.tone ? `t${x.tone}` : ''}">${esc(x.text)}</span></div>`).join('')}</div>`;
 }
 
+// The parts .i1, .i2 … of an icon move when its menu arrives (lib/arrive.js).
 const ICONS = {
   back: '<path d="M15 5l-7 7 7 7"/>',
   gear: '<path d="M9.5 4.8 9.9 2.2h4.2l.4 2.6.8.4 2.1-1.6 3 3-1.6 2.1.4.8 2.6.4v4.2l-2.6.4-.4.8 1.6 2.1-3 3-2.1-1.6-.8.4-.4 2.6H9.9l-.4-2.6-.8-.4-2.1 1.6-3-3 1.6-2.1-.4-.8-2.6-.4V9.9l2.6-.4.4-.8-1.6-2.1 3-3 2.1 1.6z"/><circle cx="12" cy="12" r="3"/>',
@@ -189,38 +193,38 @@ const ICONS = {
   edit: '<path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/>',
   sound: '<path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="wave" d="M16.5 8.5a5 5 0 0 1 0 7"/><path class="wave b" d="M19 6a8.5 8.5 0 0 1 0 12"/>',
   star: '<path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/>',
-  plus: '<path d="M12 5v14M5 12h14"/>',
+  plus: '<path class="i1" d="M12 5v14M5 12h14"/>',
   x: '<path d="M6 6l12 12M18 6L6 18"/>',
-  cards: '<rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>',
-  learn: '<path d="M3 8l9-4 9 4-9 4-9-4z"/><path d="M7 10v5c3 2 7 2 10 0v-5"/>',
-  test: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/>',
+  cards: '<rect class="i1" x="3" y="6" width="14" height="14" rx="2"/><path class="i2" d="M7 3h12a2 2 0 0 1 2 2v12"/>',
+  learn: '<path class="i1" d="M3 8l9-4 9 4-9 4-9-4z"/><path d="M7 10v5c3 2 7 2 10 0v-5"/>',
+  test: '<rect x="5" y="3" width="14" height="18" rx="2"/><path class="i1" d="M9 8h6"/><path class="i2" d="M9 12h6"/><path class="i3" d="M9 16h3"/>',
   match: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
   review: '<path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/><path d="M12 8v4l3 2"/>',
   left: '<path d="M15 5l-7 7 7 7"/>',
   right: '<path d="M9 5l7 7-7 7"/>',
-  check: '<path d="M5 12.5l4.5 4.5L19 7"/>',
+  check: '<path class="i1" pathLength="1" d="M5 12.5l4.5 4.5L19 7"/>',
   book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/><path d="M9 7h6"/>',
-  ear: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/>',
-  tone: '<path d="M3 7h4M9 17l4-10M15 7l3 10 3-6"/>',
-  pen: '<path d="M4 20l4-1L19 8l-3-3L5 16l-1 4z"/><path d="M14 7l3 3"/><path d="M13 20h8"/>',
+  ear: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect class="i1" x="3" y="14" width="4" height="7" rx="1.5"/><rect class="i2" x="17" y="14" width="4" height="7" rx="1.5"/>',
+  tone: '<path class="i1" d="M3 7h4"/><path class="i2" d="M9 17l4-10"/><path class="i3" d="M15 7l3 10 3-6"/>',
+  pen: '<path class="i1" d="M4 20l4-1L19 8l-3-3L5 16l-1 4zM14 7l3 3"/><path class="i2" d="M13 20h8"/>',
   google: '<path d="M21 12.2c0-.7-.1-1.3-.2-1.9H12v3.6h5.1a4.4 4.4 0 0 1-1.9 2.9v2.4h3c1.8-1.6 2.8-4.1 2.8-7z"/><path d="M12 21c2.5 0 4.6-.8 6.2-2.3l-3-2.4c-.8.6-1.9.9-3.2.9-2.5 0-4.6-1.7-5.3-3.9H3.6v2.4A9.4 9.4 0 0 0 12 21z"/><path d="M6.7 13.3a5.6 5.6 0 0 1 0-3.6V7.3H3.6a9.4 9.4 0 0 0 0 8.4z"/><path d="M12 6.4c1.4 0 2.6.5 3.6 1.4l2.7-2.7A9.4 9.4 0 0 0 3.6 7.3l3.1 2.4C7.4 7.9 9.5 6.4 12 6.4z"/>',
-  read: '<path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/>',
+  read: '<path class="i1" d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path class="i2" d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/>',
   search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
   path: '<circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H16a3.5 3.5 0 0 0 0-7H8a3.5 3.5 0 0 1 0-7h7.5"/>',
-  home: '<path d="M3 11.5L12 4l9 7.5"/><path d="M5.5 10v10h13V10"/>',
+  home: '<path class="i1" d="M3 11.5L12 4l9 7.5"/><path class="i2" d="M5.5 10v10h13V10"/>',
   chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
   erase: '<path d="M21 5H9l-6 7 6 7h12a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1z"/><path d="M16 10l-4 4M12 10l4 4"/>',
-  keyboard: '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/>',
+  keyboard: '<rect x="2" y="6" width="20" height="12" rx="2"/><path class="i1" d="M6 10h.01"/><path class="i2" d="M10 10h.01"/><path class="i3" d="M14 10h.01"/><path class="i4" d="M18 10h.01"/><path class="i5" d="M7 14h10"/>',
   undo: '<path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>',
   play: '<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>',
   pause: '<path d="M8 5v14M16 5v14" stroke-width="3"/>',
-  bubble: '<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/>',
-  mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
+  bubble: '<path d="M4 5h16v11H9l-5 4z"/><path class="i1" d="M8 9.5h8"/><path class="i2" d="M8 12.5h5"/>',
+  mic: '<rect class="i1" x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
   stop: '<rect x="6" y="6" width="12" height="12" rx="2"/>',
-  swap: '<path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/>',
+  swap: '<path class="i1" d="M7 4L3 8l4 4M3 8h14"/><path class="i2" d="M17 20l4-4-4-4M21 16H7"/>',
   shuffle: '<path d="M3 7h3c5 0 7 10 12 10h3M3 17h3c2 0 3.2-1.6 4.4-3.6M14 7.6C15 7.2 16.4 7 18 7h3"/><path d="M18 4l3 3-3 3M18 14l3 3-3 3"/>',
 };
-const icon = (n, fill = false) => `<svg viewBox="0 0 24 24" fill="${fill ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>`;
+const icon = (n, fill = false) => `<svg${MOVING.includes(n) ? ` data-icon="${n}"` : ''} viewBox="0 0 24 24" fill="${fill ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>`;
 
 // Inside a study mode the way out is a close button (✕), as in Quizlet; route() sets this.
 let studyNow = false;
@@ -228,11 +232,14 @@ let fromChapter = ''; // the chapter page a mode of its set was opened from: tha
 const wideness = (s) => [...String(s)].reduce((n, c) => n + (c > '\u2e80' ? 2 : 1), 0); // a hanzi is as wide as two letters
 /** The title of a screen, with a small line above it. Both may take two lines; a long title has smaller letters. */
 const headHtml = (title, kicker = '') => `${kicker ? `<small>${esc(kicker)}</small>` : ''}<span${wideness(title) > 20 ? ' class="long"' : ''}>${esc(title)}</span>`;
-function top(title, { back = '#', actions = '', extra = '', kicker = '' } = {}) {
+// The top of a menu is a stage where Hong Hong does something (lib/scene.js), each in its own colour. White is read well on all of them (5.8:1 and more).
+const PODIUM = { kartu: '#0f6a58', buat: '#4d4691', baca: '#1f5699', angkat: '#79305f' };
+function top(title, { back = '#', actions = '', extra = '', kicker = '', act = '' } = {}) {
   back = fromChapter || back;
-  return `<header class="top"><div class="bar">
+  const podium = act && mascotOn(); // without Hong Hong the header is like that of any other screen
+  return `<header class="top${podium ? ' podium' : ''}"${podium ? ` data-act="${act}" style="--podium:${PODIUM[act]}"` : ''}><div class="bar">
     ${back ? (studyNow ? `<a class="icon" href="${back}" aria-label="Tutup">${icon('x')}</a>` : `<a class="icon" href="${back}" aria-label="Kembali">${icon('back')}</a>`) : ''}
-    <h1>${headHtml(title, kicker)}</h1>${actions}</div>${extra}</header>`;
+    <h1>${headHtml(title, kicker)}</h1>${podium ? `<span class="actor" aria-hidden="true">${figure(act, zh)}</span>` : ''}${actions}</div>${extra}</header>`;
 }
 /** Tells `el` how high the header is (--head): what sticks right under it, or fills the rest of the screen. */
 const underHead = (el) => el?.style.setProperty('--head', `${$('header.top').offsetHeight}px`);
@@ -498,6 +505,8 @@ async function leave() {
   if (leaving) return; // the address is looked at again once the question is answered
   // A shared text may change the address before the first screen is drawn: the start draws it, and it is there already when this event comes in after that.
   if (!started || (routeName !== null && location.hash === shown && history.state?.k === entry)) return;
+  const byTab = tabbed === location.hash;
+  tabbed = null;
   if (guard?.dirty()) {
     leaving = true;
     const yes = await ask(guard.msg, 'Keluar');
@@ -509,15 +518,42 @@ async function leave() {
   document.querySelectorAll('dialog[open]').forEach((d) => d.close());
   if (turned) return;
   turned = true;
+  const nav = document.getElementById('tabbar');
   const bar = (hash) => TAB_OF[depth(hash)[0]];
-  document.getElementById('tabbar').classList.toggle('stay', Boolean(bar(shown) && bar(location.hash)));
-  const way = wayTo(); const before = picked();
+  nav.classList.toggle('stay', Boolean(bar(shown) && bar(location.hash)));
+  const way = byTab ? 'ganti' : wayTo(); const before = picked(); const beside = way === 'ganti';
+  const anew = !Number.isFinite(history.state?.k); // not gone back to
+  const menu = menuAt(location.hash); const opened = anew && menu !== null && menu !== menuAt(shown);
+  const from = depth(shown)[0]; const old = beside && menu === 'new' && !nav.hidden ? nav.cloneNode(true) : null;
   turnTo(way, (sliding) => {
     turned = false;
-    const ready = route(sliding);
-    if (way === 'ganti') settle(before);
+    // Another level of the same menu: the row of levels stays under the finger.
+    const ready = route(sliding, beside && anew && !opened && Boolean($('.top.podium')));
+    if (opened && way !== 'mundur') openMenu(menu, beside, ready); else if (beside) settle(before);
+    if (old) sinkBar(old); else if (beside && from === 'new' && !nav.hidden) move(nav, [{ transform: 'translateY(110%)' }, { transform: 'none' }], 240);
     return ready;
   });
+}
+/** Which of the five menus an address names ('' is Beranda), or null. */
+const menuAt = (hash) => { const [name, id] = hash.replace(/^#\/?/, '').split('/'); return MENUS.includes(name) && id !== 'saya' ? name : null; };
+let tabbed = null; // the address of the tab that was tapped just now: a tab never slides in, also from a page deeper in
+document.getElementById('tabbar').addEventListener('click', (e) => { tabbed = e.target.closest('a')?.hash ?? null; });
+/** A menu was opened: Hong Hong plays its scene. `beside`: from its tab, so that nothing slides; then what is on it arrives (lib/arrive.js). */
+function openMenu(menu, beside, ready) {
+  const podium = $('.top.podium');
+  if (podium) perform(podium.dataset.act, podium.querySelector('.hong')); else if (beside) perform('sapa', $('.hello .hong'));
+  if (!beside) return;
+  arrive(menu, app);
+  const here = entry;
+  if (menu === 'read') ready?.then(() => { if (entry === here) arrive('stories', app); });
+}
+/** Set baru has no bar at the bottom: a picture of it goes down, as it is gone at once. */
+function sinkBar(old) {
+  if (calm()) return;
+  old.removeAttribute('id'); old.classList.remove('stay'); old.setAttribute('aria-hidden', 'true'); old.inert = true;
+  document.body.append(old);
+  playIcon(old.querySelector('.tabfab svg'));
+  move(old, [{ transform: 'none' }, { transform: 'translateY(110%)' }], 260, { easing: 'cubic-bezier(.4, 0, .8, .6)', fill: 'both' }).then(() => old.remove());
 }
 let turned = false; // the next screen is on its way; it is drawn from the address as it is then
 let started = false; // the first screen is drawn, or on its way to another address (firstScreen)
@@ -535,10 +571,10 @@ function depth(hash) {
   const [name, id = ''] = hash.replace(/^#\/?/, '').split('/');
   return [name, STUDY.includes(name) ? 4 : name === 'bab' && id.includes('-') ? 2 : name === 'read' && id === 'saya' ? 1 : DEPTH[name] ?? 1];
 }
-/** Which way the next screen lies: back in the history or up, deeper in, or beside this one (another tab, another level). */
+/** Which way the next screen lies: back in the history or up, deeper in, or beside this one (another tab, another level, or Set baru and where it was opened). */
 function wayTo() {
   const [from, a] = depth(shown); const [to, b] = depth(location.hash);
-  if (a + b === 0 || (from === to && a === b && a < 2)) return 'ganti';
+  if (a + b === 0 || (from === to && a === b && a < 2) || (to === 'new' && TAB_OF[from]) || (from === 'new' && TAB_OF[to])) return 'ganti';
   const k = history.state?.k;
   if (Number.isFinite(k) && k !== entry) return k < entry ? 'mundur' : 'maju';
   return b < a ? 'mundur' : 'maju';
@@ -578,6 +614,7 @@ function route(sliding = false, stay = false) {
     if (y && history.state.k !== entry) history.replaceState({ ...history.state, y }, '');
     location.reload(); return undefined;
   }
+  release(); // what still moves on the screen that goes
   guard = null;
   const from = shown;
   shown = location.hash;
@@ -604,10 +641,11 @@ function route(sliding = false, stay = false) {
   studyNow = STUDY.includes(name);
   if (!studyNow || !deck) fromChapter = ''; else if (/^#bab\/hsk/.test(from)) fromChapter = from;
   document.body.classList.toggle('study', studyNow);
-  if (S.welcome && !name) { welcomeView(); drawTabs('welcome'); return undefined; }
+  if (S.welcome && !name) { welcomeView(); drawTabs('welcome'); paintBars(); return undefined; }
   const ready = (views[name] || homeView)(deck, id);
   showPicked();
   drawTabs(name || '');
+  paintBars();
   // Where the browser cannot slide two screens past each other (turnTo), the new one comes in by itself.
   app.classList.remove('enter');
   if (!sliding) { void app.offsetWidth; app.classList.add('enter'); }
@@ -647,7 +685,7 @@ function drawTabs(name) {
   const t = (k, href, ic, label) => `<a href="${href}"${k === cur ? ' aria-current="page"' : ''}>${icon(ic)}<span>${label}</span></a>`;
   nav.innerHTML = `${t('home', '#', 'home', 'Beranda')}${t('mine', '#mine', 'cards', 'Set saya')}<a class="fab tabfab" href="#new" aria-label="Buat set baru">${icon('plus')}<span>Buat</span></a>${t('read', '#read', 'read', 'Bacaan')}${t('latihan', '#latihan', 'test', 'Latihan')}`;
   nav.hidden = false;
-  if (tabWas && tabWas !== cur) pop(nav.querySelector('[aria-current=page] svg'), 0, 1.2);
+  if (tabWas && tabWas !== cur) playIcon(nav.querySelector('[aria-current=page] svg'));
   tabWas = cur;
 }
 let tabWas = '';
@@ -660,7 +698,12 @@ document.addEventListener('focusout', () => { clearTimeout(typingOff); typingOff
 app.addEventListener('animationend', (e) => { if (e.target.parentElement === app) app.classList.remove('enter'); });
 window.addEventListener('hashchange', leave);
 
+// Set baru keeps its title and Simpan at the top of the screen; Hong Hong is scrolled away with the rest of the stage.
+addEventListener('scroll', () => { $('.podium[data-act=buat]')?.classList.toggle('stuck', window.scrollY > 24); }, { passive: true });
+
 app.addEventListener('click', (e) => {
+  const actor = e.target.closest('.actor');
+  if (actor) { perform(actor.closest('.podium').dataset.act, actor.firstElementChild); return; }
   const s = e.target.closest('[data-say]');
   if (s) {
     e.preventDefault(); e.stopPropagation();
@@ -983,7 +1026,7 @@ function mineView(_, arg) {
   const chip = (g, n) => `<a class="chip" href="#mine${g ? `/${encodeURIComponent(g)}` : ''}" ${((g || '') === (cur ? tab : '')) ? 'aria-current="page"' : ''}>${esc(g || 'Semua')} <span class="muted">${n}</span></a>`;
   const section = ([g, ds]) => `<h2 class="sec">${esc(g)} <small class="muted">${ds.length} set</small></h2>
     <div class="decks rows">${ds.map((d) => deckRow(d, { strip: /^HSK \d$/.test(g) })).join('')}</div>`;
-  app.innerHTML = `${top('Set saya', { back: '' })}
+  app.innerHTML = `${top('Set saya', { back: '', act: 'kartu' })}
   <div class="page">
     <div class="tools levels tabs" role="navigation" aria-label="Folder">${chip('', S.decks.length)}${groups.map(([g, ds]) => chip(g, ds.length)).join('')}</div>
     ${!S.decks.length ? '<div class="empty"><p>Belum ada set. Tambahkan dari Pustaka atau buat set sendiri.</p><a class="btn primary" href="#library">Buka Pustaka</a></div>'
@@ -1135,7 +1178,7 @@ function editView(d) {
     <button type="button" class="icon plain" data-del aria-label="Hapus kartu ${i + 1}">${icon('x')}</button>
     <input type="text" class="ex-in" aria-label="Contoh kalimat kartu ${i + 1}" placeholder="contoh kalimat (opsional)" value="${esc(c.ex)}" data-f="ex">
   </div>`;
-  app.innerHTML = `${top(isNewDeck ? 'Set baru' : 'Ubah set', { back: isNewDeck ? '#' : `#deck/${d.id}`, actions: '<button type="button" class="btn primary" id="save">Simpan</button>' })}
+  app.innerHTML = `${top(isNewDeck ? 'Set baru' : 'Ubah set', { back: isNewDeck ? '#' : `#deck/${d.id}`, act: isNewDeck ? 'buat' : '', actions: '<button type="button" class="btn primary" id="save">Simpan</button>' })}
   <div class="page" style="display:flex;flex-direction:column;gap:14px">
     <div class="field"><label for="title">Judul</label><input type="text" id="title" value="${esc(d?.title || '')}" placeholder="mis. HSK 2: kata kerja"></div>
     <div class="field"><label for="desc">Keterangan</label><input type="text" id="desc" value="${esc(d?.desc || '')}" placeholder="opsional"></div>
@@ -2598,7 +2641,7 @@ function ownPassage(o) {
 function readListView(_, raw) {
   const tab = raw === 'saya' ? raw : Number(raw) || Number(S.set.readLv) || 1;
   const own = tab === 'saya';
-  app.innerHTML = `${own ? top('Bacaan saya', { back: `#read/${Number(S.set.readLv) || 1}` }) : top('Bacaan', { back: '', kicker: 'Teks bertingkat HSK 1–6', actions: '<a class="btn" href="#read/saya">Bacaan saya</a>' })}
+  app.innerHTML = `${own ? top('Bacaan saya', { back: `#read/${Number(S.set.readLv) || 1}` }) : top('Bacaan', { back: '', kicker: 'Teks bertingkat HSK 1–6', act: 'baca' })}
   <div class="page">${own ? '' : `<div class="tools levels tabs six" role="navigation" aria-label="Tingkat">${levelChips(tab, 'read')}</div>`}<div id="rlist"><p class="muted wait">Memuat bacaan…</p></div></div>
   ${own && myReads().length ? `<a class="fab" href="#readnew">${icon('plus')} Tambah bacaan</a>` : ''}`;
   if (tab !== 'saya') { S.set.readLv = tab; save(); }
@@ -2626,8 +2669,9 @@ function readListView(_, raw) {
     const cont = nextBab ? `<a class="mockcta" href="#readp/${esc(nextBab.id)}">${icon('read')}<span><b>${lastK < 0 ? 'Mulai membaca' : 'Lanjutkan'}: <span class="hz">${esc(zh(nextBab.t))}</span></b><small>${esc(nextBab.bt.replace(/:.*/, ''))} · ${esc(nextBab.ti)} · ${nextBab.n} hanzi</small></span>${icon('right')}</a>` : '';
     $('#rlist').innerHTML = `${babs.length ? `${cont}<div class="rprog"><div class="bar-p"><i style="width:${Math.round((doneN / babs.length) * 100)}%"></i></div><span class="muted">${doneN} dari ${babs.length} bab sudah dibaca</span></div>` : ''}
       <details class="rhelp"><summary>Tentang bacaan HSK ${tab}</summary><p class="muted">Teks ini ditulis khusus untuk aplikasi ini dengan kosakata HSK ${tab === 1 ? '1' : `1–${tab}`}. ${babs.length ? `Cerita per bab adalah satu cerita bersambung; setiap bagian memakai kosakata bab HSK ${tab} yang sama. ` : ''}Nama orang dan kata di atas level ini dicantumkan di bagian Kosakata. Ketuk kata mana pun untuk melihat arti dan mendengarkan pelafalannya.</p></details>
-      ${babs.length ? `<h2 class="sec">Cerita per bab <small class="muted">${babs.length}</small></h2><div class="rlist">${babs.map((p) => item(p, Number(p.id.split('-')[1]))).join('')}</div>` : ''}
-      ${list.length ? `${babs.length ? '<h2 class="sec" style="margin-top:24px">Bacaan tambahan</h2>' : ''}<div class="rlist">${list.map((p) => item(p)).join('')}</div>` : babs.length ? '' : '<p class="muted">Bacaan belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'}`;
+      <h2 class="sec">Cerita per bab${babs.length ? ` <small class="muted">${babs.length}</small>` : ''}<a class="btn sm" href="#read/saya">Bacaan saya</a></h2>
+      ${babs.length ? `<div class="rlist">${babs.map((p) => item(p, Number(p.id.split('-')[1]))).join('')}</div>` : '<p class="muted">Bacaan belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'}
+      ${list.length ? `<h2 class="sec" style="margin-top:24px">Bacaan tambahan</h2><div class="rlist">${list.map((p) => item(p)).join('')}</div>` : ''}`;
   });
 }
 
@@ -2682,7 +2726,7 @@ function androidBack() {
   if (d) { d.close(); return 'dialog'; }
   if (document.getElementById('wpop')) { closeWord(); return 'popup'; }
   if (document.body.classList.contains('hwdock')) { document.getElementById('hw-toggle')?.click(); return 'pad'; }
-  const own = app.querySelector('#ob-back') || app.querySelector('header.top .bar > a.icon:is([aria-label="Kembali"], [aria-label="Tutup"])');
+  const own = app.querySelector('#ob-back') || app.querySelector('header.top .bar > a.icon[aria-label="Kembali"], header.top .bar > a.icon[aria-label="Tutup"]');
   if (own) { own.click(); return 'back'; }
   if (S.welcome) return 'exit';
   if (!/^#?\/?(home)?$/.test(location.hash)) { location.hash = '#'; return 'home'; }
@@ -3443,7 +3487,7 @@ function practiceView(_, raw) {
   if (S.set.practLv !== lv) { S.set.practLv = lv; saveQuiet(); }
   const ex = (S.exams || {})[lv];
   const mode = (href, ic, title, sub) => `<a class="mode" href="${href}">${icon(ic)}<span>${title}</span><small>${sub}</small></a>`;
-  app.innerHTML = `${top('Latihan', { back: '', kicker: 'Kalimat dan ujian per tingkat HSK' })}
+  app.innerHTML = `${top('Latihan', { back: '', kicker: 'Kalimat dan ujian per tingkat HSK', act: 'angkat' })}
   <div class="page"><div class="tools levels six">${levelChips(lv, 'latihan')}</div>
     <a class="mockcta" href="#simulasi/${lv}">${icon('test')}<span><b>Simulasi ujian HSK ${lv} (HSK 3.0)</b><small>${MOCK_FORMAT[lv].L + MOCK_FORMAT[lv].R + MOCK_FORMAT[lv].W} soal: ${MOCK_FORMAT[lv].W ? 'mendengar, membaca, dan menulis' : 'mendengar dan membaca'} · ${MOCK_FORMAT[lv].min} menit · dinilai setelah dikumpulkan${S.mockRun?.mock.lv === lv ? ' · <b>sedang berlangsung</b>' : ''}</small></span>${icon('right')}</a>
     <div class="modes">
@@ -4431,6 +4475,7 @@ async function fillPathCard() {
   let lv = cardLevel();
   while (lv && !LESSONS[lv] && (await loadLessons(lv)).length) lv = cardLevel();
   clearTimeout(late);
+  await intro?.over; // the card is still turning over
   const card = $('#pathcard[data-wait]');
   if (!card) return;
   if (lv && !LESSONS[lv]) card.removeAttribute('aria-busy'); else card.outerHTML = pathCard();
@@ -5748,12 +5793,21 @@ function applyTheme() {
   const t = S.set.theme;
   if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme;
   document.documentElement.classList.toggle('no-tone', S.set.toneColor === false);
+  paintBars();
+  // Android: the colour behind the page, which is seen while the app opens.
+  if (NATIVE) Plugins.KartuScreen?.theme?.({ theme: t || 'auto' }).catch?.(() => {});
+}
+let barsWere = '';
+/** The colour behind the status icons: that of the stage at the top of a menu, else that of the page. Android: with icons that are seen on it. */
+function paintBars() {
+  const t = S.set.theme; const podium = $('.top.podium');
   const dark = t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
-  document.querySelector('meta[name=theme-color]').content = dark ? '#100c0b' : '#f7f5f3';
-  if (!NATIVE) return;
-  // Android: dark status-bar icons on the light header, light icons on the dark one; and the colour behind the page, which is seen while the app opens.
-  Plugins.SystemBars?.setStyle?.({ style: dark ? 'DARK' : 'LIGHT' }).catch?.(() => {});
-  Plugins.KartuScreen?.theme?.({ theme: t || 'auto' }).catch?.(() => {});
+  document.querySelector('meta[name=theme-color]').content = podium ? podium.style.getPropertyValue('--podium') : dark ? '#100c0b' : '#f7f5f3';
+  const style = dark ? 'DARK' : 'LIGHT'; const want = `${style}${podium && !dark ? ' podium' : ''}`; // DARK: light icons
+  if (!NATIVE || want === barsWere) return;
+  barsWere = want;
+  Plugins.SystemBars?.setStyle?.({ style }).catch?.(() => {});
+  if (podium && !dark) Plugins.SystemBars?.setStyle?.({ style: 'DARK', bar: 'StatusBar' }).catch?.(() => {});
 }
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', applyTheme);
 
@@ -5769,31 +5823,40 @@ watchSound(app);
 watchStage(app, { route: () => routeName, wanted: mascotOn, praised: (run) => { const p = praise(run); return p ? `<b class="hz" lang="zh-CN">${esc(zh(p.zh, p.py))}</b><small>${esc(p.py)} · ${run} benar beruntun</small>` : ''; } });
 // The first screen is drawn once and whole: it waits a moment for the lessons of the card on Beranda, the readings of a word, and the traditional hanzi.
 const firstNeeds = [tradOn() && loadTrad(), !S.welcome && location.hash.length < 2 && cardLevel() && loadLessons(cardLevel()), location.hash.startsWith('#word/') && dictReady].filter(Boolean);
-const firstScreen = () => {
+const soon = (what, ms) => Promise.race([what, new Promise((ok) => setTimeout(ok, ms))]).catch(() => {});
+let intro = null; // the moving start of the app, when there is one (lib/opening.js)
+const firstScreen = async () => {
   started = true;
   if (routeName === null) route(true);
-  // Android shows its start screen, with the icon, until this one stands: nothing empty comes in between.
-  if (!NATIVE || !Plugins.KartuScreen?.ready) return;
+  const P = NATIVE ? Plugins.KartuScreen : null;
+  if (!opens()) shut();
+  if (!P?.ready && !opens()) return;
   void app.offsetWidth; // asks for the fonts of what was drawn
-  Promise.race([document.fonts.ready, new Promise((ok) => setTimeout(ok, 300))]).then(() => Plugins.KartuScreen.ready()).catch(() => {});
+  // Android has played the beginning itself, in its start screen: `at` says how much of it, and where.
+  const [at] = await Promise.all([opens() ? soon(P?.start?.(), 300) : null, soon(document.fonts.ready, 300)]);
+  try { intro = opening(app, document.getElementById('tabbar'), at || {}); } catch (e) { document.getAnimations().forEach((a) => a.cancel()); shut(); }
+  // It shows its start screen until this one stands, and is gone when ready() answers: nothing empty comes in between.
+  if (P?.ready) await soon(P.ready({ plays: Boolean(intro) }), 1200);
+  intro?.go();
 };
-if (firstNeeds.length) Promise.race([Promise.all(firstNeeds), new Promise((ok) => setTimeout(ok, 250))]).then(firstScreen); else firstScreen();
+/** The first screen stands and nothing moves on it any more. What could hold up the opening, or draw Beranda again under it, waits for this. */
+const stands = (firstNeeds.length ? soon(Promise.all(firstNeeds), opens() ? 800 : 250).then(firstScreen) : firstScreen()).then(() => intro?.over).catch(() => {});
 // What the next taps need is loaded while nothing else goes on, so that no screen comes in empty.
 if (!navigator.connection?.saveData) {
   const idle = (f) => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 3000 }) : setTimeout(f, 200));
-  setTimeout(() => idle(() => loadReadings().then(() => idle(() => { loadGrammar(); if (cardLevel()) loadLessons(cardLevel()); }))), 700);
+  stands.then(() => setTimeout(() => idle(() => loadReadings().then(() => idle(() => { loadGrammar(); if (cardLevel()) loadLessons(cardLevel()); }))), 700));
 }
 try { listenBack(); } catch (e) { /* the app works without it */ }
 // Android: a newer APK on GitHub shows a notice on Beranda (see checkUpdate).
 if (NATIVE) {
-  const lookUp = () => checkUpdate().then(showUpdCard).catch(() => {});
+  const lookUp = () => checkUpdate().then(() => stands).then(showUpdCard).catch(() => {});
   lookUp();
   try { Promise.resolve(Plugins.App?.addListener?.('resume', () => { lookUp(); phoneVoices = null; drawVoices(); })).catch(() => {}); } catch (e) { /* looked up again at the next start */ }
 }
 // One anonymous count per visit to the web version (see lib/stats.js); never in the Android app.
 try { countVisit({ native: NATIVE, enabled: S.set.stats !== false, dnt: navigator.doNotTrack === '1' || window.globalPrivacyControl === true }); } catch (e) { /* counting must never break the app */ }
 takeShared();
-syncDecks();
+stands.then(() => syncDecks());
 scheduleReminders();
 pushWidget();
 document.addEventListener('visibilitychange', () => {
@@ -5802,7 +5865,7 @@ document.addEventListener('visibilitychange', () => {
   if (document.hidden) { guard?.keep?.(); scheduleReminders(); pushWidget(); if (gToken?.exp > Date.now() + 60_000) syncNow(); } else if (S.sync.on && (NATIVE || gToken) && Date.now() - (S.sync.last || 0) > 5 * 60_000 && quietView()) syncNow();
 });
 // On opening: the app signs in quietly; the browser syncs only while its token from the last tap is valid.
-if (S.sync.on && (NATIVE || gToken)) setTimeout(() => { if (quietView()) syncNow(); }, 1500);
+if (S.sync.on && (NATIVE || gToken)) setTimeout(() => stands.then(() => { if (quietView()) syncNow(); }), 1500);
 // Browsers load their voices when first asked, and say when they are there.
 if (window.speechSynthesis) { window.speechSynthesis.getVoices(); window.speechSynthesis.addEventListener?.('voiceschanged', drawVoices); }
 // Web, once something was studied: asks the browser not to clear the data by itself when space runs low.

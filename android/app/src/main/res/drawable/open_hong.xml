@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dibuat oleh scripts/start-screen.mjs; jangan diubah dengan tangan. -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:drawable="@drawable/open_parts">
+    <target android:name="hong">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="translateY" android:startOffset="200" android:duration="180" android:valueFrom="168" android:valueTo="108.4" android:valueType="floatType" android:interpolator="@interpolator/open_20_80_20_100"/>
+                <objectAnimator android:propertyName="translateY" android:startOffset="380" android:duration="100" android:valueFrom="108.4" android:valueTo="115.4" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+                <objectAnimator android:propertyName="translateY" android:startOffset="480" android:duration="80" android:valueFrom="115.4" android:valueTo="113.4" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+                <objectAnimator android:propertyName="scaleX" android:startOffset="200" android:duration="180" android:valueFrom="0.43" android:valueTo="0.77" android:valueType="floatType" android:interpolator="@interpolator/open_20_80_20_100"/>
+                <objectAnimator android:propertyName="scaleX" android:startOffset="380" android:duration="100" android:valueFrom="0.77" android:valueTo="0.76" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+                <objectAnimator android:propertyName="scaleY" android:startOffset="200" android:duration="180" android:valueFrom="0.43" android:valueTo="0.77" android:valueType="floatType" android:interpolator="@interpolator/open_20_80_20_100"/>
+                <objectAnimator android:propertyName="scaleY" android:startOffset="380" android:duration="100" android:valueFrom="0.77" android:valueTo="0.76" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="card">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="translateY" android:startOffset="60" android:duration="60" android:valueFrom="172" android:valueTo="167" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+                <objectAnimator android:propertyName="translateY" android:startOffset="120" android:duration="60" android:valueFrom="167" android:valueTo="172" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+                <objectAnimator android:propertyName="rotation" android:startOffset="0" android:duration="60" android:valueFrom="0" android:valueTo="-4" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+                <objectAnimator android:propertyName="rotation" android:startOffset="60" android:duration="60" android:valueFrom="-4" android:valueTo="4" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+                <objectAnimator android:propertyName="rotation" android:startOffset="120" android:duration="60" android:valueFrom="4" android:valueTo="-3" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+                <objectAnimator android:propertyName="rotation" android:startOffset="180" android:duration="70" android:valueFrom="-3" android:valueTo="0" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="paws">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="scaleY" android:startOffset="170" android:duration="130" android:valueFrom="0" android:valueTo="1" android:valueType="floatType" android:interpolator="@interpolator/open_34_150_50_100"/>
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="ear_l">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="rotation" android:startOffset="0" android:duration="200" android:valueFrom="0" android:valueTo="-26" android:valueType="floatType" android:interpolator="@android:interpolator/linear"/>
+                <objectAnimator android:propertyName="rotation" android:startOffset="200" android:duration="190" android:valueFrom="-26" android:valueTo="13" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+                <objectAnimator android:propertyName="rotation" android:startOffset="390" android:duration="110" android:valueFrom="13" android:valueTo="-6" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+                <objectAnimator android:propertyName="rotation" android:startOffset="500" android:duration="100" android:valueFrom="-6" android:valueTo="0" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="ear_r">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="rotation" android:startOffset="0" android:duration="200" android:valueFrom="0" android:valueTo="26" android:valueType="floatType" android:interpolator="@android:interpolator/linear"/>
+                <objectAnimator android:propertyName="rotation" android:startOffset="200" android:duration="190" android:valueFrom="26" android:valueTo="-13" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+                <objectAnimator android:propertyName="rotation" android:startOffset="390" android:duration="110" android:valueFrom="-13" android:valueTo="6" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+                <objectAnimator android:propertyName="rotation" android:startOffset="500" android:duration="100" android:valueFrom="6" android:valueTo="0" android:valueType="floatType" android:interpolator="@interpolator/open_40_0_40_100"/>
+            </set>
+        </aapt:attr>
+    </target>
+</animated-vector>

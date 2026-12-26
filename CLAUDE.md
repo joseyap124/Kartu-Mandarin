@@ -242,10 +242,14 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   `MainActivity.onCreate`). Aplikasi mengirim 30 kata dan waktu jatuh tempo kartu lewat `pushWidget()`.
 - Saat aplikasi Android dibuka: `ScreenPlugin.java` (plugin `KartuScreen`) menahan layar pembuka sampai `ready()` dipanggil, yaitu
   setelah layar pertama tergambar (paling lama 1,5 detik), dan mewarnai yang ada di belakang halaman menurut tema di Pengaturan
-  (`theme()`). Android 12+ memakai ikon aplikasi di atas warna halaman (`values-v31/styles.xml`); jangan memakai induk
-  `Theme.SplashScreen` di sana, karena itu menampilkan ikon robot bawaan Android. Warnanya di `res/values/colors.xml` harus sama
-  dengan `--page`. `initialViewportFitValueHint: "cover"` di `capacitor.config.json` membuat halaman sejak awal setinggi layar;
-  tanpa itu seluruh halaman melompat sekali setiap kali dibuka. Dijaga `test/android.test.js` dan `e2e/gerak.e2e.js`.
+  (`theme()`). Warnanya di `res/values/colors.xml` harus sama dengan `--page`. `initialViewportFitValueHint: "cover"` di
+  `capacitor.config.json` membuat halaman sejak awal setinggi layar; tanpa itu seluruh halaman melompat sekali setiap kali dibuka.
+  Layar pembuka itu memutar 600 ms pertama dari gerak pembuka (Android 12+; di bawahnya kartu logo yang diam), dan halaman
+  meneruskannya (lihat *Hong Hong dan gerak*): `start()` menjawab dari milidetik ke berapa dan di mana tengah layar, dan
+  `ready({ plays })` menjawab begitu layar pembuka diangkat. `drawable/open_*.xml` dan `interpolator/open_*.xml` dibuat
+  `node scripts/start-screen.mjs` dari `web/lib/opening.js` dan `web/lib/hong.js`; jalankan lagi setelah mengubah salah satunya.
+  Jangan memakai induk `Theme.SplashScreen` (menampilkan ikon robot bawaan Android). Gaya dan gambar butuh versi di folder dasar,
+  bukan hanya di `-v31`: tanpa itu lint menolak rilisnya. Dijaga `test/android.test.js`, `e2e/pembuka.e2e.js`, dan `e2e/gerak.e2e.js`.
 - Rekam suara memakai `MediaRecorder`; izin `RECORD_AUDIO` ada di `AndroidManifest.xml`.
 
 ## Suara
@@ -333,7 +337,7 @@ tingkat yang baru diambil saat tingkat itu dibuka.
 - Tombol/gestur Kembali Android ditangani `androidBack()` lewat plugin `@capacitor/app` (`backButton`): tutup dialog/sembulan, lalu ← atau ✕ di header, lalu Beranda; hanya di Beranda aplikasi ditutup. Tanpa plugin itu Android langsung menutup aplikasi.
 - Mode belajar (`STUDY` di `app.js`) memakai tombol ✕ Tutup, dan `#fb` tampil sebagai panel bawah (`body.study`).
 
-- Tata letak mengikuti Quizlet/Knowt: header terang sewarna halaman, kartu putih berbayang (`--shadow`), dan bilah tab bawah
+- Tata letak mengikuti Quizlet/Knowt: header terang sewarna halaman (kecuali kepala empat menu, lihat *Hong Hong dan gerak*), kartu putih berbayang (`--shadow`), dan bilah tab bawah
   (`#tabbar` di `index.html`, diisi `drawTabs()`). Bilah tab hanya tampil di halaman yang ada di `TAB_OF`, tidak di dalam
   mode belajar. Halaman akar tab (Set saya, Bacaan, Latihan) tidak punya tombol kembali. Tombol + di tengah memakai kelas
   `.fab`; jangan menambah `a[href="#read"]` atau `a[href="#latihan"]` lain di beranda (tes e2e mengkliknya).
@@ -342,7 +346,7 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   ini dan target harian (`dayCard()`), tiga set terakhir, lalu Pustaka dan Tata bahasa. Yang ditambahkan harus menjawab "apa yang
   saya kerjakan sekarang"; yang lain tempatnya di tab lain. Hitungan hari ada di `web/lib/days.js` (murni, `test/days.test.js`).
   Tesnya `e2e/beranda.e2e.js`; `skipWelcome()` dan banyak tes menunggu `.tile` di baris setnya.
-- Kepala layar: `top(judul, { kicker, back, actions })`; untuk set `setTop(d, mode, opsi)`, yang menulis jenis latihan, tingkat, dan
+- Kepala layar: `top(judul, { kicker, back, actions, act })` (`act`: adegan Hong Hong, hanya untuk menu); untuk set `setTop(d, mode, opsi)`, yang menulis jenis latihan, tingkat, dan
   bab di baris kecil di atas judul, sehingga judulnya tidak terpotong. Yang menempel di bawah kepala memakai `var(--head)`
   (tinggi kepala, diisi `underHead()`).
 - `<p>` dan `<small>` di dalam `.page` mewarnai tautannya seperti teks biasa. Tautan yang harus berwarna ditaruh di `div`.
@@ -374,7 +378,7 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
 - `web/lib/hong.js` (murni, `test/hong.test.js`): gambar SVG `hong(mood)`, suasana `MOODS`, sapaan Beranda `greeting()`, dan
   `moodOf(persen)` (mulai 80 bersorak, 50 senang, 20 menyemangati, di bawahnya ikut sedih). Di Beranda ia `sapa` (lengan
   terangkat, melambai saat diketuk). Geraknya di `style.css`, bagian "Hong Hong" (`hh-*`), dan selalu berakhir: tidak ada yang `infinite`, dan
-  "tanda hidup" (`data-k`) hanya sesekali. Hanzi sapaan ikut dihitung `scripts/hanzi-font.py`.
+  "tanda hidup" (`data-k`) hanya sesekali. Hanzi sapaan dan hanzi di tangannya ikut dihitung `scripts/hanzi-font.py`.
 - `web/lib/motion.js`: alat gerak (Web Animations API). `move()` memainkan gerak pada elemen yang **sudah** di tempat akhirnya,
   jadi tanpa gerak pun layar benar. `turnTo(way, draw)` menggeser antarlayar dengan view transitions (Chromium 111+; di
   WebView lama halaman baru langsung ada dan hanya bergeser sedikit ke tempatnya). Arahnya dari `depth()` di `app.js`: `maju`,
@@ -396,7 +400,25 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
   - Menggambar layar yang sama sekali lagi memakai `redraw()`, bukan `route()`: tidak ada yang bergerak dan gulirannya tetap.
     Lebih baik lagi ubah bagiannya saja: bintang di halaman set, atau `refill()` di halaman kata, yang hanya menyentuh bagian yang
     berbeda (rekaman suara yang sedang berjalan tidak terputus). `syncDecks()` menggambar ulang hanya bila ada yang baru.
-  - Layar pertama digambar sekali dan utuh: `firstScreen()` menunggu `firstNeeds` paling lama 250 ms.
+  - Layar pertama digambar sekali dan utuh: `firstScreen()` menunggu `firstNeeds` paling lama 250 ms (800 ms di balik pembuka).
+- **Menu** (dipilih pemilik dari tiga contoh: yang ramai). Set saya, Set baru, Bacaan, dan Latihan berkepala warna (`.podium`, warnanya
+  di `PODIUM`) dengan Hong Hong yang memegang sesuatu; Beranda tetap dengan sapaannya. Tanpa Hong Hong kepalanya seperti layar lain.
+  - `web/lib/scene.js`: yang dipegang (`figure(act)`) dan adegannya (`perform(act, svg)`). `web/lib/arrive.js`: cara setiap menu
+    datang (`arrive(menu)`) dan gerak ikon (`MOVES`, untuk bagian `.i1`, `.i2`, … di `ICONS`). Titik putar semua bagian ada di
+    `style.css`. Ikon atau adegan baru cukup ditambahkan di sana.
+  - Setiap adegan dan ikon berakhir di pose diam gambarnya, jadi tidak ada lompatan di akhir, dan tanpa gerak layarnya sama.
+    `keep()` melepas setiap gerak begitu selesai; `route()` mengakhiri sisanya dengan `release()` sebelum layar berikutnya.
+  - Isi menu terbaca dan bisa diketuk sejak bingkai pertama; ia hanya datang dari beberapa piksel di sampingnya. Adegannya diputar
+    saat menu dibuka (`openMenu()`), bukan saat Kembali dan bukan saat berganti tingkat. Blok yang bergeser harus berhenti di piksel
+    bulat (tinggi baris tanpa satuan yang hasilnya bulat), kalau tidak, hurufnya bergeser setengah piksel di akhir.
+- **Pembuka** (`web/lib/opening.js`): kartu merah logo, Hong Hong mengintip dari baliknya, melompat ke sapaannya, dan kartunya berbalik
+  menjadi kartu bab. ±2 detik; Beranda bisa diketuk setelah ±1,1 detik, dan ketukan sebelum itu mengakhirinya tanpa membuka apa pun.
+  - Kartu merahnya (`#open`) sudah ada di `index.html`. `theme.js` memutuskan apakah ada pembuka (`data-open`): hanya di sesi baru, di
+    Beranda, bukan pembukaan pertama, dengan Hong Hong, dan tanpa "kurangi gerakan". Bila aplikasi belum siap setelah 4 detik, CSS
+    menyembunyikannya dan ia tidak datang lagi.
+  - Beranda sudah digambar di bawahnya dan blok-bloknya sendiri yang bergerak, jadi tidak ada yang digambar dua kali. Yang berat atau
+    yang bisa menggambar ulang Beranda menunggu `stands` (akhir `app.js`): memuat `readings.json` di tengahnya pernah menahan
+    geraknya 150 ms.
 - `web/lib/follow.js` menunjukkan apa yang sedang diucapkan: tombol suaranya bergelombang (`.sounding`) dan kata demi kata
   kalimatnya menyala (`.lit`). Ia hanya mendengar tiga peristiwa dari `app.js`: `kartu:say` (`h`, `sentence`, `from`),
   `kartu:word` (`at`, `to`: huruf ke berapa di `h`), dan `kartu:said`. Sumber posisinya: awal setiap rekaman, `onboundary` di web,
@@ -494,7 +516,7 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
 
 - `npm test`: tes unit (node:test).
 - `npm run test:e2e`: Playwright di Chromium. Berkas di `e2e/` berjalan bersamaan, masing-masing dengan server sendiri; alat
-  bersamanya di `e2e/helpers.js` (`device`, `seed`, `studied`, `sync`, `fakeDrive`, `fakeEar`, `makeSet`, …). Tes ini memblokir
+  bersamanya di `e2e/helpers.js` (`device`, `seed`, `studied`, `sync`, `fakeDrive`, `fakeEar`, `makeSet`, `asAndroid`, …). Tes ini memblokir
   raw.githubusercontent.com supaya memakai salinan lokal. Tes dengan Capacitor tiruan (`isNativePlatform: true`) juga harus
   memblokir atau menjawab api.github.com, karena aplikasi Android mencari APK baru di sana.
 - Jawaban dialog (`#dlg-yes`) sampai ke aplikasi sesaat setelah klik. Tunggu akibatnya sebelum membuka halaman lain.
@@ -504,6 +526,9 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
 - `page.reload()` yang menggantung tepat setelah service worker berganti berasal dari Playwright, bukan dari `sw.js`: itu
   terjadi bila sesi DevTools sedang menempel pada worker lama saat worker itu berhenti. Di peramban tanpa DevTools,
   64 pergantian versi (dari 1.0.177 dan antarversi baru) tidak pernah menggantung.
+- `e2e/gerak.e2e.js`, `e2e/menu.e2e.js`, dan `e2e/pembuka.e2e.js` melihat bingkai demi bingkai. `device()` membuka aplikasinya dulu, jadi
+  pembuka hanya diputar di tes yang menghapus `sessionStorage`. Elemen di dalam SVG punya `className` berupa objek: pakai
+  `getAttribute('class')`.
 - `e2e/tampilan.e2e.js` membuka 60+ layar dan mengukur kontras semua teks, terang dan gelap (WCAG AA: 4,5:1, teks besar 3:1),
   serta memeriksa bahwa tidak ada yang keluar dari layar selebar 320 px. Layar baru ditambahkan di `tour()`.
 - Warna teks: `--t1`…`--t5` untuk nada, `--gold-ink` untuk teks emas (`--gold` terlalu pucat untuk teks di tema terang).
@@ -544,7 +569,7 @@ menahan ketukan (skill menulis 400–800 ms untuk bagian halaman), dan alat ukur
 - Nama aplikasi Xiaoka 小卡 (dulu Kartu Mandarin); ID paket Android tetap `com.joseyap.kartumandarin` karena login Google
   dan pembaruan APK bergantung padanya. Repo juga tetap bernama Kartu-Mandarin.
 - Logo dipilih pemilik: Hong Hong mengintip dari balik kartu merah bertulisan 清, di latar emas. Jangan menggantinya tanpa diminta.
-- Semua ikon (web, adaptif Android, ikon bertema satu warna, ikon lama, splash) dibuat `node scripts/app-icon.mjs` dari satu gambar
+- Semua ikon (web, adaptif Android, ikon bertema satu warna, ikon lama) dibuat `node scripts/app-icon.mjs` dari satu gambar
   SVG di skrip itu. Ubah gambarnya di sana, jangan mengedit PNG satu per satu. Ikon notifikasi pengingat (`ic_stat_xiaoka`, satu warna: Android
   hanya melihat bagian yang transparan) disebut di `capacitor.config.json`. `test/ikon.test.js` memeriksa semua ukurannya ada.
 - Statistik kunjungan web: `web/lib/stats.js` (GoatCounter, satu hitungan per kunjungan, hanya di web, bisa dimatikan di Pengaturan; DNT/GPC dihormati). Jangan menambah data lain (rute, kata yang dicari, id set) ke hitungan tanpa persetujuan pemilik. Kode situs `GOATCOUNTER` diisi pemilik; jangan menebaknya.

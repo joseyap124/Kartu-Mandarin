@@ -159,6 +159,15 @@ export function studied(S) {
   S.path = { 'hsk1-01': { w: 1, c: 1, g: 1, k: 1, t: 90, d: Date.now() - 3 * DAY, at: Date.now() - 3 * DAY }, 'hsk1-03': { w: 1, c: 1, at: Date.now() - DAY } };
   S.myReads = [{ id: 'u-1', t: '我的一天', text: '我每天早上六点起床。\n我喜欢喝茶。', tr: '', at: 1 }];
 }
+/**
+ * The app as it runs on Android: every plugin of Capacitor answers something, those in `own()` what they say. `own` runs
+ * in the page, before the app.
+ */
+export const asAndroid = (target, own) => target.addInitScript(`(() => {
+  const own = (${own})();
+  const stub = (name) => own[name] || new Proxy({}, { get: (_, k) => (k === 'addListener' ? () => Promise.resolve({ remove() {} }) : k === 'getInfo' ? () => Promise.resolve({ version: '2.0.1' }) : () => Promise.resolve({})) });
+  window.Capacitor = { isNativePlatform: () => true, getPlatform: () => 'android', Plugins: new Proxy({}, { get: (_, n) => stub(String(n)) }) };
+})()`);
 /** The question on screen, or null. */
 export const question = (page) => page.evaluate(() => { const d = document.getElementById('dlg'); return d.open ? d.querySelector('#dlg-msg').textContent : null; });
 

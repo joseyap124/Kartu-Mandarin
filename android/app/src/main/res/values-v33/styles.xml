@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Android 13 ke atas: ikonnya juga tampil bila aplikasi dibuka dari widget, pengingat, atau menu Bagikan. -->
+    <style name="AppTheme.NoActionBarLaunch" parent="AppTheme.Start">
+        <item name="android:windowSplashScreenBehavior">icon_preferred</item>
+    </style>
+</resources>

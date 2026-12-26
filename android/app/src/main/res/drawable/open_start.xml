@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layar pembuka Android 11 ke bawah (values/styles.xml): kartu logo di atas warna halaman, di tempat halaman menggambarnya. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/page" />
+    <item
+        android:width="288dp"
+        android:height="288dp"
+        android:drawable="@drawable/open_card"
+        android:gravity="center" />
+</layer-list>

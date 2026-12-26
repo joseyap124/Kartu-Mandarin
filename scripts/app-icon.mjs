@@ -1,4 +1,5 @@
-// Draws the Xiaoka (小卡) app icon and writes every size the web app and the Android app use.
+// Draws the Xiaoka (小卡) app icon and writes every size the web app and the Android app use. (The start screen of the
+// Android app is another drawing: start-screen.mjs.)
 // Run: node scripts/app-icon.mjs   (needs Playwright's Chromium, as the e2e tests do)
 //
 // Hong Hong, the mascot, looks over a red card with 清 on gold. The drawing is on a 108×108 canvas, the size of an
@@ -11,7 +12,6 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const RES = 'android/app/src/main/res';
-const INK = '#1b1513'; // the page behind the icon while the app starts
 const KEEP = 0.95; // drawn a little smaller where a launcher cuts the icon to its own shape
 
 // 清 in the heaviest weight of Noto Sans SC (SIL Open Font License, web/fonts/OFL-noto-sans-sc.txt), in a 100×100 box
@@ -71,7 +71,7 @@ const view = (svg, box, { radius = 0 } = {}) => svg.replace('viewBox="0 0 108 10
   .replace(/(<\/defs>)([\s\S]*)(<\/svg>)/, '$1<g clip-path="url(#shape)">$2</g>$3');
 
 const jobs = [];
-const out = (file, size, picture, extra = {}) => jobs.push({ file, size, svg: picture, ...extra });
+const out = (file, size, picture) => jobs.push({ file, size, svg: picture });
 const full = svg(GOLD + PICTURE), kept = svg(GOLD + smaller(PICTURE, KEEP));
 const VISIBLE = '18 18 72 72'; // what a launcher shows of an adaptive icon
 // Web app
@@ -92,25 +92,16 @@ for (const [d, f] of Object.entries(dens)) {
   out(`${RES}/mipmap-${d}/ic_launcher.png`, 48 * f, view(full, VISIBLE, { radius: 14 }));
   out(`${RES}/mipmap-${d}/ic_launcher_round.png`, 48 * f, view(kept, VISIBLE, { radius: 36 }));
 }
-// Splash screens: the icon in the middle of a dark page
-const splash = { 'drawable': [320, 480], 'drawable-port-ldpi': [240, 320], 'drawable-port-mdpi': [320, 480], 'drawable-port-hdpi': [480, 800],
-  'drawable-port-xhdpi': [720, 1280], 'drawable-port-xxhdpi': [960, 1600], 'drawable-port-xxxhdpi': [1280, 1920],
-  'drawable-land-ldpi': [320, 240], 'drawable-land-mdpi': [480, 320], 'drawable-land-hdpi': [800, 480],
-  'drawable-land-xhdpi': [1280, 720], 'drawable-land-xxhdpi': [1600, 960], 'drawable-land-xxxhdpi': [1920, 1280] };
-for (const [d, [w, h]] of Object.entries(splash)) out(`${RES}/${d}/splash.png`, [w, h], view(full, VISIBLE, { radius: 16 }), { splash: true });
 
 const browser = await chromium.launch();
 const page = await browser.newPage();
 for (const j of jobs) {
-  const [w, h] = Array.isArray(j.size) ? j.size : [j.size, j.size];
-  const s = Math.round(Math.min(w, h) * 0.34);
-  const html = j.splash
-    ? `<body style="margin:0;background:${INK};width:${w}px;height:${h}px;display:grid;place-items:center"><div style="width:${s}px;height:${s}px">${j.svg}</div></body>`
-    : `<body style="margin:0;background:transparent"><div style="width:${w}px;height:${h}px">${j.svg}</div></body>`;
-  await page.setViewportSize({ width: w, height: h });
+  const size = { width: j.size, height: j.size };
+  const html = `<body style="margin:0;background:transparent"><div style="width:${j.size}px;height:${j.size}px">${j.svg}</div></body>`;
+  await page.setViewportSize(size);
   await page.setContent(html.replace('<svg ', '<svg width="100%" height="100%" '));
   mkdirSync(dirname(join(ROOT, j.file)), { recursive: true });
-  await page.screenshot({ path: join(ROOT, j.file), omitBackground: !j.splash, clip: { x: 0, y: 0, width: w, height: h } });
+  await page.screenshot({ path: join(ROOT, j.file), omitBackground: true, clip: { x: 0, y: 0, ...size } });
 }
 await browser.close();
 writeFileSync(join(ROOT, 'web/icons/icon.svg'), full);

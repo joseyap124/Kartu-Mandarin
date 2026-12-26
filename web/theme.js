@@ -1,10 +1,14 @@
 // Runs before the first paint and before app.js. A file of its own because the page allows no inline
 // scripts (Content-Security-Policy in index.html).
 
-// A chosen light or dark theme does not flash the other one.
+// A chosen light or dark theme does not flash the other one. And the app opens with a moving start (lib/opening.js) when
+// it opens on Beranda: once per window, so not when the page is loaded again, and not without Hong Hong or movement.
 try {
-  const t = JSON.parse(localStorage.getItem('kartu-mandarin.v1') || '{}').set?.theme;
+  const s = JSON.parse(localStorage.getItem('kartu-mandarin.v1') || '{"welcome":true}');
+  const t = s.set?.theme; const again = sessionStorage.getItem('kartu-mandarin.buka');
   if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+  sessionStorage.setItem('kartu-mandarin.buka', '1');
+  if (!again && !s.welcome && s.set?.maskot !== false && !location.hash && !location.search && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.dataset.open = '';
 } catch (e) { /* storage unavailable */ }
 
 // Web: a new version may take over (sw.js) at any moment, also while this page is still loading. The next

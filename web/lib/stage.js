@@ -4,6 +4,7 @@
 // waiting, and without it the screens do the same.
 import { glance, hong, setMood } from './hong.js';
 import { calm, comeIn, confetti, countUp, hop, move, pop, shake, SLIDE, SPRING, stamp, unfold } from './motion.js';
+import { halt } from './scene.js';
 
 // Where questions come one by one, without a clock. (Kartu draws its own; a quiz against time and a mock exam stay plain.)
 const ON = ['learn', 'listen', 'tones', 'review', 'susun', 'dikte', 'artik', 'tbq', 'pasnada', 'sandhi', 'liang', 'langkah'];
@@ -182,6 +183,7 @@ function heard({ type }) {
   const figure = at === null ? app.querySelector('.hello .hong') : mate.firstElementChild;
   if (!figure) return;
   if (at !== null) clearTimeout(later);
+  halt(figure);
   if (talking) setMood(figure, 'bicara'); else if (figure.dataset.s === 'bicara') setMood(figure, rest(figure));
 }
 
@@ -264,7 +266,7 @@ export function watchStage(root, options) {
   const live = () => {
     setTimeout(live, 3200 + Math.random() * 2600);
     if (document.hidden || calm()) return;
-    const still = document.querySelectorAll('.hong[data-s=diam], .hong[data-s=sapa]');
+    const still = document.querySelectorAll('.hong[data-s=diam]:not([data-play]), .hong[data-s=sapa]:not([data-play])'); // not one that plays a scene (lib/scene.js)
     still.forEach((el) => { if (!('k' in el.dataset)) el.dataset.k = el.dataset.s === 'sapa' && Math.random() < 0.4 ? 'hai' : ''; });
     setTimeout(() => still.forEach((el) => delete el.dataset.k), 1350);
   };
