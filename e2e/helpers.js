@@ -156,7 +156,7 @@ export function studied(S) {
   S.log = Object.fromEntries(Array.from({ length: 25 }, (_, i) => [day(i), i === 5 ? [0, 0] : [20 + i, 10 + (i % 9)]]));
   S.streak = { last: day(0), n: 25, best: 40 };
   S.reads = { 'h1-01': { at: 1, score: 2, n: 3 } };
-  S.path = { 'hsk1-01': { w: 1, c: 1, g: 1, k: 1, t: 90, d: Date.now() - 3 * DAY, at: Date.now() - 3 * DAY }, 'hsk1-03': { w: 1, c: 1, at: Date.now() - DAY } };
+  S.path = { 'hsk1-21': { v: 2, c: 1, g: 1, k: 1, t: 90, d: Date.now() - 3 * DAY, at: Date.now() - 3 * DAY }, 'hsk1-23': { v: 2, c: 1, at: Date.now() - DAY } };
   S.myReads = [{ id: 'u-1', t: '我的一天', text: '我每天早上六点起床。\n我喜欢喝茶。', tr: '', at: 1 }];
 }
 /**

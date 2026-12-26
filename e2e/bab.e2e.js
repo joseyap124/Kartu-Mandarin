@@ -2,7 +2,7 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { examplesOf, linesOf, piecesOf } from '../web/lib/lesson.js';
+import { examplesOf, linesOf, partCount, piecesOf } from '../web/lib/lesson.js';
 import { shortMeaning } from '../web/lib/placement.js';
 import { chunksOf } from '../web/lib/sentence.js';
 import { URL, device, fakeDrive, fakeEar, noOverflow, open, question, seed, shot, state, stubSpeech, sync, textIs, visit as go } from './helpers.js';
@@ -18,9 +18,11 @@ function chapter(id) {
   const ch = LESSONS.find((c) => c.id === id);
   const story = STORIES.find((p) => p.id === ch.r);
   const lines = linesOf(story, ch.who);
-  const { cards } = read(`decks/hsk/${id}.json`);
+  const cards = Object.entries(ch.k).flatMap(([set, ns]) => read(`decks/hsk/${set}.json`).cards.filter((c) => ns.includes(Number(c.id))));
   return { ch, story, lines, cards, sentences: [...piecesOf(lines, ch.lv), ...examplesOf(cards)] };
 }
+/** The learner's cards of a chapter's words. */
+const cardsIn = (S, ch) => Object.entries(ch.k).flatMap(([set, ns]) => (S.decks.find((d) => d.src === set)?.cards || []).filter((c) => ns.some((n) => c.id === `${set}:${n}`)));
 const primary = (page) => page.locator('#app .btn.primary');
 /** What is on the screen of a step: its kind, and the texts an answer is worked out from (without pinyin and key hints). */
 const screen = (page) => page.evaluate(() => {
@@ -85,55 +87,64 @@ const of = (seen, kind) => seen.filter((s) => s.kind === kind);
 // Each test has its own page and storage, so three of them run at the same time.
 describe('belajar per bab', { concurrency: 3 }, () => {
   test('a chapter from the first word to the test: what is missed comes back, and each step leads to the next', async () => {
-    const x = chapter('hsk1-03');
+    const x = chapter('hsk1-23');
     const { page, errors } = await open();
     await stubSpeech(page); await fakeEar(page);
     // Whoever has not begun is shown the first chapter.
-    await textIs(page, '#pathcard', /HSK 1 · Bab 1 dari 19\s+Semua bab\s+Salam & Ungkapan[^]*Mulai: Kata baru/);
+    await textIs(page, '#pathcard', /HSK 1 · Bab 1 dari 20\s+Semua bab\s+Sapaan[^]*Mulai: Kata baru/);
     assert.equal(await primary(page).count(), 1);
     await page.locator('#pathcard a[href="#bab/1"]').click();
     await page.waitForSelector('.path');
     assert.equal(await page.locator('.path > li').count(), HSK1.length);
-    assert.match(await page.locator('.psum').innerText(), /0 dari 19 bab selesai/);
+    assert.match(await page.locator('.psum').innerText(), /0 dari 20 bab selesai/);
     assert.equal(await primary(page).count(), 1);
-    assert.match(await page.locator('.path .cur').innerText(), /Salam & Ungkapan[^]*Mulai: Kata baru/);
+    assert.match(await page.locator('.path .cur').innerText(), /Sapaan[^]*Mulai: Kata baru/);
     await noOverflow(page);
     // No chapter is locked. The whole card opens it.
     await page.locator('.path > li').nth(2).locator('.chap').click();
     await page.waitForSelector('.psteps');
-    assert.match(await page.locator('.scene').innerText(), /安妮生病了\s+Ani sakit/);
-    assert.equal(await page.locator('h2', { hasText: 'Latihan lain' }).count(), 0, 'no set yet');
+    assert.match(await page.locator('.scene').innerText(), /你家有几口人？\s+Ada berapa orang di keluargamu\?[^]*Setelah bab ini, Anda bisa .+\.$/);
+    assert.equal(await page.locator('h2', { hasText: 'Latihan lain' }).count(), 0, 'no cards yet');
 
     await primary(page).click(); // Mulai: Kata baru
     let missed = null;
     let seen = await play(page, x, (s) => s.kind === 'arti' && !missed && (missed = s.word));
-    assert.equal(of(seen, 'baru').length, 6);
+    const half = Math.ceil(x.ch.w / 2);
+    assert.equal(partCount(x.ch.w), 2);
+    assert.equal(of(seen, 'baru').length, half);
     assert.equal(seen.filter((s) => s.kind === 'arti' && s.word === missed).length, 2, `${missed} comes back`);
-    assert.equal(of(seen, 'hanzi').length, 6, 'every word once more at the end');
-    await textIs(page, '.score', /Kata baru selesai\s+11 dari 12 soal langsung benar/);
+    assert.equal(of(seen, 'hanzi').length, half, 'every word once more at the end');
+    await textIs(page, '.score', new RegExp(`Bagian 1 dari 2 selesai\\s+${2 * half - 1} dari ${2 * half} soal langsung benar`));
     let S = await state(page);
-    const set = S.decks.find((d) => d.src === 'hsk1-03');
-    assert.equal(set.cards.length, 6, 'the set was added');
-    assert.ok(set.cards.every((c) => c.reps === 1 && c.lv === 1 && c.due > Date.now()), 'the words come back in Ulasan');
-    assert.equal(set.cards.find((c) => c.h === missed).miss, 1);
-    assert.equal(S.path['hsk1-03'].w, 1);
+    const hsk = S.decks.filter((d) => /^hsk1-/.test(d.src));
+    assert.deepEqual([hsk.length, hsk.reduce((n, d) => n + d.cards.length, 0)], [19, 300], 'with none of its sets there, the whole level was added');
+    const met = () => cardsIn(S, x.ch).filter((c) => c.reps);
+    assert.equal(met().length, half);
+    assert.ok(met().every((c) => c.reps === 1 && c.lv === 1 && c.due > Date.now()), 'the words come back in Ulasan');
+    assert.equal(met().find((c) => c.h === missed).miss, 1);
+    assert.equal(S.path['hsk1-23'].v, 1);
+    await page.locator('#go').click(); // Lanjut: bagian 2
+    await play(page, x);
+    await textIs(page, '.score', /Kata baru selesai/);
+    S = await state(page);
+    assert.deepEqual([met().length, S.path['hsk1-23'].v], [x.ch.w, 2]);
 
     // The next step takes the place of this one: Back leads to the chapter, not into the step again.
     await page.locator('#go').click();
     await page.waitForSelector('#tale');
-    assert.match(page.url(), /#langkah\/hsk1-03-cerita$/);
+    assert.match(page.url(), /#langkah\/hsk1-23-cerita$/);
     await page.goBack();
     await page.waitForSelector('.psteps');
     assert.match(await page.locator('.psteps li').first().innerText(), /Kata baru[^]*Selesai/);
     assert.match(await primary(page).innerText(), /Lanjutkan: Cerita/);
     await go(page, '#');
-    await textIs(page, '#pathcard', /Bab 3 dari 19[^]*Lanjut: Cerita/);
+    await textIs(page, '#pathcard', /Bab 3 dari 20[^]*Lanjut: Cerita/);
     assert.equal(await page.locator('.steps .new').count(), 0, 'the first look at this chapter');
     await primary(page).click();
     await page.waitForSelector('#tale');
     assert.equal(await page.locator('#tale .line').count(), 1, 'line by line');
     await page.locator('#cont').click(); await page.locator('#cont').click();
-    assert.match(await page.locator('#tale .line').nth(1).innerText(), /Guru Wang/);
+    assert.match(await page.locator('#tale .line').nth(1).innerText(), /Xiao Yue/);
     assert.equal(await page.locator('#tale .line.me').count(), 1, 'Ani speaks on the right');
     assert.equal(await page.evaluate(() => window.__said.at(-1)), x.lines[2].zh);
     await page.locator('[data-lesson="readPy"]').click(); await page.locator('[data-lesson="babTr"]').click();
@@ -142,9 +153,10 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     await shot(page, 'bab-cerita');
     seen = await play(page, x, (s, k) => s.kind === 'paham' && k === x.lines.length - 2);
     assert.equal(of(seen, 'paham').length, x.story.q.length, 'a question about the story is asked once');
-    await textIs(page, '.score', /Cerita selesai\s+1 dari 2 soal benar/);
+    const n = x.story.q.length;
+    await textIs(page, '.score', new RegExp(`Cerita selesai\\s+${n - 1} dari ${n} soal benar`));
     S = await state(page);
-    assert.deepEqual([S.path['hsk1-03'].c, S.reads['b1-03'].score, S.reads['b1-03'].n], [1, 1, 2]);
+    assert.deepEqual([S.path['hsk1-23'].c, S.reads['b1-23'].score, S.reads['b1-23'].n], [1, n - 1, n]);
 
     await page.locator('#go').click();
     await page.waitForSelector('.gexp');
@@ -155,13 +167,13 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     seen = await play(page, x, (s) => s.kind === 'isi' && !gap && (gap = s.tr));
     assert.equal(of(seen, 'isi').filter((s) => s.tr === gap).length, 2, 'a gap that was missed is asked once more');
     S = await state(page);
-    assert.equal(S.path['hsk1-03'].g, 1);
+    assert.equal(S.path['hsk1-23'].g, 1);
     assert.ok(x.ch.g.every((g) => S.grams[g.p].at), 'the patterns count as opened in Tata bahasa');
 
     // By way of Beranda: what was finished since gets its tick there, once, and the button leads on.
     await go(page, '#');
     await textIs(page, '#pathcard', /Lanjut: Kalimat/);
-    assert.deepEqual(await page.locator('.steps .new a').evaluateAll((els) => els.map((e) => e.getAttribute('href'))), ['#langkah/hsk1-03-cerita', '#langkah/hsk1-03-tata']);
+    assert.deepEqual(await page.locator('.steps .new a').evaluateAll((els) => els.map((e) => e.getAttribute('href'))), ['#langkah/hsk1-23-cerita', '#langkah/hsk1-23-tata']);
     await go(page, '#bab/1'); await page.waitForSelector('.path'); await go(page, '#');
     await textIs(page, '#pathcard', /Lanjut: Kalimat/);
     assert.equal(await page.locator('.steps .new').count(), 0, 'only once');
@@ -171,7 +183,7 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     seen = await play(page, x, (s) => s.kind === 'susun' && !hard && (hard = s.tr));
     assert.equal(of(seen, 'susun').filter((s) => s.tr === hard).length, 2);
     assert.equal(seen.slice(-3).every((s) => s.kind === 'ucap'), true, 'three sentences to say at the end');
-    assert.equal((await state(page)).path['hsk1-03'].k, 1);
+    assert.equal((await state(page)).path['hsk1-23'].k, 1);
 
     await page.locator('#go').click();
     await page.waitForSelector('#stage [role="progressbar"]');
@@ -181,18 +193,18 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     assert.equal(await page.locator('.score .seal').textContent(), '合格');
     await shot(page, 'bab-selesai');
     S = await state(page);
-    assert.ok(S.path['hsk1-03'].t === 100 && S.path['hsk1-03'].d > 0);
-    assert.match(await page.locator('#go').innerText(), /Bab berikutnya: Makanan & Minuman/);
+    assert.ok(S.path['hsk1-23'].t === 100 && S.path['hsk1-23'].d > 0);
+    assert.match(await page.locator('#go').innerText(), /Bab berikutnya: Umur dan angka/);
     await page.locator('#go').click();
-    await textIs(page, 'header.top h1', /Makanan & Minuman/);
+    await textIs(page, 'header.top h1', /Umur dan angka/);
 
     await go(page, '#bab/1');
     await page.waitForSelector('.path .done');
     assert.equal(await page.locator('.path .done.new').count(), 1, 'passed since the list was last seen: its tick comes in');
-    assert.match(await page.locator('.psum').innerText(), /1 dari 19 bab selesai\s+6 kata dipelajari/);
-    assert.match(await page.locator('.path .cur').innerText(), /Makanan & Minuman/);
+    assert.match(await page.locator('.psum').innerText(), new RegExp(`1 dari 20 bab selesai\\s+${x.ch.w} kata dipelajari`));
+    assert.match(await page.locator('.path .cur').innerText(), /Umur dan angka/);
     await go(page, '#');
-    await textIs(page, '#pathcard', /Bab 4 dari 19[^]*Makanan & Minuman[^]*Mulai: Kata baru/);
+    await textIs(page, '#pathcard', /Bab 4 dari 20[^]*Umur dan angka[^]*Mulai: Kata baru/);
     await go(page, '#bab/1'); await page.waitForSelector('.path .done');
     assert.equal(await page.locator('.path .done.new').count(), 0, 'only once');
     assert.deepEqual(errors, []);
@@ -200,15 +212,15 @@ describe('belajar per bab', { concurrency: 3 }, () => {
   });
 
   test('the end of a step: Hong Hong is as glad as the answers were good', async () => {
-    const x = chapter('hsk1-01');
+    const x = chapter('hsk1-21');
     const { page, errors } = await open();
     await stubSpeech(page);
     const end = async (wrong, text, mood) => {
-      await go(page, '#langkah/hsk1-01-cerita');
+      await go(page, '#langkah/hsk1-21-cerita');
       await play(page, x, wrong);
       await textIs(page, '.score', text);
       assert.equal(await page.locator('.score .hong').getAttribute('data-s'), mood);
-      await go(page, '#bab/hsk1-01');
+      await go(page, '#bab/hsk1-21');
     };
     await end((s) => s.kind === 'paham', /Cerita selesai\s+0 dari 3 soal benar/, 'salah');
     await end(() => false, /Cerita selesai\s+Semua soal tentang cerita ini benar/, 'senang');
@@ -217,10 +229,10 @@ describe('belajar per bab', { concurrency: 3 }, () => {
   });
 
   test('the test of a chapter: leaving asks once something was answered, and below 80% the chapter stays open', async () => {
-    const x = chapter('hsk1-01');
+    const x = chapter('hsk1-21');
     const { page, errors } = await open();
     await stubSpeech(page);
-    await go(page, '#bab/hsk1-01');
+    await go(page, '#bab/hsk1-21');
     await page.locator('.psteps a', { hasText: 'Tes bab' }).click();
     await page.waitForSelector('#stage [role="progressbar"]');
     await page.locator('header.top a.icon').click(); // nothing answered yet
@@ -239,27 +251,27 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     assert.equal(await page.locator('.seal').count(), 0);
     assert.match(await page.locator('.sec h2').innerText(), new RegExp(`Perlu diulang \\(${seen.length + 1}\\)`));
     let S = await state(page);
-    assert.ok(!S.path['hsk1-01'].d);
+    assert.ok(!S.path['hsk1-21'].d);
     await page.locator('#go').click(); // Coba lagi
     await play(page, x);
     await textIs(page, '.score', /Bab 1 selesai!/);
     S = await state(page);
-    assert.equal(S.path['hsk1-01'].t, 100);
+    assert.equal(S.path['hsk1-21'].t, 100);
     // The chapter is finished, its other steps can still be done.
-    await go(page, '#bab/hsk1-01');
+    await go(page, '#bab/hsk1-21');
     await page.waitForSelector('.psteps');
     assert.equal(await page.locator('.psteps .st svg').count(), 1);
     assert.match(await page.locator('.psteps').innerText(), /Nilai terbaik 100%/);
-    assert.match(await primary(page).innerText(), /Bab berikutnya: Orang & Keluarga/);
+    assert.match(await primary(page).innerText(), /Bab berikutnya: Nama dan asal/);
     assert.deepEqual(errors, []);
     await page.close();
   });
 
   test('a long chapter teaches its words in parts; words known already are left out', async () => {
-    const x = chapter('hsk1-04');
+    const x = chapter('hsk3-14');
     const { page, errors } = await open();
     await stubSpeech(page);
-    await go(page, '#langkah/hsk1-04-kata');
+    await go(page, '#langkah/hsk3-14-kata');
     await page.waitForSelector('#sure');
     await page.locator('#sure').click(); // known already: only asked at the end of this part
     const seen = await play(page, x);
@@ -267,11 +279,12 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     const n = of(seen, 'baru').length + 1;
     assert.deepEqual([of(seen, 'arti').length + of(seen, 'suara').length, of(seen, 'hanzi').length], [n - 1, n]);
     let S = await state(page);
-    const cards = () => S.decks.find((d) => d.src === 'hsk1-04').cards;
+    const cards = () => cardsIn(S, x.ch);
+    assert.equal(cards().length, x.ch.w);
     assert.equal(cards().filter((c) => c.reps).length, n);
     assert.equal(new Set(cards().filter((c) => c.reps).map((c) => c.ivl)).size, 2, 'the word known already comes back later than the others');
-    await go(page, '#bab/hsk1-04');
-    await textIs(page, '.psteps', /20 kata · bagian 2 dari 3/);
+    await go(page, '#bab/hsk3-14');
+    await textIs(page, '.psteps', new RegExp(`${x.ch.w} kata · bagian 2 dari 3`));
     await primary(page).click();
     const second = await play(page, x);
     assert.equal(of(second, 'baru').some((s) => of(seen, 'baru').some((o) => o.word === s.word)), false, 'part 2 brings other words');
@@ -280,7 +293,7 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     await textIs(page, '.score', /Kata baru selesai/);
     S = await state(page);
     assert.ok(cards().every((c) => c.reps === 1));
-    assert.equal(S.path['hsk1-04'].w, 3);
+    assert.equal(S.path['hsk3-14'].v, 3);
     assert.deepEqual(errors, []);
     await page.close();
   });
@@ -323,11 +336,11 @@ describe('belajar per bab', { concurrency: 3 }, () => {
   });
 
   test('saying a sentence: the words not heard are named; without a recognizer it is recorded instead', async () => {
-    const x = chapter('hsk1-08');
+    const x = chapter('hsk1-28');
     const { page, errors } = await open();
     await stubSpeech(page); await fakeEar(page);
     const toSpeaking = async () => { while ((await screen(page)).kind === 'susun') await answer(page, x); };
-    await go(page, '#langkah/hsk1-08-kalimat');
+    await go(page, '#langkah/hsk1-28-kalimat');
     await page.waitForSelector('#app .bank');
     await toSpeaking();
     const { line, said } = await screen(page);
@@ -354,8 +367,8 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     await textIs(page, '.score', /Kalimat selesai/);
     // A browser without speech recognition
     await page.evaluate(() => { for (const k of ['webkitSpeechRecognition', 'SpeechRecognition']) Object.defineProperty(window, k, { value: undefined, configurable: true, writable: true }); });
-    await go(page, '#bab/hsk1-08'); await page.waitForSelector('.psteps');
-    await go(page, '#langkah/hsk1-08-kalimat');
+    await go(page, '#bab/hsk1-28'); await page.waitForSelector('.psteps');
+    await go(page, '#langkah/hsk1-28-kalimat');
     await page.waitForSelector('#app .bank');
     await toSpeaking();
     assert.equal(await page.locator('#speak').count(), 0);
@@ -365,26 +378,55 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     await page.close();
   });
 
-  test('a chapter and its set lead to each other, and a mode closes to where it was opened', async () => {
+  test('the words of a chapter come from several sets: those missing are added, and its other exercises have just these words', async () => {
     const { page, errors } = await open();
     await stubSpeech(page);
-    await go(page, '#langkah/hsk1-03-kata'); // adds the set
+    const { ch, cards } = chapter('hsk1-23');
+    const sets = Object.keys(ch.k);
+    assert.ok(sets.length > 1);
+    // Sentences with these words need no set.
+    await go(page, '#langkah/hsk1-23-kalimat');
+    await page.waitForSelector('#app .bank');
+    assert.equal((await state(page)).decks.some((d) => /^hsk/.test(d.src)), false);
+    await go(page, '#langkah/hsk1-23-kata');
     await page.waitForSelector('#sure');
-    const id = (await state(page)).decks.find((d) => d.src === 'hsk1-03').id;
+    let S = await state(page);
+    const id = S.decks.find((d) => d.src === sets[0]).id;
+    // A set that was deleted comes back alone, and the steps wait for it: what is left of the words does not count as all.
+    await seed(page, (s) => { s.decks = s.decks.filter((d) => d.src !== sets[1]); for (const c of cardsIn(s, ch)) c.lv = 1; });
+    await go(page, '#bab/hsk1-23');
+    await textIs(page, '.psteps', new RegExp(`${ch.w} kata`));
+    assert.equal(await page.locator('.psteps .st svg').count(), 0);
+    await stubSpeech(page);
+    await go(page, '#langkah/hsk1-23-kata');
+    await page.waitForSelector('#sure');
+    S = await state(page);
+    assert.deepEqual([cardsIn(S, ch).length, S.decks.filter((d) => /^hsk1-/.test(d.src)).length], [ch.w, 19]);
     await go(page, `#deck/${id}`);
-    await page.locator('a.pathrow[href="#bab/hsk1-03"]').click();
+    await page.locator('a.pathrow[href="#bab/1"]').click();
+    await page.waitForSelector('.path');
+    await go(page, '#bab/hsk1-23');
     await page.waitForSelector('.psteps');
     await page.locator('.more .chip', { hasText: 'Kartu' }).click();
     await page.waitForSelector('.card');
-    assert.equal(await page.locator('header.top a.icon').first().getAttribute('href'), '#bab/hsk1-03');
+    assert.match(await page.locator('header.top h1').innerText(), /^Kartu · HSK 1 · Bab 3\s+Keluarga$/i);
+    assert.equal(await page.locator('header.top a.icon').first().getAttribute('href'), '#bab/hsk1-23');
+    // Opened anew there, before the lessons are loaded, it is the same.
+    await page.reload(); await page.waitForSelector('.card');
+    assert.match(await page.locator('#app').innerText(), new RegExp(`1 / ${ch.w}\\b`));
     await page.locator('header.top a.icon').first().click();
+    await page.waitForSelector('.psteps');
+    await go(page, '#match/bab-hsk1-23');
+    await page.waitForSelector('.mtile, .match, #app button');
+    assert.ok(cards.some((c) => c.h === '姐姐'));
+    await go(page, '#deck/bab-hsk1-23');
     await page.waitForSelector('.psteps');
     await go(page, `#deck/${id}`);
     await page.locator('.modes a', { hasText: 'Kartu' }).click();
     await page.waitForSelector('.card');
     assert.equal(await page.locator('header.top a.icon').first().getAttribute('href'), `#deck/${id}`);
     // Addresses that do not exist
-    for (const bad of ['#bab/hsk1-99', '#langkah/hsk1-03-apa', '#langkah/x']) {
+    for (const bad of ['#bab/hsk1-99', '#bab/hsk1-03', '#flash/bab-hsk1-99', '#langkah/hsk1-23-apa', '#langkah/x']) {
       await go(page, '#'); await page.waitForSelector('.daycard');
       await go(page, bad);
       await page.waitForSelector('.path');
@@ -433,26 +475,27 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     const drive = fakeDrive();
     const [a, b] = await Promise.all([device(drive), device(drive)]);
     const old = Date.now() - 5000;
-    await seed(a, (S) => { S.path = { 'hsk1-07': { w: 3, c: 1, at: old } }; });
-    await textIs(a, '#pathcard', /Bab 7 dari 19[^]*Angka, Ukuran & Kata Satuan[^]*Lanjut: Tata bahasa/);
+    await seed(a, (S) => { S.path = { 'hsk1-27': { v: 2, c: 1, at: old } }; });
+    await textIs(a, '#pathcard', /Bab 7 dari 20[^]*Jam dan kegiatan harian[^]*Lanjut: Tata bahasa/);
     assert.deepEqual(await a.locator('.steps li').evaluateAll((els) => els.map((e) => `${e.className} ${e.innerText.replace(/\s+/g, ' ').trim()}`.trim())),
       ['ok Kata selesai', 'ok Cerita selesai', 'now Tata bahasa', 'Kalimat', 'Tes']);
-    assert.equal(await a.locator('.steps [aria-current="step"]').getAttribute('href'), '#langkah/hsk1-07-tata');
-    assert.equal(await primary(a).getAttribute('href'), '#langkah/hsk1-07-tata');
+    assert.equal(await a.locator('.steps [aria-current="step"]').getAttribute('href'), '#langkah/hsk1-27-tata');
+    assert.equal(await primary(a).getAttribute('href'), '#langkah/hsk1-27-tata');
     await a.locator('#pathcard a[href="#bab/1"]').click();
     await a.waitForSelector('.path .cur');
     assert.ok(await a.locator('.path .cur .btn').evaluate((e) => { const r = e.getBoundingClientRect(); return r.top > 0 && r.bottom < innerHeight; }), 'the list opens at that chapter');
     assert.equal(await sync(a), 'ok');
     assert.equal(await sync(b), 'ok');
-    assert.deepEqual((await state(b)).path, { 'hsk1-07': { w: 3, c: 1, at: old } });
+    assert.deepEqual((await state(b)).path, { 'hsk1-27': { v: 2, c: 1, at: old } });
     await go(b, '#');
     await textIs(b, '#pathcard', /Bab 7/);
     // All of HSK 1 is finished: HSK 2 is next. After the last level there is nothing to go on with.
+    // Finished before 2.0.6, when HSK 1 had other chapters, it counts as well.
     const finish = (list) => seed(b, (S) => { for (const c of list) S.path[c.id] = { t: 90, d: old, at: old }; });
-    await finish(HSK1);
+    await finish([...new Set(HSK1.flatMap((c) => Object.keys(c.k)))].map((id) => ({ id })));
     await textIs(b, '#pathcard', /HSK 2 · Bab 1 dari 15[^]*Mulai: Kata baru/);
     await go(b, '#bab/1');
-    await textIs(b, '.psum', /19 dari 19 bab selesai/);
+    await textIs(b, '.psum', /20 dari 20 bab selesai/);
     assert.equal(await primary(b).count(), 0);
     await b.locator('.path > li').last().locator('.chap').click();
     await b.waitForSelector('.psteps');

@@ -14,18 +14,19 @@ async function chapters(page, at, look) {
   const opt = () => page.locator('#stage .opt').last().click();
   /** The step that is open has been answered, so it asks before it is left. */
   const leave = async (h) => { await page.evaluate((x) => { location.hash = x; }, h); await page.locator('#dlg-yes').click(); };
-  await at('#bab/1', 'daftar bab', '.path .done'); await at('#bab/hsk1-03', 'bab', '.psteps');
-  await at('#langkah/hsk1-03-kata', 'kata baru', '#sure');
+  await at('#bab/1', 'daftar bab', '.path .done'); await at('#bab/hsk1-23', 'bab', '.psteps');
+  await at('#langkah/hsk1-23-kata', 'kata baru', '#sure');
   while (await page.locator('#sure').count()) await next();
   await look('kata, soal'); await opt(); await look('kata, jawaban');
-  await leave('#langkah/hsk1-03-cerita'); await at('#langkah/hsk1-03-cerita', 'cerita bab', '#tale .me'); await next(); await look('cerita bab, soal'); await opt(); await next(); await opt(); await next();
+  await leave('#langkah/hsk1-23-cerita'); await at('#langkah/hsk1-23-cerita', 'cerita bab', '#tale .me'); await next(); await look('cerita bab, soal');
+  while (!(await page.locator('.pend').count())) { await opt(); await next(); }
   await page.waitForSelector('.pend'); await look('cerita bab, selesai');
-  await at('#langkah/hsk1-03-tata', 'pola', '.gexp'); await page.locator('#full summary').click(); await page.waitForSelector('#full .gex li'); await look('pola, penjelasan lengkap');
+  await at('#langkah/hsk1-23-tata', 'pola', '.gexp'); await page.locator('#full summary').click(); await page.waitForSelector('#full .gex li'); await look('pola, penjelasan lengkap');
   await opt(); await look('pola, jawaban'); await next(); await look('isian'); await opt(); await look('isian, jawaban');
-  await leave('#langkah/hsk1-03-kalimat'); await at('#langkah/hsk1-03-kalimat', 'kalimat bab', '#app .bank');
+  await leave('#langkah/hsk1-23-kalimat'); await at('#langkah/hsk1-23-kalimat', 'kalimat bab', '#app .bank');
   while (await page.locator('#app .bank').count()) { await page.locator('#idk').click(); await next(); }
   await look('ucapkan'); await page.locator('#speak').click(); await page.waitForSelector('#line .unheard'); await look('ucapkan, terdengar');
-  await leave('#langkah/hsk1-03-tes'); await at('#langkah/hsk1-03-tes', 'tes bab', '#stage [role=progressbar]');
+  await leave('#langkah/hsk1-23-tes'); await at('#langkah/hsk1-23-tes', 'tes bab', '#stage [role=progressbar]');
   while (!(await page.locator('.pend').count())) { if (await page.locator('#idk').count()) await page.locator('#idk').click(); else await opt(); await next(); }
   await look('tes bab, nilai');
   await at('#bab/4', 'daftar bab, HSK 4', '.path'); await at('#bab/hsk4-14', 'bab, cerita dalam bagian', '.psteps');
@@ -134,6 +135,14 @@ test('size: nothing sticks out on a phone 320 px wide', async () => {
   const found = [];
   await tour(page, async (name) => { found.push(...(await page.evaluate(outside)).map((x) => `${name}: ${x}`)); });
   assert.deepEqual(found, []);
+  // Counting to ten: the marks between the words are where such a line is broken, also when it is to be spoken.
+  await visit(page, '#dengarp/b1-24'); await page.locator('input[name=lshow][value=tr]').check({ force: true });
+  assert.deepEqual(await page.evaluate(outside), []);
+  assert.ok(await page.evaluate(() => { // the speaking screen draws its line larger, in the same way
+    const line = [...document.querySelectorAll('#ltrans .sent')].find((e) => e.querySelectorAll('ruby').length > 12);
+    line.className = 'sent hz gq'; line.style.width = '260px';
+    return line.scrollWidth <= line.clientWidth + 1;
+  }));
   await page.context().close();
 });
 
@@ -172,7 +181,7 @@ test('the title of a set stands whole in the header, also the longest ones on a 
   }
   // What stands under the header takes its height into account: Kartu fits the screen, the player sticks right below.
   await visit(page, `#flash/${a}`); await page.waitForSelector('.card');
-  assert.match(await page.locator('.top h1').innerText(), /^Kartu · HSK \d · Bab \d+\s/i);
+  assert.match(await page.locator('.top h1').innerText(), /^Kartu · [^\n]+\n+\S/i);
   assert.ok(await page.evaluate(() => document.documentElement.scrollHeight <= innerHeight + 1), 'Kartu does not scroll');
   await visit(page, '#dengarp/b1-07'); await page.waitForSelector('.lplayer');
   await page.evaluate(() => scrollTo(0, 400));
@@ -200,7 +209,7 @@ test('a notice in a study mode covers neither ✕ nor the progress nor the quest
     const now = await covered();
     assert.deepEqual([now.shown, now.right, now.hit], [true, true, []], now.text);
   };
-  await visit(page, '#langkah/hsk1-03-kata'); await page.waitForSelector('#stage [role=progressbar]'); await seen(/6 kata bab ini masuk ke Set saya/);
+  await visit(page, '#langkah/hsk1-23-kata'); await page.waitForSelector('#stage [role=progressbar]'); await seen(/\d+ kata masuk ke Set saya/);
   await visit(page, `#flash/${id}`); await page.waitForSelector('.card');
   await page.locator('#track').click(); await seen(/Lacak kemajuan/);
   await page.locator('#autosay').click(); await seen(/dibacakan|Suara otomatis/); await page.locator('#autosay').click(); await seen(/dibacakan|Suara otomatis/);

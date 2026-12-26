@@ -565,6 +565,7 @@
 他们赶到医院的时候，爷爷已经醒过来了，躺在病床上打着点滴。 | Ketika mereka tiba di rumah sakit, Kakek sudah siuman dan berbaring di ranjang dengan infus terpasang.
 他睁开眼睛，看见一家人都来了，有点儿不好意思：“看把你们急得{de}！没有什么事，就是有点儿晕{yūn}。” | Dia membuka matanya, melihat seluruh keluarga datang, dan merasa agak malu, "Lihat kalian, sampai panik begitu! Tidak apa-apa, cuma agak pusing."
 医生说是中暑，幸好发现得早。 | Dokter berkata itu sengatan panas, untungnya diketahui lebih awal.
+“要是再晚一点儿送来，病情很可能会加重。” | "Kalau dibawa sedikit lebih lambat lagi, kondisinya sangat mungkin memburuk."
 “每年夏天，都有老人因为中暑被送到医院来，严重的甚至会死亡。 | "Setiap musim panas, selalu ada lansia yang dibawa ke rumah sakit karena sengatan panas; yang parah bahkan bisa meninggal.
 老人对热的感觉没有年轻人那么灵敏，等觉得不舒服的时候，往往已经晚了。” | Kepekaan lansia terhadap panas tidak setajam anak muda; ketika merasa tidak enak badan, sering kali sudah terlambat."
 ! 点滴 | diǎndī | infus
@@ -1271,7 +1272,7 @@
 ? Bagaimana tanggapan Pak Hasan setelah Da Wen menjelaskan situasinya? | *Mengizinkan biji Hainan dan memperpanjang batas waktu | Dia langsung membatalkan seluruh kontrak kerja sama mereka | Dia meminta ganti rugi atas keterlambatan | Dia sama sekali tidak membalas pesan Da Wen
 ? Apa yang dilewatkan Da Wen karena pulang larut? | *Pertama kali Shanshan memanggil "Papa" | Pesta ulang tahun pertama Shanshan | Langkah pertama Shanshan di rumah | Kunjungan Pak Hasan ke rumah mereka
 
-@ b6-10 | 太奶奶的青春 | Masa muda Nenek Buyut
+@ b6-10 | 太奶奶的青春 | Masa muda nenek buyut
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 大文 | Dà Wén | Da Wen (nama orang)
 ! 山山 | Shānshan | Shanshan (nama bayi)
@@ -1749,6 +1750,7 @@
 有一家公司来自澳大利亚的昆士兰州，老板说他们的咖啡长{zhǎng}在海拔很低的地方，味道很柔和。 | Ada sebuah perusahaan dari negara bagian Queensland di Australia; pemiliknya berkata kopi mereka tumbuh di tempat yang ketinggiannya sangat rendah, rasanya sangat lembut.
 大文告诉他，云南的咖啡长{zhǎng}在海拔一千多米的山上，白天热，晚上凉，所以味道更丰富。 | Da Wen memberitahunya bahwa kopi Yunnan tumbuh di gunung dengan ketinggian lebih dari seribu meter; siang panas, malam sejuk, sehingga rasanya lebih kaya.
 两个人聊了半个小时，交换了名片。 | Keduanya mengobrol setengah jam dan bertukar kartu nama.
+大文觉得，同行{tóngháng}之间不只有竞争，也可以互相学习。 | Menurut Da Wen, antara rekan seprofesi tidak hanya ada persaingan, tetapi juga bisa saling belajar.
 ! 转 | zhuàn | berkeliling
 ! 品牌 | pǐnpái | merek
 ! 规模 | guīmó | skala
@@ -2424,7 +2426,7 @@
 ? Apa tawaran grup makanan besar kepada Da Wen? | *Membeli seluruh perusahaannya | Bekerja sama membuka kebun di Yunnan | Meminjamkan uang tanpa bunga | Membeli kopi dalam jumlah besar
 ? Apa keputusan akhir Da Wen? | *Menolak tawaran itu dengan sopan | Menjual seluruh perusahaannya | Menjual separuh perusahaannya | Menjual perusahaan kepada A Qiang
 
-@ b6-18 | 新同事 | Rekan Kerja Baru
+@ b6-18 | 新同事 | Rekan kerja baru
 十二月，“山里的咖啡”的网上商店开始运营了。 | Bulan Desember, toko daring "Kopi dari Gunung" mulai beroperasi.
 第一个星期，订单比大文想象的多了一倍，公司里的几个职员忙得连午饭都没有时间吃。 | Minggu pertama, pesanan dua kali lipat dari yang dibayangkan Da Wen; beberapa pegawai di perusahaan sampai tidak sempat makan siang.
 大文明白，只{zhǐ}靠现在这几个人是不够的，公司正是用人的时候。 | Da Wen paham, hanya mengandalkan beberapa orang ini tidak cukup; perusahaan sedang butuh orang.
@@ -2545,7 +2547,7 @@
 ? Mengapa Akuntan Gao sulit mendapat pekerjaan? | *Banyak perusahaan menganggapnya terlalu tua | Dia sama sekali tidak berpengalaman dalam akuntansi | Dia tidak tinggal di Beijing | Dia tidak bisa memakai komputer
 ? Apa yang dilakukan Da Wen setelah melihat gambar Shanshan? | *Menyusun ulang jadwal piket | Berhenti bekerja selama sebulan | Menutup toko daringnya | Merekrut lebih banyak pegawai
 
-@ b6-19 | 一家人的钱 | Uang Satu Keluarga
+@ b6-19 | 一家人的钱 | Uang satu keluarga
 春节放假，安妮和大文带着山山回爷爷奶奶家过年。 | Saat libur Imlek, Ani dan Da Wen membawa Shanshan ke rumah Kakek dan Nenek untuk merayakan tahun baru.
 吃完年夜饭，一家人坐在电视前聊天，聊着聊着，就聊到了钱。 | Selesai makan malam tahun baru, sekeluarga duduk mengobrol di depan televisi, dan lama-lama obrolan sampai ke soal uang.
 爷爷退休以后，每天的事情就是看股市。 | Sejak pensiun, kegiatan Kakek setiap hari adalah memantau pasar saham.
@@ -2674,7 +2676,7 @@
 ? Bagaimana Ani dan Da Wen membayar rumah mereka? | *Uang muka dari tabungan, sisanya pinjaman bank | Seluruhnya dari uang hadiah pernikahan mereka | Kakek yang membayar semuanya tanpa pinjaman | Dengan uang kiriman ayah Ani dari Jakarta
 ? Apa yang dilakukan perusahaan untuk rekan yang piket saat Imlek? | *Memberi tambahan gaji dan libur | Memberi beberapa lembar tiket lotre | Memberi sebuah mesin kopi baru | Tidak memberi apa-apa sama sekali
 
-@ b6-20 | 假的“山里的咖啡” | "Kopi dari Gunung" Palsu
+@ b6-20 | 假的“山里的咖啡” | "Kopi dari Gunung" palsu
 三月初的一个晚上，安妮坐在沙发上，打开手机看这个月的账单。 | Suatu malam di awal Maret, Ani duduk di sofa dan membuka ponselnya untuk melihat tagihan bulan ini.
 房贷、水电、山山的幼儿园、给印尼爸爸妈妈的钱……一笔一笔加起来，支出比上个月多了不少。 | Cicilan rumah, air dan listrik, TK Shanshan, uang untuk ayah-ibu di Indonesia... dijumlahkan satu per satu, pengeluaran jauh lebih banyak daripada bulan lalu.
 她的薪水不算低，可是每个月月底，卡里的余额总是不多。 | Gajinya tidak bisa dibilang rendah, tetapi setiap akhir bulan saldo di kartunya selalu tidak banyak.
@@ -2822,7 +2824,7 @@
 ? Mengapa Da Wen menolak perusahaan investasi dari Jakarta? | *Kebun kopi desa tak cukup untuk seratus kedai | Pak Hasan sama sekali tidak menyukai perusahaan itu | Mereka menawar harga kopi terlalu murah | Ani tidak setuju dengan rencana itu
 ? Bagaimana dana untuk anak-anak desa dikumpulkan? | *Satu yuan dari setiap bungkus kopi yang terjual | Dari ganti rugi seratus ribu yuan yang dibayar toko palsu | Dari tabungan Shanshan di bank | Dari pinjaman bank dengan bunga rendah
 
-@ b6-21 | 等雨 | Menunggu Hujan
+@ b6-21 | 等雨 | Menunggu hujan
 五一放假，安妮和大文带着山山，又去了一趟云南的村子。 | Saat libur Hari Buruh, Ani dan Da Wen membawa Shanshan pergi lagi ke desa di Yunnan.
 飞机快到昆明的时候，安妮让山山看窗外：下面是一片一片的山，山和山之间，是很深的沟。 | Ketika pesawat hampir tiba di Kunming, Ani menyuruh Shanshan melihat ke luar jendela: di bawah ada gunung-gunung yang berderet, dan di antara gunung-gunung itu ada lembah-lembah yang dalam.
 大文说：“云南大部分地方都是高原，地形很复杂，有高山，有平地，也有草原。” | Da Wen berkata, "Sebagian besar Yunnan adalah dataran tinggi, topografinya rumit: ada gunung tinggi, tanah datar, juga padang rumput."
@@ -2990,7 +2992,7 @@
 ? Mengapa Paman tidak gembira melihat bunga kopi? | *Tanpa hujan, bunga rontok dan pohon tak berbuah | Bunganya terlalu sedikit dibanding tahun-tahun sebelumnya | Warna bunganya tidak seperti biasa | Dia tidak suka bau bunga kopi
 ? Apa yang ditulis Da Wen di papan logam kecil? | *Pohon Shanshan | Kopi dari Gunung | Kebun Paman | Hari Buruh
 
-@ b6-22 | 爬山 | Mendaki Gunung
+@ b6-22 | 爬山 | Mendaki gunung
 五月底的一个周末，天气特别晴朗。 | Suatu akhir pekan di akhir Mei, cuacanya sangat cerah.
 爷爷一早就打来电话：“今天湿度低，又不太热，我们去爬香山吧！” | Pagi-pagi Kakek sudah menelepon, "Hari ini kelembapannya rendah dan tidak terlalu panas, ayo kita mendaki Xiangshan!"
 奶奶在电话那头说：“你都七十岁了，还{hái}爬什么山？” | Nenek berkata di ujung telepon, "Kamu sudah tujuh puluh tahun, masih mau mendaki gunung segala?"
@@ -3163,7 +3165,10 @@
 ? Mengapa mereka berteduh di gazebo kayu? | *Tiba-tiba turun hujan deras dengan petir | Shanshan lelah dan ingin beristirahat | Kaki Kakek sakit setelah lama berjalan | Mereka ingin makan siang di sana
 ? Apa yang dilakukan Mantou ketika Ani dan Shanshan pulang? | *Duduk di pintu sambil menggigit tikus | Tidur nyenyak di atas sofa | Bermain dengan semut di halaman | Menunggu mereka dengan tenang di dekat jendela
 
-@ b6-23 | 台风来了 | Topan Datang
+@ b6-23 | 台风来了 | Topan datang
+! 李白 | Lǐ Bái | Li Bai (penyair Dinasti Tang)
+! 床前明月光 | chuáng qián míng yuèguāng | cahaya bulan terang di depan ranjang
+! 疑是地上霜 | yí shì dìshang shuāng | kukira embun beku di atas tanah
 七月的北京非常炎热，白天常常有三十七八度。 | Beijing pada bulan Juli sangat panas terik; siang hari sering mencapai tiga puluh tujuh, tiga puluh delapan derajat.
 有_时候下午会下一场{cháng}阵雨，可是雨停了以后，空气更热、更闷了。 | Kadang-kadang sore hari turun hujan sebentar, tetapi setelah hujan berhenti, udara malah makin panas dan pengap.
 幼儿园放暑假了，安妮和大文白天都要上班，就把山山送到了爷爷奶奶家。 | TK sudah libur musim panas; Ani dan Da Wen harus bekerja di siang hari, jadi Shanshan dititipkan di rumah Kakek dan Nenek.
@@ -3301,6 +3306,7 @@
 
 那天晚上，月光很亮。 | Malam itu, cahaya bulan sangat terang.
 爷爷搬了两把椅子到楼顶，跟山山一起看月亮。 | Kakek membawa dua kursi ke atap dan menonton bulan bersama Shanshan.
+爷爷教她念李白的诗：“床前明月光，疑是地上霜。” | Kakek mengajarinya puisi Li Bai, "Di depan ranjang cahaya bulan begitu terang, kukira embun beku di atas tanah."
 山山问：“月亮上有人吗？” | Shanshan bertanya, "Di bulan ada orang tidak?"
 爷爷说：“现在没有。不过，很多国家都想把人送到月球上去，我们中国在太空里也有自己的空间站了。” | Kakek berkata, "Sekarang tidak ada. Tetapi banyak negara ingin mengirim orang ke bulan, dan negara kita juga sudah punya stasiun luar angkasa sendiri di luar angkasa."
 “那他们在太空里怎么呼吸？” | "Lalu bagaimana mereka bernapas di luar angkasa?"
@@ -3347,7 +3353,7 @@
 ? Apa yang dibawa kakek tua saat dipindahkan? | *Kura-kura yang dia pelihara tiga puluh tahun | Seekor kucing tua yang sudah sakit-sakitan sejak lama | Seluruh uang tabungannya | Album foto keluarganya
 ? Mengapa Mantou tidak bisa menangkap tikus lagi? | *Shanshan menggantung lonceng di lehernya | Dia sudah terlalu tua dan lambat untuk berlari | Tikus di rumah sudah habis | Dia sakit dan tidak mau makan
 
-@ b6-24 | 新来的迪拉 | Dila yang Baru Datang
+@ b6-24 | 新来的迪拉 | Dila yang baru datang
 九月，新学期开始了。 | Bulan September, semester baru dimulai.
 这学期，安妮的学院来了一个印尼的交换学生，叫迪拉，十九岁，是第一次离开家。 | Semester ini, fakultas Ani kedatangan seorang mahasiswa pertukaran dari Indonesia bernama Dila, sembilan belas tahun, dan baru pertama kali meninggalkan rumah.
 学院让安妮关心一下她的生活，因为她是印尼人，又会说中文。 | Fakultas meminta Ani memperhatikan kehidupannya, karena Ani orang Indonesia dan bisa berbahasa Mandarin.
@@ -3513,7 +3519,7 @@
 ? Apa yang dilakukan Xiaomei ketika tahu esainya disalin? | *Karena emosi, mengirim pesan panjang di grup kelas | Diam-diam langsung melaporkannya kepada dekan fakultas | Tidak melakukan apa-apa dan memendamnya | Memutuskan pindah ke kampus lain
 ? Mengapa teman Xiaomei menyalin esainya? | *Keluarganya kesulitan uang dan dia butuh beasiswa | Dia malas menulis esainya sendiri dan ingin cepat selesai | Dia membenci Xiaomei sejak lama | Dia ingin membantu Dila menang
 
-@ b6-25 | 外公外婆来了 | Kakek dan Nenek dari Jakarta Datang
+@ b6-25 | 外公外婆来了 | Kakek dan nenek dari Jakarta datang
 十月，山山就要三岁了。 | Bulan Oktober, Shanshan akan berusia tiga tahun.
 安妮的爸爸妈妈专门从雅加达飞来北京，要在这里住两个星期。 | Ayah dan ibu Ani sengaja terbang dari Jakarta ke Beijing dan akan tinggal di sini dua minggu.
 这是山山第一次见到外公；外婆上一次抱她的时候，她才两个月大。 | Ini pertama kalinya Shanshan bertemu Kakek dari Jakarta; terakhir kali Nenek menggendongnya, umurnya baru dua bulan.
@@ -3683,7 +3689,7 @@
 ? Mengapa Da Wen merasa serba salah? | *Dua keluarga berbeda pendapat soal pesta ulang tahun | Dia lupa hari ulang tahun Shanshan karena sibuk bekerja | Perusahaannya rugi besar tahun itu | Ayah Ani marah besar kepadanya
 ? Apa yang dikatakan Kakek kepada Da Wen setelah melihat perusahaannya? | *Dia bangga, Ani menemukan orang yang tepat | Perusahaannya masih terlalu kecil untuk bisa berhasil | Da Wen harus pindah ke Jakarta | Kopi buatannya kurang enak
 
-@ b6-26 | 印尼文化周 | Pekan Budaya Indonesia
+@ b6-26 | 印尼文化周 | Pekan budaya Indonesia
 十一月底，安妮的学院举办了第一届“印尼文化周”。 | Akhir November, fakultas Ani menyelenggarakan "Pekan Budaya Indonesia" yang pertama.
 这件事安妮准备了整整半年，从活动的安排到场地的布置，每一件事她都要亲自过问。 | Ani sudah mempersiapkan hal ini genap setengah tahun; dari susunan acara sampai dekorasi tempat, setiap hal dia tangani sendiri.
 文化周一共有五天，每天的场次都排得满满的：有电影、有讲座、有美食，还{hái}有一个印尼语竞赛。 | Pekan budaya berlangsung lima hari, dan setiap hari jadwal pertunjukannya penuh: ada film, ceramah, kuliner, dan juga sebuah lomba bahasa Indonesia.
@@ -3855,7 +3861,12 @@
 ? Peran apa yang dimainkan Dila dalam drama? | *Sang ibu | Anak yang durhaka | Putri orang kaya | Pedagang di pasar
 ? Apa yang paling diminati di stan pameran "Kopi dari Gunung"? | *Komik buatan Lele | Seorang model terkenal | Mesin kopi model baru | Undian tiket pesawat
 
-@ b6-27 | 小兔子上台 | Kelinci Kecil Naik Panggung
+@ b6-27 | 小兔子上台 | Kelinci kecil naik panggung
+! 霸王别姬 | Bàwáng Bié Jī | Perpisahan Sang Raja dengan Selirnya (lakon opera Beijing)
+! 霸王 | Bàwáng | Sang Raja (gelar Xiang Yu)
+! 秦朝 | Qíncháo | Dinasti Qin (221–207 SM)
+! 项羽 | Xiàng Yǔ | Xiang Yu (panglima perang, 232–202 SM)
+! 败仗 | bàizhàng | kekalahan perang
 元旦快到了，山山的幼儿园要举办一场新年晚会。 | Tahun Baru Masehi sudah dekat, dan TK Shanshan akan mengadakan sebuah pertunjukan malam tahun baru.
 每个班都要准备一个节目，山山的班演的是一个童话：《小兔子找妈妈》。 | Setiap kelas harus menyiapkan satu acara; kelas Shanshan mementaskan sebuah dongeng, "Kelinci Kecil Mencari Ibunya".
 李老师让山山演主角小兔子，因为她的声音最大。 | Bu Li meminta Shanshan memerankan tokoh utama, si kelinci kecil, karena suaranya paling keras.
@@ -3954,7 +3965,8 @@
 ! 舅舅 | jiùjiu | paman
 
 奶奶的爱好跟爷爷完全不一样。她最喜欢听戏曲，尤其是京剧。 | Hobi Nenek sama sekali berbeda dengan Kakek. Dia paling suka mendengarkan opera tradisional, terutama Opera Peking.
-年轻的时候，她还{hái}在学校的晚会上唱过一段，到现在都还{hái}记得每一句。 | Waktu muda, dia pernah menyanyikan satu bagian di malam pentas sekolah, dan sampai sekarang masih ingat setiap kalimatnya.
+年轻的时候，她还{hái}在学校的晚会上唱过{guo}一段《霸王别姬》，到现在都还{hái}记得每一句。 | Waktu muda, dia pernah menyanyikan satu bagian di malam pentas sekolah, dan sampai sekarang masih ingat setiap kalimatnya.
+这出戏讲的是秦朝结束以后的故事：霸王项羽打了败仗，不愿意一个_人逃回家乡，最后在江边自杀了。 | Lakon ini mengisahkan masa sesudah berakhirnya Dinasti Qin: Xiang Yu Sang Raja kalah perang, tidak mau lari pulang seorang diri, dan akhirnya mengakhiri hidupnya di tepi sungai.
 晚上，一家人一起看电视里的相声，两个演员你一句我一句，说得大家笑个不停。 | Malam hari, sekeluarga menonton lawak Tiongkok di televisi; dua pemain bersahut-sahutan, membuat semua orang tertawa tiada henti.
 山山听不懂，可是看大家笑，她也跟着笑，笑得最大声。 | Shanshan tidak mengerti, tetapi melihat semua tertawa, dia ikut tertawa, paling keras.
 ! 完全 | wánquán | sama sekali
@@ -4031,7 +4043,7 @@
 ? Apa yang dilakukan Shanshan ketika lupa dialog di panggung? | *Mengajak serigala makan es krim | Menangis lalu turun dari panggung | Memanggil ibunya dari panggung | Diam saja sampai tirai ditutup
 ? Apa makna angklung menurut Dila? | *Semua bersama barulah merdu | Satu orang saja sudah cukup | Musik harus dimainkan keras | Bambu lebih baik daripada kayu
 
-@ b6-28 | 上电视 | Masuk Televisi
+@ b6-28 | 上电视 | Masuk televisi
 春节刚过，大文接到了一个电话。 | Imlek baru saja lewat ketika Da Wen menerima sebuah telepon.
 打电话的是电视台一个农业频道的编辑，她说他们正在做一个关于年轻人回农村的节目，想请大文去做一次访谈。 | Yang menelepon adalah seorang editor dari saluran pertanian sebuah stasiun televisi; dia berkata mereka sedang membuat program tentang anak muda yang kembali ke desa, dan ingin mengundang Da Wen untuk sebuah wawancara.
 大文的第一反应是拒绝：“我不会说话，上了电视一定很紧张。” | Reaksi pertama Da Wen adalah menolak, "Aku tidak pandai bicara; masuk televisi pasti sangat gugup."
@@ -4206,7 +4218,8 @@
 ? Apa yang terjadi pada toko daring setelah program ditayangkan? | *Terganggu karena terlalu banyak pengunjung | Ditutup sementara oleh pemerintah | Diretas dan datanya dicuri orang | Tidak ada satu pun yang berkunjung sampai malam
 ? Mengapa Paman tidak bisa dihubungi? | *Desa mati listrik karena salju memutus kabel | Dia sedang dalam perjalanan ke Beijing naik kereta | Ponselnya hilang di kebun kopi | Dia sedang marah kepada Da Wen
 
-@ b6-29 | 直播 | Siaran Langsung
+@ b6-29 | 直播 | Siaran langsung
+! 阿花 | Ā Huā | A Hua (nama orang)
 上电视以后，小周想出了一个新主意：自己做直播。 | Setelah masuk televisi, Xiao Zhou punya ide baru: membuat siaran langsung sendiri.
 她说：“现在年轻人都不看电视了，都在手机上看新媒体。我们不能每次都等电视台来找我们。” | Dia berkata, "Sekarang anak muda tidak menonton televisi lagi, semua menonton media baru di ponsel. Kita tidak bisa setiap kali menunggu stasiun televisi mencari kita."
 大文问：“谁来当{dāng}主播？” | Da Wen bertanya, "Siapa yang jadi penyiarnya?"
@@ -4241,6 +4254,7 @@
 舅舅一开始很不自在，站在树旁边，两只{zhī}手不知道应该往哪儿放，说一句就要停下来想一想。 | Awalnya Paman sangat canggung; berdiri di samping pohon, kedua tangannya tidak tahu harus ditaruh di mana, dan setiap mengucapkan satu kalimat dia harus berhenti untuk berpikir.
 后来小周让他摘咖啡，他一边摘一边讲，就越讲越自然了。 | Kemudian Xiao Zhou memintanya memetik kopi; dia memetik sambil bercerita, dan makin lama makin wajar.
 他讲咖啡树怎么开花，怎么结果{jiēguǒ}，讲去年的干旱，讲他小时候村子里连一条路都没有。 | Dia bercerita bagaimana pohon kopi berbunga dan berbuah, tentang kekeringan tahun lalu, dan tentang masa kecilnya ketika desa bahkan tidak punya jalan.
+阿花也想当{dāng}一次主播，小周说：“平台有规定，不满十六岁的未成年人不能当{dāng}主播。” | A Hua juga ingin sekali-sekali menjadi pembawa siaran, tetapi Xiao Zhou berkata, "Platform punya aturan, anak di bawah enam belas tahun tidak boleh menjadi pembawa siaran."
 直播的热度一下子就上来了，在线人数从几百涨到了几万。 | Popularitas siaran langsung itu langsung naik, jumlah penonton daring melonjak dari ratusan menjadi puluhan ribu.
 很多人在评论里问：“这个大叔是谁？太可爱了！” | Banyak orang bertanya di kolom komentar, "Siapa bapak ini? Lucu sekali!"
 ! 批 | pī | rombongan
@@ -4373,7 +4387,7 @@
 ? Mengapa teks terjemahan otomatis video Paman sangat aneh? | *Mesin tidak memahami dialek Yunnan | Dila salah mengetik teksnya karena terburu-buru | Hasan sengaja mengubahnya | Videonya terlalu pendek
 ? Apa yang Ani berikan kepada Nenek Buyut pada ulang tahunnya? | *Buku kecil berisi surat-surat lama | Sebuah kamera digital baru | Sebuah teleskop kecil | Foto Shanshan yang dibingkai dengan sangat indah
 
-@ b6-30 | 法庭上的翻译 | Penerjemah di Ruang Sidang
+@ b6-30 | 法庭上的翻译 | Penerjemah di ruang sidang
 四月底的一个下午，安妮接到了印尼大使馆的电话。 | Suatu sore di akhir April, Ani menerima telepon dari Kedutaan Besar Indonesia.
 大使馆的一位官员说，有一个印尼公民在北京遇到了麻烦，下个星期要上法庭，需要一个中文和印尼语都很好的翻译。 | Seorang pejabat kedutaan berkata ada seorang warga negara Indonesia yang tertimpa masalah di Beijing dan minggu depan harus ke pengadilan, sehingga membutuhkan penerjemah yang mahir bahasa Mandarin dan bahasa Indonesia.
 “法院有官方的翻译，可是他很紧张，希望有一个印尼人在旁边。” | "Pengadilan punya penerjemah resmi, tetapi dia sangat gugup dan berharap ada seorang Indonesia di sampingnya."
@@ -4694,6 +4708,7 @@
 
 月底，安妮在大使馆办了第一次公益法律讲座。 | Di akhir bulan, Ani mengadakan ceramah hukum gratis yang pertama di kedutaan.
 来了一百多个在北京工作和学习的印尼人，还{hái}有几位中国的法律界人士。 | Lebih dari seratus orang Indonesia yang bekerja dan belajar di Beijing datang, juga beberapa tokoh dari kalangan hukum Tiongkok.
+连大使和他的夫人也坐在下面听。 | Bahkan duta besar dan istrinya pun duduk mendengarkan.
 布迪也来了，他站起来，讲了自己的经历。 | Budi juga datang; dia berdiri dan menceritakan pengalamannya.
 他说，以前他以为，外国人在别的国家没有权利，遇到纠纷只能忍。 | Dia berkata, dulu dia mengira orang asing di negara lain tidak punya hak apa-apa, dan kalau ada sengketa hanya bisa menahan diri.
 “现在我知道了，在法律面前，人人平等。” | "Sekarang saya tahu, di hadapan hukum, semua orang setara."
@@ -4930,8 +4945,11 @@
 ? Menurut legenda, apa syarat sang putri kepada pangeran? | *Membangun seribu candi dalam satu malam | Membawa seribu ekor gajah dalam sehari | Menulis seribu puisi dalam satu bulan | Menyeberangi lautan dalam satu malam
 
 @ b6-33 | 广告 | Iklan
+! 秤 | chèng | timbangan
+! 咖啡豆 | kāfēidòu | biji kopi
 九月，“山里的咖啡”成立快五年了。 | Bulan September, "Kopi dari Gunung" sudah hampir lima tahun berdiri.
 大文和阿强坐下来，一起回顾了这几年走过的路，又给公司做了一个新的五年规划。 | Da Wen dan A Qiang duduk bersama, meninjau kembali perjalanan beberapa tahun ini, lalu membuat rencana lima tahun yang baru untuk perusahaan.
+这个品牌诞生的时候，他们只{zhǐ}有一台二手的秤和五十公斤咖啡豆。 | Saat merek ini lahir, mereka hanya punya sebuah timbangan bekas dan lima puluh kilogram biji kopi.
 规划里有一条，是要让更多的人知道这个品牌。 | Salah satu poin dalam rencana itu adalah membuat lebih banyak orang mengenal merek ini.
 阿强建议请一家专业的广告公司来策划。 | A Qiang menyarankan mengundang sebuah perusahaan periklanan profesional untuk merancangnya.
 ! 山里的咖啡 | Shānli de Kāfēi | "Kopi dari Gunung" (nama perusahaan)
@@ -5269,7 +5287,10 @@
 ? Apa yang ditulis Dila dalam lomba menulis? | *Pagi hari di hutong Beijing | Pantai di Jakarta saat senja | Kebun kopi milik Paman | Sehari di Kota Terlarang
 ? Mengapa kepala desa di Pu'er akhirnya setuju bekerja sama? | *Warga desa Paman mengakui Da Wen | Da Wen bersedia membayar lebih dulu | Pemerintah daerah memerintahkannya | Ani berhasil membujuknya
 
-@ b6-35 | 一条投诉 | Sebuah Keluhan
+@ b6-35 | 一条投诉 | Sebuah keluhan
+! 孔子 | Kǒngzǐ | Kongzi, Konfusius
+! 己所不欲 | jǐ suǒ bú yù | apa yang tidak diinginkan diri sendiri
+! 勿施于人 | wù shī yú rén | jangan lakukan kepada orang lain
 十一月的一个早上，小周慌慌张张地{de}跑进大文的办公室：“大文哥，出事了！” | Suatu pagi di bulan November, Xiao Zhou berlari tergopoh-gopoh masuk ke kantor Da Wen, "Kak Da Wen, ada masalah!"
 网上有一个顾客发了一条很长{cháng}的投诉，说他买的“山里的咖啡”，味道跟以前完全不一样。 | Di internet seorang pelanggan memposting keluhan yang sangat panjang, mengatakan "Kopi dari Gunung" yang dia beli rasanya sama sekali berbeda dengan sebelumnya.
 他推测公司为了赚钱，偷偷用便宜的豆子换掉了村子里的豆子。 | Dia menduga perusahaan diam-diam mengganti biji kopi desa dengan biji yang lebih murah demi keuntungan.
@@ -5323,6 +5344,7 @@
 高会计却不赞同：“这样做，顾客会觉得我们心里有鬼。” | Tetapi Akuntan Gao tidak setuju, "Kalau begitu, pelanggan akan mengira kita menyembunyikan sesuatu."
 小周的思路是，把两个村子的照片、海拔、土的情况都放到网上，让大家自己去比较。 | Pemikiran Xiao Zhou adalah memasang foto kedua desa, ketinggian, dan kondisi tanahnya di internet, agar orang-orang bisa membandingkan sendiri.
 大文听取了每个人的意见，最后决定：不躲，也不只是解释，而是把所有的事情都说出来。 | Da Wen mendengarkan pendapat setiap orang, lalu akhirnya memutuskan: tidak bersembunyi, juga tidak sekadar menjelaskan, melainkan menceritakan semuanya apa adanya.
+他说：“孔子说过{guo}，‘己所不欲，勿施于人’。我自己买东西，也不想被骗。” | Dia berkata, "Kongzi pernah berkata, 'Apa yang tidak kauinginkan, jangan kaulakukan kepada orang lain.' Saat membeli barang, aku sendiri juga tidak mau ditipu."
 ! 处理 | chǔlǐ | menangani
 ! 意见 | yìjiàn | pendapat
 ! 阿强 | Āqiáng | A Qiang (nama orang)
@@ -5433,7 +5455,7 @@
 ? Mengapa rasa kopi yang dibeli pelanggan itu berbeda? | *Berasal dari desa baru dengan ketinggian dan tanah berbeda | Perusahaan diam-diam memakai biji yang lebih murah demi untung | Kopinya sudah lewat tanggal kedaluwarsa | Pelanggan menyeduhnya dengan air yang kurang panas
 ? Apa saran Ani kepada Xiaomei? | *Mengajak ibunya ke Indonesia agar melihat sendiri | Tidak usah pulang ke Indonesia untuk sementara | Pindah ke Beijing bersama ibunya | Berhenti kuliah dan mencari kerja
 
-@ b6-36 | 新教室 | Ruang Kelas Baru
+@ b6-36 | 新教室 | Ruang kelas baru
 十二月初，杨老师给大文打来电话，声音很急。 | Awal Desember, Guru Yang menelepon Da Wen dengan suara cemas.
 县里派人来检查学校的房子，发现教室的墙上有好几条很长{cháng}的裂缝，有一条从屋顶一直裂到地上，几乎是垂直的。 | Kabupaten mengirim orang untuk memeriksa bangunan sekolah, dan mereka menemukan beberapa retakan panjang di dinding ruang kelas; salah satunya merekah dari atap hingga ke lantai, hampir tegak lurus.
 检查的人说，这栋楼是四十多年前建的，以前的问题被墙上的画挡住了，这次刷墙才{cái}暴露出来。 | Pemeriksa berkata gedung ini dibangun lebih dari empat puluh tahun lalu; masalahnya selama ini tertutup lukisan di dinding, dan baru terlihat saat dindingnya dicat ulang.
@@ -5631,7 +5653,7 @@
 ? Apa yang dilakukan Paman dengan bata lama? | *Menyimpannya untuk dinding kenangan di sekolah baru | Menjualnya kepada pedagang bahan bangunan | Membuangnya ke lembah di bawah desa | Memakainya untuk membangun rumahnya sendiri di desa itu
 ? Apa nasihat atlet idola kepada Lele? | *Melampaui dirinya yang kemarin dan banyak berlatih | Berhenti loncat indah dan lebih fokus pada pelajaran sekolah | Pindah ke cabang olahraga yang lebih mudah | Tidak usah ikut lomba lagi tahun ini
 
-@ b6-37 | 两座山 | Dua Gunung
+@ b6-37 | 两座山 | Dua gunung
 春节，安妮一家三口真的去了雅加达，在外公外婆家过年。 | Saat Imlek, Ani sekeluarga bertiga benar-benar pergi ke Jakarta dan merayakan tahun baru di rumah Kakek dan Nenek.
 外婆早就把家里布置好了：门口吊着两个大红灯笼，晚上一点亮，整条街都能看到它们发光。 | Nenek sudah lama menghias rumah: di depan pintu tergantung dua lampion merah besar, dan begitu dinyalakan malam hari, seluruh jalan bisa melihat cahayanya.
 外公说，这是他第一次在家里挂灯笼，是专门为{wèi}大文和山山挂的。 | Kakek berkata, ini pertama kalinya dia menggantung lampion di rumah, khusus untuk Da Wen dan Shanshan.
@@ -5796,13 +5818,13 @@
 ? Bagaimana biji kopi akhirnya sampai ke kedai saat banjir? | *Diangkut dengan perahu kecil lewat jalur air | Dikirim dengan pesawat dari kota lain | Dibawa truk besar melewati jalan raya | Tidak sampai sehingga semua pesanannya terpaksa dibatalkan
 ? Apa arti nama kopi "Dua Gunung"? | *Campuran biji Yunnan dan Jawa | Dua kebun kopi milik Paman | Dua jenis gula dalam satu cangkir | Dua kedai kopi di dua kota
 
-@ b6-38 | 地下的路 | Jalan di Bawah Tanah
+@ b6-38 | 地下的路 | Jalan di bawah tanah
 春天来临的时候，村子里的新学校已经盖了一半。 | Ketika musim semi tiba, sekolah baru di desa sudah setengah jadi.
 工程的进展比预期的快，村里的人轮流来工地帮忙，舅舅和杨老师每天轮流去监督，看工人用的材料对不对。 | Kemajuan proyek lebih cepat dari yang diharapkan; warga desa bergiliran datang ke lokasi untuk membantu, dan Paman serta Guru Yang setiap hari bergiliran mengawasi apakah bahan yang dipakai pekerja sudah benar.
 县里的人也来检测过两次，水泥和钢筋都检验合格了。 | Orang dari kabupaten juga sudah dua kali datang menguji, dan semen serta besi tulangannya lolos pemeriksaan.
 大文在北京，每天都要看舅舅发来的照片，看着一面一面的墙立起来，比看公司的销量还{hái}高兴。 | Da Wen di Beijing setiap hari melihat foto-foto yang dikirim Paman; melihat dinding demi dinding berdiri, dia lebih senang daripada melihat angka penjualan perusahaan.
 不过，公司最近也有一件事一直困扰着他。 | Namun, belakangan ada satu hal di perusahaan yang terus mengganggu pikirannya.
-现在的咖啡只{zhǐ}来自两个村子，产量受到局限，订单却越来越多。 | Kopi saat ini hanya berasal dari dua desa, hasil panennya terbatas, sementara pesanan makin banyak.
+现在的咖啡只{zhǐ}来自两个村子，产量受到局限，订单却越来越多，供给跟不上需求。 | Kopi saat ini hanya berasal dari dua desa, hasil panennya terbatas, sementara pesanan makin banyak.
 阿强主张扩展到更多的村子，可是舅舅说，年轻人都往城里流动，愿意种{zhòng}咖啡的人越来越少，哪个村子都一样，没有例外。 | A Qiang berpendapat perlu diperluas ke lebih banyak desa, tetapi Paman berkata anak muda semuanya berpindah ke kota, dan orang yang mau menanam kopi makin sedikit; semua desa sama, tidak ada pengecualian.
 这个难题怎么解，大文还{hái}没有想好。 | Bagaimana memecahkan masalah sulit ini, Da Wen belum menemukan jawabannya.
 ! 盖 | gài | membangun
@@ -5985,7 +6007,7 @@
 ? Menurut tim arkeologi, tempat itu dulunya apa? | *Persinggahan kecil di Jalur Kuda Teh | Istana seorang raja zaman dulu | Sekolah kuno untuk anak-anak desa | Pasar besar tempat jual beli kuda
 ? Mengapa pohon tua di samping sekolah tidak ditebang? | *Guru Yang menolak karena anak-anak membaca di bawahnya | Pohon itu dilindungi oleh peraturan pemerintah daerah setempat | Truk untuk mengangkut kayunya terlalu kecil | Paman melarangnya karena pohon itu miliknya
 
-@ b6-39 | 咖啡学校 | Sekolah Kopi
+@ b6-39 | 咖啡学校 | Sekolah kopi
 从村子回来以后，大文一直在想那个问题：年轻人都走了，以后谁来种{zhòng}咖啡？ | Sejak pulang dari desa, Da Wen terus memikirkan masalah itu: anak-anak muda sudah pergi semua, siapa yang akan menanam kopi nanti?
 有一天晚上，他看着山山在纸上画圈，一圈一圈地{de}画，突然有了一个主意。 | Suatu malam, dia memperhatikan Shanshan menggambar lingkaran di kertas, lingkaran demi lingkaran, dan tiba-tiba mendapat ide.
 他要在新学校里办一个“咖啡学校”：周末和假期，学校的教室空{kōng}着，可以用来培育年轻的咖啡农。 | Dia ingin membuka sebuah "Sekolah Kopi" di sekolah baru: pada akhir pekan dan liburan, ruang-ruang kelas kosong dan bisa dipakai untuk membina petani kopi muda.
@@ -6182,7 +6204,10 @@
 ? Mengapa Yan Wen berhenti bekerja di pabrik di Guangdong? | *Merasa seperti mesin dan kehilangan minat hidup | Pabrik tempatnya bekerja bangkrut | Gajinya berbulan-bulan tidak dibayar oleh pemilik pabrik | Dia sakit parah dan harus dirawat
 ? Apa yang terjadi pada gudang kayu kecil di belakang sekolah? | *Tersambar petir dan terbakar | Roboh karena hujan deras | Dibobol pencuri pada malam hari | Dijadikan asrama untuk guru
 
-@ b6-40 | 古道 | Jalan Kuno
+@ b6-40 | 古道 | Jalan kuno
+! 明朝 | Míngcháo | Dinasti Ming (1368–1644)
+! 徐霞客 | Xú Xiákè | Xu Xiake (penjelajah dan ahli geografi, 1587–1641)
+! 地理学家 | dìlǐxuéjiā | ahli geografi
 七月，安妮本来打算去印尼做调查，可是对方大学的许可还{hái}没有下来，计划只好延期。 | Bulan Juli, Ani semula berencana pergi ke Indonesia untuk melakukan survei, tetapi izin dari universitas mitra belum turun, sehingga rencananya terpaksa ditunda.
 正好县博物馆的考古队委托她帮一个忙：他们要沿着茶马古道做一次考察，想请她协助搜集村里老人讲的故事。 | Kebetulan tim arkeologi museum kabupaten meminta bantuannya: mereka akan menelusuri Jalur Kuda Teh, dan ingin dia membantu mengumpulkan cerita-cerita yang dituturkan para lansia di desa.
 安妮小时候就喜欢听老人讲故事，马上就答应了。 | Sejak kecil Ani suka mendengar orang tua bercerita, jadi dia langsung menyanggupi.
@@ -6211,6 +6236,8 @@
 大家顺着村里老人指的方向，在草里找了两天，终于找到了一段石头铺的台阶。 | Semua orang mengikuti arah yang ditunjuk para lansia desa, mencari di antara rerumputan selama dua hari, dan akhirnya menemukan seruas anak tangga berlapis batu.
 台阶上有很多小坑，队长说，那是马走了几百年踩出来的。 | Di anak tangga itu ada banyak lubang kecil; kata ketua tim, itu bekas pijakan kuda selama ratusan tahun.
 这段路跟上次在学校后面挖出来的小站正好相连，验证了村里老人一直说的那个故事。 | Ruas jalan ini tepat tersambung dengan persinggahan kecil yang digali di belakang sekolah waktu itu, membuktikan cerita yang selama ini dituturkan para lansia desa.
+村里的老人一直把这段路称作“老马路”，因为以前走在上面的真的都是马。 | Orang-orang tua di desa selalu menyebut ruas ini "jalan kuda tua", karena dulu yang melewatinya memang kuda.
+队长还{hái}说，三百多年前，明朝的地理学家徐霞客也来过云南，走了将近两年，把看到的山和河都写进了书里。 | Ketua tim juga bercerita, lebih dari tiga ratus tahun lalu ahli geografi Dinasti Ming, Xu Xiake, juga datang ke Yunnan, berjalan hampir dua tahun, dan menuliskan gunung serta sungai yang dilihatnya ke dalam buku.
 ! 普洱 | Pǔ'ěr | Pu'er
 ! 自古 | zìgǔ | sejak zaman dahulu
 ! 一带 | yídài | daerah
@@ -6521,7 +6548,7 @@
 ? Mengapa Da Wen tidak mengambil alih kedai kopi tua itu? | *Uang perusahaan harus didahulukan untuk desa | Lokasi kedai itu terlalu jauh dari pusat kota | Pemilik kedai menolak menjualnya | Pamannya melarang dia membelinya
 ? Apa yang dilakukan Shanshan saat angin kencang datang? | *Memberi layang-layang cadangan kepada anak yang menangis | Mengajak Kakek pulang ke rumah sebelum hujan turun dengan deras | Memotong tali layang-layangnya sendiri | Mengambil layang-layang yang jatuh ke danau
 
-@ b6-42 | 两种蜡染 | Dua Batik
+@ b6-42 | 两种蜡染 | Dua batik
 九月，小美给安妮打电话，说她想办一个小小的画展。 | Bulan September, Xiaomei menelepon Ani, katanya dia ingin mengadakan pameran lukisan kecil-kecilan.
 小美从印尼回来以后，在一所小学教美术，课不多，可是她觉得生活有点儿单调。 | Sepulang dari Indonesia, Xiaomei mengajar seni rupa di sebuah sekolah dasar; jam pelajarannya tidak banyak, tetapi dia merasa hidupnya agak monoton.
 在印尼的那一年，她跟一位老师学了蜡染，回国以后又去贵州住了一个月，向当地的苗族老奶奶学习。 | Selama setahun di Indonesia, dia belajar membatik dari seorang guru, dan setelah pulang dia tinggal sebulan di Guizhou untuk belajar dari nenek-nenek suku Miao setempat.
@@ -6568,6 +6595,7 @@
 小学属于初等教育，美术课的内容并不难，可是她很认真，每天_下_了课都在练习。 | SD termasuk pendidikan dasar dan isi pelajaran seninya tidak sulit, tetapi dia sangat tekun, setiap hari sepulang mengajar dia berlatih.
 “常规的画展都是把画挂在墙上，”她说，“我想让大家自己动手。” | "Pameran biasa itu lukisannya digantung di dinding," katanya, "aku ingin pengunjung mencoba sendiri."
 于是她又准备了一张横着放的长{cháng}桌子，让观众可以在上面试一下画蜡。 | Maka dia menyiapkan sebuah meja panjang yang diletakkan melintang, supaya pengunjung bisa mencoba melukis dengan malam di atasnya.
+蜡加热以后变成液体，画在布上，很快又变成固体，这个地方就染不上颜色了。 | Setelah dipanaskan lilin menjadi cair; begitu digoreskan di kain, lilin itu cepat menjadi padat lagi, sehingga bagian itu tidak kena warna.
 ! 文化 | wénhuà | kebudayaan
 ! 中心 | zhōngxīn | pusat
 ! 暗 | àn | redup
@@ -6649,7 +6677,7 @@
 ? Apa yang terjadi pada hari pertama pameran? | *Mati listrik, pengunjung memakai lampu ponsel | Kain tua yang paling berharga dicuri | Tidak ada satu pun pengunjung yang datang | Pameran dibatalkan karena hujan deras
 ? Apa tawaran museum kepada Xiaomei? | *Ikut proyek besar tentang kerajinan tangan | Menjual kain tua itu kepada museum | Menjadi direktur museum yang baru | Mengajar di universitas tempat Ani bekerja
 
-@ b6-43 | 五岁 | Lima Tahun
+@ b6-43 | 五岁 | Lima tahun
 十月，云南的咖啡村遇到了一个迫切的问题。 | Bulan Oktober, desa kopi di Yunnan menghadapi sebuah masalah mendesak.
 订单越来越多，村里那台二手烘豆机已经落后了：一次只能烤五公斤，温度也控制得不够精确，豆子常常烤得不均匀，有的颜色深，有的颜色浅。 | Pesanan makin banyak, dan mesin sangrai bekas di desa sudah ketinggalan: sekali hanya bisa menyangrai lima kilogram, suhunya kurang terkontrol dengan presisi, dan bijinya sering tersangrai tidak merata, ada yang warnanya gelap, ada yang terang.
 七月的时候，岩温刚刚修过它，可是到了收咖啡的季节，零件坏得越来越频繁，有一次机器还{hái}剧烈地{de}摇了起来，把大家吓了一跳。 | Bulan Juli Yan Wen baru saja memperbaikinya, tetapi begitu musim panen kopi tiba, suku cadangnya makin sering rusak; sekali mesinnya bahkan berguncang hebat dan membuat semua orang kaget.
@@ -6815,7 +6843,7 @@
 ? Bagaimana hasil cara baru Yan Wen membantu petani? | *Uang yang dihemat menaikkan harga beli kopi | Setiap petani mendapat satu mesin gratis | Petani tidak perlu memanen sendiri lagi | Para petani diajak berwisata ke Beijing
 ? Apa permohonan ulang tahun Shanshan? | *Tahun depan merayakan bersama semuanya lagi | Mendapat seekor kucing baru yang lucu | Pergi berlibur ke Jakarta bersama Nenek | Mendapat kue ulang tahun yang lebih besar
 
-@ b6-44 | 双十一 | Festival Belanja 11.11
+@ b6-44 | 双十一 | Festival belanja 11.11
 十一月，公司迎来了一年中最忙的时候——“双十一”。 | Bulan November, perusahaan menyambut masa tersibuk dalam setahun: "Double 11".
 这一天网上很多东西都打折，不少人从半夜就开始抢。 | Hari itu banyak barang di internet didiskon, dan tidak sedikit orang mulai berebut sejak tengah malam.
 今年，大文给公司定了一个首要目标：不是卖得最多，而是不出错。 | Tahun ini, Da Wen menetapkan satu sasaran utama bagi perusahaan: bukan menjual paling banyak, melainkan tidak membuat kesalahan.
@@ -6968,7 +6996,7 @@
 ? Apa yang terjadi pada pukul dua dini hari? | *Alamat lebih dari seratus pesanan rusak | Gudang kopi terbakar karena kabel tua | Siaran langsung tiba-tiba berhenti | Stok kopi di gudang sudah habis
 ? Apa ciri kemasan baru buatan Qiaoqiao? | *Jendela transparan dan warna-warna alami | Terbuat dari kertas cokelat polos yang sederhana | Bergambar seekor kucing besar | Berbentuk kotak kayu kecil
 
-@ b6-45 | 老地方 | Tempat Lama
+@ b6-45 | 老地方 | Tempat lama
 十二月的一个晚上，大文接到一个电话：胡同里那家老咖啡馆着火了。 | Suatu malam di bulan Desember, Da Wen menerima telepon: kedai kopi tua di gang itu terbakar.
 他赶到的时候，消防车已经把火灭了，没有人受伤，可是店里一半的东西都烧坏了。 | Ketika dia tiba, mobil pemadam sudah memadamkan apinya; tidak ada yang terluka, tetapi separuh isi toko hangus.
 秦老板站在街头，看着墙上一大片黑色的痕迹，半天说不出一个字来。 | Pak Qin berdiri di pinggir jalan, memandangi bekas hitam yang luas di dinding, dan lama sekali tak sanggup berkata sepatah pun.
@@ -7283,6 +7311,7 @@
 ? Kabar gembira apa yang diumumkan Xiaoyu? | *Keluarga bertambah satu orang musim panas depan | Dia naik jabatan menjadi kepala sekolah | Mereka akan pindah ke Jakarta tahun depan | Liu Jun pensiun dari tentara bulan depan
 
 @ b6-47 | 三宝垄 | Semarang
+! 指南针 | zhǐnánzhēn | kompas
 三月，安妮去印尼做调查的许可终于批下来了。 | Bulan Maret, izin Ani untuk melakukan survei di Indonesia akhirnya disetujui.
 这个计划去年夏天就该开始了，因为手续的问题，拖了大半年，她差一点儿以为前面的准备都白白浪费了。 | Rencana ini seharusnya sudah dimulai musim panas lalu, tetapi karena masalah prosedur, tertunda lebih dari setengah tahun, dan dia hampir mengira semua persiapannya sia-sia belaka.
 她研究的题目是印尼语里的汉语借词。 | Topik penelitiannya adalah kata serapan dari bahasa Tionghoa dalam bahasa Indonesia.
@@ -7384,6 +7413,7 @@
 
 一个星期天，外公说想去看看三保洞。 | Pada suatu hari Minggu, Kakek bilang ingin melihat Sam Poo Kong.
 据说六百多年前，郑和的船队到过爪哇，三宝垄这个名字，也跟郑和有_关系，因为人们叫他“三宝”。 | Konon lebih dari enam ratus tahun lalu armada Zheng He pernah singgah di Jawa, dan nama Semarang dalam bahasa Mandarin pun berkaitan dengan Zheng He, karena orang menyebutnya "Sam Poo".
+那时候，船队在大海上靠指南针和星星认路。 | Pada masa itu, armada kapal mencari jalan di laut lepas dengan kompas dan bintang.
 三保洞前面的广场上人很多，有华人，也有穿着传统衣服的爪哇人，有的来拜神，有的只是来拍照。 | Di lapangan depan Sam Poo Kong banyak orang, ada orang Tionghoa, ada juga orang Jawa berpakaian tradisional; sebagian datang bersembahyang, sebagian hanya datang berfoto.
 一位导游告诉他们，这里的建筑既有中国的样子，也有爪哇的样子，几百年来，两种{zhǒng}文化在这里慢慢地{de}长{zhǎng}在了一起。 | Seorang pemandu memberi tahu mereka bahwa bangunan di sini bergaya Tiongkok sekaligus Jawa; selama ratusan tahun, kedua budaya pelan-pelan tumbuh menyatu di tempat ini.
 外公站在大树下面看了很久，说：“你做的研究，跟这座庙其实是一样的，都是在讲两个民族怎么变成了邻居。” | Kakek berdiri lama di bawah pohon besar dan berkata, "Penelitianmu sebenarnya sama seperti kuil ini; sama-sama bercerita tentang bagaimana dua bangsa menjadi tetangga."
@@ -7515,6 +7545,7 @@
 ! 掌声 | zhǎngshēng | tepuk tangan
 ! 响 | xiǎng | berbunyi
 
+大家提了很多问题，安妮都一一解答了。 | Hadirin mengajukan banyak pertanyaan, dan Ani menjawabnya satu per satu.
 提问的时候，一位叫丽娜的年轻女学者站了起来，说她是从三宝垄来的，现在在新加坡读博士。 | Pada sesi tanya jawab, seorang akademisi muda perempuan bernama Lina berdiri dan berkata dia berasal dari Semarang dan sekarang sedang menempuh S3 di Singapura.
 她说：“你录音里的那位老太太，恰好是我的外婆。” | Katanya, "Nenek dalam rekaman Anda kebetulan adalah nenek saya."
 会场里顿时响起了一片议论声，大家都转{zhuǎn}过头去看她。 | Ruang konferensi seketika riuh, dan semua orang menoleh memandangnya.
@@ -7581,7 +7612,7 @@
 ? Siapa akademisi muda yang berdiri saat sesi tanya jawab? | *Cucu nenek dalam rekaman Ani | Mahasiswa Ani dari Beijing | Seorang teman Pak Hasan | Dosen tamu dari Eropa
 ? Apa yang dilakukan Shanshan saat menonton siaran langsung? | *Diam-diam menggambar mamanya di panggung | Tertidur di sofa sebelum acaranya selesai | Menelepon Kakek untuk ikut menonton | Pergi sendiri ke ruang konferensi
 
-@ b6-49 | 山里的博物馆 | Museum di Pegunungan
+@ b6-49 | 山里的博物馆 | Museum di pegunungan
 七月，小雨生了一个儿子，七斤重，哭声特别大。 | Bulan Juli, Xiaoyu melahirkan seorang putra seberat tujuh jin (3,5 kg), dengan tangis yang sangat keras.
 刘军在医院门口等了一夜，孩子一出生，他就给家里的每个人一一打了电话。 | Liu Jun menunggu semalaman di depan rumah sakit; begitu bayinya lahir, dia menelepon setiap anggota keluarga satu per satu.
 山山第一次见到这个弟弟，盯着他看了很久，问：“他怎么这么小？我小时候也这么小吗？” | Pertama kali melihat adik ini, Shanshan menatapnya lama sekali dan bertanya, "Mengapa dia sekecil ini? Apa waktu kecil aku juga sekecil ini?"

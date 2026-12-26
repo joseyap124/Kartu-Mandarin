@@ -1,12 +1,13 @@
 // Learning a chapter ("Belajar per bab"): its five steps, how far someone is, and what each step
 // asks. Pure functions, tested in test/lesson.test.js; the screens are in app.js. The content comes
 // from lessons-1.json … (scripts/bab.py), the story from readings.json, and the words, each with an
-// example sentence, from the chapter's set.
+// example sentence, from the HSK sets: a chapter takes its words from several (ch.k: set → card numbers).
 //
 // Saved per chapter in S.path['hsk1-03'], numbers only, so that two devices merge by the larger one:
-//   w, c    parts of the words, of the story finished     g, k   grammar, sentences finished (1)
+//   v, c    parts of the words, of the story finished     g, k   grammar, sentences finished (1)
 //   cr, cn  a story in parts: answers right, asked        t      best score of the test, percent
 //   d       when the test was passed                      at     last time a step was finished
+// Until 2.0.5 the parts of the words were counted in `w`: those of one set, which a chapter no longer has.
 import { cardChoices } from './answer.js';
 import { listenChoices } from './drill.js';
 import { optionsFor } from './grammar.js';
@@ -42,21 +43,21 @@ export const known = (c) => (c.lv || 0) > 0 || (c.reps || 0) > 0;
 export const partsOf = (cards) => (cards.length ? evenly(cards, 8) : []);
 export const partCount = (n) => Math.max(1, Math.round(n / 8));
 
-/** The part to go on with after `w` parts were finished: one that holds a word not known yet, or -1. */
-export function nextPart(parts, w = 0) {
+/** The part to go on with after `v` parts were finished: one that holds a word not known yet, or -1. */
+export function nextPart(parts, v = 0) {
   const from = (k) => parts.findIndex((part, i) => i >= k && !part.every(known));
-  return from(w) >= 0 ? from(w) : from(0);
+  return from(v) >= 0 ? from(v) : from(0);
 }
 
 /** In how many parts the story of a chapter is read. */
 export const storyParts = (ch) => (ch.c ? ch.c.length : 1);
 
 /**
- * For each of STEPS whether it is finished. `cards`: the words in the learner's set (none when it was
- * deleted), `read`: the story's questions were answered. Words known from another mode count too.
+ * For each of STEPS whether it is finished. `cards`: the learner's cards of its words (none as long as a set
+ * of them is missing), `read`: the story's questions were answered. Words known from another mode count too.
  */
 export function stepsDone(ch, p = {}, cards = [], read = false) {
-  const words = (p.w || 0) >= partCount(cards.length || ch.w) || (cards.length > 0 && cards.every(known));
+  const words = (p.v || 0) >= partCount(cards.length || ch.w) || (cards.length > 0 && cards.every(known));
   return [words, read || (p.c || 0) >= storyParts(ch), Boolean(p.g), Boolean(p.k), Boolean(p.d)];
 }
 
@@ -76,9 +77,24 @@ export function noteStep(path, id, fields, now = Date.now()) {
   return p;
 }
 
+/**
+ * HSK 1 had other chapters until 2.0.5, one for each of its sets. One of today counts as passed when all those its
+ * words come from were. Returns whether that is news.
+ */
+export function carryOver(list, path) {
+  let news = false;
+  for (const ch of list) {
+    const old = Object.keys(ch.k).map((set) => (path[set] || {}).d || 0);
+    if ((path[ch.id] || {}).d || !old.every(Boolean)) continue;
+    path[ch.id] = { ...path[ch.id], d: Math.max(...old) };
+    news = true;
+  }
+  return news;
+}
+
 // ---------- words ----------
 
-/** The words in the order the story brings them; the others follow as they stand in the set. */
+/** The words in the order the story brings them; the others follow as they stand. */
 export function storyOrder(cards, story) {
   const first = new Map();
   let text = '';
@@ -207,6 +223,16 @@ export function examplesOf(cards) {
     if (i === chars.length && words.every(([w, p]) => !p || [...w].every((x) => HAN.test(x)))) out.push({ zh, words, tr, quote: false, n: `x${out.length}` });
   }
   return out;
+}
+
+/** Those of the sentences that are made of `words` (a Set of hanzi) alone: nobody is asked for a word that comes later. */
+export function familiar(list, words) {
+  return list.filter((s) => {
+    const h = [...hanziOnly(s.zh)];
+    const ends = [true]; // where a cut into these words can end
+    for (let i = 0; i < h.length; i++) for (let k = 1; ends[i] && k <= 6 && i + k <= h.length; k++) if (words.has(h.slice(i, i + k).join(''))) ends[i + k] = true;
+    return Boolean(ends[h.length]);
+  });
 }
 
 // ---------- sentences and the test ----------

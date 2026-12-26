@@ -243,7 +243,7 @@ test('the words of a sentence light up as they are said, and the button that was
   };
   for (const voice of ['tts', 'rec']) {
     if (voice === 'rec') { await goTo(page, '#settings', '#sentVoice'); await page.locator('#sentVoice input[value=rec]').check(); }
-    await goTo(page, '#langkah/hsk1-04-cerita', '#tale .line');
+    await goTo(page, '#langkah/hsk1-23-cerita', '#tale .line');
     // A new line is said by itself.
     await page.waitForFunction(() => window.__lit.length > 3); await quiet(page);
     await page.evaluate(() => { window.__lit.length = 0; });
@@ -256,11 +256,11 @@ test('the words of a sentence light up as they are said, and the button that was
   }
   // In traditional hanzi the voice still reads the simplified sentence.
   await page.evaluate(() => { const k = 'kartu-mandarin.v1'; const s = JSON.parse(localStorage.getItem(k)); s.set.script = 'trad'; localStorage.setItem(k, JSON.stringify(s)); });
-  await page.goto(`${URL}?trad#langkah/hsk1-04-cerita`); await page.waitForSelector('#tale .line');
+  await page.goto(`${URL}?trad#langkah/hsk1-23-cerita`); await page.waitForSelector('#tale .line');
   await page.evaluate(() => { HTMLMediaElement.prototype.play = function play() { setTimeout(() => this.dispatchEvent(new Event('ended')), 30); return Promise.resolve(); }; });
   await watchLit(page); await landed(page); await page.waitForTimeout(200);
   const { lit } = await play(0);
-  assert.equal(lit.join(''), bare(await lineOf(0))); assert.match(lit.join(''), /東西/);
+  assert.equal(lit.join(''), bare(await lineOf(0))); assert.match(lit.join(''), /老師/);
   assert.deepEqual(errors, []);
 });
 
@@ -281,10 +281,10 @@ test('Android: the phone\'s voice says which word it is at, and the word lights 
   const errors = []; page.on('pageerror', (e) => errors.push(e.message));
   await page.route('https://raw.githubusercontent.com/**', (r) => r.abort()); await page.route('https://api.github.com/**', (r) => r.abort());
   await page.goto(URL); await skipWelcome(page); await watchLit(page);
-  await goTo(page, '#langkah/hsk1-04-cerita', '#tale .line');
+  await goTo(page, '#langkah/hsk1-23-cerita', '#tale .line');
   await page.waitForFunction(() => window.__lit.length > 3); await quiet(page);
-  assert.deepEqual(await page.evaluate(() => window.__lit), ['安妮', '的', '病', '好', '了', '她', '很', '想', '吃', '东西'], 'a word once, however many characters it has');
-  await page.locator('#cont').click(); await page.waitForFunction(() => window.__lit.length > 12);
+  assert.deepEqual(await page.evaluate(() => window.__lit), ['小月', '是', '王', '老师', '的', '女儿'], 'a word once, however many characters it has');
+  await page.locator('#cont').click(); await page.waitForFunction(() => window.__lit.length > 9);
   assert.equal(await page.evaluate(() => window.__listeners), 1, 'asked once');
   assert.deepEqual(errors, []);
   await ctx.close();

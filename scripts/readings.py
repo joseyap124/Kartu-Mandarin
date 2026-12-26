@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds web/readings.json from scripts/readings/hsk*.txt.
+"""Builds web/readings.json from scripts/readings/hsk*.txt (extra texts) and bab*.txt (the story of each chapter).
 
   python3 scripts/readings.py          # build + report words above the passage's level
   python3 scripts/readings.py --check  # same report, exit 1 on any problem, write nothing
@@ -11,6 +11,7 @@ Source format (one passage per "@" block):
   (blank line)                                  new paragraph
   ? Pertanyaan? | *jawaban benar | salah | salah
 A word can carry its reading in braces when the dictionary has several: 长{zhǎng}.
+The story b2-03 in bab2.txt belongs to chapter hsk2-03; the chapter's number and title come from scripts/bab/hsk2.txt.
 
 Words are split by forward longest match on web/dict.json (as the app does); a word's pinyin comes
 from the dictionary, and pypinyin (pip install pypinyin) picks between readings when there are
@@ -94,6 +95,12 @@ def segment(text, gl):
     return out
 
 
+def chapters(lv):
+    """{chapter id: (number, title)} of a level, from the "@ hsk2-03 | Rumah makan" lines of scripts/bab, in their order."""
+    text = (ROOT / f'scripts/bab/hsk{lv}.txt').read_text()
+    return {i: (n, t.strip()) for n, (i, t) in enumerate(re.findall(r'^@ (hsk\d-\d\d) \| (.+)$', text, re.M), 1)}
+
+
 def parse(path):
     passages, cur, para = [], None, []
     for ln, raw in enumerate(path.read_text().splitlines(), 1):
@@ -105,8 +112,8 @@ def parse(path):
                 passages.append(cur)
             pid, t, ti = [x.strip() for x in line[1:].split('|')]
             cur, para = {'id': pid, 'lv': int(pid[1]), 't': t, 'ti': ti, 'gl': {}, 'ps': [], 'q': []}, []
-            # Cerita bab: id b<level>-<bab>, terikat ke set kartu hsk<level>-<bab>.
-            if pid.startswith('b'): cur['bab'] = f"hsk{pid[1:]}"
+            # Cerita bab: b<level>-<bab> milik bab hsk<level>-<bab>. Yang ada di hsk*.txt adalah bacaan tambahan.
+            if path.name.startswith('bab'): cur['bab'] = f"hsk{pid[1:]}"
         elif not line:
             if cur and para: cur['ps'].append(para); para = []
         elif line.startswith('!'):
@@ -257,13 +264,9 @@ def main():
             ps['n'] = n
             print(f"{ps['id']} {ps['t']}: {n} hanzi, {len(ps['q'])} soal, glosarium {len(ps['gl'])}")
             if 'bab' in ps:
-                deck = json.loads((ROOT / f"web/decks/hsk/{ps['bab']}.json").read_text())
-                used = {w for para in ps['ps'] for s in para for w, _ in s[1]}
-                text = ''.join(s[0] for para in ps['ps'] for s in para)
-                want = [c['h'] for c in deck['cards']]
-                got = [w for w in want if w in used or w in text]
-                ps['bt'] = re.sub(r'^HSK \d · ', '', deck['title'])
-                print(f"   kata bab: {len(got)}/{len(want)}", '' if '-v' not in sys.argv else 'belum: ' + ' '.join(w for w in want if w not in got))
+                num, title = chapters(ps['lv']).get(ps['bab'], (0, ''))
+                if not num: print('   BUKAN BAB: tidak ada di scripts/bab'); problems += 1
+                ps['bt'] = f'Bab {num}: {title}'
             if above: print('   DI ATAS LEVEL:', ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items())); problems += 1
             if report['unknown']: print('   TIDAK DI KAMUS:', ' '.join(sorted(report['unknown']))); problems += 1
             if report.get('di'): print('   地 de/dì? tandai 地{de} atau 地{dì}:', ' | '.join(report['di'])); problems += 1

@@ -35,26 +35,22 @@ test('setiap soal punya jawaban yang sah dan pilihan yang berbeda', () => {
   }
 });
 
-test('cerita bab: satu per bab HSK, memakai sebagian besar kosakata babnya', () => {
-  const index = JSON.parse(readFileSync(new URL('../web/decks/index.json', import.meta.url), 'utf8'));
+test('cerita bab: satu per bab Belajar per bab, dengan judul bab itu', () => { // its words: test/lesson.test.js
   const babs = all.filter((p) => p.bab);
   assert.ok(babs.length >= 19);
   for (const p of babs) {
     assert.equal(p.bab, `hsk${p.id.slice(1)}`, p.id);
     assert.equal(p.lv, Number(p.id[1]), p.id);
-    const deck = JSON.parse(readFileSync(new URL(`../web/decks/hsk/${p.bab}.json`, import.meta.url), 'utf8'));
-    assert.match(p.bt, /^Bab \d+: /, p.id);
-    const text = p.ps.flat().map((s) => s[0]).join('');
-    const used = deck.cards.filter((c) => text.includes(c.h)).length;
-    assert.ok(used / deck.cards.length >= 0.6, `${p.id}: ${used}/${deck.cards.length} kata bab`);
+    assert.match(p.bt, /^Bab \d+: \S/, p.id);
     // HSK 4–6: kira-kira sepanjang teks bacaan buku pelajaran (target ±700/1000/1500 hanzi).
     const floor = { 4: 580, 5: 900, 6: 1350 }[p.lv] || 0;
     assert.ok(p.n >= floor, `${p.id}: ${p.n} hanzi < ${floor}`);
   }
-  // Tanpa celah: tingkat yang sudah punya cerita bab punya cerita untuk setiap babnya.
+  // Sorted by id, as Bacaan and Simak cerita show them, the chapters are in order and none is missing.
   for (const lv of new Set(babs.map((p) => p.lv))) {
-    const want = index.decks.filter((d) => d.group === `HSK ${lv}`).map((d) => d.id).sort();
-    assert.deepEqual(babs.filter((p) => p.lv === lv).map((p) => p.bab).sort(), want, `HSK ${lv}`);
+    const list = babs.filter((p) => p.lv === lv).sort((a, b) => a.id.localeCompare(b.id));
+    assert.deepEqual(list.map((p) => Number(p.bt.match(/\d+/)[0])), list.map((_, k) => k + 1), `HSK ${lv}`);
+    assert.deepEqual(JSON.parse(readFileSync(new URL(`../web/lessons-${lv}.json`, import.meta.url), 'utf8')).map((c) => c.r), list.map((p) => p.id));
   }
 });
 

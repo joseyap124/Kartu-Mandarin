@@ -1,7 +1,11 @@
 # Belajar per bab, HSK 4: situasi cerita, soal per bagian cerita, dan tata bahasa tiap bab. Format: lihat scripts/bab.py.
 # Penjelasan, contoh, dan soal ditulis sendiri untuk aplikasi ini.
 
-@ hsk4-01
+@ hsk4-01 | Pesta kantor
+~ 日常办公: 职场交往、工作表现
+~ 交往: 礼貌行为
+~ 休闲: 活动感受、看法等
+^ menyapa rekan kerja dan memberi selamat
 > Akhir tahun, kantor Ani mengadakan pesta malam tahun baru. Semua rekan kerjanya datang.
 * 3 8 21
 * 33 Kapan Ani berencana pulang ke Indonesia? | Setelah ujian S2 | Saat libur tahun baru | Bulan depan | Saat adiknya menikah
@@ -21,11 +25,15 @@
 ? Mana yang berarti “Setelah hujan berhenti, kita pergi”? | 等雨停了，我们就走。 | 等下雨了，我们就走。 | 雨停了，我们不走了。
 % 2 0
 
-@ hsk4-02
+@ hsk4-02 | Bertemu orang tua
+~ 民俗传统: 传统节日与习俗、人际交往礼仪
+~ 家庭生活: 家庭关系
+~ 个人情况: 个人特征
+^ memperkenalkan anggota keluarga saat Imlek
 > Menjelang Imlek, Da Wen mengajak Ani pulang ke rumah orang tuanya untuk pertama kali.
-* 5 11 16
-* 22 Mengapa ibu Da Wen memberi Ani angpao? | Itu kebiasaan di sana | Ani berulang tahun hari itu | Ani membantunya memasak | Ani akan segera menikah
-* 28 Mengapa semua orang tertawa malam itu? | Pangsit buatan Ani jelek | Ayah Da Wen bercerita lucu | Ani salah memakai baju | Anak-anak menari di halaman
+* 5 11 18
+* 24 Mengapa ibu Da Wen memberi Ani angpao? | Itu kebiasaan di sana | Ani berulang tahun hari itu | Ani membantunya memasak | Ani akan segera menikah
+* 30 Mengapa semua orang tertawa malam itu? | Pangsit buatan Ani jelek | Ayah Da Wen bercerita lucu | Ani salah memakai baju | Anak-anak menari di halaman
 + g4-37 | 一模一样: persis sama
 父子两个_人长{zhǎng}得{de}[一模一样]，都是高个子。 | Ayah dan anak itu persis sama, sama-sama bertubuh tinggi.
 - Banyak ungkapan terdiri dari empat hanzi dengan pola berulang. 一 A 一 B: 一模一样 (persis sama).
@@ -42,12 +50,14 @@
 ? Mana yang berarti “Siapa pun yang datang, aku senang”? | 不管谁来，我都高兴。 | 不知道谁来，我很高兴。 | 他来不来，我都不高兴。
 % 0 1
 
-@ hsk4-03
+@ hsk4-03 | Pemeriksaan kesehatan
+~ 医疗健康: 就医、健康生活
+^ menjelaskan keluhan dan kebiasaan sehat
 > Kantor Ani mengadakan pemeriksaan kesehatan. Belakangan ini Ani sering lelah.
 * 2 9 11
 * 22 Bagaimana Ani setelah seminggu berlari? | Dia mulai terbiasa | Dia berhenti karena kakinya sakit | Dia sakit dan tidak masuk kerja | Dia pindah ke taman lain
 * 26 Berapa kilogram berat badan pria itu turun? | Tiga | Lima | Satu | Sepuluh
-* 33 Apa kebiasaan buruk Ani dulu? | Sering tidak sarapan | Makan terlalu asin | Merokok di kamar | Minum kopi di malam hari
+* 34 Apa kebiasaan buruk Ani dulu? | Sering tidak sarapan | Makan terlalu asin | Merokok di kamar | Minum kopi di malam hari
 + g4-20 | 累死了: capek setengah mati
 上楼也很难受，[累死了]。 | Naik tangga pun tidak enak, capek setengah mati.
 - 死了 sesudah kata sifat berarti “bukan main”: 累死了, 饿死了, 高兴死了. Ini hanya penekanan dalam percakapan.
@@ -64,12 +74,14 @@
 % 0
 你多穿一点儿，[否则]会感冒的。 | Pakailah baju lebih tebal, kalau tidak nanti masuk angin. | 因为 | 不过 | 而且
 
-@ hsk4-04
+@ hsk4-04 | Memasak untuk teman
+~ 饮食: 食物饮品、就餐、做菜
+^ mengomentari masakan dan cara membuatnya
 > Ani mengundang rekan-rekan kerjanya makan di rumah. Hari ini dia memasak sendiri.
 * 7 8 13
 * 20 Menurut ibu, apa yang terpenting saat membuat sup? | Jangan terburu-buru | Memakai ayam yang segar | Memasukkan garam di awal | Memakai banyak air
-* 28 Apa yang diberikan bibi pemasak itu? | Sebuah apel | Semangkuk mi | Sepotong kue | Segelas teh
-* 34 Mengapa Xiao Li berhenti menjadi koki? | Pekerjaannya terlalu lelah | Gajinya sangat kecil | Restorannya sudah tutup | Masakannya tidak enak
+* 29 Apa yang diberikan bibi pemasak itu? | Sebuah apel | Semangkuk mi | Sepotong kue | Segelas teh
+* 35 Mengapa Xiao Li berhenti menjadi koki? | Pekerjaannya terlalu lelah | Gajinya sangat kecil | Restorannya sudah tutup | Masakannya tidak enak
 + g4-22 | 好吃是好吃，就是…: memang enak, hanya …
 好吃[是]好吃，[就是]有点儿咸。 | Enak memang enak, hanya agak asin.
 - Kata yang sama diulang dengan 是 berarti “memang …”. Lalu 就是, 不过, atau 可是 menyebut kekurangannya.
@@ -86,12 +98,15 @@
 坐地铁[比]坐公共汽车快多了。 | Naik kereta bawah tanah jauh lebih cepat daripada naik bus. | 跟 | 和 | 把
 这次的汤比上次好喝[多了]。 | Sup kali ini jauh lebih enak daripada yang lalu. | 非常 | 极了 | 有点儿
 
-@ hsk4-05
+@ hsk4-05 | Menyewa rumah
+~ 社区: 房屋租赁与买卖、居住情况、社区生活
+~ 日常事务: 困难求助
+^ menyewa rumah dan meminta bantuan pemiliknya
 > Miko mencari rumah sewa di dekat kantornya. Ani menemaninya melihat sebuah rumah.
 * 7 11 9
 * 17 Apa masalah Miko pada malam pertama? | Air di toilet terus mengalir | Lampu di kamarnya mati | Kunci rumahnya hilang | Jendelanya tidak bisa ditutup
 * 22 Mengapa pemilik rumah tidak mau dibayar? | Anaknya juga merantau sendiri | Toiletnya belum selesai diperbaiki | Miko sudah membayar uang sewa | Uang dari Miko terlalu sedikit
-* 33 Mengapa pemilik rumah tidak mau menjual rumahnya? | Halamannya mengingatkannya pada istrinya | Harganya masih terlalu murah baginya | Anaknya ingin tinggal di sana nanti | Rumah itu milik seorang temannya
+* 34 Mengapa pemilik rumah tidak mau menjual rumahnya? | Halamannya mengingatkannya pada istrinya | Harganya masih terlalu murah baginya | Anaknya ingin tinggal di sana nanti | Rumah itu milik seorang temannya
 + g4-18 | 有问题给我打电话: tanpa kata “kalau”
 [有问题]给我打电话，我可以上门来修。 | Kalau ada masalah telepon saya, saya bisa datang memperbaikinya.
 - Dalam percakapan, 如果 … 就 … sering tidak diucapkan. Syaratnya disebut dulu, lalu akibatnya.
@@ -116,7 +131,10 @@
 那家饭馆的菜太难吃了，我[再也不]去了。 | Masakan restoran itu tidak enak sekali, aku tidak akan ke sana lagi. | 从来没 | 差点儿 | 又要
 我[怎么也]想不起他的名字。 | Bagaimanapun aku tidak bisa mengingat namanya. | 谁也 | 哪儿也 | 从来没
 
-@ hsk4-06
+@ hsk4-06 | Jadwal belajar
+~ 家庭生活: 生活习惯、成长过程
+~ 学习情况: 学习心得
+^ menyusun jadwal dan menceritakan kebiasaan
 > Ani memutuskan ikut ujian masuk S2. Karena masih bekerja, dia harus mengatur waktunya baik-baik.
 * 1 7 14
 * 22 Menurut Miko, jadwal yang baik itu seperti apa? | Bisa benar-benar dijalankan | Penuh dari pagi sampai malam | Dibuat dengan komputer | Sama setiap harinya
@@ -137,7 +155,9 @@
 ? Mana yang berarti “Obat ini harus diminum tepat waktu”? | 这个药要按时吃。 | 这个药要马上吃。 | 这个药已经吃了。
 % 2 0
 
-@ hsk4-07
+@ hsk4-07 | Lomba lari
+~ 体育: 运动项目、体育比赛
+^ menyebut jarak, kecepatan, dan jumlah
 > Kantor Ani mengadakan lomba lari jarak jauh. Ani dan Miko ikut mendaftar.
 * 4 10 14
 * 20 Mengapa Ani tidak berlari selama dua minggu? | Kakinya cedera | Pekerjaannya banyak | Cuacanya terlalu dingin | Dia pergi ke luar kota
@@ -158,7 +178,11 @@
 ? Mana yang berarti “Kamarku dua kali lipat kamarmu”? | 我的房间是你的两倍大。 | 我有两个大房间。 | 我的房间比你的大一点儿。
 % 2 1
 
-@ hsk4-08
+@ hsk4-08 | Kampung halaman
+~ 概况: 首都、主要省市
+~ 自然: 地理
+~ 社会现象: 基础设施
+^ menceritakan letak dan suasana kampung halaman
 > Di kantor Ani ada rekan-rekan baru dari berbagai negara. Mereka saling bercerita tentang kampung halaman.
 * 3 8 10
 * 15 Apa yang baru di desa Ani? | Sebuah jalan | Sebuah sekolah | Taman yang besar | Stasiun kereta
@@ -180,7 +204,11 @@
 从这儿到机场[至少]要一个小时。 | Dari sini ke bandara paling sedikit butuh satu jam. | 最多 | 全部 | 一共
 他[光]说不做。 | Dia hanya bicara, tidak bertindak. | 也 | 再 | 都
 
-@ hsk4-09
+@ hsk4-09 | Berwisata
+~ 交通出行: 出行经历、交通
+~ 人文景观: 名胜古迹等
+~ 饮食文化: 各地饮食、传统店铺、品牌等
+^ menceritakan perjalanan dan tempat wisata
 > Libur Hari Buruh lima hari. Ani terbang ke Shanghai untuk berlibur bersama Da Wen.
 * 6 11 27
 * 18 Menurut Da Wen, kapan tempat itu paling indah? | Malam hari | Siang hari | Pagi hari | Sore hari
@@ -200,12 +228,16 @@
 [要是]我会开车就好了。 | Andai saja aku bisa menyetir. | 因为 | 虽然 | 但是
 要是有时间[就好了]。 | Andai saja ada waktu. | 才行 | 极了 | 就是了
 
-@ hsk4-10
+@ hsk4-10 | Mendaftar S2
+~ 学习情况: 课程情况、教学情况、学习经历
+~ 校园生活: 学校情况、校园活动
+~ 中外交流: 友好往来
+^ bertanya tentang jurusan dan cara belajar
 > Ani sudah menentukan kampus untuk S2, lalu pergi melihatnya.
-* 2 11 9
-* 16 Apa yang paling ditakuti Ani di sekolah dulu? | Menjawab di depan kelas | Berlari di lapangan | Ujian akhir semester | Guru yang mengabsen
-* 23 Apa yang diajarkan Ani kepada Xiao Zhang? | Bahasa Inggris lisan | Tata bahasa Mandarin | Sejarah Tiongkok | Cara mengarang
-* 28 Apa yang diberikan Xiao Zhang kepada Ani? | Buku catatan | Buku bahasa Inggris | Kamus bahasa Mandarin | Buku sejarah
+* 2 12 9
+* 17 Apa yang paling ditakuti Ani di sekolah dulu? | Menjawab di depan kelas | Berlari di lapangan | Ujian akhir semester | Guru yang mengabsen
+* 24 Apa yang diajarkan Ani kepada Xiao Zhang? | Bahasa Inggris lisan | Tata bahasa Mandarin | Sejarah Tiongkok | Cara mengarang
+* 31 Apa yang diberikan Xiao Zhang kepada Ani? | Buku catatan | Buku bahasa Inggris | Kamus bahasa Mandarin | Buku sejarah
 + g4-39 | 读者: orang yang …
 [读者]都说她翻译的文字很好懂。 | Para pembaca bilang tulisan terjemahannya mudah dipahami.
 - 者 membentuk kata untuk orang: 读者 (pembaca), 作者 (pengarang), 记者 (wartawan).
@@ -221,7 +253,11 @@
 ? Mana yang berarti “Teman harus saling membantu”? | 朋友应该互相帮助。 | 朋友应该帮助我。 | 朋友应该一起帮助他。
 % 0 1
 
-@ hsk4-11
+@ hsk4-11 | Dinas ke pabrik
+~ 单位情况: 人事管理、工作环境与待遇
+~ 职业与经历: 工作经历、职业现状、职业评价
+~ 日常办公: 办公事务
+^ menceritakan pekerjaan dan perekrutan
 > Ani dinas ke sebuah pabrik di selatan. Di sana dia berkenalan dengan seorang pekerja muda.
 * 1 6 26
 * 13 Untuk apa Awei mengirim uang ke rumah? | Biaya kuliah adiknya | Biaya berobat ibunya | Membeli rumah baru | Membuka pabrik kecil
@@ -241,30 +277,36 @@
 ? Mana yang berarti “Kami memilih Da Wen menjadi manajer”? | 我们选大文当{dāng}经理。 | 大文选我们当{dāng}经理。 | 我们跟大文一起选经理。
 % 0 1
 
-@ hsk4-12
+@ hsk4-12 | Menabung
+~ 购物: 商品选购、购物体验、商家活动
+~ 经济现象: 经济状况、新商业形态、流行产品
+^ membicarakan harga, diskon, dan tabungan
 > Kuliah S2 tidak murah. Ani mulai mengatur uangnya, sementara di internet semua barang sedang didiskon.
-* 4 9 17
-* 20 Berapa uang yang berhasil ditabung Ani? | 25.000 yuan | 2.500 yuan | 250.000 yuan | 20.000 yuan
-* 24 Menurut Miko, berhemat itu artinya apa? | Tetap membeli yang perlu | Tidak membeli apa pun | Selalu mencari diskon | Menyimpan semua gaji
-* 29 Untuk apa Miko mulai menabung? | Berwisata ke Indonesia | Kuliah S2 bersama Ani | Membeli tas bermerek | Membayar sewa rumah
+* 4 10 18
+* 21 Berapa uang yang berhasil ditabung Ani? | 25.000 yuan | 2.500 yuan | 250.000 yuan | 20.000 yuan
+* 25 Menurut Miko, berhemat itu artinya apa? | Tetap membeli yang perlu | Tidak membeli apa pun | Selalu mencari diskon | Menyimpan semua gaji
+* 30 Untuk apa Miko mulai menabung? | Berwisata ke Indonesia | Kuliah S2 bersama Ani | Membeli tas bermerek | Membayar sewa rumah
 + g3-23 | 什么都不: tidak … apa pun
 节约不是[什么都]不买，该花的钱还是要花。 | Berhemat bukan berarti tidak membeli apa pun; uang yang memang perlu dibelanjakan tetap harus dibelanjakan.
 ? Mana yang berarti “Aku tidak mau makan apa pun”? | 我什么都不想吃。 | 我什么都想吃。 | 你想吃什么？
 他[什么都]不想说。 | Dia tidak ingin mengatakan apa pun. | 谁都 | 哪儿都 | 每天都
 [谁都]想去北京看看。 | Siapa pun ingin melihat Beijing. | 什么都 | 哪儿都 | 一点儿都
 + g4-08 | 既…又…: … sekaligus …
-她们去了一家[既]便宜[又]好吃的小饭馆，两个_人一共花了一百块。 | Mereka pergi ke warung makan yang murah sekaligus enak; berdua hanya menghabiskan seratus yuan.
+她们去了一家[既]便宜[又]好吃的小饭馆，结账的时候，两个_人一共才花了一百块。 | Mereka pergi ke warung makan yang murah sekaligus enak; saat membayar, berdua hanya menghabiskan seratus yuan.
 - 既 A 又 B berarti dua sifat atau tindakan berlaku sekaligus. Artinya mirip 又 A 又 B, tetapi lebih formal.
 - 一方面 … 另一方面 … berarti “di satu sisi …, di sisi lain …”.
 = 既 + A + 又 / 也 + B; 一方面 + A，另一方面 + B
 ? Mana yang berarti “Dia pintar sekaligus rajin”? | 他既聪明又努力。 | 他聪明，可是不努力。 | 他不聪明，不过很努力。
 % 0 1
 
-@ hsk4-13
+@ hsk4-13 | Di hutan
+~ 自然: 气候、动植物、自然景观、自然现象
+~ 环境: 环境状况、环境保护
+^ menggambarkan alam dan mengajak menjaganya
 > Bulan Juli Beijing panas sekali. Ani dan rekan-rekannya mencari udara segar di luar kota.
 * 1 9 22
 * 14 Apa yang dilakukan seorang rekan setelah makan? | Mengumpulkan sampah | Menyalakan api kecil | Tidur di bawah pohon | Mencuci piring di sungai
-* 30 Kapan mereka akan datang lagi? | Musim gugur | Musim dingin | Musim semi | Bulan depan
+* 32 Kapan mereka akan datang lagi? | Musim gugur | Musim dingin | Musim semi | Bulan depan
 + g4-23 | 说不定: jangan-jangan, mungkin saja
 这里[说不定]有熊和老虎！ | Jangan-jangan di sini ada beruang dan harimau!
 - 说不定 berarti “mungkin saja, jangan-jangan”. Letaknya di awal kalimat atau di depan kata kerja.
@@ -280,7 +322,10 @@
 ? Mana yang berarti “Betapa indahnya tempat ini!”? | 这个地方多么美啊！ | 这个地方美不美？ | 这个地方不怎么美。
 % 0 1
 
-@ hsk4-14
+@ hsk4-14 | Kejutan ulang tahun
+~ 交往: 情感
+~ 个人情况: 个人特征
+^ mengungkapkan perasaan dan meminta maaf
 > Hari ini Ani berulang tahun, tetapi Da Wen bekerja di kota lain.
 * 1 9 19
 * 22 Apa yang dibelikan Da Wen di gang tua itu? | Sebuah kotak kecil | Sepasang anting | Seekor kucing | Sebuah lukisan
@@ -301,7 +346,10 @@
 ? Mana yang berarti “Aku hampir lupa”? | 我差点儿忘了。 | 我已经忘了。 | 我怕你忘了。
 % 1 0
 
-@ hsk4-15
+@ hsk4-15 | Mengatasi tekanan
+~ 交往: 情感、感悟
+~ 个人情况: 个人特征
+^ menceritakan tekanan dan menyemangati teman
 > Ujian Ani makin dekat. Belakangan ini dia mudah marah.
 * 1 10 19
 * 14 Menurut guru Miko, apa yang penting? | Terus berusaha | Lulus sekali jalan | Nilai yang tinggi | Pulang ke negaranya
@@ -323,11 +371,16 @@
 ? Mana yang berarti “Aku tidak sanggup makan sebanyak ini”? | 这么多，我吃不了。 | 这么多，我还没吃。 | 这么多，我都吃了。
 % 2 0
 
-@ hsk4-16
+@ hsk4-16 | Akhir pekan
+~ 休闲: 休闲活动、活动感受、看法等
+~ 文艺: 文艺形式、文艺活动、创作者及其作品
+~ 体育: 体育比赛、体育名人、体育故事
+~ 民俗传统: 国粹
+^ membicarakan olahraga, teater, dan musik
 > Pada akhir pekan Ani berolahraga dan menonton pertunjukan. Timnya akan mengikuti lomba besar.
-* 6 12 15
-* 9 Mengapa kapten memuji Ani? | Dia cepat mahir bermain voli | Dia mengajak banyak penonton | Dia memilih pelatih yang baik | Dia membayar biaya pestanya
-* 25 Apa yang mungkin dilakukan Ani kelak? | Menulis novel | Menjadi aktris | Belajar piano | Melatih tim voli
+* 7 13 17
+* 10 Mengapa kapten memuji Ani? | Dia cepat mahir bermain voli | Dia mengajak banyak penonton | Dia memilih pelatih yang baik | Dia membayar biaya pestanya
+* 28 Apa yang mungkin dilakukan Ani kelak? | Menulis novel | Menjadi aktris | Belajar piano | Melatih tim voli
 + g4-31 | 从来没…过: belum pernah sama sekali
 她以前[从来]没有打过排球，现在已经打得很好了。 | Dulu dia belum pernah bermain voli, sekarang mainnya sudah sangat bagus.
 - 从来 menegaskan 不 atau 没. 从来不 dipakai untuk kebiasaan: “tidak pernah”.
@@ -345,12 +398,16 @@
 这个菜比那个[还]辣。 | Masakan ini bahkan lebih pedas daripada yang itu. | 很 | 太 | 最
 飞机票[比]火车票还便宜。 | Tiket pesawat bahkan lebih murah daripada tiket kereta. | 跟 | 像 | 被
 
-@ hsk4-17
+@ hsk4-17 | Ibu dan internet
+~ 科技发展: 新技术运用
+~ 社会现象: 网络生活
+~ 科学知识: 科普知识、科研成果
+^ membicarakan internet dan berita palsu
 > Ibu Ani berumur enam puluh tahun dan ingin lebih sering melihat putrinya di Beijing.
 * 13 18 19
 * 8 Mengapa warna masakan ibu berubah? | Terlalu banyak bumbu pedas | Tomatnya belum matang | Dimasak terlalu lama | Telurnya sudah lama
 * 11 Mengapa para tetangga datang kepada ibu? | Belajar memakai ponsel | Mencicipi masakannya | Menonton video bersama | Meminjam ponselnya
-* 27 Apa rencana orang tua Ani tahun depan? | Datang ke Beijing | Pindah ke Jakarta | Membeli ponsel baru | Membuka warung makan
+* 29 Apa rencana orang tua Ani tahun depan? | Datang ke Beijing | Pindah ke Jakarta | Membeli ponsel baru | Membuka warung makan
 + g4-09 | 于是: lalu, maka
 妈妈很想她，[于是]开始学习用互联网。 | Ibunya sangat merindukannya, lalu mulai belajar memakai internet.
 - 于是 berarti “lalu, maka”: tindakan kedua terjadi karena keadaan yang pertama.
@@ -367,7 +424,12 @@
 ? Mana yang berarti “Lanjutkan saja makanmu, aku tunggu”? | 你吃你的吧，我等你。 | 你等我吧，我们一起吃。 | 你吃吧，我不等你了。
 % 2 0
 
-@ hsk4-18
+@ hsk4-18 | Dompet hilang
+~ 日常事务: 业务办理、困难求助
+~ 概况: 少数民族
+~ 民俗传统: 各地传统
+~ 个人情况: 个人信息
+^ melaporkan barang hilang dan mengurus dokumen
 > Ani kehilangan dompet di bus. Paspornya ada di dalam dompet itu.
 * 19 5 17
 * 14 Apa kata Guru Lin tentang Ani? | Dia bisa menjadi guru | Dia perlu berlatih lagi | Dia terlalu banyak bertanya | Dia harus pulang dulu
@@ -388,7 +450,10 @@
 ? Mana yang berarti “Bahkan anak kecil pun tahu”? | 连小孩子都知道。 | 小孩子也不知道。 | 只有小孩子知道。
 % 0 1
 
-@ hsk4-19
+@ hsk4-19 | Kerja atau kuliah
+~ 职业与经历: 职业现状、职业评价
+~ 日常办公: 工作表现
+^ menolak dengan sopan dan menjelaskan alasan
 > Sebulan sebelum ujian S2, manajer datang membawa sebuah tawaran untuk Ani.
 * 2 18 23
 * 10 Apa yang akan sia-sia kalau Ani pindah? | Usahanya setahun ini | Uang tabungannya | Hubungannya dengan Miko | Pekerjaannya di kantor
@@ -409,11 +474,15 @@
 ? Mana yang berarti “Karena kamu sudah datang, makanlah bersama kami”? | 既然你来了，就跟我们一起吃吧。 | 要是你不来，我们就先吃了。 | 你来以前，我们已经吃了。
 % 0 1
 
-@ hsk4-20
+@ hsk4-20 | Hari ujian
+~ 教育问题: 社会教育
+~ 历史: 历史人物、历史事件
+~ 学习情况: 学习经历
+^ menyatakan pendapat tentang pendidikan
 > Hari ujian S2 akhirnya tiba. Pagi-pagi Ani sudah berangkat ke kampus.
-* 12 17 20
-* 7 Sudah berapa kali pria itu ikut ujian sebelumnya? | Tiga kali | Empat kali | Satu kali | Belum pernah
-* 24 Apa usul Miko? | Bepergian bersama | Segera menikah | Pindah rumah | Makan di luar
+* 14 21 24
+* 9 Sudah berapa kali pria itu ikut ujian sebelumnya? | Tiga kali | Empat kali | Satu kali | Belum pernah
+* 28 Apa usul Miko? | Bepergian bersama | Segera menikah | Pindah rumah | Makan di luar
 + g4-07 | 不是…而是…: bukan …, melainkan …
 教育的目的[不是]让学生记住答案，[而是]让他们能自己判断。 | Tujuan pendidikan bukan membuat siswa menghafal jawaban, melainkan membuat mereka mampu menilai sendiri.
 ? Mana yang berarti “Kalau tidak membaca, dia menonton film”? | 他不是看书，就是看电影。 | 他不是看书，而是看电影。 | 他一边看书，一边看电影。
@@ -425,11 +494,14 @@
 他忙得[连]喝水的时间都没有。 | Dia begitu sibuk sampai tidak punya waktu untuk minum pun. | 把 | 被 | 从
 这个字很简单，连小学生[都]会写。 | Hanzi ini mudah, bahkan murid SD pun bisa menulisnya. | 就 | 才 | 再
 
-@ hsk4-21
+@ hsk4-21 | Pindah kembali
+~ 家庭生活: 居家生活、家庭事务
+~ 语言文字: 俗语、名言等
+^ membereskan rumah dan menyemangati seseorang
 > Da Wen pulang ke Beijing dengan banyak barang. Ani menjemputnya di stasiun.
-* 2 15 23
-* 10 Mengapa Da Wen tidak menyesal meninggalkan Shanghai? | Ani lebih penting baginya | Gajinya di sana terlalu kecil | Kantornya di sana sudah tutup | Dia tidak menyukai kotanya
-* 29 Apa yang tetap diminta Ani? | Telepon setiap malam | Berlari setiap pagi | Seekor kucing baru | Makan malam di luar
+* 2 16 25
+* 11 Mengapa Da Wen tidak menyesal meninggalkan Shanghai? | Ani lebih penting baginya | Gajinya di sana terlalu kecil | Kantornya di sana sudah tutup | Dia tidak menyukai kotanya
+* 31 Apa yang tetap diminta Ani? | Telepon setiap malam | Berlari setiap pagi | Seekor kucing baru | Makan malam di luar
 + g3-01 | 把…挂在…: menaruh sesuatu di suatu tempat
 大文[把]一张画挂[在]客厅里。 | Da Wen menggantung sebuah lukisan di ruang tamu.
 - Kalau tindakan memindahkan benda ke suatu tempat, pakai 把: 把书放在桌子上.
@@ -446,11 +518,14 @@
 ? Mana yang berarti “Sekalipun hujan, kami tetap pergi”? | 即使下雨，我们也去。 | 要是下雨，我们就不去。 | 因为下雨，我们不去了。
 % 0 1
 
-@ hsk4-22
+@ hsk4-22 | Wawancara
+~ 学习情况: 学习经历、学习心得
+~ 交往: 礼貌行为
+^ menjawab pertanyaan wawancara
 > Hasil ujian tertulis sudah keluar. Berikutnya Ani harus menghadapi wawancara.
 * 4 6 20
 * 10 Apa saran Da Wen agar Ani tidak gugup? | Membayangkan dia yang bertanya | Memikirkan kampung halamannya | Berbicara lebih cepat | Tidak menatap siapa pun
-* 25 Apa yang dimimpikan Ani? | Mengajar di depan kelas | Gagal dalam ujian | Pulang ke Indonesia | Berjalan bersama Da Wen
+* 26 Apa yang dimimpikan Ani? | Mengajar di depan kelas | Gagal dalam ujian | Pulang ke Indonesia | Berjalan bersama Da Wen
 + g4-32 | 故意: sengaja
 美子当{dāng}老师，[故意]问很难的问题，有时安妮来不及想，就说不出来。 | Miko berperan sebagai guru dan sengaja mengajukan pertanyaan sulit; kadang Ani tidak sempat berpikir sehingga tidak bisa menjawab.
 - 故意 berarti “sengaja”. Kebalikannya 不小心 (tidak sengaja).
@@ -468,12 +543,16 @@
 还有一个小时，[来得及]吃饭。 | Masih ada satu jam, sempat makan. | 来不及 | 说不定 | 不得不
 快一点儿，电影要开始了，[来不及]了。 | Cepat, filmnya hampir mulai, nanti tidak sempat. | 来得及 | 做不了 | 来不了
 
-@ hsk4-23
+@ hsk4-23 | Tetangga
+~ 社区: 社区生活
+~ 日常事务: 困难求助
+~ 教育问题: 家庭教育
+^ menceritakan kejadian dan menolong tetangga
 > Malam hari Ani membaca di tempat tidur. Tiba-tiba tercium bau asap.
-* 6 12 20
-* 18 Apa yang dibawa nenek itu saat kebakaran? | Foto-foto lamanya | Uang dan paspornya | Baju hangatnya | Kunci rumahnya
-* 26 Bagaimana kabar hasil wawancara Ani? | Ditunda seminggu | Ani tidak lulus | Ani lulus | Suratnya hilang
-* 28 Apa yang diajarkan Ani kepada nenek itu? | Memakai ponsel | Membuat pangsit | Memotret | Berbahasa Inggris
+* 6 12 21
+* 19 Apa yang dibawa nenek itu saat kebakaran? | Foto-foto lamanya | Uang dan paspornya | Baju hangatnya | Kunci rumahnya
+* 27 Bagaimana kabar hasil wawancara Ani? | Ditunda seminggu | Ani tidak lulus | Ani lulus | Suratnya hilang
+* 29 Apa yang diajarkan Ani kepada nenek itu? | Memakai ponsel | Membuat pangsit | Memotret | Berbahasa Inggris
 + g4-03 | 使: membuat, menyebabkan
 他的粗心差点儿[使]大家失去了家。 | Kecerobohannya hampir membuat semua orang kehilangan rumah.
 - 使 berarti “membuat, menyebabkan” dan lebih formal daripada 让.
@@ -491,7 +570,10 @@
 他的头疼得[厉害]。 | Kepalanya sakit sekali. | 死了 | 多么 | 十分
 我饿[死了]，快去吃饭吧。 | Aku lapar setengah mati, ayo cepat makan. | 受不了 | 多么 | 十分
 
-@ hsk4-24
+@ hsk4-24 | Lulus
+~ 交往: 情感
+~ 社会现象: 流行事物、生活观念
+^ berbagi kabar baik dan memberi selamat
 > Suatu pagi di bulan April, ponsel Ani berbunyi. Ada pesan dari kampus.
 * 2 21 20
 * 8 Mengapa Ani menangis saat menelepon ibunya? | Terlalu bahagia | Rindu kampung halaman | Nilainya kurang bagus | Bertengkar dengan Da Wen
@@ -514,7 +596,10 @@
 我们一天吃三[顿]饭。 | Kami makan tiga kali sehari. | 趟 | 场 | 棵
 昨天晚上下了一[场{cháng}]大雨。 | Tadi malam turun hujan lebat. | 顿 | 趟 | 台
 
-@ hsk4-25
+@ hsk4-25 | Pamit dari kantor
+~ 日常办公: 职场交往、工作表现
+~ 职业与经历: 工作经历
+^ berpamitan dan menilai rekan kerja
 > Setelah dua tahun, Ani berhenti bekerja. Rekan-rekannya mengadakan pesta untuknya.
 * 3 8 18
 * 13 Apa yang dipelajari Pengacara Gao dari Ani? | Pentingnya hubungan dengan orang | Cara menulis laporan yang rinci | Berani berbicara di depan umum | Datang ke kantor tepat waktu
@@ -536,12 +621,15 @@
 晚上开车，[千万]要小心。 | Kalau menyetir malam hari, harus benar-benar hati-hati. | 到底 | 竟然 | 差点儿
 % 0
 
-@ hsk4-26
+@ hsk4-26 | Belajar bahasa
+~ 学习情况: 学习心得
+~ 日常事务: 业务办理
+^ menjelaskan untung rugi dan pengalaman belajar
 > Ani akan mengajak Da Wen pulang ke Indonesia. Da Wen sibuk bersiap.
-* 2 6 11
-* 13 Berapa pulau di Indonesia menurut buku itu? | Lebih dari 17.000 | Sekitar 7.000 | Lebih dari 700 | Sekitar 1.700
-* 21 Mengapa Ani tertawa lama sekali? | Da Wen salah ucap | Da Wen jatuh dari kursi | Kopernya terlalu penuh | Foto paspornya lucu
-* 25 Mengapa Ani ikut gugup? | Belum tahu pendapat ayahnya nanti | Belum membeli tiket pesawatnya | Takut naik pesawat yang lama | Lupa mengurus visanya sendiri
+* 2 8 13
+* 15 Berapa pulau di Indonesia menurut buku itu? | Lebih dari 17.000 | Sekitar 7.000 | Lebih dari 700 | Sekitar 1.700
+* 23 Mengapa Ani tertawa lama sekali? | Da Wen salah ucap | Da Wen jatuh dari kursi | Kopernya terlalu penuh | Foto paspornya lucu
+* 27 Mengapa Ani ikut gugup? | Belum tahu pendapat ayahnya nanti | Belum membeli tiket pesawatnya | Takut naik pesawat yang lama | Lupa mengurus visanya sendiri
 + g4-26 | 在…方面: dalam hal …
 [在]口语[方面]，你比我当年学得快多了。 | Dalam hal berbicara, kamu belajar jauh lebih cepat daripada aku dulu.
 - 在 … 方面 menyebut bidangnya: 在学习方面 (dalam hal belajar), 在工作方面.
@@ -550,7 +638,7 @@
 ? Mana yang berarti “Dalam hal bahasa, dia sangat hebat”? | 在语言方面，他很厉害。 | 他在学一种{zhǒng}新的语言。 | 他对语言没有兴趣。
 % 0 1
 + g3-29 | 一遍: sekali dari awal sampai akhir
-大文又检查了一[遍]行李：护照、签证、礼物，一_样也没有少。 | Da Wen memeriksa barang bawaannya sekali lagi: paspor, visa, hadiah, tidak ada yang kurang.
+大文把礼物都装进箱子，又检查了一[遍]行李：护照、签证、礼物，一_样也没有少。 | Da Wen memasukkan semua hadiah ke koper, lalu memeriksa barang bawaannya sekali lagi: paspor, visa, hadiah, tidak ada yang kurang.
 - 遍 menghitung tindakan yang dilakukan dari awal sampai akhir: 看了两遍, 再说一遍.
 - 次 hanya menghitung berapa kali sesuatu terjadi: 去过两次.
 = kata kerja + 了 + angka + 遍 (+ benda)
@@ -558,7 +646,10 @@
 这本书我看了两[遍]。 | Buku ini sudah kubaca dua kali sampai selesai. | 张 | 条 | 位
 老师让我们把这些字写三[遍]。 | Guru menyuruh kami menulis hanzi-hanzi ini tiga kali. | 只{zhī} | 件 | 双
 
-@ hsk4-27
+@ hsk4-27 | Pulang kampung
+~ 民俗传统: 人际交往礼仪、各地传统
+~ 饮食文化: 传统饮食观念
+^ menjelaskan adat makan dan menerjemahkan
 > Untuk pertama kalinya Da Wen datang ke desa Ani. Keluarga Ani sudah menunggu.
 * 1 7 16
 * 17 Di mana Ani berenang waktu kecil? | Di sungai belakang desa | Di pantai dekat Jakarta | Di danau dekat hutan | Di kolam sekolahnya
@@ -580,7 +671,10 @@
 这家饭馆的菜[不如]那家的好吃。 | Masakan restoran ini tidak seenak restoran itu. | 相比 | 比较 | 就是
 % 2
 
-@ hsk4-28
+@ hsk4-28 | Lamaran
+~ 家庭生活: 家庭关系
+~ 交往: 情感
+^ melamar dan membicarakan rencana hidup
 > Hari terakhir di Indonesia. Da Wen mengajak Ani ke pantai dan kelihatan gugup.
 * 5 9 22
 * 17 Apa kekurangan Da Wen menurut Ani? | Kurang pandai memasak | Terlalu banyak bicara | Sering datang terlambat | Mudah marah
@@ -602,11 +696,15 @@
 这[究竟]是什么？ | Ini sebenarnya apa? | 竟然 | 千万 | 恐怕
 我[并不]累，你先休息吧。 | Aku sama sekali tidak lelah, kamu istirahat dulu saja. | 恐怕 | 差点儿 | 有点儿
 
-@ hsk4-29
+@ hsk4-29 | Hari pertama kuliah
+~ 校园生活: 学校情况、校园活动
+~ 学习情况: 教学情况
+~ 交往: 感悟
+^ menceritakan awal kuliah dan cita-cita
 > Hari pertama Ani sebagai mahasiswi S2. Banyak orang baru yang dia temui.
-* 3 5 20
-* 9 Siapa kenalan lama yang ternyata sekelas dengan Ani? | Xiao Zhang | Miko | Xiao Yue | Xiao Li
-* 18 Mengapa Ani tidak bisa tidur malam itu? | Terlalu gembira | Terlalu banyak minum kopi | Memikirkan ujian | Rindu keluarganya
+* 3 6 22
+* 11 Siapa kenalan lama yang ternyata sekelas dengan Ani? | Xiao Zhang | Miko | Xiao Yue | Xiao Li
+* 20 Mengapa Ani tidak bisa tidur malam itu? | Terlalu gembira | Terlalu banyak minum kopi | Memikirkan ujian | Rindu keluarganya
 + g4-02 | 由: oleh
 同学们[由]刘教授带着参观了学院。 | Para mahasiswa diajak Profesor Liu berkeliling fakultas.
 - 由 menunjukkan siapa yang melakukan atau bertanggung jawab: 这件事由我负责.
@@ -615,7 +713,7 @@
 ? Mana yang berarti “Urusan ini ditangani olehnya”? | 这件事由他来做。 | 他不想做这件事。 | 他做完这件事了。
 % 0 1
 + g4-04 | 和…相比: dibandingkan dengan …
-[和]读本科[相比]，读研究生最大的不同是要自己研究问题。 | Dibandingkan kuliah S1, perbedaan terbesar kuliah S2 adalah kalian harus meneliti masalah sendiri.
+[和]读本科[相比]，读研究生最大的区别是要自己研究问题。 | Dibandingkan kuliah S1, perbedaan terbesar kuliah S2 adalah kalian harus meneliti masalah sendiri.
 - 和 / 跟 … 相比 menyebut pembandingnya dulu, lalu kalimat utamanya.
 - 一天比一天 dan 一年比一年 berarti “makin lama makin”.
 = 和 / 跟 + B + 相比，A + …

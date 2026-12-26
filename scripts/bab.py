@@ -4,13 +4,20 @@
   python3 scripts/bab.py          # build + report problems (-v: also every choice between two readings)
   python3 scripts/bab.py --check  # same report, exit 1 on any problem, write nothing
 
-A chapter is learned around its story. The words come from the chapter's set and the story from
-readings.json; this file adds what they do not have: the situation, who says what, and the grammar the
-story shows. Run it again after changing the stories, the grammar points or the sets of a level.
+A chapter is learned around its story, and its title is a topic of the official HSK 3.0 syllabus. The story comes
+from readings.json; this file adds what it does not have: the title, the situation, who says what, and the grammar
+the story shows. The words of a level are the cards of its sets (hsk2-01 … by kind of word), and each of them is
+learned in one chapter, one whose story has it (share_words). Run it again after changing the stories, the grammar
+points or the sets of a level; run readings.py again after changing a title.
 
 Source format (one chapter per "@" block):
   & 安妮 = Ani                    name of a speaker as shown; a lower case one is a common noun (wanita itu)
-  @ hsk1-03                      chapter: the id of its set (its story is the reading with this "bab")
+  @ hsk1-23 | Keluarga           chapter: its id (its story is the reading with this "bab") | title. The chapters of a
+                                 level are numbered as they stand; an id is never used again for another chapter
+  ~ 个人信息: 家庭成员              the topics of the syllabus it covers (topik.json: 二级话题: 三级话题); every topic of a
+                                 level has a chapter
+  ^ menceritakan anggota …       what a learner can do after it: "Anda bisa …"
+  $ 花 车                         words learned here although share_words would put them in another chapter
   > Pagi ini Ani …               the situation: one or two short sentences that do not give away the answers
                                  to the questions of the story
   : 2 安妮                        who says the quote in sentence 2 of the story, when it is not "安妮说：“…”"
@@ -54,6 +61,62 @@ def bare(s):
     return re.sub(r'\{[^}]*\}|[_\[\]]', '', s)
 
 
+def share_words(lv, order, stories, sets, put, errs):
+    """{chapter id: [card ids]}: every word of the level in one chapter, in the order its story brings them.
+
+    A word belongs to the first story that has it. From HSK 2 on a chapter that would get far more words than others
+    leaves some of them to a later story that has them too: each later story costs LATER, a full chapter costs more.
+    """
+    LATER = 10
+    key = lambda p: p.lower().replace(' ', '')
+    cards = [c for i in sorted(sets) if i.startswith(f'hsk{lv}-') for c in
+             ({**c, 'set': i} for c in json.loads((ROOT / 'web/decks' / sets[i]['file']).read_text())['cards'])]
+    twins = {}
+    for c in cards: twins.setdefault(c['h'], set()).add(key(c['p']))
+    found = []  # per story: word → where it first stands, (word, reading) → the same, and its text
+    for i in order:
+        at, text = {}, ''
+        for zh, words, _ in (s for para in stories[i]['ps'] for s in para):
+            k = len(text)
+            for w, p in words:
+                at.setdefault(w, k); at.setdefault((w, key(p)), k); k += len(w)
+            text += zh
+        found.append((at, text))
+    where = {}
+    for c in cards:
+        name = (c['h'], key(c['p'])) if len(twins[c['h']]) > 1 else c['h']
+        fits = [(k, at[name]) for k, (at, _) in enumerate(found) if name in at]
+        # A word that only stands inside longer ones: 店 in 书店.
+        where[c['id']] = fits or [(k, text.index(c['h'])) for k, (_, text) in enumerate(found) if c['h'] in text]
+    pick, load = {}, [0] * len(order)
+    for c in cards:
+        forced = [k for k, i in enumerate(order) if c['h'] in put.get(i, ())]
+        if forced: where[c['id']] = [next((x for x in where[c['id']] if x[0] == forced[0]), (forced[0], 10 ** 6))]
+        elif not where[c['id']]: errs.append(f"tidak ada di cerita mana pun: {c['h']} ({c['set']})"); continue
+        pick[c['id']] = 0; load[where[c['id']][0][0]] += 1
+    moved = lv > 1
+    while moved:
+        moved = False
+        for i in sorted(pick, key=int):
+            cost = lambda r: 2 * load[where[i][r][0]] + (1 if r != pick[i] else -1) + LATER * r
+            best = min(range(len(where[i])), key=cost)
+            if best != pick[i]:
+                load[where[i][pick[i]][0]] -= 1; load[where[i][best][0]] += 1; pick[i] = best; moved = True
+    out = {i: [] for i in order}
+    for c in sorted((c for c in cards if c['id'] in pick), key=lambda c: where[c['id']][pick[c['id']]][1]):
+        out[order[where[c['id']][pick[c['id']]][0]]].append(f"{c['set']}:{c['id']}")
+    return out
+
+
+def by_set(ids):
+    """["hsk1-02:7", "hsk1-02:9"] → {"hsk1-02": [7, 9]}"""
+    out = {}
+    for i in ids:
+        name, n = i.split(':')
+        out.setdefault(name, []).append(int(n))
+    return out
+
+
 def parse(path):
     names, chapters, cur, g = {}, [], None, None
     for ln, raw in enumerate(path.read_text().splitlines(), 1):
@@ -65,12 +128,19 @@ def parse(path):
             hz, name = [x.strip() for x in rest.split('=')]
             names[hz] = name
         elif mark == '@':
-            cur = {'id': rest, 'sit': '', 'who': {}, 'at': [], 'ask': [], 'g': [], 'ln': ln}
+            cur = {'id': cols[0][1:].strip(), 't': cols[1] if len(cols) == 2 else '', 'sit': '', 'can': '', 'topics': [], 'put': [], 'who': {}, 'at': [], 'ask': [], 'g': [], 'ln': ln}
             chapters.append(cur); g = None
         elif cur is None:
             raise SystemExit(f'{path.name}:{ln}: baris sebelum @')
         elif mark == '>':
             cur['sit'] = rest
+        elif mark == '~':
+            topic, parts = [x.strip() for x in rest.split(':')]
+            cur['topics'].append((topic, parts.split('、')))
+        elif mark == '^':
+            cur['can'] = rest
+        elif mark == '$':
+            cur['put'] += rest.split()
         elif mark == ':':
             k, who = rest.split(' ', 1)
             cur['who'][int(k)] = [x.strip() for x in who.split('=')]
@@ -161,6 +231,7 @@ def main():
     stories = {s['bab']: s for s in load('readings.json') if s.get('bab')}
     points = {p['id']: p for p in load('grammar.json')['pts']}
     sets = {d['id']: d for d in load('decks/index.json')['decks']}
+    syllabus = json.loads((ROOT / 'scripts/bab/topik.json').read_text())
     problems, stats = 0, dict.fromkeys(('n', 'long', 'short', 'qn', 'qlong', 'qshort'), 0)
     first, files = {}, {}  # the first block of each point, the chapters of each level
     answers, gaps = answers_of('grammar', 'bab'), []
@@ -168,17 +239,31 @@ def main():
         lv = int(f.stem[3:])
         out = files[lv] = []
         names, chapters = parse(f)
-        want = sorted(i for i in sets if i.startswith(f'hsk{lv}-'))
-        if [c['id'] for c in chapters] != want:
+        want = [c['id'] for c in chapters]
+        if want != sorted(i for i in stories if i.startswith(f'hsk{lv}-')):
             print(f'{f.name}: bab tidak lengkap atau tidak berurutan'); problems += 1
+        titles = [c['t'] for c in chapters]
+        if not all(titles) or len(set(titles)) < len(titles): print(f'{f.name}: judul bab kosong atau dobel'); problems += 1
+        lost = []
+        share = share_words(lv, want, stories, sets, {c['id']: c['put'] for c in chapters}, lost)
+        for e in lost: print('   ', e); problems += 1
+        words = {f"{i}:{c['id']}": c['h'] for i in sets if i.startswith(f'hsk{lv}-') for c in json.loads((ROOT / 'web/decks' / sets[i]['file']).read_text())['cards']}
+        open_topics = {(t, x) for t, subs in syllabus[str(lv)].items() for x in subs}
         # Names and the few words above the level: the glossaries of all stories of this level, for the short ones.
         every = {h: v for i in want if i in stories for h, v in stories[i]['gl'].items() if len(h) > 1 or h not in LEVEL}
         taught = {h for p in points.values() if p['lv'] <= lv for h in p['gl']}
         used = set()
         for c in chapters:
             errs, above, report = [], {}, {'poly': [], 'unknown': set()}
-            story, deck = stories.get(c['id']), sets.get(c['id'])
-            if not story or not deck: raise SystemExit(f"{f.name}:{c['ln']}: {c['id']} tidak punya cerita atau set")
+            story = stories.get(c['id'])
+            if not story: raise SystemExit(f"{f.name}:{c['ln']}: {c['id']} tidak punya cerita")
+            for topic, parts in c['topics']:
+                for part in parts:
+                    hit = {(t, x) for t, x in ((t, x) for t, subs in syllabus[str(lv)].items() for x in subs) if t == topic and part in x}
+                    if not hit: errs.append(f'bukan topik silabus: {topic}: {part}')
+                    open_topics -= hit
+            if not c['topics']: errs.append('belum punya topik (~)')
+            if not c['can'] or len(c['can']) > 75 or not c['can'][0].islower() or c['can'].endswith('.'): errs.append('^ perlu satu frasa paling banyak 75 huruf, huruf kecil, tanpa titik')
             lines = [s for para in story['ps'] for s in para]
             names_gl = {h: v for h, v in every.items() if v[0][0].isupper()}
             gl = {h: v for g in c['g'] for h, v in points.get(g['p'], {'gl': {}})['gl'].items()}
@@ -228,7 +313,7 @@ def main():
                            'q': [q, [[bare(o), words_of(tokens(o, gl, report))] for o in opts]], 'x': x})
             who = speakers(story, names, c['who'], errs) if lv < 4 else {}
             parts = story_parts(c, story, errs, stats)
-            print(f"{c['id']} {story['t']}: {' · '.join(g['w'] for g in gs)} ({len(gs) + sum(len(g['x']) for g in gs)} soal)")
+            print(f"{c['id']} {c['t']} · {story['t']} ({len(share[c['id']])} kata): {' · '.join(g['w'] for g in gs)} ({len(gs) + sum(len(g['x']) for g in gs)} soal)")
             if above: errs.append('DI ATAS LEVEL: ' + ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items()))
             if report['unknown']: errs.append('TIDAK DI KAMUS: ' + ' '.join(sorted(report['unknown'])))
             for key in ('di', 'dei', 'guo'):
@@ -240,10 +325,15 @@ def main():
             for e in errs: print('   ', e); problems += 1
             if '-v' in sys.argv:
                 for r in report['poly']: print('   ', r)
-            out.append({'id': c['id'], 'lv': lv, 'n': int(c['id'].split('-')[1]), 't': re.sub(r'^.*?: ', '', deck['title']), 'w': deck['count'],
+            out.append({'id': c['id'], 'lv': lv, 'n': len(out) + 1, 't': c['t'], 'can': c['can'], 'w': len(share[c['id']]), 'k': by_set(share[c['id']]), 'h': ' '.join(words[i] for i in share[c['id']]),
                         'r': story['id'], 'rt': story['t'], 'ri': story['ti'], 'sit': c['sit'], 'who': who, **({'c': parts[0], 'cq': parts[1]} if parts else {}), 'g': gs})
         miss = [i for i, p in points.items() if p['lv'] == lv and i not in used]
         if miss: print(f'HSK {lv}: pola yang belum dipakai:', ' '.join(miss)); problems += 1
+        gone = [t for t, subs in syllabus[str(lv)].items() if all((t, x) in open_topics for x in subs)]
+        if gone: print(f'HSK {lv}: topik silabus tanpa bab:', ' '.join(gone)); problems += 1
+        part = sorted(x for x in open_topics if x[0] not in gone)
+        total = sum(map(len, syllabus[str(lv)].values()))
+        print(f"HSK {lv}: {len(out)} bab, {sum(c['w'] for c in out)} kata ({min(c['w'] for c in out)}–{max(c['w'] for c in out)} per bab), {total - len(open_topics)} dari {total} subtopik silabus", '· belum: ' + ' '.join(f'{t}/{x}' for t, x in part) if part else '')
     # The right answer must not stand out by its length.
     for q, what in (('', 'tata bahasa'), ('q', 'cerita')):
         for key in ('long', 'short'):

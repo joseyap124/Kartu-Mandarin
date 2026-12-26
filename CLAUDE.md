@@ -43,8 +43,10 @@ tanpa token.
 
 `web/decks/hsk/hsk{1-6}-NN.json` berisi 5400 kata dari silabus HSK 3.0 (2025), tingkat 1–6.
 Sumber datanya paket npm `hsk3.1-syllabus` (MIT). Kata dibagi per tema dengan maksimal 50 kata
-per bab, diurutkan HSK 1 → 6. Artinya diterjemahkan oleh Claude, jadi mungkin ada yang keliru.
-Saat memperbaiki arti, naikkan `rev` bab tersebut.
+per set, diurutkan HSK 1 → 6. Artinya diterjemahkan oleh Claude, jadi mungkin ada yang keliru.
+Saat memperbaiki arti, naikkan `rev` set tersebut (di berkasnya dan di `index.json`).
+Set ini bukan bab: judulnya tanpa nomor (`HSK 1 · Orang & Keluarga`), dan id serta isi setnya tidak pernah diubah, sebab
+progres kartu dan versi aplikasi yang lama bergantung padanya. Bab di Belajar per bab mengambil katanya dari beberapa set.
 
 ## Bacaan
 
@@ -55,10 +57,10 @@ menulis `web/readings.json` dan melaporkan kata di atas level (`DI ATAS LEVEL`) 
 Kata seperti itu diperbaiki dengan mengganti katanya, menambahkannya ke glosarium (`! 词 | cí | arti`), atau memberi
 pemisah `_` bila pemotongan katanya keliru (`每个_人`). Untuk pinyin yang salah pilih, tambahkan `{bacaan}`
 sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/hanzi-font.py` (`test/font.test.js` gagal kalau terlupa).
-Cerita per bab ada di `scripts/readings/bab<level>.txt` dengan id `b<level>-<bab>` (mis. `b1-04` untuk set
-`hsk1-04`). Pembangun menambahkan `bab` dan `bt` (judul bab) dan melaporkan `kata bab: x/y`. Uji meminta setiap
-cerita memakai minimal 60% kata babnya. Cerita satu tingkat bersambung (tokoh yang sama), dan kosakatanya
-boleh dari seluruh tingkat itu karena bab HSK disusun per topik, bukan berurutan. Setelah menulis, jalankan juga
+Cerita per bab ada di `scripts/readings/bab<level>.txt` dengan id `b<level>-<nn>` (mis. `b2-04` untuk bab `hsk2-04`, `b1-24` untuk
+`hsk1-24`, bab 4 di HSK 1). Pembangun menambahkan `bab` dan `bt` ("Bab 4: Umur dan angka", dari baris `@` di `scripts/bab/hsk<n>.txt`).
+Cerita satu tingkat bersambung (tokoh yang sama). Cerita HSK 1 hanya memakai kata yang sudah diajarkan sampai babnya, selain isi glosariumnya (diuji);
+di HSK 2–6 kosakatanya boleh dari seluruh tingkat itu. Cerita bab HSK 1 sampai versi 2.0.5 (`b1-01` … `b1-19`) sekarang bacaan tambahan di `hsk1.txt`. Setelah menulis, jalankan juga
 `node scripts/check-pinyin.js <cedict.json>` (nama tokoh pun dicek; 安妮 = Ānnī).
 Uji juga meminta panjang minimal cerita bab HSK 4/5/6: 580/900/1350 hanzi (target ±700/1000/1500, setara teks
 buku pelajaran). Jebakan pemotongan yang sering muncul: `有_时候`, `那天_下午` (天下 = HSK 6), `X十_分钟`,
@@ -137,23 +139,29 @@ di `scripts/grammar/ungkapan.txt` setelah dibaca satu per satu. Jawaban paling p
 
 ## Belajar per bab
 
-Lima langkah per bab (Kata baru, Cerita, Tata bahasa, Kalimat, Tes bab) untuk 178 bab HSK 1–6. Kata diambil
-dari set bab itu dan ceritanya dari `readings.json`; yang ditulis khusus hanya situasi, pembicara, dan tata bahasa
-yang muncul di cerita: `scripts/bab/hsk<n>.txt` (format di awal `scripts/bab.py`) → `web/lessons-<n>.json`, satu berkas per
+Lima langkah per bab (Kata baru, Cerita, Tata bahasa, Kalimat, Tes bab) untuk 179 bab HSK 1–6 menurut silabus HSK 3.0. Kata diambil
+dari set HSK (`k`: set → nomor kartu; `h`: hanzinya) dan ceritanya dari `readings.json`; yang ditulis khusus hanya judul, topik silabus,
+“Anda bisa …”, situasi, pembicara, dan tata bahasa yang muncul di cerita: `scripts/bab/hsk<n>.txt` (format di awal `scripts/bab.py`) → `web/lessons-<n>.json`, satu berkas per
 tingkat yang baru diambil saat tingkat itu dibuka.
 
 - Urutan membangun ulang: `python3 scripts/readings.py`, `python3 scripts/grammar.py`, `python3 scripts/bab.py`, lalu
   `npm test` dan `check-pinyin.js`. Ketiganya harus melaporkan 0 masalah. Setelah mengubah cerita, pola, atau set satu
   tingkat, `bab.py` selalu dijalankan lagi: ia dan `test/lesson.test.js` memeriksa bahwa contoh pola memang ada di cerita.
+- `share_words()` di `bab.py` membagi kata satu tingkat: setiap kata di tepat satu bab, yaitu bab yang ceritanya memakai kata itu (`$` memaksa
+  kata ke bab ini). Kata yang tidak ada di cerita mana pun dilaporkan: tulis kalimat dengan kata itu, jangan mengubah setnya.
+- `~` mencatat subtopik silabus sebuah bab (`topik.json`, dari ofou/hsk); setiap subtopik harus punya bab. Judul bab pendek dan tentang
+  topiknya. Susunan bab, judul, dan cerita jangan disalin dari buku pelajaran (juga bukan 新HSK教程).
+- Id bab tidak pernah dipakai ulang untuk bab lain (progres tersimpan di `S.path[id]`). HSK 1 disusun ulang di 2.0.6: `hsk1-21` … `hsk1-40`;
+  bab lama `hsk1-01` … `hsk1-19` tidak ada lagi, dan `carryOver()` menandai bab baru selesai bila semua bab lama yang memuat katanya selesai.
 - Pilihan salah harus pasti salah. Jebakan yang pernah muncul: 是 + kata sifat (penegasan, jadi benar), 我去北京坐火车
   (beruntun, juga benar), 的 yang membentuk frasa benda, “书在桌子上” di samping “桌子上有书” untuk arti yang sama.
 - Kalimat untuk disusun, diucapkan, dan disimak berasal dari cerita (`piecesOf()`) dan dari contoh kartu bab itu
-  (`examplesOf()`: "汉字。 Pinyin. — Arti." dipotong menurut pinyinnya). Kalimat cerita HSK 4–6 hanya dipakai bila barisnya satu
+  (`examplesOf()`: "汉字。 Pinyin. — Arti." dipotong menurut pinyinnya), kecuali contoh yang memuat kata dari bab berikutnya (`familiar()`). Kalimat cerita HSK 4–6 hanya dipakai bila barisnya satu
   kalimat, karena terjemahannya lebih bebas; memotong di koma tidak dipakai lagi (artinya bisa salah pasang).
 - Cerita panjang (HSK 4–6) tanpa pembicara dan gelembung: baris dibaca per bagian (±11 kalimat, menurut paragraf; `c` dan `cq`
   di berkas bab), dan setiap bagian diakhiri soal yang jawabannya ada di bagian itu (`storyPart()`, baris `*` di sumbernya).
 - Logika murni di `web/lib/lesson.js` (`test/lesson.test.js`): pembagian kata (±8 per bagian), baris cerita, kalimat yang
-  layak disusun atau diucapkan, dan soal tes. `S.path['hsk1-03']` hanya berisi angka yang bertambah (`w` bagian kata, `c` bagian
+  layak disusun atau diucapkan, dan soal tes. `S.path['hsk2-03']` hanya berisi angka yang bertambah (`v` bagian kata; `w` dari versi sampai 2.0.5 tidak dibaca lagi karena katanya berbeda, `c` bagian
   cerita, `cr` `cn` jawaban benar dan jumlah soal cerita berbagian, `g` `k` langkah selesai, `t` nilai terbaik, `d` kapan lulus,
   `at` terakhir dikerjakan), jadi `mergeState()` cukup mengambil yang terbesar. Langkah juga dianggap selesai bila katanya sudah dikenal dari mode lain atau soal ceritanya
   sudah dijawab di Bacaan (`stepsDone()`).
@@ -162,8 +170,9 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   menyusun layarnya dan mencatat hasilnya. Soal kata yang salah kembali sampai benar, isian dan susun sekali lagi, soal
   cerita dan tes tidak. Jawaban kata masuk ke `drillMark()`, dan setelah satu bagian kartunya dijadwalkan (`schedule()`).
 - Dipakai bersama layar lain: `askOrder()` (Susun kalimat), `gapPrompt()` (Latihan tata bahasa; jawaban seperti 太…了 mengisi
-  dua celah, dan soal urutan kata menampilkan artinya saja), `readWords()` (Bacaan), `addSet()` (Pustaka). `fromChapter` mengingat bab tempat sebuah mode dibuka, supaya ✕
-  kembali ke sana.
+  dua celah, dan soal urutan kata menampilkan artinya saja), `readWords()` (Bacaan), `addSet()` (Pustaka: langkah kata dan tes menambahkan set yang belum ada, atau seluruh
+  tingkat bila belum ada satu pun). *Latihan lain* membuka mode belajar dengan set bayangan `#flash/bab-hsk2-03` (`babDeck()`,
+  `virtual`, tidak disimpan, tanpa rekor); `setPage()` membuat ✕ kembali ke babnya.
 - Kalimat isian yang sudah menjadi contoh polanya ditulis sebagai nomor contohnya (`% 0 2`), tidak disalin.
 - Tingkat berikutnya: tambah `scripts/bab/hsk<n>.txt`, naikkan `PATH_TOP` di `app.js`, dan daftarkan `lessons-<n>.json` di
   `FILES` `web/sw.js` (diperiksa `test/lesson.test.js`). `cardLevel()` menentukan tingkat yang ditawarkan kartu bab di Beranda

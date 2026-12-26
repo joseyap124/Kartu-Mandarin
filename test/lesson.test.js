@@ -5,7 +5,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import {
-  STEPS, buildable, currentChapter, evenly, examplesOf, hearable, known, linesOf, nextPart, noteStep, partsOf, piecesOf,
+  STEPS, buildable, carryOver, currentChapter, evenly, examplesOf, familiar, hearable, known, linesOf, nextPart, noteStep, partsOf, piecesOf,
   sentencePlan, stepsDone, storyOrder, storyPart, storyParts, testPlan, wordChoices, wordPlan,
 } from '../web/lib/lesson.js';
 import { answersOf, isPerson, tileCount } from '../web/lib/sentence.js';
@@ -19,8 +19,10 @@ const LESSONS = FILES.flatMap(read); // the first ones are those of HSK 1
 const STORY = new Map(read('readings.json').map((r) => [r.id, r]));
 const POINT = new Map(read('grammar.json').pts.map((p) => [p.id, p]));
 const SETS = read('decks/index.json').decks.filter((d) => LEVELS.some((lv) => d.id.startsWith(`hsk${lv}-`)));
-const CARDS = new Map(LESSONS.map((ch) => [ch.id, read(`decks/hsk/${ch.id}.json`).cards]));
-const cardsOf = (ch) => CARDS.get(ch.id);
+const CARD = new Map(SETS.flatMap((d) => read(`decks/${d.file}`).cards.map((c) => [`${d.id}:${c.id}`, c])));
+const cardsOf = (ch) => Object.entries(ch.k).flatMap(([set, ns]) => ns.map((n) => CARD.get(`${set}:${n}`)));
+/** The hanzi of every word taught up to and with a chapter: the levels before its own, its chapters so far, and the names in the story. */
+const metBy = new Map(LESSONS.map((ch, k) => [ch.id, new Set([...LESSONS.slice(0, k + 1).flatMap(cardsOf).map((c) => c.h), ...Object.keys(STORY.get(ch.r).gl)])]));
 const han = /\p{Script=Han}/u;
 const rng = (s) => () => { s = (s * 1664525 + 1013904223) % 4294967296; return s / 4294967296; };
 const text = (words) => words.map((w) => w[0]).join('');
@@ -28,19 +30,59 @@ const sentences = (ch) => STORY.get(ch.r).ps.flat();
 const linesFor = (ch) => linesOf(STORY.get(ch.r), ch.who);
 const piecesFor = (ch) => piecesOf(linesFor(ch), ch.lv);
 /** What the sentence step and the test choose from. */
-const forStep = (ch) => ({ cards: cardsOf(ch), pieces: piecesFor(ch), examples: examplesOf(cardsOf(ch)) });
+const forStep = (ch) => ({ cards: cardsOf(ch), pieces: piecesFor(ch), examples: familiar(examplesOf(cardsOf(ch)), metBy.get(ch.id)) });
 
-test('semua bab tiap tingkat ada, dengan cerita, judul, dan jumlah kata yang sama dengan setnya', () => {
-  assert.deepEqual(LESSONS.map((c) => c.id), SETS.map((d) => d.id).sort());
-  for (const c of LESSONS) {
-    const d = SETS.find((x) => x.id === c.id);
-    assert.equal(c.id, `hsk${c.lv}-${String(c.n).padStart(2, '0')}`);
-    assert.equal(STORY.get(c.r).bab, c.id);
-    assert.equal(c.rt, STORY.get(c.r).t);
-    assert.equal(c.w, cardsOf(c).length, c.id);
-    assert.ok(d.title.endsWith(`Bab ${c.n}: ${c.t}`), `${d.title} / ${c.t}`);
-    assert.ok(c.sit && !han.test(c.sit), c.id);
+test('bab tiap tingkat berurutan, dengan cerita, judul topik, dan “Anda bisa …”', () => {
+  for (const lv of LEVELS) {
+    const list = LESSONS.filter((c) => c.lv === lv);
+    assert.deepEqual(list.map((c) => c.n), list.map((_, k) => k + 1), `HSK ${lv}`);
+    assert.equal(new Set(list.map((c) => c.t)).size, list.length, `HSK ${lv}: judul kembar`);
+    // HSK 1 was written anew: its chapters go on after the old ones, whose numbers are in the progress of older versions.
+    list.forEach((c) => assert.equal(c.id, `hsk${lv}-${String(c.n + (lv === 1 ? 20 : 0)).padStart(2, '0')}`));
   }
+  for (const c of LESSONS) {
+    const story = STORY.get(c.r);
+    assert.deepEqual([story.bab, story.t, story.bt], [c.id, c.rt, `Bab ${c.n}: ${c.t}`]);
+    assert.ok(c.sit && !han.test(c.sit + c.t), c.id);
+    assert.match(c.can, /^\p{Ll}.{8,74}[^.]$/u, c.id);
+  }
+});
+
+test('kata: setiap kata HSK diajarkan di tepat satu bab tingkatnya, dan muncul di cerita bab itu', () => {
+  const at = new Map();
+  for (const c of LESSONS) {
+    const told = sentences(c).map((s) => s[0]).join('');
+    for (const [set, ns] of Object.entries(c.k)) for (const n of ns) {
+      const id = `${set}:${n}`;
+      assert.ok(CARD.has(id) && set.startsWith(`hsk${c.lv}-`), `${c.id}: ${id}`);
+      assert.ok(!at.has(id), `${id}: ${at.get(id)} dan ${c.id}`);
+      at.set(id, c.id);
+      assert.ok(told.includes(CARD.get(id).h), `${c.id}: ${CARD.get(id).h} tidak ada di ceritanya`);
+    }
+    assert.equal(c.w, cardsOf(c).length, c.id);
+    assert.deepEqual(c.h.split(' ').sort(), cardsOf(c).map((x) => x.h).sort(), c.id);
+    assert.ok(c.w >= 8 && c.w <= 45, `${c.id}: ${c.w} kata`);
+  }
+  assert.equal(at.size, CARD.size);
+});
+
+test('HSK 1: cerita hanya memakai kata yang sudah diajarkan sampai bab itu', () => {
+  for (const c of LESSONS.filter((x) => x.lv === 1)) for (const [zh] of sentences(c)) {
+    assert.equal(familiar([{ zh }], metBy.get(c.id)).length, 1, `${c.id}: ${zh}`);
+  }
+});
+
+test('kalimat contoh yang memuat kata bab berikutnya tidak dipakai', () => {
+  const s = ['我是学生。', '我是大学生。', '我是老师。'].map((zh) => ({ zh }));
+  const got = (...words) => familiar(s, new Set(words)).map((x) => x.zh);
+  assert.deepEqual(got('我', '是', '学生', '大', '老师'), s.map((x) => x.zh));
+  assert.deepEqual(got('我', '是', '学生'), ['我是学生。']);
+  assert.deepEqual(got('我', '是', '大学生', '大'), ['我是大学生。'], 'the longer word, after a shorter one that leads nowhere');
+  assert.deepEqual(got(), []);
+});
+
+test('set HSK: judul tanpa nomor bab, sebab bab punya susunan sendiri', () => {
+  for (const d of SETS) assert.match(d.title, /^HSK \d · (?!Bab)\S/, d.id);
 });
 
 test('aplikasi memakai semua tingkat yang ada, juga tanpa internet', () => {
@@ -125,14 +167,16 @@ test('cerita panjang: dibagi menurut paragraf, dan setiap bagian punya soal yang
 });
 
 test('baris cerita: kutipan dipisah dari “dia berkata”, keterangan lain tetap ditampilkan', () => {
-  const lines = linesOf(STORY.get('b1-03'), LESSONS[2].who);
-  assert.deepEqual([lines[1].who, lines[1].zh, lines[1].tr, lines[1].lead], [{ name: 'Guru Wang', hz: '王老师' }, '你怎么了？', 'Kamu kenapa?', undefined]);
+  const ch = LESSONS.find((c) => c.r === 'b1-23'); const story = STORY.get(ch.r);
+  const lines = linesOf(story, ch.who);
+  assert.deepEqual([lines[1].who, lines[1].zh, lines[1].tr, lines[1].lead], [{ name: 'Xiao Yue', hz: '小月' }, '你家有几口人？', 'Ada berapa orang di keluargamu?', undefined]);
   assert.equal(lines[1].words[0][1], 'Nǐ');
-  assert.deepEqual([lines[4].lead.zh, lines[4].lead.tr, lines[4].who.name], ['在医院，医生说：', 'Di rumah sakit, dokter berkata:', 'dokter']);
   assert.equal(lines[0].who, undefined);
+  const shop = LESSONS.find((c) => c.r === 'b1-29'); const [, asks] = linesOf(STORY.get(shop.r), shop.who);
+  assert.deepEqual([asks.lead.zh, asks.lead.tr, asks.who.name], ['一位女士说：', 'Seorang wanita berkata:', 'pelayan']);
   // Without speakers every line is told; what is said in one is known all the same.
-  const told = linesOf(STORY.get('b1-03'));
-  assert.deepEqual([told.length, told[1].zh, told[1].said.zh, told[1].said.tr], [lines.length, '王老师问：“你怎么了？”', '你怎么了？', 'Kamu kenapa?']);
+  const told = linesOf(story);
+  assert.deepEqual([told.length, told[1].zh, told[1].said.zh, told[1].said.tr], [lines.length, '她问安妮：“你家有几口人？”', '你家有几口人？', 'Ada berapa orang di keluargamu?']);
 });
 
 test('kutipan: hanya bila satu, di akhir baris; yang lain tidak dijadikan kalimat latihan', () => {
@@ -151,8 +195,8 @@ test('kutipan: hanya bila satu, di akhir baris; yang lain tidak dijadikan kalima
 });
 
 test('potongan kalimat: dipisah hanya bila terjemahannya terpisah sama', () => {
-  const p = piecesFor(LESSONS[13]);
-  assert.deepEqual(p.filter((s) => /你呢|我是中国人/.test(s.zh)).map((s) => [s.zh, s.tr, s.quote]), [['我是中国人。', 'Saya orang Tiongkok.', true], ['你呢？', 'Kamu?', true]]);
+  const p = piecesFor(LESSONS[1]);
+  assert.deepEqual(p.filter((s) => /你呢|我叫安妮/.test(s.zh)).map((s) => [s.zh, s.tr, s.quote]), [['我叫安妮。', 'Namaku Ani.', true], ['你呢？', 'Kamu?', true]]);
   for (const c of LESSONS) {
     for (const s of piecesFor(c)) {
       assert.equal(text(s.words), s.zh);
@@ -186,7 +230,7 @@ test('langkah kalimat: lima untuk disusun dan tiga untuk diucapkan, tidak kembar
       const { build, say } = sentencePlan(c, from, rng(seed));
       assert.deepEqual([build.length, say.length], [5, 3], c.id);
       assert.equal(new Set([...build, ...say].map((s) => s.zh)).size, 8, c.id);
-      assert.ok(build.some((s) => from.examples.includes(s)), `${c.id}: kata bab ini ikut dilatih`);
+      if (buildable(from.examples).length) assert.ok(build.some((s) => from.examples.includes(s)), `${c.id}: kata bab ini ikut dilatih`);
       for (const s of build) {
         assert.ok(tileCount(s.words) >= 3 && tileCount(s.words) <= 9 && !s.zh.includes('、'), s.zh);
         assert.ok(answersOf(s.words).includes(text(s.words.filter((w) => han.test(w[0])))), s.zh);
@@ -196,7 +240,8 @@ test('langkah kalimat: lima untuk disusun dan tiga untuk diucapkan, tidak kembar
       for (const s of say) assert.ok(text(s.words).replace(/[^\p{Script=Han}]/gu, '').length <= (c.lv > 3 ? 14 : 10), s.zh);
     }
   }
-  assert.ok(!buildable(piecesFor(LESSONS[14])).some((s) => s.zh === '明天见，大文！'));
+  const called = { zh: '明天见，大文！', words: [['明天', 'Míngtiān'], ['见', 'jiàn'], ['，', ','], ['大文', 'Dàwén'], ['！', '!']] };
+  assert.deepEqual(buildable([called]), []);
 });
 
 test('tes bab: 10 sampai 15 soal, empat pilihan dengan jawabannya, tidak ada kalimat dua kali', () => {
@@ -249,7 +294,7 @@ test('kata: setiap kata baru diperkenalkan sebelum ditanyakan, lalu ditanyakan l
 test('kata: pilihan arti yang disingkat tidak ada yang kembar, dan jawabannya selalu ada', () => {
   for (const ch of LESSONS) {
     const cards = cardsOf(ch);
-    const pool = cards.length >= 8 ? cards : [...cards, ...LESSONS.filter((c) => c.id < ch.id).flatMap(cardsOf)]; // as openLesson() does
+    const pool = cards; // each chapter has enough of them
     for (const c of cards) for (let seed = 1; seed <= 5; seed++) for (const t of ['arti', 'hanzi', 'suara']) {
       const opts = wordChoices(t, c, pool, rng(seed));
       assert.ok(opts.includes(c) && opts.length >= 3, `${ch.id} ${c.h} ${t}: ${opts.length}`);
@@ -259,14 +304,15 @@ test('kata: pilihan arti yang disingkat tidak ada yang kembar, dan jawabannya se
 });
 
 test('langkah yang selesai: bagian kata, kata yang sudah dikenal, dan cerita yang soalnya sudah dijawab', () => {
-  const ch = { id: 'hsk1-04', w: 20 };
+  const ch = { id: 'hsk1-24', w: 20 };
   const cards = Array.from({ length: 20 }, () => ({ lv: 0, reps: 0 }));
   const parts = partsOf(cards); // 7, 7, 6
   assert.equal(STEPS.length, 5);
   assert.deepEqual(stepsDone(ch), [false, false, false, false, false]);
-  assert.deepEqual(stepsDone(ch, { w: 2, c: 1 }, cards), [false, true, false, false, false]);
-  assert.deepEqual(stepsDone(ch, { w: 3, g: 1, k: 1, t: 60 }, cards, true), [true, true, true, true, false]);
-  assert.equal(stepsDone(ch, { w: 3 }, [])[0], true, 'finished, then the set was deleted');
+  assert.deepEqual(stepsDone(ch, { v: 2, c: 1 }, cards), [false, true, false, false, false]);
+  assert.deepEqual(stepsDone(ch, { v: 3, g: 1, k: 1, t: 60 }, cards, true), [true, true, true, true, false]);
+  assert.equal(stepsDone(ch, { v: 3 }, [])[0], true, 'finished, then a set was deleted');
+  assert.equal(stepsDone(ch, { w: 3 }, cards)[0], false, 'counted before 2.0.6, when the chapter had other words');
   const long = { ...ch, c: [11, 9, 12] };
   assert.deepEqual([stepsDone(long, { c: 2 })[1], stepsDone(long, { c: 3 })[1], stepsDone(long, {}, [], true)[1]], [false, true, true], 'a story in three parts');
   assert.deepEqual([nextPart(parts), nextPart(parts, 1), nextPart(parts, 3)], [0, 1, 0]);
@@ -275,7 +321,7 @@ test('langkah yang selesai: bagian kata, kata yang sudah dikenal, dan cerita yan
   assert.deepEqual([nextPart(parts), nextPart(parts, 1)], [0, 2], 'the second part is known from the flashcards');
   learn(14, 20);
   assert.ok(cards.slice(7).every(known));
-  assert.deepEqual([nextPart(parts, 1), stepsDone(ch, { w: 1 }, cards)[0]], [0, false], 'the first part was reset in the set');
+  assert.deepEqual([nextPart(parts, 1), stepsDone(ch, { v: 1 }, cards)[0]], [0, false], 'the first part was reset in the set');
   learn(0, 7);
   assert.deepEqual([nextPart(parts), stepsDone(ch, {}, cards)[0]], [-1, true], 'every word known');
 });
@@ -283,16 +329,34 @@ test('langkah yang selesai: bagian kata, kata yang sudah dikenal, dan cerita yan
 test('bab berikutnya: yang terakhir dipelajari, lalu yang belum selesai sesudahnya', () => {
   const list = LESSONS.slice(0, 5);
   const now = (path) => (currentChapter(list, path) || {}).id;
-  assert.equal(now({}), 'hsk1-01');
-  assert.equal(now({ 'hsk1-01': { d: 5, at: 5 } }), 'hsk1-02');
-  assert.equal(now({ 'hsk1-01': { d: 5, at: 5 }, 'hsk1-04': { w: 1, at: 9 } }), 'hsk1-04');
-  assert.equal(now({ 'hsk1-05': { d: 9, at: 9 } }), 'hsk1-01');
+  assert.equal(now({}), 'hsk1-21');
+  assert.equal(now({ 'hsk1-21': { d: 5, at: 5 } }), 'hsk1-22');
+  assert.equal(now({ 'hsk1-21': { d: 5, at: 5 }, 'hsk1-24': { v: 1, at: 9 } }), 'hsk1-24');
+  assert.equal(now({ 'hsk1-25': { d: 9, at: 9 } }), 'hsk1-21');
   assert.equal(now(Object.fromEntries(list.map((c) => [c.id, { d: 1, at: 1 }]))), undefined);
 });
 
 test('progres bab hanya bertambah', () => {
   const path = {};
-  noteStep(path, 'hsk1-01', { w: 2, t: 90 }, 100);
-  noteStep(path, 'hsk1-01', { w: 1, t: 70, c: 1 }, 200);
-  assert.deepEqual(path, { 'hsk1-01': { w: 2, t: 90, c: 1, at: 200 } });
+  noteStep(path, 'hsk1-21', { v: 2, t: 90 }, 100);
+  noteStep(path, 'hsk1-21', { v: 1, t: 70, c: 1 }, 200);
+  assert.deepEqual(path, { 'hsk1-21': { v: 2, t: 90, c: 1, at: 200 } });
+});
+
+test('HSK 1: bab baru dianggap selesai bila semua bab lama yang memuat katanya sudah selesai', () => {
+  const list = LESSONS.filter((c) => c.lv === 1);
+  const old = [...new Set(list.flatMap((c) => Object.keys(c.k)))];
+  assert.equal(old.length, 19);
+  const path = Object.fromEntries(old.map((id, k) => [id, { d: 100 + k, at: 100 + k }]));
+  assert.equal(carryOver(list, path), true);
+  assert.ok(list.every((c) => path[c.id].d >= 100 && !path[c.id].at));
+  assert.equal(currentChapter(list, path), null, 'who had finished HSK 1 goes on with HSK 2');
+  assert.equal(carryOver(list, path), false, 'only once');
+  const [first] = list; const some = Object.keys(first.k);
+  const part = { ...Object.fromEntries(some.map((id) => [id, { d: 7, at: 7 }])), [first.id]: { v: 1, at: 9 } };
+  carryOver(list, part);
+  assert.deepEqual(part[first.id], { v: 1, at: 9, d: 7 });
+  assert.equal(list.filter((c) => part[c.id]?.d).length, list.filter((c) => Object.keys(c.k).every((id) => some.includes(id))).length);
+  assert.equal(carryOver(list, { [some[0]]: { d: 7, at: 7 } }), false, 'one of several is not enough');
+  assert.equal(carryOver(list, {}), false);
 });

@@ -15,7 +15,12 @@
 & 新同学 = teman baru
 & 大家 = semua orang
 
-@ hsk2-01
+@ hsk2-01 | Marga dan keluarga
+~ 姓氏文化: 主要姓氏、正式称谓
+~ 家庭生活: 家庭关系
+~ 工作情况: 工作信息、工作经历、工作感受
+~ 职业: 职业状况
+^ menyebut marga dan bercerita tentang keluarga
 > Akhir pekan ini ada tamu di rumah Guru Wang. Ani ingin berkenalan dengan mereka.
 : 4 爷爷
 + g2-27 | 每: setiap
@@ -35,7 +40,9 @@
 % 1
 这是一个很有意思[的]电影。 | Ini film yang sangat menarik. | 地{de} | 得 | 了
 
-@ hsk2-02
+@ hsk2-02 | Sakit dan obat
+~ 医疗健康: 生病、就医
+^ mengatakan bagian yang sakit dan membeli obat
 > Pagi ini Ani terlihat tidak sehat. Da Wen bertanya ada apa.
 : 3 大文
 + g2-33 | 个子很高: orangnya dulu, lalu keadaannya
@@ -54,7 +61,10 @@
 ? Mana yang berarti “Jangan minum kopi”? | 别喝咖啡。 | 不喝咖啡。 | 没有喝咖啡。
 % 0 2
 
-@ hsk2-03
+@ hsk2-03 | Memesan makanan
+~ 饮食: 食物饮品、饮食习惯、就餐
+~ 饮食文化: 中餐印象
+^ memesan makanan dan minuman
 > Waktunya makan siang. Ani dan Da Wen mencoba sebuah rumah makan kecil.
 + g2-34 | 什么的: dan lain-lain
 我们有红茶、绿茶、奶茶[什么的]。 | Kami ada teh hitam, teh hijau, teh susu, dan lain-lain.
@@ -71,7 +81,9 @@
 % 0
 他们三个_人，大文[最]高。 | Di antara mereka bertiga, Da Wen paling tinggi. | 也 | 不 | 都
 
-@ hsk2-04
+@ hsk2-04 | Mencari barang
+~ 物品信息: 名称、所在
+^ mengatakan barang ada di mana
 > Malam ini ada barang Ani yang hilang. Xiao Yue ikut membantu mencari.
 : 6 小月
 : 7 安妮
@@ -90,7 +102,11 @@
 ? Mana yang berarti “Kami ke sekolah berjalan kaki”? | 我们走着{zhe}去学校。 | 我们着{zhe}走去学校。 | 我们走去着{zhe}学校。
 % 0 2
 
-@ hsk2-05
+@ hsk2-05 | Ulang tahun
+~ 传统习俗: 节日
+~ 家庭生活: 家庭活动
+~ 个人信息: 生日
+^ memberi selamat dan bercerita tentang perayaan
 > Sebentar lagi Xiao Yue berulang tahun. Ani ingin tahu bagaimana hari itu dirayakan.
 : 6 大家
 + g2-09 | 回来、进来: arah ke sini
@@ -117,7 +133,11 @@
 % 1
 这个菜真好吃[啊]！ | Masakan ini enak sekali! | 吗 | 过 | 着
 
-@ hsk2-06
+@ hsk2-06 | Tempat wisata
+~ 休闲: 休闲活动
+~ 环境信息: 环境特征
+~ 物品信息: 数量、特点
+^ menceritakan tempat yang pernah dikunjungi
 > Ani belum pernah melihat Tembok Besar. Hari ini dia pergi ke sana bersama Da Wen.
 + g2-01 | 过: pernah
 大文已经去[过{guo}]三次了。 | Da Wen sudah pernah ke sana tiga kali.
@@ -140,7 +160,10 @@
 ? Mana yang berarti 30.000? | 三万 | 三千 | 三百万
 % 1 3
 
-@ hsk2-07
+@ hsk2-07 | Menanyakan jalan
+~ 交通出行: 问路
+~ 事件信息: 地址
+^ menanyakan dan menjelaskan jalan
 > Ani ingin membeli baju, tetapi belum tahu jalannya. Dia bertanya kepada orang di jalan.
 : 2 安妮
 : 4 先生
@@ -158,7 +181,10 @@
 ? Mana yang berarti “di belakang bank”? | 银行后面 | 后面银行 | 银行前面
 % 0 1
 
-@ hsk2-08
+@ hsk2-08 | Berlibur
+~ 交通出行: 出行方式、出行安排、出行感受
+~ 事件信息: 时间、方式
+^ menceritakan perjalanan dan kendaraannya
 > Liburan tiba. Ani dan Da Wen berangkat pagi-pagi, tetapi jalanan ramai.
 + g2-19 | 先…再…: … dulu, baru …
 [先]坐地铁，[再]坐公交车去机场。 | Naik kereta bawah tanah dulu, baru naik bus ke bandara.
@@ -174,7 +200,10 @@
 ? Mana yang berarti “Dia mungkin tidak datang”? | 他可能不来了。 | 他不可能来了。 | 他可以不来了。
 % 0 2
 
-@ hsk2-09
+@ hsk2-09 | Ujian
+~ 学习情况: 基本情况
+~ 校园生活: 学校情况
+^ bercerita tentang pelajaran dan ujian
 > Minggu depan ada ujian. Seberapa siap Ani?
 + g2-03 | 就要…了: sebentar lagi
 下周[就要]考试[了]。 | Minggu depan sudah ujian.
@@ -190,7 +219,10 @@
 ? Mana yang berarti “Dia berlari tidak cepat”? | 他跑得{de}不快。 | 他不跑得{de}快。 | 他跑不_得{de}快。
 % 0 2
 
-@ hsk2-10
+@ hsk2-10 | Hobi
+~ 个人信息: 爱好、习惯
+~ 校园生活: 课后活动
+^ menceritakan hobi dan kebiasaan
 > Ujian sudah selesai. Sekarang waktunya berolahraga, dan setiap orang punya kesukaan sendiri.
 + g2-11 | 半个小时: berapa lama
 她每天早上跑[半个小时]。 | Setiap pagi dia berlari setengah jam.
@@ -212,7 +244,11 @@
 % 2
 大文[经常]打篮球。 | Da Wen sering bermain basket. | 已经 | 没有 | 不会
 
-@ hsk2-11
+@ hsk2-11 | Teman baru
+~ 学习情况: 学习经历
+~ 个人信息: 来处、身份
+~ 交往: 基本礼貌行为
+^ berkenalan dan menanyakan arti kata
 > Ada teman baru di kelas Ani. Keduanya mulai mengobrol.
 : 6 安妮
 + g2-14 | 是…的: menekankan dari mana, kapan, naik apa
@@ -229,10 +265,13 @@
 ? Mana yang berarti “Dia berkata dengan gembira”? | 他高兴地{de}说。 | 他高兴的说。 | 他说高兴地{de}。
 % 1 2
 
-@ hsk2-12
+@ hsk2-12 | Pindah rumah
+~ 交往: 简单互动行为
+~ 事件信息: 事件、人物
+^ meminta tolong dan membantu orang
 > Hari ini hari pindahan. Barangnya banyak sekali.
-: 4 大文
-: 7 美子
+: 6 大文
+: 11 美子
 + g2-10 | 进去、出来: arah yang lengkap
 大文走[进去]，走[出来]。 | Da Wen berjalan masuk, lalu keluar lagi.
 - 上, 下, 进, 出, 起 digabung dengan 来 (ke arah sini) atau 去 (ke arah sana).
@@ -254,7 +293,10 @@
 ? Mana yang berarti “Ibu menyuruh saya membeli sayur”? | 妈妈让我去买菜。 | 我让妈妈去买菜。 | 妈妈去我让买菜。
 % 0 1
 
-@ hsk2-13
+@ hsk2-13 | Memilih barang
+~ 购物: 商品选购、商品描述
+~ 物品信息: 颜色、差别
+^ membandingkan warna, harga, dan ukuran barang
 > Ponsel lama Ani rusak. Miko menemaninya memilih yang baru.
 + g2-15 | 还是: atau?
 你要红色的[还是]白色的？ | Kamu mau yang merah atau yang putih?
@@ -271,7 +313,12 @@
 ? Mana yang berarti “Kereta bawah tanah lebih cepat daripada bus”? | 地铁比公交车快。 | 地铁比公交车很快。 | 公交车比地铁快。
 % 0 1
 
-@ hsk2-14
+@ hsk2-14 | Hari hujan
+~ 休闲: 休闲安排
+~ 环境信息: 天气
+~ 事件信息: 原因
+~ 交往: 意愿感受
+^ menjelaskan alasan dan mengajak teman
 > Hari Minggu Ani tetap di rumah. Lalu teleponnya berbunyi.
 : 3 大文
 : 6 大文
@@ -296,7 +343,10 @@
 % 2
 电影[已经]开始[了]。 | Filmnya sudah dimulai. | 快要…了 | 正在…呢 | 不…了
 
-@ hsk2-15
+@ hsk2-15 | Musim semi
+~ 环境信息: 天气、环境特征
+~ 事件信息: 变化、状态
+^ menceritakan cuaca dan suasana di luar
 > Musim dingin sudah lewat. Ani dan Xiao Yue ingin keluar rumah.
 + g2-25 | 高高兴兴: kata sifat yang diulang
 安妮和小月[高高兴兴]地{de}去公园看花。 | Ani dan Xiao Yue dengan gembira pergi ke taman melihat bunga.

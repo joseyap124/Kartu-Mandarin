@@ -15,7 +15,12 @@
 & 同事 = rekan kerja
 & 银行的人 = petugas bank
 
-@ hsk3-01
+@ hsk3-01 | Bertamu
+~ 日常事务: 事务处理
+~ 交往: 礼貌行为
+~ 家庭生活: 家庭关系
+~ 个人情况: 个人信息
+^ bertamu dan memperkenalkan anggota keluarga
 > Ani dan Xiao Yue diundang ke rumah pasangan muda yang tinggal di dekat Guru Wang.
 : 8 张阿姨
 + g3-35 | 结婚: kata kerja yang sudah berisi bendanya
@@ -33,7 +38,10 @@
 ? Mana yang berarti “Kita pergi bersama, yuk”? | 咱们一起去吧。 | 他们一起去吧。 | 别人一起去吧。
 % 0 1
 
-@ hsk3-02
+@ hsk3-02 | Kesehatan
+~ 医疗健康: 生病、就医、探病、健康观念
+~ 个人情况: 个人特征
+^ menjelaskan keluhan dan memberi saran kesehatan
 > Musim dingin tiba dan Ani jatuh sakit. Da Wen mengantarnya berobat.
 : 3 医生
 : 4 老人
@@ -52,7 +60,10 @@
 ? Mana yang berarti “Kamu tidak perlu menunggu saya”? | 你不用等我。 | 你没有等我。 | 你不会等我。
 % 1 2
 
-@ hsk3-03
+@ hsk3-03 | Menjamu teman
+~ 饮食: 食物饮品、饮食习惯、就餐
+~ 饮食文化: 特色饮食、餐具
+^ menjamu teman dan mengomentari makanan
 > Ani mengundang Da Wen dan Miko makan di rumahnya. Keduanya datang dengan perut lapar.
 + g3-19 | 或者: atau
 平时我只{zhǐ}吃方便面[或者]叫外卖。 | Biasanya aku hanya makan mi instan atau pesan antar.
@@ -66,7 +77,10 @@
 这个菜很新鲜，你[尝尝]吧。 | Masakan ini segar sekali, coba cicipi. | 看看 | 听听 | 问问
 他[想了想]，没有回答。 | Dia berpikir sebentar, lalu tidak menjawab. | 看了看 | 听了听 | 笑了笑
 
-@ hsk3-04
+@ hsk3-04 | Rumah baru
+~ 社区: 居住情况
+~ 家庭生活: 家庭事务、居家生活
+^ menceritakan rumah, perabot, dan barang bawaan
 > Ani ingin hidup mandiri. Hari ini Da Wen membantunya pindah.
 + g3-33 | 以后、以前: sesudah dan sebelum
 安妮洗澡[以后]看了看邮箱。 | Setelah mandi, Ani memeriksa kotak suratnya.
@@ -83,9 +97,12 @@
 ? Mana yang berarti “Kamu kelihatan senang sekali”? | 你看起来很高兴。 | 你看见很高兴。 | 你很高兴看起来。
 % 0 1
 
-@ hsk3-05
+@ hsk3-05 | Empat musim
+~ 自然: 季节、气候
+~ 风俗传统: 传统节日与习俗
+^ bercerita tentang musim, hari raya, dan waktu
 > Di Beijing ada empat musim. Ani memikirkan tahun yang sudah lewat dan yang akan datang.
-: 6 妈妈
+: 7 妈妈
 + g3-40 | 不冷不热: pas di tengah
 安妮最喜欢秋天，[不冷不热]。 | Ani paling suka musim gugur, tidak dingin tidak panas.
 - 不 A 不 B dengan dua kata sifat yang berlawanan berarti pas di tengah: 不胖不瘦.
@@ -101,7 +118,9 @@
 ? Mana yang berarti “Dia baru bangun pukul sebelas”? | 他十一点才起床。 | 他十一点就起床了。 | 他十一点已经起床了。
 % 0 1
 
-@ hsk3-06
+@ hsk3-06 | Daftar belanja
+~ 购物: 商品选购、购物经历
+^ menyebut jumlah dan takaran saat berbelanja
 > Ani membuat daftar belanja, lalu berangkat ke supermarket.
 : 7 妈妈
 + g3-29 | 双、把: kata satuan untuk benda
@@ -119,7 +138,10 @@
 ? Mana yang berarti “Hari ini sama sekali tidak dingin”? | 今天一点儿也不冷。 | 今天有一点儿冷。 | 今天不一点儿冷。
 % 0 1
 
-@ hsk3-07
+@ hsk3-07 | Kota dan daerah
+~ 风俗传统: 地区差异
+~ 交通出行: 出行安排
+^ menyebut arah mata angin dan membandingkan daerah
 > Da Wen dan Ani berasal dari tempat yang berjauhan. Sekarang mereka merencanakan perjalanan.
 + g3-34 | 东边、中间: arah dan letak
 图书馆在[中间]，公园在[东边]，体育馆在[西边]。 | Perpustakaan di tengah, taman di sebelah timur, gedung olahraga di sebelah barat.
@@ -137,9 +159,12 @@
 ? Mana yang berarti “Baju ini lumayan murah”? | 这件衣服挺便宜的。 | 这件衣服太便宜了。 | 这件衣服最便宜了。
 % 1 2
 
-@ hsk3-08
+@ hsk3-08 | Di perjalanan
+~ 交通出行: 出行方式、出行经历、交通规则
+~ 自然: 自然风景
+^ menceritakan perjalanan dan aturan di jalan
 > Liburan dimulai. Ani dan Da Wen naik kereta cepat untuk berwisata.
-: 8 大文
+: 9 大文
 + g3-38 | 开过来一辆车: sesuatu muncul
 前面[开过来]一辆汽车。 | Dari depan datang sebuah mobil.
 - Kalau sesuatu baru muncul, tempatnya disebut dulu dan yang muncul berdiri di belakang kata kerja.
@@ -155,9 +180,12 @@
 ? Mana yang berarti “Jumlahnya lima orang”? | 一共五个_人。 | 到处五个_人。 | 一起五个_人。
 % 1 0
 
-@ hsk3-09
+@ hsk3-09 | Semester baru
+~ 学习情况: 课程情况、学习活动、学习环境
+~ 校园生活: 学校情况
+^ bercerita tentang pelajaran dan kegiatan di kelas
 > Kuliah dimulai lagi. Tahun ini pelajaran Ani makin banyak.
-: 8 王老师
+: 10 王老师
 + g3-05 | 想起: teringat
 她[想起]_初中的时候自己不爱学习。 | Dia teringat waktu SMP dia tidak suka belajar.
 - 起 atau 起来 di belakang kata kerja bisa berarti sesuatu muncul atau mulai: 想起来 (teringat), 哭起来 (mulai menangis).
@@ -173,7 +201,9 @@
 ? Mana yang berarti “Saya baru saja pulang”? | 我刚回来。 | 我马上回来。 | 我不回来。
 % 2 1
 
-@ hsk3-10
+@ hsk3-10 | Di kantor
+~ 日常办公: 办公事务、工作表现、工作环境、同事相处
+^ menceritakan tugas dan rapat di kantor
 > Saat liburan Ani magang di sebuah perusahaan. Bagaimana hari-harinya?
 + g3-21 | 先…然后…: … dulu, kemudian …
 经理[先]带她去办公室，[然后]告诉她怎么为{wèi}客人服务。 | Manajer membawanya ke kantor dulu, kemudian memberi tahu cara melayani klien.
@@ -189,9 +219,11 @@
 ? Mana yang berarti “Hari ini saya tidak pergi ke mana pun”? | 今天我哪儿都不去。 | 今天我不去哪儿？ | 今天我都不去哪儿。
 % 0 1
 
-@ hsk3-11
+@ hsk3-11 | Urusan bank
+~ 日常事务: 业务办理
+^ mengurus kartu yang hilang di bank
 > Ani baru menerima gaji dan pergi ke bank. Ternyata ada yang tidak beres.
-: 3 安妮
+: 3 银行的人
 + g3-04 | 找不到: tidak bisa ketemu
 [找不到]她的银行卡和信用卡。 | Dia tidak bisa menemukan kartu bank dan kartu kreditnya.
 - 不 di antara kata kerja dan hasilnya berarti “tidak bisa”: 听不懂 (tidak bisa mengerti), 看不见 (tidak kelihatan).
@@ -207,8 +239,11 @@
 ? Mana yang berarti “Bukankah dia guru kita?” | 他不是我们的老师吗？ | 他是不是我们的老师？ | 他也是我们的老师吗？
 % 0 1
 
-@ hsk3-12
+@ hsk3-12 | Hewan dan alam
+~ 自然: 动植物、自然风景
+^ menceritakan hewan, tumbuhan, dan cuaca
 > Akhir pekan ini cerah. Ani mengajak Xiao Yue melihat hewan.
+: 3 小月
 + g3-06 | 极了: … sekali
 小月觉得它可爱[极了]。 | Xiao Yue merasa panda itu lucu sekali.
 - 极了 dan 坏了 di belakang kata sifat berarti “sekali”. 坏了 biasanya untuk perasaan atau badan: 饿坏了.
@@ -224,12 +259,16 @@
 ? Mana yang menegaskan bahwa dia pasti datang? | 他是会来的。 | 他会来吗？ | 他是不会来的。
 % 0 1
 
-@ hsk3-13
+@ hsk3-13 | Perasaan
+~ 交往: 意愿感受
+~ 个人情况: 个人特征
+^ mengungkapkan rasa khawatir dan memberi semangat
 > Da Wen tidak seceria biasanya. Ani mencoba mencari tahu sebabnya.
 : 2 安妮
 : 5 安妮
-: 6 大文
-: 8 安妮
+: 6 安妮
+: 7 大文
+: 9 安妮
 + g3-17 | 又: lagi
 我对_比赛[又]感兴趣了！ | Aku jadi tertarik lagi pada pertandingan!
 - 又 berarti “lagi” untuk hal yang sudah terjadi, 再 untuk yang belum: 明天再来.
@@ -245,7 +284,12 @@
 ? Mana yang berarti “Asalkan besok tidak hujan, kami pergi”? | 只要明天不下雨，我们就去。 | 只有明天下雨，我们才去。 | 明天下不下雨，我们都去。
 % 1 0
 
-@ hsk3-14
+@ hsk3-14 | Olahraga dan pentas
+~ 体育: 运动项目、体育比赛
+~ 文艺: 文艺活动
+~ 校园生活: 校园活动
+~ 休闲: 休闲活动
+^ menceritakan pertandingan dan pertunjukan
 > Sebelum libur, sekolah mengadakan pekan olahraga.
 + g3-37 | 玩游戏玩到很晚: kata kerjanya diulang
 大家一起玩游戏[玩]到很晚。 | Semua bermain permainan bersama sampai larut.
@@ -263,7 +307,11 @@
 ? Mana yang berarti “lima atau enam hari”? | 五六天 | 五十六天 | 五和六天
 % 0 1
 
-@ hsk3-15
+@ hsk3-15 | Hidup dengan ponsel
+~ 社会情况: 现代生活
+~ 家庭生活: 生活习惯
+~ 休闲: 活动体验
+^ membicarakan ponsel, berita, dan kebiasaan
 > Ani hampir tidak pernah lepas dari ponselnya. Suatu hari, hal itu tiba-tiba berubah.
 + g3-09 | 除了…还…: selain …, juga …
 安妮每天[除了]在网站上看新闻，[还]收邮件。 | Setiap hari, selain membaca berita di situs web, Ani juga menerima surel.
@@ -279,9 +327,13 @@
 ? Mana yang berarti “Dia bernyanyi sambil berjalan”? | 他一边走一边唱歌。 | 他一起走一起唱歌。 | 他走了以后才唱歌。
 % 0 2
 
-@ hsk3-16
+@ hsk3-16 | Mengambil keputusan
+~ 教育问题: 家庭教育
+~ 学习情况: 学习经历
+^ membandingkan pilihan dan menyatakan pendapat
 > Sebentar lagi Ani lulus, dan ada keputusan besar yang harus diambil.
-: 9 妈妈
+: 7 王老师
+: 10 妈妈
 + g3-01 | 把: apa yang dilakukan pada sesuatu
 [把]两个选择写下来。 | Tulis kedua pilihan itu.
 - Benda yang sudah jelas dipindah ke depan kata kerja dengan 把.
@@ -297,7 +349,9 @@
 ? Mana yang berarti “Sebenarnya saya tidak suka”? | 其实我不喜欢。 | 当然我不喜欢。 | 现在我不喜欢。
 % 1 0
 
-@ hsk3-17
+@ hsk3-17 | Pekerjaan pertama
+~ 职业与经历: 工作经历、职业评价
+^ menceritakan pengalaman kerja
 > Ani mencari pekerjaan pertamanya. Bagaimana beberapa bulan pertamanya di sana?
 + g3-03 | 收到: kata kerja dan hasilnya
 她[收到]了好消息。 | Dia menerima kabar baik.
@@ -314,12 +368,15 @@
 ? Mana yang berarti “Saya ingin beli, tetapi tidak punya uang”? | 我想买，可是没有钱。 | 我想买，因为没有钱。 | 我想买，所以没有钱。
 % 0 1
 
-@ hsk3-18
+@ hsk3-18 | Kota yang berubah
+~ 社会情况: 城市发展
+~ 环境: 环境状况、环境保护
+^ membandingkan keadaan dulu dan sekarang
 > Guru Wang bercerita tentang kota ini dua puluh tahun yang lalu.
-: 8 王老师
 : 10 王老师
-: 11 王老师
 : 12 王老师
+: 13 王老师
+: 14 王老师
 + g3-08 | 和…不一样: berbeda dengan
 这里[和]现在很[不一样]。 | Tempat ini sangat berbeda dengan sekarang.
 - A 和 B 一样 berarti A sama dengan B. 和 boleh diganti 跟, dan kata sifat boleh menyusul: 一样高.
@@ -335,11 +392,13 @@
 ? Mana yang berarti “Memasak itu tidak sulit”? | 做饭不难。 | 不难做饭。 | 难不做饭。
 % 0 2
 
-@ hsk3-19
+@ hsk3-19 | Berpisah
+~ 交往: 意愿感受
+^ berpamitan dan membuat janji
 > Da Wen akan pindah ke kota lain. Ani dan Miko membicarakannya bersama dia.
-: 5 美子
-: 7 安妮
-: 9 大文
+: 6 美子
+: 8 安妮
+: 10 大文
 + g3-10 | 不但…而且…: tidak hanya …, tetapi juga …
 我[不但]会给你打电话，[而且]每个月都回来看你。 | Aku tidak hanya akan meneleponmu, tetapi juga setiap bulan pulang menemuimu.
 - Kalau subjeknya sama, subjek berdiri di depan 不但.
@@ -355,7 +414,10 @@
 ? Mana yang berarti “Kalau kamu sibuk, saya pergi sendiri”? | 如果你忙，我就自己去。 | 虽然你忙，我也自己去。 | 因为你忙，我自己去了。
 % 0 1
 
-@ hsk3-20
+@ hsk3-20 | Berusaha
+~ 学习情况: 学习经历
+~ 职业与经历: 工作经历
+^ menyebut syarat dan tujuan
 > Da Wen sudah pergi. Ani tinggal di Beijing dengan kesibukannya.
 : 7 大文
 + g3-13 | 为了: demi, untuk
@@ -373,10 +435,13 @@
 ? Mana yang berarti “cerita tentang Tiongkok”? | 关于中国的故事 | 根据中国的故事 | 向中国的故事
 % 0 2
 
-@ hsk3-21
+@ hsk3-21 | Bertemu lagi
+~ 交往: 礼貌行为
+~ 个人情况: 个人信息
+^ menyambut orang dan membicarakan rencana
 > Ani pulang ke Beijing dan disambut keluarga Guru Wang.
 : 1 王老师 = keluarga Guru Wang
-: 6 安妮
+: 7 安妮
 + g3-07 | 越来越: makin lama makin
 安妮的汉语水平[越来越]高了。 | Tingkat bahasa Mandarin Ani makin lama makin tinggi.
 - 越来越 langsung diikuti kata sifat, tanpa 很.

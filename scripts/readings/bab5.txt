@@ -206,6 +206,7 @@
 ? Pernikahan seperti apa yang diinginkan Ani? | *Lebih kecil, hanya orang terpenting | Lebih ramai dan meriah daripada pesta ini | Diadakan di Indonesia saja tanpa tamu dari Tiongkok | Tanpa acara makan bersama
 
 @ b5-04 | 半夜的救护车 | Ambulans tengah malam
+! 急救 | jíjiù | pertolongan pertama
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 大文 | Dà Wén | Da Wen (nama orang)
 一月中旬，学期快结束了，安妮每天都在写论文，常常熬夜到两三点。 | Pertengahan Januari, semester hampir berakhir; Ani setiap hari menulis makalah, sering begadang sampai pukul dua atau tiga.
@@ -214,6 +215,7 @@
 可是，那个星期，学校里流感很严重，班上一半的同学生病没来上课。 | Namun minggu itu flu sedang parah di kampus; separuh teman sekelasnya sakit dan tidak masuk kuliah.
 安妮也开始发烧、咳嗽，头疼得厉害。 | Ani juga mulai demam dan batuk, kepalanya sakit sekali.
 她去学校医院的门诊挂号，医生检查以后说：“是流感，你需要好好休息，不能再熬夜了。” | Dia pergi mendaftar di poliklinik rumah sakit kampus; setelah memeriksa, dokter berkata, "Ini flu; kamu perlu benar-benar istirahat, tidak boleh begadang lagi."
+“熬夜是一种{zhǒng}不良习惯，对身体的伤害很大。” | "Begadang itu kebiasaan buruk dan sangat merusak badan."
 医生又问：“你对什么药过敏吗？” 安妮说：“没有。” | Dokter bertanya lagi, "Kamu alergi obat apa?" Ani berkata, "Tidak ada."
 医生给她开了一些药，说吃了以后可以缓解症状。 | Dokter meresepkan beberapa obat dan berkata bahwa setelah diminum, gejalanya bisa reda.
 ! 中旬 | zhōngxún | pertengahan bulan
@@ -222,9 +224,9 @@
 ! 症状 | zhèngzhuàng | gejala
 
 安妮在宿舍躺了三天，病慢慢好转了。 | Ani berbaring di asrama selama tiga hari, sakitnya perlahan membaik.
-可是就在第四天半夜，大文突然打来电话，声音很着急：“安妮，姥爷出事了！” | Namun tepat pada tengah malam hari keempat, Da Wen tiba-tiba menelepon dengan suara cemas, "Ani, kakek kena musibah!"
+可是就在第四天半夜，大文突然打来电话，声音很着急：“安妮，姥爷出事了，情况很紧急！” | Namun tepat pada tengah malam hari keempat, Da Wen tiba-tiba menelepon dengan suara cemas, "Ani, kakek kena musibah, keadaannya gawat!"
 原来，姥爷晚上起来喝水的时候，突然觉得呼吸困难，倒{dǎo}在了地上。 | Ternyata, saat kakek bangun malam untuk minum, dia tiba-tiba sulit bernapas dan jatuh ke lantai.
-姥姥马上打了一二零，救护车十_分钟以后就到了，把姥爷送到了医院的急诊。 | Nenek segera menelepon 120; ambulans tiba sepuluh menit kemudian dan membawa kakek ke unit gawat darurat rumah sakit.
+姥姥懂一点儿急救常识，没有乱动他，马上打了一二零，救护车十_分钟以后就到了，把姥爷送到了医院的急诊。 | Nenek tahu sedikit tentang pertolongan pertama, jadi tidak sembarangan memindahkannya dan segera menelepon 120; ambulans tiba sepuluh menit kemudian dan membawa kakek ke unit gawat darurat rumah sakit.
 安妮马上穿好衣服，打车去了医院。 | Ani langsung berpakaian dan naik taksi ke rumah sakit.
 ! 一二零 | yāo'èrlíng | 120 (nomor darurat medis di Tiongkok)
 
@@ -257,6 +259,7 @@
 
 姥爷在医院住了两个星期。 | Kakek dirawat di rumah sakit selama dua minggu.
 这段时间，大家轮流去病房陪他，安妮每天_下课以后也去，给他读报纸。 | Selama itu, semua bergantian menemaninya di bangsal; Ani juga datang setiap hari sepulang kuliah untuk membacakan koran.
+一个星期以后，他已经可以自己慢慢地{de}行走了。 | Seminggu kemudian, dia sudah bisa berjalan pelan-pelan sendiri.
 医生说，姥爷恢复得很快，比很多年轻人还快。 | Dokter berkata kakek pulih dengan cepat, bahkan lebih cepat daripada banyak anak muda.
 姥爷很得意：“那当然，我每天打太极拳，不是白打的！” | Kakek sangat bangga, "Tentu saja, setiap hari aku berlatih taiji, bukan percuma!"
 ! 轮流 | lúnliú | bergantian
@@ -336,10 +339,10 @@
 ! 良药苦口 | liángyào kǔkǒu | obat yang manjur itu pahit
 ! 冰淇淋 | bīngqílín | es krim
 
-两个星期以后，安妮的情况好多了。 | Dua minggu kemudian, keadaan Ani jauh membaik.
+两个星期以后，安妮的情况有了明显的好转。 | Dua minggu kemudian, keadaan Ani membaik dengan jelas.
 她每天晚上十一点睡觉，睡眠好了，体力也恢复了。 | Dia tidur pukul sebelas setiap malam; tidurnya membaik, tenaganya juga pulih.
 她还改了坐的姿势，每坐一个_小时就站起来走走，腰也不那么疼了。 | Dia juga memperbaiki posisi duduknya; setiap duduk satu jam dia berdiri dan berjalan sebentar, pinggangnya pun tidak sesakit dulu.
-张大夫还告诉她：要注意营养，多吃水果和蔬菜，少喝咖啡。 | Dokter Zhang juga menyarankan: perhatikan gizi, banyak makan buah dan sayur, kurangi kopi.
+张大夫还告诉她：要注意营养，适当运动，多吃水果和蔬菜，少喝咖啡。 | Dokter Zhang juga menyarankan: perhatikan gizi, berolahraga secukupnya, banyak makan buah dan sayur, kurangi kopi.
 安妮说：“我以前觉得自己身材不错，就随便吃。现在才知道，看起来瘦不等于健康。” | Ani berkata, "Dulu aku merasa bentuk tubuhku bagus, jadi makan sembarangan. Sekarang baru tahu, terlihat langsing belum tentu sehat."
 ! 蔬菜 | shūcài | sayuran
 ! 用不着 | yòngbuzháo | tidak perlu
@@ -349,7 +352,7 @@
 她在图书馆借了几本医学方面的书，发现中医已经有几千年的历史了。 | Dia meminjam beberapa buku tentang ilmu kedokteran di perpustakaan, dan mendapati pengobatan Tiongkok sudah berusia ribuan tahun.
 现在医疗条件好了，很多医院既有中医，也有西医，可以一起治疗病人。 | Sekarang layanan kesehatan sudah lebih baik; banyak rumah sakit punya dokter Tiongkok dan dokter Barat, yang bisa merawat pasien bersama-sama.
 有的病，西医做手术好；有的病，中医慢慢治效果更好。 | Ada penyakit yang lebih baik dioperasi secara Barat; ada juga yang lebih manjur diobati perlahan dengan cara Tiongkok.
-她在日记里写：“药品和医生都很重要，可是最好的医生，是自己的生活习惯。” | Dia menulis di buku harian, "Obat dan dokter memang penting, tapi dokter terbaik adalah kebiasaan hidup kita sendiri."
+她在日记里写：“药品和医生都很重要，可是最好的医生，是良好的生活习惯。” | Dia menulis di buku harian, "Obat dan dokter memang penting, tapi dokter terbaik adalah kebiasaan hidup yang baik."
 ? Mengapa pinggang Ani sakit menurut dokter Zhang? | *Terlalu lelah, tertekan, dan posisi duduk salah | Jatuh saat berlari pagi di taman kampus | Terkena flu yang membuat badannya pegal | Kurang minum air putih selama berminggu-minggu
 ? Bagaimana rasa akupunktur bagi Ani? | *Hanya sedikit kesemutan, tidak sakit | Sangat menyakitkan sampai dia berteriak | Membuatnya menangis karena ketakutan | Membuatnya langsung tertidur nyenyak
 ? Apa yang paling ditakuti Da Wen? | *Pergi ke dokter gigi | Minum obat Tiongkok yang pahit | Jarum akupunktur | Rumah sakit besar
@@ -457,10 +460,11 @@
 
 签了合同以后，大文先搬了进来。 | Setelah menandatangani kontrak, Da Wen pindah lebih dulu.
 搬家那天，门铃响个不停，快递员一次又一次地{de}送来包裹。 | Hari pindahan, bel pintu terus berbunyi; kurir berkali-kali datang mengantar paket.
-这些都是他们在网上买的东西：被子、床单、锅、碗、叉子，还有一些小电器。 | Semua itu barang yang mereka beli secara daring: selimut, seprai, panci, mangkuk, garpu, dan beberapa alat listrik kecil.
+这些都是他们在网上买的，全是生活必需的东西：被子、床单、锅、碗、叉子，还有一些小电器。 | Semua itu mereka beli secara daring, semuanya kebutuhan hidup sehari-hari: selimut, seprai, panci, mangkuk, garpu, dan beberapa alat listrik kecil.
 安妮拿着剪刀，一个一个地{de}打开包装。 | Ani memegang gunting dan membuka bungkusannya satu per satu.
 很快，地上就堆满了纸盒子和塑料。 | Tak lama kemudian, lantai penuh dengan kardus dan plastik.
 大文说：“现在的东西，包装比里面的东西还大。” | Da Wen berkata, "Barang zaman sekarang, bungkusnya lebih besar daripada barang di dalamnya."
+安妮发现，床单的颜色和网上的图片不符，不过她觉得这个颜色也不错。 | Ani mendapati warna seprainya tidak sesuai dengan gambar di internet, tetapi menurutnya warna ini juga bagus.
 ! 签 | qiān | menandatangani
 ! 合同 | hétong | kontrak
 ! 快递员 | kuàidìyuán | kurir
@@ -479,7 +483,7 @@
 ! 漏水 | lòushuǐ | bocor
 ! 师傅 | shīfu | tukang, ahli
 
-晚上，他们终于把东西收拾好了。 | Malam harinya, mereka akhirnya selesai membereskan barang-barang.
+晚上，他们把房间彻底打扫了一遍，终于把东西收拾好了。 | Malam harinya, mereka membersihkan rumah sampai tuntas dan akhirnya selesai membereskan barang-barang.
 衣服放进了柜子：大文的衬衫、领带、牛仔裤，还有安妮的几条裙子。 | Pakaian dimasukkan ke lemari: kemeja, dasi, dan celana jin Da Wen, serta beberapa rok Ani.
 床上铺好了新床单，盖上了厚厚的被子。 | Seprai baru sudah terpasang di ranjang, ditutup dengan selimut tebal.
 大文关了大灯，只{zhǐ}开了一盏小灯，房间里的灯光一下子变得很温暖。 | Da Wen mematikan lampu utama dan hanya menyalakan lampu kecil; cahaya di kamar seketika terasa hangat.
@@ -575,6 +579,7 @@
 
 屋子里挂满了气球，红的、白的、蓝的，一直挂到阳台上。 | Rumah penuh balon, merah, putih, biru, tergantung sampai ke balkon.
 阳台的小桌子上放着蛋糕和果汁，果汁里还放着吸管。 | Di meja kecil di balkon ada kue dan jus, lengkap dengan sedotan.
+旁边的瓶子里还{hái}插着{zhe}几朵红色的花。 | Di vas di sebelahnya tertancap beberapa tangkai bunga merah.
 大文说：“今天晚上很暖和，我们在阳台上吃吧。” | Da Wen berkata, "Malam ini hangat, kita makan di balkon saja."
 他还拿出一把扇子，一边给安妮扇风，一边说：“为{wèi}您服务。” | Dia juga mengeluarkan sebuah kipas, sambil mengipasi Ani dia berkata, "Siap melayani Anda."
 安妮笑得肚子都疼了。 | Ani tertawa sampai perutnya sakit.
@@ -723,7 +728,7 @@
 
 到了二十世纪中期，学校搬回了北京，越来越大。 | Pada pertengahan abad ke-20, kampus pindah kembali ke Beijing dan makin besar.
 如今，学校有三万多名学生，其中有两千多名留学生，来自一百多个国家。 | Kini kampus punya lebih dari tiga puluh ribu mahasiswa, di antaranya lebih dari dua ribu mahasiswa asing dari lebih dari seratus negara.
-展览的最后一部分，是现代的学校：新的图书馆、实验室，还有国际学生的照片。 | Bagian terakhir pameran adalah kampus modern: perpustakaan baru, laboratorium, dan foto-foto mahasiswa internasional.
+展览的最后一部分，展现的是现代的学校：新的图书馆、实验室，还有国际学生的照片。 | Bagian terakhir pameran menampilkan kampus modern: perpustakaan baru, laboratorium, dan foto-foto mahasiswa internasional.
 安妮在其中一张照片里，看到了自己——那是她几年前刚来的时候拍的。 | Di salah satu foto, Ani melihat dirinya sendiri — foto itu diambil beberapa tahun lalu saat dia baru datang.
 ! 世纪 | shìjì | abad
 ! 实验室 | shíyànshì | laboratorium
@@ -934,6 +939,7 @@
 ? Untuk apa Da Wen mengukur lebar pintu (menurut leluconnya)? | *Ingin masuk menunggang kuda putih | Ingin membawa masuk sofa yang besar | Ingin memasang rangkaian bunga | Ingin memasukkan mobil ke rumah
 
 @ b5-13 | 带朋友逛北京 | Mengajak teman berkeliling Beijing
+! 张衡 | Zhāng Héng | Zhang Heng (ilmuwan Dinasti Han, 78–139)
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 大文 | Dà Wén | Da Wen (nama orang)
 ! 北京 | Běijīng | Beijing
@@ -942,7 +948,7 @@
 ! 黛薇 | Dàiwēi | Dewi (nama orang)
 九月底，安妮的两个好朋友丽莎和黛薇先到了北京。 | Akhir September, dua sahabat Ani, Lisa dan Dewi, tiba lebih dulu di Beijing.
 她们跟着旅游团来，住在城区中心的一家酒店。 | Mereka datang bersama rombongan tur dan menginap di sebuah hotel di pusat kota.
-安妮在手机上查了酒店的地址，发现位置很好，旁边就是地铁站。 | Ani mencari alamat hotel di ponsel dan mendapati lokasinya bagus, tepat di sebelah stasiun kereta bawah tanah.
+安妮在手机上查了酒店的地址，发现位置很好，步行三分钟就到地铁站。 | Ani mencari alamat hotel di ponsel dan mendapati lokasinya bagus, tiga menit berjalan kaki sudah sampai di stasiun kereta bawah tanah.
 见面的时候，三个_人在酒店门口抱在一起，又叫又跳。 | Saat bertemu, ketiganya berpelukan di depan hotel sambil berteriak dan melompat.
 丽莎说：“安妮，你一点儿都没有变！” | Lisa berkata, "Ani, kamu sama sekali tidak berubah!"
 黛薇说：“变了，变漂亮了！要当{dāng}新娘的人就是不一样。” | Dewi berkata, "Berubah, jadi makin cantik! Orang yang mau jadi pengantin memang beda."
@@ -954,6 +960,8 @@
 她们先去了国家博物馆。 | Mereka pertama-tama pergi ke Museum Nasional.
 博物馆在一个很大的广场旁边，建筑又高又大。 | Museum itu berada di sebelah sebuah alun-alun yang sangat luas; bangunannya tinggi dan besar.
 里头的东西多得看不完，从古代的瓷器到现代的照片，介绍了中华几千年的历史。 | Isinya begitu banyak sampai tidak habis dilihat, dari porselen kuno hingga foto modern, memperkenalkan sejarah Tiongkok ribuan tahun.
+有一个房间专门介绍古代的科技，比如中国人发明的纸和印刷技术。 | Ada satu ruangan khusus tentang teknologi kuno, misalnya kertas dan teknik cetak temuan orang Tiongkok.
+安妮最喜欢的是科学家张衡的故事：一千八百多年前，他就发明了一种{zhǒng}能发现地震的机器。 | Yang paling disukai Ani adalah kisah ilmuwan Zhang Heng: lebih dari seribu delapan ratus tahun lalu, dia sudah menciptakan alat pendeteksi gempa.
 参观的人当中，有很多是外国人，有从欧洲来的，也有从非洲来的。 | Di antara pengunjung banyak orang asing, ada yang dari Eropa, ada juga yang dari Afrika.
 丽莎说：“这里真是中外游客都爱来的地方。” | Lisa berkata, "Ini benar-benar tempat yang disukai wisatawan dalam dan luar negeri."
 ! 瓷器 | cíqì | porselen
@@ -1030,8 +1038,9 @@
 ! 撞 | zhuàng | bertabrakan
 
 等了半个_小时，车才慢慢地{de}前进。 | Setelah menunggu setengah jam, mobil baru perlahan maju.
-路边有警察在指挥交通，旁边的行人也都停下来看。 | Di pinggir jalan ada polisi mengatur lalu lintas; para pejalan kaki di sebelah juga berhenti untuk melihat.
+警察已经到了现场，正在指挥交通，旁边的行人也都停下来看。 | Polisi sudah tiba di lokasi dan sedang mengatur lalu lintas; para pejalan kaki di sebelah juga berhenti untuk melihat.
 还好，车祸不太严重，没有人受伤。 | Untungnya kecelakaannya tidak terlalu parah, tidak ada yang terluka.
+广播里也在提醒大家注意安全，小心驾驶。 | Radio juga mengingatkan semua orang untuk mengutamakan keselamatan dan mengemudi dengan hati-hati.
 大文说：“你看，开车真的不能着急。” | Da Wen berkata, "Lihat, menyetir memang tidak boleh terburu-buru."
 过了那一段路，车在高速公路上行驶得很顺利。 | Setelah melewati ruas itu, mobil melaju lancar di jalan tol.
 他们到机场的时候，正好十一点。 | Saat mereka tiba di bandara, tepat pukul sebelas.
@@ -1064,7 +1073,7 @@
 ! 箱子 | xiāngzi | koper
 ! 长城 | Chángchéng | Tembok Besar
 
-那天晚上，丽莎和黛薇也跟着旅游团回来了。 | Malam itu, Lisa dan Dewi juga kembali bersama rombongan tur.
+那天晚上，丽莎和黛薇也跟着旅游团返回了北京。 | Malam itu, Lisa dan Dewi juga kembali ke Beijing bersama rombongan tur.
 她们去了一个很远的地方，坐了四个_小时的长途汽车，往返用了一整天。 | Mereka pergi ke tempat yang sangat jauh, naik bus antarkota empat jam, pulang-pergi menghabiskan sehari penuh.
 旅行社的导游很负责，一路上给她们讲了很多历史故事。 | Pemandu dari biro perjalanan sangat bertanggung jawab, sepanjang jalan menceritakan banyak kisah sejarah.
 不过，丽莎在景区里迷路了，找了半个_小时才找到大家。 | Namun Lisa tersesat di kawasan wisata dan baru menemukan rombongannya setelah setengah jam.
@@ -1154,6 +1163,10 @@
 ? Apa judul puisi teman Da Wen? | *Perpustakaan | Pernikahan | Beijing | Cinta
 
 @ b5-16 | 第一次当老师 | Pertama kali menjadi guru
+! 孔子 | Kǒngzǐ | Kongzi, Konfusius
+! 话 | huà | perkataan, ucapan
+! 三人行 | sān rén xíng | tiga orang berjalan bersama
+! 必有我师 | bì yǒu wǒ shī | pasti ada guruku di antaranya
 ! 北京 | Běijīng | Beijing
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 大文 | Dà Wén | Da Wen (nama orang)
@@ -1179,6 +1192,7 @@
 第二天，安妮站在教室前面，下面坐着十五个学生，来自十个国家。 | Keesokan harinya Ani berdiri di depan kelas; di depannya duduk lima belas mahasiswa dari sepuluh negara.
 有一个德国学生，在自己的国家是学物理的；有一个法国女生，读的是哲学；还有一个年纪比较大的日本人，已经有了博士学历，是来研究中国文学的学者。 | Ada seorang mahasiswa Jerman yang di negaranya belajar fisika; seorang mahasiswi Prancis yang kuliah filsafat; dan seorang Jepang yang agak lebih tua, sudah bergelar doktor, seorang sarjana yang datang untuk meneliti sastra Tiongkok.
 安妮看着他们，心里想：“他们每一个人，在自己的学科里都比我厉害。” | Ani memandangi mereka dan berpikir, "Setiap orang dari mereka lebih hebat dariku di bidang ilmunya masing-masing."
+她想起了孔子的话：“三人行，必有我师。” | Dia teringat sebuah perkataan Kongzi, "Di antara tiga orang yang berjalan bersama, pasti ada yang bisa menjadi guruku."
 可是一开口，她就不紧张了。 | Namun begitu mulai berbicara, dia tidak gugup lagi.
 她先讲了自己刚来北京的时候，把“我要水饺”说得像“我要睡觉”的故事。 | Dia lebih dulu menceritakan kisahnya waktu baru datang ke Beijing, mengucapkan "aku mau pangsit rebus" sampai terdengar seperti "aku mau tidur".
 学生们都笑了，教室里的气氛一下子轻松了。 | Para mahasiswa tertawa; suasana kelas seketika menjadi santai.
@@ -1263,7 +1277,7 @@
 安妮说：“那当{dāng}技术经理呢？也要管人啊。” | Ani berkata, "Lalu jadi manajer teknis? Juga harus mengatur orang, lho."
 大文笑了：“对，看来两个都不是最理想的。” | Da Wen tertawa, "Benar, sepertinya keduanya bukan yang paling ideal."
 他的爸爸是公务员，一辈子都在同一个单位，最怕变化。 | Ayahnya pegawai negeri, seumur hidup bekerja di instansi yang sama, paling takut perubahan.
-爸爸听说以后，马上打电话来：“创业？现在就业这么难，多少人失去了工作！你有这么好的工作，还想离职？” | Begitu mendengarnya, ayahnya langsung menelepon, "Merintis usaha? Sekarang cari kerja begini sulit, banyak sekali orang kehilangan pekerjaan! Kamu punya pekerjaan sebagus ini, masih mau berhenti?"
+爸爸听说以后，马上打电话来：“创业？太疯狂了！现在就业这么难，多少人失去了工作！你有这么好的工作，还想离职？” | Begitu mendengarnya, ayahnya langsung menelepon, "Merintis usaha? Gila benar! Sekarang cari kerja begini sulit, banyak sekali orang kehilangan pekerjaan! Kamu punya pekerjaan sebagus ini, masih mau berhenti?"
 ! 理想 | lǐxiǎng | ideal
 ! 单位 | dānwèi | instansi, kantor
 
@@ -1330,6 +1344,7 @@
 名片是新印的，上面写着“技术部经理”。 | Kartu namanya baru dicetak, bertuliskan "Manajer Departemen Teknik".
 大文看着名片说：“我还是不习惯，感觉说的是别人。” | Da Wen memandangi kartu nama itu dan berkata, "Aku masih belum terbiasa, rasanya seperti tentang orang lain."
 安妮说：“那你就把它当作一个新的角色。职场就是一个大舞台。” | Ani berkata, "Kalau begitu anggap saja itu peran baru. Dunia kerja adalah panggung besar."
+第二天早上，大文刚到火车站，就听见广播里说：“前往上海的旅客，请到三号站台上车。” | Keesokan paginya, begitu Da Wen tiba di stasiun, terdengar pengumuman, "Penumpang tujuan Shanghai, silakan naik dari peron tiga."
 ! 箱子 | xiāngzi | koper
 ! 印 | yìn | mencetak
 ! 当作 | dàngzuò | menganggap sebagai
@@ -1413,7 +1428,7 @@
 
 大文很支持她，还请阿强来帮忙。阿强现在自己开公司，对做生意比较了解。 | Da Wen sangat mendukungnya, bahkan meminta A Qiang membantu. A Qiang sekarang punya perusahaan sendiri dan cukup memahami bisnis.
 阿强拿出一张纸，帮她算成本。 | A Qiang mengeluarkan selembar kertas dan membantunya menghitung biaya.
-“咖啡从印度尼西亚进口，要交税，还要买保险，路上万一货物坏了，可以赔。” | "Kopi diimpor dari Indonesia, harus bayar pajak, juga beli asuransi, supaya kalau barangnya rusak di jalan bisa diganti."
+“咖啡从印度尼西亚进口，要交税，运输也要花钱，还要买保险，路上万一货物坏了，可以赔。” | "Kopi diimpor dari Indonesia, harus bayar pajak, pengangkutannya juga perlu biaya, lalu harus beli asuransi, supaya kalau barangnya rusak di jalan bisa diganti."
 “然后是汇率。现在一块人民币换两千多印尼盾，可是汇率每天都在变。” | "Lalu nilai tukar. Sekarang satu yuan setara lebih dari dua ribu rupiah, tapi nilai tukarnya berubah setiap hari."
 “还有配送的花费，北京到别的城市，一包要十几块。” | "Masih ada biaya pengiriman; dari Beijing ke kota lain, satu bungkus belasan yuan."
 安妮看着那些数字，头都大了：“这么算下来，我会不会亏？” | Ani memandangi angka-angka itu sampai pusing, "Kalau dihitung begini, apakah aku akan rugi?"
@@ -1566,7 +1581,8 @@
 他们先去了一座古城。古城旁边有一个湖，城外有一座很高的雪山，叫“玉龙雪山”。 | Mereka pertama-tama pergi ke sebuah kota tua. Di samping kota tua ada sebuah danau; di luar kota ada sebuah gunung salju yang sangat tinggi bernama "Gunung Salju Naga Giok".
 当地人说，雪山像一条白色的龙躺在天上。 | Penduduk setempat bilang gunung salju itu seperti seekor naga putih yang berbaring di langit.
 他们坐车上山，越往上越冷，安妮冻得直发抖。 | Mereka naik mobil ke atas gunung; makin ke atas makin dingin, Ani sampai menggigil kedinginan.
-山上有雾，什么都看不清楚。可是过了一会儿，雾散{sàn}了，太阳出来了。 | Di atas gunung berkabut, tidak ada yang terlihat jelas. Tapi tak lama kemudian kabutnya hilang dan matahari muncul.
+到了四千米的高度，走几步就要停下来休息。 | Di ketinggian empat ribu meter, baru berjalan beberapa langkah saja sudah harus berhenti beristirahat.
+山上有雾，什么都看不清楚。可是一_阵风吹过{guò}，雾散了，太阳出来了。 | Di atas gunung berkabut, tidak ada yang terlihat jelas. Tapi tak lama kemudian kabutnya hilang dan matahari muncul.
 雪山在阳光下闪着光，像黄金一样。 | Gunung salju berkilau di bawah sinar matahari, bagaikan emas.
 安妮说：“我在印度尼西亚长{zhǎng}大，从来没有离雪这么近过{guo}。” | Ani berkata, "Aku dibesarkan di Indonesia, belum pernah sedekat ini dengan salju."
 ! 古城 | gǔchéng | kota tua
@@ -1580,6 +1596,7 @@
 这里的农业主要是种植茶叶。 | Pertanian di sini terutama menanam daun teh.
 主人带他们去山上的茶园，告诉他们，茶树需要很多雨水，土地里的水分多，茶叶才长{zhǎng}得好。 | Pemilik rumah mengajak mereka ke kebun teh di gunung dan menjelaskan bahwa pohon teh butuh banyak air hujan; kalau tanah banyak mengandung air, daun teh baru tumbuh dengan baik.
 “这里一年的降水，差不多是北京的两倍。” | "Curah hujan setahun di sini hampir dua kali lipat Beijing."
+“水和阳光，就是我们这里最宝贵的资源。” | "Air dan sinar matahari, itulah sumber daya kami yang paling berharga."
 安妮说：“跟我的家乡一样！我们那里种{zhòng}咖啡，也是靠雨水。” | Ani berkata, "Sama seperti kampung halamanku! Di sana kami menanam kopi, juga bergantung pada air hujan."
 ! 茶叶 | cháyè | daun teh
 ! 茶园 | cháyuán | kebun teh
@@ -1601,6 +1618,7 @@
 树上的猴子跳来跳去，一只{zhī}猴子还抢走了大文手里的香蕉。 | Monyet-monyet di pohon melompat ke sana kemari; seekor monyet bahkan merebut pisang di tangan Da Wen.
 森林里到处都是昆虫和蝴蝶，有一只{zhī}很漂亮的蝴蝶落{luò}在安妮的头发上，翅膀慢慢地{de}张开又合上。 | Di hutan penuh serangga dan kupu-kupu; seekor kupu-kupu yang sangat cantik hinggap di rambut Ani, sayapnya perlahan membuka dan menutup.
 导游说，这片森林里的很多植物，种子是被鸟带到这里的，在这里生长了几百年。 | Pemandu bilang banyak tumbuhan di hutan ini bijinya dibawa burung ke sini, dan sudah tumbuh di sini selama ratusan tahun.
+“在森林里，动物和植物谁也离不开谁。” | "Di dalam hutan, hewan dan tumbuhan saling membutuhkan."
 树上挂满了各种颜色的果实，地上也掉了很多。 | Pohon-pohon penuh buah beraneka warna, banyak juga yang jatuh ke tanah.
 ! 热带雨林 | rèdài yǔlín | hutan hujan tropis
 ! 保护区 | bǎohùqū | kawasan konservasi
@@ -1640,7 +1658,7 @@
 ! 印度尼西亚 | Yìndùníxīyà | Indonesia
 ! 北京 | Běijīng | Beijing
 七月的一个晚上，安妮接到了妈妈的电话。 | Suatu malam di bulan Juli, Ani menerima telepon dari ibunya.
-妈妈的声音很不平静：“安妮，家乡下了一个星期的大雨，山上的土都冲下来了。” | Suara ibu tidak tenang, "Ani, di kampung hujan deras seminggu penuh; tanah di gunung longsor semua."
+妈妈的声音很不平静：“安妮，家乡的大雨持续了一个星期，山上的土都冲下来了。” | Suara ibu tidak tenang, "Ani, di kampung hujan deras berlangsung seminggu penuh; tanah di gunung longsor semua."
 “你叔叔的咖啡园，一大半都被冲坏了。” | "Kebun kopi pamanmu, lebih dari separuhnya rusak tersapu."
 安妮的心一下子凉了：“人呢？人没有事吧？” | Hati Ani seketika menciut, "Orangnya? Orangnya tidak apa-apa, kan?"
 “人没事，这是不幸中的大幸。可是今年的咖啡，恐怕没有了。” | "Orangnya selamat, itu keberuntungan di tengah musibah. Tapi kopi tahun ini, sepertinya habis."
@@ -1805,6 +1823,7 @@
 安妮从小就喜欢跑步，这次报名参加了女子五千米。 | Ani sejak kecil suka berlari; kali ini dia mendaftar lari lima ribu meter putri.
 美子也被她拉来了，参加的是一百米。美子说：“我只是想找一点儿事做，不想一个_人在宿舍里难过。” | Miko juga diajaknya; dia mendaftar lari seratus meter. Miko berkata, "Aku cuma ingin mencari kegiatan, tidak mau sedih sendirian di asrama."
 一个月来，她们每天早上六点都去操场训练，在跑道上一圈一圈地{de}跑。 | Selama sebulan, setiap pagi pukul enam mereka berlatih di lapangan, berlari putaran demi putaran di lintasan.
+美子的体力增强了很多，晚上也睡得着了。 | Stamina Miko jauh lebih kuat, malam pun dia bisa tidur.
 ! 运动会 | yùndònghuì | pekan olahraga
 ! 操场 | cāochǎng | lapangan olahraga
 ! 圈 | quān | putaran
@@ -1864,6 +1883,7 @@
 一个月以后，小李老公的纪录片完成了，在学校的剧场放了一次。 | Sebulan kemudian, film dokumenter suami Xiao Li selesai dan diputar sekali di teater kampus.
 片子的最后，是安妮冲过终点的画面，音乐是那首“我们来自不同的地方”。 | Di akhir film ada adegan Ani melewati garis finis, dengan musik lagu "kita datang dari tempat yang berbeda".
 很多人说，这会成为学校的经典画面。 | Banyak orang bilang ini akan menjadi adegan klasik di kampus.
+后来，这部片子还{hái}获得了学校的“最佳作品”奖。 | Kemudian film ini juga memperoleh penghargaan "Karya Terbaik" dari kampus.
 放完以后，剧场里的掌声响了很久。 | Setelah selesai diputar, tepuk tangan bergema lama di teater.
 美子坐在安妮旁边，小声说：“明年运动会，我还要参加，我要跑得比今年快。” | Miko yang duduk di sebelah Ani berkata pelan, "Pekan olahraga tahun depan aku masih mau ikut; aku mau lari lebih cepat dari tahun ini."
 安妮笑着说：“好，那我们从下个星期开始，每天早上继续训练。” | Ani tersenyum dan berkata, "Baik, kalau begitu mulai minggu depan kita lanjut berlatih setiap pagi."
@@ -1971,6 +1991,7 @@
 ! 山里的咖啡 | Shānli de Kāfēi | "Kopi dari Gunung" (nama toko)
 十二月初，安妮接到了一个电话，是北京一家_电视台的记者打来的。 | Awal Desember, Ani menerima telepon dari seorang wartawan sebuah stasiun televisi di Beijing.
 记者说，她在网上看到了“山里的咖啡”的故事，想来采访安妮。 | Wartawan itu bilang dia melihat kisah "Kopi dari Gunung" di internet dan ingin mewawancarai Ani.
+她做的节目叫《今日故事》，介绍的都是普通人的生活。 | Acara yang dibuatnya bernama "Cerita Hari Ini", isinya tentang kehidupan orang biasa.
 原来，夏天的时候大文发布的那篇文章被很多人复制和传播，已经有十几万人浏览过{guo}了。 | Ternyata, artikel yang dirilis Da Wen pada musim panas disalin dan disebarkan banyak orang; sudah lebih dari seratus ribu orang yang membacanya.
 很多人在下面留言，给安妮点赞，说她帮助叔叔的事情很让人感动。 | Banyak orang meninggalkan komentar di bawahnya dan memberi "suka" kepada Ani; mereka bilang caranya membantu pamannya sangat mengharukan.
 ! 北京 | Běijīng | Beijing
@@ -2005,6 +2026,7 @@
 到了晚上，网站终于又能用了。 | Sampai malam, situs itu akhirnya bisa digunakan lagi.
 大文还{hái}做了一个二维码，客人用手机一扫，就可以直接买咖啡。 | Da Wen juga membuat kode QR; pelanggan cukup memindainya dengan ponsel dan bisa langsung membeli kopi.
 一个晚上，他们卖出了三千多份咖啡，比过去半年加起来还{hái}多。 | Dalam satu malam, mereka menjual lebih dari tiga ribu paket kopi, lebih banyak daripada gabungan setengah tahun terakhir.
+安妮在网站上写道：“感谢广大网友的支持！” | Ani menulis di situsnya, "Terima kasih atas dukungan seluruh warganet!"
 安妮说：“你真是我的高科技英雄。” | Ani berkata, "Kamu benar-benar pahlawan teknologi tinggiku."
 大文说：“我只{zhǐ}是更新了一下程序，真正的英雄是那些种{zhòng}咖啡的人。” | Da Wen berkata, "Aku hanya memperbarui programnya; pahlawan sebenarnya adalah orang-orang yang menanam kopi."
 ! 手指 | shǒuzhǐ | jari tangan
@@ -2012,7 +2034,7 @@
 ! 扫 | sǎo | memindai
 ! 英雄 | yīngxióng | pahlawan
 
-报道播出以后，又有几家媒体来找安妮。 | Setelah liputan itu ditayangkan, beberapa media lain lagi datang mencari Ani.
+报道播出以后，受到了广泛的关注，又有几家媒体来找安妮。 | Setelah ditayangkan, liputan itu mendapat perhatian luas; beberapa media lain lagi datang mencari Ani.
 有一家公司想跟她合作，他们发明了一种{zhǒng}会做咖啡的机器人。 | Ada sebuah perusahaan yang ingin bekerja sama dengannya; mereka menciptakan robot yang bisa membuat kopi.
 只{zhǐ}要按一个键，机器人三分钟就能做好咖啡，味道还{hái}不错。 | Cukup tekan satu tombol, dalam tiga menit robot itu sudah membuat kopi, rasanya pun lumayan.
 公司的经理说：“这是一种{zhǒng}创新，以后每个办公室都会有一台。” | Manajer perusahaan itu berkata, "Ini sebuah inovasi; nanti setiap kantor akan memilikinya."
@@ -2094,6 +2116,7 @@
 从那天开始，姥爷每天都给安妮发语音，有_时候一天发十几条。 | Sejak hari itu, Kakek setiap hari mengirim pesan suara kepada Ani; terkadang belasan pesan sehari.
 他还{hái}学了怎么_搜索，在网上看京剧，看新闻，还{hái}看别人怎么写书法。 | Dia juga bisa mencari di internet, menonton opera Peking, membaca berita, dan melihat cara orang lain menulis kaligrafi.
 姥姥说：“以前他晚上九点就睡觉，现在十一点还{hái}在看手机。” | Nenek berkata, "Dulu dia tidur jam sembilan malam, sekarang jam sebelas masih main ponsel."
+大文说：“老年人是一个很大的群体，他们也需要互联网。” | Da Wen berkata, "Lansia itu kelompok yang besar, dan mereka juga memerlukan internet."
 ! 京剧 | jīngjù | opera Peking
 ! 新闻 | xīnwén | berita
 
@@ -2178,6 +2201,7 @@
 警察让她说清楚时间和地点，然后去看了地铁里的录像。 | Polisi memintanya menjelaskan waktu dan tempat dengan jelas, lalu memeriksa rekaman video di kereta bawah tanah.
 录像里，一个男人从她的包里拿走了钱包，这就是最好的证据。 | Di rekaman itu, seorang laki-laki mengambil dompet dari tasnya; inilah bukti terbaik.
 三天以后，警察找到了那个人，钱包也还{huán}给了她。 | Tiga hari kemudian, polisi menemukan orang itu, dan dompetnya pun dikembalikan kepadanya.
+警察还{hái}提醒她：“地铁是公共场所，人多，要看_好自己的东西。” | Polisi juga mengingatkannya, "Kereta bawah tanah itu tempat umum yang ramai, jagalah barang Anda baik-baik."
 警察说，这个人以前也偷过{guo}东西，这次可能要上法院了。 | Polisi bilang orang ini dulu juga pernah mencuri; kali ini mungkin harus ke pengadilan.
 ! 地铁 | dìtiě | kereta bawah tanah
 ! 钱包 | qiánbāo | dompet
@@ -2286,7 +2310,7 @@
 “你只{zhǐ}观察两个班，人太少了，你的结论能说明什么？” | "Kamu hanya mengamati dua kelas, orangnya terlalu sedikit; kesimpulanmu bisa menunjukkan apa?"
 安妮的脸一下子红了。 | Wajah Ani langsung memerah.
 她承认，这是她的方案里最大的问题。 | Dia mengakui bahwa itulah masalah terbesar dalam rancangannya.
-她说：“我也想过{guo}多找几个班，可是时间不够。” | Dia berkata, "Saya juga pernah berpikir untuk mencari lebih banyak kelas, tapi waktunya tidak cukup."
+她说：“我考虑得不够全面。我也想过多找几个班，可是时间不够。” | Dia berkata, "Pertimbangan saya belum menyeluruh. Saya juga pernah berpikir untuk mencari lebih banyak kelas, tapi waktunya tidak cukup."
 赵教授说：“时间不够不是理由。研究做得不好，后果比晚一点儿毕业严重得多。” | Profesor Zhao berkata, "Waktu tidak cukup bukan alasan. Kalau penelitiannya tidak baik, akibatnya jauh lebih serius daripada lulus sedikit terlambat."
 ! 结论 | jiélùn | kesimpulan
 ! 脸 | liǎn | wajah
@@ -2548,6 +2572,7 @@
 大文陪着姥爷去了。 | Da Wen menemani Kakek pergi.
 工作人员介绍了两个方案：第一个方案是把房子全部拆了，重{chóng}新盖；第二个方案是采用老办法修理，保持房子原来的样子。 | Petugas memperkenalkan dua rancangan: rancangan pertama membongkar seluruh rumah dan membangun ulang; rancangan kedua memperbaikinya dengan cara lama, mempertahankan bentuk aslinya.
 第二个方案花钱多，时间也长{cháng}，可是能让胡同的历史继续存在下去。 | Rancangan kedua lebih mahal dan lebih lama, tetapi bisa membuat sejarah gang itu terus ada.
+房子的外部不能改，内部可以重新装修。 | Bagian luar rumah tidak boleh diubah, bagian dalamnya boleh direnovasi.
 工作人员说，修理的钱，政府承担一半，居民自己承担一半。 | Petugas bilang biaya perbaikan setengahnya ditanggung pemerintah, setengahnya oleh warga sendiri.
 他还{hái}说，当前最大的问题是时间：政府催大家在一个月以内作出决定。 | Dia juga bilang masalah terbesar saat ini adalah waktu: pemerintah mendesak semua orang mengambil keputusan dalam sebulan.
 ! 工作人员 | gōngzuò rényuán | petugas
@@ -2674,7 +2699,9 @@
 老周先给大家分配了工作：男的跟他去咖啡园种{zhòng}树，女的去小学帮忙。 | Pak Zhou lebih dulu membagi tugas: yang laki-laki ikut dia ke kebun kopi menanam pohon, yang perempuan pergi membantu di sekolah dasar.
 大家分别动手干活，大文就跟着老周上了山。 | Semua mulai bekerja di bagiannya masing-masing; Da Wen pun ikut Pak Zhou naik gunung.
 他们先在山坡上种{zhòng}一排一排的树，为{wèi}的是防止再次发生山体滑坡，然后再种{zhòng}小咖啡树。 | Mereka lebih dulu menanam barisan-barisan pohon di lereng, supaya longsor tidak terjadi lagi, baru kemudian menanam pohon kopi kecil.
+老周这次选的品种很优良，不容易生病。 | Kali ini Lao Zhou memilih varietas yang unggul dan tidak mudah terserang penyakit.
 每一棵小树都要用木头固定好，这样风就吹不倒{dǎo}了。 | Setiap pohon kecil harus diikat kuat pada kayu agar tidak tumbang tertiup angin.
+山路太窄，机器上不去，种{zhòng}树只{zhǐ}能靠人工。 | Jalan gunungnya terlalu sempit untuk mesin, jadi penanaman hanya bisa dilakukan dengan tenaga manusia.
 大文以前没有干{gàn}过{guo}农活，一天_下来，手上全是泡，可是他一句也没有抱怨。 | Da Wen belum pernah bekerja di ladang; seharian bekerja, tangannya penuh lepuh, tapi dia tidak mengeluh sepatah kata pun.
 ! 人家 | rénjiā | rumah tangga, keluarga
 ! 干活 | gànhuó | bekerja (fisik)
@@ -2821,7 +2848,7 @@
 第三天，青岛新建的海洋馆正好开幕。 | Hari ketiga, akuarium laut yang baru dibangun di Qingdao kebetulan dibuka secara resmi.
 开幕式上，市长剪彩以后，宣布海洋馆对市民开放。 | Pada upacara pembukaan, wali kota menggunting pita dan mengumumkan akuarium itu dibuka untuk warga.
 这个海洋馆是在一个老港口的基础上建设的，城市想利用它扩大旅游，让更多人接触海洋。 | Akuarium ini dibangun di atas bekas pelabuhan lama; kota ingin memanfaatkannya untuk memperluas pariwisata dan membuat lebih banyak orang mengenal laut.
-海洋馆里有一座玻璃桥，连接着两个大水池，人走在上面，下面就是游来游去的鲨鱼。 | Di dalamnya ada jembatan kaca yang menghubungkan dua kolam besar; orang berjalan di atasnya, di bawahnya hiu berenang ke sana kemari.
+海洋馆里有一座玻璃桥，连接着两个巨大的水池，人走在上面，下面就是游来游去的鲨鱼。 | Di dalamnya ada jembatan kaca yang menghubungkan dua kolam raksasa; orang berjalan di atasnya, di bawahnya hiu berenang ke sana kemari.
 最受欢迎的是一个互动区，孩子们可以用手摸海星，还{hái}可以跟海豚一起玩。 | Yang paling populer adalah area interaktif; anak-anak bisa menyentuh bintang laut dengan tangan, bahkan bermain bersama lumba-lumba.
 讲解员说，海豚具有很高的智力，跟人_类似，能认出镜子里的自己，也具备学习的能力。 | Pemandu menjelaskan bahwa lumba-lumba memiliki kecerdasan tinggi, mirip manusia, bisa mengenali dirinya di cermin, dan juga memiliki kemampuan belajar.
 这里的海豚每天只{zhǐ}表演两次，时间安排得很合理，不会让它们太累。 | Lumba-lumba di sini hanya tampil dua kali sehari; jadwalnya diatur dengan wajar agar mereka tidak terlalu lelah.
@@ -2844,7 +2871,7 @@
 ! 镜子 | jìngzi | cermin
 ! 能力 | nénglì | kemampuan
 
-晚上，他们在海边的一家小饭馆吃饭，互相交换了礼物。 | Malamnya, mereka makan di sebuah rumah makan kecil di tepi laut dan saling bertukar hadiah.
+晚上，他们在海边的一家小饭馆吃烧烤，互相交换了礼物。 | Malamnya, mereka makan makanan bakar di sebuah rumah makan kecil di tepi laut dan saling bertukar hadiah.
 大文送给安妮一本相册，里面是他们这两年的照片，从婚礼到云南，从运动会到老房子。 | Da Wen memberi Ani sebuah album foto berisi foto-foto mereka selama dua tahun ini, dari pernikahan sampai Yunnan, dari pekan olahraga sampai rumah tua.
 安妮送给大文一块手表，后面刻着两个字：“一起”。 | Ani memberi Da Wen sebuah jam tangan, di belakangnya terukir dua kata: "bersama".
 大文说：“这两年，我们一起建立了一个家，一起解决了很多问题。 | Da Wen berkata, "Dua tahun ini kita bersama-sama membangun sebuah rumah tangga, bersama-sama menyelesaikan banyak masalah.
@@ -2901,6 +2928,7 @@
 
 姥姥教安妮怎么_和面、怎么_包馅儿，一边做一边讲，讲得非常生动。 | Nenek mengajari Ani cara menguleni adonan dan membungkus isian sambil mempraktikkannya, dan penjelasannya sangat hidup.
 她说：“做月饼跟做人一样，要有耐心，不能急，什么都要忍一忍。” | Dia berkata, "Membuat kue bulan sama seperti menjalani hidup; harus sabar, tidak boleh terburu-buru, semuanya harus ditahan sedikit."
+超市里卖的月饼，糖的含量太高，姥姥就让安妮少放一半的糖。 | Kue bulan yang dijual di supermarket kadar gulanya terlalu tinggi, jadi Nenek menyuruh Ani mengurangi gulanya separuh.
 安妮用手摸了摸面，感觉软软的，跟第一次完全不一样。 | Ani meraba adonannya; terasa lembut, sama sekali berbeda dari yang pertama.
 第三次，她们终于成功了。 | Percobaan ketiga, mereka akhirnya berhasil.
 金色的月饼整齐地{de}排列在盘子里，空气里都是咖啡的香味。 | Kue-kue bulan keemasan tersusun rapi di piring; udara dipenuhi aroma kopi.
@@ -3002,7 +3030,7 @@
 ! 方法 | fāngfǎ | metode, cara
 ! 必须 | bìxū | harus
 
-大文看她不开心，就替她做了一个计划：每天修改五页，一个月就能改完。 | Melihatnya tidak senang, Da Wen membuatkan rencana untuknya: setiap hari merevisi lima halaman, sebulan sudah selesai.
+大文看她不开心，就替她做了一个计划：每天修改五页，争取一个月改完。 | Melihatnya tidak senang, Da Wen membuatkan rencana untuknya: setiap hari merevisi lima halaman, diusahakan selesai dalam sebulan.
 安妮按照计划，每天早上去图书馆，把论文一点儿一点儿地{de}调整。 | Ani mengikuti rencana itu, setiap pagi pergi ke perpustakaan dan menyesuaikan tesisnya sedikit demi sedikit.
 她发现，删掉的部分越多，论文反而显得越清楚。 | Dia mendapati bahwa makin banyak bagian yang dihapus, tesisnya justru tampak makin jelas.
 她也慢慢地{de}吸收了赵教授的意见，明白了好的研究要缩小范围，把一个小问题说透。 | Dia juga perlahan menyerap masukan Profesor Zhao dan memahami bahwa penelitian yang baik harus mempersempit cakupan dan membahas satu masalah kecil sampai tuntas.
@@ -3058,6 +3086,7 @@
 很多司机反对限制汽车，觉得这样会威胁到他们的工作和收入。 | Banyak sopir menentang pembatasan kendaraan; mereka merasa ini mengancam pekerjaan dan pendapatan mereka.
 有一家合作公司也害怕了，宣布退出项目，还{hái}要求退还已经投的钱。 | Sebuah perusahaan mitra juga takut, mengumumkan keluar dari proyek, bahkan meminta uang yang sudah diinvestasikan dikembalikan.
 王总很着{zháo}急，开会的时候说：“如果这次失败了，公司很难维持下去。” | Direktur Wang sangat cemas; dalam rapat dia berkata, "Kalau kali ini gagal, perusahaan akan sulit bertahan."
+大家讨论了一个晚上，也不知道该怎么应对。 | Semua orang berdiskusi semalaman, tetapi tidak tahu harus menghadapinya bagaimana.
 ! 司机 | sījī | sopir
 ! 反对 | fǎnduì | menentang
 ! 收入 | shōurù | pendapatan
@@ -3077,6 +3106,7 @@
 ! 支持 | zhīchí | mendukung
 
 项目完成的那天，新区的负责人跟大文握手，微笑着说：“你们推动了我们这个地方的现代化。” | Pada hari proyek rampung, penanggung jawab kawasan baru itu menjabat tangan Da Wen dan berkata sambil tersenyum, "Kalian telah mendorong modernisasi tempat kami."
+王总说：“没有几家公司的紧密合作，就没有今天的成功。” | Bos Wang berkata, "Tanpa kerja sama yang erat dari beberapa perusahaan, tidak ada keberhasilan hari ini."
 他们握手的照片被挂在了公司的墙上，王总说这是公司的象征。 | Foto jabat tangan mereka dipasang di dinding perusahaan; Direktur Wang bilang itu lambang perusahaan.
 这件事体现了大文的能力，也提升了他在公司的地位。 | Kejadian ini menunjukkan kemampuan Da Wen, sekaligus meningkatkan kedudukannya di perusahaan.
 ! 负责人 | fùzérén | penanggung jawab
@@ -3085,7 +3115,7 @@
 ! 地位 | dìwèi | kedudukan
 
 十二月底，安妮的论文终于改好了，从一百二十页改到了八十页。 | Akhir Desember, tesis Ani akhirnya selesai direvisi, dari seratus dua puluh halaman menjadi delapan puluh halaman.
-博士的申请也提交了，现在只{zhǐ}需要等结果。 | Pendaftaran doktornya juga sudah diserahkan; sekarang dia hanya perlu menunggu hasilnya.
+博士的申请也提交了，现在只{zhǐ}需要等待结果。 | Pendaftaran doktornya juga sudah diserahkan; sekarang dia hanya perlu menunggu hasilnya.
 那个周末，两个_人什么也没有做，只{zhǐ}是在家里睡觉、看电影、享受难得的休息。 | Akhir pekan itu, keduanya tidak melakukan apa pun, hanya tidur, menonton film, dan menikmati istirahat yang langka.
 安妮说：“这一年，我们好像一直在跑步。” | Ani berkata, "Tahun ini, kita seperti terus berlari."
 大文说：“一直跑步也没关系，只{zhǐ}要我们是一起跑的。” | Da Wen berkata, "Terus berlari pun tidak apa-apa, asalkan kita berlari bersama."
@@ -3287,7 +3317,7 @@
 ! 清香 | qīngxiāng | harum segar
 
 下午，妈妈在一家小店里喜欢上了一条围巾，是用很薄的丝做的，白色的底上画着淡淡的梅花。 | Sore harinya, Ibu tertarik pada sebuah syal di toko kecil; terbuat dari sutra yang sangat tipis, dasarnya putih dengan lukisan bunga plum samar-samar.
-老板说，这是古镇特有的手工，用的是最古老的方法，每一条都不一样。 | Pemilik toko bilang ini kerajinan tangan khas kota kuno itu, dibuat dengan cara paling kuno, setiap helainya berbeda.
+老板说，这是古镇特有的手工，用的是最古老的工艺，每一条都不一样。 | Pemilik toko bilang ini kerajinan tangan khas kota kuno itu, dibuat dengan teknik paling kuno, setiap helainya berbeda.
 价格有点儿高，可是妈妈很喜欢。 | Harganya agak mahal, tapi Ibu sangat suka.
 安妮偷偷地{de}买了下来，晚上送给了妈妈。 | Ani diam-diam membelinya dan memberikannya kepada ibu malam itu.
 ! 围巾 | wéijīn | syal
@@ -3401,7 +3431,7 @@
 ! 感情 | gǎnqíng | perasaan
 
 面试那天，安妮早早地{de}起床，穿上了一套舒适又正式的衣服。 | Pada hari wawancara, Ani bangun pagi-pagi dan mengenakan setelan yang nyaman sekaligus resmi.
-大文给她做了早饭，说：“你对这个题目比谁{shéi}都熟悉，别紧张。” | Da Wen membuatkan sarapan dan berkata, "Kamu lebih menguasai topik ini daripada siapa pun, jangan gugup."
+大文给她做了早饭，说：“你对这个题目比谁都熟悉，别紧张，今天一定会有好运的！” | Da Wen membuatkan sarapan dan berkata, "Kamu lebih menguasai topik ini daripada siapa pun, jangan gugup. Hari ini kamu pasti beruntung!"
 面试的房间里坐着五位老师，刘教授和赵教授都在。 | Di ruang wawancara duduk lima dosen; Profesor Liu dan Profesor Zhao ada di sana.
 坐在中间的，正是那天在图书馆碰到的老先生！ | Yang duduk di tengah, ternyata bapak tua yang ditemuinya di perpustakaan hari itu!
 安妮非常吃惊，心跳一下子快了起来。 | Ani terkejut, jantungnya langsung berdebar kencang.
@@ -3415,7 +3445,7 @@
 ! 点头 | diǎntóu | mengangguk
 
 后来安妮才{cái}知道，他就是有名的钱教授，是这个专业最了不起的学者之一，已经八十岁了，很少出来见学生。 | Belakangan Ani baru tahu, dia adalah Profesor Qian yang terkenal, salah satu sarjana terhebat di bidang ini; usianya sudah delapan puluh tahun dan jarang menemui mahasiswa.
-他写的书在语言学方面影响非常深远，安妮的论文里就参考了他的三本书。 | Buku-buku tulisannya sangat berpengaruh jangka panjang di bidang linguistik; dalam tesisnya Ani merujuk tiga bukunya.
+他从事语言学研究五十多年，写的书影响非常深远，安妮的论文里就参考了他的三本书。 | Dia sudah meneliti linguistik lebih dari lima puluh tahun, dan buku-buku tulisannya sangat berpengaruh; dalam tesisnya Ani merujuk tiga bukunya.
 不过，在面试的时候，安妮已经来不及想这些了。 | Namun, saat wawancara, Ani sudah tidak sempat memikirkan semua itu.
 ! 专业 | zhuānyè | bidang studi
 ! 学者 | xuézhě | sarjana, cendekiawan
@@ -3478,6 +3508,7 @@
 胡同很窄，路也是弯弯的，可是周围有众多的学生和年轻人，位置相对不错。 | Gangnya sempit, jalannya pun berkelok-kelok, tapi di sekitarnya ada banyak mahasiswa dan anak muda; lokasinya relatif bagus.
 房子的情况却很糟糕：墙是斜的，地{dì}也不平，窗户上的玻璃碎了一块，门也关不上。 | Namun kondisi tempatnya sangat buruk: dindingnya miring, lantainya tidak rata, satu kaca jendelanya pecah, pintunya pun tidak bisa ditutup.
 美子来看了以后，显然有点儿担心：“这里能开咖啡店吗？” | Setelah Miko datang melihat, jelas dia agak khawatir, "Apa di sini bisa membuka kedai kopi?"
+一个做餐饮的朋友也说：“这一行{háng}竞争很激烈，你们要想清楚。” | Seorang teman yang berusaha di bidang kuliner juga berkata, "Persaingan di bidang ini ketat, pikirkan baik-baik."
 ! 租 | zū | menyewa
 ! 胡同 | hútòng | gang tradisional Beijing
 ! 周围 | zhōuwéi | sekitar

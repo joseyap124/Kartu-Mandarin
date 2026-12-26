@@ -455,14 +455,13 @@ test('the library adds one HSK chapter, then a whole level, and keeps them after
   assert.equal(await page.locator('.tile').count(), 3);
   await shot(page, '10-home-with-hsk');
   await noOverflow(page);
-  // "Set saya" lists the level's chapters in order, without the "HSK 1 · " prefix.
+  // "Set saya" lists the level's sets in order, without the "HSK 1 · " prefix.
   await page.locator('a', { hasText: `Semua (${n + 2})` }).click();
   await page.locator('.tools.tabs .chip', { hasText: `HSK 1 ${n}` }).click();
   await page.waitForSelector('.tools.tabs .chip[href="#mine/HSK%201"][aria-current="page"]');
   const rows = await page.locator('.tile.row h3').allInnerTexts();
   assert.equal(rows.length, n);
-  assert.match(rows[0], /^Bab 1: /);
-  assert.match(rows[1], /^Bab 2: /);
+  assert.deepEqual(rows.slice(0, 2), ['Salam & Ungkapan', 'Orang & Keluarga']);
   await noOverflow(page);
   // A set opened from the folder goes back to the folder.
   await page.locator('.tile.row').nth(1).click();

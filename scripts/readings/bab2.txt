@@ -8,8 +8,10 @@
 这个星期六，小月的爷爷和奶奶来北京了。 | Sabtu ini, kakek dan nenek Xiao Yue datang ke Beijing.
 爷爷问安妮：“你姓什么？叫什么名字？” | Kakek bertanya kepada Ani, "Marga kamu apa? Siapa namamu?"
 安妮说：“我没有姓，我就叫安妮。” | Ani berkata, "Saya tidak punya marga, nama saya hanya Ani."
-爷爷觉得很有意思：“在中国，每个_人都有姓。我姓王，叫王大山。” | Kakek merasa itu menarik: "Di Tiongkok, setiap orang punya marga. Marga saya Wang, nama lengkap saya Wang Dashan."
+爷爷觉得很有意思：“在中国，每个_人都有姓。我姓王，名字叫大山，姓名是王大山。” | Kakek merasa itu menarik: "Di Tiongkok, setiap orang punya marga. Marga saya Wang, nama saya Dashan, jadi nama lengkap saya Wang Dashan."
 奶奶是爷爷的妻子，爷爷是奶奶的丈夫。 | Nenek adalah istri kakek, kakek adalah suami nenek.
+爷爷做过{guo}医生，奶奶做过{guo}老师，现在他们都不上班了。 | Kakek pernah menjadi dokter, nenek pernah menjadi guru; sekarang keduanya sudah tidak bekerja.
+爷爷说：“那时候工作非常忙，现在每天都可以休息！” | Kakek berkata, "Waktu itu pekerjaannya sibuk sekali, sekarang setiap hari bisa beristirahat!"
 他们有两个孩子：一个男孩儿，一个女孩儿。 | Mereka punya dua anak: seorang anak laki-laki dan seorang anak perempuan.
 那个男孩儿现在是小月的爸爸了。 | Anak laki-laki itu sekarang sudah menjadi ayah Xiao Yue.
 奶奶说：“他小时候是一个很好玩儿的小孩儿。” | Nenek berkata, "Waktu kecil dia anak yang sangat lucu."
@@ -28,6 +30,7 @@
 安妮说：“我头疼，手也有点儿疼。” | Ani berkata, "Kepalaku sakit, tanganku juga agak sakit."
 大文说：“学校旁边有一个药店，我们去买药吧。” | Da Wen berkata, "Di sebelah sekolah ada apotek, ayo kita beli obat."
 药店的医生说：“你要多休息，眼睛也要休息，别一直看手机。” | Dokter di apotek berkata, "Kamu harus banyak istirahat, matamu juga harus istirahat, jangan terus-menerus melihat ponsel."
+医生还让她多喝水。 | Dokter juga menyuruhnya banyak minum air.
 吃了药，安妮睡了一会儿，就舒服多了。 | Setelah minum obat, Ani tidur sebentar dan merasa jauh lebih baik.
 ! 一直 | yìzhí | terus-menerus
 ? Mengapa Ani sangat lelah? | *Ia belajar sampai larut setiap hari | Ia berolahraga setiap pagi | Ia bekerja di malam hari | Ia baru saja bepergian jauh
@@ -103,7 +106,7 @@
 ! 安妮 | Ānnī | Ani (nama orang)
 安妮想去商场买一件衣服。 | Ani mau pergi ke mal untuk membeli baju.
 她问路：“请问，商场离这儿远吗？” | Dia bertanya jalan, "Permisi, apakah mal jauh dari sini?"
-一位先生说：“不远。你往前走，到了路口往右走，再往左走。” | Seorang bapak berkata, "Tidak jauh. Kamu jalan lurus ke depan, sampai di persimpangan belok kanan, lalu belok kiri."
+一位先生说：“不远，很近。你往前走，到了路口往右走，再往左走。” | Seorang bapak berkata, "Tidak jauh, dekat sekali. Kamu jalan lurus ke depan, sampai di persimpangan belok kanan, lalu belok kiri."
 “商场就在银行旁边，前面有一个大门。” | "Malnya ada di sebelah bank, di depannya ada pintu besar."
 安妮到了商场门口，外面人很多，里面人更多，还有很多外国人。 | Ani sampai di depan pintu mal; di luar banyak orang, di dalam lebih banyak lagi, dan banyak juga orang asing.
 衣服店在楼上，书店在楼下。 | Toko baju ada di lantai atas, toko buku di lantai bawah.
@@ -122,6 +125,7 @@
 ! 上海 | Shànghǎi | Shanghai
 放假了，安妮和大文要去上海旅游。 | Liburan tiba, Ani dan Da Wen mau berwisata ke Shanghai.
 早上，他们很早就出门了，先坐地铁，再坐公交车去机场。 | Pagi hari, mereka berangkat sangat awal, naik kereta bawah tanah dulu, baru naik bus ke bandara.
+地铁坐了五站，很快，但是他们在车站等公交车等了很长{cháng}时间。 | Kereta bawah tanahnya cepat, hanya lima stasiun, tetapi mereka lama sekali menunggu bus di halte.
 路上车很多，大文说：“我们可能要晚了！” | Di jalan banyak mobil, Da Wen berkata, "Kita mungkin akan terlambat!"
 到了机场，他们拿了机票，飞机九点飞。 | Sampai di bandara, mereka mengambil tiket pesawat; pesawatnya terbang pukul sembilan.
 这是安妮第二次坐飞机，第一次是出国来北京的时候。 | Ini kedua kalinya Ani naik pesawat; yang pertama saat dia ke luar negeri, ke Beijing.
@@ -192,11 +196,16 @@
 ! 美子 | Měizǐ | Miko (nama orang)
 美子要搬家，安妮和大文去帮忙。 | Miko mau pindah rumah, Ani dan Da Wen pergi membantu.
 他们准备好了，开始搬东西，大文先拿了一个大包。 | Setelah siap, mereka mulai memindahkan barang, dan Da Wen mengambil sebuah tas besar dulu.
+美子说：“大文，你过来一下，这个桌子太大了！” | Miko berkata, "Da Wen, ke sini sebentar, meja ini terlalu besar!"
+大文走过去，和她一起把桌子搬起来。 | Da Wen menghampirinya dan mengangkat meja itu bersamanya.
 美子说：“等一下，我先打开门。” | Miko berkata, "Tunggu sebentar, aku buka pintunya dulu."
 大文走进去，走出来，说：“东西太多了！” | Da Wen masuk, lalu keluar lagi dan berkata, "Barangnya banyak sekali!"
 他们把东西拿下来，送到新家，再拿上去。 | Mereka menurunkan barang-barang, mengantarnya ke rumah baru, lalu membawanya naik.
+安妮说：“还有一个包在楼下，我下去拿。” | Ani berkata, "Masih ada satu tas di bawah, aku turun mengambilnya."
+很快，她就拿着包上来了。 | Tidak lama kemudian dia naik lagi membawa tas itu.
 走路走了很长{cháng}时间，大家都累得不想动了。 | Mereka berjalan lama sekali, semuanya lelah sampai tidak mau bergerak.
 搬完以后，美子笑着说：“快进来休息吧，我请你们吃饭！” | Setelah selesai pindahan, Miko berkata sambil tersenyum, "Masuklah dan istirahat, aku traktir kalian makan!"
+晚上九点，安妮和大文坐地铁回去了。 | Pukul sembilan malam, Ani dan Da Wen pulang naik kereta bawah tanah.
 ! 搬家 | bānjiā | pindah rumah
 ! 把 | bǎ | (kata penanda objek)
 ! 以后 | yǐhòu | setelah
@@ -211,7 +220,7 @@
 安妮想买一个新手机。商场离学校不远，她和美子一起去看看。 | Ani mau membeli ponsel baru. Mal tidak jauh dari sekolah, jadi dia dan Miko pergi melihat-lihat.
 手机有很多颜色：白色、黑色、红色、绿色。 | Ponselnya ada banyak warna: putih, hitam, merah, hijau.
 美子问：“你要红色的还是白色的？红色的不错，很漂亮。” | Miko bertanya, "Kamu mau yang merah atau yang putih? Yang merah bagus, cantik sekali."
-安妮说：“红色的太贵了，白色的比红色的便宜一点儿。” | Ani berkata, "Yang merah terlalu mahal, yang putih sedikit lebih murah daripada yang merah."
+安妮说：“红色的怎么那么贵？白色的比红色的便宜一点儿。” | Ani berkata, "Yang merah kok mahal sekali? Yang putih sedikit lebih murah daripada yang merah."
 安妮的旧手机快坏了，很慢，还经常打错电话。 | Ponsel lama Ani hampir rusak, sangat lambat, dan sering salah sambung.
 商场里的新手机很快，也很好看，但是都不_便宜。 | Ponsel baru di mal cepat dan juga bagus, tetapi semuanya tidak murah.
 美子说：“在网上买也可以，比商场便宜，送得也很快。” | Miko berkata, "Beli di internet juga bisa, lebih murah daripada di mal, pengirimannya juga cepat."

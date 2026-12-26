@@ -1,8 +1,8 @@
 {
  "id": "hsk6-02",
- "title": "HSK 6 · Bab 2: Orang & Keluarga",
- "desc": "HSK 3.0 (silabus 2025), 49 bab di tingkat 6",
- "rev": 2,
+ "title": "HSK 6 · Orang & Keluarga",
+ "desc": "HSK 3.0 (silabus 2025)",
+ "rev": 3,
  "cards": [
   {
    "id": "3850",
@@ -197,7 +197,7 @@
    "id": "4911",
    "h": "同行",
    "p": "tóngháng",
-   "m": "berjalan bersama; seprofesi",
+   "m": "rekan seprofesi; seprofesi",
    "ex": "我们是同行，都是做教育的。 Wǒmen shì tóngháng, dōu shì zuò jiàoyù de. — Kami seprofesi, sama-sama bergerak di bidang pendidikan."
   },
   {
