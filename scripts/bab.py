@@ -36,6 +36,9 @@ Source format (one chapter per "@" block):
   % 0 1                          examples of the point (counted from 0) asked as fill-in-the-gap questions
   你在家休息[吧]。 | Sebaiknya … | 吗 | 呢 | 了      or questions of its own, as in scripts/grammar (see grammar.py for
                                  what a wrong option may be)
+A story of several texts (HSK 4, "==" in scripts/readings/bab4.txt) brings its speakers, its questions and the sentences
+that answer them along: no ":" and "*" lines here. It has one grammar point for each text, in their order, and the words of
+the chapter are divided by the text that has them first.
 A point may come back in a later chapter, also in one of a higher level, with another sentence and other questions;
 without "-" and "=" lines it takes the explanation and the pattern of its first block. Every point of a level is
 used in one of its chapters. Words above the level need to be in the glossary of the grammar point or of the story
@@ -62,7 +65,7 @@ def bare(s):
 
 
 def share_words(lv, order, stories, sets, put, errs):
-    """{chapter id: [card ids]}: every word of the level in one chapter, in the order its story brings them.
+    """{chapter id: {card id: where it first stands}}: every word of the level in one chapter, in the order its story brings them.
 
     A word belongs to the first story that has it. From HSK 2 on a chapter that would get far more words than others
     leaves some of them to a later story that has them too: each later story costs LATER, a full chapter costs more.
@@ -86,8 +89,9 @@ def share_words(lv, order, stories, sets, put, errs):
     for c in cards:
         name = (c['h'], key(c['p'])) if len(twins[c['h']]) > 1 else c['h']
         fits = [(k, at[name]) for k, (at, _) in enumerate(found) if name in at]
-        # A word that only stands inside longer ones: 店 in 书店.
-        where[c['id']] = fits or [(k, text.index(c['h'])) for k, (_, text) in enumerate(found) if c['h'] in text]
+        # A word that only stands inside a longer one: 店 in 书店. Never across two words: 科学 is not in 本科|学.
+        where[c['id']] = fits or [(k, min(inside)) for k, (at, _) in enumerate(found) for inside in
+                                  [[n + w.index(c['h']) for w, n in at.items() if isinstance(w, str) and c['h'] in w]] if inside]
     pick, load = {}, [0] * len(order)
     for c in cards:
         forced = [k for k, i in enumerate(order) if c['h'] in put.get(i, ())]
@@ -102,9 +106,10 @@ def share_words(lv, order, stories, sets, put, errs):
             best = min(range(len(where[i])), key=cost)
             if best != pick[i]:
                 load[where[i][pick[i]][0]] -= 1; load[where[i][best][0]] += 1; pick[i] = best; moved = True
-    out = {i: [] for i in order}
+    out = {i: {} for i in order}
     for c in sorted((c for c in cards if c['id'] in pick), key=lambda c: where[c['id']][pick[c['id']]][1]):
-        out[order[where[c['id']][pick[c['id']]][0]]].append(f"{c['set']}:{c['id']}")
+        k, at = where[c['id']][pick[c['id']]]
+        out[order[k]][f"{c['set']}:{c['id']}"] = at
     return out
 
 
@@ -226,6 +231,32 @@ def story_parts(c, story, errs, stats):
     return parts, out
 
 
+def in_texts(story, words, gs, errs, stats):
+    """The texts of a story made of several: (sentences of each, [[question, sentence], …] of each, what a chapter says of each)."""
+    sizes, k = [], 0
+    for x in story['tx']:
+        sizes.append(sum(len(para) for para in story['ps'][k:k + x['p']])); k += x['p']
+    lines = [s[0] for para in story['ps'] for s in para]
+    asked, about, start, char = [], [], 0, 0
+    for n, (x, size) in enumerate(zip(story['tx'], sizes), 1):
+        end, stop = start + size, char + sum(map(len, lines[start:start + size]))
+        mine = [i for i, at in words.items() if char <= at < stop]
+        asked.append([[k, q['at']] for k, q in enumerate(story['q']) if start <= q['at'] < end])
+        points = [g for g in gs if start <= g['s'] < end]
+        if len(points) != 1: errs.append(f"teks {n} ({x['t']}): {len(points)} pola, perlu satu")
+        if not asked[-1]: errs.append(f"teks {n} ({x['t']}): belum punya soal")
+        if len(x['s']) > 110 or len(re.findall(r'[.?!]', x['s'])) > 2 or not x['s'].endswith('.'): errs.append(f'teks {n}: situasi satu atau dua kalimat, paling banyak 110 huruf')
+        if not 6 <= len(mine) <= 20: errs.append(f'teks {n}: {len(mine)} kata')
+        about.append({'t': x['t'], 'ti': x['ti'], 'd': int('by' in x), 'w': len(mine), 'k': by_set(mine)})
+        start, char = end, stop
+    if [g['s'] for g in gs] != sorted(g['s'] for g in gs): errs.append('urutan pola berbeda dari urutan teks')
+    for q in story['q']:
+        size = [len(q['o'][q['a']]), *(len(o) for k, o in enumerate(q['o']) if k != q['a'])]
+        if len(size) != 4 or len(set(q['o'])) != 4: errs.append(f"soal perlu empat pilihan yang berbeda: {q['q']}")
+        stats['qn'] += 1; stats['qlong'] += size[0] > max(size[1:]); stats['qshort'] += size[0] < min(size[1:])
+    return sizes, asked, about
+
+
 def main():
     check = '--check' in sys.argv
     stories = {s['bab']: s for s in load('readings.json') if s.get('bab')}
@@ -312,8 +343,12 @@ def main():
                            'ex': [zh, words_of(toks), g['line']['tr'], keys],
                            'q': [q, [[bare(o), words_of(tokens(o, gl, report))] for o in opts]], 'x': x})
             who = speakers(story, names, c['who'], errs) if lv < 4 else {}
-            parts = story_parts(c, story, errs, stats)
-            print(f"{c['id']} {c['t']} · {story['t']} ({len(share[c['id']])} kata): {' · '.join(g['w'] for g in gs)} ({len(gs) + sum(len(g['x']) for g in gs)} soal)")
+            texts = None
+            if 'tx' in story:
+                if c['at'] or c['ask'] or c['who']: errs.append('cerita berisi beberapa teks: soal dan pembicara ditulis di ceritanya')
+                *parts, texts = in_texts(story, share[c['id']], gs, errs, stats)
+            else: parts = story_parts(c, story, errs, stats)
+            print(f"{c['id']} {c['t']} · {story['t']} ({len(share[c['id']])} kata): {' · '.join(g['w'] for g in gs)} ({len(gs) + sum(len(g['x']) for g in gs)} soal)" + (f" · kata per teks {' '.join(str(x['w']) for x in texts)}, hanzi {story['n']}" if texts else ''))
             if above: errs.append('DI ATAS LEVEL: ' + ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items()))
             if report['unknown']: errs.append('TIDAK DI KAMUS: ' + ' '.join(sorted(report['unknown'])))
             for key in ('di', 'dei', 'guo'):
@@ -326,7 +361,7 @@ def main():
             if '-v' in sys.argv:
                 for r in report['poly']: print('   ', r)
             out.append({'id': c['id'], 'lv': lv, 'n': len(out) + 1, 't': c['t'], 'can': c['can'], 'w': len(share[c['id']]), 'k': by_set(share[c['id']]), 'h': ' '.join(words[i] for i in share[c['id']]),
-                        'r': story['id'], 'rt': story['t'], 'ri': story['ti'], 'sit': c['sit'], 'who': who, **({'c': parts[0], 'cq': parts[1]} if parts else {}), 'g': gs})
+                        'r': story['id'], 'rt': story['t'], 'ri': story['ti'], 'sit': c['sit'], 'who': who, **({'c': parts[0], 'cq': parts[1]} if parts else {}), **({'tx': texts} if texts else {}), 'g': gs})
         miss = [i for i, p in points.items() if p['lv'] == lv and i not in used]
         if miss: print(f'HSK {lv}: pola yang belum dipakai:', ' '.join(miss)); problems += 1
         gone = [t for t, subs in syllabus[str(lv)].items() if all((t, x) in open_topics for x in subs)]

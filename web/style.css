@@ -414,6 +414,17 @@ a.chip { text-decoration: none; color: var(--ink); }
 .read .terms > li { content-visibility: auto; contain-intrinsic-size: 52.5px; contain-intrinsic-size: auto 52.5px; }
 .rtext .wg { white-space: nowrap; }
 .rtext .rp + .rtr { margin-top: 0; }
+/* A story made of several texts: the heading of each, and who speaks */
+.tno { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; align-items: center; margin: 26px 0 8px; }
+.rtext .tno:first-child, .thead:first-child .tno { margin-top: 4px; }
+.tno .hz { display: block; font-size: 22px; line-height: 1.35; font-weight: 700; }
+.tno small { display: block; font-family: "Noto Sans", sans-serif; font-size: 14px; line-height: 1.4; font-weight: 400; color: var(--mute); }
+.tno .cno { font-family: "Noto Sans", sans-serif; font-size: 16px; line-height: 1; }
+.tsit { margin: 0 0 14px; font-family: "Noto Sans", sans-serif; font-size: 15px; line-height: 1.5; color: var(--mute); }
+.by { margin-right: 8px; font-size: 16px; font-weight: 700; color: var(--accent); }
+.lrow .by { margin: 0; line-height: 1.3; }
+.qof { margin: 18px 0 8px; font-size: 14px; font-weight: 700; color: var(--mute); }
+.qof .hz { font-size: 16px; }
 .rtext .w { font: inherit; background: none; border: 0; padding: 0 1px; margin: 0; border-radius: 6px; cursor: pointer; color: inherit; line-height: inherit; }
 .rtext .w:hover, .rtext .w.on { background: var(--gold-bg); }
 .rtext ruby { ruby-position: over; ruby-align: center; }
@@ -659,6 +670,7 @@ details.set-row > p { margin: 0 0 14px; font-size: 14px; }
 .lrow .m { color: var(--mute); font-size: 15px; }
 .hidden-text { display: grid; grid-template-columns: repeat(auto-fill, minmax(108px, 1fr)); gap: 6px; }
 .hidden-text .pnew { margin-top: 0; }
+.hidden-text .thead { grid-column: 1 / -1; }
 .lhide { font-weight: 700; font-size: 14px; color: var(--mute); }
 .hidden-text .lrow { align-items: center; border-color: var(--line); min-height: 44px; }
 .hidden-text .lrow.now { border-color: var(--accent); }
@@ -741,6 +753,8 @@ h2.sec .btn { flex: none; align-self: center; margin: -6px 0 0 auto; padding: 6p
 .pathcard .btn { min-height: 54px; border-radius: 14px; font-size: 17px; }
 .pathcard h2 + .btn { margin-top: 14px; }
 .steps { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 18px -6px; padding: 0; }
+.steps.six { grid-template-columns: repeat(6, minmax(0, 1fr)); margin: 18px -8px; }
+.steps i b { font-style: normal; font-size: 19px; font-weight: 800; }
 .steps li { position: relative; }
 .steps li > * { display: grid; justify-items: center; gap: 7px; font-size: 13px; line-height: 1.2308; text-align: center; text-decoration: none; color: var(--mute); }
 .steps i { position: relative; width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: var(--surface-2); }
@@ -751,6 +765,9 @@ h2.sec .btn { flex: none; align-self: center; margin: -6px 0 0 auto; padding: 6p
 .steps .now i { background: var(--red); color: #fff; box-shadow: 0 0 0 4px var(--bad-bg); }
 .steps li + li::before { content: ""; position: absolute; top: 22px; right: calc(50% + 28px); left: calc(-50% + 28px); height: 4px; border-radius: 2px; background: var(--surface-2); }
 .steps .ok + li::before { background: var(--ok); }
+.steps.six li > * { font-size: 12px; }
+.steps.six i { width: 44px; height: 44px; }
+.steps.six li + li::before { top: 20px; right: calc(50% + 25px); left: calc(-50% + 25px); }
 @media (max-width: 379px) { .steps i { width: 44px; height: 44px; } .steps li + li::before { top: 20px; right: calc(50% + 25px); left: calc(-50% + 25px); } }
 /* The step to go on with sends out two rings; one finished since the last look gets its tick, and the line runs on to the next. */
 .steps .now i::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; border: 2px solid var(--accent); border-radius: 50%; opacity: 0; animation: ring 1.1s ease-out .5s 2; }
@@ -1165,8 +1182,8 @@ body.study .page.wpage { padding-bottom: calc(12px + var(--bottom)); }
 .scene p { margin: 6px 0 0; color: var(--mute); font-size: 15px; }
 .scene .can { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); color: var(--ink); }
 .psteps { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
-.psteps a { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); box-shadow: var(--shadow); color: inherit; text-decoration: none; }
-.psteps a.cur { border: 1.5px solid var(--accent); }
+.psteps > li > a { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); box-shadow: var(--shadow); color: inherit; text-decoration: none; }
+.psteps > li > a.cur { border: 1.5px solid var(--accent); }
 .psteps b { display: block; font-size: 16px; line-height: 1.3; }
 .psteps small { color: var(--mute); font-size: 13px; }
 .psteps small .hz { font-size: 14px; }
@@ -1174,6 +1191,20 @@ body.study .page.wpage { padding-bottom: calc(12px + var(--bottom)); }
 .psteps svg { width: 22px; height: 22px; }
 .psteps .st { font-size: 13px; font-weight: 700; color: var(--accent); }
 .psteps .st svg { display: block; color: var(--ok); }
+/* A chapter made of several texts: each with its words, the text itself and its grammar */
+.ptext { padding: 12px 14px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); box-shadow: var(--shadow); }
+.ptext.cur { border: 1.5px solid var(--accent); }
+.pth { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; }
+.pth b .hz { font-size: 20px; line-height: 1.35; }
+.pth div > span { display: block; font-size: 15px; line-height: 1.35; }
+.pth small { display: block; margin-top: 2px; }
+.ptext.ok .cno { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
+.ptb { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+.ptb .btn { padding: 6px; }
+.ptb .btn.on { border-color: var(--accent); color: var(--accent); }
+.psteps .ptb svg { width: 18px; height: 18px; }
+.scene.small { padding: 12px 14px; margin: 10px 0 14px; }
+.scene.small .hz { font-size: 22px; }
 .tools.more { justify-content: flex-start; gap: 8px; }
 h2.sub:not(:first-child) { margin-top: 20px; }
 
@@ -1210,6 +1241,9 @@ body.study #fb.still, .sheetout.still { border-top-color: transparent; border-ra
 .bub { transform-origin: 0 0; }
 .line.me .bub { transform-origin: 100% 0; }
 .bub b { display: block; font-size: 13px; color: var(--mute); }
+.line.more { margin-top: -8px; }
+.line.more .ava { visibility: hidden; height: 0; }
+.line.more .bub { border-radius: 16px; }
 .line.me { flex-direction: row-reverse; }
 .line.me .bub { border-radius: 16px 4px 16px 16px; }
 /* A long story: speech stands on a light ground, a new paragraph a little lower. */

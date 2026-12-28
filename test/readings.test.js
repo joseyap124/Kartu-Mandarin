@@ -97,3 +97,11 @@ test('hanzi berbacaan dua dibaca benar di tempat yang pasti', () => {
   assert.ok(seen > 100, `hanya ${seen} tempat`);
   assert.deepEqual(wrong, []);
 });
+
+test('yang ditampilkan tidak berisi tanda dari berkas sumbernya', () => {
+  const shown = (x) => (typeof x === 'string' ? [x] : x && typeof x === 'object' ? Object.values(x).flatMap(shown) : []);
+  for (const f of ['readings', 'grammar', ...[1, 2, 3, 4, 5, 6].map((lv) => `lessons-${lv}`)]) {
+    const data = JSON.parse(readFileSync(new URL(`../web/${f}.json`, import.meta.url), 'utf8'));
+    assert.deepEqual(shown(data).filter((s) => /[_{}[\]]/.test(s)), [], f);
+  }
+});

@@ -3,7 +3,7 @@
 // from the app's own word list (dict.json) and graded readings (readings.json), not from real
 // exam papers. Pure, tested in test/mock.test.js.
 
-import { isWord, sentencesOf, tilesFor, hanziOnly, orderOk } from './sentence.js';
+import { isWord, sentencesOf, textsOf, tilesFor, hanziOnly, orderOk } from './sentence.js';
 import { levelWords } from './exam.js';
 import { alike } from './answer.js';
 
@@ -85,19 +85,21 @@ export function buildMock({ words, readings, lv, rand = Math.random }) {
   // Listening texts must be short (a story chapter of 1000-1800 hanzi read in full takes several
   // minutes): texts up to LISTEN_MAX[lv] characters, or the shortest ones if too few. Reading: any.
   const hz = (p) => p.ps.flat().reduce((n, x) => n + x[0].length, 0);
-  const withQ = readings.filter((p) => p.lv === lv && p.q.length);
+  const withQ = readings.filter((p) => p.lv === lv && p.q.length).flatMap(textsOf);
+  // One or two texts of three questions, or more of them when a text has fewer.
   const pL = lv <= 2 ? 1 : 2;
   const fit = withQ.filter((p) => hz(p) <= LISTEN_MAX[lv]);
-  const listen = (fit.length >= pL ? mix(fit) : [...withQ].sort((x, y) => hz(x) - hz(y))).slice(0, pL);
+  const listen = []; let asked = 0;
+  for (const p of fit.length >= pL ? mix(fit) : [...withQ].sort((x, y) => hz(x) - hz(y))) if (asked < 3 * pL) { listen.push(p); asked += p.q.length; }
   const passages = [...listen, ...mix(withQ.filter((p) => !listen.includes(p)))];
   const qs = [];
   const passageQs = (p, sec) => p.q.map((q) => {
     const idx = mix(q.o.map((_, k) => k));
-    return { sec, type: sec === 'L' ? 'lpq' : 'rpq', pid: p.id, title: p.t, text: p.ps.map((para) => para.map((s) => s[0]).join('')).join('\n'), ps: p.ps, q: q.q, opts: idx.map((k) => q.o[k]), answer: idx.indexOf(q.a) };
+    return { sec, type: sec === 'L' ? 'lpq' : 'rpq', pid: p.id, title: p.t, text: p.ps.map((para, k) => (p.says ? `${p.says[k]}：` : '') + para.map((s) => s[0]).join('')).join('\n'), ps: p.ps, ...(p.says ? { says: p.says, voices: p.says.map((hz) => p.by[hz][1]) } : {}), q: q.q, opts: idx.map((k) => q.o[k]), answer: idx.indexOf(q.a) };
   });
 
   // ---- Mendengar ----
-  const lpq = passages.slice(0, pL).flatMap((p) => passageQs(p, 'L'));
+  const lpq = listen.flatMap((p) => passageQs(p, 'L'));
   const lw = lv <= 2 ? 5 : 0;
   const ltf = Math.round((f.L - lpq.length - lw) / 2);
   const lsm = f.L - lpq.length - lw - ltf;
@@ -112,7 +114,7 @@ export function buildMock({ words, readings, lv, rand = Math.random }) {
   qs.push(...lpq);
 
   // ---- Membaca ----
-  const rpq = passages.slice(pL).flatMap((p) => passageQs(p, 'R')).slice(0, Math.min(15, Math.round(f.R * 0.4)));
+  const rpq = passages.slice(listen.length).flatMap((p) => passageQs(p, 'R')).slice(0, Math.min(15, Math.round(f.R * 0.4)));
   const rvoc = lv <= 2 ? 5 : 0;
   const rblank = Math.round((f.R - rpq.length - rvoc) / 2);
   const rsm = f.R - rpq.length - rvoc - rblank;

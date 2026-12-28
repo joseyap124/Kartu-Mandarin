@@ -132,6 +132,9 @@
 % 2 0
 + g4-08 | 既有…也有…: … sekaligus …
 很多医院[既]有中医，[也]有西医。 | Banyak rumah sakit memiliki pengobatan Tiongkok sekaligus pengobatan Barat.
+- 既 A 又 B berarti dua sifat atau tindakan berlaku sekaligus. Artinya mirip 又 A 又 B, tetapi lebih formal.
+- 一方面 … 另一方面 … berarti “di satu sisi …, di sisi lain …”.
+= 既 + A + 又 / 也 + B; 一方面 + A，另一方面 + B
 ? Mana yang berarti “Rumah ini besar dan juga terang”? | 这个房子既大又亮。 | 这个房子不大也不亮。 | 这个房子虽然大，可是不亮。
 这里[既]能吃饭，[也]能看书。 | Di sini bisa makan, juga bisa membaca. | 不是…就是 | 越…越 | 先…再
 
@@ -162,6 +165,9 @@
 % 1 2
 + g4-33 | 差点儿: hampir saja
 安妮吃到了那个有硬币的饺子，[差点儿]把牙咬坏了。 | Ani mendapatkan pangsit yang berisi koin itu, dan hampir saja giginya patah.
+- 差点儿 berarti “hampir saja”, untuk hal yang akhirnya tidak terjadi.
+- 只好 berarti “terpaksa”, 正好 “kebetulan pas”, dan 恐怕 “khawatirnya”.
+= 差点儿 + kata kerja; 只好 + kata kerja; 恐怕 + …
 ? Mana yang berarti “Aku hampir saja jatuh”? | 我差点儿摔倒{dǎo}。 | 我又摔倒{dǎo}了。 | 我最怕摔倒{dǎo}。
 % 2
 
@@ -241,6 +247,9 @@
 % 2
 + g4-28 | 等…再说: nanti setelah …
 我觉得先长期租着，[等]我们都有了稳定的工作再说。 | Menurutku sewa jangka panjang dulu; nanti setelah kita berdua punya pekerjaan tetap, baru dipikirkan.
+- 等 di awal kalimat berarti “nanti setelah …”: tindakan kedua menunggu sampai yang pertama selesai.
+- “Ketika …” memakai 当 … 的时候, dan “seiring dengan …” memakai 随着.
+= 等 + kejadian，就 / 再 + kata kerja; 当 + kejadian + 的时候，…
 ? Mana yang berarti “Nanti setelah hujan berhenti, baru kita pergi”? | 等雨停了，我们再走。 | 雨停以前，我们就走了。 | 雨这么大，我们不走了。
 % 2
 
@@ -319,6 +328,9 @@
 % 1 0
 + g4-11 | 连自行车都骑不好: bahkan … pun
 你[连]自行车[都]骑不好。 | Naik sepeda saja kamu tidak pandai.
+- 连 … 也 / 都 … menyebut contoh yang paling ekstrem: “bahkan … pun”.
+- Bendanya berdiri di antara 连 dan 也, sebelum kata kerja.
+= 连 + A + 也 / 都 + kata kerja
 ? Mana yang berarti “Dia bahkan tidak minum air seteguk pun”? | 他连一口水都不喝。 | 他只{zhǐ}喝了一口水。 | 他想喝一口水。
 % 0 1
 
@@ -381,6 +393,9 @@
 % 0
 + g4-34 | 千万别: jangan sampai
 开慢一点儿，[千万]别超速。 | Pelan-pelan saja, jangan sampai ngebut.
+- 千万 menguatkan nasihat: 千万别 (jangan sekali-kali), 千万要 (harus benar-benar).
+- 到底 dalam pertanyaan berarti “sebenarnya”, dan 竟然 berarti “tak disangka”.
+= 千万 + 别 / 不要 / 要 + kata kerja; 到底 + pertanyaan; 竟然 + …
 ? Mana yang berarti “Jangan sekali-kali membuka pintu itu”? | 千万别打开那个门。 | 那个门怎么打不开？ | 谁{shéi}打开了那个门？
 % 2
 
@@ -599,6 +614,9 @@
 % 0 1
 + g4-07 | 不是…而是…: bukan …, melainkan …
 人在心理上最需要的，[不是]别人给你答案，[而是]有人真诚地{de}陪着你。 | Yang paling dibutuhkan manusia dalam hatinya bukan jawaban dari orang lain, melainkan seseorang yang menemani dengan tulus.
+- 不是 A，而是 B membantah A, lalu memberi yang benar.
+- Bedakan dengan 不是 A，就是 B: “kalau tidak A, ya B”. Hanya ada dua kemungkinan.
+= 不是 + A，而是 + B
 ? Mana yang berarti “Ini bukan salahmu, melainkan salahku”? | 这不是你的错，而是我的错。 | 这不是我的错，而是你的错。 | 这不是你的错，也不是我的错。
 成功靠的[不是]运气，[而是]努力。 | Keberhasilan bergantung bukan pada keberuntungan, melainkan pada usaha. | 越…越 | 虽然…但是 | 因为…所以
 
@@ -697,6 +715,9 @@
 那个地方美得[像]画[似的]。 | Tempat itu indah seperti lukisan. | 比…更 | 从…到 | 对…来说
 + g4-21 | 再也不: tidak akan … lagi
 以后我[再也不]随便删东西了。 | Mulai sekarang aku tidak akan sembarangan menghapus apa pun lagi.
+- 再也不 menegaskan “tidak akan pernah lagi”, dan 再也没 berarti “sejak itu tidak pernah lagi”: 他再也没来过.
+- 怎么也不 / 怎么也没 berarti “bagaimanapun tetap tidak”.
+= 再也 + 不 / 没 + kata kerja; 怎么也 + 不 / 没 + kata kerja
 ? Mana yang berarti “Aku tidak akan mempercayainya lagi”? | 我再也不相信他了。 | 我从来不相信他。 | 我还{hái}是很相信他。
 我[再也不]喝这么多酒了。 | Aku tidak akan minum arak sebanyak ini lagi. | 越来越 | 说不定 | 怎么也
 
@@ -722,6 +743,9 @@
 % 0 1
 + g4-14 | 不管…都…: baik … maupun …, semua …
 [不管]是中国人还{hái}是外国人，大家[都]要遵守同样的规则。 | Baik orang Tiongkok maupun orang asing, semua harus mematuhi peraturan yang sama.
+- 不管 berarti “tidak peduli, entah”. Sesudahnya ada beberapa kemungkinan: kata tanya (谁, 什么, 哪), A 还是 B, atau A 不 A.
+- Bagian kedua memakai 都 atau 也. 无论 artinya sama, tetapi lebih formal.
+= 不管 / 无论 + kata tanya，… 都 / 也 …
 ? Mana yang berarti “Hujan atau tidak, kami tetap pergi”? | 不管下不下雨，我们都去。 | 如果下雨，我们就不去。 | 因为下雨，我们不去了。
 [不管]多忙，他每天[都]给妈妈打电话。 | Sesibuk apa pun, setiap hari dia menelepon ibunya. | 虽然…却 | 只有…才 | 不但…还
 

@@ -49,3 +49,12 @@ test('two meanings that differ only in saya/aku or dia/ia are never offered toge
     assert.equal(meaningChoices(pool[1], pool).opts.length, 3, 'nor beside the right answer');
   }
 });
+
+test('a story of several texts: every sentence knows its text, and in a dialogue its speaker and voice', () => {
+  const p = READ.find((x) => x.id === 'b4-31');
+  const list = storySentences(p);
+  assert.equal(list.length, p.ps.flat().length);
+  assert.deepEqual([...new Set(list.map((s) => s.text))], [0, 1, 2, 3]);
+  assert.deepEqual([list[0].by, list[0].voice, list[1].by, list[1].voice], ['安妮', 'p', '美子', 'q']);
+  assert.ok(list.filter((s) => s.text > 1).every((s) => !s.by && !s.voice));
+});

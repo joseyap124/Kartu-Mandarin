@@ -299,38 +299,101 @@ describe('belajar per bab', { concurrency: 3 }, () => {
   });
 
   test('a long story comes in parts: each has its questions and a sentence to understand by ear, and is kept', async () => {
-    const x = chapter('hsk4-01');
+    const x = chapter('hsk5-02');
     const { page, errors } = await open();
     await stubSpeech(page);
-    await go(page, '#bab/hsk4-01');
-    await textIs(page, '.psteps', /Dengar dan baca · 3 bagian/);
+    await go(page, '#bab/hsk5-02');
+    const parts = x.ch.c.length;
+    assert.equal(parts, 4);
+    await textIs(page, '.psteps', /Dengar dan baca · 4 bagian/);
     const asks = x.ch.cq.map((l) => l.length + 1); // and the sentence to understand by ear
-    const kept = async () => { const { c, cr, cn } = (await state(page)).path['hsk4-01']; return [c, cr, cn]; };
-    await go(page, '#langkah/hsk4-01-cerita');
-    await textIs(page, 'header.top h1', /Cerita · bagian 1 dari 3/);
+    const kept = async () => { const { c, cr, cn } = (await state(page)).path['hsk5-02']; return [c, cr, cn]; };
+    await go(page, '#langkah/hsk5-02-cerita');
+    await textIs(page, 'header.top h1', /Cerita · bagian 1 dari 4/);
     let missed = '';
     let seen = await play(page, x, (s) => s.kind === 'paham' && !missed && (missed = s.ask));
     assert.deepEqual([of(seen, 'baca').length, of(seen, 'paham').length, of(seen, 'simak').length], [x.ch.c[0], asks[0] - 1, 1]);
-    await textIs(page, '.score', new RegExp(`Bagian 1 dari 3 selesai\\s+${asks[0] - 1} dari ${asks[0]} soal benar`));
+    await textIs(page, '.score', new RegExp(`Bagian 1 dari 4 selesai\\s+${asks[0] - 1} dari ${asks[0]} soal benar`));
     assert.deepEqual(await kept(), [1, asks[0] - 1, asks[0]]);
     // Closed here, the story goes on with part 2.
     await page.locator('header.top a.icon').click();
-    await textIs(page, '.psteps', /Dengar dan baca · bagian 2 dari 3/);
+    await textIs(page, '.psteps', /Dengar dan baca · bagian 2 dari 4/);
     await primary(page).click(); // Mulai: Kata baru stays the first step
     await page.waitForSelector('#sure');
-    await go(page, '#langkah/hsk4-01-cerita');
-    await textIs(page, 'header.top h1', /Cerita · bagian 2 dari 3/);
+    await go(page, '#langkah/hsk5-02-cerita');
+    await textIs(page, 'header.top h1', /Cerita · bagian 2 dari 4/);
     assert.equal(await page.locator('#tale .line').count(), 1);
     assert.equal(await page.evaluate(() => window.__said.at(-1)), x.lines[x.ch.c[0]].zh, 'the first line of part 2 is played');
     await play(page, x);
-    await page.locator('#go').click(); // Lanjut: bagian 3
-    await textIs(page, 'header.top h1', /Cerita · bagian 3 dari 3/);
-    seen = await play(page, x);
-    assert.equal(of(seen, 'baca').length, x.ch.c[2]);
+    for (let k = 2; k < parts; k++) {
+      await page.locator('#go').click(); // Lanjut: the next part
+      await textIs(page, 'header.top h1', new RegExp(`Cerita · bagian ${k + 1} dari 4`));
+      seen = await play(page, x);
+      assert.equal(of(seen, 'baca').length, x.ch.c[k]);
+    }
     const sum = asks.reduce((a, b) => a + b);
     await textIs(page, '.score', new RegExp(`Cerita selesai\\s+${sum - 1} dari ${sum} soal benar`));
     const S = await state(page);
-    assert.deepEqual([S.path['hsk4-01'].c, S.reads[x.story.id].score, S.reads[x.story.id].n], [3, sum - 1, sum]);
+    assert.deepEqual([S.path['hsk5-02'].c, S.reads[x.story.id].score, S.reads[x.story.id].n], [parts, sum - 1, sum]);
+    assert.deepEqual(errors, []);
+    await page.close();
+  });
+
+  test('a chapter of four texts: words, text, and pattern of each, every speaker with a voice, and Beranda leads on', async () => {
+    const x = chapter('hsk4-31');
+    const { page, errors } = await open();
+    await stubSpeech(page); await fakeEar(page);
+    await go(page, '#bab/hsk4-31');
+    await page.waitForSelector('.psteps');
+    assert.equal(await page.locator('.ptext').count(), 4);
+    assert.match(await page.locator('.ptext').first().innerText(), new RegExp(`${x.ch.tx[0].w} kata · pola`));
+    assert.deepEqual(await page.locator('.ptext').evaluateAll((l) => l.map((e) => [...e.querySelectorAll('.btn')].map((b) => b.textContent.trim()).join(' '))), ['Kata Dialog Pola', 'Kata Dialog Pola', 'Kata Bacaan Pola', 'Kata Bacaan Pola']);
+    await noOverflow(page);
+    await shot(page, 'bab-teks');
+    await primary(page).click(); // Mulai: the words of text 1
+    await textIs(page, 'header.top h1', /Bab 1 · Teks 1/i);
+    const words = [];
+    for (;;) {
+      words.push(...of(await play(page, x), 'baru').map((s) => s.word));
+      if (/Kata baru selesai/.test(await page.locator('.score').innerText())) break;
+      await page.locator('#go').click();
+    }
+    assert.equal(words.length, x.ch.tx[0].w, 'only the words of this text');
+    assert.ok(words.every((h) => x.story.ps.slice(0, x.story.tx[0].p).flat().map((l) => l[0]).join('').includes(h)));
+    // The dialogue: who speaks stands above the line, and is heard.
+    await page.locator('#go').click();
+    await page.waitForSelector('#tale');
+    assert.match(page.url(), /#langkah\/hsk4-31-cerita-1$/);
+    assert.match(await page.locator('.scene').innerText(), /\S/, 'where and when it takes place');
+    await page.evaluate(() => { window.__voices = []; const one = window.speechSynthesis.speak; window.speechSynthesis.speak = (u) => { window.__voices.push([u.text, u.pitch]); return one.call(window.speechSynthesis, u); }; });
+    const seen = await play(page, x);
+    assert.deepEqual([of(seen, 'baca').length, of(seen, 'paham').length, of(seen, 'simak').length], [x.ch.c[0], 2, 1]);
+    const voices = new Map(await page.evaluate(() => window.__voices));
+    const [ani, miko] = ['安妮', '美子'].map((hz) => x.lines.slice(1, x.ch.c[0]).filter((l) => l.who.hz === hz).map((l) => voices.get(l.zh)).filter((v) => v !== undefined));
+    assert.ok(ani.length && miko.length && new Set(ani).size === 1 && new Set(miko).size === 1 && ani[0] !== miko[0], `Ani ${ani} · Miko ${miko}`);
+    let S = await state(page);
+    assert.deepEqual([S.path['hsk4-31'].ca, S.path['hsk4-31'].ra, S.reads[x.story.id]], [1, 2, undefined], 'one text is not yet the whole story');
+    await page.locator('#go').click();
+    await page.waitForSelector('.gexp');
+    assert.equal(of(await play(page, x), 'tata').length, 1, 'the one pattern of this text');
+    await textIs(page, '#go', /Teks 2/);
+    // Beranda: four texts and the two steps after them; the first has its tick.
+    await go(page, '#');
+    await textIs(page, '#pathcard', /Lanjut: [^]*Teks 2/i);
+    assert.equal(await page.locator('.steps.six > li').count(), 6);
+    assert.equal(await page.locator('.steps.six .ok, .steps.six .done').count(), 1);
+    await shot(page, 'beranda-teks');
+    for (const k of [2, 3, 4]) { await go(page, `#langkah/hsk4-31-cerita-${k}`); await play(page, x); await go(page, '#bab/hsk4-31'); await page.waitForSelector('.psteps'); }
+    S = await state(page);
+    assert.deepEqual([S.reads[x.story.id].score, S.reads[x.story.id].n], [8, 8], 'all four read: the story counts as read');
+    // An address that this chapter does not have leads to its page.
+    await go(page, '#langkah/hsk4-31-kata'); await page.waitForSelector('.psteps');
+    // In Bacaan each text has its heading, and in Simak cerita the speaker stands above the sentence.
+    await go(page, `#readp/${x.story.id}`); await page.waitForSelector('.rtext');
+    assert.equal(await page.locator('.tno').count(), 4);
+    assert.ok(await page.locator('.by').count() >= 10);
+    await go(page, `#dengarp/${x.story.id}`); await page.waitForSelector('.lrow');
+    assert.equal(await page.locator('.thead').count(), 4);
     assert.deepEqual(errors, []);
     await page.close();
   });

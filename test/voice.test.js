@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { isMandarin, mandarinVoices, pickVoice } from '../web/lib/voice.js';
+import { actorVoice, isMandarin, mandarinVoices, pickVoice } from '../web/lib/voice.js';
 
 const v = (name, lang, localService = true, voiceURI = name) => ({ name, lang, localService, voiceURI });
 
@@ -48,4 +48,18 @@ test('one voice listed twice under one name is one voice (it could not be told a
   const list = [a('en-US', 'en-US'), a('zh-CN', 'zh-CN'), a('zh-CN', 'zh-Hans-CN')];
   assert.deepEqual(mandarinVoices(list, true).map((x) => [x.id, x.name, x.at, x.note]), [['zh-CN', 'Suara 1', 1, '']]);
   assert.deepEqual(mandarinVoices([v('Tingting', 'zh-CN'), v('Tingting', 'zh-Hans-CN'), v('Lili', 'zh-CN')]).map((x) => [x.name, x.at]), [['Tingting', 0], ['Lili', 2]]);
+});
+
+test('speakers of a dialogue: a man gets a man’s voice when there is one, else everybody the same voice, higher or lower', () => {
+  const [woman, man] = [{ id: 'w', name: 'Xiaoxiao', net: false }, { id: 'm', name: 'Yunxi', net: true }];
+  assert.deepEqual(actorVoice([woman, man], woman, undefined), { voice: woman, pitch: 1 });
+  assert.deepEqual(actorVoice([woman, man], woman, 'l'), { voice: man, pitch: 1 });
+  assert.equal(actorVoice([woman, man], woman, 'l', '', false).voice, woman, 'the man needs the internet');
+  assert.equal(actorVoice([woman, man], woman, 'l', 'w').voice, woman, 'the learner chose this voice');
+  const only = (kind) => actorVoice([woman], woman, kind);
+  assert.ok(['l', 'k', 'p', 'q', 'n', 'a'].every((kind) => only(kind).voice === woman));
+  assert.equal(new Set(['l', 'k', 'p', 'q', 'n', 'a'].map((kind) => only(kind).pitch)).size, 6, 'told apart by how high they are');
+  assert.ok(only('k').pitch < only('l').pitch && only('l').pitch < only('p').pitch && only('p').pitch < only('q').pitch && only('q').pitch < only('a').pitch);
+  assert.ok(actorVoice([man], man, 'p').pitch > actorVoice([man], man, 'l').pitch, 'a man’s voice chosen for everything');
+  assert.equal(actorVoice([], null, 'l').voice, null);
 });

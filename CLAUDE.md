@@ -75,6 +75,10 @@ Cerita per bab ada di `scripts/readings/bab<level>.txt` dengan id `b<level>-<nn>
 Cerita satu tingkat bersambung (tokoh yang sama). Cerita HSK 1 hanya memakai kata yang sudah diajarkan sampai babnya, selain isi glosariumnya (diuji);
 di HSK 2–6 kosakatanya boleh dari seluruh tingkat itu. Cerita bab HSK 1 sampai versi 2.0.5 (`b1-01` … `b1-19`) sekarang bacaan tambahan di `hsk1.txt`. Setelah menulis, jalankan juga
 `node scripts/check-pinyin.js <cedict.json>` (nama tokoh pun dicek; 安妮 = Ānnī).
+Glosarium bersama: baris `!` di atas `@` pertama sebuah berkas berlaku untuk setiap cerita di berkas itu yang memakai katanya.
+Cerita berisi beberapa teks (HSK 4, `tx`): `== 标题 | judul | situasi` memulai teks, `安妮：…` memulai giliran bicara, `? 3 | …` bertanya tentang kalimat ke-3 teks itu.
+Pembicara didaftarkan sekali di atas berkas (`& 安妮 = Ani | p`; suara `l` pria, `k` kakek, `p` wanita, `q` wanita lain, `n` nenek, `a` anak). Format lengkap di awal `readings.py`.
+Tanda satu suku kata sesudah kata yang lebih panjang (`各种{zhǒng}`) tidak dipakai, sedangkan bacaan utuh (`便宜{piányi}`) dipakai.
 Uji juga meminta panjang minimal cerita bab HSK 4/5/6: 580/900/1350 hanzi (target ±700/1000/1500, setara teks
 buku pelajaran). Jebakan pemotongan yang sering muncul: `有_时候`, `那天_下午` (天下 = HSK 6), `X十_分钟`,
 `才_能`, 没 → 没有, 杯/瓶/袋/箱/盒/桌 tidak ada di kamus sebagai satuan (ganti kalimat atau pakai glosarium),
@@ -123,6 +127,10 @@ lalu tinggal di rumah 姥姥 (`b5-30`, `b5-37`) dan diambil lagi di `b6-08`. Kel
 Perusahaan 山里的咖啡 berdiri Januari tahun ke-5 (`b5-43`), usaha 阿强 sendiri sejak `b5-17`. Mesin sangrai kecil yang dipatenkan ada di desa sejak
 `b6-29`; mesin tua yang dibeli bekas ada di sekolah kopi (`b6-40`, `b6-43`, lalu di museum `b6-49`). Ulang tahun Ani 15 April (`b4-14`, `b5-08`);
 orang tuanya sudah enam puluhan di `b4-17` dan `b5-01`. Bab yang mundur dalam waktu diberi tanda di kalimat pertama (今年四月…).
+Bab HSK 4 yang baru (`b4-31` … `b4-50`) berlangsung di tahun yang sama dengan cerita lamanya dan tidak boleh bertentangan dengannya: 张师傅 menjual bakpao
+di dekat stasiun, putrinya 18 tahun dan ingin menjadi dokter; proyek gelas termos untuk Indonesia di kantor Ani; Ani kadang menjadi penerjemah di rumah sakit; 高律师 berbaikan
+dengan saudaranya; 奶奶 belajar di 老年大学; Da Wen diterima pindah ke Beijing lima hari sebelum ujian Ani dan merahasiakannya (`b4-45`), lalu pulang Januari dengan kereta karena
+penerbangannya batal (`b4-46`); Ani dan 美子 berlari 21 km (`b4-47`).
 Sebelum menulis 第一次 atau 从来没有, cari dulu di bab sebelumnya apakah hal itu memang belum pernah terjadi.
 Gaya kalimat: sesudah menulis, baca ceritanya **hanya dari teks Mandarin** (terjemahan ditutup) dan ganti yang terasa seperti terjemahan. Yang
 pernah harus diganti: 咖啡后面的故事 → 背后; 一句也说不出来 → 一句话也说不出来; 认识了八年 → 认识八年了; 取血 → 抽血; 一份咖啡 → 一杯咖啡;
@@ -153,7 +161,7 @@ tulis hanya yang wajar diucapkan atau ditulis penutur asli, bukan sekadar yang b
 
 ## Belajar per bab
 
-Lima langkah per bab (Kata baru, Cerita, Tata bahasa, Kalimat, Tes bab) untuk 179 bab HSK 1–6 menurut silabus HSK 3.0. Kata diambil
+Lima langkah per bab (Kata baru, Cerita, Tata bahasa, Kalimat, Tes bab) untuk 170 bab HSK 1–6 menurut silabus HSK 3.0. Kata diambil
 dari set HSK (`k`: set → nomor kartu; `h`: hanzinya) dan ceritanya dari `readings.json`; yang ditulis khusus hanya judul, topik silabus,
 “Anda bisa …”, situasi, pembicara, dan tata bahasa yang muncul di cerita: `scripts/bab/hsk<n>.txt` (format di awal `scripts/bab.py`) → `web/lessons-<n>.json`, satu berkas per
 tingkat yang baru diambil saat tingkat itu dibuka.
@@ -162,17 +170,25 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   `npm test` dan `check-pinyin.js`. Ketiganya harus melaporkan 0 masalah. Setelah mengubah cerita, pola, atau set satu
   tingkat, `bab.py` selalu dijalankan lagi: ia dan `test/lesson.test.js` memeriksa bahwa contoh pola memang ada di cerita.
 - `share_words()` di `bab.py` membagi kata satu tingkat: setiap kata di tepat satu bab, yaitu bab yang ceritanya memakai kata itu (`$` memaksa
-  kata ke bab ini). Kata yang tidak ada di cerita mana pun dilaporkan: tulis kalimat dengan kata itu, jangan mengubah setnya.
+  kata ke bab ini). Sebuah kata boleh berada di dalam satu kata lain (店 di 书店), tidak pernah melintasi batas dua kata (科学 bukan bagian 本科|学). Kata yang
+  tidak ada di cerita mana pun dilaporkan: tulis kalimat dengan kata itu, jangan mengubah setnya.
 - `~` mencatat subtopik silabus sebuah bab (`topik.json`, dari ofou/hsk); setiap subtopik harus punya bab. Judul bab pendek dan tentang
-  topiknya. Susunan bab, judul, dan cerita jangan disalin dari buku pelajaran (juga bukan 新HSK教程).
+  topiknya. Judul, teks, contoh, penjelasan, soal, gambar, dan suara tidak pernah disalin dari buku pelajaran, dan isi buku tidak masuk ke repo ini.
+  Di HSK 4 pemilik meminta susunannya mengikuti buku yang ia pakai: 20 bab, empat teks per bab, urutan topik dan pola. Hanya susunan itu yang diikuti.
+- Bab berisi empat teks (`tx`, HSK 4): dua dialog lalu dua bacaan, masing-masing dengan kata (6–20), teks, dua soal, dan satu pola dari teks itu.
+  Langkahnya per teks: `kata-1`, `cerita-1`, `tata-1`, `kata-2` … lalu `kalimat` dan `tes` (`flowOf()`), di alamat `#langkah/hsk4-31-kata-2`.
+  Progresnya `va` `ca` `ga` `ra` untuk teks 1, `vb` … untuk teks 2 (`noted()`; hanya huruf, sebab versi lama membuang kunci lain). Beranda dan
+  daftar bab menampilkan enam perhentian (`stopsOf()`). Bacaan, Simak cerita, dan Simulasi memakai judul dan pembicara teks yang sama (`textsOf()`, `storySentences()`).
 - Id bab tidak pernah dipakai ulang untuk bab lain (progres tersimpan di `S.path[id]`). HSK 1 disusun ulang di 2.0.6: `hsk1-21` … `hsk1-40`;
   bab lama `hsk1-01` … `hsk1-19` tidak ada lagi, dan `carryOver()` menandai bab baru selesai bila semua bab lama yang memuat katanya selesai.
+  HSK 4 ditulis baru di 2.0.8: `hsk4-31` … `hsk4-50`; siapa yang sudah lulus ke-29 bab lamanya dianggap lulus semua bab baru. Cerita lamanya (`b4-01` … `b4-29`)
+  menjadi bacaan tambahan di `hsk4.txt` dengan id yang sama.
 - Pilihan salah harus pasti salah. Jebakan yang pernah muncul: 是 + kata sifat (penegasan, jadi benar), 我去北京坐火车
   (beruntun, juga benar), 的 yang membentuk frasa benda, “书在桌子上” di samping “桌子上有书” untuk arti yang sama.
 - Kalimat untuk disusun, diucapkan, dan disimak berasal dari cerita (`piecesOf()`) dan dari contoh kartu bab itu
   (`examplesOf()`: "汉字。 Pinyin. — Arti." dipotong menurut pinyinnya), kecuali contoh yang memuat kata dari bab berikutnya (`familiar()`). Kalimat cerita HSK 4–6 hanya dipakai bila barisnya satu
   kalimat, karena terjemahannya lebih bebas; memotong di koma tidak dipakai lagi (artinya bisa salah pasang).
-- Cerita panjang (HSK 4–6) tanpa pembicara dan gelembung: baris dibaca per bagian (±11 kalimat, menurut paragraf; `c` dan `cq`
+- Cerita panjang (HSK 5–6) tanpa pembicara dan gelembung: baris dibaca per bagian (±11 kalimat, menurut paragraf; `c` dan `cq`
   di berkas bab), dan setiap bagian diakhiri soal yang jawabannya ada di bagian itu (`storyPart()`, baris `*` di sumbernya).
 - Logika murni di `web/lib/lesson.js` (`test/lesson.test.js`): pembagian kata (±8 per bagian), baris cerita, kalimat yang
   layak disusun atau diucapkan, dan soal tes. `S.path['hsk2-03']` hanya berisi angka yang bertambah (`v` bagian kata; `w` dari versi sampai 2.0.5 tidak dibaca lagi karena katanya berbeda, `c` bagian
@@ -322,6 +338,8 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   mesin yang terpilih saat aplikasi dibuka. `KartuVoice.reconnect()` menyambungkannya ke mesin yang terpilih sekarang; dipanggil
   `askPhone()` setiap kali daftar suara diminta, juga saat pengguna kembali dari setelan ponsel (`resume`). Selama belum
   tersambung plugin menolak dengan kode `UNAVAILABLE`: `askPhone()` dan `speak()` menunggu, bukan menganggap suaranya tidak ada.
+- Pembicara dialog (`kind` di `speak()`, `saySentence()`, dan `data-kind` tombol kalimat): `actorVoice()` memberi pria suara pria bila perangkat punya satu dan pengguna
+  belum memilih suara; selain itu semua memakai suara yang sama, lebih tinggi atau lebih rendah (`HIGH`). Seluruh suara bergeser, jadi nadanya tetap benar.
 - AI tidak dipakai untuk suara kata: MeloTTS dan Kokoro v1.0 (Desember 2026) mengucapkan nada kata terlalu lemah untuk
   pelajar (nada terukur benar 18–52% kata, rekaman asli 77%).
 

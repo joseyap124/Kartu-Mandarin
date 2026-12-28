@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { buildMock, gradeMock, isRight, FORMAT, LISTEN_MAX } from '../web/lib/mock.js';
-import { isWord } from '../web/lib/sentence.js';
+import { isWord, textsOf } from '../web/lib/sentence.js';
 
 const dict = JSON.parse(readFileSync(new URL('../web/dict.json', import.meta.url)));
 const readings = JSON.parse(readFileSync(new URL('../web/readings.json', import.meta.url)));
@@ -17,7 +17,7 @@ for (let lv = 1; lv <= 6; lv++) {
       const m = buildMock({ words, readings, lv, rand });
       const count = (sec) => m.qs.filter((q) => q.sec === sec).length;
       assert.deepEqual([count('L'), count('R'), count('W')], [FORMAT[lv].L, FORMAT[lv].R, FORMAT[lv].W]);
-      const hz = (id) => readings.find((p) => p.id === id).ps.flat().reduce((n, x) => n + x[0].length, 0);
+      const hz = (id) => readings.flatMap(textsOf).find((p) => p.id === id).ps.flat().reduce((n, x) => n + x[0].length, 0);
       for (const id of new Set(m.qs.filter((q) => q.type === 'lpq').map((q) => q.pid))) assert.ok(hz(id) <= LISTEN_MAX[lv], `listening text ${id} is short`);
       for (const q of m.qs.filter((x) => x.s)) assert.equal((q.s.zh.match(/“/g) || []).length, (q.s.zh.match(/”/g) || []).length, `quotes paired: ${q.s.zh}`);
       const sentences = m.qs.filter((q) => q.s).map((q) => q.s.zh);
@@ -58,4 +58,20 @@ test('grading: each section is worth 100, and 60% of the total passes', () => {
   const some = m.qs.map((q, k) => (k % 2 ? all[k] : undefined));
   const g = gradeMock(m, some);
   assert.equal(g.pass, g.total >= 180);
+});
+
+test('HSK 4: a text of a chapter is asked as a passage of its own, and a dialogue says who speaks', () => {
+  const texts = readings.filter((p) => p.tx).flatMap(textsOf);
+  assert.equal(texts.length, 80);
+  for (const p of texts) {
+    assert.equal(p.q.length, 2, p.id);
+    if (p.says) { assert.equal(p.says.length, p.ps.length, p.id); assert.ok(p.says.every((hz) => p.by[hz]), p.id); }
+  }
+  let dialogues = 0;
+  for (let run = 0; run < 10; run++) for (const q of buildMock({ words, readings, lv: 4, rand }).qs.filter((x) => x.says)) {
+    dialogues++;
+    assert.deepEqual([q.voices.length, q.text.split('\n').length], [q.ps.length, q.ps.length]);
+    assert.ok(q.text.startsWith(`${q.says[0]}：`) && q.voices.every((v) => /^[lkpqna]$/.test(v)));
+  }
+  assert.ok(dialogues > 0);
 });

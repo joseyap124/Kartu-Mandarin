@@ -46,6 +46,24 @@ export function mandarinVoices(list, native = false) {
   return sorted.map(({ rank: _, ...v }) => v);
 }
 
+// Voices of browsers known by name to be a man's (Microsoft's Yunxi, Kangkang …). Android's have no names.
+const MAN = /\b(yunxi|yunyang|yunjian|yunze|yunhao|yunfeng|yunye|kangkang)\b/i;
+// How high the speakers of a dialogue sound next to the usual voice, that of a woman: l man, k older man, p woman,
+// q another woman, n older woman, a child. Tones stay as they are: the whole voice is higher or lower.
+const HIGH = { l: 0.8, k: 0.7, p: 1, q: 1.12, n: 0.9, a: 1.28 };
+/**
+ * With which voice, and how high, `kind` speaks: a man with a man's voice when there is one and the learner has not
+ * chosen a voice (`id`), else everybody with the voice `base`.
+ */
+export function actorVoice(voices, base, kind, id = '', online = true) {
+  if (!HIGH[kind]) return { voice: base, pitch: 1 };
+  const deep = kind === 'l' || kind === 'k';
+  const man = MAN.test(base?.name || '') ? base : null;
+  if (man) return { voice: man, pitch: deep ? HIGH[kind] / HIGH.l : 1.2 * HIGH[kind] };
+  const other = deep && !id ? voices.find((v) => MAN.test(v.name) && (online || !v.net)) : null;
+  return other ? { voice: other, pitch: HIGH[kind] / HIGH.l } : { voice: base, pitch: HIGH[kind] };
+}
+
 /** The voice to use: the chosen one, else (or when it needs the internet and there is none) the best that works. */
 export function pickVoice(voices, id = '', online = true) {
   const usable = voices.filter((v) => online || !v.net);

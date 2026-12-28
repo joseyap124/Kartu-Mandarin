@@ -80,7 +80,7 @@ test('a page that needs its data slides in with it, and only a long wait shows t
     const step = () => { all.push(Boolean(document.querySelector('#app .wait'))); if (document.querySelector(`#app ${sel}`) && !document.documentElement.dataset.way) ok(all); else requestAnimationFrame(step); };
     location.hash = h; requestAnimationFrame(step);
   }), [hash, ready]);
-  assert.ok(!(await film('#bab/hsk4-01', '.psteps')).includes(true), 'the data was there a moment later: nothing empty slid in');
+  assert.ok(!(await film('#bab/hsk4-31', '.psteps')).includes(true), 'the data was there a moment later: nothing empty slid in');
   ms = 900;
   assert.ok((await film('#bab/hsk5-01', '.psteps')).includes(true), 'the tap is answered even when the data takes long');
   assert.deepEqual(errors, []);

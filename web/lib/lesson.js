@@ -8,6 +8,8 @@
 //   cr, cn  a story in parts: answers right, asked        t      best score of the test, percent
 //   d       when the test was passed                      at     last time a step was finished
 // Until 2.0.5 the parts of the words were counted in `w`: those of one set, which a chapter no longer has.
+// A chapter made of several texts (ch.tx, HSK 4) is learned text by text: words, text, grammar. Each text has numbers
+// of its own then, told apart by a letter: va, ca, ga for the first one, vb … for the second, and ra, rb … answers right.
 import { cardChoices } from './answer.js';
 import { listenChoices } from './drill.js';
 import { optionsFor } from './grammar.js';
@@ -19,6 +21,13 @@ import { hanziOnly, isPerson, isWord, knowNames, tileCount } from './sentence.js
 export const STEPS = ['kata', 'cerita', 'tata', 'kalimat', 'tes'];
 /** The test of a chapter is passed from this score on, in percent. */
 export const PASS = 80;
+/** What is saved for text `k` of a chapter: noted('v', 1) is "vb". Only letters: older versions keep nothing else. */
+export const noted = (key, k) => key + 'abcdefgh'[k];
+
+/** The steps of a chapter in the order they are taken: STEPS, or those of each of its texts (kata-1, cerita-1, tata-1, kata-2 …), then kalimat and tes. */
+export const flowOf = (ch) => (ch.tx ? [...ch.tx.flatMap((_, k) => STEPS.slice(0, 3).map((s) => `${s}-${k + 1}`)), ...STEPS.slice(3)] : STEPS);
+/** "kata-2" → ['kata', 1]: the step and the number of its text, counted from 0; undefined for a step of the whole chapter. */
+export const stepAt = (name) => { const [step, n] = name.split('-'); return [step, n ? n - 1 : undefined]; };
 
 const mixed = (list, rand) => list.map((x) => [rand(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 
@@ -49,16 +58,35 @@ export function nextPart(parts, v = 0) {
   return from(v) >= 0 ? from(v) : from(0);
 }
 
+/** The cards of the words of text `k`. */
+export const textCards = (ch, k, cards) => cards.filter((c) => { const [set, n] = String(c.id).split(':'); return Boolean(ch.tx[k].k[set]?.includes(Number(n))); });
+
 /** In how many parts the story of a chapter is read. */
 export const storyParts = (ch) => (ch.c ? ch.c.length : 1);
 
 /**
- * For each of STEPS whether it is finished. `cards`: the learner's cards of its words (none as long as a set
+ * For each step of flowOf(ch) whether it is finished. `cards`: the learner's cards of its words (none as long as a set
  * of them is missing), `read`: the story's questions were answered. Words known from another mode count too.
  */
 export function stepsDone(ch, p = {}, cards = [], read = false) {
-  const words = (p.v || 0) >= partCount(cards.length || ch.w) || (cards.length > 0 && cards.every(known));
-  return [words, read || (p.c || 0) >= storyParts(ch), Boolean(p.g), Boolean(p.k), Boolean(p.d)];
+  const words = (v = 0, list, w) => v >= partCount(list.length || w) || (list.length > 0 && list.every(known));
+  const last = [Boolean(p.k), Boolean(p.d)];
+  if (!ch.tx) return [words(p.v, cards, ch.w), read || (p.c || 0) >= storyParts(ch), Boolean(p.g), ...last];
+  return [...ch.tx.flatMap((x, k) => [words(p[noted('v', k)], textCards(ch, k, cards), x.w), read || Boolean(p[noted('c', k)]), Boolean(p[noted('g', k)])]), ...last];
+}
+
+/**
+ * What is shown of a chapter where there is little room: its five steps, or its texts and the two steps after them.
+ * [{ step, n, to, done }]: `step` is one of STEPS or 'teks' (number `n`), `to` the step of flowOf(ch) to open.
+ */
+export function stopsOf(ch, done) {
+  const flow = flowOf(ch);
+  if (!ch.tx) return flow.map((step, k) => ({ step, to: step, done: done[k] }));
+  const texts = ch.tx.map((_, k) => {
+    const open = done.slice(3 * k, 3 * k + 3).indexOf(false);
+    return { step: 'teks', n: k + 1, to: flow[3 * k + Math.max(0, open)], done: open < 0 };
+  });
+  return [...texts, ...STEPS.slice(3).map((step, k) => ({ step, to: step, done: done[3 * ch.tx.length + k] }))];
 }
 
 /** The chapter to go on with: the one last worked on, or the first unfinished one after it (then any). */
@@ -77,14 +105,18 @@ export function noteStep(path, id, fields, now = Date.now()) {
   return p;
 }
 
+/** How many chapters a level had before it was written anew; those of today go on after their numbers. */
+const BEFORE = { 4: 29 };
 /**
- * HSK 1 had other chapters until 2.0.5, one for each of its sets. One of today counts as passed when all those its
- * words come from were. Returns whether that is news.
+ * HSK 1 had other chapters until 2.0.5, one for each of its sets: one of today counts as passed when all those its
+ * words come from were. HSK 4 had others until 2.0.7: whoever passed all of them has passed today's too. Returns
+ * whether that is news.
  */
 export function carryOver(list, path) {
   let news = false;
   for (const ch of list) {
-    const old = Object.keys(ch.k).map((set) => (path[set] || {}).d || 0);
+    const was = BEFORE[ch.lv] ? Array.from({ length: BEFORE[ch.lv] }, (_, k) => `hsk${ch.lv}-${String(k + 1).padStart(2, '0')}`) : Object.keys(ch.k);
+    const old = was.map((id) => (path[id] || {}).d || 0);
     if ((path[ch.id] || {}).d || !old.every(Boolean)) continue;
     path[ch.id] = { ...path[ch.id], d: Math.max(...old) };
     news = true;
@@ -143,10 +175,22 @@ function quoted(zh, words, tr) {
 /**
  * The story line by line: { zh, words, tr }. With a speaker in `who`, { name, hz }, these are only the words
  * spoken, and `lead` holds what stands before the quote when it says more than "she says". Without one the line
- * stays whole and `said` is what is spoken in it. `para` marks the start of a new paragraph.
+ * stays whole and `said` is what is spoken in it. `para` marks the start of a new paragraph. In a story made of
+ * several texts the dialogues say themselves who speaks, and with which voice; `more` marks a line that goes on
+ * after another one of the same speaker.
  */
 export function linesOf(story, who = {}) {
   knowNames(Object.entries(story.gl || {}).filter(([, v]) => /^\p{Lu}/u.test(v[0])).map(([h]) => h));
+  if (story.tx) {
+    let at = 0;
+    const by = story.tx.flatMap((x) => Array.from({ length: x.p }, (_, k) => ({ hz: x.by?.[k], para: k > 0 })));
+    return story.ps.flatMap((para) => {
+      const { hz, para: later } = by[at++];
+      if (!hz) return para.map(([zh, words, tr], k) => ({ zh, words, tr, para: later && !k, said: zh.includes('“') ? quoted(zh, words, tr) : null }));
+      const [name, voice] = story.by[hz];
+      return para.map(([zh, words, tr], k) => ({ zh, words, tr, para: false, who: { name, hz }, voice, ...(k ? { more: true } : {}) }));
+    });
+  }
   const starts = new Set();
   story.ps.reduce((k, para) => { starts.add(k); return k + para.length; }, 0);
   return story.ps.flat().map(([zh, words, tr], k) => {
@@ -190,7 +234,7 @@ export function piecesOf(lines, lv = 1) {
     const list = zh.length === tr.length && (lv < 4 || zh.length === 1) ? zh.map((words, k) => [words, tr[k]]) : lv < 4 ? [[s.words, s.tr]] : [];
     for (const [words, t] of list) {
       const text = words.map((w) => w[0]).join('');
-      if (!seen.has(text)) out.push({ zh: text, words: cap(words), tr: t, quote: Boolean(l.who || l.said), n: out.length });
+      if (!seen.has(text)) out.push({ zh: text, words: cap(words), tr: t, quote: Boolean(l.who || l.said), n: out.length, ...(l.voice ? { voice: l.voice } : {}) });
       seen.add(text);
     }
   }

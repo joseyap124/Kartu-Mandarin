@@ -19,7 +19,7 @@ import { CL_INFO, measureItems, measureQuestion, yiWith } from './lib/measure.js
 import { tradOf, toSimplified } from './lib/trad.js';
 import { cleanShared, shareKind } from './lib/share.js';
 import { audioPlan, sentencePlan, sylKeys, sameReading } from './lib/audio.js';
-import { mandarinVoices, pickVoice } from './lib/voice.js';
+import { actorVoice, mandarinVoices, pickVoice } from './lib/voice.js';
 import { hearTones, spokenTones, signalToNoise, MIN_SNR } from './lib/tone.js';
 import { storySentences, meaningChoices } from './lib/listen.js';
 import { buildQuiz, gapWords, isOrder, isShort, optionsFor, QUIZ_SIZE } from './lib/grammar.js';
@@ -28,7 +28,7 @@ import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
 import { addDays, dayOf as localDay, daysFrom, mondayOf, streakOn } from './lib/days.js';
 import { buildLevelMix, afterLevel, levelStep, shortMeaning, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
-import { STEPS, PASS as LESSON_PASS, carryOver, currentChapter, examplesOf, familiar, hearable, hearing, known, linesOf, nextPart, noteStep, partCount, partsOf, piecesOf, sentencePlan as sentenceStep, stepsDone, storyOrder, storyPart, storyParts, testPlan, wordChoices, wordPlan } from './lib/lesson.js';
+import { STEPS, PASS as LESSON_PASS, carryOver, currentChapter, examplesOf, familiar, flowOf, hearable, hearing, known, linesOf, nextPart, noteStep, noted, partCount, partsOf, piecesOf, sentencePlan as sentenceStep, stepAt, stepsDone, stopsOf, storyOrder, storyPart, storyParts, testPlan, textCards, wordChoices, wordPlan } from './lib/lesson.js';
 import { parseTemplates, recognize, strokeCheck } from './lib/hwr.js';
 import { RELEASES, newer, fromRelease, checkDue, isRelease } from './lib/update.js';
 import { greeting, hong, moodOf, praise, setMood } from './lib/hong.js';
@@ -341,7 +341,8 @@ let turn = 0;
 /** The voice is at characters `at` to `to` of what is being said (lib/follow.js lights them up). */
 const sayingWord = (at, to) => document.dispatchEvent(new CustomEvent('kartu:word', { detail: { at, to } }));
 let ranged = false; // the phone's voice has been asked to tell where it is
-async function speak(text, slow = 0) {
+/** Reads `text`; `kind` is the speaker of a dialogue (lib/voice.js). */
+async function speak(text, slow = 0, kind = '') {
   if (!text) return;
   stopFiles();
   const mine = ++turn;
@@ -349,7 +350,7 @@ async function speak(text, slow = 0) {
   const id = chosenVoice();
   if (NATIVE && Plugins.TextToSpeech) {
     const tts = Plugins.TextToSpeech;
-    const how = { text, lang: 'zh-CN', rate, pitch: 1, volume: 1, category: 'playback' };
+    const how = { text, lang: 'zh-CN', rate, pitch: actorVoice([], null, kind).pitch, volume: 1, category: 'playback' };
     const voice = id && (await deviceVoices()).find((v) => v.id === id);
     // Waits for the speech engine when it is not connected yet, unless something else is to be said by then.
     const read = async (o) => {
@@ -374,10 +375,11 @@ async function speak(text, slow = 0) {
   synth.cancel();
   const voices = webVoices(); // no await before the first speak(): an iPhone allows it only right after a tap
   // Resolves when the voice has finished, so a recording can be played right after it; false when it failed.
-  const read = (v) => new Promise((resolve) => {
+  const read = (v, pitch) => new Promise((resolve) => {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'zh-CN';
     u.rate = rate;
+    u.pitch = pitch;
     if (v) u.voice = v.raw;
     u.onboundary = (e) => { if (mine === turn && e.name !== 'sentence') sayingWord(e.charIndex, e.charIndex + (e.charLength || 1)); };
     u.onend = () => resolve(true);
@@ -385,12 +387,13 @@ async function speak(text, slow = 0) {
     synth.speak(u);
     setTimeout(() => resolve(true), 1500 + text.length * 600);
   });
-  const voice = pickVoice(voices, id, navigator.onLine !== false);
+  const online = navigator.onLine !== false;
+  const { voice, pitch } = actorVoice(voices, pickVoice(voices, id, online), kind, id, online);
   if (!voice && synth.getVoices().length) noVoice('Perangkat ini belum punya suara Mandarin. Pelafalan mungkin kurang tepat.');
-  if (!(await read(voice)) && voice?.net) await read(pickVoice(voices, '', false)); // the internet failed: a voice of the device itself
+  if (!(await read(voice, pitch)) && voice?.net) { const own = actorVoice(voices, pickVoice(voices, '', false), kind, '', false); await read(own.voice, own.pitch); } // the internet failed: a voice of the device itself
 }
-/** A listen button. With the pinyin `p`, a word is played from recordings of exactly that reading. */
-const sayBtn = (text, cls = 'icon plain', p = '') => `<button type="button" class="${cls}" data-say="${esc(text)}"${p ? ` data-py="${esc(p)}"` : ''} aria-label="Dengarkan ${esc(text)}${p ? ` (${esc(p)})` : ''}">${icon('sound')}</button>`;
+/** A listen button. With the pinyin `p`, a word is played from recordings of exactly that reading; `kind`: who says it in a dialogue. */
+const sayBtn = (text, cls = 'icon plain', p = '', kind = '') => `<button type="button" class="${cls}" data-say="${esc(text)}"${p ? ` data-py="${esc(p)}"` : ''}${kind ? ` data-kind="${kind}"` : ''} aria-label="Dengarkan ${esc(text)}${p ? ` (${esc(p)})` : ''}">${icon('sound')}</button>`;
 
 /* ---------- recorded pronunciation (see lib/audio.js and scripts/audio.js) ---------- */
 
@@ -467,9 +470,9 @@ const say = (h, p, slow = 0) => sounding({ h, p }, async () => {
 /**
  * Says a sentence. Its words `words` ([[hanzi, pinyin], ...], from the graded readings) are put
  * together from recordings when Pengaturan → Suara kalimat asks for it and every word has one;
- * otherwise, and by default, the device voice reads `zh`, which sounds more natural.
+ * otherwise, and by default, the device voice reads `zh`, which sounds more natural. `kind`: who speaks in a dialogue.
  */
-const saySentence = (zh, words, slow = 0) => sounding({ h: zh, sentence: true }, async () => {
+const saySentence = (zh, words, slow = 0, kind = '') => sounding({ h: zh, sentence: true }, async () => {
   if (S.set.sentVoice === 'rec' && words?.length) {
     const plan = sentencePlan(words, await audioIndex());
     if (plan) {
@@ -481,10 +484,19 @@ const saySentence = (zh, words, slow = 0) => sounding({ h: zh, sentence: true },
       try { await playFiles(urls, slow && slow < 1 ? 0.7 : 1, (k) => { if (word[k]) sayingWord(...word[k]); }); return; } catch (e) { /* missing or blocked: use the device voice */ }
     }
   }
-  await speak(zh, slow);
+  await speak(zh, slow, kind);
 });
+/** Reads a text aloud, paragraph by paragraph; `kinds`: who says each of them in a dialogue. */
+async function sayText(ps, kinds = []) {
+  for (const [k, para] of ps.entries()) {
+    const mine = sounds + 1;
+    await saySentence(para.map((s) => s[0]).join(''), null, 0, kinds[k]);
+    await pause(250);
+    if (mine !== sounds) return; // something else is to be heard by now
+  }
+}
 /** A listen button for a sentence with its words, so it can be said from recordings. */
-const sentBtn = (s, cls = 'icon plain') => `<button type="button" class="${cls}" data-say="${esc(s.zh)}" data-sw="${esc(JSON.stringify(s.words || []))}" aria-label="Dengarkan kalimat">${icon('sound')}</button>`;
+const sentBtn = (s, cls = 'icon plain') => `<button type="button" class="${cls}" data-say="${esc(s.zh)}" data-sw="${esc(JSON.stringify(s.words || []))}"${s.voice ? ` data-kind="${s.voice}"` : ''} aria-label="Dengarkan kalimat">${icon('sound')}</button>`;
 
 /* ---------- router ---------- */
 
@@ -718,7 +730,7 @@ app.addEventListener('click', (e) => {
   if (s) {
     e.preventDefault(); e.stopPropagation();
     pressed = s;
-    if (s.dataset.sw) { let w = null; try { w = JSON.parse(s.dataset.sw); } catch (x) { /* plain text */ } saySentence(s.dataset.say, w); } else if (s.dataset.py) say(s.dataset.say, s.dataset.py); else saySentence(s.dataset.say);
+    if (s.dataset.sw) { let w = null; try { w = JSON.parse(s.dataset.sw); } catch (x) { /* plain text */ } saySentence(s.dataset.say, w, 0, s.dataset.kind); } else if (s.dataset.py) say(s.dataset.say, s.dataset.py); else saySentence(s.dataset.say, null, 0, s.dataset.kind);
   }
 });
 
@@ -2637,6 +2649,8 @@ function ownPassage(o) {
   return { id: o.id, own: true, t: o.t, ti: '', lv: 0, gl: {}, ps, q: [], n: hanCount(o.text) };
 }
 
+/** The number of the text of story `p` that has its sentence `at`. */
+const storyText = (p, at) => storySentences(p)[at].text;
 /** A story of a chapter says which: "Bab 3: Keluarga". Its topic is shown unless its title says the same. */
 const babNo = (p) => Number(p.bt.match(/\d+/)[0]);
 const babTopic = (p) => { const t = p.bt?.replace(/^[^:]*: /, ''); return !t || t.toLowerCase() === p.ti.toLowerCase() ? '' : `${esc(t)} · `; };
@@ -2841,13 +2855,20 @@ function renderRead(p, all) {
     return [...seen.entries()];
   };
   const v = vocab();
+  // A story made of several texts: which paragraph begins one, and who says each paragraph of a dialogue.
+  const heads = new Map(); const by = []; let asked = -1;
+  p.tx?.forEach((x) => { heads.set(by.length, x); by.push(...Array.from({ length: x.p }, (_, k) => x.by?.[k] || '')); });
+  const headOf = (x) => `<h2 class="tno"><span class="cno" aria-hidden="true">${p.tx.indexOf(x) + 1}</span><span><span class="hz">${esc(zh(x.t))}</span><small>${esc(x.ti)}</small></span></h2><p class="tsit">${esc(x.s)}</p>`;
+  /** The heading above the first question about each text. */
+  const about = (q) => { const k = q.at === undefined ? -1 : storyText(p, q.at); if (k === asked) return ''; asked = k; return `<p class="qof">Teks ${k + 1} · <span class="hz">${esc(zh(p.tx[k].t))}</span></p>`; };
   const look = () => [p.id, innerWidth, S.set.readPy !== false].join(' ');
   let heights = lastRead.of === look() ? lastRead.heights : [];
   cleanup = () => { lastRead = { of: look(), heights: $$('.rtext .rp').map((el) => el.offsetHeight - 12) }; }; // without its padding
   const draw = () => {
     const tr = S.set.readTr === true;
     const room = (para, k) => { const h = heights[k] || paraHeight(para); return `contain-intrinsic-size:${h}px;contain-intrinsic-size:auto ${h}px`; };
-    const text = p.ps.map((para, k) => `<p class="rp" style="${room(para, k)}">${para.map((s) => `<span class="rs">${readWords(s[1])}</span>`).join('')}${sayBtn(para.map((s) => s[0]).join(''), 'icon plain rsay')}</p>${tr && para.some((s) => s[2]) ? `<p class="rtr">${esc(para.map((s) => s[2]).filter(Boolean).join(' '))}</p>` : ''}`).join('');
+    asked = -1;
+    const text = p.ps.map((para, k) => `${heads.has(k) ? headOf(heads.get(k)) : ''}<p class="rp" style="${room(para, k)}">${by[k] ? `<b class="by">${esc(zh(by[k]))}</b>` : ''}${para.map((s) => `<span class="rs">${readWords(s[1])}</span>`).join('')}${sayBtn(para.map((s) => s[0]).join(''), 'icon plain rsay', '', by[k] && p.by[by[k]][1])}</p>${tr && para.some((s) => s[2]) ? `<p class="rtr">${esc(para.map((s) => s[2]).filter(Boolean).join(' '))}</p>` : ''}`).join('');
     heights = [];
     const log = readLog()[p.id];
     app.innerHTML = `${top(p.t, { back: p.own ? '#read/saya' : `#read/${p.lv}`, kicker: p.own ? 'Bacaan saya' : p.bab ? `HSK ${p.lv} · ${p.bt.replace(/:.*/, '')} · ${p.ti}` : `HSK ${p.lv} · ${p.ti}` })}
@@ -2859,7 +2880,7 @@ function renderRead(p, all) {
       <article class="rtext hz" lang="zh-CN">${text}</article>
       ${v.length ? `<div class="sec"><h2>Kosakata</h2><ul class="terms">${v.map(([h, [pin, m, g]]) => `<li${rowHeight(g ? `${m} [glosarium]` : m)}><a class="wrow" href="${wordHref(h)}"><span class="h">${hz({ h, p: pin })}</span><span class="p">${py(pin)}</span><div class="m">${esc(m)}${g ? ' <span class="tag">glosarium</span>' : ''}</div></a><div class="row">${sayBtn(h, undefined, pin)}</div></li>`).join('')}</ul>
         <button type="button" class="btn wide" id="rdeck" style="margin-top:12px">${icon('cards')} Buat set kartu dari kosakata ini</button></div>` : ''}
-      ${qs.length ? `<div class="sec"><h2>Pertanyaan pemahaman</h2>${qs.map((q, k) => `<fieldset class="rq" data-k="${k}"><legend>${k + 1}. ${esc(q.q)}</legend>
+      ${qs.length ? `<div class="sec"><h2>Pertanyaan pemahaman</h2>${qs.map((q, k) => `${about(q)}<fieldset class="rq" data-k="${k}"><legend>${k + 1}. ${esc(q.q)}</legend>
         <div class="opts">${q.order.map((o) => `<button type="button" class="opt" data-o="${o}">${esc(q.o[o])}</button>`).join('')}</div></fieldset>`).join('')}
         <div id="rres" class="rres" aria-live="polite">${log ? `<p class="muted">Hasil terakhir: ${esc(log.score)} dari ${esc(log.n)} benar.</p>` : ''}</div></div>`
         : `<div class="sec"><button type="button" class="btn ${log ? '' : 'primary'} wide" id="rdone">${log ? 'Sudah ditandai selesai dibaca' : 'Tandai selesai dibaca'}</button></div>`}
@@ -3802,7 +3823,9 @@ function renderListen(p, all) {
     const body = m === 'none' ? `<span class="lhide">Kalimat ${i + 1}</span>`
       : m === 'hz' ? `<span class="sent hz" lang="zh-CN">${s.words.map(([w, p]) => (isWord([w]) ? `<span class="u" data-z="${esc(w)}">${esc(zh(w, p))}</span>` : esc(w))).join('')}</span>`
         : `${sentHtml(s.words)}${m === 'tr' && s.tr ? `<span class="m">${esc(s.tr)}</span>` : ''}`;
-    return `<li class="${i && s.para !== ss[i - 1].para ? 'pnew' : ''}"><button type="button" class="lrow${i === at && started ? ' now' : ''}" data-i="${i}" aria-label="Putar kalimat ${i + 1}">${body}</button></li>`;
+    const head = s.text !== undefined && s.text !== ss[i - 1]?.text ? p.tx[s.text] : null;
+    const by = m !== 'none' && s.by && (head || s.para !== ss[i - 1].para) ? `<b class="by">${esc(zh(s.by))}</b>` : '';
+    return `${head ? `<li class="thead"><h2 class="tno"><span class="cno" aria-hidden="true">${s.text + 1}</span><span><span class="hz">${esc(zh(head.t))}</span><small>${esc(head.ti)}</small></span></h2></li>` : ''}<li class="${i && !head && s.para !== ss[i - 1].para ? 'pnew' : ''}"><button type="button" class="lrow${i === at && started ? ' now' : ''}" data-i="${i}" aria-label="Putar kalimat ${i + 1}">${by}${body}</button></li>`;
   };
   const paint = () => {
     $('#ltrans').innerHTML = ss.map(line).join('');
@@ -3824,7 +3847,7 @@ function renderListen(p, all) {
     started = true; playing = true; at = Math.max(0, Math.min(ss.length - 1, from)); done = false;
     mark();
     for (;;) {
-      await saySentence(ss[at].zh, ss[at].words, rate());
+      await saySentence(ss[at].zh, ss[at].words, rate(), ss[at].voice);
       if (my !== run) return;
       done = true;
       if (once || S.set.listenStep || at === ss.length - 1) {
@@ -3833,7 +3856,7 @@ function renderListen(p, all) {
         mark();
         return;
       }
-      const gap = ss[at + 1].para !== ss[at].para ? 900 : 350;
+      const gap = ss[at + 1].text !== ss[at].text ? 1600 : ss[at + 1].para === ss[at].para || ss[at].by ? 350 : 900;
       await new Promise((ok) => setTimeout(ok, gap));
       if (my !== run) return;
       at++; done = false;
@@ -4288,12 +4311,12 @@ function mockView(_, raw) {
       const a = r.answers[k];
       const py = lv <= 2; // HSK 1–2 papers print pinyin over the hanzi
       const plays = r.plays[k] || 0;
-      const audio = q.audio ? `<div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play" ${plays >= MOCK_PLAYS ? 'disabled' : ''}>${icon('sound')} Putar${plays ? ` (sisa ${MOCK_PLAYS - plays})` : ''}</button></div>` : '';
+      const audio = q.audio || q.type === 'lpq' ? `<div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play" ${plays >= MOCK_PLAYS ? 'disabled' : ''}>${icon('sound')} Putar${plays ? ` (sisa ${MOCK_PLAYS - plays})` : ''}</button></div>` : '';
       let body = '';
       if (q.type === 'lw' || q.type === 'ltf' || q.type === 'lsm' || q.type === 'lpq' || q.type === 'rvoc' || q.type === 'rsm' || q.type === 'rpq' || q.type === 'rblank') {
         let prompt = '';
         if (q.type === 'ltf') prompt = `<p class="stmt">${esc(q.statement)}</p>`;
-        if (q.type === 'lpq' || q.type === 'rpq') prompt = `${q.type === 'rpq' ? `<article class="mtext hz" lang="zh-CN"><h3>${esc(q.title)}</h3>${q.ps.map((para) => `<p>${para.map((s) => hzRuby(s[1], py)).join('')}</p>`).join('')}</article>` : ''}<p class="stmt">${esc(q.q)}</p>`;
+        if (q.type === 'lpq' || q.type === 'rpq') prompt = `${q.type === 'rpq' ? `<article class="mtext hz" lang="zh-CN"><h3>${esc(q.title)}</h3>${q.ps.map((para, j) => `<p>${q.says ? `<b class="by">${esc(q.says[j])}</b>` : ''}${para.map((s) => hzRuby(s[1], py)).join('')}</p>`).join('')}</article>` : ''}<p class="stmt">${esc(q.q)}</p>`;
         if (q.type === 'rvoc') prompt = `<span class="hz big">${py ? `<ruby>${esc(q.w.h)}<rt><span>${esc(q.w.p)}</span></rt></ruby>` : esc(q.w.h)}</span>`;
         if (q.type === 'rsm' || q.type === 'rblank') prompt = `<p class="sent hz" lang="zh-CN">${hzRuby(q.s.words, py, q.type === 'rblank' ? q.gap : -1)}</p>`;
         const label = (o) => (q.type === 'lw' ? plainHz(o) : q.type === 'rblank' ? `<span class="hz">${esc(o)}</span>` : esc(o));
@@ -4333,7 +4356,7 @@ function mockView(_, raw) {
       $('#play')?.addEventListener('click', () => {
         if ((r.plays[k] || 0) >= MOCK_PLAYS) return;
         r.plays[k] = (r.plays[k] || 0) + 1; keep();
-        if (q.type === 'lw') say(q.w.h, q.w.p); else speak(q.audio);
+        if (q.type === 'lw') say(q.w.h, q.w.p); else if (q.type === 'lpq') sayText(q.ps, q.voices); else speak(q.audio);
         const b = $('#play');
         b.innerHTML = `${icon('sound')} Putar (sisa ${MOCK_PLAYS - r.plays[k]})`;
         b.disabled = r.plays[k] >= MOCK_PLAYS;
@@ -4410,8 +4433,16 @@ const PATH_TOP = 6; // the levels that have chapters: HSK 1 to this one
 const LESSONS = {}; // level → its chapters, once they were loaded
 async function loadLessons(lv) {
   const all = LESSONS[lv] || await loadOnce(`lessons-${lv}.json`);
-  if (all && !LESSONS[lv]) { LESSONS[lv] = all; if (lv === 1 && carryOver(all, pathLog())) saveQuiet(); }
+  if (all && !LESSONS[lv]) { LESSONS[lv] = all; if ((lv === 1 || lv === 4) && carryOver(all, pathLog())) saveQuiet(); }
   return all || [];
+}
+/** The name of a step of a chapter ("kata-2"), its short name on a small button, and its icon. */
+function stepName(ch, name) {
+  const [step, k] = stepAt(name);
+  const [long, ic, short] = STEP[step];
+  if (k === undefined) return { long, short, ic, full: long };
+  const own = step === 'cerita' ? ch.tx[k].d ? 'Dialog' : 'Bacaan' : long;
+  return { long: own, short: step === 'cerita' ? own : step === 'tata' ? 'Pola' : short, ic: step === 'cerita' && ch.tx[k].d ? 'bubble' : ic, full: `${own} · Teks ${k + 1}` };
 }
 const STEP = { kata: ['Kata baru', 'cards', 'Kata'], cerita: ['Cerita', 'read', 'Cerita'], tata: ['Tata bahasa', 'learn', 'Tata bahasa'], kalimat: ['Kalimat', 'mic', 'Kalimat'], tes: ['Tes bab', 'test', 'Tes'] }; // name, icon, short name
 const LESSON_FAIL = '<p class="muted">Bab ini belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>';
@@ -4421,6 +4452,7 @@ const setFrom = (src) => S.decks.find((d) => d.src === src);
 const lessonCards = (ch) => Object.entries(ch.k).flatMap(([src, ns]) => { const d = setFrom(src); return d ? ns.map((n) => { const id = `${src}:${n}`; return d.cards.find((c) => c.id === id); }).filter(Boolean) : []; });
 const lessonReady = (ch) => Object.keys(ch.k).every(setFrom);
 const lessonSteps = (ch) => stepsDone(ch, pathLog()[ch.id], lessonReady(ch) ? lessonCards(ch) : [], Boolean(readLog()[ch.r]));
+const stepDone = (ch, name) => lessonSteps(ch)[flowOf(ch).indexOf(name)];
 const lessonPassed = (ch) => Boolean(pathLog()[ch.id]?.d);
 /** The level of a chapter or of an HSK set ("hsk3-05" → 3), or 0 when this is neither. */
 const levelIn = (id) => { const lv = Number(/^hsk(\d)-\d\d$/.exec(id || '')?.[1]); return lv >= 1 && lv <= PATH_TOP ? lv : 0; };
@@ -4442,7 +4474,7 @@ function pathLevel() {
 const cardLevel = () => pathLevel() || (Object.keys(pathLog()).some(levelIn) ? 0 : babLv());
 let cardWas = null; // the chapter this card showed last, and which of its steps were finished
 /**
- * Beranda: the chapter to go on with, its five steps, and a button for the next of them. As long as the lessons of
+ * Beranda: the chapter to go on with, its five steps (or its texts and the two steps after them), and a button for the next one. As long as the lessons of
  * the level are not there it only keeps its place (`data-wait`, see fillPathCard).
  */
 function pathCard() {
@@ -4450,19 +4482,21 @@ function pathCard() {
   if (!lv) return `<section class="pathcard" id="pathcard"><div class="kick">Belajar per bab</div><h2>HSK ${PATH_TOP} selesai</h2><a class="btn wide" href="#bab/${PATH_TOP}">Semua bab</a></section>`;
   const all = LESSONS[lv];
   const ch = all && currentChapter(all, pathLog());
-  const done = ch ? lessonSteps(ch) : [];
-  const next = STEPS[done.indexOf(false)];
-  const was = ch && cardWas?.id === ch.id ? cardWas.done : done;
-  if (ch) cardWas = { id: ch.id, done };
-  const step = (k, i) => {
-    const look = `<i>${icon(done[i] ? 'check' : STEP[k][1])}</i>${STEP[k][2]}${done[i] ? '<span class="vh"> selesai</span>' : ''}`;
-    return `<li class="${done[i] ? `ok${was[i] ? '' : ' new'}` : k === next ? 'now' : ''}">${ch ? `<a href="#langkah/${ch.id}-${k}"${k === next ? ' aria-current="step"' : ''}>${look}</a>` : `<span>${look}</span>`}</li>`;
+  const steps = ch ? lessonSteps(ch) : [];
+  const next = ch && flowOf(ch)[steps.indexOf(false)];
+  const stops = ch ? stopsOf(ch, steps) : STEPS.map((step) => ({ step }));
+  const now = ch ? stops.findIndex((s) => !s.done) : -1;
+  const was = ch && cardWas?.id === ch.id ? cardWas.done : stops.map((s) => s.done);
+  if (ch) cardWas = { id: ch.id, done: stops.map((s) => s.done) };
+  const stop = (s, i) => {
+    const look = `<i>${s.done ? icon('check') : s.n ? `<b>${s.n}</b>` : icon(STEP[s.step][1])}</i>${s.n ? `Teks ${s.n}` : STEP[s.step][2]}${s.done ? '<span class="vh"> selesai</span>' : ''}`;
+    return `<li class="${s.done ? `ok${was[i] ? '' : ' new'}` : i === now ? 'now' : ''}">${ch ? `<a href="#langkah/${ch.id}-${s.to}"${i === now ? ' aria-current="step"' : ''}>${look}</a>` : `<span>${look}</span>`}</li>`;
   };
   return `<section class="pathcard" id="pathcard"${ch ? '' : ' data-wait aria-busy="true"'}>
     <div class="kick"><span>HSK ${lv}${ch ? ` · Bab ${ch.n} dari ${all.length}` : ''}</span><a href="#bab/${lv}">Semua bab</a></div>
     <h2>${ch ? esc(ch.t) : 'Belajar per bab'}</h2>
-    <ol class="steps">${STEPS.map(step).join('')}</ol>
-    ${ch ? `<a class="btn primary wide" href="#langkah/${ch.id}-${next}">${done.some(Boolean) ? 'Lanjut' : 'Mulai'}: ${STEP[next][0]}</a>` : `<a class="btn primary wide" href="#bab/${lv}">Buka bab</a>`}</section>`;
+    <ol class="steps${stops.length > 5 ? ' six' : ''}">${stops.map(stop).join('')}</ol>
+    ${ch ? `<a class="btn primary wide" href="#langkah/${ch.id}-${next}">${steps.some(Boolean) ? 'Lanjut' : 'Mulai'}: ${stepName(ch, next).full}</a>` : `<a class="btn primary wide" href="#bab/${lv}">Buka bab</a>`}</section>`;
 }
 /** Fills the card once the lessons of its level are there (of the next level too, when every chapter of one is finished). Without them it leads to the list of chapters. */
 async function fillPathCard() {
@@ -4503,14 +4537,15 @@ function pathView(all, lv) {
   const passed = all.filter(lessonPassed).length;
   const learned = all.flatMap(lessonCards).filter(known).length;
   const item = (ch) => {
-    const steps = lessonSteps(ch).map((x) => x || lessonPassed(ch));
+    const done = lessonSteps(ch).map((x) => x || lessonPassed(ch));
     const cur = ch === now;
-    const next = STEPS[steps.indexOf(false)];
+    const next = flowOf(ch)[done.indexOf(false)];
+    const steps = stopsOf(ch, done).map((s) => s.done);
     const n = steps.filter(Boolean).length;
     return `<li class="${lessonPassed(ch) ? `done${pathLog()[ch.id]?.d > listed ? ' new' : ''}` : cur ? 'cur' : ''}"><span class="cno${cur ? ' now' : ''}" aria-hidden="true">${lessonPassed(ch) ? icon('check') : ch.n}</span>
       <div class="chap"><a href="#bab/${ch.id}"${cur ? ' aria-current="step"' : ''}><b><span class="vh">Bab ${ch.n}: </span>${esc(ch.t)}</b><span class="hz" lang="zh-CN">${esc(zh(ch.rt))}</span><small> · ${ch.w} kata</small></a>
-        ${n || cur ? `<div class="dots" role="img" aria-label="${n} dari ${STEPS.length} langkah selesai">${steps.map((x, k) => `<i class="${x ? 'ok' : cur && STEPS[k] === next ? 'now' : ''}"></i>`).join('')}</div>` : ''}
-        ${cur ? `<a class="btn primary wide" href="#langkah/${ch.id}-${next}">${n ? 'Lanjutkan' : 'Mulai'}: ${STEP[next][0]}</a>` : ''}</div></li>`;
+        ${n || cur ? `<div class="dots" role="img" aria-label="${n} dari ${steps.length} langkah selesai">${steps.map((x, k) => `<i class="${x ? 'ok' : cur && k === steps.indexOf(false) ? 'now' : ''}"></i>`).join('')}</div>` : ''}
+        ${cur ? `<a class="btn primary wide" href="#langkah/${ch.id}-${next}">${done.some(Boolean) ? 'Lanjutkan' : 'Mulai'}: ${stepName(ch, next).full}</a>` : ''}</div></li>`;
   };
   app.innerHTML = `${pathTop(lv)}
     <p class="psum"><span><b>${passed} dari ${all.length} bab</b> selesai</span><span>${learned} kata dipelajari</span></p>
@@ -4538,7 +4573,8 @@ function chapterView(ch, all) {
   const cards = lessonCards(ch);
   const words = lessonReady(ch) ? cards.length : ch.w;
   const steps = lessonSteps(ch);
-  const now = lessonPassed(ch) ? '' : STEPS[steps.indexOf(false)];
+  const flow = flowOf(ch);
+  const now = lessonPassed(ch) ? '' : flow[steps.indexOf(false)];
   /** " · bagian 2 dari 4" while a step in parts is not finished. */
   const inParts = (n, ready, done) => (n > 1 && !done ? ` · ${ready ? `bagian ${Math.min(ready + 1, n)} dari ${n}` : `${n} bagian`}` : '');
   const about = {
@@ -4546,14 +4582,22 @@ function chapterView(ch, all) {
     cerita: `${storyParts(ch) > 1 ? 'Dengar dan baca' : 'Dengar, baca, lalu jawab soal'}${inParts(storyParts(ch), p.c, steps[1])}`,
     tata: `${andList(ch.g.map((g) => g.w))} dari cerita ini`,
     kalimat: 'Susun, lalu ucapkan',
-    tes: p.t ? `Nilai terbaik ${p.t}%` : 'Kata, cerita, dan tata bahasa',
+    tes: p.t ? `Nilai terbaik ${p.t}%` : ch.tx ? 'Kata, teks, dan tata bahasa' : 'Kata, cerita, dan tata bahasa',
   };
-  const go = now ? [`#langkah/${ch.id}-${now}`, `${steps.some(Boolean) ? 'Lanjutkan' : 'Mulai'}: ${STEP[now][0]}`] : afterChapter(ch, all);
+  const go = now ? [`#langkah/${ch.id}-${now}`, `${steps.some(Boolean) ? 'Lanjutkan' : 'Mulai'}: ${stepName(ch, now).full}`] : afterChapter(ch, all);
+  const row = (k) => { const i = flow.indexOf(k); return `<li><a class="${k === now ? 'cur' : ''}" href="#langkah/${ch.id}-${k}"${k === now ? ' aria-current="step"' : ''}><span class="ic">${icon(STEP[k][1])}</span>
+      <span><b>${STEP[k][0]}</b><small>${mixHz(about[k])}</small></span><span class="st">${steps[i] ? `${icon('check')}<span class="vh">Selesai</span>` : k === now ? 'Sekarang' : ''}</span></a></li>`; };
+  /** A text of the chapter with its three steps. */
+  const text = (x, k) => {
+    const three = flow.slice(3 * k, 3 * k + 3); const ok = steps.slice(3 * k, 3 * k + 3); const all3 = ok.every(Boolean);
+    return `<li class="ptext${three.includes(now) ? ' cur' : ''}${all3 ? ' ok' : ''}"><div class="pth"><span class="cno${three.includes(now) ? ' now' : ''}" aria-hidden="true">${all3 ? icon('check') : k + 1}</span>
+      <div><b><span class="vh">Teks ${k + 1}: </span><span class="hz" lang="zh-CN">${esc(zh(x.t))}</span></b><span>${esc(x.ti)}</span><small>${x.w} kata · pola ${mixHz(ch.g[k].w)}</small></div></div>
+      <div class="ptb">${three.map((name, i) => { const s = stepName(ch, name); return `<a class="btn sm${name === now ? ' on' : ''}" href="#langkah/${ch.id}-${name}" aria-label="${s.full}${ok[i] ? ', selesai' : ''}">${icon(ok[i] ? 'check' : s.ic)} ${s.short}</a>`; }).join('')}</div></li>`;
+  };
   const chip = ([mode, ic, label]) => `<a class="chip" href="#${mode}/bab-${ch.id}">${icon(ic)} ${label}</a>`;
   app.innerHTML = `${top(ch.t, { kicker: `HSK ${ch.lv} · Bab ${ch.n}`, back: `#bab/${ch.lv}` })}<div class="page">
     <section class="scene"><span class="hz" lang="zh-CN">${esc(zh(ch.rt))}</span><b>${esc(ch.ri)}</b><p>${esc(ch.sit)}</p><p class="can">Setelah bab ini, Anda bisa ${esc(ch.can)}.</p></section>
-    <ol class="psteps">${STEPS.map((k, i) => `<li><a class="${k === now ? 'cur' : ''}" href="#langkah/${ch.id}-${k}"${k === now ? ' aria-current="step"' : ''}><span class="ic">${icon(STEP[k][1])}</span>
-      <span><b>${STEP[k][0]}</b><small>${mixHz(about[k])}</small></span><span class="st">${steps[i] ? `${icon('check')}<span class="vh">Selesai</span>` : k === now ? 'Sekarang' : ''}</span></a></li>`).join('')}</ol>
+    <ol class="psteps">${ch.tx ? ch.tx.map(text).join('') + STEPS.slice(3).map(row).join('') : STEPS.map(row).join('')}</ol>
     ${go ? `<a class="btn primary wide" href="${go[0]}">${esc(go[1])}</a>` : ''}
     ${lessonReady(ch) && cards.length ? `<h2 class="sub">Latihan lain</h2><div class="tools more">${[['flash', 'cards', 'Kartu'], ['listen', 'ear', 'Dengar'], ['tones', 'tone', 'Nada'], ['write', 'pen', 'Tulis'], ['match', 'match', 'Cocokkan'], ['review', 'review', 'Ulasan']].map(chip).join('')}</div>` : ''}</div>`;
 }
@@ -4594,16 +4638,19 @@ async function openLesson(id, step) {
   return { ch, all, story, lines, pieces: piecesOf(lines, ch.lv), examples, cards, pool };
 }
 
-/** #langkah/hsk1-03-kata: one step of a chapter, played screen by screen. */
+/** #langkah/hsk1-03-kata: one step of a chapter, played screen by screen; #langkah/hsk4-31-kata-2: that of its second text. */
 function langkahView(_, raw = '') {
   const here = location.hash;
-  const [, id, step] = /^(hsk\d-\d\d)-(\w+)$/.exec(raw) || [];
+  const [, id, name = ''] = /^(hsk\d-\d\d)-([a-z]+(?:-\d)?)$/.exec(raw) || [];
+  const [step, k] = stepAt(name);
   if (!STEP[step] || !levelIn(id)) { location.replace(`#bab/${babLv()}`); return undefined; }
   app.innerHTML = `${top(STEP[step][0], { back: `#bab/${id}` })}<div class="page study"><div id="stage"><p class="muted wait">Memuat…</p></div></div>`;
   return openLesson(id, step).catch(() => null).then((x) => {
     if (location.hash !== here || !$('#stage')) return;
     if (!x) { $('#stage').innerHTML = LESSON_FAIL; return; }
-    stepTitle(x.ch, step);
+    if (!flowOf(x.ch).includes(name)) { location.replace(`#bab/${id}`); return; }
+    Object.assign(x, { name, k });
+    stepTitle(x.ch, name);
     $('#stage').classList.toggle('nopy', S.set.readPy === false && ['cerita', 'tata'].includes(step));
     $('#stage').classList.toggle('notr', S.set.babTr === false);
     RUN[step](x);
@@ -4611,8 +4658,9 @@ function langkahView(_, raw = '') {
 }
 
 /** The header of a step: the chapter, the step, and which part of it. */
-function stepTitle(ch, step, k = 0, n = 1) {
-  $('header.top h1').innerHTML = headHtml(`${STEP[step][0]}${n > 1 ? ` · bagian ${k + 1} dari ${n}` : ''}`, `Bab ${ch.n} · ${ch.t}`);
+function stepTitle(ch, name, part = 0, n = 1) {
+  const [, k] = stepAt(name);
+  $('header.top h1').innerHTML = headHtml(`${stepName(ch, name).long}${n > 1 ? ` · bagian ${part + 1} dari ${n}` : ''}`, `Bab ${ch.n} · ${k === undefined ? ch.t : `Teks ${k + 1}`}`);
 }
 /** Progress of a step: a piece for each screen, or a bar when there are many. */
 function stepHead(k, n) {
@@ -4679,11 +4727,12 @@ function endStep(x, html, [label, to], below = '') {
 }
 /** `share`: [right, asked], for the mood of Hong Hong; confetti is left to the test of the chapter. */
 const stepScore = (title, text, { num = '', share = [1, 1], pct = share[1] ? Math.min(70, (share[0] / share[1]) * 100) : 70, seal = false } = {}) => scoreHtml(num, esc(title), esc(text), pct, { mark: num === '' ? `<span class="fin">${icon('check')}</span>` : '', seal });
-/** After `step`: the next one that is not finished yet, or the page of the chapter. */
-function onward(ch, step) {
-  const open = STEPS.filter((_, k) => !lessonSteps(ch)[k]);
-  const next = open.find((k) => STEPS.indexOf(k) > STEPS.indexOf(step)) || open[0];
-  return next ? [`Lanjut: ${STEP[next][0]}`, `#langkah/${ch.id}-${next}`] : ['Ke halaman bab', `#bab/${ch.id}`];
+/** After step `name`: the next one that is not finished yet, or the page of the chapter. */
+function onward(ch, name) {
+  const flow = flowOf(ch); const done = lessonSteps(ch);
+  const open = flow.filter((_, k) => !done[k]);
+  const next = open.find((s) => flow.indexOf(s) > flow.indexOf(name)) || open[0];
+  return next ? [`Lanjut: ${stepName(ch, next).full}`, `#langkah/${ch.id}-${next}`] : ['Ke halaman bab', `#bab/${ch.id}`];
 }
 /** The end of a step, with the answers of the first try, before a question came back: "8 dari 9 soal langsung benar." */
 function firstTry(title, results, more = '') {
@@ -4694,32 +4743,51 @@ function firstTry(title, results, more = '') {
 
 const RUN = {
   kata(x) {
-    const { ch } = x;
-    if (!x.cards.length) { $('#stage').innerHTML = '<p class="muted">Kartu kata bab ini sudah dihapus. Kata HSK ada di Pustaka.</p>'; return; }
-    const parts = partsOf(storyOrder(x.cards, x.story));
-    const over = lessonSteps(ch)[0]; // learned before: all parts once more, with questions only
+    const { ch, name, k: text } = x;
+    const mine = text === undefined ? x.cards : textCards(ch, text, x.cards);
+    const key = text === undefined ? 'v' : noted('v', text);
+    if (!mine.length) { $('#stage').innerHTML = '<p class="muted">Kartu kata bab ini sudah dihapus. Kata HSK ada di Pustaka.</p>'; return; }
+    const parts = partsOf(storyOrder(mine, x.story));
+    const over = stepDone(ch, name); // learned before: all parts once more, with questions only
     const start = (k) => {
       const cards = parts[k];
       const sure = new Set(); // "Sudah tahu"
-      stepTitle(ch, 'kata', k, parts.length);
+      stepTitle(ch, name, k, parts.length);
       cards.forEach((c) => preloadSay(c.h, c.p));
       playStep({ ...x, sure }, wordPlan(cards), { again: () => true, done: (results) => {
         // From here on the words come back in Ulasan: tomorrow, or later when they were known and nothing was missed.
         const missed = new Set(results.filter((r) => r.ok === false).map((r) => r.q.c));
         cards.filter((c) => !c.reps).forEach((c) => Object.assign(c, schedule(c, sure.has(c) && !missed.has(c) ? 3 : 2)));
-        noteStep(pathLog(), ch.id, { v: over ? parts.length : k + 1 }); save();
+        noteStep(pathLog(), ch.id, { [key]: over ? parts.length : k + 1 }); save();
         const next = over ? (k + 1 < parts.length ? k + 1 : -1) : nextPart(parts, k + 1);
         endStep(x, firstTry(next < 0 ? 'Kata baru selesai' : `Bagian ${k + 1} dari ${parts.length} selesai`, results, ` ${cards.length} kata ini akan muncul lagi di Ulasan.`),
-          next < 0 ? onward(ch, 'kata') : [`Lanjut: bagian ${next + 1}`, () => start(next)]);
+          next < 0 ? onward(ch, name) : [`Lanjut: bagian ${next + 1}`, () => start(next)]);
       } });
     };
-    start(over ? 0 : Math.max(0, nextPart(parts, pathLog()[ch.id]?.v)));
+    start(over ? 0 : Math.max(0, nextPart(parts, pathLog()[ch.id]?.[key])));
+  },
+  /** One text of a chapter that has several: the text, its questions, and one sentence to understand by ear. */
+  teks(x) {
+    const { ch, story, k, name } = x;
+    const { lines, qs } = storyPart(ch, story, x.lines, k);
+    const heard = shuffle(hearable(piecesOf(lines, ch.lv)))[0];
+    playStep({ ...x, lines }, [{ t: 'baca', n: lines.length, seen: stepDone(ch, name) }, ...qs.map((q) => ({ t: 'paham', ...q })), ...(heard ? [hearing(heard, x.pieces)] : [])], { done: (results) => {
+      const right = (list) => list.filter((r) => r.ok).length;
+      const answers = results.filter((r) => r.ok !== undefined);
+      const p = noteStep(pathLog(), ch.id, { [noted('c', k)]: 1, [noted('r', k)]: right(answers.filter((r) => r.q.t === 'paham')) });
+      // All of them read: the story counts as read in Bacaan too.
+      if (ch.tx.every((_, i) => p[noted('c', i)])) readLog()[story.id] = { at: Date.now(), score: ch.tx.reduce((sum, _, i) => sum + (p[noted('r', i)] || 0), 0), n: story.q.length };
+      save();
+      const share = [right(answers), answers.length];
+      endStep(x, stepScore(`${stepName(ch, name).long} selesai`, share[0] === share[1] ? 'Semua soal tentang teks ini benar.' : `${share[0]} dari ${share[1]} soal benar. Baca lagi kapan saja.`, { share }), onward(ch, name));
+    } });
   },
   /** The story; a long one in parts, each with its questions and one sentence to understand by ear. */
   cerita(x) {
+    if (x.k !== undefined) { RUN.teks(x); return; }
     const { ch, story } = x;
     const parts = storyParts(ch);
-    const seen = lessonSteps(ch)[1]; // read before: every line at once
+    const seen = stepDone(ch, 'cerita'); // read before: every line at once
     const start = (k, right, asked) => {
       const { lines, qs } = storyPart(ch, story, x.lines, k);
       const heard = parts > 1 && shuffle(hearable(piecesOf(lines, ch.lv)))[0];
@@ -4741,11 +4809,12 @@ const RUN = {
     if (seen || !p.c) start(0, 0, 0); else start(p.c, p.cr || 0, p.cn || 0);
   },
   tata(x) {
-    const qs = x.ch.g.flatMap((g) => [{ t: 'tata', g }, ...g.x.map((ex) => ({ t: 'isi', ex }))]);
+    const points = x.k === undefined ? x.ch.g : [x.ch.g[x.k]];
+    const qs = points.flatMap((g) => [{ t: 'tata', g }, ...g.x.map((ex) => ({ t: 'isi', ex }))]);
     playStep(x, qs, { again: (q) => q.t === 'isi' && !q.tries, done: (results) => {
-      x.ch.g.forEach((g) => { gramLog()[g.p] ||= { at: Date.now() }; });
-      noteStep(pathLog(), x.ch.id, { g: 1 }); save();
-      endStep(x, firstTry('Tata bahasa selesai', results), onward(x.ch, 'tata'));
+      points.forEach((g) => { gramLog()[g.p] ||= { at: Date.now() }; });
+      noteStep(pathLog(), x.ch.id, { [x.k === undefined ? 'g' : noted('g', x.k)]: 1 }); save();
+      endStep(x, firstTry('Tata bahasa selesai', results), onward(x.ch, x.name));
     } });
   },
   kalimat(x) {
@@ -4778,12 +4847,13 @@ const RUN = {
 
 /** One line of a story: a speech bubble with who says it, or told text. */
 function lineHtml(l) {
+  const kind = l.more ? ' more' : '';
   const text = (s) => `<p class="rtext hz" lang="zh-CN">${readWords(s.words, { showPy: true, tint: true })}</p><p class="rtr">${esc(s.tr)}</p>`;
   if (!l.who) return `<div class="line told${l.para ? ' para' : ''}${l.zh.includes('“') ? ' talk' : ''}"><div>${text(l)}</div>${sentBtn(l)}</div>`;
   const { name, hz: h } = l.who;
   const face = [...h][/^[小大老]/.test(h) ? 1 : 0]; // 小月 → 月, 王老师 → 王
-  return `${l.lead ? `<div class="line told"><div>${text(l.lead)}</div></div>` : ''}<div class="line said${h === '安妮' ? ' me' : ''}"><span class="ava hz" aria-hidden="true">${esc(zh(face))}</span>
-    <div class="bub"><b>${esc(name.charAt(0).toUpperCase() + name.slice(1))}</b>${text(l)}</div>${sentBtn(l)}</div>`;
+  return `${l.lead ? `<div class="line told"><div>${text(l.lead)}</div></div>` : ''}<div class="line said${h === '安妮' ? ' me' : ''}${kind}"><span class="ava hz" aria-hidden="true">${l.more ? '' : esc(zh(face))}</span>
+    <div class="bub">${l.more ? '' : `<b>${esc(name.charAt(0).toUpperCase() + name.slice(1))}</b>`}${text(l)}</div>${sentBtn(l)}</div>`;
 }
 /** A chip that shows or hides something on the screens of a step, as the setting `key` says. */
 const lessonChip = (key, label) => `<button type="button" class="chip" data-lesson="${key}" aria-pressed="${S.set[key] !== false}">${label}</button>`;
@@ -4854,8 +4924,10 @@ const SCREEN = {
     const { lines } = x;
     let n = seen ? lines.length : 1;
     const label = () => (n < lines.length ? 'Lanjut' : 'Lanjut ke soal');
-    const speak1 = (l) => (l.lead ? saySentence(l.lead.zh + l.zh, [...l.lead.words, ...l.words]) : saySentence(l.zh, l.words));
+    const speak1 = (l) => (l.lead ? saySentence(l.lead.zh + l.zh, [...l.lead.words, ...l.words]) : saySentence(l.zh, l.words, 0, l.voice));
+    const about = x.k === undefined ? null : x.story.tx[x.k];
     $('#stage').innerHTML = `${x.head(n - 1)}<div class="tools">${lessonChip('readPy', 'Pinyin')}${lessonChip('babTr', 'Terjemahan')}</div>
+      ${about ? `<section class="scene small"><span class="hz" lang="zh-CN">${esc(zh(about.t))}</span><p>${esc(about.s)}</p></section>` : ''}
       <div class="tale" id="tale">${lines.slice(0, n).map(lineHtml).join('')}</div>
       <div id="fb" class="still"><div class="row"><button type="button" class="btn primary grow" id="cont">${label()}</button></div></div>`;
     bindLessonChips();
@@ -4876,19 +4948,19 @@ const SCREEN = {
     const order = shuffle(o.map((_, k) => k));
     askOptions(x, {
       one: true, opts: order.map((k) => esc(o[k])), a: order.indexOf(a),
-      body: `<details class="rhelp"><summary>Lihat cerita lagi</summary><div class="tale">${x.lines.map(lineHtml).join('')}</div></details><p class="ask">${esc(q)}</p>`,
+      body: `<details class="rhelp"><summary>Lihat ${x.k === undefined ? 'cerita' : 'teks'} lagi</summary><div class="tale">${x.lines.map(lineHtml).join('')}</div></details><p class="ask">${esc(q)}</p>`,
       after: (ok) => (ok ? [] : [`<span class="ans">Jawabannya: ${esc(o[a])}</span>`, at ? `<div class="tale">${lineHtml(at)}</div>` : '']),
     });
   },
   /** A grammar point: its sentence in the story, a short explanation, and one question. */
   tata({ g }, x) {
     const [text, words, tr, keys] = g.ex;
-    const who = x.ch.who[g.s]?.[0];
+    const line = x.lines[g.s]; const who = line?.who?.name;
     const order = shuffle([0, 1, 2]);
     const [zh1, words1] = g.q[1][0];
     askOptions(x, {
       one: true, opts: order.map((k) => sentHtml(g.q[1][k][1])), a: order.indexOf(0),
-      body: `<section class="from"><div class="k"><span>Dari cerita${who ? `: kata ${esc(who)}` : ''}</span>${lessonChip('readPy', 'Pinyin')}${sentBtn({ zh: text, words })}</div>
+      body: `<section class="from"><div class="k"><span>Dari ${x.k === undefined ? 'cerita' : x.ch.tx[x.k].d ? 'dialog' : 'bacaan'}${who ? `: kata ${esc(who)}` : ''}</span>${lessonChip('readPy', 'Pinyin')}${sentBtn({ zh: text, words, voice: line?.voice })}</div>
           <p class="rtext hz" lang="zh-CN">${readWords(words, { showPy: true, keys, tint: true })}</p><p class="m">${esc(tr)}</p></section>
         <div class="gexp"><h2 class="gti">${mixHz(g.w)}: ${mixHz(g.t)}</h2>${g.n.map((t) => `<p>${mixHz(t)}</p>`).join('')}<div class="gpat"><div>${mixHz(g.pat)}</div></div>
           <details class="rhelp" id="full"><summary>Penjelasan lengkap</summary><div></div></details></div>
@@ -4919,9 +4991,9 @@ const SCREEN = {
       body: `<div class="prompt"><span class="label">Dengarkan kalimat, lalu pilih artinya</span>
         <div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play">${icon('sound')} Putar</button><button type="button" class="btn" id="slow">Pelan</button></div></div>`,
       bind: () => {
-        $('#play').addEventListener('click', () => saySentence(s.zh, s.words));
-        $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5));
-        saySentence(s.zh, s.words);
+        $('#play').addEventListener('click', () => saySentence(s.zh, s.words, 0, s.voice));
+        $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5, s.voice));
+        saySentence(s.zh, s.words, 0, s.voice);
       },
       after: () => ['', sentAnswer(s)],
     });

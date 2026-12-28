@@ -28,6 +28,21 @@ export function sentencesOf(readings, lv, id = '') {
   return out;
 }
 
+/**
+ * The texts of a story as passages of their own, for a story made of several (HSK 4): { …, t, ti, ps, q, says }, where
+ * `says` tells who says each paragraph of a dialogue. Any other reading comes back as it is.
+ */
+export function textsOf(p) {
+  if (!p.tx) return [p];
+  let para = 0; let line = 0;
+  return p.tx.map((x, k) => {
+    const ps = p.ps.slice(para, para + x.p);
+    const from = line;
+    para += x.p; line += ps.flat().length;
+    return { id: `${p.id}/${k + 1}`, lv: p.lv, t: x.t, ti: x.ti, gl: p.gl, by: p.by, ps, q: p.q.filter((q) => q.at >= from && q.at < line), says: x.by };
+  });
+}
+
 // Readings are split on the HSK word list, so a word outside it comes apart (每天 → 每 天,
 // 村子 → 村 子). Ordering 每 and 天 is a puzzle about pieces of a word, not about sentence order,
 // so the drill tiles join such pieces back together. Joining never changes the text, and order is

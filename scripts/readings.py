@@ -6,12 +6,20 @@
 
 Source format (one passage per "@" block):
   @ h1-01 | 我的家 | Keluarga saya
-  ! 小明 | Xiǎo Míng | Xiaoming (nama orang)    glossary: names and the few words above the level
+  ! 小明 | Xiǎo Míng | Xiaoming (nama orang)    glossary: names and the few words above the level; above the first "@"
+                                                it serves every story of the file that uses the word
   我叫小明。 | Nama saya Xiaoming.              one sentence per line: hanzi | Indonesian
   (blank line)                                  new paragraph
   ? Pertanyaan? | *jawaban benar | salah | salah
 A word can carry its reading in braces when the dictionary has several: 长{zhǎng}.
 The story b2-03 in bab2.txt belongs to chapter hsk2-03; the chapter's number and title come from scripts/bab/hsk2.txt.
+
+A story can be made of several texts, dialogues and short passages (HSK 4), each with its own title and questions:
+  & 安妮 = Ani | p                              a speaker: hanzi, name shown, voice (l man, k older man, p woman,
+                                                q another woman, n older woman, a child: lib/voice.js); for the whole file
+  == 在操场上 | Di lapangan | Ani menunggu …     a text: title | its meaning | the situation, one or two short sentences
+  安妮：你好！ | Halo!                            a line of a dialogue; lines without a name go on with the same speaker
+  ? 3 | Pertanyaan? | *jawaban | salah | …      a question about this text, answered in its sentence 3
 
 Words are split by forward longest match on web/dict.json (as the app does); a word's pinyin comes
 from the dictionary, and pypinyin (pip install pypinyin) picks between readings when there are
@@ -102,34 +110,78 @@ def chapters(lv):
 
 
 def parse(path):
-    passages, cur, para = [], None, []
+    passages, cur, para, voices, now = [], None, [], {}, None
+    common = {}  # the glossary above the first story, for every story of the file that uses it
+
+    def turn():  # the paragraph read so far is finished
+        nonlocal para
+        if para:
+            cur['ps'].append(para)
+            if 'tx' in cur: cur['tx'][-1]['by'].append(now)
+        para = []
+
     for ln, raw in enumerate(path.read_text().splitlines(), 1):
         line = raw.strip()
         if line.startswith('#'): continue
         if line.startswith('@'):
-            if cur:
-                if para: cur['ps'].append(para)
-                passages.append(cur)
+            if cur: turn(); passages.append(cur)
             pid, t, ti = [x.strip() for x in line[1:].split('|')]
             cur, para = {'id': pid, 'lv': int(pid[1]), 't': t, 'ti': ti, 'gl': {}, 'ps': [], 'q': []}, []
             # Cerita bab: b<level>-<bab> milik bab hsk<level>-<bab>. Yang ada di hsk*.txt adalah bacaan tambahan.
             if path.name.startswith('bab'): cur['bab'] = f"hsk{pid[1:]}"
+            now = None
+        elif line.startswith('&'):
+            hz, name = [x.strip() for x in line[1:].split('=')]
+            voices[hz] = [x.strip() for x in name.split('|')]
+            if len(voices[hz]) != 2 or voices[hz][1] not in tuple('lkpqna'): raise SystemExit(f'{path.name}:{ln}: suara l, k, p, q, n, atau a: {line}')
+        elif line.startswith('=='):
+            turn(); now = None
+            t, ti, sit = [x.strip() for x in line[2:].split('|')]
+            if re.search(r'[_{}]', t): raise SystemExit(f'{path.name}:{ln}: judul ditampilkan apa adanya, tanpa _ atau {{}}: {line}')
+            cur.setdefault('tx', []).append({'t': t, 'ti': ti, 's': sit, 'by': []})
         elif not line:
-            if cur and para: cur['ps'].append(para); para = []
+            if cur and not now: turn()
         elif line.startswith('!'):
             h, p, m = [x.strip() for x in line[1:].split('|')]
-            cur['gl'][h] = [p, m]
+            (cur['gl'] if cur else common)[h] = [p, m]
         elif line.startswith('?'):
             q, *opts = [x.strip() for x in line[1:].split('|')]
+            at = {}
+            if 'tx' in cur:  # which text, and which of its sentences answers it
+                turn()
+                at = {'at': [len(cur['tx']) - 1, int(q)]}; q = opts.pop(0)
             a = next(i for i, o in enumerate(opts) if o.startswith('*'))
-            cur['q'].append({'q': q, 'o': [o.lstrip('*') for o in opts], 'a': a})
+            cur['q'].append({'q': q, 'o': [o.lstrip('*') for o in opts], 'a': a, **at})
         else:
             zh, tr = [x.strip() for x in line.split('|')]
+            who, colon, said = zh.partition('：')
+            if 'tx' in cur and colon and who in voices:
+                turn(); now, zh = who, said
             para.append([zh, tr])
-    if cur:
-        if para: cur['ps'].append(para)
-        passages.append(cur)
+    if cur: turn(); passages.append(cur)
+    for p in passages:
+        if 'tx' in p: in_texts(p, voices, path)
+        if common:
+            every = {**common, **p['gl']}
+            used = {w for t in [s[0] for para in p['ps'] for s in para] + list(p.get('by', ())) for w in segment(re.sub(r'\{[^}]*\}', '', t), every)}
+            p['gl'].update({h: v for h, v in common.items() if h in used and h not in p['gl']})
     return passages
+
+
+def in_texts(p, voices, path):
+    """The texts of a story: how many paragraphs each has, who says them, and the sentence of the story that answers each question."""
+    start = [0]  # the first sentence of each text
+    k = 0
+    for x in p['tx']:
+        x['p'] = len(x['by']); k += x['p']
+        start.append(sum(len(para) for para in p['ps'][:k]))
+        if not any(x['by']): del x['by']
+        elif not all(x['by']): raise SystemExit(f"{path.name}: {p['id']} {x['t']}: baris sebelum pembicara pertama")
+    for q in p['q']:
+        text, n = q['at']
+        q['at'] = start[text] + n - 1
+        if not start[text] <= q['at'] < start[text + 1]: raise SystemExit(f"{path.name}: {p['id']}: soal menunjuk kalimat yang tidak ada: {q['q']}")
+    p['by'] = {hz: voices[hz] for hz in dict.fromkeys(b for x in p['tx'] for b in x.get('by', ()))}
 
 
 TWICE = set('看听说问想试走坐聊拍摸摇挠尝帮等讲学开转谈读写玩找猜查')  # not 画画, 数数: verb and object
@@ -161,7 +213,9 @@ def tokens(zh, gl, report, cap=True):
         if not HAN.match(w[0]):
             out.append([w, ''.join(PUNCT.get(c, c) for c in w)]); continue
         end = start + len(w) - 1
-        if end in forced: p = forced[end]; fixed.add(len(out))
+        # A mark after a word of several characters is the reading of the whole word (便宜{piányi}); one of a single
+        # syllable (各种{zhǒng}) only says how its last character is read, which the dictionary already knows.
+        if end in forced and (len(w) == 1 or len(re.findall('[aeiouü]+', bare(forced[end]))) > 1): p = forced[end]; fixed.add(len(out))
         elif w in gl: p = gl[w][0]
         elif w in PREFER:
             p = PREFER[w]
@@ -177,7 +231,7 @@ def tokens(zh, gl, report, cap=True):
         else:
             report['unknown'].add(w); p = ''.join(ctx[start:pos])
         # A mark inside a longer word is not used: right in 长{zhǎng}大, but 地{de}点头 was cut as 地点|头 and needs a _.
-        for i in range(start, end):
+        for i in range(start, end + 1):
             if i in forced and forced[i] not in p.lower():
                 report.setdefault('tanda', []).append(f'{plain[max(0, start - 3):start]}[{w} {p}]{plain[pos:pos + 3]} ({plain[i]}{{{forced[i]}}})')
         out.append([w, p])
@@ -278,6 +332,8 @@ def main():
             if '-v' in sys.argv:
                 for x in report['poly']: print('   ', x)
             if len(ps['q']) < 2: print('   KURANG SOAL'); problems += 1
+            for hz in ps.get('by', {}):
+                if any(w not in ps['gl'] and w not in DICT for w in segment(hz, ps['gl'])): print(f'   PEMBICARA TANPA GLOSARIUM: {hz}'); problems += 1
             allp.append(ps)
     ids = [p['id'] for p in allp]
     assert len(ids) == len(set(ids)), 'id ganda'
