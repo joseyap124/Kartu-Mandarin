@@ -49,7 +49,7 @@ from grammar import above_level, answers_of, build_example, build_question, leak
 
 ROOT = Path(__file__).resolve().parent.parent
 PART = 11  # sentences of a story read in one go
-BOOK = {1, 2}  # levels whose words come in the chapter of the same number as in the owner's textbook: the first story decides
+BOOK = {1, 2, 3}  # levels whose words come in the chapter of the same number as in the owner's textbook: the first story decides
 LEAST = {1: 2, 2: 1, 3: 4, 4: 6}  # new words a text of a chapter needs at least: HSK 2 has 200 of them for 60 texts
 
 
@@ -69,10 +69,12 @@ def share_words(lv, order, stories, sets, put, errs):
     """
     LATER = 10
     key = lambda p: p.lower().replace(' ', '')
-    cards = [c for i in sorted(sets) if i.startswith(f'hsk{lv}-') for c in
-             ({**c, 'set': i} for c in json.loads((ROOT / 'web/decks' / sets[i]['file']).read_text())['cards'])]
-    twins = {}
-    for c in cards: twins.setdefault(c['h'], set()).add(key(c['p']))
+    of = lambda n: [{**c, 'set': i} for i in sorted(sets) if i.startswith(f'hsk{n}-')
+                    for c in json.loads((ROOT / 'web/decks' / sets[i]['file']).read_text())['cards']]
+    cards = of(lv)
+    twins = {}  # 还 huán of HSK 3 is not the 还 hái of HSK 1
+    for n in range(1, lv + 1):
+        for c in of(n): twins.setdefault(c['h'], set()).add(key(c['p']))
     found = []  # per story: word → where it first stands, (word, reading) → the same, and its text
     for i in order:
         at, text = {}, ''
@@ -84,11 +86,14 @@ def share_words(lv, order, stories, sets, put, errs):
         found.append((at, text))
     where = {}
     for c in cards:
-        name = (c['h'], key(c['p'])) if len(twins[c['h']]) > 1 else c['h']
+        many = len(twins[c['h']]) > 1
+        name = (c['h'], key(c['p'])) if many else c['h']
         fits = [(k, at[name]) for k, (at, _) in enumerate(found) if name in at]
         # A word that only stands inside a longer one: 店 in 书店. Never across two words: 科学 is not in 本科|学.
-        where[c['id']] = fits or [(k, min(inside)) for k, (at, _) in enumerate(found) for inside in
-                                  [[n + w.index(c['h']) for w, n in at.items() if isinstance(w, str) and c['h'] in w]] if inside]
+        # 为 wéi rather in 成为 than in 因为: with the same reading if there is one.
+        inside = lambda ok: [(k, min(at[w] + w[0].index(c['h']) for w in ws)) for k, (at, _) in enumerate(found) for ws in
+                             [[w for w in at if isinstance(w, tuple) and c['h'] in w[0] and ok(w[1])]] if ws]
+        where[c['id']] = fits or (many and inside(lambda p: key(c['p']) in p)) or inside(lambda p: True)
     pick, load = {}, [0] * len(order)
     for c in cards:
         forced = [k for k, i in enumerate(order) if c['h'] in put.get(i, ())]

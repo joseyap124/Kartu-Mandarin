@@ -70,6 +70,7 @@ test('kata: setiap kata HSK diajarkan di tepat satu bab tingkatnya, dan muncul d
 const BOOK = {
   1: [12, 15, 20, 35, 22, 20, 24, 17, 19, 21, 22, 21, 15, 25, 12],
   2: [11, 16, 15, 16, 20, 12, 15, 16, 13, 13, 13, 10, 10, 10, 10],
+  3: [28, 28, 30, 26, 29, 30, 32, 26, 26, 31, 29, 28, 30, 26, 26, 20, 30, 25],
 };
 
 test('kata baru tiap bab tetap sama banyak dengan pelajaran yang sama di buku pemilik', () => {
