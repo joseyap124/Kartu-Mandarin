@@ -186,7 +186,9 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   Di HSK 1–4 pemilik meminta susunannya mengikuti buku yang ia pakai: jumlah bab (15, 15, 18, 20), jumlah teks per bab, urutan topik dan pola. Hanya susunan itu yang diikuti; tokoh dan alur
   bukunya juga tidak ditiru. Judul yang kebetulan sama dengan judul pelajaran di buku diganti, kecuali ungkapan sehari-hari (你好！).
   Di HSK 1–4 kata baru tiap bab juga sama dengan kata baru pelajaran yang sama di buku itu (permintaan pemilik), 10 sampai 60 kata per bab; jumlahnya diuji di `test/lesson.test.js`.
-  Kata set yang tidak ada di daftar kata bukunya (5 di HSK 2, 47 di HSK 3, 297 di HSK 4) ditempatkan sendiri di bab yang memakainya.
+  Kata set yang tidak ada di daftar kata di belakang bukunya tetap mengikuti buku itu sejauh tercetak: 5 kata HSK 2 menurut halaman buku pelajaran, 47 kata HSK 3 menurut
+  tabel kata tiap pelajaran di buku latihannya, dan di HSK 4 其次 (bab 14), 眼镜 dan 打印机 (18), 京剧 (19), 安检 (20). Sisanya, 292 kata HSK 4, belum punya acuan
+  (buku latihan HSK 4 belum diterima) dan ditempatkan sendiri di bab yang memakainya.
   Tingkat itu tercantum di `BOOK` (`scripts/bab.py`): di sana sebuah kata selalu milik cerita pertama yang memuatnya, jadi satu kata yang terselip terlalu awal di sebuah dialog memindahkan kata itu ke bab lain dan tesnya gagal.
   Bila teks `bab1.txt` … `bab4.txt` diubah, setiap kata harus tetap di babnya: jangan memakai kata dari bab sesudahnya, dan jangan menghapus satu-satunya pemakaian sebuah kata baru di babnya.
 - Bab berisi beberapa teks (`tx`, HSK 1–4), masing-masing dengan kata, teks, soal, dan satu pola dari teks itu: tiga dialog di HSK 1, tiga dialog dan satu bacaan di HSK 2 dan 3, dua dialog dan

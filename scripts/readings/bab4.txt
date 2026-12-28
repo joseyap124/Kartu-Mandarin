@@ -555,13 +555,13 @@
 == 书上的北京，门口的北京 | Beijing di buku, Beijing di depan pintu | Kantor Ani meminta karyawan asing menulis tentang kota tempat mereka tinggal. Ini tulisan Ani.
 北京是中国的首都，也是一座有三千多年历史的城市。 | Beijing adalah ibu kota Tiongkok, sekaligus kota dengan sejarah lebih dari tiga ribu tahun.
 第一次来的人，往往先去参观最有名的景点，比如故宫和长城。 | Orang yang baru pertama kali datang biasanya mengunjungi tempat wisata paling terkenal dulu, misalnya Kota Terlarang dan Tembok Besar.
-住久了的人，更喜欢早上去公园，听老人唱几句京剧。 | Orang yang sudah lama tinggal lebih suka ke taman pada pagi hari, mendengarkan orang tua menyanyikan beberapa bait opera Beijing.
+住久了的人，更喜欢早上去公园，听老人唱几句老歌。 | Orang yang sudah lama tinggal lebih suka ke taman pada pagi hari, mendengarkan orang tua menyanyikan beberapa bait lagu lama.
 在市区，高楼与老胡同之间，常常只{zhǐ}有一条街的距离。 | Di pusat kota, jarak antara gedung tinggi dan gang tua sering hanya satu jalan.
 跟南方的城市相比，北京的冬天十分寒冷，春天又很短。 | Dibandingkan kota-kota di selatan, musim dingin Beijing sangat dingin, dan musim seminya pendek.
 可是一到秋天，天特别蓝，云特别高，你会觉得等多久都值得。 | Tetapi begitu musim gugur tiba, langit sangat biru, awan sangat tinggi, dan kamu akan merasa menunggu selama apa pun sepadan.
 市区车多，交通不太方便，因此很多_人上班下班都乘坐地铁或者骑车。 | Di pusat kota mobilnya banyak dan lalu lintas kurang lancar, karena itu banyak orang berangkat dan pulang kerja naik kereta bawah tanah atau sepeda.
 书上的北京是首都，我的北京是家门口的那条街。 | Beijing di buku adalah ibu kota, sedangkan Beijing-ku adalah jalan di depan rumah.
-? 3 | Apa yang disukai orang yang sudah lama tinggal di Beijing? | *Mendengar opera di taman pagi hari | Mengunjungi Tembok Besar | Berbelanja di mal | Makan malam bersama teman di gang tua
+? 3 | Apa yang disukai orang yang sudah lama tinggal di Beijing? | *Mendengar lagu lama di taman | Mengunjungi Tembok Besar | Berbelanja di mal | Makan malam bersama teman di gang tua
 ? 6 | Kapan Beijing paling indah menurut Ani? | *Musim gugur | Musim semi | Musim panas | Musim dingin
 
 == 那天没人看手机 | Hari itu tidak ada yang melihat ponsel | Hari Sabtu, Ani, Miko, dan Xiao Li akhirnya berangkat ke pegunungan.
@@ -975,12 +975,12 @@
 有人写道：“我是来看打折的，竟然看哭了。” | Ada yang menulis, "Aku datang untuk melihat diskon, ternyata malah menangis."
 一个星期以后，公司的收入增长了百分之四十。 | Seminggu kemudian pendapatan perusahaan naik empat puluh persen.
 经理非常高兴，给安妮发了奖金。 | Manajer senang sekali dan memberi Ani bonus.
-安妮用这些钱买了一副好眼镜，寄给了那位老工人。 | Dengan uang itu Ani membeli kacamata yang bagus dan mengirimkannya kepada pekerja tua itu.
-原来，她在视频里发现，他总是把杯子拿得很近才_能看清楚。 | Rupanya di video itu dia melihat bahwa pekerja tua itu harus mendekatkan gelas supaya bisa melihatnya dengan jelas.
+安妮用这些钱买了一个又大又亮的灯，寄给了那位老工人。 | Dengan uang itu Ani membeli lampu yang besar dan terang dan mengirimkannya kepada pekerja tua itu.
+原来，她在视频里发现，老工人那儿的灯不够亮，他总是把杯子拿得很近才_能看清楚。 | Rupanya di video itu dia melihat bahwa lampu di tempat kerja orang itu kurang terang, sehingga dia harus mendekatkan gelas supaya bisa melihatnya dengan jelas.
 老工人回信说：“谢谢你，姑娘，现在最小的问题我也看得{de}见了！ | Pekerja tua itu membalas suratnya, “Terima kasih, Nak. Sekarang masalah sekecil apa pun kelihatan olehku!
 我给你寄了二两茶叶，是我们老家最好的。” | Kukirimi kamu seratus gram teh, yang terbaik dari kampung halaman kami.”
 ? 5 | Apa yang terjadi seminggu kemudian? | *Pendapatan perusahaan naik. | Videonya dihapus. | Harga gelasnya turun. | Ani berhenti bekerja.
-? 8 | Mengapa Ani mengirim kacamata? | *Penglihatan pekerja itu kurang jelas. | Pekerja itu memintanya. | Manajer menyuruhnya. | Kacamata Ani tidak terpakai.
+? 8 | Mengapa Ani mengirim lampu? | *Lampu di sana kurang terang. | Pekerja itu memintanya. | Manajer menyuruhnya. | Lampu itu tidak terpakai lagi.
 == 什么是便宜 | Apa itu murah | Setelah melihat begitu banyak iklan diskon, Ani bertanya kepada teman-temannya apa arti murah bagi mereka.
 对于“便宜”这两个字，每个_人的理解都不一样。 | Tentang kata "murah", pemahaman setiap orang berbeda.
 美子觉得，降价的商品就_是便宜的，所以她家里有九双没穿_过{guo}的袜子和四件外套。 | Menurut Miko, barang yang harganya turun itulah yang murah, karena itu di rumahnya ada sembilan pasang kaus kaki dan empat jaket yang belum pernah dipakai.
@@ -1069,7 +1069,7 @@
 大文：安妮，坏消息，我的飞机取消了！ | Ani, kabar buruk, penerbanganku dibatalkan!
 安妮：怎么回事？ | Kenapa?
 大文：北京的风太大，飞机无法降落。 | Angin di Beijing terlalu kencang, pesawat tidak bisa mendarat.
-我都过{guò}了安检了，现在又得{děi}出来。 | Aku sudah melewati pemeriksaan keamanan, sekarang harus keluar lagi.
+我在机场等了两个小时，现在才通知我们！ | Aku sudah menunggu dua jam di bandara, baru sekarang kami diberi tahu!
 安妮：那下一班呢？ | Kalau yang berikutnya?
 大文：也推迟了，目前还不知道几点飞，可能要等到明天早晨。 | Ditunda juga. Sekarang belum tahu jam berapa berangkatnya, mungkin harus menunggu sampai besok pagi.
 安妮：住旅馆多麻烦！你坐火车吧，火车不怕风！ | Repot kalau harus menginap! Naik kereta saja, kereta tidak takut angin!
@@ -1201,7 +1201,7 @@
 安妮：差点儿就猜对了。 | Hampir benar.
 这是一台打印机。 | Ini printer.
 小月：打印机？我们学校也有，可是没有这么大。 | Printer? Di sekolahku juga ada, tetapi tidak sebesar ini.
-安妮：它打印的不是纸，是东西，比如杯子、皮鞋，甚至房子。 | Yang dicetaknya bukan kertas, melainkan benda, misalnya gelas, sepatu, bahkan rumah.
+安妮：它打印的不是纸，是东西，比如杯子、眼镜，甚至房子。 | Yang dicetaknya bukan kertas, melainkan benda, misalnya gelas, kacamata, bahkan rumah.
 小月：房子也能打印？ | Rumah juga bisa dicetak?
 安妮：你看，门口的小房子就_是它做出来的，费用只{zhǐ}要五千块。 | Lihat, rumah kecil di dekat pintu itu buatannya, biayanya cuma lima ribu yuan.
 小月：那它能打印蛋糕吗？ | Kalau begitu, bisa mencetak kue?
@@ -1340,7 +1340,7 @@
 安妮：你还写日记？快给我看看！ | Kamu menulis buku harian juga? Cepat tunjukkan!
 大文：现在不行，到了海边再给你看。 | Sekarang tidak bisa, nanti kutunjukkan kalau sudah di pantai.
 安妮：那快睡吧！ | Kalau begitu cepat tidur!
-明天的航班七点登机，我们还得{děi}转机呢。 | Penerbangan besok naik pesawatnya jam tujuh, kita masih harus transit.
+明天的航班七点登机，过{guò}安检得{děi}排队，路上还要转机呢。 | Penerbangan besok naik pesawatnya jam tujuh, pemeriksaan keamanannya antre, dan di perjalanan kita masih harus transit.
 ? 2 | Mengapa Ani membawa sepuluh buku? | *Tugas dari profesornya | Mau memberikannya kepada adiknya | Mau menjualnya di Jakarta | Titipan dari Miko
 ? 12 | Kapan Da Wen akan menunjukkan buku hariannya? | *Saat sampai di pantai | Malam itu juga | Di dalam pesawat | Sesudah pulang ke Beijing
 == 一百年的饭馆 | Kedai berusia seratus tahun | Siang hari di Jakarta, mereka berjalan di jalan tua itu dan masuk ke sebuah kedai mi.

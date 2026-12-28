@@ -88,7 +88,7 @@ $ 员
 % 0
 王老师对我[挺]好的。 | Guru Wang cukup baik kepadaku. | 太 | 最 | 真
 + g3-06 | 得很: … sekali
-洗澡方便[得{de}很]！ | Mandi gampang sekali!
+每天都有热水，方便[得{de}很]！ | Setiap hari ada air panas, praktis sekali!
 - 得很 di belakang kata sifat berarti “sekali”: 冷得很, 好得很.
 - Jangan tambahkan 很 atau 非常 di depannya.
 = Kata sifat + 得很
@@ -396,6 +396,7 @@ $ 会
 
 @ hsk3-42 | Cuaca dan musim
 ~ 自然: 气候、季节、动植物
+$ 园
 ^ membicarakan cuaca, membandingkan musim, dan memberi saran pakaian
 > Ani dikirim ke Shanghai untuk rapat. Da Wen menunggunya, dan cuaca di sana cepat berubah.
 + g3-19 | 或者…或者…: bisa …, bisa …
@@ -407,11 +408,11 @@ $ 会
 早上我[或者]喝茶，[或者]喝牛奶。 | Pagi-pagi saya minum teh atau susu. | 因为…所以 | 虽然…但是 | 从…到
 + g3-05 | 笑起来: mulai …
 你怎么[笑起来]了？ | Kenapa kamu tertawa?
-- 起来 di belakang kata kerja berarti “mulai” dan berlanjut: 笑起来, 唱起来, 哭起来.
+- 起来 di belakang kata kerja berarti “mulai” dan berlanjut: 笑起来, 唱起来.
 = Kata kerja + 起来 + (了)
 ? Mana yang berarti “Semua orang mulai bernyanyi”? | 大家唱起来了。 | 大家唱完了。 | 大家唱得{de}很好。
 % 1
-听了这件事，妈妈[哭起来]了。 | Mendengar hal itu, Ibu mulai menangis. | 拿走 | 听懂 | 写完
+听到音乐，大家都[唱起来]了。 | Mendengar musik itu, semua mulai bernyanyi. | 拿走 | 听懂 | 写完
 + g3-40 | 不冷不热: pas di tengah
 现在[不冷不热]，真舒服。 | Sekarang tidak dingin, tidak panas, nyaman sekali.
 - 不 A 不 B dengan dua kata sifat yang berlawanan berarti pas di tengah: 不胖不瘦.
@@ -432,6 +433,7 @@ $ 会
 ~ 社区: 居住情况
 ~ 交往: 礼貌行为、意愿感受
 ~ 风俗传统: 地区差异
+$ 子
 ^ berkenalan dengan tetangga, bertamu, dan membandingkan kebiasaan
 > Rumah di sebelah Ani mendapat penghuni baru: seorang guru dan suaminya yang pelukis.
 + g3-11 | …的话: kalau
@@ -489,7 +491,7 @@ $ 会
 急[什么]？今天才星期二。 | Buat apa buru-buru? Ini baru Selasa.
 - Kata kerja atau kata sifat + 什么 berarti “buat apa …, tidak perlu …”.
 = Kata kerja / kata sifat + 什么！
-? Mana yang berarti “Buat apa menangis!” | 哭什么！ | 谁哭了？ | 怎么哭？
+? Mana yang berarti “Buat apa tertawa!” | 笑什么！ | 谁笑了？ | 怎么笑？
 % 1
 怕[什么]，有我呢！ | Takut apa, kan ada aku! | 怎样 | 哪儿 | 多少
 + g3-05 | 写下: hasilnya tertinggal
@@ -539,14 +541,13 @@ $ 会
 @ hsk3-46 | Hewan dan lingkungan
 ~ 自然: 动植物
 ~ 环境: 环境状况、环境保护
-$ 园
 ^ menanyakan kebiasaan hewan dan menceritakan yang dilihat
 > Panda sudah bangun sebelum wisatawan, jadi Ani dan Miko juga harus bangun pagi.
 + g3-18 | 一会儿…一会儿…: sebentar …, sebentar …
 它[一会儿]吃，[一会儿]睡，真舒服！ | Sebentar makan, sebentar tidur, enak sekali hidupnya!
 - 一会儿 A 一会儿 B berarti dua hal yang silih berganti dengan cepat.
 = 一会儿 + A，一会儿 + B
-? Mana yang berarti “Dia sebentar menangis, sebentar tertawa”? | 他一会儿哭，一会儿笑。 | 他哭了一会儿就笑了。 | 他哭一会儿，笑一会儿吧。
+? Mana yang berarti “Dia sebentar membaca buku, sebentar melihat ponsel”? | 他一会儿看书，一会儿看手机。 | 他看了一会儿书就看手机了。 | 他看一会儿书，再看手机吧。
 % 2
 这孩子[一会儿]要喝水，[一会儿]要吃糖。 | Anak ini sebentar minta minum, sebentar minta permen. | 如果…就 | 虽然…可是 | 从…到
 + g3-14 | 关于: tentang
