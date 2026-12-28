@@ -38,7 +38,7 @@ the chapter are divided by the text that has them first.
 A point may come back in a later chapter, also in one of a higher level, with another sentence and other questions;
 without "-" and "=" lines it takes the explanation and the pattern of its first block. Every point of a level is
 used in one of its chapters. Words above the level need to be in the glossary of the grammar point or of the story
-(HSK 1–3: of any story of the level); '_' forces a word break and 字{dú} sets a reading, as in scripts/readings.
+(HSK 1–4: of any story of the level); '_' forces a word break and 字{dú} sets a reading, as in scripts/readings.
 """
 import json, re, sys
 from pathlib import Path
@@ -49,7 +49,7 @@ from grammar import above_level, answers_of, build_example, build_question, leak
 
 ROOT = Path(__file__).resolve().parent.parent
 PART = 11  # sentences of a story read in one go
-BOOK = {1, 2, 3}  # levels whose words come in the chapter of the same number as in the owner's textbook: the first story decides
+BOOK = {1, 2, 3, 4}  # levels whose words come in the chapter of the same number as in the owner's textbook: the first story decides
 LEAST = {1: 2, 2: 1, 3: 4, 4: 6}  # new words a text of a chapter needs at least: HSK 2 has 200 of them for 60 texts
 
 

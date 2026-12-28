@@ -76,8 +76,8 @@ test('a page that needs its data slides in with it, and only a long wait shows t
   await page.route(/lessons-[45]\.json/, async (r) => { await late(ms); await r.continue(); });
   /** For every frame until the page stands: whether it says that it is loading. */
   const film = (hash, ready) => page.evaluate(([h, sel]) => new Promise((ok) => {
-    const all = [];
-    const step = () => { all.push(Boolean(document.querySelector('#app .wait'))); if (document.querySelector(`#app ${sel}`) && !document.documentElement.dataset.way) ok(all); else requestAnimationFrame(step); };
+    const all = []; const before = document.querySelector(`#app ${sel}`); // the chapter shown until now has one too
+    const step = () => { all.push(Boolean(document.querySelector('#app .wait'))); const now = document.querySelector(`#app ${sel}`); if (now && now !== before && !document.documentElement.dataset.way) ok(all); else requestAnimationFrame(step); };
     location.hash = h; requestAnimationFrame(step);
   }), [hash, ready]);
   assert.ok(!(await film('#bab/hsk4-31', '.psteps')).includes(true), 'the data was there a moment later: nothing empty slid in');

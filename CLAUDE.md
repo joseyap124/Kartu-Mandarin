@@ -72,8 +72,8 @@ pemisah `_` bila pemotongan katanya keliru (`每个_人`). Untuk pinyin yang sal
 sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/hanzi-font.py` (`test/font.test.js` gagal kalau terlupa).
 Cerita per bab ada di `scripts/readings/bab<level>.txt` dengan id `b<level>-<nn>` (mis. `b1-44` untuk
 `hsk1-44`, bab 4 di HSK 1). Pembangun menambahkan `bab` dan `bt` ("Bab 4: Keluarga dan umur", dari baris `@` di `scripts/bab/hsk<n>.txt`).
-Cerita satu tingkat bersambung (tokoh yang sama). Cerita HSK 1–3 hanya memakai kata yang sudah diajarkan sampai babnya, selain isi glosariumnya (diuji);
-di HSK 4–6 kosakatanya boleh dari seluruh tingkat itu. Cerita bab versi lama sekarang bacaan tambahan dengan id yang sama di `hsk<level>.txt`: `b1-01` … `b1-19`, `b2-01` … `b2-15`, `b3-01` … `b3-21`, `b4-01` … `b4-29`; dialog `b1-21` … `b1-40` (2.0.6–2.0.8) sudah dihapus. Setelah menulis, jalankan juga
+Cerita satu tingkat bersambung (tokoh yang sama). Cerita HSK 1–4 hanya memakai kata yang sudah diajarkan sampai babnya, selain isi glosariumnya (diuji);
+di HSK 5–6 kosakatanya boleh dari seluruh tingkat itu. Cerita bab versi lama sekarang bacaan tambahan dengan id yang sama di `hsk<level>.txt`: `b1-01` … `b1-19`, `b2-01` … `b2-15`, `b3-01` … `b3-21`, `b4-01` … `b4-29`; dialog `b1-21` … `b1-40` (2.0.6–2.0.8) sudah dihapus. Setelah menulis, jalankan juga
 `node scripts/check-pinyin.js <cedict.json>` (nama tokoh pun dicek; 安妮 = Ānnī).
 Glosarium bersama: baris `!` di atas `@` pertama sebuah berkas berlaku untuk setiap cerita di berkas itu yang memakai katanya.
 Cerita berisi beberapa teks (HSK 1–4, `tx`): `== 标题 | judul | situasi` memulai teks, `安妮：…` memulai giliran bicara, `? 3 | …` bertanya tentang kalimat ke-3 teks itu.
@@ -185,9 +185,10 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   topiknya. Judul, teks, contoh, penjelasan, soal, gambar, dan suara tidak pernah disalin dari buku pelajaran, dan isi buku tidak masuk ke repo ini.
   Di HSK 1–4 pemilik meminta susunannya mengikuti buku yang ia pakai: jumlah bab (15, 15, 18, 20), jumlah teks per bab, urutan topik dan pola. Hanya susunan itu yang diikuti; tokoh dan alur
   bukunya juga tidak ditiru. Judul yang kebetulan sama dengan judul pelajaran di buku diganti, kecuali ungkapan sehari-hari (你好！).
-  Di HSK 1–3 kata baru tiap bab juga persis sama dengan kata baru pelajaran yang sama di buku itu (permintaan pemilik), 10 sampai 35 kata per bab; jumlahnya diuji di `test/lesson.test.js`.
+  Di HSK 1–4 kata baru tiap bab juga sama dengan kata baru pelajaran yang sama di buku itu (permintaan pemilik), 10 sampai 60 kata per bab; jumlahnya diuji di `test/lesson.test.js`.
+  Kata set yang tidak ada di daftar kata bukunya (5 di HSK 2, 47 di HSK 3, 297 di HSK 4) ditempatkan sendiri di bab yang memakainya.
   Tingkat itu tercantum di `BOOK` (`scripts/bab.py`): di sana sebuah kata selalu milik cerita pertama yang memuatnya, jadi satu kata yang terselip terlalu awal di sebuah dialog memindahkan kata itu ke bab lain dan tesnya gagal.
-  Bila dialog `bab1.txt` diubah, setiap kata harus tetap di babnya: jangan memakai kata dari bab sesudahnya, dan jangan menghapus satu-satunya pemakaian sebuah kata baru di babnya.
+  Bila teks `bab1.txt` … `bab4.txt` diubah, setiap kata harus tetap di babnya: jangan memakai kata dari bab sesudahnya, dan jangan menghapus satu-satunya pemakaian sebuah kata baru di babnya.
 - Bab berisi beberapa teks (`tx`, HSK 1–4), masing-masing dengan kata, teks, soal, dan satu pola dari teks itu: tiga dialog di HSK 1, tiga dialog dan satu bacaan di HSK 2 dan 3, dua dialog dan
   dua bacaan di HSK 4. Kata baru per teks paling sedikit 2, 1, 4, dan 6 (`LEAST` di `bab.py`; HSK 2 hanya punya 200 kata untuk 60 teks), paling banyak 20; dua soal per teks (di bab pertama HSK 1 kadang satu).
   Langkahnya per teks: `kata-1`, `cerita-1`, `tata-1`, `kata-2` … lalu `kalimat` dan `tes` (`flowOf()`), di alamat `#langkah/hsk4-31-kata-2`.

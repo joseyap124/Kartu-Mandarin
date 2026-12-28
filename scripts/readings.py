@@ -321,6 +321,9 @@ def main():
                 num, title = chapters(ps['lv']).get(ps['bab'], (0, ''))
                 if not num: print('   BUKAN BAB: tidak ada di scripts/bab'); problems += 1
                 ps['bt'] = f'Bab {num}: {title}'
+            lines = [''.join(re.findall(HAN, s[0])) for para in ps['ps'] for s in para]
+            twice = [b for a, b in zip(lines, lines[1:]) if min(len(a), len(b)) >= 8 and (a in b or b in a)]  # a line pasted twice
+            if twice: print('   KALIMAT DUA KALI:', ' | '.join(twice)); problems += 1
             if above: print('   DI ATAS LEVEL:', ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items())); problems += 1
             if report['unknown']: print('   TIDAK DI KAMUS:', ' '.join(sorted(report['unknown']))); problems += 1
             if report.get('di'): print('   地 de/dì? tandai 地{de} atau 地{dì}:', ' | '.join(report['di'])); problems += 1
