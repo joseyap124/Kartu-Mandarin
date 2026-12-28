@@ -103,7 +103,7 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     // No chapter is locked. The whole card opens it.
     await page.locator('.path > li').nth(2).locator('.chap').click();
     await page.waitForSelector('.psteps');
-    assert.match(await page.locator('.scene').innerText(), /我的朋友\s+Temanku[^]*Setelah bab ini, Anda bisa .+\.$/);
+    assert.match(await page.locator('.scene').innerText(), /我的同学\s+Teman sekelasku[^]*Setelah bab ini, Anda bisa .+\.$/);
     assert.equal(await page.locator('h2', { hasText: 'Latihan lain' }).count(), 0, 'no cards yet');
 
     await primary(page).click(); // Mulai: the words of text 1

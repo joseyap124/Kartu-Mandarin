@@ -123,9 +123,10 @@ export function tilesFor(words, rand = Math.random) {
   return [...list].reverse();
 }
 
-// Other orders that are also right. Chinese word order is mostly fixed, but two moves are common and
+// Other orders that are also right. Chinese word order is mostly fixed, but three moves are common and
 // safe: time phrases may stand before or after the subject (我每天六点起床 = 每天我六点起床 =
-// 每天六点我起床), and people joined by 和 may swap (我和爸爸 = 爸爸和我). Anything else must match the reading.
+// 每天六点我起床), people joined by 和 may swap (我和爸爸 = 爸爸和我), and whoever is called may stand
+// at either end (王老师，您好 = 您好，王老师). Anything else must match the reading.
 const PRON = new Set('我 你 您 他 她 它 我们 你们 他们 她们 咱们 大家'.split(' '));
 const KIN = new Set('爸爸 妈妈 哥哥 姐姐 弟弟 妹妹 爷爷 奶奶 姥姥 姥爷 丈夫 妻子 朋友 同学 同事 老师 儿子 女儿'.split(' '));
 const TIME = new Set(`今天 明天 昨天 后天 前天 今年 明年 去年 现在 早上 上午 中午 下午 晚上 傍晚 夜里 每天 每年 每周 那天 这天
@@ -137,13 +138,30 @@ const isTime = (w) => TIME.has(w)
 export const knowNames = (list) => list.forEach((w) => NAMES.add(w));
 export const isPerson = (w = '') => PRON.has(w) || KIN.has(w) || NAMES.has(w) || (w.length > 1 && isSurname(w[0]) && TITLE.has(w.slice(1)));
 /** Words that keep a name inside a longer subject (大文公司的…): no move there. */
-const MORE = new Set('家 公司 一家 们'.split(' '));
+const MORE = new Set('家 公司 一家 们 班 学校 大学'.split(' '));
 /** Does the predicate start at chunk i, so the subject before it is whole? */
 const predAt = (c, i) => i < c.length && !isPerson(c[i]) && !['的', '和', '跟着', '到', '至'].includes(c[i]) && !TITLE.has(c[i]) && !MORE.has(c[i])
   && c[i + 1] !== '的' && c[i + 2] !== '的';
 
+/** Is this part of a sentence only somebody called: 安妮, 王 老师, 同学 们? A pronoun (你，…) is not. */
+const called = (part) => {
+  const ws = part.map((t) => t[0]);
+  return ws.some((w) => KIN.has(w) || TITLE.has(w) || NAMES.has(w))
+    && ws.every((w) => w === '们' || KIN.has(w) || TITLE.has(w) || NAMES.has(w) || isSurname(w));
+};
+
 /** Every right answer for a sentence, as text: the reading's own order first. */
 export function answersOf(words) {
+  const at = words.findIndex((t) => !isWord(t));
+  if (at > 0 && words[at][0] === '，') {
+    const [front, back] = [words.slice(0, at), words.slice(at + 1).filter(isWord)];
+    const [who, what] = called(front) ? [front, back] : called(back) ? [back, front] : [];
+    if (who && what.length && !words.slice(at + 1, -1).some((t) => !isWord(t))) {
+      const name = who.map((t) => t[0]).join('');
+      const both = answersOf(what).flatMap((x) => (who === front ? [name + x, x + name] : [x + name, name + x]));
+      return [...new Set(both)];
+    }
+  }
   const c = chunksOf(words).map((t) => t.w);
   const out = new Set([c.join('')]);
   // The front: the subject (one person, or people joined by 和: 我和爸爸) with time phrases around it.

@@ -105,6 +105,14 @@ test('the subject may stand anywhere among the time phrases', () => {
   assert.ok(answersOf(W('晚上 王 先生 做饭')).includes('王先生晚上做饭'));
   assert.ok(answersOf(W('我 和 爸爸 去 医院')).includes('爸爸和我去医院'));
   assert.deepEqual(answersOf(W('我 和 爸爸 的 朋友 去 医院')), ['我和爸爸的朋友去医院']);
+  // Whoever is called may stand at either end; the time phrase moves inside the rest, never between them.
+  const C = (x) => x.split(' ').map((w) => [w, /[，。！？]/.test(w) ? w : 'x']);
+  assert.deepEqual(answersOf(C('王 老师 ， 您 好 ！')), ['王老师您好', '您好王老师']);
+  assert.deepEqual(answersOf(C('你们 好 ， 同学 们 ！')), ['你们好同学们', '同学们你们好']);
+  assert.deepEqual(answersOf(C('安妮 ， 今天 你 去 吗 ？')).sort(), ['安妮今天你去吗', '安妮你今天去吗', '今天你去吗安妮', '你今天去吗安妮'].sort());
+  assert.deepEqual(answersOf(C('他 是 老师 ， 很 忙 。')), ['他是老师很忙'], 'nobody is called');
+  assert.deepEqual(answersOf(C('你 ， 去 吧 ！')), ['你去吧'], 'a pronoun is no name');
+  assert.deepEqual(answersOf(C('今天 我们 班 踢 足球 了 ！')), ['今天我们班踢足球了'], '我们班 stays together');
 });
 
 test('which words a recognizer heard', () => {

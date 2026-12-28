@@ -66,6 +66,11 @@ test('kata: setiap kata HSK diajarkan di tepat satu bab tingkatnya, dan muncul d
   assert.equal(at.size, CARD.size);
 });
 
+test('HSK 1: kata baru tiap bab tetap sama banyak dengan pelajaran yang sama di buku pemilik', () => {
+  // A word that slips into another chapter when a dialogue is edited changes two of these numbers.
+  assert.deepEqual(LESSONS.filter((c) => c.lv === 1).map((c) => c.w), [12, 15, 20, 35, 22, 20, 24, 17, 19, 21, 22, 21, 15, 25, 12]);
+});
+
 test('HSK 1: cerita hanya memakai kata yang sudah diajarkan sampai bab itu', () => {
   for (const c of LESSONS.filter((x) => x.lv === 1)) for (const [zh] of sentences(c)) {
     assert.equal(familiar([{ zh }], metBy.get(c.id)).length, 1, `${c.id}: ${zh}`);
@@ -184,7 +189,7 @@ test('kutipan: hanya bila satu, di akhir baris; yang lain tidak dijadikan kalima
 
 test('potongan kalimat: dipisah hanya bila terjemahannya terpisah sama', () => {
   const p = piecesFor(LESSONS[1]);
-  assert.deepEqual(p.filter((s) => /你呢|我叫安妮/.test(s.zh)).map((s) => [s.zh, s.tr, s.quote]), [['我叫安妮。', 'Namaku Ani.', true], ['你呢？', 'Kamu?', true]]);
+  assert.deepEqual(p.filter((s) => /^我叫|你叫什么？/.test(s.zh)).map((s) => [s.zh, s.tr, s.quote]), [['我叫安妮。', 'Namaku Ani.', true], ['你叫什么？', 'Namamu siapa?', true], ['我叫大文。', 'Namaku Da Wen.', true]]);
   for (const c of LESSONS) {
     for (const s of piecesFor(c)) {
       assert.equal(text(s.words), s.zh);

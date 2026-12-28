@@ -283,8 +283,8 @@ test('Android: the phone\'s voice says which word it is at, and the word lights 
   await page.goto(URL); await skipWelcome(page); await watchLit(page);
   await goTo(page, '#langkah/hsk1-44-cerita-2', '#tale .line');
   await page.waitForFunction(() => window.__lit.length > 3); await quiet(page);
-  assert.deepEqual(await page.evaluate(() => window.__lit), ['王', '老师', '他', '是', '您', '儿子', '吗'], 'a word once, however many characters it has');
-  await page.locator('#cont').click(); await page.waitForFunction(() => window.__lit.length > 9);
+  assert.deepEqual(await page.evaluate(() => window.__lit), ['王', '老师', '他', '是', '谁'], 'a word once, however many characters it has');
+  await page.locator('#cont').click(); await page.waitForFunction(() => window.__lit.length > 8);
   assert.equal(await page.evaluate(() => window.__listeners), 1, 'asked once');
   assert.deepEqual(errors, []);
   await ctx.close();

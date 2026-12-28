@@ -290,7 +290,7 @@ test('cerita bab: each HSK 1 chapter has a story with its topic, next goes to th
   await page.waitForSelector('#rlist .rcard');
   const nums = await page.locator('#rlist .rcard.num .rno').allInnerTexts();
   assert.deepEqual(nums, Array.from({ length: 15 }, (_, k) => String(k + 1)));
-  assert.match(await page.locator('#rlist .rcard.num').nth(2).innerText(), /我的朋友[^]*Asal dan teman · \d+ hanzi · 5 soal/);
+  assert.match(await page.locator('#rlist .rcard.num').nth(2).innerText(), /我的同学[^]*Asal dan teman · \d+ hanzi · 6 soal/);
   assert.equal(await page.locator('#rlist .mockcta[href="#readp/b1-41"]').count(), 1, 'a start button points at chapter 1');
   assert.match(await page.locator('#rlist .rprog').innerText(), /0 dari 15 bab/);
   assert.equal(await page.locator('#rlist .rcard').count(), 39, '15 chapter stories and 24 extra readings');
@@ -313,7 +313,8 @@ test('simak cerita: plays sentence by sentence, pauses, shows text, saves the qu
   await page.locator('#slist a[href="#dengarp/b1-41"]').click();
   await page.waitForSelector('#lplay');
   // Text starts hidden: only numbered rows.
-  assert.equal(await page.locator('#ltrans .lhide').count(), 15);
+  const all = await page.evaluate(async () => (await (await fetch('readings.json')).json()).find((p) => p.id === 'b1-41').ps.flat().map((s) => s[0]));
+  assert.equal(await page.locator('#ltrans .lhide').count(), all.length);
   assert.equal(await page.locator('#ltrans .sent').count(), 0);
   // Stop after each sentence: one press plays exactly one sentence, the next press the next one.
   await page.locator('label[for=lstepc]').click();
@@ -323,12 +324,11 @@ test('simak cerita: plays sentence by sentence, pauses, shows text, saves the qu
   await page.waitForFunction(() => new Set(window.__said).size === 2);
   // The stub hears both the app's say event and the speech call, so count distinct sentences.
   const said = await page.evaluate(() => [...new Set(window.__said)]);
-  const all = await page.evaluate(async () => (await (await fetch('readings.json')).json()).find((p) => p.id === 'b1-41').ps.flat().map((s) => s[0]));
   assert.deepEqual(said, all.slice(0, 2));
-  await page.waitForFunction(() => document.querySelector('#lpos').textContent === 'Kalimat 2 dari 15');
+  await page.waitForFunction((n) => document.querySelector('#lpos').textContent === `Kalimat 2 dari ${n}`, all.length);
   // Show hanzi + pinyin + meaning; the current sentence is marked.
   await page.locator('input[name=lshow][value=tr]').check({ force: true });
-  assert.equal(await page.locator('#ltrans .sent').count(), 15);
+  assert.equal(await page.locator('#ltrans .sent').count(), all.length);
   assert.equal(await page.locator('#ltrans .lrow.now').getAttribute('data-i'), '1');
   await shot(page, '39-simak');
   // Tapping a row plays it.

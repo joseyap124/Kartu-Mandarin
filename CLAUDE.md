@@ -182,6 +182,8 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   topiknya. Judul, teks, contoh, penjelasan, soal, gambar, dan suara tidak pernah disalin dari buku pelajaran, dan isi buku tidak masuk ke repo ini.
   Di HSK 1–4 pemilik meminta susunannya mengikuti buku yang ia pakai: jumlah bab (15, 15, 18, 20), jumlah teks per bab, urutan topik dan pola. Hanya susunan itu yang diikuti; tokoh dan alur
   bukunya juga tidak ditiru. Judul yang kebetulan sama dengan judul pelajaran di buku diganti, kecuali ungkapan sehari-hari (你好！).
+  Di HSK 1 kata baru tiap bab juga persis sama dengan kata baru pelajaran yang sama di buku itu (permintaan pemilik), 12 sampai 35 kata per bab; jumlahnya diuji di `test/lesson.test.js`.
+  Bila dialog `bab1.txt` diubah, setiap kata harus tetap di babnya: jangan memakai kata dari bab sesudahnya, dan jangan menghapus satu-satunya pemakaian sebuah kata baru di babnya.
 - Bab berisi beberapa teks (`tx`, HSK 1–4), masing-masing dengan kata, teks, soal, dan satu pola dari teks itu: tiga dialog di HSK 1, tiga dialog dan satu bacaan di HSK 2 dan 3, dua dialog dan
   dua bacaan di HSK 4. Kata baru per teks paling sedikit 2, 1, 4, dan 6 (`LEAST` di `bab.py`; HSK 2 hanya punya 200 kata untuk 60 teks), paling banyak 20; dua soal per teks (di bab pertama HSK 1 kadang satu).
   Langkahnya per teks: `kata-1`, `cerita-1`, `tata-1`, `kata-2` … lalu `kalimat` dan `tes` (`flowOf()`), di alamat `#langkah/hsk4-31-kata-2`.
@@ -273,8 +275,8 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   `dict.json` lewat `web/lib/exam.js`. Keduanya murni dan dites di `test/`.
 - Ubin Susun kalimat (juga soal urutan di Simulasi) dibuat `chunksOf()`: bilangan + kata penggolong, 第 + bilangan, 星期 + hari,
   X + 们/子/里, reduplikasi, A不A, marga + sebutan (王先生), dan daftar `JOINED` (dicek dengan CC-CEDICT) digabung; partikel tidak
-  pernah. `answersOf()` menerima urutan lain hanya untuk dua pola: subjek orang di mana saja di antara keterangan waktu, dan A和B
-  bertukar (tidak bila sesudahnya 的, sebutan, atau 家/公司/一家/们: 我和爸爸的朋友 bukan 爸爸和我的朋友). Nama tokoh dikenali
+  pernah. `answersOf()` menerima urutan lain hanya untuk tiga pola: orang yang dipanggil di depan atau di belakang (王老师，您好 = 您好，王老师), subjek orang di mana saja di antara keterangan waktu, dan A和B
+  bertukar (tidak bila sesudahnya 的, sebutan, atau 家/公司/一家/们/班/学校/大学: 我和爸爸的朋友 bukan 爸爸和我的朋友). Nama tokoh dikenali
   dari glosarium lewat `knowNames()`. Contoh hasilnya bisa dilihat dengan menjalankan `answersOf` pada
   `sentencesOf(readings, lv)`; periksa yang baru sebelum menambah pola.
 - `#susun/<id bab>` (mis. `#susun/b3-31`) memakai kalimat satu bab (`sentencesOf(r, lv, id)`, batas 24 kata). Jawab lewat suara:
