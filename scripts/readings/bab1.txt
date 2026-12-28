@@ -1,344 +1,498 @@
-# Cerita per bab HSK 1: satu cerita bersambung, satu bagian per bab. Urutan bab mengikuti topik silabus HSK 3.0
-# tingkat 1; tiap bab membawa sekitar 15 kata baru dan selebihnya hanya memakai kata dari bab sebelumnya.
-# Teks asli (bukan salinan buku). Tokoh: 安妮 (Ani), mahasiswi dari Indonesia di Beijing.
-# Nomor bab mulai dari 21: b1-01 … b1-19 adalah cerita versi 2.0, sekarang di hsk1.txt sebagai bacaan tambahan.
+# Teks bab HSK 1: Ani, mahasiswi dari Indonesia, dari hari pertamanya di Beijing sampai malam tahun baru.
+# Setiap bab berisi tiga dialog pendek. Urutan topik dan pola mengikuti buku pelajaran HSK 1 yang dipakai pemilik
+# aplikasi; teks, judul, terjemahan, dan soalnya ditulis sendiri (bukan salinan buku). Tiap teks hanya memakai kata
+# yang sudah diajarkan sampai teks itu. Nomor bab mulai dari 41: b1-01 … b1-19 (sekarang di hsk1.txt sebagai bacaan
+# tambahan) dan b1-21 … b1-40 adalah cerita bab versi sebelumnya.
+& 安妮 = Ani | p
+& 大文 = Da Wen | l
+& 小月 = Xiao Yue | a
+& 王老师 = Guru Wang | n
+& 王先生 = Tuan Wang | k
+& 妈妈 = Ibu Ani | n
+& 哥哥 = Kakak | l
+& 同学们 = Para mahasiswa | q
+& 学生 = Mahasiswa | l
+& 女士 = Wanita | q
+& 服务员 = Pelayan | q
+& 先生 = Penjual | k
+& 医生 = Dokter | k
 
-@ b1-21 | 你好！ | Halo!
 ! 安妮 | Ānnī | Ani (nama orang)
-! 王 | Wáng | Wang (nama marga)
-! 位 | wèi | kata satuan sopan untuk orang
-! 您好 | nín hǎo | halo (sopan)
-安妮问一位女士：“您好！您是王老师吗？” | Ani bertanya kepada seorang wanita, "Halo! Apakah Anda Guru Wang?"
-女士说：“我不是王老师。” | Wanita itu berkata, "Saya bukan Guru Wang."
-安妮说：“对不起！” | Ani berkata, "Maaf!"
-女士说：“没关系！再见！” | Wanita itu berkata, "Tidak apa-apa! Sampai jumpa!"
-
-王老师问：“你好！你是安妮吗？” | Guru Wang bertanya, "Halo! Apakah kamu Ani?"
-安妮说：“是，我是安妮！” | Ani berkata, "Ya, saya Ani!"
-王老师说：“我是王老师。安妮，请！” | Guru Wang berkata, "Saya Guru Wang. Silakan, Ani!"
-安妮说：“谢谢王老师！” | Ani berkata, "Terima kasih, Guru Wang!"
-王老师说：“不客气！” | Guru Wang berkata, "Sama-sama!"
-? Siapa yang dicari Ani? | *Guru Wang | Seorang dokter | Teman sekelasnya | Ibunya
-? Apa jawaban wanita pertama? | *Bukan, saya bukan Guru Wang | Ya, saya memang Guru Wang | Saya teman Guru Wang | Saya tidak tahu
-? Apa kata Ani kepada Guru Wang? | *Terima kasih | Maaf | Tidak apa-apa | Sampai jumpa
-
-@ b1-22 | 你叫什么名字？ | Siapa namamu?
-! 安妮 | Ānnī | Ani (nama orang)
-! 大文 | Dàwén | Da Wen (nama orang)
-! 印尼 | Yìnní | Indonesia
-大文问安妮：“你好！你叫什么名字？” | Da Wen bertanya kepada Ani, "Halo! Siapa namamu?"
-安妮说：“我叫安妮。你呢？” | Ani berkata, "Namaku Ani. Kamu?"
-大文说：“我叫大文。你是哪_国_人？” | Da Wen berkata, "Namaku Da Wen. Kamu orang mana?"
-安妮说：“我是印尼人。你是中国人吗？” | Ani berkata, "Aku orang Indonesia. Kamu orang Tiongkok?"
-大文说：“是，我是中国人。” | Da Wen berkata, "Ya, aku orang Tiongkok."
-安妮问：“她呢？她也是中国人吗？” | Ani bertanya, "Kalau dia? Dia juga orang Tiongkok?"
-大文说：“不是，她是印尼人，是我同学。” | Da Wen berkata, "Bukan, dia orang Indonesia, teman sekelasku."
-
-大文说：“安妮，认识你很高兴！” | Da Wen berkata, "Ani, senang berkenalan denganmu!"
-安妮说：“认识你，我也很高兴！” | Ani berkata, "Aku juga senang berkenalan denganmu!"
-? Da Wen orang mana? | *Tiongkok | Indonesia | Tidak disebutkan | Jepang
-? Siapa teman sekelas Da Wen? | *Seorang perempuan Indonesia | Seorang perempuan Tiongkok | Ani | Guru Wang
-? Bagaimana perasaan Ani? | *Senang | Marah | Takut | Tidak disebutkan
-
-@ b1-23 | 你家有几口人？ | Ada berapa orang di keluargamu?
-! 安妮 | Ānnī | Ani (nama orang)
+! 大文 | Dà Wén | Da Wen (nama orang)
 ! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
-! 王 | Wáng | Wang (nama marga)
-小月是王老师的女儿。 | Xiao Yue putri Guru Wang.
-她问安妮：“你家有几口人？” | Dia bertanya kepada Ani, "Ada berapa orang di keluargamu?"
-安妮说：“我家有七口人。” | Ani berkata, "Di keluargaku ada tujuh orang."
-“爸爸、妈妈、哥哥、姐姐、弟弟、妹妹和我。” | "Ayah, ibu, kakak laki-laki, kakak perempuan, adik laki-laki, adik perempuan, dan aku."
-安妮问：“小月，你有姐姐吗？” | Ani bertanya, "Xiao Yue, kamu punya kakak perempuan?"
-小月说：“没有。我有一个哥哥，没有姐姐。” | Xiao Yue berkata, "Tidak. Aku punya seorang kakak laki-laki, tidak punya kakak perempuan."
-安妮说：“我是你的姐姐！” | Ani berkata, "Aku kakakmu!"
-小月很高兴。 | Xiao Yue senang sekali.
-? Ada berapa orang di keluarga Ani? | *Tujuh | Empat | Lima | Enam
-? Siapa saudara kandung Xiao Yue? | *Seorang kakak laki-laki | Seorang kakak perempuan | Seorang adik laki-laki | Seorang adik perempuan
-? Siapa Xiao Yue? | *Putri Guru Wang | Adik Ani | Teman sekelas Ani | Putri Ani
-
-@ b1-24 | 你多大？ | Berapa umurmu?
-! 安妮 | Ānnī | Ani (nama orang)
-! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
-! 王 | Wáng | Wang (nama marga)
-王老师有两个孩子：一个儿子和一个女儿。 | Guru Wang punya dua anak: seorang putra dan seorang putri.
-安妮问小月：“你几岁？” | Ani bertanya kepada Xiao Yue, "Umurmu berapa?"
-小月说：“我今年六岁。安妮姐姐，你多大？” | Xiao Yue berkata, "Tahun ini aku enam tahun. Kak Ani, umurmu berapa?"
-安妮说：“我十九岁。” | Ani berkata, "Aku sembilan belas tahun."
-小月说：“我哥哥二十岁。” | Xiao Yue berkata, "Kakakku dua puluh tahun."
-小月问：“你会说一、二、三吗？” | Xiao Yue bertanya, "Kamu bisa berhitung satu, dua, tiga?"
-安妮说：“会！一、二、三、四、五、六、七、八、九、十！” | Ani berkata, "Bisa! Satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh!"
-小月说：“很好！” | Xiao Yue berkata, "Bagus!"
-? Berapa umur Xiao Yue? | *Enam tahun | Dua tahun | Tujuh tahun | Sepuluh tahun
-? Siapa yang berumur dua puluh tahun? | *Kakak laki-laki Xiao Yue | Ani | Guru Wang | Xiao Yue
-? Berapa anak Guru Wang? | *Dua | Satu | Tiga | Empat
-
-@ b1-25 | 这是谁？ | Ini siapa?
-! 安妮 | Ānnī | Ani (nama orang)
-! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
-安妮问小月：“这是谁？” | Ani bertanya kepada Xiao Yue, "Ini siapa?"
-小月说：“这是我哥哥，他是大学生。” | Xiao Yue berkata, "Ini kakakku, dia mahasiswa."
-安妮问：“那是谁？真漂亮！” | Ani bertanya, "Itu siapa? Cantik sekali!"
-小月说：“那是他的女朋友。” | Xiao Yue berkata, "Itu pacarnya."
-安妮问：“这是你爸爸吗？他也是老师吗？” | Ani bertanya, "Ini ayahmu? Dia guru juga?"
-小月说：“不是，他在公司工作。” | Xiao Yue berkata, "Bukan, dia bekerja di perusahaan."
-小月说：“我是小学生。安妮姐姐，你也是学生吗？” | Xiao Yue berkata, "Aku murid SD. Kak Ani, kamu juga pelajar?"
-安妮说：“是，我们都是学生！” | Ani berkata, "Ya, kita semua pelajar!"
-小月说：“我们也是好朋友！” | Xiao Yue berkata, "Kita juga teman baik!"
-? Siapa kakak Xiao Yue? | *Seorang mahasiswa | Seorang dokter | Seorang guru | Murid SD
-? Di mana ayah Xiao Yue bekerja? | *Di perusahaan | Di rumah sakit | Di sekolah | Di toko
-? Siapa wanita cantik itu? | *Pacar kakak Xiao Yue | Kakak Xiao Yue | Guru Xiao Yue | Ibu Xiao Yue
-
-@ b1-26 | 今天几号？ | Tanggal berapa hari ini?
-! 安妮 | Ānnī | Ani (nama orang)
-! 大文 | Dàwén | Da Wen (nama orang)
-安妮问大文：“今天是十二月二号吗？” | Ani bertanya kepada Da Wen, "Apakah hari ini tanggal dua Desember?"
-大文说：“不是，昨天是二号，今天三号。” | Da Wen berkata, "Bukan, kemarin tanggal dua, hari ini tanggal tiga."
-安妮问：“今天星期几？” | Ani bertanya, "Hari ini hari apa?"
-大文说：“星期五。” | Da Wen berkata, "Jumat."
-大文说：“明天是星期六，我们去看电影吧！” | Da Wen berkata, "Besok hari Sabtu, ayo kita nonton film!"
-安妮说：“对不起，明天我有事。” | Ani berkata, "Maaf, besok aku ada urusan."
-大文问：“星期天可以吗？” | Da Wen bertanya, "Kalau Minggu, bisa?"
-安妮说：“可以！星期天见！” | Ani berkata, "Bisa! Sampai jumpa hari Minggu!"
-? Tanggal berapa hari ini? | *3 Desember | 2 Desember | 4 Desember | 12 Februari
-? Kapan mereka akan menonton film? | *Hari Minggu | Hari Jumat | Hari Sabtu | Hari ini
-? Mengapa Ani tidak bisa pergi hari Sabtu? | *Ada urusan | Sakit | Harus masuk kelas | Tidak suka film
-
-@ b1-27 | 你几点起床？ | Kamu bangun pukul berapa?
-! 安妮 | Ānnī | Ani (nama orang)
-! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
-! 王 | Wáng | Wang (nama marga)
-小月问：“安妮姐姐，你早上几点起床？” | Xiao Yue bertanya, "Kak Ani, kamu bangun pukul berapa?"
-安妮说：“我六点半起床，八点上课。” | Ani berkata, "Aku bangun pukul setengah tujuh, kelasku mulai pukul delapan."
-小月问：“你几点下课？” | Xiao Yue bertanya, "Kelasmu selesai pukul berapa?"
-安妮说：“中午十二点。下午我在家学习两个小时。” | Ani berkata, "Pukul dua belas siang. Sore hari aku belajar di rumah dua jam."
-小月问：“你几点睡觉？” | Xiao Yue bertanya, "Kamu tidur pukul berapa?"
-安妮说：“晚上十点。” | Ani berkata, "Pukul sepuluh malam."
-
-王老师说：“小月，现在八点五十_分，去睡觉吧！” | Guru Wang berkata, "Xiao Yue, sekarang pukul delapan lewat lima puluh, tidurlah!"
-小月说：“好！安妮姐姐，明天见！” | Xiao Yue berkata, "Baik! Kak Ani, sampai besok!"
-? Pukul berapa Ani bangun? | *Setengah tujuh | Enam tepat | Tujuh tepat | Delapan
-? Berapa lama Ani belajar di rumah? | *Dua jam | Setengah jam | Satu jam | Sepuluh jam
-? Siapa yang harus tidur sekarang? | *Xiao Yue | Ani | Guru Wang | Semuanya
-
-@ b1-28 | 早饭吃什么？ | Sarapan apa?
-! 安妮 | Ānnī | Ani (nama orang)
-! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
-! 王 | Wáng | Wang (nama marga)
-早上，王老师问安妮：“早饭你想吃什么？” | Pagi hari, Guru Wang bertanya kepada Ani, "Kamu mau sarapan apa?"
-安妮说：“我想吃包子。” | Ani berkata, "Saya mau makan bakpao."
-王老师问：“想喝什么？有水，也有牛奶。” | Guru Wang bertanya, "Mau minum apa? Ada air, ada juga susu."
-安妮说：“我喝牛奶，谢谢您！” | Ani berkata, "Saya minum susu, terima kasih!"
-小月说：“我要吃鸡蛋和面包，还要吃水果！” | Xiao Yue berkata, "Aku mau makan telur dan roti, mau makan buah juga!"
-安妮说：“王老师，您做的包子真好吃！” | Ani berkata, "Guru Wang, bakpao buatan Anda enak sekali!"
-小月说：“妈妈做的早饭都很好吃！” | Xiao Yue berkata, "Sarapan buatan Ibu semuanya enak!"
-? Apa yang diminum Ani? | *Susu | Air | Teh | Tidak minum apa-apa
-? Siapa yang membuat bakpao? | *Guru Wang | Ani | Xiao Yue | Tuan Wang
-? Apa yang mau dimakan Xiao Yue? | *Telur, roti, dan buah | Bakpao dan susu | Telur dan bakpao | Roti saja
-
-@ b1-29 | 在饭店吃午饭 | Makan siang di rumah makan
-! 安妮 | Ānnī | Ani (nama orang)
-! 大文 | Dàwén | Da Wen (nama orang)
-! 位 | wèi | kata satuan sopan untuk orang
-中午，安妮和大文去饭店吃午饭。 | Siang hari, Ani dan Da Wen pergi makan siang di rumah makan.
-一位女士说：“请坐！你们想吃什么？” | Seorang wanita berkata, "Silakan duduk! Kalian mau makan apa?"
-安妮说：“我喜欢吃饺子。” | Ani berkata, "Aku suka jiaozi."
-大文说：“我吃米饭，还要两个菜。” | Da Wen berkata, "Aku makan nasi, dan pesan dua lauk juga."
-女士问：“你们喝茶吗？” | Wanita itu bertanya, "Kalian minum teh?"
-大文说：“喝，谢谢！” | Da Wen berkata, "Ya, terima kasih!"
-大文问：“安妮，中国菜怎么样？” | Da Wen bertanya, "Ani, bagaimana masakan Tiongkok?"
-安妮说：“非常好吃，我很爱吃！” | Ani berkata, "Enak sekali, aku suka sekali!"
-大文说：“晚饭我们吃面条儿吧！” | Da Wen berkata, "Makan malamnya mi, yuk!"
-? Apa yang disukai Ani? | *Jiaozi | Mi | Nasi | Roti
-? Apa ajakan Da Wen untuk makan malam? | *Makan mi | Makan nasi | Minum teh | Makan jiaozi
-? Menurut Ani, bagaimana masakan Tiongkok? | *Enak sekali | Terlalu mahal | Kurang enak | Terlalu banyak
-
-@ b1-30 | 多少钱？ | Berapa harganya?
-! 安妮 | Ānnī | Ani (nama orang)
-! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
-安妮和小月去超市买水果。 | Ani dan Xiao Yue pergi ke supermarket untuk membeli buah.
-安妮问：“苹果多少钱？” | Ani bertanya, "Apelnya berapa?"
-女士说：“五块钱一个，很便宜。” | Wanita itu berkata, "Lima yuan sebuah, murah."
-安妮说：“我买四个。” | Ani berkata, "Saya beli empat."
-小月说：“你看，那个杯子真漂亮！” | Xiao Yue berkata, "Lihat, gelas itu cantik sekali!"
-安妮说：“一百元！太贵了！” | Ani berkata, "Seratus yuan! Terlalu mahal!"
-小月问：“这个小的呢？” | Xiao Yue bertanya, "Kalau yang kecil ini?"
-安妮说：“这个十五块。好，买这个吧！” | Ani berkata, "Yang ini lima belas yuan. Baik, beli yang ini saja!"
-? Berapa harga satu apel? | *Lima yuan | Empat yuan | Lima belas yuan | Seratus yuan
-? Gelas mana yang mereka beli? | *Yang kecil | Yang seratus yuan | Dua-duanya | Tidak membeli gelas
-? Berapa apel yang dibeli Ani? | *Empat | Dua | Lima | Enam
-
-@ b1-31 | 我的房间 | Kamarku
-! 安妮 | Ānnī | Ani (nama orang)
-! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
-小月问：“安妮姐姐，我能看看你的房间吗？” | Xiao Yue bertanya, "Kak Ani, boleh aku melihat kamarmu?"
-安妮说：“可以，请坐！” | Ani berkata, "Boleh, silakan duduk!"
-小月说：“你的东西真多！桌子上是什么？” | Xiao Yue berkata, "Barangmu banyak sekali! Apa yang di atas meja itu?"
-安妮说：“是我的电脑和三本书。” | Ani berkata, "Komputerku dan tiga buku."
-小月说：“椅子上有很多衣服！这些都是新的吗？” | Xiao Yue berkata, "Di atas kursi ada banyak baju! Ini baru semua?"
-安妮说：“有的是新的，有的不是。” | Ani berkata, "Ada yang baru, ada yang tidak."
-安妮问：“小月，我的手机在哪儿？” | Ani bertanya, "Xiao Yue, ponselku di mana?"
-小月说：“在衣服里！” | Xiao Yue berkata, "Di dalam baju!"
-? Apa yang ada di atas meja? | *Komputer dan tiga buku | Banyak baju | Ponsel Ani | Tiga gelas
-? Di mana ponsel Ani? | *Di dalam baju | Di atas meja | Di dalam buku | Di kamar Xiao Yue
-? Bagaimana baju-baju Ani? | *Ada yang baru, ada yang tidak | Semuanya baru | Semuanya milik Xiao Yue | Hanya ada dua
-
-@ b1-32 | 书店在哪儿？ | Di mana toko bukunya?
-! 安妮 | Ānnī | Ani (nama orang)
-! 位 | wèi | kata satuan sopan untuk orang
-! 前边 | qiánbian | depan
-! 后边 | hòubian | belakang
-! 您好 | nín hǎo | halo (sopan)
-安妮想去书店，她问一位先生：“请问，书店在哪儿？” | Ani mau ke toko buku. Dia bertanya kepada seorang pria, "Permisi, toko bukunya di mana?"
-先生说：“书店在电影院后边。” | Pria itu berkata, "Toko bukunya di belakang bioskop."
-安妮问：“电影院呢？” | Ani bertanya, "Kalau bioskopnya?"
-先生说：“电影院在一个大商店前边。” | Pria itu berkata, "Bioskopnya di depan sebuah toko besar."
-安妮说：“我不知道那个商店在哪儿。” | Ani berkata, "Saya tidak tahu toko itu di mana."
-先生说：“你看，商店在那边。” | Pria itu berkata, "Lihat, tokonya di sebelah sana."
-安妮说：“我看见了！谢谢您！” | Ani berkata, "Saya sudah lihat! Terima kasih!"
-
-安妮到了书店，说：“您好！我想找几本汉语书。” | Ani sampai di toko buku dan berkata, "Halo! Saya mau mencari beberapa buku bahasa Mandarin."
-一位女士说：“汉语书都在这边。你想买哪些？” | Seorang wanita berkata, "Buku bahasa Mandarin semuanya di sebelah sini. Kamu mau beli yang mana saja?"
-? Di mana toko bukunya? | *Di belakang bioskop | Di depan bioskop | Di dalam toko besar | Di belakang toko besar
-? Buku apa yang Ani cari? | *Buku bahasa Mandarin | Buku anak-anak | Buku bahasa Indonesia | Buku masak
-? Kepada siapa Ani menanyakan jalan? | *Seorang pria | Seorang anak | Seorang guru | Da Wen
-
-@ b1-33 | 坐火车去玩 | Jalan-jalan naik kereta
-! 安妮 | Ānnī | Ani (nama orang)
-! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
-! 王 | Wáng | Wang (nama marga)
-! 天津 | Tiānjīn | Tianjin (kota di dekat Beijing)
-小月问：“爸爸，明天我们去哪里玩？” | Xiao Yue bertanya, "Ayah, besok kita jalan-jalan ke mana?"
-王先生说：“去天津，那里有很多好吃的。” | Tuan Wang berkata, "Ke Tianjin, di sana banyak makanan enak."
-安妮问：“我们怎么去？您开车吗？” | Ani bertanya, "Kita naik apa ke sana? Anda yang menyetir?"
-王先生说：“不开车，我们坐火车去，半个小时。” | Tuan Wang berkata, "Tidak, kita naik kereta, setengah jam."
-小月说：“太好了！火车真好玩儿！” | Xiao Yue berkata, "Asyik! Naik kereta seru sekali!"
-安妮说：“我来中国的时候，坐了七个小时飞机。” | Ani berkata, "Waktu datang ke Tiongkok, aku naik pesawat tujuh jam."
-小月说：“我也想坐飞机！” | Xiao Yue berkata, "Aku juga mau naik pesawat!"
-王老师说：“明天早上我们坐出租车去火车站，大家要早一点儿起床！” | Guru Wang berkata, "Besok pagi kita naik taksi ke stasiun, semuanya harus bangun agak pagi!"
-! 火车站 | huǒchēzhàn | stasiun kereta
-? Naik apa mereka ke Tianjin? | *Kereta | Mobil Tuan Wang | Pesawat | Taksi
-? Berapa jam Ani naik pesawat ke Tiongkok? | *Tujuh jam | Setengah jam | Enam jam | Sepuluh jam
-? Apa pesan Guru Wang? | *Bangun agak pagi | Tidur di kereta | Membawa makanan | Membeli tiket
-
-@ b1-34 | 下雪了！ | Turun salju!
-! 安妮 | Ānnī | Ani (nama orang)
-! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
-! 印尼 | Yìnní | Indonesia
-! 王 | Wáng | Wang (nama marga)
-早上，小月说：“安妮姐姐，你看，下雪了！” | Pagi hari, Xiao Yue berkata, "Kak Ani, lihat, turun salju!"
-安妮说：“真漂亮！印尼没有雪。” | Ani berkata, "Indah sekali! Di Indonesia tidak ada salju."
-小月问：“印尼的天气怎么样？” | Xiao Yue bertanya, "Bagaimana cuaca di Indonesia?"
-安妮说：“很热，雨也很多。妈妈说今天还在下雨。” | Ani berkata, "Panas, hujannya juga banyak. Kata ibuku, hari ini masih hujan."
-小月说：“我要和小狗去外边玩！” | Xiao Yue berkata, "Aku mau main di luar bersama anjingku!"
-王老师说：“外边很冷，多穿一件衣服吧。” | Guru Wang berkata, "Di luar dingin sekali, pakai satu baju lagi, ya."
-小月问：“那两只{zhī}猫呢？它们也去吗？” | Xiao Yue bertanya, "Kalau dua kucing itu? Mereka ikut juga?"
-安妮说：“它们不想去，在睡觉呢。” | Ani berkata, "Mereka tidak mau pergi, sedang tidur."
-? Bagaimana cuaca di Indonesia menurut Ani? | *Panas dan banyak hujan | Dingin dan bersalju | Dingin dan banyak hujan | Panas dan tidak pernah hujan
-? Siapa yang tidak ikut bermain di luar? | *Kucing | Anjing | Xiao Yue | Tidak disebutkan
-? Apa pesan Guru Wang? | *Pakai satu baju lagi | Jangan pergi ke luar | Bawa kucingnya | Tidur lagi
-
-@ b1-35 | 安妮生病了 | Ani sakit
-! 安妮 | Ānnī | Ani (nama orang)
-! 大文 | Dàwén | Da Wen (nama orang)
-! 王 | Wáng | Wang (nama marga)
-王老师问：“安妮，你怎么了？” | Guru Wang bertanya, "Ani, kamu kenapa?"
-安妮说：“我觉得有点儿冷，不想吃饭。” | Ani berkata, "Saya merasa agak kedinginan, tidak mau makan."
-王老师说：“你生病了，我们去医院看病吧。” | Guru Wang berkata, "Kamu sakit, ayo kita berobat ke rumah sakit."
-医生说：“没事，多喝水，休息两天。” | Dokter berkata, "Tidak apa-apa, banyak minum air dan istirahat dua hari."
-“明天不要去上课。” | "Besok jangan masuk kelas."
-
-下午，大文来看安妮。 | Sore hari, Da Wen datang menjenguk Ani.
-大文说：“我给你买了些水果。你的病好一点儿了吗？” | Da Wen berkata, "Aku belikan kamu buah. Sakitmu sudah agak mendingan?"
-安妮说：“好一点儿了，谢谢你！” | Ani berkata, "Sudah agak mendingan, terima kasih!"
-大文说：“你睡吧，我回家了。” | Da Wen berkata, "Tidurlah, aku pulang dulu."
-? Apa pesan dokter? | *Banyak minum air dan istirahat | Banyak makan buah | Pergi ke sekolah | Tidur di rumah sakit
-? Apa yang dibawa Da Wen? | *Buah | Bakpao | Buku | Air
-? Bagaimana keadaan Ani pada sore hari? | *Agak mendingan | Sudah sembuh | Lebih parah | Masih di rumah sakit
-
-@ b1-36 | 上汉语课 | Ikut pelajaran bahasa Mandarin
-! 安妮 | Ānnī | Ani (nama orang)
-! 王 | Wáng | Wang (nama marga)
-王老师说：“同学们，今天我们学第三课。” | Guru Wang berkata, "Anak-anak, hari ini kita belajar pelajaran ketiga."
-安妮问：“老师，我有一个问题。这个字怎么读？” | Ani bertanya, "Bu Guru, saya punya pertanyaan. Huruf ini bagaimana membacanya?"
-王老师说：“请大家听一下。我读，你们也读。” | Guru Wang berkata, "Semuanya dengarkan sebentar. Saya membaca, kalian juga membaca."
-王老师说：“很好，再读一下！” | Guru Wang berkata, "Bagus, baca sekali lagi!"
-安妮问：“这个汉字，我写对了吗？” | Ani bertanya, "Hanzi ini, apakah saya sudah menulisnya dengan benar?"
-王老师说：“对了，你写的字很好看！” | Guru Wang berkata, "Benar, tulisanmu bagus!"
-王老师说：“同学们，上课的时候不要说话。” | Guru Wang berkata, "Anak-anak, jangan mengobrol saat pelajaran."
-
-安妮很喜欢上汉语课，她觉得中文很好听。 | Ani suka sekali pelajaran bahasa Mandarin; menurutnya bahasa Mandarin enak didengar.
-? Pelajaran ke berapa hari ini? | *Ketiga | Pertama | Kedua | Keempat
-? Apa kata Guru Wang tentang tulisan Ani? | *Benar dan bagus | Benar, tetapi terlalu kecil | Salah | Tulis sekali lagi
-? Apa yang tidak boleh dilakukan saat pelajaran? | *Mengobrol | Bertanya | Membaca | Menulis
-
-@ b1-37 | 我们的学校 | Sekolah kami
-! 安妮 | Ānnī | Ani (nama orang)
-! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
-小月说：“安妮姐姐，你的学校真大！” | Xiao Yue berkata, "Kak Ani, kampusmu besar sekali!"
-安妮说：“是，这里有五千个学生。女学生很多，男学生很少。” | Ani berkata, "Ya, di sini ada lima ribu mahasiswa. Mahasiswinya banyak, mahasiswanya sedikit."
-小月说：“我们小学很小。” | Xiao Yue berkata, "SD kami kecil."
-小月问：“那些人正在做什么？” | Xiao Yue bertanya, "Orang-orang itu sedang apa?"
-安妮说：“下课了，有些人在读书，有些人在休息。” | Ani berkata, "Kelas sudah selesai, sebagian membaca buku, sebagian beristirahat."
-小月问：“他们也是大学生吗？” | Xiao Yue bertanya, "Mereka juga mahasiswa?"
-安妮说：“不是，他们是中学生，来看我们大学。” | Ani berkata, "Bukan, mereka murid sekolah menengah, datang melihat universitas kami."
-小月说：“我也想在这儿上学！” | Xiao Yue berkata, "Aku juga mau sekolah di sini!"
-安妮说：“好！上了小学上中学，上了中学上大学！” | Ani berkata, "Bagus! Setelah SD masuk sekolah menengah, setelah itu masuk universitas!"
-? Berapa mahasiswa di kampus Ani? | *Lima ribu | Lima ratus | Seribu | Seratus
-? Siapa yang datang melihat universitas? | *Murid sekolah menengah | Murid SD | Para guru | Teman sekelas Ani
-? Bagaimana SD Xiao Yue? | *Kecil | Besar | Baru | Tidak disebutkan
-
-@ b1-38 | 王先生的工作 | Pekerjaan Tuan Wang
-! 安妮 | Ānnī | Ani (nama orang)
-! 王 | Wáng | Wang (nama marga)
-! 台 | tái | kata satuan untuk mesin, televisi
-安妮问：“王先生，您的公司卖什么？” | Ani bertanya, "Tuan Wang, perusahaan Anda menjual apa?"
-王先生说：“卖电视。公司开了十年了，去年卖了八千台！” | Tuan Wang berkata, "Televisi. Perusahaan ini sudah sepuluh tahun, tahun lalu terjual delapan ribu unit!"
-安妮问：“您几点上班？” | Ani bertanya, "Anda masuk kerja pukul berapa?"
-王先生说：“上午九点上班，下午六点下班。” | Tuan Wang berkata, "Masuk pukul sembilan pagi, pulang pukul enam sore."
-“我开车去公司，要二十分钟。” | "Saya menyetir ke kantor, butuh dua puluh menit."
-安妮问：“您忙吗？” | Ani bertanya, "Anda sibuk?"
-王先生说：“白天很忙，休息的时间很少。” | Tuan Wang berkata, "Siang hari sibuk sekali, waktu istirahatnya sedikit."
-“今天中午我没有休息。” | "Siang tadi saya tidak beristirahat."
-安妮问：“您喜欢这个工作吗？” | Ani bertanya, "Anda suka pekerjaan ini?"
-王先生说：“很喜欢，公司里的人都非常好。” | Tuan Wang berkata, "Suka sekali, orang-orang di perusahaan semuanya baik."
-? Apa yang dijual perusahaan Tuan Wang? | *Televisi | Komputer | Ponsel | Mobil
-? Berapa lama perjalanan Tuan Wang ke kantor? | *Dua puluh menit | Sembilan menit | Setengah jam | Satu jam
-? Mengapa Tuan Wang suka pekerjaannya? | *Orang-orangnya baik | Kantornya dekat | Tidak sibuk | Boleh pulang siang
-
-@ b1-39 | 给妈妈打电话 | Menelepon ibu
-! 安妮 | Ānnī | Ani (nama orang)
+! 王 | Wáng | Wang (nama keluarga)
 ! 北京 | Běijīng | Beijing
-! 王 | Wáng | Wang (nama marga)
-晚上，安妮给妈妈打电话：“喂，妈妈！你能听见吗？” | Malam hari, Ani menelepon ibunya, "Halo, Bu! Bisa dengar?"
-妈妈说：“能听见！你那儿冷不冷？” | Ibu berkata, "Bisa! Di tempatmu dingin tidak?"
-安妮说：“很冷，下雪了。” | Ani berkata, "Dingin sekali, sudah turun salju."
-妈妈问：“王老师和她的家人对你好吗？” | Ibu bertanya, "Guru Wang dan keluarganya baik kepadamu?"
-安妮说：“非常好！我很喜欢住在这里。” | Ani berkata, "Baik sekali! Aku senang tinggal di sini."
-妈妈问：“你明年回家吗？” | Ibu bertanya, "Tahun depan kamu pulang?"
-安妮说：“回！妈妈，你写一下王老师家的电话。” | Ani berkata, "Pulang! Bu, catat nomor telepon rumah Guru Wang, ya."
-“八六五零……” | "Delapan enam lima nol …"
-妈妈说：“好，写好了。现在很晚了，你去睡觉吧。” | Ibu berkata, "Baik, sudah Ibu catat. Sudah malam, tidurlah."
-安妮说：“妈妈，我爱你！” | Ani berkata, "Bu, aku sayang Ibu!"
-? Apa yang dicatat ibu Ani? | *Nomor telepon rumah Guru Wang | Nomor ponsel baru Ani | Tanggal Ani pulang | Nama sekolah Ani
-? Kapan Ani pulang ke Indonesia? | *Tahun depan | Besok | Tahun ini | Bulan depan
-? Bagaimana cuaca di Beijing? | *Dingin dan bersalju | Panas | Hujan terus | Tidak disebutkan
-
-@ b1-40 | 星期日做什么？ | Hari Minggu melakukan apa?
-! 安妮 | Ānnī | Ani (nama orang)
-! 大文 | Dàwén | Da Wen (nama orang)
-! 小月 | Xiǎo Yuè | Xiao Yue (nama orang)
-! 王 | Wáng | Wang (nama marga)
 ! 印尼 | Yìnní | Indonesia
-十二月十九日，星期日，大文来王老师家玩。 | Minggu, 19 Desember, Da Wen datang bermain ke rumah Guru Wang.
-小月问：“大文哥哥，你喜欢做什么？” | Xiao Yue bertanya, "Kak Da Wen, kamu suka melakukan apa?"
-大文说：“我喜欢听歌、看电影，还喜欢做饭。” | Da Wen berkata, "Aku suka mendengarkan lagu, menonton film, juga suka memasak."
-小月说：“我会唱歌！你们想不想听？想听哪个？” | Xiao Yue berkata, "Aku bisa menyanyi! Kalian mau dengar tidak? Mau dengar yang mana?"
-小月唱了中国歌，安妮唱了印尼歌。 | Xiao Yue menyanyikan lagu Tiongkok, Ani menyanyikan lagu Indonesia.
-大文说：“她们唱的歌真好听！” | Da Wen berkata, "Lagu yang mereka nyanyikan merdu sekali!"
-大文做了一些饺子，小月一个人吃了一半！ | Da Wen membuat jiaozi, dan Xiao Yue sendiri menghabiskan setengahnya!
-王老师说：“小朋友，不要吃太多！” | Guru Wang berkata, "Anak kecil, jangan makan terlalu banyak!"
-小月问安妮：“大文哥哥是不是你的男朋友？” | Xiao Yue bertanya kepada Ani, "Kak Da Wen itu pacarmu, ya?"
-安妮说：“不是！我们是好朋友。” | Ani berkata, "Bukan! Kami teman baik."
-? Apa yang dinyanyikan Ani? | *Lagu Indonesia | Lagu Tiongkok | Lagu anak-anak | Ia tidak menyanyi
-? Siapa yang memakan setengah dari jiaozi? | *Xiao Yue | Da Wen | Ani | Guru Wang
-? Siapa Da Wen bagi Ani? | *Teman baik | Pacar | Kakak | Guru
+! 火车站 | huǒchēzhàn | stasiun kereta
+! 机场 | jīchǎng | bandara
+
+@ b1-41 | 你好！ | Halo!
+== 老师，您好！ | Selamat pagi, Bu Guru! | Hari pertama Ani di kampus. Dia mengetuk pintu kantor Guru Wang.
+安妮：老师，您好！ | Selamat pagi, Bu Guru!
+王老师：你好，安妮！ | Halo, Ani!
+请坐！ | Silakan duduk!
+安妮：谢谢老师！ | Terima kasih, Bu Guru!
+王老师：不客气！ | Sama-sama!
+? 3 | Apa yang dikatakan Guru Wang kepada Ani? | *Silakan duduk | Silakan minum teh | Tidak apa-apa | Sampai jumpa
+
+== 大家好！ | Halo semuanya! | Kelas pertama dimulai. Guru Wang menyapa para mahasiswa.
+王老师：同学们，你们好！ | Halo, teman-teman mahasiswa!
+同学们：老师好！ | Selamat pagi, Bu Guru!
+王老师：大家请坐！ | Silakan duduk, semuanya!
+同学们：谢谢老师！ | Terima kasih, Bu Guru!
+? 1 | Siapa yang disapa Guru Wang? | *Para mahasiswa | Para guru lain | Ani saja | Orang tua Ani
+
+== 对不起！ | Maaf! | Di perpustakaan kampus, Ani tidak sengaja menabrak seorang mahasiswa.
+安妮：对不起，对不起！ | Maaf, maaf!
+大文：没关系，没事！ | Tidak apa-apa, tidak masalah!
+你请！ | Silakan duluan!
+安妮：谢谢！ | Terima kasih!
+大文：不客气！再见！ | Sama-sama! Sampai jumpa!
+安妮：再见！ | Sampai jumpa!
+? 2 | Apakah mahasiswa itu marah? | *Tidak, dia bilang tidak apa-apa | Ya, dia langsung pergi | Ya, dia menunggu Ani minta maaf | Tidak, tetapi dia diam saja
+
+@ b1-42 | 认识你很高兴！ | Senang berkenalan denganmu!
+== 你叫什么名字？ | Siapa namamu? | Di kelas, mahasiswa yang kemarin ditabrak Ani duduk di sebelahnya.
+大文：同学，你好！ | Halo!
+安妮：你好！请坐！ | Halo! Silakan duduk!
+大文：谢谢！ | Terima kasih!
+请问，你叫什么名字？ | Boleh tahu, siapa namamu?
+安妮：我叫安妮。你呢？ | Namaku Ani. Kamu?
+大文：我叫大文。 | Namaku Da Wen.
+? 4 | Apa yang ditanyakan Da Wen? | *Nama Ani | Umur Ani | Asal Ani | Nama guru mereka
+
+== 我不是大文 | Aku bukan Da Wen | Keesokan harinya, Ani memanggil seseorang yang dari belakang mirip Da Wen.
+安妮：大文，你好！ | Halo, Da Wen!
+学生：你好！我不是大文。 | Halo! Aku bukan Da Wen.
+安妮：对不起！ | Maaf!
+学生：没事！ | Tidak apa-apa!
+请问，你是安妮吗？ | Maaf, apakah kamu Ani?
+安妮：是，我是安妮。 | Ya, aku Ani.
+学生：你好，安妮！我是大文的同学。 | Halo, Ani! Aku teman sekelas Da Wen.
+? 7 | Siapa mahasiswa itu? | *Teman sekelas Da Wen | Kakak Da Wen | Guru Da Wen | Teman sekelas Guru Wang
+
+== 王先生 | Tuan Wang | Ani akan tinggal di rumah Guru Wang. Di pintu, suami Guru Wang sudah menunggu.
+安妮：您好！请问，您是王先生吗？ | Selamat sore! Maaf, apakah Anda Tuan Wang?
+王先生：是！你是安妮吗？ | Ya! Apakah kamu Ani?
+安妮：是，我是安妮。 | Ya, saya Ani.
+王先生：认识你很高兴！ | Senang berkenalan denganmu!
+安妮：认识您，我也很高兴！ | Saya juga senang berkenalan dengan Anda!
+王先生：请坐，请坐！ | Silakan duduk!
+? 5 | Bagaimana perasaan Ani? | *Dia juga senang | Dia takut | Dia sangat lelah | Dia ingin pulang
+
+@ b1-43 | 我的朋友 | Temanku
+== 你是哪国人？ | Kamu orang mana? | Sebelum kelas mulai, Da Wen dan Ani mengobrol. Di dekat mereka duduk dua mahasiswa lain.
+大文：安妮，你是哪_国_人？ | Ani, kamu orang mana?
+安妮：我是印尼人。你呢？ | Aku orang Indonesia. Kamu?
+大文：我是中国人。 | Aku orang Tiongkok.
+安妮：他们也是中国人吗？ | Mereka juga orang Tiongkok?
+大文：不是，他们是印尼人。 | Bukan, mereka orang Indonesia.
+安妮：是吗？我们都是印尼人！ | Oh ya? Kami semua orang Indonesia!
+? 5 | Dua mahasiswa itu orang mana? | *Indonesia | Tiongkok | Jepang | Tidak disebutkan
+? 3 | Da Wen orang mana? | *Tiongkok | Indonesia | Jepang | Tidak disebutkan
+
+== 她是谁？ | Siapa dia? | Ani memperlihatkan foto lama kepada Da Wen.
+大文：她是谁？ | Dia siapa?
+安妮：她是我姐姐。 | Dia kakak perempuanku.
+大文：你姐姐也是学生吗？ | Kakakmu juga pelajar?
+安妮：是，她也是学生。 | Ya, dia juga pelajar.
+大文：他呢？他是谁？ | Kalau dia? Dia siapa?
+安妮：他是我姐姐的同学。 | Dia teman sekelas kakakku.
+? 6 | Siapa laki-laki di foto itu? | *Teman sekelas kakak Ani | Kakak laki-laki Ani | Guru kakak Ani | Teman sekelas Da Wen
+
+== 这是什么？ | Ini apa? | Xiao Yue, putri Guru Wang, masuk ke kamar Ani dan melihat mejanya.
+小月：安妮姐姐，这是什么？ | Kak Ani, ini apa?
+安妮：这是我的中文书。 | Ini buku bahasa Mandarinku.
+小月：那是谁的书？ | Itu buku siapa?
+安妮：那是我朋友的书。 | Itu buku temanku.
+小月：你朋友是大学生吗？ | Temanmu mahasiswa?
+安妮：是，他叫大文。 | Ya, namanya Da Wen.
+小月：他是你的男朋友吗？ | Dia pacarmu?
+安妮：不是！ | Bukan!
+? 4 | Buku siapa yang ada di kamar Ani, selain bukunya sendiri? | *Buku Da Wen | Buku Guru Wang | Buku Xiao Yue | Buku kakak Ani
+? 8 | Apakah Da Wen pacar Ani? | *Bukan, dia temannya | Ya, kata Xiao Yue | Ya, kata Ani | Bukan, dia gurunya
+
+@ b1-44 | 我家有七口人 | Ada tujuh orang di keluargaku
+== 你家有几口人？ | Ada berapa orang di keluargamu? | Di meja makan, Tuan Wang bertanya tentang keluarga Ani.
+王先生：安妮，你家有几口人？ | Ani, ada berapa orang di keluargamu?
+安妮：我家有七口人。 | Di keluarga saya ada tujuh orang.
+王先生：七口人？都有谁？ | Tujuh orang? Siapa saja?
+安妮：有爸爸、妈妈、哥哥、姐姐、弟弟、妹妹和我。 | Ada ayah, ibu, kakak laki-laki, kakak perempuan, adik laki-laki, adik perempuan, dan saya.
+小月：安妮姐姐，我也是你妹妹！ | Kak Ani, aku juga adikmu!
+? 2 | Ada berapa orang di keluarga Ani? | *Tujuh | Empat | Lima | Enam
+? 5 | Apa kata Xiao Yue? | *Dia juga adik Ani | Dia punya tujuh kakak | Dia ingin punya adik | Dia sudah kenal keluarga Ani
+
+== 王老师的孩子 | Anak-anak Guru Wang | Di dinding ada foto keluarga. Ani belum mengenal semua orang di foto itu.
+安妮：王老师，他是您儿子吗？ | Bu Guru, dia putra Ibu?
+王老师：是，他是大学生。 | Ya, dia mahasiswa.
+安妮：您有几个孩子？ | Ibu punya berapa anak?
+王老师：两个，小月是我女儿。 | Dua, Xiao Yue putri saya.
+安妮：她是谁？ | Kalau dia siapa?
+王老师：她是我儿子的女朋友。 | Dia pacar putra saya.
+? 4 | Berapa anak Guru Wang? | *Dua | Satu | Tiga | Empat
+? 6 | Siapa perempuan di foto itu? | *Pacar putra Guru Wang | Putri Guru Wang | Adik Guru Wang | Teman sekelas Xiao Yue
+
+== 你多大？ | Berapa umurmu? | Xiao Yue sedang belajar berhitung dengan jarinya.
+安妮：小月，你几岁？ | Xiao Yue, berapa umurmu?
+小月：一、二、三、四、五、六！我六岁！ | Satu, dua, tiga, empat, lima, enam! Aku enam tahun!
+安妮姐姐，你多大？ | Kak Ani, umurmu berapa?
+安妮：我今年十九岁。 | Tahun ini aku sembilan belas tahun.
+你有弟弟和妹妹吗？ | Kamu punya adik laki-laki dan adik perempuan?
+小月：没有，我有一个哥哥。 | Tidak, aku punya seorang kakak laki-laki.
+? 4 | Berapa umur Ani? | *Sembilan belas tahun | Enam belas tahun | Dua puluh tahun | Tujuh belas tahun
+? 6 | Siapa saudara kandung Xiao Yue? | *Seorang kakak laki-laki | Seorang kakak perempuan | Seorang adik laki-laki | Dia anak tunggal
+
+@ b1-45 | 明天休息 | Besok libur
+== 今天几号？ | Tanggal berapa hari ini? | Pelajaran terakhir minggu ini baru selesai. Ani lupa tanggal.
+安妮：大文，今天几号？ | Da Wen, hari ini tanggal berapa?
+大文：今天十月十五号。 | Hari ini tanggal 15 Oktober.
+安妮：今天是星期四吗？ | Apakah hari ini hari Kamis?
+大文：不是，今天星期五。 | Bukan, hari ini hari Jumat.
+安妮：明天星期六，我休息！ | Besok hari Sabtu, aku libur!
+大文：我也休息！ | Aku juga libur!
+? 4 | Hari apa sekarang? | *Jumat | Kamis | Sabtu | Minggu
+? 2 | Tanggal berapa sekarang? | *15 Oktober | 5 Oktober | 10 Mei | 4 Oktober
+
+== 谁会做饭？ | Siapa yang bisa memasak? | Tuan Wang sedang di dapur. Baunya sedap sekali.
+王先生：安妮，你会做饭吗？ | Ani, kamu bisa memasak?
+安妮：不会。您会吗？ | Tidak. Anda bisa?
+王先生：会！我会做饺子，也会做面条儿。 | Bisa! Saya bisa membuat pangsit, juga bisa membuat mi.
+小月：爸爸做的菜很好吃！ | Masakan Ayah enak!
+王先生：星期天我们做饺子，好吗？ | Hari Minggu kita membuat pangsit, ya?
+安妮：好！谢谢您！ | Baik! Terima kasih!
+? 3 | Apa saja yang bisa dibuat Tuan Wang? | *Pangsit dan mi | Nasi dan sup | Roti dan kue | Pangsit saja
+? 5 | Apa yang akan mereka lakukan hari Minggu? | *Membuat pangsit bersama | Makan di luar | Belajar bahasa Mandarin | Membeli mi
+
+== 新衣服 | Baju baru | Hari Minggu pagi. Xiao Yue melihat baju yang belum pernah dipakai Ani.
+小月：安妮姐姐，你的衣服真好看！ | Kak Ani, bajumu bagus sekali!
+安妮：你喜欢吗？ | Kamu suka?
+小月：很喜欢！是新的吗？ | Suka sekali! Itu baru?
+安妮：是，是我妈妈做的。 | Ya, itu buatan ibuku.
+小月：这件小的是谁的？ | Yang kecil ini punya siapa?
+安妮：是你的！ | Punyamu!
+小月：谢谢安妮姐姐！ | Terima kasih, Kak Ani!
+? 4 | Siapa yang membuat baju Ani? | *Ibunya | Kakaknya | Guru Wang | Ani sendiri
+? 6 | Untuk siapa baju yang kecil? | *Xiao Yue | Adik Ani | Putra Guru Wang | Teman sekelas Ani
+
+@ b1-46 | 你去哪儿？ | Kamu mau ke mana?
+== 王老师家的电话 | Telepon rumah Guru Wang | Da Wen ingin menelepon Guru Wang, tetapi tidak punya nomornya.
+大文：安妮，王老师家的电话是多少？ | Ani, berapa nomor telepon rumah Guru Wang?
+安妮：六二七九，八零五三。 | 6279 8053.
+大文：六二七九，八零五三，对吗？ | 6279 8053, benar?
+安妮：对！ | Benar!
+大文：你的手机号呢？ | Kalau nomor ponselmu?
+安妮：你看，是这个。 | Lihat, yang ini.
+大文：好，谢谢！ | Baik, terima kasih!
+? 2 | Dua angka terakhir telepon Guru Wang adalah … | *53 | 79 | 80 | 62
+? 6 | Bagaimana Ani memberikan nomor ponselnya? | *Dia memperlihatkannya | Dia menuliskannya di buku | Dia menelepon Da Wen | Dia tidak memberikannya
+
+== 去超市 | Ke supermarket | Sore hari, Ani memakai sepatunya. Xiao Yue langsung mendekat.
+安妮：小月，我想去超市买东西。 | Xiao Yue, aku mau ke supermarket, belanja.
+小月：你想买什么？ | Kamu mau beli apa?
+安妮：水果和牛奶。你也去吗？ | Buah dan susu. Kamu ikut?
+小月：去！我想买包子！ | Ikut! Aku mau beli bakpao!
+安妮：好，我们去吧！ | Baik, ayo kita pergi!
+? 3 | Apa yang mau dibeli Ani? | *Buah dan susu | Bakpao dan susu | Buah dan mi | Baju dan buah
+? 4 | Apa yang mau dibeli Xiao Yue? | *Bakpao | Pangsit | Buah | Dia tidak ikut
+
+== 去火车站 | Ke stasiun | Di depan kampus, Ani melihat Da Wen berjalan cepat-cepat.
+安妮：大文，你去哪儿？ | Da Wen, kamu mau ke mana?
+大文：去火车站。我爸爸今天坐火车来北京。 | Ke stasiun. Hari ini ayahku datang ke Beijing naik kereta.
+安妮：他来工作吗？ | Dia datang untuk bekerja?
+大文：不是，他来看我。 | Bukan, dia datang menjengukku.
+安妮：真好！你怎么去？ | Senangnya! Kamu naik apa ke sana?
+大文：坐出租车去。再见！ | Naik taksi. Sampai jumpa!
+? 4 | Untuk apa ayah Da Wen datang? | *Menjenguk Da Wen | Bekerja di Beijing | Berobat | Membeli baju
+? 6 | Naik apa Da Wen ke stasiun? | *Taksi | Kereta | Mobil ayahnya | Dia berjalan kaki
+
+@ b1-47 | 几点见？ | Bertemu jam berapa?
+== 现在几点？ | Jam berapa sekarang? | Da Wen dan Ani sudah sampai di kampus. Ani belum makan apa-apa.
+安妮：大文，现在几点？ | Da Wen, sekarang jam berapa?
+大文：八点二十_分。 | Jam delapan lewat dua puluh menit.
+安妮：我们几点上课？ | Kelas kita mulai jam berapa?
+大文：八点半，还有十_分钟。 | Setengah sembilan, masih sepuluh menit lagi.
+安妮：我想去买一个包子。 | Aku mau membeli bakpao.
+大文：好，我们去吧！ | Baik, ayo kita ke sana!
+? 4 | Jam berapa kelas mereka mulai? | *08.30 | 08.20 | 08.10 | 09.30
+? 5 | Apa yang mau dilakukan Ani sebelum kelas? | *Membeli bakpao | Minum susu di rumah | Menelepon gurunya | Pulang sebentar
+
+== 几点睡觉？ | Tidur jam berapa? | Malam hari, Xiao Yue belum mau tidur. Dia bertanya terus.
+小月：安妮姐姐，你早上几点起床？ | Kak Ani, kamu bangun jam berapa pagi-pagi?
+安妮：六点半。我上午有课。 | Setengah tujuh. Pagi aku ada kelas.
+小月：几点下课？ | Selesai jam berapa?
+安妮：十二点。下午我看书。 | Jam dua belas. Sorenya aku membaca buku.
+小月：你晚上几点睡觉？ | Malam kamu tidur jam berapa?
+安妮：十点。你呢？ | Jam sepuluh. Kamu?
+小月：我九点睡觉。 | Aku tidur jam sembilan.
+安妮：小月，现在九点十_分，去睡觉吧！ | Xiao Yue, sekarang sudah jam sembilan lewat sepuluh, tidurlah!
+? 6 | Jam berapa Ani tidur? | *Sepuluh malam | Sembilan malam | Setengah tujuh | Dua belas malam
+? 8 | Kenapa Ani menyuruh Xiao Yue tidur? | *Sudah lewat jam tidurnya | Dia sakit | Besok dia harus bangun lebih pagi | Ani mau membaca buku
+
+== 去看电影 | Menonton film | Kelas sudah selesai. Da Wen punya rencana untuk malam ini.
+大文：安妮，今天晚上你有事吗？ | Ani, malam ini kamu ada acara?
+安妮：没有。什么事？ | Tidak. Ada apa?
+大文：我们去看电影吧！ | Ayo kita nonton film!
+安妮：好！几点的电影？ | Boleh! Filmnya jam berapa?
+大文：七点半。我们七点在电影院见，好吗？ | Setengah delapan. Kita bertemu jam tujuh di bioskop, ya?
+安妮：好，晚上见！ | Oke, sampai nanti malam!
+? 5 | Jam berapa mereka bertemu? | *Jam tujuh | Setengah delapan | Jam enam | Setengah tujuh
+? 5 | Di mana mereka bertemu? | *Di bioskop | Di kampus | Di rumah Guru Wang | Di supermarket
+
+@ b1-48 | 在哪儿？ | Di mana?
+== 爸爸妈妈的工作 | Pekerjaan Ayah dan Ibu | Sambil menunggu film mulai, Ani dan Da Wen bercerita tentang orang tua mereka.
+大文：安妮，你爸爸做什么工作？ | Ani, apa pekerjaan ayahmu?
+安妮：他是老师，在中学工作。 | Dia guru, bekerja di sekolah menengah.
+大文：我妈妈也是老师，她在小学工作。 | Ibuku juga guru, dia bekerja di sekolah dasar.
+安妮：王先生在公司工作，他很忙。 | Tuan Wang bekerja di perusahaan, dia sibuk sekali.
+大文：他几点下班？ | Jam berapa dia pulang kerja?
+安妮：早上八点上班，晚上六点下班。 | Masuk jam delapan pagi, pulang jam enam sore.
+? 2 | Di mana ayah Ani bekerja? | *Di sekolah menengah | Di sekolah dasar | Di perusahaan | Di universitas
+? 6 | Jam berapa Tuan Wang pulang kerja? | *Enam sore | Delapan malam | Tujuh malam | Tidak disebutkan
+
+== 书店在哪儿？ | Di mana toko bukunya? | Ani mencari toko buku. Dia bertanya kepada seorang wanita di jalan.
+安妮：您好！请问，书店在哪儿？ | Selamat siang! Permisi, di mana toko bukunya?
+女士：你看，前边是医院，书店在医院后边。 | Lihat, di depan itu rumah sakit, toko bukunya di belakang rumah sakit.
+安妮：那儿也有饭店吗？ | Di sana ada rumah makan juga?
+女士：有，书店外边有两个饭店，还有一个小商店。 | Ada, di luar toko buku ada dua rumah makan, ada toko kecil juga.
+安妮：谢谢您！ | Terima kasih!
+女士：不客气！ | Sama-sama!
+? 2 | Di mana toko bukunya? | *Di belakang rumah sakit | Di depan rumah sakit | Di dalam rumah sakit | Di belakang rumah makan
+? 4 | Ada berapa rumah makan di sana? | *Dua | Satu | Tiga | Tidak ada
+
+== 手机在哪儿？ | Di mana ponselku? | Ani mau berangkat, tetapi ponselnya tidak ada. Xiao Yue ikut mencari.
+安妮：小月，我的手机在哪儿？ | Xiao Yue, di mana ponselku?
+小月：在桌子上吗？ | Di atas meja?
+安妮：不在，椅子上也没有。 | Tidak, di atas kursi juga tidak ada.
+小月：在房间里吗？ | Di dalam kamar?
+安妮：房间里也没有。 | Di kamar juga tidak ada.
+小月：你看，在小猫下边！ | Lihat, di bawah si kucing!
+? 6 | Di mana ponsel Ani? | *Di bawah kucing | Di atas meja | Di bawah kursi | Di dalam tas
+
+@ b1-49 | 明天做什么？ | Besok mau apa?
+== 我的房间 | Kamarku | Ani menelepon ibunya lewat video dan memperlihatkan kamarnya.
+妈妈：安妮，这是你的房间吗？真漂亮！ | Ani, ini kamarmu? Bagus sekali!
+安妮：是，我很喜欢住在这里。 | Ya, aku suka sekali tinggal di sini.
+妈妈：桌子上是什么？ | Apa itu di atas meja?
+安妮：是我的电脑。桌子上还有很多书。 | Itu komputerku. Di atas meja juga ada banyak buku.
+妈妈：椅子上呢？ | Di atas kursi?
+安妮：椅子上有两只{zhī}小猫，它们是小月的。 | Di atas kursi ada dua ekor kucing kecil, itu punya Xiao Yue.
+? 4 | Apa yang ada di atas meja? | *Komputer dan buku | Ponsel dan buku | Baju dan komputer | Dua ekor kucing
+? 6 | Kucing siapa itu? | *Xiao Yue | Ani | Ibu Ani | Da Wen
+
+== 第三课 | Pelajaran ketiga | Guru Wang mengajar di kelas Ani. Ani mengangkat tangan.
+王老师：同学们，今天我们学第三课。 | Teman-teman, hari ini kita belajar pelajaran ketiga.
+安妮：老师，我有一个问题。 | Bu Guru, saya ada satu pertanyaan.
+这个汉字怎么读？ | Hanzi ini bagaimana bacanya?
+王老师：大家听，我读，你们也读。 | Dengarkan, saya baca, kalian baca juga.
+安妮，你会写这个字吗？ | Ani, kamu bisa menulis huruf ini?
+安妮：会。老师，您看，对吗？ | Bisa. Bu Guru, lihat, benar?
+王老师：对！你写的字很好看！ | Benar! Tulisanmu bagus!
+? 1 | Pelajaran ke berapa hari ini? | *Ketiga | Kedua | Keempat | Pertama
+? 7 | Apa kata Guru Wang tentang tulisan Ani? | *Benar dan bagus | Salah satu goresannya | Terlalu kecil | Harus ditulis lagi
+
+== 去看小狗 | Melihat anak anjing | Da Wen menelepon Ani untuk membuat rencana besok.
+大文：安妮，明天你做什么？ | Ani, besok kamu mau apa?
+安妮：上午我在学校学习汉语，中午回家。 | Pagi aku belajar bahasa Mandarin di sekolah, siang pulang.
+大文：下午我们去玩，怎么样？ | Sorenya kita jalan-jalan, bagaimana?
+安妮：好！去哪里？ | Boleh! Ke mana?
+大文：去我朋友家，他家有三只{zhī}小狗。 | Ke rumah temanku, di rumahnya ada tiga anak anjing.
+安妮：真的？我很喜欢狗！ | Sungguh? Aku suka sekali anjing!
+? 2 | Di mana Ani besok pagi? | *Di sekolah | Di rumah | Di rumah teman Da Wen | Di toko buku
+? 5 | Apa yang ada di rumah teman Da Wen? | *Tiga anak anjing | Tiga ekor kucing | Seekor anjing besar | Banyak buku
+
+@ b1-50 | 多少钱？ | Berapa harganya?
+== 买苹果 | Membeli apel | Sesudah kelas, Ani membeli buah di dekat kampus.
+安妮：请问，苹果怎么卖？ | Permisi, apelnya dijual berapa?
+先生：十块钱四个。 | Sepuluh yuan empat buah.
+安妮：真便宜！我买八个。 | Murah sekali! Saya beli delapan.
+先生：好，二十块钱。 | Baik, dua puluh yuan.
+安妮：给您！ | Ini uangnya!
+先生：谢谢！ | Terima kasih!
+? 3 | Berapa apel yang dibeli Ani? | *Delapan | Empat | Sepuluh | Dua puluh
+? 4 | Berapa yang dibayar Ani? | *Dua puluh yuan | Sepuluh yuan | Empat puluh yuan | Delapan yuan
+
+== 新杯子 | Gelas baru | Ani dan Xiao Yue mencari gelas untuk diri mereka sendiri.
+小月：安妮姐姐，这边的杯子真好看！ | Kak Ani, gelas di sebelah sini bagus sekali!
+安妮：一个一百二十元，太贵了！ | Satunya seratus dua puluh yuan, terlalu mahal!
+小月：那边的呢？ | Kalau yang di sebelah sana?
+安妮：那边的便宜，两个三十元。 | Yang di sana murah, dua buah tiga puluh yuan.
+小月：你喜欢哪个？ | Kamu suka yang mana?
+安妮：我喜欢那个小的。 | Aku suka yang kecil itu.
+小月：我也喜欢！我们买两个吧！ | Aku juga suka! Ayo kita beli dua!
+? 2 | Kenapa mereka tidak membeli gelas yang pertama? | *Terlalu mahal | Terlalu besar | Kurang bagus | Hanya ada satu
+? 4 | Berapa yang akan mereka bayar? | *Tiga puluh yuan | Seratus dua puluh yuan | Lima belas yuan | Enam puluh yuan
+
+== 大文买衣服 | Da Wen membeli baju | Da Wen butuh baju baru. Dia mengajak Ani ke toko.
+大文：安妮，我穿这件怎么样？ | Ani, bagaimana kalau aku pakai yang ini?
+安妮：大文，这些都是女士的衣服！ | Da Wen, ini semua baju wanita!
+大文：是吗？男的在哪儿？ | Oh ya? Yang untuk pria di mana?
+安妮：在那边，那些都是。 | Di sebelah sana, itu semua.
+大文：你看，这件呢？ | Lihat, kalau yang ini?
+安妮：很好看，不大也不小！ | Bagus, tidak besar dan tidak kecil!
+大文：一千块！太贵了，我们去那个小店吧！ | Seribu yuan! Terlalu mahal, kita ke toko kecil itu saja!
+? 2 | Apa yang salah dengan baju pertama? | *Itu baju wanita | Terlalu mahal | Terlalu kecil | Itu baju Ani
+? 7 | Kenapa mereka pergi ke toko lain? | *Bajunya terlalu mahal | Bajunya terlalu besar | Tokonya sudah tutup | Tidak ada baju pria
+
+@ b1-51 | 你在做什么？ | Kamu sedang apa?
+== 妈妈的电话 | Telepon dari Ibu | Malam hari, ibu Ani menelepon dari Indonesia.
+妈妈：喂，安妮！你在做什么呢？ | Halo, Ani! Kamu sedang apa?
+安妮：我正在吃晚饭。 | Aku sedang makan malam.
+妈妈：吃什么？ | Makan apa?
+安妮：米饭和菜，都是王先生做的。 | Nasi dan lauk, semuanya buatan Tuan Wang.
+弟弟和妹妹呢？ | Adik-adik sedang apa?
+妈妈：他们在看电视。你白天有时间吗？ | Mereka sedang menonton TV. Siang hari kamu punya waktu?
+安妮：没有，白天我很忙。 | Tidak, siang hari aku sibuk.
+妈妈：好，我晚上给你打电话。 | Baik, Ibu meneleponmu malam hari saja.
+? 2 | Apa yang sedang dilakukan Ani? | *Makan malam | Memasak | Belajar | Menonton TV
+? 8 | Kapan ibunya akan menelepon? | *Malam hari | Pagi hari | Siang hari | Hari Minggu
+
+== 唱歌 | Menyanyi | Xiao Yue bosan. Dia mengetuk pintu kamar Ani.
+小月：安妮姐姐，你忙不忙？ | Kak Ani, kamu sibuk tidak?
+安妮：不忙。你想做什么？ | Tidak. Kamu mau apa?
+小月：我们去外边玩，好不好？ | Kita main ke luar, mau tidak?
+安妮：现在八点半，太晚了。 | Sekarang setengah sembilan, sudah terlalu malam.
+小月：那我们唱歌吧！你会不会唱中国歌？ | Kalau begitu, kita menyanyi saja! Kamu bisa menyanyikan lagu Tiongkok?
+安妮：会一点儿。你听！ | Bisa sedikit. Dengar, ya!
+小月：真好听！ | Merdu sekali!
+? 4 | Kenapa mereka tidak main ke luar? | *Sudah terlalu malam | Ani sibuk | Di luar hujan | Xiao Yue sakit
+? 6 | Bisakah Ani menyanyikan lagu Tiongkok? | *Bisa sedikit | Tidak bisa sama sekali | Bisa, tetapi dia malu | Hanya bersama Da Wen
+
+== 找书 | Mencari buku | Ani membongkar tasnya di perpustakaan. Da Wen melihatnya.
+大文：安妮，你在找什么？ | Ani, kamu sedang mencari apa?
+安妮：我在找一本书，明天要给王老师。 | Aku mencari sebuah buku, besok harus kuberikan kepada Guru Wang.
+大文：是什么书？ | Buku apa?
+安妮：一本汉语书。你知道它在哪儿吗？ | Sebuah buku bahasa Mandarin. Kamu tahu di mana bukunya?
+大文：知道，你看！ | Tahu, lihat!
+安妮：是这本！它怎么在你这儿？ | Ini bukunya! Kenapa ada padamu?
+大文：你说这本书很好看，我也要看！ | Katamu buku ini bagus, aku juga mau baca!
+? 2 | Buku itu untuk siapa? | *Guru Wang | Da Wen | Xiao Yue | Ibu Ani
+? 7 | Kenapa bukunya ada pada Da Wen? | *Dia juga mau membacanya | Dia menemukannya di kelas | Guru Wang memberikannya | Dia salah mengambil buku
+
+@ b1-52 | 下雪了 | Turun salju
+== 下雪了！ | Turun salju! | Pagi-pagi, Xiao Yue berlari ke kamar Ani dan membuka jendelanya.
+小月：安妮姐姐，你看，下雪了！ | Kak Ani, lihat, turun salju!
+安妮：真漂亮！印尼没有雪。 | Indah sekali! Di Indonesia tidak ada salju.
+小月：印尼的天气怎么样？ | Bagaimana cuaca di Indonesia?
+安妮：很热，雨也很多。今天那里在下雨。 | Panas, hujannya juga banyak. Hari ini di sana sedang hujan.
+小月：这里很冷，你喜欢吗？ | Di sini dingin sekali, kamu suka?
+安妮：喜欢！我们去外边玩吧！ | Suka! Ayo kita main ke luar!
+小月：好！你要多穿一件衣服！ | Ayo! Kamu harus pakai baju satu lapis lagi!
+? 4 | Bagaimana cuaca di Indonesia? | *Panas dan banyak hujan | Dingin dan bersalju | Tidak panas dan tidak dingin | Dingin dan banyak hujan
+? 7 | Apa pesan Xiao Yue? | *Pakai baju satu lapis lagi | Minum air hangat dulu | Jangan terlalu lama di luar | Bawa si kucing
+
+== 你怎么了？ | Kamu kenapa? | Keesokan paginya, Ani tidak keluar dari kamarnya.
+王老师：安妮，你怎么了？ | Ani, kamu kenapa?
+安妮：王老师，我觉得有点儿冷，不想吃饭。 | Bu Guru, saya merasa agak kedinginan, tidak mau makan.
+王老师：你生病了！来，喝一点儿水。 | Kamu sakit! Ini, minum air sedikit.
+安妮：今天我不能去上课了。 | Hari ini saya tidak bisa masuk kelas.
+王老师：没关系，你睡吧，我去买些水果。 | Tidak apa-apa, tidurlah, saya pergi membeli buah.
+下午我们去看病。 | Nanti sore kita pergi berobat.
+? 2 | Bagaimana keadaan Ani? | *Kedinginan dan tidak mau makan | Lapar sekali | Kepanasan dan haus | Mengantuk, tetapi sehat
+? 6 | Apa yang akan mereka lakukan nanti sore? | *Pergi berobat | Pergi ke kelas | Main salju lagi | Membeli makanan
+
+== 在医院 | Di rumah sakit | Sore itu, dokter memeriksa Ani.
+医生：你好！你觉得怎么样？ | Selamat sore! Apa yang Anda rasakan?
+安妮：我昨天觉得很冷，今天觉得很热。 | Kemarin saya kedinginan, hari ini saya merasa kepanasan.
+医生：你昨天在外边玩雪了，对吗？ | Kemarin Anda main salju di luar, benar?
+安妮：对。医生，我明天能去上课吗？ | Benar. Dokter, besok saya bisa masuk kelas?
+医生：不能。你的病没事，休息两天吧。 | Tidak bisa. Sakit Anda tidak parah, istirahatlah dua hari.
+这两天不要去外边，要多喝水！ | Dua hari ini jangan ke luar, dan banyak minum air!
+? 5 | Berapa hari Ani harus beristirahat? | *Dua hari | Satu hari | Tiga hari | Seminggu
+? 6 | Apa yang tidak boleh dilakukan Ani? | *Pergi ke luar | Minum banyak air | Tidur siang | Membaca buku
+
+@ b1-53 | 你们吃什么？ | Kalian mau makan apa?
+== 吃午饭 | Makan siang | Ani sudah sembuh. Da Wen mengajaknya ke rumah makan kecil di dekat kampus.
+大文：安妮，午饭你想吃什么？ | Ani, kamu mau makan siang apa?
+安妮：饺子！ | Pangsit!
+大文：你好！我们要三十个饺子，还要一个菜。 | Permisi! Kami pesan tiga puluh pangsit, dan satu lauk lagi.
+服务员：好。你们喝什么？ | Baik. Mau minum apa?
+安妮：请给我们一些茶。 | Tolong beri kami teh.
+服务员：来，请喝茶！ | Ini, silakan diminum tehnya!
+? 3 | Apa yang mereka pesan? | *Tiga puluh pangsit dan satu lauk | Dua piring mi | Tiga puluh pangsit dan mi | Tiga belas pangsit dan satu lauk
+? 5 | Apa yang mereka minum? | *Teh | Air | Susu | Mereka tidak minum
+
+== 可以坐这儿吗？ | Boleh duduk di sini? | Di kantin kampus, hampir semua kursi terisi.
+安妮：请问，这儿可以坐吗？ | Permisi, boleh saya duduk di sini?
+女士：可以，请坐！ | Boleh, silakan duduk!
+安妮：谢谢！我想问一下，您吃的是什么？ | Terima kasih! Saya mau tanya, yang Anda makan itu apa?
+女士：鸡蛋饺子，非常好吃！你吃一个吧！ | Pangsit telur, enak sekali! Cobalah satu!
+安妮：真好吃！您在哪儿买的？ | Enak sekali! Anda beli di mana?
+女士：不是买的，是我做的！ | Bukan beli, ini buatan saya!
+? 4 | Apa yang dimakan wanita itu? | *Pangsit isi telur | Mi telur | Nasi dan telur | Roti telur
+? 6 | Dari mana makanan itu? | *Dia membuatnya sendiri | Dia membelinya di kantin | Dia membelinya di supermarket | Dari temannya
+
+== 一人一半 | Masing-masing separuh | Minggu pagi di rumah keluarga Wang. Semua orang sudah duduk di meja makan.
+小月：妈妈，今天早饭吃什么？ | Bu, hari ini sarapannya apa?
+王老师：面包和鸡蛋，还有牛奶。 | Roti dan telur, ada susu juga.
+小月：这个面包真大！安妮姐姐，我们一人一半吧！ | Roti ini besar sekali! Kak Ani, kita bagi dua, yuk!
+安妮：好！给你！ | Boleh! Ini bagianmu!
+小月：妈妈，请再给我一个鸡蛋！ | Bu, minta satu telur lagi!
+王老师：好。小朋友，吃饭的时候不要说话！ | Baik. Anak kecil, waktu makan jangan bicara!
+小月：妈妈，你也在说话！ | Ibu juga sedang bicara!
+? 3 | Apa yang dibagi dua? | *Roti | Telur | Susu | Bakpao
+? 6 | Apa yang tidak boleh dilakukan waktu makan? | *Berbicara | Bermain ponsel | Minum susu | Berdiri
+
+@ b1-54 | 昨天做什么了？ | Kemarin melakukan apa?
+== 五本书 | Lima buku | Senin pagi, Da Wen bertanya tentang akhir pekan Ani.
+大文：安妮，星期日你做什么了？ | Ani, hari Minggu kamu melakukan apa?
+安妮：我和小月去书店，买了五本书。 | Aku dan Xiao Yue ke toko buku, membeli lima buku.
+大文：都是什么书？ | Buku apa saja?
+安妮：有的是汉语书，有的是小学生看的书。 | Ada yang buku bahasa Mandarin, ada yang buku untuk murid SD.
+大文：小月上学了吗？ | Xiao Yue sudah sekolah?
+安妮：上学了，她很喜欢读书。 | Sudah, dia suka sekali belajar.
+? 2 | Berapa buku yang mereka beli? | *Lima | Dua | Tiga | Empat
+? 6 | Apa yang disukai Xiao Yue? | *Belajar | Menyanyi | Bermain salju | Menonton film
+
+== 来看大学 | Melihat universitas | Xiao Yue ikut ke kampus Ani. Hari ini kampus lebih ramai daripada biasanya.
+小月：安妮姐姐，你们大学真大！ | Kak Ani, universitasmu besar sekali!
+安妮：对，学生也很多，有八千个人。 | Ya, mahasiswanya juga banyak, ada delapan ribu orang.
+小月：男学生多，女学生少，对吗？ | Mahasiswa laki-laki banyak, yang perempuan sedikit, benar?
+安妮：不对，女学生多。 | Salah, yang perempuan lebih banyak.
+小月：那些姐姐也是大学生吗？ | Kakak-kakak itu juga mahasiswa?
+安妮：不是，她们是中学生，有些人明年想来这儿上大学。 | Bukan, mereka murid sekolah menengah. Sebagian ingin kuliah di sini tahun depan.
+小月：我明年也来！ | Aku tahun depan juga ke sini!
+? 2 | Berapa banyak mahasiswa di sana? | *Delapan ribu | Delapan ratus | Seribu | Delapan puluh
+? 6 | Siapa kakak-kakak itu? | *Murid sekolah menengah | Mahasiswa baru | Para guru | Murid sekolah dasar
+
+== 外边是谁？ | Siapa di luar? | Malam itu dingin sekali. Terdengar suara di depan pintu.
+王老师：安妮，你听见了吗？外边有人吗？ | Ani, kamu dengar? Apa ada orang di luar?
+安妮：听见了，我去看一下。 | Dengar, saya lihat dulu.
+小月：我看见了，是一只{zhī}小狗！ | Aku lihat, itu seekor anak anjing!
+王老师：是谁家的狗？ | Anjing siapa itu?
+安妮：不知道。它有点儿冷，也想吃东西。 | Tidak tahu. Dia agak kedinginan, dan mau makan.
+小月：妈妈，它能住我们家吗？ | Bu, boleh dia tinggal di rumah kita?
+王老师：能！现在它也是我们的家人了。 | Boleh! Sekarang dia juga keluarga kita.
+? 3 | Siapa yang ada di luar? | *Seekor anak anjing | Tuan Wang | Seekor kucing | Teman Xiao Yue
+? 7 | Apa keputusan Guru Wang? | *Anjing itu boleh tinggal | Anjing itu dibawa ke dokter | Mereka mencari pemiliknya besok | Anjing itu tidur di luar
+
+@ b1-55 | 明年见！ | Sampai jumpa tahun depan!
+== 哥哥回家 | Kakak pulang | Kakak Xiao Yue kuliah di kota lain. Sebentar lagi tahun baru, dan dia pulang.
+王老师：小月，哥哥明天坐飞机回家。 | Xiao Yue, besok Kakak pulang naik pesawat.
+小月：太好了！他几点到？ | Asyik! Dia sampai jam berapa?
+王老师：下午三点。我们开车去机场，要一个小时。 | Jam tiga sore. Kita naik mobil ke bandara, butuh satu jam.
+安妮：我也可以去吗？ | Boleh saya ikut?
+王老师：可以！我们早一点儿去吧。 | Boleh! Kita berangkat lebih awal, ya.
+小月：我现在去睡觉，明天早一点儿起床！ | Aku tidur sekarang, besok bangun lebih pagi!
+? 3 | Berapa lama perjalanan ke bandara? | *Satu jam | Setengah jam | Dua jam | Tiga jam
+? 6 | Kenapa Xiao Yue mau tidur sekarang? | *Supaya bisa bangun pagi | Dia sakit | Dia lelah bermain | Ibunya menyuruhnya
+
+== 在机场 | Di bandara | Pesawatnya sudah mendarat. Xiao Yue melihat kakaknya paling dulu.
+小月：哥哥！我们在这儿！ | Kakak! Kami di sini!
+哥哥：小月！妈妈也来了吗？ | Xiao Yue! Ibu juga datang?
+小月：来了，她在车里。这是安妮姐姐。 | Datang, dia di dalam mobil. Ini Kak Ani.
+哥哥：你好！妈妈说，你对小月非常好。 | Halo! Kata Ibu, kamu baik sekali kepada Xiao Yue.
+安妮：小月对我也很好！ | Xiao Yue juga baik sekali kepadaku!
+小月：哥哥，你给我买了哪些好吃的？ | Kak, makanan enak apa saja yang Kakak belikan untukku?
+哥哥：都在这里！我们回家吧！ | Semuanya ada di sini! Ayo kita pulang!
+? 3 | Di mana Guru Wang? | *Di dalam mobil | Di rumah | Di pesawat | Di kantor
+? 6 | Apa yang ingin diketahui Xiao Yue? | *Makanan yang dibelikan untuknya | Teman-teman kakaknya | Cuaca di kota lain | Kapan kakaknya pergi lagi
+
+== 明年见！ | Sampai jumpa tahun depan! | Malam 31 Desember. Da Wen menelepon Ani sebelum tidur.
+大文：安妮，去年的今天你在哪儿？ | Ani, tahun lalu pada hari ini kamu di mana?
+安妮：在印尼。去年我不会说汉语。 | Di Indonesia. Tahun lalu aku belum bisa berbahasa Mandarin.
+大文：你现在会说汉语，还会写汉字！ | Sekarang kamu bisa berbahasa Mandarin, bisa menulis hanzi juga!
+安妮：对，这一年真好玩儿。我爱北京！ | Benar, tahun ini asyik sekali. Aku cinta Beijing!
+大文：太晚了，睡觉吧。明天见！ | Sudah malam sekali, tidurlah. Sampai jumpa besok!
+安妮：不是明天见，是明年见！ | Bukan sampai jumpa besok, tetapi sampai jumpa tahun depan!
+? 2 | Apa yang belum bisa dilakukan Ani tahun lalu? | *Berbahasa Mandarin | Memasak | Menyanyi | Menulis nama
+? 6 | Kenapa Ani berkata “sampai jumpa tahun depan”? | *Besok sudah tahun baru | Dia pulang ke Indonesia | Da Wen akan pergi lama | Mereka tidak akan bertemu lagi

@@ -15,11 +15,11 @@ describe('beranda', { concurrency: 3 }, () => {
   test('what to go on with is one tap away: the chapter, what is due, the week, the last sets', async () => {
     const page = await device(null, phone);
     await seed(page, learner);
-    await textIs(page, '#pathcard', /^HSK 1 · Bab 3 dari 20\s+Semua bab\s+Keluarga\s[^]*Lanjut: Tata bahasa$/);
+    await textIs(page, '#pathcard', /^HSK 1 · Bab 3 dari 15\s+Semua bab\s+Asal dan teman\s[^]*Lanjut: Tata bahasa · Teks 2$/);
     assert.deepEqual(await page.locator('.steps li').evaluateAll((els) => els.map((e) => `${e.className} ${e.innerText.replace(/\s+/g, ' ').trim()}`.trim())),
-      ['ok Kata selesai', 'ok Cerita selesai', 'now Tata bahasa', 'Kalimat', 'Tes']);
+      ['ok Teks 1 selesai', 'now 2 Teks 2', '3 Teks 3', 'Kalimat', 'Tes']);
     assert.deepEqual(await page.locator('#pathcard a').evaluateAll((els) => els.map((e) => e.getAttribute('href'))),
-      ['#bab/1', ...['kata', 'cerita', 'tata', 'kalimat', 'tes', 'tata'].map((k) => `#langkah/hsk1-23-${k}`)]);
+      ['#bab/1', ...['kata-1', 'tata-2', 'kata-3', 'kalimat', 'tes', 'tata-2'].map((k) => `#langkah/hsk1-43-${k}`)]);
     // The two numbers are those of the pages they lead to.
     const S = await state(page); const cards = S.decks.flatMap((d) => d.cards);
     const due = reviewQueue(cards, { newLimit: 0 }).length;
@@ -85,7 +85,7 @@ describe('beranda', { concurrency: 3 }, () => {
   test('without Hong Hong, without sets, without the lessons: Beranda still leads somewhere', async () => {
     const page = await device(null, phone);
     // Someone new: the first chapter, new words instead of reviews, nothing missed yet.
-    await textIs(page, '#pathcard', /HSK 1 · Bab 1 dari 20[^]*Mulai: Kata baru$/);
+    await textIs(page, '#pathcard', /HSK 1 · Bab 1 dari 15[^]*Mulai: Kata baru · Teks 1$/);
     assert.deepEqual(await texts(page, '.fact'), ['15 kata baru', '0 dikuasai']);
     assert.equal(await page.locator('h2 a').count(), 0, 'all sets are here already');
     // The greeting is there without Hong Hong too, and is said at a tap.
@@ -108,7 +108,7 @@ describe('beranda', { concurrency: 3 }, () => {
     await page.waitForFunction(() => location.hash === '#bab/1');
     await page.unroute('**/lessons-*.json');
     await seed(page, () => {});
-    await textIs(page, '#pathcard', /Bab 1 dari 20/);
+    await textIs(page, '#pathcard', /Bab 1 dari 15/);
     await noOverflow(page);
     assert.deepEqual(page.errors, []);
     await page.context().close();

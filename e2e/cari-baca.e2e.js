@@ -232,7 +232,7 @@ test('bacaan: back from a word page, a long story stands at the same word', asyn
 test('reading: graded text with pinyin, tap a word, translation, questions and a deck', async () => {
   const { page, errors } = await open(360);
   await page.locator('a[href="#read"]').click();
-  await countIsN(page, '.rcard', 44); // 20 chapter stories and 24 extra readings
+  await countIsN(page, '.rcard', 39); // 15 chapter stories and 24 extra readings
   await noOverflow(page);
   await shot(page, '10-read-list');
   await page.locator('.rcard[href="#readp/h1-01"]').click();
@@ -289,15 +289,15 @@ test('cerita bab: each HSK 1 chapter has a story with its topic, next goes to th
   await page.goto(`${URL}#read/1`);
   await page.waitForSelector('#rlist .rcard');
   const nums = await page.locator('#rlist .rcard.num .rno').allInnerTexts();
-  assert.deepEqual(nums, Array.from({ length: 20 }, (_, k) => String(k + 1)));
-  assert.match(await page.locator('#rlist .rcard.num').nth(2).innerText(), /你家有几口人[^]*Keluarga · \d+ hanzi · 3 soal/);
-  assert.equal(await page.locator('#rlist .mockcta[href="#readp/b1-21"]').count(), 1, 'a start button points at chapter 1');
-  assert.match(await page.locator('#rlist .rprog').innerText(), /0 dari 20 bab/);
-  assert.equal(await page.locator('#rlist .rcard').count(), 44, '20 chapter stories and 24 extra readings');
+  assert.deepEqual(nums, Array.from({ length: 15 }, (_, k) => String(k + 1)));
+  assert.match(await page.locator('#rlist .rcard.num').nth(2).innerText(), /我的朋友[^]*Asal dan teman · \d+ hanzi · 5 soal/);
+  assert.equal(await page.locator('#rlist .mockcta[href="#readp/b1-41"]').count(), 1, 'a start button points at chapter 1');
+  assert.match(await page.locator('#rlist .rprog').innerText(), /0 dari 15 bab/);
+  assert.equal(await page.locator('#rlist .rcard').count(), 39, '15 chapter stories and 24 extra readings');
   assert.equal(await page.locator('#rlist .meta', { hasText: 'HSK 1 ·' }).count(), 0, 'no level label in a level list');
   await shot(page, '37-cerita-bab');
-  await page.goto(`${URL}#readp/b1-24`);
-  await page.waitForSelector('a.btn.wide[href="#readp/b1-25"]');
+  await page.goto(`${URL}#readp/b1-44`);
+  await page.waitForSelector('a.btn.wide[href="#readp/b1-45"]');
   assert.match(await page.locator('.top, header').first().innerText(), /Bab 4/i);
   assert.deepEqual(errors, []);
   await page.close();
@@ -308,12 +308,12 @@ test('simak cerita: plays sentence by sentence, pauses, shows text, saves the qu
   await stubSpeech(page);
   await page.goto(`${URL}#latihan/1`);
   await page.locator('a[href="#simak/1"]').click();
-  await page.waitForSelector('#slist a[href="#dengarp/b1-21"]');
-  assert.equal(await page.locator('#slist .rcard.num').count(), 20);
-  await page.locator('#slist a[href="#dengarp/b1-21"]').click();
+  await page.waitForSelector('#slist a[href="#dengarp/b1-41"]');
+  assert.equal(await page.locator('#slist .rcard.num').count(), 15);
+  await page.locator('#slist a[href="#dengarp/b1-41"]').click();
   await page.waitForSelector('#lplay');
   // Text starts hidden: only numbered rows.
-  assert.equal(await page.locator('#ltrans .lhide').count(), 9);
+  assert.equal(await page.locator('#ltrans .lhide').count(), 15);
   assert.equal(await page.locator('#ltrans .sent').count(), 0);
   // Stop after each sentence: one press plays exactly one sentence, the next press the next one.
   await page.locator('label[for=lstepc]').click();
@@ -323,22 +323,22 @@ test('simak cerita: plays sentence by sentence, pauses, shows text, saves the qu
   await page.waitForFunction(() => new Set(window.__said).size === 2);
   // The stub hears both the app's say event and the speech call, so count distinct sentences.
   const said = await page.evaluate(() => [...new Set(window.__said)]);
-  const all = await page.evaluate(async () => (await (await fetch('readings.json')).json()).find((p) => p.id === 'b1-21').ps.flat().map((s) => s[0]));
+  const all = await page.evaluate(async () => (await (await fetch('readings.json')).json()).find((p) => p.id === 'b1-41').ps.flat().map((s) => s[0]));
   assert.deepEqual(said, all.slice(0, 2));
-  await page.waitForFunction(() => document.querySelector('#lpos').textContent === 'Kalimat 2 dari 9');
+  await page.waitForFunction(() => document.querySelector('#lpos').textContent === 'Kalimat 2 dari 15');
   // Show hanzi + pinyin + meaning; the current sentence is marked.
   await page.locator('input[name=lshow][value=tr]').check({ force: true });
-  assert.equal(await page.locator('#ltrans .sent').count(), 9);
+  assert.equal(await page.locator('#ltrans .sent').count(), 15);
   assert.equal(await page.locator('#ltrans .lrow.now').getAttribute('data-i'), '1');
   await shot(page, '39-simak');
   // Tapping a row plays it.
   await page.locator('#ltrans .lrow[data-i="5"]').click();
   await page.waitForFunction((t) => window.__said.at(-1) === t, all[5]);
   // Quiz: the right answers are saved for this story.
-  const qs = await page.evaluate(async () => (await (await fetch('readings.json')).json()).find((p) => p.id === 'b1-21').q);
+  const qs = await page.evaluate(async () => (await (await fetch('readings.json')).json()).find((p) => p.id === 'b1-41').q);
   for (let k = 0; k < qs.length; k++) await page.locator(`.rq[data-k="${k}"] .opt[data-o="${qs[k].a}"]`).click();
   assert.match(await page.locator('#lres').innerText(), new RegExp(`${qs.length}/${qs.length}`));
-  const log = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).listens['b1-21']);
+  const log = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).listens['b1-41']);
   assert.equal(log.score, qs.length);
   await page.goto(`${URL}#simak/1`);
   await page.waitForSelector('#slist .rcard.done');

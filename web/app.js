@@ -3540,6 +3540,7 @@ function withSentences(lv, raw, name, run, chapter = '') {
     const [now, nowRaw] = location.hash.replace(/^#\/?/, '').split('/');
     if (now !== name || nowRaw !== raw) return;
     const list = sentencesOf(all, lv, chapter);
+    if (!list.length && all.length && chapter) { location.replace(`#latihan/${lv}`); return; } // a story of an earlier version
     if (!list.length) { $('#stage').innerHTML = '<p class="muted">Kalimat belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>'; return; }
     run(list);
   });
@@ -3608,7 +3609,7 @@ function tileFlight() {
 /** A drill tile in the chosen script: each joined word converted on its own pinyin. */
 const tileHz = (t) => t.parts.map(([w, p]) => zh(w, p)).join('');
 
-/** A built reading chapter by id (b3-01, h1-02), if `raw` names one. */
+/** A built reading chapter by id (b3-31, h1-02), if `raw` names one. */
 const chapterOf = (raw) => (/^[a-z]\d-\d+$/.test(raw || '') ? (READINGS || []).find((p) => p.id === raw) || { id: raw, lv: Number(raw[1]) } : null);
 
 /**
@@ -3678,7 +3679,7 @@ function askOrder(s, { head, mark, next }) {
 }
 
 function susunView(_, raw) {
-  // #susun/3 drills HSK 3; #susun/b3-01 drills only the sentences of that reading chapter.
+  // #susun/3 drills HSK 3; #susun/b3-31 drills only the sentences of that reading chapter.
   const ch = chapterOf(raw);
   const lv = ch ? Math.min(6, Math.max(1, ch.lv || 1)) : practLv(raw);
   const back = ch ? `#readp/${raw}` : `#latihan/${lv}`;
@@ -4433,7 +4434,7 @@ const PATH_TOP = 6; // the levels that have chapters: HSK 1 to this one
 const LESSONS = {}; // level → its chapters, once they were loaded
 async function loadLessons(lv) {
   const all = LESSONS[lv] || await loadOnce(`lessons-${lv}.json`);
-  if (all && !LESSONS[lv]) { LESSONS[lv] = all; if ((lv === 1 || lv === 4) && carryOver(all, pathLog())) saveQuiet(); }
+  if (all && !LESSONS[lv]) { LESSONS[lv] = all; if (carryOver(all, pathLog())) saveQuiet(); }
   return all || [];
 }
 /** The name of a step of a chapter ("kata-2"), its short name on a small button, and its icon. */
@@ -4472,6 +4473,8 @@ function pathLevel() {
 }
 /** The level whose chapter Beranda offers: the one being learned, else where one would begin. 0: the last chapter of the last level is finished. */
 const cardLevel = () => pathLevel() || (Object.keys(pathLog()).some(levelIn) ? 0 : babLv());
+/** The stops of a chapter that is not there yet: as many as those of its level have, so that the card does not change its height. */
+const stopsAhead = (lv) => (lv > 4 ? STEPS.map((step) => ({ step })) : [...Array.from({ length: lv > 1 ? 4 : 3 }, (_, i) => ({ n: i + 1 })), { step: 'kalimat' }, { step: 'tes' }]);
 let cardWas = null; // the chapter this card showed last, and which of its steps were finished
 /**
  * Beranda: the chapter to go on with, its five steps (or its texts and the two steps after them), and a button for the next one. As long as the lessons of
@@ -4484,7 +4487,7 @@ function pathCard() {
   const ch = all && currentChapter(all, pathLog());
   const steps = ch ? lessonSteps(ch) : [];
   const next = ch && flowOf(ch)[steps.indexOf(false)];
-  const stops = ch ? stopsOf(ch, steps) : STEPS.map((step) => ({ step }));
+  const stops = ch ? stopsOf(ch, steps) : stopsAhead(lv);
   const now = ch ? stops.findIndex((s) => !s.done) : -1;
   const was = ch && cardWas?.id === ch.id ? cardWas.done : stops.map((s) => s.done);
   if (ch) cardWas = { id: ch.id, done: stops.map((s) => s.done) };
@@ -4511,7 +4514,7 @@ async function fillPathCard() {
   if (lv && !LESSONS[lv]) card.removeAttribute('aria-busy'); else card.outerHTML = pathCard();
 }
 
-/** #bab/2 lists the chapters of HSK 2, #bab/hsk2-03 is the page of one chapter. */
+/** #bab/2 lists the chapters of HSK 2, #bab/hsk2-23 is the page of one chapter. */
 function babView(_, raw = '') {
   const here = location.hash;
   const one = levelIn(raw);
@@ -4629,7 +4632,7 @@ async function openLesson(id, step) {
   await dictReady;
   if (tradOn()) await loadTrad();
   gramGlossary([story]);
-  const lines = linesOf(story, ch.who);
+  const lines = linesOf(story);
   // Examples of the cards are for whoever knows the whole level: only those without a word of a later chapter are used.
   const met = new Set([...WORDS.filter((w) => levelIn(w.deck) && levelIn(w.deck) < ch.lv).map((w) => w.h), ...all.slice(0, ch.n).flatMap((c) => c.h.split(' ')), ...Object.keys(story.gl)]);
   const examples = familiar(examplesOf(cards), met);
@@ -4638,7 +4641,7 @@ async function openLesson(id, step) {
   return { ch, all, story, lines, pieces: piecesOf(lines, ch.lv), examples, cards, pool };
 }
 
-/** #langkah/hsk1-03-kata: one step of a chapter, played screen by screen; #langkah/hsk4-31-kata-2: that of its second text. */
+/** #langkah/hsk5-03-kata: one step of a chapter, played screen by screen; #langkah/hsk4-31-kata-2: that of its second text. */
 function langkahView(_, raw = '') {
   const here = location.hash;
   const [, id, name = ''] = /^(hsk\d-\d\d)-([a-z]+(?:-\d)?)$/.exec(raw) || [];
@@ -4647,6 +4650,8 @@ function langkahView(_, raw = '') {
   app.innerHTML = `${top(STEP[step][0], { back: `#bab/${id}` })}<div class="page study"><div id="stage"><p class="muted wait">Memuat…</p></div></div>`;
   return openLesson(id, step).catch(() => null).then((x) => {
     if (location.hash !== here || !$('#stage')) return;
+    const all = LESSONS[levelIn(id)];
+    if (!x && all && !all.some((c) => c.id === id)) { location.replace(`#bab/${levelIn(id)}`); return; } // a chapter of an earlier version, kept open or bookmarked
     if (!x) { $('#stage').innerHTML = LESSON_FAIL; return; }
     if (!flowOf(x.ch).includes(name)) { location.replace(`#bab/${id}`); return; }
     Object.assign(x, { name, k });
@@ -4852,7 +4857,7 @@ function lineHtml(l) {
   if (!l.who) return `<div class="line told${l.para ? ' para' : ''}${l.zh.includes('“') ? ' talk' : ''}"><div>${text(l)}</div>${sentBtn(l)}</div>`;
   const { name, hz: h } = l.who;
   const face = [...h][/^[小大老]/.test(h) ? 1 : 0]; // 小月 → 月, 王老师 → 王
-  return `${l.lead ? `<div class="line told"><div>${text(l.lead)}</div></div>` : ''}<div class="line said${h === '安妮' ? ' me' : ''}${kind}"><span class="ava hz" aria-hidden="true">${l.more ? '' : esc(zh(face))}</span>
+  return `<div class="line said${h === '安妮' ? ' me' : ''}${kind}"><span class="ava hz" aria-hidden="true">${l.more ? '' : esc(zh(face))}</span>
     <div class="bub">${l.more ? '' : `<b>${esc(name.charAt(0).toUpperCase() + name.slice(1))}</b>`}${text(l)}</div>${sentBtn(l)}</div>`;
 }
 /** A chip that shows or hides something on the screens of a step, as the setting `key` says. */
@@ -4924,7 +4929,7 @@ const SCREEN = {
     const { lines } = x;
     let n = seen ? lines.length : 1;
     const label = () => (n < lines.length ? 'Lanjut' : 'Lanjut ke soal');
-    const speak1 = (l) => (l.lead ? saySentence(l.lead.zh + l.zh, [...l.lead.words, ...l.words]) : saySentence(l.zh, l.words, 0, l.voice));
+    const speak1 = (l) => saySentence(l.zh, l.words, 0, l.voice);
     const about = x.k === undefined ? null : x.story.tx[x.k];
     $('#stage').innerHTML = `${x.head(n - 1)}<div class="tools">${lessonChip('readPy', 'Pinyin')}${lessonChip('babTr', 'Terjemahan')}</div>
       ${about ? `<section class="scene small"><span class="hz" lang="zh-CN">${esc(zh(about.t))}</span><p>${esc(about.s)}</p></section>` : ''}

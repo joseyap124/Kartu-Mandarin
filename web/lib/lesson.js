@@ -3,12 +3,12 @@
 // from lessons-1.json … (scripts/bab.py), the story from readings.json, and the words, each with an
 // example sentence, from the HSK sets: a chapter takes its words from several (ch.k: set → card numbers).
 //
-// Saved per chapter in S.path['hsk1-03'], numbers only, so that two devices merge by the larger one:
+// Saved per chapter in S.path['hsk5-03'], numbers only, so that two devices merge by the larger one:
 //   v, c    parts of the words, of the story finished     g, k   grammar, sentences finished (1)
 //   cr, cn  a story in parts: answers right, asked        t      best score of the test, percent
 //   d       when the test was passed                      at     last time a step was finished
 // Until 2.0.5 the parts of the words were counted in `w`: those of one set, which a chapter no longer has.
-// A chapter made of several texts (ch.tx, HSK 4) is learned text by text: words, text, grammar. Each text has numbers
+// A chapter made of several texts (ch.tx, HSK 1 to 4) is learned text by text: words, text, grammar. Each text has numbers
 // of its own then, told apart by a letter: va, ca, ga for the first one, vb … for the second, and ra, rb … answers right.
 import { cardChoices } from './answer.js';
 import { listenChoices } from './drill.js';
@@ -105,22 +105,29 @@ export function noteStep(path, id, fields, now = Date.now()) {
   return p;
 }
 
-/** How many chapters a level had before it was written anew; those of today go on after their numbers. */
-const BEFORE = { 4: 29 };
 /**
- * HSK 1 had other chapters until 2.0.5, one for each of its sets: one of today counts as passed when all those its
- * words come from were. HSK 4 had others until 2.0.7: whoever passed all of them has passed today's too. Returns
- * whether that is news.
+ * The levels that were written anew: the number of their first chapter before that, and how many there were. Those of
+ * today go on after these numbers, because what was finished is kept by chapter.
+ */
+const BEFORE = { 1: [21, 20], 2: [1, 15], 3: [1, 21], 4: [1, 29] };
+/**
+ * Whoever was in the middle of a level goes on at the same place: a chapter of today counts as passed when as large a
+ * share of the chapters of before was passed, from the first one on: chapter 6 of 15 when 1 to 8 of 20 were. HSK 1 had
+ * others still until 2.0.5, one for each of its sets: there it is those a chapter's words come from. Returns whether
+ * that is news.
  */
 export function carryOver(list, path) {
   let news = false;
-  for (const ch of list) {
-    const was = BEFORE[ch.lv] ? Array.from({ length: BEFORE[ch.lv] }, (_, k) => `hsk${ch.lv}-${String(k + 1).padStart(2, '0')}`) : Object.keys(ch.k);
-    const old = was.map((id) => (path[id] || {}).d || 0);
-    if ((path[ch.id] || {}).d || !old.every(Boolean)) continue;
-    path[ch.id] = { ...path[ch.id], d: Math.max(...old) };
+  const passed = (ids) => { const at = ids.map((id) => (path[id] || {}).d || 0); return at.every(Boolean) ? Math.max(...at) : 0; };
+  list.forEach((ch, k) => {
+    if (!BEFORE[ch.lv] || (path[ch.id] || {}).d) return;
+    const [from, had] = BEFORE[ch.lv];
+    const first = Array.from({ length: Math.ceil((k + 1) * had / list.length) }, (_, i) => `hsk${ch.lv}-${String(from + i).padStart(2, '0')}`);
+    const d = passed(first) || (ch.lv === 1 ? passed(Object.keys(ch.k)) : 0);
+    if (!d) return;
+    path[ch.id] = { ...path[ch.id], d };
     news = true;
-  }
+  });
   return news;
 }
 
@@ -165,21 +172,19 @@ const cap = (words) => words.map((w, k) => (k ? w : [w[0], w[1].charAt(0).toUppe
 /** What is said in a line with one quote at its end, 妈妈说：“好。”, without the marks; null when it is written in another way. */
 function quoted(zh, words, tr) {
   const q = words.findIndex((w) => w[0].includes('“'));
-  const [before, mean, more] = tr.split(/"(?=.)/);
+  const [, mean, more] = tr.split(/"(?=.)/);
   const say = words.slice(q + 1).map((w) => [w[0].replace('”', ''), w[1].replace('”', '')]).filter((w) => w[0]);
   const text = say.map((w) => w[0]).join('');
   if (q < 0 || !mean || more !== undefined || !zh.endsWith(`“${text}”`)) return null;
-  return { zh: text, words: cap(say), tr: mean.replace('"', '').trim(), before: before.trim() };
+  return { zh: text, words: cap(say), tr: mean.replace('"', '').trim() };
 }
 
 /**
- * The story line by line: { zh, words, tr }. With a speaker in `who`, { name, hz }, these are only the words
- * spoken, and `lead` holds what stands before the quote when it says more than "she says". Without one the line
- * stays whole and `said` is what is spoken in it. `para` marks the start of a new paragraph. In a story made of
- * several texts the dialogues say themselves who speaks, and with which voice; `more` marks a line that goes on
- * after another one of the same speaker.
+ * The story line by line: { zh, words, tr, para, said }: `para` marks the start of a new paragraph, `said` is what is
+ * spoken in the line. In a story made of several texts the dialogues say who speaks, `who` { name, hz }, and with which
+ * voice; `more` marks a line that goes on after another one of the same speaker.
  */
-export function linesOf(story, who = {}) {
+export function linesOf(story) {
   knowNames(Object.entries(story.gl || {}).filter(([, v]) => /^\p{Lu}/u.test(v[0])).map(([h]) => h));
   if (story.tx) {
     let at = 0;
@@ -193,18 +198,7 @@ export function linesOf(story, who = {}) {
   }
   const starts = new Set();
   story.ps.reduce((k, para) => { starts.add(k); return k + para.length; }, 0);
-  return story.ps.flat().map(([zh, words, tr], k) => {
-    const para = k > 0 && starts.has(k);
-    const said = zh.includes('“') ? quoted(zh, words, tr) : null;
-    if (!who[k] || !said) return { zh, words, tr, para, said };
-    const [name, hz, lead] = who[k];
-    const before = zh.split('“')[0];
-    const { before: meaning, ...line } = said;
-    return {
-      ...line, para, who: { name, hz },
-      ...(lead ? { lead: { zh: before, words: [...words.slice(0, words.findIndex((w) => w[0].includes('“'))), ['：', ':']], tr: meaning.replace(/,$/, ':') } } : {}),
-    };
-  });
+  return story.ps.flat().map(([zh, words, tr], k) => ({ zh, words, tr, para: k > 0 && starts.has(k), said: zh.includes('“') ? quoted(zh, words, tr) : null }));
 }
 
 /** Part `k` of the story: its lines, and the questions asked after it; `at` is the line that answers one (in a story in parts). */
@@ -305,7 +299,7 @@ function take(lists, n, used) {
 }
 
 /**
- * The sentence step: five sentences to build, short ones first, and three to say. They come from the story
+ * The sentence step: five sentences to build, short ones first, and three to say (none of one word, as 不客气！ is). They come from the story
  * (`pieces`) and from the examples of the chapter's words.
  */
 export function sentencePlan(ch, { pieces, examples = [] }, rand = Math.random) {
@@ -313,7 +307,7 @@ export function sentencePlan(ch, { pieces, examples = [] }, rand = Math.random) 
   const [story, words] = [pieces, examples].map((list) => mixed(buildable(list), rand));
   const build = [...take([story], 3, used), ...take([words, story], 2, used)];
   build.push(...take([story, words], 5 - build.length, used));
-  const short = (list) => mixed(list.filter((s) => count(s) >= 2 && count(s) <= (ch.lv > 3 ? 14 : 10)), rand).sort((a, b) => b.quote - a.quote);
+  const short = (list) => mixed(list.filter((s) => count(s) >= 4 && s.words.filter(isWord).length > 1 && count(s) <= (ch.lv > 3 ? 14 : 10)), rand).sort((a, b) => b.quote - a.quote);
   const say = take([short(pieces), short(examples)], 3, used);
   return { build: build.sort((a, b) => size(a) - size(b)), say: say.sort((a, b) => count(a) - count(b)) };
 }

@@ -60,18 +60,18 @@ test('grading: each section is worth 100, and 60% of the total passes', () => {
   assert.equal(g.pass, g.total >= 180);
 });
 
-test('HSK 4: a text of a chapter is asked as a passage of its own, and a dialogue says who speaks', () => {
+test('HSK 1-4: a text of a chapter is asked as a passage of its own, and a dialogue says who speaks', () => {
   const texts = readings.filter((p) => p.tx).flatMap(textsOf);
-  assert.equal(texts.length, 80);
+  assert.equal(texts.length, 15 * 3 + 15 * 4 + 18 * 4 + 20 * 4);
   for (const p of texts) {
-    assert.equal(p.q.length, 2, p.id);
+    assert.ok(p.q.length === 2 || (p.id.startsWith('b1') && p.q.length === 1), p.id);
     if (p.says) { assert.equal(p.says.length, p.ps.length, p.id); assert.ok(p.says.every((hz) => p.by[hz]), p.id); }
   }
-  let dialogues = 0;
-  for (let run = 0; run < 10; run++) for (const q of buildMock({ words, readings, lv: 4, rand }).qs.filter((x) => x.says)) {
-    dialogues++;
+  const dialogues = {};
+  for (const lv of [1, 2, 3, 4]) for (let run = 0; run < 10; run++) for (const q of buildMock({ words, readings, lv, rand }).qs.filter((x) => x.says)) {
+    dialogues[lv] = (dialogues[lv] || 0) + 1;
     assert.deepEqual([q.voices.length, q.text.split('\n').length], [q.ps.length, q.ps.length]);
     assert.ok(q.text.startsWith(`${q.says[0]}：`) && q.voices.every((v) => /^[lkpqna]$/.test(v)));
   }
-  assert.ok(dialogues > 0);
+  assert.deepEqual(Object.keys(dialogues), ['1', '2', '3', '4']);
 });

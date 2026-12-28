@@ -70,13 +70,13 @@ menulis `web/readings.json` dan melaporkan kata di atas level (`DI ATAS LEVEL`) 
 Kata seperti itu diperbaiki dengan mengganti katanya, menambahkannya ke glosarium (`! 词 | cí | arti`), atau memberi
 pemisah `_` bila pemotongan katanya keliru (`每个_人`). Untuk pinyin yang salah pilih, tambahkan `{bacaan}`
 sesudah katanya (`吃惊地{de}`). Kalau ada hanzi baru, jalankan juga `scripts/hanzi-font.py` (`test/font.test.js` gagal kalau terlupa).
-Cerita per bab ada di `scripts/readings/bab<level>.txt` dengan id `b<level>-<nn>` (mis. `b2-04` untuk bab `hsk2-04`, `b1-24` untuk
-`hsk1-24`, bab 4 di HSK 1). Pembangun menambahkan `bab` dan `bt` ("Bab 4: Umur dan angka", dari baris `@` di `scripts/bab/hsk<n>.txt`).
+Cerita per bab ada di `scripts/readings/bab<level>.txt` dengan id `b<level>-<nn>` (mis. `b1-44` untuk
+`hsk1-44`, bab 4 di HSK 1). Pembangun menambahkan `bab` dan `bt` ("Bab 4: Keluarga dan umur", dari baris `@` di `scripts/bab/hsk<n>.txt`).
 Cerita satu tingkat bersambung (tokoh yang sama). Cerita HSK 1 hanya memakai kata yang sudah diajarkan sampai babnya, selain isi glosariumnya (diuji);
-di HSK 2–6 kosakatanya boleh dari seluruh tingkat itu. Cerita bab HSK 1 sampai versi 2.0.5 (`b1-01` … `b1-19`) sekarang bacaan tambahan di `hsk1.txt`. Setelah menulis, jalankan juga
+di HSK 2–6 kosakatanya boleh dari seluruh tingkat itu. Cerita bab versi lama sekarang bacaan tambahan dengan id yang sama di `hsk<level>.txt`: `b1-01` … `b1-19`, `b2-01` … `b2-15`, `b3-01` … `b3-21`, `b4-01` … `b4-29`; dialog `b1-21` … `b1-40` (2.0.6–2.0.8) sudah dihapus. Setelah menulis, jalankan juga
 `node scripts/check-pinyin.js <cedict.json>` (nama tokoh pun dicek; 安妮 = Ānnī).
 Glosarium bersama: baris `!` di atas `@` pertama sebuah berkas berlaku untuk setiap cerita di berkas itu yang memakai katanya.
-Cerita berisi beberapa teks (HSK 4, `tx`): `== 标题 | judul | situasi` memulai teks, `安妮：…` memulai giliran bicara, `? 3 | …` bertanya tentang kalimat ke-3 teks itu.
+Cerita berisi beberapa teks (HSK 1–4, `tx`): `== 标题 | judul | situasi` memulai teks, `安妮：…` memulai giliran bicara, `? 3 | …` bertanya tentang kalimat ke-3 teks itu.
 Pembicara didaftarkan sekali di atas berkas (`& 安妮 = Ani | p`; suara `l` pria, `k` kakek, `p` wanita, `q` wanita lain, `n` nenek, `a` anak). Format lengkap di awal `readings.py`.
 Tanda satu suku kata sesudah kata yang lebih panjang (`各种{zhǒng}`) tidak dipakai, sedangkan bacaan utuh (`便宜{piányi}`) dipakai.
 Uji juga meminta panjang minimal cerita bab HSK 4/5/6: 580/900/1350 hanzi (target ±700/1000/1500, setara teks
@@ -131,6 +131,12 @@ Bab HSK 4 yang baru (`b4-31` … `b4-50`) berlangsung di tahun yang sama dengan 
 di dekat stasiun, putrinya 18 tahun dan ingin menjadi dokter; proyek gelas termos untuk Indonesia di kantor Ani; Ani kadang menjadi penerjemah di rumah sakit; 高律师 berbaikan
 dengan saudaranya; 奶奶 belajar di 老年大学; Da Wen diterima pindah ke Beijing lima hari sebelum ujian Ani dan merahasiakannya (`b4-45`), lalu pulang Januari dengan kereta karena
 penerbangannya batal (`b4-46`); Ani dan 美子 berlari 21 km (`b4-47`).
+Bab HSK 1–3 (`b1-41` … `b3-48`) adalah tahun-tahun pertama Ani: tiba September empat tahun sebelum tahun ke-0 (19 tahun) dan tinggal di rumah 王老师 di lantai tiga sampai Juli dua tahun kemudian
+(`b3-33`), lalu sendiri di lantai enam di dekat situ. Keluarga Wang: 王先生 (kantoran, pandai memasak), 王老师, kakak 小月 (kuliah di kota lain, lulus dan pulang di `b3-33`, ingin menjadi pelukis `b3-47`),
+小月 (enam tahun di `b1-44`, kelas tiga di `b3-40`), dua kucing, dan anjing putih sejak `b1-54`; 爷爷 王大山 (dulu dokter) dan 奶奶 (marga 李) tinggal lima jam naik mobil, kaki 爷爷 cedera di `b3-38`.
+Ani punya kakak laki-laki, kakak perempuan (sudah menikah di `b3-43`), adik laki-laki, dan adik perempuan; ayahnya guru, ibunya menjahit dan tidak bisa berbahasa Mandarin; orang tuanya belum pernah ke Beijing sebelum HSK 5.
+Da Wen (teman kuliah dari Harbin) dan Ani masih berteman di HSK 1–3; ia pindah ke Shanghai Oktober dua tahun sebelum tahun ke-0 (`b3-36`). Orang tuanya di Beijing sejak sebelum `b3-48`. 小李 (`b3-39`) belum menikah.
+Cerita versi lama di bacaan tambahan menceritakan masa yang sama dengan cara lain; bab baru tidak perlu cocok dengan rinciannya.
 Sebelum menulis 第一次 atau 从来没有, cari dulu di bab sebelumnya apakah hal itu memang belum pernah terjadi.
 Gaya kalimat: sesudah menulis, baca ceritanya **hanya dari teks Mandarin** (terjemahan ditutup) dan ganti yang terasa seperti terjemahan. Yang
 pernah harus diganti: 咖啡后面的故事 → 背后; 一句也说不出来 → 一句话也说不出来; 认识了八年 → 认识八年了; 取血 → 抽血; 一份咖啡 → 一杯咖啡;
@@ -161,9 +167,9 @@ tulis hanya yang wajar diucapkan atau ditulis penutur asli, bukan sekadar yang b
 
 ## Belajar per bab
 
-Lima langkah per bab (Kata baru, Cerita, Tata bahasa, Kalimat, Tes bab) untuk 170 bab HSK 1–6 menurut silabus HSK 3.0. Kata diambil
+Lima langkah per bab (Kata baru, Cerita, Tata bahasa, Kalimat, Tes bab) untuk 162 bab HSK 1–6 menurut silabus HSK 3.0. Kata diambil
 dari set HSK (`k`: set → nomor kartu; `h`: hanzinya) dan ceritanya dari `readings.json`; yang ditulis khusus hanya judul, topik silabus,
-“Anda bisa …”, situasi, pembicara, dan tata bahasa yang muncul di cerita: `scripts/bab/hsk<n>.txt` (format di awal `scripts/bab.py`) → `web/lessons-<n>.json`, satu berkas per
+“Anda bisa …”, situasi, dan tata bahasa yang muncul di cerita: `scripts/bab/hsk<n>.txt` (format di awal `scripts/bab.py`) → `web/lessons-<n>.json`, satu berkas per
 tingkat yang baru diambil saat tingkat itu dibuka.
 
 - Urutan membangun ulang: `python3 scripts/readings.py`, `python3 scripts/grammar.py`, `python3 scripts/bab.py`, lalu
@@ -174,15 +180,16 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   tidak ada di cerita mana pun dilaporkan: tulis kalimat dengan kata itu, jangan mengubah setnya.
 - `~` mencatat subtopik silabus sebuah bab (`topik.json`, dari ofou/hsk); setiap subtopik harus punya bab. Judul bab pendek dan tentang
   topiknya. Judul, teks, contoh, penjelasan, soal, gambar, dan suara tidak pernah disalin dari buku pelajaran, dan isi buku tidak masuk ke repo ini.
-  Di HSK 4 pemilik meminta susunannya mengikuti buku yang ia pakai: 20 bab, empat teks per bab, urutan topik dan pola. Hanya susunan itu yang diikuti.
-- Bab berisi empat teks (`tx`, HSK 4): dua dialog lalu dua bacaan, masing-masing dengan kata (6–20), teks, dua soal, dan satu pola dari teks itu.
+  Di HSK 1–4 pemilik meminta susunannya mengikuti buku yang ia pakai: jumlah bab (15, 15, 18, 20), jumlah teks per bab, urutan topik dan pola. Hanya susunan itu yang diikuti; tokoh dan alur
+  bukunya juga tidak ditiru. Judul yang kebetulan sama dengan judul pelajaran di buku diganti, kecuali ungkapan sehari-hari (你好！).
+- Bab berisi beberapa teks (`tx`, HSK 1–4), masing-masing dengan kata, teks, soal, dan satu pola dari teks itu: tiga dialog di HSK 1, tiga dialog dan satu bacaan di HSK 2 dan 3, dua dialog dan
+  dua bacaan di HSK 4. Kata baru per teks paling sedikit 2, 1, 4, dan 6 (`LEAST` di `bab.py`; HSK 2 hanya punya 200 kata untuk 60 teks), paling banyak 20; dua soal per teks (di bab pertama HSK 1 kadang satu).
   Langkahnya per teks: `kata-1`, `cerita-1`, `tata-1`, `kata-2` … lalu `kalimat` dan `tes` (`flowOf()`), di alamat `#langkah/hsk4-31-kata-2`.
   Progresnya `va` `ca` `ga` `ra` untuk teks 1, `vb` … untuk teks 2 (`noted()`; hanya huruf, sebab versi lama membuang kunci lain). Beranda dan
-  daftar bab menampilkan enam perhentian (`stopsOf()`). Bacaan, Simak cerita, dan Simulasi memakai judul dan pembicara teks yang sama (`textsOf()`, `storySentences()`).
-- Id bab tidak pernah dipakai ulang untuk bab lain (progres tersimpan di `S.path[id]`). HSK 1 disusun ulang di 2.0.6: `hsk1-21` … `hsk1-40`;
-  bab lama `hsk1-01` … `hsk1-19` tidak ada lagi, dan `carryOver()` menandai bab baru selesai bila semua bab lama yang memuat katanya selesai.
-  HSK 4 ditulis baru di 2.0.8: `hsk4-31` … `hsk4-50`; siapa yang sudah lulus ke-29 bab lamanya dianggap lulus semua bab baru. Cerita lamanya (`b4-01` … `b4-29`)
-  menjadi bacaan tambahan di `hsk4.txt` dengan id yang sama.
+  daftar bab menampilkan tiap teks sebagai satu perhentian, ditambah kalimat dan tes (`stopsOf()`). Bacaan, Simak cerita, dan Simulasi memakai judul dan pembicara teks yang sama (`textsOf()`, `storySentences()`).
+- Id bab tidak pernah dipakai ulang untuk bab lain (progres tersimpan di `S.path[id]`). Tingkat yang ditulis baru melanjutkan nomornya: HSK 1 `hsk1-41` … `hsk1-55`
+  (sebelumnya `01`–`19` sampai 2.0.5 dan `21`–`40` sampai 2.0.8), HSK 2 `hsk2-21` … `hsk2-35` (`01`–`15`), HSK 3 `hsk3-31` … `hsk3-48` (`01`–`21`), HSK 4 `hsk4-31` … `hsk4-50` (`01`–`29`).
+  `carryOver()` (`BEFORE`) memindahkan progresnya menurut bagian yang sudah lulus: siapa yang lulus bab 1–8 dari 20 bab lama mulai di bab 7 dari 15 bab baru.
 - Pilihan salah harus pasti salah. Jebakan yang pernah muncul: 是 + kata sifat (penegasan, jadi benar), 我去北京坐火车
   (beruntun, juga benar), 的 yang membentuk frasa benda, “书在桌子上” di samping “桌子上有书” untuk arti yang sama.
 - Kalimat untuk disusun, diucapkan, dan disimak berasal dari cerita (`piecesOf()`) dan dari contoh kartu bab itu
@@ -191,17 +198,17 @@ tingkat yang baru diambil saat tingkat itu dibuka.
 - Cerita panjang (HSK 5–6) tanpa pembicara dan gelembung: baris dibaca per bagian (±11 kalimat, menurut paragraf; `c` dan `cq`
   di berkas bab), dan setiap bagian diakhiri soal yang jawabannya ada di bagian itu (`storyPart()`, baris `*` di sumbernya).
 - Logika murni di `web/lib/lesson.js` (`test/lesson.test.js`): pembagian kata (±8 per bagian), baris cerita, kalimat yang
-  layak disusun atau diucapkan, dan soal tes. `S.path['hsk2-03']` hanya berisi angka yang bertambah (`v` bagian kata; `w` dari versi sampai 2.0.5 tidak dibaca lagi karena katanya berbeda, `c` bagian
+  layak disusun atau diucapkan, dan soal tes. `S.path['hsk5-03']` hanya berisi angka yang bertambah (`v` bagian kata; `w` dari versi sampai 2.0.5 tidak dibaca lagi karena katanya berbeda, `c` bagian
   cerita, `cr` `cn` jawaban benar dan jumlah soal cerita berbagian, `g` `k` langkah selesai, `t` nilai terbaik, `d` kapan lulus,
   `at` terakhir dikerjakan), jadi `mergeState()` cukup mengambil yang terbesar. Langkah juga dianggap selesai bila katanya sudah dikenal dari mode lain atau soal ceritanya
   sudah dijawab di Bacaan (`stepsDone()`).
-- Layar di `app.js`: `#bab/2` (daftar bab HSK 2), `#bab/hsk2-03` (halaman bab), `#langkah/hsk2-03-kata`. `playStep()` memutar satu
+- Layar di `app.js`: `#bab/2` (daftar bab HSK 2), `#bab/hsk5-03` (halaman bab), `#langkah/hsk5-03-kata`. `playStep()` memutar satu
   langkah layar demi layar; `SCREEN[jenis]` menggambar satu layar dan memanggil `x.mark(ok)` lalu `x.next()`; `RUN[langkah]`
   menyusun layarnya dan mencatat hasilnya. Soal kata yang salah kembali sampai benar, isian dan susun sekali lagi, soal
   cerita dan tes tidak. Jawaban kata masuk ke `drillMark()`, dan setelah satu bagian kartunya dijadwalkan (`schedule()`).
 - Dipakai bersama layar lain: `askOrder()` (Susun kalimat), `gapPrompt()` (Latihan tata bahasa; jawaban seperti 太…了 mengisi
   dua celah, dan soal urutan kata menampilkan artinya saja), `readWords()` (Bacaan), `addSet()` (Pustaka: langkah kata dan tes menambahkan set yang belum ada, atau seluruh
-  tingkat bila belum ada satu pun). *Latihan lain* membuka mode belajar dengan set bayangan `#flash/bab-hsk2-03` (`babDeck()`,
+  tingkat bila belum ada satu pun). *Latihan lain* membuka mode belajar dengan set bayangan `#flash/bab-hsk5-03` (`babDeck()`,
   `virtual`, tidak disimpan, tanpa rekor); `setPage()` membuat ✕ kembali ke babnya.
 - Kalimat isian yang sudah menjadi contoh polanya ditulis sebagai nomor contohnya (`% 0 2`), tidak disalin.
 - Tingkat berikutnya: tambah `scripts/bab/hsk<n>.txt`, naikkan `PATH_TOP` di `app.js`, dan daftarkan `lessons-<n>.json` di
@@ -270,7 +277,7 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   bertukar (tidak bila sesudahnya 的, sebutan, atau 家/公司/一家/们: 我和爸爸的朋友 bukan 爸爸和我的朋友). Nama tokoh dikenali
   dari glosarium lewat `knowNames()`. Contoh hasilnya bisa dilihat dengan menjalankan `answersOf` pada
   `sentencesOf(readings, lv)`; periksa yang baru sebelum menambah pola.
-- `#susun/<id bab>` (mis. `#susun/b3-01`) memakai kalimat satu bab (`sentencesOf(r, lv, id)`, batas 24 kata). Jawab lewat suara:
+- `#susun/<id bab>` (mis. `#susun/b3-31`) memakai kalimat satu bab (`sentencesOf(r, lv, id)`, batas 24 kata). Jawab lewat suara:
   `hearZh()` memakai plugin `@capacitor-community/speech-recognition` (v8, cocok dengan Capacitor 8) di APK dan Web Speech API
   di browser. `spokenMatch()` menyamakan homofon lewat `charReadings()` dari dict, angka lewat `numberHan()`. Uji e2e memakai
   pengenal tiruan (`window.__say`).

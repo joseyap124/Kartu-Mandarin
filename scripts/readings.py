@@ -12,9 +12,9 @@ Source format (one passage per "@" block):
   (blank line)                                  new paragraph
   ? Pertanyaan? | *jawaban benar | salah | salah
 A word can carry its reading in braces when the dictionary has several: 长{zhǎng}.
-The story b2-03 in bab2.txt belongs to chapter hsk2-03; the chapter's number and title come from scripts/bab/hsk2.txt.
+The story b2-23 in bab2.txt belongs to chapter hsk2-23; the chapter's number and title come from scripts/bab/hsk2.txt.
 
-A story can be made of several texts, dialogues and short passages (HSK 4), each with its own title and questions:
+A story can be made of several texts, dialogues and short passages (HSK 1–4), each with its own title and questions:
   & 安妮 = Ani | p                              a speaker: hanzi, name shown, voice (l man, k older man, p woman,
                                                 q another woman, n older woman, a child: lib/voice.js); for the whole file
   == 在操场上 | Di lapangan | Ani menunggu …     a text: title | its meaning | the situation, one or two short sentences
