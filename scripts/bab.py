@@ -49,6 +49,7 @@ from grammar import above_level, answers_of, build_example, build_question, leak
 
 ROOT = Path(__file__).resolve().parent.parent
 PART = 11  # sentences of a story read in one go
+BOOK = {1, 2}  # levels whose words come in the chapter of the same number as in the owner's textbook: the first story decides
 LEAST = {1: 2, 2: 1, 3: 4, 4: 6}  # new words a text of a chapter needs at least: HSK 2 has 200 of them for 60 texts
 
 
@@ -63,7 +64,7 @@ def bare(s):
 def share_words(lv, order, stories, sets, put, errs):
     """{chapter id: {card id: where it first stands}}: every word of the level in one chapter, in the order its story brings them.
 
-    A word belongs to the first story that has it. From HSK 2 on a chapter that would get far more words than others
+    A word belongs to the first story that has it. Outside BOOK a chapter that would get far more words than others
     leaves some of them to a later story that has them too: each later story costs LATER, a full chapter costs more.
     """
     LATER = 10
@@ -94,7 +95,7 @@ def share_words(lv, order, stories, sets, put, errs):
         if forced: where[c['id']] = [next((x for x in where[c['id']] if x[0] == forced[0]), (forced[0], 10 ** 6))]
         elif not where[c['id']]: errs.append(f"tidak ada di cerita mana pun: {c['h']} ({c['set']})"); continue
         pick[c['id']] = 0; load[where[c['id']][0][0]] += 1
-    moved = lv > 1
+    moved = lv not in BOOK
     while moved:
         moved = False
         for i in sorted(pick, key=int):

@@ -66,13 +66,19 @@ test('kata: setiap kata HSK diajarkan di tepat satu bab tingkatnya, dan muncul d
   assert.equal(at.size, CARD.size);
 });
 
-test('HSK 1: kata baru tiap bab tetap sama banyak dengan pelajaran yang sama di buku pemilik', () => {
+// The levels whose new words come in the same chapter as in the owner's textbook (BOOK in scripts/bab.py), with the number per chapter.
+const BOOK = {
+  1: [12, 15, 20, 35, 22, 20, 24, 17, 19, 21, 22, 21, 15, 25, 12],
+  2: [11, 16, 15, 16, 20, 12, 15, 16, 13, 13, 13, 10, 10, 10, 10],
+};
+
+test('kata baru tiap bab tetap sama banyak dengan pelajaran yang sama di buku pemilik', () => {
   // A word that slips into another chapter when a dialogue is edited changes two of these numbers.
-  assert.deepEqual(LESSONS.filter((c) => c.lv === 1).map((c) => c.w), [12, 15, 20, 35, 22, 20, 24, 17, 19, 21, 22, 21, 15, 25, 12]);
+  for (const [lv, n] of Object.entries(BOOK)) assert.deepEqual(LESSONS.filter((c) => c.lv === +lv).map((c) => c.w), n, `HSK ${lv}`);
 });
 
-test('HSK 1: cerita hanya memakai kata yang sudah diajarkan sampai bab itu', () => {
-  for (const c of LESSONS.filter((x) => x.lv === 1)) for (const [zh] of sentences(c)) {
+test('di tingkat yang mengikuti buku, cerita hanya memakai kata yang sudah diajarkan sampai bab itu', () => {
+  for (const c of LESSONS.filter((x) => BOOK[x.lv])) for (const [zh] of sentences(c)) {
     assert.equal(familiar([{ zh }], metBy.get(c.id)).length, 1, `${c.id}: ${zh}`);
   }
 });

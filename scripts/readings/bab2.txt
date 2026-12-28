@@ -1,7 +1,8 @@
-# Teks bab HSK 2: tahun 2022 Ani di Beijing, dari kunjungan kakek dan nenek Xiao Yue sampai musim semi tahun berikutnya.
-# Setiap bab berisi tiga dialog dan satu bacaan. Urutan topik dan pola mengikuti buku pelajaran HSK 2 yang dipakai
-# pemilik aplikasi; teks, judul, terjemahan, dan soalnya ditulis sendiri (bukan salinan buku). Nomor bab mulai dari 21:
-# b2-01 … b2-15 (sekarang di hsk2.txt sebagai bacaan tambahan) adalah cerita bab versi sebelumnya.
+# Teks bab HSK 2: tahun 2022 Ani di Beijing, dari teman baru di bulan Februari sampai musim semi tahun berikutnya.
+# Setiap bab berisi tiga dialog dan satu bacaan. Kata baru tiap bab sama dengan kata baru pelajaran yang sama di buku HSK 2
+# yang dipakai pemilik aplikasi, dan urutan topik serta polanya mengikuti buku itu; teks, judul, terjemahan, dan soalnya
+# ditulis sendiri (bukan salinan buku). Nomor bab mulai dari 21: b2-01 … b2-15 (sekarang di hsk2.txt sebagai bacaan
+# tambahan) adalah cerita bab versi sebelumnya.
 & 安妮 = Ani | p
 & 大文 = Da Wen | l
 & 小月 = Xiao Yue | a
@@ -12,7 +13,6 @@
 & 奶奶 = Nenek | n
 & 大家 = Semua orang | q
 & 服务员 = Pelayan | q
-& 学生 = Mahasiswa | l
 & 药师 = Apoteker | q
 
 ! 安妮 | Ānnī | Ani (nama orang)
@@ -25,682 +25,675 @@
 ! 服务员 | fúwùyuán | pelayan
 ! 没 | méi | tidak, belum
 ! 杯 | bēi | gelas, cangkir (kata satuan)
-! 有时候 | yǒushíhou | kadang-kadang
 ! 画儿 | huàr | gambar
 ! 玩儿 | wánr | bermain
 
-@ b2-21 | 爷爷和奶奶来了 | Kakek dan Nenek datang
-! 李 | Lǐ | Li (nama marga)
-! 英语 | Yīngyǔ | bahasa Inggris
-== 您姓什么？ | Apa marga Nenek? | Kakek dan Nenek baru tiba di rumah. Nenek duduk mengobrol dengan Ani.
-奶奶：你是安妮吧？小月经常说到你。 | Kamu Ani, kan? Xiao Yue sering bercerita tentang kamu.
-安妮：奶奶好！您也姓王吗？ | Halo, Nek! Nenek juga bermarga Wang?
-奶奶：不，我丈夫姓王，我姓李。 | Tidak, suamiku bermarga Wang, aku bermarga Li.
-安妮：在中国，妻子不跟丈夫姓吗？ | Di Tiongkok, istri tidak ikut marga suami?
-奶奶：不跟。孩子可以跟爸爸姓，也可以跟妈妈姓。 | Tidak. Anak boleh ikut marga ayah, boleh juga ikut marga ibu.
-安妮：真有意思！我们家的人都没有姓。 | Menarik sekali! Di keluargaku tidak ada yang punya marga.
-? 3 | Nenek bermarga apa? | Wang | *Li | An | Tidak punya marga
-? 5 | Di Tiongkok, anak ikut marga siapa? | *Ayah atau ibunya | Selalu ibunya | Selalu kakeknya | Tidak ikut siapa pun
-== 今天我请大家 | Hari ini aku yang traktir | Sekeluarga pergi ke rumah makan. Kakek memegang menu.
-服务员：您好！几位？ | Halo! Berapa orang?
-爷爷：六位。今天我请大家吃饭！安妮，你来点菜吧。 | Enam. Hari ini aku traktir semuanya! Ani, kamu yang pesan, ya.
-安妮：爷爷，我还不会点中国菜。 | Kek, aku belum bisa memesan masakan Tiongkok.
-爷爷：没关系。服务员，我们要一条鱼、一个肉菜，还要五十个饺子！ | Tidak apa-apa. Mbak, kami mau seekor ikan, satu masakan daging, dan lima puluh pangsit!
-小月：爷爷，奶奶不让您吃肉！ | Kek, Nenek melarang Kakek makan daging!
-爷爷：你们吃，我看！ | Kalian yang makan, aku yang lihat!
-? 2 | Berapa orang yang makan bersama? | Empat orang | Lima orang | *Enam orang | Tujuh orang
-? 5 | Apa yang tidak boleh dimakan Kakek? | Ikan | Pangsit | *Daging | Nasi
-== 你是什么时候来的？ | Kapan kamu datang? | Sambil menunggu makanan, Kakek ingin tahu lebih banyak tentang Ani.
-爷爷：安妮，你是什么时候来中国的？ | Ani, kapan kamu datang ke Tiongkok?
-安妮：我是去年九月来的。 | Aku datang bulan September tahun lalu.
-爷爷：汉语也是来中国以后学的吗？ | Bahasa Mandarinmu juga dipelajari setelah datang ke sini?
-安妮：对，是在大学学的。王老师教得{de}非常好！ | Betul, belajarnya di universitas. Guru Wang mengajar dengan sangat baik!
-爷爷：四个月就会说这么多！我学了四年英语，还是不会说。 | Empat bulan sudah bisa bicara sebanyak ini! Aku belajar bahasa Inggris empat tahun, tetap tidak bisa bicara.
-奶奶：你那时候就想着{zhe}玩儿！ | Waktu itu yang kamu pikirkan cuma main!
-! 以后 | yǐhòu | setelah, sesudah
-? 2 | Kapan Ani datang ke Tiongkok? | Empat tahun yang lalu | Bulan lalu | Januari tahun ini | *September tahun lalu
-? 5 | Apa yang dipelajari Kakek selama empat tahun? | *Bahasa Inggris | Bahasa Indonesia | Memasak | Kedokteran
-== 爸爸小时候 | Waktu Ayah masih kecil | Di rumah makan, Kakek mulai bercerita tentang Tuan Wang.
-爷爷是一个很有意思的人，大家都喜欢听他说话。 | Kakek orang yang sangat menarik, semua suka mendengarnya bicara.
-他告诉安妮：“小月的爸爸小时候是一个很好玩儿的男孩儿。 | Dia bercerita kepada Ani, “Waktu kecil, ayah Xiao Yue anak laki-laki yang lucu sekali.
-他不爱吃饭，就爱吃包子，一次能吃六个！” | Dia tidak suka makan nasi, sukanya cuma bakpao. Sekali makan bisa enam!”
-奶奶说：“不是六个，是八个！” | Nenek berkata, “Bukan enam, delapan!”
-大家都笑了，王先生有点儿不好意思。 | Semua tertawa, dan Tuan Wang agak malu.
-安妮也说了自己小时候的事情：“我们家有五个孩子，每天吃饭都很有意思。” | Ani juga menceritakan masa kecilnya, “Di keluargaku ada lima anak, setiap kali makan selalu seru.”
-从饭馆出来的时候，爷爷对安妮说：“现在你也是我们家的孩子了。” | Waktu keluar dari rumah makan, Kakek berkata kepada Ani, “Sekarang kamu juga anak di keluarga kami.”
-安妮听了非常高兴。 | Ani sangat senang mendengarnya.
-? 4 | Menurut Nenek, berapa bakpao yang bisa dihabiskan Tuan Wang waktu kecil? | Lima | Enam | *Delapan | Sepuluh
-? 7 | Mengapa Ani sangat senang? | Dia dibelikan bakpao. | *Kakek menganggapnya keluarga. | Dia bertemu ayahnya. | Tuan Wang memujinya.
+@ b2-21 | 新来的同学 | Teman kuliah baru
+! 日本 | Rìběn | Jepang
+! 上海 | Shànghǎi | Shanghai (kota)
+== 你就是美子吧？ | Kamu Miko, kan? | Februari, hari pertama kuliah. Seseorang berdiri di depan pintu kelas.
+美子：不好意思，请问，王老师的课在这儿吗？ | Permisi, apakah kelas Guru Wang di sini?
+安妮：对，就在这儿。你就_是美子吧？ | Betul, di sini. Kamu Miko, kan?
+美子：对，我叫美子，是日本_人。 | Betul, namaku Miko, orang Jepang.
+安妮：你好！我叫安妮，是印尼_人。来，我给你介绍一下，这是王老师。 | Halo! Aku Ani, orang Indonesia. Ayo, kukenalkan, ini Guru Wang.
+王老师：美子，你好！请坐。 | Halo, Miko! Silakan duduk.
+美子：王老师好！认识您很高兴！ | Halo, Guru Wang! Senang berkenalan dengan Ibu!
+? 3 | Dari mana asal Miko? | Indonesia | *Jepang | Shanghai | Beijing
+? 4 | Siapa yang memperkenalkan Miko kepada Guru Wang? | Da Wen | Xiao Yue | Tuan Wang | *Ani
+== 王老师让我来的 | Disuruh Guru Wang | Miko baru tiba di Beijing, dan kamarnya masih kosong.
+安妮：美子，王老师让我来帮忙。你今天要买什么？ | Miko, Guru Wang menyuruhku datang membantu. Hari ini kamu mau beli apa?
+美子：谢谢你！我想买两个杯子，还想买一点儿水果。 | Terima kasih! Aku mau beli dua gelas, dan juga sedikit buah.
+安妮：学校外边就有一个超市，我们去看看吧。 | Di luar kampus ada supermarket, ayo kita lihat.
+美子：太好了！超市里的人说话，我不太懂。 | Syukurlah! Aku kurang mengerti omongan orang di supermarket.
+安妮：没关系，我来问，你来买！ | Tidak apa-apa, aku yang bertanya, kamu yang membeli!
+美子：好！买了东西，我请你喝茶！ | Oke! Selesai belanja, aku traktir kamu minum teh!
+? 1 | Siapa yang menyuruh Ani membantu Miko? | *Guru Wang | Tuan Wang | Da Wen | Ibu Miko
+? 2 | Apa yang ingin dibeli Miko? | Baju dan buku | Teh dan roti | *Gelas dan buah | Meja dan kursi
+== 你是什么时候来的？ | Kapan kamu datang? | Di kedai teh kecil dekat kampus, Miko dan Ani mengobrol.
+美子：安妮，你是什么时候来北京的？ | Ani, kapan kamu datang ke Beijing?
+安妮：我是去年九月来的。你呢？ | Aku datang bulan September tahun lalu. Kamu?
+美子：我是上个星期六来的。这是我第二次来中国。 | Aku datang hari Sabtu pekan lalu. Ini kali kedua aku datang ke Tiongkok.
+安妮：第二次？那第一次也是来学习的吗？ | Kali kedua? Yang pertama juga datang untuk belajar?
+美子：不是，那次是来旅游的，我和爸爸妈妈去了上海。 | Bukan, waktu itu datang berwisata. Aku dan orang tuaku pergi ke Shanghai.
+安妮：上海好玩儿吗？ | Shanghai menyenangkan?
+美子：非常好玩儿！你也去看看吧！ | Menyenangkan sekali! Kamu juga harus melihatnya!
+? 3 | Kapan Miko tiba di Beijing? | September tahun lalu | *Sabtu pekan lalu | Kemarin malam | Dua bulan yang lalu
+? 5 | Untuk apa Miko pertama kali datang ke Tiongkok? | Bekerja | Belajar | Menengok teman | *Berwisata
+== 两个好朋友 | Dua sahabat | Dua pekan kemudian, Ani dan Miko sudah sangat akrab.
+美子来北京已经两个星期了。 | Miko sudah dua pekan di Beijing.
+安妮是她在北京认识的第一个朋友。 | Ani adalah teman pertama yang dikenalnya di Beijing.
+她们上午上课，下午去超市，有时也去看电影。 | Mereka kuliah pagi, siangnya pergi ke supermarket, dan kadang-kadang menonton film juga.
+美子会写很多汉字，安妮会说很多汉语。 | Miko bisa menulis banyak hanzi, dan Ani bisa berbicara banyak dalam bahasa Mandarin.
+有一次，安妮看见一个字，她不认识。 | Suatu kali, Ani melihat sebuah huruf yang tidak dikenalnya.
+她问美子：“这个字是什么意思？” | Dia bertanya kepada Miko, “Apa arti huruf ini?”
+美子说：“意思我知道，怎么读我不知道。” | Miko menjawab, “Artinya aku tahu, cara membacanya aku tidak tahu.”
+安妮说：“那我们去问王老师吧，她都知道！” | Ani berkata, “Kalau begitu ayo tanya Guru Wang, dia tahu semuanya!”
+? 1 | Sudah berapa lama Miko di Beijing? | *Dua pekan | Dua hari | Dua bulan | Dua tahun
+? 7 | Apa yang tidak diketahui Miko tentang huruf itu? | Artinya | *Cara membacanya | Cara menulisnya | Siapa yang menulisnya
 
-@ b2-22 | 去安妮的大学 | Ke kampus Ani
-! 步 | bù | langkah
-== 打车还是坐地铁？ | Naik taksi atau kereta? | Kakek dan Nenek ingin melihat kampus Ani.
-奶奶：安妮，你们大学离这儿远吗？ | Ani, kampusmu jauh dari sini?
-安妮：不近，坐地铁要坐六站。 | Tidak dekat, naik kereta bawah tanah enam stasiun.
-奶奶：那我们打车还是坐地铁？ | Kalau begitu, kita naik taksi atau kereta bawah tanah?
-安妮：坐地铁吧！这个时候路上车太多，地铁快。 | Naik kereta bawah tanah saja! Jam segini jalanan ramai sekali, kereta lebih cepat.
-奶奶：好，听你的！ | Baik, ikut kamu saja!
-? 2 | Berapa stasiun ke kampus Ani? | Dua stasiun | Empat stasiun | Lima stasiun | *Enam stasiun
-? 4 | Mengapa Ani memilih kereta bawah tanah? | Kampusnya dekat. | *Jalanan sedang ramai. | Taksinya rusak. | Nenek tidak suka naik taksi.
-== 在车站 | Di stasiun | Ani dan Nenek sudah sampai di stasiun, tetapi Kakek tidak kelihatan.
-安妮：奶奶，您去那边坐一会儿，我去买票。 | Nek, duduk dulu di sana sebentar, aku beli tiket.
-奶奶：买两个人的就可以了。 | Beli untuk dua orang saja.
-安妮：两个人的？爷爷呢？ | Dua orang? Kakek bagaimana?
-奶奶：他不坐地铁，他要走路去！ | Dia tidak naik kereta, dia mau jalan kaki!
-安妮：走路？那要走两个多小时！ | Jalan kaki? Itu bisa dua jam lebih!
-奶奶：没事，他每天都走一万多步。 | Tidak apa-apa, setiap hari dia jalan sepuluh ribu langkah lebih.
-? 4 | Bagaimana Kakek ingin pergi ke kampus? | Naik kereta bawah tanah | Naik bus | Naik mobil Tuan Wang | *Berjalan kaki
-? 6 | Berapa langkah Kakek berjalan setiap hari? | Dua ribu lebih | Enam ribu | *Sepuluh ribu lebih | Seratus ribu
-== 爷爷问路 | Kakek bertanya jalan | Di jalan, Kakek bertanya kepada seorang mahasiswa.
-爷爷：你好！请问，去大学怎么走？ | Halo! Permisi, ke universitas lewat mana?
-学生：您往前走，到了前面那个书店往左走，再往右走。 | Jalan lurus saja, sampai di toko buku yang di depan itu ke kiri, lalu ke kanan.
-爷爷：书店旁边是不是有一个医院？ | Di samping toko buku ada rumah sakit, ya?
-学生：对，大学就在医院后面。 | Betul, universitasnya tepat di belakang rumah sakit.
-爷爷：还要走多长{cháng}时间？ | Masih berapa lama jalannya?
-学生：二十多分钟。您累不累？公交车站就在左边。 | Dua puluh menit lebih. Bapak capek tidak? Halte bus ada di sebelah kiri.
-爷爷：不累，不累！我最爱走路，谢谢你！ | Tidak, tidak capek! Aku paling suka jalan kaki, terima kasih!
-? 4 | Di mana letak universitasnya? | Di samping toko buku | *Di belakang rumah sakit | Di sebelah kiri halte | Di depan rumah sakit
-? 6 | Apa yang ada di sebelah kiri? | Toko buku | Rumah sakit | *Halte bus | Stasiun kereta
-== 爷爷在哪儿？ | Di mana Kakek? | Ani dan Nenek sudah lama menunggu di gerbang kampus.
-奶奶和安妮坐地铁，很快就到了大学。 | Nenek dan Ani naik kereta bawah tanah, dan cepat sampai di universitas.
-她们在学校门口等爷爷，等了很长{cháng}时间，爷爷还没来。 | Mereka menunggu Kakek di gerbang, lama sekali, tetapi Kakek belum datang juga.
-奶奶往左边看看，往右边看看，都没有他。 | Nenek melihat ke kiri dan ke kanan, tidak ada dia.
-她想给爷爷打电话，但是爷爷的手机在她的包里。 | Dia ingin menelepon Kakek, tetapi ponsel Kakek ada di tasnya.
-这时候，爷爷从学校里面走出来了，手里拿着{zhe}一杯奶茶。 | Saat itu, Kakek berjalan keluar dari dalam kampus sambil memegang segelas teh susu.
-他笑着{zhe}说：“你们怎么这么慢？我已经看完了！” | Dia berkata sambil tertawa, “Kenapa kalian lama sekali? Aku sudah selesai lihat-lihat!”
-奶奶问：“你是走路来的吗？” | Nenek bertanya, “Kamu datang jalan kaki?”
-爷爷不好意思地{de}说：“走了一半，太累了，我是打车来的。” | Kakek menjawab dengan malu, “Setengah jalan aku capek sekali, jadi aku naik taksi.”
-? 4 | Mengapa Nenek tidak bisa menelepon Kakek? | *Ponsel Kakek ada di tas Nenek. | Ponsel Nenek rusak. | Kakek tidak punya ponsel. | Nenek lupa nomornya.
-? 8 | Bagaimana Kakek akhirnya sampai di kampus? | Berjalan kaki sampai akhir | Naik kereta bawah tanah | Naik bus | *Naik taksi di tengah jalan
+@ b2-22 | 看电影去！ | Ayo nonton film!
+== 怎么去电影院？ | Naik apa ke bioskop? | Sabtu siang. Ani dan Miko punya rencana untuk nanti malam.
+安妮：大文，我和美子晚上去看电影，你来吗？ | Da Wen, aku dan Miko mau nonton film nanti malam, kamu ikut?
+大文：好啊！在哪个电影院？ | Boleh! Di bioskop mana?
+安妮：在车站那边，有点儿远。 | Di dekat stasiun, agak jauh.
+大文：那我们打车去吧。 | Kalau begitu kita naik taksi saja.
+安妮：打车太贵了，还是坐公交车吧。 | Taksi terlalu mahal, lebih baik naik bus saja.
+大文：好，听你的。票呢？ | Oke, terserah kamu. Tiketnya?
+安妮：我已经在网上买了。 | Sudah kubeli lewat internet.
+? 5 | Naik apa mereka ke bioskop? | Taksi | *Bus | Kereta | Mobil Tuan Wang
+? 7 | Di mana Ani membeli tiketnya? | Di bioskop | Di stasiun | *Lewat internet | Di kampus
+== 你在哪个车站？ | Kamu di halte mana? | Pukul enam sore. Ani dan Miko sudah berdiri di halte, tetapi Da Wen belum kelihatan.
+大文：喂，安妮，我到车站了，你们在哪儿？ | Halo, Ani, aku sudah sampai di halte, kalian di mana?
+安妮：我们也在车站啊！你在哪个车站？ | Kami juga di halte, lho! Kamu di halte mana?
+大文：医院前边的那个。 | Yang di depan rumah sakit.
+安妮：不对，是书店前边的车站！你过来吧。 | Bukan, halte yang di depan toko buku! Ke sini, ya.
+美子：安妮，你看，车来了！ | Ani, lihat, busnya datang!
+安妮：大文，车来了，我们上车了！ | Da Wen, busnya datang, kami naik, ya!
+大文：别上车！我看见你们了！ | Jangan naik! Aku sudah melihat kalian!
+? 4 | Di mana Ani dan Miko menunggu? | *Di depan toko buku | Di depan rumah sakit | Di depan bioskop | Di depan kampus
+? 7 | Apa yang diminta Da Wen lewat telepon? | Ani membeli tiket. | Ani naik taksi. | *Ani tidak naik bus dulu. | Ani datang ke rumah sakit.
+== 我的教室在哪儿？ | Di mana kelasku? | Senin pagi, pukul delapan kurang lima menit. Miko masih berkeliling di kampus.
+美子：大文，我的教室在哪儿？我找了二十多分钟了！ | Da Wen, kelasku di mana? Aku sudah mencari dua puluh menit lebih!
+大文：没关系，我看看。就在那边，前边第三间。 | Tidak apa-apa, coba kulihat. Di sana, ruang ketiga di depan.
+美子：我们学校有多少间教室啊？ | Kampus kita punya berapa ruang kelas, sih?
+大文：有五百多间。 | Ada lima ratus ruang lebih.
+美子：五百多间！那有多少学生？ | Lima ratus lebih! Mahasiswanya berapa?
+大文：有一万多名，外国学生就有三百多名。 | Sepuluh ribu lebih, mahasiswa asingnya saja tiga ratus lebih.
+美子：啊，八点了！我去上课了，谢谢你！ | Ah, sudah jam delapan! Aku masuk kelas dulu, terima kasih!
+? 1 | Berapa lama Miko sudah mencari kelasnya? | Lima menit | Sepuluh menit | *Dua puluh menit lebih | Satu jam lebih
+? 6 | Berapa mahasiswa asing di kampus itu? | Dua puluh lebih | *Tiga ratus lebih | Lima ratus lebih | Sepuluh ribu lebih
+== 今天的出租车 | Taksi hari ini | Pagi itu Ani berangkat ke kampus seperti biasa.
+安妮上学坐公交车，要坐半个小时。 | Ani pergi ke kampus naik bus, perjalanannya setengah jam.
+今天早上下雨，来的公交车里都是人，安妮没上车。 | Pagi ini hujan, bus yang datang penuh orang, dan Ani tidak naik.
+已经八点了，她想：“还是打车吧！” | Sudah pukul delapan. Dia berpikir, “Lebih baik naik taksi saja!”
+但下雨天打车的人也很多。 | Tetapi waktu hujan orang yang mencari taksi juga banyak.
+这个时候，有人在车里叫她：“安妮，上车吧！” | Saat itu, seseorang memanggilnya dari dalam mobil, “Ani, naiklah!”
+开车的人是王先生，他去公司上班。 | Orang yang menyetir itu Tuan Wang, dia sedang berangkat ke kantor.
+安妮说：“太好了！今天您的车就_是我的出租车！” | Ani berkata, “Syukurlah! Hari ini mobil Bapak jadi taksiku!”
+王先生说：“那你要给我钱啊！” | Tuan Wang menjawab, “Kalau begitu kamu harus bayar, ya!”
+? 4 | Mengapa Ani tidak mendapat taksi? | Uangnya kurang. | *Banyak orang mencari taksi. | Taksinya mahal. | Tidak ada taksi yang lewat.
+? 6 | Siapa yang mengantar Ani? | Da Wen | Seorang sopir taksi | Guru Wang | *Tuan Wang
 
-@ b2-23 | 在家休息 | Bersantai di rumah
+@ b2-23 | 家里的事 | Urusan rumah
 == 累了一天 | Seharian capek | Malam ini Tuan Wang pulang lebih lambat daripada biasanya.
 王老师：你回来了！今天怎么这么晚？ | Kamu sudah pulang! Kok hari ini malam sekali?
-王先生：公司的事情太多了，我从早上八点忙到现在。 | Urusan kantor banyak sekali, aku sibuk dari jam delapan pagi sampai sekarang.
-王老师：你累了吧？快坐下休息休息，喝一杯热茶。 | Capek, ya? Ayo duduk dan istirahat dulu, minum teh hangat.
+王先生：公司的事太多了，大家都回去了，我还在工作。 | Urusan kantor banyak sekali. Semua sudah pulang, aku masih bekerja.
+王老师：你累了吧？坐下休息休息，喝杯热茶。 | Capek, ya? Duduk dan istirahat dulu, minum teh hangat.
 王先生：谢谢！孩子们呢？ | Terima kasih! Anak-anak mana?
 王老师：小月在洗手，安妮在房间里看书。 | Xiao Yue sedang cuci tangan, Ani membaca di kamarnya.
-王先生：太好了，明天我不上班，我要睡到十点！ | Syukurlah, besok aku tidak kerja, aku mau tidur sampai jam sepuluh!
-? 2 | Mengapa Tuan Wang pulang malam? | Jalanan ramai. | *Pekerjaannya banyak. | Dia makan di luar. | Dia pergi ke dokter.
-? 6 | Apa rencana Tuan Wang besok? | Bekerja sampai pukul sepuluh | Membaca buku | *Bangun siang | Memasak
-== 洗小狗 | Memandikan anjing | Anjing kecil mereka baru pulang bermain dari luar.
-小月：安妮姐姐，你能帮我一个忙吗？ | Kak Ani, bisa bantu aku?
-安妮：可以啊，什么事？ | Bisa, dong. Ada apa?
-小月：你看小狗！它早上是白色的，现在是黑色的了！ | Lihat anjingnya! Tadi pagi putih, sekarang jadi hitam!
-安妮：它在外面玩什么了？我们给它洗洗吧。 | Dia main apa di luar? Ayo kita mandikan.
-小月：它不喜欢水，你别让它跑出去！ | Dia tidak suka air, jangan biarkan dia lari keluar!
-安妮：好，我洗，你跟它说话。 | Baik, aku yang memandikan, kamu yang mengajaknya bicara.
-小月：好，洗完了！它又是白色的了！ | … Selesai! Dia putih lagi!
-安妮：现在我们两个人也要洗洗了！ | Sekarang kita berdua juga perlu mandi!
-! 又 | yòu | lagi
-? 3 | Mengapa anjingnya perlu dimandikan? | Dia sakit. | Dia kepanasan. | Dia suka air. | *Dia pulang dalam keadaan kotor.
-? 6 | Apa tugas Xiao Yue? | Mengambil air | *Mengajak anjingnya bicara | Menutup pintu | Memandikan anjingnya
-== 出去走走 | Jalan-jalan keluar | Guru Wang punya ide untuk akhir pekan depan.
-王老师：下周我没有课，我们出去走走吧。 | Pekan depan aku tidak mengajar, ayo kita jalan-jalan.
-王先生：去旅游吗？我太累了。 | Berwisata? Aku capek sekali.
-王老师：不是旅游，去看看爷爷奶奶。 | Bukan berwisata, kita menengok Kakek dan Nenek.
-小月：太好了！我想去奶奶家！ | Asyik! Aku mau ke rumah Nenek!
-王先生：好啊。我们开车去吗？ | Boleh. Kita naik mobil?
-王老师：路上可能要五个小时。坐火车吧，你可以在车上睡觉。 | Di jalan mungkin lima jam. Naik kereta saja, kamu bisa tidur di kereta.
-? 3 | Ke mana mereka akan pergi? | Ke tempat wisata | Ke luar negeri | Ke kampus Ani | *Ke rumah Kakek dan Nenek
-? 6 | Mengapa Guru Wang memilih kereta? | *Suaminya bisa tidur di jalan. | Tiketnya murah. | Mobil mereka rusak. | Xiao Yue suka kereta.
-== 安妮自己在家 | Ani sendirian di rumah | Keluarga Wang pergi, dan Ani tinggal di rumah bersama dua kucing.
-王老师一家去看爷爷奶奶了，安妮自己在家。 | Keluarga Guru Wang pergi menengok Kakek dan Nenek, Ani sendirian di rumah.
-早上，她起床很晚，在床上看了一会儿书。 | Pagi itu dia bangun siang dan membaca sebentar di tempat tidur.
-中午，她想吃鱼，但是她不会做。 | Siangnya dia ingin makan ikan, tetapi tidak bisa memasaknya.
-她给妈妈打电话，妈妈告诉她怎么做。 | Dia menelepon ibunya, dan ibunya memberi tahu caranya.
-鱼做好了，安妮去洗手。 | Ikannya matang, lalu Ani pergi mencuci tangan.
-她回来的时候，桌子上的鱼没有了，小猫坐在椅子上看着{zhe}她。 | Waktu dia kembali, ikan di meja sudah tidak ada, dan kucing kecil duduk di kursi memandanginya.
-安妮笑了：“好吃吗？今天我请你！” | Ani tertawa, “Enak? Hari ini aku yang traktir!”
-? 4 | Siapa yang mengajari Ani memasak ikan? | Tuan Wang | *Ibunya | Guru Wang | Nenek
-? 6 | Siapa yang makan ikannya? | Ani | Xiao Yue | *Kucing | Anjing
+王先生：太好了！明天我休息，我要睡到十点！ | Bagus! Besok aku libur, aku mau tidur sampai jam sepuluh!
+王老师：明天小月九点去学唱歌，你送她去吧。 | Besok jam sembilan Xiao Yue les menyanyi, kamu yang antar, ya.
+王先生：啊！ | Hah!
+? 2 | Mengapa Tuan Wang pulang malam? | Mobilnya rusak. | *Pekerjaannya banyak. | Dia makan di luar. | Dia menjemput Xiao Yue.
+? 7 | Apa yang harus dilakukan Tuan Wang besok pagi? | Pergi ke kantor | Memasak | *Mengantar Xiao Yue | Menemani Ani
+== 洗小狗 | Memandikan anjing | Hujan baru saja berhenti, dan pintu rumah ternyata terbuka.
+小月：安妮姐姐，小狗出去玩儿了，你看！ | Kak Ani, anjingnya tadi keluar main, lihat!
+安妮：啊，它怎么了？ | Astaga, kenapa dia?
+小月：外边下雨，它去玩儿水了！ | Di luar hujan, dia main air!
+安妮：来，我们一起洗洗它。 | Ayo, kita mandikan bersama.
+小月：它不喜欢洗，别让它出去！ | Dia tidak suka dimandikan, jangan biarkan dia keluar!
+安妮：好，我洗，你和它说话。 | Oke, aku yang memandikan, kamu yang mengajaknya bicara.
+小月：洗完了！它真漂亮！ | Selesai! Cantik sekali dia!
+安妮：小月，你看看我们的衣服！现在我们两个人也要洗了！ | Xiao Yue, lihat baju kita! Sekarang kita berdua juga harus mandi!
+? 3 | Apa yang dilakukan anjing itu di luar? | *Bermain di air | Mencari makan | Tidur di jalan | Bermain dengan kucing
+? 6 | Apa tugas Xiao Yue? | Mengambil air | Memandikan anjing | Menutup pintu | *Mengajak anjing bicara
+== 今天谁洗？ | Siapa yang mencuci hari ini? | Makan malam sudah selesai, dan meja penuh gelas kotor.
+王老师：今天的菜真不错！谢谢你！ | Masakan hari ini enak sekali! Terima kasih!
+王先生：那今天你洗杯子吧。 | Kalau begitu hari ini kamu yang mencuci gelas, ya.
+王老师：我？我每天都洗啊！ | Aku? Setiap hari aku yang cuci!
+王先生：为什么每天都是我们两个人洗？孩子们呢？ | Kenapa setiap hari kita berdua yang mencuci? Anak-anak bagaimana?
+小月：爸爸，我要写汉字，老师让我们写一百个。 | Yah, aku harus menulis hanzi, Bu Guru menyuruh kami menulis seratus.
+王先生：你已经写完了，我看见了！ | Kamu sudah selesai menulis, Ayah lihat!
+安妮：我来洗吧！小月，你去拿杯子。 | Biar aku yang cuci! Xiao Yue, kamu ambil gelasnya.
+小月：好！我拿，姐姐洗，爸爸休息！ | Oke! Aku ambil, Kakak cuci, Ayah istirahat!
+? 5 | Apa alasan Xiao Yue tidak mau mencuci? | Dia sudah mengantuk. | *Dia harus menulis hanzi. | Tangannya sakit. | Dia mau bermain.
+? 7 | Siapa yang akhirnya mencuci gelas? | Tuan Wang | Guru Wang | *Ani | Xiao Yue
+== 饺子呢？ | Pangsitnya mana? | Hari Minggu, rumah sepi. Hanya Ani, kucing, dan anjing yang tinggal.
+星期天，王老师一家都出去了，安妮自己在家。 | Hari Minggu, keluarga Guru Wang pergi semua, dan Ani sendirian di rumah.
+她看了看书，中午想吃饺子。 | Dia membaca sebentar, dan siangnya ingin makan pangsit.
+家里没有饺子，她自己做了十个。 | Di rumah tidak ada pangsit, jadi dia membuat sendiri sepuluh buah.
+饺子做完了，安妮去洗手。 | Setelah pangsitnya jadi, Ani pergi mencuci tangan.
+她回来的时候，桌子上没有饺子了！ | Waktu dia kembali, di meja sudah tidak ada pangsit!
+安妮看了看小猫，看了看小狗，它们都不看她。 | Ani melihat si kucing, melihat si anjing, dan keduanya tidak mau menatapnya.
+晚上，小月回来了，她问：“为什么小猫和小狗都不吃饭？” | Malamnya Xiao Yue pulang dan bertanya, “Kenapa kucing dan anjing tidak mau makan?”
+安妮说：“它们中午已经吃了我的饺子！” | Ani menjawab, “Tadi siang mereka sudah makan pangsitku!”
+? 3 | Berapa pangsit yang dibuat Ani? | Dua | Lima | *Sepuluh | Dua puluh
+? 8 | Mengapa kucing dan anjing tidak mau makan malam? | *Mereka sudah makan pangsit. | Mereka sedang sakit. | Mereka ingin keluar rumah. | Makanannya masih panas.
 
-@ b2-24 | 去商场 | Ke mal
-== 你去过那个商场吗？ | Sudah pernah ke mal itu? | Sebentar lagi musim semi, dan Ani butuh celana baru.
-安妮：大文，学校旁边有一个新商场，你去过{guo}吗？ | Da Wen, di samping kampus ada mal baru, kamu pernah ke sana?
-大文：去过{guo}一次。里面很大，什么店都有。 | Pernah sekali. Dalamnya luas, segala macam toko ada.
-安妮：我想买一条裤子。你下午跟我一起去吧？ | Aku mau beli celana. Sore ini pergi bareng aku, ya?
-大文：对不起，下午我有课。你问问小月吧。 | Maaf, sore ini aku ada kelas. Coba tanya Xiao Yue.
-安妮：她喜欢去商场吗？ | Dia suka ke mal?
-大文：她告诉过{guo}我，她最喜欢去商场！ | Dia pernah bilang kepadaku, dia paling suka ke mal!
-? 2 | Berapa kali Da Wen pernah ke mal itu? | *Sekali | Dua kali | Sering | Belum pernah
-? 4 | Mengapa Da Wen tidak bisa ikut? | Dia tidak suka mal. | Dia sakit. | *Dia ada kelas. | Dia harus bekerja.
-== 什么颜色好看？ | Warna apa yang bagus? | Di toko pakaian, Ani dan Xiao Yue tidak sependapat.
-安妮：小月，这条裤子怎么样？ | Xiao Yue, celana ini bagaimana?
-小月：又是黑色的！你的裤子都是黑色的。 | Hitam lagi! Celanamu hitam semua.
-安妮：黑色的好看啊。 | Hitam kan bagus.
-小月：你看那条红色的，多漂亮！ | Lihat yang merah itu, cantik sekali!
-安妮：颜色不错，但是太长{cháng}了。 | Warnanya lumayan, tetapi terlalu panjang.
-小月：那绿色的呢？ | Kalau yang hijau?
-安妮：绿色的不长{cháng}，也很好看。我去问问多少钱。 | Yang hijau tidak panjang, bagus juga. Aku tanya harganya dulu.
-! 又 | yòu | lagi
-? 5 | Apa masalah celana merahnya? | Warnanya jelek. | Harganya mahal. | *Terlalu panjang. | Terlalu kecil.
-? 7 | Celana warna apa yang akhirnya disukai Ani? | *Hijau | Merah | Hitam | Putih
-== 为什么这么贵？ | Kenapa mahal sekali? | Ani menanyakan harga celana hijau itu.
-安妮：您好！这条绿色的裤子多少钱？ | Halo! Celana hijau ini berapa?
-服务员：三百八。 | Tiga ratus delapan puluh.
-安妮：为什么这么贵？ | Kenapa mahal sekali?
-服务员：因为是今年新做的，所以有点儿贵。您看，穿着{zhe}多舒服！ | Karena baru dibuat tahun ini, jadi agak mahal. Lihat, nyaman sekali dipakai!
-小月：姐姐，我在网上看见过{guo}，三百块！ | Kak, aku pernah lihat di internet, tiga ratus yuan!
-服务员：小朋友，网上的可能不是这种{zhǒng}。好吧，就三百块！ | Adik, yang di internet mungkin bukan jenis ini. Baiklah, tiga ratus saja!
-安妮：太好了，我买了！ | Bagus, saya ambil!
-! 种 | zhǒng | jenis, macam
-? 4 | Mengapa celananya mahal? | *Baru dibuat tahun ini | Dari luar negeri | Warnanya bagus | Tinggal satu
-? 6 | Berapa harga yang akhirnya dibayar Ani? | 280 yuan | *300 yuan | 380 yuan | 500 yuan
-== 小月的新衣服 | Baju baru Xiao Yue | Ani masih punya sedikit uang, dan Xiao Yue sudah banyak membantu.
-买完裤子，安妮给小月买了一件白色的衣服，花了一百多块钱。 | Setelah membeli celana, Ani membelikan Xiao Yue baju putih, habis seratus yuan lebih.
-小月非常高兴，穿着{zhe}新衣服就回家了。 | Xiao Yue senang sekali dan langsung pulang memakai baju barunya.
-一到家门口，小狗就跑出来跟她玩。 | Begitu sampai di depan rumah, anjing kecil berlari keluar dan bermain dengannya.
-它刚从外面回来，手和脚都是黑的。 | Anjing itu baru saja dari luar, semua kakinya hitam.
-过了一会儿，小月的衣服就不是白色的了。 | Tak lama kemudian, baju putih Xiao Yue tidak putih lagi.
-小月不说话了。 | Xiao Yue terdiam.
-安妮说：“没关系，洗洗就好了。” | Ani berkata, “Tidak apa-apa, dicuci saja nanti bersih.”
-小月说：“安妮姐姐，你说得{de}对，黑色的最_好！” | Xiao Yue berkata, “Kak Ani, kamu benar, hitam memang paling bagus!”
-! 刚 | gāng | baru saja
-! 脚 | jiǎo | kaki
-! 黑 | hēi | hitam
-? 3 | Siapa yang membuat baju Xiao Yue kotor? | Kucing | Ani | *Anjing | Teman sekelasnya
-? 8 | Mengapa Xiao Yue sekarang memilih warna hitam? | Lebih murah | *Tidak gampang kelihatan kotor | Lebih hangat | Disukai anjingnya
+@ b2-24 | 新商场 | Mal baru
+== 你去过吗？ | Sudah pernah ke sana? | Sepulang sekolah, Ani dan Xiao Yue melewati sebuah gedung besar.
+小月：安妮姐姐，那个大商场你去过{guo}吗？ | Kak Ani, mal besar itu sudah pernah Kakak datangi?
+安妮：没去过{guo}，那是新开的。 | Belum pernah, itu baru dibuka.
+小月：我们过去看看吧！ | Ayo kita lihat ke sana!
+安妮：好啊，我想买一条裤子。 | Ayo, aku mau beli celana.
+小月：我想买一个新书包！ | Aku mau beli tas sekolah baru!
+安妮：今天人真多！来，我们进去吧。 | Ramai sekali hari ini! Ayo, kita masuk.
+? 2 | Mengapa Ani belum pernah ke mal itu? | Tempatnya jauh. | *Malnya baru buka. | Barangnya mahal. | Dia selalu sibuk.
+? 4 | Apa yang ingin dibeli Ani? | Tas sekolah | Buku | Baju | *Celana
+== 什么颜色好看？ | Warna apa yang bagus? | Di toko pakaian, Ani dan Xiao Yue memilih celana.
+小月：姐姐，这条红色的裤子真好看！ | Kak, celana merah ini bagus sekali!
+安妮：我没买_过{guo}红色的裤子。 | Aku belum pernah membeli celana merah.
+小月：那你喜欢什么颜色？ | Kalau begitu Kakak suka warna apa?
+安妮：我喜欢白色的。 | Aku suka yang putih.
+小月：白色的不能买！小狗一来，它就不是白色的了！ | Yang putih tidak boleh dibeli! Begitu anjing kita datang, warnanya bukan putih lagi!
+安妮：那就买黑色的。您好！这条多少钱？ | Kalau begitu yang hitam. Permisi, yang ini berapa?
+服务员：黑色的四百二，绿色的两百。 | Yang hitam empat ratus dua puluh, yang hijau dua ratus.
+小月：姐姐，还是绿色的好看！ | Kak, ternyata yang hijau lebih bagus!
+? 5 | Mengapa Xiao Yue melarang Ani membeli celana putih? | Harganya mahal. | Ani sudah punya. | *Anjingnya bisa mengotorinya. | Xiao Yue tidak suka putih.
+? 7 | Berapa harga celana yang hijau? | *Dua ratus yuan | Tiga ratus yuan | Empat ratus yuan | Empat ratus dua puluh yuan
+== 为什么这么贵？ | Kenapa mahal sekali? | Sekarang giliran Xiao Yue. Dia berdiri lama di depan sebuah tas sekolah.
+小月：您好！我想买这个书包，多少钱？ | Permisi! Aku mau beli tas sekolah ini, berapa harganya?
+服务员：三百五。 | Tiga ratus lima puluh.
+小月：为什么这么贵？ | Kenapa mahal sekali?
+服务员：因为这个书包非常好，所以有点儿贵。 | Karena tas ini bagus sekali, jadi agak mahal.
+小月：我有两百块，可以吗？这都是我自己的钱！ | Aku punya dua ratus, boleh? Ini semua uangku sendiri!
+服务员：小朋友，两百块不能卖啊！ | Dik, dua ratus tidak bisa dijual!
+安妮：小月，你是我的好妹妹，这一百五我给你！ | Xiao Yue, kamu adikku yang baik, seratus lima puluhnya kuberi!
+小月：谢谢姐姐！你真好！ | Terima kasih, Kak! Kakak baik sekali!
+? 4 | Mengapa tas itu mahal? | *Mutunya sangat bagus. | Hanya tinggal satu. | Warnanya baru. | Tokonya baru buka.
+? 7 | Dari siapa kekurangan uang Xiao Yue? | Pelayan toko | Guru Wang | *Ani | Tuan Wang
+== 喝茶 | Minum teh | Belanjaan sudah di tangan, dan kaki mereka mulai pegal.
+安妮买了一条裤子，小月买了一个书包，她们都有点儿累。 | Ani membeli celana, Xiao Yue membeli tas sekolah, dan mereka agak capek.
+她们去商场里的茶店喝茶。 | Mereka pergi minum di kedai teh di dalam mal.
+茶店里有红茶、绿茶，还有水果茶。 | Di kedai itu ada teh hitam, teh hijau, dan teh buah.
+小月没喝过{guo}绿茶，所以想喝一杯。 | Xiao Yue belum pernah minum teh hijau, jadi dia ingin segelas.
+安妮说：“小朋友晚上别喝绿茶，喝了就不想睡觉了。” | Ani berkata, “Anak kecil jangan minum teh hijau malam-malam, nanti tidak mau tidur.”
+小月问：“那你为什么喝红茶？” | Xiao Yue bertanya, “Kalau begitu kenapa Kakak minum teh hitam?”
+安妮说：“因为今天晚上我要写一百个汉字！” | Ani menjawab, “Karena malam ini aku harus menulis seratus hanzi!”
+小月说：“我也要写汉字！我也喝红茶！” | Xiao Yue berkata, “Aku juga mau menulis hanzi! Aku juga minum teh hitam!”
+? 4 | Teh apa yang ingin dicoba Xiao Yue lebih dulu? | Teh hitam | Teh susu | Teh buah | *Teh hijau
+? 7 | Mengapa Ani minum teh hitam? | Dia sedang kedinginan. | *Dia harus menulis nanti malam. | Harganya paling murah. | Dia tidak suka teh buah.
 
-@ b2-25 | 大文来做客 | Da Wen bertamu
-! 做客 | zuòkè | bertamu
-== 快上来！ | Ayo naik! | Untuk pertama kalinya Da Wen diundang makan malam di rumah Guru Wang.
-大文：喂，安妮，我到了，在楼下。你们家在几楼？ | Halo, Ani, aku sudah sampai, di bawah. Rumah kalian di lantai berapa?
-安妮：三楼，你上来吧！ | Lantai tiga, naik saja!
-大文：楼下的门怎么打开？ | Pintu di bawah ini bagaimana membukanya?
-安妮：你等一下，我现在就下去。 | Tunggu sebentar, aku turun sekarang.
-大文：好，我在门口等你。 | Oke, aku tunggu di depan pintu.
-安妮：你怎么买了这么多东西？快进来！ | Kok kamu beli sebanyak ini? Ayo masuk!
-? 2 | Di lantai berapa keluarga Wang tinggal? | Satu | Dua | *Tiga | Enam
-? 4 | Mengapa Ani turun? | *Untuk membukakan pintu | Untuk membeli sesuatu | Untuk mengambil bunga | Untuk mengantar tamu lain
-== 送什么？ | Membawa oleh-oleh apa? | Da Wen masuk dengan tangan penuh.
-王老师：大文来了！快请坐！ | Da Wen sudah datang! Ayo silakan duduk!
-大文：王老师好！这些花是送给您的。 | Halo, Bu Wang! Bunga ini untuk Ibu.
-王老师：真漂亮，谢谢你！ | Cantik sekali, terima kasih!
-小月：大文哥哥，有没有给我的？ | Kak Da Wen, ada yang untukku tidak?
-大文：有！你喜欢画画儿，这个本子送给你。 | Ada! Kamu suka menggambar, buku ini untukmu.
-小月：太好了！我现在就去画你！ | Asyik! Sekarang juga aku mau menggambar kamu!
-王老师：小月，别走，吃完饭再画吧！ | Xiao Yue, jangan pergi dulu, menggambarnya sehabis makan saja!
-? 5 | Apa hadiah untuk Xiao Yue? | Bunga | *Buku gambar | Pena | Buah
-? 6 | Apa yang ingin digambar Xiao Yue? | Bunga | Kucingnya | Guru Wang | *Da Wen
-== 水果在哪儿？ | Buahnya di mana? | Makanan sudah siap, tetapi masih ada yang kurang.
-王先生：菜都好了！小月，水果呢？ | Masakannya sudah siap! Xiao Yue, buahnya mana?
-小月：在车里，我忘了拿上来。 | Di mobil, aku lupa membawanya naik.
-大文：我下去拿吧！车在哪儿？ | Biar aku yang turun mengambil! Mobilnya di mana?
-王先生：就在楼后面，白色的。 | Di belakang gedung, yang putih.
-大文：我回来了，水果拿上来了！车里还有一个小包，是谁的？ | … Buahnya sudah kubawa naik! Di mobil juga ada tas kecil, punya siapa?
-安妮：是我的！我找了一个星期！ | Punyaku! Aku mencarinya seminggu!
-? 2 | Di mana buahnya? | Di dapur | Di toko | Di depan pintu | *Di mobil
-? 6 | Apa lagi yang ditemukan Da Wen? | *Tas kecil Ani | Buku Xiao Yue | Ponsel Tuan Wang | Bunga
-== 下次再来 | Datang lagi lain kali | Sehabis makan, tidak ada yang ingin acaranya cepat selesai.
-大文第一次去王老师家，开始的时候有点儿不好意思。 | Da Wen baru pertama kali ke rumah Guru Wang, awalnya dia agak malu.
-王先生做了六个菜，大文都很喜欢，吃了很多。 | Tuan Wang memasak enam macam, Da Wen suka semuanya dan makan banyak.
-吃完饭，大家一起看电视、唱歌，非常快乐。 | Sehabis makan, mereka bersama-sama menonton TV dan bernyanyi, gembira sekali.
-大文看了看手表，已经十点了。 | Da Wen melihat jam tangannya, ternyata sudah pukul sepuluh.
-小月已经睡觉了，她的床上有一个本子，里面画的是大文。 | Xiao Yue sudah tidur. Di tempat tidurnya ada buku gambar, isinya gambar Da Wen.
-大文说：“太晚了，我要回去了。” | Da Wen berkata, “Sudah malam sekali, aku pulang dulu.”
-王老师送他到楼下，说：“下次再来！” | Guru Wang mengantarnya sampai ke bawah dan berkata, “Datang lagi, ya!”
-王先生说：“下次你和安妮做饭，我们吃！” | Tuan Wang berkata, “Lain kali kamu dan Ani yang masak, kami yang makan!”
-? 4 | Pukul berapa ketika Da Wen melihat jam tangannya? | Pukul enam | Pukul delapan | *Pukul sepuluh | Pukul sebelas
-? 8 | Apa kata Tuan Wang tentang kunjungan berikutnya? | *Da Wen dan Ani yang memasak. | Mereka makan di luar. | Da Wen membawa buah. | Mereka makan di rumah Da Wen.
+@ b2-25 | 爷爷和奶奶来了 | Kakek dan Nenek datang
+== 在下面呢！ | Kami di bawah! | Kakek dan Nenek Xiao Yue naik kereta ke Beijing. Ponsel Xiao Yue berbunyi.
+爷爷：喂，小月，我和奶奶到了，在下面呢！ | Halo, Xiao Yue, Kakek dan Nenek sudah sampai, di bawah!
+小月：爷爷！你们快上来吧！ | Kakek! Ayo cepat naik!
+爷爷：我们拿了很多东西，你爸爸在家吗？ | Kami bawa banyak barang, ayahmu di rumah?
+小月：爸爸不在家。你们等一会儿，我跟安妮姐姐下去！ | Ayah tidak di rumah. Tunggu sebentar, aku turun dengan Kak Ani!
+奶奶：别下来，外边冷！我们自己上去。 | Jangan turun, di luar dingin! Kami naik sendiri.
+小月：奶奶，我们已经下来了！我看见你们了！ | Nek, kami sudah turun! Aku melihat kalian!
+? 3 | Mengapa Kakek mencari Tuan Wang? | Kakek lupa jalannya. | *Barang bawaannya banyak. | Kakek ingin makan. | Pintunya tidak bisa dibuka.
+? 4 | Siapa yang turun menemui Kakek dan Nenek? | Tuan Wang dan Ani | Guru Wang dan Ani | *Xiao Yue dan Ani | Xiao Yue dan Tuan Wang
+== 快进来！ | Ayo masuk! | Guru Wang membukakan pintu untuk ayah dan ibu suaminya.
+王老师：爸爸，妈妈，快进来！外边冷吧？ | Ayah, Ibu, ayo masuk! Di luar dingin, ya?
+奶奶：有点儿冷。你就_是安妮吧？ | Agak dingin. Kamu Ani, kan?
+安妮：奶奶好！爷爷好！你们想喝什么？ | Halo, Nenek! Halo, Kakek! Mau minum apa?
+爷爷：有没有奶茶？ | Ada teh susu?
+奶奶：给他热茶。医生不让他喝奶茶。 | Beri dia teh hangat. Dokter melarangnya minum teh susu.
+爷爷：好吧。喝完茶，我们就去酒店，你们家人多。 | Baiklah. Sesudah minum teh, kami ke hotel saja, di rumah kalian banyak orang.
+小月：爷爷，你们别走！房间已经准备好了！ | Kek, jangan pergi! Kamarnya sudah disiapkan!
+? 5 | Mengapa Kakek tidak diberi teh susu? | Tehnya sudah habis. | Harganya mahal. | *Dokter melarangnya. | Dia tidak suka teh.
+? 7 | Apa yang diinginkan Xiao Yue? | *Kakek dan Nenek menginap di rumah | Kakek dan Nenek pergi ke hotel | Kakek minum teh susu | Nenek memasak pangsit
+== 都八点了！ | Sudah jam delapan! | Keesokan paginya, Xiao Yue membuka pintu kamar Kakek.
+小月：爷爷，快起来！都八点了！ | Kek, ayo bangun! Sudah jam delapan!
+爷爷：我六点就起来了，已经出去走了一个小时！ | Kakek sudah bangun jam enam, sudah jalan kaki satu jam di luar!
+小月：那奶奶呢？ | Kalau Nenek?
+爷爷：她在准备早饭，今天吃面！ | Dia sedang menyiapkan sarapan, hari ini kita makan mi!
+小月：太好了！奶奶做的面非常好吃！ | Asyik! Mi buatan Nenek enak sekali!
+爷爷：你去叫安妮姐姐吧，她还在睡觉呢。 | Panggil Kak Ani, dia masih tidur.
+小月：姐姐，都八点半了，快出来吃面！ | Kak, sudah setengah sembilan, ayo keluar makan mi!
+安妮：都八点半了？我九点有课！ | Sudah setengah sembilan? Aku ada kelas jam sembilan!
+? 2 | Pukul berapa Kakek bangun? | *Enam | Tujuh | Delapan | Setengah sembilan
+? 8 | Mengapa Ani terkejut? | Nenek sudah pulang. | Minya sudah habis. | Kakek sudah pergi. | *Kelasnya segera mulai.
+== 爷爷在哪儿？ | Di mana Kakek? | Sorenya, Ani mengajak Kakek dan Nenek ke mal yang baru.
+下午，安妮跟爷爷奶奶去商场。 | Sore itu, Ani pergi ke mal bersama Kakek dan Nenek.
+奶奶想上去看衣服，爷爷说：“你们去吧，我在下面等。” | Nenek ingin naik melihat baju. Kakek berkata, “Kalian saja, aku tunggu di bawah.”
+一个小时后，奶奶和安妮下来了，爷爷不在那儿。 | Satu jam kemudian, Nenek dan Ani turun, tetapi Kakek tidak ada di sana.
+奶奶想给他打电话，但他的手机在奶奶手里。 | Nenek ingin meneleponnya, tetapi ponsel Kakek ada di tangan Nenek.
+她们走_出商场，在外边也没看见他。 | Mereka berjalan keluar dari mal, dan di luar pun dia tidak kelihatan.
+等了一会儿，爷爷过来了，手里拿了三杯奶茶。 | Setelah menunggu sebentar, Kakek datang membawa tiga gelas teh susu.
+他说：“你们怎么这么快？我给你们买了奶茶！” | Dia berkata, “Kok kalian cepat sekali? Aku membelikan kalian teh susu!”
+奶奶说：“是你自己想喝吧？” | Nenek menjawab, “Kamu sendiri yang mau minum, kan?”
+? 4 | Mengapa Kakek tidak bisa ditelepon? | Ponselnya rusak. | *Ponselnya dipegang Nenek. | Ponselnya tertinggal di rumah. | Dia sedang menelepon.
+? 6 | Apa yang dibawa Kakek? | Tiga potong baju | Buah untuk Nenek | *Tiga gelas teh susu | Teh hijau untuk Ani
 
 @ b2-26 | 安妮的生日 | Ulang tahun Ani
-! 大大 | dàdà | besar-besar
-== 别告诉她！ | Jangan bilang dia! | Lima belas April, pagi hari. Ani sudah berangkat kuliah.
-小月：妈妈，今天是四月十五号，是安妮姐姐的生日！ | Ma, hari ini tanggal 15 April, ulang tahun Kak Ani!
-王老师：我知道。晚上我们给她过生日，你别告诉她。 | Mama tahu. Nanti malam kita rayakan ulang tahunnya, jangan bilang dia, ya.
-小月：好！我们要准备什么？ | Oke! Kita harus menyiapkan apa?
-王老师：爸爸做菜，我去买水果、奶茶什么的。 | Papa memasak, Mama membeli buah, teh susu, dan lain-lain.
+== 你别跟她说！ | Jangan bilang dia! | Lima belas April, pagi hari. Ani sudah berangkat ke kampus.
+小月：妈妈，今天是四月十五号，是安妮姐姐的生日！ | Ma, hari ini tanggal lima belas April, ulang tahun Kak Ani!
+王老师：我没忘！晚上我们一起给她过{guò}生日，你别跟她说。 | Mama tidak lupa! Nanti malam kita rayakan ulang tahunnya bersama, kamu jangan bilang dia.
+小月：好！我们要准备什么？ | Oke! Kita perlu menyiapkan apa?
+王老师：爸爸做菜，有鱼、肉、饺子什么的。 | Ayah memasak: ada ikan, daging, pangsit, dan lain-lain.
 小月：那我呢？ | Kalau aku?
-王老师：你给安妮姐姐画个画儿吧。 | Kamu buatkan gambar untuk Kak Ani, ya.
-? 2 | Apa yang harus dirahasiakan Xiao Yue? | Hadiah untuk Guru Wang | *Rencana merayakan ulang tahun Ani | Nilai ujiannya | Teh susu yang diminumnya
-? 6 | Apa tugas Xiao Yue? | Memasak | Membeli buah | *Menggambar | Menelepon Da Wen
-== 生日快乐！ | Selamat ulang tahun! | Malamnya Ani pulang. Lampu rumah tidak menyala.
-安妮：我回来了！家里怎么黑黑的？有人吗？ | Aku pulang! Kok rumahnya gelap? Ada orang?
+王老师：你给姐姐画一个画儿吧！ | Kamu buatkan gambar untuk Kakak!
+? 2 | Apa yang direncanakan Guru Wang malam nanti? | *Merayakan ulang tahun Ani | Makan di rumah makan | Pergi ke mal | Belajar menggambar
+? 6 | Apa tugas Xiao Yue? | Memasak ikan | *Membuat gambar | Membeli buah | Menelepon Ani
+== 大家都在！ | Semua ada di sini! | Malamnya Ani pulang. Rumah gelap dan sepi.
+安妮：我回来了！家里怎么没有人？ | Aku pulang! Kok di rumah tidak ada orang?
 大家：生日快乐！ | Selamat ulang tahun!
-安妮：啊！大文，你也在！你们怎么知道今天是我的生日？ | Wah! Da Wen, kamu juga di sini! Dari mana kalian tahu hari ini ulang tahunku?
-大文：是小月告诉我的。 | Xiao Yue yang memberi tahuku.
-小月：是妈妈告诉我的！ | Mama yang memberi tahuku!
-王老师：是你自己告诉我的！你忘了？ | Kamu sendiri yang memberi tahuku! Kamu lupa?
-安妮：谢谢大家！我太高兴了！ | Terima kasih semuanya! Aku senang sekali!
-! 黑 | hēi | hitam, gelap
-? 4 | Dari siapa Da Wen tahu? | Guru Wang | Ani | Tuan Wang | *Xiao Yue
-? 6 | Siapa yang pertama kali memberi tahu Guru Wang? | *Ani sendiri | Da Wen | Ibu Ani | Xiao Yue
-== 画的是谁？ | Siapa yang digambar? | Xiao Yue menyerahkan hadiahnya.
-小月：安妮姐姐，这是我送给你的！ | Kak Ani, ini hadiah dariku!
-安妮：真好看！你画的是谁？ | Bagus sekali! Siapa yang kamu gambar?
-小月：你看，眼睛大大的，是你啊！ | Lihat, matanya besar-besar, itu kamu!
-安妮：旁边这个高高的人呢？ | Kalau orang yang tinggi di sebelahnya?
-小月：是大文哥哥。你们经常在一起啊！ | Kak Da Wen. Kalian kan sering bersama!
-大文：小月，我的眼睛为什么这么小？ | Xiao Yue, kenapa mataku kecil sekali?
-小月：因为你在看安妮姐姐，在笑！ | Karena kamu sedang melihat Kak Ani, sambil tersenyum!
-? 3 | Bagaimana Ani digambarkan? | Tinggi sekali | *Bermata besar | Memakai baju merah | Memegang bunga
-? 7 | Mengapa mata Da Wen kecil di gambar itu? | Dia mengantuk. | Dia sakit. | *Dia sedang tersenyum. | Xiao Yue salah gambar.
-== 二十岁 | Dua puluh tahun | Sebelum hari itu selesai, satu orang lagi menelepon.
-今天安妮二十岁了。 | Hari ini Ani berumur dua puluh tahun.
-在印尼过{guò}生日的时候，妈妈每次都给她做一件新衣服。 | Waktu berulang tahun di Indonesia, setiap kali ibunya membuatkan baju baru untuknya.
-今年她在中国过{guò}生日，有点儿想家。 | Tahun ini dia berulang tahun di Tiongkok dan agak rindu rumah.
-晚上十点，妈妈打来了电话。 | Pukul sepuluh malam, ibunya menelepon.
-安妮高兴地{de}告诉妈妈，她在北京也有一个家，家里有爸爸、妈妈、哥哥和妹妹。 | Dengan gembira Ani bercerita bahwa dia juga punya keluarga di Beijing, ada ayah, ibu, kakak, dan adik.
-妈妈笑着{zhe}说：“你快乐，我就快乐。” | Ibunya berkata sambil tersenyum, “Kalau kamu bahagia, Ibu juga bahagia.”
-她还说：“我给你做了一件衣服，下个月就能到！” | Dia juga berkata, “Ibu sudah membuatkan baju untukmu, bulan depan sampai!”
-? 1 | Berapa umur Ani sekarang? | Delapan belas | Sembilan belas | *Dua puluh | Dua puluh satu
-? 7 | Apa hadiah dari ibu Ani? | *Baju | Buku | Uang | Tiket pesawat
+安妮：啊！大文，美子，你们也在！你们怎么知道今天是我的生日？ | Wah! Da Wen, Miko, kalian juga ada! Kok kalian tahu hari ini ulang tahunku?
+美子：是小月跟我们说的！ | Xiao Yue yang memberi tahu kami!
+小月：是妈妈跟我说的！ | Mama yang memberi tahuku!
+王老师：是你自己跟我说的，你忘了？ | Kamu sendiri yang memberi tahuku, kamu lupa?
+大文：安妮，这是我们送给你的，快打开看看！ | Ani, ini hadiah dari kami, ayo buka!
+安妮：是我想买的那本书！太谢谢你们了！ | Ini buku yang ingin kubeli! Terima kasih banyak!
+? 6 | Dari siapa Guru Wang tahu tanggal ulang tahun Ani? | Miko | Xiao Yue | Da Wen | *Ani sendiri
+? 8 | Apa hadiah dari Da Wen dan Miko? | Baju | *Buku | Gambar | Tas
+== 画的是谁？ | Siapa yang digambar? | Xiao Yue sudah lama menunggu gilirannya.
+小月：安妮姐姐，这是我画的，送给你！ | Kak Ani, ini gambarku, untuk Kakak!
+安妮：真好看！这个人是谁？ | Bagus sekali! Orang ini siapa?
+小月：是你啊！你看，手长{cháng}长{cháng}的！ | Kakak, dong! Lihat, tangannya panjang-panjang!
+安妮：我的手这么长{cháng}？ | Tanganku sepanjang ini?
+小月：对啊，桌子上的水果，每次都是你拿给我的！ | Iya, buah di meja selalu Kakak yang ambilkan untukku!
+安妮：那这个人呢？他在吃什么？ | Kalau orang ini? Dia sedang makan apa?
+小月：是大文哥哥！他在吃饺子，已经吃了二十个！ | Itu Kak Da Wen! Dia sedang makan pangsit, sudah dua puluh!
+大文：小月，我今天就吃了十个！ | Xiao Yue, hari ini aku cuma makan sepuluh!
+? 5 | Mengapa tangan Ani digambar panjang? | Bajunya terlalu besar. | *Dia sering mengambilkan buah. | Xiao Yue belum pandai menggambar. | Tangannya memang panjang.
+? 7 | Apa yang dilakukan Da Wen di gambar itu? | Memasak | Bernyanyi | *Makan pangsit | Membaca buku
+== 妈妈做的衣服 | Baju buatan Ibu | Semua tamu sudah pulang, tetapi masih ada satu kejutan.
+晚上，大家都回去了，安妮也回到自己的房间。 | Malamnya semua pulang, dan Ani kembali ke kamarnya.
+她看见床上有一件新衣服。 | Dia melihat ada baju baru di tempat tidur.
+王老师说：“这是你妈妈做的，今天到的。” | Guru Wang berkata, “Ini buatan ibumu, baru sampai hari ini.”
+衣服是红色的，长{cháng}长{cháng}的，非常舒服。 | Bajunya merah, panjang, dan nyaman sekali.
+安妮高兴地{de}给妈妈打电话：“妈妈，我穿的就_是你做的衣服！” | Dengan gembira Ani menelepon ibunya, “Bu, yang kupakai ini baju buatan Ibu!”
+妈妈说：“在家里，每年你过{guò}生日，我都给你做一件。 | Ibunya berkata, “Di rumah, setiap tahun waktu kamu ulang tahun, Ibu membuatkanmu satu.
+今年你二十岁了，在中国也要穿妈妈做的衣服！” | Tahun ini kamu dua puluh tahun. Di Tiongkok pun harus memakai baju buatan Ibu!”
+安妮说：“妈妈，我今天很快乐，但我也很想你。” | Ani berkata, “Bu, hari ini aku bahagia, tetapi aku juga kangen Ibu.”
+? 2 | Di mana Ani menemukan baju itu? | Di atas meja | Di kursi | Di depan pintu | *Di tempat tidur
+? 6 | Apa yang dilakukan Ibu setiap Ani berulang tahun? | *Membuatkan baju | Memasak ikan | Datang menengok | Membelikan buku
 
-@ b2-27 | 我喜欢运动 | Aku suka olahraga
-== 你的爱好是什么？ | Apa hobimu? | Cuaca sudah hangat. Ani dan Da Wen membicarakan olahraga.
+@ b2-27 | 运动 | Olahraga
+== 你的爱好是什么？ | Apa hobimu? | Cuaca sudah hangat. Lapangan kampus penuh orang setiap sore.
 安妮：大文，你的爱好是什么？ | Da Wen, apa hobimu?
-大文：打篮球。我从小就喜欢，高中的时候每天都打。 | Main basket. Aku suka sejak kecil, waktu SMA aku main setiap hari.
-安妮：现在呢？ | Sekarang?
-大文：一个星期打两三次。你呢？你喜欢什么运动？ | Dua tiga kali seminggu. Kamu? Kamu suka olahraga apa?
+大文：运动！我打篮球，也踢足球。 | Olahraga! Aku main basket, juga sepak bola.
+安妮：你是什么时候开始打篮球的？ | Sejak kapan kamu main basket?
+大文：从八岁开始，每个星期都打。你呢？ | Sejak umur delapan, setiap minggu aku main. Kamu?
 安妮：我喜欢跑步，有时也去游泳。 | Aku suka lari, kadang-kadang juga berenang.
-大文：太好了，明天早上我们一起跑步吧！ | Bagus, besok pagi kita lari bersama, yuk!
-? 2 | Sejak kapan Da Wen suka basket? | *Sejak kecil | Sejak SMA | Sejak kuliah | Sejak tahun lalu
-? 6 | Apa yang akan mereka lakukan besok pagi? | Bermain basket | Berenang | *Berlari | Menonton pertandingan
-== 你跑得太快了！ | Larimu cepat sekali! | Keesokan paginya, pukul enam.
-大文：安妮，等一下！你跑得{de}太快了！ | Ani, tunggu! Larimu cepat sekali!
-安妮：你个子那么高，怎么跑得{de}这么慢？ | Badanmu setinggi itu, kok larimu selambat ini?
-大文：昨天晚上睡得{de}太晚了。 | Semalam aku tidur terlalu larut.
-安妮：那我们休息一会儿，再跑二十分钟。 | Kalau begitu istirahat sebentar, lalu lari dua puluh menit lagi.
+大文：太好了！明天早上我们一起跑步吧！ | Bagus! Besok pagi kita lari bareng, yuk!
+? 4 | Sejak kapan Da Wen bermain basket? | Sejak kuliah | Sejak enam tahun lalu | *Sejak umur delapan | Sejak bulan lalu
+? 6 | Apa rencana mereka besok pagi? | Berenang | *Berlari | Bermain basket | Bermain sepak bola
+== 你跑得太快了！ | Larimu cepat sekali! | Keesokan paginya, pukul enam, di taman dekat kampus.
+大文：安妮，你等等我！你跑得{de}太快了！ | Ani, tunggu aku! Larimu cepat sekali!
+安妮：你每天都运动，怎么跑得{de}这么累？ | Kamu olahraga setiap hari, kok lari jadi secapek ini?
+大文：昨天晚上我睡得{de}太晚了。 | Semalam aku tidur terlalu malam.
+安妮：那我们休息一会儿，再跑二十分钟。 | Kalau begitu kita istirahat sebentar, lalu lari dua puluh menit lagi.
 大文：还要跑？我想回去睡觉！ | Masih mau lari? Aku mau pulang tidur!
-安妮：跑完我请你吃包子。 | Sehabis lari aku traktir kamu bakpao.
-大文：那好，快跑！ | Nah, kalau begitu ayo lari!
-? 3 | Mengapa Da Wen berlari pelan? | Kakinya sakit. | *Dia kurang tidur. | Dia belum makan. | Dia tidak suka lari.
-? 6 | Apa yang membuat Da Wen mau berlari lagi? | Air dingin | Hari libur | Teh susu | *Bakpao
+安妮：跑完了，我请你吃包子。 | Selesai lari, aku traktir kamu bakpao.
+大文：好！快跑！ | Oke! Ayo cepat lari!
+? 3 | Mengapa Da Wen cepat capek? | Dia jarang berolahraga. | Dia belum sarapan. | Dia sedang sakit. | *Dia kurang tidur.
+? 7 | Mengapa Da Wen mau berlari lagi? | Udaranya sejuk. | *Dia akan ditraktir bakpao. | Dia ingin lebih cepat dari Ani. | Kelasnya akan mulai.
 == 小月踢足球 | Xiao Yue main bola | Xiao Yue pulang sekolah dan langsung mencari Ani.
-小月：安妮姐姐，今天我们班踢足球了！ | Kak Ani, hari ini kelasku main sepak bola!
+小月：安妮姐姐，今天我们踢足球了！ | Kak Ani, hari ini kami main sepak bola!
 安妮：你踢得{de}怎么样？ | Mainmu bagaimana?
-小月：我踢得{de}不好。球一过来，我就跑！ | Aku tidak pandai. Begitu bolanya datang, aku lari!
-安妮：往哪儿跑？ | Lari ke mana?
-小月：往外面跑！那个球太大了！ | Ke luar lapangan! Bolanya besar sekali!
-安妮：没关系，那你喜欢什么运动？ | Tidak apa-apa. Jadi, kamu suka olahraga apa?
-小月：我喜欢跳舞，跳舞没有球！ | Aku suka menari, menari tidak pakai bola!
-? 3 | Apa yang dilakukan Xiao Yue ketika bolanya datang? | Dia menendangnya. | Dia mengambilnya. | *Dia lari menjauh. | Dia memanggil temannya.
-? 7 | Mengapa Xiao Yue lebih suka menari? | *Tidak ada bolanya | Musiknya bagus | Bajunya cantik | Temannya banyak
-== 看大文打球 | Menonton Da Wen bermain | Sabtu sore, Ani dan Xiao Yue pergi ke lapangan basket.
-今天下午大文打篮球，安妮和小月去看。 | Sore ini Da Wen bermain basket, Ani dan Xiao Yue pergi menonton.
-有一个男同学个子非常高，打得{de}也很好。 | Ada seorang mahasiswa yang badannya tinggi sekali, mainnya juga bagus.
-大文没有他高，但是跑得{de}比他快。 | Da Wen tidak setinggi dia, tetapi larinya lebih cepat.
-有一次，球到了大文手里。 | Suatu saat, bola sampai di tangan Da Wen.
-小月叫：“大文哥哥，快跑！” | Xiao Yue berteriak, “Kak Da Wen, cepat lari!”
-大文听见了，笑着{zhe}往她们这边看。 | Da Wen mendengarnya dan menoleh ke arah mereka sambil tersenyum.
-这时候，那个高个子过来，拿走了他的球。 | Saat itu si jangkung datang dan merebut bolanya.
-打完球，大文说：“小月，下次你别叫我，我一听见就想笑！” | Selesai bermain, Da Wen berkata, “Xiao Yue, lain kali jangan memanggilku. Begitu mendengarnya, aku jadi ingin tertawa!”
-? 3 | Apa kelebihan Da Wen? | Badannya paling tinggi. | *Larinya lebih cepat. | Tangannya besar. | Dia paling tenang.
-? 7 | Mengapa bolanya terebut? | Dia jatuh. | Dia capek. | Bolanya rusak. | *Dia menoleh ke arah Xiao Yue.
+小月：不好。球一过来，我就跑！ | Tidak bagus. Begitu bolanya datang, aku lari!
+安妮：你往哪儿跑？ | Lari ke mana?
+小月：往外边跑！那个球太大了！ | Lari ke luar! Bolanya besar sekali!
+安妮：没关系。那你喜欢什么运动？ | Tidak apa-apa. Lalu kamu suka olahraga apa?
+小月：姐姐，睡觉是运动吗？ | Kak, tidur itu olahraga, bukan?
+? 3 | Apa yang dilakukan Xiao Yue waktu bola datang? | *Lari menjauh | Menendang bolanya | Memanggil temannya | Mengambil bolanya
+? 5 | Apa kata Xiao Yue tentang bolanya? | Terlalu mahal | Sangat bagus | *Terlalu besar | Sudah lama
+== 去游泳 | Pergi berenang | Sabtu yang panas. Bertiga mereka pergi ke kolam renang.
+星期六下午，安妮、大文和小月一起去游泳。 | Sabtu sore, Ani, Da Wen, dan Xiao Yue pergi berenang bersama.
+安妮游得{de}非常快，游了半个小时也不累。 | Ani berenang cepat sekali, setengah jam pun tidak capek.
+大文打篮球打得{de}很好，但他游得{de}不快。 | Da Wen pandai main basket, tetapi berenangnya tidak cepat.
+小月不会游，她坐在那儿看他们。 | Xiao Yue tidak bisa berenang, dia duduk di sana melihat mereka.
+她问：“大文哥哥，你怎么这么累？” | Dia bertanya, “Kak Da Wen, kok capek begitu?”
+大文说：“因为我在运动啊！” | Da Wen menjawab, “Karena aku sedang olahraga!”
+小月说：“安妮姐姐也在运动，她就不累！” | Xiao Yue berkata, “Kak Ani juga olahraga, tapi dia tidak capek!”
+安妮说：“小月，你也来吧！” | Ani berkata, “Xiao Yue, ayo ke sini juga!”
+小月说：“不，我在这儿吃水果！” | Xiao Yue menjawab, “Tidak, aku makan buah di sini!”
+? 3 | Bagaimana Da Wen berenang? | Sangat cepat | *Tidak cepat | Tidak bisa sama sekali | Lebih cepat dari Ani
+? 9 | Apa yang dipilih Xiao Yue? | Belajar berenang | Pulang ke rumah | Bermain bola | *Makan buah
 
 @ b2-28 | 你记得吗？ | Kamu ingat?
-== 手机在哪儿？ | Ponselnya di mana? | Ani dan Da Wen baru keluar dari kelas.
-安妮：大文，你看见我的手机了吗？ | Da Wen, kamu lihat ponselku?
-大文：没有。你记得放在哪儿了吗？ | Tidak. Kamu ingat menaruhnya di mana?
-安妮：不记得了，可能忘在教室里了。 | Tidak ingat, mungkin tertinggal di kelas.
-大文：没事，我给你打电话，你听。 | Tenang, aku telepon ponselmu, coba dengar.
-安妮：我听见了！在……在我的包里！ | Aku dengar! Di … di dalam tasku!
-大文：下次别找手机，找包！ | Lain kali jangan cari ponsel, cari tas saja!
-安妮：真不好意思！ | Malu sekali aku!
-! 放 | fàng | menaruh
-? 3 | Menurut Ani, di mana ponselnya tertinggal? | Di rumah | *Di kelas | Di kereta | Di perpustakaan
-? 5 | Di mana sebenarnya ponsel itu? | Di tangan Da Wen | Di atas meja | *Di dalam tas Ani | Di bawah kursi
-== 新来的女孩儿 | Anak perempuan yang baru datang | Kelas Xiao Yue kedatangan murid baru.
-小月：安妮姐姐，我们班来了一个新同学，是个女孩儿。 | Kak Ani, di kelasku ada murid baru, perempuan.
-安妮：她多大？ | Umurnya berapa?
-小月：她比我大一岁，个子也比我高。 | Dia setahun lebih tua daripada aku, badannya juga lebih tinggi.
-安妮：她学习怎么样？ | Pelajarannya bagaimana?
-小月：很好。她写的字比我的好看。 | Bagus. Tulisannya lebih indah daripada tulisanku.
-安妮：那你有没有比她好的？ | Lalu, ada tidak yang kamu lebih baik daripada dia?
-小月：有！我吃饭比她快！ | Ada! Aku makan lebih cepat daripada dia!
-? 3 | Berapa selisih umur Xiao Yue dan murid baru itu? | Sebaya | *Satu tahun | Dua tahun | Tiga tahun
-? 7 | Dalam hal apa Xiao Yue lebih unggul? | Menulis | Menggambar | *Makan cepat | Berlari
-== 大文的房间 | Kamar Da Wen | Da Wen memperlihatkan foto kamar asramanya di ponsel.
-大文：你看，这间是我们的。 | Lihat, yang ini kamar kami.
-安妮：这么小！住几个人？ | Kecil sekali! Berapa orang yang tinggal di situ?
-大文：四个人。虽然有点儿小，但很舒服。 | Empat orang. Meskipun agak kecil, nyaman kok.
-安妮：下面这个床是谁的？上面都是书！ | Tempat tidur yang di bawah ini punya siapa? Isinya buku semua!
-大文：是我的。虽然书很多，但是我都看过{guo}。 | Punyaku. Meskipun bukunya banyak, semuanya sudah pernah kubaca.
-安妮：那你晚上在哪儿睡？ | Lalu, malam-malam kamu tidur di mana?
-大文：在书旁边睡！ | Di samping buku-buku itu!
-? 2 | Berapa orang yang tinggal di kamar itu? | Dua | Tiga | *Empat | Enam
-? 4 | Apa yang ada di tempat tidur Da Wen? | *Buku | Baju | Tas | Bola basket
-== 北京和我的家 | Beijing dan rumahku | Seorang teman sekelas menanyakan hal yang sulit dijawab Ani.
-有人问安妮：“你喜欢北京，还是喜欢你家那儿？” | Ada yang bertanya kepada Ani, “Kamu lebih suka Beijing atau kampung halamanmu?”
+== 我的手表呢？ | Jam tanganku mana? | Da Wen baru selesai belajar di perpustakaan bersama Ani.
+大文：安妮，你看见我的手表了吗？ | Ani, kamu lihat jam tanganku?
+安妮：没看见。你记得在哪儿吗？ | Tidak. Kamu ingat di mana?
+大文：我记得就在桌子上，书的左边。 | Seingatku di meja, di sebelah kiri buku.
+安妮：左边没有，右边也没有。是什么颜色的？ | Di kiri tidak ada, di kanan juga tidak ada. Warnanya apa?
+大文：黑色的，是去年爸爸送给我的。 | Hitam, tahun lalu Ayah yang memberikannya kepadaku.
+安妮：大文，你看看你的左_手！ | Da Wen, coba lihat tangan kirimu!
+大文：啊，在我手上！ | Ah, ada di tanganku!
+? 5 | Dari siapa jam tangan Da Wen? | *Ayahnya | Ibunya | Ani | Kakeknya
+? 7 | Di mana jam tangan itu ternyata? | Di sebelah kiri buku | Di dalam tas | Di bawah meja | *Di tangan Da Wen
+== 哪个饭馆好？ | Rumah makan mana yang bagus? | Waktunya makan siang. Di jalan itu ada dua rumah makan yang bersebelahan.
+美子：大文，饭馆在哪儿？ | Da Wen, rumah makannya di mana?
+大文：往右走就到了。你们看，有两个，我们去哪个？ | Belok kanan, langsung sampai. Lihat, ada dua, kita ke mana?
+美子：左边的饭馆比右边的大。 | Rumah makan yang kiri lebih besar daripada yang kanan.
+安妮：但是右边的人比左边的多！人多，菜就好吃。 | Tapi orang di sebelah kanan lebih banyak daripada di kiri! Kalau ramai, masakannya pasti enak.
+大文：好，那就去右边的。你们想点什么菜？ | Oke, ke yang kanan saja. Kalian mau pesan apa?
+美子：点一个鱼、一个肉，还有三十个饺子！ | Pesan satu ikan, satu daging, dan tiga puluh pangsit!
+大文：三十个？那要花多少钱啊？ | Tiga puluh? Habis berapa uang itu?
+安妮：没关系，今天我请你们！ | Tidak apa-apa, hari ini aku yang traktir!
+? 4 | Mengapa Ani memilih rumah makan sebelah kanan? | Tempatnya lebih besar. | *Pengunjungnya lebih banyak. | Harganya lebih murah. | Letaknya lebih dekat.
+? 8 | Siapa yang akan membayar? | Da Wen | Miko | *Ani | Masing-masing
+== 王先生的花 | Bunga dari Tuan Wang | Ani penasaran bagaimana Guru Wang dan suaminya berkenalan.
+安妮：王老师，您和王先生是怎么认识的？ | Bu Guru, bagaimana Ibu dan Pak Wang berkenalan?
+王老师：我们是大学同学，他比我大一岁。 | Kami teman kuliah, dia setahun lebih tua daripada aku.
+安妮：他第一次请您去哪儿了？ | Pertama kali dia mengajak Ibu ke mana?
+王老师：去看电影。他买了很多花，但是忘了拿钱！ | Menonton film. Dia membeli banyak bunga, tetapi lupa membawa uang!
+安妮：真有意思！那票是谁买的？ | Lucu sekali! Jadi tiketnya siapa yang beli?
+王老师：是我买的！昨天我丈夫还忘了一个人呢。 | Aku! Kemarin suamiku malah lupa seseorang.
+安妮：忘了谁？ | Lupa siapa?
+王老师：他自己开车从超市回来，忘了他的妻子！ | Dia menyetir pulang sendirian dari supermarket dan lupa istrinya!
+王先生：今天我请我妻子看电影，钱已经拿好了！ | Hari ini aku mengajak istriku menonton, uangnya sudah kubawa!
+? 4 | Apa yang dulu lupa dibawa Tuan Wang? | Tiket | Bunga | *Uang | Ponsel
+? 8 | Siapa yang tertinggal di supermarket kemarin? | Ani | Xiao Yue | Tuan Wang | *Guru Wang
+== 两个家 | Dua rumah | Seorang teman menanyakan hal yang sulit dijawab Ani.
+有人问安妮：“北京和你家那边，你喜欢哪儿？” | Seseorang bertanya kepada Ani, “Beijing atau tempat asalmu, kamu suka yang mana?”
 安妮想了想。 | Ani berpikir sebentar.
-她家那儿没有北京大，人也没有北京多。 | Tempat asalnya tidak sebesar Beijing, penduduknya juga tidak sebanyak Beijing.
-那儿没有地铁，也没有大商场，大家出门都走路。 | Di sana tidak ada kereta bawah tanah, tidak ada mal besar, orang bepergian dengan berjalan kaki.
-但是那儿的花很多，鸟也很多，每天早上都能听见鸟叫。 | Tetapi di sana banyak bunga, burung juga banyak, setiap pagi terdengar kicau burung.
-她记得小时候，爸爸每天跟她一起走路去学校。 | Dia ingat, waktu kecil ayahnya setiap hari berjalan bersamanya ke sekolah.
-她又想到王老师一家，想到大文。 | Lalu dia teringat pada keluarga Guru Wang dan pada Da Wen.
-最后她说：“那儿是我的家，这儿也是我的家。” | Akhirnya dia berkata, “Di sana rumahku, di sini juga rumahku.”
-! 又 | yòu | lagi, lalu
-! 最后 | zuìhòu | akhirnya
-? 5 | Apa yang terdengar di kampung Ani setiap pagi? | Suara mobil | Lagu | *Kicau burung | Suara bel sekolah
-? 8 | Mana yang lebih disukai Ani? | Beijing | Kampungnya | *Dua-duanya | Tidak dua-duanya
+北京比她家那边大，人也比那边多。 | Beijing lebih besar daripada tempat asalnya, orangnya juga lebih banyak.
+北京有很多商场和饭馆，什么都能买到。 | Di Beijing ada banyak mal dan rumah makan, apa saja bisa dibeli.
+她家那边虽然没有大商场，但是有很多花。 | Tempat asalnya memang tidak punya mal besar, tetapi punya banyak bunga.
+她记得，每年四月，花都开了，红色的、白色的，非常漂亮。 | Dia ingat, setiap April semua bunga mekar, merah dan putih, indah sekali.
+那时候，妈妈每天都坐在外边，等她下课回家。 | Waktu itu, setiap hari Ibu duduk di luar menunggunya pulang sekolah.
+安妮说：“我都喜欢。那儿是我的家，这儿也是我的家。” | Ani menjawab, “Aku suka dua-duanya. Di sana rumahku, di sini juga rumahku.”
+? 5 | Apa yang banyak terdapat di tempat asal Ani? | Mal besar | *Bunga | Rumah makan | Toko buku
+? 7 | Apa yang dulu dilakukan Ibu setiap hari? | Menelepon Ani | Memetik bunga | *Menunggu Ani pulang | Mengantar Ani ke sekolah
 
-@ b2-29 | 一杯绿茶 | Segelas teh hijau
-== 你想喝什么？ | Mau minum apa? | Bulan Juli, siang yang panas. Mereka bertiga duduk di taman kampus.
-大文：太热了！我去买喝的，你们想喝什么？ | Panas sekali! Aku mau beli minuman, kalian mau minum apa?
+@ b2-29 | 下午的咖啡 | Kopi di siang hari
+== 你们想喝什么？ | Kalian mau minum apa? | Bulan Juli, siang yang panas. Mereka bertiga baru keluar dari kampus.
+大文：太热了！我去买喝的，你们想喝什么？ | Panas sekali! Aku beli minuman, kalian mau minum apa?
 安妮：有什么？ | Ada apa saja?
-大文：有咖啡、红茶、绿茶，还有奶茶。 | Ada kopi, teh hitam, teh hijau, dan teh susu.
-安妮：我要一杯绿茶。 | Aku mau segelas teh hijau.
-小月：我要一杯大的奶茶！ | Aku mau teh susu yang besar!
-安妮：小月，你喝水吧，奶茶喝多了，晚上不想睡觉。 | Xiao Yue, minum air saja. Kalau kebanyakan teh susu, malamnya tidak ingin tidur.
-小月：可是水没有奶茶好喝！ | Tapi air tidak seenak teh susu!
-! 可是 | kěshì | tetapi
-! 好喝 | hǎohē | enak (minuman)
-? 4 | Apa yang dipesan Ani? | Kopi | Teh hitam | *Teh hijau | Teh susu
-? 6 | Mengapa Ani menyarankan air? | Teh susunya mahal. | *Teh susu membuat susah tidur. | Teh susunya habis. | Xiao Yue sedang sakit.
+大文：有咖啡、红茶、奶茶什么的。 | Ada kopi, teh hitam, teh susu, dan lain-lain.
+安妮：我要一杯咖啡。 | Aku mau segelas kopi.
+小月：我也要咖啡！ | Aku juga mau kopi!
+安妮：小朋友不能喝咖啡，你喝水吧。 | Anak kecil tidak boleh minum kopi, kamu minum air saja.
+小月：水没有奶茶好喝！ | Air tidak seenak teh susu!
+大文：好，一杯咖啡，一杯奶茶！你们在学校门口等我。 | Oke, satu kopi, satu teh susu! Tunggu aku di gerbang kampus.
+? 6 | Mengapa Xiao Yue tidak mendapat kopi? | Kopinya habis. | *Dia masih kecil. | Harganya mahal. | Kopinya terlalu panas.
+? 8 | Di mana Ani dan Xiao Yue menunggu? | *Di gerbang kampus | Di kedai kopi | Di rumah | Di halte bus
 == 你在哪儿？ | Kamu di mana? | Setengah jam berlalu, Da Wen belum kembali.
 安妮：喂，大文，你在哪儿？我们等了半个小时了！ | Halo, Da Wen, kamu di mana? Kami sudah menunggu setengah jam!
-大文：对不起！学校里的店今天休息，我出来买了。 | Maaf! Toko di dalam kampus hari ini tutup, jadi aku keluar membelinya.
-安妮：你现在在什么地方？ | Kamu sekarang di mana?
-大文：在地铁站旁边，这儿人很多。 | Di samping stasiun kereta, di sini ramai sekali.
-安妮：离学校那么远！ | Jauh sekali dari kampus!
-大文：我已经买好了，现在往回走。 | Sudah kubeli, sekarang aku jalan pulang.
-小月呢？ | Xiao Yue mana?
-安妮：她去洗手间了。快一点儿，她说她等累了！ | Ke toilet. Cepat sedikit, katanya dia capek menunggu!
-! 地方 | dìfang | tempat
-? 2 | Mengapa Da Wen keluar dari kampus? | Dia ingin naik kereta. | *Toko di kampus tutup. | Minuman di kampus mahal. | Dia bertemu temannya.
-? 4 | Di mana Da Wen sekarang? | Di kelas | Di rumah Guru Wang | Di gerbang kampus | *Di dekat stasiun
-== 车坏了 | Busnya rusak | Akhirnya Da Wen datang juga, kemejanya basah oleh keringat.
-大文：我回来了！我走了四十分钟，太累了。 | Aku kembali! Aku jalan empat puluh menit, capek sekali.
-安妮：你怎么不坐公交车？ | Kenapa tidak naik bus?
-大文：坐了！车走到一半，坏了。 | Naik! Di tengah jalan busnya rusak.
-安妮：你先坐下休息一会儿，再_说话。 | Duduk dan istirahat dulu, baru bicara.
-大文：这是你的绿茶，这是小月的奶茶。 | Ini teh hijaumu, ini teh susu Xiao Yue.
-小月：大文哥哥，我的奶茶怎么就这么一点儿？ | Kak Da Wen, kok teh susuku cuma sedikit?
-大文：不好意思，路上太热了，我喝了一半！ | Maaf, di jalan panas sekali, jadi kuminum setengahnya!
-! 先 | xiān | dulu, lebih dahulu
-? 3 | Mengapa Da Wen berjalan kaki? | *Busnya rusak. | Dia ketinggalan bus. | Dia suka berjalan. | Dia tidak punya uang.
-? 7 | Ke mana teh susu Xiao Yue? | Tumpah di jalan | Diminum Ani | Tertinggal di bus | *Diminum Da Wen setengahnya
-== 第一次买奶茶 | Pertama kali membeli teh susu | Sambil minum, Ani teringat hari-hari pertamanya di Beijing.
-安妮第一次买奶茶时，刚来北京，会说的汉语很少。 | Waktu pertama kali membeli teh susu, Ani baru tiba di Beijing dan baru bisa sedikit bahasa Mandarin.
-服务员问了她很多问题，说得{de}很快，她都没听懂。 | Pelayannya menanyakan banyak hal dengan cepat, dan dia tidak mengerti satu pun.
-后面还有很多人在等，她有点儿不好意思。 | Di belakangnya banyak orang mengantre, dia jadi agak malu.
-服务员看了看她，笑了，慢慢地{de}又说了一次：“大杯？小杯？” | Pelayan itu memandangnya, tersenyum, lalu mengulang pelan-pelan, “Gelas besar? Gelas kecil?”
-这次安妮听懂了：“大杯！” | Kali ini Ani mengerti, “Gelas besar!”
-那杯奶茶非常好喝。 | Teh susu itu enak sekali.
-现在，她点奶茶比大文还快，那个服务员也是她的朋友了。 | Sekarang dia memesan teh susu lebih cepat daripada Da Wen, dan pelayan itu sudah menjadi temannya.
-! 刚 | gāng | baru saja
-! 又 | yòu | lagi
-! 好喝 | hǎohē | enak (minuman)
-? 2 | Mengapa Ani tidak mengerti ucapan pelayan? | *Bicaranya terlalu cepat. | Suaranya terlalu kecil. | Dia memakai bahasa Inggris. | Tempatnya terlalu ramai.
-? 4 | Apa yang dilakukan pelayan itu? | Memanggil orang lain | *Mengulanginya pelan-pelan | Menulisnya di kertas | Memberinya gelas kecil
+大文：对不起！学校旁边的咖啡店这周休息，我来医院这边买了。 | Maaf! Kedai kopi di samping kampus tutup minggu ini, jadi aku beli di dekat rumah sakit.
+安妮：医院离学校那么远！你是怎么去的？ | Rumah sakit sejauh itu dari kampus! Kamu ke sana naik apa?
+大文：我是走路来的。 | Aku jalan kaki.
+安妮：天气这么热，别走路了！车站离医院很近，你坐公交车回来吧。 | Panas begini, jangan jalan kaki! Halte dekat dari rumah sakit, pulang naik bus saja.
+大文：好，我一会儿就到！ | Oke, sebentar lagi aku sampai!
+? 2 | Mengapa Da Wen pergi ke dekat rumah sakit? | Dia sedang sakit. | Kopi di sana lebih enak. | *Kedai di samping kampus tutup. | Dia menengok temannya.
+? 5 | Apa saran Ani? | Naik taksi | *Naik bus | Tetap berjalan kaki | Menunggu di sana
+== 车坏了 | Busnya rusak | Akhirnya Da Wen datang juga, wajahnya merah karena panas.
+大文：我回来了！太累了！ | Aku kembali! Capek sekali!
+安妮：你怎么这么晚？没坐公交车吗？ | Kok lama sekali? Tidak naik bus?
+大文：坐了！车坏了，大家都下来走路。 | Naik! Busnya rusak, semua turun dan jalan kaki.
+安妮：你走了多长{cháng}时间？ | Kamu jalan berapa lama?
+大文：四十分钟。这是你的咖啡，这是小月的奶茶。 | Empat puluh menit. Ini kopimu, ini teh susu Xiao Yue.
+小月：大文哥哥，我的奶茶怎么就这么一点儿？ | Kak Da Wen, kok teh susuku cuma sedikit begini?
+大文：不好意思，天气太热了，我喝了一半。 | Maaf, panas sekali, jadi kuminum setengahnya.
+小月：你怎么能这样？下次我跟你一起去！ | Kok Kakak begitu? Lain kali aku ikut!
+? 3 | Mengapa Da Wen berjalan kaki? | Busnya penuh. | Uangnya kurang. | Dia ingin berolahraga. | *Busnya rusak.
+? 7 | Ke mana setengah teh susu Xiao Yue? | Tumpah di bus | *Diminum Da Wen | Diminum Ani | Diberikan kepada teman
+== 高个子 | Si jangkung | Belakangan ini Xiao Yue rajin sekali minum susu.
+小月有一个新朋友，是一个男孩儿。 | Xiao Yue punya teman baru, seorang anak laki-laki.
+他家在小月家旁边，离学校也很近。 | Rumahnya di sebelah rumah Xiao Yue, juga dekat dari sekolah.
+他个子很高，小月没有他那么高。 | Badannya tinggi, Xiao Yue tidak setinggi dia.
+他们每天一起走路上学。 | Setiap hari mereka berjalan kaki bersama ke sekolah.
+有一天，小月问：“你怎么这么高？” | Suatu hari Xiao Yue bertanya, “Kok kamu tinggi sekali?”
+男孩儿说：“因为我每天都喝牛奶。” | Anak itu menjawab, “Karena setiap hari aku minum susu.”
+小月回到家，喝了三杯牛奶。 | Sampai di rumah, Xiao Yue minum tiga gelas susu.
+一周后，她跟安妮说：“我们家的牛奶是不是坏了？我还没有他高！” | Seminggu kemudian dia berkata kepada Ani, “Susu di rumah kita sudah basi, ya? Aku belum setinggi dia!”
+? 6 | Menurut anak itu, mengapa dia tinggi? | Dia banyak tidur. | Dia sering berlari. | *Dia minum susu setiap hari. | Ayahnya juga tinggi.
+? 8 | Mengapa Xiao Yue mengira susunya basi? | Rasanya aneh. | *Dia belum bertambah tinggi. | Warnanya berubah. | Perutnya sakit.
 
 @ b2-30 | 开学和考试 | Masuk sekolah dan ujian
-== 明天就要开学了！ | Besok sudah masuk sekolah! | Akhir Agustus, malam terakhir liburan Xiao Yue.
-小月：安妮姐姐，明天就要开学了！ | Kak Ani, besok sudah masuk sekolah!
+== 书包准备好了吗？ | Tas sekolahmu sudah siap? | Akhir Agustus, hari-hari terakhir liburan Xiao Yue.
+小月：安妮姐姐，快要开学了！ | Kak Ani, sebentar lagi masuk sekolah!
 安妮：你的书包准备好了吗？ | Tas sekolahmu sudah siap?
-小月：准备好了，本子和笔都在里面。 | Sudah, buku tulis dan pena sudah di dalam.
-安妮：明天几点出门？ | Besok berangkat jam berapa?
-小月：七点就要出门。 | Jam tujuh sudah harus berangkat.
-安妮：已经九点了，你早一点儿睡吧。 | Sudah jam sembilan, tidurlah lebih awal.
-小月：我太高兴了，不想睡！我都两个月没见同学了！ | Aku senang sekali, tidak ingin tidur! Sudah dua bulan aku tidak bertemu teman-teman!
-? 5 | Jam berapa Xiao Yue harus berangkat besok? | Jam enam | *Jam tujuh | Jam delapan | Jam sembilan
-? 7 | Mengapa Xiao Yue tidak ingin tidur? | Dia takut sekolah. | Tasnya belum siap. | Dia ingin menonton TV. | *Dia senang akan bertemu temannya.
-== 这是什么意思？ | Apa artinya ini? | Teman sekelas Ani, Miko dari Jepang, sedang membuka buku catatannya.
-美子：安妮，这个词是什么意思？ | Ani, apa arti kata ini?
-安妮：哪个词？“不好意思”？ | Kata yang mana? “Bù hǎoyìsi”?
-美子：对。“不好”我懂，“意思”我也懂，“不好意思”是什么？ | Ya. “Bù hǎo” aku mengerti, “yìsi” aku juga mengerti, tapi “bù hǎoyìsi” itu apa?
-安妮：就_是“对不起”。 | Ya “maaf”.
-美子：那“没意思”是“没关系”吗？ | Kalau begitu “méi yìsi” itu “tidak apa-apa”?
-安妮：不是，“没意思”是不好玩儿！ | Bukan, “méi yìsi” itu tidak seru!
-美子：中文真有意思！ | Bahasa Mandarin sungguh menarik!
-安妮：你看，你学得{de}真快！ | Tuh, kan, kamu cepat belajar!
-? 4 | Apa arti “不好意思” menurut Ani? | *Maaf | Tidak apa-apa | Terima kasih | Tidak seru
-? 6 | Apa arti “没意思”? | Tidak ada artinya | Tidak apa-apa | *Tidak seru | Tidak mengerti
-== 考得怎么样？ | Ujiannya bagaimana? | Ujian tengah semester baru saja selesai.
+小月：准备好了，本子和笔都在书包里。 | Sudah, buku tulis dan pena sudah di dalam tas.
+安妮：在教室里，你想坐在哪儿？ | Di kelas nanti, kamu mau duduk di mana?
+小月：后面！坐在后面，老师看不见我。 | Di belakang! Kalau di belakang, Bu Guru tidak bisa melihatku.
+安妮：小月！ | Xiao Yue!
+小月：我说错了，我说错了！我要坐在老师旁边！ | Aku salah bicara, salah bicara! Aku mau duduk di samping Bu Guru!
+? 3 | Apa yang sudah ada di dalam tas Xiao Yue? | Buah dan air | Ponsel dan pena | *Buku tulis dan pena | Buku dan jam tangan
+? 5 | Mengapa Xiao Yue ingin duduk di belakang? | *Supaya guru tidak melihatnya | Supaya dekat dengan pintu | Supaya dekat dengan temannya | Supaya bisa melihat ke luar
+== 这个词是什么意思？ | Apa arti kata ini? | Miko membuka buku catatannya dan mengerutkan dahi.
+美子：安妮，你能帮我看看这个词吗？ | Ani, bisa bantu aku lihat kata ini?
+安妮：哪个词？“不好意思”？ | Kata yang mana? “Tidak enak hati”?
+美子：对。“不好”我懂，“意思”我也懂，“不好意思”是什么？ | Ya. “Tidak baik” aku mengerti, “arti” juga mengerti, tapi gabungannya apa?
+安妮：就_是“对不起”。 | Itu artinya “maaf”.
+美子：那“有意思”就_是“没关系”吗？ | Kalau begitu “ada arti” itu “tidak apa-apa”?
+安妮：不是！“有意思”就_是“很好玩儿”。 | Bukan! Itu artinya “asyik, menarik”.
+美子：安妮，你别笑！汉语真有意思！ | Ani, jangan tertawa! Bahasa Mandarin memang menarik!
+安妮：这次你说对了！ | Kali ini kamu benar!
+? 4 | Apa arti kata yang ditanyakan Miko? | Menarik | Tidak apa-apa | Terima kasih | *Maaf
+? 7 | Apa pendapat Miko tentang bahasa Mandarin? | Mudah | *Menarik | Membosankan | Terlalu cepat
+== 错了一个字 | Salah satu huruf | November, pekan ujian. Ani baru keluar dari ruang kelas.
 大文：安妮，你考得{de}怎么样？ | Ani, ujianmu bagaimana?
-安妮：我觉得不错，就写错了一个字。 | Menurutku lumayan, cuma salah tulis satu huruf.
-大文：哪个字？ | Huruf apa?
-安妮：“买”！我写的是“卖”。 | “Mǎi” (membeli)! Yang kutulis “mài” (menjual).
-大文：没关系，我小时候也经常写错。 | Tidak apa-apa, waktu kecil aku juga sering salah.
-安妮：你呢？你们的题多不多？ | Kamu sendiri? Soalnya banyak tidak?
-大文：太多了，有一个题我没做完。 | Banyak sekali, ada satu soal yang tidak selesai kukerjakan.
-? 4 | Apa kesalahan Ani? | Dia lupa satu soal. | *Dia tertukar “membeli” dan “menjual”. | Dia lupa menulis namanya. | Dia terlambat datang.
-? 7 | Apa masalah Da Wen? | Penanya rusak. | Dia salah ruangan. | *Satu soal belum selesai. | Dia lupa hari ujian.
+安妮：不错，就写错了一个字。 | Lumayan, cuma salah menulis satu huruf.
+大文：哪个字？ | Huruf yang mana?
+安妮：“买”！我写的是“卖”。 | “Beli”! Yang kutulis “jual”.
+大文：没关系，我上小学的时候也写错了很多次。 | Tidak apa-apa, waktu SD aku juga sering salah menulisnya.
+安妮：你们呢？你们今天考还是明天考？ | Kalian bagaimana? Ujiannya hari ini atau besok?
+大文：明天。题很多，但是我还有三本书没看完！ | Besok. Soalnya banyak, tapi masih ada tiga buku yang belum selesai kubaca!
+安妮：三本？那你快去看书吧！ | Tiga? Kalau begitu cepat belajar sana!
+? 2 | Berapa huruf yang salah ditulis Ani? | *Satu | Dua | Tiga | Tidak ada
+? 7 | Mengapa Da Wen harus segera belajar? | Dia salah menulis huruf. | Ujiannya hari ini. | *Tiga bukunya belum selesai dibaca. | Dia lupa hari ujiannya.
 == 考试那天 | Hari ujian | Miko belajar sampai larut malam sebelum ujian.
-考试那天，安妮七点多就到了教室。 | Pada hari ujian, Ani sudah sampai di kelas pukul tujuh lebih.
-教室里人很多，大家都在看书，没有人说话。 | Kelasnya penuh, semua sedang membaca, tidak ada yang bicara.
-美子坐在安妮旁边，她说：“我昨天看书看到一点，现在都忘了！” | Miko duduk di samping Ani dan berkata, “Semalam aku belajar sampai jam satu, sekarang lupa semua!”
-安妮笑着{zhe}告诉她：“没事，你一看见题就记得了。” | Ani berkata sambil tersenyum, “Tenang, begitu melihat soalnya kamu pasti ingat.”
-王老师走进来，考试开始了。 | Guru Wang masuk, dan ujian pun dimulai.
+考试那天，安妮八点就到了教室。 | Pada hari ujian, Ani sudah sampai di kelas pukul delapan.
+教室里已经有很多人，大家都在看书。 | Di kelas sudah banyak orang, semua sedang membaca buku.
+美子坐在安妮后面，她说：“昨天晚上我看书看到一点，现在都忘了！” | Miko duduk di belakang Ani. Dia berkata, “Semalam aku belajar sampai jam satu, sekarang lupa semua!”
+安妮说：“没事，你一看见题就记得了。” | Ani berkata, “Tidak apa-apa, begitu melihat soalnya kamu pasti ingat.”
+门开了，王老师进来了，考试开始了。 | Pintu terbuka, Guru Wang masuk, dan ujian dimulai.
 两个小时很快就过去了。 | Dua jam berlalu dengan cepat.
-从教室出来，美子说：“你说得{de}对，我都记得！ | Keluar dari kelas, Miko berkata, “Kamu benar, aku ingat semuanya!
-但是我忘了写自己的姓名！” | Tapi aku lupa menulis namaku sendiri!”
-? 3 | Mengapa Miko khawatir? | Dia terlambat. | Penanya hilang. | *Dia merasa lupa semuanya. | Dia tidak suka Guru Wang.
-? 8 | Apa yang dilupakan Miko? | Satu soal | *Menulis namanya | Membawa tasnya | Hari ujiannya
+美子笑了：“安妮，你说得{de}对，我都记得！ | Miko tertawa, “Ani, kamu benar, aku ingat semuanya!
+但是我忘了写自己的名字！” | Tapi aku lupa menulis namaku sendiri!”
+? 3 | Apa yang dilakukan Miko semalam? | Menonton film | *Belajar sampai larut | Tidur lebih awal | Bermain dengan Ani
+? 8 | Apa yang lupa ditulis Miko? | Tanggal | Satu huruf | Jawaban terakhir | *Namanya sendiri
 
 @ b2-31 | 美子病了 | Miko sakit
-== 你怎么还在床上？ | Kok masih di tempat tidur? | Miko tidak masuk kelas. Ani menengoknya di kamar.
-安妮：美子，你怎么还在床上？ | Miko, kok kamu masih di tempat tidur?
-美子：我头疼，眼睛也不舒服。 | Kepalaku sakit, mataku juga tidak enak.
+! 先 | xiān | dulu, lebih dulu
+! 药师 | yàoshī | apoteker
+== 我头疼 | Kepalaku sakit | Miko tidak masuk kelas. Ani menengoknya di kamar.
+安妮：美子，你怎么还在床上？ | Miko, kok masih di tempat tidur?
+美子：我头疼，身体不舒服。 | Kepalaku sakit, badanku tidak enak.
 安妮：吃药了吗？ | Sudah minum obat?
 美子：没有，药吃完了。 | Belum, obatnya habis.
 安妮：我去药店给你买。 | Aku belikan di apotek.
-美子：外面下着{zhe}雨呢，别去了。 | Di luar sedang hujan, tidak usah.
-安妮：没关系，药店离这儿很近。 | Tidak apa-apa, apoteknya dekat dari sini.
-? 2 | Apa keluhan Miko? | *Kepala dan matanya sakit | Tangannya sakit | Perutnya sakit | Dia kedinginan
-? 6 | Mengapa Miko meminta Ani tidak pergi? | Apoteknya jauh. | Apoteknya tutup. | *Sedang hujan. | Obatnya masih ada.
+美子：外边下着{zhe}雨呢，你别去了。 | Di luar sedang hujan, jangan pergi.
+安妮：没关系，药店离这儿很近，十分钟就到。 | Tidak apa-apa, apotek dekat dari sini, sepuluh menit sampai.
+? 4 | Mengapa Miko belum minum obat? | Dia tidak suka obat. | *Obatnya sudah habis. | Dia lupa. | Dia baru makan.
+? 6 | Mengapa Miko melarang Ani pergi? | Apoteknya jauh. | Sudah malam. | *Di luar hujan. | Apoteknya tutup.
 == 在药店 | Di apotek | Ani sampai di apotek dengan sepatu basah.
-安妮：您好！我朋友头疼，吃什么药好？ | Halo! Teman saya sakit kepala, sebaiknya minum obat apa?
-药师：她是什么时候开始疼的？ | Mulai sakitnya kapan?
-安妮：昨天晚上。 | Tadi malam.
-药师：这个药一天吃三次，吃完饭再吃。 | Obat ini diminum tiga kali sehari, sesudah makan.
-安妮：好的。还有什么要注意的吗？ | Baik. Ada lagi yang perlu diperhatikan?
-药师：让她多喝水、早一点儿睡，别看手机。 | Suruh dia banyak minum air dan tidur lebih awal, jangan melihat ponsel.
-! 药师 | yàoshī | apoteker
-! 注意 | zhùyì | memperhatikan
-? 4 | Kapan obatnya diminum? | Sebelum tidur saja | *Tiga kali sehari sesudah makan | Tiga kali sehari sebelum makan | Sekali setiap pagi
-? 6 | Apa yang tidak boleh dilakukan Miko? | Minum air | Tidur cepat | Makan nasi | *Melihat ponsel
-== 妈妈做的鱼 | Ikan masakan Ibu | Keesokan harinya, Ani menelepon Miko.
-安妮：美子，今天身体怎么样了？ | Miko, badanmu bagaimana hari ini?
-美子：好多了，谢谢你！ | Sudah jauh lebih baik, terima kasih!
+药师：请进！您要买什么？ | Silakan masuk! Mau beli apa?
+安妮：您好！我朋友头疼，吃什么药好？ | Permisi! Teman saya sakit kepala, sebaiknya minum obat apa?
+药师：她是什么时候开始疼的？ | Sejak kapan sakitnya?
+安妮：昨天晚上。 | Sejak semalam.
+药师：这个药一天吃三次。先吃饭，再吃药。 | Obat ini diminum tiga kali sehari. Makan dulu, baru minum obat.
+安妮：好。吃药时能喝茶吗？ | Baik. Waktu minum obat boleh minum teh?
+药师：别喝茶，多喝水。路上慢一点儿，雨很大！ | Jangan minum teh, banyak minum air. Hati-hati di jalan, hujannya deras!
+? 5 | Berapa kali sehari obat itu diminum? | Satu kali | Dua kali | *Tiga kali | Empat kali
+? 7 | Apa yang harus banyak diminum Miko? | *Air | Teh | Susu | Kopi
+== 你最想吃什么？ | Paling ingin makan apa? | Keesokan harinya, Ani menelepon Miko.
+安妮：美子，今天身体怎么样了？ | Miko, badanmu hari ini bagaimana?
+美子：头不疼了，谢谢你！ | Kepalaku sudah tidak sakit, terima kasih!
 安妮：你想吃什么？ | Kamu mau makan apa?
 美子：我最想吃妈妈做的鱼。 | Aku paling ingin makan ikan masakan ibuku.
-安妮：鱼？我可以问问王先生怎么做。 | Ikan? Aku bisa tanya Tuan Wang cara membuatnya.
-美子：你给我做？太好了！ | Kamu yang masak untukku? Asyik!
-安妮：你别太高兴，我做的可能不好吃！ | Jangan senang dulu, masakanku mungkin tidak enak!
-? 4 | Apa yang paling ingin dimakan Miko? | Pangsit | Mi buatan Ani | Buah | *Ikan buatan ibunya
-? 5 | Kepada siapa Ani akan bertanya? | *Tuan Wang | Ibunya | Apoteker | Ibu Miko
+安妮：鱼？王先生经常做鱼，我去问问他。 | Ikan? Pak Wang sering memasak ikan, aku tanya dia dulu.
+美子：你给我做？太好了！ | Kamu mau memasakkan untukku? Asyik!
+安妮：你别太高兴，我没做过{guo}鱼！ | Jangan terlalu senang, aku belum pernah memasak ikan!
+? 4 | Masakan apa yang diinginkan Miko? | Mi buatan ibunya | Pangsit | Daging | *Ikan buatan ibunya
+? 7 | Mengapa Ani meminta Miko tidak terlalu senang? | Ikannya mahal. | *Dia belum pernah memasak ikan. | Tuan Wang sedang sibuk. | Obatnya belum habis.
 == 两个人的晚饭 | Makan malam berdua | Malam itu Ani datang ke kamar Miko.
-晚上，安妮拿着{zhe}一个大包来看美子。 | Malamnya, Ani datang menengok Miko dengan membawa tas besar.
-包里有鱼、米饭和水果。 | Di dalamnya ada ikan, nasi, dan buah.
-鱼是王先生教她做的，她做了两个小时。 | Ikannya dimasak dengan petunjuk Tuan Wang, dan Ani memasaknya dua jam.
-美子坐起来，吃了一点儿。 | Miko bangun duduk dan mencicipi sedikit.
-安妮看着{zhe}她，问：“好吃吗？” | Ani memandangnya dan bertanya, “Enak?”
-美子笑着{zhe}说：“没有我妈妈做的好吃，但是我很喜欢！” | Miko menjawab sambil tersenyum, “Tidak seenak buatan ibuku, tapi aku suka sekali!”
-两个人坐在床上，一起吃完了那条鱼。 | Berdua mereka duduk di tempat tidur dan menghabiskan ikan itu bersama.
-第二天，美子的头不疼了，安妮的头开始疼了。 | Keesokan harinya, kepala Miko sudah tidak sakit, tetapi kepala Ani mulai sakit.
-? 3 | Berapa lama Ani memasak ikannya? | Setengah jam | Satu jam | *Dua jam | Tiga jam
-? 8 | Apa yang terjadi keesokan harinya? | Miko makin sakit. | *Ani ikut sakit. | Mereka pergi ke dokter. | Ikannya dimakan kucing.
+晚上，安妮拿着{zhe}鱼、米饭和水果来看美子。 | Malamnya, Ani datang menengok Miko dengan membawa ikan, nasi, dan buah.
+鱼是王先生帮她做的，他们做了两个小时。 | Ikannya dibuat dengan bantuan Tuan Wang, mereka memasak dua jam.
+美子要下床，安妮说：“你别动，我拿给你！” | Miko hendak turun dari tempat tidur. Ani berkata, “Jangan bergerak, aku ambilkan!”
+美子坐在床上，吃了一点儿。 | Miko duduk di tempat tidur dan makan sedikit.
+安妮看着{zhe}她，问：“好吃吗？” | Sambil menatapnya, Ani bertanya, “Enak?”
+美子笑着{zhe}说：“没有我妈妈做的好吃，但是我非常喜欢！” | Miko menjawab sambil tersenyum, “Tidak seenak buatan ibuku, tapi aku suka sekali!”
+第二天，美子的身体好了，安妮的头开始疼了。 | Keesokan harinya Miko sembuh, dan kepala Ani mulai sakit.
+? 2 | Siapa yang membantu Ani memasak? | Guru Wang | Da Wen | *Tuan Wang | Ibu Miko
+? 7 | Apa yang terjadi keesokan harinya? | *Ani mulai sakit kepala. | Miko pergi ke rumah sakit. | Ikannya habis. | Ani memasak lagi.
 
 @ b2-32 | 冷和热 | Dingin dan panas
-! 哈尔滨 | Hā'ěrbīn | Harbin (kota di timur laut Tiongkok)
-== 你到家了吗？ | Sudah sampai rumah? | Desember. Da Wen pulang ke Harbin selama beberapa hari.
-安妮：喂，大文，你到家了吗？ | Halo, Da Wen, kamu sudah sampai rumah?
-大文：到了，昨天晚上到的。 | Sudah, semalam.
-安妮：哈尔滨冷吗？ | Harbin dingin?
-大文：比北京冷多了！我一出机场就想回去！ | Jauh lebih dingin daripada Beijing! Begitu keluar bandara, aku ingin balik lagi!
-安妮：北京今天也下雪了。 | Hari ini Beijing juga turun salju.
-大文：我们这儿的雪比北京的大。你等着{zhe}，明天我给你看一个好东西！ | Salju di sini lebih lebat daripada di Beijing. Tunggu saja, besok kuperlihatkan sesuatu yang bagus!
-? 4 | Bagaimana cuaca di Harbin? | Lebih hangat daripada Beijing | *Jauh lebih dingin daripada Beijing | Sama dengan Beijing | Hujan terus
-? 6 | Apa janji Da Wen? | Pulang besok | Membelikan baju hangat | *Memperlihatkan sesuatu | Mengajak Ani ke Harbin
-== 去哪儿旅游？ | Berwisata ke mana? | Guru Wang sudah bosan dengan udara dingin.
-王老师：太冷了！下个月我们去旅游吧，去热一点儿的地方。 | Dingin sekali! Bulan depan kita berwisata, yuk, ke tempat yang agak panas.
-王先生：好啊，去海南怎么样？那儿不冷，也不是阴天，每天都很晴。 | Boleh, bagaimana kalau ke Hainan? Di sana tidak dingin, tidak mendung, setiap hari cerah.
-王老师：机票贵不贵？ | Tiket pesawatnya mahal tidak?
-王先生：我在网上看看……一个人两千多块。 | Aku lihat di internet … seorang dua ribu yuan lebih.
-王老师：酒店呢？ | Hotelnya?
-王先生：酒店很便宜，还可以游泳。 | Hotelnya murah, bisa berenang juga.
-小月：爸爸，快买票！我要去游泳！ | Pa, cepat beli tiketnya! Aku mau berenang!
-! 地方 | dìfang | tempat
-! 海南 | Hǎinán | Hainan (provinsi pulau di selatan Tiongkok)
-? 4 | Berapa harga tiket pesawat untuk satu orang? | Dua ratus yuan lebih | Seribu yuan | *Dua ribu yuan lebih | Tiga ribu yuan
-? 6 | Apa kelebihan hotelnya? | Dekat bandara | Sangat besar | Makanannya enak | *Murah dan ada tempat berenang
-== 坐飞机要多长时间？ | Berapa lama naik pesawat? | Miko dan Ani membicarakan rumah mereka yang jauh.
-美子：安妮，你出国的时候，飞机飞了多长{cháng}时间？ | Ani, waktu kamu ke luar negeri, pesawatnya terbang berapa lama?
-安妮：飞了八个多小时。你呢？ | Delapan jam lebih. Kamu?
-美子：我就飞了四个小时。 | Aku cuma empat jam.
-安妮：真快！你可以经常回去看看。 | Cepat sekali! Kamu bisa sering pulang.
-美子：是啊。你多长{cháng}时间没回家了？ | Iya. Sudah berapa lama kamu tidak pulang?
-安妮：一年多了。 | Setahun lebih.
-美子：那你想家吗？ | Kamu rindu rumah?
-安妮：有时候很想。但是大家都对我这么好，我每天都很快乐。 | Kadang-kadang rindu sekali. Tapi semua orang begitu baik kepadaku, setiap hari aku senang.
-? 3 | Berapa lama Miko terbang? | Dua jam | *Empat jam | Delapan jam | Dua belas jam
-? 6 | Sudah berapa lama Ani tidak pulang? | *Setahun lebih | Empat bulan | Setengah tahun | Dua tahun lebih
-== 大文的雪人 | Manusia salju Da Wen | Keesokan harinya, ponsel Ani berbunyi.
-早上天很阴，中午晴了，安妮和美子出门去吃饭。 | Paginya mendung, siangnya cerah, Ani dan Miko keluar untuk makan.
-路上，安妮的手机响了，是大文。 | Di jalan, ponsel Ani berbunyi, dari Da Wen.
-大文笑着{zhe}说：“你看，这是我的新朋友！” | Di layar, Da Wen berkata sambil tertawa, “Lihat, ini teman baruku!”
-他旁边有一个很大的雪人，比他还高。 | Di sampingnya ada manusia salju yang besar, lebih tinggi daripada dia.
-雪人的眼睛黑黑的，手里还拿着{zhe}一杯奶茶。 | Matanya hitam, dan di tangannya ada segelas teh susu.
-大文说：“它说它想认识你！” | Da Wen berkata, “Katanya dia ingin berkenalan denganmu!”
-安妮说：“太好了，让它跟你一起来北京吧！” | Ani berkata, “Bagus, suruh dia ikut kamu ke Beijing!”
-大文说：“它不能去，北京太热了！” | Da Wen menjawab, “Dia tidak bisa, Beijing terlalu panas!”
-! 响 | xiǎng | berbunyi
+! 哈尔滨 | Hā'ěrbīn | Harbin (kota di timur laut)
 ! 雪人 | xuěrén | manusia salju
-! 黑 | hēi | hitam
-? 4 | Siapa “teman baru” Da Wen? | Seorang tetangga | Seekor anjing | *Manusia salju | Pelayan toko
-? 8 | Mengapa dia tidak bisa ke Beijing? | Tiketnya mahal. | *Dia akan meleleh. | Dia tidak kenal Ani. | Dia terlalu tinggi.
+== 你到家了吗？ | Sudah sampai rumah? | Desember. Da Wen pulang ke Harbin selama beberapa hari.
+安妮：喂，大文，你到家了吗？ | Halo, Da Wen, sudah sampai rumah?
+大文：到了，我正跟爸爸妈妈吃饭呢。 | Sudah, aku sedang makan dengan Ayah dan Ibu.
+安妮：哈尔滨冷吗？ | Harbin dingin?
+大文：比去年冷多了！我一_下火车就想回去！ | Jauh lebih dingin daripada tahun lalu! Begitu turun dari kereta aku ingin kembali!
+安妮：北京今天很阴，下午会下雪。 | Beijing hari ini mendung, nanti sore akan turun salju.
+大文：我们这儿不下雪，但是外面都是雪！ | Di sini tidak turun salju, tapi di luar salju semua!
+安妮：真漂亮！你多穿一点儿衣服啊！ | Indah sekali! Pakai baju yang tebal, ya!
+? 4 | Apa yang dirasakan Da Wen begitu turun dari kereta? | Lapar | *Ingin kembali ke Beijing | Ingin bermain salju | Mengantuk
+? 5 | Bagaimana cuaca di Beijing hari itu? | Cerah | Panas | *Mendung | Hujan
+== 哪个楼？ | Gedung yang mana? | Miko pindah tempat tinggal. Untuk pertama kalinya Ani pergi ke sana.
+美子：安妮，我住的楼离地铁站很近，你坐地铁来吧！ | Ani, gedung tempat tinggalku dekat stasiun kereta bawah tanah, naik kereta saja!
+安妮：好，要坐几站？ | Oke, berapa stasiun?
+美子：六站。往左走，那个红色的楼就_是。 | Enam stasiun. Jalan ke kiri, gedung yang merah itu.
+安妮：美子，我到了。这儿有两个红色的楼！ | Miko, aku sudah sampai. Di sini ada dua gedung merah!
+美子：高一点儿的那个。 | Yang lebih tinggi.
+安妮：左边的比右边的高一点儿，是左边的吗？ | Yang kiri sedikit lebih tinggi daripada yang kanan. Yang kiri, ya?
+美子：对！快上来，外面冷！ | Betul! Ayo cepat naik, di luar dingin!
+? 2 | Apa yang ditanyakan Ani? | *Berapa stasiun jaraknya | Berapa harga tiketnya | Jam berapa keretanya | Lantai berapa kamarnya
+? 6 | Gedung mana tempat tinggal Miko? | Yang kanan | Yang putih | Yang lebih rendah | *Yang kiri
+== 大文的小学 | SD Da Wen | Da Wen menelepon lagi. Kali ini dia sedang berjalan-jalan di Harbin.
+大文：安妮，你看，那是我小时候的学校。 | Ani, lihat, itu sekolahku waktu kecil.
+安妮：这么小！ | Kecil sekali!
+大文：对，那时候学校里就六十个学生，我妈妈也是那儿的老师。 | Ya, waktu itu muridnya cuma enam puluh. Ibuku juga guru di sana.
+安妮：那你考试都考得{de}很好吧？ | Kalau begitu ujianmu pasti bagus semua, ya?
+大文：不好！我一考错，妈妈就知道了！ | Tidak! Begitu ada yang salah, Ibu langsung tahu!
+安妮：我从小也是这样，我爸爸也是老师！ | Aku dari kecil juga begitu, ayahku juga guru!
+大文：真的？这些事情你没跟我说过{guo}！ | Benarkah? Hal-hal ini belum pernah kamu ceritakan!
+? 3 | Berapa murid di sekolah Da Wen dulu? | Enam belas | Tiga puluh | *Enam puluh | Seratus
+? 6 | Apa persamaan Da Wen dan Ani? | Sekolahnya kecil. | *Salah satu orang tuanya guru. | Ujiannya selalu bagus. | Rumahnya di Harbin.
+== 雪人 | Manusia salju | Keesokan harinya, ponsel Ani berbunyi waktu makan siang.
+今天早上很阴，中午天晴了。 | Tadi pagi mendung, siangnya cerah.
+安妮和美子正在外面走路，大文打来了电话。 | Ani dan Miko sedang berjalan di luar waktu Da Wen menelepon.
+他笑着{zhe}说：“你们看，这是我的新朋友！” | Sambil tertawa dia berkata, “Lihat, ini teman baruku!”
+他旁边站着{zhe}一个很大的雪人，比他还高。 | Di sampingnya berdiri manusia salju yang besar, bahkan lebih tinggi daripada dia.
+雪人手里还拿着{zhe}一杯奶茶。 | Di tangan manusia salju itu ada segelas teh susu.
+大文说：“它说，它想认识你们！” | Da Wen berkata, “Katanya, dia ingin berkenalan dengan kalian!”
+安妮说：“太好了，让它跟你一起来北京吧！” | Ani menjawab, “Bagus, ajak dia ke Beijing bersamamu!”
+大文说：“它不能去，北京比这儿热多了！” | Da Wen berkata, “Dia tidak bisa pergi, Beijing jauh lebih panas daripada di sini!”
+? 4 | Seberapa tinggi manusia salju itu? | *Lebih tinggi daripada Da Wen | Setinggi Da Wen | Lebih pendek daripada Da Wen | Setinggi pintu
+? 8 | Mengapa manusia salju itu tidak bisa ke Beijing? | Terlalu berat | Tidak punya tiket | *Beijing terlalu panas | Terlalu jauh
 
 @ b2-33 | 教和学 | Mengajar dan belajar
+! 印尼语 | Yìnníyǔ | bahasa Indonesia
 == 王老师的学生 | Murid-murid Guru Wang | Sehabis kelas, Miko mengobrol dengan Guru Wang.
-美子：王老师，您教书教了多少年了？ | Bu Wang, sudah berapa tahun Ibu mengajar?
-王老师：二十多年了。 | Dua puluh tahun lebih.
-美子：您教过{guo}多少学生？ | Berapa murid yang pernah Ibu ajar?
-王老师：一千多名，有中国学生，也有外国学生。 | Seribu orang lebih, ada murid Tiongkok, ada juga murid asing.
-美子：您都记得他们的名字吗？ | Ibu ingat nama mereka semua?
-王老师：有的记得，有的忘了。 | Ada yang ingat, ada yang lupa.
-美子：您会忘了我吗？ | Ibu akan melupakan saya tidak?
-王老师：不会！没写名字的学生，就你一个！ | Tidak akan! Murid yang tidak menulis namanya cuma kamu seorang!
-? 4 | Berapa murid yang pernah diajar Guru Wang? | Dua puluhan | Seratus lebih | *Seribu lebih | Sepuluh ribu
-? 8 | Mengapa Guru Wang selalu ingat Miko? | *Miko lupa menulis namanya waktu ujian. | Miko murid terbaik. | Miko dari Jepang. | Miko sering terlambat.
-== 教小月游泳 | Mengajari Xiao Yue berenang | Sebelum pergi ke Hainan, Xiao Yue ingin bisa berenang.
+美子：王老师，您教过{guo}多少学生？ | Bu Guru, sudah berapa murid yang pernah Ibu ajar?
+王老师：一千多名，有中国学生，也有外国学生。 | Seribu lebih, ada murid Tiongkok, ada juga murid asing.
+美子：您最喜欢哪个班？ | Kelas mana yang paling Ibu suka?
+王老师：都喜欢，但是你们班最有意思。 | Semuanya, tapi kelas kalian yang paling seru.
+美子：您都记得他们的名字吗？ | Ibu ingat semua nama mereka?
+王老师：有的记得，有的已经忘了。 | Ada yang ingat, ada yang sudah lupa.
+美子：您会忘了我吗？ | Apa Ibu akan lupa padaku?
+王老师：不会！考试没写名字的，就你一个！ | Tidak! Yang tidak menulis nama waktu ujian cuma kamu!
+? 2 | Berapa murid yang pernah diajar Guru Wang? | Tiga ratus lebih | *Seribu lebih | Lima ribu lebih | Sepuluh ribu lebih
+? 8 | Mengapa Guru Wang pasti ingat Miko? | Nilainya paling tinggi. | Dia murid pertama. | Dia dari Jepang. | *Dia lupa menulis nama waktu ujian.
+== 教小月游泳 | Mengajari Xiao Yue berenang | Kali ini Xiao Yue tidak mau hanya duduk makan buah.
 小月：大文哥哥，你能教我游泳吗？ | Kak Da Wen, bisa ajari aku berenang?
-大文：可以啊！你游过{guo}吗？ | Bisa! Kamu pernah berenang?
-小月：没有。水太多了！ | Belum. Airnya banyak sekali!
-大文：来，你看我，手这样动，再那样动。 | Sini, lihat aku, tangannya bergerak begini, lalu begitu.
-小月：是这样吗？ | Begini?
-大文：对！不错，你学得{de}很快。 | Betul! Lumayan, kamu cepat belajar.
-小月：安妮姐姐，你看，我会游了！ | Kak Ani, lihat, aku sudah bisa berenang!
+大文：可以啊！你看我，手这样动，再那样动。 | Bisa! Lihat aku, tangannya bergerak begini, lalu begitu.
+小月：是这样吗？水里面好_冷啊！ | Begini? Di dalam air dingin sekali!
+大文：对！不错，你学得{de}比我快。 | Betul! Bagus, kamu belajar lebih cepat daripada aku.
+小月：真的？你学了多长{cháng}时间？ | Benarkah? Kakak belajar berapa lama?
+大文：我学了三个月。 | Tiga bulan.
+小月：安妮姐姐，你看，我会游了！ | Kak Ani, lihat, aku bisa berenang!
 安妮：小月，你是在水里走路！ | Xiao Yue, kamu itu berjalan di dalam air!
-? 4 | Apa yang diajarkan Da Wen lebih dulu? | Gerakan kaki | *Gerakan tangan | Cara melompat | Cara menyelam
-? 8 | Apa yang sebenarnya dilakukan Xiao Yue? | Berenang cepat | Tidur di air | *Berjalan di air | Bermain bola
-== 大文学印尼语 | Da Wen belajar bahasa Indonesia | Di perpustakaan, Ani melihat Da Wen menatap ponselnya.
-安妮：大文，你在上网看什么呢？ | Da Wen, kamu sedang lihat apa di internet?
-大文：我正学印尼语呢。 | Aku sedang belajar bahasa Indonesia.
-安妮：真的？你会说什么？ | Sungguh? Kamu bisa bilang apa?
+? 6 | Berapa lama Da Wen belajar berenang? | Tiga hari | Tiga pekan | *Tiga bulan | Tiga tahun
+? 8 | Apa yang sebenarnya dilakukan Xiao Yue? | *Berjalan di air | Berenang cepat | Duduk di pinggir | Minum air
+== 大文学印尼语 | Da Wen belajar bahasa Indonesia | Di perpustakaan, Ani melihat Da Wen menatap layar komputernya.
+安妮：大文，你在上网看什么呢？上面写着{zhe}什么？ | Da Wen, kamu lihat apa di internet? Di situ tertulis apa?
+大文：我正在学印尼语呢。 | Aku sedang belajar bahasa Indonesia.
+安妮：真的？你会说什么？ | Benarkah? Kamu bisa bilang apa?
 大文：“你好”和“谢谢”。 | “Halo” dan “terima kasih”.
 安妮：你为什么学印尼语？ | Kenapa kamu belajar bahasa Indonesia?
-大文：因为我希望去你家那儿旅游。 | Karena aku berharap bisa berwisata ke daerah asalmu.
-安妮：那你跟我学吧！学一个小时，请我喝一杯奶茶！ | Kalau begitu belajar denganku saja! Sejam belajar, traktir aku segelas teh susu!
-! 印尼语 | Yìnníyǔ | bahasa Indonesia
-? 4 | Berapa ungkapan bahasa Indonesia yang dikuasai Da Wen? | Satu | *Dua | Sepuluh | Belum ada
-? 7 | Apa bayaran untuk satu jam pelajaran? | Bakpao | Makan siang | Seratus yuan | *Segelas teh susu
-== 安妮老师 | Bu Guru Ani | Guru Xiao Yue punya permintaan untuk Ani.
+大文：因为我希望能去你家那边旅游。你别告诉小月，她会笑我的！ | Karena aku berharap bisa berwisata ke tempat asalmu. Jangan beri tahu Xiao Yue, nanti dia menertawakanku!
+安妮：那你跟我学吧！学一个小时，请我喝一杯奶茶！ | Kalau begitu belajar denganku saja! Satu jam belajar, traktir aku segelas teh susu!
+? 6 | Mengapa Da Wen belajar bahasa Indonesia? | *Dia ingin berwisata ke Indonesia. | Dia akan mengikuti ujian. | Gurunya menyuruhnya. | Dia ingin bekerja di sana.
+? 7 | Apa bayaran yang diminta Ani? | Buku | Bakpao | Uang | *Teh susu
+== 安妮老师 | Bu Guru Ani | Guru Xiao Yue punya permintaan khusus untuk Ani.
 上个星期，小月的老师请安妮去她们班，介绍一下印尼。 | Pekan lalu, guru Xiao Yue mengundang Ani ke kelas mereka untuk memperkenalkan Indonesia.
-安妮准备了三天。 | Ani menyiapkannya tiga hari.
-她一走进教室，三十多个小孩儿就说：“安妮老师好！” | Begitu dia masuk kelas, tiga puluh lebih anak berkata, “Selamat pagi, Bu Ani!”
-她介绍了印尼的天气、水果什么的，还教大家唱了一首印尼歌。 | Dia memperkenalkan cuaca Indonesia, buah-buahan, dan lain-lain, lalu mengajari mereka sebuah lagu Indonesia.
-大家唱着{zhe}歌跳舞，教室里非常热闹。 | Anak-anak menari sambil bernyanyi, kelasnya ramai sekali.
-下课的时候，一个男孩儿问：“老师，您下周还来吗？” | Waktu kelas selesai, seorang anak laki-laki bertanya, “Bu Guru, pekan depan Ibu datang lagi?”
-安妮的爸爸是老师，每天很累，但是他很爱自己的工作。 | Ayah Ani seorang guru, setiap hari capek, tetapi dia mencintai pekerjaannya.
-现在安妮懂了。 | Sekarang Ani mengerti sebabnya.
-! 首 | shǒu | (kata satuan untuk lagu)
-! 热闹 | rènao | ramai, meriah
-? 4 | Apa yang diajarkan Ani? | Cara memasak | Menulis hanzi | *Lagu Indonesia | Bahasa Inggris
-? 8 | Apa yang sekarang dimengerti Ani? | *Mengapa ayahnya suka mengajar | Mengapa Xiao Yue suka menari | Mengapa kelasnya ramai | Mengapa Indonesia panas
+安妮准备了三天。 | Ani bersiap selama tiga hari.
+她介绍了印尼的天气、水果什么的，还教孩子们唱歌。 | Dia memperkenalkan cuaca, buah, dan lain-lain di Indonesia, dan juga mengajari anak-anak bernyanyi.
+孩子们问了很多问题，安妮都听懂了，她非常高兴。 | Anak-anak mengajukan banyak pertanyaan, Ani mengerti semuanya, dan dia senang sekali.
+这个时候，一个男孩儿站起来，说：“老师，我想问一个问题。” | Saat itu seorang anak laki-laki berdiri dan berkata, “Bu Guru, saya mau bertanya.”
+安妮想，他可能要问印尼的事情。 | Ani berpikir, mungkin dia mau bertanya tentang Indonesia.
+男孩儿说：“我能去洗手间吗？” | Anak itu berkata, “Boleh saya ke toilet?”
+大家都笑了。 | Semua tertawa.
+? 2 | Berapa lama Ani bersiap-siap? | Tiga jam | *Tiga hari | Satu pekan | Satu bulan
+? 7 | Apa yang sebenarnya ditanyakan anak itu? | Cuaca di Indonesia | Umur Ani | Kapan kelasnya selesai | *Izin ke toilet
 
 @ b2-34 | 过年 | Tahun Baru Imlek
-== 没买到票 | Tidak dapat tiket | Januari. Hampir semua mahasiswa sudah pulang kampung.
-安妮：大文，过年你什么时候回家？ | Da Wen, kapan kamu pulang untuk Tahun Baru Imlek?
-大文：不回去了，我没买到票。这几天车站里都是人！ | Tidak jadi, aku tidak dapat tiket. Beberapa hari ini stasiun penuh orang!
-安妮：火车票没有了，机票呢？ | Tiket kereta habis, tiket pesawat?
-大文：要三千多，太贵了！没关系，我上个月刚回去过{guo}。 | Tiga ribu lebih, mahal sekali! Tidak apa-apa, bulan lalu aku baru pulang.
-安妮：那你自己过年？ | Jadi kamu merayakannya sendirian?
-大文：是啊，看看书，上上网。 | Iya, baca-baca buku, lihat-lihat internet.
-安妮：那多不好玩儿啊！来我们家吧，王老师也叫你来呢！ | Wah, tidak seru sekali! Datang ke rumah kami saja, Guru Wang juga menyuruhmu datang!
-! 刚 | gāng | baru saja
-? 2 | Mengapa Da Wen tidak pulang? | Dia harus belajar. | *Dia tidak dapat tiket. | Dia sakit. | Orang tuanya pergi.
-? 7 | Apa ajakan Ani? | Pergi ke Hainan | Membaca buku bersama | *Merayakan Imlek di rumah keluarga Wang | Pulang ke Harbin bersama
-== 包饺子 | Membuat pangsit | Sore hari terakhir tahun lama. Semua berkumpul di sekeliling meja.
-王老师：大文，快进来！我们正包饺子呢。 | Da Wen, ayo masuk! Kami sedang membuat pangsit.
-大文：我来帮忙，我从小就会！ | Aku bantu, aku sudah bisa sejak kecil!
-小月：大文哥哥，你的饺子怎么那么大？ | Kak Da Wen, kok pangsitmu besar sekali?
-大文：大的好吃！ | Yang besar enak!
-安妮：我包的怎么样？ | Kalau buatanku bagaimana?
-王老师：不错，比去年好看多了！ | Lumayan, jauh lebih rapi daripada tahun lalu!
-小月：妈妈，你看，安妮姐姐的饺子都在睡觉！ | Ma, lihat, pangsit Kak Ani tidur semua!
-? 4 | Mengapa pangsit Da Wen besar? | Dia belum bisa. | *Menurutnya yang besar enak. | Kulitnya besar. | Xiao Yue yang meminta.
-? 7 | Apa maksud Xiao Yue tentang pangsit Ani? | Pangsitnya terlalu besar. | Pangsitnya sudah matang. | Pangsitnya kebanyakan. | *Pangsitnya rebah, tidak bisa berdiri.
-== 门上的字 | Huruf di pintu | Miko datang memberi ucapan selamat dan berhenti di depan pintu.
-美子：安妮，门上写着{zhe}一个什么字？ | Ani, huruf apa yang tertulis di pintu ini?
-安妮：是“福”。门上有“福”，家里人这一年都会很好。 | Itu “fú” (berkah). Kalau di pintu ada “fú”, sepanjang tahun keluarga akan baik-baik saja.
-美子：它的头为什么在下面？ | Kenapa kepalanya di bawah?
-安妮：我也问过{guo}王老师。她说，“福”倒{dào}了，就_是“福”到了！ | Aku juga pernah bertanya kepada Guru Wang. Katanya, “fú” terbalik berarti “fú” sudah tiba!
-美子：啊，我懂了！“倒{dào}”跟“到”！ | Oh, aku mengerti! “Dào” (terbalik) dan “dào” (tiba), bunyinya sama!
-安妮：对！这是小月写的。走，我们进去吃饺子吧！ | Betul! Ini tulisan Xiao Yue. Ayo, kita masuk makan pangsit!
-! 福 | fú | berkah, keberuntungan
-! 倒 | dào | terbalik
-? 4 | Mengapa huruf “福” dipasang terbalik? | Xiao Yue salah memasangnya. | *Bunyinya seperti “berkah sudah tiba”. | Supaya mudah dibaca. | Karena pintunya rusak.
-? 6 | Siapa yang menulisnya? | Ani | Guru Wang | Kakek | *Xiao Yue
-== 十二点 | Pukul dua belas | Malam tahun baru, rumah Guru Wang lebih ramai daripada biasanya.
-过年那天晚上，王老师家来了很多人。 | Malam Tahun Baru Imlek itu, banyak orang datang ke rumah Guru Wang.
-爷爷和奶奶也来了，他们给小月和安妮买了红色的新衣服。 | Kakek dan Nenek juga datang, mereka membelikan baju baru merah untuk Xiao Yue dan Ani.
-吃完饭，奶奶教大家跳舞，爷爷唱了三首歌。 | Sehabis makan, Nenek mengajari semua orang menari, dan Kakek menyanyikan tiga lagu.
-十点多，小月说：“什么时候到十二点啊？” | Pukul sepuluh lebih, Xiao Yue berkata, “Kapan sih jam dua belasnya?”
-奶奶说：“快要到了，你看，爷爷手里是什么？” | Nenek berkata, “Sebentar lagi. Lihat, apa yang di tangan Kakek?”
-爷爷从房间里走出来，手里拿着{zhe}两个红包，一个给小月，一个给安妮。 | Kakek berjalan keluar dari kamar dengan dua angpau di tangan, satu untuk Xiao Yue, satu untuk Ani.
-十二点一到，大家都说：“过年好！” | Begitu pukul dua belas, semua berkata, “Selamat Tahun Baru!”
-安妮给妈妈打电话：“过年好！我今天包了很多饺子！” | Ani menelepon ibunya, “Selamat Tahun Baru! Hari ini aku membuat banyak pangsit!”
-妈妈说：“安妮，你说的是汉语，我没听懂！” | Ibunya berkata, “Ani, kamu bicara bahasa Mandarin, Ibu tidak mengerti!”
-! 首 | shǒu | (kata satuan untuk lagu)
+! 张 | Zhāng | Zhang (nama marga)
+! 李 | Lǐ | Li (nama marga)
 ! 红包 | hóngbāo | angpau
-? 6 | Apa yang dibawa Kakek dari kamar? | Baju merah | *Dua angpau | Pangsit | Buku lagu
-? 9 | Mengapa ibu Ani tidak mengerti? | *Ani berbicara dalam bahasa Mandarin. | Sinyalnya jelek. | Rumahnya terlalu ramai. | Ani bicara terlalu pelan.
+== 没买到票 | Tidak dapat tiket | Januari. Hampir semua mahasiswa sudah pulang kampung.
+安妮：大文，过年你回家吗？ | Da Wen, Imlek ini kamu pulang?
+大文：不回去了，我没买到票。这几天车站里都是人！ | Tidak, aku tidak dapat tiket. Beberapa hari ini stasiun penuh orang!
+安妮：那你自己在学校做什么？ | Lalu kamu sendirian di kampus, mau apa?
+大文：看看书，上上网。 | Baca-baca buku, buka-buka internet.
+安妮：真没意思！来我们家吧，王老师也请你来呢。 | Membosankan sekali! Ke rumah kami saja, Guru Wang juga mengundangmu.
+大文：太好了！我会包饺子！ | Asyik! Aku bisa membuat pangsit!
+安妮：好啊！大家一起包饺子，多有意思啊！ | Bagus! Membuat pangsit bersama-sama, seru sekali, kan!
+? 2 | Mengapa Da Wen tidak pulang? | Dia sedang sakit. | Dia harus ujian. | *Dia tidak mendapat tiket. | Dia sudah pulang bulan lalu.
+? 6 | Apa yang bisa dilakukan Da Wen? | *Membuat pangsit | Memasak ikan | Membeli tiket | Menyetir mobil
+== 您姓什么？ | Apa marga Nenek? | Sore terakhir tahun lama. Rumah Guru Wang mulai ramai oleh tamu.
+安妮：奶奶，坐在前面的那位先生是谁？ | Nek, siapa bapak yang duduk di depan itu?
+奶奶：他姓张，是爷爷小时候的同学。 | Marganya Zhang, teman sekolah Kakek waktu kecil.
+安妮：奶奶，您也姓王吗？ | Nek, apakah Nenek juga bermarga Wang?
+奶奶：不，爷爷姓王，我姓李。 | Tidak, Kakek bermarga Wang, aku bermarga Li.
+安妮：在中国，妻子不跟丈夫姓吗？ | Di Tiongkok, istri tidak ikut marga suami?
+奶奶：不。孩子可以跟爸爸姓，也可以跟妈妈姓。 | Tidak. Anak boleh ikut marga ayah, boleh juga ikut marga ibu.
+安妮：真有意思！我们家的人都没有姓。 | Menarik! Di keluargaku tidak ada yang punya marga.
+奶奶：那你就姓王吧，你也是我们家的女孩儿！ | Kalau begitu kamu bermarga Wang saja, kamu juga anak perempuan keluarga kami!
+? 4 | Apa marga Nenek? | Wang | *Li | Zhang | Tidak punya marga
+? 6 | Di Tiongkok, anak ikut marga siapa? | Selalu ayahnya | Selalu ibunya | Kakeknya | *Ayah atau ibunya
+== 包饺子 | Membuat pangsit | Dapur penuh tepung. Da Wen baru datang membawa buah.
+王老师：大文，快进来！我们正包饺子呢！ | Da Wen, ayo masuk! Kami sedang membuat pangsit!
+大文：我来帮忙，我从小就会包！ | Saya bantu, dari kecil saya sudah bisa!
+小月：大文哥哥，你的饺子怎么那么大？ | Kak Da Wen, pangsitmu kok besar sekali?
+大文：大的好吃啊！你包的这个是什么？ | Yang besar enak, dong! Yang kamu buat ini apa?
+小月：是一个小孩儿！你看，这是眼睛，这是手，它在玩儿球呢！ | Ini anak kecil! Lihat, ini matanya, ini tangannya, dia sedang main bola!
+王老师：小月，饺子是吃的！ | Xiao Yue, pangsit itu untuk dimakan!
+小月：那我不吃它，我吃大文哥哥包的！ | Kalau begitu yang ini tidak kumakan, aku makan buatan Kak Da Wen!
+? 2 | Sejak kapan Da Wen bisa membuat pangsit? | Sejak hari ini | Sejak kuliah | *Sejak kecil | Sejak tahun lalu
+? 5 | Bentuk apa yang dibuat Xiao Yue? | *Anak kecil yang bermain bola | Anak anjing yang tidur | Bunga yang mekar | Wajah Da Wen
+== 十二点 | Pukul dua belas | Malam tahun baru, dan tidak ada yang mau tidur.
+过年那天晚上，王老师家来了很多人。 | Malam tahun baru itu, rumah Guru Wang kedatangan banyak orang.
+吃完饭，爷爷唱歌，奶奶教小孩儿们跳舞。 | Selesai makan, Kakek bernyanyi, dan Nenek mengajari anak-anak menari.
+十一点多，小月很想睡觉，但是她说：“我要等_到十二点！” | Lewat pukul sebelas, Xiao Yue mengantuk sekali, tetapi dia berkata, “Aku mau menunggu sampai jam dua belas!”
+这个时候，爷爷从房间里走出来，手里拿着{zhe}两个红包。 | Saat itu Kakek berjalan keluar dari kamar, membawa dua angpau.
+他说：“小月一个，安妮一个！” | Katanya, “Satu untuk Xiao Yue, satu untuk Ani!”
+十二点一到，大家都说：“过年好！” | Begitu pukul dua belas, semua berseru, “Selamat tahun baru!”
+安妮给妈妈打电话：“过年好！我今天包了很多饺子！” | Ani menelepon ibunya, “Selamat tahun baru! Hari ini aku membuat banyak pangsit!”
+妈妈说：“安妮，你说的是汉语，我没听懂！” | Ibunya menjawab, “Ani, kamu bicara bahasa Mandarin, Ibu tidak mengerti!”
+? 4 | Apa yang dibawa Kakek? | Dua baju merah | *Dua angpau | Pangsit untuk Ani | Buah untuk tamu
+? 8 | Mengapa Ibu Ani tidak mengerti? | Suaranya terlalu kecil. | Ani berbicara terlalu cepat. | *Ani berbicara bahasa Mandarin. | Rumahnya terlalu ramai.
 
-@ b2-35 | 再去一次长城 | Ke Tembok Besar sekali lagi
+@ b2-35 | 去长城 | Ke Tembok Besar
 ! 长城 | Chángchéng | Tembok Besar
+! 上海 | Shànghǎi | Shanghai (kota)
 == 你去过几次？ | Sudah berapa kali ke sana? | Musim semi. Miko melihat foto di meja Ani.
 美子：安妮，你去过{guo}长城吗？ | Ani, kamu pernah ke Tembok Besar?
 安妮：去过{guo}两次。你呢？ | Pernah dua kali. Kamu?
 美子：我还没去过{guo}呢。 | Aku belum pernah.
-安妮：那这个星期天我们一起去吧！ | Kalau begitu hari Minggu ini kita pergi bersama!
-美子：走上去累不累？ | Capek tidak naik ke atas?
-安妮：累，但是上面太漂亮了！ | Capek, tapi di atas indah sekali!
-美子：你已经去过{guo}两次了，还想去？ | Kamu sudah dua kali, masih mau?
-安妮：想啊！我还想再去十次！ | Mau, dong! Aku masih ingin ke sana sepuluh kali lagi!
-? 2 | Berapa kali Ani sudah ke Tembok Besar? | Sekali | *Dua kali | Sepuluh kali | Belum pernah
-? 4 | Kapan mereka akan pergi? | Besok | Sabtu ini | *Minggu ini | Bulan depan
+安妮：那这个星期天我们一起去吧！我现在就上网买门票。 | Kalau begitu hari Minggu ini kita ke sana, yuk! Sekarang juga kubeli tiket masuknya lewat internet.
+美子：太好了！走上去累不累？ | Asyik! Capek tidak naik ke atas?
+安妮：累，但是上面非常漂亮！来，买票要写姓名。 | Capek, tapi di atas indah sekali! Ini, untuk membeli tiket harus menulis nama lengkap.
+美子：我自己写，这次我不会忘了！ | Aku tulis sendiri, kali ini aku tidak akan lupa!
+? 2 | Berapa kali Ani sudah ke Tembok Besar? | Belum pernah | Satu kali | *Dua kali | Tiga kali
+? 6 | Apa yang perlu ditulis untuk membeli tiket? | *Nama lengkap | Nomor telepon | Tanggal lahir | Nama kampus
 == 几点出门？ | Berangkat jam berapa? | Malam sebelum berangkat, mereka mengatur rencana.
 安妮：美子，明天我们几点出门？ | Miko, besok kita berangkat jam berapa?
-美子：门票是九点的，七点出门怎么样？ | Tiket masuknya untuk jam sembilan. Berangkat jam tujuh, bagaimana?
-安妮：从这儿到长城要两个多小时，六点半吧。 | Dari sini ke Tembok Besar dua jam lebih, setengah tujuh saja.
-美子：好。要拿什么？ | Oke. Harus bawa apa?
-安妮：水、水果什么的。包别太大，我们要走很多路。 | Air, buah, dan lain-lain. Tasnya jangan terlalu besar, kita akan banyak berjalan.
+美子：门票是九点的，七点出门怎么样？ | Tiketnya untuk jam sembilan, berangkat jam tujuh bagaimana?
+安妮：从这儿到长城要两个多小时，还是六点半吧。 | Dari sini ke Tembok Besar dua jam lebih, lebih baik setengah tujuh.
+美子：好。要准备什么？ | Oke. Perlu menyiapkan apa?
+安妮：水、水果什么的。路很长{cháng}，别拿太多东西。 | Air, buah, dan lain-lain. Jalannya panjang, jangan bawa terlalu banyak barang.
 美子：天气呢？ | Cuacanya?
-安妮：晴天，但是有点儿冷，多穿一件衣服。 | Cerah, tapi agak dingin, pakailah baju tambahan.
-? 3 | Pukul berapa mereka akan berangkat? | Pukul 06.00 | *Pukul 06.30 | Pukul 07.00 | Pukul 09.00
-? 5 | Mengapa tasnya jangan terlalu besar? | Kereta penuh. | Tidak boleh masuk. | *Mereka akan banyak berjalan. | Barangnya sedikit.
-== 还有多远？ | Masih berapa jauh? | Di Tembok Besar, Miko tertinggal di belakang.
-美子：安妮，等一下！我累了，想坐下来休息一会儿。 | Ani, tunggu! Aku capek, mau duduk istirahat sebentar.
-安妮：快上来！上面真漂亮！ | Ayo naik! Di atas indah sekali!
-美子：还有多远？ | Masih berapa jauh?
-安妮：很近，再走十分钟！ | Dekat, sepuluh menit lagi!
-美子：半个小时了，你都说“十分钟”！ | Sudah setengah jam kamu bilang “sepuluh menit” terus!
-安妮：这次是真的！你看，到了！ | Kali ini sungguh! Lihat, sudah sampai!
-美子：啊！这么高！下面的人都那么小！ | Wah! Tinggi sekali! Orang-orang di bawah kecil sekali!
-安妮：你看，车也那么小！ | Lihat, mobilnya juga kecil sekali!
-? 1 | Mengapa Miko ingin berhenti? | Dia lapar. | Dia takut. | Dia kedinginan. | *Dia capek.
-? 5 | Mengapa Miko tidak percaya pada “sepuluh menit”? | Jamnya rusak. | *Ani sudah mengatakannya sejak setengah jam lalu. | Ani belum pernah ke sana. | Jalannya ditutup.
-== 从长城往下看 | Memandang dari Tembok Besar | Mereka duduk di atas, dan angin terasa sejuk.
-天很晴，两个人坐在长城上，吃着{zhe}水果，看着{zhe}下面的路。 | Langit cerah. Mereka berdua duduk di atas Tembok Besar, makan buah sambil memandang jalan di bawah.
-路两边的花都开了，很多鸟从她们旁边飞过去。 | Bunga di pinggir jalan sudah mekar, dan banyak burung terbang melewati mereka.
-美子说：“我小时候希望自己是一只{zhī}鸟，能飞到外国去。” | Miko berkata, “Waktu kecil aku berharap menjadi burung yang bisa terbang ke luar negeri.”
-安妮说：“你现在就在外国啊！” | Ani berkata, “Sekarang kamu kan memang di luar negeri!”
-两个人都笑了。 | Mereka berdua tertawa.
+安妮：天很晴，但是有点儿冷，多穿一件衣服。 | Cerah, tapi agak dingin, pakai baju satu lapis lagi.
+? 3 | Pukul berapa mereka akan berangkat? | Enam | *Setengah tujuh | Tujuh | Sembilan
+? 5 | Mengapa jangan membawa banyak barang? | Tasnya terlalu kecil. | Barangnya mahal. | Di sana ada toko. | *Jalannya panjang.
+== 第一次出国 | Pertama kali ke luar negeri | Pagi-pagi di dalam bus menuju Tembok Besar.
+美子：安妮，你第一次出国是什么时候？ | Ani, kapan kamu pertama kali ke luar negeri?
+安妮：就_是来中国那次。你呢？ | Ya waktu datang ke Tiongkok itu. Kamu?
+美子：高中的时候，我跟爸爸妈妈来过{guo}上海。 | Waktu SMA, aku pernah ke Shanghai dengan orang tuaku.
+安妮：飞机飞了多长{cháng}时间？ | Pesawatnya terbang berapa lama?
+美子：三个小时。你呢？ | Tiga jam. Kamu?
+安妮：我飞了八个小时。在机场，妈妈说：“机票这么贵，你要学好汉语啊！” | Aku terbang delapan jam. Di bandara Ibu berkata, “Tiketnya semahal ini, kamu harus belajar Mandarin yang benar, ya!”
+美子：你现在说得{de}这么好，你妈妈会很高兴的！ | Sekarang bicaramu sebagus ini, ibumu pasti senang!
+安妮：但是她听不懂！ | Tapi dia tidak mengerti!
+? 3 | Kapan Miko pertama kali ke luar negeri? | Waktu SD | *Waktu SMA | Waktu kuliah | Tahun lalu
+? 6 | Berapa lama Ani terbang ke Tiongkok? | Tiga jam | Lima jam | *Delapan jam | Sepuluh jam
+== 从长城往下看 | Memandang dari Tembok Besar | Mereka sampai di atas, dan angin terasa sejuk.
+天很晴，两个人坐在长城上，看着{zhe}下面的路。 | Langit cerah, mereka berdua duduk di atas Tembok Besar, memandang jalan di bawah.
+路两边的花都开了，很多鸟从她们旁边飞过去。 | Bunga di kedua sisi jalan sudah mekar, dan banyak burung terbang melewati mereka.
+美子说：“小时候，我希望自己是一只{zhī}鸟，能飞到外国去。” | Miko berkata, “Waktu kecil, aku berharap menjadi burung yang bisa terbang ke luar negeri.”
+安妮说：“你现在就在外国啊！” | Ani menjawab, “Sekarang kamu kan di luar negeri!”
+两个人都笑了。 | Keduanya tertawa.
 安妮来中国已经一年半了。 | Ani sudah satu setengah tahun di Tiongkok.
-她认识了很多朋友，会说很多汉语，但是她还想学，还想看。 | Dia punya banyak teman dan sudah bisa banyak bahasa Mandarin, tetapi masih ingin belajar, masih ingin melihat.
+她认识了很多朋友，会说很多汉语，但是她还想学，还想看。 | Dia sudah punya banyak teman dan bisa berbicara banyak dalam bahasa Mandarin, tetapi dia masih ingin belajar dan melihat lebih banyak.
 下来的时候，美子说：“下次叫大文也来！” | Waktu turun, Miko berkata, “Lain kali ajak Da Wen juga!”
-安妮说：“他来过{guo}四次了，他说第五次要跟我们一起来。” | Ani menjawab, “Dia sudah empat kali ke sini. Katanya yang kelima mau bersama kita.”
-? 3 | Apa keinginan Miko waktu kecil? | Menjadi guru | *Menjadi burung | Tinggal di gunung | Menjadi pilot
-? 6 | Sudah berapa lama Ani di Tiongkok? | Setengah tahun | Satu tahun | *Satu setengah tahun | Dua tahun lebih
+安妮说：“他来过{guo}四次了，他说第五次要跟我们一起来。” | Ani menjawab, “Dia sudah empat kali ke sini, katanya yang kelima mau bersama kita.”
+? 3 | Apa keinginan Miko waktu kecil? | *Bisa terbang seperti burung | Menjadi guru | Memelihara burung | Tinggal di Tembok Besar
+? 9 | Berapa kali Da Wen sudah ke Tembok Besar? | Dua kali | Tiga kali | *Empat kali | Lima kali
