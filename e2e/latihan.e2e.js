@@ -228,7 +228,10 @@ test('write: a stroke that the phone takes for its Back gesture is let go and th
     if (thumb) await send('touchStart', rest(0));
     await send('touchStart', [...rest(0), [...pts[0], 1]]);
     for (const [k, p] of pts.slice(1, cut ? 3 : undefined).entries()) await send('touchMove', [...rest(k), [...p, 1]]);
-    if (cut) { await send('touchCancel', []); return; }
+    if (cut) { // the phone sends its Back later, when the finger is lifted: the page has heard of the break by then
+      await page.evaluate(() => { window.__broken = false; addEventListener('pointercancel', () => { window.__broken = true; }, { once: true }); });
+      await send('touchCancel', []); await page.waitForFunction(() => window.__broken); return;
+    }
     if (thumb) await send('touchMove', rest(1)); // the writing finger is lifted first
     await send('touchEnd', []);
   };
