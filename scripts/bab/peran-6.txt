@@ -1,0 +1,1064 @@
+# Main peran HSK 6: satu dialog untuk tiap bab, dari kejadian di ceritanya. Format: scripts/peran.py. Semua ditulis sendiri.
+& 安妮 = Ani | p
+& 大文 = Da Wen | l
+& 姑姑 = Bibi | n
+& 太奶奶 = Nenek Buyut | n
+& 奶奶 = Nenek | n
+& 爷爷 = Kakek | k
+& 美子 = Miko | q
+& 周大爷 = Kakek Zhou | k
+& 阿强 = A Qiang | l
+& 乐乐 = Lele | l
+& 舅舅 = Paman | k
+& 小方 = Xiao Fang | l
+& 记者 = Wartawan | q
+& 小美 = Xiaomei | q
+& 阿花 = A Hua | a
+& 林院长 = Dekan Lin | k
+& 王副总裁 = Pak Wang | k
+& 高会计 = Bu Gao | n
+& 工作人员 = Petugas | q
+& 哈山 = Hasan | k
+& 迪拉 = Dila | p
+& 刘军 = Liu Jun | l
+& 李老师 = Bu Li | n
+& 小周 = Xiao Zhou | q
+& 老人 = Kakek tetangga | k
+& 小伙子 = Perancang iklan | l
+& 老教授 = Profesor senior | k
+& 杨老师 = Guru Yang | k
+& 岩温 = Yan Wen | l
+& 老奶奶 = Nenek tua | n
+& 秦老板 = Pak Qin | k
+& 丽娜 = Lina | q
+! 没 | méi | tidak, belum
+! 话 | huà | perkataan
+! 难怪 | nánguài | pantas saja
+! 白菜 | báicài | sawi putih
+! 牛肉 | niúròu | daging sapi
+
+@ hsk6-01 | dapur | Pagi pertama tahun baru. Ani dan Bibi (姑姑) membereskan dapur sambil mengobrol tentang semalam.
+姑姑: 昨天夜里鞭炮声那么大，山山没害怕吧？ | Semalam suara petasan keras sekali, Shanshan tidak takut, kan?
+安妮: 没有，她不但不害怕，还睁大眼睛看着窗外。 | Tidak, bukan hanya tidak takut, dia malah membelalakkan mata melihat ke luar jendela.
+- 没有，她一回到房间就闭上眼睛睡着{zháo}了。
+- 害怕了，她“哇”的一声哭了起来，一直哭到半夜才睡。
+姑姑: 嘿，这孩子胆子真大！对了，昨天包破的那些饺子，最后是谁吃的？ | Wah, anak ini berani sekali! Oh ya, pangsit yang pecah kemarin akhirnya siapa yang makan?
+安妮: 都是我吃的，破了就破了，味道还是一样好。 | Semuanya saya yang makan, pecah ya pecah, rasanya tetap sama enaknya.
+- 都给大文吃了，他说_破了的饺子最_好吃。
+- 都没有吃，昨天包得太多了，现在还放在冰箱里呢。
+姑姑: 没关系，明年我再教你。你给爷爷奶奶拜年的时候，说得真好！ | Tidak apa-apa, tahun depan kuajari lagi. Waktu memberi selamat kepada Kakek dan Nenek, ucapanmu bagus sekali!
+安妮: 谢谢姑姑，那段话我准备了好几天呢。 | Terima kasih, Bibi, ucapan itu saya siapkan berhari-hari.
+- 谢谢姑姑，那段话是大文替我写的。
+- 哪里，我太紧张了，那段话只{zhǐ}说了一半。
+姑姑: 难怪奶奶的眼睛都红了。走，隔壁的老太太来拜年了，咱们去倒{dào}茶。 | Pantas mata Nenek sampai merah. Ayo, ibu tua sebelah datang bertamu, kita tuangkan teh.
+安妮: 好，我先去抱山山，让她也给长辈拜年。 | Baik, saya gendong Shanshan dulu, supaya dia juga memberi selamat kepada orang yang lebih tua.
+- 得了，您先去吧，我收拾完厨房就去睡觉。
+- 好，我来倒{dào}茶，您帮我抱一下山山吧。
+
+@ hsk6-02 | taman | Sebulan setelah Nenek Buyut (太奶奶) pindah ke panti jompo, Ani datang menjenguknya.
+太奶奶: 安妮来了！快坐。这几位都是我的新同伴，我们天天一起打牌。 | Ani datang! Ayo duduk. Ini semua teman baru Nenek, kami main kartu bersama setiap hari.
+安妮: 看您这么高兴，我们就放心了。 | Melihat Nenek segembira ini, kami jadi tenang.
+- 看您这么寂寞，我心里很难受。
+- 您天天打牌，不觉得累吗？
+太奶奶: 你叔叔以前怕别人说他不孝顺，现在他来得最多！ | Pamanmu dulu takut dibilang tidak berbakti, sekarang malah dia yang paling sering datang!
+安妮: 只要您自己愿意住在这儿，我们都支持您。 | Asalkan Nenek sendiri mau tinggal di sini, kami semua mendukung Nenek.
+- 您别怪叔叔，他工作忙，未必能常来看您。
+- 要是您住不习惯，我们马上接您回家。
+太奶奶: 好，好。刘军和小雨呢？订婚以后，他们还好吗？ | Bagus. Bagaimana Liu Jun dan Xiaoyu? Setelah bertunangan, mereka baik-baik saja?
+安妮: 刘军回南方了，可是他们俩每天都打视频电话。 | Liu Jun sudah kembali ke selatan, tetapi mereka bertelepon video setiap hari.
+- 刘军又请了假{jià}，下个星期要带小雨来看您。
+- 小雨也去南方了，他们打算明年在那儿买一套房子。
+太奶奶: 那就好，婚姻大事不能着急。山山怎么没来？ | Syukurlah, urusan pernikahan jangan terburu-buru. Kenapa Shanshan tidak ikut?
+安妮: 她在家睡觉，大文陪着她，下个周末我们一起来。 | Dia sedang tidur di rumah ditemani Da Wen, akhir pekan depan kami datang bersama.
+- 她跟奶奶去公园了，我一会儿就去接她。
+- 她不想来，说这里的老人太多了，没有人陪她玩。
+
+@ hsk6-03 | rumah+telepon | Beberapa hari kemudian Miko menelepon lagi untuk menanyakan kabar Shanshan.
+美子: 安妮，山山的烧退了吗？我一直很担心。 | Ani, demam Shanshan sudah turun? Aku khawatir terus.
+安妮: 退了，现在又能吃又能玩，你放心吧。 | Sudah, sekarang dia sudah mau makan dan bermain, tenang saja.
+- 还没有，医生说可能是肺炎，要住院。
+- 退了，可是她还在吐{tù}，什么都不想吃。
+美子: 太好了！听说大文抱着她坐了一夜，他没事吧？ | Syukurlah! Kabarnya Da Wen duduk semalaman menggendongnya, dia tidak apa-apa?
+安妮: 他的脖子疼得动不了，后来爷爷给他按摩了。 | Lehernya sakit sampai tidak bisa digerakkan, lalu Kakek memijatnya.
+- 他也被传染了，嗓子发炎，今天早上连话都说不出来。
+- 他没事，那天夜里是奶奶抱着山山的。
+美子: 当{dāng}爸爸真不容易。我现在每天都恶心，一闻到油味就想吐{tù}。 | Jadi ayah memang tidak mudah. Aku sekarang mual setiap hari, mencium bau minyak saja ingin muntah.
+安妮: 我怀孕的时候也一样，过了三个月就好了。 | Waktu hamil aku juga begitu, lewat tiga bulan sudah membaik.
+- 我怀孕的时候不恶心，就是特别想睡觉。
+- 你最好早一点儿去医院看看，可能是病毒感染。
+美子: 那我再忍一个月。这个星期六你有空{kòng}吗？ | Kalau begitu aku tahan sebulan lagi. Sabtu ini kamu ada waktu?
+安妮: 星期六我要去上急救课，星期天去看你，好不好？ | Sabtu aku ikut kursus pertolongan pertama, hari Minggu aku menjengukmu, ya?
+- 星期六我有空{kòng}，你来我家，我给你做好吃的。
+- 星期六山山要去医院，你能陪我们一起去吗？
+
+@ hsk6-04 | rumahsakit | Seminggu kemudian Ani kembali menjenguk Kakek Zhou (周大爷), penyetel piano yang tunanetra itu.
+周大爷: 是安妮吧？你一进门，我就听出来了。 | Ini Ani, ya? Begitu kamu masuk, Kakek langsung mengenali suaramu.
+安妮: 您的耳朵真灵！今天腿还疼得厉害吗？ | Telinga Kakek tajam sekali! Hari ini kakinya masih sakit sekali?
+- 您的视力真好！您是怎么认出我来的？
+- 您听错了，我是新来的护士，来给您打针。
+周大爷: 好多了。医生说我生命力强，过{guò}几个月就能康复了。 | Sudah jauh lebih baik. Kata dokter daya hidupku kuat, beberapa bulan lagi sudah pulih.
+安妮: 太好了！那天骑电动车的小伙子来看过您吗？ | Bagus sekali! Pemuda yang naik motor listrik waktu itu pernah menjenguk Kakek?
+- 太好了！到时候我来接您出院，好不好？
+- 那也要小心，以后千万别再一个人过{guò}马路了。
+周大爷: 来了好几次，每次都说对不起。他整天在路上跑，也不容易。 | Sudah beberapa kali, setiap kali minta maaf. Dia seharian di jalan, hidupnya juga tidak mudah.
+安妮: 是啊，他自己的手臂也受了伤，还一直担心您。 | Iya, lengannya sendiri juga terluka, tetapi dia terus mengkhawatirkan Kakek.
+- 是啊，不料他昨天又撞了一个人。
+- 他应该说对不起，那天他撞了您以后马上就跑了。
+周大爷: 他还年轻，我不怪他。姑娘，你急救学了很久吧？ | Dia masih muda, Kakek tidak menyalahkannya. Nak, kamu sudah lama belajar pertolongan pertama, ya?
+安妮: 才学了几个星期，那天我紧张得手都在发抖。 | Baru beberapa minggu, hari itu saya gugup sampai tangan gemetar.
+- 学了好几年，所以那天我一点儿也不紧张。
+- 我没有学过，那天是医生在电话里教我的。
+
+@ hsk6-05 | rumah | Beberapa hari setelah Kakek pulang dari rumah sakit, pagi ini dia sibuk mencari sesuatu di ruang tamu.
+爷爷: 安妮啊，你看见我钓鱼的东西了吗？奶奶不知道给我藏哪儿了。 | Ani, kamu melihat alat pancingku? Entah di mana Nenek menyembunyikannya.
+安妮: 爸爸，医生说了，这么热的天您不能去钓鱼。 | Ayah, kata dokter, Ayah tidak boleh pergi memancing di cuaca sepanas ini.
+- 爸爸，我也没看见，您去问问大文吧。
+- 爸爸，今天外边不太热，我陪您一起去钓鱼吧。
+爷爷: 我那天就是有点儿晕{yūn}，又不是什么大病。 | Waktu itu Ayah cuma agak pusing, bukan penyakit berat.
+安妮: 您血压那么高{gāo}，心脏也不太好，怎么不是大病？ | Tekanan darah Ayah setinggi itu, jantung juga kurang baik, bagaimana bukan penyakit berat?
+- 您可能是没吃早饭才会晕{yūn}，先坐下吃一点儿东西吧。
+- 那太好了，血压和心脏都正常，我就放心了。
+爷爷: 好_好_好，不去就不去。那我今天干{gàn}什么呢？ | Baiklah, tidak pergi ya tidak pergi. Lalu hari ini Ayah melakukan apa?
+安妮: 现在外边还凉快，您跟大文去公园散步吧。 | Sekarang di luar masih sejuk, Ayah berjalan-jalan saja ke taman dengan Da Wen.
+- 外边太热了，您就在家里看看电视吧。
+- 您去社区医院打一针，顺便量{liáng}一下血压。
+爷爷: 他能起得来？我才不信呢！ | Memangnya dia bisa bangun? Ayah tidak percaya!
+安妮: 他说了，从今天开始，每天陪您走半个小时。 | Dia sudah bilang, mulai hari ini dia menemani Ayah berjalan setengah jam setiap hari.
+- 您说得对，他从来没有早起过{guo}，您自己去吧。
+- 他昨天加班到半夜，今天让他多睡一会儿吧。
+
+@ hsk6-06 | dapur | Sore sebelum Tuan Hasan (哈山先生) datang makan malam di rumah, Ani membantu Nenek memasak.
+奶奶: 安妮，外国客人到底爱吃什么？我心里真没有把握。 | Ani, tamu asing itu sebenarnya suka makan apa? Ibu benar-benar tidak yakin.
+安妮: 妈妈，您别担心，他们最想尝的就是家常菜。 | Ibu jangan khawatir, yang paling ingin mereka cicipi justru masakan rumahan.
+- 妈妈，您别忙了，我们带他们去饭店吃吧。
+- 妈妈，他们昨天吃得太多，今天可能没有胃口。
+奶奶: 那我包饺子吧，猪肉白菜的，行吗？ | Kalau begitu Ibu buat pangsit, isi babi dan sawi putih, boleh?
+安妮: 哈山先生不吃猪肉，咱们包牛肉的吧。 | Tuan Hasan tidak makan babi, kita buat yang isi daging sapi saja.
+- 白菜已经用完了，咱们包猪肉大葱的吧。
+- 行，猪肉的最香，咱们多包一点儿。
+奶奶: 哎呀，差点儿忘了！那红烧鸡块里能放一点儿酒吗？ | Aduh, hampir lupa! Kalau begitu, ayam kecapnya boleh diberi sedikit arak?
+安妮: 也不行，他们有人不喝酒，菜里就别放了。 | Tidak boleh juga, di antara mereka ada yang tidak minum alkohol, jadi jangan dimasukkan ke masakan.
+- 可以，放一点儿酒，气味会更香。
+- 不行，爸爸血压高{gāo}，医生说他一口酒也不能喝。
+奶奶: 知道了，那就只{zhǐ}放酱油。你去看看，米饭好了没有？ | Baik, kalau begitu pakai kecap asin saja. Coba lihat, nasinya sudah matang belum?
+安妮: 我刚看过，电饭锅里的饭还要十分钟。 | Baru saja saya lihat, nasi di penanak masih perlu sepuluh menit.
+- 我刚看过，饭煮得太烂了，要重新煮。
+- 早就好了，我已经给大家盛好放在桌子上了。
+
+@ hsk6-07 | hutong | Di halaman rumah tua, Bibi (姑姑) memilah barang. Ani membantunya memutuskan mana yang disimpan.
+姑姑: 安妮，这把旧铁壶还留着吗？我看扔了算了。 | Ani, teko besi tua ini masih mau disimpan? Kupikir dibuang saja.
+安妮: 别扔，听说大文的爷爷以前每天都用它泡茶。 | Jangan dibuang, katanya dulu kakek Da Wen menyeduh teh dengan teko itu setiap hari.
+- 扔了吧，上面全是灰尘，以后谁也不会再用它了。
+- 别扔，这把壶是大文上个月才买的。
+姑姑: 也是，有纪念意义。那这盒火柴呢？ | Benar juga, ada kenangannya. Kalau korek api ini?
+安妮: 盒子上印有“一九八五年”，还能用呢，留着吧。 | Di kotaknya tercetak “tahun 1985”, dan masih bisa dipakai lho, simpan saja.
+- 里面一根火柴也没有了，可以扔了。
+- 现在家家户户都用天然气，留着没有用。
+姑姑: 真是宝贝！你看，这件棉背心是太奶奶亲手做的。 | Benar-benar harta karun! Lihat, rompi katun ini buatan tangan Nenek Buyut sendiri.
+安妮: 爸爸说他上中学的时候，每年冬天都穿着它。 | Kata Ayah, waktu sekolah menengah dia memakainya setiap musim dingin.
+- 真漂亮！不过现在穿有点儿热。
+- 太旧了，明天我们去商场给太奶奶买一件新的吧。
+姑姑: 是啊，日子过{guò}得真快。今天清理得差不多了，剩下的明天再说。 | Iya, waktu cepat sekali berlalu. Hari ini sudah hampir beres, sisanya besok saja.
+安妮: 您休息一会儿，我去把仓库的开关和窗户关好。 | Bibi istirahat sebentar, saya matikan sakelar gudang dan tutup jendelanya.
+- 那我先回家做饭，晚上您带大家来吃吧。
+- 明天我要上班，没有空{kòng}，剩下的请叔叔来清理吧。
+
+@ hsk6-08 | rumah | Pagi pertama di rumah baru. Nenek datang membawa sepanci bubur hangat.
+奶奶: 昨天晚上睡得怎么样？新房子冷不冷？ | Tidurnya bagaimana semalam? Rumah barunya dingin tidak?
+安妮: 不冷，暖气很热，就是床还没有装好，睡在地上。 | Tidak, pemanasnya hangat, hanya saja tempat tidurnya belum terpasang, jadi tidur di lantai.
+- 不冷，可是走廊的灯太亮，我一夜没有睡好。
+- 有点儿冷，暖气坏了，我们是穿着羽绒服睡觉的。
+奶奶: 不冷就好。你的头发怎么是湿的？别感冒了！ | Syukurlah kalau tidak dingin. Kenapa rambutmu basah? Jangan sampai masuk angin!
+安妮: 我洗头的时候没有热水，原来热水器没有插电。 | Waktu saya keramas tidak ada air hangat, ternyata pemanas airnya belum dicolokkan.
+- 我刚从外边回来，雪下得真大，路上一个人也没有。
+- 没关系，我习惯了，每天早上都用冷水洗头。
+奶奶: 哈哈，你们俩啊！这次搬家花了不少钱吧？ | Haha, kalian berdua ini! Pindahan kali ini habis banyak uang, ya?
+安妮: 没花多少，我们租了一辆小货车，请朋友帮忙。 | Tidak banyak, kami menyewa truk kecil dan meminta bantuan teman.
+- 花了不少，我们找的那家搬家公司要的价钱太高{gāo}了。
+- 没花多少，搬家公司的老板是大文的同学。
+奶奶: 自己动手，又省钱又热闹。我走过来才十分钟，以后可方便了！ | Dikerjakan sendiri memang hemat dan ramai. Ibu berjalan ke sini cuma sepuluh menit, nanti jadi praktis!
+安妮: 太好了，您再也不用天天挤地铁了。 | Bagus sekali, Ibu tidak perlu lagi berdesakan di kereta bawah tanah setiap hari.
+- 太好了，您可以每天坐地铁过来了。
+- 那不行，您每天走来走去，太辛苦了。
+
+@ hsk6-09 | makan@malam | Pesanan itu akhirnya beres. Da Wen (peran Anda) mentraktir A Qiang makan malam untuk berterima kasih.
+阿强: 怎么样？哈山先生回信了吗？ | Bagaimana? Tuan Hasan sudah membalas?
+大文: 回了，他同意先用海南的豆子，期限也延长了。 | Sudah, dia setuju memakai biji kopi Hainan dulu, tenggatnya juga diperpanjang.
+- 回了，他说过{guò}了期限，就要按合同赔钱。
+- 还没有，截至今天中午，我一封邮件也没收到。
+阿强: 那就好！你近来瘦了不少，是不是天天加班？ | Syukurlah! Belakangan ini kamu jadi jauh lebih kurus, lembur setiap hari, ya?
+大文: 别提了，我常常凌晨才睡，早上六点又要起床。 | Jangan ditanya, aku sering baru tidur dini hari, lalu jam enam pagi harus bangun lagi.
+- 没有，公司的事都交给别人了，我天天在家休息。
+- 不是，我最近每天早上都跟爸爸去跑步。
+阿强: 钱是挣不完的。你女儿会叫爸爸了吗？ | Uang tidak akan ada habisnya dicari. Putrimu sudah bisa memanggil ayah?
+大文: 会了，可是她第一次叫的时候，我不在家。 | Sudah, tetapi waktu dia memanggil untuk pertama kali, aku tidak di rumah.
+- 会了，她第一次叫的时候，我高兴得跳了起来。
+- 还不会，她奶奶说她说话比别的孩子晚。
+阿强: 我当初也是这样，后来想补也补不回来了。 | Dulu aku juga begitu, belakangan ingin menebusnya pun sudah tidak bisa.
+大文: 所以我设置了提醒，晚上七点以后不看工作消息。 | Karena itu kupasang pengingat, setelah jam tujuh malam aku tidak melihat pesan pekerjaan.
+- 所以我打算过{guò}几年再要第二个孩子。
+- 所以年终一忙完，我就要换一个新手机。
+阿强: 好主意！那这顿饭咱们也不谈工作，只{zhǐ}喝酒。 | Ide bagus! Kalau begitu makan malam ini kita juga tidak bicara pekerjaan, minum saja.
+大文: 行，不过少喝一点儿，我得{děi}早一点儿回去陪女儿。 | Boleh, tetapi minumnya sedikit saja, aku harus pulang lebih awal menemani putriku.
+- 行，今天咱们喝到天亮，谁也别想先走。
+- 不行，我一会儿还{hái}要回公司改合同，下次再喝吧。
+
+@ hsk6-10 | taman | Pesta hampir usai. Ani duduk di samping Lele (乐乐), 14 tahun, yang sedang memutar ulang rekamannya.
+乐乐: 我录了半个钟头，你看，太奶奶讲得多高兴。 | Aku merekam setengah jam. Lihat, Nenek Buyut bercerita dengan gembira sekali.
+安妮: 录得真清楚！这些视频你打算怎么用？ | Rekamannya jelas sekali! Video-video ini mau kamu pakai untuk apa?
+- 录得真清楚！你能不能现在就发给我？
+- 声音太小了，请太奶奶再讲一遍吧。
+乐乐: 先交作业，日后再剪成一个小电影，送给家里每个人。 | Untuk tugas sekolah dulu, nanti kusunting jadi film pendek untuk semua anggota keluarga.
+安妮: 这个主意真好，山山长大了也能看到。 | Ide ini bagus sekali, Shanshan juga bisa menontonnya kalau sudah besar.
+- 主意是好，可是你的作业什么时候交？
+- 太奶奶要是知道了，一定会不高兴的。
+乐乐: 其实我今天本来不想来，前几天刚跟我妈妈吵了架。 | Sebenarnya hari ini aku tidak mau datang, beberapa hari lalu aku bertengkar dengan Mama.
+安妮: 你刚才跟她说的那句话，让她眼睛都红了。 | Kalimat yang barusan kamu ucapkan kepadanya sampai membuat matanya merah.
+- 我看见了，你们俩刚才还{hái}在角落里大声吵架呢。
+- 难怪她今天没来，原来是在生你的气。
+乐乐: 太奶奶说得对，吵架也好，生气也好，都要记得回头。 | Nenek Buyut benar, bertengkar ataupun marah, tetap harus ingat untuk berbaikan.
+安妮: 听你这么说，我觉得你一下子长大了。 | Mendengarmu berkata begitu, aku merasa kamu tiba-tiba sudah dewasa.
+- 听你这么说，你妈妈会伤心的。
+- 谁家不吵架？别想那么多，过{guò}两天就忘了。
+
+@ hsk6-11 | gunung | Hari terakhir di desa. Sambil berjalan di lereng, Paman (舅舅) menanyakan kesan Ani.
+舅舅: 安妮，这次来，你觉得我们村变化大不大？ | Ani, kali ini kamu datang, menurutmu desa kami banyak berubah tidak?
+安妮: 太大了！以前到处是倒{dǎo}下的树，现在整个山坡都是绿色。 | Banyak sekali! Dulu di mana-mana pohon tumbang, sekarang seluruh lerengnya hijau.
+- 不太大，路还是那么窄，大车根本开不进来。
+- 太大了！山坡上的咖啡树都没有了，真可惜。
+舅舅: 都是大家一起干{gàn}出来的。你知道现在有多少户种{zhòng}咖啡吗？ | Semua hasil kerja bersama. Kamu tahu sekarang ada berapa keluarga yang menanam kopi?
+安妮: 您说过{guo}，一百二十户人家里有七成，我没有记错吧？ | Paman pernah bilang, tujuh puluh persen dari 120 keluarga, saya tidak salah ingat, kan?
+- 您说过{guo}，一百二十户里才占三成，太少了。
+- 我没有数{shǔ}过{guo}，不过树上的果子成千上万。
+舅舅: 没错！昨天你教孩子们说外语，他们今天还在喊呢。 | Betul! Kemarin kamu mengajari anak-anak bahasa asing, hari ini mereka masih meneriakkannya.
+安妮: 他们学得真快，以后放假我想带学生来上课。 | Mereka cepat sekali belajar. Nanti kalau libur saya ingin membawa mahasiswa mengajar di sini.
+- 他们学得真快，我想带几个孩子去北京上学。
+- 他们太吵了，昨天晚上我一直没有睡着{zháo}。
+舅舅: 那太好了！村里只{zhǐ}有两个老师，音乐和外语都没有人教。 | Bagus sekali! Di desa hanya ada dua guru, musik dan bahasa asing tidak ada yang mengajar.
+安妮: 那我一回北京，就去跟学校商量这件事。 | Kalau begitu, begitu sampai di Beijing saya langsung membicarakannya dengan kampus.
+- 那我们明天早上就开始上课，您看行不行？
+- 那就让大文留下来，教孩子们唱歌吧。
+
+@ hsk6-12 | kampus | Daftar nama sudah diumumkan. Xiao Fang (小方), salah satu mahasiswa yang terpilih, datang menemui Ani.
+小方: 老师，我看到名单了！才七个名额，谢谢您选了我！ | Bu, saya sudah melihat daftarnya! Tempatnya cuma tujuh, terima kasih telah memilih saya!
+安妮: 你那节课上得特别好，连评委都笑了。 | Kelasmu waktu itu bagus sekali, juri pun sampai tertawa.
+- 你那节课讲得太难了，小学生听不懂。
+- 你别客气，名单上的人都是院长选的。
+小方: 其实我当时很紧张，怕大家觉得数{shǔ}豆子太简单了。 | Sebenarnya waktu itu saya gugup, takut semua orang menganggap menghitung kacang terlalu mudah.
+安妮: 简单才好，孩子们一边玩，一边就学到了。 | Justru bagus kalau sederhana, anak-anak bermain sekaligus belajar.
+- 是简单了一点儿，下次你准备难一点儿的吧。
+- 一点儿也不简单，我到现在也没有数{shǔ}清楚。
+小方: 我小时候学校里没有书，我就是一粒一粒数{shǔ}着豆子学_会算数的。 | Waktu saya kecil di sekolah tidak ada buku, saya belajar berhitung dengan menghitung kacang satu per satu.
+安妮: 所以我相信，你最明白那些孩子需要什么。 | Karena itu saya yakin, kamulah yang paling paham apa yang dibutuhkan anak-anak itu.
+- 现在的孩子不一样了，他们什么书都有。
+- 所以这次我们一本书也不带，只{zhǐ}带一盘豆子去。
+小方: 老师，我们什么时候出发？文具要自己买吗？ | Bu, kapan kita berangkat? Alat tulisnya harus beli sendiri?
+安妮: 一放暑假就出发，文具我来买，你先准备数学课吧。 | Begitu libur musim panas dimulai. Alat tulis biar saya yang beli, kamu siapkan dulu pelajaran matematikanya.
+- 还没有决定，还差两万块，我正在发愁呢。
+- 明天一早就出发，你今天晚上收拾好行李。
+
+@ hsk6-13 | museum | Da Wen (peran Anda) baru turun dari panggung pameran kopi. Seorang wartawan ingin mewawancarainya.
+记者: 您讲得真好！你们是第一次来参加博览会吗？ | Pidato Anda bagus sekali! Apakah ini pertama kalinya Anda ikut pameran?
+大文: 是第一次，展位小，方位也不好，没有想到_来了这么多人。 | Ya, pertama kali. Stannya kecil, letaknya juga kurang bagus, tidak disangka yang datang sebanyak ini.
+- 不是，我们每年都来，展位就在大厅中央。
+- 是第一次，本来不想来，是朋友非要我来的。
+记者: 照片下面写着“从灾区到家园”，这是什么意思？ | Di bawah fotonya tertulis “dari daerah bencana menjadi rumah”, apa artinya?
+大文: 那个村庄以前是灾区，后来大家把咖啡树重新种{zhòng}了起来。 | Desa itu dulu daerah bencana, lalu semua orang menanam kembali pohon kopinya.
+- 那个村庄风景很美，每年都有很多人去参观。
+- 那是我的老家，我小时候就是在那儿长大的。
+记者: 你们的咖啡跟外来的大品牌比，有什么特色？ | Dibandingkan merek besar dari luar, apa keistimewaan kopi Anda?
+大文: 我们的咖啡长{zhǎng}在海拔一千多米的山上，味道更丰富。 | Kopi kami tumbuh di gunung setinggi seribu meter lebih, rasanya lebih kaya.
+- 我们的咖啡长{zhǎng}在海拔很低的地方，味道很柔和。
+- 我们的咖啡最便宜，都市里的年轻人都买得起。
+记者: 听说有一家大超市想卖你们的咖啡？ | Kabarnya ada supermarket besar yang ingin menjual kopi Anda?
+大文: 对，先在北京和周边的店里试一试。 | Betul, dicoba dulu di toko-toko di Beijing dan sekitarnya.
+- 对，下个月全国两千多家店都能买到。
+- 没有这回事，我们只{zhǐ}在自己的店铺里卖。
+记者: 祝贺你们！明年还来吗？ | Selamat! Tahun depan datang lagi?
+大文: 一定来，而且明年我们要一个在中央的大展位。 | Pasti, dan tahun depan kami mau stan besar di tengah.
+- 不一定，要看明年的场馆在什么地方。
+- 一定来，不过我们还{hái}是要这个小展位，因为便宜嘛。
+
+@ hsk6-14 | gunung@malam | Malam di penginapan kota kecil. Xiaomei (小美), yang seharian mabuk darat, duduk bersama Ani.
+小美: 老师，对不起，今天因为我，大家停了好几次车。 | Bu, maaf, hari ini gara-gara saya semua harus berhenti beberapa kali.
+安妮: 没关系，晕车又不是你的错。现在好一点儿了吗？ | Tidak apa-apa, mabuk darat bukan salahmu. Sekarang sudah lebih baik?
+- 没关系，明天的路况很好，你就不会晕车了。
+- 你应该早一点儿告诉我，司机可以开快一点儿。
+小美: 好多了。您让我闻橘子皮，还真有用！ | Sudah jauh lebih baik. Ibu menyuruh saya mencium kulit jeruk, ternyata memang manjur!
+安妮: 这是我妈妈教我的老办法，不用花钱买药。 | Ini cara lama yang diajarkan ibu saya, tidak perlu keluar uang untuk obat.
+- 这是医生开的药，晕车的人都用它。
+- 这个办法是小方昨天教我的，他也常常晕车。
+小美: 明天怎么走？还要坐客车吗？ | Besok lewat mana? Masih naik bus?
+安妮: 不坐了，明天先坐船过{guò}河，然后走一段山路。 | Tidak, besok kita menyeberangi sungai naik perahu, lalu berjalan di jalan gunung.
+- 还{hái}要坐，明天的路程比今天还{hái}长{cháng}，要坐六个小时。
+- 不坐了，明天村里的人开车来接我们。
+小美: 坐船？船晃得厉害吗？我会不会又吐{tù}？ | Naik perahu? Goyangnya keras tidak? Apa saya akan muntah lagi?
+安妮: 放心，那条河不宽，一会儿就过{guò}去了。 | Tenang, sungainya tidak lebar, sebentar juga sudah sampai seberang.
+- 那可不一定，你明天最好别吃早饭。
+- 放心，新的桥梁已经修好了，不用坐船。
+小美: 那就好。孩子们看到这些书，一定很高兴吧？ | Syukurlah. Anak-anak pasti senang sekali melihat buku-buku ini, ya?
+安妮: 一定的，所以旅途再辛苦，也是值得的。 | Pasti, karena itu selelah apa pun perjalanannya, tetap sepadan.
+- 不一定，他们也许更想要一辆摩托车。
+- 那当然，可惜我们把书忘在机场了。
+
+@ hsk6-15 | kelas | Minggu sore. A Hua (阿花), murid sekolah desa, datang kepada Ani membawa secarik kertas.
+阿花: 老师，今天晚上我要给爸爸妈妈打电话，我有点儿紧张。 | Bu Guru, nanti malam aku mau menelepon Ayah dan Ibu, aku agak gugup.
+安妮: 别紧张，就跟平时跟老师说话一样，慢慢说。 | Jangan gugup, bicara pelan-pelan saja, sama seperti berbicara dengan guru.
+- 别紧张，他们工作那么忙，今天可能不会接电话。
+- 那今天先别打了，等下个星期再打吧。
+阿花: 小美老师帮我写了五个句子，我朗读给您听，好吗？ | Bu Xiaomei membantuku menulis lima kalimat. Kubacakan untuk Ibu, ya?
+安妮: 好啊，大声一点儿，让我听听第一句。 | Boleh, yang keras ya, coba Ibu dengar kalimat pertama.
+- 五个句子太少了，你应该再写十个。
+- 你先自己练习吧，我要去给大家补课。
+阿花: “我今天学_会了一首新歌，我唱给你们听。”我的普通话怎么样？ | “Hari ini aku belajar lagu baru, kunyanyikan untuk Ayah dan Ibu.” Bagaimana bahasa Mandarinku?
+安妮: 说得真清楚！他们听到你唱歌，一定很开心。 | Jelas sekali! Mereka pasti senang mendengarmu bernyanyi.
+- 声音太小了，他们在电话里会听不见的。
+- 说得不错，可是跟父母说话，还是用方言吧。
+阿花: 奶奶说，爸爸妈妈普通话说得不好，在外地吃了很多苦。 | Kata Nenek, bahasa Mandarin Ayah dan Ibu kurang bagus, jadi mereka susah di perantauan.
+安妮: 所以你要好好念书，以后可以给他们补课呢。 | Karena itu belajarlah baik-baik, nanti kamu bisa memberi mereka les.
+- 所以你别去外地，留在奶奶身边最好。
+- 他们说得比你_好得{de}多，你一点儿也不用担心他们。
+
+@ hsk6-16 | kampus | Dekan Lin (林院长) bertemu Ani di kampus dan menanyakan mata kuliah barunya.
+林院长: 安妮老师，你那门选修课现在怎么样了？ | Bu Ani, bagaimana mata kuliah pilihan Anda sekarang?
+安妮: 学生都很用功，难点虽多，却没有一个人放弃。 | Mahasiswanya rajin sekali, walau bagian yang sulit banyak, tidak seorang pun menyerah.
+- 一开始还好，后来难点多了，很多人都放弃了。
+- 还没有开始呢，报名的学生太少，才十几个。
+林院长: 当初有一百二十多个人报名，你是怎么选的？ | Dulu yang mendaftar seratus dua puluh lebih, bagaimana Anda memilihnya?
+安妮: 我请他们书面回答，为什么想学这门语言。 | Saya minta mereka menjawab secara tertulis mengapa ingin belajar bahasa ini.
+- 我让他们考了一次试，选了分数最高{gāo}的四十个人。
+- 谁先报名就招收谁，这样对大家都公平。
+林院长: 好办法。听说你在学会年会上的报告也很受欢迎？ | Cara yang bagus. Kabarnya presentasi Anda di pertemuan tahunan himpunan juga disambut baik?
+安妮: 有一位老教授说，这个研究给了他很重要的启示。 | Ada seorang profesor senior yang bilang, penelitian ini memberinya ilham yang penting.
+- 别提了，我紧张得忘了带稿子，只{zhǐ}讲了五分钟。
+- 有几位专家说，这个研究用的文献太少了。
+林院长: 祝贺你！那本《山里的课堂》什么时候能印出来？ | Selamat! Kapan buku “Kelas di Pegunungan” itu bisa dicetak?
+安妮: 稿子已经修订好了，出版社答应免费印五百本。 | Naskahnya sudah selesai direvisi, penerbit bersedia mencetak lima ratus eksemplar gratis.
+- 出版社说没有钱，所以我们打算自己印。
+- 上个月就印好了，五百本都已经送给山里的学校了。
+
+@ hsk6-17 | kantor | Wakil Direktur Utama Wang (王副总裁) dari grup makanan besar datang menemui Da Wen (peran Anda).
+王副总裁: 你们的咖啡我喝过{guo}，确实不错。公司是哪一年创办的？ | Saya pernah minum kopi Anda, memang enak. Perusahaan ini didirikan tahun berapa?
+大文: 前年一月，是我和我太太一起创立的。 | Januari dua tahun lalu, saya dirikan bersama istri saya.
+- 去年一月，是我和几个同学一起创立的。
+- 前年一月，是村里的人请我来开的。
+王副总裁: 你们的定位很好，可是规模太小了。加入我们集团，我们出钱建工厂。 | Posisi Anda di pasar bagus, tetapi skalanya terlalu kecil. Bergabunglah dengan grup kami, kami yang membiayai pabriknya.
+大文: 那我们跟村子签的五年合同，你们会继续吗？ | Lalu kontrak lima tahun kami dengan desa itu, apakah akan Anda teruskan?
+- 那太好了，新工厂打算建在什么地方？
+- 那我们公司现在的员工，以后工资会不会更高{gāo}？
+王副总裁: 至于这些具体的事务，以后可以再谈。 | Adapun urusan rinci seperti itu, bisa dibicarakan lagi nanti.
+大文: 这件事对我很重要，我得{děi}回去跟我太太商量。 | Hal ini penting bagi saya, saya harus pulang dan membicarakannya dengan istri saya.
+- 您说得对，这些都是小事，我们先签合同吧。
+- 那请您先回去，我不想再谈下去了。
+王副总裁: 当{dāng}然。我们给的价格，你应该满意吧？ | Tentu. Harga yang kami tawarkan seharusnya memuaskan, bukan?
+大文: 比我想象的高{gāo}得多，可是钱不是最重要的。 | Jauh lebih tinggi daripada yang saya bayangkan, tetapi uang bukan yang terpenting.
+- 比我想象的低得多，别的集团给得更高{gāo}。
+- 我很满意，可是我的顾问觉得还可以再高{gāo}一点儿。
+王副总裁: 好，那我等你的消息，不着急。 | Baik, saya tunggu kabar dari Anda, tidak perlu terburu-buru.
+大文: 谢谢您看得起我们，下个星期我一定给您回信。 | Terima kasih telah menghargai kami, minggu depan saya pasti membalas Anda.
+- 谢谢您，不用等了，我们公司不卖。
+- 谢谢您，请跟我来，我带您去看看工厂。
+
+@ hsk6-18 | kantor | Da Wen (peran Anda) mewawancarai Bu Gao (高会计), pelamar untuk lowongan akuntan.
+高会计: 您好，我姓高{gāo}，是来面试会计这个职位的。 | Selamat siang, nama saya Gao, saya datang untuk wawancara posisi akuntan.
+大文: 您好，请坐。您先说说以前的工作经验，好吗？ | Selamat siang, silakan duduk. Ceritakan dulu pengalaman kerja Ibu sebelumnya, ya?
+- 您好，请坐。您为什么想换一个行业呢？
+- 您好，请等一下，我们的人事主管还没有到。
+高会计: 我在一家小工厂做了很多年_会计，后来工厂破产了。 | Saya bertahun-tahun menjadi akuntan di sebuah pabrik kecil, lalu pabriknya bangkrut.
+大文: 真可惜。那您去别的公司面试过{guo}吗？ | Sayang sekali. Lalu apakah Ibu pernah wawancara di perusahaan lain?
+- 真可惜。那家工厂是生产什么的？
+- 没关系，工厂破产了，这不是您的错。
+高会计: 去了很多家，他们都觉得我年纪大了，不愿意要我。 | Sudah ke banyak perusahaan, mereka semua merasa saya sudah tua dan tidak mau menerima saya.
+大文: 对我们来说，经验比年龄重要得多。 | Bagi kami, pengalaman jauh lebih penting daripada usia.
+- 对不起，我们也想找一个年轻一点儿的人。
+- 您别难过，我可以介绍您去朋友的公司。
+高会计: 听您这么说，我真高兴。以前公司的钱是谁管的？ | Senang sekali mendengar Anda berkata begitu. Selama ini siapa yang mengurus uang perusahaan?
+大文: 一直是我自己管，常常算错，所以很需要一位会计。 | Selalu saya sendiri, dan sering salah hitung, jadi kami sangat membutuhkan seorang akuntan.
+- 是我的助理管的，她做得很仔细，从来没有算错。
+- 以前是请别的公司帮忙，要花很多钱。
+高会计: 我明白了。那我什么时候能知道结果？ | Saya mengerti. Lalu kapan saya bisa tahu hasilnya?
+大文: 我们按照流程商量一下，三天以内给您打电话。 | Kami akan membicarakannya sesuai prosedur dan menelepon Ibu dalam tiga hari.
+- 不用等了，您已经被录用了，明天就来上班吧。
+- 求职的人太多，您可能要等到春节以后。
+
+@ hsk6-19 | kantor | Di bank, Ani membuka rekening untuk Shanshan yang baru berusia dua tahun. Petugas (工作人员) melayaninya.
+工作人员: 您好，请问您今天想办什么？ | Selamat siang, ada yang bisa saya bantu hari ini?
+安妮: 我想给我女儿开一个储蓄账户。 | Saya ingin membuka rekening tabungan untuk putri saya.
+- 我想把房子的贷款提前还完。
+- 我想给我在印尼的爸爸妈妈汇一笔钱。
+工作人员: 好的，第一次打算存多少钱？ | Baik, untuk pertama kali ingin menabung berapa?
+安妮: 就存这些压岁钱，是爷爷奶奶过{guò}年给她的。 | Cukup uang angpau ini, pemberian Kakek dan Nenek waktu Tahun Baru.
+- 先不存钱，我只{zhǐ}是来问一问。
+- 存一万块，这是我这个月的薪水。
+工作人员: 我们还有几种{zhǒng}金融产品，收益比储蓄高{gāo}得多，您要看看吗？ | Kami juga punya beberapa produk keuangan yang hasilnya jauh lebih tinggi daripada tabungan. Ingin melihatnya?
+安妮: 谢谢，还是储蓄吧，收益低一点儿，可是让人放心。 | Terima kasih, tabungan saja, hasilnya lebih rendah tetapi menenangkan.
+- 好啊，哪一种{zhǒng}收益最高{gāo}？请您介绍一下。
+- 不用了，我们打算拿这些钱去买股票。
+工作人员: 没问题。这么小就有自己的账户，真好！ | Tidak masalah. Sekecil ini sudah punya rekening sendiri, bagus sekali!
+安妮: 她奶奶常说，储蓄就是一家人的安全感。 | Neneknya sering bilang, tabungan adalah rasa aman bagi sekeluarga.
+- 她爷爷常说，有钱就应该马上花掉。
+- 其实这件事她还{hái}不知道，您千万别告诉她。
+工作人员: 奶奶说得真对。请您在这儿写上名字。 | Benar sekali kata neneknya. Silakan tulis nama Anda di sini.
+安妮: 好的。以后每个月能从我的薪水里自动存一点儿吗？ | Baik. Selanjutnya bisakah setiap bulan sebagian gaji saya ditabungkan secara otomatis?
+- 好的。以后我随时都可以把钱取出来吗？
+- 好的。写我女儿的名字，还是写我的名字？
+
+@ hsk6-20 | toko | Hasan (哈山), rekan bisnis dari Jakarta, mencari oleh-oleh di Beijing. Ani menemaninya.
+哈山: 安妮，我想给我太太买一件衣服，这里贵不贵？ | Ani, aku mau membelikan istriku baju, di sini mahal tidak?
+安妮: 这里很实惠，外国游客买东西还可以退税。 | Di sini harganya terjangkau, turis asing juga bisa meminta pengembalian pajak.
+- 这里太贵了，还是去机场的免税店买吧。
+- 这里只{zhǐ}卖孩子的衣服，我们去别的店看看吧。
+哈山: 太好了！这件真漂亮，是今年的新款吗？ | Bagus sekali! Yang ini cantik, model baru tahun ini?
+安妮: 是，这个款式今年最热门，很多人都在买。 | Ya, model ini paling populer tahun ini, banyak yang membelinya.
+- 不是，这是去年的款式，所以才这么便宜。
+- 是，可是没有现货，要等一个星期才_能拿到。
+哈山: 那就买这件！哎呀，我的现金不够了。 | Kalau begitu beli yang ini! Aduh, uang tunaiku tidak cukup.
+安妮: 没关系，我先用手机帮你付，回头你再给我。 | Tidak apa-apa, kubayarkan dulu lewat ponsel, nanti kamu ganti.
+- 没关系，旁边就有银行，你去取一点儿吧。
+- 那就别买了，明年让你太太自己来北京买吧。
+哈山: 谢谢！在北京，是不是已经没有人用现金了？ | Terima kasih! Di Beijing sudah tidak ada yang memakai uang tunai, ya?
+安妮: 越来越少了，不过山山的奶奶给压岁钱，还是用新纸币。 | Makin sedikit, tetapi nenek Shanshan masih memakai uang kertas baru untuk angpau.
+- 哪儿啊，大家买早饭的时候都用现金。
+- 是啊，连山山的奶奶给压岁钱，也用手机了。
+哈山: 跟我妈妈一样！今天晚上我请你们一家人吃饭吧。 | Sama seperti ibuku! Malam ini biar aku yang mentraktir kalian sekeluarga makan.
+安妮: 你是客人，应该我们请你，大文已经订好饭店了。 | Kamu tamu, seharusnya kami yang mentraktir. Da Wen sudah memesan restoran.
+- 好啊，那我们去最贵的那家饭店吧。
+- 今天晚上不行，大文要去给顾客道歉。
+
+@ hsk6-21 | desa | Sehari setelah hujan besar. Paman (舅舅) mengajak Ani melihat kebun kopi.
+舅舅: 你看这些花，一场雨下来，掉了不少。 | Lihat bunga-bunga ini, sekali hujan, yang gugur tidak sedikit.
+安妮: 不过树上还剩很多，今年还能丰收吗？ | Tetapi di pohon masih banyak yang tersisa, tahun ini masih bisa panen besar?
+- 花都掉光了，明年还要重新播种{zhǒng}吗？
+- 这些花真漂亮，我能带几朵回北京吗？
+舅舅: 不好说。不过干{gān}了几个月，终于等到雨了。 | Sulit dipastikan. Tetapi setelah kering berbulan-bulan, akhirnya hujan datang juga.
+安妮: 昨天晚上您在雨里笑得像个孩子一样。 | Semalam Paman tertawa di tengah hujan seperti anak kecil.
+- 昨天晚上您怎么一直没有出来看雨？
+- 您昨天说得对，旱灾比洪水还{hái}要可怕得{de}多。
+舅舅: 高兴嘛！就是沟边那两户人家的墙被水冲坏了。 | Namanya juga senang! Hanya saja tembok dua rumah di tepi parit itu rusak diterjang air.
+安妮: 大文一早就去帮忙修墙了，还好没有人受伤。 | Da Wen dari pagi sudah pergi membantu memperbaiki tembok. Untung tidak ada yang terluka.
+- 大文说，那两户人家打算搬到山顶上去。
+- 听说有两个人受伤了，现在已经送到医院了吗？
+舅舅: 这样的天气，我种{zhòng}了三十年地，还是第一次见。 | Cuaca seperti ini, tiga puluh tahun bertani, baru kali ini Paman lihat.
+安妮: 印尼也一样，海面越来越高{gāo}，有的地方常被海水淹。 | Indonesia juga sama, permukaan laut makin tinggi, ada tempat yang sering terendam air laut.
+- 印尼不一样，那里的天气几十年都没有变过{guo}。
+- 印尼也一样，雨季越来越短，海岸边也很干燥。
+舅舅: 唉，我们能做一点儿就做一点儿吧。走，去看看叶子上有没有虫。 | Hah, kita lakukan saja apa yang bisa. Ayo, kita lihat apakah ada hama di daunnya.
+安妮: 好，您教教我，我也想学学怎么种{zhòng}地。 | Baik, ajari saya ya, Paman. Saya juga ingin belajar bertani.
+- 您先去吧，我怕虫子，在这儿等您。
+- 好，看完以后，我们就去田边找青蛙吧。
+
+@ hsk6-22 | gunung@hujan | Hujan turun tiba-tiba. Ani dan Kakek berteduh di pondok kecil di tepi jalan setapak.
+爷爷: 哎呀，早上还那么晴朗，怎么说下就下了？ | Aduh, tadi pagi masih secerah itu, kok tiba-tiba hujan begini?
+安妮: 爸爸，您的衣服都湿了，冷不冷？ | Ayah, baju Ayah basah semua, dingin tidak?
+- 爸爸，您带的那把伞放在哪儿了？
+- 爸爸，都怪您，非要今天来爬山。
+爷爷: 不冷！我第一次跟你妈妈来这儿，也淋了一场大雨。 | Tidak! Pertama kali Ayah ke sini dengan ibumu, kami juga kehujanan deras.
+安妮: 真的？那天你们带伞了吗？ | Benarkah? Hari itu Ayah dan Ibu membawa payung?
+- 真的？你们那次爬到山顶了吗？
+- 我知道，妈妈说那天的雪特别大。
+爷爷: 只{zhǐ}有一把，两个人都湿了一半。你妈妈气得三天没跟我说话。 | Hanya satu, kami berdua basah separuh. Ibumu marah sampai tiga hari tidak bicara dengan Ayah.
+安妮: 可是第二年春天，她又跟您来看花了，对吧？ | Tetapi musim semi berikutnya Ibu datang lagi dengan Ayah untuk melihat bunga, kan?
+- 所以从那以后，她再也不跟您爬山了。
+- 要是我，我就至少一个月不跟您说一句话。
+爷爷: 对！你看，现在绿化多好，那时候一刮风就是满天沙子。 | Betul! Lihat, sekarang sudah sehijau ini. Dulu begitu angin bertiup, langit penuh pasir.
+安妮: 你们那一代人真了不起，种{zhòng}了这么多树。 | Generasi Ayah sungguh hebat, menanam pohon sebanyak ini.
+- 真可惜，后来这些树又都没有了。
+- 难怪您小时候一放假就喜欢来这儿玩。
+爷爷: 嘿，雨停了！走，慢一点儿，路上全是泥。 | Nah, hujannya berhenti! Ayo, pelan-pelan, jalannya penuh lumpur.
+安妮: 您走在前面吧，我扶着您，大文背着山山。 | Ayah jalan di depan, saya yang memegangi Ayah, Da Wen menggendong Shanshan.
+- 您先下去吧，我们还想在山上玩一会儿。
+- 路太滑了，我们等天黑了再下山吧。
+
+@ hsk6-23 | rumah+telepon | Seminggu setelah topan lewat, Liu Jun (刘军), sepupu Da Wen, menelepon. Ani yang mengangkat.
+刘军: 喂，安妮吗？我是刘军。我妈妈在你们那儿吗？ | Halo, Ani? Ini Liu Jun. Mamaku ada di tempat kalian?
+安妮: 她刚出去，一会儿就回来。你最近怎么样？ | Dia baru saja keluar, sebentar lagi kembali. Kamu apa kabar?
+- 她在睡觉呢，你晚上再打来吧。
+- 她不在，她一早就去养老院看太奶奶了。
+刘军: 挺好的，就是有点儿累。水退了，路上还{hái}全是污水。 | Baik, cuma agak lelah. Airnya sudah surut, tetapi jalan masih penuh air kotor.
+安妮: 受了灾的人现在住在哪儿？有东西吃吗？ | Orang-orang yang terkena bencana sekarang tinggal di mana? Ada makanan?
+- 那个水库呢？水面现在还是那么高{gāo}吗？
+- 台风还会再来吗？部队什么时候能休息？
+刘军: 都住在学校里，吃的喝的都够。山山呢？ | Semua tinggal di sekolah, makanan dan minuman cukup. Shanshan bagaimana?
+安妮: 她每天都问那只{zhī}乌龟，也想自己养一只{zhī}呢。 | Setiap hari dia menanyakan kura-kura itu, dia juga ingin memelihara satu sendiri.
+- 她一听见打雷就哭，晚上不敢一个人睡。
+- 她每天都跟爷爷一起在楼顶上浇水、种{zhòng}辣椒。
+刘军: 哈哈！乌龟和老爷爷都很好。小雨没有生我的气吧？ | Haha! Kura-kura dan kakek itu baik-baik saja. Xiaoyu tidak marah kepadaku, kan?
+安妮: 没有，她就是担心你，有空{kòng}多给她打电话。 | Tidak, dia hanya mengkhawatirkanmu. Kalau sempat, seringlah meneleponnya.
+- 生气了，她说再也不想跟你说话了。
+- 没有，她已经买好了火车票，明天就去看你。
+刘军: 我知道了。等这边忙完，我就请假{jià}回去。 | Aku mengerti. Kalau di sini sudah beres, aku minta cuti dan pulang.
+安妮: 好，注意安全，我们等你回来吃饭。 | Baik, hati-hati, kami menunggumu pulang untuk makan bersama.
+- 好，回来的时候别忘了带一只{zhī}乌龟。
+- 不用请假{jià}了，我们下个月去看你。
+
+@ hsk6-24 | rumah@malam | Selesai makan malam, Ani dan Dila (迪拉), mahasiswa pertukaran dari Indonesia, mengobrol di ruang tamu.
+迪拉: 老师，我好久没有这么开心了，谢谢您请我来。 | Bu, sudah lama saya tidak segembira ini, terima kasih sudah mengundang saya.
+安妮: 不客气，以后周末有空{kòng}，随时都可以来。 | Sama-sama, nanti kalau akhir pekan ada waktu, datang saja kapan pun.
+- 不客气，下个周末你请我们吃饭吧。
+- 你应该感谢大文，我只{zhǐ}是去市场买了菜。
+迪拉: 其实我每天都很焦虑，上课只{zhǐ}能听懂一半。 | Sebenarnya setiap hari saya cemas, di kelas saya hanya mengerti separuhnya.
+安妮: 我刚来的时候也一样，慢慢就好了，别太悲观。 | Waktu baru datang saya juga begitu, lama-lama akan membaik, jangan terlalu pesimis.
+- 那你应该换一个简单一点儿的专业。
+- 能听懂一半已经很好了，以后不用再这么努力了。
+迪拉: 您那时候也想过{guo}家吗？ | Waktu itu Ibu juga rindu rumah?
+安妮: 想得睡不着{zháo}，甚至想过{guo}放弃，后来老师帮了我。 | Rindu sampai tidak bisa tidur, bahkan pernah ingin menyerah. Lalu dosen saya menolong saya.
+- 不太想，因为我爸爸妈妈每个月都来看我。
+- 刚开始不想，工作以后才觉得很孤独。
+迪拉: 我不敢告诉妈妈，每次都说“挺好的”。 | Saya tidak berani memberi tahu Mama, setiap kali hanya bilang “baik-baik saja”.
+安妮: 妈妈一定听得出来，有难过的事就跟她说吧。 | Mama pasti bisa merasakannya, kalau ada yang membuatmu sedih, ceritakan saja kepadanya.
+- 你做得对，这种{zhǒng}事千万别让她知道。
+- 那你以后就少给她打电话，专心准备下个月的考试。
+迪拉: 好，我今天晚上就给她打电话。 | Baik, malam ini juga saya telepon Mama.
+安妮: 对了，我有个学生叫小美，性格很活跃，介绍给你当{dāng}语伴吧。 | Oh ya, saya punya mahasiswa bernama Xiaomei, orangnya ceria. Saya kenalkan sebagai teman belajar bahasamu, ya.
+- 太晚了，你今天别回去了，就在我们家睡吧。
+- 替我问她好，告诉她，你明年就回雅加达了。
+
+@ hsk6-25 | dapur | Hari ulang tahun Shanshan. Nenek (奶奶) dan ibu Ani membungkus pangsit, Ani menjadi penerjemah.
+奶奶: 你妈妈第一次包，就包得这么好看！她在说什么？ | Ibumu baru pertama kali membungkus sudah sebagus ini! Dia bilang apa?
+安妮: 她说是您教得好，她还要多练习。 | Katanya karena Ibu pandai mengajar, dia masih harus banyak berlatih.
+- 她说包饺子太麻烦，她不想包了。
+- 她说时间不早了，我们该去公园了。
+奶奶: 她太谦虚了！听说她昨天又把你们家打扫了一遍？ | Dia rendah hati sekali! Kabarnya kemarin dia membersihkan rumah kalian lagi?
+安妮: 是啊，她勤劳了一辈子，一刻也闲不下来。 | Iya, seumur hidup dia rajin bekerja, sebentar pun tidak bisa diam.
+- 不是，那是我爸爸打扫的，她去幼儿园了。
+- 是啊，她嫌我们家太乱，有点儿不高兴。
+奶奶: 跟我一样！你爸爸呢？一上午没有看见他了。 | Sama seperti Ibu! Ayahmu mana? Dari pagi tidak kelihatan.
+安妮: 他在找眼镜呢，又让山山给藏起来了。 | Dia sedang mencari kacamatanya, disembunyikan Shanshan lagi.
+- 他去参观大文的公司了，晚上才回来。
+- 他在楼下呢，帮邻居搬东西。
+奶奶: 哈哈，这孩子越来越淘气了！你也不说说她？ | Haha, anak ini makin nakal saja! Kamu tidak menegurnya?
+安妮: 我想说，可是外公说她还小，多天真啊。 | Saya mau menegur, tetapi kata kakeknya dia masih kecil, polos sekali.
+- 我说了，她一个上午都没有跟我说话。
+- 淘气一点儿才好，我从来不说她。
+奶奶: 都一样！对了，今天在家里过{guò}生日，他们不会觉得我们小气吧？ | Semua kakek sama saja! Oh ya, ulang tahunnya dirayakan di rumah, mereka tidak menganggap kita pelit, kan?
+安妮: 怎么会呢？一家人在一起，他们最开心了。 | Mana mungkin? Bersama keluarga, itulah yang paling membuat mereka senang.
+- 有一点儿，他们本来想去外边的大饭店吃饭。
+- 您别在意，他们家从来不_过{guò}生日。
+
+@ hsk6-26 | panggung@malam | Drama baru saja selesai. Ani menemui Dila (迪拉) di belakang panggung.
+迪拉: 老师，我一出场就紧张，差点儿忘了要说什么。您觉得怎么样？ | Bu, begitu naik panggung saya gugup, hampir lupa harus bicara apa. Menurut Ibu bagaimana?
+安妮: 演得真好，台下很多人都流下了眼泪。 | Mainmu bagus sekali, banyak penonton sampai meneteskan air mata.
+- 还不错，就是声音太小，后面的人听不见。
+- 太有意思了，大家一直笑个不停。
+迪拉: 真的？那您一下子就认出我来了吗？ | Benarkah? Lalu, apakah Ibu langsung mengenali saya?
+安妮: 没有，你头发都白了，我差点儿没有认出来。 | Tidak, rambutmu putih semua, saya hampir tidak mengenalimu.
+- 没有，我还以为那是小周扮演的呢。
+- 当然，你一开口说第一句话，我就听出来了。
+迪拉: 老师，这个民间故事，中国同学都能看懂吗？ | Bu, apakah semua teman dari Tiongkok bisa memahami cerita rakyat ini?
+安妮: 能，剧本改编得很好，谁都不能忘了妈妈。 | Bisa, naskahnya diadaptasi dengan baik. Siapa pun tidak boleh melupakan ibunya.
+- 有的看不懂，因为中国没有这样的故事。
+- 能，因为这个剧本就是中国同学写的。
+迪拉: 我跪在那儿哭的时候，心里一直想着我妈妈。 | Waktu berlutut dan menangis di sana, saya terus memikirkan Mama.
+安妮: 那你现在就给她打个电话吧，她一定也想你。 | Kalau begitu telepon dia sekarang, dia pasti juga merindukanmu.
+- 那你把这个剧本寄给她，让她在家也看一看吧。
+- 别想了，明天你还有一场竞赛呢。
+迪拉: 好！老师，您也早一点儿休息，您都瘦了。 | Baik! Ibu juga istirahatlah lebih awal, Ibu jadi kurus.
+安妮: 没事，看你们这么高兴，忙了半年也值得。 | Tidak apa-apa, melihat kalian sesenang ini, sibuk setengah tahun pun sepadan.
+- 是啊，明年的文化周{zhōu}，我真不想办了。
+- 没事，这些活动都是别的老师安排的，我不累。
+
+@ hsk6-27 | panggung@malam | Acara tahun baru selesai. Bu Li (李老师), guru TK Shanshan, menghampiri Ani.
+李老师: 山山妈妈，今天的节目太成功了，大家都笑坏了！ | Mama Shanshan, pertunjukan hari ini sukses sekali, semua tertawa terpingkal-pingkal!
+安妮: 她又忘了怎么说，后面的情节都是自己编的。 | Dia lupa kata-katanya lagi, alur ceritanya yang belakangan dia karang sendiri.
+- 她在家练了两个星期，所以今天一句话也没有忘。
+- 真对不起，她把别的孩子都吓哭了。
+李老师: 这才好呢！你们在家是怎么排练的？ | Justru itu bagusnya! Bagaimana kalian berlatih di rumah?
+安妮: 每天晚上，我演兔子妈妈，大文演大灰狼。 | Setiap malam saya memerankan ibu kelinci, Da Wen memerankan serigala.
+- 我们没有时间，都是爷爷奶奶陪她练的。
+- 我们没有排练，她只{zhǐ}看过{guo}一遍童话书。
+李老师: 难怪她一点儿也不怕大灰狼！她上台以前紧张吗？ | Pantas dia sama sekali tidak takut serigala! Sebelum naik panggung dia gugup?
+安妮: 紧张，她拉着我的手，小声说“妈妈，我怕”。 | Gugup, dia memegang tangan saya dan berbisik “Mama, aku takut”.
+- 不紧张，她等不及了，自己就跑上去了。
+- 很紧张，一直哭，说再也不想当{dāng}主角了。
+李老师: 真勇敢！那个小男孩回答“好”的时候，我也没有想到。 | Berani sekali! Waktu anak laki-laki itu menjawab “Baik”, saya juga tidak menyangka.
+安妮: 是啊，一个紧张的童话，一下子变成了喜剧。 | Iya, dongeng yang menegangkan tiba-tiba berubah menjadi komedi.
+- 是啊，他站在那儿，一句话也说不出来。
+- 是啊，他是哪一个班的？我以前好像没有见过{guo}他。
+李老师: 明年还让山山当{dāng}主角，好不好？ | Tahun depan Shanshan jadi pemeran utama lagi, ya?
+安妮: 谢谢您，不过也该让别的小朋友试一试了。 | Terima kasih, tetapi sudah waktunya anak-anak lain juga mencoba.
+- 太好了，她要是知道了，一定会高兴得跳起来的。
+- 明年再说吧，她现在更喜欢乐器。
+
+@ hsk6-28 | kantor+telepon | Listrik di desa sudah menyala lagi. Paman (舅舅) menelepon balik Da Wen (peran Anda).
+舅舅: 大文啊，电终于来了！三天没有电，手机早就打不开了。 | Da Wen, listriknya akhirnya menyala! Tiga hari tanpa listrik, ponselku sudah lama mati.
+大文: 您没事就好，我打了一天电话，都没有人接。 | Syukurlah Paman tidak apa-apa. Saya menelepon seharian, tidak ada yang mengangkat.
+- 难怪您没有收到我寄给您的传真。
+- 那您现在是用谁的手机给我打的这个电话？
+舅舅: 雪太大，把电线都压断了。听说你上电视了？ | Saljunya terlalu lebat, kabel listriknya sampai putus. Kabarnya kamu masuk televisi?
+大文: 对，还播了您的录像，我们都是看着字幕才听懂的。 | Ya, rekaman Paman juga ditayangkan. Kami baru mengerti setelah membaca teksnya.
+- 没有，我太紧张了，最后还是拒绝了。
+- 对，不过编辑说，您的那一段不能播。
+舅舅: 哈哈，我说的是云南话嘛！大家喜欢吗？ | Haha, aku kan bicara bahasa Yunnan! Orang-orang suka?
+大文: 特别喜欢，点击的人太多，网站都出故障了。 | Suka sekali, yang mengeklik terlalu banyak sampai situs kami rusak.
+- 不太喜欢，很多人看到一半就关了。
+- 还{hái}不知道，那个节目要到下个星期五才播。
+舅舅: 好啊！可是他们要来参观？村里路不好，住的地方也简单。 | Bagus! Tetapi mereka mau datang berkunjung? Jalan desa jelek, tempat menginapnya juga sederhana.
+大文: 他们就是想看真正的村子，太好了反而没有意思。 | Mereka justru ingin melihat desa yang sebenarnya. Kalau terlalu bagus malah tidak menarik.
+- 那等村里的路修好了，再请他们来吧。
+- 没关系，他们白天参观，晚上回县城住。
+舅舅: 行，那先来二十个人吧，多了我们忙不过来。 | Baik, dua puluh orang dulu saja, kalau lebih kami kewalahan.
+大文: 好，那就春天来，我们明天就发报名的链接。 | Baik, kalau begitu musim semi. Besok kami kirim tautan pendaftarannya.
+- 二十个人太少了，我们最少要去一百个。
+- 好，那我下个星期就带他们一起坐飞机过去。
+
+@ hsk6-29 | kantor+telepon | Sehari setelah siaran langsung di Yunnan, Xiao Zhou (小周) menelepon Da Wen (peran Anda).
+小周: 昨天的直播您看了吗？我和舅舅都紧张极了！ | Siaran langsung kemarin Anda tonton? Saya dan Paman gugup sekali!
+大文: 看了，在线人数从几百涨到了几万，真了不起！ | Saya tonton. Penontonnya naik dari beberapa ratus menjadi puluhan ribu, hebat sekali!
+- 看了，可惜图像不清楚，黑黑的一片。
+- 没有，昨天公司停电，电脑打不开。
+小周: 舅舅一开始很不自在，后来我就让他一边摘咖啡一边讲。 | Awalnya Paman sangat kikuk, lalu saya minta dia bercerita sambil memetik kopi.
+大文: 难怪他越讲越自然，大家都说他很可爱。 | Pantas dia makin lama makin luwes, semua orang bilang dia menggemaskan.
+- 难怪他手上全是土，也不去洗一洗。
+- 他要是太累了，下次就请杨老师来讲吧。
+小周: 是啊，现在网上都在热议“云南咖啡大叔”！ | Iya, sekarang di internet semua orang membicarakan “Om Kopi Yunnan”!
+大文: 客服热线也响个不停，我们得{děi}再找两个人。 | Telepon layanan pelanggan juga berdering terus, kita harus mencari dua orang lagi.
+- 可是订单一点儿也没有多，我有点儿灰心。
+- 热点来得快，去得也快，你别太高兴。
+小周: 对了，阿花也想当{dāng}主播，我告诉她未成年人不行。 | Oh ya, A Hua juga ingin menjadi pembawa siaran, saya bilang anak di bawah umur tidak boleh.
+大文: 你做得对，这是平台的规定，等她长{zhǎng}大再说。 | Kamu benar, itu aturan platformnya. Kita bicarakan lagi kalau dia sudah besar.
+- 让她试一试吧，说不定比舅舅讲得还好。
+- 那就让她负责摄像吧，她学什么都学得很快。
+小周: 下次直播，您也一起来吧？ | Siaran berikutnya, Anda ikut juga, ya?
+大文: 我就算了，大家更想看你和舅舅。 | Saya tidak usah, orang-orang lebih ingin melihat kamu dan Paman.
+- 好啊，我明天就坐飞机去云南。
+- 行，不过下次要在我的办公室里做。
+
+@ hsk6-30 | rumah@malam | Malam setelah sidang Budi (布迪), Da Wen menanyakan hasilnya kepada Ani.
+大文: 怎么样？法院最后怎么判的？ | Bagaimana? Akhirnya apa putusan pengadilan?
+安妮: 老板一个月以内要付清工资，还要赔他看病的钱。 | Bosnya harus melunasi upahnya dalam sebulan, dan mengganti biaya berobatnya.
+- 今天没有结果，下个月还要再去一次法院。
+- 老板说最近生意不好，法官让布迪再等一两个月。
+大文: 太好了！打人的那个亲戚呢？ | Bagus sekali! Lalu kerabat yang memukul itu?
+安妮: 他使用暴力，也受到了惩罚。 | Dia menggunakan kekerasan, jadi dihukum juga.
+- 他跑回老家了，公安还没有抓到他。
+- 他向布迪道歉以后，法官就让他回家了。
+大文: 老板那边没有说什么吗？ | Pihak bosnya tidak bilang apa-apa?
+安妮: 他的律师说是布迪先攻击人的，可是录像里看得很清楚。 | Pengacaranya bilang Budi yang menyerang lebih dulu, tetapi di rekaman terlihat jelas.
+- 他一句话也没有说，当{dāng}场就把钱给了布迪。
+- 他说布迪不守规矩，法官也觉得有道理。
+大文: 那布迪现在可以放心了。 | Kalau begitu sekarang Budi bisa tenang.
+安妮: 他哭了，说今天_才知道，法律也是他的。 | Dia menangis. Katanya baru hari ini dia tahu, hukum juga miliknya.
+- 他还是很担心，怕老板以后再来找他。
+- 他很生气，说再也不想在北京工作了。
+大文: 说得真好。你第一次在法庭上_当{dāng}翻译，紧张吗？ | Bagus sekali kata-katanya. Kamu baru pertama kali menjadi penerjemah di pengadilan, gugup tidak?
+安妮: 紧张，法官念法规的时候，我真怕翻译错一个字。 | Gugup. Waktu hakim membacakan peraturan, aku takut salah menerjemahkan satu kata pun.
+- 不紧张，今天说话的都是官方的翻译。
+- 还好，布迪的中文很好，不太需要我。
+
+@ hsk6-31 | rumah | Da Wen (peran Anda) baru tiba di rumah orang tuanya. Kakek (爷爷) memegang kartu bank dengan wajah cemas.
+爷爷: 大文，刚才公安局打电话来，说我的银行卡有问题！ | Da Wen, barusan kantor polisi menelepon, katanya kartu bank Ayah bermasalah!
+大文: 爸，您别急，那是骗子，千万别转{zhuǎn}钱！ | Ayah jangan panik, itu penipu, jangan sekali-kali mentransfer uang!
+- 爸，那您快去银行，把钱转{zhuǎn}过{guò}去吧。
+- 爸，您是不是又忘了银行卡的密码？
+爷爷: 可是他们知道我的名字，连我们家的地址都知道！ | Tetapi mereka tahu nama Ayah, bahkan tahu alamat rumah kita!
+大文: 就算知道，公安局也不会打电话让人转{zhuǎn}钱。 | Sekalipun tahu, polisi tidak akan menelepon orang dan menyuruh mentransfer uang.
+- 那应该是真的，您就按他们说的做吧。
+- 您是不是在外边把名片给过{guo}不认识的人？
+爷爷: 他们说这是秘密，告诉家里人就要坐牢。 | Kata mereka ini rahasia, kalau memberi tahu keluarga harus masuk penjara.
+大文: 这就是欺骗，越不让您说，您越要告诉我们。 | Itulah penipuan. Makin dilarang bicara, Ayah justru makin harus memberi tahu kami.
+- 那您别告诉妈妈，她知道了会害怕的。
+- 坐牢？您到底在外边做了什么事？快一点儿告诉我！
+爷爷: 唉，昨天电视里还号召群众小心骗子呢，我一着急就全忘了！ | Hah, padahal kemarin televisi mengimbau warga waspada terhadap penipu. Karena panik, Ayah lupa semua!
+大文: 没关系，我有个同事也差点儿让人给骗了。 | Tidak apa-apa, seorang rekan saya juga hampir tertipu.
+- 您年纪大了，银行卡以后就交给我吧。
+- 以后您就少看一点儿电视，多跟妈妈出去走走。
+爷爷: 那现在怎么办？ | Lalu sekarang bagaimana?
+大文: 我陪您去派出所，把事情告诉警察。 | Saya temani Ayah ke kantor polisi untuk melaporkannya.
+- 您再打电话过{guò}去，问问他到底是谁。
+- 别想了，我们先吃饭，明天再说。
+
+@ hsk6-32 | jalan | Di Jakarta, Da Wen (peran Anda) mengobrol dengan kakek tetangga (老人), keturunan Tionghoa.
+老人: 你是从北京来的？我爷爷是一百多年前从福建来的移民。 | Kamu datang dari Beijing? Kakekku pendatang dari Fujian, seratus tahun lebih yang lalu.
+大文: 那您现在还会说福建话吗？ | Kalau begitu, apakah Kakek masih bisa berbahasa Fujian?
+- 那您打算什么时候搬回福建去？
+- 真巧，我爷爷也是从福建来的。
+老人: 只{zhǐ}会说几句了。我小时候，这里的学校不能教中文。 | Cuma bisa beberapa kalimat. Waktu aku kecil, sekolah di sini tidak boleh mengajarkan bahasa Mandarin.
+大文: 听说那时候也不能公开过{guò}春节，是真的吗？ | Kabarnya waktu itu merayakan Imlek secara terbuka juga tidak boleh, benarkah?
+- 难怪您的普通话说得这么标准。
+- 那您的中文是在北京学的吗？
+老人: 是真的。后来政策变了，春节成了全国的假日。 | Benar. Lalu kebijakannya berubah, Imlek menjadi hari libur nasional.
+大文: 太好了！过{guò}年的时候，这里一定很热闹吧？ | Bagus sekali! Waktu Imlek di sini pasti ramai sekali, ya?
+- 真可惜，我们这次来得太早了。
+- 那过{guò}年的时候，你们一家人都回中国吗？
+老人: 街上到处都是红_灯笼！我孙子也在学中文，想去北京留学呢。 | Di jalan-jalan penuh lentera merah! Cucuku juga sedang belajar bahasa Mandarin, dia ingin kuliah di Beijing.
+大文: 让他来吧，到了北京，我和安妮照顾他。 | Suruh dia datang. Sesampainya di Beijing, aku dan Ani yang akan menjaganya.
+- 北京太远了，还是在雅加达学习好。
+- 那太好了，请他先教我说几句印尼语吧。
+老人: 太谢谢你了！那天晚上着火，你也去帮忙了吧？ | Terima kasih banyak! Malam kebakaran itu, kamu juga ikut membantu, kan?
+大文: 这是应该的。消防车还没有到，大家就都来了，真团结！ | Sudah semestinya. Mobil pemadam belum tiba, semua orang sudah datang. Kompak sekali!
+- 没有，我睡着{zháo}了，第二天_才听说。
+- 去了，不过消防车不让我们靠近。
+
+@ hsk6-33 | kantor | Perancang iklan muda (小伙子) datang lagi seminggu kemudian. Da Wen (peran Anda) menerimanya.
+小伙子: 您好！我又来了，想重新给你们一个答复。 | Selamat siang! Saya datang lagi, ingin memberi jawaban yang baru.
+大文: 请坐，我还以为我们的合作已经结束了。 | Silakan duduk. Saya kira kerja sama kita sudah berakhir.
+- 请坐，合同我已经准备好了。
+- 你来得正好，我们正想改一个英文名字。
+小伙子: 回去以后，我反思了一番，也看了舅舅的直播。 | Sepulang dari sini saya merenung, dan menonton siaran langsung Paman.
+大文: 那你现在怎么看待我们的咖啡？ | Lalu sekarang bagaimana pandanganmu tentang kopi kami?
+- 那你买了几包咖啡？味道怎么样？
+- 舅舅说得太多了，是不是有点儿多余？
+小伙子: 我以前对广告的定义太窄了。这一次，我们不请明星。 | Dulu definisi saya tentang iklan terlalu sempit. Kali ini kita tidak memakai bintang.
+大文: 不请明星，那打算请谁来拍这个广告呢？ | Kalau tidak memakai bintang, siapa yang akan membintangi iklannya?
+- 不请明星，会不会没有人愿意看呢？
+- 太好了，这样我们公司可以省下一大笔钱。
+小伙子: 就请村子里的十二个咖啡农，每个人对着镜头讲一句话。 | Dua belas petani kopi di desa saja, masing-masing mengucapkan satu kalimat di depan kamera.
+大文: 这个创意跟我们的理念一样，我们采纳了！ | Ide ini sejalan dengan prinsip kami, kami terima!
+- 十二个人太多了，请舅舅一个人就够了。
+- 他们对着镜头会紧张，还{hái}是请专业的演员吧。
+小伙子: 太好了！那您最想通过广告传达什么？ | Bagus sekali! Lalu apa yang paling ingin Anda sampaikan lewat iklan ini?
+大文: 每一杯咖啡背后，都有一个人和一座山。 | Di balik setiap cangkir kopi, ada seseorang dan sebuah gunung.
+- 喝了我们的咖啡，你就是成功的人。
+- 我们的咖啡是全国最便宜的，大家快来买吧。
+
+@ hsk6-34 | kampus | Ujian kenaikan jabatan. Seorang profesor senior (老教授) menanyai Ani tentang penelitiannya.
+老教授: 安妮老师，请你用一句话说说，你研究的是什么？ | Bu Ani, tolong jelaskan dalam satu kalimat, apa yang Anda teliti?
+安妮: 我研究中国人和印尼人对同一个词的不同认知。 | Saya meneliti perbedaan pemahaman orang Tiongkok dan Indonesia tentang kata yang sama.
+- 我研究怎么让外国人更快地{de}记住汉字。
+- 我研究中国人和印尼人不同的婚礼习俗。
+老教授: 能举一个例子吗？ | Bisa beri satu contoh?
+安妮: 比如“家”，中国人会联想到父母和团圆饭。 | Misalnya “rumah”, orang Tiongkok akan teringat orang tua dan makan malam keluarga.
+- 比如“山”，我女儿最先认识的就是这个字。
+- 比如“家”，两国人的看法几乎一模一样。
+老教授: 那印尼人呢？ | Lalu orang Indonesia?
+安妮: 很多印尼人联想到的，是整个村子和邻居。 | Yang teringat oleh banyak orang Indonesia adalah seluruh desa dan tetangga.
+- 很多印尼人的家，都比中国人的大一些。
+- 这个问题我还{hái}没有调查过{guo}，所以现在不敢说。
+老教授: 可是你只{zhǐ}调查了两百个人，结论会不会太片面了？ | Tetapi Anda hanya menyurvei dua ratus orang, apakah kesimpulannya tidak terlalu sepihak?
+安妮: 您说得对，我只{zhǐ}能说，有这样一种{zhǒng}倾向。 | Bapak benar, saya hanya bisa mengatakan bahwa ada kecenderungan seperti itu.
+- 不会，两百个人已经够了，我很有把握。
+- 不会，所有的印尼人都是这样想的。
+老教授: 很理性的回答。那下一步，你有什么设想？ | Jawaban yang rasional. Lalu untuk langkah berikutnya, apa rencana Anda?
+安妮: 跟印尼的大学合作，把调查扩大到两千人。 | Bekerja sama dengan universitas di Indonesia dan memperluas survei menjadi dua ribu orang.
+- 先休息一段时间，等考核通过了再说。
+- 换一个完全不同的题目，去研究印尼咖啡的历史。
+
+@ hsk6-35 | kantor | Xiao Zhou (小周) berlari masuk ke ruang kerja Da Wen (peran Anda).
+小周: 大文哥，出事了！有个顾客投诉，说我们的咖啡味道变了！ | Kak Da Wen, gawat! Ada pelanggan yang mengeluh, katanya rasa kopi kita berubah!
+大文: 别着急，先查一查，他买的是哪一批咖啡。 | Jangan panik, periksa dulu kopi yang dia beli dari kiriman yang mana.
+- 别管他，过{guò}几天大家就都忘了。
+- 快想办法，别让别的顾客看到那条投诉。
+小周: 查到了，是普洱新村子的咖啡。海拔不同，味道当{dāng}然不同。 | Sudah ketemu, kopi dari desa baru di Pu’er. Ketinggiannya berbeda, tentu rasanya berbeda.
+大文: 包装上没有写清楚，难怪顾客会误解。 | Di kemasannya tidak ditulis dengan jelas, pantas pelanggan salah paham.
+- 那是他自己没有看清楚，不是我们的错。
+- 那以后就不卖新村子的咖啡了。
+小周: 还有人质疑，说我们偷偷换了便宜的豆子！ | Ada juga yang meragukan, katanya kita diam-diam menggantinya dengan biji murah!
+大文: 那就请专业的检测机构，把两种{zhǒng}豆子都检查一遍。 | Kalau begitu minta lembaga penguji profesional memeriksa kedua jenis biji kopi itu.
+- 那就让阿强去跟他们争论吧，他会说话。
+- 那就降低一点儿价格，大家就不议论了。
+小周: 好。阿强主张先不说话，您觉得呢？ | Baik. A Qiang berpendapat kita diam dulu, menurut Anda?
+大文: 我不赞同，我们应该把事情都说清楚。 | Saya tidak setuju, kita harus menjelaskan semuanya.
+- 他说得对，说得越多，争议就越大。
+- 还{hái}是阿强有眼光，这件事我们就听他的吧。
+小周: 那公开信谁来写？要_不要我来？ | Lalu siapa yang menulis surat terbukanya? Perlu saya yang menulis?
+大文: 我自己写，先向那位顾客道歉，再请大家提意见。 | Saya tulis sendiri. Pertama meminta maaf kepada pelanggan itu, lalu meminta saran semua orang.
+- 你来写吧，就说我们一点儿错也没有。
+- 不用写了，过{guò}几天我请他吃顿饭。
+
+@ hsk6-36 | kantor+telepon | Gedung sekolah lama di desa selesai dibongkar. Guru Yang (杨老师) menelepon Da Wen (peran Anda).
+杨老师: 大文，旧教学楼今天全拆除了，我在旁边看了很久。 | Da Wen, gedung sekolah lama hari ini selesai dibongkar. Saya lama sekali melihatnya dari samping.
+大文: 您在那儿教了二十多年书，心里一定很难过。 | Bapak mengajar di sana dua puluh tahun lebih, pasti sedih sekali.
+- 太好了，下个星期孩子们就能搬回去了。
+- 是啊，那么危险的房子，您怎么不早一点儿告诉我？
+杨老师: 不过那些旧砖都还在，舅舅让人好好地{de}保管起来了。 | Tetapi bata-bata lamanya masih ada, Paman menyuruh orang menyimpannya baik-baik.
+大文: 他打算用这些旧砖做什么呢？ | Bata-bata tua itu mau dia pakai untuk apa?
+- 那些旧砖太重了，还是早一点儿扔了吧。
+- 要是能卖掉，也可以给孩子们买书。
+杨老师: 在新学校门口建一面墙，把老房子的故事传承下去。 | Membangun sebuah tembok di gerbang sekolah baru, supaya kisah gedung lama terus diwariskan.
+大文: 这个主意真好！孩子们现在在哪儿上课？ | Ide ini bagus sekali! Anak-anak sekarang belajar di mana?
+- 我不赞同，新学校就应该用新砖。
+- 太好了，那你们的新学校什么时候能盖好？
+杨老师: 在村委会的两个小房间里，挤得连桌子都摆不下。 | Di dua ruang kecil di kantor desa, sesak sampai meja pun tidak muat.
+大文: 您放心，钱够了，舅舅带领大家马上就开始盖。 | Bapak tenang saja, uangnya cukup. Paman dan semua orang akan segera mulai membangun.
+- 那先让孩子们放假吧，过{guò}了年再上课。
+- 对不起，我们的钱还{hái}不够，要等到明年才_能开始盖。
+杨老师: 谢谢你们！村里能出力的都来了，阿花也回来帮忙搬砖。 | Terima kasih! Semua yang bisa membantu sudah datang, A Hua juga pulang membantu mengangkat bata.
+大文: 您告诉她，别太累了，小心别把手弄伤了。 | Tolong bilang kepadanya, jangan terlalu lelah, hati-hati tangannya terluka.
+- 她力气那么小，就算来了也帮不上什么忙。
+- 她初中还没有毕业，怎么就不上学了？
+
+@ hsk6-37 | kafe@hujan | Dua hari sebelum kedai kopi di Jakarta dibuka, jalan-jalan banjir. Hasan (哈山) menemui Da Wen (peran Anda).
+哈山: 大文，糟了！路都封闭了，咖啡豆还在港口，送不过来。 | Da Wen, gawat! Jalan-jalan ditutup, biji kopinya masih di pelabuhan dan tidak bisa dikirim ke sini.
+大文: 如果后天还到不了，开业那天就会出现短缺。 | Kalau lusa belum sampai juga, pada hari pembukaan kita akan kekurangan.
+- 没关系，后天我们先请_客人喝茶吧。
+- 那我们明天自己开车去港口拿吧。
+哈山: 我们分工吧。我跟港口对接，你跟踪这批豆子的情况。 | Kita bagi tugas. Aku menghubungi pelabuhan, kamu memantau keadaan kiriman kopinya.
+大文: 好，可是我的手机一时有信号，一时没有信号。 | Baik, tetapi ponselku sebentar ada sinyal, sebentar tidak.
+- 好，我的手机信号很好，随时可以联系。
+- 你自己去港口吧，我得{děi}先把一楼的桌子都搬上来。
+哈山: 港口的人说，雨停以前，任何车都不能出去。 | Kata orang pelabuhan, sebelum hujan berhenti tidak ada mobil yang boleh keluar.
+大文: 那怎么办？还有没有别的办法？ | Lalu bagaimana? Masih ada cara lain tidak?
+- 那就等雨停吧，反正不着急。
+- 他们是不是还想多要一点儿钱？
+哈山: 有！我有个朋友有一艘小船，可以从水路运过来。 | Ada! Seorang temanku punya perahu kecil, kita bisa mengangkutnya lewat air.
+大文: 我跟你一起去，两个人搬得快一点儿。 | Aku ikut denganmu, berdua lebih cepat mengangkatnya.
+- 小船太危险了，我们还是别去了。
+- 那你们快去吧，我就在店里等你们回来。
+哈山: 雨这么大，安妮不反对吗？ | Hujannya sederas ini, Ani tidak keberatan?
+大文: 她反对，可是我不能让你一个人去。 | Dia keberatan, tetapi aku tidak bisa membiarkanmu pergi sendirian.
+- 她不反对，她还想跟我们一起去呢。
+- 她还不知道，你千万别告诉她。
+
+@ hsk6-38 | kantor+telepon | Paman (舅舅) menelepon Da Wen (peran Anda) dari tempat pembangunan sekolah.
+舅舅: 大文，工程停下来了！工人在学校后面挖出了一些旧东西。 | Da Wen, pekerjaannya berhenti! Para pekerja menggali barang-barang tua di belakang sekolah.
+大文: 旧东西？都挖出了什么？ | Barang tua? Apa saja yang ditemukan?
+- 停下来了？是不是材料不够了？
+- 难怪这几天都没有收到您的照片。
+舅舅: 几个破碗，一些铜钱，还有一块刻着字的石头。 | Beberapa mangkuk pecah, uang tembaga, dan sebuah batu yang berukir tulisan.
+大文: 千万别让人拿走，先给县里打个电话。 | Jangan sampai diambil orang, telepon dulu kantor kabupaten.
+- 太好了，快拿到市场去卖了吧。
+- 石头太重{zhòng}了，就先放在那儿，别管它了。
+舅舅: 我已经打了，三天以后，省里的考古队就来考察。 | Sudah kutelepon. Tiga hari lagi tim arkeologi provinsi datang meneliti.
+大文: 那要停多久？雨季又快来了。 | Lalu harus berhenti berapa lama? Musim hujan sudah dekat lagi.
+- 那先让工人继续挖，别等他们。
+- 那新学校是不是要盖在别的地方？
+舅舅: 说不好。耽误的时间，我们早一点儿开工弥补回来。 | Sulit dipastikan. Waktu yang terbuang kami ganti dengan mulai bekerja lebih pagi.
+大文: 好，不过安全的部分一点儿也不能简化。 | Baik, tetapi bagian yang menyangkut keamanan sedikit pun tidak boleh disederhanakan.
+- 好，要是钱不够，就把教室盖得小一点儿吧。
+- 不用急，明年再盖完也可以。
+舅舅: 你放心。村里的老人说，以前这里有一条马队走的路。 | Tenang saja. Kata orang tua di desa, dulu di sini ada jalan yang dilalui rombongan kuda.
+大文: 真的？也许这些东西就是赶马的人留下的。 | Benarkah? Mungkin barang-barang ini peninggalan para penggiring kuda.
+- 真的？那条路现在还{hái}能让运砖的卡车开过去吗？
+- 他们记错了吧？山里哪儿有路啊。
+
+@ hsk6-39 | desa | Acara kelulusan sekolah kopi. Yan Wen (岩温), salah satu lulusannya, berkenalan dengan Ani.
+岩温: 您就是安妮老师吧？舅舅常常说起您，我叫岩温。 | Anda Bu Ani, ya? Paman sering bercerita tentang Anda. Saya Yan Wen.
+安妮: 你好！听说你的脚扭伤了，现在好了吗？ | Halo! Kabarnya kakimu terkilir, sekarang sudah sembuh?
+- 你好！你也是从北京来的学员吗？
+- 你好！舅舅说，你打算过{guò}完年就回广东去工作。
+岩温: 早就好了！那天火很快就灭了，是我跑得太急。 | Sudah lama sembuh! Hari itu apinya cepat padam, saya saja yang berlari terlalu terburu-buru.
+安妮: 你以前在工厂上班，为什么想来学种{zhòng}咖啡？ | Dulu kamu bekerja di pabrik, mengapa ingin belajar menanam kopi?
+- 你第一个冲过去，难道不怕危险吗？
+- 被烧的那间小木房，后来又重新盖起来了吗？
+岩温: 在工厂，我觉得自己像一台机器，被人强迫着工作。 | Di pabrik, saya merasa seperti mesin yang dipaksa bekerja.
+安妮: 那你家里人呢？他们支持你吗？ | Bagaimana dengan keluargamu? Mereka mendukungmu?
+- 那你应该换一家条件好一点儿的工厂。
+- 那台机器后来修好了没有？
+岩温: 一开始不支持，说我放着好好的工作不做。 | Awalnya tidak, katanya saya meninggalkan pekerjaan yang bagus.
+安妮: 等他们闻到你烘焙的咖啡，就会明白了。 | Nanti kalau mereka mencium aroma kopi yang kamu sangrai, mereka akan mengerti.
+- 他们说得对，你还是听他们的吧。
+- 那你打算什么时候回广东的工厂上班？
+岩温: 谢谢您！明年四月，您一家来我家过{guò}泼水节吧！ | Terima kasih! April tahun depan, datanglah sekeluarga merayakan Festival Siram Air di rumah saya!
+安妮: 好啊！被泼得越多，就越有福气，对吧？ | Baik! Makin banyak disiram, makin banyak berkahnya, kan?
+- 谢谢你，可是四月我们要去雅加达。
+- 好啊！不过千万别往我身上泼水。
+
+@ hsk6-40 | rumah@malam | Ani mengunjungi nenek berumur 90 tahun (老奶奶) yang dulu berjalan bersama rombongan kuda.
+老奶奶: 姑娘，你又来了！快坐，喝杯茶，歇一歇。 | Nak, kamu datang lagi! Ayo duduk, minum teh, istirahat dulu.
+安妮: 奶奶，您能再给我讲讲古道的故事吗？ | Nek, bisakah Nenek bercerita lagi tentang jalan kuno itu?
+- 奶奶，我不喝茶了，今天我就要回北京了。
+- 奶奶，考古队想请您明天一起上山。
+老奶奶: 好。我二十岁就跟着马队走，走一趟要三个月。 | Baik. Umur dua puluh Nenek sudah ikut rombongan kuda, sekali jalan tiga bulan.
+安妮: 走那么久，路上最怕遇到什么？ | Berjalan selama itu, apa yang paling ditakuti di perjalanan?
+- 那么远，你们怎么不坐车去呢？
+- 走一趟能挣多少钱？够不够花？
+老奶奶: 最怕突发的山洪。有一次，我的马陷入了泥里。 | Paling takut banjir bandang. Pernah sekali kuda Nenek terbenam di lumpur.
+安妮: 后来呢？那匹马拉出来了吗？ | Lalu bagaimana? Apakah kuda itu bisa ditarik keluar?
+- 那您后来就不敢再走古道了吧？
+- 是因为马太老了，走不动了吗？
+老奶奶: 几个人使劲拉了半天，才把它拉出来。晚上就在小站里休息。 | Beberapa orang menariknya sekuat tenaga lama sekali, baru bisa keluar. Malamnya kami beristirahat di pos kecil.
+安妮: 原来学校后面挖出来的小站，就是你们休息的地方！ | Ternyata pos kecil yang digali di belakang sekolah itu tempat kalian beristirahat!
+- 小站那么小，晚上你们几个人怎么睡啊？
+- 真可惜，那个小站现在已经找不到了。
+老奶奶: 是啊。姑娘，那条老路，你们找到了吗？ | Iya. Nak, jalan tua itu sudah kalian temukan?
+安妮: 找到了，石头台阶上还有马踩出来的小坑。 | Sudah, di anak tangga batunya masih ada lekukan kecil bekas pijakan kuda.
+- 还没有，可能都被新修的公路盖住了。
+- 找到了，可是已经完全损坏，什么也看不出来了。
+
+@ hsk6-41 | taman | Uji terbang pertama layang-layang kucing gagal. Ani menghibur Kakek (爷爷).
+爷爷: 唉，刚飞起来就一头扎进树里，耳朵都破了。 | Hah, baru naik sudah menukik ke pohon, telinganya sampai sobek.
+安妮: 爸爸，别灰心，是不是这里的树太多了？ | Ayah, jangan putus asa. Jangan-jangan pohon di sini terlalu banyak?
+- 爸爸，那就去市场买一个新的吧。
+- 爸爸，别着急，让山山爬上去拿下来吧。
+爷爷: 对，树阻挡了风，这是最大的障碍。尾巴也有问题。 | Betul, pohonnya menghalangi angin, itu rintangan terbesar. Ekornya juga bermasalah.
+安妮: 是小灯笼太重，骨架支撑不住吗？ | Apa lentera kecilnya terlalu berat sehingga kerangkanya tidak kuat menahan?
+- 是尾巴太短，所以飞不高{gāo}吗？
+- 那我们把尾巴做得再长{cháng}一点儿吧。
+爷爷: 没错！灯笼从十个减少到五个，中间再支一根细竹子。 | Tepat! Lenteranya dikurangi dari sepuluh menjadi lima, lalu di tengah ditopang satu bambu kecil lagi.
+安妮: 好，下次我们去公园西边的草地上试一试吧。 | Baik, lain kali kita coba di lapangan rumput sebelah barat taman.
+- 五个灯笼不好看，还是挂十个吧。
+- 竹子不好找，用木头做也可以吧？
+爷爷: 好主意！其实我已经三十多年没有做过{guo}风筝了。 | Ide bagus! Sebenarnya Ayah sudah tiga puluh tahun lebih tidak membuat layang-layang.
+安妮: 真看不出来，您的手还是那么巧！ | Tidak kelihatan sama sekali, tangan Ayah masih terampil!
+- 难怪这个风筝怎么也飞不起来。
+- 那您应该先去跟别人学一学。
+爷爷: 哈哈！我偷偷画了好几张{zhāng}图，千万别告诉你妈妈。 | Haha! Ayah diam-diam menggambar beberapa rancangan, jangan bilang ibumu.
+安妮: 放心，我一个字也不说。 | Tenang, satu kata pun tidak akan saya ucapkan.
+- 太晚了，她昨天就已经看见了。
+- 为什么？您画得多好看啊！
+
+@ hsk6-42 | museum | Hari kedua pameran batik. Xiaomei (小美) membaca komentar di ponselnya dengan sedih.
+小美: 老师，您看，有人说我们组织得不规范，还说我不懂中国文化。 | Bu, lihat, ada yang bilang acara kami tidak tertata, bahkan bilang saya tidak paham budaya Tiongkok.
+安妮: 别难过，别人怎么说，你控制不了。 | Jangan sedih, apa kata orang tidak bisa kamu kendalikan.
+- 别理他们，把网上的照片都收回来吧。
+- 他们说得对，昨天现场真的很混乱。
+小美: 我一条一条地{de}解释，越写越累。 | Saya menjelaskannya satu per satu, makin menulis makin lelah.
+安妮: 那就别写了，把自己的作品做好最重要。 | Kalau begitu berhentilah menulis. Yang terpenting, garaplah karyamu dengan baik.
+- 那你写短一点儿，就不会那么累了。
+- 那让迪拉替你回复吧，她写得比你快得{de}多。
+小美: 您说得对。其实停电的时候，大家反而觉得很美。 | Ibu benar. Sebenarnya waktu listrik padam, orang-orang malah merasa itu indah.
+安妮: 我看到照片了，灯光照在布上，图案好像活了。 | Saya sudah melihat fotonya. Cahaya lampu menyinari kainnya, motifnya seperti hidup.
+- 可是房间里那么黑，大家能看见什么呢？
+- 是吗？那今天晚上我们再关一次灯，让大家看看吧。
+小美: 那块画着公鸡的旧布，每天都有很多人围着看。 | Kain tua bergambar ayam jago itu setiap hari dikerumuni banyak orang.
+安妮: 一百多年的东西，在市场上一定很罕见吧？ | Benda berusia seratus tahun lebih, di pasaran pasti langka, ya?
+- 那是你去年在贵州学习的时候自己画的吗？
+- 是用机器画的吧？每条线都一样细。
+小美: 是的，也很脆弱，手一碰就可能破。 | Ya, juga rapuh, tersentuh sedikit saja bisa robek.
+安妮: 我记住了，星期六我带山山来，不让她碰。 | Akan saya ingat. Sabtu saya datang membawa Shanshan, tidak akan saya biarkan dia menyentuhnya.
+- 那别放在这儿了，快还给你的老师吧。
+- 那你把布拿出来，让我也摸一摸，好不好？
+
+@ hsk6-43 | kantor+telepon | Musim panen kopi. Yan Wen (岩温) menelepon Da Wen (peran Anda) dari desa.
+岩温: 大文哥，那台机器又坏了，这个星期已经是第三次了。 | Kak Da Wen, mesin itu rusak lagi, minggu ini sudah tiga kali.
+大文: 现在正是收咖啡的时候，这个问题很迫切。 | Sekarang justru musim panen kopi, masalah ini mendesak.
+- 没关系，等收完咖啡再说吧。
+- 那你们就先休息几天，别太累了。
+岩温: 舅舅说，要_不要买一台新的？可是要八十多万。 | Kata Paman, perlukah membeli yang baru? Tetapi harganya delapan ratus ribu lebih.
+大文: 太贵了，你有没有别的办法？ | Terlalu mahal. Kamu punya cara lain tidak?
+- 没问题，我明天就把钱汇过{guò}去。
+- 那就再买一台二手的，便宜一点儿。
+岩温: 有！在老机器上装几个传感器，用手机就能精准地{de}控制温度，只{zhǐ}要两万块。 | Ada! Pasang beberapa sensor di mesin lama, suhunya bisa dikendalikan dengan tepat lewat ponsel, cuma dua puluh ribu.
+大文: 听起来不错，我请一位专家看看可行不可行。 | Kedengarannya bagus. Saya minta seorang ahli melihat apakah itu bisa dilakukan.
+- 两万块也不少，我得{děi}先问问高{gāo}会计。
+- 用手机控制？手机没有电了怎么办？
+岩温: 太好了！不过舅舅有点儿担心，怕把老机器弄坏了。 | Bagus sekali! Tetapi Paman agak khawatir mesin tuanya malah rusak.
+大文: 他的担心有道理，你每一步都要跟他商量。 | Kekhawatirannya beralasan, setiap langkah harus kamu bicarakan dengannya.
+- 别管他，老人的想法都有点儿落后。
+- 那就算{suàn}了，还{hái}是听舅舅的，我们买一台新的吧。
+岩温: 好，我一定把每一批豆子的温度和时间都记下来。 | Baik, suhu dan waktu setiap angkatan biji kopi pasti saya catat.
+大文: 辛苦你了，有什么困难，随时告诉我。 | Terima kasih atas kerja kerasmu. Kalau ada kesulitan, beri tahu saya kapan saja.
+- 记不记都可以，只{zhǐ}要味道好就行。
+- 好，那你每天晚上都给我发一份，别忘了。
+
+@ hsk6-44 | kantor@malam | Pukul dua dini hari tanggal 11 November. Bu Gao (高会计) memanggil Da Wen (peran Anda).
+高会计: 大文，出事了！有一百多个订单，地址都变成了乱码！ | Da Wen, gawat! Seratus lebih pesanan, alamatnya semua berubah menjadi huruf acak!
+大文: 别着急，哪些订单有问题，查得出来吗？ | Jangan panik. Pesanan mana saja yang bermasalah, bisa dilacak?
+- 没关系，明天早上再改也来得及。
+- 怎么又出错了？我记得去年也是你弄错的。
+高会计: 查得出来。可是天亮以前改不好，这些包裹就送不到了。 | Bisa. Tetapi kalau sebelum pagi belum beres, paket-paket ini tidak akan sampai.
+大文: 那先停下打包，一个一个给顾客发消息。 | Kalau begitu berhenti mengemas dulu, kita kirimi pelanggan pesan satu per satu.
+- 那就把这些订单都取消，把钱还给顾客。
+- 那先随便写一个地址，发出去再说。
+高会计: 都凌晨两点了，顾客会回复吗？ | Sudah pukul dua dini hari, apakah pelanggan akan membalas?
+大文: 今天是双十一，很多人都还没有睡呢。 | Hari ini 11.11, banyak orang yang belum tidur.
+- 不会，所以我们先回家休息吧。
+- 你说得对，那还{hái}是一个一个给他们打电话吧。
+高会计: 好，我发前五十个，你发后面的。 | Baik, saya kirim lima puluh yang pertama, kamu yang selebihnya.
+大文: 行，我们的首要目标就是不出错，一定要仔细。 | Baik, tujuan utama kita adalah tidak ada yang keliru, jadi harus teliti.
+- 行，看谁发得快，发完就可以先回家。
+- 不行，还是都由你来发吧，我累了。
+高会计: 跟去年比已经好多了，去年仓库里又拥挤又乱。 | Dibandingkan tahun lalu sudah jauh lebih baik, tahun lalu gudang penuh sesak dan kacau.
+大文: 是啊，今年这么有序，是因为你整理了流程。 | Iya, tahun ini setertib ini karena kamu merapikan alur kerjanya.
+- 是啊，可是今年发错的包裹还是那么多。
+- 去年是谁负责的？我已经想不起来了。
+
+@ hsk6-45 | hutong | Beberapa hari setelah kebakaran, Da Wen (peran Anda) menemui Pak Qin (秦老板), pemilik kedai tua itu.
+秦老板: 开了三十年的店，最后竟然是这样的局面。我还是回老家养老吧。 | Kedai yang kubuka tiga puluh tahun, akhirnya malah begini. Lebih baik aku pulang kampung saja.
+大文: 您别灰心，我们一起把店重新开起来，好不好？ | Jangan putus asa. Bagaimana kalau kita buka lagi kedainya bersama-sama?
+- 也好，您年纪大了，早就该休息了。
+- 那太可惜了，店里的那台老机器能不能卖给我？
+秦老板: 你们夏天不是已经放弃这家店了吗？ | Bukankah musim panas lalu kalian sudah melepaskan kedai ini?
+大文: 那时候钱不够，现在公司的情况好多了。 | Waktu itu uangnya tidak cukup, sekarang keadaan perusahaan jauh lebih baik.
+- 是啊，所以我只{zhǐ}是来看看您。
+- 那时候是您自己不愿意把店转让给我们的。
+秦老板: 那名字要改成“山里的咖啡”吧？老客人会不习惯的。 | Berarti namanya harus diganti “Kopi dari Gunung”? Pelanggan lama tidak akan terbiasa.
+大文: 不改，还用原来的名字，您继续当{dāng}店长{zhǎng}。 | Tidak, tetap memakai nama lama, dan Bapak tetap menjadi kepala kedai.
+- 要改，不过我们会先通知老客人。
+- 当{dāng}然要改，现在的潮流是用英文名字。
+秦老板: 我当{dāng}店长{zhǎng}？那装修和咖啡豆呢？ | Aku jadi kepala kedai? Lalu renovasi dan biji kopinya?
+大文: 都由我们负责，您最会跟客人打交道。 | Semua kami yang urus, Bapak yang paling pandai menghadapi tamu.
+- 装修的钱，可能要您自己出了。
+- 都由您自己决定，我们公司只{zhǐ}负责收钱。
+秦老板: 这真是一个机遇！听你这么说，我又有动力了！ | Ini benar-benar sebuah peluang! Mendengarmu, aku jadi bersemangat lagi!
+大文: 太好了！我们先谈合同，春节以前重新开门。 | Bagus! Kita bahas kontraknya dulu, lalu buka lagi sebelum Imlek.
+- 那您明天就开门吧，老客人都在等您。
+- 您先别高兴，这件事我们公司还{hái}没有决定呢。
+
+@ hsk6-46 | kamar | Kalungnya sudah ditemukan. Ani menceritakan semuanya kepada Nenek Buyut (太奶奶).
+太奶奶: 安妮，你们一上午都在找什么呢？ | Ani, sepanjang pagi kalian mencari apa?
+安妮: 太奶奶，对不起，我差点儿把您的项链弄丢了。 | Nek, maaf, saya hampir menghilangkan kalung Nenek.
+- 太奶奶，我们在找线索，跟山山玩呢。
+- 没什么，山山的娃娃不见了，找到了。
+太奶奶: 弄丢了？你昨天不是放回盒子里了吗？ | Hilang? Bukankah kemarin sudah kamu kembalikan ke kotaknya?
+安妮: 是放回去了，可是早上一看，盒子是空{kōng}的。 | Memang sudah, tetapi pagi ini waktu saya lihat, kotaknya kosong.
+- 没有，我一直戴着，连睡觉也没有摘下来。
+- 我怕弄坏，就交给大文保管了。
+太奶奶: 那是在哪儿找到的？ | Lalu ditemukan di mana?
+安妮: 在山山的房间里，她把项链挂在了塔顶上。 | Di kamar Shanshan, dia menggantungkan kalungnya di puncak menara mainannya.
+- 在沙发下面，是馒头把它叼过{guò}去的。
+- 在我自己的包里，是我昨天晚上放进去又忘了。
+太奶奶: 原来真相是这样！她拿项链做什么呢？ | Ternyata begitu kebenarannya! Untuk apa dia mengambil kalung itu?
+安妮: 她想给娃娃做一条一样的，又怕“年”来拿。 | Dia ingin membuatkan yang sama untuk bonekanya, tetapi takut diambil monster Nian.
+- 她想知道，珍珠放在醋里会怎么样。
+- 她想明天带到幼儿园去，给小朋友们看看。
+太奶奶: 我五岁的时候，也偷偷戴过{guo}它！她喜欢，可见它还有_用处。 | Waktu umur lima tahun, Nenek juga diam-diam memakainya! Dia menyukainya, berarti kalung ini masih berguna.
+安妮: 原来您小时候也这么淘气，那我就放心了。 | Ternyata waktu kecil Nenek juga senakal ini, saya jadi lega.
+- 那我现在就把它还给您，您自己戴吧。
+- 您别总是替山山说话，她这次是真的做错了。
+
+@ hsk6-47 | kota@malam+telepon | Malam pertama Ani di Semarang (三宝垄). Da Wen menelepon dari Beijing.
+大文: 安妮，到三宝垄了吧？一切都顺利吗？ | Ani, sudah sampai di Semarang? Semuanya lancar?
+安妮: 别提了，我的箱子被送到别的城市去了。 | Jangan ditanya, koperku terkirim ke kota lain.
+- 很顺利，箱子一下飞机就拿到了。
+- 还{hái}没有呢，我们现在还{hái}在雅加达的机场等飞机。
+大文: 啊？电脑和录音笔都在里面，那你怎么工作？ | Hah? Komputer dan alat perekammu ada di dalamnya, lalu bagaimana kamu bekerja?
+安妮: 多亏哈山的朋友，他把自己的电脑借给我了。 | Untung ada teman Hasan, dia meminjamkan komputernya kepadaku.
+- 没有办法，我只{zhǐ}好白白等三天了。
+- 没关系，我干脆去买了一台新的，花了不少钱。
+大文: 那就好。爸爸呢？医生说他不宜走太多路。 | Syukurlah. Bagaimana Ayah? Kata dokter dia tidak boleh terlalu banyak berjalan.
+安妮: 他毫不在乎，说要趁走得动，多看看。 | Dia tidak peduli sama sekali, katanya mau melihat-lihat selagi masih kuat berjalan.
+- 他有点儿累，一直在酒店里休息。
+- 他觉得这里太热，明天就要回去了。
+大文: 哈哈，真像他说的话！今天见到那位老太太了吗？ | Haha, khas Ayah sekali! Hari ini sudah bertemu nenek itu?
+安妮: 见到了，一个下午就录了一百多个词。 | Sudah, dalam satu sore saja aku merekam seratus kata lebih.
+- 还没有，她家里人说她最近身体不好。
+- 见到了，可是她什么词也不记得了。
+大文: 太好了！山山天天问，妈妈什么时候回来。 | Bagus sekali! Setiap hari Shanshan bertanya kapan mamanya pulang.
+安妮: 告诉她，再过{guò}两个多星期，我就回去了。 | Bilang kepadanya, dua minggu lebih sedikit lagi aku pulang.
+- 告诉她，妈妈很忙，让她别总是问。
+- 那你明天就带她来吧，老太太想见她。
+
+@ hsk6-48 | kampus | Seusai presentasi, peneliti muda bernama Lina (丽娜) menghampiri Ani.
+丽娜: 安妮老师，您好！我叫丽娜，在新加坡读博士。 | Bu Ani, selamat siang! Saya Lina, sedang menempuh program doktor di Singapura.
+安妮: 你好！你也是研究语言学的吗？ | Halo! Kamu juga meneliti linguistik?
+- 你好！新加坡的会议什么时候开始？
+- 你好！你是来参加明天的直播的吗？
+丽娜: 是的。您录音里的那位老太太，恰好是我的外婆！ | Ya. Nenek dalam rekaman Ibu itu kebetulan nenek saya!
+安妮: 真的？世界真小！她最近身体好吗？ | Benarkah? Dunia sempit sekali! Belakangan ini beliau sehat?
+- 真的？那你能把录音还给我吗？
+- 太好了！那你能介绍我认识她吗？
+丽娜: 很好，她天天练习用普通话说“妈妈”，说下次要说给您听。 | Sehat, setiap hari beliau berlatih mengucapkan “mama” dalam bahasa Mandarin, katanya untuk Ibu dengar nanti.
+安妮: 听你这么说，我的辛苦总算有了回报。 | Mendengarmu berkata begitu, jerih payah saya akhirnya terbalas.
+- 她年纪大了，别让她练习得太累。
+- 那你应该每天都教她说更多的普通话。
+丽娜: 我本来不打算来，看到您的报告，就特地改了机票。 | Semula saya tidak berniat datang. Begitu melihat judul presentasi Ibu, saya khusus mengubah tiket.
+安妮: 谢谢你！愿意跟我一起把这个研究做下去吗？ | Terima kasih! Maukah kamu meneruskan penelitian ini bersama saya?
+- 其实你在新加坡看网上直播也可以，还{hái}便宜得{de}多呢。
+- 改机票很贵吧？你花了多少钱？
+丽娜: 太愿意了！再过{guò}二十年，这些词可能就没有人会说了。 | Mau sekali! Dua puluh tahun lagi mungkin tidak ada lagi yang bisa mengucapkan kata-kata ini.
+安妮: 那我们找个安静的地方，一边吃饭一边聊吧。 | Kalau begitu kita cari tempat yang tenang, mengobrol sambil makan.
+- 所以这些词也就没有什么用处了。
+- 那不着急，等你毕业以后再说吧。
+
+@ hsk6-49 | desa@malam | Malam setelah museum dibuka. Ani dan Paman (舅舅) mengobrol di halaman sambil minum kopi.
+舅舅: 安妮，你还记得几年前第一次来我们村的时候吗？ | Ani, kamu masih ingat waktu pertama kali datang ke desa kami beberapa tahun lalu?
+安妮: 记得，路很窄，山上到处是倒{dǎo}下的树。 | Ingat, jalannya sempit, di gunung pohon tumbang di mana-mana.
+- 记得，那时候博物馆已经开馆了。
+- 不记得了，那时候我还没有来中国。
+舅舅: 现在连博物馆都有了！我今天讲得怎么样？我忘了好几句。 | Sekarang museum pun sudah ada! Pidatoku tadi bagaimana? Ada beberapa kalimat yang kulupakan.
+安妮: 讲得真好，秦老板的眼睛都红了。 | Bagus sekali, mata Pak Qin sampai merah.
+- 有点儿长{cháng}，差一点儿就超过{guò}半个小时了。
+- 声音太小了，后面的人都没有听见。
+舅舅: 哈哈！有人问我，村子为{wèi}何能有今天，你说呢？ | Haha! Ada yang bertanya kepadaku mengapa desa ini bisa seperti sekarang. Menurutmu?
+安妮: 因为每个人都没有放弃，一直往前走。 | Karena setiap orang tidak menyerah dan terus melangkah maju.
+- 因为县里给了很多钱，别的村子没有。
+- 因为这里的风景比别的地方漂亮。
+舅舅: 说得对！以后大文再忙，你们依旧会常来吧？ | Betul! Nanti sesibuk apa pun Da Wen, kalian tetap akan sering datang, kan?
+安妮: 当{dāng}然，山山的树还在这儿，我们每年都来。 | Tentu, pohon Shanshan masih di sini, kami akan datang setiap tahun.
+- 未必，山山快上小学了，没有时间。
+- 会的，不过下次我们想住在县城的酒店里。
+舅舅: 好！夜里冷，多穿一件衣服，以免感冒。来，再喝一杯。 | Bagus! Malam hari dingin, pakai baju selapis lagi supaya tidak masuk angin. Ayo, minum secangkir lagi.
+安妮: 谢谢舅舅，这是我喝过{guo}的最好的咖啡。 | Terima kasih, Paman, ini kopi terbaik yang pernah saya minum.
+- 不喝了，再喝我今天就睡不着{zháo}了。
+- 谢谢舅舅，家里有没有热茶？我更想喝茶。

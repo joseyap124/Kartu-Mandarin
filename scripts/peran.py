@@ -52,9 +52,9 @@ def chapters():
 def main():
     stories = {s['bab']: s for s in load('readings.json') if s.get('bab')}
     places = set(re.findall(r"^  '?([a-z-]+)'?: \(", (ROOT / 'web/lib/places.js').read_text(), re.M))
-    out, problems, stats = {}, 0, dict.fromkeys(('n', 'long', 'short'), 0)
+    out, problems = {}, 0
     for path in sorted((ROOT / 'scripts/bab').glob('peran-*.txt')):
-        lv = int(path.stem[-1]); lessons = load(f'lessons-{lv}.json'); known = known_words(lessons)
+        lv = int(path.stem[-1]); lessons = load(f'lessons-{lv}.json'); known = known_words(lessons); stats = dict.fromkeys(('n', 'long', 'short'), 0)
         # The glossaries: names, and the words above the level that the stories up to this one explain.
         gls, met = {}, {h: v for c in lessons for h, v in stories[c['id']]['gl'].items() if v[0][0].isupper()}
         read, told = {}, set()  # the words the stories have used
@@ -116,10 +116,10 @@ def main():
         miss = [c['id'] for c in lessons if c['id'] not in out]
         print(f'HSK {lv}: {len(lessons) - len(miss)} dialog', f"· belum: {' '.join(miss)}" if miss else '')
         problems += bool(miss)
-    for key in ('long', 'short'):
-        share = stats[key] / max(1, stats['n'])
-        print(f"jawaban benar satu-satunya yang ter{'panjang' if key == 'long' else 'pendek'} {share:.0%}")
-        problems += share > .4
+        for key in ('long', 'short'):
+            share = stats[key] / max(1, stats['n'])
+            print(f"HSK {lv}: jawaban benar satu-satunya yang ter{'panjang' if key == 'long' else 'pendek'} {share:.0%}")
+            problems += share > .4
     if '--check' in sys.argv: sys.exit(1 if problems else 0)
     path = ROOT / 'web/roles.json'
     path.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')))

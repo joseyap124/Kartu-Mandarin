@@ -462,7 +462,7 @@ test('bab berisi beberapa teks: setiap teks punya kata, percakapan atau bacaan, 
 test('bab: urutan pelajaran, yang selesai, dan yang berikutnya', () => {
   assert.deepEqual(flowOf(LESSONS[0]), ['pinyin', 'teks-1', 'teks-2', 'teks-3', 'kalimat', 'tes']);
   for (const c of LESSONS) {
-    assert.deepEqual([Boolean(c.py), Boolean(c.hz)], [c.lv === 1, (c.lv === 1 && c.n > 6) || (c.lv > 1 && c.lv < 6)], c.id);
+    assert.deepEqual([Boolean(c.py), Boolean(c.hz)], [c.lv === 1, c.lv > 1 || c.n > 6], c.id);
     const flow = flowOf(c);
     assert.equal(flow.length, c.tx.length + 2 + Boolean(c.py) + Boolean(c.hz));
     assert.equal(flow.indexOf('hanzi') < 0, !c.hz);
@@ -523,10 +523,10 @@ test('main peran: satu tokoh di setiap percakapan, jawabannya ada di antara tiga
   }
 });
 
-test('main peran HSK 5: satu percakapan di akhir setiap cerita, setiap giliran punya satu jawaban yang benar', () => {
+test('main peran HSK 5–6: satu percakapan di akhir setiap cerita, setiap giliran punya satu jawaban yang benar', () => {
   const roles = read('roles.json');
   const list = LESSONS.filter((c) => c.tx.some((x) => x.rp));
-  assert.deepEqual(list.map((c) => c.id), LESSONS.filter((c) => c.lv === 5).map((c) => c.id));
+  assert.deepEqual(list.map((c) => c.id), LESSONS.filter(inParts).map((c) => c.id));
   assert.deepEqual(Object.keys(roles).sort(), list.map((c) => c.id).sort());
   for (const c of list) {
     assert.deepEqual(c.tx.map((x) => Boolean(x.rp)), c.tx.map((_, k) => k === c.tx.length - 1), `${c.id}: sesudah bagian terakhir`);
@@ -541,9 +541,9 @@ test('main peran HSK 5: satu percakapan di akhir setiap cerita, setiap giliran p
   }
 });
 
-test('rangkai kalimat: setiap pola di bab HSK 1–5 punya tabelnya, dan setiap arti hanya cocok dengan satu susunan', () => {
+test('rangkai kalimat: setiap pola di bab HSK 1–6 punya tabelnya, dan setiap arti hanya cocok dengan satu susunan', () => {
   const swap = read('swap.json');
-  const want = LESSONS.filter((c) => c.lv < 6).flatMap((c) => c.g.map((_, k) => `${c.id}-${k + 1}`));
+  const want = LESSONS.flatMap((c) => c.g.map((_, k) => `${c.id}-${k + 1}`));
   assert.deepEqual(Object.keys(swap).sort(), want.sort());
   for (const [id, list] of Object.entries(swap)) for (const x of list) {
     assert.ok(x.o.length >= 1 && x.o.length <= 3 && x.o.every((o) => o.length >= 2 && o.length <= 4) && x.w.length === x.o.length, id);

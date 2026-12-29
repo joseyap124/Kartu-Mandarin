@@ -240,7 +240,7 @@ def cast(story, sizes, known):
             # 小月 before 月…: a longer name hides the shorter one in it.
             hits = {}
             for n in sorted(known, key=len, reverse=True):
-                if n in ('大家', '同学', '学生', '老师', '先生', '老板', '男人', '女士', '老人', '邻居', '同学们', '叔叔', '记者'): continue  # not one person
+                if n in ('大家', '同学', '学生', '老师', '先生', '老板', '男人', '女士', '老人', '邻居', '同学们', '叔叔', '记者', '小伙子', '老教授'): continue  # not one person
                 at = text.find(n)
                 if at >= 0: hits[n] = at; text = text.replace(n, '〇' * len(n))
             speakers = sorted(hits, key=hits.get)
@@ -375,7 +375,8 @@ def main():
             icon, places = scenes.get(c['id'], ('', []))
             if not icon or len(places) != (len(story['tx']) if 'tx' in story else 1): errs.append(f"gambar.txt: perlu satu gambar dan {len(story.get('tx', [1]))} tempat")
             if c['id'] in roles: texts[-1]['rp'] = 1  # its dialogue with a role to play comes after the last part
-            for k, (x, who) in enumerate(zip(texts, cast(story, parts[0], people))): x.update(pl=places[min(k, len(places) - 1)] if places else 'rumah', **({'by': who} if who else {}))
+            # 舅舅 is drawn as the farmer of HSK 6; the one of HSK 5 is somebody else (CLAUDE.md, "Kesinambungan cerita bab").
+            for k, (x, who) in enumerate(zip(texts, cast(story, parts[0], people - {'舅舅'} if lv < 6 else people))): x.update(pl=places[min(k, len(places) - 1)] if places else 'rumah', **({'by': who} if who else {}))
             print(f"{c['id']} {c['t']} · {story['t']} ({len(share[c['id']])} kata): {' · '.join(g['w'] for g in gs)} ({len(gs) + sum(len(g['x']) for g in gs)} soal)" + (f" · kata per teks {' '.join(str(x['w']) for x in texts)}, hanzi {story['n']}" if 'tx' in story else ''))
             if above: errs.append('DI ATAS LEVEL: ' + ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items()))
             if report['unknown']: errs.append('TIDAK DI KAMUS: ' + ' '.join(sorted(report['unknown'])))

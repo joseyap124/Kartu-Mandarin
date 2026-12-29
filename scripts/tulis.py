@@ -67,7 +67,7 @@ PICTURES = set(load('pictures.json')['p'])
 FONT_OFF = set()  # hanzi the font of the app lacks; filled by main()
 START = {'b': 'bo1', 'p': 'po1', 'm': 'mo1', 'f': 'fo2', 'd': 'de2', 't': 'te4', 'n': 'ne4', 'l': 'le4', 'g': 'ge1', 'k': 'ke1', 'h': 'he1', 'j': 'ji1', 'q': 'qi1', 'x': 'xi1'}
 END = {'ao': 'ao4', 'a': 'a1', 'i': 'yi1'}
-MORE = {'李': ['lǐ'], '糊': ['hú'], '伍': ['wǔ']}  # in no word of the levels with this tone
+MORE = {'李': ['lǐ'], '糊': ['hú'], '伍': ['wǔ'], '甥': ['shēng'], '稼': ['jià'], '屈': ['qū'], '笼': ['lóng'], '萄': ['táo']}  # in no word of the levels with this tone
 TONES = {'\u0304': 1, '\u0301': 2, '\u030c': 3, '\u0300': 4}
 VOWEL = re.compile(r'[iu]?[aeo][iour]?|[iuü]+')
 
