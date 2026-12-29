@@ -293,7 +293,10 @@ test('statistics show answers logged today', async () => {
   await page.waitForSelector('.stats3');
   assert.match(await page.locator('.stats3').innerText(), /2\s*jawaban, 30 hari[\s\S]*50%/);
   assert.equal(await page.locator('.bcol').count(), 30);
+  assert.equal(await page.locator('.wayring').first().getAttribute('aria-label'), 'HSK 1: 0 dari 15 bab lulus, 0 bintang');
   await shot(page, '16-stats');
+  await page.locator('.wayring').nth(1).click(); // its chapters
+  await page.waitForSelector('.map[data-lv="2"]');
   assert.deepEqual(errors, []);
 });
 

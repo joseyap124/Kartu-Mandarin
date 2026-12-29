@@ -1,7 +1,8 @@
 // Browser tests: the tab Belajar. The map of a level, the sheet of a chapter, and the way from one lesson to the next.
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { device, fakeDrive, fakeEar, landed, noOverflow, open, question, seed, shot, state, still, stubSpeech, sync, textIs, visit as go } from './helpers.js';
+import { readFileSync } from 'node:fs';
+import { KEY, device, fakeDrive, fakeEar, landed, noOverflow, open, question, seed, shot, state, still, stubSpeech, sync, textIs, visit as go } from './helpers.js';
 import { answer, begun, cardsIn, chapter, LESSONS, LEVELS, look, of, play } from './lesson.js';
 
 const HSK1 = LESSONS.filter((c) => c.lv === 1);
@@ -206,7 +207,11 @@ describe('bab', { concurrency: 3 }, () => {
     assert.equal((await state(page)).decks.some((d) => /^hsk/.test(d.src)), false);
     await go(page, '#langkah/hsk1-44-teks-1');
     await begun(page);
+    // The sets of the chapter first, so that the lesson opens at once, and those of the rest of the level behind it.
+    const whole = () => page.waitForFunction((key) => JSON.parse(localStorage.getItem(key)).decks.filter((d) => /^hsk1-/.test(d.src)).length === 19, KEY);
+    await whole();
     let S = await state(page);
+    assert.deepEqual(S.decks.filter((d) => /^hsk1-/.test(d.src)).map((d) => d.src), JSON.parse(readFileSync(new URL('../web/decks/index.json', import.meta.url))).decks.map((d) => d.id).filter((d) => /^hsk1-/.test(d)));
     const id = S.decks.find((d) => d.src === sets[0]).id;
     // A set that was deleted comes back alone, and the lessons wait for it: what is left of the words does not count as all.
     await seed(page, (s) => { s.decks = s.decks.filter((d) => d.src !== sets[1]); for (const c of cardsIn(s, ch)) c.lv = 1; });
@@ -215,6 +220,7 @@ describe('bab', { concurrency: 3 }, () => {
     await stubSpeech(page);
     await go(page, '#langkah/hsk1-44-teks-1');
     await begun(page);
+    await whole();
     S = await state(page);
     assert.deepEqual([cardsIn(S, ch).length, S.decks.filter((d) => /^hsk1-/.test(d.src)).length], [ch.w, 19]);
     await go(page, `#deck/${id}`);

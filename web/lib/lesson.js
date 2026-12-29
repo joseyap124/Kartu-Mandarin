@@ -34,8 +34,14 @@ export const noted = (key, k) => key + 'abcdefgh'[k];
  * chapters that were written anew: BEFORE.)
  */
 export const CHAPTERS = { 1: [41, 15], 2: [21, 15], 3: [31, 18], 4: [31, 20], 5: [1, 45], 6: [1, 49] };
+/** What is saved of the chapters of a level, in their order. */
+const pathIn = (lv, path) => Array.from({ length: CHAPTERS[lv][1] }, (_, k) => path[`hsk${lv}-${String(CHAPTERS[lv][0] + k).padStart(2, '0')}`] || {});
 /** How many chapters of a level were passed. */
-export const passedIn = (lv, path = {}) => Array.from({ length: CHAPTERS[lv][1] }, (_, k) => `hsk${lv}-${String(CHAPTERS[lv][0] + k).padStart(2, '0')}`).filter((id) => (path[id] || {}).d).length;
+export const passedIn = (lv, path = {}) => pathIn(lv, path).filter((p) => p.d).length;
+
+const LESSON_STAR = /^(s[a-z]|y|z)$/; // sa, sb … of the texts, sk of the sentences, y Pinyin, z Hanzi
+/** All stars earned in the chapters of a level: those of their lessons and of their tests. */
+export const starsIn = (lv, path = {}) => pathIn(lv, path).reduce((sum, p) => sum + starsOf('tes', p) + Object.keys(p).reduce((n, k) => n + (LESSON_STAR.test(k) ? Math.min(3, p[k]) : 0), 0), 0);
 
 /** The lessons of a chapter in the order they are taken: pinyin, teks-1, teks-2 …, hanzi, kalimat, tes. */
 export const flowOf = (ch) => [...(ch.py ? ['pinyin'] : []), ...ch.tx.map((_, k) => `teks-${k + 1}`), ...(ch.hz ? ['hanzi'] : []), 'kalimat', 'tes'];

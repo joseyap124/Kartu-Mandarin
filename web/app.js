@@ -28,7 +28,7 @@ import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
 import { addDays, dayOf as localDay, daysFrom, mondayOf, streakOn } from './lib/days.js';
 import { buildLevelMix, afterLevel, levelStep, shortMeaning, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
-import { CHAPTERS, PASS as LESSON_PASS, carryOver, currentChapter, examplesOf, familiar, flowOf, goalsOf, hearable, hearing, inParts, linesOf, meantBy, nextPart, nextStep, noteStep, noted, partsOf, passedIn, patternsOf, piecesOf, rolePlan, sentencePlan as sentenceStep, stagesOf, starsFor, starsOf, stepAt, stepsDone, storyOrder, storyPart, testPlan, textCards, textDone, wordChoices, wordPlan } from './lib/lesson.js';
+import { CHAPTERS, PASS as LESSON_PASS, carryOver, currentChapter, examplesOf, familiar, flowOf, goalsOf, hearable, hearing, inParts, linesOf, meantBy, nextPart, nextStep, noteStep, noted, partsOf, passedIn, starsIn, patternsOf, piecesOf, rolePlan, sentencePlan as sentenceStep, stagesOf, starsFor, starsOf, stepAt, stepsDone, storyOrder, storyPart, testPlan, textCards, textDone, wordChoices, wordPlan } from './lib/lesson.js';
 import { disc, lineOf, ringOf, scenery, wayOf } from './lib/path-map.js';
 import { picture, pictureOf, usePictures } from './lib/places.js';
 import { person } from './lib/people.js';
@@ -1528,9 +1528,42 @@ const tapWords = (text) => cutWords(text).map((x) => {
 }).join('');
 /** After words were added, changed or removed in the sets: Cari and the word pages know them at once. */
 const wordsChanged = () => { dictReady = loadDict(); };
+let dictRun = 0;
+/**
+ * The same after sets of the library were added while a lesson opens: in quiet moments, a little at a time. The lesson
+ * does not wait for it, because the words of the library are in dict.json and known already.
+ */
+function wordsAdded() {
+  if (!dictFile) { wordsChanged(); return; }
+  const run = ++dictRun;
+  idleRun(readDict(), 60).then((read) => { if (run === dictRun) useDict(read); }).catch(() => {});
+}
+/** The words that the glossaries of the texts on screen added (names, words above the level): a dictionary read anew keeps them. */
+const GLOSS = new Map();
+const glossary = (gl) => Object.entries(gl || {}).forEach(([h, [p, m]]) => {
+  GLOSS.set(h, [[p, m, '']]);
+  if (DICT && !DICT.has(h)) DICT.set(h, GLOSS.get(h));
+});
 async function loadDict() {
+  dictRun += 1;
+  try {
+    if (!dictFile) { const r = await fetch('dict.json'); if (r.ok) dictFile = Object.entries(await r.json()); }
+  } catch (e) { /* offline without cache: own sets still work */ }
+  const reading = readDict();
+  let r;
+  do r = reading.next(); while (!r.done);
+  useDict(r.value);
+}
+function useDict([map, words]) {
+  GLOSS.forEach((row, h) => { if (!map.has(h)) map.set(h, row); });
+  WORDS = words;
+  DICT = map;
+}
+/** Reads the words of dict.json and of the sets, stopping now and then (see idleRun). */
+function* readDict() {
   const map = new Map();
   const words = [];
+  map.maxLen = 1;
   const add = (h, p, m) => {
     if (!h || !/\p{Script=Han}/u.test(h)) return;
     // One line per reading: the same word from two sets (xuéshēng / xuésheng) merges its meanings,
@@ -1544,19 +1577,22 @@ async function loadDict() {
       row[1] = [...new Set([...splitMeaning(row[1]), ...splitMeaning(m)])].join(', ');
     }
     map.set(h, list);
+    if (h.length > map.maxLen) map.maxLen = Math.max(map.maxLen, [...h].length);
   };
-  try {
-    if (!dictFile) { const r = await fetch('dict.json'); if (r.ok) dictFile = Object.entries(await r.json()); }
-    (dictFile || []).forEach(([h, list]) => list.forEach(([p, m, deck]) => { add(h, p, m); words.push({ h, p, m, deck }); }));
-  } catch (e) { /* offline without cache: own sets still work */ }
-  S.decks.forEach((d) => d.cards.forEach((c) => {
-    const h = String(c.h).trim();
-    add(h, c.p, c.m);
-    if (h) words.push({ h, p: c.p, m: c.m, ex: c.ex, deck: d.src || d.id, own: !d.src, dict: !!d.dict });
-  }));
-  WORDS = words;
-  map.maxLen = Math.max(1, ...[...map.keys()].map((k) => [...k].length));
-  DICT = map;
+  let n = 0;
+  for (const [h, list] of dictFile || []) {
+    for (const [p, m, deck] of list) { add(h, p, m); words.push({ h, p, m, deck }); }
+    if (++n % 25 === 0) yield;
+  }
+  for (const d of [...S.decks]) {
+    for (const c of [...d.cards]) {
+      const h = String(c.h).trim();
+      add(h, c.p, c.m);
+      if (h) words.push({ h, p: c.p, m: c.m, ex: c.ex, deck: d.src || d.id, own: !d.src, dict: !!d.dict });
+      if (++n % 25 === 0) yield;
+    }
+  }
+  return [map, words];
 }
 
 let popAt = 0; // where the page stood when the box opened
@@ -2365,6 +2401,10 @@ async function fetchSet(entry) {
   return file;
 }
 
+/** Files of sets that are likely to be added next, read ahead: { set id: its file, on the way }. */
+const WARM = new Map();
+const warmSet = (e) => { if (!WARM.has(e.id)) { const f = fetchSet(e); WARM.set(e.id, f); f.catch(() => WARM.delete(e.id)); } };
+
 let syncing = null;
 /** Adds new auto sets and updates added sets whose file changed. */
 function syncDecks({ quiet = true } = {}) {
@@ -2405,7 +2445,8 @@ function syncDecks({ quiet = true } = {}) {
 
 /** Puts a set of the library in the app; how many cards came with it, 0 when it was there already. */
 async function addSet(e) {
-  const deck = deckFromFile(await fetchSet(e));
+  const deck = deckFromFile(await (WARM.get(e.id) || fetchSet(e)));
+  WARM.delete(e.id);
   if (S.decks.some((d) => d.src === e.id)) return 0;
   S.decks.push(deck);
   S.removed = S.removed.filter((x) => x !== e.id);
@@ -2805,7 +2846,7 @@ function readView(_, rawId) {
     const p = own ? ownPassage(own) : all.find((x) => x.id === id);
     if (!p) { location.replace('#read'); return; }
     // Glossary words (names, words above the level) join the tap-a-word dictionary.
-    Object.entries(p.gl).forEach(([h, [py0, m]]) => { if (!DICT.has(h)) DICT.set(h, [[py0, m, '']]); });
+    glossary(p.gl);
     renderRead(p, all);
   });
 }
@@ -2945,7 +2986,7 @@ const gramLv = (raw) => Math.min(6, Math.max(1, Number(raw) || S.set.gramLv || 1
 const mixHz = (t) => esc(t).replace(/…*[\p{Script=Han}＋][\p{Script=Han}…＋]*/gu, (m) => `<span class="hz" lang="zh-CN">${zh(m)}</span>`);
 /** An example: tappable words with pinyin, the key words marked. */
 const gramEx = ([, words, , keys]) => readWords(words, { keys });
-const gramGlossary = (pts) => pts.forEach((p) => Object.entries(p.gl || {}).forEach(([h, [p0, m]]) => { if (DICT && !DICT.has(h)) DICT.set(h, [[p0, m, '']]); }));
+const gramGlossary = (pts) => pts.forEach((p) => glossary(p.gl));
 
 function gramListView(_, raw) {
   const lv = gramLv(raw);
@@ -4489,7 +4530,12 @@ const lessonPassed = (ch) => Boolean(pathLog()[ch.id]?.d);
 /** How much of a chapter is finished, 0 to 1. One that was passed is, also when it has got more lessons since. */
 const chapterPart = (ch, steps = lessonSteps(ch)) => (lessonPassed(ch) ? 1 : steps.filter(Boolean).length / steps.length);
 /** The level of a chapter or of an HSK set ("hsk3-05" → 3), or 0 when this is neither. */
-const levelIn = (id) => { const lv = Number(/^hsk(\d)-\d\d$/.exec(id || '')?.[1]); return lv >= 1 && lv <= PATH_TOP ? lv : 0; };
+const levelsIn = new Map(); // asked for every word of the dictionary when a lesson opens
+function levelIn(id) {
+  let lv = levelsIn.get(id);
+  if (lv === undefined) { lv = Number(/^hsk(\d)-\d\d$/.exec(id || '')?.[1]); lv = lv >= 1 && lv <= PATH_TOP ? lv : 0; levelsIn.set(id, lv); }
+  return lv;
+}
 const babLv = (raw) => Math.min(PATH_TOP, Math.max(1, Number(raw) || S.set.babLv || 1));
 
 /**
@@ -4602,6 +4648,7 @@ function mapView(all, lv, open) {
   // A first look at the map shows the chapter to go on with, or the one just learned; coming back restores where it was scrolled.
   const look = open || all.find((c) => c.id === learnt) || now;
   learnt = '';
+  warmSoon(now);
   if (look && !scrollAt.has(entry)) window.scrollTo(0, Math.max(0, points[all.indexOf(look)][1] - innerHeight * (open ? 0.2 : 0.42)));
 }
 addEventListener('resize', () => {
@@ -4688,6 +4735,32 @@ function chapterSheet(ch, still = false) {
     <p class="can">Setelah bab ini, Anda bisa ${esc(ch.can)}.</p>
     <ol class="lsteps">${flowOf(ch).map(row).join('')}</ol>
     ${lessonReady(ch) && lessonCards(ch).length ? `<h3>Latihan lain</h3><div class="tools more">${[['flash', 'cards', 'Kartu'], ['listen', 'ear', 'Dengar'], ['tones', 'tone', 'Nada'], ['write', 'pen', 'Tulis'], ['match', 'match', 'Cocokkan'], ['review', 'review', 'Ulasan']].map(chip).join('')}</div>` : ''}`, { ch: ch.id, still });
+  warmSoon(ch);
+}
+
+/** The sets of the level of a chapter that are not in the app yet, and reading ahead those that its first lesson will add. */
+const setsLacking = async (ch) => (S.library.length ? S.library : (await getJSON('index.json', { remote: false })).decks).filter((e) => levelIn(e.id) === ch.lv && !setFrom(e.id));
+async function warmSets(ch) {
+  if (navigator.connection?.saveData || lessonReady(ch)) return;
+  const some = S.decks.some((d) => levelIn(d.src) === ch.lv);
+  (await setsLacking(ch)).filter((e) => !some || ch.k[e.id]).forEach(warmSet);
+}
+/** The same once the screen that leads to the lesson stands. */
+const warmSoon = (ch) => { if (ch && !lessonReady(ch)) setTimeout(() => warmSets(ch).catch(() => {}), 400); };
+
+/** After a lesson has added the sets it needs (`n` words): the others of `sets`, one by one so that nothing stutters, in the order of the library. */
+async function restOfLevel(ch, sets, n) {
+  for (const e of sets) {
+    if (setFrom(e.id)) continue;
+    n += await addSet(e).catch(() => 0);
+    await new Promise((ok) => (window.requestIdleCallback ? requestIdleCallback(ok, { timeout: 100 }) : setTimeout(ok, 0)));
+  }
+  if (!n) return;
+  const at = new Map(sets.map((e, i) => [e.id, i]));
+  const mine = S.decks.filter((d) => at.has(d.src)).sort((a, b) => at.get(a.src) - at.get(b.src));
+  S.decks = [...S.decks.filter((d) => !at.has(d.src)), ...mine];
+  save(); wordsAdded();
+  toast(sets.length ? `HSK ${ch.lv} masuk ke Set saya: ${n} kata.` : `${n} kata masuk ke Set saya.`);
 }
 
 /**
@@ -4703,22 +4776,23 @@ async function openLesson(id, name) {
   if (!story) return null;
   if (!flowOf(ch).includes(name)) return { ch }; // not every chapter has a Pinyin or Hanzi lesson
   let cards = lessonCards(ch);
+  if (step !== 'pinyin' && step !== 'hanzi') await dictReady;
   if (step !== 'pinyin' && step !== 'hanzi' && !lessonReady(ch)) {
-    const sets = (S.library.length ? S.library : (await getJSON('index.json', { remote: false })).decks).filter((e) => levelIn(e.id) === ch.lv && !setFrom(e.id));
+    const sets = await setsLacking(ch);
     const need = sets.filter((e) => ch.k[e.id]);
     if (step === 'kalimat') { // sentences with its words are made without the sets too
       const files = await Promise.all(need.map(fetchSet));
       cards = [...cards, ...files.flatMap((f) => f.cards.filter((c) => ch.k[f.id].includes(Number(c.id))))];
     } else {
       const some = S.decks.some((d) => levelIn(d.src) === ch.lv);
-      const n = (await Promise.all((some ? need : sets).map(addSet))).reduce((a, b) => a + b, 0);
-      if (n) { save(); wordsChanged(); toast(some ? `${n} kata masuk ke Set saya.` : `HSK ${ch.lv} masuk ke Set saya: ${n} kata.`); }
+      const n = (await Promise.all(need.map(addSet))).reduce((a, b) => a + b, 0);
       cards = lessonCards(ch);
+      setTimeout(() => restOfLevel(ch, some ? [] : sets, n).catch(() => {}), calm() ? 0 : 450); // when the lesson stands
     }
   }
   if (!inParts(ch) && step === 'teks') await loadSwaps();
   if (step === 'pinyin' || step === 'hanzi') return openWriting(ch, all, story, step);
-  await dictReady;
+  await dictReady; // without dict.json the words of the sets just added are needed
   if (tradOn()) await loadTrad();
   gramGlossary([story]);
   const lines = linesOf(story);
@@ -5505,6 +5579,12 @@ function statsView() {
     return { lv, all, added: mine.length, m: mine.filter(isMastered).length };
   });
   const own = S.decks.filter((d) => !String(d.src || '').startsWith('hsk')).flatMap((d) => d.cards);
+  // The chapters of Belajar: how many of each level are passed, and the stars earned there.
+  const path = pathLog();
+  const ways = Object.entries(CHAPTERS).map(([lv, [, n]]) => ({ lv, n, done: passedIn(lv, path), stars: starsIn(lv, path) }));
+  const way = ({ lv, n, done, stars }) => `<a class="wayring" href="#bab/${lv}" aria-label="HSK ${lv}: ${done} dari ${n} bab lulus, ${stars} bintang"><span class="wr"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" pathLength="100"/>${done ? `<circle class="got" cx="32" cy="32" r="27" pathLength="100" stroke-dasharray="${(done / n) * 100} 100"/>` : ''}</svg><b><i>HSK</i>${lv}</b></span>
+      <span>${done} dari ${n}</span><small class="${stars ? 'some' : ''}">${icon('star')}${stars}</small></a>`;
+  const begun = ways.some((w) => w.done || w.stars);
   const meter = (label, m, n, added) => `<div class="meter"><div class="mh"><b>${label}</b><span>${m} dari ${n} dikuasai</span></div>
     <div class="bar-p" aria-hidden="true"><i style="width:${n ? (m / n) * 100 : 0}%"></i><i style="width:${n ? ((added - m) / n) * 100 : 0}%"></i></div></div>`;
   app.innerHTML = `${top('Statistik', { back: '#' })}<div class="page" style="display:flex;flex-direction:column;gap:14px">
@@ -5513,6 +5593,7 @@ function statsView() {
       <div><b>${total}</b><span>jawaban, 30 hari</span></div>
       <div><b>${total ? `${Math.round((right / total) * 100)}%` : '–'}</b><span>jawaban benar</span></div></div>
     ${S.streak.best ? `<p class="help" style="margin:-6px 0 0">Rekor beruntun terpanjang Anda: ${esc(S.streak.best)} hari.</p>` : ''}
+    ${begun || total || seen.length ? `<div class="q"><h2 class="sub" style="margin:0">Bab yang lulus</h2><div class="wayrings">${ways.map(way).join('')}</div></div>` : ''}
     ${!total && !seen.length ? `<div class="empty card">${emptyArt('tidur', '始')}<p><b>Belum ada catatan belajar.</b><br>Jawab beberapa kartu, lalu grafik aktivitas dan jadwal ulasan Anda akan muncul di sini.</p><a class="btn primary" href="#review/all">Mulai belajar</a></div>` : `
     <div class="q"><h2 class="sub" style="margin:0">Aktivitas 30 hari terakhir</h2>
       ${total ? bars : '<p class="muted">Belum ada catatan. Statistik mulai tercatat setelah Anda menjawab kartu di mode mana pun.</p>'}
@@ -5521,7 +5602,7 @@ function statsView() {
       <div class="fc">${fc.map((n, k) => `<div><span class="muted">${wd(k)}</span><div class="bar-p" aria-hidden="true"><i style="width:${(n / fmax) * 100}%"></i></div><b>${n}</b></div>`).join('')}</div></div>`}
     <div class="q"><h2 class="sub" style="margin:0">Penguasaan per tingkat HSK</h2>
       <div class="legend2"><span><i></i>Dikuasai</span><span><i class="add"></i>Sudah ditambahkan, belum dikuasai</span></div>
-      ${levels.map((l) => meter(`HSK ${l.lv}`, l.m, l.all || l.added, l.added)).join('')}
+      ${levels.map((l) => meter(`HSK ${l.lv}`, l.m, l.all || LEVEL_WORDS[l.lv - 1], l.added)).join('')}
       ${own.length ? meter('Set buatan Anda', own.filter(isMastered).length, own.length, own.length) : ''}
       <p class="help">Sebuah kartu dianggap dikuasai setelah dijawab benar dalam mode Belajar atau berselang ulasan minimal 21 hari.</p></div>
   </div>`;
@@ -6094,7 +6175,7 @@ const stands = (firstNeeds.length ? soon(Promise.all(firstNeeds), opens() ? 800 
 // What the next taps need is loaded while nothing else goes on, so that no screen comes in empty.
 if (!navigator.connection?.saveData) {
   const idle = (f) => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 3000 }) : setTimeout(f, 200));
-  stands.then(() => setTimeout(() => idle(() => loadReadings().then(() => idle(() => { loadGrammar(); if (cardLevel()) loadLessons(cardLevel()).then(() => idle(() => { loadSwaps(); loadWriting(); })); }))), 700));
+  stands.then(() => setTimeout(() => idle(() => loadReadings().then(() => idle(() => { loadGrammar(); if (cardLevel()) loadLessons(cardLevel()).then((all) => idle(() => { loadSwaps(); loadWriting(); warmSoon(currentChapter(all, pathLog())); })); }))), 700));
 }
 try { listenBack(); } catch (e) { /* the app works without it */ }
 // Android: a newer APK on GitHub shows a notice on Beranda (see checkUpdate).

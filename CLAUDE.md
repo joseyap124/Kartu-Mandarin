@@ -231,6 +231,10 @@ Pelajaran sebuah bab (`flowOf()`), alamatnya `#langkah/hsk4-31-<nama>`:
   di akhir tahapnya sampai benar, kecuali di tes. Jawaban kata masuk ke `drillMark()`, dan setelah satu bagian kartunya dijadwalkan (`schedule()`). Pelajaran yang sudah selesai diputar utuh lagi (`x.over`).
 - Modulnya: `web/lib/path-map.js` (jalan dan pemandangan enam tingkat), `places.js` (tempat adegan, `tempat+benda` dan `+telepon`), `people.js` (tokoh menurut hanzi namanya; tokoh tanpa gambar sendiri mendapat rupa menurut
   suaranya), `play.js` (adegan, kartu, gambar, jodohkan, rangkai, main peran), `writing.js` (layar Pinyin dan Hanzi). Gayanya di `web/learn.css`; palet gelapnya ditulis dua kali (tema gelap yang dipilih, dan yang mengikuti perangkat).
+- Pelajaran pertama sebuah tingkat menambahkan seluruh set tingkat itu, tanpa menahan layarnya: set yang dipakai bab itu dulu, sisanya sesudah layarnya berdiri (`restOfLevel()`), lalu kamus
+  ketuk dibaca ulang sedikit demi sedikit (`wordsAdded()`; isi `dict.json` sudah memuat kata pustaka). Berkas setnya sudah diambil saat lembar bab, peta, atau Beranda terbuka (`warmSoon()`). Jangan memanggil
+  `wordsChanged()` atau `save()` sebelum layar pertama digambar. Ukur dengan CPU diperlambat 4×: pelajaran pertama muncul dalam ±0,1–0,2 detik.
+- Statistik: cincin per tingkat (bab lulus, `passedIn()`) dan jumlah bintang (`starsIn()`), hanya dari `S.path`, tanpa memuat berkas bab.
 - Kunci layar pelajaran ada di `#stage[data-key]` dan berubah setiap layar: dari situ `stage.js` tahu kapan menggeser. Salinan layar lama yang bergeser keluar berada di luar `#stage`, jadi pemilih di tes selalu dimulai dengan `#stage`.
 - Main peran dan `ucap` memakai pengenal suara yang sama dengan Susun kalimat (`listenFor()`): kata yang tidak terdengar ditandai. Tanpa pengenal suara, ucapan direkam dan dibandingkan. Selalu ada tombol untuk melewatinya.
 - Hanzi di pelajaran Hanzi selalu bentuk sederhana (datanya goresan Make Me A Hanzi, yang dimuat di `writing.json`), juga bila hanzi tradisional dipilih.

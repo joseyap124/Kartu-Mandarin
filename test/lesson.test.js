@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import {
   CHAPTERS, buildable, carryOver, currentChapter, evenly, examplesOf, familiar, flowOf, goalsOf, hearable, inParts, known, linesOf, meantBy, nextPart, nextStep, noteStep, noted,
-  partCount, partsOf, passedIn, patternsOf, piecesOf, rolePlan, sentencePlan, stagesOf, starsFor, starsOf, stepAt, stepsDone, storyOrder, storyPart, testPlan, textCards, textDone,
+  partCount, partsOf, passedIn, starsIn, patternsOf, piecesOf, rolePlan, sentencePlan, stagesOf, starsFor, starsOf, stepAt, stepsDone, storyOrder, storyPart, testPlan, textCards, textDone,
   wordChoices, wordPlan,
 } from '../web/lib/lesson.js';
 import { answersOf, isPerson, tileCount } from '../web/lib/sentence.js';
@@ -482,6 +482,14 @@ test('bintang: dari jawaban yang langsung benar, dan nol untuk yang selesai di v
   const p = { sa: 2, sk: 3, y: 1, z: 2, t: 90, d: 5 };
   assert.deepEqual(['teks-1', 'teks-2', 'kalimat', 'pinyin', 'hanzi', 'tes'].map((x) => starsOf(x, p)), [2, 0, 3, 1, 2, 2]);
   assert.deepEqual([[95, 1], [88, 1], [80, 1], [79, 0], [0, 1]].map(([t, d]) => starsOf('tes', { t, d })), [3, 2, 1, 0, 0]);
+  // Statistik: all of a level together; chapters of an earlier edition (hsk1-21) are not there any more.
+  const path = { 'hsk1-41': { ...p, va: 2, ca: 1, ra: 9, at: 7 }, 'hsk1-42': { sb: 3 }, 'hsk1-21': { t: 100, d: 5 }, 'hsk2-21': { sa: 1 } };
+  assert.deepEqual([1, 2, 3].map((lv) => starsIn(lv, path)), [2 + 3 + 1 + 2 + 2 + 3, 1, 0]);
+  // Every lesson that gives stars is counted.
+  for (const ch of LESSONS) {
+    const all = Object.fromEntries([['t', 100], ['d', 1], ['y', ch.py ? 3 : 0], ['z', ch.hz ? 3 : 0], ['sk', 3], ...ch.tx.map((_, k) => [noted('s', k), 3])]);
+    assert.equal(starsIn(ch.lv, { [ch.id]: all }), flowOf(ch).length * 3);
+  }
 });
 
 test('peta: jumlah dan nomor bab tiap tingkat sama dengan datanya', () => {
