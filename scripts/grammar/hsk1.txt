@@ -78,13 +78,16 @@
 & 16 25 63 64 65
 = …，你呢？
 = Subjek + 在 / 正在 + kata kerja (+ 呢)
+= (还) + … + 呢 (menegaskan)
 > 呢 (ne) punya beberapa fungsi di HSK 1. Pertama, menanyakan kembali hal yang sama: 我很好，你呢？ (Saya baik, kalau kamu?)
 > Kedua, melunakkan pertanyaan yang memakai kata tanya: 你在做什么呢？
 > Ketiga, menyatakan sesuatu sedang berlangsung, sering bersama 在 (zài) atau 正在 (zhèngzài) di depan kata kerja: 他在睡觉呢. Bisa juga hanya 他睡觉呢. 正在 lebih menekankan "tepat sedang".
+> Keempat, menegaskan suatu kenyataan, mirip "kan" atau "lho": 现在还早呢 (sekarang kan masih pagi).
 我是大学生，你[呢]？ | Saya mahasiswa, kalau kamu? | 吗 | 吧 | 了
 妈妈[在]做饭呢。 | Ibu sedang memasak. | 会 | 要 | 去
 他们[正在]上课。 | Mereka sedang belajar di kelas. | 喜欢 | 可以 | 不想
 你在看什么[呢]？ | Kamu sedang melihat apa? | 吗 | 吧 | 了
+家里还有很多水果[呢]，不要买了。 | Di rumah kan masih ada banyak buah, jangan beli lagi. | 吗 | 的 | 和
 
 @ g1-08 | 吧、不要、请 | Ajakan, larangan, permintaan, dan seruan
 & 19 25 49 50
@@ -329,3 +332,27 @@
 [喂]，你好！请问你找谁？ | Halo! Maaf, mau bicara dengan siapa? | 请 | 谢谢 | 再见
 我知道[他是]医生。 | Saya tahu dia dokter. | 他会 | 他去 | 他在
 [下雨]了，我们不去了。 | Hujan turun, kami tidak jadi pergi. | 下课 | 下班 | 下车
+
+@ g1-28 | 我喜欢你 | Urutan dasar kalimat
+& 29 36 37 41
+= Subjek + kata kerja + objek
+= Subjek + 不 + kata kerja + objek
+> Urutan dasarnya sama dengan bahasa Indonesia: siapa, melakukan, apa. 我学习汉语 (saya belajar bahasa Mandarin).
+> Kata kerja tidak pernah berubah bentuk. Waktunya terlihat dari kata seperti 今天 dan 明天, atau dari 了.
+> 不, 也, 都, dan keterangan waktu diletakkan sebelum kata kerja: 我明天不上班.
+> Kalimat tanya memakai urutan yang sama: 你学习什么？
+我[喜欢]中国菜。 | Saya suka masakan Tiongkok. | 高兴 | 漂亮 | 好吃
+他[不]喝牛奶。 | Dia tidak minum susu. | 的 | 什么 | 吗
+我们都[认识]那个老师。 | Kami semua kenal guru itu. | 高兴 | 名字 | 再见
+
+@ g1-29 | 三百零四 | Membaca angka
+& 10
+= … 千 + … 百 + … 十 + …
+= … 百 + 零 + satuan
+> Angka 11 sampai 19 dibaca 十 + satuan: 十一, 十九. Puluhan dibaca angka + 十: 二十, 三十五.
+> 百 (bǎi) berarti ratus, 千 (qiān) berarti ribu. 100 dibaca 一百 dan 1.000 dibaca 一千, tidak cukup 百 atau 千 saja.
+> Angka nol di tengah dibaca 零 (líng) satu kali: 304 = 三百零四, 5.008 = 五千零八.
+> Angka dua di depan 千 biasanya 两: 两千. Di depan 百 boleh 二 atau 两. Di depan 十 selalu 二: 二十.
+今天是七月[二十五]号。 | Hari ini tanggal 25 Juli. | 五十二 | 十五 | 二十
+我们学校有[三百零四]个学生。 | Di sekolah kami ada 304 murid. | 三百四十 | 三十四 | 三千四百
+这个电脑五[千]块钱。 | Komputer ini harganya lima ribu yuan. | 百 | 十 | 零

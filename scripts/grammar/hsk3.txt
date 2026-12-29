@@ -5,14 +5,17 @@
 & 26 66 67 68
 = Subjek + 把 + benda + kata kerja + 在 / 到 + tempat
 = Subjek + 把 + benda + kata kerja + (给) + orang
-= Subjek + 把 + benda + kata kerja + pelengkap
+= Subjek + 把 + benda + kata kerja + hasil / arah
+= Subjek + 把 + benda + kata kerja + 得 + keadaan
 > Kalimat 把 menekankan apa yang terjadi pada sebuah benda yang sudah jelas. Benda itu dipindah ke depan kata kerja dengan 把: 我把书放在桌子上 (saya menaruh buku itu di atas meja).
-> Kata kerja dalam kalimat 把 tidak boleh berdiri sendiri. Sesudahnya harus ada tempat (放在…), penerima (还给他), atau hasil (做完, 打扫干净).
+> Kata kerja dalam kalimat 把 tidak boleh berdiri sendiri. Sesudahnya harus ada tempat (放在…), penerima (还给他), hasil (做完, 打扫干净), arah (搬出去), atau keadaan (打扫得很干净).
 > Kata negatif dan kata bantu diletakkan di depan 把: 我没把书带来, 你可以把门关上吗？
 我[把]书放在桌子上了。 | Saya menaruh buku itu di atas meja. | 被 | 对 | 比
 请你[把]这本书还给他。 | Tolong kembalikan buku ini kepadanya. | 被 | 比 | 往
 我已经[把]作业做完了。 | PR sudah saya selesaikan. | 比 | 往 | 被
 他[没把]门关上。 | Dia tidak menutup pintunya. | 没被 | 没对 | 没从
+妈妈[把]房间打扫得{de}很干净。 | Ibu membersihkan kamar sampai bersih sekali. | 被 | 比 | 往
+请[把]椅子搬出去。 | Tolong bawa kursinya keluar. | 被 | 比 | 离
 ! 没 | méi | tidak, belum
 
 @ g3-02 | 被 | Kalimat pasif dengan 被
@@ -54,14 +57,16 @@
 & 57 58 59
 = Kata kerja + 出 / 起 / 下 (hasil)
 = Kata kerja + 上 / 起来 (mulai)
-= Kata kerja + 下去 / 下来 (berlanjut)
+= Kata kerja + 下去 (diteruskan)
+= Kata kerja + 下来 (berhasil diselesaikan; bertahan sampai sekarang)
 > Pelengkap arah juga punya arti kiasan. 出 berarti sesuatu menjadi tampak atau dikenali: 看出 (bisa melihat/menebak), 听出 (mengenali dari suara). 起 dan 想起 berarti teringat. 下 berarti sesuatu tertampung atau tertinggal: 写下 (mencatat), 坐得下 (muat duduk).
 > 起来 dan 上 menyatakan awal tindakan atau keadaan: 他笑起来了 (dia mulai tertawa), 我爱上了这个城市 (saya jatuh cinta pada kota ini).
-> 下去 berarti terus berlanjut ke depan: 说下去 (teruskan bicara). 下来 berarti bertahan dari dulu sampai sekarang atau berhenti: 停下来 (berhenti), 这个习惯是从爷爷那儿留下来的.
+> 下去 berarti terus berlanjut ke depan: 说下去 (teruskan bicara). 下来 berarti sesuatu yang lama atau berat berhasil diselesaikan: 这么多练习，他都做下来了. 下来 juga berarti bertahan dari dulu sampai sekarang atau berhenti: 停下来 (berhenti), 这个习惯是从爷爷那儿留下来的.
 我想[起来]了，他叫小王。 | Saya ingat sekarang, namanya Xiao Wang. | 下去 | 过来 | 进去
 大家听了，都笑[起来]了。 | Mendengarnya, semua orang mulai tertawa. | 下来 | 过来 | 回来
 你说得很好，请说[下去]。 | Bicaramu bagus, silakan teruskan. | 起来 | 上去 | 过来
 我马上就听[出]了你的声音。 | Saya langsung mengenali suaramu. | 完 | 进 | 饱
+这么多练习，他都做[下来]了。 | Latihan sebanyak ini pun sanggup dia selesaikan. | 上去 | 过来 | 回去
 ! 小王 | Xiǎo Wáng | Xiao Wang (nama)
 
 @ g3-06 | 好极了、累坏了 | Pelengkap derajat
@@ -84,6 +89,7 @@
 天气[越来越]冷了。 | Cuaca makin dingin. | 有点儿 | 已经 | 不太
 你的汉语说得[越来越]好了。 | Bahasa Mandarinmu makin bagus. | 有点儿 | 比较 | 不太
 雨[越]下[越]大。 | Hujannya makin deras. | 又…又 | 一…就 | 先…再
+我[越来越]喜欢喝茶了。 | Saya makin suka minum teh. | 第一 | 一起 | 有点儿
 
 @ g3-08 | 更、一样、不比 | Perbandingan lanjutan
 & 15 72 73 74 75 76
@@ -99,6 +105,7 @@
 我[跟]你[一样]高。 | Saya sama tinggi denganmu. | 比…更 | 没…那么 | 和…一起
 他比我[早]来了十_分钟。 | Dia datang sepuluh menit lebih awal daripada saya. | 晚 | 多 | 少
 我[不比]你矮。 | Saya tidak lebih pendek darimu. | 也比 | 还比 | 不跟
+她比我[多]买了一本书。 | Dia membeli satu buku lebih banyak daripada saya. | 大 | 高 | 长{cháng}
 ! 矮 | ǎi | pendek
 
 @ g3-09 | 除了……以外 | Selain...
@@ -115,10 +122,14 @@
 @ g3-10 | 不但……而且…… | Tidak hanya..., tetapi juga...
 & 29 86
 = 不但 + A，而且 + (还 / 也) + B
+= A，更 + B (dan lebih-lebih lagi B)
 > 不但 (búdàn) … 而且 (érqiě) … berarti "tidak hanya…, tetapi juga…". Bagian kedua selalu lebih kuat atau menambah informasi.
 > Kalau subjeknya sama, subjek diletakkan di depan 不但: 他不但会说汉语，而且说得很好. Kalau subjeknya berbeda, subjek diletakkan sesudah 不但 dan 而且: 不但我去，而且他也去.
+> 更 di bagian kedua juga menandai hal yang lebih kuat daripada yang pertama: 我不会唱歌，更不会跳舞 (saya tidak bisa menyanyi, apalagi menari).
 他[不但]会说汉语，[而且]说得很好。 | Dia tidak hanya bisa berbahasa Mandarin, tetapi juga berbicara dengan baik. | 虽然…但是 | 因为…所以 | 如果…就
 这家饭馆的菜[不但]便宜，[而且]很好吃。 | Masakan restoran ini tidak hanya murah, tetapi juga enak. | 虽然…但是 | 因为…所以 | 如果…就
+我不会唱歌，[更]不会跳舞。 | Saya tidak bisa menyanyi, apalagi menari. | 最 | 很 | 比
+他喜欢游泳，[更]喜欢打球。 | Dia suka berenang, dan lebih suka lagi bermain bola. | 比 | 跟 | 离
 
 @ g3-11 | 如果……就…… | Kalau..., maka...
 & 29 30 88 89
@@ -185,10 +196,12 @@
 @ g3-16 | 刚、马上、一直 | Baru saja, segera, terus-menerus
 & 17 35
 = 刚 / 刚刚 + kata kerja (baru saja)
+= 刚才 (tadi, beberapa menit yang lalu)
 = 马上 + kata kerja (segera)
 = 一直 + kata kerja (terus-menerus)
 = 一会儿 / 不一会儿 (sebentar / tak lama kemudian)
 > 刚 dan 刚刚 (gānggāng) berarti baru saja: 我刚到家 (saya baru saja sampai di rumah). Kalimat dengan 刚 biasanya tidak memakai 了 di akhir.
+> 刚才 (gāngcái) adalah kata waktu, “tadi”. Boleh berdiri di awal kalimat dan bisa diikuti 没 atau 不: 刚才我没听见.
 > 马上 (mǎshàng) berarti segera: 我马上就来.
 > 一直 (yìzhí) berarti terus-menerus dari dulu sampai sekarang: 他一直住在这儿. 一直 juga berarti lurus: 一直往前走.
 > 一会儿 berarti sebentar: 等一会儿. 不一会儿 berarti tak lama kemudian: 不一会儿，雨就停了.
@@ -196,6 +209,7 @@
 你等一下，我[马上]就来。 | Tunggu sebentar, saya segera datang. | 刚才 | 已经 | 一直
 这几年他[一直]住在北京。 | Beberapa tahun ini dia terus tinggal di Beijing. | 一定 | 一共 | 一起
 [不一会儿]，雨就停了。 | Tak lama kemudian, hujan berhenti. | 很久以前 | 每天早上 | 几个星期
+[刚才]谁给你打电话了？ | Siapa yang meneleponmu tadi? | 马上 | 一直 | 总是
 ! 停 | tíng | berhenti
 ! 北京 | Běijīng | Beijing
 
@@ -223,6 +237,7 @@
 他[一边]吃饭，[一边]看电视。 | Dia makan sambil menonton televisi. | 一会儿…一会儿 | 先…然后 | 或者…或者
 她听[着]音乐做作业。 | Dia mengerjakan PR sambil mendengarkan musik. | 过 | 得 | 地{de}
 今天天气[一会儿]冷，[一会儿]热。 | Cuaca hari ini sebentar dingin, sebentar panas. | 一边…一边 | 越…越 | 先…然后
+商店很近，我们走[着]去吧。 | Tokonya dekat, kita jalan kaki saja. | 过 | 得 | 地{de}
 ! 作业 | zuòyè | pekerjaan rumah
 
 @ g3-19 | 或者 | Atau (dalam kalimat berita)
@@ -279,7 +294,10 @@
 这件事[谁都]知道。 | Semua orang tahu tentang hal ini. | 什么都 | 哪儿都 | 一点儿都
 我今天不舒服，[什么都]不想吃。 | Hari ini saya tidak enak badan, tidak ingin makan apa pun. | 谁都 | 哪儿都 | 每天都
 你想吃[什么]就吃[什么]。 | Makanlah apa saja yang kamu mau. | 多少…多少 | 哪儿…哪儿 | 谁…谁
+我想吃点儿[什么]。 | Saya ingin makan sesuatu. | 怎么 | 多少 | 为什么
+星期天我们去[哪儿]走走吧。 | Hari Minggu kita jalan-jalan ke suatu tempat, yuk. | 谁 | 多少 | 怎么
 ! 件 | jiàn | (satuan urusan)
+! 点儿 | diǎnr | sedikit
 
 @ g3-24 | 不是……吗 | Pertanyaan retoris: bukankah...?
 & 50 65
@@ -354,6 +372,8 @@
 请你再读一[遍]。 | Tolong baca sekali lagi dari awal. | 把 | 双 | 辆
 今天我们有四[节]课。 | Hari ini kami punya empat jam pelajaran. | 把 | 双 | 张
 同学们[个个]都很高兴。 | Murid-murid semuanya senang. | 天天 | 年年 | 常常
+请[一个一个]地{de}说，别着急。 | Silakan bicara satu per satu, jangan buru-buru. | 一个 | 每个 | 第一个
+那本书他[一页一页]地{de}看完了。 | Buku itu dia baca sampai habis, halaman demi halaman. | 一页 | 每页 | 第一页
 ! 鞋 | xié | sepatu
 ! 椅子 | yǐzi | kursi
 
@@ -401,10 +421,10 @@
 = 在 + … + 上 / 下 / 中 (dalam hal, di bawah…)
 > 从…起 berarti "mulai dari": 从明天起，我每天跑步.
 > 以前 (yǐqián) dan 以后 (yǐhòu), atau singkatnya 前 dan 后, diletakkan sesudah waktu atau kejadian: 吃饭以前, 下课以后, 三年前. Jangan meletakkannya di depan seperti bahasa Indonesia.
-> 在…上 berarti "dalam hal": 在学习上 (dalam hal belajar). 在…下 berarti "di bawah (bantuan)": 在老师的帮助下. 在…中 berarti "dalam": 在生活中.
+> 在…上 berarti "dalam hal": 在学习上 (dalam hal belajar). 在…下 berarti "berkat, di bawah": 在朋友的帮助下 (berkat bantuan teman). 在…中 berarti "dalam": 在生活中.
 [从]明天[起]，我每天都去跑步。 | Mulai besok, saya akan lari setiap hari. | 除了…以外 | 对…来说 | 在…里
 吃饭[以前]要洗手。 | Sebelum makan harus mencuci tangan. | 以后 | 的时候 | 以外
-[在]老师的帮助[下]，我的汉语进步了很多。 | Dengan bantuan guru, bahasa Mandarin saya banyak kemajuan. | 在…上 | 在…里 | 在…外
+[在]大家的帮助[下]，他很快就找到了工作。 | Dengan bantuan semua orang, dia cepat mendapat pekerjaan. | 在…上 | 在…里 | 在…外
 ! 进步 | jìnbù | kemajuan
 
 @ g3-34 | 老、家、员 | Awalan dan akhiran

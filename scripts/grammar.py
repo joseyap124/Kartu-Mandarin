@@ -4,6 +4,9 @@
   python3 scripts/grammar.py          # build + report problems
   python3 scripts/grammar.py --check  # same report, exit 1 on any problem, write nothing
 
+The points of a level stand in web/grammar.json in the order in which its chapters (scripts/bab/hsk*.txt) show them,
+those no chapter of the level shows last; `b` names the chapters of a point: [[id, number], …].
+
 syllabus.json is the grammar list of the HSK 3.0 syllabus (新版HSK考试大纲, 2025), levels 1–6, as
 [category, name, detail, content] per item. Every item must be covered by at least one point (& line).
 
@@ -140,10 +143,25 @@ def answers_of(*folders):
     return {plain('…'.join(re.findall(r'\[([^\]]*)\]', ln.split('|')[0]))) for ln in lines if '[' in ln.split('|')[0]}
 
 
+def shown_in():
+    """{point: [[chapter, its number in its level], …]} in the order of the chapters, and {point: its place in the chapters of its own level}."""
+    chapters, place = {}, {}
+    for f in sorted((ROOT / 'scripts/bab').glob('hsk*.txt')):
+        n = 0
+        for k, ln in enumerate(f.read_text().splitlines()):
+            if ln.startswith('@'): n, cid = n + 1, ln[1:].split('|')[0].strip()
+            elif ln.startswith('+'):
+                pid = ln[1:].split('|')[0].strip()
+                if [cid, n] not in chapters.setdefault(pid, []): chapters[pid].append([cid, n])
+                if f.stem == f'hsk{pid[1]}': place.setdefault(pid, k)
+    return chapters, place
+
+
 def main():
     check = '--check' in sys.argv
     problems, pts, answers, taught = 0, [], answers_of('grammar', 'bab'), set()
     covered = {str(l): set() for l in range(1, 7)}
+    chapters, place = shown_in()
     for f in sorted((ROOT / 'scripts/grammar').glob('hsk*.txt')):
         points = parse(f)
         taught |= {h for p in points for h in p['gl']}
@@ -170,7 +188,8 @@ def main():
             if '-v' in sys.argv:
                 for x in report['poly']: print('   ', x)
             pts.append({'id': p['id'], 'lv': p['lv'], 't': p['t'], 'ti': p['ti'], 'ref': p['ref'], 'pat': p['pat'], 'note': p['note'],
-                        'ex': exs, 'gl': p['gl']})
+                        'ex': exs, 'gl': p['gl'], 'b': chapters.get(p['id'], [])})
+    pts.sort(key=lambda p: (p['lv'], place.get(p['id'], float('inf'))))
     ids = [p['id'] for p in pts]
     if len(ids) != len(set(ids)): print('id ganda'); problems += 1
     levels = sorted({p['lv'] for p in pts})

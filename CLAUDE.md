@@ -158,7 +158,8 @@ terhadap pinyin 5.931 kalimat contoh kartu (salah gabung 64 → 3); setelah meng
 Sumbernya `scripts/grammar/hsk{1-6}.txt`; formatnya dijelaskan di bagian atas `scripts/grammar.py`, yang
 menulis `web/grammar.json`. Daftar butir resmi (新版HSK考试大纲 2025, dari repo krmanik/HSK-3.0) ada di
 `scripts/grammar/syllabus.json`; setiap butir resmi tingkat yang sudah punya sumber harus dirujuk (`& nomor`) oleh
-minimal satu pola. Contoh memakai kosakata sampai tingkat itu (jebakan pemotongan sama dengan Bacaan). Kata kunci
+minimal satu pola. Di menu, pola berurutan menurut bab yang memakainya, dengan nomor babnya (`b`, dibaca `grammar.py` dari baris `+` di `scripts/bab/`), jadi `grammar.py` dijalankan lagi setelah pola
+sebuah bab berubah. Contoh memakai kosakata sampai tingkat itu (jebakan pemotongan sama dengan Bacaan). Kata kunci
 ditulis dalam kurung siku `[...]` (seluruh kalimat bila yang ditanyakan urutan katanya), dan setiap contoh membawa tiga pilihan salahnya sendiri yang **pasti salah**: bukan kalimat
 lain yang tetap gramatikal (mis. 很喜欢 untuk 都喜欢, 还去 untuk 再去, 是 + kata sifat yang bisa dibaca sebagai
 penegasan). Isinya kata sungguhan yang ditolak oleh arti atau tata bahasanya, bukan hanzi jawaban yang diacak (来从 untuk 从来
@@ -187,11 +188,11 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   bukunya juga tidak ditiru. Judul yang kebetulan sama dengan judul pelajaran di buku diganti, kecuali ungkapan sehari-hari (你好！).
   Di HSK 1–4 kata baru tiap bab juga sama dengan kata baru pelajaran yang sama di buku itu (permintaan pemilik), 10 sampai 60 kata per bab; jumlahnya diuji di `test/lesson.test.js`.
   Kata set yang tidak ada di daftar kata di belakang bukunya tetap mengikuti buku itu sejauh tercetak: 5 kata HSK 2 menurut halaman buku pelajaran, 47 kata HSK 3 menurut
-  tabel kata tiap pelajaran di buku latihannya, dan di HSK 4 其次 (bab 14), 眼镜 dan 打印机 (18), 京剧 (19), 安检 (20). Sisanya, 292 kata HSK 4, belum punya acuan
-  (buku latihan HSK 4 belum diterima) dan ditempatkan sendiri di bab yang memakainya.
+  tabel kata tiap pelajaran di buku latihannya, dan di HSK 4 其次 (bab 14), 眼镜 dan 打印机 (18), 京剧 (19), 安检 (20). Sisanya, 286 kata HSK 4, ditempatkan sendiri di bab
+  yang memakainya: buku latihan HSK 4 tidak ada, dan sebagian besar kata itu tidak tercetak di buku pelajarannya. 答应 (bab 2), 永远 (9), 自然, 暑假, 兴奋 (10), dan 记者 (17) mengikuti pelajaran yang mencetaknya.
   Tingkat itu tercantum di `BOOK` (`scripts/bab.py`): di sana sebuah kata selalu milik cerita pertama yang memuatnya, jadi satu kata yang terselip terlalu awal di sebuah dialog memindahkan kata itu ke bab lain dan tesnya gagal.
   Bila teks `bab1.txt` … `bab4.txt` diubah, setiap kata harus tetap di babnya: jangan memakai kata dari bab sesudahnya, dan jangan menghapus satu-satunya pemakaian sebuah kata baru di babnya.
-- Bab berisi beberapa teks (`tx`, HSK 1–4), masing-masing dengan kata, teks, soal, dan satu pola dari teks itu: tiga dialog di HSK 1, tiga dialog dan satu bacaan di HSK 2 dan 3, dua dialog dan
+- Bab berisi beberapa teks (`tx`, HSK 1–4), masing-masing dengan kata, teks, soal, dan satu pola dari teks itu (dua di teks kedua bab 4 dan teks pertama bab 7 HSK 1; `patternsOf()`): tiga dialog di HSK 1, tiga dialog dan satu bacaan di HSK 2 dan 3, dua dialog dan
   dua bacaan di HSK 4. Kata baru per teks paling sedikit 2, 1, 4, dan 6 (`LEAST` di `bab.py`; HSK 2 hanya punya 200 kata untuk 60 teks), paling banyak 20; dua soal per teks (di bab pertama HSK 1 kadang satu).
   Langkahnya per teks: `kata-1`, `cerita-1`, `tata-1`, `kata-2` … lalu `kalimat` dan `tes` (`flowOf()`), di alamat `#langkah/hsk4-31-kata-2`.
   Progresnya `va` `ca` `ga` `ra` untuk teks 1, `vb` … untuk teks 2 (`noted()`; hanya huruf, sebab versi lama membuang kunci lain). Beranda dan
@@ -219,6 +220,10 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   dua celah, dan soal urutan kata menampilkan artinya saja), `readWords()` (Bacaan), `addSet()` (Pustaka: langkah kata dan tes menambahkan set yang belum ada, atau seluruh
   tingkat bila belum ada satu pun). *Latihan lain* membuka mode belajar dengan set bayangan `#flash/bab-hsk5-03` (`babDeck()`,
   `virtual`, tidak disimpan, tanpa rekor); `setPage()` membuat ✕ kembali ke babnya.
+- Pola tiap bab HSK 1–4 tepat pokok tata bahasa pelajaran yang sama di buku pemilik (permintaan pemilik): 43, 45, 63, dan 80 pokok, dicatat di `scripts/bab/pola.json` (nama pokoknya saja).
+  Kolom ketiga baris `+` menyebut pokok mana yang ditunjukkan (`+ g3-05 | 又…又…: arti | 又…又…`); `bab.py` dan tesnya gagal bila pokok sebuah pelajaran kurang atau lebih. Satu pokok boleh dipakai
+  dua teks bila pelajarannya punya lebih sedikit pokok daripada teks. Penjelasan, rumus, contoh, dan soalnya ditulis sendiri. Isian dan pertanyaannya harus menguji pokok itu, bukan butir lain dari pola yang sama.
+  Butir silabus yang tidak ada di pelajaran mana pun (20 pola HSK 1–4) hanya ada di menu Tata bahasa, di bawah *Di luar bab*. HSK 5 dan 6 tetap memakai semua polanya.
 - Kalimat isian yang sudah menjadi contoh polanya ditulis sebagai nomor contohnya (`% 0 2`), tidak disalin.
 - Tingkat berikutnya: tambah `scripts/bab/hsk<n>.txt`, naikkan `PATH_TOP` di `app.js`, dan daftarkan `lessons-<n>.json` di
   `FILES` `web/sw.js` (diperiksa `test/lesson.test.js`). `cardLevel()` menentukan tingkat yang ditawarkan kartu bab di Beranda

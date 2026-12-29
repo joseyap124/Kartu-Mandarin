@@ -23,7 +23,8 @@ Source format (one chapter per "@" block):
   * 18 Mengapa …? | ya | bukan | bukan | bukan
                                  a question of its own, answered in sentence 18, right answer first. A long story
                                  is read in parts of about eleven sentences, and each part needs a question
-  + g1-08 | 吧: mengajak          a grammar point (id in grammar.json) | key words: short title
+  + g1-08 | 吧: mengajak | 吧（1）   a grammar point (id in grammar.json) | key words: short title | HSK 1–4: which of the
+                                 points of this lesson of the New HSK Course it shows (pola.json)
   我们去医院看病[吧]。 | Ayo kita …  the words of the story that show it ([ ] marks them) and what they mean
   - Taruh 吧 di akhir kalimat …    explanation, one or two lines
   = Kalimat + 吧                  pattern
@@ -33,11 +34,13 @@ Source format (one chapter per "@" block):
   你在家休息[吧]。 | Sebaiknya … | 吗 | 呢 | 了      or questions of its own, as in scripts/grammar (see grammar.py for
                                  what a wrong option may be)
 A story of several texts (HSK 1–4, "==" in scripts/readings/bab1.txt … bab4.txt) brings its questions and the sentences
-that answer them along: no "*" lines here. It has one grammar point for each text, in their order, and the words of
-the chapter are divided by the text that has them first.
+that answer them along: no "*" lines here. It has a grammar point or two for each text, in their order, and the words of
+the chapter are divided by the text that has them first. The grammar of HSK 1–4 is that of the New HSK Course: pola.json
+lists the points of each lesson, and a chapter shows all of them and no others. Where a lesson has fewer points than
+the chapter has texts, a point comes back from another side (its question, its negation, with an object).
 A point may come back in a later chapter, also in one of a higher level, with another sentence and other questions;
-without "-" and "=" lines it takes the explanation and the pattern of its first block. Every point of a level is
-used in one of its chapters. Words above the level need to be in the glossary of the grammar point or of the story
+without "-" and "=" lines it takes the explanation and the pattern of its first block. Every point of HSK 5 and 6 is
+used in one of its chapters; what the course leaves out of HSK 1–4 is on the grammar pages only. Words above the level need to be in the glossary of the grammar point or of the story
 (HSK 1–4: of any story of the level); '_' forces a word break and 字{dú} sets a reading, as in scripts/readings.
 """
 import json, re, sys
@@ -152,9 +155,9 @@ def parse(path):
             q, *opts = [x.strip() for x in q.split('|')]
             cur['ask'].append({'at': int(k), 'q': q, 'o': opts, 'ln': ln})
         elif mark == '+':
-            pid, title = [x.strip() for x in rest.split('|')]
+            pid, title, *book = [x.strip() for x in rest.split('|')]
             w, t = [x.strip() for x in title.split(':', 1)]
-            g = {'p': pid, 'w': w, 't': t, 'n': [], 'pat': '', 'line': None, 'q': None, 'idx': [], 'own': [], 'ln': ln}
+            g = {'p': pid, 'w': w, 't': t, 'book': ' '.join(book), 'n': [], 'pat': '', 'line': None, 'q': None, 'idx': [], 'own': [], 'ln': ln}
             cur['g'].append(g)
         elif mark == '-':
             g['n'].append(rest)
@@ -218,7 +221,7 @@ def in_texts(lv, story, words, gs, errs, stats):
         mine = [i for i, at in words.items() if char <= at < stop]
         asked.append([[k, q['at']] for k, q in enumerate(story['q']) if start <= q['at'] < end])
         points = [g for g in gs if start <= g['s'] < end]
-        if len(points) != 1: errs.append(f"teks {n} ({x['t']}): {len(points)} pola, perlu satu")
+        if len(points) not in (1, 2): errs.append(f"teks {n} ({x['t']}): {len(points)} pola, perlu satu atau dua")
         if not asked[-1]: errs.append(f"teks {n} ({x['t']}): belum punya soal")
         if len(x['s']) > 110 or len(re.findall(r'[.?!]', x['s'])) > 2 or not x['s'].endswith('.'): errs.append(f'teks {n}: situasi satu atau dua kalimat, paling banyak 110 huruf')
         if not LEAST[lv] <= len(mine) <= 20: errs.append(f'teks {n}: {len(mine)} kata')
@@ -238,6 +241,7 @@ def main():
     points = {p['id']: p for p in load('grammar.json')['pts']}
     sets = {d['id']: d for d in load('decks/index.json')['decks']}
     syllabus = json.loads((ROOT / 'scripts/bab/topik.json').read_text())
+    lessons = json.loads((ROOT / 'scripts/bab/pola.json').read_text())
     problems, stats = 0, dict.fromkeys(('n', 'long', 'short', 'qn', 'qlong', 'qshort'), 0)
     first, files = {}, {}  # the first block of each point, the chapters of each level
     answers, gaps = answers_of('grammar', 'bab'), []
@@ -329,6 +333,8 @@ def main():
                 if report.get(key): errs.append('地, 得 atau 过 belum ditandai: ' + ' | '.join(dict.fromkeys(report[key])))
             if report.get('dua'): errs.append('dua bacaan, tandai mis. 长{cháng} atau 长{zhǎng}: ' + ' | '.join(dict.fromkeys(report['dua'])))
             if report.get('tanda'): errs.append('tanda bacaan bertentangan dengan katanya, beri _ sesudahnya: ' + ' | '.join(dict.fromkeys(report['tanda'])))
+            shown = [g['book'] for g in c['g']]
+            if set(shown) != set(lessons.get(c['id'], [''])): errs.append(f"pola pelajaran ini di buku: {' · '.join(lessons.get(c['id'], ['-']))}; di bab: {' · '.join(shown)}")
             seen = [(g['p'], g['w']) for g in gs]
             if len(set(seen)) < len(seen): errs.append('pola yang sama dua kali dalam satu bab')
             for e in errs: print('   ', e); problems += 1
@@ -337,7 +343,7 @@ def main():
             out.append({'id': c['id'], 'lv': lv, 'n': len(out) + 1, 't': c['t'], 'can': c['can'], 'w': len(share[c['id']]), 'k': by_set(share[c['id']]), 'h': ' '.join(words[i] for i in share[c['id']]),
                         'r': story['id'], 'rt': story['t'], 'ri': story['ti'], 'sit': c['sit'], **({'c': parts[0], 'cq': parts[1]} if parts else {}), **({'tx': texts} if texts else {}), 'g': gs})
         miss = [i for i, p in points.items() if p['lv'] == lv and i not in used]
-        if miss: print(f'HSK {lv}: pola yang belum dipakai:', ' '.join(miss)); problems += 1
+        if miss: print(f'HSK {lv}: pola yang belum dipakai:', ' '.join(miss)); problems += lv not in BOOK
         gone = [t for t, subs in syllabus[str(lv)].items() if all((t, x) in open_topics for x in subs)]
         if gone: print(f'HSK {lv}: topik silabus tanpa bab:', ' '.join(gone)); problems += 1
         part = sorted(x for x in open_topics if x[0] not in gone)

@@ -203,7 +203,7 @@
 大文：八点二十_分。 | Jam delapan lewat dua puluh menit.
 安妮：我们几点上课？ | Kelas kita mulai jam berapa?
 大文：八点半。 | Setengah sembilan.
-安妮：还有十_分钟！我想去买包子。 | Masih sepuluh menit! Aku mau membeli bakpao.
+安妮：还有十_分钟呢！我想去买包子。 | Kan masih ada sepuluh menit! Aku mau membeli bakpao.
 大文：那边有一个包子_店，我们去吧！ | Di sebelah sana ada toko bakpao, ayo kita ke sana!
 ? 4 | Jam berapa kelas mereka mulai? | *08.30 | 08.20 | 08.10 | 09.30
 ? 5 | Apa yang mau dilakukan Ani sebelum kelas? | *Membeli bakpao | Minum susu di rumah | Menelepon gurunya | Pulang sebentar
@@ -452,7 +452,7 @@
 小月：妈妈，哥哥的飞机几点到？ | Bu, pesawat Kakak sampai jam berapa?
 王老师：明天下午三点。我们开车去机场，要一个小时。 | Besok jam tiga sore. Kita naik mobil ke bandara, butuh satu jam.
 安妮：我明天有时间，我可以去吗？ | Besok saya punya waktu, boleh saya ikut?
-王老师：可以！我们早一点儿去吧。 | Boleh! Kita berangkat lebih awal, ya.
+王老师：可以！我们早一点儿去，还要买一些水果。 | Boleh! Kita berangkat lebih awal, mau membeli buah juga.
 小月：我现在去睡觉，明天早一点儿起床！ | Aku tidur sekarang, besok bangun lebih pagi!
 ? 2 | Berapa lama perjalanan ke bandara? | *Satu jam | Setengah jam | Dua jam | Tiga jam
 ? 5 | Kenapa Xiao Yue mau tidur sekarang? | *Supaya bisa bangun pagi | Dia sakit | Dia lelah bermain | Ibunya menyuruhnya

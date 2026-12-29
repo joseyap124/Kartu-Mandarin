@@ -13,6 +13,7 @@
 他已经[把]药吃了。 | Dia sudah minum obatnya. | 被 | 对 | 从
 我[把]这篇课文读了三遍。 | Saya membaca teks ini tiga kali. | 被 | 比 | 往
 请[把]门轻轻地{de}关上。 | Tolong tutup pintunya pelan-pelan. | 被 | 比 | 往
+他[把]这个问题想了一个晚上。 | Dia memikirkan soal ini semalaman. | 被 | 比 | 往
 ! 篇 | piān | (satuan teks)
 ! 课文 | kèwén | teks pelajaran
 
@@ -85,12 +86,11 @@
 = 不是 + A，就是 + B (kalau tidak A, ya B)
 = A + 而 + B (tetapi, sedangkan; menyambung)
 > 不是 A，而是 B membantah A dan memberi yang benar: 他不是不想来，而是没有时间.
-> 不是 A，就是 B menyatakan hanya ada dua kemungkinan: 他周末不是在家看书，就是去打球.
+> 不是 A，就是 B menyatakan hanya ada dua kemungkinan: 他晚上不是上网，就是看电视.
 > 而 (ér) menyambung dua hal yang berlawanan (南方热，而北方冷) atau dua sifat sejajar (简单而有效).
 他[不是]不想来，[而是]没有时间。 | Bukan dia tidak mau datang, melainkan tidak punya waktu. | 不但…而且 | 虽然…但是 | 因为…所以
-他周末[不是]在家看书，[就是]去打球。 | Pada akhir pekan dia kalau tidak membaca di rumah, ya bermain bola. | 不是…而是 | 虽然…但是 | 因为…所以
+他晚上[不是]上网，[就是]看电视。 | Malam hari dia kalau tidak berselancar di internet, ya menonton televisi. | 不是…而是 | 虽然…但是 | 因为…所以
 这个办法简单[而]有效。 | Cara ini sederhana dan efektif. | 但 | 却 | 或
-! 周末 | zhōumò | akhir pekan
 ! 有效 | yǒuxiào | efektif
 
 @ g4-08 | 既……又…… | Baik..., maupun...
@@ -117,12 +117,16 @@
 = 不仅 / 不光 + A，还 / 而且 / 也 + B
 = A，并且 + B
 = A，甚至 + B (bahkan)
+= A，再说 + B (lagi pula) / A，加上 + B (ditambah lagi)
 > 不仅 (bùjǐn) dan 不光 (bùguāng) sama dengan 不但: 他不仅会说汉语，还会说日语.
 > 并且 (bìngqiě) berarti dan juga, untuk menambah tindakan: 他同意了这个计划，并且让我们马上开始准备.
 > 甚至 (shènzhì) berarti bahkan, untuk hal yang paling ekstrem: 他忙得甚至没时间吃饭.
+> 再说 (zàishuō) menambahkan alasan kedua, dan 加上 (jiāshàng) menambahkan sebab kedua sebelum akibatnya disebut.
 他[不仅]会说汉语，[还]会说日语。 | Dia tidak hanya bisa berbahasa Mandarin, tetapi juga bahasa Jepang. | 虽然…但是 | 如果…就 | 因为…所以
 他最近忙得[甚至]没时间吃饭。 | Akhir-akhir ini dia begitu sibuk sampai-sampai tidak punya waktu untuk makan. | 否则 | 并且 | 于是
 经理同意了这个计划，[并且]让我们马上开始准备。 | Manajer menyetujui rencana ini, dan menyuruh kami langsung mulai bersiap. | 否则 | 或者 | 由于
+这件衣服有点儿贵，[再说]我已经有很多衣服了。 | Baju ini agak mahal, lagi pula saya sudah punya banyak baju. | 虽然 | 否则 | 于是
+昨天下大雨，[加上]路上车多，我很晚才到家。 | Kemarin hujan deras, ditambah lagi jalanan penuh mobil, saya baru sampai rumah larut malam. | 否则 | 虽然 | 除了
 ! 日语 | Rìyǔ | bahasa Jepang
 ! 经理 | jīnglǐ | manajer
 ! 没 | méi | tidak, belum
@@ -152,10 +156,12 @@
 & 20 80 81 82
 = 要是 + syarat，(就) + akibat
 = A，否则 + B (kalau tidak A, maka B)
+= 要是 + A，(就) + B，否则 + C
 > 要是 (yàoshi) sama dengan 如果, lebih sering dalam percakapan: 要是明天不下雨，我们就去爬山.
 > 否则 (fǒuzé) berarti kalau tidak: 快点儿走，否则就来不及了 (cepat jalan, kalau tidak kita tidak akan sempat).
 [要是]明天不下雨，我们[就]去爬山。 | Kalau besok tidak hujan, kami akan mendaki gunung. | 虽然…但是 | 不但…而且 | 除了…还
 快一点儿走，[否则]就来不及了。 | Cepat jalan, kalau tidak kita tidak akan sempat. | 因为 | 而且 | 虽然
+要是你不去，就早一点儿告诉他，[否则]他会一直等你。 | Kalau kamu tidak pergi, beri tahu dia lebih awal, kalau tidak dia akan terus menunggumu. | 因为 | 而且 | 虽然
 
 @ g4-14 | 不管……都…… | Apa pun..., tetap...
 & 83 84
@@ -273,10 +279,10 @@
 = X 就 X (点儿) 吧 (ya sudah, … saja)
 > 就是了 di akhir kalimat berarti "… saja, tidak apa-apa": 你放心，我明天还你就是了.
 > 还X呢 menyindir: 还大学生呢，这个字都不会写 (katanya mahasiswa, hanzi ini saja tidak bisa).
-> 你X你的(吧) menyuruh orang tetap melanjutkan kegiatannya: 你忙你的吧，我自己看看.
+> 你X你的(吧) menyuruh orang tetap melanjutkan kegiatannya: 你忙你的吧，别管我.
 > 让你X你就X berarti lakukan saja, jangan banyak tanya. X就X(点儿)吧 berarti menerima keadaan: 贵就贵点儿吧，质量好就行.
 你放心，我明天还你[就是了]。 | Tenang saja, besok saya kembalikan. | 没有了 | 有的是 | 不怎么
-你忙[你的]吧，我自己看看{kan}。 | Lanjutkan saja kesibukanmu, saya lihat-lihat sendiri. | 我的 | 自己 | 他的
+你吃[你的]吧，不用等我。 | Makan saja dulu, tidak usah menunggu saya. | 我的 | 自己 | 他的
 贵[就]贵一点儿吧，质量好就行。 | Mahal sedikit ya tidak apa-apa, yang penting kualitasnya bagus. | 才 | 还 | 又
 还大学生[呢]，这个字都不会写。 | Katanya mahasiswa, hanzi ini saja tidak bisa menulis. | 了 | 吧 | 的
 ! 质量 | zhìliàng | kualitas
@@ -430,12 +436,14 @@
 = 敢 + kata kerja (berani)
 = 各 + satuan / benda (masing-masing)
 = 任何 + benda + 都 (apa pun)
+= 此 + benda (ini, bahasa tulis)
 > 敢 (gǎn) berarti berani: 我不敢一个人走夜路.
 > 各 (gè) berarti setiap atau masing-masing: 各位 (bapak-ibu sekalian), 各种 (berbagai macam).
 > 任何 (rènhé) berarti apa pun atau siapa pun, biasanya bersama 都 atau 也: 任何人都可以参加. 此 (cǐ) berarti ini, dalam bahasa tulis: 从此 (sejak itu).
 我不[敢]一个_人走夜路。 | Saya tidak berani berjalan sendirian di malam hari. | 想 | 用 | 会
 [各位]朋友，欢迎参加今天的晚会。 | Teman-teman sekalian, selamat datang di pesta malam ini. | 任何 | 有的 | 别的
 [任何]_人都可以参加这次比赛。 | Siapa pun boleh mengikuti pertandingan ini. | 各位 | 有的 | 别的
+[此]_事很重要，请您马上告诉经理。 | Hal ini sangat penting, mohon Anda segera memberi tahu manajer. | 各 | 每 | 任何
 ! 夜路 | yèlù | jalan di malam hari
 ! 晚会 | wǎnhuì | pesta malam
 
@@ -453,6 +461,8 @@
 我去了一[趟]超市。 | Saya pergi sekali ke supermarket. | 棵 | 台 | 幅
 他被妈妈说了一[顿]。 | Dia dimarahi ibunya. | 棵 | 幅 | 台
 我想买一[台]新电脑。 | Saya ingin membeli sebuah komputer baru. | 棵 | 顿 | 趟
+妈妈给我装了两[大]袋水果。 | Ibu membungkuskan saya dua kantong besar buah. | 高 | 长{cháng} | 多
+! 袋 | dài | kantong (kata satuan)
 
 @ g4-37 | 一模一样、无边无际 | Ungkapan empat kata
 & 24 25 26

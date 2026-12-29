@@ -7,7 +7,7 @@
 ~ 个人情况: 个人信息
 ^ bertanya tentang jurusan, syarat, dan beasiswa
 > Ani sudah bekerja, tetapi dia ingin kuliah lagi. Hari ini dia melihat-lihat kampus.
-+ g4-35 | 任何: siapa pun, apa pun
++ g4-35 | 任何: siapa pun, apa pun | 任何
 今天是学校的开放日，[任何]人都可以进来看看。 | Hari ini hari buka kampus, siapa pun boleh masuk dan melihat-lihat.
 - 任何 berdiri di depan benda dan berarti “apa pun, siapa pun”. Sesudahnya ada 都 atau 也.
 - 各 berarti “masing-masing”: 各位朋友 (teman-teman sekalian). 敢 berarti “berani”.
@@ -15,7 +15,7 @@
 ? Mana yang berarti “Ada masalah apa pun, kamu boleh bertanya kepadaku”? | 有任何问题，都可以问我。 | 没有问题，就不用问我。 | 这个问题，你可以问别人。
 % 2
 [任何]时候你都可以给我打电话。 | Kapan pun kamu boleh meneleponku. | 有的 | 一点儿 | 这个
-+ g4-13 | 要是…就…: kalau …, …
++ g4-13 | 要是…就…: kalau …, … | 要是…就…
 [要是]你考得好，[就]有_机会获得奖学金。 | Kalau nilai ujian Anda bagus, Anda berpeluang mendapat beasiswa.
 - 要是 sama dengan 如果, tetapi lebih santai. Bagian kedua biasanya memakai 就.
 - 否则 berarti “kalau tidak begitu” dan berdiri di awal bagian kedua: 快走，否则来不及了.
@@ -23,7 +23,7 @@
 ? Mana yang berarti “Kalau besok tidak hujan, kita pergi mendaki”? | 要是明天不下雨，我们就去爬山。 | 明天下雨，我们也要去爬山。 | 因为明天下雨，我们不去爬山。
 [要是]你不舒服，就先回家吧。 | Kalau kamu tidak enak badan, pulang saja dulu. | 因为 | 虽然 | 但是
 要是你有时间，我们[就]一起去吧。 | Kalau kamu ada waktu, kita pergi bersama. | 才 | 还 | 又
-+ g4-28 | 随着: seiring dengan
++ g4-28 | 随着: seiring dengan | 随着
 [随着]中国经济的发展，来学汉语的人越来越多。 | Seiring perkembangan ekonomi Tiongkok, orang yang datang belajar bahasa Mandarin makin banyak.
 - 随着 diikuti perubahan yang menyebabkan perubahan lain. Bagian keduanya sering memakai 越来越.
 - “Ketika …” memakai 当 … 的时候, dan “nanti setelah …” memakai 等.
@@ -31,7 +31,7 @@
 ? Mana yang berarti “Seiring perkembangan kota, orangnya makin banyak”? | 随着城市的发展，人越来越多。 | 城市发展以前，人已经很多了。 | 城市里的人越来越少了。
 [随着]手机的发展，生活越来越方便。 | Seiring perkembangan ponsel, kehidupan makin praktis. | 为了 | 除了 | 离
 随着汉语水平的提高，他[越来越]喜欢跟中国人聊天。 | Seiring meningkatnya bahasa Mandarinnya, dia makin suka mengobrol dengan orang Tiongkok. | 不太 | 比较 | 非常
-+ g4-08 | 一方面…另一方面…: di satu sisi …, di sisi lain …
++ g4-08 | 一方面…另一方面…: di satu sisi …, di sisi lain … | 一方面…另一方面…
 [一方面]，她想多学一些教学方面的知识；[另一方面]，她一直想当{dāng}一名汉语老师。 | Di satu sisi, dia ingin menambah pengetahuan tentang mengajar; di sisi lain, sejak dulu dia ingin menjadi guru bahasa Mandarin.
 - 一方面 … 另一方面 … menyebut dua alasan atau dua sisi dari satu hal.
 - Bedakan dengan 一边 … 一边 …: dua kegiatan yang dilakukan pada saat yang sama.
@@ -45,15 +45,15 @@
 ~ 家庭生活: 居家生活、家庭事务
 ^ bertanya tentang rumah sewa dan menawar syaratnya
 > Perjalanan Miko ke kantor memakan dua jam sehari. Dia mencari rumah yang lebih dekat.
-+ g4-24 | 就是了: … saja, beres
++ g4-24 | 就是了: … saja, beres | 就是了
 嗯，我跟你一起去[就是了]。 | Hmm, aku ikut denganmu saja, beres.
 - 就是了 di akhir kalimat berarti “… saja, beres”, untuk menenangkan atau menyanggupi.
-- 你忙你的吧 berarti “lanjutkan saja kesibukanmu”. 贵就贵一点儿吧 berarti “mahal sedikit ya tidak apa-apa”.
-= … + 就是了; 你 + X + 你的吧; X 就 X (一点儿) 吧
+- Nadanya ringan: hal itu tidak perlu dipersoalkan lagi.
+= … + 就是了
 ? Mana yang berarti “Tenang, besok aku kembalikan”? | 你放心，我明天还你就是了。 | 你放心，我明天就不还你了。 | 你放心，我昨天已经还你了。
 不认识路没关系，你打电话问我[就是了]。 | Tidak tahu jalan tidak apa-apa, telepon saja aku. | 以后 | 以前 | 起来
-% 2
-+ g4-12 | 不过: tetapi
+你喜欢的话，我买给你[就是了]。 | Kalau kamu suka, aku belikan saja. | 以后 | 以前 | 起来
++ g4-12 | 不过: tetapi | 不过
 家具是旧的，[不过]都很干净。 | Perabotnya lama, tetapi semuanya bersih.
 - 不过 berarti “tetapi”, lebih santai daripada 但是. Dalam bahasa tulis dipakai 然而.
 - 却 berarti “malah, justru” dan berdiri sesudah subjek: 我想去，他却不想去.
@@ -61,7 +61,7 @@
 ? Mana yang berarti “Rumahnya kecil, tetapi sangat nyaman”? | 房子很小，不过很舒服。 | 房子很小，所以不舒服。 | 房子不小，也很舒服。
 % 2
 我很想去，[不过]明天要上班。 | Aku ingin sekali pergi, tetapi besok harus bekerja. | 所以 | 而且 | 要是
-+ g4-34 | 并不: sama sekali tidak, belum tentu
++ g4-34 | 并不: sama sekali tidak, belum tentu | 并
 新的[并不]一定最好。 | Yang baru belum tentu yang terbaik.
 - 并 di depan 不 atau 没 membantah dugaan orang: “sebenarnya tidak seperti yang disangka”.
 - 到底 dan 究竟 dalam pertanyaan berarti “sebenarnya …?”.
@@ -69,13 +69,13 @@
 ? Mana yang membantah dugaan orang? | 你以为他生气了，其实他并没有生气。 | 他今天很生气，不想跟我们说话。 | 他生气的时候，没有人跟他说话。
 这件衣服看起来很贵，其实[并不]贵。 | Baju ini kelihatannya mahal, sebenarnya tidak mahal. | 一定 | 正在 | 已经
 % 3
-+ g4-15 | 由于: karena
++ g4-15 | 由于: karena | 由于
 [由于]东西太多，我请了安妮来帮忙。 | Karena barangku terlalu banyak, aku minta bantuan Ani.
 - 由于 menyebut sebab dan berdiri di awal kalimat. Bagian kedua sering memakai 因此 atau 所以.
-- 既然 berarti “karena sudah begitu”, lalu diikuti saran atau kesimpulan.
+- Dalam percakapan sehari-hari orang lebih sering memakai 因为.
 = 由于 + sebab，(因此) + akibat
 ? Mana yang menyebut sebabnya dulu? | 由于天气不好，我们没去爬山。 | 我们去爬山的时候，天气很好。 | 天气不好也没关系，我们去爬山。
-% 1
+[由于]路上车太多，我们来晚了。 | Karena jalanan terlalu ramai, kami datang terlambat. | 为了 | 只有 | 除了
 [由于]工作太忙，他很少回家。 | Karena terlalu sibuk bekerja, dia jarang pulang. | 为了 | 只有 | 除了
 
 @ hsk4-33 | Belanja dan bayar dengan ponsel
@@ -85,22 +85,21 @@
 ^ membandingkan barang, membayar, dan waspada terhadap penipuan
 $ 等
 > Ponsel Ani sudah tua, dan Miko menerima pesan yang mencurigakan.
-+ g4-22 | 好是好，就是…: bagus sih bagus, hanya …
++ g4-22 | 好是好，就是…: bagus sih bagus, hanya … | 是…就是…
 好[是]好，[就是]太大了，我一只{zhī}手拿不住。 | Bagus sih bagus, hanya terlalu besar, tidak bisa saya pegang dengan satu tangan.
 - Kata yang sama diulang dengan 是 berarti “memang …”. Lalu 就是, 不过, atau 可是 menyebut kekurangannya.
 = X 是 X，就是 / 不过 / 可是 + …
 ? Mana yang berarti “Bajunya memang murah, tetapi terlalu besar”? | 衣服便宜是_便宜，就是太大了。 | 衣服不_便宜，而且太大了。 | 衣服便宜，也不是太大。
 % 0
 这个手机好是好，[不过]太贵了。 | Ponsel ini memang bagus, tetapi terlalu mahal. | 所以 | 因为 | 而且
-+ g4-10 | 不仅…甚至…: tidak hanya …, bahkan …
-[不仅]要护照号码，[甚至]还要银行卡的密码。 | Bukan hanya nomor paspor, bahkan juga kata sandi kartu bank.
++ g4-10 | 甚至: bahkan | 甚至
+不仅要护照号码，[甚至]还要银行卡的密码。 | Bukan hanya nomor paspor, bahkan juga kata sandi kartu bank.
 - 甚至 menambahkan hal yang paling ekstrem: “bahkan, sampai-sampai”.
-- 不仅 sama dengan 不但. Bagian keduanya memakai 还, 而且, atau 甚至.
-= 不仅 + A，还 / 而且 / 甚至 + B
+= A，甚至 + B
 ? Mana yang berarti “Dia bahkan tidak punya waktu untuk makan”? | 他甚至没_时间吃饭。 | 他吃饭的时间很长{cháng}。 | 他吃饭以后没_时间。
 % 1
-他[不仅]会说汉语，还会写汉字。 | Dia tidak hanya bisa berbahasa Mandarin, tetapi juga bisa menulis hanzi. | 虽然 | 只要 | 如果
-+ g4-09 | 于是: lalu, maka
+这个字很难，[甚至]老师也写错了。 | Hanzi ini sulit, bahkan guru pun salah menulisnya. | 如果 | 为了 | 除了
++ g4-09 | 于是: lalu, maka | 于是
 有一天，安妮要去一个不熟悉的地方，[于是]她打开了手机地图。 | Suatu hari Ani harus pergi ke tempat yang tidak dia kenal, maka dia membuka peta di ponselnya.
 - 于是 berarti “lalu, maka”: tindakan kedua terjadi karena keadaan yang pertama.
 - 首先 … 然后 … berarti “pertama-tama …, kemudian …”.
@@ -108,12 +107,14 @@ $ 等
 ? Mana yang berarti “Dia lapar, lalu pergi makan mi”? | 他饿了，于是去吃面条。 | 他饿了，可是不想吃面条。 | 他吃了面条，还是很饿。
 外面太冷了，[于是]我们回家了。 | Di luar terlalu dingin, lalu kami pulang. | 除了 | 虽然 | 如果
 % 1
-+ g4-28 | 当…时: ketika …, waktu …
-[当{dāng}]你用手机支付[时]，钱少了多少，你常常不知道。 | Ketika membayar dengan ponsel, kamu sering tidak tahu berapa uangmu berkurang.
-- 当 … 时 atau 当 … 的时候 menyebut saat terjadinya sesuatu. Dalam percakapan, 当 biasanya dihilangkan.
-= 当 + kalimat + 时 / 的时候，…
-? Mana yang berarti “Waktu dia pulang, aku sudah tidur”? | 当{dāng}他回家时，我已经睡了。 | 他回家以后，我才睡觉。 | 他每天回家都很晚。
-[当{dāng}]我第一次来中国的时候，我一句汉语也不会说。 | Waktu pertama kali datang ke Tiongkok, aku tidak bisa berbahasa Mandarin sepatah kata pun. | 从 | 把 | 离
++ g4-10 | 不仅…还…: tidak hanya …, tetapi juga … | 不仅…还…
+技术[不仅]让结账更快，[还]提供了很多别的方便。 | Teknologi tidak hanya mempercepat pembayaran, tetapi juga memberi banyak kemudahan lain.
+- 不仅 dan 不光 artinya sama dengan 不但. Bagian keduanya memakai 还 atau 而且.
+- Subjeknya sama, jadi cukup disebut sekali, di depan 不仅.
+= subjek + 不仅 / 不光 + A，还 / 而且 + B
+? Mana yang berarti “Toko ini tidak hanya murah, tetapi juga dekat”? | 这家店不仅便宜，还很近。 | 这家店虽然便宜，可是很远。 | 这家店很近，可是不_便宜。
+% 0
+这个手机[不仅]好看，而且充电很快。 | Ponsel ini tidak hanya bagus, pengisian dayanya juga cepat. | 虽然 | 只要 | 如果
 
 @ hsk4-34 | Di perjalanan
 ~ 交通出行: 出行经历、交通
@@ -123,7 +124,7 @@ $ 等
 ^ menawarkan bantuan dan membandingkan cara bepergian
 $ 啊
 > Naik kereta bawah tanah, sepeda listrik, atau taksi: di jalan selalu ada cerita.
-+ g4-19 | 拿不了: tidak sanggup, tidak bisa …
++ g4-19 | 拿不了: tidak sanggup, tidak bisa … | 动词得了/不了
 买东西的时候没注意，现在一个_人拿不[了]了。 | Waktu belanja tidak terpikir, sekarang Nenek tidak sanggup membawanya sendirian.
 - 不了 (liǎo) sesudah kata kerja berarti “tidak bisa, tidak sanggup”, dan 得了 berarti “bisa”: 明天我来不了.
 - 了 yang kedua (le) menunjukkan perubahan: sekarang sudah tidak sanggup lagi.
@@ -131,15 +132,15 @@ $ 啊
 ? Mana yang berarti “Aku tidak sanggup makan sebanyak ini”? | 这么多，我吃不了。 | 这么多，我还没吃。 | 这么多，我都吃了。
 % 2
 我明天有事，来不[了]。 | Besok aku ada urusan, tidak bisa datang. | 过 | 着 | 到
-+ g4-29 | 稍微: sedikit lebih …
-骑得[稍微]慢一点儿就行了。 | Naiknya sedikit lebih pelan saja.
-- 稍微 atau 稍 berdiri di depan kata sifat, dan di belakangnya ada 一点儿 atau 一些.
-- 更加 berarti “lebih … lagi”, 十分 “sangat”, dan 尤其 “terutama”.
-= 稍微 + kata sifat + 一点儿 / 一些
-? Mana yang berarti “Kamarku sedikit lebih besar”? | 我的房间稍微大一点儿。 | 我的房间比你的大得多。 | 我的房间一点儿也不大。
-% 0
-这件衣服[稍微]有点儿长{cháng}。 | Baju ini sedikit kepanjangan. | 更加 | 非常 | 比较
-+ g4-08 | 既…又…: … sekaligus …
++ g4-10 | 再说: lagi pula | 再说
+[再说]，这儿也不常下雨。 | Lagi pula, di sini jarang hujan.
+- 再说 menambahkan satu alasan lagi sesudah alasan yang pertama.
+- Dalam 明天再说, artinya lain: “dibicarakan besok saja”.
+= alasan pertama，再说 + alasan kedua
+? Mana yang menyebut dua alasan? | 太贵了，再说我也不需要。 | 太贵了，请你再_说一次。 | 太贵了，我们明天再看看吧。
+% 3
+外面很冷，[再说]你还没吃饭呢，明天再去吧。 | Di luar dingin, lagi pula kamu belum makan, besok saja perginya. | 虽然 | 要是 | 除了
++ g4-08 | 既…又…: … sekaligus … | 既…又…
 他做的馒头[既]便宜[又]好吃。 | Bakpao buatannya murah sekaligus enak.
 - 既 A 又 B berarti dua sifat atau tindakan berlaku sekaligus. Artinya mirip 又 A 又 B, tetapi lebih formal.
 - 既 … 也 … artinya sama: 他既会唱歌，也会跳舞.
@@ -147,7 +148,7 @@ $ 啊
 ? Mana yang berarti “Dia pintar sekaligus rajin”? | 他既聪明又努力。 | 他聪明，可是不努力。 | 他不聪明，不过很努力。
 坐地铁既快[又]方便。 | Naik kereta bawah tanah cepat sekaligus praktis. | 才 | 就 | 再
 % 0
-+ g4-19 | 来得及: masih sempat
++ g4-19 | 来得及: masih sempat | 来得及/来不及
 去火车站，还[来得及]吗？ | Ke stasiun kereta, masih sempat?
 - 来得及 berarti “masih sempat”, dan 来不及 “tidak sempat”. Sesudahnya boleh ada kata kerja.
 = 来得及 / 来不及 + (kata kerja)
@@ -162,7 +163,7 @@ $ 啊
 ~ 日常办公: 职场交往
 ^ memesan meja, mengatur menu, dan makan dengan sopan
 > Kantor Ani akan menjamu tamu penting, dan Miko sedang belajar memasak.
-+ g4-30 | 至少: paling sedikit
++ g4-30 | 至少: paling sedikit | 至少
 他们五个，我们四个，[至少]要订一张{zhāng}十个_人的桌子。 | Mereka lima, kita empat, paling sedikit harus pesan meja untuk sepuluh orang.
 - 至少 berdiri di depan kata kerja atau jumlah dan menyebut batas paling rendah.
 - 仅, 仅仅, dan 光 berarti “hanya”. 全 dan 共 berarti “seluruhnya”.
@@ -170,7 +171,7 @@ $ 啊
 ? Mana yang berarti “Paling sedikit ada seratus orang”? | 至少有一百个_人。 | 一共不到一百个_人。 | 只{zhǐ}有一百个_人。
 % 0
 从这儿到机场[至少]要一个小时。 | Dari sini ke bandara paling sedikit butuh satu jam. | 突然 | 互相 | 正在
-+ g4-26 | 够…的: cukup …, benar-benar …
++ g4-26 | 够…的: cukup …, benar-benar … | 够
 [够]辣[的]！ | Pedas juga!
 - 够 + kata sifat + 的 berarti “benar-benar, lumayan …”: 今天够冷的. Hanya dipakai dalam percakapan.
 - 在 … 方面 berarti “dalam hal …”, dan 拿 … 来说 berarti “ambil contoh …”.
@@ -178,15 +179,15 @@ $ 啊
 ? Mana yang berarti “Hari ini dingin juga”? | 今天够冷的。 | 今天不够冷。 | 今天一点儿也不冷。
 每天工作十二个小时，你[够]辛苦的。 | Bekerja dua belas jam sehari, berat juga kamu. | 不 | 别 | 没有
 % 2
-+ g4-35 | 各…各的: masing-masing sendiri
++ g4-35 | 各…各的: masing-masing sendiri | 各…各的
 在她的国家，普通朋友一起吃饭，常常[各]付[各]的。 | Di negaranya, teman biasa yang makan bersama sering membayar sendiri-sendiri.
 - 各 X 各的 berarti “masing-masing melakukan X sendiri-sendiri”: 各走各的 (berjalan sendiri-sendiri).
 - 各 di depan kata satuan berarti “setiap, berbagai”: 各位 (hadirin sekalian), 各种 (berbagai macam).
 = 各 + kata kerja + 各的; 各 + kata satuan / benda
 ? Mana yang berarti “Mereka tidak bicara, masing-masing sibuk sendiri”? | 他们不说话，各忙各的。 | 他们一边说话，一边帮忙。 | 他们都很忙，没有来。
-% 1
+他们坐在一起，[各]看[各]的手机。 | Mereka duduk bersama, tetapi melihat ponsel masing-masing. | 又…又 | 越…越 | 不…不
 公园里有[各]种{zhǒng}颜色的花。 | Di taman ada bunga berbagai warna. | 这 | 那 | 哪
-+ g4-28 | 等…才 / 再…: setelah …, baru …
++ g4-28 | 等…才 / 再…: setelah …, baru … | 等
 [等]客人都坐好了，服务员[才]开始上菜。 | Setelah semua tamu duduk, barulah pelayan mulai menghidangkan makanan.
 - 等 di awal kalimat berarti “setelah, menunggu sampai …”. Bagian kedua memakai 才, 再, atau 就.
 - 再 dipakai untuk hal yang belum terjadi, 才 untuk hal yang sudah terjadi.
@@ -201,7 +202,7 @@ $ 啊
 ~ 家庭生活: 生活习惯
 ^ menjelaskan keluhan kepada dokter dan memahami nasihatnya
 > Miko demam sejak semalam. Ani menemaninya ke rumah sakit.
-+ g4-20 | 难受死了, 痛得厉害: … sekali
++ g4-20 | 难受死了, 痛得厉害: … sekali | 厉害
 我难受[死了]，头痛得[厉害]，一点儿力气也没有。 | Aku tidak enak badan sekali, kepalaku sakit parah, badan lemas sekali.
 - 死了 sesudah kata sifat berarti “… sekali, … setengah mati”, sering untuk hal yang tidak enak: 累死了, 饿死了.
 - 得厉害 berarti “parah sekali”: 疼得厉害, 咳得厉害. 急得出汗 menyebut akibatnya: “panik sampai berkeringat”.
@@ -209,7 +210,7 @@ $ 啊
 ? Mana yang berarti “Aku lapar sekali”? | 我饿死了。 | 我不怎么饿。 | 我还不_饿。
 今天热[死了]，我们去游泳吧。 | Hari ini panas sekali, ayo kita berenang. | 不了 | 不住 | 不到
 % 0
-+ g4-25 | 有什么好…的: apa yang perlu …
++ g4-25 | 有什么好…的: apa yang perlu … | 有什么好…的
 有什么[好]怕的？ | Apa yang perlu ditakuti?
 - 有什么好 X 的 dan 没什么好 X 的 berarti “tidak ada yang perlu di-X-kan”: 没什么好说的.
 - 贵是贵 … berarti “memang mahal, tetapi …”, dan 走一步是一步 “jalani saja dulu”.
@@ -217,21 +218,21 @@ $ 啊
 ? Mana yang berarti “Tidak ada yang perlu disedihkan”? | 没什么好难过的。 | 你怎么这么难过？ | 他为什么难过？
 这么小的事，没什么[好]生气的。 | Masalah sekecil ini, tidak perlu marah. | 很 | 太 | 更
 那个地方我去过{guo}，没什么[好]看的。 | Tempat itu pernah kudatangi, tidak ada yang bagus dilihat. | 再 | 都 | 也
-+ g4-32 | 偶尔: sesekali
++ g4-32 | 偶尔: sesekali | 偶尔
 从那以后，安妮[偶尔]会去医院当{dāng}一天翻译。 | Sejak itu Ani sesekali menjadi penerjemah sehari di rumah sakit.
 - 偶尔 berarti “sesekali, kadang-kadang”. Kebalikannya 往往 atau 总是.
-- 按时 berarti “tepat waktu”, 及时 “segera, pada saat yang tepat”, dan 再次 “sekali lagi”.
-= 偶尔 + (会) + kata kerja; 按时 / 及时 / 再次 + kata kerja
-? Mana yang berarti “Dia sesekali minum kopi”? | 他偶尔喝咖啡。 | 他每天喝咖啡。 | 他不喜欢喝咖啡。
-% 1
-请你[按时]吃药。 | Minumlah obat tepat waktu. | 特别 | 偶尔 | 刚刚
-+ g4-17 | 好让…: supaya …
+- Sering diikuti 会, 也, atau 才.
+= 偶尔 + (会 / 也 / 才) + kata kerja
+? Mana yang berarti “Dia sesekali menelepon saya”? | 他偶尔给我打电话。 | 他每天给我打电话。 | 他还没给我打电话。
+% 3
+她很忙，[偶尔]才有时间看电影。 | Dia sibuk, hanya sesekali sempat menonton film. | 总是 | 马上 | 刚刚
++ g4-17 | 好让…: supaya … | …，好…
 晚上十一点以前关灯，[好]让身体好好休息。 | Matikan lampu sebelum pukul sebelas malam, supaya badan bisa beristirahat dengan baik.
 - 好 di awal bagian kedua berarti “supaya”: 早一点儿睡，好早一点儿起.
-- 为 … 而 … berarti “… demi …”, dipakai dalam bahasa yang lebih resmi.
-= tindakan，好 (让 + orang) + tujuan; 为 / 为了 + tujuan + 而 + kata kerja
+- Kalau orangnya lain, tambahkan 让 + orang: 好让他休息.
+= tindakan，好 + (让 + orang) + tujuan
 ? Mana yang menyebut tujuannya? | 早一点儿睡，好早一点儿起。 | 睡得很晚，起得也很晚。 | 睡得早，可是起得很晚。
-% 1
+你早一点儿告诉我，我[好]准备准备。 | Beri tahu aku lebih awal, supaya aku bisa bersiap-siap. | 很 | 被 | 把
 你把地址写下来，我[好]去找你。 | Tulis alamatnya, supaya aku bisa mencarimu. | 就 | 才 | 又
 
 @ hsk4-37 | Tugas di kantor
@@ -241,7 +242,7 @@ $ 啊
 ~ 职业与经历: 工作经历
 ^ membagi tugas, menyusun survei, dan melaporkan hasilnya
 > Perusahaan ingin menjual gelas termos di Indonesia. Ani diminta membuat surveinya.
-+ g4-26 | 在…方面: dalam hal …
++ g4-26 | 在…方面: dalam hal … | 在…方面
 [在]这[方面]，你比别人都合适。 | Dalam hal ini, kamu lebih cocok daripada siapa pun.
 - 在 … 方面 membatasi bidang yang dibicarakan: 在学习方面, 在管理方面.
 - 够 … 的 berarti “benar-benar …”, dan 拿 … 来说 “ambil contoh …”.
@@ -249,7 +250,7 @@ $ 啊
 ? Mana yang membicarakan satu bidang saja? | 在工作方面，他很有经验。 | 他每天都在公司工作。 | 他在公司对面吃午饭。
 [在]学习方面，他比我努力。 | Dalam hal belajar, dia lebih rajin daripada aku. | 从 | 被 | 把
 他在做菜[方面]很有经验。 | Dalam hal memasak, dia berpengalaman. | 时候 | 以前 | 旁边
-+ g4-15 | 既然…就…: karena sudah …, ya …
++ g4-15 | 既然…就…: karena sudah …, ya … | 既然…就…
 [既然]时间这么短，我们[就]只{zhǐ}问三件事。 | Karena waktunya sependek ini, kita tanyakan tiga hal saja.
 - 既然 menyebut keadaan yang sudah diketahui bersama, lalu 就 atau 那 memberi saran atau kesimpulan.
 - 由于 dan 因此 hanya menjelaskan sebab dan akibat.
@@ -257,7 +258,7 @@ $ 啊
 ? Mana yang berarti “Karena kamu sudah datang, makanlah dulu”? | 你既然来了，就先吃饭吧。 | 你来的时候，我正在吃饭。 | 你吃完饭以后再来吧。
 % 0
 既然你不喜欢，[就]别买了。 | Karena kamu tidak suka, ya jangan dibeli. | 才 | 还 | 再
-+ g4-26 | 拿…来说: ambil contoh …
++ g4-26 | 拿…来说: ambil contoh … | 拿…来说
 [拿]雅加达[来说]，路上车很多。 | Ambil contoh Jakarta: jalannya penuh mobil.
 - 拿 X 来说 memperkenalkan contoh sesudah pernyataan umum.
 - Bedakan 对我来说, yang berarti “bagi saya”.
@@ -265,13 +266,13 @@ $ 啊
 ? Mana yang memberi contoh? | 拿北京来说，冬天就很冷。 | 对我来说，汉语不太难。 | 他拿着书来找我。
 % 1
 每个_人的爱好不同，拿我[来说]，我就喜欢画画。 | Hobi setiap orang berbeda; aku misalnya, suka menggambar. | 下来 | 起来 | 过来
-+ g4-03 | 使: membuat
++ g4-03 | 使: membuat | 使
 这个零[使]她急出了一_身汗。 | Nol itu membuatnya berkeringat dingin.
 - 使 berarti “membuat, menyebabkan”, dan sesudahnya selalu ada orang atau hal yang berubah. Dalam percakapan lebih sering 让.
-- 表扬 / 批评 + orang + kalimat menyebut alasannya: 老师表扬他很努力.
+- Yang berdiri di depan 使 adalah penyebabnya, biasanya sebuah hal atau kejadian.
 = sebab + 使 + orang / hal + keadaan baru
 ? Mana yang menyebut penyebab perubahan? | 这件事使大家非常高兴。 | 大家一起唱歌、跳舞。 | 大家都想听听这件事。
-% 2
+他的话[使]大家都笑了。 | Kata-katanya membuat semua orang tertawa. | 被 | 把 | 从
 大雨[使]比赛停了下来。 | Hujan lebat membuat pertandingan terhenti. | 被 | 把 | 从
 
 @ hsk4-38 | Beristirahat di alam
@@ -281,7 +282,7 @@ $ 啊
 ~ 单位情况: 工作环境与待遇
 ^ mengajak teman berjalan-jalan dan menceritakan sebuah kota
 > Ani sudah empat hari lembur. Da Wen menyuruhnya beristirahat.
-+ g4-13 | 否则: kalau tidak
++ g4-13 | 否则: kalau tidak | 否则
 你得{děi}放松一下，[否则]会生病的。 | Kamu harus bersantai sedikit, kalau tidak kamu akan sakit.
 - 否则 berarti “kalau tidak”, menyebut akibat bila yang pertama tidak dilakukan. Dalam percakapan bisa juga 不然.
 - 要是 … 就 … berarti “kalau …, maka …”.
@@ -289,14 +290,14 @@ $ 啊
 ? Mana yang berarti “Cepat, kalau tidak kita terlambat”? | 快一点儿，否则我们会迟到。 | 慢慢来，我们不会迟到。 | 我们迟到了，因为太慢了。
 % 0
 多穿一点儿衣服，[否则]会感冒。 | Pakai baju lebih tebal, kalau tidak nanti pilek. | 所以 | 于是 | 除了
-+ g4-14 | 不管…都…: apa pun, sebagaimana pun
++ g4-14 | 不管…都…: apa pun, sebagaimana pun | 不管…都…
 [不管]白天多热，[都]得{děi}带大衣。 | Sepanas apa pun siangnya, mantel harus dibawa.
 - 不管 dan 无论 diikuti kata tanya atau pilihan A 还是 B. Bagian kedua memakai 都 atau 也.
 = 不管 / 无论 + kata tanya / A 还是 B，(subjek) + 都 / 也 …
 ? Mana yang berarti “Siapa pun yang bertanya, dia membantu”? | 不管谁问他，他都帮忙。 | 他问谁，谁也不帮忙。 | 谁帮忙，他就问谁。
-% 1
+% 0
 不管你去不去，我[都]要去。 | Kamu pergi atau tidak, aku tetap pergi. | 才 | 又 | 再
-+ g4-04 | 跟…相比: dibandingkan dengan
++ g4-04 | 跟…相比: dibandingkan dengan | 跟…相比
 [跟]南方的城市[相比]，北京的冬天十分寒冷。 | Dibandingkan kota-kota di selatan, musim dingin Beijing sangat dingin.
 - 跟 / 和 X 相比 menyebut pembandingnya dulu, lalu hasilnya.
 - 不如 berarti “tidak se-…”: 我不如他高. 比 dipakai kalau yang disebut lebih: 我比他高.
@@ -304,14 +305,14 @@ $ 啊
 ? Mana yang membandingkan dua kota? | 和上海相比，这里冬天更冷。 | 我和朋友一起去上海。 | 我从上海坐火车来。
 % 2
 [跟]以前相比，他的身体好多了。 | Dibandingkan dulu, badannya jauh lebih sehat. | 对 | 从 | 给
-+ g4-37 | 越来越…: makin lama makin …
-楼[越来越]少，树[越来越]多。 | Gedung makin sedikit, pohon makin banyak.
-- 越来越 + kata sifat menyebut perubahan yang terus berjalan. 越 A 越 B berarti “makin A makin B”.
-- 又大又红 berarti “besar dan merah”, dan 一座一座 atau 天天 berarti “satu per satu, setiap”.
-= 越来越 + kata sifat; 越 + A + 越 + B
-? Mana yang berarti “Makin dipikir makin takut”? | 我越想越害怕。 | 我想了想，不害怕了。 | 我不想让你害怕。
-天气[越来越]冷了。 | Cuaca makin lama makin dingin. | 至少 | 互相 | 正在
-% 2
++ g4-37 | 有说有笑: pola 有 A 有 B | 有A有B
+三个_人[有说有笑]地{de}上了车。 | Ketiganya naik ke mobil sambil bercakap-cakap dan tertawa.
+- 有 A 有 B menyebut dua hal yang ada bersama-sama. A dan B biasanya satu suku kata dan artinya berkaitan.
+- 有大有小 berarti “ada yang besar, ada yang kecil”, dan 有山有水 “ada gunung dan ada air”.
+= 有 + A + 有 + B
+? Mana yang berarti “Apelnya ada yang besar, ada yang kecil”? | 这些苹果有大有小。 | 这些苹果都非常大。 | 这些苹果不大也不小。
+% 1
+那个公园[有]山[有]水，非常漂亮。 | Taman itu ada gunungnya, ada airnya, indah sekali. | 又…又 | 越…越 | 不…不
 
 @ hsk4-39 | Cinta dan persahabatan
 ~ 交往: 情感、感悟
@@ -320,7 +321,7 @@ $ 啊
 ^ menggambarkan sifat seseorang dan menceritakan sebuah hubungan
 $ 此
 > Da Wen datang ke Beijing, dan Ani mendengar tiga cerita tentang cinta dan persahabatan.
-+ g4-18 | 不…也…: tidak … pun …
++ g4-18 | 不…也…: tidak … pun … | 不…也…
 你[不]说我[也]知道。 | Tidak kamu katakan pun aku tahu.
 - 不 A 也 B berarti “sekalipun tidak A, tetap B”.
 - 再 A 也 B berarti “se-A apa pun, tetap B”: 再忙也要吃饭.
@@ -328,7 +329,7 @@ $ 此
 ? Mana yang berarti “Sesibuk apa pun harus makan”? | 再忙也要吃饭。 | 忙得没_时间吃饭。 | 吃完饭再忙吧。
 这么近，不坐车[也]能到。 | Sedekat ini, tidak naik mobil pun sampai. | 再 | 才 | 还
 再贵我[也]要买。 | Semahal apa pun tetap kubeli. | 才 | 再 | 就
-+ g4-12 | 尽管…可是…: meskipun …, …
++ g4-12 | 尽管…可是…: meskipun …, … | 尽管…可是…
 [尽管]他练习了一个星期，[可是]做出来的鱼还是黑的。 | Meskipun sudah berlatih seminggu, ikan yang dimasaknya tetap gosong.
 - 尽管 artinya sama dengan 虽然 dan sedikit lebih formal. Bagian kedua memakai 可是, 但是, atau 还是.
 - 却 berdiri sesudah subjek, sedangkan 不过 dan 然而 di awal bagian kedua.
@@ -336,21 +337,21 @@ $ 此
 ? Mana yang berarti “Meskipun hujan, dia tetap datang”? | 尽管下雨，他还是来了。 | 因为下雨，他没有来。 | 要是下雨，他就不来了。
 [尽管]很累，他还在工作。 | Meskipun sangat lelah, dia masih bekerja. | 既然 | 不管 | 只有
 他们[尽管]认识不久，可是关系很好。 | Meskipun belum lama kenal, hubungan mereka baik. | 由于 | 不管 | 随着
-+ g4-29 | 尤其: terutama
-真正的友谊不是天天见面，[尤其]是工作以后，大家都忙。 | Persahabatan sejati bukan bertemu setiap hari, apalagi setelah bekerja, semua orang sibuk.
-- 尤其 atau 尤其是 menunjuk satu hal yang paling menonjol di antara yang disebut.
-- 多么 berarti “betapa”: 有这样一个朋友是多么幸福.
-= kelompok，尤其 (是) + satu bagian
-? Mana yang berarti “Dia suka olahraga, terutama basket”? | 他喜欢运动，尤其是篮球。 | 他喜欢运动，不喜欢篮球。 | 他只{zhǐ}喜欢打篮球。
-这里的冬天很冷，[尤其]是晚上。 | Musim dingin di sini dingin, terutama malam hari. | 稍微 | 至少 | 从来
-% 0
-+ g4-31 | 从来没: tidak pernah
++ g4-35 | 此: ini, itu (bahasa tulis) | 此
+[此]_时我才感受到，有这样一份友情是多么美好。 | Saat itulah aku baru merasakan betapa indahnya punya persahabatan seperti ini.
+- 此 sama dengan 这 atau 这个, dipakai dalam tulisan atau suasana resmi: 此时 (saat ini), 此人 (orang ini).
+- 从此 berarti “sejak itu”, dan 此后 “sesudah itu”.
+= 此 + benda / 时 / 后
+? Mana yang cocok untuk surat resmi? | 请您写下此_人的电话号码。 | 你昨天怎么没来啊？ | 这个真好吃，你也来一个吧！
+% 3
+[此]_人就是我们公司的经理。 | Orang ini adalah manajer perusahaan kami. | 各 | 每 | 任何
++ g4-31 | 从来没: tidak pernah | 从来
 大文的爸爸妈妈结婚三十多年了，[从来]没有说过{guo}“我爱你”。 | Orang tua Da Wen sudah menikah lebih dari tiga puluh tahun, tetapi tidak pernah mengucapkan “aku cinta kamu”.
 - 从来没 … 过 berarti “belum pernah”, dan 从来不 “tidak pernah” untuk kebiasaan: 他从来不迟到.
-- 曾经 berarti “pernah, dulu”, dan 始终 “dari awal sampai akhir”.
+- 从来 hampir selalu diikuti 没 atau 不.
 = 从来 + 没(有) + kata kerja + 过; 从来 + 不 + kata kerja
 ? Mana yang berarti “Aku belum pernah makan ini”? | 我从来没吃过这个。 | 我每天都吃这个。 | 我刚刚吃了这个。
-% 1
+% 0
 我[从来]没见过{guo}雪。 | Aku belum pernah melihat salju. | 马上 | 已经 | 突然
 
 @ hsk4-40 | Iklim dan lingkungan
@@ -359,7 +360,7 @@ $ 此
 ~ 概况: 主要省市
 ^ membandingkan cuaca berbagai daerah dan berbicara tentang lingkungan
 > Udara Shanghai mendadak dingin, sedangkan di Beijing semua orang hangat di dalam rumah.
-+ g4-25 | 说什么也…: bagaimanapun
++ g4-25 | 说什么也…: bagaimanapun | 说什么也得
 你[说什么也]得{děi}买一个电暖气。 | Bagaimanapun kamu harus membeli pemanas listrik.
 - 说什么也 berarti “bagaimanapun juga, apa pun yang terjadi”, untuk tekad yang kuat.
 - Dengan 不 berarti menolak keras: 他说什么也不来.
@@ -367,7 +368,7 @@ $ 此
 ? Mana yang berarti “Dia bersikeras tidak mau pergi”? | 他说什么也不去。 | 他说他明天去。 | 他没说去哪儿。
 他[说什么也]不休息。 | Dia bersikeras tidak mau beristirahat. | 有的是 | 来得及 | 越来越
 今天我请客，[说什么也]不能让你付钱。 | Hari ini aku yang traktir, bagaimanapun kamu tidak boleh membayar. | 有的是 | 越来越 | 来不及
-+ g4-23 | 有的是: banyak sekali
++ g4-23 | 有的是: banyak sekali | 有的是
 旧瓶子[有的是]用处。 | Botol bekas banyak sekali kegunaannya.
 - 有的是 + benda berarti “banyak sekali, tidak usah khawatir kurang”: 我有的是时间.
 - 不怎么 berarti “tidak begitu”, 说不定 “siapa tahu, mungkin”, dan 就是说 “artinya”.
@@ -375,7 +376,7 @@ $ 此
 ? Mana yang berarti “Waktu kita banyak sekali”? | 我们有的是时间。 | 我们没有时间了。 | 我们的时间不多。
 % 0
 别急，机会[有的是]。 | Jangan terburu-buru, kesempatan masih banyak. | 有一点儿 | 有意思 | 有_时候
-+ g4-07 | 而: sedangkan
++ g4-07 | 而: sedangkan | 而
 哈尔滨的气温低于零下二十摄氏度，[而]海南的人还在海里游泳。 | Suhu di Harbin di bawah minus dua puluh derajat Celsius, sedangkan orang di Hainan masih berenang di laut.
 - 而 menyambung dua hal yang berlawanan: “sedangkan, sementara itu”.
 - 不是 A 而是 B berarti “bukan A melainkan B”, dan 不是 A 就是 B “kalau bukan A, pasti B”.
@@ -383,14 +384,14 @@ $ 此
 ? Mana yang membandingkan dua orang? | 他很高，而弟弟很矮。 | 他和弟弟都很高。 | 他带弟弟去打球。
 哥哥喜欢安静，[而]弟弟喜欢热闹。 | Kakak suka ketenangan, sedangkan adik suka keramaian. | 就 | 才 | 把
 南方下雨，[而]北方下雪。 | Di selatan hujan, sedangkan di utara salju. | 再 | 从 | 才
-+ g4-32 | 再次: sekali lagi
++ g4-32 | 再次: sekali lagi | 再次
 上个月，王老师带着小月[再次]来到这条河边。 | Bulan lalu Guru Wang mengajak Xiao Yue datang lagi ke tepi sungai itu.
 - 再次 berarti “sekali lagi”, lebih formal daripada 又 atau 再.
 - 又 dipakai untuk hal yang sudah terulang, 再 untuk yang belum terjadi.
 = 再次 + kata kerja (dua suku kata)
 ? Mana yang berarti “Terima kasih sekali lagi”? | 再次感谢大家！ | 谢谢，再见！ | 大家谢谢你！
 欢迎您[再次]来北京。 | Selamat datang kembali di Beijing. | 从来 | 往往 | 刚刚
-% 2
+比赛以前，他[再次]检查了自己的鞋。 | Sebelum pertandingan, dia memeriksa sepatunya sekali lagi. | 从来 | 往往 | 互相
 
 @ hsk4-41 | Belajar seumur hidup
 ~ 学习情况: 学习经历、学习心得、课程情况、教学情况
@@ -398,7 +399,7 @@ $ 此
 ~ 教育问题: 社会教育
 ^ menyusun rencana belajar dan memberi saran cara belajar
 > Ujian Ani tinggal dua bulan lebih. Xiao Yue, Miko, dan Nenek juga sedang belajar.
-+ g4-16 | 即使…也…: sekalipun …, tetap …
++ g4-16 | 即使…也…: sekalipun …, tetap … | 即使…也…
 [即使]再累，每天[也]要学一个小时。 | Selelah apa pun, setiap hari harus belajar satu jam.
 - 即使 mengandaikan keadaan yang berat atau belum terjadi, dan hasilnya tetap sama.
 - Bedakan 虽然 (sudah terjadi) dan 即使 (andaikan terjadi).
@@ -406,7 +407,7 @@ $ 此
 ? Mana yang berarti “Sekalipun besok hujan, kami tetap pergi”? | 即使明天下雨，我们也去。 | 因为明天下雨，我们不去。 | 明天不下雨，我们才去。
 % 0
 即使你不说，我[也]知道。 | Sekalipun kamu tidak bilang, aku tahu. | 就 | 才 | 再
-+ g4-16 | 就是…也…: … pun tetap …
++ g4-16 | 就是…也…: … pun tetap … | 就是…也…
 [就是]最简单的词语，[也]能写出好作文。 | Dengan kata yang paling sederhana pun bisa ditulis karangan yang bagus.
 - 就是 … 也 … artinya sama dengan 即使 … 也 …, tetapi lebih santai.
 - 就是 juga berarti “hanya saja” (意思都对，就是没有举例) atau “memang, tepatnya” (这就是例子).
@@ -414,7 +415,7 @@ $ 此
 ? Mana yang berarti “Orang dewasa pun tidak bisa menjawab”? | 就是大人也回答不了。 | 大人都能回答。 | 只{zhǐ}有大人能回答。
 % 1
 就是下大雪，他[也]去跑步。 | Hujan salju lebat pun dia tetap lari. | 才 | 就 | 再
-+ g4-07 | 不是…而是…: bukan …, melainkan …
++ g4-07 | 不是…而是…: bukan …, melainkan … | 不是…而是…
 听不懂[不是]因为你笨，[而是]因为你听得太少。 | Kamu tidak mengerti bukan karena bodoh, melainkan karena terlalu sedikit mendengar.
 - 不是 A，而是 B menolak A dan membenarkan B.
 - 不是 A，就是 B berarti “kalau bukan A, pasti B”.
@@ -422,14 +423,14 @@ $ 此
 ? Mana yang berarti “Dia bukan guru, melainkan dokter”? | 他不是老师，而是大夫。 | 他是老师，也是大夫。 | 他不是大夫，是老师。
 我去图书馆不是看书，[而是]还书。 | Aku ke perpustakaan bukan untuk membaca, melainkan mengembalikan buku. | 于是 | 但是 | 还是
 % 0
-+ g4-23 | 就是说: artinya
++ g4-23 | 就是说: artinya | 就是说
 这[就_是说]，学习什么时候开始都不迟。 | Artinya, belajar kapan pun dimulai tidak terlambat.
 - 就是说 atau 这就是说 menjelaskan ulang yang baru dikatakan dengan kata lain.
-- 不怎么 berarti “tidak begitu”: 我不怎么喜欢吃辣的.
+- Yang di belakangnya bukan hal baru, hanya arti dari kalimat sebelumnya.
 = A，(这) 就是说，penjelasan
 ? Mana yang menjelaskan arti kalimat sebelumnya? | 他没回答，就是说他不同意。 | 他回答了，可是我没听见。 | 他说他明天再回答你。
 灯关了，[就是说]他们已经睡了。 | Lampunya mati, artinya mereka sudah tidur. | 有的是 | 来不及 | 越来越
-% 2
+他没接电话，[就是说]他还在开会。 | Dia tidak mengangkat telepon, artinya dia masih rapat. | 有的是 | 来不及 | 越来越
 
 @ hsk4-42 | Orang tua dan anak
 ~ 家庭生活: 家庭关系、成长过程
@@ -437,7 +438,7 @@ $ 此
 ~ 交往: 情感、感悟
 ^ membicarakan hubungan orang tua dan anak
 > Guru Wang baru pulang dari pertemuan orang tua, dan Xiao Yue minta uang jajan.
-+ g4-23 | 不怎么: tidak begitu, jarang
++ g4-23 | 不怎么: tidak begitu, jarang | 不怎么
 孩子上了中学以后，[不怎么]跟他们说话了。 | Sejak masuk sekolah menengah, anaknya jarang bicara dengan mereka.
 - 不怎么 + kata kerja berarti “jarang, tidak banyak …”, dan + kata sifat berarti “tidak begitu …”.
 - Nadanya lebih lembut daripada 不: 不怎么好吃 (kurang enak).
@@ -445,7 +446,7 @@ $ 此
 ? Mana yang berarti “Film ini tidak begitu bagus”? | 这部电影不怎么好看。 | 这部电影怎么不好看？ | 这部电影多么好看啊！
 他最近[不怎么]运动。 | Akhir-akhir ini dia jarang berolahraga. | 怎么样 | 什么时候 | 为什么
 % 2
-+ g4-05 | 没有一个…没有…: semuanya punya …
++ g4-05 | 没有一个…没有…: semuanya punya … | 双重否定
 除了我，我们班[没有]一个同学[没有]零花钱。 | Selain aku, di kelas kami tidak ada satu anak pun yang tidak punya uang jajan.
 - Dua kata negatif menjadi penegasan: 没有一个同学没有 … berarti “semua punya”.
 - 不得不 berarti “terpaksa”, dan 不能不 berarti “harus”.
@@ -453,7 +454,7 @@ $ 此
 ? Mana yang berarti “Semua orang tahu”? | 没有人不知道。 | 没有人知道。 | 有的人不知道。
 % 1
 这个问题很简单，[没有]人不会回答。 | Soal ini mudah, tidak ada yang tidak bisa menjawabnya. | 每个 | 所有 | 别的
-+ g4-14 | 无论…都…: ke mana pun, apa pun
++ g4-14 | 无论…都…: ke mana pun, apa pun | 无论…都…
 小时候[无论]去哪儿，他们[都]在一起。 | Waktu kecil, ke mana pun mereka selalu bersama.
 - 无论 sama dengan 不管, tetapi lebih formal. Sesudahnya ada kata tanya atau pilihan.
 - Bagian kedua selalu memakai 都 atau 也.
@@ -461,7 +462,7 @@ $ 此
 ? Mana yang berarti “Kapan pun kamu datang, dia ada di rumah”? | 无论你什么时候来，他都在家。 | 你什么时候来，他才在家？ | 你来的时候，他不在家。
 % 1
 无论多忙，他[都]回家吃晚饭。 | Sesibuk apa pun, dia pulang untuk makan malam. | 才 | 再 | 又
-+ g4-17 | 为了…而…: demi
++ g4-17 | 为了…而…: demi | 为了…而…
 他是[为了]让我多睡一会儿[而]不敢发出声音。 | Dia tidak berani bersuara demi membuatku tidur lebih lama.
 - 为了 + tujuan + 而 + tindakan berarti “… demi …”, dipakai dalam tulisan.
 - 好 di awal bagian kedua juga menyebut tujuan: 早一点儿睡，好早一点儿起.
@@ -479,7 +480,7 @@ $ 此
 ~ 概况: 少数民族
 ^ menceritakan liburan, festival makanan, dan masa kecil
 > Hari Minggu di kebun binatang, festival makanan di jalan, dan masa kecil Da Wen.
-+ g4-21 | 怎么都不…: tetap tidak mau
++ g4-21 | 怎么都不…: tetap tidak mau | 怎么都不
 我喊了它半天，它[怎么都]不起来！ | Sudah lama kupanggil-panggil, dia tetap tidak mau bangun!
 - 怎么都不 atau 怎么也不 berarti “dengan cara apa pun tetap tidak …”.
 - 再也不 berarti “tidak akan … lagi”: 我再也不迟到了.
@@ -487,7 +488,7 @@ $ 此
 ? Mana yang berarti “Kunciku tetap tidak ketemu”? | 我的钥匙怎么也找不到。 | 我的钥匙是怎么找到的？ | 我怎么没带钥匙？
 % 2
 门[怎么]都打不开。 | Pintunya tetap tidak bisa dibuka. | 什么 | 哪儿 | 为什么
-+ g4-04 | 一盒比一盒…: makin ke sana makin …
++ g4-04 | 一盒比一盒…: makin ke sana makin … | 一…比一…
 月饼在打折，[一盒比一盒]便宜！ | Kue bulannya diskon, makin ke sana makin murah!
 - 一 + kata satuan + 比 + 一 + kata satuan berarti “yang satu lebih … daripada yang lain, makin … makin …”.
 - 一天比一天 berarti “makin hari makin …”.
@@ -495,7 +496,7 @@ $ 此
 ? Mana yang berarti “Makin hari makin panas”? | 天气一天比一天热。 | 今天跟昨天一样热。 | 今天没有昨天热。
 % 2
 这几件衣服一件[比]一件好看。 | Baju-baju ini yang satu lebih bagus daripada yang lain. | 和 | 跟 | 给
-+ g4-38 | 大约、左右: kira-kira
++ g4-38 | 大约、左右: kira-kira | 大约/左右
 参加的饭馆[大约]有八十家。 | Yang ikut kira-kira delapan puluh rumah makan.
 - 大约 berdiri di depan jumlah, 左右 di belakangnya: 七点左右, 两百人左右.
 - 十来个 berarti “sepuluhan”, dan 前后 dipakai untuk waktu: 春节前后.
@@ -503,7 +504,7 @@ $ 此
 ? Mana yang berarti “sekitar pukul delapan”? | 八点左右 | 八点以后 | 不到八点
 % 1
 他每天跑五公里[左右]。 | Dia setiap hari berlari sekitar lima kilometer. | 前后 | 旁边 | 中间
-+ g4-27 | 作为: sebagai
++ g4-27 | 作为: sebagai | 作为
 [作为]老师的儿子，大文有着跟别人不一样的童年。 | Sebagai anak guru, masa kecil Da Wen berbeda dari anak lain.
 - 作为 + kedudukan berdiri di awal kalimat, dan subjeknya orang yang sama.
 - 对于 berarti “mengenai, terhadap”, dan 按照 “menurut, sesuai dengan”.
@@ -520,15 +521,15 @@ $ 此
 ^ membandingkan harga dan menilai sebuah iklan
 $ 两
 > Sebelas November semua toko memberi diskon. Benarkah semuanya lebih murah?
-+ g4-34 | 究竟: sebenarnya
++ g4-34 | 究竟: sebenarnya | 究竟
 那[究竟]便宜了多少？ | Jadi sebenarnya seberapa murah?
 - 究竟 atau 到底 dalam pertanyaan berarti “sebenarnya”, untuk mendesak jawaban yang pasti. Tidak dipakai dengan 吗.
-- 千万 dipakai untuk mengingatkan: 千万别忘了. 竟然 berarti “tak disangka”.
+- 到底 sama artinya, dan lebih sering dipakai dalam percakapan.
 = 究竟 / 到底 + pertanyaan (谁, 什么, 几, A 不 A)
 ? Mana yang mendesak meminta jawaban? | 你究竟想买什么？ | 你想买的话就买吧。 | 你已经买了很多。
-% 0
+你[究竟]想不想去？ | Kamu sebenarnya mau pergi atau tidak? | 千万 | 从来 | 互相
 这[究竟]是谁的主意？ | Sebenarnya ini ide siapa? | 千万 | 从来 | 互相
-+ g4-09 | 首先…其次…: pertama …, kedua …
++ g4-09 | 首先…其次…: pertama …, kedua … | 首先…然后/其次…
 [首先]，大家对质量很满意；[其次]，许多人说我们的服务态度很友好。 | Pertama, semua puas dengan mutunya; kedua, banyak yang bilang pelayanan kita ramah.
 - 首先 … 其次 … dipakai untuk menyebut alasan atau pendapat satu per satu, lebih resmi daripada 第一 … 第二 ….
 - 首先 … 然后 … dipakai untuk urutan tindakan.
@@ -536,15 +537,15 @@ $ 两
 ? Mana yang menyebut dua alasan? | 首先离家近，其次价格便宜。 | 他先回家，我后回家。 | 离家近的店都很贵。
 % 0
 [首先]，我想感谢我的父母。 | Pertama-tama, saya ingin berterima kasih kepada orang tua saya. | 于是 | 否则 | 只有
-+ g4-38 | 百分之…: … persen
-公司的收入增长了[百分之]四十。 | Pendapatan perusahaan naik empat puluh persen.
-- 百分之 + angka berarti “… persen”. 三分之一 berarti “sepertiga”.
-- 增加了一倍 berarti “naik dua kali lipat”, dan 是去年的两倍 “dua kali tahun lalu”.
-= 百分之 + angka; A 是 B 的 + angka + 倍
-? Mana yang berarti “lima puluh persen”? | 百分之五十 | 五十分之一 | 五点一倍
-% 2
-今年的学生是去年的两[倍]。 | Jumlah murid tahun ini dua kali tahun lalu. | 次 | 遍 | 分
-+ g4-27 | 对于: mengenai, terhadap
++ g4-10 | 加上: ditambah lagi | 加上
+看视频的人多，[加上]杯子质量好，一个星期以后，公司的收入就增长了百分之四十。 | Yang menonton videonya banyak, ditambah lagi mutu gelasnya bagus, seminggu kemudian pendapatan perusahaan pun naik empat puluh persen.
+- 加上 menambahkan sebab kedua, lalu disusul akibat dari kedua sebab itu.
+- 百分之 + angka berarti “… persen”.
+= sebab pertama，加上 + sebab kedua，(所以) + akibat
+? Mana yang menyebut dua sebab? | 他很累，加上没吃饭，就病了。 | 他很累，可是还在工作。 | 他吃了饭，就去工作了。
+% 4
+这儿的菜好吃，[加上]价格便宜，所以客人很多。 | Makanan di sini enak, ditambah lagi harganya murah, jadi tamunya banyak. | 不过 | 否则 | 除了
++ g4-27 | 对于: mengenai, terhadap | 对于
 [对于]“便宜”这两个字，每个_人的理解都不一样。 | Tentang kata “murah”, pemahaman setiap orang berbeda.
 - 对于 memperkenalkan hal yang dibicarakan, dan boleh berdiri di awal kalimat.
 - 关于 berarti “tentang” untuk isi buku atau cerita: 关于中国历史的书.
@@ -559,7 +560,7 @@ $ 两
 ~ 日常办公: 工作表现、办公事务
 ^ memperkenalkan diri dan menjawab pertanyaan saat wawancara
 > Da Wen melamar pekerjaan di Beijing. Ani belum boleh tahu.
-+ g4-21 | 再也不…: tidak mau … lagi
++ g4-21 | 再也不…: tidak mau … lagi | 再也不
 我[再也不]想只{zhǐ}在手机里看到安妮了。 | Aku tidak mau lagi melihat Ani hanya di layar ponsel.
 - 再也不 berarti “tidak akan … lagi mulai sekarang”, dan 再也没 “sejak itu tidak pernah … lagi”.
 - 怎么都不 berarti “bagaimanapun tetap tidak”.
@@ -567,7 +568,7 @@ $ 两
 ? Mana yang berarti “Dia tidak pernah kembali lagi”? | 他再也没回来过。 | 他还没回来。 | 他又回来了。
 % 0
 这家店太贵了，我[再也不]来了。 | Toko ini terlalu mahal, aku tidak mau datang lagi. | 来不及 | 越来越 | 有的是
-+ g4-02 | 由: oleh
++ g4-02 | 由: oleh | 由
 [由]最了解情况的人来决定。 | Diputuskan oleh orang yang paling memahami keadaannya.
 - 由 + orang + kata kerja menyebut siapa yang bertanggung jawab atau yang melakukan.
 - 叫 atau 让 juga bisa berarti “oleh” dalam kalimat pasif: 蛋糕叫弟弟吃了.
@@ -575,7 +576,7 @@ $ 两
 ? Mana yang menyebut siapa yang bertanggung jawab? | 晚会由小李安排。 | 小李想参加晚会。 | 晚会在小李家。
 % 1
 这个问题[由]你来回答。 | Pertanyaan ini dijawab oleh kamu. | 对 | 从 | 被
-+ g4-01 | 把…洗一洗: 把 dengan ulangan kata kerja
++ g4-01 | 把…洗一洗: 把 dengan ulangan kata kerja | 把V一V
 先[把]衣服洗一洗，[把]不要的东西扔了，时间就过{guò}得{de}快了。 | Cuci dulu bajumu, buang barang yang tidak dipakai, waktu akan terasa cepat.
 - Sesudah 把 + benda, kata kerjanya tidak boleh sendirian: diulang (洗一洗) atau diikuti hasil (收拾好).
 - Ulangan dengan 一 terdengar lebih ringan, seperti “sebentar saja”.
@@ -583,7 +584,7 @@ $ 两
 ? Mana susunan yang benar? | 你把桌子擦一擦。 | 你擦一擦把桌子。 | 你把擦一擦桌子。
 % 0
 请你把这个句子改[一]改。 | Tolong perbaiki sedikit kalimat ini. | 了 | 着 | 不
-+ g4-04 | 不如: lebih baik, tidak se-…
++ g4-04 | 不如: lebih baik, tidak se-… | 不如
 坐在家里难过，[不如]多学一点儿东西。 | Daripada bersedih di rumah, lebih baik belajar sesuatu.
 - A 不如 B berarti “B lebih baik daripada A”. A dan B boleh berupa tindakan.
 - Dengan kata sifat: 坐公共汽车不如坐地铁快.
@@ -599,7 +600,7 @@ $ 两
 ~ 交往: 礼貌行为
 ^ mengubah rencana perjalanan dan membeli tiket di stasiun
 > Penerbangan Da Wen dibatalkan. Dia harus mencari jalan lain untuk pulang ke Beijing.
-+ g4-01 | 把…退了: 把 dengan 了
++ g4-01 | 把…退了: 把 dengan 了 | 把…V了
 刚[把]机票退[了]，现在就赶紧去火车站。 | Tiketnya baru saja kukembalikan, sekarang juga aku buru-buru ke stasiun.
 - Kata kerja yang berarti “hilang, habis, lepas” cukup diikuti 了: 把药吃了, 把旧书卖了, 把鞋脱了.
 - Kata kerja lain memerlukan hasil: 把门关上, 把字写清楚.
@@ -607,14 +608,14 @@ $ 两
 ? Mana yang berarti “Dia menjual sepedanya”? | 他把自行车卖了。 | 他卖自行车把了。 | 他把卖了自行车。
 % 1
 请大家[把]鞋脱了。 | Tolong semuanya melepas sepatu. | 给 | 从 | 对
-+ g4-33 | 恐怕、只好、差点儿: sepertinya, terpaksa, hampir
-[恐怕]没有座位了，只{zhǐ}剩两张{zhāng}站票。 | Sepertinya tempat duduk sudah habis, tinggal dua tiket berdiri.
-- 恐怕 menduga hal yang kurang baik, 只好 berarti “terpaksa”, 差点儿 “hampir saja”.
-- 正好 berarti “kebetulan, pas sekali”, dan 也许 “mungkin” untuk dugaan yang netral.
-= 恐怕 / 也许 + kalimat; 只好 / 正好 / 差点儿 + kata kerja
-? Mana yang berarti “Dia hampir lupa”? | 他差点儿忘了。 | 他恐怕忘了。 | 他只{zhǐ}好忘了。
-% 1 2
-+ g4-23 | 说不定: siapa tahu, mungkin saja
++ g4-10 | 并且: dan lagi, dan juga | 并且
+晚饭只{zhǐ}有两_种{zhǒng}，[并且]今天坐车的人增加了不少。 | Makan malamnya hanya ada dua macam, dan lagi hari ini penumpangnya bertambah banyak.
+- 并且 menambahkan keterangan yang lebih jauh, sedikit lebih resmi daripada 而且.
+= A，并且 + B
+? Mana yang menambahkan keterangan? | 他找到了工作，并且搬了家。 | 他找到了工作，于是搬了家。 | 他没找到工作，否则早搬家了。
+% 2
+她按时到了，[并且]带来了我们要的资料。 | Dia datang tepat waktu, dan juga membawa bahan yang kami perlukan. | 否则 | 除了 | 不过
++ g4-23 | 说不定: siapa tahu, mungkin saja | 说不定
 叔叔，[说不定]到了北京，风就停了。 | Om, siapa tahu sesampainya di Beijing anginnya sudah berhenti.
 - 说不定 berarti “siapa tahu, mungkin saja”, untuk dugaan dalam percakapan.
 - 有的是 berarti “banyak sekali”, dan 不怎么 “tidak begitu”.
@@ -622,7 +623,7 @@ $ 两
 ? Mana yang berarti “Mungkin saja dia sudah pulang”? | 说不定他已经回家了。 | 他说他已经回家了。 | 他没说什么就回家了。
 % 1
 带上伞吧，[说不定]会下雨。 | Bawa payung, siapa tahu hujan. | 来不及 | 有的是 | 从来不
-+ g4-12 | 却: malah, justru
++ g4-12 | 却: malah, justru | 却
 我们不得不走进一条小街，[却]在那里吃到了最_好吃的面。 | Kami terpaksa masuk ke sebuah jalan kecil, tetapi justru di sanalah kami makan mi yang paling enak.
 - 却 menunjukkan hal yang berlawanan dengan dugaan. Letaknya selalu sesudah subjek.
 - 可是 berdiri di depan subjek, dan boleh dipakai bersama 却: 可是他却不来.
@@ -637,7 +638,7 @@ $ 两
 ~ 日常办公: 职场交往
 ^ berbicara tentang latihan, pertandingan, dan hasilnya
 > Bulan April ada lomba lari dua puluh satu kilometer, dan tim voli Ani mengincar juara pertama.
-+ g4-24 | 你跑你的: lanjutkan saja urusanmu
++ g4-24 | 你跑你的: lanjutkan saja urusanmu | 你…你的
 [你]跑[你的]，[我]跑[我的]，终点见！ | Kamu lari sesuai kecepatanmu, aku sesuai kecepatanku, bertemu di garis finis!
 - 你 X 你的 berarti “lakukan saja urusanmu, tidak usah memikirkan yang lain”.
 - 还大学生呢 berarti “katanya mahasiswa, kok begitu”: menyindir hal yang tidak sesuai dugaan.
@@ -645,7 +646,7 @@ $ 两
 ? Mana yang berarti “Lanjutkan saja kesibukanmu”? | 你忙你的吧。 | 你别忙了吧。 | 你忙什么呢？
 % 1
 你们聊你们[的]，我去做饭。 | Kalian lanjutkan mengobrol, aku mau memasak. | 了 | 着 | 吧
-+ g4-37 | 一左一右: satu … satu …
++ g4-37 | 一左一右: satu … satu … | 一A一B
 跟一个队员一组，[一左一右]站好。 | Berpasanganlah dengan seorang anggota tim, berdiri satu di kiri satu di kanan.
 - 一 A 一 B dengan dua kata yang berlawanan berarti “satu …, satu …”: 一前一后, 一大一小.
 - Dengan kata yang mirip artinya menguat: 一模一样 (persis sama), 一心一意 (sepenuh hati).
@@ -653,7 +654,7 @@ $ 两
 ? Mana yang berarti “Kedua anjing itu, satu besar satu kecil”? | 那两只{zhī}狗一大一小。 | 那两只{zhī}狗一样大。 | 那两只{zhī}狗都不大。
 这双鞋[一大一小]，不能穿。 | Sepatu ini satu besar satu kecil, tidak bisa dipakai. | 不大不小 | 有大有小 | 又大又小
 % 0
-+ g4-03 | 表扬: memuji karena …
++ g4-03 | 表扬: memuji karena … | 表扬/批评
 他[表扬]队长受伤以后还坚持比赛。 | Dia memuji kapten yang tetap bertanding meski cedera.
 - 表扬 + orang + kalimat menyebut siapa yang dipuji dan sebabnya. 批评 dipakai dengan cara yang sama.
 - 选 + orang + 当 + jabatan berarti “memilih … menjadi …”.
@@ -661,14 +662,15 @@ $ 两
 ? Mana yang menyebut sebab seseorang dipuji? | 老师表扬他学习努力。 | 老师告诉他要努力。 | 老师觉得他很累。
 % 0
 经理[批评]他总是迟到。 | Manajer menegur dia karena selalu terlambat. | 表扬 | 羡慕 | 感谢
-+ g4-11 | 连…都…: … pun
++ g4-11 | 连…都…: … pun | 连…都…，更…
 她的脚像火一样热，[连]一杯水[都]拿不住了。 | Kakinya panas seperti api, segelas air pun tidak sanggup dipegangnya.
 - 连 + contoh paling ekstrem + 都 / 也 menegaskan “sampai … pun”.
-- Yang disebut sesudah 连 biasanya hal yang paling mudah atau paling tidak terduga.
-= 连 + contoh + 都 / 也 + kata kerja
+- Bagian berikutnya sering memakai 更: 连走路都很难，更不能跑了 (berjalan saja sulit, apalagi berlari).
+= 连 + contoh + 都 / 也 + …，更 + …
 ? Mana yang berarti “Namanya pun aku tidak tahu”? | 我连他的名字都不知道。 | 我知道他叫什么名字。 | 他不知道我的名字。
 % 1
 他忙得连饭[都]没吃。 | Dia sibuk sampai makan pun tidak. | 就 | 才 | 却
+% 2
 
 @ hsk4-48 | Teknologi
 ~ 科技发展: 新技术运用
@@ -677,15 +679,15 @@ $ 两
 ~ 家庭生活: 家庭关系
 ^ membicarakan teknologi baru serta untung dan ruginya
 > Printer yang bisa membuat kue, data yang hilang, dan sebuah video palsu.
-+ g4-36 | 台、座、块: kata satuan
-这是一[台]打印机。 | Ini sebuah printer.
-- 台 untuk mesin (一台电脑), 座 untuk bangunan dan gunung (一座桥), 块 untuk potongan (一块蛋糕), 幅 untuk lukisan.
-- 一场, 一顿, dan 一趟 menghitung tindakan: 看了一场电影, 吃了一顿饭, 去了一趟超市.
-= bilangan + 台 / 座 / 块 / 幅 / 棵 + benda; kata kerja + bilangan + 场 / 顿 / 趟
-? Mana yang berarti “sebuah jembatan”? | 一座桥 | 一台桥 | 一块桥
-% 0
-他买了一[台]新电视。 | Dia membeli sebuah televisi baru. | 棵 | 顿 | 趟
-+ g4-02 | 让…给…了: di-… oleh
++ g4-36 | 两大块: menekankan ukurannya | 数+形+量
+我要[两大_块]，一块给我，一块给妈妈！ | Aku mau dua potong besar, satu untukku, satu untuk Ibu!
+- 大 atau 小 boleh disisipkan di antara bilangan dan kata satuan untuk menekankan banyak atau sedikitnya.
+- Yang sering dipakai: 一大碗 (semangkuk besar), 一大杯 (segelas besar), 一小段 (sepotong kecil).
+= bilangan + 大 / 小 + kata satuan + (benda)
+? Mana yang berarti “Dia makan semangkuk besar mi”? | 他吃了一大碗面。 | 他吃了大一碗面。 | 他吃了一碗大面。
+% 4
+我喝了一[小]杯咖啡。 | Aku minum secangkir kecil kopi. | 大 | 长{cháng} | 多
++ g4-02 | 让…给…了: di-… oleh | 让/叫
 我们小组写了三天的资料，[让]电脑给弄{nòng}没了！ | Data yang ditulis kelompok kami tiga hari dilenyapkan komputer!
 - 让 atau 叫 + pelaku berarti “oleh”, seperti 被, tetapi lebih santai. Pelakunya harus disebut.
 - 给 di depan kata kerja boleh ada boleh tidak.
@@ -693,20 +695,20 @@ $ 两
 ? Mana yang berarti “Kuenya dimakan adik”? | 蛋糕让弟弟吃了。 | 弟弟让我吃蛋糕。 | 蛋糕是弟弟买的。
 % 0
 我的自行车[让]同学借走了。 | Sepedaku dipinjam teman. | 把 | 从 | 对
-+ g4-34 | 到底、千万: sebenarnya, jangan sekali-kali
++ g4-34 | 到底、千万: sebenarnya, jangan sekali-kali | 到底
 那我[到底]应该相信谁？ | Jadi sebenarnya siapa yang harus kupercaya?
 - 到底 dalam pertanyaan berarti “sebenarnya”, sama dengan 究竟.
 - 千万 + 别 berarti “jangan sekali-kali”, dan 竟然 menunjukkan rasa heran.
 = 到底 + pertanyaan; 千万 + 别 / 要 + kata kerja; 竟然 + kata kerja
 ? Mana yang mengingatkan dengan sungguh-sungguh? | 你千万别告诉他！ | 你告诉他了没有？ | 你想告诉他什么？
 % 1 2
-+ g4-12 | 然而: namun
++ g4-12 | 然而: namun | 然而
 [然而]，人和人之间的距离并没有因此变近。 | Namun jarak antarmanusia tidak lantas menjadi dekat karenanya.
 - 然而 berarti “namun”, dipakai dalam tulisan, di awal bagian kedua. Dalam percakapan dipakai 可是 atau 不过.
 - 并没有 di sini membantah dugaan: “sebenarnya tidak”.
 = A。然而，B
 ? Mana yang isinya berlawanan? | 他很努力，然而没有成功。 | 他很努力，因此成功了。 | 他很努力，而且很聪明。
-% 0
+大家都让他休息，[然而]他不愿意。 | Semua menyuruhnya beristirahat, namun dia tidak mau. | 因此 | 并且 | 于是
 他说会来，[然而]一直没出现。 | Katanya dia akan datang, namun tidak pernah muncul. | 因此 | 并且 | 于是
 
 @ hsk4-49 | Seni dan sastra
@@ -715,7 +717,7 @@ $ 两
 ~ 休闲: 休闲活动、活动感受、看法等
 ^ mengajak menonton pertunjukan dan menceritakan kesannya
 > Miko mengajak Ani ke teater, Xiao Yue gugup sebelum tampil, dan Da Wen membeli tiket opera Beijing.
-+ g4-07 | 不是…就是…: kalau tidak …, ya …
++ g4-07 | 不是…就是…: kalau tidak …, ya … | 不是…就是…
 我一到周末，[不是]睡觉，[就是]看电视剧。 | Setiap akhir pekan, kalau tidak tidur, ya menonton drama.
 - 不是 A，就是 B berarti “kalau bukan A, pasti B”: hanya dua kemungkinan.
 - Bandingkan 不是 A，而是 B: “bukan A, melainkan B”.
@@ -723,7 +725,7 @@ $ 两
 ? Mana yang berarti “Dia kalau tidak di kantor, ya di jalan”? | 他不是在公司，就是在路上。 | 他不是在公司，而是在路上。 | 他在公司，不在路上。
 % 1
 这几天不是刮风，[就是]下雨。 | Beberapa hari ini kalau tidak berangin, ya hujan. | 而是 | 还是 | 要是
-+ g4-25 | 弹一遍是一遍: satu kali pun berarti
++ g4-25 | 弹一遍是一遍: satu kali pun berarti | V一…是一…
 弹[一]遍是[一]遍，明天一定比今天好。 | Sekali main tetap berarti, besok pasti lebih baik daripada hari ini.
 - Kata kerja + 一 X 是一 X berarti “sedikit pun tetap ada gunanya”: 学一点儿是一点儿.
 - 吃也得吃，不吃也得吃 berarti “mau tidak mau harus dimakan”.
@@ -731,7 +733,7 @@ $ 两
 ? Mana yang berarti “Belajar sehari pun tetap berarti”? | 学一天是一天。 | 学了一天，太累了。 | 一天到晚都在学。
 % 3
 能走一步[是]一步。 | Selangkah pun tetap maju. | 和 | 比 | 对
-+ g4-01 | 把…改十遍: 把 dengan jumlah tindakan
++ g4-01 | 把…改十遍: 把 dengan jumlah tindakan | 把+动量
 [把]一个句子改十遍。 | Memperbaiki satu kalimat sepuluh kali.
 - Sesudah 把 + benda + kata kerja boleh ada jumlah tindakan: 三遍, 两次, atau lamanya: 一个小时.
 - Benda sesudah 把 biasanya sudah jelas atau disebut satu per satu.
@@ -739,13 +741,14 @@ $ 两
 ? Mana susunan yang benar? | 我把这篇课文读了三遍。 | 我三遍把这篇课文读了。 | 我把三遍读了这篇课文。
 % 2
 请你把刚才的话再说一[遍]。 | Tolong ulangi yang tadi sekali lagi. | 顿 | 棵 | 座
-+ g4-39 | 之一、等: salah satu, dan lain-lain
-京剧是中国最著名的艺术[之一]。 | Opera Beijing adalah salah satu seni paling terkenal di Tiongkok.
-- 最 … 的 + benda + 之一 berarti “salah satu … yang paling …”.
-- 等 sesudah beberapa contoh berarti “dan lain-lain”. 者 berarti “orang yang …”: 作者, 读者, 记者.
-= 最 + kata sifat + 的 + benda + 之一; A、B + 等 + benda
-? Mana yang berarti “salah satu temanku yang terbaik”? | 我最好的朋友之一 | 我最好的一个_人 | 我第一个好朋友
-% 2 0
++ g4-01 | 把…研究了一个小时: 把 dengan lamanya | 把+时量
+这次，我提前[把]介绍研究了一个小时。 | Kali ini aku mempelajari keterangannya satu jam lebih dulu.
+- Sesudah 把 + benda + kata kerja boleh ada lamanya: 一个小时, 十分钟, 两天.
+- Susunannya sama dengan jumlah tindakan: 把课文读了三遍.
+= 把 + benda + kata kerja + (了) + lamanya
+? Mana yang berarti “Dia membaca buku itu selama dua hari”? | 他把这本书看了两天。 | 他两天把这本书看了。 | 他把看了两天这本书。
+% 4
+他把那张{zhāng}照片看了[十分钟]。 | Dia memandangi foto itu sepuluh menit. | 十分 | 以后 | 刚才
 
 @ hsk4-50 | Melihat dunia
 ~ 中外交流: 友好往来
@@ -754,7 +757,7 @@ $ 两
 ~ 休闲: 活动感受、看法等
 ^ bersiap untuk perjalanan dan menceritakan pengalaman di tempat baru
 > Ani mengajak Da Wen ke Indonesia, dengan koper penuh buku.
-+ g4-06 | 难道…吗？: masa …?
++ g4-06 | 难道…吗？: masa …? | 难道
 [难道]你不是去度假[吗]？ | Masa kamu bukan mau berlibur?
 - 难道 … 吗 menanyakan hal yang jawabannya sudah jelas, dengan nada heran atau menegur.
 - Bentuknya negatif, artinya menegaskan: 难道你不知道吗 = kamu pasti tahu.
@@ -762,7 +765,7 @@ $ 两
 ? Mana yang bernada heran? | 难道你不知道吗？ | 你知道不知道？ | 你是怎么知道的？
 % 0
 [难道]他不来了吗？ | Masa dia tidak jadi datang? | 究竟 | 千万 | 首先
-+ g4-06 | 哪儿…？: mana bisa …?
++ g4-06 | 哪儿…？: mana bisa …? | 反问（疑问代词）
 这[哪儿]算热？ | Ini mana bisa dibilang panas?
 - 哪儿, 怎么, 谁, dan 什么 dalam pertanyaan retoris tidak meminta jawaban: 谁不想要 = semua mau.
 - 有什么不能的 berarti “semuanya bisa, tidak ada yang mustahil”.
@@ -770,7 +773,7 @@ $ 两
 ? Mana yang berarti “Semua orang mau”? | 谁不想要？ | 谁也不要。 | 谁想要就给谁。
 % 1
 他是我最好的朋友，我[怎么]会忘？ | Dia sahabat terbaikku, mana mungkin aku lupa? | 多久 | 几点 | 哪天
-+ g4-24 | 慢就慢吧: … ya tidak apa-apa
++ g4-24 | 慢就慢吧: … ya tidak apa-apa | …就…吧
 慢[就]慢[吧]，江又不会走。 | Lambat ya tidak apa-apa, sungainya tidak akan pergi.
 - X 就 X 吧 berarti “… ya sudah, tidak apa-apa”, menerima keadaan dengan santai.
 - 让你 X 你就 X berarti “lakukan saja seperti yang disuruh”.
@@ -778,11 +781,12 @@ $ 两
 ? Mana yang menerima keadaan? | 贵就贵吧，我很喜欢。 | 太贵了，我不买。 | 贵不贵？我想买。
 % 2
 没有票[就]没有票吧，我们去公园。 | Tidak ada tiket ya sudah, kita ke taman saja. | 才 | 却 | 都
-+ g4-33 | 也许: mungkin
-那个_人[也许]在国外工作，[也许]早就忘了这件事。 | Orang itu mungkin bekerja di luar negeri, mungkin sudah lama melupakannya.
-- 也许 berarti “mungkin”, untuk dugaan yang belum pasti, baik atau buruk. 恐怕 hanya untuk hal yang kurang baik.
-- 确实 berarti “memang benar”, untuk membenarkan.
-= 也许 + kalimat; subjek + 也许 + kata kerja
-? Mana yang menduga tanpa rasa cemas? | 他也许明天来。 | 他恐怕不能来了。 | 他明天一定来。
-[也许]你是对的。 | Mungkin kamu benar. | 只好 | 千万 | 差点儿
-% 3
++ g4-13 | 要是…就…，否则…: kalau …, kalau tidak … | 要是…否则…
+[要是]你喜欢这个故事，[就]写下你的意见，[否则]请把这张{zhāng}纸放回书里。 | Kalau kamu suka cerita ini, tuliskanlah pendapatmu; kalau tidak, taruhlah kertas ini kembali di dalam buku.
+- 要是 menyebut syarat dan 就 tindakannya. 否则 menyebut yang terjadi kalau tidak begitu.
+- 就 boleh dihilangkan.
+= 要是 + syarat，(就) + tindakan，否则 + akibat
+? Mana yang menyebut akibat kalau tidak dilakukan? | 要是有事就说，否则我走了。 | 要是没有事，我们就走吧。 | 因为没有事，所以我们走了。
+% 2
+要是不舒服就去看医生，[否则]会更严重。 | Kalau tidak enak badan pergilah ke dokter, kalau tidak nanti makin parah. | 不过 | 于是 | 除了
+

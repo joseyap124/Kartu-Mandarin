@@ -102,6 +102,8 @@
 @ g2-09 | 来、去、上、下 | Pelengkap arah sederhana
 & 48 49
 = Kata kerja + 来 (mendekati pembicara) / 去 (menjauhi pembicara)
+= 上 / 下 / 进 / 出 / 过 / 回 + tempat + 来 / 去
+= 拿 / 买 + benda + 来 / 去 (atau 拿来 + benda)
 = Kata kerja + 上 / 下 / 进 / 出 / 过 / 回 (+ tempat)
 > 来 dan 去 sesudah kata kerja menunjukkan arah terhadap pembicara: 你进来吧 (masuklah ke sini), 他回去了 (dia sudah pulang ke sana).
 > 上 (naik), 下 (turun), 进 (masuk), 出 (keluar), 过 (melewati), dan 回 (kembali) sesudah kata kerja menunjukkan arah gerak: 走进教室 (berjalan masuk ke kelas), 跑回家 (berlari pulang).
@@ -110,6 +112,8 @@
 他已经回家[去]了。 | Dia sudah pulang ke rumah. | 上 | 下 | 在
 他走[进]了教室。 | Dia berjalan masuk ke kelas. | 出 | 上 | 下
 下课了，孩子们都跑[出]教室。 | Pelajaran selesai, anak-anak semua berlari keluar dari kelas. | 进 | 上 | 下
+太晚了，你快回家[去]吧。 | Sudah terlalu malam, cepatlah kamu pulang. | 过{guo} | 着{zhe} | 得{de}
+他给我们买了一些水果[来]。 | Dia membelikan kami buah dan membawanya ke sini. | 过{guo} | 着{zhe} | 上
 
 @ g2-10 | 出来、回去、起来 | Pelengkap arah majemuk
 & 50
@@ -121,6 +125,7 @@
 请大家站[起来]。 | Silakan semua berdiri. | 下来 | 回来 | 进去
 你坐[下来]休息一下吧。 | Duduklah dan istirahat sebentar. | 出去 | 出来 | 回来
 我的手机还在家里，我要跑[回去]拿。 | Ponsel saya masih di rumah, saya harus lari kembali mengambilnya. | 回来 | 出来 | 起来
+老师走进教室[来]了。 | Guru berjalan masuk ke kelas (ke sini). | 过{guo} | 着{zhe} | 得{de}
 
 @ g2-11 | 两个小时 | Lama waktu dan selisih jumlah
 & 52 53
@@ -137,6 +142,7 @@
 @ g2-12 | 比 | Membandingkan: A 比 B
 & 24 60 61 63
 = A + 比 + B + kata sifat
+= A + 比 + B + 还 + kata sifat (bahkan lebih)
 = A + 比 + B + kata sifat + 一点儿 / 多了 / 得多 / bilangan
 = A + kata kerja + 得 + 比 + B + kata sifat
 > 比 (bǐ) membandingkan dua hal: 今天比昨天热 (hari ini lebih panas daripada kemarin).
@@ -146,6 +152,9 @@
 哥哥比我高[多了]。 | Kakak jauh lebih tinggi daripada saya. | 一点儿 | 有点儿 | 非常
 这件衣服比那件贵[一点儿]。 | Baju ini sedikit lebih mahal daripada yang itu. | 有点儿 | 一下 | 多了
 他跑[得比我]快。 | Dia berlari lebih cepat daripada saya. | 他跑得快比我。 | 他跑得比我很快。 | 我跑得比他快。
+他踢足球踢得{de}[比]我好。 | Dia bermain sepak bola lebih baik daripada saya. | 跟 | 从 | 往
+今天比昨天[还]冷。 | Hari ini bahkan lebih dingin daripada kemarin. | 很 | 太 | 非常
+弟弟比我小[三岁]。 | Adik tiga tahun lebih muda daripada saya. | 三年 | 三个 | 三次
 
 @ g2-13 | 没有……那么 | Tidak se... : A 没有 B (那么) + sifat
 & 58 62 7
@@ -157,8 +166,11 @@
 我[没有]他那么高。 | Saya tidak setinggi dia. | 不比 | 不跟 | 也比
 今天[没有]昨天那么热。 | Hari ini tidak sepanas kemarin. | 不比 | 不跟 | 也比
 你弟弟[有]你这么高吗？ | Apakah adikmu sudah setinggi kamu? | 比 | 跟 | 在
+我[有]两年没回家了。 | Sudah dua tahun saya tidak pulang. | 在 | 是 | 会
+他来中国已经[有]三年了。 | Sudah tiga tahun dia di Tiongkok. | 是 | 在 | 到
 ! 米 | mǐ | meter
 ! 公里 | gōnglǐ | kilometer
+! 没 | méi | tidak, belum
 
 @ g2-14 | 是……的 | Menekankan kapan, di mana, bagaimana, siapa
 & 64
@@ -348,7 +360,7 @@
 @ g2-29 | 条、位、间、包、次 | Kata satuan baru
 & 10 11 12
 = bilangan + 条 / 位 / 间 / 名 / 包 + benda
-= kata kerja + bilangan + 次 (berapa kali)
+= kata kerja + bilangan + 次 + (benda) (berapa kali)
 > 条 (tiáo) untuk benda panjang: 一条路, 一条鱼, 一条裤子. 位 (wèi) untuk orang, dengan sopan: 一位老师. 名 (míng) untuk orang dalam jabatan: 一名医生. 间 (jiān) untuk ruangan: 一间教室. 包 (bāo) untuk bungkus: 一包茶.
 > 次 (cì) menghitung berapa kali sebuah tindakan terjadi. Letaknya sesudah kata kerja: 我去过两次 (saya pernah ke sana dua kali).
 这[条]路很长{cháng}。 | Jalan ini panjang. | 本 | 只{zhī} | 位
@@ -356,6 +368,8 @@
 我去过北京三[次]。 | Saya pernah ke Beijing tiga kali. | 个 | 本 | 条
 ! 北京 | Běijīng | Beijing
 这[间]教室很大。 | Ruang kelas ini besar. | 本 | 条 | 位
+我坐过{guo}两[次]飞机。 | Saya pernah dua kali naik pesawat. | 个 | 条 | 位
+我找过{guo}他[三次]，他都不在。 | Saya mencarinya tiga kali, dia selalu tidak ada. | 三点 | 三个 | 三岁
 
 @ g2-30 | 最、好、多 | Paling, sangat, betapa
 & 13 32
@@ -436,3 +450,15 @@
 [外面]下雨了。 | Di luar hujan. | 里面 | 上面 | 后面
 你往[右]走，就到了。 | Belok ke kanan, sudah sampai. | 左 | 前 | 后
 ! 银行 | yínháng | bank
+
+@ g2-36 | 离 | Jarak antara dua tempat atau waktu
+= A + 离 + B + (很 / 不) + 近 / 远
+= A + 离 + B + 有 + jarak
+= 离 + waktu + 还有 + lama waktu
+> 离 (lí) menyebut jarak antara dua tempat: 我家离学校很近 (rumah saya dekat dari sekolah).
+> Bisa juga untuk waktu yang tersisa: 离上课还有十分钟 (sepuluh menit lagi kelas dimulai).
+> Jangan tertukar dengan 从, yang menyebut titik awal sebuah gerakan: 我从学校来 (saya datang dari sekolah).
+> 不 berdiri di depan kata sifatnya: 离这儿不远, bukan 不离这儿远.
+我家[离]学校很近。 | Rumah saya dekat dari sekolah. | 从 | 往 | 比
+医院离这儿不[远]。 | Rumah sakit tidak jauh dari sini. | 长{cháng} | 大 | 多
+[离]考试还有三天。 | Tiga hari lagi ujian. | 从 | 往 | 比

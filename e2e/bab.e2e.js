@@ -403,6 +403,33 @@ describe('belajar per bab', { concurrency: 3 }, () => {
     await page.close();
   });
 
+  test('two patterns in one text, and the Tata bahasa menu in the order of the chapters with a way back to them', async () => {
+    const x = chapter('hsk1-44'); const [, first, second] = x.ch.g;
+    const { page, errors } = await open();
+    await stubSpeech(page);
+    await go(page, '#bab/hsk1-44');
+    await textIs(page, '.ptext:nth-child(2) small', new RegExp(`${first.w} dan ${second.w}`.replace(/[?？]/g, '.')));
+    await go(page, '#langkah/hsk1-44-tata-2'); await page.waitForSelector('.gexp');
+    const seen = await play(page, x);
+    assert.deepEqual([of(seen, 'tata').length, of(seen, 'isi').length >= first.x.length + second.x.length], [2, true]);
+    const S = await state(page);
+    assert.ok(S.path['hsk1-44'].gb && S.grams[first.p] && S.grams[second.p], 'both are noted');
+    // The menu: the points of the first chapter first, those of no chapter under their own heading, and each leads to its chapters.
+    await go(page, '#tb/1'); await page.waitForSelector('#glist .rcard');
+    const labels = await page.locator('#glist .rcard .meta').allInnerTexts();
+    const numbers = labels.map((t) => Number(t.match(/^Bab (\d+)/)[1]));
+    assert.ok(numbers[0] === 1 && numbers.every((n, k) => !k || n >= numbers[k - 1]), numbers.join(' '));
+    await textIs(page, '#glist h2.sub', /Di luar bab/);
+    assert.equal(await page.locator('#glist h2.sub + .rlist .meta').count(), 0);
+    await go(page, `#tbp/${second.p}`);
+    await page.locator('.tools.more .chip', { hasText: /^\s*Bab 4$/ }).click();
+    await page.waitForSelector('.psteps');
+    assert.match(page.url(), /#bab\/hsk1-44$/);
+    await noOverflow(page);
+    assert.deepEqual(errors, []);
+    await page.close();
+  });
+
   test('saying a sentence: the words not heard are named; without a recognizer it is recorded instead', async () => {
     const x = chapter('hsk1-48');
     const { page, errors } = await open();

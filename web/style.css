@@ -702,6 +702,7 @@ mark.gk { background: var(--gold-bg); color: inherit; border-radius: 6px; box-sh
 .gsyl li { margin: 4px 0; }
 .gsyl .gsl { color: var(--mute); margin-right: 8px; }
 .gsyl a { color: inherit; }
+.gram > .tools.more { display: flex; }
 .gnav { justify-content: space-between; margin-top: 18px; flex-wrap: wrap; gap: 8px; }
 .gq { font-size: 26px; line-height: 2; }
 .trq { color: var(--mute); margin: 4px 0 0; font-size: 15px; }

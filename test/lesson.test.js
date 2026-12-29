@@ -5,7 +5,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import {
-  STEPS, buildable, carryOver, currentChapter, evenly, examplesOf, familiar, flowOf, hearable, known, linesOf, nextPart, noteStep, noted, partsOf, piecesOf,
+  STEPS, buildable, carryOver, currentChapter, evenly, examplesOf, familiar, flowOf, hearable, known, linesOf, nextPart, noteStep, noted, partsOf, patternsOf, piecesOf,
   sentencePlan, stepAt, stepsDone, stopsOf, storyOrder, storyPart, storyParts, testPlan, textCards, wordChoices, wordPlan,
 } from '../web/lib/lesson.js';
 import { answersOf, isPerson, tileCount } from '../web/lib/sentence.js';
@@ -71,7 +71,7 @@ const BOOK = {
   1: [12, 15, 20, 35, 22, 20, 24, 17, 19, 21, 22, 21, 15, 25, 12],
   2: [11, 16, 15, 16, 20, 12, 15, 16, 13, 13, 13, 10, 10, 10, 10],
   3: [31, 30, 28, 28, 27, 31, 29, 29, 27, 32, 28, 27, 28, 28, 27, 19, 25, 26],
-  4: [55, 55, 50, 56, 51, 56, 54, 54, 45, 46, 60, 49, 48, 49, 42, 49, 50, 40, 49, 42],
+  4: [55, 56, 50, 56, 50, 56, 54, 54, 46, 49, 59, 49, 48, 49, 42, 49, 50, 40, 48, 40],
 };
 
 test('kata baru tiap bab tetap sama banyak dengan pelajaran yang sama di buku pemilik', () => {
@@ -105,8 +105,24 @@ test('aplikasi memakai semua tingkat yang ada, juga tanpa internet', () => {
   for (const f of FILES) assert.ok(sw.includes(`'${f}'`), `${f} belum ada di FILES sw.js`);
 });
 
-test('tata bahasa: semua pola setiap tingkat dipakai, dan contohnya memang ada di cerita babnya', () => {
-  for (const lv of LEVELS) {
+test('tata bahasa HSK 1–4: pola tiap bab tepat pokok tata bahasa pelajaran yang sama di buku pemilik', () => {
+  // scripts/bab/pola.json names the points of each lesson; the third column of a + line says which one the pattern shows.
+  const points = JSON.parse(readFileSync(new URL('../scripts/bab/pola.json', import.meta.url), 'utf8'));
+  const taught = LESSONS.filter((c) => BOOK[c.lv]);
+  assert.deepEqual(Object.keys(points).sort(), taught.map((c) => c.id).sort());
+  for (const lv of Object.keys(BOOK)) {
+    const src = readFileSync(new URL(`../scripts/bab/hsk${lv}.txt`, import.meta.url), 'utf8');
+    for (const block of src.split(/^@ /m).slice(1)) {
+      const id = block.split('|')[0].trim(); const rows = [...block.matchAll(/^\+ (.*)$/gm)].map((m) => m[1].split('|').map((x) => x.trim()));
+      assert.deepEqual([...new Set(rows.map((r) => r[2]))].sort(), [...points[id]].sort(), id);
+      assert.deepEqual(rows.map((r) => r[0]), LESSONS.find((c) => c.id === id).g.map((g) => g.p), `${id}: jalankan scripts/bab.py`);
+    }
+  }
+});
+
+test('tata bahasa: semua pola HSK 5 dan 6 dipakai, dan contohnya memang ada di cerita babnya', () => {
+  // HSK 1–4 follow the owner's textbook, so a few items of the official list are only in the Tata bahasa menu there.
+  for (const lv of LEVELS.filter((x) => !BOOK[x])) {
     const used = new Set(LESSONS.filter((c) => c.lv === lv).flatMap((c) => c.g.map((g) => g.p)));
     assert.deepEqual([...POINT.values()].filter((p) => p.lv === lv && !used.has(p.id)).map((p) => p.id), []);
   }
@@ -386,7 +402,7 @@ test('bab yang ditulis ulang: yang sudah lulus sebagian bab lama lanjut di tempa
   assert.equal(carryOver(LESSONS.filter((c) => c.lv === 5), { 'hsk5-01': { d: 1, at: 1 } }), false);
 });
 
-test('bab berisi beberapa teks: setiap teks punya kata, percakapan atau bacaan, soal, dan satu pola', () => {
+test('bab berisi beberapa teks: setiap teks punya kata, percakapan atau bacaan, soal, dan satu atau dua pola', () => {
   const list = LESSONS.filter((c) => c.tx);
   assert.deepEqual([1, 2, 3, 4, 5, 6].map((lv) => list.filter((c) => c.lv === lv).length), [15, 15, 18, 20, 0, 0]);
   // How many texts a chapter has, which of them are dialogues, and how many new words a text brings.
@@ -394,7 +410,8 @@ test('bab berisi beberapa teks: setiap teks punya kata, percakapan atau bacaan, 
   for (const c of list) {
     const [kinds, least] = SHAPE[c.lv]; const n = kinds.length;
     const story = STORY.get(c.r); const cards = cardsOf(c).map((x, k) => ({ ...x, id: Object.entries(c.k).flatMap(([set, ns]) => ns.map((n) => `${set}:${n}`))[k] }));
-    assert.deepEqual([c.tx.length, c.c.length, c.g.length, story.tx.length], [n, n, n, n], c.id);
+    assert.deepEqual([c.tx.length, c.c.length, story.tx.length], [n, n, n], c.id);
+    assert.deepEqual(kinds.flatMap((_, k) => patternsOf(c, k)), c.g, `${c.id}: pola berurutan menurut teksnya`);
     assert.deepEqual(c.tx.map((x) => x.d), kinds, `${c.id}: percakapan, lalu bacaan`);
     let from = 0; const seen = [];
     c.tx.forEach((x, k) => {
@@ -403,7 +420,7 @@ test('bab berisi beberapa teks: setiap teks punya kata, percakapan atau bacaan, 
       assert.ok(mine.length === x.w && x.w >= least && x.w <= 20, `${c.id} teks ${k + 1}: ${x.w} kata`);
       const told = sentences(c).slice(from, from + c.c[k]).map((s) => s[0]).join('');
       for (const w of mine) assert.ok(told.includes(w.h), `${c.id} teks ${k + 1}: ${w.h}`);
-      assert.ok(c.g[k].s >= from && c.g[k].s < from + c.c[k], `${c.id}: pola ${c.g[k].w} dari teks lain`);
+      assert.ok([1, 2].includes(patternsOf(c, k).length), `${c.id} teks ${k + 1}: ${patternsOf(c, k).length} pola`);
       assert.ok(c.cq[k].length === 2 || (c.lv === 1 && c.cq[k].length === 1), `${c.id} teks ${k + 1}: ${c.cq[k].length} soal`);
       from += c.c[k];
     });

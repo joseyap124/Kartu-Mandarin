@@ -61,6 +61,12 @@ export function nextPart(parts, v = 0) {
 /** The cards of the words of text `k`. */
 export const textCards = (ch, k, cards) => cards.filter((c) => { const [set, n] = String(c.id).split(':'); return Boolean(ch.tx[k].k[set]?.includes(Number(n))); });
 
+/** The patterns of text `k`: one, or two where a sentence shows each. */
+export function patternsOf(ch, k) {
+  const from = ch.c.slice(0, k).reduce((sum, n) => sum + n, 0);
+  return ch.g.filter((g) => g.s >= from && g.s < from + ch.c[k]);
+}
+
 /** In how many parts the story of a chapter is read. */
 export const storyParts = (ch) => (ch.c ? ch.c.length : 1);
 

@@ -28,7 +28,7 @@ import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
 import { addDays, dayOf as localDay, daysFrom, mondayOf, streakOn } from './lib/days.js';
 import { buildLevelMix, afterLevel, levelStep, shortMeaning, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
-import { STEPS, PASS as LESSON_PASS, carryOver, currentChapter, examplesOf, familiar, flowOf, hearable, hearing, known, linesOf, nextPart, noteStep, noted, partCount, partsOf, piecesOf, sentencePlan as sentenceStep, stepAt, stepsDone, stopsOf, storyOrder, storyPart, storyParts, testPlan, textCards, wordChoices, wordPlan } from './lib/lesson.js';
+import { STEPS, PASS as LESSON_PASS, carryOver, currentChapter, examplesOf, familiar, flowOf, hearable, hearing, known, linesOf, nextPart, noteStep, noted, partCount, partsOf, patternsOf, piecesOf, sentencePlan as sentenceStep, stepAt, stepsDone, stopsOf, storyOrder, storyPart, storyParts, testPlan, textCards, wordChoices, wordPlan } from './lib/lesson.js';
 import { parseTemplates, recognize, strokeCheck } from './lib/hwr.js';
 import { RELEASES, newer, fromRelease, checkDue, isRelease } from './lib/update.js';
 import { greeting, hong, moodOf, praise, setMood } from './lib/hong.js';
@@ -2950,9 +2950,13 @@ function gramListView(_, raw) {
     const q = log[`q${lv}`];
     const syl = g.syl[lv] || [];
     const owner = (i) => pts.find((p) => p.ref.includes(i));
+    // In the order of the chapters (scripts/grammar.py); after them the points no chapter of this level shows.
+    const own = (p) => p.b.filter(([ch]) => ch.startsWith(`hsk${lv}-`)).map(([, n]) => n);
+    const rows = (list, from) => `<div class="rlist">${list.map((p, k) => `<a class="rcard num${log[p.id] ? ' done' : ''}" href="#tbp/${esc(p.id)}"><span class="rno" aria-hidden="true">${log[p.id] ? icon('check') : from + k + 1}</span><span class="rbody"><span class="rt hz">${esc(zh(p.t))}</span><span class="ri">${mixHz(p.ti)}</span>${own(p).length ? `<span class="meta">Bab ${own(p).join(' · ')}</span>` : ''}</span></a>`).join('')}</div>`;
+    const inside = pts.filter((p) => own(p).length); const rest = pts.slice(inside.length);
     $('#glist').innerHTML = `<a class="mockcta" href="#tbq/${lv}">${icon('test')}<span><b>Latihan tata bahasa HSK ${lv}</b><small>Isi bagian kalimat yang kosong · ${QUIZ_SIZE} soal${q ? ` · nilai terbaik ${esc(q.best)}/${esc(q.n)}` : ''}</small></span>${icon('right')}</a>
       <div class="rprog"><div class="bar-p"><i style="width:${Math.round((seen / pts.length) * 100)}%"></i></div><span class="muted">${seen} dari ${pts.length} pola sudah dibuka</span></div>
-      <div class="rlist">${pts.map((p, k) => `<a class="rcard num${log[p.id] ? ' done' : ''}" href="#tbp/${esc(p.id)}"><span class="rno" aria-hidden="true">${log[p.id] ? icon('check') : k + 1}</span><span class="rbody"><span class="rt hz">${esc(zh(p.t))}</span><span class="ri">${mixHz(p.ti)}</span></span></a>`).join('')}</div>
+      ${rows(inside, 0)}${rest.length ? `<h2 class="sub">Di luar bab</h2>${rows(rest, inside.length)}` : ''}
       <details class="rhelp gsyl"><summary>Daftar resmi tata bahasa HSK ${lv} (${syl.length} butir)</summary>
         <p class="muted">Butir tata bahasa tingkat ${lv} menurut silabus HSK 3.0 (新版HSK考试大纲, 2025). Ketuk butir untuk membuka pola yang membahasnya. Penjelasan dan contohnya ditulis sendiri untuk aplikasi ini.</p>
         <ul>${syl.map(([cat, name, sub, content], i) => { const p = owner(i); const label = [cat, name, sub].filter(Boolean).join(' · '); return `<li>${p ? `<a href="#tbp/${esc(p.id)}">` : ''}<span class="gsl">${esc(label)}</span>${content ? `<span class="hz" lang="zh-CN">${esc(content)}</span>` : ''}${p ? '</a>' : ''}</li>`; }).join('')}</ul></details>`;
@@ -2978,6 +2982,7 @@ function gramPointView(_, rawId) {
         <h2 class="gti">${mixHz(p.ti)}</h2>
         <div class="gpat">${p.pat.map((x) => `<div>${mixHz(x)}</div>`).join('')}</div>
         <div class="gnote">${p.note.map((x) => `<p>${mixHz(x)}</p>`).join('')}</div>
+        ${p.b.length ? `<div class="tools more">${p.b.map(([ch, n]) => `<a class="chip" href="#bab/${esc(ch)}">${icon('path')} ${ch[3] === String(p.lv) ? '' : `HSK ${ch[3]} `}Bab ${n}</a>`).join('')}</div>` : ''}
         <div class="sec"><h2>Contoh <button type="button" class="chip" id="gpy" aria-pressed="${S.set.readPy !== false}">Pinyin</button></h2>
           <ul class="gex">${p.ex.map((ex) => `<li><div class="rtext hz" lang="zh-CN">${gramEx(ex)}</div><div class="m">${esc(ex[2])}</div>${sentBtn({ zh: ex[0], words: ex[1] })}</li>`).join('')}</ul></div>
         ${Object.keys(p.gl).length ? `<div class="sec"><h2>Kosakata tambahan</h2><ul class="terms">${Object.entries(p.gl).map(([h, [pin, m]]) => `<li><a class="wrow" href="${wordHref(h)}"><span class="h">${hz({ h, p: pin })}</span><span class="p">${py(pin)}</span><div class="m">${esc(m)}</div></a><div class="row">${sayBtn(h, undefined, pin)}</div></li>`).join('')}</ul></div>` : ''}
@@ -4594,7 +4599,7 @@ function chapterView(ch, all) {
   const text = (x, k) => {
     const three = flow.slice(3 * k, 3 * k + 3); const ok = steps.slice(3 * k, 3 * k + 3); const all3 = ok.every(Boolean);
     return `<li class="ptext${three.includes(now) ? ' cur' : ''}${all3 ? ' ok' : ''}"><div class="pth"><span class="cno${three.includes(now) ? ' now' : ''}" aria-hidden="true">${all3 ? icon('check') : k + 1}</span>
-      <div><b><span class="vh">Teks ${k + 1}: </span><span class="hz" lang="zh-CN">${esc(zh(x.t))}</span></b><span>${esc(x.ti)}</span><small>${x.w} kata · pola ${mixHz(ch.g[k].w)}</small></div></div>
+      <div><b><span class="vh">Teks ${k + 1}: </span><span class="hz" lang="zh-CN">${esc(zh(x.t))}</span></b><span>${esc(x.ti)}</span><small>${x.w} kata · pola ${mixHz(andList(patternsOf(ch, k).map((g) => g.w)))}</small></div></div>
       <div class="ptb">${three.map((name, i) => { const s = stepName(ch, name); return `<a class="btn sm${name === now ? ' on' : ''}" href="#langkah/${ch.id}-${name}" aria-label="${s.full}${ok[i] ? ', selesai' : ''}">${icon(ok[i] ? 'check' : s.ic)} ${s.short}</a>`; }).join('')}</div></li>`;
   };
   const chip = ([mode, ic, label]) => `<a class="chip" href="#${mode}/bab-${ch.id}">${icon(ic)} ${label}</a>`;
@@ -4814,7 +4819,7 @@ const RUN = {
     if (seen || !p.c) start(0, 0, 0); else start(p.c, p.cr || 0, p.cn || 0);
   },
   tata(x) {
-    const points = x.k === undefined ? x.ch.g : [x.ch.g[x.k]];
+    const points = x.k === undefined ? x.ch.g : patternsOf(x.ch, x.k);
     const qs = points.flatMap((g) => [{ t: 'tata', g }, ...g.x.map((ex) => ({ t: 'isi', ex }))]);
     playStep(x, qs, { again: (q) => q.t === 'isi' && !q.tries, done: (results) => {
       points.forEach((g) => { gramLog()[g.p] ||= { at: Date.now() }; });

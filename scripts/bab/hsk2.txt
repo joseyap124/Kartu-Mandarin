@@ -6,7 +6,7 @@
 ~ 个人信息: 身份、习惯、爱好、来处等
 ^ memperkenalkan orang dan menceritakan kapan serta untuk apa dia datang
 > Semester baru dimulai. Di kelas Guru Wang ada seorang mahasiswa yang belum mengenal siapa pun.
-+ g2-31 | 吧: …, kan?
++ g2-31 | 吧: …, kan? | 吧（2）
 你就_是美子[吧]？ | Kamu Miko, kan?
 - 吧 di akhir pertanyaan berarti Anda sudah menduga jawabannya: “…, kan?”.
 - Bandingkan dengan 吗, yang bertanya tanpa menduga apa-apa.
@@ -14,47 +14,45 @@
 ? Mana yang berarti “Kamu orang Indonesia, kan?” | 你是印尼_人吧？ | 你也是印尼_人。 | 你不是印尼_人。
 % 1
 您是王老师[吧]？ | Anda Guru Wang, kan? | 的 | 了 | 在
-+ g2-21 | 让、请: menyuruh, mentraktir
++ g2-21 | 让、请: menyuruh, mentraktir | 请/让/叫
 王老师[让]我来帮忙。 | Guru Wang menyuruhku datang membantu.
 - 让 + orang + kata kerja berarti menyuruh atau membiarkan. 叫 dipakai dengan cara yang sama.
 - 请 + orang + kata kerja berarti mentraktir atau mengundang: 我请你喝茶.
 = A + 让 / 叫 / 请 + B + kata kerja
 ? Mana yang berarti “Ibu menyuruh saya membeli sayur”? | 妈妈让我去买菜。 | 我让妈妈去买菜。 | 妈妈去我让买菜。
 % 1 2
-+ g2-14 | 是…的: kapan, di mana, bagaimana
++ g2-14 | 是…的: kapan, di mana, bagaimana | 是…的
 你[是]什么时候来北京[的]？ | Kapan kamu datang ke Beijing?
 - Kejadiannya sudah diketahui. Yang ditanyakan atau ditekankan ada di antara 是 dan 的.
 = 是 + waktu / tempat / cara + kata kerja + 的
 ? Mana yang berarti “Kami datang naik taksi”? | 我们是坐出租车来的。 | 我们来坐出租车的。 | 我们是出租车来坐的。
 % 0 1
-+ g2-05 | 有时: kadang-kadang
-下午去超市，[有时]也去看电影。 | Siangnya pergi ke supermarket, dan kadang-kadang menonton film juga.
-- 有时 berarti “kadang-kadang” dan berdiri di depan kata kerja. Bentuk lainnya 有时候.
-= 有时 + (也) + kata kerja
-? Mana yang berarti “Kadang-kadang saya membaca di rumah”? | 我有时在家看书。 | 我没有时间在家看书。 | 我现在在家看书。
-% 1
-他[有时]在家吃饭，有时在学校吃饭。 | Dia kadang makan di rumah, kadang di sekolah. | 已经 | 不要 | 什么
++ g2-21 | 叫: menyuruh, dua kali berturut-turut | 请/让/叫
+王老师[叫]美子多说汉语，[叫]安妮多写汉字。 | Guru Wang menyuruh Miko banyak berbicara, dan menyuruh Ani banyak menulis hanzi.
+- Orang yang disuruh berdiri di antara 叫 dan kata kerjanya. Untuk “menyuruh jangan”, 不要 ditaruh di depan kata kerja kedua.
+- 多 + kata kerja berarti “banyak …”: 多说, 多喝水.
+= A + 叫 / 让 + B + (多 / 不要) + kata kerja
+? Mana yang berarti “Ayah menyuruh saya jangan pergi”? | 爸爸叫我不要去。 | 我叫爸爸不要去。 | 爸爸不要我叫去。
+老师[叫]我们写汉字。 | Guru menyuruh kami menulis hanzi. | 在 | 是 | 和
 
 @ hsk2-22 | Naik bus atau taksi
 ~ 交通出行: 问路、出行方式
 ~ 校园生活: 学校情况
 ^ memilih kendaraan, menanyakan tempat, dan menyebut jumlah yang besar
 > Akhir pekan pertama Miko di Beijing: ada film yang ingin dia tonton bersama Ani dan Da Wen.
-+ g2-15 | 还是…吧: lebih baik
++ g2-15 | 还是…吧: lebih baik | 还是…吧
 打车太贵了，[还是]坐公交车[吧]。 | Taksi terlalu mahal, lebih baik naik bus saja.
 - 还是…吧 menyebut pilihan yang lebih baik setelah ditimbang-timbang.
 = 还是 + kata kerja + 吧
 ? Mana yang berarti “Lebih baik besok saja”? | 还是明天吧。 | 就_是明天。 | 不是明天吧？
 今天太晚了，我们[还是]明天去[吧]。 | Hari ini sudah terlalu malam, lebih baik kita pergi besok. | 在…呢 | 没…过 | 不…吗
-+ g2-20 | 别: jangan
-[别]上车！ | Jangan naik!
-- 别 di depan kata kerja berarti “jangan” dan lebih santai daripada 不要.
-- Tambahkan 了 di akhir untuk “jangan … lagi”: 别看了.
-= 别 + kata kerja
-? Mana yang berarti “Jangan minum teh”? | 别喝茶。 | 不喝茶。 | 没喝茶。
-% 0
-你[别]去那家饭店，那儿的菜不好吃。 | Jangan ke rumah makan itu, masakannya tidak enak. | 很 | 吗 | 的
-+ g2-28 | 万、多: puluhan ribu dan lebih
++ g2-15 | 还是你过来吧: lebih baik kamu yang … | 还是…吧
+[还是]你过来[吧]。 | Lebih baik kamu yang ke sini.
+- 还是 juga boleh berdiri di depan orangnya. Artinya orang itulah yang lebih baik melakukannya.
+= 还是 + orang + kata kerja + 吧
+? Mana yang berarti “Lebih baik kita saja yang ke sana”? | 还是我们去吧。 | 我们已经去了。 | 我们还在那儿。
+天气不好，[还是]你来我家[吧]。 | Cuacanya buruk, lebih baik kamu yang ke rumahku. | 在…呢 | 没…过 | 不…吗
++ g2-28 | 万、多: puluhan ribu dan lebih | 多
 有一[万多]名，外国学生就有三百多名。 | Sepuluh ribu lebih, mahasiswa asingnya saja tiga ratus lebih.
 - 万 berarti sepuluh ribu, jadi 两万 berarti 20.000, bukan 2.000.
 - 多 sesudah angka bulat berarti “lebih”: 二十多分钟, 五百多间.
@@ -62,7 +60,7 @@
 ? Mana yang berarti 30.000? | 三万 | 三千 | 三百万
 % 3
 他买了二十[多]本书。 | Dia membeli dua puluh buku lebih. | 很 | 太 | 少
-+ g2-32 | 开车的人: orang yang menyetir
++ g2-32 | 开车的人: orang yang menyetir | 动词短语+的
 [开车的]人是王先生。 | Orang yang menyetir itu Tuan Wang.
 - Keterangan berdiri di depan bendanya, lalu disambung dengan 的. Urutannya kebalikan dari bahasa Indonesia.
 - Keterangannya boleh berisi kata kerja: 我买的书 berarti “buku yang saya beli”.
@@ -76,27 +74,28 @@
 ~ 工作情况: 工作信息
 ^ membagi pekerjaan rumah, menanyakan alasan, dan menyebut hasilnya
 > Di rumah Guru Wang selalu ada yang harus dicuci: tangan, gelas, dan kadang-kadang seekor anjing.
-+ g2-24 | 休息休息: sebentar saja
++ g2-24 | 休息休息: sebentar saja | 动词重叠（1）
 坐下[休息休息]，喝杯热茶。 | Duduk dan istirahat dulu, minum teh hangat.
 - Kata kerja yang diulang terdengar singkat atau santai: 看看, 洗洗, 休息休息.
 = Kata kerja + kata kerja yang sama
 ? Mana yang berarti “Coba kamu lihat sebentar”? | 你看看{kan}。 | 你看见了。 | 你别看。
 % 0 1
-+ g2-08 | 洗完: kata kerja dan hasilnya
++ g2-08 | 洗完: kata kerja dan hasilnya | 结果补语
 [洗完]了！ | Selesai!
 - Kata kedua menyatakan hasilnya: 洗完 (selesai mencuci), 听懂 (mendengar dan mengerti), 看见 (melihat).
 - Kalau hasilnya belum tercapai, pakai 没: 没听懂.
 = Kata kerja + 完 / 懂 / 见 / 好 / 到
 ? Mana yang berarti “Saya belum selesai makan”? | 我还没吃完。 | 我还不吃完。 | 我还没完吃。
 % 1 2
-+ g2-27 | 为什么: mengapa
-[为什么]每天都是我们两个人洗？ | Kenapa setiap hari kita berdua yang mencuci?
-- 为什么 menanyakan alasan. Letaknya di depan kata kerja atau di awal kalimat.
-- 每天都 berarti “setiap hari”: sesudah 每 biasanya ada 都.
-= 为什么 + kalimat？
-? Mana yang berarti “Kenapa dia tidak datang?” | 他为什么没来？ | 他是怎么来的？ | 他什么时候来？
-% 0 1
-+ g2-24 | 看了看: melihat sebentar
++ g2-08 | 写完、看见: sudah dan belum tercapai | 结果补语
+你已经写[完]了，我[看见]了！ | Kamu sudah selesai menulis, Ayah lihat!
+- Untuk hasil yang belum tercapai, 没 berdiri di depan kata kerja dan 了 hilang: 没写完, 没看见.
+- Benda ditaruh sesudah hasilnya: 看见一只小猫, 做完饭.
+= (没) + kata kerja + 完 / 见 / 懂 / 到 + (benda)
+? Mana yang berarti “Dia belum selesai menulis”? | 他还没写完。 | 他已经写完了。 | 他写没完了。
+我没听[懂]，请再_说一次。 | Aku tidak mengerti, tolong katakan sekali lagi. | 完 | 来 | 去
+我[没]看见你的手机。 | Aku tidak melihat ponselmu. | 别 | 是 | 太
++ g2-24 | 看了看: melihat sebentar | 动词重叠（2）
 安妮[看了看]小猫，看了看小狗。 | Ani melihat si kucing, lalu melihat si anjing.
 - Kalau sudah terjadi, 了 masuk di tengah kata kerja yang diulang: 看了看, 想了想.
 = Kata kerja + 了 + kata kerja yang sama
@@ -108,38 +107,40 @@
 ~ 物品信息: 名称、颜色、差别、数量、所在、特点等
 ^ memilih warna, menanyakan harga, dan menjelaskan sebab akibat
 > Mal baru dibuka di dekat sekolah. Ani hanya ingin membeli celana, tetapi dia tidak pergi sendirian.
-+ g2-01 | 过: pernah
++ g2-01 | 过: pernah | 过
 那个大商场你去[过{guo}]吗？ | Mal besar itu sudah pernah Kakak datangi?
-- 过 sesudah kata kerja berarti “pernah”. Untuk “belum pernah”, pakai 没…过.
-= (没 +) kata kerja + 过
-? Mana yang berarti “Saya belum pernah ke Beijing”? | 我没去过{guo}北京。 | 我不去过{guo}北京。 | 我没去北京。
-% 1 2
-+ g2-32 | 白色的: yang putih
+- 过 sesudah kata kerja berarti “pernah”: 去过, 吃过, 看过.
+- Untuk bertanya, tambahkan 吗 atau 没有 di akhir kalimat: 你去过没有？
+= Subjek + kata kerja + 过 + (benda)
+? Mana yang berarti “Saya pernah ke Shanghai”? | 我去过{guo}上海。 | 我要去上海。 | 我在上海呢。
+% 0 2
++ g2-32 | 白色的: yang putih | 的字短语
 我喜欢[白色的]。 | Aku suka yang putih.
 - Bila bendanya sudah jelas, bendanya tidak perlu disebut lagi: 白色的 = yang putih, 我的 = punya saya.
 = Kata sifat / orang / kata kerja + 的
 ? Mana yang berarti “Saya mau yang besar”? | 我要大的。 | 我要大了。 | 我的要大。
 % 1 3
-+ g2-16 | 因为…所以…: karena …, jadi …
++ g2-16 | 因为…所以…: karena …, jadi … | 因为…所以…
 [因为]这个书包非常好，[所以]有点儿贵。 | Karena tas ini bagus sekali, jadi agak mahal.
 - 因为 menyebut sebab, 所以 menyebut akibat. Boleh dipakai bersama atau salah satu saja.
 = 因为 + sebab，所以 + akibat
 ? Mana yang berarti “Karena sakit, dia tidak datang”? | 因为他病了，所以没来。 | 所以他病了，因为没来。 | 他没来，所以他病了。
 % 0 2
-+ g2-29 | 条: kata satuan celana
-安妮买了一[条]裤子。 | Ani membeli sebuah celana.
-- 条 untuk benda panjang: 裤子, 鱼. 件 untuk baju, 间 untuk ruangan.
-= Bilangan / 这 / 那 + kata satuan + benda
-? Mana yang berarti “dua buah celana”? | 两条裤子 | 两本裤子 | 两间裤子
-% 3
-我想买一[条]黑色的裤子。 | Saya mau membeli celana hitam. | 本 | 间 | 块
++ g2-01 | 没…过: belum pernah | 过
+小月[没]喝[过{guo}]绿茶，所以想喝一杯。 | Xiao Yue belum pernah minum teh hijau, jadi dia ingin segelas.
+- Untuk “belum pernah”, taruh 没 di depan kata kerja. 过 tetap ada.
+- Bandingkan: 我没喝茶 (saya tidak minum teh tadi) dan 我没喝过茶 (saya belum pernah minum teh).
+= Subjek + 没 + kata kerja + 过 + (benda)
+? Mana yang berarti “Saya belum pernah ke Beijing”? | 我没去过{guo}北京。 | 我不去过{guo}北京。 | 我没去北京。
+% 1
+他[没]坐过{guo}飞机。 | Dia belum pernah naik pesawat. | 不 | 别 | 很
 
 @ hsk2-25 | Kakek dan Nenek
 ~ 家庭生活: 家庭关系
 ~ 交往: 基本礼貌行为、简单互动行为
 ^ mengajak naik, turun, atau masuk, dan mengatakan waktu sudah siang
 > Kakek dan Nenek Xiao Yue datang ke Beijing. Bagi Ani, ini pertemuan pertama dengan mereka.
-+ g2-09 | 下去、下来: ke sana, ke sini
++ g2-09 | 下去、下来: ke sana, ke sini | V来/去
 我跟安妮姐姐[下去]！ | Aku turun dengan Kak Ani!
 - 来 berarti mendekat ke tempat pembicara, 去 berarti menjauh. Xiao Yue di atas berkata 下去; Nenek yang sudah di bawah berkata 上去.
 - Kata 进, 出, 回, 过 juga memakai 来 atau 去: 进来, 出去, 回来.
@@ -147,52 +148,53 @@
 ? Ibu menelepon dari rumah dan ingin Anda pulang. Mana yang dia katakan? | 你早一点儿回来。 | 你早一点儿回去。 | 你早一点儿出去。
 % 1
 外边很冷，你们快[进来]吧。 | Di luar dingin, kalian cepat masuk ke sini. | 进去 | 出来 | 出去
-+ g2-21 | 不让: melarang
-医生[不让]他喝奶茶。 | Dokter melarangnya minum teh susu.
-- 不让 + orang + kata kerja berarti “melarang” atau “tidak mengizinkan”.
-= A + 不让 + B + kata kerja
-? Mana yang berarti “Guru melarang kami berbicara”? | 老师不让我们说话。 | 老师让我们说话。 | 老师不想说话。
-妈妈[不让]弟弟玩手机。 | Ibu melarang Adik bermain ponsel. | 不是 | 没有 | 不能
-+ g2-04 | 都…了: sudah
++ g2-09 | 拿…来: membawa sesuatu ke sini | V+宾语+来/去
+我们给小月[拿]了很多水果[来]。 | Kami membawakan banyak buah untuk Xiao Yue.
+- Benda boleh ditaruh sebelum atau sesudah 来 / 去: 拿水果来 atau 拿来水果.
+= 拿 / 买 + (了) + benda + 来 / 去
+? Mana yang berarti “Dia membawakan sebuah buku ke sini”? | 他拿了一本书来。 | 他拿了一本书去。 | 他来看一本书。
+% 5
++ g2-04 | 都…了: sudah | 都…了
 [都]八点[了]！ | Sudah jam delapan!
 - 都 + waktu + 了 berarti “sudah … (sesiang atau selarut ini)”.
 - Untuk kejadian biasa pakai 已经…了: 他已经走了.
 = 都 + waktu + 了
 ? Mana yang berarti “Sudah jam sepuluh, lho!” | 都十点了！ | 还没到十点。 | 十点都来。
 % 0 1
-+ g2-27 | 这么: begini, sekali
-你们怎么[这么]快？ | Kok kalian cepat sekali?
-- 这么 / 那么 + kata sifat menekankan tingkatnya: 这么贵, 那么多.
-= (怎么) + 这么 / 那么 + kata sifat
-? Mana yang berarti “Kenapa mahal sekali begini?” | 怎么这么贵？ | 怎么贵这么？ | 这么怎么贵？
-% 2
++ g2-09 | 回商场去: tempat di tengah | V+宾语+来/去
+安妮[回]商场[去]找，奶奶在外边等。 | Ani kembali ke dalam mal untuk mencari, dan Nenek menunggu di luar.
+- Kalau tempatnya disebut, tempat itu selalu di depan 来 / 去: 回家去, 进房间来.
+- Jadi, 回去家 salah.
+= 上 / 下 / 进 / 出 / 回 + tempat + 来 / 去
+? Mana yang berarti “Dia sudah pulang ke rumah”? | 他回家去了。 | 他回去家了。 | 他去回家了。
+% 1 4
 
 @ hsk2-26 | Ulang tahun
 ~ 个人信息: 外貌、穿着、生日等
 ~ 交往: 意愿感受
 ^ menyiapkan dan mengucapkan selamat ulang tahun
 > Tanggal 15 April. Semua orang di rumah tahu hari apa ini, tetapi tidak ada yang mengatakannya kepada Ani.
-+ g2-34 | 什么的: dan lain-lain
++ g2-34 | 什么的: dan lain-lain | 什么的
 有鱼、肉、饺子[什么的]。 | Ada ikan, daging, pangsit, dan lain-lain.
 - Taruh 什么的 di belakang beberapa contoh. Di antara contohnya pakai tanda 、.
 = A、B、C + 什么的
 ? Mana yang berarti “Dia membeli apel, buku, dan lain-lain”? | 他买了苹果、书什么的。 | 他买了什么苹果、书。 | 他买了苹果和书吗？
 桌子上有水果、面包、牛奶[什么的]。 | Di meja ada buah, roti, susu, dan lain-lain. | 怎么样 | 为什么 | 什么时候
-+ g2-22 | 送给: menghadiahkan kepada
-这是我们[送给]你的。 | Ini hadiah dari kami untukmu.
-- 给 di belakang kata kerja menunjukkan penerimanya: 送给我一本书, 拿给我.
-- 给 + orang juga bisa berdiri di depan kata kerja: 给妈妈打电话.
-= 送给 + orang + benda, 给 + orang + kata kerja
-? Mana yang berarti “Saya menghadiahkan sebuah buku kepadanya”? | 我送给他一本书。 | 他送给我一本书。 | 我他送给一本书。
-% 0 1
-+ g2-25 | 长长的: kata sifat yang diulang
-手[长{cháng}长{cháng}的]！ | Tangannya panjang-panjang!
-- Kata sifat yang diulang terasa lebih hidup: 大 menjadi 大大的, 高兴 menjadi 高高兴兴.
++ g2-25 | 高高兴兴: mengulang dua suku kata | 形容词重叠
+安妮，今天要[高高兴兴]的！ | Ani, hari ini harus gembira!
+- Kata sifat dua suku kata diulang per suku kata: 高兴 menjadi 高高兴兴, 漂亮 menjadi 漂漂亮亮.
 - Sesudah diulang, jangan ditambah 很.
-= AA的, AABB
+= AABB + (的)
 ? Mana bentuk ulang yang benar dari 漂亮? | 漂漂亮亮 | 漂亮漂亮 | 很漂漂亮亮
 % 2
-+ g2-07 | 地: dengan cara apa
+她的新衣服[漂漂亮亮]的。 | Baju barunya cantik sekali. | 高高兴兴 | 休息休息 | 看看{kan}
++ g2-25 | 长长的: mengulang satu suku kata | 形容词重叠
+手[长{cháng}长{cháng}的]！ | Tangannya panjang-panjang!
+- Kata sifat satu suku kata yang diulang terasa lebih hidup. Biasanya diikuti 的: 大大的, 红红的.
+= AA + 的
+? Mana yang berarti “celana yang panjang”? | 长{cháng}长{cháng}的裤子 | 很长{cháng}长{cháng}的裤子 | 裤子的长{cháng}长{cháng}
+她的手小[小]的，真好看！ | Tangannya kecil-kecil, cantik sekali! | 很 | 太 | 也
++ g2-07 | 地: dengan cara apa | 地
 安妮高兴[地{de}]给妈妈打电话。 | Dengan gembira Ani menelepon ibunya.
 - 地 menyambung keterangan cara dengan kata kerja di belakangnya. Di sini dibaca de.
 - Bedakan: 的 di depan benda, 地 di depan kata kerja.
@@ -204,33 +206,33 @@
 ~ 休闲: 休闲活动、休闲安排
 ^ menceritakan hobi dan menilai cara seseorang melakukan sesuatu
 > Musim semi: waktunya bergerak. Setiap orang punya olahraga kesukaannya sendiri.
-+ g2-23 | 从: sejak, dari
-[从]八岁开始，每个星期都打。 | Sejak umur delapan, setiap minggu aku main.
-- 从 + waktu + 开始 berarti “sejak”. 从 + tempat berarti “dari”: 从北京来.
-= 从 + waktu / tempat + (开始) + kata kerja
-? Mana yang berarti “Saya datang dari Indonesia”? | 我从印尼来。 | 我去印尼。 | 我在印尼来。
-% 0 3
-+ g2-06 | 得: menilai caranya
++ g2-18 | 一…就…: begitu …, langsung … | 一…就…
+从八岁开始，每个星期都打，[一]_下课[就]去。 | Sejak umur delapan. Setiap minggu aku main, begitu selesai kelas langsung pergi.
+- 一 di depan kejadian pertama dan 就 di depan kejadian yang langsung menyusul.
+- Kalau orangnya sama, subjeknya cukup disebut sekali.
+= Subjek + 一 + kejadian 1 + 就 + kejadian 2
+? Mana yang berarti “Begitu sampai di rumah, saya langsung tidur”? | 我一到家就睡觉。 | 我就到家一睡觉。 | 我到家就一睡觉。
+% 0 1
++ g2-06 | 得: menilai caranya | V得…
 你跑[得{de}]太快了！ | Larimu cepat sekali!
 - 得 sesudah kata kerja diikuti penilaian: 跑得很快, 睡得太晚.
 - Kalau ada bendanya, kata kerjanya diulang: 打篮球打得很好.
 = Kata kerja + 得 + (很 / 不 / 太) + kata sifat
 ? Mana yang berarti “Dia berlari cepat sekali”? | 他跑得{de}很快。 | 他很快跑得{de}。 | 他得{de}跑很快。
 % 0 1
-+ g2-18 | 一…就…: begitu …, langsung …
++ g2-18 | 一…，我就…: orangnya berbeda | 一…就…
 球[一]过来，我[就]跑！ | Begitu bolanya datang, aku lari!
-- Taruh 一 di depan kejadian pertama dan 就 di depan kejadian yang langsung menyusul.
-- Letak 就 selalu sesudah subjek: 我就跑, bukan 就我跑.
-= A + 一 …，B + 就 …
-? Mana yang berarti “Begitu sampai di rumah, saya langsung tidur”? | 我一到家就睡觉。 | 我就到家一睡觉。 | 我到家就一睡觉。
-% 0 1
-+ g2-06 | 游得不快: tidak begitu baik
-但他游[得{de}不快]。 | Tetapi berenangnya tidak cepat.
-- Untuk menyangkal, 不 berdiri di depan kata sifat, bukan di depan kata kerja: 游得不快.
-- Untuk bertanya: 你游得怎么样？
-= Kata kerja + 得 + 不 + kata sifat
-? Mana yang berarti “Dia berlari tidak cepat”? | 他跑得{de}不快。 | 他不跑得{de}快。 | 他跑不_得{de}快。
-% 2
+- Kalau orang atau bendanya berbeda, subjek kedua berdiri di depan 就: 我就跑, bukan 就我跑.
+= A + 一 + kejadian 1，B + 就 + kejadian 2
+? Mana yang berarti “Begitu Guru datang, kami diam”? | 老师一来，我们就不说话了。 | 老师一来，就我们不说话了。 | 老师就来，我们一不说话了。
+我[一]叫小狗，它[就]跑过来了。 | Begitu kupanggil, anjingnya langsung berlari ke sini. | 没…过 | 虽然…但是 | 先…再
++ g2-06 | 打篮球打得…: kalau ada bendanya | V+宾语+V得…
+大文打篮球打[得{de}]很好 | Da Wen pandai main basket
+- Kalau bendanya disebut, kata kerjanya diulang di depan 得: 打篮球打得很好. Kata kerja pertama boleh hilang: 篮球打得很好.
+- Untuk menyangkal, 不 berdiri di depan kata sifat: 游得不快.
+= Kata kerja + benda + kata kerja yang sama + 得 + kata sifat
+? Mana yang berarti “Dia berenang dengan cepat”? | 他游泳游得{de}很快。 | 他游泳得{de}很快。 | 他很快得{de}游泳。
+% 1 3
 
 @ hsk2-28 | Mencari dan membandingkan
 ~ 事件信息: 事件、人物、时间、方式、地址、原因、变化、状态等
@@ -239,26 +241,28 @@
 ^ mengatakan letak benda, membandingkan dua hal, dan memesan makanan
 $ 点
 > Jam tangan yang hilang, dua rumah makan, sebuah kisah lama, dan satu pertanyaan sulit.
-+ g2-35 | 左边、右边: di sebelah mana
-我记得就在桌子上，书的[左边]。 | Seingatku di meja, di sebelah kiri buku.
-- Kata letak diberi akhiran 边 atau 面. Benda acuannya disebut dulu: 书的左边, 学校前边.
-= Benda acuan + (的) + 左 / 右 / 前 / 后 / 外 + 边 / 面
-? Mana yang berarti “di sebelah kanan rumah sakit”? | 医院右边 | 右边医院 | 医院左边
-% 2
-书店在医院的[右边]。 | Toko buku ada di sebelah kanan rumah sakit. | 左边 | 下面 | 外边
-+ g2-12 | 比: lebih … daripada
-左边的饭馆[比]右边的大。 | Rumah makan yang kiri lebih besar daripada yang kanan.
++ g2-12 | 比: lebih … daripada | 比
+黑色的，[比]你的手表大 | Hitam, lebih besar daripada jam tanganmu
 - A 比 B + kata sifat berarti A lebih … daripada B. Jangan tambahkan 很 atau 非常.
 = A + 比 + B + kata sifat
 ? Mana yang berarti “Taksi lebih cepat daripada bus”? | 出租车比公交车快。 | 出租车比公交车很快。 | 公交车比出租车快。
-% 0 3
-+ g2-12 | 比我大一岁: selisihnya di belakang
-他[比]我大[一岁]。 | Dia setahun lebih tua daripada aku.
-- Selisihnya ditaruh di belakang kata sifat: 大一岁, 贵十块钱, 便宜一点儿.
-= A + 比 + B + kata sifat + selisih
-? Mana yang berarti “Saya dua tahun lebih tua daripada adik”? | 我比妹妹大两岁。 | 我大两岁比妹妹。 | 妹妹比我大两岁。
-% 2
-+ g2-17 | 虽然…但是…: meskipun …
+% 0
+红茶[比]绿茶便宜。 | Teh hitam lebih murah daripada teh hijau. | 在 | 往 | 从
++ g2-12 | 比右边的大: bendanya tidak diulang | 比
+左边的饭馆[比]右边的大。 | Rumah makan yang kiri lebih besar daripada yang kanan.
+- Benda yang sudah disebut tidak perlu diulang sesudah 比: 右边的 = 右边的饭馆.
+- 也 dan 都 berdiri di depan 比: 这儿的菜也比那儿的好吃.
+= A + 的 + benda + (也 / 都) + 比 + B + 的 + kata sifat
+? Mana yang berarti “Apel di sini juga lebih murah daripada yang di sana”? | 这儿的苹果也比那儿的便宜。 | 这儿的苹果比那儿的也便宜。 | 那儿的苹果也比这儿的便宜。
+我的手机比你的[贵]。 | Ponselku lebih mahal daripada ponselmu. | 多少 | 很贵 | 块
++ g2-12 | 比…还…: bahkan lebih | 比…更/还
+昨天的事[比]那次[还]有意思 | Kejadian kemarin bahkan lebih lucu daripada yang itu
+- 还 di depan kata sifat berarti “bahkan lebih”: yang satu sudah begitu, yang ini melebihinya.
+- Jangan memakai 很 atau 非常 dalam kalimat 比.
+= A + 比 + B + 还 + kata sifat
+? Mana yang berarti “Hari ini bahkan lebih dingin daripada kemarin”? | 今天比昨天还冷。 | 今天还是很冷。 | 昨天比今天还冷。
+% 5
++ g2-17 | 虽然…但是…: meskipun … | 虽然…但是…
 她家那边[虽然]没有大商场，[但是]有很多花。 | Tempat asalnya memang tidak punya mal besar, tetapi punya banyak bunga.
 - 虽然 dan 但是 (atau 但) dipakai bersama, walaupun bahasa Indonesia cukup memakai satu.
 = 虽然 + A，但是 + B
@@ -270,93 +274,98 @@ $ 点
 ~ 交通出行: 出行感受
 ^ memesan minuman dan mengatakan berapa lama menunggu
 > Siang yang panas di bulan Juli. Membeli segelas kopi ternyata tidak semudah itu.
-+ g2-13 | 没有…好喝: tidak seenak
++ g2-13 | 没有…好喝: tidak seenak | 没有…（那么）
 水[没有]奶茶好喝！ | Air tidak seenak teh susu!
 - A 没有 B + kata sifat berarti A tidak se… B. Kebalikannya memakai 比: 奶茶比水好喝.
 = A + 没有 + B + kata sifat
 ? Mana yang sama artinya dengan 咖啡比茶贵? | 茶没有咖啡贵。 | 咖啡没有茶贵。 | 茶比咖啡贵。
 % 1
 红茶[没有]绿茶便宜。 | Teh hitam tidak semurah teh hijau. | 已经 | 因为 | 所以
-+ g2-11 | 半个小时: berapa lama
-我们等了[半个小时]了！ | Kami sudah menunggu setengah jam!
-- Lama waktu berdiri sesudah kata kerja, bukan di depannya: 睡八个小时.
-- 了 di akhir berarti masih berlangsung sampai sekarang.
-= Kata kerja + 了 + lama waktu
++ g2-36 | 离: jarak dari | 离
+医院[离]学校那么远！ | Rumah sakit sejauh itu dari kampus!
+- 离 menyebut jarak antara dua tempat atau dua waktu. Urutannya: A 离 B, lalu 近 (dekat) atau 远 (jauh).
+- Jangan tertukar dengan 从, yang menyebut titik awal: 从学校来.
+= A + 离 + B + (很 / 不) + 近 / 远
+? Mana yang berarti “Rumah saya dekat dari kampus”? | 我家离学校很近。 | 我家从学校很近。 | 我家离近学校。
+% 0 1
++ g2-11 | 走了多长时间: berapa lama | 时量补语（1）
+你走了[多长{cháng}时间]？ | Kamu jalan berapa lama?
+- Lama waktu berdiri sesudah kata kerja, bukan di depannya: 睡八个小时, 走了四十分钟.
+- Dengan 了 di akhir, kejadiannya masih berlangsung: 等了半个小时了.
+= Kata kerja + (了) + lama waktu
 ? Mana yang berarti “Saya tidur delapan jam”? | 我睡八个小时。 | 我八个小时睡。 | 我八点睡觉。
 % 1 2
-+ g2-27 | 这样: begini, begitu
-你怎么能[这样]？ | Kok Kakak begitu?
-- 这样 berarti “begini”, 那样 “begitu”. Bisa berdiri sendiri atau di depan kata kerja: 这样写.
-= 这样 / 那样 + (kata kerja)
-? Mana yang berarti “Huruf ini ditulis begini”? | 这个字这样写。 | 这个字写这个。 | 这样个字写。
-你看，这个字是[这样]写的。 | Lihat, huruf ini ditulis begini. | 每天 | 为什么 | 一起
-+ g2-33 | 个子很高: orangnya dulu, lalu keadaannya
-他[个子]很高。 | Badannya tinggi.
-- Sebut orangnya dulu, lalu bagian tubuh atau halnya, lalu keadaannya.
-= Orang + bagian tubuh / hal + keadaan
-? Mana yang berarti “Ayah saya pekerjaannya banyak sekali”? | 我爸爸工作很忙。 | 我爸爸很忙工作。 | 很忙我爸爸工作。
-% 2
-大文的爸爸[个子]不高。 | Ayah Da Wen badannya tidak tinggi. | 名字 | 手机 | 时间
++ g2-13 | 没有他那么高: tidak setinggi itu | 没有…（那么）
+小月[没有]他[那么]高。 | Xiao Yue tidak setinggi dia.
+- 那么 atau 这么 boleh ditambahkan di depan kata sifat: 那么 untuk yang jauh, 这么 untuk yang dekat.
+- Untuk bertanya, pakai 有: 你有他那么高吗？
+= A + 没有 / 有 + B + 那么 / 这么 + kata sifat
+? Mana yang berarti “Apakah kamu setinggi dia?” | 你有他那么高吗？ | 你比他高吗？ | 你有多高？
+% 0 2
 
 @ hsk2-30 | Sekolah dan ujian
 ~ 学习情况: 基本情况
 ^ menanyakan arti kata dan menceritakan hasil ujian
 > Tahun ajaran baru dimulai. Tidak lama kemudian, semua orang sibuk belajar untuk ujian.
-+ g2-03 | 快要…了: sebentar lagi
++ g2-03 | 快要…了: sebentar lagi | 快要…了
 [快要]开学[了]！ | Sebentar lagi masuk sekolah!
 - 快要…了, 就要…了, dan 要…了 berarti sesuatu segera terjadi. 了 di akhir wajib.
 - Kalau waktunya disebut, pakai 就要: 明天就要考试了.
 = 快要 / 就要 / 要 + kata kerja + 了
 ? Mana yang berarti “Sebentar lagi hujan”? | 快要下雨了。 | 已经下雨了。 | 昨天下雨了。
 % 1 2
-+ g2-33 | “意思”我懂: yang dibicarakan ditaruh di depan
++ g2-33 | “意思”我懂: yang dibicarakan ditaruh di depan | 主谓谓语句
 “[意思]”我也懂。 | “Arti” aku juga mengerti.
-- Hal yang sedang dibicarakan boleh pindah ke depan kalimat: 这个词我懂 = 我懂这个词.
-= Hal + orang + kata kerja
+- Hal yang dibicarakan boleh berdiri paling depan, lalu diikuti kalimat tentangnya: 这个词我懂 = 我懂这个词.
+- Bisa juga orangnya dulu, lalu bagian atau halnya: 他个子很高 (dia, badannya tinggi).
+= Hal / orang + (orang / bagiannya + kata kerja / kata sifat)
 ? Mana yang berarti “Buku ini sudah saya baca”? | 这本书我看过{guo}了。 | 这本书看过{guo}我了。 | 我看过{guo}了这本。
+大文的爸爸[个子]不高。 | Ayah Da Wen badannya tidak tinggi. | 名字 | 手机 | 时间
 这个[词]我懂，那个我不懂。 | Kata ini saya mengerti, yang itu tidak. | 门 | 笔 | 人
-+ g2-15 | 还是: atau?
++ g2-15 | 还是: atau? | 还是（问）
 你们今天考[还是]明天考？ | Ujiannya hari ini atau besok?
 - Dalam pertanyaan, “atau” adalah 还是. Di akhir kalimat tidak perlu 吗.
 = A + 还是 + B？
 ? Mana yang berarti “Kamu minum teh atau kopi?” | 你喝茶还是咖啡？ | 你喝茶和咖啡吗？ | 你喝茶、咖啡还是？
 % 0 1
-+ g2-18 | 一看见…就…: begitu melihat
-你[一]看见题[就]记得了。 | Begitu melihat soalnya, kamu pasti ingat.
-- Kedua kejadian boleh dilakukan orang yang sama. Subjeknya cukup disebut sekali.
-= Subjek + 一 + kejadian 1 + 就 + kejadian 2
-? Mana yang berarti “Begitu selesai kelas, dia langsung pulang”? | 他一_下课就回家。 | 他下课一就回家。 | 他就下课一回家。
-% 2
++ g2-03 | 就要…了: segera | 快要…了
+考试[就要]开始[了]。 | Ujian segera dimulai.
+- 就要…了 sama artinya dengan 快要…了. Kalau waktunya disebut, hanya 就要 yang bisa dipakai: 明天就要考试了.
+= (waktu) + 就要 + kata kerja + 了
+? Mana yang benar? | 我们星期五就要考试了。 | 我们星期五快要考试了。 | 我们就要星期五考试。
+% 1 2
 
 @ hsk2-31 | Sakit
 ~ 医疗健康: 生病、就医
 ^ menjelaskan rasa sakit dan memahami aturan minum obat
 > Miko tidak masuk kelas hari ini, dan di luar hujan turun terus.
-+ g2-02 | 着: sedang berlangsung
-外边下[着{zhe}]雨呢。 | Di luar sedang hujan.
-- Kata kerja + 着 menerangkan keadaan yang sedang bertahan: 门开着 berarti “pintunya terbuka”.
-= Kata kerja + 着 (+ benda) (+ 呢)
++ g2-02 | 门开着: keadaan yang bertahan | 着（1）
+门怎么开[着{zhe}]？ | Kok pintunya terbuka?
+- Kata kerja + 着 menerangkan keadaan yang bertahan: 开 berarti “membuka”, 开着 “(dalam keadaan) terbuka”.
+- Bentuk negatifnya memakai 没: 门没开着.
+= Benda / orang + (没) + kata kerja + 着
 ? Mana yang berarti “Pintunya terbuka”? | 门开着{zhe}。 | 门开过{guo}。 | 开门吧。
-% 0 3
-+ g2-19 | 先…再…: … dulu, baru …
-[先]吃饭，[再]吃药。 | Makan dulu, baru minum obat.
-- 先 berdiri di depan tindakan pertama, 再 di depan tindakan berikutnya.
-- Di sini 再 berarti “baru kemudian”, bukan “lagi”.
-= 先 + tindakan 1，再 + tindakan 2
-? Mana yang berarti “Cuci tangan dulu, baru makan”? | 先洗手，再吃饭。 | 先吃饭，再洗手。 | 再吃饭，先洗手。
-% 1
-[先]吃药，[再]睡觉。 | Minum obat dulu, baru tidur. | 一…就 | 从…到 | 因为…所以
-+ g2-30 | 最: paling
+% 0
+小猫在桌子上坐[着{zhe}]。 | Kucing itu duduk di atas meja. | 去 | 得{de} | 地{de}
++ g2-02 | 下着雨: 着 + benda | 着（2）
+外边还下[着{zhe}]雨呢 | Di luar masih hujan
+- Kalau ada bendanya, 着 berdiri di antara kata kerja dan benda: 下着雨, 穿着红色的衣服.
+- 呢 sering ditambahkan di akhir: “masih …, lho”.
+= Kata kerja + 着 + benda (+ 呢)
+? Mana yang berarti “Dia memakai baju merah”? | 她穿着{zhe}红色的衣服。 | 她穿红色着{zhe}的衣服。 | 她着{zhe}穿红色的衣服。
+% 3
++ g2-30 | 最: paling | 最
 我[最]想吃妈妈做的鱼。 | Aku paling ingin makan ikan masakan ibuku.
 - 最 berarti “paling” dan berdiri di depan kata sifat, 想, atau 喜欢.
 = 最 + kata sifat / 想 / 喜欢
 ? Mana yang berarti “Teh ini paling enak”? | 这个茶最_好喝。 | 这个茶很好喝。 | 这个茶不好喝。
 他们三个_人里，大文[最]高。 | Di antara mereka bertiga, Da Wen paling tinggi. | 也 | 不 | 都
-+ g2-02 | 笑着说: berkata sambil tersenyum
-美子[笑着{zhe}]说。 | Miko berkata sambil tersenyum.
-- Kata kerja + 着 di depan kata kerja lain menerangkan caranya: 笑着说, 走着去.
-= Kata kerja 1 + 着 + kata kerja 2
-? Mana yang berarti “Kami ke sekolah berjalan kaki”? | 我们走着{zhe}去学校。 | 我们着{zhe}走去学校。 | 我们走去着{zhe}学校。
++ g2-02 | 拿着…来: sambil membawa | 着（2）
+安妮[拿着{zhe}]鱼、米饭和水果来看美子。 | Ani datang menengok Miko dengan membawa ikan, nasi, dan buah.
+- Kata kerja + 着 + benda di depan kata kerja lain menerangkan keadaannya waktu itu: 拿着水果来, 笑着说.
+- Untuk bertanya: 他拿着书吗？ atau 他拿着书没有？
+= Kata kerja 1 + 着 + (benda) + kata kerja 2
+? Mana yang berarti “Dia masuk sambil membawa buku”? | 他拿着{zhe}书进来了。 | 他拿书着{zhe}进来了。 | 他进来着{zhe}拿书了。
 % 2
 
 @ hsk2-32 | Cuaca
@@ -364,31 +373,34 @@ $ 点
 ~ 交通出行: 出行安排
 ^ membandingkan cuaca dan bercerita tentang masa kecil
 > Desember. Ada yang pulang ke tempat yang lebih dingin, ada yang pindah ke gedung baru.
-+ g2-12 | 比…多了: jauh lebih
++ g2-12 | 比…多了: jauh lebih | 比…多了
 [比]去年冷[多了]！ | Jauh lebih dingin daripada tahun lalu!
 - 多了 di belakang kata sifat berarti “jauh lebih”.
 = A + 比 + B + kata sifat + 多了
 ? Mana yang berarti “Hari ini jauh lebih panas daripada kemarin”? | 今天比昨天热多了。 | 今天比昨天热一点儿。 | 昨天比今天热多了。
 % 1
-坐飞机[比]坐火车快[多了]。 | Naik pesawat jauh lebih cepat daripada naik kereta. | 没…那么 | 还没…过 | 快…了
-+ g2-12 | 比…一点儿: sedikit lebih
-左边的[比]右边的高[一点儿]。 | Yang kiri sedikit lebih tinggi daripada yang kanan.
-- 一点儿 di belakang kata sifat berarti “sedikit lebih”.
-= A + 比 + B + kata sifat + 一点儿
-? Mana yang berarti “Ini sedikit lebih mahal daripada itu”? | 这个比那个贵一点儿。 | 这个比那个贵多了。 | 那个比这个贵一点儿。
-% 2
-+ g2-18 | 一考错，…就…: orangnya berbeda
-我[一]考错，妈妈[就]知道了！ | Begitu ada yang salah, Ibu langsung tahu!
-- Kedua kejadian boleh dilakukan orang yang berbeda. Subjek kedua berdiri di depan 就.
-= A + 一 + kejadian 1，B + 就 + kejadian 2
-? Mana yang berarti “Begitu Guru datang, kami diam”? | 老师一来，我们就不说话了。 | 老师一来，就我们不说话了。 | 老师就来，我们一不说话了。
-我[一]叫小狗，它[就]跑过来了。 | Begitu kupanggil, anjingnya langsung berlari ke sini. | 没…过 | 虽然…但是 | 先…再
-+ g2-12 | 比他还高: bahkan lebih
-[比]他[还]高。 | Bahkan lebih tinggi daripada dia.
-- 还 di depan kata sifat berarti “bahkan lebih”.
-= A + 比 + B + 还 + kata sifat
-? Mana yang berarti “Adik bahkan lebih tinggi daripada saya”? | 弟弟比我还高。 | 弟弟还我比高。 | 我比弟弟还高。
-% 0
+坐出租车[比]走路快[多了]。 | Naik taksi jauh lebih cepat daripada berjalan kaki. | 没…那么 | 还没…过 | 快…了
++ g2-12 | 比…得多: jauh lebih | 比…多了
+左边的[比]右边的高[得{de}多] | Yang kiri jauh lebih tinggi daripada yang kanan
+- 得多 di belakang kata sifat sama artinya dengan 多了: 高得多 = 高多了.
+- 得 di sini dibaca de.
+= A + 比 + B + kata sifat + 得多
+? Mana yang berarti “Taksi jauh lebih mahal daripada bus”? | 出租车比公交车贵得{de}多。 | 出租车比公交车很贵。 | 公交车比出租车贵得{de}多。
+这个楼比那个楼高[得{de}多]。 | Gedung ini jauh lebih tinggi daripada gedung itu. | 太多 | 很多 | 多少
++ g2-12 | 考得比我好: membandingkan hasilnya | V得比…
+大家都考得{de}[比]我好。 | Nilai semua orang lebih bagus daripada aku.
+- 比 + orang boleh ditaruh sesudah 得: 考得比我好. Boleh juga di depan kata kerja: 比我考得好.
+= A + kata kerja + 得 + 比 + B + kata sifat
+? Mana yang berarti “Dia berlari lebih cepat daripada saya”? | 他跑得{de}比我快。 | 他跑比我得{de}快。 | 我跑得{de}比他快。
+% 3
+妈妈睡得{de}[比]我晚。 | Ibu tidur lebih larut daripada aku. | 跟 | 从 | 和
++ g2-12 | 喝奶茶喝得比我慢: dengan bendanya | V+宾语+V得比…
+它喝奶茶喝得{de}[比]我慢 | Minum teh susunya lebih lambat daripada aku
+- Kalau bendanya disebut, kata kerjanya diulang: 喝奶茶喝得比我慢.
+- 比 + orang boleh juga di depan kata kerja kedua: 喝奶茶比我喝得慢.
+= A + kata kerja + benda + kata kerja yang sama + 得 + 比 + B + kata sifat
+? Mana yang berarti “Dia menulis hanzi lebih bagus daripada saya”? | 她写汉字写得{de}比我好。 | 她写汉字得{de}比我好。 | 她比我写汉字好得{de}。
+% 4
 
 @ hsk2-33 | Mengajar dan belajar
 ~ 学习情况: 学习经历
@@ -396,32 +408,32 @@ $ 点
 ~ 职业: 职业状况
 ^ menceritakan pengalaman kerja dan mengajarkan sesuatu
 > Semua orang bisa menjadi guru: Guru Wang, Da Wen, dan sekarang juga Ani.
-+ g2-01 | 教过: sudah pernah
-您教[过{guo}]多少学生？ | Sudah berapa murid yang pernah Ibu ajar?
-- 过 juga dipakai untuk pengalaman kerja: 我在医院工作过.
-= Kata kerja + 过 + jumlah + benda
-? Mana yang berarti “Ayah saya pernah bekerja di rumah sakit”? | 我爸爸在医院工作过{guo}。 | 我爸爸在医院工作呢。 | 我爸爸不在医院工作。
-% 0
-+ g2-12 | 学得比我快: membandingkan caranya
-你学得{de}[比]我快。 | Kamu belajar lebih cepat daripada aku.
-- Untuk membandingkan cara, 比 + orang boleh ditaruh sesudah 得: 学得比我快.
-= A + kata kerja + 得 + 比 + B + kata sifat
-? Mana yang berarti “Dia berlari lebih cepat daripada saya”? | 他跑得{de}比我快。 | 他跑比我得{de}快。 | 我跑得{de}比他快。
-% 1
-小月写字写得{de}[比]弟弟好。 | Xiao Yue menulis huruf lebih bagus daripada adiknya. | 跟 | 从 | 和
-+ g2-23 | 跟: bersama, dengan
-那你[跟]我学吧！ | Kalau begitu belajar denganku saja!
-- 跟 + orang berdiri di depan kata kerja: 跟我学, 跟他说.
-- Kadang ditambah 一起: 跟朋友一起去.
-= 跟 + orang + (一起) + kata kerja
-? Mana yang berarti “Saya pergi bersama kakak”? | 我跟哥哥一起去。 | 我一起去跟哥哥。 | 我去跟哥哥一起。
++ g2-12 | 比去年多二十个: selisihnya di belakang | 比…+数量
+今年的学生[比]去年多[二十个]。 | Murid tahun ini dua puluh lebih banyak daripada tahun lalu.
+- Selisihnya ditaruh di belakang kata sifat, tidak pernah di depannya: 大一岁, 贵十块钱, 快五分钟.
+= A + 比 + B + kata sifat + angka + kata satuan
+? Mana yang berarti “Saya dua tahun lebih tua daripada adik”? | 我比妹妹大两岁。 | 我大两岁比妹妹。 | 妹妹比我大两岁。
+% 6
++ g2-12 | 比我快一点儿: sedikit lebih | 比…一点儿
+你学得{de}[比]我快[一点儿]。 | Kamu belajar sedikit lebih cepat daripada aku.
+- 一点儿 di belakang kata sifat berarti “sedikit lebih”. Jangan memakai 有点儿 di sini.
+= A + 比 + B + kata sifat + 一点儿
+? Mana yang berarti “Ini sedikit lebih mahal daripada itu”? | 这个比那个贵一点儿。 | 这个比那个贵多了。 | 那个比这个贵一点儿。
 % 2
-+ g2-26 | 可能: mungkin
-他[可能]要问印尼的事情。 | Mungkin dia mau bertanya tentang Indonesia.
-- 可能 berarti “mungkin” dan berdiri di depan kata kerja. 不可能 berarti “tidak mungkin”.
-= 可能 + kata kerja
-? Mana yang berarti “Dia mungkin tidak datang”? | 他可能不来了。 | 他不可能来了。 | 他可以不来了。
-% 0 2
++ g2-22 | 送给: memberikan sesuatu kepada | V给+人+物
+我[送给]你一本书 | Aku beri kamu sebuah buku
+- 给 di belakang kata kerja diikuti orang yang menerima, baru bendanya: 送给你一本书.
+- Kata kerja lain yang sama: 拿给 (mengambilkan), 卖给 (menjual kepada).
+= A + 送给 / 拿给 / 卖给 + orang + benda
+? Mana yang berarti “Saya menghadiahkan sebuah buku kepadanya”? | 我送给他一本书。 | 他送给我一本书。 | 我他送给一本书。
+% 1
+他[卖给]我两条裤子。 | Dia menjual dua buah celana kepada saya. | 问 | 找 | 叫
++ g2-12 | 便宜一些: agak lebih | 比…一点儿
+那儿的水果[比]北京的便宜[一些]。 | Buah di sana agak lebih murah daripada di Beijing.
+- 一些 boleh dipakai seperti 一点儿, artinya “agak lebih”.
+= A + 比 + B + kata sifat + 一些 / 一点儿
+? Mana yang berarti “Hari ini agak lebih panas daripada kemarin”? | 今天比昨天热一些。 | 今天和昨天一起热。 | 昨天有些热。
+这个教室[比]那个大一些。 | Ruang kelas ini agak lebih besar daripada yang itu. | 往 | 跟 | 从
 
 @ hsk2-34 | Tahun Baru Imlek
 ~ 传统习俗: 节日
@@ -429,63 +441,64 @@ $ 点
 ~ 姓氏文化: 主要姓氏、正式称谓等
 ^ merayakan Imlek, menanyakan marga, dan memberi ucapan selamat
 > Hampir semua mahasiswa pulang kampung. Da Wen masih di Beijing.
-+ g2-30 | 多…啊: betapa
++ g2-30 | 多…啊: betapa | 多…啊
 大家一起包饺子，[多]有意思[啊]！ | Membuat pangsit bersama-sama, seru sekali, kan!
 - 多 + kata sifat + 啊 menyatakan perasaan yang kuat, seperti “betapa … !”.
 = 多 + kata sifat + 啊！
 ? Mana yang berarti “Betapa indahnya!” | 多漂亮啊！ | 漂亮多了。 | 多少漂亮？
 % 1
 你看，这个小孩儿[多]好玩儿[啊]！ | Lihat, anak ini lucu sekali! | 不…过 | 没…完 | 不…吗
-+ g2-29 | 位: kata satuan yang sopan
-坐在前面的那[位]先生是谁？ | Siapa bapak yang duduk di depan itu?
-- 位 untuk orang dengan sopan: 这位先生, 两位老师. Untuk orang biasa pakai 个.
-= Bilangan / 这 / 那 + 位 + orang
-? Mana cara sopan untuk “dua orang guru”? | 两位老师 | 两条老师 | 两间老师
-% 1
-+ g2-03 | 正…呢: sedang
-我们[正]包饺子[呢]！ | Kami sedang membuat pangsit!
-- 正 di depan kata kerja berarti “tepat sedang”. Boleh juga 正在 atau 在.
-= 正 / 正在 + kata kerja + (呢)
-? Mana yang berarti “Dia sedang memasak”? | 他正做饭呢。 | 他就要做饭了。 | 他做过{guo}饭。
-% 3
-小月[正]画画儿[呢]。 | Xiao Yue sedang menggambar. | 快要…了 | 没…完 | 不…吗
-+ g2-10 | 走出来: berjalan ke luar
-爷爷从房间里[走出来]。 | Kakek berjalan keluar dari kamar.
-- Kata kerja + 上 / 下 / 进 / 出 / 起 digabung lagi dengan 来 (ke sini) atau 去 (ke sana).
-- Tempat asalnya disebut dengan 从 di depan kata kerja: 从房间里走出来.
-= 从 + tempat + kata kerja + arah
++ g2-02 | 前面坐着…: di mana ada siapa | 存现句（2）
+前面坐[着{zhe}]一位先生 | Di depan duduk seorang bapak
+- Tempatnya disebut dulu, lalu kata kerja + 着, lalu orang atau benda yang ada di sana.
+- Orang atau bendanya biasanya belum dikenal, jadi memakai bilangan: 一位先生, 两本书.
+= Tempat + kata kerja + 着 + bilangan + kata satuan + orang / benda
+? Mana yang berarti “Di depan pintu berdiri seorang anak”? | 门口站着{zhe}一个孩子。 | 一个孩子着{zhe}站门口。 | 门口的孩子不站着{zhe}。
+教室里坐[着{zhe}]很多学生。 | Di kelas duduk banyak murid. | 去 | 得{de} | 地{de}
++ g2-10 | 坐下来: kata kerja + dua arah | 复合趋向补语
+[坐下来]吧，我们正包饺子呢！ | Duduklah, kami sedang membuat pangsit!
+- Kata kerja boleh diikuti dua kata arah: yang pertama 上 / 下 / 进 / 出 / 回 / 过 / 起, yang kedua 来 / 去.
+- 站起来 berarti “berdiri”, 坐下来 “duduk”, dan 跑上去 “berlari naik (ke sana)”.
+= Kata kerja + 上 / 下 / 进 / 出 / 回 / 过 / 起 + 来 / 去
 ? Mana yang berarti “Dia berlari masuk (ke sini)”? | 他跑进来了。 | 他跑进去了。 | 他进跑来了。
-% 0 1
+% 1 2
++ g2-10 | 走出来: dari mana, ke mana | 复合趋向补语
+爷爷从房间里[走出来]。 | Kakek berjalan keluar dari kamar.
+- Tempat asalnya disebut dengan 从 di depan kata kerja: 从房间里走出来.
+- Tempat tujuannya berdiri di depan 来 / 去: 走进教室来, bukan 走进来教室.
+= 从 + tempat + kata kerja + arah; kata kerja + 进 / 上 / 回 + tempat + 来 / 去
+? Mana yang berarti “Dia berlari kembali ke kelas (ke sana)”? | 他跑回教室去了。 | 他跑回去教室了。 | 他从教室跑出来了。
+% 0 4
 
 @ hsk2-35 | Bepergian
 ~ 交通出行: 出行安排、出行感受
 ~ 校园生活: 课后活动
 ^ menceritakan sudah berapa kali melakukan sesuatu dan mengatur rencana
 > Musim semi kedua Ani di Beijing. Ada satu tempat terkenal yang belum pernah dilihat Miko.
-+ g2-29 | 次: berapa kali
++ g2-29 | 次: berapa kali | 动量补语（1）
 去过{guo}[两次]。 | Pernah dua kali.
 - 次 menghitung kejadian dan berdiri sesudah kata kerja: 去过两次, 看一次.
 = Kata kerja + (过 / 了) + bilangan + 次
 ? Mana yang berarti “Saya makan tiga kali sehari”? | 我一天吃三次饭。 | 我一天三次饭吃。 | 我三次一天吃饭。
 % 2
-+ g2-23 | 从…到…: dari … sampai …
-[从]这儿[到]长城要两个多小时。 | Dari sini ke Tembok Besar dua jam lebih.
-- 从 menyebut titik awal, 到 titik akhir. Bisa untuk tempat dan waktu: 从八点到十点.
-= 从 + awal + 到 + akhir
-? Mana yang berarti “dari Senin sampai Jumat”? | 从星期一到星期五 | 到星期一从星期五 | 往星期一到星期五
-% 0
-[从]我家[到]学校很近。 | Dari rumah saya ke sekolah dekat. | 没…了 | 不…过 | 没…那么
-+ g2-11 | 飞了八个小时: selesai berapa lama
-我飞了[八个小时]。 | Aku terbang delapan jam.
-- Tanpa 了 di akhir kalimat, kejadiannya sudah selesai: 飞了八个小时.
-- Untuk bertanya, pakai 多长时间 di tempat yang sama.
-= Kata kerja + 了 + lama waktu
-? Mana yang berarti “Kamu belajar berapa lama?” | 你学了多长{cháng}时间？ | 你多长{cháng}时间学了？ | 你什么时候学的？
-% 0
-我昨天看了[两个小时]书。 | Kemarin saya membaca dua jam. | 两点 | 两次 | 两个
-+ g2-10 | 飞过去: terbang melewati
-很多鸟从她们旁边[飞过去]。 | Banyak burung terbang melewati mereka.
-- 过去 berarti melewati dan menjauh, 过来 berarti mendekat ke sini.
-= Kata kerja + 过去 / 过来
-? Seorang teman memanggil Anda mendekat. Apa katanya? | 你走过来！ | 你走过去！ | 你走出去！
-% 2 3
++ g2-13 | 有两个星期没…了: sudah selama itu tidak | 有+数量
+我[有]两个星期[没]出去玩儿[了]。 | Sudah dua minggu aku tidak keluar main.
+- 有 + lama waktu menekankan bahwa waktunya sudah selama itu. Diikuti 没 + kata kerja + 了, artinya “sudah … tidak …”.
+= 有 + lama waktu + 没 + kata kerja + 了
+? Mana yang berarti “Sudah setahun saya tidak pulang”? | 我有一年没回家了。 | 我回家一年了。 | 我没有一年回家。
+% 3
++ g2-29 | 坐过一次飞机: 次 di depan benda | 动量补语（2）
+我跟爸爸妈妈坐过{guo}[一次]飞机 | Aku pernah sekali naik pesawat dengan orang tuaku
+- Kalau ada bendanya, 次 berdiri di depan benda: 坐过一次飞机.
+- Kata ganti orang sebaliknya berdiri di depan bilangannya: 我找过他三次.
+= Kata kerja + 过 / 了 + bilangan + 次 + benda
+? Mana yang berarti “Saya sudah menelepon dia dua kali”? | 我给他打过{guo}两次电话。 | 我给他两次打过{guo}电话。 | 我给他打过{guo}电话两个。
+% 4 5
++ g2-13 | 有一年半了: sudah mencapai | 有+数量
+安妮来中国已经[有]一年半[了]。 | Sudah satu setengah tahun Ani di Tiongkok.
+- 有 + angka berarti “sudah mencapai”. Bisa untuk waktu, umur, tinggi, dan jumlah.
+- Untuk menduga: 他有十岁了吧？ (dia sudah sepuluh tahun, kan?)
+= Subjek + (已经) + 有 + angka + kata satuan + (了)
+? Mana yang berarti “Anak ini sudah sepuluh tahun, belum?” | 这个孩子有十岁了吗？ | 这个孩子是十岁的吗？ | 这个孩子有十个吗？
+% 4
+

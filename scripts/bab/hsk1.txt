@@ -6,48 +6,49 @@
 ~ 交往: 基本礼貌行为
 ^ menyapa, berterima kasih, dan berpamitan
 > Ani baru tiba di Beijing. Hari ini hari pertamanya di kampus.
-+ g1-02 | 您好: menyapa dengan sopan
++ g1-02 | 您好: menyapa dengan sopan | 打招呼
 王老师，您[好]！ | Selamat pagi, Guru Wang!
 - Orangnya disebut dulu, lalu 好 (baik): 您好, 老师好, 大家好.
-- 你 berarti “kamu”. 您 berarti “Anda”, lebih sopan daripada 你.
+- 你 berarti “kamu”. 您 berarti “Anda”, lebih sopan. 你们 berarti “kalian”.
 = Orang + 好
 ? Mana sapaan yang paling sopan untuk guru Anda? | 老师，您好！ | 老师，你好！ | 老师，谢谢！
 老师们[好]！ | Selamat pagi, Bapak dan Ibu Guru! | 您 | 谢谢 | 不客气
-+ g1-26 | 们: lebih dari satu orang
-同学[们]好！ | Halo, teman-teman mahasiswa!
-- 们 di belakang orang berarti lebih dari satu: 同学们, 老师们.
-- 你 berarti “kamu” dan 你们 berarti “kalian”.
-= Orang + 们
-? Mana yang berarti “Halo, kalian semua!” | 你们好！ | 你好！ | 您好！
-老师[们]，再见！ | Sampai jumpa, Bapak dan Ibu Guru! | 您 | 大家 | 不客气
-+ g1-21 | 再见: sampai bertemu lagi
-安妮同学，[再见]！ | Sampai jumpa, Ani!
++ g1-21 | 再见: berpamitan | 告别
+大家[再见]！ | Sampai jumpa, semuanya!
 - 再 berarti “lagi” dan 见 berarti “bertemu”. Jadi, 再见 = “bertemu lagi”.
 - Orangnya boleh disebut di depan: 老师再见！
 = (Orang) + 再见！
 ? Kelas sudah selesai dan Anda mau pulang. Apa yang Anda katakan? | 老师，再见！ | 老师，不客气！ | 老师，你好！
 同学们，[再见]！ | Sampai jumpa, teman-teman! | 你好 | 谢谢 | 不客气
++ g1-28 | 谢谢: berterima kasih | 道谢、道歉
+小月老师，[谢谢]您！ | Terima kasih, Guru Xiao Yue!
+- 谢谢 boleh berdiri sendiri, atau diikuti orangnya: 谢谢您, 谢谢老师.
+- Jawabannya 不客气 (sama-sama). Untuk minta maaf, pakai 对不起.
+= 谢谢 + (orang)
+? Ada yang berkata 谢谢 kepada Anda. Apa jawabannya? | 不客气！ | 谢谢！ | 你好！
+[谢谢]大家！ | Terima kasih, semuanya! | 再见 | 你好 | 不客气
 
 @ hsk1-42 | Berkenalan
 ~ 个人信息: 姓名
 ~ 交往: 简单互动行为
 ^ menanyakan nama, berkenalan, dan minta maaf
 > Ani belum mengenal siapa pun di kampus, dan malam ini dia pindah ke rumah Guru Wang.
-+ g1-05 | 什么: apa
-你叫[什么]名字？ | Siapa namamu?
-- Kata tanya ditaruh di tempat jawabannya, jadi urutan kalimatnya tetap: 我叫大文 → 你叫什么？
-= 叫 + 什么名字？
++ g1-28 | 我叫…: siapa, kata kerja, apa | 基本语序
+我[叫]安妮。 | Namaku Ani.
+- Urutan kalimatnya sama dengan bahasa Indonesia: orangnya dulu, lalu kata kerja, lalu yang disebut.
+- Pertanyaannya memakai urutan yang sama. 什么 (apa) ditaruh di tempat jawabannya: 你叫什么？
+= Orang + kata kerja + orang / benda
 ? Mana yang berarti “Siapa nama Anda?” | 您叫什么名字？ | 什么名字您叫？ | 您什么叫名字？
-老师叫[什么]名字？ | Siapa nama guru itu? | 也 | 不 | 很
-+ g1-01 | 是、不是: adalah, bukan
+老师[叫]什么名字？ | Siapa nama guru itu? | 也 | 不 | 很
++ g1-01 | 不: di depan kata kerja | 基本语序
 我[不是]老师。 | Aku bukan guru.
-- 是 berarti “adalah” dan tidak boleh dihilangkan. Untuk “bukan”, pakai 不是.
-- Jawaban pendeknya juga 是 (ya) atau 不是 (bukan).
-= A + 是 / 不是 + B
-? Mana yang berarti “Saya bukan Da Wen”? | 我不是大文。 | 我是大文。 | 我叫大文。
-我[是]安妮。 | Saya Ani. | 很 | 也 | 不
+- 不 berarti “tidak” dan selalu tepat di depan kata kerjanya: 不是 (bukan), 不叫 (tidak bernama).
+- 不 dibaca bú di depan suku kata bernada 4: bú shì.
+= Orang + 不 + kata kerja + …
+? Mana yang berarti “Saya bukan Da Wen”? | 我不是大文。 | 我是不大文。 | 我是大文不。
+我[不]认识大文。 | Aku tidak kenal Da Wen. | 很 | 名字 | 什么
 你[不是]安妮。 | Kamu bukan Ani. | 你好 | 谢谢 | 再见
-+ g1-19 | 也: juga
++ g1-19 | 也: juga | 基本语序
 认识您，我[也]很高兴！ | Saya juga senang berkenalan dengan Anda!
 - 也 selalu ditaruh sebelum kata kerja atau kata sifat, tidak pernah di akhir kalimat seperti “juga”.
 = Subjek + 也 + kata kerja / kata sifat
@@ -59,53 +60,63 @@
 ~ 工作情况: 工作评价
 ^ menanyakan asal seseorang dan memperkenalkan orang dekat
 > Ani mulai mengenal teman sekelasnya, dan Xiao Yue mulai penasaran.
-+ g1-04 | 吗: pertanyaan ya atau tidak
-你是中国人[吗]？ | Kamu orang Tiongkok?
-- Tambahkan 吗 di akhir kalimat untuk bertanya. Urutan kata lainnya tidak berubah.
-- Kalau sudah ada kata tanya, 吗 tidak dipakai: 你是哪国人？
-= Kalimat + 吗？
-? Mana yang berarti “Apakah dia guru?” | 她是老师吗？ | 她是老师。 | 她不是老师。
-你忙[吗]？ | Apakah kamu sibuk? | 也 | 很 | 的
-+ g1-11 | 的: milik siapa
++ g1-01 | 是、不是: adalah, bukan | 是
+我[是]印尼人。 | Aku orang Indonesia.
+- 是 berarti “adalah” dan tidak boleh dihilangkan. Untuk “bukan”, pakai 不是.
+- Jawaban pendeknya juga 是 atau 对 (ya) dan 不是 (bukan).
+= A + 是 / 不是 + B
+? Mana yang berarti “Dia bukan orang Tiongkok”? | 她不是中国人。 | 她是中国人。 | 她是哪国人？
+她[是]我同学。 | Dia teman sekelasku. | 很 | 也 | 不
+我[不是]中国人。 | Aku bukan orang Tiongkok. | 没事 | 不客气 | 也
++ g1-11 | 的: milik siapa | 的
 你是大文[的]女朋友吗？ | Kakak pacarnya Da Wen?
 - Pemiliknya disebut dulu, lalu 的, lalu orang atau bendanya. Urutannya kebalikan dari bahasa Indonesia.
 - Untuk keluarga dan teman dekat, 的 boleh hilang: 我姐姐, 我同学.
 = Pemilik + 的 + orang / benda
 ? Mana yang berarti “nama Guru Wang”? | 王老师的名字 | 名字的王老师 | 名字王老师的
 她是王老师[的]学生。 | Dia murid Guru Wang. | 也 | 很 | 吗
-+ g1-02 | 不太: tidak terlalu
-我很好，[不太]忙。 | Aku baik, tidak terlalu sibuk.
-- Kata sifat langsung mengikuti orangnya, tanpa 是. Biasanya ada 很 di depannya.
-- Urutannya: 很忙 (sibuk), 不太忙 (tidak terlalu sibuk), 不忙 (tidak sibuk).
-= 很 / 不太 / 不 + kata sifat
-? Mana yang berarti “Dia tidak terlalu senang”? | 她不太高兴。 | 她很高兴。 | 她高兴吗？
-我姐姐工作[不太]忙。 | Pekerjaan kakak perempuan saya tidak terlalu sibuk. | 不是 | 不想 | 不叫
++ g1-04 | 吗: pertanyaan ya atau tidak | 吗
+忙[吗]？ | Sibuk?
+- Tambahkan 吗 di akhir kalimat untuk bertanya. Urutan kata lainnya tidak berubah.
+- Kalau sudah ada kata tanya, 吗 tidak dipakai: 你是哪国人？
+= Kalimat + 吗？
+? Mana yang berarti “Apakah dia guru?” | 她是老师吗？ | 她是老师。 | 她不是老师。
+你忙[吗]？ | Apakah kamu sibuk? | 也 | 很 | 的
+% 0
 
 @ hsk1-44 | Keluarga dan umur
 ~ 个人信息: 家庭成员、年龄
 ^ menceritakan anggota keluarga dan menyebut umur
 > Ani sudah beberapa hari tinggal di rumah Guru Wang. Mereka saling bertanya tentang keluarga.
-+ g1-12 | 有、没有: punya, tidak punya
++ g1-12 | 有、没有: punya, tidak punya | 有（1）
 我[没有]姐姐！ | Aku tidak punya kakak perempuan!
 - 有 berarti “punya” atau “ada”. Untuk “tidak punya”, pakai 没有, tidak pernah 不有.
 - Anggota keluarga dihitung dengan 口: 我家有七口人.
 = A + 有 / 没有 + B
 ? Mana yang berarti “Saya tidak punya kakak laki-laki”? | 我没有哥哥。 | 我有哥哥。 | 我不是哥哥。
 我[有]一个妹妹。 | Saya punya seorang adik perempuan. | 叫 | 也 | 很
-+ g1-15 | 几个、两个: angka dan kata satuan
++ g1-15 | 两个孩子: angka dan kata satuan | 量词
 我们家有[两个]孩子！ | Anak di keluarga kami dua!
 - Di antara angka dan orang atau benda harus ada kata satuan. Yang paling umum adalah 个.
-- “Dua” di depan kata satuan memakai 两, bukan 二: 两个孩子.
+- “Dua” di depan kata satuan memakai 两, bukan 二. Anggota keluarga dihitung dengan 口.
 = Angka / 几 + 个 + orang / benda
 ? Mana yang berarti “tiga kakak perempuan”? | 三个姐姐 | 三姐姐 | 三岁姐姐
 王老师有[几个]孩子？ | Guru Wang punya berapa anak? | 几岁 | 几口 | 几
-+ g1-03 | 六岁: menyebut umur
-我六[岁]！ | Aku enam tahun!
-- Umur langsung mengikuti orangnya, tanpa 是.
-- 你几岁？ untuk anak kecil. 你多大？ untuk yang lebih besar.
-= Orang + angka + 岁
-? Mana yang berarti “Adik perempuan saya berumur lima tahun”? | 我妹妹五岁。 | 我妹妹五个。 | 我妹妹五口。
-我哥哥今年二十[岁]。 | Tahun ini kakak saya berumur dua puluh tahun. | 个 | 口 | 人
++ g1-07 | …呢？: kalau yang ini? | 呢（1）
+她[呢]？ | Kalau dia?
+- 呢 menanyakan hal yang sama tentang orang atau benda lain, jadi pertanyaannya tidak perlu diulang.
+= …，orang / benda + 呢？
+? Ada yang bertanya 你忙吗？ Mana jawaban yang menanyakan kembali hal yang sama? | 我不忙，你呢？ | 我不忙，你好！ | 我不忙，谢谢！
+我是老师，您[呢]？ | Saya guru, kalau Anda? | 吗 | 的 | 也
+我有一个儿子，你[呢]？ | Saya punya seorang putra, kalau kamu? | 吗 | 个 | 很
++ g1-29 | 三百零四: menyebut angka | 数字
+[三百零四]！ | Tiga ratus empat!
+- Angka dibaca dari yang besar: 十一 (11), 二十 (20), 三十五 (35), 八千九百 (8.900).
+- Angka nol di tengah dibaca 零: 304 = 三百零四.
+= … 千 … 百 … 十 …
+? Mana yang berarti “tiga ratus empat”? | 三百零四 | 三百四十 | 三十四
+王老师有二百[零]五个学生。 | Guru Wang punya 205 murid. | 十 | 千 | 岁
+我们家有[十二]口人。 | Di keluarga kami ada dua belas orang. | 二十 | 二百 | 十
 
 @ hsk1-45 | Tanggal dan akhir pekan
 ~ 事件信息: 日期
@@ -113,7 +124,7 @@
 ~ 物品信息: 物品特征
 ^ menyebut tanggal dan mengatakan bisa melakukan apa
 > Pekan ini hampir selesai. Tuan Wang punya rencana untuk hari Minggu.
-+ g1-03 | 十月十五号: bulan dulu, baru tanggal
++ g1-03 | 十月十五号: bulan dulu, baru tanggal | 日期、星期
 今天[十月十五号]，星期五。 | Hari ini tanggal 15 Oktober, hari Jumat.
 - Urutannya dari yang besar ke yang kecil: bulan (月), tanggal (号), lalu hari (星期). Di tulisan resmi, 号 sering ditulis 日.
 - Tanggal dan hari boleh langsung mengikuti 今天, tanpa 是.
@@ -121,18 +132,20 @@
 ? Mana yang berarti “5 Oktober”? | 十月五号 | 五月十号 | 五号十月
 今天是九[月]十号。 | Hari ini tanggal 10 September. | 岁 | 个 | 口
 今天星期[五]。 | Hari ini hari Jumat. | 号 | 岁 | 个
-+ g1-17 | 会: bisa karena sudah belajar
++ g1-17 | 会: bisa karena sudah belajar | 会
 我[会]做饺子 | Saya bisa membuat pangsit
 - 会 di depan kata kerja: bisa karena sudah belajar. Untuk “tidak bisa”, pakai 不会.
 = 会 + kata kerja
 ? Mana yang berarti “Saya tidak bisa memasak”? | 我不会做饭。 | 我会做饭。 | 我不喜欢做饭。
 你[会]做面条儿吗？ | Kamu bisa membuat mi? | 真 | 很 | 叫
-+ g1-02 | 真: sungguh
-它[真]好看！ | Bagus sekali!
-- 真 di depan kata sifat berarti “sungguh” dan dipakai untuk memuji.
-= … + 真 + kata sifat
-? Mana yang berarti “Komputernya bagus sekali!” | 电脑真好看！ | 电脑不好看。 | 电脑好看吗？
-你今天[真]好看！ | Hari ini kamu cantik sekali! | 的 | 吗 | 和
++ g1-03 | 今天星期天: tanpa 是 | 名词谓语句
+今天[星期天]，它叫“星期天”！ | Hari ini hari Minggu, jadi namanya “Minggu”!
+- Hari, tanggal, dan umur boleh langsung mengikuti yang diterangkan, tanpa 是: 我六岁.
+- Untuk “bukan”, 是 dipakai lagi: 今天不是星期天.
+= Subjek + hari / tanggal / umur
+? Mana yang berarti “Adik perempuan saya berumur lima tahun”? | 我妹妹五岁。 | 我妹妹五个。 | 我妹妹五口。
+今天[不是]星期五。 | Hari ini bukan hari Jumat. | 没有 | 不会 | 不叫
+我哥哥今年二十[岁]。 | Tahun ini kakak saya berumur dua puluh tahun. | 个 | 口 | 人
 
 @ hsk1-46 | Nomor telepon dan tujuan
 ~ 事件信息: 号码
@@ -140,20 +153,20 @@
 ~ 交通出行: 出行方式
 ^ menyebut nomor telepon dan mengatakan pergi ke mana
 > Hari biasa di Beijing: ada yang mau menelepon, ada yang mau belanja, ada yang rindu masakan rumah.
-+ g1-18 | 想: ingin
++ g1-18 | 想: ingin | 想
 我也[想]买一个。 | Aku juga mau beli satu.
 - 想 di depan kata kerja berarti “ingin, mau”. Untuk “tidak mau”, pakai 不想.
 - Di depan orang, 想 berarti “rindu”: 我很想你.
 = 想 + kata kerja
 ? Mana yang berarti “Saya tidak mau makan nasi”? | 我不想吃米饭。 | 我想吃米饭。 | 我不会做米饭。
 我[想]买一个新手机。 | Saya ingin membeli ponsel baru. | 很 | 是 | 叫
-+ g1-22 | 去…买…: pergi untuk apa
++ g1-22 | 去…买…: pergi untuk apa | 连动句（1）
 我想[去]超市[买]些东西。 | Aku mau ke supermarket membeli beberapa barang.
 - Kata kerja kedua adalah tujuannya. Kata “untuk” tidak perlu diterjemahkan.
 = 去 + tempat + kata kerja
 ? Mana yang berarti “Dia pergi ke supermarket untuk membeli susu”? | 他去超市买牛奶。 | 他买牛奶去超市。 | 他去超市工作。
 我们[去]超市买包子。 | Kami pergi ke supermarket untuk membeli bakpao. | 是 | 有 | 会
-+ g1-05 | 怎么: bagaimana caranya
++ g1-05 | 怎么: bagaimana caranya | 怎么
 我们[怎么]去？ | Kita naik apa ke sana?
 - 怎么 di depan kata kerja menanyakan caranya. Dengan 去, artinya “naik apa”.
 = 怎么 + kata kerja？
@@ -167,7 +180,7 @@
 ~ 交通出行: 问路
 ^ menyebut jam, menceritakan jadwal, dan membuat janji
 > Dari pagi sampai malam, hari Ani penuh kegiatan.
-+ g1-16 | 点、分、半: pukul berapa
++ g1-16 | 点、分、半: pukul berapa | 钟点
 [八点二十_分]。 | Jam delapan lewat dua puluh menit.
 - Angka + 点 berarti “pukul”, 分 berarti “menit”, dan 半 berarti lewat setengah jam: 八点半 = 08.30, “setengah sembilan”.
 - 十点十分 adalah jam, 十分钟 adalah lamanya: sepuluh menit.
@@ -175,14 +188,20 @@
 ? Mana yang berarti “pukul setengah delapan”? | 七点半 | 八点半 | 半八点
 现在九点[半]。 | Sekarang pukul setengah sepuluh. | 岁 | 月 | 个
 我们八[点]上课。 | Kelas kami mulai pukul delapan. | 分 | 岁 | 个
-+ g1-24 | 八点半上班: kapan, lalu apa
++ g1-07 | 还有十分钟呢: kan masih … | 呢（2）
+还有[十分钟]呢！ | Kan masih ada sepuluh menit!
+- 呢 di akhir pernyataan menegaskan suatu kenyataan, mirip “kan” atau “lho”. Sering bersama 还.
+= (还) + … + 呢
+? Mana yang menegaskan bahwa waktunya masih banyak? | 还有二十分钟呢！ | 有二十分钟吗？ | 没有二十分钟。
+我家还有七个包子[呢]！ | Di rumahku kan masih ada tujuh bakpao! | 吗 | 的 | 和
++ g1-24 | 八点半上班: kapan, lalu apa | 状语的位置
 早上八点半[上班]，下午五点半[下班]。 | Masuk jam setengah sembilan pagi, pulang jam setengah enam sore.
 - Waktu disebut sebelum kata kerjanya, tidak pernah di akhir kalimat.
-- 上班, 下班, 上课, dan 下课 sudah lengkap, tidak perlu objek lagi.
-= Orang + waktu + kata kerja
+- Kata seperti 也, 都, dan 不 juga di depan kata kerja. Waktu disebut lebih dulu: 我下午也在家.
+= Orang + waktu + (也 / 都 / 不) + kata kerja
 ? Mana yang berarti “Saya mulai bekerja pukul delapan”? | 我八点上班。 | 我上班八点。 | 我八点下班。
 你几点[下课]？ | Kelasmu selesai pukul berapa? | 上课 | 上班 | 下班
-+ g1-08 | 吧: mengajak
++ g1-08 | 吧: mengajak | 吧（1）
 下课后我们去看电影[吧]！ | Sesudah kelas, ayo kita nonton film!
 - Taruh 吧 di akhir kalimat, dan artinya menjadi “ayo …” atau “sebaiknya …”.
 = Kalimat + 吧
@@ -194,19 +213,19 @@
 ~ 职业: 职业种类
 ^ menceritakan pekerjaan dan mengatakan di mana sesuatu berada
 > Ani bercerita tentang ayahnya, mencari Da Wen, lalu ikut cemas tentang si kucing.
-+ g1-13 | 在学校工作: di mana, lalu apa
++ g1-13 | 在学校工作: di mana, lalu apa | 在…V
 [在]学校工作。 | Bekerja di sekolah.
 - Tempat disebut sebelum kata kerjanya, kebalikan dari bahasa Indonesia.
 = 在 + tempat + kata kerja
 ? Mana yang berarti “Kakak perempuan saya bekerja di toko buku”? | 我姐姐在书店工作。 | 我姐姐工作在书店。 | 我姐姐在工作书店。
 你哥哥[在]医院工作吗？ | Apakah kakakmu bekerja di rumah sakit? | 有 | 是 | 叫
-+ g1-17 | 能: bisa
++ g1-17 | 能: bisa | 能
 你[能]看见我吗？ | Kamu bisa melihatku?
 - 能: bisa karena keadaannya memungkinkan. 会: bisa karena sudah belajar.
 = 能 + kata kerja
 ? Mana yang berarti “Besok saya tidak bisa pergi”? | 我明天不能去。 | 我明天不想去。 | 我明天能去。
 你下午三点[能]到吗？ | Bisakah kamu sampai pukul tiga sore? | 是 | 很 | 叫
-+ g1-13 | 房间里、桌子下: letak sesuatu
++ g1-13 | 房间里、桌子下: letak sesuatu | 方位词
 在我的房间[里]，在桌子[下]。 | Di kamarku, di bawah meja.
 - Kata letak ditaruh di belakang bendanya: 房间里 (di dalam kamar), 桌子下 (di bawah meja), 书店前 (di depan toko buku).
 = 在 + benda / tempat + 里 / 下 / 前 / 外
@@ -218,20 +237,20 @@
 ~ 校园生活: 课后活动
 ^ mengatakan ada apa di mana, dan menceritakan rencana besok
 > Da Wen ingin melihat kamar Ani, lalu punya ajakan yang tidak bisa ditolak.
-+ g1-12 | 有: di … ada …
++ g1-12 | 有: di … ada … | 存现句（1）
 桌子上[有]电脑和三本书。 | Di atas meja ada komputer dan tiga buku.
 - Sebut tempatnya dulu, lalu 有, lalu bendanya. Di depan tempatnya tidak perlu kata “di”.
 - Untuk menanyakan benda yang terlihat, pakai 是: 椅子上是什么？
 = Tempat + 有 + benda
 ? Mana yang berarti “Di atas kursi ada buku”? | 椅子上有书。 | 椅子有上书。 | 上椅子有书。
 房间里[有]一个电视。 | Di dalam kamar ada sebuah televisi. | 在 | 会 | 叫
-+ g1-15 | 第: urutan ke berapa
++ g1-15 | 第: urutan ke berapa | 第
 今天[第_一个]唱歌。 | Hari ini dia yang pertama menyanyi.
 - 第 + angka menyatakan urutan: 第一 (pertama), 第二 (kedua), 第三 (ketiga).
 = 第 + angka + kata satuan
 ? Mana yang berarti “pelajaran kedua”? | 第二课 | 课第二 | 两个课
 谁是[第一]个？ | Siapa yang pertama? | 多少 | 几 | 一
-+ g1-13 | 上午在学校: waktu, tempat, lalu kegiatan
++ g1-13 | 上午在学校: waktu, tempat, lalu kegiatan | 时间+处所
 [上午]我[在]学校学习 | Pagi aku belajar di sekolah
 - Urutannya: kapan, di mana, baru apa. Waktu boleh juga ditaruh paling depan.
 - 学习 tidak pernah disebut sebelum tempatnya: 在学校学习, bukan 学习在学校.
@@ -243,21 +262,22 @@
 ~ 购物: 商品价格、商品选购
 ^ menanyakan harga, membandingkan, dan memilih barang
 > Ada tiga barang yang dicari: apel, gelas, dan baju.
-+ g1-15 | 十块钱: menyebut harga
++ g1-15 | 十块钱: menyebut harga | 钱数
 十[块]钱四个。 | Sepuluh yuan empat buah.
 - Harga = angka + 块钱. Kata 钱 boleh dihilangkan. Di label harga ditulis 元.
 - Untuk bertanya: 多少钱？
 = Angka + 块 (钱)
 ? Mana yang berarti “Berapa harga apelnya?” | 苹果多少钱？ | 苹果有几个？ | 多少苹果钱？
 这件衣服五十[块]钱。 | Baju ini lima puluh yuan. | 个 | 岁 | 点
-+ g1-14 | 这边、那儿: di sini, di sana
-[这边]的杯子真漂亮！ | Gelas di sebelah sini cantik sekali!
-- 这 (ini) untuk yang dekat, 那 (itu) untuk yang jauh.
-- Tempatnya 这儿 atau 这边 dan 那儿 atau 那边. Kalau lebih dari satu: 这些, 那些.
-= 这 / 那 + 儿 / 边 / 些
-? Mana yang berarti “Itu guru saya”? | 那是我老师。 | 这是我老师。 | 他是我老师。
-[那些]是谁的书？ | Semua itu buku siapa? | 这些 | 那儿 | 什么
-+ g1-05 | 怎么样: bagaimana
++ g1-02 | 真漂亮: kata sifat tanpa 是 | 形容词谓语句
+这边的杯子[真]漂亮！ | Gelas di sebelah sini cantik sekali!
+- Kata sifat langsung mengikuti bendanya, tanpa 是. Biasanya ada 很 atau 真 di depannya.
+- 很 di sini hanya pelengkap, dan 真 untuk memuji. Kebalikannya memakai 不: 不贵.
+= Benda + 很 / 真 / 不 + kata sifat
+? Mana yang berarti “Baju ini mahal”? | 这件衣服很贵。 | 这件衣服是贵。 | 这件贵衣服。
+这些杯子不[贵]。 | Gelas-gelas ini tidak mahal. | 多少 | 块 | 是
+你的手机[真]好看！ | Ponselmu bagus sekali! | 的 | 吗 | 是
++ g1-05 | 怎么样: bagaimana | 怎么样
 我穿这件[怎么样]？ | Bagaimana kalau aku pakai yang ini?
 - 怎么样 di akhir kalimat menanyakan pendapat atau keadaan.
 = … + 怎么样？
@@ -269,19 +289,19 @@
 ~ 个人信息: 习惯
 ^ mengatakan sedang melakukan apa dan mau melakukan apa
 > Sesuatu hilang, Xiao Yue banyak bertanya, dan seseorang terlambat bangun.
-+ g1-07 | 在、正在: sedang
++ g1-07 | 在、正在: sedang | 在/正在
 我[在]找车。 | Saya sedang mencari mobil.
 - 在 atau 正在 di depan kata kerja berarti “sedang”. Di akhir kalimat boleh ditambah 呢: 他在看书呢.
 = 在 / 正在 + kata kerja (+ 呢)
 ? Mana yang berarti “Dia sedang membaca buku”? | 他在看书。 | 他想看书。 | 他不看书。
 小月[正在]睡觉。 | Xiao Yue sedang tidur. | 有 | 是 | 很
-+ g1-06 | 有没有: ya atau tidak?
++ g1-06 | 有没有: ya atau tidak? | 正反问
 你[有没有]弟弟？ | Kakak punya adik laki-laki tidak?
 - Ucapkan kata kerja atau kata sifat dalam bentuk positif, lalu negatif: 有没有, 去不去, 忙不忙. 吗 tidak dipakai lagi.
 = A + 不 + A？ / 有没有？
 ? Mana yang berarti “Kamu pergi atau tidak?” | 你去不去？ | 你不去。 | 你去吗不？
 % 0 1
-+ g1-18 | 要: mau, akan
++ g1-18 | 要: mau, akan | 要
 我们今天[要]去看电影！ | Hari ini kita kan mau nonton film!
 - 要 di depan kata kerja berarti “mau” atau “akan”, lebih pasti daripada 想 (ingin).
 - Untuk “tidak mau”, pakai 不想.
@@ -294,20 +314,20 @@
 ~ 医疗健康: 生病、看病
 ^ bercerita tentang cuaca dan mengatakan apa yang sakit
 > Salju pertama bagi Ani! Sayangnya, besoknya dia tidak bisa bangun.
-+ g1-27 | 下雪了: tanpa subjek
++ g1-27 | 下雪了: tanpa subjek | 非主谓句
 你来看！[下雪]了！ | Sini lihat! Turun salju!
 - Untuk cuaca tidak perlu subjek: 下雨, 下雪. 了 menandakan keadaannya baru berubah.
 - 不 … 了 berarti “sudah tidak … lagi”: 不下雨了.
 = 下雨 / 下雪 + 了
 ? Mana yang berarti “Sudah tidak hujan lagi”? | 不下雨了。 | 下雨了。 | 在下雨。
 你看，[下雨]了！ | Lihat, hujan! | 下课 | 下班 | 起床
-+ g1-02 | 太…了: terlalu
++ g1-02 | 太…了: terlalu | 太…了
 外边雪[太]大[了] | Di luar saljunya terlalu lebat
 - 太 … 了 berarti “terlalu …”, atau “… sekali” bila memuji: 太好了！
 = 太 + kata sifat + 了
 ? Mana yang berarti “Terlalu kecil!” | 太小了！ | 真小！ | 小吗？
 今天[太]热[了]！ | Hari ini terlalu panas! | 不…了 | 不…吗 | 不…不
-+ g1-10 | …了: sekarang sudah berubah
++ g1-10 | …了: sekarang sudah berubah | 了（1）
 你生病[了]！ | Kamu sakit!
 - 了 di akhir kalimat menandakan keadaannya sekarang sudah berubah: tadinya sehat, sekarang sakit.
 - Untuk jam juga: 八点了, “sudah pukul delapan”.
@@ -320,20 +340,20 @@
 ~ 饮食文化: 中餐、传统饮品
 ^ meminta izin, meminta tolong, dan menawarkan makanan
 > Tempat duduk di kantin, ponsel yang bermasalah, dan roti yang terlalu besar.
-+ g1-17 | 可以: boleh
++ g1-17 | 可以: boleh | 可以
 这儿[可以]坐吗？ | Boleh duduk di sini?
 - 可以 di depan kata kerja berarti “boleh”. Jawabannya 可以 atau 不可以.
 - 能 juga bisa berarti “boleh”: 小朋友不能喝茶.
 = 可以 + kata kerja
 ? Mana yang berarti “Bolehkah saya lihat?” | 我可以看吗？ | 我可以看。 | 我不可以看。
 这儿[可以]打电话。 | Di sini boleh menelepon. | 认识 | 觉得 | 喜欢
-+ g1-25 | 一下: sebentar
++ g1-25 | 一下: sebentar | V一下
 您能看[一下]吗？ | bisa tolong dilihat sebentar?
 - 一下 di belakang kata kerja membuat permintaan terasa ringan dan sopan.
 = Kata kerja + 一下
 ? Mana yang berarti “Saya ingin istirahat sebentar”? | 我想休息一下。 | 我想一下休息。 | 我不想休息。
 我去问[一下]老师。 | Saya tanya Guru dulu sebentar. | 一半 | 有点儿 | 第一
-+ g1-23 | 给: memberi siapa apa
++ g1-23 | 给: memberi siapa apa | 双宾语句（1）
 [给]你牛奶。 | Ini susumu.
 - 给 diikuti orangnya dulu, baru bendanya, tanpa kata “kepada”.
 - Untuk meminta dengan sopan, taruh 请 di depannya: 请给我水.
@@ -346,47 +366,48 @@
 ~ 校园生活: 学校情况
 ^ menceritakan apa yang sudah dilakukan dan bercerita tentang sekolah
 > Buku catatan yang penuh, tamu di kampus, dan suara di depan pintu.
-+ g1-09 | 了: sudah dilakukan
++ g1-09 | 了: sudah dilakukan | 了（2）
 昨天我写[了]一百个字。 | Kemarin aku menulis seratus huruf.
 - 了 tepat di belakang kata kerja berarti tindakannya sudah terjadi.
 - Untuk yang tidak terjadi, pakai 没有 atau 没, tanpa 了: 我没有写.
 = Kata kerja + 了 + jumlah + benda
 ? Mana yang berarti “Kemarin saya tidak pergi”? | 我昨天没有去。 | 我昨天去了。 | 我明天不去。
 她吃[了]两个苹果。 | Dia sudah makan dua apel. | 吗 | 呢 | 吧
-+ g1-19 | 都: semuanya
++ g1-19 | 都: semuanya | 都
 她们[都]是中学生。 | mereka semua murid sekolah menengah.
 - 都 berarti “semua”. Orang atau bendanya disebut dulu, lalu 都, lalu kata kerjanya.
 = Orang / benda + 都 + kata kerja / kata sifat
 ? Mana yang berarti “Kami semua mahasiswa”? | 我们都是大学生。 | 都我们是大学生。 | 我们是都大学生。
 同学们[都]很高兴。 | Semua teman sekelas senang. | 哪些 | 不要 | 有的
-+ g1-08 | 不要: jangan
-[不要]说话，你听！ | jangan bicara, dengar!
-- 不要 di depan kata kerja berarti “jangan”. Dengan 请 terdengar lebih halus: 请不要说话.
-= (请) 不要 + kata kerja
-? Mana yang berarti “Jangan tidur di sini”? | 不要在这儿睡觉。 | 他不在这儿睡觉。 | 我不想睡觉。
-上课的时候，[不要]打电话！ | Waktu pelajaran, jangan menelepon! | 没有 | 不是 | 不太
++ g1-24 | 睡觉: kata kerja yang bisa dipisah | 离合词（1）
+它可以在我的房间里[睡觉]吗？ | Boleh dia tidur di kamarku?
+- 睡觉 sudah terdiri dari kata kerja (睡) dan bendanya (觉), jadi tidak bisa diberi objek lagi. 说话, 上课, dan 上班 juga begitu.
+- Kata lain bisa masuk ke tengahnya: 上了一天的课 (mengikuti pelajaran seharian).
+= Kata kerja + (了 / lamanya / …) + benda
+? Mana yang berarti “berbicara dengan teman”? | 和朋友说话 | 说话朋友 | 说话和朋友
+% 0
+小月，不要[说话]了！ | Xiao Yue, jangan bicara lagi! | 起床 | 下班 | 生病
 
 @ hsk1-55 | Bepergian dan tahun baru
 ~ 交通出行: 出行安排、出行方式
 ^ merencanakan perjalanan dan bercerita tentang tahun lalu
 > Liburan tahun baru: kakak Xiao Yue pulang, dan Ani mengingat setahun yang lalu.
-+ g1-22 | 开车去机场: naik apa, ke mana
-我们[开车]去机场 | Kita naik mobil ke bandara
-- Cara pergi disebut dulu, baru tujuannya.
-- 开车 berarti mengemudikan mobil sendiri. Untuk kendaraan lain, pakai 坐: 坐飞机, 坐火车.
-= 坐 + kendaraan / 开车 + 去 / 来 / 回 + tempat
-? Mana yang berarti “Saya naik kereta ke Beijing”? | 我坐火车去北京。 | 我坐飞机去北京。 | 我去北京坐火车。
-我们[坐]出租车去机场。 | Kami naik taksi ke bandara. | 来 | 在 | 看
-+ g1-20 | 对: kepada
-你[对]小月非常好。 | kamu baik sekali kepada Xiao Yue.
-- 对 + orang + 很好 berarti “baik kepada …”.
-- 和 berarti “dan” atau “bersama”: 我和小月去书店.
-= A + 对 + B + kata sifat
-? Mana yang berarti “Dokter itu baik kepada saya”? | 医生对我很好。 | 我对医生很好。 | 医生和我很好。
++ g1-19 | 还: dan juga | …，还/也…
+我们早一点儿去，[还]要买一些水果。 | Kita berangkat lebih awal, mau membeli buah juga.
+- 还 di bagian kedua kalimat menambahkan satu hal lagi tentang orang yang sama. Subjeknya tidak perlu diulang.
+= Subjek + …，还 + …
+? Mana yang menyebut dua hal? | 我会唱歌，还会做饭。 | 我不会唱歌。 | 我还在做饭。
 % 2
-+ g1-19 | 还: selain itu juga
++ g1-19 | 也: orang lain juga | …，还/也…
+小月对我[也]很好。 | Xiao Yue juga baik sekali kepadaku.
+- 也 di bagian kedua berarti hal yang sama berlaku untuk orang atau benda lain.
+= A + …，B + 也 + …
+? Mana yang berarti “Dia dokter, saya juga dokter”? | 他是医生，我也是医生。 | 他是医生，也我是医生。 | 他是医生，我是也医生。
+% 0
++ g1-19 | 会说…，还会写…: dua hal sekaligus | …，还/也…
 你现在会说汉语，[还]会写汉字！ | Sekarang kamu bisa berbahasa Mandarin, bisa menulis hanzi juga!
-- 还 menambahkan satu hal lagi tentang orang yang sama. Untuk orang lain, pakai 也.
-= …，还 + kata kerja
-? Mana yang berarti “Saya mau makan telur, juga mau minum susu”? | 我要吃鸡蛋，还要喝牛奶。 | 我要吃鸡蛋，不要喝牛奶。 | 你要吃鸡蛋，我要喝牛奶。
-% 2
+- Kata kerja atau kata bantunya diulang sesudah 还 atau 也: 我爱印尼，也爱北京.
+= Subjek + 会 / 有 / 爱 + A，还 / 也 + 会 / 有 / 爱 + B
+? Mana yang menyebut dua hal yang bisa dilakukan? | 他会开车，也会做饭。 | 他会开车，我不会。 | 他会开车吗？
+我有一个哥哥，[还]有两个妹妹。 | Saya punya seorang kakak laki-laki, dan juga dua adik perempuan. | 都 | 不 | 和
+

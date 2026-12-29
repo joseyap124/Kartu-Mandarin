@@ -25,6 +25,18 @@ test('id unik, judul, pola, penjelasan, dan minimal dua contoh', () => {
   }
 });
 
+test('urutan pola: menurut bab yang memakainya, yang di luar bab paling akhir', () => {
+  const uses = (id) => { const n = {}; return lessons.flatMap((c) => { n[c.lv] = (n[c.lv] || 0) + 1; return c.g.some((x) => x.p === id) ? [[c.id, n[c.lv]]] : []; }); };
+  for (const lv of levels) {
+    const own = g.pts.filter((p) => p.lv === lv).map((p) => {
+      assert.deepEqual(p.b, uses(p.id), `${p.id}: jalankan scripts/grammar.py`);
+      return p.b.find(([ch]) => ch.startsWith(`hsk${lv}-`))?.[1] ?? Infinity;
+    });
+    assert.deepEqual(own, [...own].sort((a, b) => (a === b ? 0 : a - b)), `HSK ${lv}`);
+  }
+  assert.deepEqual(g.pts.map((p) => p.lv), g.pts.map((p) => p.lv).sort());
+});
+
 test('contoh: kata membentuk kalimat, kata kunci ada, jawaban = kata kunci', () => {
   for (const p of g.pts) {
     for (const ex of p.ex) {
