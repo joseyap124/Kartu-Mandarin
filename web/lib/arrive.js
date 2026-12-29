@@ -20,6 +20,7 @@ const MOVES = {
     seq('.i1', [[0, 'rotate(0deg)', OUT], [150, 'rotate(-13deg) translate(-1.5px, 0)', SOFT], [330, 'rotate(3deg)', SOFT], [430, 'rotate(0deg)']]);
     seq('.i2', [[0, px(0), OUT], [150, 'translate(1.8px, -1.5px) rotate(7deg)', SOFT], [330, 'translate(-.5px, .5px) rotate(-2deg)', SOFT], [430, 'translate(0, 0) rotate(0deg)']]);
   },
+  path(seq) { seq('.i1', [[0, px(0), OUT], [140, px(0, -3), IN], [280, px(0), SOFT], [340, px(0, .8), SOFT], [400, px(0)]]); seq('.i2', [[90, px(0), OUT], [230, px(0, -3), IN], [370, px(0)]]); write(seq, ['.i3'], 0, 60); },
   plus(seq) { seq('.i1', [[0, 'rotate(0deg) scale(1)', SOFT], [90, 'rotate(-14deg) scale(.86)', 'cubic-bezier(.3, 1.6, .5, 1)'], [430, 'rotate(90deg) scale(1)']]); },
   read(seq) { seq('.i1, .i2', [[0, 'scaleX(1)', SOFT], [120, 'scaleX(.22)', OUT], [310, 'scaleX(1.12)', SOFT], [420, 'scaleX(1)']]); },
   test(seq) { write(seq, ['.i1', '.i2', '.i3']); },
@@ -113,6 +114,15 @@ const ARRIVE = {
     });
     lead.forEach((svg) => t.list.push(...iconMoves(svg, 170)));
     fill(t, filled, 200);
+  },
+  /** Belajar: the chapters pop up along the way, from the one in the middle of the screen outwards, and the card to go on with rises. */
+  bab: (t, see) => {
+    const discs = see('.stop > .disc'); const plates = see('.stop > .plate'); const card = see('.goon > a'); const pills = see('.mtop > .pill');
+    const mid = (discs.length - 1) / 2;
+    discs.forEach((el, k) => t.seq(el, [[0, 'scale(.6)', 'cubic-bezier(.3, 1.5, .5, 1)'], [380, 'scale(1)']], { at: Math.abs(k - mid) * 60 }));
+    plates.forEach((el, k) => t.seq(el, [[0, 'translateY(-14px)', SPRING], [320, 'translateY(0px)']], { at: 50 + Math.abs(k - mid) * 60 }));
+    from(t, card, 'translate(0px, 40px) scale(1) rotate(0deg)', { ms: 380 });
+    from(t, pills, 'translate(0px, -18px) scale(1) rotate(0deg)', { each: 40, ms: 300 });
   },
   /** Latihan: the exercises pop up in a wave from the top left, each with its icon. */
   latihan: (t, see) => {

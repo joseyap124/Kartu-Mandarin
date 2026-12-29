@@ -1,0 +1,217 @@
+# Gambar untuk Belajar per bab, dibaca scripts/gambar.py.
+# [kata]  hanzi nama-gambar: hanya benda, orang, dan perasaan yang gambarnya langsung dikenali. Kata lain memakai artinya.
+# [bab]   nomor bab, gambarnya di peta | tempat tiap teks (HSK 5–6: tempat ceritanya). Nama tempat: web/lib/places.js.
+# Nama gambar dari Fluent Emoji (Microsoft, MIT); bakpao, susu, dan buah digambar sendiri di scripts/gambar.py.
+
+[kata]
+老师 teacher, 学生 student, 再见 waving-hand, 谢谢 folded-hands, 家 house, 孩子 child, 做饭 cooking, 菜 shallow-pan-of-food, 饺子 dumpling
+面条儿 steaming-bowl, 电脑 laptop, 电话 telephone, 手机 mobile-phone, 超市 convenience-store, 东西 package, 牛奶 susu, 包子 bakpao, 好吃 face-savoring-food
+吃 fork-and-knife-with-plate, 米饭 cooked-rice, 出租车 taxi, 电影 clapper-board, 电影院 cinema, 医院 hospital, 看 eyes, 学校 school, 猫 cat, 医生 health-worker
+书 blue-book, 椅子 chair, 电视 television, 唱 microphone, 歌 musical-notes, 狗 dog, 水果 buah, 苹果 red-apple, 钱 money-bag, 杯子 tumbler-glass, 衣服 t-shirt
+商店 shopping-bags, 车 automobile, 饭店 fork-and-knife, 睡觉 sleeping-face, 雪 snowflake, 热 hot-face, 下雨 cloud-with-rain, 冷 cold-face, 公司 office-building
+生病 face-with-thermometer, 喝 cup-with-straw, 水 droplet, 鸡蛋 egg, 打电话 telephone-receiver, 面包 bread, 茶 teapot, 写 writing-hand, 火车 train, 听 ear
+说话 speaking-head, 飞机 airplane, 时间 hourglass-not-done, 爱 red-heart, 天气 sun-behind-cloud, 问题 red-question-mark, 高兴 grinning-face-with-big-eyes
+喜欢 smiling-face-with-heart-eyes, 找 magnifying-glass-tilted-left, 儿子 boy, 女儿 girl
+公交车 bus, 车站 bus-stop, 票 ticket, 手 raised-hand, 累 weary-face, 裤子 jeans, 书包 backpack, 红色 red-circle, 黑色 black-circle, 绿色 green-circle, 白色 white-circle
+绿茶 teacup-without-handle, 爷爷 old-man, 奶奶 old-woman, 酒店 hotel, 走 footprints, 奶茶 bubble-tea, 生日 birthday-cake, 鱼 fish, 肉 cut-of-meat, 画 framed-picture
+床 bed, 门 door, 篮球 basketball, 足球 soccer-ball, 跑步 running-shoe, 游泳 person-swimming, 手表 watch, 花 tulip, 咖啡 hot-beverage, 男孩儿 boy, 女孩儿 girl
+本子 notebook, 笔 pen, 笑 grinning-squinting-face, 疼 face-with-head-bandage, 药 pill, 地铁 metro, 晴 sun, 上网 globe-with-meridians, 洗手间 restroom, 跳舞 woman-dancing
+眼睛 eye, 门票 admission-tickets, 鸟 bird, 机场 airplane-departure, 路 motorway, 过年 firecracker
+照片 framed-picture, 上衣 womans-clothes, 行李 luggage, 饮料 beverage-box, 鸡 rooster, 勺子 spoon, 筷子 chopsticks, 碗 bowl-with-spoon, 冰激凌 soft-ice-cream, 蛋糕 shortcake
+外卖 takeout-box, 糖 candy, 房子 house-with-garden, 灯 light-bulb, 银行 bank, 信用卡 credit-card, 银行卡 credit-card, 纸 page-facing-up, 打扫 broom, 羊 ewe, 马 horse, 牛 cow
+月亮 crescent-moon, 相机 camera, 海 water-wave, 山 mountain, 音乐 musical-notes, 大衣 coat, 太阳 sun, 鞋 mans-shoe, 树 deciduous-tree, 电 high-voltage, 邮件 e-mail, 信 envelope
+难过 pensive-face, 高铁 high-speed-train, 耳机 headphone, 沙发 couch-and-lamp, 汽车 automobile, 电梯 elevator, 红绿灯 vertical-traffic-light, 西瓜 watermelon, 香蕉 banana
+裙子 dress, 短裤 shorts, 冰 ice, 自行车 bicycle, 结婚 person-with-veil, 体育馆 stadium, 羽毛球 badminton, 腿 leg, 牙刷 toothbrush, 牙 tooth, 耳朵 ear, 洗澡 shower, 感冒 sneezing-face
+发烧 face-with-thermometer, 比赛 chequered-flag, 世界 globe-showing-asia-australia, 网球 tennis, 啤酒 beer-mug, 铅笔 pencil, 数学 abacus, 城市 cityscape, 笔记本 spiral-notepad
+邮箱 closed-mailbox-with-raised-flag, 伞 umbrella, 船 sailboat, 风 wind-face, 春天 cherry-blossom, 夏天 beach-with-umbrella, 秋天 maple-leaf, 冬天 snowman, 开花 blossom
+礼物 wrapped-gift, 酒 bottle-with-popping-cork, 画家 artist, 地图 world-map, 图书馆 books, 表演 performing-arts, 报纸 newspaper, 游戏 video-game, 老人 older-person
+大熊猫 panda, 脚 foot, 嘴 mouth, 动物 paw-prints, 哭 loudly-crying-face, 生气 angry-face, 害怕 fearful-face
+毕业 graduation-cap, 证件 identification-card, 研究 microscope, 钥匙 key, 窗户 window, 桶 bucket, 日记 notebook-with-decorative-cover, 快递 delivery-truck, 警察 police-officer
+现金 yen-banknote, 桥 bridge-at-night, 力气 flexed-biceps, 电动车 motor-scooter, 停车 p-button, 鲜花 bouquet, 辣 hot-pepper, 葡萄酒 wine-glass, 汤 pot-of-food, 着火 fire
+盐 salt, 干杯 clinking-beer-mugs, 午餐 bento-box, 汗 downcast-face-with-sweat, 打针 syringe, 血 drop-of-blood, 体温 thermometer, 烟 cigarette, 困 yawning-face, 工厂 factory
+工人 construction-worker, 文件 page-with-curl, 帽子 billed-cap, 背包 backpack, 云 cloud, 巧克力 chocolate-bar, 爱情 two-hearts, 垃圾 wastebasket, 地球 globe-showing-asia-australia
+环保 recycling-symbol, 植物 potted-plant, 星星 star, 温度 thermometer, 日期 tear-off-calendar, 钢琴 musical-keyboard, 播放 play-button, 鼻子 nose, 胳膊 flexed-biceps
+老虎 tiger, 叶子 fallen-leaf, 葡萄 grapes, 熊 bear, 西红柿 tomato, 月饼 moon-cake, 皮鞋 mans-shoe, 袜子 socks, 广播 radio, 镜子 mirror, 错误 cross-mark, 果汁 beverage-box
+饼干 cookie, 乒乓球 ping-pong, 受伤 adhesive-bandage, 排球 volleyball, 火 fire, 打印机 printer, 眼镜 glasses, 互联网 globe-with-meridians, 厨师 cook
+电视剧 television, 歌手 singer, 奖 trophy, 大巴 oncoming-bus, 刀 kitchen-knife, 夜 night-with-stars, 森林 evergreen-tree, 红包 red-envelope, 杂志 newspaper
+科学 atom-symbol, 讨论 speech-balloon, 登机 airplane-departure
+眼泪 crying-face, 拥抱 hugging-face, 鼓掌 clapping-hands, 救护车 ambulance, 药物 pill, 蔬菜 leafy-green, 牙齿 tooth, 土豆 potato, 黄瓜 cucumber, 橙子 tangerine
+橘子 tangerine, 梨 pear, 桃 peach, 火锅 pot-of-food, 玉米 ear-of-corn, 雪糕 ice-cream, 盒饭 bento-box, 领带 necktie, 铃 bell, 剪刀 scissors, 尺子 straight-ruler, 牛仔裤 jeans
+木头 wood, 闹钟 alarm-clock, 电池 battery, 包裹 package, 书架 books, 番茄 tomato, 拖鞋 thong-sandal, 锁 locked, 气球 balloon, 扇子 folding-hand-fan, 围巾 scarf, 手套 gloves
+信封 envelope, 玩具 teddy-bear, 日历 spiral-calendar, 玫瑰 rose, 博物馆 classical-building, 石头 rock, 便利店 convenience-store, 邮局 post-office, 酒吧 cocktail-glass
+汽油 fuel-pump, 毛笔 paintbrush, 化学 test-tube, 试卷 memo, 证书 scroll, 签字 writing-hand, 沙漠 desert, 雾 fog, 鸭子 duck, 猪 pig, 兔子 rabbit, 农业 tractor
+暴雨 cloud-with-lightning-and-rain, 洞 hole, 虫子 bug, 大象 elephant, 猴子 monkey, 蝴蝶 butterfly, 翅膀 wing, 种子 seedling, 失恋 broken-heart, 分手 broken-heart, 幸运 four-leaf-clover
+冠军 trophy, 鼓 drum, 拍摄 movie-camera, 龙 dragon, 蛇 snake, 武术 martial-arts-uniform, 摄影 camera-with-flash, 充电 electric-plug, 键盘 keyboard, 机器人 robot, 录音 studio-microphone
+计算机 desktop-computer, 鼠标 computer-mouse, 法院 balance-scale, 报警 police-car-light, 烧烤 meat-on-bone, 飞行员 pilot, 农民 farmer, 握手 handshake
+公主 princess, 戒指 ring, 轮椅 manual-wheelchair, 肺 lungs, 骨头 bone, 病毒 microbe, 脑子 brain, 舌头 tongue, 脚印 footprints, 钓鱼 fishing-pole, 心脏 anatomical-heart, 基因 dna
+针 sewing-needle, 花生 peanuts, 糖果 candy, 罐 jar, 话筒 microphone, 化妆 lipstick, 背心 running-shirt, 砖 brick, 浴室 bathtub, 货车 articulated-lorry
+轮子 wheel, 珠宝 gem-stone, 尺 straight-ruler, 工地 building-construction, 村庄 houses, 都市 cityscape-at-dusk, 客车 bus, 轨道 railway-track, 摩托车 motorcycle
+轮船 ship, 桥梁 bridge-at-night, 蜜蜂 honeybee, 钢笔 fountain-pen, 股票 chart-increasing, 亏损 chart-decreasing, 发票 receipt, 彩虹 rainbow, 岛 desert-island, 月球 full-moon
+蚂蚁 ant, 山峰 snow-capped-mountain, 闪电 high-voltage, 石油 oil-drum, 木材 wood, 水稻 sheaf-of-rice, 狮子 lion, 狼 wolf, 鲨鱼 shark, 老鼠 mouse, 台风 cyclone, 辣椒 hot-pepper
+乌龟 turtle, 太空 ringed-planet, 夏令营 camping, 灯笼 red-paper-lantern, 棒球 baseball, 滑冰 ice-skate, 滑雪 skis, 金牌 1st-place-medal, 银牌 2nd-place-medal, 铜牌 3rd-place-medal
+台球 pool-8-ball, 乐器 violin, 剑 crossed-swords, 箭 bow-and-arrow, 士兵 military-helmet, 消防 fire-engine, 法官 judge, 和平 dove, 投票 ballot-box-with-ballot
+警告 warning, 爆炸 collision, 天文 telescope, 麦克风 studio-microphone, 传真 fax-machine, 附件 linked-paperclips, 链接 link, 仪器 microscope
+
+[bab]
+1-41 waving-hand | gerbang kelas rumah
+1-42 handshake | kelas kampus rumah@malam
+1-43 globe-showing-asia-australia | kelas rumah kamar@malam+telepon
+1-44 house | makan rumah rumah
+1-45 tear-off-calendar | kampus dapur kamar
+1-46 telephone | kampus rumah kampus
+1-47 alarm-clock | gerbang makan kamar+telepon
+1-48 round-pushpin | bioskop jalan+telepon rumah
+1-49 microphone | kamar+telepon panggung kamar+telepon
+1-50 shopping-bags | kios toko-gelas toko-baju
+1-51 automobile | jalan@malam rumah kamar+telepon
+1-52 snowman | kamar@salju rumah@malam kamar
+1-53 raised-hand | kantin toko-ponsel makan
+1-54 memo | perpustakaan gerbang rumah@malam
+1-55 airplane | rumah rumah kamar@malam+telepon
+2-21 smiling-face-with-smiling-eyes | kelas kamar kafe kampus
+2-22 bus | jalan halte@malam kampus jalan
+2-23 broom | rumah@malam rumah@hujan makan@malam dapur
+2-24 womans-clothes | jalan toko-baju toko-tas kafe
+2-25 old-woman | hutong rumah kamar toko-baju
+2-26 birthday-cake | makan pesta@malam pesta@malam rumah@malam
+2-27 soccer-ball | lapangan taman rumah kolam
+2-28 watch | perpustakaan jalan rumah kota
+2-29 bubble-tea | jalan jalan+telepon jalan rumah
+2-30 pencil | rumah perpustakaan kampus kamar@malam
+2-31 pill | kamar toko-obat kamar+telepon kamar@malam
+2-32 snowflake | jalan@salju+telepon jalan@salju jalan@salju+telepon jalan@salju
+2-33 books | kelas kolam perpustakaan rumah
+2-34 firecracker | rumah pesta@malam dapur pesta@malam
+2-35 luggage | kamar kamar@malam bus gunung
+3-31 airplane-arrival | kampus bandara bandara bandara@malam
+3-32 chopsticks | restoran restoran restoran restoran
+3-33 house-with-garden | rumah kamar rumah kamar@malam
+3-34 horse | bandara padang padang padang@malam
+3-35 mountain | rumah@malam gunung gunung gunung
+3-36 high-speed-train | rumah jalan stasiun stasiun
+3-37 dress | toko-baju kios jalan kamar
+3-38 hospital | rumah rumahsakit rumahsakit rumahsakit
+3-39 badminton | kampus gor gor gor
+3-40 abacus | rumah kelas rumah rumah
+3-41 briefcase | kantor kantor kantor kantor
+3-42 umbrella | kamar@malam taman@hujan taman jalan
+3-43 houses | jalan makan@malam rumah@malam jalan@malam
+3-44 open-book | perpustakaan kampus perpustakaan panggung
+3-45 world-map | jalan sungai taman sungai@malam
+3-46 panda | jalan panda panda rumah
+3-47 artist-palette | kantor kamar@malam jalan museum
+3-48 moon-cake | rumah+telepon dapur makan@malam taman@malam
+4-31 graduation-cap | gerbang kampus museum kamar@malam
+4-32 key | kafe hutong kamar kamar@malam
+4-33 mobile-phone | toko-ponsel kafe jalan kios
+4-34 motor-scooter | jalan jalan kios jalan@malam
+4-35 clinking-beer-mugs | kantor dapur restoran@malam restoran@malam
+4-36 syringe | taman+telepon rumahsakit rumahsakit rumahsakit
+4-37 clipboard | kantor kantor kantor kantor@malam
+4-38 camping | kantor@malam+telepon kantor hutong gunung
+4-39 two-hearts | stasiun kantin kafe jalan@malam
+4-40 recycling-symbol | kamar+telepon hutong rumah sungai
+4-41 musical-keyboard | perpustakaan rumah kelas rumah
+4-42 teddy-bear | rumah@malam rumah@malam kantor kios
+4-43 tiger | taman toko-makanan jalan@malam jalan@salju
+4-44 label | toko-sepatu kantor kantor kafe
+4-45 necktie | kamar+telepon kantor kamar kantor
+4-46 high-speed-train | bandara+telepon stasiun kereta kereta
+4-47 volleyball | taman gor gor jalan
+4-48 robot | museum kamar@malam+telepon rumah kamar@malam
+4-49 performing-arts | kantor rumah toko-buku panggung
+4-50 airplane | kamar@malam jalan kota perpustakaan
+5-01 handshake | restoran
+5-02 house | hutong
+5-03 person-with-veil | pesta
+5-04 ambulance | rumahsakit@malam
+5-05 herb | toko-obat
+5-06 pot-of-food | makan@malam
+5-07 key | kamar
+5-08 potted-plant | rumah
+5-09 candle | kuil
+5-10 graduation-cap | kampus
+5-11 bar-chart | kantor
+5-12 bouquet | taman
+5-13 camera | kota
+5-14 automobile | bandara
+5-15 ring | taman
+5-16 teacher | kelas
+5-17 briefcase | kantor
+5-18 high-speed-train | stasiun
+5-19 hot-beverage | toko-makanan
+5-20 money-bag | toko-makanan
+5-21 mountain | desa
+5-22 speech-balloon | rumah@malam
+5-23 broken-heart | kafe@malam
+5-24 running-shoe | lapangan
+5-25 clapper-board | bioskop
+5-26 television | kantor
+5-27 mobile-phone | rumah
+5-28 globe-showing-asia-australia | taman
+5-29 microphone | kelas
+5-30 telephone-receiver | rumah
+5-31 studio-microphone | panggung
+5-32 houses | hutong
+5-33 seedling | desa
+5-34 water-wave | pantai
+5-35 moon-cake | dapur
+5-36 laptop | kantor
+5-37 magnifying-glass-tilted-left | hutong
+5-38 red-paper-lantern | kuil
+5-39 thinking-face | kampus
+5-40 teacup-without-handle | kafe
+5-41 scroll | kelas
+5-42 bouquet | pesta
+5-43 door | rumah@malam
+5-44 baby-bottle | kafe
+5-45 baby | rumahsakit@malam
+6-01 firecracker | pesta@malam
+6-02 ring | makan
+6-03 face-with-thermometer | rumahsakit@malam
+6-04 adhesive-bandage | jalan
+6-05 hot-face | sungai
+6-06 shallow-pan-of-food | makan@malam
+6-07 old-key | hutong
+6-08 house-with-garden | rumah
+6-09 spiral-calendar | kantor@malam
+6-10 old-woman | taman
+6-11 abacus | desa
+6-12 clipboard | kampus
+6-13 hot-beverage | museum
+6-14 minibus | gunung
+6-15 school | kelas
+6-16 open-book | kelas
+6-17 chart-increasing | kantor
+6-18 handshake | kantor
+6-19 money-with-wings | rumah
+6-20 magnifying-glass-tilted-left | kantor
+6-21 blossom | desa
+6-22 national-park | gunung
+6-23 cyclone | rumah@hujan
+6-24 globe-showing-asia-australia | kampus
+6-25 airplane-arrival | bandara
+6-26 performing-arts | panggung
+6-27 rabbit | panggung@malam
+6-28 television | desa
+6-29 mobile-phone-with-arrow | kantor
+6-30 balance-scale | sidang
+6-31 trophy | kafe
+6-32 palm-tree | pantai
+6-33 megaphone | kantor
+6-34 pencil | rumah
+6-35 envelope | kantor
+6-36 building-construction | desa
+6-37 umbrella | jalan@hujan
+6-38 amphora | gunung
+6-39 hot-beverage | kelas
+6-40 compass | gunung
+6-41 kite | lapangan
+6-42 artist-palette | museum
+6-43 gear | desa
+6-44 shopping-cart | kantor@malam
+6-45 fire-engine | hutong@malam
+6-46 gem-stone | rumah
+6-47 desert-island | kota
+6-48 microphone | panggung
+6-49 classical-building | museum

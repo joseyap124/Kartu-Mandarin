@@ -1,0 +1,443 @@
+# The Hanzi lessons of HSK 4: families that share the part for the sound, pairs that look alike, hanzi with two readings
+# and new words made of known ones. Format: scripts/tulis.py. The plan and every text are our own.
+
+@ hsk4-31 | Keluarga 正, 坐 atau 座
+keluarga: Satu keluarga bunyi
+- 证[3-7] | 正 zhèng | Bagian yang sama memberi bunyi | 证 zhèng = bukti, surat / !整[1-11] zhěng = utuh / !征 zhēng = perjalanan jauh
+mirip: 坐 kata kerja, 座 benda dan kata bantu. 座 berada di bawah atap.
+- 坐[0] zuò = duduk | tanpa atap
+- 座[1-3] zuò = tempat duduk, kata bantu gedung | dengan atap
+lengkapi: 请[坐]！ | Silakan duduk! | 坐 座 | Duduk: kata kerja.
+lengkapi: 这[座]楼是图书馆。 | Gedung ini perpustakaan. | 坐 座 | Kata bantu gedung.
+bacaan: 应
+- 应该 yīnggāi = sebaiknya
+- 适应 shìyìng = beradaptasi
+dibaca: 我已经适[应]了这里的生活。 | Saya sudah beradaptasi dengan kehidupan di sini. | yīng yìng* | 适应 shìyìng | beradaptasi.
+dibaca: 你[应]该先申请签证。 | Kamu sebaiknya mengajukan visa dulu. | yīng* yìng | 应该 yīnggāi | sebaiknya.
+radikal: Batu dan kepala
+- 碗 | Batu | Batu dan benda keras | 碗 wǎn = mangkuk / 研 yán = meneliti / !砂 shā = pasir
+- 题 | Kepala | Kepala dan wajah | 题 tí = soal / 颜 yán = warna, wajah / !额 é = dahi
+tebak: 颈 jǐng = leher | leher* / pasir / monyet / pinggang | Radikalnya kepala.
+bentuk: 签 menandatangani + 名 nama = 签名 qiānmíng | tanda tangan* / nama samaran / daftar nama | Menuliskan nama sendiri.
+tulis: 座 zuò = tempat duduk, kata bantu gedung
+tulis: 共 gòng = bersama, total
+
+@ hsk4-32 | Keluarga 方, dan dua bacaan 种
+keluarga: Satu keluarga bunyi
+- 房[5-8] | 方 fāng | Semuanya berbunyi fang, hanya nadanya berbeda | 房 fáng = rumah, kamar / 放 fàng = menaruh / !访 fǎng = berkunjung / !防 fáng = mencegah
+bacaan: 种
+- 种 zhǒng = jenis
+- 种 zhòng = menanam
+dibaca: 院子里[种]{zhòng}了很多花。 | Di halaman ditanam banyak bunga. | zhǒng zhòng* | 种 zhòng | menanam.
+dibaca: 我喜欢这[种]{zhǒng}毛巾。 | Saya suka handuk jenis ini. | zhǒng* zhòng | 种 zhǒng | jenis.
+mirip: Bagian atasnya sama. Lihat bagian bawahnya.
+- 亮[8-9] liàng = terang | dua goresan, seperti kaki
+- 高[6-10] gāo = tinggi | kotak di dalam
+lengkapi: 客厅很[亮]。 | Ruang tamunya terang. | 亮 高 | Terang: dua goresan di bawah.
+lengkapi: 房租太[高]了。 | Sewanya terlalu mahal. | 亮 高 | Tinggi: ada kotak.
+radikal: Padi dan tebing
+- 租 | Padi | Tanaman; dahulu sewa dibayar dengan padi | 租 zū = menyewa / 种 zhòng = menanam / 秋 qiū = musim gugur
+- 厅 | Tebing | Seperti atap, tetapi tanpa titik | 厅 tīng = ruang tamu / 厨 chú = dapur / 厕 cè = toilet
+tebak: 稻 dào = padi | padi* / leher / wajah / mengunjungi | Bagian kirinya padi.
+bentuk: 水 air + 桶 ember = 水桶 shuǐtǒng | ember air* / keran air / kolam | Kata di depan menunjukkan isinya.
+bentuk: 窗 jendela + 台 panggung = 窗台 chuāngtái | ambang jendela* / tirai / balkon | Tempat menaruh pot bunga di bawah jendela.
+tulis: 并 bìng = dan, sama sekali
+tulis: 台 tái = panggung, kata bantu mesin
+
+@ hsk4-33 | Keluarga 马, dan dua bacaan 假
+keluarga: Satu keluarga bunyi
+- 码[6-8] | 马 mǎ | 马 hanya memberi bunyi, bukan arti kuda | 码 mǎ = kode, angka / 妈 mā = ibu / 吗 ma = partikel tanya / !骂 mà = memarahi
+bacaan: 假
+- 假 jiǎ = palsu
+- 假期 jiàqī = liburan
+dibaca: 这个包是[假]{jiǎ}的。 | Tas ini palsu. | jiǎ* jià | 假 jiǎ | palsu.
+dibaca: 你[假]期想去哪儿？ | Kamu mau ke mana saat liburan? | jiǎ jià* | 假期 jiàqī | liburan.
+mirip: Memesan dengan kata-kata, memukul dengan tangan.
+- 订 dìng = memesan | kata-kata di kiri
+- 打 dǎ = memukul, menelepon | tangan di kiri
+lengkapi: 我在网上[订]了机票。 | Saya memesan tiket pesawat lewat internet. | 打 订 | Memesan: kata-kata.
+lengkapi: 我晚上给你[打]电话。 | Nanti malam saya telepon kamu. | 打 订 | Menelepon: 打电话 dǎ diànhuà.
+radikal: Kerang dan pisau
+- 购 | Kerang | Dahulu kerang dipakai sebagai uang | 购 gòu = membeli / 货 huò = barang / 账 zhàng = rekening
+- 刷 | Pisau | Di kanan: memotong dan menggores | 刷 shuā = menyikat, menggesek / 刻 kè = mengukir, seperempat jam / !割 gē = memotong
+tebak: 赔 péi = mengganti rugi | mengganti rugi* / memotong / leher / padi | Bagian kirinya kerang: uang.
+tebak: 剪 jiǎn = menggunting | menggunting* / membayar / mengunjungi / pasir | Bagian bawahnya pisau.
+bentuk: 假 palsu + 发 rambut = 假发 jiǎfà | rambut palsu* / tukang cukur / rambut keriting | 假 jiǎ di depan berarti tiruan.
+bentuk: 送 mengantar + 货 barang = 送货 sònghuò | mengantar barang* / membeli barang / gudang | Pola yang sama: 送人 sòng rén, mengantar orang.
+tulis: 付 fù = membayar
+tulis: 支 zhī = membayar, menopang
+
+@ hsk4-34 | Keluarga 乔, dan dua bacaan 重
+keluarga: Satu keluarga bunyi
+- 桥[5-10] | 乔 qiáo | Bunyinya qiao atau jiao | 桥 qiáo = jembatan / !骄 jiāo = sombong
+bacaan: 重
+- 重 zhòng = berat
+- 重要 zhòngyào = penting
+- 重 chóng = sekali lagi
+dibaca: 这个箱子很[重]{zhòng}。 | Kotak ini berat. | zhòng* chóng | 重 zhòng | berat.
+dibaca: 我[重]{chóng}_写了一遍。 | Saya menulisnya sekali lagi. | zhòng chóng* | 重 chóng | sekali lagi.
+mirip: 剩 adalah 乘 dengan pisau di kanan: dipotong, lalu ada sisanya.
+- 乘[0] chéng = naik (kendaraan) | tanpa pisau
+- 剩[11-12] shèng = tersisa | pisau di kanan
+lengkapi: 冰箱里只{zhǐ}[剩]一个馒头了。 | Di kulkas hanya tersisa satu bakpao. | 乘 剩 | Tersisa: ada pisau.
+lengkapi: 司机请[乘]客下车。 | Sopir meminta penumpang turun. | 剩 乘 | 乘客 chéngkè: penumpang.
+radikal: Tenaga dan jalan
+- 动 | Tenaga | Bergerak dan bekerja keras | 动 dòng = bergerak / 努 nǔ = berusaha / 助 zhù = membantu
+- 速 | Jalan | Bergerak ke suatu tempat | 速 sù = cepat / 送 sòng = mengantar / 迟 chí = terlambat
+tebak: 勤 qín = rajin | rajin* / padi / leher / menggunting | Bagian kanannya tenaga.
+tebak: 逛 guàng = berjalan-jalan | berjalan-jalan* / mengukir / mengganti rugi / pasir | Radikalnya jalan.
+bentuk: 停 berhenti + 电 listrik = 停电 tíngdiàn | listrik padam* / tempat parkir / stasiun listrik | Pola yang sama: 停水 tíngshuǐ, air mati.
+bentuk: 车 kendaraan + 费 biaya = 车费 chēfèi | ongkos kendaraan* / harga mobil / bensin | Pola yang sama: 学费 xuéfèi, uang sekolah.
+tulis: 重 zhòng = berat
+tulis: 心 xīn = hati
+
+@ hsk4-35 | Keluarga 各, 千 atau 干
+keluarga: Satu keluarga, bunyi yang bergeser
+- 客[4-9] | 各 gè | Dari zaman ke zaman bunyinya menjauh, tetapi masih mirip | 各[0] gè = setiap / 格 gé = kotak, aturan / 客 kè = tamu / 路 lù = jalan
+mirip: Lihat goresan paling atas.
+- 千[1] qiān = seribu | miring
+- 干[1] gān = kering | mendatar
+lengkapi: 牛肉一[千]克多少钱？ | Berapa harga satu kilogram daging sapi? | 千 干 | 千克 qiānkè: kilogram.
+lengkapi: 来，我们[干]杯！ | Ayo, kita bersulang! | 千 干 | 干杯 gānbēi: secara harfiah, mengeringkan gelas.
+bacaan: 觉
+- 觉得 juéde = merasa
+- 睡觉 shuìjiào = tidur
+dibaca: 你[觉]得汤咸吗？ | Menurutmu supnya asin? | jué* jiào | 觉得 juéde | merasa.
+dibaca: 他吃完午餐就去睡[觉]了。 | Selesai makan siang, dia langsung pergi tidur. | jué jiào* | 睡觉 shuìjiào | tidur.
+radikal: Kendi arak dan beras
+- 酸 | Kendi arak | Minuman dan yang difermentasi | 酸 suān = asam / 酒[4-10] jiǔ = minuman beralkohol / !醋 cù = cuka
+- 糖 | Beras | Butiran dan tepung | 糖 táng = gula / 糕 gāo = kue / !粉 fěn = tepung
+tebak: 醉 zuì = mabuk | mabuk* / tepung / rajin / seribu | Bagian kirinya kendi arak.
+tebak: 粥 zhōu = bubur | bubur* / cuka / berjalan-jalan / padi | Bagian tengahnya beras.
+bentuk: 牛 sapi + 肉 daging = 牛肉 niúròu | daging sapi* / susu sapi / sup sapi | Pola yang sama: 羊肉 yángròu, daging kambing.
+bentuk: 油 minyak + 灯 lampu = 油灯 yóudēng | lampu minyak* / botol minyak / lampu lalu lintas | Kata di depan menunjukkan bahan bakarnya.
+tulis: 各 gè = setiap
+tulis: 生 shēng = mentah, lahir
+
+@ hsk4-36 | Keluarga 皮, 低 atau 底
+keluarga: Satu keluarga bunyi
+- 破[6-10] | 皮 pí | Bunyinya pi, po, atau bei | 皮[0] pí = kulit / 破 pò = robek, rusak / 被 bèi = oleh / !疲 pí = lelah
+mirip: Bagian yang sama memberi bunyi di. Orang yang pendek; dasar sebuah bangunan.
+- 低 dī = rendah | orang di kiri
+- 底 dǐ = dasar | atap bangunan
+lengkapi: 病人的体温太[低]了。 | Suhu tubuh pasien terlalu rendah. | 低 底 | Rendah: orang di kiri.
+lengkapi: 药在桌子[底]下。 | Obatnya di bawah meja. | 低 底 | 底下 dǐxia: di bawah.
+bacaan: 大
+- 大 dà = besar
+- 大夫 dàifu = dokter
+dibaca: [大]夫说我没事。 | Dokter bilang saya baik-baik saja. | dà dài* | 大夫 dàifu | dokter.
+dibaca: 今天医院的[大]厅里人很多。 | Hari ini lobi rumah sakit ramai. | dà* dài | 大厅 dàtīng | lobi.
+radikal: Badan dan berlari
+- 躺 | Badan | Badan dan sikapnya | 躺[1-7] tǎng = berbaring / 身[0] shēn = badan
+- 赶 | Berlari | Bergerak cepat | 赶 gǎn = mengejar, bergegas / 起 qǐ = bangun / 超 chāo = melampaui
+tebak: 躲 duǒ = bersembunyi | bersembunyi* / cuka / tepung / rajin | Bagian kirinya badan.
+tebak: 跌 diē = jatuh | jatuh* / mabuk / memotong / mengunjungi | Bagian kirinya kaki.
+bentuk: 病 sakit + 房 kamar = 病房 bìngfáng | kamar pasien* / apotek / dokter | Bandingkan 病人 bìngrén, pasien.
+bentuk: 病 sakit + 床 ranjang = 病床 bìngchuáng | ranjang pasien* / sakit punggung / selimut | Kata di depan menunjukkan untuk siapa.
+tulis: 低 dī = rendah
+tulis: 皮 pí = kulit
+
+@ hsk4-37 | Keluarga 检 验 险, dan dua bacaan 调
+keluarga: Satu keluarga bunyi
+- 检[5-11] | qiān | Bunyinya berakhir ian | 检 jiǎn = memeriksa / 验 yàn = menguji / 险 xiǎn = berbahaya / 脸 liǎn = wajah
+pasang: 验 yàn = menguji | 检 验* 险 脸 | Bagian kirinya kuda: dahulu nama seekor kuda.
+pasang: 检 jiǎn = memeriksa | 脸 检* 验 险 | Bagian kirinya kayu.
+mirip: Keduanya dengan kata-kata di kiri. 计 berisi 十 (sepuluh), 记 berisi 己.
+- 计[3-4] jì = menghitung, rencana | 十 di kanan
+- 记[3-5] jì = mengingat, mencatat | 己 di kanan
+lengkapi: 我的[计]划改了。 | Rencana saya berubah. | 计 记 | 计划 jìhuà: rencana.
+lengkapi: 你还[记]得他的名字吗？ | Kamu masih ingat namanya? | 计 记 | 记得 jìde: ingat.
+bacaan: 调
+- 调查 diàochá = menyelidiki, survei
+- 空调 kōngtiáo = AC
+dibaca: 我们做了一个市场[调]查。 | Kami melakukan survei pasar. | diào* tiáo | 调查 diàochá | survei, menyelidiki.
+dibaca: 办公室的空[调]坏了。 | AC kantor rusak. | diào tiáo* | 空调 kōngtiáo | AC.
+rumus: 任 rèn = tugas | orang | 壬 rén | Hanya nadanya yang berbeda.
+bentuk: 工厂 pabrik + 长 kepala = 厂长 chǎngzhǎng | kepala pabrik* / pabrik besar / buruh pabrik | 长 zhǎng di belakang berarti kepala: 校长 xiàozhǎng.
+bentuk: 周末 akhir pekan + 末 akhir = 月末 yuèmò | akhir bulan* / awal bulan / bulan depan | 末 di belakang berarti akhir.
+tulis: 计 jì = menghitung, rencana
+tulis: 末 mò = akhir
+
+@ hsk4-38 | Keluarga 包, dan dua bacaan 都
+keluarga: Satu keluarga bunyi
+- 抱[4-8] | 包 bāo | Bunyinya bao atau pao | 抱 bào = memeluk / 饱 bǎo = kenyang / 跑 pǎo = berlari / !泡 pào = merendam
+mirip: Memeluk dengan tangan, kenyang karena makanan.
+- 抱 bào = memeluk | tangan di kiri
+- 饱 bǎo = kenyang | makanan di kiri
+lengkapi: 妈妈[抱]着孩子。 | Ibu menggendong anaknya. | 抱 饱 | Memeluk: tangan.
+lengkapi: 谢谢，我吃[饱]了。 | Terima kasih, saya sudah kenyang. | 抱 饱 | Kenyang: makanan.
+bacaan: 都
+- 都 dōu = semua
+- 首都 shǒudū = ibu kota
+dibaca: 北京是中国的首[都]。 | Beijing adalah ibu kota Tiongkok. | dōu dū* | 首都 shǒudū | ibu kota.
+dibaca: 周末大家[都]去郊区玩。 | Akhir pekan semua orang pergi ke pinggiran kota. | dōu* dū | 都 dōu | semua.
+radikal: Giok dan pohon
+- 玩 | Giok | Batu berharga; mirip 王 (raja) | 玩 wán = bermain / 球 qiú = bola / !珠 zhū = mutiara
+- 棵 | Pohon | Pohon dan yang tumbuh | 棵 kē = kata bantu pohon / 村 cūn = desa / !枝 zhī = ranting
+tebak: 珍 zhēn = berharga | berharga* / mabuk / bersembunyi / bubur | Bagian kirinya giok.
+bentuk: 云 awan + 海 laut = 云海 yúnhǎi | lautan awan* / hujan di laut / cuaca laut | Pemandangan awan dari puncak gunung.
+bentuk: 山 gunung + 村 desa = 山村 shāncūn | desa di pegunungan* / kaki gunung / penduduk desa | Kata di depan menunjukkan tempatnya.
+tulis: 云 yún = awan
+tulis: 抱 bào = memeluk
+
+@ hsk4-39 | Keluarga 曼, 幸 atau 辛
+keluarga: Satu keluarga bunyi
+- 慢[4-14] | 曼 màn | Semuanya berbunyi man | 慢 màn = lambat / 漫 màn = meluap / 馒 mán = bakpao
+pasang: 漫 màn = meluap | 慢 漫* 馒 情 | Meluap: air di kiri.
+mirip: Bagian bawahnya sama. 幸 punya 土 (tanah) di atas, 辛 hanya titik dan garis.
+- 幸[1-3] xìng = beruntung | 土 di atas
+- 辛[1-2] xīn = pedas, susah payah | titik dan garis di atas
+lengkapi: 祝你们[幸]福！ | Semoga kalian bahagia! | 幸 辛 | 幸福 xìngfú: bahagia.
+lengkapi: 您[辛]苦了！ | Terima kasih atas kerja keras Anda! | 幸 辛 | 辛苦 xīnkǔ: bersusah payah.
+bacaan: 好
+- 好 hǎo = baik
+- 美好 měihǎo = indah
+- 爱好 àihào = hobi
+dibaca: 你的爱[好]是什么？ | Apa hobimu? | hǎo hào* | 爱好 àihào | hobi; 好 hào berarti gemar.
+dibaca: 祝你有美[好]的一天。 | Semoga harimu indah. | hǎo* hào | 美好 měihǎo | indah.
+radikal: Satu titik bedanya
+- 祝 | Altar | Doa dan berkah; satu titik di atas | 祝 zhù = mendoakan / 福 fú = berkah / 礼 lǐ = tata krama, hadiah
+- 裙 | Pakaian | Dua titik: satu di atas, satu di kanan | 裙 qún = rok / 裤 kù = celana / 衬 chèn = lapisan dalam
+tebak: 神 shén = dewa | dewa* / mutiara / tepung / lengan baju | Satu titik: altar.
+tebak: 袖 xiù = lengan baju | lengan baju* / dewa / ranting / cuka | Dua titik: pakaian.
+bentuk: 爱情 cinta + 小说 novel = 爱情小说 àiqíng xiǎoshuō | novel percintaan* / surat cinta / kisah nyata | Kata di depan menunjukkan jenisnya.
+tulis: 辛 xīn = pedas, susah payah
+tulis: 福 fú = berkah
+
+@ hsk4-40 | Keluarga 羊, 土 atau 士
+keluarga: Satu keluarga bunyi
+- 洋[4-9] | 羊 yáng | 羊 berarti kambing; di sini hanya bunyinya | 洋 yáng = samudra / 样 yàng = ragam / !氧 yǎng = oksigen / !痒 yǎng = gatal
+mirip: Bandingkan kedua garis mendatarnya.
+- 土[3] tǔ = tanah | garis bawah lebih panjang
+- 士[3] shì = orang terpelajar | garis bawah lebih pendek
+lengkapi: 那位女[士]是谁？ | Siapa wanita itu? | 土 士 | 女士 nǚshì: wanita, Ibu.
+lengkapi: 你的鞋上都是[土]。 | Sepatumu penuh tanah. | 土 士 | Tanah: garis bawah panjang.
+bacaan: 兴
+- 高兴 gāoxìng = senang
+- 兴奋 xīngfèn = bersemangat
+dibaca: 见到你很高[兴]。 | Senang bertemu denganmu. | xīng xìng* | 高兴 gāoxìng | senang.
+dibaca: 孩子们很[兴]奋。 | Anak-anak sangat bersemangat. | xīng* xìng | 兴奋 xīngfèn | bersemangat.
+radikal: Lubang dan matahari
+- 空 | Lubang | Lubang dan ruang kosong | 空 kōng = kosong, udara / 穿 chuān = memakai, menembus / 窗 chuāng = jendela
+- 暖 | Matahari | Panas dan musim | 暖 nuǎn = hangat / 暑 shǔ = panas musim panas / 晴 qíng = cerah
+tebak: 窄 zhǎi = sempit | sempit* / gatal / berharga / dewa | Bagian atasnya lubang.
+tebak: 埋 mái = mengubur | mengubur* / oksigen / lengan baju / mabuk | Bagian kirinya tanah.
+bentuk: 寒冷 dingin + 风 angin = 寒风 hánfēng | angin dingin* / musim dingin / badai pasir | Dari 寒冷 hanya 寒 yang dipakai.
+bentuk: 塑料 plastik + 袋子 kantong = 塑料袋 sùliàodài | kantong plastik* / botol plastik / tempat sampah | Akhiran 子 hilang dalam kata gabungan.
+tulis: 土 tǔ = tanah
+tulis: 空 kōng = kosong, udara
+
+@ hsk4-41 | Keluarga 很 跟, 即 atau 既
+keluarga: Satu keluarga bunyi
+- 跟[8-13] | 艮 gèn | Bunyinya berakhir en | 跟 gēn = mengikuti, dengan / 根 gēn = akar / 很 hěn = sangat / !恨 hèn = membenci
+mirip: Bagian kirinya sama. Lihat bagian kanannya.
+- 即[6-7] jí = segera, yaitu | dua goresan di kanan
+- 既[6-9] jì = sudah, karena | empat goresan di kanan
+lengkapi: [即]使下雨，我们也去。 | Meskipun hujan, kami tetap pergi. | 即 既 | 即使 jíshǐ: meskipun.
+lengkapi: [既]然你累了，就休息吧。 | Karena kamu sudah lelah, istirahatlah. | 即 既 | 既然 jìrán: karena.
+bacaan: 的
+- 的 de = milik, yang
+- 目的 mùdì = tujuan
+dibaca: 你学汉语的目[的]是什么？ | Apa tujuanmu belajar bahasa Mandarin? | de dì* | 目的 mùdì | tujuan.
+dibaca: 这是我[的]作文。 | Ini karangan saya. | de* dì | 的 de | milik, yang.
+radikal: Busur dan melihat
+- 张 | Busur | Menarik dan meregangkan | 张 zhāng = membentangkan / 弹 tán = memetik, memainkan
+- 视[5-8] | Melihat | Mata dan pandangan | 视[5-8] shì = melihat / 观[3-6] guān = mengamati / 觉[6-9] jué = merasa
+tebak: 弯 wān = bengkok | bengkok* / sempit / gatal / berdoa | Bagian bawahnya busur.
+bentuk: 语法 tata bahasa + 书 buku = 语法书 yǔfǎshū | buku tata bahasa* / guru bahasa / kamus | Kata di depan menunjukkan isinya.
+bentuk: 网 internet + 课 pelajaran = 网课 wǎngkè | kelas daring* / warnet / buku elektronik | Pola yang sama: 网友 wǎngyǒu, teman di internet.
+tulis: 既 jì = sudah, karena
+tulis: 留 liú = tinggal, menyisakan
+
+@ hsk4-42 | Keluarga 古, 值 atau 直
+keluarga: Satu keluarga bunyi
+- 估[3-7] | 古 gǔ | Bunyinya gu atau ku | 估 gū = menaksir / 故 gù = sebab, peristiwa / 姑 gū = bibi / 苦 kǔ = pahit
+mirip: 值 adalah 直 dengan orang di kiri.
+- 值 zhí = nilai, layak | orang di kiri
+- 直[0] zhí = lurus | tanpa orang
+lengkapi: 这本书很[值]得看。 | Buku ini layak dibaca. | 值 直 | 值得 zhídé: layak.
+lengkapi: 爸爸一[直]很冷静。 | Ayah selalu tenang. | 值 直 | 一直 yìzhí: terus, selalu.
+bacaan: 量
+- 质量 zhìliàng = mutu
+- 量 liáng = mengukur
+dibaca: 这件毛衣的质[量]很好。 | Mutu sweter ini bagus. | liáng liàng* | 质量 zhìliàng | mutu.
+dibaca: 护士给他[量]{liáng}体温。 | Perawat mengukur suhunya. | liáng* liàng | 量 liáng | mengukur.
+radikal: Telinga dan tubuh
+- 聊 | Telinga | Mendengar | 聊 liáo = mengobrol / 聪 cōng = pintar / 闻[4-9] wén = mendengar, mencium
+- 胳 | Tubuh | Bagian tubuh | 胳 gē = lengan / 脾 pí = limpa / !肩 jiān = bahu
+tebak: 耻 chǐ = malu | malu* / bengkok / mengubur / samudra | Bagian kirinya telinga: telinga memerah.
+bentuk: 听力 pendengaran + 课 pelajaran = 听力课 tīnglìkè | pelajaran menyimak* / alat bantu dengar / ujian lisan | Pola yang sama: 口语课 kǒuyǔkè.
+bentuk: 父亲 ayah + 节 hari raya = 父亲节 Fùqīnjié | Hari Ayah* / keluarga besar / kakek | Pola yang sama: 母亲节 Mǔqīnjié, Hari Ibu.
+ketuk: 母 mǔ, 母亲 mǔqīn | Luar dulu, titik, garis mendatar, lalu titik bawah.
+tulis: 直 zhí = lurus
+tulis: 父 fù = ayah
+
+@ hsk4-43 | Hanzi binatang, dan keluarga 元
+asal: Binatang yang berasal dari gambar | Ketuk untuk melihatnya ditulis.
+- 虎 hǔ = harimau | tiger
+- 马 mǎ = kuda | horse
+- 羊 yáng = kambing, domba | ewe
+- 鸟 niǎo = burung | bird
+kira: ewe | 羊* 马 鸟 虎 | yáng: dua goresan di atas adalah tanduknya.
+kira: tiger | 鸟 虎* 羊 马 | hǔ: harimau.
+keluarga: Satu keluarga bunyi
+- 园[3-6] | 元 yuán | Bunyinya yuan atau wan | 园 yuán = kebun, taman / 远 yuǎn = jauh / 玩 wán = bermain / 完 wán = selesai
+mirip: 烤 adalah 考 dengan api di kiri.
+- 烤 kǎo = memanggang | api di kiri
+- 考[0] kǎo = menguji | tanpa api
+lengkapi: 妈妈[烤]了一个蛋糕。 | Ibu memanggang sebuah kue. | 烤 考 | Memanggang: api.
+lengkapi: 我明天要[考]数学。 | Besok saya ujian matematika. | 烤 考 | Ujian: tanpa api.
+mirip: Menarik dengan tangan; tempat untuk orang.
+- 拉 lā = menarik | tangan di kiri
+- 位 wèi = tempat, kata bantu orang | orang di kiri
+lengkapi: 过马路的时候，请[拉]着我的手。 | Saat menyeberang jalan, pegang tangan saya. | 拉 位 | Menarik, memegang: tangan.
+bentuk: 叶子 daun + 红 merah = 红叶 hóngyè | daun merah musim gugur* / teh merah / bunga merah | Akhiran 子 hilang dalam kata gabungan.
+bentuk: 夜晚 malam + 景色 pemandangan = 夜景 yèjǐng | pemandangan malam* / tengah malam / lampu malam | Satu hanzi dari tiap kata.
+tulis: 虎 hǔ = harimau
+tulis: 羊 yáng = kambing, domba
+
+@ hsk4-44 | Keluarga 交, 减 atau 喊
+keluarga: Satu keluarga bunyi
+- 校[5-10] | 交 jiāo | Bunyinya jiao atau xiao | 饺 jiǎo = pangsit / 较 jiào = agak, lebih / 校 xiào = sekolah / 郊 jiāo = pinggiran kota
+mirip: Bagian kanannya sama. Mengurangi dengan es, berteriak dengan mulut.
+- 减 jiǎn = mengurangi | es di kiri
+- 喊 hǎn = berteriak | mulut di kiri
+lengkapi: 买两件可以[减]一百块。 | Beli dua, potong seratus yuan. | 减 喊 | Mengurangi: dua goresan di kiri.
+lengkapi: 谁在外面[喊]？ | Siapa yang berteriak di luar? | 减 喊 | Berteriak: mulut.
+mirip: Bagian kanannya sama.
+- 牌 pái = merek, papan | papan kayu di kiri
+- 啤 pí = bir (dalam 啤酒) | mulut di kiri
+lengkapi: 你喜欢哪个[牌]子？ | Kamu suka merek yang mana? | 牌 啤 | 牌子 páizi: merek.
+radikal: Wadah dan kulit
+- 盒 | Wadah | Piring, mangkuk, dan kotak | 盒 hé = kotak / 盘 pán = piring / !盖 gài = tutup
+- 鞋 | Kulit | Barang dari kulit | 鞋[1-9] xié = sepatu
+tebak: 盆 pén = baskom | baskom* / malu / bahu / bengkok | Bagian bawahnya wadah.
+bentuk: 茶叶 daun teh + 盒子 kotak = 茶叶盒 cháyèhé | kotak teh* / kebun teh / meja teh | Akhiran 子 hilang dalam kata gabungan.
+bentuk: 价格 harga + 牌子 papan = 价格牌 jiàgépái | label harga* / merek mahal / daftar menu | Papan kecil yang memuat harga.
+tulis: 减 jiǎn = mengurangi
+tulis: 皮 pí = kulit
+
+@ hsk4-45 | Keluarga 平, dan dua bacaan 空
+keluarga: Satu keluarga bunyi
+- 评[3-7] | 平 píng | Semuanya berbunyi ping | 评 píng = menilai / 苹 píng = apel (dalam 苹果) / 瓶 píng = botol
+bacaan: 空
+- 空气 kōngqì = udara
+- 空 kòng = waktu luang
+dibaca: 你下午有[空]{kòng}吗？ | Sore ini kamu ada waktu? | kōng kòng* | 空 kòng | waktu luang.
+dibaca: 早上的[空]气很新鲜。 | Udara pagi segar. | kōng* kòng | 空气 kōngqì | udara.
+mirip: Bunyinya sama. Lihat bagian tengahnya.
+- 竞[6-8] jìng = bersaing | 口 di tengah
+- 竟[6-9] jìng = ternyata | 日 di tengah
+lengkapi: 这个职业的[竞]争很大。 | Persaingan di profesi ini ketat. | 竞 竟 | 竞争 jìngzhēng: bersaing.
+lengkapi: 他[竟]然忘了面试。 | Dia ternyata lupa wawancaranya. | 竞 竟 | 竟然 jìngrán: ternyata, tidak disangka.
+bacaan: 答
+- 回答 huídá = menjawab
+- 答应 dāying = menyanggupi
+dibaca: 经理[答]应了我的要求。 | Manajer menyanggupi permintaan saya. | dá dā* | 答应 dāying | menyanggupi.
+bentuk: 招聘 merekrut + 会 pertemuan = 招聘会 zhāopìnhuì | bursa kerja* / wawancara / kontrak kerja | Acara tempat perusahaan mencari pegawai.
+bentuk: 镜子 cermin + 头 kepala = 镜头 jìngtóu | lensa kamera* / kacamata / cermin besar | 头 di sini hanya akhiran benda.
+tulis: 由 yóu = oleh, dari
+tulis: 空 kōng = kosong, udara
+
+@ hsk4-46 | Keluarga 肖, 推 atau 谁
+keluarga: Satu keluarga bunyi
+- 消[4-10] | 肖 xiāo | Bunyinya xiao atau shao | 消 xiāo = menghilang / 稍 shāo = sedikit / !销 xiāo = menjual / !削 xiāo = mengupas
+pasang: 消 xiāo = menghilang | 稍 消* 推 误 | Menghilang seperti air.
+mirip: Bagian kanannya sama. Mendorong dengan tangan, bertanya dengan kata-kata.
+- 推 tuī = mendorong | tangan di kiri
+- 谁 shéi = siapa | kata-kata di kiri
+lengkapi: 会议[推]迟了一天。 | Rapatnya diundur sehari. | 推 谁 | 推迟 tuīchí: menunda.
+lengkapi: 你在等[谁]？ | Kamu sedang menunggu siapa? | 推 谁 | Siapa: kata tanya.
+mirip: 准 dan 谁 juga mirip: lihat bagian kirinya.
+- 准 zhǔn = tepat, mengizinkan | es, dua goresan
+- 谁 shéi = siapa | kata-kata
+lengkapi: 飞机[准]时降落了。 | Pesawat mendarat tepat waktu. | 准 谁 | 准时 zhǔnshí: tepat waktu.
+rumus: 误 wù = salah | kata-kata | 吴 wú | Hanya nadanya yang berbeda.
+tebak: 吐 tǔ = meludah | meludah* / baskom / malu / harimau | Bagian kirinya mulut.
+bentuk: 旅行 wisata + 箱子 kotak = 旅行箱 lǚxíngxiāng | koper* / biro perjalanan / bagasi bandara | Akhiran 子 hilang dalam kata gabungan.
+bentuk: 食品 makanan + 店 toko = 食品店 shípǐndiàn | toko makanan* / dapur / bahan makanan | 店 di belakang berarti toko.
+tulis: 取 qǔ = mengambil
+tulis: 吹 chuī = meniup
+
+@ hsk4-47 | Keluarga 干, 组 atau 租
+keluarga: Satu keluarga bunyi
+- 赶[8-10] | 干 gān | Bunyinya gan atau han | 赶 gǎn = mengejar / 汗 hàn = keringat / !肝 gān = hati, lever
+mirip: Bunyinya hanya beda nada. Benang mengikat menjadi kelompok; sewa dibayar dengan padi.
+- 组 zǔ = kelompok | benang di kiri
+- 租 zū = menyewa | padi di kiri
+lengkapi: 三个人一[组]。 | Satu kelompok tiga orang. | 组 租 | Kelompok: benang.
+lengkapi: 我想[租]一套房子。 | Saya ingin menyewa rumah. | 组 租 | Menyewa: padi.
+tanya: 赢 tersusun dari berapa bagian? | lima* / tiga / tujuh | 赢 yíng (menang) berisi 亡, 口, 月, 贝, dan 凡. | 赢 yíng
+bacaan: 教
+- 教练 jiàoliàn = pelatih
+- 教 jiāo = mengajar
+dibaca: [教]练让我们休息一会儿。 | Pelatih menyuruh kami istirahat sebentar. | jiāo jiào* | 教练 jiàoliàn | pelatih.
+dibaca: 他[教]{jiāo}孩子们打乒乓球。 | Dia mengajari anak-anak bermain tenis meja. | jiāo* jiào | 教 jiāo | mengajar.
+rumus: 输 shū = kalah, mengirim | kendaraan | 俞 yú | Artinya semula mengangkut dengan kendaraan.
+bentuk: 饼干 biskuit + 盒子 kotak = 饼干盒 bǐnggānhé | kotak biskuit* / roti kering / toko kue | Akhiran 子 hilang dalam kata gabungan.
+bentuk: 球队 tim bola + 员 anggota = 球员 qiúyuán | pemain bola* / pelatih / penonton | 员 berarti anggota atau petugas: 店员 diànyuán.
+tulis: 组 zǔ = kelompok
+tulis: 队 duì = tim, barisan
+
+@ hsk4-48 | Keluarga 占, 怀 atau 坏
+keluarga: Satu keluarga, bunyi yang bergeser
+- 站[6-10] | 占 zhàn | Bunyinya zhan atau dian | 站 zhàn = berdiri, halte / 店 diàn = toko / 点[6-9] diǎn = titik, pukul / !战 zhàn = perang
+mirip: Bagian kanannya sama. Curiga di dalam hati, rusak seperti tanah yang runtuh.
+- 怀 huái = memeluk, menyimpan di hati | hati di kiri
+- 坏 huài = rusak, buruk | tanah di kiri
+lengkapi: 大家都[怀]疑他。 | Semua orang mencurigainya. | 怀 坏 | 怀疑 huáiyí: curiga.
+lengkapi: 打印机又[坏]了。 | Printernya rusak lagi. | 怀 坏 | Rusak: tanah.
+mirip: Bunyinya sama. Cermin dari logam, wilayah dari tanah.
+- 镜 jìng = cermin, lensa | logam di kiri
+- 境 jìng = wilayah, batas | tanah di kiri
+lengkapi: 你的眼[镜]真好看。 | Kacamatamu bagus sekali. | 镜 境 | 眼镜 yǎnjìng: kacamata.
+bacaan: 差
+- 差 chà = kurang, buruk
+- 出差 chūchāi = dinas luar kota
+dibaca: 他明天去北京出[差]。 | Besok dia dinas ke Beijing. | chà chāi* | 出差 chūchāi | dinas luar kota.
+dibaca: 他的听力很[差]{chà}。 | Kemampuan menyimaknya buruk. | chà* chāi | 差 chà | kurang, buruk.
+bentuk: 手机 ponsel + 号码 nomor = 手机号码 shǒujī hàomǎ | nomor ponsel* / merek ponsel / kode rahasia | Pola yang sama: 电话号码 diànhuà hàomǎ.
+bentuk: 厨师 koki + 长 kepala = 厨师长 chúshīzhǎng | kepala koki* / dapur besar / sekolah masak | 长 zhǎng di belakang berarti kepala.
+tulis: 互 hù = saling
+tulis: 怀 huái = memeluk, menyimpan di hati
+
+@ hsk4-49 | Keluarga 乍, 入 atau 人
+keluarga: Satu keluarga, bunyi yang bergeser
+- 作[3-7] | 乍 zhà | Bunyinya zuo, zen, atau zha | 作 zuò = membuat, karya / 昨 zuó = kemarin / 怎[1-5] zěn = bagaimana / !炸 zhà = meledak
+mirip: Lihat goresan mana yang lebih tinggi. 人: goresan kiri; 入: goresan kanan.
+- 入[2] rù = masuk | goresan kanan melewati puncak
+- 人[1] rén = orang | goresan kiri sampai ke puncak
+lengkapi: [入]口在左边。 | Pintu masuknya di sebelah kiri. | 入 人 | 入口 rùkǒu: pintu masuk.
+lengkapi: 剧院里有很多[人]。 | Di gedung teater ada banyak orang. | 入 人 | Orang: goresan kiri lebih tinggi.
+bacaan: 少
+- 少 shǎo = sedikit
+- 少年 shàonián = remaja
+dibaca: 这个[少]年很会唱歌。 | Remaja ini pandai bernyanyi. | shǎo shào* | 少年 shàonián | remaja.
+dibaca: 今天观众很[少]。 | Hari ini penontonnya sedikit. | shǎo* shào | 少 shǎo | sedikit.
+rumus: 请 qǐng = meminta | kata-kata | 青 qīng | Keluarga yang sama: 邀请 yāoqǐng, 青年 qīngnián.
+rumus: 歌 gē = lagu | menguap, membuka mulut | 哥 gē | Bunyinya sama persis.
+bentuk: 京剧 opera Peking + 演员 pemain = 京剧演员 jīngjù yǎnyuán | pemain opera Peking* / panggung opera / penonton opera | Kata di depan menunjukkan bidangnya.
+bentuk: 歌 lagu + 星 bintang = 歌星 gēxīng | bintang penyanyi* / lagu malam / judul lagu | Pola yang sama: 球星 qiúxīng, bintang sepak bola.
+tulis: 入 rù = masuk
+tulis: 首 shǒu = kepala, kata bantu lagu
+
+@ hsk4-50 | Keluarga 者, 刀 atau 力
+keluarga: Satu keluarga, bunyi yang bergeser
+- 堵[4-11] | 者 zhě | Bunyinya du, zhu, atau shu | 堵 dǔ = menyumbat / 都[1-8] dū = ibu kota / 著 zhù = menulis buku / 暑 shǔ = panas musim panas
+mirip: Lihat goresan miringnya: pada 力 ia menembus garis atas.
+- 刀[2] dāo = pisau | berhenti di garis atas
+- 力[2] lì = tenaga | menembus ke atas
+lengkapi: 厨房里有一把[刀]。 | Di dapur ada sebilah pisau. | 刀 力 | Pisau: tidak menembus.
+lengkapi: 他的[力]气很大。 | Tenaganya besar. | 刀 力 | 力气 lìqi: tenaga.
+tanya: 木 berarti pohon, 林 berarti hutan. Apa arti 森? | hutan lebat* / kayu bakar / taman | 森林 sēnlín: hutan. Makin banyak pohon, makin lebat. | 森林 sēnlín
+radikal: Bendera dan perahu
+- 旅[1-6] | Bendera | Rombongan di bawah bendera | 旅[1-6] lǚ = bepergian / 族[1-6] zú = suku / !旗[1-6] qí = bendera
+- 航 | Perahu | Kapal dan pelayaran | 航 háng = berlayar, terbang / 船 chuán = kapal / 般 bān = jenis
+tebak: 艘 sōu = kata bantu kapal | kata bantu kapal* / bendera / baskom / harimau | Bagian kirinya perahu: 一艘船 yì sōu chuán.
+mirip: 例 adalah 列 dengan orang di kiri.
+- 列[0] liè = barisan | tanpa orang
+- 例 lì = contoh | orang di kiri
+bentuk: 登 naik + 山 gunung = 登山 dēngshān | mendaki gunung* / turun gunung / kaki gunung | Pola yang sama: 登机 dēngjī, naik pesawat.
+bentuk: 夜 malam + 车 kendaraan = 夜车 yèchē | kereta malam* / lampu mobil / jalan malam | 开夜车 kāi yèchē juga berarti begadang.
+tulis: 刀 dāo = pisau
+tulis: 江 jiāng = sungai besar

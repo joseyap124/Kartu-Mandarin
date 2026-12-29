@@ -19,6 +19,7 @@ let run = 0; let ended = 0; // right answers one after the other on this screen,
 const text = (el) => (el ? el.textContent : '');
 /** What tells one question from the next: where it is in the round, what is asked, and the answers to pick from. */
 function keyOf(stage) {
+  if (stage.dataset.key) return stage.dataset.key; // a lesson counts its screens itself
   if (stage.querySelector('#tale')) return 'tale';
   const bar = stage.querySelector('[aria-valuenow]');
   const card = stage.querySelector('.face .bigm') ? '.face .bigm' : '.face .tzg';

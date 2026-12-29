@@ -89,6 +89,13 @@ for (const [h, readings] of words) {
     if (keys.length === [...h].length) keys.forEach((k) => need.add(k));
   }
 }
+// The Pinyin and Hanzi lessons name the syllables they play.
+const writing = readFileSync(new URL('../web/writing.json', import.meta.url), 'utf8');
+for (const [, k] of writing.matchAll(/"([a-z]+[1-4])"/g)) need.add(k);
+for (const [, p] of writing.matchAll(/"([a-zü]*[\u00e0-\u01dc][a-zü]*)"/g)) {
+  const keys = sylKeys(p);
+  if (keys?.length === 1 && /[1-4]$/.test(keys[0])) need.add(keys[0]);
+}
 // What the sentences need besides: words said by their syllables, and 3rd tones changed before the next word.
 const sentences = JSON.parse(readFileSync(new URL('../web/readings.json', import.meta.url), 'utf8')).flatMap((r) => r.ps.flat()).map((s) => s[1]);
 const every = readdirSync(join(src, '64k/syllabs')).map((f) => f.replace(/^cmn-|\.mp3$/g, '').replace(/^([jqxy])v/, '$1u'));

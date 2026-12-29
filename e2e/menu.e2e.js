@@ -1,4 +1,4 @@
-// Browser tests: the five menus. Each has a header with Hong Hong at work and arrives in its own way, but what is on it is
+// Browser tests: the five menus and Set baru. Each has a header with Hong Hong at work (Belajar: its map) and arrives in its own way, but what is on it is
 // there and can be tapped from the first frame, and in the end everything is where it would be without movement.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -8,10 +8,10 @@ const late = (ms) => new Promise((ok) => { setTimeout(ok, ms); });
 const PHONE = { viewport: { width: 420, height: 933 }, hasTouch: true, isMobile: true, colorScheme: 'light' };
 const phone = async (opts = {}, change = studied) => { const page = await device(null, { ...PHONE, ...opts }); await seed(page, change); return page; };
 const ACTS = { mine: ['kartu', /Set saya/], new: ['buat', /Set baru|Buat set/], read: ['baca', /Bacaan/], latihan: ['angkat', /Latihan/] };
-/** Taps the tab `name` ('' is Beranda) and waits until the address is drawn. */
+/** Taps the tab `name` ('' is Beranda; `new` is the button on Set saya) and waits until the address is drawn. */
 const tap = (page, name) => page.evaluate((h) => new Promise((ok) => {
   addEventListener('hashchange', () => setTimeout(ok), { once: true });
-  [...document.querySelectorAll('#tabbar a')].find((a) => a.getAttribute('href') === `#${h}`).click();
+  [...document.querySelectorAll('#tabbar a, .fab')].find((a) => a.getAttribute('href') === `#${h}`).click();
 }), name);
 const moving = (page) => page.evaluate(() => document.getAnimations().filter((a) => a.constructor === Animation && a.playState === 'running').length);
 const still = (page) => page.waitForFunction(() => !document.getAnimations().some((a) => a.constructor === Animation), null, { timeout: 6000 });
@@ -78,13 +78,14 @@ test('every scene and every icon ends in the pose it has at rest, so nothing jum
 
 test('a tap on a tab is answered at once: nothing is transparent in the first frame, and at the end all is where it is without movement', async () => {
   const [page, calm] = await Promise.all([phone(), phone({ reducedMotion: 'reduce' })]);
-  const places = (p) => p.evaluate(() => [...document.querySelectorAll('#app header.top *, #app .page *')].filter((el) => !el.closest('svg') && el.getClientRects().length && el.getBoundingClientRect().top < innerHeight)
+  // The disc of the chapter to go on with beats all the time.
+  const places = (p) => p.evaluate(() => [...document.querySelectorAll('#app header.top *, #app .page *, #app .map *')].filter((el) => !el.closest('svg, .stop.now .disc') && el.getClientRects().length && el.getBoundingClientRect().top < innerHeight)
     .map((el) => { const r = el.getBoundingClientRect(); return `${el.tagName}.${el.className} ${[r.left, r.top, r.width, r.height].map((x) => Math.round(x * 4) / 4)}`; }));
-  for (const name of ['mine', 'read', 'latihan', '', 'new']) {
+  for (const name of ['latihan', 'read', '', 'bab', 'mine', 'new']) {
     const first = await page.evaluate((h) => new Promise((ok) => {
       const see = () => {
         const faint = []; let far = 0;
-        for (const el of document.querySelectorAll('#app .page *')) {
+        for (const el of document.querySelectorAll('#app .page *, #app .map *')) {
           if (el.closest('svg, .bubble') || !el.getClientRects().length) continue;
           if (Number(getComputedStyle(el).opacity) < 0.5 && el.textContent.trim() && !el.matches(':disabled, [aria-disabled=true]')) faint.push(el.className || el.tagName);
         }
@@ -92,7 +93,7 @@ test('a tap on a tab is answered at once: nothing is transparent in the first fr
         ok({ faint, far, title: document.querySelector('#app h1, #app .hello').innerText, moves: document.getAnimations().length });
       };
       addEventListener('hashchange', () => requestAnimationFrame(see), { once: true });
-      [...document.querySelectorAll('#tabbar a')].find((a) => a.getAttribute('href') === `#${h}`).click();
+      [...document.querySelectorAll('#tabbar a, .fab')].find((a) => a.getAttribute('href') === `#${h}`).click();
     }), name);
     assert.deepEqual(first.faint, [], `${name || 'Beranda'}: all of it can be read at once`);
     assert.ok(first.moves > 5, 'it does move'); assert.ok(first.far <= 70, `from close by (${first.far} px)`);

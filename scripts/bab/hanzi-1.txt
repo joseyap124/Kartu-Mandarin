@@ -1,0 +1,162 @@
+# The Hanzi lessons of HSK 1, from chapter 7 on. Format: scripts/tulis.py. The order of the subjects (how hanzi came
+# to be, strokes, stroke order, structure, radicals) is that of the New HSK Course; every text is our own.
+
+@ hsk1-47 | Dari gambar ke hanzi
+asal: Berawal dari gambar | Hanzi tertua adalah gambar benda. Ketuk untuk melihatnya ditulis.
+- 日 rì = matahari | sun
+- 月 yuè = bulan | crescent-moon
+- 山 shān = gunung | mountain
+- 木 mù = pohon | deciduous-tree
+kira: mountain | 山* 日 木 火 | shān: gunung dengan tiga puncak.
+asal: Alam dan tubuh | Bentuknya makin sederhana, tetapi asalnya masih terlihat.
+- 水 shuǐ = air | droplet
+- 火 huǒ = api | fire
+- 口 kǒu = mulut | mouth
+- 门 mén = pintu | door
+kira: fire | 水 火* 木 山 | huǒ: api yang menyala.
+kira: mouth | 日 口* 月 门 | kǒu: mulut yang terbuka.
+gabung: 明 míng = terang | matahari | bulan | Matahari dan bulan bersama-sama: terang.
+tanya: 休 adalah orang di samping pohon. Apa artinya? | istirahat* / hutan / memanjat | 休 xiū: beristirahat, seperti orang yang bersandar pada pohon. | 休息 xiūxi
+rumus: 妈 mā = ibu | perempuan | 马 mǎ | Sebagian besar hanzi dibuat dengan cara ini.
+tanya: Bagian mana dari 妈 yang memberi petunjuk bunyi? | 马 mǎ* / 女 nǚ | 马 mǎ (kuda) hanya dipinjam bunyinya. | 妈妈 māma
+ketuk: 人 rén | Orang yang berdiri: kiri dulu, lalu kanan.
+tulis: 口 kǒu = mulut
+
+@ hsk1-48 | Goresan mendatar dan tegak
+tanya: Hanzi tersusun dari goresan. Berapa goresan pada 三? | tiga* / dua / empat | 三 sān: tiga goresan mendatar, dari atas ke bawah. | 三 sān
+goresan: Dua goresan pertama
+- 横 héng = mendatar, dari kiri ke kanan | 一[1]
+- 竖 shù = tegak, dari atas ke bawah | 十[2]
+nama: 十[2] | 横 竖* | tegak, dari atas ke bawah.
+nama: 二[2] | 横* 竖 | mendatar, dari kiri ke kanan.
+urutan: Mendatar dulu, lalu tegak
+- Mendatar dulu, lalu tegak | 十
+ketuk: 十 shí | Mendatar dulu, lalu tegak.
+ketuk: 工 gōng, 工作 gōngzuò | Mendatar, tegak, lalu mendatar yang bawah.
+ketuk: 王 Wáng, 王老师 Wáng lǎoshī | Mendatar yang paling bawah ditulis paling akhir.
+tulis: 三 sān = tiga
+tulis: 十 shí = sepuluh
+tulis: 工 gōng = kerja
+
+@ hsk1-49 | Goresan miring dan titik
+goresan: Empat goresan baru
+- 撇 piě = miring ke kiri bawah | 人[1]
+- 捺 nà = miring ke kanan bawah | 人[2]
+- 点 diǎn = titik | 六[1]
+- 提 tí = naik ke kanan | 玩[4]
+nama: 八[2] | 撇 捺* 点 提 | miring ke kanan bawah.
+nama: 六[1] | 横 捺 点* 提 | titik di atas.
+nama: 玩[4] | 横 撇 点 提* | naik ke kanan, seperti mencongkel.
+urutan: Dua aturan baru
+- Miring ke kiri dulu, lalu ke kanan | 八
+- Dari atas ke bawah | 三
+ketuk: 大 dà | Mendatar, ke kiri, lalu ke kanan.
+ketuk: 天 tiān, 白天 báitiān | Dua mendatar dulu, lalu ke kiri dan ke kanan.
+ketuk: 六 liù | Dari atas ke bawah, lalu kiri sebelum kanan.
+tulis: 人 rén = orang
+tulis: 本 běn = kata bantu buku
+
+@ hsk1-50 | Goresan yang berbelok
+goresan: Satu goresan, satu belokan
+- 横折 héngzhé = ke kanan, lalu ke bawah | 口[2]
+- 横撇 héngpiě = ke kanan, lalu miring ke kiri | 水[2]
+- 竖折 shùzhé = ke bawah, lalu ke kanan | 山[2]
+- 竖提 shùtí = ke bawah, lalu naik ke kanan | 衣[4]
+nama: 五[3] | 横折* 横撇 竖折 竖提 | ke kanan, lalu ke bawah tanpa mengangkat pena.
+nama: 友[3] | 横折 横撇* 竖折 撇 | ke kanan, lalu miring ke kiri.
+nama: 出[1] | 横折 竖提 竖折* 竖 | ke bawah, lalu ke kanan.
+urutan: Dua aturan baru
+- Kiri dulu, lalu kanan | 你
+- Bagian luar dulu, lalu isinya | 月
+ketuk: 月 yuè | Bagian luar dulu, lalu dua garis di dalamnya.
+ketuk: 好 hǎo | Bagian kiri selesai dulu, lalu bagian kanan.
+ketuk: 五 wǔ | Dari atas ke bawah; belokannya satu goresan.
+tulis: 口 kǒu = mulut
+tulis: 衣 yī = pakaian
+
+@ hsk1-51 | Goresan berkait
+goresan: Lima goresan berkait
+- 横钩 hénggōu = ke kanan, lalu kait kecil | 家[3]
+- 竖钩 shùgōu = ke bawah, lalu kait | 小[1]
+- 弯钩 wāngōu = melengkung, lalu kait | 子[2]
+- 斜钩 xiégōu = miring ke kanan, lalu kait | 我[5]
+- 卧钩 wògōu = lengkung rebah, lalu kait | 心[2]
+nama: 我[5] | 斜钩* 竖钩 卧钩 横钩 | miring ke kanan bawah, lalu kait ke atas.
+nama: 你[5] | 弯钩 竖钩* 斜钩 竖 | ke bawah, lalu kait ke kiri.
+nama: 想[11] | 卧钩* 横钩 弯钩 捺 | lengkung rebah pada bagian 心 (hati).
+urutan: Dua aturan baru
+- Luar, isi, lalu ditutup | 日
+- Kalau tidak ditutup di bawah: luar dulu, lalu isi | 问
+ketuk: 日 rì | Garis bawah menutup kotaknya, jadi paling akhir.
+ketuk: 四 sì | Luar, isi, lalu garis penutup.
+ketuk: 子 zǐ, 孩子 háizi | Garis mendatar ditulis paling akhir.
+tulis: 小 xiǎo = kecil
+tulis: 我 wǒ = saya
+
+@ hsk1-52 | Dua belokan dan kait
+goresan: Goresan yang paling panjang
+- 横折钩 héngzhégōu = ke kanan, ke bawah, lalu kait | 月[2]
+- 竖弯钩 shùwāngōu = ke bawah, ke kanan, lalu kait ke atas | 儿[2]
+- 横折弯钩 héngzhéwāngōu = ke kanan, ke bawah, ke kanan, lalu kait | 九[2]
+- 竖折折钩 shùzhézhégōu = dua belokan, lalu kait | 马[2]
+nama: 七[2] | 竖弯钩* 竖折 横折弯钩 竖钩 | ke bawah, ke kanan, lalu kait ke atas.
+nama: 几[2] | 横折钩 横折弯钩* 竖弯钩 横折 | dimulai dengan garis mendatar, lalu berbelok dua kali.
+nama: 有[4] | 横折钩* 横折 竖折折钩 横钩 | ke kanan, ke bawah, lalu kait ke dalam.
+urutan: Tengah dulu
+- Bagian tengah dulu, lalu kedua sisinya | 水
+ketuk: 小 xiǎo | Tengah dulu, lalu kiri dan kanan.
+ketuk: 水 shuǐ | Garis tegak di tengah selalu lebih dulu.
+ketuk: 吗 ma | Bagian kiri dulu; 马 hanya tiga goresan.
+tulis: 水 shuǐ = air
+tulis: 九 jiǔ = sembilan
+
+@ hsk1-53 | Kiri dan kanan
+struktur: Berdiri sendiri atau tersusun | Ada hanzi yang utuh, ada yang tersusun dari beberapa bagian.
+- Satu bagian | 水[1-4] shuǐ = air
+- Kiri dan kanan | 和[1-5] hé = dan
+- Kiri dan kanan | 明[1-4] míng = terang
+- Kiri, tengah, kanan | 做[1-2][3-7] zuò = mengerjakan
+susunan: 你[1-2] nǐ = kamu | Satu bagian / Kiri dan kanan* / Kiri, tengah, kanan | Bagian kirinya orang.
+susunan: 谢[1-2][3-9] xiè = berterima kasih | Satu bagian / Kiri dan kanan / Kiri, tengah, kanan* | Tiga bagian berdampingan.
+susunan: 车[1-4] chē = kendaraan | Satu bagian* / Kiri dan kanan / Kiri, tengah, kanan | Berasal dari gambar kereta.
+rumus: 饭 fàn = nasi, makanan | makanan | 反 fǎn | Bagian kiri memberi arti, bagian kanan memberi bunyi.
+rumus: 们 men = penanda jamak orang | orang | 门 mén | 我们, 你们, 他们: semuanya orang.
+tanya: 请 dibaca qǐng. Bagian mana yang memberi bunyi? | 青 qīng* / kata-kata | Bagian kiri berarti kata-kata, 青 qīng memberi bunyi. | 请 qǐng
+ketuk: 叫 jiào | Bagian kiri dulu, lalu bagian kanan.
+tulis: 他 tā = dia (laki-laki)
+tulis: 和 hé = dan
+
+@ hsk1-54 | Atas dan bawah
+struktur: Dari atas ke bawah | Bagian atas ditulis lebih dulu.
+- Atas dan bawah | 字[1-3] zì = hanzi, huruf
+- Atas dan bawah | 是[1-4] shì = adalah
+- Atas, tengah, bawah | 菜[1-3][4-7] cài = sayur, masakan
+- Atas, tengah, bawah | 茶[1-3][4-5] chá = teh
+susunan: 早[1-4] zǎo = pagi, awal | Atas dan bawah* / Kiri dan kanan / Atas, tengah, bawah | Matahari di atas, garis tegak di bawahnya.
+susunan: 听[1-3] tīng = mendengar | Atas dan bawah / Kiri dan kanan* / Satu bagian | Bagian kirinya mulut.
+susunan: 多[1-3] duō = banyak | Atas dan bawah* / Kiri dan kanan / Satu bagian | Bagian yang sama ditulis dua kali.
+gabung: 男[1-5] nán = laki-laki | sawah | tenaga | Orang yang bekerja di sawah dengan tenaganya.
+gabung: 看[1-4] kàn = melihat | tangan | mata | Tangan di atas mata untuk melihat jauh.
+ketuk: 字 zì, 汉字 Hànzì | Atap dulu, lalu anak di bawahnya.
+ketuk: 写 xiě | Bagian atas selesai dulu.
+tulis: 字 zì = hanzi, huruf
+tulis: 写 xiě = menulis
+
+@ hsk1-55 | Enam radikal pertama
+radikal: Radikal memberi petunjuk arti
+- 吃 | Mulut | Makan, minum, dan suara | 吃 chī = makan / 喝 hē = minum / 唱 chàng = menyanyi
+- 你 | Orang | Orang dan perbuatannya | 他 tā = dia / 住 zhù = tinggal / 做 zuò = mengerjakan
+- 说 | Kata-kata | Segala yang diucapkan | 说 shuō = berkata / 请 qǐng = meminta / 读 dú = membaca
+radikal: Tiga radikal lagi
+- 明 | Matahari | Waktu dan cahaya | 明 míng = terang / 时 shí = waktu / 昨 zuó = kemarin
+- 杯 | Pohon | Benda dari kayu | 椅 yǐ = kursi / 杯 bēi = cangkir / 校 xiào = sekolah
+- 妈 | Perempuan | Perempuan dalam keluarga | 妈 mā = ibu / 姐 jiě = kakak perempuan / 妹 mèi = adik perempuan
+tebak: 树 shù = pohon | pohon* / minum / kemarin / bibi | Bagian kirinya 木, pohon.
+tebak: 咬 yǎo = menggigit | menggigit* / kursi / cerah / nenek | Bagian kirinya 口, mulut.
+tebak: 讲 jiǎng = bercerita | bercerita* / meja / makan / terang | Bagian kirinya kata-kata.
+pasang: 喝 hē = minum | 说 喝* 妈 明 | Minum dengan mulut.
+pasang: 椅 yǐ = kursi | 椅* 你 说 吃 | Kursi dibuat dari kayu.
+pasang: 妹 mèi = adik perempuan | 明 他 妹* 杯 | Adik perempuan: 女.
+ketuk: 他 tā | Orang di kiri, lalu bagian kanan.
+tulis: 吃 chī = makan
+tulis: 妈 mā = ibu

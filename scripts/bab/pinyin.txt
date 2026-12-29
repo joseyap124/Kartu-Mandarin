@@ -1,0 +1,255 @@
+# Pelajaran Pinyin HSK 1: satu untuk tiap bab (scripts/tulis.py menjelaskan bentuk tiap baris)
+
+@ hsk1-41 | Suku kata, bunyi, dan empat nada
+suku: 好 h ao hǎo = baik / 大 d a dà = besar / 你 n i nǐ = kamu
+nada: 妈 mā = ibu / 麻 má = rami / 马 mǎ = kuda / 骂 mà = memarahi
+dengar: ma1 ma2* ma3 ma4 | má: nada 2, naik seperti saat bertanya “Ya?”
+tabel: Bunyi awal | 4
+- Dari bibir: b bo1 = p pada “pagi”, tanpa hembusan / p po1 = p, tetapi napasnya dihembuskan / m mo1 = m pada “mana” / f fo2 = f pada “foto”
+- Dari ujung lidah: d de2 = t pada “tas”, tanpa hembusan / t te4 = t, tetapi napasnya dihembuskan / n ne4 = n pada “nama” / l le4 = l pada “lama”
+- Dari pangkal lidah: g ge1 = k pada “kaki”, tanpa hembusan / k ke1 = k, tetapi napasnya dihembuskan / h he1 = kh pada “akhir”
+hembus: b bā p pā / d dā t tā / g gē k kē
+dengar: da4 ta4* | tà: ada hembusan napas. dà tidak.
+dengar: bao3* pao3 | bǎo: tanpa hembusan. pǎo dengan hembusan.
+tabel: Bunyi akhir | 5
+- : a a1 = a pada “ada” / o o1 = o pada “toko”, bibir bulat / e e1 = e pada “emas”, dari belakang mulut / i yi1 = i pada “ini” / u wu1 = u pada “buku”
+- : ai ai4 = ai pada “sampai” / ei ei1 = ei pada “survei” / ao ao4 = au pada “pulau”, mulut lebih terbuka / ou ou1 = o, lalu ditutup dengan u / er er2 = e pada “emas”, ujung lidah ditarik ke atas
+- : an an1 = an pada “makan” / en en1 = e pada “emas” + n / ang ang2 = ang pada “orang” / eng eng1 = e pada “emas” + ng / ong dong1 = antara ung dan ong; contohnya dōng
+rakit: l ao 3 | n l h t | a ou ao an | lǎo seperti dalam 老师 (guru).
+rakit: t a 1 | d b t p | e a ai i | tā: 他 (dia, laki-laki) dan 她 (dia, perempuan) dibaca sama.
+ucap: 你好！ | Halo!
+
+@ hsk1-42 | j q x dan bibir bulat ü
+tabel: Tiga bunyi awal baru | 3 | Bibir melebar seperti tersenyum, ujung lidah di belakang gigi bawah.
+- : j ji1 = c pada “cinta”, tanpa hembusan / q qi1 = seperti j, tetapi napasnya dihembuskan / x xi1 = sy pada “syarat”, lebih tipis
+hembus: j jī q qī
+dengar: ji1 qi1* xi1 | qī: ada hembusan napas. jī tidak, dan xī hanya desis.
+tabel: Bunyi akhir dengan i | 3
+- : ia ya1 = i + a / ie ye3 = i + é pada “bebek” / iao yao1 = i + ao / iu you3 = i + ou, ditulis iu / ian yan1 = i + én, bukan “ian” / in yin1 = in pada “ingin” / iang yang2 = i + ang / ing ying1 = ing pada “kucing” / iong yong4 = i + ong, bibir bulat
+rakit: j iao 4 | j q x g | ia iao ie ao | jiào: 叫 (bernama).
+tabel: Bibir bulat: ü | 4 | Ucapkan i, lalu bulatkan bibir seperti u. Lidah tidak bergerak.
+- : ü yu2 = i dengan bibir bulat / üe yue4 = ü + é / üan yuan2 = ü + an / ün yun2 = ü + n
+dengar: yi3 wu3 yu3* | yǔ: lidah seperti i, bibir seperti u.
+ejaan: Tanpa bunyi awal, ada w atau y | Bunyinya sama, hanya tulisannya yang berubah.
+- i > yi yi1 / u > wu wu3 / ü > yu yu3 / ia > ya ya1 / iu > you you3 / üe > yue yue4
+ejaan: Titik ü menghilang | Sesudah j, q, x, dan y, u selalu dibaca ü. Hanya nü dan lü yang tetap bertitik.
+- jü > ju ju2 / qü > qu qu4 / xü > xu xu1 / nü > nü nv3 / lü > lü lv4 / nu > nu nu3
+rakit: x ie 4 | j q x h | i ie ia in | xiè seperti dalam 谢谢 (terima kasih).
+lafal: 请问 | jǐngwèn qǐngwèn* xǐngwèn qǐnwèn | qǐngwèn: permisi, mau bertanya.
+ucap: 你叫什么名字？ | Siapa namamu?
+
+@ hsk1-43 | zh ch sh r dan z c s
+tabel: Dua tempat lidah | 4 | Bunyi i di sini hanya memanjangkan bunyi awalnya: lidah tetap di tempat.
+- Ujung lidah ditarik ke belakang: zh zhi1 = c dengan lidah ditarik, tanpa hembusan / ch chi1 = seperti zh, napasnya dihembuskan / sh shi1 = sy dengan lidah ditarik / r ri4 = lidah seperti sh, tetapi bersuara; tidak digetarkan
+- Lidah di belakang gigi: z zi4 = ts pada “tsunami”, tanpa hembusan / c ci4 = ts, napasnya dihembuskan / s si1 = s pada “satu”
+hembus: zh zhī ch chī / z zì c cì
+dengar: shi4 si4* | sì: lidah di belakang gigi. shì: lidah ditarik ke belakang.
+dengar: zhu4* zu4 chu4 | zhù: lidah ditarik ke belakang, tanpa hembusan.
+dengar: zi4 ci4* si4 | cì: ada hembusan napas. zì tidak.
+tabel: Bunyi akhir dengan u | 4
+- : ua wa1 = u + a / uo wo3 = u + o / uai wai4 = u + ai / ui wei4 = u + ei, ditulis ui / uan wan3 = u + an / un wen4 = u + en, ditulis un / uang wang2 = u + ang
+ejaan: Tanpa bunyi awal, u menjadi w | Bunyinya sama.
+- ua > wa wa1 / uo > wo wo3 / uai > wai wai4 / ui > wei wei4 / uan > wan wan3 / un > wen wen4
+rakit: zh ong 1 | z zh ch j | ong ang eng un | zhōng seperti dalam 中国 (Tiongkok).
+rakit: sh ui 2 | s sh x zh | ui uo un ua | shuí: 谁 (siapa). Boleh juga shéi.
+lafal: 工作 | gōngzhuò gōngzuò* kōngzuò gōngcuò | gōngzuò: bekerja; pekerjaan.
+ucap: 你是哪国人？ | Kamu orang mana?
+
+@ hsk1-44 | Nada 3 yang berubah
+ubah: Nada 3 bertemu nada 3 | Yang pertama diucapkan naik seperti nada 2. Tulisannya tetap.
+- 你好 | nǐ hǎo | 2 3 | halo
+- 很好 | hěn hǎo | 2 3 | sangat baik
+- 也有 | yě yǒu | 2 3 | juga punya
+tanya: Bagaimana 很好 diucapkan? | hén hǎo* / hěn háo / hěn hǎo / hèn hǎo | Yang pertama naik: hén hǎo. Tulisannya tetap hěn hǎo. | 很好 hěn hǎo
+ubah: Nada 3 di depan nada lain | Cukup rendah, tidak naik lagi.
+- 老师 | lǎoshī | 6 1 | guru
+- 女儿 | nǚ’ér | 6 2 | anak perempuan
+- 请问 | qǐngwèn | 6 4 | permisi, mau bertanya
+tanya: Pada kata mana nada pertamanya naik? | 老师 / 你好* / 五岁 / 哪国 | Di 你好 dua nada 3 bertemu, jadi yang pertama naik. | 你好 nǐ hǎo
+kata: 九 | 六 七 九* 四 | jiǔ: sembilan.
+kata: 四 | 十 四* 千 七 | sì: empat, nada 4. shí: sepuluh, nada 2.
+rakit: j iu 3 | j q x zh | iu ou iao ie | jiǔ: 九 (sembilan).
+rakit: l iu 4 | n l r h | iu ou ui iao | liù: 六 (enam).
+lafal: 几口 | jǐ kǒu* qǐ kǒu jǐ gǒu jī kǒu | Ditulis jǐ kǒu, diucapkan jí kǒu: berapa orang.
+ucap: 我家有五口人。 | Keluarga saya lima orang.
+
+@ hsk1-45 | 不 dan 一 yang berubah
+ubah: 不 di depan nada 4 | bù menjadi bú, naik.
+- 不是 | bù shì | 2 4 | bukan
+- 不会 | bù huì | 2 4 | tidak bisa
+- 不太 | bù tài | 2 4 | tidak terlalu
+ubah: 不 di depan nada lain | Tetap bù.
+- 不忙 | bù máng | 4 2 | tidak sibuk
+- 不好 | bù hǎo | 4 3 | tidak baik
+- 不喜欢 | bù xǐhuan | 4 3 5 | tidak suka
+tanya: Bagaimana 不做 diucapkan? | bú zuò* / bù zuò | 做 bernada 4, jadi 不 naik: bú zuò. | 不做 bú zuò
+tanya: Bagaimana 不忙 diucapkan? | bú máng / bù máng* | 忙 bernada 2, jadi 不 tetap: bù máng. | 不忙 bù máng
+ubah: 一 juga berubah | Sendiri: yī. Di depan nada 4: yí. Di depan nada lain: yì.
+- 一 | yī | 1 | satu
+- 一岁 | yī suì | 2 4 | satu tahun
+- 一百 | yī bǎi | 4 3 | seratus
+- 一千 | yī qiān | 4 1 | seribu
+tanya: Bagaimana 一个 diucapkan? | yī gè / yí gè* / yì gè | 个 bernada 4, jadi 一 naik: yí gè. | 一个 yí gè
+tanya: Bagaimana 一些 diucapkan? | yī xiē / yí xiē / yì xiē* | 些 bernada 1, jadi 一 turun: yì xiē. | 一些 yìxiē
+rakit: x ing 1 | x s sh j | in ing eng iong | xīng seperti dalam 星期 (minggu).
+lafal: 喜欢 | xǐhuan* xǐfan sǐhuan xǐhuang | xǐhuan: suka. Suku kata keduanya ringan.
+ucap: 我不会做饭。 | Saya tidak bisa memasak.
+
+@ hsk1-46 | Bunyi -r di akhir kata
+ubah: 儿 di belakang kata | Ujung lidah ditarik ke atas di akhir suku kata. 儿 tidak dibaca sendiri.
+- 哪儿 | nǎr | 3 | di mana, ke mana
+- 这儿 | zhèr | 4 | di sini
+- 面条儿 | miàntiáor | 4 2 | mi
+tanya: Berapa suku kata 一点儿? | satu / dua* / tiga | yìdiǎnr: dua suku kata. 儿 menempel pada 点. | 一点儿 yìdiǎnr
+ubah: n di depan r tidak terdengar | wánr dibaca “wár”, diǎnr dibaca “diǎr”.
+- 一点儿 | yìdiǎnr | 4 3 | sedikit
+- 好玩儿 | hǎowánr | 6 2 | seru, menyenangkan
+tanya: Di kata mana 儿 dibaca sendiri? | 哪儿 / 面条儿 / 女儿* / 玩儿 | 女儿 nǚ’ér: dua suku kata. Begitu juga 儿子 érzi. | 女儿 nǚ’ér
+kata: 哪儿 | 哪 哪儿* 那 | nǎr: di mana, dengan bunyi r di akhir.
+rakit: ch i 1 | zh ch sh q | i e ü a | chī: 吃 (makan).
+rakit: sh ou 3 | s sh ch h | ao ou uo u | shǒu seperti dalam 手机 (ponsel).
+lafal: 超市 | cāoshì chāoshì* zhāoshì chāosì | chāoshì: supermarket.
+lafal: 东西 | dōngxi* tōngxi dōngshi dāngxi | dōngxi: barang.
+ucap: 你去哪儿？ | Kamu mau ke mana?
+
+@ hsk1-47 | Hembusan napas, dan n atau ng
+hembus: b bān p pān / d diàn t tiàn / g gān k kān / j jiàn q qiàn / zh zhōng ch chōng / z zài c cài
+dengar: ban4* pan4 | bàn: 半 (setengah). Tanpa hembusan.
+dengar: dian4* tian4 | diàn seperti dalam 电影 (film). Tanpa hembusan.
+dengar: zao3* cao3 | zǎo seperti dalam 早上 (pagi). Tanpa hembusan.
+tabel: n atau ng? | 2 | n: ujung lidah menempel di belakang gigi. ng: lidah mundur, mulut tetap terbuka.
+- : an an1 = an pada “makan” / ang ang2 = ang pada “orang” / en en1 = e pada “emas” + n / eng eng1 = e pada “emas” + ng / in yin1 = in pada “ingin” / ing ying1 = ing pada “kucing”
+dengar: shan4 shang4* | shàng seperti dalam 上课 (masuk kelas): lidah mundur di akhir.
+dengar: fen1* feng1 | fēn: 分 (menit). Ujung lidah menempel di akhir.
+dengar: xin4 xing4* | xìng seperti dalam 高兴 (senang): lidah mundur di akhir.
+rakit: sh ang 4 | sh s x zh | an ang ai ong | shàng seperti dalam 上午 (pagi hari).
+lafal: 电影 | diànyǐn tiànyǐng diànyǐng* dànyǐng | diànyǐng: film.
+kata: 晚上 | 早上 晚上* 上午 下午 | wǎnshang: malam.
+ucap: 现在几点？ | Sekarang jam berapa?
+
+@ hsk1-48 | Suku kata ringan dan bunyi yang mirip
+ubah: Suku kata yang ringan | Pendek, lemah, dan tidak punya tanda nada.
+- 妈妈 | māma | 1 5 | ibu
+- 孩子 | háizi | 2 5 | anak
+- 姐姐 | jiějie | 3 5 | kakak perempuan
+- 爸爸 | bàba | 4 5 | ayah
+tanya: Kata mana yang suku kata keduanya ringan? | 书店 / 桌子* / 医生 / 午饭 | zhuōzi: 子 ringan, tanpa tanda nada. | 桌子 zhuōzi
+lafal: 漂亮 | piàoliang* piāoliàng biàoliang piàoliàng | piàoliang: cantik. Suku kata keduanya ringan.
+dengar: xiao4* shao4 jiao4 | xiào seperti dalam 学校 (sekolah).
+dengar: neng2* leng2 nong2 | néng: 能 (bisa).
+dengar: wai4* wei4 huai4 | wài: 外 (luar).
+dengar: mao1* miao1 mou1 | māo: 猫 (kucing).
+rakit: x üe 2 | j q x sh | üe ie uo iao | xué seperti dalam 学校 (sekolah). Titik ü tidak ditulis sesudah x.
+rakit: q ian 2 | j q x k | ian in iang üan | qián: 前 (depan).
+lafal: 房间 | fángjiān* fánjiān fángjiāng hángjiān | fángjiān: kamar.
+kata: 医生 | 医院 医生* 一些 学生 | yīshēng: dokter.
+ucap: 你能看见我吗？ | Kamu bisa melihat saya?
+
+@ hsk1-49 | Di mana tanda nadanya?
+aturan: Di mana tanda nadanya?
+- Ada a atau e: selalu di situ. | hǎo xiè bái
+- Pada ou: di o. | gǒu dōu
+- Selain itu: di huruf hidup terakhir. | guì jiǔ
+tanda: xué 学 | shuǐ 水 | gǒu 狗 | duì 对 | biān 边 | liù 六
+dengar: ge1* ge2 ge3 ge4 | gē: 歌 (lagu), datar dan tinggi.
+dengar: ben1 ben2 ben3* ben4 | běn: 本, untuk menghitung buku.
+dengar: wan1 wan2* wan3 wan4 | wán: 玩 (bermain), naik.
+pola: 白天 | báitiān: siang hari.
+pola: 电视 | diànshì: televisi.
+pola: 学习 | xuéxí: belajar.
+lafal: 朋友 | péngyou* pèngyou béngyou péngyōu | péngyou: teman.
+kata: 椅子 | 桌子 椅子* 儿子 孩子 | yǐzi: kursi.
+ucap: 你会唱什么歌？ | Kamu bisa menyanyi lagu apa?
+
+@ hsk1-50 | Nada yang mengubah arti
+tanda: guì 贵 | qián 钱 | kuài 块 | shǎo 少 | yuán 元
+dengar: mai3* mai4 | mǎi: 买 (membeli). mài: menjual. Hanya nadanya yang berbeda.
+dengar: na3 na4* | nà: 那 (itu). nǎ: 哪 (yang mana).
+dengar: shi2* shi3 shi4 | shí: 十 (sepuluh). shì: 是 (adalah).
+pola: 商店 | shāngdiàn: toko.
+pola: 苹果 | píngguǒ: apel.
+pola: 便宜 | piányi: murah. Suku kata keduanya ringan.
+pola: 衣服 | yīfu: pakaian. Suku kata keduanya ringan.
+lafal: 怎么样 | zěnmeyàng* zhěnmeyàng zěnmeyàn zénmeyáng | zěnmeyàng: bagaimana.
+kata: 杯子 | 桌子 包子 杯子* 饺子 | bēizi: gelas.
+ucap: 这件衣服多少钱？ | Baju ini berapa harganya?
+
+@ hsk1-51 | Nada 2 atau nada 3?
+aturan: Nada 2 atau nada 3?
+- Nada 2 langsung naik. | dú xué shuí
+- Nada 3 turun dulu sampai rendah, lalu naik. | zhǎo nǎ xiǎo
+dengar: du2* du3 | dú: 读 (membaca). Langsung naik.
+dengar: zhao2 zhao3* | zhǎo: 找 (mencari). Turun dulu.
+dengar: qi2 qi3* | qǐ seperti dalam 起床 (bangun tidur).
+kata: 那里 | 哪里 那里* | nàlǐ: di sana. nǎlǐ: di mana.
+pola: 昨天 | zuótiān: kemarin.
+pola: 起床 | qǐchuáng: bangun tidur.
+pola: 睡觉 | shuìjiào: tidur.
+pola: 大学 | dàxué: universitas.
+tanda: shuō 说 | shuì 睡 | jiào 觉 | zài 在
+lafal: 知道 | zīdào zhīdào* chīdào zhīdòu | zhīdào: tahu.
+ucap: 你在找什么？ | Kamu sedang mencari apa?
+
+@ hsk1-52 | Mendengar kata tentang cuaca
+kata: 雪 | 水 雪* 学 说 | xuě: salju.
+kata: 雨 | 五 一 雨* 女 | yǔ: hujan.
+kata: 热 | 了 热* 冷 二 | rè: panas.
+dengar: re4* le4 | rè: lidah ditarik ke belakang. lè: ujung lidah menempel di gusi.
+dengar: leng3* neng3 | lěng: 冷 (dingin).
+rakit: x üe 3 | x sh s q | üe ie uo ü | xuě: 雪 (salju).
+rakit: r e 4 | r l n h | e a ou i | rè: 热 (panas).
+pola: 天气 | tiānqì: cuaca.
+pola: 公司 | gōngsī: perusahaan.
+pola: 看病 | kànbìng: berobat.
+pola: 下雨 | xià yǔ: turun hujan.
+lafal: 生病 | shēngbìng* shēnbìng shēngbìn sēngbìng | shēngbìng: jatuh sakit.
+ucap: 今天太冷了！ | Hari ini dingin sekali!
+
+@ hsk1-53 | Mendengar kata saat bertanya
+kata: 茶 | 车 茶* 吃 他 | chá: teh.
+kata: 面包 | 面包* 面条儿 牛奶 米饭 | miànbāo: roti.
+dengar: qing3* jing3 xing3 | qǐng: 请 (silakan; tolong).
+dengar: mai3 mai4* | mài: 卖 (menjual). mǎi: 买 (membeli).
+pola: 鸡蛋 | jīdàn: telur ayam.
+pola: 问题 | wèntí: pertanyaan; masalah.
+pola: 早饭 | zǎofàn: sarapan.
+pola: 先生 | xiānsheng: Tuan; suami. Suku kata keduanya ringan.
+tanda: gěi 给 | tiān 天 | shuǐ 水 | hòu 后
+rakit: g ei 3 | g k h zh | ei ai en ui | gěi: 给 (memberi).
+lafal: 一下 | yīxià yíxià* yìxià yíjià | 下 bernada 4, jadi 一 naik: yíxià.
+ucap: 我可以坐这儿吗？ | Boleh saya duduk di sini?
+
+@ hsk1-54 | Nada kalimat: berita dan pertanyaan
+lagu: Akhir kalimat yang naik atau turun | Nada tiap kata tetap. Yang berubah tinggi suara di akhir kalimat.
+- 她是中学生。 | turun | Dia murid sekolah menengah.
+- 她是中学生吗？ | naik | Apakah dia murid sekolah menengah?
+- 你会写汉字。 | turun | Kamu bisa menulis hanzi.
+- 你会写汉字？ | naik | Kamu bisa menulis hanzi?
+arah: 你会说汉语吗？ | naik | Pertanyaan dengan 吗 naik di akhir.
+arah: 我明年去中国。 | turun | Kalimat berita turun di akhir.
+kata: 汉字 | 汉语 汉字* 孩子 名字 | Hànzì: aksara Tionghoa.
+kata: 上学 | 小学 中学 上学* 大学 | shàngxué: bersekolah.
+pola: 中午 | zhōngwǔ: tengah hari.
+pola: 火车 | huǒchē: kereta api.
+pola: 明年 | míngnián: tahun depan.
+lafal: 听见 | tīngjiàn* tīnjiàn dīngjiàn tīngjiàng | tīngjiàn: mendengar.
+lafal: 说话 | shuōhuà* suōhuà shuōfà shōuhuà | shuōhuà: berbicara.
+ucap: 你会写汉字吗？ | Kamu bisa menulis hanzi?
+
+@ hsk1-55 | Nada kalimat: empat jenis kalimat
+lagu: Empat jenis kalimat | Dengarkan akhir kalimatnya.
+- 我爱我的家人。 | turun | Berita: Saya mencintai keluarga saya.
+- 你去年来中国了吗？ | naik | Pertanyaan dengan 吗: Tahun lalu kamu datang ke Tiongkok?
+- 你住哪儿？ | turun | Pertanyaan dengan kata tanya: Kamu tinggal di mana?
+- 我们去看电影吧！ | turun | Ajakan: Ayo kita pergi menonton film!
+- 太好玩儿了！ | turun | Seruan: Seru sekali!
+arah: 飞机几点到？ | turun | Kata tanyanya sudah ada (几), jadi akhir kalimat tidak naik.
+arah: 你是坐飞机来的吗？ | naik | Pertanyaan dengan 吗 naik di akhir.
+arah: 真好玩儿！ | turun | Seruan turun tegas di akhir.
+kata: 时间 | 小时 时间* 时候 房间 | shíjiān: waktu.
+kata: 去年 | 今年 明年 去年* 前年 | qùnián: tahun lalu.
+pola: 飞机 | fēijī: pesawat.
+pola: 家人 | jiārén: keluarga.
+pola: 小时 | xiǎoshí: jam (lamanya).
+lafal: 好玩儿 | hǎowánr* hǎowáng hǎowǎnr hàowánr | hǎowánr: seru. n tidak terdengar: “hǎowár”.
+ucap: 你什么时候去中国？ | Kapan kamu pergi ke Tiongkok?

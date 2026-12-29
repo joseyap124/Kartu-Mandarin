@@ -233,18 +233,25 @@ test('the words of a sentence light up as they are said, and the button that was
   });
   await watchLit(page);
   const bare = (t) => t.replace(/[^\p{Script=Han}]/gu, '');
-  const lineOf = (n) => page.evaluate((k) => { const c = document.querySelectorAll('#tale .rtext')[k].cloneNode(true); c.querySelectorAll('rt').forEach((r) => r.remove()); return c.textContent; }, n);
+  const lineOf = (n) => page.evaluate((k) => { const c = document.querySelectorAll('#stage #tale .rtext, #stage .l-bub .rtext')[k].cloneNode(true); c.querySelectorAll('rt').forEach((r) => r.remove()); return c.textContent; }, n);
   const play = async (n) => {
     await quiet(page);
     await page.evaluate(() => { window.__lit.length = 0; window.__waves.clear(); });
-    await page.locator('.line [data-say]').nth(n).click();
+    await page.locator('#stage .line [data-say], #stage .l-bub [data-say]').nth(n).click();
     await page.waitForFunction(() => window.__lit.length > 3); await quiet(page);
     return page.evaluate(() => ({ lit: window.__lit, waves: [...window.__waves] }));
   };
   for (const voice of ['tts', 'rec']) {
     if (voice === 'rec') { await goTo(page, '#settings', '#sentVoice'); await page.locator('#sentVoice input[value=rec]').check(); }
-    await goTo(page, '#langkah/hsk1-44-cerita-1', '#tale .line');
-    // A new line is said by itself.
+    // In a scene: what someone says is heard by itself, and again with the button in the bubble.
+    await goTo(page, '#langkah/hsk1-44-teks-1', '.l-title');
+    await page.evaluate(() => { window.__lit.length = 0; });
+    await page.locator('#cont').click(); await page.waitForFunction(() => window.__lit.length > 3); await quiet(page);
+    const scene = await play(0);
+    assert.equal(scene.lit.join('').replace(/\+/g, ''), bare(await lineOf(0))); assert.deepEqual(scene.waves, ['Dengarkan kalimat']);
+    // In a story: a new line is said by itself.
+    await page.evaluate(() => { window.__lit.length = 0; });
+    await goTo(page, '#langkah/hsk2-31-teks-4', '#tale .line');
     await page.waitForFunction(() => window.__lit.length > 3); await quiet(page);
     await page.evaluate(() => { window.__lit.length = 0; });
     await page.locator('#cont').click(); await page.waitForFunction(() => window.__lit.length > 3);
@@ -256,7 +263,7 @@ test('the words of a sentence light up as they are said, and the button that was
   }
   // In traditional hanzi the voice still reads the simplified sentence.
   await page.evaluate(() => { const k = 'kartu-mandarin.v1'; const s = JSON.parse(localStorage.getItem(k)); s.set.script = 'trad'; localStorage.setItem(k, JSON.stringify(s)); });
-  await page.goto(`${URL}?trad#langkah/hsk1-44-cerita-2`); await page.waitForSelector('#tale .line');
+  await page.goto(`${URL}?trad#langkah/hsk1-44-teks-2`); await page.locator('#cont').click(); await page.waitForSelector('.l-bub');
   await page.evaluate(() => { HTMLMediaElement.prototype.play = function play() { setTimeout(() => this.dispatchEvent(new Event('ended')), 30); return Promise.resolve(); }; });
   await watchLit(page); await landed(page); await page.waitForTimeout(200);
   const { lit } = await play(0);
@@ -281,7 +288,7 @@ test('Android: the phone\'s voice says which word it is at, and the word lights 
   const errors = []; page.on('pageerror', (e) => errors.push(e.message));
   await page.route('https://raw.githubusercontent.com/**', (r) => r.abort()); await page.route('https://api.github.com/**', (r) => r.abort());
   await page.goto(URL); await skipWelcome(page); await watchLit(page);
-  await goTo(page, '#langkah/hsk1-44-cerita-2', '#tale .line');
+  await goTo(page, '#langkah/hsk1-44-teks-2', '.l-title'); await page.locator('#cont').click();
   await page.waitForFunction(() => window.__lit.length > 3); await quiet(page);
   assert.deepEqual(await page.evaluate(() => window.__lit), ['王', '老师', '他', '是', '谁'], 'a word once, however many characters it has');
   await page.locator('#cont').click(); await page.waitForFunction(() => window.__lit.length > 8);

@@ -7,7 +7,8 @@
 A chapter is learned around its story, and its title is a topic of the official HSK 3.0 syllabus. The story comes
 from readings.json; this file adds what it does not have: the title, the situation, and the grammar the story
 shows. The words of a level are the cards of its sets (hsk2-01 … by kind of word), and each of them is learned in
-one chapter, one whose story has it (share_words). Run it again after changing the stories, the grammar
+one chapter, one whose story has it (share_words). The pictures and
+places are those of gambar.txt (gambar.py). Run it again after changing the stories, the grammar
 points or the sets of a level; run readings.py again after changing a title.
 
 Source format (one chapter per "@" block):
@@ -48,7 +49,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from readings import tokens, LEVEL, HAN  # noqa: E402
+from gambar import source as pictures  # noqa: E402
 from grammar import above_level, answers_of, build_example, build_question, leaks  # noqa: E402
+from tulis import titles as writing_titles  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 PART = 11  # sentences of a story read in one go
@@ -191,7 +194,6 @@ def in_parts(sizes):
 def story_parts(c, story, errs, stats):
     """The parts of a long story and what is asked after each: ([sentences], [[[question, sentence], …], …])."""
     parts = in_parts([len(p) for p in story['ps']])
-    if len(parts) == 1 and not c['at'] and not c['ask']: return None
     total = sum(parts)
     if len(c['at']) != len(story['q']): errs.append(f"* menyebut {len(c['at'])} kalimat untuk {len(story['q'])} soal bacaan")
     asked = [[k, at] for k, at in enumerate(c['at'])]
@@ -207,6 +209,42 @@ def story_parts(c, story, errs, stats):
         if not out[-1]: errs.append(f'bagian {len(out)} (kalimat {end + 1}–{end + n}) belum punya soal')
         end += n
     return parts, out
+
+
+def part_texts(parts, story, words, gs):
+    """A long story is learned part by part, as a chapter of several texts is: the words of each part, those that stand there first."""
+    lines, out, start, char = [s[0] for para in story['ps'] for s in para], [], 0, 0
+    for n, size in enumerate(parts):
+        stop = char + sum(map(len, lines[start:start + size]))
+        mine = [i for i, at in words.items() if char <= at < stop or (n + 1 == len(parts) and at >= stop)]
+        out.append({'w': len(mine), 'k': by_set(mine)})
+        start, char = start + size, stop
+    return out
+
+
+def drawn_people():
+    """The people drawn in web/lib/people.js, by the name the texts call them."""
+    code = (ROOT / 'web/lib/people.js').read_text(encoding='utf-8')
+    return {a or b for a, b in re.findall(r"^  (?:'([^'/]+)(?:/\w)?'|([\u4e00-\u9fff]+)):", code[code.index('const WHO'):], re.M)}
+
+
+def cast(story, sizes, known):
+    """Who is seen in each text: [[name, voice], …], whoever speaks in a dialogue, else whoever is told about, at most three."""
+    lines, out = [s[0] for para in story['ps'] for s in para], []
+    texts = story.get('tx') or [{} for _ in sizes]
+    for size, x in zip(sizes, texts):
+        text = ''.join(lines[:size]); del lines[:size]
+        speakers = list(dict.fromkeys(n for n in x.get('by') or [] if n))
+        if not speakers:
+            # 小月 before 月…: a longer name hides the shorter one in it.
+            hits = {}
+            for n in sorted(known, key=len, reverse=True):
+                if n in ('大家', '同学', '学生', '老师', '先生', '老板', '男人', '女士', '老人', '邻居', '同学们'): continue
+                at = text.find(n)
+                if at >= 0: hits[n] = at; text = text.replace(n, '〇' * len(n))
+            speakers = sorted(hits, key=hits.get)
+        out.append([[n, *story.get('by', {}).get(n, ['', ''])[1:]] if n in story.get('by', {}) else [n] for n in speakers[:3]])
+    return out
 
 
 def in_texts(lv, story, words, gs, errs, stats):
@@ -243,6 +281,9 @@ def main():
     syllabus = json.loads((ROOT / 'scripts/bab/topik.json').read_text())
     lessons = json.loads((ROOT / 'scripts/bab/pola.json').read_text())
     problems, stats = 0, dict.fromkeys(('n', 'long', 'short', 'qn', 'qlong', 'qshort'), 0)
+    extra = writing_titles()  # the Pinyin and Hanzi lessons
+    icons, scenes = pictures()
+    people = drawn_people()
     first, files = {}, {}  # the first block of each point, the chapters of each level
     answers, gaps = answers_of('grammar', 'bab'), []
     for f in sorted((ROOT / 'scripts/bab').glob('hsk*.txt')):
@@ -325,8 +366,14 @@ def main():
             if 'tx' in story:
                 if c['at'] or c['ask']: errs.append('cerita berisi beberapa teks: soal ditulis di ceritanya')
                 *parts, texts = in_texts(lv, story, share[c['id']], gs, errs, stats)
-            else: parts = story_parts(c, story, errs, stats)
-            print(f"{c['id']} {c['t']} · {story['t']} ({len(share[c['id']])} kata): {' · '.join(g['w'] for g in gs)} ({len(gs) + sum(len(g['x']) for g in gs)} soal)" + (f" · kata per teks {' '.join(str(x['w']) for x in texts)}, hanzi {story['n']}" if texts else ''))
+            else:
+                parts = story_parts(c, story, errs, stats)
+                texts = part_texts(parts[0], story, share[c['id']], gs)
+            # The picture of the chapter on the map, and the place where each text is set (scripts/bab/gambar.txt).
+            icon, places = scenes.get(c['id'], ('', []))
+            if not icon or len(places) != (len(story['tx']) if 'tx' in story else 1): errs.append(f"gambar.txt: perlu satu gambar dan {len(story.get('tx', [1]))} tempat")
+            for k, (x, who) in enumerate(zip(texts, cast(story, parts[0], people))): x.update(pl=places[min(k, len(places) - 1)] if places else 'rumah', **({'by': who} if who else {}))
+            print(f"{c['id']} {c['t']} · {story['t']} ({len(share[c['id']])} kata): {' · '.join(g['w'] for g in gs)} ({len(gs) + sum(len(g['x']) for g in gs)} soal)" + (f" · kata per teks {' '.join(str(x['w']) for x in texts)}, hanzi {story['n']}" if 'tx' in story else ''))
             if above: errs.append('DI ATAS LEVEL: ' + ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items()))
             if report['unknown']: errs.append('TIDAK DI KAMUS: ' + ' '.join(sorted(report['unknown'])))
             for key in ('di', 'dei', 'guo'):
@@ -340,8 +387,8 @@ def main():
             for e in errs: print('   ', e); problems += 1
             if '-v' in sys.argv:
                 for r in report['poly']: print('   ', r)
-            out.append({'id': c['id'], 'lv': lv, 'n': len(out) + 1, 't': c['t'], 'can': c['can'], 'w': len(share[c['id']]), 'k': by_set(share[c['id']]), 'h': ' '.join(words[i] for i in share[c['id']]),
-                        'r': story['id'], 'rt': story['t'], 'ri': story['ti'], 'sit': c['sit'], **({'c': parts[0], 'cq': parts[1]} if parts else {}), **({'tx': texts} if texts else {}), 'g': gs})
+            out.append({'id': c['id'], 'lv': lv, 'n': len(out) + 1, 't': c['t'], 'can': c['can'], **extra.get(c['id'], {}), 'w': len(share[c['id']]), 'k': by_set(share[c['id']]), 'h': ' '.join(words[i] for i in share[c['id']]),
+                        'r': story['id'], 'rt': story['t'], 'ri': story['ti'], 'sit': c['sit'], 'i': icon, 'c': parts[0], 'cq': parts[1], 'tx': texts, 'g': gs})
         miss = [i for i, p in points.items() if p['lv'] == lv and i not in used]
         if miss: print(f'HSK {lv}: pola yang belum dipakai:', ' '.join(miss)); problems += lv not in BOOK
         gone = [t for t, subs in syllabus[str(lv)].items() if all((t, x) in open_topics for x in subs)]

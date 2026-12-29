@@ -1,0 +1,239 @@
+# Kalimat yang bagian-bagiannya diganti-ganti, satu tabel untuk tiap pola bab (scripts/rangkai.py)
+
+@ hsk1-41 1
+= [1]，您好！ | Halo, {1}!
+Siapa: 老师 = Bu Guru / 王老师 = Guru Wang / 小月老师 = Guru Xiao Yue
+
+@ hsk1-41 2
+= [1]，[2]！ | {2}, {1}!
+Siapa: 大家 = semuanya / 同学们 = teman-teman
+Salam: 你们好 = halo / 谢谢 = terima kasih / 再见 = sampai jumpa
+
+@ hsk1-41 3
+= 谢谢[1]！ | Terima kasih, {1}!
+Siapa: 老师 = Bu Guru / 大家 = semuanya / 同学们 = teman-teman / 王老师 = Guru Wang
+
+@ hsk1-42 1
+= [1]叫[2]。 | Nama {1} {2}.
+Siapa: 我 = saya / 你 = kamu / 老师 = guru itu
+Nama: 小月 = Xiao Yue / 大文 = Da Wen / 安妮 = Ani
+
+@ hsk1-42 2
+= [1]不是[2]。 | {1} bukan {2}.
+Siapa: 我 = saya / 安妮 = Ani / 大文 = Da Wen
+Apa: 老师 = guru / 学生 = mahasiswa / 你同学 = teman kelasmu
+
+@ hsk1-42 3
+= [1]也[2]。 | {1} juga {2}.
+Siapa: 我 = saya / 大家 = semua orang / 老师 = guru itu
+Apa: 很高兴 = senang / 认识安妮 = mengenal Ani / 认识大文 = mengenal Da Wen
+
+@ hsk1-43 1
+= [1][2][3]。 | {1} {2} {3}.
+Siapa: 我 = saya / 她 = dia / 安妮 = Ani
+Ya, bukan: 是 = adalah / 不是 = bukan
+Apa: 中国人 = orang Tiongkok / 印尼人 = orang Indonesia / 学生 = mahasiswa
+
+@ hsk1-43 2
+= 这是[1]的[2]。 | Ini {2} {1}.
+Siapa: 大文 = Da Wen / 安妮 = Ani / 我 = saya
+Siapa dia: 老师 = guru / 同学 = teman kelas / 姐姐 = kakak perempuan
+
+@ hsk1-43 3
+= [1][2]吗？ | Apakah {1} {2}?
+Siapa: 你 = kamu / 你们 = kalian / 你姐姐 = kakakmu
+Apa: 忙 = sibuk / 高兴 = senang / 是老师 = guru
+
+@ hsk1-44 1
+= [1][2][3]。 | {1} {2} {3}.
+Siapa: 我 = saya / 安妮 = Ani / 我们老师 = guru kami
+Punya: 有 = punya / 没有 = tidak punya
+Siapa dia: 姐姐 = kakak perempuan / 妹妹 = adik perempuan / 孩子 = anak
+
+@ hsk1-44 2
+= 我们家有[1]个[2]。 | Di keluarga kami ada {1} {2}.
+Berapa: 一 = satu / 两 = dua / 五 = lima
+Siapa: 孩子 = anak / 女儿 = anak perempuan / 儿子 = anak laki-laki
+
+@ hsk1-44 3
+= 我[1]，你呢？ | Saya {1}. Kalau kamu?
+Apa: 很忙 = sibuk / 是学生 = mahasiswa / 今年二十岁 = tahun ini berumur dua puluh / 有一个哥哥 = punya satu kakak laki-laki
+
+@ hsk1-44 4
+= 我们有[1]个[2]。 | Kami punya {1} {2}.
+Berapa: 三百零四 = tiga ratus empat / 八百零六 = delapan ratus enam / 四千九百 = empat ribu sembilan ratus
+Siapa: 学生 = mahasiswa / 老师 = guru
+
+@ hsk1-45 1
+= 今天[1]月[2]号，星期[3]。 | Hari ini hari {3}, tanggal {2} {1}.
+Bulan: 二 = Februari / 六 = Juni / 十 = Oktober
+Tanggal: 三 = tiga / 十五 = lima belas / 二十八 = dua puluh delapan
+Hari: 一 = Senin / 四 = Kamis / 六 = Sabtu
+
+@ hsk1-45 2
+= [1]会[2]。 | {1} bisa {2}.
+Siapa: 我 = saya / 大文 = Da Wen / 妈妈 = Ibu
+Apa: 做饭 = memasak / 做饺子 = membuat pangsit / 做面条儿 = membuat mi
+
+@ hsk1-45 3
+= [1][2]。 | {1} hari {2}.
+Kapan: 今天 = hari ini / 十号 = tanggal sepuluh / 十五号 = tanggal lima belas
+Hari: 星期天 = Minggu / 星期五 = Jumat / 星期三 = Rabu
+
+@ hsk1-46 1
+= [1]想买[2]。 | {1} ingin membeli {2}.
+Siapa: 我 = saya / 姐姐 = Kakak / 大文 = Da Wen
+Apa: 新手机 = ponsel baru / 新电脑 = komputer baru / 一些菜 = sayuran
+
+@ hsk1-46 2
+= [1]去超市买[2]。 | {1} pergi ke supermarket membeli {2}.
+Siapa: 我 = saya / 妈妈 = Ibu / 我们 = kami
+Apa: 牛奶 = susu / 包子 = bakpao / 一些东西 = beberapa barang
+
+@ hsk1-46 3
+= [1]怎么[2]？ | Bagaimana cara {1} {2}?
+Siapa: 你 = kamu / 我们 = kita / 你妈妈 = ibumu
+Apa: 去超市 = pergi ke supermarket / 做饺子 = membuat pangsit / 做面条儿 = membuat mi
+
+@ hsk1-47 1
+= 现在[1]点[2]。 | Sekarang pukul {1} lewat {2} menit.
+Jam: 两 = dua / 七 = tujuh / 九 = sembilan
+Menit: 半 = tiga puluh / 十_分 = sepuluh / 二十_分 = dua puluh
+
+@ hsk1-47 2
+= [1]，还有[2]分钟呢！ | {1}, kan masih ada {2} menit!
+Awal: 没事 = tidak apa-apa / 对 = benar
+Berapa: 五 = lima / 十 = sepuluh / 二十 = dua puluh
+
+@ hsk1-47 3
+= [1][2]点[3]。 | {1} {3} jam {2}.
+Siapa: 我 = saya / 姐姐 = Kakak / 我们 = kami
+Kapan: 早上八 = delapan pagi / 上午九 = sembilan pagi / 下午两 = dua siang
+Apa: 上班 = masuk kerja / 上课 = masuk kelas / 休息 = beristirahat
+
+@ hsk1-47 4
+= [1]我们[2]吧！ | {1} ayo kita {2}!
+Kapan: 明天 = besok / 晚上 = nanti malam / 星期天 = hari Minggu
+Apa: 去看电影 = pergi menonton film / 做饺子 = membuat pangsit / 在家休息 = beristirahat di rumah
+
+@ hsk1-48 1
+= [1]在[2]工作。 | {1} bekerja di {2}.
+Siapa: 姐姐 = Kakak / 我爸爸 = ayahku / 大文的妈妈 = ibu Da Wen
+Di mana: 学校 = sekolah / 医院 = rumah sakit / 超市 = supermarket
+
+@ hsk1-48 2
+= [1]能[2]吗？ | Bisakah {1} {2}?
+Siapa: 你 = kamu / 你们 = kalian / 你姐姐 = kakakmu
+Apa: 看见那边的书店 = melihat toko buku di sana / 明天去学校 = pergi ke sekolah besok / 下班后去超市 = pergi ke supermarket sepulang kerja
+
+@ hsk1-48 3
+= [1]在[2]。 | {1} ada di {2}.
+Apa: 猫 = kucing itu / 我的手机 = ponselku / 你的电脑 = komputermu
+Di mana: 桌子下 = bawah meja / 房间里 = dalam kamar / 我们家里 = dalam rumah kami
+
+@ hsk1-49 1
+= [1]有[2]。 | Di {1} ada {2}.
+Di mana: 桌子上 = atas meja / 椅子上 = atas kursi / 房间里 = dalam kamar
+Apa: 一本书 = sebuah buku / 一只{zhī}猫 = seekor kucing / 很多东西 = banyak barang
+
+@ hsk1-49 2
+= [1]第[2]个[3]。 | {1} yang {2} {3}.
+Siapa: 我 = saya / 安妮 = Ani / 我朋友 = teman saya
+Urutan: 一 = pertama / 二 = kedua / 三 = ketiga
+Apa: 唱歌 = bernyanyi / 去 = pergi
+
+@ hsk1-49 3
+= [1][2]在[3]学习。 | {2} {1} belajar di {3}.
+Siapa: 我 = saya / 安妮 = Ani / 妹妹 = Adik
+Kapan: 白天 = siang hari / 晚上 = malam hari / 星期天 = hari Minggu
+Di mana: 学校 = sekolah / 家 = rumah / 朋友家 = rumah teman
+
+@ hsk1-50 1
+= [1][2]块钱。 | {1} harganya {2} yuan.
+Apa: 这些苹果 = apel-apel ini / 这些包子 = bakpao-bakpao ini / 这本书 = buku ini
+Harga: 十 = sepuluh / 二十五 = dua puluh lima / 三十 = tiga puluh
+
+@ hsk1-50 2
+= [1][2]！ | {1} {2}!
+Apa: 这边的杯子 = gelas di sebelah sini / 你的手机 = ponselmu / 那儿的椅子 = kursi di sana
+Bagaimana: 真好看 = bagus sekali / 不贵 = tidak mahal / 真便宜 = murah sekali
+
+@ hsk1-50 3
+= [1]怎么样？ | Bagaimana {1}?
+Apa: 这件衣服 = baju ini / 你的新工作 = pekerjaan barumu / 那儿的商店 = toko di sana / 今天的电影 = film hari ini
+
+@ hsk1-51 1
+= [1]在[2]。 | {1} sedang {2}.
+Siapa: 我 = saya / 爸爸 = Ayah / 大文 = Da Wen
+Apa: 找车 = mencari mobil / 开车 = menyetir / 看电视 = menonton televisi
+
+@ hsk1-51 2
+= [1][2]？ | {1} {2} atau tidak?
+Siapa: 你 = kamu / 你们 = kalian / 他 = dia
+Apa: 有没有弟弟 = punya adik laki-laki / 会不会唱歌 = bisa bernyanyi / 要_不_要去看电影 = mau pergi menonton film
+
+@ hsk1-51 3
+= [1]要[2]。 | {1} mau {2}.
+Siapa, kapan: 明天我 = besok saya / 星期天我们 = hari Minggu kami / 晚上他 = nanti malam dia
+Apa: 去看电影 = pergi menonton film / 在家学习 = belajar di rumah / 去买衣服 = pergi membeli baju
+
+@ hsk1-52 1
+= [1][2]了！ | {1} turun {2}!
+Di mana: 这里 = di sini / 外边 = di luar / 学校那边 = di sekolah sana
+Apa: 下雨 = hujan / 下雪 = salju
+
+@ hsk1-52 2
+= [1]太[2]了！ | {1} terlalu {2}!
+Kapan, di mana: 今天 = hari ini / 这里 = di sini / 外边 = di luar / 房间里 = di dalam kamar
+Bagaimana: 冷 = dingin / 热 = panas
+
+@ hsk1-52 3
+= [1][2]了。 | {1} {2}.
+Siapa: 我 = saya / 哥哥 = Kakak / 大文 = Da Wen
+Apa: 生病 = jatuh sakit / 好 = sudah sembuh / 不去 = tidak jadi pergi
+
+@ hsk1-53 1
+= [1]可以[2]吗？ | Boleh {1} {2}?
+Siapa: 我 = saya / 我们 = kami
+Apa: 坐这儿 = duduk di sini / 看电视 = menonton televisi / 买这个 = membeli yang ini
+
+@ hsk1-53 2
+= [1][2]一下。 | {1}, tolong {2} sebentar.
+Siapa: 王老师，请您 = Guru Wang / 大文，请你 = Da Wen / 请大家 = semuanya
+Apa: 看 = lihat / 来 = datang ke sini / 找 = cari
+
+@ hsk1-53 3
+= 我给[1][2]。 | Saya memberi {1} {2}.
+Siapa: 你 = kamu / 妹妹 = Adik / 大文 = Da Wen
+Apa: 一本书 = sebuah buku / 一些水果 = sedikit buah / 一半面包 = separuh roti
+
+@ hsk1-54 1
+= [1]我[2]。 | {1} saya {2}.
+Kapan: 昨天 = kemarin / 早上 = tadi pagi / 星期天 = hari Minggu
+Apa: 写了一百个汉字 = menulis seratus hanzi / 买了三本书 = membeli tiga buku / 吃了两个苹果 = makan dua apel
+
+@ hsk1-54 2
+= [1]都[2]。 | {1} semua {2}.
+Siapa: 她们 = mereka / 我们 = kami / 我的朋友 = teman-teman saya
+Apa: 是中学生 = murid sekolah menengah / 喜欢唱歌 = suka bernyanyi / 会写汉字 = bisa menulis hanzi
+
+@ hsk1-54 3
+= [1]在[2]睡觉。 | {1} tidur di {2}.
+Siapa: 猫 = kucing itu / 弟弟 = Adik / 爸爸 = Ayah
+Di mana: 房间里 = dalam kamar / 椅子上 = atas kursi / 车里 = dalam mobil
+
+@ hsk1-55 1
+= 我[1]，还[2]。 | Saya {1}, dan juga {2}.
+Yang satu: 要买水果 = mau membeli buah / 想去看电影 = ingin pergi menonton film / 要学习汉语 = mau belajar bahasa Mandarin
+Yang lain: 要买衣服 = mau membeli baju / 想吃饺子 = ingin makan pangsit / 要给妈妈打电话 = mau menelepon Ibu
+
+@ hsk1-55 2
+= [1]对我很好，[2]也对我很好。 | {1} baik kepada saya, {2} juga.
+Siapa: 你 = kamu / 大文 = Da Wen / 王老师 = Guru Wang
+Siapa juga: 小月 = Xiao Yue / 你的家人 = keluargamu / 我的同学们 = teman-teman kelas saya
+
+@ hsk1-55 3
+= [1]会[2]，还会[3]。 | {1} bisa {2}, bisa {3} juga.
+Siapa: 你 = kamu / 安妮 = Ani / 我哥哥 = kakak saya
+Yang satu: 说汉语 = berbahasa Mandarin / 唱歌 = bernyanyi
+Yang lain: 写汉字 = menulis hanzi / 做饺子 = membuat pangsit / 开车 = menyetir

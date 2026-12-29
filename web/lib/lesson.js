@@ -1,15 +1,21 @@
-// Learning a chapter ("Belajar per bab"): its five steps, how far someone is, and what each step
-// asks. Pure functions, tested in test/lesson.test.js; the screens are in app.js. The content comes
-// from lessons-1.json … (scripts/bab.py), the story from readings.json, and the words, each with an
-// example sentence, from the HSK sets: a chapter takes its words from several (ch.k: set → card numbers).
+// Learning a chapter (the tab Belajar): its lessons, how far someone is, and what each lesson asks. Pure functions,
+// tested in test/lesson.test.js; the screens are in app.js and lib/play.js. The content comes from lessons-1.json …
+// (scripts/bab.py), the story from readings.json, and the words, each with an example sentence, from the HSK sets: a
+// chapter takes its words from several (ch.k: set → card numbers).
 //
-// Saved per chapter in S.path['hsk5-03'], numbers only, so that two devices merge by the larger one:
-//   v, c    parts of the words, of the story finished     g, k   grammar, sentences finished (1)
-//   cr, cn  a story in parts: answers right, asked        t      best score of the test, percent
-//   d       when the test was passed                      at     last time a step was finished
-// Until 2.0.5 the parts of the words were counted in `w`: those of one set, which a chapter no longer has.
-// A chapter made of several texts (ch.tx, HSK 1 to 4) is learned text by text: words, text, grammar. Each text has numbers
-// of its own then, told apart by a letter: va, ca, ga for the first one, vb … for the second, and ra, rb … answers right.
+// A chapter has a lesson for each of its texts (ch.tx; HSK 5 and 6: for each part of its one long story), then one that
+// builds and says sentences, and the test. Some begin with a Pinyin lesson (ch.py) or have one about hanzi (ch.hz). The
+// lesson of a text goes through stages: the scene, its words, its patterns, and a role to play in a dialogue. Each of
+// them is saved when it is finished, so that a lesson left halfway goes on there.
+//
+// Saved per chapter in S.path['hsk5-03'], numbers only, so that two devices merge by the larger one. A letter tells the
+// texts apart: va, ca, ga are the words (in parts), scene and patterns of the first one, vb … those of the second.
+//   v?, c?, g?, p?  stages of a text finished (words: how many parts)     r?   questions about it answered right
+//   s?, sk          stars of a text, of the sentences (1–3)               y, z   stars of Pinyin, of hanzi
+//   k   the sentences finished (1)     t   best score of the test, percent     d   when it was passed
+//   at  last time something was finished
+// v, c, g: how far the words, the story and the grammar of a long story were until 2.0.14, when it had one step for
+// each. They are written along when all its parts are finished: a device with an older version goes by them.
 import { cardChoices } from './answer.js';
 import { listenChoices } from './drill.js';
 import { optionsFor } from './grammar.js';
@@ -18,16 +24,27 @@ import { syllables } from './pinyin.js';
 import { shortMeaning } from './placement.js';
 import { hanziOnly, isPerson, isWord, knowNames, tileCount } from './sentence.js';
 
-export const STEPS = ['kata', 'cerita', 'tata', 'kalimat', 'tes'];
 /** The test of a chapter is passed from this score on, in percent. */
 export const PASS = 80;
 /** What is saved for text `k` of a chapter: noted('v', 1) is "vb". Only letters: older versions keep nothing else. */
 export const noted = (key, k) => key + 'abcdefgh'[k];
 
-/** The steps of a chapter in the order they are taken: STEPS, or those of each of its texts (kata-1, cerita-1, tata-1, kata-2 …), then kalimat and tes. */
-export const flowOf = (ch) => (ch.tx ? [...ch.tx.flatMap((_, k) => STEPS.slice(0, 3).map((s) => `${s}-${k + 1}`)), ...STEPS.slice(3)] : STEPS);
-/** "kata-2" → ['kata', 1]: the step and the number of its text, counted from 0; undefined for a step of the whole chapter. */
+/**
+ * The levels: the number of the first chapter in its id, and how many there are. (The numbers before them were those of
+ * chapters that were written anew: BEFORE.)
+ */
+export const CHAPTERS = { 1: [41, 15], 2: [21, 15], 3: [31, 18], 4: [31, 20], 5: [1, 45], 6: [1, 49] };
+/** How many chapters of a level were passed. */
+export const passedIn = (lv, path = {}) => Array.from({ length: CHAPTERS[lv][1] }, (_, k) => `hsk${lv}-${String(CHAPTERS[lv][0] + k).padStart(2, '0')}`).filter((id) => (path[id] || {}).d).length;
+
+/** The lessons of a chapter in the order they are taken: pinyin, teks-1, teks-2 …, hanzi, kalimat, tes. */
+export const flowOf = (ch) => [...(ch.py ? ['pinyin'] : []), ...ch.tx.map((_, k) => `teks-${k + 1}`), ...(ch.hz ? ['hanzi'] : []), 'kalimat', 'tes'];
+/** "teks-2" → ['teks', 1]: the kind of lesson and the number of its text, counted from 0; undefined for one of the whole chapter. */
 export const stepAt = (name) => { const [step, n] = name.split('-'); return [step, n ? n - 1 : undefined]; };
+/** Is the chapter one long story, learned in parts (HSK 5 and 6)? Its parts have no title of their own. */
+export const inParts = (ch) => ch.tx[0].t === undefined;
+/** The stages of the lesson of text `k`. */
+export const stagesOf = (ch, k) => ['cerita', ...(ch.tx[k].w ? ['kata'] : []), ...(patternsOf(ch, k).length ? ['tata'] : []), ...(ch.tx[k].d ? ['peran'] : [])];
 
 const mixed = (list, rand) => list.map((x) => [rand(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 
@@ -67,32 +84,54 @@ export function patternsOf(ch, k) {
   return ch.g.filter((g) => g.s >= from && g.s < from + ch.c[k]);
 }
 
-/** In how many parts the story of a chapter is read. */
-export const storyParts = (ch) => (ch.c ? ch.c.length : 1);
-
-/**
- * For each step of flowOf(ch) whether it is finished. `cards`: the learner's cards of its words (none as long as a set
- * of them is missing), `read`: the story's questions were answered. Words known from another mode count too.
- */
-export function stepsDone(ch, p = {}, cards = [], read = false) {
-  const words = (v = 0, list, w) => v >= partCount(list.length || w) || (list.length > 0 && list.every(known));
-  const last = [Boolean(p.k), Boolean(p.d)];
-  if (!ch.tx) return [words(p.v, cards, ch.w), read || (p.c || 0) >= storyParts(ch), Boolean(p.g), ...last];
-  return [...ch.tx.flatMap((x, k) => [words(p[noted('v', k)], textCards(ch, k, cards), x.w), read || Boolean(p[noted('c', k)]), Boolean(p[noted('g', k)])]), ...last];
+/** Meanings to reach by changing the parts of a sentence (swap.json), as the option of every slot: `n` of them, as different as can be. */
+export function goalsOf(table, n = 1, rand = Math.random) {
+  const pick = () => table.o.map((list) => Math.floor(rand() * list.length));
+  const out = [pick()];
+  while (out.length < n) { const last = out[out.length - 1]; out.push(last.map((k, i) => (k + 1 + Math.floor(rand() * (table.o[i].length - 1))) % table.o[i].length)); }
+  return out;
+}
+/** What the sentence means with these options. */
+export function meantBy(table, goal) {
+  const s = table.t.replace(/\{(\d)\}/g, (_, n) => table.o[n - 1][goal[n - 1]][1]);
+  return s.charAt(0).toUpperCase() + s.slice(1);
 }
 
 /**
- * What is shown of a chapter where there is little room: its five steps, or its texts and the two steps after them.
- * [{ step, n, to, done }]: `step` is one of STEPS or 'teks' (number `n`), `to` the step of flowOf(ch) to open.
+ * Which stages of text `k` are finished: { cerita, kata, tata }. `cards`: the learner's cards of the chapter's words (none
+ * as long as a set of them is missing), `read`: the story's questions were answered in Bacaan. Words known from another
+ * mode count too.
  */
-export function stopsOf(ch, done) {
-  const flow = flowOf(ch);
-  if (!ch.tx) return flow.map((step, k) => ({ step, to: step, done: done[k] }));
-  const texts = ch.tx.map((_, k) => {
-    const open = done.slice(3 * k, 3 * k + 3).indexOf(false);
-    return { step: 'teks', n: k + 1, to: flow[3 * k + Math.max(0, open)], done: open < 0 };
+export function textDone(ch, k, p = {}, cards = [], read = false) {
+  const long = inParts(ch); const list = textCards(ch, k, cards); const { w } = ch.tx[k];
+  return {
+    cerita: read || Boolean(p[noted('c', k)]) || (long && (p.c || 0) > k),
+    kata: !w || (p[noted('v', k)] || 0) >= partCount(list.length || w) || (list.length > 0 && list.every(known)) || (long && (p.v || 0) >= partCount(ch.w)),
+    tata: Boolean(p[noted('g', k)]) || !patternsOf(ch, k).length || (long && Boolean(p.g)),
+  };
+}
+/** For each lesson of flowOf(ch) whether it is finished. A role is only for who wants more: a text is finished without it. */
+export function stepsDone(ch, p = {}, cards = [], read = false) {
+  return flowOf(ch).map((name) => {
+    const [step, k] = stepAt(name);
+    if (step === 'teks') return Boolean(p[noted('s', k)]) || Object.values(textDone(ch, k, p, cards, read)).every(Boolean);
+    return Boolean(p[{ pinyin: 'y', hanzi: 'z', kalimat: 'k', tes: 'd' }[step]]);
   });
-  return [...texts, ...STEPS.slice(3).map((step, k) => ({ step, to: step, done: done[3 * ch.tx.length + k] }))];
+}
+/** The lesson to go on with: the first open one after the last that is finished, else the first open one; undefined when all are. */
+export function nextStep(ch, done) {
+  const flow = flowOf(ch);
+  const last = done.lastIndexOf(true);
+  return flow.find((_, k) => k > last && !done[k]) || flow[done.indexOf(false)];
+}
+
+/** Stars for answers right at the first try: `right` of `asked`. */
+export const starsFor = (right, asked) => (!asked || right / asked >= 0.9 ? 3 : right / asked >= 0.7 ? 2 : 1);
+/** The stars of a finished lesson; 0: finished with an older version, which gave none. */
+export function starsOf(name, p = {}) {
+  const [step, k] = stepAt(name);
+  if (step === 'tes') return !p.d || !p.t ? 0 : p.t >= 95 ? 3 : p.t >= 88 ? 2 : 1;
+  return p[{ pinyin: 'y', hanzi: 'z', kalimat: 'sk' }[step] || noted('s', k)] || 0;
 }
 
 /** The chapter to go on with: the one last worked on, or the first unfinished one after it (then any). */
@@ -152,15 +191,21 @@ export function storyOrder(cards, story) {
 }
 
 /**
- * The screens of one part: new words in groups of about four, after each group one question per word
- * (its meaning or its sound), and at the end every word once more, from its meaning. Words known
- * already are only asked at the end; a part that is repeated has questions only.
+ * The screens of one part: new words in stacks of about four cards, after each of them a question about every word (its
+ * picture where it has one: `pictured`, else its sound or its meaning), and at the end the words are matched with their
+ * meanings, five at a time. Words known already are only asked; a part that is repeated has no cards.
  */
-export function wordPlan(cards, rand = Math.random) {
-  const ask = (list) => mixed(mixed(list, rand).map((c, k) => ({ t: k % 2 ? 'suara' : 'arti', c })), rand);
-  const fresh = cards.filter((c) => !known(c));
-  const out = fresh.length ? evenly(fresh, 4).flatMap((group) => [...group.map((c) => ({ t: 'baru', c })), ...ask(group)]) : ask(cards);
-  return [...out, ...mixed(cards, rand).map((c) => ({ t: 'hanzi', c }))];
+export function wordPlan(cards, rand = Math.random, pictured = () => false) {
+  const ask = (list) => { let n = Math.floor(rand() * 2); return mixed(list, rand).map((c) => ({ t: pictured(c) ? 'gambar' : ['suara', 'arti'][n++ % 2], c })); };
+  const fresh = cards.filter((c) => !known(c)); const old = cards.filter(known);
+  const groups = fresh.length ? evenly(fresh, 4) : [];
+  const pairs = evenly(alone(mixed(cards, rand)), 5).filter((list) => list.length > 2);
+  return [...groups.flatMap((list) => [{ t: 'kartu', list }, ...ask(list)]), ...ask(old), ...pairs.map((list) => ({ t: 'jodoh', list }))];
+}
+/** Words to match with their meanings: of those with the same short meaning, or the same hanzi, only one. */
+function alone(cards) {
+  const seen = new Set();
+  return cards.filter((c) => { const keys = [c.h, shortMeaning(c.m)]; const ok = !keys.some((k) => seen.has(k)); keys.forEach((k) => seen.add(k)); return ok; });
 }
 
 /** Four words to choose from for a question about `c`: by meaning (shown short), by hanzi, or by sound. */
@@ -207,11 +252,33 @@ export function linesOf(story) {
   return story.ps.flat().map(([zh, words, tr], k) => ({ zh, words, tr, para: k > 0 && starts.has(k), said: zh.includes('“') ? quoted(zh, words, tr) : null }));
 }
 
-/** Part `k` of the story: its lines, and the questions asked after it; `at` is the line that answers one (in a story in parts). */
+/** Text (or part) `k` of the story: its lines, and the questions about it; `at` is the line that answers one. */
 export function storyPart(ch, story, lines, k) {
-  if (!ch.c) return { lines, qs: story.q };
   const from = ch.c.slice(0, k).reduce((sum, n) => sum + n, 0);
   return { lines: lines.slice(from, from + ch.c[k]), qs: ch.cq[k].map(([q, at]) => ({ ...(typeof q === 'number' ? story.q[q] : q), at: lines[at] })) };
+}
+
+/**
+ * The role to play in a dialogue: { me, turns: [{ line, before, opts }] }. `me` is who the learner speaks for: Ani where
+ * she takes part, else whoever answers most. Up to three of their lines are asked, each after what was said `before`
+ * it, with two other lines of the dialogues of the chapter to choose from (`lines`: all of them).
+ */
+export function rolePlan(part, lines, rand = Math.random) {
+  const names = [...new Set(part.map((l) => l.who.hz))];
+  const good = (l) => { const n = hanziOnly(l.zh).length; return !l.more && n >= 2 && n <= 22; };
+  const asked = (hz) => part.filter((l, k) => l.who.hz === hz && good(l) && (k === 0 || part[k - 1].who.hz !== hz));
+  const me = names.includes('安妮') && asked('安妮').length ? '安妮' : names.reduce((a, b) => (asked(b).length > asked(a).length ? b : a));
+  const mine = asked(me);
+  // The first, the last and one between them, in their order.
+  const some = mine.length > 3 ? [mine[0], mine[Math.floor(mine.length / 2)], mine[mine.length - 1]] : mine;
+  const same = (a, b) => { const [x, y] = [a, b].map((l) => hanziOnly(l.zh)); return x.includes(y) || y.includes(x) || a.tr === b.tr; };
+  return { me, turns: some.map((line) => {
+    const k = part.indexOf(line); const size = hanziOnly(line.zh).length;
+    const others = mixed(lines.filter((l) => l.who && l !== line && good(l) && !same(l, line)), rand).sort((a, b) => Math.abs(hanziOnly(a.zh).length - size) - Math.abs(hanziOnly(b.zh).length - size));
+    const wrong = [];
+    for (const l of others) if (wrong.length < 2 && !wrong.some((o) => same(o, l))) wrong.push(l);
+    return { line, before: part.slice(0, k).filter((_, i, all) => all.slice(i).every((l) => l.who.hz === all[all.length - 1].who.hz)), opts: mixed([line, ...wrong], rand) };
+  }) };
 }
 
 /**

@@ -1,0 +1,350 @@
+# The Hanzi lessons of HSK 3: two hanzi that look alike and one with two readings per chapter. Format: scripts/tulis.py.
+# The pairs and the hanzi with two readings are those of the New HSK Course; every text is our own.
+
+@ hsk3-31 | 问 atau 间, dan dua bacaan 发
+mirip: Keduanya berada di dalam pintu. Bertanya memakai mulut, sela pintu dilewati cahaya matahari.
+- 问[4-6] wèn = bertanya | mulut di dalam pintu
+- 间[4-7] jiān = ruang, antara | matahari di dalam pintu
+lengkapi: 请[问]，车站在哪儿？ | Permisi, di mana haltenya? | 问 间 | Bertanya: ada mulut.
+lengkapi: 妈妈站在我们中[间]。 | Ibu berdiri di tengah-tengah kami. | 问 间 | 中间 zhōngjiān: di tengah.
+bacaan: 发
+- 发现 fāxiàn = menemukan
+- 头发 tóufa = rambut | fà
+dibaca: 她的头[发]很长{cháng}。 | Rambutnya panjang. | fā fà* | 头发 tóufa | rambut. Aslinya fà, di kata ini dibaca ringan.
+dibaca: 我[发]现他不见了。 | Saya sadar dia sudah tidak ada. | fā* fà | 发现 fāxiàn | menemukan, menyadari.
+bentuk: 短 pendek + 发 rambut = 短发 duǎnfà | rambut pendek* / sisir / topi | Di sini 发 dibaca fà.
+rumus: 像 xiàng = mirip | orang | 象 xiàng | 象 berarti gajah; di sini hanya dipinjam bunyinya.
+rumus: 箱 xiāng = kotak | bambu | 相 xiāng | Bunyinya sama persis.
+ketuk: 发 fā | Titiknya ditulis paling akhir.
+tulis: 间 jiān = ruang, antara
+tulis: 米 mǐ = beras, meter
+
+@ hsk3-32 | 喝 atau 渴, dan dua bacaan 便
+mirip: Bagian kanannya sama. Minum dengan mulut, haus karena kurang air.
+- 喝 hē = minum | mulut di kiri
+- 渴 kě = haus | air di kiri
+lengkapi: 我很[渴]，有水吗？ | Saya haus. Ada air? | 喝 渴 | Haus: air di kiri.
+lengkapi: 你想[喝]什么饮料？ | Kamu mau minum apa? | 渴 喝 | Minum: mulut di kiri.
+bacaan: 便
+- 便宜 piányi = murah
+- 方便 fāngbiàn = praktis, mudah
+- 方便面 fāngbiànmiàn = mi instan
+dibaca: 这里的蛋糕很[便]宜。 | Kue di sini murah. | biàn pián* | 便宜 piányi | murah.
+dibaca: 坐地铁很方[便]。 | Naik kereta bawah tanah itu praktis. | biàn* pián | 方便 fāngbiàn | praktis, mudah.
+rumus: 饿 è = lapar | makanan | 我 wǒ | Bunyi keduanya dahulu berdekatan.
+rumus: 糖 táng = gula, permen | beras | 唐 táng | Gula dulu dibuat dari padi-padian.
+bentuk: 水果 buah + 糖 permen = 水果糖 shuǐguǒtáng | permen rasa buah* / jus buah / buah yang manis | Kata di depan menjelaskan rasanya.
+ketuk: 用 yòng | Luar dulu, lalu isinya, garis tegak di tengah paling akhir.
+tulis: 渴 kě = haus
+tulis: 双 shuāng = sepasang
+
+@ hsk3-33 | 坏 atau 环, dan dua bacaan 行
+mirip: Bagian kanannya sama. Tanah bisa runtuh dan rusak; cincin dibuat dari batu giok.
+- 坏 huài = rusak, buruk | tanah di kiri
+- 环[1-4] huán = lingkaran, cincin | batu giok di kiri
+lengkapi: 空调[坏]了。 | AC-nya rusak. | 坏 环 | Rusak: tanah di kiri.
+lengkapi: 这个小区的[环]境很好。 | Lingkungan kompleks ini bagus. | 坏 环 | 环境 huánjìng: lingkungan.
+bacaan: 行
+- 银行 yínháng = bank
+- 行李 xíngli = bagasi
+dibaca: 我下午要去银[行]。 | Sore ini saya mau ke bank. | xíng háng* | 银行 yínháng | bank.
+dibaca: 我帮你搬[行]李吧。 | Saya bantu angkat bagasimu, ya. | xíng* háng | 行李 xíngli | bagasi.
+rumus: 灯 dēng = lampu | api | 丁 dīng | Lampu dulu memakai api.
+rumus: 搬 bān = memindahkan | tangan | 般 bān | Bunyinya sama persis.
+bentuk: 红 merah + 灯 lampu = 红灯 hóngdēng | lampu merah* / lampu tidur / matahari terbit | Kebalikannya: 绿灯 lǜdēng, lampu hijau.
+bentuk: 书 buku + 房 kamar = 书房 shūfáng | ruang kerja dan membaca* / toko buku / lemari buku | Bandingkan 书店 shūdiàn, toko buku.
+tulis: 坏 huài = rusak
+tulis: 办 bàn = mengurus
+
+@ hsk3-34 | 已 atau 己, dan dua bacaan 还
+mirip: Lihat goresan terakhir. Kalau naik sampai setengah menutup, itu 已; kalau terbuka, itu 己.
+- 已[3] yǐ = sudah | setengah tertutup
+- 己[3] jǐ = diri sendiri | terbuka
+lengkapi: 飞机[已]经起飞了。 | Pesawatnya sudah lepas landas. | 已 己 | 已经 yǐjīng: sudah.
+lengkapi: 他喜欢自[己]开车。 | Dia suka menyetir sendiri. | 已 己 | 自己 zìjǐ: sendiri.
+bacaan: 还
+- 还 hái = masih, juga
+- 还 huán = mengembalikan
+dibaca: 你什么时候[还]{huán}我的书？ | Kapan kamu mengembalikan buku saya? | hái huán* | 还 huán | mengembalikan.
+dibaca: 哥哥[还]没起床。 | Kakak belum bangun. | hái* huán | 还 hái | masih; 还没 berarti belum.
+mirip: Garis tegaknya menembus ke atas atau tidak.
+- 牛[4] niú = sapi | tanduknya menembus ke atas
+- 午[4] wǔ = tengah hari | berhenti di garis atas
+lengkapi: 那里有很多[牛]和羊。 | Di sana banyak sapi dan kambing. | 牛 午 | Sapi punya tanduk.
+bentuk: 海 laut + 边 sisi = 海边 hǎibiān | tepi laut* / dasar laut / pulau | Pola yang sama: 路边 lùbiān, tepi jalan.
+ketuk: 马 mǎ | Tiga goresan saja; garis mendatar paling akhir.
+tulis: 己 jǐ = diri sendiri
+tulis: 牛 niú = sapi
+
+@ hsk3-35 | 晴 atau 情, dan dua bacaan 乐
+mirip: Bunyinya sama, bagian kanannya sama. Cuaca memakai matahari, perasaan memakai hati.
+- 晴 qíng = cerah | matahari di kiri
+- 情 qíng = perasaan, urusan | hati di kiri
+lengkapi: 今天[晴]，明天有雨。 | Hari ini cerah, besok hujan. | 晴 情 | Cuaca: matahari.
+lengkapi: 这件事[情]很重要。 | Urusan ini penting. | 晴 情 | 事情 shìqing: urusan.
+keluarga: Satu keluarga bunyi
+- 请[3-10] | 青 qīng | Bagian kanannya sama, maka bunyinya mirip | 请 qǐng = meminta / 晴 qíng = cerah / 情 qíng = perasaan / 睛 jīng = bola mata
+tebak: 清 qīng = jernih | jernih* / meminta / bola mata / marah | Keluarga yang sama dengan air di kiri.
+bacaan: 乐
+- 快乐 kuàilè = gembira
+- 音乐 yīnyuè = musik
+dibaca: 生日快[乐]！ | Selamat ulang tahun! | lè* yuè | 快乐 kuàilè | gembira.
+dibaca: 他喜欢听音[乐]。 | Dia suka mendengarkan musik. | lè yuè* | 音乐 yīnyuè | musik.
+bentuk: 信 surat + 箱 kotak = 信箱 xìnxiāng | kotak surat* / perangko / tukang pos | Bandingkan 邮箱 yóuxiāng, kotak surat atau alamat email.
+tulis: 山 shān = gunung
+tulis: 电 diàn = listrik
+
+@ hsk3-36 | 心 atau 必, dan dua bacaan 过
+mirip: 必 terlihat seperti 心 yang dipotong satu goresan miring.
+- 心[1-4] xīn = hati | empat goresan
+- 必[4] bì = harus, pasti | ditambah satu goresan miring
+lengkapi: 开车要小[心]。 | Menyetir harus hati-hati. | 心 必 | 小心 xiǎoxīn: hati-hati.
+lengkapi: 你[必]须八点到。 | Kamu harus tiba pukul delapan. | 心 必 | 必须 bìxū: harus.
+bacaan: 过
+- 过 guò = melewati, merayakan
+- 过 guo = pernah
+dibaca: 我坐[过]{guo}高铁。 | Saya pernah naik kereta cepat. | guò guo* | 过 guo | pernah; di belakang kata kerja dibaca ringan.
+dibaca: 今年你怎么[过]{guò}生日？ | Bagaimana kamu merayakan ulang tahun tahun ini? | guò* guo | 过 guò | merayakan, melewati.
+mirip: Lihat bagian bawahnya: 东 punya kait dan dua titik.
+- 东[3-5] dōng = timur | kait dan dua titik
+- 车[3-4] chē = kendaraan | garis mendatar dan tegak
+lengkapi: 超市在学校的[东]边。 | Supermarketnya di sebelah timur sekolah. | 东 车 | 东边 dōngbian: sebelah timur.
+rumus: 梯 tī = tangga | kayu | 弟 dì | Tangga dulu dibuat dari kayu.
+bentuk: 路 jalan + 灯 lampu = 路灯 lùdēng | lampu jalan* / rambu lalu lintas / lampu mobil | Kata di depan menunjukkan tempatnya.
+tulis: 必 bì = harus, pasti
+tulis: 西 xī = barat
+
+@ hsk3-37 | 我 atau 找, dan dua bacaan 干
+mirip: 我 satu hanzi utuh. Di 找, tangan di kiri terpisah dari bagian kanan.
+- 我[1-4] wǒ = saya | menyatu dengan bagian kanan
+- 找 zhǎo = mencari | tangan, terpisah
+lengkapi: 你在[找]什么？ | Kamu sedang mencari apa? | 我 找 | Mencari dengan tangan.
+lengkapi: [我]想买这条裙子。 | Saya mau membeli rok ini. | 找 我 | Saya: satu hanzi utuh.
+bacaan: 干
+- 干净 gānjìng = bersih
+- 干 gàn = mengerjakan
+dibaca: 衬衫洗[干]净了。 | Kemejanya sudah dicuci bersih. | gān* gàn | 干净 gānjìng | bersih.
+dibaca: 你在[干]{gàn}什么？ | Kamu sedang apa? | gān gàn* | 干 gàn | mengerjakan.
+radikal: Pakaian dan kendaraan
+- 裙 | Pakaian | Dua titik di kanan | 裙 qún = rok / 裤 kù = celana / 衫 shān = baju
+- 辆 | Kendaraan | Roda dan kendaraan | 辆 liàng = kata bantu mobil / 轻 qīng = ringan / !轮 lún = roda
+tebak: 袜 wà = kaus kaki | kaus kaki* / roda / jernih / menginjak | Bagian kirinya pakaian.
+bentuk: 黄 kuning + 瓜 labu, melon = 黄瓜 huángguā | mentimun* / pisang / semangka | Mentimun yang tua berwarna kuning.
+bentuk: 冰 es + 茶 teh = 冰茶 bīngchá | es teh* / teh hijau / es krim | Bandingkan 冰水 bīngshuǐ, air es.
+tulis: 找 zhǎo = mencari
+tulis: 斤 jīn = setengah kilogram
+
+@ hsk3-38 | 休 atau 体, dan dua bacaan 教
+mirip: 体 punya satu garis pendek di bawah. Orang di samping pohon: istirahat.
+- 休[3-6] xiū = istirahat | 木 di kanan
+- 体[7] tǐ = tubuh | ditambah garis pendek
+lengkapi: 你应该多[休]息。 | Kamu sebaiknya banyak istirahat. | 休 体 | 休息 xiūxi: istirahat.
+lengkapi: 爷爷身[体]很健康。 | Badan Kakek sehat. | 休 体 | 身体 shēntǐ: badan.
+bacaan: 教
+- 教 jiāo = mengajar
+- 教室 jiàoshì = ruang kelas
+dibaca: 王老师[教]{jiāo}我们中文。 | Guru Wang mengajar kami bahasa Mandarin. | jiāo* jiào | 教 jiāo | mengajar; sendirian sebagai kata kerja.
+dibaca: 学生都在[教]室里。 | Semua murid ada di kelas. | jiāo jiào* | 教室 jiàoshì | ruang kelas.
+radikal: Satu radikal, dua bentuk
+- 烧 | Api | Di kiri 火, di bawah empat titik | 烧 shāo = membakar / 灯 dēng = lampu / 热 rè = panas
+- 惯 | Hati | Di kiri tiga goresan, di bawah 心 | 惯 guàn = terbiasa / 意 yì = maksud / 感 gǎn = merasakan
+tebak: 炸 zhà = meledak | meledak* / kaus kaki / jernih / bersandar | Bagian kirinya api.
+rumus: 健 jiàn = sehat | orang | 建 jiàn | Bunyinya sama persis.
+bentuk: 牙 gigi + 医 pengobatan = 牙医 yáyī | dokter gigi* / sikat gigi / sakit gigi | Pola yang sama: 中医 zhōngyī, pengobatan Tiongkok.
+tulis: 体 tǐ = tubuh
+tulis: 牙 yá = gigi
+
+@ hsk3-39 | 爱 atau 受, dan dua bacaan 几
+mirip: Bagian atasnya sama. 爱 berisi 友 (teman), 受 berisi 又.
+- 爱[7-10] ài = mencintai | 友 di bawah
+- 受[7-8] shòu = menerima, mengalami | 又 di bawah
+lengkapi: 我[爱]我的家人。 | Saya mencintai keluarga saya. | 爱 受 | Cinta: ada teman di dalamnya.
+lengkapi: 比赛[受]到了天气的影响。 | Pertandingannya terpengaruh cuaca. | 爱 受 | 受到 shòudào: mengalami, terkena.
+bacaan: 几
+- 几 jǐ = berapa, beberapa
+- 几乎 jīhū = hampir
+dibaca: 他[几]乎每天都跑步。 | Dia lari hampir setiap hari. | jǐ jī* | 几乎 jīhū | hampir.
+dibaca: 你家有[几]口人？ | Ada berapa orang di keluargamu? | jǐ* jī | 几 jǐ | berapa.
+rumus: 园 yuán = kebun, taman | pagar di sekelilingnya | 元 yuán | Bagian luarnya seperti pagar.
+rumus: 球 qiú = bola | batu giok | 求 qiú | Dahulu artinya batu giok yang indah.
+bentuk: 球 bola + 鞋 sepatu = 球鞋 qiúxié | sepatu olahraga* / lapangan bola / kaus kaki | Bandingkan 雨鞋 yǔxié, sepatu hujan.
+bentuk: 世界 dunia + 杯 piala = 世界杯 Shìjièbēi | Piala Dunia* / peta dunia / keliling dunia | 杯 berarti cangkir, juga piala.
+ketuk: 世 shì, 世界 shìjiè | Garis yang membungkus dari kiri bawah ditulis paling akhir.
+tulis: 受 shòu = menerima, mengalami
+
+@ hsk3-40 | 炼 atau 练, dan dua bacaan 要
+mirip: Bunyinya sama, bagian kanannya sama. Logam ditempa dengan api, benang diolah berulang-ulang.
+- 炼 liàn = menempa | api di kiri
+- 练 liàn = berlatih | benang di kiri
+lengkapi: 他每天早上锻[炼]身体。 | Dia berolahraga setiap pagi. | 炼 练 | 锻炼 duànliàn: menempa tubuh.
+lengkapi: 这个句子我[练]了十遍。 | Kalimat ini saya latih sepuluh kali. | 炼 练 | Berlatih: berulang-ulang, seperti benang.
+bacaan: 要
+- 要 yào = mau, harus
+- 要求 yāoqiú = menuntut, syarat
+dibaca: 老师[要]求我们写汉字。 | Guru meminta kami menulis hanzi. | yào yāo* | 要求 yāoqiú | meminta, menuntut.
+dibaca: 我[要]一个苹果。 | Saya mau satu apel. | yào* yāo | 要 yào | mau.
+keluarga: Satu keluarga bunyi
+- 饭[4-7] | 反 fǎn | Bagian kanannya sama, maka bunyinya mirip | 饭 fàn = nasi / 板 bǎn = papan / !返 fǎn = kembali
+bentuk: 白 putih + 板 papan = 白板 báibǎn | papan tulis putih* / kertas kosong / dinding | Bandingkan 黑板 hēibǎn, papan tulis.
+bentuk: 难 sulit + 点 titik = 难点 nándiǎn | bagian yang sulit* / soal pilihan / titik akhir | Pola yang sama: 重点 zhòngdiǎn, bagian yang penting.
+ketuk: 页 yè | Dari atas ke bawah; titik kanan paling akhir.
+tulis: 练 liàn = berlatih
+tulis: 句 jù = kalimat
+
+@ hsk3-41 | 轻 atau 经, dan dua bacaan 地
+mirip: Bagian kanannya sama, bunyinya berdekatan.
+- 轻 qīng = ringan | kendaraan di kiri
+- 经 jīng = melewati | benang di kiri
+lengkapi: 你妈妈真年[轻]！ | Ibumu muda sekali! | 轻 经 | 年轻 niánqīng: muda.
+lengkapi: 会议已[经]开始了。 | Rapatnya sudah dimulai. | 轻 经 | 已经 yǐjīng: sudah.
+bacaan: 地
+- 地点 dìdiǎn = tempat, lokasi
+- 地 de = penanda cara
+dibaca: 开会的[地]点在哪儿？ | Di mana tempat rapatnya? | dì* de | 地点 dìdiǎn | tempat, lokasi.
+dibaca: 孩子们高兴[地]{de}跑出去了。 | Anak-anak berlari keluar dengan gembira. | dì de* | 地 de | menunjukkan cara; di depan kata kerja.
+rumus: 理 lǐ = mengatur | batu giok | 里 lǐ | Bunyinya sama persis.
+rumus: 议 yì = berunding | kata-kata | 义 yì | Berunding dengan kata-kata.
+bentuk: 会议 rapat + 室 ruang = 会议室 huìyìshì | ruang rapat* / peserta rapat / jadwal rapat | Pola yang sama: 办公室 bàngōngshì, kantor.
+bentuk: 大 besar + 声 suara = 大声 dàshēng | dengan suara keras* / suara merdu / bising | 大声说 dàshēng shuō: berbicara dengan keras.
+tulis: 经 jīng = melewati
+tulis: 市 shì = kota, pasar
+
+@ hsk3-42 | 办 atau 为, dan dua bacaan 着
+mirip: Kerangkanya sama. Lihat letak kedua titiknya.
+- 办[3-4] bàn = mengurus | titik di kiri dan kanan
+- 为[1,4] wèi = untuk | titik di atas dan di dalam
+lengkapi: 这件事不好[办]。 | Urusan ini sulit diurus. | 办 为 | Mengurus: titik di kedua sisi.
+lengkapi: 你[为]什么不带伞？ | Mengapa kamu tidak membawa payung? | 办 为 | 为什么 wèi shénme: mengapa.
+bacaan: 着
+- 着 zhe = sedang, dalam keadaan
+- 着急 zháojí = cemas, buru-buru
+dibaca: 外面下[着]雨。 | Di luar sedang hujan. | zhe* zháo | 着 zhe | keadaan yang berlangsung.
+dibaca: 别[着]急，还有时间。 | Jangan panik, masih ada waktu. | zhe zháo* | 着急 zháojí | cemas, panik.
+asal: Masih mirip gambarnya | Dua hanzi cuaca yang asalnya masih terlihat.
+- 雨 yǔ = hujan | cloud-with-rain
+- 伞 sǎn = payung | umbrella
+radikal: Hujan dan es
+- 雪 | Hujan | Yang turun dari langit | 雪 xuě = salju / !雷 léi = guntur / !雾 wù = kabut
+- 凉 | Es | Dingin; dua goresan | 冷 lěng = dingin / 凉 liáng = sejuk / 冰 bīng = es
+bentuk: 风 angin + 车 kendaraan, roda = 风车 fēngchē | kincir angin* / kereta cepat / angin kencang | Roda yang diputar angin.
+bentuk: 飞 terbang + 船 kapal = 飞船 fēichuán | pesawat ruang angkasa* / perahu layar / bandara | Bandingkan 飞机 fēijī, pesawat terbang.
+tulis: 为 wèi = untuk
+tulis: 伞 sǎn = payung
+
+@ hsk3-43 | 白 atau 自, dan dua bacaan 只
+mirip: Hitung garis di dalamnya: 白 satu, 自 dua.
+- 白[4] bái = putih | satu garis di dalam
+- 自[4-5] zì = sendiri, dari | dua garis di dalam
+lengkapi: 她喜欢穿[白]色的衣服。 | Dia suka memakai baju putih. | 白 自 | Putih: satu garis.
+lengkapi: 他来[自]北方。 | Dia berasal dari utara. | 白 自 | 来自 láizì: berasal dari.
+bacaan: 只
+- 只 zhǐ = hanya
+- 只 zhī = kata bantu hewan
+dibaca: 我家有一[只]{zhī}猫。 | Di rumah saya ada seekor kucing. | zhǐ zhī* | 只 zhī | kata bantu hewan.
+dibaca: 他[只]{zhǐ}会说中文。 | Dia hanya bisa berbahasa Mandarin. | zhǐ* zhī | 只 zhǐ | hanya.
+mirip: 夫 menembus garis atas, 天 tidak.
+- 夫[3] fū = suami | menembus ke atas
+- 天[3] tiān = langit, hari | berhenti di garis atas
+lengkapi: 他们[夫]妻都是画家。 | Suami istri itu keduanya pelukis. | 夫 天 | 夫妻 fūqī: suami istri.
+bentuk: 放 melepas, menaruh + 大 besar = 放大 fàngdà | memperbesar* / melepas burung / ruangan luas | Hasilnya di belakang kata kerja.
+bentuk: 酒 minuman beralkohol + 杯 cangkir = 酒杯 jiǔbēi | gelas minuman* / botol minuman / bar | Pola yang sama: 茶杯 chábēi, cangkir teh.
+ketuk: 自 zì | Luar dulu, lalu isinya, garis bawah penutup.
+tulis: 自 zì = sendiri, dari
+
+@ hsk3-44 | 听 atau 诉, dan dua bacaan 相
+mirip: Lihat bagian kirinya, dan titik di kanan 诉.
+- 听 tīng = mendengar | mulut di kiri, tanpa titik
+- 诉[1-2,7] sù = memberi tahu | kata-kata di kiri, ada titik
+lengkapi: 请你[听]我说。 | Tolong dengarkan saya. | 听 诉 | Mendengar: mulut di kiri.
+lengkapi: 你别告[诉]他。 | Jangan beri tahu dia. | 听 诉 | 告诉 gàosu: memberi tahu.
+bacaan: 相
+- 相信 xiāngxìn = percaya
+- 照相 zhàoxiàng = memotret
+- 相机 xiàngjī = kamera
+dibaca: 我[相]信你。 | Saya percaya kepadamu. | xiāng* xiàng | 相信 xiāngxìn | percaya.
+dibaca: 我忘记带[相]机了。 | Saya lupa membawa kamera. | xiāng xiàng* | 相机 xiàngjī | kamera.
+rumus: 级 jí = tingkat | benang | 及 jí | Bunyinya sama persis.
+tebak: 诗 shī = puisi | puisi* / kabut / roda / melompat | Bagian kirinya kata-kata.
+bentuk: 跳 melompat + 水 air = 跳水 tiàoshuǐ | loncat indah* / air terjun / berenang | Nama cabang olahraga.
+bentuk: 日 hari + 报 koran = 日报 rìbào | koran harian* / kalender / laporan cuaca | Pola yang sama: 晚报 wǎnbào, koran sore.
+tulis: 听 tīng = mendengar
+tulis: 节 jié = hari raya, ruas
+
+@ hsk3-45 | 怕 atau 拍, dan dua bacaan 了
+mirip: Bagian kanannya sama. Takut terasa di hati, memotret dengan tangan.
+- 怕 pà = takut | hati di kiri
+- 拍 pāi = menepuk, memotret | tangan di kiri
+lengkapi: 别[怕]，我在这儿。 | Jangan takut, saya di sini. | 怕 拍 | Takut: hati.
+lengkapi: 我们在河边[拍]照吧。 | Ayo kita berfoto di tepi sungai. | 怕 拍 | Memotret: tangan.
+keluarga: Satu keluarga bunyi
+- 怕[4-8] | 白 bái | Bagian kanannya sama, maka bunyinya mirip | 怕 pà = takut / 拍 pāi = menepuk / 百[1] bǎi = seratus
+bacaan: 了
+- 了 le = sudah, perubahan
+- 了解 liǎojiě = memahami
+dibaca: 你[了]解这个城市吗？ | Apakah kamu mengenal kota ini? | le liǎo* | 了解 liǎojiě | memahami, mengenal.
+dibaca: 游客都走[了]。 | Semua turis sudah pergi. | le* liǎo | 了 le | sudah.
+tebak: 洋 yáng = samudra | samudra* / puisi / takut / rusak | Bagian kirinya air.
+bentuk: 蓝 biru + 天 langit = 蓝天 lántiān | langit biru* / laut biru / hari cerah | 天 berarti langit, juga hari.
+bentuk: 马 kuda + 车 kendaraan = 马车 mǎchē | kereta kuda* / jalan raya / kandang kuda | Kendaraan yang ditarik kuda.
+ketuk: 平 píng | Garis tegak ditulis paling akhir.
+tulis: 怕 pà = takut
+tulis: 平 píng = rata
+
+@ hsk3-46 | 能 atau 熊, dan dua bacaan 长
+mirip: 熊 adalah 能 dengan empat titik di bawah, seperti empat kaki beruang.
+- 能[0] néng = bisa | tanpa titik di bawah
+- 熊[11-14] xióng = beruang | empat titik di bawah
+lengkapi: 大[熊]猫真可爱！ | Panda lucu sekali! | 能 熊 | Beruang: empat titik.
+lengkapi: 你[能]帮我照顾小狗吗？ | Bisakah kamu membantu menjaga anjing kecilku? | 能 熊 | Bisa: tanpa titik.
+bacaan: 长
+- 长 cháng = panjang
+- 长 zhǎng = tumbuh
+dibaca: 弟弟[长]{zhǎng}高了。 | Adik bertambah tinggi. | cháng zhǎng* | 长 zhǎng | tumbuh.
+dibaca: 这条路真[长]{cháng}。 | Jalan ini panjang sekali. | cháng* zhǎng | 长 cháng | panjang.
+radikal: Binatang dan tubuh
+- 狗 | Binatang | Binatang berkaki empat | 狗 gǒu = anjing / 猫 māo = kucing / !猪 zhū = babi
+- 脚 | Tubuh | Bentuknya seperti 月 (bulan) | 脚 jiǎo = kaki / 脸 liǎn = wajah / 腿 tuǐ = tungkai
+tebak: 猴 hóu = monyet | monyet* / pinggang / samudra / puisi | Bagian kirinya binatang.
+tebak: 腰 yāo = pinggang | pinggang* / monyet / guntur / roda | Bagian kirinya tubuh.
+bentuk: 毛 bulu + 笔 alat tulis = 毛笔 máobǐ | kuas tulis* / pensil / bulu burung | Bandingkan 铅笔 qiānbǐ, pensil.
+tulis: 动 dòng = bergerak
+tulis: 能 néng = bisa
+
+@ hsk3-47 | 外 atau 处, dan dua bacaan 为
+mirip: Pada 处, goresan ke kanan memanjang di bawah; pada 外 hanya titik kecil.
+- 外[3] wài = luar | titik kecil di dalam
+- 处[3] chù = tempat | goresan panjang ke kanan
+lengkapi: [外]面很冷。 | Di luar dingin sekali. | 外 处 | 外面 wàimiàn: di luar.
+lengkapi: 公园里到[处]都是花。 | Di taman bunga ada di mana-mana. | 外 处 | 到处 dàochù: di mana-mana.
+bacaan: 为
+- 因为 yīnwèi = karena
+- 认为 rènwéi = berpendapat
+dibaca: 我认[为]你说得对。 | Menurut saya kamu benar. | wèi wéi* | 认为 rènwéi | berpendapat.
+dibaca: 因[为]下雨，我们没去。 | Karena hujan, kami tidak pergi. | wèi* wéi | 因为 yīnwèi | karena.
+mirip: Bagian atas dan bawahnya sama. Lihat bagian tengahnya.
+- 客[4-6] kè = tamu | 夂 di tengah
+- 容[4-7] róng = memuat, wajah | 八 dan 人 di tengah
+lengkapi: 这个问题很[容]易。 | Soal ini mudah. | 客 容 | 容易 róngyì: mudah.
+bentuk: 国 negara + 歌 lagu = 国歌 guógē | lagu kebangsaan* / bendera / lagu daerah | Pola yang sama: 国花 guóhuā, bunga nasional.
+bentuk: 楼 gedung + 下 bawah = 楼下 lóuxià | lantai bawah* / tangga / gedung tinggi | Kebalikannya: 楼上 lóushàng, lantai atas.
+tulis: 处 chù = tempat
+tulis: 向 xiàng = ke arah
+
+@ hsk3-48 | 日 atau 目, dan tiga bacaan 得
+mirip: Hitung garis di dalamnya: matahari satu, mata dua.
+- 日[3] rì = matahari, hari | satu garis di dalam
+- 目[3-4] mù = mata | dua garis di dalam
+lengkapi: 今天是我的生[日]。 | Hari ini ulang tahun saya. | 日 目 | 生日 shēngrì: hari lahir.
+lengkapi: 奶奶喜欢看这个节[目]。 | Nenek suka menonton acara ini. | 日 目 | 节目 jiémù: acara.
+bacaan: 得
+- 觉得 juéde = merasa
+- 得 děi = harus
+- 得到 dédào = mendapat
+dibaca: 他跑[得]{de}很快。 | Dia berlari cepat. | de* dé děi | 得 de | menilai hasil, di belakang kata kerja.
+dibaca: 已经十点了，我[得]{děi}走了。 | Sudah pukul sepuluh, saya harus pergi. | de dé děi* | 得 děi | harus.
+dibaca: 她[得]到了一件礼物。 | Dia mendapat sebuah hadiah. | de dé* děi | 得到 dédào | mendapat.
+gabung: 看[1-4] kàn = melihat | tangan | mata | Bagian bawahnya mata, bukan matahari.
+bentuk: 刚 baru saja, tepat + 好 baik = 刚好 gānghǎo | pas sekali* / baru sembuh / masih baru | Tepat waktunya atau tepat ukurannya.
+bentuk: 新 baru + 生 pelajar = 新生 xīnshēng | murid baru* / hidup sehat / kamar baru | 生 di belakang sering berarti pelajar: 学生 xuéshēng.
+tulis: 目 mù = mata
+tulis: 收 shōu = menerima

@@ -1,0 +1,230 @@
+# The Hanzi lessons of HSK 2: two radicals per chapter, and new words made of known ones. Format: scripts/tulis.py.
+# The order of the radicals is that of the New HSK Course; every text is our own.
+
+@ hsk2-21 | Tangan dan es
+radikal: Tangan dan es
+- 打 | Tangan | Yang dilakukan dengan tangan | 打 dǎ = memukul / 找 zhǎo = mencari / !拍 pāi = menepuk
+- 冷 | Es | Dingin dan beku; dua goresan | 冷 lěng = dingin / !冰 bīng = es / !冻 dòng = membeku
+tebak: 推 tuī = mendorong | mendorong* / menyanyi / jernih / kursi | Bagian kirinya tangan.
+tebak: 凉 liáng = sejuk | sejuk* / melempar / kakak perempuan / berbicara | Bagian kirinya es.
+pasang: 找 zhǎo = mencari | 吃 找* 冷 你 | Mencari dengan tangan.
+pasang: 冷 lěng = dingin | 打 说 冷* 杯 | Dingin seperti es.
+ketuk: 次 cì, 一次 yí cì | Bagian kiri dulu, lalu bagian kanan.
+bentuk: 冷 dingin + 水 air = 冷水 lěngshuǐ | air dingin* / es batu / hujan | Kebalikannya: 热水 rèshuǐ, air panas.
+bentuk: 旅游 berwisata + 书 buku = 旅游书 lǚyóushū | buku panduan wisata* / toko buku / tas perjalanan | Kata di depan menjelaskan kata di belakangnya.
+tulis: 打 dǎ = memukul
+tulis: 冷 lěng = dingin
+
+@ hsk2-22 | Pintu dan jalan
+radikal: Pintu dan jalan
+- 间 | Pintu | Pintu dan ruang | 间 jiān = ruang, antara / !闭 bì = menutup / !闯 chuǎng = menerobos masuk
+- 远 | Jalan | Berjalan dan jarak; ditulis paling akhir | 远 yuǎn = jauh / 过 guò = melewati / 边 biān = sisi
+tebak: 送 sòng = mengantar | mengantar* / dingin / makan / pohon | Radikalnya jalan: membawa sesuatu ke tempat lain.
+tebak: 逃 táo = melarikan diri | melarikan diri* / meminum / menepuk / terang | Radikalnya jalan.
+pasang: 远 yuǎn = jauh | 打 远* 间 冷 | Jauh berhubungan dengan jalan.
+pasang: 间 jiān = ruang, antara | 远 找 间* 说 | Cahaya matahari masuk lewat celah pintu.
+ketuk: 边 biān | Bagian dalam dulu, jalannya paling akhir.
+bentuk: 车 kendaraan + 票 tiket = 车票 chēpiào | tiket bus atau kereta* / halte bus / sopir | Bandingkan 电影票 diànyǐngpiào, tiket bioskop.
+bentuk: 外国 luar negeri + 人 orang = 外国人 wàiguórén | orang asing* / turis / tetangga | Pola yang sama: 中国人 Zhōngguórén, orang Tiongkok.
+tulis: 万 wàn = sepuluh ribu
+tulis: 间 jiān = ruang, antara
+
+@ hsk2-23 | Air dan atap
+radikal: Air dan atap
+- 洗 | Air | Air dan cairan; tiga goresan, sedangkan es hanya dua | 洗 xǐ = mencuci / !河 hé = sungai / !海 hǎi = laut
+- 家 | Atap | Rumah dan ruangan | 家 jiā = rumah / 室 shì = ruangan / !宿 sù = menginap
+tebak: 湖 hú = danau | danau* / istana / mendorong / jauh | Bagian kirinya air.
+tebak: 宫 gōng = istana | istana* / sungai / mencuci / dingin | Bagian atasnya atap.
+pasang: 洗 xǐ = mencuci | 冷 洗* 打 远 | Mencuci dengan air: tiga goresan, bukan dua.
+pasang: 家 jiā = rumah | 家* 间 洗 菜 | Rumah punya atap.
+rumus: 完 wán = selesai | atap | 元 yuán | Bunyinya mirip, tetapi tidak sama persis.
+ketuk: 手 shǒu | Dari atas ke bawah; garis berkait paling akhir.
+bentuk: 回 kembali + 家 rumah = 回家 huí jiā | pulang ke rumah* / pindah rumah / keluarga besar | Kata kerja di depan, tujuannya di belakang.
+bentuk: 洗手 mencuci tangan + 间 ruang = 洗手间 xǐshǒujiān | toilet* / dapur / kolam renang | Secara harfiah: ruang untuk mencuci tangan.
+tulis: 洗 xǐ = mencuci
+
+@ hsk2-24 | Benang dan tanah
+radikal: Benang dan tanah
+- 红 | Benang | Benang, kain, dan warna celupan | 红 hóng = merah / 绿 lǜ = hijau / !线 xiàn = benang
+- 场 | Tanah | Tanah dan tempat | 场 chǎng = lapangan, tempat / 块 kuài = bongkah, potong / !地 dì = tanah
+tebak: 织 zhī = menenun | menenun* / danau / menutup / minum | Bagian kirinya benang.
+tebak: 墙 qiáng = tembok | tembok* / benang / mencuci / dingin | Bagian kirinya tanah.
+pasang: 绿 lǜ = hijau | 洗 绿* 场 打 | Warna untuk mencelup benang.
+pasang: 块 kuài = bongkah, potong | 红 冷 块* 洗 | Bongkahan tanah.
+rumus: 红 hóng = merah | benang | 工 gōng | Bunyinya bergeser dari gōng ke hóng.
+ketuk: 白 bái | Luar dulu, lalu garis di dalamnya.
+bentuk: 红 merah + 包 bungkus = 红包 hóngbāo | amplop merah berisi uang* / tas merah muda / teh merah | Diberikan saat Tahun Baru Imlek dan pernikahan.
+bentuk: 白 putih + 菜 sayur = 白菜 báicài | sawi putih* / nasi putih / teh putih | Nama sayur sering memakai warna.
+tulis: 红 hóng = merah
+tulis: 坐 zuò = duduk
+
+@ hsk2-25 | Rumput dan bangunan
+radikal: Rumput dan bangunan
+- 茶 | Rumput | Tanaman | 茶 chá = teh / 菜 cài = sayur / !草 cǎo = rumput
+- 店 | Bangunan | Bangunan yang terbuka di satu sisi | 店 diàn = toko / 床 chuáng = tempat tidur / !库 kù = gudang
+tebak: 药 yào = obat | obat* / kuil / tembok / menenun | Dahulu obat dibuat dari tanaman.
+tebak: 庭 tíng = halaman rumah | halaman rumah* / rumput / danau / menutup | Radikalnya bangunan.
+pasang: 菜 cài = sayur | 家 菜* 店 远 | Sayur adalah tanaman.
+pasang: 店 diàn = toko | 店* 茶 间 场 | Toko adalah bangunan.
+rumus: 苹 píng = apel (dalam 苹果) | tanaman | 平 píng | Bunyinya sama persis.
+ketuk: 出 chū | Garis tegak di tengah menembus kedua bagian.
+bentuk: 茶 teh + 杯 cangkir = 茶杯 chábēi | cangkir teh* / teh susu / daun teh | Bandingkan 一杯茶 yì bēi chá, secangkir teh.
+bentuk: 水果 buah + 店 toko = 水果店 shuǐguǒdiàn | toko buah* / jus buah / pohon buah | Pola yang sama: 书店 shūdiàn, toko buku.
+tulis: 茶 chá = teh
+tulis: 走 zǒu = berjalan
+
+@ hsk2-26 | Bambu dan hati
+radikal: Bambu dan hati
+- 第 | Bambu | Benda dari bambu | !笔 bǐ = alat tulis / !筷 kuài = sumpit / !篮 lán = keranjang
+- 快 | Hati | Perasaan; bentuk tipis dari 心 | 快 kuài = cepat, gembira / 忙 máng = sibuk / 懂 dǒng = mengerti
+tebak: 箱 xiāng = kotak | kotak* / takut / obat / laut | Kotak dulu dianyam dari bambu.
+tebak: 怕 pà = takut | takut* / kuil / keranjang / menenun | Bagian kirinya hati: perasaan.
+pasang: 忙 máng = sibuk | 洗 红 忙* 打 | Sibuk terasa di hati.
+pasang: 等 děng = menunggu | 菜 等* 家 店 | Bagian atasnya bambu.
+mirip: Keduanya tersusun dari hati dan 亡 wáng. Di 忙 hatinya di kiri, di 忘 hatinya di bawah.
+- 忙 máng = sibuk | hati di kiri
+- 忘[4-7] wàng = lupa | hati di bawah
+lengkapi: 我[忘]了他的生日。 | Saya lupa ulang tahunnya. | 忙 忘 | Lupa: hatinya di bawah.
+lengkapi: 妈妈今天很[忙]。 | Ibu sibuk sekali hari ini. | 忘 忙 | Sibuk: hatinya di kiri.
+bentuk: 鱼 ikan + 肉 daging = 鱼肉 yúròu | daging ikan* / ikan goreng / kolam ikan | Pola yang sama: 牛肉 niúròu, daging sapi.
+tulis: 快 kuài = cepat
+tulis: 长 cháng = panjang
+
+@ hsk2-27 | Kaki dan langkah
+radikal: Kaki dan langkah
+- 跑 | Kaki | Yang dilakukan dengan kaki | 跑 pǎo = berlari / 踢 tī = menendang / !跳 tiào = melompat
+- 往 | Langkah | Berjalan dan arah | 往 wǎng = menuju / !径 jìng = jalan setapak / !徒 tú = berjalan kaki
+tebak: 踩 cǎi = menginjak | menginjak* / takut / kotak / sejuk | Bagian kirinya kaki.
+tebak: 扔 rēng = melempar | melempar* / melompat / laut / rumput | Bagian kirinya tangan.
+pasang: 跑 pǎo = berlari | 打 跑* 忙 往 | Berlari dengan kaki.
+pasang: 往 wǎng = menuju | 往* 跑 冷 你 | Dua goresan miring di atas: langkah, bukan orang.
+rumus: 跑 pǎo = berlari | kaki | 包 bāo | Bunyinya mirip: bāo dan pǎo.
+ketuk: 开 kāi, 开始 kāishǐ | Dua mendatar dulu, lalu kiri dan kanan.
+bentuk: 跑 berlari + 车 mobil = 跑车 pǎochē | mobil sport* / bus / sepeda | Mobil yang dibuat untuk melaju.
+bentuk: 雪 salju + 球 bola = 雪球 xuěqiú | bola salju* / hujan es / main ski | Kata di depan menjelaskan bahannya.
+tulis: 往 wǎng = menuju
+tulis: 从 cóng = dari
+
+@ hsk2-28 | Makanan dan api
+radikal: Makanan dan api
+- 饭 | Makanan | Makan dan makanan | 饭 fàn = nasi, makanan / 饺 jiǎo = pangsit / 馆 guǎn = rumah makan
+- 热 | Api | Empat titik api di bagian bawah | 热 rè = panas / !煮 zhǔ = merebus / !照 zhào = menyinari
+tebak: 饱 bǎo = kenyang | kenyang* / melompat / menenun / es | Bagian kirinya makanan.
+tebak: 熟 shú = matang | matang* / berlari / tembok / takut | Empat titik di bawahnya api.
+pasang: 饭 fàn = nasi, makanan | 说 跑 饭* 往 | Nasi adalah makanan.
+pasang: 热 rè = panas | 忘 热* 店 等 | Panas dari api di bawah.
+mirip: Yang membedakan hanya bagian dalamnya.
+- 左[3-5] zuǒ = kiri | 工 di dalamnya
+- 右[3-5] yòu = kanan | 口 di dalamnya
+lengkapi: 饭馆在学校的[左]边。 | Rumah makannya di sebelah kiri sekolah. | 左 右 | Kiri: 工 di dalamnya.
+rumus: 馆 guǎn = rumah makan | makanan | 官 guān | Hanya nadanya yang berbeda.
+ketuk: 比 bǐ | Bagian kiri dulu, lalu bagian kanan.
+bentuk: 花 bunga + 店 toko = 花店 huādiàn | toko bunga* / taman / vas bunga | 店 di belakang selalu berarti toko.
+tulis: 花 huā = bunga
+
+@ hsk2-29 | Pohon dan mulut
+radikal: Pohon dan mulut
+- 机 | Pohon | Kayu; bisa di kiri, bisa di bawah | 机 jī = mesin / 桌 zhuō = meja / 样 yàng = ragam
+- 咖 | Mulut | Juga untuk kata yang ditulis menurut bunyinya | 咖 kā = kopi (dalam 咖啡) / 啡 fēi = kopi (dalam 咖啡) / 吧 ba = ajakan
+tebak: 桥 qiáo = jembatan | jembatan* / kenyang / takut / mencuci | Jembatan dulu dibuat dari kayu.
+tebak: 喊 hǎn = berteriak | berteriak* / jembatan / memasak / danau | Bagian kirinya mulut.
+pasang: 样 yàng = ragam | 样* 饭 咖 跑 | Bagian kirinya pohon.
+pasang: 咖 kā = kopi (dalam 咖啡) | 机 咖* 洗 打 | Ditulis menurut bunyinya, maka radikalnya mulut.
+rumus: 机 jī = mesin | kayu | 几 jǐ | Mesin tertua, alat tenun, dibuat dari kayu.
+ketuk: 门 mén | Titik dulu, lalu garis tegak, lalu belokan berkait.
+bentuk: 咖啡 kopi + 馆 rumah makan = 咖啡馆 kāfēiguǎn | kafe* / biji kopi / cangkir kopi | Bandingkan 饭馆 fànguǎn, rumah makan.
+bentuk: 门 pintu + 票 tiket = 门票 ménpiào | tiket masuk* / kunci pintu / tiket kereta | Tiket untuk melewati pintu masuk.
+tulis: 近 jìn = dekat
+tulis: 高 gāo = tinggi
+
+@ hsk2-30 | Kata-kata dan matahari
+radikal: Kata-kata dan matahari
+- 词 | Kata-kata | Bahasa, bertanya, dan mencoba | 词 cí = kata / 试 shì = mencoba, ujian / 语 yǔ = bahasa
+- 时 | Matahari | Waktu; bisa di kiri, bisa di atas | 时 shí = waktu / 早 zǎo = pagi / 晚 wǎn = malam
+tebak: 诗 shī = puisi | puisi* / hangat / jembatan / kenyang | Bagian kirinya kata-kata.
+tebak: 暖 nuǎn = hangat | hangat* / puisi / melompat / pangsit | Bagian kirinya matahari.
+pasang: 词 cí = kata | 时 词* 咖 饭 | Radikalnya kata-kata.
+pasang: 晚 wǎn = malam | 晚* 试 机 跑 | Malam: saat matahari sudah pergi.
+mirip: Bagian atasnya sama. Lihat bagian bawahnya.
+- 考[5-6] kǎo = menguji | garis berbelok di bawah
+- 老[5-6] lǎo = tua | seperti orang duduk
+lengkapi: 我们明天[考]试。 | Besok kami ujian. | 考 老 | 考试 kǎoshì: ujian.
+ketuk: 书 shū | Dua belokan dulu, lalu yang tegak, titik paling akhir.
+bentuk: 笔 alat tulis + 名 nama = 笔名 bǐmíng | nama pena* / kotak pensil / tanda tangan | Nama yang dipakai saat menulis.
+bentuk: 大 besar + 门 pintu = 大门 dàmén | pintu gerbang* / jendela / penjaga pintu | Pintu utama sebuah bangunan.
+tulis: 词 cí = kata
+
+@ hsk2-31 | Orang dan sakit
+radikal: Orang dan sakit
+- 体 | Orang | Orang dan tubuhnya | 体 tǐ = tubuh / 住 zhù = tinggal / 件 jiàn = kata bantu baju, urusan
+- 疼 | Sakit | Penyakit; seperti orang di tempat tidur | 疼 téng = sakit, nyeri / 病 bìng = sakit, penyakit / !痛 tòng = nyeri
+tebak: 瘦 shòu = kurus | kurus* / puisi / hangat / berteriak | Radikalnya sakit: dahulu kurus dianggap tanda sakit.
+tebak: 伴 bàn = teman yang menemani | teman yang menemani* / obat / jembatan / menginjak | Bagian kirinya orang.
+pasang: 体 tǐ = tubuh | 体* 词 时 往 | Tubuh orang.
+pasang: 病 bìng = sakit, penyakit | 店 病* 间 远 | Bangunan ditambah dua goresan di kiri menjadi radikal sakit.
+rumus: 病 bìng = sakit, penyakit | sakit | 丙 bǐng | Hanya nadanya yang berbeda.
+ketuk: 头 tóu | Dua titik dulu, lalu mendatar.
+bentuk: 头 kepala + 疼 nyeri = 头疼 tóuténg | sakit kepala* / rambut / demam | Bagian tubuh di depan, rasanya di belakang.
+bentuk: 药 obat + 水 air = 药水 yàoshuǐ | obat cair* / resep dokter / apotek | Bandingkan 药店 yàodiàn, apotek.
+tulis: 体 tǐ = tubuh
+tulis: 药 yào = obat
+
+@ hsk2-32 | Logam dan bukit
+radikal: Logam dan bukit
+- 铁 | Logam | Logam, uang, dan alat | 铁 tiě = besi / 钱 qián = uang / 钟 zhōng = lonceng, jam
+- 阴 | Bukit | Di kiri hanzi: bukit dan tempat | 阴 yīn = mendung / 院 yuàn = halaman, gedung / !阳 yáng = matahari
+tebak: 银 yín = perak | perak* / curam / kurus / puisi | Bagian kirinya logam.
+tebak: 阶 jiē = anak tangga | anak tangga* / hangat / menendang / obat | Bagian kirinya bukit: jalan untuk naik.
+pasang: 钱 qián = uang | 饭 钱* 阴 体 | Uang dulu dibuat dari logam.
+pasang: 院 yuàn = halaman, gedung | 铁 院* 词 时 | Bagian kirinya bukit, tempat.
+rumus: 钟 zhōng = lonceng, jam | logam | 中 zhōng | Bunyinya sama persis.
+ketuk: 正 zhèng | Garis mendatar paling bawah ditulis paling akhir.
+bentuk: 雨 hujan + 天 hari = 雨天 yǔtiān | hari hujan* / payung / musim panas | Pola yang sama: 晴天 qíngtiān, hari cerah.
+bentuk: 火车 kereta api + 站 halte = 火车站 huǒchēzhàn | stasiun kereta* / tiket kereta / masinis | Bandingkan 车站 chēzhàn, halte atau stasiun.
+tulis: 阴 yīn = mendung
+tulis: 正 zhèng = lurus, tepat
+
+@ hsk2-33 | Kota dan tangan bertongkat
+radikal: Kota dan tangan bertongkat
+- 都 | Kota | Di kanan hanzi: kota dan wilayah | !邻 lín = tetangga / !郊 jiāo = pinggiran kota / !邮 yóu = pos
+- 教 | Tangan bertongkat | Tindakan | 教 jiāo = mengajar / !放 fàng = meletakkan / !收 shōu = menerima
+tanya: Radikalnya sama bentuknya. Di hanzi mana ia berarti bukit? | 院* / 都 / 那 | Di kiri berarti bukit, di kanan berarti kota. | 医院 yīyuàn
+tebak: 攻 gōng = menyerang | menyerang* / perak / tetangga / hangat | Bagian kanannya tangan bertongkat.
+pasang: 教 jiāo = mengajar | 都 教* 体 钱 | Guru zaman dulu memegang tongkat.
+pasang: 都 dōu = semua | 教 都* 时 打 | Di kanan: kota. Dibaca dū, artinya ibu kota.
+ketuk: 网 wǎng, 上网 shàngwǎng | Luar dulu, lalu dua silang di dalamnya.
+bentuk: 网 jaringan + 店 toko = 网店 wǎngdiàn | toko online* / warung internet / jaring ikan | 网 di depan berarti lewat internet.
+bentuk: 同 sama + 班 kelas = 同班 tóngbān | sekelas* / wali kelas / ruang kelas | Pola yang sama: 同学 tóngxué, teman sekolah.
+tulis: 网 wǎng = jaringan, internet
+tulis: 告 gào = memberi tahu
+
+@ hsk2-34 | Mata dan berdiri
+radikal: Mata dan berdiri
+- 眼 | Mata | Mata dan penglihatan | 眼 yǎn = mata / 睛 jīng = bola mata / 睡 shuì = tidur
+- 站 | Berdiri | Orang yang berdiri di tanah | 站 zhàn = berdiri, halte / 位[3-7] wèi = tempat / !竖 shù = tegak
+tebak: 盲 máng = buta | buta* / curam / menyerang / tetangga | Bagian bawahnya mata.
+tebak: 蹲 dūn = berjongkok | berjongkok* / perak / mata / menerima | Bagian kirinya kaki.
+pasang: 眼 yǎn = mata | 时 眼* 站 词 | Mata: dua garis di dalam, matahari hanya satu.
+pasang: 站 zhàn = berdiri, halte | 站* 眼 教 铁 | Berdiri di halte.
+rumus: 睛 jīng = bola mata | mata | 青 qīng | Bagian kanan yang sama ada di 请 qǐng dan 晴 qíng.
+pasang: 晴 qíng = cerah | 请 晴* 睛 站 | Cerah: ada matahari.
+ketuk: 年 nián | Garis tegak yang panjang ditulis paling akhir.
+bentuk: 新 baru + 年 tahun = 新年 xīnnián | tahun baru* / tahun lalu / ulang tahun | 新年快乐！ Selamat tahun baru!
+bentuk: 舞 tari + 会 pertemuan = 舞会 wǔhuì | pesta dansa* / panggung / guru tari | 会 di belakang berarti acara atau pertemuan.
+tulis: 站 zhàn = berdiri, halte
+tulis: 位 wèi = tempat, kata bantu orang
+
+@ hsk2-35 | Perempuan dan tubuh
+radikal: Perempuan dan tubuh
+- 姓 | Perempuan | Bisa di kiri, bisa di bawah | 姓 xìng = marga / 奶 nǎi = susu, nenek / 妻 qī = istri
+- 脑 | Tubuh | Bentuknya seperti 月 (bulan), asalnya 肉 (daging) | 脑 nǎo = otak / !脸 liǎn = wajah / !脚 jiǎo = kaki
+tebak: 肚 dù = perut | perut* / buta / tetangga / perak | Bagian kirinya tubuh.
+tebak: 嫁 jià = menikah, menjadi istri | menjadi istri* / wajah / berjongkok / curam | Bagian kirinya perempuan.
+pasang: 姓 xìng = marga | 姓* 脑 眼 体 | Marga tertua diturunkan dari ibu.
+pasang: 脑 nǎo = otak | 时 脑* 妈 站 | Otak bagian dari tubuh.
+gabung: 好 hǎo = baik | perempuan | anak | Ibu dan anak bersama-sama: baik.
+ketuk: 鸟 niǎo | Titiknya mata burung; garis bawah paling akhir.
+bentuk: 出 keluar + 口 mulut = 出口 chūkǒu | pintu keluar* / berbicara / mengekspor barang | 口 juga berarti lubang atau jalan masuk dan keluar.
+bentuk: 路 jalan + 口 mulut = 路口 lùkǒu | persimpangan* / trotoar / jembatan | Tempat jalan bertemu.
+tulis: 飞 fēi = terbang
+tulis: 姓 xìng = marga

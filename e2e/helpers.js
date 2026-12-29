@@ -62,6 +62,8 @@ export const fakeEar = (page) => page.evaluate(() => {
   };
   for (const k of ['webkitSpeechRecognition', 'SpeechRecognition']) Object.defineProperty(window, k, { value: F, configurable: true, writable: true });
 });
+/** Without motion, for a test that goes through many screens and does not look at how they move. */
+export const still = (page) => page.emulateMedia({ reducedMotion: 'reduce' });
 export const shot = async (page, name) => { if (shots) await page.screenshot({ path: `${shots}/${name}.png` }); };
 export const noOverflow = async (page) => assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'page scrolls sideways');
 export const deckId = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks[0].id);

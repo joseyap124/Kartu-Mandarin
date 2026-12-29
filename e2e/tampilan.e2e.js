@@ -3,42 +3,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { URL, KEY, device, fakeEar, landed, seed, state, studied, visit } from './helpers.js';
+import { URL, KEY, device, landed, seed, state, studied, visit } from './helpers.js';
+import { faint, outside } from './looks.js';
 
 const localDay = (t = new Date()) => `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
-/** The screens of Belajar per bab, answered without looking until each kind has been seen. */
-async function chapters(page, at, look) {
-  await fakeEar(page);
-  await page.evaluate(() => { window.__say = ['你']; });
-  const next = () => page.locator('#cont').click();
-  const opt = () => page.locator('#stage .opt').last().click();
-  /** The step that is open has been answered, so it asks before it is left. */
-  const leave = async (h) => { await page.evaluate((x) => { location.hash = x; }, h); await page.locator('#dlg-yes').click(); };
-  await at('#bab/1', 'daftar bab', '.path .done'); await at('#bab/hsk1-43', 'bab', '.psteps');
-  await at('#langkah/hsk1-43-kata-1', 'kata baru', '#sure');
-  while (await page.locator('#sure').count()) await next();
-  await look('kata, soal'); await opt(); await look('kata, jawaban');
-  await leave('#langkah/hsk1-43-cerita-1'); await at('#langkah/hsk1-43-cerita-1', 'dialog HSK 1', '#tale .me'); await next(); await look('dialog HSK 1, soal');
-  while (!(await page.locator('.pend').count())) { await opt(); await next(); }
-  await page.waitForSelector('.pend'); await look('dialog HSK 1, selesai');
-  await at('#langkah/hsk1-43-tata-1', 'pola', '.gexp'); await page.locator('#full summary').click(); await page.waitForSelector('#full .gex li'); await look('pola, penjelasan lengkap');
-  await opt(); await look('pola, jawaban'); await next(); await look('isian'); await opt(); await look('isian, jawaban');
-  await leave('#langkah/hsk1-43-kalimat'); await at('#langkah/hsk1-43-kalimat', 'kalimat bab', '#app .bank');
-  while (await page.locator('#app .bank').count()) { await page.locator('#idk').click(); await next(); }
-  await look('ucapkan'); await page.locator('#speak').click(); await page.waitForSelector('#line .unheard'); await look('ucapkan, terdengar');
-  await leave('#langkah/hsk1-43-tes'); await at('#langkah/hsk1-43-tes', 'tes bab', '#stage [role=progressbar]');
-  while (!(await page.locator('.pend').count())) { if (await page.locator('#idk').count()) await page.locator('#idk').click(); else await opt(); await next(); }
-  await look('tes bab, nilai');
-  await at('#bab/4', 'daftar bab, HSK 4', '.path'); await at('#bab/hsk4-31', 'bab, empat teks', '.ptext');
-  await at('#langkah/hsk4-31-cerita-1', 'dialog', '#tale .line'); await next(); await next(); await look('dialog, tiga baris');
-  await at('#langkah/hsk4-31-cerita-3', 'bacaan', '#tale .line');
-  await at('#bab/hsk5-14', 'bab, cerita dalam bagian', '.psteps');
-  await at('#langkah/hsk5-14-cerita', 'cerita panjang', '#tale .line');
-  while (await page.locator('#tale').count()) { if (await page.locator('#tale .talk').count() === 1) await look('cerita panjang, ucapan'); await next(); }
-  await opt(); await look('cerita panjang, jawaban');
-  while (!(await page.locator('.pend').count())) { await next(); if (await page.locator('#stage .opt').count()) await opt(); }
-  await look('cerita panjang, bagian selesai');
-}
 /** Opens every screen in turn; `look(name)` is called on each, also halfway through an exercise. */
 async function tour(page, look) {
   const ids = (await state(page)).decks.map((d) => d.id);
@@ -70,53 +38,9 @@ async function tour(page, look) {
   await at(`#match/${id}`, 'cocokkan', '#stage'); await at(`#listen/${id}`, 'dengar', '#stage'); await at(`#tones/${id}`, 'nada', '#stage'); await at(`#write/${id}`, 'tulis', '#stage');
   for (const [h, n] of [['#susun/3', 'susun'], ['#dikte/3', 'dikte'], ['#artik/3', 'arti kalimat'], ['#pasnada/3', 'pasangan nada'], ['#sandhi/3', 'perubahan nada'], ['#liang/3', 'penggolong'], ['#tbq/3', 'kuis tata bahasa'], ['#dengarp/h1-01', 'cerita'], ['#ujian/3', 'kuis'], ['#simulasi/3', 'simulasi']]) await at(h, n);
   await page.locator('#go').click(); await page.waitForSelector('.mocknav'); await look('simulasi, soal');
-  await chapters(page, at, look);
   await at('#search', 'cari', '#q'); await page.fill('#q', 'belajar'); await page.waitForSelector('#res .terms li'); await page.waitForTimeout(300); await look('cari, hasil');
   await at(`#word/${encodeURIComponent('学习')}`, 'kata', '[data-keep]'); await page.locator('[data-keep]').first().click(); await page.waitForSelector('dialog[open]'); await look('menu simpan');
 }
-
-/** Text whose contrast with what is behind it is under WCAG AA (4.5:1, large text 3:1). */
-const faint = () => {
-  const rgba = (c) => { const m = c.match(/[\d.]+/g).map(Number); return { r: m[0], g: m[1], b: m[2], a: m[3] === undefined ? 1 : m[3] }; };
-  const over = (f, b) => ({ r: f.r * f.a + b.r * (1 - f.a), g: f.g * f.a + b.g * (1 - f.a), b: f.b * f.a + b.b * (1 - f.a), a: 1 });
-  const lum = (c) => { const [r, g, b] = [c.r, c.g, c.b].map((x) => { x /= 255; return x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4; }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
-  const bad = [];
-  for (const e of document.querySelectorAll('body *')) {
-    if (e.closest('svg, dialog:not([open]), [aria-hidden=true], :disabled, [aria-disabled=true]')) continue;
-    const field = e.matches('input:not([type=checkbox]):not([type=radio]), textarea, select');
-    if (!field && ![...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) continue;
-    const s = getComputedStyle(e); const box = e.getBoundingClientRect();
-    if (s.visibility === 'hidden' || box.width < 2 || box.height < 2) continue;
-    let shows = 1; let picture = false; const layers = [];
-    for (let p = e; p; p = p.parentElement) {
-      const t = getComputedStyle(p); shows *= Number(t.opacity);
-      if (t.backgroundImage !== 'none') picture = true;
-      const c = rgba(t.backgroundColor); if (c.a > 0) { layers.push(c); if (c.a === 1) break; }
-    }
-    if (picture || shows < 0.05) continue;
-    let back = layers.length && layers[layers.length - 1].a === 1 ? layers.pop() : { r: 255, g: 255, b: 255, a: 1 };
-    while (layers.length) back = over(layers.pop(), back);
-    const ink = rgba(s.color); ink.a *= shows;
-    const [hi, lo] = [lum(over(ink, back)), lum(back)].sort((m, n) => n - m);
-    const ratio = (hi + 0.05) / (lo + 0.05); const size = parseFloat(s.fontSize);
-    const need = size >= 24 || (size >= 18.66 && Number(s.fontWeight) >= 700) ? 3 : 4.5;
-    if (ratio < need - 0.05) bad.push(`${ratio.toFixed(1)}:1 <${e.tagName.toLowerCase()} class="${e.className}"> ${(e.innerText || e.value || '').trim().slice(0, 30)}`);
-  }
-  return [...new Set(bad)];
-};
-/** Buttons, links and fields that reach past the screen (outside a strip that scrolls sideways) or whose text does not fit. */
-const outside = () => {
-  const bad = document.documentElement.scrollWidth > innerWidth + 1 ? [`the page scrolls sideways: ${document.documentElement.scrollWidth} px`] : [];
-  const strip = (e) => { for (let p = e.parentElement; p; p = p.parentElement) if (/auto|scroll/.test(getComputedStyle(p).overflowX) && p.scrollWidth > p.clientWidth) return true; return false; };
-  for (const e of document.querySelectorAll('button, a, input, textarea, #app .q, .card, h1, h2')) {
-    const box = e.getBoundingClientRect();
-    if (box.width < 2 || box.height < 2 || e.closest('dialog:not([open])') || getComputedStyle(e).visibility === 'hidden') continue;
-    const name = `<${e.tagName.toLowerCase()} class="${e.className}"> ${(e.innerText || '').trim().slice(0, 30)}`;
-    if ((box.right > innerWidth + 1 || box.left < -1) && !strip(e)) bad.push(`past the edge (${Math.round(box.left)}–${Math.round(box.right)}): ${name}`);
-    else if (e.matches('button') && e.scrollWidth > e.clientWidth + 1 && getComputedStyle(e).overflow === 'visible') bad.push(`text wider than its button: ${name}`);
-  }
-  return bad;
-};
 
 test('contrast: every screen can be read, light and dark', async () => {
   const look = async (colorScheme) => {
@@ -125,7 +49,7 @@ test('contrast: every screen can be read, light and dark', async () => {
     const found = []; let n = 0;
     await tour(page, async (name) => { n++; found.push(...(await page.evaluate(faint)).map((x) => `${name}: ${x}`)); });
     assert.deepEqual(found, [], `${colorScheme}, ${n} screens`);
-    assert.ok(n > 60, `screens seen: ${n}`);
+    assert.ok(n > 40, `screens seen: ${n}`);
     assert.deepEqual(page.errors, []);
     await page.context().close();
   };
@@ -153,10 +77,9 @@ test('level tabs: six fit beside each other on a common phone, and the picked on
   for (const width of [320, 360]) {
     const page = await device(null, { viewport: { width, height: 700 }, hasTouch: true, isMobile: true });
     await seed(page, studied);
-    for (const hash of ['bab/6', 'tb/6', 'latihan/6', 'simak/6', 'read/6', 'bab/1']) {
+    for (const hash of ['tb/6', 'latihan/6', 'simak/6', 'read/6', 'latihan/1']) {
       await visit(page, hash);
       await page.waitForSelector('.tools.levels [aria-current=page]');
-      if (hash.startsWith('bab')) await page.waitForSelector('.path li');
       const row = await page.evaluate(() => {
         const el = document.querySelector('.tools.levels'); const [a, b] = [el, el.querySelector('[aria-current=page]')].map((x) => x.getBoundingClientRect());
         return { more: el.scrollWidth - el.clientWidth, seen: b.left >= a.left && b.right <= a.right + 0.5 };
@@ -202,7 +125,7 @@ test('a notice in a study mode covers neither ✕ nor the progress nor the quest
     const t = document.querySelector('#toast'); const box = t.getBoundingClientRect(); const hit = [];
     for (const el of document.querySelectorAll('header.top .icon, .page.study *, .page.cards *')) {
       const r = el.getBoundingClientRect();
-      if (r.width && r.height && !el.matches('#stage, #app .q, #app .card-wrap, .deck') && r.left < box.right - 1 && r.right > box.left + 1 && r.top < box.bottom - 1 && r.bottom > box.top + 1) hit.push(`${el.tagName} ${el.className} ${(el.innerText || '').slice(0, 30)}`);
+      if (r.width && r.height && !el.matches('#stage, #app .q, #app .card-wrap, .deck, svg *') && r.left < box.right - 1 && r.right > box.left + 1 && r.top < box.bottom - 1 && r.bottom > box.top + 1) hit.push(`${el.tagName} ${el.className} ${(el.innerText || '').slice(0, 30)}`);
     }
     return { shown: !t.hidden, text: t.textContent, right: box.right <= innerWidth, hit };
   });
@@ -212,7 +135,7 @@ test('a notice in a study mode covers neither ✕ nor the progress nor the quest
     const now = await covered();
     assert.deepEqual([now.shown, now.right, now.hit], [true, true, []], now.text);
   };
-  await visit(page, '#langkah/hsk1-43-kata-1'); await page.waitForSelector('#stage [role=progressbar]'); await seen(/\d+ kata masuk ke Set saya/);
+  await visit(page, '#langkah/hsk1-43-teks-1'); await page.waitForSelector('#stage[data-key]'); await seen(/\d+ kata masuk ke Set saya/);
   await visit(page, `#flash/${id}`); await page.waitForSelector('.card');
   await page.locator('#track').click(); await seen(/Lacak kemajuan/);
   await page.locator('#autosay').click(); await seen(/dibacakan|Suara otomatis/); await page.locator('#autosay').click(); await seen(/dibacakan|Suara otomatis/);

@@ -1,0 +1,326 @@
+# Kalimat yang bagian-bagiannya diganti-ganti, satu tabel untuk tiap pola bab (scripts/rangkai.py)
+
+@ hsk2-21 1
+= [1]是[2]吧？ | {1} {2}, kan?
+Siapa: 你 = kamu / 他 = dia / 她姐姐 = kakaknya
+Apa: 中国人 = orang Tiongkok / 新来的学生 = mahasiswa baru / 美子的同学 = teman kelas Miko
+
+@ hsk2-21 2
+= [1]让[2][3]。 | {1} menyuruh {2} {3}.
+Yang menyuruh: 王老师 = Guru Wang / 妈妈 = Ibu
+Yang disuruh: 我 = saya / 大文 = Da Wen / 安妮 = Ani
+Apa: 来帮忙 = datang membantu / 去买东西 = pergi berbelanja / 给她打电话 = meneleponnya
+
+@ hsk2-21 3
+= [1]是[2]来北京的。 | {1} datang ke Beijing {2}.
+Siapa: 我 = saya / 美子 = Miko / 他们 = mereka
+Kapan, cara: 昨天 = kemarin / 去年 = tahun lalu / 坐飞机 = dengan pesawat
+
+@ hsk2-21 4
+= [1]叫我[2]。 | {1} menyuruh saya {2}.
+Yang menyuruh: 王老师 = Guru Wang / 妈妈 = Ibu / 姐姐 = Kakak
+Apa: 多说汉语 = banyak berbicara Mandarin / 多喝水 = banyak minum air / 多休息 = banyak beristirahat
+
+@ hsk2-22 1
+= [1]，还是[2]吧。 | {1}, lebih baik {2} saja.
+Mengapa: 太远了 = terlalu jauh / 下雨了 = turun hujan / 太晚了 = sudah terlalu malam
+Apa: 打车 = naik taksi / 坐公交车 = naik bus / 明天去 = pergi besok
+
+@ hsk2-22 2
+= 还是[1][2]吧。 | Lebih baik {1} yang {2}.
+Siapa: 你 = kamu / 我们 = kami / 大文 = Da Wen
+Apa: 去买票 = pergi membeli tiket / 打电话 = menelepon / 开车 = menyetir
+
+@ hsk2-22 3
+= 这个大学有[1]多名[2]。 | Universitas ini punya {1} lebih {2}.
+Berapa: 三百 = tiga ratus / 五千 = lima ribu / 一万 = sepuluh ribu
+Siapa: 学生 = mahasiswa / 外国学生 = mahasiswa asing / 女学生 = mahasiswi
+
+@ hsk2-22 4
+= [1]的人是[2]。 | Orang yang {1} itu {2}.
+Yang mana: 开车 = menyetir / 打电话 = menelepon / 唱歌 = bernyanyi
+Siapa: 王先生 = Tuan Wang / 我哥哥 = kakak saya / 她儿子 = anaknya
+
+@ hsk2-23 1
+= [1]我们[2]吧。 | {1} kita {2}, yuk.
+Kapan: 明天 = besok / 晚上 = nanti malam / 下课后 = sepulang kelas
+Apa: 休息休息 = istirahat sebentar / 学习学习 = belajar sebentar / 看看书 = membaca buku sebentar
+
+@ hsk2-23 2
+= [1][2]完了吗？ | {1} sudah selesai {2}?
+Siapa: 你 = kamu / 妹妹 = Adik / 他 = dia
+Apa: 衣服洗 = mencuci baju / 书看 = membaca bukunya / 饭吃 = makan
+
+@ hsk2-23 3
+= [1]没[2]。 | {1} {2}.
+Siapa: 我 = saya / 大文 = Da Wen / 他们 = mereka
+Apa: 写完 = belum selesai menulis / 听懂 = tidak paham / 看见那只{zhī}猫 = tidak melihat kucing itu
+
+@ hsk2-23 4
+= [1]看了看[2]。 | {1} melihat {2} sebentar.
+Siapa: 安妮 = Ani / 妈妈 = Ibu / 老师 = guru itu
+Apa: 手机 = ponselnya / 外边 = ke luar / 我写的字 = tulisan saya
+
+@ hsk2-24 1
+= [1]去过{guo}[2]吗？ | {1} pernah ke {2}?
+Siapa: 你 = kamu / 你们 = kalian / 你姐姐 = kakakmu
+Di mana: 那个商场 = mal itu / 他家 = rumahnya / 美子的学校 = sekolah Miko
+
+@ hsk2-24 2
+= [1]喜欢[2]的。 | {1} suka yang {2}.
+Siapa: 我 = saya / 妹妹 = Adik / 安妮 = Ani
+Warna: 白色 = putih / 红色 = merah / 黑色 = hitam / 绿色 = hijau
+
+@ hsk2-24 3
+= 因为[1]，所以我[2]。 | Karena {1}, saya {2}.
+Sebab: 天气太冷 = cuacanya terlalu dingin / 下雨了 = turun hujan / 今天很累 = hari ini capek
+Akibat: 没去商场 = tidak pergi ke mal / 在家休息 = beristirahat di rumah / 不想出去 = tidak ingin keluar
+
+@ hsk2-24 4
+= [1]没[2]。 | {1} belum pernah {2}.
+Siapa: 我 = saya / 小月 = Xiao Yue / 我朋友 = teman saya
+Apa: 喝过{guo}绿茶 = minum teh hijau / 坐过{guo}飞机 = naik pesawat / 去过{guo}那个商场 = ke mal itu
+
+@ hsk2-25 1
+= [1]，快[2]吧！ | {1}, cepat {2}!
+Siapa: 爷爷 = Kakek / 大文 = Da Wen / 小月 = Xiao Yue
+Ke mana: 上来 = naik ke sini / 下来 = turun ke sini / 过来 = datang ke sini
+
+@ hsk2-25 2
+= [1]给我拿了[2]来。 | {1} membawakan saya {2}.
+Siapa: 奶奶 = Nenek / 朋友 = teman saya / 大文 = Da Wen
+Apa: 很多水果 = banyak buah / 一些包子 = beberapa bakpao / 两本书 = dua buku
+
+@ hsk2-25 3
+= 都[1]了，你还[2]！ | Sudah {1}, kamu {2}!
+Kapan: 十点 = jam sepuluh / 十一点 = jam sebelas / 十二点 = jam dua belas
+Apa: 不睡觉 = belum juga tidur / 在看手机 = masih saja melihat ponsel / 没吃饭 = belum juga makan
+
+@ hsk2-25 4
+= [1][2]去了。 | {1} sudah {2}.
+Siapa: 安妮 = Ani / 爷爷 = Kakek / 他们 = mereka
+Ke mana: 回商场 = kembali ke mal / 回房间 = kembali ke kamar / 回学校 = kembali ke sekolah
+
+@ hsk2-26 1
+= [1]买了[2]什么的。 | {1} membeli {2}, dan lain-lain.
+Siapa: 我 = saya / 妈妈 = Ibu / 爷爷 = Kakek
+Apa: 鱼、肉 = ikan, daging / 水果、牛奶 = buah, susu / 衣服、裤子 = baju, celana
+
+@ hsk2-26 2
+= [1]要[2]的！ | {1} harus {2}!
+Kapan, siapa: 今天我们 = hari ini kita / 明天你 = besok kamu / 生日那天大家 = di hari ulang tahun semuanya
+Bagaimana: 高高兴兴 = gembira / 漂漂亮亮 = tampil cantik / 快快乐乐 = bahagia
+! 漂漂亮亮 | piàopiàoliàngliàng
+! 快快乐乐 | kuàikuàilèlè
+
+@ hsk2-26 3
+= [1]的手[2]的。 | Tangan {1} {2}.
+Siapa: 妹妹 = Adik / 那个孩子 = anak itu / 他女儿 = anak perempuannya
+Bagaimana: 小小 = mungil / 长{cháng}长{cháng} = panjang
+
+@ hsk2-26 4
+= [1]高兴地{de}[2]。 | Dengan gembira {1} {2}.
+Siapa: 安妮 = Ani / 弟弟 = Adik / 奶奶 = Nenek
+Apa: 给妈妈打电话 = menelepon Ibu / 唱歌 = bernyanyi / 说谢谢 = mengucapkan terima kasih
+
+@ hsk2-27 1
+= 我[1]就[2]。 | Begitu {1}, saya langsung {2}.
+Kapan: 一_下课 = selesai kelas / 一_下班 = pulang kerja / 一_回家 = sampai di rumah
+Apa: 去跑步 = pergi lari / 去打篮球 = pergi main basket / 给你打电话 = menelepon kamu
+
+@ hsk2-27 2
+= [1][2]得{de}[3]。 | {2} {1} {3}.
+Siapa: 你 = kamu / 大文 = Da Wen / 爷爷 = Kakek
+Apa: 跑 = lari / 走 = jalan
+Bagaimana: 很快 = cepat / 不快 = tidak cepat / 太快了 = terlalu cepat
+
+@ hsk2-27 3
+= [1]，我就[2]。 | Begitu {1}, saya {2}.
+Kapan: 你一打电话 = kamu menelepon / 他一说 = dia bicara / 妈妈一回来 = Ibu pulang
+Apa: 下去 = turun / 过去 = ke sana / 打开电视 = menyalakan televisi
+
+@ hsk2-27 4
+= [1][2]得{de}[3]。 | {1} {3} {2}.
+Siapa: 大文 = Da Wen / 哥哥 = Kakak / 你 = kamu
+Apa: 打篮球打 = main basket / 踢足球踢 = main sepak bola / 唱歌_唱 = bernyanyi
+Bagaimana: 很好 = pandai / 不好 = tidak pandai / 真好 = pandai sekali
+
+@ hsk2-28 1
+= [1]比[2][3]。 | {1} {3} daripada {2}.
+Yang ini: 这条裤子 = celana ini / 红色的 = yang merah / 左边的 = yang kiri
+Yang itu: 右边的 = yang kanan / 黑色的 = yang hitam
+Bagaimana: 大 = lebih besar / 贵 = lebih mahal / 好看 = lebih bagus
+
+@ hsk2-28 2
+= [1]的饭馆比[2]的[3]。 | Rumah makan {1} {3} daripada {2}.
+Yang ini: 左边 = yang kiri / 这边 = yang di sini
+Yang itu: 右边 = yang kanan / 那边 = yang di sana
+Bagaimana: 大 = lebih besar / 便宜 = lebih murah / 好 = lebih bagus
+
+@ hsk2-28 3
+= [1]比[2]还[3]。 | {1} bahkan lebih {3} daripada {2}.
+Yang ini: 今天 = hari ini / 明天 = besok
+Yang itu: 昨天 = kemarin / 星期一 = hari Senin
+Bagaimana: 冷 = dingin / 热 = panas / 忙 = sibuk
+
+@ hsk2-28 4
+= 虽然[1]，但是我[2]。 | Meskipun {1}, saya {2}.
+Keadaan: 下雨了 = turun hujan / 有点儿累 = agak capek / 天气很冷 = cuacanya dingin
+Tetapi: 想去跑步 = ingin pergi lari / 很高兴 = senang / 还要去学校 = tetap harus ke sekolah
+
+@ hsk2-29 1
+= [1]没有[2]好喝。 | {1} tidak seenak {2}.
+Yang ini: 水 = air / 红茶 = teh hitam / 牛奶 = susu
+Yang itu: 奶茶 = teh susu / 咖啡 = kopi / 绿茶 = teh hijau
+
+@ hsk2-29 2
+= [1]离[2][3]。 | {1} {3} dari {2}.
+Dari sini: 我家 = rumah saya / 那个饭馆 = rumah makan itu / 医院 = rumah sakitnya
+Ke sini: 学校 = sekolah / 车站 = halte / 超市 = supermarket
+Jarak: 很近 = dekat / 不远 = tidak jauh / 很远 = jauh
+
+@ hsk2-29 3
+= [1][2]了[3]。 | {1} {2} selama {3}.
+Siapa: 我 = saya / 大文 = Da Wen / 他们 = mereka
+Apa: 走 = berjalan / 等 = menunggu / 跑 = berlari
+Berapa lama: 半个小时 = setengah jam / 二十分钟 = dua puluh menit / 两个小时 = dua jam
+
+@ hsk2-29 4
+= [1]没有[2]那么[3]。 | {1} tidak {3} {2}.
+Siapa: 我 = saya / 小月 = Xiao Yue / 弟弟 = Adik
+Dibanding: 他 = dia / 哥哥 = Kakak / 大文 = Da Wen
+Bagaimana: 高 = setinggi / 忙 = sesibuk / 累 = secapek
+
+@ hsk2-30 1
+= 快要[1]了，[2]！ | Sebentar lagi {1}, {2}!
+Apa: 下雨 = turun hujan / 下雪 = turun salju / 八点 = jam delapan
+Jadi: 我们走吧 = ayo kita pergi / 你快一点儿 = cepatlah sedikit / 我们回家吧 = ayo kita pulang
+
+@ hsk2-30 2
+= [1]我[2]。 | {1} saya {2}.
+Apa: 这个字 = huruf ini / 这个词 = kata ini / 这些汉字 = hanzi-hanzi ini
+Bisa apa: 认识 = kenal / 会写 = bisa tulis / 不懂 = tidak mengerti
+
+@ hsk2-30 3
+= [1][2]还是[3]？ | {1} {2} atau {3}?
+Siapa: 你 = kamu / 你们 = kalian / 他 = dia
+Yang satu: 坐公交车 = naik bus / 走路 = jalan kaki
+Yang lain: 打车 = naik taksi / 开车 = menyetir
+
+@ hsk2-30 4
+= [1]就要[2]了。 | {1} sudah akan {2}.
+Kapan: 明天 = besok / 星期一 = hari Senin / 二十号 = tanggal dua puluh
+Apa: 考试 = ujian / 开学 = masuk sekolah / 去旅游 = pergi berwisata
+
+@ hsk2-31 1
+= [1]的门[2]。 | Pintu {1} {2}.
+Yang mana: 教室 = kelas / 房间 = kamar / 药店 = apotek
+Bagaimana: 开着{zhe} = terbuka / 没开着{zhe} = tidak terbuka / 还开着{zhe} = masih terbuka
+
+@ hsk2-31 2
+= [1]还下着{zhe}[2]呢。 | {1} masih turun {2}.
+Di mana: 外边 = di luar / 路上 = di jalan / 学校那边 = di sekolah sana
+Apa: 雨 = hujan / 雪 = salju
+
+@ hsk2-31 3
+= [1]最[2]。 | {1} paling {2}.
+Siapa: 我 = saya / 小月 = Xiao Yue / 爷爷 = Kakek
+Apa: 喜欢游泳 = suka berenang / 想吃鱼 = ingin makan ikan / 爱喝茶 = suka minum teh
+
+@ hsk2-31 4
+= [1]拿着{zhe}[2]来[3]。 | {1} datang {3} membawa {2}.
+Siapa: 安妮 = Ani / 奶奶 = Nenek / 同学们 = teman-teman kelas
+Apa: 水果 = buah / 花 = bunga / 米饭和鱼 = nasi dan ikan
+Untuk apa: 看我 = menengok saya / 我家 = ke rumah saya
+
+@ hsk2-32 1
+= [1]比[2][3]多了。 | {1} jauh lebih {3} daripada {2}.
+Di sini: 这里 = di sini / 外面 = di luar
+Di sana: 那里 = di sana / 房间里 = di dalam kamar
+Bagaimana: 冷 = dingin / 热 = panas / 舒服 = nyaman
+
+@ hsk2-32 2
+= [1]比[2][3]得{de}多。 | {1} jauh lebih {3} daripada {2}.
+Yang satu: 坐地铁 = naik kereta bawah tanah / 打车 = naik taksi
+Yang lain: 坐公交车 = naik bus / 走路 = jalan kaki
+Bagaimana: 快 = cepat / 舒服 = nyaman / 贵 = mahal
+
+@ hsk2-32 3
+= [1][2]得{de}比我[3]。 | {1} {2} {3} daripada saya.
+Siapa: 大家 = semua orang / 美子 = Miko / 他 = dia
+Apa: 学 = belajar / 跑 = berlari / 走 = berjalan
+Bagaimana: 快 = lebih cepat / 慢 = lebih lambat
+
+@ hsk2-32 4
+= [1][2]得{de}比我[3]。 | {1} {2} {3} daripada saya.
+Siapa: 美子 = Miko / 哥哥 = Kakak / 你 = kamu
+Apa: 写汉字写 = menulis hanzi / 说汉语说 = berbahasa Mandarin / 打篮球打 = main basket
+Bagaimana: 好 = lebih baik / 好_多_了 = jauh lebih baik
+
+@ hsk2-33 1
+= 今年的[1]比去年[2][3]个。 | {1} tahun ini {3} orang {2} daripada tahun lalu.
+Siapa: 学生 = murid / 老师 = guru / 外国同学 = teman kelas asing
+Bagaimana: 多 = lebih banyak / 少 = lebih sedikit
+Berapa: 五 = lima / 十 = sepuluh / 二十 = dua puluh
+
+@ hsk2-33 2
+= [1]比[2][3]一点儿。 | {1} sedikit {3} daripada {2}.
+Siapa: 我哥哥 = kakak saya / 美子 = Miko / 他 = dia
+Dibanding: 我 = saya / 大文 = Da Wen
+Bagaimana: 高 = lebih tinggi / 大 = lebih tua / 忙 = lebih sibuk
+
+@ hsk2-33 3
+= [1]送给我[2]。 | {1} memberi saya {2}.
+Siapa: 爷爷 = Kakek / 朋友 = teman saya / 姐姐 = Kakak
+Apa: 一本书 = sebuah buku / 一个书包 = sebuah tas / 一些花 = bunga
+
+@ hsk2-33 4
+= [1]比[2][3]一些。 | {1} agak {3} daripada {2}.
+Yang ini: 网上的 = yang di internet / 那儿的 = yang di sana
+Yang itu: 商场的 = yang di mal / 这儿的 = yang di sini
+Bagaimana: 便宜 = lebih murah / 好 = lebih bagus / 贵 = lebih mahal
+
+@ hsk2-34 1
+= [1]，多[2]啊！ | {1}, betapa {2}!
+Apa: 大家一起过年 = merayakan tahun baru bersama-sama / 跟朋友去旅游 = berwisata dengan teman / 和家人一起包饺子 = membuat pangsit bersama keluarga
+Bagaimana: 有意思 = serunya / 好 = menyenangkannya / 高兴 = gembiranya
+
+@ hsk2-34 2
+= [1][2]着{zhe}一位[3]。 | {1} {2} {3}.
+Di mana: 前面 = di depan / 门口 = di pintu / 车旁边 = di samping mobil
+Apa: 坐 = duduk / 站 = berdiri
+Siapa: 先生 = seorang bapak / 女士 = seorang ibu / 老师 = seorang guru
+
+@ hsk2-34 3
+= [1]，[2]吧！ | {1}, {2}!
+Siapa: 爷爷 = Kakek / 小朋友 = adik kecil / 大家 = semuanya
+Apa: 坐下来 = duduklah / 站起来 = berdirilah / 走过来 = kemarilah
+
+@ hsk2-34 4
+= [1]从[2][3]。 | {1} {3} dari {2}.
+Siapa: 爷爷 = Kakek / 小狗 = anjing kecil itu / 孩子们 = anak-anak
+Dari mana: 房间里 = dalam kamar / 商店里 = dalam toko / 车里 = dalam mobil
+Apa: 走出来 = berjalan keluar / 跑出来 = berlari keluar
+
+@ hsk2-35 1
+= [1]，我去过{guo}[2]次。 | {1} pernah saya datangi {2} kali.
+Di mana: 那个商场 = mal itu / 他家 = rumahnya / 北京 = Beijing
+Berapa: 一 = satu / 两 = dua / 三 = tiga
+
+@ hsk2-35 2
+= [1]有[2]没[3]了。 | Sudah {2} {1} tidak {3}.
+Siapa: 我 = saya / 爸爸 = Ayah / 他们 = mereka
+Berapa lama: 三天 = tiga hari / 两个星期 = dua minggu / 一个月 = sebulan
+Apa: 休息 = beristirahat / 出去玩儿 = keluar jalan-jalan / 喝咖啡 = minum kopi
+
+@ hsk2-35 3
+= [1]坐过{guo}[2]次[3]。 | {1} pernah {2} kali naik {3}.
+Siapa: 我 = saya / 美子 = Miko / 爷爷 = Kakek
+Berapa: 一 = satu / 两 = dua / 三 = tiga
+Apa: 飞机 = pesawat / 火车 = kereta api / 地铁 = kereta bawah tanah
+
+@ hsk2-35 4
+= [1][2]已经有[3]了。 | {1} sudah {3} {2}.
+Siapa: 安妮 = Ani / 我朋友 = teman saya / 他们 = mereka
+Apa: 来中国 = berada di Tiongkok / 学汉语 = belajar bahasa Mandarin / 在这儿工作 = bekerja di sini
+Berapa lama: 一年半 = satu setengah tahun / 三个月 = tiga bulan / 两年 = dua tahun

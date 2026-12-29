@@ -451,6 +451,7 @@ a.chip { text-decoration: none; color: var(--ink); }
 .build .wtile { background: var(--bg); }
 .sent { font-size: 24px; line-height: 2.1; }
 .sent ruby { ruby-position: over; ruby-align: center; margin: 0 1px; }
+.rl { display: inline-block; }
 .sent rt { font: 500 12px/1 "Noto Sans", sans-serif; color: var(--mute); }
 .sentans { margin-top: 10px; display: grid; gap: 6px; }
 .sentans .row { gap: 8px; flex-wrap: wrap; }
@@ -594,9 +595,9 @@ h2.sec a { margin-left: auto; }
 .fmark { width: 40px; height: 40px; flex: none; border-radius: 10px; background: var(--red); color: #fff; display: grid; place-items: center; font-family: var(--hz); font-size: 22px; font-weight: 700; }
 .libgroup summary { gap: 12px; padding: 6px 0; }
 .libgroup .help { margin: 4px 0 10px; }
-.folder, .tile.row, .fact, .daycard, .xtile, .steps a, .steps i { touch-action: manipulation; transition: transform .12s ease, border-color .15s; }
-.folder:active, .fact:active, .daycard:active, .xtile:active, .steps a:active i { transform: scale(.97); }
-@media (prefers-reduced-motion: reduce) { .folder, .tile.row, .fact, .daycard, .xtile, .steps i { transition: none; } .folder:active, .fact:active, .daycard:active, .xtile:active, .steps a:active i { transform: none; } }
+.folder, .tile.row, .fact, .daycard, .xtile { touch-action: manipulation; transition: transform .12s ease, border-color .15s; }
+.folder:active, .fact:active, .daycard:active, .xtile:active { transform: scale(.97); }
+@media (prefers-reduced-motion: reduce) { .folder, .tile.row, .fact, .daycard, .xtile { transition: none; } .folder:active, .fact:active, .daycard:active, .xtile:active { transform: none; } }
 .tools.levels.tabs { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 0 -16px 14px; padding: 0 16px 2px; }
 .tools.levels.tabs::-webkit-scrollbar { display: none; }
 .tools.levels.tabs .chip { flex: none; }
@@ -754,23 +755,15 @@ h2.sec .btn { flex: none; align-self: center; margin: -6px 0 0 auto; padding: 6p
 .pathcard h2 { font-size: 24px; line-height: 1.25; font-weight: 800; text-wrap: balance; }
 .pathcard .btn { min-height: 54px; border-radius: 14px; font-size: 17px; }
 .pathcard h2 + .btn { margin-top: 14px; }
-.steps { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 18px -6px; padding: 0; }
-.steps.six { grid-template-columns: repeat(6, minmax(0, 1fr)); margin: 18px -8px; }
-.steps i b { font-style: normal; font-size: 19px; font-weight: 800; }
-.steps li { position: relative; }
-.steps li > * { display: grid; justify-items: center; gap: 7px; font-size: 13px; line-height: 1.2308; text-align: center; text-decoration: none; color: var(--mute); }
-.steps i { position: relative; width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: var(--surface-2); }
-.steps svg { width: 22px; height: 22px; }
-.steps .ok i { border: 2px solid var(--ok); background: var(--ok-bg); color: var(--ok); }
-.steps .ok svg { stroke-width: 2.8; }
-.steps .now a { color: var(--ink); font-weight: 700; }
-.steps .now i { background: var(--red); color: #fff; box-shadow: 0 0 0 4px var(--bad-bg); }
-.steps li + li::before { content: ""; position: absolute; top: 22px; right: calc(50% + 28px); left: calc(-50% + 28px); height: 4px; border-radius: 2px; background: var(--surface-2); }
+.steps { list-style: none; display: flex; margin: 16px 0; padding: 0; }
+.steps li { position: relative; flex: 1; display: grid; justify-items: center; }
+.steps i { position: relative; width: 32px; height: 32px; box-sizing: border-box; display: grid; place-items: center; border-radius: 50%; background: var(--surface-2); color: var(--mute); }
+.steps i b { font-style: normal; font-size: 15px; font-weight: 800; } .steps svg { width: 17px; height: 17px; }
+.steps .ok i { border: 2px solid var(--ok); background: var(--ok-bg); color: var(--ok); } .steps .ok svg { stroke-width: 2.8; }
+.steps .now i { background: var(--red); color: #fff; box-shadow: 0 0 0 3px var(--bad-bg); }
+.steps li + li::before { content: ""; position: absolute; top: 14px; right: calc(50% + 18px); left: calc(-50% + 18px); height: 4px; border-radius: 2px; background: var(--surface-2); }
 .steps .ok + li::before { background: var(--ok); }
-.steps.six li > * { font-size: 12px; }
-.steps.six i { width: 44px; height: 44px; }
-.steps.six li + li::before { top: 20px; right: calc(50% + 25px); left: calc(-50% + 25px); }
-@media (max-width: 379px) { .steps i { width: 44px; height: 44px; } .steps li + li::before { top: 20px; right: calc(50% + 25px); left: calc(-50% + 25px); } }
+.phead { display: flex; align-items: center; gap: 14px; margin-top: 8px; } .phead h2 { flex: 1; min-width: 0; }
 /* The step to go on with sends out two rings; one finished since the last look gets its tick, and the line runs on to the next. */
 .steps .now i::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; border: 2px solid var(--accent); border-radius: 50%; opacity: 0; animation: ring 1.1s ease-out .5s 2; }
 .steps .new i, .days .new i { animation: tick .34s cubic-bezier(.34, 1.45, .5, 1) .25s backwards; }
@@ -825,10 +818,10 @@ body.typing .tabbar { display: none; }
 .tabbar a { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 48px; justify-content: center; color: var(--mute); text-decoration: none; font-size: 12px; font-weight: 700; border-radius: 12px; }
 .tabbar a svg { width: 24px; height: 24px; }
 .tabbar a[aria-current=page] { color: var(--accent); }
-.tabbar .fab.tabfab { position: static; justify-self: center; width: 52px; height: 52px; min-height: 0; padding: 0; border-radius: 16px; justify-content: center; gap: 0; box-shadow: 0 4px 12px rgba(200, 16, 46, .3); color: #fff; margin-bottom: 2px; }
-.tabbar .fab.tabfab span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.tabbar i { display: grid; place-items: center; width: 58px; height: 30px; border-radius: 99px; }
+.tabbar a[aria-current=page] i { background: var(--red); color: #fff; }
 body.tabs .page { padding-bottom: calc(110px + var(--bottom)); }
-body.tabs .fab:not(.tabfab) { bottom: calc(84px + var(--bottom)); }
+body.tabs .fab { bottom: calc(84px + var(--bottom)); }
 
 /* Set page */
 .dmeta { color: var(--mute); font-size: 14px; margin-bottom: 12px; }
@@ -945,7 +938,6 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .mockcta small { color: var(--mute); }
 .fmark { background: var(--surface-2); color: var(--ink); }
 .tag.due { background: var(--bad-bg); color: var(--accent); }
-.tabbar .fab.tabfab { background: var(--ink); color: var(--bg); box-shadow: 0 4px 12px rgba(0, 0, 0, .18); }
 :root { --on-tone: #fff; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) { --on-tone: #15110f; } }
 :root[data-theme=dark] { --on-tone: #15110f; }
@@ -1136,77 +1128,19 @@ body.study .page.wpage { padding-bottom: calc(12px + var(--bottom)); }
 /* ---------- Belajar per bab ---------- */
 /* Text for screen readers only */
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-/* The number of a chapter; .now is the one to go on with */
+/* The number of a text */
 .cno { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; border: 2px solid var(--line); background: var(--page); color: var(--mute); font-weight: 800; }
-.cno svg { width: 20px; height: 20px; }
-.cno.now { background: var(--red); border-color: var(--red); color: #fff; }
 /* The way in on the page of a chapter's set */
 .pathrow { border: 1px solid var(--line); box-shadow: var(--shadow); margin: 12px 0; }
 .pathrow > span:nth-child(2) { flex: 1; min-width: 0; }
 .pathrow > svg { width: 20px; height: 20px; flex: none; color: var(--mute); }
 .pathrow .fmark svg { width: 22px; height: 22px; }
 
-/* The list of chapters: a path with a circle for each */
-.psum { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 6px; font-size: 14px; color: var(--mute); }
-.psum b { color: var(--ink); }
-.path { list-style: none; margin: 18px 0 0; padding: 0; }
-.path > li { position: relative; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; padding-bottom: 12px; }
-.path > li::before { content: ""; position: absolute; left: 19px; top: 40px; bottom: 0; width: 2px; background: var(--line); }
-.path > li:last-child::before { display: none; }
-.path > .done::before { background: var(--ok); }
-.path .done .cno { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
-/* The one to go on with sends out two rings; a chapter just passed gets its tick, and the path runs on to the next. */
-.path .cno.now { position: relative; }
-.path .cno.now::after { content: ""; position: absolute; top: -2px; right: -2px; bottom: -2px; left: -2px; border: 2px solid var(--accent); border-radius: 50%; opacity: 0; animation: ring 1.1s ease-out .5s 2; }
+/* A step that is done gets its tick, and the line runs on to the next */
 @keyframes ring { from { transform: none; opacity: .9; } to { transform: scale(1.7); opacity: 0; } }
-.path .new .cno { animation: tick .34s cubic-bezier(.34, 1.45, .5, 1) .15s backwards; }
-.path .new::before { transform-origin: 50% 0; animation: run-on .35s ease-in-out .4s backwards; }
 @keyframes tick { from { transform: scale(.4); opacity: 0; } }
 @keyframes run-on { from { transform: scaleY(0); } }
-@media (prefers-reduced-motion: reduce) { .path .cno.now::after, .path .new .cno, .path .new::before { animation: none; } }
-.chap { position: relative; padding: 12px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); box-shadow: var(--shadow); }
-.path .cur .chap { border: 1.5px solid var(--accent); }
-.chap > a:first-child { color: inherit; text-decoration: none; }
-.chap > a:first-child::after { content: ""; position: absolute; inset: 0; border-radius: inherit; } /* the whole card opens the chapter */
-.chap b { display: block; font-size: 16px; line-height: 1.3; }
-.chap .hz { font-size: 15px; }
-.chap small { color: var(--mute); font-size: 13px; }
-.chap .btn { position: relative; margin-top: 10px; }
-.dots { display: flex; gap: 5px; margin-top: 7px; }
-.dots i { width: 22px; height: 5px; border-radius: 9px; background: var(--surface-2); }
-.dots .ok { background: var(--ok); }
-.dots .now { background: var(--accent); }
 
-/* A chapter: the situation of its story and its five steps */
-.scene { padding: 16px; margin-bottom: 14px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg); box-shadow: var(--shadow); }
-.scene .hz { display: block; font-size: 28px; line-height: 1.25; }
-.scene b { font-size: 16px; }
-.scene p { margin: 6px 0 0; color: var(--mute); font-size: 15px; }
-.scene .can { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); color: var(--ink); }
-.psteps { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
-.psteps > li > a { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); box-shadow: var(--shadow); color: inherit; text-decoration: none; }
-.psteps > li > a.cur { border: 1.5px solid var(--accent); }
-.psteps b { display: block; font-size: 16px; line-height: 1.3; }
-.psteps small { color: var(--mute); font-size: 13px; }
-.psteps small .hz { font-size: 14px; }
-.psteps .ic { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; background: var(--surface); color: var(--accent); }
-.psteps svg { width: 22px; height: 22px; }
-.psteps .st { font-size: 13px; font-weight: 700; color: var(--accent); }
-.psteps .st svg { display: block; color: var(--ok); }
-/* A chapter made of several texts: each with its words, the text itself and its grammar */
-.ptext { padding: 12px 14px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); box-shadow: var(--shadow); }
-.ptext.cur { border: 1.5px solid var(--accent); }
-.pth { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; }
-.pth b .hz { font-size: 20px; line-height: 1.35; }
-.pth div > span { display: block; font-size: 15px; line-height: 1.35; }
-.pth small { display: block; margin-top: 2px; }
-.ptext.ok .cno { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
-.ptb { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
-.ptb .btn { padding: 6px; }
-.ptb .btn.on { border-color: var(--accent); color: var(--accent); }
-.psteps .ptb svg { width: 18px; height: 18px; }
-.scene.small { padding: 12px 14px; margin: 10px 0 14px; }
-.scene.small .hz { font-size: 22px; }
 .tools.more { justify-content: flex-start; gap: 8px; }
 h2.sub:not(:first-child) { margin-top: 20px; }
 

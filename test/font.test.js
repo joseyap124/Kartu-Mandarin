@@ -34,7 +34,7 @@ test('the bundled hanzi font has every hanzi of the sets, stories, lessons and g
   const decks = readdirSync(new URL('decks/', web), { recursive: true }).filter((f) => f.endsWith('.json')).map((f) => `decks/${f}`);
   const lessons = readdirSync(web).filter((f) => /^lessons-\d\.json$/.test(f));
   const missing = {};
-  for (const f of [...decks, ...lessons, 'readings.json', 'grammar.json', 'app.js', 'lib/hong.js']) {
+  for (const f of [...decks, ...lessons, 'readings.json', 'grammar.json', 'writing.json', 'swap.json', 'app.js', 'lib/hong.js', 'lib/places.js', 'lib/play.js', 'lib/writing.js']) {
     for (const c of readFileSync(new URL(f, web), 'utf8').match(/[㐀-鿿豈-﫿]/gu) || []) if (!have.has(c)) missing[c] = f;
   }
   assert.deepEqual(missing, {});

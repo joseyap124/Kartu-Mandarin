@@ -400,7 +400,8 @@ test('review schedules cards with spaced repetition', async () => {
 
 test('editor imports a pasted list and backup restores it', async () => {
   const { page, errors } = await open();
-  await page.locator('.fab').click();
+  await page.locator('#tabbar a[href="#mine"]').click();
+  await page.locator('#app a[href="#new"]').click();
   await page.fill('#title', 'Warna');
   await page.fill('#bulk', '红色\thong2se4\tmerah\n蓝色 | lan2se4 | biru\n绿色\tlv4se4\thijau');
   await page.locator('#add-bulk').click();

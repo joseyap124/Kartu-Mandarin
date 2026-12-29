@@ -46,7 +46,7 @@ Sumber datanya paket npm `hsk3.1-syllabus` (MIT). Kata dibagi per tema dengan ma
 per set, diurutkan HSK 1 → 6. Artinya diterjemahkan oleh Claude, jadi mungkin ada yang keliru.
 Saat memperbaiki arti, naikkan `rev` set tersebut (di berkasnya dan di `index.json`).
 Set ini bukan bab: judulnya tanpa nomor (`HSK 1 · Orang & Keluarga`), dan id serta isi setnya tidak pernah diubah, sebab
-progres kartu dan versi aplikasi yang lama bergantung padanya. Bab di Belajar per bab mengambil katanya dari beberapa set.
+progres kartu dan versi aplikasi yang lama bergantung padanya. Bab di tab Belajar mengambil katanya dari beberapa set.
 
 ### Kalimat contoh kartu
 
@@ -169,16 +169,31 @@ pinyinnya ikut disimpan, karena aplikasi menampilkannya di atas hanzi. Pola dua 
 di `scripts/grammar/ungkapan.txt` setelah dibaca satu per satu. Kalimat contoh dan soal di bab mengikuti aturan yang sama dengan kalimat kartu:
 tulis hanya yang wajar diucapkan atau ditulis penutur asli, bukan sekadar yang benar menurut pola (请再说一遍, bukan 请再说一下). Jawaban paling panjang/pendek sendiri di paling banyak 40% soal. Setelah mengubah, jalankan `python3 scripts/grammar.py`, `npm test`, dan `check-pinyin.js`.
 
-## Belajar per bab
+## Tab Belajar (per bab)
 
-Lima langkah per bab (Kata baru, Cerita, Tata bahasa, Kalimat, Tes bab) untuk 162 bab HSK 1–6 menurut silabus HSK 3.0. Kata diambil
+Tab *Belajar* di tengah bilah bawah (permintaan pemilik, dengan contoh layar sebuah aplikasi belajar bahasa; contoh hidupnya ia setujui dulu): peta bab
+HSK 1–6, lembar isi bab, dan pelajaran yang dimainkan layar demi layar. 162 bab menurut silabus HSK 3.0. Kata diambil
 dari set HSK (`k`: set → nomor kartu; `h`: hanzinya) dan ceritanya dari `readings.json`; yang ditulis khusus hanya judul, topik silabus,
 “Anda bisa …”, situasi, dan tata bahasa yang muncul di cerita: `scripts/bab/hsk<n>.txt` (format di awal `scripts/bab.py`) → `web/lessons-<n>.json`, satu berkas per
-tingkat yang baru diambil saat tingkat itu dibuka.
+tingkat yang baru diambil saat tingkat itu dibuka. Gambar, warna, tokoh, dan teksnya milik sendiri: jangan meniru aplikasi lain.
 
-- Urutan membangun ulang: `python3 scripts/readings.py`, `python3 scripts/grammar.py`, `python3 scripts/bab.py`, lalu
-  `npm test` dan `check-pinyin.js`. Ketiganya harus melaporkan 0 masalah. Setelah mengubah cerita, pola, atau set satu
-  tingkat, `bab.py` selalu dijalankan lagi: ia dan `test/lesson.test.js` memeriksa bahwa contoh pola memang ada di cerita.
+Pelajaran sebuah bab (`flowOf()`), alamatnya `#langkah/hsk4-31-<nama>`:
+
+| Nama | Isi | Data |
+|---|---|---|
+| `pinyin` | HSK 1 (15 bab): dengar, rakit suku kata, nada, ejaan, ucapkan | `scripts/bab/pinyin.txt` → `web/writing.json` |
+| `teks-1` … | satu per teks (HSK 5–6: satu per bagian cerita): adegan → kata → pola → main peran (`stagesOf()`) | cerita, kata, dan pola bab |
+| `hanzi` | HSK 1 bab 7–15 dan HSK 2–4: goresan, radikal, bunyi, hanzi mirip, dua bacaan | `scripts/bab/hanzi-<n>.txt` → `web/writing.json` |
+| `kalimat` | menyusun dan mengucapkan kalimat bab itu | cerita dan contoh kartu |
+| `tes` | 10–15 soal, lulus mulai 80% | |
+
+- Urutan membangun ulang: `python3 scripts/readings.py`, `grammar.py`, `bab.py`, `rangkai.py`, `tulis.py` (lalu `bab.py` lagi bila judul pelajaran Pinyin atau Hanzi berubah),
+  lalu `npm test` dan `check-pinyin.js`. Semuanya harus melaporkan 0 masalah (`--check` hanya memeriksa). Setelah mengubah cerita, pola, atau set satu
+  tingkat, `bab.py` dan `rangkai.py` selalu dijalankan lagi: yang pertama dan `test/lesson.test.js` memeriksa bahwa contoh pola memang ada di cerita.
+- `rangkai-<n>.txt` → `web/swap.json`: untuk setiap pola HSK 1–4 (259) satu kalimat yang bagiannya bisa diganti. **Setiap gabungan harus kalimat yang benar-benar
+  diucapkan orang** (`rangkai.py -v` menampilkan semuanya untuk dibaca), dan hanya memakai kata sampai bab itu. HSK 5–6 memakai kalimat ceritanya untuk disusun.
+- `gambar.txt` → `web/pictures.json` (`scripts/gambar.py <icons.json>`): gambar kata, gambar bab di peta, dan tempat setiap teks. Sebuah kata mendapat gambar hanya bila gambarnya langsung
+  dikenali; kata seperti 些 atau 觉得 memakai artinya. Gambarnya Fluent Emoji (MIT, `web/img/LICENSE-fluent-emoji.txt`), tempat dan tokohnya digambar sendiri.
 - `share_words()` di `bab.py` membagi kata satu tingkat: setiap kata di tepat satu bab, yaitu bab yang ceritanya memakai kata itu (`$` memaksa
   kata ke bab ini). Sebuah kata boleh berada di dalam satu kata lain (店 di 书店), tidak pernah melintasi batas dua kata (科学 bukan bagian 本科|学). Kata yang
   tidak ada di cerita mana pun dilaporkan: tulis kalimat dengan kata itu, jangan mengubah setnya.
@@ -194,9 +209,8 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   Bila teks `bab1.txt` … `bab4.txt` diubah, setiap kata harus tetap di babnya: jangan memakai kata dari bab sesudahnya, dan jangan menghapus satu-satunya pemakaian sebuah kata baru di babnya.
 - Bab berisi beberapa teks (`tx`, HSK 1–4), masing-masing dengan kata, teks, soal, dan satu pola dari teks itu (dua di teks kedua bab 4 dan teks pertama bab 7 HSK 1; `patternsOf()`): tiga dialog di HSK 1, tiga dialog dan satu bacaan di HSK 2 dan 3, dua dialog dan
   dua bacaan di HSK 4. Kata baru per teks paling sedikit 2, 1, 4, dan 6 (`LEAST` di `bab.py`; HSK 2 hanya punya 200 kata untuk 60 teks), paling banyak 20; dua soal per teks (di bab pertama HSK 1 kadang satu).
-  Langkahnya per teks: `kata-1`, `cerita-1`, `tata-1`, `kata-2` … lalu `kalimat` dan `tes` (`flowOf()`), di alamat `#langkah/hsk4-31-kata-2`.
-  Progresnya `va` `ca` `ga` `ra` untuk teks 1, `vb` … untuk teks 2 (`noted()`; hanya huruf, sebab versi lama membuang kunci lain). Beranda dan
-  daftar bab menampilkan tiap teks sebagai satu perhentian, ditambah kalimat dan tes (`stopsOf()`). Bacaan, Simak cerita, dan Simulasi memakai judul dan pembicara teks yang sama (`textsOf()`, `storySentences()`).
+  Satu teks adalah satu pelajaran. Progresnya disimpan per tahap, sehingga pelajaran yang ditinggalkan dilanjutkan dari tahap berikutnya: `ca` adegan, `va` bagian kata, `ga` pola, `pa` main peran, `ra` soal benar, `sa` bintang untuk teks 1,
+  `cb` … untuk teks 2 (`noted()`; hanya huruf, sebab versi lama membuang kunci lain). Alamat langkah versi lama (`kata-2`, `cerita-2`, `tata-2`) membuka `teks-2`. Bacaan, Simak cerita, dan Simulasi memakai judul dan pembicara teks yang sama (`textsOf()`, `storySentences()`).
 - Id bab tidak pernah dipakai ulang untuk bab lain (progres tersimpan di `S.path[id]`). Tingkat yang ditulis baru melanjutkan nomornya: HSK 1 `hsk1-41` … `hsk1-55`
   (sebelumnya `01`–`19` sampai 2.0.5 dan `21`–`40` sampai 2.0.8), HSK 2 `hsk2-21` … `hsk2-35` (`01`–`15`), HSK 3 `hsk3-31` … `hsk3-48` (`01`–`21`), HSK 4 `hsk4-31` … `hsk4-50` (`01`–`29`).
   `carryOver()` (`BEFORE`) memindahkan progresnya menurut bagian yang sudah lulus: siapa yang lulus bab 1–8 dari 20 bab lama mulai di bab 7 dari 15 bab baru.
@@ -206,16 +220,20 @@ tingkat yang baru diambil saat tingkat itu dibuka.
   (`examplesOf()`: "汉字。 Pinyin. — Arti." dipotong menurut pinyinnya), kecuali contoh yang memuat kata dari bab berikutnya (`familiar()`). Kalimat cerita HSK 4–6 hanya dipakai bila barisnya satu
   kalimat, karena terjemahannya lebih bebas; memotong di koma tidak dipakai lagi (artinya bisa salah pasang).
 - Cerita panjang (HSK 5–6) tanpa pembicara dan gelembung: baris dibaca per bagian (±11 kalimat, menurut paragraf; `c` dan `cq`
-  di berkas bab), dan setiap bagian diakhiri soal yang jawabannya ada di bagian itu (`storyPart()`, baris `*` di sumbernya).
+  di berkas bab), dan setiap bagian diakhiri soal yang jawabannya ada di bagian itu (`storyPart()`, baris `*` di sumbernya). Satu bagian = satu pelajaran `teks-<n>` (`inParts()`), dengan kata dan pola yang dibagi rata (`evenly()`);
+  kunci lama `v` `c` `g` tetap dibaca dan ditulis bersamanya.
 - Logika murni di `web/lib/lesson.js` (`test/lesson.test.js`): pembagian kata (±8 per bagian), baris cerita, kalimat yang
-  layak disusun atau diucapkan, dan soal tes. `S.path['hsk5-03']` hanya berisi angka yang bertambah (`v` bagian kata; `w` dari versi sampai 2.0.5 tidak dibaca lagi karena katanya berbeda, `c` bagian
-  cerita, `cr` `cn` jawaban benar dan jumlah soal cerita berbagian, `g` `k` langkah selesai, `t` nilai terbaik, `d` kapan lulus,
-  `at` terakhir dikerjakan), jadi `mergeState()` cukup mengambil yang terbesar. Langkah juga dianggap selesai bila katanya sudah dikenal dari mode lain atau soal ceritanya
-  sudah dijawab di Bacaan (`stepsDone()`).
-- Layar di `app.js`: `#bab/2` (daftar bab HSK 2), `#bab/hsk5-03` (halaman bab), `#langkah/hsk5-03-kata`. `playStep()` memutar satu
-  langkah layar demi layar; `SCREEN[jenis]` menggambar satu layar dan memanggil `x.mark(ok)` lalu `x.next()`; `RUN[langkah]`
-  menyusun layarnya dan mencatat hasilnya. Soal kata yang salah kembali sampai benar, isian dan susun sekali lagi, soal
-  cerita dan tes tidak. Jawaban kata masuk ke `drillMark()`, dan setelah satu bagian kartunya dijadwalkan (`schedule()`).
+  layak disusun atau diucapkan, dan soal tes. `S.path['hsk5-03']` hanya berisi angka yang bertambah (tahap setiap teks seperti di atas; `y` pinyin, `z` hanzi, `k` kalimat, `sk` bintangnya, `t` nilai tes terbaik, `d` kapan lulus,
+  `at` terakhir dikerjakan; `w` dari versi sampai 2.0.5 tidak dibaca lagi karena katanya berbeda), jadi `mergeState()` cukup mengambil yang terbesar. Bintang (`starsFor()`): 3 mulai 90% benar pada jawaban pertama, 2 mulai 70%, selain itu 1; di tes mulai 95 dan 88.
+  Kata yang sudah dikenal dari mode lain tidak mendapat kartu perkenalan, hanya soal (`wordPlan()`).
+- Layar di `app.js`: `#bab` atau `#bab/2` (peta HSK 2, `mapView()`), `#bab/hsk5-03` (peta dengan lembar bab itu, `chapterSheet()`), `#langkah/hsk5-03-teks-1` (`langkahView()`). `STAGE[tahap]` menyusun layar satu tahap,
+  `RUN` layar pelajaran lain, dan `playStep()` memutarnya; `SCREEN[jenis]` menggambar satu layar dan memanggil `x.mark(ok)` lalu `x.next()`. Soal yang salah kembali
+  di akhir tahapnya sampai benar, kecuali di tes. Jawaban kata masuk ke `drillMark()`, dan setelah satu bagian kartunya dijadwalkan (`schedule()`). Pelajaran yang sudah selesai diputar utuh lagi (`x.over`).
+- Modulnya: `web/lib/path-map.js` (jalan dan pemandangan enam tingkat), `places.js` (tempat adegan, `tempat+benda` dan `+telepon`), `people.js` (tokoh menurut hanzi namanya; tokoh tanpa gambar sendiri mendapat rupa menurut
+  suaranya), `play.js` (adegan, kartu, gambar, jodohkan, rangkai, main peran), `writing.js` (layar Pinyin dan Hanzi). Gayanya di `web/learn.css`; palet gelapnya ditulis dua kali (tema gelap yang dipilih, dan yang mengikuti perangkat).
+- Kunci layar pelajaran ada di `#stage[data-key]` dan berubah setiap layar: dari situ `stage.js` tahu kapan menggeser. Salinan layar lama yang bergeser keluar berada di luar `#stage`, jadi pemilih di tes selalu dimulai dengan `#stage`.
+- Main peran dan `ucap` memakai pengenal suara yang sama dengan Susun kalimat (`listenFor()`): kata yang tidak terdengar ditandai. Tanpa pengenal suara, ucapan direkam dan dibandingkan. Selalu ada tombol untuk melewatinya.
+- Hanzi di pelajaran Hanzi selalu bentuk sederhana (datanya goresan Make Me A Hanzi, yang dimuat di `writing.json`), juga bila hanzi tradisional dipilih.
 - Dipakai bersama layar lain: `askOrder()` (Susun kalimat), `gapPrompt()` (Latihan tata bahasa; jawaban seperti 太…了 mengisi
   dua celah, dan soal urutan kata menampilkan artinya saja), `readWords()` (Bacaan), `addSet()` (Pustaka: langkah kata dan tes menambahkan set yang belum ada, atau seluruh
   tingkat bila belum ada satu pun). *Latihan lain* membuka mode belajar dengan set bayangan `#flash/bab-hsk5-03` (`babDeck()`,
@@ -401,10 +419,10 @@ tingkat yang baru diambil saat tingkat itu dibuka.
 
 - Tata letak mengikuti Quizlet/Knowt: header terang sewarna halaman (kecuali kepala empat menu, lihat *Hong Hong dan gerak*), kartu putih berbayang (`--shadow`), dan bilah tab bawah
   (`#tabbar` di `index.html`, diisi `drawTabs()`). Bilah tab hanya tampil di halaman yang ada di `TAB_OF`, tidak di dalam
-  mode belajar. Halaman akar tab (Set saya, Bacaan, Latihan) tidak punya tombol kembali. Tombol + di tengah memakai kelas
-  `.fab`; jangan menambah `a[href="#read"]` atau `a[href="#latihan"]` lain di beranda (tes e2e mengkliknya).
+  mode belajar. Halaman akar tab (Set saya, Belajar, Bacaan, Latihan) tidak punya tombol kembali. Tombol *Buat set* (`.fab`) ada di
+  Set saya; jangan menambah `a[href="#read"]` atau `a[href="#latihan"]` lain di beranda (tes e2e mengkliknya).
 - Beranda (`homeView`, dipilih pemilik dari tiga mockup): Hong Hong dan sapaannya (tanpa nama aplikasi), kotak cari, kartu bab
-  dengan lima langkahnya (`pathCard()`), dua angka yang bisa diketuk (perlu diulas, sering salah), hari beruntun dengan minggu
+  dengan titik-titik pelajarannya dan satu tombol (`pathCard()`; tautannya cukup itu, pelajaran lain dibuka dari petanya), dua angka yang bisa diketuk (perlu diulas, sering salah), hari beruntun dengan minggu
   ini dan target harian (`dayCard()`), tiga set terakhir, lalu Pustaka dan Tata bahasa. Yang ditambahkan harus menjawab "apa yang
   saya kerjakan sekarang"; yang lain tempatnya di tab lain. Hitungan hari ada di `web/lib/days.js` (murni, `test/days.test.js`).
   Tesnya `e2e/beranda.e2e.js`; `skipWelcome()` dan banyak tes menunggu `.tile` di baris setnya.
@@ -591,8 +609,11 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
 - `e2e/gerak.e2e.js`, `e2e/menu.e2e.js`, dan `e2e/pembuka.e2e.js` melihat bingkai demi bingkai. `device()` membuka aplikasinya dulu, jadi
   pembuka hanya diputar di tes yang menghapus `sessionStorage`. Elemen di dalam SVG punya `className` berupa objek: pakai
   `getAttribute('class')`.
-- `e2e/tampilan.e2e.js` membuka 60+ layar dan mengukur kontras semua teks, terang dan gelap (WCAG AA: 4,5:1, teks besar 3:1),
-  serta memeriksa bahwa tidak ada yang keluar dari layar selebar 320 px. Layar baru ditambahkan di `tour()`.
+- `e2e/tampilan.e2e.js` membuka 40+ layar dan mengukur kontras semua teks, terang dan gelap (WCAG AA: 4,5:1, teks besar 3:1),
+  serta memeriksa bahwa tidak ada yang keluar dari layar selebar 320 px. Layar baru ditambahkan di `tour()`. `e2e/tampilan-bab.e2e.js` melakukan hal yang sama
+  untuk peta, lembar, dan setiap jenis layar pelajaran (130 layar); alat ukurnya di `e2e/looks.js`.
+- `e2e/lesson.js` memainkan pelajaran seperti pelajar yang menjawab benar atau salah (`look()`: jenis layar yang terbuka, `answer()`, `play()`). `e2e/bab.e2e.js` menguji peta, lembar, dan perpindahan
+  antarpelajaran; `e2e/pelajaran.e2e.js` isi pelajarannya. Jenis layar baru ditambahkan di `look()` dan `answer()`.
 - Warna teks: `--t1`…`--t5` untuk nada, `--gold-ink` untuk teks emas (`--gold` terlalu pucat untuk teks di tema terang).
 
 ## Rilis
