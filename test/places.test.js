@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { PLACE_NAMES, isPlace, picture, pictureOf, place, usePictures } from '../web/lib/places.js';
 import { PEOPLE, drawn, person } from '../web/lib/people.js';
-import { scenery, wayOf } from '../web/lib/path-map.js';
+import { heightOf, scenery, SEASONS, seasonAt, wayOf } from '../web/lib/path-map.js';
 
 const WEB = new URL('../web/', import.meta.url);
 const read = (f) => JSON.parse(readFileSync(new URL(f, WEB), 'utf8'));
@@ -35,7 +35,7 @@ test('tempat: setiap adegan dapat digambar, siang, malam, hujan, dan salju', () 
 });
 
 test('peta: pemandangan setiap tingkat, dan jalan yang tidak keluar dari layar', () => {
-  assert.deepEqual(missing(() => { for (let lv = 1; lv <= 6; lv++) for (const wide of [false, true]) assert.doesNotMatch(JSON.stringify(scenery(lv, wide)), /undefined|NaN/); }), []);
+  assert.deepEqual(missing(() => { for (let lv = 1; lv <= 6; lv++) for (const wide of [false, true]) for (const season of SEASONS.keys()) assert.doesNotMatch(JSON.stringify(scenery(lv, wide, season)), /undefined|NaN/); }), []);
   for (const width of [320, 420, 760]) {
     const { points, height } = wayOf(49, width);
     assert.equal(points.length, 49);
@@ -71,4 +71,16 @@ test('gambar kata: kata dan bab menunjuk gambar yang ada', () => {
 test('gambar: tanpa kode, tanpa alamat luar, dan dengan lisensinya', () => {
   for (const [name, svg] of Object.entries(FILE.p)) assert.doesNotMatch(svg, /<script|\bon\w+=|https?:|javascript:|<image|<foreignObject/i, name);
   assert.ok(readdirSync(new URL('img/', WEB)).includes('LICENSE-fluent-emoji.txt'));
+});
+
+test('peta: satu tingkat satu tahun, dari musim semi sampai musim dingin', () => {
+  for (const n of [15, 18, 20, 45, 49]) {
+    const year = Array.from({ length: n * 10 - 9 }, (_, i) => { const [k, part] = seasonAt(heightOf(i / 10), n); assert.ok(k >= 0 && k <= 2 && part >= 0 && part <= 1); return k + part; });
+    assert.equal(year[0], 0, `${n}: the first chapter is in spring`);
+    assert.equal(year[year.length - 1], 3, `${n}: the last one in winter`);
+    assert.ok(year.every((x, i) => !i || (x >= year[i - 1] && x - year[i - 1] < 0.12)), `${n}: no season comes at once`);
+    // Each stands on its own for a part of the way.
+    for (const s of SEASONS.keys()) assert.ok(year.filter((x) => x === s).length >= n, `${n}: ${SEASONS[s]}`);
+  }
+  assert.deepEqual([seasonAt(-500, 15), seasonAt(99999, 15)], [[0, 0], [2, 1]]);
 });

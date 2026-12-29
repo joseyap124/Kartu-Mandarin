@@ -78,8 +78,8 @@ test('every scene and every icon ends in the pose it has at rest, so nothing jum
 
 test('a tap on a tab is answered at once: nothing is transparent in the first frame, and at the end all is where it is without movement', async () => {
   const [page, calm] = await Promise.all([phone(), phone({ reducedMotion: 'reduce' })]);
-  // The disc of the chapter to go on with beats all the time.
-  const places = (p) => p.evaluate(() => [...document.querySelectorAll('#app header.top *, #app .page *, #app .map *')].filter((el) => !el.closest('svg, .stop.now .disc') && el.getClientRects().length && el.getBoundingClientRect().top < innerHeight)
+  // The disc of the chapter to go on with beats all the time, and what falls in the scenery (.fall) falls through the whole window: neither is an arrival.
+  const places = (p) => p.evaluate(() => [...document.querySelectorAll('#app header.top *, #app .page *, #app .map *')].filter((el) => !el.closest('svg, .fall, .stop.now .disc') && el.getClientRects().length && el.getBoundingClientRect().top < innerHeight)
     .map((el) => { const r = el.getBoundingClientRect(); return `${el.tagName}.${el.className} ${[r.left, r.top, r.width, r.height].map((x) => Math.round(x * 4) / 4)}`; }));
   for (const name of ['latihan', 'read', '', 'bab', 'mine', 'new']) {
     const first = await page.evaluate((h) => new Promise((ok) => {
@@ -89,8 +89,9 @@ test('a tap on a tab is answered at once: nothing is transparent in the first fr
           if (el.closest('svg, .bubble') || !el.getClientRects().length) continue;
           if (Number(getComputedStyle(el).opacity) < 0.5 && el.textContent.trim() && !el.matches(':disabled, [aria-disabled=true]')) faint.push(el.className || el.tagName);
         }
-        for (const a of document.getAnimations()) { const m = /matrix\(([^)]+)\)/.exec(getComputedStyle(a.effect.target).transform); if (m && !a.effect.target.closest('svg') && !a.effect.pseudoElement) { const [, , , , x, y] = m[1].split(',').map(Number); if (!a.effect.target.closest('.bar-p')) far = Math.max(far, Math.abs(x), Math.abs(y)); } }
-        ok({ faint, far, title: document.querySelector('#app h1, #app .hello').innerText, moves: document.getAnimations().length });
+        const arrive = document.getAnimations().filter((a) => !a.effect.target.closest('.fall'));
+        for (const a of arrive) { const m = /matrix\(([^)]+)\)/.exec(getComputedStyle(a.effect.target).transform); if (m && !a.effect.target.closest('svg') && !a.effect.pseudoElement) { const [, , , , x, y] = m[1].split(',').map(Number); if (!a.effect.target.closest('.bar-p')) far = Math.max(far, Math.abs(x), Math.abs(y)); } }
+        ok({ faint, far, title: document.querySelector('#app h1, #app .hello').innerText, moves: arrive.length });
       };
       addEventListener('hashchange', () => requestAnimationFrame(see), { once: true });
       [...document.querySelectorAll('#tabbar a, .fab')].find((a) => a.getAttribute('href') === `#${h}`).click();

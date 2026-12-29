@@ -29,7 +29,7 @@ import { countVisit, GOATCOUNTER } from './lib/stats.js';
 import { addDays, dayOf as localDay, daysFrom, mondayOf, streakOn } from './lib/days.js';
 import { buildLevelMix, afterLevel, levelStep, shortMeaning, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
 import { CHAPTERS, PASS as LESSON_PASS, carryOver, currentChapter, examplesOf, familiar, flowOf, goalsOf, hearable, hearing, inParts, linesOf, meantBy, nextPart, nextStep, noteStep, noted, partsOf, passedIn, starsIn, patternsOf, piecesOf, rolePlan, sentencePlan as sentenceStep, stagesOf, starsFor, starsOf, stepAt, stepsDone, storyOrder, storyPart, testPlan, textCards, textDone, wordChoices, wordPlan } from './lib/lesson.js';
-import { disc, lineOf, ringOf, scenery, wayOf } from './lib/path-map.js';
+import { disc, heightOf, lineOf, ringOf, scenery, SEASONS, seasonAt, wayOf } from './lib/path-map.js';
 import { picture, pictureOf, usePictures } from './lib/places.js';
 import { person } from './lib/people.js';
 import { screens, vista } from './lib/play.js';
@@ -4603,7 +4603,8 @@ function babView(_, raw = '') {
     if (ch) { chapterSheet(ch, true); fromMap = false; }
   };
   if (LESSONS[lv]) { draw(LESSONS[lv]); return undefined; }
-  app.innerHTML = `<div class="map">${scenery(lv, wideMap())}${mapTop(lv)}<p class="muted wait">Memuat bab…</p></div>`;
+  const [first, n] = CHAPTERS[lv]; const all = Array.from({ length: n }, (_, i) => ({ id: `hsk${lv}-${String(first + i).padStart(2, '0')}` }));
+  app.innerHTML = `<div class="map">${sceneryAt(lv, n, mapStart(all.indexOf(all.find((c) => c.id === raw) || all.find((c) => c.id === learnt) || currentChapter(all, pathLog())), one))}${mapTop(lv)}<p class="muted wait">Memuat bab…</p></div>`;
   $('#levels').addEventListener('click', () => levelSheet(lv));
   return loadLessons(lv).then((all) => {
     if (location.hash !== here) return;
@@ -4612,6 +4613,32 @@ function babView(_, raw = '') {
 }
 const wideMap = () => innerWidth > innerHeight * 0.75;
 const mapWidth = () => Math.min(innerWidth, 480);
+/** Where the map stands when it opens: where it was left, or at chapter `i` (0 …; above its sheet with `open`). */
+const mapStart = (i, open) => (scrollAt.has(entry) ? scrollAt.get(entry) : Math.max(0, heightOf(Math.max(0, i)) - innerHeight * (open ? 0.2 : 0.42)));
+const seasonNow = (n, top) => seasonAt(top + innerHeight / 2, n);
+/** The season (0 …) that shows most there, and the scenery of level `lv` with `n` chapters for a map scrolled to `top`. */
+const seasonOf = ([k, part]) => (part > 0.5 ? k + 1 : k);
+const sceneryAt = (lv, n, top) => scenery(lv, wideMap(), seasonOf(seasonNow(n, top)));
+/** The season changes along the way: the scenery of the next one comes over the one before (each is a layer of its own). */
+function turnSeason() {
+  const map = $('.map[data-lv]'); if (!map) return;
+  const lv = Number(map.dataset.lv); const [k, part] = seasonNow(LESSONS[lv].length, window.scrollY);
+  SEASONS.forEach((name, i) => {
+    const seen = i === k ? part < 1 : i === k + 1 && part > 0;
+    const layer = map.querySelector(`[data-season="${i}"]`) || (seen && addSeason(map, lv, i));
+    if (!layer) return;
+    // Written only when it is another one: this runs with every frame of scrolling.
+    const o = String(i === k + 1 ? part : 1); if (layer.hidden === seen) layer.hidden = !seen; if (seen && (layer.style.opacity || '1') !== o) layer.style.opacity = o;
+  });
+  const under = map.querySelector('.goon'); const name = SEASONS[seasonOf([k, part])];
+  if (under && !under.classList.contains(name)) under.className = `goon ${name}`;
+}
+function addSeason(map, lv, i) {
+  const after = [...map.querySelectorAll('.season')].filter((e) => Number(e.dataset.season) < i).pop();
+  if (after) after.insertAdjacentHTML('afterend', scenery(lv, wideMap(), i)); else map.insertAdjacentHTML('afterbegin', scenery(lv, wideMap(), i));
+  return map.querySelector(`[data-season="${i}"]`);
+}
+addEventListener('scroll', () => { if (routeName === 'bab') turnSeason(); }, { passive: true });
 const mapTop = (lv) => `<h1 class="vh">Belajar HSK ${lv}</h1><div class="mtop"><button type="button" class="pill" id="levels" aria-haspopup="dialog" aria-label="HSK ${lv}, pilih tingkat">HSK ${lv} ${icon('down')}</button>
     ${streakNow() ? `<a class="pill fire" href="#stats" aria-label="${streakNow()} hari beruntun">${icon('flame')} ${streakNow()}</a>` : ''}</div>`;
 
@@ -4630,10 +4657,13 @@ function mapView(all, lv, open) {
   };
   const at = points[now ? all.indexOf(now) : 0];
   const next = now && nextStep(now, lessonSteps(now));
-  app.innerHTML = `<div class="map" data-lv="${lv}">${scenery(lv, wideMap())}${mapTop(lv)}
-    <div class="way" style="width:${mapWidth()}px;height:${height}px"><svg width="${mapWidth()}" height="${height}" aria-hidden="true"><path d="${lineOf(points)}"/><path class="gone" d="${lineOf(points, gone)}"/></svg>
+  // A first look at the map shows the chapter to go on with, or the one just learned; coming back restores where it was scrolled.
+  const look = open || all.find((c) => c.id === learnt) || now;
+  const top = mapStart(all.indexOf(look), open);
+  app.innerHTML = `<div class="map" data-lv="${lv}">${sceneryAt(lv, all.length, top)}${mapTop(lv)}
+    <div class="way" style="width:${mapWidth()}px;height:${height}px"><svg width="${mapWidth()}" height="${height}" aria-hidden="true"><path class="edge" d="${lineOf(points)}"/><path d="${lineOf(points)}"/><path class="gone" d="${lineOf(points, gone)}"/></svg>
       <ol>${all.map(stop).join('')}</ol>${now && mascotOn() ? `<div class="mate${at[0] > mapWidth() * 0.55 ? ' left' : ''}" style="left:${at[0]}px;top:${at[1]}px" aria-hidden="true">${hong('sapa')}</div>` : ''}</div>
-    ${now ? `<div class="goon"><a href="#langkah/${now.id}-${next}">${disc(now, chapterPart(now))}<span class="what"><small>Bab ${now.n} · ${flowOf(now).indexOf(next) + 1} dari ${flowOf(now).length}</small><b>${esc(stepName(now, next).long)}</b></span><span class="begin">${icon('play')}</span></a></div>` : ''}</div>`;
+    ${now ? `<div class="goon ${SEASONS[seasonOf(seasonNow(all.length, top))]}"><a href="#langkah/${now.id}-${next}">${disc(now, chapterPart(now))}<span class="what"><small>Bab ${now.n} · ${flowOf(now).indexOf(next) + 1} dari ${flowOf(now).length}</small><b>${esc(stepName(now, next).long)}</b></span><span class="begin">${icon('play')}</span></a></div>` : ''}</div>`;
   $('#levels').addEventListener('click', () => levelSheet(lv));
   // A lesson finished since the map was last seen: its ring closes further, and a chapter that is passed gets its seal.
   all.forEach((ch, i) => {
@@ -4645,11 +4675,14 @@ function mapView(all, lv, open) {
     }
     mapWas[ch.id] = parts[i];
   });
-  // A first look at the map shows the chapter to go on with, or the one just learned; coming back restores where it was scrolled.
-  const look = open || all.find((c) => c.id === learnt) || now;
   learnt = '';
   warmSoon(now);
-  if (look && !scrollAt.has(entry)) window.scrollTo(0, Math.max(0, points[all.indexOf(look)][1] - innerHeight * (open ? 0.2 : 0.42)));
+  if (look && !scrollAt.has(entry)) window.scrollTo(0, top);
+  turnSeason();
+  // The other seasons are drawn while nothing moves, so that they are there when the way comes to them.
+  const map = $('.map'); const ahead = () => { const i = map.isConnected ? SEASONS.findIndex((_, k) => !map.querySelector(`[data-season="${k}"]`)) : -1; if (i < 0) return; if (!document.documentElement.dataset.way) addSeason(map, lv, i).hidden = true; later(ahead); };
+  const later = (f) => setTimeout(() => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 2000 }) : f()), 300);
+  later(ahead);
 }
 addEventListener('resize', () => {
   const lv = Number($('.map')?.dataset.lv);

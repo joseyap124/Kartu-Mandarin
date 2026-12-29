@@ -229,8 +229,12 @@ Pelajaran sebuah bab (`flowOf()`), alamatnya `#langkah/hsk4-31-<nama>`:
 - Layar di `app.js`: `#bab` atau `#bab/2` (peta HSK 2, `mapView()`), `#bab/hsk5-03` (peta dengan lembar bab itu, `chapterSheet()`), `#langkah/hsk5-03-teks-1` (`langkahView()`). `STAGE[tahap]` menyusun layar satu tahap,
   `RUN` layar pelajaran lain, dan `playStep()` memutarnya; `SCREEN[jenis]` menggambar satu layar dan memanggil `x.mark(ok)` lalu `x.next()`. Soal yang salah kembali
   di akhir tahapnya sampai benar, kecuali di tes. Jawaban kata masuk ke `drillMark()`, dan setelah satu bagian kartunya dijadwalkan (`schedule()`). Pelajaran yang sudah selesai diputar utuh lagi (`x.over`).
-- Modulnya: `web/lib/path-map.js` (jalan dan pemandangan enam tingkat), `places.js` (tempat adegan, `tempat+benda` dan `+telepon`), `people.js` (tokoh menurut hanzi namanya; tokoh tanpa gambar sendiri mendapat rupa menurut
+- Modulnya: `web/lib/path-map.js` (jalan dan pemandangan enam tingkat dalam empat musim), `places.js` (tempat adegan, `tempat+benda` dan `+telepon`), `people.js` (tokoh menurut hanzi namanya; tokoh tanpa gambar sendiri mendapat rupa menurut
   suaranya), `play.js` (adegan, kartu, gambar, jodohkan, rangkai, main peran), `writing.js` (layar Pinyin dan Hanzi). Gayanya di `web/learn.css`; palet gelapnya ditulis dua kali (tema gelap yang dipilih, dan yang mengikuti perangkat).
+- Latar peta: empat musim, pilihan pemilik dari tujuh gaya. Satu tingkat adalah satu tahun: `seasonAt()` memberi setiap musim seperempat dari babnya, dan musim berikutnya datang perlahan
+  selama kira-kira dua bab (`turnSeason()` saat digulir). Setiap musim satu lapisan `.season` dengan gambar yang sama; warnanya `--p-…` per musim di `learn.css` (terang, dan gelap ditulis
+  dua kali), pohonnya `tree()`, yang berjatuhan `fall()`. Paling banyak dua lapisan terlihat, yang lain `hidden` dan digambar selagi layar diam. Peta harus langsung terbuka di musim bab
+  yang dituju (`mapStart()`): musim semi tidak boleh berkelebat dulu.
 - Pelajaran pertama sebuah tingkat menambahkan seluruh set tingkat itu, tanpa menahan layarnya: set yang dipakai bab itu dulu, sisanya sesudah layarnya berdiri (`restOfLevel()`), lalu kamus
   ketuk dibaca ulang sedikit demi sedikit (`wordsAdded()`; isi `dict.json` sudah memuat kata pustaka). Berkas setnya sudah diambil saat lembar bab, peta, atau Beranda terbuka (`warmSoon()`). Jangan memanggil
   `wordsChanged()` atau `save()` sebelum layar pertama digambar. Ukur dengan CPU diperlambat 4×: pelajaran pertama muncul dalam ±0,1–0,2 detik.

@@ -62,6 +62,20 @@ describe('bab', { concurrency: 3 }, () => {
       await noOverflow(page);
     }
     assert.equal(views.size, LEVELS.length);
+    // A level is a year: spring at its first chapter, winter at its last one, and never more than two seasons at a time.
+    const seasons = () => page.evaluate(() => [...document.querySelectorAll('.season')].filter((e) => !e.hidden && Number(e.style.opacity || 1) > 0).map((e) => e.classList[1]));
+    const scrolled = (part) => page.evaluate((f) => new Promise((ok) => { scrollTo(0, f * (document.documentElement.scrollHeight - innerHeight)); requestAnimationFrame(() => requestAnimationFrame(ok)); }), part);
+    await seed(page, (S) => { S.path = {}; });
+    await map(page, '#bab/2');
+    const year = [];
+    for (let i = 0; i <= 20; i++) { await scrolled(i / 20); const now = await seasons(); assert.ok(now.length === 1 || now.length === 2, now.join()); if (year.join() !== [...new Set([...year, ...now])].join()) year.push(...now.filter((x) => !year.includes(x))); }
+    assert.deepEqual(year, ['semi', 'panas', 'gugur', 'dingin']);
+    assert.deepEqual([await seasons(), await page.locator('.goon').getAttribute('class')], [['dingin'], 'goon dingin']);
+    // The map opens in the season of the chapter to go on with: spring is not seen first.
+    await seed(page, (S) => { S.path = Object.fromEntries(LESSONS.filter((c) => c.lv === 5).slice(0, 40).map((c) => [c.id, { t: 90, d: 5, at: 5 }])); });
+    await go(page, '#read/1');
+    const first = await page.evaluate(() => new Promise((ok) => { const look = () => { const e = document.querySelector('.map .season'); if (e) ok(e.classList[1]); else requestAnimationFrame(look); }; location.hash = '#bab/5'; look(); }));
+    assert.equal(first, 'dingin');
     // A chapter begun in a level makes that level the one to go on with; one answer is enough.
     await seed(page, (S) => { S.path = {}; });
     await stubSpeech(page);
