@@ -52,6 +52,7 @@ from readings import tokens, LEVEL, HAN  # noqa: E402
 from gambar import source as pictures  # noqa: E402
 from grammar import above_level, answers_of, build_example, build_question, leaks  # noqa: E402
 from tulis import titles as writing_titles  # noqa: E402
+import peran  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 PART = 11  # sentences of a story read in one go
@@ -239,7 +240,7 @@ def cast(story, sizes, known):
             # 小月 before 月…: a longer name hides the shorter one in it.
             hits = {}
             for n in sorted(known, key=len, reverse=True):
-                if n in ('大家', '同学', '学生', '老师', '先生', '老板', '男人', '女士', '老人', '邻居', '同学们'): continue
+                if n in ('大家', '同学', '学生', '老师', '先生', '老板', '男人', '女士', '老人', '邻居', '同学们', '叔叔', '记者'): continue  # not one person
                 at = text.find(n)
                 if at >= 0: hits[n] = at; text = text.replace(n, '〇' * len(n))
             speakers = sorted(hits, key=hits.get)
@@ -283,6 +284,7 @@ def main():
     problems, stats = 0, dict.fromkeys(('n', 'long', 'short', 'qn', 'qlong', 'qshort'), 0)
     extra = writing_titles()  # the Pinyin and Hanzi lessons
     icons, scenes = pictures()
+    roles = peran.chapters()
     people = drawn_people()
     first, files = {}, {}  # the first block of each point, the chapters of each level
     answers, gaps = answers_of('grammar', 'bab'), []
@@ -372,6 +374,7 @@ def main():
             # The picture of the chapter on the map, and the place where each text is set (scripts/bab/gambar.txt).
             icon, places = scenes.get(c['id'], ('', []))
             if not icon or len(places) != (len(story['tx']) if 'tx' in story else 1): errs.append(f"gambar.txt: perlu satu gambar dan {len(story.get('tx', [1]))} tempat")
+            if c['id'] in roles: texts[-1]['rp'] = 1  # its dialogue with a role to play comes after the last part
             for k, (x, who) in enumerate(zip(texts, cast(story, parts[0], people))): x.update(pl=places[min(k, len(places) - 1)] if places else 'rumah', **({'by': who} if who else {}))
             print(f"{c['id']} {c['t']} · {story['t']} ({len(share[c['id']])} kata): {' · '.join(g['w'] for g in gs)} ({len(gs) + sum(len(g['x']) for g in gs)} soal)" + (f" · kata per teks {' '.join(str(x['w']) for x in texts)}, hanzi {story['n']}" if 'tx' in story else ''))
             if above: errs.append('DI ATAS LEVEL: ' + ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items()))

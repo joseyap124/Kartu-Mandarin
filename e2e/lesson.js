@@ -13,6 +13,7 @@ export const LEVELS = [1, 2, 3, 4, 5, 6].filter((lv) => existsSync(file(`lessons
 export const LESSONS = LEVELS.flatMap((lv) => read(`lessons-${lv}.json`));
 const STORIES = read('readings.json');
 const SWAPS = read('swap.json');
+const ROLES = read('roles.json');
 
 /** What the lessons of a chapter ask about: its cards, its story, its questions, and the sentences of the story and of the cards. */
 export function chapter(id) {
@@ -20,7 +21,7 @@ export function chapter(id) {
   const story = STORIES.find((p) => p.id === ch.r);
   const lines = linesOf(story);
   const cards = Object.entries(ch.k).flatMap(([set, ns]) => read(`decks/hsk/${set}.json`).cards.filter((c) => ns.includes(Number(c.id))).map((c) => ({ ...c, id: `${set}:${c.id}` })));
-  return { ch, story, lines, cards, qs: [...story.q, ...(ch.cq || []).flat().map((q) => q[0]).filter((q) => q.q)], sentences: [...piecesOf(lines, ch.lv), ...examplesOf(cards)] };
+  return { ch, story, lines, role: (ROLES[id]?.l || []).map(([zh, , tr, who]) => ({ zh, tr, me: who === ROLES[id].me })), cards, qs: [...story.q, ...(ch.cq || []).flat().map((q) => q[0]).filter((q) => q.q)], sentences: [...piecesOf(lines, ch.lv), ...examplesOf(cards)] };
 }
 /** The learner's cards of a chapter's words. */
 export const cardsIn = (S, ch) => Object.entries(ch.k).flatMap(([set, ns]) => (S.decks.find((d) => d.src === set)?.cards || []).filter((c) => ns.some((n) => c.id === `${set}:${n}`)));
@@ -46,7 +47,7 @@ export const look = (page) => page.evaluate(async () => {
   };
 });
 /** The number of the right option. */
-function rightOption(s, { ch, qs, cards, sentences, lines }) {
+function rightOption(s, { ch, qs, cards, sentences, lines, role }) {
   const of = (t) => s.opts.indexOf(t);
   const same = (a, b) => a.replace(/\s/g, '') === b.replace(/\s/g, '');
   if (s.kind === 'gambar') return s.picture;
@@ -56,7 +57,7 @@ function rightOption(s, { ch, qs, cards, sentences, lines }) {
   if (s.kind === 'paham' || s.kind === 'adegan-soal') { const q = qs.find((x) => x.q === s.ask); return of(q.o[q.a]); }
   if (s.kind === 'tata') return of(ch.g.find((g) => g.q[0] === s.ask).q[1][0][0]);
   if (s.kind === 'isi') { const right = (ex) => ex[5][0].map((w) => w[0]).join(''); return ch.g.flatMap((g) => g.x).filter((ex) => ex[2] === s.tr).map((ex) => of(right(ex))).find((k) => k >= 0) ?? -1; }
-  if (s.kind === 'peran-pilih') return s.opts.findIndex((o) => lines.some((l) => l.tr === s.ask && same(l.zh, o)));
+  if (s.kind === 'peran-pilih') return s.opts.findIndex((o) => [...role, ...lines].some((l) => l.tr === s.ask && same(l.zh, o)));
   return sentences.filter((x) => x.zh === s.said).map((x) => of(x.tr)).find((k) => k >= 0) ?? -1; // simak; the story and a card may translate a sentence differently
 }
 /** The option of each slot that gives the meaning asked for. */

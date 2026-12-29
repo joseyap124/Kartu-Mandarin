@@ -206,7 +206,7 @@ test('kartu: Batalkan also takes the answer out of the day; two quick taps on re
   });
   await page.evaluate(() => { location.hash = `#word/${encodeURIComponent('你好')}`; });
   const rec = page.locator('[data-rec]').first();
-  await rec.click(); await rec.click();
+  await rec.waitFor(); await rec.evaluate((b) => { b.click(); b.click(); }); // at once: on a busy computer two clicks from here can lie further apart than the 250 ms
   await page.waitForFunction(() => document.querySelector('.recording'));
   await page.waitForTimeout(300);
   assert.equal(await page.evaluate(() => window.__opened), 1);

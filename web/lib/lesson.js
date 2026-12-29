@@ -50,7 +50,7 @@ export const stepAt = (name) => { const [step, n] = name.split('-'); return [ste
 /** Is the chapter one long story, learned in parts (HSK 5 and 6)? Its parts have no title of their own. */
 export const inParts = (ch) => ch.tx[0].t === undefined;
 /** The stages of the lesson of text `k`. */
-export const stagesOf = (ch, k) => ['cerita', ...(ch.tx[k].w ? ['kata'] : []), ...(patternsOf(ch, k).length ? ['tata'] : []), ...(ch.tx[k].d ? ['peran'] : [])];
+export const stagesOf = (ch, k) => ['cerita', ...(ch.tx[k].w ? ['kata'] : []), ...(patternsOf(ch, k).length ? ['tata'] : []), ...(ch.tx[k].d || ch.tx[k].rp ? ['peran'] : [])];
 
 const mixed = (list, rand) => list.map((x) => [rand(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 
@@ -285,6 +285,16 @@ export function rolePlan(part, lines, rand = Math.random) {
     for (const l of others) if (wrong.length < 2 && !wrong.some((o) => same(o, l))) wrong.push(l);
     return { line, before: part.slice(0, k).filter((_, i, all) => all.slice(i).every((l) => l.who.hz === all[all.length - 1].who.hz)), opts: mixed([line, ...wrong], rand) };
   }) };
+}
+
+/**
+ * The role to play after the story of HSK 5 and 6, in a dialogue of its own (roles.json): { part, me, s, turns } as above.
+ * Here every line of the learner is asked, after all that was said since the one before, with the wrong ones written for it.
+ */
+export function roleOf({ s, me, by, l }, rand = Math.random) {
+  const part = l.map(([zh, words, tr, hz]) => ({ zh, words, tr, para: false, who: { name: by[hz][0], hz }, voice: by[hz][1] }));
+  const mine = part.map((line, k) => (line.who.hz === me ? k : -1)).filter((k) => k >= 0);
+  return { part, me, s, turns: mine.map((k, n) => ({ line: part[k], before: part.slice(n ? mine[n - 1] + 1 : 0, k), opts: mixed([part[k], ...l[k][4].map((words) => ({ zh: words.map(([w]) => w).join(''), words }))], rand) })) };
 }
 
 /**

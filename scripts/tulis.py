@@ -11,7 +11,7 @@ of earlier ones, and every text is our own.
   @ hsk1-41 | Judul                     one lesson; then one screen per line, "kind: part | part | …", in this order.
                                         Lines that begin with "- " belong to the screen above them.
 A right answer has a * behind it. Options of one word stand apart by spaces, others by " / ". 冷[1-2] means strokes 1 to
-2 of 冷, 冷[0] none, 冷 alone its radical (hanzi/<hex>.json). In the texts words in hanzi are shown as such.
+2 of 冷, 冷[~] all but its radical, 冷[0] none, 冷 alone its radical (hanzi/<hex>.json). In the texts words in hanzi are shown as such.
 
 Pinyin
   suku: 好 h ao hǎo = baik / …          a syllable taken apart
@@ -67,6 +67,7 @@ PICTURES = set(load('pictures.json')['p'])
 FONT_OFF = set()  # hanzi the font of the app lacks; filled by main()
 START = {'b': 'bo1', 'p': 'po1', 'm': 'mo1', 'f': 'fo2', 'd': 'de2', 't': 'te4', 'n': 'ne4', 'l': 'le4', 'g': 'ge1', 'k': 'ke1', 'h': 'he1', 'j': 'ji1', 'q': 'qi1', 'x': 'xi1'}
 END = {'ao': 'ao4', 'a': 'a1', 'i': 'yi1'}
+MORE = {'李': ['lǐ'], '糊': ['hú'], '伍': ['wǔ']}  # in no word of the levels with this tone
 TONES = {'\u0304': 1, '\u0301': 2, '\u030c': 3, '\u0300': 4}
 VOWEL = re.compile(r'[iu]?[aeo][iour]?|[iuü]+')
 
@@ -126,7 +127,7 @@ class Lesson:
         return [h, p, m.strip()]
 
     def reading(self, h, p):
-        have = READ.get(h) or [r.strip() for row in self.gl.get(h, []) [:1] for r in row.split('/')]
+        have = READ.get(h) or MORE.get(h) or [r.strip() for row in self.gl.get(h, []) [:1] for r in row.split('/')]
         plain = lambda s: re.sub(r"[\s’'-]", '', s).lower()
         if len(h) == 1 and not have: have = [r for w, rs in READ.items() if h in w for r in rs]
         ok = any(plain(p) == plain(r) for r in have) or (len(h) == 1 and any(plain(p) in plain(r) for w, rs in READ.items() if h in w for r in rs))
@@ -135,7 +136,7 @@ class Lesson:
 
     def strokes(self, text):
         """'冷[1-2]' → ['冷', [0, 1]]; without strokes the radical of the hanzi."""
-        m = re.match(r'(.)(?:\[([\d,-]+)\])?$', text.strip())
+        m = re.match(r'(.)(?:\[([\d,-]+|~)\])?$', text.strip())
         if not m: self.bad(f'goresan: {text}'); return ['', []]
         path = ROOT / f'web/hanzi/{ord(m[1]):x}.json'
         if not path.exists(): self.bad(f'tanpa data goresan: {m[1]}'); return [m[1], []]
@@ -144,6 +145,9 @@ class Lesson:
             if not d.get('radStrokes'): self.bad(f'{m[1]} tanpa data radikal, tulis goresannya')
             return [m[1], d.get('radStrokes') or []]
         if m[2] == '0': return [m[1], []]
+        if m[2] == '~':
+            if not d.get('radStrokes'): self.bad(f'{m[1]} tanpa data radikal, tulis goresannya')
+            return [m[1], [i for i in range(n) if i not in (d.get('radStrokes') or [])]]
         list_ = [i - 1 for part in m[2].split(',') for i in (range(int(part.split('-')[0]), int(part.split('-')[-1]) + 1))]
         if max(list_) >= n: self.bad(f'{text}: hanya {n} goresan')
         return [m[1], list_]

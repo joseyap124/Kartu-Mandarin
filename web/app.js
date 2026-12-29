@@ -28,7 +28,7 @@ import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
 import { addDays, dayOf as localDay, daysFrom, mondayOf, streakOn } from './lib/days.js';
 import { buildLevelMix, afterLevel, levelStep, shortMeaning, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
-import { CHAPTERS, PASS as LESSON_PASS, carryOver, currentChapter, examplesOf, familiar, flowOf, goalsOf, hearable, hearing, inParts, linesOf, meantBy, nextPart, nextStep, noteStep, noted, partsOf, passedIn, starsIn, patternsOf, piecesOf, rolePlan, sentencePlan as sentenceStep, stagesOf, starsFor, starsOf, stepAt, stepsDone, storyOrder, storyPart, testPlan, textCards, textDone, wordChoices, wordPlan } from './lib/lesson.js';
+import { CHAPTERS, PASS as LESSON_PASS, carryOver, currentChapter, examplesOf, familiar, flowOf, goalsOf, hearable, hearing, inParts, linesOf, meantBy, nextPart, nextStep, noteStep, noted, partsOf, passedIn, starsIn, patternsOf, piecesOf, roleOf, rolePlan, sentencePlan as sentenceStep, stagesOf, starsFor, starsOf, stepAt, stepsDone, storyOrder, storyPart, testPlan, textCards, textDone, wordChoices, wordPlan } from './lib/lesson.js';
 import { disc, heightOf, lineOf, ringOf, scenery, SEASONS, seasonAt, wayOf } from './lib/path-map.js';
 import { picture, pictureOf, usePictures } from './lib/places.js';
 import { person } from './lib/people.js';
@@ -4823,11 +4823,11 @@ async function openLesson(id, name) {
       setTimeout(() => restOfLevel(ch, some ? [] : sets, n).catch(() => {}), calm() ? 0 : 450); // when the lesson stands
     }
   }
-  if (!inParts(ch) && step === 'teks') await loadSwaps();
+  if (step === 'teks') await Promise.all([loadSwaps(), inParts(ch) && loadRoles()]);
   if (step === 'pinyin' || step === 'hanzi') return openWriting(ch, all, story, step);
   await dictReady; // without dict.json the words of the sets just added are needed
   if (tradOn()) await loadTrad();
-  gramGlossary([story]);
+  gramGlossary([story, (inParts(ch) && ROLES?.[ch.id]) || {}]);
   const lines = linesOf(story);
   // Examples of the cards are for whoever knows the whole level: only those without a word of a later chapter are used.
   const met = new Set([...WORDS.filter((w) => levelIn(w.deck) && levelIn(w.deck) < ch.lv).map((w) => w.h), ...all.slice(0, ch.n).flatMap((c) => c.h.split(' ')), ...Object.keys(story.gl)]);
@@ -5038,14 +5038,18 @@ const STAGE = {
   },
   /** A role in the dialogue. */
   peran(x, bar, done) {
-    const { ch, k } = x; const { lines } = storyPart(ch, x.story, x.lines, k);
+    const { ch, k } = x; const own = ch.tx[k].rp && ROLES?.[ch.id];
+    const { lines } = storyPart(ch, x.story, x.lines, k);
     const end = ch.c.slice(0, k + 1).reduce((a, b) => a + b, 0);
-    const role = rolePlan(lines, end > 9 ? x.lines.slice(0, end) : x.lines);
-    playStep(x, role.turns.length ? [{ t: 'peran', part: lines, role, spec: ch.tx[k].pl, n: role.turns.length }] : [], { bar: [...bar, 0, 1], done: (results) => {
+    const role = own ? roleOf(own) : ch.tx[k].d ? rolePlan(lines, end > 9 ? x.lines.slice(0, end) : x.lines) : { turns: [] };
+    playStep(x, role.turns.length ? [{ t: 'peran', part: role.part || lines, role, spec: own ? own.pl : ch.tx[k].pl, n: role.turns.length }] : [], { bar: [...bar, 0, 1], done: (results) => {
       noteStep(pathLog(), ch.id, { [noted('p', k)]: 1 }); save(); done(results);
     } });
   },
 };
+/** The dialogues after the stories of HSK 5 and 6. */
+let ROLES;
+const loadRoles = async () => { ROLES ||= await loadOnce('roles.json'); };
 /** The sentences to change that belong to a pattern (swap.json), each with a meaning to reach: two when the text has no other pattern. */
 let SWAPS;
 const loadSwaps = async () => { SWAPS ||= await loadOnce('swap.json'); };
@@ -5069,7 +5073,8 @@ const RUN = {
     const p = pathLog()[ch.id] || {};
     const all = stagesOf(ch, k);
     const did = textDone(ch, k, p, lessonReady(ch) ? lessonCards(ch) : [], Boolean(readLog()[x.story.id]));
-    x.over = lessonSteps(ch)[flowOf(ch).indexOf(name)];
+    // A role that was not played yet comes first when a finished text is opened again: whoever left before it does not start all over.
+    x.over = lessonSteps(ch)[flowOf(ch).indexOf(name)] && (!all.includes('peran') || Boolean(p[noted('p', k)]));
     const open = x.over ? all : all.filter((s) => !did[s] && !(s === 'peran' && p[noted('p', k)]));
     const total = [0, 0];
     const start = (i) => {
@@ -6208,7 +6213,7 @@ const stands = (firstNeeds.length ? soon(Promise.all(firstNeeds), opens() ? 800 
 // What the next taps need is loaded while nothing else goes on, so that no screen comes in empty.
 if (!navigator.connection?.saveData) {
   const idle = (f) => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 3000 }) : setTimeout(f, 200));
-  stands.then(() => setTimeout(() => idle(() => loadReadings().then(() => idle(() => { loadGrammar(); if (cardLevel()) loadLessons(cardLevel()).then((all) => idle(() => { loadSwaps(); loadWriting(); warmSoon(currentChapter(all, pathLog())); })); }))), 700));
+  stands.then(() => setTimeout(() => idle(() => loadReadings().then(() => idle(() => { loadGrammar(); if (cardLevel()) loadLessons(cardLevel()).then((all) => idle(() => { loadSwaps(); loadWriting(); if (cardLevel() > 4) loadRoles(); warmSoon(currentChapter(all, pathLog())); })); }))), 700));
 }
 try { listenBack(); } catch (e) { /* the app works without it */ }
 // Android: a newer APK on GitHub shows a notice on Beranda (see checkUpdate).

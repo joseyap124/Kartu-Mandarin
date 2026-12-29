@@ -218,7 +218,8 @@ describe('pelajaran', { concurrency: 3 }, () => {
     assert.equal(await page.evaluate(() => window.__said.at(-1)), x.lines[x.ch.c[0]].zh, 'the first line of part 2 is played');
     seen = await play(page, x);
     assert.equal(of(seen, 'baca').length, x.ch.c[1]);
-    for (let k = 2; k < parts; k++) { await page.locator('#go').click(); await page.waitForFunction((h) => location.hash === h, `#langkah/hsk5-02-teks-${k + 1}`); await play(page, x); }
+    for (let k = 2; k < parts; k++) { await page.locator('#go').click(); await page.waitForFunction((h) => location.hash === h, `#langkah/hsk5-02-teks-${k + 1}`); seen = await play(page, x); }
+    assert.equal(of(seen, 'peran-pilih').length, x.role.filter((l) => l.me).length, 'the last part ends with a conversation to play');
     S = await state(page);
     const p = S.path['hsk5-02']; const all = x.ch.cq.flat().length;
     assert.deepEqual([p.c, p.g, S.reads[x.story.id].score, S.reads[x.story.id].n], [parts, 1, Math.min(all, x.story.q.length), x.story.q.length]);

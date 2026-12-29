@@ -182,16 +182,20 @@ Pelajaran sebuah bab (`flowOf()`), alamatnya `#langkah/hsk4-31-<nama>`:
 | Nama | Isi | Data |
 |---|---|---|
 | `pinyin` | HSK 1 (15 bab): dengar, rakit suku kata, nada, ejaan, ucapkan | `scripts/bab/pinyin.txt` → `web/writing.json` |
-| `teks-1` … | satu per teks (HSK 5–6: satu per bagian cerita): adegan → kata → pola → main peran (`stagesOf()`) | cerita, kata, dan pola bab |
-| `hanzi` | HSK 1 bab 7–15 dan HSK 2–4: goresan, radikal, bunyi, hanzi mirip, dua bacaan | `scripts/bab/hanzi-<n>.txt` → `web/writing.json` |
+| `teks-1` … | satu per teks (HSK 5–6: satu per bagian cerita): adegan → kata → pola → main peran (`stagesOf()`; di HSK 5 sekali, sesudah bagian terakhir) | cerita, kata, dan pola bab; `scripts/bab/peran-<n>.txt` → `web/roles.json` |
+| `hanzi` | HSK 1 bab 7–15 dan HSK 2–5: goresan, radikal, bunyi, hanzi mirip, dua bacaan | `scripts/bab/hanzi-<n>.txt` → `web/writing.json` |
 | `kalimat` | menyusun dan mengucapkan kalimat bab itu | cerita dan contoh kartu |
 | `tes` | 10–15 soal, lulus mulai 80% | |
 
-- Urutan membangun ulang: `python3 scripts/readings.py`, `grammar.py`, `bab.py`, `rangkai.py`, `tulis.py` (lalu `bab.py` lagi bila judul pelajaran Pinyin atau Hanzi berubah),
+- Urutan membangun ulang: `python3 scripts/readings.py`, `grammar.py`, `bab.py`, `rangkai.py`, `tulis.py`, `peran.py` (lalu `bab.py` lagi bila judul pelajaran Pinyin atau Hanzi, atau bab yang punya percakapan, berubah),
   lalu `npm test` dan `check-pinyin.js`. Semuanya harus melaporkan 0 masalah (`--check` hanya memeriksa). Setelah mengubah cerita, pola, atau set satu
   tingkat, `bab.py` dan `rangkai.py` selalu dijalankan lagi: yang pertama dan `test/lesson.test.js` memeriksa bahwa contoh pola memang ada di cerita.
-- `rangkai-<n>.txt` → `web/swap.json`: untuk setiap pola HSK 1–4 (259) satu kalimat yang bagiannya bisa diganti. **Setiap gabungan harus kalimat yang benar-benar
-  diucapkan orang** (`rangkai.py -v` menampilkan semuanya untuk dibaca), dan hanya memakai kata sampai bab itu. HSK 5–6 memakai kalimat ceritanya untuk disusun.
+- `rangkai-<n>.txt` → `web/swap.json`: untuk setiap pola HSK 1–5 (360) satu kalimat yang bagiannya bisa diganti. **Setiap gabungan harus kalimat yang benar-benar
+  diucapkan orang** (`rangkai.py -v` menampilkan semuanya untuk dibaca), dan hanya memakai kata sampai teks yang memuat polanya. HSK 6 belum punya; di sana kalimat ceritanya yang disusun.
+- `peran-<n>.txt` → `web/roles.json` (HSK 5): cerita panjangnya tidak berupa dialog, jadi setiap bab punya satu percakapan sendiri di sekitar ceritanya: 3–5 giliran pelajar, masing-masing dengan dua
+  jawaban salah yang bahasanya benar tetapi jelas tidak menjawab (`roleOf()`). Percakapannya tidak boleh bertentangan dengan cerita, memakai paling sedikit 3 kata bab itu, dan hanya memakai kata sampai bab itu.
+  Baris jawabannya jangan selalu yang terpanjang (`peran.py` melaporkannya). Bab atau bagian yang sudah selesai di versi lama tetap selesai tanpa main peran dan tanpa pelajaran Hanzi.
+- Isi HSK 5 (susunan, pola, Hanzi, main peran) disusun sendiri dari silabus dan kata HSK 3.0, karena buku pelajarannya belum terbit (permintaan pemilik). Bila bukunya terbit, tanyakan dulu sebelum menyesuaikan.
 - `gambar.txt` → `web/pictures.json` (`scripts/gambar.py <icons.json>`): gambar kata, gambar bab di peta, dan tempat setiap teks. Sebuah kata mendapat gambar hanya bila gambarnya langsung
   dikenali; kata seperti 些 atau 觉得 memakai artinya. Gambarnya Fluent Emoji (MIT, `web/img/LICENSE-fluent-emoji.txt`), tempat dan tokohnya digambar sendiri.
 - `share_words()` di `bab.py` membagi kata satu tingkat: setiap kata di tepat satu bab, yaitu bab yang ceritanya memakai kata itu (`$` memaksa

@@ -13,7 +13,7 @@ from fontTools import subset
 
 root = pathlib.Path(__file__).resolve().parent.parent
 chars = set('，。！？、：；“”‘’（）《》…—·「」')
-for f in [*(root / 'web' / 'decks').rglob('*.json'), *(root / 'web').glob('lessons-*.json'), *(root / 'web' / f for f in ('app.js', 'lib/hong.js', 'lib/scene.js', 'lib/places.js', 'lib/play.js', 'lib/writing.js', 'readings.json', 'grammar.json', 'writing.json', 'swap.json'))]:
+for f in [*(root / 'web' / 'decks').rglob('*.json'), *(root / 'web').glob('lessons-*.json'), *(root / 'web' / f for f in ('app.js', 'lib/hong.js', 'lib/scene.js', 'lib/places.js', 'lib/play.js', 'lib/writing.js', 'readings.json', 'grammar.json', 'writing.json', 'swap.json', 'roles.json'))]:
     chars.update(re.findall(r'[㐀-鿿豈-﫿]', f.read_text(encoding='utf-8')))
 out = root / 'web' / 'fonts' / 'noto-sans-sc-subset.woff2'
 opts = subset.Options()

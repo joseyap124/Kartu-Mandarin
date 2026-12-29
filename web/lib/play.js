@@ -273,9 +273,9 @@ export function screens(h) {
 
     /** The dialogue once more, with the learner in it: what to say is given in Indonesian, and may be said aloud afterwards. */
     peran({ part, role, spec }, x) {
-      const { me, turns } = role;
+      const { me, turns, s } = role;
       const name = part.find((l) => l.who.hz === me).who.name;
-      stage().innerHTML = scene(spec, titleCard('Giliran Anda', `Anda menjadi ${name}`, 'Pilih kalimat yang pas untuk percakapan ini.'));
+      stage().innerHTML = scene(spec, titleCard('Giliran Anda', `Anda menjadi ${name}`, s || 'Pilih kalimat yang pas untuk percakapan ini.'));
       h.fit();
       const cast = company(spec, part, me);
       unfold($('.l-title'), 60);

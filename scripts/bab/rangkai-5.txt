@@ -1,0 +1,514 @@
+# Kalimat yang bagian-bagiannya diganti-ganti, satu tabel untuk tiap pola bab (scripts/rangkai.py)
+
+@ hsk5-01 1
+= [1]忙得[2]。 | {1} sibuk sampai {2}.
+Siapa: 安妮 = Ani / 大文的妈妈 = Ibu Da Wen / 我 = aku
+Akibat: 没有时间吃饭 = tidak sempat makan / 忘了回电话 = lupa menelepon balik / 连水都没有喝 = minum pun tidak
+
+@ hsk5-01 2
+= [1]越[2]。 | {1} {2}.
+Siapa: 大文 = Da Wen / 爸爸 = Ayah / 我 = aku
+Makin: 等越着急 = makin lama menunggu makin cemas / 走越快 = makin lama berjalan makin cepat / 说越高兴 = makin bercerita makin gembira
+
+@ hsk5-02 1
+= [1]大我[2]。 | {1} lebih tua {2} dariku.
+Siapa: 我丈夫 = suamiku / 我姐姐 = kakak perempuanku / 我哥哥 = kakak laki-lakiku
+Selisih: 三岁 = tiga tahun / 五岁 = lima tahun / 十岁 = sepuluh tahun
+
+@ hsk5-02 2
+= [1]在[2]走来走去。 | {1} mondar-mandir di {2}.
+Siapa: 他 = dia / 姥爷 = Kakek / 医生 = dokter itu
+Di mana: 房间里 = dalam kamar / 门口 = depan pintu / 楼下 = lantai bawah
+
+@ hsk5-03 1
+= 请把[1]交给[2]。 | Tolong serahkan {1} kepada {2}.
+Apa: 这封信 = surat ini / 钥匙 = kunci / 这本书 = buku ini
+Kepada: 老师 = guru / 我爸爸 = ayahku / 小李 = Xiao Li
+
+@ hsk5-03 2
+= [1]，可是[2]。 | {1}, tetapi {2}.
+Memang: 热闹是热闹 = memang ramai / 漂亮是漂亮 = memang indah / 方便是方便 = memang praktis
+Tetapi: 太贵了 = terlalu mahal / 离我家有点儿远 = agak jauh dari rumahku / 我不太喜欢 = aku kurang suka
+
+@ hsk5-04 1
+= [1][2]得坐也不是，站也不是。 | {1} {2} sampai duduk salah, berdiri pun salah.
+Siapa: 大文 = Da Wen / 妈妈 = Ibu / 我 = aku
+Karena: 急 = cemas / 紧张 = gugup / 疼 = kesakitan
+
+@ hsk5-04 2
+= [1]没有白[2]。 | {1} tidak {2} dengan sia-sia.
+Siapa: 你 = kamu / 我们 = kami / 她 = dia
+Apa: 来 = datang / 学 = belajar / 等 = menunggu
+
+@ hsk5-04 3
+= [1]生病没来[2]。 | {1} sakit, jadi tidak {2}.
+Siapa: 他 = dia / 美子 = Miko / 一个同学 = seorang teman kuliah
+Tidak: 上课 = masuk kelas / 考试 = ikut ujian / 参加晚会 = ikut pesta malam
+
+@ hsk5-05 1
+= [1]，用不着[2]。 | {1}, tidak perlu {2}.
+Karena: 没关系 = tidak apa-apa / 放心 = tenang / 时间还早 = masih awal
+Tidak perlu: 着急 = terburu-buru / 担心 = khawatir / 现在就走 = pergi sekarang
+
+@ hsk5-05 2
+= [1]说[2]很好吃，我一尝，果然不错。 | {1} bilang {2} enak. Kucicipi, benar saja, lezat.
+Siapa: 大文 = Da Wen / 朋友 = temanku / 姥姥 = Nenek
+Apa: 这家饭店的饺子 = pangsit restoran ini / 这个菜 = hidangan ini / 妈妈做的鱼 = ikan buatan Ibu
+
+@ hsk5-05 3
+= 他既[1]，也[2]。 | Dia {1}, sekaligus {2}.
+Yang satu: 会说汉语 = bisa berbahasa Mandarin / 懂技术 = paham teknologi / 有经验 = berpengalaman
+Yang lain: 了解市场 = mengenal pasar / 愿意帮助别人 = mau menolong orang / 喜欢学习新东西 = suka mempelajari hal baru
+
+@ hsk5-06 1
+= 周末，孩子们[1]，[2]。 | Akhir pekan, anak-anak {1}, {2}.
+Sebagian: 看书的看书 = ada yang membaca buku / 画画的画画 = ada yang menggambar / 唱歌的唱歌 = ada yang menyanyi
+Sebagian lagi: 跳舞的跳舞 = ada yang menari / 玩游戏的玩游戏 = ada yang bermain gim / 聊天的聊天 = ada yang mengobrol
+
+@ hsk5-06 2
+= [1]，你[2]。 | {1}, {2}.
+Karena: 别客气 = jangan sungkan / 今天是你的生日 = hari ini ulang tahunmu / 今天我请客 = hari ini aku yang traktir
+Silakan: 想吃什么就吃什么 = makanlah apa saja yang kamu mau / 想喝什么就喝什么 = minumlah apa saja yang kamu mau / 想点什么就点什么 = pesanlah apa saja yang kamu mau
+
+@ hsk5-06 3
+= [1]，我差点儿[2]。 | {1} aku hampir saja {2}.
+Kapan: 今天早上 = tadi pagi / 昨天 = kemarin / 上个星期 = minggu lalu
+Apa: 迟到 = terlambat / 忘了带钥匙 = lupa membawa kunci / 坐错车 = salah naik kendaraan
+
+@ hsk5-07 1
+= 他不但没有[1]，反而[2]。 | Dia bukannya {1}, malah {2}.
+Bukannya: 生气 = marah / 批评我 = mengkritikku
+Malah: 笑了 = tertawa / 帮了我的忙 = membantuku / 请我喝茶 = mengajakku minum teh
+! 反而 | fǎn’ér
+
+@ hsk5-07 2
+= [1]，他急忙[2]。 | {1}, dia buru-buru {2}.
+Karena: 听到这个消息 = mendengar kabar itu / 看了看手表 = setelah melihat jam tangan / 电话一响 = begitu telepon berdering
+Apa: 跑回家 = lari pulang / 穿上衣服 = memakai baju / 跑下楼 = lari ke bawah
+
+@ hsk5-08 1
+= [1]上写有[2]。 | Di {1} tertulis {2}.
+Di mana: 信封 = amplop itu / 盒子 = kotak itu / 第一页 = halaman pertama
+Apa: 他的名字 = namanya / 电话号码 = nomor telepon / 两个汉字 = dua hanzi
+
+@ hsk5-08 2
+= 他的[1]，我怎么也[2]。 | {1} bagaimanapun tidak bisa {2}.
+Apa: 名字 = namanya / 地址 = alamatnya / 电话号码 = nomor teleponnya
+Tidak bisa: 想不起来 = kuingat / 找不到 = kutemukan / 记不住 = kuhafal
+
+@ hsk5-09 1
+= [1]来看，[2]。 | {1}, {2}.
+Dari segi: 短期 = dalam jangka pendek / 长远 = dalam jangka panjang / 从价格 = dari segi harga
+Apa: 租房子更合适 = lebih cocok menyewa rumah / 这个办法很好 = cara ini bagus / 第二个计划更好 = rencana kedua lebih baik
+
+@ hsk5-09 2
+= [1]即将[2]。 | {1} akan segera {2}.
+Apa: 暑假 = liburan musim panas / 比赛 = pertandingan / 考试 = ujian
+Bagaimana: 开始 = dimulai / 结束 = berakhir / 到来 = tiba
+
+@ hsk5-09 3
+= 等[1]，我们再[2]。 | Nanti setelah {1}, baru kita {2}.
+Setelah: 他来了 = dia datang / 雨停了 = hujan berhenti / 吃完饭 = selesai makan
+Baru: 走 = pergi / 开始 = mulai / 商量 = berunding
+
+@ hsk5-10 1
+= [1]以来，[2]。 | {1} {2}.
+Sejak: 开学 = sejak kuliah dimulai / 今年 = sejak awal tahun ini / 三年 = selama tiga tahun ini
+Apa: 他一直很忙 = dia selalu sibuk / 我们没有见过面 = kami belum pernah bertemu / 她一直在写论文 = dia terus menulis skripsi
+
+@ hsk5-10 2
+= [1]始终没有[2]。 | {1} dari awal sampai akhir tidak {2}.
+Siapa: 他 = dia / 大家 = semua orang / 她的父母 = orang tuanya
+Tidak: 放弃 = menyerah / 改变主意 = berubah pikiran / 同意 = setuju
+
+@ hsk5-10 3
+= 我把[1]告诉了[2]。 | Aku memberitahukan {1} kepada {2}.
+Apa: 这件事 = hal ini / 这个好消息 = kabar baik ini / 我的决定 = keputusanku
+Kepada: 父母 = orang tuaku / 老师 = guru / 所有的朋友 = semua teman
+
+@ hsk5-11 1
+= [1]送给我[2]。 | {1} memberiku {2}.
+Siapa: 大文 = Da Wen / 同学 = teman kuliahku / 一个孩子 = seorang anak
+Apa: 一朵小花 = setangkai bunga kecil / 三朵玫瑰 = tiga tangkai mawar / 两颗糖 = dua butir permen
+
+@ hsk5-11 2
+= [1]了，他反而[2]。 | {1}, dia malah {2}.
+Yang terjadi: 事情少 = pekerjaannya berkurang / 放假 = sudah libur / 钱{qián}多 = uangnya bertambah
+Malah: 更累 = makin lelah / 不高兴 = tidak senang / 睡不着 = tidak bisa tidur
+
+@ hsk5-12 1
+= 再[1]，我也要[2]。 | {1} apa pun, aku tetap akan {2}.
+Bagaimanapun: 忙 = sesibuk / 累 = selelah / 晚 = selarut
+Tetap: 给妈妈打电话 = menelepon Ibu / 把作业写完 = menyelesaikan PR / 练习写汉字 = berlatih menulis hanzi
+
+@ hsk5-12 2
+= [1]连[2]都不会。 | {2} pun {1} tidak bisa.
+Siapa: 他 = dia / 我弟弟 = adikku / 这个孩子 = anak ini
+Apa: 洗衣服 = mencuci baju / 骑自行车 = naik sepeda / 做米饭 = memasak nasi
+
+@ hsk5-13 1
+= [1]朝[2]。 | {1} menghadap ke {2}.
+Apa: 房间的窗户 = jendela kamar itu / 大门 = gerbang itu / 阳台 = balkon itu
+Ke mana: 南 = selatan / 东 = timur / 大海 = laut
+
+@ hsk5-13 2
+= [1]看了[2]一眼。 | {1} melirik {2} sekilas.
+Siapa: 她 = dia / 老师 = guru itu / 大文 = Da Wen
+Apa: 我 = aku / 手表 = jam tangan / 那张{zhāng}照片 = foto itu
+
+@ hsk5-13 3
+= [1]一会儿[2]，一会儿[3]。 | {1} sebentar {2}, sebentar {3}.
+Siapa: 她 = dia / 弟弟 = adikku
+Yang satu: 唱歌 = menyanyi / 看书 = membaca buku
+Yang lain: 跳舞 = menari / 吃东西 = makan
+
+@ hsk5-14 1
+= [1]，[2]停了下来。 | {1}, {2} berhenti.
+Kapan: 突然 = tiba-tiba / 过了一会儿 = tak lama kemudian / 到了路口 = di persimpangan
+Siapa: 前面的车 = mobil di depan / 大家 = semua orang / 公共汽车 = bus itu
+
+@ hsk5-14 2
+= 现在[1]，[2]。 | {1} sekarang {2}.
+Apa: 去机场 = pergi ke bandara / 买票 = membeli tiket / 准备 = bersiap
+Sempat: 还来得及 = masih sempat / 已经来不及了 = sudah tidak sempat / 应该来得及 = seharusnya sempat
+
+@ hsk5-14 3
+= [1]的时候，千万别[2]。 | Saat {1}, jangan sekali-kali {2}.
+Saat: 开车 = mengemudi / 过马路 = menyeberang jalan / 考试 = ujian
+Jangan: 着急 = terburu-buru / 看手机 = melihat ponsel / 跟别人聊天 = mengobrol dengan orang lain
+
+@ hsk5-15 1
+= [1]紧张得[2]。 | {1} gugup sampai {2}.
+Siapa: 大文 = Da Wen / 我 = aku / 新来的同学 = teman yang baru datang itu
+Akibat: 说不出话来 = tidak bisa berbicara / 一直在擦汗 = terus menyeka keringat / 手都凉了 = tangan jadi dingin
+
+@ hsk5-15 2
+= [1]不但[2]，还[3]。 | {1} tidak hanya {2}, tetapi juga {3}.
+Siapa: 她 = dia / 我朋友 = temanku
+Yang satu: 会写汉字 = bisa menulis hanzi / 学习好 = pintar belajar
+Yang lain: 会唱中文歌 = bisa menyanyikan lagu Mandarin / 常常帮助别人 = sering menolong orang
+
+@ hsk5-16 1
+= 他[1]，为{wéi}的是[2]。 | Dia {1}, tujuannya {2}.
+Tindakan: 每天工作到很晚 = bekerja sampai larut setiap hari / 一直努力工作 = terus bekerja keras / 离开家乡去大城市 = meninggalkan kampung halaman ke kota besar
+Tujuan: 让家人过{guò}得{de}更好 = supaya keluarganya hidup lebih baik / 给孩子更好的将来 = memberi anaknya masa depan yang lebih baik / 早一点儿买房子 = supaya bisa lekas membeli rumah
+
+@ hsk5-16 2
+= [1]一边[2]，一边[3]。 | {1} {2} sambil {3}.
+Siapa: 姐姐 = Kakak / 他 = dia
+Sambil: 听音乐 = mendengarkan musik / 喝咖啡 = minum kopi
+Apa: 写_作业 = mengerjakan PR / 看书 = membaca buku
+
+@ hsk5-17 1
+= 万一[1]，[2]？ | Kalau sampai {1}, {2}?
+Kalau: 下大雨 = hujan deras / 失败了 = gagal / 他不同意 = dia tidak setuju
+Lalu: 我们怎么办 = apa yang harus kita lakukan / 你有别的计划吗 = apakah kamu punya rencana lain
+
+@ hsk5-17 2
+= [1]，各行各业都需要[2]。 | {1}, semua bidang usaha membutuhkan {2}.
+Kapan atau di mana: 现在 = sekarang / 将来 = di masa depan / 在大城市 = di kota besar
+Apa: 好的软件 = perangkat lunak yang bagus / 会外语的人 = orang yang bisa bahasa asing / 年轻人 = anak muda
+
+@ hsk5-18 1
+= [1]亲自[2]。 | {1} sendiri yang {2}.
+Siapa: 经理 = manajer / 校长 = kepala sekolah / 老板 = bos
+Apa: 来机场接我们 = datang menjemput kami di bandara / 给大家倒{dào}茶 = menuangkan teh untuk semua orang / 回答了我的问题 = menjawab pertanyaanku
+! 亲自 | qīnzì
+
+@ hsk5-18 2
+= 这次[1]由[2]主持。 | {1} kali ini dipimpin oleh {2}.
+Apa: 会议 = rapat / 活动 = acara / 晚会 = pesta malam
+Siapa: 总经理 = direktur utama / 安妮 = Ani / 一位专家 = seorang ahli
+
+@ hsk5-19 1
+= 万一[1]，可以[2]。 | Kalau sampai {1}, {2} saja.
+Kalau: 坏了 = rusak / 丢了 = hilang / 用完了 = habis dipakai
+Jalan keluar: 给我们打电话 = telepon kami / 马上联系我们 = segera hubungi kami / 再买一个 = beli satu lagi
+
+@ hsk5-19 2
+= 第一批[1][2]。 | Gelombang pertama {1} {2}.
+Apa: 货物 = barang / 学生 = siswa / 客人 = tamu
+Kapan: 已经到了 = sudah tiba / 明天到 = tiba besok / 还{hái}没有到 = belum tiba
+
+@ hsk5-20 1
+= 果然，[1]又[2]了。 | Benar saja, {1} {2} lagi.
+Apa: 房租 = uang sewa / 机票 = harga tiket pesawat / 水果 = harga buah
+Bagaimana: 涨价 = naik / 便宜 = turun
+
+@ hsk5-20 2
+= [1]，[2]忙了起来。 | {1}, {2} mulai sibuk.
+Kapan: 春节快到了 = Imlek hampir tiba / 开学以后 = setelah kuliah dimulai / 天气热了 = cuaca memanas
+Siapa: 小店 = kedai itu / 大家 = semua orang / 安妮 = Ani
+
+@ hsk5-21 1
+= [1]在[2]跳来跳去。 | {1} melompat ke sana kemari di {2}.
+Siapa: 小猴子 = monyet kecil / 兔子 = kelinci / 孩子们 = anak-anak
+Di mana: 草地上 = atas rumput / 院子里 = halaman / 石头上 = atas batu
+
+@ hsk5-21 2
+= 这个[1]是用[2]做的。 | {1} ini terbuat dari {2}.
+Apa: 盒子 = kotak / 灯 = lampu / 小动物 = binatang kecil
+Dari: 木头 = kayu / 石头 = batu / 纸 = kertas
+
+@ hsk5-22 1
+= [1]，[2]静了下来。 | {1}, suasana di {2} menjadi sunyi.
+Kapan: 天黑以后 = setelah gelap / 客人走了以后 = setelah tamu pergi / 过了一会儿 = tak lama kemudian
+Di mana: 屋子里 = dalam rumah / 院子里 = halaman / 楼下 = lantai bawah
+
+@ hsk5-22 2
+= [1]，恐怕[2]。 | {1}, rasanya {2}.
+Karena: 路上堵车 = jalanan macet / 雨这么大 = hujannya sederas ini / 时间太晚了 = sudah terlalu malam
+Perkiraan: 他来不了了 = dia tidak bisa datang / 我们要迟到了 = kita akan terlambat / 今天去不了了 = hari ini kita tidak jadi pergi
+
+@ hsk5-23 1
+= [1]舍不得[2]。 | {1} tidak rela {2}.
+Siapa: 她 = dia / 妈妈 = Ibu / 姥姥 = Nenek
+Apa: 离开家 = meninggalkan rumah / 扔这件旧衣服 = membuang baju lama ini / 花钱{qián} = mengeluarkan uang
+
+@ hsk5-23 2
+= 我要的不是[1]，而是[2]。 | Yang aku mau bukan {1}, melainkan {2}.
+Bukan: 钱{qián} = uang / 礼物 = hadiah / 你的同情 = rasa kasihanmu
+Melainkan: 你的时间 = waktumu / 你的支持 = dukunganmu / 一个答案 = sebuah jawaban
+
+@ hsk5-24 1
+= [1]的声音大得[2]。 | Suara {1} begitu keras sampai {2}.
+Suara: 电视 = televisi / 音乐 = musik / 他说话 = bicaranya
+Akibat: 整个楼都听得见 = satu gedung bisa mendengar / 孩子睡不着 = anak tidak bisa tidur / 我听不见你的话 = aku tidak bisa mendengar kata-katamu
+
+@ hsk5-24 2
+= [1]，我[2]了。 | {1}, aku sudah tidak kuat {2}.
+Karena: 太累了 = capek sekali / 走了两个小时的山路 = sudah dua jam lewat jalan gunung / 年纪大了 = sudah tua
+Tidak kuat: 跑不动 = berlari / 走不动 = berjalan / 爬不动 = mendaki
+
+@ hsk5-25 1
+= [1]，我仿佛[2]。 | {1}, aku seolah-olah {2}.
+Saat: 走在这条老街上 = berjalan di jalan tua ini / 听着这首歌 = mendengarkan lagu ini / 看着这些照片 = melihat foto-foto ini
+Seolah-olah: 回到了小时候 = kembali ke masa kecil / 又看见了姥姥 = melihat Nenek lagi / 回到了家乡 = kembali ke kampung halaman
+
+@ hsk5-25 2
+= 谁先[1]，谁就[2]。 | Siapa yang {1} lebih dulu, dia yang {2}.
+Lebih dulu: 到 = sampai / 做完 = selesai / 猜对 = menebak dengan benar
+Dia yang: 先吃 = makan duluan / 先回家 = pulang duluan / 第一个选 = memilih pertama
+
+@ hsk5-26 1
+= [1]，他立刻[2]。 | {1}, dia seketika {2}.
+Saat: 听到这个消息 = mendengar kabar ini / 下了飞机 = begitu turun dari pesawat / 接到电话 = menerima telepon itu
+Apa: 去了医院 = pergi ke rumah sakit / 去了公司 = pergi ke kantor / 回了家 = pulang ke rumah
+! 立刻 | lìkè
+
+@ hsk5-26 2
+= 只要[1]，就[2]。 | Cukup {1}, {2}.
+Cukup: 按一下这个键 = tekan tombol ini / 说一句话 = ucapkan satu kalimat / 用一下手机 = pakai ponsel
+Hasil: 能开门 = pintu bisa dibuka / 能开灯 = lampu bisa dinyalakan / 能点菜 = makanan bisa dipesan
+
+@ hsk5-27 1
+= [1]高兴得像[2]似的。 | {1} gembira seperti {2}.
+Siapa: 姥爷 = Kakek / 爸爸 = Ayah / 她 = dia
+Seperti: 孩子 = anak kecil / 过年 = sedang merayakan tahun baru / 第一次坐飞机 = baru pertama kali naik pesawat
+
+@ hsk5-27 2
+= [1]，我再也不[2]了。 | {1}, aku tidak akan {2} lagi.
+Sejak: 从今天起 = mulai hari ini / 从现在开始 = mulai sekarang / 经过这件事 = setelah kejadian ini
+Tidak lagi: 熬夜 = begadang / 迟到 = terlambat / 随便花钱{qián} = sembarangan mengeluarkan uang
+
+@ hsk5-28 1
+= 我的[1]被[2]给弄坏了。 | {1} dirusak oleh {2}.
+Apa: 手机 = ponselku / 电脑 = komputerku / 眼镜 = kacamataku
+Siapa: 弟弟 = adikku / 猫 = kucing / 孩子 = anakku
+
+@ hsk5-28 2
+= 不管[1]，他都[2]。 | Tak peduli {1}, dia tetap {2}.
+Tak peduli: 天气好不好 = cuaca bagus atau tidak / 多忙 = sesibuk apa / 去哪儿 = pergi ke mana
+Tetap: 要跑步 = lari / 带着这本书 = membawa buku ini / 会给妈妈打电话 = menelepon ibunya
+
+@ hsk5-29 1
+= [1]居然[2]。 | Tak disangka, {1} {2}.
+Siapa: 他 = dia / 那个孩子 = anak itu / 我的同学 = teman kuliahku
+Apa: 一个人爬上了山 = mendaki gunung seorang diri / 忘了自己的生日 = lupa ulang tahunnya sendiri / 会说五种{zhǒng}语言 = bisa lima bahasa
+
+@ hsk5-29 2
+= 光[1]是不够的，还要[2]。 | Hanya {1} tidak cukup, kamu juga harus {2}.
+Hanya: 看书 = membaca buku / 听录音 = mendengarkan rekaman / 背生词 = menghafal kata baru
+Juga: 多说 = banyak berbicara / 多练习 = banyak berlatih / 自己去试 = mencobanya sendiri
+
+@ hsk5-30 1
+= 据说[1][2]。 | Katanya {1} {2}.
+Apa: 这座桥 = jembatan ini / 这家店 = toko ini / 这条街 = jalan ini
+Kabarnya: 有一百年的历史 = berumur seratus tahun / 很有名 = sangat terkenal / 以前很热闹 = dahulu ramai sekali
+
+@ hsk5-30 2
+= 问题再[1]，也[2]。 | Masalahnya {1} apa pun, {2}.
+Bagaimanapun: 难 = sesulit / 复杂 = serumit / 大 = sebesar
+Tetap: 有解决的办法 = tetap ada jalan keluarnya / 不用怕 = kamu tidak perlu takut / 要一个一个地{de}解决 = harus diselesaikan satu per satu
+
+@ hsk5-31 1
+= 哪怕[1]，他也[2]。 | Biarpun {1}, dia tetap {2}.
+Biarpun: 生病了 = sakit / 只有一个学生 = hanya ada satu siswa / 没有人帮他 = tidak ada yang membantunya
+Tetap: 会来上课 = datang mengajar / 会认真准备 = bersiap dengan sungguh-sungguh / 不会放弃 = tidak akan menyerah
+
+@ hsk5-31 2
+= [1]跟[2]一模一样。 | {1} persis sama dengan {2}.
+Apa: 她的声音 = suaranya / 她的字 = tulisannya / 她的眼睛 = matanya
+Dengan: 妈妈 = ibunya / 姐姐 = kakaknya / 以前 = dahulu
+
+@ hsk5-32 1
+= [1]想来想去，[2]。 | {1} berpikir bolak-balik, {2}.
+Siapa: 我 = aku / 大文 = Da Wen / 她 = dia
+Akhirnya: 还是决定不去 = tetap memutuskan tidak pergi / 也没有想出好办法 = tidak juga menemukan cara yang bagus / 还是不知道怎么办 = tetap tidak tahu harus bagaimana
+
+@ hsk5-32 2
+= 这么大的[1]，[2]承受不了。 | {2} tidak sanggup menanggung {1} sebesar ini.
+Apa: 压力 = tekanan / 损失 = kerugian / 变化 = perubahan
+Siapa: 我 = aku / 老人 = orang tua / 普通人 = orang biasa
+
+@ hsk5-33 1
+= [1]，为{wéi}的是防止[2]。 | {1}, tujuannya mencegah {2}.
+Tindakan: 他们每天检查两次 = mereka memeriksanya dua kali sehari / 公司定了新的规定 = perusahaan membuat aturan baru / 晚上有人在门口看{kān}着 = malam hari ada yang berjaga di pintu
+Mencegah: 出现问题 = masalah / 发生事故 = kecelakaan / 东西丢失 = kehilangan barang
+
+@ hsk5-33 2
+= [1]一句[2]也没有[3]。 | {1} tidak {3} satu pun {2}.
+Siapa: 他 = dia / 客人 = tamu itu
+Apa: 话 = kata / 感谢的话 = ucapan terima kasih / 抱怨的话 = keluhan
+Tidak: 说 = mengucapkan / 留下 = meninggalkan
+
+@ hsk5-34 1
+= 我们沿着[1][2]。 | Kami {2} menyusuri {1}.
+Menyusuri: 河边 = tepi sungai / 海边 = pantai / 这条路 = jalan ini
+Apa: 散步 = berjalan-jalan / 跑步 = berlari / 一直往前走 = berjalan terus
+
+@ hsk5-34 2
+= [1]高兴得[2]。 | {1} gembira sampai {2}.
+Siapa: 爸爸 = Ayah / 大家 = semua orang / 姥姥 = Nenek
+Akibat: 合不上嘴 = tidak bisa menutup mulut / 说不出话来 = tidak bisa berkata-kata / 睡不着 = tidak bisa tidur
+
+@ hsk5-35 1
+= 凭借[1]，他[2]。 | Berkat {1}, dia {2}.
+Berkat: 自己的努力 = usahanya sendiri / 多年的经验 = pengalaman bertahun-tahun / 流利的汉语 = bahasa Mandarinnya yang lancar
+Hasil: 当{dāng}上了经理 = menjadi manajer / 得{dé}_了第一名 = meraih juara satu / 找到了好工作 = mendapat pekerjaan yang bagus
+
+@ hsk5-35 2
+= [1]使得[2]。 | {1} membuat {2}.
+Sebab: 这场{cháng}大雪 = salju lebat ini / 突然的变化 = perubahan mendadak itu / 他的决定 = keputusannya
+Akibat: 大家都很着急 = semua orang cemas / 计划不得不改变 = rencana terpaksa diubah / 工作更难了 = pekerjaan makin sulit
+
+@ hsk5-35 3
+= [1]一上线，就[2]。 | Begitu dirilis, {1} langsung {2}.
+Apa: 这个产品 = produk ini / 这首歌 = lagu ini / 这个软件 = perangkat lunak ini
+Langsung: 受到了欢迎 = disukai banyak orang / 上了新闻 = masuk berita / 卖得很好 = laris
+
+@ hsk5-36 1
+= [1]相当[2]。 | {1} cukup {2}.
+Apa: 这个问题 = masalah ini / 这项工作 = pekerjaan ini / 这个决定 = keputusan ini
+Bagaimana: 重要 = penting / 困难 = sulit / 特别 = istimewa
+
+@ hsk5-36 2
+= 我替[1][2]。 | Aku {2} untuk {1}.
+Untuk: 你 = kamu / 她 = dia / 父母 = orang tuaku
+Apa: 感到高兴 = ikut senang / 去开会 = pergi rapat / 交了钱{qián} = membayar uangnya
+! 替 | tì
+
+@ hsk5-37 1
+= 我们白[1]了[2]。 | Kami {1} {2} dengan sia-sia.
+Apa: 等 = menunggu / 忙 = sibuk / 找 = mencari
+Berapa lama: 一个上午 = sepanjang pagi / 两个小时 = dua jam / 好几天 = berhari-hari
+
+@ hsk5-37 2
+= 人越多，[1]越[2]。 | Makin banyak orang, {1} makin {2}.
+Siapa: 小猫 = kucing kecil itu / 孩子 = anak itu / 我 = aku
+Makin: 害怕 = takut / 紧张 = gugup / 不敢出来 = tidak berani keluar
+
+@ hsk5-38 1
+= 不得了！[1][2]！ | Luar biasa! {1} {2}!
+Siapa: 这个孩子 = anak ini / 他 = dia / 你妹妹 = adikmu
+Apa: 会说四种{zhǒng}语言 = bisa empat bahasa / 五岁就会写字了 = umur lima tahun sudah bisa menulis / 跑得这么快 = larinya secepat ini
+
+@ hsk5-38 2
+= [1]根本[2]。 | {1} sama sekali {2}.
+Siapa: 他 = dia / 我 = aku / 那个人 = orang itu
+Tidak: 不知道这件事 = tidak tahu soal ini / 没有时间 = tidak punya waktu / 不想去 = tidak mau pergi
+
+@ hsk5-39 1
+= [1]极其[2]。 | {1} amat sangat {2}.
+Apa: 这次经历 = pengalaman ini / 这次机会 = kesempatan ini / 这段时间 = masa ini
+Bagaimana: 重要 = penting / 宝贵 = berharga / 特殊 = khusus
+
+@ hsk5-39 2
+= 好老师不是只{zhǐ}[1]，而是[2]。 | Guru yang baik bukan hanya {1}, melainkan {2}.
+Bukan hanya: 会讲课 = pandai mengajar / 看成绩 = melihat nilai / 让学生背书 = menyuruh siswa menghafal
+Melainkan: 关心每个学生 = peduli pada setiap siswa / 让学生爱上_学习 = membuat siswa suka belajar / 善于听学生说话 = pandai mendengarkan siswa
+
+@ hsk5-40 1
+= [1]不但没有走，反而[2]。 | {1} bukannya pergi, malah {2}.
+Siapa: 客人们 = para tamu / 朋友们 = teman-teman / 同学们 = teman-teman kuliah
+Malah: 坐了下来 = duduk / 帮我们收拾 = membantu kami membereskan / 聊得更开心了 = mengobrol makin seru
+
+@ hsk5-40 2
+= [1]一下子[2]了起来。 | {1} tiba-tiba {2}.
+Siapa: 大家 = semua orang / 他们 = mereka / 孩子们 = anak-anak
+Apa: 忙 = jadi sibuk / 笑 = tertawa / 高兴 = jadi gembira
+
+@ hsk5-41 1
+= 没有[1]，就没有[2]。 | Tanpa {1}, tidak ada {2}.
+Tanpa: 你 = kamu / 老师的帮助 = bantuan guru / 大家的努力 = kerja keras semua orang
+Tidak ada: 今天的我 = aku yang sekarang / 这个成果 = hasil ini / 我们的公司 = perusahaan kami
+
+@ hsk5-41 2
+= [1]一眼就看出了[2]。 | Dengan sekali pandang {1} melihat {2}.
+Siapa: 妈妈 = Ibu / 老师 = guru itu / 他 = dia
+Apa: 问题 = masalahnya / 两张{zhāng}图的差别 = perbedaan kedua gambar / 我的短处 = kekuranganku
+
+@ hsk5-42 1
+= 总体来说，[1][2]。 | Secara keseluruhan, {1} {2}.
+Apa: 这次活动 = acara ini / 我们的计划 = rencana kami / 这次考试 = ujian ini
+Bagaimana: 很成功 = berhasil / 没有大问题 = tidak ada masalah besar / 还不错 = lumayan
+
+@ hsk5-42 2
+= 我[1]关于[2]的书。 | Aku {1} tentang {2}.
+Apa: 想买一本 = mau membeli buku / 正在看一本 = sedang membaca buku / 找到了一本 = menemukan buku
+Tentang: 中国历史 = sejarah Tiongkok / 雅加达 = Jakarta / 咖啡 = kopi
+
+@ hsk5-43 1
+= 周末我们或是[1]，或是[2]。 | Akhir pekan kami kadang {1}, kadang {2}.
+Yang satu: 去看电影 = menonton film / 在家做饭 = memasak di rumah / 去爬山 = naik gunung
+Yang lain: 跟朋友聊天 = mengobrol dengan teman / 去看姥姥 = menjenguk Nenek / 出去吃饭 = makan di luar
+
+@ hsk5-43 2
+= 他毕竟[1]，[2]。 | Bagaimanapun juga dia {1}, {2}.
+Kenyataan: 是个孩子 = masih anak-anak / 是第一次来 = baru pertama kali datang / 刚开始学 = baru mulai belajar
+Jadi: 别怪他 = jangan salahkan dia / 你要多帮帮他 = kamu harus banyak membantunya / 不懂很正常 = wajar kalau tidak mengerti
+
+@ hsk5-43 3
+= [1]彼此[2]。 | {1} saling {2}.
+Siapa: 他们 = mereka / 这两家人 = kedua keluarga ini / 同学们 = teman-teman sekelas
+Saling: 信任 = percaya / 帮助 = membantu / 尊重 = menghormati
+
+@ hsk5-44 1
+= 假如[1]，你会[2]吗？ | Seandainya {1}, apakah kamu akan {2}?
+Seandainya: 有很多钱{qián} = punya banyak uang / 能重新选择 = bisa memilih lagi / 只有一年时间 = hanya punya waktu setahun
+Akan: 去旅行 = pergi berwisata / 留在这里 = tetap tinggal di sini / 开一家小店 = membuka toko kecil
+
+@ hsk5-44 2
+= [1]，你要尽量[2]。 | {1} sebisa mungkin {2}.
+Kapan: 这几天 = beberapa hari ini / 生病的时候 = saat sakit / 从现在开始 = mulai sekarang
+Apa: 多休息 = banyaklah istirahat / 早一点儿睡 = tidurlah lebih awal / 少喝咖啡 = kurangilah minum kopi
+
+@ hsk5-44 3
+= [1]，可见[2]。 | {1}, jelaslah {2}.
+Kenyataan: 连他都来了 = dia pun datang / 大家都在说这件事 = semua orang membicarakannya / 一天就来了三百人 = sehari saja datang tiga ratus orang
+Kesimpulan: 这件事很重要 = hal ini penting / 大家都很感兴趣 = semua orang tertarik / 影响很大 = pengaruhnya besar
+
+@ hsk5-45 1
+= 一旦[1]，就[2]。 | Begitu sudah {1}, {2}.
+Begitu: 开始了 = dimulai / 决定了 = diputuskan / 选择了这条路 = memilih jalan ini
+Lalu: 不要停 = jangan berhenti / 要坚持下去 = harus terus bertahan / 不能后悔 = tidak boleh menyesal
+
+@ hsk5-45 2
+= [1]，因而[2]。 | {1}, karena itu {2}.
+Sebab: 一个人的力量是有限的 = tenaga satu orang terbatas / 工作越来越多 = pekerjaan makin banyak / 他身体不好 = kesehatannya kurang baik
+Akibat: 需要大家帮忙 = perlu bantuan semua orang / 应当跟别人合作 = sebaiknya bekerja sama dengan orang lain / 不能什么都自己做 = tidak bisa semuanya dikerjakan sendiri
+
+@ hsk5-45 3
+= [1]似乎[2]。 | {1} tampaknya {2}.
+Siapa: 他 = dia / 安妮 = Ani / 大家 = semua orang
+Dugaan: 有点儿紧张 = agak gugup / 已经知道了 = sudah tahu / 不太满意 = kurang puas
