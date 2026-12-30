@@ -50,6 +50,12 @@ test('two meanings that differ only in saya/aku or dia/ia are never offered toge
   }
 });
 
+test('two sentences that sound the same are never offered together: both would be right', () => {
+  const pool = [['他是我哥哥！', 'Dia kakakku!'], ['他是我哥哥。', 'Dia kakak laki-lakiku.'], ['他是我弟弟。', 'Dia adikku.'], ['你好！', 'Halo!'], ['谢谢！', 'Terima kasih!'], ['再见！', 'Sampai jumpa!']]
+    .map(([zh, tr]) => ({ zh, tr, words: [] }));
+  for (const s of pool.slice(0, 2)) for (let i = 0; i < 40; i++) assert.ok(!meaningChoices(s, pool).opts.includes(s === pool[0] ? pool[1].tr : pool[0].tr));
+});
+
 test('a story of several texts: every sentence knows its text, and in a dialogue its speaker and voice', () => {
   const p = READ.find((x) => x.id === 'b4-31');
   const list = storySentences(p);

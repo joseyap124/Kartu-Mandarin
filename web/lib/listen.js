@@ -13,6 +13,9 @@ export function storySentences(p) {
 const ONE = { aku: 'saya', anda: 'kamu', ia: 'dia', beliau: 'dia' };
 const norm = (t) => String(t || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim().split(' ').map((w) => ONE[w] || w).join(' ');
 
+// 他是我哥哥！ and 他是我哥哥。 sound the same: what one means is not a wrong answer to the other.
+const heard = (zh) => String(zh || '').replace(/[^\p{L}\p{N}]+/gu, '');
+
 /**
  * Four meanings for sentence `s`: its own translation and three from `pool` (sentences of the
  * same level). Wrong options differ from the right one and from each other, and are picked from
@@ -25,7 +28,7 @@ export function meaningChoices(s, pool, n = 4, rand = Math.random) {
   const others = [];
   for (const x of pool) {
     const k = norm(x.tr);
-    if (!k || seen.has(k) || x.zh === s.zh) continue;
+    if (!k || seen.has(k) || heard(x.zh) === heard(s.zh)) continue;
     seen.add(k);
     others.push(x.tr);
   }

@@ -1547,3 +1547,609 @@ pelumas	润滑油 润滑剂
 suhu	温度 气温
 tekanan	压力 压强
 buah, buah-buahan	水果 果实
+# Kata lain yang tadinya tidak menemukan apa-apa, atau hasil teratasnya keliru
+nah	好了 那么
+ilmu	学问 科学 知识
+hai	嗨 你好
+raya	大|dà
+kak	哥哥 姐姐
+nak	孩子
+juru	师傅 员
+babak	局 回合 幕
+tingkah	举动 行为
+kah	吗
+jurus	招式 招数
+ulah	行为 举动
+lestari	可持续 永续
+gerai	专柜 店铺 摊位
+isa	耶稣 尔撒
+pati	淀粉
+sakura	樱花
+kubah	圆顶 穹顶
+ngasih	给|gěi
+roman	长篇小说 小说
+bala	灾祸 灾难
+segan	不好意思 敬畏
+bedak	香粉 粉 粉底
+nyala	亮 点燃 火焰
+perih	刺痛 疼
+antik	古董 古老 古色古香
+nila	罗非鱼 靛蓝
+arang	炭 木炭
+emisi	排放
+serbuk	粉末 粉
+tandang	客场
+praktisi	从业者 业者
+tiara	王冠 皇冠
+korek, korek api	打火机 火柴
+dik	弟弟 妹妹
+kemudi	方向盘 舵
+semi	半 春天
+sudi	愿意 肯
+nek	奶奶 外婆
+raut	脸色 神情
+lintang	纬度 横
+kusut	乱 皱
+arca	雕像 塑像
+anal	肛门
+geram	气愤 愤怒
+kuping	耳朵
+kanji	汉字 淀粉
+refleks	反射 本能
+sip	好的 行|xíng
+gala	盛会 晚会
+sabit	镰刀 新月
+kans	机会
+madam	夫人 女士
+pekerti, budi pekerti	品德 品行
+buntut	尾巴
+difabel	残疾人
+sepuh	老人 长辈
+nasrani	基督徒 基督教
+encer	稀 稀薄
+intern	内部
+pasak	楔子
+pengin, kepingin, kepengin	想 想要
+ruh	灵魂 精神
+setir	方向盘 开车
+elastis	有弹性 弹性
+generik	通用
+jera	吸取教训
+lori	卡车
+makar	谋反 叛乱
+kusir	车夫
+peranti	设备 器具
+pulas	熟睡
+baki	托盘
+mangkat	驾崩 去世
+perah	挤奶 挤
+andal	可靠
+daku	我
+pagu	限额 上限
+wagon	车厢
+dandan	打扮 化妆
+pending	待定 搁置
+kongsi	公司 合伙
+sulfur	硫 硫黄
+aci	木薯粉
+ganggang	藻类
+rawit, cabai rawit, cabe rawit	小米辣 朝天椒
+embung	蓄水池
+petai	臭豆
+mag	胃病 胃炎
+tungkai	腿 下肢
+borong	抢购 批发
+foya-foya, berfoya-foya	挥霍
+audiensi	接见 会见
+bini	老婆 妻子
+kesasar, nyasar	迷路
+pulp	纸浆
+sein	转向灯
+sori	对不起
+cece, cici	姐姐
+menjangan	鹿
+dus	纸箱 箱子
+renda	蕾丝 花边
+bajing	松鼠
+bando	发箍
+kebut, ngebut	飙车 飞驰
+derma	捐款 慈善
+hem	衬衫
+mantu	女婿 儿媳
+perkamen	羊皮纸
+mimik	表情
+sekuriti	保安
+andong, delman	马车
+kenanga	依兰
+empunya	主人 拥有者
+penganan	糕点 点心
+majas	修辞
+patin, ikan patin	巴沙鱼
+sumo	相扑
+ayan	癫痫
+genta	钟
+saur	封斋饭
+suksesi	继任 接班
+aktiva	资产
+luwes	灵活 圆滑
+mete, mede, kacang mede	腰果
+talak	休妻 离婚
+ketek	腋下 腋窝
+kecut	酸
+ebi	虾米 虾皮
+petis	虾酱
+reses	休会
+perca	碎布
+tuts	琴键 按键
+seduh, menyeduh	沏 泡|pào 冲|chōng
+tremor	颤抖 震颤
+adakah	有没有
+rasulullah	先知 穆罕默德
+oknum	不法分子
+osis	学生会
+hidayah	指引 启示
+user	用户
+paripurna	全体会议
+keraton	王宫 皇宫
+pebalap	赛车手 车手
+petenis	网球运动员 网球选手
+honorer	临时工
+penyuluhan	宣传 辅导
+pempek	鱼饼
+pendopo	凉亭 亭子
+mempergunakan	使用 利用
+keikhlasan	真诚 诚意
+romo, pastur	神父
+kiprah	表现 作为
+kolong	底下 下面
+penghulu	证婚人
+primadona	宠儿 红人
+terlena	沉迷 陶醉
+berkiprah	活跃 从事
+tumpeng	黄姜饭
+kondang, beken	著名 有名
+memperlancar	促进 疏通
+kirab	巡游 游行
+bengawan	河 大河
+takwa, bertakwa	虔诚 敬畏
+mengumbar	宣扬
+cadas	岩石
+tuyul	小鬼
+perilisan	发布
+azam	决心
+sprint	短跑 冲刺
+becek	泥泞
+berbarengan	同时 一起
+berkecamuk	激战 肆虐
+bertubi-tubi	接二连三 接连不断
+elpiji	液化气 液化石油气
+ogah	不想 不愿意
+reserse	刑警
+sampling	取样 抽样 采样
+santet	巫术
+batok, batok kelapa	椰壳
+ludes	一扫而光 精光
+wejangan	教诲 忠告
+gabah	稻谷 谷子
+mengetes, ngetes	测试
+menjajal	尝试 试
+musafir	旅客 旅人
+pelemahan	削弱 贬值
+remisi	减刑
+terpaut	相差
+defender	后卫
+benahi, dibenahi	整顿 改善
+gundah	忧愁 烦恼
+kayangan	天庭 天宫
+keluyuran	闲逛 游荡
+mengayomi	保护 照顾
+pakde	伯父 大伯
+bude	伯母
+pelebaran	拓宽 扩大
+unas	全国统考 统考
+berimbas	影响 波及
+daster	睡裙 睡衣
+etape	赛段 阶段
+impresif	令人印象深刻
+mencoblos, pencoblosan	投票
+raib	不翼而飞 消失
+sportif	体育精神 公平竞争
+cupu	老土 土气
+fikih	教法
+molor	拖延 延误
+normatif	规范
+perangai	脾气 性格
+plang	招牌 牌子
+sahih	确凿 可靠
+sangar	凶狠 凶
+supervisi	监督 督导
+belulang, tulang belulang	骸骨 尸骨
+kalbu	心灵 内心
+moratorium	暂停
+penyuluh	辅导员
+titisan	化身 转世
+lawatan, melawat	访问 参观
+mengilhami	启发 激发
+merampungkan	完成 完工
+pegiat	活动家 积极分子
+terkapar	倒下 躺倒
+teteh	姐姐
+disinyalir, ditengarai	疑似 据说
+optimalisasi	优化
+sableng	疯 疯子
+
+cincau	仙草 凉粉
+cuitan	推文
+dihelat, menghelat	举行 举办
+manajerial	管理
+mendekam	坐牢
+nongol	露面 出现
+berdikari	自力更生
+berkutik	动弹
+jemari, jari-jemari	手指
+lelet	慢吞吞
+lesehan	席地而坐
+patok	桩 界碑
+tensi	血压 紧张
+eksportir	出口商
+gepeng	扁|biǎn
+guyonan, kelakar, guyon	玩笑
+kesukaran	困难
+lahar	熔岩 岩浆
+menyambangi	拜访 访问
+rivalitas	竞争 较量
+halilintar	闪电 雷电
+kebelet	憋不住 内急
+pentolan	头目
+permusyawaratan	协商
+purnawirawan	退伍军人
+tandas	厕所 洗手间
+tandon	水箱 水塔
+berdegup	跳动
+khazanah	宝库 宝藏
+komplet	齐全 完整 全套
+minggat	离家出走
+eror	错误 出错
+kasmaran	热恋
+kisruh	混乱 纠纷
+peluh	汗 汗水
+menyekap, disekap	囚禁 监禁
+gelak	大笑 笑
+kudapan	点心 小吃 零食
+milad	周年 生日
+mufakat	共识 一致
+variatif	多样 多样化
+emiten	上市公司
+mubazir	浪费
+nahas	不幸 遇难
+patih	宰相
+piawai	熟练 擅长
+diler	经销商
+hangar	机库
+harkat	尊严
+joget, berjoget	跳舞
+kericuhan	骚乱 混乱
+pewarta	记者
+purwarupa	原型 样机
+grafika	印刷 图形
+kalap	发狂
+kecolongan	被盗 失窃
+kerok, kerokan	刮痧
+kumat	复发 发作
+mempersilahkan	请
+penatua	长老
+sangsi	怀疑
+syahdu	宁静
+animo	热情 兴趣
+digandrungi	受欢迎
+dirgahayu	万岁 生日快乐
+faedah	好处 益处
+cekcok	吵架 争吵
+infokan	通知 告知
+pelunasan	还清
+separo	一半
+
+wisudawan	毕业生
+destroyer	驱逐舰
+komikus	漫画家
+nakhoda	船长
+redaktur	编辑
+represif	镇压
+supel	随和
+tulen	纯正 地道|dìdao
+atensi	关注 注意
+feminisme	女权主义
+lengser	下台
+menilik	查看
+usahawan	企业家 商人
+drakula	吸血鬼
+getol	勤快 起劲
+kemaslahatan	福祉 利益
+kepincut	看上 迷上
+komuter	通勤 通勤者
+mawas	猩猩
+rancu	混淆
+selebrasi	庆祝
+surau	清真寺 祈祷室
+bekicot	蜗牛
+bergadang	熬夜
+demokratisasi	民主化
+encik	先生
+gebyar	盛会
+jambang	鬓角
+kabilah	部落
+kemelut	危机
+pailit	破产
+almarhumah	已故
+amburadul	乱七八糟
+buyar	散|sàn
+jazirah	半岛
+lirih	轻声
+nyinyir	毒舌 唠叨
+prakarya	手工
+rerata	平均
+sesajen	供品 祭品
+sungkawa, belasungkawa	哀悼 慰问
+dental	牙科
+meringkus, diringkus	抓获 逮捕
+gamping	石灰
+kebablasan	过头
+kedondong	沙梨
+kejora, bintang kejora	金星 启明星
+vonis, memvonis	判决 判处
+ofisial	官员 官方
+pacet	蚂蟥
+alkisah	从前
+pewayangan	皮影戏
+menjamah	触摸
+merembet	蔓延
+prestisius	有声望
+respirasi	呼吸
+ruwet, ribet	麻烦 复杂
+tumben	难得
+bikinan	制造
+oleng	摇晃
+penyelewengan	滥用 挪用
+jidat	额头
+keok	输 败
+kepepet	迫不得已 走投无路
+klop	合拍 合得来
+melancong	旅游 旅行
+mengucur	流淌
+nonformal	非正式
+pesohor	名人 明星
+rekap	汇总
+sejagat	全世界
+sontak	突然 立刻
+barongsai	舞狮
+mezbah	祭坛
+pause	暂停
+potasium	钾
+selasar	走廊
+semilir	微风
+sreg	合意 满意
+timpang	不平衡 失衡
+ufuk	地平线
+banderol	标价
+cadar	面纱
+hikayat	传说 传奇
+kalut	慌乱
+kribo	爆炸头
+mempertegas	强调
+repetisi	重复
+inspektorat	监察局
+
+prof	= profesor
+hospital	= rumah sakit
+jabar	= jawa barat
+jateng	= jawa tengah
+jatim	= jawa timur
+sumbar	= sumatera barat
+sumut	= sumatera utara
+sumsel	= sumatera selatan
+sulsel	= sulawesi selatan
+kalsel	= kalimantan selatan
+kaltim	= kalimantan timur
+kalbar	= kalimantan barat
+tangsel	= tangerang selatan
+elo, sampeyan, sampean	= kamu
+ampe, ampek	= sampai
+kelab	= klub
+kesel	= kesal
+sebel	= sebal
+manten	= pengantin
+jiran	= tetangga
+laik	= layak
+masin	= asin
+ponakan	= keponakan
+demen	= suka
+jail	= jahil
+emak, umi, ummi	= ibu
+ijinkan, mengijinkan, diijinkan	= mengizinkan
+pelbagai	= berbagai
+gamat	= teripang
+nekad	= nekat
+ibadat, peribadatan	= ibadah
+medik	= medis
+kesilapan, silap	= kesalahan
+obyektif	= objektif
+ubat	= obat
+ditelpon	= menelepon
+romantik	= romantis
+disain	= desain
+menyakinkan	= meyakinkan
+kenceng	= kencang
+peribadi	= pribadi
+hujung	= ujung
+memperkerjakan	= mempekerjakan
+artifak	= artefak
+gedong	= gedung
+akak	= kakak
+dawet	= cendol
+eksotik	= eksotis
+doeloe	= dulu
+terahir	= terakhir
+kecik	= kecil
+sedulur	= saudara
+resik	= bersih
+uterus	= rahim
+salat subuh	凌晨 晨礼
+dzuhur	晌礼
+ashar	晡礼
+magrib, maghrib	昏礼 傍晚
+minang	米南加保族
+komodo	科莫多巨蜥
+ojek online	网约车
+behel	牙套
+biduran	荨麻疹
+pinjam uang	借钱
+pak	先生 叔叔
+kebaikan	善良 好心 好处
+aliran	流派 水流 流动
+mahkota	王冠 皇冠
+akses, mengakses, diakses	访问 接入
+sunda	巽他族 巽他群岛
+sawit	油棕
+pemanasan	热身 加热
+terendah	最低 最低点
+garansi	保修 质保
+note	备注 笔记
+cash	现金
+player	播放器 玩家
+control	控制 控制器
+flash	闪光灯 闪存盘
+bias	偏见 偏颇
+travel	旅行社 旅行
+all	全部
+good	好 不错
+open	打开 开放
+over	超过
+goa	山洞 洞穴
+bio	个性签名 生物
+baby	宝宝 婴儿
+full	满
+first	第一
+official	官方
+card	卡
+call	打电话 视频通话
+shop	商店 店
+smart	聪明 智能
+food	食物 美食
+cream	奶油 面霜
+lee	李
+jamu	草药 中药
+muak	厌恶 反感
+mall	商场 购物中心
+awet	耐用 经久耐用
+penambahan	增加 添加
+ratusan	数百 数以百计
+penjahat	罪犯 坏人
+# Peribahasa dan ungkapan Indonesia, dengan padanannya
+sambil menyelam minum air	一举两得 一箭双雕
+sekali tepuk dua lalat	一箭双雕 一举两得
+air susu dibalas air tuba	恩将仇报 以怨报德
+sudah jatuh tertimpa tangga	祸不单行 雪上加霜
+ada udang di balik batu	别有用心
+bagai air di daun talas	朝三暮四 三心二意
+berat sama dipikul ringan sama dijinjing	有福同享，有难同当 同甘共苦
+sedia payung sebelum hujan	未雨绸缪 有备无患
+bagai katak dalam tempurung, seperti katak dalam tempurung	井底之蛙
+tong kosong nyaring bunyinya, air beriak tanda tak dalam	半瓶水响叮当 半瓶醋
+bagai pungguk merindukan bulan	癞蛤蟆想吃天鹅肉
+buah jatuh tidak jauh dari pohonnya, buah jatuh tak jauh dari pohonnya	有其父必有其子
+sedikit demi sedikit lama-lama menjadi bukit, sedikit demi sedikit lama lama menjadi bukit	积少成多 日积月累
+karena nila setitik rusak susu sebelanga	害群之马 一粒老鼠屎坏了一锅粥
+bagai pinang dibelah dua, seperti pinang dibelah dua	一模一样 天生一对
+menjilat ludah sendiri	出尔反尔 食言
+nasi sudah menjadi bubur	木已成舟 生米煮成熟饭 覆水难收
+menyesal kemudian tiada guna, menyesal kemudian tidak berguna	后悔莫及 悔之晚矣
+berakit-rakit ke hulu berenang-renang ke tepian	先苦后甜 苦尽甘来
+habis gelap terbitlah terang	苦尽甘来 雨过天晴 柳暗花明
+di mana bumi dipijak di situ langit dijunjung	入乡随俗
+di mana ada kemauan di situ ada jalan	有志者事竟成 有志竟成
+rajin pangkal pandai	勤能补拙 书山有路勤为径
+hemat pangkal kaya	勤俭节约 省吃俭用
+bersatu kita teguh bercerai kita runtuh	人心齐，泰山移 团结就是力量
+guru kencing berdiri murid kencing berlari	上梁不正下梁歪
+lempar batu sembunyi tangan	推卸责任 嫁祸于人
+tak ada asap tanpa api, tidak ada asap tanpa api, ada asap ada api	无风不起浪
+menggantang asap	竹篮打水一场空 水中捞月
+mencari jarum dalam jerami, mencari jarum di tumpukan jerami	大海捞针
+seperti telur di ujung tanduk, bagai telur di ujung tanduk	岌岌可危 千钧一发
+gali lubang tutup lubang	拆东墙补西墙
+senjata makan tuan	搬起石头砸自己的脚 自食其果
+siapa menabur angin akan menuai badai	自食其果 恶有恶报
+siapa menanam dia menuai, siapa menabur dia menuai	种瓜得瓜，种豆得豆
+tak ada gading yang tak retak, tiada gading yang tak retak	人无完人 金无足赤，人无完人
+sepandai-pandai tupai melompat, sepandai-pandai tupai melompat akhirnya jatuh juga	智者千虑，必有一失 百密一疏
+kacang lupa kulitnya, kacang lupa kulit, bagai kacang lupa kulitnya	忘恩负义 忘本
+serigala berbulu domba	披着羊皮的狼 笑里藏刀
+musuh dalam selimut	内奸 笑里藏刀
+bermuka dua	两面派 口是心非
+lain di mulut lain di hati, lain di bibir lain di hati	口是心非
+diam-diam menghanyutkan	深藏不露 真人不露相
+anjing menggonggong kafilah berlalu	我行我素
+maling teriak maling	贼喊捉贼 倒打一耙
+mulutmu harimaumu	祸从口出 饭可以乱吃，话不能乱说
+menggunting dalam lipatan	背后捅刀子 两面三刀
+menang jadi arang kalah jadi abu, kalah jadi abu menang jadi arang	两败俱伤
+gajah bertarung lawan gajah pelanduk mati di tengah-tengah	殃及池鱼
+gajah di pelupuk mata tak tampak semut di seberang lautan tampak, gajah di pelupuk mata tidak tampak	五十步笑百步
+rumput tetangga lebih hijau, rumput tetangga selalu lebih hijau	这山望着那山高 邻居家的草更绿
+hujan emas di negeri orang hujan batu di negeri sendiri	金窝银窝，不如自己的狗窝
+dalamnya laut dapat diduga dalamnya hati siapa tahu	知人知面不知心
+jangan menilai buku dari sampulnya, jangan menilai orang dari penampilan	人不可貌相 以貌取人
+ada harga ada rupa	一分钱一分货 便宜没好货
+biar lambat asal selamat	欲速则不达 慢工出细活
+belajar dari kesalahan	吃一堑，长一智
+pengalaman adalah guru yang terbaik, pengalaman adalah guru terbaik	吃一堑，长一智 失败是成功之母
+kegagalan adalah kunci kesuksesan, kegagalan adalah sukses yang tertunda	失败是成功之母
+bagai langit dan bumi, seperti langit dan bumi	天壤之别
+bagai anjing dan kucing, seperti anjing dan kucing	水火不容
+duri dalam daging	眼中钉，肉中刺 眼中钉
+buah bibir	街谈巷议 话柄
+anak emas	宠儿 心肝宝贝
+buah hati	心肝宝贝 掌上明珠
+buah tangan	伴手礼 礼物
+meja hijau	法庭 打官司
+naik daun	走红 当红
+banting tulang	拼命 起早贪黑
+angkat tangan	举手 束手无策
+cuci tangan	洗手 撇清
+besar kepala	自大 得意忘形
+kepala dingin	冷静
+ringan tangan	乐于助人 热心
+panjang tangan	手脚不干净
+buka kartu	摊牌
+kartu as	王牌
+main api	玩火
+main mata	眉来眼去 抛媚眼
+cari muka	拍马屁 讨好
+muka tembok, tebal muka	厚脸皮 脸皮厚
+gigit jari	大失所望
+naik darah	火冒三丈 大发雷霆 发火
+darah daging	亲骨肉
+patah hati	心碎 失恋
+setengah hati	心不在焉 三心二意
+sepenuh hati	全心全意 专心
+makan hati	伤心 憋屈
+kecil hati, berkecil hati	气馁 灰心
+rendah hati	谦虚 虚心
+tinggi hati	骄傲 高傲
+makan garam, banyak makan asam garam	经验丰富 饱经沧桑
+setengah mati	要命 半死
+jalan buntu	死胡同 走投无路 僵局
+titik terang	曙光 眉目 转机
+otak udang	笨蛋 猪脑子
+kutu loncat	跳槽
+lintah darat	高利贷 吸血鬼
+kepala batu	顽固 死脑筋
+jago kandang	窝里横
+malu-malu kucing	羞答答 半推半就
+membeli kucing dalam karung, kucing dalam karung	盲目
+hangat-hangat tahi ayam	三分钟热度 虎头蛇尾
+sistem kebut semalam	临时抱佛脚 开夜车
+kebut semalam	临时抱佛脚 开夜车
+pepatah	俗语 谚语
+idiom	成语 惯用语
+ungkapan	表达 惯用语

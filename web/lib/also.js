@@ -14,6 +14,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 一直 lurus/sepanjang jalan
 一致 bulat/konsisten/serempak/setuju
 一般 lumayan/sama
+一言为定 setuju
 一贯 gigih/selama ini/tetap
 一起 contoh/seluruhnya
 一路 sejenis
@@ -50,6 +51,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 不满 kesal/kurang dari
 不然 atau/tidak
 不知不觉 tanpa sadar
+不约而同 semua
 不良 berbahaya/cacat/rusak
 不行 tidak baik/tidak mungkin
 不要 tidak boleh
@@ -147,6 +149,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 于是 akibatnya/kemudian/oleh karena itu
 亏 berkat/kekurangan
 互相 bersama/satu sama lain
+五花八门 beragam
 井 rapi/teratur
 些 sedikit
 交 mengirim
@@ -289,6 +292,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 借鉴 mengambil
 值 kebetulan
 倾向 tren
+倾盆大雨 hujan lebat
 假 jika/liburan/meminjam/seandainya
 假如 jika
 假期 liburan
@@ -320,6 +324,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 免 dilarang/melarikan diri/mencegah
 入 bergabung/berisi/menyesuaikan diri
 入口 mengimpor
+入木三分 mendalam/menusuk
 入门 pintu masuk
 全 setiap/utuh
 全体 semua
@@ -726,6 +731,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 坚定 mantap
 坚硬 padat
 坡 miring
+垂头丧气 patah semangat/sedih
 垂直 vertikal
 垫圈 babi
 城 kota kecil
@@ -761,11 +767,12 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 多 bagaimana
 多么 berapa/sungguh
 多少 agak/jumlah/kuantitas
+多样 beraneka ragam
 够 benar-benar
 大 ayah/hebat/luas/paman/sangat/sepenuhnya
 大于 lebih dari
 大众 massa/populer
-大吃一惊 heran
+大吃一惊 heran/tercengang
 大型 besar
 大多 banyak
 大大 ayah/luar biasa/paman
@@ -1238,6 +1245,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 拍 bertepuk tangan/mengambil
 拍摄 mengambil
 拐 tongkat/tujuh
+拐弯抹角 mengelak
 拖 menarik
 招 alat/gerakan/menimbulkan/menular/menulari/merekrut
 招待 melayani
@@ -1309,6 +1317,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 提到 mengajukan
 提升 memperbaiki/mempromosikan/mengangkat
 提取 mengambil
+提心吊胆 gugup/takut
 提示 menunjukkan/menyarankan/saran
 提起 memulai
 提问 menguji
@@ -1463,6 +1472,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 服从 menunda/menyetujui
 望 ke arah/mengunjungi
 朝 dinasti/pagi/pemerintah
+朝三暮四 tidak tegas
 期 berharap/masa/periode/siklus/tahap/waktu
 期待 harapan/menunggu
 期间 waktu
@@ -1752,6 +1762,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 犯 kejahatan/menyerang
 状况 situasi
 状态 kondisi/situasi
+独一无二 unik
 独自 sendirian
 猫 bersembunyi
 率 biasanya/ceroboh/jujur/memerintah/memimpin/proporsi/rasio/terburu-buru/terus terang/tingkat
@@ -1835,6 +1846,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 目标 tujuan
 目的 objektif/sasaran/target
 目的地 tujuan
+目瞪口呆 terkejut
 直 jujur/terus terang/vertikal
 直接 segera/terus terang
 相互 satu sama lain
@@ -2052,6 +2064,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 胖 sehat/tenang
 胜 indah/luar biasa/melampaui
 胡同 lorong
+胡思乱想 berkhayal
 胸 hati/pikiran
 能 energi/mungkin
 能力 kecakapan
@@ -2265,6 +2278,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 赢得 mendapatkan
 走 bergerak/berlari/berubah/dari/melalui/mengunjungi/meninggal
 走廊 aula/jalur/lorong
+走投无路 putus asa/terjebak
 走路 berangkat/kabur/keluar/pergi
 赶 bergegas/memanfaatkan/pada/sampai
 赶上 mengejar
@@ -2455,8 +2469,10 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 闲 kosong/santai/waktu luang
 间 celah/di antara/memisahkan/ruangan
 间隔 celah/jeda
+闷闷不乐 galau
 闹 bercanda/berisik/mengganggu/sakit
 闻 berita/ketenaran/mendengar/terkenal
+闻鸡起舞 rajin belajar
 队 grup
 队伍 pasukan
 防 bertahan/melindungi
@@ -2571,4 +2587,5 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 鼓舞 mendorong/meningkatkan
 齐 rata
 齐全 komprehensif
+齐心协力 bekerja sama
 龙 kaisar`;

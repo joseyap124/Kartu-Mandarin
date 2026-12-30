@@ -1,0 +1,148 @@
+{
+ "id": "cy-10",
+ "title": "Chengyu · Kisah klasik 2",
+ "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "朝三暮四",
+   "p": "zhāosān-mùsì",
+   "m": "plinplan, suka berubah-ubah (harfiah: pagi tiga, sore empat)",
+   "ex": "选了专业就要认真学，不要朝三暮四。 Xuǎn le zhuānyè jiù yào rènzhēn xué, búyào zhāosān-mùsì. — Kalau sudah memilih jurusan, belajarlah sungguh-sungguh; jangan plinplan."
+  },
+  {
+   "id": "2",
+   "h": "三顾茅庐",
+   "p": "sāngù-máolú",
+   "m": "berulang kali mengundang dengan tulus (harfiah: tiga kali mendatangi gubuk jerami, seperti Liu Bei mengundang Zhuge Liang)",
+   "ex": "为了请到这位专家，经理三顾茅庐。 Wèile qǐngdào zhè wèi zhuānjiā, jīnglǐ sāngù-máolú. — Demi mendapatkan ahli ini, manajer berkali-kali datang mengundangnya."
+  },
+  {
+   "id": "3",
+   "h": "望梅止渴",
+   "p": "wàngméi-zhǐkě",
+   "m": "menghibur diri dengan angan-angan (harfiah: memandang buah prem untuk menghilangkan haus)",
+   "ex": "他买不起新车，只能看看广告，望梅止渴。 Tā mǎi bu qǐ xīn chē, zhǐ néng kànkan guǎnggào, wàngméi-zhǐkě. — Ia tidak mampu membeli mobil baru, jadi hanya bisa menghibur diri dengan melihat iklannya."
+  },
+  {
+   "id": "4",
+   "h": "指鹿为马",
+   "p": "zhǐlù-wéimǎ",
+   "m": "sengaja memutarbalikkan fakta (harfiah: menunjuk rusa dan menyebutnya kuda)",
+   "ex": "事实很清楚，你不能指鹿为马。 Shìshí hěn qīngchu, nǐ bù néng zhǐlù-wéimǎ. — Faktanya sudah jelas; Anda tidak boleh memutarbalikkannya."
+  },
+  {
+   "id": "5",
+   "h": "愚公移山",
+   "p": "Yúgōng-yíshān",
+   "m": "kegigihan mengalahkan segala kesulitan (harfiah: Kakek Yu memindahkan gunung)",
+   "ex": "村民们用愚公移山的精神修通了这条路。 Cūnmínmen yòng Yúgōng-yíshān de jīngshén xiūtōng le zhè tiáo lù. — Dengan kegigihan bak memindahkan gunung, warga desa berhasil membuka jalan ini."
+  },
+  {
+   "id": "6",
+   "h": "四面楚歌",
+   "p": "sìmiàn-Chǔgē",
+   "m": "terpojok dari segala sisi (harfiah: lagu negeri Chu terdengar dari empat penjuru)",
+   "ex": "大客户走了，银行又来催债，公司现在四面楚歌。 Dà kèhù zǒu le, yínháng yòu lái cuī zhài, gōngsī xiànzài sìmiàn-Chǔgē. — Pelanggan besar pergi, bank pun menagih utang; perusahaan itu kini terpojok dari segala sisi."
+  },
+  {
+   "id": "7",
+   "h": "东施效颦",
+   "p": "Dōngshī-xiàopín",
+   "m": "meniru mentah-mentah sampai terlihat konyol (harfiah: Dongshi meniru kerutan dahi si cantik Xishi)",
+   "ex": "她穿好看，你穿不一定合适，别东施效颦。 Tā chuān hǎokàn, nǐ chuān bù yídìng héshì, bié Dōngshī-xiàopín. — Itu bagus dipakai olehnya, belum tentu cocok untukmu; jangan meniru mentah-mentah."
+  },
+  {
+   "id": "8",
+   "h": "邯郸学步",
+   "p": "Hándān-xuébù",
+   "m": "meniru orang sampai kehilangan kemampuan sendiri (harfiah: belajar cara berjalan orang Handan)",
+   "ex": "学习别人的经验很好，但是不要邯郸学步，丢了自己的特色。 Xuéxí biéren de jīngyàn hěn hǎo, dànshì búyào Hándān-xuébù, diū le zìjǐ de tèsè. — Belajar dari pengalaman orang lain itu baik, tetapi jangan meniru sampai kehilangan ciri khas sendiri."
+  },
+  {
+   "id": "9",
+   "h": "惊弓之鸟",
+   "p": "jīnggōng-zhīniǎo",
+   "m": "orang yang jadi mudah takut karena pernah mengalami bahaya (harfiah: burung yang takut pada busur)",
+   "ex": "被骗过一次以后，他像惊弓之鸟一样，谁的电话都不敢接。 Bèi piànguo yí cì yǐhòu, tā xiàng jīnggōng-zhīniǎo yíyàng, shéi de diànhuà dōu bù gǎn jiē. — Sejak pernah ditipu, ia jadi mudah takut; telepon dari siapa pun tidak berani diangkat."
+  },
+  {
+   "id": "10",
+   "h": "黔驴技穷",
+   "p": "qiánlǘ-jìqióng",
+   "m": "kehabisan akal, bernada mengejek (harfiah: keledai dari Guizhou kehabisan kebisaan)",
+   "ex": "骗子换了好几种说法，最后黔驴技穷，只好挂了电话。 Piànzi huàn le hǎo jǐ zhǒng shuōfǎ, zuìhòu qiánlǘ-jìqióng, zhǐhǎo guà le diànhuà. — Penipu itu berkali-kali mengganti alasan, akhirnya kehabisan akal dan menutup telepon."
+  },
+  {
+   "id": "11",
+   "h": "螳臂当车",
+   "p": "tángbì-dāngchē",
+   "m": "melawan kekuatan besar tanpa mengukur diri (harfiah: lengan belalang sembah menahan kereta)",
+   "ex": "一个人想跟整个公司对抗，简直是螳臂当车。 Yí ge rén xiǎng gēn zhěnggè gōngsī duìkàng, jiǎnzhí shì tángbì-dāngchē. — Seorang diri ingin melawan seluruh perusahaan benar-benar tidak mengukur diri."
+  },
+  {
+   "id": "12",
+   "h": "入木三分",
+   "p": "rùmù-sānfēn",
+   "m": "sangat tajam dan mendalam (harfiah: tinta meresap tiga bagian ke dalam kayu)",
+   "ex": "这位演员把老人的孤独演得入木三分。 Zhè wèi yǎnyuán bǎ lǎorén de gūdú yǎn de rùmù-sānfēn. — Aktor ini memerankan kesepian seorang lansia dengan sangat mendalam."
+  },
+  {
+   "id": "13",
+   "h": "一鼓作气",
+   "p": "yìgǔ-zuòqì",
+   "m": "menuntaskan sekaligus selagi bersemangat (harfiah: tabuhan genderang pertama membangkitkan semangat)",
+   "ex": "我们一鼓作气爬到了山顶。 Wǒmen yìgǔ-zuòqì pádào le shāndǐng. — Kami mendaki sampai puncak tanpa berhenti selagi bersemangat."
+  },
+  {
+   "id": "14",
+   "h": "毛遂自荐",
+   "p": "Máosuì-zìjiàn",
+   "m": "menawarkan diri (harfiah: Mao Sui merekomendasikan dirinya sendiri)",
+   "ex": "没有人愿意当队长，他就毛遂自荐了。 Méiyǒu rén yuànyì dāng duìzhǎng, tā jiù Máosuì-zìjiàn le. — Tidak ada yang mau menjadi kapten, jadi ia menawarkan diri."
+  },
+  {
+   "id": "15",
+   "h": "班门弄斧",
+   "p": "Bānmén-nòngfǔ",
+   "m": "mengajari ikan berenang, pamer di depan ahlinya (harfiah: memainkan kapak di depan rumah Lu Ban, tukang kayu ulung)",
+   "ex": "在书法老师面前写字，我真是班门弄斧。 Zài shūfǎ lǎoshī miànqián xiě zì, wǒ zhēn shì Bānmén-nòngfǔ. — Menulis di depan guru kaligrafi, saya seperti mengajari ikan berenang."
+  },
+  {
+   "id": "16",
+   "h": "闻鸡起舞",
+   "p": "wénjī-qǐwǔ",
+   "m": "bangun subuh dan giat berlatih (harfiah: bangun berlatih pedang begitu mendengar ayam berkokok)",
+   "ex": "队员们每天闻鸡起舞，刻苦训练。 Duìyuánmen měitiān wénjī-qǐwǔ, kèkǔ xùnliàn. — Para anggota tim bangun subuh setiap hari dan berlatih keras."
+  },
+  {
+   "id": "17",
+   "h": "草木皆兵",
+   "p": "cǎomù-jiēbīng",
+   "m": "terlalu takut sampai mencurigai segalanya (harfiah: rumput dan pohon pun dikira tentara)",
+   "ex": "家里进过小偷以后，她草木皆兵，有一点儿声音就吓得睡不着。 Jiā li jìnguo xiǎotōu yǐhòu, tā cǎomù-jiēbīng, yǒu yìdiǎnr shēngyīn jiù xià de shuì bu zháo. — Sejak rumahnya pernah kemasukan pencuri, ia curiga pada segalanya; sedikit suara saja membuatnya tidak bisa tidur."
+  },
+  {
+   "id": "18",
+   "h": "南辕北辙",
+   "p": "nányuán-běizhé",
+   "m": "tindakannya bertolak belakang dengan tujuannya (harfiah: ingin ke selatan tetapi kereta melaju ke utara)",
+   "ex": "想减肥却天天吃夜宵，这不是南辕北辙吗？ Xiǎng jiǎnféi què tiāntiān chī yèxiāo, zhè bú shì nányuán-běizhé ma? — Ingin kurus tetapi setiap malam makan larut, bukankah itu bertolak belakang?"
+  },
+  {
+   "id": "19",
+   "h": "杯弓蛇影",
+   "p": "bēigōng-shéyǐng",
+   "m": "takut karena khayalan sendiri (harfiah: bayangan busur di cawan dikira ular)",
+   "ex": "那只是风的声音，别杯弓蛇影，自己吓自己。 Nà zhǐ shì fēng de shēngyīn, bié bēigōng-shéyǐng, zìjǐ xià zìjǐ. — Itu hanya suara angin; jangan menakut-nakuti diri sendiri dengan khayalan."
+  },
+  {
+   "id": "20",
+   "h": "盲人摸象",
+   "p": "mángrén-mōxiàng",
+   "m": "menilai keseluruhan dari sebagian kecil (harfiah: orang buta meraba gajah)",
+   "ex": "只看一篇报道就下结论，就像盲人摸象。 Zhǐ kàn yì piān bàodào jiù xià jiélùn, jiù xiàng mángrén-mōxiàng. — Menarik kesimpulan dari satu berita saja ibarat orang buta meraba gajah."
+  }
+ ]
+}

@@ -139,6 +139,31 @@ test('cari kata Indonesia: the main word first, a slip of typing put right, a se
   assert.deepEqual(errors, []);
 });
 
+test('cari dalam bahasa Inggris: the words on top with their Indonesian meaning; a row of links when it is an Indonesian word too', async () => {
+  const { page, errors } = await open(420);
+  const there = page.waitForResponse((r) => r.url().endsWith('/inggris.txt'), { timeout: 30000 });
+  await page.goto(`${URL}#search`); await there;
+  await page.fill('#q', 'library');
+  await page.waitForFunction(() => /Bahasa Inggris “library”/.test(document.querySelector('#res')?.innerText || ''), null, { timeout: 20000 });
+  assert.match(await page.locator('#res .terms li').first().innerText(), /图书馆[\s\S]*perpustakaan/);
+  assert.equal(await page.locator('#res .wrow .h', { hasText: /^图书馆$/ }).count(), 1, 'listed once');
+  await noOverflow(page);
+  await page.fill('#q', 'air');
+  await page.waitForSelector('#res .near.en');
+  assert.match(await page.locator('#res .near.en').innerText(), /^Inggris\s+空气/);
+  assert.match(await page.locator('#res .terms li').first().innerText(), /^水/, 'air is water in Indonesian');
+  await page.fill('#q', 'libary');
+  await page.waitForFunction(() => /Bahasa Inggris “library”/.test(document.querySelector('#res')?.innerText || ''));
+  await page.fill('#q', 'perpustakan');
+  await page.waitForFunction(() => /Hasil untuk “perpustakaan”/.test(document.querySelector('#res')?.innerText || ''));
+  await page.fill('#q', 'air');
+  await page.locator('#res .near.en a').first().click();
+  await page.waitForSelector('.worddet');
+  assert.match(await page.locator('.worddet').innerText(), /空气/);
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
 test('cari: the words of the sets are found while the big dictionary is still on its way; its words join in later', async () => {
   const { page, errors } = await open();
   let send;

@@ -72,7 +72,7 @@
 [data-look=pixel] .terms li, [data-look=pixel] .stats3 div, [data-look=pixel] .parts li, [data-look=pixel] .secscores > div, [data-look=pixel] .review li, [data-look=pixel] .slist li, [data-look=pixel] .mtext, [data-look=pixel] .bub, [data-look=pixel] .line.talk > div, [data-look=pixel] .hw-pad, [data-look=pixel] .wr-box, [data-look=pixel] div.wr-card { box-shadow: var(--tile); }
 [data-look=pixel] input[type=text], [data-look=pixel] input[type=number], [data-look=pixel] input[type=search], [data-look=pixel] input[type=time], [data-look=pixel] textarea, [data-look=pixel] select, [data-look=pixel] .newset input { border-color: transparent; background: var(--bg); box-shadow: inset 0 4px 0 rgba(0, 0, 0, .1), var(--tile); }
 
-[data-look=pixel] .opt:hover:not(:disabled), [data-look=pixel] .wtile:hover:not(:disabled), [data-look=pixel] .tile:hover, [data-look=pixel] .tile.row.lib:hover, [data-look=pixel] .mode:hover, [data-look=pixel] .rcard:hover, [data-look=pixel] .folder:hover, [data-look=pixel] .wopt:hover { border-color: transparent; }
+@media (hover: hover) and (pointer: fine) { [data-look=pixel] .opt:hover:not(:disabled), [data-look=pixel] .wtile:hover:not(:disabled), [data-look=pixel] .tile:hover, [data-look=pixel] .tile.row.lib:hover, [data-look=pixel] .mode:hover, [data-look=pixel] .rcard:hover, [data-look=pixel] .folder:hover, [data-look=pixel] .wopt:hover { border-color: transparent; } }
 /* Pressed: it sinks by one dot. */
 [data-look=pixel] .btn:active:not(:disabled), [data-look=pixel] .opt:active:not(:disabled), [data-look=pixel] .tile:active, [data-look=pixel] .mode:active, [data-look=pixel] .chip:active, [data-look=pixel] .mockcta:active, [data-look=pixel] .folder:active, [data-look=pixel] .fact:active, [data-look=pixel] .daycard:active, [data-look=pixel] .xtile:active, [data-look=pixel] .lstep:active, [data-look=pixel] .goon a:active, [data-look=pixel] .cell:active, [data-look=pixel] .icon:active,
 [data-look=pixel] .btn.primary:active:not(:disabled), [data-look=pixel] body.study .opt:active:not(:disabled), [data-look=pixel] body.study .wtile:active:not(:disabled), [data-look=pixel] body.study .rate button:active, [data-look=pixel] .l-tile:active:not(:disabled), [data-look=pixel] .rcard:active, [data-look=pixel] .stop:active .plate, [data-look=pixel] .tabbar a:active i { transform: translateY(3px); }
@@ -80,7 +80,7 @@
 
 /* The main button, and the other coloured ones */
 [data-look=pixel] .btn.primary, [data-look=pixel] .fab, [data-look=pixel] .btn.danger, [data-look=pixel] .btn.ok { border-color: transparent; color: #fff; font-family: var(--px); font-weight: 400; font-size: 20px; line-height: 1.15; background: var(--red); box-shadow: inset 0 3px 0 var(--x-red3), inset 0 -5px 0 var(--red-2), var(--tile); }
-[data-look=pixel] .btn.primary:hover { background: var(--red); }
+@media (hover: hover) and (pointer: fine) { [data-look=pixel] .btn.primary:hover { background: var(--red); } }
 [data-look=pixel] .btn.ok { background: #1f7a45; box-shadow: inset 0 3px 0 #5fbf7f, inset 0 -5px 0 #0f4a28, var(--tile); }
 [data-look=pixel] .btn.primary small { font: 600 13px/1.3 "Noto Sans", sans-serif; } [data-look=pixel] .help + textarea { margin-top: 6px; }
 [data-look=pixel] .btn.wide { width: calc(100% - 6px); margin-left: 3px; margin-right: 3px; }

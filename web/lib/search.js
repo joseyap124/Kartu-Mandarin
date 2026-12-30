@@ -8,7 +8,7 @@ const lower = (s) => strip(String(s).toLowerCase());
 const mlOf = (w) => w._ml ?? (w._ml = lower(w.m));
 /** Pinyin without tones, spaces or apostrophes: "Nǐ hǎo" -> "nihao"; ü counts as u or v. */
 export const plainPy = (s) => strip(String(s).toLowerCase().replace(/[ǖǘǚǜü]/g, 'v')).replace(/[\s'’\-·.,!?0-5]/g, '');
-const tonedPy = (s) => numToMark(String(s).toLowerCase()).normalize('NFC').replace(/[\s'’\-·.,!?]/g, '');
+export const tonedPy = (s) => numToMark(String(s).toLowerCase()).normalize('NFC').replace(/[\s'’\-·.,!?]/g, '');
 // Words that only look as if they had an affix: "masalah" has nothing to do with "masa", "berangkat" (to
 // leave) is not said of lifting (angkat).
 const WHOLE = new Set(`masalah makalah majalah sekolah setelah sebelah langkah kuliah jumlah tetapi seperti sekali bagai berikan melalui bukan ikan akan makan mereka sekarang
@@ -254,7 +254,11 @@ function reader(q) {
   return {
     ql, qp, pyOk, rootKeys,
     only: new RegExp(`(?:^|[,;/)]\\s*)${plain}\\s*(?:$|[,;/(])`),
-    han: (w) => (w.h === q || w.t === q ? 0 : w.h.startsWith(q) || w.t?.startsWith(q) ? 1 : w.h.includes(q) || w.t?.includes(q) ? 2 : Infinity),
+    han: (w) => {
+      const at = (h, t) => (h === q || t === q ? 0 : h.startsWith(q) || t?.startsWith(q) ? 1 : h.includes(q) || t?.includes(q) ? 2 : Infinity);
+      const d = at(w.h, w.t);
+      return d < Infinity || !w.h.includes('，') ? d : at(bare(w.h), bare(w.t || ''));
+    },
     pinyin: (w) => {
       if (!pyOk) return Infinity;
       const wp = w._pp ?? (w._pp = plainPy(w.p));
@@ -284,11 +288,29 @@ function reader(q) {
 }
 /** Does the meaning on its card show this word (untung also in "keuntungan"), near enough to the front to be read in a list? */
 const says = (w, word) => (word.length > 3 ? String(w.m).slice(0, 90).toLowerCase().includes(word) : new RegExp(`(?:^|[^\\p{L}])${word}(?!\\p{L})`, 'iu').test(String(w.m).slice(0, 90)));
+/** Whether `q` is a word of this entry as it stands: a whole meaning of it (main: bermain), or its pinyin (sun: 孙). */
+export const isJust = (w, q) => {
+  const x = lower(q);
+  if (sensesOf(w).includes(x) || plainPy(w.p).split('/').includes(plainPy(x))) return true;
+  return /^[a-z]{3,}$/.test(x) && sensesOf(w).some((s) => s.length < x.length + 8 && s.includes(x) && new RegExp(`^(ber|be|me|mem|men|meng|di|ter)${x}(k?an)?$`).test(s));
+};
 /** Sense number k of a dictionary entry, or '' when its row already shows it. */
 const behind = (w, k) => {
   const x = k < 0 || w.m.length < 90 ? '' : splitSenses(w.m)[k] || '';
   return x && !w.m.slice(0, 90).includes(x.slice(0, 30)) ? x : '';
 };
+/** Hanzi without commas and the like. */
+const bare = (x) => x.replace(/[\p{P}\s]/gu, '');
+/**
+ * Proverbs with a comma in the middle, for a query of four hanzi or more: they are typed and pasted without it
+ * (活到老学到老 for 活到老，学到老).
+ */
+const pausedIn = new WeakMap();
+function paused(list, q) {
+  if ([...q].length < 4 || bare(q) !== q) return [];
+  if (!pausedIn.has(list)) pausedIn.set(list, list.filter((w) => w.h.includes('，')));
+  return pausedIn.get(list).filter((w) => bare(w.h).includes(q) || bare(w.t || '').includes(q));
+}
 /** The entries that may hold these hanzi, simplified or traditional. */
 function holding(list, h) {
   const ix = textIndex.get(list);
@@ -300,12 +322,14 @@ function holding(list, h) {
   return out;
 }
 /** The entry for "松" or "得|děi" in these lists: the app's own word first, else the most common one. */
-function entryOf(id, words, extra) {
+export function entryOf(id, words, extra) {
   const [h, p] = id.split('|');
   const fits = (w) => w.h === h && (!p || (w._tp ?? (w._tp = tonedPy(w.p))) === tonedPy(p));
   const of = (list) => holding(list, h).filter(fits);
   return of(words).sort((a, b) => level(a) - level(b))[0] || (extra && of(extra)[0]) || null;
 }
+/** How common a word is, for choosing among guesses: the smaller, the more common. HSK words by level, others by their place in the dictionary. */
+export const rarity = (w) => (!w ? Infinity : w.ced ? 3000 + w.i : level(w) * 1000);
 
 /**
  * words: [{ h, p, m, deck }]. Returns the best matches first: for hanzi and pinyin exact before prefix
@@ -322,7 +346,7 @@ export function searchWords(words, query, limit = 60, extra = null, lead = null)
   const han = /\p{Script=Han}/u.test(q);
   const hits = [];
   const add = (sc, w, also) => { if (sc < Infinity) hits.push([sc, w.ced ? 10 : level(w), w.ced ? w.i : [...w.h].length, w, also]); };
-  for (const [x, less] of han ? [[q, 0]] : spellings(q.toLowerCase(), lead)) {
+  for (const [x, less] of han ? [...new Set([q, bare(q)])].map((y) => [y, 0]) : spellings(q.toLowerCase(), lead)) {
     const r = reader(x);
     const main = lead?.main.get(r.ql);
     for (const [k, id] of (main?.ids || []).entries()) {
@@ -330,7 +354,9 @@ export function searchWords(words, query, limit = 60, extra = null, lead = null)
       if (w) add(k * 0.01 + less - (less < ENDING ? 1 : 0), w, [r.ql, q.toLowerCase(), ...main.keys].some((y) => says(w, y)) ? '' : r.ql);
     }
     const pool = (list) => {
-      if (han) return holding(list, q);
+      if (han) return [...holding(list, x), ...paused(list, x)];
+      // One letter is the start of everything: of the large dictionary only what is said so (a: 啊), or each first letter typed takes as long as ten words.
+      if (list === extra && /^[a-z]$/.test(r.ql)) return list.filter((w) => (w._pp ?? (w._pp = plainPy(w.p))) === r.ql);
       const ix = textIndex.get(list);
       if (!ix || r.ql.length < 2 || /[^\u0000-\u00ff]/.test(r.ql + r.qp)) return list;
       const seen = new Uint8Array(list.length);
@@ -413,6 +439,19 @@ export function finder(query, lead = null) {
 }
 
 // The words of the meanings that a query may be a slip of, each with how often it is used in them.
+/**
+ * What may be left of an Indonesian word without its owner or doer (rumahmu, mencintaiku, kuambil,
+ * disampingku: rumah, mencintai, ambil, samping), the longest first.
+ */
+export function cores(x) {
+  const ends = [x, x.replace(/(lah|kah|pun)$/, '')].flatMap((y) => [y, y.replace(/(ku|mu|nya)$/, '')]);
+  const out = new Set(ends);
+  for (const y of ends) out.add(y.replace(/^(ku|kau)/, ''));
+  for (const y of ends) if (y !== x) out.add(y.replace(/^(di|ke)/, ''));
+  out.delete(x);
+  return [...out].filter((y) => y.length > 2);
+}
+
 const slipIndex = new WeakMap();
 const slipWords = (words, lead) => {
   let m = slipIndex.get(words);
@@ -441,6 +480,21 @@ export function slips(words, query, lead = null, limit = 3) {
   return [...slipWords(words, lead)].filter(([x]) => oneSlip(q, x)).sort((a, b) => b[1] - a[1]).slice(0, limit).map(([x]) => x);
 }
 
+/** A word that its best result does not say (makn: 意义 "makna") is taken for a slip, when it may be one. */
+const fits = (w, x) => w && (w.also || (String(w.m).toLowerCase().match(/[\p{L}-]+/gu) || []).some((y) => y === x || sharesRoot(idRoots(x), idRoots(y))));
+const baseOf = (words, x, extra, lead) => cores(x).find((y) => fits(searchWords(words, y, 1, extra, lead)[0], y));
+
+/** The word itself for one typed with its owner, when only a sentence or two has it that way
+ * (bantuanmu: 谢谢你的帮助, and then "bantuan"). hits: what searchWords gave. Returns { query, hits } or null. */
+export function searchBase(words, query, hits, limit = 60, extra = null, lead = null) {
+  const x = String(query || '').trim().toLowerCase();
+  if (!/^[a-z-]{3,}(ku|mu)$/.test(x) || !hits.length || hits.some((w) => sensesOf(w).includes(x))) return null;
+  const core = baseOf(words, x, extra, lead);
+  if (!core) return null;
+  const more = searchWords(words, core, limit, extra, lead).filter((w) => !hits.some((y) => y.h === w.h));
+  return more.length ? { query: core, hits: more } : null;
+}
+
 /**
  * For a query that finds nothing: the results of the same query with its slips put right ({ query, hits }, and in
  * `others` what else a single word may stand for), or the main word of each word of a longer one ({ each }).
@@ -448,19 +502,28 @@ export function slips(words, query, lead = null, limit = 3) {
 export function searchNear(words, query, limit = 60, extra = null, lead = null) {
   const parts = String(query || '').trim().toLowerCase().split(/[\s,.!?]+/).filter((x) => /^[\p{L}'’-]{2,}$/u.test(x)).slice(0, 8);
   const find = (x, n) => searchWords(words, x, n, extra, lead);
+  const plain = (x) => baseOf(words, x, extra, lead);
   if (parts.length < 2) {
+    const core = plain(parts[0] || '');
+    if (core) return { query: core, hits: find(core, limit), others: [] };
     const [first, ...others] = slips(words, parts[0], lead);
     return first ? { query: first, hits: find(first, limit), others } : {};
   }
   const top = parts.map((x) => find(x, 1)[0]);
-  // A word that its best result does not say (makn: 意义 "makna") is taken for a slip, when it may be one.
-  const fits = (w, x) => w && (w.also || (String(w.m).toLowerCase().match(/[\p{L}-]+/gu) || []).some((y) => y === x || sharesRoot(idRoots(x), idRoots(y))));
-  const fixed = parts.map((x, i) => ((lead?.main.has(x) || lead?.same.has(x) || fits(top[i], x)) ? x : slips(words, x, lead, 1)[0] || x));
+  const fixed = parts.map((x, i) => ((lead?.main.has(x) || lead?.same.has(x) || fits(top[i], x)) ? x : plain(x) || slips(words, x, lead, 1)[0] || x));
   if (fixed.some((x, i) => x !== parts[i])) {
-    const hits = find(fixed.join(' '), limit);
-    if (hits.length) return { query: fixed.join(' '), hits, others: [] };
+    const query = fixed.join(' '); const hits = find(query, limit);
+    // "di mana rumah" somewhere in a long explanation is not what was asked.
+    const told = (w) => [w.also || '', ...sensesOf(w)].some((s) => s.includes(query) && s.split(' ').length <= parts.length + 1);
+    if (hits.length && told(hits[0])) return { query, hits, others: [] };
   }
-  const each = fixed.map((x, i) => (x === parts[i] ? top[i] : find(x, 1)[0])).filter((w, i, all) => w && all.findIndex((y) => y?.h === w.h) === i);
+  const each = [];
+  for (let i = 0; i < fixed.length; i++) {
+    const pair = `${fixed[i]} ${fixed[i + 1]}`; // two words that are one meaning: di mana 哪里
+    const w = lead?.main.has(pair) ? find(pair, 1)[0] : fixed[i] === parts[i] ? top[i] : find(fixed[i], 1)[0];
+    if (lead?.main.has(pair)) i++;
+    if (w && !each.some((y) => y.h === w.h)) each.push(w);
+  }
   return each.length ? { each } : {};
 }
 

@@ -1,14 +1,14 @@
-// Builds the Chengyu sets (web/decks/chengyu/cy-0N.json) and their entries in web/decks/index.json.
+// Builds the Chengyu sets (web/decks/chengyu/cy-NN.json) and their entries in web/decks/index.json.
 //   node scripts/chengyu-sets.mjs
-// 100 common four-character idioms, none of them already in the HSK lists. Meanings, literal
+// 200 common four-character idioms, none of them already in the HSK lists. Meanings, literal
 // meanings and sentences written for this app. Pinyin as in HSK cards (yìjǔ-liǎngdé, 一 and 不 with
-// their tone change); check it afterwards with scripts/check-pinyin.js. Bump REV when a set changes.
+// their tone change); check it afterwards with scripts/check-pinyin.js. Bump the number in REV when a set changes.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(fileURLToPath(import.meta.url), '..', '..');
-const REV = 3;
+const REV = { 'cy-01': 3, 'cy-02': 3, 'cy-03': 3, 'cy-04': 3, 'cy-05': 3, 'cy-06': 1, 'cy-07': 1, 'cy-08': 1, 'cy-09': 1, 'cy-10': 1 };
 const DESC = 'Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh';
 
 // [hanzi, pinyin, meaning (literal meaning), sentence, pinyin of the sentence, translation]
@@ -123,6 +123,116 @@ const SETS = [
     ['三人成虎', 'sānrén-chénghǔ', 'kabar bohong yang diulang banyak orang jadi dipercaya (harfiah: tiga orang bilang ada harimau, jadilah harimau)', '网上的谣言传多了，三人成虎，很多人就信了。', 'Wǎngshàng de yáoyán chuán duō le, sānrén-chénghǔ, hěn duō rén jiù xìn le.', 'Hoaks di internet kalau sering disebar, lama-lama banyak orang percaya.'],
     ['叶公好龙', 'Yègōng-hàolóng', 'mengaku suka sesuatu tetapi takut saat menghadapinya (harfiah: Tuan Ye suka naga)', '他说喜欢狗，可是看见狗就跑，真是叶公好龙。', 'Tā shuō xǐhuan gǒu, kěshì kànjiàn gǒu jiù pǎo, zhēn shì Yègōng-hàolóng.', 'Katanya suka anjing, tetapi lari saat melihat anjing; suka di mulut saja.'],
   ]],
+  ['cy-06', 'Perasaan', '情', [
+    ['喜出望外', 'xǐchū-wàngwài', 'gembira di luar dugaan (harfiah: kegembiraan melampaui harapan)', '听到被录取的消息，她喜出望外。', 'Tīngdào bèi lùqǔ de xiāoxi, tā xǐchū-wàngwài.', 'Mendengar kabar bahwa ia diterima, ia gembira bukan main.'],
+    ['兴高采烈', 'xìnggāo-cǎiliè', 'riang gembira (harfiah: semangat tinggi, wajah berseri)', '孩子们兴高采烈地去动物园了。', 'Háizimen xìnggāo-cǎiliè de qù dòngwùyuán le.', 'Anak-anak pergi ke kebun binatang dengan riang gembira.'],
+    ['垂头丧气', 'chuítóu-sàngqì', 'lesu dan patah semangat (harfiah: menundukkan kepala, kehilangan semangat)', '比赛输了，队员们垂头丧气地离开了球场。', 'Bǐsài shū le, duìyuánmen chuítóu-sàngqì de líkāi le qiúchǎng.', 'Kalah bertanding, para pemain meninggalkan lapangan dengan lesu.'],
+    ['火冒三丈', 'huǒmào-sānzhàng', 'naik pitam (harfiah: api menyembur setinggi tiga zhang, sekitar 10 meter)', '看到车被撞坏了，他火冒三丈。', 'Kàndào chē bèi zhuànghuài le, tā huǒmào-sānzhàng.', 'Melihat mobilnya rusak ditabrak, ia naik pitam.'],
+    ['提心吊胆', 'tíxīn-diàodǎn', 'waswas, cemas sekali (harfiah: jantung terangkat, empedu tergantung)', '儿子晚上一个人开车回来，妈妈一直提心吊胆。', 'Érzi wǎnshang yí ge rén kāi chē huílai, māma yìzhí tíxīn-diàodǎn.', 'Anaknya menyetir pulang sendirian malam-malam; ibunya terus waswas.'],
+    ['目瞪口呆', 'mùdèng-kǒudāi', 'tercengang, melongo (harfiah: mata membelalak, mulut ternganga)', '魔术师把鸽子变没了，大家看得目瞪口呆。', 'Móshùshī bǎ gēzi biàn méi le, dàjiā kàn de mùdèng-kǒudāi.', 'Pesulap itu melenyapkan merpatinya; semua orang melongo.'],
+    ['依依不舍', 'yīyī-bùshě', 'berat hati untuk berpisah', '毕业那天，同学们依依不舍地跟老师道别。', 'Bìyè nà tiān, tóngxuémen yīyī-bùshě de gēn lǎoshī dàobié.', 'Pada hari kelulusan, para siswa berpamitan kepada guru dengan berat hati.'],
+    ['念念不忘', 'niànniàn-búwàng', 'selalu teringat, tidak pernah lupa', '他对小时候奶奶做的菜念念不忘。', 'Tā duì xiǎoshíhou nǎinai zuò de cài niànniàn-búwàng.', 'Ia selalu teringat masakan neneknya semasa kecil.'],
+    ['哭笑不得', 'kūxiào-bùdé', 'serbasalah, geli tetapi juga kesal (harfiah: tidak bisa menangis, tidak bisa tertawa)', '小狗把他的作业本咬破了，他哭笑不得。', 'Xiǎogǒu bǎ tā de zuòyèběn yǎopò le, tā kūxiào-bùdé.', 'Anjing kecilnya menggigit buku PR-nya sampai robek; ia tidak tahu harus tertawa atau menangis.'],
+    ['心满意足', 'xīnmǎn-yìzú', 'puas sekali (harfiah: hati penuh, keinginan tercukupi)', '吃完最后一块蛋糕，她心满意足地笑了。', 'Chīwán zuìhòu yí kuài dàngāo, tā xīnmǎn-yìzú de xiào le.', 'Setelah menghabiskan potongan kue terakhir, ia tersenyum puas.'],
+    ['无可奈何', 'wúkě-nàihé', 'apa boleh buat, tidak berdaya', '飞机晚点了，大家无可奈何，只好等着。', 'Fēijī wǎndiǎn le, dàjiā wúkě-nàihé, zhǐhǎo děngzhe.', 'Pesawatnya terlambat; apa boleh buat, semua orang hanya bisa menunggu.'],
+    ['闷闷不乐', 'mènmèn-búlè', 'murung', '他今天闷闷不乐，好像有心事。', 'Tā jīntiān mènmèn-búlè, hǎoxiàng yǒu xīnshì.', 'Hari ini ia murung, sepertinya ada yang dipikirkan.'],
+    ['泪流满面', 'lèiliú-mǎnmiàn', 'berurai air mata (harfiah: air mata mengalir memenuhi wajah)', '电影太感人了，她看得泪流满面。', 'Diànyǐng tài gǎnrén le, tā kàn de lèiliú-mǎnmiàn.', 'Filmnya sangat mengharukan; ia menontonnya sampai berurai air mata.'],
+    ['欣喜若狂', 'xīnxǐ-ruòkuáng', 'kegirangan (harfiah: gembira seperti orang gila)', '球队进了决赛，球迷们欣喜若狂。', 'Qiúduì jìn le juésài, qiúmímen xīnxǐ-ruòkuáng.', 'Tim itu masuk final; para penggemarnya kegirangan.'],
+    ['一见钟情', 'yíjiàn-zhōngqíng', 'jatuh cinta pada pandangan pertama', '他们俩在朋友的婚礼上一见钟情。', 'Tāmen liǎ zài péngyou de hūnlǐ shang yíjiàn-zhōngqíng.', 'Mereka berdua jatuh cinta pada pandangan pertama di pernikahan seorang teman.'],
+    ['忍无可忍', 'rěnwú-kěrěn', 'habis kesabaran (harfiah: bersabar sampai tidak bisa bersabar lagi)', '楼上天天吵到半夜，我忍无可忍，去敲了他们的门。', 'Lóushàng tiāntiān chǎo dào bànyè, wǒ rěnwú-kěrěn, qù qiāo le tāmen de mén.', 'Tetangga di atas berisik setiap hari sampai tengah malam; habis kesabaran, saya mengetuk pintu mereka.'],
+    ['归心似箭', 'guīxīn-sìjiàn', 'ingin sekali segera pulang (harfiah: hati yang ingin pulang bagai anak panah)', '快过年了，在外地打工的人都归心似箭。', 'Kuài guònián le, zài wàidì dǎgōng de rén dōu guīxīn-sìjiàn.', 'Menjelang Tahun Baru Imlek, para pekerja di perantauan ingin sekali segera pulang.'],
+    ['爱不释手', 'àibú-shìshǒu', 'begitu suka sampai tidak mau melepaskannya (harfiah: suka hingga tangan tidak melepasnya)', '女儿对新买的熊猫玩具爱不释手。', 'Nǚ’ér duì xīn mǎi de xióngmāo wánjù àibú-shìshǒu.', 'Anak perempuan saya begitu suka mainan panda barunya sampai tidak mau melepaskannya.'],
+    ['大失所望', 'dàshī-suǒwàng', 'kecewa berat', '那家餐厅很有名，可是味道让人大失所望。', 'Nà jiā cāntīng hěn yǒumíng, kěshì wèidao ràng rén dàshī-suǒwàng.', 'Restoran itu terkenal, tetapi rasanya sangat mengecewakan.'],
+    ['受宠若惊', 'shòuchǒng-ruòjīng', 'tersanjung sampai kaget (harfiah: mendapat perlakuan istimewa hingga seperti terkejut)', '老板亲自给我倒茶，我有点儿受宠若惊。', 'Lǎobǎn qīnzì gěi wǒ dào chá, wǒ yǒudiǎnr shòuchǒng-ruòjīng.', 'Bos sendiri yang menuangkan teh untuk saya; saya agak kaget dan tersanjung.'],
+  ]],
+  ['cy-07', 'Bicara & berpikir', '说', [
+    ['异口同声', 'yìkǒu-tóngshēng', 'serempak berkata (harfiah: mulut berbeda, suara sama)', '老师问谁想去海边，大家异口同声地说想去。', 'Lǎoshī wèn shéi xiǎng qù hǎibiān, dàjiā yìkǒu-tóngshēng de shuō xiǎng qù.', 'Guru bertanya siapa yang ingin ke pantai; semuanya serempak menjawab mau.'],
+    ['滔滔不绝', 'tāotāo-bùjué', 'berbicara tanpa henti (harfiah: arus besar yang tidak putus-putus)', '一说到足球，他就滔滔不绝。', 'Yì shuōdào zúqiú, tā jiù tāotāo-bùjué.', 'Begitu membahas sepak bola, ia berbicara tanpa henti.'],
+    ['开门见山', 'kāimén-jiànshān', 'langsung ke pokok pembicaraan (harfiah: membuka pintu langsung melihat gunung)', '我就开门见山地说吧，我想换个工作。', 'Wǒ jiù kāimén-jiànshān de shuō ba, wǒ xiǎng huàn ge gōngzuò.', 'Saya langsung saja: saya ingin ganti pekerjaan.'],
+    ['拐弯抹角', 'guǎiwān-mòjiǎo', 'berbelit-belit (harfiah: membelok dan memutari sudut)', '有话直说，别拐弯抹角。', 'Yǒu huà zhí shuō, bié guǎiwān-mòjiǎo.', 'Bicaralah terus terang, jangan berbelit-belit.'],
+    ['胡说八道', 'húshuō-bādào', 'berbicara ngawur, omong kosong', '别听他胡说八道，根本没有这回事。', 'Bié tīng tā húshuō-bādào, gēnběn méiyǒu zhè huí shì.', 'Jangan dengarkan omong kosongnya; sama sekali tidak ada kejadian seperti itu.'],
+    ['一言为定', 'yìyán-wéidìng', 'sepakat, janji ya (harfiah: satu kata sudah menjadi keputusan)', '那就一言为定，周六早上八点见！', 'Nà jiù yìyán-wéidìng, zhōuliù zǎoshang bā diǎn jiàn!', 'Kalau begitu sepakat, ya: sampai jumpa Sabtu pagi jam delapan!'],
+    ['直言不讳', 'zhíyán-búhuì', 'blak-blakan (harfiah: berkata lurus tanpa menutupi)', '他直言不讳地指出了计划的缺点。', 'Tā zhíyán-búhuì de zhǐchū le jìhuà de quēdiǎn.', 'Ia blak-blakan menunjukkan kelemahan rencana itu.'],
+    ['哑口无言', 'yǎkǒu-wúyán', 'tidak bisa berkata apa-apa (harfiah: mulut bisu tanpa kata)', '证据摆在面前，他哑口无言。', 'Zhèngjù bǎi zài miànqián, tā yǎkǒu-wúyán.', 'Buktinya ada di depan mata; ia tidak bisa berkata apa-apa.'],
+    ['窃窃私语', 'qièqiè-sīyǔ', 'berbisik-bisik', '上课的时候，有两个学生在下面窃窃私语。', 'Shàngkè de shíhou, yǒu liǎng ge xuésheng zài xiàmian qièqiè-sīyǔ.', 'Saat pelajaran berlangsung, ada dua murid yang berbisik-bisik.'],
+    ['深思熟虑', 'shēnsī-shúlǜ', 'berpikir matang-matang (harfiah: berpikir dalam, menimbang masak)', '这是我深思熟虑以后的决定。', 'Zhè shì wǒ shēnsī-shúlǜ yǐhòu de juédìng.', 'Ini keputusan saya setelah berpikir matang-matang.'],
+    ['胡思乱想', 'húsī-luànxiǎng', 'berpikir yang bukan-bukan', '早点儿睡吧，别胡思乱想了。', 'Zǎo diǎnr shuì ba, bié húsī-luànxiǎng le.', 'Tidurlah lebih awal, jangan berpikir yang bukan-bukan.'],
+    ['三思而行', 'sānsī-érxíng', 'berpikir masak-masak sebelum bertindak (harfiah: berpikir tiga kali baru bertindak)', '辞职是大事，请你三思而行。', 'Cízhí shì dàshì, qǐng nǐ sānsī-érxíng.', 'Berhenti kerja itu perkara besar; pikirkan masak-masak dahulu.'],
+    ['不约而同', 'bùyuē-értóng', 'kompak tanpa berjanji lebih dahulu (harfiah: tidak berjanji tetapi sama)', '听到歌声，大家不约而同地停下了脚步。', 'Tīngdào gēshēng, dàjiā bùyuē-értóng de tíngxià le jiǎobù.', 'Mendengar nyanyian itu, semua orang serentak menghentikan langkah.'],
+    ['一针见血', 'yìzhēn-jiànxiě', 'tepat mengenai inti masalah (harfiah: sekali tusuk jarum langsung keluar darah)', '她一针见血地指出了问题的关键。', 'Tā yìzhēn-jiànxiě de zhǐchū le wèntí de guānjiàn.', 'Ia menunjukkan inti masalahnya dengan sangat tepat.'],
+    ['花言巧语', 'huāyán-qiǎoyǔ', 'kata-kata manis yang menipu, rayuan gombal (harfiah: kata berbunga, ucapan pintar)', '别相信那些推销员的花言巧语。', 'Bié xiāngxìn nàxiē tuīxiāoyuán de huāyán-qiǎoyǔ.', 'Jangan percaya kata-kata manis para tenaga penjual itu.'],
+    ['众说纷纭', 'zhòngshuō-fēnyún', 'pendapat orang simpang siur', '关于他辞职的原因，公司里众说纷纭。', 'Guānyú tā cízhí de yuányīn, gōngsī li zhòngshuō-fēnyún.', 'Tentang alasan ia berhenti, kabar di kantor simpang siur.'],
+    ['答非所问', 'dáfēi-suǒwèn', 'jawabannya tidak nyambung dengan pertanyaan (harfiah: menjawab bukan yang ditanyakan)', '我问他几点来，他答非所问，说今天天气真好。', 'Wǒ wèn tā jǐ diǎn lái, tā dáfēi-suǒwèn, shuō jīntiān tiānqì zhēn hǎo.', 'Saya bertanya jam berapa ia datang; jawabannya tidak nyambung, katanya cuaca hari ini bagus.'],
+    ['口是心非', 'kǒushì-xīnfēi', 'lain di mulut, lain di hati (harfiah: mulut berkata ya, hati berkata tidak)', '她嘴上说不生气，其实是口是心非。', 'Tā zuǐ shang shuō bù shēngqì, qíshí shì kǒushì-xīnfēi.', 'Katanya ia tidak marah, padahal lain di mulut lain di hati.'],
+    ['畅所欲言', 'chàngsuǒ-yùyán', 'menyampaikan pendapat dengan leluasa', '今天的会议没有外人，大家可以畅所欲言。', 'Jīntiān de huìyì méiyǒu wàirén, dàjiā kěyǐ chàngsuǒ-yùyán.', 'Rapat hari ini tidak ada orang luar; silakan berbicara dengan leluasa.'],
+    ['犹豫不决', 'yóuyù-bùjué', 'ragu-ragu, sulit memutuskan', '我还在犹豫不决，不知道该买哪一个。', 'Wǒ hái zài yóuyù-bùjué, bù zhīdào gāi mǎi nǎ yí ge.', 'Saya masih ragu, tidak tahu harus membeli yang mana.'],
+  ]],
+  ['cy-08', 'Alam, waktu & jumlah', '日', [
+    ['四面八方', 'sìmiàn-bāfāng', 'segala penjuru (harfiah: empat sisi, delapan arah)', '春节的时候，家人从四面八方赶回来团圆。', 'Chūnjié de shíhou, jiārén cóng sìmiàn-bāfāng gǎn huílai tuányuán.', 'Saat Tahun Baru Imlek, anggota keluarga pulang dari segala penjuru untuk berkumpul.'],
+    ['五花八门', 'wǔhuā-bāmén', 'beraneka ragam', '夜市上的小吃五花八门，我都不知道该吃什么了。', 'Yèshì shang de xiǎochī wǔhuā-bāmén, wǒ dōu bù zhīdào gāi chī shénme le.', 'Jajanan di pasar malam beraneka ragam sampai saya bingung mau makan apa.'],
+    ['数不胜数', 'shǔbú-shèngshǔ', 'tidak terhitung banyaknya', '这个城市的咖啡馆数不胜数。', 'Zhège chéngshì de kāfēiguǎn shǔbú-shèngshǔ.', 'Kedai kopi di kota ini tidak terhitung banyaknya.'],
+    ['日积月累', 'rìjī-yuèlěi', 'sedikit demi sedikit lama-lama menjadi bukit (harfiah: menumpuk hari demi hari, bulan demi bulan)', '每天记五个词，日积月累，你的词汇量会很大。', 'Měitiān jì wǔ ge cí, rìjī-yuèlěi, nǐ de cíhuìliàng huì hěn dà.', 'Hafalkan lima kata setiap hari; sedikit demi sedikit kosakata Anda akan banyak.'],
+    ['争分夺秒', 'zhēngfēn-duómiǎo', 'berpacu dengan waktu (harfiah: berebut menit, merampas detik)', '医生们争分夺秒地抢救病人。', 'Yīshēngmen zhēngfēn-duómiǎo de qiǎngjiù bìngrén.', 'Para dokter berpacu dengan waktu menyelamatkan pasien.'],
+    ['光阴似箭', 'guāngyīn-sìjiàn', 'waktu berlalu cepat sekali (harfiah: waktu bagai anak panah)', '光阴似箭，我们毕业已经十年了。', 'Guāngyīn-sìjiàn, wǒmen bìyè yǐjīng shí nián le.', 'Waktu berlalu cepat sekali; sudah sepuluh tahun kita lulus.'],
+    ['度日如年', 'dùrì-rúnián', 'waktu terasa sangat lambat (harfiah: melewati sehari seperti setahun)', '一个人住院的那几天，他觉得度日如年。', 'Yí ge rén zhùyuàn de nà jǐ tiān, tā juéde dùrì-rúnián.', 'Saat dirawat sendirian di rumah sakit, sehari terasa seperti setahun baginya.'],
+    ['一年四季', 'yìnián-sìjì', 'sepanjang tahun (harfiah: empat musim dalam setahun)', '印尼一年四季都很热。', 'Yìnní yìnián-sìjì dōu hěn rè.', 'Indonesia panas sepanjang tahun.'],
+    ['风和日丽', 'fēnghé-rìlì', 'cuaca cerah dan nyaman (harfiah: angin lembut, matahari indah)', '今天风和日丽，我们去公园走走吧。', 'Jīntiān fēnghé-rìlì, wǒmen qù gōngyuán zǒuzou ba.', 'Hari ini cuacanya cerah dan nyaman; ayo jalan-jalan ke taman.'],
+    ['鸟语花香', 'niǎoyǔ-huāxiāng', 'suasana alam yang indah (harfiah: burung berkicau, bunga harum)', '春天的公园里鸟语花香。', 'Chūntiān de gōngyuán li niǎoyǔ-huāxiāng.', 'Di musim semi, taman itu penuh kicau burung dan harum bunga.'],
+    ['倾盆大雨', 'qīngpén-dàyǔ', 'hujan sangat deras (harfiah: hujan besar seperti air ditumpahkan dari baskom)', '我刚出门就下起了倾盆大雨。', 'Wǒ gāng chūmén jiù xiàqǐ le qīngpén-dàyǔ.', 'Baru saja saya keluar rumah, hujan deras langsung mengguyur.'],
+    ['冰天雪地', 'bīngtiān-xuědì', 'tempat yang serba es dan salju (harfiah: langit es, tanah salju)', '我是热带来的，第一次看到这样的冰天雪地。', 'Wǒ shì rèdài lái de, dì yī cì kàndào zhèyàng de bīngtiān-xuědì.', 'Saya berasal dari daerah tropis; baru pertama kali melihat hamparan es dan salju seperti ini.'],
+    ['春暖花开', 'chūnnuǎn-huākāi', 'musim semi yang hangat saat bunga bermekaran', '等到春暖花开的时候，我们一起去爬山吧。', 'Děngdào chūnnuǎn-huākāi de shíhou, wǒmen yìqǐ qù páshān ba.', 'Nanti saat musim semi tiba dan bunga bermekaran, ayo kita mendaki gunung bersama.'],
+    ['夜深人静', 'yèshēn-rénjìng', 'larut malam yang sunyi', '夜深人静的时候，他喜欢一个人听音乐。', 'Yèshēn-rénjìng de shíhou, tā xǐhuan yí ge rén tīng yīnyuè.', 'Saat larut malam yang sunyi, ia suka mendengarkan musik sendirian.'],
+    ['雨过天晴', 'yǔguò-tiānqíng', 'habis gelap terbitlah terang, masa sulit sudah lewat (harfiah: hujan berlalu, langit cerah)', '两个人把话说开了，雨过天晴，又和好了。', 'Liǎng ge rén bǎ huà shuōkāi le, yǔguò-tiānqíng, yòu héhǎo le.', 'Setelah berbicara terbuka, masalah mereka lewat dan keduanya berbaikan lagi.'],
+    ['独一无二', 'dúyī-wú’èr', 'satu-satunya, tiada duanya', '手工做的东西，每一件都是独一无二的。', 'Shǒugōng zuò de dōngxi, měi yí jiàn dōu shì dúyī-wú’èr de.', 'Setiap barang buatan tangan tiada duanya.'],
+    ['寥寥无几', 'liáoliáo-wújǐ', 'sangat sedikit, bisa dihitung dengan jari', '下着大雨，来看比赛的人寥寥无几。', 'Xiàzhe dàyǔ, lái kàn bǐsài de rén liáoliáo-wújǐ.', 'Hujan deras; penonton pertandingan itu bisa dihitung dengan jari.'],
+    ['应有尽有', 'yīngyǒu-jìnyǒu', 'serbaada, lengkap (harfiah: yang seharusnya ada semuanya ada)', '这家超市很大，吃的用的应有尽有。', 'Zhè jiā chāoshì hěn dà, chī de yòng de yīngyǒu-jìnyǒu.', 'Supermarket ini besar; makanan dan perlengkapan apa pun ada.'],
+    ['源源不断', 'yuányuán-búduàn', 'terus mengalir tanpa putus', '网店开张以后，订单源源不断。', 'Wǎngdiàn kāizhāng yǐhòu, dìngdān yuányuán-búduàn.', 'Setelah toko daringnya buka, pesanan terus mengalir.'],
+    ['车水马龙', 'chēshuǐ-mǎlóng', 'jalanan ramai sekali oleh kendaraan (harfiah: kereta bagai air mengalir, kuda bagai naga)', '已经晚上十点了，街上还是车水马龙。', 'Yǐjīng wǎnshang shí diǎn le, jiē shang háishi chēshuǐ-mǎlóng.', 'Sudah jam sepuluh malam, tetapi jalanan masih ramai sekali.'],
+  ]],
+  ['cy-09', 'Uang, kerja & hidup', '业', [
+    ['物美价廉', 'wùměi-jiàlián', 'bagus dan murah (harfiah: barangnya bagus, harganya murah)', '这家店的衣服物美价廉，学生都爱来。', 'Zhè jiā diàn de yīfu wùměi-jiàlián, xuésheng dōu ài lái.', 'Baju di toko ini bagus dan murah; para mahasiswa suka datang.'],
+    ['供不应求', 'gōngbú-yìngqiú', 'permintaan melebihi persediaan', '这款手机太受欢迎，刚上市就供不应求。', 'Zhè kuǎn shǒujī tài shòu huānyíng, gāng shàngshì jiù gōngbú-yìngqiú.', 'HP ini laris sekali; baru dijual, stoknya sudah tidak mencukupi.'],
+    ['精打细算', 'jīngdǎ-xìsuàn', 'cermat menghitung pengeluaran', '妈妈买东西精打细算，从来不乱花钱。', 'Māma mǎi dōngxi jīngdǎ-xìsuàn, cónglái bú luàn huā qián.', 'Ibu cermat saat berbelanja, tidak pernah boros.'],
+    ['入不敷出', 'rùbù-fūchū', 'besar pasak daripada tiang (harfiah: pemasukan tidak menutup pengeluaran)', '房租涨了，他每个月都入不敷出。', 'Fángzū zhǎng le, tā měi ge yuè dōu rùbù-fūchū.', 'Uang sewa naik; setiap bulan ia besar pasak daripada tiang.'],
+    ['得不偿失', 'débù-chángshī', 'tidak sepadan, lebih besar ruginya daripada untungnya', '为了省几块钱排两个小时的队，得不偿失。', 'Wèile shěng jǐ kuài qián pái liǎng ge xiǎoshí de duì, débù-chángshī.', 'Antre dua jam demi menghemat beberapa yuan itu tidak sepadan.'],
+    ['白手起家', 'báishǒu-qǐjiā', 'memulai usaha dari nol (harfiah: membangun usaha dengan tangan kosong)', '他白手起家，现在有三家餐厅。', 'Tā báishǒu-qǐjiā, xiànzài yǒu sān jiā cāntīng.', 'Ia memulai dari nol, sekarang punya tiga restoran.'],
+    ['名列前茅', 'míngliè-qiánmáo', 'menempati peringkat atas', '她的成绩一直在班里名列前茅。', 'Tā de chéngjì yìzhí zài bān li míngliè-qiánmáo.', 'Nilainya selalu termasuk peringkat atas di kelas.'],
+    ['一鸣惊人', 'yìmíng-jīngrén', 'sekali tampil langsung mengejutkan semua orang (harfiah: sekali berkicau mengejutkan orang)', '他平时不爱说话，没想到在演讲比赛中一鸣惊人。', 'Tā píngshí bú ài shuōhuà, méi xiǎngdào zài yǎnjiǎng bǐsài zhōng yìmíng-jīngrén.', 'Ia biasanya pendiam; tidak disangka ia mengejutkan semua orang di lomba pidato.'],
+    ['后来居上', 'hòulái-jūshàng', 'yang datang belakangan justru mengungguli', '他学得晚，却后来居上，超过了我们。', 'Tā xué de wǎn, què hòulái-jūshàng, chāoguò le wǒmen.', 'Ia mulai belajar belakangan, tetapi justru mengungguli kami.'],
+    ['大器晚成', 'dàqì-wǎnchéng', 'baru sukses pada usia matang (harfiah: bejana besar lama jadinya)', '他五十岁才出名，可以说是大器晚成。', 'Tā wǔshí suì cái chūmíng, kěyǐ shuō shì dàqì-wǎnchéng.', 'Ia baru terkenal pada usia lima puluh; bisa dibilang sukses di usia matang.'],
+    ['走投无路', 'zǒutóu-wúlù', 'menemui jalan buntu, tidak ada jalan keluar', '他走投无路，只好向父母借钱。', 'Tā zǒutóu-wúlù, zhǐhǎo xiàng fùmǔ jiè qián.', 'Karena menemui jalan buntu, ia terpaksa meminjam uang kepada orang tuanya.'],
+    ['自食其力', 'zìshí-qílì', 'hidup dari jerih payah sendiri (harfiah: makan dari tenaga sendiri)', '大学毕业以后，他就自食其力了。', 'Dàxué bìyè yǐhòu, tā jiù zìshí-qílì le.', 'Sejak lulus kuliah, ia sudah menghidupi diri sendiri.'],
+    ['讨价还价', 'tǎojià-huánjià', 'tawar-menawar', '在这个市场买东西可以讨价还价。', 'Zài zhège shìchǎng mǎi dōngxi kěyǐ tǎojià-huánjià.', 'Berbelanja di pasar ini boleh tawar-menawar.'],
+    ['省吃俭用', 'shěngchī-jiǎnyòng', 'hidup hemat (harfiah: menghemat makan dan pemakaian)', '父母省吃俭用，供他上大学。', 'Fùmǔ shěngchī-jiǎnyòng, gōng tā shàng dàxué.', 'Orang tuanya hidup hemat demi membiayai kuliahnya.'],
+    ['挥金如土', 'huījīn-rútǔ', 'menghambur-hamburkan uang (harfiah: menebar emas seperti tanah)', '他中奖以后挥金如土，不到一年钱就花光了。', 'Tā zhòngjiǎng yǐhòu huījīn-rútǔ, bú dào yì nián qián jiù huāguāng le.', 'Setelah menang undian, ia menghambur-hamburkan uang; belum setahun uangnya sudah habis.'],
+    ['安居乐业', 'ānjū-lèyè', 'hidup tenteram dan bekerja dengan senang', '谁都希望过上安居乐业的生活。', 'Shéi dōu xīwàng guòshang ānjū-lèyè de shēnghuó.', 'Siapa pun ingin hidup tenteram dan bekerja dengan senang.'],
+    ['当务之急', 'dāngwù-zhījí', 'hal yang paling mendesak saat ini', '当务之急是先找到住的地方。', 'Dāngwù-zhījí shì xiān zhǎodào zhù de dìfang.', 'Yang paling mendesak sekarang adalah mencari tempat tinggal dahulu.'],
+    ['齐心协力', 'qíxīn-xiélì', 'bahu-membahu (harfiah: sehati dan menyatukan tenaga)', '只要大家齐心协力，就一定能按时完成。', 'Zhǐyào dàjiā qíxīn-xiélì, jiù yídìng néng ànshí wánchéng.', 'Asal semua bahu-membahu, pasti bisa selesai tepat waktu.'],
+    ['井井有条', 'jǐngjǐng-yǒutiáo', 'teratur dan rapi', '她把家里收拾得井井有条。', 'Tā bǎ jiā li shōushi de jǐngjǐng-yǒutiáo.', 'Ia menata rumahnya dengan sangat rapi.'],
+    ['东山再起', 'Dōngshān-zàiqǐ', 'bangkit kembali setelah gagal (harfiah: bangkit lagi dari Gunung Timur, tempat Xie An mengasingkan diri)', '公司倒闭以后，他没有放弃，几年后东山再起。', 'Gōngsī dǎobì yǐhòu, tā méiyǒu fàngqì, jǐ nián hòu Dōngshān-zàiqǐ.', 'Setelah perusahaannya bangkrut, ia tidak menyerah dan beberapa tahun kemudian bangkit kembali.'],
+  ]],
+  ['cy-10', 'Kisah klasik 2', '典', [
+    ['朝三暮四', 'zhāosān-mùsì', 'plinplan, suka berubah-ubah (harfiah: pagi tiga, sore empat)', '选了专业就要认真学，不要朝三暮四。', 'Xuǎn le zhuānyè jiù yào rènzhēn xué, búyào zhāosān-mùsì.', 'Kalau sudah memilih jurusan, belajarlah sungguh-sungguh; jangan plinplan.'],
+    ['三顾茅庐', 'sāngù-máolú', 'berulang kali mengundang dengan tulus (harfiah: tiga kali mendatangi gubuk jerami, seperti Liu Bei mengundang Zhuge Liang)', '为了请到这位专家，经理三顾茅庐。', 'Wèile qǐngdào zhè wèi zhuānjiā, jīnglǐ sāngù-máolú.', 'Demi mendapatkan ahli ini, manajer berkali-kali datang mengundangnya.'],
+    ['望梅止渴', 'wàngméi-zhǐkě', 'menghibur diri dengan angan-angan (harfiah: memandang buah prem untuk menghilangkan haus)', '他买不起新车，只能看看广告，望梅止渴。', 'Tā mǎi bu qǐ xīn chē, zhǐ néng kànkan guǎnggào, wàngméi-zhǐkě.', 'Ia tidak mampu membeli mobil baru, jadi hanya bisa menghibur diri dengan melihat iklannya.'],
+    ['指鹿为马', 'zhǐlù-wéimǎ', 'sengaja memutarbalikkan fakta (harfiah: menunjuk rusa dan menyebutnya kuda)', '事实很清楚，你不能指鹿为马。', 'Shìshí hěn qīngchu, nǐ bù néng zhǐlù-wéimǎ.', 'Faktanya sudah jelas; Anda tidak boleh memutarbalikkannya.'],
+    ['愚公移山', 'Yúgōng-yíshān', 'kegigihan mengalahkan segala kesulitan (harfiah: Kakek Yu memindahkan gunung)', '村民们用愚公移山的精神修通了这条路。', 'Cūnmínmen yòng Yúgōng-yíshān de jīngshén xiūtōng le zhè tiáo lù.', 'Dengan kegigihan bak memindahkan gunung, warga desa berhasil membuka jalan ini.'],
+    ['四面楚歌', 'sìmiàn-Chǔgē', 'terpojok dari segala sisi (harfiah: lagu negeri Chu terdengar dari empat penjuru)', '大客户走了，银行又来催债，公司现在四面楚歌。', 'Dà kèhù zǒu le, yínháng yòu lái cuī zhài, gōngsī xiànzài sìmiàn-Chǔgē.', 'Pelanggan besar pergi, bank pun menagih utang; perusahaan itu kini terpojok dari segala sisi.'],
+    ['东施效颦', 'Dōngshī-xiàopín', 'meniru mentah-mentah sampai terlihat konyol (harfiah: Dongshi meniru kerutan dahi si cantik Xishi)', '她穿好看，你穿不一定合适，别东施效颦。', 'Tā chuān hǎokàn, nǐ chuān bù yídìng héshì, bié Dōngshī-xiàopín.', 'Itu bagus dipakai olehnya, belum tentu cocok untukmu; jangan meniru mentah-mentah.'],
+    ['邯郸学步', 'Hándān-xuébù', 'meniru orang sampai kehilangan kemampuan sendiri (harfiah: belajar cara berjalan orang Handan)', '学习别人的经验很好，但是不要邯郸学步，丢了自己的特色。', 'Xuéxí biéren de jīngyàn hěn hǎo, dànshì búyào Hándān-xuébù, diū le zìjǐ de tèsè.', 'Belajar dari pengalaman orang lain itu baik, tetapi jangan meniru sampai kehilangan ciri khas sendiri.'],
+    ['惊弓之鸟', 'jīnggōng-zhīniǎo', 'orang yang jadi mudah takut karena pernah mengalami bahaya (harfiah: burung yang takut pada busur)', '被骗过一次以后，他像惊弓之鸟一样，谁的电话都不敢接。', 'Bèi piànguo yí cì yǐhòu, tā xiàng jīnggōng-zhīniǎo yíyàng, shéi de diànhuà dōu bù gǎn jiē.', 'Sejak pernah ditipu, ia jadi mudah takut; telepon dari siapa pun tidak berani diangkat.'],
+    ['黔驴技穷', 'qiánlǘ-jìqióng', 'kehabisan akal, bernada mengejek (harfiah: keledai dari Guizhou kehabisan kebisaan)', '骗子换了好几种说法，最后黔驴技穷，只好挂了电话。', 'Piànzi huàn le hǎo jǐ zhǒng shuōfǎ, zuìhòu qiánlǘ-jìqióng, zhǐhǎo guà le diànhuà.', 'Penipu itu berkali-kali mengganti alasan, akhirnya kehabisan akal dan menutup telepon.'],
+    ['螳臂当车', 'tángbì-dāngchē', 'melawan kekuatan besar tanpa mengukur diri (harfiah: lengan belalang sembah menahan kereta)', '一个人想跟整个公司对抗，简直是螳臂当车。', 'Yí ge rén xiǎng gēn zhěnggè gōngsī duìkàng, jiǎnzhí shì tángbì-dāngchē.', 'Seorang diri ingin melawan seluruh perusahaan benar-benar tidak mengukur diri.'],
+    ['入木三分', 'rùmù-sānfēn', 'sangat tajam dan mendalam (harfiah: tinta meresap tiga bagian ke dalam kayu)', '这位演员把老人的孤独演得入木三分。', 'Zhè wèi yǎnyuán bǎ lǎorén de gūdú yǎn de rùmù-sānfēn.', 'Aktor ini memerankan kesepian seorang lansia dengan sangat mendalam.'],
+    ['一鼓作气', 'yìgǔ-zuòqì', 'menuntaskan sekaligus selagi bersemangat (harfiah: tabuhan genderang pertama membangkitkan semangat)', '我们一鼓作气爬到了山顶。', 'Wǒmen yìgǔ-zuòqì pádào le shāndǐng.', 'Kami mendaki sampai puncak tanpa berhenti selagi bersemangat.'],
+    ['毛遂自荐', 'Máosuì-zìjiàn', 'menawarkan diri (harfiah: Mao Sui merekomendasikan dirinya sendiri)', '没有人愿意当队长，他就毛遂自荐了。', 'Méiyǒu rén yuànyì dāng duìzhǎng, tā jiù Máosuì-zìjiàn le.', 'Tidak ada yang mau menjadi kapten, jadi ia menawarkan diri.'],
+    ['班门弄斧', 'Bānmén-nòngfǔ', 'mengajari ikan berenang, pamer di depan ahlinya (harfiah: memainkan kapak di depan rumah Lu Ban, tukang kayu ulung)', '在书法老师面前写字，我真是班门弄斧。', 'Zài shūfǎ lǎoshī miànqián xiě zì, wǒ zhēn shì Bānmén-nòngfǔ.', 'Menulis di depan guru kaligrafi, saya seperti mengajari ikan berenang.'],
+    ['闻鸡起舞', 'wénjī-qǐwǔ', 'bangun subuh dan giat berlatih (harfiah: bangun berlatih pedang begitu mendengar ayam berkokok)', '队员们每天闻鸡起舞，刻苦训练。', 'Duìyuánmen měitiān wénjī-qǐwǔ, kèkǔ xùnliàn.', 'Para anggota tim bangun subuh setiap hari dan berlatih keras.'],
+    ['草木皆兵', 'cǎomù-jiēbīng', 'terlalu takut sampai mencurigai segalanya (harfiah: rumput dan pohon pun dikira tentara)', '家里进过小偷以后，她草木皆兵，有一点儿声音就吓得睡不着。', 'Jiā li jìnguo xiǎotōu yǐhòu, tā cǎomù-jiēbīng, yǒu yìdiǎnr shēngyīn jiù xià de shuì bu zháo.', 'Sejak rumahnya pernah kemasukan pencuri, ia curiga pada segalanya; sedikit suara saja membuatnya tidak bisa tidur.'],
+    ['南辕北辙', 'nányuán-běizhé', 'tindakannya bertolak belakang dengan tujuannya (harfiah: ingin ke selatan tetapi kereta melaju ke utara)', '想减肥却天天吃夜宵，这不是南辕北辙吗？', 'Xiǎng jiǎnféi què tiāntiān chī yèxiāo, zhè bú shì nányuán-běizhé ma?', 'Ingin kurus tetapi setiap malam makan larut, bukankah itu bertolak belakang?'],
+    ['杯弓蛇影', 'bēigōng-shéyǐng', 'takut karena khayalan sendiri (harfiah: bayangan busur di cawan dikira ular)', '那只是风的声音，别杯弓蛇影，自己吓自己。', 'Nà zhǐ shì fēng de shēngyīn, bié bēigōng-shéyǐng, zìjǐ xià zìjǐ.', 'Itu hanya suara angin; jangan menakut-nakuti diri sendiri dengan khayalan.'],
+    ['盲人摸象', 'mángrén-mōxiàng', 'menilai keseluruhan dari sebagian kecil (harfiah: orang buta meraba gajah)', '只看一篇报道就下结论，就像盲人摸象。', 'Zhǐ kàn yì piān bàodào jiù xià jiélùn, jiù xiàng mángrén-mōxiàng.', 'Menarik kesimpulan dari satu berita saja ibarat orang buta meraba gajah.'],
+  ]],
 ];
 
 mkdirSync(join(root, 'web', 'decks', 'chengyu'), { recursive: true });
@@ -138,8 +248,8 @@ for (const [id, name, mark, words] of SETS) {
     seen.add(h);
     return { id: String(k + 1), h, p, m, ex: `${zh} ${zhp} — ${tr}` };
   });
-  writeFileSync(join(root, 'web', 'decks', 'chengyu', `${id}.json`), `${JSON.stringify({ id, title, desc: DESC, rev: REV, cards }, null, 1)}\n`);
-  added.push({ id, file: `chengyu/${id}.json`, title, desc: DESC, count: cards.length, rev: REV, auto: false, group: 'Chengyu', mark });
+  writeFileSync(join(root, 'web', 'decks', 'chengyu', `${id}.json`), `${JSON.stringify({ id, title, desc: DESC, rev: REV[id], cards }, null, 1)}\n`);
+  added.push({ id, file: `chengyu/${id}.json`, title, desc: DESC, count: cards.length, rev: REV[id], auto: false, group: 'Chengyu', mark });
 }
 index.decks = [...keep, ...added];
 writeFileSync(indexPath, `${JSON.stringify(index, null, 1)}\n`);

@@ -9,7 +9,8 @@ import { validateDeckFile, deckFromFile, mergeDeck, plan } from './lib/sync.js';
 import { toneTargets, gradeTones, listenChoices, writableChars } from './lib/drill.js';
 import { segment } from './lib/segment.js';
 import { EXTRA } from './lib/extra-words.js';
-import { searchWords, searchNear, finder, plainPy, parseLead, prepareSearch, isPrepared, wordsWithChar, wordsContaining, sentencesWith, levelOf } from './lib/search.js';
+import { searchWords, searchNear, searchBase, entryOf, isJust, rarity, finder, plainPy, parseLead, prepareSearch, isPrepared, wordsWithChar, wordsContaining, sentencesWith, levelOf } from './lib/search.js';
+import { english } from './lib/english.js';
 import { readCedict } from './lib/cedict.js';
 import { stamp, accept, adopt, bury, mergeState, toSyncFile, allLogs } from './lib/merge.js';
 import { sentencesOf, tilesFor, orderOk, answersOf, spokenMatch, heardHan, heardWords, isWord, dictationScore, pinyinSentenceOk } from './lib/sentence.js';
@@ -2666,7 +2667,7 @@ app.addEventListener('click', (e) => {
   keepMenu(b.dataset.keep, b.dataset.kp, b.dataset.km);
 });
 
-/* The full dictionary (CC-CIDICT, about 122,000 words, Indonesian meanings) for Cari and the word
+/* The full dictionary (CC-CIDICT, about 125,000 words, Indonesian meanings) for Cari and the word
    page: web/kamus.txt, loaded the first time it is needed (about 4 MB compressed). */
 let CED = null; let CEDIX = null; let cedLoading = null; let cedFail = false;
 // The main Mandarin words for common Indonesian ones, and everyday spellings (nggak: tidak): a small file, so
@@ -2684,6 +2685,15 @@ function loadCedict() {
     .then(({ list, index }) => { CED = list; CEDIX = index; cedFail = false; })
     .catch(() => { cedLoading = null; cedFail = true; });
   return cedLoading;
+}
+// English words and the entries they stand for (web/inggris.txt, about 1.3 MB compressed): what is typed in English is
+// found too, shown with its Indonesian meaning. Loaded after the dictionary.
+let ENG = ''; let engLoading = null;
+function loadEnglish() {
+  engLoading ||= fetch('inggris.txt').then((r) => (r.ok ? r.text() : Promise.reject(new Error(r.status))))
+    .then((t) => { ENG = t; })
+    .catch(() => { engLoading = null; });
+  return engLoading;
 }
 /** What stands where words of the dictionary would be until it is there: `wait`, or that it could not be loaded (the web version, offline). */
 const cedNote = (wait) => (cedFail ? 'Kamus lengkap belum bisa dimuat. Periksa koneksi internet.' : wait);
@@ -3149,7 +3159,7 @@ function searchView() {
   const startQuery = pendingQuery ?? (searchKeep ? S.lastQuery || '' : '');
   pendingQuery = null;
   app.innerHTML = `${top('Cari Kata', { back: '#' })}<div class="page">
-    <div class="field"><label for="q">Hanzi, pinyin, atau arti</label><div class="qrow"><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="学习 · xuexi · belajar" value="${esc(startQuery)}"><button type="button" class="btn" id="hw-toggle" aria-expanded="${hwOpen}" aria-controls="hw">${icon('pen')}<span>Tulis</span></button></div></div>
+    <div class="field"><label for="q">Hanzi, pinyin, Indonesia, atau Inggris</label><div class="qrow"><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="学习 · xuexi · belajar" value="${esc(startQuery)}"><button type="button" class="btn" id="hw-toggle" aria-expanded="${hwOpen}" aria-controls="hw">${icon('pen')}<span>Tulis</span></button></div></div>
     <div id="res"></div></div>
     <div id="hw" class="hw dock" hidden></div>`;
   const input = $('#q');
@@ -3175,16 +3185,35 @@ function searchView() {
     const note = ced ? '' : `<div class="row cednote"><p class="muted">${cedNote('Kamus lengkap sedang dimuat; hasil di luar HSK akan muncul sebentar lagi.')}</p>${cedFail ? '<button type="button" class="btn sm" id="ced-again">Coba lagi</button>' : ''}</div>`;
     const list = (title, rows) => `<h2 class="sub">${title}</h2><ul class="terms">${rows.join('')}</ul>`;
     const rows = (l, x) => { const find = finder(x, LEAD); const pin = plainPy(x); return l.map((w) => wordRow(w, plainPy(w.p).startsWith(pin) ? null : find)); }; // found by its pinyin: nothing to point at
-    const found = hits.length ? list(hits.length >= 60 ? '60 hasil teratas' : `${hits.length} hasil`, rows(hits, sq)) : '';
+    // Typed in English: its words on top, or, when it is an Indonesian word or pinyin as well (air, main, he), as a row of links.
+    const own = (x, l) => LEAD?.main.has(x.toLowerCase()) || l.some((w) => isJust(w, x));
+    const eng = (x, exact) => { const { word, ids, guess } = ced && ENG && !han ? english(ENG, x, { exact, rank: (id) => rarity(entryOf(id, WORDS, ced)) }) : { ids: [] }; return { word, guess, hits: ids.map((id) => entryOf(id, WORDS, ced)).filter(Boolean) }; };
+    const mine = own(sq, hits.slice(0, 5));
+    const { word: enWord, hits: en, guess } = sq.length > 1 ? eng(sq, mine || hits.length > 20) : { hits: [] };
+    const both = en.length > 0 && mine;
+    const seen = (w) => hits.slice(0, 5).some((x) => x.h === w.h);
+    const enNew = both && !seen(en[0]) ? en.filter((w) => !seen(w)).slice(0, 3) : [];
+    const enRow = enNew.length ? `<div class="row near en"><span class="muted">Inggris</span>${enNew.map((w) => `<a class="btn sm hz" href="${wordHref(w.h)}">${esc(zh(w.h))}</a>`).join('')}</div>` : '';
+    const enAll = en.length && !both ? list(`Bahasa Inggris “${esc(enWord)}”`, en.map((w) => wordRow(w))) : '';
+    const enList = guess ? '' : enAll; // "librar", "libary": what it may be stands below what was found
+    const rest = enList ? hits.filter((w) => !en.some((x) => x.h === w.h && x.p === w.p)) : hits;
+    const found = rest.length ? list(rest.length >= 60 ? '60 hasil teratas' : `${rest.length} hasil${enList ? ' lain' : ''}`, rows(rest, sq)) : '';
+    const base = ced && !han && !enList && hits.length < 60 ? searchBase(WORDS, sq, hits, 60 - hits.length, ced, LEAD) : null; // bantuanmu: the sentence with it, then "bantuan"
+    const more = base ? list(`Hasil untuk “${esc(base.query)}”`, rows(base.hits, base.query)) : '';
     const split = parts.length > 1 ? list('Kata dalam teks ini', parts.map(pieceRow)) : '';
     // Nothing found: a slip of typing put right, or the words one by one.
     const near = () => {
       const n = ced && !han ? searchNear(WORDS, sq, 60, ced, LEAD) : {};
       if (n.hits?.length) return `${n.others.length ? `<div class="row near"><span class="muted">Atau</span>${n.others.map((x) => `<button type="button" class="btn sm" data-near="${esc(x)}">${esc(x)}</button>`).join('')}</div>` : ''}${list(`Hasil untuk “${esc(n.query)}”`, rows(n.hits, n.query))}`;
+      if (enAll) return enAll;
+      // Several English words that are no entry together: one by one.
+      const parts1 = sq.split(/[\s,.!?]+/).filter((x) => x && !/^(a|an|the|to|of|is|are|am)$/i.test(x));
+      const each = parts1.length > 1 && parts1.length < 9 ? parts1.map((x) => eng(x, true).hits[0]) : [];
+      if (each.length && each.every(Boolean) && !parts1.every((x) => own(x, searchWords(WORDS, x, 3, ced, LEAD)))) return list('Kata per kata', each.filter((w, k) => each.indexOf(w) === k).map((w) => wordRow(w)));
       if (n.each) return list('Kata per kata', n.each.map((w) => wordRow(w)));
-      return `<div class="empty"><p>Tidak ada kata yang cocok dengan “${esc(q)}”.</p></div>`;
+      return sq.length < 2 && !han ? '' : `<div class="empty"><p>Tidak ada kata yang cocok dengan “${esc(q)}”.</p></div>`; // the "u" of "uang"
     };
-    const html = (CEDIX?.get(sq)?.some((e) => e.phrase) ? found + split : split + found) + (found || split ? '' : near()) + note;
+    const html = (CEDIX?.get(sq)?.some((e) => e.phrase) ? found + split : split + enRow + enList + found) + more + (found || split || enList ? (guess ? enAll : '') : near()) + note;
     // The same list again (a dictionary that finished loading added nothing) is left as it is, so
     // the page does not jump while it is scrolled.
     if (html === shown) return;
@@ -3220,7 +3249,7 @@ function searchView() {
   loadCedict().then(run);
   loadTrad().then(() => { if ((tradOn() || /\p{Script=Han}/u.test(input.value))) run(); });
   run();
-  warmSearch().then(run);
+  warmSearch().then(run).then(loadEnglish).then(run);
   // Each guess from the pad shows its results at once (after the pad has painted), not after the typing pause.
   const pad = hwField(input, { change: () => { clearTimeout(t); t = setTimeout(run, 0); }, backLabel: 'Hapus huruf terakhir di kotak cari' });
   if (!pad.open() && (!NATIVE || !input.value)) input.focus();

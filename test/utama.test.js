@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { searchWords, searchNear, slips, spellings, parseLead, prepareSearch, plainPy } from '../web/lib/search.js';
+import { searchWords, searchNear, searchBase, cores, slips, spellings, parseLead, prepareSearch, plainPy } from '../web/lib/search.js';
 import { parseCedict } from '../web/lib/cedict.js';
 
 const read = (p) => readFileSync(new URL(`../web/${p}`, import.meta.url), 'utf8');
@@ -108,7 +108,30 @@ test('searchNear: nothing found becomes the corrected query, or the words one by
   assert.equal(near('makn siang').query, 'makan siang');
   assert.deepEqual(near('saya mau makan nasi').each.map((w) => w.h), ['我', '要', '吃', '米饭']);
   assert.deepEqual(near('mobil mobil baru').each.map((w) => w.h), ['汽车', '新'], 'a word typed twice is listed once');
+  assert.deepEqual(near('di mana rumahmu').each.map((w) => w.h), ['哪里', '家'], 'not a sentence that has "di mana rumah" somewhere in a long explanation');
   assert.deepEqual(near('qwertyuiop'), {});
   assert.deepEqual(near(''), {});
   assert.deepEqual(near('!!!'), {});
+});
+
+test('cores: an Indonesian word without its owner or doer', () => {
+  for (const [typed, core] of [['rumahmu', 'rumah'], ['mencintaiku', 'mencintai'], ['kuambil', 'ambil'], ['disampingku', 'samping'], ['bukunya', 'buku'], ['siapakah', 'siapa'], ['kepadamulah', 'kepada']]) assert.ok(cores(typed).includes(core), typed);
+  assert.deepEqual(cores('ibu'), [], 'nothing to take off');
+});
+
+test('searchNear: a word with -ku, -mu or ku- leads to the word itself', () => {
+  for (const [typed, h] of [['mencintaimu', '爱'], ['hatiku', '心'], ['rumahmu', '家'], ['kucingku', '猫'], ['kuambil', '拿'], ['airnya', '水']]) {
+    assert.deepEqual(searchWords(words, typed, 5, all, lead), [], `${typed} is found by itself: take another example`);
+    assert.equal(searchNear(words, typed, 5, all, lead).hits?.[0]?.h, h, typed);
+  }
+});
+
+test('searchBase: after a sentence that has the word with its owner comes the word itself', () => {
+  const base = (q) => searchBase(words, q, searchWords(words, q, 20, all, lead), 20, all, lead);
+  const more = base('bantuanmu');
+  assert.equal(more.query, 'bantuan');
+  assert.equal(more.hits[0].h, '帮助');
+  const first = searchWords(words, 'bantuanmu', 20, all, lead).map((w) => w.h);
+  assert.ok(first.includes('谢谢你的帮助') && !more.hits.some((w) => first.includes(w.h)), 'nothing is listed twice');
+  for (const q of ['buku', 'tamu', 'ketemu', 'bertemu', 'kamu', 'suku', '爱', 'qwertyuiopku', '']) assert.equal(base(q), null, q);
 });

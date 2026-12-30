@@ -1,0 +1,148 @@
+{
+ "id": "cy-06",
+ "title": "Chengyu · Perasaan",
+ "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "喜出望外",
+   "p": "xǐchū-wàngwài",
+   "m": "gembira di luar dugaan (harfiah: kegembiraan melampaui harapan)",
+   "ex": "听到被录取的消息，她喜出望外。 Tīngdào bèi lùqǔ de xiāoxi, tā xǐchū-wàngwài. — Mendengar kabar bahwa ia diterima, ia gembira bukan main."
+  },
+  {
+   "id": "2",
+   "h": "兴高采烈",
+   "p": "xìnggāo-cǎiliè",
+   "m": "riang gembira (harfiah: semangat tinggi, wajah berseri)",
+   "ex": "孩子们兴高采烈地去动物园了。 Háizimen xìnggāo-cǎiliè de qù dòngwùyuán le. — Anak-anak pergi ke kebun binatang dengan riang gembira."
+  },
+  {
+   "id": "3",
+   "h": "垂头丧气",
+   "p": "chuítóu-sàngqì",
+   "m": "lesu dan patah semangat (harfiah: menundukkan kepala, kehilangan semangat)",
+   "ex": "比赛输了，队员们垂头丧气地离开了球场。 Bǐsài shū le, duìyuánmen chuítóu-sàngqì de líkāi le qiúchǎng. — Kalah bertanding, para pemain meninggalkan lapangan dengan lesu."
+  },
+  {
+   "id": "4",
+   "h": "火冒三丈",
+   "p": "huǒmào-sānzhàng",
+   "m": "naik pitam (harfiah: api menyembur setinggi tiga zhang, sekitar 10 meter)",
+   "ex": "看到车被撞坏了，他火冒三丈。 Kàndào chē bèi zhuànghuài le, tā huǒmào-sānzhàng. — Melihat mobilnya rusak ditabrak, ia naik pitam."
+  },
+  {
+   "id": "5",
+   "h": "提心吊胆",
+   "p": "tíxīn-diàodǎn",
+   "m": "waswas, cemas sekali (harfiah: jantung terangkat, empedu tergantung)",
+   "ex": "儿子晚上一个人开车回来，妈妈一直提心吊胆。 Érzi wǎnshang yí ge rén kāi chē huílai, māma yìzhí tíxīn-diàodǎn. — Anaknya menyetir pulang sendirian malam-malam; ibunya terus waswas."
+  },
+  {
+   "id": "6",
+   "h": "目瞪口呆",
+   "p": "mùdèng-kǒudāi",
+   "m": "tercengang, melongo (harfiah: mata membelalak, mulut ternganga)",
+   "ex": "魔术师把鸽子变没了，大家看得目瞪口呆。 Móshùshī bǎ gēzi biàn méi le, dàjiā kàn de mùdèng-kǒudāi. — Pesulap itu melenyapkan merpatinya; semua orang melongo."
+  },
+  {
+   "id": "7",
+   "h": "依依不舍",
+   "p": "yīyī-bùshě",
+   "m": "berat hati untuk berpisah",
+   "ex": "毕业那天，同学们依依不舍地跟老师道别。 Bìyè nà tiān, tóngxuémen yīyī-bùshě de gēn lǎoshī dàobié. — Pada hari kelulusan, para siswa berpamitan kepada guru dengan berat hati."
+  },
+  {
+   "id": "8",
+   "h": "念念不忘",
+   "p": "niànniàn-búwàng",
+   "m": "selalu teringat, tidak pernah lupa",
+   "ex": "他对小时候奶奶做的菜念念不忘。 Tā duì xiǎoshíhou nǎinai zuò de cài niànniàn-búwàng. — Ia selalu teringat masakan neneknya semasa kecil."
+  },
+  {
+   "id": "9",
+   "h": "哭笑不得",
+   "p": "kūxiào-bùdé",
+   "m": "serbasalah, geli tetapi juga kesal (harfiah: tidak bisa menangis, tidak bisa tertawa)",
+   "ex": "小狗把他的作业本咬破了，他哭笑不得。 Xiǎogǒu bǎ tā de zuòyèběn yǎopò le, tā kūxiào-bùdé. — Anjing kecilnya menggigit buku PR-nya sampai robek; ia tidak tahu harus tertawa atau menangis."
+  },
+  {
+   "id": "10",
+   "h": "心满意足",
+   "p": "xīnmǎn-yìzú",
+   "m": "puas sekali (harfiah: hati penuh, keinginan tercukupi)",
+   "ex": "吃完最后一块蛋糕，她心满意足地笑了。 Chīwán zuìhòu yí kuài dàngāo, tā xīnmǎn-yìzú de xiào le. — Setelah menghabiskan potongan kue terakhir, ia tersenyum puas."
+  },
+  {
+   "id": "11",
+   "h": "无可奈何",
+   "p": "wúkě-nàihé",
+   "m": "apa boleh buat, tidak berdaya",
+   "ex": "飞机晚点了，大家无可奈何，只好等着。 Fēijī wǎndiǎn le, dàjiā wúkě-nàihé, zhǐhǎo děngzhe. — Pesawatnya terlambat; apa boleh buat, semua orang hanya bisa menunggu."
+  },
+  {
+   "id": "12",
+   "h": "闷闷不乐",
+   "p": "mènmèn-búlè",
+   "m": "murung",
+   "ex": "他今天闷闷不乐，好像有心事。 Tā jīntiān mènmèn-búlè, hǎoxiàng yǒu xīnshì. — Hari ini ia murung, sepertinya ada yang dipikirkan."
+  },
+  {
+   "id": "13",
+   "h": "泪流满面",
+   "p": "lèiliú-mǎnmiàn",
+   "m": "berurai air mata (harfiah: air mata mengalir memenuhi wajah)",
+   "ex": "电影太感人了，她看得泪流满面。 Diànyǐng tài gǎnrén le, tā kàn de lèiliú-mǎnmiàn. — Filmnya sangat mengharukan; ia menontonnya sampai berurai air mata."
+  },
+  {
+   "id": "14",
+   "h": "欣喜若狂",
+   "p": "xīnxǐ-ruòkuáng",
+   "m": "kegirangan (harfiah: gembira seperti orang gila)",
+   "ex": "球队进了决赛，球迷们欣喜若狂。 Qiúduì jìn le juésài, qiúmímen xīnxǐ-ruòkuáng. — Tim itu masuk final; para penggemarnya kegirangan."
+  },
+  {
+   "id": "15",
+   "h": "一见钟情",
+   "p": "yíjiàn-zhōngqíng",
+   "m": "jatuh cinta pada pandangan pertama",
+   "ex": "他们俩在朋友的婚礼上一见钟情。 Tāmen liǎ zài péngyou de hūnlǐ shang yíjiàn-zhōngqíng. — Mereka berdua jatuh cinta pada pandangan pertama di pernikahan seorang teman."
+  },
+  {
+   "id": "16",
+   "h": "忍无可忍",
+   "p": "rěnwú-kěrěn",
+   "m": "habis kesabaran (harfiah: bersabar sampai tidak bisa bersabar lagi)",
+   "ex": "楼上天天吵到半夜，我忍无可忍，去敲了他们的门。 Lóushàng tiāntiān chǎo dào bànyè, wǒ rěnwú-kěrěn, qù qiāo le tāmen de mén. — Tetangga di atas berisik setiap hari sampai tengah malam; habis kesabaran, saya mengetuk pintu mereka."
+  },
+  {
+   "id": "17",
+   "h": "归心似箭",
+   "p": "guīxīn-sìjiàn",
+   "m": "ingin sekali segera pulang (harfiah: hati yang ingin pulang bagai anak panah)",
+   "ex": "快过年了，在外地打工的人都归心似箭。 Kuài guònián le, zài wàidì dǎgōng de rén dōu guīxīn-sìjiàn. — Menjelang Tahun Baru Imlek, para pekerja di perantauan ingin sekali segera pulang."
+  },
+  {
+   "id": "18",
+   "h": "爱不释手",
+   "p": "àibú-shìshǒu",
+   "m": "begitu suka sampai tidak mau melepaskannya (harfiah: suka hingga tangan tidak melepasnya)",
+   "ex": "女儿对新买的熊猫玩具爱不释手。 Nǚ’ér duì xīn mǎi de xióngmāo wánjù àibú-shìshǒu. — Anak perempuan saya begitu suka mainan panda barunya sampai tidak mau melepaskannya."
+  },
+  {
+   "id": "19",
+   "h": "大失所望",
+   "p": "dàshī-suǒwàng",
+   "m": "kecewa berat",
+   "ex": "那家餐厅很有名，可是味道让人大失所望。 Nà jiā cāntīng hěn yǒumíng, kěshì wèidao ràng rén dàshī-suǒwàng. — Restoran itu terkenal, tetapi rasanya sangat mengecewakan."
+  },
+  {
+   "id": "20",
+   "h": "受宠若惊",
+   "p": "shòuchǒng-ruòjīng",
+   "m": "tersanjung sampai kaget (harfiah: mendapat perlakuan istimewa hingga seperti terkejut)",
+   "ex": "老板亲自给我倒茶，我有点儿受宠若惊。 Lǎobǎn qīnzì gěi wǒ dào chá, wǒ yǒudiǎnr shòuchǒng-ruòjīng. — Bos sendiri yang menuangkan teh untuk saya; saya agak kaget dan tersanjung."
+  }
+ ]
+}

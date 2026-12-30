@@ -123,11 +123,11 @@ test('starter decks have pinyin whose syllables match the characters', () => {
   }
 });
 
-test('Chengyu sets: 100 different four-hanzi idioms, pinyin lined up, each in its sentence', () => {
+test('Chengyu sets: 200 different four-hanzi idioms, pinyin lined up, each in its sentence', () => {
   const dir = new URL('../web/decks/chengyu/', import.meta.url);
   const all = readdirSync(dir).flatMap((f) => JSON.parse(readFileSync(new URL(f, dir), 'utf8')).cards);
-  assert.equal(all.length, 100);
-  assert.equal(new Set(all.map((c) => c.h)).size, 100);
+  assert.equal(all.length, 200);
+  assert.equal(new Set(all.map((c) => c.h)).size, 200);
   for (const c of all) {
     const pieces = tonePieces(c.h, 'hanzi', c.p);
     assert.equal(pieces.length, 4, `${c.h} ${c.p}`);

@@ -549,6 +549,7 @@
 那些		nàxiē	itu (jamak)
 非		fēi	bukan; tidak / salah; keliru / non-; tidak- / menegur; menyalahkan / (percakapan) bersikeras; harus / singkatan dari 非洲 Fēizhōu, Afrika
 除		chú	menyingkirkan / menghapus / mengecualikan / memberantas / membagi / kecuali / tidak termasuk
+最大		zuìdà	terbesar; paling besar; maksimum	xt
 边	邊	biān	sisi / tepi / pinggir / batas / perbatasan / kata penggolong: 个 gè / secara bersamaan
 边	邊	bian	akhiran kata benda lokalitas
 位		wèi	posisi / lokasi / tempat / tempat duduk / kata penggolong untuk orang (bentuk kehormatan) / kata penggolong untuk bit biner (mis. 十六位 16-bit atau 2 bytes) / (fisika) potensial
@@ -710,6 +711,7 @@
 电	電	diàn	kilat / listrik / listrik (bentuk terikat) / mendapat (atau memberi) sengatan listrik / panggilan telepon atau telegram dll / mengirim melalui telepon atau telegram dll
 重点	重點	chóngdiǎn	menghitung ulang (mis. hasil pemilihan) / mengevaluasi ulang
 重点	重點	zhòngdiǎn	poin penting; poin utama; fokus / kunci (proyek dll.) / fokus pada; menekankan
+很多		hěnduō	banyak	xt
 原因		yuányīn	penyebab / asal / akar penyebab / alasan / kata penggolong: 个 gè
 及其		jíqí	(konjungsi yang menghubungkan dua kata benda) dan ... nya; dan ... mereka; dan ... nya (laki-laki); dan ... nya (perempuan)
 公民		gōngmín	warga negara
@@ -927,6 +929,7 @@
 背		bèi	punggung badan atau objek / memunggungi / menyembunyikan sesuatu dari / belajar dengan menghafal / membaca dari ingatan / (slang) tidak beruntung / tuli
 父亲	父親	fùqīn	ayah / juga dibaca fùqin / kata penggolong: 个 gè
 此外		cǐwài	selain itu; sebagai tambahan; apalagi; lebih jauh lagi
+这次	這次	zhècì	kali ini	xt
 经验	經驗	jīngyàn	pengalaman / mengalami; melalui
 采取	採取	cǎiqǔ	mengadopsi atau melaksanakan (langkah-langkah, kebijakan, jalan keluar) / mengambil
 喜欢	喜歡	xǐhuan	menyukai; gemar
@@ -1867,6 +1870,7 @@
 正在		zhèngzài	berada dalam proses (melakukan sesuatu); sedang ...-ing
 胖子		pàngzi	orang gemuk / si gendut
 态度	態度	tàidu	cara; sikap; pendekatan; kata penggolong: 个 gè
+很快		hěnkuài	cepat; segera	xt
 贼	賊	zéi	pencuri; perampok / (bentuk terikat) pengkhianat; subversif / (bentuk terikat) jahat; busuk / licik; curang / (sastra) menyakiti; melukai / (pengucapan) sangat; gila; sialan (umum di Tiongkok Timur Laut dan Taiwan)
 不好		bùhǎo	tidak baik
 交流		jiāoliú	bertukar / pertukaran / komunikasi / interaksi / memiliki kontak sosial (dengan seseorang)
@@ -2247,6 +2251,7 @@
 答应	答應	dāying	menjawab; menanggapi / menyetujui; menerima; berjanji
 演出		yǎnchū	berakting (dalam drama) / mempertunjukkan / menggelar (pertunjukan) / pertunjukan / konser / kata penggolong: 场 chǎng, 次 cì
 相比		xiāngbǐ	membandingkan
+最早		zuìzǎo	paling awal; paling pagi	xt
 僭		jiàn	(bentuk terikat) melampaui kewenangan seseorang
 斯		sī	(fonetik) / ini / Slowakia / Slovak / singkatan dari 斯洛伐克 Sīluòfákè
 吹		chuī	meniup / memainkan alat musik tiup / meledakkan / mengembuskan / membual / bermegah / berakhir dengan kegagalan / gagal
@@ -2504,6 +2509,7 @@
 害		hài	membahayakan / menyebabkan masalah / bahaya / kejahatan / bencana
 陪		péi	menemani / menemani seseorang / membantu
 啥		shá	setara dialek dari 什么 shénme / juga diucapkan shà
+十年		shí nián	sepuluh tahun; satu dasawarsa	xf
 县级	縣級	xiànjí	tingkat kabupaten
 致		zhì	(bentuk terikat) halus; lembut; indah / mengirim; mentransmisikan; menyampaikan / (bentuk terikat) menyebabkan; mengarah ke; akibatnya
 基		jī	(bentuk terikat) dasar; fondasi / (bentuk terikat) radikal (kimia) / (bentuk terikat) gay (kata pinjaman dari Bahasa Inggris ke Kanton, Jyutping: gei1, diikuti oleh pinjaman ortografis dari Kanton)
@@ -2745,6 +2751,7 @@
 签订	簽訂	qiāndìng	setuju dan menandatangani (perjanjian dll)
 不由得		bùyóude	tidak bisa menahan / tidak bisa tidak
 此刻		cǐkè	saat ini / sekarang
+很少		hěnshǎo	sedikit; jarang	xt
 原理		yuánlǐ	prinsip / teori
 点亮	點亮	diǎnliàng	menerangi / menyalakan lampu / menyalakan (api)
 艘		sōu	klasifikasi untuk kapal / Taiwan dibaca sāo
@@ -3457,6 +3464,7 @@
 看法		kànfǎ	cara memandang sesuatu / pandangan / pendapat / kata penggolong: 个 gè
 房间	房間	fángjiān	kamar / kata penggolong: 间 jiān
 国民党	國民黨	Guómíndǎng	Guomindang atau Kuomintang (KMT) / Partai Nasionalis
+说完	說完	shuōwán	selesai berbicara	xt
 豆		dòu	kacang polong; denyut; kacang; kacang ercis (kata penggolong: 颗 kē, 粒 lì) (varian dari 豆 dòu) / kacang polong; biji-bijian; kacang; kacang ercis (kata penggolong: 颗 kē, 粒 lì) / (kuno) cangkir atau mangkuk bertangkai
 哈		hā	(kata seru) ha! / (tiruan bunyi untuk tertawa) / (slang) tergila-gila dengan; memuja / (bentuk terikat) husky (anjing) (singkatan dari 哈士奇 hāshìqí) / singkatan dari 哈萨克斯坦 Hāsàkèsītǎn, Kazakhstan / singkatan dari 哈尔滨 Hā'ěrbīn, Harbin
 哈		hǎ	anjing Peking; anjing pesek / (dialek) memarahi
@@ -3479,6 +3487,7 @@
 额	額	é	dahi / papan horizontal atau papan bertulis / jumlah atau angka yang ditentukan
 悠久		yōujiǔ	panjang (tradisi, sejarah, dll)
 董事会	董事會	dǒngshìhuì	dewan direksi
+更好		gènghǎo	lebih baik; lebih bagus	xt
 市区	市區	shìqū	distrik perkotaan / pusat kota
 轿	轎	jiào	kursi sedan / usungan / tandu
 爸爸		bàba	(percakapan) ayah; bapak; papa / kata penggolong: 位 wèi
@@ -3515,6 +3524,7 @@
 针	針	zhēn	jarum / peniti / suntikan / jahitan / kata penggolong: 根 gēn, 支 zhī
 当前	當前	dāngqián	zaman sekarang / menghadapi
 予以		yǔyǐ	memberi / memaksakan / menerapkan
+最低		zuìdī	terendah; paling rendah; minimum	xt
 蛇		shé	ular / naga / kata penggolong: 条 tiáo
 蛇		yí	digunakan dalam 委蛇 wēiyí
 士		shì	anggota kelas menteri senior (kuno) / sarjana (kuno) / bujangan / gelar kehormatan / prajurit / bintara / pekerja spesialis / marga Shi
@@ -3711,6 +3721,7 @@
 亚热带	亞熱帶	yàrèdài	subtropis (zona atau iklim)
 合成		héchéng	menyusun / membentuk / senyawa / sintesis / campuran / sintetis
 脑袋	腦袋	nǎodai	kepala / tengkorak / otak / kemampuan mental / kata penggolong: 颗 kē, 个 gè
+城里	城裡	chénglǐ	di dalam kota	xt
 代替		dàitì	menggantikan; mengambil tempat
 五一		wǔyī	5-1 (1 Mei)
 历代	歷代	lìdài	generasi berturut-turut / dinasti berturut-turut / dinasti masa lalu
@@ -4935,6 +4946,7 @@
 技巧		jìqiǎo	keterampilan / teknik
 品质	品質	pǐnzhì	karakter / kualitas intrinsik (seseorang) / kualitas (suatu produk atau layanan, atau seperti dalam "kualitas hidup", "kualitas udara" dll)
 诗歌	詩歌	shīgē	puisi / B:本 běn, 首 shǒu, 段 duàn
+风景区	風景區	fēngjǐngqū	kawasan wisata alam	xt
 主席团	主席團	zhǔxítuán	presidium
 召		zhào	memanggil bersama / memanggil / mengadakan / kuil atau biara (digunakan dalam nama tempat di Mongolia Dalam)
 不料		bùliào	tanpa diduga / mengejutkan
@@ -5003,6 +5015,7 @@
 燕		yàn	burung layang-layang (keluarga Hirundinidae)
 璧		bì	cincin giok
 石首市		Shíshǒu Shì	Shishou, kota setingkat kabupaten di Kota Jingzhou 荆州市 Jīngzhōu Shì, Hubei
+山上		shānshàng	di gunung; di atas gunung	xt
 综合性	綜合性	zōnghéxìng	sintesis
 极端	極端	jíduān	ekstrem
 码	碼	mǎ	(kuno) batu akik / (bentuk terikat) berat standar yang digunakan dengan timbangan neraca / angka / (komputasi) kode / (pakaian) ukuran / yard (satuan panjang) / (pengucapan) kilometer per jam (penyalahgunaan informal "yard" untuk berarti kpj dalam referensi kecepatan) / (pengucapan) menumpuk; menimbun / penggolong untuk masalah, barang, situasi, dll. (terutama ketika menunjukkan apakah mereka sama atau berbeda, seperti dalam 不是一码事 bùshìyīmǎshì "bukan hal yang sama") / (Taiwan, Hong Kong) (keuangan) unit 25 basis poin (yaitu perubahan 0,25% dalam suku bunga)
@@ -5473,12 +5486,14 @@
 晚期		wǎnqī	periode akhir / stadium akhir / terminal
 书写	書寫	shūxiě	menulis
 矿物	礦物	kuàngwù	mineral
+任何人		rènhé rén	siapa pun	xf
 一流		yīliú	kualitas terbaik / peringkat depan
 填报	填報	tiánbào	mengisi dan menyerahkan (formulir)
 成人		chéngrén	mencapai usia dewasa / orang dewasa
 顾客	顧客	gùkè	pelanggan; klien / kata penggolong: 位 wèi
 教堂		jiàotáng	gereja; kapel / kata penggolong: 座 zuò, 所 suǒ, 间 jiān
 卖国贼	賣國賊	màiguózéi	pengkhianat
+最小		zuìxiǎo	terkecil; paling kecil; minimum	xt
 分解		fēnjiě	menyelesaikan / menguraikan / memecah
 填		tián	mengisi atau menjejalkan / (formulir dll) mengisi
 心态	心態	xīntài	sikap (hati) / keadaan psikis / cara berpikir / mentalitas
@@ -5576,6 +5591,7 @@
 溪		xī	sungai kecil / aliran
 联合会	聯合會	liánhéhuì	federasi
 逃走		táozǒu	melarikan diri / kabur / lari
+古建筑	古建築	gǔ jiànzhù	bangunan kuno	xf
 宜昌		Yíchāng	lihat 宜昌市 Yíchāng Shì
 得出		déchū	mendapatkan (hasil); mencapai (kesimpulan)
 苹果	蘋果	píngguǒ	apel / kata penggolong: 个 gè, 颗 kē / Apple (perusahaan teknologi Amerika)
@@ -6732,6 +6748,7 @@
 月亮		yuèliang	bulan
 清理		qīnglǐ	membersihkan / merapikan / membuang
 晚年		wǎnnián	tahun-tahun terakhir seseorang
+同一个	同一個	tóng yī gè	yang sama; satu yang sama	xf
 债务	債務	zhàiwù	utang / kewajiban / jumlah yang harus dibayar / keadaan berhutang
 后人	後人	hòurén	generasi mendatang
 调控	調控	tiáokòng	mengatur / mengendalikan
@@ -7058,6 +7075,7 @@
 相貌		xiàngmào	ciri-ciri wajah; paras
 缩短	縮短	suōduǎn	memperpendek; mengurangi; mempersingkat
 万万	萬萬	wànwàn	seratus juta; (kiasan) kuantitas yang sangat besar / mutlak; pasti (biasanya diikuti oleh ekspresi negatif)
+名胜区	名勝區	míngshèngqū	kawasan wisata terkenal	xt
 宴		yàn	(bentuk terikat) menjamu di pesta / (bentuk terikat) jamuan; pesta / (sastra) damai; santai
 墙壁	牆壁	qiángbì	dinding
 资费	資費	zīfèi	biaya layanan (pos, telekomunikasi, dll)
@@ -7533,6 +7551,7 @@
 谈论	談論	tánlùn	mendiskusikan; membicarakan
 臣民		chénmín	bawahan (kerajaan, penguasa, dll.)
 行李		xíngli	bagasi / kata penggolong: 件 jiàn
+小姑娘		xiǎogūniang	gadis kecil; anak perempuan	xt
 唇		chún	bibir
 婚礼	婚禮	hūnlǐ	upacara pernikahan / pernikahan / kata penggolong: 场 chǎng
 攻克		gōngkè	merebut / mengambil / mengatasi / memecahkan
@@ -7859,6 +7878,7 @@
 缺口		quēkǒu	takik / gerigi / celah / kekurangan
 裙		qún	(bentuk terikat) rok
 震动	震動	zhèndòng	mengguncang / bergetar / sangat memengaruhi / guncangan / getaran
+旅游局	旅遊局	lǚyóujú	dinas pariwisata	xt
 上山		shàngshān	mendaki bukit / pergi ke pegunungan / (tentang ulat sutra) naik ke berkas jerami (untuk memintal kepompong) / meninggal dunia / (tentang matahari atau bulan) terbit
 不一		bùyī	bervariasi / berbeda
 享		xiǎng	menikmati / mendapatkan keuntungan / memiliki kegunaan
@@ -8017,6 +8037,7 @@
 上书	上書	shàngshū	menulis surat (kepada pihak berwenang) / mengajukan petisi
 镜子	鏡子	jìngzi	cermin / kata penggolong: 面 miàn, 个 gè
 陌生		mòshēng	asing; tidak dikenal
+清清楚楚		qīngqīngchǔchǔ	sejelas-jelasnya; sangat jelas	xt
 来讲	來講	láijiǎng	sehubungan dengan / mempertimbangkan / untuk
 例行		lìxíng	rutinitas (tugas, prosedur, dll) / seperti biasa
 剁		duò	mencincang (daging dll) / memotong (tangan seseorang dll)
@@ -8086,6 +8107,7 @@
 拣	揀	jiǎn	memilih / memungut / menyortir / mengambil
 暗示		ànshì	mengisyaratkan; menyarankan / isyarat; saran
 本性		běnxìng	naluri alami / sifat / kualitas melekat
+最长	最長	zuìcháng	terpanjang; paling panjang; paling lama	xt
 毛病		máobìng	kesalahan / cacat / kekurangan / penyakit / kata penggolong: 个 gè
 获悉	獲悉	huòxī	mengetahui tentang; mendapatkan berita
 盟		méng	sumpah / janji / persatuan / bersekutu / liga, subdivisi yang sesuai dengan prefektur di Mongolia Dalam
@@ -8858,6 +8880,7 @@
 野外		yěwài	pedesaan / wilayah di luar kota
 骆驼	駱駝	luòtuo	unta (kata penggolong: 峰 fēng, 匹 pǐ, 头 tóu) / (kependekan) orang bodoh; orang dungu
 高档	高檔	gāodàng	kualitas unggul / kelas tinggi / kelas atas
+脚步声	腳步聲	jiǎobùshēng	suara langkah kaki	xt
 大清		Dà Qīng	Dinasti Qing Agung (1644-1911)
 红军	紅軍	Hóngjūn	Tentara Merah (1928-1937), pendahulu PLA / (Soviet) Tentara Merah (1917-1946)
 人影		rényǐng	bayangan sosok manusia / jejak kehadiran seseorang (biasanya digabungkan dengan kata kerja negatif)
@@ -9204,6 +9227,7 @@
 红外	紅外	hóngwài	inframerah (sinar)
 卫士	衛士	wèishì	penjaga / pembela
 钾	鉀	jiǎ	kalium (kimia)
+主教练	主教練	zhǔjiàoliàn	pelatih kepala	xt
 咧		liē	digunakan dalam 咧咧 liēliē / digunakan dalam 大大咧咧 dàdàliēliē / digunakan dalam 骂骂咧咧 màmaliēliē
 咧		liě	menarik kembali sudut mulut seseorang
 咧		lie	partikel modal yang menyatakan seruan
@@ -9472,6 +9496,7 @@
 调和	調和	tiáohé	harmonis / mendamaikan / mediasi / mengkompromikan / mencampur / campuran / membumbui / bumbu / menenangkan
 预言	預言	yùyán	memprediksi / nubuat
 高空		gāokōng	ketinggian tinggi
+那次		nàcì	waktu itu; kali itu	xt
 武昌区	武昌區	Wǔchāng Qū	Wuchang, sebuah distrik di Kota Wuhan 武汉市 Wǔhàn Shì, Hubei
 增殖		zēngzhí	pertumbuhan / penambahan
 殷		yīn	berkembang / melimpah / sungguh-sungguh / ramah / marga Yin / nama dinasti pada akhir dinasti Shang, setelah pindah ke Yinxu 殷墟 Yīnxū di Henan saat ini
@@ -9752,6 +9777,7 @@
 逻	邏	luó	patroli
 野心		yěxīn	ambisi / skema liar / karierisme
 量子		liàngzǐ	(fisika) kuantum
+驰名中外	馳名中外	chímíngzhōngwài	(idiom) terkenal di dalam dan luar negeri	xt
 光电	光電	guāngdiàn	fotolistrik
 地狱	地獄	dìyù	neraka; alam baka; (Buddha) Naraka / (percakapan) (humor, lelucon, konten dll.) sangat gelap atau melanggar moral
 城堡		chéngbǎo	kastil / benteng (buah catur)
@@ -10207,6 +10233,7 @@
 礼堂	禮堂	lǐtáng	aula pertemuan; auditorium / kata penggolong: 座 zuò
 脸颊	臉頰	liǎnjiá	pipi
 赞叹	讚嘆	zàntàn	berseru dengan kekaguman
+留下来	留下來	liú xiàlái	tinggal; tetap di sini	xf
 事后	事後	shìhòu	setelah acara / dalam tinjauan ke belakang / secara retrospektif
 呰		zǐ	memfitnah / menyalahkan / mencaci
 减小	減小	jiǎnxiǎo	mengurangi / menurunkan / mengecilkan
@@ -10257,6 +10284,7 @@
 处死	處死	chǔsǐ	eksekusi / membunuh seseorang
 认出	認出	rènchū	pengenalan / mengenali
 铬	鉻	gè	chromium (kimia)
+好几个	好幾個	hǎo jǐ gè	beberapa; lumayan banyak	xf
 再生产	再生產	zàishēngchǎn	mereproduksi / reproduksi
 十万	十萬	shíwàn	seratus ribu
 失调	失調	shīdiào	tidak selaras (musik)
@@ -10327,6 +10355,7 @@
 谦	謙	qiān	rendah hati
 丰产	豐產	fēngchǎn	hasil tinggi / panen melimpah
 高粱		gāoliáng	sorghum / sorghum umum (Sorghum vulgare)
+最快		zuìkuài	tercepat; paling cepat	xt
 仁兄		rénxiōng	(sapaan kehormatan tertulis) Sahabatku tersayang
 兮		xī	(partikel dalam bahasa Mandarin kuno mirip dengan 啊)
 剧社	劇社	jùshè	perusahaan teater
@@ -10606,6 +10635,7 @@
 落成		luòchéng	menyelesaikan proyek konstruksi
 调剂	調劑	tiáojì	menyesuaikan; mendistribusikan kembali (sumber daya, dll.) / (kiasan) (suatu aktivitas) untuk memberikan variasi dalam kehidupan sehari-hari seseorang; berfungsi sebagai perubahan kecepatan / (seorang apoteker) untuk mengisi resep
 防备	防備	fángbèi	menjaga dari
+第一名		dìyī míng	juara satu; peringkat pertama	xf
 孙中山	孫中山	Sūn Zhōngshān	Dr Sun Yat-sen (1866-1925), presiden pertama Republik Tiongkok dan salah satu pendiri Guomintang 国民党 / sama dengan 孙逸仙
 不通		bùtōng	terhalang / tersumbat / tidak bisa dilewati / tidak masuk akal / tidak logis
 夌		líng	berlama-lama / nama ayah Kaisar Yao
@@ -10828,6 +10858,7 @@
 试用	試用	shìyòng	mencoba sesuatu / dalam masa percobaan
 香蕉		xiāngjiāo	pisang / kata penggolong: 根 gēn, 把 bǎ
 客商		kèshāng	pedagang luar daerah; pedagang dari daerah lain
+工业园	工業園	gōngyèyuán	kawasan industri	xt
 孝感		Xiàogǎn	lihat 孝感市 Xiàogǎn Shì
 交配		jiāopèi	perkawinan / kopulasi (terutama pada hewan)
 引领	引領	yǐnlǐng	menengadahkan leher / menanti dengan penuh harap / memimpin / menunjukkan jalan
@@ -10836,6 +10867,7 @@
 蕴藏量	蘊藏量	yùncángliàng	cadangan / jumlah yang masih tersimpan
 追逐		zhuīzhú	mengejar / mengejar dengan gigih
 体表	體表	tǐbiǎo	permukaan tubuh / pinggiran tubuh / termometer tubuh / (sastra) penampilan seseorang
+干干净净	乾乾淨淨	gāngānjìngjìng	bersih sekali	xt
 功绩	功績	gōngjì	prestasi / kontribusi / jasa dan prestasi
 奏折	奏摺	zòuzhé	surat kepada kaisar (dilipat seperti akordeon)
 将近	將近	jiāngjìn	hampir; nyaris; dekat dengan
@@ -11205,6 +11237,7 @@
 生息		shēngxī	mendiami / hidup (di habitat)
 礁		jiāo	karang / batu dangkal
 显现	顯現	xiǎnxiàn	kemunculan / muncul
+管理局		guǎnlǐjú	badan pengelola; dinas	xt
 丛书	叢書	cóngshū	seri buku / koleksi buku
 召回		zhàohuí	menarik kembali (produk, duta besar, dll)
 大旗		dàqí	bendera
@@ -11781,6 +11814,7 @@
 贩	販	fàn	berdagang / membeli dan menjual / mengecer / menjajakan
 隙		xì	retakan / celah / jarak atau interval / celah hukum / perselisihan / keretakan
 非但		fēidàn	tidak hanya
+最强	最強	zuìqiáng	terkuat; paling kuat	xt
 中央集权	中央集權	zhōngyāngjíquán	kekuatan negara yang tersentralisasi
 偷袭	偷襲	tōuxí	melancarkan serangan diam-diam / menyerbu
 全方位		quánfāngwèi	semua sisi / omnidirectional / lengkap / holistik / komprehensif
@@ -12316,6 +12350,7 @@
 酬		chóu	menjamu / membalas / mengembalikan / memberi imbalan / memberi kompensasi / menjawab
 金色		jīnsè	keemasan / emas (warna)
 鑴		xì	mengukir atau memahat, seperti balok untuk mencetak
+中年人		zhōngniánrén	orang paruh baya	xt
 五代		Wǔdài	Lima Dinasti, periode sejarah antara jatuhnya dinasti Tang (907) dan berdirinya dinasti Song (960), ketika lima dinasti calon didirikan secara berurutan di Tiongkok Utara
 三通		sāntōng	sambungan T / potongan T / pipa T / tiga sambungan
 上行		shàngxíng	(tentang kereta api) naik (yaitu menuju ibu kota) / (tentang perahu sungai) melawan arus / mengajukan (dokumen) ke otoritas yang lebih tinggi
@@ -12779,6 +12814,7 @@
 电影院	電影院	diànyǐngyuàn	bioskop; gedung bioskop / kata penggolong: 家 jiā, 座 zuò
 头晕	頭暈	tóuyūn	pusing
 黄花	黃花	huánghuā	bunga kuning (dari berbagai jenis) / krisan / kembang kol / bakung (kuning) / perawan muda (laki-laki atau perempuan)
+又惊又喜	又驚又喜	yòujīngyòuxǐ	kaget sekaligus gembira	xt
 分局		fēnjú	kantor cabang; sub-biro
 创汇	創匯	chuànghuì	menghasilkan devisa
 卓		zhuó	luar biasa / marga Zhuo
@@ -12960,6 +12996,7 @@
 腐朽		fǔxiǔ	busuk / terurai / dekaden / merosot
 诡计	詭計	guǐjì	tipu muslihat / akal bulus / rencana licik
 母本		mǔběn	(genetika) induk betina
+常言道		chángyándào	(ungkapan) kata pepatah	xt
 汉语	漢語	Hànyǔ	Bahasa Mandarin / Bahasa Tionghoa / kata penggolong: 门 mén
 人头	人頭	réntóu	orang / jumlah orang / (per) kapita / kepala (seseorang) / (Taiwan) orang yang identitasnya digunakan oleh orang lain (misalnya untuk membuat akun palsu)
 原定		yuándìng	direncanakan semula / ditentukan semula
@@ -13022,6 +13059,7 @@
 西面		xīmiàn	sisi barat / barat
 辨认	辨認	biànrèn	mengenali / mengidentifikasi
 开启	開啟	kāiqǐ	memulai; mengawali; memprakarsai (sebuah era, proses, perjalanan, dll) / (komputasi) untuk mengaktifkan (sebuah fitur) / (dari sebuah sistem atau perangkat) untuk mulai beroperasi secara otomatis; melakukan inisiasi sendiri / membuka (sesuatu yang telah disegel)
+主动性	主動性	zhǔdòngxìng	inisiatif; proaktif	xt
 伟	偉	wěi	besar / luas / agung
 出发点	出發點	chūfādiǎn	titik awal / (kiasan) dasar; motif
 名列前茅		mínglièqiánmáo	termasuk yang terbaik
@@ -13347,6 +13385,7 @@
 蚕	蠶	cán	ulat sutra
 双双	雙雙	shuāngshuāng	keduanya; bersama-sama (digunakan untuk menunjukkan bahwa dua orang atau benda melakukan hal yang sama secara bersamaan)
 云盘	雲盤	yúnpán	(komputasi) cloud drive; layanan penyimpanan cloud
+老先生		lǎo xiānsheng	bapak tua; tuan (untuk orang lanjut usia)	xf
 侵害		qīnhài	melanggar
 俏		qiào	menarik / menawan / (tentang barang) sangat laku / (percakapan) memberi bumbu (pada makanan)
 判定		pàndìng	menilai / memutuskan / penilaian / penentuan
@@ -13398,6 +13437,7 @@
 阵线	陣線	zhènxiàn	garis depan (kelompok militan) / garis pertempuran / perataan (menuju partai politik dll)
 飞船	飛船	fēichuán	pesawat ruang angkasa / wahana antariksa / kapal udara
 点击	點擊	diǎnjī	memukul / menekan / menekan (pada keyboard) / mengklik (tombol halaman web)
+当地人	當地人	dāngdìrén	penduduk setempat	xt
 上岸		shàng'àn	pergi ke darat; memanjat ke darat / (kiasan) mencapai kehidupan yang stabil dan aman setelah periode perjuangan (misalnya mendapatkan pekerjaan di pemerintahan, diterima di universitas yang diinginkan, atau akhirnya melunasi utang)
 上车	上車	shàngchē	naik ke (bus, kereta api, mobil, dll)
 加薪		jiāxīn	menaikkan gaji
@@ -13463,6 +13503,7 @@
 赞助	贊助	zànzhù	mendukung / membantu / mensponsori
 追踪	追蹤	zhuīzōng	melacak; menelusuri; menindaklanjuti / (Hong Kong, Taiwan) mengikuti (di media sosial)
 默然		mòrán	diam / tidak bisa berkata-kata
+水资源	水資源	shuǐzīyuán	sumber daya air	xt
 冻结	凍結	dòngjié	membekukan (air, dll) / (kiasan) membekukan (aset, harga, dll)
 哎呀		āiyā	kata seru keheranan, keterkejutan atau kekaguman
 喜庆	喜慶	xǐqìng	kegembiraan / meriah
@@ -13484,6 +13525,7 @@
 霸权	霸權	bàquán	hegemoni / supremasi
 饺子	餃子	jiǎozi	pangsit / stiker panci / kata penggolong: 个 gè, 只 zhī
 鸣叫	鳴叫	míngjiào	memancarkan suara / (tentang burung, serangga dsb) mencicit, berteriak dsb / (tentang sirene, peluit uap dsb) berbunyi
+政府部门	政府部門	zhèngfǔ bùmén	instansi pemerintah	xf
 天主教		Tiānzhǔjiào	Katolik
 中线	中線	zhōngxiàn	garis tengah / garis median
 分队	分隊	fēnduì	peleton atau regu militer
@@ -13534,6 +13576,7 @@
 军校	軍校	jūnxiào	sekolah militer / akademi militer
 轮回	輪迴	lúnhuí	(neologisme) (slang) membalas pesan setelah penundaan yang sangat lama (plesetan dari 轮回 lúnhuí, siklus kelahiran kembali) (kebalikan dari 秒回 miǎohuí) / (Buddhisme) samsara; siklus kelahiran kembali / berulang secara siklis; saling menggantikan dalam siklus
 开发商	開發商	kāifāshāng	pengembang (real estat, produk komersial dll)
+管理层	管理層	guǎnlǐcéng	jajaran manajemen	xt
 雇用	僱用	gùyòng	mempekerjakan; menyewa
 严惩	嚴懲	yánchéng	menghukum dengan berat
 地质学	地質學	dìzhìxué	geologi
@@ -13600,6 +13643,7 @@
 金丝猴	金絲猴	jīnsīhóu	monyet hidung pesek emas (Rhinopithecus roxellana)
 雄性		xióngxìng	jantan
 马铃薯	馬鈴薯	mǎlíngshǔ	kentang
+自然环境	自然環境	zìrán huánjìng	lingkungan alam	xf
 一应	一應	yīyīng	semua / setiap
 不休		bùxiū	tanpa henti
 出力		chūlì	mengerahkan diri sendiri
@@ -13710,6 +13754,7 @@
 锐	銳	ruì	tajam
 杂交	雜交	zájiāo	menyilangkan / persilangan / perzinahan
 黑龙江	黑龍江	Hēilóngjiāng	lihat 黑龙江省 Hēilóngjiāng Shěng / Sungai Heilong atau Sungai Amur, yang membentuk perbatasan antara timur laut Tiongkok dan Rusia
+独具特色	獨具特色	dújùtèsè	(idiom) punya ciri khas tersendiri	xt
 元代		Yuándài	Dinasti Yuan atau Mongol (1279-1368)
 信徒		xìntú	orang yang percaya
 偶像		ǒuxiàng	idola
@@ -13783,6 +13828,7 @@
 诊	診	zhěn	memeriksa atau mengobati secara medis
 谝	諞	piǎn	membual / Taiwan dibaca pián
 斗志	鬥志	dòuzhì	keinginan untuk bertarung / semangat juang
+尽管如此	儘管如此	jǐnguǎn rúcǐ	meskipun begitu	xf
 人世		rénshì	dunia / dunia ini / dunia orang hidup
 光景		guāngjǐng	keadaan / pemandangan / kira-kira / mungkin
 光盘	光盤	guāngpán	cakram padat (CD); DVD; CD-ROM / kata penggolong: 片 piàn, 张 zhāng
@@ -13882,6 +13928,7 @@
 青铜器	青銅器	qīngtóngqì	artefak perunggu / merujuk pada artefak perunggu kuno, dari sekitar 2.000 SM
 顣		qī	mengerutkan dahi
 骨折		gǔzhé	mengalami patah tulang / (tulang) patah / patah tulang
+执行官	執行官	zhíxíngguān	pejabat eksekutif	xt
 户部	戶部	Hùbù	Kementerian Pendapatan pada masa Kekaisaran Tiongkok
 外交官		wàijiāoguān	diplomat
 实时	實時	shíshí	(dalam) waktu nyata / instan
@@ -13990,6 +14037,7 @@
 边沿	邊沿	biānyán	tepi; pinggir; batas; ambang; pinggiran / marjinal
 金子		jīnzi	emas
 黑影		hēiyǐng	bayangan / kegelapan / senja
+知识点	知識點	zhīshidiǎn	pokok bahasan; poin materi	xt
 不屑		bùxiè	meremehkan untuk melakukan sesuatu / menganggap sesuatu tidak layak dilakukan / merasa di bawah martabat seseorang
 中场	中場	zhōngchǎng	(historis) periode tengah ujian provinsi tripartit / paruh waktu; intermisi / (olahraga) lini tengah; tengah lapangan / (olahraga) pemain tengah
 久久		jiǔjiǔ	waktu yang sangat lama
@@ -14207,6 +14255,7 @@
 错落	錯落	cuòluò	berserakan secara acak / tidak teratur / berantakan / tidak rapi / tidak merata
 雄蕊		xióngruǐ	benang sari (bagian jantan bunga)
 马尾松	馬尾松	mǎwěisōng	Pinus Masson (Pinus massoniana, pinus merah Tiongkok, pinus ekor kuda)
+声势浩大	聲勢浩大	shēngshìhàodà	(idiom) besar-besaran dan megah	xt
 何尝	何嘗	hécháng	(pertanyaan retoris) kapan? / bagaimana? / bukannya...
 刺杀	刺殺	cìshā	membunuh / (militer) bertarung dengan bayonet / (bisbol) mematikan (pelari)
 动物园	動物園	dòngwùyuán	kebun binatang
@@ -14321,6 +14370,7 @@
 进犯	進犯	jìnfàn	menginvasi
 附着	附著	fùzhuó	melekat / lampiran
 骡	騾	luó	keledai betina / kata penggolong: 匹 pǐ, 头 tóu
+世界性		shìjièxìng	bersifat mendunia	xt
 停步		tíngbù	berhenti
 副官		fùguān	ajudan
 受贿	受賄	shòuhuì	menerima suap
@@ -14581,6 +14631,7 @@
 隐秘	隱秘	yǐnmì	rahasia; tersembunyi
 预示	預示	yùshì	menunjukkan / meramalkan / pertanda buruk / menandakan
 风力	風力	fēnglì	kekuatan angin / tenaga angin
+铁路桥	鐵路橋	tiělùqiáo	jembatan kereta api	xt
 且慢		qiěmàn	tunggu sebentar / jangan pergi terlalu cepat
 丫环	丫環	yāhuan	pelayan perempuan / pembantu
 中国人民解放军	中國人民解放軍	Zhōngguó Rénmín Jiěfàngjūn	Tentara Pembebasan Rakyat (PLA), angkatan bersenjata terpadu Republik Rakyat Tiongkok
@@ -14842,6 +14893,7 @@
 骚动	騷動	sāodòng	keributan; kegemparan / kata penggolong: 阵 zhèn / menjadi gelisah
 高昂		gāo'áng	mengangkat (kepala) tinggi-tinggi / mahal / tinggi (semangat dll)
 胡须	鬍鬚	húxū	jenggot / kata penggolong: 根 gēn, 绺 liǔ
+几分钟	幾分鐘	jǐ fēnzhōng	beberapa menit	xf
 天门市	天門市	Tiānménshì	kota setingkat sub-prefektur Tianmen di Hubei
 清军	清軍	Qīngjūn	tentara Qing
 出奇制胜	出奇制勝	chūqízhìshèng	menang dengan langkah kejutan
@@ -15005,6 +15057,7 @@
 陨石	隕石	yǔnshí	meteorit / aerolit / kata penggolong: 块 kuài, 颗 kē
 青衣		qīngyī	pakaian hitam / pelayan (kuno) / peran wanita muda dalam opera Tiongkok, juga disebut 正旦 zhèngdàn
 风景线	風景線	fēngjǐngxiàn	jalur pemandangan yang indah (pantai, sungai, jalan dll) / (kiasan) fitur yang menarik perhatian
+许许多多	許許多多	xǔxǔduōduō	banyak sekali	xt
 两用	兩用	liǎngyòng	penggunaan ganda
 南宋		Nánsòng	dinasti Song Selatan (1127-1279)
 呜咽	嗚咽	wūyè	terisak / merengek
@@ -15025,6 +15078,7 @@
 血清		xuèqīng	serum / serum darah
 装束	裝束	zhuāngshù	pakaian / busana
 钊	釗	zhāo	mendorong / memotong / menyaring
+既然如此		jìrán rúcǐ	kalau begitu; karena sudah begitu	xf
 桂林		Guìlín	lihat 桂林市 Guìlín Shì
 雅典		Yǎdiǎn	Athena, ibu kota Yunani
 交接		jiāojiē	(dari dua hal) bersentuhan / bertemu / menyerahkan kepada / mengambil alih dari / bergaul dengan / memiliki hubungan persahabatan dengan / melakukan hubungan seksual
@@ -15060,6 +15114,7 @@
 体形	體形	tǐxíng	bentuk tubuh / bentuk badan
 高超		gāochāo	luar biasa / terbaik
 龙宫	龍宮	lónggōng	istana Raja Naga di dasar Laut Timur
+上铺	上鋪	shàngpù	ranjang atas (tempat tidur susun)	xt
 估价	估價	gūjià	menilai / menaksir / dinilai sebesar / perkiraan / penilaian
 典范	典範	diǎnfàn	model / contoh / teladan
 出其不意		chūqíbùyì	melakukan sesuatu ketika tidak terduga (idiom); menangkap seseorang lengah
@@ -15337,6 +15392,7 @@
 过不去	過不去	guòbuqù	membuat hidup sulit / mempermalukan / tidak dapat melewati
 钢板	鋼板	gāngbǎn	pelat baja
 面团	麵團	miàntuán	adonan
+闻名中外	聞名中外	wénmíngzhōngwài	(idiom) terkenal di dalam dan luar negeri	xt
 做官		zuòguān	mengambil jabatan resmi / menjadi pegawai pemerintah
 传教	傳教	chuánjiào	melakukan proselitisme; melakukan pekerjaan misionaris
 凡事		fánshì	semuanya
@@ -15947,6 +16003,2790 @@
 好消息		hǎo xiāoxi	kabar baik; berita baik	xf
 坏消息	壞消息	huài xiāoxi	kabar buruk	xf
 蛐蛐儿	蛐蛐兒	qūqur	jangkrik	xt
+手机号	手機號	shǒujīhào	nomor HP	xt
+手机号码	手機號碼	shǒujī hàomǎ	nomor HP	xf
+无线充电	無線充電	wúxiàn chōngdiàn	pengisian daya nirkabel	xf
+无线耳机	無線耳機	wúxiàn ěrjī	earphone nirkabel; TWS	xf
+降噪耳机	降噪耳機	jiàngzào ěrjī	headphone peredam bising	xf
+智能手环	智能手環	zhìnéng shǒuhuán	gelang pintar; smartband	xf
+智能音箱		zhìnéng yīnxiāng	speaker pintar	xf
+刘海屏	劉海屏	liúhǎipíng	layar HP berponi (notch)	xt
+指纹识别	指紋識別	zhǐwén shíbié	pengenalan sidik jari	xf
+指纹解锁	指紋解鎖	zhǐwén jiěsuǒ	buka kunci dengan sidik jari	xf
+面部识别	面部識別	miànbù shíbié	pengenalan wajah	xf
+语音消息	語音消息	yǔyīn xiāoxi	pesan suara; voice note	xf
+语音通话	語音通話	yǔyīn tōnghuà	panggilan suara	xf
+视频通话	視頻通話	shìpín tōnghuà	panggilan video; video call	xf
+线上会议	線上會議	xiànshàng huìyì	rapat daring; rapat online	xf
+建群		jiàn qún	membuat grup (obrolan)	xf
+已读	已讀	yǐdú	sudah dibaca (pesan)	xt
+未读	未讀	wèidú	belum dibaca (pesan)	xt
+已读不回	已讀不回	yǐdú bù huí	pesan dibaca tetapi tidak dibalas	xf
+免打扰	免打擾	miǎndǎrǎo	jangan ganggu (mode HP)	xt
+静音模式	靜音模式	jìngyīn móshì	mode senyap	xf
+省电模式	省電模式	shěngdiàn móshì	mode hemat daya	xf
+夜间模式	夜間模式	yèjiān móshì	mode malam	xf
+深色模式		shēnsè móshì	mode gelap	xf
+浅色模式	淺色模式	qiǎnsè móshì	mode terang	xf
+发朋友圈	發朋友圈	fā péngyouquān	mengunggah ke Momen WeChat	xf
+点赞量	點贊量	diǎnzànliàng	jumlah suka (like)	xt
+网红店	網紅店	wǎnghóngdiàn	toko atau tempat makan yang sedang viral	xt
+美食博主		měishí bózhǔ	food vlogger; blogger kuliner	xf
+旅行博主		lǚxíng bózhǔ	travel vlogger; blogger wisata	xf
+热搜榜	熱搜榜	rèsōubǎng	daftar topik terpopuler; trending	xt
+刷视频	刷視頻	shuā shìpín	menonton video pendek terus-menerus; scroll video	xf
+追更		zhuīgèng	mengikuti episode atau unggahan terbaru	xt
+网红打卡	網紅打卡	wǎnghóng dǎkǎ	berfoto di tempat viral	xf
+长截图	長截圖	chángjiétú	tangkapan layar panjang	xt
+扫一扫	掃一掃	sǎoyīsǎo	pindai; scan (kode QR)	xt
+扫码支付	掃碼支付	sǎomǎ zhīfù	bayar dengan memindai kode QR	xf
+付款码	付款碼	fùkuǎnmǎ	kode QR untuk membayar	xt
+收款码	收款碼	shōukuǎnmǎ	kode QR untuk menerima pembayaran	xt
+短信验证码	短信驗證碼	duǎnxìn yànzhèngmǎ	kode verifikasi SMS; OTP	xf
+重置密码	重置密碼	chóngzhì mìmǎ	mengatur ulang kata sandi; reset password	xf
+注销账号	註銷賬號	zhùxiāo zhànghào	menghapus akun	xf
+换头像	換頭像	huàn tóuxiàng	mengganti foto profil	xf
+个性签名	個性簽名	gèxìng qiānmíng	bio; status profil	xf
+个人主页	個人主頁	gèrén zhǔyè	halaman profil	xf
+个人资料	個人資料	gèrén zīliào	data pribadi; profil	xf
+个人信息	個人信息	gèrén xìnxī	informasi pribadi	xf
+实名认证	實名認證	shímíng rènzhèng	verifikasi identitas asli	xf
+隐私设置	隱私設置	yǐnsī shèzhì	pengaturan privasi	xf
+隐私政策	隱私政策	yǐnsī zhèngcè	kebijakan privasi	xf
+用户协议	用戶協議	yònghù xiéyì	perjanjian pengguna	xf
+服务条款	服務條款	fúwù tiáokuǎn	ketentuan layanan	xf
+通知栏	通知欄	tōngzhīlán	panel notifikasi	xt
+应用商店	應用商店	yìngyòng shāngdiàn	toko aplikasi	xf
+小程序		xiǎochéngxù	aplikasi mini (di dalam WeChat dan lain-lain)	xt
+网页版	網頁版	wǎngyèbǎn	versi web	xt
+手机版	手機版	shǒujībǎn	versi HP	xt
+正式版		zhèngshìbǎn	versi resmi	xt
+测试版	測試版	cèshìbǎn	versi uji coba; versi beta	xt
+最新版本		zuìxīn bǎnběn	versi terbaru	xf
+版本更新		bǎnběn gēngxīn	pembaruan versi	xf
+系统更新	系統更新	xìtǒng gēngxīn	pembaruan sistem	xf
+自动更新	自動更新	zìdòng gēngxīn	pembaruan otomatis	xf
+恢复出厂设置	恢復出廠設置	huīfù chūchǎng shèzhì	kembali ke setelan pabrik; reset pabrik	xf
+云备份	雲備份	yún bèifèn	pencadangan awan; cloud backup	xf
+存储空间	存儲空間	cúnchǔ kōngjiān	ruang penyimpanan	xf
+内存不足	內存不足	nèicún bùzú	memori penuh	xf
+清理缓存	清理緩存	qīnglǐ huǎncún	membersihkan cache	xf
+下载链接	下載鏈接	xiàzài liànjiē	tautan unduhan	xf
+点击链接	點擊鏈接	diǎnjī liànjiē	mengeklik tautan	xf
+复制链接	複製鏈接	fùzhì liànjiē	menyalin tautan	xf
+复制粘贴	複製粘貼	fùzhì zhāntiē	salin tempel; copy paste	xf
+搜索框		sōusuǒkuāng	kotak pencarian	xt
+浏览记录	瀏覽記錄	liúlǎn jìlù	riwayat penelusuran	xf
+历史记录	歷史記錄	lìshǐ jìlù	riwayat	xf
+聊天记录	聊天記錄	liáotiān jìlù	riwayat obrolan	xf
+通话记录	通話記錄	tōnghuà jìlù	riwayat panggilan	xf
+网速慢	網速慢	wǎngsù màn	internet lambat	xf
+网络连接	網絡連接	wǎngluò liánjiē	koneksi jaringan	xf
+网络错误	網絡錯誤	wǎngluò cuòwù	kesalahan jaringan	xf
+连不上	連不上	lián bù shàng	tidak bisa tersambung	xf
+信号差	信號差	xìnhào chà	sinyal jelek	xf
+开热点	開熱點	kāi rèdiǎn	menyalakan hotspot	xf
+共享屏幕		gòngxiǎng píngmù	berbagi layar	xf
+流量包		liúliàngbāo	paket data	xt
+充话费	充話費	chōng huàfèi	isi pulsa	xf
+骚扰电话	騷擾電話	sāorǎo diànhuà	telepon yang mengganggu; telepon spam	xf
+诈骗电话	詐騙電話	zhàpiàn diànhuà	telepon penipuan	xf
+诈骗短信	詐騙短信	zhàpiàn duǎnxìn	SMS penipuan	xf
+垃圾短信		lājī duǎnxìn	SMS spam	xf
+钓鱼网站	釣魚網站	diàoyú wǎngzhàn	situs phishing; situs palsu penipu	xf
+信息安全		xìnxī ānquán	keamanan informasi	xf
+数据泄露	數據泄露	shùjù xièlù	kebocoran data	xf
+生成式人工智能		shēngchéngshì réngōng zhìnéng	AI generatif	xf
+大模型		dàmóxíng	model AI besar	xt
+大语言模型	大語言模型	dà yǔyán móxíng	model bahasa besar; LLM	xf
+聊天机器人	聊天機器人	liáotiān jīqìrén	chatbot; bot obrolan	xf
+数据分析	數據分析	shùjù fēnxī	analisis data	xf
+虚拟货币	虛擬貨幣	xūnǐ huòbì	mata uang virtual; kripto	xf
+自动驾驶	自動駕駛	zìdòng jiàshǐ	mengemudi otomatis; swakemudi	xf
+智能家居		zhìnéng jiājū	rumah pintar; smart home	xf
+智能家电	智能家電	zhìnéng jiādiàn	peralatan rumah pintar	xf
+智能化		zhìnénghuà	menjadi serbacerdas (memakai teknologi pintar)	xt
+数字化转型	數字化轉型	shùzìhuà zhuǎnxíng	transformasi digital	xf
+数字人民币	數字人民幣	shùzì rénmínbì	yuan digital	xf
+提示词	提示詞	tíshìcí	prompt; kata perintah (untuk AI)	xt
+写代码	寫代碼	xiě dàimǎ	menulis kode program	xf
+用户体验	用戶體驗	yònghù tǐyàn	pengalaman pengguna; UX	xf
+黑屏		hēipíng	layar mati; layar hitam	xt
+蓝屏	藍屏	lánpíng	layar biru (komputer macet)	xt
+屏幕碎了		píngmù suì le	layarnya pecah	xf
+换屏	換屏	huànpíng	ganti layar	xt
+换电池	換電池	huàn diànchí	ganti baterai	xf
+电池续航	電池續航	diànchí xùháng	daya tahan baterai	xf
+续航里程	續航里程	xùháng lǐchéng	jarak tempuh (sekali isi daya)	xf
+超高清		chāogāoqīng	resolusi sangat tinggi; ultra HD	xt
+后置摄像头	後置攝像頭	hòuzhì shèxiàngtóu	kamera belakang	xf
+视频剪辑	視頻剪輯	shìpín jiǎnjí	penyuntingan video	xf
+剪视频	剪視頻	jiǎn shìpín	mengedit video	xf
+调大音量	調大音量	tiáo dà yīnliàng	mengeraskan volume	xf
+调小音量	調小音量	tiáo xiǎo yīnliàng	mengecilkan volume	xf
+网上购物	網上購物	wǎngshang gòuwù	belanja daring; belanja online	xf
+电商平台	電商平臺	diànshāng píngtái	platform e-commerce; lokapasar	xf
+拼团	拼團	pīntuán	beli patungan supaya lebih murah	xt
+限时折扣	限時折扣	xiànshí zhékòu	diskon waktu terbatas; flash sale	xf
+领券	領券	lǐng quàn	mengambil voucher	xf
+加入购物车	加入購物車	jiārù gòuwùchē	masukkan ke keranjang	xf
+立即购买	立即購買	lìjí gòumǎi	beli sekarang	xf
+七天无理由退货	七天無理由退貨	qī tiān wú lǐyóu tuìhuò	pengembalian barang 7 hari tanpa alasan	xf
+物流信息		wùliú xìnxī	informasi pengiriman	xf
+快递单号	快遞單號	kuàidì dānhào	nomor resi	xf
+快递柜	快遞櫃	kuàidìguì	loker paket	xt
+取件码	取件碼	qǔjiànmǎ	kode pengambilan paket	xt
+取快递	取快遞	qǔ kuàidì	mengambil paket kiriman	xf
+寄快递	寄快遞	jì kuàidì	mengirim paket	xf
+拆快递	拆快遞	chāi kuàidì	membuka paket kiriman; unboxing	xf
+二手市场	二手市場	èrshǒu shìchǎng	pasar barang bekas	xf
+官方网站	官方網站	guānfāng wǎngzhàn	situs resmi	xf
+官方旗舰店	官方旗艦店	guānfāng qíjiàndiàn	toko resmi (official store)	xf
+奶茶店		nǎichádiàn	kedai teh susu; kedai boba	xt
+甜品店		tiánpǐndiàn	toko makanan penutup	xt
+蛋糕店		dàngāodiàn	toko kue	xt
+宠物店	寵物店	chǒngwùdiàn	toko hewan peliharaan; pet shop	xt
+宠物医院	寵物醫院	chǒngwù yīyuàn	klinik hewan	xf
+美甲店		měijiǎdiàn	salon kuku	xt
+洗车店	洗車店	xǐchēdiàn	tempat cuci mobil	xt
+修车店	修車店	xiūchēdiàn	bengkel mobil	xt
+修理店		xiūlǐdiàn	tempat servis; bengkel	xt
+水果店		shuǐguǒdiàn	toko buah	xt
+服装店	服裝店	fúzhuāngdiàn	toko pakaian	xt
+鞋店		xiédiàn	toko sepatu	xt
+眼镜店	眼鏡店	yǎnjìngdiàn	optik; toko kacamata	xt
+珠宝店	珠寶店	zhūbǎodiàn	toko perhiasan	xt
+早餐店		zǎocāndiàn	warung sarapan	xt
+小吃街		xiǎochījiē	jalan jajanan; pusat jajan	xt
+美食广场	美食廣場	měishí guǎngchǎng	pujasera; food court	xf
+批发市场	批發市場	pīfā shìchǎng	pasar grosir	xf
+自助结账	自助結賬	zìzhù jiézhàng	kasir mandiri; self checkout	xf
+开发票	開發票	kāi fāpiào	membuat faktur atau kuitansi pajak	xf
+电子发票	電子發票	diànzǐ fāpiào	faktur elektronik	xf
+移动支付	移動支付	yídòng zhīfù	pembayaran lewat HP	xf
+手机支付	手機支付	shǒujī zhīfù	bayar dengan HP	xf
+电子支付	電子支付	diànzǐ zhīfù	pembayaran elektronik	xf
+支付方式		zhīfù fāngshì	cara pembayaran	xf
+支付密码	支付密碼	zhīfù mìmǎ	PIN pembayaran	xf
+微信支付		wēixìn zhīfù	WeChat Pay	xf
+微信群		wēixìnqún	grup WeChat	xt
+微信号	微信號	wēixìnhào	ID WeChat	xt
+加微信		jiā wēixìn	menambahkan (teman) di WeChat	xf
+全款		quánkuǎn	pembayaran penuh; lunas	xt
+预付款	預付款	yùfùkuǎn	uang muka; pembayaran di muka	xt
+贷款利率	貸款利率	dàikuǎn lìlǜ	suku bunga pinjaman	xf
+年利率		niánlìlǜ	bunga per tahun	xt
+信用卡账单	信用卡賬單	xìnyòngkǎ zhàngdān	tagihan kartu kredit	xf
+信用额度	信用額度	xìnyòng édù	batas kredit; limit	xf
+性价比高	性價比高	xìngjiàbǐ gāo	sepadan dengan harganya; murah tetapi bagus	xf
+打骨折		dǎ gǔzhé	diskon besar-besaran (gaul)	xf
+现金支付	現金支付	xiànjīn zhīfù	bayar tunai	xf
+换零钱	換零錢	huàn língqián	menukar uang kecil	xf
+不用找了		bùyòng zhǎo le	tidak usah kembaliannya; ambil saja kembaliannya	xf
+最低价	最低價	zuìdījià	harga terendah	xt
+现价	現價	xiànjià	harga sekarang	xt
+促销活动	促銷活動	cùxiāo huódòng	acara promosi	xf
+清仓甩卖	清倉甩賣	qīngcāng shuǎimài	cuci gudang	xf
+第二件半价	第二件半價	dì'èr jiàn bànjià	barang kedua setengah harga	xf
+会员卡	會員卡	huìyuánkǎ	kartu anggota; member card	xt
+会员价	會員價	huìyuánjià	harga anggota	xt
+积分兑换	積分兌換	jīfēn duìhuàn	penukaran poin	xf
+试吃	試吃	shìchī	mencicipi; tester makanan	xt
+试用装	試用裝	shìyòngzhuāng	kemasan coba; tester	xt
+均码	均碼	jūnmǎ	ukuran satu untuk semua; all size	xt
+偏大		piān dà	agak kebesaran	xf
+偏小		piān xiǎo	agak kekecilan	xf
+打工族		dǎgōngzú	kaum pekerja; karyawan	xt
+划水	劃水	huàshuǐ	bermalas-malasan saat kerja (gaul)	xt
+单休	單休	dānxiū	libur satu hari seminggu	xt
+朝九晚五		zhāojiǔwǎnwǔ	kerja jam 9 sampai jam 5	xt
+九九六		jiǔjiǔliù	kerja jam 9 pagi sampai 9 malam, 6 hari seminggu	xt
+早高峰		zǎogāofēng	jam sibuk pagi	xt
+晚高峰		wǎngāofēng	jam sibuk sore	xt
+远程办公	遠程辦公	yuǎnchéng bàngōng	kerja jarak jauh	xf
+居家办公	居家辦公	jūjiā bàngōng	kerja dari rumah; WFH	xf
+弹性工作制	彈性工作制	tánxìng gōngzuòzhì	jam kerja fleksibel	xf
+灵活就业	靈活就業	línghuó jiùyè	pekerjaan lepas; kerja fleksibel	xf
+创业公司	創業公司	chuàngyè gōngsī	perusahaan rintisan; startup	xf
+部门经理	部門經理	bùmén jīnglǐ	manajer departemen	xf
+项目经理	項目經理	xiàngmù jīnglǐ	manajer proyek	xf
+人事经理	人事經理	rénshì jīnglǐ	manajer personalia; manajer HRD	xf
+财务部	財務部	cáiwùbù	departemen keuangan	xt
+市场部	市場部	shìchǎngbù	departemen pemasaran	xt
+销售部	銷售部	xiāoshòubù	departemen penjualan	xt
+技术部	技術部	jìshùbù	departemen teknik	xt
+客服部		kèfúbù	bagian layanan pelanggan	xt
+客服热线	客服熱線	kèfú rèxiàn	nomor layanan pelanggan; hotline	xf
+人工客服		réngōng kèfú	petugas layanan pelanggan (bukan mesin)	xf
+人工服务	人工服務	réngōng fúwù	layanan oleh petugas (bukan mesin)	xf
+行政部		xíngzhèngbù	bagian administrasi	xt
+校园招聘	校園招聘	xiàoyuán zhāopìn	perekrutan di kampus	xf
+招聘网站	招聘網站	zhāopìn wǎngzhàn	situs lowongan kerja	xf
+投简历	投簡歷	tóu jiǎnlì	mengirim lamaran; mengirim CV	xf
+面试通知	面試通知	miànshì tōngzhī	panggilan wawancara	xf
+录用通知	錄用通知	lùyòng tōngzhī	surat penerimaan kerja	xf
+入职手续	入職手續	rùzhí shǒuxù	prosedur masuk kerja	xf
+签合同	簽合同	qiān hétóng	menandatangani kontrak	xf
+离职证明	離職證明	lízhí zhèngmíng	surat keterangan berhenti kerja; paklaring	xf
+辞职信	辭職信	cízhíxìn	surat pengunduran diri	xt
+被裁		bèi cái	terkena PHK; dirumahkan	xf
+失业保险	失業保險	shīyè bǎoxiǎn	asuransi pengangguran	xf
+发工资	發工資	fā gōngzī	gajian; membayar gaji	xf
+基本工资	基本工資	jīběn gōngzī	gaji pokok	xf
+绩效考核	績效考核	jìxiào kǎohé	penilaian kinerja	xf
+全勤奖	全勤獎	quánqínjiǎng	bonus kehadiran penuh	xt
+涨工资	漲工資	zhǎng gōngzī	naik gaji	xf
+降薪		jiàngxīn	potong gaji; gaji turun	xt
+升职加薪	升職加薪	shēngzhí jiāxīn	naik jabatan dan naik gaji	xf
+职场新人	職場新人	zhíchǎng xīnrén	pegawai baru; orang baru di dunia kerja	xf
+职业规划	職業規劃	zhíyè guīhuà	perencanaan karier	xf
+工作经验	工作經驗	gōngzuò jīngyàn	pengalaman kerja	xf
+工作效率		gōngzuò xiàolǜ	efisiensi kerja	xf
+工作压力	工作壓力	gōngzuò yālì	tekanan kerja	xf
+打卡机	打卡機	dǎkǎjī	mesin absensi	xt
+出差补贴	出差補貼	chūchāi bǔtiē	uang dinas; tunjangan perjalanan dinas	xf
+报销单	報銷單	bàoxiāodān	formulir penggantian biaya	xt
+会议记录	會議記錄	huìyì jìlù	catatan rapat	xf
+会议纪要	會議紀要	huìyì jìyào	notulen rapat	xf
+早会	早會	zǎohuì	rapat pagi	xt
+晨会	晨會	chénhuì	rapat pagi	xt
+年终总结	年終總結	niánzhōng zǒngjié	laporan akhir tahun	xf
+工作总结	工作總結	gōngzuò zǒngjié	rangkuman kerja	xf
+汇报工作	匯報工作	huìbào gōngzuò	melaporkan pekerjaan	xf
+赶进度	趕進度	gǎn jìndù	mengejar target waktu	xf
+团队合作	團隊合作	tuánduì hézuò	kerja sama tim	xf
+潜在客户	潛在客戶	qiánzài kèhù	calon pelanggan	xf
+大客户	大客戶	dà kèhù	pelanggan besar	xf
+商业计划书	商業計劃書	shāngyè jìhuàshū	rencana bisnis; proposal usaha	xf
+营业执照	營業執照	yíngyè zhízhào	surat izin usaha	xf
+市场调研	市場調研	shìchǎng diàoyán	riset pasar	xf
+扫描件	掃描件	sǎomiáojiàn	hasil pindaian; berkas scan	xt
+修正带	修正帶	xiūzhèngdài	pita koreksi; correction tape	xt
+奶盖	奶蓋	nǎigài	busa krim keju di atas teh; cheese foam	xt
+水果茶		shuǐguǒchá	teh buah	xt
+气泡水	氣泡水	qìpàoshuǐ	air soda; air berkarbonasi	xt
+温开水	溫開水	wēn kāishuǐ	air hangat (sudah dimasak)	xf
+少冰		shǎo bīng	es sedikit; kurang es	xf
+多冰		duō bīng	es banyak	xf
+半糖		bàn táng	gula setengah	xf
+三分糖		sān fēn táng	gula 30%	xf
+五分糖		wǔ fēn táng	gula 50%	xf
+七分糖		qī fēn táng	gula 70%	xf
+全糖		quán táng	gula normal; gula penuh	xf
+微糖		wēi táng	sedikit gula	xf
+少糖		shǎo táng	kurang manis; gula dikurangi	xf
+加糖		jiā táng	pakai gula; menambah gula	xf
+不加糖		bù jiā táng	tanpa gula	xf
+中杯		zhōngbēi	gelas ukuran sedang	xt
+大杯		dàbēi	gelas ukuran besar	xt
+小杯		xiǎobēi	gelas ukuran kecil	xt
+超大杯		chāodàbēi	gelas ukuran ekstra besar	xt
+冰美式		bīng měishì	es americano; es kopi hitam	xf
+燕麦拿铁	燕麥拿鐵	yànmài nátiě	oat latte; latte susu gandum	xf
+手冲咖啡	手沖咖啡	shǒuchōng kāfēi	kopi seduh manual; pour over	xf
+阿拉比卡		ālābǐkǎ	arabika (kopi)	xt
+低因咖啡		dīyīn kāfēi	kopi rendah kafeina	xf
+燕麦奶	燕麥奶	yànmàinǎi	susu oat	xt
+脱脂牛奶	脫脂牛奶	tuōzhī niúnǎi	susu tanpa lemak	xf
+全脂牛奶		quánzhī niúnǎi	susu murni berlemak penuh; full cream	xf
+鲜牛奶	鮮牛奶	xiān niúnǎi	susu segar	xf
+鲜榨果汁	鮮榨果汁	xiānzhà guǒzhī	jus buah segar	xf
+甘蔗汁		gānzhèzhī	air tebu; es tebu	xt
+碳酸饮料	碳酸飲料	tànsuān yǐnliào	minuman bersoda	xf
+冬阴功	冬陰功	dōngyīngōng	tom yam	xt
+泰式奶茶		tàishì nǎichá	teh tarik Thailand; Thai tea	xf
+麻辣火锅	麻辣火鍋	málà huǒguō	hotpot pedas khas Sichuan	xf
+清汤锅	清湯鍋	qīngtāngguō	hotpot kuah bening	xt
+火锅底料	火鍋底料	huǒguō dǐliào	bumbu kuah hotpot	xf
+蘸料		zhànliào	saus celup; cocolan	xt
+麻辣香锅	麻辣香鍋	málà xiāngguō	tumis campur bumbu mala	xf
+冒菜		màocài	sayur dan daging rebus kuah mala	xt
+烤鱼	烤魚	kǎoyú	ikan bakar	xt
+酸菜鱼	酸菜魚	suāncàiyú	ikan kuah sawi asin	xt
+水煮肉片		shuǐzhǔ ròupiàn	irisan daging kuah cabai (Sichuan)	xf
+糖醋排骨		tángcù páigǔ	iga asam manis	xf
+红烧排骨	紅燒排骨	hóngshāo páigǔ	iga masak kecap	xf
+黄焖鸡	黃燜雞	huángmènjī	semur ayam (Shandong)	xt
+手撕鸡	手撕雞	shǒusījī	ayam suwir	xt
+盐焗鸡	鹽焗雞	yánjújī	ayam panggang garam	xt
+炸鸡排	炸雞排	zhájīpái	ayam goreng tepung pipih; chicken steak	xt
+鸭脖	鴨脖	yābó	leher bebek berbumbu	xt
+卤肉饭	滷肉飯	lǔròufàn	nasi daging kecap (Taiwan)	xt
+皮蛋瘦肉粥		pídàn shòuròuzhōu	bubur telur pitan dan daging	xf
+小米粥		xiǎomǐzhōu	bubur jawawut	xt
+肉包		ròubāo	bakpao isi daging	xt
+菜包		càibāo	bakpao isi sayur	xt
+灌汤包	灌湯包	guàntāngbāo	bakpao isi kuah; soup dumpling	xt
+煎饼果子	煎餅果子	jiānbǐng guǒzi	dadar gulung isi (jajanan Tianjin)	xf
+炒河粉		chǎo héfěn	kwetiau goreng	xf
+炒米粉		chǎo mǐfěn	bihun goreng	xf
+兰州拉面	蘭州拉麵	lánzhōu lāmiàn	mi tarik Lanzhou	xf
+重庆小面	重慶小麵	chóngqìng xiǎomiàn	mi pedas Chongqing	xf
+桂林米粉		guìlín mǐfěn	bihun Guilin	xf
+烧鹅	燒鵝	shāo'é	angsa panggang	xt
+煲仔饭	煲仔飯	bāozǎifàn	nasi klepot; nasi claypot	xt
+咖喱饭	咖喱飯	gālífàn	nasi kari	xt
+石锅拌饭	石鍋拌飯	shíguō bànfàn	bibimbap; nasi campur mangkuk batu	xf
+炒年糕		chǎo niángāo	tumis kue beras; tteokbokki	xf
+韩式炸鸡	韓式炸雞	hánshì zhájī	ayam goreng Korea	xf
+越南河粉		yuènán héfěn	pho; mi beras Vietnam	xf
+几分熟	幾分熟	jǐ fēn shú	mau matang seberapa (steik)	xf
+华夫饼	華夫餅	huáfūbǐng	wafel	xt
+双皮奶	雙皮奶	shuāngpínǎi	puding susu Kanton	xt
+杨枝甘露	楊枝甘露	yángzhī gānlù	dessert mangga, sagu, dan jeruk bali	xf
+生日蛋糕		shēngrì dàngāo	kue ulang tahun	xf
+速冻水饺	速凍水餃	sùdòng shuǐjiǎo	pangsit beku	xf
+速冻食品	速凍食品	sùdòng shípǐn	makanan beku; frozen food	xf
+自热火锅	自熱火鍋	zìrè huǒguō	hotpot instan yang memanas sendiri	xf
+臭豆		chòudòu	petai; pete	xt
+土豆饼	土豆餅	tǔdòubǐng	perkedel kentang	xt
+绿豆饼	綠豆餅	lǜdòubǐng	kue kacang hijau; bakpia kacang hijau	xt
+豆沙饼	豆沙餅	dòushābǐng	kue isi kacang merah; bakpia	xt
+木薯粉		mùshǔfěn	tepung tapioka; tepung kanji	xt
+荞麦面	蕎麥麵	qiáomàimiàn	mi soba; mi gandum kuda	xt
+椰奶鸡肉	椰奶雞肉	yēnǎi jīròu	opor ayam; ayam kuah santan	xf
+炖菠萝蜜	燉菠蘿蜜	dùn bōluómì	gudeg; nangka muda masak manis	xf
+炸鱼饼	炸魚餅	zhá yúbǐng	pempek goreng; otak-otak goreng	xf
+棕榈汁	棕櫚汁	zōnglǘzhī	nira; air nira	xt
+金酸枣	金酸棗	jīnsuānzǎo	kedondong	xt
+兰撒果	蘭撒果	lánsāguǒ	langsat; duku	xt
+辣木		làmù	kelor; daun kelor	xt
+诺丽果	諾麗果	nuòlìguǒ	mengkudu; buah noni	xt
+点外卖	點外賣	diǎn wàimài	pesan antar makanan	xf
+叫外卖	叫外賣	jiào wàimài	pesan antar makanan	xf
+打包盒		dǎbāohé	kotak bungkus makanan	xt
+自带餐具	自帶餐具	zìdài cānjù	membawa alat makan sendiri	xf
+一次性筷子		yīcìxìng kuàizi	sumpit sekali pakai	xf
+一次性餐具		yīcìxìng cānjù	alat makan sekali pakai	xf
+一次性用品		yīcìxìng yòngpǐn	barang sekali pakai	xf
+纸吸管	紙吸管	zhǐ xīguǎn	sedotan kertas	xf
+扫码点餐	掃碼點餐	sǎomǎ diǎncān	pesan makanan lewat kode QR	xf
+推荐菜	推薦菜	tuījiàncài	menu andalan yang disarankan	xt
+特色菜		tèsècài	masakan khas	xt
+东北菜	東北菜	dōngběicài	masakan Tiongkok timur laut	xt
+凉菜	涼菜	liángcài	hidangan dingin	xt
+热菜	熱菜	rècài	hidangan panas	xt
+饭后甜点	飯後甜點	fànhòu tiándiǎn	makanan penutup; dessert	xf
+吃夜宵		chī yèxiāo	makan larut malam	xf
+儿童套餐	兒童套餐	értóng tàocān	paket anak	xf
+加菜		jiā cài	menambah lauk; menambah pesanan	xf
+不吃辣		bù chī là	tidak makan pedas	xf
+特辣		tè là	sangat pedas (tingkat pedas)	xf
+少放盐	少放鹽	shǎo fàng yán	garamnya sedikit saja	xf
+少油		shǎo yóu	kurangi minyak	xf
+少盐	少鹽	shǎo yán	kurangi garam	xf
+花生过敏	花生過敏	huāshēng guòmǐn	alergi kacang	xf
+海鲜过敏	海鮮過敏	hǎixiān guòmǐn	alergi makanan laut	xf
+海鲜市场	海鮮市場	hǎixiān shìchǎng	pasar ikan; pasar makanan laut	xf
+我请客	我請客	wǒ qǐngkè	saya yang traktir	xf
+分开付	分開付	fēnkāi fù	bayar masing-masing; bayar terpisah	xf
+各付各的		gè fù gè de	bayar sendiri-sendiri	xf
+取号	取號	qǔhào	mengambil nomor antrean	xt
+订座	訂座	dìngzuò	memesan tempat (di restoran)	xt
+靠窗的位子		kào chuāng de wèizi	tempat duduk dekat jendela	xf
+煤气灶	煤氣灶	méiqìzào	kompor gas	xt
+燃气灶	燃氣灶	ránqìzào	kompor gas	xt
+煤气罐	煤氣罐	méiqìguàn	tabung gas; tabung elpiji	xt
+豆浆机	豆漿機	dòujiāngjī	mesin susu kedelai	xt
+电热水壶	電熱水壺	diànrè shuǐhú	ketel listrik; pemanas air listrik	xf
+保温壶	保溫壺	bǎowēnhú	termos	xt
+保鲜盒	保鮮盒	bǎoxiānhé	kotak penyimpan makanan	xt
+保鲜袋	保鮮袋	bǎoxiāndài	kantong plastik makanan	xt
+削皮刀		xiāopídāo	pengupas (kentang, buah)	xt
+洗碗布		xǐwǎnbù	lap cuci piring	xt
+可回收垃圾		kě huíshōu lājī	sampah daur ulang	xf
+厨余垃圾	廚餘垃圾	chúyú lājī	sampah dapur; sampah organik	xf
+湿垃圾	濕垃圾	shī lājī	sampah basah	xf
+干垃圾	乾垃圾	gān lājī	sampah kering	xf
+有害垃圾		yǒuhài lājī	sampah berbahaya	xf
+冰箱贴	冰箱貼	bīngxiāngtiē	magnet kulkas	xt
+冷冻室	冷凍室	lěngdòngshì	freezer; ruang beku	xt
+冷藏室		lěngcángshì	ruang pendingin (kulkas)	xt
+花生油		huāshēngyóu	minyak kacang	xt
+椰子油		yēziyóu	minyak kelapa	xt
+辣椒油		làjiāoyóu	minyak cabai	xt
+甜面酱	甜麵醬	tiánmiànjiàng	saus tauco manis	xt
+番茄沙司		fānqié shāsī	saus tomat	xf
+彩椒		cǎijiāo	paprika	xt
+紫薯		zǐshǔ	ubi ungu	xt
+老豆腐		lǎo dòufu	tahu keras; tahu padat	xf
+嫩豆腐		nèn dòufu	tahu sutra; tahu lembut	xf
+甜玉米		tián yùmǐ	jagung manis	xf
+止咳药	止咳藥	zhǐkéyào	obat batuk	xt
+抗过敏药	抗過敏藥	kàng guòmǐnyào	obat alergi	xf
+酒精棉片		jiǔjīng miánpiàn	kapas alkohol; alcohol swab	xf
+电子体温计	電子體溫計	diànzǐ tǐwēnjì	termometer digital	xf
+额温枪	額溫槍	éwēnqiāng	termometer tembak	xt
+血氧仪	血氧儀	xuèyǎngyí	oksimeter; alat ukur oksigen darah	xt
+医用口罩	醫用口罩	yīyòng kǒuzhào	masker medis	xf
+戴口罩		dài kǒuzhào	memakai masker	xf
+摘口罩		zhāi kǒuzhào	melepas masker	xf
+免洗洗手液		miǎnxǐ xǐshǒuyè	hand sanitizer; pembersih tangan tanpa bilas	xf
+消毒液		xiāodúyè	cairan disinfektan	xt
+消毒水		xiāodúshuǐ	cairan disinfektan	xt
+消毒湿巾	消毒濕巾	xiāodú shījīn	tisu basah antiseptik	xf
+疫苗接种	疫苗接種	yìmiáo jiēzhòng	vaksinasi	xf
+居家隔离	居家隔離	jūjiā gélí	isolasi mandiri di rumah	xf
+新冠疫情		xīnguān yìqíng	pandemi Covid-19	xf
+发高烧	發高燒	fā gāoshāo	demam tinggi	xf
+胃不舒服		wèi bù shūfu	perut tidak enak; mag	xf
+喉咙痛	喉嚨痛	hóulóng tòng	sakit tenggorokan	xf
+喉咙疼	喉嚨疼	hóulóng téng	sakit tenggorokan	xf
+喉咙发炎	喉嚨發炎	hóulóng fāyán	radang tenggorokan	xf
+过敏性鼻炎	過敏性鼻炎	guòmǐnxìng bíyán	rinitis alergi; pilek alergi	xf
+晕车药	暈車藥	yùnchēyào	obat mabuk perjalanan	xt
+拔智齿	拔智齒	bá zhìchǐ	mencabut gigi bungsu	xf
+戴牙套		dài yátào	memakai kawat gigi; pakai behel	xf
+牙龈出血	牙齦出血	yáyín chūxuè	gusi berdarah	xf
+起疹子		qǐ zhěnzi	timbul ruam; biduran	xf
+黑头	黑頭	hēitóu	komedo	xt
+灰指甲		huīzhǐjiǎ	jamur kuku	xt
+腰痛		yāotòng	sakit pinggang	xt
+腰酸背痛		yāosuānbèitòng	pegal-pegal; pinggang dan punggung pegal	xt
+尿路感染		niàolù gǎnrǎn	infeksi saluran kemih	xf
+宫颈癌	宮頸癌	gōngjǐng'ái	kanker serviks	xt
+公立医院	公立醫院	gōnglì yīyuàn	rumah sakit pemerintah	xf
+私立医院	私立醫院	sīlì yīyuàn	rumah sakit swasta	xf
+综合医院	綜合醫院	zōnghé yīyuàn	rumah sakit umum	xf
+挂号费	掛號費	guàhàofèi	biaya pendaftaran (rumah sakit)	xt
+挂号处	掛號處	guàhàochù	loket pendaftaran (rumah sakit)	xt
+预约挂号	預約掛號	yùyuē guàhào	daftar berobat dengan janji	xf
+专家号	專家號	zhuānjiāhào	nomor antrean dokter spesialis	xt
+住院费	住院費	zhùyuànfèi	biaya rawat inap	xt
+口腔科		kǒuqiāngkē	poli gigi dan mulut	xt
+耳鼻喉科		ěrbíhóukē	poli THT; telinga hidung tenggorokan	xt
+心理科		xīnlǐkē	poli psikologi	xt
+中医科	中醫科	zhōngyīkē	poli pengobatan tradisional Tiongkok	xt
+主治医生	主治醫生	zhǔzhì yīshēng	dokter yang merawat	xf
+主任医师	主任醫師	zhǔrèn yīshī	dokter kepala	xf
+实习医生	實習醫生	shíxí yīshēng	dokter koas; dokter magang	xf
+家庭医生	家庭醫生	jiātíng yīshēng	dokter keluarga	xf
+私人医生	私人醫生	sīrén yīshēng	dokter pribadi	xf
+护士长	護士長	hùshìzhǎng	kepala perawat	xt
+病历本	病歷本	bìnglìběn	buku riwayat pasien; buku berobat	xt
+取药	取藥	qǔ yào	mengambil obat	xf
+饭前	飯前	fàn qián	sebelum makan	xf
+饭后	飯後	fàn hòu	sesudah makan	xf
+一日三次		yī rì sān cì	tiga kali sehari (minum obat)	xf
+一天三次		yī tiān sān cì	tiga kali sehari	xf
+体检报告	體檢報告	tǐjiǎn bàogào	hasil pemeriksaan kesehatan; hasil medical check-up	xf
+入职体检	入職體檢	rùzhí tǐjiǎn	tes kesehatan masuk kerja	xf
+检查结果	檢查結果	jiǎnchá jiéguǒ	hasil pemeriksaan	xf
+诊断书	診斷書	zhěnduànshū	surat diagnosis dokter	xt
+医药费	醫藥費	yīyàofèi	biaya berobat	xt
+叫救护车	叫救護車	jiào jiùhùchē	memanggil ambulans	xf
+心肺复苏	心肺復甦	xīnfèi fùsū	resusitasi jantung paru; CPR	xf
+钙片	鈣片	gàipiàn	tablet kalsium	xt
+保健品		bǎojiànpǐn	suplemen kesehatan	xt
+补身体	補身體	bǔ shēntǐ	memulihkan badan dengan makanan bergizi	xf
+来月经	來月經	lái yuèjīng	datang bulan; haid	xf
+月经不调	月經不調	yuèjīng bùtiáo	haid tidak teratur	xf
+护垫	護墊	hùdiàn	pantyliner; pembalut tipis	xt
+月经杯	月經杯	yuèjīngbēi	cawan menstruasi; menstrual cup	xt
+自然分娩		zìrán fēnmiǎn	melahirkan normal	xf
+婴儿油	嬰兒油	yīng'éryóu	minyak bayi; baby oil	xt
+健身教练	健身教練	jiànshēn jiàoliàn	pelatih kebugaran; personal trainer	xf
+健身卡		jiànshēnkǎ	kartu anggota gym	xt
+减肥药	減肥藥	jiǎnféiyào	obat pelangsing	xt
+增肌		zēngjī	menambah massa otot	xt
+小肚子		xiǎodùzi	perut bagian bawah; perut buncit kecil	xt
+身材好		shēncái hǎo	badannya bagus	xf
+体脂率	體脂率	tǐzhīlǜ	persentase lemak tubuh	xt
+低卡		dī kǎ	rendah kalori	xf
+开合跳	開合跳	kāihétiào	jumping jack; lompat bintang	xt
+无氧运动	無氧運動	wúyǎng yùndòng	olahraga anaerobik	xf
+力量训练	力量訓練	lìliàng xùnliàn	latihan kekuatan; latihan beban	xf
+热身运动	熱身運動	rèshēn yùndòng	pemanasan	xf
+半程马拉松	半程馬拉松	bànchéng mǎlāsōng	setengah maraton; half marathon	xf
+深潜	深潛	shēnqián	menyelam dalam	xt
+潜水证	潛水證	qiánshuǐzhèng	sertifikat menyelam	xt
+羽毛球拍		yǔmáoqiúpāi	raket bulu tangkis	xt
+四分之一决赛	四分之一決賽	sì fēn zhī yī juésài	perempat final	xf
+拉拉队	拉拉隊	lālāduì	pemandu sorak	xt
+运动裤	運動褲	yùndòngkù	celana olahraga	xt
+健身操		jiànshēncāo	senam; aerobik	xt
+网球运动员	網球運動員	wǎngqiú yùndòngyuán	petenis; pemain tenis	xf
+网球选手	網球選手	wǎngqiú xuǎnshǒu	petenis	xf
+体育精神	體育精神	tǐyù jīngshen	sportivitas; semangat olahraga	xf
+冲浪者	衝浪者	chōnglàngzhě	peselancar	xt
+棒球帽		bàngqiúmào	topi bisbol	xt
+租房子		zū fángzi	menyewa rumah	xf
+租房合同		zūfáng hétóng	kontrak sewa rumah	xf
+合租室友		hézū shìyǒu	teman satu kontrakan	xf
+单间	單間	dānjiān	kamar satu ruangan; kamar pribadi	xt
+一室一厅	一室一廳	yī shì yī tīng	rumah satu kamar tidur dan satu ruang tamu	xf
+两室一厅	兩室一廳	liǎng shì yī tīng	rumah dua kamar tidur dan satu ruang tamu	xf
+三室一厅	三室一廳	sān shì yī tīng	rumah tiga kamar tidur dan satu ruang tamu	xf
+精装修	精裝修	jīngzhuāngxiū	sudah direnovasi lengkap (rumah)	xt
+样板间	樣板間	yàngbǎnjiān	rumah contoh; unit contoh	xt
+采光好	採光好	cǎiguāng hǎo	banyak cahaya matahari masuk	xf
+淋浴房		línyùfáng	bilik pancuran	xt
+智能马桶	智能馬桶	zhìnéng mǎtǒng	kloset pintar	xf
+马桶盖	馬桶蓋	mǎtǒnggài	tutup kloset	xt
+燃气热水器	燃氣熱水器	ránqì rèshuǐqì	pemanas air gas	xf
+电热水器	電熱水器	diàn rèshuǐqì	pemanas air listrik	xf
+太阳能热水器	太陽能熱水器	tàiyángnéng rèshuǐqì	pemanas air tenaga surya	xf
+鞋柜	鞋櫃	xiéguì	lemari sepatu; rak sepatu	xt
+电视柜	電視櫃	diànshìguì	lemari TV	xt
+餐椅		cānyǐ	kursi makan	xt
+遮光窗帘	遮光窗簾	zhēguāng chuānglián	gorden penahan cahaya; blackout	xf
+地垫	地墊	dìdiàn	keset; alas lantai	xt
+转换插头	轉換插頭	zhuǎnhuàn chātóu	adaptor colokan	xf
+马桶堵了	馬桶堵了	mǎtǒng dǔ le	klosetnya mampet	xf
+下水道堵了		xiàshuǐdào dǔ le	saluran air mampet	xf
+维修师傅	維修師傅	wéixiū shīfu	tukang servis	xf
+物业公司	物業公司	wùyè gōngsī	perusahaan pengelola gedung atau perumahan	xf
+电费	電費	diànfèi	tagihan listrik; biaya listrik	xt
+水电费	水電費	shuǐdiànfèi	tagihan air dan listrik	xt
+燃气费	燃氣費	ránqìfèi	tagihan gas	xt
+网费	網費	wǎngfèi	biaya internet	xt
+中介费	中介費	zhōngjièfèi	biaya perantara; komisi agen	xt
+搬家公司		bānjiā gōngsī	perusahaan jasa pindahan	xf
+装修公司	裝修公司	zhuāngxiū gōngsī	perusahaan renovasi; kontraktor interior	xf
+刷墙	刷牆	shuā qiáng	mengecat tembok	xf
+木地板		mùdìbǎn	lantai kayu	xt
+空调遥控器	空調遙控器	kōngtiáo yáokòngqì	remote AC	xf
+取暖器		qǔnuǎnqì	pemanas ruangan	xt
+滚筒洗衣机	滾筒洗衣機	gǔntǒng xǐyījī	mesin cuci bukaan depan	xf
+晒衣服	曬衣服	shài yīfu	menjemur pakaian	xf
+收衣服		shōu yīfu	mengangkat jemuran	xf
+叠被子	疊被子	dié bèizi	melipat selimut	xf
+挂烫机	掛燙機	guàtàngjī	setrika uap gantung	xt
+熨衣服		yù yīfu	menyetrika pakaian	xf
+干洗店	乾洗店	gānxǐdiàn	tempat cuci kering; dry clean	xt
+扔垃圾		rēng lājī	membuang sampah	xf
+驱蚊液	驅蚊液	qūwényè	cairan antinyamuk; losion antinyamuk	xt
+蟑螂药	蟑螂藥	zhānglángyào	obat kecoak	xt
+老鼠药	老鼠藥	lǎoshǔyào	racun tikus	xt
+密码门锁	密碼門鎖	mìmǎ ménsuǒ	kunci pintu dengan kata sandi	xf
+智能门锁	智能門鎖	zhìnéng ménsuǒ	kunci pintu pintar	xf
+指纹锁	指紋鎖	zhǐwénsuǒ	kunci sidik jari	xt
+可视门铃	可視門鈴	kěshì ménlíng	bel pintu berkamera	xf
+备用钥匙	備用鑰匙	bèiyòng yàoshi	kunci cadangan	xf
+忘带钥匙	忘帶鑰匙	wàng dài yàoshi	lupa membawa kunci	xf
+保洁阿姨	保潔阿姨	bǎojié āyí	ibu petugas kebersihan	xf
+地下车库	地下車庫	dìxià chēkù	garasi bawah tanah	xf
+地下停车场	地下停車場	dìxià tíngchēchǎng	parkir bawah tanah	xf
+电梯坏了	電梯壞了	diàntī huài le	liftnya rusak	xf
+叫车软件	叫車軟件	jiàochē ruǎnjiàn	aplikasi pesan kendaraan; aplikasi ojek online	xf
+共享单车	共享單車	gòngxiǎng dānchē	sepeda sewa berbagi	xf
+共享汽车	共享汽車	gòngxiǎng qìchē	mobil sewa berbagi	xf
+共享充电宝	共享充電寶	gòngxiǎng chōngdiànbǎo	power bank sewaan	xf
+电动自行车	電動自行車	diàndòng zìxíngchē	sepeda listrik	xf
+电动汽车	電動汽車	diàndòng qìchē	mobil listrik	xf
+电动摩托车	電動摩托車	diàndòng mótuōchē	motor listrik	xf
+新能源汽车	新能源汽車	xīnnéngyuán qìchē	kendaraan energi baru (listrik dan hibrida)	xf
+混合动力	混合動力	hùnhé dònglì	hibrida; hybrid	xf
+换电站	換電站	huàndiànzhàn	stasiun tukar baterai	xt
+戴头盔	戴頭盔	dài tóukuī	memakai helm	xf
+考驾照	考駕照	kǎo jiàzhào	ujian SIM	xf
+学车	學車	xuéchē	belajar menyetir	xt
+练车	練車	liànchē	latihan menyetir	xt
+新手司机	新手司機	xīnshǒu sījī	sopir baru; pengemudi pemula	xf
+违章停车	違章停車	wéizhāng tíngchē	parkir sembarangan	xf
+查酒驾	查酒駕	chá jiǔjià	razia pengemudi mabuk	xf
+靠边停车	靠邊停車	kào biān tíngchē	menepi; berhenti di pinggir jalan	xf
+倒车影像	倒車影像	dǎochē yǐngxiàng	kamera mundur (mobil)	xf
+侧方停车	側方停車	cèfāng tíngchē	parkir paralel	xf
+停车费	停車費	tíngchēfèi	uang parkir	xt
+停车票	停車票	tíngchēpiào	karcis parkir	xt
+堵在路上		dǔ zài lùshang	terjebak macet di jalan	xf
+走错路	走錯路	zǒu cuò lù	salah jalan	xf
+导航仪	導航儀	dǎohángyí	alat navigasi; GPS	xt
+儿童座椅	兒童座椅	értóng zuòyǐ	kursi mobil untuk anak; car seat	xf
+车牌号	車牌號	chēpáihào	nomor pelat kendaraan	xt
+换轮胎	換輪胎	huàn lúntāi	ganti ban	xf
+出车祸	出車禍	chū chēhuò	mengalami kecelakaan lalu lintas	xf
+地铁口	地鐵口	dìtiěkǒu	pintu masuk stasiun MRT	xt
+地铁卡	地鐵卡	dìtiěkǎ	kartu MRT	xt
+几号线	幾號線	jǐ hàoxiàn	jalur nomor berapa (MRT)	xf
+换乘站	換乘站	huànchéngzhàn	stasiun transit	xt
+首班车	首班車	shǒubānchē	kereta atau bus pertama	xt
+坐过站	坐過站	zuò guò zhàn	kelewatan turun; kebablasan halte	xf
+到站		dàozhàn	tiba di stasiun atau halte	xt
+起点站	起點站	qǐdiǎnzhàn	stasiun awal	xt
+过安检	過安檢	guò ānjiǎn	melewati pemeriksaan keamanan	xf
+高铁站	高鐵站	gāotiězhàn	stasiun kereta cepat	xt
+高铁票	高鐵票	gāotiěpiào	tiket kereta cepat	xt
+一等座		yīděngzuò	kursi kelas satu (kereta cepat)	xt
+二等座		èrděngzuò	kursi kelas dua (kereta cepat)	xt
+商务座	商務座	shāngwùzuò	kursi bisnis (kereta cepat)	xt
+站票		zhànpiào	tiket berdiri	xt
+无座	無座	wúzuò	tanpa tempat duduk	xt
+候车厅	候車廳	hòuchētīng	ruang tunggu (stasiun)	xt
+检票口	檢票口	jiǎnpiàokǒu	pintu pemeriksaan tiket	xt
+长途汽车站	長途汽車站	chángtú qìchēzhàn	terminal bus antarkota	xf
+机场大巴	機場大巴	jīchǎng dàbā	bus bandara	xf
+旅游大巴	旅遊大巴	lǚyóu dàbā	bus wisata	xf
+通勤者		tōngqínzhě	komuter; penglaju	xt
+特价机票	特價機票	tèjià jīpiào	tiket pesawat promo	xf
+往返机票	往返機票	wǎngfǎn jīpiào	tiket pesawat pulang pergi	xf
+航班号	航班號	hángbānhào	nomor penerbangan	xt
+国内航班	國內航班	guónèi hángbān	penerbangan domestik	xf
+国际航班	國際航班	guójì hángbān	penerbangan internasional	xf
+廉价航空	廉價航空	liánjià hángkōng	maskapai murah; budget airline	xf
+航班延误	航班延誤	hángbān yánwù	penerbangan tertunda; delay	xf
+航班取消		hángbān qǔxiāo	penerbangan dibatalkan	xf
+登机时间	登機時間	dēngjī shíjiān	waktu naik pesawat	xf
+网上值机	網上值機	wǎngshang zhíjī	check-in online	xf
+自助值机	自助值機	zìzhù zhíjī	check-in mandiri	xf
+值机柜台	值機櫃檯	zhíjī guìtái	konter check-in	xf
+选座	選座	xuǎn zuò	memilih kursi	xf
+靠过道的座位	靠過道的座位	kào guòdào de zuòwèi	kursi dekat lorong	xf
+行李额	行李額	xíngli'é	jatah bagasi	xt
+行李超重		xíngli chāozhòng	bagasi kelebihan berat	xf
+随身行李	隨身行李	suíshēn xíngli	barang bawaan kabin	xf
+手提行李		shǒutí xíngli	bagasi tangan	xf
+登机箱	登機箱	dēngjīxiāng	koper kabin	xt
+行李牌		xínglipái	label bagasi	xt
+行李提取处	行李提取處	xíngli tíqǔchù	tempat pengambilan bagasi	xf
+取行李		qǔ xíngli	mengambil bagasi	xf
+行李丢了	行李丟了	xíngli diū le	bagasi hilang	xf
+失物招领处	失物招領處	shīwù zhāolǐngchù	tempat barang hilang; lost and found	xf
+免税店	免稅店	miǎnshuìdiàn	toko bebas bea; duty free	xt
+过海关	過海關	guò hǎiguān	melewati bea cukai	xf
+海关申报	海關申報	hǎiguān shēnbào	pernyataan bea cukai	xf
+入境卡		rùjìngkǎ	kartu kedatangan	xt
+护照照片	護照照片	hùzhào zhàopiàn	foto paspor	xf
+办签证	辦簽證	bàn qiānzhèng	mengurus visa	xf
+旅游签证	旅遊簽證	lǚyóu qiānzhèng	visa turis	xf
+工作签证	工作簽證	gōngzuò qiānzhèng	visa kerja	xf
+学生签证	學生簽證	xuéshēng qiānzhèng	visa pelajar	xf
+商务签证	商務簽證	shāngwù qiānzhèng	visa bisnis	xf
+电子签证	電子簽證	diànzǐ qiānzhèng	visa elektronik; e-visa	xf
+签证延期	簽證延期	qiānzhèng yánqī	perpanjangan visa	xf
+签证过期	簽證過期	qiānzhèng guòqī	visa habis masa berlaku	xf
+居留许可	居留許可	jūliú xǔkě	izin tinggal; KITAS	xf
+工作许可	工作許可	gōngzuò xǔkě	izin kerja	xf
+禁止出境		jìnzhǐ chūjìng	dilarang ke luar negeri; dicekal	xf
+五星级酒店	五星級酒店	wǔ xīngjí jiǔdiàn	hotel bintang lima	xf
+青年旅社		qīngnián lǚshè	hostel; penginapan anak muda	xf
+度假酒店		dùjià jiǔdiàn	hotel resor	xf
+预订房间	預訂房間	yùdìng fángjiān	memesan kamar	xf
+三人间	三人間	sānrénjiān	kamar untuk tiga orang	xt
+家庭房		jiātíngfáng	kamar keluarga	xt
+海景房		hǎijǐngfáng	kamar pemandangan laut	xt
+总统套房	總統套房	zǒngtǒng tàofáng	kamar presidential suite	xf
+加床		jiā chuáng	tambah kasur; extra bed	xf
+房号	房號	fánghào	nomor kamar	xt
+行李寄存		xíngli jìcún	penitipan barang	xf
+寄存行李		jìcún xíngli	menitipkan barang bawaan	xf
+办理入住	辦理入住	bànlǐ rùzhù	check-in hotel	xf
+办理退房	辦理退房	bànlǐ tuìfáng	check-out hotel	xf
+延迟退房	延遲退房	yánchí tuìfáng	check-out lebih lambat; late check-out	xf
+含早餐		hán zǎocān	termasuk sarapan	xf
+早餐券		zǎocānquàn	kupon sarapan	xt
+跟团	跟團	gēntuán	ikut rombongan tur	xt
+周边游	周邊遊	zhōubiānyóu	wisata di sekitar kota	xt
+出国旅游	出國旅遊	chūguó lǚyóu	berwisata ke luar negeri	xf
+蜜月旅行		mìyuè lǚxíng	bulan madu; perjalanan bulan madu	xf
+毕业旅行	畢業旅行	bìyè lǚxíng	jalan-jalan kelulusan	xf
+说走就走	說走就走	shuō zǒu jiù zǒu	langsung berangkat tanpa rencana	xf
+旅游攻略	旅遊攻略	lǚyóu gōnglüè	panduan wisata	xf
+做攻略		zuò gōnglüè	menyusun rencana perjalanan	xf
+行程表		xíngchéngbiǎo	jadwal perjalanan; itinerari	xt
+网红景点	網紅景點	wǎnghóng jǐngdiǎn	tempat wisata viral	xf
+门票价格	門票價格	ménpiào jiàgé	harga tiket masuk	xf
+学生票	學生票	xuéshēngpiào	tiket pelajar	xt
+儿童票	兒童票	értóngpiào	tiket anak	xt
+半价票	半價票	bànjiàpiào	tiket setengah harga	xt
+免费入场	免費入場	miǎnfèi rùchǎng	masuk gratis	xf
+开放时间	開放時間	kāifàng shíjiān	jam buka	xf
+游客中心	遊客中心	yóukè zhōngxīn	pusat informasi wisatawan	xf
+小长假	小長假	xiǎochángjià	libur panjang akhir pekan	xt
+拍照打卡		pāizhào dǎkǎ	berfoto di tempat terkenal	xf
+帮忙拍照	幫忙拍照	bāngmáng pāizhào	tolong fotokan	xf
+海盗船	海盜船	hǎidàochuán	kora-kora (wahana) / kapal bajak laut	xt
+科技馆	科技館	kējìguǎn	museum sains dan teknologi	xt
+演唱会门票	演唱會門票	yǎnchànghuì ménpiào	tiket konser	xf
+桌游店	桌遊店	zhuōyóudiàn	kafe permainan papan; board game	xt
+狼人杀	狼人殺	lángrénshā	permainan werewolf	xt
+按摩店		ànmódiàn	panti pijat	xt
+看日出		kàn rìchū	melihat matahari terbit	xf
+看日落		kàn rìluò	melihat matahari terbenam	xf
+古镇	古鎮	gǔzhèn	kota tua; kota kuno	xt
+小吃摊	小吃攤	xiǎochītān	kaki lima makanan; angkringan	xt
+最高气温	最高氣溫	zuìgāo qìwēn	suhu tertinggi	xf
+最低气温	最低氣溫	zuìdī qìwēn	suhu terendah	xf
+零上		língshàng	di atas nol (derajat)	xt
+防晒衣	防曬衣	fángshàiyī	jaket pelindung matahari	xt
+遮阳伞	遮陽傘	zhēyángsǎn	payung peneduh; payung matahari	xt
+遮阳帽	遮陽帽	zhēyángmào	topi pelindung matahari	xt
+晴转多云	晴轉多雲	qíng zhuǎn duōyún	cerah lalu berawan	xf
+下雨天		xiàyǔtiān	hari hujan	xt
+中雨		zhōngyǔ	hujan sedang	xt
+梅雨季节	梅雨季節	méiyǔ jìjié	musim hujan plum (Tiongkok timur, Juni–Juli)	xf
+空气质量	空氣質量	kōngqì zhìliàng	kualitas udara	xf
+空气质量指数	空氣質量指數	kōngqì zhìliàng zhǐshù	indeks kualitas udara	xf
+发洪水	發洪水	fā hóngshuǐ	kebanjiran; terjadi banjir	xf
+山体滑坡	山體滑坡	shāntǐ huápō	tanah longsor	xf
+火山喷发	火山噴發	huǒshān pēnfā	gunung meletus; letusan gunung berapi	xf
+森林火灾	森林火災	sēnlín huǒzāi	kebakaran hutan	xf
+毁林	毀林	huǐlín	penebangan hutan; deforestasi	xt
+碳达峰	碳達峰	tàndáfēng	puncak emisi karbon	xt
+可再生能源		kězàishēng néngyuán	energi terbarukan	xf
+风力发电	風力發電	fēnglì fādiàn	pembangkit listrik tenaga angin	xf
+环保袋	環保袋	huánbǎodài	tas belanja ramah lingkungan	xt
+塑料瓶		sùliàopíng	botol plastik	xt
+可降解		kějiàngjiě	dapat terurai	xt
+回收利用		huíshōu lìyòng	daur ulang	xf
+节能减排	節能減排	jiénéng jiǎnpái	hemat energi dan kurangi emisi	xf
+节约用水	節約用水	jiéyuē yòngshuǐ	hemat air	xf
+节约用电	節約用電	jiéyuē yòngdiàn	hemat listrik	xf
+海平面上升		hǎipíngmiàn shàngshēng	naiknya permukaan laut	xf
+噪音污染		zàoyīn wūrǎn	polusi suara	xf
+海洋生物		hǎiyáng shēngwù	makhluk laut	xf
+濒危动物	瀕危動物	bīnwēi dòngwù	hewan terancam punah	xf
+保护环境	保護環境	bǎohù huánjìng	melindungi lingkungan	xf
+保护动物	保護動物	bǎohù dòngwù	melindungi hewan	xf
+新鲜空气	新鮮空氣	xīnxiān kōngqì	udara segar	xf
+蓝天白云	藍天白雲	lántiān báiyún	langit biru dan awan putih	xf
+相亲对象	相親對象	xiāngqīn duìxiàng	calon pasangan hasil perjodohan	xf
+交友软件	交友軟件	jiāoyǒu ruǎnjiàn	aplikasi cari teman atau kencan	xf
+追女生		zhuī nǚshēng	mengejar cewek; mendekati perempuan	xf
+追求者		zhuīqiúzhě	pengagum; orang yang mendekati (asmara)	xt
+异国恋	異國戀	yìguóliàn	hubungan asmara beda negara	xt
+办公室恋情	辦公室戀情	bàngōngshì liànqíng	percintaan di kantor	xf
+好兄弟		hǎo xiōngdì	sahabat karib (laki-laki); bro	xf
+订婚戒指	訂婚戒指	dìnghūn jièzhi	cincin tunangan	xf
+结婚戒指	結婚戒指	jiéhūn jièzhi	cincin kawin	xf
+离婚证	離婚證	líhūnzhèng	akta cerai	xt
+婚纱照	婚紗照	hūnshāzhào	foto pernikahan; foto prewedding	xt
+喝喜酒		hē xǐjiǔ	menghadiri pesta pernikahan; kondangan	xf
+婚前协议	婚前協議	hūnqián xiéyì	perjanjian pranikah	xf
+婚前财产	婚前財產	hūnqián cáichǎn	harta sebelum menikah	xf
+婆媳关系	婆媳關系	póxí guānxì	hubungan mertua dan menantu perempuan	xf
+丁克族		dīngkèzú	pasangan yang memilih tidak punya anak	xt
+晚婚		wǎnhūn	menikah di usia matang; telat menikah	xt
+夫妻俩	夫妻倆	fūqīliǎ	suami istri berdua	xt
+亲兄弟	親兄弟	qīnxiōngdì	saudara laki-laki kandung	xt
+亲姐妹	親姐妹	qīnjiěmèi	saudara perempuan kandung	xt
+养父母	養父母	yǎngfùmǔ	orang tua angkat	xt
+大家族		dàjiāzú	keluarga besar	xt
+小宝宝	小寶寶	xiǎobǎobǎo	bayi kecil; si kecil	xt
+生小孩		shēng xiǎohái	melahirkan anak; punya anak	xf
+取名字		qǔ míngzi	memberi nama	xf
+仪式感	儀式感	yíshìgǎn	rasa istimewa pada momen kecil; suasana seremonial	xt
+幸福感		xìngfúgǎn	rasa bahagia	xt
+优越感	優越感	yōuyuègǎn	rasa lebih unggul	xt
+自卑感		zìbēigǎn	rasa rendah diri; minder	xt
+新鲜感	新鮮感	xīnxiāngǎn	rasa baru; sensasi baru	xt
+参与感	參與感	cānyùgǎn	rasa ikut terlibat	xt
+神秘感		shénmìgǎn	kesan misterius	xt
+认同感	認同感	rèntónggǎn	rasa memiliki; rasa sepaham	xt
+亲切感	親切感	qīnqiègǎn	rasa akrab	xt
+正义感	正義感	zhèngyìgǎn	rasa keadilan	xt
+负面情绪	負面情緒	fùmiàn qíngxù	emosi negatif	xf
+情绪低落	情緒低落	qíngxù dīluò	murung; tidak bersemangat	xf
+情绪稳定	情緒穩定	qíngxù wěndìng	emosinya stabil	xf
+脾气好	脾氣好	píqi hǎo	sabar; tidak mudah marah	xf
+脾气不好	脾氣不好	píqi bù hǎo	pemarah; gampang marah	xf
+脾气暴躁	脾氣暴躁	píqi bàozào	temperamental; cepat naik darah	xf
+性格内向	性格內向	xìnggé nèixiàng	berkepribadian tertutup; introver	xf
+性格外向		xìnggé wàixiàng	berkepribadian terbuka; ekstrover	xf
+选择困难症	選擇困難症	xuǎnzé kùnnánzhèng	sulit memilih; selalu bingung memilih	xf
+刀子嘴豆腐心		dāozizuǐ dòufuxīn	mulutnya tajam tetapi hatinya baik	xf
+没面子	沒面子	méi miànzi	malu; kehilangan muka	xf
+给点面子	給點面子	gěi diǎn miànzi	beri muka sedikit; hargailah	xf
+高颜值	高顏值	gāoyánzhí	berwajah menarik; good-looking	xt
+有吸引力		yǒu xīyǐnlì	menarik; atraktif	xf
+吸引人		xīyǐn rén	menarik; memikat	xf
+有说服力	有說服力	yǒu shuōfúlì	meyakinkan; persuasif	xf
+有声望	有聲望	yǒu shēngwàng	terpandang; bergengsi	xf
+令人印象深刻		lìngrén yìnxiàng shēnkè	mengesankan; membuat orang terkesan	xf
+令人感动	令人感動	lìngrén gǎndòng	mengharukan	xf
+令人担心	令人擔心	lìngrén dānxīn	mengkhawatirkan	xf
+令人失望		lìngrén shīwàng	mengecewakan	xf
+令人惊讶	令人驚訝	lìngrén jīngyà	mengejutkan	xf
+令人羡慕	令人羨慕	lìngrén xiànmù	membuat iri	xf
+感到高兴	感到高興	gǎndào gāoxìng	merasa senang	xf
+感到遗憾	感到遺憾	gǎndào yíhàn	merasa menyesal; menyayangkan	xf
+有信心		yǒu xìnxīn	percaya diri; yakin	xf
+没信心	沒信心	méi xìnxīn	tidak percaya diri; tidak yakin	xf
+充满信心	充滿信心	chōngmǎn xìnxīn	penuh percaya diri	xf
+失去信心		shīqù xìnxīn	kehilangan kepercayaan diri	xf
+有耐心		yǒu nàixīn	sabar; telaten	xf
+没耐心	沒耐心	méi nàixīn	tidak sabar	xf
+不礼貌	不禮貌	bù lǐmào	tidak sopan	xf
+没道理	沒道理	méi dàolǐ	tidak masuk akal	xf
+没兴趣	沒興趣	méi xìngqù	tidak berminat	xf
+有前途		yǒu qiántú	punya masa depan cerah	xf
+没前途	沒前途	méi qiántú	tidak punya masa depan	xf
+有名气	有名氣	yǒu míngqi	terkenal; punya nama	xf
+有心事		yǒu xīnshì	ada yang dipikirkan; sedang gundah	xf
+哈哈哈		hāhāhā	hahaha; wkwkwk	xt
+我的天		wǒ de tiān	ya ampun; astaga	xf
+妈呀	媽呀	māya	aduh mak; ya ampun	xt
+完蛋了		wándàn le	habislah; celaka	xf
+惨了	慘了	cǎn le	gawat; celaka	xf
+死定了		sǐdìng le	mati aku; tamatlah riwayatku	xf
+别闹	別鬧	bié nào	jangan bercanda; jangan ribut	xf
+别逗了	別逗了	bié dòu le	jangan bercanda	xf
+开个玩笑	開個玩笑	kāi gè wánxiào	bercanda saja	xf
+逗你玩		dòu nǐ wán	cuma bercanda	xf
+我无语了	我無語了	wǒ wúyǔ le	aku sampai tidak bisa berkata-kata	xf
+笑死我了		xiàosǐ wǒ le	lucu sekali; ngakak	xf
+气死我了	氣死我了	qìsǐ wǒ le	bikin aku marah sekali	xf
+烦死了	煩死了	fánsǐ le	menyebalkan sekali	xf
+无聊死了	無聊死了	wúliáosǐ le	bosan setengah mati	xf
+累死了		lèisǐ le	capek sekali	xf
+饿死了	餓死了	èsǐ le	lapar sekali	xf
+热死了	熱死了	rèsǐ le	panas sekali	xf
+冷死了		lěngsǐ le	dingin sekali	xf
+困死了		kùnsǐ le	ngantuk sekali	xf
+吓死我了	嚇死我了	xiàsǐ wǒ le	bikin kaget saja; takut sekali aku	xf
+急死我了		jísǐ wǒ le	bikin aku cemas sekali	xf
+太难了	太難了	tài nán le	susah sekali	xf
+太卷了	太捲了	tài juǎn le	persaingannya terlalu ketat (gaul)	xf
+扎心了		zhāxīn le	menohok; nyesek (gaul)	xf
+永远的神	永遠的神	yǒngyuǎn de shén	paling hebat sepanjang masa; GOAT (gaul)	xf
+厉害了	厲害了	lìhai le	hebat; mantap	xf
+网络暴力	網絡暴力	wǎngluò bàolì	perundungan daring; cyberbullying	xf
+社会性死亡	社會性死亡	shèhuìxìng sǐwáng	malu setengah mati di depan umum (gaul)	xf
+渣女		zhānǚ	perempuan yang suka mempermainkan perasaan	xt
+直女		zhínǚ	perempuan heteroseksual; cewek yang polos dan apa adanya	xt
+妈宝男	媽寶男	mābǎonán	laki-laki anak mama	xt
+耍帅	耍帥	shuǎshuài	sok ganteng; bergaya	xt
+装酷	裝酷	zhuāngkù	sok keren	xt
+耍大牌		shuǎ dàpái	bertingkah seperti orang penting; banyak lagak	xf
+神操作		shén cāozuò	aksi luar biasa; gerakan jenius	xf
+被放鸽子	被放鴿子	bèi fàng gēzi	ditinggal ingkar janji; janji dibatalkan sepihak	xf
+走狗屎运	走狗屎運	zǒu gǒushǐyùn	beruntung sekali; hoki besar (gaul)	xf
+踩坑		cǎikēng	kena jebakan; menyesal membeli	xt
+避坑		bìkēng	menghindari pilihan yang merugikan	xt
+学位证	學位證	xuéwèizhèng	ijazah gelar	xt
+毕业证	畢業證	bìyèzhèng	ijazah kelulusan	xt
+毕业照	畢業照	bìyèzhào	foto kelulusan	xt
+毕业论文	畢業論文	bìyè lùnwén	skripsi; tugas akhir	xf
+论文答辩	論文答辯	lùnwén dábiàn	sidang skripsi; ujian tesis	xf
+查重		cháchóng	pemeriksaan plagiarisme	xt
+任课老师	任課老師	rènkè lǎoshī	guru mata pelajaran; dosen pengampu	xf
+学习委员	學習委員	xuéxí wěiyuán	seksi belajar (pengurus kelas)	xf
+课代表	課代表	kèdàibiǎo	perwakilan mata pelajaran	xt
+校园卡	校園卡	xiàoyuánkǎ	kartu mahasiswa; kartu kampus	xt
+校园网	校園網	xiàoyuánwǎng	jaringan internet kampus	xt
+校园生活	校園生活	xiàoyuán shēnghuó	kehidupan kampus; kehidupan sekolah	xf
+校园霸凌	校園霸凌	xiàoyuán bàlíng	perundungan di sekolah; bullying	xf
+校园暴力	校園暴力	xiàoyuán bàolì	kekerasan di sekolah	xf
+监考老师	監考老師	jiānkǎo lǎoshī	pengawas ujian	xf
+考试作弊	考試作弊	kǎoshì zuòbì	menyontek saat ujian	xf
+开卷考试	開卷考試	kāijuàn kǎoshì	ujian buka buku; open book	xf
+期中考试	期中考試	qīzhōng kǎoshì	ujian tengah semester; UTS	xf
+期末考试	期末考試	qīmò kǎoshì	ujian akhir semester; UAS	xf
+模拟考试	模擬考試	mónǐ kǎoshì	ujian coba; try out	xf
+全国统考	全國統考	quánguó tǒngkǎo	ujian nasional	xf
+月考		yuèkǎo	ujian bulanan	xt
+小测验	小測驗	xiǎo cèyàn	kuis; tes kecil	xf
+考满分	考滿分	kǎo mǎnfēn	dapat nilai sempurna	xf
+考砸了		kǎozá le	ujiannya gagal; nilainya jelek	xf
+成绩好	成績好	chéngjì hǎo	nilainya bagus	xf
+成绩差	成績差	chéngjì chà	nilainya jelek	xf
+学习成绩	學習成績	xuéxí chéngjì	nilai pelajaran; prestasi belajar	xf
+学习方法	學習方法	xuéxí fāngfǎ	cara belajar	xf
+学习计划	學習計劃	xuéxí jìhuà	rencana belajar	xf
+学习压力	學習壓力	xuéxí yālì	tekanan belajar	xf
+学习班	學習班	xuéxíbān	kelompok belajar; kursus	xt
+学杂费	學雜費	xuézáfèi	biaya sekolah dan lain-lain	xt
+住宿费	住宿費	zhùsùfèi	biaya asrama; biaya menginap	xt
+书本费	書本費	shūběnfèi	biaya buku	xt
+出国留学	出國留學	chūguó liúxué	kuliah di luar negeri	xf
+公费留学	公費留學	gōngfèi liúxué	kuliah di luar negeri dengan beasiswa pemerintah	xf
+自费留学	自費留學	zìfèi liúxué	kuliah di luar negeri dengan biaya sendiri	xf
+语言班	語言班	yǔyánbān	kelas bahasa	xt
+录取分数线	錄取分數線	lùqǔ fēnshùxiàn	nilai minimum penerimaan; passing grade	xf
+高考生		gāokǎoshēng	peserta ujian masuk universitas	xt
+公务员考试	公務員考試	gōngwùyuán kǎoshì	ujian pegawai negeri; tes CPNS	xf
+填志愿	填志願	tián zhìyuàn	mengisi pilihan jurusan	xf
+选专业	選專業	xuǎn zhuānyè	memilih jurusan	xf
+换专业	換專業	huàn zhuānyè	pindah jurusan	xf
+热门专业	熱門專業	rèmén zhuānyè	jurusan favorit	xf
+专业课	專業課	zhuānyèkè	mata kuliah jurusan	xt
+体育课	體育課	tǐyùkè	pelajaran olahraga	xt
+音乐课	音樂課	yīnyuèkè	pelajaran musik	xt
+美术课	美術課	měishùkè	pelajaran seni rupa	xt
+数学课	數學課	shùxuékè	pelajaran matematika	xt
+英语课	英語課	yīngyǔkè	pelajaran bahasa Inggris	xt
+中文课	中文課	zhōngwénkè	pelajaran bahasa Mandarin	xt
+汉语课	漢語課	hànyǔkè	pelajaran bahasa Mandarin	xt
+上网课	上網課	shàng wǎngkè	ikut kelas daring	xf
+线上课程	線上課程	xiànshàng kèchéng	kursus daring; online course	xf
+兴趣班	興趣班	xìngqùbān	kursus hobi; les minat	xt
+培训机构	培訓機構	péixùn jīgòu	lembaga kursus; lembaga pelatihan	xf
+请家教	請家教	qǐng jiājiào	memanggil guru privat	xf
+一对一辅导	一對一輔導	yī duì yī fǔdǎo	les privat satu lawan satu	xf
+课间休息	課間休息	kèjiān xiūxi	istirahat antarjam pelajaran	xf
+上课铃	上課鈴	shàngkèlíng	bel masuk	xt
+下课铃	下課鈴	xiàkèlíng	bel keluar; bel istirahat	xt
+抄作业	抄作業	chāo zuòyè	menyalin PR teman	xf
+批改作业	批改作業	pīgǎi zuòyè	memeriksa dan menilai PR	xf
+寒假作业	寒假作業	hánjià zuòyè	PR liburan musim dingin	xf
+暑假作业	暑假作業	shǔjià zuòyè	PR liburan musim panas	xf
+开学典礼	開學典禮	kāixué diǎnlǐ	upacara awal semester	xf
+家长群	家長群	jiāzhǎngqún	grup orang tua murid	xt
+接孩子		jiē háizi	menjemput anak	xf
+接送孩子		jiēsòng háizi	antar jemput anak	xf
+学生食堂	學生食堂	xuéshēng shítáng	kantin mahasiswa	xf
+学生宿舍	學生宿舍	xuéshēng sùshè	asrama mahasiswa	xf
+下铺	下鋪	xiàpù	ranjang bawah (tempat tidur susun)	xt
+借书	借書	jiè shū	meminjam buku	xf
+自习室	自習室	zìxíshì	ruang belajar mandiri	xt
+复习资料	復習資料	fùxí zīliào	bahan ulangan; materi belajar	xf
+学习资料	學習資料	xuéxí zīliào	bahan belajar	xf
+错题本	錯題本	cuòtíběn	buku catatan soal yang salah	xt
+做笔记	做筆記	zuò bǐjì	mencatat; membuat catatan	xf
+记笔记	記筆記	jì bǐjì	mencatat pelajaran	xf
+彩笔	彩筆	cǎibǐ	spidol warna; pulpen warna	xt
+彩色铅笔	彩色鉛筆	cǎisè qiānbǐ	pensil warna	xf
+三角尺		sānjiǎochǐ	penggaris segitiga	xt
+活页夹	活頁夾	huóyèjiā	binder; map ring	xt
+文具盒		wénjùhé	kotak pensil	xt
+黑板擦		hēibǎncā	penghapus papan tulis	xt
+上学期	上學期	shàngxuéqī	semester lalu	xt
+下学期	下學期	xiàxuéqī	semester depan	xt
+新学期	新學期	xīnxuéqī	semester baru	xt
+高年级	高年級	gāoniánjí	kelas atas; tingkat tinggi	xt
+坏孩子	壞孩子	huài háizi	anak nakal	xf
+好学生	好學生	hǎo xuéshēng	murid yang baik	xf
+女同学	女同學	nǚ tóngxué	teman sekolah perempuan	xf
+男同学	男同學	nán tóngxué	teman sekolah laki-laki	xf
+同学会	同學會	tóngxuéhuì	reuni; ikatan alumni	xt
+教务处	教務處	jiàowùchù	bagian akademik (kampus)	xt
+辩论会	辯論會	biànlùnhuì	lomba debat; acara debat	xt
+口语考试	口語考試	kǒuyǔ kǎoshì	ujian lisan; ujian berbicara	xf
+口语练习	口語練習	kǒuyǔ liànxí	latihan berbicara	xf
+口语课	口語課	kǒuyǔkè	kelas berbicara; kelas percakapan	xt
+听力课	聽力課	tīnglìkè	kelas mendengarkan; listening	xt
+听力考试	聽力考試	tīnglì kǎoshì	ujian mendengarkan	xf
+写作文	寫作文	xiě zuòwén	menulis karangan	xf
+看图写话	看圖寫話	kàn tú xiě huà	menulis kalimat dari gambar	xf
+填空题	填空題	tiánkòngtí	soal isian	xt
+判断题	判斷題	pànduàntí	soal benar salah	xt
+连线题	連線題	liánxiàntí	soal menjodohkan	xt
+问答题	問答題	wèndátí	soal uraian	xt
+单词卡	單詞卡	dāncíkǎ	kartu kosakata; flashcard	xt
+生词表	生詞表	shēngcíbiǎo	daftar kosakata baru	xt
+查字典		chá zìdiǎn	mencari di kamus	xf
+查词典	查詞典	chá cídiǎn	mencari di kamus	xf
+形近字		xíngjìnzì	hanzi yang mirip bentuknya	xt
+偏旁部首		piānpáng bùshǒu	komponen dan radikal hanzi	xf
+结果补语	結果補語	jiéguǒ bǔyǔ	pelengkap hasil (tata bahasa)	xf
+趋向补语	趨向補語	qūxiàng bǔyǔ	pelengkap arah (tata bahasa)	xf
+可能补语	可能補語	kěnéng bǔyǔ	pelengkap kemungkinan (tata bahasa)	xf
+程度补语	程度補語	chéngdù bǔyǔ	pelengkap taraf (tata bahasa)	xf
+把字句		bǎzìjù	kalimat dengan 把	xt
+被字句		bèizìjù	kalimat pasif dengan 被	xt
+比较句	比較句	bǐjiàojù	kalimat perbandingan	xt
+语法点	語法點	yǔfǎdiǎn	pokok tata bahasa	xt
+三声变调	三聲變調	sānshēng biàndiào	perubahan nada tiga (sandhi)	xf
+四川话	四川話	sìchuānhuà	dialek Sichuan	xt
+东北话	東北話	dōngběihuà	dialek Tiongkok timur laut	xt
+爪哇语	爪哇語	zhǎowāyǔ	bahasa Jawa	xt
+双语学校	雙語學校	shuāngyǔ xuéxiào	sekolah dwibahasa; sekolah bilingual	xf
+母语者	母語者	mǔyǔzhě	penutur asli	xt
+第二语言	第二語言	dì'èr yǔyán	bahasa kedua	xf
+翻译软件	翻譯軟件	fānyì ruǎnjiàn	aplikasi penerjemah	xf
+中文名		zhōngwénmíng	nama Mandarin	xt
+英文名		yīngwénmíng	nama Inggris	xt
+中文版		zhōngwénbǎn	versi bahasa Mandarin	xt
+英文版		yīngwénbǎn	versi bahasa Inggris	xt
+漫画书	漫畫書	mànhuàshū	buku komik	xt
+图书室	圖書室	túshūshì	ruang baca; perpustakaan kecil	xt
+理财产品	理財產品	lǐcái chǎnpǐn	produk investasi	xf
+投资理财	投資理財	tóuzī lǐcái	investasi dan pengelolaan keuangan	xf
+投资风险	投資風險	tóuzī fēngxiǎn	risiko investasi	xf
+低风险	低風險	dī fēngxiǎn	risiko rendah	xf
+回报率	回報率	huíbàolǜ	tingkat pengembalian; return	xt
+年化收益率		niánhuà shōuyìlǜ	imbal hasil per tahun	xf
+基金经理	基金經理	jījīn jīnglǐ	manajer investasi	xf
+外汇市场	外匯市場	wàihuì shìchǎng	pasar valuta asing	xf
+美元汇率	美元匯率	měiyuán huìlǜ	kurs dolar	xf
+换外汇	換外匯	huàn wàihuì	menukar valuta asing	xf
+新加坡元		xīnjiāpōyuán	dolar Singapura	xt
+金价	金價	jīnjià	harga emas	xt
+物价上涨	物價上漲	wùjià shàngzhǎng	harga-harga naik	xf
+银行账户	銀行賬戶	yínháng zhànghù	rekening bank	xf
+银行账号	銀行賬號	yínháng zhànghào	nomor rekening bank	xf
+银行转账	銀行轉賬	yínháng zhuǎnzhàng	transfer bank	xf
+开户行	開戶行	kāihùháng	bank tempat membuka rekening	xt
+网络贷款	網絡貸款	wǎngluò dàikuǎn	pinjaman online; pinjol	xf
+还钱	還錢	huán qián	membayar utang; mengembalikan uang	xf
+欠钱	欠錢	qiàn qián	berutang	xf
+欠钱不还	欠錢不還	qiàn qián bù huán	berutang tetapi tidak membayar	xf
+催款		cuīkuǎn	menagih pembayaran	xt
+担保人	擔保人	dānbǎorén	penjamin	xt
+亏钱	虧錢	kuī qián	rugi uang	xf
+赚外快	賺外快	zhuàn wàikuài	cari uang tambahan; kerja sampingan	xf
+发红包	發紅包	fā hóngbāo	memberi angpau; mengirim angpau	xf
+抢红包	搶紅包	qiǎng hóngbāo	berebut angpau (di aplikasi)	xf
+微信红包	微信紅包	wēixìn hóngbāo	angpau WeChat	xf
+高收入		gāo shōurù	penghasilan tinggi	xf
+最低工资	最低工資	zuìdī gōngzī	upah minimum; UMR; UMK	xf
+月工资	月工資	yuègōngzī	gaji bulanan	xt
+生活成本		shēnghuó chéngběn	biaya hidup	xf
+消费水平	消費水平	xiāofèi shuǐpíng	tingkat konsumsi; tingkat biaya hidup	xf
+收支平衡		shōuzhī pínghéng	pemasukan dan pengeluaran seimbang; impas	xf
+记账本	記賬本	jìzhàngběn	buku kas; buku catatan keuangan	xt
+超预算	超預算	chāo yùsuàn	melebihi anggaran	xf
+交税	交稅	jiāo shuì	membayar pajak	xf
+税号	稅號	shuìhào	nomor pokok wajib pajak; NPWP	xt
+保险金	保險金	bǎoxiǎnjīn	uang santunan asuransi	xt
+保护费	保護費	bǎohùfèi	uang keamanan; uang palak	xt
+发大财	發大財	fā dàcái	kaya mendadak; untung besar	xf
+总金额	總金額	zǒng jīn'é	jumlah total uang	xf
+消费者权益	消費者權益	xiāofèizhě quányì	hak konsumen	xf
+发货时间	發貨時間	fāhuò shíjiān	waktu pengiriman	xf
+到货时间	到貨時間	dàohuò shíjiān	waktu barang tiba	xf
+有货	有貨	yǒu huò	ada stok	xf
+没货	沒貨	méi huò	stok kosong; barang habis	xf
+库存不足	庫存不足	kùcún bùzú	stok kurang	xf
+仓库管理员	倉庫管理員	cāngkù guǎnlǐyuán	petugas gudang	xf
+搬货	搬貨	bān huò	mengangkut barang	xf
+送货单	送貨單	sònghuòdān	surat jalan	xt
+收货地址	收貨地址	shōuhuò dìzhǐ	alamat penerima	xf
+进出口贸易	進出口貿易	jìnchūkǒu màoyì	perdagangan ekspor impor	xf
+外贸公司	外貿公司	wàimào gōngsī	perusahaan ekspor impor	xf
+报关行	報關行	bàoguānháng	perusahaan pengurusan bea cukai; PPJK	xt
+装箱单	裝箱單	zhuāngxiāngdān	packing list; daftar isi kemasan	xt
+原产地证	原產地證	yuánchǎndìzhèng	surat keterangan asal; certificate of origin	xt
+寄样品	寄樣品	jì yàngpǐn	mengirim sampel	xf
+免费样品	免費樣品	miǎnfèi yàngpǐn	sampel gratis	xf
+起订量	起訂量	qǐdìngliàng	jumlah pesanan minimum; MOQ	xt
+交期		jiāoqī	tenggat pengiriman; lead time	xt
+不合格品		bùhégépǐn	barang cacat; barang tidak lulus mutu	xt
+保修卡		bǎoxiūkǎ	kartu garansi	xt
+质保	質保	zhìbǎo	jaminan mutu; garansi	xt
+质保期	質保期	zhìbǎoqī	masa garansi	xt
+使用说明	使用說明	shǐyòng shuōmíng	petunjuk pemakaian	xf
+使用说明书	使用說明書	shǐyòng shuōmíngshū	buku petunjuk pemakaian; manual	xf
+生产厂家	生產廠家	shēngchǎn chǎngjiā	pabrik pembuat; produsen	xf
+生产商	生產商	shēngchǎnshāng	produsen	xt
+服务商	服務商	fúwùshāng	penyedia jasa	xt
+品牌方		pǐnpáifāng	pihak pemilik merek	xt
+代工厂	代工廠	dàigōngchǎng	pabrik maklon; pabrik OEM	xt
+参展商	參展商	cānzhǎnshāng	peserta pameran	xt
+生意人		shēngyirén	pedagang; pengusaha	xt
+市场需求	市場需求	shìchǎng xūqiú	permintaan pasar	xf
+销售量	銷售量	xiāoshòuliàng	jumlah penjualan	xt
+出口量		chūkǒuliàng	volume ekspor	xt
+进口量	進口量	jìnkǒuliàng	volume impor	xt
+投资额	投資額	tóuzī'é	nilai investasi	xt
+成交额	成交額	chéngjiāo'é	nilai transaksi	xt
+零售业	零售業	língshòuyè	bisnis eceran; ritel	xt
+纺织业	紡織業	fǎngzhīyè	industri tekstil	xt
+经营权	經營權	jīngyíngquán	hak usaha	xt
+降低成本		jiàngdī chéngběn	menekan biaya	xf
+提高效率		tígāo xiàolǜ	meningkatkan efisiensi	xf
+撤资	撤資	chèzī	menarik modal; divestasi	xt
+联合体	聯合體	liánhétǐ	konsorsium; gabungan perusahaan	xt
+身份证号	身份證號	shēnfènzhènghào	nomor KTP; NIK	xt
+死亡证明	死亡證明	sǐwáng zhèngmíng	akta kematian	xf
+结婚证明	結婚證明	jiéhūn zhèngmíng	surat nikah	xf
+单身证明	單身證明	dānshēn zhèngmíng	surat keterangan belum menikah	xf
+无犯罪记录证明	無犯罪記錄證明	wú fànzuì jìlù zhèngmíng	surat keterangan catatan kepolisian; SKCK	xf
+复印身份证	複印身份證	fùyìn shēnfènzhèng	fotokopi KTP	xf
+按手印		àn shǒuyìn	membubuhkan cap jari	xf
+授权书	授權書	shòuquánshū	surat kuasa	xt
+办手续	辦手續	bàn shǒuxù	mengurus administrasi; mengurus surat-surat	xf
+办理手续	辦理手續	bànlǐ shǒuxù	mengurus administrasi	xf
+办事大厅	辦事大廳	bànshì dàtīng	ruang pelayanan (kantor pemerintah)	xf
+地方政府		dìfang zhèngfǔ	pemerintah daerah	xf
+教育局		jiàoyùjú	dinas pendidikan	xt
+交通局		jiāotōngjú	dinas perhubungan	xt
+统计局	統計局	tǒngjìjú	badan statistik	xt
+情报局	情報局	qíngbàojú	badan intelijen	xt
+刑事案件		xíngshì ànjiàn	kasus pidana	xf
+民事案件		mínshì ànjiàn	kasus perdata	xf
+犯罪嫌疑人		fànzuì xiányírén	tersangka	xf
+犯罪率		fànzuìlǜ	tingkat kejahatan	xt
+抢劫犯	搶劫犯	qiǎngjiéfàn	perampok	xt
+拦路抢劫	攔路搶劫	lánlù qiǎngjié	begal; merampok di jalan	xf
+网络诈骗	網絡詐騙	wǎngluò zhàpiàn	penipuan online	xf
+诈骗犯	詐騙犯	zhàpiànfàn	penipu	xt
+网络赌博	網絡賭博	wǎngluò dǔbó	judi online; judol	xf
+判决书	判決書	pànjuéshū	surat putusan pengadilan	xt
+合同纠纷	合同糾紛	hétóng jiūfēn	sengketa kontrak	xf
+劳动纠纷	勞動糾紛	láodòng jiūfēn	sengketa perburuhan	xf
+律师费	律師費	lǜshīfèi	biaya pengacara	xt
+总统候选人	總統候選人	zǒngtǒng hòuxuǎnrén	calon presiden; capres	xf
+性别平等	性別平等	xìngbié píngděng	kesetaraan gender	xf
+东南亚国家	東南亞國家	dōngnányà guójiā	negara Asia Tenggara	xf
+拆弹部队	拆彈部隊	chāidàn bùduì	pasukan penjinak bom; gegana	xf
+圣战者	聖戰者	shèngzhànzhě	mujahidin; pejuang jihad	xt
+拿督		nádū	datuk (gelar di Malaysia dan Brunei)	xt
+假新闻	假新聞	jiǎ xīnwén	berita bohong; hoaks	xf
+街头采访	街頭採訪	jiētóu cǎifǎng	wawancara jalanan; vox pop	xf
+打广告	打廣告	dǎ guǎnggào	memasang iklan; beriklan	xf
+植入广告	植入廣告	zhírù guǎnggào	iklan sisipan (dalam film)	xf
+广告词	廣告詞	guǎnggàocí	slogan iklan	xt
+发传单	發傳單	fā chuándān	membagikan selebaran; menyebar brosur	xf
+女明星		nǚ míngxīng	artis perempuan	xf
+男明星		nán míngxīng	artis laki-laki	xf
+男演员	男演員	nán yǎnyuán	aktor	xf
+女演员	女演員	nǚ yǎnyuán	aktris	xf
+女歌手		nǚ gēshǒu	penyanyi perempuan	xf
+男歌手		nán gēshǒu	penyanyi laki-laki	xf
+女模特		nǚ mótè	model perempuan	xf
+男模特		nán mótè	model laki-laki	xf
+经纪公司	經紀公司	jīngjì gōngsī	agensi artis; manajemen artis	xf
+喜剧片	喜劇片	xǐjùpiàn	film komedi	xt
+科幻片		kēhuànpiàn	film fiksi ilmiah	xt
+战争片	戰爭片	zhànzhēngpiàn	film perang	xt
+悬疑片	懸疑片	xuányípiàn	film misteri; film thriller	xt
+剧情片	劇情片	jùqíngpiàn	film drama	xt
+影视剧	影視劇	yǐngshìjù	film dan drama TV	xt
+韩剧	韓劇	hánjù	drama Korea; drakor	xt
+泰剧	泰劇	tàijù	drama Thailand	xt
+日剧	日劇	rìjù	drama Jepang; dorama	xt
+国产剧	國產劇	guóchǎnjù	drama buatan Tiongkok	xt
+别剧透	別劇透	bié jùtòu	jangan spoiler	xf
+弹钢琴	彈鋼琴	tán gāngqín	bermain piano	xf
+弹吉他	彈吉他	tán jítā	bermain gitar	xf
+单曲循环	單曲循環	dānqǔ xúnhuán	memutar satu lagu berulang-ulang	xf
+民族音乐	民族音樂	mínzú yīnyuè	musik tradisional; musik etnik	xf
+节目组	節目組	jiémùzǔ	tim acara; kru program	xt
+字幕组	字幕組	zìmùzǔ	tim penerjemah subtitle; fansub	xt
+播放器		bōfàngqì	pemutar musik atau video; player	xt
+电影人	電影人	diànyǐngrén	sineas; insan film	xt
+粉丝团	粉絲團	fěnsītuán	klub penggemar	xt
+表演者		biǎoyǎnzhě	penampil; pengisi acara	xt
+总冠军	總冠軍	zǒngguànjūn	juara umum	xt
+挑战赛	挑戰賽	tiǎozhànsài	kompetisi tantangan; challenge	xt
+篮球赛	籃球賽	lánqiúsài	pertandingan basket	xt
+儿童节目	兒童節目	értóng jiémù	acara anak-anak	xf
+商业街	商業街	shāngyèjiē	jalan pertokoan	xt
+保安员	保安員	bǎo'ānyuán	satpam; petugas keamanan	xt
+送餐员	送餐員	sòngcānyuán	kurir makanan	xt
+卡车司机	卡車司機	kǎchē sījī	sopir truk	xf
+公交司机	公交司機	gōngjiāo sījī	sopir bus	xf
+货车司机	貨車司機	huòchē sījī	sopir truk barang	xf
+叉车司机	叉車司機	chāchē sījī	operator forklift	xf
+平面设计师	平面設計師	píngmiàn shèjìshī	desainer grafis	xf
+室内设计师	室內設計師	shìnèi shèjìshī	desainer interior	xf
+服装设计师	服裝設計師	fúzhuāng shèjìshī	perancang busana	xf
+软件工程师	軟件工程師	ruǎnjiàn gōngchéngshī	insinyur perangkat lunak; programmer	xf
+土木工程师	土木工程師	tǔmù gōngchéngshī	insinyur sipil	xf
+油漆工		yóuqīgōng	tukang cat	xt
+维修工	維修工	wéixiūgōng	montir; teknisi perawatan	xt
+施工队	施工隊	shīgōngduì	tim kerja bangunan; pemborong	xt
+幼儿园老师	幼兒園老師	yòu'éryuán lǎoshī	guru TK	xf
+小学老师	小學老師	xiǎoxué lǎoshī	guru SD	xf
+中学老师	中學老師	zhōngxué lǎoshī	guru SMP atau SMA	xf
+大学老师	大學老師	dàxué lǎoshī	dosen	xf
+翻译员	翻譯員	fānyìyuán	penerjemah	xt
+总经理助理	總經理助理	zǒngjīnglǐ zhùlǐ	asisten direktur utama	xf
+行政助理		xíngzhèng zhùlǐ	asisten administrasi	xf
+前台接待	前臺接待	qiántái jiēdài	resepsionis	xf
+房地产经纪人	房地產經紀人	fángdìchǎn jīngjìrén	agen properti	xf
+保险代理人	保險代理人	bǎoxiǎn dàilǐrén	agen asuransi	xf
+退休老人		tuìxiū lǎorén	pensiunan	xf
+全职妈妈	全職媽媽	quánzhí māma	ibu rumah tangga penuh waktu	xf
+待业青年	待業青年	dàiyè qīngnián	pemuda pengangguran	xf
+小老板	小老闆	xiǎo lǎobǎn	pemilik usaha kecil	xf
+女老板	女老闆	nǚ lǎobǎn	bos perempuan	xf
+副总经理	副總經理	fùzǒngjīnglǐ	wakil direktur utama	xt
+副会长	副會長	fùhuìzhǎng	wakil ketua	xt
+联合创始人	聯合創始人	liánhé chuàngshǐrén	salah satu pendiri; co-founder	xf
+女职员	女職員	nǚ zhíyuán	karyawati; pegawai perempuan	xf
+女同事		nǚ tóngshì	rekan kerja perempuan	xf
+男同事		nán tóngshì	rekan kerja laki-laki	xf
+驯兽师	馴獸師	xùnshòushī	pawang hewan; pelatih hewan	xt
+励志演说家	勵志演說家	lìzhì yǎnshuōjiā	motivator; pembicara motivasi	xf
+心理医生	心理醫生	xīnlǐ yīshēng	psikolog; psikiater	xf
+理想主义者	理想主義者	lǐxiǎng zhǔyìzhě	idealis	xf
+乐观主义者	樂觀主義者	lèguān zhǔyìzhě	orang optimis	xf
+悲观主义者	悲觀主義者	bēiguān zhǔyìzhě	orang pesimis	xf
+素食主义者	素食主義者	sùshí zhǔyìzhě	vegetarian	xf
+购物狂	購物狂	gòuwùkuáng	gila belanja; shopaholic	xt
+吸毒者		xīdúzhě	pecandu narkoba	xt
+南方人		nánfāngrén	orang selatan	xt
+北方人		běifāngrén	orang utara	xt
+老实人	老實人	lǎoshirén	orang jujur; orang lugu	xt
+小伙伴		xiǎo huǒbàn	teman-teman; kawan kecil	xf
+小家伙		xiǎojiāhuo	si kecil; bocah	xt
+老婆婆		lǎopópo	nenek tua	xt
+男主人		nán zhǔrén	tuan rumah (laki-laki)	xf
+女士们先生们	女士們先生們	nǚshìmen xiānshengmen	hadirin sekalian; ladies and gentlemen	xf
+媳妇儿	媳婦兒	xífur	istri; bini	xt
+宝贝儿	寶貝兒	bǎobèir	sayang; manis (panggilan)	xt
+拥有者	擁有者	yōngyǒuzhě	pemilik	xt
+文化人		wénhuàrén	orang terpelajar; budayawan	xt
+白衬衫	白襯衫	bái chènshān	kemeja putih	xf
+连帽衫	連帽衫	liánmàoshān	hoodie; jaket bertudung	xt
+皮夹克	皮夾克	píjiākè	jaket kulit	xt
+西装外套	西裝外套	xīzhuāng wàitào	blazer; jas luar	xf
+西裤	西褲	xīkù	celana bahan; celana kain	xt
+短裙		duǎnqún	rok pendek	xt
+平底鞋		píngdǐxié	sepatu datar; flat shoes	xt
+折叠伞	折疊傘	zhédiésǎn	payung lipat	xt
+系鞋带	繫鞋帶	jì xiédài	mengikat tali sepatu	xf
+斜挎包		xiékuàbāo	tas selempang	xt
+帆布包		fānbùbāo	tas kanvas; tote bag	xt
+名牌包		míngpáibāo	tas bermerek	xt
+奢侈品牌		shēchǐ pǐnpái	merek mewah	xf
+金项链	金項鏈	jīnxiàngliàn	kalung emas	xt
+珍珠项链	珍珠項鏈	zhēnzhū xiàngliàn	kalung mutiara	xf
+蜡染布	蠟染布	làrǎnbù	kain batik	xt
+可芭雅		kěbāyǎ	kebaya	xt
+礼拜服	禮拜服	lǐbàifú	mukena; pakaian salat	xt
+羊绒	羊絨	yángróng	wol kasmir; cashmere	xt
+碎布		suìbù	kain perca	xt
+护肤品	護膚品	hùfūpǐn	produk perawatan kulit; skincare	xt
+精华液	精華液	jīnghuáyè	serum (wajah)	xt
+敷面膜		fū miànmó	memakai masker wajah	xf
+假睫毛		jiǎjiémáo	bulu mata palsu	xt
+卸妆水	卸妝水	xièzhuāngshuǐ	micellar water; air penghapus riasan	xt
+卸妆油	卸妝油	xièzhuāngyóu	cleansing oil; minyak penghapus riasan	xt
+化妆棉	化妝棉	huàzhuāngmián	kapas wajah	xt
+化妆刷	化妝刷	huàzhuāngshuā	kuas rias	xt
+喷香水	噴香水	pēn xiāngshuǐ	menyemprotkan parfum	xf
+止汗露		zhǐhànlù	deodoran	xt
+电动剃须刀	電動剃鬚刀	diàndòng tìxūdāo	alat cukur listrik	xf
+剃须泡沫	剃鬚泡沫	tìxū pàomò	busa cukur	xf
+发膜	髮膜	fāmó	masker rambut	xt
+吹头发	吹頭髮	chuī tóufa	mengeringkan rambut; blow	xf
+染头发	染頭髮	rǎn tóufa	mengecat rambut; semir rambut	xf
+剪刘海	剪劉海	jiǎn liúhǎi	memotong poni	xf
+扎马尾	紮馬尾	zā mǎwěi	mengikat rambut ekor kuda	xf
+掉头发	掉頭發	diào tóufa	rambut rontok	xf
+络腮胡	絡腮鬍	luòsāihú	cambang; brewok	xt
+双眼皮手术	雙眼皮手術	shuāngyǎnpí shǒushù	operasi kelopak mata ganda	xf
+整形手术	整形手術	zhěngxíng shǒushù	operasi plastik	xf
+整形医院	整形醫院	zhěngxíng yīyuàn	klinik operasi plastik	xf
+隆鼻		lóngbí	operasi hidung; memancungkan hidung	xt
+祛斑		qūbān	menghilangkan flek	xt
+祛痘		qūdòu	menghilangkan jerawat	xt
+抗衰老		kàng shuāilǎo	antipenuaan; anti-aging	xf
+毛孔粗大		máokǒng cūdà	pori-pori besar	xf
+油性皮肤	油性皮膚	yóuxìng pífū	kulit berminyak	xf
+干性皮肤	乾性皮膚	gànxìng pífū	kulit kering	xf
+混合性皮肤	混合性皮膚	hùnhéxìng pífū	kulit kombinasi	xf
+敏感肌		mǐngǎnjī	kulit sensitif	xt
+纹身	紋身	wénshēn	tato; menato	xt
+纹眉	紋眉	wénméi	sulam alis; tato alis	xt
+打耳洞		dǎ ěrdòng	menindik telinga	xf
+高挺		gāotǐng	mancung (hidung); tinggi tegap	xt
+晨礼	晨禮	chénlǐ	salat Subuh	xt
+晌礼	晌禮	shǎnglǐ	salat Zuhur	xt
+晡礼	晡禮	būlǐ	salat Asar	xt
+昏礼	昏禮	hūnlǐ	salat Magrib / upacara pernikahan (kuno)	xt
+宵礼	宵禮	xiāolǐ	salat Isya	xt
+尔撒	爾撒	ěrsā	Isa (nama nabi dalam Islam)	xt
+渗渗泉	滲滲泉	shènshènquán	zamzam; mata air zamzam	xt
+祈祷毯	祈禱毯	qídǎotǎn	sajadah	xt
+圣诞礼物	聖誕禮物	shèngdàn lǐwù	kado Natal	xf
+耶稣受难日	耶穌受難日	yēsū shòunànrì	Jumat Agung	xf
+浴佛节	浴佛節	yùfójié	hari lahir Buddha; Waisak	xt
+独立日	獨立日	dúlìrì	hari kemerdekaan	xt
+独立纪念日	獨立紀念日	dúlì jìniànrì	hari ulang tahun kemerdekaan; HUT RI	xf
+建国五项原则	建國五項原則	jiànguó wǔ xiàng yuánzé	Pancasila	xf
+爪哇族		zhǎowāzú	suku Jawa	xt
+巽他族		xùntāzú	suku Sunda	xt
+马都拉族	馬都拉族	mǎdōulāzú	suku Madura	xt
+巴厘族		bālízú	suku Bali	xt
+巴塔克族		bātǎkèzú	suku Batak	xt
+米南加保族		mǐnánjiābǎozú	suku Minangkabau; orang Minang	xt
+布吉族		bùjízú	suku Bugis	xt
+达雅族	達雅族	dáyǎzú	suku Dayak	xt
+亚齐族	亞齊族	yàqízú	suku Aceh	xt
+印尼华人	印尼華人	yìnní huárén	orang Tionghoa Indonesia	xf
+福建人		fújiànrén	orang Hokkien; orang Fujian	xt
+潮州人		cháozhōurén	orang Tiociu	xt
+沙爹串		shādiēchuàn	sate; tusuk sate	xt
+巴东菜	巴東菜	bādōngcài	masakan Padang	xt
+牛肉仁当	牛肉仁當	niúròu réndāng	rendang sapi	xf
+虾饼	蝦餅	xiābǐng	kerupuk udang	xt
+肉丸汤	肉丸湯	ròuwántāng	bakso kuah	xt
+参巴酱	參巴醬	cānbājiàng	sambal	xt
+千层糕	千層糕	qiāncénggāo	kue lapis	xt
+斑斓蛋糕	斑斕蛋糕	bānlán dàngāo	bolu pandan	xf
+印尼咖啡		yìnní kāfēi	kopi Indonesia	xf
+丁香烟	丁香煙	dīngxiāngyān	rokok kretek	xt
+棕榈糖	棕櫚糖	zōnglǘtáng	gula aren; gula jawa	xt
+普兰巴南	普蘭巴南	pǔlánbānán	Prambanan	xt
+科莫多巨蜥		kēmòduō jùxī	komodo; biawak komodo	xf
+红毛猩猩	紅毛猩猩	hóngmáo xīngxing	orang utan	xf
+千岛之国	千島之國	qiān dǎo zhī guó	negeri seribu pulau (Indonesia)	xf
+苏拉威西岛	蘇拉威西島	sūlāwēixīdǎo	Pulau Sulawesi	xt
+人力三轮车	人力三輪車	rénlì sānlúnchē	becak	xf
+摩托车出租车	摩托車出租車	mótuōchē chūzūchē	ojek	xf
+印尼国家石油公司	印尼國家石油公司	yìnní guójiā shíyóu gōngsī	Pertamina	xf
+迪拉姆		dílāmǔ	dirham	xt
+养宠物	養寵物	yǎng chǒngwù	memelihara hewan peliharaan	xf
+养猫	養貓	yǎng māo	memelihara kucing	xf
+养狗	養狗	yǎng gǒu	memelihara anjing	xf
+宠物狗	寵物狗	chǒngwùgǒu	anjing peliharaan	xt
+猫砂盆	貓砂盆	māoshāpén	kotak pasir kucing	xt
+橘猫	橘貓	júmāo	kucing oranye; kucing oyen	xt
+暹罗猫	暹羅貓	xiānluómāo	kucing siam	xt
+苏门答腊虎	蘇門答臘虎	sūméndálàhǔ	harimau Sumatra	xt
+黑豹		hēibào	macan kumbang; panter hitam	xt
+鼷鹿		xīlù	kancil; pelanduk	xt
+极乐鸟	極樂鳥	jílèniǎo	cenderawasih	xt
+旗鱼	旗魚	qíyú	ikan marlin; ikan layaran	xt
+鸡蛋花	雞蛋花	jīdànhuā	bunga kamboja	xt
+三角梅		sānjiǎoméi	bugenvil; bunga kertas	xt
+椰子树	椰子樹	yēzishù	pohon kelapa	xt
+香蕉树	香蕉樹	xiāngjiāoshù	pohon pisang	xt
+油棕园	油棕園	yóuzōngyuán	kebun sawit	xt
+橡胶园	橡膠園	xiàngjiāoyuán	kebun karet	xt
+铁木	鐵木	tiěmù	kayu ulin; kayu besi	xt
+玉米地		yùmǐdì	ladang jagung	xt
+种水稻	種水稻	zhòng shuǐdào	menanam padi	xf
+玉米粥		yùmǐzhōu	bubur jagung	xt
+新品种	新品種	xīn pǐnzhǒng	varietas baru; jenis baru	xf
+解决方案	解決方案	jiějué fāng'àn	solusi; jalan keluar	xf
+解决问题	解決問題	jiějué wèntí	menyelesaikan masalah	xf
+发现问题	發現問題	fāxiàn wèntí	menemukan masalah	xf
+日常生活		rìcháng shēnghuó	kehidupan sehari-hari	xf
+现实生活	現實生活	xiànshí shēnghuó	kehidupan nyata	xf
+总有一天	總有一天	zǒngyǒu yī tiān	suatu hari nanti	xf
+除此以外		chúcǐ yǐwài	selain itu	xf
+不然的话	不然的話	bùrán dehuà	kalau tidak	xf
+可以的话	可以的話	kěyǐ dehuà	kalau bisa	xf
+方便的话	方便的話	fāngbiàn dehuà	kalau tidak merepotkan	xf
+毫无意义	毫無意義	háowú yìyì	tidak ada artinya	xf
+值得注意		zhídé zhùyì	patut diperhatikan	xf
+付出代价	付出代價	fùchū dàijià	membayar harganya; menanggung akibat	xf
+保持沉默		bǎochí chénmò	tetap diam; bungkam	xf
+保持联系	保持聯繫	bǎochí liánxì	tetap berhubungan; keep in touch	xf
+保持安静	保持安靜	bǎochí ānjìng	harap tenang; menjaga ketenangan	xf
+保持冷静	保持冷靜	bǎochí lěngjìng	tetap tenang	xf
+保持距离	保持距離	bǎochí jùlí	menjaga jarak	xf
+保守秘密		bǎoshǒu mìmì	menjaga rahasia	xf
+取得联系	取得聯繫	qǔdé liánxì	menghubungi; berhasil berkomunikasi	xf
+失去联系	失去聯繫	shīqù liánxì	kehilangan kontak	xf
+浪费时间	浪費時間	làngfèi shíjiān	membuang waktu	xf
+积极参与	積極參與	jījí cānyù	berpartisipasi aktif	xf
+共同努力		gòngtóng nǔlì	berusaha bersama	xf
+恢复正常	恢復正常	huīfù zhèngcháng	kembali normal	xf
+难以想象	難以想象	nányǐ xiǎngxiàng	sulit dibayangkan	xf
+迫切需要		pòqiè xūyào	sangat dibutuhkan	xf
+面对现实	面對現實	miànduì xiànshí	menghadapi kenyataan	xf
+事实证明	事實證明	shìshí zhèngmíng	terbukti; kenyataannya	xf
+冷静下来	冷靜下來	lěngjìng xiàlái	menenangkan diri	xf
+完全同意		wánquán tóngyì	setuju sepenuhnya	xf
+表示感谢	表示感謝	biǎoshì gǎnxiè	menyampaikan terima kasih	xf
+衷心感谢	衷心感謝	zhōngxīn gǎnxiè	terima kasih yang tulus	xf
+改变主意	改變主意	gǎibiàn zhǔyi	berubah pikiran	xf
+改变现状	改變現狀	gǎibiàn xiànzhuàng	mengubah keadaan	xf
+提高水平		tígāo shuǐpíng	meningkatkan kemampuan	xf
+提高警惕		tígāo jǐngtì	meningkatkan kewaspadaan	xf
+承担责任	承擔責任	chéngdān zérèn	bertanggung jawab	xf
+推卸责任	推卸責任	tuīxiè zérèn	lepas tangan; mengelak dari tanggung jawab	xf
+遵守规则	遵守規則	zūnshǒu guīzé	mematuhi aturan	xf
+遵守交通规则	遵守交通規則	zūnshǒu jiāotōng guīzé	mematuhi rambu lalu lintas	xf
+占多数	占多數	zhàn duōshù	merupakan mayoritas	xf
+创纪录	創紀錄	chuāng jìlù	memecahkan rekor	xf
+认真学习	認真學習	rènzhēn xuéxí	belajar dengan sungguh-sungguh	xf
+努力学习	努力學習	nǔlì xuéxí	belajar giat	xf
+努力奋斗	努力奮鬥	nǔlì fèndòu	berjuang keras	xf
+顺利完成	順利完成	shùnlì wánchéng	selesai dengan lancar	xf
+取得成功		qǔdé chénggōng	meraih kesuksesan	xf
+获得成功	獲得成功	huòdé chénggōng	meraih kesuksesan	xf
+第二名		dì'èr míng	juara dua; peringkat kedua	xf
+最后一名	最後一名	zuìhòu yī míng	peringkat terakhir	xf
+仔细观察	仔細觀察	zǐxì guānchá	mengamati dengan teliti	xf
+意外事件		yìwài shìjiàn	kejadian tak terduga	xf
+紧急情况	緊急情況	jǐnjí qíngkuàng	keadaan darurat	xf
+紧急会议	緊急會議	jǐnjí huìyì	rapat darurat	xf
+特殊情况	特殊情況	tèshū qíngkuàng	keadaan khusus	xf
+正常情况	正常情況	zhèngcháng qíngkuàng	keadaan normal	xf
+具体情况	具體情況	jùtǐ qíngkuàng	keadaan yang sebenarnya; rinciannya	xf
+身体状况	身體狀況	shēntǐ zhuàngkuàng	kondisi badan; kondisi kesehatan	xf
+身心健康		shēnxīn jiànkāng	sehat jasmani dan rohani	xf
+心理健康		xīnlǐ jiànkāng	kesehatan mental	xf
+心理压力	心理壓力	xīnlǐ yālì	tekanan mental	xf
+心理准备	心理準備	xīnlǐ zhǔnbèi	kesiapan mental	xf
+心理咨询	心理諮詢	xīnlǐ zīxún	konseling psikologi	xf
+心理测试	心理測試	xīnlǐ cèshì	tes psikologi; psikotes	xf
+食品安全		shípǐn ānquán	keamanan pangan	xf
+交通安全		jiāotōng ānquán	keselamatan lalu lintas	xf
+交通运输	交通運輸	jiāotōng yùnshū	transportasi; angkutan	xf
+公共场合	公共場合	gōnggòng chǎnghé	tempat umum	xf
+公共厕所	公共廁所	gōnggòng cèsuǒ	toilet umum	xf
+传统文化	傳統文化	chuántǒng wénhuà	budaya tradisional	xf
+传统节日	傳統節日	chuántǒng jiérì	hari raya tradisional	xf
+饮食文化	飲食文化	yǐnshí wénhuà	budaya makan; kuliner	xf
+饮食习惯	飲食習慣	yǐnshí xíguàn	kebiasaan makan	xf
+生活习惯	生活習慣	shēnghuó xíguàn	kebiasaan hidup	xf
+生活用品		shēnghuó yòngpǐn	kebutuhan sehari-hari; perlengkapan rumah	xf
+生活品质	生活品質	shēnghuó pǐnzhì	kualitas hidup	xf
+神话传说	神話傳說	shénhuà chuánshuō	mitos dan legenda	xf
+世界遗产	世界遺產	shìjiè yíchǎn	warisan dunia	xf
+中国历史	中國歷史	zhōngguó lìshǐ	sejarah Tiongkok	xf
+电子产品	電子產品	diànzǐ chǎnpǐn	produk elektronik	xf
+电子设备	電子設備	diànzǐ shèbèi	perangkat elektronik	xf
+共同语言	共同語言	gòngtóng yǔyán	bahasa yang sama; kecocokan bicara	xf
+好几次	好幾次	hǎo jǐ cì	beberapa kali; berkali-kali	xf
+好几天	好幾天	hǎo jǐ tiān	beberapa hari; berhari-hari	xf
+好多年		hǎoduō nián	bertahun-tahun	xf
+许多年	許多年	xǔduō nián	bertahun-tahun	xf
+几个小时	幾個小時	jǐ gè xiǎoshí	beberapa jam	xf
+几个月	幾個月	jǐ gè yuè	beberapa bulan	xf
+一整天		yīzhěngtiān	sepanjang hari; seharian	xt
+一上午		yī shàngwǔ	sepanjang pagi	xf
+一下午		yī xiàwǔ	sepanjang sore	xf
+一晚上		yī wǎnshang	sepanjang malam; semalaman	xf
+整晚		zhěngwǎn	sepanjang malam	xt
+三刻钟	三刻鐘	sān kè zhōng	45 menit; tiga perempat jam	xf
+长时间	長時間	chángshíjiān	waktu yang lama	xt
+很久		hěn jiǔ	lama sekali	xf
+目前为止	目前為止	mùqián wéizhǐ	sampai sekarang; sejauh ini	xf
+从此以后	從此以後	cóngcǐ yǐhòu	sejak saat itu	xf
+过几天	過幾天	guò jǐ tiān	beberapa hari lagi	xf
+每一次		měi yī cì	setiap kali	xf
+上一次		shàng yī cì	terakhir kali; sebelumnya	xf
+本周		běnzhōu	minggu ini	xt
+上周末		shàng zhōumò	akhir pekan lalu	xf
+下周末	下週末	xià zhōumò	akhir pekan depan	xf
+这周末	這週末	zhè zhōumò	akhir pekan ini	xf
+休息日		xiūxirì	hari libur; hari istirahat	xt
+法定节假日	法定節假日	fǎdìng jiéjiàrì	hari libur nasional; tanggal merah	xf
+上半月		shàngbànyuè	paruh pertama bulan	xt
+下半月		xiàbànyuè	paruh kedua bulan	xt
+刚开始	剛開始	gāng kāishǐ	baru mulai; pada awalnya	xf
+一开始	一開始	yī kāishǐ	pada awalnya; dari awal	xf
+从头开始	從頭開始	cóngtóu kāishǐ	mulai dari awal	xf
+从今天开始	從今天開始	cóng jīntiān kāishǐ	mulai hari ini	xf
+左上角		zuǒshàngjiǎo	pojok kiri atas	xt
+右上角		yòushàngjiǎo	pojok kanan atas	xt
+左下角		zuǒxiàjiǎo	pojok kiri bawah	xt
+右下角		yòuxiàjiǎo	pojok kanan bawah	xt
+左手边	左手邊	zuǒshǒubiān	di sebelah kiri	xt
+右手边	右手邊	yòushǒubiān	di sebelah kanan	xt
+正前方		zhèngqiánfāng	tepat di depan	xt
+正对面	正對面	zhèng duìmiàn	tepat di seberang	xf
+另一边	另一邊	lìng yībiān	sisi lain; di sebelah sana	xf
+另一方		lìng yī fāng	pihak lain	xf
+另一面		lìng yīmiàn	sisi lain; sisi sebaliknya	xf
+家门口	家門口	jiāménkǒu	depan rumah	xt
+学校门口	學校門口	xuéxiào ménkǒu	depan sekolah	xf
+街边	街邊	jiēbiān	pinggir jalan	xt
+马路边	馬路邊	mǎlùbiān	pinggir jalan raya	xt
+一楼	一樓	yī lóu	lantai satu; lantai dasar	xf
+二楼	二樓	èr lóu	lantai dua	xf
+三楼	三樓	sān lóu	lantai tiga	xf
+电梯口	電梯口	diàntīkǒu	depan lift	xt
+入口处	入口處	rùkǒuchù	pintu masuk	xt
+出口处	出口處	chūkǒuchù	pintu keluar	xt
+安全出口		ānquán chūkǒu	pintu darurat; jalan keluar darurat	xf
+紧急出口	緊急出口	jǐnjí chūkǒu	pintu darurat	xf
+营业厅	營業廳	yíngyètīng	kantor pelayanan (bank, operator telepon)	xt
+服务区	服務區	fúwùqū	tempat istirahat; rest area	xt
+生活区	生活區	shēnghuóqū	kawasan tempat tinggal	xt
+女厕所	女廁所	nǚ cèsuǒ	toilet wanita	xf
+男厕所	男廁所	nán cèsuǒ	toilet pria	xf
+小男孩		xiǎo nánhái	anak laki-laki kecil	xf
+小女孩		xiǎo nǚhái	anak perempuan kecil	xf
+肚子饿	肚子餓	dùzi è	lapar	xf
+真可怜	真可憐	zhēn kělián	kasihan sekali	xf
+偷东西	偷東西	tōu dōngxi	mencuri barang	xf
+送礼物	送禮物	sòng lǐwù	memberi hadiah	xf
+讲故事	講故事	jiǎng gùshi	bercerita; mendongeng	xf
+讲道理	講道理	jiǎng dàolǐ	menjelaskan baik-baik; bersikap masuk akal	xf
+拍照片		pāi zhàopiàn	mengambil foto	xf
+发消息	發消息	fā xiāoxi	mengirim pesan	xf
+老照片		lǎo zhàopiàn	foto lama	xf
+好习惯	好習慣	hǎo xíguàn	kebiasaan baik	xf
+坏习惯	壞習慣	huài xíguàn	kebiasaan buruk	xf
+好运气	好運氣	hǎo yùnqi	keberuntungan	xf
+麻烦事	麻煩事	máfan shì	urusan yang merepotkan	xf
+新鲜事	新鮮事	xīnxiān shì	hal baru; kabar menarik	xf
+玩笑话	玩笑話	wánxiàohuà	gurauan; candaan	xt
+计划书	計劃書	jìhuàshū	proposal; rencana tertulis	xt
+设计图	設計圖	shèjìtú	gambar rancangan; desain	xt
+升级版	升級版	shēngjíbǎn	versi yang ditingkatkan; edisi upgrade	xt
+国际版	國際版	guójìbǎn	versi internasional	xt
+完整版		wánzhěngbǎn	versi lengkap	xt
+作品集		zuòpǐnjí	portofolio; kumpulan karya	xt
+收藏品		shōucángpǐn	barang koleksi	xt
+论文集	論文集	lùnwénjí	kumpulan makalah; prosiding	xt
+留言板		liúyánbǎn	papan pesan	xt
+工具包		gōngjùbāo	tas perkakas; kotak alat	xt
+记录仪	記錄儀	jìlùyí	alat perekam	xt
+控制器		kòngzhìqì	pengendali; kontroler	xt
+文件名		wénjiànmíng	nama berkas; nama file	xt
+信息量		xìnxīliàng	jumlah informasi	xt
+运动量	運動量	yùndòngliàng	porsi olahraga	xt
+供应量	供應量	gōngyìngliàng	jumlah pasokan	xt
+需求量		xūqiúliàng	jumlah permintaan	xt
+消费量	消費量	xiāofèiliàng	jumlah konsumsi	xt
+年产量	年產量	niánchǎnliàng	produksi per tahun	xt
+成功率		chénggōnglǜ	tingkat keberhasilan	xt
+完成率		wánchénglǜ	tingkat penyelesaian	xt
+利用率		lìyònglǜ	tingkat pemakaian	xt
+普及率		pǔjílǜ	tingkat penyebaran; penetrasi	xt
+敏感度		mǐngǎndù	kepekaan; tingkat sensitivitas	xt
+忠诚度	忠誠度	zhōngchéngdù	tingkat kesetiaan; loyalitas	xt
+优先权	優先權	yōuxiānquán	hak prioritas; hak didahulukan	xt
+危险性	危險性	wēixiǎnxìng	tingkat bahaya	xt
+实用性	實用性	shíyòngxìng	kegunaan; kepraktisan	xt
+特殊性		tèshūxìng	kekhususan	xt
+高水平		gāo shuǐpíng	tingkat tinggi; mahir	xf
+高品质	高品質	gāo pǐnzhì	kualitas tinggi	xf
+小规模	小規模	xiǎo guīmó	skala kecil	xf
+大功率		dà gōnglǜ	daya besar	xf
+全自动	全自動	quánzìdòng	otomatis penuh	xt
+开放式	開放式	kāifàngshì	terbuka (ruang, dapur, soal)	xt
+多层次	多層次	duō céngcì	berlapis-lapis; bertingkat	xf
+全过程	全過程	quánguòchéng	seluruh proses	xt
+主干道	主幹道	zhǔgàndào	jalan utama; jalan raya utama	xt
+新房子		xīn fángzi	rumah baru	xf
+老房子		lǎo fángzi	rumah tua	xf
+玻璃瓶		bōlipíng	botol kaca	xt
+玻璃窗		bōlichuāng	jendela kaca	xt
+大屏幕		dà píngmù	layar besar	xf
+医疗队	醫療隊	yīliáoduì	tim medis	xt
+污染源		wūrǎnyuán	sumber pencemaran	xt
+电脑化	電腦化	diànnǎohuà	komputerisasi	xt
+被盗	被盜	bèi dào	kecurian; dicuri	xf
+通用版		tōngyòngbǎn	versi umum	xt
+老老实实	老老實實	lǎolǎoshíshí	dengan jujur; patuh	xt
+随随便便	隨隨便便	suísuíbiànbiàn	asal-asalan; seenaknya	xt
+热热闹闹	熱熱鬧鬧	rèrènàonào	ramai dan meriah	xt
+安安静静	安安靜靜	ān'ānjìngjìng	tenang sekali; sunyi	xt
+平平安安		píngpíng'ān'ān	selamat sentosa	xt
+开开心心	開開心心	kāikāixīnxīn	dengan gembira; riang	xt
+漂漂亮亮		piàopiàoliàngliàng	cantik sekali; rapi dan indah	xt
+认认真真	認認真真	rènrènzhēnzhēn	dengan sungguh-sungguh	xt
+仔仔细细	仔仔細細	zǐzǐxìxì	dengan teliti sekali	xt
+轻轻松松	輕輕鬆鬆	qīngqīngsōngsōng	dengan santai; gampang saja	xt
+简简单单	簡簡單單	jiǎnjiǎndāndān	sederhana saja	xt
+匆匆忙忙		cōngcōngmángmáng	terburu-buru	xt
+明明白白		míngmíngbáibái	jelas dan terang	xt
+来来往往	來來往往	láiláiwǎngwǎng	lalu lalang; hilir mudik	xt
+进进出出	進進出出	jìnjìnchūchū	keluar masuk	xt
+摇摇晃晃	搖搖晃晃	yáoyáohuànghuàng	terhuyung-huyung; bergoyang-goyang	xt
+吵吵闹闹	吵吵鬧鬧	chǎochǎonàonào	ribut; berisik	xt
+说说笑笑	說說笑笑	shuōshuōxiàoxiào	mengobrol dan tertawa-tawa	xt
+听说过	聽說過	tīngshuōguo	pernah mendengar	xt
+想不起来	想不起來	xiǎng bù qǐlái	tidak ingat; lupa	xf
+记不清	記不清	jì bù qīng	tidak ingat jelas	xf
+记得住	記得住	jì de zhù	bisa mengingat	xf
+看得懂		kàn de dǒng	bisa memahami (bacaan)	xf
+听不清	聽不清	tīng bù qīng	tidak terdengar jelas	xf
+找到了		zhǎodào le	ketemu; sudah ditemukan	xf
+买不到	買不到	mǎi bù dào	tidak bisa dibeli; tidak ada yang jual	xf
+吃不完		chī bù wán	tidak habis (makan)	xf
+吃得完		chī de wán	bisa dihabiskan (makanan)	xf
+做得到		zuò de dào	bisa melakukannya	xf
+学不会	學不會	xué bù huì	tidak bisa-bisa (belajar)	xf
+分不清		fēn bù qīng	tidak bisa membedakan	xf
+看完		kànwán	selesai menonton; selesai membaca	xt
+说清楚	說清楚	shuō qīngchu	menjelaskan dengan jelas	xf
+搞清楚		gǎo qīngchu	mencari tahu sampai jelas	xf
+弄清楚		nòng qīngchu	mencari tahu sampai jelas	xf
+搞不清楚		gǎo bù qīngchu	tidak paham betul; bingung	xf
+起晚了		qǐ wǎn le	bangun kesiangan	xf
+坐下来	坐下來	zuò xiàlái	duduk	xf
+掉下来	掉下來	diào xiàlái	jatuh (ke arah sini)	xf
+掉下去		diào xiàqù	jatuh (ke bawah sana)	xf
+爬上去		pá shàngqù	memanjat naik	xf
+走过来	走過來	zǒu guòlái	berjalan ke sini	xf
+走过去	走過去	zǒu guòqù	berjalan ke sana	xf
+拿出来	拿出來	ná chūlái	mengeluarkan	xf
+拿过来	拿過來	ná guòlái	bawa ke sini; ambilkan	xf
+放下来	放下來	fàng xiàlái	menurunkan; meletakkan	xf
+带回家	帶回家	dài huíjiā	membawa pulang	xf
+带回来	帶回來	dài huílái	membawa pulang; membawa kembali (ke sini)	xf
+寄给	寄給	jìgěi	mengirim kepada (lewat pos)	xt
+好了		hǎo le	sudah; oke, cukup	xf
+告诉我	告訴我	gàosu wǒ	beri tahu aku	xf
+等我一下		děng wǒ yīxià	tunggu aku sebentar	xf
+等一会儿	等一會兒	děng yīhuìr	tunggu sebentar	xf
+稍等一下		shāo děng yīxià	tunggu sebentar	xf
+请等一下	請等一下	qǐng děng yīxià	mohon tunggu sebentar	xf
+请慢用	請慢用	qǐng mànyòng	silakan menikmati (makanan)	xf
+请帮忙	請幫忙	qǐng bāngmáng	tolong bantu	xf
+帮个忙	幫個忙	bāng gè máng	tolong bantu; bantu sebentar	xf
+帮帮我	幫幫我	bāngbang wǒ	tolong aku	xf
+能帮我一下吗	能幫我一下嗎	néng bāng wǒ yīxià ma	bisa bantu saya sebentar?	xf
+麻烦你	麻煩你	máfan nǐ	tolong ya; maaf merepotkan	xf
+麻烦您	麻煩您	máfan nín	tolong ya; maaf merepotkan (sopan)	xf
+让一让	讓一讓	ràng yī ràng	permisi, numpang lewat	xf
+再说一遍	再說一遍	zài shuō yī biàn	ulangi sekali lagi	xf
+请写下来	請寫下來	qǐng xiě xiàlái	tolong tuliskan	xf
+请说慢一点	請說慢一點	qǐng shuō màn yīdiǎn	tolong bicara pelan-pelan	xf
+说慢一点	說慢一點	shuō màn yīdiǎn	bicara lebih pelan	xf
+小心点	小心點	xiǎoxīn diǎn	hati-hati	xf
+注意安全		zhùyì ānquán	hati-hati di jalan; jaga keselamatan	xf
+别难过	別難過	bié nánguò	jangan sedih	xf
+别哭了	別哭了	bié kū le	jangan menangis lagi	xf
+不着急	不著急	bù zháojí	tidak usah buru-buru; santai saja	xf
+旅途愉快		lǚtú yúkuài	selamat jalan; selamat menikmati perjalanan	xf
+新婚快乐	新婚快樂	xīnhūn kuàilè	selamat menempuh hidup baru	xf
+身体健康	身體健康	shēntǐ jiànkāng	semoga sehat selalu	xf
+恭喜你		gōngxǐ nǐ	selamat ya	xf
+祝贺你	祝賀你	zhùhè nǐ	selamat untukmu	xf
+加油吧		jiāyóu ba	ayo semangat	xf
+干得好	幹得好	gàn de hǎo	kerja bagus	xf
+做得好		zuò de hǎo	bagus sekali; kerja bagus	xf
+真不错	真不錯	zhēn bùcuò	bagus juga; lumayan bagus	xf
+挺好的		tǐng hǎo de	bagus kok; baik-baik saja	xf
+还不错	還不錯	hái bùcuò	lumayan; tidak buruk	xf
+随便你	隨便你	suíbiàn nǐ	terserah kamu	xf
+随你便	隨你便	suí nǐ biàn	terserah kamu	xf
+都可以		dōu kěyǐ	apa saja boleh	xf
+都行		dōu xíng	apa saja boleh	xf
+再说吧	再說吧	zàishuō ba	nanti saja; lihat nanti	xf
+改天吧		gǎitiān ba	lain kali saja	xf
+下次吧		xiàcì ba	lain kali saja	xf
+以后再说	以後再說	yǐhòu zàishuō	nanti saja dibicarakan	xf
+待会儿见	待會兒見	dāihuìr jiàn	sampai nanti	xf
+下周见	下週見	xiàzhōu jiàn	sampai jumpa minggu depan	xf
+辛苦了		xīnkǔ le	terima kasih atas kerja kerasnya; pasti capek ya	xf
+你说得对	你說得對	nǐ shuō de duì	kamu benar	xf
+你真厉害	你真厲害	nǐ zhēn lìhai	kamu hebat	xf
+你真漂亮		nǐ zhēn piàoliang	kamu cantik	xf
+怎么可能	怎麼可能	zěnme kěnéng	mana mungkin	xf
+怎么会	怎麼會	zěnme huì	mana mungkin; tidak mungkin	xf
+真对不起	真對不起	zhēn duìbuqǐ	benar-benar minta maaf	xf
+非常抱歉		fēicháng bàoqiàn	mohon maaf sebesar-besarnya	xf
+谢谢你的帮助	謝謝你的幫助	xièxie nǐ de bāngzhù	terima kasih atas bantuanmu	xf
+很高兴认识您	很高興認識您	hěn gāoxìng rènshi nín	senang berkenalan dengan Anda	xf
+认识你很高兴	認識你很高興	rènshi nǐ hěn gāoxìng	senang berkenalan denganmu	xf
+请多多关照	請多多關照	qǐng duōduō guānzhào	mohon bimbingannya; salam kenal	xf
+我觉得	我覺得	wǒ juéde	menurut saya; saya rasa	xf
+我认为	我認為	wǒ rènwéi	saya berpendapat; menurut saya	xf
+我猜		wǒ cāi	tebakanku; saya kira	xf
+我保证	我保證	wǒ bǎozhèng	aku janji; saya jamin	xf
+我发誓	我發誓	wǒ fāshì	aku bersumpah	xf
+我同意		wǒ tóngyì	saya setuju	xf
+我不同意		wǒ bù tóngyì	saya tidak setuju	xf
+我反对	我反對	wǒ fǎnduì	saya menolak; saya keberatan	xf
+我支持你		wǒ zhīchí nǐ	aku mendukungmu	xf
+我相信你		wǒ xiāngxìn nǐ	aku percaya padamu	xf
+我也爱你	我也愛你	wǒ yě ài nǐ	aku juga cinta kamu	xf
+我想你了		wǒ xiǎng nǐ le	aku kangen kamu	xf
+我恨你		wǒ hèn nǐ	aku benci kamu	xf
+我讨厌你	我討厭你	wǒ tǎoyàn nǐ	aku sebal sama kamu; aku benci kamu	xf
+我知道		wǒ zhīdào	saya tahu	xf
+我知道了		wǒ zhīdào le	saya mengerti; oke, sudah tahu	xf
+我不会	我不會	wǒ bùhuì	saya tidak bisa	xf
+我忘了		wǒ wàng le	saya lupa	xf
+我病了		wǒ bìng le	saya sakit	xf
+我不舒服		wǒ bù shūfu	saya tidak enak badan	xf
+我受伤了	我受傷了	wǒ shòushāng le	saya terluka	xf
+我没钱	我沒錢	wǒ méi qián	saya tidak punya uang	xf
+我没事	我沒事	wǒ méishì	saya tidak apa-apa	xf
+我没时间	我沒時間	wǒ méi shíjiān	saya tidak punya waktu	xf
+我很忙		wǒ hěn máng	saya sibuk	xf
+我也是		wǒ yě shì	saya juga	xf
+我也不知道		wǒ yě bù zhīdào	saya juga tidak tahu	xf
+我来自印尼	我來自印尼	wǒ láizì yìnní	saya berasal dari Indonesia	xf
+我是穆斯林		wǒ shì mùsīlín	saya muslim	xf
+我不吃猪肉	我不吃豬肉	wǒ bù chī zhūròu	saya tidak makan babi	xf
+不吃猪肉	不吃豬肉	bù chī zhūròu	tidak makan babi	xf
+不喝酒		bù hējiǔ	tidak minum alkohol	xf
+不抽烟	不抽菸	bù chōuyān	tidak merokok	xf
+我在学中文	我在學中文	wǒ zài xué zhōngwén	saya sedang belajar bahasa Mandarin	xf
+我会说一点中文	我會說一點中文	wǒ huì shuō yīdiǎn zhōngwén	saya bisa sedikit bahasa Mandarin	xf
+这是什么意思	這是什麼意思	zhè shì shénme yìsi	ini artinya apa?	xf
+用中文怎么说	用中文怎麼說	yòng zhōngwén zěnme shuō	bahasa Mandarinnya apa?	xf
+怎么念	怎麼念	zěnme niàn	bagaimana membacanya?	xf
+怎么付款	怎麼付款	zěnme fùkuǎn	bagaimana cara bayarnya?	xf
+怎么这么贵	怎麼這麼貴	zěnme zhème guì	kok mahal sekali?	xf
+太贵了，便宜一点	太貴了，便宜一點	tài guì le, piányi yīdiǎn	terlalu mahal, kurangi sedikit	xf
+能便宜一点吗	能便宜一點嗎	néng piányi yīdiǎn ma	boleh kurang harganya?	xf
+可以刷卡吗	可以刷卡嗎	kěyǐ shuākǎ ma	bisa bayar pakai kartu?	xf
+可以试穿吗	可以試穿嗎	kěyǐ shìchuān ma	boleh dicoba (pakaian)?	xf
+有没有大一点的	有沒有大一點的	yǒu méiyǒu dà yīdiǎn de	ada yang lebih besar?	xf
+多少钱一斤	多少錢一斤	duōshao qián yī jīn	berapa harganya setengah kilo?	xf
+一共多少钱	一共多少錢	yīgòng duōshao qián	semuanya berapa?	xf
+要多久		yào duōjiǔ	perlu waktu berapa lama?	xf
+多远	多遠	duō yuǎn	seberapa jauh?	xf
+多高		duō gāo	setinggi apa?; berapa tingginya?	xf
+几月几号	幾月幾號	jǐ yuè jǐ hào	tanggal berapa, bulan apa?	xf
+厕所在哪里	廁所在哪裡	cèsuǒ zài nǎlǐ	di mana toiletnya?	xf
+洗手间在哪里	洗手間在哪裡	xǐshǒujiān zài nǎlǐ	di mana toiletnya?	xf
+地铁站在哪里	地鐵站在哪裡	dìtiězhàn zài nǎlǐ	di mana stasiun MRT?	xf
+你在哪里	你在哪裡	nǐ zài nǎlǐ	kamu di mana?	xf
+你在哪		nǐ zài nǎ	kamu di mana?	xf
+你去哪里	你去哪裡	nǐ qù nǎlǐ	kamu mau ke mana?	xf
+你去哪儿	你去哪兒	nǐ qù nǎr	kamu mau ke mana?	xf
+你住哪里	你住哪裡	nǐ zhù nǎlǐ	kamu tinggal di mana?	xf
+您贵姓	您貴姓	nín guìxìng	boleh tahu marga Anda?	xf
+你是哪国人	你是哪國人	nǐ shì nǎ guó rén	kamu orang mana?; kamu dari negara mana?	xf
+你从哪里来	你從哪裡來	nǐ cóng nǎlǐ lái	kamu dari mana?	xf
+你多大了		nǐ duō dà le	umurmu berapa?	xf
+你做什么工作	你做什麼工作	nǐ zuò shénme gōngzuò	kamu kerja apa?	xf
+你吃饭了吗	你吃飯了嗎	nǐ chīfàn le ma	kamu sudah makan?	xf
+吃饭了吗	吃飯了嗎	chīfàn le ma	sudah makan?	xf
+你没事吧	你沒事吧	nǐ méishì ba	kamu tidak apa-apa?	xf
+你还好吗	你還好嗎	nǐ hái hǎo ma	kamu baik-baik saja?	xf
+你确定吗	你確定嗎	nǐ quèdìng ma	kamu yakin?	xf
+你觉得呢	你覺得呢	nǐ juéde ne	menurutmu bagaimana?	xf
+你呢		nǐ ne	kalau kamu?; kamu bagaimana?	xf
+最重要		zuì zhòngyào	terpenting; paling penting	xf
+最便宜		zuì piányi	termurah; paling murah	xf
+最贵	最貴	zuìguì	termahal; paling mahal	xt
+最喜欢	最喜歡	zuì xǐhuan	paling suka; favorit	xf
+最爱	最愛	zuì'ài	paling dicintai; kesukaan; favorit	xt
+最美		zuìměi	terindah; tercantik	xt
+最晚		zuìwǎn	paling lambat; paling malam	xt
+最差		zuìchà	terburuk; paling buruk	xt
+最冷		zuìlěng	terdingin; paling dingin	xt
+最热	最熱	zuìrè	terpanas; paling panas	xt
+一样大	一樣大	yīyàng dà	sama besar	xf
+一样高	一樣高	yīyàng gāo	sama tinggi	xf
+差很多		chà hěn duō	jauh berbeda	xf
+差太多		chà tài duō	terlalu jauh bedanya	xf
+便宜点	便宜點	piányi diǎn	lebih murah sedikit; kurangi harganya	xf
+便宜一点	便宜一點	piányi yīdiǎn	lebih murah sedikit; kurangi harganya	xf
+大一点	大一點	dà yīdiǎn	lebih besar sedikit	xf
+小一点	小一點	xiǎo yīdiǎn	lebih kecil sedikit	xf
+快一点	快一點	kuài yīdiǎn	lebih cepat; cepat sedikit	xf
+慢一点	慢一點	màn yīdiǎn	lebih pelan; pelan sedikit	xf
+慢点	慢點	màn diǎn	pelan-pelan	xf
+早一点	早一點	zǎo yīdiǎn	lebih awal; lebih pagi	xf
+晚一点	晚一點	wǎn yīdiǎn	lebih lambat; nanti sedikit	xf
+多一点	多一點	duō yīdiǎn	lebih banyak sedikit	xf
+少一点	少一點	shǎo yīdiǎn	lebih sedikit; kurangi sedikit	xf
+大声点	大聲點	dàshēng diǎn	lebih keras sedikit (suara)	xf
+小声点	小聲點	xiǎoshēng diǎn	pelankan suaramu	xf
+越来越好	越來越好	yuèláiyuè hǎo	makin baik	xf
+越来越多	越來越多	yuèláiyuè duō	makin banyak	xf
+越来越少	越來越少	yuèláiyuè shǎo	makin sedikit	xf
+越来越贵	越來越貴	yuèláiyuè guì	makin mahal	xf
+越来越难	越來越難	yuèláiyuè nán	makin sulit	xf
+越快越好		yuè kuài yuè hǎo	makin cepat makin baik; secepatnya	xf
+越多越好		yuè duō yuè hǎo	makin banyak makin baik	xf
+太大了		tài dà le	terlalu besar; kebesaran	xf
+太小了		tài xiǎo le	terlalu kecil; kekecilan	xf
+太远了	太遠了	tài yuǎn le	terlalu jauh	xf
+太晚了		tài wǎn le	terlalu malam; sudah terlambat	xf
+太快了		tài kuài le	terlalu cepat	xf
+太慢了		tài màn le	terlalu lambat	xf
+太累了		tài lèi le	terlalu capek	xf
+太热了	太熱了	tài rè le	terlalu panas	xf
+太冷了		tài lěng le	terlalu dingin	xf
+太甜了		tài tián le	terlalu manis; kemanisan	xf
+太咸了	太鹹了	tài xián le	terlalu asin; keasinan	xf
+太酸了		tài suān le	terlalu asam; keasaman	xf
+太苦了		tài kǔ le	terlalu pahit	xf
+太淡了		tài dàn le	terlalu hambar; kurang rasa	xf
+太油了		tài yóu le	terlalu berminyak	xf
+太吵了		tài chǎo le	terlalu berisik	xf
+很难吃	很難吃	hěn nánchī	tidak enak sekali	xf
+很便宜		hěn piányi	murah sekali	xf
+名扬天下	名揚天下	míngyángtiānxià	(idiom) termasyhur ke seluruh dunia	xt
+名声大振	名聲大振	míngshēngdàzhèn	(idiom) namanya melambung	xt
+小有名气	小有名氣	xiǎoyǒumíngqì	(idiom) cukup dikenal	xt
+默默无语	默默無語	mòmòwúyǔ	(idiom) diam seribu bahasa	xt
+默默无言	默默無言	mòmòwúyán	(idiom) diam seribu bahasa	xt
+各司其职	各司其職	gèsīqízhí	(idiom) masing-masing menjalankan tugasnya	xt
+各负其责	各負其責	gèfùqízé	(idiom) masing-masing memikul tanggung jawabnya	xt
+变废为宝	變廢為寶	biànfèiwèibǎo	(idiom) mengubah limbah menjadi barang berharga	xt
+别有风味	別有風味	biéyǒufēngwèi	(idiom) punya cita rasa tersendiri	xt
+顷刻之间	頃刻之間	qǐngkèzhījiān	(idiom) dalam sekejap	xt
+转瞬之间	轉瞬之間	zhuǎnshùnzhījiān	(idiom) dalam sekejap mata	xt
+欢声雷动	歡聲雷動	huānshēngléidòng	(idiom) sorak-sorai bergemuruh	xt
+无所畏惧	無所畏懼	wúsuǒwèijù	(idiom) tidak gentar pada apa pun	xt
+忧国忧民	憂國憂民	yōuguóyōumín	(idiom) memikirkan nasib negeri dan rakyat	xt
+汹涌澎湃	洶湧澎湃	xiōngyǒngpéngpài	(idiom) bergelora; bergulung-gulung dahsyat (ombak, semangat)	xt
+名列榜首		mínglièbǎngshǒu	(idiom) menempati urutan pertama	xt
+榜上有名		bǎngshàngyǒumíng	(idiom) namanya masuk daftar yang lulus	xt
+专横跋扈	專橫跋扈	zhuānhèngbáhù	(idiom) sewenang-wenang	xt
+决一死战	決一死戰	juéyīsǐzhàn	(idiom) bertempur habis-habisan	xt
+精兵强将	精兵強將	jīngbīngqiángjiàng	(idiom) pasukan pilihan; tim yang tangguh	xt
+前前后后	前前後後	qiánqiánhòuhòu	dari awal sampai akhir; seluruhnya	xt
+身价百倍	身價百倍	shēnjiàbǎibèi	(idiom) nilainya melonjak berlipat-lipat	xt
+响彻云霄	響徹雲霄	xiǎngchèyúnxiāo	(idiom) bergema sampai ke langit	xt
+分毫不差		fēnháobùchā	(idiom) tepat sekali; tidak meleset sedikit pun	xt
+十年寒窗		shíniánhánchuāng	(idiom) bertahun-tahun belajar dengan tekun dan prihatin	xt
+训练有素	訓練有素	xùnliànyǒusù	(idiom) terlatih baik	xt
+大势已去	大勢已去	dàshìyǐqù	(idiom) sudah tidak ada harapan untuk menang	xt
+惊喜交集	驚喜交集	jīngxǐjiāojí	(idiom) kaget bercampur gembira	xt
+日日夜夜		rìrìyèyè	siang dan malam; setiap hari dan malam	xt
+一臂之力		yībìzhīlì	(idiom) bantuan; uluran tangan	xt
+野心勃勃		yěxīnbóbó	(idiom) penuh ambisi	xt
+孤身一人		gūshēnyīrén	(idiom) seorang diri; sebatang kara	xt
+摇头晃脑	搖頭晃腦	yáotóuhuàngnǎo	(idiom) menggeleng-gelengkan kepala dengan puas diri	xt
+立于不败之地	立於不敗之地	lìyúbùbàizhīdì	(idiom) berada di posisi yang tidak terkalahkan	xt
+夺眶而出	奪眶而出	duókuàng'érchū	(idiom) (air mata) tidak terbendung lagi	xt
+从头至尾	從頭至尾	cóngtóuzhìwěi	(idiom) dari awal sampai akhir	xt
+从始至终	從始至終	cóngshǐzhìzhōng	(idiom) dari awal sampai akhir	xt
+从古至今	從古至今	cónggǔzhìjīn	(idiom) sejak dahulu sampai sekarang	xt
+天下无敌	天下無敵	tiānxiàwúdí	(idiom) tidak ada tandingannya	xt
+天下无双	天下無雙	tiānxiàwúshuāng	(idiom) tiada duanya di dunia	xt
+一怒之下		yīnùzhīxià	(idiom) dalam keadaan marah; terbawa amarah	xt
+作恶多端	作惡多端	zuò'èduōduān	(idiom) banyak berbuat jahat	xt
+接踵而至		jiēzhǒng'érzhì	(idiom) datang silih berganti	xt
+心神不定		xīnshénbùdìng	(idiom) gelisah; pikirannya tidak tenang	xt
+和衷共济	和衷共濟	hézhōnggòngjì	(idiom) bahu-membahu menghadapi kesulitan	xt
+见死不救	見死不救	jiànsǐbùjiù	(idiom) membiarkan orang yang dalam bahaya	xt
+相差无几	相差無幾	xiāngchāwújǐ	(idiom) hampir sama; selisihnya tipis	xt
+惊魂未定	驚魂未定	jīnghúnwèidìng	(idiom) masih syok; belum pulih dari rasa kaget	xt
+指手划脚	指手劃腳	zhǐshǒuhuàjiǎo	(idiom) suka mengatur dan mengkritik; main tunjuk	xt
+不苟言笑		bùgǒuyánxiào	(idiom) serius; jarang bercanda	xt
+扬眉吐气	揚眉吐氣	yángméitǔqì	(idiom) akhirnya bisa berbangga setelah lama tertekan	xt
+含糊其辞	含糊其辭	hánhúqící	(idiom) berbicara tidak jelas; mengelak	xt
+魂飞天外	魂飛天外	húnfēitiānwài	(idiom) ketakutan setengah mati	xt
+满怀信心	滿懷信心	mǎnhuáixìnxīn	(idiom) penuh keyakinan	xt
+立足之地		lìzúzhīdì	(idiom) tempat berpijak	xt
+气势磅礴	氣勢磅礡	qìshìpángbó	(idiom) megah dan dahsyat	xt
+大气磅礴	大氣磅礡	dàqìpángbó	(idiom) megah dan agung	xt
+半死不活		bànsǐbùhuó	(idiom) setengah mati; hidup segan mati tak mau	xt
+畅通无阻	暢通無阻	chàngtōngwúzǔ	(idiom) lancar tanpa hambatan	xt
+来来去去	來來去去	láiláiqùqù	datang dan pergi; hilir mudik	xt
+来来回回	來來回回	láiláihuíhuí	bolak-balik	xt
+不能自拔		bùnéngzìbá	(idiom) tidak bisa melepaskan diri; terlanjur terjerat	xt
+艰苦卓绝	艱苦卓絕	jiānkǔzhuójué	(idiom) penuh perjuangan berat	xt
+无冤无仇	無冤無仇	wúyuānwúchóu	(idiom) tidak ada dendam apa pun	xt
+出头之日	出頭之日	chūtóuzhīrì	(idiom) hari keluar dari kesusahan	xt
+交相辉映	交相輝映	jiāoxiānghuīyìng	(idiom) saling menambah keindahan	xt
+艰难困苦	艱難困苦	jiānnánkùnkǔ	(idiom) segala kesulitan dan penderitaan	xt
+残缺不全	殘缺不全	cánquēbùquán	(idiom) tidak lengkap; sudah rusak sebagian	xt
+九泉之下		jiǔquánzhīxià	(idiom) di alam baka	xt
+慷慨陈词	慷慨陳詞	kāngkǎichéncí	(idiom) berbicara dengan penuh semangat dan keyakinan	xt
+无耻之徒	無恥之徒	wúchǐzhītú	(idiom) orang yang tidak tahu malu	xt
+言谈举止	言談舉止	yántánjǔzhǐ	(idiom) tutur kata dan tingkah laku	xt
+如梦初醒	如夢初醒	rúmèngchūxǐng	(idiom) baru tersadar seperti bangun dari mimpi	xt
+前呼后拥	前呼後擁	qiánhūhòuyōng	(idiom) dikawal banyak orang	xt
+感慨万千	感慨萬千	gǎnkǎiwànqiān	(idiom) terharu oleh berbagai kenangan	xt
+各有所长	各有所長	gèyǒusuǒcháng	(idiom) masing-masing punya kelebihan	xt
+雄心壮志	雄心壯志	xióngxīnzhuàngzhì	(idiom) cita-cita besar	xt
+志在必得		zhìzàibìdé	(idiom) bertekad harus menang	xt
+始料不及		shǐliàobùjí	(idiom) sama sekali tidak diduga sejak awal	xt
+无私奉献	無私奉獻	wúsīfèngxiàn	(idiom) pengabdian tanpa pamrih	xt
+无孔不入	無孔不入	wúkǒngbùrù	(idiom) memanfaatkan setiap celah	xt
+大慈大悲		dàcídàbēi	(idiom) mahapengasih dan penyayang	xt
+不堪重负	不堪重負	bùkānzhòngfù	(idiom) tidak sanggup menanggung beban	xt
+今生今世		jīnshēngjīnshì	(idiom) seumur hidup ini	xt
+生生世世		shēngshēngshìshì	(idiom) selama-lamanya; dalam setiap kehidupan	xt
+无所顾忌	無所顧忌	wúsuǒgùjì	(idiom) tanpa rasa segan	xt
+敲锣打鼓	敲鑼打鼓	qiāoluódǎgǔ	(idiom) menabuh gong dan genderang; ramai-ramai merayakan	xt
+锣鼓喧天	鑼鼓喧天	luógǔxuāntiān	(idiom) gong dan genderang bertalu-talu; sangat meriah	xt
+真真切切		zhēnzhēnqièqiè	benar-benar nyata; jelas sekali	xt
+大做文章		dàzuòwénzhāng	(idiom) membesar-besarkan suatu hal untuk kepentingan tertentu	xt
+震撼人心		zhènhànrénxīn	(idiom) mengguncang perasaan	xt
+振奋人心	振奮人心	zhènfènrénxīn	(idiom) membangkitkan semangat	xt
+鼓舞人心		gǔwǔrénxīn	(idiom) membesarkan hati	xt
+从无到有	從無到有	cóngwúdàoyǒu	(idiom) dari tidak ada menjadi ada; dari nol	xt
+不解之缘	不解之緣	bùjiězhīyuán	(idiom) ikatan yang tidak terpisahkan	xt
+问长问短	問長問短	wènchángwènduǎn	(idiom) menanyakan ini itu dengan penuh perhatian	xt
+谨小慎微	謹小慎微	jǐnxiǎoshènwēi	(idiom) terlalu hati-hati dalam hal kecil	xt
+谨言慎行	謹言慎行	jǐnyánshènxíng	(idiom) menjaga ucapan dan tindakan	xt
+色彩斑斓	色彩斑斕	sècǎibānlán	(idiom) penuh warna	xt
+五彩斑斓	五彩斑斕	wǔcǎibānlán	(idiom) berwarna-warni	xt
+目光炯炯		mùguāngjiǒngjiǒng	(idiom) matanya bersinar tajam	xt
+此情此景		cǐqíngcǐjǐng	(idiom) suasana seperti ini	xt
+勃勃生机	勃勃生機	bóbóshēngjī	(idiom) penuh kehidupan	xt
+隔海相望		géhǎixiāngwàng	(idiom) berhadapan dipisahkan laut	xt
+平心静气	平心靜氣	píngxīnjìngqì	(idiom) dengan tenang; dengan kepala dingin	xt
+幅员辽阔	幅員遼闊	fúyuánliáokuò	(idiom) wilayahnya sangat luas	xt
+大是大非		dàshìdàfēi	(idiom) soal benar dan salah yang prinsip	xt
+同生共死		tóngshēnggòngsǐ	(idiom) sehidup semati	xt
+生死与共	生死與共	shēngsǐyǔgòng	(idiom) sehidup semati	xt
+患难与共	患難與共	huànnànyǔgòng	(idiom) senasib sepenanggungan; bersama dalam suka dan duka	xt
+生死之交		shēngsǐzhījiāo	(idiom) sahabat sehidup semati	xt
+各自为战	各自為戰	gèzìwéizhàn	(idiom) berjuang sendiri-sendiri	xt
+动荡不安	動盪不安	dòngdàngbù'ān	(idiom) bergejolak; tidak stabil	xt
+无隙可乘	無隙可乘	wúxìkěchéng	(idiom) tidak ada celah untuk dimanfaatkan	xt
+天昏地暗		tiānhūndì'àn	(idiom) gelap gulita; habis-habisan	xt
+太平无事	太平無事	tàipíngwúshì	(idiom) aman tenteram	xt
+风度翩翩	風度翩翩	fēngdùpiānpiān	(idiom) berwibawa dan anggun (pria)	xt
+镇定自若	鎮定自若	zhèndìngzìruò	(idiom) tetap tenang	xt
+神色自若		shénsèzìruò	(idiom) raut wajahnya tetap tenang	xt
+神态自若	神態自若	shéntàizìruò	(idiom) sikapnya tetap tenang	xt
+不甘落后	不甘落後	bùgānluòhòu	(idiom) tidak mau ketinggalan	xt
+破烂不堪	破爛不堪	pòlànbùkān	(idiom) rusak parah; compang-camping	xt
+惹事生非		rěshìshēngfēi	(idiom) suka mencari gara-gara	xt
+忠厚老实	忠厚老實	zhōnghòulǎoshí	(idiom) jujur dan lugu	xt
+隐约可见	隱約可見	yǐnyuēkějiàn	(idiom) samar-samar terlihat	xt
+罪孽深重		zuìnièshēnzhòng	(idiom) dosanya besar	xt
+慌不择路	慌不擇路	huāngbùzélù	(idiom) lari kalang kabut tanpa melihat arah	xt
+恩重如山		ēnzhòngrúshān	(idiom) budinya sebesar gunung	xt
+忧心如焚	憂心如焚	yōuxīnrúfén	(idiom) cemas luar biasa	xt
+心焦如焚		xīnjiāorúfén	(idiom) cemas luar biasa	xt
+何足挂齿	何足掛齒	hézúguàchǐ	(idiom) tidak seberapa, tidak perlu disebut-sebut	xt
+义正词严	義正詞嚴	yìzhèngcíyán	(idiom) tegas dan berdasar kebenaran	xt
+真心诚意	真心誠意	zhēnxīnchéngyì	(idiom) dengan tulus hati	xt
+日思夜想		rìsīyèxiǎng	(idiom) siang malam memikirkan	xt
+斗智斗勇	鬥智鬥勇	dòuzhìdòuyǒng	(idiom) adu akal dan keberanian	xt
+怒火中烧	怒火中燒	nùhuǒzhōngshāo	(idiom) amarahnya berkobar	xt
+怒气冲天	怒氣沖天	nùqìchōngtiān	(idiom) marah besar	xt
+怒火冲天	怒火沖天	nùhuǒchōngtiān	(idiom) marah besar	xt
+图谋不轨	圖謀不軌	túmóubùguǐ	(idiom) berniat jahat	xt
+人人自危		rénrénzìwēi	(idiom) semua orang merasa terancam	xt
+万众瞩目	萬眾矚目	wànzhòngzhǔmù	(idiom) menjadi pusat perhatian semua orang	xt
+天真无邪	天真無邪	tiānzhēnwúxié	(idiom) polos dan lugu	xt
+令人鼓舞		lìngréngǔwǔ	(idiom) membesarkan hati	xt
+令人作呕	令人作嘔	lìngrénzuò'ǒu	(idiom) memuakkan	xt
+令人担忧	令人擔憂	lìngréndānyōu	(idiom) mengkhawatirkan	xt
+令人堪忧	令人堪憂	lìngrénkānyōu	(idiom) mengkhawatirkan	xt
+令人不安		lìngrénbù'ān	(idiom) membuat gelisah	xt
+令人信服		lìngrénxìnfú	(idiom) meyakinkan	xt
+令人神往		lìngrénshénwǎng	(idiom) membuat orang ingin ke sana; memikat	xt
+令人叹服	令人嘆服	lìngréntànfú	(idiom) membuat orang kagum	xt
+严阵以待	嚴陣以待	yánzhènyǐdài	(idiom) bersiap siaga penuh	xt
+难以忘怀	難以忘懷	nányǐwànghuái	(idiom) sulit dilupakan	xt
+难以言表	難以言表	nányǐyánbiǎo	(idiom) sulit diungkapkan dengan kata-kata	xt
+难以预料	難以預料	nányǐyùliào	(idiom) sulit diduga	xt
+泪如泉涌	淚如泉湧	lèirúquányǒng	(idiom) air mata bercucuran	xt
+惶惶不可终日	惶惶不可終日	huánghuángbùkězhōngrì	(idiom) hidup dalam ketakutan setiap hari	xt
+惶惶不安		huánghuángbù'ān	(idiom) cemas dan gelisah	xt
+惊恐不安	驚恐不安	jīngkǒngbù'ān	(idiom) ketakutan dan gelisah	xt
+心腹大患		xīnfùdàhuàn	(idiom) ancaman besar yang tersembunyi	xt
+初见成效	初見成效	chūjiànchéngxiào	(idiom) mulai membuahkan hasil	xt
+不堪回首		bùkānhuíshǒu	(idiom) terlalu pedih untuk dikenang	xt
+一面之辞	一面之辭	yīmiànzhīcí	(idiom) keterangan sepihak	xt
+一面之缘	一面之緣	yīmiànzhīyuán	(idiom) pernah bertemu sekali	xt
+风言风语	風言風語	fēngyánfēngyǔ	(idiom) desas-desus; gunjingan	xt
+迅雷不及掩耳		xùnléibùjíyǎn'ěr	(idiom) secepat kilat, tidak sempat mengelak	xt
+迅雷不及掩耳之势	迅雷不及掩耳之勢	xùnléibùjíyǎn'ěrzhīshì	(idiom) secepat kilat, tidak sempat mengelak	xt
+赏善罚恶	賞善罰惡	shǎngshànfá'è	(idiom) memberi ganjaran pada yang baik dan menghukum yang jahat	xt
+赏罚分明	賞罰分明	shǎngfáfēnmíng	(idiom) adil memberi hadiah dan hukuman	xt
+胆小怕事	膽小怕事	dǎnxiǎopàshì	(idiom) penakut dan tidak mau ambil risiko	xt
+无可比拟	無可比擬	wúkěbǐnǐ	(idiom) tidak ada bandingannya	xt
+来势汹汹	來勢洶洶	láishìxiōngxiōng	(idiom) datang dengan garang; datang bertubi-tubi	xt
+兴奋不已	興奮不已	xīngfènbùyǐ	(idiom) sangat bersemangat; kegirangan	xt
+激动不已	激動不已	jīdòngbùyǐ	(idiom) sangat terharu	xt
+感慨不已		gǎnkǎibùyǐ	(idiom) sangat terkesan dan terharu	xt
+惊诧不已	驚詫不已	jīngchàbùyǐ	(idiom) sangat heran	xt
+为国捐躯	為國捐軀	wèiguójuānqū	(idiom) gugur demi negara	xt
+以身殉职	以身殉職	yǐshēnxùnzhí	(idiom) gugur dalam tugas	xt
+重振旗鼓		chóngzhènqígǔ	(idiom) bangkit dan mencoba lagi setelah gagal	xt
+见所未见	見所未見	jiànsuǒwèijiàn	(idiom) belum pernah dilihat sebelumnya	xt
+蜂拥而来	蜂擁而來	fēngyōng'érlái	(idiom) datang berbondong-bondong	xt
+蜂拥而上	蜂擁而上	fēngyōng'érshàng	(idiom) menyerbu beramai-ramai	xt
+一哄而上	一鬨而上	yīhòng'érshàng	(idiom) ramai-ramai ikut terjun tanpa pikir panjang	xt
+一抢而空	一搶而空	yīqiǎng'érkōng	(idiom) ludes diserbu pembeli	xt
+一抢而光	一搶而光	yīqiǎng'érguāng	(idiom) ludes diserbu pembeli	xt
+紧追不舍	緊追不捨	jǐnzhuībùshě	(idiom) terus mengejar tanpa henti	xt
+楚楚动人	楚楚動人	chǔchǔdòngrén	(idiom) cantik memikat	xt
+无亲无故	無親無故	wúqīnwúgù	(idiom) sebatang kara; tidak punya sanak saudara	xt
+承上启下	承上啟下	chéngshàngqǐxià	(idiom) menghubungkan bagian sebelum dan sesudahnya	xt
+功名富贵	功名富貴	gōngmíngfùguì	(idiom) kedudukan, nama, dan kekayaan	xt
+光辉灿烂	光輝燦爛	guānghuīcànlàn	(idiom) gemilang	xt
+灿烂辉煌	燦爛輝煌	cànlànhuīhuáng	(idiom) gemilang	xt
+灯火辉煌	燈火輝煌	dēnghuǒhuīhuáng	(idiom) terang benderang oleh lampu	xt
+晶莹剔透	晶瑩剔透	jīngyíngtītòu	(idiom) bening berkilau	xt
+一片汪洋		yīpiànwāngyáng	(idiom) lautan air; terendam seluruhnya	xt
+一片狼藉		yīpiànlángjí	(idiom) berantakan	xt
+言之成理		yánzhīchénglǐ	(idiom) masuk akal	xt
+言之有理		yánzhīyǒulǐ	(idiom) perkataannya masuk akal	xt
+巧夺天工	巧奪天工	qiǎoduótiāngōng	(idiom) buatan tangan yang luar biasa halus	xt
+全军覆灭	全軍覆滅	quánjūnfùmiè	(idiom) seluruh pasukan musnah; kalah total	xt
+在天有灵	在天有靈	zàitiānyǒulíng	(idiom) arwahnya di surga (melihat)	xt
+举重若轻	舉重若輕	jǔzhòngruòqīng	(idiom) menangani hal berat dengan ringan	xt
+万全之策	萬全之策	wànquánzhīcè	(idiom) cara yang benar-benar aman	xt
+鲜艳夺目	鮮豔奪目	xiānyànduómù	(idiom) berwarna cerah dan memikat mata	xt
+卓有成就		zhuóyǒuchéngjiù	(idiom) berprestasi luar biasa	xt
+不无道理	不無道理	bùwúdàolǐ	(idiom) ada benarnya juga	xt
+百忙之中		bǎimángzhīzhōng	(idiom) di tengah kesibukan	xt
+满面笑容	滿面笑容	mǎnmiànxiàoróng	(idiom) tersenyum lebar	xt
+笑容满面	笑容滿面	xiàoróngmǎnmiàn	(idiom) wajahnya penuh senyum	xt
+面带微笑	面帶微笑	miàndàiwēixiào	(idiom) sambil tersenyum	xt
+摇头叹息	搖頭嘆息	yáotóutànxī	(idiom) menggeleng sambil menghela napas	xt
+在所不惜		zàisuǒbùxī	(idiom) tidak ragu berkorban	xt
+以退为进	以退為進	yǐtuìwéijìn	(idiom) mundur selangkah untuk maju	xt
+以攻为守	以攻為守	yǐgōngwéishǒu	(idiom) menyerang sebagai cara bertahan	xt
+以诚相待	以誠相待	yǐchéngxiāngdài	(idiom) memperlakukan orang dengan tulus	xt
+以德服人		yǐdéfúrén	(idiom) memenangkan hati orang dengan budi pekerti	xt
+以理服人		yǐlǐfúrén	(idiom) meyakinkan orang dengan alasan yang baik	xt
+以怨报德	以怨報德	yǐyuànbàodé	(idiom) air susu dibalas air tuba; membalas kebaikan dengan kejahatan	xt
+以防不测	以防不測	yǐfángbùcè	(idiom) untuk berjaga-jaga; sedia payung sebelum hujan	xt
+以次充好		yǐcìchōnghǎo	(idiom) menjual barang jelek seolah-olah bagus	xt
+不可动摇	不可動搖	bùkědòngyáo	(idiom) tidak tergoyahkan	xt
+毫不动摇	毫不動搖	háobùdòngyáo	(idiom) tidak goyah sedikit pun	xt
+三步并作两步	三步並作兩步	sānbùbìngzuòliǎngbù	(ungkapan) berjalan tergesa-gesa	xt
+一草一木		yīcǎoyīmù	(idiom) setiap rumput dan pohon; semua yang ada di suatu tempat	xt
+风景如画	風景如畫	fēngjǐngrúhuà	(idiom) pemandangan seindah lukisan	xt
+身怀绝技	身懷絕技	shēnhuáijuéjì	(idiom) punya keahlian istimewa	xt
+身手不凡		shēnshǒubùfán	(idiom) keahliannya luar biasa	xt
+珍禽异兽	珍禽異獸	zhēnqínyìshòu	(idiom) burung dan hewan langka	xt
+柔情蜜意		róuqíngmìyì	(idiom) kasih sayang yang mesra	xt
+拍手称快	拍手稱快	pāishǒuchēngkuài	(idiom) bertepuk tangan puas	xt
+拍手叫好		pāishǒujiàohǎo	(idiom) bertepuk tangan dan bersorak	xt
+人心大快		rénxīndàkuài	(idiom) membuat semua orang puas	xt
+巾帼英雄	巾幗英雄	jīnguóyīngxióng	(idiom) pahlawan perempuan; srikandi	xt
+喜上眉梢		xǐshàngméishāo	(idiom) wajahnya berseri-seri karena gembira	xt
+一显身手	一顯身手	yīxiǎnshēnshǒu	(idiom) menunjukkan kebolehan	xt
+一试身手	一試身手	yīshìshēnshǒu	(idiom) mencoba kebolehan	xt
+深居简出	深居簡出	shēnjūjiǎnchū	(idiom) jarang keluar rumah	xt
+死而无怨	死而無怨	sǐ'érwúyuàn	(idiom) mati pun tidak menyesal	xt
+握手言和		wòshǒuyánhé	(idiom) berdamai	xt
+重归于好	重歸於好	chóngguīyúhǎo	(idiom) berbaikan kembali	xt
+坐卧不安	坐臥不安	zuòwòbù'ān	(idiom) duduk gelisah, tidur pun tidak nyenyak	xt
+在劫难逃	在劫難逃	zàijiénántáo	(idiom) tidak bisa lolos dari malapetaka	xt
+千山万水	千山萬水	qiānshānwànshuǐ	(idiom) perjalanan yang sangat jauh dan berat	xt
+不可捉摸		bùkězhuōmō	(idiom) sulit ditebak	xt
+琢磨不透		zuómobùtòu	(ungkapan) sulit dimengerti; sulit ditebak	xt
+艰难曲折	艱難曲折	jiānnánqūzhé	(idiom) penuh liku dan kesulitan	xt
+毋庸置疑		wúyōngzhìyí	(idiom) tidak perlu diragukan	xt
+欲哭无泪	欲哭無淚	yùkūwúlèi	(idiom) sangat sedih sampai tidak bisa menangis	xt
+在此一举	在此一舉	zàicǐyījǔ	(idiom) sekaranglah penentuannya	xt
+回头是岸	回頭是岸	huítóushì'àn	(idiom) belum terlambat untuk bertobat	xt
+催人泪下	催人淚下	cuīrénlèixià	(idiom) mengharukan; membuat orang menangis	xt
+豁达大度	豁達大度	huòdádàdù	(idiom) berjiwa besar	xt
+繁花似锦	繁花似錦	fánhuāsìjǐn	(idiom) bunga bermekaran indah	xt
+恩恩怨怨		ēn'ēnyuànyuàn	segala budi dan dendam	xt
+山崩地裂		shānbēngdìliè	(idiom) gunung runtuh, bumi terbelah; dahsyat sekali	xt
+婀娜多姿		ēnuóduōzī	(idiom) gemulai; luwes	xt
+绚丽多姿	絢麗多姿	xuànlìduōzī	(idiom) indah berwarna-warni	xt
+如痴如狂		rúchīrúkuáng	(idiom) tergila-gila	xt
+刚柔相济	剛柔相濟	gāngróuxiāngjì	(idiom) tegas sekaligus lembut	xt
+乱作一团	亂作一團	luànzuòyītuán	(idiom) kacau balau	xt
+满腹狐疑	滿腹狐疑	mǎnfùhúyí	(idiom) penuh curiga	xt
+疑虑重重	疑慮重重	yílǜchóngchóng	(idiom) penuh keraguan dan kekhawatiran	xt
+顾虑重重	顧慮重重	gùlǜchóngchóng	(idiom) banyak kekhawatiran	xt
+困难重重	困難重重	kùnnánchóngchóng	(idiom) banyak sekali rintangan	xt
+悠然自得		yōuránzìdé	(idiom) santai dan puas	xt
+悠闲自在	悠閒自在	yōuxiánzìzài	(idiom) santai dan bebas	xt
+心术不正	心術不正	xīnshùbùzhèng	(idiom) berhati busuk	xt
+心浮气躁	心浮氣躁	xīnfúqìzào	(idiom) tidak sabaran dan tidak tenang	xt
+得意之作		déyìzhīzuò	(idiom) karya yang paling dibanggakan	xt
+绣花枕头	繡花枕頭	xiùhuāzhěntou	(ungkapan) bagus di luar, kosong di dalam	xt
+细致入微	細緻入微	xìzhìrùwēi	(idiom) teliti sampai hal terkecil	xt
+知根知底		zhīgēnzhīdǐ	(idiom) tahu betul seluk-beluknya	xt
+茫然若失		mángránruòshī	(idiom) termangu-mangu; merasa kehilangan	xt
+博采众长	博採眾長	bócǎizhòngcháng	(idiom) mengambil kelebihan dari banyak pihak	xt
+不辱使命		bùrǔshǐmìng	(idiom) berhasil menjalankan tugas	xt
+貌不惊人	貌不驚人	màobùjīngrén	(idiom) penampilannya biasa saja	xt
+无从谈起	無從談起	wúcóngtánqǐ	(idiom) tidak tahu harus mulai dari mana	xt
+悔之晚矣		huǐzhīwǎnyǐ	(idiom) menyesal pun sudah terlambat	xt
+并非易事	並非易事	bìngfēiyìshì	(idiom) bukan perkara mudah	xt
+一墙之隔	一牆之隔	yīqiángzhīgé	(idiom) hanya dipisahkan tembok	xt
+平安无恙	平安無恙	píng'ānwúyàng	(idiom) selamat tanpa kurang suatu apa	xt
+千呼万唤	千呼萬喚	qiānhūwànhuàn	(idiom) setelah lama dinanti-nanti	xt
+伸张正义	伸張正義	shēnzhāngzhèngyì	(idiom) menegakkan keadilan	xt
+传为美谈	傳為美談	chuánwéiměitán	(idiom) menjadi kisah yang dikagumi orang	xt
+传为佳话	傳為佳話	chuánwéijiāhuà	(idiom) menjadi kisah indah yang diceritakan orang	xt
+胸怀大志	胸懷大志	xiōnghuáidàzhì	(idiom) bercita-cita tinggi	xt
+威风八面	威風八面	wēifēngbāmiàn	(idiom) penuh wibawa	xt
+大发横财	大發橫財	dàfāhèngcái	(idiom) mendadak kaya, sering lewat cara tidak jujur	xt
+四处奔波	四處奔波	sìchùbēnbō	(idiom) sibuk ke sana kemari	xt
+出于无奈	出於無奈	chūyúwúnài	(idiom) karena terpaksa	xt
+兼容并蓄	兼容並蓄	jiānróngbìngxù	(idiom) menerima segala yang berbeda	xt
+阴森可怖	陰森可怖	yīnsēnkěbù	(idiom) angker dan mengerikan	xt
+避而不谈	避而不談	bì'érbùtán	(idiom) menghindari topik itu	xt
+胆大心细	膽大心細	dǎndàxīnxì	(idiom) berani tetapi teliti	xt
+精神不振		jīngshénbùzhèn	(idiom) lesu	xt
+竭尽所能	竭盡所能	jiéjìnsuǒnéng	(idiom) mengerahkan segala kemampuan	xt
+曲径通幽	曲徑通幽	qūjìngtōngyōu	(idiom) jalan setapak berliku menuju tempat yang indah dan sunyi	xt
+旁征博引	旁徵博引	pángzhēngbóyǐn	(idiom) mengutip banyak sumber	xt
+崎岖不平	崎嶇不平	qíqūbùpíng	(idiom) bergelombang; tidak rata	xt
+奋发有为	奮發有為	fènfāyǒuwéi	(idiom) penuh semangat dan ingin berprestasi	xt
+奋发向上	奮發向上	fènfāxiàngshàng	(idiom) penuh semangat untuk maju	xt
+积极向上	積極向上	jījíxiàngshàng	(idiom) positif dan bersemangat maju	xt
+半新不旧	半新不舊	bànxīnbùjiù	(ungkapan) tidak baru, tetapi belum usang	xt
+劳苦功高	勞苦功高	láokǔgōnggāo	(idiom) besar jasanya	xt
+功夫不负有心人	功夫不負有心人	gōngfubùfùyǒuxīnrén	(pepatah) usaha tidak akan mengkhianati hasil	xt
+信手拈来	信手拈來	xìnshǒuniānlái	(idiom) dengan mudah, seperti mengambil sesuatu di dekat tangan	xt
+人才辈出	人才輩出	réncáibèichū	(idiom) banyak orang berbakat bermunculan	xt
+铿锵有力	鏗鏘有力	kēngqiāngyǒulì	(idiom) lantang dan bertenaga	xt
+针砭时弊	針砭時弊	zhēnbiānshíbì	(idiom) mengkritik keburukan zaman	xt
+轻装上阵	輕裝上陣	qīngzhuāngshàngzhèn	(idiom) melangkah tanpa beban	xt
+褒贬不一	褒貶不一	bāobiǎnbùyī	(idiom) ada yang memuji, ada yang mencela	xt
+日以继夜	日以繼夜	rìyǐjìyè	(idiom) siang malam tanpa henti	xt
+忠于职守	忠於職守	zhōngyúzhíshǒu	(idiom) setia pada tugas	xt
+精彩纷呈	精彩紛呈	jīngcǎifēnchéng	(idiom) penuh hal menarik	xt
+异彩纷呈	異彩紛呈	yìcǎifēnchéng	(idiom) penuh ragam yang memukau	xt
+精彩绝伦	精彩絕倫	jīngcǎijuélún	(idiom) luar biasa menarik	xt
+精美绝伦	精美絕倫	jīngměijuélún	(idiom) sangat indah dan halus	xt
+宠辱不惊	寵辱不驚	chǒngrǔbùjīng	(idiom) tetap tenang dipuji atau dicela	xt
+大出风头	大出風頭	dàchūfēngtou	(idiom) menjadi pusat perhatian; pamer diri	xt
+不远万里	不遠萬里	bùyuǎnwànlǐ	(idiom) rela menempuh perjalanan sangat jauh	xt
+不乏其人		bùfáqírén	(idiom) tidak sedikit orang seperti itu	xt
+罪加一等		zuìjiāyīděng	(idiom) hukumannya lebih berat	xt
+显赫一时	顯赫一時	xiǎnhèyīshí	(idiom) sangat berkuasa atau terkenal pada masanya	xt
+情深义重	情深義重	qíngshēnyìzhòng	(idiom) kasih sayang dan kesetiaannya dalam	xt
+家长里短	家長裡短	jiāchánglǐduǎn	(idiom) urusan rumah tangga sehari-hari; obrolan tetangga	xt
+宁可信其有，不可信其无	寧可信其有，不可信其無	nìngkěxìnqíyǒu, bùkěxìnqíwú	(pepatah) lebih baik percaya dan berjaga-jaga daripada menyesal	xt
+含混不清		hánhùnbùqīng	(idiom) tidak jelas	xt
+从容应对	從容應對	cóngróngyìngduì	(idiom) menghadapi dengan tenang	xt
+豁然贯通	豁然貫通	huòránguàntōng	(idiom) tiba-tiba mengerti semuanya	xt
+气势如虹	氣勢如虹	qìshìrúhóng	(idiom) penuh semangat dan tidak terbendung	xt
+有名有姓		yǒumíngyǒuxìng	(ungkapan) jelas nama dan orangnya	xt
+日久天长	日久天長	rìjiǔtiāncháng	(idiom) lama-kelamaan; langgeng	xt
+悲观失望	悲觀失望	bēiguānshīwàng	(idiom) pesimis dan putus asa	xt
+忿忿不平		fènfènbùpíng	(idiom) marah karena merasa tidak adil	xt
+少言寡语	少言寡語	shǎoyánguǎyǔ	(idiom) pendiam	xt
+作贼心虚	作賊心虛	zuòzéixīnxū	(idiom) gelisah karena merasa bersalah	xt
+欺软怕硬	欺軟怕硬	qīruǎnpàyìng	(idiom) berani pada yang lemah, takut pada yang kuat	xt
+一腔热血	一腔熱血	yīqiāngrèxuè	(idiom) semangat yang membara	xt
+错失良机	錯失良機	cuòshīliángjī	(idiom) melewatkan kesempatan emas	xt
+滴水成冰		dīshuǐchéngbīng	(idiom) dingin menusuk / (harfiah) tetesan air langsung menjadi es	xt
+梳妆打扮	梳妝打扮	shūzhuāngdǎbàn	(idiom) berdandan	xt
+夜不能寐		yèbùnéngmèi	(idiom) tidak bisa tidur di malam hari	xt
+彻夜未眠	徹夜未眠	chèyèwèimián	(idiom) tidak tidur semalaman	xt
+彻夜难眠	徹夜難眠	chèyènánmián	(idiom) sulit tidur semalaman	xt
+不眠之夜		bùmiánzhīyè	(idiom) malam tanpa tidur	xt
+一荣俱荣，一损俱损	一榮俱榮，一損俱損	yīróngjùróng, yīsǔnjùsǔn	(pepatah) berhasil bersama, jatuh pun bersama	xt
+舍我其谁	捨我其誰	shěwǒqíshéi	(idiom) siapa lagi kalau bukan saya	xt
+筋疲力竭		jīnpílìjié	(idiom) kehabisan tenaga	xt
+神采焕发	神采煥發	shéncǎihuànfā	(idiom) segar dan bersemangat	xt
+头疼脑热	頭疼腦熱	tóuténgnǎorè	(idiom) sakit ringan seperti pusing dan demam	xt
+天之骄子	天之驕子	tiānzhījiāozǐ	(idiom) anak emas; orang yang sangat beruntung	xt
+壮志未酬	壯志未酬	zhuàngzhìwèichóu	(idiom) cita-citanya belum tercapai	xt
+变幻无常	變幻無常	biànhuànwúcháng	(idiom) selalu berubah	xt
+临危不惧	臨危不懼	línwēibùjù	(idiom) tidak gentar menghadapi bahaya	xt
+风云突变	風雲突變	fēngyúntūbiàn	(idiom) keadaan mendadak berubah	xt
+迟疑不决	遲疑不決	chíyíbùjué	(idiom) ragu-ragu	xt
+犹豫不定	猶豫不定	yóuyùbùdìng	(idiom) ragu-ragu	xt
+远涉重洋	遠涉重洋	yuǎnshèchóngyáng	(idiom) menyeberangi lautan luas	xt
+漂洋过海	漂洋過海	piāoyángguòhǎi	(idiom) menyeberangi lautan	xt
+费尽心力	費盡心力	fèijìnxīnlì	(idiom) mencurahkan segala tenaga dan pikiran	xt
+费尽周折	費盡周折	fèijìnzhōuzhé	(idiom) bersusah payah	xt
+谦谦君子	謙謙君子	qiānqiānjūnzǐ	(idiom) orang yang rendah hati dan sopan	xt
+经验之谈	經驗之談	jīngyànzhītán	(idiom) nasihat dari pengalaman	xt
+破铜烂铁	破銅爛鐵	pòtónglàntiě	(idiom) besi tua; barang rongsokan	xt
+栋梁之材	棟樑之材	dòngliángzhīcái	(idiom) calon tulang punggung bangsa	xt
+有章可循		yǒuzhāngkěxún	(idiom) ada aturan yang bisa diikuti	xt
+慷慨大方		kāngkǎidàfāng	(idiom) murah hati	xt
+左躲右闪	左躲右閃	zuǒduǒyòushǎn	(idiom) menghindar ke sana kemari	xt
+坦白从宽，抗拒从严	坦白從寬，抗拒從嚴	tǎnbáicóngkuān, kàngjùcóngyán	(ungkapan) mengaku dihukum ringan, melawan dihukum berat	xt
+千难万险	千難萬險	qiānnánwànxiǎn	(idiom) segala rintangan dan bahaya	xt
+动人心弦	動人心弦	dòngrénxīnxián	(idiom) menyentuh hati	xt
+刚直不阿	剛直不阿	gāngzhíbù'ē	(idiom) jujur dan tidak bisa disuap	xt
+一泻千里	一瀉千里	yīxièqiānlǐ	(idiom) mengalir deras; merosot tajam	xt
+风俗人情	風俗人情	fēngsúrénqíng	(idiom) adat dan kebiasaan	xt
+贼心不死	賊心不死	zéixīnbùsǐ	(idiom) masih saja berniat jahat	xt
+虎虎生风	虎虎生風	hǔhǔshēngfēng	(idiom) gesit dan bertenaga	xt
+老死不相往来	老死不相往來	lǎosǐbùxiāngwǎnglái	(idiom) putus hubungan selamanya	xt
+神龙见首不见尾	神龍見首不見尾	shénlóngjiànshǒubùjiànwěi	(idiom) sulit ditemui; misterius	xt
+知难而进	知難而進	zhīnán'érjìn	(idiom) terus maju meskipun sulit	xt
+目光如炬		mùguāngrújù	(idiom) matanya bersinar; berpandangan tajam	xt
+有苦难言	有苦難言	yǒukǔnányán	(idiom) menderita tetapi tidak bisa mengatakannya	xt
+有心无力	有心無力	yǒuxīnwúlì	(idiom) ingin membantu tetapi tidak mampu	xt
+早有所闻	早有所聞	zǎoyǒusuǒwén	(idiom) sudah lama mendengarnya	xt
+推崇备至	推崇備至	tuīchóngbèizhì	(idiom) sangat mengagumi	xt
+快人快语	快人快語	kuàirénkuàiyǔ	(idiom) orang yang ceplas-ceplos	xt
+心潮起伏		xīncháoqǐfú	(idiom) perasaannya bergejolak	xt
+心仪已久	心儀已久	xīnyíyǐjiǔ	(idiom) sudah lama mendambakan	xt
+如梦如幻	如夢如幻	rúmèngrúhuàn	(idiom) bagai mimpi	xt
+大发慈悲	大發慈悲	dàfācíbēi	(idiom) berbaik hati	xt
+开怀大笑	開懷大笑	kāihuáidàxiào	(idiom) tertawa lepas	xt
+仰天大笑		yǎngtiāndàxiào	(idiom) tertawa keras	xt
+不善言辞	不善言辭	bùshànyáncí	(idiom) tidak pandai berbicara	xt
+至死不渝		zhìsǐbùyú	(idiom) setia sampai mati	xt
+欢歌笑语	歡歌笑語	huāngēxiàoyǔ	(idiom) nyanyian dan tawa riang	xt
+桃李满天下	桃李滿天下	táolǐmǎntiānxià	(idiom) murid-muridnya tersebar di mana-mana	xt
+暗淡无光	暗淡無光	àndànwúguāng	(idiom) suram; redup	xt
+打破常规	打破常規	dǎpòchángguī	(idiom) keluar dari kebiasaan	xt
+思绪万千	思緒萬千	sīxùwànqiān	(idiom) pikirannya melayang ke mana-mana	xt
+如履平地		rúlǚpíngdì	(idiom) mudah saja seperti berjalan di tanah datar	xt
+喜上加喜		xǐshàngjiāxǐ	(ungkapan) kebahagiaan berlipat ganda	xt
+依依惜别	依依惜別	yīyīxībié	(idiom) berpisah dengan berat hati	xt
+丑态百出	醜態百出	chǒutàibǎichū	(idiom) bertingkah memalukan	xt
+不法之徒		bùfǎzhītú	(idiom) penjahat	xt
+重任在肩		zhòngrènzàijiān	(idiom) memikul tanggung jawab besar	xt
+老有所养	老有所養	lǎoyǒusuǒyǎng	(idiom) hidup terurus di masa tua	xt
+日上三竿		rìshàngsāngān	(idiom) matahari sudah tinggi; kesiangan	xt
+无妄之灾	無妄之災	wúwàngzhīzāi	(idiom) musibah yang tidak disangka-sangka	xt
+形迹可疑	形跡可疑	xíngjìkěyí	(idiom) gerak-geriknya mencurigakan	xt
+天知地知，你知我知		tiānzhīdìzhī, nǐzhīwǒzhī	(ungkapan) rahasia di antara kita berdua saja	xt
+从轻发落	從輕發落	cóngqīngfāluò	(idiom) memberi hukuman ringan	xt
+不徇私情		bùxùnsīqíng	(idiom) tidak pilih kasih; tegas menurut aturan	xt
+身强体壮	身強體壯	shēnqiángtǐzhuàng	(idiom) badannya sehat dan kuat	xt
+趁虚而入	趁虛而入	chènxū'érrù	(idiom) masuk memanfaatkan kelengahan	xt
+空前未有		kōngqiánwèiyǒu	(idiom) belum pernah terjadi sebelumnya	xt
+眉目如画	眉目如畫	méimùrúhuà	(idiom) wajahnya cantik bagai lukisan	xt
+水火不相容		shuǐhuǒbùxiāngróng	(idiom) bagai air dan api; bagai anjing dan kucing	xt
+望闻问切	望聞問切	wàngwénwènqiè	empat cara pemeriksaan pengobatan Tiongkok: melihat, mendengar dan mencium, bertanya, meraba nadi	xt
+悲喜交加		bēixǐjiāojiā	(idiom) sedih bercampur gembira	xt
+惊喜交加	驚喜交加	jīngxǐjiāojiā	(idiom) kaget bercampur gembira	xt
+手到病除		shǒudàobìngchú	(idiom) dokter yang sangat ampuh	xt
+唯我独尊	唯我獨尊	wéiwǒdúzūn	(idiom) merasa paling hebat	xt
+心如死灰		xīnrúsǐhuī	(idiom) putus asa; hatinya sudah mati	xt
+大白于天下	大白於天下	dàbáiyútiānxià	(idiom) terungkap ke semua orang	xt
+墨迹未干	墨跡未乾	mòjìwèigān	(idiom) tintanya pun belum kering; baru saja disepakati	xt
+坚信不疑	堅信不疑	jiānxìnbùyí	(idiom) yakin sepenuhnya	xt
+坚信不移	堅信不移	jiānxìnbùyí	(idiom) yakin teguh	xt
+各有利弊		gèyǒulìbì	(idiom) masing-masing ada untung ruginya	xt
+可望而不可即		kěwàng'érbùkějí	(idiom) hanya bisa dipandang, tidak bisa diraih	xt
+势所必然	勢所必然	shìsuǒbìrán	(idiom) sudah pasti akan terjadi	xt
+击中要害	擊中要害	jīzhòngyàohài	(idiom) tepat mengenai titik lemahnya	xt
+起起落落		qǐqǐluòluò	naik turun	xt
+舍近求远	捨近求遠	shějìnqiúyuǎn	(idiom) memilih yang jauh padahal ada yang dekat	xt
+离奇古怪	離奇古怪	líqígǔguài	(idiom) aneh bin ajaib	xt
+祸从天降	禍從天降	huòcóngtiānjiàng	(idiom) bencana datang tiba-tiba	xt
+百般无奈	百般無奈	bǎibānwúnài	(idiom) terpaksa; tidak ada pilihan lain	xt
+百密一疏		bǎimìyīshū	(idiom) sepandai-pandai tupai melompat, sekali waktu jatuh juga; lengah sekali meskipun sudah teliti	xt
+疑心生暗鬼		yíxīnshēng'ànguǐ	(pepatah) curiga membuat orang melihat yang bukan-bukan	xt
+求胜心切	求勝心切	qiúshèngxīnqiè	(idiom) terlalu ingin menang	xt
+气度不凡	氣度不凡	qìdùbùfán	(idiom) berwibawa	xt
+气味相投	氣味相投	qìwèixiāngtóu	(idiom) cocok karena sifatnya sama	xt
+有勇有谋	有勇有謀	yǒuyǒngyǒumóu	(idiom) berani dan cerdik	xt
+无米之炊	無米之炊	wúmǐzhīchuī	(idiom) pekerjaan tanpa sarana / (harfiah) menanak tanpa beras	xt
+无立锥之地	無立錐之地	wúlìzhuīzhīdì	(idiom) tidak punya sejengkal tanah pun	xt
+无可否认	無可否認	wúkěfǒurèn	(idiom) tidak bisa dimungkiri	xt
+毫无疑义	毫無疑義	háowúyíyì	(idiom) tanpa keraguan	xt
+挥之即去	揮之即去	huīzhījíqù	(idiom) pergi begitu disuruh	xt
+招之即来，挥之即去	招之即來，揮之即去	zhāozhījílái, huīzhījíqù	(ungkapan) diperlakukan sesuka hati, dipanggil datang disuruh pergi	xt
+引人瞩目	引人矚目	yǐnrénzhǔmù	(idiom) menarik perhatian	xt
+引人深思		yǐnrénshēnsī	(idiom) membuat orang merenung	xt
+引以为豪	引以為豪	yǐnyǐwéiháo	(idiom) bangga akan hal itu	xt
+安身之处	安身之處	ānshēnzhīchù	(idiom) tempat bernaung	xt
+学有所成	學有所成	xuéyǒusuǒchéng	(idiom) berhasil dalam pelajaran	xt
+娇小玲珑	嬌小玲瓏	jiāoxiǎolínglóng	(idiom) mungil dan manis	xt
+始乱终弃	始亂終棄	shǐluànzhōngqì	(idiom) habis manis sepah dibuang; mempermainkan lalu meninggalkan	xt
+奋勇争先	奮勇爭先	fènyǒngzhēngxiān	(idiom) berlomba menjadi yang terdepan	xt
+大梦初醒	大夢初醒	dàmèngchūxǐng	(idiom) baru tersadar	xt
+言行举止	言行舉止	yánxíngjǔzhǐ	(idiom) tutur kata dan tingkah laku	xt
+前言不搭后语	前言不搭後語	qiányánbùdāhòuyǔ	(idiom) omongannya tidak nyambung	xt
+倾巢出动	傾巢出動	qīngcháochūdòng	(idiom) keluar semua; mengerahkan seluruh kekuatan	xt
+两眼一抹黑	兩眼一抹黑	liǎngyǎnyīmǒhēi	(ungkapan) sama sekali tidak tahu apa-apa di tempat baru	xt
+一身正气	一身正氣	yīshēnzhèngqì	(idiom) berjiwa lurus dan jujur	xt
+门庭冷落	門庭冷落	méntínglěngluò	(idiom) sepi pengunjung	xt
+邀功请赏	邀功請賞	yāogōngqǐngshǎng	(idiom) menonjolkan jasa untuk minta hadiah	xt
+窈窕淑女		yǎotiǎoshūnǚ	(idiom) gadis cantik yang anggun	xt
+由此及彼		yóucǐjíbǐ	(idiom) dari satu hal ke hal lain yang terkait	xt
+满怀深情	滿懷深情	mǎnhuáishēnqíng	(idiom) penuh perasaan	xt
+梦想成真	夢想成真	mèngxiǎngchéngzhēn	(idiom) mimpi menjadi kenyataan	xt
+枉费心机	枉費心機	wǎngfèixīnjī	(idiom) sia-sia saja rencananya	xt
+望穿秋水		wàngchuānqiūshuǐ	(idiom) menanti dengan penuh rindu	xt
+插翅难逃	插翅難逃	chāchìnántáo	(idiom) punya sayap pun tidak bisa lolos	xt
+坐视不管	坐視不管	zuòshìbùguǎn	(idiom) berpangku tangan; membiarkan saja	xt
+千回百转	千迴百轉	qiānhuíbǎizhuǎn	(idiom) berliku-liku	xt
+光可鉴人	光可鑑人	guāngkějiànrén	(idiom) mengilap sampai bisa untuk bercermin	xt
+催人奋进	催人奮進	cuīrénfènjìn	(idiom) mendorong orang untuk maju	xt
+传家之宝	傳家之寶	chuánjiāzhībǎo	(idiom) pusaka keluarga	xt
+休戚与共	休戚與共	xiūqīyǔgòng	(idiom) senasib sepenanggungan	xt
+任人摆布	任人擺布	rènrénbǎibù	(idiom) disetir orang lain; seperti boneka	xt
+于心何忍	於心何忍	yúxīnhérěn	(idiom) mana tega	xt
+乘其不备	乘其不備	chéngqíbùbèi	(idiom) memanfaatkan saat lawan lengah	xt
+不顾死活	不顧死活	bùgùsǐhuó	(idiom) nekat	xt
+不战而胜	不戰而勝	bùzhàn'érshèng	(idiom) menang tanpa bertanding	xt
+靠天吃饭	靠天吃飯	kàotiānchīfàn	(idiom) hidup bergantung pada cuaca	xt
+避人耳目		bìrén'ěrmù	(idiom) agar tidak diketahui orang	xt
+造谣惑众	造謠惑眾	zàoyáohuòzhòng	(idiom) menyebarkan kabar bohong	xt
+败兴而归	敗興而歸	bàixìng'érguī	(idiom) pulang dengan kecewa	xt
+美酒佳肴	美酒佳餚	měijiǔjiāyáo	(idiom) anggur dan hidangan lezat	xt
+绵延不断	綿延不斷	miányánbùduàn	(idiom) terbentang tanpa putus	xt
+连绵不断	連綿不斷	liánmiánbùduàn	(idiom) terus-menerus tanpa putus	xt
+神气十足	神氣十足	shénqìshízú	(idiom) penuh gaya	xt
+打破沙锅问到底	打破沙鍋問到底	dǎpòshāguōwèndàodǐ	(ungkapan) bertanya sampai tuntas	xt
+惊喜万分	驚喜萬分	jīngxǐwànfēn	(idiom) kaget dan gembira sekali	xt
+敢怒不敢言		gǎnnùbùgǎnyán	(idiom) marah tetapi tidak berani berkata	xt
+撒娇撒痴	撒嬌撒痴	sājiāosāchī	(idiom) bermanja-manja	xt
+推己及人		tuījǐjírén	(idiom) menempatkan diri di posisi orang lain	xt
+尸骨未寒	屍骨未寒	shīgǔwèihán	(idiom) baru saja meninggal	xt
+哭天抢地	哭天搶地	kūtiānqiāngdì	(idiom) menangis meraung-raung	xt
+含苞欲放		hánbāoyùfàng	(idiom) kuncup yang hampir mekar	xt
+各显神通	各顯神通	gèxiǎnshéntōng	(idiom) masing-masing menunjukkan kebolehannya	xt
+分分秒秒		fēnfēnmiǎomiǎo	setiap menit dan detik	xt
+兴趣盎然	興趣盎然	xìngqù'àngrán	(idiom) penuh minat	xt
+八方支援		bāfāngzhīyuán	(idiom) bantuan dari segala penjuru	xt
+先易后难	先易後難	xiānyìhòunán	(idiom) mulai dari yang mudah	xt
+人多嘴杂	人多嘴雜	rénduōzuǐzá	(idiom) terlalu banyak orang, terlalu banyak omongan	xt
+云淡风轻	雲淡風輕	yúndànfēngqīng	(idiom) tenang dan ringan; cuaca cerah berangin lembut	xt
+鱼水情深	魚水情深	yúshuǐqíngshēn	(idiom) hubungan yang sangat erat	xt
+顶风冒雪	頂風冒雪	dǐngfēngmàoxuě	(idiom) menerjang angin dan salju	xt
+面露难色	面露難色	miànlùnánsè	(idiom) tampak keberatan	xt
+青翠欲滴		qīngcuìyùdī	(idiom) hijau segar	xt
+造福一方		zàofúyīfāng	(idiom) membawa kebaikan bagi daerahnya	xt
+解囊相助		jiěnángxiāngzhù	(idiom) membantu dengan uang	xt
+疾恶如仇	疾惡如仇	jí'èrúchóu	(idiom) sangat membenci kejahatan	xt
+深得人心		shēndérénxīn	(idiom) disayangi rakyat; disukai orang banyak	xt
+浩瀚无垠	浩瀚無垠	hàohànwúyín	(idiom) luas tak bertepi	xt
+汗流满面	汗流滿面	hànliúmǎnmiàn	(idiom) keringat bercucuran di wajah	xt
+无欲则刚	無欲則剛	wúyùzégāng	(idiom) orang tanpa pamrih akan kuat	xt
+忙里忙外	忙裡忙外	mánglǐmángwài	(idiom) sibuk mengurus segala hal	xt
+忙前忙后	忙前忙後	mángqiánmánghòu	(idiom) sibuk ke sana kemari	xt
+重赏之下，必有勇夫	重賞之下，必有勇夫	zhòngshǎngzhīxià, bìyǒuyǒngfū	(pepatah) hadiah besar pasti mengundang orang yang berani	xt
+当牛做马	當牛做馬	dāngniúzuòmǎ	(idiom) bekerja keras seperti sapi dan kuda	xt
+平地一声雷	平地一聲雷	píngdìyīshēngléi	(idiom) kejutan besar yang tiba-tiba; mendadak tenar	xt
+日有所思，夜有所梦	日有所思，夜有所夢	rìyǒusuǒsī, yèyǒusuǒmèng	(pepatah) apa yang dipikirkan siang hari terbawa ke mimpi	xt
+名垂千古		míngchuíqiāngǔ	(idiom) namanya dikenang selamanya	xt
+公正无私	公正無私	gōngzhèngwúsī	(idiom) adil dan tidak memihak	xt
+假戏真做	假戲真做	jiǎxìzhēnzuò	(idiom) pura-pura yang menjadi sungguhan	xt
+一望无边	一望無邊	yīwàngwúbiān	(idiom) luas sejauh mata memandang	xt
+一举多得	一舉多得	yījǔduōdé	(idiom) sekali mendayung, dua tiga pulau terlampaui; satu tindakan banyak hasilnya	xt
+面貌一新		miànmàoyīxīn	(idiom) berubah menjadi baru	xt
+随风而逝	隨風而逝	suífēng'érshì	(idiom) hilang dibawa angin	xt
+铁板钉钉	鐵板釘釘	tiěbǎndìngdīng	(idiom) sudah pasti; tidak bisa diubah lagi	xt
+虎头虎脑	虎頭虎腦	hǔtóuhǔnǎo	(idiom) (anak laki-laki) sehat dan menggemaskan	xt
+茫然无措	茫然無措	mángránwúcuò	(idiom) bingung harus berbuat apa	xt
+渔翁之利	漁翁之利	yúwēngzhīlì	(idiom) keuntungan bagi pihak ketiga	xt
+树大根深	樹大根深	shùdàgēnshēn	(idiom) berakar kuat	xt
+月明星稀		yuèmíngxīngxī	(idiom) bulan terang dan bintang jarang	xt
+曲终人散	曲終人散	qǔzhōngrénsàn	(idiom) pesta usai, orang pun bubar	xt
+敢为天下先	敢為天下先	gǎnwéitiānxiàxiān	(idiom) berani menjadi yang pertama	xt
+志大才疏		zhìdàcáishū	(idiom) cita-citanya besar tetapi kemampuannya kurang	xt
+强取豪夺	強取豪奪	qiǎngqǔháoduó	(idiom) merampas dengan kekerasan	xt
+尖嘴猴腮		jiānzuǐhóusāi	(idiom) berwajah tirus dan jelek	xt
+孤苦无依	孤苦無依	gūkǔwúyī	(idiom) sebatang kara tanpa sandaran	xt
+海阔凭鱼跃，天高任鸟飞	海闊憑魚躍，天高任鳥飛	hǎikuòpíngyúyuè, tiāngāorènniǎofēi	(pepatah) dunia luas, bebaslah mengembangkan diri / (harfiah) laut luas tempat ikan melompat, langit tinggi tempat burung terbang	xt
+坐视不救	坐視不救	zuòshìbùjiù	(idiom) membiarkan tanpa menolong	xt
+因时因地	因時因地	yīnshíyīndì	(idiom) sesuai waktu dan tempat	xt
+千里姻缘一线牵	千里姻緣一線牽	qiānlǐyīnyuányīxiànqiān	(pepatah) jodoh tidak akan ke mana; kalau jodoh, sejauh apa pun akan bertemu	xt
+停止不前		tíngzhǐbùqián	(idiom) jalan di tempat	xt
+止步不前		zhǐbùbùqián	(idiom) jalan di tempat	xt
+以小见大	以小見大	yǐxiǎojiàndà	(idiom) melihat hal besar dari hal kecil	xt
+人逢喜事精神爽		rénféngxǐshìjīngshénshuǎng	(pepatah) orang yang sedang bahagia tampak segar	xt
+人情冷暖		rénqínglěngnuǎn	(idiom) hangat dinginnya sikap orang	xt
+举目四望	舉目四望	jǔmùsìwàng	(idiom) memandang ke sekeliling	xt
+与人无争	與人無爭	yǔrénwúzhēng	(idiom) hidup damai tanpa bersaing dengan siapa pun	xt
+不疼不痒	不疼不癢	bùténgbùyǎng	(idiom) tidak mengena; tidak ada pengaruhnya	xt
+一场春梦	一場春夢	yīchǎngchūnmèng	(idiom) hanya mimpi yang sekejap	xt
+笑口常开	笑口常開	xiàokǒuchángkāi	(idiom) selalu tertawa	xt
+常胜将军	常勝將軍	chángshèngjiāngjūn	(idiom) jenderal yang selalu menang; juara bertahan	xt
+称心满意	稱心滿意	chènxīnmǎnyì	(idiom) puas sekali	xt
+离题万里	離題萬里	lítíwànlǐ	(idiom) menyimpang jauh dari topik	xt
+盛极而衰	盛極而衰	shèngjí'érshuāi	(idiom) setelah mencapai puncak lalu merosot	xt
+疑难病症	疑難病症	yínánbìngzhèng	(idiom) penyakit yang sulit disembuhkan	xt
+甘苦与共	甘苦與共	gānkǔyǔgòng	(idiom) bersama dalam suka dan duka	xt
+灿烂夺目	燦爛奪目	cànlànduómù	(idiom) gemilang menyilaukan	xt
+火急火燎		huǒjíhuǒliǎo	(idiom) tergesa-gesa karena cemas	xt
+汗颜无地	汗顏無地	hànyánwúdì	(idiom) malu sekali	xt
+民心所向		mínxīnsuǒxiàng	(idiom) yang didukung rakyat	xt
+横眉冷对	橫眉冷對	héngméilěngduì	(idiom) memandang dengan sinis	xt
+桃之夭夭		táozhīyāoyāo	(idiom) kabur; melarikan diri (bergurau)	xt
+日夜操劳	日夜操勞	rìyècāoláo	(idiom) bekerja keras siang malam	xt
+无所忌惮	無所忌憚	wúsuǒjìdàn	(idiom) tanpa rasa takut atau segan	xt
+无往不胜	無往不勝	wúwǎngbùshèng	(idiom) selalu menang	xt
+无可取代	無可取代	wúkěqǔdài	(idiom) tidak tergantikan	xt
+无可替代	無可替代	wúkětìdài	(idiom) tidak tergantikan	xt
+捉贼捉赃，捉奸捉双	捉賊捉贓，捉姦捉雙	zhuōzéizhuōzāng, zhuōjiānzhuōshuāng	(pepatah) menuduh harus dengan bukti	xt
+情深意重		qíngshēnyìzhòng	(idiom) kasih sayangnya dalam	xt
+恶语相向	惡語相向	èyǔxiāngxiàng	(idiom) saling melontarkan kata kasar	xt
+怨天怨地		yuàntiānyuàndì	(idiom) mengeluhkan segalanya	xt
+庐山真面目	廬山真面目	lúshānzhēnmiànmù	(idiom) wujud yang sebenarnya	xt
+字字句句		zìzìjùjù	setiap kata dan kalimat	xt
+威风扫地	威風掃地	wēifēngsǎodì	(idiom) kehilangan wibawa sama sekali	xt
+如期而至		rúqī'érzhì	(idiom) datang tepat pada waktunya	xt
+大喜大悲		dàxǐdàbēi	(idiom) suka dan duka yang luar biasa	xt
+坐怀不乱	坐懷不亂	zuòhuáibùluàn	(idiom) kuat iman terhadap godaan wanita	xt
+唯才是举	唯才是舉	wéicáishìjǔ	(idiom) memilih orang hanya berdasarkan kemampuan	xt
+司马昭之心，路人皆知	司馬昭之心，路人皆知	sīmǎzhāozhīxīn, lùrénjiēzhī	(pepatah) niat buruknya sudah diketahui semua orang	xt
+历经沧桑	歷經滄桑	lìjīngcāngsāng	(idiom) sudah banyak makan asam garam	xt
+勾魂摄魄	勾魂攝魄	gōuhúnshèpò	(idiom) memikat sekali	xt
+凡事预则立，不预则废	凡事預則立，不預則廢	fánshìyùzélì, bùyùzéfèi	(pepatah) persiapan menentukan keberhasilan	xt
+先人后己	先人後己	xiānrénhòujǐ	(idiom) mendahulukan orang lain	xt
+又哭又闹	又哭又鬧	yòukūyòunào	menangis dan mengamuk	xt
+独具一格	獨具一格	dújùyīgé	(idiom) punya gaya tersendiri	xt
+各具特色		gèjùtèsè	(idiom) masing-masing punya ciri khas	xt
+自成一格		zìchéngyīgé	(idiom) punya gaya tersendiri	xt
+热闹非凡	熱鬧非凡	rènàofēifán	(idiom) ramai dan meriah luar biasa	xt
+不复存在	不復存在	bùfùcúnzài	(idiom) sudah tidak ada lagi	xt
+更进一步	更進一步	gèngjìnyībù	(ungkapan) selangkah lebih maju	xt
+说不清楚	說不清楚	shuōbùqīngchu	sulit dijelaskan	xt
+说不清道不明	說不清道不明	shuōbùqīngdàobùmíng	(ungkapan) sulit dijelaskan dengan kata-kata	xt
+值得一提的是		zhídéyītídeshì	(ungkapan) yang patut disebut ialah	xt
+合二为一	合二為一	hé'èrwéiyī	(idiom) menjadi satu	xt
+争奇斗艳	爭奇鬥豔	zhēngqídòuyàn	(idiom) berlomba keindahan	xt
+气势恢宏	氣勢恢宏	qìshìhuīhóng	(idiom) megah	xt
+不容忽视	不容忽視	bùrónghūshì	(idiom) tidak boleh diabaikan	xt
+一声令下	一聲令下	yīshēnglìngxià	(idiom) begitu perintah diberikan	xt
+群情激奋	群情激奮	qúnqíngjīfèn	(idiom) massa tersulut emosi	xt
+广为流传	廣為流傳	guǎngwéiliúchuán	(idiom) tersebar luas	xt
+并非如此	並非如此	bìngfēirúcǐ	(ungkapan) bukan begitu	xt
+其实不然	其實不然	qíshíbùrán	(ungkapan) sebenarnya tidak demikian	xt
+由来已久	由來已久	yóuláiyǐjiǔ	(idiom) sudah ada sejak lama	xt
+情理之中		qínglǐzhīzhōng	(idiom) wajar; masuk akal	xt
+毫不相干		háobùxiānggān	(idiom) sama sekali tidak ada hubungannya	xt
+无一例外	無一例外	wúyīlìwài	(idiom) tanpa kecuali	xt
+没头没脑	沒頭沒腦	méitóuméinǎo	(idiom) tiba-tiba, tidak jelas ujung pangkalnya	xt
+随之而来	隨之而來	suízhī'érlái	(idiom) menyusul sesudahnya	xt
+可见一斑	可見一斑	kějiànyībān	(idiom) sekilas sudah terlihat keseluruhannya	xt
+为数不少	為數不少	wéishùbùshǎo	(idiom) jumlahnya tidak sedikit	xt
+不在少数	不在少數	bùzàishǎoshù	(idiom) tidak sedikit	xt
+非同一般		fēitóngyībān	(idiom) luar biasa	xt
+生动活泼	生動活潑	shēngdònghuópō	(idiom) hidup dan menarik	xt
+不瞒你说	不瞞你說	bùmánnǐshuō	(ungkapan) terus terang saja	xt
+落到实处	落到實處	luòdàoshíchù	(ungkapan) benar-benar dijalankan	xt
+你来我往	你來我往	nǐláiwǒwǎng	(idiom) saling berbalas; saling mengunjungi	xt
+长此以往	長此以往	chángcǐyǐwǎng	(idiom) kalau terus begini	xt
+毫无办法	毫無辦法	háowúbànfǎ	(ungkapan) tidak bisa berbuat apa-apa	xt
+大不一样	大不一樣	dàbùyīyàng	sangat berbeda	xt
+从小到大	從小到大	cóngxiǎodàodà	(ungkapan) sejak kecil sampai sekarang; dari kecil ke besar	xt
+不大不小		bùdàbùxiǎo	tidak besar tidak kecil; pas	xt
+深有感触	深有感觸	shēnyǒugǎnchù	(idiom) sangat tersentuh	xt
+深有体会	深有體會	shēnyǒutǐhuì	(idiom) merasakan sendiri	xt
+不容乐观	不容樂觀	bùrónglèguān	(idiom) tidak menggembirakan	xt
+透不过气	透不過氣	tòubùguòqì	(ungkapan) sesak; tidak bisa bernapas	xt
+一字一句		yīzìyījù	(idiom) kata demi kata	xt
+食欲不振	食慾不振	shíyùbùzhèn	(idiom) tidak nafsu makan	xt
+长篇大论	長篇大論	chángpiāndàlùn	(idiom) pembicaraan yang panjang lebar	xt
+不无关系	不無關系	bùwúguānxì	(idiom) ada hubungannya	xt
+独到之处	獨到之處	dúdàozhīchù	(idiom) keistimewaan	xt
+争论不休	爭論不休	zhēnglùnbùxiū	(idiom) berdebat tanpa akhir	xt
+毫无用处	毫無用處	háowúyòngchǔ	(ungkapan) sama sekali tidak berguna	xt
+升级换代	升級換代	shēngjíhuàndài	(ungkapan) pembaruan ke generasi baru	xt
+红红火火	紅紅火火	hónghónghuǒhuǒ	(idiom) ramai dan sejahtera	xt
+相去甚远	相去甚遠	xiāngqùshènyuǎn	(idiom) jauh berbeda	xt
+遵纪守法	遵紀守法	zūnjìshǒufǎ	(idiom) taat hukum	xt
+封建迷信		fēngjiànmíxìn	takhayul kuno	xt
+思来想去	思來想去	sīláixiǎngqù	(idiom) dipikir-pikir terus	xt
+脸上无光	臉上無光	liǎnshàngwúguāng	(idiom) kehilangan muka	xt
+清晰可见	清晰可見	qīngxīkějiàn	(idiom) terlihat jelas	xt
+通风报信	通風報信	tōngfēngbàoxìn	(idiom) membocorkan kabar	xt
+毫无顾忌	毫無顧忌	háowúgùjì	(idiom) tanpa segan	xt
+一家老小		yījiālǎoxiǎo	(idiom) sekeluarga besar kecil	xt
+无利可图	無利可圖	wúlìkětú	(idiom) tidak ada untungnya	xt
+说法不一	說法不一	shuōfǎbùyī	(idiom) ceritanya berbeda-beda	xt
+人生在世		rénshēngzàishì	(idiom) selama hidup di dunia	xt
+人头攒动	人頭攢動	réntóucuándòng	(idiom) lautan manusia	xt
+不值一提		bùzhíyītí	(idiom) tidak perlu disebut; sepele	xt
+跌宕起伏		diēdàngqǐfú	(idiom) naik turun; penuh kejutan	xt
+毫不在乎		háobùzàihū	(ungkapan) sama sekali tidak peduli	xt
+学识渊博	學識淵博	xuéshíyuānbó	(idiom) berpengetahuan luas	xt
+知识渊博	知識淵博	zhīshíyuānbó	(idiom) berpengetahuan luas	xt
+赔礼道歉	賠禮道歉	péilǐdàoqiàn	(idiom) meminta maaf	xt
+化为灰烬	化為灰燼	huàwéihuījìn	(idiom) menjadi abu	xt
+清规戒律	清規戒律	qīngguījièlǜ	(idiom) aturan yang terlalu ketat	xt
+依此类推	依此類推	yīcǐlèituī	(idiom) begitu seterusnya	xt
+贫富悬殊	貧富懸殊	pínfùxuánshū	(idiom) kesenjangan kaya dan miskin	xt
+不冷不热	不冷不熱	bùlěngbùrè	(ungkapan) sedang-sedang saja; acuh tak acuh	xt
+血海深仇		xuèhǎishēnchóu	(idiom) dendam kesumat	xt
+知之甚少		zhīzhīshènshǎo	(idiom) hanya tahu sedikit	xt
+遥相呼应	遙相呼應	yáoxiānghūyìng	(idiom) saling mendukung dari jauh	xt
+有血有肉		yǒuxuèyǒuròu	(idiom) terasa hidup dan nyata	xt
+婉言谢绝	婉言謝絕	wǎnyánxièjué	(idiom) menolak dengan halus	xt
+不可限量		bùkěxiànliàng	(idiom) (masa depannya) tak terbatas	xt
+呐喊助威	吶喊助威	nàhǎnzhùwēi	(idiom) bersorak memberi semangat	xt
+加油打气	加油打氣	jiāyóudǎqì	(ungkapan) memberi semangat	xt
+风格各异	風格各異	fēnggégèyì	(idiom) gayanya berbeda-beda	xt
+形态各异	形態各異	xíngtàigèyì	(idiom) bentuknya bermacam-macam	xt
+锐意进取	銳意進取	ruìyìjìnqǔ	(idiom) bertekad untuk maju	xt
+自寻短见	自尋短見	zìxúnduǎnjiàn	(idiom) bunuh diri	xt
+明令禁止		mínglìngjìnzhǐ	(idiom) dilarang secara resmi	xt
+饮食起居	飲食起居	yǐnshíqǐjū	(idiom) makan, tidur, dan keseharian	xt
+茫然不解		mángránbùjiě	(idiom) bingung tidak mengerti	xt
+笑而不答		xiào'érbùdá	(idiom) hanya tersenyum tanpa menjawab	xt
+夜长梦多	夜長夢多	yèchángmèngduō	(idiom) makin ditunda makin banyak masalah	xt
+稍有不慎		shāoyǒubùshèn	(idiom) lengah sedikit saja	xt
+俗话说得好	俗話說得好	súhuà shuōdehǎo	(ungkapan) kata pepatah	xf
+不容分说	不容分說	bùróngfēnshuō	(idiom) tanpa memberi kesempatan menjelaskan	xt
+收效甚微		shōuxiàoshènwēi	(idiom) hasilnya kecil sekali	xt
+卧床不起	臥床不起	wòchuángbùqǐ	(idiom) terbaring sakit	xt
+标本兼治	標本兼治	biāoběnjiānzhì	(idiom) mengatasi gejala sekaligus penyebabnya	xt
+孤儿寡母	孤兒寡母	gū'érguǎmǔ	(idiom) janda dan anak yatimnya	xt
+好吃好喝		hǎochīhǎohē	(ungkapan) makan enak dan minum enak	xt
+雄伟壮观	雄偉壯觀	xióngwěizhuàngguān	(idiom) megah dan mengagumkan	xt
+资不抵债	資不抵債	zībùdǐzhài	(idiom) utangnya melebihi hartanya; bangkrut	xt
+碰碰运气	碰碰運氣	pèngpèngyùnqì	(ungkapan) mencoba peruntungan	xt
+年幼无知	年幼無知	niányòuwúzhī	(idiom) masih kecil dan belum mengerti	xt
+受制于人	受制於人	shòuzhìyúrén	(idiom) dikendalikan orang lain	xt
+功成身退		gōngchéngshēntuì	(idiom) mundur setelah berhasil	xt
+面目狰狞	面目猙獰	miànmùzhēngníng	(idiom) berwajah bengis	xt
+长盛不衰	長盛不衰	chángshèngbùshuāi	(idiom) terus jaya	xt
+长久之计	長久之計	chángjiǔzhījì	(idiom) rencana jangka panjang	xt
+南来北往	南來北往	nánláiběiwǎng	(idiom) lalu lalang dari segala arah	xt
+真真假假		zhēnzhēnjiǎjiǎ	benar dan palsu bercampur	xt
+消极怠工	消極怠工	xiāojídàigōng	(idiom) sengaja bekerja lambat	xt
+有权有势	有權有勢	yǒuquányǒushì	(idiom) berkuasa dan berpengaruh	xt
+花样翻新	花樣翻新	huāyàngfānxīn	(idiom) selalu ada hal baru	xt
+有问必答	有問必答	yǒuwènbìdá	(idiom) setiap pertanyaan pasti dijawab	xt
+有言在先		yǒuyánzàixiān	(idiom) sudah dikatakan sebelumnya	xt
+好言相劝	好言相勸	hǎoyánxiāngquàn	(idiom) menasihati dengan baik-baik	xt
+亟待解决	亟待解決	jídàijiějué	(idiom) mendesak untuk diselesaikan	xt
+陷入僵局		xiànrùjiāngjú	(idiom) menemui jalan buntu	xt
+自觉自愿	自覺自願	zìjuézìyuàn	(idiom) dengan sukarela	xt
+相对无言	相對無言	xiāngduìwúyán	(idiom) saling diam	xt
+热情奔放	熱情奔放	rèqíngbēnfàng	(idiom) bersemangat dan bebas	xt
+头脑发热	頭腦發熱	tóunǎofārè	(idiom) bertindak karena emosi sesaat	xt
+艺高人胆大	藝高人膽大	yìgāoréndǎndà	(pepatah) yang ahli pasti berani	xt
+至亲好友	至親好友	zhìqīnhǎoyǒu	(idiom) keluarga dan sahabat dekat	xt
+顽固不化	頑固不化	wángùbùhuà	(idiom) keras kepala	xt
+无力回天	無力回天	wúlìhuítiān	(idiom) tidak bisa berbuat apa-apa lagi	xt
+幸免于难	倖免於難	xìngmiǎnyúnán	(idiom) selamat dari bencana	xt
+古为今用	古為今用	gǔwéijīnyòng	(idiom) memanfaatkan yang lama untuk masa kini	xt
+不思进取	不思進取	bùsījìnqǔ	(idiom) tidak mau maju	xt
+茁壮成长	茁壯成長	zhuózhuàngchéngzhǎng	(idiom) tumbuh sehat dan kuat	xt
+红光满面	紅光滿面	hóngguāngmǎnmiàn	(idiom) wajahnya merah segar	xt
+有理有据	有理有據	yǒulǐyǒujù	(idiom) beralasan dan berdasar	xt
+有根有据	有根有據	yǒugēnyǒujù	(idiom) ada dasarnya	xt
+年过半百	年過半百	niánguòbànbǎi	(idiom) berusia lebih dari lima puluh	xt
+啧啧称赞	嘖嘖稱讚	zézéchēngzàn	(idiom) berdecak kagum	xt
+人各有志		réngèyǒuzhì	(idiom) setiap orang punya cita-cita sendiri	xt
+论资排辈	論資排輩	lùnzīpáibèi	(idiom) berdasarkan senioritas	xt
+痛下决心	痛下決心	tòngxiàjuéxīn	(idiom) membulatkan tekad	xt
+波澜不惊	波瀾不驚	bōlánbùjīng	(idiom) tenang tanpa gejolak	xt
+招架不住		zhāojiàbùzhù	(ungkapan) tidak kuat menahan; kewalahan	xt
+心怀鬼胎	心懷鬼胎	xīnhuáiguǐtāi	(idiom) menyimpan niat buruk	xt
+几十年如一日	幾十年如一日	jǐshíniánrúyīrì	(idiom) puluhan tahun tanpa berubah	xt
+为时尚早	為時尚早	wéishíshàngzǎo	(idiom) masih terlalu dini	xt
+说一是一，说二是二	說一是一，說二是二	shuōyīshìyī, shuō'èrshì'èr	(ungkapan) kata-katanya bisa dipegang	xt
+破罐子破摔		pòguànzipòshuāi	(ungkapan) telanjur rusak, sekalian saja dibiarkan	xt
+打打闹闹	打打鬧鬧	dǎdǎnàonào	bercanda dan saling dorong	xt
+一刻不停		yīkèbùtíng	(ungkapan) tanpa berhenti sebentar pun	xt
+辞旧迎新	辭舊迎新	cíjiùyíngxīn	(idiom) melepas tahun lama dan menyambut tahun baru	xt
+获益匪浅	獲益匪淺	huòyìfěiqiǎn	(idiom) mendapat banyak manfaat	xt
+情意绵绵	情意綿綿	qíngyìmiánmián	(idiom) penuh kasih mesra	xt
+动真格的	動真格的	dòngzhēngéde	(ungkapan) sungguh-sungguh bertindak	xt
+久治不愈		jiǔzhìbùyù	(idiom) lama berobat tidak sembuh	xt
+上下一心		shàngxiàyīxīn	(idiom) bersatu hati dari atas sampai bawah	xt
+香气扑鼻	香氣撲鼻	xiāngqìpūbí	(idiom) harumnya semerbak	xt
+蓄谋已久	蓄謀已久	xùmóuyǐjiǔ	(idiom) sudah lama direncanakan	xt
+看不上眼		kànbùshàngyǎn	(ungkapan) memandang sebelah mata	xt
+电闪雷鸣	電閃雷鳴	diànshǎnléimíng	(idiom) kilat menyambar dan guntur menggelegar	xt
+由浅入深	由淺入深	yóuqiǎnrùshēn	(idiom) dari yang mudah ke yang sulit	xt
+没事找事	沒事找事	méishìzhǎoshì	(ungkapan) cari gara-gara; cari-cari masalah	xt
+毫无道理	毫無道理	háowúdàolǐ	(ungkapan) tidak masuk akal	xt
+整体而言	整體而言	zhěngtǐ'éryán	(ungkapan) secara keseluruhan	xt
+总体来说	總體來說	zǒngtǐláishuō	(ungkapan) secara umum	xt
+扫地出门	掃地出門	sǎodìchūmén	(idiom) diusir dari rumah	xt
+图文并茂	圖文並茂	túwénbìngmào	(idiom) gambar dan tulisannya sama-sama bagus	xt
+青春年少		qīngchūnniánshào	(idiom) usia remaja	xt
+走街串巷		zǒujiēchuànxiàng	(idiom) berkeliling dari gang ke gang	xt
+简洁明了	簡潔明瞭	jiǎnjiémíngliǎo	(idiom) ringkas dan jelas	xt
+稍逊一筹	稍遜一籌	shāoxùnyīchóu	(idiom) sedikit kalah	xt
+技高一筹	技高一籌	jìgāoyīchóu	(idiom) lebih unggul setingkat	xt
+囊中之物		nángzhōngzhīwù	(idiom) sudah pasti didapat; sudah di kantong	xt
+吃吃喝喝		chīchīhēhē	makan-makan	xt
+发家致富	發家致富	fājiāzhìfù	(idiom) menjadi kaya dari usaha	xt
+付诸实践	付諸實踐	fùzhūshíjiàn	(idiom) mempraktikkan	xt
+颇负盛名	頗負盛名	pǒfùshèngmíng	(idiom) sangat terkenal	xt
+计上心来	計上心來	jìshàngxīnlái	(idiom) tiba-tiba mendapat akal	xt
+勇挑重担	勇挑重擔	yǒngtiāozhòngdàn	(idiom) berani memikul tugas berat	xt
+假以时日	假以時日	jiǎyǐshírì	(idiom) kalau diberi waktu	xt
+东躲西藏	東躲西藏	dōngduǒxīcáng	(idiom) bersembunyi ke sana kemari	xt
+铭记在心	銘記在心	míngjìzàixīn	(idiom) mengingatnya baik-baik dalam hati	xt
+胜券在握	勝券在握	shèngquànzàiwò	(idiom) kemenangan sudah di tangan	xt
+真情实感	真情實感	zhēnqíngshígǎn	(idiom) perasaan yang tulus	xt
+烟雾弥漫	煙霧瀰漫	yānwùmímàn	(idiom) penuh asap	xt
+常抓不懈		chángzhuābùxiè	(idiom) terus diperhatikan tanpa kendur	xt
+一拖再拖		yītuōzàituō	(ungkapan) ditunda-tunda terus	xt
+物有所值		wùyǒusuǒzhí	(idiom) sepadan dengan harganya	xt
+慎之又慎		shènzhīyòushèn	(idiom) ekstra hati-hati	xt
+娓娓道来	娓娓道來	wěiwěidàolái	(idiom) bercerita dengan enak didengar	xt
+声名远播	聲名遠播	shēngmíngyuǎnbō	(idiom) namanya terkenal sampai jauh	xt
+自认倒霉	自認倒霉	zìrèndǎoméi	(ungkapan) menerima nasib sial	xt
+有模有样	有模有樣	yǒumúyǒuyàng	(ungkapan) tampak sungguhan; lumayan bagus	xt
+底气十足	底氣十足	dǐqìshízú	(idiom) penuh percaya diri	xt
+千叮咛万嘱咐	千叮嚀萬囑咐	qiāndīngníng wànzhǔfu	(ungkapan) berpesan berkali-kali	xf
+不留余地	不留餘地	bùliúyúdì	(idiom) tanpa kompromi; habis-habisan	xt
+食不下咽	食不下嚥	shíbùxiàyàn	(idiom) tidak bisa menelan makanan karena sedih	xt
+远走他乡	遠走他鄉	yuǎnzǒutāxiāng	(idiom) merantau jauh	xt
+跑前跑后	跑前跑後	pǎoqiánpǎohòu	(ungkapan) sibuk ke sana kemari	xt
+春意盎然		chūnyì'àngrán	(idiom) suasana musim semi terasa sekali	xt
+打个比方	打個比方	dǎgèbǐfāng	(ungkapan) sebagai contoh; ibaratnya	xt
+恪尽职守	恪盡職守	kèjìnzhíshǒu	(idiom) menjalankan tugas dengan setia	xt
+只字未提	隻字未提	zhīzìwèití	(idiom) tidak menyebut sepatah kata pun	xt
+低人一等		dīrényīděng	(idiom) lebih rendah daripada orang lain	xt
+锈迹斑斑	鏽跡斑斑	xiùjìbānbān	(idiom) penuh karat	xt
+起伏跌宕		qǐfúdiēdàng	(idiom) naik turun; penuh kejutan	xt
+生财之道	生財之道	shēngcáizhīdào	(idiom) cara mencari uang	xt
+点到为止	點到為止	diǎndàowéizhǐ	(idiom) cukup disinggung saja; secukupnya	xt
+有鼻子有眼		yǒubíziyǒuyǎn	(ungkapan) (cerita) seolah-olah sungguhan	xt
+无用武之地	無用武之地	wúyòngwǔzhīdì	(idiom) tidak ada kesempatan memakai kemampuan	xt
+无关大局	無關大局	wúguāndàjú	(idiom) tidak berpengaruh besar	xt
+你中有我，我中有你		nǐzhōngyǒuwǒ, wǒzhōngyǒunǐ	(ungkapan) saling terkait erat	xt
+反复推敲	反覆推敲	fǎnfùtuīqiāo	(idiom) menimbang kata berulang kali	xt
+雷鸣电闪	雷鳴電閃	léimíngdiànshǎn	(idiom) guntur dan kilat	xt
+捏了一把汗		niēleyībǎhàn	(ungkapan) cemas; dag-dig-dug	xt
+年老多病		niánlǎoduōbìng	(idiom) tua dan sakit-sakitan	xt
+工工整整		gōnggōngzhěngzhěng	rapi dan teratur	xt
+如梦方醒	如夢方醒	rúmèngfāngxǐng	(idiom) baru tersadar	xt
+冬去春来	冬去春來	dōngqùchūnlái	(idiom) musim dingin berlalu, musim semi datang	xt
+里三层外三层	裡三層外三層	lǐsāncéngwàisāncéng	(ungkapan) berlapis-lapis; dikerumuni banyak orang	xt
+连根拔起	連根拔起	liángēnbáqǐ	(idiom) mencabut sampai ke akar	xt
+经久耐用	經久耐用	jīngjiǔnàiyòng	(idiom) awet; tahan lama	xt
+盛情难却	盛情難卻	shèngqíngnánquè	(idiom) sulit menolak keramahan orang	xt
+有胆有识	有膽有識	yǒudǎnyǒushí	(idiom) berani dan berwawasan	xt
+无儿无女	無兒無女	wú'érwúnǚ	(idiom) tidak punya anak	xt
+敢作敢当	敢作敢當	gǎnzuògǎndāng	(idiom) berani berbuat, berani bertanggung jawab	xt
+敢爱敢恨	敢愛敢恨	gǎn'àigǎnhèn	(ungkapan) terus terang dalam cinta dan benci	xt
+强加于人	強加於人	qiángjiāyúrén	(idiom) memaksakan kepada orang lain	xt
+一字之差		yīzìzhīchā	(idiom) beda satu kata saja	xt
+遮风挡雨	遮風擋雨	zhēfēngdǎngyǔ	(idiom) melindungi dari angin dan hujan	xt
+花样百出	花樣百出	huāyàngbǎichū	(idiom) banyak sekali akalnya	xt
+用人不疑，疑人不用		yòngrénbùyí, yírénbùyòng	(pepatah) kalau sudah dipercaya jangan dicurigai, kalau curiga jangan dipakai	xt
+浓烟滚滚	濃煙滾滾	nóngyāngǔngǔn	(idiom) asap tebal mengepul	xt
+流传千古	流傳千古	liúchuánqiāngǔ	(idiom) dikenang sepanjang zaman	xt
+山重水复疑无路，柳暗花明又一村	山重水複疑無路，柳暗花明又一村	shānchóngshuǐfùyíwúlù, liǔ'ànhuāmíngyòuyīcūn	(pepatah) habis gelap terbitlah terang; selalu ada jalan keluar	xt
+时有时无	時有時無	shíyǒushíwú	kadang ada kadang tidak	xt
+无愧于心	無愧於心	wúkuìyúxīn	(idiom) hati nurani bersih	xt
+幡然醒悟		fānránxǐngwù	(idiom) tiba-tiba sadar akan kesalahannya	xt
+坛坛罐罐	罈罈罐罐	tántánguànguàn	segala macam periuk dan guci	xt
+叮当作响	叮噹作響	dīngdāngzuòxiǎng	berdenting-denting	xt
+去伪存真	去偽存真	qùwěicúnzhēn	(idiom) membuang yang palsu, menyimpan yang asli	xt
+须发皆白	鬚髮皆白	xūfàjiēbái	(idiom) rambut dan janggutnya sudah putih	xt
+潮起潮落		cháoqǐcháoluò	(idiom) pasang surut	xt
+广为人知	廣為人知	guǎngwéirénzhī	(idiom) dikenal luas	xt
+屡战屡胜	屢戰屢勝	lǚzhànlǚshèng	(idiom) terus-menerus menang	xt
+久拖不决	久拖不決	jiǔtuōbùjué	(idiom) berlarut-larut	xt
+不谙世事	不諳世事	bù'ānshìshì	(idiom) belum mengenal dunia; lugu	xt
+青睐有加	青睞有加	qīnglàiyǒujiā	(idiom) sangat disukai	xt
+长幼有序	長幼有序	zhǎngyòuyǒuxù	(idiom) tahu urutan tua dan muda	xt
+谆谆教导	諄諄教導	zhūnzhūnjiàodǎo	(idiom) menasihati dengan sabar	xt
+笔耕不辍	筆耕不輟	bǐgēngbùchuò	(idiom) terus menulis tanpa henti	xt
+生生死死		shēngshēngsǐsǐ	hidup dan mati	xt
+炊烟袅袅	炊煙裊裊	chuīyānniǎoniǎo	(idiom) asap dapur mengepul	xt
+有朋自远方来，不亦乐乎	有朋自遠方來，不亦樂乎	yǒupéngzìyuǎnfānglái, bùyìlèhū	(pepatah) alangkah senangnya kedatangan teman dari jauh (Konfusius)	xt
+大开方便之门	大開方便之門	dàkāifāngbiànzhīmén	(idiom) memberi kemudahan	xt
+青出于蓝	青出於藍	qīngchūyúlán	(idiom) murid melebihi gurunya	xt
+近朱者赤		jìnzhūzhěchì	(pepatah) pergaulan membentuk orang; bergaul dengan orang baik jadi baik	xt
+日久见人心	日久見人心	rìjiǔjiànrénxīn	(pepatah) waktu akan menunjukkan hati seseorang	xt
+时间就是金钱	時間就是金錢	shíjiān jiù shì jīnqián	(pepatah) waktu adalah uang	xf
+早起的鸟儿有虫吃	早起的鳥兒有蟲吃	zǎoqǐ de niǎor yǒu chóng chī	(pepatah) siapa cepat, dia dapat; yang bangun pagi mendapat rezeki	xf
+铁杵磨成针	鐵杵磨成針	tiěchǔ móchéng zhēn	(pepatah) tekun pasti berhasil / (harfiah) alu besi diasah menjadi jarum	xf
+书到用时方恨少	書到用時方恨少	shū dào yòngshí fāng hèn shǎo	(pepatah) saat ilmu dibutuhkan, barulah menyesal karena kurang belajar	xf
+书山有路勤为径	書山有路勤為徑	shūshān yǒu lù qín wéi jìng	(pepatah) rajin pangkal pandai	xf
+学而不思则罔	學而不思則罔	xué'érbùsī zé wǎng	(pepatah) belajar tanpa berpikir tidak ada gunanya (Konfusius)	xf
+师傅领进门，修行在个人	師傅領進門，修行在個人	shīfu lǐngjìnmén, xiūxíng zài gèrén	(pepatah) guru hanya membuka pintu, selebihnya tergantung diri sendiri	xf
+严师出高徒	嚴師出高徒	yánshī chū gāotú	(pepatah) guru yang tegas melahirkan murid yang hebat	xf
+罗马不是一天建成的	羅馬不是一天建成的	luómǎ bù shì yī tiān jiànchéng de	(pepatah) Roma tidak dibangun dalam sehari; segala sesuatu butuh waktu	xf
+不积跬步，无以至千里	不積跬步，無以至千里	bùjīkuǐbù, wúyǐzhìqiānlǐ	(pepatah) sedikit demi sedikit lama-lama menjadi bukit / (harfiah) tanpa langkah kecil tidak akan sampai seribu li	xt
+山外有山，人外有人		shānwàiyǒushān, rénwàiyǒurén	(pepatah) di atas langit masih ada langit	xt
+谦虚使人进步，骄傲使人落后	謙虛使人進步，驕傲使人落後	qiānxū shǐ rén jìnbù, jiāo'ào shǐ rén luòhòu	(pepatah) rendah hati membuat maju, sombong membuat tertinggal	xf
+天下没有免费的午餐	天下沒有免費的午餐	tiānxià méiyǒu miǎnfèi de wǔcān	(pepatah) tidak ada makan siang gratis; semua ada harganya	xf
+便宜没好货，好货不便宜	便宜沒好貨，好貨不便宜	piányi méi hǎohuò, hǎohuò bù piányi	(pepatah) ada harga ada rupa	xf
+便宜没好货	便宜沒好貨	piányi méi hǎohuò	(pepatah) barang murah biasanya tidak bagus	xf
+一分价钱一分货	一分價錢一分貨	yī fēn jiàqián yī fēn huò	(pepatah) ada harga ada rupa	xf
+良药苦口利于病，忠言逆耳利于行	良藥苦口利於病，忠言逆耳利於行	liángyàokǔkǒu lì yú bìng, zhōngyánnì'ěr lì yú xíng	(pepatah) obat yang manjur itu pahit, nasihat yang jujur tidak enak didengar	xf
+笑一笑，十年少		xiàoyīxiào, shínián shào	(pepatah) tertawa membuat awet muda	xf
+早睡早起身体好	早睡早起身體好	zǎo shuì zǎo qǐ shēntǐ hǎo	(pepatah) tidur awal dan bangun pagi membuat badan sehat	xf
+有缘千里来相会	有緣千里來相會	yǒuyuán qiānlǐ lái xiānghuì	(pepatah) kalau jodoh tidak akan ke mana	xf
+可怜天下父母心	可憐天下父母心	kělián tiānxià fùmǔ xīn	(pepatah) kasih orang tua sepanjang jalan; betapa besar kasih orang tua	xf
+儿行千里母担忧	兒行千里母擔憂	ér xíng qiānlǐ mǔ dānyōu	(pepatah) anak pergi jauh, ibu selalu khawatir	xf
+金窝银窝，不如自己的狗窝	金窩銀窩，不如自己的狗窩	jīnwō yínwō, bùrú zìjǐ de gǒuwō	(pepatah) hujan emas di negeri orang, hujan batu di negeri sendiri, lebih baik di negeri sendiri; rumahku istanaku	xf
+男大当婚，女大当嫁	男大當婚，女大當嫁	nándàdānghūn, nǚdàdāngjià	(pepatah) laki-laki dan perempuan dewasa sudah sepatutnya menikah	xt
+一朵鲜花插在牛粪上	一朵鮮花插在牛糞上	yī duǒ xiānhuā chā zài niúfèn shàng	(ungkapan) wanita cantik bersuami pria yang tidak sepadan / (harfiah) setangkai bunga ditancapkan di kotoran sapi	xf
+慢工出细活	慢工出細活	màngōng chū xìhuó	(pepatah) biar lambat asal selamat; kerja pelan hasilnya halus	xf
+好事不出门，坏事传千里	好事不出門，壞事傳千里	hǎoshì bù chūmén, huàishì chuán qiānlǐ	(pepatah) kabar buruk lebih cepat menyebar daripada kabar baik	xf
+坏事传千里	壞事傳千里	huàishì chuán qiānlǐ	(pepatah) kabar buruk cepat menyebar	xf
+打狗看主人		dǎgǒu kàn zhǔrén	(pepatah) sebelum menindak seseorang, lihat siapa di belakangnya	xf
+会叫的狗不咬人	會叫的狗不咬人	huì jiào de gǒu bù yǎo rén	(pepatah) anjing menggonggong tidak menggigit	xf
+一朝被蛇咬		yī zhāo bèi shé yǎo	(pepatah) trauma karena pernah kena / (harfiah) sekali digigit ular	xf
+不要把所有的鸡蛋放在一个篮子里	不要把所有的雞蛋放在一個籃子裡	bù yào bǎ suǒyǒu de jīdàn fàng zài yī gè lánzi lǐ	(pepatah) jangan menaruh semua telur dalam satu keranjang; sebarkan risikonya	xf
+老虎屁股摸不得		lǎohǔ pìgu mō bù de	(ungkapan) orang yang tidak boleh diusik	xf
+老虎不发威，你当我是病猫	老虎不發威，你當我是病貓	lǎohǔ bù fāwēi, nǐ dāng wǒ shì bìngmāo	(ungkapan) jangan kira saya lemah hanya karena diam	xf
+放虎归山	放虎歸山	fànghǔguīshān	(idiom) melepaskan musuh yang kelak berbahaya	xt
+竹篮打水一场空	竹籃打水一場空	zhúlán dǎshuǐ yīchángkōng	(pepatah) sia-sia belaka; bagai menjaring angin / (harfiah) menimba air dengan keranjang bambu	xf
+水至清则无鱼	水至清則無魚	shuǐ zhì qīng zé wú yú	(pepatah) terlalu menuntut kesempurnaan membuat orang menjauh / (harfiah) air yang terlalu jernih tidak ada ikannya	xf
+滴水之恩，当涌泉相报	滴水之恩，當湧泉相報	dīshuǐzhī'ēn, dāng yǒngquánxiāngbào	(pepatah) kebaikan kecil dibalas dengan kebaikan besar	xf
+吃老本		chīlǎoběn	(ungkapan) hidup dari simpanan lama; mengandalkan prestasi lama	xt
+吃亏是福	吃虧是福	chī kuī shì fú	(pepatah) mengalah itu berkah	xf
+戴高帽		dàigāomào	(ungkapan) menyanjung orang	xt
+伸大拇指		shēn dàmuzhǐ	(ungkapan) mengacungkan jempol	xf
+竖大拇指	豎大拇指	shù dàmuzhǐ	(ungkapan) mengacungkan jempol	xf
+夹着尾巴做人	夾著尾巴做人	jiā zhe wěiba zuò rén	(ungkapan) hidup dengan hati-hati dan tidak menonjolkan diri	xf
+左耳进，右耳出	左耳進，右耳出	zuǒ'ěr jìn, yòu'ěr chū	(ungkapan) masuk telinga kiri keluar telinga kanan	xf
+打如意算盘	打如意算盤	dǎrúyìsuànpán	(ungkapan) hanya menghitung untung diri sendiri	xt
+打铁要趁热	打鐵要趁熱	dǎtiě yào chènrè	(pepatah) selagi besi masih panas, tempalah; manfaatkan kesempatan	xf
+打一巴掌给个甜枣	打一巴掌給個甜棗	dǎ yī bāzhang gěi gè tiánzǎo	(ungkapan) menyakiti lalu membujuk	xf
+天塌下来有高个子顶着	天塌下來有高個子頂著	tiān tā xiàlái yǒu gāogèzi dǐng zhe	(ungkapan) jangan khawatir, ada orang yang lebih mampu menanganinya	xf
+福无双至，祸不单行	福無雙至，禍不單行	fúwúshuāngzhì, huòbùdānxíng	(pepatah) sudah jatuh tertimpa tangga; kemalangan datang beruntun	xt
+破财消灾	破財消災	pòcái xiāozāi	(ungkapan) kehilangan uang demi terhindar dari bencana	xf
+舍不得孩子套不着狼	捨不得孩子套不著狼	shě bù de háizi tào bù zháo láng	(pepatah) tidak ada hasil tanpa pengorbanan	xf
+人多力量大		rén duō lìliàng dà	(pepatah) bersatu kita teguh; banyak orang besar tenaganya	xf
+人心齐，泰山移	人心齊，泰山移	rénxīn qí, tàishān yí	(pepatah) bersatu kita teguh, bercerai kita runtuh	xf
+一瓶子不满，半瓶子晃荡	一瓶子不滿，半瓶子晃蕩	yī píngzi bù mǎn, bàn píngzi huàngdang	(pepatah) air beriak tanda tak dalam; tong kosong nyaring bunyinya	xf
+一回生，二回熟		yīhuíshēng, èrhuíshú	(pepatah) pertama asing, kedua sudah akrab; lama-lama terbiasa	xt
+说得比唱得好听	說得比唱得好聽	shuō de bǐ chàng de hǎotīng	(ungkapan) janji manis di bibir saja	xf
+说一套，做一套	說一套，做一套	shuō yī tào, zuò yī tào	(ungkapan) lain di mulut, lain di perbuatan	xf
+客随主便	客隨主便	kèsuízhǔbiàn	(idiom) tamu mengikuti tuan rumah	xt
+画虎画皮难画骨，知人知面不知心	畫虎畫皮難畫骨，知人知面不知心	huàhǔ huàpí nán huà gǔ, zhīrén zhīmiàn bù zhīxīn	(pepatah) dalamnya laut dapat diduga, dalamnya hati siapa tahu	xf
+退一步海阔天空	退一步海闊天空	tuì yī bù hǎikuòtiānkōng	(pepatah) mengalah selangkah, hati menjadi lapang	xf
+忍一时风平浪静	忍一時風平浪靜	rěn yīshí fēngpínglàngjìng	(pepatah) bersabar sebentar, semuanya akan tenang	xf
+宰相肚里能撑船	宰相肚裡能撐船	zǎixiàng dù lǐ néng chēngchuán	(pepatah) orang besar berhati lapang	xf
+不怕慢，只怕站		bù pà màn, zhǐ pà zhàn	(pepatah) biar lambat asal terus maju	xf
+不怕一万，只怕万一	不怕一萬，只怕萬一	bù pà yīwàn, zhǐ pà wànyī	(pepatah) sedia payung sebelum hujan; lebih baik berjaga-jaga	xf
+家有一老，如有一宝	家有一老，如有一寶	jiā yǒu yī lǎo, rú yǒu yī bǎo	(pepatah) orang tua di rumah adalah harta yang berharga	xf
+外国的月亮比较圆	外國的月亮比較圓	wàiguó de yuèliang bǐjiào yuán	(ungkapan) rumput tetangga lebih hijau; mengagungkan yang dari luar negeri	xf
+邻居家的草更绿	鄰居家的草更綠	línjū jiā de cǎo gèng lǜ	(pepatah) rumput tetangga selalu lebih hijau	xf
+泥菩萨过江	泥菩薩過江	nípúsà guò jiāng	(ungkapan) menyelamatkan diri sendiri saja sulit	xf
+肉包子打狗，有去无回	肉包子打狗，有去無回	ròubāozi dǎ gǒu, yǒu qù wú huí	(ungkapan) sekali diberikan tidak akan kembali	xf
+芝麻开花节节高	芝麻開花節節高	zhīma kāihuā jiéjiégāo	(ungkapan) makin lama makin baik	xf
+站得高，看得远	站得高，看得遠	zhàn de gāo, kàn de yuǎn	(pepatah) berdiri lebih tinggi, melihat lebih jauh	xf
+人靠衣装，佛靠金装	人靠衣裝，佛靠金裝	rén kào yīzhuāng, fó kào jīnzhuāng	(pepatah) pakaian membuat orang tampak menarik	xf
+金无足赤，人无完人	金無足赤，人無完人	jīnwúzúchì, rénwúwánrén	(pepatah) tak ada gading yang tak retak; tidak ada manusia yang sempurna	xt
+人非圣贤，孰能无过	人非聖賢，孰能無過	rén fēi shèngxián, shú néng wú guò	(pepatah) tidak ada manusia yang luput dari kesalahan	xf
+知错能改，善莫大焉	知錯能改，善莫大焉	zhīcuònénggǎi, shànmòdàyān	(pepatah) tidak ada yang lebih baik daripada mau memperbaiki kesalahan	xt
+人生苦短		rénshēng kǔduǎn	(ungkapan) hidup ini singkat	xf
+哪里跌倒哪里爬起来	哪裡跌倒哪裡爬起來	nǎlǐ diēdǎo nǎlǐ pá qǐlái	(pepatah) bangkitlah di tempat kamu jatuh	xf
+光阴似箭，日月如梭	光陰似箭，日月如梭	guāngyīnsìjiàn, rìyuèrúsuō	(pepatah) waktu berlalu cepat sekali	xt
+岁月不饶人	歲月不饒人	suìyuè bù ráo rén	(pepatah) usia tidak bisa dilawan	xf
+时间会证明一切	時間會證明一切	shíjiān huì zhèngmíng yīqiè	(ungkapan) waktu yang akan membuktikan	xf
+机会总是留给有准备的人	機會總是留給有準備的人	jīhuì zǒng shì liúgěi yǒu zhǔnbèi de rén	(pepatah) kesempatan datang kepada orang yang siap	xf
+瑞雪兆丰年	瑞雪兆豐年	ruìxuě zhào fēngnián	(pepatah) salju yang turun tepat waktu menandakan panen melimpah	xf
+春雨贵如油	春雨貴如油	chūnyǔ guì rú yóu	(pepatah) hujan musim semi berharga seperti minyak	xf
+心病还须心药医	心病還須心藥醫	xīnbìng hái xū xīnyào yī	(pepatah) sakit hati hanya bisa diobati lewat hati	xf
+三岁看大，七岁看老	三歲看大，七歲看老	sānsuì kàn dà, qīsuì kàn lǎo	(pepatah) watak orang sudah terlihat sejak kecil	xf
+三百六十行，行行出状元	三百六十行，行行出狀元	sānbǎiliùshíháng, hánghángchūzhuàngyuán	(pepatah) di setiap pekerjaan ada orang hebatnya	xt
+外行看热闹，内行看门道	外行看熱鬧，內行看門道	wàiháng kàn rènao, nèiháng kàn méndào	(pepatah) orang awam menonton keramaiannya, ahli melihat tekniknya	xf
+好的开始是成功的一半	好的開始是成功的一半	hǎo de kāishǐ shì chénggōng de yībàn	(pepatah) awal yang baik adalah separuh dari keberhasilan	xf
+好心没好报	好心沒好報	hǎoxīn méi hǎobào	(ungkapan) niat baik tidak dibalas baik	xf
+好心有好报	好心有好報	hǎoxīn yǒu hǎobào	(pepatah) kebaikan akan dibalas kebaikan	xf
+好人有好报	好人有好報	hǎorén yǒu hǎobào	(pepatah) orang baik akan mendapat balasan baik	xf
+好人一生平安		hǎorén yīshēng píng'ān	(ungkapan) semoga orang baik selalu selamat	xf
+得了便宜还卖乖	得了便宜還賣乖	délepiányiháimàiguāi	(ungkapan) sudah untung masih berlagak dirugikan	xt
+亲兄弟，明算账	親兄弟，明算賬	qīnxiōngdì, míng suànzhàng	(pepatah) saudara tetap saudara, uang tetap uang	xf
+没吃过猪肉，还没见过猪跑	沒吃過豬肉，還沒見過豬跑	méi chīguo zhūròu, hái méi jiànguo zhū pǎo	(ungkapan) setidaknya pernah melihat meskipun belum mencoba	xf
+最后一根稻草	最後一根稻草	zuìhòu yī gēn dàocǎo	(ungkapan) pemicu terakhir yang membuat semuanya runtuh	xf
+渔翁得利	漁翁得利	yúwēngdélì	(idiom) pihak ketiga yang mendapat untung	xt
+半路夫妻		bànlù fūqī	(ungkapan) pasangan yang menikah lagi	xf
+床头吵架床尾和	床頭吵架床尾和	chuángtóu chǎojià chuángwěi hé	(pepatah) suami istri bertengkar sebentar lalu berbaikan	xf
+夫妻没有隔夜仇	夫妻沒有隔夜仇	fūqī méiyǒu géyè chóu	(pepatah) suami istri tidak menyimpan dendam semalaman	xf
+大鱼吃小鱼	大魚吃小魚	dà yú chī xiǎo yú	(ungkapan) yang kuat memangsa yang lemah	xf
+是金子总会发光的	是金子總會發光的	shì jīnzi zǒng huì fāguāng de	(pepatah) emas di mana pun tetap berkilau; orang berbakat pasti akan terlihat	xf
+吃饱了撑的	吃飽了撐的	chībǎo le chēng de	(ungkapan) kurang kerjaan	xf
+吃人的嘴软，拿人的手短	吃人的嘴軟，拿人的手短	chī rén de zuǐ ruǎn, ná rén de shǒu duǎn	(pepatah) menerima pemberian orang membuat sungkan menolak	xf
+各人自扫门前雪	各人自掃門前雪	gèrén zìsǎoménqiánxuě	(pepatah) urus urusan sendiri; tidak mau peduli urusan orang	xf
+天助自助者		tiān zhù zìzhù zhě	(pepatah) Tuhan membantu orang yang membantu dirinya sendiri	xf
+一人做事一人当	一人做事一人當	yī rén zuòshì yī rén dāng	(pepatah) berani berbuat, berani bertanggung jawab	xf
+欠债还钱，天经地义	欠債還錢，天經地義	qiàn zhài huán qián, tiānjīngdìyì	(pepatah) utang harus dibayar	xf
+杀人偿命，欠债还钱	殺人償命，欠債還錢	shā rén chángmìng, qiàn zhài huán qián	(pepatah) nyawa dibalas nyawa, utang dibayar uang	xf
+无债一身轻	無債一身輕	wúzhàiyīshēnqīng	(pepatah) tanpa utang hidup terasa ringan	xt
+无官一身轻	無官一身輕	wúguānyīshēnqīng	(pepatah) tanpa jabatan hidup terasa ringan	xt
+平平淡淡才是真		píngpíngdàndàn cái shì zhēn	(pepatah) hidup sederhana itulah kebahagiaan	xf
+平安是福		píng'ān shì fú	(pepatah) selamat adalah berkah	xf
+健康是福		jiànkāng shì fú	(pepatah) kesehatan adalah berkah	xf
+健康是最大的财富	健康是最大的財富	jiànkāng shì zuì dà de cáifù	(pepatah) kesehatan adalah harta yang paling berharga	xf
+春困秋乏		chūnkùnqiūfá	(idiom) mudah mengantuk pada musim semi dan lelah pada musim gugur	xt
+冬吃萝卜夏吃姜	冬吃蘿蔔夏吃薑	dōng chī luóbo xià chī jiāng	(pepatah) musim dingin makan lobak, musim panas makan jahe (agar sehat)	xf
+饭可以乱吃，话不能乱说	飯可以亂吃，話不能亂說	fàn kěyǐ luàn chī, huà bù néng luàn shuō	(pepatah) mulutmu harimaumu; jaga ucapan	xf
+眼泪往肚子里咽	眼淚往肚子裡嚥	yǎnlèi wǎng dùzi lǐ yàn	(ungkapan) menahan kesedihan sendiri	xf
+打碎牙齿往肚子里咽	打碎牙齒往肚子裡嚥	dǎsuì yáchǐ wǎng dùzi lǐ yàn	(ungkapan) menanggung sakit hati tanpa mengeluh	xf
+井里的蛤蟆	井裡的蛤蟆	jǐng lǐ de háma	(ungkapan) katak dalam tempurung	xf
+走背运	走背運	zǒu bèiyùn	(ungkapan) sedang sial	xf
+吃定心丸		chī dìngxīnwán	(ungkapan) merasa tenang; mendapat kepastian	xf
+开空头支票	開空頭支票	kāi kōngtóu zhīpiào	(ungkapan) memberi janji kosong	xf
+画大饼	畫大餅	huà dàbǐng	(ungkapan) memberi janji manis yang muluk	xf
+算旧账	算舊賬	suàn jiùzhàng	(ungkapan) mengungkit masalah lama	xf
+捡便宜	撿便宜	jiǎn piányi	(ungkapan) mendapat barang murah; mendapat untung	xf
+占小便宜		zhàn xiǎo piányi	(ungkapan) suka mengambil untung kecil dari orang	xf
+贪小便宜吃大亏	貪小便宜吃大虧	tān xiǎo piányi chī dà kuī	(pepatah) serakah untung kecil malah rugi besar	xf
+混饭吃	混飯吃	hùn fàn chī	(ungkapan) bekerja asal bisa makan	xf
+勒紧裤腰带	勒緊褲腰帶	lēijǐn kùyāodài	(ungkapan) mengencangkan ikat pinggang; berhemat	xf
+铁哥们儿	鐵哥們兒	tiě gēmenr	(ungkapan) sahabat karib (laki-laki)	xf
+给个下马威	給個下馬威	gěi gè xiàmǎwēi	(ungkapan) menggertak di awal	xf
+天知道		tiān zhīdào	(ungkapan) hanya Tuhan yang tahu	xf
+鬼知道		guǐ zhīdào	(ungkapan) entahlah; mana saya tahu	xf
+先苦后甜	先苦後甜	xiānkǔhòutián	(idiom) berakit-rakit ke hulu, berenang-renang ke tepian; bersusah dahulu, bersenang kemudian	xt
+披着羊皮的狼	披著羊皮的狼	pī zhe yángpí de láng	(ungkapan) musang berbulu domba; orang jahat yang pura-pura baik	xf
+深藏不露		shēncángbùlù	(idiom) berkemampuan tinggi tetapi tidak menonjolkan diri; air tenang menghanyutkan	xt
+殃及池鱼	殃及池魚	yāngjíchíyú	(idiom) ikut menjadi korban; gajah sama gajah berjuang, pelanduk mati di tengah-tengah	xt
+得力助手		délì zhùshǒu	(ungkapan) tangan kanan; asisten andalan	xf
+亲骨肉	親骨肉	qīngǔròu	(ungkapan) darah daging sendiri	xt
+心胸宽广	心胸寬廣	xīnxiōng kuānguǎng	(ungkapan) lapang dada; berjiwa besar	xf
+猪脑子	豬腦子	zhūnǎozi	(ungkapan) otak udang; bodoh (kasar)	xt
+死脑筋	死腦筋	sǐnǎojīn	(ungkapan) kepala batu; berpikiran kaku	xt
+鳄鱼的眼泪	鱷魚的眼淚	èyú de yǎnlèi	(ungkapan) air mata buaya; kesedihan yang pura-pura	xf
+背后捅刀子	背後捅刀子	bèihòu tǒng dāozi	(ungkapan) menusuk dari belakang; mengkhianati	xf
+没有人	沒有人	méiyǒurén	tidak ada orang; tidak ada yang	xt
+没人	沒人	méirén	tidak ada orang; tidak ada yang	xt
+电话号码	電話號碼	diànhuàhàomǎ	nomor telepon	xt
+更多		gèngduō	lebih banyak	xt
+更少		gèngshǎo	lebih sedikit	xt
+另一个	另一個	lìngyīgè	yang satu lagi; yang lain	xt
+鸭肉	鴨肉	yāròu	daging bebek	xt
+不高兴	不高興	bùgāoxìng	tidak senang; kesal	xt
+销售员	銷售員	xiāoshòuyuán	tenaga penjual; sales	xt
+更大		gèngdà	lebih besar	xt
+更高		gènggāo	lebih tinggi	xt
+更低		gèngdī	lebih rendah	xt
+我的		wǒde	milik saya; punyaku	xt
+你的		nǐde	milikmu; punyamu	xt
+他的		tāde	miliknya (laki-laki)	xt
+她的		tāde	miliknya (perempuan)	xt
+我们的	我們的	wǒmende	milik kami; milik kita	xt
+亚洲人	亞洲人	Yàzhōurén	orang Asia	xt
+注意到		zhùyìdào	menyadari; memperhatikan bahwa	xt
+想知道		xiǎngzhīdào	ingin tahu	xt
+准备好	準備好	zhǔnbèihǎo	siap; sudah siap	xt
+买得起	買得起	mǎideqǐ	mampu membeli	xt
+更喜欢	更喜歡	gèngxǐhuan	lebih suka	xt
+几乎没有	幾乎沒有	jīhūméiyǒu	hampir tidak ada	xt
+不太可能		bùtàikěnéng	kecil kemungkinannya	xt
+荷兰人	荷蘭人	Hélánrén	orang Belanda	xt
+演讲者	演講者	yǎnjiǎngzhě	pembicara; penceramah	xt
+金属丝	金屬絲	jīnshǔsī	kawat logam	xt
+合作关系	合作關係	hézuòguānxi	hubungan kerja sama; kemitraan	xt
 不管怎样	不管怎樣	bùguǎnzěnyàng	bagaimanapun juga; tidak peduli apa pun
 人民大会堂	人民大會堂	Rénmín Dàhuìtáng	Balai Agung Rakyat (di Beijing)
 并发症	併發症	bìngfāzhèng	komplikasi (efek samping yang tidak diinginkan dari prosedur medis)
@@ -21842,6 +24682,7 @@
 阻断	阻斷	zǔduàn	memblokir / menghalangi / memotong / menginterdiksi
 驰骋	馳騁	chíchěng	berkuda / bergegas tanpa henti
 魔术	魔術	móshù	sulap / keajaiban
+硫磺		liúhuáng	belerang; sulfur	xt
 天山		Tiān Shān	Tian Shan, pegunungan yang melintasi perbatasan antara Tiongkok dan Kirgistan / lihat 天山区 Tiānshān Qū
 白宫	白宮	Báigōng	Gedung Putih
 都察院		Dūcháyuàn	(dinasti Ming dan Qing) Censorate, badan yang mengawasi pejabat dan menyelidiki korupsi
@@ -29482,6 +32323,7 @@
 龆	齠	tiáo	melepaskan gigi susu / muda
 大年初一		dàniánchūyī	Hari Tahun Baru Imlek
 精壮	精壯	jīngzhuàng	berotot; kekar; kuat
+造纸厂	造紙廠	zàozhǐchǎng	pabrik kertas	xt
 冯玉祥	馮玉祥	Féng Yùxiáng	Feng Yuxiang (1882-1948), panglima perang selama Republik Tiongkok, sangat kritis terhadap Chiang Kai-shek
 吴邦国	吳邦國	Wú Bāngguó	Wu Bangguo (1941-), insinyur listrik dan politikus RRT, anggota politbiro 1992-2012
 一厢情愿	一廂情願	yīxiāngqíngyuàn	angan-angan seseorang
@@ -33855,6 +36697,7 @@
 军属	軍屬	jūnshǔ	anggota keluarga militer; tanggungan anggota militer / (sejarah) karyawan sipil yang ditempatkan di militer
 采收	採收	cǎishōu	memanen
 粒度		lìdù	ukuran butiran	xt
+水泥厂	水泥廠	shuǐníchǎng	pabrik semen	xt
 宜黄	宜黃	Yíhuáng	lihat 宜黄县 Yíhuáng Xiàn
 汉朝	漢朝	Hàncháo	Dinasti Han (206 SM-220 M)
 北湖		Běihú	lihat 北湖区 Běihú Qū
@@ -35869,6 +38712,7 @@
 接骨		jiēgǔ	(kedokteran) menyambung tulang yang patah
 瘴气	瘴氣	zhàngqì	miasma
 羊角		yángjiǎo	tanduk domba atau kambing
+喷涂	噴塗	pēntú	pengecatan semprot; pelapisan semprot	xt
 平遥	平遙	Píngyáo	lihat 平遥县 Píngyáo Xiàn
 徽州		Huīzhōu	lihat 徽州区 Huīzhōu Qū
 海湾战争	海灣戰爭	Hǎiwān Zhànzhēng	Perang Teluk (Persia)
@@ -40435,6 +43279,7 @@
 观众席	觀眾席	guānzhòngxí	area tempat duduk penonton
 托梦	託夢	tuōmèng	(tentang arwah orang yang telah meninggal) menampakkan diri dalam mimpi seseorang untuk menyampaikan pesan
 涡轮机	渦輪機	wōlúnjī	turbin	xt
+日产量	日產量	rìchǎnliàng	produksi harian	xt
 吉普		Jípǔ	Jeep (merek mobil)
 崇文门	崇文門	Chóngwénmén	gerbang Chongwenmen di Beijing
 工业革命	工業革命	Gōngyè Gémìng	Revolusi Industri, sekitar 1750-1830
@@ -46459,6 +49304,7 @@
 秫秸		shújie	batang sorgum
 孤本		gūběn	satu-satunya salinan buku yang masih ada
 血样	血樣	xuèyàng	sampel darah	xt
+装载机	裝載機	zhuāngzàijī	wheel loader; mesin pemuat	xt
 多哥		Duōgē	Togo
 孙传芳	孫傳芳	Sūn Chuánfāng	Sun Chuanfang (1885-1935) salah satu panglima perang utara, dibunuh di Tianjin pada tahun 1935
 小泉		Xiǎoquán	Koizumi (nama) / KOIZUMI Jun'ichirō, politikus LDP Jepang, perdana menteri 2001-2006
@@ -48013,6 +50859,7 @@
 助人		zhùrén	membantu orang lain
 逼抢	逼搶	bīqiǎng	(olahraga) menekan lawan untuk merebut bola
 化学平衡	化學平衡	huàxué pínghéng	kesetimbangan kimia	xt
+冶炼厂	冶煉廠	yěliànchǎng	pabrik peleburan; smelter	xt
 佛教徒		Fójiàotú	umat Buddha
 国台办	國臺辦	Guótáibàn	Kantor Urusan Taiwan Dewan Negara (singkatan dari 国务院台湾事务办公室 Guówùyuàn Táiwān Shìwù Bàngōngshì)
 奥委会	奧委會	Àowěihuì	komite Olimpiade
@@ -48510,6 +51357,7 @@
 锻件	鍛件	duànjiàn	benda tempa	xt
 干燥器	乾燥器	gānzàoqì	desikator	xt
 氧化铁	氧化鐵	yǎnghuàtiě	besi(III) oksida	xt
+粗糙度		cūcāodù	kekasaran permukaan	xt
 世博会	世博會	Shìbóhuì	World Expo (singkatan dari 世界博览会 Shìjiè Bólǎnhuì)
 中国青年报	中國青年報	Zhōngguó Qīngnián Bào	Harian Pemuda Tiongkok
 中新世		Zhōngxīnshì	Miosen (epoch geologis dari 24 juta-5 juta tahun lalu)
@@ -52059,6 +54907,7 @@
 抗压强度	抗壓強度	kàngyā qiángdù	kekuatan tekan	xt
 悬浊液	懸濁液	xuánzhuóyè	suspensi	xt
 避光		bìguāng	terlindung dari cahaya	xt
+试生产	試生產	shìshēngchǎn	produksi percobaan; trial production	xt
 上甘岭	上甘嶺	Shànggānlǐng	lihat 上甘岭区 Shànggānlǐng Qū	xk
 伊凡		Yīfán	Ivan (nama Rusia)
 伟哥	偉哥	Wěigē	Viagra (obat impotensi pria)
@@ -52730,6 +55579,7 @@
 冲锋舟	衝鋒舟	chōngfēngzhōu	perahu karet tugas berat
 横行无忌	橫行無忌	héngxíngwújì	(idiom) merajalela; bertindak tanpa takut dihukum
 弹簧钢	彈簧鋼	tánhuánggāng	baja pegas	xt
+食品厂	食品廠	shípǐnchǎng	pabrik makanan	xt
 世行		Shìháng	Bank Dunia (singkatan dari 世界银行 Shìjiè Yínháng)
 中国共产主义青年团	中國共產主義青年團	Zhōngguó Gòngchǎnzhǔyì Qīngniántuán	Liga Pemuda Komunis Tiongkok / Liga Pemuda Tiongkok
 中纪委	中紀委	Zhōngjìwěi	Komisi Pusat Inspeksi Disiplin (CCDI), organisasi di dalam PKT yang menyelidiki korupsi dan kesalahan lain di antara kader Partai / singkatan dari 中共中央纪律检查委员会
@@ -53397,6 +56247,7 @@
 子丑寅卯		zǐchǒuyínmǎo	(idiom) penjelasan lengkap dan jelas tentang suatu hal; fakta lengkap suatu kasus; seluruh cerita
 长命	長命	chángmìng	berumur panjang
 稳压电源	穩壓電源	wěnyā diànyuán	catu daya stabil	xt
+服装厂	服裝廠	fúzhuāngchǎng	pabrik garmen; pabrik konveksi	xt
 杰克	傑克	Jiékè	Jack (nama)
 吉尔伯特	吉爾伯特	Jí'ěrbótè	Gilbert (nama)
 大安		Dà'ān	Da'an, nama sejumlah entitas, termasuk distrik dari beberapa kota, dan kota tingkat kabupaten 大安市 Dà'ān Shì di Baicheng 白城市 Báichéng Shì, Jilin
@@ -54873,6 +57724,7 @@
 扬花	揚花	yánghuā	(tumbuhan) menyebarkan serbuk sari
 竹节虫	竹節蟲	zhújiéchóng	serangga tongkat
 氮化		dànhuà	nitridasi	xt
+空气压缩机	空氣壓縮機	kōngqì yāsuōjī	kompresor udara	xt
 三井		Sānjǐng	Mitsui (perusahaan Jepang)
 中国化	中國化	Zhōngguóhuà	mensinisasi / mengambil karakteristik Tiongkok
 丹东市	丹東市	Dāndōng Shì	Dandong, kota tingkat prefektur di Provinsi Liaoning 辽宁省 Liáoníng Shěng
@@ -56528,6 +59380,7 @@
 缸盖	缸蓋	gānggài	kepala silinder	xt
 母液		mǔyè	larutan induk	xt
 检验员	檢驗員	jiǎnyànyuán	petugas pemeriksa	xt
+返修		fǎnxiū	perbaikan ulang; rework	xt
 中共中央宣传部	中共中央宣傳部	Zhōnggòng Zhōngyāng Xuānchuánbù	Departemen Propaganda Komite Sentral Partai Komunis Tiongkok
 五大连池	五大連池	Wǔdàliánchí	lihat 五大连池市 Wǔdàliánchí Shì
 五指山		Wǔzhǐ Shān	Gunung Wuzhi (1.840 m), gunung tertinggi di Hainan / Kota Wuzhishan, Hainan
@@ -59414,6 +62267,7 @@
 底孔		dǐkǒng	lubang awal sebelum ditap	xt
 实验台	實驗臺	shíyàntái	meja laboratorium	xt
 溶解氧		róngjiěyǎng	oksigen terlarut (DO)	xt
+控制面板		kòngzhì miànbǎn	panel kontrol	xt
 且末		Qiěmò	lihat 且末县 Qiěmò Xiàn
 中央戏剧学院	中央戲劇學院	Zhōngyāng Xìjù Xuéyuàn	Akademi Drama Pusat
 丹徒		Dāntú	lihat 丹徒区 Dāntú Qū
@@ -62894,6 +65748,7 @@
 无水乙醇	無水乙醇	wúshuǐ yǐchún	etanol absolut	xt
 氩气	氬氣	yàqì	gas argon	xt
 粗脂肪		cū zhīfáng	lemak kasar	xt
+粘度计	粘度計	niándùjì	viskometer	xt
 三里屯		Sānlǐtún	Sanlitun (nama jalan di Beijing)
 上座部		Shàngzuòbù	Mazhab Theravada dalam agama Buddha
 世界语	世界語	Shìjièyǔ	Esperanto
@@ -65742,6 +68597,8 @@
 操作工		cāozuògōng	operator mesin	xt
 上料		shàngliào	memasukkan bahan ke mesin	xt
 磷酸二氢钾	磷酸二氫鉀	línsuān'èrqīngjiǎ	kalium dihidrogen fosfat	xt
+压榨机	壓榨機	yāzhàjī	mesin press; mesin pengepres	xt
+施工图	施工圖	shīgōngtú	gambar kerja; gambar konstruksi	xt
 三光政策		Sānguāng Zhèngcè	Kebijakan Tiga Semua (bunuh semua, bakar semua, rampok semua), kebijakan Jepang di Tiongkok selama PDII
 中国人民武装警察部队	中國人民武裝警察部隊	Zhōngguó Rénmín Wǔzhuāng Jǐngchá Bùduì	Pasukan Polisi Bersenjata Rakyat Tiongkok (PAP, alias CAPF)
 中国文学艺术界联合会	中國文學藝術界聯合會	Zhōngguó Wénxué Yìshùjiè Liánhéhuì	Federasi Lingkaran Sastra dan Seni Tiongkok (CFLAC) / singkatan dari 文联
@@ -67479,6 +70336,7 @@
 絮凝		xùníng	flokulasi; penggumpalan halus	xt
 絮凝剂	絮凝劑	xùníngjì	flokulan	xt
 内标	內標	nèibiāo	standar internal	xt
+镍铁	鎳鐵	niètiě	feronikel	xt
 中国人民解放军空军	中國人民解放軍空軍	Zhōngguó Rénmín Jiěfàngjūn Kōngjūn	Angkatan Udara Tentara Pembebasan Rakyat (PLAAF)
 中国国际贸易促进委员会	中國國際貿易促進委員會	Zhōngguó Guójì Màoyì Cùjìn Wěiyuánhuì	Dewan Tiongkok untuk Promosi Perdagangan Internasional (CCPIT)
 中国大百科全书出版社	中國大百科全書出版社	Zhōngguó Dà Bǎikē Quánshū Chūbǎnshè	Rumah Penerbitan Ensiklopedia Tiongkok
@@ -81802,6 +84660,93 @@ X射线荧光光谱仪	X射線熒光光譜儀	X shèxiàn yíngguāng guāngpǔy
 鼻拭子		bíshìzi	usap hidung (swab)	xt
 试剂盒	試劑盒	shìjìhé	kit reagen; alat tes cepat	xt
 抗原检测	抗原檢測	kàngyuán jiǎncè	tes antigen	xt
+实验室规章	實驗室規章	shíyànshì guīzhāng	tata tertib laboratorium	xt
+实验室主任	實驗室主任	shíyànshì zhǔrèn	kepala laboratorium	xt
+实验记录本	實驗記錄本	shíyàn jìlùběn	buku catatan percobaan; logbook laboratorium	xt
+实验方案	實驗方案	shíyàn fāng'àn	rancangan percobaan; protokol percobaan	xt
+实验误差	實驗誤差	shíyàn wùchā	galat percobaan	xt
+空白对照	空白對照	kòngbái duìzhào	kontrol blangko	xt
+阳性对照	陽性對照	yángxìng duìzhào	kontrol positif	xt
+阴性对照	陰性對照	yīnxìng duìzhào	kontrol negatif	xt
+平行实验	平行實驗	píngxíng shíyàn	percobaan paralel; duplo	xt
+重复实验	重複實驗	chóngfù shíyàn	percobaan ulangan	xt
+预实验	預實驗	yùshíyàn	percobaan pendahuluan	xt
+取样点	取樣點	qǔyàngdiǎn	titik pengambilan contoh uji; titik sampling	xt
+采样瓶	採樣瓶	cǎiyàngpíng	botol contoh uji; botol sampel	xt
+留样柜	留樣櫃	liúyàngguì	lemari arsip contoh uji	xt
+样品标签	樣品標籤	yàngpǐn biāoqiān	label contoh uji; label sampel	xt
+贴标签	貼標籤	tiē biāoqiān	menempelkan label	xt
+样品前处理	樣品前處理	yàngpǐn qiánchǔlǐ	preparasi contoh uji; preparasi sampel	xt
+校准曲线	校準曲線	jiàozhǔn qūxiàn	kurva kalibrasi	xt
+稀释液	稀釋液	xīshìyè	larutan pengencer; diluen	xt
+涡旋振荡器	渦旋振蕩器	wōxuán zhèndàngqì	vortex mixer; pengaduk vorteks	xt
+磁力搅拌	磁力攪拌	cílì jiǎobàn	pengadukan magnetik	xt
+搅拌子	攪拌子	jiǎobànzi	batang pengaduk magnet; stir bar	xt
+超纯水机	超純水機	chāochúnshuǐjī	alat air ultramurni	xt
+针头过滤器	針頭過濾器	zhēntóu guòlǜqì	filter semprit; syringe filter	xt
+吸耳球		xī'ěrqiú	bola isap; rubber bulb	xt
+酚酞指示剂	酚酞指示劑	fēntài zhǐshìjì	indikator fenolftalein; indikator PP	xt
+浊度仪	濁度儀	zhuódùyí	turbidimeter; alat ukur kekeruhan	xt
+紫外分光光度计	紫外分光光度計	zǐwài fēnguāng guāngdùjì	spektrofotometer UV	xt
+灭菌锅	滅菌鍋	mièjūnguō	autoklaf; panci sterilisasi	xt
+菌落计数	菌落計數	jūnluò jìshù	perhitungan koloni	xt
+优级纯	優級純	yōujíchún	mutu garansi; guaranteed reagent (GR)	xt
+水分测定	水分測定	shuǐfèn cèdìng	penetapan kadar air	xt
+水分含量		shuǐfèn hánliàng	kadar air	xt
+挥发分	揮發分	huīfāfèn	zat terbang; kadar zat menguap	xt
+闪点仪	閃點儀	shǎndiǎnyí	alat uji titik nyala	xt
+高效液相色谱仪	高效液相色譜儀	gāoxiào yèxiāng sèpǔyí	alat KCKT; alat HPLC	xt
+原子吸收		yuánzǐ xīshōu	serapan atom; AAS	xt
+加标回收率	加標回收率	jiābiāo huíshōulǜ	perolehan kembali spike; recovery	xt
+测量不确定度	測量不確定度	cèliáng bùquèdìngdù	ketidakpastian pengukuran	xt
+方法验证	方法驗證	fāngfǎ yànzhèng	verifikasi metode	xt
+方法确认	方法確認	fāngfǎ quèrèn	validasi metode	xt
+能力验证	能力驗證	nénglì yànzhèng	uji profisiensi	xt
+质量控制图	質量控制圖	zhìliàng kòngzhìtú	bagan kendali mutu; control chart	xt
+仪器维护	儀器維護	yíqì wéihù	perawatan alat; pemeliharaan instrumen	xt
+仪器故障	儀器故障	yíqì gùzhàng	kerusakan alat	xt
+期间核查	期間核查	qījiān héchá	pengecekan antara	xt
+过期试剂	過期試劑	guòqī shìjì	pereaksi kedaluwarsa	xt
+化学废液	化學廢液	huàxué fèiyè	limbah cair kimia	xt
+危险废物	危險廢物	wēixiǎn fèiwù	limbah berbahaya; limbah B3	xt
+紧急洗眼器	緊急洗眼器	jǐnjí xǐyǎnqì	pencuci mata darurat; eyewash	xt
+喷淋装置	噴淋裝置	pēnlín zhuāngzhì	pancuran keselamatan; safety shower	xt
+激光切割		jīguāng qiēgē	pemotongan laser	xt
+带锯	帶鋸	dàijù	gergaji pita	xt
+每分钟转数	每分鐘轉數	měi fēnzhōng zhuànshù	putaran per menit; RPM	xt
+回原点	回原點	huí yuándiǎn	kembali ke titik nol; homing	xt
+急停		jítíng	henti darurat; emergency stop	xt
+报警代码	報警代碼	bàojǐng dàimǎ	kode alarm	xt
+设备维护	設備維護	shèbèi wéihù	perawatan mesin; pemeliharaan peralatan	xt
+设备保养	設備保養	shèbèi bǎoyǎng	perawatan mesin	xt
+减速箱	減速箱	jiǎnsùxiāng	gearbox; kotak roda gigi reduksi	xt
+销钉	銷釘	xiāodīng	pin; pasak silindris	xt
+粉末喷涂	粉末噴塗	fěnmò pēntú	pengecatan serbuk; powder coating	xt
+三维图	三維圖	sānwéitú	gambar tiga dimensi; gambar 3D	xt
+不良率		bùliánglǜ	tingkat cacat; persentase produk cacat	xt
+生产进度	生產進度	shēngchǎn jìndù	kemajuan produksi	xt
+排除故障		páichú gùzhàng	mengatasi kerusakan; troubleshooting	xt
+机器坏了	機器壞了	jīqì huài le	mesinnya rusak	xt
+机器故障	機器故障	jīqì gùzhàng	kerusakan mesin	xt
+卡料		qiǎliào	bahan macet di mesin; material jam	xt
+噪音大		zàoyīn dà	berisik; bising sekali	xt
+安全第一		ānquán dìyī	utamakan keselamatan; safety first	xt
+劳保用品	勞保用品	láobǎo yòngpǐn	alat pelindung diri; APD	xt
+劳保鞋	勞保鞋	láobǎoxié	sepatu keselamatan; safety shoes	xt
+铸铝	鑄鋁	zhùlǚ	aluminium cor	xt
+尼龙棒	尼龍棒	nílóngbàng	batang nilon	xt
+焊帽		hànmào	topeng las; helm las	xt
+棕榈果	棕櫚果	zōnglǘguǒ	buah sawit	xt
+棕榈果串	棕櫚果串	zōnglǘguǒchuàn	tandan buah segar; TBS (sawit)	xt
+棕榈仁	棕櫚仁	zōnglǘrén	inti sawit; kernel	xt
+棕榈仁油	棕櫚仁油	zōnglǘrényóu	minyak inti sawit; PKO	xt
+毛棕榈油	毛棕櫚油	máozōnglǘyóu	minyak sawit mentah; CPO	xt
+棕榈油厂	棕櫚油廠	zōnglǘyóuchǎng	pabrik kelapa sawit; PKS	xt
+露天煤矿	露天煤礦	lùtiān méikuàng	tambang batu bara terbuka	xt
+镍矿	鎳礦	nièkuàng	bijih nikel; tambang nikel	xt
+混凝土搅拌车	混凝土攪拌車	hùnníngtǔ jiǎobànchē	truk molen; truk pengaduk beton	xt
+总承包商	總承包商	zǒngchéngbāoshāng	kontraktor utama	xt
+燃煤电厂	燃煤電廠	ránméi diànchǎng	PLTU batu bara; pembangkit batu bara	xt
 三鹿		Sānlù	Sanlu (merek)
 下关市	下關市	Xiàguān Shì	Shimonoseki, kota di Prefektur Yamaguchi, Jepang	xk
 二连浩特	二連浩特	Èrliánhàotè	lihat 二连浩特市 Èrliánhàotè Shì

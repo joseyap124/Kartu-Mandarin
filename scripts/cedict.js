@@ -178,7 +178,9 @@ const tradOf = (h, p) => {
     out += w ? w.t : hs[i];
     i += Math.max(1, n);
   }
-  return out;
+  // The commas back where they were.
+  const got = [...out];
+  return [...h].map((c) => (/[，·]/.test(c) ? c : got.shift())).join('');
 };
 const extra = []; let twice = 0; let phrase = false;
 for (const line of readFileSync(join(root, 'scripts', 'cedict-tambah.tsv'), 'utf8').split('\n')) {

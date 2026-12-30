@@ -1,0 +1,148 @@
+{
+ "id": "cy-07",
+ "title": "Chengyu · Bicara & berpikir",
+ "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "异口同声",
+   "p": "yìkǒu-tóngshēng",
+   "m": "serempak berkata (harfiah: mulut berbeda, suara sama)",
+   "ex": "老师问谁想去海边，大家异口同声地说想去。 Lǎoshī wèn shéi xiǎng qù hǎibiān, dàjiā yìkǒu-tóngshēng de shuō xiǎng qù. — Guru bertanya siapa yang ingin ke pantai; semuanya serempak menjawab mau."
+  },
+  {
+   "id": "2",
+   "h": "滔滔不绝",
+   "p": "tāotāo-bùjué",
+   "m": "berbicara tanpa henti (harfiah: arus besar yang tidak putus-putus)",
+   "ex": "一说到足球，他就滔滔不绝。 Yì shuōdào zúqiú, tā jiù tāotāo-bùjué. — Begitu membahas sepak bola, ia berbicara tanpa henti."
+  },
+  {
+   "id": "3",
+   "h": "开门见山",
+   "p": "kāimén-jiànshān",
+   "m": "langsung ke pokok pembicaraan (harfiah: membuka pintu langsung melihat gunung)",
+   "ex": "我就开门见山地说吧，我想换个工作。 Wǒ jiù kāimén-jiànshān de shuō ba, wǒ xiǎng huàn ge gōngzuò. — Saya langsung saja: saya ingin ganti pekerjaan."
+  },
+  {
+   "id": "4",
+   "h": "拐弯抹角",
+   "p": "guǎiwān-mòjiǎo",
+   "m": "berbelit-belit (harfiah: membelok dan memutari sudut)",
+   "ex": "有话直说，别拐弯抹角。 Yǒu huà zhí shuō, bié guǎiwān-mòjiǎo. — Bicaralah terus terang, jangan berbelit-belit."
+  },
+  {
+   "id": "5",
+   "h": "胡说八道",
+   "p": "húshuō-bādào",
+   "m": "berbicara ngawur, omong kosong",
+   "ex": "别听他胡说八道，根本没有这回事。 Bié tīng tā húshuō-bādào, gēnběn méiyǒu zhè huí shì. — Jangan dengarkan omong kosongnya; sama sekali tidak ada kejadian seperti itu."
+  },
+  {
+   "id": "6",
+   "h": "一言为定",
+   "p": "yìyán-wéidìng",
+   "m": "sepakat, janji ya (harfiah: satu kata sudah menjadi keputusan)",
+   "ex": "那就一言为定，周六早上八点见！ Nà jiù yìyán-wéidìng, zhōuliù zǎoshang bā diǎn jiàn! — Kalau begitu sepakat, ya: sampai jumpa Sabtu pagi jam delapan!"
+  },
+  {
+   "id": "7",
+   "h": "直言不讳",
+   "p": "zhíyán-búhuì",
+   "m": "blak-blakan (harfiah: berkata lurus tanpa menutupi)",
+   "ex": "他直言不讳地指出了计划的缺点。 Tā zhíyán-búhuì de zhǐchū le jìhuà de quēdiǎn. — Ia blak-blakan menunjukkan kelemahan rencana itu."
+  },
+  {
+   "id": "8",
+   "h": "哑口无言",
+   "p": "yǎkǒu-wúyán",
+   "m": "tidak bisa berkata apa-apa (harfiah: mulut bisu tanpa kata)",
+   "ex": "证据摆在面前，他哑口无言。 Zhèngjù bǎi zài miànqián, tā yǎkǒu-wúyán. — Buktinya ada di depan mata; ia tidak bisa berkata apa-apa."
+  },
+  {
+   "id": "9",
+   "h": "窃窃私语",
+   "p": "qièqiè-sīyǔ",
+   "m": "berbisik-bisik",
+   "ex": "上课的时候，有两个学生在下面窃窃私语。 Shàngkè de shíhou, yǒu liǎng ge xuésheng zài xiàmian qièqiè-sīyǔ. — Saat pelajaran berlangsung, ada dua murid yang berbisik-bisik."
+  },
+  {
+   "id": "10",
+   "h": "深思熟虑",
+   "p": "shēnsī-shúlǜ",
+   "m": "berpikir matang-matang (harfiah: berpikir dalam, menimbang masak)",
+   "ex": "这是我深思熟虑以后的决定。 Zhè shì wǒ shēnsī-shúlǜ yǐhòu de juédìng. — Ini keputusan saya setelah berpikir matang-matang."
+  },
+  {
+   "id": "11",
+   "h": "胡思乱想",
+   "p": "húsī-luànxiǎng",
+   "m": "berpikir yang bukan-bukan",
+   "ex": "早点儿睡吧，别胡思乱想了。 Zǎo diǎnr shuì ba, bié húsī-luànxiǎng le. — Tidurlah lebih awal, jangan berpikir yang bukan-bukan."
+  },
+  {
+   "id": "12",
+   "h": "三思而行",
+   "p": "sānsī-érxíng",
+   "m": "berpikir masak-masak sebelum bertindak (harfiah: berpikir tiga kali baru bertindak)",
+   "ex": "辞职是大事，请你三思而行。 Cízhí shì dàshì, qǐng nǐ sānsī-érxíng. — Berhenti kerja itu perkara besar; pikirkan masak-masak dahulu."
+  },
+  {
+   "id": "13",
+   "h": "不约而同",
+   "p": "bùyuē-értóng",
+   "m": "kompak tanpa berjanji lebih dahulu (harfiah: tidak berjanji tetapi sama)",
+   "ex": "听到歌声，大家不约而同地停下了脚步。 Tīngdào gēshēng, dàjiā bùyuē-értóng de tíngxià le jiǎobù. — Mendengar nyanyian itu, semua orang serentak menghentikan langkah."
+  },
+  {
+   "id": "14",
+   "h": "一针见血",
+   "p": "yìzhēn-jiànxiě",
+   "m": "tepat mengenai inti masalah (harfiah: sekali tusuk jarum langsung keluar darah)",
+   "ex": "她一针见血地指出了问题的关键。 Tā yìzhēn-jiànxiě de zhǐchū le wèntí de guānjiàn. — Ia menunjukkan inti masalahnya dengan sangat tepat."
+  },
+  {
+   "id": "15",
+   "h": "花言巧语",
+   "p": "huāyán-qiǎoyǔ",
+   "m": "kata-kata manis yang menipu, rayuan gombal (harfiah: kata berbunga, ucapan pintar)",
+   "ex": "别相信那些推销员的花言巧语。 Bié xiāngxìn nàxiē tuīxiāoyuán de huāyán-qiǎoyǔ. — Jangan percaya kata-kata manis para tenaga penjual itu."
+  },
+  {
+   "id": "16",
+   "h": "众说纷纭",
+   "p": "zhòngshuō-fēnyún",
+   "m": "pendapat orang simpang siur",
+   "ex": "关于他辞职的原因，公司里众说纷纭。 Guānyú tā cízhí de yuányīn, gōngsī li zhòngshuō-fēnyún. — Tentang alasan ia berhenti, kabar di kantor simpang siur."
+  },
+  {
+   "id": "17",
+   "h": "答非所问",
+   "p": "dáfēi-suǒwèn",
+   "m": "jawabannya tidak nyambung dengan pertanyaan (harfiah: menjawab bukan yang ditanyakan)",
+   "ex": "我问他几点来，他答非所问，说今天天气真好。 Wǒ wèn tā jǐ diǎn lái, tā dáfēi-suǒwèn, shuō jīntiān tiānqì zhēn hǎo. — Saya bertanya jam berapa ia datang; jawabannya tidak nyambung, katanya cuaca hari ini bagus."
+  },
+  {
+   "id": "18",
+   "h": "口是心非",
+   "p": "kǒushì-xīnfēi",
+   "m": "lain di mulut, lain di hati (harfiah: mulut berkata ya, hati berkata tidak)",
+   "ex": "她嘴上说不生气，其实是口是心非。 Tā zuǐ shang shuō bù shēngqì, qíshí shì kǒushì-xīnfēi. — Katanya ia tidak marah, padahal lain di mulut lain di hati."
+  },
+  {
+   "id": "19",
+   "h": "畅所欲言",
+   "p": "chàngsuǒ-yùyán",
+   "m": "menyampaikan pendapat dengan leluasa",
+   "ex": "今天的会议没有外人，大家可以畅所欲言。 Jīntiān de huìyì méiyǒu wàirén, dàjiā kěyǐ chàngsuǒ-yùyán. — Rapat hari ini tidak ada orang luar; silakan berbicara dengan leluasa."
+  },
+  {
+   "id": "20",
+   "h": "犹豫不决",
+   "p": "yóuyù-bùjué",
+   "m": "ragu-ragu, sulit memutuskan",
+   "ex": "我还在犹豫不决，不知道该买哪一个。 Wǒ hái zài yóuyù-bùjué, bù zhīdào gāi mǎi nǎ yí ge. — Saya masih ragu, tidak tahu harus membeli yang mana."
+  }
+ ]
+}

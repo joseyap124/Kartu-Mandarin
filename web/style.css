@@ -52,13 +52,13 @@ h1, h2, h3, p { margin: 0; }
 .top h1 > span { line-height: 1.2; }
 .top h1 > .long { font-size: 17px; }
 .icon { width: 44px; height: 44px; border: 0; border-radius: 12px; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; flex: none; }
-.icon:hover { background: rgba(255, 255, 255, .14); }
+@media (hover: hover) and (pointer: fine) { .icon:hover { background: rgba(255, 255, 255, .14); } }
 .icon svg { width: 24px; height: 24px; }
 .page { max-width: 720px; margin: 0 auto; padding: 16px 16px calc(96px + var(--bottom)); }
 
 .btn { min-height: 44px; padding: 10px 16px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg); font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-align: center; text-decoration: none; }
 .btn.primary { background: var(--red); border-color: var(--red); color: var(--on-red); }
-.btn.primary:hover { background: var(--red-2); }
+@media (hover: hover) and (pointer: fine) { .btn.primary:hover { background: var(--red-2); } }
 .btn.ghost { background: transparent; }
 .btn.danger { background: var(--bad); border-color: var(--bad); color: #fff; }
 .btn.ok { background: var(--ok); border-color: var(--ok); color: #fff; }
@@ -70,7 +70,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 /* Sets */
 .decks { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; }
 .tile { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 14px; align-items: center; padding: 14px; border: 1.5px solid var(--line); border-radius: 16px; background: var(--bg); color: inherit; text-decoration: none; cursor: pointer; }
-.tile:hover { border-color: var(--red); }
+@media (hover: hover) and (pointer: fine) { .tile:hover { border-color: var(--red); } }
 .tile h3 { font-size: 17px; line-height: 1.25; }
 .tile .meta { font-size: 13px; line-height: 1.5385; color: var(--mute); margin-top: 2px; }
 .tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 99px; background: var(--surface-2); color: var(--mute); margin-left: 4px; vertical-align: 2px; }
@@ -96,7 +96,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 /* Deck screen */
 .modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 130px), 1fr)); gap: 8px; }
 .mode { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 14px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--surface); color: inherit; text-decoration: none; font-weight: 800; min-height: 92px; }
-.mode:hover { border-color: var(--red); }
+@media (hover: hover) and (pointer: fine) { .mode:hover { border-color: var(--red); } }
 .mode svg { width: 26px; height: 26px; color: var(--accent); }
 .mode small { font-weight: 500; color: var(--mute); font-size: 13px; }
 .sec { margin-top: 22px; }
@@ -112,7 +112,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .terms .m { color: var(--mute); font-size: 15px; }
 .star { color: var(--mute); }
 .star[aria-pressed=true] { color: var(--gold); }
-.icon.plain:hover { background: var(--surface); }
+@media (hover: hover) and (pointer: fine) { .icon.plain:hover { background: var(--surface); } }
 .switch { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; }
 .switch input { width: 22px; height: 22px; accent-color: var(--red); flex: none; }
 
@@ -173,7 +173,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .opt kbd { font: 700 12px/1 "Noto Sans", sans-serif; color: var(--mute); border: 1px solid var(--line); border-radius: 6px; padding: 4px 6px; flex: none; }
 .opts:not(.two) > .opt > kbd + span { flex: 1; min-width: 0; } /* the browser takes hanzi under pinyin for narrower than they are and breaks a line that has room */
 .opt .hz { font-size: 26px; }
-.opt:hover:not(:disabled) { border-color: var(--ink); }
+@media (hover: hover) and (pointer: fine) { .opt:hover:not(:disabled) { border-color: var(--ink); } }
 .opt.right { border-color: var(--ok); background: var(--ok-bg); }
 .opt.wrong { border-color: var(--bad); background: var(--bad-bg); }
 .opt:disabled { cursor: default; }
@@ -293,7 +293,8 @@ summary::-webkit-details-marker { display: none; }
 summary::after { content: ''; width: 9px; height: 9px; margin-left: auto; flex: none; border-right: 2px solid var(--mute); border-bottom: 2px solid var(--mute); transform: rotate(45deg); transition: transform .15s; }
 details[open] > summary::after { transform: rotate(-135deg); }
 .ex .w { font: inherit; color: inherit; background: none; border: 0; padding: 0 1px; margin: 0; cursor: pointer; border-bottom: 1.5px dotted var(--mute); border-radius: 3px; }
-.ex .w:hover, .ex .w.on { background: var(--gold-bg); border-bottom-color: var(--gold); }
+.ex .w.on { background: var(--gold-bg); border-bottom-color: var(--gold); }
+@media (hover: hover) and (pointer: fine) { .ex .w:hover { background: var(--gold-bg); border-bottom-color: var(--gold); } }
 .wpop { position: fixed; z-index: 50; max-width: min(320px, calc(100vw - 16px)); background: var(--surface); color: var(--ink); border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 14px; box-shadow: 0 8px 28px rgba(0,0,0,.18); text-align: left; }
 .wpop .wh { font-size: 26px; line-height: 1.2; }
 .wpop .wl { display: flex; align-items: center; gap: 2px; margin: 4px 0 0 -10px; font-size: 15px; line-height: 1.35; }
@@ -308,7 +309,8 @@ details[open] > summary::after { transform: rotate(-135deg); }
 
 /* word lists link to the word page */
 .wrow { color: inherit; text-decoration: none; display: block; }
-.wrow:hover .h, .wrow:focus-visible .h { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.wrow:focus-visible .h { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+@media (hover: hover) and (pointer: fine) { .wrow:hover .h { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; } }
 .wpop .wmore { display: inline-block; margin-top: 8px; font-size: 14px; font-weight: 700; color: var(--accent); }
 .worddet { align-items: center; text-align: center; }
 .worddet .hzbig { font-size: clamp(56px, 18vw, 96px); line-height: 1.1; }
@@ -396,7 +398,7 @@ a.chip { text-decoration: none; color: var(--ink); }
 .intro { font-size: 15px; margin-bottom: 14px; }
 .rlist { display: grid; gap: 10px; }
 .rcard { display: grid; gap: 2px; padding: 14px 16px; border: 1.5px solid var(--line); border-radius: 16px; background: var(--bg); color: inherit; text-decoration: none; }
-.rcard:hover { border-color: var(--ink); }
+@media (hover: hover) and (pointer: fine) { .rcard:hover { border-color: var(--ink); } }
 .rcard .rt { font-size: 24px; line-height: 1.2917; }
 .rcard .ri { font-weight: 700; }
 .rcard .meta { color: var(--mute); font-size: 14px; }
@@ -436,7 +438,8 @@ a.chip { text-decoration: none; color: var(--ink); }
 .qof { margin: 18px 0 8px; font-size: 14px; font-weight: 700; color: var(--mute); }
 .qof .hz { font-size: 16px; }
 .rtext .w { font: inherit; background: none; border: 0; padding: 0 1px; margin: 0; border-radius: 6px; cursor: pointer; color: inherit; line-height: inherit; }
-.rtext .w:hover, .rtext .w.on { background: var(--gold-bg); }
+.rtext .w.on { background: var(--gold-bg); }
+@media (hover: hover) and (pointer: fine) { .rtext .w:hover { background: var(--gold-bg); } }
 .rtext ruby { ruby-position: over; ruby-align: center; }
 .rtext rt { font-family: "Noto Sans", sans-serif; font-size: 12px; font-weight: 600; color: var(--mute); letter-spacing: 0; }
 .rtext .rsay { width: 40px; height: 40px; vertical-align: middle; margin: -4px 0 -4px 2px; }
@@ -455,7 +458,7 @@ a.chip { text-decoration: none; color: var(--ink); }
 .build.bad { border-style: solid; border-color: var(--bad); background: var(--bad-bg); }
 .bank { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
 .wtile { font-size: 22px; padding: 6px 12px; min-height: 48px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
-.wtile:hover:not(:disabled) { border-color: var(--ink); }
+@media (hover: hover) and (pointer: fine) { .wtile:hover:not(:disabled) { border-color: var(--ink); } }
 .bank .wtile:disabled { opacity: .25; cursor: default; }
 .build .wtile { background: var(--bg); }
 .sent { font-size: 24px; line-height: 2.1; }
@@ -594,11 +597,11 @@ h2.sec a { margin-left: auto; }
 .tile.row .meta { display: block; }
 .tile.row .bar-p { height: 4px; margin-top: 6px; }
 .tile.row.lib { cursor: default; }
-.tile.row.lib:hover { border-color: var(--line); }
+@media (hover: hover) and (pointer: fine) { .tile.row.lib:hover { border-color: var(--line); } }
 .btn.sm { min-height: 44px; padding: 6px 12px; font-size: 14px; }
 .btn.sm svg { width: 18px; height: 18px; }
 .folder { display: flex; gap: 10px; align-items: center; padding: 12px; border: 1.5px solid var(--line); border-radius: 14px; color: inherit; text-decoration: none; background: var(--bg); }
-.folder:hover { border-color: var(--red); }
+@media (hover: hover) and (pointer: fine) { .folder:hover { border-color: var(--red); } }
 .folder b, .libgroup summary b, .libgroup summary h2 { display: block; font-size: 16px; font-weight: 700; }
 .folder small, .libgroup summary small { display: block; font-size: 13px; color: var(--mute); font-weight: 500; }
 .fmark { width: 40px; height: 40px; flex: none; border-radius: 10px; background: var(--red); color: #fff; display: grid; place-items: center; font-family: var(--hz); font-size: 22px; font-weight: 700; }
@@ -667,7 +670,7 @@ details.set-row > p { margin: 0 0 14px; font-size: 14px; }
 @media (pointer: coarse) { .lmeta .muted { display: none; } }
 .lctl { display: flex; align-items: center; justify-content: center; gap: 6px; }
 .lctl .icon { color: var(--ink); }
-.lctl .icon:hover { background: var(--surface-2); }
+@media (hover: hover) and (pointer: fine) { .lctl .icon:hover { background: var(--surface-2); } }
 .lplay { min-width: 150px; min-height: 52px; border-radius: 99px; font-size: 17px; }
 .lplay svg { width: 22px; height: 22px; }
 .lopt { display: flex; flex-direction: column; gap: 6px; }
@@ -675,7 +678,7 @@ details.set-row > p { margin: 0 0 14px; font-size: 14px; }
 .ltrans { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
 .ltrans .pnew { margin-top: 14px; }
 .lrow { width: 100%; text-align: left; border: 1.5px solid transparent; background: none; border-radius: 12px; padding: 8px 10px; cursor: pointer; display: flex; flex-direction: column; gap: 4px; color: inherit; transition: background .15s, border-color .15s; }
-.lrow:hover { background: var(--surface); }
+@media (hover: hover) and (pointer: fine) { .lrow:hover { background: var(--surface); } }
 .lrow.now { background: var(--surface); border-color: var(--accent); }
 .lrow .sent, .lrow .sent.hz { font-size: 22px; line-height: 1.9; }
 .lrow .m { color: var(--mute); font-size: 15px; }
@@ -742,7 +745,7 @@ html, body { background: var(--page); }
 
 .top { background: var(--page); color: var(--ink); border-bottom: 1px solid var(--line); }
 .top h1 small { color: var(--mute); }
-.icon:hover { background: var(--surface-2); }
+@media (hover: hover) and (pointer: fine) { .icon:hover { background: var(--surface-2); } }
 .top .icon { color: var(--ink); }
 
 /* Beranda: Hong Hong greets beside the two tools, then the search, the chapter to go on with, two numbers, the
@@ -903,13 +906,13 @@ body.study .sort, body.study .rate { position: sticky; bottom: calc(10px + var(-
 body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 
 /* First run */
-.welcome { max-width: 520px; margin: 0 auto; min-height: 100dvh; padding: calc(28px + var(--top)) 20px calc(24px + var(--bottom)); display: flex; flex-direction: column; gap: 14px; }
+.welcome { max-width: 520px; margin: 0 auto; min-height: 100vh; min-height: 100dvh; padding: calc(28px + var(--top)) 20px calc(24px + var(--bottom)); display: flex; flex-direction: column; gap: 14px; }
 .welcome h1 { font-size: clamp(26px, 7vw, 32px); line-height: 1.15; font-weight: 800; }
 .welcome .wmark { width: 84px; } .welcome .wmark span { font-size: 58px; }
 .welcome #ob-back { margin-left: -10px; }
 .wopts { display: grid; gap: 10px; margin: 6px 0; }
 .wopt { display: grid; grid-template-columns: auto minmax(0, 1fr) 20px; gap: 12px; align-items: center; text-align: left; padding: 12px 14px; border-radius: 16px; border: 1px solid var(--line); background: var(--bg); box-shadow: var(--shadow); cursor: pointer; }
-.wopt:hover { border-color: var(--red); }
+@media (hover: hover) and (pointer: fine) { .wopt:hover { border-color: var(--red); } }
 .wopt b { display: block; font-size: 16px; }
 .wopt small { display: block; font-size: 13px; color: var(--mute); }
 .wopt.wtest { border-color: var(--red); border-style: dashed; box-shadow: none; }
@@ -930,7 +933,7 @@ body.study .q { background: transparent; padding-left: 0; padding-right: 0; }
 .updcard b { font-size: 15px; font-weight: 700; }
 .updcard small { font-size: 13px; color: var(--mute); font-variant-numeric: tabular-nums; }
 .updcard .icon { color: var(--mute); }
-.updcard .icon:hover { background: var(--surface-2); }
+@media (hover: hover) and (pointer: fine) { .updcard .icon:hover { background: var(--surface-2); } }
 .updcard .icon svg { width: 20px; height: 20px; }
 #upd-act:empty { display: none; }
 .hardmeta { font-size: 13px !important; margin-top: 2px; }
@@ -1051,7 +1054,8 @@ body.hwdock .tabbar { display: none; }
 .hw-cands p { font-size: 14px; padding: 0 4px; }
 .hw-c { flex: none; width: 52px; height: 52px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg); font-size: 30px; line-height: 1; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0; touch-action: manipulation; }
 .hw-c:first-child { border-color: var(--red); }
-.hw-c:hover, .hw-c:focus-visible { background: var(--surface-2); }
+.hw-c:focus-visible { background: var(--surface-2); }
+@media (hover: hover) and (pointer: fine) { .hw-c:hover { background: var(--surface-2); } }
 .hw-body { display: flex; gap: 8px; }
 .hw-pad { flex: 1; border: 1.5px solid var(--line); border-radius: 14px; background: var(--bg); overflow: hidden; }
 .hw-pad canvas { display: block; width: 100%; height: clamp(190px, 32vh, 280px); touch-action: none; cursor: crosshair; }
@@ -1337,7 +1341,7 @@ body.study #fb.still, .sheetout.still { border-top-color: transparent; border-ra
 .podium h1 { position: relative; z-index: 1; font-size: 30px; } /* in large letters it may reach the figure: it is not covered */
 .podium h1 small { font-size: 13px; font-weight: 600; letter-spacing: 0; text-transform: none; color: rgba(255, 255, 255, .88); }
 .podium .icon { color: #fff; }
-.podium .icon:hover { background: rgba(255, 255, 255, .14); }
+@media (hover: hover) and (pointer: fine) { .podium .icon:hover { background: rgba(255, 255, 255, .14); } }
 .actor { --w: 150px; flex: none; width: var(--w); height: var(--w); margin: 0 14px calc(-20px - var(--w) * .08) 0; cursor: pointer; }
 .actor .hong { clip-path: inset(-60% -60% 7% -60%); } /* what goes below the edge is behind it */
 .podium + .page { padding-top: 18px; }

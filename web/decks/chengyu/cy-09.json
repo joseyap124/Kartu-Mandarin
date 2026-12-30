@@ -1,0 +1,148 @@
+{
+ "id": "cy-09",
+ "title": "Chengyu · Uang, kerja & hidup",
+ "desc": "Chengyu (ungkapan empat hanzi) dengan arti, makna harfiah, dan kalimat contoh",
+ "rev": 1,
+ "cards": [
+  {
+   "id": "1",
+   "h": "物美价廉",
+   "p": "wùměi-jiàlián",
+   "m": "bagus dan murah (harfiah: barangnya bagus, harganya murah)",
+   "ex": "这家店的衣服物美价廉，学生都爱来。 Zhè jiā diàn de yīfu wùměi-jiàlián, xuésheng dōu ài lái. — Baju di toko ini bagus dan murah; para mahasiswa suka datang."
+  },
+  {
+   "id": "2",
+   "h": "供不应求",
+   "p": "gōngbú-yìngqiú",
+   "m": "permintaan melebihi persediaan",
+   "ex": "这款手机太受欢迎，刚上市就供不应求。 Zhè kuǎn shǒujī tài shòu huānyíng, gāng shàngshì jiù gōngbú-yìngqiú. — HP ini laris sekali; baru dijual, stoknya sudah tidak mencukupi."
+  },
+  {
+   "id": "3",
+   "h": "精打细算",
+   "p": "jīngdǎ-xìsuàn",
+   "m": "cermat menghitung pengeluaran",
+   "ex": "妈妈买东西精打细算，从来不乱花钱。 Māma mǎi dōngxi jīngdǎ-xìsuàn, cónglái bú luàn huā qián. — Ibu cermat saat berbelanja, tidak pernah boros."
+  },
+  {
+   "id": "4",
+   "h": "入不敷出",
+   "p": "rùbù-fūchū",
+   "m": "besar pasak daripada tiang (harfiah: pemasukan tidak menutup pengeluaran)",
+   "ex": "房租涨了，他每个月都入不敷出。 Fángzū zhǎng le, tā měi ge yuè dōu rùbù-fūchū. — Uang sewa naik; setiap bulan ia besar pasak daripada tiang."
+  },
+  {
+   "id": "5",
+   "h": "得不偿失",
+   "p": "débù-chángshī",
+   "m": "tidak sepadan, lebih besar ruginya daripada untungnya",
+   "ex": "为了省几块钱排两个小时的队，得不偿失。 Wèile shěng jǐ kuài qián pái liǎng ge xiǎoshí de duì, débù-chángshī. — Antre dua jam demi menghemat beberapa yuan itu tidak sepadan."
+  },
+  {
+   "id": "6",
+   "h": "白手起家",
+   "p": "báishǒu-qǐjiā",
+   "m": "memulai usaha dari nol (harfiah: membangun usaha dengan tangan kosong)",
+   "ex": "他白手起家，现在有三家餐厅。 Tā báishǒu-qǐjiā, xiànzài yǒu sān jiā cāntīng. — Ia memulai dari nol, sekarang punya tiga restoran."
+  },
+  {
+   "id": "7",
+   "h": "名列前茅",
+   "p": "míngliè-qiánmáo",
+   "m": "menempati peringkat atas",
+   "ex": "她的成绩一直在班里名列前茅。 Tā de chéngjì yìzhí zài bān li míngliè-qiánmáo. — Nilainya selalu termasuk peringkat atas di kelas."
+  },
+  {
+   "id": "8",
+   "h": "一鸣惊人",
+   "p": "yìmíng-jīngrén",
+   "m": "sekali tampil langsung mengejutkan semua orang (harfiah: sekali berkicau mengejutkan orang)",
+   "ex": "他平时不爱说话，没想到在演讲比赛中一鸣惊人。 Tā píngshí bú ài shuōhuà, méi xiǎngdào zài yǎnjiǎng bǐsài zhōng yìmíng-jīngrén. — Ia biasanya pendiam; tidak disangka ia mengejutkan semua orang di lomba pidato."
+  },
+  {
+   "id": "9",
+   "h": "后来居上",
+   "p": "hòulái-jūshàng",
+   "m": "yang datang belakangan justru mengungguli",
+   "ex": "他学得晚，却后来居上，超过了我们。 Tā xué de wǎn, què hòulái-jūshàng, chāoguò le wǒmen. — Ia mulai belajar belakangan, tetapi justru mengungguli kami."
+  },
+  {
+   "id": "10",
+   "h": "大器晚成",
+   "p": "dàqì-wǎnchéng",
+   "m": "baru sukses pada usia matang (harfiah: bejana besar lama jadinya)",
+   "ex": "他五十岁才出名，可以说是大器晚成。 Tā wǔshí suì cái chūmíng, kěyǐ shuō shì dàqì-wǎnchéng. — Ia baru terkenal pada usia lima puluh; bisa dibilang sukses di usia matang."
+  },
+  {
+   "id": "11",
+   "h": "走投无路",
+   "p": "zǒutóu-wúlù",
+   "m": "menemui jalan buntu, tidak ada jalan keluar",
+   "ex": "他走投无路，只好向父母借钱。 Tā zǒutóu-wúlù, zhǐhǎo xiàng fùmǔ jiè qián. — Karena menemui jalan buntu, ia terpaksa meminjam uang kepada orang tuanya."
+  },
+  {
+   "id": "12",
+   "h": "自食其力",
+   "p": "zìshí-qílì",
+   "m": "hidup dari jerih payah sendiri (harfiah: makan dari tenaga sendiri)",
+   "ex": "大学毕业以后，他就自食其力了。 Dàxué bìyè yǐhòu, tā jiù zìshí-qílì le. — Sejak lulus kuliah, ia sudah menghidupi diri sendiri."
+  },
+  {
+   "id": "13",
+   "h": "讨价还价",
+   "p": "tǎojià-huánjià",
+   "m": "tawar-menawar",
+   "ex": "在这个市场买东西可以讨价还价。 Zài zhège shìchǎng mǎi dōngxi kěyǐ tǎojià-huánjià. — Berbelanja di pasar ini boleh tawar-menawar."
+  },
+  {
+   "id": "14",
+   "h": "省吃俭用",
+   "p": "shěngchī-jiǎnyòng",
+   "m": "hidup hemat (harfiah: menghemat makan dan pemakaian)",
+   "ex": "父母省吃俭用，供他上大学。 Fùmǔ shěngchī-jiǎnyòng, gōng tā shàng dàxué. — Orang tuanya hidup hemat demi membiayai kuliahnya."
+  },
+  {
+   "id": "15",
+   "h": "挥金如土",
+   "p": "huījīn-rútǔ",
+   "m": "menghambur-hamburkan uang (harfiah: menebar emas seperti tanah)",
+   "ex": "他中奖以后挥金如土，不到一年钱就花光了。 Tā zhòngjiǎng yǐhòu huījīn-rútǔ, bú dào yì nián qián jiù huāguāng le. — Setelah menang undian, ia menghambur-hamburkan uang; belum setahun uangnya sudah habis."
+  },
+  {
+   "id": "16",
+   "h": "安居乐业",
+   "p": "ānjū-lèyè",
+   "m": "hidup tenteram dan bekerja dengan senang",
+   "ex": "谁都希望过上安居乐业的生活。 Shéi dōu xīwàng guòshang ānjū-lèyè de shēnghuó. — Siapa pun ingin hidup tenteram dan bekerja dengan senang."
+  },
+  {
+   "id": "17",
+   "h": "当务之急",
+   "p": "dāngwù-zhījí",
+   "m": "hal yang paling mendesak saat ini",
+   "ex": "当务之急是先找到住的地方。 Dāngwù-zhījí shì xiān zhǎodào zhù de dìfang. — Yang paling mendesak sekarang adalah mencari tempat tinggal dahulu."
+  },
+  {
+   "id": "18",
+   "h": "齐心协力",
+   "p": "qíxīn-xiélì",
+   "m": "bahu-membahu (harfiah: sehati dan menyatukan tenaga)",
+   "ex": "只要大家齐心协力，就一定能按时完成。 Zhǐyào dàjiā qíxīn-xiélì, jiù yídìng néng ànshí wánchéng. — Asal semua bahu-membahu, pasti bisa selesai tepat waktu."
+  },
+  {
+   "id": "19",
+   "h": "井井有条",
+   "p": "jǐngjǐng-yǒutiáo",
+   "m": "teratur dan rapi",
+   "ex": "她把家里收拾得井井有条。 Tā bǎ jiā li shōushi de jǐngjǐng-yǒutiáo. — Ia menata rumahnya dengan sangat rapi."
+  },
+  {
+   "id": "20",
+   "h": "东山再起",
+   "p": "Dōngshān-zàiqǐ",
+   "m": "bangkit kembali setelah gagal (harfiah: bangkit lagi dari Gunung Timur, tempat Xie An mengasingkan diri)",
+   "ex": "公司倒闭以后，他没有放弃，几年后东山再起。 Gōngsī dǎobì yǐhòu, tā méiyǒu fàngqì, jǐ nián hòu Dōngshān-zàiqǐ. — Setelah perusahaannya bangkrut, ia tidak menyerah dan beberapa tahun kemudian bangkit kembali."
+  }
+ ]
+}
