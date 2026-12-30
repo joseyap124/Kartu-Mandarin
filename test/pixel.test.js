@@ -43,7 +43,7 @@ test('peta pixel: jalan tidak keluar dari layar, dan setiap bab di bawah bab seb
   LESSONS.forEach((all, i) => { for (const width of [320, 360, 420, 760]) {
     const { points, height } = pixelWay(all.length, width, i + 1);
     assert.equal(points.length, all.length);
-    assert.ok(points.every(([x, y], k) => x > 40 && x < width - 40 && y < height && (!k || y > points[k - 1][1])), `HSK ${i + 1}, ${width}`);
+    assert.ok(points.every(([x, y], k) => x >= 84 && x <= width - 84 && y < height && (!k || y > points[k - 1][1])), `HSK ${i + 1}, ${width}`);
   } });
 });
 

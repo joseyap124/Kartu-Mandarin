@@ -17,13 +17,22 @@ const dotsOf = (w) => Math.ceil(w / DOT / 2) * 2;
 /** Where the chapters stand on a map `w` dots wide: the foot of each house, in dots from the middle and from the top. The plate of a house is 56 dots wide; a tall house right below one gets more room, so that neither the plate nor the flag "Lanjut di sini" hides the other. */
 const spots = (n, lv, w) => {
   const season = turns(n); let y = TOP;
-  const xs = Array.from({ length: n }, (_, i) => Math.round(Math.sin(i * 1.9 + 0.9 + lv) * Math.min(32, Math.floor(w / 2) - 28)));
+  const xs = Array.from({ length: n }, (_, i) => Math.round(Math.sin(i * 1.9 + 0.9 + lv) * Math.min(32, Math.floor(w / 2) - 29)));
   return xs.map((x, i) => { if (i) y += Math.max(STEP, Math.abs(x - xs[i - 1]) < 52 ? HOUSES[houseAt(lv, i)][0] + PLATE : 0) + (season.includes(i) ? GAP : 0); return { x, y }; });
 };
 /** The same in CSS pixels, on a map `w` pixels wide: { points, height, line } (`line(n)`: the way to the first `n` chapters, as a path). */
 export function pixelWay(n, w, lv = 1) {
   const at = spots(n, lv, dotsOf(w)); const points = at.map((p) => [w / 2 + p.x * DOT, p.y * DOT]);
-  const line = (k = n) => (k > 0 ? `M${points[0].join(' ')}${points.slice(1, k).map(([x, y], i) => { const [a, b] = points[i]; return `C${a} ${b + 34 * DOT} ${x} ${y - 34 * DOT} ${x} ${y}`; }).join('')}` : '');
+  // It goes behind the landmark it comes to: the line leaves out what lies there.
+  const line = (k = n) => points.slice(1, k).map(([x, y], i) => {
+    const [a, b] = points[i]; const top = y - HOUSES[houseAt(lv, i + 1)][0] * DOT; let d = '';
+    for (let t = 0; t <= 1; t += 1 / 32) {
+      const u = 1 - t; const px = u * u * (u + 3 * t) * a + t * t * (t + 3 * u) * x; const py = u * u * u * b + 3 * u * u * t * (b + 34 * DOT) + 3 * u * t * t * (y - 34 * DOT) + t * t * t * y;
+      if (py > top && Math.abs(px - x) < 24 * DOT) break;
+      d += `${d ? 'L' : 'M'}${px.toFixed(1)} ${py.toFixed(1)}`;
+    }
+    return d;
+  }).join('');
   return { points, height: (at[n - 1].y + FOOT) * DOT, line };
 }
 
