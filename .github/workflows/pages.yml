@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.first.outputs.page_url || steps.again.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
@@ -34,9 +34,24 @@ jobs:
         run: npm test
       - run: npm run build
       - uses: actions/configure-pages@v6
+      # A name of its own for each attempt: "Re-run failed jobs" uploads again into the same run, and two of one name are refused.
       - uses: actions/upload-pages-artifact@v5
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: dist
           include-hidden-files: true # .nojekyll
-      - id: deployment
+      # What was just uploaded is not always listed yet ("Found 0 artifact(s)" 0.4 seconds later, at 2.0.20). So wait a
+      # moment, and try once more if that was not enough.
+      - run: sleep 10
+      - id: first
+        continue-on-error: true
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: salah-nama # uji: percobaan pertama sengaja gagal
+      - if: steps.first.outcome == 'failure'
+        run: sleep 30
+      - id: again
+        if: steps.first.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

@@ -657,6 +657,8 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
 - APK hanya dibuat bila isinya berbeda dari rilis terakhir (job `changes`: `web/` tanpa `web/decks/`, `android/`, paket npm,
   konfigurasi Capacitor, `scripts/build.js`), karena setiap rilis meminta semua pengguna memperbarui aplikasi. **Run workflow**
   pada `main` menerbitkan APK tanpa syarat itu.
+- `pages.yml` menunggu 10 detik setelah mengunggah berkas web dan mencoba lagi sekali bila gagal, karena berkas yang baru diunggah kadang belum terdaftar. Bila web tetap gagal, *Re-run failed jobs* boleh dipakai
+  (setiap percobaan punya nama berkas sendiri), atau **Run workflow** pada *Web (GitHub Pages)*.
 - Nomor versi: seri dari `version` di `package.json` (2.0), lalu angka yang naik satu setiap rilis: 2.0.0, 2.0.1, dan seterusnya
   (dihitung job `changes` dari rilis terakhir; jangan dinaikkan dengan tangan). Seri baru, misalnya 2.1, dibuat dengan mengganti
   `version` di `package.json` (dan `package-lock.json`), hanya bila pemilik memintanya. `versionCode` = nomor jalan
