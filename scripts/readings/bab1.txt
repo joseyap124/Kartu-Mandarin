@@ -42,7 +42,7 @@
 == 小月老师 | Guru Xiao Yue | Xiao Yue bermain sekolah-sekolahan. Dia menjadi guru, dan Ani menjadi muridnya.
 小月：安妮_同学，你好！ | Halo, Ani!
 安妮：小月_老师，您好！ | Selamat pagi, Guru Xiao Yue!
-小月：好_学生！ | Murid yang baik!
+小月：好{hǎo}_学生！ | Murid yang baik!
 安妮：小月_老师，谢谢您！ | Terima kasih, Guru Xiao Yue!
 小月：不客气！安妮_同学，再见！ | Sama-sama! Sampai jumpa, Ani!
 ? 2 | Siapa yang menjadi guru dalam permainan ini? | *Xiao Yue | Ani | Guru Wang | Da Wen
@@ -134,7 +134,7 @@
 小月：三百零四！ | Tiga ratus empat!
 安妮：对！这呢？ | Betul! Kalau ini?
 小月：八千九百！ | Delapan ribu sembilan ratus!
-安妮：很好！你是好_学生！ | Bagus! Kamu murid yang hebat!
+安妮：很好！你是好{hǎo}_学生！ | Bagus! Kamu murid yang hebat!
 ? 2 | Berapa umur Xiao Yue? | *Enam tahun | Empat tahun | Delapan tahun | Sembilan tahun
 ? 6 | Angka di kartu kedua adalah … | *8.900 | 8.090 | 9.800 | 890
 
