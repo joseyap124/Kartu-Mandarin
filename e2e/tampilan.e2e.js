@@ -5,43 +5,9 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { URL, KEY, device, landed, seed, state, studied, visit } from './helpers.js';
 import { faint, outside } from './looks.js';
+import { tour } from './tour.js';
 
 const localDay = (t = new Date()) => `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
-/** Opens every screen in turn; `look(name)` is called on each, also halfway through an exercise. */
-async function tour(page, look) {
-  const ids = (await state(page)).decks.map((d) => d.id);
-  const id = ids[1];
-  const go = async (h, ready) => {
-    await visit(page, h);
-    if (ready) await page.waitForSelector(ready);
-    await page.waitForTimeout(120); // data files and the redraw after them
-  };
-  const at = async (h, name, ready) => { await go(h, ready); await look(name); };
-  await at('#', 'beranda', '.tile');
-  await at('#mine', 'set saya', '.tile');
-  await at('#library', 'pustaka', 'details[data-group]');
-  await page.locator('details[data-group] summary').first().click(); await look('pustaka, grup terbuka');
-  await at('#stats', 'statistik', '#bars');
-  await at('#settings', 'pengaturan', '#dl');
-  await page.locator('summary', { hasText: 'Cara lain' }).click(); await look('pengaturan, cadangan teks');
-  await at('#read/1', 'bacaan', '.rcard'); await at('#read/saya', 'bacaan saya', '.rcard'); await at('#readnew', 'tambah bacaan', '#rx');
-  await at('#readp/h1-01', 'bacaan terbuka', '.rtext .w');
-  await page.locator('.rtext .w').nth(2).click(); await look('kotak arti kata');
-  await at('#latihan/3', 'latihan', '.chip'); await at('#tb/3', 'tata bahasa', '#glist a'); await at('#simak/1', 'simak cerita', '#slist a');
-  await at(`#deck/${id}`, 'set', '.terms li'); await at('#deck/sulit', 'sering salah', '.terms li'); await at(`#edit/${id}`, 'ubah set', '.erow');
-  await at(`#flash/${id}`, 'kartu', '.card'); await at(`#flash/${ids[0]}`, 'kartu, set pertama', '.card');
-  await at(`#learn/${id}`, 'belajar', '#stage .opt, #stage #ans');
-  if (await page.locator('#app .opt').count()) { await page.locator('#app .opt').first().click(); await look('belajar, jawaban'); }
-  await at(`#review/${id}`, 'ulasan', '#show'); await page.locator('#show').click(); await look('ulasan, jawaban');
-  await at(`#test/${id}`, 'tes, pengaturan', '#cfg'); await page.locator('#cfg button.primary').click(); await look('tes');
-  await page.locator('#test .btn.primary').click(); await page.locator('#dlg-yes').click(); await page.waitForSelector('.score'); await look('tes, nilai');
-  await at(`#match/${id}`, 'cocokkan', '#stage'); await at(`#listen/${id}`, 'dengar', '#stage'); await at(`#tones/${id}`, 'nada', '#stage'); await at(`#write/${id}`, 'tulis', '#stage');
-  for (const [h, n] of [['#susun/3', 'susun'], ['#dikte/3', 'dikte'], ['#artik/3', 'arti kalimat'], ['#pasnada/3', 'pasangan nada'], ['#sandhi/3', 'perubahan nada'], ['#liang/3', 'penggolong'], ['#tbq/3', 'kuis tata bahasa'], ['#dengarp/h1-01', 'cerita'], ['#ujian/3', 'kuis'], ['#simulasi/3', 'simulasi']]) await at(h, n);
-  await page.locator('#go').click(); await page.waitForSelector('.mocknav'); await look('simulasi, soal');
-  await at('#search', 'cari', '#q'); await page.fill('#q', 'belajar'); await page.waitForSelector('#res .terms li'); await page.waitForTimeout(300); await look('cari, hasil');
-  await at(`#word/${encodeURIComponent('学习')}`, 'kata', '[data-keep]'); await page.locator('[data-keep]').first().click(); await page.waitForSelector('dialog[open]'); await look('menu simpan');
-}
-
 test('contrast: every screen can be read, light and dark', async () => {
   const look = async (colorScheme) => {
     const page = await device(null, { viewport: { width: 360, height: 780 }, colorScheme, reducedMotion: 'reduce', hasTouch: true });

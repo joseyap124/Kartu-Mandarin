@@ -3,6 +3,8 @@
 // figure), .sq (squash and stretch), .tail, .ear, .arm, .face, and every pair of eyes and mouth it has;
 // the mood, data-s on the <svg>, says which of them show and how they move.
 
+import { dots } from './pixel.js';
+
 export const MOODS = ['diam', 'sapa', 'pikir', 'bicara', 'senang', 'salah', 'selesai', 'tidur'];
 
 const INK = '#2a1108';
@@ -28,7 +30,7 @@ let count = 0; // several can be on one page, and the gradient and the mask of e
 export function hong(mood = 'diam', cls = '', { back = '', front = '', arms = true } = {}) {
   const id = `hh${++count}`;
   // data-k is a short sign of life (lib/stage.js): who greets waves as soon as it is on the screen.
-  return `<svg class="hong${cls ? ` ${cls}` : ''}" data-s="${MOODS.includes(mood) ? mood : 'diam'}"${mood === 'sapa' ? ' data-k="hai"' : ''} viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+  return dots(`<svg class="hong${cls ? ` ${cls}` : ''}" data-s="${MOODS.includes(mood) ? mood : 'diam'}"${mood === 'sapa' ? ' data-k="hai"' : ''} viewBox="0 0 200 200" aria-hidden="true" focusable="false">
   <defs><linearGradient id="${id}h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8793a"/><stop offset="1" stop-color="#cc5a22"/></linearGradient><clipPath id="${id}c"><path d="${HEAD}"/></clipPath></defs>
   <ellipse class="shade" cx="100" cy="183" rx="50" ry="6"/>
   <g class="hop"><g class="sq"><g class="body">${back}
@@ -46,7 +48,7 @@ export function hong(mood = 'diam', cls = '', { back = '', front = '', arms = tr
   <g class="face">${EYES}<path d="M93 108Q100 104 107 108Q106 115 100 116Q94 115 93 108Z" fill="${INK}"/>${MOUTHS}</g>
   ${arms ? '<g fill="none" stroke="#4a2212" stroke-width="15" stroke-linecap="round"><path class="arm l" d="M70 146Q60 152 58 164"/><path class="arm r" d="M130 146Q140 152 142 164"/></g>' : ''}
   </g>${front}</g></g>
-  <g class="zz" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M150 40h11l-11 13h11"/><path d="M167 16h14l-14 16h14"/></g></svg>`;
+  <g class="zz" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M150 40h11l-11 13h11"/><path d="M167 16h14l-14 16h14"/></g></svg>`, 'hong', back || front ? `${cls} ${(back + front).replace(/[^\u3400-\u9fff]/g, '')}` : '');
 }
 
 /** Puts a figure in a mood and plays it from the start, also when it was in that mood already. */
@@ -85,6 +87,7 @@ export function glance(svg, x, y) {
   if (!width || top > innerHeight) return;
   const dx = x - left - width / 2; const dy = y - top - height / 2; const far = Math.hypot(dx, dy) || 1;
   const face = svg.querySelector('.face');
+  if (!face) return; // in dots (lib/pixel.js) its eyes stay where they are
   face.style.transform = `translate(${((dx / far) * 6).toFixed(1)}px, ${((dy / far) * 6).toFixed(1)}px)`;
   setTimeout(() => { face.style.transform = ''; }, 700);
 }

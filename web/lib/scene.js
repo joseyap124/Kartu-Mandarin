@@ -5,6 +5,7 @@
 // top of a menu").
 import { hong } from './hong.js';
 import { calm } from './motion.js';
+import { hopDots, pixelOn } from './pixel.js';
 
 /* ---------- playing ---------- */
 
@@ -183,6 +184,7 @@ const SCENES = {
 /** Plays the scene `act` on its figure from the start. While it plays, `data-play` keeps the small signs of life away (lib/stage.js). */
 export function perform(act, svg) {
   if (!svg || calm()) return;
+  if (pixelOn()) { hopDots(svg); return; }
   halt(svg);
   const t = timeline(svg);
   SCENES[act](t, svg);

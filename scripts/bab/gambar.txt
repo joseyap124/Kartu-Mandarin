@@ -1,6 +1,7 @@
 # Gambar untuk Belajar per bab, dibaca scripts/gambar.py.
 # [kata]  hanzi nama-gambar: hanya benda, orang, dan perasaan yang gambarnya langsung dikenali. Kata lain memakai artinya.
-# [bab]   nomor bab, gambarnya di peta | tempat tiap teks (HSK 5–6: tempat ceritanya). Nama tempat: web/lib/places.js.
+# [bab]   nomor bab, gambarnya di peta | tempat tiap teks (HSK 5–6: tiap bagian cerita), menurut isinya. Nama tempat: web/lib/places.js. Sudut lain dari
+#         tempat yang sama dibagi sendiri oleh aplikasi; `~2` menetapkan sudut itu, `~0` sudut yang biasa.
 # Nama gambar dari Fluent Emoji (Microsoft, MIT); bakpao, susu, dan buah digambar sendiri di scripts/gambar.py.
 
 [kata]
@@ -121,97 +122,97 @@
 4-48 robot | museum kamar@malam+telepon rumah kamar@malam
 4-49 performing-arts | kantor rumah toko-buku panggung
 4-50 airplane | kamar@malam jalan kota perpustakaan
-5-01 handshake | restoran
-5-02 house | hutong
-5-03 person-with-veil | pesta
-5-04 ambulance | rumahsakit@malam
-5-05 herb | toko-obat
-5-06 pot-of-food | makan@malam
-5-07 key | kamar
-5-08 potted-plant | rumah
-5-09 candle | kuil
-5-10 graduation-cap | kampus
-5-11 bar-chart | kantor
-5-12 bouquet | taman
-5-13 camera | kota
-5-14 automobile | bandara
-5-15 ring | taman
-5-16 teacher | kelas
-5-17 briefcase | kantor
-5-18 high-speed-train | stasiun
-5-19 hot-beverage | toko-makanan
-5-20 money-bag | toko-makanan
-5-21 mountain | desa
-5-22 speech-balloon | rumah@malam
-5-23 broken-heart | kafe@malam
-5-24 running-shoe | lapangan
-5-25 clapper-board | bioskop
-5-26 television | kantor
-5-27 mobile-phone | rumah
-5-28 globe-showing-asia-australia | taman
-5-29 microphone | kelas
-5-30 telephone-receiver | rumah
-5-31 studio-microphone | panggung
-5-32 houses | hutong
-5-33 seedling | desa
-5-34 water-wave | pantai
-5-35 moon-cake | dapur
-5-36 laptop | kantor
-5-37 magnifying-glass-tilted-left | hutong
-5-38 red-paper-lantern | kuil
-5-39 thinking-face | kampus
-5-40 teacup-without-handle | kafe
-5-41 scroll | kelas
-5-42 bouquet | pesta
-5-43 door | rumah@malam
-5-44 baby-bottle | kafe
-5-45 baby | rumahsakit@malam
-6-01 firecracker | pesta@malam
-6-02 ring | makan
-6-03 face-with-thermometer | rumahsakit@malam
-6-04 adhesive-bandage | jalan
-6-05 hot-face | sungai
-6-06 shallow-pan-of-food | makan@malam
-6-07 old-key | hutong
-6-08 house-with-garden | rumah
-6-09 spiral-calendar | kantor@malam
-6-10 old-woman | taman
-6-11 abacus | desa
-6-12 clipboard | kampus
-6-13 hot-beverage | museum
-6-14 minibus | gunung
-6-15 school | kelas
-6-16 open-book | kelas
-6-17 chart-increasing | kantor
-6-18 handshake | kantor
-6-19 money-with-wings | rumah
-6-20 magnifying-glass-tilted-left | kantor
-6-21 blossom | desa
-6-22 national-park | gunung
-6-23 cyclone | rumah@hujan
-6-24 globe-showing-asia-australia | kampus
-6-25 airplane-arrival | bandara
-6-26 performing-arts | panggung
-6-27 rabbit | panggung@malam
-6-28 television | desa
-6-29 mobile-phone-with-arrow | kantor
-6-30 balance-scale | sidang
-6-31 trophy | kafe
-6-32 palm-tree | pantai
-6-33 megaphone | kantor
-6-34 pencil | rumah
-6-35 envelope | kantor
-6-36 building-construction | desa
-6-37 umbrella | jalan@hujan
-6-38 amphora | gunung
-6-39 hot-beverage | kelas
-6-40 compass | gunung
-6-41 kite | lapangan
-6-42 artist-palette | museum
-6-43 gear | desa
-6-44 shopping-cart | kantor@malam
-6-45 fire-engine | hutong@malam
-6-46 gem-stone | rumah
-6-47 desert-island | kota
-6-48 microphone | panggung
-6-49 classical-building | museum
+5-01 handshake | bandara bandara makan makan kamar@salju
+5-02 house | hutong makan makan rumah
+5-03 person-with-veil | pesta pesta pesta bandara
+5-04 ambulance | rumahsakit kamar@malam rumahsakit@malam rumahsakit
+5-05 herb | kamar@malam toko-obat dapur rumah
+5-06 pot-of-food | dapur makan@malam rumah@malam dapur
+5-07 key | kamar rumah rumah@malam rumah kamar
+5-08 potted-plant | rumah rumah~2 rumah@malam~2 rumah
+5-09 candle | kuil~2 kafe kafe rumah@malam
+5-10 graduation-cap | kampus museum~0 kampus rumah
+5-11 bar-chart | perpustakaan rumah@malam rumah@malam rumah
+5-12 bouquet | rumah taman~1 restoran rumah@hujan
+5-13 camera | kota museum~1 hutong jalan@malam~2
+5-14 automobile | jalan jalan bandara kamar
+5-15 ring | rumah taman~2 pesta pesta
+5-16 teacher | kampus kelas kelas
+5-17 briefcase | kantor rumah@malam pabrik kantor
+5-18 high-speed-train | stasiun kantor kantor kantor
+5-19 hot-beverage | kebun rumah rumah kebun
+5-20 money-bag | rumah makan kios@malam rumah
+5-21 mountain | gunung desa~2 gunung@hujan~1 desa@malam
+5-22 speech-balloon | rumah@malam rumah@malam makan kebun
+5-23 broken-heart | kafe@malam kafe@malam rumah@malam kantor
+5-24 running-shoe | lapangan lapangan gor museum~0
+5-25 clapper-board | kuil panggung hutong taman
+5-26 television | studio rumah rumah@malam kantor
+5-27 mobile-phone | rumah hutong hutong rumah
+5-28 globe-showing-asia-australia | kantor stasiun taman rumah@malam
+5-29 microphone | kelas kelas kelas rumah
+5-30 telephone-receiver | rumah hutong kantor
+5-31 studio-microphone | rumah@malam perpustakaan panggung~2 panggung~2
+5-32 houses | hutong rumah hutong hutong@malam
+5-33 seedling | stasiun kebun kelas desa@malam
+5-34 water-wave | pantai pantai pantai restoran@malam
+5-35 moon-cake | dapur dapur rumah hutong@malam
+5-36 laptop | kampus kantor kantor jalan
+5-37 magnifying-glass-tilted-left | hutong rumah hutong@malam rumahsakit
+5-38 red-paper-lantern | kuil kios toko-baju kamar@malam
+5-39 thinking-face | perpustakaan kafe kantor kantor
+5-40 teacup-without-handle | rumah kafe kafe kafe@malam
+5-41 scroll | rumah@malam kelas kampus
+5-42 bouquet | kota~1 pesta kebun
+5-43 door | rumah@malam kantor kantor
+5-44 baby-bottle | kantor kamar rumahsakit rumah
+5-45 baby | jalan@hujan rumahsakit@malam rumahsakit rumahsakit@malam
+6-01 firecracker | rumah dapur@malam pesta@malam rumah@malam pesta@malam rumah@malam jalan@malam
+6-02 ring | rumah rumah makan makan taman restoran@malam restoran@malam
+6-03 face-with-thermometer | kamar@malam rumahsakit@malam rumahsakit@malam rumah@malam makan kamar@malam
+6-04 adhesive-bandage | jalan jalan jalan rumahsakit rumahsakit rumah
+6-05 hot-face | kamar@malam sungai rumahsakit rumah@malam rumahsakit rumah@malam
+6-06 shallow-pan-of-food | kantor restoran restoran@malam makan@malam makan@malam dapur@malam
+6-07 old-key | hutong hutong hutong rumah rumah
+6-08 house-with-garden | rumah rumah jalan kamar kamar@malam
+6-09 spiral-calendar | kantor jalan@malam rumah kantor@malam rumah@malam kamar@malam
+6-10 old-woman | pesta pesta pabrik pesta pesta
+6-11 abacus | desa kebun pabrik desa desa@malam
+6-12 clipboard | rumah@malam kantor rumah taman~1 kelas
+6-13 hot-beverage | kantor museum~2 kafe taman panggung~2
+6-14 minibus | bandara bus gunung sungai desa
+6-15 school | desa kelas kelas kelas kelas@hujan
+6-16 open-book | kelas kelas kantor rumah kantor
+6-17 chart-increasing | pabrik pabrik kantor kamar@malam kafe
+6-18 handshake | kantor kantor kantor kantor panggung~2 kantor@malam
+6-19 money-with-wings | rumah@malam rumah@malam jalan@malam kantor rumah@malam
+6-20 magnifying-glass-tilted-left | rumah@malam rumah@malam kantor bandara restoran@malam
+6-21 blossom | kota jalan desa gunung desa@malam kebun
+6-22 national-park | gunung gunung~2 gunung@hujan rumah taman
+6-23 cyclone | rumah rumah@hujan rumah rumah taman@malam
+6-24 globe-showing-asia-australia | kamar@malam kelas kampus kantor kantor kampus
+6-25 airplane-arrival | bandara rumah rumah rumah kantor bandara
+6-26 performing-arts | kampus panggung@malam~0 panggung@malam~1 kafe taman@salju
+6-27 rabbit | rumah@malam panggung@malam~0 panggung@malam~1 rumah@malam bioskop
+6-28 television | studio rumah@malam kantor desa@salju kelas
+6-29 mobile-phone-with-arrow | kantor kebun kafe perpustakaan pabrik
+6-30 balance-scale | kantor kantor sidang sidang kuil
+6-31 trophy | panggung~2 makan rumah museum kelas
+6-32 palm-tree | bandara jalan@malam jalan gunung pantai
+6-33 megaphone | kantor kantor kebun rumah@malam rumah
+6-34 pencil | kampus kelas pesta rumah desa
+6-35 envelope | kantor kantor toko-makanan panggung~2
+6-36 building-construction | desa@salju desa rumah@malam kolam kantor
+6-37 umbrella | rumah jalan@hujan kafe kafe@malam
+6-38 amphora | desa desa desa desa kolam
+6-39 hot-beverage | rumah@malam kelas kelas kamar@hujan sungai
+6-40 compass | rumah gunung gunung@hujan kebun kebun
+6-41 kite | rumah rumah taman kafe taman rumah@malam
+6-42 artist-palette | rumah museum~0 museum~0 museum~0 museum~0
+6-43 gear | pabrik pabrik desa rumah rumah@malam
+6-44 shopping-cart | kantor kantor@malam kantor@malam kantor
+6-45 fire-engine | hutong@malam hutong kafe kafe kafe
+6-46 gem-stone | rumah makan@malam rumah rumah kamar
+6-47 desert-island | bandara kota~2 jalan kuil~2 restoran@malam
+6-48 microphone | panggung~2 panggung~2 kafe kamar@malam
+6-49 classical-building | rumahsakit desa museum desa@malam

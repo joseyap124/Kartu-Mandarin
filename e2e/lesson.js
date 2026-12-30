@@ -38,7 +38,7 @@ export const look = (page) => page.evaluate(async () => {
   if (kind === 'gambar') {
     const places = await import('./lib/places.js'); const t = document.createElement('div');
     t.innerHTML = places.picture(places.pictureOf(window.__said.at(-1)));
-    picture = [...stage.querySelectorAll('.opt')].findIndex((o) => o.querySelector('.gb').outerHTML === t.firstElementChild.outerHTML);
+    picture = [...stage.querySelectorAll('.opt')].findIndex((o) => (o.querySelector('.gb').dataset.dots || o.querySelector('.gb').outerHTML) === (t.firstElementChild.dataset.dots || t.firstElementChild.outerHTML));
   }
   return {
     kind, picture, opts: [...stage.querySelectorAll('.opt')].map(plain), said: window.__said?.at(-1), key: stage.dataset.key,

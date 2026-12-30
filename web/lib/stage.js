@@ -239,6 +239,8 @@ function look(records = []) {
   if (talking) mood('bicara'); else if (old && now.part > old.part && route() === 'review') mood('senang', 1200); else mood('pikir', 1300);
 }
 
+/** Draws the figure beside the questions anew: in the other look (lib/pixel.js). */
+export function newMate() { if (mate) mate.innerHTML = hong(); }
 /** Starts watching. `route()` names the screen, `wanted()` says whether Hong Hong is switched on, `praised(run)` what it says (html) to that many right answers in a row. */
 export function watchStage(root, options) {
   app = root; ({ route, wanted, praised } = options);

@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { PLACE_NAMES, isPlace, picture, pictureOf, place, usePictures } from '../web/lib/places.js';
+import { PLACE_NAMES, corner, corners, goRound, isPlace, picture, pictureOf, place, usePictures } from '../web/lib/places.js';
 import { PEOPLE, drawn, person } from '../web/lib/people.js';
 import { heightOf, scenery, SEASONS, seasonAt, wayOf } from '../web/lib/path-map.js';
 
@@ -25,13 +25,29 @@ test('tempat: setiap adegan dapat digambar, siang, malam, hujan, dan salju', () 
   assert.ok(places.length > 40);
   assert.deepEqual(places.filter((x) => !isPlace(x)), []);
   assert.deepEqual(missing(() => {
-    for (const spec of [...places, ...PLACE_NAMES.flatMap((n) => ['', '@malam', '@salju', '@hujan'].map((h) => n + h))]) {
+    for (const spec of [...places, ...PLACE_NAMES.flatMap((n) => ['', '@malam', '@salju', '@hujan'].flatMap((h) => Array.from({ length: corners(n) }, (_, k) => corner(n + h, k))))]) {
       const svg = place(spec);
       assert.match(svg, /^<svg[^]*<\/svg>$/, spec);
       assert.doesNotMatch(svg, /undefined|NaN/, spec);
     }
   }), []);
   assert.ok(!isPlace('istana') && !isPlace('rumah@sore'));
+});
+
+test('tempat: tempat yang datang lagi terlihat dari sudut lain, dan setiap bagian cerita punya tempatnya', () => {
+  assert.deepEqual([corner('rumah@malam', 0), corner('rumah@malam', 1), corner('rumah', corners('rumah'))], ['rumah@malam', 'rumah@malam~1', 'rumah']);
+  for (let lv = 1; lv <= 6; lv++) {
+    const all = read(`lessons-${lv}.json`); const written = all.map((c) => c.tx.map((x) => x.pl));
+    goRound(all);
+    const scenes = all.flatMap((c, i) => c.tx.map((x, k) => [x.pl, written[i][k]]));
+    for (const [spec, was] of scenes) { assert.ok(isPlace(spec), spec); assert.equal(spec.split('~')[0], was.split('~')[0]); if (was.includes('~')) assert.equal(spec, was); }
+    // The same picture never twice running, unless the story itself stays in that corner.
+    const twice = scenes.filter(([spec, was], i) => i && spec === scenes[i - 1][0] && !was.includes('~') && corners(was) > 1);
+    assert.deepEqual(twice, [], `HSK ${lv}`);
+    const seen = new Set(scenes.map(([spec]) => spec)); assert.ok(seen.size >= Math.min(45, scenes.length * 0.5), `HSK ${lv}: ${seen.size} pictures for ${scenes.length} scenes`);
+    // The parts of a long story are not all in one place.
+    if (lv > 4) assert.ok(written.filter((list) => new Set(list.map((x) => x.split(/[@~]/)[0])).size === 1).length <= 1, `HSK ${lv}`);
+  }
 });
 
 test('peta: pemandangan setiap tingkat, dan jalan yang tidak keluar dari layar', () => {

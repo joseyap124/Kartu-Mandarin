@@ -373,10 +373,10 @@ def main():
                 texts = part_texts(parts[0], story, share[c['id']], gs)
             # The picture of the chapter on the map, and the place where each text is set (scripts/bab/gambar.txt).
             icon, places = scenes.get(c['id'], ('', []))
-            if not icon or len(places) != (len(story['tx']) if 'tx' in story else 1): errs.append(f"gambar.txt: perlu satu gambar dan {len(story.get('tx', [1]))} tempat")
+            if not icon or len(places) != len(texts): errs.append(f"gambar.txt: perlu satu gambar dan {len(texts)} tempat")
             if c['id'] in roles: texts[-1]['rp'] = 1  # its dialogue with a role to play comes after the last part
             # 舅舅 is drawn as the farmer of HSK 6; the one of HSK 5 is somebody else (CLAUDE.md, "Kesinambungan cerita bab").
-            for k, (x, who) in enumerate(zip(texts, cast(story, parts[0], people - {'舅舅'} if lv < 6 else people))): x.update(pl=places[min(k, len(places) - 1)] if places else 'rumah', **({'by': who} if who else {}))
+            for k, (x, who) in enumerate(zip(texts, cast(story, parts[0], people - {'舅舅'} if lv < 6 else people))): x.update(pl=places[k] if k < len(places) else 'rumah', **({'by': who} if who else {}))
             print(f"{c['id']} {c['t']} · {story['t']} ({len(share[c['id']])} kata): {' · '.join(g['w'] for g in gs)} ({len(gs) + sum(len(g['x']) for g in gs)} soal)" + (f" · kata per teks {' '.join(str(x['w']) for x in texts)}, hanzi {story['n']}" if 'tx' in story else ''))
             if above: errs.append('DI ATAS LEVEL: ' + ' '.join(f'{w}({l if l < 9 else "-"})' for w, l in above.items()))
             if report['unknown']: errs.append('TIDAK DI KAMUS: ' + ' '.join(sorted(report['unknown'])))

@@ -3,6 +3,7 @@
 // app; the colours are the --p-… of learn.css, by season, a day in the light theme and an evening with lit windows in the
 // dark one. Screen and taps: babView in app.js.
 import { picture } from './places.js';
+import { pixelOn } from './pixel.js';
 
 /* ---------- scenery: box 420 × 900, wider to both sides for a wide window ---------- */
 
@@ -124,4 +125,4 @@ const R = 46; const ROUND = 2 * Math.PI * R;
 /** How far the ring is drawn for `part` (0–1) of a chapter. */
 export const ringOf = (part) => `${(ROUND * part).toFixed(1)} ${ROUND.toFixed(1)}`;
 /** The disc of a chapter: its picture on one of five colours, in a ring that closes as its lessons are finished. */
-export const disc = (ch, part) => `<span class="disc w${((ch.n - 1) % 5) + 1}">${picture(ch.i)}<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="${R}"/><circle class="fill" cx="50" cy="50" r="${R}" stroke-dasharray="${ringOf(part)}" transform="rotate(-90 50 50)"/></svg></span>`;
+export const disc = (ch, part) => (pixelOn() ? `<span class="disc w${((ch.n - 1) % 5) + 1}">${picture(ch.i)}<i class="pbar"><b style="width:${Math.round(part * 100)}%"></b></i></span>` : `<span class="disc w${((ch.n - 1) % 5) + 1}">${picture(ch.i)}<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="${R}"/><circle class="fill" cx="50" cy="50" r="${R}" stroke-dasharray="${ringOf(part)}" transform="rotate(-90 50 50)"/></svg></span>`);

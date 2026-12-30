@@ -29,8 +29,11 @@ import { countVisit, GOATCOUNTER } from './lib/stats.js';
 import { addDays, dayOf as localDay, daysFrom, mondayOf, streakOn } from './lib/days.js';
 import { buildLevelMix, afterLevel, levelStep, shortMeaning, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
 import { CHAPTERS, PASS as LESSON_PASS, byEar, carryOver, currentChapter, examplesOf, familiar, flowOf, goalsOf, hearable, hearing, inParts, linesOf, meantBy, nextPart, nextStep, noteStep, noted, partsOf, passedIn, starsIn, patternsOf, piecesOf, roleOf, rolePlan, sentencePlan as sentenceStep, stagesLeft, stagesOf, starsFor, starsOf, stepAt, stepsDone, storyOrder, storyPart, testPlan, textCards, wordChoices, wordPlan } from './lib/lesson.js';
-import { disc, heightOf, lineOf, ringOf, scenery, SEASONS, seasonAt, wayOf } from './lib/path-map.js';
-import { picture, pictureOf, usePictures } from './lib/places.js';
+import { disc, lineOf, ringOf, scenery, SEASONS, seasonAt, wayOf } from './lib/path-map.js';
+import { pixelOn, watchDots } from './lib/pixel.js';
+import { pixelIcon } from './lib/pixel-icons.js';
+import { houseHigh, layLand, pixelWay } from './lib/pixel-map.js';
+import { corner, goRound, picture, pictureOf, place as room, usePictures } from './lib/places.js';
 import { person } from './lib/people.js';
 import { screens, vista } from './lib/play.js';
 import { writing } from './lib/writing.js';
@@ -42,7 +45,7 @@ import { figure, perform, release } from './lib/scene.js';
 import { arrive, MENUS, MOVING, playIcon } from './lib/arrive.js';
 import { opening, opens, shut } from './lib/opening.js';
 import { watchSound } from './lib/follow.js';
-import { watchStage } from './lib/stage.js';
+import { newMate, watchStage } from './lib/stage.js';
 
 const KEY = 'kartu-mandarin.v1';
 // Set files are read from GitHub first, so a pushed set reaches the app without a new APK.
@@ -56,7 +59,7 @@ const app = document.getElementById('app');
 
 /* ---------- state ---------- */
 
-const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8, autoSay: false, listenMode: 'mc', writeOutline: false, toneColor: true, goal: 20, script: 'simp', stats: true, maskot: true };
+const DEFAULT_SET = { strict: true, front: 'h', showPy: true, newLimit: 15, theme: 'auto', rate: 0.8, autoSay: false, listenMode: 'mc', writeOutline: false, toneColor: true, goal: 20, script: 'simp', stats: true, maskot: true, look: 'biasa' };
 let S = load();
 // Google access token { token, exp }. In the browser it is also kept in localStorage until it
 // expires (about an hour), so reopening the site within that hour syncs without a tap. It can
@@ -240,7 +243,7 @@ const ICONS = {
   swap: '<path class="i1" d="M7 4L3 8l4 4M3 8h14"/><path class="i2" d="M17 20l4-4-4-4M21 16H7"/>',
   shuffle: '<path d="M3 7h3c5 0 7 10 12 10h3M3 17h3c2 0 3.2-1.6 4.4-3.6M14 7.6C15 7.2 16.4 7 18 7h3"/><path d="M18 4l3 3-3 3M18 14l3 3-3 3"/>',
 };
-const icon = (n, fill = false) => `<svg${MOVING.includes(n) ? ` data-icon="${n}"` : ''} viewBox="0 0 24 24" fill="${fill ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>`;
+const icon = (n, fill = false) => (pixelOn() ? pixelIcon(n, fill) : `<svg${MOVING.includes(n) ? ` data-icon="${n}"` : ''} viewBox="0 0 24 24" fill="${fill ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>`);
 
 // Inside a study mode the way out is a close button (✕), as in Quizlet; route() sets this.
 let studyNow = false;
@@ -249,9 +252,12 @@ const wideness = (s) => [...String(s)].reduce((n, c) => n + (c > '\u2e80' ? 2 : 
 const headHtml = (title, kicker = '') => `${kicker ? `<small>${esc(kicker)}</small>` : ''}<span${wideness(title) > 20 ? ' class="long"' : ''}>${esc(title)}</span>`;
 // The top of a menu is a stage where Hong Hong does something (lib/scene.js), each in its own colour. White is read well on all of them (5.8:1 and more).
 const PODIUM = { kartu: '#0f6a58', buat: '#4d4691', baca: '#1f5699', angkat: '#79305f' };
+// In the pixel look (lib/pixel.js) it is a place instead.
+const ROOMS = { kartu: 'kamar', buat: 'kelas', baca: 'perpustakaan', angkat: 'gor' };
+const behind = (spec) => (pixelOn() ? room(spec) : '');
 function top(title, { back = '#', actions = '', extra = '', kicker = '', act = '' } = {}) {
   const podium = act && mascotOn(); // without Hong Hong the header is like that of any other screen
-  return `<header class="top${podium ? ' podium' : ''}"${podium ? ` data-act="${act}" style="--podium:${PODIUM[act]}"` : ''}><div class="bar">
+  return `<header class="top${podium ? ' podium' : ''}"${podium ? ` data-act="${act}" style="--podium:${PODIUM[act]}"` : ''}>${podium ? behind(ROOMS[act]) : ''}<div class="bar">
     ${back ? (studyNow ? `<a class="icon" href="${back}" aria-label="Tutup">${icon('x')}</a>` : `<a class="icon" href="${back}" aria-label="Kembali">${icon('back')}</a>`) : ''}
     <h1>${headHtml(title, kicker)}</h1>${podium ? `<span class="actor" aria-hidden="true">${figure(act, zh)}</span>` : ''}${actions}</div>${extra}</header>`;
 }
@@ -834,7 +840,7 @@ function dayCard() {
   const n = S.log?.[localDay()]?.[0] || 0;
   const full = n > 0 && n >= goal; // without a goal any answer will do
   const C = 2 * Math.PI * 11;
-  const ring = `<svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="11"/>${n ? `<circle class="fill" cx="13" cy="13" r="11" stroke-dasharray="${((n / goal) * C).toFixed(1)} ${C.toFixed(1)}"/>` : ''}</svg>`;
+  const ring = pixelOn() ? `<u style="height:${Math.min(100, Math.round((n / (goal || 1)) * 100))}%"></u>` : `<svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="11"/>${n ? `<circle class="fill" cx="13" cy="13" r="11" stroke-dasharray="${((n / goal) * C).toFixed(1)} ${C.toFixed(1)}"/>` : ''}</svg>`;
   const week = daysFrom(mondayOf(localDay()), 7, S.streak, allLogs(S)).map((d) => (d.now ? { ...d, learned: full } : d));
   return `<a class="daycard" href="#stats"><p><b data-n="hari">${streakNow()}</b> hari beruntun</p><div>${daysHtml(week, ring)}${goal
     ? `<small class="goal">${full ? 'Target harian tercapai' : `Target harian: ${n} dari ${goal}`}</small>` : ''}</div></a>`;
@@ -1024,7 +1030,8 @@ function homeView() {
   if (sets.size < 3) S.decks.map((d) => [d, reviewQueue(d.cards, { newLimit: 0 }).length]).filter(([, n]) => n).sort((x, y) => y[1] - x[1]).forEach(([d]) => sets.add(d));
   S.decks.forEach((d) => sets.add(d));
   const fact = (href, key, n, label, more = '') => `<a class="fact ${key}" href="${href}"><span><b data-n="${key}">${n}</b>${more}<small>${label}</small></span>${icon('right')}</a>`;
-  app.innerHTML = `<header class="top home"><h1 class="vh">Beranda</h1>
+  const hour = new Date().getHours();
+  app.innerHTML = `<header class="top home">${behind(hour < 5 || hour > 17 ? 'taman@malam' : 'taman')}<h1 class="vh">Beranda</h1>
     <div class="bar">${helloHtml()}<a class="icon" href="#stats" aria-label="Statistik">${icon('chart')}</a><a class="icon" href="#settings" aria-label="Pengaturan">${icon('gear')}</a></div>
     <a class="searchbar" href="#search">${icon('search')}<span>Cari hanzi, pinyin, atau arti</span></a></header>
   <div class="page">
@@ -4506,7 +4513,7 @@ const PATH_TOP = 6; // the levels that have chapters: HSK 1 to this one
 const LESSONS = {}; // level → its chapters, once they were loaded
 async function loadLessons(lv) {
   const [all] = await Promise.all([LESSONS[lv] || loadOnce(`lessons-${lv}.json`), loadPictures()]);
-  if (all && !LESSONS[lv]) { LESSONS[lv] = all; if (carryOver(all, pathLog())) saveQuiet(); }
+  if (all && !LESSONS[lv]) { LESSONS[lv] = goRound(all); if (carryOver(all, pathLog())) saveQuiet(); }
   return all || [];
 }
 /** The pictures of words and chapters. Without them (no connection) everything works, with the hanzi alone. */
@@ -4624,7 +4631,7 @@ function babView(_, raw = '') {
   };
   if (LESSONS[lv]) { draw(LESSONS[lv]); return undefined; }
   const [first, n] = CHAPTERS[lv]; const all = Array.from({ length: n }, (_, i) => ({ id: `hsk${lv}-${String(first + i).padStart(2, '0')}` }));
-  app.innerHTML = `<div class="map">${sceneryAt(lv, n, mapStart(all.indexOf(all.find((c) => c.id === raw) || all.find((c) => c.id === learnt) || currentChapter(all, pathLog())), one))}${mapTop(lv)}<p class="muted wait">Memuat bab…</p></div>`;
+  app.innerHTML = `<div class="map">${sceneryAt(lv, n, mapStart(wayFor(lv, n), all.indexOf(all.find((c) => c.id === raw) || all.find((c) => c.id === learnt) || currentChapter(all, pathLog())), one))}${mapTop(lv)}<p class="muted wait">Memuat bab…</p></div>`;
   $('#levels').addEventListener('click', () => levelSheet(lv));
   return loadLessons(lv).then((all) => {
     if (location.hash !== here) return;
@@ -4633,15 +4640,18 @@ function babView(_, raw = '') {
 }
 const wideMap = () => innerWidth > innerHeight * 0.75;
 const mapWidth = () => Math.min(innerWidth, 480);
+/** Where the `n` chapters of level `lv` stand on it: { points, height }. In the pixel look they are houses along another way (lib/pixel-map.js). */
+const wayFor = (lv, n) => (pixelOn() ? pixelWay(n, mapWidth(), lv) : wayOf(n, mapWidth()));
 /** Where the map stands when it opens: where it was left, or at chapter `i` (0 …; above its sheet with `open`). */
-const mapStart = (i, open) => (scrollAt.has(entry) ? scrollAt.get(entry) : Math.max(0, heightOf(Math.max(0, i)) - innerHeight * (open ? 0.2 : 0.42)));
+const mapStart = ({ points }, i, open) => (scrollAt.has(entry) ? scrollAt.get(entry) : Math.max(0, points[Math.max(0, i)][1] - (pixelOn() ? 56 : 0) - innerHeight * (open ? 0.2 : 0.42)));
 const seasonNow = (n, top) => seasonAt(top + innerHeight / 2, n);
 /** The season (0 …) that shows most there, and the scenery of level `lv` with `n` chapters for a map scrolled to `top`. */
 const seasonOf = ([k, part]) => (part > 0.5 ? k + 1 : k);
-const sceneryAt = (lv, n, top) => scenery(lv, wideMap(), seasonOf(seasonNow(n, top)));
+const sceneryAt = (lv, n, top) => (pixelOn() ? '' : scenery(lv, wideMap(), seasonOf(seasonNow(n, top))));
 /** The season changes along the way: the scenery of the next one comes over the one before (each is a layer of its own). */
 function turnSeason() {
   const map = $('.map[data-lv]'); if (!map) return;
+  if (pixelOn()) { seeLand(window.scrollY - 240, window.scrollY + innerHeight + 240); return; } // the seasons lie one after the other there
   const lv = Number(map.dataset.lv); const [k, part] = seasonNow(LESSONS[lv].length, window.scrollY);
   SEASONS.forEach((name, i) => {
     const seen = i === k ? part < 1 : i === k + 1 && part > 0;
@@ -4662,35 +4672,40 @@ addEventListener('scroll', () => { if (routeName === 'bab') turnSeason(); }, { p
 const mapTop = (lv) => `<h1 class="vh">Belajar HSK ${lv}</h1><div class="mtop"><button type="button" class="pill" id="levels" aria-haspopup="dialog" aria-label="HSK ${lv}, pilih tingkat">HSK ${lv} ${icon('down')}</button>
     ${streakNow() ? `<a class="pill fire" href="#stats" aria-label="${streakNow()} hari beruntun">${icon('flame')} ${streakNow()}</a>` : ''}</div>`;
 
+let seeLand = () => {}; // pixel look: draws what lies between two heights of the map
 let mapWas = {}; // how much of each chapter was finished when the map was last on the screen
 let learnt = ''; // the chapter of the lesson that was left last: the map shows it
 /** The map: the chapters of a level along a way, over the scenery of that level, and the lesson to go on with. */
 function mapView(all, lv, open) {
   const now = currentChapter(all, pathLog());
-  const { points, height } = wayOf(all.length, mapWidth());
+  const pixel = pixelOn(); const way = wayFor(lv, all.length); const { points, height } = way;
   const parts = all.map((ch) => chapterPart(ch));
   const gone = now ? all.indexOf(now) + 1 : all.length;
   const stop = (ch, i) => {
     const [x, y] = points[i]; const steps = lessonSteps(ch); const passed = lessonPassed(ch);
-    return `<li style="left:${x}px;top:${y}px"><a class="stop${passed ? ' passed' : ''}${ch === now ? ' now' : ''}" href="#bab/${ch.id}" data-ch="${ch.id}"${ch === now ? ' aria-current="step"' : ''} aria-haspopup="dialog">
-      ${ch === now ? flag(!Object.keys(pathLog()).some((id) => levelIn(id) && touched({ id }))) : ''}${disc(ch, parts[i])}<span class="plate"><small>Bab ${ch.n}</small><span class="vh">: </span>${esc(ch.t)}<span class="vh">, ${passed ? 'selesai' : `${steps.filter(Boolean).length} dari ${steps.length} pelajaran selesai`}</span></span>${passed ? `<span class="seal2" aria-hidden="true">${icon('check')}</span>` : ''}</a></li>`;
+    return `<li style="left:${x}px;top:${y}px"><a class="stop${passed ? ' passed' : ''}${ch === now ? ' now' : ''}"${pixel ? ` style="--h:${houseHigh(lv, i)}px"` : ''} href="#bab/${ch.id}" data-ch="${ch.id}"${ch === now ? ' aria-current="step"' : ''} aria-haspopup="dialog">
+      ${ch === now ? flag(!Object.keys(pathLog()).some((id) => levelIn(id) && touched({ id }))) : ''}${pixel ? '' : disc(ch, parts[i])}<span class="plate"><small>Bab ${ch.n}</small><span class="vh">: </span>${esc(ch.t)}<span class="vh">, ${passed ? 'selesai' : `${steps.filter(Boolean).length} dari ${steps.length} pelajaran selesai`}</span>${pixel && parts[i] && !passed ? `<i class="pbar"><b style="width:${Math.round(parts[i] * 100)}%"></b></i>` : ''}</span>${passed ? `<span class="seal2" aria-hidden="true">${icon('check')}</span>` : ''}</a></li>`;
   };
   const at = points[now ? all.indexOf(now) : 0];
   const next = now && nextStep(now, lessonSteps(now));
   // A first look at the map shows the chapter to go on with, or the one just learned; coming back restores where it was scrolled.
   const look = open || all.find((c) => c.id === learnt) || now;
-  const top = mapStart(all.indexOf(look), open);
-  app.innerHTML = `<div class="map" data-lv="${lv}">${sceneryAt(lv, all.length, top)}${mapTop(lv)}
-    <div class="way" style="width:${mapWidth()}px;height:${height}px"><svg width="${mapWidth()}" height="${height}" aria-hidden="true"><path class="edge" d="${lineOf(points)}"/><path d="${lineOf(points)}"/><path class="gone" d="${lineOf(points, gone)}"/></svg>
+  const top = mapStart(way, all.indexOf(look), open);
+  const lines = pixel ? `<path class="gone" d="${way.line(gone)}"/>` : `<path class="edge" d="${lineOf(points)}"/><path d="${lineOf(points)}"/><path class="gone" d="${lineOf(points, gone)}"/>`;
+  app.innerHTML = `<div class="map" data-lv="${lv}">${pixel ? '<div class="land" aria-hidden="true"></div>' : sceneryAt(lv, all.length, top)}${mapTop(lv)}
+    <div class="way" style="width:${mapWidth()}px;height:${height}px"><svg width="${mapWidth()}" height="${height}" aria-hidden="true">${lines}</svg>
       <ol>${all.map(stop).join('')}</ol>${now && mascotOn() ? `<div class="mate${at[0] > mapWidth() * 0.55 ? ' left' : ''}" style="left:${at[0]}px;top:${at[1]}px" aria-hidden="true">${hong('sapa')}</div>` : ''}</div>
     ${now ? `<div class="goon ${SEASONS[seasonOf(seasonNow(all.length, top))]}"><a href="#langkah/${now.id}-${next}">${disc(now, chapterPart(now))}<span class="what"><small>${['Bab ' + now.n, phaseNow(now, next)[0]].filter(Boolean).join(' · ')}</small><b>${esc(phaseNow(now, next)[1])}</b></span><span class="begin">${icon('play')}</span></a></div>` : ''}</div>`;
+  if (pixel) { landWide = innerWidth; seeLand = layLand($('.land'), { lv, n: all.length, wide: innerWidth, night: darkNow() }); }
   $('#levels').addEventListener('click', () => levelSheet(lv));
   // A lesson finished since the map was last seen: its ring closes further, and a chapter that is passed gets its seal.
   all.forEach((ch, i) => {
     const was = mapWas[ch.id];
     if (was !== undefined && was < parts[i]) {
       const li = $(`[data-ch="${ch.id}"]`);
-      move(li.querySelector('.fill'), [{ strokeDasharray: ringOf(was) }, { strokeDasharray: ringOf(parts[i]) }], 700, { delay: 250, fill: 'backwards' });
+      const ring = li.querySelector('.fill'); const bar = li.querySelector('.pbar b');
+      if (ring) move(ring, [{ strokeDasharray: ringOf(was) }, { strokeDasharray: ringOf(parts[i]) }], 700, { delay: 250, fill: 'backwards' });
+      if (bar) move(bar, [{ transform: `scaleX(${was / parts[i]})` }, { transform: 'none' }], 700, { delay: 250, fill: 'backwards', easing: 'steps(8)' });
       if (lessonPassed(ch)) unfold(li.querySelector('.seal2'), 800);
     }
     mapWas[ch.id] = parts[i];
@@ -4699,6 +4714,7 @@ function mapView(all, lv, open) {
   warmSoon(now);
   if (look && !scrollAt.has(entry)) window.scrollTo(0, top);
   turnSeason();
+  if (pixel) return;
   // The other seasons are drawn while nothing moves, so that they are there when the way comes to them.
   const map = $('.map'); const ahead = () => { const i = map.isConnected ? SEASONS.findIndex((_, k) => !map.querySelector(`[data-season="${k}"]`)) : -1; if (i < 0) return; if (!document.documentElement.dataset.way) addSeason(map, lv, i).hidden = true; later(ahead); };
   const later = (f) => setTimeout(() => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 2000 }) : f()), 300);
@@ -4706,8 +4722,9 @@ function mapView(all, lv, open) {
 }
 addEventListener('resize', () => {
   const lv = Number($('.map')?.dataset.lv);
-  if (lv && routeName === 'bab' && LESSONS[lv] && $('.way').style.width !== `${mapWidth()}px`) redraw();
+  if (lv && routeName === 'bab' && LESSONS[lv] && ($('.way').style.width !== `${mapWidth()}px` || (pixelOn() && landWide !== innerWidth))) redraw();
 });
+let landWide = 0; // the width of the window the land of the pixel look was laid for
 
 /**
  * On the map the address only says whose sheet is open: going from one to the other leaves the map as it is. True when
@@ -4790,7 +4807,7 @@ function chapterSheet(ch, still = false) {
   };
   const chip = ([mode, ic, label]) => `<a class="chip" href="#${mode}/bab-${ch.id}">${icon(ic)} ${label}</a>`;
   const go = now ? `<div class="sgo"><a class="btn primary wide" href="#langkah/${ch.id}-${now}">${touched(ch) ? 'Lanjut' : 'Mulai'}: ${esc(phaseLabel(ch, now))}</a></div>` : '';
-  openSheet(`<div class="shead">${disc(ch, chapterPart(ch, steps))}<div><small>HSK ${ch.lv} · Bab ${ch.n}</small><h2 id="sheet-t">${esc(ch.t)}</h2><p><span class="hz" lang="zh-CN">${esc(zh(ch.rt))}</span> · ${ch.w} kata</p></div>${shutBtn()}</div>
+  openSheet(`${pixelOn() ? `<div class="sroom">${room(ch.tx[0].pl)}</div>` : ''}<div class="shead">${disc(ch, chapterPart(ch, steps))}<div><small>HSK ${ch.lv} · Bab ${ch.n}</small><h2 id="sheet-t">${esc(ch.t)}</h2><p><span class="hz" lang="zh-CN">${esc(zh(ch.rt))}</span> · ${ch.w} kata</p></div>${shutBtn()}</div>
     <p class="can">Setelah bab ini, Anda bisa ${esc(ch.can)}.</p>
     <ol class="lsteps">${flowOf(ch).map(row).join('')}</ol>
     ${lessonReady(ch) && lessonCards(ch).length ? `<h3>Latihan lain</h3><div class="tools more">${[['flash', 'cards', 'Kartu'], ['listen', 'ear', 'Dengar'], ['tones', 'tone', 'Nada'], ['write', 'pen', 'Tulis'], ['match', 'match', 'Cocokkan'], ['review', 'review', 'Ulasan']].map(chip).join('')}</div>` : ''}${go}`, { ch: ch.id, still });
@@ -5078,7 +5095,7 @@ const STAGE = {
     const { lines } = storyPart(ch, x.story, x.lines, k);
     const end = ch.c.slice(0, k + 1).reduce((a, b) => a + b, 0);
     const role = own ? roleOf(own) : ch.tx[k].d ? rolePlan(lines, end > 9 ? x.lines.slice(0, end) : x.lines) : { turns: [] };
-    playStep(x, role.turns.length ? [{ t: 'peran', part: role.part || lines, role, spec: own ? own.pl : ch.tx[k].pl, n: role.turns.length }] : [], { bar: [...bar, 0, 1], done: (results) => {
+    playStep(x, role.turns.length ? [{ t: 'peran', part: role.part || lines, role, spec: own ? corner(own.pl, ch.n) : ch.tx[k].pl, n: role.turns.length }] : [], { bar: [...bar, 0, 1], done: (results) => {
       noteStep(pathLog(), ch.id, { [noted('p', k)]: 1 }); save(); done(results);
     } });
   },
@@ -5655,7 +5672,7 @@ function statsView() {
   // The chapters of Belajar: how many of each level are passed, and the stars earned there.
   const path = pathLog();
   const ways = Object.entries(CHAPTERS).map(([lv, [, n]]) => ({ lv, n, done: passedIn(lv, path), stars: starsIn(lv, path) }));
-  const way = ({ lv, n, done, stars }) => `<a class="wayring" href="#bab/${lv}" aria-label="HSK ${lv}: ${done} dari ${n} bab lulus, ${stars} bintang"><span class="wr"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" pathLength="100"/>${done ? `<circle class="got" cx="32" cy="32" r="27" pathLength="100" stroke-dasharray="${(done / n) * 100} 100"/>` : ''}</svg><b><i>HSK</i>${lv}</b></span>
+  const way = ({ lv, n, done, stars }) => `<a class="wayring" href="#bab/${lv}" aria-label="HSK ${lv}: ${done} dari ${n} bab lulus, ${stars} bintang">${pixelOn() ? `<b>HSK ${lv}</b><i class="pbar"><b style="width:${Math.round((done / n) * 100)}%"></b></i>` : `<span class="wr"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" pathLength="100"/>${done ? `<circle class="got" cx="32" cy="32" r="27" pathLength="100" stroke-dasharray="${(done / n) * 100} 100"/>` : ''}</svg><b><i>HSK</i>${lv}</b></span>`}
       <span>${done} dari ${n}</span><small class="${stars ? 'some' : ''}">${icon('star')}${stars}</small></a>`;
   const begun = ways.some((w) => w.done || w.stars);
   const meter = (label, m, n, added) => `<div class="meter"><div class="mh"><b>${label}</b><span>${m} dari ${n} dikuasai</span></div>
@@ -6088,6 +6105,7 @@ function settingsView() {
       <div class="set-row"><span class="txt"><b>Uji suara</b><small class="hz">你好 · nǐ hǎo</small></span><button type="button" class="btn" id="test-voice">${icon('sound')} Putar</button></div>`)}
     ${group('Tampilan', `
       ${seg('theme', s.theme || 'auto', 'Tema', [['auto', 'Ikuti sistem'], ['light', 'Terang'], ['dark', 'Gelap']])}
+      ${seg('look', s.look === 'pixel' ? 'pixel' : 'biasa', 'Gaya', [['biasa', 'Biasa'], ['pixel', 'RPG pixel']])}
       ${tog('maskot', s.maskot !== false, 'Maskot Hong Hong', 'Panda merah yang menemani belajar.')}
       ${tog('toneColor', s.toneColor, 'Warna nada', 'Warnai hanzi dan pinyin menurut nada.')}
       <div class="set-row tone-sample keep-tone" aria-label="Contoh warna nada 1 sampai netral"><span class="t1">mā</span><span class="t2">má</span><span class="t3">mǎ</span><span class="t4">mà</span><span class="t5">ma</span></div>
@@ -6104,7 +6122,7 @@ function settingsView() {
     ${group('Tentang', `<div class="set-row"><img src="icons/icon-192.png" width="48" height="48" alt=""><span class="txt"><b>Xiaoka <span class="hz" lang="zh-CN">小卡</span></b><small>${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${esc(S.streak.best || 0)} hari</small></span></div>
       ${!NATIVE && GOATCOUNTER ? tog('stats', s.stats !== false, 'Hitung kunjungan (anonim)', 'Satu hitungan setiap web dibuka, lewat GoatCounter: tanpa cookie, tanpa akun, tanpa isi kartu atau kata yang dicari. Hanya jumlah, situs asal, negara, dan jenis perangkat.') : ''}
       <a class="set-row" href="https://github.com/joseyap124/Kartu-Mandarin" target="_blank" rel="noopener"><span class="txt"><b>Kode sumber</b><small>github.com/joseyap124/Kartu-Mandarin</small></span>${icon('right')}</a>
-      <details class="set-row"><summary>Sumber gambar, suara, dan data</summary><p class="help">Gambar kata: Fluent Emoji (Microsoft, MIT). Rekaman kata: Yue Tan (Shtooka), dan suku kata: Chen Wang, dari audio-cmn (CC BY-SA). Goresan hanzi: Make Me A Hanzi (Arphic Public License) dan Hanzi Writer (MIT). Kamus: CC-CIDICT dan CC-CEDICT (CC BY-SA 4.0). Huruf: Noto Sans dan Noto Sans SC (OFL). Lisensi lengkapnya ada di kode sumber.</p></details>
+      <details class="set-row"><summary>Sumber gambar, suara, dan data</summary><p class="help">Gambar kata: Fluent Emoji (Microsoft, MIT). Rekaman kata: Yue Tan (Shtooka), dan suku kata: Chen Wang, dari audio-cmn (CC BY-SA). Goresan hanzi: Make Me A Hanzi (Arphic Public License) dan Hanzi Writer (MIT). Kamus: CC-CIDICT dan CC-CEDICT (CC BY-SA 4.0). Huruf: Noto Sans, Noto Sans SC, dan Jersey 10 (OFL). Lisensi lengkapnya ada di kode sumber.</p></details>
       <div class="set-row"><span class="txt"><b>Versi</b><small id="ver">${verText()}</small><small id="upd-state" aria-live="polite" hidden></small></span><span id="upd-act"></span></div>`)}
   </div>`;
   if (NATIVE) Plugins.App?.getInfo?.().then((i) => { const el = $('#ver'); if (el && i?.version) { appVersion = i.version; el.textContent = verText(i.version); drawUpdRow(); } }).catch(() => {});
@@ -6141,6 +6159,8 @@ function settingsView() {
   bind('goal', (el) => { s.goal = Math.max(0, Math.min(500, Math.round(Number(el.value) || 0))); el.value = s.goal; });
   bind('rate', (el) => { s.rate = Number(el.value); });
   bind('theme', (el) => { s.theme = el.value; applyTheme(); });
+  // The other look: everything on the screen is drawn anew, and the choice keeps the keyboard.
+  $('#look').addEventListener('change', (e) => { s.look = e.target.value; save(); applyTheme(); redraw(); newMate(); $('#look input:checked')?.focus({ preventScroll: true }); });
   bind('script', (el) => { s.script = el.value; applyScript(); if (tradOn()) loadTrad(); });
   $('#test-voice').addEventListener('click', () => say('你好', 'nǐ hǎo'));
   drawVoices();
@@ -6193,20 +6213,25 @@ function settingsView() {
   $('#restore').addEventListener('click', () => restore($('#paste').value));
 }
 
+const darkNow = () => S.set.theme === 'dark' || (S.set.theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+let darkWas = null;
 function applyTheme() {
   const t = S.set.theme;
   if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme;
+  if (S.set.look === 'pixel') { document.documentElement.dataset.look = 'pixel'; watchDots(); } else delete document.documentElement.dataset.look;
   document.documentElement.classList.toggle('no-tone', S.set.toneColor === false);
   paintBars();
+  if (pixelOn() && routeName === 'bab' && darkWas !== darkNow()) redraw(); // the land of the map lies in the evening then
+  darkWas = darkNow();
   // Android: the colour behind the page, which is seen while the app opens.
   if (NATIVE) Plugins.KartuScreen?.theme?.({ theme: t || 'auto' }).catch?.(() => {});
 }
 let barsWere = '';
 /** The colour behind the status icons: that of the stage at the top of a menu, else that of the page. Android: with icons that are seen on it. */
 function paintBars() {
-  const t = S.set.theme; const podium = $('.top.podium');
-  const dark = t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
-  document.querySelector('meta[name=theme-color]').content = podium ? podium.style.getPropertyValue('--podium') : dark ? '#100c0b' : '#f7f5f3';
+  // In the pixel look a dark strip lies there on every screen.
+  const pixel = pixelOn(); const podium = pixel || $('.top.podium'); const dark = darkNow();
+  document.querySelector('meta[name=theme-color]').content = pixel ? (dark ? '#0e070b' : '#2a1a24') : podium ? podium.style.getPropertyValue('--podium') : dark ? '#100c0b' : '#f7f5f3';
   const style = dark ? 'DARK' : 'LIGHT'; const want = `${style}${podium && !dark ? ' podium' : ''}`; // DARK: light icons
   if (!NATIVE || want === barsWere) return;
   barsWere = want;

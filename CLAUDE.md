@@ -199,7 +199,8 @@ satu-satunya langkah berikutnya di peta, di lembar bab, dan di tombolnya; jangan
   jawaban salah yang bahasanya benar tetapi jelas tidak menjawab (`roleOf()`). Percakapannya tidak boleh bertentangan dengan cerita, memakai paling sedikit 3 kata bab itu, dan hanya memakai kata sampai bab itu.
   Jawaban yang benar menjadi satu-satunya yang terpanjang, atau terpendek, di paling banyak 40% giliran tiap tingkat (`peran.py`). Setiap pembicara punya gambar di `web/lib/people.js`. Bab atau bagian yang sudah selesai di versi lama tetap selesai tanpa main peran dan tanpa pelajaran Hanzi.
 - Isi HSK 5 dan 6 (susunan, pola, Hanzi, main peran) disusun sendiri dari silabus dan kata HSK 3.0, karena buku pelajarannya belum terbit (permintaan pemilik). Bila bukunya terbit, tanyakan dulu sebelum menyesuaikan.
-- `gambar.txt` → `web/pictures.json` (`scripts/gambar.py <icons.json>`): gambar kata, gambar bab di peta, dan tempat setiap teks. Sebuah kata mendapat gambar hanya bila gambarnya langsung
+- `gambar.txt` → `web/pictures.json` (`scripts/gambar.py <icons.json>`): gambar kata, gambar bab di peta, dan tempat setiap teks.
+  Di HSK 5–6 setiap bagian cerita punya tempatnya sendiri, menurut apa yang terjadi di bagian itu (`bab.py` memeriksa jumlahnya): baca ceritanya dulu, jangan menebak dari judul. Sebuah kata mendapat gambar hanya bila gambarnya langsung
   dikenali; kata seperti 些 atau 觉得 memakai artinya. Gambarnya Fluent Emoji (MIT, `web/img/LICENSE-fluent-emoji.txt`), tempat dan tokohnya digambar sendiri.
 - `share_words()` di `bab.py` membagi kata satu tingkat: setiap kata di tepat satu bab, yaitu bab yang ceritanya memakai kata itu (`$` memaksa
   kata ke bab ini). Sebuah kata boleh berada di dalam satu kata lain (店 di 书店), tidak pernah melintasi batas dua kata (科学 bukan bagian 本科|学). Kata yang
@@ -236,8 +237,11 @@ satu-satunya langkah berikutnya di peta, di lembar bab, dan di tombolnya; jangan
 - Layar di `app.js`: `#bab` atau `#bab/2` (peta HSK 2, `mapView()`), `#bab/hsk5-03` (peta dengan lembar bab itu, `chapterSheet()`), `#langkah/hsk5-03-teks-1` (`langkahView()`). `STAGE[tahap]` menyusun layar satu tahap,
   `RUN` layar pelajaran lain, dan `playStep()` memutarnya; `SCREEN[jenis]` menggambar satu layar dan memanggil `x.mark(ok)` lalu `x.next()`. Soal yang salah kembali
   di akhir tahapnya sampai benar, kecuali di tes. Jawaban kata masuk ke `drillMark()`, dan setelah satu bagian kartunya dijadwalkan (`schedule()`). Pelajaran yang sudah selesai diputar utuh lagi (`x.over`).
-- Modulnya: `web/lib/path-map.js` (jalan dan pemandangan enam tingkat dalam empat musim), `places.js` (tempat adegan, `tempat+benda` dan `+telepon`), `people.js` (tokoh menurut hanzi namanya; tokoh tanpa gambar sendiri mendapat rupa menurut
+- Modulnya: `web/lib/path-map.js` (jalan dan pemandangan enam tingkat dalam empat musim), `places.js` (tempat adegan, `tempat@malam` dan `+telepon`), `people.js` (tokoh menurut hanzi namanya; tokoh tanpa gambar sendiri mendapat rupa menurut
   suaranya), `play.js` (adegan, kartu, gambar, jodohkan, rangkai, main peran), `writing.js` (layar Pinyin dan Hanzi). Gayanya di `web/learn.css`; palet gelapnya ditulis dua kali (tema gelap yang dipilih, dan yang mengikuti perangkat).
+- Tempat tidak boleh monoton (permintaan pemilik): hampir setiap tempat punya beberapa sudut (`MORE` di `places.js`, `rumah~2`), dan `goRound()` membagikannya di sepanjang tingkat, jadi tempat yang datang lagi
+  terlihat dari sudut lain. Di `gambar.txt` cukup nama tempatnya; `~k` hanya bila ceritanya memang membutuhkan sudut itu (`panggung~2` ruang ceramah, `panggung~1` panggung musik), `~0` sudut yang biasa. Sudut baru harus cocok
+  dengan semua cerita yang memakai tempat itu (jangan menaruh gedung negara lain di Beijing).
 - Latar peta: empat musim, pilihan pemilik dari tujuh gaya. Satu tingkat adalah satu tahun: `seasonAt()` memberi setiap musim seperempat dari babnya, dan musim berikutnya datang perlahan
   selama kira-kira dua bab (`turnSeason()` saat digulir). Setiap musim satu lapisan `.season` dengan gambar yang sama; warnanya `--p-…` per musim di `learn.css` (terang, dan gelap ditulis
   dua kali), pohonnya `tree()`, yang berjatuhan `fall()`. Paling banyak dua lapisan terlihat, yang lain `hidden` dan digambar selagi layar diam. Peta harus langsung terbuka di musim bab
@@ -265,6 +269,21 @@ satu-satunya langkah berikutnya di peta, di lembar bab, dan di tombolnya; jangan
 - Akhir langkah memakai `stepScore(judul, teks, { share: [benar, semua] })`; `firstTry()` memberi kartu hasil yang utuh. Raut
   Hong Hong mengikuti bagian yang benar (`moodOf`), jadi ia tidak bersorak setelah 0 dari 2. Bersorak dan konfeti hanya untuk
   tes bab yang lulus.
+
+## Gaya RPG pixel
+
+Pengaturan → Tampilan → *Gaya*: `S.set.look` `biasa` (bawaan) atau `pixel` (permintaan pemilik: seluruh aplikasi, seperti gim RPG zaman piksel besar). Susunan layar, teks, dan cara kerjanya sama; hanya rupanya yang berbeda.
+Semua gambar milik sendiri: jangan meniru gambar, warna khas, jendela, musik, atau nama dari gim mana pun.
+
+- `theme.js` (sebelum gambar pertama) dan `applyTheme()` memasang `<html data-look="pixel">`. Semua aturannya di `web/pixel.css`, setiap pemilih di bawah `[data-look=pixel]`, jadi gaya biasa tidak tersentuh. Palet gelapnya ditulis dua kali.
+  Layar baru dilihat di kedua gaya; `e2e/pixel.e2e.js` mengukur kontras dan tepi semua layar juga di gaya ini.
+- Gambar aplikasi tidak digambar dua kali. Modul yang menggambar menyerahkan svg-nya ke `dots(svg, jenis, kunci)` (`web/lib/pixel.js`): di gaya biasa kembali apa adanya, di gaya pixel menjadi `<svg data-dots>` kosong yang diisi begitu punya ukuran di layar
+  (dikecilkan tanpa tepi halus, diberi garis gelap, dibesarkan lagi). Jenis baru didaftarkan di `KIND`. Yang membandingkan gambar di layar membaca `data-dots`, bukan isinya.
+- Ikon: `pixel-icons.js`, titik demi titik, dengan nama yang sama dengan `ICONS` di `app.js` (`test/pixel.test.js` memeriksa bahwa tidak ada yang kurang).
+- Huruf `Pixel` (Jersey 10, OFL) hanya untuk judul dan tombol utama. Huruf itu tidak punya tanda nada: pinyin dan semua yang dipelajari tetap Noto Sans.
+- Peta: `pixel-map.js` (tanah, jalan, sungai, tembok, tanaman; dipotong menjadi keping yang digambar saat akan terlihat) dan `pixel-houses.js`. Setiap bab punya penanda yang menunjukkan temanya: bangunan atau benda (kue ulang tahun, mangkuk mi, layang-layang, awan hujan),
+  menurut urutan nama di `HOUSE_AT`; penanda yang sama berjarak paling sedikit lima bab. Bab baru berarti nama baru di sana. `SIGHTS` = pemandangan kecil di tepi jalan, empat per musim. Tema gelap menampilkan peta di malam hari (`L`: jendela dan benda yang menyala).
+- Gambarnya dibuat dari kotak berwarna, `r(x, y, lebar, tinggi, warna)`, 46 titik lebar dan paling tinggi 60. Lihat hasilnya di ukuran HP sebelum dipakai: benda harus dikenali tanpa judulnya.
 
 ## Latihan, ujian, widget
 
@@ -625,8 +644,8 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
   pembuka hanya diputar di tes yang menghapus `sessionStorage`. Elemen di dalam SVG punya `className` berupa objek: pakai
   `getAttribute('class')`.
 - `e2e/tampilan.e2e.js` membuka 40+ layar dan mengukur kontras semua teks, terang dan gelap (WCAG AA: 4,5:1, teks besar 3:1),
-  serta memeriksa bahwa tidak ada yang keluar dari layar selebar 320 px. Layar baru ditambahkan di `tour()`. `e2e/tampilan-bab.e2e.js` melakukan hal yang sama
-  untuk peta, lembar, dan setiap jenis layar pelajaran (130 layar); alat ukurnya di `e2e/looks.js`.
+  serta memeriksa bahwa tidak ada yang keluar dari layar selebar 320 px. Layar baru ditambahkan di `tour()` (`e2e/tour.js`). `e2e/tampilan-bab.e2e.js` melakukan hal yang sama
+  untuk peta, lembar, dan setiap jenis layar pelajaran (130 layar); alat ukurnya di `e2e/looks.js`. `e2e/pixel.e2e.js` membuka semuanya sekali lagi dalam gaya pixel.
 - `e2e/lesson.js` memainkan pelajaran seperti pelajar yang menjawab benar atau salah (`look()`: jenis layar yang terbuka, `answer()`, `play()`). `e2e/bab.e2e.js` menguji peta, lembar, dan perpindahan
   antarpelajaran; `e2e/pelajaran.e2e.js` isi pelajarannya. Jenis layar baru ditambahkan di `look()` dan `answer()`.
 - Warna teks: `--t1`…`--t5` untuk nada, `--gold-ink` untuk teks emas (`--gold` terlalu pucat untuk teks di tema terang).
