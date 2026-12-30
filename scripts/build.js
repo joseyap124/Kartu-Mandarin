@@ -24,6 +24,14 @@ export function stampSw(dir) {
   stamp(sw, "const VERSION = 'dev';", `const VERSION = '${createHash('sha256').update(JSON.stringify(hashes)).digest('hex').slice(0, 12)}';`);
 }
 
+/** app.js and every module it imports, and those these import, as paths from `dir`. */
+export function modules(dir, file = 'app.js', seen = new Set()) {
+  if (seen.has(file)) return seen;
+  seen.add(file);
+  for (const [, to] of fs.readFileSync(path.join(dir, file), 'utf8').matchAll(/^(?:import|export)\b[^'"]*?\bfrom '(\.[^']+)'/gm)) modules(dir, path.posix.join(path.posix.dirname(file), to), seen);
+  return seen;
+}
+
 export function build(dist) {
   fs.rmSync(dist, { recursive: true, force: true });
   fs.cpSync(path.join(root, 'web'), dist, { recursive: true });
@@ -36,6 +44,11 @@ export function build(dist) {
     [commit, date] = execFileSync('git', ['log', '-1', '--format=%h|%cs'], { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim().split('|');
   } catch { /* not a git checkout: keep GITHUB_SHA, if any */ }
   stamp(path.join(dist, 'app.js'), 'const BUILD = null;', `const BUILD = ${JSON.stringify({ series, commit, date })};`);
+  // Without this the browser hears of the modules only once app.js is there, and of dict.json once all of them are: on a
+  // slow connection the first visit to the web version waited seconds longer for its first screen. After theme.js and
+  // the styles, which the first paint needs.
+  const early = [...modules(dist)].map((f) => `<link rel="modulepreload" href="${f}">`);
+  stamp(path.join(dist, 'index.html'), '  <script src="theme.js"></script>\n', `  <script src="theme.js"></script>\n  ${early.join('')}\n  <link rel="preload" href="dict.json" as="fetch" crossorigin>\n`);
   stampSw(dist);
   return commit ? ` (${commit} ${date})` : '';
 }

@@ -45,6 +45,11 @@ test('english: capitals, articles, "to", hyphens, plurals and past forms make no
   for (const [a, h] of [['children', '孩子'], ['libraries', '图书馆'], ['went', '去'], ['ate', '吃'], ['tests', '考试'], ['friends', '朋友'], ['bearings', '轴承']]) assert.equal(of(a).ids[0], h, a);
 });
 
+test('english: British spellings, comparisons, -ly, -ness and -ing lead to the word meant', () => {
+  for (const [uk, us] of [['favourite', 'favorite'], ['neighbour', 'neighbor'], ['metre', 'meter'], ['organise', 'organize'], ['grey', 'gray']]) assert.equal(of(uk).ids[0], of(us).ids[0], `${uk} = ${us}`);
+  for (const [q, h] of [['neighbour', '邻居'], ['metre', '米'], ['taller', '更高'], ['oldest', '最老'], ['seriously', '严重'], ['kindness', '善良'], ['discussing', '讨论'], ['matched', '匹配']]) assert.equal(of(q, { exact: true }).ids[0], h, q);
+});
+
 test('english: a word half typed or with a slip is a guess, the most common word it can be; exact takes none', () => {
   for (const [q, w] of [['librar', 'library'], ['libary', 'library'], ['beautifull', 'beautiful'], ['hosp', 'hospital'], ['compu', 'computer'], ['adress', 'address'], ['tommorow', 'tomorrow']]) {
     const r = of(q); assert.equal(r.word, w); assert.equal(r.guess, true);

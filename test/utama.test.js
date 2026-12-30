@@ -78,10 +78,11 @@ test('the Mandarin word that comes first for everyday, workshop and laboratory w
 
 test('everyday spellings give what the usual word gives', () => {
   const first = (q) => find(q, 1)[0]?.h;
-  for (const [typed, usual] of [['nggak', 'tidak'], ['gak', 'tidak'], ['udah', 'sudah'], ['emangnya', 'memang'], ['makasih', 'terima kasih'], ['hati2', 'hati-hati'], ['hati hati', 'hati-hati'], ['yg', 'yang'], ['tlg', 'tolong'], ['ijin', 'izin'], ['praktek', 'praktik']]) {
+  for (const [typed, usual] of [['nggak', 'tidak'], ['gak', 'tidak'], ['udah', 'sudah'], ['emangnya', 'memang'], ['makasih', 'terima kasih'], ['hati2', 'hati-hati'], ['hati hati', 'hati-hati'], ['yg', 'yang'], ['tlg', 'tolong'], ['ijin', 'izin'], ['praktek', 'praktik'], ['perancis', 'prancis'], ['personil', 'personel'], ['analisa', 'analisis'], ['aktifitas', 'aktivitas'], ['kwalitas', 'kualitas'], ['nomer', 'nomor'], ['hidraulis', 'hidrolik']]) {
     assert.ok(first(usual), usual);
     assert.equal(first(typed), first(usual), `${typed} = ${usual}`);
   }
+  for (const [q, h] of [['perancis', '法国'], ['personil', '人员'], ['analisa', '分析'], ['aktifitas', '活动'], ['nomer', '号码']]) assert.equal(first(q), h, q);
 });
 
 test('a word found by a meaning its row does not show says so', () => {

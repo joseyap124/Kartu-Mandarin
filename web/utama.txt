@@ -999,6 +999,90 @@ walikota	= wali kota
 teoritis	= teoretis
 kadaluarsa, kadaluwarsa	= kedaluwarsa
 goncangan	= guncangan
+perancis	= prancis
+personil	= personel
+mentolerir	= menoleransi
+hirarki	= hierarki
+kriting	= keriting
+mensuplai	= menyuplai
+analisa	= analisis
+menganalisa	= menganalisis
+aktifitas	= aktivitas
+kreatifitas	= kreativitas
+produktifitas	= produktivitas
+efektifitas	= efektivitas
+sportifitas	= sportivitas
+jadual	= jadwal
+sistim	= sistem
+metoda	= metode
+frekwensi	= frekuensi
+kwalitas, kwalitet	= kualitas
+kwantitas	= kuantitas
+konsekwensi	= konsekuensi
+syaraf	= saraf
+nomer	= nomor
+hapal	= hafal
+menghapal	= menghafal
+hakekat	= hakikat
+mahluk	= makhluk
+merk	= merek
+faham	= paham
+handal	= andal
+azas	= asas
+sorga	= surga
+nopember	= november
+pebruari	= februari
+milyar	= miliar
+konkrit, kongkrit	= konkret
+standarisasi	= standardisasi
+trampil	= terampil
+raport	= rapor
+jendral	= jenderal
+imaginasi	= imajinasi
+export	= ekspor
+menghimbau	= mengimbau
+himbauan	= imbauan
+diagnosa	= diagnosis
+fotocopy, foto copy, photocopy	= fotokopi
+komoditi	= komoditas
+kharisma	= karisma
+hipotesa	= hipotesis
+sintesa	= sintesis
+prosentase	= persentase
+survey	= survei
+mensurvey	= menyurvei
+idiologi	= ideologi
+kordinasi	= koordinasi
+mengkoordinir, mengoordinir	= mengoordinasikan
+praktekkan, mempraktekkan	= mempraktikkan
+dipraktekkan	= mempraktikkan
+capuccino	= cappuccino
+berhutang	= berutang
+nampak	= tampak
+nampaknya	= tampaknya
+mengkilap, mengkilat	= mengilap
+akte	= akta
+akte kelahiran	= akta kelahiran
+kongkow	= nongkrong
+bizar	= aneh
+transseksual	= transeksual
+papaya	= pepaya
+materai	= meterai
+kepudang	= kepodang
+flaminggo	= flamingo
+konsumer	= konsumen
+autodidak	= otodidak
+legalisir	公证 认证
+mengisap	吸
+menoleransi	容忍
+menyuplai	供应 供给 提供
+wali	监护人
+wali kelas, guru kelas	班主任
+warga sipil	平民
+sipil	民用 民事
+aktivitas	活动
+hidraulis	= hidrolik
+eksem	= eksim
 kmu	= kamu
 yg	= yang
 dgn, dg	= dengan

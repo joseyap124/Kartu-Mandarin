@@ -39,6 +39,25 @@ test('size: nothing sticks out on a phone 320 px wide', async () => {
   await page.context().close();
 });
 
+test('own sets: a whole sentence on a card, and words and titles without a space, stay in their boxes', async () => {
+  const page = await device(null, { viewport: { width: 320, height: 700 }, reducedMotion: 'reduce', hasTouch: true, isMobile: true });
+  await seed(page, (S) => {
+    studied(S);
+    const rows = [['对不起，我来晚了，因为路上堵车堵得特别厉害', 'duìbuqǐ, wǒ lái wǎn le, yīnwèi lùshang dǔchē dǔ de tèbié lìhai', 'maaf, saya datang terlambat, karena di jalan macetnya luar biasa parah sekali hari ini'], ['不管三七二十一', 'bùguǎn sān qī èrshíyī', 'pertanggungjawabankeseluruhanketidakberlangsungankelangsungan'], ['一', 'yī', 'satu'], ['乒乓球', 'pīngpāngqiú', 'tenis meja']];
+    const [d] = S.decks; const [c] = d.cards; d.title = 'https://contoh.example.com/set/yang/sangat/panjang/tanpa/spasi'; delete d.src;
+    d.cards = rows.map(([h, p, m], i) => ({ ...c, id: `p${i}`, h, p, m, ex: '', lv: 0, reps: 0, due: 0 }));
+  });
+  const [{ id }] = (await state(page)).decks;
+  const found = [];
+  for (const h of ['mine', ...['deck', 'flash', 'learn', 'match', 'test', 'tones', 'write', 'listen', 'edit'].map((m) => `${m}/${id}`)]) {
+    await visit(page, `#${h}`); found.push(...(await page.evaluate(outside)).map((x) => `${h}: ${x}`));
+    // Whatever is written in the boxes: nothing is cut off above, below or at the side.
+    found.push(...await page.evaluate((at) => [...document.querySelectorAll('.pcard, .cell, .tile h3, .opt, .prompt')].filter((e) => e.scrollWidth > e.clientWidth + 1 || e.scrollHeight > e.clientHeight + 2).map((e) => `${at}: ${e.className || e.tagName} ${e.textContent.slice(0, 20)}`), h));
+  }
+  assert.deepEqual(found, []);
+  await page.context().close();
+});
+
 test('level tabs: six fit beside each other on a common phone, and the picked one is always in sight', async () => {
   for (const width of [320, 360]) {
     const page = await device(null, { viewport: { width, height: 700 }, hasTouch: true, isMobile: true });

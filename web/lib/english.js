@@ -12,8 +12,9 @@ export function stems(w) {
   const bare = (n) => { // without -ed, -ing, -er, -est: stopp → stop, bak → bake
     const x = w.slice(0, -n);
     if (x.length < 2 || !/[aeiouy]/.test(x)) return;
-    if (/([^aeiouls])\1$/.test(x) || (/ll$|ss$/.test(x) && x.length > 4)) out.push(x.slice(0, -1));
+    if (/([^aeiouls])\1$/.test(x) || (/ll$/.test(x) && x.length > 4)) out.push(x.slice(0, -1));
     out.push(x, `${x}e`);
+    if (/ss$/.test(x) && x.length > 4) out.push(x.slice(0, -1)); // focussed; but discussing is not from discus
   };
   if (/'s?$/.test(w)) return [w.replace(/'s?$/, '')];
   if (/ies$/.test(w)) cut(3, 'y');
@@ -26,6 +27,29 @@ export function stems(w) {
   if (/ier$/.test(w)) cut(3, 'y');
   if (/iest$/.test(w)) cut(4, 'y');
   return [...new Set(out)];
+}
+
+const BRITISH = new Map('aeroplane airplane, jewellery jewelry, tyre tire, cheque check, programme program, mould mold, pyjamas pajamas, plough plow, grey gray, kerb curb, aluminium aluminum, sceptical skeptical, cosy cozy, moustache mustache, doughnut donut, ageing aging, judgement judgment, fulfil fulfill, enrol enroll, enrolment enrollment, skilful skillful, instalment installment, maths math, mum mom, mummy mommy, manoeuvre maneuver, draught draft, whilst while, amongst among, learnt learned, burnt burned, dreamt dreamed, spelt spelled, storey story, disc disk, gaol jail, omelette omelet, marvellous marvelous, woollen woolen, counsellor counselor, jeweller jeweler, traveller traveler, chilli chili'.split(', ').map((x) => x.split(' ')));
+/** The American spelling, which the dictionary has: favourite → favorite, realise → realize, metres → meters. */
+export function american(w) {
+  const one = BRITISH.get(w) || (BRITISH.has(w.replace(/s$/, '')) && `${BRITISH.get(w.replace(/s$/, ''))}s`);
+  if (one) return one;
+  return w.replace(/([^f])our(?=$|s$|ed$|ing$|ful|less|it|able|hood|ly$|al|er|ist)/, '$1or').replace(/([a-z]{2})is(e|es|ed|ing|er|ers|ation|ations|ational)$/, '$1iz$2').replace(/lys(e|es|ed|ing|er)$/, 'lyz$1')
+    .replace(/([tb])re(s?)$/, '$1er$2').replace(/ogue(s?)$/, 'og$1').replace(/^(def|lic|off|pret)ence(s?)$/, '$1ense$2').replace(/^(an|encyclop|pal|arch)ae/, '$1e').replace(/paed/, 'ped');
+}
+/** What an adverb or a quality is made from, when the dictionary has only that: seriously → serious, weirdness → weird. */
+function derived(w) {
+  const out = [];
+  if (/^.{4,}ly$/.test(w)) {
+    if (/ily$/.test(w)) out.push(`${w.slice(0, -3)}y`);
+    out.push(w.slice(0, -2));
+    if (/ically$/.test(w)) out.push(w.slice(0, -4));
+    if (/[bdgktpfz]ly$/.test(w)) out.push(`${w.slice(0, -1)}e`);
+    if (/lly$/.test(w)) out.push(w.slice(0, -1), `${w.slice(0, -2)}e`);
+    if (/uly$/.test(w)) out.push(`${w.slice(0, -2)}e`);
+  }
+  if (/^.{3,}ness$/.test(w)) out.push(w.slice(0, -4), ...(/iness$/.test(w) ? [`${w.slice(0, -5)}y`] : []));
+  return out;
 }
 
 /** Where in `text` (lines in alphabetical order) the first line stands that is not before `k`. */
@@ -45,8 +69,10 @@ const line = (text, k) => {
 /** The word itself, or what it is a form of, with its entries: [word, entries]. */
 function known(text, k) {
   const words = k.split(' '); const last = words.pop(); const head = words.length ? `${words.join(' ')} ` : '';
-  const tries = [k, ...stems(last).map((s) => head + s)];
+  const us = k.split(' ').map(american).join(' '); const usLast = american(last); const usHead = us.slice(0, us.length - usLast.length);
+  const tries = [k, us, ...stems(last).map((s) => head + s), ...stems(usLast).map((s) => usHead + s)];
   if (words.length === 1) tries.push(...stems(words[0]).map((s) => `${s} ${last}`)); // looked after → look after
+  if (!words.length) for (const x of new Set([k, us])) for (const y of derived(x)) tries.push(y, ...stems(y));
   for (const x of tries) { const ids = line(text, x); if (ids) return [x, ids]; }
   return null;
 }

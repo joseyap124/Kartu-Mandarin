@@ -29,9 +29,12 @@
 * { box-sizing: border-box; min-width: 0; }
 [hidden] { display: none !important; } /* also what has a display of its own, such as a button */
 html, body { margin: 0; background: var(--bg); color: var(--ink); }
-body { font: 16px/1.5 "Noto Sans", system-ui, sans-serif; overflow-x: clip; -webkit-tap-highlight-color: transparent; }
+body { font: 16px/1.5 "Noto Sans", system-ui, sans-serif; overflow-x: clip; overflow-wrap: break-word; -webkit-tap-highlight-color: transparent; }
 #app { overflow-x: clip; } /* what moves in or out at the side must not widen the page: a phone would zoom out for it */
 button, input, select, textarea { font: inherit; color: inherit; }
+/* Held down, a button or a link of the app is not text to select or an address to drag; the words of a sentence (.w) are. */
+@media (hover: none) { button:not(.w), summary, a[href^="#"] { -webkit-user-select: none; user-select: none; -webkit-user-drag: none; -webkit-touch-callout: none; } }
+body.study { overscroll-behavior-y: contain; } /* web: a swipe down in the middle of a session does not load the page again */
 h1, h2, h3, p { margin: 0; }
 .loading { padding: 40px 20px; color: var(--mute); animation: scr-fade .3s .6s backwards; }
 .wait { animation: scr-fade .2s .3s backwards; } /* "Memuat…" is only read when it takes a while: it does not flash before what comes at once */
@@ -170,6 +173,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .prompt .pyb { font-size: 20px; font-weight: 700; }
 .opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .opt { min-height: 60px; padding: 10px 14px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--bg); text-align: left; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 10px; }
+.opt, .cell, .prompt, .pcard { overflow-wrap: anywhere; } /* boxes that lay out bare text: break-word (body) does not reach it there */
 .opt kbd { font: 700 12px/1 "Noto Sans", sans-serif; color: var(--mute); border: 1px solid var(--line); border-radius: 6px; padding: 4px 6px; flex: none; }
 .opts:not(.two) > .opt > kbd + span { flex: 1; min-width: 0; } /* the browser takes hanzi under pinyin for narrower than they are and breaks a line that has room */
 .opt .hz { font-size: 26px; }
@@ -255,7 +259,7 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
 .tone-col > .hz { text-align: center; font-size: 22px; color: var(--mute); }
 .tone-col.right { border-color: var(--ok); background: var(--ok-bg); }
 .tone-col.wrong { border-color: var(--bad); background: var(--bad-bg); }
-.tone-btn { min-height: 40px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--bg); font-weight: 800; font-size: 16px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 4px; }
+.tone-btn { min-height: 44px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--bg); font-weight: 800; font-size: 16px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 4px; }
 .tone-btn small { font-size: 18px; line-height: 1; }
 .tone-btn.t1[aria-pressed=true] { background: var(--t1); border-color: var(--t1); color: #fff; }
 .tone-btn.t2[aria-pressed=true] { background: var(--t2); border-color: var(--t2); color: #fff; }
@@ -844,6 +848,7 @@ body.tabs .fab { bottom: calc(84px + var(--bottom)); }
 .pcard .pb, .pcard.flip .pf { opacity: 0; pointer-events: none; }
 .pcard.flip .pb { opacity: 1; }
 .pcard .hzb { font-family: var(--hz); font-size: clamp(44px, 13vw, 64px); line-height: 1.1; }
+.pcard .hzb.sm { font-size: 34px; } .pcard .hzb.xs { font-size: 22px; line-height: 1.25; } .hzb.xs + .pyb, .pcard .mb.sm { font-size: 15px; } /* a sentence instead of a word */
 .pcard .pyb { font-size: 18px; font-weight: 700; }
 .pcard .mb { font-size: 22px; font-weight: 700; }
 .pnote { font-size: 13px; color: var(--mute); text-align: center; margin: 0 0 14px; }

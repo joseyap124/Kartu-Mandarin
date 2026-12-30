@@ -29,7 +29,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 上衣 jaket
 上门 tutup
 下 kedua/nanti/selanjutnya
-下去 berlanjut/melanjutkan
+下去 berlanjut/melanjutkan/mengundurkan diri
 下来 berakhir
 下线 offline
 下降 jatuh
@@ -186,7 +186,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 仍 namun/sering
 仍旧 namun
 仍然 namun
-从 asisten/lewat/melalui/pernah
+从 asisten/lewat/melalui/mematuhi/mengikuti/pernah
 从事 melakukan/memilih/menangani/mengurus
 从前 sebelumnya
 从来 selalu/setiap saat
@@ -404,7 +404,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 切实 layak/sungguh-sungguh
 划 membatasi/memotong/menggambar/menguntungkan/menugaskan/menyalakan/merencanakan
 划分 membedakan
-列 arsip/baris/berbaris/kolom/mengatur/seri
+列 baris/barisan/berbaris/kolom/mengatur/seri
 则 kemudian/mengikuti/meniru/norma/prinsip/standar
 刚 keras/kokoh/kuat/tepat
 刚好 tepat
@@ -490,6 +490,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 单位 unit
 单元 elemen
 单纯 hanya/murni/semata-mata
+卖 memamerkan
 占 mengamati/mengambil
 占据 memegang
 占有 memegang/mencakup
@@ -500,7 +501,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 即便 bahkan jika/segera
 即将 akan
 却 kembali/menolak/mundur/sementara/walaupun
-卷 bab/buku/membawa/menelan/menyapu/volume
+卷 bab/buku/menelan/menyapu/volume
 厂 halaman/tempat kerja
 历经 melalui
 厉害 cerdik/kasar/ketat/kuat/luar biasa/menakjubkan/mencolok/tegas
@@ -513,7 +514,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 原本 asli
 原来 asli/dahulu/jadi/sebenarnya
 原理 teori
-去 bermain/menghapus/mengirim/mengurangi/meninggal/menyingkirkan/terakhir
+去 berjarak dari/memerankan/menghapus/mengirim/mengurangi/meninggal/menyingkirkan/terakhir
 去世 meninggal
 参加 bergabung/berpartisipasi
 参赛 bersaing
@@ -522,6 +523,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 及 mencapai/sampai
 双 dua/genap/pasangan
 反 kembali/melawan
+反复 kembali
 反对 keberatan
 反应 jawaban/menanggapi/reaksi kimia
 反思 meninjau
@@ -560,7 +562,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 句 kalimat
 另 terpisah
 另外 selanjutnya/tambahan/terpisah
-只 hanya
+只 hanya/satu/tunggal
 只好 harus
 只得 wajib
 只是 namun/sederhana/tetapi
@@ -577,7 +579,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 可行 layak
 可见 jelas
 台 kamu/meja/panggung/platform/stasiun/topan
-台阶 langkah/tangga
+台阶 tangga
 右 barat
 号 isyarat/jenis/kategori/memanggil/memerintah/menandai/menangis/meraba/nama/sebutan/sinyal/tanda
 号召 memanggil
@@ -586,7 +588,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 各个 satu per satu
 各位 kalian semua/semua/semuanya
 各自 per orang/terpisah
-合 bergabung/bersama/bulat/sama dengan/sesuai/utuh
+合 bergabung/bersama/sama dengan/sesuai/utuh
 合同 perjanjian
 合成 campuran/membentuk/menyusun/senyawa
 合理 adil/rasional
@@ -624,7 +626,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 听 kaleng/mematuhi/membiarkan/menangani/mengelola/mengizinkan/tersenyum
 听众 penonton
 听力 pendengaran
-启动 memulai
+启动 memulai/menggerakkan
 启发 menjelaskan/motivasi
 启示 mengungkapkan/moral
 吵 membuat keributan
@@ -669,7 +671,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 商家 bisnis/perusahaan
 商量 berdiskusi/berkonsultasi/membicarakan
 啊 ah/apa/oh
-啦 suara nyanyian
+啦 mengobrol/suara nyanyian
 喂 halo/hei
 喊 memanggil
 喜事 pernikahan
@@ -710,14 +712,13 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 在乎 terletak pada
 在于 terserah
 在意 keberatan
-在线 tajam/tepat sasaran
 地 bumi/daratan/ladang/tanah/tempat
 地下 rahasia
 地位 posisi/tempat
 地方 aspek/bagian/lokal/lokasi/ruang/tempat/wilayah
 地道 jalan lintas/layak
 地面 permukaan
-场 adegan/episode/panggung/pertandingan
+场 adegan/episode/panggung/pertandingan/ujian
 场合 lokasi
 场地 ruang
 场景 situasi/skenario
@@ -856,7 +857,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 宏大 hebat
 官 pemerintah/publik/resmi
 官方 pemerintah
-定 membeku/memesan/memperbaiki/pasti
+定 membeku/memesan/pasti
 定位 posisi
 定量 jumlah
 宝 berharga
@@ -979,9 +980,9 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 帽子 cap/label
 幅 gulungan/lebar
 幅度 cakupan/lebar/tingkat
-干 bekerja/blak-blakan/cakap/jengkel/kasar/kering/kesal/kosong/melakukan/membunuh/memperhatikan/mengelola/percuma/sia-sia
+干 bekerja/blak-blakan/cakap/jengkel/kasar/kering/kesal/kosong/melakukan/membunuh/memperhatikan/mengelola/mengerjakan/percuma/sia-sia
 干净 rapi
-干燥 membosankan
+干燥 hambar/membosankan
 干脆 hanya/sederhana
 平 adil/biasa/halus/memadamkan/menekan/meter persegi/sama/setara/tenang
 平凡 umum
@@ -1016,7 +1017,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 建筑物 gedung/struktur
 建议 merekomendasikan
 建设 mendirikan/menetapkan/mengembangkan
-开 mati/menghidupkan/mengoperasikan/menjalankan/merebus/pergi
+开 mati/memulai/menghidupkan/mengoperasikan/menjalankan/merebus/pergi
 开业 buka
 开创 memulai/mendirikan
 开启 memprakarsai
@@ -1037,12 +1038,12 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 弯曲 bengkok
 弱 muda/tidak sebaik
 弱点 kekurangan
-弹 bola/membalik/menembak
+弹 bola/menembak
 强 berkuasa/bersemangat/berusaha/lebih baik/memaksa/mendesak/teguh
 强壮 kokoh
 强烈 intens
 归 berkumpul/menikah/meskipun
-当 berpikir/cocok/di tempat/ketika/memadai/menahan/menganggap sebagai/mengelola/mengganti/menghalangi/menjadi/sama/seharusnya/selama/sesuai/setara/tepat
+当 berpikir/cocok/di tempat/gagal/ketika/memadai/menahan/menganggap sebagai/mengelola/mengganti/menghalangi/menjadi/sama/seharusnya/selama/sesuai/setara/tepat
 当下 segera/sekaligus
 当时 segera
 当然 tidak diragukan lagi
@@ -1105,7 +1106,6 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 怎么 apa/mengapa
 怎么样 bagaimana kalau
 怕 khawatir/mungkin/tidak tahan
-思念 kekurangan
 思路 cara berpikir
 急 cepat/khawatir/penting/tergesa-gesa
 急切 bersemangat
@@ -1284,6 +1284,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 损伤 cacat/kerugian/kerusakan/rusak
 损失 kehilangan/kerusakan
 捡 mengambil/mengumpulkan
+换 mengonversi
 换班 menggantikan
 据 bergantung pada/menduduki/merebut
 掉 berputar/bertukar/berubah/hilang/kehilangan/mengurangi/menukar/tertinggal
@@ -1303,7 +1304,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 推 memilih/memotong/mendorong maju/menghindar/menolak/menunda/pijat
 推出 menerbitkan/merekomendasikan/merilis
 推动 mempromosikan
-推广 menyebarkan
+推广 memopulerkan/menyebarkan
 推测 menebak
 推行 melaksanakan/memajukan/memperkenalkan/mempromosikan/mendorong
 推进 memajukan/mendorong/meneruskan
@@ -1376,7 +1377,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 敢于 tegas
 散 hancur/longgar/menghilangkan/menyebarkan/santai/tersebar
 散发 mengeluarkan
-数 angka/beberapa/berulang kali/mencatat/mendaftar/menganggap sebagai/menghitung/sedikit
+数 angka/beberapa/berulang kali/jumlah/mencatat/mendaftar/menganggap sebagai/menghitung/sedikit
 数字 jumlah
 数量 kuantitatif
 敲 memukul
@@ -1415,7 +1416,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 旧 tua
 早 lama sekali
 时 jam/musim/periode
-时代 periode/usia
+时代 masa/periode
 时候 periode
 时刻 selalu/terus-menerus/waktu
 时机 kesempatan
@@ -1444,7 +1445,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 暗示 menyarankan/saran
 暴力 kekuatan
 曲 bengkok/miring/salah
-更 masih/mengalami/selanjutnya
+更 masih/mengalami/mengganti/selanjutnya
 更换 mengubah
 更新 meningkatkan/merenovasi
 曾 sebelumnya/sudah
@@ -1469,7 +1470,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 有说有笑 bercanda
 有趣 memesona
 服 beradaptasi/busana/kagum/melayani/mengambil/meyakinkan/pakaian/patuh/yakin
-服从 menunda/menyetujui
+服从 menyetujui/tunduk
 望 ke arah/mengunjungi
 朝 dinasti/pagi/pemerintah
 朝三暮四 tidak tegas
@@ -1493,7 +1494,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 机遇 keberuntungan
 杀 mengurangi/menyerang/sangat
 杂 campuran/mencampur
-权 sementara
+权 menimbang/sementara
 材料 data
 村 kasar/memarahi
 束 mengendalikan/mengikat
@@ -1527,7 +1528,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 树木 pohon
 树林 hutan
 树立 mendirikan
-样 bentuk/cara/penampilan/pola/tipe
+样 bentuk/cara/macam/penampilan/pola
 样品 contoh/spesimen
 样子 cara/model/pola
 样式 tipe
@@ -1566,7 +1567,6 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 正义 benar/kebenaran
 正好 cukup/tepat
 正常 biasa
-正确 pantas/sehat
 正规 teratur
 正面 depan/langsung/terbuka
 此刻 sekarang
@@ -1616,7 +1616,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 沿 melanjutkan/mengikuti
 法 meniru
 法定 legal
-泡 bengkak/bergaul/menjemput
+泡 bengkak/mengejar/menggoda
 泥 bubur/pasta
 注重 memperhatikan/menekankan
 洒 menyemprot
@@ -1777,7 +1777,6 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 现存 ada
 现象 penampilan
 珍惜 menilai/menjaga
-珍珠 air mata
 珠宝 mutiara/permata
 班 tim/tingkat
 班级 tingkat
@@ -1820,7 +1819,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 畅通 mulus
 留 mempertahankan/menyimpan/tetap
 留下 menyimpan/tetap
-番 asing/sejenis
+番 asing/macam
 疯狂 bersemangat
 病 cacat
 病人 cacat
@@ -1841,7 +1840,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 盘 hidangan/melilit/memeriksa/memindahkan/menjual/menyelidiki/piring
 盘子 mangkuk
 盛 bersemangat/megah/memuat
-目光 pandangan/penglihatan
+目光 pandangan/wawasan
 目录 daftar/isi
 目标 tujuan
 目的 objektif/sasaran/target
@@ -1915,11 +1914,11 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 称号 nama
 称赞 memberi selamat
 移 mengganti/mengubah
-程序 aturan/prosedur/urutan
+程序 prosedur/urutan
 稳定 mantap/menenangkan
 稿件 artikel
 究竟 akhirnya/akibat/hasil
-穷 menggunakan/sangat/sepenuhnya
+穷 habis/menghabiskan/sangat/sepenuhnya
 空 langit/ruang/sia-sia/udara/waktu luang
 空闲 bebas/diam/kosong/waktu senggang
 空间 cakupan/luar angkasa/tempat
@@ -1938,7 +1937,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 竟然 mengejutkan/sungguh
 章 bagian/gerakan/peraturan/urutan
 端 akhir/asal/aspek/membawa/menghapus/menghilangkan/mulai/pantas/segi/tegak
-笔 garis/kuas tulis/menulis/urusan bisnis
+笔 garis/kuas tulis/menulis/transaksi/urusan bisnis
 符合 kebetulan/memenuhi
 笨 canggung
 第 hanya/namun/tetapi
@@ -1994,7 +1993,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 细 hemat/pelan
 细心 hati-hati/penuh perhatian
 细致 halus/hati-hati
-终点 akhir/tujuan
+终点 akhir
 终身 pernikahan
 经典 tipikal
 经历 melalui
@@ -2089,7 +2088,6 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 舒适 lega
 舞台 arena
 船 buah/ekor
-船只 penerbangan
 良好 menguntungkan
 艰苦 keras/sulit
 艰辛 kesulitan/sulit
@@ -2112,7 +2110,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 获得 menerima
 菜 buruk/lemah/tipe
 营业 berdagang
-落 hilang/meninggalkan/menurunkan
+落 hilang/meninggalkan/menurunkan/tertinggal
 落后 mundur
 落地 lahir
 著作 artikel/buku/menulis/tulisan
@@ -2205,7 +2203,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 设置 memasang/mendirikan
 设计 merencanakan/rencana
 访问 mewawancarai
-证 bukti/membuktikan/mengingatkan/menunjukkan
+证 bukti/membuktikan/mengingatkan/mengonfirmasi/menunjukkan
 证件 dokumen/sertifikat
 证实 memverifikasi
 证明 sertifikat
@@ -2361,7 +2359,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 进行 maju/menjalankan
 远 sangat
 远方 jauh
-连 berturut-turut/menghubungkan/menyatukan/perusahaan/termasuk
+连 berturut-turut/menghubungkan/menyatukan/termasuk
 连忙 langsung
 连接 menyatukan
 连续 seri
@@ -2456,7 +2454,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 链接 menghubungkan
 错 buruk/melepaskan/melewatkan/memoles/menghindar
 锻炼 menempa/menguatkan
-镇 menaklukkan/menjaga
+镇 menaklukkan/mendinginkan/menjaga
 长 berkembang/cadangan/kelebihan/kepala/ketua/meningkat/meningkatkan/pandai dalam/panjang/tumbuh
 长久 jangka panjang
 长短 kecelakaan/panjang/pendek
@@ -2512,6 +2510,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 集体 tim
 雨 turun
 雨水 curah hujan/hujan
+雪 menghapus
 零 kosong/sisa
 零花钱 tunjangan
 雷 mengejutkan
@@ -2580,6 +2579,7 @@ export const ALSO = `一 seluruh/semua/tunggal/utuh
 鲜 cerah/enak/ikan/jarang/lezat/makanan laut/sedikit
 鲜明 cerah/tegas
 鲜花 bunga
+鸟 memperhatikan
 黄油 gemuk
 黄金 utama
 黑 jahat/menyembunyikan/rahasia

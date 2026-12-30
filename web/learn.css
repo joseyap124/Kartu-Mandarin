@@ -80,7 +80,7 @@ dialog.sheet { position: fixed; left: 0; right: 0; top: auto; bottom: 0; box-siz
 dialog.sheet::backdrop { background: rgba(20, 6, 8, .55); }
 dialog.sheet[open] { animation: rise .26s cubic-bezier(.2, .8, .2, 1); } dialog.sheet[open]::backdrop { animation: dim .16s ease-out; }
 dialog.sheet.still[open], dialog.sheet.still[open]::backdrop { animation: none; }
-dialog.sheet.down { transform: translateY(100%); transition: transform .17s ease-in; }
+dialog.sheet.down { transform: translateY(100%); transition: transform .2s cubic-bezier(.32, .72, 0, 1); }
 @keyframes rise { from { transform: translateY(100%); } } @keyframes dim { from { opacity: 0; } }
 .shead { display: flex; gap: 14px; align-items: center; } .shead > div { flex: 1; min-width: 0; } .shead h2 { margin: 0; font-size: 22px; line-height: 1.2; } .shead small { color: var(--mute); font-weight: 700; font-size: 13px; } .shead p { margin: 3px 0 0; color: var(--mute); font-size: 15px; } .shead p .hz { color: var(--ink); }
 .sheet .can { margin: 12px 0 4px; font-size: 15px; }
@@ -90,7 +90,7 @@ dialog.sheet.down { transform: translateY(100%); transition: transform .17s ease
 .lsteps li > .flag { display: block; width: max-content; margin: 4px 0 7px 16px; } .lsteps li > .flag::after { left: 24px; }
 .strip { flex: 0 0 100%; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); padding: 6px 0 4px; } .lstep.now { flex-wrap: wrap; }
 .strip > span { position: relative; display: grid; justify-items: center; gap: 5px; font-size: 12.5px; font-weight: 700; line-height: 1.25; color: var(--mute); text-align: center; }
-.strip i { position: relative; font-style: normal; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--surface-2); color: var(--mute); } .strip svg { width: 21px; height: 21px; } .strip b { position: absolute; left: -7px; top: -5px; box-sizing: border-box; min-width: 20px; height: 20px; padding: 0 4px; border-radius: 10px; border: 2px solid var(--bg); background: var(--surface-2); color: var(--ink); font-size: 11.5px; line-height: 16px; }
+.strip i { position: relative; font-style: normal; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--surface-2); color: var(--mute); } .strip svg { width: 21px; height: 21px; } .strip i b { position: absolute; left: -7px; top: -5px; box-sizing: border-box; min-width: 20px; height: 20px; padding: 0 4px; border-radius: 10px; border: 2px solid var(--bg); background: var(--surface-2); color: var(--ink); font-size: 11.5px; line-height: 16px; }
 .strip > span + span::before { content: ""; position: absolute; top: 18px; right: calc(50% + 23px); left: calc(-50% + 23px); height: 4px; border-radius: 2px; background: var(--surface-2); }
 .strip .now { color: var(--accent); } .strip .now i { background: var(--red); color: #fff; } .strip .ok i { background: var(--ok-bg); color: var(--ok); } .strip .ok + span::before { background: var(--ok); }
 .sgo { position: sticky; bottom: calc(-20px - var(--bottom)); margin: 14px -16px calc(-20px - var(--bottom)); padding: 10px 16px calc(14px + var(--bottom)); background: var(--bg); border-top: 1px solid var(--line); } .sgo .btn { min-height: 54px; font-size: 17px; }

@@ -10,7 +10,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pinyinWord } from './cedict-text.js';
 import { tonedPy } from '../web/lib/search.js';
-import { engKey, stems } from '../web/lib/english.js';
+import { american, engKey, stems } from '../web/lib/english.js';
 
 const root = join(fileURLToPath(import.meta.url), '..', '..');
 const [cedPath] = process.argv.slice(2);
@@ -57,6 +57,8 @@ function keysOf(gloss) {
   return /^[a-z0-9][a-z0-9 '&+]*$/.test(x) && x.split(' ').length <= 4 && x.length > 1 && x.length <= 40 && !/\b(sb|sth)\b|\b(township|county|district|prefecture|province|city|town) (in|of|and|or)\b/.test(x) ? x : '';
 }
 const index = new Map();
+const verbs = new Map(); // the same, only of the meanings that are verbs ("to match")
+const verb = (k, id, cost) => { const m = verbs.get(k) || verbs.set(k, new Map()).get(k); if (!(m.get(id) <= cost)) m.set(id, cost); };
 const put = (k, id, cost) => { const m = index.get(k) || index.set(k, new Map()).get(k); if (!(m.get(id) <= cost)) m.set(id, cost); };
 for (const e of JSON.parse(readFileSync(cedPath, 'utf8'))) {
   const h = e.simplified; const p = pinyinWord(e.pinyin); const tp = tonedPy(p);
@@ -72,7 +74,9 @@ for (const e of JSON.parse(readFileSync(cedPath, 'utf8'))) {
     for (const g of parts) {
       if (SKIP.test(g.trim())) continue;
       const k = keysOf(g);
-      if (k) put(k, id, common + Math.min(3, n * 0.55) + (RARE.test(def) ? 2 : /\(/.test(g) ? 0.5 : 0) + name);
+      const cost = common + Math.min(3, n * 0.55) + (RARE.test(def) ? 2 : /\(/.test(g) ? 0.5 : 0) + name;
+      if (k) put(k, id, cost);
+      if (k && /^\s*(\([^)]*\) *)?to [a-z]/.test(def)) verb(k, id, cost);
       n++;
     }
   }
@@ -101,14 +105,45 @@ if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
 // or cannot be worked out by stems().
 const IRREGULAR = 'go went gone goes; eat ate eaten; be was were been am is are being; have had has having; do did done does doing; say said; make made; take took taken; come came; see saw seen; get got gotten; know knew known; give gave given; find found; think thought; tell told; become became; leave left; feel felt; bring brought; begin began begun; keep kept; hold held; write wrote written; stand stood; hear heard; mean meant; meet met; run ran; pay paid; sit sat; speak spoke spoken; lead led; grow grew grown; lose lost; fall fell fallen; send sent; build built; understand understood; draw drew drawn; break broke broken; spend spent; drive drove driven; buy bought; wear wore worn; choose chose chosen; sleep slept; win won; fight fought; teach taught; catch caught; sell sold; forget forgot forgotten; sing sang sung; swim swam swum; drink drank drunk; fly flew flown; throw threw thrown; steal stole stolen; hide hid hidden; ride rode ridden; rise rose risen; shake shook shaken; wake woke woken; bite bit bitten; blow blew blown; freeze froze frozen; tear tore torn; swear swore sworn; ring rang rung; sink sank sunk; lend lent; lie lay lain lying; die dying; tie tying; hang hung; dig dug; feed fed; shoot shot; stick stuck; sweep swept; weep wept; bend bent; bind bound; seek sought; shine shone; slide slid; strike struck; child children; man men; woman women; foot feet; tooth teeth; mouse mice; goose geese; person persons people; wife wives; knife knives; life lives; leaf leaves; wolf wolves; half halves; shelf shelves; self selves; good better best; bad worse worst; far farther farthest further; big bigger biggest; hot hotter hottest; fat fatter fattest; thin thinner thinnest; i me my mine; we us our; he him his; she her; they them their; you your; analysis analyses; crisis crises';
 const spare = new Map([...index].map(([k, m]) => [k, new Map(m)]));
-for (const set of IRREGULAR.split('; ')) {
-  const [base, ...forms] = set.split(' ');
-  for (const f of forms) if (spare.has(base) && !FORMS_APART.has(f) && !seen.has(f)) for (const [id, cost] of spare.get(base)) put(f, id, cost + 0.4);
+const firstOf = (m) => [...m].reduce((a, b) => (b[1] < a[1] ? b : a))[0];
+/** The entries of a word as a verb, when its line begins with a thing: "to match" for matched, not 比赛 "a match". */
+function asVerb(k) {
+  const v = verbs.get(k); const m = spare.get(k);
+  if (!v || !m || v.has(firstOf(m))) return null;
+  return new Map([...v].map(([id, cost]) => [id, Math.min(cost, m.get(id) ?? cost)]));
 }
+const VERBS = IRREGULAR.split('; ').findIndex((x) => x.startsWith('child ')); // up to there they are verbs
+IRREGULAR.split('; ').forEach((set, i) => {
+  const [base, ...forms] = set.split(' ');
+  for (const f of forms) if (spare.has(base) && !FORMS_APART.has(f) && !seen.has(f)) for (const [id, cost] of (i < VERBS && asVerb(base)) || spare.get(base)) put(f, id, cost + 0.4);
+});
 for (const k of spare.keys()) {
   if (!/^[a-z]{4,}$/.test(k) || FORMS_APART.has(k) || seen.has(k)) continue;
-  const s = stems(k).find((x) => x.length > 2 && x !== 'and' && spare.has(x));
-  if (s) for (const [id, cost] of spare.get(s)) put(k, id, cost + 0.6);
+  const s = [american(k), ...stems(k), ...stems(american(k))].find((x) => x !== k && x.length > 2 && x !== 'and' && spare.has(x));
+  if (s) for (const [id, cost] of (/(ed|ing)$/.test(k) && asVerb(s)) || spare.get(s)) put(k, id, cost + 0.6);
+}
+// "matched", "matching": lines of their own where the word by itself is first of all a thing.
+const irregular = new Set(IRREGULAR.split('; ').map((x) => x.split(' ')[0]));
+for (const k of spare.keys()) {
+  const m = /^[a-z]{3,}$/.test(k) && !FORMS_APART.has(k) && asVerb(k);
+  if (!m) continue;
+  const stem = /[^aeou]e$|ue$/.test(k) ? k.slice(0, -1) : /^[^aeiou]*[aeiou][^aeiouwxy]$/.test(k) ? k + k.at(-1) : k;
+  const past = /[^aeiou]y$/.test(k) ? `${k.slice(0, -1)}ied` : /ee$/.test(k) ? `${k}d` : `${stem}ed`;
+  for (const f of [...(irregular.has(k) ? [] : [past]), /ie$/.test(k) ? '' : `${stem}ing`]) if (f && !index.has(f) && !FORMS_APART.has(f)) for (const [id, cost] of m) put(f, id, cost);
+}
+// "taller", "tallest": 更高 and 最高 where the dictionary has them, then what stands for "tall".
+const ADJECTIVES = 'tall wide old young small large cold warm cool long short strong weak fast slow quick soft hard deep high low cheap rich poor light dark bright clean dirty sweet sour thick loud quiet safe strange simple easy happy busy heavy early late pretty ugly lazy healthy funny angry hungry tasty noisy dry wet new smart clever kind nice near close full calm sharp clear dense fresh brave tough rough smooth narrow great fair fine sick smelly shiny crazy lucky wise rare tight loose mild steep plain neat bold harsh strict firm sad mad dim slim tiny lonely friendly tidy messy spicy salty oily windy cloudy rainy cute stupid dull hot big thin fat good bad'.split(' ');
+for (const k of new Set(ADJECTIVES)) {
+  const m = spare.get(k);
+  if (!m) { console.error(`${k}: tidak ada`); continue; }
+  const stem = /e$/.test(k) ? k.slice(0, -1) : /[^aeiou]y$/.test(k) ? `${k.slice(0, -1)}i` : /^[^aeiou]*[aeiou][^aeiouwxy]$/.test(k) ? k + k.at(-1) : k;
+  for (const [f, w] of k === 'good' ? [['better', '更'], ['best', '最']] : k === 'bad' ? [['worse', '更'], ['worst', '最']] : [[`${stem}er`, '更'], [`${stem}est`, '最']]) {
+    if (seen.has(f) || (spare.has(f) && /er$/.test(f))) continue; // cooler, dryer: things; closer, longer stand in the list of corrections
+    const top = [...m].sort((a, b) => a[1] - b[1]);
+    const more = top.slice(0, 4).map(([id]) => `${w}${id.split('|')[0]}`).filter((h) => rows.has(h));
+    more.forEach((h, i) => put(f, h, -60 + i));
+    top.slice(0, 6).forEach(([id, cost]) => put(f, id, cost + 1));
+  }
 }
 const best = (m) => {
   const l = [...m].sort((a, b) => a[1] - b[1]); const top = l.find((x) => x[1] > -40)?.[1] ?? 0;

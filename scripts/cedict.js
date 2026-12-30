@@ -225,7 +225,7 @@ for (const line of readFileSync(join(root, 'scripts', 'cedict-fix.tsv'), 'utf8')
     else next = m.split(' / ').map((x) => x.split('; ').filter((y) => y !== old).join('; ')).filter(Boolean).join(' / ');
     if (next !== m && next) { w.defs = [...new Set(next.split(' / '))]; done++; }
   }
-  if (done !== 1) { stale++; console.error(`cedict-fix.tsv: ${k} "${old}" cocok ${done} kali`); }
+  if (done !== 1) { stale++; console.error(`cedict-fix.tsv: ${k} "${old}" cocok ${done} kali; teksnya: ${(byHanzi.get(h) || []).map((x) => `${x.p}: ${x.defs.join(' / ')}`).join(' || ')}`); }
 }
 if (stale) process.exit(1);
 // Labels and abbreviations that many entries still have in English.
@@ -236,6 +236,16 @@ const RULES = [
   [/\(baseball dll\)/g, '(bisbol dll)'], [/\bbound form\b/g, 'bentuk terikat'],
   [/(?<![\w.])sb(?![\w.])/g, 'seseorang'], [/(?<![\w.])sth(?![\w.])/g, 'sesuatu'],
   [/^see (?=\p{Script=Han})/u, 'lihat '],
+  // "(coll.)" and "(literary)" that were translated as something else.
+  [/\((?:pengucapan|cakapan|kependekan)\)/g, '(percakapan)'], [/\(literasi\)/g, '(sastra)'],
+  // A measure word ("classifier") is a kata penggolong, not a klasifikasi.
+  [/(?<!kata )\b(?:pengklasifikasi|klasifikasi|klasifier|penggolong) untuk\b/g, 'kata penggolong untuk'],
+  [/(?<!kata )\bklasifi(?:er|kator)\b(?= ?untuk)/g, 'kata penggolong'], [/\(?\bklasif(?:ier|ikator)\)?: ?(?=\p{Script=Han}|sejumput|segenggam)/gu, 'kata penggolong: '],
+  [/\bklasifier: (?=kelompok)/g, 'kata penggolong: '], [/\bB:(?=\p{Script=Han})/gu, 'kata penggolong: '],
+  // "untuk menunggu" for the English "to wait": the verb alone.
+  [/(^|; )((?:\((?!tiruan bunyi)[^)]*\) )*)untuk (?=(?:me[lmnrwy]|ber(?!jaga-jaga))\p{L}|(?:terlibat|pindah|singgah|pulih|hidup|kembali|bangkit|mulai|saling|terus|tidak|gagal|maju|keluar|masuk|percaya|diam|tetap|belajar|pecah|muncul|stabil|rontok|lepas landas)(?!\p{L}))/gu, '$1$2'],
+  // "mendinginkan atau mendinginkan" for "to chill or cool".
+  [/(?<![\p{L}-])(\p{L}{4,})(?:, \1)* atau \1(?![\p{L}-])/gu, '$1'],
   [/\b(\p{Lu}[\p{L}'’]+) City (?=\p{Script=Han})/gu, 'Kota $1 '],
   // Counties in Tiongkok are kabupaten; the English ones stay.
   [/\bkota tingkat county\b/g, 'kota setingkat kabupaten'], [/\bcounty(?= Inggris)/g, 'county di'],
@@ -247,10 +257,33 @@ const BAKU = {
   coklat: 'cokelat', hutang: 'utang', mempesona: 'memesona', terlantar: 'telantar', karir: 'karier', pengrajin: 'perajin', mempengaruhi: 'memengaruhi',
   elit: 'elite', nafas: 'napas', sutera: 'sutra', kwitansi: 'kuitansi', ekstrim: 'ekstrem', respon: 'respons', perangko: 'prangko', kaos: 'kaus',
   seksama: 'saksama', satay: 'sate', mengkomunikasikan: 'mengomunikasikan', walikota: 'wali kota', teoritis: 'teoretis', sendal: 'sandal',
-  rejeki: 'rezeki', kadaluarsa: 'kedaluwarsa', goncangan: 'guncangan',
+  rejeki: 'rezeki', kadaluarsa: 'kedaluwarsa', goncangan: 'guncangan', Perancis: 'Prancis', mentolerir: 'menoleransi',
+  personil: 'personel', hirarki: 'hierarki', kadaluwarsa: 'kedaluwarsa', termasyur: 'termasyhur', khidmad: 'khidmat', eunuk: 'kasim',
+  // Typing mistakes and foreign spellings of CC-CIDICT.
+  garisun: 'garnisun', teralahkan: 'terkalahkan', mengkrtik: 'mengkritik', eupemistik: 'eufemistik', semapor: 'semafor', sinekdoki: 'sinekdoke',
+  transseksual: 'transeksual', encing: 'kencing', kriting: 'keriting', dublikat: 'duplikat', materai: 'meterai', sangggul: 'sanggul',
+  kameli: 'kamelia', rumbutan: 'rambutan', flaminggo: 'flamingo', kepudang: 'kepodang', sardin: 'sarden', hyena: 'hiena', ensembel: 'ansambel',
+  hareem: 'harem', kelasik: 'klasik', sadle: 'sadel', varians: 'varian', ellipsoid: 'elipsoid', aberrasi: 'aberasi', irradiasi: 'iradiasi',
+  macerasi: 'maserasi', tinctur: 'tingtur', menthol: 'mentol', gabbro: 'gabro', trifthong: 'triftong', mammografi: 'mamografi', musicolog: 'musikolog',
+  palaeontologi: 'paleontologi', dacron: 'dakron', millibar: 'milibar', tartarat: 'tartrat', nitrogiliserin: 'nitrogliserin', koloptil: 'koleoptil',
+  kuininn: 'kuinin', bismuth: 'bismut', molybdenum: 'molibdenum', cesium: 'sesium', francium: 'fransium', lanthanum: 'lantanum', neodymium: 'neodimium',
+  thorium: 'torium', rhodium: 'rodium', rhenium: 'renium', californium: 'kalifornium', candela: 'kandela', azimuth: 'azimut', bizar: 'aneh',
 };
 RULES.push([new RegExp(`(?<![\\p{L}-])(${Object.keys(BAKU).join('|')})(?![\\p{L}-])`, 'gu'), (m) => BAKU[m]]);
-for (const w of words.values()) w.defs = [...new Set(w.defs.map((d) => RULES.reduce((x, [re, to]) => x.replace(re, to), d)))];
+// k and p melt after me-: mengonsumsi, memopulerkan (KBBI); not mengkaji, mengkudu, and not before another consonant.
+RULES.push([/(?<!\p{L})mengk(?=[aeiou])(?!aji|udu)/gu, 'meng'], [/(?<!\p{L})memp(?=o(?:pul|sis|li|sting|skan))/gu, 'mem']);
+// "(bentuk terikat) mengirim; mengirim" and "plastik; plastik (istilah umum …)": two English words that got
+// the same translation. Said once.
+const once = (d) => {
+  const parts = d.split('; '); const bare = (x) => x.replace(/^(\([^)]*\) )+/, '');
+  if (parts.some((x) => x.split('(').length !== x.split(')').length)) return d;
+  return parts.map((x, i) => {
+    if (parts.some((y, j) => j < i && bare(y) === x)) return '';
+    const longer = parts.find((y, j) => j > i && y.startsWith(`${bare(x)} (`) && y.endsWith(')'));
+    return longer ? x.replace(bare(x), () => longer) : x;
+  }).filter((x, i, all) => x && !all.some((y, j) => j < i && bare(y) === x)).join('; ');
+};
+for (const w of words.values()) w.defs = [...new Set(w.defs.map((d) => once(RULES.reduce((x, [re, to]) => x.replace(re, to), d))))];
 // Meanings about Indonesia first: 泗水 is Surabaya before the Si River in Shandong.
 for (const w of words.values()) {
   const id = w.defs.filter((d) => /Indonesia/.test(d));

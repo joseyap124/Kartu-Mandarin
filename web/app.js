@@ -1117,7 +1117,7 @@ function deckView(d) {
   app.innerHTML = `${setTop(d, '', { back: listBack, actions: `<a class="icon" href="#edit/${esc(d.id)}" aria-label="Ubah set">${icon('edit')}</a>` })}
   <div class="page">
     <p class="dmeta">${n} kartu${d.desc ? ` · ${esc(d.desc)}` : ''}</p>
-    ${n ? `<div class="preview" id="preview" aria-label="Pratinjau kartu">${d.cards.slice(0, 60).map((c) => `<button type="button" class="pcard" data-pid="${esc(c.id)}" aria-label="Balik kartu ${esc(c.h)}"><span class="pf"><span class="hzb">${hz(c)}</span><span class="pyb">${py(c.p)}</span></span><span class="pb">${cardImg(c)}<span class="mb">${esc(c.m)}</span></span></button>`).join('')}</div>
+    ${n ? `<div class="preview" id="preview" aria-label="Pratinjau kartu">${d.cards.slice(0, 60).map((c) => `<button type="button" class="pcard" data-pid="${esc(c.id)}" aria-label="Balik kartu ${esc(c.h)}"><span class="pf"><span class="hzb${c.h.length > 14 ? ' xs' : c.h.length > 5 ? ' sm' : ''}">${hz(c)}</span><span class="pyb">${py(c.p)}</span></span><span class="pb">${cardImg(c)}<span class="mb${c.m.length > 60 ? ' sm' : ''}">${esc(c.m)}</span></span></button>`).join('')}</div>
     <p class="pnote">Ketuk untuk membalik · <a href="#flash/${esc(d.id)}">layar penuh</a></p>
     ${(() => {
       const left = n - m;
@@ -1132,7 +1132,7 @@ function deckView(d) {
       ${mode(`#test/${d.id}`, 'test', 'Tes', 'Soal campuran dengan nilai')}
       ${mode(`#match/${d.id}`, 'match', 'Cocokkan', d.best ? `Rekor ${(d.best / 1000).toFixed(1)} detik` : 'Adu kecepatan')}
       ${mode(`#listen/${d.id}`, 'ear', 'Dengar', 'Menyimak, lalu memilih kata')}
-      ${mode(`#tones/${d.id}`, 'tone', 'Nada', 'Menentukan nada 1–4')}
+      ${mode(`#tones/${d.id}`, 'tone', 'Nada', 'Memilih nada yang tepat')}
       ${mode(`#write/${d.id}`, 'pen', 'Tulis', 'Menulis hanzi, per goresan atau bebas')}
     </div>
     ${levelIn(d.src) ? `<a class="folder pathrow" href="#bab/${levelIn(d.src)}"><span class="fmark">${icon('path')}</span><span><b>Belajar per bab</b><small>Dialog, kata baru, tata bahasa, dan tes</small></span>${icon('right')}</a>` : ''}
@@ -4781,7 +4781,7 @@ function sinkSheet() {
   const d = $('#sheet');
   if (!d?.open || d.classList.contains('down')) return;
   d.classList.add('down');
-  setTimeout(() => { d.close(); d.remove(); }, calm() ? 0 : 170);
+  setTimeout(() => { d.close(); d.remove(); }, calm() ? 0 : 200);
 }
 /** A sheet that comes up over the map. `still`: it is there at once, with the screen. */
 function openSheet(html, { ch = '', still = false } = {}) {
