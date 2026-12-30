@@ -5,8 +5,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import {
-  CHAPTERS, buildable, carryOver, currentChapter, evenly, examplesOf, familiar, flowOf, goalsOf, hearable, inParts, known, linesOf, meantBy, nextPart, nextStep, noteStep, noted, roleOf,
-  partCount, partsOf, passedIn, starsIn, patternsOf, piecesOf, rolePlan, sentencePlan, stagesOf, starsFor, starsOf, stepAt, stepsDone, storyOrder, storyPart, testPlan, textCards, textDone,
+  CHAPTERS, buildable, byEar, carryOver, currentChapter, evenly, examplesOf, familiar, flowOf, goalsOf, hearable, inParts, known, linesOf, meantBy, nextPart, nextStep, noteStep, noted, roleOf,
+  partCount, partsOf, passedIn, starsIn, patternsOf, piecesOf, rolePlan, sentencePlan, stagesLeft, stagesOf, starsFor, starsOf, stepAt, stepsDone, storyOrder, storyPart, testPlan, textCards, textDone,
   wordChoices, wordPlan,
 } from '../web/lib/lesson.js';
 import { answersOf, isPerson, tileCount } from '../web/lib/sentence.js';
@@ -336,8 +336,18 @@ test('teks yang selesai: adegan, bagian kata, kata yang sudah dikenal, dan pola'
   const cards = cardsOf(ch).map((x, k) => ({ id: ids[k], lv: 0, reps: 0, h: x.h }));
   const mine = textCards(ch, 0, cards); const parts = partsOf(mine);
   assert.equal(parts.length, partCount(n));
-  assert.deepEqual(textDone(ch, 0, {}, cards), { cerita: false, kata: false, tata: false });
-  assert.deepEqual(textDone(ch, 0, { va: parts.length, ga: 1 }, cards), { cerita: false, kata: true, tata: true });
+  assert.deepEqual(textDone(ch, 0, {}, cards), { kata: false, dengar: false, cerita: false, tata: false });
+  assert.deepEqual(textDone(ch, 0, { va: parts.length, ga: 1 }, cards), { kata: true, dengar: false, cerita: false, tata: true });
+  assert.deepEqual(textDone(ch, 0, { la: 1 }, cards), { kata: false, dengar: true, cerita: false, tata: false });
+  assert.equal(textDone(ch, 0, { ca: 1 }, cards).dengar, true, 'read in a version before there was Dengar');
+  // What is left, in the order it is learned; the role last, also when everything else came from an older version.
+  const all = stagesOf(ch, 0);
+  assert.deepEqual(all, ['kata', 'dengar', 'cerita', 'tata', 'peran']);
+  assert.deepEqual(stagesLeft(ch, 0, {}, cards), all);
+  assert.deepEqual(stagesLeft(ch, 0, { va: parts.length, la: 2 }, cards), all.slice(2));
+  assert.deepEqual(stagesLeft(ch, 0, { ca: 1 }, cards), ['kata', 'tata', 'peran']);
+  assert.deepEqual(stagesLeft(ch, 0, { va: parts.length, ca: 1, ga: 1 }, cards), ['peran']);
+  assert.deepEqual(stagesLeft(ch, 0, { va: parts.length, ca: 1, ga: 1, pa: 1 }, cards), []);
   assert.equal(textDone(ch, 0, { va: parts.length - 1, ca: 1 }, cards).kata, false);
   assert.equal(textDone(ch, 0, { va: parts.length }, []).kata, true, 'finished, then a set was deleted');
   assert.equal(textDone(ch, 0, {}, cards, true).cerita, true, 'the questions were answered in Bacaan');
@@ -460,13 +470,14 @@ test('bab berisi beberapa teks: setiap teks punya kata, percakapan atau bacaan, 
 });
 
 test('bab: urutan pelajaran, yang selesai, dan yang berikutnya', () => {
-  assert.deepEqual(flowOf(LESSONS[0]), ['pinyin', 'teks-1', 'teks-2', 'teks-3', 'kalimat', 'tes']);
+  assert.deepEqual(flowOf(LESSONS[0]), ['teks-1', 'pinyin', 'teks-2', 'teks-3', 'kalimat', 'tes']);
   for (const c of LESSONS) {
     assert.deepEqual([Boolean(c.py), Boolean(c.hz)], [c.lv === 1, c.lv > 1 || c.n > 6], c.id);
     const flow = flowOf(c);
     assert.equal(flow.length, c.tx.length + 2 + Boolean(c.py) + Boolean(c.hz));
     assert.equal(flow.indexOf('hanzi') < 0, !c.hz);
-    c.tx.forEach((x, k) => assert.deepEqual(stagesOf(c, k), ['cerita', ...(x.w ? ['kata'] : []), ...(patternsOf(c, k).length ? ['tata'] : []), ...(x.d || x.rp ? ['peran'] : [])], c.id));
+    assert.deepEqual([flow[0], stagesOf(c, 0)[0]], ['teks-1', 'kata'], 'every chapter begins with words');
+    c.tx.forEach((x, k) => assert.deepEqual(stagesOf(c, k), [...(x.w ? ['kata'] : []), 'dengar', 'cerita', ...(patternsOf(c, k).length ? ['tata'] : []), ...(x.d || x.rp ? ['peran'] : [])], c.id));
   }
   const ch = LESSONS.find((c) => c.lv === 4); const flow = flowOf(ch); const went = (p) => nextStep(ch, stepsDone(ch, p));
   assert.deepEqual(flow, ['teks-1', 'teks-2', 'teks-3', 'teks-4', 'hanzi', 'kalimat', 'tes']);
@@ -474,9 +485,12 @@ test('bab: urutan pelajaran, yang selesai, dan yang berikutnya', () => {
   assert.deepEqual([noted('v', 0), noted('r', 3)], ['va', 'rd']);
   assert.deepEqual([went({}), went({ sa: 2 }), went({ sa: 3, sb: 3, sc: 3, sd: 3 }), went({ z: 3 }), went({ d: 1, t: 90 })], ['teks-1', 'teks-2', 'hanzi', 'kalimat', 'teks-1']);
   assert.equal(went({ sa: 1, sb: 1, sc: 1, sd: 1, z: 1, k: 1, d: 1 }), undefined);
+  // Pinyin came first until 2.0.19: whoever did only that is sent to the first text, not past it.
+  const one = LESSONS[0]; const from = (p) => nextStep(one, stepsDone(one, p));
+  assert.deepEqual([from({}), from({ y: 3 }), from({ sa: 3 }), from({ sa: 3, y: 3 }), from({ sa: 3, sb: 3 }), from({ sa: 3, sb: 3, sc: 3, k: 1, d: 1 })], ['teks-1', 'teks-1', 'pinyin', 'teks-2', 'teks-3', 'pinyin']);
   assert.equal(stepsDone(ch, { va: 9, ca: 1, ga: 1 })[0], true, 'all stages finished in an older version, which had no stars');
   // The names under which this is saved are letters only: versions before 2.0.8 keep nothing else.
-  for (const k of [0, 1, 2, 3]) for (const x of 'vcgprs') assert.match(noted(x, k), /^[a-z]{1,8}$/);
+  for (const k of [0, 1, 2, 3]) for (const x of 'vlcgprs') assert.match(noted(x, k), /^[a-z]{1,8}$/);
 });
 
 test('bintang: dari jawaban yang langsung benar, dan nol untuk yang selesai di versi lama', () => {
@@ -492,6 +506,11 @@ test('bintang: dari jawaban yang langsung benar, dan nol untuk yang selesai di v
     const all = Object.fromEntries([['t', 100], ['d', 1], ['y', ch.py ? 3 : 0], ['z', ch.hz ? 3 : 0], ['sk', 3], ...ch.tx.map((_, k) => [noted('s', k), 3])]);
     assert.equal(starsIn(ch.lv, { [ch.id]: all }), flowOf(ch).length * 3);
   }
+});
+
+test('Dengar: satu pertanyaan dijawab dengan telinga hanya bila teksnya punya lebih dari satu', () => {
+  const a = { q: 'a' }; const b = { q: 'b' };
+  assert.deepEqual([byEar([]), byEar([a]), byEar([a, b])], [null, null, a]);
 });
 
 test('peta: jumlah dan nomor bab tiap tingkat sama dengan datanya', () => {

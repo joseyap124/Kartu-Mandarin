@@ -73,7 +73,7 @@ test('the start: Beranda is drawn once and whole, also when the list of sets com
 test('a page that needs its data slides in with it, and only a long wait shows that something is loading', async () => {
   const { page, errors } = await open(420);
   // What every lesson needs is there: only the data of the level is late.
-  await goTo(page, '#langkah/hsk1-43-teks-1', '.l-title');
+  await goTo(page, '#langkah/hsk1-43-teks-1', '.l-cards');
   let ms = 130;
   await page.route(/lessons-[45]\.json/, async (r) => { await late(ms); await r.continue(); });
   /** For every frame until the page stands: whether it says that it is loading. */
@@ -82,10 +82,10 @@ test('a page that needs its data slides in with it, and only a long wait shows t
     const step = () => { all.push(Boolean(document.querySelector('#app .wait'))); const now = document.querySelector(`#app ${sel}`); if (now && now !== before && !document.documentElement.dataset.way) ok(all); else requestAnimationFrame(step); };
     location.hash = h; requestAnimationFrame(step);
   }), [hash, ready]);
-  assert.ok(!(await film('#langkah/hsk4-31-teks-1', '.l-title')).includes(true), 'the data was there a moment later: nothing empty slid in');
+  assert.ok(!(await film('#langkah/hsk4-31-teks-1', '.l-cards')).includes(true), 'the data was there a moment later: nothing empty slid in');
   await goTo(page, '#read/1', '.rlist a');
   ms = 900;
-  assert.ok((await film('#langkah/hsk5-01-teks-1', '.l-vista')).includes(true), 'the tap is answered even when the data takes long');
+  assert.ok((await film('#langkah/hsk5-01-teks-1', '.l-cards')).includes(true), 'the tap is answered even when the data takes long');
   // Belajar is a tab: its scenery stands at once, and the chapters come onto it.
   await page.route(/lessons-6\.json/, async (r) => { await late(400); await r.continue(); });
   await goTo(page, '#read/1', '.rlist a');

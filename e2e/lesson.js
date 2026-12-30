@@ -32,7 +32,7 @@ export const look = (page) => page.evaluate(async () => {
   const has = (s) => Boolean(stage.querySelector(s));
   const plain = (e) => { if (!e) return ''; const c = e.cloneNode(true); c.querySelectorAll('rt, kbd, .l-lbl, .expy').forEach((x) => x.remove()); return c.textContent.trim(); };
   const text = (s) => plain(stage.querySelector(s));
-  const kind = [['akhir', '.finish'], ['kartu', '.l-cards'], ['jodoh', '.l-match'], ['rangkai', '.l-swap'], ['peran-pilih', '.l-replies'], ['peran-ucap', '.l-aloud'], ['judul', '.l-title'], ['adegan-soal', '.l-scene .opts'],
+  const kind = [['akhir', '.finish'], ['kartu', '.l-cards'], ['jodoh', '.l-match'], ['rangkai', '.l-swap'], ['peran-pilih', '.l-replies'], ['peran-ucap', '.l-aloud'], ['dengar', '.l-hear'], ['judul', '.l-title'], ['adegan-soal', '.l-scene .opts'],
     ['adegan', '.l-scene'], ['gambar', '.l-pics'], ['baca', '#tale'], ['susun', '.bank'], ['ucap', '#aloud'], ['tata', '.gexp'], ['isi', '.gramq'], ['paham', '.ask'], ['simak', '.opts.one'], ['suara', '#slow'], ['hanzi', '.mean']].find(([, s]) => has(s))?.[0] || 'arti';
   let picture = -1;
   if (kind === 'gambar') {
@@ -54,7 +54,7 @@ function rightOption(s, { ch, qs, cards, sentences, lines, role }) {
   if (s.kind === 'arti') return cards.filter((c) => c.h === s.word).map((c) => of(shortMeaning(c.m))).find((k) => k >= 0) ?? -1; // 花 has two cards
   if (s.kind === 'hanzi') return of(cards.find((c) => c.m === s.mean && s.opts.includes(c.h))?.h); // 星期天 and 星期日 mean the same
   if (s.kind === 'suara') return of(s.said);
-  if (s.kind === 'paham' || s.kind === 'adegan-soal') { const q = qs.find((x) => x.q === s.ask); return of(q.o[q.a]); }
+  if (['paham', 'adegan-soal', 'dengar'].includes(s.kind)) { const q = qs.find((x) => x.q === s.ask); return of(q.o[q.a]); }
   if (s.kind === 'tata') return of(ch.g.find((g) => g.q[0] === s.ask).q[1][0][0]);
   if (s.kind === 'isi') { const right = (ex) => ex[5][0].map((w) => w[0]).join(''); return ch.g.flatMap((g) => g.x).filter((ex) => ex[2] === s.tr).map((ex) => of(right(ex))).find((k) => k >= 0) ?? -1; }
   if (s.kind === 'peran-pilih') return s.opts.findIndex((o) => [...role, ...lines].some((l) => l.tr === s.ask && same(l.zh, o)));

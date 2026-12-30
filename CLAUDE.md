@@ -177,12 +177,15 @@ dari set HSK (`k`: set → nomor kartu; `h`: hanzinya) dan ceritanya dari `readi
 “Anda bisa …”, situasi, dan tata bahasa yang muncul di cerita: `scripts/bab/hsk<n>.txt` (format di awal `scripts/bab.py`) → `web/lessons-<n>.json`, satu berkas per
 tingkat yang baru diambil saat tingkat itu dibuka. Gambar, warna, tokoh, dan teksnya milik sendiri: jangan meniru aplikasi lain.
 
-Pelajaran sebuah bab (`flowOf()`), alamatnya `#langkah/hsk4-31-<nama>`:
+Pelajaran sebuah bab (`flowOf()`), alamatnya `#langkah/hsk4-31-<nama>`. **Urutannya satu dan sama untuk semua orang** (permintaan pemilik: orang harus tahu mulai dari mana,
+bukan memilih): Dialog 1 → Pinyin (HSK 1; sesudah kata pertama dikenal) → Dialog 2, 3, … → Hanzi → Susun kalimat → Tes. Setiap dialog punya lima tahap yang selalu berurutan (`stagesOf()`):
+**1 Kosakata → 2 Dengar** (dialog yang sama tanpa teks, dengan satu soal) **→ 3 Baca** (dialog itu lagi, dengan teks) **→ 4 Pola → 5 Bicara**. Tanda "Mulai di sini" / "Lanjut di sini" (`flag()`) menandai
+satu-satunya langkah berikutnya di peta, di lembar bab, dan di tombolnya; jangan menambah pilihan urutan.
 
 | Nama | Isi | Data |
 |---|---|---|
 | `pinyin` | HSK 1 (15 bab): dengar, rakit suku kata, nada, ejaan, ucapkan | `scripts/bab/pinyin.txt` → `web/writing.json` |
-| `teks-1` … | satu per teks (HSK 5–6: satu per bagian cerita): adegan → kata → pola → main peran (`stagesOf()`; di HSK 5–6 sekali, sesudah bagian terakhir) | cerita, kata, dan pola bab; `scripts/bab/peran-<n>.txt` → `web/roles.json` |
+| `teks-1` … | satu per teks (HSK 5–6: satu per bagian cerita): kata → dengar → baca → pola → main peran (`stagesOf()`; main peran di HSK 5–6 sekali, sesudah bagian terakhir) | cerita, kata, dan pola bab; `scripts/bab/peran-<n>.txt` → `web/roles.json` |
 | `hanzi` | HSK 1 bab 7–15 dan HSK 2–6: goresan, radikal, bunyi, hanzi mirip, dua bacaan | `scripts/bab/hanzi-<n>.txt` → `web/writing.json` |
 | `kalimat` | menyusun dan mengucapkan kalimat bab itu | cerita dan contoh kartu |
 | `tes` | 10–15 soal, lulus mulai 80% | |
@@ -213,7 +216,7 @@ Pelajaran sebuah bab (`flowOf()`), alamatnya `#langkah/hsk4-31-<nama>`:
   Bila teks `bab1.txt` … `bab4.txt` diubah, setiap kata harus tetap di babnya: jangan memakai kata dari bab sesudahnya, dan jangan menghapus satu-satunya pemakaian sebuah kata baru di babnya.
 - Bab berisi beberapa teks (`tx`, HSK 1–4), masing-masing dengan kata, teks, soal, dan satu pola dari teks itu (dua di teks kedua bab 4 dan teks pertama bab 7 HSK 1; `patternsOf()`): tiga dialog di HSK 1, tiga dialog dan satu bacaan di HSK 2 dan 3, dua dialog dan
   dua bacaan di HSK 4. Kata baru per teks paling sedikit 2, 1, 4, dan 6 (`LEAST` di `bab.py`; HSK 2 hanya punya 200 kata untuk 60 teks), paling banyak 20; dua soal per teks (di bab pertama HSK 1 kadang satu).
-  Satu teks adalah satu pelajaran. Progresnya disimpan per tahap, sehingga pelajaran yang ditinggalkan dilanjutkan dari tahap berikutnya: `ca` adegan, `va` bagian kata, `ga` pola, `pa` main peran, `ra` soal benar, `sa` bintang untuk teks 1,
+  Satu teks adalah satu pelajaran. Progresnya disimpan per tahap, sehingga pelajaran yang ditinggalkan dilanjutkan dari tahap berikutnya: `va` bagian kata, `la` dengar (1 didengar, 2 soalnya benar), `ca` baca, `ga` pola, `pa` main peran, `ra` soal benar, `sa` bintang untuk teks 1,
   `cb` … untuk teks 2 (`noted()`; hanya huruf, sebab versi lama membuang kunci lain). Alamat langkah versi lama (`kata-2`, `cerita-2`, `tata-2`) membuka `teks-2`. Bacaan, Simak cerita, dan Simulasi memakai judul dan pembicara teks yang sama (`textsOf()`, `storySentences()`).
 - Id bab tidak pernah dipakai ulang untuk bab lain (progres tersimpan di `S.path[id]`). Tingkat yang ditulis baru melanjutkan nomornya: HSK 1 `hsk1-41` … `hsk1-55`
   (sebelumnya `01`–`19` sampai 2.0.5 dan `21`–`40` sampai 2.0.8), HSK 2 `hsk2-21` … `hsk2-35` (`01`–`15`), HSK 3 `hsk3-31` … `hsk3-48` (`01`–`21`), HSK 4 `hsk4-31` … `hsk4-50` (`01`–`29`).

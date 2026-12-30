@@ -4,13 +4,15 @@
 // chapter takes its words from several (ch.k: set → card numbers).
 //
 // A chapter has a lesson for each of its texts (ch.tx; HSK 5 and 6: for each part of its one long story), then one that
-// builds and says sentences, and the test. Some begin with a Pinyin lesson (ch.py) or have one about hanzi (ch.hz). The
-// lesson of a text goes through stages: the scene, its words, its patterns, and a role to play in a dialogue. Each of
-// them is saved when it is finished, so that a lesson left halfway goes on there.
+// builds and says sentences, and the test. Some have a Pinyin lesson (ch.py), after the first text, when a few words are
+// known, or one about hanzi (ch.hz). The lesson of a text always takes the same stages in the same order: its words,
+// hearing it without the text, reading it, its patterns, and a role to play. Each of them is saved when it is finished,
+// so that a lesson left halfway goes on there.
 //
 // Saved per chapter in S.path['hsk5-03'], numbers only, so that two devices merge by the larger one. A letter tells the
 // texts apart: va, ca, ga are the words (in parts), scene and patterns of the first one, vb … those of the second.
 //   v?, c?, g?, p?  stages of a text finished (words: how many parts)     r?   questions about it answered right
+//   l?  it was heard without the text (1), and the question about it answered right (2); not there until 2.0.19
 //   s?, sk          stars of a text, of the sentences (1–3)               y, z   stars of Pinyin, of hanzi
 //   k   the sentences finished (1)     t   best score of the test, percent     d   when it was passed
 //   at  last time something was finished
@@ -43,14 +45,17 @@ const LESSON_STAR = /^(s[a-z]|y|z)$/; // sa, sb … of the texts, sk of the sent
 /** All stars earned in the chapters of a level: those of their lessons and of their tests. */
 export const starsIn = (lv, path = {}) => pathIn(lv, path).reduce((sum, p) => sum + starsOf('tes', p) + Object.keys(p).reduce((n, k) => n + (LESSON_STAR.test(k) ? Math.min(3, p[k]) : 0), 0), 0);
 
-/** The lessons of a chapter in the order they are taken: pinyin, teks-1, teks-2 …, hanzi, kalimat, tes. */
-export const flowOf = (ch) => [...(ch.py ? ['pinyin'] : []), ...ch.tx.map((_, k) => `teks-${k + 1}`), ...(ch.hz ? ['hanzi'] : []), 'kalimat', 'tes'];
+/** The lessons of a chapter in the order they are taken: teks-1, pinyin, teks-2 …, hanzi, kalimat, tes. */
+export function flowOf(ch) {
+  const [first, ...more] = ch.tx.map((_, k) => `teks-${k + 1}`);
+  return [first, ...(ch.py ? ['pinyin'] : []), ...more, ...(ch.hz ? ['hanzi'] : []), 'kalimat', 'tes'];
+}
 /** "teks-2" → ['teks', 1]: the kind of lesson and the number of its text, counted from 0; undefined for one of the whole chapter. */
 export const stepAt = (name) => { const [step, n] = name.split('-'); return [step, n ? n - 1 : undefined]; };
 /** Is the chapter one long story, learned in parts (HSK 5 and 6)? Its parts have no title of their own. */
 export const inParts = (ch) => ch.tx[0].t === undefined;
-/** The stages of the lesson of text `k`. */
-export const stagesOf = (ch, k) => ['cerita', ...(ch.tx[k].w ? ['kata'] : []), ...(patternsOf(ch, k).length ? ['tata'] : []), ...(ch.tx[k].d || ch.tx[k].rp ? ['peran'] : [])];
+/** The stages of the lesson of text `k`: its words, hearing it, reading it (cerita), its patterns, a role. */
+export const stagesOf = (ch, k) => [...(ch.tx[k].w ? ['kata'] : []), 'dengar', 'cerita', ...(patternsOf(ch, k).length ? ['tata'] : []), ...(ch.tx[k].d || ch.tx[k].rp ? ['peran'] : [])];
 
 const mixed = (list, rand) => list.map((x) => [rand(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 
@@ -104,17 +109,24 @@ export function meantBy(table, goal) {
 }
 
 /**
- * Which stages of text `k` are finished: { cerita, kata, tata }. `cards`: the learner's cards of the chapter's words (none
- * as long as a set of them is missing), `read`: the story's questions were answered in Bacaan. Words known from another
- * mode count too.
+ * Which stages of text `k` are finished: { kata, dengar, cerita, tata }. `cards`: the learner's cards of the chapter's words
+ * (none as long as a set of them is missing), `read`: the story's questions were answered in Bacaan. Words known from
+ * another mode count too, and a text that was read need not be heard first.
  */
 export function textDone(ch, k, p = {}, cards = [], read = false) {
   const long = inParts(ch); const list = textCards(ch, k, cards); const { w } = ch.tx[k];
+  const cerita = read || Boolean(p[noted('c', k)]) || (long && (p.c || 0) > k);
   return {
-    cerita: read || Boolean(p[noted('c', k)]) || (long && (p.c || 0) > k),
     kata: !w || (p[noted('v', k)] || 0) >= partCount(list.length || w) || (list.length > 0 && list.every(known)) || (long && (p.v || 0) >= partCount(ch.w)),
+    dengar: cerita || Boolean(p[noted('l', k)]),
+    cerita,
     tata: Boolean(p[noted('g', k)]) || !patternsOf(ch, k).length || (long && Boolean(p.g)),
   };
+}
+/** The stages of text `k` that are left, in their order; the last one is the role, as long as it was not played. */
+export function stagesLeft(ch, k, p = {}, cards = [], read = false) {
+  const did = { ...textDone(ch, k, p, cards, read), peran: Boolean(p[noted('p', k)]) };
+  return stagesOf(ch, k).filter((s) => !did[s]);
 }
 /** For each lesson of flowOf(ch) whether it is finished. A role is only for who wants more: a text is finished without it. */
 export function stepsDone(ch, p = {}, cards = [], read = false) {
@@ -124,10 +136,13 @@ export function stepsDone(ch, p = {}, cards = [], read = false) {
     return Boolean(p[{ pinyin: 'y', hanzi: 'z', kalimat: 'k', tes: 'd' }[step]]);
   });
 }
-/** The lesson to go on with: the first open one after the last that is finished, else the first open one; undefined when all are. */
+/**
+ * The lesson to go on with: the first open one after the last that is finished, else the first open one; undefined when
+ * all are. Pinyin does not count for that: until 2.0.19 it came before the first text.
+ */
 export function nextStep(ch, done) {
   const flow = flowOf(ch);
-  const last = done.lastIndexOf(true);
+  const last = flow.reduce((at, name, k) => (done[k] && name !== 'pinyin' ? k : at), -1);
   return flow.find((_, k) => k > last && !done[k]) || flow[done.indexOf(false)];
 }
 
@@ -263,6 +278,9 @@ export function storyPart(ch, story, lines, k) {
   const from = ch.c.slice(0, k).reduce((sum, n) => sum + n, 0);
   return { lines: lines.slice(from, from + ch.c[k]), qs: ch.cq[k].map(([q, at]) => ({ ...(typeof q === 'number' ? story.q[q] : q), at: lines[at] })) };
 }
+
+/** The question to answer by ear, before the text is seen: the first of several. The only one of a text waits for the line that answers it. */
+export const byEar = (qs) => (qs.length > 1 ? qs[0] : null);
 
 /**
  * The role to play in a dialogue: { me, turns: [{ line, before, opts }] }. `me` is who the learner speaks for: Ani where

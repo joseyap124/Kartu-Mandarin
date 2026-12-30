@@ -1,7 +1,7 @@
 // Browser tests: Hong Hong, the red panda, and the movement of screens, cards and answers.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, countIs, exactOpt, lastSaid, landed, visit } from './helpers.js';
+import { URL, browser, open, seed, skipWelcome, stubSpeech, shot, noOverflow, deckId, countIs, exactOpt, lastSaid, landed, visit } from './helpers.js';
 
 /** Every Hong Hong that can be seen now: its mood and where it is. */
 const seen = (page) => page.evaluate(() => [...document.querySelectorAll('.hong')].map((el) => {
@@ -218,8 +218,12 @@ const watchLit = (page) => page.evaluate(() => {
 });
 const quiet = (page) => page.waitForFunction(() => !document.querySelector('.lit, .sounding'), null, { timeout: 4000 });
 
+/** The words of these texts are learned and they were heard: their lessons open with the text itself. */
+const heard = (page) => seed(page, (S) => { S.path = { 'hsk1-44': { va: 9, la: 1, vb: 9, lb: 1 }, 'hsk2-31': { vd: 9, ld: 1 } }; });
+
 test('the words of a sentence light up as they are said, and the button that was pressed shows that it plays', async () => {
   const { page, errors } = await open(420);
+  await heard(page);
   // The voice of the browser tells where it is, word by word; recordings last a moment.
   await page.evaluate(() => {
     window.speechSynthesis.cancel = () => {};
@@ -244,9 +248,8 @@ test('the words of a sentence light up as they are said, and the button that was
   for (const voice of ['tts', 'rec']) {
     if (voice === 'rec') { await goTo(page, '#settings', '#sentVoice'); await page.locator('#sentVoice input[value=rec]').check(); }
     // In a scene: what someone says is heard by itself, and again with the button in the bubble.
-    await goTo(page, '#langkah/hsk1-44-teks-1', '.l-title');
     await page.evaluate(() => { window.__lit.length = 0; });
-    await page.locator('#cont').click(); await page.waitForFunction(() => window.__lit.length > 3); await quiet(page);
+    await goTo(page, '#langkah/hsk1-44-teks-1', '.l-bub'); await page.waitForFunction(() => window.__lit.length > 3); await quiet(page);
     const scene = await play(0);
     assert.equal(scene.lit.join('').replace(/\+/g, ''), bare(await lineOf(0))); assert.deepEqual(scene.waves, ['Dengarkan kalimat']);
     // In a story: a new line is said by itself.
@@ -263,7 +266,7 @@ test('the words of a sentence light up as they are said, and the button that was
   }
   // In traditional hanzi the voice still reads the simplified sentence.
   await page.evaluate(() => { const k = 'kartu-mandarin.v1'; const s = JSON.parse(localStorage.getItem(k)); s.set.script = 'trad'; localStorage.setItem(k, JSON.stringify(s)); });
-  await page.goto(`${URL}?trad#langkah/hsk1-44-teks-2`); await page.locator('#cont').click(); await page.waitForSelector('.l-bub');
+  await page.goto(`${URL}?trad#langkah/hsk1-44-teks-2`); await page.waitForSelector('.l-bub');
   await page.evaluate(() => { HTMLMediaElement.prototype.play = function play() { setTimeout(() => this.dispatchEvent(new Event('ended')), 30); return Promise.resolve(); }; });
   await watchLit(page); await landed(page); await page.waitForTimeout(200);
   const { lit } = await play(0);
@@ -287,8 +290,8 @@ test('Android: the phone\'s voice says which word it is at, and the word lights 
   const page = await ctx.newPage();
   const errors = []; page.on('pageerror', (e) => errors.push(e.message));
   await page.route('https://raw.githubusercontent.com/**', (r) => r.abort()); await page.route('https://api.github.com/**', (r) => r.abort());
-  await page.goto(URL); await skipWelcome(page); await watchLit(page);
-  await goTo(page, '#langkah/hsk1-44-teks-2', '.l-title'); await page.locator('#cont').click();
+  await page.goto(URL); await skipWelcome(page); await heard(page); await watchLit(page);
+  await goTo(page, '#langkah/hsk1-44-teks-2', '.l-bub');
   await page.waitForFunction(() => window.__lit.length > 3); await quiet(page);
   assert.deepEqual(await page.evaluate(() => window.__lit), ['王', '老师', '他', '是', '谁'], 'a word once, however many characters it has');
   await page.locator('#cont').click(); await page.waitForFunction(() => window.__lit.length > 8);

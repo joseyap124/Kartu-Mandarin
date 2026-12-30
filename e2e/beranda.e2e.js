@@ -15,12 +15,12 @@ describe('beranda', { concurrency: 3 }, () => {
   test('what to go on with is one tap away: the chapter, what is due, the week, the last sets', async () => {
     const page = await device(null, phone);
     await seed(page, learner);
-    await textIs(page, '#pathcard', /^HSK 1 · Bab 3 dari 15\s+Semua bab\s+Asal dan teman\s[^]*Lanjut: Ini siapa\?$/);
+    await textIs(page, '#pathcard', /^HSK 1 · Bab 3 dari 15\s+Semua bab\s+Asal dan teman\s[^]*Lanjut: Pinyin$/);
     assert.deepEqual(await page.locator('.steps li').evaluateAll((els) => els.map((e) => `${e.className} ${e.innerText.replace(/\s+/g, ' ').trim()}`.trim())),
-      ['', 'ok', 'now 2', '3', '', '']);
+      ['ok', 'now', '2', '3', '', '']);
     assert.equal(await page.locator('.steps').getAttribute('aria-label'), '1 dari 6 pelajaran selesai');
     assert.deepEqual(await page.locator('#pathcard a').evaluateAll((els) => els.map((e) => e.getAttribute('href'))),
-      ['#bab/1', '#langkah/hsk1-43-teks-2']);
+      ['#bab/1', '#langkah/hsk1-43-pinyin']);
     // The two numbers are those of the pages they lead to.
     const S = await state(page); const cards = S.decks.flatMap((d) => d.cards);
     const due = reviewQueue(cards, { newLimit: 0 }).length;
@@ -86,7 +86,7 @@ describe('beranda', { concurrency: 3 }, () => {
   test('without Hong Hong, without sets, without the lessons: Beranda still leads somewhere', async () => {
     const page = await device(null, phone);
     // Someone new: the first chapter, new words instead of reviews, nothing missed yet.
-    await textIs(page, '#pathcard', /HSK 1 · Bab 1 dari 15[^]*Mulai: Pinyin$/);
+    await textIs(page, '#pathcard', /HSK 1 · Bab 1 dari 15[^]*Mulai: Dialog 1 · Kosakata$/);
     assert.deepEqual(await texts(page, '.fact'), ['15 kata baru', '0 dikuasai']);
     assert.equal(await page.locator('h2 a').count(), 0, 'all sets are here already');
     // The greeting is there without Hong Hong too, and is said at a tap.

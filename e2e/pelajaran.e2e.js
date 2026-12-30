@@ -20,14 +20,16 @@ describe('pelajaran', { concurrency: 3 }, () => {
     const { page, errors } = await open(); await still(page);
     await stubSpeech(page); await fakeEar(page);
     // Whoever has not begun is shown the first chapter.
-    await textIs(page, '#pathcard', /HSK 1 · Bab 1 dari 15\s+Semua bab\s+Sapaan[^]*Mulai: Pinyin/);
+    await textIs(page, '#pathcard', /HSK 1 · Bab 1 dari 15\s+Semua bab\s+Sapaan[^]*Mulai: Dialog 1 · Kosakata/);
     assert.equal(await primary(page).count(), 1);
     await page.locator('#tabbar a[href="#bab"]').click();
     await page.waitForSelector('.map .stop');
     await landed(page);
     assert.equal(await page.locator('.map .stop').count(), HSK1.length);
     assert.match(await page.locator('.stop.now').innerText(), /Bab 1[^]*Sapaan/);
-    assert.match(await page.locator('.goon').innerText(), /Bab 1 · 1 dari 6\s+Pinyin/);
+    assert.match(await page.locator('.goon').innerText(), /Bab 1 · Dialog 1\s+1\. Kosakata/);
+    assert.deepEqual(await page.locator('.map .flag').allInnerTexts(), ['Mulai di sini'], 'one place to begin');
+    assert.equal(await page.locator('.stop.now .flag').count(), 1);
     assert.equal(await page.locator('#tabbar a[aria-current="page"]').innerText(), 'Belajar');
     await noOverflow(page);
     await shot(page, 'belajar-peta');
@@ -36,15 +38,54 @@ describe('pelajaran', { concurrency: 3 }, () => {
     await page.waitForSelector('#sheet[open]');
     assert.equal(await at(page), '#bab/hsk1-43');
     assert.match(await page.locator('#sheet').innerText(), /Asal dan teman\s+我的同学 · \d+ kata\s+Setelah bab ini, Anda bisa .+\./);
-    assert.deepEqual(await rows(page), ['Pinyin <', ...x.story.tx.map((t) => t.ti), 'Susun dan ucapkan', 'Tes bab']);
+    assert.deepEqual(await rows(page), [`${x.story.tx[0].ti} <`, 'Pinyin', ...x.story.tx.slice(1).map((t) => t.ti), 'Susun dan ucapkan', 'Tes bab']);
+    // The one way through a chapter: its first text, that text's stages by number, and a button that says the same.
+    const strip = () => page.locator('#sheet .strip > span').evaluateAll((l) => l.map((e) => `${e.querySelector('b').textContent} ${e.lastChild.textContent}${e.className ? ` (${e.className})` : ''}`));
+    assert.deepEqual(await strip(), ['1 Kosakata (now)', '2 Dengar', '3 Baca', '4 Pola', '5 Bicara']);
+    assert.deepEqual([await page.locator('#sheet .flag').allInnerTexts(), await page.locator('#sheet .sgo a').innerText()], [['Mulai di sini'], 'Mulai: Dialog 1 · Kosakata']);
     assert.equal(await page.locator('#sheet h3', { hasText: 'Latihan lain' }).count(), 0, 'no cards yet');
     await shot(page, 'belajar-lembar');
 
-    await page.locator('#sheet .lstep').nth(1).click(); // the first text
+    await page.locator('#sheet .sgo a').click(); // the first text
     await begun(page);
     assert.equal(await at(page), '#langkah/hsk1-43-teks-1');
-    assert.equal((await look(page)).kind, 'judul');
-    await page.locator('#cont').click();
+    // The words first; one of them is missed.
+    const stage = () => page.locator('#lsegs').innerText();
+    assert.deepEqual([(await look(page)).kind, (await stage()).trim()], ['kartu', '1. Kosakata']);
+    let missed = '';
+    let seen = await play(page, x, { wrong: (s) => ['arti', 'suara'].includes(s.kind) && !missed && (missed = s.word || s.said), until: (s) => s.kind === 'dengar' });
+    const words = of(seen, 'kartu').map((s) => s.cards);
+    assert.equal(words.length, x.ch.tx[0].w, 'a card for each new word of this text');
+    const about = of(seen, 'arti', 'suara', 'gambar');
+    assert.equal(about.length, words.length + 1, 'each word is asked, and the one that was missed once more');
+    assert.ok(missed && about.filter((s) => (s.word || s.said) === missed).length === 2, `${missed} comes back`);
+    let S = await state(page);
+    assert.deepEqual([S.path['hsk1-43'].va, S.path['hsk1-43'].la, S.path['hsk1-43'].ca], [1, undefined, undefined], 'the words are finished, the scene is not');
+    const hsk = S.decks.filter((d) => /^hsk1-/.test(d.src));
+    assert.deepEqual([hsk.length, hsk.reduce((sum, d) => sum + d.cards.length, 0)], [19, 300], 'with none of its sets there, the whole level was added');
+
+    // Then the dialogue by ear: said from beginning to end, with nothing of it on the screen, and one question about it.
+    assert.equal((await stage()).trim(), '2. Dengar');
+    await page.waitForFunction((zh) => window.__said.at(-1) === zh, x.lines[x.ch.c[0] - 1].zh);
+    const once = (list) => list.filter((t, k) => t !== list[k - 1]); // the event and the voice both note a sentence
+    assert.deepEqual(once(await page.evaluate(() => window.__said)).slice(-x.ch.c[0]), x.lines.slice(0, x.ch.c[0]).map((l) => l.zh), 'line by line, in the order of the dialogue');
+    const shown = await page.locator('#stage').innerText();
+    assert.ok(x.lines.slice(0, x.ch.c[0]).every((l) => !shown.includes(l.zh) && !shown.includes(l.tr)), 'without its text');
+    assert.equal(await page.evaluate(() => document.querySelector('.l-hear b').style.transform), 'scaleX(1)');
+    await noOverflow(page);
+    await shot(page, 'belajar-dengar');
+    const before = await page.evaluate(() => window.__said.length);
+    await page.locator('#stage #play').click();
+    await page.waitForFunction((n) => window.__said.length > n, before);
+    const heard = await answer(page, x, false);
+    const [first] = x.ch.cq[0][0]; // the number of a question of the story, or one of its own
+    assert.equal(heard.ask, (x.story.q[first] || first).q, 'the first question of the text');
+
+    // Then the same dialogue to read.
+    seen = await play(page, x, { until: (s) => s.kind === 'adegan' });
+    assert.deepEqual(seen.map((s) => s.kind), ['simak'], 'and what one of its sentences means');
+    assert.equal((await state(page)).path['hsk1-43'].la, 1, 'heard, its question missed');
+    assert.equal((await stage()).trim(), '3. Baca');
     assert.equal(await page.evaluate(() => window.__said.at(-1)), x.lines[0].zh, 'the first line is said');
     assert.match(await page.locator('.l-bub').innerText(), new RegExp(x.lines[0].tr.slice(0, 12)));
     // Pinyin and translation can be hidden, here and in every lesson after it.
@@ -54,25 +95,15 @@ describe('pelajaran', { concurrency: 3 }, () => {
     assert.equal(await hidden(), 0);
     await page.locator('[data-lesson="readPy"]').click(); await page.locator('[data-lesson="babTr"]').click();
     await shot(page, 'belajar-adegan');
-    // The scene, its questions and a sentence to understand by ear; then the first words. One of each is missed.
-    let asked = ''; let missed = '';
-    const wrong = (s) => (s.kind === 'adegan-soal' && !asked && (asked = s.ask)) || (['arti', 'suara'].includes(s.kind) && !missed && (missed = s.word || s.said));
-    let seen = await play(page, x, { wrong, until: (s) => s.kind === 'jodoh' });
+    seen = await play(page, x, { until: (s) => s.kind === 'tata' });
     const n = x.ch.cq[0].length;
-    assert.deepEqual([of(seen, 'adegan-soal').length, of(seen, 'simak').length], [n, 1], 'a question about the scene is asked once');
-    const words = of(seen, 'kartu').map((s) => s.cards);
-    assert.equal(words.length, x.ch.tx[0].w, 'a card for each new word of this text');
-    const about = of(seen, 'arti', 'suara', 'gambar');
-    assert.equal(about.length, words.length + 1, 'each word is asked, and the one that was missed once more');
-    assert.ok(missed && about.filter((s) => (s.word || s.said) === missed).length === 2, `${missed} comes back`);
-    let S = await state(page);
-    assert.deepEqual([S.path['hsk1-43'].ca, S.path['hsk1-43'].ra, S.path['hsk1-43'].va], [1, n - 1, undefined], 'the scene is finished, the words are not');
-    const hsk = S.decks.filter((d) => /^hsk1-/.test(d.src));
-    assert.deepEqual([hsk.length, hsk.reduce((sum, d) => sum + d.cards.length, 0)], [19, 300], 'with none of its sets there, the whole level was added');
+    assert.deepEqual([of(seen, 'adegan-soal').length, of(seen, 'simak').length, of(seen, 'adegan-soal').some((s) => s.ask === heard.ask)], [n - 1, 0, false], 'what was asked by ear is not asked again');
+    S = await state(page);
+    assert.deepEqual([S.path['hsk1-43'].ca, S.path['hsk1-43'].ra], [1, n - 1]);
 
     let gap = ''; let changed = '';
     seen = await play(page, x, { wrong: (s) => (s.kind === 'isi' && !gap && (gap = s.tr)) || (s.kind === 'rangkai' && !changed && (changed = s.goal)) || (s.kind === 'peran-pilih' && s.key && !seen.length) });
-    assert.ok(of(seen, 'jodoh').length >= 1 && of(seen, 'tata').length === 1 && of(seen, 'peran-pilih').length >= 1);
+    assert.ok(of(seen, 'tata').length === 1 && of(seen, 'peran-pilih').length >= 1);
     assert.equal(of(seen, 'isi').filter((s) => s.tr === gap).length, 2, 'a gap that was missed is asked once more');
     assert.equal(of(seen, 'rangkai').filter((s) => s.goal === changed).length, 2, 'and so is a sentence to change');
     S = await state(page);
@@ -89,21 +120,31 @@ describe('pelajaran', { concurrency: 3 }, () => {
     await noOverflow(page);
     await shot(page, 'belajar-selesai');
 
-    // The next lesson takes the place of this one: Back leads to the map, not into this lesson again.
+    // After the first text come the sounds, once a few words are known; they can be left for later.
+    await textIs(page, '#go', /Lanjut: Pinyin/);
     await page.locator('#go').click();
+    await page.waitForFunction(() => location.hash === '#langkah/hsk1-43-pinyin');
+    await begun(page);
+    assert.equal((await stage()).trim(), 'Pinyin');
+    await seed(page, (s) => { s.path['hsk1-43'].y = 2; });
+    await stubSpeech(page); await fakeEar(page);
+    await go(page, '#bab/hsk1-43'); await page.waitForSelector('#sheet[open] .lstep');
+    assert.deepEqual([await strip(), await page.locator('#sheet .flag').allInnerTexts()], [['1 Kosakata (now)', '2 Dengar', '3 Baca', '4 Pola', '5 Bicara'], ['Lanjut di sini']]);
+    // The next lesson takes the place of the sheet's button: Back leads to the map, not into this lesson again.
+    await page.locator('#sheet .sgo a').click();
     await begun(page);
     assert.equal(await at(page), '#langkah/hsk1-43-teks-2');
     await page.goBack();
     await page.waitForSelector('.map .stop');
     // By way of Beranda: what was finished since gets its tick there, once, and the button leads on.
     await go(page, '#');
-    await textIs(page, '#pathcard', new RegExp(`Bab 3 dari 15[^]*Lanjut: ${x.story.tx[1].ti.slice(0, 12)}`));
-    assert.equal(await page.locator('.steps .ok').count(), 1);
+    await textIs(page, '#pathcard', new RegExp(`Bab 3 dari 15[^]*Lanjut: Dialog 2 · Kosakata`));
+    assert.equal(await page.locator('.steps .ok').count(), 2);
     await primary(page).click();
     // Left among the words, the lesson asks first; later it goes on with those that were not learned yet.
     seen = await play(page, x, { until: (s) => ['arti', 'suara', 'gambar'].includes(s.kind) });
-    const first = of(seen, 'kartu').length;
-    for (let k = 0; k < first; k++) await answer(page, x);
+    const asked = of(seen, 'kartu').length;
+    for (let k = 0; k < asked; k++) await answer(page, x);
     await page.locator('header.top a.icon').click();
     await page.waitForFunction(() => document.getElementById('dlg').open);
     assert.match(await question(page), /Keluar dari pelajaran ini\?/);
@@ -112,13 +153,13 @@ describe('pelajaran', { concurrency: 3 }, () => {
     await landed(page);
     await go(page, '#langkah/hsk1-43-teks-2');
     seen = await play(page, x);
-    assert.deepEqual([seen[0].kind, of(seen, 'kartu').length], ['kartu', x.ch.tx[1].w - first], 'neither the scene nor the cards of the words that were asked come again');
+    assert.deepEqual([seen[0].kind, of(seen, 'kartu').length], ['kartu', x.ch.tx[1].w - asked], 'the cards of the words that were asked do not come again');
     await page.locator('#go').click();
     await page.waitForFunction(() => location.hash === '#langkah/hsk1-43-teks-3');
     await play(page, x);
     await go(page, '#');
     await page.waitForSelector('.steps .ok');
-    assert.deepEqual([await page.locator('.steps .ok').count(), await page.locator('.steps .new').count()], [3, 2], 'the two just finished get their tick');
+    assert.deepEqual([await page.locator('.steps .ok').count(), await page.locator('.steps .new').count()], [4, 2], 'the two just finished get their tick');
     await map(page, '#bab/1'); await go(page, '#');
     await page.waitForSelector('.steps .ok');
     assert.equal(await page.locator('.steps .new').count(), 0, 'only once');
@@ -153,9 +194,10 @@ describe('pelajaran', { concurrency: 3 }, () => {
     assert.equal(await page.locator('.stop.passed .seal2').count(), 1);
     assert.match(await page.locator('.stop.now').innerText(), /Bab 4/);
     await sheet(page, 'hsk1-43');
-    assert.deepEqual(await rows(page), ['Pinyin <', `${x.story.tx[0].ti} *${p.sa}`, `${x.story.tx[1].ti} *3`, `${x.story.tx[2].ti} *3`, 'Susun dan ucapkan *2', 'Tes bab *3'], 'the Pinyin lesson can still be done');
+    assert.deepEqual(await rows(page), [`${x.story.tx[0].ti} *${p.sa}`, 'Pinyin *2', `${x.story.tx[1].ti} *3`, `${x.story.tx[2].ti} *3`, 'Susun dan ucapkan *2', 'Tes bab *3']);
+    assert.equal(await page.locator('#sheet .flag, #sheet .sgo').count(), 0, 'nothing left to go on with');
     await go(page, '#');
-    await textIs(page, '#pathcard', /Bab 4 dari 15[^]*Keluarga dan umur[^]*Mulai: Pinyin/);
+    await textIs(page, '#pathcard', /Bab 4 dari 15[^]*Keluarga dan umur[^]*Mulai: Dialog 1 · Kosakata/);
     assert.deepEqual(errors, []);
     await page.close();
   });
@@ -182,7 +224,7 @@ describe('pelajaran', { concurrency: 3 }, () => {
       await go(page, '#langkah/hsk1-41-teks-1');
       const seen = await play(page, x);
       assert.equal(of(seen, 'kartu').length > 0, cards);
-      assert.ok(of(seen, 'adegan').length === x.ch.c[0] && of(seen, 'jodoh').length && of(seen, 'tata').length && of(seen, 'peran-pilih').length);
+      assert.ok(of(seen, 'dengar').length === 1 && of(seen, 'adegan').length === x.ch.c[0] && of(seen, 'jodoh').length && of(seen, 'tata').length && of(seen, 'peran-pilih').length);
       await go(page, '#bab/hsk1-41');
     }
     assert.deepEqual(errors, []);
@@ -198,14 +240,15 @@ describe('pelajaran', { concurrency: 3 }, () => {
     assert.deepEqual((await rows(page)).slice(0, parts), x.ch.tx.map((_, k) => `Bagian ${k + 1}${k ? '' : ' <'}`));
     await page.locator('#sheet .lstep').first().click();
     await begun(page);
-    assert.equal(await page.locator('.l-vista').count(), 1, 'a picture of where it takes place');
     // A word known already is not asked, only matched at the end, and comes back later than the others.
-    let seen = await play(page, x, { until: (s) => s.kind === 'kartu' });
-    assert.deepEqual([of(seen, 'baca').length, of(seen, 'paham').length, of(seen, 'simak').length], [x.ch.c[0], x.ch.cq[0].length, 1]);
     const sure = (await look(page)).cards;
     await page.locator('#sure').click();
-    seen = await play(page, x);
+    let seen = await play(page, x, { until: (s) => s.kind === 'dengar' });
+    // Told by nobody in it: it is heard in front of a picture, with the people it is about.
+    assert.deepEqual([await page.locator('.l-scene .l-cast .who').count() > 0, await page.locator('.l-title').innerText().then((t) => /Bagian 1/.test(t))], [true, true]);
+    seen = [...seen, ...await play(page, x)];
     const w = x.ch.tx[0].w;
+    assert.deepEqual([of(seen, 'baca').length, of(seen, 'dengar').length, of(seen, 'dengar').filter((s) => s.opts.length).length + of(seen, 'paham').length], [x.ch.c[0], 1, x.ch.cq[0].length]);
     assert.equal(of(seen, 'kartu').length, w - 1);
     assert.equal(seen.some((s) => ['arti', 'suara'].includes(s.kind) && (s.word === sure || s.said === sure)), false, `${sure} is not asked`);
     let S = await state(page);
@@ -215,6 +258,8 @@ describe('pelajaran', { concurrency: 3 }, () => {
     await textIs(page, '#go', /Lanjut: Bagian 2/);
     await page.locator('#go').click();
     await begun(page);
+    await play(page, x, { until: (s) => s.kind === 'baca' });
+    assert.equal(await page.locator('.l-vista').count(), 1, 'a picture of where it takes place');
     assert.equal(await page.evaluate(() => window.__said.at(-1)), x.lines[x.ch.c[0]].zh, 'the first line of part 2 is played');
     seen = await play(page, x);
     assert.equal(of(seen, 'baca').length, x.ch.c[1]);
@@ -231,12 +276,12 @@ describe('pelajaran', { concurrency: 3 }, () => {
     await stubSpeech(page);
     const y = chapter('hsk5-03');
     await go(page, '#langkah/hsk5-03-teks-1');
-    await begun(page);
-    assert.notEqual((await look(page)).kind, 'baca', 'the part that was read is not read again');
+    seen = await play(page, y);
+    assert.deepEqual([of(seen, 'dengar').length, of(seen, 'baca').length], [0, 0], 'the part that was read is neither heard nor read again');
     await go(page, '#bab/hsk5-03');
     await go(page, '#langkah/hsk5-03-teks-3');
-    await begun(page);
-    assert.equal((await look(page)).kind, 'baca');
+    seen = await play(page, y, { until: (s) => s.kind === 'baca' });
+    assert.equal(of(seen, 'dengar').length, 1);
     assert.ok(y.ch.tx.length >= 3);
     assert.deepEqual(errors, []);
     await page.close();
@@ -303,8 +348,8 @@ describe('pelajaran', { concurrency: 3 }, () => {
     const page = await device(null, { hasTouch: true });
     await stubSpeech(page);
     await go(page, '#langkah/hsk1-46-teks-2');
-    const seen = await play(page, x, { until: (s) => s.kind === 'kartu' });
-    assert.ok(seen.length);
+    await begun(page);
+    assert.equal((await look(page)).kind, 'kartu', 'a lesson begins with its words');
     const face = () => page.locator('#stage .l-card:not(.gone)').evaluate((e) => [e.classList.contains('over'), e.querySelector('.back').getAttribute('aria-hidden')]);
     assert.deepEqual(await face(), [false, 'true']);
     await page.locator('#stage .l-card:not(.gone)').click();

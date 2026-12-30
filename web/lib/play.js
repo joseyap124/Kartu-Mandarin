@@ -1,5 +1,5 @@
-// The screens of a lesson that are more than a question with four answers: a scene that people talk in, new words as a
-// stack of cards, a word to find among pictures, words to match, a sentence whose parts are changed, and a role to play.
+// The screens of a lesson that are more than a question with four answers: a scene that people talk in, one that is
+// only heard, new words as a stack of cards, a word to find among pictures, words to match, a sentence whose parts are changed, and a role to play.
 // Each is SCREEN.name(q, x) in app.js: it draws itself in #stage, tells what was answered (x.mark, or x.tell when there
 // are several answers in it) and goes on with x.next(). What it needs of the app comes in `h`.
 import { calm, move, OUT, pop, shake, SPRING, unfold } from './motion.js';
@@ -56,15 +56,21 @@ export function screens(h) {
       return side;
     };
     if (names.length) { enter('left', first, 60); const other = names.find((n) => n !== first); if (other) enter('right', other, 220); }
+    /** The one who says line `l` is there, and their mouth moves. */
+    const talk = (l) => {
+      const side = l.who ? sideOf(l.who.hz) : '';
+      last = l.who?.hz || last;
+      $$('.l-cast').forEach((el) => el.classList.toggle('speaking', el.classList.contains(side)));
+      return side;
+    };
     return {
+      talk,
       /** Someone says a line: their bubble, their voice, and their mouth moves. */
       speak(l) {
-        const side = l.who ? sideOf(l.who.hz) : '';
-        last = l.who?.hz || last;
+        const side = talk(l);
         const name = l.who ? l.who.name.charAt(0).toUpperCase() + l.who.name.slice(1) : '';
         $('.l-say').innerHTML = `<div class="l-bub ${side}${hanzi(l.zh) > 20 ? ' long' : ''}">${name ? `<b class="l-by">${esc(name)}</b>` : ''}<div class="l-txt">${sentence(l.words)}<p class="rtr">${esc(l.tr)}</p></div>${h.sentBtn(l)}</div>`;
         move($('.l-bub'), [{ transform: 'scale(.86) translateY(14px)', opacity: 0 }, { transform: 'none', opacity: 1 }], 220, { easing: SPRING });
-        $$('.l-cast').forEach((el) => el.classList.toggle('speaking', el.classList.contains(side)));
         if (/[！!]$/.test(l.zh) && side) move($(`.l-cast.${side} .who`), [{ transform: 'none' }, { transform: 'translateY(-10px)' }, { transform: 'none' }], 260, { easing: 'ease-in-out' });
         h.saySentence(l.zh, l.words, 0, l.voice);
       },
@@ -95,18 +101,67 @@ export function screens(h) {
     return h.EX_HANZI.test(c.ex || '') ? `<div class="l-from ex"><div>${h.exHtml(c.ex).replace(/<button type="button" class="w"[^>]*>/g, '<span class="w0">').replace(/<\/button>/g, '</span>')}</div></div>` : '';
   }
 
+  /** Four answers to a question of the text, mixed; `tell(ok)` once one was chosen. */
+  const answers = (q) => { const order = h.shuffle(q.o.map((_, k) => k)); return `<div class="opts ${q.o.some((o) => o.length > 22) ? 'one' : 'two'}">${order.map((k, i) => `<button type="button" class="opt" data-k="${k}"><kbd>${i + 1}</kbd><span>${esc(q.o[k])}</span></button>`).join('')}</div>`; };
+  function answered(q, tell) {
+    let done = false;
+    $$('.l-foot .opt').forEach((b) => b.addEventListener('click', () => {
+      if (done) return;
+      done = true;
+      $$('.l-foot .opt').forEach((o) => { o.disabled = true; if (Number(o.dataset.k) === q.a) o.classList.add('right'); else if (o === b) o.classList.add('wrong'); });
+      tell(Number(b.dataset.k) === q.a);
+    }));
+  }
+
   return {
-    /** A dialogue as a scene. A question comes right after the line that answers it, which stays to be read once more, without its translation. */
-    adegan({ part, qs, about, kick, spec }, x) {
+    /** A text is heard from beginning to end, without a word of it on the screen, and with one question `q` to listen for (if it has more than one). */
+    telinga({ part, q, about, kick, spec, by }, x) {
       stage().innerHTML = scene(spec, titleCard(kick, about.ti, about.s, about.t));
       h.fit();
       const cast = company(spec, part);
+      // Told by nobody in it: those it is about stand there.
+      if (!part.some((l) => l.who)) by.slice(0, 2).forEach(([who, voice], k) => { const el = $(`.l-cast.${k ? 'right' : 'left'}`); el.classList.toggle('small', isSmall(who, voice)); el.innerHTML = person(who, { voice }); });
       unfold($('.l-title'), 60);
+      if (q) $('.l-set').classList.add('asking');
+      $('.l-foot').innerHTML = `<p class="l-ask">${q ? esc(q.q) : 'Dengarkan dulu, tanpa teks'}</p>${q ? answers(q) : ''}
+        <div class="row l-hear"><button type="button" class="btn" id="play">${icon('sound')}<span>Ulangi</span></button><i><b></b></i><button type="button" class="btn ${q ? 'ghost' : 'primary'}" id="cont">${q ? 'Lewati' : 'Lanjut'}</button></div>`;
+      fitCast();
+      const again = $('#play'); let run = 0;
+      const far = (k) => { $('.l-hear b').style.transform = `scaleX(${(k / part.length).toFixed(3)})`; };
+      const hear = async () => {
+        const mine = ++run;
+        const over = () => mine !== run || !again.isConnected;
+        for (const [k, l] of part.entries()) {
+          far(k); x.head(k); cast.talk(l);
+          await h.saySentence(l.zh, l.words, 0, l.voice);
+          if (over()) return;
+          far(k + 1);
+          await new Promise((ok) => setTimeout(ok, l.who ? 320 : 220));
+          if (over()) return;
+        }
+      };
+      const hush = () => { run++; h.stopSpeech(); };
+      again.addEventListener('click', hear);
+      // Nobody has to listen right now: without sound the text comes next all the same.
+      $('#cont').addEventListener('click', () => { hush(); if (q) x.drop((o) => o.t === 'simak'); x.next(); });
+      if (q) answered(q, (ok) => {
+        hush(); $('.l-hear').remove();
+        x.mark(ok); h.studied(ok ? 1 : 0, 1); h.save();
+        if (ok) cast.glad();
+        h.verdict(ok, ok ? '' : `<span class="ans">Jawabannya: ${esc(q.o[q.a])}</span>`, x.next, { below: `<div class="l-from">${q.at.who ? face(q.at.who.hz, q.at.voice) : ''}<div>${still(q.at.words)}<p class="rtr">${esc(q.at.tr)}</p></div></div>` });
+      });
+      hear();
+    },
+
+    /** A dialogue as a scene. A question comes right after the line that answers it, which stays to be read once more, without its translation. */
+    adegan({ part, qs, spec }, x) {
+      stage().innerHTML = scene(spec, '');
+      h.fit();
+      const cast = company(spec, part);
       const asks = part.map((l) => qs.filter((q) => q.at === l));
       let n = -1;
       const go = () => {
         if (n >= 0 && asks[n].length) { question(asks[n].shift()); return; }
-        $('.l-title')?.remove();
         n++;
         if (n === part.length) { x.next(); return; }
         x.head(n);
@@ -115,23 +170,15 @@ export function screens(h) {
       };
       const question = (q) => {
         h.stopSpeech();
-        const order = h.shuffle(q.o.map((_, k) => k));
         $('.l-set').classList.add('asking');
-        panel(`<p class="l-ask">${esc(q.q)}</p><div class="opts ${q.o.some((o) => o.length > 22) ? 'one' : 'two'}">${order.map((k, i) => `<button type="button" class="opt" data-k="${k}"><kbd>${i + 1}</kbd><span>${esc(q.o[k])}</span></button>`).join('')}</div>`);
-        let done = false;
-        $$('.l-foot .opt').forEach((b) => b.addEventListener('click', () => {
-          if (done) return;
-          done = true;
-          const ok = Number(b.dataset.k) === q.a;
-          $$('.l-foot .opt').forEach((o) => { o.disabled = true; if (Number(o.dataset.k) === q.a) o.classList.add('right'); else if (o === b) o.classList.add('wrong'); });
+        panel(`<p class="l-ask">${esc(q.q)}</p>${answers(q)}`);
+        answered(q, (ok) => {
           x.tell(ok, 'paham');
           if (ok) cast.glad();
           h.verdict(ok, ok ? '' : `<span class="ans">Jawabannya: ${esc(q.o[q.a])}</span>`, () => { $('.l-set').classList.remove('asking'); go(); });
-        }));
+        });
       };
-      $('.l-foot').innerHTML = '<div class="row"><button type="button" class="btn primary grow" id="cont">Mulai</button></div>';
-      $('#cont').addEventListener('click', go);
-      $('#cont').focus({ preventScroll: true });
+      go();
     },
 
     /** New words as a stack: a tap turns a card, a swipe or the button brings the next one. */

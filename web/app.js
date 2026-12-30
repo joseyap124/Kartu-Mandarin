@@ -28,7 +28,7 @@ import { markAnswer, hardCards, HARD_CLEAR } from './lib/hard.js';
 import { countVisit, GOATCOUNTER } from './lib/stats.js';
 import { addDays, dayOf as localDay, daysFrom, mondayOf, streakOn } from './lib/days.js';
 import { buildLevelMix, afterLevel, levelStep, shortMeaning, PER_LEVEL, EXTRA_LEVEL } from './lib/placement.js';
-import { CHAPTERS, PASS as LESSON_PASS, carryOver, currentChapter, examplesOf, familiar, flowOf, goalsOf, hearable, hearing, inParts, linesOf, meantBy, nextPart, nextStep, noteStep, noted, partsOf, passedIn, starsIn, patternsOf, piecesOf, roleOf, rolePlan, sentencePlan as sentenceStep, stagesOf, starsFor, starsOf, stepAt, stepsDone, storyOrder, storyPart, testPlan, textCards, textDone, wordChoices, wordPlan } from './lib/lesson.js';
+import { CHAPTERS, PASS as LESSON_PASS, byEar, carryOver, currentChapter, examplesOf, familiar, flowOf, goalsOf, hearable, hearing, inParts, linesOf, meantBy, nextPart, nextStep, noteStep, noted, partsOf, passedIn, starsIn, patternsOf, piecesOf, roleOf, rolePlan, sentencePlan as sentenceStep, stagesLeft, stagesOf, starsFor, starsOf, stepAt, stepsDone, storyOrder, storyPart, testPlan, textCards, wordChoices, wordPlan } from './lib/lesson.js';
 import { disc, heightOf, lineOf, ringOf, scenery, SEASONS, seasonAt, wayOf } from './lib/path-map.js';
 import { picture, pictureOf, usePictures } from './lib/places.js';
 import { person } from './lib/people.js';
@@ -197,6 +197,7 @@ function grid(c) {
 // The parts .i1, .i2 … of an icon move when its menu arrives (lib/arrive.js).
 const ICONS = {
   back: '<path d="M15 5l-7 7 7 7"/>',
+  puzzle: '<path class="i1" d="M4 8h5V6.8a2.3 2.3 0 1 1 4.6 0V8H18v4.4h1a2.3 2.3 0 1 1 0 4.6h-1V21H4z"/>',
   gear: '<path d="M9.5 4.8 9.9 2.2h4.2l.4 2.6.8.4 2.1-1.6 3 3-1.6 2.1.4.8 2.6.4v4.2l-2.6.4-.4.8 1.6 2.1-3 3-2.1-1.6-.8.4-.4 2.6H9.9l-.4-2.6-.8-.4-2.1 1.6-3-3 1.6-2.1-.4-.8-2.6-.4V9.9l2.6-.4.4-.8-1.6-2.1 3-3 2.1 1.6z"/><circle cx="12" cy="12" r="3"/>',
   bell: '<path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21a2 2 0 0 0 4 0"/>',
   cloud: '<path d="M7 19h10.5a4 4 0 0 0 .6-8A6 6 0 0 0 6.5 10.6 4.2 4.2 0 0 0 7 19z"/>',
@@ -4512,13 +4513,32 @@ async function loadLessons(lv) {
 let pictured = false;
 const loadPictures = async () => { if (pictured) return; const p = await loadOnce('pictures.json'); if (p) { usePictures(p); pictured = true; } };
 /** The lessons that are not a text: name, icon, short name. */
-const STEP = { pinyin: ['Pinyin', 'tone', 'Pinyin'], hanzi: ['Hanzi', 'pen', 'Hanzi'], kalimat: ['Susun dan ucapkan', 'mic', 'Kalimat'], tes: ['Tes bab', 'test', 'Tes'] };
-/** The name of a lesson of a chapter ("teks-2": the title of that text), its short name, and its icon. */
+const STEP = { pinyin: ['Pinyin', 'tone'], hanzi: ['Hanzi', 'pen'], kalimat: ['Susun dan ucapkan', 'mic'], tes: ['Tes bab', 'test'] };
+/** The stages of the lesson of a text (stagesOf()): the same ones every time, and in the same order. */
+const PHASE = { kata: ['Kosakata', 'cards'], dengar: ['Dengar', 'ear'], cerita: ['Baca', 'read'], tata: ['Pola', 'puzzle'], peran: ['Bicara', 'bubble'] };
+/** "Dialog 2", "Bacaan 4", or "Bagian 3" of a long story. */
+const partName = (ch, k) => `${inParts(ch) ? 'Bagian' : ch.tx[k].d ? 'Dialog' : 'Bacaan'} ${k + 1}`;
+/** The name of a lesson of a chapter ("teks-2": the title of that text), and its icon. */
 function stepName(ch, name) {
   const [step, k] = stepAt(name);
-  if (step !== 'teks') { const [long, ic, short] = STEP[step]; return { long, short, ic }; }
-  return { long: ch.tx[k].ti || `Bagian ${k + 1}`, short: `${inParts(ch) ? 'Bagian' : 'Teks'} ${k + 1}`, ic: ch.tx[k].d ? 'bubble' : 'read' };
+  if (step !== 'teks') return { long: STEP[step][0], ic: STEP[step][1] };
+  return { long: ch.tx[k].ti || partName(ch, k), ic: ch.tx[k].d ? 'bubble' : 'read' };
 }
+/** The stages of text `k` that are left (stagesLeft()), as this learner's cards and what they read tell. */
+const phasesLeft = (ch, k) => stagesLeft(ch, k, pathLog()[ch.id], lessonReady(ch) ? lessonCards(ch) : [], Boolean(readLog()[ch.r]));
+/** What to do now in lesson `name`: [the text, "2. Dengar"], or ['', "Pinyin"] where the lesson has no stages. */
+function phaseNow(ch, name) {
+  const [step, k] = stepAt(name);
+  if (step !== 'teks') return ['', STEP[step][0]];
+  const all = stagesOf(ch, k); const now = phasesLeft(ch, k)[0] || all[0];
+  return [partName(ch, k), `${all.indexOf(now) + 1}. ${PHASE[now][0]}`];
+}
+/** The same in one line, for a button: "Dialog 1 · Dengar". */
+const phaseLabel = (ch, name) => phaseNow(ch, name).filter(Boolean).join(' · ').replace(/\d\. /, '');
+/** Has anything of this chapter been finished; and of any chapter at all? */
+const touched = (ch) => Object.keys(pathLog()[ch.id] || {}).some((k) => k !== 'at');
+/** The flag at the one place to go on. There is no other to choose from: a chapter has one way through it. */
+const flag = (fresh) => `<span class="flag">${fresh ? 'Mulai di sini' : 'Lanjut di sini'}</span>`;
 const LESSON_FAIL = '<p class="muted">Bab ini belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.</p>';
 const pathLog = () => S.path || (S.path = {});
 const setFrom = (src) => S.decks.find((d) => d.src === src);
@@ -4575,7 +4595,7 @@ function pathCard() {
     <div class="kick"><span>HSK ${lv}${ch ? ` · Bab ${ch.n} dari ${all.length}` : ''}</span><a href="#bab/${lv}">Semua bab</a></div>
     <div class="phead">${ch ? disc(ch, chapterPart(ch, steps)) : '<span class="disc"></span>'}<h2>${ch ? esc(ch.t) : 'Belajar per bab'}</h2></div>
     <ol class="steps"${ch ? ` role="img" aria-label="${steps.filter(Boolean).length} dari ${steps.length} pelajaran selesai"` : ''}>${flow.map(stop).join('')}</ol>
-    ${ch ? `<a class="btn primary wide" href="#langkah/${ch.id}-${next}">${steps.some(Boolean) ? 'Lanjut' : 'Mulai'}: ${esc(stepName(ch, next).long)}</a>` : `<a class="btn primary wide" href="#bab/${lv}">Buka bab</a>`}</section>`;
+    ${ch ? `<a class="btn primary wide" href="#langkah/${ch.id}-${next}">${touched(ch) ? 'Lanjut' : 'Mulai'}: ${esc(phaseLabel(ch, next))}</a>` : `<a class="btn primary wide" href="#bab/${lv}">Buka bab</a>`}</section>`;
 }
 /** Fills the card once the lessons of its level are there (of the next level too, when every chapter of one is finished). Without them it leads to the map. */
 async function fillPathCard() {
@@ -4653,7 +4673,7 @@ function mapView(all, lv, open) {
   const stop = (ch, i) => {
     const [x, y] = points[i]; const steps = lessonSteps(ch); const passed = lessonPassed(ch);
     return `<li style="left:${x}px;top:${y}px"><a class="stop${passed ? ' passed' : ''}${ch === now ? ' now' : ''}" href="#bab/${ch.id}" data-ch="${ch.id}"${ch === now ? ' aria-current="step"' : ''} aria-haspopup="dialog">
-      ${disc(ch, parts[i])}<span class="plate"><small>Bab ${ch.n}</small><span class="vh">: </span>${esc(ch.t)}<span class="vh">, ${passed ? 'selesai' : `${steps.filter(Boolean).length} dari ${steps.length} pelajaran selesai`}</span></span>${passed ? `<span class="seal2" aria-hidden="true">${icon('check')}</span>` : ''}</a></li>`;
+      ${ch === now ? flag(!Object.keys(pathLog()).some((id) => levelIn(id) && touched({ id }))) : ''}${disc(ch, parts[i])}<span class="plate"><small>Bab ${ch.n}</small><span class="vh">: </span>${esc(ch.t)}<span class="vh">, ${passed ? 'selesai' : `${steps.filter(Boolean).length} dari ${steps.length} pelajaran selesai`}</span></span>${passed ? `<span class="seal2" aria-hidden="true">${icon('check')}</span>` : ''}</a></li>`;
   };
   const at = points[now ? all.indexOf(now) : 0];
   const next = now && nextStep(now, lessonSteps(now));
@@ -4663,7 +4683,7 @@ function mapView(all, lv, open) {
   app.innerHTML = `<div class="map" data-lv="${lv}">${sceneryAt(lv, all.length, top)}${mapTop(lv)}
     <div class="way" style="width:${mapWidth()}px;height:${height}px"><svg width="${mapWidth()}" height="${height}" aria-hidden="true"><path class="edge" d="${lineOf(points)}"/><path d="${lineOf(points)}"/><path class="gone" d="${lineOf(points, gone)}"/></svg>
       <ol>${all.map(stop).join('')}</ol>${now && mascotOn() ? `<div class="mate${at[0] > mapWidth() * 0.55 ? ' left' : ''}" style="left:${at[0]}px;top:${at[1]}px" aria-hidden="true">${hong('sapa')}</div>` : ''}</div>
-    ${now ? `<div class="goon ${SEASONS[seasonOf(seasonNow(all.length, top))]}"><a href="#langkah/${now.id}-${next}">${disc(now, chapterPart(now))}<span class="what"><small>Bab ${now.n} · ${flowOf(now).indexOf(next) + 1} dari ${flowOf(now).length}</small><b>${esc(stepName(now, next).long)}</b></span><span class="begin">${icon('play')}</span></a></div>` : ''}</div>`;
+    ${now ? `<div class="goon ${SEASONS[seasonOf(seasonNow(all.length, top))]}"><a href="#langkah/${now.id}-${next}">${disc(now, chapterPart(now))}<span class="what"><small>${['Bab ' + now.n, phaseNow(now, next)[0]].filter(Boolean).join(' · ')}</small><b>${esc(phaseNow(now, next)[1])}</b></span><span class="begin">${icon('play')}</span></a></div>` : ''}</div>`;
   $('#levels').addEventListener('click', () => levelSheet(lv));
   // A lesson finished since the map was last seen: its ring closes further, and a chapter that is passed gets its seal.
   all.forEach((ch, i) => {
@@ -4753,21 +4773,27 @@ function chapterSheet(ch, still = false) {
   const steps = lessonSteps(ch); const now = nextStep(ch, steps);
   const about = {
     pinyin: () => ch.py, hanzi: () => ch.hz, kalimat: () => 'Lima disusun, tiga diucapkan', tes: () => (p.t ? `Nilai terbaik ${p.t}%` : `Selesai dengan nilai ${LESSON_PASS}%`),
-    teks: (k) => [ch.tx[k].w ? `${ch.tx[k].w} kata` : '', patternsOf(ch, k).length ? `pola ${andList(patternsOf(ch, k).map((g) => g.w))}` : ''].filter(Boolean).join(' · ') || 'Bagian cerita',
+    teks: (k) => [inParts(ch) ? '' : partName(ch, k), ch.tx[k].w ? `${ch.tx[k].w} kata` : '', patternsOf(ch, k).length ? `pola ${andList(patternsOf(ch, k).map((g) => g.w))}` : ''].filter(Boolean).join(' · ') || 'Bagian cerita',
+  };
+  /** The stages of the text to go on with, in a row: what comes first, and what after it. */
+  const strip = (k) => {
+    const left = phasesLeft(ch, k);
+    return `<span class="strip">${stagesOf(ch, k).map((s, i) => `<span class="${s === left[0] ? 'now' : left.includes(s) ? '' : 'ok'}"><i>${icon(left.includes(s) ? PHASE[s][1] : 'check')}<b>${i + 1}</b></i>${PHASE[s][0]}</span>`).join('')}</span>`;
   };
   const row = (name, i) => {
     const [step, k] = stepAt(name); const { long, ic } = stepName(ch, name);
     const who = step === 'teks' ? ch.tx[k].by || [] : [];
     const faces = who.length ? who.slice(0, 2).map(([hz1, voice]) => `<span class="face0">${person(hz1, { voice, portrait: true })}</span>`).join('') : `<span class="face0 sign">${icon(ic)}</span>`;
     const stars = starsOf(name, p);
-    return `<li><a class="lstep${name === now ? ' now' : ''}" href="#langkah/${ch.id}-${name}"${name === now ? ' aria-current="step"' : ''}><span class="faces" aria-hidden="true">${faces}</span>
-      <span class="tl"><b>${esc(long)}</b><small>${mixHz(about[step](k))}</small></span>${stars ? starRow(stars) : steps[i] ? `${icon('check')}<span class="vh">Selesai</span>` : name === now ? icon('play') : ''}</a></li>`;
+    return `<li>${name === now ? flag(!touched(ch)) : ''}<a class="lstep${name === now ? ' now' : ''}" href="#langkah/${ch.id}-${name}"${name === now ? ' aria-current="step"' : ''}><span class="faces" aria-hidden="true">${faces}</span>
+      <span class="tl"><b>${esc(long)}</b><small>${mixHz(about[step](k))}</small></span>${stars ? starRow(stars) : steps[i] ? `${icon('check')}<span class="vh">Selesai</span>` : ''}${name === now && step === 'teks' ? strip(k) : ''}</a></li>`;
   };
   const chip = ([mode, ic, label]) => `<a class="chip" href="#${mode}/bab-${ch.id}">${icon(ic)} ${label}</a>`;
+  const go = now ? `<div class="sgo"><a class="btn primary wide" href="#langkah/${ch.id}-${now}">${touched(ch) ? 'Lanjut' : 'Mulai'}: ${esc(phaseLabel(ch, now))}</a></div>` : '';
   openSheet(`<div class="shead">${disc(ch, chapterPart(ch, steps))}<div><small>HSK ${ch.lv} · Bab ${ch.n}</small><h2 id="sheet-t">${esc(ch.t)}</h2><p><span class="hz" lang="zh-CN">${esc(zh(ch.rt))}</span> · ${ch.w} kata</p></div>${shutBtn()}</div>
     <p class="can">Setelah bab ini, Anda bisa ${esc(ch.can)}.</p>
     <ol class="lsteps">${flowOf(ch).map(row).join('')}</ol>
-    ${lessonReady(ch) && lessonCards(ch).length ? `<h3>Latihan lain</h3><div class="tools more">${[['flash', 'cards', 'Kartu'], ['listen', 'ear', 'Dengar'], ['tones', 'tone', 'Nada'], ['write', 'pen', 'Tulis'], ['match', 'match', 'Cocokkan'], ['review', 'review', 'Ulasan']].map(chip).join('')}</div>` : ''}`, { ch: ch.id, still });
+    ${lessonReady(ch) && lessonCards(ch).length ? `<h3>Latihan lain</h3><div class="tools more">${[['flash', 'cards', 'Kartu'], ['listen', 'ear', 'Dengar'], ['tones', 'tone', 'Nada'], ['write', 'pen', 'Tulis'], ['match', 'match', 'Cocokkan'], ['review', 'review', 'Ulasan']].map(chip).join('')}</div>` : ''}${go}`, { ch: ch.id, still });
   warmSoon(ch);
 }
 
@@ -4876,24 +4902,25 @@ function langkahView(_, raw = '') {
   });
 }
 
-/** The progress of a lesson at the top of the screen: a piece for each of its `n` stages, those before stage `at` full, that one as far as `part` (0–1). */
-function lessonBar(n, at, part) {
-  const bar = $('#lsegs');
+/** The progress of a lesson at the top of the screen: its `stages`, each [name, icon], those before stage `at` full, that one with its name and as far as `part` (0–1). */
+function lessonBar(stages, at, part) {
+  const bar = $('#lsegs'); const n = stages.length;
   if (!bar) return;
-  if (bar.children.length !== n) bar.innerHTML = '<i><b></b></i>'.repeat(n);
+  if (bar.children.length !== n) bar.innerHTML = stages.map(([name, ic], i) => `<i><span>${icon(ic)}<em>${n > 1 ? `${i + 1}. ` : ''}${name}</em></span><u><b></b></u></i>`).join('');
+  [...bar.children].forEach((el, i) => { const is = i < at ? 'ok' : i === at ? 'now' : ''; if (el.className !== is) el.className = is; });
   $$('#lsegs b').forEach((b, i) => { b.style.transform = `scaleX(${i < at ? 1 : i === at ? part.toFixed(3) : 0})`; });
   bar.setAttribute('aria-valuenow', Math.round(((at + part) / n) * 100));
 }
 
 /** The screens that fill the window: the scenes. */
-const WHOLE = ['adegan', 'peran'];
+const WHOLE = ['telinga', 'adegan', 'peran'];
 /**
  * Plays the screens `qs` of a stage. SCREEN[q.t](q, x) draws one; it calls x.mark(ok) when it was answered (x.tell for
  * each of several answers) and x.next() to go on. A wrong answer comes back a few screens later when `again(q)` holds.
  * `done(results)` draws what follows; a result is { q, ok }, and q.tries counts how often that question came back.
  * `bar`: [stages, this one, where in it these screens begin, where they end].
  */
-function playStep(lesson, qs, { again = () => false, done, bar = [1, 0, 0, 1] }) {
+function playStep(lesson, qs, { again = () => false, done, bar = [[STEP[lesson.name]], 0, 0, 1] }) {
   const total = qs.reduce((n, q) => n + (q.n || 1), 0);
   const queue = [...qs]; const results = [];
   let passed = 0; let cur = null; let begun = lessonPassed(lesson.ch);
@@ -4946,8 +4973,9 @@ const firstTry = (results) => { const asked = results.filter((r) => r.ok !== und
 function onward(ch, name, all) {
   const flow = flowOf(ch); const done = lessonSteps(ch);
   const open = flow.filter((_, k) => !done[k]);
-  const next = open.find((s) => flow.indexOf(s) > flow.indexOf(name)) || open[0];
-  return next && !lessonPassed(ch) ? [`Lanjut: ${stepName(ch, next).long}`, `#langkah/${ch.id}-${next}`] : afterChapter(ch, all);
+  // After the sounds comes whatever is first: they can be learned before the first text too.
+  const next = (name !== 'pinyin' && open.find((s) => flow.indexOf(s) > flow.indexOf(name))) || open[0];
+  return next && !lessonPassed(ch) ? [`Lanjut: ${phaseLabel(ch, next)}`, `#langkah/${ch.id}-${next}`] : afterChapter(ch, all);
 }
 /** The last screen of a lesson: Hong Hong, the stars, the words it brought, and the way on: { stars, title, text, words, seal, go: [label, address or function], below }. */
 function finish(x, { stars = 0, title, text, words = [], seal = false, go = onward(x.ch, x.name, x.all), below = '' }) {
@@ -4971,26 +4999,34 @@ function finish(x, { stars = 0, title, text, words = [], seal = false, go = onwa
  * The stages of a text. Each saves what was finished and calls done(results). `bar` as in playStep, without the last two.
  */
 const STAGE = {
-  /** The scene, or the text to read; each question right after the line that answers it, and a sentence to understand by ear. */
-  cerita(x, bar, done) {
-    const { ch, story, k } = x; const about = story.tx?.[k] || {}; const spec = ch.tx[k].pl;
+  /** The whole text by ear, with a question to listen for where it has two or more, and what one of its sentences means. */
+  dengar(x, bar, done) {
+    const { ch, story, k } = x; const { ti = ch.t, t = ch.rt, s = k ? '' : ch.sit } = story.tx?.[k] || {};
     const { lines, qs } = storyPart(ch, story, x.lines, k);
     const heard = shuffle(hearable(piecesOf(lines, ch.lv)))[0];
+    playStep({ ...x, lines }, [{ t: 'telinga', n: lines.length, part: lines, q: byEar(qs), about: { ti, t, s }, spec: ch.tx[k].pl, by: ch.tx[k].by || [], kick: `Bab ${ch.n} · ${partName(ch, k)}` }, ...(heard ? [hearing(heard, x.pieces)] : [])], { bar: [...bar, 0, 1], done: (results) => {
+      noteStep(pathLog(), ch.id, { [noted('l', k)]: results.some((r) => r.q.t === 'telinga' && r.ok) ? 2 : 1 });
+      save(); done(results);
+    } });
+  },
+  /** The same text to read: a scene, or line by line; each question that is left right after the line that answers it. */
+  cerita(x, bar, done) {
+    const { ch, story, k } = x; const about = story.tx?.[k] || {}; const spec = ch.tx[k].pl;
+    const { lines, qs: all } = storyPart(ch, story, x.lines, k); const qs = all.filter((q) => q !== byEar(all));
     const list = [];
-    if (ch.tx[k].d) list.push({ t: 'adegan', n: lines.length, part: lines, qs, about, spec, kick: `Bab ${ch.n} · Dialog ${k + 1}` });
+    if (ch.tx[k].d) list.push({ t: 'adegan', n: lines.length, part: lines, qs, spec });
     else {
       let from = 0;
       lines.forEach((l, i) => {
         const here = qs.filter((q) => q.at === l);
         if (!here.length && i < lines.length - 1) return;
-        list.push({ t: 'baca', n: i + 1 - from, from, to: i + 1, about: { ...about, kick: `Bab ${ch.n} · ${inParts(ch) ? `Bagian ${k + 1} dari ${ch.tx.length}` : `Bacaan ${k + 1}`}`, ti: about.ti || ch.rt, s: about.s || (k ? '' : ch.sit) }, spec }, ...here.map((q) => ({ t: 'paham', ...q, upto: i + 1 })));
+        list.push({ t: 'baca', n: i + 1 - from, from, to: i + 1, about: { ...about, kick: `Bab ${ch.n} · ${partName(ch, k)}`, ti: about.ti || ch.rt, s: about.s || (k ? '' : ch.sit) }, spec }, ...here.map((q) => ({ t: 'paham', ...q, upto: i + 1 })));
         from = i + 1;
       });
     }
-    if (heard) list.push(hearing(heard, x.pieces));
     playStep({ ...x, lines }, list, { bar: [...bar, 0, 1], done: (results) => {
-      const right = (kind) => results.filter((r) => r.q.t === kind && r.ok).length;
-      const p = noteStep(pathLog(), ch.id, { [noted('c', k)]: 1, [noted('r', k)]: right('paham'), ...(inParts(ch) && (pathLog()[ch.id]?.c || 0) === k ? { c: k + 1 } : {}) });
+      const right = results.filter((r) => r.q.t === 'paham' && r.ok).length + (pathLog()[ch.id]?.[noted('l', k)] > 1 ? 1 : 0); // the one answered by ear too
+      const p = noteStep(pathLog(), ch.id, { [noted('c', k)]: 1, [noted('r', k)]: right, ...(inParts(ch) && (pathLog()[ch.id]?.c || 0) === k ? { c: k + 1 } : {}) });
       // All of them read: the story counts as read in Bacaan too.
       if (ch.tx.every((_, i) => p[noted('c', i)] || (p.c || 0) > i)) readLog()[story.id] = { at: Date.now(), score: Math.min(story.q.length, ch.tx.reduce((sum, _, i) => sum + (p[noted('r', i)] || 0), 0)), n: story.q.length };
       save(); done(results);
@@ -5072,14 +5108,13 @@ const RUN = {
     const { ch, k, name } = x;
     const p = pathLog()[ch.id] || {};
     const all = stagesOf(ch, k);
-    const did = textDone(ch, k, p, lessonReady(ch) ? lessonCards(ch) : [], Boolean(readLog()[x.story.id]));
     // A role that was not played yet comes first when a finished text is opened again: whoever left before it does not start all over.
     x.over = lessonSteps(ch)[flowOf(ch).indexOf(name)] && (!all.includes('peran') || Boolean(p[noted('p', k)]));
-    const open = x.over ? all : all.filter((s) => !did[s] && !(s === 'peran' && p[noted('p', k)]));
+    const open = x.over ? all : phasesLeft(ch, k);
     const total = [0, 0];
     const start = (i) => {
       if (i < open.length) {
-        STAGE[open[i]](x, [all.length, all.indexOf(open[i])], (results) => { firstTry(results).forEach((n, j) => { total[j] += n; }); start(i + 1); });
+        STAGE[open[i]](x, [all.map((s) => PHASE[s]), all.indexOf(open[i])], (results) => { firstTry(results).forEach((n, j) => { total[j] += n; }); start(i + 1); });
         return;
       }
       const stars = starsFor(...total);

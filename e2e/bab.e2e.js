@@ -81,10 +81,10 @@ describe('bab', { concurrency: 3 }, () => {
     await stubSpeech(page);
     const x = chapter('hsk3-32');
     await go(page, '#langkah/hsk3-32-teks-1');
-    await play(page, x, { until: (s) => s.kind === 'adegan-soal' || s.kind === 'paham' });
+    await play(page, x, { until: (s) => ['arti', 'suara', 'gambar'].includes(s.kind) });
     await go(page, '#'); await textIs(page, '#pathcard', /HSK 1 · Bab 1 dari 15|HSK 3 · Bab 1 dari 18/);
     await go(page, '#langkah/hsk3-32-teks-1');
-    await play(page, x, { until: (s) => s.kind === 'adegan-soal' || s.kind === 'paham' });
+    await play(page, x, { until: (s) => ['arti', 'suara', 'gambar'].includes(s.kind) });
     await page.locator('#stage .opt').first().click();
     await go(page, '#'); await page.locator('#dlg-yes').click();
     await textIs(page, '#pathcard', /HSK 3 · Bab 2 dari 18[^]*Mulai: /);
@@ -145,9 +145,10 @@ describe('bab', { concurrency: 3 }, () => {
     await shot(page, 'belajar-empat-teks');
     await page.locator('#sheet .lstep').first().click();
     await begun(page);
-    assert.match(await page.locator('.l-title').innerText(), new RegExp(`${x.story.tx[0].ti}[^]*${x.story.tx[0].s.slice(0, 10)}`), 'where and when it takes place');
     await page.evaluate(() => { window.__voices = []; const one = window.speechSynthesis.speak; window.speechSynthesis.speak = (u) => { window.__voices.push([u.text, u.pitch]); return one.call(window.speechSynthesis, u); }; });
-    let seen = await play(page, x);
+    let seen = await play(page, x, { until: (s) => s.kind === 'dengar' });
+    assert.match(await page.locator('.l-title').innerText(), new RegExp(`Bab 1 · Dialog 1\\s+${x.story.tx[0].ti}[^]*${x.story.tx[0].s.slice(0, 10)}`), 'where and when it takes place');
+    seen = [...seen, ...await play(page, x)];
     const words = of(seen, 'kartu').map((s) => s.cards);
     assert.equal(words.length, x.ch.tx[0].w, 'only the words of this text');
     assert.ok(words.every((h) => x.story.ps.slice(0, x.story.tx[0].p).flat().map((l) => l[0]).join('').includes(h)));
@@ -158,14 +159,14 @@ describe('bab', { concurrency: 3 }, () => {
     let S = await state(page);
     assert.deepEqual([S.path['hsk4-31'].ca, S.path['hsk4-31'].ra, S.reads[x.story.id]], [1, 2, undefined], 'one text is not yet the whole story');
     await go(page, '#');
-    await textIs(page, '#pathcard', new RegExp(`Lanjut: ${x.story.tx[1].ti.slice(0, 10)}`));
+    await textIs(page, '#pathcard', /Lanjut: Dialog 2 · Kosakata$/);
     assert.deepEqual([await page.locator('.steps li').count(), await page.locator('.steps .ok').count()], [7, 1]);
     await shot(page, 'beranda-teks');
-    // The other scenes and texts, each left when its words come: what is finished counts.
+    // The other scenes and texts, each left when its pattern comes: what is finished counts.
     for (const k of [2, 3, 4]) {
       await go(page, `#langkah/hsk4-31-teks-${k}`);
-      seen = await play(page, x, { until: (s) => s.kind === 'kartu' });
-      assert.equal(of(seen, 'adegan-soal', 'paham').length, x.ch.cq[k - 1].length);
+      seen = await play(page, x, { until: (s) => s.kind === 'tata' });
+      assert.deepEqual([of(seen, 'dengar').length, of(seen, 'adegan-soal', 'paham').length], [1, x.ch.cq[k - 1].length - 1]);
       await go(page, '#bab/hsk4-31');
       if (await question(page)) await page.locator('#dlg-yes').click();
       await page.waitForSelector('#sheet[open]');
@@ -267,12 +268,11 @@ describe('bab', { concurrency: 3 }, () => {
     const drive = fakeDrive();
     const [a, b] = await Promise.all([device(drive), device(drive)]);
     const old = Date.now() - 5000;
-    // The words and the story of the first text were finished with an older version: its patterns are left, and Pinyin does not come first any more.
+    // The words, the story and the pattern of the first text were finished with an older version, where Pinyin came first and was left out: it comes now.
     await seed(a, (S) => { S.path = { 'hsk1-47': { va: 1, ca: 1, ga: 1, at: old } }; });
-    const x = chapter('hsk1-47');
-    await textIs(a, '#pathcard', new RegExp(`Bab 7 dari 15[^]*Jam dan jadwal[^]*Lanjut: ${x.story.tx[1].ti.slice(0, 10)}`));
-    assert.deepEqual(await a.locator('.steps li').evaluateAll((els) => els.map((e) => `${e.className} ${e.innerText.trim()}`.trim())), ['', 'ok', 'now 2', '3', '', '', '']);
-    assert.equal(await primary(a).getAttribute('href'), '#langkah/hsk1-47-teks-2');
+    await textIs(a, '#pathcard', new RegExp(`Bab 7 dari 15[^]*Jam dan jadwal[^]*Lanjut: Pinyin$`));
+    assert.deepEqual(await a.locator('.steps li').evaluateAll((els) => els.map((e) => `${e.className} ${e.innerText.trim()}`.trim())), ['ok', 'now', '2', '3', '', '', '']);
+    assert.equal(await primary(a).getAttribute('href'), '#langkah/hsk1-47-pinyin');
     await a.locator('#pathcard a[href="#bab/1"]').click();
     await a.waitForSelector('.stop.now');
     assert.ok(await a.locator('.stop.now').evaluate((e) => { const r = e.getBoundingClientRect(); return r.top > 0 && r.bottom < innerHeight; }), 'the map opens at that chapter');
