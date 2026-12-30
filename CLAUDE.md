@@ -502,6 +502,12 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
   WebView lama halaman baru langsung ada dan hanya bergeser sedikit ke tempatnya). Arahnya dari `depth()` di `app.js`: `maju`,
   `mundur`, atau `ganti` (antartab dan antartingkat). `ganti` tidak memakai view transition: dua gambar yang saling memudar
   membuat seluruh layar meredup sesaat. Isinya langsung ada dan hanya bergeser 16 px (`settle()`).
+- `web/lib/pull.js`: lembar dari bawah (`openSheet()`: isi bab, pilih tingkat) mengikuti jari. Ditarik lebih dari seperempat tinggi
+  (paling jauh 220 px) atau dijentik ke bawah: tertutup lewat `leaveSheet()`; selain itu kembali. Isinya digulir dulu; hanya tarikan
+  yang mulai di puncaknya menggerakkan lembar. Peristiwanya sentuh (`touchmove` tidak pasif, `preventDefault`), bukan pointer, supaya
+  peramban tidak mengambil alih. Gelapnya latar mengikuti lewat animasi `::backdrop` yang dijeda. Tanpa pantulan: di bawah lembar tidak
+  ada apa-apa. Garis kecil di puncaknya (`.grip`) hanya tampil di layar sentuh. `leaveSheet()` hanya berlaku sekali per lembar: ketukan
+  kedua di ✕ dulu mundur satu halaman lagi, keluar dari peta.
 - `web/lib/stage.js` mengamati `#app` dan membandingkan layar dengan sebelumnya: bilah kemajuan, soal baru, lembar jawaban,
   baris cerita. Layar di `app.js` tetap digambar utuh dan tidak perlu tahu soal gerak. Layar baru yang soalnya muncul satu per
   satu cukup ditambahkan ke `ON`. Soal berikutnya mendorong soal lama keluar dalam satu gerak (`push()`): yang lama hanya gambar

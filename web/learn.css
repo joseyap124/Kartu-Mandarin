@@ -76,11 +76,13 @@ body.tabs .map { padding: 0; }
 
 /* ---------- the sheet that comes up from below: a chapter, or the levels ---------- */
 
-dialog.sheet { position: fixed; left: 0; right: 0; top: auto; bottom: 0; box-sizing: border-box; width: 100%; max-width: 480px; max-height: 88vh; margin: 0 auto; padding: 18px 16px calc(20px + var(--bottom)); overflow-y: auto; border: 0; border-radius: 26px 26px 0 0; background: var(--bg); color: var(--ink); outline: 0; overscroll-behavior: contain; }
+dialog.sheet { position: fixed; left: 0; right: 0; top: auto; bottom: 0; box-sizing: border-box; width: 100%; max-width: 480px; max-height: 88vh; margin: 0 auto; padding: 18px 16px calc(20px + var(--bottom)); overflow-y: auto; border: 0; border-radius: 26px 26px 0 0; background: var(--bg); color: var(--ink); outline: 0; overscroll-behavior: contain; will-change: transform; }
 dialog.sheet::backdrop { background: rgba(20, 6, 8, .55); }
 dialog.sheet[open] { animation: rise .26s cubic-bezier(.2, .8, .2, 1); } dialog.sheet[open]::backdrop { animation: dim .16s ease-out; }
 dialog.sheet.still[open], dialog.sheet.still[open]::backdrop { animation: none; }
-dialog.sheet.down { transform: translateY(100%); transition: transform .2s cubic-bezier(.32, .72, 0, 1); }
+dialog.sheet.down { transform: translateY(100%); transition: transform .2s cubic-bezier(.32, .72, 0, 1); } dialog.sheet.down::backdrop { opacity: 0; transition: opacity .2s cubic-bezier(.32, .72, 0, 1); }
+/* Where there is a finger: it can be pulled down (lib/pull.js). */
+.grip { display: none; position: absolute; z-index: 1; left: 50%; top: 7px; width: 40px; height: 5px; margin-left: -20px; border-radius: 3px; background: var(--mute); opacity: .55; } @media (hover: none) { .grip { display: block; } }
 @keyframes rise { from { transform: translateY(100%); } } @keyframes dim { from { opacity: 0; } }
 .shead { display: flex; gap: 14px; align-items: center; } .shead > div { flex: 1; min-width: 0; } .shead h2 { margin: 0; font-size: 22px; line-height: 1.2; } .shead small { color: var(--mute); font-weight: 700; font-size: 13px; } .shead p { margin: 3px 0 0; color: var(--mute); font-size: 15px; } .shead p .hz { color: var(--ink); }
 .sheet .can { margin: 12px 0 4px; font-size: 15px; }

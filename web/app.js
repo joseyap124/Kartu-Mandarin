@@ -32,6 +32,7 @@ import { buildLevelMix, afterLevel, levelStep, shortMeaning, PER_LEVEL, EXTRA_LE
 import { CHAPTERS, PASS as LESSON_PASS, byEar, carryOver, currentChapter, examplesOf, familiar, flowOf, goalsOf, hearable, hearing, inParts, linesOf, meantBy, nextPart, nextStep, noteStep, noted, partsOf, passedIn, starsIn, patternsOf, piecesOf, roleOf, rolePlan, sentencePlan as sentenceStep, stagesLeft, stagesOf, starsFor, starsOf, stepAt, stepsDone, storyOrder, storyPart, testPlan, textCards, wordChoices, wordPlan } from './lib/lesson.js';
 import { disc, lineOf, ringOf, scenery, SEASONS, seasonAt, wayOf } from './lib/path-map.js';
 import { pixelOn, watchDots } from './lib/pixel.js';
+import { pull } from './lib/pull.js';
 import { pixelIcon } from './lib/pixel-icons.js';
 import { houseHigh, layLand, pixelWay } from './lib/pixel-map.js';
 import { corner, goRound, picture, pictureOf, place as room, usePictures } from './lib/places.js';
@@ -4775,24 +4776,29 @@ function sameMap() {
 let fromMap = false; // the sheet was opened by a tap on the map, which lies one step back in the history
 /** Closes the sheet; that of a chapter has an address, and goes back to that of the map. */
 function leaveSheet() {
-  if (!$('#sheet')?.dataset.ch) sinkSheet(); else if (fromMap) history.back(); else location.replace(`#bab/${levelIn($('#sheet').dataset.ch)}`);
+  const d = $('#sheet');
+  if (!d || d.dataset.left) return; // a second tap on its ✕ went one more step back, out of the map
+  d.dataset.left = '1';
+  if (!d.dataset.ch) sinkSheet(); else if (fromMap) history.back(); else location.replace(`#bab/${levelIn(d.dataset.ch)}`);
 }
 function sinkSheet() {
   const d = $('#sheet');
   if (!d?.open || d.classList.contains('down')) return;
   d.classList.add('down');
-  setTimeout(() => { d.close(); d.remove(); }, calm() ? 0 : 200);
+  setTimeout(() => { d.close(); d.remove(); }, calm() || d.dataset.away ? 0 : 200); // away: pulled down, out of sight already
 }
 /** A sheet that comes up over the map. `still`: it is there at once, with the screen. */
 function openSheet(html, { ch = '', still = false } = {}) {
   document.querySelectorAll('#sheet').forEach((d) => { if (d.open) d.close(); d.remove(); });
-  $('.map').insertAdjacentHTML('beforeend', `<dialog class="sheet${still ? ' still' : ''}" id="sheet" data-ch="${ch}" aria-labelledby="sheet-t" tabindex="-1">${html}</dialog>`);
+  $('.map').insertAdjacentHTML('beforeend', `<dialog class="sheet${still ? ' still' : ''}" id="sheet" data-ch="${ch}" aria-labelledby="sheet-t" tabindex="-1"><span class="grip" aria-hidden="true"></span>${html}</dialog>`);
   const d = $('#sheet');
   if (d.showModal) d.showModal(); else d.setAttribute('open', '');
   d.focus({ preventScroll: true });
   d.addEventListener('cancel', (e) => { e.preventDefault(); leaveSheet(); });
   // Outside it (its backdrop belongs to it), or on its ✕.
-  d.addEventListener('click', (e) => { if (e.target.closest('button.shut') || (e.target === d && e.clientY < d.getBoundingClientRect().top)) leaveSheet(); });
+  const beside = (e) => { const r = d.getBoundingClientRect(); return e.clientY < r.top || e.clientX < r.left || e.clientX > r.right; };
+  d.addEventListener('click', (e) => { if (e.target.closest('button.shut') || (e.target === d && beside(e))) leaveSheet(); });
+  pull(d, leaveSheet);
 }
 const shutBtn = () => `<button type="button" class="icon shut" aria-label="Tutup">${icon('x')}</button>`;
 function levelSheet(cur) {

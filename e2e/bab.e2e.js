@@ -99,6 +99,58 @@ describe('bab', { concurrency: 3 }, () => {
     await page.close();
   });
 
+  test('a sheet goes with the finger: pulled down it closes, a short pull lets it come back, and its lessons scroll first', async () => {
+    const page = await device(null, { viewport: { width: 420, height: 933 }, hasTouch: true, isMobile: true });
+    await go(page, '#mine'); await page.locator('#tabbar a[href="#bab"]').click(); await page.waitForSelector('.map .stop'); await landed(page);
+    const cdp = await page.context().newCDPSession(page);
+    let clock = Date.now() / 1000; // each touch says when it was, so a fast finger is fast on a slow machine too
+    const touch = (type, y, ms = 8) => { clock += ms / 1000; return cdp.send('Input.dispatchTouchEvent', { type, timestamp: clock, touchPoints: y === undefined ? [] : [{ x: 210, y }] }); };
+    const drag = async (ys, { rest = 8, end = 'touchEnd' } = {}) => {
+      clock = Math.max(clock, Date.now() / 1000);
+      await touch('touchStart', ys[0]);
+      for (const y of ys.slice(1)) { await touch('touchMove', y); await page.waitForTimeout(8); }
+      const mid = await where();
+      await touch(end, undefined, rest);
+      return mid;
+    };
+    const where = () => page.evaluate(() => { const d = document.querySelector('#sheet'); return { y: Math.round(new DOMMatrix(getComputedStyle(d).transform).m42), dark: Number(getComputedStyle(d, '::backdrop').opacity), top: d.scrollTop, map: scrollY }; });
+    const line = (a, b) => Array.from({ length: 11 }, (_, k) => a + ((b - a) * k) / 10);
+    const opened = async (n = 1) => { await page.locator('.map .stop').nth(n).click(); await page.waitForSelector('#sheet[open] .lstep'); await page.waitForTimeout(400); };
+    const back = async (why) => { await page.waitForTimeout(420); assert.deepEqual(await where(), { y: 0, dark: 1, top: 0, map: 0 }, why); };
+    const shut = async () => { await page.waitForFunction(() => !document.querySelector('#sheet'), null, { timeout: 2000 }); assert.match(await at(page), /^#bab(\/1)?$/); };
+    await opened();
+    const mid = await drag(line(300, 420), { rest: 200 });
+    assert.ok(mid.y > 95 && mid.y <= 120, `the sheet is where the finger is: ${mid.y}`);
+    assert.ok(mid.dark > 0.8 && mid.dark < 0.95, `and the map gets lighter with it: ${mid.dark}`);
+    await back('a short pull');
+    await drag(line(520, 620), { rest: 200 }); await back('a short pull on a lesson'); assert.equal(await at(page), '#bab/hsk1-42', 'does not open it');
+    await drag([...line(300, 640), 600, 550, 500]); await back('thrown up again');
+    await drag(line(300, 700), { end: 'touchCancel' }); await back('the phone took the finger for something else');
+    await drag(line(90, 20)); await back('what lies behind the sheet stays where it is');
+    await drag(line(520, 840), { rest: 200 }); await shut(); // from a lesson, which is not opened by that
+    await opened(); await drag([300, 330, 365, 400]); await shut(); // short, but fast
+    await opened(); // caught on its way back up
+    await drag(line(300, 480), { rest: 200 }); await page.waitForTimeout(60); await drag(line(500, 800), { rest: 200 }); await shut();
+    // The way back is as it was: none of the closed sheets is on it.
+    await page.goBack(); await page.waitForFunction(() => location.hash === '#mine');
+    await page.goForward(); await page.waitForSelector('.map .stop'); await landed(page);
+    // Two quick taps on ✕ close the sheet, and nothing more.
+    await opened();
+    await page.evaluate(() => { const x = document.querySelector('#sheet .shut'); x.click(); setTimeout(() => x.click(), 90); });
+    await page.waitForTimeout(500); await shut();
+    // The levels, and a sheet opened by its address.
+    await page.locator('#levels').click(); await page.waitForSelector('#sheet[open]'); await page.waitForTimeout(400);
+    await drag(line(480, 760), { rest: 200 }); await shut();
+    await page.setViewportSize({ width: 420, height: 560 });
+    await go(page, '#bab/hsk1-41'); await page.waitForSelector('#sheet[open] .lstep'); await page.waitForTimeout(300);
+    await page.evaluate(() => { document.querySelector('#sheet').scrollTop = 120; }); await page.waitForTimeout(250);
+    const scrolled = await drag(line(150, 230), { rest: 200 }); assert.ok(scrolled.y === 0 && scrolled.top < 120 && scrolled.top > 0, `its lessons scroll: ${JSON.stringify(scrolled)}`);
+    await page.evaluate(() => { document.querySelector('#sheet').scrollTop = 0; }); await page.waitForTimeout(250);
+    await drag(line(150, 400), { rest: 200 }); await shut();
+    assert.deepEqual(page.errors, []);
+    await page.context().close();
+  });
+
   test('the test of a chapter: leaving asks once something was answered, and below 80% the chapter stays open', async () => {
     const x = chapter('hsk1-41');
     const { page, errors } = await open(); await still(page);
