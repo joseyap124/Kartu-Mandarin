@@ -1,4 +1,7 @@
-// The recorded voices of the dialogues: one file for each chapter, web/voice/<chapter>.bin, made by scripts/voice.py.
+// The recorded voices, made by scripts/voice.py: one file for the dialogues of each chapter, web/voice/<chapter>.bin, and one
+// for what is told in it or in a story of its own, web/voice/<story>t.bin, where the speaker is the paragraph (#0, #1, …);
+// and one for each grammar point, web/voice/<point>.bin, with its examples and those of the lessons (speaker #), and for
+// each card set, web/voice/<set>.bin, with the examples on its cards (speaker #).
 // Such a file is four bytes with the length of its header, the header, and the recordings one after the other. The header
 // is JSON, { l: [[speaker, sentence, frames, [character, frame, …]], …] }: at which frame of the recording the voice
 // comes to which character. The recordings are MP3 of a constant rate whose frames do not lean on each other, so any
@@ -19,6 +22,14 @@ export function openPack(buf) {
 
 /** Where the recording of what `who` says in the chapter `id` is to be found, as one text for a data attribute. */
 export const recOf = (id, who) => `${id}|${who}`;
+/** The same for paragraph `k` of the story `id`, when it is told rather than said by someone in a dialogue. */
+export const toldOf = (id, k) => recOf(`${id}t`, `#${k}`);
+/** The same for an example of the grammar point or the card set `id`. */
+export const exampleOf = (id) => recOf(id, '#');
+/** The same for the example on a card of a set from the library ("hsk1-01:14"); '' for a card of the learner's own. */
+export const onCard = (c) => (/^[\w-]+:/.test(c?.id || '') ? exampleOf(c.id.split(':')[0]) : '');
+/** The files with the recordings of the story `id`. */
+export const packsOf = (id) => [id, `${id}t`];
 
 const STOP = /[，。！？；：、…]/;
 /**

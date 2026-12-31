@@ -376,7 +376,7 @@
 大文: 一直是我自己管，常常算错，所以很需要一位会计。 | Selalu saya sendiri, dan sering salah hitung, jadi kami sangat membutuhkan seorang akuntan.
 - 是我的助理管的，她做得很仔细，从来没有算错。
 - 以前是请别的公司帮忙，要花很多钱。
-高会计: 我明白了。那我什么时候能知道结果？ | Saya mengerti. Lalu kapan saya bisa tahu hasilnya?
+高会计: 我明白了。那我什么时候能知道结果{jiéguǒ}？ | Saya mengerti. Lalu kapan saya bisa tahu hasilnya?
 大文: 我们按照流程商量一下，三天以内给您打电话。 | Kami akan membicarakannya sesuai prosedur dan menelepon Ibu dalam tiga hari.
 - 不用等了，您已经被录用了，明天就来上班吧。
 - 求职的人太多，您可能要等到春节以后。
@@ -626,7 +626,7 @@
 @ hsk6-30 | rumah@malam | Malam setelah sidang Budi (布迪), Da Wen menanyakan hasilnya kepada Ani.
 大文: 怎么样？法院最后怎么判的？ | Bagaimana? Akhirnya apa putusan pengadilan?
 安妮: 老板一个月以内要付清工资，还要赔他看病的钱。 | Bosnya harus melunasi upahnya dalam sebulan, dan mengganti biaya berobatnya.
-- 今天没有结果，下个月还要再去一次法院。
+- 今天没有结果{jiéguǒ}，下个月还要再去一次法院。
 - 老板说最近生意不好，法官让布迪再等一两个月。
 大文: 太好了！打人的那个亲戚呢？ | Bagus sekali! Lalu kerabat yang memukul itu?
 安妮: 他使用暴力，也受到了惩罚。 | Dia menggunakan kekerasan, jadi dihukum juga.

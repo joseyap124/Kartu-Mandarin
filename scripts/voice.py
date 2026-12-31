@@ -1,7 +1,9 @@
-"""The recorded voices of the dialogues: web/voice/<chapter>.bin and web/voice.json, played by web/lib/spoken.js.
+"""The recorded voices: web/voice/<chapter>.bin, <story>t.bin, <grammar point>.bin, <card set>.bin and web/voice.json, played by web/lib/spoken.js.
 
 Every speaker of the dialogues of HSK 1-4 (readings.json) and of the role plays of HSK 5-6 (roles.json) has a voice of
-their own, made up from a description (VOICES) with Qwen3-TTS (https://github.com/QwenLM/Qwen3-TTS, Apache 2.0): nobody's
+their own, and so have those who tell the stories (<story>t.bin: every text of readings.json that is no dialogue;
+they also read the examples of the grammar and of the cards). They are
+made up from a description (VOICES) with Qwen3-TTS (https://github.com/QwenLM/Qwen3-TTS, Apache 2.0): nobody's
 voice is imitated. One clip of each is kept in scripts/voices/, and every sentence is spoken after that clip, so a speaker
 sounds the same in all chapters, those written later included. It all runs on this computer, without an account.
 
@@ -72,6 +74,10 @@ VOICES = {
         '请进，坐吧。材料我都看过了，没有什么大问题。只有一个地方需要改一下，改完以后今天下午就可以交上去。'),
     'lele': ('十五岁的男孩子，刚变声，声音偏低，带一点儿沙，说话随便、懒懒的。',
         '我作业早就写完了，不信你看。妈妈说写完就可以玩儿一个小时。你要不要跟我一起玩儿？这个游戏我教你，特别简单。'),
+    'cerita': ('三十五岁左右的女性，声音温暖、柔和，中音，亲切。像在给朋友读一本喜欢的书，自然、有感情、有停顿，不夸张，不像播音员，也不像机器。普通话标准，吐字清楚，语速中等偏慢。',
+        '那天早上下着小雨，街上没有什么人。她撑着伞，慢慢地走到车站，心里想着昨天晚上的那封信。车还没来，她抬起头，看见对面的窗户亮了。'),
+    'kisah': ('四十岁左右的男性，声音温和、沉稳，中低音，亲切。像在给朋友读一本喜欢的书，自然、有感情、有停顿，不夸张，不像播音员，也不像机器。普通话标准，吐字清楚，语速中等偏慢。',
+        '那天早上下着小雨，街上没有什么人。他撑着伞，慢慢地走到车站，心里想着昨天晚上的那封信。车还没来，他抬起头，看见对面的窗户亮了。'),
 }
 # voice → who speaks with it; a kind (l, k, p, q, n, a) at the end where a name is used for different people.
 SPEAKERS = {
@@ -98,6 +104,18 @@ SPEAKERS = {
     'xiaohuo': '小伙子 阿强 男生 小方',
     'jingli': '经理l 医生 大夫 高律师 张大夫',
     'lele': '乐乐',
+}
+# Who tells a text: a woman or a man, story by story in turn (told()), but what says "I" is told by the one who says it. A text of a
+# story of several is meant by its title. After a change here the file of that story has to be deleted, to be made anew.
+TELLERS = {
+    'h1-01': 'xiaohuo', 'h1-02': 'xiaoli', 'h1-03': 'xiaomei', 'h1-04': 'gege', 'h1-05': 'ani',
+    'h2-01': 'xiaohuo', 'h2-02': 'xiaoli', 'h2-03': 'xiaomei', 'h2-04': 'gege',
+    'h3-02': 'gege', 'h3-03': 'xiaoli', 'h3-04': 'xiaohuo',
+    'h4-01': 'cerita', 'h4-06': 'gege', 'h4-08': 'xiaohuo', 'h4-10': 'xiaoli',
+    'h5-05': 'xiaohuo', 'h5-08': 'gege', 'h5-09': 'cerita', 'h5-10': 'xiaoli',
+    'h6-05': 'kisah', 'h6-06': 'kisah', 'h6-07': 'cerita', 'h6-10': 'kisah',
+    '美子的日记': 'miko', '我最好的朋友': 'miko', '小月的作业': 'yue', '慢就慢吧': 'dawen',
+    '书上的北京，门口的北京': 'ani', '大文的时间表': 'ani', '听不懂，也喜欢': 'ani',
 }
 SPEAKER = {hz: v for v, names in SPEAKERS.items() for hz in names.split()}
 HAN = re.compile(r'[\u4e00-\u9fffA-Za-z0-9]')
@@ -129,6 +147,59 @@ def dialogues():
     return out
 
 
+def told():
+    """Every story with texts that are told: [(story + t, [(#paragraph, voice, sentence, words)])]."""
+    out = []
+    for n, p in enumerate(json.load(open(os.path.join(WEB, 'readings.json'), encoding='utf-8'))):
+        lines, para = [], 0
+        for x in p.get('tx') or [{'p': len(p['ps'])}]:
+            if not x.get('by'):
+                voice = TELLERS.get(p['id']) or TELLERS.get(x.get('t')) or ('cerita', 'kisah')[n % 2]
+                lines += [(f'#{k}', voice, zh, words) for k in range(para, para + x['p']) for zh, words, *_ in p['ps'][k]]
+            para += x['p']
+        if lines:
+            out.append((p['id'] + 't', lines))
+    return out
+
+
+def taught():
+    """The examples of every grammar point, with those the lessons ask about: [(point, [(#, voice, sentence, words)])]."""
+    out = {p['id']: [(x[0], x[1]) for x in p['ex']] for p in json.load(open(os.path.join(WEB, 'grammar.json'), encoding='utf-8'))['pts']}
+    for lv in range(1, 7):
+        for ch in json.load(open(os.path.join(WEB, f'lessons-{lv}.json'), encoding='utf-8')):
+            for g in ch['g']:
+                out[g['p']] += [tuple(g['q'][1][0][:2])] + [tuple(x[:2]) for x in g['x']]
+    return [(id, [('#', ('cerita', 'kisah')[n % 2], zh, words) for zh, words in {zh: (zh, words) for zh, words in some}.values()])
+            for n, (id, some) in enumerate(out.items())]
+
+
+def carded():
+    """The examples on the cards of every set: [(set, [(#, voice, sentence, its characters)])]."""
+    out = []
+    for e in json.load(open(os.path.join(WEB, 'decks/index.json'), encoding='utf-8'))['decks']:
+        cards = json.load(open(os.path.join(WEB, 'decks', e['file']), encoding='utf-8'))['cards']
+        some = dict.fromkeys(c['ex'].split(' ')[0] for c in cards if c.get('ex'))
+        out.append((e['id'], [('#', ('cerita', 'kisah')[n % 2], zh, [[c, c] for c in zh]) for n, zh in enumerate(some)]))
+    return out
+
+
+def everything():
+    return dialogues() + told() + taught() + carded()
+
+
+def turn(id):
+    """What is recorded first: the texts and the grammar of HSK 1-4, then the cards, then HSK 5-6."""
+    lv = int(re.search(r'\d', id)[0])
+    if re.match(r'[bhg]\d', id):
+        return lv if lv <= 4 else 10 + lv
+    return 4 + lv if id.startswith('hsk') else 11
+
+
+def who(hz):
+    """A paragraph may get another number; what is told is looked for by its text alone."""
+    return '#' if hz[0] == '#' else hz
+
+
 def key(voice, zh):
     return f'{voice}-{hashlib.sha1(zh.encode()).hexdigest()[:12]}'
 
@@ -138,7 +209,7 @@ AGAIN = set(os.environ.get('LAGI', '').split('|'))
 
 
 def packed():
-    """What there is already: {chapter: {(speaker, sentence): (frames, marks, bytes)}}."""
+    """What there is already: {file: {(speaker, sentence): (frames, marks, bytes)}}."""
     out = {}
     folder = os.path.join(WEB, 'voice')
     for f in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
@@ -148,19 +219,34 @@ def packed():
         got = out[f[:-4]] = {}
         for hz, zh, frames, marks in json.loads(data[4:at])['l']:
             if zh not in AGAIN:
-                got[hz, zh] = (frames, marks, data[at:at + frames * 144])
+                got[who(hz), zh] = (frames, marks, data[at:at + frames * 144])
             at += frames * 144
     return out
 
 
+def voiced(have):
+    """The recordings in `have` by voice, wherever they are used: {(voice, sentence): (frames, marks, bytes)}."""
+    return {(v, zh): have[id][who(hz), zh] for id, lines in everything() for hz, v, zh, _ in lines if (who(hz), zh) in have.get(id, {})}
+
+
 def lacking():
-    """The sentences without a recording, each once for a voice: {key: (voice, sentence)}."""
-    have = packed()
-    voiced = {(voice, zh) for id, lines in dialogues() for hz, voice, zh, _ in lines if (hz, zh) in have.get(id, {})}
-    return {key(v, zh): (v, zh) for _, lines in dialogues() for _, v, zh, _ in lines if (v, zh) not in voiced}
+    """The sentences without a recording, each once for a voice, level by level: {key: (voice, sentence)}."""
+    have = voiced(packed())
+    todo = sorted(((turn(id), v, zh) for id, lines in everything() for _, v, zh, _ in lines if (v, zh) not in have), key=lambda x: x[0])
+    return {key(v, zh): (v, zh) for _, v, zh in todo}
 
 
 # ---------- recording ----------
+
+# Characters with two readings that the model was found to read the wrong way: for it alone they are written with one that sounds as they should.
+READ_AS = {'还盘子': '环盘子', '量得准': '良得准', '晕车': '运车', '尽量': '紧量', '降落': '降洛', '当“敌人': '荡“敌人'}
+
+
+def aloud(zh):
+    for a, b in READ_AS.items():
+        zh = zh.replace(a, b)
+    return zh
+
 
 def tts(model):
     import torch
@@ -179,9 +265,9 @@ def design(model, names):
         print(n, round(len(w) / rate, 1), 's')
 
 
-def record(model, folder, size=48):
+def record(model, folder, size=96):
     """
-    Speaks what lacking() names into `folder`, `size` sentences of about the same length at once. On four cores this takes
+    Speaks what lacking() names into `folder`, up to `size` sentences of about the same length at once. On four cores this takes
     0.7 s for a second of sound, with MALLOC_MMAP_THRESHOLD_=4294967296 MALLOC_TRIM_THRESHOLD_=8589934592 (else twice that).
     """
     import numpy as np, soundfile as sf, torch
@@ -207,14 +293,19 @@ def record(model, folder, size=48):
             w = np.asarray(w[0], np.float32)
             yield w[int(len(w) * 25 / (25 + len(c))):]
 
-    todo = sorted((len(zh), k, v, zh) for k, (v, zh) in lacking().items() if not os.path.exists(os.path.join(folder, k + '.flac')))
-    start = time.time()
-    for a in range(0, len(todo), size):
+    # In parts of 1,200 sentences, so that a level is there before the next one; within a part by length.
+    todo = [(len(zh), k, v, zh) for k, (v, zh) in lacking().items() if not os.path.exists(os.path.join(folder, k + '.flac'))]
+    todo = [x for a in range(0, len(todo), 1200) for x in sorted(todo[a:a + 1200])]
+    start, a = time.time(), 0
+    while a < len(todo):
         some = todo[a:a + size]
+        while len(some) * (20 + max(x[0] for x in some)) > 2400 or some[0][0] > some[-1][0]:
+            some.pop()
         torch.manual_seed(int(os.environ.get('SEED', 1)) * 100000 + a)
-        for (_, k, _, _), w in zip(some, speak([x[3] for x in some], [prompt(x[2]) for x in some], int(30 + some[-1][0] * 5.5))):
+        for (_, k, _, _), w in zip(some, speak([aloud(x[3]) for x in some], [prompt(x[2]) for x in some], int(30 + some[-1][0] * 5.5))):
             sf.write(os.path.join(folder, k + '.flac'), w, RATE)
-        print(f'{a + len(some)}/{len(todo)}, {time.time() - start:.0f} s', flush=True)
+        a += len(some)
+        print(f'{a}/{len(todo)}, {time.time() - start:.0f} s', flush=True)
 
 
 # ---------- listening ----------
@@ -452,11 +543,15 @@ def marks(x, zh, words, when, frames):
 
 def pack(ear, folder):
     have, new = packed(), {}
-    todo = [(k, v, zh) for k, (v, zh) in lacking().items()]
-    gone = [zh for k, _, zh in todo if not os.path.exists(os.path.join(folder, k + '.flac'))]
-    if gone:
-        sys.exit(f'no recording of {len(gone)} sentences: {gone[:5]}')
-    words = {(v, zh): w for _, lines in dialogues() for _, v, zh, w in lines}
+    old = voiced(have)
+    there = lambda k: os.path.exists(os.path.join(folder, k + '.flac'))
+    gone = {(v, zh) for k, (v, zh) in lacking().items() if not there(k)}
+    if any((v, zh) in gone for _, lines in dialogues() for _, v, zh, _ in lines):
+        sys.exit(f'no recording of {len(gone)} sentences')
+    texts = [(id, lines) for id, lines in everything() if not any((v, zh) in gone for _, v, zh, _ in lines)]
+    print(len(everything()) - len(texts), 'stories are not complete yet')
+    words = {(v, zh): w for _, lines in texts for _, v, zh, w in lines}
+    todo = [(k, v, zh) for k, (v, zh) in lacking().items() if (v, zh) in words]
     ear = Ear(ear) if todo else None
     with ThreadPoolExecutor(os.cpu_count()) as pool:
         lines = [(v, zh, x, ear.times(p, zh), pool.submit(mp3, x)) for _, v, zh, x, p in ready(ear, folder, todo)]
@@ -466,11 +561,8 @@ def pack(ear, folder):
         new[v, zh] = (len(data) // 144, marks(x, zh, words[v, zh], when, len(data) // 144), data)
     os.makedirs(os.path.join(WEB, 'voice'), exist_ok=True)
     index = {}
-    for id, lines in dialogues():
-        got = []
-        for hz, v, zh, _ in lines:
-            old = have.get(id, {}).get((hz, zh)) or next((x[h, z] for x in have.values() for h, z in x if z == zh and SPEAKER.get(h) == v), None) if (v, zh) not in new else None
-            got.append((hz, zh, *(old or new[v, zh])))
+    for id, lines in texts:
+        got = [(hz, zh, *(new.get((v, zh)) or have.get(id, {}).get((who(hz), zh)) or old[v, zh])) for hz, v, zh, _ in lines]
         head = json.dumps({'l': [[hz, zh, n, m] for hz, zh, n, m, _ in got]}, ensure_ascii=False, separators=(',', ':')).encode()
         data = struct.pack('<I', len(head)) + head + b''.join(d for *_, d in got)
         index[id] = hashlib.sha256(data).hexdigest()[:8]
@@ -479,7 +571,7 @@ def pack(ear, folder):
         if id not in index:
             os.remove(os.path.join(WEB, 'voice', id + '.bin'))
     json.dump(index, open(os.path.join(WEB, 'voice.json'), 'w'), separators=(',', ':'))
-    print(len(index), 'chapters,', len(new), 'new sentences')
+    print(len(index), 'files,', len(new), 'new sentences')
 
 
 if __name__ == '__main__':

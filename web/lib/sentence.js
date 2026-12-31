@@ -2,11 +2,17 @@
 // every sentence is [中文, [[word, pinyin], ...], terjemahan]. Pure, tested in test/sentence.test.js.
 
 import { pinyinMatches } from './pinyin.js';
-import { recOf } from './spoken.js';
+import { recOf, toldOf } from './spoken.js';
 
 const HAN = /\p{Script=Han}/u;
 /** A token that is a word, not punctuation. */
 export const isWord = (t) => HAN.test(t[0]);
+
+/** For each paragraph of the story `p` who reads it aloud: { voice, rec } of the speaker of a dialogue, else { rec } (lib/spoken.js). */
+export const readersOf = (p) => {
+  const by = (p.tx || []).flatMap((x) => Array.from({ length: x.p }, (_, k) => x.by?.[k]));
+  return p.ps.map((_, i) => (by[i] ? { voice: p.by[by[i]][1], rec: recOf(p.id, by[i]) } : { rec: toldOf(p.id, i) }));
+};
 
 /** Sentences of one HSK level (or of chapter `id`) that are a good length for a drill (3 to 12 words, 16 from HSK 3). */
 export function sentencesOf(readings, lv, id = '') {
@@ -16,7 +22,7 @@ export function sentencesOf(readings, lv, id = '') {
   const max = id ? 24 : lv <= 2 ? 12 : 16;
   for (const p of readings) {
     if (id ? p.id !== id : p.lv !== lv) continue;
-    const by = (p.tx || []).flatMap((x) => Array.from({ length: x.p }, (_, k) => x.by?.[k]));
+    const by = readersOf(p);
     p.ps.forEach((para, i) => para.forEach(([zh, words, tr], k) => {
       const n = words.filter(isWord).length;
       // A sentence cut from the middle of a longer quotation has an unpaired quote mark: skip it.
@@ -24,7 +30,7 @@ export function sentencesOf(readings, lv, id = '') {
       words.forEach(([w, py], j) => { if (j && /^[A-ZĀÁǍÀĒÉĚÈŌÓǑÒ]/u.test(py) && !words[j - 1][0].endsWith('“') && !/[节的]$/u.test(w)) NAMES.add(w); });
       if (n < 3 || n > max || !paired || seen.has(zh)) return;
       seen.add(zh);
-      out.push({ id: `${p.id}:${out.length}:${k}`, zh, words, tr, ...(by[i] ? { voice: p.by[by[i]][1], rec: recOf(p.id, by[i]) } : {}) });
+      out.push({ id: `${p.id}:${out.length}:${k}`, zh, words, tr, ...by[i] });
     }));
   }
   return out;
@@ -40,8 +46,9 @@ export function textsOf(p) {
   return p.tx.map((x, k) => {
     const ps = p.ps.slice(para, para + x.p);
     const from = line;
+    const at = para;
     para += x.p; line += ps.flat().length;
-    return { id: `${p.id}/${k + 1}`, lv: p.lv, t: x.t, ti: x.ti, gl: p.gl, by: p.by, ps, q: p.q.filter((q) => q.at >= from && q.at < line), says: x.by };
+    return { id: `${p.id}/${k + 1}`, lv: p.lv, t: x.t, ti: x.ti, gl: p.gl, by: p.by, ps, at, q: p.q.filter((q) => q.at >= from && q.at < line), says: x.by };
   });
 }
 

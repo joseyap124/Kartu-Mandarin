@@ -1,14 +1,15 @@
 // Listening practice: a story played sentence by sentence, and "what does this sentence mean".
 
-import { recOf } from './spoken.js';
+import { recOf, toldOf } from './spoken.js';
 
 /**
  * The sentences of a reading in order, each with its paragraph number. In a story made of several texts also with
- * the number of its text, and in a dialogue with who says it (hanzi), the voice (lib/voice.js) and its recording (lib/spoken.js).
+ * the number of its text, and in a dialogue with who says it (hanzi) and the voice (lib/voice.js). `rec`: its recording (lib/spoken.js).
  */
 export function storySentences(p) {
   const from = (p.tx || []).flatMap((x, text) => Array.from({ length: x.p }, (_, k) => ({ text, ...(x.by ? { by: x.by[k], voice: p.by[x.by[k]][1], rec: recOf(p.id, x.by[k]) } : {}) })));
-  return p.ps.flatMap((para, k) => para.map(([zh, words, tr]) => ({ zh, words, tr, para: k, ...from[k] })));
+  // A text of one's own has no recordings.
+  return p.ps.flatMap((para, k) => para.map(([zh, words, tr]) => ({ zh, words, tr, para: k, ...(p.own ? {} : { rec: toldOf(p.id, k) }), ...from[k] })));
 }
 
 // 我 is "saya" in one translation and "aku" in another, 他 "dia" or "ia": two choices that differ only there are the same.

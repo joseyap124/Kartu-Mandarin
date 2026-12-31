@@ -426,31 +426,40 @@ Semua gambar milik sendiri: jangan meniru gambar, warna khas, jendela, musik, at
   dan Qwen3-TTS terukur benar di 32%, 39%, dan 59–79% kata uji, rekaman asli 90%). Suara buatan hanya untuk kata tanpa rekaman yang
   benar, dan hanya bila dua pengenal mendengar kata yang benar dan nadanya dinilai setara rekaman asli.
 
-### Suara dialog
+### Suara dialog dan bacaan
 
-Dialog HSK 1–4 dan main peran HSK 5–6 dibacakan rekaman, satu suara untuk setiap tokoh. `scripts/voice.py` membuatnya dengan
+Dialog HSK 1–4 dan main peran HSK 5–6 dibacakan rekaman, satu suara untuk setiap tokoh. Teks yang diceritakan (bacaan bab, cerita,
+bacaan tambahan) dibacakan dua pembaca (`cerita`, `kisah`) yang bergantian per cerita; yang bercerita sebagai "aku" memakai suara
+tokohnya (`TELLERS`). Contoh tata bahasa, di menu maupun di pelajaran, dibacakan kedua pembaca itu juga. `scripts/voice.py` membuatnya dengan
 Qwen3-TTS (Apache 2.0, gratis, berjalan di komputer sendiri); semua perintahnya di awal skrip itu.
 
 - Suara dirancang dari kalimat uraian (`VOICES`), tidak pernah meniru suara orang sungguhan (penutur rekaman kata, rekaman penerbit,
   siapa pun). Contoh suara setiap tokoh disimpan di `scripts/voices/`, dan setiap kalimat diucapkan menurut contoh itu, jadi
   dialog yang ditulis nanti memakai suara yang sama. Tokoh baru didaftarkan di `SPEAKERS`; dua orang dalam satu dialog tidak
   boleh memakai suara yang sama (diuji).
-- **Setelah dialog atau main peran berubah**, jalankan `baris`, `rekam`, `periksa`, `kemas`. Hanya kalimat yang berubah yang direkam;
+- **Setelah dialog, main peran, atau bacaan berubah**, jalankan `baris`, `rekam`, `periksa`, `kemas`. Hanya kalimat yang berubah yang direkam;
   `test/spoken.test.js` gagal bila ada kalimat tanpa rekaman. Dengarkan `periksa` baik-baik: yang terdengar lain direkam ulang
   dengan `SEED` lain. `kemas` tidak mengambil ulang kalimat yang sudah terkemas; `LAGI='kalimat|kalimat'` menggantinya.
+- Hanzi berbacaan ganda yang ternyata dibaca keliru oleh modelnya ditulis lain hanya untuk modelnya (`READ_AS`: 还盘子 → 环盘子); teks di
+  aplikasi tidak berubah. Setelah menambah satu baris di situ, rekam ulang kalimatnya dengan `LAGI`.
 - Sebagian rekaman mentah diawali sisa contoh suara yang sangat pelan (±0,25 detik): `ghost()` membuangnya, lalu pemeriksa
   memastikan kata pertama masih utuh. Tempo diukur **sesudah** itu: paling cepat 6,6 aksara per detik untuk HSK 1–2 dan 7 untuk
   yang lain. Yang lebih cepat direkam ulang atau dilambatkan (`apad=pad_dur=0.4,rubberband=tempo=…:formant=preserved`; tanpa
   `apad` akhir kalimat terpotong), tidak lebih lambat dari 0,78.
-- `web/voice/<cerita>.bin` memuat satu bab: daftar kalimat beserta posisi setiap katanya, lalu MP3 48 kbps yang bingkainya sama
+- `web/voice/<cerita>.bin` memuat dialog satu bab dan `web/voice/<cerita>t.bin` teks yang diceritakan ("tokohnya" `#<paragraf>`, dihitung
+  dari awal cerita), dan `web/voice/<pola>.bin` contoh satu pola tata bahasa (`exampleOf(pola)`): daftar kalimat beserta posisi setiap katanya, lalu MP3 48 kbps yang bingkainya sama
   besar dan berdiri sendiri. Karena itu giliran bicara, satu kalimat, atau potongan di antara dua tanda baca bisa diambil dari
   berkas yang sama (`spoken()` di `web/lib/spoken.js`). `web/voice.json` memuat sidiknya.
-- APK tidak membawa `web/voice/` (`scripts/build.js --apk`). `readyVoices(id)` di `app.js` mengambil satu bab saat dibuka, dari
+- APK tidak membawa `web/voice/` (`scripts/build.js --apk`). `readyVoices(id)` di `app.js` mengambil kedua berkas satu bab saat dibuka (pelajaran juga berkas polanya), dari
   commit tempat APK itu dibuat, dan menyimpannya di cache `kartu-mandarin-voice-v1`; pelajaran juga mengambil bab berikutnya.
   Latihan yang mencampur banyak bab (Susun, Dikte, Artikan) hanya memakai yang sudah ada. Service worker tidak ikut campur.
-- Pembicara ikut di setiap kalimat sebagai `voice` (jenis suara) dan `rec` (`recOf(cerita, tokoh)`): di `data-kind` dan `data-spoken`
+- Kalimat contoh di kartu punya tombol dengar sendiri (`exOf(c)` di `app.js`: Kartu, Ulasan, halaman kata). Rekamannya satu berkas per set,
+  `web/voice/<id set>.bin`, dicari dari id kartunya (`onCard(c)`); kartu buatan pengguna dan set yang belum direkam (`LATER` di
+  `test/spoken.test.js`) dibacakan suara perangkat. Ketukan pada `[data-say]` tidak membalik kartu.
+- Pembicara ikut di setiap kalimat sebagai `voice` (jenis suara) dan `rec` (`recOf(cerita, tokoh)`, atau `toldOf(cerita, paragraf)` tanpa `voice`): di `data-kind` dan `data-spoken`
   tombol, dan sebagai `by` di `saySentence()`. Tanpa rekaman, atau bila unduhan belum datang dalam 2,5 detik, suara perangkat
-  yang membaca. Layar baru yang memperdengarkan dialog harus meneruskan keduanya. (`data-rec` adalah tombol rekam suara sendiri:
+  yang membaca. Layar baru yang memperdengarkan dialog atau bacaan harus meneruskan keduanya (`readersOf(cerita)` di `sentence.js`: siapa yang
+  membaca setiap paragraf). Teks buatan pengguna tidak punya rekaman. (`data-rec` adalah tombol rekam suara sendiri:
   jangan dipakai untuk hal lain, tombolnya akan membuka mikrofon.)
 
 ## Navigasi dan gerak

@@ -47,7 +47,7 @@ import { figure, perform, release } from './lib/scene.js';
 import { arrive, MENUS, MOVING, playIcon } from './lib/arrive.js';
 import { opening, opens, shut } from './lib/opening.js';
 import { watchSound } from './lib/follow.js';
-import { openPack, paceOf, recOf, spoken } from './lib/spoken.js';
+import { exampleOf, onCard, openPack, paceOf, packsOf, recOf, spoken, toldOf } from './lib/spoken.js';
 import { newMate, watchStage } from './lib/stage.js';
 
 const KEY = 'kartu-mandarin.v1';
@@ -470,7 +470,7 @@ async function playFiles(urls, rate = 1, begin = null) {
 const VOICES = (at) => `https://raw.githubusercontent.com/joseyap124/Kartu-Mandarin/${at}/web/voice/`;
 const packs = new Map(); // chapter → Promise of its recordings, null when there are none or they cannot be had
 const packKept = () => caches.open('kartu-mandarin-voice-v1').catch(() => null);
-const opened = new Set(); // chapters opened since the start: only for these are recordings fetched, the drills make do with what is there
+const opened = new Set(); // what was opened since the start, or had a sentence chosen: only for this are recordings fetched, the drills make do with what is there
 async function getPack(id) {
   VOICE_INDEX ||= await loadOnce('voice.json');
   const digest = VOICE_INDEX?.[id];
@@ -500,12 +500,17 @@ let VOICE_INDEX = null;
 function voicesOf(id) {
   if (!packs.has(id)) {
     packs.set(id, getPack(id).catch(() => null).then((p) => { if (!p) packs.delete(id); return p; }));
-    if (packs.size > 8) packs.delete(packs.keys().next().value);
+    if (packs.size > 24) packs.delete(packs.keys().next().value);
   }
   return packs.get(id);
 }
 /** Gets the recordings of a chapter as soon as it is opened, so that its first sentence starts at once. */
-function readyVoices(id) { opened.add(id); return voicesOf(id); }
+const readyVoices = (id) => readyPacks(packsOf(id));
+function readyPacks(ids) { return Promise.all([...new Set(ids)].map((x) => { opened.add(x); return voicesOf(x); })); }
+/** The same for sentences that are about to be shown ({ rec }). */
+const readySents = (list) => { if (!navigator.connection?.saveData) readyPacks(list.filter((s) => s?.rec).map((s) => s.rec.split('|')[0])); };
+/** The same for the examples on cards. */
+const readyCards = (...cards) => readySents(cards.filter((c) => c?.ex).map((c) => ({ rec: onCard(c) })));
 const late = new Set(); // chapters whose recordings were waited for in vain; they are used as soon as they are there
 /** Plays the recording of a sentence; false when there is none, and the device voice is to read it. */
 async function playSpoken(zh, slow, rec) {
@@ -832,6 +837,7 @@ app.addEventListener('click', (e) => {
     e.preventDefault(); e.stopPropagation();
     pressed = s;
     const by = { voice: s.dataset.kind, rec: s.dataset.spoken };
+    if (by.rec && s.closest('.sents, .ex')) opened.add(by.rec.split('|')[0]); // a sentence chosen on a card or on the page of a word
     if (s.dataset.sw) { let w = null; try { w = JSON.parse(s.dataset.sw); } catch (x) { /* plain text */ } saySentence(s.dataset.say, w, 0, by); } else if (s.dataset.py) say(s.dataset.say, s.dataset.py); else saySentence(s.dataset.say, null, 0, by);
   }
 });
@@ -1402,8 +1408,8 @@ function flashView(d) {
     if (st.i >= n) return done();
     const c = st.order[st.i]; const nx = st.order[st.i + 1];
     const back = frontIsHanzi()
-      ? `${cardImg(c)}<div class="hzs">${hz(c)}</div><div class="pyb">${py(c.p)}</div><div class="mb">${esc(c.m)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`
-      : `${grid(c)}<div class="pyb">${py(c.p)}</div>${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}`;
+      ? `${cardImg(c)}<div class="hzs">${hz(c)}</div><div class="pyb">${py(c.p)}</div><div class="mb">${esc(c.m)}</div>${exOf(c)}`
+      : `${grid(c)}<div class="pyb">${py(c.p)}</div>${exOf(c)}`;
     const star = `<button type="button" class="icon plain star cstar" data-cstar aria-pressed="${Boolean(c.star)}" aria-label="Bintangi kartu (S)">${icon('star', c.star)}</button>`;
     $('#stage').innerHTML = `<div class="count"><span>${st.i + 1} / ${n}</span>${tracking() ? `<span class="row"><span class="tally no" id="c-no">${st.still.size} masih dipelajari</span> · <span class="tally yes" id="c-yes">${st.known.size} sudah tahu</span></span>` : ''}</div>
       <div class="progress"><i style="width:${(st.i / n) * 100}%"></i></div>
@@ -1420,6 +1426,7 @@ function flashView(d) {
         <button type="button" class="btn" id="next" aria-label="Kartu berikutnya">Berikutnya ${icon('right')}</button></div>`}`;
     preloadSay(c.h, c.p);
     if (nx) preloadSay(nx.h, nx.p);
+    readyCards(c, nx);
     $('#card').addEventListener('click', flip);
     $('#flipb').addEventListener('click', flip);
     $$('[data-cstar]').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); toggleStar(); }));
@@ -1461,7 +1468,8 @@ function flashView(d) {
   const LOW = 'translateY(9px) scale(.955)'; // how the next card lies under the one on top (.under in style.css)
   const rise = () => move($('#wrap'), [{ transform: LOW }, { transform: 'none' }], 240, { easing: SPRING });
   const comeBack = (right) => move($('#wrap'), [{ transform: pose((right ? 1 : -1) * innerWidth) }, { transform: 'none' }], 260);
-  const flip = () => {
+  const flip = (e) => {
+    if (e?.target.closest('[data-say]')) return; // to hear it is not to turn it
     st.flip = !st.flip;
     $('#card').classList.toggle('flip', st.flip);
     $('#card .front').inert = st.flip; $('#card .back').inert = !st.flip;
@@ -1605,6 +1613,13 @@ function exHtml(ex) {
   return `<span class="hz">${words}</span><span class="expy">${esc(pin)}</span>${rest.length ? `<span class="exm">${esc(rest.join(' — '))}</span>` : ''}`;
 }
 
+/** The example on a card, with a button to hear it. */
+function exOf(c) {
+  if (!c.ex) return '';
+  const said = String(c.ex).match(EX_HANZI)?.[1] || '';
+  return `<div class="ex">${exHtml(c.ex)}${/\p{Script=Han}/u.test(said) ? sayBtn(said, 'icon plain', '', { rec: onCard(c) }) : ''}</div>`;
+}
+
 /* ---------- tap a word in an example sentence ---------- */
 
 let DICT = null;
@@ -1616,7 +1631,7 @@ const cutWords = (text) => segment(text, (w) => Boolean(DICT?.has(w)) || EXTRA.h
 /** A sentence of which every known word can be tapped. */
 const tapWords = (text) => cutWords(text).map((x) => {
   const shown = esc(DICT?.has(x.text) || !x.word ? zh(x.text) : zh(x.text, rowsOf(x.text)[0][0]));
-  return x.word ? `<button type="button" class="w" data-w="${esc(x.text)}">${shown}</button>` : shown;
+  return x.word ? `<button type="button" class="w" data-w="${esc(x.text)}">${shown}</button>` : /\p{Script=Han}/u.test(x.text) ? `<span class="u" data-z="${esc(x.text)}">${shown}</span>` : shown;
 }).join('');
 /** After words were added, changed or removed in the sets: Cari and the word pages know them at once. */
 const wordsChanged = () => { dictReady = loadDict(); };
@@ -1680,7 +1695,7 @@ function* readDict() {
     for (const c of [...d.cards]) {
       const h = String(c.h).trim();
       add(h, c.p, c.m);
-      if (h) words.push({ h, p: c.p, m: c.m, ex: c.ex, deck: d.src || d.id, own: !d.src, dict: !!d.dict });
+      if (h) words.push({ id: c.id, h, p: c.p, m: c.m, ex: c.ex, deck: d.src || d.id, own: !d.src, dict: !!d.dict });
       if (++n % 25 === 0) yield;
     }
   }
@@ -2432,10 +2447,11 @@ function reviewView(d) {
       <div class="progress"><i style="width:${(doneCount / Math.max(total, doneCount + queue.length)) * 100}%"></i></div>
       <div class="card-wrap"><div class="card" style="min-height:min(48vh,380px)"><div class="face">${sayBtn(c.h, 'icon plain say', c.p)}
         ${front}
-        ${shown ? `${S.set.front === 'm' ? `${grid(c)}<div class="pyb">${py(c.p)}</div>` : `${S.set.showPy ? '' : `<div class="pyb">${py(c.p)}</div>`}<div class="mb">${esc(c.m)}</div>`}${c.ex ? `<div class="ex">${exHtml(c.ex)}</div>` : ''}` : ''}
+        ${shown ? `${S.set.front === 'm' ? `${grid(c)}<div class="pyb">${py(c.p)}</div>` : `${S.set.showPy ? '' : `<div class="pyb">${py(c.p)}</div>`}<div class="mb">${esc(c.m)}</div>`}${exOf(c)}` : ''}
       </div></div></div>
       ${shown ? `<div class="rate">${RATINGS.map((r, k) => `<button type="button" class="r${k}" data-r="${k}">${r}<small>${intervalLabel(nextInterval(c, k))}</small></button>`).join('')}</div>`
         : '<button type="button" class="btn primary wide" id="show" style="min-height:60px">Tampilkan jawaban</button>'}`;
+    readyCards(c, queue[1]);
     $('#show')?.addEventListener('click', () => { shown = true; say(c.h, c.p); draw(); });
     $$('[data-r]').forEach((b) => b.addEventListener('click', () => rate(Number(b.dataset.r))));
   };
@@ -3022,7 +3038,7 @@ function renderRead(p, all) {
     const tr = S.set.readTr === true;
     const room = (para, k) => { const h = heights[k] || paraHeight(para); return `contain-intrinsic-size:${h}px;contain-intrinsic-size:auto ${h}px`; };
     asked = -1;
-    const text = p.ps.map((para, k) => `${heads.has(k) ? headOf(heads.get(k)) : ''}<p class="rp" style="${room(para, k)}">${by[k] ? `<b class="by">${esc(zh(by[k]))}</b>` : ''}${para.map((s) => `<span class="rs">${readWords(s[1])}</span>`).join('')}${sayBtn(para.map((s) => s[0]).join(''), 'icon plain rsay', '', by[k] && { voice: p.by[by[k]][1], rec: recOf(p.id, by[k]) })}</p>${tr && para.some((s) => s[2]) ? `<p class="rtr">${esc(para.map((s) => s[2]).filter(Boolean).join(' '))}</p>` : ''}`).join('');
+    const text = p.ps.map((para, k) => `${heads.has(k) ? headOf(heads.get(k)) : ''}<p class="rp" style="${room(para, k)}">${by[k] ? `<b class="by">${esc(zh(by[k]))}</b>` : ''}${para.map((s) => `<span class="rs">${readWords(s[1])}</span>`).join('')}${sayBtn(para.map((s) => s[0]).join(''), 'icon plain rsay', '', by[k] ? { voice: p.by[by[k]][1], rec: recOf(p.id, by[k]) } : !p.own && { rec: toldOf(p.id, k) })}</p>${tr && para.some((s) => s[2]) ? `<p class="rtr">${esc(para.map((s) => s[2]).filter(Boolean).join(' '))}</p>` : ''}`).join('');
     heights = [];
     const log = readLog()[p.id];
     app.innerHTML = `${top(p.t, { back: p.own ? '#read/saya' : `#read/${p.lv}`, kicker: p.own ? 'Bacaan saya' : p.bab ? `HSK ${p.lv} · ${p.bt.replace(/:.*/, '')} · ${p.ti}` : `HSK ${p.lv} · ${p.ti}` })}
@@ -3125,6 +3141,7 @@ function gramPointView(_, rawId) {
     const p = g?.pts.find((x) => x.id === id);
     if (!p) { location.replace('#tb'); return; }
     gramGlossary([p]);
+    readyPacks([p.id]);
     const lvPts = g.pts.filter((x) => x.lv === p.lv);
     const k = lvPts.indexOf(p);
     const prev = lvPts[k - 1]; const next = lvPts[k + 1];
@@ -3138,7 +3155,7 @@ function gramPointView(_, rawId) {
         <div class="gnote">${p.note.map((x) => `<p>${mixHz(x)}</p>`).join('')}</div>
         ${p.b.length ? `<div class="tools more">${p.b.map(([ch, n]) => `<a class="chip" href="#bab/${esc(ch)}">${icon('path')} ${ch[3] === String(p.lv) ? '' : `HSK ${ch[3]} `}Bab ${n}</a>`).join('')}</div>` : ''}
         <div class="sec"><h2>Contoh <button type="button" class="chip" id="gpy" aria-pressed="${S.set.readPy !== false}">Pinyin</button></h2>
-          <ul class="gex">${p.ex.map((ex) => `<li><div class="rtext hz" lang="zh-CN">${gramEx(ex)}</div><div class="m">${esc(ex[2])}</div>${sentBtn({ zh: ex[0], words: ex[1] })}</li>`).join('')}</ul></div>
+          <ul class="gex">${p.ex.map((ex) => `<li><div class="rtext hz" lang="zh-CN">${gramEx(ex)}</div><div class="m">${esc(ex[2])}</div>${sentBtn({ zh: ex[0], words: ex[1], rec: exampleOf(p.id) })}</li>`).join('')}</ul></div>
         ${Object.keys(p.gl).length ? `<div class="sec"><h2>Kosakata tambahan</h2><ul class="terms">${Object.entries(p.gl).map(([h, [pin, m]]) => `<li><a class="wrow" href="${wordHref(h)}"><span class="h">${hz({ h, p: pin })}</span><span class="p">${py(pin)}</span><div class="m">${esc(m)}</div></a><div class="row">${sayBtn(h, undefined, pin)}</div></li>`).join('')}</ul></div>` : ''}
         ${p.ref.length ? `<details class="rhelp gsyl"><summary>Butir resmi HSK 3.0 yang dibahas (${p.ref.length})</summary><ul>${p.ref.map((i) => syl[i]).filter(Boolean).map(([cat, name, sub, content]) => `<li><span class="gsl">${esc([cat, name, sub].filter(Boolean).join(' · '))}</span>${content ? `<span class="hz" lang="zh-CN">${esc(content)}</span>` : ''}</li>`).join('')}</ul></details>` : ''}
         <div class="row gnav">${prev ? `<a class="btn" href="#tbp/${esc(prev.id)}">${icon('left')} <span class="hz">${esc(zh(prev.t))}</span></a>` : ''}${next ? `<a class="btn" href="#tbp/${esc(next.id)}"><span class="hz">${esc(zh(next.t))}</span> ${icon('right')}</a>` : `<a class="btn primary" href="#tbq/${p.lv}">Latihan HSK ${p.lv} ${icon('right')}</a>`}</div>
@@ -3184,7 +3201,7 @@ function gramQuizView(_, raw) {
     if (!pts.length) { $('#stage').innerHTML = `<p class="muted">${g ? `Tata bahasa HSK ${lv} sedang disiapkan.` : 'Soal belum dapat dimuat. Periksa koneksi internet, lalu coba lagi.'}</p>`; return; }
     gramGlossary(pts);
     let qs = []; let i = 0; let results = [];
-    const start = (only) => { qs = buildQuiz(g.pts, lv, QUIZ_SIZE, Math.random, only && only.map((s) => s.q)); i = 0; results = []; ask1(); };
+    const start = (only) => { qs = buildQuiz(g.pts, lv, QUIZ_SIZE, Math.random, only && only.map((s) => s.q)); readyPacks(qs.map((q) => q.p.id)); i = 0; results = []; ask1(); };
     const finish = () => {
       const right = results.filter((r) => r.ok).length;
       const old = gramLog()[`q${lv}`];
@@ -3195,7 +3212,7 @@ function gramQuizView(_, raw) {
     const ask1 = () => {
       if (i >= qs.length) { finish(); return; }
       const q = qs[i];
-      const s = { zh: q.ex[0], words: q.ex[1], tr: q.ex[2], q };
+      const s = { zh: q.ex[0], words: q.ex[1], tr: q.ex[2], rec: exampleOf(q.p.id), q };
       let picked = null;
       const draw = () => {
         const right = results.filter((r) => r.ok).length;
@@ -3215,7 +3232,7 @@ function gramQuizView(_, raw) {
         results.push({ s, ok });
         studied(ok ? 1 : 0, 1); save();
         draw();
-        if (ok) saySentence(s.zh, s.words);
+        if (ok) saySentence(s.zh, s.words, 0, s);
       };
       const onKey = (e) => {
         if (!$('#stage') || e.target.closest('input, textarea')) return;
@@ -3688,7 +3705,7 @@ const levelChips = (lv, base, last = 6) => [1, 2, 3, 4, 5, 6].slice(0, last).map
 /** A sentence with pinyin over each word (no tap-to-look-up: it is the answer). */
 const sentHtml = (words) => `<span class="sent hz" lang="zh-CN">${rubyOf(words)}</span>`;
 /** The right answer under a drill question: sentence, translation, listen and record. */
-const sentAnswer = (s) => `<div class="sentans">${sentHtml(s.words)}<div class="m">${esc(s.tr)}</div><div class="row">${sayBtn(s.zh, 'btn')}${recBtns(s.zh)}</div></div>`;
+const sentAnswer = (s) => `<div class="sentans">${sentHtml(s.words)}<div class="m">${esc(s.tr)}</div><div class="row">${sayBtn(s.zh, 'btn', '', s)}${recBtns(s.zh)}</div></div>`;
 
 function practiceView(_, raw) {
   const lv = practLv(raw);
@@ -4480,7 +4497,7 @@ function mockView(_, raw) {
   function exam(r) {
     const { mock } = r;
     const qs = mock.qs;
-    qs.forEach((q) => { if (q.type === 'lpq' && q.by) readyVoices(q.by[0].rec.split('|')[0]); });
+    qs.forEach((q) => { if (q.type === 'lpq') readyVoices(q.pid.replace(/\/.*/, '')); });
     const end = r.t0 + mock.min * 60_000;
     const clock = () => { const s = Math.max(0, Math.round((end - Date.now()) / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
     const answered = (k) => { const a = r.answers[k]; return a !== undefined && a !== null && a !== '' && !(Array.isArray(a) && !a.length); };
@@ -4971,7 +4988,8 @@ async function openLesson(id, name) {
   const ch = all.find((c) => c.id === id);
   const story = ch && reads.find((p) => p.id === ch.r);
   if (!story) return null;
-  readyVoices(ch.r).then(() => { const next = all[all.indexOf(ch) + 1]; if (next && !navigator.connection?.saveData) readyVoices(next.r); }); // the one after it, too: there may be no internet then
+  const heard = (c) => [...packsOf(c.r), ...c.g.map((g) => g.p)];
+  readyPacks(heard(ch)).then(() => { const next = all[all.indexOf(ch) + 1]; if (next && !navigator.connection?.saveData) readyPacks(heard(next)); }); // the one after it, too: there may be no internet then
   if (!flowOf(ch).includes(name)) return { ch }; // not every chapter has a Pinyin or Hanzi lesson
   let cards = lessonCards(ch);
   if (step !== 'pinyin' && step !== 'hanzi') await dictReady;
@@ -5203,7 +5221,7 @@ const STAGE = {
   /** Its patterns: what they mean, a sentence to change, and questions. */
   tata(x, bar, done) {
     const { ch, k } = x; const points = patternsOf(ch, k);
-    const qs = points.flatMap((g) => [{ t: 'tata', g }, ...swapsOf(ch, g, points.length > 1 ? 1 : 2), ...g.x.map((ex) => ({ t: 'isi', ex }))]);
+    const qs = points.flatMap((g) => [{ t: 'tata', g }, ...swapsOf(ch, g, points.length > 1 ? 1 : 2), ...g.x.map((ex) => ({ t: 'isi', p: g.p, ex }))]);
     playStep(x, qs, { again: (q) => (q.t === 'isi' || q.t === 'rangkai') && !q.tries, bar: [...bar, 0, 1], done: (results) => {
       points.forEach((g) => { gramLog()[g.p] ||= { at: Date.now() }; });
       const p = noteStep(pathLog(), ch.id, { [noted('g', k)]: 1 });
@@ -5275,14 +5293,16 @@ const RUN = {
   },
   tes(x) {
     const { ch, all } = x;
-    playStep(x, testPlan(ch, x), { done: (results) => {
+    const plan = testPlan(ch, x);
+    readySents(plan.map((q) => q.s));
+    playStep(x, plan, { done: (results) => {
       const right = results.filter((r) => r.ok).length;
       const pct = Math.round((right / results.length) * 100);
       const ok = pct >= LESSON_PASS;
       noteStep(pathLog(), ch.id, ok ? { t: pct, d: Date.now() } : { t: pct }); save();
       const wrong = results.filter((r) => !r.ok).map(({ q }) => {
         if (q.c) return `<li><div><span class="hz" style="font-size:22px">${hz(q.c)}</span> ${py(q.c.p)}</div><div class="m">${esc(q.c.m)}</div>${sayBtn(q.c.h, 'icon plain', q.c.p)}</li>`;
-        const s = q.s || { zh: q.ex[0], words: q.ex[1], tr: q.ex[2] };
+        const s = q.s || { zh: q.ex[0], words: q.ex[1], tr: q.ex[2], rec: exampleOf(q.p) };
         return `<li>${sentHtml(s.words)}<div class="m">${esc(s.tr)}</div>${sentBtn(s)}</li>`;
       });
       finish(x, { stars: ok ? starsOf('tes', { t: pct, d: 1 }) : 0, seal: ok, title: ok ? `Bab ${ch.n} selesai!` : 'Belum lulus',
@@ -5427,18 +5447,18 @@ const SCREEN = {
         const p = (await loadGrammar())?.pts.find((k) => k.id === g.p);
         if (!at || at.querySelector('.gex')) return; // tried again when it could not be loaded
         if (p) gramGlossary([p]);
-        at.innerHTML = p ? `${p.note.map((t) => `<p>${mixHz(t)}</p>`).join('')}<ul class="gex">${p.ex.map((ex) => `<li><div class="rtext hz" lang="zh-CN">${gramEx(ex)}</div><div class="m">${esc(ex[2])}</div>${sentBtn({ zh: ex[0], words: ex[1] })}</li>`).join('')}</ul>` : LESSON_FAIL;
+        at.innerHTML = p ? `${p.note.map((t) => `<p>${mixHz(t)}</p>`).join('')}<ul class="gex">${p.ex.map((ex) => `<li><div class="rtext hz" lang="zh-CN">${gramEx(ex)}</div><div class="m">${esc(ex[2])}</div>${sentBtn({ zh: ex[0], words: ex[1], rec: exampleOf(p.id) })}</li>`).join('')}</ul>` : LESSON_FAIL;
       }),
-      after: (ok) => { if (ok) { saySentence(zh1, words1); return []; } return [`<span class="ans">Jawabannya: <span class="hz" lang="zh-CN">${esc(zh(zh1))}</span></span>`]; },
+      after: (ok) => { if (ok) { saySentence(zh1, words1, 0, { rec: exampleOf(g.p) }); return []; } return [`<span class="ans">Jawabannya: <span class="hz" lang="zh-CN">${esc(zh(zh1))}</span></span>`]; },
     });
   },
   /** A sentence with a gap where the grammar word belongs, or four orders of its words. */
-  isi({ ex, ...q }, x) {
+  isi({ p, ex, ...q }, x) {
     const { opts, a } = q.opts ? q : optionsFor(ex);
-    const s = { zh: ex[0], words: ex[1], tr: ex[2] };
+    const s = { zh: ex[0], words: ex[1], tr: ex[2], rec: exampleOf(p) };
     askOptions(x, {
       body: gapPrompt(ex), cls: optsClass(opts), opts: opts.map(sentHtml), a,
-      after: (ok) => { if ($('#stage .gq')) $('#stage .gq').innerHTML = gapHtml(ex, true); if (ok) saySentence(s.zh, s.words); return ['', sentAnswer(s)]; },
+      after: (ok) => { if ($('#stage .gq')) $('#stage .gq').innerHTML = gapHtml(ex, true); if (ok) saySentence(s.zh, s.words, 0, s); return ['', sentAnswer(s)]; },
     });
   },
   /** A sentence to understand by ear. */
@@ -5709,7 +5729,7 @@ function wordView(_, raw, again = false) {
       ${readings.length > 1 ? '<p class="help" style="text-align:center">Kata ini punya lebih dari satu bacaan. Ketuk ikon suara di samping bacaan yang ingin didengar.</p>' : ''}
       ${known ? `<div class="row" style="justify-content:center">${readings.length > 1 ? '' : sayBtn(h, 'btn', first.p)}${recBtns(h, readings.length === 1 ? first.p : '')}${lib ? `<span class="tag">${levelOf(lib.deck)}</span>` : ''}</div>` : ''}
       ${libSet ? `<p class="help">Termasuk dalam <b>${esc(libSet.title)}</b>.</p>${owned ? `<a class="btn" href="#deck/${esc(owned.id)}">Buka set ini</a>` : `<button type="button" class="btn" id="addch">Tambahkan set ini</button>`}` : ''}
-      ${entries.find((w) => w.ex) ? `<div class="ex">${exHtml(entries.find((w) => w.ex).ex)}</div>` : ''}
+      ${entries.some((w) => w.ex) ? exOf(entries.find((w) => w.ex)) : ''}
       ${readings[0]?.ced ? `<p class="help">Kata di luar HSK. ${readings.some((r) => r.en) ? 'Arti bahasa Inggris dari CC-CEDICT; terjemahan Indonesianya belum ada.' : readings.some((r) => r.xk) ? 'Tidak ada di CC-CIDICT; arti diterjemahkan Xiaoka dari CC-CEDICT.' : readings.every((r) => r.added) ? 'Ditambahkan oleh Xiaoka.' : 'Arti dari kamus CC-CIDICT (terjemahan komunitas).'}</p>` : ''}
       ${readings.length ? `<button type="button" class="btn${saved ? '' : ' primary'}" data-keep="${esc(h)}" data-kp="${esc(first.p)}" data-km="${esc(readings.map((r) => r.m).join('; '))}" aria-haspopup="dialog">${icon(saved ? 'check' : 'plus')} ${saved ? 'Ubah set' : 'Simpan sebagai kartu'}</button>
       ${saved ? `<p class="help">Tersimpan di ${setsWith(h).map((x) => `<a href="#deck/${esc(x.id)}"><b>${esc(x.title)}</b></a>`).join(', ')}.</p>` : ''}` : ''}
@@ -5728,7 +5748,7 @@ function wordView(_, raw, again = false) {
     const mark = (words) => words.map(([w]) => (w === h ? `<b class="hit">${esc(zh(w))}</b>` : esc(zh(w)))).join('');
     const pin = (words) => words.map(([, p]) => p).join(' ').replace(/\s+([,.!?;:])/g, '$1');
     pane = list.length ? `<h2 class="sub">${list.length >= 40 ? '40 kalimat pertama' : `${list.length} kalimat`} dari Bacaan</h2><ul class="sents">${list.map((x) => `<li class="q"><div class="hz sentline" lang="zh-CN">${mark(x.words)}</div><div class="expy">${esc(pin(x.words))}</div><div class="m">${esc(x.tr)}</div>
-      <div class="row">${sayBtn(x.zh, 'icon plain')}<a class="muted" href="#readp/${esc(x.id)}">${x.lv ? `HSK ${x.lv} · ` : ''}<span class="hz">${esc(zh(x.t))}</span></a></div></li>`).join('')}</ul>`
+      <div class="row">${sayBtn(x.zh, 'icon plain', '', x)}<a class="muted" href="#readp/${esc(x.id)}">${x.lv ? `HSK ${x.lv} · ` : ''}<span class="hz">${esc(zh(x.t))}</span></a></div></li>`).join('')}</ul>`
       : '<div class="empty"><p>Kata ini belum muncul di bacaan bertingkat.</p></div>';
   }
   if (again && pane === wordTab.pane) return undefined;
@@ -6244,7 +6264,7 @@ function settingsView() {
     ${group('Tentang', `<div class="set-row"><img src="icons/icon-192.png" width="48" height="48" alt=""><span class="txt"><b>Xiaoka <span class="hz" lang="zh-CN">小卡</span></b><small>${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${esc(S.streak.best || 0)} hari</small></span></div>
       ${!NATIVE && GOATCOUNTER ? tog('stats', s.stats !== false, 'Hitung kunjungan (anonim)', 'Satu hitungan setiap web dibuka, lewat GoatCounter: tanpa cookie, tanpa akun, tanpa isi kartu atau kata yang dicari. Hanya jumlah, situs asal, negara, dan jenis perangkat.') : ''}
       <a class="set-row" href="https://github.com/joseyap124/Kartu-Mandarin" target="_blank" rel="noopener"><span class="txt"><b>Kode sumber</b><small>github.com/joseyap124/Kartu-Mandarin</small></span>${icon('right')}</a>
-      <details class="set-row"><summary>Sumber gambar, suara, dan data</summary><p class="help">Gambar kata: Fluent Emoji (Microsoft, MIT). Rekaman kata: Yue Tan (Shtooka), dan suku kata: Chen Wang, dari audio-cmn (CC BY-SA). Suara dialog dan 113 kata: dibuat dengan Qwen3-TTS (Apache 2.0). Goresan hanzi: Make Me A Hanzi (Arphic Public License) dan Hanzi Writer (MIT). Kamus: CC-CIDICT dan CC-CEDICT (CC BY-SA 4.0). Huruf: Noto Sans, Noto Sans SC, dan Jersey 10 (OFL). Lisensi lengkapnya ada di kode sumber.</p></details>
+      <details class="set-row"><summary>Sumber gambar, suara, dan data</summary><p class="help">Gambar kata: Fluent Emoji (Microsoft, MIT). Rekaman kata: Yue Tan (Shtooka), dan suku kata: Chen Wang, dari audio-cmn (CC BY-SA). Suara dialog, bacaan, dan 113 kata: dibuat dengan Qwen3-TTS (Apache 2.0). Goresan hanzi: Make Me A Hanzi (Arphic Public License) dan Hanzi Writer (MIT). Kamus: CC-CIDICT dan CC-CEDICT (CC BY-SA 4.0). Huruf: Noto Sans, Noto Sans SC, dan Jersey 10 (OFL). Lisensi lengkapnya ada di kode sumber.</p></details>
       <div class="set-row"><span class="txt"><b>Versi</b><small id="ver">${verText()}</small><small id="upd-state" aria-live="polite" hidden></small></span><span id="upd-act"></span></div>`)}
   </div>`;
   if (NATIVE) Plugins.App?.getInfo?.().then((i) => { const el = $('#ver'); if (el && i?.version) { appVersion = i.version; el.textContent = verText(i.version); drawUpdRow(); } }).catch(() => {});

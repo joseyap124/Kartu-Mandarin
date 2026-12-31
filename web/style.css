@@ -284,6 +284,15 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 6px; font-
 .face .ex { display: flex; flex-direction: column; gap: 2px; align-items: center; }
 .face .ex .expy { font-size: 14px; }
 .face .ex .exm { font-size: 15px; color: var(--ink); opacity: .85; }
+.face .ex .icon { margin-top: 6px; border-radius: 50%; background: var(--surface); color: var(--ink); }
+/* What does not fit scrolls from its top, and a card with one side (Ulasan) grows with what is on it. */
+.face { justify-content: safe center; }
+.card > .face:only-child { position: relative; min-height: inherit; box-sizing: border-box; }
+@media (max-height: 700px) {
+  .face .ex { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 8px; }
+  .face .ex > span { grid-column: 1; }
+  .face .ex > .icon { grid-column: 2; grid-row: 1 / span 3; margin: 0 -8px 0 0; }
+}
 .sort .btn.no { color: var(--ink); border-color: var(--line); }
 .btn.start { flex-direction: column; gap: 2px; min-height: 64px; font-size: 18px; margin-bottom: 10px; }
 .btn.start small { font-size: 13px; font-weight: 500; }
@@ -319,7 +328,9 @@ details[open] > summary::after { transform: rotate(-135deg); }
 .worddet { align-items: center; text-align: center; }
 .worddet .hzbig { font-size: clamp(56px, 18vw, 96px); line-height: 1.1; }
 .worddet .wl { font-size: 17px; }
-.worddet .ex { text-align: left; align-self: stretch; }
+.worddet .ex { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 8px; align-items: center; text-align: left; align-self: stretch; }
+.worddet .ex > span { grid-column: 1; }
+.worddet .ex > .icon { grid-column: 2; grid-row: 1 / span 3; }
 .charinfo h2 { font-size: 15px; margin: 4px 0 8px; }
 .charinfo .big1 { font-size: 52px; line-height: 1; }
 .charinfo .p { font-weight: 600; }

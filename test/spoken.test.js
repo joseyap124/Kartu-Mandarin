@@ -1,11 +1,13 @@
-// The recorded voices of the dialogues: lib/spoken.js, and web/voice as scripts/voice.py makes it.
+// The recorded voices of the dialogues and stories: lib/spoken.js, and web/voice as scripts/voice.py makes it.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync } from 'node:fs';
-import { FRAME, openPack, paceOf, recOf, spoken } from '../web/lib/spoken.js';
+import { exampleOf, FRAME, onCard, openPack, paceOf, packsOf, recOf, spoken, toldOf } from '../web/lib/spoken.js';
 import { bare } from '../web/lib/follow.js';
 import { linesOf, piecesOf, roleOf } from '../web/lib/lesson.js';
+import { storySentences } from '../web/lib/listen.js';
+import { sentencesOf } from '../web/lib/sentence.js';
 
 const web = new URL('../web/', import.meta.url);
 const read = (f) => JSON.parse(readFileSync(new URL(f, web)));
@@ -67,18 +69,34 @@ test('the speeds of Pengaturan: slower, but never so slow that a voice falls apa
 });
 
 const index = read('voice.json');
-const stories = read('readings.json').filter((p) => p.tx?.some((x) => x.by));
+const readings = read('readings.json');
+const stories = readings.filter((p) => p.tx?.some((x) => x.by));
+const LATER = /^([bhg][56]|hsk|lab|mesin|cy)/; // stories, grammar points and card sets that are not recorded yet
+/** What is told in the story `p`: [#paragraph, sentence, words]. */
+const told = (p) => {
+  let n = 0;
+  return (p.tx || [{ p: p.ps.length }]).flatMap((x) => { const from = n; n += x.p; return x.by ? [] : p.ps.slice(from, n).flatMap((para, k) => para.map(([zh, words]) => [`#${from + k}`, zh, words])); });
+};
+/** The examples of every grammar point, with those the lessons ask about: point → [sentence, words]. */
+const examples = new Map(read('grammar.json').pts.map((p) => [p.id, p.ex.map(([zh, words]) => [zh, words])]));
+for (let lv = 1; lv <= 6; lv++) for (const ch of read(`lessons-${lv}.json`)) for (const g of ch.g) examples.get(g.p).push(g.q[1][0], ...g.x.map(([zh, words]) => [zh, words]));
+/** The examples on the cards of every set: set → sentences. */
+const cards = new Map(read('decks/index.json').decks.map((e) => [e.id, [...new Set(read(`decks/${e.file}`).cards.map((c) => c.ex.split(' ')[0]))]]));
+const tales = readings.filter((p) => told(p).length && !LATER.test(p.id));
 const roles = read('roles.json');
 /** What is said in the chapter with the story `id`: [speaker, sentence, words]. */
 const said = (id) => {
+  if (examples.has(id)) return [...new Map(examples.get(id).map(([zh, words]) => [zh, ['#', zh, words]])).values()];
+  if (cards.has(id)) return cards.get(id).map((zh) => ['#', zh, [...zh].map((c) => [c])]);
+  if (id.endsWith('t')) return told(readings.find((p) => `${p.id}t` === id));
   const story = stories.find((p) => p.id === id);
   if (!story) return roles[`hsk${id.slice(1)}`].l.map(([zh, words, , hz]) => [hz, zh, words]);
   let n = 0;
   return story.tx.flatMap((x) => { const ps = story.ps.slice(n, n += x.p); return x.by ? ps.flatMap((para, k) => para.map(([zh, words]) => [x.by[k], zh, words])) : []; });
 };
 
-test('every dialogue of HSK 1-4 and every role play of HSK 5-6 has been recorded, and as it is written now', () => {
-  const ids = [...stories.map((p) => p.id), ...Object.keys(roles).map((id) => `b${id.slice(3)}`)];
+test('every dialogue of HSK 1-4, every role play of HSK 5-6, every story, every example of the grammar and every one on a card has been recorded, and as it is written now', () => {
+  const ids = [...stories.map((p) => p.id), ...Object.keys(roles).map((id) => `b${id.slice(3)}`), ...tales.map((p) => `${p.id}t`), ...[...examples.keys(), ...cards.keys()].filter((id) => !LATER.test(id))];
   assert.deepEqual(Object.keys(index).sort(), [...ids].sort());
   assert.deepEqual(readdirSync(new URL('voice/', web)).sort(), ids.map((id) => `${id}.bin`).sort());
   for (const id of ids) {
@@ -117,5 +135,41 @@ test('whatever a lesson, the reading screen or the listening screen lets a speak
   for (const [id, role] of Object.entries(roles)) {
     const pack = openPack(file(`b${id.slice(3)}`));
     for (const l of roleOf(role, `b${id.slice(3)}`).part) assert.ok(spoken(pack, l.who.hz, l.zh), `${id}: ${l.zh}`);
+  }
+});
+
+test('a story that is told is found by its paragraphs and sentences wherever it is read aloud', () => {
+  const pack = new Map(tales.map((p) => [`${p.id}t`, openPack(file(`${p.id}t`))]));
+  const heard = (s, where) => { const [id, who] = s.rec.split('|'); if (!LATER.test(id) && id.endsWith('t')) assert.ok(spoken(pack.get(id), who, s.zh), `${where} ${s.rec}: ${s.zh}`); };
+  assert.equal(toldOf('b5-01', 3), 'b5-01t|#3');
+  assert.deepEqual(packsOf('b4-31'), ['b4-31', 'b4-31t']);
+  for (const p of tales) {
+    let n = 0;
+    for (const x of p.tx || [{ p: p.ps.length }]) for (let k = n, end = n += x.p; k < end; k++) if (!x.by) heard({ rec: toldOf(p.id, k), zh: p.ps[k].map((s) => s[0]).join('') }, 'paragraph');
+    storySentences(p).forEach((s) => heard(s, 'listening'));
+    const lines = linesOf(p);
+    [...lines, ...piecesOf(lines, p.lv)].forEach((l) => heard(l, 'lesson'));
+    sentencesOf(readings, p.lv, p.id).forEach((s) => heard(s, 'drill'));
+  }
+  assert.equal(storySentences({ ...tales[0], own: true })[0].rec, undefined, 'a text of one\'s own has no recordings');
+});
+
+test('the examples of a grammar point are found by the point, in the menu and in a lesson', () => {
+  for (const [id, list] of examples) {
+    if (LATER.test(id)) continue;
+    const [name, who] = exampleOf(id).split('|');
+    const pack = openPack(file(name));
+    for (const [zh] of list) assert.ok(spoken(pack, who, zh), `${id}: ${zh}`);
+  }
+});
+
+test('the example on a card is found by the set the card came from; a card of the learner has none', () => {
+  assert.equal(onCard({ id: 'hsk1-01:14' }), 'hsk1-01|#');
+  assert.deepEqual([onCard({ id: 'm5x2k9' }), onCard({}), onCard(undefined)], ['', '', '']);
+  for (const [id, list] of cards) {
+    if (LATER.test(id)) continue;
+    const [name, who] = onCard({ id: `${id}:1` }).split('|');
+    const pack = openPack(file(name));
+    for (const zh of list) assert.ok(spoken(pack, who, zh), `${id}: ${zh}`);
   }
 });

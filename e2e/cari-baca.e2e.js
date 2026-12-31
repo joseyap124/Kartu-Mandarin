@@ -21,6 +21,30 @@ test('tapping a word in the example sentence shows its meaning without flipping 
   assert.deepEqual(errors, []);
 });
 
+test('the example on a card has its own button to hear it, and hearing does not turn the card', async () => {
+  const { page, errors } = await open(360);
+  await stubSpeech(page);
+  const id = await deckId(page);
+  await page.goto(`${URL}#flash/${id}`);
+  await page.waitForSelector('#card');
+  await page.locator('#card .front [data-say]').click();
+  await page.waitForFunction(() => window.__said.length > 0);
+  await page.waitForTimeout(300);
+  assert.equal(await page.locator('#card.flip').count(), 0, 'the word was heard, the front stays');
+  await page.locator('#card').click({ position: { x: 40, y: 200 } });
+  await page.waitForSelector('#card.flip');
+  await page.waitForTimeout(500);
+  const hear = page.locator('#card .back .ex [data-say]');
+  assert.equal(await hear.getAttribute('data-say'), '你好，我是学生。');
+  const box = await hear.boundingBox();
+  assert.ok(box.width >= 44 && box.height >= 44, 'large enough to tap');
+  await hear.click();
+  await page.waitForFunction(() => window.__said.some((x) => x.includes('学生')));
+  assert.ok(await page.locator('#card.flip').count(), 'the back stays');
+  await noOverflow(page);
+  assert.deepEqual(errors, []);
+});
+
 test('search finds words by hanzi, toneless pinyin and meaning, then opens the word page', async () => {
   const { page, errors } = await open();
   await page.goto(`${URL}#search`);

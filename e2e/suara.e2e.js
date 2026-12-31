@@ -356,12 +356,14 @@ async function hearLine(page, k) {
   assert.equal(await page.evaluate(() => window.__mic), 0, 'a button that says a sentence opens no microphone');
   return page.evaluate(() => ({ words: window.__words, device: window.__device, played: window.__played.map((a) => [a.playbackRate, a.duration]) }));
 }
-const DIALOGUE = JSON.parse(readFileSync(new globalThis.URL('../web/readings.json', import.meta.url))).find((p) => p.id === 'b1-41');
-/** A paragraph of it: its text, and at which character each word begins. */
-const paragraph = (k) => {
-  const words = DIALOGUE.ps[k].flatMap(([, w]) => w); let at = 0; const starts = [];
-  for (const [h] of words) { if (/[\p{L}\p{N}]/u.test(h)) starts.push(at); at += h.length; }
-  return { text: DIALOGUE.ps[k].map((s) => s[0]).join(''), starts };
+const fromWeb = (name) => JSON.parse(readFileSync(new globalThis.URL(`../web/${name}`, import.meta.url)));
+const READINGS = fromWeb('readings.json');
+/** At which character of a sentence each of its words begins. */
+const startsOf = (words) => { let at = 0; const starts = []; for (const [h] of words) { if (/[\p{L}\p{N}]/u.test(h)) starts.push(at); at += h.length; } return starts; };
+/** A paragraph of the story `id`: its text, and at which character each word begins. */
+const paragraph = (k, id = 'b1-41') => {
+  const para = READINGS.find((p) => p.id === id).ps[k];
+  return { text: para.map((s) => s[0]).join(''), starts: startsOf(para.flatMap(([, w]) => w)) };
 };
 
 test('suara dialog: everyone has a recorded voice, word by word; once opened also without internet, and the device voice where there is none', async () => {
@@ -399,6 +401,35 @@ test('suara dialog: everyone has a recorded voice, word by word; once opened als
   await page.close();
 });
 
+test('suara bacaan: a story is told by a recorded voice, and so are the examples of the grammar and the sentences on the page of a word', async () => {
+  const { page, errors } = await open();
+  const asked = [];
+  page.on('request', (r) => { const m = /\/voice\/(.+)\.bin/.exec(r.url()); if (m) asked.push(m[1]); });
+  await page.addInitScript(noteVoices);
+  await page.goto(`${URL}?#readp/h1-04`);
+  const { text, starts } = paragraph(1, 'h1-04');
+  const got = await hearLine(page, 1);
+  assert.deepEqual([got.device, got.words, got.played.length], [[], starts, 1], text);
+  /** Presses the listen button of what `sel` finds first; what was heard: by the device voice, and how many recordings. */
+  const hear = async (sel) => {
+    const from = page.locator(sel).first(); await from.waitFor();
+    await page.evaluate(() => { Object.assign(window, { __device: [], __played: [], __ended: 0 }); });
+    await from.locator('[data-spoken]').click();
+    await page.waitForFunction(() => window.__ended, null, { timeout: 20000 });
+    return page.evaluate(() => [window.__device, window.__played.length]);
+  };
+  const [point] = fromWeb('grammar.json').pts;
+  await page.goto(`${URL}#tbp/${point.id}`);
+  assert.deepEqual(await hear('.gex li'), [[], 1]);
+  assert.deepEqual(asked, ['h1-04t', point.id]);
+  // A drill would do without, but this one sentence was chosen: its story is fetched.
+  await page.goto(`${URL}#word/${encodeURIComponent('出租车')}`);
+  await page.click('[data-tab=sents]');
+  assert.deepEqual(await hear('.sents li'), [[], 1]);
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
 test('suara dialog (Android): fetched from GitHub when a chapter is opened, the next chapter along with it, and kept', async () => {
   const ctx = await browser.newContext({ viewport: { width: 400, height: 860 }, hasTouch: true, isMobile: true });
   await ctx.addInitScript(() => {
@@ -422,8 +453,11 @@ test('suara dialog (Android): fetched from GitHub when a chapter is opened, the 
   await skipWelcome(page);
   await page.goto(`${URL}#langkah/hsk1-41-teks-1`);
   await page.waitForSelector('#stage');
-  for (let i = 0; i < 50 && asked.length < 2; i++) await page.waitForTimeout(100);
-  assert.deepEqual(asked, ['b1-41', 'b1-42']);
+  // With the examples of their grammar, which are found by the grammar point.
+  const [one, two] = fromWeb('lessons-1.json').map((ch) => [ch.r, ...ch.g.map((g) => g.p)]);
+  const want = [...new Set([...one, ...two])];
+  for (let i = 0; i < 50 && asked.length < want.length; i++) await page.waitForTimeout(100);
+  assert.deepEqual([asked.slice(0, one.length), [...asked].sort()], [one, [...want].sort()]);
   net = false;
   await page.goto(`${URL}?2#readp/b1-41`);
   const got = await hearLine(page, 0);

@@ -74,4 +74,13 @@ test('HSK 1-4: a text of a chapter is asked as a passage of its own, and a dialo
     assert.ok(q.text.startsWith(`${q.says[0]}：`) && q.by.every((b, k) => /^[lkpqna]$/.test(b.voice) && b.rec === `${q.pid.replace(/\/.*/, '')}|${q.says[k]}`));
   }
   assert.deepEqual(Object.keys(dialogues), ['1', '2', '3', '4']);
+  // What is told has a recording of its own, by its paragraph in the whole story.
+  for (const p of texts.filter((x) => !x.says)) {
+    const story = readings.find((r) => r.id === p.id.replace(/\/.*/, ''));
+    p.ps.forEach((para, k) => assert.equal(story.ps[p.at + k], para, p.id));
+  }
+  for (const q of buildMock({ words, readings, lv: 2, rand }).qs.filter((x) => x.type.endsWith('pq') && !x.says)) {
+    const [id, n] = q.pid.split('/'); const at = n ? texts.find((p) => p.id === q.pid).at : 0;
+    assert.deepEqual(q.by, q.ps.map((_, k) => ({ rec: `${id}t|#${at + k}` })));
+  }
 });

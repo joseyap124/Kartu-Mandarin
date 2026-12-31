@@ -1,6 +1,7 @@
 // Word search for the Cari screen: by hanzi, by pinyin (with or without tones, tone numbers
 // allowed), or by Indonesian meaning. Pure, so it is tested in test/search.test.js.
 import { numToMark } from './pinyin.js';
+import { readersOf } from './sentence.js';
 
 const strip = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC');
 const lower = (s) => strip(String(s).toLowerCase());
@@ -566,12 +567,13 @@ export function sentencesWith(readings, h, limit = 40) {
   const out = [];
   const seen = new Set();
   for (const r of [...(readings || [])].sort((a, b) => (a.lv || 9) - (b.lv || 9))) {
-    for (const para of r.ps || []) {
+    const by = r.ps ? readersOf(r) : [];
+    for (const [k, para] of (r.ps || []).entries()) {
       for (const [zh, words, tr] of para) {
         if (seen.has(zh)) continue;
         if (!(words || []).some(([w]) => w === h) && !([...h].length > 1 && zh.includes(h))) continue;
         seen.add(zh);
-        out.push({ zh, words, tr, id: r.id, t: r.t, lv: r.lv });
+        out.push({ zh, words, tr, id: r.id, t: r.t, lv: r.lv, ...by[k] });
         if (out.length >= limit) return out;
       }
     }

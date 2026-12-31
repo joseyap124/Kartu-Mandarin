@@ -25,7 +25,7 @@ import { meaningChoices } from './listen.js';
 import { syllables } from './pinyin.js';
 import { shortMeaning } from './placement.js';
 import { hanziOnly, isPerson, isWord, knowNames, tileCount } from './sentence.js';
-import { recOf } from './spoken.js';
+import { onCard, recOf, toldOf } from './spoken.js';
 
 /** The test of a chapter is passed from this score on, in percent. */
 export const PASS = 80;
@@ -255,7 +255,7 @@ function quoted(zh, words, tr) {
 /**
  * The story line by line: { zh, words, tr, para, said }: `para` marks the start of a new paragraph, `said` is what is
  * spoken in the line. In a story made of several texts the dialogues say who speaks, `who` { name, hz }, and with which
- * voice; `more` marks a line that goes on after another one of the same speaker.
+ * voice; `more` marks a line that goes on after another one of the same speaker. `rec` is the recording (lib/spoken.js).
  */
 export function linesOf(story) {
   knowNames(Object.entries(story.gl || {}).filter(([, v]) => /^\p{Lu}/u.test(v[0])).map(([h]) => h));
@@ -264,14 +264,12 @@ export function linesOf(story) {
     const by = story.tx.flatMap((x) => Array.from({ length: x.p }, (_, k) => ({ hz: x.by?.[k], para: k > 0 })));
     return story.ps.flatMap((para) => {
       const { hz, para: later } = by[at++];
-      if (!hz) return para.map(([zh, words, tr], k) => ({ zh, words, tr, para: later && !k, said: zh.includes('“') ? quoted(zh, words, tr) : null }));
+      if (!hz) { const rec = toldOf(story.id, at - 1); return para.map(([zh, words, tr], k) => ({ zh, words, tr, para: later && !k, said: zh.includes('“') ? quoted(zh, words, tr) : null, rec })); }
       const [name, voice] = story.by[hz];
       return para.map(([zh, words, tr], k) => ({ zh, words, tr, para: false, who: { name, hz }, voice, rec: recOf(story.id, hz), ...(k ? { more: true } : {}) }));
     });
   }
-  const starts = new Set();
-  story.ps.reduce((k, para) => { starts.add(k); return k + para.length; }, 0);
-  return story.ps.flat().map(([zh, words, tr], k) => ({ zh, words, tr, para: k > 0 && starts.has(k), said: zh.includes('“') ? quoted(zh, words, tr) : null }));
+  return story.ps.flatMap((para, n) => para.map(([zh, words, tr], k) => ({ zh, words, tr, para: n > 0 && !k, said: zh.includes('“') ? quoted(zh, words, tr) : null, rec: toldOf(story.id, n) })));
 }
 
 /** Text (or part) `k` of the story: its lines, and the questions about it; `at` is the line that answers one. */
@@ -336,7 +334,7 @@ export function piecesOf(lines, lv = 1) {
     const list = zh.length === tr.length && (lv < 4 || zh.length === 1) ? zh.map((words, k) => [words, tr[k]]) : lv < 4 ? [[s.words, s.tr]] : [];
     for (const [words, t] of list) {
       const text = words.map((w) => w[0]).join('');
-      if (!seen.has(text)) out.push({ zh: text, words: cap(words), tr: t, quote: Boolean(l.who || l.said), n: out.length, ...(l.voice ? { voice: l.voice, rec: l.rec } : {}) });
+      if (!seen.has(text)) out.push({ zh: text, words: cap(words), tr: t, quote: Boolean(l.who || l.said), n: out.length, ...(l.voice ? { voice: l.voice } : {}), ...(l.rec ? { rec: l.rec } : {}) });
       seen.add(text);
     }
   }
@@ -366,7 +364,7 @@ export function examplesOf(cards) {
       i += n;
     }
     marks();
-    if (i === chars.length && words.every(([w, p]) => !p || [...w].every((x) => HAN.test(x)))) out.push({ zh, words, tr, quote: false, n: `x${out.length}` });
+    if (i === chars.length && words.every(([w, p]) => !p || [...w].every((x) => HAN.test(x)))) out.push({ zh, words, tr, quote: false, n: `x${out.length}`, rec: onCard(c) });
   }
   return out;
 }

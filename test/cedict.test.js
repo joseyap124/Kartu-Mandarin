@@ -97,7 +97,7 @@ test('sentencesWith: sentences from the readers that use the word, easiest level
     { id: 'h3-01', lv: 3, t: 'B', ps: [[['他在图书馆看书。', [['他', 'tā'], ['在', 'zài'], ['图书馆', 'túshūguǎn'], ['看书', 'kànshū'], ['。', '.']], 'Dia membaca di perpustakaan.']]] },
     { id: 'h1-01', lv: 1, t: 'A', ps: [[['我去图书馆。', [['我', 'wǒ'], ['去', 'qù'], ['图书馆', 'túshūguǎn'], ['。', '.']], 'Saya ke perpustakaan.'], ['我看书。', [['我', 'wǒ'], ['看书', 'kànshū'], ['。', '.']], 'Saya membaca.']]] },
   ];
-  assert.deepEqual(sentencesWith(R, '图书馆').map((x) => x.id), ['h1-01', 'h3-01']);
+  assert.deepEqual(sentencesWith(R, '图书馆').map((x) => [x.id, x.rec]), [['h1-01', 'h1-01t|#0'], ['h3-01', 'h3-01t|#0']]);
   // A one-hanzi word must be a word of the sentence, not just a hanzi in it (书 in 看书).
   assert.deepEqual(sentencesWith(R, '书'), []);
 });
