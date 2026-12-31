@@ -352,7 +352,7 @@ async function hearLine(page, k) {
   await page.waitForSelector('.rp [data-spoken]');
   await page.evaluate(() => { Object.assign(window, { __words: [], __device: [], __played: [], __ended: 0 }); });
   await page.locator('.rp [data-spoken]').nth(k).click();
-  await page.waitForFunction(() => window.__ended, null, { timeout: 20000 });
+  await page.waitForFunction(() => window.__ended, null, { timeout: 40000 });
   assert.equal(await page.evaluate(() => window.__mic), 0, 'a button that says a sentence opens no microphone');
   return page.evaluate(() => ({ words: window.__words, device: window.__device, played: window.__played.map((a) => [a.playbackRate, a.duration]) }));
 }
@@ -410,6 +410,10 @@ test('suara bacaan: a story is told by a recorded voice, and so are the examples
   const { text, starts } = paragraph(1, 'h1-04');
   const got = await hearLine(page, 1);
   assert.deepEqual([got.device, got.words, got.played.length], [[], starts, 1], text);
+  // So is a long one of HSK 5 (its shortest paragraph takes a quarter of a minute).
+  await page.goto(`${URL}?#readp/b5-29`);
+  const long = paragraph(0, 'b5-29'); const last = await hearLine(page, 0);
+  assert.deepEqual([last.device, last.words, last.played.length], [[], long.starts, 1], long.text);
   /** Presses the listen button of what `sel` finds first; what was heard: by the device voice, and how many recordings. */
   const hear = async (sel) => {
     const from = page.locator(sel).first(); await from.waitFor();
@@ -421,7 +425,7 @@ test('suara bacaan: a story is told by a recorded voice, and so are the examples
   const [point] = fromWeb('grammar.json').pts;
   await page.goto(`${URL}#tbp/${point.id}`);
   assert.deepEqual(await hear('.gex li'), [[], 1]);
-  assert.deepEqual(asked, ['h1-04t', point.id]);
+  assert.deepEqual([...asked].sort(), ['b5-29', 'b5-29t', point.id, 'h1-04t'].sort());
   // A drill would do without, but this one sentence was chosen: its story is fetched.
   await page.goto(`${URL}#word/${encodeURIComponent('出租车')}`);
   await page.click('[data-tab=sents]');

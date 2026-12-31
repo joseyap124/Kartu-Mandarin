@@ -458,8 +458,7 @@ Qwen3-TTS (Apache 2.0, gratis, berjalan di komputer sendiri); semua perintahnya 
   commit tempat APK itu dibuat, dan menyimpannya di cache `kartu-mandarin-voice-v1`; pelajaran juga mengambil bab berikutnya.
   Latihan yang mencampur banyak bab (Susun, Dikte, Artikan) hanya memakai yang sudah ada. Service worker tidak ikut campur.
 - Kalimat contoh di kartu punya tombol dengar sendiri (`exOf(c)` di `app.js`: Kartu, Ulasan, halaman kata). Rekamannya satu berkas per set,
-  `web/voice/<id set>.bin`, dicari dari id kartunya (`onCard(c)`); kartu buatan pengguna dibacakan suara perangkat, begitu juga cerita
-  dan pola yang belum direkam (`LATER` di `test/spoken.test.js`). Ketukan pada `[data-say]` tidak membalik kartu.
+  `web/voice/<id set>.bin`, dicari dari id kartunya (`onCard(c)`); kartu buatan pengguna dibacakan suara perangkat. Ketukan pada `[data-say]` tidak membalik kartu.
 - Pembicara ikut di setiap kalimat sebagai `voice` (jenis suara) dan `rec` (`recOf(cerita, tokoh)`, atau `toldOf(cerita, paragraf)` tanpa `voice`): di `data-kind` dan `data-spoken`
   tombol, dan sebagai `by` di `saySentence()`. Tanpa rekaman, atau bila unduhan belum datang dalam 2,5 detik, suara perangkat
   yang membaca. Layar baru yang memperdengarkan dialog atau bacaan harus meneruskan keduanya (`readersOf(cerita)` di `sentence.js`: siapa yang

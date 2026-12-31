@@ -71,7 +71,6 @@ test('the speeds of Pengaturan: slower, but never so slow that a voice falls apa
 const index = read('voice.json');
 const readings = read('readings.json');
 const stories = readings.filter((p) => p.tx?.some((x) => x.by));
-const LATER = /^[bhg][56]/; // stories and grammar points that are not recorded yet
 /** What is told in the story `p`: [#paragraph, sentence, words]. */
 const told = (p) => {
   let n = 0;
@@ -82,7 +81,7 @@ const examples = new Map(read('grammar.json').pts.map((p) => [p.id, p.ex.map(([z
 for (let lv = 1; lv <= 6; lv++) for (const ch of read(`lessons-${lv}.json`)) for (const g of ch.g) examples.get(g.p).push(g.q[1][0], ...g.x.map(([zh, words]) => [zh, words]));
 /** The examples on the cards of every set: set → sentences. */
 const cards = new Map(read('decks/index.json').decks.map((e) => [e.id, [...new Set(read(`decks/${e.file}`).cards.map((c) => c.ex.split(' ')[0]))]]));
-const tales = readings.filter((p) => told(p).length && !LATER.test(p.id));
+const tales = readings.filter((p) => told(p).length);
 const roles = read('roles.json');
 /** What is said in the chapter with the story `id`: [speaker, sentence, words]. */
 const said = (id) => {
@@ -96,7 +95,7 @@ const said = (id) => {
 };
 
 test('every dialogue of HSK 1-4, every role play of HSK 5-6, every story, every example of the grammar and every one on a card has been recorded, and as it is written now', () => {
-  const ids = [...stories.map((p) => p.id), ...Object.keys(roles).map((id) => `b${id.slice(3)}`), ...tales.map((p) => `${p.id}t`), ...[...examples.keys(), ...cards.keys()].filter((id) => !LATER.test(id))];
+  const ids = [...stories.map((p) => p.id), ...Object.keys(roles).map((id) => `b${id.slice(3)}`), ...tales.map((p) => `${p.id}t`), ...examples.keys(), ...cards.keys()];
   assert.deepEqual(Object.keys(index).sort(), [...ids].sort());
   assert.deepEqual(readdirSync(new URL('voice/', web)).sort(), ids.map((id) => `${id}.bin`).sort());
   for (const id of ids) {
@@ -140,7 +139,7 @@ test('whatever a lesson, the reading screen or the listening screen lets a speak
 
 test('a story that is told is found by its paragraphs and sentences wherever it is read aloud', () => {
   const pack = new Map(tales.map((p) => [`${p.id}t`, openPack(file(`${p.id}t`))]));
-  const heard = (s, where) => { const [id, who] = s.rec.split('|'); if (!LATER.test(id) && id.endsWith('t')) assert.ok(spoken(pack.get(id), who, s.zh), `${where} ${s.rec}: ${s.zh}`); };
+  const heard = (s, where) => { const [id, who] = s.rec.split('|'); if (id.endsWith('t')) assert.ok(spoken(pack.get(id), who, s.zh), `${where} ${s.rec}: ${s.zh}`); };
   assert.equal(toldOf('b5-01', 3), 'b5-01t|#3');
   assert.deepEqual(packsOf('b4-31'), ['b4-31', 'b4-31t']);
   for (const p of tales) {
@@ -156,7 +155,6 @@ test('a story that is told is found by its paragraphs and sentences wherever it 
 
 test('the examples of a grammar point are found by the point, in the menu and in a lesson', () => {
   for (const [id, list] of examples) {
-    if (LATER.test(id)) continue;
     const [name, who] = exampleOf(id).split('|');
     const pack = openPack(file(name));
     for (const [zh] of list) assert.ok(spoken(pack, who, zh), `${id}: ${zh}`);
@@ -167,7 +165,6 @@ test('the example on a card is found by the set the card came from; a card of th
   assert.equal(onCard({ id: 'hsk1-01:14' }), 'hsk1-01|#');
   assert.deepEqual([onCard({ id: 'm5x2k9' }), onCard({}), onCard(undefined)], ['', '', '']);
   for (const [id, list] of cards) {
-    if (LATER.test(id)) continue;
     const [name, who] = onCard({ id: `${id}:1` }).split('|');
     const pack = openPack(file(name));
     for (const zh of list) assert.ok(spoken(pack, who, zh), `${id}: ${zh}`);
