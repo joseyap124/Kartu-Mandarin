@@ -93,6 +93,14 @@ export const exactOpt = async (page, text) => {
 export const countIs = (page, re) => page.waitForFunction(([src, fl]) => new RegExp(src, fl).test(document.querySelector('.count')?.innerText || ''), [re.source, re.flags], { timeout: 3000 })
   .catch(async () => assert.match(await page.locator('.count').innerText(), re));
 export const card = (page, h) => page.evaluate((h) => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.flatMap((d) => d.cards).find((c) => c.h === h), h);
+/**
+ * The visible texts of rows that are laid out only when they come into view (content-visibility in style.css): in the frame in
+ * which they are put there they have none yet, so this waits until the first one is drawn.
+ */
+export async function drawn(rows) {
+  await rows.page().waitForFunction((el) => el.innerText.trim(), await rows.first().elementHandle(), { timeout: 5000 });
+  return rows.allInnerTexts();
+}
 /** The last word that was said. */
 export const lastSaid = (page) => page.evaluate(() => window.__said.at(-1));
 /** The tiles of the sentence a Susun kalimat page asks about, in the reading's order. */

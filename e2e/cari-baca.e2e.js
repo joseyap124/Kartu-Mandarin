@@ -1,7 +1,7 @@
 // Browser tests: Cari Kata, the word page, handwriting, readings and stories.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, countIsN, visit, landed, dictated } from './helpers.js';
+import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, countIsN, visit, landed, dictated, drawn } from './helpers.js';
 
 test('tapping a word in the example sentence shows its meaning without flipping the card', async () => {
   const { page, errors } = await open(360);
@@ -26,10 +26,10 @@ test('search finds words by hanzi, toneless pinyin and meaning, then opens the w
   await page.goto(`${URL}#search`);
   await page.fill('#q', 'xuexi');
   await page.waitForSelector('#res .terms li');
-  assert.match(await page.locator('#res .terms li').first().innerText(), /学习[\s\S]*xuéxí/);
+  assert.match((await drawn(page.locator('#res .terms li')))[0], /学习[\s\S]*xuéxí/);
   await page.fill('#q', 'perpustakaan');
   await page.waitForFunction(() => document.querySelector('#res .terms li')?.innerText.includes('图书馆'));
-  assert.match(await page.locator('#res .terms li').first().innerText(), /图书馆/);
+  assert.match((await drawn(page.locator('#res .terms li')))[0], /图书馆/);
   await page.locator('#res .wrow').first().click();
   await page.waitForSelector('.worddet');
   assert.match(await page.locator('.worddet').innerText(), /图书馆[\s\S]*túshūguǎn[\s\S]*HSK 3/);
@@ -45,17 +45,17 @@ test('the full dictionary: words outside HSK by pinyin and Indonesian, a sentenc
   await page.goto(`${URL}#search`);
   await page.fill('#q', 'tangping');
   await page.waitForFunction(() => document.querySelector('#res')?.innerText.includes('躺平'), null, { timeout: 20000 });
-  const tpRow = await page.locator('#res .terms li', { hasText: '躺平' }).innerText();
+  const tpRow = (await drawn(page.locator('#res .terms li', { hasText: '躺平' })))[0];
   assert.match(tpRow, /tǎngpíng[\s\S]*berbaring terlentang/);
   assert.doesNotMatch(tpRow, /\bEN\b/, 'Indonesian meaning, no English tag');
   // An Indonesian meaning finds the HSK word first, not a second dictionary row for it.
   await page.fill('#q', 'perpustakaan');
   await page.waitForFunction(() => document.querySelector('#res .terms li')?.innerText.includes('图书馆'));
-  assert.match(await page.locator('#res .terms li').first().innerText(), /HSK 3[\s\S]*perpustakaan/);
+  assert.match((await drawn(page.locator('#res .terms li')))[0], /HSK 3[\s\S]*perpustakaan/);
   assert.equal(await page.locator('#res .terms li .h', { hasText: /^图书馆$/ }).count(), 1);
   await page.fill('#q', '我今天想去图书馆看书');
   await page.waitForFunction(() => /Kata dalam teks ini/.test(document.querySelector('#res')?.innerText || ''));
-  const parts = await page.locator('#res .terms').first().locator('.wrow .h').allInnerTexts();
+  const parts = await drawn(page.locator('#res .terms').first().locator('.wrow .h'));
   assert.deepEqual(parts, ['我', '今天', '想', '去', '图书馆', '看书']);
   await page.goto(`${URL}#word/${encodeURIComponent('内卷')}`);
   await page.waitForSelector('.senses ol li');
@@ -125,14 +125,14 @@ test('cari kata Indonesia: the main word first, a slip of typing put right, a se
   await look('nggak', '60 hasil', '不');
   await look('longar', 'Hasil untuk “longgar”', '松');
   await look('saya mau makan nasi', 'Kata per kata', '我');
-  assert.deepEqual(await page.locator('#res .wrow .h').allInnerTexts(), ['我', '要', '吃', '米饭']);
+  assert.deepEqual(await drawn(page.locator('#res .wrow .h')), ['我', '要', '吃', '米饭']);
   await look('几点了', '1 hasil', '几点了');
-  assert.doesNotMatch(await page.locator('#res .terms li').first().innerText(), /Set Anda/, 'a phrase of the dictionary is not the user’s own card');
+  assert.doesNotMatch((await drawn(page.locator('#res .terms li')))[0], /Set Anda/, 'a phrase of the dictionary is not the user’s own card');
   assert.equal(await page.locator('#res h2', { hasText: 'Kata dalam teks ini' }).count(), 1);
   // A meaning that the row of an HSK word does not show is written under it.
   await page.fill('#q', 'biasanya');
   await page.waitForSelector('#res .also');
-  assert.match(await page.locator('#res .also').first().innerText(), /^juga: biasanya/);
+  assert.match((await drawn(page.locator('#res .also')))[0], /^juga: biasanya/);
   await page.fill('#q', 'qwertyuiop');
   await page.waitForFunction(() => /Tidak ada kata yang cocok/.test(document.querySelector('#res')?.innerText || ''));
   await noOverflow(page);
@@ -145,13 +145,13 @@ test('cari dalam bahasa Inggris: the words on top with their Indonesian meaning;
   await page.goto(`${URL}#search`); await there;
   await page.fill('#q', 'library');
   await page.waitForFunction(() => /Bahasa Inggris “library”/.test(document.querySelector('#res')?.innerText || ''), null, { timeout: 20000 });
-  assert.match(await page.locator('#res .terms li').first().innerText(), /图书馆[\s\S]*perpustakaan/);
+  assert.match((await drawn(page.locator('#res .terms li')))[0], /图书馆[\s\S]*perpustakaan/);
   assert.equal(await page.locator('#res .wrow .h', { hasText: /^图书馆$/ }).count(), 1, 'listed once');
   await noOverflow(page);
   await page.fill('#q', 'air');
   await page.waitForSelector('#res .near.en');
   assert.match(await page.locator('#res .near.en').innerText(), /^Inggris\s+空气/);
-  assert.match(await page.locator('#res .terms li').first().innerText(), /^水/, 'air is water in Indonesian');
+  assert.match((await drawn(page.locator('#res .terms li')))[0], /^水/, 'air is water in Indonesian');
   await page.fill('#q', 'libary');
   await page.waitForFunction(() => /Bahasa Inggris “library”/.test(document.querySelector('#res')?.innerText || ''));
   await page.fill('#q', 'perpustakan');
@@ -387,7 +387,7 @@ test('bentuk hanzi: simplified by default; Tradisional shows traditional hanzi i
   const id = await deckId(page);
   await page.goto(`${URL}#deck/${id}`);
   await page.waitForSelector('.terms .h');
-  let terms = (await page.locator('.terms .h').allInnerTexts()).join(' ');
+  let terms = (await drawn(page.locator('.terms .h'))).join(' ');
   assert.match(terms, /我们/);
   await page.goto(`${URL}#settings`);
   assert.equal(await page.locator('#script input[value="simp"]').isChecked(), true);
@@ -398,7 +398,7 @@ test('bentuk hanzi: simplified by default; Tradisional shows traditional hanzi i
   assert.ok(await page.locator('.set-h svg').count() >= 6);
   await page.goto(`${URL}#deck/${id}`);
   await page.waitForFunction(() => [...document.querySelectorAll('.terms .h')].some((el) => el.textContent.includes('我們')));
-  terms = (await page.locator('.terms .h').allInnerTexts()).join(' ');
+  terms = (await drawn(page.locator('.terms .h'))).join(' ');
   assert.doesNotMatch(terms, /我们/);
   assert.match(terms, /你好/); // written the same in both
   await noOverflow(page);
@@ -424,7 +424,7 @@ test('bentuk hanzi: simplified by default; Tradisional shows traditional hanzi i
   await page.locator('#script label', { hasText: 'Sederhana' }).click();
   await page.goto(`${URL}#deck/${id}`);
   await page.waitForSelector('.terms .h');
-  assert.match((await page.locator('.terms .h').allInnerTexts()).join(' '), /我们/);
+  assert.match((await drawn(page.locator('.terms .h'))).join(' '), /我们/);
   assert.deepEqual(errors, []);
   await page.close();
 });
@@ -644,7 +644,7 @@ test('riwayat: Cari Kata with an empty box lists the words opened lately; cleari
   await page.fill('#q', '');
   await page.waitForSelector('.hist-head');
   // newest first, each word once
-  assert.deepEqual(await page.locator('#res .wrow .h').allInnerTexts(), ['学习', '朋友']);
+  assert.deepEqual(await drawn(page.locator('#res .wrow .h')), ['学习', '朋友']);
   await noOverflow(page);
   await page.locator('#hist-clear').click();
   assert.equal(await page.locator('#res .wrow').count(), 0);

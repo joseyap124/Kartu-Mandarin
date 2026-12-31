@@ -74,7 +74,7 @@ test('a page that needs its data slides in with it, and only a long wait shows t
   const { page, errors } = await open(420);
   // What every lesson needs is there: only the data of the level is late.
   await goTo(page, '#langkah/hsk1-43-teks-1', '.l-cards');
-  let ms = 130;
+  let ms = 40; // far less than the page waits for (PATIENCE in motion.js), also on a busy machine
   await page.route(/lessons-[45]\.json/, async (r) => { await late(ms); await r.continue(); });
   /** For every frame until the page stands: whether it says that it is loading. */
   const film = (hash, ready) => page.evaluate(([h, sel]) => new Promise((ok) => {
