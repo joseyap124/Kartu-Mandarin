@@ -47,6 +47,7 @@ import { figure, perform, release } from './lib/scene.js';
 import { arrive, MENUS, MOVING, playIcon } from './lib/arrive.js';
 import { opening, opens, shut } from './lib/opening.js';
 import { watchSound } from './lib/follow.js';
+import { openPack, paceOf, recOf, spoken } from './lib/spoken.js';
 import { newMate, watchStage } from './lib/stage.js';
 
 const KEY = 'kartu-mandarin.v1';
@@ -408,8 +409,10 @@ async function speak(text, slow = 0, kind = '') {
   if (!voice && synth.getVoices().length) noVoice('Perangkat ini belum punya suara Mandarin. Pelafalan mungkin kurang tepat.');
   if (!(await read(voice, pitch)) && voice?.net) { const own = actorVoice(voices, pickVoice(voices, '', false), kind, '', false); await read(own.voice, own.pitch); } // the internet failed: a voice of the device itself
 }
-/** A listen button. With the pinyin `p`, a word is played from recordings of exactly that reading; `kind`: who says it in a dialogue. */
-const sayBtn = (text, cls = 'icon plain', p = '', kind = '') => `<button type="button" class="${cls}" data-say="${esc(text)}"${p ? ` data-py="${esc(p)}"` : ''}${kind ? ` data-kind="${kind}"` : ''} aria-label="Dengarkan ${esc(text)}${p ? ` (${esc(p)})` : ''}">${icon('sound')}</button>`;
+/** Who says something in a dialogue ({ voice, rec }), for a listen button. */
+const byAttr = (by) => `${by?.voice ? ` data-kind="${by.voice}"` : ''}${by?.rec ? ` data-spoken="${esc(by.rec)}"` : ''}`;
+/** A listen button. With the pinyin `p`, a word is played from recordings of exactly that reading; `by`: who says it in a dialogue. */
+const sayBtn = (text, cls = 'icon plain', p = '', by = null) => `<button type="button" class="${cls}" data-say="${esc(text)}"${p ? ` data-py="${esc(p)}"` : ''}${byAttr(by)} aria-label="Dengarkan ${esc(text)}${p ? ` (${esc(p)})` : ''}">${icon('sound')}</button>`;
 
 /* ---------- recorded pronunciation (see lib/audio.js and scripts/audio.js) ---------- */
 
@@ -460,6 +463,80 @@ async function playFiles(urls, rate = 1, begin = null) {
     await new Promise((ok, bad) => { a.onended = ok; a.onerror = () => bad(new Error('audio')); a.play().catch(bad); });
   }
 }
+
+/* ---------- the recorded voices of the dialogues (lib/spoken.js, scripts/voice.py) ---------- */
+
+// The APK does not bring them along: it fetches those of the commit it was built from, which go with its texts.
+const VOICES = (at) => `https://raw.githubusercontent.com/joseyap124/Kartu-Mandarin/${at}/web/voice/`;
+const packs = new Map(); // chapter → Promise of its recordings, null when there are none or they cannot be had
+const packKept = () => caches.open('kartu-mandarin-voice-v1').catch(() => null);
+const opened = new Set(); // chapters opened since the start: only for these are recordings fetched, the drills make do with what is there
+async function getPack(id) {
+  VOICE_INDEX ||= await loadOnce('voice.json');
+  const digest = VOICE_INDEX?.[id];
+  if (!digest) return null;
+  const at = new URL(`voice/${id}.bin`, document.baseURI).href;
+  const cache = await packKept();
+  const kept = await cache?.match(`${at}?v=${digest}`);
+  if (kept) return openPack(await kept.arrayBuffer());
+  try {
+    if (!opened.has(id)) throw new Error('voice');
+    let r = await fetch(NATIVE ? `${VOICES(BUILD?.commit || 'main')}${id}.bin` : `${at}?v=${digest}`);
+    if (NATIVE && !r.ok) r = await fetch(`${VOICES('main')}${id}.bin`);
+    if (!r.ok) throw new Error('voice');
+    const buf = await r.arrayBuffer();
+    const pack = openPack(buf);
+    try { await cache.delete(at, { ignoreSearch: true }); await cache.put(`${at}?v=${digest}`, new Response(buf)); } catch (e) { /* no room: used now, not kept */ }
+    return pack;
+  } catch (e) {
+    // Without internet those of an earlier version will do: a sentence that has changed since is not among them.
+    const old = await cache?.match(at, { ignoreSearch: true });
+    if (old) return openPack(await old.arrayBuffer());
+    throw e;
+  }
+}
+let VOICE_INDEX = null;
+/** The recordings of the chapter `id`. */
+function voicesOf(id) {
+  if (!packs.has(id)) {
+    packs.set(id, getPack(id).catch(() => null).then((p) => { if (!p) packs.delete(id); return p; }));
+    if (packs.size > 8) packs.delete(packs.keys().next().value);
+  }
+  return packs.get(id);
+}
+/** Gets the recordings of a chapter as soon as it is opened, so that its first sentence starts at once. */
+function readyVoices(id) { opened.add(id); return voicesOf(id); }
+const late = new Set(); // chapters whose recordings were waited for in vain; they are used as soon as they are there
+/** Plays the recording of a sentence; false when there is none, and the device voice is to read it. */
+async function playSpoken(zh, slow, rec) {
+  const [id, who] = rec.split('|');
+  stopFiles();
+  window.speechSynthesis?.cancel();
+  const mine = playingFiles = [];
+  // Whoever has just pressed the button waits no longer than this for a slow connection, and only once.
+  const pack = await Promise.race([voicesOf(id), pause(late.has(id) ? 0 : 2500).then(() => late)]);
+  if (pack === late) late.add(id); else late.delete(id);
+  if (playingFiles !== mine) return true; // something else is to be heard by now
+  const cut = pack && pack !== late && spoken(pack, who, zh);
+  if (!cut) return false;
+  const url = URL.createObjectURL(new Blob([new Uint8Array(pack.buf, cut.from, cut.to - cut.from)], { type: 'audio/mpeg' }));
+  const a = new Audio(url);
+  a.playbackRate = paceOf(slow || S.set.rate || 0.8);
+  a.preservesPitch = true;
+  mine.push(a);
+  let k = -1; let frame = 0;
+  const follow = () => {
+    const next = cut.marks.findIndex(([, t], n) => n > k && t > a.currentTime) - 1;
+    const now = next < -1 ? cut.marks.length - 1 : next;
+    if (now > k) { k = now; sayingWord(cut.marks[k][0], cut.marks[k + 1]?.[0] ?? zh.length); }
+    frame = requestAnimationFrame(follow);
+  };
+  try {
+    await new Promise((ok, bad) => { a.onended = ok; a.onpause = ok; a.onerror = () => bad(new Error('audio')); a.play().then(() => { frame = requestAnimationFrame(follow); }, bad); });
+  } finally { cancelAnimationFrame(frame); URL.revokeObjectURL(url); }
+  return true;
+}
+
 let sounds = 0;
 let pressed = null; // the listen button that asked for the sound
 /** A sound that was cut off by the next one, or that the browser holds back until something was tapped: nothing is wrong with it. */
@@ -490,9 +567,13 @@ const sayKey = (key) => sounding({ h: key, p: key }, () => playFiles([`audio/s/$
 /**
  * Says a sentence. Its words `words` ([[hanzi, pinyin], ...], from the graded readings) are put
  * together from recordings when Pengaturan → Suara kalimat asks for it and every word has one;
- * otherwise, and by default, the device voice reads `zh`, which sounds more natural. `kind`: who speaks in a dialogue.
+ * otherwise, and by default, the device voice reads `zh`, which sounds more natural. `by`: who speaks in a dialogue,
+ * { voice, rec }: that is played from the recording of this speaker.
  */
-const saySentence = (zh, words, slow = 0, kind = '') => sounding({ h: zh, sentence: true }, async () => {
+const saySentence = (zh, words, slow = 0, by = null) => sounding({ h: zh, sentence: true }, async () => {
+  if (by?.rec) {
+    try { if (await playSpoken(zh, slow, by.rec)) return; } catch (e) { if (cutOff(e)) return; /* cannot be played here: the device voice */ }
+  }
   if (S.set.sentVoice === 'rec' && words?.length) {
     const plan = sentencePlan(words, await audioIndex());
     if (plan) {
@@ -504,19 +585,19 @@ const saySentence = (zh, words, slow = 0, kind = '') => sounding({ h: zh, senten
       try { await playFiles(urls, slow && slow < 1 ? 0.7 : 1, (k) => { if (word[k]) sayingWord(...word[k]); }); return; } catch (e) { if (e?.name === 'AbortError') return; /* missing or blocked: use the device voice */ }
     }
   }
-  await speak(zh, slow, kind);
+  await speak(zh, slow, by?.voice);
 });
-/** Reads a text aloud, paragraph by paragraph; `kinds`: who says each of them in a dialogue. */
-async function sayText(ps, kinds = []) {
+/** Reads a text aloud, paragraph by paragraph; `by`: who says each of them in a dialogue. */
+async function sayText(ps, by = []) {
   for (const [k, para] of ps.entries()) {
     const mine = sounds + 1;
-    await saySentence(para.map((s) => s[0]).join(''), null, 0, kinds[k]);
+    await saySentence(para.map((s) => s[0]).join(''), null, 0, by[k]);
     await pause(250);
     if (mine !== sounds) return; // something else is to be heard by now
   }
 }
 /** A listen button for a sentence with its words, so it can be said from recordings. */
-const sentBtn = (s, cls = 'icon plain') => `<button type="button" class="${cls}" data-say="${esc(s.zh)}" data-sw="${esc(JSON.stringify(s.words || []))}"${s.voice ? ` data-kind="${s.voice}"` : ''} aria-label="Dengarkan kalimat">${icon('sound')}</button>`;
+const sentBtn = (s, cls = 'icon plain') => `<button type="button" class="${cls}" data-say="${esc(s.zh)}" data-sw="${esc(JSON.stringify(s.words || []))}"${byAttr(s)} aria-label="Dengarkan kalimat">${icon('sound')}</button>`;
 
 /* ---------- router ---------- */
 
@@ -750,7 +831,8 @@ app.addEventListener('click', (e) => {
   if (s) {
     e.preventDefault(); e.stopPropagation();
     pressed = s;
-    if (s.dataset.sw) { let w = null; try { w = JSON.parse(s.dataset.sw); } catch (x) { /* plain text */ } saySentence(s.dataset.say, w, 0, s.dataset.kind); } else if (s.dataset.py) say(s.dataset.say, s.dataset.py); else saySentence(s.dataset.say, null, 0, s.dataset.kind);
+    const by = { voice: s.dataset.kind, rec: s.dataset.spoken };
+    if (s.dataset.sw) { let w = null; try { w = JSON.parse(s.dataset.sw); } catch (x) { /* plain text */ } saySentence(s.dataset.say, w, 0, by); } else if (s.dataset.py) say(s.dataset.say, s.dataset.py); else saySentence(s.dataset.say, null, 0, by);
   }
 });
 
@@ -2866,6 +2948,7 @@ function readView(_, rawId) {
     if (!p) { location.replace('#read'); return; }
     // Glossary words (names, words above the level) join the tap-a-word dictionary.
     glossary(p.gl);
+    readyVoices(p.id);
     renderRead(p, all);
   });
 }
@@ -2939,7 +3022,7 @@ function renderRead(p, all) {
     const tr = S.set.readTr === true;
     const room = (para, k) => { const h = heights[k] || paraHeight(para); return `contain-intrinsic-size:${h}px;contain-intrinsic-size:auto ${h}px`; };
     asked = -1;
-    const text = p.ps.map((para, k) => `${heads.has(k) ? headOf(heads.get(k)) : ''}<p class="rp" style="${room(para, k)}">${by[k] ? `<b class="by">${esc(zh(by[k]))}</b>` : ''}${para.map((s) => `<span class="rs">${readWords(s[1])}</span>`).join('')}${sayBtn(para.map((s) => s[0]).join(''), 'icon plain rsay', '', by[k] && p.by[by[k]][1])}</p>${tr && para.some((s) => s[2]) ? `<p class="rtr">${esc(para.map((s) => s[2]).filter(Boolean).join(' '))}</p>` : ''}`).join('');
+    const text = p.ps.map((para, k) => `${heads.has(k) ? headOf(heads.get(k)) : ''}<p class="rp" style="${room(para, k)}">${by[k] ? `<b class="by">${esc(zh(by[k]))}</b>` : ''}${para.map((s) => `<span class="rs">${readWords(s[1])}</span>`).join('')}${sayBtn(para.map((s) => s[0]).join(''), 'icon plain rsay', '', by[k] && { voice: p.by[by[k]][1], rec: recOf(p.id, by[k]) })}</p>${tr && para.some((s) => s[2]) ? `<p class="rtr">${esc(para.map((s) => s[2]).filter(Boolean).join(' '))}</p>` : ''}`).join('');
     heights = [];
     const log = readLog()[p.id];
     app.innerHTML = `${top(p.t, { back: p.own ? '#read/saya' : `#read/${p.lv}`, kicker: p.own ? 'Bacaan saya' : p.bab ? `HSK ${p.lv} · ${p.bt.replace(/:.*/, '')} · ${p.ti}` : `HSK ${p.lv} · ${p.ti}` })}
@@ -3782,7 +3865,7 @@ function askOrder(s, { head, mark, next }) {
       save(); draw();
     });
     $('#cont')?.addEventListener('click', () => { over = true; hearStop?.(); next(); });
-    if (verdict) { $('#cont').focus(); if (verdict.ok) saySentence(s.zh, s.words); }
+    if (verdict) { $('#cont').focus(); if (verdict.ok) saySentence(s.zh, s.words, 0, s); }
   };
   draw();
 }
@@ -3834,10 +3917,10 @@ function dikteView(_, raw) {
           ${hzMode ? '<div class="qrow tall">' : ''}<textarea id="ans" rows="2" ${hzMode ? 'lang="zh-CN" class="hz-in"' : 'autocapitalize="off" spellcheck="false"'} placeholder="${hzMode ? 'mis. 我是学生' : S.set.strict ? 'mis. wo3 shi4 xue2sheng' : 'mis. wo shi xuesheng'}"></textarea>${hzMode ? `<button type="button" class="btn" id="hw-toggle" aria-expanded="false" aria-controls="hw">${icon('pen')}<span>Tulis</span></button></div>` : ''}
           <div class="row"><button class="btn primary grow">Periksa</button><button type="button" class="btn ghost" id="idk">Tidak tahu</button></div></form>
         <div id="fb"></div></div>${hzMode ? '<div id="hw" class="hw dock" hidden></div>' : ''}`;
-      $('#play').addEventListener('click', () => saySentence(s.zh, s.words));
-      $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5));
+      $('#play').addEventListener('click', () => saySentence(s.zh, s.words, 0, s));
+      $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5, s));
       $('#hint').addEventListener('click', () => { $('#hinttext').hidden = false; $('#hint').disabled = true; });
-      saySentence(s.zh, s.words);
+      saySentence(s.zh, s.words, 0, s);
       const input = $('#ans');
       const pad = hzMode ? hwField(input, { backLabel: 'Hapus hanzi terakhir di kotak jawaban', keep: $('#f .row') }) : null;
       if (!pad?.open()) input.focus();
@@ -3910,6 +3993,7 @@ function dengarView(_, rawId) {
     const own = myReads().find((o) => o.id === id);
     const p = own ? ownPassage(own) : all.find((x) => x.id === id);
     if (!p) { location.replace('#simak'); return; }
+    readyVoices(p.id);
     renderListen(p, all);
   });
 }
@@ -3957,7 +4041,7 @@ function renderListen(p, all) {
     started = true; playing = true; at = Math.max(0, Math.min(ss.length - 1, from)); done = false;
     mark();
     for (;;) {
-      await saySentence(ss[at].zh, ss[at].words, rate(), ss[at].voice);
+      await saySentence(ss[at].zh, ss[at].words, rate(), ss[at]);
       if (my !== run) return;
       done = true;
       if (once || S.set.listenStep || at === ss.length - 1) {
@@ -4053,9 +4137,9 @@ function artikView(_, raw) {
           <div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play">${icon('sound')} Putar</button><button type="button" class="btn" id="slow">Pelan</button></div></div>
         <div class="opts one">${opts.map((o, k) => `<button type="button" class="opt" data-k="${k}"><kbd>${k + 1}</kbd><span>${esc(o)}</span></button>`).join('')}</div>
         <div id="fb"></div></div>`;
-      $('#play').addEventListener('click', () => saySentence(s.zh, s.words));
-      $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5));
-      saySentence(s.zh, s.words);
+      $('#play').addEventListener('click', () => saySentence(s.zh, s.words, 0, s));
+      $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5, s));
+      saySentence(s.zh, s.words, 0, s);
       pick = (k) => {
         if (k >= opts.length) return;
         pick = null;
@@ -4396,6 +4480,7 @@ function mockView(_, raw) {
   function exam(r) {
     const { mock } = r;
     const qs = mock.qs;
+    qs.forEach((q) => { if (q.type === 'lpq' && q.by) readyVoices(q.by[0].rec.split('|')[0]); });
     const end = r.t0 + mock.min * 60_000;
     const clock = () => { const s = Math.max(0, Math.round((end - Date.now()) / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
     const answered = (k) => { const a = r.answers[k]; return a !== undefined && a !== null && a !== '' && !(Array.isArray(a) && !a.length); };
@@ -4466,7 +4551,7 @@ function mockView(_, raw) {
       $('#play')?.addEventListener('click', () => {
         if ((r.plays[k] || 0) >= MOCK_PLAYS) return;
         r.plays[k] = (r.plays[k] || 0) + 1; keep();
-        if (q.type === 'lw') say(q.w.h, q.w.p); else if (q.type === 'lpq') sayText(q.ps, q.voices); else speak(q.audio);
+        if (q.type === 'lw') say(q.w.h, q.w.p); else if (q.type === 'lpq') sayText(q.ps, q.by); else saySentence(q.audio, null, 0, q.s);
         const b = $('#play');
         b.innerHTML = `${icon('sound')} Putar (sisa ${MOCK_PLAYS - r.plays[k]})`;
         b.disabled = r.plays[k] >= MOCK_PLAYS;
@@ -4821,6 +4906,7 @@ function afterChapter(ch, all) {
 const starRow = (n) => `<span class="stars3" role="img" aria-label="${n} dari 3 bintang">${[1, 2, 3].map((i) => `<i class="${i <= n ? 'on' : ''}">${icon('star')}</i>`).join('')}</span>`;
 /** The sheet of a chapter: what it is about, its lessons, and other ways to practise its words. */
 function chapterSheet(ch, still = false) {
+  readyVoices(ch.r);
   const p = pathLog()[ch.id] || {};
   const steps = lessonSteps(ch); const now = nextStep(ch, steps);
   const about = {
@@ -4885,6 +4971,7 @@ async function openLesson(id, name) {
   const ch = all.find((c) => c.id === id);
   const story = ch && reads.find((p) => p.id === ch.r);
   if (!story) return null;
+  readyVoices(ch.r).then(() => { const next = all[all.indexOf(ch) + 1]; if (next && !navigator.connection?.saveData) readyVoices(next.r); }); // the one after it, too: there may be no internet then
   if (!flowOf(ch).includes(name)) return { ch }; // not every chapter has a Pinyin or Hanzi lesson
   let cards = lessonCards(ch);
   if (step !== 'pinyin' && step !== 'hanzi') await dictReady;
@@ -5129,7 +5216,7 @@ const STAGE = {
     const { ch, k } = x; const own = ch.tx[k].rp && ROLES?.[ch.id];
     const { lines } = storyPart(ch, x.story, x.lines, k);
     const end = ch.c.slice(0, k + 1).reduce((a, b) => a + b, 0);
-    const role = own ? roleOf(own) : ch.tx[k].d ? rolePlan(lines, end > 9 ? x.lines.slice(0, end) : x.lines) : { turns: [] };
+    const role = own ? roleOf(own, ch.r) : ch.tx[k].d ? rolePlan(lines, end > 9 ? x.lines.slice(0, end) : x.lines) : { turns: [] };
     playStep(x, role.turns.length ? [{ t: 'peran', part: role.part || lines, role, spec: own ? corner(own.pl, ch.n) : ch.tx[k].pl, n: role.turns.length }] : [], { bar: [...bar, 0, 1], done: (results) => {
       noteStep(pathLog(), ch.id, { [noted('p', k)]: 1 }); save(); done(results);
     } });
@@ -5296,7 +5383,7 @@ const SCREEN = {
     const lines = x.lines.slice(from, to);
     let n = 1;
     const label = () => (n < lines.length ? 'Berikutnya' : 'Lanjut');
-    const speak1 = (l) => saySentence(l.zh, l.words, 0, l.voice);
+    const speak1 = (l) => saySentence(l.zh, l.words, 0, l);
     $('#stage').innerHTML = `${from ? '' : `${vista(spec, x.ch.tx[x.k].by)}<div class="l-about"><small>${esc(about.kick)}</small><h2${about.t ? '' : ' class="hz" lang="zh-CN"'}>${esc(about.t ? about.ti : zh(about.ti))}</h2>${about.s ? `<p>${esc(about.s)}</p>` : ''}</div>`}
       <div class="tale" id="tale">${lineHtml(lines[0])}</div>
       <div id="fb" class="still"><div class="row">${lessonChip('readPy', 'Pinyin')}${lessonChip('babTr', 'Arti')}<button type="button" class="btn primary grow" id="cont">${label()}</button></div></div>`;
@@ -5330,7 +5417,7 @@ const SCREEN = {
     const [zh1, words1] = g.q[1][0];
     askOptions(x, {
       one: true, opts: order.map((k) => sentHtml(g.q[1][k][1])), a: order.indexOf(0),
-      body: `<section class="from"><div class="k"><span>Dari ${x.ch.tx[x.k].d ? 'dialog' : 'bacaan'}${who ? `: kata ${esc(who)}` : ''}</span>${lessonChip('readPy', 'Pinyin')}${sentBtn({ zh: text, words, voice: line?.voice })}</div>
+      body: `<section class="from"><div class="k"><span>Dari ${x.ch.tx[x.k].d ? 'dialog' : 'bacaan'}${who ? `: kata ${esc(who)}` : ''}</span>${lessonChip('readPy', 'Pinyin')}${sentBtn({ zh: text, words, voice: line?.voice, rec: line?.rec })}</div>
           <p class="rtext hz" lang="zh-CN">${readWords(words, { showPy: true, keys, tint: true })}</p><p class="m">${esc(tr)}</p></section>
         <div class="gexp"><h2 class="gti">${mixHz(g.w)}: ${mixHz(g.t)}</h2>${g.n.map((t) => `<p>${mixHz(t)}</p>`).join('')}<div class="gpat"><div>${mixHz(g.pat)}</div></div>
           <details class="rhelp" id="full"><summary>Penjelasan lengkap</summary><div></div></details></div>
@@ -5361,9 +5448,9 @@ const SCREEN = {
       body: `<div class="prompt"><span class="label">Dengarkan kalimat, lalu pilih artinya</span>
         <div class="row" style="justify-content:center"><button type="button" class="btn primary big-say" id="play">${icon('sound')} Putar</button><button type="button" class="btn" id="slow">Pelan</button></div></div>`,
       bind: () => {
-        $('#play').addEventListener('click', () => saySentence(s.zh, s.words, 0, s.voice));
-        $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5, s.voice));
-        saySentence(s.zh, s.words, 0, s.voice);
+        $('#play').addEventListener('click', () => saySentence(s.zh, s.words, 0, s));
+        $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5, s));
+        saySentence(s.zh, s.words, 0, s);
       },
       after: () => ['', sentAnswer(s)],
     });
@@ -5383,11 +5470,11 @@ const SCREEN = {
       <div id="aloud">${canHear() ? `<button type="button" class="btn primary wide big-say" id="speak">${icon('mic')} <span>Ucapkan</span></button>` : record}</div>
       <p id="heard" class="heardas" aria-live="polite"></p></div>
       <div id="fb" class="still"><div class="row"><button type="button" class="btn grow" id="cont">${canHear() ? 'Lewati' : 'Lanjut'}</button></div></div>`;
-    $('#play').addEventListener('click', () => saySentence(s.zh, s.words));
-    $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5));
+    $('#play').addEventListener('click', () => saySentence(s.zh, s.words, 0, s));
+    $('#slow').addEventListener('click', () => saySentence(s.zh, s.words, 0.5, s));
     $('#cont').addEventListener('click', () => { over = true; hearStop?.(); x.next(); });
     if (!canHear()) $('#cont').classList.add('primary');
-    saySentence(s.zh, s.words);
+    saySentence(s.zh, s.words, 0, s);
     const button = (on, label) => { listening = on; $('#speak').classList.toggle('recording', on); $('#speak span').textContent = label; };
     $('#speak')?.addEventListener('click', async () => {
       if (listening) { hearStop?.(); return; }
@@ -6157,7 +6244,7 @@ function settingsView() {
     ${group('Tentang', `<div class="set-row"><img src="icons/icon-192.png" width="48" height="48" alt=""><span class="txt"><b>Xiaoka <span class="hz" lang="zh-CN">小卡</span></b><small>${S.decks.length} set, ${allCards().length} kartu · rekor beruntun ${esc(S.streak.best || 0)} hari</small></span></div>
       ${!NATIVE && GOATCOUNTER ? tog('stats', s.stats !== false, 'Hitung kunjungan (anonim)', 'Satu hitungan setiap web dibuka, lewat GoatCounter: tanpa cookie, tanpa akun, tanpa isi kartu atau kata yang dicari. Hanya jumlah, situs asal, negara, dan jenis perangkat.') : ''}
       <a class="set-row" href="https://github.com/joseyap124/Kartu-Mandarin" target="_blank" rel="noopener"><span class="txt"><b>Kode sumber</b><small>github.com/joseyap124/Kartu-Mandarin</small></span>${icon('right')}</a>
-      <details class="set-row"><summary>Sumber gambar, suara, dan data</summary><p class="help">Gambar kata: Fluent Emoji (Microsoft, MIT). Rekaman kata: Yue Tan (Shtooka), dan suku kata: Chen Wang, dari audio-cmn (CC BY-SA). Goresan hanzi: Make Me A Hanzi (Arphic Public License) dan Hanzi Writer (MIT). Kamus: CC-CIDICT dan CC-CEDICT (CC BY-SA 4.0). Huruf: Noto Sans, Noto Sans SC, dan Jersey 10 (OFL). Lisensi lengkapnya ada di kode sumber.</p></details>
+      <details class="set-row"><summary>Sumber gambar, suara, dan data</summary><p class="help">Gambar kata: Fluent Emoji (Microsoft, MIT). Rekaman kata: Yue Tan (Shtooka), dan suku kata: Chen Wang, dari audio-cmn (CC BY-SA). Suara dialog: dibuat dengan Qwen3-TTS (Apache 2.0). Goresan hanzi: Make Me A Hanzi (Arphic Public License) dan Hanzi Writer (MIT). Kamus: CC-CIDICT dan CC-CEDICT (CC BY-SA 4.0). Huruf: Noto Sans, Noto Sans SC, dan Jersey 10 (OFL). Lisensi lengkapnya ada di kode sumber.</p></details>
       <div class="set-row"><span class="txt"><b>Versi</b><small id="ver">${verText()}</small><small id="upd-state" aria-live="polite" hidden></small></span><span id="upd-act"></span></div>`)}
   </div>`;
   if (NATIVE) Plugins.App?.getInfo?.().then((i) => { const el = $('#ver'); if (el && i?.version) { appVersion = i.version; el.textContent = verText(i.version); drawUpdRow(); } }).catch(() => {});

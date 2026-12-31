@@ -98,6 +98,33 @@ test('hanzi berbacaan dua dibaca benar di tempat yang pasti', () => {
   assert.deepEqual(wrong, []);
 });
 
+// 还 is hái (still, also); huán is only "to give back". A glossary that teaches 还 huán once gave every 还 of its chapter
+// and of the role plays after it that reading (还可以退税 huán kěyǐ).
+test('还 dibaca huán hanya bila berarti mengembalikan, 行 háng hanya untuk baris', () => {
+  const files = ['readings', 'roles', 'grammar', 'swap', 'writing', ...[1, 2, 3, 4, 5, 6].map((n) => `lessons-${n}`)];
+  const back = /^还(?:$|[。，]|伞|完|盘子|给|我的书|你|书|钱|了钱|房贷|一万多|回来)/; // what may follow huán
+  const wrong = []; let seen = 0;
+  const check = (words) => {
+    const zh = words.map((w) => w[0]).join(''); let at = 0;
+    for (const [w, pin] of words) {
+      const near = zh.slice(Math.max(0, at - 6), at + 5), p = pin.toLowerCase();
+      if (w === '还') { seen++; if (p !== 'hái' && !(p === 'huán' && back.test(zh.slice(at)))) wrong.push(`${near} ${pin}`); }
+      if (w === '还' && p === 'hái' && /^还(?:书|钱|伞|完|房贷|贷款|你|我的)|^还(?:了|给)(?:钱|他。|您。|我。)/.test(zh.slice(at))) wrong.push(`${near} ${pin}`);
+      if (w === '行' && (p === 'háng') !== /(?:[一二三几那]|第.)行(?:$|一行|字|竞争|地|“|。)/.test(zh.slice(Math.max(0, at - 1), at + 4))) wrong.push(`${near} ${pin}`);
+      at += w.length;
+    }
+  };
+  const walk = (x) => {
+    if (Array.isArray(x)) {
+      if (x.length && x.every((w) => Array.isArray(w) && w.length >= 2 && typeof w[0] === 'string' && typeof w[1] === 'string')) check(x);
+      x.forEach(walk);
+    } else if (x && typeof x === 'object') Object.values(x).forEach(walk);
+  };
+  for (const f of files) walk(JSON.parse(readFileSync(new URL(`../web/${f}.json`, import.meta.url), 'utf8')));
+  assert.ok(seen > 900, `hanya ${seen} tempat`);
+  assert.deepEqual([...new Set(wrong)], []);
+});
+
 test('yang ditampilkan tidak berisi tanda dari berkas sumbernya', () => {
   const shown = (x) => (typeof x === 'string' ? [x] : x && typeof x === 'object' ? Object.values(x).flatMap(shown) : []);
   for (const f of ['readings', 'grammar', ...[1, 2, 3, 4, 5, 6].map((lv) => `lessons-${lv}`)]) {

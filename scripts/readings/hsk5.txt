@@ -154,7 +154,7 @@
 @ h5-08 | 马拉松志愿者 | Relawan maraton
 ! 马拉松 | mǎlāsōng | maraton
 ! 志愿者 | zhìyuànzhě | relawan
-上个周末，我们城市举行了一场马拉松比赛，我第一次报名当{dāng}了志愿者。 | Akhir pekan lalu, kota kami mengadakan lomba maraton, dan untuk pertama kalinya saya mendaftar menjadi relawan.
+上个周末，我们城市举行了一场{chǎng}马拉松比赛，我第一次报名当{dāng}了志愿者。 | Akhir pekan lalu, kota kami mengadakan lomba maraton, dan untuk pertama kalinya saya mendaftar menjadi relawan.
 我的任务是在二十公里的地方给运动员送水。 | Tugas saya adalah membagikan air kepada para atlet di titik dua puluh kilometer.
 ! 公里 | gōnglǐ | kilometer
 ! 瓶 | píng | botol (kata penggolong)

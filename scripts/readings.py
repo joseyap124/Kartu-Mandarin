@@ -52,11 +52,16 @@ GUO4_AFTER = set('走 跑 冲 挤 翻 划 接 转 抢 我 你 他 她 我们 你
 # 不 between one of these verbs and one of these results is "cannot" and has no tone: 听不懂 tīng bu dǒng, 上不去 shàng bu qù.
 CANNOT = (set('听 看 吃 找 说 买 卖 睡 想 站 走 跑 坐 起 进 出 上 下 回 过 拿 做 写 学 记 忘 离 分 放 跟 用 停 合 忍 止 张 打 开 关 比 摆 到 动 去 来 差 错 结 抓 收 折 弹 骑 逃 叫 显 闲 联系 承受 控制 说明 说服 支撑 负担'.split()),
           set('上 下 了 住 出 到 动 开 掉 完 懂 见 清 清楚 起 着 来 去 好 出来 起来 下来 进来 回来 过来 出去 上去 下去 进去 回去 过去'.split()))
-PREFER = {'得': 'de', '长': 'cháng', '地方': 'dìfang', '地': 'dì', '谁': 'shéi'}
+PREFER = {'得': 'de', '长': 'cháng', '地方': 'dìfang', '地': 'dì', '谁': 'shéi', '还': 'hái', '行': 'xíng', '难': 'nán'}
 # One character with two common readings and no word around it to decide: 长 (cháng long, zhǎng to grow), 只 (zhǐ only,
 # zhī a measure word), 种 (zhǒng kind, zhòng to plant) … pypinyin's guess was wrong here in 150 sentences, and both
 # readings are in the dictionary, so no later check can see it. Each of them must be marked in the source: 长{zhǎng}.
-MARKED = set('长只种干假数倒转落划炸吐晕量调空当结称露为')
+MARKED = set('长只种干假数倒转落划炸吐晕量调空当结称露为背处钻场')
+# 还 is hái (still, also) unless marked, even when the glossary of a chapter teaches 还 huán (to give back); but before one of
+# these words it may as well be huán (还给他一杯茶 also gives, 还给他 gives back; 还你就是了), and so may 行 after a number
+# (一行字 háng, a line). There it must be marked too. The same goes for 行 xíng and 难 nán.
+ALONE = set('还行难')
+HUAN_BEFORE = set('给 了 钱 书 债 款 贷款 房贷 完 清 上 你 我 他 她 您 你的 我的 他的 她的 伞 盘子'.split())
 # 着 is zháo as a result (睡着, 吓着) and zhe while something goes on; after 不 it is always zháo (睡不着).
 ZHAO_AFTER = set('睡 吓 累 冻 饿 烫 猜 找 够 点'.split())
 
@@ -216,7 +221,7 @@ def tokens(zh, gl, report, cap=True):
         # A mark after a word of several characters is the reading of the whole word (便宜{piányi}); one of a single
         # syllable (各种{zhǒng}) only says how its last character is read, which the dictionary already knows.
         if end in forced and (len(w) == 1 or len(re.findall('[aeiouü]+', bare(forced[end]))) > 1): p = forced[end]; fixed.add(len(out))
-        elif w in gl: p = gl[w][0]
+        elif w in gl and w not in ALONE: p = gl[w][0]
         elif w in PREFER:
             p = PREFER[w]
         elif w in READ:
@@ -255,10 +260,11 @@ def tokens(zh, gl, report, cap=True):
     for k, (w, p) in enumerate(out):
         if w == '了' and k and out[k - 1][0] == '不' and k not in fixed: out[k][1] = 'liǎo'
     for k, (w, p) in enumerate(out):
-        if k in fixed or w not in MARKED and w != '着': continue
+        if k in fixed or w not in MARKED and w not in '着还行': continue
         prev = out[k - 1][0] if k else ''
+        if w == '还' and (out[k + 1][0] if k + 1 < len(out) else '') not in HUAN_BEFORE or w == '行' and not re.search('[一二两三四五六七八九十几每这那]$', prev): continue
         if w == '着' and prev == '不': out[k][1] = 'zháo'
-        elif w in MARKED or prev in ZHAO_AFTER:
+        elif w != '着' or prev in ZHAO_AFTER:
             report.setdefault('dua', []).append(''.join(t[0] for t in out[max(0, k - 2):k]) + f'[{w}]' + ''.join(t[0] for t in out[k + 1:k + 3]))
     # 得 is de after a verb or adjective (跑得快), but děi (must) or dé (get) after a pronoun, an
     # adverb or at the start of a clause (我们得走了, 还得去, 得出结论): those need a mark.

@@ -286,7 +286,7 @@ Akibat: 他今天没有来 = dia tidak datang hari ini / 他提前回家了 = di
 
 @ hsk6-21 3
 = [1]出现了[2]。 | Di {1} muncul {2}.
-Di mana: 山上 = gunung / 湖上 = danau / 远处 = kejauhan
+Di mana: 山上 = gunung / 湖上 = danau / 远处{chù} = kejauhan
 Apa: 一道彩虹 = sebuah pelangi / 一片云 = segumpal awan / 几只{zhī}鸟 = beberapa ekor burung
 ! 一道 | yí dào
 
@@ -324,7 +324,7 @@ Tetap: 要去 = akan pergi / 要做完 = harus menyelesaikannya / 不会放弃 =
 @ hsk6-24 1
 = [1]，人家[2]。 | {1}, orang itu {2}.
 Nasihat: 你别怪他 = Jangan salahkan dia / 你客气一点儿 = Yang sopan sedikit / 你先听他说 = Dengarkan dia dulu
-Alasan: 也有自己的难处 = juga punya kesulitan sendiri / 不是故意的 = tidak sengaja / 是来帮忙的 = datang untuk membantu
+Alasan: 也有自己的难处{chu} = juga punya kesulitan sendiri / 不是故意的 = tidak sengaja / 是来帮忙的 = datang untuk membantu
 
 @ hsk6-24 2
 = 我刚[1]，不料[2]。 | Aku baru saja {1}, tak disangka {2}.

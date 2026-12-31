@@ -72,7 +72,7 @@ export function screens(h) {
         $('.l-say').innerHTML = `<div class="l-bub ${side}${hanzi(l.zh) > 20 ? ' long' : ''}">${name ? `<b class="l-by">${esc(name)}</b>` : ''}<div class="l-txt">${sentence(l.words)}<p class="rtr">${esc(l.tr)}</p></div>${h.sentBtn(l)}</div>`;
         move($('.l-bub'), [{ transform: 'scale(.86) translateY(14px)', opacity: 0 }, { transform: 'none', opacity: 1 }], 220, { easing: SPRING });
         if (/[！!]$/.test(l.zh) && side) move($(`.l-cast.${side} .who`), [{ transform: 'none' }, { transform: 'translateY(-10px)' }, { transform: 'none' }], 260, { easing: 'ease-in-out' });
-        h.saySentence(l.zh, l.words, 0, l.voice);
+        h.saySentence(l.zh, l.words, 0, l);
       },
       glad() { $$('.l-cast').forEach((el) => { el.classList.add('happy'); setTimeout(() => el.classList.remove('happy'), 1400); }); },
     };
@@ -133,7 +133,7 @@ export function screens(h) {
         const over = () => mine !== run || !again.isConnected;
         for (const [k, l] of part.entries()) {
           far(k); x.head(k); cast.talk(l);
-          await h.saySentence(l.zh, l.words, 0, l.voice);
+          await h.saySentence(l.zh, l.words, 0, l);
           if (over()) return;
           far(k + 1);
           await new Promise((ok) => setTimeout(ok, l.who ? 320 : 220));

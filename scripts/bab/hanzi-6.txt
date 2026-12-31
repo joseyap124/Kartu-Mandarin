@@ -818,7 +818,7 @@ mirip: Pintunya sama. Kuda atau orang?
 - 闯 chuǎng = menerobos | kuda di dalam
 - 闪 shǎn = berkilat | orang di dalam
 lengkapi: 一只{zhī}小猴子[闯]进了教室。 | Seekor monyet kecil menerobos masuk ke kelas. | 闯 闪 | Menerobos seperti kuda lari.
-lengkapi: 远处有灯光在[闪]。 | Di kejauhan ada cahaya lampu berkelip. | 闯 闪 | Berkelip.
+lengkapi: 远处{chù}有灯光在[闪]。 | Di kejauhan ada cahaya lampu berkelip. | 闯 闪 | Berkelip.
 radikal: Gunung dan api
 - 崇 | Gunung | Yang tinggi | 崇 chóng = mulia / 峰 fēng = puncak / 岗 gǎng = bukit kecil
 - 炸 | Api | Api dan panas | 炸 zhà = meledak / 爆 bào = meletus / 炒 chǎo = menumis

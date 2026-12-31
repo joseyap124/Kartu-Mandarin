@@ -281,7 +281,7 @@
 > 还X呢 menyindir: 还大学生呢，这个字都不会写 (katanya mahasiswa, hanzi ini saja tidak bisa).
 > 你X你的(吧) menyuruh orang tetap melanjutkan kegiatannya: 你忙你的吧，别管我.
 > 让你X你就X berarti lakukan saja, jangan banyak tanya. X就X(点儿)吧 berarti menerima keadaan: 贵就贵点儿吧，质量好就行.
-你放心，我明天还你[就是了]。 | Tenang saja, besok saya kembalikan. | 没有了 | 有的是 | 不怎么
+你放心，我明天还{huán}你[就是了]。 | Tenang saja, besok saya kembalikan. | 没有了 | 有的是 | 不怎么
 你吃[你的]吧，不用等我。 | Makan saja dulu, tidak usah menunggu saya. | 我的 | 自己 | 他的
 贵[就]贵一点儿吧，质量好就行。 | Mahal sedikit ya tidak apa-apa, yang penting kualitasnya bagus. | 才 | 还 | 又
 还大学生[呢]，这个字都不会写。 | Katanya mahasiswa, hanzi ini saja tidak bisa menulis. | 了 | 吧 | 的

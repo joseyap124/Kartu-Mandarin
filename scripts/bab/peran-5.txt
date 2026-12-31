@@ -472,7 +472,7 @@
 - 没关系，他本来就不想代表我们家参加。
 - 是啊，要是比跳高，他就一定能得第一名。
 美子: 安妮，谢谢你叫我来。我好久没有这么开心了。 | Ani, terima kasih sudah mengajakku. Sudah lama aku tidak segembira ini.
-安妮: 那下个周末，我们再去看一场京剧吧！ | Kalau begitu akhir pekan depan kita menonton opera Peking, yuk!
+安妮: 那下个周末，我们再去看一场{chǎng}京剧吧！ | Kalau begitu akhir pekan depan kita menonton opera Peking, yuk!
 - 那下个周末，你在宿舍里好好休息吧。
 - 别客气，今天的门票都是大文的公司买的。
 
@@ -658,11 +658,11 @@
 姥姥: 行，听你的。以后卖得好，可别忘了姥姥！ | Boleh, terserah kamu. Nanti kalau laris, jangan lupa Nenek, ya!
 安妮: 怎么会呢？盒子上我还要写“姥姥的味道”呢！ | Mana mungkin? Di kotaknya malah mau saya tulis "Rasa buatan Nenek"!
 - 您放心，卖不出去的都送给您和姥爷。
-- 我不会忘的，下个月我就把厨房还给您。
+- 我不会忘的，下个月我就把厨房还{huán}给您。
 
 @ hsk5-36 | rumah@malam | Ani pulang membawa tesisnya yang penuh coretan merah. Da Wen juga sedang pusing dengan proyeknya.
 大文: 怎么了？论文不是已经提交了吗？怎么一回来就不高兴？ | Kenapa? Tesismu bukannya sudah diserahkan? Kok pulang-pulang murung?
-安妮: 赵教授把它还给我了，满页都是红字。 | Profesor Zhao mengembalikannya kepadaku, semua halamannya penuh coretan merah.
+安妮: 赵教授把它还{huán}给我了，满页都是红字。 | Profesor Zhao mengembalikannya kepadaku, semua halamannya penuh coretan merah.
 - 我今天提交了论文，赵教授说可以毕业了。
 - 我把论文丢在地铁上了，找了半天也没找到。
 大文: 让我看看……他说你内容不错啊，就是太长{cháng}了。 | Coba kulihat... Katanya isinya bagus, kok, hanya terlalu panjang.
@@ -726,7 +726,7 @@
 大文: 就是你帮过{guo}的那位陌生人？他也是去面试的？ | Orang tak dikenal yang pernah kamu tolong itu? Dia juga ikut wawancara?
 安妮: 他是钱教授！我的论文就参考了他的书。 | Dia Profesor Qian! Tesisku merujuk buku-bukunya.
 - 对，他也想读博士，我们俩坐在一起。
-- 不是，他是来还伞的，还完伞就走了。
+- 不是，他是来还{huán}伞的，还{huán}完伞就走了。
 大文: 天啊！那他具体问了你什么？ | Astaga! Lalu persisnya dia bertanya apa?
 安妮: 只{zhǐ}有一个问题：研究最难得{dé}的东西是什么。 | Hanya satu pertanyaan: apa yang paling berharga dalam penelitian.
 - 他什么也没问，一直在跟刘教授聊天呢。

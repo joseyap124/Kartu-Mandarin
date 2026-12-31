@@ -20,7 +20,7 @@
   [data-look=pixel]:not([data-theme=light]) {
     --red: #c8142f; --red-2: #6f0a1b; --x-red3: #f2566a; --accent: #ff8a8f;
     --bg: #2b1719; --surface: #3d2324; --surface-2: #553231; --ink: #fff1e0; --mute: #d3b5a4; --line: #5c3a38; --page: #120b12;
-    --gold: #e2a64a; --gold-ink: #f6c468; --gold-bg: #5a3d14; --lit: #7d5312; --walked: #ffd15c; --ok: #7be0a0; --ok-bg: #1e3a2a; --bad: #ff9aa0; --bad-bg: #5a1f24;
+    --gold: #e2a64a; --gold-ink: #f6c468; --gold-bg: #5a3d14; --lit: #5a3b0d; --walked: #ffd15c; --ok: #7be0a0; --ok-bg: #1e3a2a; --bad: #ff9aa0; --bad-bg: #5a1f24;
     --t1: #f08be4; --t2: #ffb25e; --t3: #74dd95; --t4: #8db6ff; --t5: #c3b4ac; --on-tone: #15110f; --grid: rgba(255, 138, 143, .3);
     --x-edge: #0e070b; --x-rim: #b98235; --x-fleck: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Cpath fill='%231e131d' d='M6 6h3v3H6zM30 18h3v3h-3zM15 36h3v3h-3zM42 39h3v3h-3zM33 21h3v3h-3zM18 33h3v3h-3z'/%3E%3C/svg%3E");
   }
@@ -28,7 +28,7 @@
 [data-look=pixel][data-theme=dark] {
   --red: #c8142f; --red-2: #6f0a1b; --x-red3: #f2566a; --accent: #ff8a8f;
   --bg: #2b1719; --surface: #3d2324; --surface-2: #553231; --ink: #fff1e0; --mute: #d3b5a4; --line: #5c3a38; --page: #120b12;
-  --gold: #e2a64a; --gold-ink: #f6c468; --gold-bg: #5a3d14; --lit: #7d5312; --walked: #ffd15c; --ok: #7be0a0; --ok-bg: #1e3a2a; --bad: #ff9aa0; --bad-bg: #5a1f24;
+  --gold: #e2a64a; --gold-ink: #f6c468; --gold-bg: #5a3d14; --lit: #5a3b0d; --walked: #ffd15c; --ok: #7be0a0; --ok-bg: #1e3a2a; --bad: #ff9aa0; --bad-bg: #5a1f24;
   --t1: #f08be4; --t2: #ffb25e; --t3: #74dd95; --t4: #8db6ff; --t5: #c3b4ac; --on-tone: #15110f; --grid: rgba(255, 138, 143, .3);
   --x-edge: #0e070b; --x-rim: #b98235; --x-fleck: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Cpath fill='%231e131d' d='M6 6h3v3H6zM30 18h3v3h-3zM15 36h3v3h-3zM42 39h3v3h-3zM33 21h3v3h-3zM18 33h3v3h-3z'/%3E%3C/svg%3E");
 }
@@ -261,7 +261,7 @@
 
 /* ---------- lessons ---------- */
 
-[data-look=pixel] .l-title, [data-look=pixel] .l-bub { --bg: inherit; --ink: inherit; --mute: inherit; --accent: inherit; --gold-bg: inherit; --line: inherit; --t1: inherit; --t2: inherit; --t3: inherit; --t4: inherit; --t5: inherit; background: var(--bg); }
+[data-look=pixel] .l-title, [data-look=pixel] .l-bub { --bg: inherit; --ink: inherit; --mute: inherit; --accent: inherit; --gold-bg: inherit; --lit: inherit; --line: inherit; --t1: inherit; --t2: inherit; --t3: inherit; --t4: inherit; --t5: inherit; background: var(--bg); }
 [data-look=pixel] .l-title h2 { font-size: 28px; line-height: 1.05; } [data-look=pixel] .l-about h2, [data-look=pixel] .finish h2, [data-look=pixel] .wr-head h2 { font-size: 27px; line-height: 1.08; }
 [data-look=pixel] .l-bub::after { bottom: -15px; width: 18px; height: 15px; border: 0; background: linear-gradient(var(--bg), var(--bg)) 3px 0 / 12px 6px no-repeat, linear-gradient(var(--x-edge), var(--x-edge)) 0 0 / 18px 6px no-repeat, linear-gradient(var(--bg), var(--bg)) 6px 6px / 6px 3px no-repeat, linear-gradient(var(--x-edge), var(--x-edge)) 3px 6px / 12px 3px no-repeat, linear-gradient(var(--x-edge), var(--x-edge)) 6px 9px / 6px 3px no-repeat; }
 [data-look=pixel] .l-bub .l-by { font: 400 19px/1.2 var(--px); }

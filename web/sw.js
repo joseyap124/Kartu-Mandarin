@@ -12,7 +12,9 @@ const AUDIO = 'kartu-mandarin-audio-v2';
 // Everything else, fetched when first needed: the full dictionary, handwriting templates, stroke data,
 // pictures, set files. Kept across app versions too, so an update does not throw it away.
 const DATA = 'kartu-mandarin-data-v1';
-const FILES = ['./', 'index.html', 'theme.js', 'style.css', 'learn.css', 'pixel.css', 'app.js', 'lib/pinyin.js', 'lib/srs.js', 'lib/answer.js', 'lib/also.js', 'lib/decks.js', 'lib/backup.js', 'lib/sync.js', 'lib/merge.js', 'lib/sentence.js', 'lib/exam.js', 'lib/mock.js', 'lib/listen.js', 'lib/audio.js', 'lib/voice.js', 'audio/index.json', 'lib/drill.js', 'lib/segment.js', 'lib/extra-words.js', 'lib/search.js', 'lib/english.js', 'lib/cedict.js', 'lib/grammar.js', 'lib/hard.js', 'lib/stats.js', 'lib/days.js', 'lib/placement.js', 'lib/pull.js', 'lib/lesson.js', 'lib/path-map.js', 'lib/pixel.js', 'lib/pixel-icons.js', 'lib/pixel-map.js', 'lib/pixel-houses.js', 'lib/places.js', 'lib/people.js', 'lib/play.js', 'lib/writing.js', 'pictures.json', 'swap.json', 'roles.json', 'writing.json', 'lessons-1.json', 'lessons-2.json', 'lessons-3.json', 'lessons-4.json', 'lessons-5.json', 'lessons-6.json', 'lib/hwr.js', 'lib/hwr-worker.js', 'lib/update.js', 'lib/hong.js', 'lib/motion.js', 'lib/stage.js', 'lib/scene.js', 'lib/arrive.js', 'lib/opening.js', 'lib/follow.js', 'lib/nada.js', 'lib/measure.js', 'measure.json', 'lib/trad.js', 'trad.json', 'lib/share.js', 'lib/tone.js', 'grammar.json', 'dict.json', 'utama.txt', 'hanzi-info.json', 'readings.json', 'vendor/hanzi-writer.min.js',
+// The voices of the dialogues: app.js fetches and keeps them, in the Android app too, which has no service worker.
+const VOICE = 'kartu-mandarin-voice-v1';
+const FILES = ['./', 'index.html', 'theme.js', 'style.css', 'learn.css', 'pixel.css', 'app.js', 'lib/pinyin.js', 'lib/srs.js', 'lib/answer.js', 'lib/also.js', 'lib/decks.js', 'lib/backup.js', 'lib/sync.js', 'lib/merge.js', 'lib/sentence.js', 'lib/exam.js', 'lib/mock.js', 'lib/listen.js', 'lib/audio.js', 'lib/voice.js', 'audio/index.json', 'lib/drill.js', 'lib/segment.js', 'lib/extra-words.js', 'lib/search.js', 'lib/english.js', 'lib/cedict.js', 'lib/grammar.js', 'lib/hard.js', 'lib/stats.js', 'lib/days.js', 'lib/placement.js', 'lib/pull.js', 'lib/lesson.js', 'lib/path-map.js', 'lib/pixel.js', 'lib/pixel-icons.js', 'lib/pixel-map.js', 'lib/pixel-houses.js', 'lib/places.js', 'lib/people.js', 'lib/play.js', 'lib/writing.js', 'pictures.json', 'swap.json', 'roles.json', 'writing.json', 'lessons-1.json', 'lessons-2.json', 'lessons-3.json', 'lessons-4.json', 'lessons-5.json', 'lessons-6.json', 'lib/hwr.js', 'lib/hwr-worker.js', 'lib/update.js', 'lib/hong.js', 'lib/motion.js', 'lib/stage.js', 'lib/scene.js', 'lib/arrive.js', 'lib/opening.js', 'lib/follow.js', 'lib/spoken.js', 'voice.json', 'lib/nada.js', 'lib/measure.js', 'measure.json', 'lib/trad.js', 'trad.json', 'lib/share.js', 'lib/tone.js', 'grammar.json', 'dict.json', 'utama.txt', 'hanzi-info.json', 'readings.json', 'vendor/hanzi-writer.min.js',
   'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'fonts/jersey-10-latin.woff2', 'fonts/noto-sans-latin-wght-normal.woff2', 'fonts/noto-sans-latin-ext-wght-normal.woff2', 'fonts/noto-sans-sc-subset.woff2'];
 const ROOT = new URL('./', location.href).pathname;
 const APP = new Set(FILES.map((f) => new URL(f, location.href).pathname));
@@ -34,7 +36,7 @@ self.addEventListener('install', (e) => {
 });
 self.addEventListener('activate', (e) => {
   // Only this app's caches: other sites of the same github.io address share the storage.
-  const stale = (k) => k.startsWith('kartu-mandarin') && ![CACHE, AUDIO, DATA].includes(k);
+  const stale = (k) => k.startsWith('kartu-mandarin') && ![CACHE, AUDIO, DATA, VOICE].includes(k);
   e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter(stale).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
   // The dictionary under the name it had until version 2.0.0: 9 MB that nothing asks for any more.
   e.waitUntil(caches.open(DATA).then((cache) => cache.delete(`${ROOT}cedict.txt`, { ignoreSearch: true })));
@@ -73,7 +75,7 @@ async function data(e, url) {
 }
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin || !url.pathname.startsWith(ROOT)) return;
+  if (e.request.method !== 'GET' || url.origin !== location.origin || !url.pathname.startsWith(ROOT) || url.pathname.startsWith(`${ROOT}voice/`)) return;
   if (APP.has(url.pathname)) e.respondWith(caches.open(CACHE).then((cache) => cache.match(url.pathname)).then((hit) => hit || fetch(e.request)));
   // Range requests (a plain <audio src>) go to the network.
   else if (/\/audio\/(w|s)\//.test(url.pathname)) { if (!e.request.headers.has('range')) e.respondWith(recording(e)); } else e.respondWith(data(e, url));

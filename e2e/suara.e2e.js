@@ -3,6 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { syllables, baseOf, toneOf } from '../web/lib/pinyin.js';
 import { toneTargets } from '../web/lib/drill.js';
+import { readFileSync } from 'node:fs';
 import { chromium } from 'playwright';
 import { serve } from '../scripts/serve.js';
 import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, exactOpt, card, lastSaid, toneWav } from './helpers.js';
@@ -332,6 +333,105 @@ test('suara perangkat (Android): one voice listed twice is no choice; another sp
   assert.deepEqual(await page.evaluate(() => window.__read), ['cmn-cn-x-ssa-local']);
   assert.doesNotMatch(await page.evaluate(() => document.body.innerText), /belum terpasang/);
   await noOverflow(page);
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
+/** For a page that is loaded after this: notes what the recordings of the dialogues play, which words they come to, and what the device voice reads. */
+const noteVoices = () => {
+  Object.assign(window, { __words: [], __device: [], __played: [], __ended: 0, __mic: 0 });
+  navigator.mediaDevices.getUserMedia = () => { window.__mic++; return Promise.reject(new Error('denied')); };
+  document.addEventListener('kartu:word', (e) => window.__words.push(e.detail.at));
+  document.addEventListener('kartu:said', () => { window.__ended++; });
+  window.speechSynthesis.speak = (u) => { window.__device.push([u.text, u.pitch]); u.onend?.(); };
+  const { play } = HTMLMediaElement.prototype;
+  HTMLMediaElement.prototype.play = function begin() { window.__played.push(this); return play.call(this); };
+};
+/** Presses the listen button of a paragraph of the dialogue on the screen, waits until it has been said, and tells what was heard. */
+async function hearLine(page, k) {
+  await page.waitForSelector('.rp [data-spoken]');
+  await page.evaluate(() => { Object.assign(window, { __words: [], __device: [], __played: [], __ended: 0 }); });
+  await page.locator('.rp [data-spoken]').nth(k).click();
+  await page.waitForFunction(() => window.__ended, null, { timeout: 20000 });
+  assert.equal(await page.evaluate(() => window.__mic), 0, 'a button that says a sentence opens no microphone');
+  return page.evaluate(() => ({ words: window.__words, device: window.__device, played: window.__played.map((a) => [a.playbackRate, a.duration]) }));
+}
+const DIALOGUE = JSON.parse(readFileSync(new globalThis.URL('../web/readings.json', import.meta.url))).find((p) => p.id === 'b1-41');
+/** A paragraph of it: its text, and at which character each word begins. */
+const paragraph = (k) => {
+  const words = DIALOGUE.ps[k].flatMap(([, w]) => w); let at = 0; const starts = [];
+  for (const [h] of words) { if (/[\p{L}\p{N}]/u.test(h)) starts.push(at); at += h.length; }
+  return { text: DIALOGUE.ps[k].map((s) => s[0]).join(''), starts };
+};
+
+test('suara dialog: everyone has a recorded voice, word by word; once opened also without internet, and the device voice where there is none', async () => {
+  const { page, errors } = await open();
+  const asked = [];
+  page.on('request', (r) => { const m = /\/voice\/(.+)\.bin/.exec(r.url()); if (m) asked.push(m[1]); });
+  await page.addInitScript(noteVoices);
+  await page.goto(`${URL}?#readp/b1-41`);
+  for (const k of [0, 1]) {
+    const { text, starts } = paragraph(k);
+    const got = await hearLine(page, k);
+    assert.deepEqual([got.device, got.words], [[], starts], text);
+    assert.equal(got.played.length, 1);
+    const [rate, sec] = got.played[0];
+    assert.equal(rate, 0.9, 'Kecepatan: Sedang');
+    assert.ok(sec > 0.3 + text.length * 0.1 && sec < 1.5 + text.length * 0.6, `${text} ${sec} s`);
+  }
+  assert.deepEqual(asked, ['b1-41'], 'fetched once, when the story was opened');
+  // A drill makes do with the recordings that are there.
+  await page.goto(`${URL}#artik/2`);
+  await page.waitForSelector('#play');
+  await page.waitForTimeout(300);
+  assert.deepEqual(asked, ['b1-41']);
+  assert.deepEqual(errors, []);
+  // Without internet: from the store of this device.
+  await page.route('**/voice/*.bin*', (r) => r.abort());
+  await page.goto(`${URL}?2#readp/b1-41`);
+  const again = await hearLine(page, 1);
+  assert.deepEqual([again.device, again.played.length], [[], 1]);
+  // And never opened before.
+  await page.evaluate(() => caches.delete('kartu-mandarin-voice-v1'));
+  await page.goto(`${URL}?3#readp/b1-41`);
+  const alone = await hearLine(page, 1);
+  assert.deepEqual([alone.device.map((d) => d[0]), alone.played], [[paragraph(1).text], []]);
+  await page.close();
+});
+
+test('suara dialog (Android): fetched from GitHub when a chapter is opened, the next chapter along with it, and kept', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 400, height: 860 }, hasTouch: true, isMobile: true });
+  await ctx.addInitScript(() => {
+    window.__read = [];
+    const own = { TextToSpeech: { getSupportedVoices: () => Promise.resolve({ voices: [{ voiceURI: 'cmn-cn-x-ccc-local', name: 'Tionghoa', lang: 'zh-CN', localService: true, default: true }] }), stop: () => Promise.resolve(), speak: (o) => { window.__read.push(o.text); return Promise.resolve(); } } };
+    const stub = (name) => own[name] || new Proxy({}, { get: (_, k) => (k === 'addListener' ? () => Promise.resolve({ remove() {} }) : k === 'getInfo' ? () => Promise.resolve({ version: '2.0.24' }) : () => Promise.resolve({})) });
+    window.Capacitor = { isNativePlatform: () => true, getPlatform: () => 'android', Plugins: new Proxy({}, { get: (_, n) => stub(String(n)) }) };
+  });
+  await ctx.addInitScript(noteVoices);
+  const page = await ctx.newPage();
+  const errors = []; const asked = []; let net = true;
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('https://api.github.com/**', (r) => r.abort());
+  await page.route('https://raw.githubusercontent.com/**', (r) => {
+    const m = /^https:\/\/raw\.githubusercontent\.com\/joseyap124\/Kartu-Mandarin\/main\/web\/voice\/([\w-]+)\.bin$/.exec(r.request().url());
+    if (!m || !net) return r.abort();
+    asked.push(m[1]);
+    return r.fulfill({ path: new globalThis.URL(`../web/voice/${m[1]}.bin`, import.meta.url).pathname, headers: { 'access-control-allow-origin': '*' } });
+  });
+  await page.goto(URL);
+  await skipWelcome(page);
+  await page.goto(`${URL}#langkah/hsk1-41-teks-1`);
+  await page.waitForSelector('#stage');
+  for (let i = 0; i < 50 && asked.length < 2; i++) await page.waitForTimeout(100);
+  assert.deepEqual(asked, ['b1-41', 'b1-42']);
+  net = false;
+  await page.goto(`${URL}?2#readp/b1-41`);
+  const got = await hearLine(page, 0);
+  assert.deepEqual([got.played.length, await page.evaluate(() => window.__read)], [1, []]);
+  await page.evaluate(() => caches.delete('kartu-mandarin-voice-v1'));
+  await page.goto(`${URL}?3#readp/b1-41`);
+  await hearLine(page, 0);
+  assert.deepEqual(await page.evaluate(() => window.__read), [paragraph(0).text], 'the voice of the phone');
   assert.deepEqual(errors, []);
   await ctx.close();
 });

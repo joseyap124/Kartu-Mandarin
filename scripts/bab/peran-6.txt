@@ -384,7 +384,7 @@
 @ hsk6-19 | kantor | Di bank, Ani membuka rekening untuk Shanshan yang baru berusia dua tahun. Petugas (工作人员) melayaninya.
 工作人员: 您好，请问您今天想办什么？ | Selamat siang, ada yang bisa saya bantu hari ini?
 安妮: 我想给我女儿开一个储蓄账户。 | Saya ingin membuka rekening tabungan untuk putri saya.
-- 我想把房子的贷款提前还完。
+- 我想把房子的贷款提前还{huán}完。
 - 我想给我在印尼的爸爸妈妈汇一笔钱。
 工作人员: 好的，第一次打算存多少钱？ | Baik, untuk pertama kali ingin menabung berapa?
 安妮: 就存这些压岁钱，是爷爷奶奶过{guò}年给她的。 | Cukup uang angpau ini, pemberian Kakek dan Nenek waktu Tahun Baru.
@@ -426,7 +426,7 @@
 - 今天晚上不行，大文要去给顾客道歉。
 
 @ hsk6-21 | desa | Sehari setelah hujan besar. Paman (舅舅) mengajak Ani melihat kebun kopi.
-舅舅: 你看这些花，一场雨下来，掉了不少。 | Lihat bunga-bunga ini, sekali hujan, yang gugur tidak sedikit.
+舅舅: 你看这些花，一场{cháng}雨下来，掉了不少。 | Lihat bunga-bunga ini, sekali hujan, yang gugur tidak sedikit.
 安妮: 不过树上还剩很多，今年还能丰收吗？ | Tetapi di pohon masih banyak yang tersisa, tahun ini masih bisa panen besar?
 - 花都掉光了，明年还要重新播种{zhǒng}吗？
 - 这些花真漂亮，我能带几朵回北京吗？
@@ -452,7 +452,7 @@
 安妮: 爸爸，您的衣服都湿了，冷不冷？ | Ayah, baju Ayah basah semua, dingin tidak?
 - 爸爸，您带的那把伞放在哪儿了？
 - 爸爸，都怪您，非要今天来爬山。
-爷爷: 不冷！我第一次跟你妈妈来这儿，也淋了一场大雨。 | Tidak! Pertama kali Ayah ke sini dengan ibumu, kami juga kehujanan deras.
+爷爷: 不冷！我第一次跟你妈妈来这儿，也淋了一场{cháng}大雨。 | Tidak! Pertama kali Ayah ke sini dengan ibumu, kami juga kehujanan deras.
 安妮: 真的？那天你们带伞了吗？ | Benarkah? Hari itu Ayah dan Ibu membawa payung?
 - 真的？你们那次爬到山顶了吗？
 - 我知道，妈妈说那天的雪特别大。
@@ -465,7 +465,7 @@
 - 真可惜，后来这些树又都没有了。
 - 难怪您小时候一放假就喜欢来这儿玩。
 爷爷: 嘿，雨停了！走，慢一点儿，路上全是泥。 | Nah, hujannya berhenti! Ayo, pelan-pelan, jalannya penuh lumpur.
-安妮: 您走在前面吧，我扶着您，大文背着山山。 | Ayah jalan di depan, saya yang memegangi Ayah, Da Wen menggendong Shanshan.
+安妮: 您走在前面吧，我扶着您，大文背{bēi}着山山。 | Ayah jalan di depan, saya yang memegangi Ayah, Da Wen menggendong Shanshan.
 - 您先下去吧，我们还想在山上玩一会儿。
 - 路太滑了，我们等天黑了再下山吧。
 
@@ -551,7 +551,7 @@
 迪拉: 我跪在那儿哭的时候，心里一直想着我妈妈。 | Waktu berlutut dan menangis di sana, saya terus memikirkan Mama.
 安妮: 那你现在就给她打个电话吧，她一定也想你。 | Kalau begitu telepon dia sekarang, dia pasti juga merindukanmu.
 - 那你把这个剧本寄给她，让她在家也看一看吧。
-- 别想了，明天你还有一场竞赛呢。
+- 别想了，明天你还有一场{chǎng}竞赛呢。
 迪拉: 好！老师，您也早一点儿休息，您都瘦了。 | Baik! Ibu juga istirahatlah lebih awal, Ibu jadi kurus.
 安妮: 没事，看你们这么高兴，忙了半年也值得。 | Tidak apa-apa, melihat kalian sesenang ini, sibuk setengah tahun pun sepadan.
 - 是啊，明年的文化周{zhōu}，我真不想办了。
@@ -906,7 +906,7 @@
 - 是用机器画的吧？每条线都一样细。
 小美: 是的，也很脆弱，手一碰就可能破。 | Ya, juga rapuh, tersentuh sedikit saja bisa robek.
 安妮: 我记住了，星期六我带山山来，不让她碰。 | Akan saya ingat. Sabtu saya datang membawa Shanshan, tidak akan saya biarkan dia menyentuhnya.
-- 那别放在这儿了，快还给你的老师吧。
+- 那别放在这儿了，快还{huán}给你的老师吧。
 - 那你把布拿出来，让我也摸一摸，好不好？
 
 @ hsk6-43 | kantor+telepon | Musim panen kopi. Yan Wen (岩温) menelepon Da Wen (peran Anda) dari desa.
@@ -938,7 +938,7 @@
 - 怎么又出错了？我记得去年也是你弄错的。
 高会计: 查得出来。可是天亮以前改不好，这些包裹就送不到了。 | Bisa. Tetapi kalau sebelum pagi belum beres, paket-paket ini tidak akan sampai.
 大文: 那先停下打包，一个一个给顾客发消息。 | Kalau begitu berhenti mengemas dulu, kita kirimi pelanggan pesan satu per satu.
-- 那就把这些订单都取消，把钱还给顾客。
+- 那就把这些订单都取消，把钱还{huán}给顾客。
 - 那先随便写一个地址，发出去再说。
 高会计: 都凌晨两点了，顾客会回复吗？ | Sudah pukul dua dini hari, apakah pelanggan akan membalas?
 大文: 今天是双十一，很多人都还没有睡呢。 | Hari ini 11.11, banyak orang yang belum tidur.
@@ -994,7 +994,7 @@
 - 她想明天带到幼儿园去，给小朋友们看看。
 太奶奶: 我五岁的时候，也偷偷戴过{guo}它！她喜欢，可见它还有_用处。 | Waktu umur lima tahun, Nenek juga diam-diam memakainya! Dia menyukainya, berarti kalung ini masih berguna.
 安妮: 原来您小时候也这么淘气，那我就放心了。 | Ternyata waktu kecil Nenek juga senakal ini, saya jadi lega.
-- 那我现在就把它还给您，您自己戴吧。
+- 那我现在就把它还{huán}给您，您自己戴吧。
 - 您别总是替山山说话，她这次是真的做错了。
 
 @ hsk6-47 | kota@malam+telepon | Malam pertama Ani di Semarang (三宝垄). Da Wen menelepon dari Beijing.
@@ -1026,7 +1026,7 @@
 - 你好！你是来参加明天的直播的吗？
 丽娜: 是的。您录音里的那位老太太，恰好是我的外婆！ | Ya. Nenek dalam rekaman Ibu itu kebetulan nenek saya!
 安妮: 真的？世界真小！她最近身体好吗？ | Benarkah? Dunia sempit sekali! Belakangan ini beliau sehat?
-- 真的？那你能把录音还给我吗？
+- 真的？那你能把录音还{huán}给我吗？
 - 太好了！那你能介绍我认识她吗？
 丽娜: 很好，她天天练习用普通话说“妈妈”，说下次要说给您听。 | Sehat, setiap hari beliau berlatih mengucapkan “mama” dalam bahasa Mandarin, katanya untuk Ibu dengar nanti.
 安妮: 听你这么说，我的辛苦总算有了回报。 | Mendengarmu berkata begitu, jerih payah saya akhirnya terbalas.

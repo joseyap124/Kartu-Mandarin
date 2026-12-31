@@ -49,8 +49,9 @@ export function mandarinVoices(list, native = false) {
 // Voices of browsers known by name to be a man's (Microsoft's Yunxi, Kangkang …). Android's have no names.
 const MAN = /\b(yunxi|yunyang|yunjian|yunze|yunhao|yunfeng|yunye|kangkang)\b/i;
 // How high the speakers of a dialogue sound next to the usual voice, that of a woman: l man, k older man, p woman,
-// q another woman, n older woman, a child. Tones stay as they are: the whole voice is higher or lower.
-const HIGH = { l: 0.8, k: 0.7, p: 1, q: 1.12, n: 0.9, a: 1.28 };
+// q another woman, n older woman, a child. Only a little, as a voice sounds like a machine when it is moved far, and only
+// where the recording of a dialogue (lib/spoken.js) is not at hand. Tones stay as they are: the whole voice is higher or lower.
+const HIGH = { l: 0.9, k: 0.84, p: 1, q: 1.06, n: 0.95, a: 1.14 };
 /**
  * With which voice, and how high, `kind` speaks: a man with a man's voice when there is one and the learner has not
  * chosen a voice (`id`), else everybody with the voice `base`.

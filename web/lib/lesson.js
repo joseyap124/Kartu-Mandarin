@@ -25,6 +25,7 @@ import { meaningChoices } from './listen.js';
 import { syllables } from './pinyin.js';
 import { shortMeaning } from './placement.js';
 import { hanziOnly, isPerson, isWord, knowNames, tileCount } from './sentence.js';
+import { recOf } from './spoken.js';
 
 /** The test of a chapter is passed from this score on, in percent. */
 export const PASS = 80;
@@ -265,7 +266,7 @@ export function linesOf(story) {
       const { hz, para: later } = by[at++];
       if (!hz) return para.map(([zh, words, tr], k) => ({ zh, words, tr, para: later && !k, said: zh.includes('“') ? quoted(zh, words, tr) : null }));
       const [name, voice] = story.by[hz];
-      return para.map(([zh, words, tr], k) => ({ zh, words, tr, para: false, who: { name, hz }, voice, ...(k ? { more: true } : {}) }));
+      return para.map(([zh, words, tr], k) => ({ zh, words, tr, para: false, who: { name, hz }, voice, rec: recOf(story.id, hz), ...(k ? { more: true } : {}) }));
     });
   }
   const starts = new Set();
@@ -309,8 +310,8 @@ export function rolePlan(part, lines, rand = Math.random) {
  * The role to play after the story of HSK 5 and 6, in a dialogue of its own (roles.json): { part, me, s, turns } as above.
  * Here every line of the learner is asked, after all that was said since the one before, with the wrong ones written for it.
  */
-export function roleOf({ s, me, by, l }, rand = Math.random) {
-  const part = l.map(([zh, words, tr, hz]) => ({ zh, words, tr, para: false, who: { name: by[hz][0], hz }, voice: by[hz][1] }));
+export function roleOf({ s, me, by, l }, id, rand = Math.random) {
+  const part = l.map(([zh, words, tr, hz]) => ({ zh, words, tr, para: false, who: { name: by[hz][0], hz }, voice: by[hz][1], rec: recOf(id, hz) }));
   const mine = part.map((line, k) => (line.who.hz === me ? k : -1)).filter((k) => k >= 0);
   return { part, me, s, turns: mine.map((k, n) => ({ line: part[k], before: part.slice(n ? mine[n - 1] + 1 : 0, k), opts: mixed([part[k], ...l[k][4].map((words) => ({ zh: words.map(([w]) => w).join(''), words }))], rand) })) };
 }
@@ -335,7 +336,7 @@ export function piecesOf(lines, lv = 1) {
     const list = zh.length === tr.length && (lv < 4 || zh.length === 1) ? zh.map((words, k) => [words, tr[k]]) : lv < 4 ? [[s.words, s.tr]] : [];
     for (const [words, t] of list) {
       const text = words.map((w) => w[0]).join('');
-      if (!seen.has(text)) out.push({ zh: text, words: cap(words), tr: t, quote: Boolean(l.who || l.said), n: out.length, ...(l.voice ? { voice: l.voice } : {}) });
+      if (!seen.has(text)) out.push({ zh: text, words: cap(words), tr: t, quote: Boolean(l.who || l.said), n: out.length, ...(l.voice ? { voice: l.voice, rec: l.rec } : {}) });
       seen.add(text);
     }
   }

@@ -2,7 +2,7 @@
  "id": "mesin-09",
  "title": "Permesinan · Gambar teknik & ukuran",
  "desc": "Kosakata teknik mesin dan bengkel, dengan kalimat contoh",
- "rev": 3,
+ "rev": 4,
  "cards": [
   {
    "id": "1",
@@ -89,7 +89,7 @@
    "h": "孔",
    "p": "kǒng",
    "m": "lubang",
-   "ex": "在钢板上钻四个孔。 Zài gāngbǎn shang zuàn sì ge kǒng. — Bor empat lubang di pelat baja.",
+   "ex": "在钢板上钻四个孔。 Zài gāngbǎn shang zuān sì ge kǒng. — Bor empat lubang di pelat baja.",
    "img": "img/mesin/孔.svg"
   },
   {

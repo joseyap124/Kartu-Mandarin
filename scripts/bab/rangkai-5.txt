@@ -328,7 +328,7 @@ Apa: 一个人爬上了山 = mendaki gunung seorang diri / 忘了自己的生日
 
 @ hsk5-29 2
 = 光[1]是不够的，还要[2]。 | Hanya {1} tidak cukup, kamu juga harus {2}.
-Hanya: 看书 = membaca buku / 听录音 = mendengarkan rekaman / 背生词 = menghafal kata baru
+Hanya: 看书 = membaca buku / 听录音 = mendengarkan rekaman / 背{bèi}生词 = menghafal kata baru
 Juga: 多说 = banyak berbicara / 多练习 = banyak berlatih / 自己去试 = mencobanya sendiri
 
 @ hsk5-30 1
@@ -435,7 +435,7 @@ Bagaimana: 重要 = penting / 宝贵 = berharga / 特殊 = khusus
 
 @ hsk5-39 2
 = 好老师不是只{zhǐ}[1]，而是[2]。 | Guru yang baik bukan hanya {1}, melainkan {2}.
-Bukan hanya: 会讲课 = pandai mengajar / 看成绩 = melihat nilai / 让学生背书 = menyuruh siswa menghafal
+Bukan hanya: 会讲课 = pandai mengajar / 看成绩 = melihat nilai / 让学生背{bèi}书 = menyuruh siswa menghafal
 Melainkan: 关心每个学生 = peduli pada setiap siswa / 让学生爱上_学习 = membuat siswa suka belajar / 善于听学生说话 = pandai mendengarkan siswa
 
 @ hsk5-40 1

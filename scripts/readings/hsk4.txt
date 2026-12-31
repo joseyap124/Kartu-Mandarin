@@ -477,7 +477,7 @@
 @ b4-07 | 公司的长跑比赛 | Lomba lari kantor
 ! 安妮 | Ānnī | Ani (nama orang)
 ! 美子 | Měizǐ | Miko (nama orang)
-春天，公司举行了一场长{cháng}跑比赛，参加的人数超过了两百。 | Pada musim semi, perusahaan mengadakan lomba lari jarak jauh; jumlah pesertanya lebih dari dua ratus.
+春天，公司举行了一场{chǎng}长{cháng}跑比赛，参加的人数超过了两百。 | Pada musim semi, perusahaan mengadakan lomba lari jarak jauh; jumlah pesertanya lebih dari dua ratus.
 比赛一共有三项：五公里、十公里和二十一公里。 | Lombanya ada tiga nomor: lima kilometer, sepuluh kilometer, dan dua puluh satu kilometer.
 多数人选了五公里，只有少数人敢跑二十一公里。 | Sebagian besar orang memilih lima kilometer, hanya sedikit yang berani berlari dua puluh satu kilometer.
 安妮和美子俩都报名跑十公里。 | Ani dan Miko berdua mendaftar lari sepuluh kilometer.
@@ -504,7 +504,7 @@
 
 两个星期以后，安妮的脚好了，她们又开始一起跑。 | Dua minggu kemudian, kaki Ani sembuh, dan mereka mulai berlari bersama lagi.
 这次她们跑得很慢，一边跑一边聊天，觉得很轻松。 | Kali ini mereka berlari pelan, sambil mengobrol, dan merasa sangat santai.
-秋天的时候，她们参加了城市里的一场比赛，跑了十五公里。 | Pada musim gugur, mereka ikut sebuah lomba di kota dan berlari lima belas kilometer.
+秋天的时候，她们参加了城市里的一场{chǎng}比赛，跑了十五公里。 | Pada musim gugur, mereka ikut sebuah lomba di kota dan berlari lima belas kilometer.
 跑到最后的时候，很多人在路边喊：“加油！加油！” | Menjelang akhir, banyak orang di tepi jalan berteriak, "Semangat! Semangat!"
 安妮觉得自己的腿好像不是自己的了，可是心里非常高兴。 | Ani merasa kakinya seperti bukan miliknya lagi, tetapi hatinya sangat gembira.
 美子说：“明年的二十一公里，我们一定可以！” | Miko berkata, "Dua puluh satu kilometer tahun depan, kita pasti bisa!"
@@ -778,7 +778,7 @@
 
 山里的夜晚没有云，能看到很多星星，景色比照片还美。 | Malam di gunung langitnya tak berawan, terlihat banyak bintang; pemandangannya lebih indah daripada di foto.
 安妮拍了很多美景，发给了家里人。 | Ani memotret banyak pemandangan indah dan mengirimkannya kepada keluarganya.
-印度尼西亚的气候和北京很不一样，一年四季都很暖和，没有零下的低温，也没有寒冷的冬天。 | Iklim Indonesia sangat berbeda dengan Beijing; sepanjang tahun hangat, tidak ada suhu rendah di bawah nol, juga tidak ada musim dingin yang membekukan.
+印度尼西亚的气候和北京很不一样，一年_四季都很暖和，没有零下的低温，也没有寒冷的冬天。 | Iklim Indonesia sangat berbeda dengan Beijing; sepanjang tahun hangat, tidak ada suhu rendah di bawah nol, juga tidak ada musim dingin yang membekukan.
 那里的气温很少低于二十摄氏度。 | Suhu di sana jarang lebih rendah dari dua puluh derajat Celsius.
 印度尼西亚是一个海洋国家，很多地方都能看到海。 | Indonesia adalah negara maritim; laut bisa terlihat di banyak tempat.
 回去的路上，下了一场{cháng}大雨，终于降温了。 | Dalam perjalanan pulang turun hujan lebat, dan akhirnya suhu turun.
@@ -888,10 +888,10 @@
 为了放松，安妮每个周末都给自己留一点儿时间。 | Untuk bersantai, setiap akhir pekan Ani menyisihkan sedikit waktu untuk dirinya.
 星期六上午，她在公司的排球队打球，有时也和同事们打乒乓球。 | Sabtu pagi, dia bermain di tim voli perusahaan, kadang juga bermain tenis meja bersama rekan-rekannya.
 队长是一个高个子的小伙子，以前是大学球队的队员。 | Kaptennya pemuda bertubuh tinggi yang dulu anggota tim bola di kampusnya.
-教练说：“下个月有一场大赛，我们队要参赛！” | Pelatih berkata, "Bulan depan ada kompetisi besar, tim kita akan ikut bertanding!"
+教练说：“下个月有一场{chǎng}大赛，我们队要参赛！” | Pelatih berkata, "Bulan depan ada kompetisi besar, tim kita akan ikut bertanding!"
 他年轻的时候是一名很有名的球员，大家都爱听他讲以前比赛的故事。 | Semasa muda dia pemain yang sangat terkenal, dan semua orang suka mendengar ceritanya tentang pertandingan dulu.
 比赛那天来了很多观众，大部分是同事和球迷。 | Hari pertandingan datang banyak penonton, sebagian besar rekan kerja dan penggemar.
-第一场他们输了，第二场打败了去年的第一名，最后赢得了第三名，还获奖了。 | Pertandingan pertama mereka kalah, yang kedua mengalahkan juara pertama tahun lalu, akhirnya meraih juara ketiga dan mendapat penghargaan.
+第一场{chǎng}他们输了，第二场{chǎng}打败了去年的第一名，最后赢得了第三名，还获奖了。 | Pertandingan pertama mereka kalah, yang kedua mengalahkan juara pertama tahun lalu, akhirnya meraih juara ketiga dan mendapat penghargaan.
 拿到奖以后，大家开了一个聚会庆祝。 | Setelah menerima hadiah, semua mengadakan pesta untuk merayakannya.
 
 聚会上，队长说：“这次我们能赢，最重要的是大家一起努力。” | Di pesta, kapten berkata, "Kali ini kita bisa menang, yang paling penting karena semua berusaha bersama."
@@ -1014,7 +1014,7 @@
 安妮想：在一个大城市里，能遇到这么多好人，真好。 | Ani berpikir: di kota besar, bisa bertemu begitu banyak orang baik, sungguh menyenangkan.
 
 回家以后，她把新护照和别的证件都放在一个小袋子里，再也不放在钱包里了。 | Setelah pulang, dia menyimpan paspor baru dan dokumen lain di sebuah kantong kecil, tidak lagi di dompet.
-她还给护照拍了照片，存_在手机里。 | Dia juga memotret paspornya dan menyimpannya di ponsel.
+她还{hái}给护照拍了照片，存_在手机里。 | Dia juga memotret paspornya dan menyimpannya di ponsel.
 ? Siapa yang menemukan dompet Ani? | *Seorang sopir bus | Seorang polisi | Guru sekolah internasional | Petugas kedutaan
 ? Mengapa paspor sangat penting bagi Ani? | *Orang asing tidak punya KTP Tiongkok | Untuk naik bus dan kereta bawah tanah | Untuk membeli makanan di supermarket | Untuk bisa bekerja lembur di kantor
 ? Berapa suku bangsa di Tiongkok menurut guru itu? | *Lima puluh enam | Lima puluh | Enam puluh | Tiga puluh enam

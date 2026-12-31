@@ -334,7 +334,8 @@ test('cadangan: a file with everything, restored on another device; Android writ
   const page = await device(null);
   await makeSet(page, 'Hewan', '猫 | mao1 | kucing');
   await seed(page, (S) => {
-    Object.assign(S, { log: { '2026-12-01': [40, 30] }, exams: { 2: { best: 75, last: 70, at: 1 } }, tonePairs: { 33: [1, 4] }, mocks: { 2: [{ at: 1, total: 150, max: 200, pass: true, secs: { L: 75, R: 75 } }] } });
+    const yesterday = new Date(Date.now() - 864e5).toISOString().slice(0, 10); // the statistics are those of 30 days
+    Object.assign(S, { log: { [yesterday]: [40, 30] }, exams: { 2: { best: 75, last: 70, at: 1 } }, tonePairs: { 33: [1, 4] }, mocks: { 2: [{ at: 1, total: 150, max: 200, pass: true, secs: { L: 75, R: 75 } }] } });
     S.set.goal = 35; S.decks[0].cards[0].reps = 6;
   });
   const before = await state(page);

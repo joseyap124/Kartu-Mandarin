@@ -32,9 +32,10 @@ export function modules(dir, file = 'app.js', seen = new Set()) {
   return seen;
 }
 
-export function build(dist) {
+/** `apk`: for the Android app, which fetches the voices of the dialogues chapter by chapter instead of bringing them all along. */
+export function build(dist, apk = false) {
   fs.rmSync(dist, { recursive: true, force: true });
-  fs.cpSync(path.join(root, 'web'), dist, { recursive: true });
+  fs.cpSync(path.join(root, 'web'), dist, { recursive: true, filter: (f) => !apk || path.relative(path.join(root, 'web'), f) !== 'voice' });
   fs.writeFileSync(path.join(dist, '.nojekyll'), '');
   // The build (its series, 2.0, its commit and the date) goes into app.js, for Settings → Tentang → Versi.
   const series = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8')).version.split('.').slice(0, 2).join('.');
@@ -53,4 +54,4 @@ export function build(dist) {
   return commit ? ` (${commit} ${date})` : '';
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) console.log(`built dist/${build(path.join(root, 'dist'))}`);
+if (process.argv[1] === fileURLToPath(import.meta.url)) console.log(`built dist/${build(path.join(root, 'dist'), process.argv.includes('--apk'))}`);

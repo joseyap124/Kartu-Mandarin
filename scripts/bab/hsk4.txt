@@ -50,7 +50,7 @@
 - 就是了 di akhir kalimat berarti “… saja, beres”, untuk menenangkan atau menyanggupi.
 - Nadanya ringan: hal itu tidak perlu dipersoalkan lagi.
 = … + 就是了
-? Mana yang berarti “Tenang, besok aku kembalikan”? | 你放心，我明天还你就是了。 | 你放心，我明天就不还你了。 | 你放心，我昨天已经还你了。
+? Mana yang berarti “Tenang, besok aku kembalikan”? | 你放心，我明天还{huán}你就是了。 | 你放心，我明天就不还{huán}你了。 | 你放心，我昨天已经还{huán}你了。
 不认识路没关系，你打电话问我[就是了]。 | Tidak tahu jalan tidak apa-apa, telepon saja aku. | 以后 | 以前 | 起来
 你喜欢的话，我买给你[就是了]。 | Kalau kamu suka, aku belikan saja. | 以后 | 以前 | 起来
 + g4-12 | 不过: tetapi | 不过
@@ -421,7 +421,7 @@ $ 此
 - 不是 A，就是 B berarti “kalau bukan A, pasti B”.
 = 不是 + A，而是 + B
 ? Mana yang berarti “Dia bukan guru, melainkan dokter”? | 他不是老师，而是大夫。 | 他是老师，也是大夫。 | 他不是大夫，是老师。
-我去图书馆不是看书，[而是]还书。 | Aku ke perpustakaan bukan untuk membaca, melainkan mengembalikan buku. | 于是 | 但是 | 还是
+我去图书馆不是看书，[而是]还{huán}书。 | Aku ke perpustakaan bukan untuk membaca, melainkan mengembalikan buku. | 于是 | 但是 | 还是
 % 0
 + g4-23 | 就是说: artinya | 就是说
 这[就_是说]，学习什么时候开始都不迟。 | Artinya, belajar kapan pun dimulai tidak terlambat.

@@ -140,7 +140,7 @@
 ! 大文 | Dà Wén | Da Wen (nama orang)
 ! 小李 | Xiǎo Lǐ | Xiao Li (nama orang)
 ! 北京 | Běijīng | Beijing
-安妮的父母回国以前，正好赶上了一场婚礼。 | Sebelum orang tua Ani pulang, kebetulan ada sebuah pesta pernikahan.
+安妮的父母回国以前，正好赶上了一场{chǎng}婚礼。 | Sebelum orang tua Ani pulang, kebetulan ada sebuah pesta pernikahan.
 结婚的是安妮以前的同事小李，她特别邀请了安妮一家。 | Yang menikah adalah Xiao Li, mantan rekan kerja Ani; dia khusus mengundang keluarga Ani.
 小李说：“叔叔阿姨难得来一次北京，一定要来参加，了解一下中国的婚礼！” | Xiao Li berkata, "Om dan Tante jarang-jarang datang ke Beijing, harus datang melihat pernikahan Tiongkok!"
 婚礼在一家大饭店里举行，门口放着新郎和新娘的大照片。 | Pernikahan diadakan di sebuah hotel besar; di depan pintu dipajang foto besar pengantin pria dan wanita.
@@ -232,10 +232,10 @@
 
 到了医院，她看见大文和他妈妈在抢救室外边，坐也不是，站也不是，脸上全是汗水。 | Sesampainya di rumah sakit, dia melihat Da Wen dan ibunya di luar ruang resusitasi; duduk salah, berdiri pun salah, wajah mereka penuh keringat.
 姥姥低头坐在旁边的椅子上，什么也不说，泪水不停地{de}往下流。 | Nenek duduk menunduk di kursi di sebelah, tidak berkata apa-apa, air matanya terus mengalir.
-安妮走过去，轻轻地{de}抱住了姥姥，一下一下地{de}拍着她的背。 | Ani menghampiri, memeluk nenek dengan lembut, dan menepuk-nepuk punggungnya.
+安妮走过去，轻轻地{de}抱住了姥姥，一下一下地{de}拍着她的背{bèi}。 | Ani menghampiri, memeluk nenek dengan lembut, dan menepuk-nepuk punggungnya.
 姥姥抓着她的手说：“孩子，我怕……我们在一起五十多年了，我怕他就这样走了。” | Nenek mencengkeram tangannya dan berkata, "Nak, aku takut... Kami sudah bersama lebih dari lima puluh tahun, aku takut dia pergi begitu saja."
 安妮说：“姥姥，医生正在抢救，姥爷身体一直很好，他一定不会有事的。” | Ani berkata, "Nek, dokter sedang menanganinya; badan kakek selama ini sehat, dia pasti tidak apa-apa."
-走廊里很安静，只能听见远处病人慢慢走过的脚步声。 | Lorong sangat sunyi; hanya terdengar langkah kaki pasien yang lewat perlahan di kejauhan.
+走廊里很安静，只能听见远处{chù}病人慢慢走过的脚步声。 | Lorong sangat sunyi; hanya terdengar langkah kaki pasien yang lewat perlahan di kejauhan.
 那是安妮一生中最长{cháng}的两个小时。 | Itulah dua jam terpanjang dalam hidup Ani.
 ! 走廊 | zǒuláng | lorong
 ! 抓 | zhuā | mencengkeram
@@ -720,7 +720,7 @@
 那段时期，老师和学生住在山里，条件非常困难，可是读书的声音始终没有停过{guo}。 | Pada masa itu, dosen dan mahasiswa tinggal di pegunungan dengan kondisi sangat sulit, tetapi suara orang belajar tidak pernah berhenti.
 安妮读到这里，很感动。 | Membaca sampai di sini, Ani sangat terharu.
 建校一百年以来，学校换过{guo}很多地方，也经历过{guo}很多困难，可是从来没有放弃过{guo}。 | Selama seratus tahun sejak didirikan, kampus ini berpindah ke banyak tempat dan mengalami banyak kesulitan, tetapi tidak pernah menyerah.
-她把这些故事写在小本子上，每天晚上对着镜子练习讲，一直练到能完全背下来。 | Dia menuliskan kisah-kisah ini di buku kecil dan setiap malam berlatih bercerita di depan cermin, sampai bisa menghafalnya seluruhnya.
+她把这些故事写在小本子上，每天晚上对着镜子练习讲，一直练到能完全背{bèi}下来。 | Dia menuliskan kisah-kisah ini di buku kecil dan setiap malam berlatih bercerita di depan cermin, sampai bisa menghafalnya seluruhnya.
 她想：在那样的时代，人们还是相信教育可以改变未来。 | Dia berpikir: di zaman seperti itu, orang-orang tetap percaya pendidikan bisa mengubah masa depan.
 ! 冻 | dòng | membeku, kedinginan
 ! 战争 | zhànzhēng | perang
@@ -1572,7 +1572,7 @@
 ! 印度尼西亚 | Yìndùníxīyà | Indonesia
 ! 蜜月 | mìyuè | bulan madu
 五月，安妮和大文终于去度蜜月了。 | Bulan Mei, Ani dan Da Wen akhirnya pergi berbulan madu.
-他们选了云南，因为那里的天气一年四季都很温暖，风景也特别美。 | Mereka memilih Yunnan, karena cuaca di sana hangat sepanjang tahun dan pemandangannya sangat indah.
+他们选了云南，因为那里的天气一年_四季都很温暖，风景也特别美。 | Mereka memilih Yunnan, karena cuaca di sana hangat sepanjang tahun dan pemandangannya sangat indah.
 从北京出发的时候，北方已经开始升温，路边的树木长{zhǎng}满了新叶子。 | Saat berangkat dari Beijing, wilayah utara sudah mulai menghangat; pepohonan di pinggir jalan penuh daun baru.
 飞机在空中飞了三个多_小时，下面的土地上，树木越来越多。 | Pesawat terbang di udara lebih dari tiga jam; di daratan di bawah, pepohonan makin banyak.
 大文指着窗户外边说：“中国的西北有很多沙漠，到处是沙子和石头；云南就完全不一样了，你看！” | Da Wen menunjuk ke luar jendela, "Di barat laut Tiongkok banyak gurun, di mana-mana pasir dan batu; Yunnan sama sekali berbeda, lihat!"
@@ -1922,7 +1922,7 @@
 ! 演员 | yǎnyuán | aktor, pemain
 ! 台词 | táicí | dialog (naskah)
 
-上午十点，大剧场里有一场武术表演。 | Pukul sepuluh pagi, di teater besar ada pertunjukan seni bela diri.
+上午十点，大剧场里有一场{chǎng}武术表演。 | Pukul sepuluh pagi, di teater besar ada pertunjukan seni bela diri.
 舞台上的演员都很年轻，有的才十几岁。 | Para pemain di atas panggung masih sangat muda; ada yang baru belasan tahun.
 他们跳得很高，动作又快又漂亮，观众的掌声一次比一次大。 | Mereka melompat sangat tinggi, gerakannya cepat dan indah; tepuk tangan penonton makin lama makin keras.
 表演结束以后，安妮和其中一个武术选手聊了几句。 | Setelah pertunjukan selesai, Ani mengobrol sebentar dengan salah satu atlet wushu.
@@ -1964,7 +1964,7 @@
 大文说：“我们家有一个冠军，这次一定能赢。” | Da Wen berkata, "Keluarga kami punya seorang juara, kali ini pasti bisa menang."
 安妮说：“我是跑步的冠军，不是跳远的，也不是跳高的。” | Ani berkata, "Aku juara lari, bukan juara lompat jauh, bukan juga lompat tinggi."
 结果，王总的女儿跳得最远，拿到了第一名。 | Hasilnya, putri Direktur Wang melompat paling jauh dan meraih juara pertama.
-她才九岁，高兴得一直跳，好像自己获得了一场很大的胜利。 | Dia baru sembilan tahun, begitu gembira sampai terus melompat-lompat, seolah-olah meraih kemenangan besar.
+她才九岁，高兴得一直跳，好像自己获得了一场{chǎng}很大的胜利。 | Dia baru sembilan tahun, begitu gembira sampai terus melompat-lompat, seolah-olah meraih kemenangan besar.
 大家都给她鼓掌，王总比自己的公司赚了钱还{hái}高兴。 | Semua orang bertepuk tangan untuknya; Direktur Wang lebih senang daripada saat perusahaannya mendapat untung.
 ! 广场 | guǎngchǎng | alun-alun
 ! 家庭 | jiātíng | keluarga
@@ -1974,7 +1974,7 @@
 她给这个相册起了一个名字：“一千年以前的一天”。 | Dia memberi nama album itu: "Sehari seribu tahun yang lalu".
 美子也给她发了一条消息：“谢谢你今天叫我一起去。 | Miko juga mengirim pesan kepadanya, "Terima kasih hari ini kamu mengajakku pergi bersama.
 我发现，世界上好玩的事情还很多，我不能总在宿舍里哭。” | Aku sadar, di dunia ini masih banyak hal yang menyenangkan; aku tidak boleh terus menangis di asrama."
-安妮回她：“下个周末，我们去看一场真正的京剧，可以吗？” | Ani membalas, "Akhir pekan depan, kita pergi menonton opera Peking sungguhan, bisa?"
+安妮回她：“下个周末，我们去看一场{chǎng}真正的京剧，可以吗？” | Ani membalas, "Akhir pekan depan, kita pergi menonton opera Peking sungguhan, bisa?"
 美子马上回了一个字：“好！” | Miko langsung membalas satu kata, "Oke!"
 ! 京剧 | jīngjù | opera Peking
 ! 一下子 | yíxiàzi | dalam sekejap, tiba-tiba
@@ -2681,7 +2681,7 @@
 
 去村子的路很难走。 | Jalan ke desa itu sangat sulit dilalui.
 有一段路因为山体滑坡断了，路上堆着很多大石头，挡住了汽车。 | Satu bagian jalan terputus karena longsor; banyak batu besar menumpuk dan menghalangi bus.
-司机说这段路已经关闭了，大家只{zhǐ}好下车，背着东西翻过一座小山。 | Sopir bilang jalan ini sudah ditutup; semua orang terpaksa turun dan memanggul barang melintasi sebuah bukit kecil.
+司机说这段路已经关闭了，大家只{zhǐ}好下车，背{bēi}着东西翻过一座小山。 | Sopir bilang jalan ini sudah ditutup; semua orang terpaksa turun dan memanggul barang melintasi sebuah bukit kecil.
 走到一半，忽然下起了大雨，大家急忙躲到一块大石头下面。 | Di tengah jalan, tiba-tiba hujan lebat turun; semua orang buru-buru berlindung di bawah sebuah batu besar.
 山上有小石头滚下来，老周大声喊：“别站在外面！往里面靠！” | Batu-batu kecil berguguran dari atas gunung; Pak Zhou berteriak keras, "Jangan berdiri di luar! Merapat ke dalam!"
 等雨停了，他们才{cái}继续往上爬。 | Setelah hujan berhenti, barulah mereka melanjutkan mendaki.
@@ -2832,7 +2832,7 @@
 ! 放松 | fàngsōng | santai
 
 快回去的时候，他们听见有人在喊“救命”。 | Ketika hendak kembali, mereka mendengar seseorang berteriak, "Tolong!"
-不远处，一个小男孩的船翻了，他的爸爸正在拼命地{de}游过去。 | Tak jauh dari situ, perahu seorang anak laki-laki terbalik; ayahnya sedang berenang mati-matian ke arahnya.
+不远处{chù}，一个小男孩的船翻了，他的爸爸正在拼命地{de}游过去。 | Tak jauh dari situ, perahu seorang anak laki-laki terbalik; ayahnya sedang berenang mati-matian ke arahnya.
 大文马上加速划{huá}了过去，越来越接近那个孩子。 | Da Wen segera mempercepat dayungannya ke sana, makin lama makin dekat dengan anak itu.
 船一靠近，他就伸出手，尽力把孩子拉了上来。 | Begitu perahu mendekat, dia mengulurkan tangan dan berusaha sekuat tenaga menarik anak itu naik.
 孩子的爸爸游过来，抱着孩子哭了：“谢谢你们救了他！我刚才只{zhǐ}看{kàn}了一下手机，没有照顾好他……” | Ayah anak itu berenang menghampiri, memeluk anaknya sambil menangis, "Terima kasih kalian sudah menyelamatkannya! Tadi aku hanya melihat ponsel sebentar, tidak menjaganya dengan baik..."

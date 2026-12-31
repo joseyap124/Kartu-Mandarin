@@ -549,10 +549,10 @@ test('main peran HSK 5–6: satu percakapan di akhir setiap cerita, setiap gilir
   assert.deepEqual(Object.keys(roles).sort(), list.map((c) => c.id).sort());
   for (const c of list) {
     assert.deepEqual(c.tx.map((x) => Boolean(x.rp)), c.tx.map((_, k) => k === c.tx.length - 1), `${c.id}: sesudah bagian terakhir`);
-    const role = roles[c.id]; const { me, turns, part } = roleOf(role, rng(3));
+    const role = roles[c.id]; const { me, turns, part } = roleOf(role, c.r, rng(3));
     assert.ok(turns.length >= 3 && turns.length <= 5 && role.s && role.by[me], c.id);
     assert.equal(turns.reduce((n, t) => n + t.before.length + 1, 0), part.length, `${c.id}: setiap baris muncul sekali`);
-    assert.ok(part.every((l) => l.who.name && /^[lkpqna]$/.test(l.voice) && l.tr), c.id);
+    assert.ok(part.every((l) => l.who.name && /^[lkpqna]$/.test(l.voice) && l.tr && l.rec === `${c.r}|${l.who.hz}`), c.id);
     for (const t of turns) {
       assert.ok(t.line.who.hz === me && t.before.every((l) => l.who.hz !== me), c.id);
       assert.ok(t.opts.length === 3 && t.opts.includes(t.line) && new Set(t.opts.map((o) => o.zh)).size === 3, `${c.id}: ${t.line.zh}`);

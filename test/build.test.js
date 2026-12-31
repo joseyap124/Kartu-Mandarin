@@ -21,6 +21,14 @@ test('modules: app.js, what it imports and what that imports; the service worker
   assert.deepEqual(found.filter((f) => !files.includes(`'${f}'`)), []);
 });
 
+test('build --apk: everything but the voices of the dialogues, which the Android app fetches chapter by chapter', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'kartu-'));
+  try {
+    build(dir, true);
+    assert.deepEqual(fs.readdirSync(web).filter((f) => !fs.existsSync(path.join(dir, f))), ['voice']);
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
 test('build: the page names every module after theme.js and the styles, and the digests are those of the files as they are served', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'kartu-'));
   try {

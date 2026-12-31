@@ -11,7 +11,7 @@
 > Kata kerja dalam kalimat 把 tidak boleh berdiri sendiri. Sesudahnya harus ada tempat (放在…), penerima (还给他), hasil (做完, 打扫干净), arah (搬出去), atau keadaan (打扫得很干净).
 > Kata negatif dan kata bantu diletakkan di depan 把: 我没把书带来, 你可以把门关上吗？
 我[把]书放在桌子上了。 | Saya menaruh buku itu di atas meja. | 被 | 对 | 比
-请你[把]这本书还给他。 | Tolong kembalikan buku ini kepadanya. | 被 | 比 | 往
+请你[把]这本书还{huán}给他。 | Tolong kembalikan buku ini kepadanya. | 被 | 比 | 往
 我已经[把]作业做完了。 | PR sudah saya selesaikan. | 比 | 往 | 被
 他[没把]门关上。 | Dia tidak menutup pintunya. | 没被 | 没对 | 没从
 妈妈[把]房间打扫得{de}很干净。 | Ibu membersihkan kamar sampai bersih sekali. | 被 | 比 | 往

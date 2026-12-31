@@ -94,7 +94,7 @@
 > Dua frasa kata kerja yang berurutan tanpa kata sambung bisa menyatakan sebab-akibat (他有事没来上课 = dia ada urusan, jadi tidak masuk), pertentangan (他借书不还 = dia meminjam buku tetapi tidak mengembalikan), atau syarat (有事给我打电话 = kalau ada apa-apa, telepon saya).
 > Hubungannya dipahami dari arti, tidak dari kata sambung.
 他有事[没]来上课。 | Dia ada urusan, jadi tidak masuk kelas. | 就 | 也 | 才
-他经常借书[不]还。 | Dia sering meminjam buku tetapi tidak mengembalikannya. | 就 | 再 | 才
+他经常借书[不]还{huán}。 | Dia sering meminjam buku tetapi tidak mengembalikannya. | 就 | 再 | 才
 ! 没 | méi | tidak, belum
 
 @ g5-09 | 一旦……就……、便 | Sekali..., maka...

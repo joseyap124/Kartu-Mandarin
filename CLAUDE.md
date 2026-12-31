@@ -97,8 +97,10 @@ nada penuh, lihat `sentencePlan()`). 场 untuk hujan, salju, sakit, dan kebakara
 个人 sesudah angka, 每, 几, 多, 两, dan 半 dipisah menjadi 个 + 人 otomatis. 不 yang berarti "tidak bisa" juga ringan (听不懂 tīng bu dǒng) bila kata kerja dan hasilnya ada di `CANNOT`.
 过 sesudah kata yang tidak ada di `GUO_AFTER`/`GUO4_AFTER` wajib ditandai `过{guo}` (pernah) atau `过{guò}` (lewat).
 Marga di glosarium yang juga kata biasa (高, 张, 钱) dibaca sebagai nama hanya di samping 小/老/姓 atau sebutan (`TITLES`); selain itu ditandai, mis. `工资不高{gāo}`.
-Hanzi tunggal berbacaan dua (`MARKED`: 长 只 种 干 假 数 倒 转 落 划 吐 量 调 空 当 结 称 露 为 …) selalu ditandai, mis. `长{zhǎng}`; begitu pula 着
-sesudah kata di `ZHAO_AFTER` (睡着{zháo}). Tanpa tanda, pembangun melaporkannya dan tidak menebak.
+Hanzi tunggal berbacaan dua (`MARKED`: 长 只 种 干 假 数 倒 转 落 划 吐 量 调 空 当 结 称 露 为 背 处 钻 场 …) selalu ditandai, mis. `长{zhǎng}`; begitu pula 着
+sesudah kata di `ZHAO_AFTER` (睡着{zháo}). 场: `场{cháng}` untuk hujan, salju, sakit, api, dan tangis, `场{chǎng}` untuk pertandingan dan pertunjukan.
+还 selalu hái, 行 xíng, 难 nán (`ALONE`), juga bila glosarium babnya mengajarkan bacaan lain; yang lain ditandai (`还{huán}` mengembalikan, `行{háng}` baris).
+还 di depan kata di `HUAN_BEFORE` dan 行 sesudah bilangan wajib ditandai; 还给 bisa keduanya. Tanpa tanda, pembangun melaporkannya dan tidak menebak.
 Tanda di tengah kata yang lebih panjang tidak dipakai: `地{de}点头` terpotong 地点|头. Pembangun melaporkannya bila bacaannya bertentangan dengan katanya; beri `_`.
 Pembangun memotong kata terpanjang dari kiri, jadi kata bisa menelan huruf kata berikutnya: 认真地点头 → 地点|头. Tulis `_` di batas yang benar
 (`认真地{de}_点头`, `从_中国`, `第一天_上班`, `说的_话`). `test/segment.test.js` membandingkan potongan semua bacaan, tata bahasa, dan bab dengan
@@ -412,9 +414,36 @@ Semua gambar milik sendiri: jangan meniru gambar, warna khas, jendela, musik, at
   `askPhone()` setiap kali daftar suara diminta, juga saat pengguna kembali dari setelan ponsel (`resume`). Selama belum
   tersambung plugin menolak dengan kode `UNAVAILABLE`: `askPhone()` dan `speak()` menunggu, bukan menganggap suaranya tidak ada.
 - Pembicara dialog (`kind` di `speak()`, `saySentence()`, dan `data-kind` tombol kalimat): `actorVoice()` memberi pria suara pria bila perangkat punya satu dan pengguna
-  belum memilih suara; selain itu semua memakai suara yang sama, lebih tinggi atau lebih rendah (`HIGH`). Seluruh suara bergeser, jadi nadanya tetap benar.
-- AI tidak dipakai untuk suara kata: MeloTTS dan Kokoro v1.0 (Desember 2026) mengucapkan nada kata terlalu lemah untuk
-  pelajar (nada terukur benar 18–52% kata, rekaman asli 77%).
+  belum memilih suara; selain itu semua memakai suara yang sama, lebih tinggi atau lebih rendah (`HIGH`). Seluruh suara bergeser, jadi nadanya tetap benar. Ini cadangan bila dialog belum punya rekaman.
+- AI tidak dipakai untuk suara kata: MeloTTS, Kokoro v1.0, dan Qwen3-TTS (Desember 2026) mengucapkan nada kata terlalu lemah
+  untuk pelajar (nada terukur benar di 32%, 39%, dan 59% kata uji, rekaman asli 90%).
+
+### Suara dialog
+
+Dialog HSK 1–4 dan main peran HSK 5–6 dibacakan rekaman, satu suara untuk setiap tokoh. `scripts/voice.py` membuatnya dengan
+Qwen3-TTS (Apache 2.0, gratis, berjalan di komputer sendiri); semua perintahnya di awal skrip itu.
+
+- Suara dirancang dari kalimat uraian (`VOICES`), tidak pernah meniru suara orang sungguhan (penutur rekaman kata, rekaman penerbit,
+  siapa pun). Contoh suara setiap tokoh disimpan di `scripts/voices/`, dan setiap kalimat diucapkan menurut contoh itu, jadi
+  dialog yang ditulis nanti memakai suara yang sama. Tokoh baru didaftarkan di `SPEAKERS`; dua orang dalam satu dialog tidak
+  boleh memakai suara yang sama (diuji).
+- **Setelah dialog atau main peran berubah**, jalankan `baris`, `rekam`, `periksa`, `kemas`. Hanya kalimat yang berubah yang direkam;
+  `test/spoken.test.js` gagal bila ada kalimat tanpa rekaman. Dengarkan `periksa` baik-baik: yang terdengar lain direkam ulang
+  dengan `SEED` lain. `kemas` tidak mengambil ulang kalimat yang sudah terkemas; `LAGI='kalimat|kalimat'` menggantinya.
+- Sebagian rekaman mentah diawali sisa contoh suara yang sangat pelan (±0,25 detik): `ghost()` membuangnya, lalu pemeriksa
+  memastikan kata pertama masih utuh. Tempo diukur **sesudah** itu: paling cepat 6,6 aksara per detik untuk HSK 1–2 dan 7 untuk
+  yang lain. Yang lebih cepat direkam ulang atau dilambatkan (`apad=pad_dur=0.4,rubberband=tempo=…:formant=preserved`; tanpa
+  `apad` akhir kalimat terpotong), tidak lebih lambat dari 0,78.
+- `web/voice/<cerita>.bin` memuat satu bab: daftar kalimat beserta posisi setiap katanya, lalu MP3 48 kbps yang bingkainya sama
+  besar dan berdiri sendiri. Karena itu giliran bicara, satu kalimat, atau potongan di antara dua tanda baca bisa diambil dari
+  berkas yang sama (`spoken()` di `web/lib/spoken.js`). `web/voice.json` memuat sidiknya.
+- APK tidak membawa `web/voice/` (`scripts/build.js --apk`). `readyVoices(id)` di `app.js` mengambil satu bab saat dibuka, dari
+  commit tempat APK itu dibuat, dan menyimpannya di cache `kartu-mandarin-voice-v1`; pelajaran juga mengambil bab berikutnya.
+  Latihan yang mencampur banyak bab (Susun, Dikte, Artikan) hanya memakai yang sudah ada. Service worker tidak ikut campur.
+- Pembicara ikut di setiap kalimat sebagai `voice` (jenis suara) dan `rec` (`recOf(cerita, tokoh)`): di `data-kind` dan `data-spoken`
+  tombol, dan sebagai `by` di `saySentence()`. Tanpa rekaman, atau bila unduhan belum datang dalam 2,5 detik, suara perangkat
+  yang membaca. Layar baru yang memperdengarkan dialog harus meneruskan keduanya. (`data-rec` adalah tombol rekam suara sendiri:
+  jangan dipakai untuk hal lain, tombolnya akan membuka mikrofon.)
 
 ## Navigasi dan gerak
 
@@ -545,7 +574,7 @@ aplikasi lain. Sakelarnya `S.set.maskot` (Pengaturan → Tampilan), bawaannya ak
     geraknya 150 ms.
 - `web/lib/follow.js` menunjukkan apa yang sedang diucapkan: tombol suaranya bergelombang (`.sounding`) dan kata demi kata
   kalimatnya menyala (`.lit`). Ia hanya mendengar tiga peristiwa dari `app.js`: `kartu:say` (`h`, `sentence`, `from`),
-  `kartu:word` (`at`, `to`: huruf ke berapa di `h`), dan `kartu:said`. Sumber posisinya: awal setiap rekaman, `onboundary` di web,
+  `kartu:word` (`at`, `to`: huruf ke berapa di `h`), dan `kartu:said`. Sumber posisinya: awal setiap rekaman, tanda waktu di rekaman dialog, `onboundary` di web,
   dan `onRangeStart` dari plugin suara Android; suara yang tidak memberi tahu posisinya tidak menyalakan apa pun (jangan ditebak
   dengan waktu). Kalimat dicari di antara `.w`, `ruby`, dan `.u`, jadi kalimat yang digambar cara lain perlu salah satunya; dalam
   hanzi tradisional elemennya membawa bentuk sederhananya di `data-w` atau `data-z`. Pilihan yang masih bisa dipilih tidak pernah

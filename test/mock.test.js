@@ -70,8 +70,8 @@ test('HSK 1-4: a text of a chapter is asked as a passage of its own, and a dialo
   const dialogues = {};
   for (const lv of [1, 2, 3, 4]) for (let run = 0; run < 10; run++) for (const q of buildMock({ words, readings, lv, rand }).qs.filter((x) => x.says)) {
     dialogues[lv] = (dialogues[lv] || 0) + 1;
-    assert.deepEqual([q.voices.length, q.text.split('\n').length], [q.ps.length, q.ps.length]);
-    assert.ok(q.text.startsWith(`${q.says[0]}：`) && q.voices.every((v) => /^[lkpqna]$/.test(v)));
+    assert.deepEqual([q.by.length, q.text.split('\n').length], [q.ps.length, q.ps.length]);
+    assert.ok(q.text.startsWith(`${q.says[0]}：`) && q.by.every((b, k) => /^[lkpqna]$/.test(b.voice) && b.rec === `${q.pid.replace(/\/.*/, '')}|${q.says[k]}`));
   }
   assert.deepEqual(Object.keys(dialogues), ['1', '2', '3', '4']);
 });

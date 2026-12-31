@@ -223,6 +223,7 @@ const heard = (page) => seed(page, (S) => { S.path = { 'hsk1-44': { va: 9, la: 1
 
 test('the words of a sentence light up as they are said, and the button that was pressed shows that it plays', async () => {
   const { page, errors } = await open(420);
+  await page.route('**/voice/*.bin*', (r) => r.fulfill({ body: '' })); // no recorded voices here: suara.e2e.js has them
   await heard(page);
   // The voice of the browser tells where it is, word by word; recordings last a moment.
   await page.evaluate(() => {

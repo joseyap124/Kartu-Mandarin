@@ -189,6 +189,7 @@ describe('bab', { concurrency: 3 }, () => {
   test('a chapter of four texts: only its own words, every speaker with a voice, and Beranda leads on', async () => {
     const x = chapter('hsk4-31');
     const { page, errors } = await open(); await still(page);
+    await page.route('**/voice.json', (r) => r.fulfill({ json: {} })); // without recordings: the device voice, one higher than the other
     await stubSpeech(page); await fakeEar(page);
     await sheet(page, 'hsk4-31');
     assert.deepEqual(await rows(page), [`${x.story.tx[0].ti} <`, ...x.story.tx.slice(1).map((t) => t.ti), 'Hanzi', 'Susun dan ucapkan', 'Tes bab']);

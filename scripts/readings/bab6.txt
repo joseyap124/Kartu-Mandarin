@@ -24,7 +24,7 @@
 “嘿，小公主来了！”叔叔第一个跑过来，伸手要抱山山。 | "Hei, si putri kecil datang!" Paman yang pertama berlari menghampiri dan mengulurkan tangan hendak menggendong Shanshan.
 山山看了看这个陌生的大胡子，嘴一张，“哇”的一声哭了起来。 | Shanshan memandangi pria berjanggut lebat yang asing itu, membuka mulutnya, lalu menangis keras, "Waaa".
 大家都笑了，叔叔只好把手收回去：“得了得了，我不抱了，你别哭了。” | Semua orang tertawa; Paman terpaksa menarik kembali tangannya, "Sudahlah, sudahlah, aku tidak menggendongmu; jangan menangis lagi."
-奶奶赶紧把山山接过去，轻轻地{de}拍着她的背。 | Nenek buru-buru mengambil Shanshan dan menepuk-nepuk punggungnya dengan lembut.
+奶奶赶紧把山山接过去，轻轻地{de}拍着她的背{bèi}。 | Nenek buru-buru mengambil Shanshan dan menepuk-nepuk punggungnya dengan lembut.
 说也奇怪，山山到了奶奶怀里，马上就不哭了。 | Anehnya, begitu berada di pelukan Nenek, Shanshan langsung berhenti menangis.
 奶奶得意地{de}说：“你们看，她认识我！” | Nenek berkata dengan bangga, "Lihat, dia mengenaliku!"
 
@@ -529,7 +529,7 @@
 七月中旬，北京的天气异常炎热，连续十天都在三十八度以上。 | Pertengahan Juli, cuaca Beijing luar biasa panas; selama sepuluh hari berturut-turut suhunya di atas tiga puluh delapan derajat.
 新闻里说，这是五十年来最热的夏天，提醒老人和婴儿尽量不要出门。 | Berita mengatakan ini musim panas terpanas dalam lima puluh tahun, dan mengingatkan agar lansia dan bayi sebisa mungkin tidak keluar rumah.
 每天早上，安妮洗漱完，第一件事就是看天气预报。 | Setiap pagi, setelah mandi dan menggosok gigi, hal pertama yang dilakukan Ani adalah melihat prakiraan cuaca.
-山山怕热，晚上睡觉的时候出一身汗，背上长{zhǎng}了很多小红点。 | Shanshan tidak tahan panas; saat tidur malam dia berkeringat di sekujur tubuh, dan di punggungnya tumbuh banyak bintik merah kecil.
+山山怕热，晚上睡觉的时候出一身汗，背{bèi}上长{zhǎng}了很多小红点。 | Shanshan tidak tahan panas; saat tidur malam dia berkeringat di sekujur tubuh, dan di punggungnya tumbuh banyak bintik merah kecil.
 更糟糕的是，她的胳膊上被蚊子咬了好几个包，又红又肿。 | Lebih parah lagi, lengannya digigit nyamuk sampai ada beberapa bentol, merah dan bengkak.
 她觉得痒，总是用小手去抓。 | Dia merasa gatal dan terus menggaruknya dengan tangan kecilnya.
 ! 中旬 | zhōngxún | pertengahan bulan
@@ -1042,7 +1042,7 @@
 
 搬家以前，安妮的妈妈从雅加达打电话来，特别叮嘱她：“贵重的东西一定要随身携带，别放在箱子里。” | Sebelum pindah, ibu Ani menelepon dari Jakarta dan secara khusus berpesan, "Barang berharga harus kamu bawa sendiri, jangan ditaruh di kardus."
 安妮其实没有什么珠宝，最值钱的就是结婚时妈妈送的一条金项链，还{hái}有太奶奶的那个小木盒。 | Sebenarnya Ani tidak punya banyak perhiasan; yang paling berharga hanyalah seuntai kalung emas pemberian ibunya ketika menikah, serta kotak kayu kecil milik Nenek Buyut.
-她把它们放在一个小包里，一直背在身上。 | Dia menaruhnya di sebuah tas kecil dan terus menyandangnya.
+她把它们放在一个小包里，一直背{bēi}在身上。 | Dia menaruhnya di sebuah tas kecil dan terus menyandangnya.
 倒是大文，把一瓶安妮最喜欢的香水放在箱子里，结果瓶子打破了，整个箱子香了一个月。 | Justru Da Wen yang menaruh sebotol parfum kesukaan Ani di dalam kardus; akibatnya botolnya pecah dan seluruh kardus harum selama sebulan.
 ! 叮嘱 | dīngzhǔ | berpesan
 ! 贵重 | guìzhòng | berharga
@@ -1257,7 +1257,7 @@
 公司的事，过后还{hái}能补；山山长{zhǎng}大，过去了就再也回不来了。” | Urusan perusahaan masih bisa dikejar nanti; Shanshan tumbuh besar, sekali terlewat tidak akan pernah kembali."
 安妮说：“你已经说过很多次了。” | Ani berkata, "Kata-kata ini sudah kamu ucapkan berkali-kali."
 大文说：“这次是真的。你看，提醒我都设置好了。” | Da Wen berkata, "Kali ini sungguhan. Lihat, pengingatnya pun sudah kuatur."
-晚上七点，他的手机果然“叮”了一声，屏幕上出现一行字：“现在是家庭时间。” | Pukul tujuh malam, ponselnya benar-benar berbunyi "ting", dan di layar muncul sebaris tulisan, "Sekarang waktunya keluarga."
+晚上七点，他的手机果然“叮”了一声，屏幕上出现一行{háng}字：“现在是家庭时间。” | Pukul tujuh malam, ponselnya benar-benar berbunyi "ting", dan di layar muncul sebaris tulisan, "Sekarang waktunya keluarga."
 山山爬到他腿上，指着他的手机，大声说：“爸爸！” | Shanshan memanjat ke pangkuannya, menunjuk ponselnya, dan berkata keras, "Papa!"
 这一次，他听见了。 | Kali ini, dia mendengarnya.
 ! 设置 | shèzhì | mengatur
@@ -1765,7 +1765,7 @@
 
 下午，展位跟前终于热闹起来了。 | Sore harinya, depan stan akhirnya mulai ramai.
 安妮在展位上放了一张大照片：照片上是舅舅的村庄，山上种{zhòng}满了咖啡树，远方是一片白云。 | Ani memasang sebuah foto besar di stan: di foto itu tampak desa Paman, gunungnya penuh pohon kopi, dan di kejauhan ada hamparan awan putih.
-照片下面写着一行字：“从灾区到家园。” | Di bawah foto tertulis sebaris kalimat, "Dari daerah bencana menjadi kampung halaman."
+照片下面写着一行{háng}字：“从灾区到家园。” | Di bawah foto tertulis sebaris kalimat, "Dari daerah bencana menjadi kampung halaman."
 很多人停下来看，问这是什么意思。 | Banyak orang berhenti untuk melihat dan bertanya apa maksudnya.
 安妮就给他们讲村子的故事：山体滑坡，咖啡树倒{dǎo}了，村里人怎么一棵一棵重{chóng}新种{zhòng}起来。 | Ani pun menceritakan kisah desa itu: tanah longsor, pohon kopi tumbang, dan bagaimana orang-orang desa menanamnya kembali satu per satu.
 她讲得很平静，可是听的人都很感动。 | Dia bercerita dengan tenang, tapi orang-orang yang mendengarnya sangat terharu.
@@ -1961,7 +1961,7 @@
 过了河，舅舅已经带着几个村里的年轻人在等他们了。 | Setelah menyeberangi sungai, Paman sudah menunggu mereka bersama beberapa anak muda desa.
 从河边到村子是一条土路，没有人行道，也没有路灯，雨季汽车开不进去。 | Dari tepi sungai ke desa adalah jalan tanah, tanpa trotoar dan tanpa lampu jalan, sehingga pada musim hujan mobil tidak bisa masuk.
 年轻人们骑着摩托车，把八箱书一箱一箱地{de}运上山。 | Anak-anak muda itu mengendarai sepeda motor, mengangkut delapan kardus buku ke atas gunung satu per satu.
-舅舅说，以前村里的东西都靠人背，后来有了摩托车，现在政府又在修一条水泥路，明年就能通车了。 | Paman berkata, dulu barang-barang desa semuanya dipikul orang; kemudian ada sepeda motor, dan sekarang pemerintah sedang membangun jalan semen, tahun depan sudah bisa dilalui mobil.
+舅舅说，以前村里的东西都靠人背{bēi}，后来有了摩托车，现在政府又在修一条水泥路，明年就能通车了。 | Paman berkata, dulu barang-barang desa semuanya dipikul orang; kemudian ada sepeda motor, dan sekarang pemerintah sedang membangun jalan semen, tahun depan sudah bisa dilalui mobil.
 “路一通，咖啡就能直接用货车输送出去，路上就不用花那么多时间了。” | "Begitu jalannya terbuka, kopi bisa langsung diangkut keluar dengan truk barang, dan tidak perlu menghabiskan banyak waktu di jalan."
 安妮和学生们走在后面，穿过一片竹林，又爬了一个小时的山。 | Ani dan para mahasiswa berjalan di belakang, menembus hutan bambu, lalu mendaki gunung selama satu jam lagi.
 有的学生想搭舅舅的摩托车，可是舅舅笑着说：“年轻人，走走路，对身体好！” | Ada mahasiswa yang ingin menumpang sepeda motor Paman, tapi Paman berkata sambil tertawa, "Anak muda, jalan kaki itu bagus untuk badan!"
@@ -2086,7 +2086,7 @@
 ! 缺少 | quēshǎo | kekurangan
 
 星期五下午，阿花的奶奶来学校了。 | Jumat sore, nenek A Hua datang ke sekolah.
-她背着一个竹筐，里面装着两大瓶自己家的蜂蜜，一定要送给北京来的老师们。 | Dia memikul sebuah keranjang bambu berisi dua botol besar madu dari rumahnya sendiri, dan bersikeras memberikannya kepada guru-guru dari Beijing.
+她背{bēi}着一个竹筐，里面装着两大瓶自己家的蜂蜜，一定要送给北京来的老师们。 | Dia memikul sebuah keranjang bambu berisi dua botol besar madu dari rumahnya sendiri, dan bersikeras memberikannya kepada guru-guru dari Beijing.
 安妮一再说不能收，奶奶就用方言说了很久，谁也听不懂。 | Ani berkali-kali berkata tidak bisa menerimanya, lalu nenek itu berbicara panjang dalam dialek, dan tidak ada yang mengerti.
 最后还{hái}是阿花当{dāng}翻译：“奶奶说，我爸爸妈妈普通话说得不好，在外地打工吃了很多苦。你们教我说普通话，我以后就不怕了。 | Akhirnya A Hua yang menjadi penerjemah, "Nenek bilang, ayah dan ibuku tidak pandai berbahasa Mandarin baku, jadi banyak menderita waktu bekerja di luar daerah. Kalian mengajariku berbahasa Mandarin baku, jadi nanti aku tidak perlu takut.
 这个蜂蜜，是谢谢你们的。” | Madu ini untuk berterima kasih kepada kalian."
@@ -2166,7 +2166,7 @@
 安妮想了想，决定不考试，而是请每个报名的学生用书面的方式回答一个问题：“你为什么想学这门语言？” | Ani berpikir sejenak; dia memutuskan tidak mengadakan ujian, melainkan meminta setiap pendaftar menjawab satu pertanyaan secara tertulis, "Mengapa kamu ingin belajar bahasa ini?"
 有的人说想去巴厘岛旅游，有的人说将来想去东南亚工作，有的人说喜欢印度尼西亚的音乐。 | Ada yang bilang ingin berwisata ke Bali, ada yang bilang kelak ingin bekerja di Asia Tenggara, ada yang bilang menyukai musik Indonesia.
 还{hái}有一个文科的女生写：“我奶奶是印度尼西亚华侨，她说的_话我一句也听不懂，我想跟她聊聊天。” | Ada juga seorang mahasiswi jurusan IPS yang menulis, "Nenekku orang Tionghoa perantauan dari Indonesia; aku tidak mengerti satu kalimat pun yang dia ucapkan, aku ingin mengobrol dengannya."
-安妮看到这一句，马上把她的名字写在了名单的第一行。 | Begitu membaca kalimat ini, Ani langsung menulis namanya di baris pertama daftar.
+安妮看到这一句，马上把她的名字写在了名单的第一行{háng}。 | Begitu membaca kalimat ini, Ani langsung menulis namanya di baris pertama daftar.
 ! 报名 | bàomíng | mendaftar
 ! 院长 | yuànzhǎng | dekan
 ! 巴厘岛 | Bālídǎo | Bali
@@ -2512,7 +2512,7 @@
 协会里有很多团体会员，有大公司，也有像大文这样的小公司。 | Asosiasi itu punya banyak anggota kelompok: ada perusahaan besar, ada juga perusahaan kecil seperti milik Da Wen.
 大文在会上讲了村子里的事：年轻人都去城市打工了，村子里缺少劳动力，很多咖啡树没有人管。 | Di pertemuan itu Da Wen bercerita tentang desa: anak-anak muda semuanya pergi bekerja ke kota, desa kekurangan tenaga kerja, dan banyak pohon kopi tidak terurus.
 后来，舅舅和几家人成立了一个合作社，大家一起种{zhòng}、一起卖，收入比以前高了不少。 | Kemudian Paman dan beberapa keluarga mendirikan sebuah koperasi; semua menanam bersama dan menjual bersama, dan penghasilan jauh lebih tinggi daripada dulu.
-现在社里有二十多户人家，有些出去打工的年轻人，也回到了村子。 | Sekarang koperasi itu beranggotakan lebih dari dua puluh keluarga, dan sebagian anak muda yang pergi merantau juga sudah kembali ke desa.
+现在社里有二十多户人家{rénjiā}，有些出去打工的年轻人，也回到了村子。 | Sekarang koperasi itu beranggotakan lebih dari dua puluh keluarga, dan sebagian anak muda yang pergi merantau juga sudah kembali ke desa.
 讲完以后，一位上级部门的领导来找他。 | Setelah selesai berbicara, seorang pejabat dari instansi atasan datang menemuinya.
 他说，政府正在治理那一带的河流，希望咖啡园少用农药。 | Dia berkata pemerintah sedang membenahi sungai-sungai di sekitar daerah itu, dan berharap kebun kopi mengurangi pestisida.
 大文告诉他，合作社三年前就不用农药了，大家都非常支持。 | Da Wen memberitahunya bahwa koperasi sudah tidak memakai pestisida sejak tiga tahun lalu, dan semua orang sangat mendukung.
@@ -2952,7 +2952,7 @@
 空气里的二氧化碳越来越多，天气越来越热，海面也在慢慢升高。 | Karbon dioksida di udara makin banyak, cuaca makin panas, dan permukaan laut juga perlahan naik.
 雅加达北边的一些地方，以前是在岸上的，现在常常被海水淹。 | Beberapa tempat di utara Jakarta yang dulu berada di darat, sekarang sering tergenang air laut.
 大文说：“所以我们公司今年也要做一点儿事情：用节能的机器，包装尽量低碳。” | Da Wen berkata, "Karena itu tahun ini perusahaan kita juga harus berbuat sesuatu: memakai mesin hemat energi, dan kemasan serendah mungkin karbonnya."
-舅舅指着远处山顶上的几个白色的大风车，说：“那是去年建的，用风力发电。” | Paman menunjuk beberapa kincir angin putih besar di puncak gunung jauh di sana, "Itu dibangun tahun lalu, untuk pembangkit listrik tenaga angin."
+舅舅指着远处{chù}山顶上的几个白色的大风车，说：“那是去年建的，用风力发电。” | Paman menunjuk beberapa kincir angin putih besar di puncak gunung jauh di sana, "Itu dibangun tahun lalu, untuk pembangkit listrik tenaga angin."
 ! 种地 | zhòngdì | bertani
 ! 要命 | yàomìng | bukan main
 ! 印尼 | Yìnní | Indonesia
@@ -3004,7 +3004,7 @@
 ! 山山 | Shānshan | Shanshan (nama anak)
 
 香山在北京的西边，不算很高，可是山坡很陡。 | Xiangshan ada di sebelah barat Beijing; tidak terlalu tinggi, tetapi lerengnya curam.
-大文背着山山，安妮拿着水和吃的，爷爷走在最前面。 | Da Wen menggendong Shanshan, Ani membawa air dan makanan, dan Kakek berjalan paling depan.
+大文背{bēi}着山山，安妮拿着水和吃的，爷爷走在最前面。 | Da Wen menggendong Shanshan, Ani membawa air dan makanan, dan Kakek berjalan paling depan.
 爬到一半，山山饿了，安妮拿出一块蛋糕给她。 | Di tengah pendakian Shanshan lapar, dan Ani memberinya sepotong kue.
 蛋糕刚掉了一点儿在地上，马上就来了一排蚂蚁，把蛋糕一点儿一点儿地{de}搬走了。 | Baru saja sedikit kue jatuh ke tanah, langsung datang barisan semut yang mengangkut kue itu sedikit demi sedikit.
 山山蹲在地上看了很久：“它们那么小，怎么搬得动？” | Shanshan berjongkok lama memperhatikan, "Mereka sekecil itu, bagaimana bisa mengangkatnya?"
@@ -3028,7 +3028,7 @@
 ! 碰 | pèng | menyentuh, mengganggu
 
 两个小时以后，他们终于爬到了山顶。 | Dua jam kemudian, akhirnya mereka sampai di puncak gunung.
-站在上面往远处看，西边是一座一座的山峰，东边是整个北京城。 | Berdiri di atas dan memandang jauh, di barat ada puncak-puncak gunung berderet, di timur seluruh kota Beijing.
+站在上面往远处{chù}看，西边是一座一座的山峰，东边是整个北京城。 | Berdiri di atas dan memandang jauh, di barat ada puncak-puncak gunung berderet, di timur seluruh kota Beijing.
 爷爷说，他小时候，北京一到春天就刮大风，满天都是沙子，出门回来，嘴里都是土。 | Kakek berkata, waktu dia kecil, setiap musim semi Beijing dilanda angin kencang, langit penuh pasir, dan setiap pulang dari luar mulutnya penuh tanah.
 后来，政府花了几十年时间搞绿化，在城市的北边种{zhòng}了很多很多树。 | Kemudian pemerintah menghabiskan puluhan tahun untuk penghijauan, menanam sangat banyak pohon di utara kota.
 “现在的生态比那时候好多了。你看，这些山上的树，很多都是我们那一代人种{zhòng}的。” | "Ekologinya sekarang jauh lebih baik daripada dulu. Lihat, pohon-pohon di gunung ini banyak yang ditanam oleh generasi kami."
@@ -3103,7 +3103,7 @@
 回到家，奶奶给每个人煮了一碗姜汤。 | Sampai di rumah, Nenek merebuskan semangkuk wedang jahe untuk setiap orang.
 电视里正在播新闻：南方好几个省下了一个星期的大雨，很多农田受灾，水稻都泡在水里。 | Televisi sedang menyiarkan berita: beberapa provinsi di selatan diguyur hujan deras seminggu, banyak lahan pertanian terkena bencana, dan padi semuanya terendam air.
 记者说，今年一些农产品的价格可能会上涨。 | Wartawan mengatakan, harga beberapa hasil pertanian tahun ini mungkin akan naik.
-另一条新闻说，西南的一场山火，经过三天三夜，终于被扑灭了。 | Berita lain mengatakan, sebuah kebakaran hutan di barat daya akhirnya berhasil dipadamkan setelah tiga hari tiga malam.
+另一条新闻说，西南的一场{cháng}山火，经过三天三夜，终于被扑灭了。 | Berita lain mengatakan, sebuah kebakaran hutan di barat daya akhirnya berhasil dipadamkan setelah tiga hari tiga malam.
 奶奶不禁叹了一口气：“北边旱，南边涝，这天气真是越来越奇怪了。” | Nenek tak kuasa menahan helaan napas, "Utara kekeringan, selatan kebanjiran, cuaca ini benar-benar makin aneh."
 大文马上给舅舅打了一个电话，问村子里怎么样。 | Da Wen langsung menelepon Paman, menanyakan keadaan desa.
 舅舅说，村子在山上，这次没有受灾，咖啡树也都很好，就是有几条路被冲坏了，运东西不太方便。 | Paman berkata desanya di gunung, kali ini tidak terkena bencana, pohon kopinya juga baik-baik saja; hanya beberapa jalan rusak diterjang air, sehingga mengangkut barang agak repot.
@@ -3378,7 +3378,7 @@
 晚上回到宿舍，同屋的同学都出去了，她一个人坐在床上，觉得特别孤独。 | Malam hari kembali ke asrama, teman sekamarnya semua keluar, dan dia duduk sendirian di ranjang, merasa sangat kesepian.
 她给妈妈打视频电话，妈妈问她习惯不习惯，她说“挺好的”，挂了电话就哭了。 | Dia menelepon ibunya lewat video; ibunya bertanya apakah dia sudah terbiasa, dia bilang "baik-baik saja", tetapi setelah menutup telepon dia menangis.
 她在日记里写道：北京这么大，人这么多，我却从来没有这么寂寞过。 | Di buku hariannya dia menulis: Beijing sebesar ini, orangnya sebanyak ini, tetapi aku belum pernah sesepi ini.
-她很怀念雅加达的一切：妈妈做的饭，街上的声音，甚至是每天_下午的那场大雨。 | Dia sangat merindukan segala hal tentang Jakarta: masakan ibunya, suara di jalanan, bahkan hujan deras setiap sore itu.
+她很怀念雅加达的一切：妈妈做的饭，街上的声音，甚至是每天_下午的那场{cháng}大雨。 | Dia sangat merindukan segala hal tentang Jakarta: masakan ibunya, suara di jalanan, bahkan hujan deras setiap sore itu.
 分班考试快到了，她越来越焦虑，晚上常常两三点还{hái}睡不着{zháo}。 | Ujian penempatan kelas sudah dekat; dia makin cemas, dan malam hari sering sampai pukul dua atau tiga belum bisa tidur.
 ! 食堂 | shítáng | kantin
 ! 菜单 | càidān | menu
@@ -3835,7 +3835,7 @@
 ! 客厅 | kètīng | ruang tamu
 ! 显眼 | xiǎnyǎn | mencolok
 
-十二月，北京下了第一场雪。 | Bulan Desember, Beijing turun salju pertama.
+十二月，北京下了第一场{cháng}雪。 | Bulan Desember, Beijing turun salju pertama.
 公园的湖结{jié}了冰，滑冰的滑冰，拍照的拍照，非常热闹。大文也带山山去学滑冰。 | Danau di taman membeku; ada yang berseluncur, ada yang berfoto, ramai sekali. Da Wen pun membawa Shanshan belajar seluncur es.
 山山一站到冰上就摔倒了，可是她一点儿也不哭，爬起来接着滑。 | Begitu berdiri di atas es Shanshan langsung jatuh, tetapi dia sama sekali tidak menangis; dia bangkit dan lanjut meluncur.
 一个下午下来，她已经能拉着爸爸的手，慢慢地{de}往前滑行了。 | Setelah satu sore, dia sudah bisa memegang tangan ayahnya dan perlahan meluncur ke depan.
@@ -3867,7 +3867,7 @@
 ! 秦朝 | Qíncháo | Dinasti Qin (221–207 SM)
 ! 项羽 | Xiàng Yǔ | Xiang Yu (panglima perang, 232–202 SM)
 ! 败仗 | bàizhàng | kekalahan perang
-元旦快到了，山山的幼儿园要举办一场新年晚会。 | Tahun Baru Masehi sudah dekat, dan TK Shanshan akan mengadakan sebuah pertunjukan malam tahun baru.
+元旦快到了，山山的幼儿园要举办一场{chǎng}新年晚会。 | Tahun Baru Masehi sudah dekat, dan TK Shanshan akan mengadakan sebuah pertunjukan malam tahun baru.
 每个班都要准备一个节目，山山的班演的是一个童话：《小兔子找妈妈》。 | Setiap kelas harus menyiapkan satu acara; kelas Shanshan mementaskan sebuah dongeng, "Kelinci Kecil Mencari Ibunya".
 李老师让山山演主角小兔子，因为她的声音最大。 | Bu Li meminta Shanshan memerankan tokoh utama, si kelinci kecil, karena suaranya paling keras.
 山山回家就宣布：“我是主演！” | Begitu pulang, Shanshan mengumumkan, "Aku pemeran utama!"
@@ -4801,7 +4801,7 @@
 消防车还{hái}没有到，附近的人就都跑出来了，有的提水，有的搬东西，有的把老人和孩子带到安全的地方。 | Sebelum mobil pemadam kebakaran tiba, orang-orang sekitar sudah berlarian keluar: ada yang membawa air, ada yang mengangkut barang, ada yang membawa orang tua dan anak-anak ke tempat aman.
 大文也跟着外公去帮忙，一直忙到半夜。 | Da Wen juga ikut Kakek membantu, sibuk sampai tengah malam.
 还{hái}好没有人受伤。 | Untunglah tidak ada yang terluka.
-外公说：“在我们这里，有一句老话：一家有难，大家帮忙。这就是团结。” | Kakek berkata, "Di sini kami punya pepatah lama: satu keluarga kesusahan, semua membantu. Itulah persatuan."
+外公说：“在我们这里，有一句老话：一家有难{nàn}，大家帮忙。这就是团结。” | Kakek berkata, "Di sini kami punya pepatah lama: satu keluarga kesusahan, semua membantu. Itulah persatuan."
 大文想，这跟中国的老习俗一模一样。 | Da Wen berpikir, ini persis sama dengan adat lama di Tiongkok.
 ! 街口 | jiēkǒu | mulut jalan
 ! 着火 | zháohuǒ | terbakar
@@ -5208,7 +5208,7 @@
 不过，山山也常常认错字。 | Namun, Shanshan juga sering salah mengenali huruf.
 有一次，她看到路边的牌子上写着“出口”，就高兴地{de}说：“这里有两个我！” | Suatu kali dia melihat papan di tepi jalan bertuliskan "chūkǒu" (pintu keluar), lalu berkata dengan gembira, "Di sini ada dua aku!"
 安妮笑了半天，才{cái}蹲下来，教她怎么区分“山”和“出”：“山”是一座山，“出”像两座山叠在一起，可是中间的那一竖是连着的。 | Ani tertawa lama, baru kemudian berjongkok dan mengajarinya cara membedakan "shān" dan "chū": "shān" itu satu gunung, "chū" seperti dua gunung bertumpuk, tetapi garis tegak di tengahnya tersambung.
-山山看了很久，说：“那‘出’就是山山的妈妈背着山山。” | Shanshan memperhatikan lama, lalu berkata, "Kalau begitu 'chū' itu ibu Shanshan yang menggendong Shanshan."
+山山看了很久，说：“那‘出’就是山山的妈妈背{bēi}着山山。” | Shanshan memperhatikan lama, lalu berkata, "Kalau begitu 'chū' itu ibu Shanshan yang menggendong Shanshan."
 安妮把山山说的这些拍成视频，发给了雅加达的外婆。 | Ani merekam ucapan itu menjadi video dan mengirimkannya kepada Nenek di Jakarta.
 外婆马上打来电话，说她每天都盼望着看山山的视频，看一遍不够，要看_好几遍。 | Nenek langsung menelepon, berkata setiap hari dia menantikan video Shanshan; menonton sekali tidak cukup, harus berkali-kali.
 “你们春节回来吗？外公已经开始数{shǔ}日子了。” | "Imlek nanti kalian pulang? Kakek sudah mulai menghitung hari."
@@ -5378,7 +5378,7 @@
 
 这件事过去以后，公司的销量不但没有下降，反而比预期的还{hái}高{gāo}了两成。 | Setelah masalah ini berlalu, penjualan perusahaan bukan hanya tidak turun, malah dua puluh persen lebih tinggi dari yang diharapkan.
 阿强说：“还{hái}是你有眼光。我做了这么多年生意，一直以为顾客最在乎的是价钱。现在才{cái}知道，他们最在乎的，是能不能信赖你。” | A Qiang berkata, "Kamu memang jeli. Aku sudah bertahun-tahun berbisnis dan selalu mengira yang paling diperhatikan pelanggan adalah harga. Baru sekarang aku tahu, yang paling mereka perhatikan adalah apakah mereka bisa memercayaimu."
-后来，公司在每一包咖啡上都多印了一行字：村子的名字、海拔，还{hái}有一句提示：“不同的山，不同的味道。” | Kemudian, perusahaan mencetak satu baris tambahan di setiap bungkus kopi: nama desa, ketinggian, dan sebuah petunjuk, "Gunung berbeda, rasa berbeda."
+后来，公司在每一包咖啡上都多印了一行{háng}字：村子的名字、海拔，还{hái}有一句提示：“不同的山，不同的味道。” | Kemudian, perusahaan mencetak satu baris tambahan di setiap bungkus kopi: nama desa, ketinggian, dan sebuah petunjuk, "Gunung berbeda, rasa berbeda."
 ! 爷爷 | yéye | kakek
 ! 小区 | xiǎoqū | kompleks perumahan
 ! 得意 | déyì | bangga
@@ -5484,9 +5484,9 @@
 于是，重建学校的事就这样定了下来。 | Maka, urusan membangun kembali sekolah pun diputuskan begitu saja.
 筹备工作由舅舅带领，凡是能出力的男人都来了，女人们轮流给工人做饭。 | Persiapannya dipimpin oleh Paman; semua lelaki yang bisa menyumbang tenaga datang, dan para perempuan bergiliran memasak untuk para pekerja.
 旧的房子拆了三天。拆到最后一面墙的时候，杨老师一个人站在旁边，看了很久。 | Bangunan lama dibongkar selama tiga hari. Ketika tinggal dinding terakhir, Guru Yang berdiri sendirian di samping, memandanginya lama.
-他在这里教了二十多年书，墙上还{hái}有他刚来的时候写的一行字：“知识改变命运。” | Dia sudah mengajar dua puluh tahun lebih di sini, dan di dinding masih ada sebaris tulisan yang dia tulis ketika baru datang, "Ilmu mengubah nasib."
+他在这里教了二十多年书，墙上还{hái}有他刚来的时候写的一行{háng}字：“知识改变命运。” | Dia sudah mengajar dua puluh tahun lebih di sini, dan di dinding masih ada sebaris tulisan yang dia tulis ketika baru datang, "Ilmu mengubah nasib."
 杨老师待每个孩子都像待自己的孩子一样，村里很多人都是他教出来的。 | Guru Yang memperlakukan setiap anak seperti anaknya sendiri, dan banyak orang di desa adalah murid didikannya.
-阿花看到老师难过，就拿出本子，把墙上的那行字抄了下来。 | Melihat gurunya sedih, A Hua mengeluarkan buku dan menyalin tulisan di dinding itu.
+阿花看到老师难过，就拿出本子，把墙上的那行{háng}字抄了下来。 | Melihat gurunya sedih, A Hua mengeluarkan buku dan menyalin tulisan di dinding itu.
 最后一面墙倒{dǎo}下的时候，伴随着一声巨响，扬起了很多灰。 | Ketika dinding terakhir roboh, disertai suara dentuman keras, debu banyak beterbangan.
 ! 块 | kuài | yuan
 ! 存 | cún | terkumpul, tersimpan
@@ -5717,7 +5717,7 @@
 ! 线 | xiàn | garis
 ! 云南 | Yúnnán | Yunnan (provinsi)
 
-可是开业前三天，雅加达下了一场大雨。 | Tetapi tiga hari sebelum pembukaan, Jakarta diguyur hujan lebat.
+可是开业前三天，雅加达下了一场{cháng}大雨。 | Tetapi tiga hari sebelum pembukaan, Jakarta diguyur hujan lebat.
 雨下了一天一夜，老城区很多街道都被水覆盖了，有的地方水深到了膝盖，路上浮着树枝和塑料瓶。 | Hujan turun sehari semalam; banyak jalan di kota tua tertutup air, di beberapa tempat air sampai setinggi lutut, dan ranting pohon serta botol plastik mengapung di jalan.
 政府封闭了好几条路，汽车都过不去。 | Pemerintah menutup beberapa ruas jalan, sehingga mobil tidak bisa lewat.
 咖啡馆的一楼也进了水，大家只好把桌子和椅子都搬到了二楼。 | Lantai satu kedai kopi juga kemasukan air, sehingga semua orang terpaksa memindahkan meja dan kursi ke lantai dua.
@@ -5928,7 +5928,7 @@
 四月底，新学校历经四个多月，终于盖好了。 | Akhir April, setelah melalui lebih dari empat bulan, sekolah baru akhirnya selesai dibangun.
 开学典礼那天，村里请了舞狮队，鼓声一响，红色的狮子在院子里跳来跳去，大家都说这是一个吉祥的开头。 | Pada hari upacara pembukaan sekolah, desa mengundang tim barongsai; begitu genderang berbunyi, singa merah itu melompat-lompat di halaman, dan semua bilang ini awal yang membawa keberuntungan.
 大文和安妮也带着山山来了。 | Da Wen dan Ani juga datang membawa Shanshan.
-学校门口立着那面用旧砖砌的墙，墙上那行“知识改变命运”的字，是阿花照着她抄下来的样子，重新写上去的。 | Di depan sekolah berdiri dinding yang dibangun dari bata lama itu; tulisan "Ilmu mengubah nasib" di atasnya ditulis ulang oleh A Hua berdasarkan salinannya.
+学校门口立着那面用旧砖砌的墙，墙上那行{háng}“知识改变命运”的字，是阿花照着她抄下来的样子，重新写上去的。 | Di depan sekolah berdiri dinding yang dibangun dari bata lama itu; tulisan "Ilmu mengubah nasib" di atasnya ditulis ulang oleh A Hua berdasarkan salinannya.
 墙的旁边，还{hái}放着一块新石头，上面刻着四个字：一路平安。 | Di samping dinding itu juga diletakkan sebuah batu baru yang terukir empat huruf: selamat sepanjang jalan.
 阿花代表以前的学生讲话。 | A Hua berbicara mewakili para alumni.
 开头她很紧张，声音都在抖，可是越讲越好。 | Awalnya dia sangat gugup, suaranya sampai bergetar, tetapi makin lama makin baik.
@@ -6266,7 +6266,7 @@
 有一次，她的马陷入了泥里，几个男人使劲拖了半天，才{cái}把它拖出来。 | Suatu kali kudanya terperosok ke lumpur, dan beberapa pria menariknya sekuat tenaga cukup lama, barulah kudanya bisa ditarik keluar.
 “我们走一段，歇一段，晚上就在小站里住。现在你们坐车，一天就到了。” | "Kami berjalan seruas, beristirahat seruas, malamnya menginap di persinggahan kecil. Sekarang kalian naik mobil, sehari sudah sampai."
 安妮问她，想不想再去看看那条路。 | Ani bertanya apakah dia ingin melihat jalan itu lagi.
-老奶奶透过窗户望着远处的山，说：“想。可是走不动了。你们替我去看吧。” | Nenek itu memandang gunung di kejauhan melalui jendela, lalu berkata, "Mau. Tapi sudah tidak kuat berjalan. Kalian saja yang melihatnya untukku."
+老奶奶透过窗户望着远处{chù}的山，说：“想。可是走不动了。你们替我去看吧。” | Nenek itu memandang gunung di kejauhan melalui jendela, lalu berkata, "Mau. Tapi sudah tidak kuat berjalan. Kalian saja yang melihatnya untukku."
 ! 民间 | mínjiān | rakyat
 ! 神仙 | shénxiān | dewa
 ! 下功夫 | xià gōngfu | bekerja keras
@@ -6427,7 +6427,7 @@
 竹子烤得太久会断，烤得不够又折不动，全靠手上的感觉。 | Bambu yang dipanggang terlalu lama akan patah, kalau kurang malah tidak bisa dilipat; semuanya bergantung pada rasa di tangan.
 山山也想帮忙，爷爷就给她指定了一个任务：把纸剪好，再用胶水粘到骨架上。 | Shanshan juga ingin membantu, jadi Kakek menugaskannya satu tugas tertentu: menggunting kertas, lalu menempelkannya ke rangka dengan lem.
 她剪得一点儿也不直，胶水也粘得{de}_到处都是，连头发上都有。 | Guntingannya sama sekali tidak lurus, lemnya juga menempel di mana-mana, sampai ke rambut.
-胶水不见了，她就钻到桌子下面去找，出来的时候，衣服上又粘了好几张小纸片。 | Ketika lemnya hilang, dia menyusup ke bawah meja untuk mencarinya, dan waktu keluar, bajunya sudah ditempeli beberapa sobekan kertas kecil lagi.
+胶水不见了，她就钻{zuān}到桌子下面去找，出来的时候，衣服上又粘了好几张小纸片。 | Ketika lemnya hilang, dia menyusup ke bawah meja untuk mencarinya, dan waktu keluar, bajunya sudah ditempeli beberapa sobekan kertas kecil lagi.
 可是爷爷一点儿也不着急，还{hái}夸她剪得“很有自己的风格”。 | Tetapi Kakek sama sekali tidak kesal, malah memuji guntingannya "sangat punya gaya sendiri".
 ! 扎 | zhā | mengikat
 ! 骨架 | gǔjià | rangka
@@ -6442,7 +6442,7 @@
 风筝做成什么造型，一家人争论了好几天。 | Layang-layang mau dibuat berbentuk apa, sekeluarga berdebat berhari-hari.
 奶奶想做一只{zhī}燕子，说这是北京最传统的样子；大文想做一条长{cháng}长{cháng}的龙；山山却坚持要做一只{zhī}猫，“要像馒头一样胖”。 | Nenek ingin membuat burung walet, katanya itu bentuk paling tradisional di Beijing; Da Wen ingin membuat naga yang panjang; tetapi Shanshan bersikeras membuat kucing, "harus gendut seperti Mantou".
 奶奶的意见遭到了山山的强烈反对，大文的龙又被爷爷说太难。 | Usul Nenek ditentang keras oleh Shanshan, sedangkan naga Da Wen dibilang Kakek terlalu sulit.
-最后是安妮主导了这场讨论：“这也不行，那也不行，那就听最小的那个人的吧。” | Akhirnya Ani yang memimpin diskusi itu, "Ini tidak bisa, itu juga tidak bisa; kalau begitu kita turuti saja yang paling kecil."
+最后是安妮主导了这场{chǎng}讨论：“这也不行，那也不行，那就听最小的那个人的吧。” | Akhirnya Ani yang memimpin diskusi itu, "Ini tidak bisa, itu juga tidak bisa; kalau begitu kita turuti saja yang paling kecil."
 于是，他们决定做一只{zhī}黄色的大猫，尾巴上再挂十个小灯笼。 | Maka mereka memutuskan membuat kucing kuning besar, dengan sepuluh lampion kecil tergantung di ekornya.
 ! 燕子 | yànzi | burung walet
 ! 大文 | Dàwén | Da Wen (nama orang)
@@ -6787,7 +6787,7 @@
 ! 沙发 | shāfā | sofa
 
 每个人都准备了礼物。 | Setiap orang menyiapkan hadiah.
-爷爷用木头做了一把小椅子，既结实又美观，椅子背上还{hái}刻着一只{zhī}小猫。 | Kakek membuat sebuah kursi kecil dari kayu, kokoh sekaligus enak dipandang, dan di sandarannya terukir seekor kucing kecil.
+爷爷用木头做了一把小椅子，既结实又美观，椅子背{bèi}上还{hái}刻着一只{zhī}小猫。 | Kakek membuat sebuah kursi kecil dari kayu, kokoh sekaligus enak dipandang, dan di sandarannya terukir seekor kucing kecil.
 奶奶送了一套画画的工具，各种笔都很齐全。 | Nenek memberi satu set alat menggambar, berbagai pensil dan kuasnya lengkap.
 迪拉和安妮的几个学生做了一张精美的卡片，上面用中文和印尼文写着“生日快乐”。 | Dila dan beberapa mahasiswa Ani membuat kartu yang indah, bertuliskan "Selamat ulang tahun" dalam bahasa Mandarin dan Indonesia.
 最特别的是太奶奶寄来的一件小棉袄。 | Yang paling istimewa adalah sebuah jaket kapas kecil kiriman Buyut.
@@ -6887,7 +6887,7 @@
 ! 印 | yìn | mencetak
 
 哈山在雅加达也参加了准备工作，他每天晚上都跟北京远程开会，帮忙安排印尼那边的活动。 | Hasan di Jakarta juga ikut bersiap; setiap malam dia rapat jarak jauh dengan Beijing dan membantu mengatur acara di Indonesia.
-小周负责直播，她做事一贯很认真，提前一个星期就开始练习，把每一种{zhǒng}咖啡的特点都背得很熟。 | Xiao Zhou bertanggung jawab atas siaran langsung; dia memang selalu serius bekerja, berlatih seminggu sebelumnya, dan menghafal ciri setiap jenis kopi di luar kepala.
+小周负责直播，她做事一贯很认真，提前一个星期就开始练习，把每一种{zhǒng}咖啡的特点都背{bèi}得很熟。 | Xiao Zhou bertanggung jawab atas siaran langsung; dia memang selalu serius bekerja, berlatih seminggu sebelumnya, dan menghafal ciri setiap jenis kopi di luar kepala.
 高会计把订单的流程重新整理了一遍，在仓库里贴了一系列的说明：哪一种{zhǒng}豆子放在哪个特定的架子上，什么时候打包，谁来检查。 | Akuntan Gao menata ulang alur pesanan dan menempelkan serangkaian petunjuk di gudang: biji jenis apa ditaruh di rak tertentu yang mana, kapan dikemas, dan siapa yang memeriksa.
 山山周末也来帮忙，她的任务是在每个包裹上贴一张小猫的贴纸，可是她贴得歪歪的，有的猫头朝下。 | Shanshan juga datang membantu di akhir pekan; tugasnya menempelkan stiker kucing kecil di setiap paket, tetapi tempelannya miring-miring, ada kucing yang kepalanya menghadap ke bawah.
 乔乔看了却说：“没关系，这样的包裹更有人情味。” | Namun Qiaoqiao melihatnya dan berkata, "Tidak apa-apa, paket seperti ini malah terasa lebih manusiawi."

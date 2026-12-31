@@ -180,7 +180,7 @@
 有一个箱子太旧了，刚拿起来就破了，书掉了一地。 | Ada satu kardus yang sudah terlalu tua; baru diangkat sudah jebol dan buku-buku berjatuhan ke lantai.
 还好，后来都很顺利。 | Untunglah, setelah itu semuanya lancar.
 下午，我们同时开始，安妮擦窗，我打扫厨房，用了十几桶水，整个房子一下子就亮了。 | Sore harinya kami mulai bersamaan: Ani mengelap jendela, aku membersihkan dapur; belasan ember air habis, dan seluruh rumah langsung terlihat terang.
-房东叔叔敲门进来查看，还给我带来了一台旧电视，是他女儿毕业以前用的。 | Pak pemilik rumah mengetuk pintu dan masuk memeriksa, sekaligus membawakanku sebuah televisi lama yang dipakai putrinya sebelum lulus.
+房东叔叔敲门进来查看，还{hái}给我带来了一台旧电视，是他女儿毕业以前用的。 | Pak pemilik rumah mengetuk pintu dan masuk memeriksa, sekaligus membawakanku sebuah televisi lama yang dipakai putrinya sebelum lulus.
 现在已经十一点了，毛巾还没干{gān}，床上都是衣服，我坐在箱子上写日记。 | Sekarang sudah pukul sebelas, handuk belum kering, tempat tidur penuh baju, dan aku duduk di atas kardus menulis buku harian.
 可是我心里有一种{zhǒng}很久没有的安全感。 | Tetapi ada rasa aman di hatiku yang sudah lama tidak kurasakan.
 ? 4 | Apa yang terjadi dengan salah satu kardus? | *Jebol waktu diangkat | Hilang di jalan | Tertukar dengan milik orang | Terkena air hujan
@@ -299,7 +299,7 @@
 他记得每位老客人的习惯：谁不要糖，谁喜欢多加一个鸡蛋。 | Dia ingat kebiasaan setiap pelanggan lama: siapa yang tidak mau gula, siapa yang suka tambah satu telur.
 有一天，安妮忘了带手机，没_办法支付，非常不好意思。 | Suatu hari Ani lupa membawa ponsel dan tidak bisa membayar, dia malu sekali.
 张师傅把袋子放在她手里，说：“别客气，先吃，明天再说。” | Pak Zhang meletakkan kantong itu di tangannya dan berkata, "Tidak usah sungkan, makan dulu, besok saja."
-第二天，安妮不但还了钱，还给他带了一盒自己做的小蛋糕。 | Keesokan harinya Ani tidak hanya membayar utangnya, tetapi juga membawakannya sekotak kue kecil buatan sendiri.
+第二天，安妮不但还{huán}了钱，还{hái}给他带了一盒自己做的小蛋糕。 | Keesokan harinya Ani tidak hanya membayar utangnya, tetapi juga membawakannya sekotak kue kecil buatan sendiri.
 从那以后，他们每天都互相问好，一天的心情也跟着好起来了。 | Sejak itu mereka setiap hari saling menyapa, dan suasana hati sepanjang hari pun ikut membaik.
 在大城市里，人和人之间的距离往往只{zhǐ}是一个热馒头。 | Di kota besar, jarak antarmanusia sering kali hanya sejauh satu bakpao hangat.
 ? 5 | Mengapa Ani merasa malu? | *Dia tidak bisa membayar | Dia kepanasan | Bakpaonya terlalu pedas | Dia salah menyebut harga
@@ -456,7 +456,7 @@
 == 新任务 | Tugas baru | Bulan Agustus. Manajer memanggil Ani dan menyodorkan sebuah gelas termos.
 经理：安妮，有件事想跟你谈谈。 | Ani, ada hal yang ingin kubicarakan denganmu.
 公司想让这种{zhǒng}保温杯进入印度尼西亚市场，你有什么看法？ | Perusahaan ingin memasukkan gelas termos ini ke pasar Indonesia. Bagaimana pendapatmu?
-安妮：我们那儿一年四季都很热，喝热水的人不多。 | Di tempat kami sepanjang tahun panas, yang minum air panas tidak banyak.
+安妮：我们那儿一年_四季都很热，喝热水的人不多。 | Di tempat kami sepanjang tahun panas, yang minum air panas tidak banyak.
 经理：所以要先做一次调查，这是以后做生意的基础。 | Karena itu harus ada survei dulu, itulah dasar untuk berbisnis nanti.
 在这方面，你比别人都合适。 | Dalam hal ini, kamu lebih cocok daripada siapa pun.
 安妮：这个任务要什么时候完成？ | Kapan tugas ini harus selesai?
@@ -864,7 +864,7 @@
 “我一直记得{jì de}他当时的样子。 | “Aku selalu ingat rupanya waktu itu.
 以后我想当{dāng}大夫，因为一到冬天，他的胳膊就痛。” | Kelak aku ingin jadi dokter, karena setiap musim dingin lengannya sakit.”
 “爸爸总说自己不勇敢，可是在我心里，他是最勇敢的人。” | “Ayah selalu bilang dirinya tidak berani, tetapi di hatiku dialah orang yang paling berani.”
-安妮把作文还给张师傅，问他看过{guo}没有。 | Ani mengembalikan karangan itu kepada Pak Zhang dan bertanya apakah dia sudah membacanya.
+安妮把作文还{huán}给张师傅，问他看过{guo}没有。 | Ani mengembalikan karangan itu kepada Pak Zhang dan bertanya apakah dia sudah membacanya.
 张师傅说：“看过{guo}。看了一遍又一遍，那天的馒头都忘了卖！” | Pak Zhang menjawab, "Sudah. Kubaca berulang-ulang, sampai bakpao hari itu lupa kujual!"
 ? 8 | Mengapa Pak Zhang bekerja tanpa suara? | *Agar putrinya bisa tidur lebih lama | Agar tetangganya tidak marah | Karena dia sedang sakit | Karena lampunya rusak
 ? 10 | Mengapa putrinya ingin menjadi dokter? | *Lengan ayahnya sering sakit. | Gurunya menyarankan begitu. | Dia ingin tinggal di kota lain. | Ibunya juga seorang dokter.
@@ -1106,7 +1106,7 @@
 大文笑着{zhe}说：“不，我回家。 | Da Wen tersenyum, “Tidak, Paman pulang.
 本来想坐飞机，可是北京风太大，飞机不飞了。” | Tadinya mau naik pesawat, tetapi angin di Beijing terlalu kencang, pesawatnya tidak terbang.”
 下一站，老人和孙女下了车，大文坐下来，忽然发现座位上有一张{zhāng}画。 | Di stasiun berikutnya kakek dan cucunya turun. Da Wen duduk, dan tiba-tiba melihat ada sebuah gambar di kursi.
-画上有一个背着{zhe}大包的人，头上是一个很大的太阳。 | Di gambar itu ada orang menggendong tas besar, dan di atas kepalanya ada matahari yang besar sekali.
+画上有一个背{bēi}着{zhe}大包的人，头上是一个很大的太阳。 | Di gambar itu ada orang menggendong tas besar, dan di atas kepalanya ada matahari yang besar sekali.
 旁边写着：“叔叔，说不定到了北京，风就停了。” | Di sampingnya tertulis, "Om, siapa tahu sesampainya di Beijing anginnya sudah berhenti."
 这时，广播里说：“由于风大，火车将要降低速度，稍晚到站，给您带来不便，非常抱歉。” | Saat itu terdengar pengumuman, “Karena angin kencang, kereta akan menurunkan kecepatan dan tiba sedikit terlambat. Kami mohon maaf atas ketidaknyamanan ini.”
 很多人都很失望，大文看着{zhe}那张{zhāng}画，却笑了。 | Banyak orang kecewa, tetapi Da Wen memandangi gambar itu dan tersenyum.
@@ -1385,7 +1385,7 @@
 你现在在哪儿呢？” | Di mana kamu sekarang?”
 她想，那个_人也许在国外工作，也许早就忘了这件事。 | Dia berpikir, orang itu mungkin bekerja di luar negeri, mungkin sudah lama melupakannya.
 两个星期以后，她去还别的书，看见那本小说仍在老地方，又打开了它。 | Dua minggu kemudian dia mengembalikan buku lain, melihat novel itu masih di tempat yang sama, dan membukanya lagi.
-里面竟然多了一行字：“我就在楼上，教中国历史。” | Ternyata ada satu baris tulisan baru di dalamnya, “Aku ada di lantai atas, mengajar sejarah Tiongkok.”
+里面竟然多了一行{háng}字：“我就在楼上，教中国历史。” | Ternyata ada satu baris tulisan baru di dalamnya, “Aku ada di lantai atas, mengajar sejarah Tiongkok.”
 图书馆快关门了，安妮笑着写道：“老师，很高兴认识您！晚安！” | Perpustakaan hampir tutup. Sambil tersenyum Ani menulis, "Senang berkenalan dengan Anda, Pak/Bu Guru! Selamat malam!"
 从此，这本旧小说里有了两个故事。 | Sejak itu, di dalam novel tua itu ada dua cerita.
 ? 2 | Apa yang diminta di kertas itu? | *Pendapat pembaca | Nama pemilik buku | Uang denda | Alamat perpustakaan

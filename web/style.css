@@ -14,7 +14,7 @@
   color-scheme: light;
   --red: #c8102e; --red-2: #a00d25; --accent: #c8102e; --on-red: #fff;
   --bg: #ffffff; --surface: #f6f3f1; --surface-2: #ece7e3; --ink: #1d1715; --mute: #675e59; --line: #e2dcd8;
-  --gold: #b97800; --gold-ink: #8a5a00; --gold-bg: #fff1cc; --lit: #ffe08f; --ok: #11743f; --ok-bg: #e3f5ea; --bad: #c8102e; --bad-bg: #fde6e9;
+  --gold: #b97800; --gold-ink: #8a5a00; --gold-bg: #fff1cc; --lit: #ffe5a0; --ok: #11743f; --ok-bg: #e3f5ea; --bad: #c8102e; --bad-bg: #fde6e9;
   --t1: #b5179e; --t2: #9f5300; --t3: #107536; --t4: #1a56c4; --t5: #6e6560;
   --grid: rgba(200, 16, 46, .28);
   --hz: "Kartu Hanzi", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", "WenQuanYi Zen Hei", sans-serif;
@@ -22,9 +22,9 @@
   --bottom: max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px));
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme=light]) { color-scheme: dark; --red: #b80f2a; --red-2: #8e0b20; --accent: #ff5c72; --bg: #15110f; --surface: #211b18; --surface-2: #2d2522; --ink: #f4ede8; --mute: #b5aaa3; --line: #3b322e; --gold: #f2b53c; --gold-ink: #f2b53c; --gold-bg: #3a2c0c; --lit: #5b430d; --ok: #5bd08b; --ok-bg: #12301f; --bad: #ff7b8a; --bad-bg: #3a1419; --t1: #e879d9; --t2: #ffa94d; --t3: #5fd385; --t4: #78a9ff; --t5: #a69c96; --grid: rgba(255, 120, 135, .22); }
+  :root:not([data-theme=light]) { color-scheme: dark; --red: #b80f2a; --red-2: #8e0b20; --accent: #ff5c72; --bg: #15110f; --surface: #211b18; --surface-2: #2d2522; --ink: #f4ede8; --mute: #b5aaa3; --line: #3b322e; --gold: #f2b53c; --gold-ink: #f2b53c; --gold-bg: #3a2c0c; --lit: #46340a; --ok: #5bd08b; --ok-bg: #12301f; --bad: #ff7b8a; --bad-bg: #3a1419; --t1: #e879d9; --t2: #ffa94d; --t3: #5fd385; --t4: #78a9ff; --t5: #a69c96; --grid: rgba(255, 120, 135, .22); }
 }
-:root[data-theme=dark] { color-scheme: dark; --red: #b80f2a; --red-2: #8e0b20; --accent: #ff5c72; --bg: #15110f; --surface: #211b18; --surface-2: #2d2522; --ink: #f4ede8; --mute: #b5aaa3; --line: #3b322e; --gold: #f2b53c; --gold-ink: #f2b53c; --gold-bg: #3a2c0c; --lit: #5b430d; --ok: #5bd08b; --ok-bg: #12301f; --bad: #ff7b8a; --bad-bg: #3a1419; --t1: #e879d9; --t2: #ffa94d; --t3: #5fd385; --t4: #78a9ff; --t5: #a69c96; --grid: rgba(255, 120, 135, .22); }
+:root[data-theme=dark] { color-scheme: dark; --red: #b80f2a; --red-2: #8e0b20; --accent: #ff5c72; --bg: #15110f; --surface: #211b18; --surface-2: #2d2522; --ink: #f4ede8; --mute: #b5aaa3; --line: #3b322e; --gold: #f2b53c; --gold-ink: #f2b53c; --gold-bg: #3a2c0c; --lit: #46340a; --ok: #5bd08b; --ok-bg: #12301f; --bad: #ff7b8a; --bad-bg: #3a1419; --t1: #e879d9; --t2: #ffa94d; --t3: #5fd385; --t4: #78a9ff; --t5: #a69c96; --grid: rgba(255, 120, 135, .22); }
 
 * { box-sizing: border-box; min-width: 0; }
 [hidden] { display: none !important; } /* also what has a display of its own, such as a button */
@@ -582,7 +582,7 @@ body.study .opts:not(.few) > .opt:disabled:not(.right):not(.wrong) { opacity: .6
 .sounding .wave.b { animation-delay: .18s; }
 @keyframes wave { 0%, 100% { opacity: 1; } 35% { opacity: .15; } }
 .rtext .w, .sent ruby, .u { border-radius: 7px; transition: background-color .16s, box-shadow .16s; }
-.w.lit, ruby.lit, .u.lit { background: var(--lit); box-shadow: 0 0 0 2px var(--lit); transition-duration: .06s; }
+.w.lit, ruby.lit, .u.lit { background: var(--lit); box-shadow: 0 0 0 2px var(--lit), 0 3px 0 2px var(--gold); transition-duration: .06s; }
 /* Pinyin above hanzi: one unbreakable box. Chromium spreads ruby text that is narrower than its
    hanzi and then pulls apart a capital toned vowel (Ā → "A ¯"), which a box prevents. */
 rt > span { display: inline-block; }

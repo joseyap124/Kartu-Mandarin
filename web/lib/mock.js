@@ -6,6 +6,7 @@
 import { isWord, sentencesOf, textsOf, tilesFor, hanziOnly, orderOk } from './sentence.js';
 import { levelWords } from './exam.js';
 import { alike } from './answer.js';
+import { recOf } from './spoken.js';
 
 // Questions per section [listening, reading, writing] and minutes, by level. The counts follow
 // what HSK preparation sites report for HSK 3.0 (40/60/70/70/72/82 questions). The minutes are
@@ -95,7 +96,7 @@ export function buildMock({ words, readings, lv, rand = Math.random }) {
   const qs = [];
   const passageQs = (p, sec) => p.q.map((q) => {
     const idx = mix(q.o.map((_, k) => k));
-    return { sec, type: sec === 'L' ? 'lpq' : 'rpq', pid: p.id, title: p.t, text: p.ps.map((para, k) => (p.says ? `${p.says[k]}：` : '') + para.map((s) => s[0]).join('')).join('\n'), ps: p.ps, ...(p.says ? { says: p.says, voices: p.says.map((hz) => p.by[hz][1]) } : {}), q: q.q, opts: idx.map((k) => q.o[k]), answer: idx.indexOf(q.a) };
+    return { sec, type: sec === 'L' ? 'lpq' : 'rpq', pid: p.id, title: p.t, text: p.ps.map((para, k) => (p.says ? `${p.says[k]}：` : '') + para.map((s) => s[0]).join('')).join('\n'), ps: p.ps, ...(p.says ? { says: p.says, by: p.says.map((hz) => ({ voice: p.by[hz][1], rec: recOf(p.id.replace(/\/.*/, ''), hz) })) } : {}), q: q.q, opts: idx.map((k) => q.o[k]), answer: idx.indexOf(q.a) };
   });
 
   // ---- Mendengar ----

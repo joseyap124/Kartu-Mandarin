@@ -2,6 +2,7 @@
 // every sentence is [中文, [[word, pinyin], ...], terjemahan]. Pure, tested in test/sentence.test.js.
 
 import { pinyinMatches } from './pinyin.js';
+import { recOf } from './spoken.js';
 
 const HAN = /\p{Script=Han}/u;
 /** A token that is a word, not punctuation. */
@@ -15,14 +16,15 @@ export function sentencesOf(readings, lv, id = '') {
   const max = id ? 24 : lv <= 2 ? 12 : 16;
   for (const p of readings) {
     if (id ? p.id !== id : p.lv !== lv) continue;
-    p.ps.forEach((para) => para.forEach(([zh, words, tr], k) => {
+    const by = (p.tx || []).flatMap((x) => Array.from({ length: x.p }, (_, k) => x.by?.[k]));
+    p.ps.forEach((para, i) => para.forEach(([zh, words, tr], k) => {
       const n = words.filter(isWord).length;
       // A sentence cut from the middle of a longer quotation has an unpaired quote mark: skip it.
       const paired = (zh.match(/“/g) || []).length === (zh.match(/”/g) || []).length;
       words.forEach(([w, py], j) => { if (j && /^[A-ZĀÁǍÀĒÉĚÈŌÓǑÒ]/u.test(py) && !words[j - 1][0].endsWith('“') && !/[节的]$/u.test(w)) NAMES.add(w); });
       if (n < 3 || n > max || !paired || seen.has(zh)) return;
       seen.add(zh);
-      out.push({ id: `${p.id}:${out.length}:${k}`, zh, words, tr });
+      out.push({ id: `${p.id}:${out.length}:${k}`, zh, words, tr, ...(by[i] ? { voice: p.by[by[i]][1], rec: recOf(p.id, by[i]) } : {}) });
     }));
   }
   return out;
