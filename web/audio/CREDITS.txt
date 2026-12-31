@@ -5,7 +5,9 @@ Sumber: proyek audio-cmn (https://github.com/hugolpz/audio-cmn), dikelola Hugo L
 - w/ (kata): suara Yue Tan, dari proyek Shtooka (http://packs.shtooka.net/cmn-caen-tan/).
 - s/ (suku kata): suara Chen Wang.
 Perubahan: hening di awal dan akhir dipotong, volume disamakan, dikodekan ulang ke MP3 24 kHz.
-1275 kata di w/ yang tidak ada rekamannya disusun dari potongan rekaman kata lain Yue Tan. Daftar kata
-dan potongannya: "made" di https://github.com/joseyap124/Kartu-Mandarin/blob/main/scripts/audio-pieces.json.
+1280 kata di w/ yang tidak ada rekamannya disusun dari potongan rekaman kata lain Yue Tan. Daftar kata
+dan potongannya: "made" di https://github.com/joseyap124/Kartu-Mandarin/blob/main/scripts/audio-pieces.json
+dan audio-heard.json. 113 kata lain ("spoken" di audio-heard.json) diucapkan suara buatan
+Qwen3-TTS (Apache-2.0), karena rekamannya terdengar seperti kata lain.
 Suku kata bernada netral yang tidak ada rekamannya dibuat dari rekaman nada 1 suku kata yang sama
 (nada diturunkan, dipendekkan, dan dipelankan).

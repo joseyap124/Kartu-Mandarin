@@ -11,7 +11,12 @@
 // - whole word, checked: the sound was compared with the card's pinyin by scripts/audio-pieces.py
 //   ("whole" in scripts/audio-pieces.json; "skip" lists recordings that say something else);
 // - made: put together from syllables cut out of other words of the same speaker ("made", same file);
-// - syllable recordings for every syllable the other words and the sentences of the readings need. A neutral-tone
+// - heard as another word: a speech recogniser listened to every file of web/audio/w (scripts/voice.py kata). Where it
+//   heard something else (任何 "shenghe"), scripts/audio-heard.json says what is used: other pieces of the same speaker
+//   ("made"), or where those were not right either a voice made with Qwen3-TTS ("spoken": such a file is kept as it is;
+//   UCAP=<folder with <word>.wav> makes it anew);
+// - syllable recordings for every syllable the other words, the sentences of the readings and the words of the
+//   dictionary (web/kamus.txt) need. A neutral-tone
 //   syllable without its own recording is made from the 1st-tone recording of the same syllable,
 //   lower, shorter and softer (audio-cmn removed most of its neutral-tone files as copies of tone 1).
 // Every file is trimmed of silence and brought to the same loudness by one gain for the whole file:
@@ -26,6 +31,10 @@ const [src, cedictPath] = process.argv.slice(2);
 if (!src || !cedictPath) { console.error('Pemakaian: node scripts/audio.js <audio-cmn> <cedict.json>'); process.exit(1); }
 const OUT = new URL('../web/audio/', import.meta.url).pathname;
 const PIECES = JSON.parse(readFileSync(new URL('./audio-pieces.json', import.meta.url), 'utf8'));
+const HEARD = JSON.parse(readFileSync(new URL('./audio-heard.json', import.meta.url), 'utf8'));
+const heard = new Set([...Object.keys(HEARD.made).map((k) => k.split(' ')[0]), ...Object.keys(HEARD.spoken)]);
+const spokenFrom = (h) => join(process.env.UCAP || '', `${h}.wav`);
+const spoken = new Map(Object.keys(HEARD.spoken).filter((h) => !process.env.UCAP || !existsSync(spokenFrom(h))).map((h) => [h, readFileSync(join(OUT, 'w', `${h}.mp3`))]));
 const HAN = /\p{Script=Han}/u;
 
 /* ---------- which recording for which word ---------- */
@@ -67,17 +76,22 @@ const sylFile = (k) => {
 
 const index = { v: 2, w: {}, s: [] };
 const jobs = []; // [file, (its path) => Promise]
-const count = { sure: 0, checked: 0, made: 0 };
+const count = { sure: 0, checked: 0, made: 0, spoken: 0 };
 const need = new Set(); // syllables
 for (const [h, readings] of words) {
   for (const r of readings) {
+    if (HEARD.spoken[h] === r) {
+      index.w[h] = r;
+      count.spoken++;
+      jobs.push([`w/${h}.mp3`, (out) => (spoken.has(h) ? writeFileSync(out, spoken.get(h)) : whole(spokenFrom(h), out))]);
+    }
     const dict = cedict.get(h);
     const long = [...h].length > 1;
     const sure = long && !PIECES.skip[h] && readings.size === 1 && dict?.size === 1 && [...dict][0] === mask(h, r);
-    const real = (sure || PIECES.whole[h] === r) && existsSync(wordFile(h));
-    const parts = PIECES.made[`${h} ${r}`];
+    const real = !heard.has(h) && (sure || PIECES.whole[h] === r) && existsSync(wordFile(h));
+    const parts = heard.has(h) ? HEARD.made[`${h} ${r}`] : PIECES.made[`${h} ${r}`];
     const cut = PIECES.cut[h]; // where the word is in a recording with a noise beside it
-    if (real || parts) {
+    if (HEARD.spoken[h] !== r && (real || parts)) {
       const name = index.w[h] ? `${h}2` : h; // a word whose cards have two readings: 地方 dìfang and dìfāng
       index.w[name] = r;
       count[!real ? 'made' : sure ? 'sure' : 'checked']++;
@@ -101,6 +115,13 @@ const sentences = JSON.parse(readFileSync(new URL('../web/readings.json', import
 const every = readdirSync(join(src, '64k/syllabs')).map((f) => f.replace(/^cmn-|\.mp3$/g, '').replace(/^([jqxy])v/, '$1u'));
 const full = { w: index.w, s: [...every, ...every.filter((k) => k.endsWith('1')).map((k) => k.replace('1', '5'))] };
 for (const s of sentences) for (const part of sentencePlan(s, full) || []) for (const k of part.syl || []) need.add(k);
+// The words of the dictionary (Cari Kata), which are said by their syllables too. What nobody recorded is left to the device voice.
+const recorded = new Set(full.s);
+for (const line of readFileSync(new URL('../web/kamus.txt', import.meta.url), 'utf8').split('\n')) {
+  const [h, , p] = line.split('\t');
+  const keys = p ? sylKeys(p) : [];
+  if (keys.length === [...h].length) sandhi3(keys).forEach((k) => { if (recorded.has(k)) need.add(k); });
+}
 const syl = { own: 0, neutral: 0, missing: [] };
 for (const k of need) {
   const own = existsSync(sylFile(k));
@@ -225,7 +246,9 @@ Sumber: proyek audio-cmn (https://github.com/hugolpz/audio-cmn), dikelola Hugo L
 - s/ (suku kata): suara Chen Wang.
 Perubahan: hening di awal dan akhir dipotong, volume disamakan, dikodekan ulang ke MP3 24 kHz.
 ${count.made} kata di w/ yang tidak ada rekamannya disusun dari potongan rekaman kata lain Yue Tan. Daftar kata
-dan potongannya: "made" di https://github.com/joseyap124/Kartu-Mandarin/blob/main/scripts/audio-pieces.json.
+dan potongannya: "made" di https://github.com/joseyap124/Kartu-Mandarin/blob/main/scripts/audio-pieces.json
+dan audio-heard.json. ${count.spoken} kata lain ("spoken" di audio-heard.json) diucapkan suara buatan
+Qwen3-TTS (Apache-2.0), karena rekamannya terdengar seperti kata lain.
 Suku kata bernada netral yang tidak ada rekamannya dibuat dari rekaman nada 1 suku kata yang sama
 (nada diturunkan, dipendekkan, dan dipelankan).
 `);
@@ -236,7 +259,7 @@ for (const [h, readings] of words) for (const r of readings) {
   const plan = audioPlan(h, r, index);
   if (plan?.word) by.word++; else if (plan?.syl) { by.syl++; if (plan.syl.length > 1) joined.push(h); } else none.push(`${h} ${r}`);
 }
-console.log(`Kata: ${count.sure} rekaman utuh, ${count.checked} rekaman utuh yang bacaannya diperiksa, ${count.made} disusun dari potongan`);
+console.log(`Kata: ${count.sure} rekaman utuh, ${count.checked} rekaman utuh yang bacaannya diperiksa, ${count.made} disusun dari potongan, ${count.spoken} suara buatan`);
 console.log('Suku kata:', syl.own, 'rekaman asli,', syl.neutral, 'nada netral buatan, tidak ada:', syl.missing.join(' ') || '-');
 console.log(`Cakupan kalimat bacaan: ${((100 * sentences.filter((s) => sentencePlan(s, index)).length) / sentences.length).toFixed(1)}% dari ${sentences.length}`);
 console.log(`Cakupan kartu: ${by.word} kata, ${by.syl} suku kata (${joined.length} di antaranya kata yang masih dirangkai), ${none.length} memakai suara perangkat`);

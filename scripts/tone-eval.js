@@ -4,7 +4,7 @@
 // Expected tones are the spoken ones: 3rd-tone sandhi (你好 ni2 hao3) and the changes of 不 and 一.
 // Neutral tones are not scored (the app does not judge them either), nor are the syllable
 // recordings of neutral tones, some of which were made from 1st-tone recordings, nor words put together
-// from pieces (scripts/audio-pieces.py): their pieces were chosen by how their tones sound.
+// from pieces (scripts/audio-pieces.py): their pieces were chosen by how their tones sound; nor the voices made with a model.
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { availableParallelism } from 'node:os';
@@ -27,10 +27,11 @@ function samples(file) {
 }
 
 const { made } = JSON.parse(readFileSync(join(root, 'scripts', 'audio-pieces.json'), 'utf8'));
+const heard = JSON.parse(readFileSync(join(root, 'scripts', 'audio-heard.json'), 'utf8')); // words whose own recording is not used
 const items = [];
 for (const [name, py] of Object.entries(index.w)) {
   const h = name.replace(/2$/, '');
-  if (!made[`${h} ${py}`]) items.push({ file: join(root, 'web', 'audio', 'w', `${name}.mp3`), h, want: spokenTones(h, py.split(' ')), kind: 'w' });
+  if (!made[`${h} ${py}`] && !heard.made[`${h} ${py}`] && heard.spoken[h] !== py) items.push({ file: join(root, 'web', 'audio', 'w', `${name}.mp3`), h, want: spokenTones(h, py.split(' ')), kind: 'w' });
 }
 for (const k of index.s || []) if (!k.endsWith('5')) items.push({ file: join(root, 'web', 'audio', 's', `${k}.mp3`), h: k, want: [Number(k.slice(-1))], kind: 's' });
 const todo = items.filter((x) => existsSync(x.file)).slice(0, limit);

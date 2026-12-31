@@ -379,6 +379,13 @@ Semua gambar milik sendiri: jangan meniru gambar, warna khas, jendela, musik, at
   Keempatnya, termasuk rekaman yang salah ucap (`skip`), ditentukan `scripts/audio-pieces.py` dan disimpan di
   `scripts/audio-pieces.json`. Jangan mengubah berkas JSON itu dengan tangan; rekaman yang ternyata salah ucap ditambahkan
   ke `SKIP` di skripnya, lalu skrip dijalankan ulang.
+- `scripts/audio-heard.json` didahulukan dari semuanya: kata yang rekamannya terdengar seperti kata lain (任何 "shenhe"). `made`
+  berisi potongan lain dari penutur yang sama, `spoken` kata dengan suara buatan Qwen3-TTS (berkasnya dipertahankan
+  `scripts/audio.js`; `UCAP=<folder berisi <kata>.wav>` membuatnya baru). Mencarinya: `python3 scripts/voice.py kata <telinga>`
+  (±5 menit). Satu pengenal saja sering salah (35 dari 81 tuduhannya keliru): ganti rekaman hanya bila pengenal kedua, misalnya
+  Whisper, juga mendengar kata lain. Suku kata tunggal tidak bisa dinilai dengan cara ini.
+- Kata di Cari Kata dirangkai dari suku kata, jadi `scripts/audio.js` menyalin suku kata semua kata `web/kamus.txt`. Jalankan lagi
+  dengan `--lanjut` bila kamusnya bertambah.
 - `sentencePlan(words, index)` menyusun kalimat dari `[[hanzi, pinyin], ...]` bacaan: jeda di tanda baca, sandhi
   3-3 juga antarkata (kata yang berubah dibaca per suku kata karena berkas kata utuh tidak bisa diubah), dan
   `null` bila satu kata saja tidak punya rekaman. Tidak boleh mencampur rekaman dan TTS dalam satu kalimat.
@@ -415,8 +422,9 @@ Semua gambar milik sendiri: jangan meniru gambar, warna khas, jendela, musik, at
   tersambung plugin menolak dengan kode `UNAVAILABLE`: `askPhone()` dan `speak()` menunggu, bukan menganggap suaranya tidak ada.
 - Pembicara dialog (`kind` di `speak()`, `saySentence()`, dan `data-kind` tombol kalimat): `actorVoice()` memberi pria suara pria bila perangkat punya satu dan pengguna
   belum memilih suara; selain itu semua memakai suara yang sama, lebih tinggi atau lebih rendah (`HIGH`). Seluruh suara bergeser, jadi nadanya tetap benar. Ini cadangan bila dialog belum punya rekaman.
-- AI tidak dipakai untuk suara kata: MeloTTS, Kokoro v1.0, dan Qwen3-TTS (Desember 2026) mengucapkan nada kata terlalu lemah
-  untuk pelajar (nada terukur benar di 32%, 39%, dan 59% kata uji, rekaman asli 90%).
+- Untuk kata tunggal rekaman penutur asli selalu didahulukan (keputusan pemilik): nada suara buatan lebih lemah (MeloTTS, Kokoro v1.0,
+  dan Qwen3-TTS terukur benar di 32%, 39%, dan 59–79% kata uji, rekaman asli 90%). Suara buatan hanya untuk kata tanpa rekaman yang
+  benar, dan hanya bila dua pengenal mendengar kata yang benar dan nadanya dinilai setara rekaman asli.
 
 ### Suara dialog
 

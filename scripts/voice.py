@@ -10,6 +10,7 @@ sounds the same in all chapters, those written later included. It all runs on th
   python3 scripts/voice.py rekam <model> <folder>     records them, longest wait first (model: …-1.7B-Base); goes on where it stopped
   python3 scripts/voice.py periksa <ear> <folder>     what a recogniser hears in them (ear: SenseVoiceSmall); delete what is wrong and record it again
   python3 scripts/voice.py kemas <ear> <folder>       packs them; sentences that have not changed are taken over from the files there are
+  python3 scripts/voice.py kata <ear>                 the word recordings (web/audio/w) that sound like another word, the worst first
 
 LAGI='<sentence>|<sentence>' before any of them: those sentences count as not recorded yet, to replace one that is not good.
 
@@ -364,6 +365,55 @@ def check(ear, folder):
     print(f'{bad} of {len(todo)} sound different')
 
 
+def words(ear):
+    """
+    The recordings of single words in which some other syllable is clearly heard (任何 as "shen he"). One recogniser is not
+    enough to call a recording wrong: listen to it, or ask a second one, before it goes into scripts/audio-heard.json.
+    """
+    import numpy as np
+    import torchaudio
+    from pypinyin import Style, pinyin
+    torch = ear.torch
+    want = {h: [k[:-1].replace('u:', 'v') for k in keys.split()] for h, keys in json.load(open(os.path.join(WEB, 'audio', 'index.json')))['w'].items()}
+    said = {}  # syllable → the tokens that are read so
+    for i in range(ear.m.vocab_size):
+        c = ear.tok.decode([i]).strip()
+        for y in pinyin(c, style=Style.NORMAL, heteronym=True)[0] if len(c) == 1 and '\u4e00' <= c <= '\u9fff' else []:
+            said.setdefault(y.replace('ü', 'v'), set()).add(i)
+    names = sorted(said)
+    sums = torch.zeros(ear.m.vocab_size, len(names))
+    for j, y in enumerate(names):
+        sums[list(said[y]), j] = 1
+
+    def load(h):
+        file = os.path.join(WEB, 'audio', 'w', h + '.mp3')
+        raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', file, '-af', 'adelay=250,apad=pad_dur=0.3', '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+        return np.frombuffer(raw, np.float32).copy()
+    todo = [h for h, keys in want.items() if all(y in said for y in keys)]
+    with ThreadPoolExecutor(4) as pool:
+        clips = dict(zip(todo, pool.map(load, todo)))
+    todo.sort(key=lambda h: len(clips[h]))
+    out = []
+    for a in range(0, len(todo), 64):
+        for h, p in zip(todo[a:a + 64], ear.hear([clips[h] for h in todo[a:a + 64]])):
+            q = torch.log(p.exp() @ sums + 1e-9)
+            ids = [names.index(y) for y in want[h]]
+            if len(q) <= len(ids):
+                continue
+            path = torchaudio.functional.forced_align(torch.cat([p[:, ear.m.blank_id:ear.m.blank_id + 1], q], 1)[None], torch.tensor([[i + 1 for i in ids]]), blank=0)[0][0].tolist()
+            spans = [f for f, c in enumerate(path) if c and (f == 0 or path[f - 1] != c)]
+            gap = 0
+            for i, f in zip(ids, spans):
+                end = f + 1
+                while end < len(path) and path[end] == i + 1:
+                    end += 1
+                best = q[f:end].max(0).values
+                gap = min(gap, float(best[i] - best.max()))
+            if gap < -0.05:
+                out.append((gap, h, ' '.join(want[h]), ear.text(p)))
+    print(*(f'{gap:6.2f} {h} {py}: {heard}' for gap, h, py, heard in sorted(out)), f'{len(out)} of {len(want)} words', sep='\n')
+
+
 # ---------- packing ----------
 
 def mp3(x):
@@ -447,5 +497,7 @@ if __name__ == '__main__':
         check(*rest)
     elif what == 'kemas':
         pack(*rest)
+    elif what == 'kata':
+        words(Ear(*rest))
     else:
         print(__doc__)

@@ -39,22 +39,28 @@ test('two readings of the same hanzi each have their own file; a card with two r
 });
 
 test('no guessing: erhua with fewer syllables than hanzi, unknown syllables, or no pinyin give null', () => {
-  assert.equal(audioPlan('哪儿', 'nǎr', index), null);
+  assert.equal(audioPlan('鸟儿', 'niǎor', index), null);
+  assert.deepEqual(audioPlan('哪儿', 'nǎr', index), { word: '哪儿' });
   assert.equal(audioPlan('你好', '', index), null);
   assert.equal(audioPlan('你好', 'nǐ', index), null);
 });
 
 test('words come as scripts/audio-pieces.json says: checked recordings and words put together from pieces, none of the wrong ones', () => {
   const { skip, whole, made } = JSON.parse(readFileSync(new URL('../scripts/audio-pieces.json', import.meta.url)));
+  const heard = JSON.parse(readFileSync(new URL('../scripts/audio-heard.json', import.meta.url)));
   const said = (h, r) => [h, `${h}2`].some((n) => index.w[n] === r);
   for (const [h, r] of Object.entries(whole)) assert.ok(said(h, r), `${h} ${r}`);
-  for (const [k, parts] of Object.entries(made)) {
+  for (const [k, parts] of [...Object.entries(made), ...Object.entries(heard.made)]) {
     const [h, ...r] = k.split(' ');
     assert.ok(said(h, r.join(' ')), k);
     // Each part: [word it is cut from, from, to, gain, overlap with the part before, voice goes on?]
     for (const [i, [, from, to, gain, overlap]] of parts.entries()) assert.ok(from >= 0 && to - from > overlap && gain > 0 && (i ? overlap >= 0 : overlap === 0), k);
   }
   for (const h of Object.keys(skip)) assert.ok(!whole[h] && (!index.w[h] || made[`${h} ${index.w[h]}`]), `${h}: its recording says something else`);
+  // 任何 was heard as "shénhé" in its own recording: such a word is in one list only, and never cut from its own recording.
+  for (const [h, r] of Object.entries(heard.spoken)) assert.ok(said(h, r) && !heard.made[`${h} ${r}`], h);
+  for (const [k, parts] of Object.entries(heard.made)) assert.ok(parts.every(([from]) => from !== k.split(' ')[0]), k);
+  assert.ok(heard.made['任何 ren4 he2']);
   assert.deepEqual(audioPlan('你好', 'nǐ hǎo', index), { word: '你好' });
 });
 

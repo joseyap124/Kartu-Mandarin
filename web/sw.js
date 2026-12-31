@@ -8,7 +8,7 @@ const VERSION = 'dev'; // a digest of all files; written by scripts/build.js
 const HASHES = {}; // { file: SHA-256 in base64 }; empty when served straight from web/
 const CACHE = `kartu-mandarin-app-${VERSION}`;
 // Recordings live in their own cache, kept across app versions (they change only with scripts/audio.js).
-const AUDIO = 'kartu-mandarin-audio-v2';
+const AUDIO = 'kartu-mandarin-audio-v3';
 // Everything else, fetched when first needed: the full dictionary, handwriting templates, stroke data,
 // pictures, set files. Kept across app versions too, so an update does not throw it away.
 const DATA = 'kartu-mandarin-data-v1';

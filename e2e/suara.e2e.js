@@ -141,7 +141,7 @@ test('suara: a recording heard once plays again without the network', async () =
   // (waitForFunction does not await an async predicate, so poll by hand.)
   let cached = false;
   for (let i = 0; i < 50 && !cached; i++) {
-    cached = await page.evaluate(async (u) => Boolean(await (await caches.open('kartu-mandarin-audio-v2')).match(u)), u);
+    cached = await page.evaluate(async (u) => Boolean(await (await caches.open('kartu-mandarin-audio-v3')).match(u)), u);
     if (!cached) await page.waitForTimeout(100);
   }
   assert.ok(cached, 'the recording is in the audio cache');
