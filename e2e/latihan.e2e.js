@@ -1,7 +1,7 @@
 // Browser tests: practice. Writing, sentences, exams, grammar, measure words, sets with pictures.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, card, rightTiles, fakeEar, landed } from './helpers.js';
+import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, card, rightTiles, dictated, fakeEar, landed } from './helpers.js';
 
 /** Waits for the empty writing square of the next hanzi. */
 const freshPad = async (page) => {
@@ -337,13 +337,7 @@ test('latihan: susun kalimat checks the order, dikte checks pinyin, both log ans
 
   await page.goto(`${URL}#dikte/1`);
   await page.waitForSelector('#ans');
-  const pin = await page.evaluate(async () => {
-    const all = await (await fetch('readings.json')).json();
-    const hint = document.querySelector('#hinttext').textContent;
-    for (const p of all) for (const para of p.ps) for (const s of para) if (s[2] === hint) return s[1].filter((t) => /\p{Script=Han}/u.test(t[0])).map((t) => t[1]).join(' ');
-    return null;
-  });
-  await page.fill('#ans', pin);
+  await page.fill('#ans', (await dictated(page)).map((t) => t[1]).join(' '));
   await shot(page, '23-dikte');
   await page.locator('#f button.primary').click();
   assert.match(await page.locator('#fb .feedback').innerText(), /Benar/);

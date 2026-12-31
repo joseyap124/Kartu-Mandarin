@@ -1,7 +1,7 @@
 // Browser tests: Cari Kata, the word page, handwriting, readings and stories.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, countIsN, visit, landed } from './helpers.js';
+import { URL, browser, open, skipWelcome, stubSpeech, shot, noOverflow, deckId, textIs, countIsN, visit, landed, dictated } from './helpers.js';
 
 test('tapping a word in the example sentence shows its meaning without flipping the card', async () => {
   const { page, errors } = await open(360);
@@ -558,12 +558,7 @@ test('dikte dan simulasi: hanzi answers can be written on the same pad as Cari',
   await page.locator('#dmode').click();
   await textIs(page, '#dmode', /Jawab: tulis hanzi/);
   assert.equal(await page.locator('#hw-toggle').getAttribute('aria-expanded'), 'false', 'with a mouse the keyboard comes first');
-  const han = await page.evaluate(async () => {
-    const all = await (await fetch('readings.json')).json();
-    const hint = document.querySelector('#hinttext').textContent;
-    for (const p of all) for (const para of p.ps) for (const s of para) if (s[2] === hint) return [...s[1].map((t) => t[0]).join('')].filter((c) => /\p{Script=Han}/u.test(c));
-    return null;
-  });
+  const han = [...(await dictated(page)).map((t) => t[0]).join('')];
   // Type the start, write the last two hanzi by hand.
   await page.fill('#ans', han.slice(0, -2).join(''));
   await page.locator('#hw-toggle').click();

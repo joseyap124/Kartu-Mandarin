@@ -102,7 +102,8 @@ test('a tap on a tab is answered at once: nothing is transparent in the first fr
     await still(page);
     assert.equal(await page.evaluate(() => document.querySelectorAll('[data-play]').length), 0);
     await tap(calm, name); await late(60);
-    assert.equal(await calm.evaluate(() => document.getAnimations().length + document.querySelectorAll('[data-play]').length), 0, 'with less movement nothing moves');
+    // (style.css leaves 0.01 ms of every animation: such a one is still there when a busy machine has not drawn the next frame.)
+    assert.equal(await calm.evaluate(() => document.getAnimations().filter((a) => a.effect.getComputedTiming().endTime > 1).length + document.querySelectorAll('[data-play]').length), 0, 'with less movement nothing moves');
     assert.deepEqual(await places(page), await places(calm), name || 'Beranda');
   }
   assert.deepEqual([...page.errors, ...calm.errors], []);

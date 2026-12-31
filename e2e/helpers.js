@@ -99,10 +99,32 @@ export const lastSaid = (page) => page.evaluate(() => window.__said.at(-1));
 export const rightTiles = (page) => page.evaluate(async () => {
   const m = await import('./lib/sentence.js');
   const tr = document.querySelector('.trq').textContent;
+  const bank = [...document.querySelectorAll('#app .bank .wtile')].map((b) => b.textContent.trim());
   const all = await (await fetch('readings.json')).json();
-  for (const p of all) for (const para of p.ps) for (const s of para) if (s[2] === tr) return m.chunksOf(s[1]).map((t) => t.w);
+  // Two sentences may mean the same (老师好 and 老师，您好): the one asked is the one whose tiles lie there.
+  for (const p of all) for (const para of p.ps) for (const s of para) {
+    const tiles = s[2] === tr ? m.chunksOf(s[1]).map((t) => t.w) : [];
+    if (tiles.length && tiles.every((w) => bank.includes(w))) return tiles;
+  }
   return null;
 });
+/**
+ * The words of the sentence that a Dikte page reads aloud, [[hanzi, pinyin], …], looked up by its translation. When
+ * another sentence means the same, the page is loaded again for another question.
+ */
+export async function dictated(page) {
+  for (let n = 0; n < 20; n++) {
+    await page.locator('#ans').first().waitFor({ state: 'attached' });
+    const found = await page.evaluate(async () => {
+      const hint = document.querySelector('#hinttext').textContent;
+      const all = await (await fetch('readings.json')).json();
+      return [...new Map(all.flatMap((p) => p.ps.flat()).filter((s) => s[2] === hint).map((s) => [s[0], s[1]])).values()];
+    });
+    if (found.length === 1) return found[0].filter((t) => /\p{Script=Han}/u.test(t[0]));
+    await page.reload();
+  }
+  throw new Error('no question whose sentence can be told by its translation');
+}
 /** A WAV file of a voice-like sound: a level syllable, a pause, a falling one (医院 yīyuàn, tones 1 + 4). */
 export function toneWav() {
   const sr = 16000;
