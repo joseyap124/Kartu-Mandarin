@@ -71,7 +71,7 @@ test('the speeds of Pengaturan: slower, but never so slow that a voice falls apa
 const index = read('voice.json');
 const readings = read('readings.json');
 const stories = readings.filter((p) => p.tx?.some((x) => x.by));
-const LATER = /^([bhg][56]|hsk|lab|mesin|cy)/; // stories, grammar points and card sets that are not recorded yet
+const LATER = /^[bhg][56]/; // stories and grammar points that are not recorded yet
 /** What is told in the story `p`: [#paragraph, sentence, words]. */
 const told = (p) => {
   let n = 0;

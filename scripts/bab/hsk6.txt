@@ -344,11 +344,11 @@
 * 24 Apa yang membuat banyak orang berhenti di stan Da Wen? | Foto besar desa Paman | Kopi gratis untuk semua pengunjung | Musik dari Yunnan | Undian berhadiah
 * 52 Apa rencana Da Wen untuk pameran tahun depan? | Stan lebih besar di tengah aula | Mengadakan pameran sendiri di Yunnan | Tidak ikut karena terlalu mahal | Berbagi stan dengan A Qiang
 + g6-06 | 大都: sebagian besar
-本土的公司[大都{dàdōu}]在两侧，规模小，可是很有特色。 | Perusahaan lokal sebagian besar berada di kedua sisi; skalanya kecil, tapi sangat khas.
-- 大都 dibaca dàdōu dan berarti “sebagian besar”, sama dengan 大多.
+本土的公司[大都{dàdū}]在两侧，规模小，可是很有特色。 | Perusahaan lokal sebagian besar berada di kedua sisi; skalanya kecil, tapi sangat khas.
+- 大都 dibaca dàdū (dalam percakapan juga dàdōu) dan berarti “sebagian besar”, sama dengan 大多.
 - 净 berarti “melulu”: 你别净说别人. 一同 berarti “bersama-sama”.
 = subjek + 大都 + predikat; 净 / 一同 + kata kerja
-? Mana yang berarti “Teman sekelas kami sebagian besar orang Beijing”? | 我们班的同学大都{dàdōu}是北京人。 | 我们班只有一个同学是北京人。 | 我们班的同学都不是北京人。
+? Mana yang berarti “Teman sekelas kami sebagian besar orang Beijing”? | 我们班的同学大都{dàdū}是北京人。 | 我们班只有一个同学是北京人。 | 我们班的同学都不是北京人。
 % 2 1
 + g6-16 | 没有办法嘛: apa boleh buat, kan
 没有办法[嘛]，好位置早被大公司订走了。 | Apa boleh buat, kan; posisi yang bagus sudah lama dipesan perusahaan besar.
@@ -1110,8 +1110,8 @@
 * 37 Bagaimana para murid mengatasi serangga tanpa pestisida? | Melepaskan ribuan kumbang koksi | Menangkap serangganya satu per satu setiap malam | Menutup kebun dengan jaring | Menyiram daunnya dengan air sabun
 * 51 Bagaimana Paman menenangkan Shanshan yang melihat ular? | Ular itu tidak memakan manusia, dan ada gunanya | Ular itu hanya mainan anak-anak | Ular itu akan segera ditangkap petugas dari kota | Ular itu sudah mati
 + g6-06 | 大都: sebagian besar
-现存的路不多了，[大都{dàdōu}]被新修的公路盖住了。 | jalan yang masih tersisa tidak banyak; sebagian besar tertutup jalan raya yang baru dibangun.
-? Mana yang berarti “Teman-temanku sebagian besar sudah menikah”? | 我的朋友大都{dàdōu}结婚了。 | 我的朋友没有一个结婚的。 | 我的朋友下个月都要结婚。
+现存的路不多了，[大都{dàdū}]被新修的公路盖住了。 | jalan yang masih tersisa tidak banyak; sebagian besar tertutup jalan raya yang baru dibangun.
+? Mana yang berarti “Teman-temanku sebagian besar sudah menikah”? | 我的朋友大都{dàdū}结婚了。 | 我的朋友没有一个结婚的。 | 我的朋友下个月都要结婚。
 % 2 1
 + g4-21 | 怎么也开不出来: bagaimanapun tidak bisa keluar
 一个轮子陷入了泥里，[怎么也]开不出来。 | salah satu rodanya terperosok ke lumpur dan tidak bisa keluar bagaimanapun caranya.

@@ -401,7 +401,7 @@ test('suara dialog: everyone has a recorded voice, word by word; once opened als
   await page.close();
 });
 
-test('suara bacaan: a story is told by a recorded voice, and so are the examples of the grammar and the sentences on the page of a word', async () => {
+test('suara bacaan: a story is told by a recorded voice, and so are the examples of the grammar, the sentences on the page of a word and those on the cards', async () => {
   const { page, errors } = await open();
   const asked = [];
   page.on('request', (r) => { const m = /\/voice\/(.+)\.bin/.exec(r.url()); if (m) asked.push(m[1]); });
@@ -426,6 +426,25 @@ test('suara bacaan: a story is told by a recorded voice, and so are the examples
   await page.goto(`${URL}#word/${encodeURIComponent('出租车')}`);
   await page.click('[data-tab=sents]');
   assert.deepEqual(await hear('.sents li'), [[], 1]);
+  // On a card: one file holds the sentences of a whole set, and it is fetched as soon as a card of the set is there.
+  await page.goto(`${URL}#library`);
+  await page.locator('summary', { hasText: 'HSK 1' }).first().click();
+  await page.locator('[data-add="hsk1-01"]').click();
+  await page.waitForFunction(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.some((d) => d.src === 'hsk1-01'));
+  const id = await page.evaluate(() => JSON.parse(localStorage.getItem('kartu-mandarin.v1')).decks.find((d) => d.src === 'hsk1-01').id);
+  const fetched = page.waitForResponse(/\/voice\/hsk1-01\.bin/);
+  await page.goto(`${URL}#flash/${id}`);
+  await fetched;
+  await page.locator('#card').click({ position: { x: 40, y: 200 } });
+  await page.waitForSelector('#card.flip');
+  assert.deepEqual(await hear('#card .back .ex'), [[], 1]);
+  // The page of a word shows the sentence of the card in the learner's own set.
+  await page.goto(`${URL}#word/${encodeURIComponent('对不起')}`);
+  await page.locator('.worddet .ex').first().waitFor();
+  await page.evaluate(() => { window.__lit = new Set(); new MutationObserver((l) => l.forEach((m) => { if (m.target.classList.contains('lit')) window.__lit.add(m.target.textContent); })).observe(document.querySelector('.worddet .ex'), { subtree: true, attributeFilter: ['class'] }); });
+  assert.deepEqual(await hear('.worddet .ex'), [[], 1]);
+  assert.ok(await page.evaluate(() => window.__lit.size) > 2, 'the words light up as they are said');
+  assert.equal(asked.filter((x) => x === 'hsk1-01').length, 1, 'fetched once');
   assert.deepEqual(errors, []);
   await page.close();
 });

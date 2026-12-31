@@ -239,7 +239,13 @@ def lacking():
 # ---------- recording ----------
 
 # Characters with two readings that the model was found to read the wrong way: for it alone they are written with one that sounds as they should.
-READ_AS = {'还盘子': '环盘子', '量得准': '良得准', '晕车': '运车', '尽量': '紧量', '降落': '降洛', '当“敌人': '荡“敌人'}
+READ_AS = {
+    '还盘子': '环盘子', '量得准': '良得准', '晕车': '运车', '尽量': '紧量', '尽快': '紧快', '尽管': '紧管', '降落': '降洛', '当“敌人': '荡“敌人',
+    '中暑': '众暑', '为大家所': '唯大家所', '一言为定': '一言唯定', '不用倒车': '不用导车', '倒时差': '导时差', '冲着': '铳着', '冲压': '铳压',
+    '扇扇子': '扇善子', '好数字': '好树字', '朝三暮四': '招三暮四', '开始结果': '开始接果', '大都': '大督', '量筒量': '良筒良', '量筒': '良筒',
+    '画卷起来': '画，卷起来', '吐了一地': '兔了一地', '一场大雨': '一常大雨', '一场危机': '一常危机', '好客': '浩客', '叶公好龙': '叶公浩龙',
+    '鞋带散了': '鞋带伞了', '勤能补拙': '芹能补拙', '进过小偷': '近过小偷',
+}
 
 
 def aloud(zh):
@@ -541,6 +547,24 @@ def marks(x, zh, words, when, frames):
     return out
 
 
+def fits(m, words):
+    """Whether the marks `m` are those of these words: two texts can share a sentence and cut it into words differently."""
+    at, want = 0, []
+    for w, *_ in words:
+        if re.search(r'\w', w):
+            want.append(at)
+        at += len(w)
+    return m[::2] == want
+
+
+def remark(ear, zh, words, data):
+    """The marks of other words in a recording that is in a pack already."""
+    import numpy as np
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'mp3', '-i', '-', '-f', 'f32le', '-ar', str(RATE), '-ac', '1', '-'], input=data, capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, np.float32)[LATE * FRAME:].copy()
+    return marks(x, zh, words, ear.times(ear.hear([low(x)])[0], zh), len(data) // 144)
+
+
 def pack(ear, folder):
     have, new = packed(), {}
     old = voiced(have)
@@ -552,7 +576,8 @@ def pack(ear, folder):
     print(len(everything()) - len(texts), 'stories are not complete yet')
     words = {(v, zh): w for _, lines in texts for _, v, zh, w in lines}
     todo = [(k, v, zh) for k, (v, zh) in lacking().items() if (v, zh) in words]
-    ear = Ear(ear) if todo else None
+    other = {(v, zh): old[v, zh] for _, lines in texts for _, v, zh, w in lines if (v, zh) in old and not fits(old[v, zh][1], w)}
+    ear = Ear(ear) if todo or other else None
     with ThreadPoolExecutor(os.cpu_count()) as pool:
         lines = [(v, zh, x, ear.times(p, zh), pool.submit(mp3, x)) for _, v, zh, x, p in ready(ear, folder, todo)]
     for v, zh, x, when, data in lines:
@@ -562,7 +587,10 @@ def pack(ear, folder):
     os.makedirs(os.path.join(WEB, 'voice'), exist_ok=True)
     index = {}
     for id, lines in texts:
-        got = [(hz, zh, *(new.get((v, zh)) or have.get(id, {}).get((who(hz), zh)) or old[v, zh])) for hz, v, zh, _ in lines]
+        got = []
+        for hz, v, zh, w in lines:
+            n, m, data = new.get((v, zh)) or have.get(id, {}).get((who(hz), zh)) or old[v, zh]
+            got.append((hz, zh, n, m if fits(m, w) else remark(ear, zh, w, data), data))
         head = json.dumps({'l': [[hz, zh, n, m] for hz, zh, n, m, _ in got]}, ensure_ascii=False, separators=(',', ':')).encode()
         data = struct.pack('<I', len(head)) + head + b''.join(d for *_, d in got)
         index[id] = hashlib.sha256(data).hexdigest()[:8]

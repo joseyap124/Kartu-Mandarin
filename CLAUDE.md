@@ -441,7 +441,11 @@ Qwen3-TTS (Apache 2.0, gratis, berjalan di komputer sendiri); semua perintahnya 
   `test/spoken.test.js` gagal bila ada kalimat tanpa rekaman. Dengarkan `periksa` baik-baik: yang terdengar lain direkam ulang
   dengan `SEED` lain. `kemas` tidak mengambil ulang kalimat yang sudah terkemas; `LAGI='kalimat|kalimat'` menggantinya.
 - Hanzi berbacaan ganda yang ternyata dibaca keliru oleh modelnya ditulis lain hanya untuk modelnya (`READ_AS`: 还盘子 → 环盘子); teks di
-  aplikasi tidak berubah. Setelah menambah satu baris di situ, rekam ulang kalimatnya dengan `LAGI`.
+  aplikasi tidak berubah. Setelah menambah satu baris di situ, rekam ulang kalimatnya dengan `LAGI`. Hanzi penggantinya bisa berbacaan ganda juga (捲, 乐):
+  dengarkan `periksa` untuk rekaman penggantinya.
+- Yang terdengar lain oleh SenseVoice belum tentu salah (的/地/得, 您/你, homofon). Tanyakan juga ke pengenal kedua (Whisper), dan periksa sekali
+  lagi hasil akhirnya, yaitu MP3 di dalam berkas: konsonan pertama yang lemah baru terdengar keliru di situ.
+- Kalimat yang sama di dua tempat memakai satu rekaman, tetapi tanda katanya mengikuti pemotongan kata tempatnya masing-masing (`fits()`, `remark()`).
 - Sebagian rekaman mentah diawali sisa contoh suara yang sangat pelan (±0,25 detik): `ghost()` membuangnya, lalu pemeriksa
   memastikan kata pertama masih utuh. Tempo diukur **sesudah** itu: paling cepat 6,6 aksara per detik untuk HSK 1–2 dan 7 untuk
   yang lain. Yang lebih cepat direkam ulang atau dilambatkan (`apad=pad_dur=0.4,rubberband=tempo=…:formant=preserved`; tanpa
@@ -454,8 +458,8 @@ Qwen3-TTS (Apache 2.0, gratis, berjalan di komputer sendiri); semua perintahnya 
   commit tempat APK itu dibuat, dan menyimpannya di cache `kartu-mandarin-voice-v1`; pelajaran juga mengambil bab berikutnya.
   Latihan yang mencampur banyak bab (Susun, Dikte, Artikan) hanya memakai yang sudah ada. Service worker tidak ikut campur.
 - Kalimat contoh di kartu punya tombol dengar sendiri (`exOf(c)` di `app.js`: Kartu, Ulasan, halaman kata). Rekamannya satu berkas per set,
-  `web/voice/<id set>.bin`, dicari dari id kartunya (`onCard(c)`); kartu buatan pengguna dan set yang belum direkam (`LATER` di
-  `test/spoken.test.js`) dibacakan suara perangkat. Ketukan pada `[data-say]` tidak membalik kartu.
+  `web/voice/<id set>.bin`, dicari dari id kartunya (`onCard(c)`); kartu buatan pengguna dibacakan suara perangkat, begitu juga cerita
+  dan pola yang belum direkam (`LATER` di `test/spoken.test.js`). Ketukan pada `[data-say]` tidak membalik kartu.
 - Pembicara ikut di setiap kalimat sebagai `voice` (jenis suara) dan `rec` (`recOf(cerita, tokoh)`, atau `toldOf(cerita, paragraf)` tanpa `voice`): di `data-kind` dan `data-spoken`
   tombol, dan sebagai `by` di `saySentence()`. Tanpa rekaman, atau bila unduhan belum datang dalam 2,5 detik, suara perangkat
   yang membaca. Layar baru yang memperdengarkan dialog atau bacaan harus meneruskan keduanya (`readersOf(cerita)` di `sentence.js`: siapa yang
