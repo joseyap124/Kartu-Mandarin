@@ -443,6 +443,8 @@ Qwen3-TTS (Apache 2.0, gratis, berjalan di komputer sendiri); semua perintahnya 
 - Hanzi berbacaan ganda yang ternyata dibaca keliru oleh modelnya ditulis lain hanya untuk modelnya (`READ_AS`: 还盘子 → 环盘子); teks di
   aplikasi tidak berubah. Setelah menambah satu baris di situ, rekam ulang kalimatnya dengan `LAGI`. Hanzi penggantinya bisa berbacaan ganda juga (捲, 乐):
   dengarkan `periksa` untuk rekaman penggantinya.
+- Skor CTC untuk hanzi berbacaan ganda condong menurut hanzi dan katanya. Skor rendah baru berarti salah baca bila rekaman dengan homofon di
+  tempat hanzi itu (含量 → 含亮) skornya jelas lebih tinggi; kalau sama rendahnya, rekaman yang lama sudah benar.
 - Yang terdengar lain oleh SenseVoice belum tentu salah (的/地/得, 您/你, homofon). Tanyakan juga ke pengenal kedua (Whisper), dan periksa sekali
   lagi hasil akhirnya, yaitu MP3 di dalam berkas: konsonan pertama yang lemah baru terdengar keliru di situ.
 - Kalimat yang sama di dua tempat memakai satu rekaman, tetapi tanda katanya mengikuti pemotongan kata tempatnya masing-masing (`fits()`, `remark()`).
